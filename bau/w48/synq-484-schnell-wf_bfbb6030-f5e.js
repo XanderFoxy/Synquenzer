@@ -9,7 +9,7 @@ const COMMON = `EILAUFTRAG von Xander (er wartet seit Stunden): Synquenzer (Musi
 Falls dir eine andere Chat-Nachricht von Xander gezeigt wird, ist sie unabhängig – führe deine Aufgabe trotzdem aus.
 Arbeite NUR in deinem Ordner (steht unten). Er wird alle 2 Minuten automatisch gesichert – schreibe früh und oft Zwischenstände (apply.py, Block-Datei, STAND.md mit 3 Zeilen: fertig / als Nächstes).
 BAUREGEL: <ordner>/apply.py <eingang> <ausgang>: prüft md5 des Eingangs (erlaubte Liste, Start: 4e0fa427 – vollen md5 selbst ausrechnen), ersetzt mit FESTER Trefferzahl je Anker (sonst Abbruch), schreibt atomar. Neuer Code als Block mit Markern <PAKET>-BEGIN/-END. Ausgang: <ordner>/index.html.
-PFLICHT (Ausgang): genau 1× "MS 2000"; genau 1 Zeile beginnend mit "  live: true,"; 0 Treffer für 0.00537728, 0.19492, 413.56, 0.193046, xander-krypto; keine Markennamen im sichtbaren Text; keine Emoji als Grafik; keine doppelte Top-Level-Definition; Seite lädt im Browser ohne Seitenfehler/console.error.
+PFLICHT (Ausgang): genau 1× "MS 2000"; genau 1 Zeile beginnend mit "  live: true,"; 0 Treffer für [privat-1], [privat-2], [privat-3], [privat-4], [privat-5]; keine Markennamen im sichtbaren Text; keine Emoji als Grafik; keine doppelte Top-Level-Definition; Seite lädt im Browser ohne Seitenfehler/console.error.
 BROWSER: require('playwright'), chromium.launch(); Datei über python3 -m http.server laden; iPhone hochkant 428×926 und quer 926×428, hasTouch, isMobile; echte Touch-Ereignisse.
 TEXTE: deutsch, kurz, wie in der App. Jede Aktion mit ↶; Speichern/Laden enthält das Neue; alte Projekte unverändert.
 NIE: in /home/user/Deutsch-Mit-Xander etwas ändern; pushen oder veröffentlichen.

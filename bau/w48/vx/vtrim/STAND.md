@@ -11,7 +11,7 @@ Ausgang: index.html (md5 siehe unten) = rel-4910/index.html (4.91.0, md5 44fa0f1
 
 ## Prüfung
 - test/kern2.cjs (Server srv/ auf Port 9537: srv/neu = index.html, srv/basis = 4.91): 29/29 OK (test/kern2.log, test/kern2.json).
-- Pflicht: „MS 2000“ 1×, „  live: true,“ 1×, 0× Verbotswerte/xander-krypto, doppelt.js „neu: []“, 0 Seitenfehler (version.json 4.91.0).
+- Pflicht: „MS 2000“ 1×, „  live: true,“ 1×, 0× Verbotswerte/[privat-5], doppelt.js „neu: []“, 0 Seitenfehler (version.json 4.91.0).
 - Hinweis Messung: 4.91 selbst rendert den Mix nicht bitgleich von Lauf zu Lauf (letzte Stelle, 2,4e-7; Quellen-Plan identisch – Ursache im Klang-Graph). Darum: Quellen-Plan + trockener Render streng bitgleich, ganzer Mix = gleicher Hash kommt in 4.91 und neu vor.
 - test/alt/ = Dateien des abgebrochenen ersten Laufs (Sinus-Take, ohne Loop-Klammer-Knopf).
 

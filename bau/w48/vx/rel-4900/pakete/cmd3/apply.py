@@ -44,7 +44,7 @@ for a, b, n in EDITS:
 for w, n in (('MS 2000', 1), ('CMD3-BEGIN', 1), ('CMD3-END', 1), ('/* CMD3 */', 6)):
     if s.count(w) != n: sys.exit('CMD3: %s %d statt %d' % (w, s.count(w), n))
 if sum(1 for l in s.split('\n') if l.startswith('  live: true,')) != 1: sys.exit('CMD3: live')
-for w in ('0.00537728', '0.19492', '413.56', '0.193046', 'xander-krypto'):
+for w in ('[privat-1]', '[privat-2]', '[privat-3]', '[privat-4]', '[privat-5]'):
     if w in s: sys.exit('CMD3: verboten ' + w)
 out = s.encode('utf-8')
 d = os.path.dirname(os.path.abspath(dst)) or '.'

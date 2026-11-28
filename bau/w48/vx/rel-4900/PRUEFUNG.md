@@ -15,7 +15,7 @@ Anpassungen im bau.py: keine – alle Anker passten nacheinander; nur die md5-Li
 | Prüfung | Ergebnis |
 |---|---|
 | „MS 2000“ / `^  live: true,` | 1× / 1× |
-| 0.00537728 / 0.19492 / 413.56 / 0.193046 / xander-krypto | je 0× |
+| [privat-1] / [privat-2] / [privat-3] / [privat-4] / [privat-5] | je 0× |
 | `const VERSION = '4.90.0';` | 1× (4.88.0 / 4.89.0: 0×) |
 | Marker CHR6, CMD3, FOK4, SPKV2, GES4, GES4-K, KKS, ARPG, DSE, FARB, VXRR / KSM, SZN | je BEGIN/END 1× / 2× |
 | `doppelt.js` gegen 4.88 | 38/38 geparst, 0 Parse-Fehler, neu [], keine neuen Skripte |

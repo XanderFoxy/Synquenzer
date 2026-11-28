@@ -30,7 +30,7 @@ Versuchs-Reihe (Formant % / Hülle dB): linear 1,685/2,83 · Catmull-Rom 1,647/2
 Lanczos-3 1,598/2,34 (gewählt, Begrenzung nicht bindend) · Mischung 50 % 1,626/2,57.
 
 ## Pflicht
-MS 2000 1× · „  live: true,“ 1× · 0× Sperrzahlen/xander-krypto · doppelt.js: neu [] · Rauchtest (`rauch.js`, 428×926 Touch):
+MS 2000 1× · „  live: true,“ 1× · 0× Sperrzahlen/[privat-5] · doppelt.js: neu [] · Rauchtest (`rauch.js`, 428×926 Touch):
 VERSION 4.88.0, errs [], Chor-Kern im Seiten-Kontext + als Worker-Quelltext gerechnet (endlich, `chr6Lm` enthalten).
 
 ## Offen / ehrlich

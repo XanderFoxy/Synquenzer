@@ -72,7 +72,7 @@ def main():
         fail('Ausgang: "MS 2000" nicht genau 1x')
     if len(re.findall(r'(?m)^  live: true,', o)) != 1:
         fail('Ausgang: "  live: true," nicht genau 1x')
-    for bad in ['0.00537728', '0.19492', '413.56', '0.193046', 'xander-krypto']:
+    for bad in ['[privat-1]', '[privat-2]', '[privat-3]', '[privat-4]', '[privat-5]']:
         if o.count(bad) != s.count(bad) or o.count(bad):
             fail('Ausgang: verbotene Folge ' + bad)
     if len(OPEN.findall(o)) != len(scripts) or o.count('</script>') != s.count('</script>'):

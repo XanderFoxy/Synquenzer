@@ -15,7 +15,7 @@ Alle Anker von KSM2 und LT3 passten nacheinander (keine Überschneidung). PERF5 
 | Prüfung | Ergebnis |
 |---|---|
 | „MS 2000“ / `^  live: true,` | 1× / 1× |
-| 0.00537728 / 0.19492 / 413.56 / 0.193046 / xander-krypto | je 0× |
+| [privat-1] / [privat-2] / [privat-3] / [privat-4] / [privat-5] | je 0× |
 | `const VERSION = '4.91.0';` | 1× (4.90.0: 0×) |
 | Marker CHR6 … VXRR wie 4.90 (KSM, SZN je 2×, sonst 1×); LT3 BEGIN/END 1×, `/*LT3*/` 3× | ok |
 | Marker KSM2 | BEGIN/END je **1×** (Stufe vor PERF5: 2×) – PERF5 entfernt Kommentare in Worklet-Vorlagen, darunter den KSM2-Marker in BM_WK; Code `ksm2X/ksm2Kx/ksm2E` unverändert vorhanden |

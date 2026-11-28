@@ -13,7 +13,7 @@ Anpassung: nur die md5-Liste von PERF5 (`ERLAUBT` + `eced0dc7…`, über den Ank
 | Prüfung | Ergebnis |
 |---|---|
 | „MS 2000“ / `^  live: true,` | 1× / 1× |
-| 0.00537728 / 0.19492 / 413.56 / 0.193046 / xander-krypto | je 0× |
+| [privat-1] / [privat-2] / [privat-3] / [privat-4] / [privat-5] | je 0× |
 | `const VERSION = '4.92.0';` | 1× (4.91.0: 0×) |
 | Marker CHR6 … LT3, VL3 wie 4.91 (KSM, SZN je 2×, sonst 1×); VTRIM BEGIN/END je 1× (neu) | ok |
 | `doppelt.js` gegen 4.91 | 38/38 geparst, 0 Parse-Fehler, neu [], keine neuen Skripte |

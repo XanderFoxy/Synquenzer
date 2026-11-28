@@ -10,7 +10,7 @@ const COMMON = `EILAUFTRAG (Xander will Tempo: bauen, kurz prüfen, fertig – Z
 UNSICHTBAR: Aussehen/Bedienung NICHT ändern; Klang nur da, wo der Auftrag es verlangt, sonst bitgleich.
 Arbeite NUR in deinem Ordner (alle 2 Minuten automatisch gesichert). KEIN rsync. apply.py NIE mit Ausgang /dev/null.
 BAUREGEL: <ordner>/apply.py <eingang> <ausgang>: md5-Prüfung (erlaubt: '${B}' als Python-String in einfachen Anführungszeichen), feste Trefferzahl je Anker, atomar schreiben; Block mit Markern <PAKET>-BEGIN/-END; Hilfsdateien im selben Ordner.
-PFLICHT: genau 1× "MS 2000"; genau 1 Zeile "  live: true,"; 0× 0.00537728, 0.19492, 413.56, 0.193046, xander-krypto; keine Markennamen/Emoji-Grafik; keine neue doppelte Top-Level-Definition (node ${N}/rel-4840/pruef/doppelt.js); lädt ohne Seitenfehler/console.error (version.json {"version":"4.90.0"}).
+PFLICHT: genau 1× "MS 2000"; genau 1 Zeile "  live: true,"; 0× [privat-1], [privat-2], [privat-3], [privat-4], [privat-5]; keine Markennamen/Emoji-Grafik; keine neue doppelte Top-Level-Definition (node ${N}/rel-4840/pruef/doppelt.js); lädt ohne Seitenfehler/console.error (version.json {"version":"4.90.0"}).
 BROWSER: require('playwright'), chromium.launch(); python3 -m http.server Port 9300–9399 zufällig; 428×926 hasTouch isMobile.
 NIE: in /home/user/Deutsch-Mit-Xander ändern; pushen/veröffentlichen.
 ZUM SCHLUSS: CHANGES.md (1 Stichpunkt „- **Titel:** …“ für Nutzer ohne Code-Namen + „Tests: …“ vorher/nachher), KURZ.md, STAND.md (Kern-Test + wie gegen andere Fassung). Bringt es nichts Messbares: geaendert=false.`

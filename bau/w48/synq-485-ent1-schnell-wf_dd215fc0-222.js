@@ -9,7 +9,7 @@ const COMMON = `EILAUFTRAG (Xander will Tempo: bauen, kurz prüfen, fertig – Z
 Xander überlässt dir diese Bedien-Entscheidungen (ENT1). ERST kurz prüfen, wie es jetzt ist (2–3 Touch-Sonden). Ist es schon gut → nichts ändern, ok=true, kurz begründen. Sonst die klare, einfache Lösung bauen.
 Arbeite NUR in deinem Ordner (wird alle 2 Minuten automatisch gesichert – früh Zwischenstände schreiben: apply.py, block.js, STAND.md).
 BAUREGEL: <ordner>/apply.py <eingang> <ausgang>: md5-Prüfung (erlaubt: 9cfae59f07ef6b087ffe339b125878b3), feste Trefferzahl je Anker, atomar schreiben; neuer Code als Block mit Markern <PAKET>-BEGIN/-END, kleine Haken mit Marker-Kommentar. Halte die Änderung KLEIN und auf deinen Bereich begrenzt (andere Agenten ändern parallel andere Stellen derselben Datei).
-PFLICHT (Ausgang): genau 1× "MS 2000"; genau 1 Zeile beginnend mit "  live: true,"; 0× 0.00537728, 0.19492, 413.56, 0.193046, xander-krypto; keine Markennamen sichtbar; keine Emoji als Grafik; keine neue doppelte Top-Level-Definition; lädt ohne Seitenfehler/console.error (lege version.json {"version":"4.84.0"} in den Server-Ordner).
+PFLICHT (Ausgang): genau 1× "MS 2000"; genau 1 Zeile beginnend mit "  live: true,"; 0× [privat-1], [privat-2], [privat-3], [privat-4], [privat-5]; keine Markennamen sichtbar; keine Emoji als Grafik; keine neue doppelte Top-Level-Definition; lädt ohne Seitenfehler/console.error (lege version.json {"version":"4.84.0"} in den Server-Ordner).
 BROWSER: require('playwright'), chromium.launch(); python3 -m http.server; iPhone hochkant 428×926 und quer 926×428, hasTouch, isMobile, echte Touch-Ereignisse.
 Texte deutsch, kurz. Jede Aktion mit ↶ wo sinnvoll; alte Projekte unverändert.
 NIE: in /home/user/Deutsch-Mit-Xander ändern; pushen/veröffentlichen.
