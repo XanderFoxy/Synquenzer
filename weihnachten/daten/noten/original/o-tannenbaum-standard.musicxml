@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<!--
+  Titel: O Tannenbaum
+  Fassung: Heute übliche Melodie- und Textfassung, G-Dur, 3/4
+  Komponist/Melodie: Volksweise
+  Jahr: heutige Form
+  Quelle der Fassung: Wikipedia-Notenbeispiel (LilyPond) im Artikel „O Tannenbaum“ (de.wikipedia.org, Abschnitt „Melodie“; Text nach dem Erstdruck 1824 laut Artikel). Laut Artikel unterlegten Zarnack und Anschütz ihre Texte einer Volksweise aus dem Mildheimischen Liederbuch (1799, „Es lebe hoch der Zimmermannsgeselle“); später setzte sich die Melodie des Studentenlieds „Lauriger Horatius“ durch. Text der 1. Strophe in heute üblicher Form („grün“).
+  Begleitung: Rechte Hand Melodie, linke Hand Walzer-Begleitung Bass – Akkord – Akkord (eigener Satz).
+  Unterschied zu heute: Anschütz 1824 (Erstdruck): „Wie treu sind deine Blätter“ (aus Zarnacks Liebeslied 1819, Treue des Baums gegen Untreue der Geliebten); heute meist „Wie grün sind deine Blätter“ (im 20. Jh. durchgesetzt). Die Melodie ist eine ältere Volksweise.
+  Unsicher: Tempoangabe redaktionell.
+  Lizenz: Werk gemeinfrei. Notenübertragung nach Wikipedia (Lizenz CC BY-SA 4.0, Autorinnen und Autoren: Wikipedia-Mitwirkende). Diese Datei (Satz und Begleitung: Weihnachts-App) steht ebenfalls unter CC BY-SA 4.0.
+-->
+<score-partwise version="4.0">
+  <work><work-title>O Tannenbaum</work-title></work>
+  <movement-title>O Tannenbaum – heute übliche Fassung („Wie grün sind deine Blätter“)</movement-title>
+  <identification>
+    <creator type="composer">Volksweise</creator>
+    <creator type="lyricist">August Zarnack (1819) / Ernst Anschütz (1824), heutige Textform</creator>
+    <creator type="arranger">Klaviersatz: Weihnachts-App (eigener Satz)</creator>
+    <rights>gemeinfrei · Noten nach Wikipedia (CC BY-SA 4.0) · Satz: Weihnachts-App · CC BY-SA 4.0</rights>
+    <encoding>
+      <encoding-date>2026-11-29</encoding-date>
+      <software>eigener Notensatz (satz.py, Weihnachts-App)</software>
+      <supports element="accidental" type="yes"/>
+      <supports element="beam" type="yes"/>
+      <supports element="stem" type="yes"/>
+    </encoding>
+    <source>Wikipedia-Notenbeispiel (LilyPond) im Artikel „O Tannenbaum“ (de.wikipedia.org, Abschnitt „Melodie“; Text nach dem Erstdruck 1824 laut Artikel). Laut Artikel unterlegten Zarnack und Anschütz ihre Texte einer Volksweise aus dem Mildheimischen Liederbuch (1799, „Es lebe hoch der Zimmermannsgeselle“); später setzte sich die Melodie des Studentenlieds „Lauriger Horatius“ durch. Text der 1. Strophe in heute üblicher Form („grün“).</source>
+    <miscellaneous>
+      <miscellaneous-field name="fassung">Heute übliche Melodie- und Textfassung, G-Dur, 3/4</miscellaneous-field>
+      <miscellaneous-field name="jahr">heutige Form</miscellaneous-field>
+      <miscellaneous-field name="quelle">Wikipedia-Notenbeispiel (LilyPond) im Artikel „O Tannenbaum“ (de.wikipedia.org, Abschnitt „Melodie“; Text nach dem Erstdruck 1824 laut Artikel). Laut Artikel unterlegten Zarnack und Anschütz ihre Texte einer Volksweise aus dem Mildheimischen Liederbuch (1799, „Es lebe hoch der Zimmermannsgeselle“); später setzte sich die Melodie des Studentenlieds „Lauriger Horatius“ durch. Text der 1. Strophe in heute üblicher Form („grün“).</miscellaneous-field>
+      <miscellaneous-field name="begleitung">Rechte Hand Melodie, linke Hand Walzer-Begleitung Bass – Akkord – Akkord (eigener Satz).</miscellaneous-field>
+      <miscellaneous-field name="unterschied-zu-heute">Anschütz 1824 (Erstdruck): „Wie treu sind deine Blätter“ (aus Zarnacks Liebeslied 1819, Treue des Baums gegen Untreue der Geliebten); heute meist „Wie grün sind deine Blätter“ (im 20. Jh. durchgesetzt). Die Melodie ist eine ältere Volksweise.</miscellaneous-field>
+      <miscellaneous-field name="unsicher">Tempoangabe redaktionell.</miscellaneous-field>
+      <miscellaneous-field name="lizenz">Werk gemeinfrei. Notenübertragung nach Wikipedia (Lizenz CC BY-SA 4.0, Autorinnen und Autoren: Wikipedia-Mitwirkende). Diese Datei (Satz und Begleitung: Weihnachts-App) steht ebenfalls unter CC BY-SA 4.0.</miscellaneous-field>
+      <miscellaneous-field name="schwierigkeit">leicht</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults><scaling><millimeters>7</millimeters><tenths>40</tenths></scaling><page-layout><page-height>1697</page-height><page-width>1200</page-width><page-margins type="both"><left-margin>80</left-margin><right-margin>80</right-margin><top-margin>80</top-margin><bottom-margin>80</bottom-margin></page-margins></page-layout></defaults>
+  <credit page="1"><credit-type>title</credit-type><credit-words default-x="600" default-y="1610" justify="center" valign="top" font-size="22">O Tannenbaum</credit-words></credit>
+  <credit page="1"><credit-type>subtitle</credit-type><credit-words default-x="600" default-y="1560" justify="center" valign="top" font-size="12">heute übliche Fassung („Wie grün sind deine Blätter“)</credit-words></credit>
+  <credit page="1"><credit-type>composer</credit-type><credit-words default-x="1120" default-y="1510" justify="right" valign="top" font-size="10">Volksweise</credit-words></credit>
+  <credit page="1"><credit-type>lyricist</credit-type><credit-words default-x="80" default-y="1510" justify="left" valign="top" font-size="10">Text: August Zarnack (1819) / Ernst Anschütz (1824), heutige Textform</credit-words></credit>
+  <credit page="1"><credit-type>rights</credit-type><credit-words default-x="600" default-y="60" justify="center" valign="bottom" font-size="8">gemeinfrei · Noten nach Wikipedia (CC BY-SA 4.0) · Satz: Weihnachts-App · CC BY-SA 4.0</credit-words></credit>
+  <part-list><score-part id="P1"><part-name>Klavier</part-name><part-abbreviation>Klav.</part-abbreviation><score-instrument id="P1-I1"><instrument-name>Klavier</instrument-name></score-instrument><midi-instrument id="P1-I1"><midi-channel>1</midi-channel><midi-program>1</midi-program></midi-instrument></score-part></part-list>
+  <part id="P1">
+    <measure number="0" implicit="yes">
+      <attributes>
+        <divisions>4</divisions>
+        <key><fifths>1</fifths><mode>major</mode></key>
+        <time><beats>3</beats><beat-type>4</beat-type></time>
+        <staves>2</staves>
+        <clef number="1"><sign>G</sign><line>2</line></clef>
+        <clef number="2"><sign>F</sign><line>4</line></clef>
+      </attributes>
+      <direction placement="above"><direction-type><words font-weight="bold">Gemächlich</words></direction-type><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>96</per-minute></metronome></direction-type><staff>1</staff><sound tempo="96"/></direction>
+      <note><pitch><step>D</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>O</text></lyric></note>
+      <backup><duration>2</duration></backup>
+      <note><rest/><duration>2</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+    </measure>
+    <measure number="1">
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>3</duration><voice>1</voice><type>eighth</type><dot/><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>begin</syllabic><text>Tan</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>16th</type><staff>1</staff><beam number="1">end</beam><beam number="2">backward hook</beam><lyric number="1"><syllabic>middle</syllabic><text>nen</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>baum,</text></lyric></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>o</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>A</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="2">
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>3</duration><voice>1</voice><type>eighth</type><dot/><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>begin</syllabic><text>Tan</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>16th</type><staff>1</staff><beam number="1">end</beam><beam number="2">backward hook</beam><lyric number="1"><syllabic>middle</syllabic><text>nen</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><dot/><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>baum,</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>wie</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="3">
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>grün</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>sind</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>begin</syllabic><text>dei</text></lyric></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>ne</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>A</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="4">
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>begin</syllabic><text>Blät</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>ter!</text></lyric></note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>Du</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><rest/><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="5">
+      <print new-system="yes"/>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>grünst</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>nicht</text></lyric></note>
+      <note><pitch><step>E</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><dot/><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>nur</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>zur</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>F</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><accidental>natural</accidental><staff>2</staff></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>G</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>G</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="6">
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>begin</syllabic><text>Som</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>middle</syllabic><text>mer</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><dot/><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>zeit,</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>nein,</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="7">
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>auch</text></lyric></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>im</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><dot/><staff>1</staff><lyric number="1"><syllabic>begin</syllabic><text>Win</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>ter,</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>A</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="8">
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>wenn</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>es</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>schneit.</text></lyric></note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+      <note><pitch><step>D</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>O</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><rest/><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="9">
+      <print new-system="yes"/>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>3</duration><voice>1</voice><type>eighth</type><dot/><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>begin</syllabic><text>Tan</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>16th</type><staff>1</staff><beam number="1">end</beam><beam number="2">backward hook</beam><lyric number="1"><syllabic>middle</syllabic><text>nen</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>baum,</text></lyric></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>o</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>A</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="10">
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>3</duration><voice>1</voice><type>eighth</type><dot/><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>begin</syllabic><text>Tan</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>16th</type><staff>1</staff><beam number="1">end</beam><beam number="2">backward hook</beam><lyric number="1"><syllabic>middle</syllabic><text>nen</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><dot/><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>baum,</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><lyric number="1"><syllabic>single</syllabic><text>wie</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>B</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="11">
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><lyric number="1"><syllabic>single</syllabic><text>grün</text></lyric></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><lyric number="1"><syllabic>single</syllabic><text>sind</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>begin</syllabic><text>dei</text></lyric></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>ne</text></lyric></note>
+      <backup><duration>12</duration></backup>
+      <note><pitch><step>A</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+    </measure>
+    <measure number="12">
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>begin</syllabic><text>Blät</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>quarter</type><staff>1</staff><lyric number="1"><syllabic>end</syllabic><text>ter!</text></lyric></note>
+      <note><rest/><duration>2</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+      <backup><duration>10</duration></backup>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+      <note><rest/><duration>2</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+</score-partwise>
