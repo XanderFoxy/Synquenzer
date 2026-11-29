@@ -155,7 +155,7 @@ function starte(c, min) {
   }
   function weiter() {   // im Tipp: Ton/Mikrofon zurückholen, dann der nächste Atemzug (Zeit, Züge und Raum-Messung bleiben)
     if (zustand !== 'pause') return;
-    blatt.hidden = true; if (startT) startT += performance.now() - pausiertAb;   // Prüfung: Pause beim Raum-Messen (startT 0) machte sonst die Restzeit kaputt → sofort „Fertig“
+    blatt.hidden = true; if (c.tippSperre) c.tippSperre(); if (startT) startT += performance.now() - pausiertAb;   // Prüfung: Pause beim Raum-Messen (startT 0) machte sonst die Restzeit kaputt → sofort „Fertig“
     const spur = strom && strom.getAudioTracks()[0], spurTot = !spur || spur.readyState === 'ended' || spur.muted || neuHolen;
     if (ctx.state !== 'running') neuerKontext();   // Prüfung: nach Anruf/Sperre kommt resume() auf iOS oft nicht an (WebKit 281566) – dann zählte die App Stille; im Tipp ein neuer Kontext
     neuHolen = false; erk.abbrechen(); kalib = [];

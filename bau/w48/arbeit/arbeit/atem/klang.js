@@ -280,7 +280,7 @@ function oeffneSpieler(c) {
     $('[data-k="pause"]').innerHTML = SV(ICO.play);
   }
   function weiter() {   // im Tipp: neuer Kontext, Atem beginnt wieder mit „Ein“
-    blatt.hidden = true; motor.start(); zustand = 'laeuft'; seitStart = performance.now(); motor.endeIn(dauer - zeit()); lWort = ''; holeWake(); $('[data-k="pause"]').innerHTML = SV(ICO.pause); if (!raf) raf = requestAnimationFrame(bild);
+    blatt.hidden = true; if (c.tippSperre) c.tippSperre(); motor.start(); zustand = 'laeuft'; seitStart = performance.now(); motor.endeIn(dauer - zeit()); lWort = ''; holeWake(); $('[data-k="pause"]').innerHTML = SV(ICO.pause); if (!raf) raf = requestAnimationFrame(bild);
   }
   function stoerung() { if (zustand === 'laeuft') pause('stoerung'); }
   function ende(grund, ohneBlatt) {

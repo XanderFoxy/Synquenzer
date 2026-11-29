@@ -29,18 +29,66 @@
     }
    ],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "Weizenmehl Type 550"},
-    {"menge": 150, "einheit": "g", "zutat": "aktiver Weizensauerteig (oder 7 g Trockenhefe als Ersatz)"},
-    {"menge": 330, "einheit": "ml", "zutat": "lauwarmes Wasser"},
-    {"menge": 10, "einheit": "g", "zutat": "Salz"},
-    {"menge": 6, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 3, "einheit": "Stk", "zutat": "reife Tomaten"},
-    {"menge": 2, "einheit": "EL", "zutat": "Tomatenmark (nach Wunsch)"},
-    {"menge": 300, "einheit": "g", "zutat": "Thunfisch in Öl, abgetropft"},
-    {"menge": 2, "einheit": "EL", "zutat": "Kapern"},
-    {"menge": 16, "einheit": "Stk", "zutat": "schwarze Oliven, entsteint"},
-    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, in dünnen Ringen"},
-    {"menge": 1, "einheit": "Bund", "zutat": "Minze oder Basilikum"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl Type 550"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "aktiver Weizensauerteig (oder 7 g Trockenhefe als Ersatz)"
+    },
+    {
+     "menge": 330,
+     "einheit": "ml",
+     "zutat": "lauwarmes Wasser"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 6,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "reife Tomaten"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Tomatenmark (nach Wunsch)"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Thunfisch in Öl, abgetropft"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Kapern"
+    },
+    {
+     "menge": 16,
+     "einheit": "Stk",
+     "zutat": "schwarze Oliven, entsteint"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "kleine Zwiebel, in dünnen Ringen"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Minze oder Basilikum"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -54,9 +102,18 @@
    "zeit_min": 420,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Il-Ftira, culinary art and culture of flattened sourdough bread in Malta – UNESCO", "url": "https://ich.unesco.org/en/RL/il-ftira-culinary-art-and-culture-flattened-sourdough-bread-in-malta-01580"},
-    {"titel": "Ftira – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Ftira"},
-    {"titel": "UNESCO-Anerkennung der Ftira – Pressemitteilung der Regierung Maltas (17.12.2020)", "url": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2020/December/17/pr202621en.aspx"}
+    {
+     "titel": "Il-Ftira, culinary art and culture of flattened sourdough bread in Malta – UNESCO",
+     "url": "https://ich.unesco.org/en/RL/il-ftira-culinary-art-and-culture-flattened-sourdough-bread-in-malta-01580"
+    },
+    {
+     "titel": "Ftira – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Ftira"
+    },
+    {
+     "titel": "UNESCO-Anerkennung der Ftira – Pressemitteilung der Regierung Maltas (17.12.2020)",
+     "url": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2020/December/17/pr202621en.aspx"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "UNESCO-Kulturerbe, aber außerhalb Maltas kaum verbreitet."
@@ -67,7 +124,7 @@
    "kurz": "Makkaroni in Tomaten-Hackfleisch-Soße, mit Ei und Käse gebunden und in einem knusprigen Teigmantel gebacken – Nudelauflauf und Pastete in einem.",
    "herkunft": "Der Name kommt vermutlich vom italienischen „timballo“, einer in Teig gebackenen Nudelspeise – ein Zeichen der engen Verbindung Maltas zu Sizilien und Süditalien. Typisch maltesisch ist, dass vorgekochte Makkaroni mit einer Tomatensoße mit etwas Rinderhack (früher oft Corned Beef) und einer Mischung aus rohem Ei und geriebenem Käse gebunden und dann ganz in Mürbe- oder Blätterteig eingeschlagen gebacken werden. Ohne Teighülle heißt das Gericht Imqarrun il-forn.",
    "urrezept": "Vorgegarte Makkaroni werden mit einer Tomatensoße mit wenig Hackfleisch, mit Eiern und geriebenem Käse vermischt, in eine mit Teig ausgelegte Form gefüllt, mit einem Teigdeckel verschlossen und gebacken; manchmal kommen hart gekochte Eier hinein.",
-   "heute": "Ein Familien- und Festtagsessen, besonders sonntags; in Bäckereien auch in Stücken zu kaufen.",
+   "heute": "Ein Familien- und Festtagsessen, auch beim traditionellen maltesischen Weihnachtsessen; in Pastizzerien gibt es Stücke zum Mitnehmen.",
    "echt_tipps": [
     "Makkaroni nur halb gar kochen – sie garen im Ofen weiter",
     "Ei-Käse-Mischung erst unter die etwas abgekühlte Soße rühren",
@@ -81,19 +138,71 @@
     }
    ],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "Makkaroni oder Penne"},
-    {"menge": 300, "einheit": "g", "zutat": "Rinderhack"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, fein gehackt"},
-    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch, gehackt"},
-    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 400, "einheit": "g", "zutat": "Tomatenpassata"},
-    {"menge": 2, "einheit": "EL", "zutat": "Tomatenmark"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Pfeffer"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Eier (2 für die Füllung, 1 zum Bestreichen)"},
-    {"menge": 80, "einheit": "g", "zutat": "Parmesan oder Pecorino, gerieben"},
-    {"menge": 500, "einheit": "g", "zutat": "Mürbeteig oder Blätterteig (fertig)"},
-    {"menge": 10, "einheit": "g", "zutat": "Butter für die Form"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Makkaroni oder Penne"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Rinderhack"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel, fein gehackt"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, gehackt"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Tomatenpassata"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Tomatenmark"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Pfeffer"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Eier (2 für die Füllung, 1 zum Bestreichen)"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Parmesan oder Pecorino, gerieben"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Mürbeteig oder Blätterteig (fertig)"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "zutat": "Butter für die Form"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -108,8 +217,18 @@
    "zeit_min": 110,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Pastitsio – Abschnitt Malta (Timpana) – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Timpana"},
-    {"titel": "Maltese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Maltese_cuisine"}
+    {
+     "titel": "Pastitsio – Abschnitt Malta (Timpana) – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Pastitsio"
+    },
+    {
+     "titel": "Timpana: the pasta pie that delivers a taste of home – SBS Food",
+     "url": "https://www.sbs.com.au/food/article/timpana-the-pasta-pie-that-delivers-a-taste-of-home-for-maltese-australians/9l9kpwcl0"
+    },
+    {
+     "titel": "You Say Timpana, I Say Timpano – Saveur",
+     "url": "https://www.saveur.com/timpana-maltese-baked-pasta-how-to/"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Ein maltesisches Familiengericht, im Ausland kaum bekannt."

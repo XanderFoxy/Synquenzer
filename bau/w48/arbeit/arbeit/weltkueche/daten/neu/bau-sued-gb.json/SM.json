@@ -7,16 +7,7 @@
   "warum": "San Marino hat kein amtliches Nationalgericht; seine Küche ähnelt stark der Küche der Nachbarregionen Emilia-Romagna und Marken. Die Torta Tre Monti, benannt nach den drei Türmen des Monte Titano aus dem Staatswappen, ist das bekannteste Erzeugnis des Landes und wird in Listen von Nationalgerichten als einziges für San Marino genannt. Als herzhaftes Gericht gelten die Nidi di rondine als typisch.",
   "quelle": "https://en.wikipedia.org/wiki/Torta_Tre_Monti ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Sammarinese_cuisine"
  },
- "korrekturen": [
-  {
-   "gericht": "Drei-Berge-Torte",
-   "feld": "herkunft",
-   "alt": "Kommerziell hergestellt wird sie seit 1942 von der Konditorei La Serenissima in San Marino.",
-   "neu": "Kommerziell hergestellt wird sie seit 1942 von der Konditorei La Serenissima in San Marino (Angabe nach der englischen Wikipedia; weitere unabhängige Belege fehlen).",
-   "grund": "Nur zur Vorsicht markieren: Die Jahreszahl 1942 und der Hersteller stehen im Wikipedia-Artikel zur Torte, nicht aber im Übersichtsartikel zur Küche San Marinos; ein zweiter Beleg wurde nicht gefunden. Nicht falsch, aber nur einfach belegt.",
-   "quelle": "https://en.wikipedia.org/wiki/Torta_Tre_Monti ; https://en.wikipedia.org/wiki/Sammarinese_cuisine"
-  }
- ],
+ "korrekturen": [],
  "neue_gerichte": [
   {
    "name": "Schwalbennester",
@@ -33,19 +24,71 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 6, "einheit": "Stk", "zutat": "frische Lasagneplatten (Eiernudelteig, ca. 400 g)"},
-    {"menge": 200, "einheit": "g", "zutat": "gekochter oder geräucherter Schinken in dünnen Scheiben"},
-    {"menge": 150, "einheit": "g", "zutat": "Fontina oder junger Käse in dünnen Scheiben"},
-    {"menge": 300, "einheit": "g", "zutat": "Rinderhack (für das Ragù)"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, fein gehackt"},
-    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 500, "einheit": "g", "zutat": "Tomatenpassata"},
-    {"menge": 40, "einheit": "g", "zutat": "Butter (Béchamel)"},
-    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl (Béchamel)"},
-    {"menge": 500, "einheit": "ml", "zutat": "Vollmilch (Béchamel)"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 80, "einheit": "g", "zutat": "Parmigiano Reggiano, gerieben"}
+    {
+     "menge": 6,
+     "einheit": "Stk",
+     "zutat": "frische Lasagneplatten (Eiernudelteig, ca. 400 g)"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "gekochter oder geräucherter Schinken in dünnen Scheiben"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Fontina oder junger Käse in dünnen Scheiben"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Rinderhack (für das Ragù)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel, fein gehackt"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Tomatenpassata"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter (Béchamel)"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Weizenmehl (Béchamel)"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Vollmilch (Béchamel)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Parmigiano Reggiano, gerieben"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -60,8 +103,14 @@
    "zeit_min": 90,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Sammarinese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"},
-    {"titel": "What's eaten where: San Marino – Cyprus Mail", "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"}
+    {
+     "titel": "Sammarinese cuisine – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+    },
+    {
+     "titel": "What's eaten where: San Marino – Cyprus Mail",
+     "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Ein regionales Festtagsgericht, außerhalb San Marinos und der Romagna kaum bekannt."
@@ -81,17 +130,61 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "getrocknete Borlotti-Bohnen, über Nacht eingeweicht"},
-    {"menge": 300, "einheit": "g", "zutat": "Schweineschwarte (beim Metzger vorbestellen)"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, fein gehackt"},
-    {"menge": 1, "einheit": "Stange", "zutat": "Staudensellerie, fein gehackt"},
-    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch, gehackt"},
-    {"menge": 3, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 300, "einheit": "g", "zutat": "Tomatenpassata"},
-    {"menge": 1, "einheit": "Zweig", "zutat": "Rosmarin"},
-    {"menge": 2, "einheit": "l", "zutat": "Wasser"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Pfeffer"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "getrocknete Borlotti-Bohnen, über Nacht eingeweicht"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Schweineschwarte (beim Metzger vorbestellen)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel, fein gehackt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stange",
+     "zutat": "Staudensellerie, fein gehackt"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, gehackt"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Tomatenpassata"
+    },
+    {
+     "menge": 1,
+     "einheit": "Zweig",
+     "zutat": "Rosmarin"
+    },
+    {
+     "menge": 2,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Pfeffer"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -105,8 +198,14 @@
    "zeit_min": 150,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Sammarinese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"},
-    {"titel": "What's eaten where: San Marino – Cyprus Mail", "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"}
+    {
+     "titel": "Sammarinese cuisine – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+    },
+    {
+     "titel": "What's eaten where: San Marino – Cyprus Mail",
+     "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Ein bäuerliches Wintergericht der Region, außerhalb kaum bekannt."

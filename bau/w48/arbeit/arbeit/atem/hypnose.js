@@ -137,13 +137,13 @@ function spiele(c, T, id, e, M) {
       wd = setTimeout(weiterNach, sch * 2000 + 4000);   // falls „Ende“ nie gemeldet wird (manche Geräte)
     } else wd = setTimeout(weiterNach, sch * 1000 + 1200);   // Lesemodus
   }
-  function zeigeBlatt(h) { blatt.innerHTML = '<div>' + h + '</div>'; blatt.hidden = false; }
+  function zeigeBlatt(h) { blatt.innerHTML = '<div>' + h + '</div>'; blatt.hidden = false; if (c.tippSperre) c.tippSperre(); }   // Prüfung 0.2.5: Doppeltipp auf Pause traf sonst „Beenden“ darunter
   function pause(warum) {
     if (zustand !== 'laeuft') return; vorher = zeit(); zustand = 'pause'; clearTimeout(timer); clearTimeout(wd); nr++; try { if (S) S.cancel(); } catch {} if (motor) motor.stop(0.6); lasseWake();
     zeigeBlatt(`<h2>${warum ? 'Angehalten' : 'Pausiert'}</h2>${warum === 'hidden' ? '<p>Der Bildschirm war aus oder die App im Hintergrund.</p>' : warum === 'stoerung' ? '<p>Das Gerät hat den Ton angehalten (z. B. Anruf oder Mitteilung). „Weiter“ holt ihn zurück.</p>' : ''}<button class="knopf haupt voll" data-k="weiter">Weiter</button><button class="knopf voll" data-k="ende">Beenden</button>`);
     pk.innerHTML = SV(PLAY); pk.setAttribute('aria-label', 'Weiter');
   }
-  function weiter() { if (zustand !== 'pause') return; blatt.hidden = true; zustand = 'laeuft'; seit = performance.now(); if (motor) motor.start(); holeWake(); pk.innerHTML = SV(PAUSE); pk.setAttribute('aria-label', 'Pause'); sprich(i); }   // im Tipp: Satz von vorn
+  function weiter() { if (zustand !== 'pause') return; blatt.hidden = true; if (c.tippSperre) c.tippSperre(); zustand = 'laeuft'; seit = performance.now(); if (motor) motor.start(); holeWake(); pk.innerHTML = SV(PAUSE); pk.setAttribute('aria-label', 'Pause'); sprich(i); }   // im Tipp: Satz von vorn
   function schluss(grund) {
     if (zustand === 'ende') return; const ist = Math.round(zeit()); zustand = 'ende'; clearTimeout(timer); clearTimeout(wd); nr++; try { if (S && grund !== 'fertig') S.cancel(); } catch {} if (motor) motor.stop(grund === 'fertig' ? 4 : 0.6); lasseWake();
     if (ist >= 30) try { sp.eintrag({ t: new Date().toISOString(), technik: 'hyp:' + id, ist_s: ist, plan_s: Math.round(gesamt), ende: grund === 'fertig' ? 'fertig' : 'gestoppt', quelle: 'klang', system: mitStimme }); } catch {}

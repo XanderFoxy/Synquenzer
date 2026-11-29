@@ -1,0 +1,214 @@
+{
+ "unterthema": {
+  "id": "strom",
+  "titel": "Strom und Magnet ohne Steckdose",
+  "beschreibung": "Obst, eine Batterie, ein Magnet und ein Luftballon zeigen, wie Elektrizität funktioniert – nie mit Netzstrom."
+ },
+ "kniffe": [
+  {
+   "id": "ex13",
+   "unterthema": "strom",
+   "titel": "Zitronenbatterie: Der Strom kommt aus dem Zink",
+   "ziel": "Eine Leuchtdiode mit Obst zum Leuchten bringen.",
+   "ueblicher_weg": "Ein Kartoffeluhr-Experimentierset mit Elektroden und Mini-Uhr kaufen.",
+   "kniff": "Verzinkte Schrauben aus dem Baumarkt, Kupferdraht, drei bis vier Zitronen in Reihe und eine rote LED: genau das steckt auch im Set.",
+   "schritte": [
+    "Jede Zitrone auf dem Tisch weich rollen.",
+    "In jede Zitrone eine verzinkte Schraube und daneben, ohne dass sie sich berühren, ein Stück blanken Kupferdraht oder eine Kupfermünze stecken.",
+    "Die Zitronen hintereinander verbinden: Kupfer der ersten an Zink der zweiten, Kupfer der zweiten an Zink der dritten – mit Krokodilklemmen oder abisoliertem Draht.",
+    "Am Ende bleiben ein freies Kupfer (Plus) und ein freies Zink (Minus). Das lange Bein der LED an Plus, das kurze an Minus halten.",
+    "Leuchtet nichts: LED umdrehen, eine Zitrone mehr anschließen und den Raum abdunkeln – das Licht ist schwach."
+   ],
+   "warum": "Zink gibt seine Elektronen viel lieber ab als Kupfer. Im sauren Saft löst sich das Zink langsam auf; die zurückgelassenen Elektronen fließen über den Draht zum Kupfer – das ist der Strom. Eine Zitrone liefert etwa 0,9 Volt und höchstens rund ein Milliampere. Eine LED braucht mehr Spannung, deshalb schaltet man mehrere Zitronen hintereinander. So funktionierte im Jahr 1800 auch Voltas erste Batterie, nur mit Salzwasser statt Zitronensaft.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 3.0,
+    "hinweis": "Vier Zitronen und ein paar verzinkte Schrauben kosten zusammen um 2–3 €, LED und Krokodilklemmen-Kabel einige Euro und halten ewig (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Kartoffeluhr-Sets haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Verzinkte Schrauben",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=verzinkte+Schrauben"
+    },
+    {
+     "was": "Krokodilklemmen-Kabel",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=Krokodilklemmen+Kabel+Set"
+    },
+    {
+     "was": "Rote Leuchtdioden (LED)",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=LED+rot+5mm"
+    }
+   ],
+   "grenzen": "Viel zu schwach für ein Handy oder eine Glühlampe: Eine Zitrone bringt nur rund 0,7 Milliwatt. Die Zitronen nach dem Versuch nicht mehr essen – im Saft hat sich Zink gelöst.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Nur mit Obst, Essig oder Salzwasser und kleinen LEDs arbeiten, nie mit Netzstrom oder Akkus.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Lemon battery",
+     "url": "https://en.wikipedia.org/wiki/Lemon_battery"
+    },
+    {
+     "titel": "Wikipedia (de): Voltasche Säule",
+     "url": "https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": false,
+   "was_stimmt": "Die Energie steckt nicht in der Zitrone, sondern im Zink: Es wird beim Versuch nach und nach verbraucht. Die Zitrone liefert nur den sauren, leitenden Saft. Essig oder Salzwasser im Glas tun dasselbe – Kartoffeln auch.",
+   "beleg_hinweis": "Spannung, Strom und Energiequelle aus der englischen Wikipedia; dass man die Zitronen nicht mehr essen sollte, ist vorsichtiger Rat."
+  },
+  {
+   "id": "ex14",
+   "unterthema": "strom",
+   "titel": "Der einfachste Elektromotor der Welt",
+   "ziel": "Einen Draht sehen, der sich von allein um eine Batterie dreht.",
+   "ueblicher_weg": "Einen Elektromotor-Bausatz kaufen.",
+   "kniff": "Eine AA-Batterie, ein runder Neodym-Magnet unter dem Minuspol und ein gebogener Kupferdraht: schon dreht sich der Draht.",
+   "schritte": [
+    "Einen runden Neodym-Magneten (etwas breiter als die Batterie) flach hinlegen und eine AA-Batterie mit dem Minuspol nach unten daraufstellen.",
+    "Ein Stück blanken Kupferdraht (etwa 20 cm) so biegen, dass er oben in einer kleinen Mulde auf dem Pluspol aufliegt und unten mit beiden Enden locker seitlich am Magneten schleift.",
+    "Draht aufsetzen und loslassen: Er beginnt zu kreisen. Biegung so lange anpassen, bis er rund läuft.",
+    "Nach einer halben Minute abnehmen – Draht und Batterie werden warm."
+   ],
+   "warum": "Der Strom fließt vom Pluspol durch den Draht in den Magneten und zurück zum Minuspol. Wo er dabei quer durch das Magnetfeld fließt, wirkt auf ihn eine seitliche Kraft, die Lorentzkraft. Weil Strom- und Feldrichtung gleich bleiben, schiebt sie den Draht immer weiter im Kreis. Michael Faraday führte dieses Prinzip schon 1821 vor; jeder Elektromotor nutzt dieselbe Kraft, nur geschickter umgeschaltet.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 3.0,
+    "hinweis": "Ein Neodym-Scheibenmagnet und ein Stück Kupferdraht kosten zusammen einige Euro (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt); die Batterie ist meist da. Motor-Bausätze haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Neodym-Scheibenmagnet",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=Neodym+Scheibenmagnet+12mm"
+    },
+    {
+     "was": "Kupferdraht blank",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Kupferdraht+blank+1mm"
+    }
+   ],
+   "grenzen": "Kaum Kraft, nur ein Vorführstück. Der Draht schließt die Batterie praktisch kurz: Sie ist bald leer.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur kurz laufen lassen: Draht und Batterie werden heiß. Nur normale AA-Batterien, nie Lithium-Akkus oder größere Batterien. Neodym-Magnete sind für kleine Kinder lebensgefährlich, wenn sie mehrere verschlucken (Darmverletzung), und quetschen Finger ein.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Homopolarmotor",
+     "url": "https://de.wikipedia.org/wiki/Homopolarmotor"
+    },
+    {
+     "titel": "Wikipedia (en): Homopolar motor",
+     "url": "https://en.wikipedia.org/wiki/Homopolar_motor"
+    },
+    {
+     "titel": "Wikipedia (de): Neodym-Eisen-Bor",
+     "url": "https://de.wikipedia.org/wiki/Neodym-Eisen-Bor"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Prinzip und Magnetgefahr belegt; die Erwärmung beim Kurzschluss ist allgemeines Elektrowissen."
+  },
+  {
+   "id": "ex15",
+   "unterthema": "strom",
+   "titel": "Kompass aus einer Nähnadel",
+   "ziel": "Norden finden, ohne einen Kompass zu besitzen.",
+   "ueblicher_weg": "Einen Kompass kaufen oder die Handy-App öffnen.",
+   "kniff": "Eine Nähnadel mit einem Magneten magnetisieren und auf einem Korkscheibchen in einer Wasserschale schwimmen lassen: Sie dreht sich in Nord-Süd-Richtung.",
+   "schritte": [
+    "Eine Nähnadel 30- bis 50-mal immer in dieselbe Richtung über einen Kühlschrankmagneten streichen.",
+    "Eine dünne Scheibe von einem Korken schneiden (oder ein kleines Blatt nehmen) und die Nadel darauflegen.",
+    "Den Kork in eine Schale mit Wasser setzen, weit weg von Metall und Elektrogeräten.",
+    "Warten, bis die Nadel zur Ruhe kommt: Sie zeigt Nord-Süd. Welche Spitze nach Norden zeigt, einmal mit dem Sonnenstand oder einer Karte prüfen."
+   ],
+   "warum": "Stahl besteht aus winzigen magnetischen Bereichen, sogenannten Weiss-Bezirken, die normalerweise kreuz und quer liegen. Das Streichen richtet viele davon gleich aus – die Nadel wird selbst ein schwacher Magnet. Auf dem Wasser dreht sie sich fast ohne Reibung und folgt dem Magnetfeld der Erde. Solche schwimmenden Nadeln waren im Mittelalter die ersten Kompasse der Seefahrer.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Nadel, Kork und Magnet sind meist im Haus. Kompasse haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Ungenau und störanfällig: Stahl, Lautsprecher und Magnete in der Nähe lenken ab, und die Nadel verliert ihren Magnetismus mit der Zeit. Für Wanderungen einen richtigen Kompass mitnehmen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Die Nadel ist spitz – kleine Kinder nur mit Hilfe.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Kompass",
+     "url": "https://de.wikipedia.org/wiki/Kompass"
+    },
+    {
+     "titel": "Wikipedia (de): Weiss-Bezirk",
+     "url": "https://de.wikipedia.org/wiki/Weiss-Bezirk"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Zahl der Striche ist ein Richtwert."
+  },
+  {
+   "id": "ex16",
+   "unterthema": "strom",
+   "titel": "Wasserstrahl biegen mit dem Luftballon",
+   "ziel": "Einen Wasserstrahl aus der Ferne ablenken – wie Zauberei.",
+   "ueblicher_weg": "Elektrostatik kennen viele nur aus der Schule mit großen Apparaten.",
+   "kniff": "Einen Luftballon an den Haaren oder einem Wollpulli reiben und dicht an einen dünnen Wasserstrahl halten: Der Strahl biegt sich zum Ballon hin.",
+   "schritte": [
+    "Einen Luftballon aufblasen und zuknoten.",
+    "Den Wasserhahn so weit aufdrehen, dass ein dünner, ruhiger Strahl läuft.",
+    "Den Ballon kräftig an trockenen Haaren oder einem Wollpullover reiben.",
+    "Ihn langsam bis auf ein, zwei Zentimeter an den Strahl heranführen, ohne ihn zu berühren: Der Strahl knickt zum Ballon ab."
+   ],
+   "warum": "Beim Reiben gehen Elektronen von den Haaren auf den Ballon über – er ist danach elektrisch geladen. Ein geladener Körper zieht im Wasser die entgegengesetzten Ladungen auf seine Seite, und weil sich ungleiche Ladungen anziehen, wird der ganze Strahl zum Ballon gezogen. Dieselbe Reibungselektrizität lässt Haare zu Berge stehen und den Ballon an der Wand kleben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Ein Luftballon (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Klappt bei trockener Winterluft am besten; bei feuchtem Wetter oder nassem Ballon kaum.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Ballonreste sind für kleine Kinder eine Erstickungsgefahr.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Reibungselektrizität",
+     "url": "https://de.wikipedia.org/wiki/Reibungselektrizit%C3%A4t"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Das Aufladen durch Reiben ist belegt; die Erklärung der Ablenkung ist vereinfachtes Schulwissen."
+  }
+ ]
+}
