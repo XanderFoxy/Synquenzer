@@ -1117,9 +1117,10 @@
   "ausland_zum_vergleich": [
    {
     "land": "USA",
-    "text": "Peacock (seit Juni 2023), außerdem Tubi und Freevee; Shout!-Komplettbox (2023) mit Serie, Zeichentrick und Film.",
+    "text": "Peacock (seit Juni 2023), außerdem Tubi (die englische Wikipedia nennt noch Freevee – den Dienst hat Amazon ab Ende 2024 in Prime Video aufgehen lassen); Shout!-Komplettbox (2023) mit Serie, Zeichentrick und Film.",
     "quellen": [
-     "w_en"
+     "w_en",
+     "freevee_ende"
     ]
    },
    {
@@ -1401,7 +1402,7 @@
   {
    "id": "w_project",
    "titel": "Wikipedia (en): Project: ALF",
-   "url": "https://en.wikipedia.org/wiki/Project:_ALF"
+   "url": "https://en.wikipedia.org/wiki/Project_ALF"
   },
   {
    "id": "w_anim",
@@ -1592,6 +1593,11 @@
    "id": "flix",
    "titel": "FlixPatrol: ALF – Streaming",
    "url": "https://flixpatrol.com/title/alf/streaming/"
+  },
+  {
+   "id": "freevee_ende",
+   "titel": "TechRadar: Amazon Freevee wird eingestellt (Nov. 2024)",
+   "url": "https://www.techradar.com/streaming/amazon-prime-video/amazon-freevee-is-being-shut-down-and-its-all-thanks-to-prime-videos-increasingly-popular-ad-supported-tier"
   }
  ]
 }

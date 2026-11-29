@@ -157,7 +157,7 @@ wo_heute_sehen_kaufen = {
     {"art": "Hörspiele", "anbieter": "Karussell", "text": "2005 vier CDs mit je zwei Folgen; die Kassetten gibt es meist nur gebraucht.", "sicherheit": "belegt (Erscheinen)", "quellen": ["w_de"]},
   ],
   "ausland_zum_vergleich": [
-    {"land": "USA", "text": "Peacock (seit Juni 2023), außerdem Tubi und Freevee; Shout!-Komplettbox (2023) mit Serie, Zeichentrick und Film.", "quellen": ["w_en"]},
+    {"land": "USA", "text": "Peacock (seit Juni 2023), außerdem Tubi (die englische Wikipedia nennt noch Freevee – den Dienst hat Amazon ab Ende 2024 in Prime Video aufgehen lassen); Shout!-Komplettbox (2023) mit Serie, Zeichentrick und Film.", "quellen": ["w_en", "freevee_ende"]},
     {"land": "Kanada", "text": "Alle vier Staffeln bei Amazon Prime.", "quellen": ["w_en"]},
     {"land": "Spanien, Nordeuropa, Portugal, Lateinamerika", "text": "Seit 2021/2022 bei HBO Max (Stand laut Wikipedia).", "quellen": ["w_en"]},
   ],
