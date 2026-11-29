@@ -20,3 +20,9 @@ Ziel: foto/PLAN-GESICHT.md schreiben. Kein Bau, kein git.
 - Hosts ai.google.dev, developers.google.com, blog.google, cdn.jsdelivr.net hier gesperrt (egal für Plan).
 ## Nächster Schritt
 - PLAN-GESICHT.md schreiben (foto/).
+## FERTIG (06:25)
+- Geschrieben: arbeit/foto/PLAN-GESICHT.md (Bausteine B1–B8, WebGL-Entscheidung 5.6, Schutz 6, Leistung 7, Testkriterien 8, Bau-Reihenfolge T1–T6, Offenes 10, Quellen).
+- Downloads nur zur Prüfung: dl-facetask/, dl-tasksvision/, dl-modelcards/, dl-yunet/ (können weg).
+- Kein Code geändert, kein git.
+## Nächster Schritt
+- keiner (Bericht an Hauptsitzung).

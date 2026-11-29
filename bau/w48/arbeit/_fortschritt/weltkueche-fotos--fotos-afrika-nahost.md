@@ -10,3 +10,4 @@ Werkzeug api.py (1 Anfrage/s, 429-Retry, Cache), Artikel-Titel je Gericht zuordn
 - Netz: nur en/de.wikipedia erreichbar (commons + upload.wikimedia gesperrt -> keine Sichtprüfung der Bilder, nur Beschreibung/Kategorien/Bildunterschrift). en-API zeitweise 429 (Retry-After beachten), action=raw klappt.
 - [x] Werkzeug: fotos-an/werkzeug/wapi.py (Cache fotos-an/cache), kandidaten.py (Artikel je Gericht), fotos-an/gerichte.json (100 Gerichte)
 - [~] Schritt 1 läuft: werkzeug/schritt1_raw.py -> fotos-an/schritt1.json (Bilder+Unterschriften je Artikel), Log schritt1.log
+- [x] Schritt 1 fertig: fotos-an/schritt1.json (100 Gerichte). Nächster: schritt2_info.py -> fotos-an/info.json
