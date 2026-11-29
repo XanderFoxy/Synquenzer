@@ -63,6 +63,7 @@ en_t = json.load(open(B + 'en_titel_je_lied.json'))
 L2000 = json.load(open(D + 'charts-2000er-2020er.json'))['lieder']
 nr_von = {(l['titel'], l['interpret']): str(i + 1) for i, l in enumerate(L2000)}
 ID2000 = {l['id']: l for l in L2000}
+AND = {(v['titel'], v['interpret']): v for v in json.load(open(S + 'charts-andere-bau/lieder_verkn.json'))}
 
 lieder = collections.defaultdict(list)
 for l in alle.values():
@@ -78,11 +79,13 @@ for k, L in lieder.items():
     for l in L:
         b = basis.get((l['titel'], l['interpret'])) or {}
         nr = nr_von.get((l['titel'], l['interpret']))
-        if b.get('interpret_link') and b['interpret_link'] not in links_de: links_de.append(b['interpret_link'])
+        a = AND.get((l['titel'], l['interpret'])) or {}
+        for il in [b.get('interpret_link'), a.get('ip_link')]:
+            if il and il not in links_de: links_de.append(il)
         lied.append({'id': l['id'], 'titel': l['titel'], 'jahr': l['jahr'], 'gutschrift': l['interpret'], 'datei': l['_datei'],
                      'chart': l['chart'], 'weitere_charts': l.get('weitere_charts'), 'auswahl': l.get('auswahl'),
                      'video': l.get('video'), 'erstveroeffentlichung': l.get('erstveroeffentlichung'),
-                     'de_t': de_t.get(nr) if nr else None, 'en_t': en_t.get(nr) if nr else None,
+                     'de_t': (de_t.get(nr) if nr else None) or a.get('_de'), 'en_t': (en_t.get(nr) if nr else None) or a.get('_en'),
                      'de_link_lied': b.get('de_link'), 'nr1_ab': b.get('nr1_ab'),
                      'quellen': l.get('quellen'), 'hintergrund': l.get('hintergrund'), 'vorlage': l.get('vorlage')})
     out.append({'name': k, 'auch_als': sorted({l['interpret'] for l in L if l['interpret'] != k}),

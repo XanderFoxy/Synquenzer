@@ -9,3 +9,8 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 
 ## Nächster Schritt
 - Skripte aus steckbriefe-bau/ sichten und für ab 2000 anpassen
+- s1_interpreten.py -> interpreten.json: 411 kanonische Interpreten (erster Archiv-Titel ab 2000, aus allen charts-*.json; KANON-Tabelle für Bandnamen mit &/and; feat./with/vs./presents = Gast; Namen aus kuenstler-bis-1979/1980-1999 ausgeschlossen). Links aus charts-2000er-2020er.json-bau (lieder_basis, de/en_titel_je_lied) + charts-andere-bau/lieder_verkn.json
+- Hilfsmodule kopiert: hole.py (Cache roh/), infobox.py, auswerten_hilfe.py, de_charts.py (Infobox Chartplatzierungen mit Einstiegsdatum + Charttabelle)
+- Netz: de/en Wikipedia action=raw geht (200)
+## Nächster Schritt
+- s2_titel.py (de/en-Artikel je Interpret, Caches disko_de/disko_de2/de_art/en_art aus charts-2000er-2020er.json-bau)
