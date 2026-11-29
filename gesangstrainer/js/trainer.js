@@ -13,6 +13,7 @@ import * as takt from './takt.js'; // als Ganzes: passt auch, wenn das Gerät ku
 const neuerPlan = (ctx) => takt.neuerPlan(ctx);
 import { bewerte, bewerteAtem, gesamt } from './bewertung.js';
 import * as speicher from './speicher.js';
+import { wach } from './wach.js';
 
 const VFARBE = { a: '#ff7f4e', e: '#ffc23e', i: '#33cdd0', o: '#b56cff', u: '#5a98ff', 'ä': '#ffa253', 'ö': '#b9a3cf', 'ü': '#5fd884' };
 const VKL = { a: 'v-a', e: 'v-e', i: 'v-i', o: 'v-o', u: 'v-u', 'ä': 'v-ae', 'ö': 'v-oe', 'ü': 'v-ue' };
@@ -46,7 +47,11 @@ export function sitzung() {
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!SZ.ctx || SZ.ctx.state === 'closed') {
     const c = SZ.ctx = new AC({ latencyHint: 'interactive' });
-    c.addEventListener('statechange', () => { if (c === SZ.ctx && (c.state === 'interrupted' || c.state === 'suspended')) stoere('ton'); });
+    // nur echte Unterbrechungen (Anruf, Mitteilungston) – ein kurzes Umschalten beim Mikrofon-Holen (< 0,3 s) zählt nicht
+    c.addEventListener('statechange', () => {
+      if (c !== SZ.ctx || (c.state !== 'interrupted' && c.state !== 'suspended')) return;
+      setTimeout(() => { if (c === SZ.ctx && c.state !== 'running' && c.state !== 'closed') stoere('ton'); }, 300);
+    });
     if (typeof takt.klickVorbereiten === 'function') takt.klickVorbereiten(c);
   }
   try { const p = SZ.ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* egal */ }
@@ -345,6 +350,7 @@ export function spieler(wurzel, plan, opt = {}) {
     const alt = speicher.hole('trainerPause', null); if (alt && alt.key === PAUSE_KEY) speicher.merke('trainerPause', null);
   }
   function setzeStart(an) {
+    wach('trainer', an); // läuft die Übung, bleibt der Bildschirm an (sonst sperrt das iPhone nach 30 s und sie hält an)
     startIc.replaceChildren(ic(an ? 'stop' : 'play'));
     startK.setAttribute('aria-label', an ? 'Übung anhalten' : pause ? `Übung fortsetzen bei Durchgang ${pause.k + 1}` : 'Übung starten');
     startK.classList.toggle('puls', an);
@@ -355,6 +361,7 @@ export function spieler(wurzel, plan, opt = {}) {
     setzeStart(false); phase('Pausiert');
     vonVornK.hidden = pause.k === 0 && !ergebnisse.some(Boolean); // bei Durchgang 1 ist „Fortsetzen“ schon „von vorn“
     const D = plan.durchgaenge[pause.k];
+    if (D && n > 1) durchText.textContent = `Durchgang ${pause.k + 1}/${n} · ${D.name.length > 26 ? D.name.slice(0, 25) + '…' : D.name}`;
     jetztK.__n = undefined; jetztT.__k = null;
     if (D) jetztT.replaceChildren(h('b', null, `Weiter: ${D.name}`), h('span', { class: 'leise klein' }, 'Tippe auf Fortsetzen.'));
     male();
@@ -368,6 +375,7 @@ export function spieler(wurzel, plan, opt = {}) {
     pause = { k: Math.min(stelleK, plan.durchgaenge.length - 1) };
     if (grund === 'hand' && pause.k === 0 && !ergebnisse.length && !aktiv) pause = null; // noch nichts begonnen: einfach anhalten
     stopp(grund === 'hand');
+    if (grund !== 'hand') mikroAbbauen(); // Mitteilung/Anruf/App-Wechsel: Mikrofon freigeben, beim Fortsetzen frisch holen
     if (pause) { zeigePause(grund); pauseMerken(); }
   }
   const stoerHandler = (grund) => { if (laeuft && aktiv) unterbrechen(grund); }; // nur während ein Durchgang wirklich läuft
@@ -394,6 +402,7 @@ export function spieler(wurzel, plan, opt = {}) {
       micOk = await mikrofon();
       if (nr !== laufNr) return;
       micPunkt.classList.toggle('an', micOk); micPunkt.classList.toggle('aus', !micOk);
+      if (weg()) return; // inzwischen unterbrochen oder angehalten: den Pausen-Hinweis stehen lassen
       if (!micOk) hinweis.textContent = `${SZ.fehler || 'Ohne Mikrofon.'} Die Übung läuft trotzdem im Takt – nur ohne Rückmeldung.`;
       else if (!speicher.hole('kopfhoererGesagt', false)) { hinweis.textContent = 'Tipp: Mit Kopfhörern misst die App genauer – dann kommt die Begleitung nicht ins Mikrofon. Kabel-Kopfhörer sind am pünktlichsten; Bluetooth-Kopfhörer hängen etwas nach, dann wirkt dein Einsatz ein wenig später.'; speicher.merke('kopfhoererGesagt', true); }
     }

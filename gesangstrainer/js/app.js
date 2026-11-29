@@ -4,6 +4,9 @@
 import * as speicher from './speicher.js';
 
 const M = { ph: {}, ton: {}, ue: {}, eg: {} };
+// Bildschirm wach halten, solange Uhr oder Vorspielen laufen (sonst sperrt das iPhone nach 30 s und alles hält an)
+let wachF = null; import('./wach.js').then((m) => { wachF = m.wach; }).catch(() => {});
+const wach = (wer, an) => { try { if (wachF) wachF(wer, an); } catch (e) { /* egal */ } };
 const bereit = Promise.all([
   import('./phonetik.js').then((m) => { M.ph = m; }).catch((e) => console.warn('phonetik.js fehlt', e)),
   import('./ton.js').then((m) => { M.ton = m; }).catch((e) => console.warn('ton.js fehlt', e)),
@@ -1026,7 +1029,7 @@ async function seiteZeile(id, zid, bauZiel = false) {
     const v0 = versatzT();
     const nn = (ein.stufe === 'da' ? noten.map((n) => ({ ...n, vokal: 'a', gleit: '' })) : noten).slice(abIdx).map((n) => ({ ...n, t: n.t - v0 }));
     const r = spieleFolge(nn, { art: ein.art, tempo: ein.tempo, trans: ein.trans });
-    t0 = r.t0; endeZeit = r.ende; spielt = true;
+    t0 = r.t0; endeZeit = r.ende; spielt = true; wach('zeile', true);
     punkte.length = 0;
     playKnopf.replaceChildren(ic('stop')); playKnopf.setAttribute('aria-label', 'Anhalten'); playKnopf.classList.add('puls');
     cancelAnimationFrame(raf); raf = requestAnimationFrame(schleifeAnimation);
@@ -1034,7 +1037,7 @@ async function seiteZeile(id, zid, bauZiel = false) {
   }
   function neuStart() { start(); }
   function stopp() {
-    spielt = false; clearTimeout(wiederTimer); stoppeKlang();
+    spielt = false; clearTimeout(wiederTimer); stoppeKlang(); wach('zeile', false);
     playKnopf.replaceChildren(ic('play')); playKnopf.setAttribute('aria-label', 'Abspielen'); playKnopf.classList.remove('puls');
     schleifeAnimation();
   }
@@ -1065,7 +1068,7 @@ async function seiteZeile(id, zid, bauZiel = false) {
     if (micStop) micStop(); micStop = null; anzeige.style.opacity = '0';
     micKnopf.classList.remove('an'); micKnopf.setAttribute('aria-pressed', 'false');
   }
-  aufraeumen.push(() => { spielt = false; clearTimeout(wiederTimer); cancelAnimationFrame(raf); if (micStop) micStop(); micStop = null; });
+  aufraeumen.push(() => { spielt = false; wach('zeile', false); clearTimeout(wiederTimer); cancelAnimationFrame(raf); if (micStop) micStop(); micStop = null; });
   // Mitteilung/App-Wechsel: Vorspielen sauber anhalten (sonst läuft die Schleife ohne Ton weiter); das Mikrofon verbindet sich selbst neu
   const weg = () => { if (document.visibilityState === 'hidden' && spielt) stopp(); };
   document.addEventListener('visibilitychange', weg); aufraeumen.push(() => document.removeEventListener('visibilitychange', weg));
@@ -1161,7 +1164,7 @@ async function seiteWarmup(id) {
   const ein = Object.assign({ art: 'klavier' }, speicher.hole('warmEin', {}) || {});
   const box = h('div');
   const punkteLeiste = h('div', { class: 'schritt-punkte', 'aria-hidden': 'true' });
-  aufraeumen.push(() => clearInterval(uhrTimer));
+  aufraeumen.push(() => { clearInterval(uhrTimer); wach('uhr', false); });
 
   function notenAus(tonWert, schritt, verschiebung = 0) {
     if (tonWert == null) return [];
@@ -1193,7 +1196,7 @@ async function seiteWarmup(id) {
     });
   }
   function zeigeSchritt() {
-    clearInterval(uhrTimer); laeuft = false; stoppeKlang();
+    clearInterval(uhrTimer); laeuft = false; wach('uhr', false); stoppeKlang();
     const s = schritte[i] || {};
     const u = uebungVon(s.uebung);
     rest = Math.round((Number(s.minuten) || 1) * 60);
@@ -1203,13 +1206,13 @@ async function seiteWarmup(id) {
     const balken = h('i');
     const zb = h('div', { class: 'zeit-balken' }, balken);
     const startKnopf = h('button', { class: 'knopf breit', onclick: () => {
-      if (laeuft) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('play'), 'Weiter laufen lassen'); return; }
+      if (laeuft) { clearInterval(uhrTimer); laeuft = false; wach('uhr', false); startKnopf.replaceChildren(ic('play'), 'Weiter laufen lassen'); return; }
       if (rest === 0) { rest = ges; uhr.textContent = mmss(rest); balken.style.transform = 'scaleX(0)'; } // „Zeit um“ angetippt: noch einmal
-      laeuft = true; startKnopf.replaceChildren(ic('pause'), 'Pause');
+      laeuft = true; wach('uhr', true); startKnopf.replaceChildren(ic('pause'), 'Pause');
       uhrTimer = setInterval(() => {
         if (document.visibilityState === 'hidden') return; // weg von der App: die Uhr wartet
         rest = Math.max(0, rest - 1); uhr.textContent = mmss(rest); balken.style.transform = `scaleX(${1 - rest / ges})`;
-        if (rest === 0) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('haken'), 'Zeit um – noch einmal'); meldung(i < schritte.length - 1 ? 'Gut – weiter zum nächsten Schritt' : 'Warm-up geschafft'); }
+        if (rest === 0) { clearInterval(uhrTimer); laeuft = false; wach('uhr', false); startKnopf.replaceChildren(ic('haken'), 'Zeit um – noch einmal'); meldung(i < schritte.length - 1 ? 'Gut – weiter zum nächsten Schritt' : 'Warm-up geschafft'); }
       }, 1000);
     } }, ic('uhr'), 'Zeit starten');
     const starts = s.ton && Array.isArray(s.ton.starts) && s.ton.starts.length > 1 ? s.ton.starts : null;
