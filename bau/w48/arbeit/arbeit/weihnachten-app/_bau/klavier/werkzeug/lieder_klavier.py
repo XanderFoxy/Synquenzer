@@ -180,8 +180,8 @@ L(id='jingle-bells', titel='Jingle Bells – Refrain (leichte Klavierfassung)',
   melodie_url=WIKI_EN + 'Jingle_Bells',
   quinten=1, takt=(4, 4), metronom=('quarter', False, 120), tempo_viertel=120, schwierigkeit='leicht',
   bezug="c''",
-  ly="b4 b b2 b4 b b2 b4 d g4. a8 b1 c4 c c4. c8 c4 b b b8 b b4 a a b a2 d "
-     "b4 b b2 b4 b b2 b4 d g4. a8 b1 c4 c c4. c8 c4 b b b8 b d4 d c a g1",
+  ly="b4 b b2 b4 b b2 b4 d g,4. a8 b1 c4 c c4. c8 c4 b b b8 b b4 a a b a2 d "
+     "b4 b b2 b4 b b2 b4 d g,4. a8 b1 c4 c c4. c8 c4 b b b8 b d4 d c a g1",
   text='Jin -- gle bells, jin -- gle bells, jin -- gle all the way! Oh what fun it is to ride in a one -- horse o -- pen sleigh, hey! '
        'Jin -- gle bells, jin -- gle bells, jin -- gle all the way! Oh what fun it is to ride in a one -- horse o -- pen sleigh!',
   akkorde='G | G | G | G | C | C:4 G:12 | A7 | D7 | G | G | G | G | C | C:4 G:12 | D7 | G')

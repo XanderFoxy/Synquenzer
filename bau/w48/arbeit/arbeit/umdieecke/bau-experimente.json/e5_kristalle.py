@@ -39,7 +39,7 @@ k.append(K("ex18", UT, "Kandis am Holzspieß",
  "Dauert ein bis zwei Wochen; manchmal kristallisiert der Sirup stattdessen am Boden. Das Glas klebt danach, mit heißem Wasser löst sich alles wieder.",
  "vorsicht",
  "Heißer Zuckersirup klebt auf der Haut und verbrennt stark. Kochen und Eingießen übernimmt ein Erwachsener; Kinder erst an das abgekühlte Glas.",
- [wp("Kandiszucker"), wp("Rock candy", "en")],
+ [wp("Kandis"), wp("Rock candy", "en")],
  erwachsene=True,
  beleg_hinweis="Mengenverhältnis ist ein Richtwert; Prinzip und Dauer (sechs bis sieben Tage) aus der englischen Wikipedia."))
 
