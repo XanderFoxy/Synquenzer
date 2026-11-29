@@ -54,3 +54,11 @@
 - Hot Octopuss Pulse Solo Lux: eBay.de 125,95 €, MediaMarkt CH 108,95 CHF; Essential bei Saturn.de gelistet.
 - We-Vibe Vector+: ceneje.si 146,90 €; Douglas.de führt "We-Vibe Vibrator Prostata Stimulator".
 - Tenga Spinner: shop-apotheke 25,03 € (Brick), eBay 27,46 € (Tetra); Saturn listet Spinner Shell/Brick/Beads.
+## WICHTIG Warentest 11/2025 / Test-Achats (Partnertest, April 2025)
+- Getestete Männer-Masturbatoren (Test-Achats-Liste): Fleshlight Pink Lady STU, Svakom Sam Neo 2 Pro, Lelo F1S (V2 laut Test-Achats) (+ Durex Slide & Ride bei Warentest, Sieger 1,6).
+- "Lovense, Lelo, Svakom, Fleshlight: Sicherheitsmängel -> Note unzureichend"; Fleshlight Nonylphenol im pinken Teil (REACH-konform). 3 App-Toys senden Nutzungsdaten, Geräte-/Nutzer-IDs, IP (VKI). Rat: ohne App nutzen.
+- => Svakom Sam Neo 2 Pro NICHT als Gral; Lelo F1S V3 nur mit Hinweis (Vorgänger schlecht bewertet).
+- Quellen: https://www.test-achats.be/sante/sante-au-quotidien/bien-etre/news/test-sextoys ; https://www.vienna.at/vki-test-diese-sextoys-gefaehrden-deine-gesundheit-und-privatsphaere/9936719 ; https://www.test.de/presse/pressemitteilungen/Sextoys-Bei-sensiblen-Daten-hoert-der-Spass-auf-6254764-0/
+## Penis-Vibrator schlaff
+- Satisfyer Men Heat Vibration: breite Öffnung, auch nicht erigiert (Galaxus). Men Vibration+ (App) shop-apotheke 59,56 €; Men Vibration eBay ~48 €.
+- Le Wand Rechargeable: shop-apotheke 149,99 € (Pearl White), medizinfuchs 143,61 €; 20 Modi/10 Stufen. Europe Magic Wand (Netz) ~100 € (testberichte.de 102,44 €).

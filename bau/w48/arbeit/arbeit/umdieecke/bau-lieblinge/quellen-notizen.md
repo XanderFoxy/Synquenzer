@@ -14,3 +14,14 @@
 - BfR: Kern 70 °C mind. 2 min; nicht waschen; getrennte Bretter https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-infektionen-mit-campylobacter.pdf
 ## Wings Backpulver
 - Backpulver (nicht Natron) hebt pH, CO2-Bläschen -> knusprig https://americastestkitchen.com/articles/3717-baking-powder-the-secret-weapon-for-crispy-chicken-skin
+## Bubble Tea
+- BfR Stellungnahme 031/2012: Aspirationsgefahr Kinder bis 4 J., Strohhalm verstärkt https://www.bfr.bund.de/cm/343/trendgetraenk-bubble-tea-kann-fuer-kleinkinder-ein-gesundheitsrisiko-bergen.pdf ; FAQ https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-trendgetraenk-bubble-tea/
+- VZ: 300–500 kcal/Becher, Zucker, Koffein https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/bubble-tea-suessigkeit-mit-koffein-und-kalorien-75611
+- Preis Laden-Becher: kein belastbarer Wert gefunden; Kühlregal 450 ml 1,99–2,99 € (supermarktcheck 05/2026) -> Shop ~5 € als Schätzung markieren
+## Kino-Popcorn
+- Kinos: raffiniertes Kokosöl + sehr feines gefärbtes Butteraroma-Salz (Flavacol = Markenname, NICHT in App nennen) ins Öl; Topping meist Öl+Aroma+Beta-Carotin, keine Butter https://www.mentalfloss.com/food/why-movie-theater-popcorn-tastes-better ; https://www.tastingtable.com/1230523/does-movie-theater-popcorn-use-real-butter ; Datenblatt https://www.venturafoods.com/wp-content/uploads/2022/01/NEW_LouAna-Coconut-Oil-Web-.pdf
+- Kinosnacks teuer; kein Durchschnittspreis gefunden -> null oder Schätzung markiert. Mitbringen: kein Gesetz, Hausrecht https://www.kino.de/film/eigene-snacks-im-kino-was-wirklich-erlaubt-ist--01M11S3PFBYHDEJFXQKX35MYNP
+## Churros
+- Platzen: eingeschlossene Luft/Dampf; Sterntülle -> Dampf entweicht; Öl nicht zu heiß; hoher Topf https://www.distractify.com/p/why-do-churros-explode ; https://blog.thermoworks.com/how-to-make-churros/ ; https://mashed.com/1421124/key-homemade-churro-star-piping-tip
+## Döner-Preis
+- YouGov 2025 Ø 7,11 € (2021: 4,85 €); doener.io Mai 2026 7,50 €; GastroRocket Juni 2026 8,50 €; Lieferando Index 2025 8,03 € https://ms-aktuell.de/welt/doenerpreise-deutschland-18-10-2026/ ; https://www.zdfheute.de/panorama/doener-fastfood-preisanstieg-100.html

@@ -21,3 +21,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - auswerten.py -> fakten.json (Infobox en/de, DE-/US-Peak, offizielles Video aus "External music video", Alben-Listen listen/alb_en.txt/alb_de.txt)
 - ACHTUNG: alter Hintergrundprozess schrieb parallel art/en.json – laufen lassen, danach batch_hole erneut (überspringt Vorhandenes)
 - alben.py (Album-Infoboxen -> alb_fakten.json, braucht art/alb_en.json/alb_de.json), auswerten_hilfe.py, baue_json.py (Endausgabe; optional hand.json = Handkorrekturen je nr, disko.json = Diskografie-Funde) geschrieben; Probelauf ok
+- art/en2.json (214) + art/de2.json (47) fertig. finde_artikel abgebrochen (429 -> falsche Leertreffer); neu: suche2.py (speichert Fehler nicht) -> such/treffer_roh.json
+- auswerten.py: Charts nur aus dem Abschnitt der passenden Fassung (mehrere Infoboxen), Bubbling-Under raus; baue_json: DE-Höchstplatz nur bei Übereinstimmung

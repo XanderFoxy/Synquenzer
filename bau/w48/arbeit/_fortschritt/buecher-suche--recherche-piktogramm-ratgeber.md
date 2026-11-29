@@ -18,3 +18,10 @@
 - Comic Collection Egmont 2016 "Das schlaue Buch – Die Geheimnisse des Faehnlein Fieselschweif" ISBN 978-3-7704-3869-3 (nur Comics)
 - Dangerous Book for Boys dt.: cbj 2007, ISBN 978-3-570-13361-3 (penguin.de)
 - Naechster Schritt: duckipedia + Unipart-Reihe pruefen, dann JSON.
+
+## Funde (Stand 3) – de.wikipedia "Micky Maus (Zeitschrift)" (Rohtext scratchpad/wp_buch/mm.txt, Abschnitt Sammelkarten)
+- Sammelkarten "Das schlaue Buch" 1. Serie 27/1994–24/1996; "Das schlaue Buch – Survival" 2. Serie 24/1997–5/1998 mit eigenem Sammelordner; "Das schlaue Buch 2000" 12–28/2000 (Ausschneideseiten); "Das neue schlaue Buch" 18/2001–31/2001 (Karteikarten, Sammelordner). Ausserdem "Detektive – Das Handbuch" 12–23/1998. KIOSK. Top-Kandidat.
+- Worst-Case: en.wiki: Original 1999 Chronicle Books, Illustrator Brenda Brown (PW-Review). Dt. arsEdition 2020; Ullstein-TB 2002 ISBN 978-3-548-36310-3 (Titel unbestaetigt, Quelle cede.ch id=4725255).
+- Moses Verlag 2013 "The Boys' Book" (Lecreux/Gallais) ISBN 9783897777279.
+- WebFetch: fast alle Hosts blockiert (DDB, duckipedia, lovelybooks). Nur WebSearch + curl wikipedia.
+- Naechster Schritt: Meyers Wie funktioniert das, Was ist was, Yps; dann JSON schreiben.
