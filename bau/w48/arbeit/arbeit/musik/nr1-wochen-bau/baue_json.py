@@ -1,6 +1,6 @@
 import json, re, datetime, calendar, sys, os
 sys.path.insert(0, '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/nr1-wochen-bau')
-from parse_us import song, clean as en_clean
+from parse_us import song, songs, clean as en_clean
 B = '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/nr1-wochen-bau/'
 ZIEL = '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/daten/nr1-wochen-1950-1979.json'
 D = datetime.date; T = datetime.timedelta
@@ -145,6 +145,7 @@ out = dict(
         'Früher wurden oft mehrere Fassungen desselben Liedes gemeinsam gezählt; die Hauptfassung steht in „interpret“, die übrigen in „weitere_fassungen“.',
         '„erste_woche_auf_1“: true = erste Ausgabe, in der dieses Lied in dieser Fassung auf Platz 1 stand; false = es war schon vorher Nummer eins (Rückkehr oder Fortsetzung).',
         'USA vor dem 4. August 1958: Billboard hatte mehrere gleichrangige Listen. Hauptliste hier ist „Best Sellers in Stores“ (Plattenverkauf im Handel); die Nummer eins der anderen Listen steht in „weitere_listen“. Ab 4. August 1958 gilt die Hot 100. Am 29. April 1957 wechselte Billboard den Erscheinungstag von Samstag auf Montag (daher 9 statt 7 Tage Abstand, keine Lücke).',
+        'USA: Steht „geteilt_mit“ dabei, meldete Billboard in dieser Woche einen Gleichstand auf Platz 1 der Hauptliste.',
         'Großbritannien: Die erste Liste erschien am 14. November 1952 im New Musical Express. In vier Wochen teilten sich zwei Titel Platz 1 (Feld „geteilt_mit“). Wochendaten wie in der Wikipedia-Liste; ältere Quellen nennen teils um einen Tag verschobene Wochentage.',
         'Quellen: Wikipedia-Jahreslisten (de.wikipedia.org für Deutschland, en.wikipedia.org für USA/UK); diese stützen sich auf die Musikmarkt-/Media-Control-Daten, Billboard-Ausgaben bzw. die Official Charts Company. Das offizielle deutsche Chart-Archiv (offiziellecharts.de) war aus der Recherche-Umgebung nicht erreichbar und wurde nicht live geprüft.'],
     geschichte=geschichte,

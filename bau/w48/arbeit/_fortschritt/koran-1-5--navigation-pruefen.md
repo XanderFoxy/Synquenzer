@@ -8,3 +8,9 @@
 - [ ] 3 Plan navigation-plan.md
 - [ ] 4 Bericht
 Nächster Schritt: Testskript schreiben
+- [x] 2a nav-test.cjs gelaufen (beide Formate, keine Konsolenfehler), Ergebnis: _nav_test/nav-ergebnis.json, Bilder nav-bilder/ (23 je Format)
+  Messwerte: Scroll-Rückkehr exakt (Dossier 4745=4745, Suche 1761=1761, Start ±6px, Themenliste quer 914 statt 1006);
+  Vers-Chip im Dossier -> KEINE Pille; vref -> Pille "Zurück zu Das Schwein"; Wischen ok; Dossier 40,6 Bildschirme hoch (quer 48,8);
+  Schwein-Karte Nr. 11/21, 2,2 Bildschirme tief; Start ohne Link zu Themen; Suche Tiergott/Tiergötter/verteufelt = 0 Treffer;
+  quer im Vers nur 1 Vers sichtbar (kein Nachbarvers).
+Nächster Schritt: Bilder ansehen, Zusatztest abN-Rückkehr, dann Plan

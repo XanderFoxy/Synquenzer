@@ -7,6 +7,7 @@
   "Früher wurden oft mehrere Fassungen desselben Liedes gemeinsam gezählt; die Hauptfassung steht in „interpret“, die übrigen in „weitere_fassungen“.",
   "„erste_woche_auf_1“: true = erste Ausgabe, in der dieses Lied in dieser Fassung auf Platz 1 stand; false = es war schon vorher Nummer eins (Rückkehr oder Fortsetzung).",
   "USA vor dem 4. August 1958: Billboard hatte mehrere gleichrangige Listen. Hauptliste hier ist „Best Sellers in Stores“ (Plattenverkauf im Handel); die Nummer eins der anderen Listen steht in „weitere_listen“. Ab 4. August 1958 gilt die Hot 100. Am 29. April 1957 wechselte Billboard den Erscheinungstag von Samstag auf Montag (daher 9 statt 7 Tage Abstand, keine Lücke).",
+  "USA: Steht „geteilt_mit“ dabei, meldete Billboard in dieser Woche einen Gleichstand auf Platz 1 der Hauptliste.",
   "Großbritannien: Die erste Liste erschien am 14. November 1952 im New Musical Express. In vier Wochen teilten sich zwei Titel Platz 1 (Feld „geteilt_mit“). Wochendaten wie in der Wikipedia-Liste; ältere Quellen nennen teils um einen Tag verschobene Wochentage.",
   "Quellen: Wikipedia-Jahreslisten (de.wikipedia.org für Deutschland, en.wikipedia.org für USA/UK); diese stützen sich auf die Musikmarkt-/Media-Control-Daten, Billboard-Ausgaben bzw. die Official Charts Company. Das offizielle deutsche Chart-Archiv (offiziellecharts.de) war aus der Recherche-Umgebung nicht erreichbar und wurde nicht live geprüft."
  ],
@@ -2614,7 +2615,7 @@
    "erste_woche_auf_1": false,
    "liste": "Musikmarkt (Hitparade)",
    "quelle": "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1969)",
-   "hinweis_datum": "Lauf in der Quelle 1969-08-01–1969-08-30 (Tippfehler/Teilzeitraum), der Ausgabe zugeordnet"
+   "hinweis_datum": "In der Quelle steht der Lauf als 1969-08-01 bis 1969-08-30; der fehlende Tag zur Nachbar-Ausgabe ist offenbar ein Tippfehler, kein anderer Titel kommt infrage."
   },
   {
    "woche_ab": "1969-09-01",
@@ -2985,7 +2986,7 @@
    "erste_woche_auf_1": true,
    "liste": "Musikmarkt (Hitparade)",
    "quelle": "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1971)",
-   "hinweis_datum": "Lauf in der Quelle 1971-02-02–1971-04-11 (Tippfehler/Teilzeitraum), der Ausgabe zugeordnet"
+   "hinweis_datum": "In der Quelle steht der Lauf als 1971-02-02 bis 1971-04-11; der fehlende Tag zur Nachbar-Ausgabe ist offenbar ein Tippfehler, kein anderer Titel kommt infrage."
   },
   {
    "woche_ab": "1971-02-08",
@@ -9011,7 +9012,7 @@
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1952",
    "weitere_listen": {
-    "Most Played by Jockeys": "Cry – Johnnie Ray with The Four Lads<hr>\"(It's No) Sin\"<br>Eddy Howard and His Orchestra",
+    "Most Played by Jockeys": "Cry – Johnnie Ray with The Four Lads | gleichauf mit: (It's No) Sin – Eddy Howard and His Orchestra",
     "Most Played in Jukeboxes": "Slow Poke – Pee Wee King and His Golden West Cowboys with Redd Stewart",
     "Honor Roll of Hits": "(It's No) Sin"
    }
@@ -9292,10 +9293,15 @@
   {
    "woche_ab": "1952-06-07",
    "titel": "Blue Tango",
-   "interpret": "Leroy Anderson \"Pops\" Concert Orchestra<hr>\"Here in My Heart\"<br>Al Martino with Orchestra under the direction of Monty Kelly",
+   "interpret": "Leroy Anderson \"Pops\" Concert Orchestra",
    "erste_woche_auf_1": false,
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1952",
+   "geteilt_mit": {
+    "titel": "Here in My Heart",
+    "interpret": "Al Martino with Orchestra under the direction of Monty Kelly",
+    "erste_woche_auf_1": true
+   },
    "weitere_listen": {
     "Most Played by Jockeys": "Kiss of Fire – Georgia Gibbs with Orchestra conducted by Glenn Osser",
     "Most Played in Jukeboxes": "Wheel of Fortune – Kay Starr with Orchestra Conducted by Harold Mooney",
@@ -9319,7 +9325,7 @@
    "woche_ab": "1952-06-21",
    "titel": "Here in My Heart",
    "interpret": "Al Martino with Orchestra under the direction of Monty Kelly",
-   "erste_woche_auf_1": true,
+   "erste_woche_auf_1": false,
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1952",
    "weitere_listen": {
@@ -9617,10 +9623,15 @@
   {
    "woche_ab": "1952-11-29",
    "titel": "It's in the Book (Parts 1 & 2)",
-   "interpret": "Johnny Standley with Horace Heidt and His Magical Knights<hr>\"Why Don't You Believe Me\"<br>Joni James with Orchestra conducted by Lew Douglas",
+   "interpret": "Johnny Standley with Horace Heidt and His Magical Knights",
    "erste_woche_auf_1": false,
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1952",
+   "geteilt_mit": {
+    "titel": "Why Don't You Believe Me",
+    "interpret": "Joni James with Orchestra conducted by Lew Douglas",
+    "erste_woche_auf_1": true
+   },
    "weitere_listen": {
     "Most Played by Jockeys": "You Belong to Me – Jo Stafford with Paul Weston and his Orchestra",
     "Most Played in Jukeboxes": "I Went to Your Wedding – Patti Page with Orchestra Conducted by Jack Rael",
@@ -9631,7 +9642,7 @@
    "woche_ab": "1952-12-06",
    "titel": "Why Don't You Believe Me",
    "interpret": "Joni James with Orchestra conducted by Lee Douglas",
-   "erste_woche_auf_1": true,
+   "erste_woche_auf_1": false,
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1952",
    "weitere_listen": {
@@ -10233,7 +10244,7 @@
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1953",
    "weitere_listen": {
-    "Most Played by Jockeys": "St. George and the Dragonet – <sup>Stan Freberg</sup>",
+    "Most Played by Jockeys": "St. George and the Dragonet – Stan Freberg",
     "Most Played in Jukeboxes": "You, You, You – The Ames Brothers with Hugo Winterhalter and his Orchestra",
     "Honor Roll of Hits": "You, You, You"
    }
@@ -11837,7 +11848,7 @@
     "Most Played by Jockeys": "The Great Pretender – The Platters",
     "Most Played in Jukeboxes": "The Great Pretender – The Platters",
     "Honor Roll of Hits": "Rock and Roll Waltz",
-    "Top 100": "The Great Pretender – The Platters<hr>\"Rock and Roll Waltz\"<br>Kay Starr with Hugo Winterhalter's Orchestra and Chorus"
+    "Top 100": "The Great Pretender – The Platters | gleichauf mit: Rock and Roll Waltz – Kay Starr with Hugo Winterhalter's Orchestra and Chorus"
    }
   },
   {
@@ -12061,7 +12072,7 @@
     "Most Played by Jockeys": "Moonglow and Theme from Picnic – Morris Stoloff",
     "Most Played in Jukeboxes": "Heartbreak Hotel – Elvis Presley",
     "Honor Roll of Hits": "Moonglow and Theme from Picnic",
-    "Top 100": "Heartbreak Hotel – Elvis Presley<hr>\"The Wayward Wind\"<br>Gogi Grant with Orchestra Under Direction of Buddy Bregman"
+    "Top 100": "Heartbreak Hotel – Elvis Presley | gleichauf mit: The Wayward Wind – Gogi Grant with Orchestra Under Direction of Buddy Bregman"
    }
   },
   {
@@ -12243,7 +12254,7 @@
     "Most Played by Jockeys": "Don't Be Cruel – Elvis Presley",
     "Most Played in Jukeboxes": "Hound Dog / Don't Be Cruel – Elvis Presley",
     "Honor Roll of Hits": "My Prayer",
-    "Top 100": "My Prayer – The Platters<hr>\"Don't Be Cruel\"<br>Elvis Presley"
+    "Top 100": "My Prayer – The Platters | gleichauf mit: Don't Be Cruel – Elvis Presley"
    }
   },
   {
@@ -12369,7 +12380,7 @@
     "Most Played by Jockeys": "Love Me Tender – Elvis Presley",
     "Most Played in Jukeboxes": "Green Door – Jim Lowe with The High Fives",
     "Honor Roll of Hits": "Love Me Tender",
-    "Top 100": "Green Door – Jim Lowe with The High Fives<hr>\"Love Me Tender\"<br>Elvis Presley"
+    "Top 100": "Green Door – Jim Lowe with The High Fives | gleichauf mit: Love Me Tender – Elvis Presley"
    }
   },
   {
@@ -12439,7 +12450,7 @@
     "Most Played by Jockeys": "Singing the Blues – Guy Mitchell with Ray Conniff & his Orchestra",
     "Most Played in Jukeboxes": "Singing the Blues – Guy Mitchell with Ray Conniff & his Orchestra",
     "Honor Roll of Hits": "Singing the Blues",
-    "Top 100": "Singing the Blues – Guy Mitchell with Ray Conniff & his Orchestra<hr>\"Love Me Tender\"<br>Elvis Presley"
+    "Top 100": "Singing the Blues – Guy Mitchell with Ray Conniff & his Orchestra | gleichauf mit: Love Me Tender – Elvis Presley"
    }
   },
   {
@@ -12677,7 +12688,7 @@
     "Most Played by Jockeys": "Round and Round – Perry Como with Mitchell Ayres Orchestra and the Ray Charles Singers",
     "Most Played in Jukeboxes": "Butterfly – Charlie Gracie with Orchestra and Chorus Under Direction of Bernie Lowe",
     "Honor Roll of Hits": "Butterfly",
-    "Top 100": "All Shook Up – Elvis Presley with The Jordanaires<hr>\"Round and Round\"<br>Perry Como with Mitchell Ayres Orchestra and the Ray Charles Singers"
+    "Top 100": "All Shook Up – Elvis Presley with The Jordanaires | gleichauf mit: Round and Round – Perry Como with Mitchell Ayres Orchestra and the Ray Charles Singers"
    }
   },
   {
@@ -13062,7 +13073,7 @@
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1957",
    "weitere_listen": {
     "Most Played by Jockeys": "Wake Up Little Susie – The Everly Brothers",
-    "Honor Roll of Hits": "Jailhouse Rock\"<hr>\"Wake Up Little Susie",
+    "Honor Roll of Hits": "Jailhouse Rock | gleichauf mit: Wake Up Little Susie",
     "Top 100": "Jailhouse Rock – Elvis Presley"
    }
   },
@@ -13128,7 +13139,7 @@
    "weitere_listen": {
     "Most Played by Jockeys": "You Send Me – Sam Cooke with Bumps Blackwell Orchestra",
     "Honor Roll of Hits": "You Send Me",
-    "Top 100": "Jailhouse Rock – Elvis Presley<hr>\"You Send Me\"<br>Sam Cooke with Bumps Blackwell Orchestra"
+    "Top 100": "Jailhouse Rock – Elvis Presley | gleichauf mit: You Send Me – Sam Cooke with Bumps Blackwell Orchestra"
    }
   },
   {
@@ -13478,7 +13489,7 @@
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1958",
    "weitere_listen": {
     "Most Played by Jockeys": "All I Have To Do Is Dream – The Everly Brothers",
-    "Honor Roll of Hits": "The Purple People Eater – <sup>Sheb Wooley</sup>",
+    "Honor Roll of Hits": "The Purple People Eater – Sheb Wooley",
     "Top 100": "The Purple People Eater – Sheb Wooley"
    }
   },
@@ -13490,8 +13501,8 @@
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1958",
    "weitere_listen": {
-    "Most Played by Jockeys": "The Purple People Eater – <sup>Sheb Wooley</sup>",
-    "Honor Roll of Hits": "The Purple People Eater – <sup>Sheb Wooley</sup>",
+    "Most Played by Jockeys": "The Purple People Eater – Sheb Wooley",
+    "Honor Roll of Hits": "The Purple People Eater – Sheb Wooley",
     "Top 100": "The Purple People Eater – Sheb Wooley"
    }
   },
@@ -13503,8 +13514,8 @@
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1958",
    "weitere_listen": {
-    "Most Played by Jockeys": "The Purple People Eater – <sup>Sheb Wooley</sup>",
-    "Honor Roll of Hits": "The Purple People Eater – <sup>Sheb Wooley</sup>",
+    "Most Played by Jockeys": "The Purple People Eater – Sheb Wooley",
+    "Honor Roll of Hits": "The Purple People Eater – Sheb Wooley",
     "Top 100": "The Purple People Eater – Sheb Wooley"
    }
   },
@@ -13516,8 +13527,8 @@
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1958",
    "weitere_listen": {
-    "Most Played by Jockeys": "The Purple People Eater – <sup>Sheb Wooley</sup>",
-    "Honor Roll of Hits": "The Purple People Eater – <sup>Sheb Wooley</sup>",
+    "Most Played by Jockeys": "The Purple People Eater – Sheb Wooley",
+    "Honor Roll of Hits": "The Purple People Eater – Sheb Wooley",
     "Top 100": "The Purple People Eater – Sheb Wooley"
    }
   },
@@ -13529,8 +13540,8 @@
    "liste": "Billboard Best Sellers in Stores",
    "quelle": "https://en.wikipedia.org/wiki/List_of_Billboard_number-one_singles_of_1958",
    "weitere_listen": {
-    "Most Played by Jockeys": "The Purple People Eater – <sup>Sheb Wooley</sup>",
-    "Honor Roll of Hits": "The Purple People Eater – <sup>Sheb Wooley</sup>",
+    "Most Played by Jockeys": "The Purple People Eater – Sheb Wooley",
+    "Honor Roll of Hits": "The Purple People Eater – Sheb Wooley",
     "Top 100": "The Purple People Eater – Sheb Wooley"
    }
   },
@@ -17219,7 +17230,7 @@
   "de_luecken": 1,
   "de_verschiedene_nr1": 228,
   "us_wochen": 522,
-  "us_verschiedene_nr1": 123,
+  "us_verschiedene_nr1": 121,
   "uk_wochen": 372,
   "uk_geteilte_wochen": 4,
   "uk_verschiedene_nr1": 94

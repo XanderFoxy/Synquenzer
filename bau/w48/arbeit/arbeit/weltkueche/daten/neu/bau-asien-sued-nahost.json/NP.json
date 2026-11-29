@@ -1,0 +1,62 @@
+{
+"land": "Nepal", "iso2": "NP",
+"referenz": {
+ "name_des_gerichts": "Dal Bhat (Linsen mit Reis)",
+ "schon_vorhanden": true,
+ "warum": "Dal Bhat mit Gemüse und Achar ist in Nepal die tägliche Hauptmahlzeit, oft zweimal am Tag, und gilt im In- und Ausland als das typische nepalesische Essen. Ehrlich zum Streit: Einige Quellen nennen stattdessen Dhido mit Gundruk (fermentiertem Blattgemüse) als Nationalgericht, weil es die ältere Kost der Berggebiete ist; Dhido wird deshalb hier ergänzt.",
+ "quelle": ["Dal bhat – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dal_bhat", "Nepalese cuisine – Wikipedia (englisch): Dhido als Nationalgericht genannt|https://en.wikipedia.org/wiki/Nepalese_cuisine"]
+},
+"korrekturen": [
+ {"gericht": "Momo (nepalesische Teigtaschen)", "feld": "kurz", "alt": "(kein Hinweis auf den internationalen Namen)", "neu": "Satz ergänzen: „Auf Speisekarten außerhalb Nepals oft „Momos“ oder „Himalaya-Dumplings“.“", "grund": "Namens-Beinote für die gängige Bezeichnung im Ausland.", "quelle": "https://en.wikipedia.org/wiki/Momo_(food)"}
+],
+"neue_gerichte": [
+ {
+  "name": "Dhido (fester Brei aus Buchweizen oder Hirse)",
+  "original": "Ḍhĩḍo (ढिंडो)",
+  "kurz": "Ein fester, glatter Brei aus Buchweizen-, Hirse- oder Maismehl, mit den Fingern gegessen, dazu Linsen, Gemüse und säuerliches Gundruk – die alte Bergkost Nepals.",
+  "herkunft": "Dhido entsteht, indem man Mehl nach und nach in kochendes Wasser rührt, bis ein steifer Brei entsteht; der Vorgang heißt „maskaaune“. In den Berggebieten Nepals, wo Reis kaum wächst, war Dhido aus Buchweizen oder Hirse lange das Grundnahrungsmittel. Es galt in den Städten früher als ärmliches Essen; seit es auf Restaurantkarten steht und heimische Getreide neu geschätzt werden, ist sein Ansehen gestiegen. Einige Quellen bezeichnen es als Nationalgericht Nepals. Typisch dazu ist Gundruk, fermentiertes und getrocknetes Blattgemüse, als Suppe oder Achar.",
+  "urrezept": "Wasser wird zum Kochen gebracht, das Mehl wird in kleinen Portionen eingestreut und mit einem flachen Holzstab kräftig gerührt, bis die Masse fest und glatt ist. Mit etwas Ghee wird es zu Dal, Gemüsecurry und Gundruk-Suppe gegessen.",
+  "heute": "In Kathmandu servieren Lokale der Thakali-Küche Dhido-Sets mit Dal, Gemüse und Fleisch. Statt selbst fermentiertem Gundruk gibt es getrocknetes Gundruk zu kaufen.",
+  "echt_tipps": ["Das Mehl langsam einstreuen und ohne Pause rühren, dann bildet es keine Klumpen", "Buchweizen- oder Hirsemehl schmeckt am ursprünglichsten; Maismehl ist milder", "Mit einem Klecks Ghee servieren", "Mit den Fingern kleine Bissen abzupfen und in Dal oder Suppe tauchen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|l|Wasser", "250|g|Buchweizenmehl (oder Hirse- oder Maismehl)", "1|TL|Salz", "2|EL|Ghee", "50|g|getrocknetes Gundruk (fermentiertes Blattgemüse, nach Wunsch)", "1|Stück|Tomate, gehackt", "1|Stück|kleine Zwiebel, gehackt", "1|Stück|grüne Chili", "1|Prise|Kurkuma", "1|Prise|Salz (Suppe)"],
+  "portionen": 4,
+  "schritte": [
+   "Für die Gundruk-Suppe getrocknetes Gundruk 10 Minuten in Wasser einweichen und ausdrücken. Zwiebel in 1 EL Ghee anbraten, Gundruk, Tomate, Chili und Kurkuma zugeben, mit 600 ml Wasser 15 Minuten köcheln und salzen.",
+   "Für den Dhido das Wasser mit Salz in einem schweren Topf zum Kochen bringen.",
+   "Mehl löffelweise einstreuen und dabei ununterbrochen mit einem Holzlöffel kräftig rühren.",
+   "Bei kleiner Hitze 10–15 Minuten weiterrühren, bis die Masse dick und glatt ist und sich vom Topfrand löst.",
+   "Dhido in Portionen auf Teller geben, mit restlichem Ghee beträufeln und mit Gundruk-Suppe, Dal und Gemüsecurry servieren."
+  ],
+  "zeit_min": 40, "schwierigkeit": "leicht",
+  "quellen": ["Dhindo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dhindo", "Gundruk – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Gundruk", "Nepalese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nepalese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Nepals und der angrenzenden Himalaya-Regionen kaum bekannt."
+ },
+ {
+  "name": "Sel Roti (Reismehl-Kringel zum Fest)",
+  "original": "Sel roṭī (सेल रोटी)",
+  "kurz": "Große, leicht süße Ringe aus Reismehlteig, knusprig frittiert und innen weich – ohne sie gibt es in Nepal kein Dashain- und Tihar-Fest.",
+  "herkunft": "Sel Roti ist ein ringförmiges, leicht süßes Gebäck aus Reismehl, das vor allem zu den großen hinduistischen Festen Dashain und Tihar im Herbst gebacken wird. Es ist in ganz Nepal verbreitet und ebenso in Darjeeling, Sikkim und Teilen Uttarakhands, wo viele Nepali sprechende Menschen leben. Wie alt es ist, ist nicht sicher belegt; manche nepalesische Fachleute halten es für mehrere Jahrhunderte alt. Der Teig wird traditionell aus eingeweichtem, im Mörser zerstoßenem Reis gemacht und von Hand als Ring ins heiße Fett gegossen.",
+  "urrezept": "Eingeweichter Reis wird mit Zucker, Ghee, etwas Banane oder Milch und Gewürzen wie Kardamom zu einem dickflüssigen Teig gemahlen, der einige Stunden ruht. Aus der Hand oder einem Gefäß mit Tülle wird er ringförmig in heißes Öl gegossen und auf beiden Seiten goldbraun gebacken.",
+  "heute": "Viele nehmen Reismehl statt eingeweichtem Reis. Sel Roti wird auch auf Märkten verkauft und auf Reisen mitgenommen, weil es sich einige Tage hält.",
+  "echt_tipps": ["Der Teig soll dickflüssig wie Pfannkuchenteig sein und einige Stunden ruhen", "Eine reife Banane im Teig macht ihn weich und hilft beim Bräunen", "Mit einem Spritzbeutel oder einer Flasche mit Tülle den Ring in einem Zug ins Öl gießen", "Mit zwei Stäbchen wenden"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|Reismehl (oder 400 g Reis, über Nacht eingeweicht)", "100|g|Zucker", "60|g|Ghee, geschmolzen", "1|Stück|reife Banane", "1|TL|Kardamom, gemahlen", "250|ml|Milch oder Wasser (nach Bedarf)", "1|l|Öl zum Frittieren"],
+  "portionen": 6,
+  "schritte": [
+   "Reismehl (oder abgetropften, eingeweichten Reis), Zucker, Ghee, Banane und Kardamom mit so viel Milch pürieren, dass ein glatter, dickflüssiger Teig entsteht.",
+   "Teig abgedeckt 2–3 Stunden bei Raumtemperatur ruhen lassen.",
+   "Öl in einem breiten Topf auf etwa 170 °C erhitzen.",
+   "Teig in einen Spritzbeutel mit großer Öffnung füllen und in einem Zug einen Ring von etwa 10 cm ins Öl spritzen.",
+   "Nach 1 Minute mit Stäbchen wenden und insgesamt 2–3 Minuten goldbraun backen.",
+   "Auf Küchenpapier abtropfen lassen und mit Tee, Joghurt oder Gemüsecurry servieren."
+  ],
+  "zeit_min": 200, "schwierigkeit": "mittel",
+  "quellen": ["Sel roti – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Sel_roti", "Nepalese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nepalese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Nepals und der Nepali sprechenden Regionen kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
