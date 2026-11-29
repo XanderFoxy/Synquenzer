@@ -4,10 +4,14 @@ Arbeitsordner: arbeit/fanseiten/  · Prüf-Notizen: arbeit/fanseiten/pruefung/
 - [x] 1. Fakten-Stichprobe Garfield (24) -> pruefung/fakten-garfield.md (2 Berichtigungen noch NICHT in Daten eingetragen)
 - [x] 1b. ALF (24) -> pruefung/fakten-alf.md (1 Berichtigung Freevee, noch NICHT eingetragen)
 - [x] 1c. 80er (22) -> pruefung/fakten-80er.md (Baywatch-Ergänzung noch NICHT eingetragen)
-- [ ] 2. Urheberrecht/Bildlizenzen
-- [ ] 3. Links
+- [x] 2. Urheberrecht/Bildlizenzen
+- [x] 3. Links
 - [ ] 4. UI (Playwright 3 Formate)
 - [ ] 5. Baukasten/README
 - [ ] Neu bauen + Bericht
 ## Nächster Schritt
 Bildlizenzen prüfen (bilder in daten/*.json), dann Berichtigungen eintragen
+- [x] Berichtigungen eingetragen: pruefung/berichtigungen.py (idempotent; patcht daten/*.json + Recherche-Quellen), Backup pruefung/vorher/
+- [x] Links: 128 Wikipedia-Links geprüft -> 127 ok, 1 kaputt (Project:_ALF -> Project_ALF, behoben); 235 andere Hosts aus Sandbox gesperrt (000)
+- [x] Bildlizenzen: 27 Fotos, Lizenz je Datei per API (bilder-info.json) bestätigt, Bildunterschrift zeigt Urheber+Lizenz(Link)+Commons
+- offen: JustWatch-Slug-Links (/de/Serie/...) -> im Adapter auf Suche umstellen; dann Neubau + Playwright

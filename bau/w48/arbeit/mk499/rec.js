@@ -268,7 +268,7 @@ const cv=document.createElement('canvas');cv.className='mkr-m';const mv=el('div'
 cIn.append(dev,warn,rIn);
 const cM=el('div','mkr-c','<h4>Pegel</h4>');cM.append(cv,mv);
 const cS=el('div','mkr-c'),sN=el('div','mkr-n'),sT=el('div','mkr-t'),sL=el('ul','mkr-l'),sS=el('div','mkr-s'),sR=el('div','mkr-row');
-const bPrev=el('button','mkr-btn','◂'),bRec=el('button','mkr-btn rec','● Aufnehmen'),bNext=el('button','mkr-btn','Weiter ▸');bPrev.setAttribute('aria-label','Schritt zurück');
+const bPrev=el('button','mkr-btn mkr-prev','◂'),bRec=el('button','mkr-btn rec','● Aufnehmen'),bNext=el('button','mkr-btn mkr-next','Weiter ▸');bPrev.setAttribute('aria-label','Schritt zurück');
 on(bPrev,'click',()=>goStep(Q.k-1));on(bNext,'click',()=>goStep(Q.k+1));on(bRec,'click',()=>{if(Q.rec)recStop(true);else recStart();});
 sR.append(bPrev,bRec,bNext);cS.append(sN,sT,sL,sS,sR);
 const cL=el('div','mkr-c mkr-wide','<h4>Alle 67 Schritte</h4>'),list=el('div','mkr-list');cL.appendChild(list);
