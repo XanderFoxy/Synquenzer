@@ -20,4 +20,4 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 - Knight Rider Suche: Joyn wirbt mit allen Staffeln; Kauf Amazon/Apple; widersprüchlich -> "laut Joyn-Seite".
 
 ## Nächster Schritt
-- Block A recherchieren (Wiki + Suche), Teil a.json schreiben.
+- a1.json fertig (7: KR, MacGyver, A-Team, Colt, Airwolf, Magnum, Miami Vice). Weiter: Trio (Wiki-URL Trio_mit_vier_Fäusten), Duke, Chips, Baywatch, Model, Remington, Hart aber herzlich, Mord, Agentin, 21 Jump, Engel -> a2.json
