@@ -181,8 +181,8 @@ for x in I:
         v = LIED_DE.get(l.get('de_t') or '')
         if not v or not v.get('wikitext'): continue
         le = einleitung(v['wikitext'])
-        zwei = ' '.join(re.split(r'(?<=[.!?])\s+', le)[:2])
-        if re.search(r'Eurovision[^.]{0,120}(gewann|gewonnen|Sieg)|(gewann|gewonnen|Sieg)[^.]{0,120}(Eurovision|Grand Prix)', zwei): kx[l['id']] = 'esc_sieg'
+        zwei = ' '.join(re.split(r'(?<=[.!?])\s+', le)[:3])
+        if re.search(r'Eurovision[^.]{0,120}(gewann|gewonnen|Sieger)|(gewann|gewonnen|Sieger)[^.]{0,120}(Eurovision|Grand Prix)', le): kx[l['id']] = 'esc_sieg'
         elif re.search(r'Eurovision|Grand Prix', zwei): kx[l['id']] = 'esc'
         elif re.search(r'(Titellied|Titelsong|Filmmusik|Soundtrack|Titelmelodie|Titelmusik)[^.]{0,40}\bFilm', zwei): kx[l['id']] = 'film'
     f['lied_kontext'] = kx

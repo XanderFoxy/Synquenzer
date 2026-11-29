@@ -1,0 +1,3726 @@
+{
+ "meta": {
+  "thema": "Fast-Food-Klassiker zu Hause nachbauen – Teil 2: Desserts, Eis und Getränke",
+  "bezug": "Größte Burger-Fast-Food-Kette in Deutschland (Markennamen nur als Bezug in 'vorbild', nie in der Oberfläche)",
+  "stand": "2026-11-29",
+  "region": "Deutschland (Vergleichswerte aus Österreich, Schweiz, USA sind als solche markiert)",
+  "teil": 2,
+  "hinweis_oberflaeche": "In der App nur 'generischer_name' zeigen. 'vorbild' ist ein Bezug für Suche und Quellenangabe, kein Titel. Keine Logos, keine Produktfotos der Kette.",
+  "hinweis_urheberrecht": "Alle Rezepte und Schritte sind eigene Texte. Fremde Rezepte wurden nicht übernommen, sondern nur ihr Prinzip (z. B. 'mehr Eis, weniger Milch') zusammengefasst und verlinkt.",
+  "hinweis_quellenlage": "Die offiziellen Seiten der Kette (mcdonalds.com, mcdonalds.at) waren aus der Arbeitsumgebung nicht direkt abrufbar. Offizielle Angaben stammen deshalb aus Suchauszügen dieser Seiten und PDFs (in 'gewissheit' vermerkt). reddit.com ist für das Suchwerkzeug gesperrt: Forenwissen stammt aus Presseberichten über Foren- und Mitarbeiter-Beiträge, aus Nachbau-Rezeptseiten und aus der Seite Top Secret Recipes. Wo das gilt, steht es beim Tipp.",
+  "hinweis_ehrlichkeit": "Ein Softeis-Automat friert, schlägt Luft ein und gibt sofort aus. Das schafft keine Haushaltsmaschine genau so. Die Rezepte kommen sehr nah heran, eine 1:1-Kopie ist zu Hause nicht möglich – das soll die App offen sagen.",
+  "einheiten": "Mengen metrisch; 1 Messerspitze ≈ 0,3–0,5 g (eigene Faustregel); TL = 5 ml, EL = 15 ml.",
+  "kosten_hinweis": "kosten_ca_eur = eigene Schätzung nach üblichen Supermarktpreisen in Deutschland (Ende 2026), ohne Strom und Geräte; Vorräte (Pulver, Sirup) anteilig gerechnet.",
+  "konsens_werte": "stark = viele Quellen einig; mittel = mehrere Quellen; einzelstimme = eine Quelle; eigener_tipp = eigene Küchenerfahrung/Überlegung ohne Quelle",
+  "anzahl": {
+   "produkte": 22,
+   "sorten_eisbecher": 16,
+   "quellen": 77,
+   "grundlagen": 5
+  },
+  "ungenutzte_quellen": [
+   "q-preisking-drinks",
+   "q-takeout-softserve"
+  ]
+ },
+ "grundlagen": [
+  {
+   "id": "gl-softeis-mix",
+   "titel": "Grundmix für Softeis (Basis für Becher, Tüte, Sundae)",
+   "warum": "Das Original ist ein Milcheis mit 3,5 % Fett aus einem fertigen Flüssig-Mix, der im Automaten gefroren und mit Luft aufgeschlagen wird. Zu Hause kommt man mit einem leicht fettigeren Mix (ca. 4,8 %) näher heran, weil Haushaltsmaschinen gröbere Eiskristalle bilden.",
+   "offizielle_bezuege": [
+    {
+     "fakt": "Eisbasis für Becher mit Stückchen und Sundae: 'Milcheis 3,5 % Fett'",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Softeis aus '100 % Milch aus Bayern'",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-sundae-karamell",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "USA: Milch, Zucker, Sahne, Maissirup, natürliches Aroma, Mono- und Diglyceride (Emulgator), Cellulosegummi, Guarkernmehl, Carrageen, Vitamin-A-Palmitat",
+     "land": "USA",
+     "stand": "nach 2017",
+     "quelle": "q-us-softserve",
+     "gewissheit": "von Presse zitierte offizielle US-Liste"
+    },
+    {
+     "fakt": "Ausgabe bei etwa −8 bis −4 °C (18–25 °F); aufgeschlagene Luft (Overrun) meist 35–45 %; Softeis selten über 6 % Fett",
+     "land": "allgemein",
+     "stand": "Herstellerangabe",
+     "quelle": "q-taylor-overrun",
+     "gewissheit": "Hersteller von Softeis-Automaten"
+    },
+    {
+     "fakt": "Die Maschine wird täglich auf 66 °C erhitzt (Pasteurisierung) und wieder gekühlt; das dauert etwa vier Stunden",
+     "land": "allgemein",
+     "stand": "2026",
+     "quelle": "q-wiki-machine",
+     "gewissheit": "Lexikon"
+    }
+   ],
+   "ergibt": "ca. 775 g Mix = 4 Becher à ca. 150 g Softeis",
+   "zutaten": [
+    {
+     "menge": 550,
+     "einheit": "ml",
+     "zutat": "Vollmilch 3,5 %",
+     "hinweis": "frisch oder H-Milch"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "zutat": "Schlagsahne 30 %",
+     "hinweis": ""
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Magermilchpulver",
+     "hinweis": "gibt Körper und Cremigkeit wie im Profi-Mix"
+    },
+    {
+     "menge": 90,
+     "einheit": "g",
+     "zutat": "Zucker",
+     "hinweis": ""
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Glukosesirup",
+     "hinweis": "Backregal; hält das Eis weich und glatt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz",
+     "hinweis": ""
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Vanilleextrakt",
+     "hinweis": "oder Mark einer halben Schote; das Original schmeckt nur mild nach Vanille"
+    },
+    {
+     "menge": 1,
+     "einheit": "g",
+     "zutat": "Johannisbrotkernmehl",
+     "hinweis": "≈ 2 Messerspitzen; alternativ 0,5 g Johannisbrotkernmehl + 0,5 g Guarkernmehl"
+    }
+   ],
+   "schritte": [
+    "Zucker, Milchpulver und Johannisbrotkernmehl trocken vermischen – so klumpt das Bindemittel nicht.",
+    "Milch und Sahne in einem Topf erwärmen, die Zuckermischung mit dem Schneebesen einrühren, Glukosesirup und Salz dazu.",
+    "Unter Rühren auf etwa 80 °C erhitzen (kurz vor dem Sieden, kleine Bläschen am Rand). Erst dabei quillt Johannisbrotkernmehl richtig.",
+    "Topf in kaltes Wasser stellen und schnell abkühlen, dann Vanille einrühren.",
+    "Zugedeckt mindestens 4 Stunden, besser über Nacht, im Kühlschrank reifen lassen – der Mix wird dabei sämiger und friert glatter.",
+    "In der Eismaschine 20–30 Minuten gefrieren, bis das Eis glänzt und weich-fest vom Rührer fällt, dann sofort servieren."
+   ],
+   "zeit_min": 300,
+   "zeit_aktiv_min": 20,
+   "kosten_ca_eur": 1.9,
+   "kosten_hinweis": "ganzer Mix; ≈ 0,50 € pro Becher",
+   "geraete": [
+    "Topf",
+    "Schneebesen",
+    "Küchenthermometer (hilfreich)",
+    "Eismaschine mit Kompressor oder vorgekühltem Behälter"
+   ],
+   "haltbarkeit": "Mix im Kühlschrank höchstens 2 Tage. Fertiges Softeis sofort essen; im Gefrierfach wird es hart und ist dann kein Softeis mehr."
+  },
+  {
+   "id": "gl-ohne-eismaschine",
+   "titel": "Softeis-Textur ohne Eismaschine – drei Wege",
+   "wege": [
+    {
+     "name": "Würfel-und-Mixer-Methode (am nächsten am Original)",
+     "schritte": [
+      "Den gekochten und abgekühlten Grundmix in Eiswürfelformen oder flach in eine Dose füllen und mindestens 6 Stunden gefrieren.",
+      "Die Würfel 5 Minuten antauen lassen, mit 2–3 EL kalter Milch in einen starken Mixer oder eine Küchenmaschine mit Messer geben.",
+      "Mit der Pulstaste zerkleinern und dann 30–60 Sekunden glatt rühren, bis eine weiche, glänzende Masse entsteht. Sofort essen."
+     ],
+     "hinweis": "Funktioniert wie die Eis-Prozessoren mit Gefrierbecher: Erst hart frieren, dann fein zerschlagen."
+    },
+    {
+     "name": "Eis-Prozessor mit Gefrierbecher",
+     "schritte": [
+      "Grundmix im Gerätebecher 24 Stunden gefrieren.",
+      "Mit dem Programm für leichtes Eis drehen, 1 EL Milch zugeben, erneut drehen.",
+      "Für Stückchen eine Mulde (ca. 4 cm) in die Mitte drücken, Stückchen hinein, Einrühr-Programm starten."
+     ],
+     "hinweis": "Methode der Nachbau-Rezeptseiten für solche Geräte (Quelle q-creami-mcflurry)."
+    },
+    {
+     "name": "Schnellweg mit gekauftem Eis",
+     "schritte": [
+      "Ein gutes Vanille-Milcheis (fest, nicht zu luftig) 10 Minuten bei Raumtemperatur antauen lassen.",
+      "In einer gekühlten Schüssel mit einem kräftigen Löffel oder dem Knethaken 30 Sekunden glatt rühren, bis es wie Softeis glänzt."
+     ],
+     "hinweis": "Billiges, sehr luftiges Eis wird dabei flüssig statt cremig."
+    }
+   ],
+   "ehrlich": "Der Automat schlägt beim Gefrieren gleichmäßig 35–45 % Luft ein und gibt bei etwa −6 °C aus. Ohne Maschine wird die Masse etwas dichter und schmilzt schneller. Geschmacklich kommt man sehr nah heran."
+  },
+  {
+   "id": "gl-shake-mix",
+   "titel": "Shake-Mix (europäische Bauart: eigener Mix, nicht Softeis + Milch)",
+   "warum": "In Deutschland und Österreich steht ein eigener 'Milch Shake Mix' mit 2,5 % Fett auf der Zutatenliste; der Geschmack kommt aus einem Sirup. Der Mix wird im Automaten halb gefroren und mit dem Sirup verwirbelt. In den USA wird dagegen Softeis mit Sirup und Sahnehaube gemischt.",
+   "offizielle_bezuege": [
+    {
+     "fakt": "'Milch Shake Mix 2,5 % Fett' + 'Sirup Vanille' / 'Sirup Erdbeere'; im Auszug für Mix/Vanille: Vollmilch, Zucker, Süßmolkenpulver, Glukosesirup, Sahne, Emulgator, Stabilisatoren, Vanillearoma (Zuordnung im Auszug nicht ganz eindeutig)",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Milch Shake Mix (2,5 %): Milch, Molkenpulver, Zucker, Glucosesirup, Stabilisator",
+     "land": "AT",
+     "stand": "12/2025",
+     "quelle": "q-at-pdf-2025-12",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Genannte Stabilisatoren: Guarkernmehl (E412), Carrageen (E407), Johannisbrotkernmehl (E410); alle drei Sorten auf demselben Mix",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-meinespeisekarten-shake",
+     "gewissheit": "Drittseite"
+    },
+    {
+     "fakt": "Ex-Mitarbeiter: Eis- und Shake-Maschinen laufen mit fertigem Mix aus Beuteln",
+     "land": "USA",
+     "stand": "unbekannt",
+     "quelle": "q-dailydot-mix",
+     "gewissheit": "Presse über Mitarbeiter-Beitrag"
+    }
+   ],
+   "ergibt": "ca. 540 g = 2 Shakes à 0,3 l (durch eingemixte Luft)",
+   "zutaten": [
+    {
+     "menge": 450,
+     "einheit": "ml",
+     "zutat": "Vollmilch 3,5 %",
+     "hinweis": "ergibt knapp 3 % Fett – nah an den 2,5 % des Originals"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Magermilchpulver",
+     "hinweis": "ersetzt das Molkenpulver; gibt den 'dicken' Milchgeschmack"
+    },
+    {
+     "menge": 45,
+     "einheit": "g",
+     "zutat": "Zucker",
+     "hinweis": ""
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "zutat": "Glukosesirup",
+     "hinweis": ""
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz",
+     "hinweis": ""
+    },
+    {
+     "menge": 0.4,
+     "einheit": "g",
+     "zutat": "Guarkernmehl",
+     "hinweis": "≈ 1 Messerspitze; löst sich auch kalt. Mehr macht den Shake schleimig."
+    }
+   ],
+   "schritte": [
+    "Zucker, Milchpulver und Guarkernmehl trocken mischen.",
+    "Mit der kalten Milch und dem Glukosesirup im Mixer 20 Sekunden mixen, bis alles gelöst ist, dann 30 Minuten kalt stellen.",
+    "Die Hälfte des Mixes in Eiswürfelformen mindestens 4 Stunden gefrieren, die andere Hälfte im Kühlschrank lassen."
+   ],
+   "zeit_min": 270,
+   "zeit_aktiv_min": 10,
+   "kosten_ca_eur": 0.95,
+   "kosten_hinweis": "Mix für 2 Shakes, ohne Sirup",
+   "geraete": [
+    "Standmixer",
+    "Eiswürfelformen"
+   ]
+  },
+  {
+   "id": "gl-bindemittel",
+   "titel": "Bindemittel richtig einsetzen",
+   "punkte": [
+    "Johannisbrotkernmehl (E410) bindet erst richtig, wenn es auf etwa 80 °C erhitzt wird – gut für gekochte Eis-Mixe.",
+    "Guarkernmehl (E412) und Xanthan binden auch kalt – gut für Shakes und schnelle Mixe.",
+    "Faustregel (eigene, nicht offiziell): 1–2 g auf 1 Liter Flüssigkeit. Mehr macht die Masse zäh oder schleimig.",
+    "Immer erst mit Zucker trocken vermischen, sonst bilden sich Klümpchen.",
+    "Carrageen (E407) steht in Original-Listen, ist im Laden aber selten zu bekommen und für zu Hause nicht nötig."
+   ]
+  },
+  {
+   "id": "gl-kaelte",
+   "titel": "Kälte ist die halbe Miete",
+   "punkte": [
+    "Gläser, Becher und Mixbehälter 15 Minuten ins Gefrierfach stellen.",
+    "Stückchen (Kekse, Schokolinsen, Riegel) vorher einfrieren – dann schmelzen sie das Eis beim Einrühren nicht an.",
+    "Kurz mixen: Jede Sekunde im Mixer wärmt die Masse durch Reibung."
+   ]
+  }
+ ],
+ "gemeinsam": {
+  "kaffee": {
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Kaffeelieferant für Deutschland: Segafredo; Rainforest-Alliance-Siegel für die Bohnen",
+     "land": "DE",
+     "stand": "unbekannt",
+     "quelle": "q-de-segafredo",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "UK: frisch gemahlener Kaffee aus 100 % Arabica von Rainforest-Alliance-zertifizierten Farmen (für DE nicht ausdrücklich belegt)",
+     "land": "UK",
+     "stand": "unbekannt",
+     "quelle": "q-uk-coffee",
+     "gewissheit": "offiziell (UK)"
+    },
+    {
+     "fakt": "Schweiz: Café crème 100 % Arabica, Espresso-Mischung 70 % Arabica / 30 % Robusta (nicht auf DE übertragbar)",
+     "land": "CH",
+     "stand": "2026",
+     "quelle": "q-ch-mccafe",
+     "gewissheit": "offiziell (CH)"
+    }
+   ],
+   "espresso_grundregel": "Eigene Barista-Faustregel (allgemein üblich, nicht offiziell): doppelter Espresso = 14–18 g fein gemahlener Kaffee, 36–40 ml in 25–30 Sekunden. Milch nur auf 60–65 °C erhitzen – heißer schmeckt sie gekocht und verliert ihre Süße.",
+   "ohne_siebtraeger": "Ohne Siebträger: Espresso aus der Herdkanne (Mokka), einer Kapselmaschine oder 60 ml sehr starker Filterkaffee (doppelte Pulvermenge). Milchschaum ohne Aufschäumer: heiße Milch im Schraubglas 30 Sekunden schütteln oder in der Stempelkanne 20-mal pumpen."
+  },
+  "limo": {
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energizer (Energydrink-Basis), Refresher, Fizzer (Zitronen-Limetten-Limonaden-Basis) und Coffee Specials; Deutschland war der erste Markt weltweit",
+     "land": "DE",
+     "stand": "04/2026",
+     "quelle": "q-de-pm-drinks-2026",
+     "gewissheit": "offiziell (Presse), Suchauszug"
+    },
+    {
+     "fakt": "Herbst 2026 neu: Ginger Lemon Refresher, Red Bull Dragonberry Energizer, Berry Blue & Sprite Zero Fizzer; Frühjahrs-Drinks bleiben",
+     "land": "DE",
+     "stand": "10/2026",
+     "quelle": "q-de-pm-herbst-2026",
+     "gewissheit": "offiziell (Presse), Suchauszug"
+    },
+    {
+     "fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon der Drachenfrucht-Fizzer",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-neuheiten",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "grundregel": "Alles eiskalt (Limonade, Glas, Sirup), Fruchtteil zuerst ins Glas, Limonade zuletzt langsam am Glasrand eingießen und nur einmal umrühren – so bleibt die Kohlensäure drin."
+  }
+ },
+ "kategorien": [
+  {
+   "id": "eis",
+   "name": "Softeis & Becher"
+  },
+  {
+   "id": "shake",
+   "name": "Milchshakes"
+  },
+  {
+   "id": "gebaeck",
+   "name": "Gebäck"
+  },
+  {
+   "id": "kaffee",
+   "name": "Kaffee & Café"
+  },
+  {
+   "id": "limo",
+   "name": "Limos & Erfrischer"
+  }
+ ],
+ "produkte": [
+  {
+   "id": "eisbecher-stueckchen",
+   "kategorie": "eis",
+   "generischer_name": "Softeis-Becher mit eingerührten Stückchen",
+   "vorbild": "McFlurry",
+   "vorbild_status": "Dauersortiment in DE (Sorten wechseln, manche nur in teilnehmenden Restaurants)",
+   "was_es_ausmacht": "Weiches, mild-vanilliges Milch-Softeis, in das grob gebrochene Kekse, Schokolinsen oder Riegelstücke nur kurz eingewirbelt werden – Stückchen bleiben knackig, das Eis bleibt fest genug, dass man den Becher kurz umdrehen könnte. Dazu wahlweise eine Sauce.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Eisbasis: Milcheis 3,5 % Fett (dieselbe Basis wie Sundae und Tüte)",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Basis heißt 'Softeis Original'; Toppings: Kakaokeks-Crunch und bunte Schokolinsen; Saucen: cremige Schoko-Sauce und flüssige Karamell-Sauce",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-dessert",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Mix & Match: '4 köstliche Toppings und 3 leckere Saucen'; an anderer Stelle '4 Toppings und 4 Saucen' (auch für die Premium Waffel)",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-mixmatch",
+     "gewissheit": "offiziell, Suchauszug; Zahlen widersprechen sich je nach Seite"
+    },
+    {
+     "fakt": "Karamell-Sauce: Glukosesirup, gezuckerte Kondensmilch (Vollmilch, Zucker), Butter, Pektin, Salz, Stabilisator Natriumcitrat",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug (Text teils verstümmelt)"
+    },
+    {
+     "fakt": "Seit 2022 dauerhaft eine vegane Schoko-Softeisbasis",
+     "land": "DE",
+     "stand": "2022",
+     "quelle": "q-de-vegan",
+     "gewissheit": "offiziell (Presse); Status 2026 nicht neu geprüft"
+    },
+    {
+     "fakt": "Erfunden 1995 von einem Franchisenehmer in Bathurst (Kanada), erste Sorte mit Kakaokeksen; Stückchen werden mit einem Spezial-Löffel eingerührt, der auf einen Mixer gesteckt wird",
+     "land": "CA/USA",
+     "stand": "2026",
+     "quelle": "q-wiki-mcflurry",
+     "gewissheit": "Lexikon"
+    }
+   ],
+   "rezept": {
+    "portionen": 2,
+    "zutaten": [
+     {
+      "menge": 300,
+      "einheit": "g",
+      "zutat": "frisches Softeis aus dem Grundmix (gl-softeis-mix)",
+      "hinweis": "oder 300 g angetautes Vanille-Milcheis (gl-ohne-eismaschine, Schnellweg)"
+     },
+     {
+      "menge": 40,
+      "einheit": "g",
+      "zutat": "Stückchen nach Sorte (siehe 'sorten')",
+      "hinweis": "≈ 20 g pro Becher; vorher 15 Minuten einfrieren"
+     },
+     {
+      "menge": 40,
+      "einheit": "g",
+      "zutat": "Sauce nach Wahl (Karamell aus 'sundae-karamell' oder Schoko aus 'sundae-schoko')",
+      "hinweis": "optional, zimmerwarm, nicht heiß"
+     }
+    ],
+    "schritte": [
+     "Zwei Becher oder Gläser 15 Minuten ins Gefrierfach stellen, die Stückchen ebenfalls.",
+     "Kekse in einem Gefrierbeutel mit dem Nudelholz grob zerdrücken: Mischung aus Krümeln und erbsengroßen Stücken. Riegel in 5-mm-Würfel schneiden.",
+     "Je 150 g Softeis in einen Becher geben, Stückchen und einen Teil der Sauce obendrauf.",
+     "Mit einem langen, schmalen Löffel 3–4 Mal von unten nach oben durchziehen – nicht verrühren. Es sollen sichtbare Schlieren und ganze Stücke bleiben.",
+     "Rest der Stückchen darüberstreuen und sofort servieren."
+    ],
+    "zeit_min": 10,
+    "zeit_aktiv_min": 10,
+    "kosten_ca_eur": 1.6,
+    "kosten_hinweis": "2 Becher mit selbst gemachtem Softeis und Kakaokeksen; mit gekauftem Eis ähnlich",
+    "geraete": [
+     "Eismaschine (oder Mixer/Küchenmaschine für die Variante ohne)",
+     "Gefrierbeutel + Nudelholz",
+     "langer Löffel",
+     "optional Handrührgerät mit nur einem Rührbesen auf kleinster Stufe (5 Sekunden)"
+    ],
+    "variante_ohne_eismaschine": "Grundmix als Würfel gefrieren und im Mixer glatt rühren (gl-ohne-eismaschine), dann Stückchen mit dem Löffel unterziehen. Oder Schnellweg: gekauftes Milcheis 10 Minuten antauen, glatt rühren, Stückchen unterziehen."
+   },
+   "sorten": [
+    {
+     "id": "s-kakaokeks",
+     "generischer_name": "Kakaokeks-Crunch",
+     "vorbild": "McFlurry Oreo",
+     "einruehren": "2 gefüllte Kakaokekse pro Becher, grob gebrochen, Füllung mitverwenden",
+     "sauce": "keine oder Schoko",
+     "status_de": "Dauer-Topping laut offizieller Dessertseite",
+     "quelle": "q-de-dessert"
+    },
+    {
+     "id": "s-schokolinsen",
+     "generischer_name": "Bunte Schokolinsen",
+     "vorbild": "McFlurry Smarties (auch mit Karamell-Sauce)",
+     "einruehren": "20 g bunte Schokolinsen, die Hälfte grob gehackt",
+     "sauce": "Karamell",
+     "status_de": "Dauer-Topping laut offizieller Dessertseite",
+     "quelle": "q-de-smarties"
+    },
+    {
+     "id": "s-grundbecher",
+     "generischer_name": "Grundbecher nur mit Sauce",
+     "vorbild": "McFlurry Original Mix & Match",
+     "einruehren": "nur Sauce: Schoko, Karamell, Erdbeer, Himbeer oder Rote Grütze",
+     "sauce": "nach Wahl",
+     "status_de": "offiziell; nicht in allen Restaurants",
+     "quelle": "q-de-mixmatch"
+    },
+    {
+     "id": "s-mandelkrokant",
+     "generischer_name": "Karamell-Mandelkrokant",
+     "vorbild": "McFlurry Daim",
+     "einruehren": "20 g Mandelkrokant-Schokoriegel, fein gehackt (oder Mandelkrokant + Milchschokolade)",
+     "sauce": "Karamell",
+     "status_de": "offizielle Produktseite vorhanden; zeitweise/Aktion",
+     "quelle": "q-de-daim"
+    },
+    {
+     "id": "s-keks-karamell",
+     "generischer_name": "Keks-Karamell-Riegel",
+     "vorbild": "McFlurry Twix-Karamell",
+     "einruehren": "1 Keks-Karamell-Schokoriegel, gewürfelt",
+     "sauce": "Karamell",
+     "status_de": "offizielle Produktseite vorhanden; zeitweise",
+     "quelle": "q-de-twix"
+    },
+    {
+     "id": "s-erdnuss-karamell",
+     "generischer_name": "Erdnuss-Karamell-Riegel",
+     "vorbild": "McFlurry Snickers-Karamell",
+     "einruehren": "1 Erdnuss-Karamell-Riegel, gewürfelt",
+     "sauce": "Karamell",
+     "status_de": "offizielle Produktseite vorhanden; zeitweise",
+     "quelle": "q-de-snickers"
+    },
+    {
+     "id": "s-kokos-karamell",
+     "generischer_name": "Goldener Kokos-Karamell-Knusper",
+     "vorbild": "McFlurry Golden Caramel Crunch / Caramel Coconut Crunch",
+     "einruehren": "15 g geröstete Kokoschips + 10 g Karamell-Knusperstücke (z. B. zerbröselte Karamellwaffel)",
+     "sauce": "Karamell",
+     "status_de": "Aktion 2026",
+     "quelle": "q-de-golden",
+     "quelle_test": "q-zuckerwelt-2026"
+    },
+    {
+     "id": "s-schoko-brezel",
+     "generischer_name": "Schoko-Brezel",
+     "vorbild": "McFlurry Choc Pretzel",
+     "einruehren": "15 g schokolierte Mini-Salzbrezeln, gebrochen",
+     "sauce": "Schoko",
+     "status_de": "Aktion (laut offizieller Dessertseite)",
+     "quelle": "q-de-dessert"
+    },
+    {
+     "id": "s-eisriegel-karamell",
+     "generischer_name": "Schoko-Karamell-Eisriegel-Stil",
+     "vorbild": "McFlurry Magnum Billionaire",
+     "einruehren": "gehackte dunkle Schokolade + Karamell-Kekswürfel",
+     "sauce": "Karamell",
+     "status_de": "Aktion; genaue Zutaten nicht geprüft",
+     "quelle": "q-de-billionaire"
+    },
+    {
+     "id": "s-saure-zungen",
+     "generischer_name": "Saure Fruchtgummi-Zungen",
+     "vorbild": "McFlurry mit Sauren Drachenzungen",
+     "einruehren": "20 g saure Fruchtgummistreifen, in 1-cm-Stücke geschnitten",
+     "sauce": "keine",
+     "status_de": "Aktion Mai bis 16.07.2025, nicht mehr im Angebot",
+     "quelle": "q-de-hitschies"
+    },
+    {
+     "id": "s-vegan-schoko",
+     "generischer_name": "Veganer Schoko-Becher mit Schoko-Fruchtgummi-Linsen",
+     "vorbild": "veganer McFlurry (Schoko-Softeis + Schoko-Fruchtgummi)",
+     "einruehren": "20 g vegane Schoko-Fruchtgummi-Linsen",
+     "sauce": "keine",
+     "status_de": "seit 2022 (Status 2026 nicht neu geprüft)",
+     "quelle": "q-kaufda-vegan",
+     "basis_hinweis": "Basis vegan: 500 ml Hafer- oder Sojadrink, 60 ml Kokosmilch, 25 g Kakao, 100 g Zucker, 30 g Glukosesirup, 1 g Johannisbrotkernmehl – wie gl-softeis-mix kochen und gefrieren"
+    },
+    {
+     "id": "s-weisse-waffel-erdbeer",
+     "generischer_name": "Weiße Schoko-Waffel mit Erdbeersauce",
+     "vorbild": "McFlurry KitKat White",
+     "einruehren": "1 weiße Schoko-Knusperwaffel, gewürfelt",
+     "sauce": "Erdbeer",
+     "status_de": "nur auf Drittseite genannt, unbestätigt",
+     "quelle": "q-mcdomenu"
+    },
+    {
+     "id": "s-granola-choc",
+     "generischer_name": "Schoko-Granola",
+     "vorbild": "Wahlzutat Granola Choc",
+     "einruehren": "20 g Schoko-Knuspermüsli",
+     "sauce": "nach Wahl",
+     "status_de": "offizielle Wahlzutat-Seite vorhanden",
+     "quelle": "q-de-granola"
+    },
+    {
+     "id": "s-int-karamellkeks",
+     "generischer_name": "Karamellkeks (international)",
+     "vorbild": "McFlurry Lotus Biscoff (CH, zeitweise)",
+     "einruehren": "2 Karamellkekse, zerbröselt + 1 TL Karamellkeks-Creme",
+     "sauce": "Karamell",
+     "status_de": "nicht in DE bestätigt (CH zeitweise)",
+     "quelle": "q-ch-biscoff"
+    },
+    {
+     "id": "s-int-sirupwaffel",
+     "generischer_name": "Sirupwaffel (international)",
+     "vorbild": "McFlurry Stroopwafel (NL, CA)",
+     "einruehren": "1 Sirupwaffel, gewürfelt",
+     "sauce": "Karamell",
+     "status_de": "nicht in DE (NL inzwischen aus dem Angebot, CA)",
+     "quelle": "q-nl-stroopwafel"
+    },
+    {
+     "id": "s-int-schokolinsen-erdnuss",
+     "generischer_name": "Schokolinsen mit Erdnuss (international)",
+     "vorbild": "McFlurry M&M's (USA, CH)",
+     "einruehren": "20 g Schokolinsen, halb gehackt",
+     "sauce": "keine",
+     "status_de": "nicht in DE",
+     "quelle": "q-ch-mms"
+    }
+   ],
+   "geheimtipps": [
+    {
+     "tipp": "Softeis statt hartem Eis aus der Packung – hartes Eis lässt sich nicht einwirbeln, ohne die Stückchen zu zerdrücken.",
+     "konsens": "stark",
+     "gegenstimme": "Viele nehmen trotzdem gekauftes Eis und lassen es nur antauen; geschmacklich gut, Textur dichter.",
+     "quellen": [
+      "q-copykat-mcflurry",
+      "q-tsr-mcflurry"
+     ]
+    },
+    {
+     "tipp": "Stückchen und Becher vorher einfrieren, nur kurz einziehen – das Original wird nur Sekunden gerührt.",
+     "konsens": "stark",
+     "gegenstimme": "Wer es 'Blizzard-artig' komplett durchgemischt mag, rührt länger – dann wird es weicher.",
+     "quellen": [
+      "q-wiki-mcflurry",
+      "q-creami-mcflurry"
+     ]
+    },
+    {
+     "tipp": "Mit Eis-Prozessor: Mulde in die Mitte drücken, Stückchen hinein und Einrühr-Programm – kommt dem Original-Rührlöffel am nächsten.",
+     "konsens": "mittel",
+     "gegenstimme": "Ohne Gerät reicht ein Löffel; ein Gerät nur dafür lohnt sich kaum.",
+     "quellen": [
+      "q-creami-mcflurry"
+     ]
+    },
+    {
+     "tipp": "Die Kekscreme mit einrühren: Die Füllung der Kakaokekse macht den typischen hellen Grauschimmer.",
+     "konsens": "mittel",
+     "gegenstimme": "Manche kratzen die Füllung ab, damit es weniger süß wird.",
+     "quellen": [
+      "q-copykat-mcflurry"
+     ]
+    },
+    {
+     "tipp": "Forenwissen (über Presseberichte): Wenn der Automat 'kaputt' ist, läuft oft nur die stundenlange Heiz-Reinigung – zu Hause ist das der Grund, den Grundmix selbst zu machen.",
+     "konsens": "mittel",
+     "gegenstimme": "Ex-Mitarbeiter sagen auch: Die Maschinen sind eher schwer zu bedienen als wirklich defekt.",
+     "quellen": [
+      "q-wiki-machine",
+      "q-fox-maschine"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-pdf-2019",
+    "q-de-dessert",
+    "q-de-mixmatch",
+    "q-de-vegan",
+    "q-de-hitschies",
+    "q-kaufda",
+    "q-kaufda-vegan",
+    "q-zuckerwelt-2026",
+    "q-mcdomenu",
+    "q-wiki-mcflurry",
+    "q-wiki-machine",
+    "q-copykat-mcflurry",
+    "q-tsr-mcflurry",
+    "q-creami-mcflurry",
+    "q-fox-maschine",
+    "q-de-daim",
+    "q-de-twix",
+    "q-de-snickers",
+    "q-de-golden",
+    "q-de-billionaire",
+    "q-de-granola",
+    "q-ch-biscoff",
+    "q-nl-stroopwafel",
+    "q-ch-mms",
+    "q-de-smarties",
+    "q-ca-stroopwafel"
+   ],
+   "sicherheit": [
+    "Allergene: Milch; je nach Stückchen Gluten (Kekse, Brezeln, Waffeln), Erdnüsse, Mandeln/Nüsse, Soja.",
+    "Selbst gemachten Mix immer erhitzen (80 °C) und schnell abkühlen; nicht länger als 2 Tage im Kühlschrank lagern.",
+    "Eismaschine und Rührer nach jedem Gebrauch gründlich heiß spülen und trocknen – Milchreste verderben schnell."
+   ]
+  },
+  {
+   "id": "softeis-tuete",
+   "kategorie": "eis",
+   "generischer_name": "Softeis in der Waffeltüte",
+   "vorbild": "Softeis-Tüte (in den USA 'Vanilla Cone'; in DE 'Premium Waffel' erwähnt)",
+   "vorbild_status": "In DE keine eigene Produktseite für eine einfache Tüte gefunden; die offizielle Seite erwähnt eine 'Premium Waffel' mit Toppings und Saucen. In anderen Ländern ist die Tüte Standard. Unsicher.",
+   "was_es_ausmacht": "Eine hohe, gleichmäßige Spirale aus Softeis mit kleiner Locke oben, in einer knusprigen, leicht süßen Waffeltüte. Das Eis ist so kalt und fest, dass die Spirale stehen bleibt.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Gleiches Softeis wie Becher und Sundae",
+     "land": "allgemein",
+     "stand": "2026",
+     "quelle": "q-wiki-mcflurry",
+     "gewissheit": "Lexikon"
+    },
+    {
+     "fakt": "'Bei McFlurry und der Premium Waffel stehen 4 Toppings und 4 Saucen zur Auswahl'",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-himbeersauce",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Ausgabe bei etwa −8 bis −4 °C mit 35–45 % eingeschlagener Luft",
+     "land": "allgemein",
+     "stand": "Herstellerangabe",
+     "quelle": "q-taylor-overrun",
+     "gewissheit": "Hersteller"
+    }
+   ],
+   "rezept": {
+    "portionen": 4,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "Rezept",
+      "zutat": "Softeis-Grundmix (gl-softeis-mix), frisch aus der Eismaschine",
+      "hinweis": "ca. 600 g Eis"
+     },
+     {
+      "menge": 4,
+      "einheit": "Stück",
+      "zutat": "Waffeltüten (Hörnchen)",
+      "hinweis": "für 'Premium': Waffeltüten mit Schokoladenrand"
+     },
+     {
+      "menge": 40,
+      "einheit": "g",
+      "zutat": "Sauce oder Streusel nach Wahl",
+      "hinweis": "optional"
+     }
+    ],
+    "schritte": [
+     "Einen großen Spritzbeutel mit großer Sterntülle (oder ohne Tülle, Spitze 2 cm abschneiden) 10 Minuten ins Gefrierfach legen.",
+     "Das Softeis direkt aus der Maschine in den Beutel füllen und 5 Minuten ins Gefrierfach legen, damit es standfest wird.",
+     "Tüte schräg halten, mit dem Beutel am Innenrand beginnen und in 3 kleiner werdenden Kreisen nach oben spritzen.",
+     "Zum Schluss den Beutel kurz anheben und mit einer schnellen Drehung abreißen – so entsteht die Locke.",
+     "Sofort servieren, nach Wunsch mit Sauce."
+    ],
+    "zeit_min": 10,
+    "zeit_aktiv_min": 10,
+    "kosten_ca_eur": 3.2,
+    "kosten_hinweis": "4 Tüten inkl. Grundmix (≈ 0,80 € pro Tüte)",
+    "geraete": [
+     "Eismaschine",
+     "Spritzbeutel",
+     "große Sterntülle (optional)"
+    ],
+    "variante_ohne_eismaschine": "Grundmix als Würfel gefrieren, im Mixer glatt rühren (gl-ohne-eismaschine), in den gekühlten Spritzbeutel füllen und 10 Minuten anziehen lassen. Die Spirale wird etwas weniger hoch, hält aber."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Die Spirale gelingt nur mit sehr kaltem, frischem Eis – lieber 5 Minuten im Beutel nachfrieren als sofort spritzen.",
+     "konsens": "mittel",
+     "gegenstimme": "Zu lange im Gefrierfach wird es zu hart zum Spritzen.",
+     "quellen": [
+      "q-taylor-hard-soft"
+     ]
+    },
+    {
+     "tipp": "Einen Klecks geschmolzene Schokolade in die Tütenspitze geben und fest werden lassen – dann tropft nichts unten heraus.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Verändert den Geschmack leicht; das Original hat das nicht.",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-wiki-mcflurry",
+    "q-de-himbeersauce",
+    "q-taylor-overrun",
+    "q-taylor-hard-soft"
+   ],
+   "sicherheit": [
+    "Allergene: Milch, Gluten (Waffel), je nach Waffel Soja, Ei.",
+    "Mix erhitzen und schnell kühlen (siehe Grundmix)."
+   ]
+  },
+  {
+   "id": "sundae-karamell",
+   "kategorie": "eis",
+   "generischer_name": "Softeis-Becher mit Karamellsauce",
+   "vorbild": "McSundae Original mit Karamell-Sauce",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Weißes Softeis, über das eine glänzende, milchige Karamellsauce läuft – eher hell und mild wie Milchkaramell, nicht bitter wie dunkel gebrannter Zucker.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Karamell-Sauce: Glukosesirup, gezuckerte Kondensmilch (Vollmilch, Zucker), Butter, Pektin (Geliermittel), Salz, Stabilisator Natriumcitrat",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug (Text teils verstümmelt)"
+    },
+    {
+     "fakt": "Eis: 'Milcheis 3,5 % Fett'; Werbetext: '100 % Milch aus Bayern'",
+     "land": "DE",
+     "stand": "2019/2026",
+     "quelle": "q-de-sundae-karamell",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Österreich: 'Milch Sundae Eiscreme (3,5 %)' + 'Topping Karamellsauce'",
+     "land": "AT",
+     "stand": "04/2025",
+     "quelle": "q-at-pdf-2025-04",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 4,
+    "zutaten": [
+     {
+      "menge": 600,
+      "einheit": "g",
+      "zutat": "Softeis aus dem Grundmix (gl-softeis-mix)",
+      "hinweis": "150 g pro Becher"
+     },
+     {
+      "menge": 200,
+      "einheit": "g",
+      "zutat": "gezuckerte Kondensmilch",
+      "hinweis": "für die Sauce"
+     },
+     {
+      "menge": 60,
+      "einheit": "g",
+      "zutat": "Glukosesirup",
+      "hinweis": "für Glanz und Fließen"
+     },
+     {
+      "menge": 30,
+      "einheit": "g",
+      "zutat": "Butter",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "Prisen",
+      "zutat": "Salz",
+      "hinweis": ""
+     },
+     {
+      "menge": 3,
+      "einheit": "EL",
+      "zutat": "Milch",
+      "hinweis": "zum Einstellen der Konsistenz"
+     }
+    ],
+    "schritte": [
+     "Kondensmilch, Glukosesirup, Butter und Salz in einem kleinen Topf mit dickem Boden verrühren.",
+     "Bei mittlerer Hitze unter ständigem Rühren 8–10 Minuten köcheln, bis die Masse hellbraun wird und nach Karamell riecht. Am Boden nichts anbrennen lassen.",
+     "Vom Herd nehmen und die Milch löffelweise einrühren, bis die Sauce vom Löffel läuft wie flüssiger Honig.",
+     "Auf Zimmertemperatur abkühlen lassen – sie dickt dabei nach. Bei Bedarf noch einen Löffel Milch zugeben.",
+     "Softeis in gekühlte Becher geben, je 2 EL Sauce darüber laufen lassen."
+    ],
+    "zeit_min": 25,
+    "zeit_aktiv_min": 15,
+    "kosten_ca_eur": 3.4,
+    "kosten_hinweis": "4 Becher inkl. Grundmix; Sauce reicht für ca. 8 Becher",
+    "geraete": [
+     "kleiner Topf mit dickem Boden",
+     "Silikon-Teigschaber",
+     "Eismaschine"
+    ],
+    "variante_ohne_eismaschine": "Softeis nach gl-ohne-eismaschine (Würfel + Mixer) oder angetautes Vanille-Milcheis glatt rühren."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Karamell aus Kondensmilch statt aus gebranntem Zucker – genau so steht es in der Original-Zutatenliste, deshalb schmeckt die Sauce milchig-mild.",
+     "konsens": "stark",
+     "gegenstimme": "Wer es kräftiger mag, karamellisiert erst 50 g Zucker hell und löscht mit der Kondensmilch ab.",
+     "quellen": [
+      "q-de-pdf-2019"
+     ]
+    },
+    {
+     "tipp": "Eine Prise mehr Salz hebt den Karamellgeschmack, ohne dass es nach 'Salted Caramel' schmeckt.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Das Original ist kaum salzig – also sparsam.",
+     "quellen": []
+    },
+    {
+     "tipp": "Sauce nur zimmerwarm darübergeben, nicht heiß – sonst schmilzt das Softeis sofort zu Suppe.",
+     "konsens": "stark",
+     "gegenstimme": "Beim US-Schoko-Sundae ist die Sauce bewusst warm.",
+     "quellen": [
+      "q-eathealthy-fudge"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-pdf-2019",
+    "q-de-sundae-karamell",
+    "q-at-pdf-2025-04",
+    "q-eathealthy-fudge"
+   ],
+   "sicherheit": [
+    "Allergene: Milch.",
+    "Kochende Zuckermasse ist über 100 °C heiß und klebt auf der Haut – nicht probieren, bevor sie abgekühlt ist; Kinder fernhalten.",
+    "Sauce im Glas im Kühlschrank bis 1 Woche; vor Gebrauch kurz erwärmen und glatt rühren."
+   ]
+  },
+  {
+   "id": "sundae-schoko",
+   "kategorie": "eis",
+   "generischer_name": "Softeis-Becher mit Schokosauce",
+   "vorbild": "McSundae Original mit Schoko-Sauce (USA: Hot Fudge Sundae)",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Mildes Softeis mit dunkler, glänzender, dick fließender Schokosauce, die beim Kontakt mit dem kalten Eis leicht anzieht.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Werbetext: 'Milcheis mit Schokosauce'",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-sundae-schoko",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Zutaten der deutschen Sundae-Schokosauce im Auszug unvollständig – nicht belegt",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offen"
+    },
+    {
+     "fakt": "Vergleich Österreich (Café-Schokosauce): gezuckerte Kondensmagermilch, Zucker, Stabilisator Natriumcitrat",
+     "land": "AT",
+     "stand": "03/2024",
+     "quelle": "q-at-mccafe-2024",
+     "gewissheit": "offiziell (AT), andere Sauce, nur Anhaltspunkt"
+    }
+   ],
+   "rezept": {
+    "portionen": 4,
+    "zutaten": [
+     {
+      "menge": 600,
+      "einheit": "g",
+      "zutat": "Softeis aus dem Grundmix (gl-softeis-mix)",
+      "hinweis": "150 g pro Becher"
+     },
+     {
+      "menge": 150,
+      "einheit": "g",
+      "zutat": "gezuckerte Kondensmilch",
+      "hinweis": "für die Sauce"
+     },
+     {
+      "menge": 50,
+      "einheit": "g",
+      "zutat": "Zartbitterschokolade (50–60 %)",
+      "hinweis": "gehackt"
+     },
+     {
+      "menge": 15,
+      "einheit": "g",
+      "zutat": "Kakaopulver, entölt",
+      "hinweis": "für die dunkle Farbe"
+     },
+     {
+      "menge": 30,
+      "einheit": "g",
+      "zutat": "Glukosesirup",
+      "hinweis": "für Glanz"
+     },
+     {
+      "menge": 60,
+      "einheit": "ml",
+      "zutat": "Milch",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "Prise",
+      "zutat": "Salz",
+      "hinweis": ""
+     }
+    ],
+    "schritte": [
+     "Milch, Kakao, Glukosesirup und Salz im kleinen Topf glatt rühren und unter Rühren aufkochen.",
+     "Hitze herunterschalten, Kondensmilch einrühren und 2–3 Minuten leise köcheln.",
+     "Vom Herd nehmen, Schokolade dazugeben und rühren, bis sie geschmolzen ist und die Sauce glänzt.",
+     "10–15 Minuten abkühlen lassen – erst dann hat sie die richtige dicke Konsistenz.",
+     "Softeis in gekühlte Becher geben, je 2 EL Sauce darüber."
+    ],
+    "zeit_min": 25,
+    "zeit_aktiv_min": 10,
+    "kosten_ca_eur": 3.6,
+    "kosten_hinweis": "4 Becher inkl. Grundmix",
+    "geraete": [
+     "kleiner Topf",
+     "Schneebesen",
+     "Eismaschine"
+    ],
+    "variante_ohne_eismaschine": "Softeis nach gl-ohne-eismaschine oder angetautes Vanille-Milcheis."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Gezuckerte Kondensmilch ist die Basis der meisten Nachbauten – sie macht die Sauce zäh-glänzend wie im Becher.",
+     "konsens": "stark",
+     "gegenstimme": "Testküchen bevorzugen Kakao + Schokolade + Sahne; schmeckt schokoladiger, aber weniger wie das Vorbild.",
+     "quellen": [
+      "q-eathealthy-fudge",
+      "q-atk-fudge"
+     ]
+    },
+    {
+     "tipp": "Kein brauner Zucker – der schmeckt nach Melasse und macht die Sauce zu dunkel.",
+     "konsens": "einzelstimme",
+     "gegenstimme": "",
+     "quellen": [
+      "q-eathealthy-fudge"
+     ]
+    },
+    {
+     "tipp": "Für die US-Art (Hot Fudge) die Sauce warm servieren; für die deutsche Art zimmerwarm.",
+     "konsens": "mittel",
+     "gegenstimme": "",
+     "quellen": [
+      "q-eathealthy-fudge"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-sundae-schoko",
+    "q-de-pdf-2019",
+    "q-at-mccafe-2024",
+    "q-eathealthy-fudge",
+    "q-atk-fudge"
+   ],
+   "sicherheit": [
+    "Allergene: Milch; Schokolade kann Soja und Spuren von Nüssen enthalten.",
+    "Heiße Sauce kann spritzen – beim Aufkochen rühren und Abstand halten."
+   ]
+  },
+  {
+   "id": "shake-vanille",
+   "kategorie": "shake",
+   "generischer_name": "Dicker Vanille-Milchshake",
+   "vorbild": "Milchshake Vanillegeschmack (0,25 l / 0,4 l)",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Eiskalt, so dick, dass der Strohhalm kurz stehen bleibt, aber noch trinkbar; feinporig-cremig statt schaumig; mild-süßer Vanillegeschmack. Er wird nicht aus Kugeleis gemixt, sondern aus einem eigenen, fettarmen Shake-Mix, der im Automaten halb gefroren und mit Sirup verwirbelt wird.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "'Milch Shake Mix 2,5 % Fett' + 'Sirup Vanille'; im Auszug: Vollmilch, Zucker, Süßmolkenpulver, Glukosesirup, Sahne, Emulgator, Stabilisatoren, Vanillearoma",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug (Zuordnung Mix/Sirup nicht ganz eindeutig)"
+    },
+    {
+     "fakt": "Milch Shake Mix (2,5 %): Milch, Molkenpulver, Zucker, Glucosesirup, Stabilisator; Sirup Vanille: Wasser, Zucker, Glucosesirup, Frucht- und Gemüsekonzentrate, Säuerungsmittel …",
+     "land": "AT",
+     "stand": "12/2025",
+     "quelle": "q-at-pdf-2025-12",
+     "gewissheit": "offiziell (AT), Suchauszug, abgeschnitten"
+    },
+    {
+     "fakt": "Stabilisatoren Guarkernmehl (E412), Carrageen (E407), Johannisbrotkernmehl (E410)",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-meinespeisekarten-shake",
+     "gewissheit": "Drittseite"
+    },
+    {
+     "fakt": "Shake und Softeis kommen aus derselben Kombi-Maschine mit zwei Behältern und zwei Gefrierzylindern",
+     "land": "allgemein",
+     "stand": "2026",
+     "quelle": "q-wiki-machine",
+     "gewissheit": "Lexikon"
+    }
+   ],
+   "rezept": {
+    "portionen": 2,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "Rezept",
+      "zutat": "Shake-Mix (gl-shake-mix), davon die Hälfte als Eiswürfel gefroren",
+      "hinweis": "ca. 540 g"
+     },
+     {
+      "menge": 1.5,
+      "einheit": "TL",
+      "zutat": "Vanilleextrakt",
+      "hinweis": "oder 20 ml Vanillesirup (100 g Zucker + 100 ml Wasser + 1 Vanilleschote 3 Minuten kochen)"
+     }
+    ],
+    "schritte": [
+     "Zwei Gläser und den Mixbecher 15 Minuten ins Gefrierfach stellen.",
+     "Die gefrorenen Mix-Würfel 5 Minuten antauen lassen.",
+     "Würfel, den flüssigen kalten Mix und die Vanille in den Mixer geben.",
+     "Fünfmal kurz pulsen, dann 20–30 Sekunden auf hoher Stufe mixen, bis der Shake dick, glatt und ohne Eisstückchen ist.",
+     "Ist er zu dick, 1–2 EL kalte Milch zugeben; ist er zu dünn, 2–3 Würfel mehr. Sofort mit breitem Strohhalm servieren."
+    ],
+    "zeit_min": 280,
+    "zeit_aktiv_min": 10,
+    "kosten_ca_eur": 1.25,
+    "kosten_hinweis": "2 Shakes à ca. 0,3 l (≈ 0,65 € pro Shake)",
+    "geraete": [
+     "Standmixer (kräftig)",
+     "Eiswürfelformen",
+     "breite Strohhalme"
+    ],
+    "variante_ohne_eismaschine": "Das Hauptrezept braucht keine Eismaschine (Gefrierfach + Mixer). Schnellweg ohne Vorbereitung: 300 g festes Vanille-Milcheis, 100 ml kalte Vollmilch, 1 EL Milchpulver, 1 Messerspitze Guarkernmehl und 1 TL Vanilleextrakt 20–30 Sekunden mixen. Mit Eismaschine: den ganzen Mix 10–12 Minuten anfrieren, bis er dick, aber noch gießbar ist, dann mit der Vanille 5 Sekunden mixen."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Viel Gefrorenes, wenig Flüssiges: bei gekauftem Eis etwa 2 Teile Eis auf 1 Teil Milch.",
+     "konsens": "stark",
+     "gegenstimme": "Zu wenig Milch lässt schwache Mixer heiß laufen; dann lieber eine Küchenmaschine nehmen, die macht es sogar dicker.",
+     "quellen": [
+      "q-copykat-shamrock",
+      "q-izzy-shake"
+     ]
+    },
+    {
+     "tipp": "Festes, eher fettarmes Milcheis statt luftigem Billig-Eis – luftiges Eis wird dünn und schaumig.",
+     "konsens": "stark",
+     "gegenstimme": "Manche schwören auf Sahneeis; schmeckt reichhaltiger, aber 'sahniger' als das fettarme Original.",
+     "quellen": [
+      "q-copykat-shamrock",
+      "q-izzy-shake"
+     ]
+    },
+    {
+     "tipp": "Eine Messerspitze Guarkernmehl ersetzt die Stabilisatoren der Original-Liste: Der Shake bleibt länger dick und trennt sich nicht.",
+     "konsens": "mittel",
+     "gegenstimme": "Zu viel davon macht ihn schleimig – wirklich nur eine Messerspitze.",
+     "quellen": [
+      "q-meinespeisekarten-shake"
+     ]
+    },
+    {
+     "tipp": "Milchpulver gibt den 'vollen' Milchgeschmack, den im Original Molken- bzw. Süßmolkenpulver liefert.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": [
+      "q-de-pdf-2019",
+      "q-at-pdf-2025-12"
+     ]
+    },
+    {
+     "tipp": "Nachbau-Klassiker (Top Secret Recipes): einfach Vanilleeis und fettarme Milch kräftig mixen – Prinzip ja, aber für die typische Dicke reicht das meist nicht.",
+     "konsens": "mittel",
+     "gegenstimme": "Viele finden diese einfache Variante völlig ausreichend.",
+     "quellen": [
+      "q-tsr-shakes"
+     ]
+    },
+    {
+     "tipp": "Forenwissen über Presseberichte: Mitarbeiter berichten, dass Shake und Softeis aus fertigem Mix im Automaten kommen – nicht aus Eis plus Milch. Deshalb hier der Weg über einen eigenen, angefrorenen Mix.",
+     "konsens": "mittel",
+     "gegenstimme": "In den USA wird der Shake aus Softeis + Sirup + Sahnehaube gebaut – je nach Land verschieden.",
+     "quellen": [
+      "q-dailydot-mix",
+      "q-de-pdf-2019"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-pdf-2019",
+    "q-at-pdf-2025-12",
+    "q-meinespeisekarten-shake",
+    "q-wiki-machine",
+    "q-dailydot-mix",
+    "q-tsr-shakes",
+    "q-copykat-shamrock",
+    "q-izzy-shake"
+   ],
+   "sicherheit": [
+    "Allergene: Milch.",
+    "Nie mit Löffel oder Hand in den laufenden Mixer greifen; Mixer bei Stillstand mit dem Stößel nachschieben.",
+    "Guarkernmehl sparsam dosieren (größere Mengen können Blähungen machen)."
+   ]
+  },
+  {
+   "id": "shake-erdbeer",
+   "kategorie": "shake",
+   "generischer_name": "Dicker Erdbeer-Milchshake",
+   "vorbild": "Milchshake Erdbeergeschmack",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Hellrosa, sehr süß und bonbonartig nach Erdbeere, ohne Kerne und Fruchtstücke – der Geschmack kommt aus einem klaren Erdbeersirup, nicht aus frischen Früchten. Gleiche dicke Textur wie der Vanille-Shake.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "'Sirup Erdbeere': Zucker, Wasser, Glukosesirup, Erdbeersaftkonzentrat …",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug (Rest abgeschnitten)"
+    },
+    {
+     "fakt": "Basis: derselbe 'Milch Shake Mix 2,5 % Fett' wie Vanille",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Farbe mit Rote-Bete-Pulver, Erdbeersaftkonzentrat in Wasser – nur in einem Lokalzeitungs-Artikel behauptet, nicht belegt",
+     "land": "DE",
+     "stand": "unbekannt",
+     "quelle": "q-karlsruhe-insider",
+     "gewissheit": "unsicher"
+    }
+   ],
+   "rezept": {
+    "portionen": 2,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "Rezept",
+      "zutat": "Shake-Mix (gl-shake-mix), davon die Hälfte als Eiswürfel gefroren",
+      "hinweis": "ca. 540 g"
+     },
+     {
+      "menge": 200,
+      "einheit": "g",
+      "zutat": "Erdbeeren (TK)",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 80,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 30,
+      "einheit": "g",
+      "zutat": "Glukosesirup",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 1,
+      "einheit": "EL",
+      "zutat": "Zitronensaft",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 3,
+      "einheit": "Tropfen",
+      "zutat": "Rote-Bete-Saft",
+      "hinweis": "optional, nur für die Farbe"
+     }
+    ],
+    "schritte": [
+     "Sirup: Erdbeeren, Zucker, Glukosesirup und Zitronensaft 5 Minuten köcheln, fein pürieren und durch ein Sieb streichen (Kerne raus). Abkühlen lassen – ergibt ca. 200 ml.",
+     "Gläser und Mixbecher 15 Minuten ins Gefrierfach stellen; Mix-Würfel 5 Minuten antauen lassen.",
+     "Würfel, flüssigen Mix und 80 ml Erdbeersirup (nach Geschmack bis 100 ml) in den Mixer geben, nach Wunsch die Rote-Bete-Tropfen.",
+     "Fünfmal pulsen, dann 20–30 Sekunden auf hoher Stufe glatt mixen.",
+     "Sofort servieren. Rest-Sirup hält im Kühlschrank etwa 1 Woche."
+    ],
+    "zeit_min": 290,
+    "zeit_aktiv_min": 20,
+    "kosten_ca_eur": 1.7,
+    "kosten_hinweis": "2 Shakes, Sirup anteilig (≈ 0,85 € pro Shake)",
+    "geraete": [
+     "Standmixer",
+     "Topf",
+     "feines Sieb",
+     "Eiswürfelformen"
+    ],
+    "variante_ohne_eismaschine": "Hauptrezept braucht keine Eismaschine. Schnellweg: 300 g festes Vanille-Milcheis, 60 ml Milch, 60 ml Erdbeersirup, 1 Messerspitze Guarkernmehl – 20–30 Sekunden mixen."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Sirup statt frischer Erdbeeren: Frische Früchte machen den Shake fruchtig-säuerlich und kernig – lecker, aber nicht wie das Vorbild.",
+     "konsens": "mittel",
+     "gegenstimme": "Viele mögen die Variante mit echten Früchten lieber und nehmen den Unterschied in Kauf.",
+     "quellen": [
+      "q-de-pdf-2019"
+     ]
+    },
+    {
+     "tipp": "Sirup komplett kalt verwenden – warmer Sirup taut den Mix an und der Shake wird dünn.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    },
+    {
+     "tipp": "Die Farbe ist im Original kräftiger rosa als mit Erdbeeren allein; ein paar Tropfen Rote-Bete-Saft schaffen das ohne Beigeschmack.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Ohne Farbe schmeckt es genauso – reine Optik.",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-pdf-2019",
+    "q-meinespeisekarten-shake",
+    "q-tsr-shakes",
+    "q-copykat-shamrock",
+    "q-karlsruhe-insider"
+   ],
+   "sicherheit": [
+    "Allergene: Milch.",
+    "Heißer Fruchtsirup spritzt beim Pürieren – vorher etwas abkühlen lassen, Mixer-Deckel mit Tuch festhalten."
+   ]
+  },
+  {
+   "id": "shake-schoko",
+   "kategorie": "shake",
+   "generischer_name": "Dicker Schoko-Milchshake",
+   "vorbild": "Milchshake Schokogeschmack",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Milchschokoladig und süß, eher nach Kakao als nach dunkler Schokolade, hellbraun; gleiche dicke, eiskalte Textur wie die anderen Shakes.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Basis: 'Milch Shake Mix 2,5 % Fett' + Schoko-Sirup; die Zutaten des Schoko-Sirups sind im Auszug unvollständig – nicht belegt",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug; Sirup offen"
+    },
+    {
+     "fakt": "Alle drei Sorten auf demselben Mix",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-meinespeisekarten-shake",
+     "gewissheit": "Drittseite"
+    }
+   ],
+   "rezept": {
+    "portionen": 2,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "Rezept",
+      "zutat": "Shake-Mix (gl-shake-mix), davon die Hälfte als Eiswürfel gefroren",
+      "hinweis": "ca. 540 g"
+     },
+     {
+      "menge": 25,
+      "einheit": "g",
+      "zutat": "Kakaopulver, entölt",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 70,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 15,
+      "einheit": "g",
+      "zutat": "Glukosesirup",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 80,
+      "einheit": "ml",
+      "zutat": "Wasser",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 1,
+      "einheit": "Prise",
+      "zutat": "Salz",
+      "hinweis": ""
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Vanilleextrakt",
+      "hinweis": "rundet ab"
+     }
+    ],
+    "schritte": [
+     "Sirup: Kakao, Zucker und Salz trocken mischen, mit Wasser und Glukosesirup glatt rühren, aufkochen und 1 Minute köcheln. Vanille einrühren, abkühlen lassen – ergibt ca. 150 ml.",
+     "Gläser und Mixbecher 15 Minuten ins Gefrierfach stellen; Mix-Würfel 5 Minuten antauen lassen.",
+     "Würfel, flüssigen Mix und 80 ml Schoko-Sirup in den Mixer geben.",
+     "Fünfmal pulsen, dann 20–30 Sekunden auf hoher Stufe glatt mixen.",
+     "Sofort servieren."
+    ],
+    "zeit_min": 285,
+    "zeit_aktiv_min": 15,
+    "kosten_ca_eur": 1.4,
+    "kosten_hinweis": "2 Shakes, Sirup fast ganz verbraucht (≈ 0,70 € pro Shake)",
+    "geraete": [
+     "Standmixer",
+     "kleiner Topf",
+     "Eiswürfelformen"
+    ],
+    "variante_ohne_eismaschine": "Hauptrezept braucht keine Eismaschine. Schnellweg: 300 g festes Vanille-Milcheis, 80 ml Milch, 2 gehäufte EL Kakaogetränkepulver, 1 Messerspitze Guarkernmehl – 20–30 Sekunden mixen."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Kakao-Sirup oder Kakaogetränkepulver statt geschmolzener Schokolade – das trifft den milden 'Kakao'-Geschmack; so macht es auch der bekannte Nachbau von Top Secret Recipes.",
+     "konsens": "mittel",
+     "gegenstimme": "Mit echter Schokolade wird es reichhaltiger, aber fettiger und weniger wie das Original.",
+     "quellen": [
+      "q-tsr-shakes"
+     ]
+    },
+    {
+     "tipp": "Kakao im Sirup kurz aufkochen – sonst schmeckt er mehlig und bildet Klümpchen.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    },
+    {
+     "tipp": "Eine Prise Salz verstärkt den Schokogeschmack deutlich.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-pdf-2019",
+    "q-meinespeisekarten-shake",
+    "q-tsr-shakes",
+    "q-copykat-shamrock",
+    "q-izzy-shake"
+   ],
+   "sicherheit": [
+    "Allergene: Milch.",
+    "Kakao enthält etwas Koffein und Theobromin – für Kleinkinder nur in kleinen Mengen."
+   ]
+  },
+  {
+   "id": "apfeltasche",
+   "kategorie": "gebaeck",
+   "generischer_name": "Heiße Apfeltasche, frittiert",
+   "vorbild": "Heiße Apfeltasche",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Ein flaches, rechteckiges Teigkissen mit blasiger, goldbrauner, sehr knuspriger Kruste und einer heißen, gelartig gebundenen Füllung aus kleinen Apfelwürfeln mit Zimt. In Deutschland wird sie – anders als in den USA – bis heute frittiert, nicht gebacken.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Zutaten: Trinkwasser, 23 % Äpfel, Weizenmehl, pflanzliche Öle (Palm, Raps), Zucker, modifizierte Maisstärke, Dextrose, Salz, Gewürze (gemahlener Zimt, gemahlene Muskatnuss), Zitronensaftkonzentrat, karamellisierter Zuckersirup, Cassia-Extrakt",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-apfeltasche",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Ältere Liste: 22 % Äpfel, Verdickungsmittel E1422 und E1412 (modifizierte Stärken); ohne Milch und Ei (nicht offiziell als vegan beworben)",
+     "land": "DE",
+     "stand": "2019",
+     "quelle": "q-de-pdf-2019",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Deutschland frittiert bis heute; ein TV-Verbrauchermagazin hat 2026 die Herstellung nachgestellt: tiefgefroren, dann frittiert",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-meinespeisekarten-apfel",
+     "gewissheit": "Drittseite"
+    },
+    {
+     "fakt": "Österreich: seit Einführung frittiert",
+     "land": "AT",
+     "stand": "2026",
+     "quelle": "q-heute-apfel",
+     "gewissheit": "Presse"
+    },
+    {
+     "fakt": "USA: seit 1992 gebacken statt frittiert; 2018 neu mit Gitterteig und weniger Fett (240 kcal / 11 g statt 250 kcal / 13 g)",
+     "land": "USA",
+     "stand": "2018",
+     "quelle": "q-bakingbusiness",
+     "gewissheit": "Fachpresse"
+    },
+    {
+     "fakt": "Schweiz: karamellisierte Äpfel mit einem Hauch Zimt in Blätterteig",
+     "land": "CH",
+     "stand": "2026",
+     "quelle": "q-ch-applepie",
+     "gewissheit": "offiziell (CH)"
+    },
+    {
+     "fakt": "USA 2026: frittierte Version nach 34 Jahren zeitweise zurück (ab 23. Juni)",
+     "land": "USA",
+     "stand": "2026",
+     "quelle": "q-heute-apfel",
+     "gewissheit": "Presse"
+    }
+   ],
+   "rezept": {
+    "portionen": 6,
+    "zutaten": [
+     {
+      "menge": 250,
+      "einheit": "g",
+      "zutat": "Weizenmehl Type 405",
+      "hinweis": "Teig"
+     },
+     {
+      "menge": 1,
+      "einheit": "TL",
+      "zutat": "Zucker",
+      "hinweis": "Teig"
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Salz",
+      "hinweis": "Teig"
+     },
+     {
+      "menge": 130,
+      "einheit": "g",
+      "zutat": "kalte pflanzliche Block-Margarine",
+      "hinweis": "Teig; wie im Original ohne Milchfett – Butter geht auch"
+     },
+     {
+      "menge": 80,
+      "einheit": "ml",
+      "zutat": "eiskaltes Wasser",
+      "hinweis": "Teig; 70–90 ml je nach Mehl"
+     },
+     {
+      "menge": 350,
+      "einheit": "g",
+      "zutat": "säuerliche Äpfel (z. B. Boskoop, Elstar), geschält",
+      "hinweis": "Füllung; in 5-mm-Würfel"
+     },
+     {
+      "menge": 60,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": "Füllung"
+     },
+     {
+      "menge": 100,
+      "einheit": "ml",
+      "zutat": "Wasser",
+      "hinweis": "Füllung"
+     },
+     {
+      "menge": 1,
+      "einheit": "EL",
+      "zutat": "Zitronensaft",
+      "hinweis": "Füllung"
+     },
+     {
+      "menge": 1,
+      "einheit": "TL",
+      "zutat": "Zimt (Supermarkt-Zimt ist meist Cassia – wie im Original)",
+      "hinweis": "Füllung"
+     },
+     {
+      "menge": 1,
+      "einheit": "Prise",
+      "zutat": "Muskatnuss, gerieben",
+      "hinweis": "Füllung – steht wirklich in der Original-Liste"
+     },
+     {
+      "menge": 1,
+      "einheit": "Prise",
+      "zutat": "Salz",
+      "hinweis": "Füllung"
+     },
+     {
+      "menge": 15,
+      "einheit": "g",
+      "zutat": "Speisestärke",
+      "hinweis": "Füllung; in 2 EL Wasser angerührt"
+     },
+     {
+      "menge": 1,
+      "einheit": "EL",
+      "zutat": "Karamellsirup oder heller Zuckerrübensirup",
+      "hinweis": "Füllung; für den karamelligen Ton"
+     },
+     {
+      "menge": 1,
+      "einheit": "l",
+      "zutat": "Rapsöl oder Frittierfett",
+      "hinweis": "zum Frittieren"
+     }
+    ],
+    "schritte": [
+     "Teig: Mehl, Zucker und Salz mischen. Margarine in kleinen Würfeln mit den Fingerspitzen einreiben, bis es krümelig ist. Wasser zugeben und rasch zu einem Teig zusammendrücken – nicht kneten. Flach drücken, eingewickelt 30 Minuten kühlen.",
+     "Füllung: Äpfel mit Zucker, Wasser, Zitronensaft, Zimt, Muskat und Salz 5 Minuten köcheln – die Würfel sollen noch leicht Biss haben. Angerührte Stärke einrühren und 1 Minute kochen, bis die Füllung dick und glasig ist. Sirup unterrühren.",
+     "Füllung vollständig abkühlen lassen (am besten 30 Minuten im Kühlschrank). Warme Füllung weicht den Teig auf.",
+     "Teig 2–3 mm dünn ausrollen und 12 Rechtecke von ca. 12 × 7 cm schneiden. Auf 6 davon je 1,5 EL Füllung geben, 1 cm Rand frei lassen.",
+     "Ränder mit Wasser bepinseln, die übrigen Rechtecke auflegen und die Ränder mit einer Gabel fest andrücken. Für die Frittier-Variante keine Schlitze einschneiden.",
+     "Die Taschen 30 Minuten einfrieren – so wird die Kruste blasig und sie platzen seltener.",
+     "Öl in einem hohen Topf auf 175 °C erhitzen. Je 2–3 Taschen (lose Eiskristalle vorher abklopfen) 4–5 Minuten goldbraun frittieren, einmal wenden.",
+     "Auf einem Gitter abtropfen lassen und 10 Minuten ruhen lassen – die Füllung ist innen viel heißer als die Kruste."
+    ],
+    "zeit_min": 120,
+    "zeit_aktiv_min": 50,
+    "kosten_ca_eur": 2.8,
+    "kosten_hinweis": "6 Taschen inkl. anteiligem Frittieröl (≈ 0,47 € pro Stück)",
+    "geraete": [
+     "hoher Topf oder Fritteuse",
+     "Frittier- oder Küchenthermometer",
+     "Nudelholz",
+     "Gabel",
+     "Schaumlöffel",
+     "Abtropfgitter"
+    ],
+    "variante_gebacken": "Taschen mit 2–3 Schlitzen versehen, mit Pflanzendrink oder verquirltem Ei bestreichen, mit Zimtzucker bestreuen und bei 200 °C Ober-/Unterhitze 22–25 Minuten backen (gefroren: 3 Minuten länger). Weniger Fett, Kruste mürber statt blasig – so wie die US-Version seit 1992.",
+    "variante_blaetterteig": "Schnellste Version: fertiger Blätterteig statt Eigenteig, gebacken wie oben. Blättrig-zart, schmeckt gut, aber anders als das frittierte Vorbild.",
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Gefroren frittieren: Die Taschen vorher einfrieren – so macht es nach dem TV-Nachbau auch das Original. Die Füllung kocht nicht zu früh, der Teig bläht sich zu Blasen.",
+     "konsens": "mittel",
+     "gegenstimme": "Frisch frittiert geht auch, die Taschen platzen dann aber eher auf.",
+     "quellen": [
+      "q-meinespeisekarten-apfel"
+     ]
+    },
+    {
+     "tipp": "Mürbeteig aus Fett, Mehl und Wasser trifft die blasige Frittier-Kruste besser als Blätterteig.",
+     "konsens": "mittel",
+     "gegenstimme": "Die meisten deutschen Nachbau-Rezepte nehmen Blätterteig, weil es einfacher ist; die Schweizer Version ist offiziell Blätterteig.",
+     "quellen": [
+      "q-sallys-apfel",
+      "q-backefix-apfel",
+      "q-ch-applepie"
+     ]
+    },
+    {
+     "tipp": "Muskat und ein Hauch Karamell gehören rein – beides steht in der deutschen Zutatenliste und macht den 'typischen' Geschmack aus.",
+     "konsens": "stark",
+     "gegenstimme": "",
+     "quellen": [
+      "q-de-apfeltasche"
+     ]
+    },
+    {
+     "tipp": "Kleine Apfelwürfel und eine mit Stärke gebundene, fast geleeartige Füllung – nicht Apfelmus, nicht große Scheiben.",
+     "konsens": "stark",
+     "gegenstimme": "Wer es fruchtiger mag, nimmt größere Stücke – dann läuft beim Reinbeißen mehr Saft.",
+     "quellen": [
+      "q-de-apfeltasche",
+      "q-de-pdf-2019"
+     ]
+    },
+    {
+     "tipp": "Mischung aus süßen und säuerlichen Äpfeln: Die US-Version nutzt mehrere Sorten gemischt.",
+     "konsens": "einzelstimme",
+     "gegenstimme": "",
+     "quellen": [
+      "q-tastingtable-apples"
+     ]
+    },
+    {
+     "tipp": "Frittiert oder gebacken? In Foren und Presse gilt die frittierte Fassung als die 'echte' – die US-Kette hat sie 2026 nach 34 Jahren wegen der Nachfrage zeitweise zurückgebracht.",
+     "konsens": "mittel",
+     "gegenstimme": "Gebacken hat deutlich weniger Fett und ist einfacher.",
+     "quellen": [
+      "q-heute-apfel",
+      "q-bakingbusiness"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-apfeltasche",
+    "q-de-pdf-2019",
+    "q-meinespeisekarten-apfel",
+    "q-heute-apfel",
+    "q-bakingbusiness",
+    "q-us-applepie",
+    "q-ch-applepie",
+    "q-sallys-apfel",
+    "q-backefix-apfel",
+    "q-tastingtable-apples",
+    "q-bfr-cumarin"
+   ],
+   "sicherheit": [
+    "Frittierfett: Topf höchstens zu einem Drittel füllen, Temperatur mit Thermometer halten (nicht über 180 °C), brennendes Fett nie mit Wasser löschen – Deckel drauf, Herd aus.",
+    "Gefrorene Taschen vor dem Eintauchen abklopfen; Eis und Wasser lassen heißes Fett spritzen.",
+    "Die Füllung ist direkt nach dem Frittieren viel heißer als die Kruste – Verbrühungsgefahr, besonders für Kinder. 10 Minuten warten.",
+    "Allergene: Gluten (Weizen). Ohne Milch und Ei, wenn eine vegane Margarine verwendet wird.",
+    "Cassia-Zimt enthält Cumarin; in diesen Mengen unbedenklich, wer täglich viel Zimt isst, greift besser zu Ceylon-Zimt (BfR)."
+   ]
+  },
+  {
+   "id": "muffin-schoko",
+   "kategorie": "gebaeck",
+   "generischer_name": "Großer Schoko-Muffin mit Schokostücken",
+   "vorbild": "Schoko Muffin aus dem Café-Bereich (AT/CH; in DE wechselnde Sorten)",
+   "vorbild_status": "In AT/CH belegt; für DE nicht als aktuelles Produkt bestätigt",
+   "was_es_ausmacht": "Großer, hoch gewölbter Muffin mit dunklem, saftigem Kakaoteig, innen Schokostücke, oben eine knackige Schicht Schokostückchen – 'Bäckerei-Kuppel' statt flacher Haushalts-Muffin.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Schweiz: Schoko-Muffin mit knackigen Schokostücken obendrauf",
+     "land": "CH",
+     "stand": "2026",
+     "quelle": "q-ch-schokomuffin",
+     "gewissheit": "offiziell (CH), Suchauszug"
+    },
+    {
+     "fakt": "Österreich: Schoko Muffin und Heidelbeer Muffin in der Café-Zutatenliste",
+     "land": "AT",
+     "stand": "03/2024",
+     "quelle": "q-at-mccafe-2024",
+     "gewissheit": "offiziell (AT), nur Produktnamen gesehen"
+    }
+   ],
+   "rezept": {
+    "portionen": 8,
+    "zutaten": [
+     {
+      "menge": 240,
+      "einheit": "g",
+      "zutat": "Weizenmehl Type 405",
+      "hinweis": ""
+     },
+     {
+      "menge": 40,
+      "einheit": "g",
+      "zutat": "Kakaopulver, entölt",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "TL",
+      "zutat": "Backpulver",
+      "hinweis": ""
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Natron",
+      "hinweis": ""
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Salz",
+      "hinweis": ""
+     },
+     {
+      "menge": 180,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "Stück",
+      "zutat": "Eier (Größe M)",
+      "hinweis": ""
+     },
+     {
+      "menge": 120,
+      "einheit": "ml",
+      "zutat": "neutrales Öl",
+      "hinweis": "Öl statt Butter hält den Muffin tagelang saftig"
+     },
+     {
+      "menge": 200,
+      "einheit": "ml",
+      "zutat": "Buttermilch",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "TL",
+      "zutat": "Vanilleextrakt",
+      "hinweis": ""
+     },
+     {
+      "menge": 200,
+      "einheit": "g",
+      "zutat": "Zartbitter-Schokodrops oder gehackte Schokolade",
+      "hinweis": "150 g in den Teig, 50 g obendrauf"
+     }
+    ],
+    "schritte": [
+     "Mehl, Kakao, Backpulver, Natron und Salz mischen. In einer zweiten Schüssel Zucker, Eier, Öl, Buttermilch und Vanille verquirlen.",
+     "Flüssiges zum Trockenen geben und nur so lange rühren, bis kein Mehl mehr zu sehen ist – Klümpchen sind in Ordnung. 150 g Schokolade unterheben.",
+     "Teig abgedeckt mindestens 30 Minuten, besser über Nacht, im Kühlschrank ruhen lassen.",
+     "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Ein 12er-Muffinblech mit 8 Papierförmchen auslegen, möglichst jede zweite Mulde (mehr Hitze von der Seite).",
+     "Förmchen bis zum Rand füllen, restliche Schokolade daraufstreuen.",
+     "5 Minuten bei 220 °C backen, dann ohne die Tür zu öffnen auf 180 °C herunterschalten und 15–18 Minuten weiterbacken (Stäbchenprobe: feuchte Krümel sind gut).",
+     "5 Minuten im Blech, dann auf dem Gitter auskühlen lassen."
+    ],
+    "zeit_min": 80,
+    "zeit_aktiv_min": 20,
+    "kosten_ca_eur": 4.2,
+    "kosten_hinweis": "8 große Muffins (≈ 0,53 € pro Stück)",
+    "geraete": [
+     "Muffinblech",
+     "Papierförmchen",
+     "2 Schüsseln",
+     "Schneebesen",
+     "Teigschaber"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Erst heiß, dann normal: 5 Minuten bei ca. 220 °C, dann ohne Türöffnen auf 180 °C – das treibt die Kuppel hoch.",
+     "konsens": "stark",
+     "gegenstimme": "Bei Umluft die Temperatur senken, sonst wird der Rand zu dunkel.",
+     "quellen": [
+      "q-tastingtable-muffins",
+      "q-food52-muffins"
+     ]
+    },
+    {
+     "tipp": "Dicken Teig über Nacht im Kühlschrank ruhen lassen – höher, saftiger, zarter.",
+     "konsens": "stark",
+     "gegenstimme": "30 Minuten Ruhe während des Vorheizens reichen vielen auch.",
+     "quellen": [
+      "q-handletheheat-muffins"
+     ]
+    },
+    {
+     "tipp": "Förmchen bis zum Rand füllen.",
+     "konsens": "mittel",
+     "gegenstimme": "Andere empfehlen drei Viertel, damit nichts überläuft – hängt von der Teigdicke ab.",
+     "quellen": [
+      "q-handletheheat-muffins",
+      "q-food52-muffins"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-ch-schokomuffin",
+    "q-at-mccafe-2024",
+    "q-tastingtable-muffins",
+    "q-food52-muffins",
+    "q-handletheheat-muffins"
+   ],
+   "sicherheit": [
+    "Allergene: Gluten, Ei, Milch; Schokolade kann Soja und Nussspuren enthalten.",
+    "Rohen Teig mit Ei nicht naschen, wenn er über Nacht steht."
+   ]
+  },
+  {
+   "id": "muffin-heidelbeer",
+   "kategorie": "gebaeck",
+   "generischer_name": "Heidelbeer-Muffin mit Zuckerkruste",
+   "vorbild": "Heidelbeer Muffin aus dem Café-Bereich (AT/CH)",
+   "vorbild_status": "In AT/CH belegt; DE hat wechselnde Sorten (u. a. Himbeer-Cheesecake, Marmor)",
+   "was_es_ausmacht": "Heller, lockerer Vanilleteig mit vielen ganzen Heidelbeeren, die beim Backen lila Schlieren ziehen, und einer leicht knusprigen Zuckerkruste auf der Kuppel.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Heidelbeer Muffin in der Café-Zutatenliste (Österreich) und als Produktseite (Schweiz)",
+     "land": "AT/CH",
+     "stand": "2024/2026",
+     "quelle": "q-at-mccafe-2024",
+     "gewissheit": "offiziell (AT/CH), nur Produktname"
+    },
+    {
+     "fakt": "Deutschland nennt im Café-Bereich u. a. Himbeer Cheesecake Muffin und Marmor Muffin",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-mccafe",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 8,
+    "zutaten": [
+     {
+      "menge": 280,
+      "einheit": "g",
+      "zutat": "Weizenmehl Type 405",
+      "hinweis": "+ 1 EL zum Wälzen der Beeren"
+     },
+     {
+      "menge": 2,
+      "einheit": "TL",
+      "zutat": "Backpulver",
+      "hinweis": ""
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Salz",
+      "hinweis": ""
+     },
+     {
+      "menge": 170,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "Stück",
+      "zutat": "Eier (Größe M)",
+      "hinweis": ""
+     },
+     {
+      "menge": 110,
+      "einheit": "ml",
+      "zutat": "neutrales Öl",
+      "hinweis": ""
+     },
+     {
+      "menge": 180,
+      "einheit": "ml",
+      "zutat": "Buttermilch",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "TL",
+      "zutat": "Vanilleextrakt",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "TL",
+      "zutat": "Zitronenabrieb (Bio)",
+      "hinweis": "optional"
+     },
+     {
+      "menge": 220,
+      "einheit": "g",
+      "zutat": "Heidelbeeren (frisch oder TK, nicht aufgetaut)",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "EL",
+      "zutat": "grober Zucker",
+      "hinweis": "für die Kruste"
+     }
+    ],
+    "schritte": [
+     "Mehl, Backpulver und Salz mischen. Zucker, Eier, Öl, Buttermilch, Vanille und Zitronenabrieb verquirlen.",
+     "Beides nur kurz verrühren, bis kein Mehl mehr zu sehen ist.",
+     "Heidelbeeren in 1 EL Mehl wälzen (dann sinken sie nicht ab) und vorsichtig unterheben.",
+     "Teig mindestens 30 Minuten kühl ruhen lassen; Ofen auf 220 °C Ober-/Unterhitze vorheizen.",
+     "8 Förmchen randvoll füllen, mit grobem Zucker bestreuen.",
+     "5 Minuten bei 220 °C, dann ohne Türöffnen 16–18 Minuten bei 180 °C backen.",
+     "Kurz im Blech, dann auf dem Gitter auskühlen lassen."
+    ],
+    "zeit_min": 70,
+    "zeit_aktiv_min": 20,
+    "kosten_ca_eur": 4.6,
+    "kosten_hinweis": "8 Muffins mit TK-Heidelbeeren (≈ 0,58 € pro Stück)",
+    "geraete": [
+     "Muffinblech",
+     "Papierförmchen",
+     "2 Schüsseln",
+     "Teigschaber"
+    ],
+    "varianten": [
+     {
+      "name": "Himbeer-Cheesecake (DE-Sorte)",
+      "aenderung": "Statt Heidelbeeren 150 g Himbeeren; 150 g Frischkäse mit 30 g Zucker und 1 Eigelb glatt rühren und je 1 TL in die Mitte jedes Muffins drücken."
+     },
+     {
+      "name": "Marmor (DE-Sorte)",
+      "aenderung": "Ohne Beeren; ein Drittel des Teigs mit 15 g Kakao und 2 EL Milch dunkel färben und abwechselnd einfüllen, mit einem Holzstab einmal durchziehen."
+     }
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Gefrorene Beeren direkt aus dem Gefrierfach verwenden und mit Mehl bestäuben – sie färben den Teig weniger und sinken nicht ab.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Mit frischen Beeren werden die Muffins etwas luftiger.",
+     "quellen": []
+    },
+    {
+     "tipp": "Heiß anbacken (5 Minuten ca. 220 °C) und Teig ruhen lassen für die hohe Kuppel.",
+     "konsens": "stark",
+     "gegenstimme": "",
+     "quellen": [
+      "q-tastingtable-muffins",
+      "q-handletheheat-muffins"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-at-mccafe-2024",
+    "q-ch-heidelbeermuffin",
+    "q-de-mccafe",
+    "q-tastingtable-muffins",
+    "q-handletheheat-muffins"
+   ],
+   "sicherheit": [
+    "Allergene: Gluten, Ei, Milch (Cheesecake-Variante: zusätzlich Frischkäse).",
+    "TK-Beeren für Rohverzehr (z. B. Deko) vorher erhitzen – Empfehlung des BfR wegen möglicher Noroviren; im Muffin werden sie ohnehin durchgebacken."
+   ]
+  },
+  {
+   "id": "muffin-apfel-salzkaramell",
+   "kategorie": "gebaeck",
+   "generischer_name": "Apfel-Muffin mit Salzkaramell-Kern",
+   "vorbild": "Apple Salted Caramel Muffin",
+   "vorbild_status": "DE, saisonal ('für kalte Tage')",
+   "was_es_ausmacht": "Weicher Vanille-Zimt-Teig mit Apfelstückchen und einem flüssigen, leicht salzigen Karamellkern in der Mitte.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Weicher Muffin mit cremiger Salted-Caramel-Füllung und Apfelstücken; saisonal",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-muffin-apfel",
+     "gewissheit": "offiziell, Suchauszug (keine Zutatenliste)"
+    }
+   ],
+   "rezept": {
+    "portionen": 8,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "Rezept",
+      "zutat": "Teig wie 'muffin-heidelbeer', aber ohne Beeren und Zitrone",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "TL",
+      "zutat": "Zimt",
+      "hinweis": "in den Teig"
+     },
+     {
+      "menge": 200,
+      "einheit": "g",
+      "zutat": "Apfel, geschält, in 5-mm-Würfeln",
+      "hinweis": ""
+     },
+     {
+      "menge": 8,
+      "einheit": "TL",
+      "zutat": "Karamellsauce aus 'sundae-karamell'",
+      "hinweis": "gut gekühlt, dick"
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Flockensalz",
+      "hinweis": "in die Karamellsauce"
+     }
+    ],
+    "schritte": [
+     "Karamellsauce mit dem Salz verrühren, als 8 Kleckse (je 1 TL) auf Backpapier setzen und 1 Stunde einfrieren.",
+     "Teig nach 'muffin-heidelbeer' anrühren, Zimt untermischen, Apfelwürfel unterheben, 30 Minuten ruhen lassen.",
+     "Ofen auf 220 °C vorheizen. Förmchen halb füllen, je einen gefrorenen Karamell-Taler in die Mitte legen, mit Teig bis zum Rand auffüllen.",
+     "5 Minuten bei 220 °C, dann 17–19 Minuten bei 180 °C backen.",
+     "Mindestens 15 Minuten abkühlen lassen, bevor man hineinbeißt."
+    ],
+    "zeit_min": 120,
+    "zeit_aktiv_min": 25,
+    "kosten_ca_eur": 4.8,
+    "kosten_hinweis": "8 Muffins, Karamellsauce anteilig (≈ 0,60 € pro Stück)",
+    "geraete": [
+     "Muffinblech",
+     "Papierförmchen",
+     "Backpapier",
+     "2 Schüsseln"
+    ],
+    "varianten": [
+     {
+      "name": "Pecannuss-Karamell (DE-Sorte)",
+      "aenderung": "Statt Apfel 80 g gehackte Pekannüsse in den Teig und 20 g obendrauf; Karamellkern wie oben."
+     }
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Den Karamellkern gefroren einsetzen – sonst sinkt er beim Backen auf den Boden und brennt an.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    },
+    {
+     "tipp": "Feste, säuerliche Äpfel nehmen; weiche Sorten werden im Teig matschig.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-muffin-apfel",
+    "q-de-mccafe",
+    "q-tastingtable-muffins"
+   ],
+   "sicherheit": [
+    "Allergene: Gluten, Ei, Milch; Pecannuss-Variante: Schalenfrüchte.",
+    "Der Karamellkern ist nach dem Backen sehr heiß – abkühlen lassen."
+   ]
+  },
+  {
+   "id": "kaffee-cappuccino",
+   "kategorie": "kaffee",
+   "generischer_name": "Cappuccino mit fester Milchschaum-Haube",
+   "vorbild": "Cappuccino aus dem Café-Bereich",
+   "vorbild_status": "Dauersortiment in DE (mehrere Größen)",
+   "was_es_ausmacht": "Ein Drittel Espresso, ein Drittel heiße Milch, ein Drittel dichter Schaum – runder, milder Kaffeegeschmack, oft mit Kakao bestäubt.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "siehe 'gemeinsam' (Lieferant, Siegel)",
+     "land": "DE",
+     "stand": "",
+     "quelle": "q-de-segafredo",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "doppelter",
+      "zutat": "Espresso (ca. 40 ml)",
+      "hinweis": "siehe espresso_grundregel"
+     },
+     {
+      "menge": 150,
+      "einheit": "ml",
+      "zutat": "Vollmilch, kalt",
+      "hinweis": "kalte Milch schäumt besser"
+     },
+     {
+      "menge": 1,
+      "einheit": "Prise",
+      "zutat": "Kakaopulver",
+      "hinweis": "optional"
+     }
+    ],
+    "schritte": [
+     "Tasse vorwärmen (heißes Wasser hinein, wieder ausgießen).",
+     "Milch aufschäumen, bis sich das Volumen fast verdoppelt hat und sie etwa 60–65 °C warm ist; kurz aufklopfen, damit große Blasen platzen.",
+     "Espresso in die Tasse laufen lassen.",
+     "Milch mit dem Löffel zurückhalten, erst die flüssige Milch eingießen, dann den Schaum obenauf löffeln.",
+     "Nach Wunsch mit Kakao bestäuben."
+    ],
+    "zeit_min": 5,
+    "zeit_aktiv_min": 5,
+    "kosten_ca_eur": 0.45,
+    "kosten_hinweis": "Bohnen (ca. 16 €/kg) + Milch",
+    "geraete": [
+     "Siebträger oder Alternative (siehe ohne_siebtraeger)",
+     "Milchaufschäumer"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Milch nicht über 65 °C – sonst schmeckt der Cappuccino schal statt süßlich.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Wer ihn sehr heiß mag, nimmt das in Kauf.",
+     "quellen": []
+    },
+    {
+     "tipp": "Frisch gemahlene Bohnen machen den größten Unterschied – das Vorbild mahlt jede Tasse frisch.",
+     "konsens": "mittel",
+     "gegenstimme": "",
+     "quellen": [
+      "q-uk-coffee"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-segafredo",
+    "q-uk-coffee",
+    "q-efsa-koffein"
+   ],
+   "sicherheit": [
+    "Koffein: Laut EFSA-Übersicht enthält ein Espresso (60 ml) etwa 80 mg; ein doppelter Espresso kann entsprechend mehr enthalten (je nach Bohne). EFSA: für gesunde Erwachsene bis 200 mg auf einmal und 400 mg am Tag unbedenklich, in Schwangerschaft und Stillzeit bis 200 mg am Tag; für Kinder keine sichere Menge festgelegt.",
+    "Allergene: Milch."
+   ]
+  },
+  {
+   "id": "kaffee-latte-macchiato",
+   "kategorie": "kaffee",
+   "generischer_name": "Latte Macchiato in drei Schichten",
+   "vorbild": "Latte Macchiato aus dem Café-Bereich",
+   "vorbild_status": "Dauersortiment in DE",
+   "was_es_ausmacht": "Hohes Glas: unten heiße Milch, in der Mitte ein brauner Kaffeestreifen, oben dicker Schaum. Viel Milch, milder Kaffee.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "siehe 'gemeinsam'",
+     "land": "DE",
+     "stand": "",
+     "quelle": "q-de-segafredo",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 220,
+      "einheit": "ml",
+      "zutat": "Vollmilch, kalt",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "einfacher",
+      "zutat": "Espresso (ca. 25–30 ml)",
+      "hinweis": "für mehr Kaffee: doppelt"
+     }
+    ],
+    "schritte": [
+     "Milch auf 60–65 °C erhitzen und kräftig aufschäumen, ins hohe Glas füllen.",
+     "30 Sekunden stehen lassen, damit sich Milch und Schaum trennen.",
+     "Espresso langsam in einem dünnen Strahl mitten durch den Schaum gießen – er bleibt als Schicht zwischen Milch und Schaum stehen."
+    ],
+    "zeit_min": 5,
+    "zeit_aktiv_min": 5,
+    "kosten_ca_eur": 0.5,
+    "kosten_hinweis": "",
+    "geraete": [
+     "hohes Glas",
+     "Milchaufschäumer",
+     "Espresso-Zubereitung"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Die Schichten halten nur, wenn die Milch heißer und dichter ist als der Espresso – deshalb Milch zuerst, Espresso zuletzt und langsam.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-segafredo"
+   ],
+   "sicherheit": [
+    "Koffein: siehe Cappuccino.",
+    "Allergene: Milch."
+   ]
+  },
+  {
+   "id": "kaffee-flat-white",
+   "kategorie": "kaffee",
+   "generischer_name": "Flat White mit Mikroschaum",
+   "vorbild": "Flat White aus dem Café-Bereich",
+   "vorbild_status": "im DE-Angebot (laut Preisübersichten, Drittseiten)",
+   "was_es_ausmacht": "Kleiner als ein Cappuccino, kräftiger im Kaffee, mit nur einer dünnen, samtigen Schicht feinporigem Milchschaum.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "siehe 'gemeinsam'",
+     "land": "DE",
+     "stand": "",
+     "quelle": "q-de-segafredo",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "doppelter",
+      "zutat": "Espresso oder Ristretto (30–40 ml)",
+      "hinweis": ""
+     },
+     {
+      "menge": 120,
+      "einheit": "ml",
+      "zutat": "Vollmilch, kalt",
+      "hinweis": ""
+     }
+    ],
+    "schritte": [
+     "Milch nur kurz Luft ziehen lassen (2–3 Sekunden), dann rollen, bis sie glänzt wie flüssige Farbe und 60 °C hat.",
+     "Espresso in eine 150–180-ml-Tasse laufen lassen.",
+     "Milch aus geringer Höhe zügig eingießen, sodass oben nur eine dünne helle Schicht entsteht."
+    ],
+    "zeit_min": 5,
+    "zeit_aktiv_min": 5,
+    "kosten_ca_eur": 0.5,
+    "kosten_hinweis": "",
+    "geraete": [
+     "Siebträger mit Dampfdüse (am besten)",
+     "kleine Tasse"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Weniger Luft, mehr Rollen: Mikroschaum entsteht, wenn die Düse knapp unter der Oberfläche einen Wirbel erzeugt.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Mit Handaufschäumer wird es eher ein kleiner Cappuccino.",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-segafredo"
+   ],
+   "sicherheit": [
+    "Koffein: siehe Cappuccino.",
+    "Allergene: Milch."
+   ]
+  },
+  {
+   "id": "kaffee-iced-latte",
+   "kategorie": "kaffee",
+   "generischer_name": "Eis-Latte (und Eiskaffee mit Softeis)",
+   "vorbild": "Iced Latte; in Österreich 'Eiskaffee – Kaffee mit cremigem Softeis'",
+   "vorbild_status": "Iced Latte im DE-Angebot (Drittseiten); Eiskaffee mit Softeis in AT belegt",
+   "was_es_ausmacht": "Kalte Milch mit Eiswürfeln und einem Schuss Espresso, der in Schlieren nach unten zieht; optional gesüßt. Die österreichische Variante setzt Softeis obendrauf.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Österreich: 'Eiskaffee – Kaffee mit cremigem Softeis'",
+     "land": "AT",
+     "stand": "2026",
+     "quelle": "q-at-produkte",
+     "gewissheit": "offiziell (AT), Suchauszug"
+    },
+    {
+     "fakt": "siehe 'gemeinsam' (Kaffee)",
+     "land": "DE",
+     "stand": "",
+     "quelle": "q-de-segafredo",
+     "gewissheit": "offiziell, Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "doppelter",
+      "zutat": "Espresso (ca. 40 ml)",
+      "hinweis": "etwas abgekühlt"
+     },
+     {
+      "menge": 180,
+      "einheit": "ml",
+      "zutat": "Vollmilch, kalt",
+      "hinweis": ""
+     },
+     {
+      "menge": 6,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel",
+      "hinweis": ""
+     },
+     {
+      "menge": 10,
+      "einheit": "ml",
+      "zutat": "Zucker- oder Vanillesirup",
+      "hinweis": "optional"
+     },
+     {
+      "menge": 80,
+      "einheit": "g",
+      "zutat": "Softeis (gl-softeis-mix) oder 1 Kugel Vanilleeis",
+      "hinweis": "nur für die Eiskaffee-Variante"
+     }
+    ],
+    "schritte": [
+     "Eiswürfel in ein großes Glas, Sirup dazu, kalte Milch darübergießen.",
+     "Espresso langsam darübergießen, damit er Schlieren zieht.",
+     "Eiskaffee-Variante: statt Eiswürfeln nur 2 Würfel und obenauf Softeis setzen."
+    ],
+    "zeit_min": 5,
+    "zeit_aktiv_min": 5,
+    "kosten_ca_eur": 0.6,
+    "kosten_hinweis": "mit Softeis ca. 0,90 €",
+    "geraete": [
+     "großes Glas",
+     "Espresso-Zubereitung",
+     "Strohhalm"
+    ],
+    "variante_ohne_eismaschine": "Eiskaffee mit einer Kugel gekauftem Vanilleeis statt Softeis."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Kaffee-Eiswürfel (Espresso gefroren) verwässern den Drink nicht.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    },
+    {
+     "tipp": "Sirup zuerst ins Glas – in kalter Milch löst sich Zucker kaum.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-at-produkte",
+    "q-de-segafredo"
+   ],
+   "sicherheit": [
+    "Koffein: siehe Cappuccino.",
+    "Allergene: Milch."
+   ]
+  },
+  {
+   "id": "kaffee-frappe-vanille",
+   "kategorie": "kaffee",
+   "generischer_name": "Eis-Frappé Vanille mit Sahnehaube",
+   "vorbild": "McFrappé Vanille",
+   "vorbild_status": "DE-Produktseite vorhanden (Regular, Grande)",
+   "was_es_ausmacht": "Eisgekühlter, sämiger Kaffee-Milch-Drink wie ein dünner Milchshake, mit Vanille, Sahnehaube und Sauce – süß, mild nach Kaffee.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Beschreibung: eisgekühlter Milchshake mit Kaffeegeschmack, kombiniert mit Vanille und Sahnetopping",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-frappe",
+     "gewissheit": "offiziell, Suchauszug (keine Zutatenliste)"
+    },
+    {
+     "fakt": "Typische Frappé-Pulver anderer Hersteller: Zucker, Magermilchpulver, Glukosesirup, Kokosfett, Xanthan, Aroma – nur Vergleich, nicht die Rezeptur der Kette",
+     "land": "allgemein",
+     "stand": "",
+     "quelle": "q-de-frappe",
+     "gewissheit": "Vergleich"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 150,
+      "einheit": "ml",
+      "zutat": "Vollmilch, kalt",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "doppelter",
+      "zutat": "Espresso, kalt (oder 2 TL Instant-Espresso)",
+      "hinweis": ""
+     },
+     {
+      "menge": 2,
+      "einheit": "EL",
+      "zutat": "Magermilchpulver",
+      "hinweis": "macht sämig wie die Frappé-Basis"
+     },
+     {
+      "menge": 25,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": ""
+     },
+     {
+      "menge": 0.5,
+      "einheit": "TL",
+      "zutat": "Vanilleextrakt",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "Messerspitze",
+      "zutat": "Xanthan oder Guarkernmehl",
+      "hinweis": "verhindert, dass sich Eis und Flüssigkeit trennen"
+     },
+     {
+      "menge": 8,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel (ca. 150 g)",
+      "hinweis": ""
+     },
+     {
+      "menge": 50,
+      "einheit": "ml",
+      "zutat": "Schlagsahne",
+      "hinweis": "geschlagen, für die Haube"
+     },
+     {
+      "menge": 1,
+      "einheit": "EL",
+      "zutat": "Karamell- oder Schokosauce",
+      "hinweis": "aus 'sundae-karamell' oder 'sundae-schoko'"
+     }
+    ],
+    "schritte": [
+     "Milch, kalten Espresso, Milchpulver, Zucker, Vanille und Xanthan kurz mixen.",
+     "Eiswürfel dazugeben und 30–40 Sekunden auf höchster Stufe mixen, bis keine Eisstückchen mehr knirschen.",
+     "In ein gekühltes Glas füllen, Sahnehaube aufspritzen, Sauce darüberziehen. Mit breitem Strohhalm sofort servieren."
+    ],
+    "zeit_min": 8,
+    "zeit_aktiv_min": 8,
+    "kosten_ca_eur": 0.95,
+    "kosten_hinweis": "",
+    "geraete": [
+     "Standmixer (eistauglich)",
+     "Spritzbeutel oder Sahnespender"
+    ],
+    "variante_ohne_eismaschine": "Braucht keine Eismaschine. Cremiger: 2 Eiswürfel durch 80 g Softeis oder Vanilleeis ersetzen."
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Eine Messerspitze Xanthan oder Guar macht den Unterschied zwischen 'Eiswasser mit Kaffee' und sämigem Frappé – fertige Frappé-Pulver enthalten genau so ein Bindemittel.",
+     "konsens": "mittel",
+     "gegenstimme": "Ohne Bindemittel geht es, wenn man ihn sofort trinkt.",
+     "quellen": [
+      "q-de-frappe"
+     ]
+    },
+    {
+     "tipp": "Espresso vorher kalt stellen – heißer Kaffee schmilzt das Eis und verwässert alles.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-frappe"
+   ],
+   "sicherheit": [
+    "Koffein: siehe Cappuccino.",
+    "Allergene: Milch.",
+    "Eis nur in eistauglichen Mixern zerkleinern."
+   ]
+  },
+  {
+   "id": "kaffee-gewuerz-latte",
+   "kategorie": "kaffee",
+   "generischer_name": "Winter-Gewürz-Latte",
+   "vorbild": "Winter Spiced Latte (Herbst 2026; weitere Saison-Lattes z. B. 'Popcorn Latte')",
+   "vorbild_status": "Saison-Getränk DE, Herbst/Winter 2026, auch als Iced-Variante",
+   "was_es_ausmacht": "Milchkaffee mit einem Sirup aus wärmenden Gewürzen (Zimt, Nelke, Orange), Schaumhaube und Gewürz-Prise obendrauf.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Herbst-Drinks 2026: Winter Spiced Latte, Matcha Blueberry, Cozy Pink, Popcorn Latte; teils als Iced-Variante",
+     "land": "DE",
+     "stand": "10/2026",
+     "quelle": "q-de-pm-herbst-2026",
+     "gewissheit": "offiziell (Presse), Suchauszug; genaue Zutaten nicht veröffentlicht gefunden"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 1,
+      "einheit": "doppelter",
+      "zutat": "Espresso (ca. 40 ml)",
+      "hinweis": ""
+     },
+     {
+      "menge": 200,
+      "einheit": "ml",
+      "zutat": "Vollmilch",
+      "hinweis": ""
+     },
+     {
+      "menge": 20,
+      "einheit": "ml",
+      "zutat": "Gewürzsirup (siehe Schritte)",
+      "hinweis": ""
+     },
+     {
+      "menge": 100,
+      "einheit": "g",
+      "zutat": "Zucker",
+      "hinweis": "für ca. 120 ml Sirup"
+     },
+     {
+      "menge": 100,
+      "einheit": "ml",
+      "zutat": "Wasser",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 1,
+      "einheit": "Stange",
+      "zutat": "Zimt",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 3,
+      "einheit": "Stück",
+      "zutat": "Gewürznelken",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 1,
+      "einheit": "Streifen",
+      "zutat": "Orangenschale (Bio)",
+      "hinweis": "für den Sirup"
+     },
+     {
+      "menge": 1,
+      "einheit": "Prise",
+      "zutat": "Muskat oder Kardamom",
+      "hinweis": "für den Sirup"
+     }
+    ],
+    "schritte": [
+     "Sirup: Zucker, Wasser und Gewürze 5 Minuten köcheln, 20 Minuten ziehen lassen, absieben. Hält im Kühlschrank 2 Wochen.",
+     "20 ml Sirup in die vorgewärmte Tasse geben, Espresso dazu.",
+     "Milch auf 60–65 °C aufschäumen, eingießen, Schaum obenauf, mit einer Prise Zimt bestäuben.",
+     "Iced-Variante: Sirup, kalte Milch und Eiswürfel ins Glas, Espresso darüber."
+    ],
+    "zeit_min": 35,
+    "zeit_aktiv_min": 10,
+    "kosten_ca_eur": 0.7,
+    "kosten_hinweis": "Sirup anteilig",
+    "geraete": [
+     "kleiner Topf",
+     "Sieb",
+     "Milchaufschäumer"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Ganze Gewürze statt Pulver – der Sirup bleibt klar und körnt nicht.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    },
+    {
+     "tipp": "Popcorn-Latte-Idee: Statt Gewürzen 30 g frisches, ungesalzenes Popcorn mit 1 Prise Salz im Sirup ziehen lassen, dann absieben.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "Geschmack des Originals nicht geprüft.",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-de-pm-herbst-2026"
+   ],
+   "sicherheit": [
+    "Koffein: siehe Cappuccino.",
+    "Allergene: Milch.",
+    "Heißer Zuckersirup: Verbrühungsgefahr."
+   ]
+  },
+  {
+   "id": "limo-drachenfrucht",
+   "kategorie": "limo",
+   "generischer_name": "Pinke Drachenfrucht-Zitronenlimo mit Guave und Yuzu",
+   "vorbild": "Pink Dragonfruit & Sprite (Fizzer, auch Zero)",
+   "vorbild_status": "DE seit 04/2026, in der Rangliste der beliebtesten Getränke",
+   "was_es_ausmacht": "Knallpink, spritzig, fruchtig-süß mit leicht säuerlicher Zitrusnote; schwimmende getrocknete Drachenfruchtstücke färben das Getränk.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Geschmack: Guave, Yuzu und pinke Drachenfrucht mit Zitronen-Limetten-Limonade",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-dragonfruit",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Getrocknete Drachenfruchtstücke geben die Farbe",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-dragonfruit",
+     "gewissheit": "offiziell, Suchauszug"
+    },
+    {
+     "fakt": "Eigene Zero-Variante",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-dragonfruit",
+     "gewissheit": "offiziell (Produktseite vorhanden)"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 60,
+      "einheit": "g",
+      "zutat": "pinke Drachenfrucht (TK-Würfel oder Püree)",
+      "hinweis": "nur die pinke Sorte färbt; weiße Drachenfrucht bleibt blass"
+     },
+     {
+      "menge": 40,
+      "einheit": "ml",
+      "zutat": "Guavennektar",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "TL",
+      "zutat": "Yuzu-Saft",
+      "hinweis": "Asia-Laden; ersatzweise 1 TL Zitronen- + ½ TL Limettensaft"
+     },
+     {
+      "menge": 10,
+      "einheit": "ml",
+      "zutat": "Zuckersirup",
+      "hinweis": "optional; für Zero weglassen"
+     },
+     {
+      "menge": 250,
+      "einheit": "ml",
+      "zutat": "klare Zitronen-Limetten-Limonade, eiskalt",
+      "hinweis": "für Zero: zuckerfreie Sorte"
+     },
+     {
+      "menge": 6,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "EL",
+      "zutat": "gefriergetrocknete Drachenfrucht-Stücke",
+      "hinweis": "optional, für die Optik wie im Original"
+     }
+    ],
+    "schritte": [
+     "Drachenfrucht, Guavennektar, Yuzu-Saft und Sirup im Glas mit einer Gabel zerdrücken oder kurz pürieren.",
+     "Eiswürfel ins Glas geben.",
+     "Die eiskalte Limonade langsam am Glasrand eingießen, einmal von unten nach oben umrühren.",
+     "Gefriergetrocknete Stücke obenauf streuen – sie saugen sich voll und färben das Getränk nach."
+    ],
+    "zeit_min": 5,
+    "zeit_aktiv_min": 5,
+    "kosten_ca_eur": 1.3,
+    "kosten_hinweis": "0,4 l; mit gefriergetrockneter Frucht ca. 0,40 € mehr",
+    "geraete": [
+     "großes Glas (0,5 l)",
+     "Gabel oder Stabmixer",
+     "breiter Strohhalm"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Fruchtteil unten, Limo oben, nur einmal rühren – kräftiges Rühren treibt die Kohlensäure aus.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    },
+    {
+     "tipp": "Pinke Drachenfrucht ist eher mild – Farbe und Duft kommen im Original aus der Kombination mit Guave und Yuzu, nicht aus der Drachenfrucht allein.",
+     "konsens": "einzelstimme",
+     "gegenstimme": "",
+     "quellen": [
+      "q-de-dragonfruit"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-de-dragonfruit",
+    "q-de-pm-drinks-2026",
+    "q-de-neuheiten",
+    "q-hogapage-2026",
+    "q-food-service-2026"
+   ],
+   "sicherheit": [
+    "Zuckerhaltig (Zero-Variante nicht); pinke Drachenfrucht kann Urin rötlich färben – harmlos."
+   ]
+  },
+  {
+   "id": "limo-sauerkirsch",
+   "kategorie": "limo",
+   "generischer_name": "Sauerkirsch-Zitronenlimo",
+   "vorbild": "Cherry Kiss & Sprite (Fizzer)",
+   "vorbild_status": "DE seit 04/2026",
+   "was_es_ausmacht": "Dunkelrote, spritzige Zitronenlimonade mit herb-fruchtigem Sauerkirschgeschmack.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Fizzer auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack",
+     "land": "DE",
+     "stand": "04/2026",
+     "quelle": "q-hogapage-2026",
+     "gewissheit": "Fachpresse nach Pressemitteilung"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 50,
+      "einheit": "ml",
+      "zutat": "Sauerkirschnektar",
+      "hinweis": "oder 20 ml Sauerkirschsirup"
+     },
+     {
+      "menge": 1,
+      "einheit": "Spritzer",
+      "zutat": "Limettensaft",
+      "hinweis": ""
+     },
+     {
+      "menge": 250,
+      "einheit": "ml",
+      "zutat": "klare Zitronen-Limetten-Limonade, eiskalt",
+      "hinweis": "Zero möglich"
+     },
+     {
+      "menge": 6,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel",
+      "hinweis": ""
+     },
+     {
+      "menge": 3,
+      "einheit": "Stück",
+      "zutat": "Sauerkirschen (Glas, abgetropft)",
+      "hinweis": "optional"
+     }
+    ],
+    "schritte": [
+     "Nektar oder Sirup und Limettensaft ins Glas geben, Eiswürfel dazu.",
+     "Limonade langsam am Glasrand eingießen, einmal umrühren, Kirschen obenauf."
+    ],
+    "zeit_min": 3,
+    "zeit_aktiv_min": 3,
+    "kosten_ca_eur": 0.8,
+    "kosten_hinweis": "0,4 l",
+    "geraete": [
+     "großes Glas",
+     "Strohhalm"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Sauerkirsche statt Süßkirsche – die Säure macht den 'Kiss'-Geschmack aus.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-hogapage-2026",
+    "q-de-pm-drinks-2026"
+   ],
+   "sicherheit": [
+    "Zuckerhaltig (mit Zero-Limo und Nektar trotzdem Fruchtzucker)."
+   ]
+  },
+  {
+   "id": "energy-waldmeister",
+   "kategorie": "limo",
+   "generischer_name": "Waldmeister-Energy auf Eis",
+   "vorbild": "Red Bull Waldmeister Energizer (weitere: Blueberry, Dragonberry)",
+   "vorbild_status": "DE seit 04/2026 (Dragonberry seit 10/2026)",
+   "was_es_ausmacht": "Energydrink mit grünem Waldmeister-Sirup über viel Eis – süß, kräuterig, prickelnd. Die Heidelbeer-Version kommt mit getrockneten Heidelbeeren.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Energizer auf Energydrink-Basis, z. B. Waldmeister und Blueberry (mit getrockneten Heidelbeeren und Eiswürfeln)",
+     "land": "DE",
+     "stand": "04/2026",
+     "quelle": "q-food-service-2026",
+     "gewissheit": "Fachpresse nach Pressemitteilung"
+    },
+    {
+     "fakt": "Herbst 2026: Dragonberry Energizer; teils auch mit zuckerfreiem Energydrink",
+     "land": "DE",
+     "stand": "10/2026",
+     "quelle": "q-de-pm-herbst-2026",
+     "gewissheit": "offiziell (Presse), Suchauszug"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 250,
+      "einheit": "ml",
+      "zutat": "Energydrink, eiskalt",
+      "hinweis": "zuckerfrei möglich"
+     },
+     {
+      "menge": 15,
+      "einheit": "ml",
+      "zutat": "Waldmeistersirup",
+      "hinweis": ""
+     },
+     {
+      "menge": 8,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel",
+      "hinweis": ""
+     },
+     {
+      "menge": 1,
+      "einheit": "Scheibe",
+      "zutat": "Limette",
+      "hinweis": "optional"
+     }
+    ],
+    "schritte": [
+     "Sirup ins Glas, Eiswürfel darauf.",
+     "Energydrink langsam eingießen, einmal umrühren, Limette an den Rand.",
+     "Heidelbeer-Variante: statt Waldmeister 15 ml Heidelbeersirup und 1 EL getrocknete Heidelbeeren."
+    ],
+    "zeit_min": 3,
+    "zeit_aktiv_min": 3,
+    "kosten_ca_eur": 1.6,
+    "kosten_hinweis": "0,4 l mit Eis",
+    "geraete": [
+     "großes Glas",
+     "Strohhalm"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Viel Eis und wenig Sirup – der Energydrink ist schon sehr süß.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-food-service-2026",
+    "q-de-pm-drinks-2026",
+    "q-de-pm-herbst-2026",
+    "q-efsa-koffein",
+    "q-vz-cumarin",
+    "q-bfr-cumarin"
+   ],
+   "sicherheit": [
+    "Koffein: Laut EFSA-Übersicht hat eine 250-ml-Dose Energydrink etwa 80 mg. Nicht für Kinder; in Schwangerschaft und Stillzeit höchstens 200 mg Koffein am Tag (EFSA). Nicht mit Alkohol mischen.",
+    "Waldmeister enthält Cumarin: Wer Sirup aus frischem Kraut selbst ansetzt, nimmt höchstens 3 g Kraut pro Liter (Verbraucherzentrale)."
+   ]
+  },
+  {
+   "id": "refresher-erdbeer-melone",
+   "kategorie": "limo",
+   "generischer_name": "Erdbeer-Wassermelonen-Erfrischer",
+   "vorbild": "Strawberry Melon Refresher (weitere: Tropic Pineapple mit Bobas, Ginger Lemon)",
+   "vorbild_status": "DE seit 04/2026 (Ginger Lemon seit 10/2026)",
+   "was_es_ausmacht": "Ein leichter, stiller oder nur leicht prickelnder Frucht-Drink über Eis; die Ananas-Version kommt mit Boba-Perlen.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Refresher: Strawberry Melon und Tropic Pineapple (mit Bobas)",
+     "land": "DE",
+     "stand": "04/2026",
+     "quelle": "q-food-service-2026",
+     "gewissheit": "Fachpresse nach Pressemitteilung"
+    },
+    {
+     "fakt": "Ob die Basis Tee, Wasser oder Kaffee-Extrakt ist und ob Koffein enthalten ist, wurde nicht gefunden – offen",
+     "land": "DE",
+     "stand": "2026",
+     "quelle": "q-de-pm-drinks-2026",
+     "gewissheit": "offen"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 120,
+      "einheit": "ml",
+      "zutat": "Wassermelonensaft (Fruchtfleisch püriert und abgesiebt)",
+      "hinweis": "ca. 200 g Melone"
+     },
+     {
+      "menge": 30,
+      "einheit": "ml",
+      "zutat": "Erdbeersirup (aus 'shake-erdbeer')",
+      "hinweis": ""
+     },
+     {
+      "menge": 150,
+      "einheit": "ml",
+      "zutat": "kaltes Wasser, Mineralwasser oder kalter grüner Tee",
+      "hinweis": "Tee bringt etwas Koffein"
+     },
+     {
+      "menge": 1,
+      "einheit": "Spritzer",
+      "zutat": "Limettensaft",
+      "hinweis": ""
+     },
+     {
+      "menge": 6,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel",
+      "hinweis": ""
+     },
+     {
+      "menge": 3,
+      "einheit": "Stück",
+      "zutat": "Erdbeerscheiben",
+      "hinweis": "zum Garnieren"
+     }
+    ],
+    "schritte": [
+     "Melonensaft, Erdbeersirup und Limettensaft verrühren.",
+     "Eis und Erdbeerscheiben ins Glas, Fruchtmischung darüber, mit Wasser oder Tee auffüllen.",
+     "Ananas-Boba-Variante: 30 g Tapiokaperlen nach Packung kochen, 10 Minuten in Zuckersirup ziehen lassen, ins Glas geben; statt Melone/Erdbeere 150 ml Ananassaft."
+    ],
+    "zeit_min": 10,
+    "zeit_aktiv_min": 10,
+    "kosten_ca_eur": 1.1,
+    "kosten_hinweis": "0,4 l; Boba-Variante ähnlich",
+    "geraete": [
+     "Stabmixer",
+     "Sieb",
+     "Glas",
+     "breiter Boba-Strohhalm für die Perlen"
+    ],
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Melone frisch pürieren und gleich trinken – Melonensaft wird nach einigen Stunden fad.",
+     "konsens": "eigener_tipp",
+     "gegenstimme": "",
+     "quellen": []
+    }
+   ],
+   "quellen": [
+    "q-food-service-2026",
+    "q-de-pm-drinks-2026",
+    "q-de-pm-herbst-2026"
+   ],
+   "sicherheit": [
+    "Boba-Perlen: Verschluckungsgefahr – nicht für Kleinkinder, langsam trinken.",
+    "Grüner Tee enthält Koffein."
+   ]
+  },
+  {
+   "id": "cola-zapfhahn",
+   "kategorie": "limo",
+   "generischer_name": "Cola so kalt und spritzig wie vom Zapfhahn",
+   "vorbild": "Cola aus dem Getränkeautomaten der Kette",
+   "vorbild_status": "meistbestelltes Getränk in DE (inkl. zuckerfrei)",
+   "was_es_ausmacht": "Viele empfinden die Cola dort als kälter, spritziger und kräftiger als aus der Flasche. Die Kette nennt dafür Gründe; ein unabhängiger Geschmackstest wurde nicht gefunden.",
+   "offizielle_zutaten_hinweise": [
+    {
+     "fakt": "Das Wasser wird gefiltert, bevor es in die Zapfanlage kommt",
+     "land": "USA",
+     "stand": "2021-03-04",
+     "quelle": "q-us-cola-faq",
+     "gewissheit": "offiziell (USA)"
+    },
+    {
+     "fakt": "Der Strohhalm ist etwas breiter als üblich",
+     "land": "USA",
+     "stand": "2021-03-04",
+     "quelle": "q-us-cola-faq",
+     "gewissheit": "offiziell (USA)"
+    },
+    {
+     "fakt": "Man folge den Vorgaben des Cola-Herstellers für die Zubereitung",
+     "land": "USA",
+     "stand": "2021-03-04",
+     "quelle": "q-us-cola-faq",
+     "gewissheit": "offiziell (USA)"
+    },
+    {
+     "fakt": "Sirup und Wasser werden vorgekühlt; beim Mischverhältnis wird schmelzendes Eis eingerechnet; der Sirup wird anders angeliefert als in den üblichen Plastikbeuteln",
+     "land": "USA",
+     "stand": "unbekannt",
+     "quelle": "q-foodrepublic-cola",
+     "gewissheit": "Presse; die oft genannten Edelstahltanks wurden in der Suche nicht bestätigt"
+    }
+   ],
+   "rezept": {
+    "portionen": 1,
+    "zutaten": [
+     {
+      "menge": 330,
+      "einheit": "ml",
+      "zutat": "Cola aus Glasflasche oder Dose",
+      "hinweis": "Glas und Dose halten die Kohlensäure besser als große PET-Flaschen"
+     },
+     {
+      "menge": 5,
+      "einheit": "Stück",
+      "zutat": "Eiswürfel aus gefiltertem Wasser",
+      "hinweis": ""
+     }
+    ],
+    "schritte": [
+     "Cola mindestens 6 Stunden im Kühlschrank ganz hinten (kälteste Stelle) lagern.",
+     "Glas 15 Minuten ins Gefrierfach stellen.",
+     "Eiswürfel ins Glas, Cola schräg am Glasrand langsam eingießen.",
+     "Mit breitem Strohhalm sofort trinken."
+    ],
+    "zeit_min": 2,
+    "zeit_aktiv_min": 2,
+    "kosten_ca_eur": 0.9,
+    "kosten_hinweis": "",
+    "geraete": [
+     "Glas",
+     "breiter Strohhalm",
+     "optional Wasserfilter"
+    ],
+    "variante_wassersprudler": "Mit Wassersprudler und Cola-Sirup: Sirup und Wasser vorher kühlen, erst das Wasser kräftig sprudeln, dann den Sirup einrühren. Wer viel Eis nimmt, gibt etwas mehr Sirup dazu – so macht es nach Presseberichten auch die Kette.",
+    "variante_ohne_eismaschine": null
+   },
+   "geheimtipps": [
+    {
+     "tipp": "Alles vorkühlen: kalte Flüssigkeit hält mehr Kohlensäure.",
+     "konsens": "stark",
+     "gegenstimme": "",
+     "quellen": [
+      "q-foodrepublic-cola"
+     ]
+    },
+    {
+     "tipp": "Breiter Strohhalm – laut Kette 'trifft mehr Geschmack die Zunge'.",
+     "konsens": "mittel",
+     "gegenstimme": "Skeptiker halten das für Marketing; belegt ist es nicht.",
+     "quellen": [
+      "q-us-cola-faq"
+     ]
+    },
+    {
+     "tipp": "Gefiltertes Wasser für die Eiswürfel – kalkiges Leitungswasser kann den Geschmack verändern.",
+     "konsens": "mittel",
+     "gegenstimme": "In Gegenden mit weichem Wasser merkt man kaum einen Unterschied.",
+     "quellen": [
+      "q-us-cola-faq"
+     ]
+    }
+   ],
+   "quellen": [
+    "q-us-cola-faq",
+    "q-foodrepublic-cola",
+    "q-de-neuheiten"
+   ],
+   "sicherheit": [
+    "Cola enthält Koffein und viel Zucker (zuckerfreie Variante: Süßstoffe).",
+    "Flaschen und Dosen nicht im Gefrierfach vergessen – sie können platzen."
+   ]
+  }
+ ],
+ "quellen": [
+  {
+   "id": "q-de-pdf-2019",
+   "titel": "McDonald's Deutschland – Standardprodukte: Zutaten, Inhaltsstoffe (Stand 30.09.2019)",
+   "url": "https://www.mcdonalds.com/content/dam/sites/de/unreferenced/Downloads/Inhaltsstoffliste_Standard_FC_30.09.2019.pdf",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2019-09-30"
+  },
+  {
+   "id": "q-at-pdf-2025-12",
+   "titel": "McDonald's Österreich – Standardprodukte: Zutaten und Inhaltsstoffe (ab 09.12.2025)",
+   "url": "https://www.mcdonalds.at/wp-content/uploads/2025/12/standardprodukte-ab-09-12-2025.pdf",
+   "art": "offiziell (AT)",
+   "gelesen": "Suchauszug",
+   "stand": "2025-12-09"
+  },
+  {
+   "id": "q-at-pdf-2025-04",
+   "titel": "McDonald's Österreich – Standardprodukte (ab 04/2025)",
+   "url": "https://mcdonalds.at/wp-content/uploads/2025/03/standardprodukte-ab-04-2025.pdf",
+   "art": "offiziell (AT)",
+   "gelesen": "Suchauszug",
+   "stand": "2025-04"
+  },
+  {
+   "id": "q-at-mccafe-2024",
+   "titel": "McDonald's Österreich – McCafé Standardprodukte (ab 03/2024)",
+   "url": "https://www.mcdonalds.at/wp-content/uploads/2024/03/standardprodukte-mccafe-ab-03-2024.pdf",
+   "art": "offiziell (AT)",
+   "gelesen": "Suchauszug",
+   "stand": "2024-03"
+  },
+  {
+   "id": "q-de-dessert",
+   "titel": "McDonald's Deutschland – Dessert-Seite (McFlurry, Toppings, Saucen)",
+   "url": "https://www.mcdonalds.com/de/de-de/kampagnen/dessert.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-mixmatch",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Original Mix & Match'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-ohne-wahlzutat-200194.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-himbeersauce",
+   "titel": "McDonald's Deutschland – Produktseite 'Wahlzutat Himbeer-Sauce' (Hinweis Premium Waffel)",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-wahlzutat-himbeer-sauce-4380.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-sundae-karamell",
+   "titel": "McDonald's Deutschland – Produktseite 'McSundae Original mit Karamell-Sauce'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcsundae-karamellsauce-4020.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-sundae-schoko",
+   "titel": "McDonald's Deutschland – Produktseite 'McSundae Original mit Schoko-Sauce'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcsundae-schokosauce-4010.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-apfeltasche",
+   "titel": "McDonald's Deutschland – Produktseite 'Heiße Apfeltasche'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/heie-apfeltasche-200056.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-muffin-apfel",
+   "titel": "McDonald's Deutschland – Produktseite 'Apple Salted Caramel Muffin'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/apple-salted-caramel-muffin-4150.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-mccafe",
+   "titel": "McDonald's Deutschland – McCafé-Seite (Muffins u. a. Himbeer Cheesecake, Marmor)",
+   "url": "https://www.mcdonalds.com/de/de-de/mccafe.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-frappe",
+   "titel": "McDonald's Deutschland – Produktseite 'McFrappé Vanille Regular'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcfrapp-vanille-regular-7521.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-segafredo",
+   "titel": "McDonald's Deutschland – Lieferantenporträt Kaffee (Segafredo)",
+   "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/lieferanten/portraet-segafredo.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-de-pm-drinks-2026",
+   "titel": "McDonald's Deutschland – Pressemitteilung neue McCafé Drinks (ab 29.04.2026)",
+   "url": "https://www.mcdonalds.com/content/dam/sites/de/nfl/newsroom/pdf/2026/Pressemitteilung_McDonalds_Deutschland_McCafe_Drinks.pdf.coredownload.pdf",
+   "art": "offiziell (Presse)",
+   "gelesen": "Suchauszug",
+   "stand": "2026-04"
+  },
+  {
+   "id": "q-de-pm-herbst-2026",
+   "titel": "McDonald's Deutschland Newsroom – 'Von cold bis cozy' (Herbst-Drinks)",
+   "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcdonalds-deutschland-startet-mit-neuen-mccafe-drinks-in-den-herbst.html",
+   "art": "offiziell (Presse)",
+   "gelesen": "Suchauszug",
+   "stand": "2026-10"
+  },
+  {
+   "id": "q-de-neuheiten",
+   "titel": "McDonald's Deutschland – 'Die beliebtesten Produkte' (Getränke-Rangliste)",
+   "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-dragonfruit",
+   "titel": "McDonald's Deutschland – Produktseite 'Pink Dragonfruit & Sprite'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/pink-dragonfruit-sprite.html",
+   "art": "offiziell",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-vegan",
+   "titel": "McDonald's Deutschland Newsroom – Erste vegane Schoko-Eiskreation",
+   "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/vegane_eiskreation.html",
+   "art": "offiziell (Presse)",
+   "gelesen": "Suchauszug",
+   "stand": "2022"
+  },
+  {
+   "id": "q-de-hitschies",
+   "titel": "McDonald's Deutschland Newsroom – Kollaboration Saure Drachenzungen",
+   "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/kollaboration-hitschies.html",
+   "art": "offiziell (Presse)",
+   "gelesen": "Suchauszug",
+   "stand": "2025-05"
+  },
+  {
+   "id": "q-food-service-2026",
+   "titel": "food-service.de – Beverage-Offensive mit neuen McCafé Drinks",
+   "url": "https://www.food-service.de/maerkte/news/mcdonalds-deutschland-beverage-offensive-mit-neuen-mccaf-drinks-66787",
+   "art": "Fachpresse",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-hogapage-2026",
+   "titel": "hogapage.de – McDonald's startet neue McCafé Drinks",
+   "url": "https://www.hogapage.de/nachrichten/messeneuheiten/food-beverage-messe/mcdonalds-startet-neue-mccaf%C3%A9-drinks/",
+   "art": "Fachpresse",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-kaufda",
+   "titel": "kaufDA – Welche McFlurry-Sorten gibt es? (Stand Mai 2024)",
+   "url": "https://www.kaufda.de/insights/welche-mcflurry-sorten-gibt-es-bei-mcdonalds-zu-kaufen/",
+   "art": "Drittseite",
+   "gelesen": "Suchauszug",
+   "stand": "2024-05-30"
+  },
+  {
+   "id": "q-kaufda-vegan",
+   "titel": "kaufDA – Veganes McFlurry mit Schoko-Fruchtgummi-Linsen",
+   "url": "https://www.kaufda.de/insights/veganes-mcflurry-katjes-chocjes-jetzt-bei-mcdonalds",
+   "art": "Drittseite",
+   "gelesen": "Suchauszug",
+   "stand": "2022"
+  },
+  {
+   "id": "q-zuckerwelt-2026",
+   "titel": "zuckerwelt-im-test.de – McFlurry Golden Caramel Crunch (Test 10.06.2026)",
+   "url": "https://www.zuckerwelt-im-test.de/2026/06/10/mcflurry-golden-caramel-crunch/",
+   "art": "Drittseite (Test)",
+   "gelesen": "Suchauszug",
+   "stand": "2026-06-10"
+  },
+  {
+   "id": "q-mcdomenu",
+   "titel": "mcdomenu.de – McFlurry Preise & Sorten 2026",
+   "url": "https://mcdomenu.de/desserts-mcflurry-preise/",
+   "art": "Drittseite (unbestätigt)",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-meinespeisekarten-shake",
+   "titel": "meinespeisekarten.de – Milchshake: Preis, Kalorien, Zucker",
+   "url": "https://meinespeisekarten.de/milchshake/",
+   "art": "Drittseite",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-meinespeisekarten-apfel",
+   "titel": "meinespeisekarten.de – Apfeltasche: Preis, Kalorien, Geschichte",
+   "url": "https://meinespeisekarten.de/mcdonalds-apfeltasche/",
+   "art": "Drittseite",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-heute-apfel",
+   "titel": "heute.at – Nach 34 Jahren: Kult-Dessert (frittierte Apfeltasche) kehrt in den USA zurück",
+   "url": "https://www.heute.at/s/nach-34-jahren-mcdonalds-bringt-kult-speise-zurueck-120211007",
+   "art": "Presse",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-bakingbusiness",
+   "titel": "Baking Business – McDonald's makes over apple pie recipe",
+   "url": "https://www.bakingbusiness.com/articles/47122-mcdonalds-makes-over-apple-pie-recipe",
+   "art": "Fachpresse (USA)",
+   "gelesen": "Suchauszug",
+   "stand": "2018"
+  },
+  {
+   "id": "q-us-applepie",
+   "titel": "McDonald's USA – Baked Apple Pie",
+   "url": "https://www.mcdonalds.com/us/en-us/product/baked-hot-apple-pie.html",
+   "art": "offiziell (USA)",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-sallys-apfel",
+   "titel": "Sally's Blog – Apfeltaschen selber machen (Nachbau mit Blätterteig)",
+   "url": "https://sallys-blog.de/rezepte/apfeltaschen-von-mcdonalds-selber-machen-nachgemacht",
+   "art": "Rezeptseite",
+   "gelesen": "nur Titel/Auszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-us-softserve",
+   "titel": "The Daily Meal – What McDonald's ice cream is really made of (zitiert US-Zutatenliste)",
+   "url": "https://www.thedailymeal.com/1641882/mcdonalds-ice-cream-ingredients-info",
+   "art": "Presse (USA)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-takeout-softserve",
+   "titel": "The Takeout – McDonald's soft serve ingredients",
+   "url": "https://thetakeout.com/1644099/mcdonalds-soft-serve-ice-cream-ingredients",
+   "art": "Presse (USA)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-wiki-machine",
+   "titel": "Wikipedia (en) – McDonald's ice cream machine",
+   "url": "https://en.wikipedia.org/wiki/McDonald%27s_ice_cream_machine",
+   "art": "Lexikon",
+   "gelesen": "direkt",
+   "stand": "2026-11"
+  },
+  {
+   "id": "q-wiki-mcflurry",
+   "titel": "Wikipedia (en) – McFlurry",
+   "url": "https://en.wikipedia.org/wiki/McFlurry",
+   "art": "Lexikon",
+   "gelesen": "direkt",
+   "stand": "2026-11"
+  },
+  {
+   "id": "q-taylor-overrun",
+   "titel": "Taylor Company – What is soft serve overrun and why does it matter",
+   "url": "https://www.taylor-company.com/what-is-soft-serve-overrun-and-why-does-it-matter/",
+   "art": "Hersteller (Eismaschinen)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-taylor-hard-soft",
+   "titel": "Taylor Company – Hard ice cream vs soft serve",
+   "url": "https://www.taylor-company.com/hard-ice-cream-vs-soft-serve-key-differences-explained/",
+   "art": "Hersteller (Eismaschinen)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-dailydot-mix",
+   "titel": "Daily Dot – Bericht über Mitarbeiter-Beitrag: Maschinen laufen mit fertigem Mix",
+   "url": "https://www.dailydot.com/news/mcdonalds-expired-milkshake/",
+   "art": "Presse über Social-Media-/Forenbeiträge",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-fox-maschine",
+   "titel": "Fox News – Ex-Mitarbeiterin: Eismaschinen selten kaputt, nur schwer zu bedienen",
+   "url": "https://www.foxnews.com/food-drink/former-mcdonalds-employee-mcflurry-machine-not-broken.amp",
+   "art": "Presse über Mitarbeiter-Aussage",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-tsr-shakes",
+   "titel": "Top Secret Recipes (Todd Wilbur) – McDonald's Shakes (Nachbau)",
+   "url": "https://topsecretrecipes.com/mcdonalds-shakes-copycat-recipe.html",
+   "art": "Nachbau-Rezeptseite",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-tsr-mcflurry",
+   "titel": "Top Secret Recipes (Todd Wilbur) – McFlurry (Nachbau)",
+   "url": "https://topsecretrecipes.com/mcdonalds-mcflurry-copycat-recipe.html",
+   "art": "Nachbau-Rezeptseite",
+   "gelesen": "nur Titel",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-izzy-shake",
+   "titel": "IzzyCooking – McDonald's Milkshake (Nachbau)",
+   "url": "https://izzycooking.com/mcdonalds-milkshake/",
+   "art": "Nachbau-Rezeptseite",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-copykat-shamrock",
+   "titel": "CopyKat – Shamrock Shake (Verhältnis 2:1 Eis zu Milch)",
+   "url": "https://copykat.com/mcdonalds-shamrock-shake/",
+   "art": "Nachbau-Rezeptseite",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-copykat-mcflurry",
+   "titel": "CopyKat – M&M McFlurry (Softeis statt hartem Eis)",
+   "url": "https://copykat.com/mcdonalds-mm-mcflurry/",
+   "art": "Nachbau-Rezeptseite",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-creami-mcflurry",
+   "titel": "myninjacreamirecipes.com – McFlurry-Nachbau im Eis-Prozessor (Mulde + Einrühr-Programm)",
+   "url": "https://www.myninjacreamirecipes.com/en/mcflurry-oreo-ice-cream/",
+   "art": "Nachbau-Rezeptseite",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-eathealthy-fudge",
+   "titel": "eathealthy365 – Hot-Fudge-Sauce (Nachbau)",
+   "url": "https://eathealthy365.com/mcdonalds-hot-fudge-sauce-copycat/",
+   "art": "Nachbau-Blog",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-atk-fudge",
+   "titel": "America's Test Kitchen – Hot Fudge Sauce",
+   "url": "https://www.americastestkitchen.com/recipes/2699-hot-fudge-sauce",
+   "art": "Testküche",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-us-cola-faq",
+   "titel": "McDonald's USA FAQ – Why does Coca-Cola taste so good at McDonald's? (04.03.2021)",
+   "url": "https://www.mcdonalds.com/us/en-us/faq/why-does-coca-cola-taste-so-good-at-mcdonald-s.html",
+   "art": "offiziell (USA)",
+   "gelesen": "Suchauszug",
+   "stand": "2021-03-04"
+  },
+  {
+   "id": "q-foodrepublic-cola",
+   "titel": "Food Republic – Why does Coke taste better at McDonald's?",
+   "url": "https://www.foodrepublic.com/1829528/why-mcdonalds-coke-tastes-better/",
+   "art": "Presse",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-uk-coffee",
+   "titel": "McDonald's UK – We're serious about our coffee (100 % Arabica, Rainforest Alliance)",
+   "url": "https://mcdonalds.com/gb/en-gb/good-to-know/about-farming/coffee.html",
+   "art": "offiziell (UK)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-efsa-koffein",
+   "titel": "EFSA – Scientific Opinion on the safety of caffeine (EFSA Journal 13(5):4102, 27.05.2015): Einzeldosis bis 200 mg und bis 400 mg/Tag für gesunde Erwachsene unbedenklich; Schwangere bis 200 mg/Tag; Kinder: keine sichere Menge ableitbar",
+   "url": "https://efsa.europa.eu/en/efsajournal/pub/4102",
+   "art": "Behörde",
+   "gelesen": "Suchauszug",
+   "stand": "2015-05-27"
+  },
+  {
+   "id": "q-bfr-cumarin",
+   "titel": "BfR – Fragen und Antworten zu Cumarin in Zimt und anderen Lebensmitteln (Cassia-Zimt, Waldmeister, Tonka)",
+   "url": "https://www.bfr.bund.de/de/fragen_und_antworten_zu_cumarin_in_zimt_und_anderen_lebensmitteln-8439.html",
+   "art": "Behörde",
+   "gelesen": "Suchauszug",
+   "stand": "2012-09-27"
+  },
+  {
+   "id": "q-vz-cumarin",
+   "titel": "Verbraucherzentrale – Cumarin (Waldmeister selbst zubereiten: höchstens 3 g pro Liter)",
+   "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/nahrungsergaenzungsmittel/cumarin-in-nahrungsergaenzungsmitteln-13459",
+   "art": "Verbraucherschutz",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-de-daim",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Daim'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-original-daim-karamelsauce.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-twix",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Twix-Karamell'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-twix-karamell-201279.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-snickers",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Snickers-Karamell'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-snickers-karamell-201278.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-smarties",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Original Smarties Karamell-Sauce'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-schokolinsen-karamell-4252.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-golden",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Golden Caramel Crunch'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-golden-caramel-coconut-crunch.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-billionaire",
+   "titel": "McDonald's Deutschland – Produktseite 'McFlurry Magnum Billionaire'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-magnum-billionaire.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-de-granola",
+   "titel": "McDonald's Deutschland – Produktseite 'Wahlzutat Granola Choc'",
+   "url": "https://www.mcdonalds.com/de/de-de/product/wahlzutat-granola-choc-4345.html",
+   "art": "offiziell",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-ch-biscoff",
+   "titel": "McDonald's Schweiz – Produktseite 'McFlurry Lotus Biscoff' (Limited Time Only)",
+   "url": "https://www.mcdonalds.com/ch/de-ch/product/mcflurry-lotus-biscoff.html",
+   "art": "offiziell (Ausland)",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-ch-mms",
+   "titel": "McDonald's Schweiz – Produktseite 'McFlurry M&M's'",
+   "url": "https://www.mcdonalds.com/ch/de-ch/product/mcflurry-mms.html",
+   "art": "offiziell (Ausland)",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-nl-stroopwafel",
+   "titel": "McDonald's Niederlande – 'McFlurry Stroopwafel' (als 'uit het assortiment' markiert)",
+   "url": "https://www.mcdonalds.com/nl/nl-nl/product/mcflurry-stroopwafel.html",
+   "art": "offiziell (Ausland)",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-ca-stroopwafel",
+   "titel": "McDonald's Kanada – 'Stroopwafel McFlurry'",
+   "url": "https://www.mcdonalds.com/ca/en-ca/product/stroopwafel-mcflurry-regular-size.html",
+   "art": "offiziell (Ausland)",
+   "gelesen": "nur Titel (Suchtreffer)",
+   "stand": "2026"
+  },
+  {
+   "id": "q-karlsruhe-insider",
+   "titel": "Karlsruhe Insider – 'Geheime Zutaten enthüllt' (Erdbeer-Shake, Rote-Bete-Pulver)",
+   "url": "https://www.karlsruhe-insider.de/verbraucher/erstmalig-geheime-zutaten-enthuellt-von-mcdonalds-klassiker-180098",
+   "art": "Lokalpresse (schwach)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-handletheheat-muffins",
+   "titel": "Handle the Heat – How to Bake Tall Bakery Style Muffins (Teig über Nacht kühlen, dicker Teig)",
+   "url": "https://handletheheat.com/how-to-bake-tall-bakery-style-muffins/comment-page-1/",
+   "art": "Backblog",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-tastingtable-muffins",
+   "titel": "Tasting Table – Für gewölbte Muffins die Ofentemperatur erhöhen (erst ca. 218 °C, dann 177 °C)",
+   "url": "https://tastingtable.com/1479345/increase-oven-temperature-domed-muffins",
+   "art": "Presse (Food)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-food52-muffins",
+   "titel": "Food52 – How to make domed muffins",
+   "url": "https://food52.com/blog/11899-how-to-make-domed-muffins",
+   "art": "Food-Magazin",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-ch-schokomuffin",
+   "titel": "McDonald's Schweiz – Produktseite 'Schoko Muffin' (Schokostücke obendrauf)",
+   "url": "https://www.mcdonalds.com/ch/de-ch/product/muffin-choco.html",
+   "art": "offiziell (CH)",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-ch-heidelbeermuffin",
+   "titel": "McDonald's Schweiz – Produktseite 'Muffin Heidelbeere'",
+   "url": "https://www.mcdonalds.com/ch/de-ch/product/muffin-blueberry.html",
+   "art": "offiziell (CH)",
+   "gelesen": "nur Titel",
+   "stand": "2026"
+  },
+  {
+   "id": "q-ch-applepie",
+   "titel": "McDonald's Schweiz – Produktseite 'Apple Pie' (karamellisierte Äpfel, Hauch Zimt, Blätterteig)",
+   "url": "https://www.mcdonalds.com/ch/de-ch/product/apple-pie.html",
+   "art": "offiziell (CH)",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-backefix-apfel",
+   "titel": "Backefix – Rezept für Apfeltaschen nach Fast-Food-Art",
+   "url": "https://www.backefix.com/apfeltasche-mcdonalds-rezept/",
+   "art": "Rezeptseite",
+   "gelesen": "nur Titel",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-tastingtable-apples",
+   "titel": "Tasting Table – Welche Äpfel stecken in der US-Apple-Pie? (u. a. Gala, Fuji, Rome)",
+   "url": "https://www.tastingtable.com/1894138/what-apple-type-mcdonalds-apple-pie",
+   "art": "Presse (Food)",
+   "gelesen": "Suchauszug",
+   "stand": "unbekannt"
+  },
+  {
+   "id": "q-ch-mccafe",
+   "titel": "McDonald's Schweiz – McCafé (Café crème 100 % Arabica, Espresso 70 % Arabica / 30 % Robusta)",
+   "url": "https://www.mcdonalds.com/ch/de-ch/mccafe.html",
+   "art": "offiziell (CH)",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-at-produkte",
+   "titel": "McDonald's Österreich – Zutaten & Allergene (u. a. 'Eiskaffee – Kaffee mit cremigem Softeis')",
+   "url": "https://www.mcdonalds.at/produkte/zutaten-und-allergene",
+   "art": "offiziell (AT)",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  },
+  {
+   "id": "q-preisking-drinks",
+   "titel": "preis-king.com – Neue McCafé Drinks 2026 (Übersicht, Drittseite)",
+   "url": "https://preis-king.com/ratgeber/neue-mccafe-drinks-2026/",
+   "art": "Drittseite",
+   "gelesen": "Suchauszug",
+   "stand": "2026"
+  }
+ ]
+}

@@ -40,3 +40,4 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - Stand: Lücken nur noch erster_hit_de 39 (US-only), aktiv_seit 17 (-> aktiv_spaetestens), stil 8, herkunft 1
 ## Nächster Schritt
 - Stichproben (Beatles, Elvis, ABBA ...), dann s5_final.py -> daten/kuenstler-bis-1979.json, JSON prüfen, Bericht
+- patch17/18: Rock ’n’ Roll nicht mehr zerlegt, Städte/Regionen übersetzt, ESC-Hinweis in die Klammer hinter dem Titel, Doppel-Titel gekürzt, späte Neuaufnahmen (>5 J.) nicht als Top-10-Durchbruch

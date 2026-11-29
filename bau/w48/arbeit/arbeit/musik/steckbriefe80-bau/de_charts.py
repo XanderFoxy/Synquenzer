@@ -64,6 +64,11 @@ def infobox_singles(w):
 def charttabelle_singles(w):
     res=[]
     for tb in vorlagen(w,'Charttabelle'):
+        pos=w.find(tb)
+        hs=re.findall(r'\n=+\s*([^=\n]+?)\s*=+',w[:pos])
+        hd=hs[-1] if hs else ''
+        if re.search(r'Autor|Produktion|Produzent|Kompos|Gast|Beteilig|Remix|Songwriter|andere|Coverversion|Mitwirk|Kooperation|Benefiz',hd,re.I): continue
+        if re.search(r'TitelErg\s*=\s*Interpret',tb): continue
         art=re.search(r'\|\s*Art\s*=\s*([^\n|]*)',tb)
         if not art or 'single' not in art.group(1).lower(): continue
         if re.search(r'gast|beitr|promo',art.group(1),re.I): continue

@@ -71,3 +71,13 @@ Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (
 - 5 Kanäle (3 mono + 1 stereo), BT ja (Händler-FAQ); Leistungsaufnahme 25 W Leerlauf / 91 W bei 1/8 Leistung
 - Quellen: https://europe.yamaha.com/en/audio/portable-pa/products/portable-pa-systems/stagepas-1k-mkii/ , https://uk.yamaha.com/en/business/audio/products/portable-pa-systems/stagepas-1k-mkii/specs.html
 - Gewicht/Preis noch offen
+## Yamaha Nachtrag: 23 kg System (Sub 20 kg, Säule 1,8 kg); Preis ~940 € netto (Thomann AE) / 916 € netto (Sonovente) -> ~1.100 € brutto Richtwert; Yamaha-Cashback bis 400 € 04.11.2026–13.01.2027 (Thomann-Seite); B-Ware bei Thomann
+- https://www.kirstein.de/en/Live-Studio/PA-Systems-Speaker/Column-Systems/Yamaha-Stagepas-1K-mkII.html , https://www.thomann.de/be/yamaha_stagepas_1k_mk2.htm , https://equipboard.com/items/yamaha-stagepas-1k-mkii-1100-watt-column-speaker-portable-pa-system
+## Roland MOBILE CUBE (roland.com geholt)
+- 2,5+2,5 W, 2x 10 cm; MIC 6,3 (-50 dBu), Keyboard/Instrument/Gitarre L/R 6,3, AUX 3,5 + Cinch, Kopfhörer; Effekte Reverb/Delay/Chorus, Overdrive, Center-Cancel
+- 9 V: 6x AA oder Netzteil PSB (optional), 175 mA; Laufzeit auf Seite nicht genannt; 2,5 kg; 280x108x177 mm
+- https://www.roland.com/global/products/mobile_cube/specifications/
+## Roland MICRO CUBE GX (eingestellt, roland.com)
+- 3 W, 1x 12 cm; Gitarre 6,3 + i-CUBE Link/AUX 3,5; Effekte Chorus/Flanger/Phaser/Tremolo/Octave, Delay/Reverb/Spring; 8 Amp-Typen inkl. MIC
+- 6x AA oder Netzteil; ~20 h Alkali / ~25 h NiMH; 2,7 kg
+- https://www.roland.com/global/products/micro_cube_gx/specifications/

@@ -27,3 +27,5 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - Nächster: 40-kaffee.json
 - [x] bausteine/40-kaffee.json (Cappuccino, Latte Macchiato, Flat White, Iced Latte/Eiskaffee, Frappé Vanille, Winter-Gewürz-Latte; gemeinsam-Block; quellen_zusatz) geprüft
 - Nächster: 50-limo.json, dann zusammenführen
+- [x] bausteine/50-limo.json (Drachenfrucht-Fizzer, Sauerkirsch, Waldmeister-Energy, Erdbeer-Melone-Refresher(+Boba), Cola-Zapfhahn)
+- Nächster: zusammenfuehren.py schreiben + laufen lassen

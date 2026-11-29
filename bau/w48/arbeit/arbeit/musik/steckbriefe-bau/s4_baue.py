@@ -48,6 +48,16 @@ LAND = {'United States': 'USA', 'U.S.': 'USA', 'US': 'USA', 'U.S': 'USA', 'USA':
         'Kingdom of Serbs, Croats and Slovenes': 'Jugoslawien', 'Kingdom of the Netherlands': 'Niederlande', 'Dutch East Indies': 'Niederländisch-Indien',
         'Austria-Hungary': 'Österreich-Ungarn', 'German Empire': 'Deutsches Reich', 'Soviet Union': 'Sowjetunion', 'Russia': 'Russland',
         'California': 'Kalifornien', 'U.S.A.': 'USA', 'United States of America': 'USA', 'Great Britain': 'Großbritannien',
+        'Munich': 'München', 'Cologne': 'Köln', 'Vienna': 'Wien', 'Copenhagen': 'Kopenhagen', 'Rome': 'Rom', 'Milan': 'Mailand', 'Naples': 'Neapel',
+        'Athens': 'Athen', 'Brussels': 'Brüssel', 'The Hague': 'Den Haag', 'Zurich': 'Zürich', 'Belgrade': 'Belgrad', 'Warsaw': 'Warschau', 'Prague': 'Prag',
+        'Lisbon': 'Lissabon', 'Moscow': 'Moskau', 'Nuremberg': 'Nürnberg', 'Hanover': 'Hannover', 'Lucerne': 'Luzern', 'Geneva': 'Genf', 'Venice': 'Venedig',
+        'Florence': 'Florenz', 'Gothenburg': 'Göteborg', 'Bavaria': 'Bayern', 'Lower Saxony': 'Niedersachsen', 'North Rhine-Westphalia': 'Nordrhein-Westfalen',
+        'Hesse': 'Hessen', 'Rhineland-Palatinate': 'Rheinland-Pfalz', 'Saxony': 'Sachsen', 'Thuringia': 'Thüringen', 'Styria': 'Steiermark', 'Carinthia': 'Kärnten',
+        'Tyrol': 'Tirol', 'Corfu': 'Korfu', 'Crete': 'Kreta', 'Sicily': 'Sizilien', 'Sardinia': 'Sardinien', 'Bucharest': 'Bukarest', 'Alexandria': 'Alexandria',
+        'Cairo': 'Kairo', 'Hamburg': 'Hamburg', 'Berlin': 'Berlin', 'Frankfurt': 'Frankfurt am Main', 'Antwerp': 'Antwerpen', 'Flanders': 'Flandern',
+        'Wallonia': 'Wallonien', 'Catalonia': 'Katalonien', 'Andalusia': 'Andalusien', 'Lombardy': 'Lombardei', 'Tuscany': 'Toskana', 'Piedmont': 'Piemont',
+        'Bohemia': 'Böhmen', 'Silesia': 'Schlesien', 'Prussia': 'Preußen', 'East Prussia': 'Ostpreußen', 'Pomerania': 'Pommern', 'Szczecin': 'Stettin',
+        'Gdańsk': 'Danzig', 'Wrocław': 'Breslau', 'Zagreb': 'Zagreb', 'Ljubljana': 'Ljubljana', 'Strasbourg': 'Straßburg', 'Brittany': 'Bretagne', 'Normandy': 'Normandie',
         'Cuba': 'Kuba', 'Argentina': 'Argentinien', 'Puerto Rico': 'Puerto Rico', 'Israel': 'Israel', 'Turkey': 'Türkei', 'India': 'Indien'}
 
 GENRE = {'pop': 'Pop', 'rock': 'Rock', 'pop rock': 'Pop-Rock', 'soft rock': 'Soft Rock', 'hard rock': 'Hard Rock', 'glam rock': 'Glam Rock',
@@ -84,14 +94,19 @@ GENRE = {'pop': 'Pop', 'rock': 'Rock', 'pop rock': 'Pop-Rock', 'soft rock': 'Sof
          'hip-hop': 'Hip-Hop', 'gospel soul': 'Gospel', 'ballad': 'Ballade', 'schlager music': 'Schlager', 'neue deutsche welle': 'Neue Deutsche Welle'}
 
 def genre_de(g):
-    g = g.strip().strip('.')
+    g = g.strip().strip('.').replace('Rhythm-and-Blues', 'Rhythm and Blues')
     if not g: return None
     k = g.lower()
+    k = {'popmusik': 'pop', 'rockmusik': 'rock', 'schlagermusik': 'schlager', 'folk-pop': 'folk pop', 'soulmusik': 'soul', 'beatmusik': 'beat',
+         'discomusik': 'disco', 'countrymusik': 'country', 'rock ’n’ roll': "rock 'n' roll"}.get(k, k)
+    if k == 'folk pop': return 'Folk-Pop'
     if k in GENRE: return GENRE[k]
     return g[0].upper() + g[1:]
 
 def liste(s):
     s = re.sub(r'\[\d+\]', '', s or '')
+    s = re.sub(r'(?i)rock (and|&|’n’|\'n\'|n) roll', 'Rock ’n’ Roll', s); s = re.sub(r'(?i)rhythm (and|&) blues', 'Rhythm and Blues', s)
+    s = s.replace('Rhythm and Blues', 'Rhythm-and-Blues')
     teile = re.split(r'\s*(?:/|,|;|·|•|\||\n| and | und )\s*', s)
     return [t.strip() for t in teile if t.strip() and len(t.strip()) < 40]
 
@@ -220,6 +235,13 @@ for x in I:
         js = [j for j in js if 1900 < j < 2030]
         if js and min(js) < aktiv_seit:
             aq = f'früheste belegte Veröffentlichung laut de-Diskografie (Infobox: {aktiv_seit})'; aktiv_seit = min(js)
+    def kurz_titel(t_):
+        if ' / ' in t_:
+            l_ = lied_zu(x, t_.split(' / ')[0])
+            if l_: return l_['titel']
+            t_ = re.sub(r'\s*/\s*/\s*', ' / ', t_)
+            t_ = re.sub(r'\s*/\s*[^/]*\((?:[Ee]nglische|[Ee]nglischsprachige|[Dd]eutsche|[Ff]ranzösische|[Ii]talienische) (?:Version|Fassung)\)', '', t_).strip(' /')
+        return t_
     # Charteinträge DE (de-Wiki)
     ch = [c for c in f.get('de_charts', []) if c.get('pos_de')]
     for c in ch: c['cj'] = c.get('jahr_de') or c.get('jahr')
@@ -259,6 +281,7 @@ for x in I:
     elif ad and erster:
         for t_ in ad:
             if t_[4] and gleich(t_[1], erster['titel']): erster['jahreshitparade_platz'] = t_[4]
+    if erster: erster['titel'] = kurz_titel(erster['titel'])
     if erster:
         erster.setdefault('datum_einstieg', None)
         erster['datum_einstieg'] = h.get('datum_einstieg', erster['datum_einstieg'])
@@ -270,7 +293,10 @@ for x in I:
     top10 = None
     pool = [(c['cj'], c['titel'], c['pos_de'], None) for c in ch_sorted if c['pos_de'] <= 10] + [(t[0], t[1], t[2], t[4]) for t in ad if (t[2] and t[2] <= 10) or (not t[2] and t[4] and t[4] <= 10)]
     if e1: pool.append((int(e1['woche_ab'][:4]), e1['titel'], 1, None))
-    if pool: top10 = sorted(pool, key=lambda t: t[0])[0]
+    if erster: pool = [t_ for t_ in pool if not (gleich(t_[1], erster['titel']) and t_[0] - erster['jahr'] > 5)]
+    if pool:
+        top10 = sorted(pool, key=lambda t: t[0])[0]
+        top10 = (top10[0], kurz_titel(top10[1]), top10[2], top10[3])
     # Archiv-Hits
     hits = [{'id': l['id'], 'titel': l['titel'], 'jahr': l['jahr'], 'als': l['gutschrift'] if l['gutschrift'] != name else None} for l in x['lieder']]
     hits = [{k: v for k, v in hh.items() if v is not None} for hh in hits]
@@ -313,8 +339,12 @@ for x in I:
     def umdrehen(a):
         m = re.match(r'^([^,()]+),\s*([^()]+?)\s*(\(.*\))?$', a.strip())
         return (m.group(2) + ' ' + m.group(1) + (' ' + m.group(3) if m.group(3) else '')).strip() if m else a.strip()
-    alias = [a.strip() for a in re.split(r'\s+/\s+', ei.get('alias') or ei.get('also_known_as') or '') if a.strip()]
+    alias = []
+    for a in re.split(r'\s+/\s+', ei.get('alias') or ei.get('also_known_as') or ''):
+        for a2 in a.split('|'):
+            alias += [a2.strip().strip('"')] if '&' in a2 else [t.strip().strip('"') for t in a2.split(', ')]
     alias += [umdrehen(a) for a in re.split(r'\s*;\s*', pd.get('alternativnamen') or '') if a.strip()]
+    alias = [a for i_, a in enumerate(alias) if a and a not in alias[:i_] and n(a) != n(name)]
     if alias: vorher['andere_namen'] = alias[:5]
     # Durchbruch-Satz
     eu = ''
@@ -330,12 +360,15 @@ for x in I:
     elif erster and erster['hoechster_platz'] == 1:
         durch = f"Gleich der erste deutsche Chart-Hit „{erster['titel']}“ ({erster['jahr']}) ging bis auf Platz 1" + (
             f" – nach {vorher['jahre_bis_erster_hit']} Jahren Anlauf." if (vorher['jahre_bis_erster_hit'] or 0) >= 3 else '.')
-    elif erster and top10 and gleich(top10[1], erster['titel']):
+    elif erster and top10 and gleich(top10[1], erster['titel']) and ((erster.get('hoechster_platz') or 99) <= 10 or (not erster.get('hoechster_platz') and (erster.get('jahreshitparade_platz') or 99) <= 10)):
         durch = (f"Mit „{erster['titel']}“ kam {erster['jahr']} der erste deutsche Chart-Hit, gleich in die Top 10 ({erster_pt})" if erster.get('hoechster_platz') else
                  f"Mit „{erster['titel']}“ kam {erster['jahr']} der erste große Erfolg in Deutschland ({erster_pt})") + (
             f", nach {vorher['jahre_bis_erster_hit']} Jahren Anlauf." if (vorher['jahre_bis_erster_hit'] or 0) >= 3 else '.')
     elif erster and top10:
-        durch = f"Der erste deutsche Chart-Eintrag war {erster['jahr']} „{erster['titel']}“ ({erster_pt}); den Sprung in die Top 10 brachte {top10[0]} „{top10[1]}“ ({pt(top10[2], top10[3])})."
+        if gleich(top10[1], erster['titel']):
+            durch = f"Der erste deutsche Chart-Eintrag war {erster['jahr']} „{erster['titel']}“ ({erster_pt}); in die Top 10 kam das Lied {top10[0]} ({pt(top10[2], top10[3])})."
+        else:
+            durch = f"Der erste deutsche Chart-Eintrag war {erster['jahr']} „{erster['titel']}“ ({erster_pt}); den Sprung in die Top 10 brachte {top10[0]} „{top10[1]}“ ({pt(top10[2], top10[3])})."
     elif erster:
         durch = f"In Deutschland kam {erster['jahr']} „{erster['titel']}“ in die Charts ({erster_pt}); ein Top-10-Hit ist hier nicht belegt."
     else:
@@ -347,7 +380,10 @@ for x in I:
     if eu and not h.get('durchbruch'):
         for tt in [top10[1], erster['titel'] if erster else '']:
             if tt and f'„{tt}“' in durch and gleich(tt, top10[1]):
-                durch = durch.replace(f'„{tt}“', f'„{tt}“ ({eu})', 1); break
+                m_ = re.search(re.escape(f'„{tt}“') + r' \(([^()]*)\)', durch)
+                if m_: durch = durch.replace(m_.group(0), f'„{tt}“ ({m_.group(1)}, {eu})', 1)
+                else: durch = durch.replace(f'„{tt}“', f'„{tt}“ ({eu})', 1)
+                break
     # Video zum ersten Hit (sonst zum ersten Archiv-Titel)
     vt = erster['titel'] if erster else erster_archiv['titel']
     video = video_fuer(x, vt)

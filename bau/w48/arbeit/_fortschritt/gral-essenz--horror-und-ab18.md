@@ -30,3 +30,6 @@ Nächster Schritt TEIL B: ab18-*.json lesen; (1) laut-Presse-Markierung, (2) Bil
   Startseiten (aus Daten belegt): arcwave.com, we-vibe.com, satisfyer.com (erotik-ab18), lovense.com, kiiroo.com, www.electrastim.com (Trustpilot-Domains), thehandy.com (Notiz) + ElectraStim-Katalog-PDF.
   Rest: kein Knopf, offener Punkt. Puppen: bewusst keine Hersteller-Links.
 Nächster Schritt: (3) Preise Halterungen per WebSearch (Fleshlight Shower Mount, Flight Adapter, Quickshot Adapter, Lovense Grip-Kit, Zero Mount, Liberator Whammy)
+- (3) Recherche Halterungen ERLEDIGT: Shower Mount ca. 29,49 € (aio.lv) bis 34,95 € (eBay.de); Flight-Adapter 16,95 € (eBay.de, Datum unklar);
+  Liberator Fleshlight Mount "On a Mission" ca. 198 € (varle.lt), Galaxus.de 6322409 gelistet; Quickshot-Adapter: Shop Apotheke nicht lieferbar, kein Preis;
+  Zero Mount: kein Preis -> raus; Lovense Pro Grip Kit Galaxus.fr 67459594 ohne Preis -> nur Hinweis; Aarhus DokkX listet Shower Mount (dokkx.aarhus.dk/.../fleshlight-shower-mount)
