@@ -34,3 +34,5 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Fixes: [hidden] versteckt jetzt wirklich (Zurück-Pfeil auf Startseite), Multimeter quer an Höhe angepasst, Werkstattname in Fall-Daten neutralisiert (bau/daten_bauen.py NEUTRAL + dienste_de), Daten neu gebaut (OK 47)
 - Prüfbilder gesehen: Start/Ohm/Farbcode/Multimeter/Paare/Platine/Fall 428, Start+MM 926x428, Start 760x1000 – ok
 - Nächster: test-update.cjs (SW-Update-Banner), sw-liste neu, Endlauf aller Tests, Bericht
+- bau/test-update.cjs: Update-Banner + „Jetzt laden“ 3/3 ok. Fixes: Reload nach Tipp auch in der Erst-Sitzung (gewollt-Flag), Banner auch wenn Update schon vor Listener lief, reg.update() bei Rückkehr in die App, Cache-Name = V + PRUEF (keine gemischten Fassungen)
+- Nächster: Endlauf (sw-liste, node --check, alle-uebungen, loeser, ansichten), Prüfbilder Sicher/Start ohne Pfeil, Bericht

@@ -1,0 +1,45 @@
+{
+"land": "Elfenbeinküste", "iso2": "CI",
+"referenz": {
+ "name_des_gerichts": "Maniok-Couscous mit gegrilltem Fisch",
+ "schon_vorhanden": true,
+ "warum": "Die Wikipedia-Liste der Nationalgerichte nennt Attiéké; der Artikel ‚Acheke‘ beschreibt es als Spezialität der Lagunenvölker im Süden der Elfenbeinküste, die heute fester Teil von Familienessen, Restaurants und Festen ist. Die UNESCO hat das Wissen um seine Herstellung 2024 als immaterielles Kulturerbe anerkannt (im Bestand erwähnt).",
+ "q": ["Acheke – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Acheke", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Gebratene Kochbananen mit Chili-Zwiebeln",
+ "original": "Alloco",
+ "kurz": "Reife Kochbananen in Scheiben, in Palmöl goldbraun gebraten und mit einer scharfen Sauce aus Zwiebeln, Tomate und Chili gegessen – der beliebteste Straßenimbiss Abidjans.",
+ "herkunft": "Alloco heißen in der Elfenbeinküste gebratene reife Kochbananen; die englische Wikipedia beschreibt sie im Artikel über gebratene Kochbananen als beliebten ivorischen Snack, der auch in Benin und anderen Ländern Westafrikas verbreitet ist. In Abidjan gibt es ganze Straßenzüge mit Alloco-Ständen, die man ‚Allocodrome‘ nennt. Man isst Alloco allein, mit gegrilltem Fisch, gekochten Eiern oder als Beilage.",
+ "urrezept": "Sehr reife Kochbananen werden geschält, in Scheiben oder schräge Stücke geschnitten, leicht gesalzen und in heißem Palmöl ausgebacken. Dazu gibt es eine Sauce aus fein gehackten Zwiebeln, Tomaten und Chili.",
+ "heute": "Abends an Straßenständen, oft mit gegrilltem Fisch (poisson braisé) oder Hähnchen; zu Hause als Beilage zu Saucen.",
+ "echt_tipps": ["Kochbananen nehmen, deren Schale schon fast schwarz ist – dann werden sie süß und karamellisieren", "Palmöl oder neutrales Öl, nicht zu heiß, damit sie innen weich werden", "Die Chili-Zwiebel-Sauce frisch und roh anrühren", "Mit einer Prise Salz direkt nach dem Braten"],
+ "bv": ["Allocodrome (Abidjan)|Straßenzüge mit vielen Alloco- und Grillständen, etwa im Stadtteil Cocody."],
+ "z": ["4|Stk|sehr reife Kochbananen", "300|ml|Palmöl oder Erdnussöl zum Ausbacken", "1|TL|Salz", "1|Stk|Zwiebel", "2|Stk|Tomaten", "1|Stk|scharfe Chilischote", "1|EL|Öl (für die Sauce)", "0.5|Stk|Zitrone"],
+ "portionen": 4,
+ "schritte": ["Kochbananen schälen und schräg in 1 cm dicke Scheiben schneiden, leicht salzen.", "Öl in einer tiefen Pfanne auf mittlere Hitze bringen (ca. 170 °C).", "Bananenscheiben portionsweise 3–4 Minuten je Seite goldbraun ausbacken und auf Küchenpapier abtropfen lassen.", "Für die Sauce Zwiebel, Tomaten und Chili sehr fein hacken, mit Öl, Zitronensaft und einer Prise Salz verrühren.", "Alloco heiß mit der Sauce servieren, nach Belieben mit gegrilltem Fisch oder gekochten Eiern."],
+ "zeit_min": 25, "schwierigkeit": "leicht",
+ "q": ["Fried plantain – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fried_plantain"],
+ "wb": false, "wbg": "Gebratene Kochbananen gibt es weltweit, unter dem Namen Alloco aber fast nur in Westafrika."
+},
+{
+ "name": "Kochbananen-Maniok-Kloß mit Palmnuss-Sauce",
+ "original": "Foutou banane sauce graine",
+ "kurz": "Ein weicher, gestampfter Kloß aus Kochbanane und Maniok, dazu die rote ‚Sauce graine‘ aus Palmnüssen mit Fleisch und Räucherfisch – Sonntagsessen in vielen ivorischen Familien.",
+ "herkunft": "‚Graine‘ heißen in der Elfenbeinküste die Früchte der Ölpalme; aus ihrem Fruchtfleisch wird die Sauce graine gekocht, die man im ganzen Süden des Landes isst. Foutou ist die ivorische Form des Fufu: Gekochte Kochbananen, oft mit Maniok, werden im Mörser gestampft. Palmnuss-Saucen gibt es in ganz West- und Zentralafrika (vgl. Palm nut soup in Ghana, Nyembwe in Gabun).",
+ "urrezept": "Palmfrüchte werden gekocht, zerstoßen und ausgewaschen; im Saft garen Fleisch oder Fisch, Räucherfisch, Zwiebeln, Tomaten, Chili und Auberginen. Für das Foutou stampft man gekochte Kochbananen und Maniok im Holzmörser zu einem glatten Teig.",
+ "heute": "In Maquis (einfachen Lokalen) und zu Hause, oft mit Rind, Huhn, Schnecken oder Fisch; in der Stadt mit Palmnuss-Konzentrat.",
+ "echt_tipps": ["Räucherfisch gibt der Sauce ihren typischen Geschmack", "Sauce lange köcheln, bis das rote Öl oben schwimmt", "Für das Foutou die Bananen grün bis halbreif nehmen", "Beim Stampfen immer wieder mit Wasser benetzen"],
+ "bv": [],
+ "z": ["600|g|Rindfleisch oder Huhn, in Stücken", "1|TL|Salz", "1|Stk|Zwiebel", "2|Stk|Tomaten", "400|g|Palmnuss-Konzentrat (Dose)", "700|ml|Wasser", "150|g|Räucherfisch", "2|Stk|kleine Auberginen", "1|Stk|scharfe Chilischote", "4|Stk|grüne Kochbananen", "400|g|Maniok"],
+ "portionen": 4,
+ "schritte": ["Fleisch mit Salz, gehackter Zwiebel, Tomaten und 300 ml Wasser aufkochen und 30 Minuten köcheln.", "Palmnuss-Konzentrat mit dem restlichen Wasser verrühren und zum Fleisch geben.", "Räucherfisch entgräten und zerpflücken, mit den halbierten Auberginen und der ganzen Chili zugeben und offen 40 Minuten sanft köcheln, bis die Sauce dicklich ist.", "Kochbananen und Maniok schälen, in Stücke schneiden und 25 Minuten weich kochen.", "Noch heiß im Mörser oder mit einem kräftigen Stampfer zu einem glatten, festen Teig verarbeiten und zu Kugeln formen.", "Foutou mit der Sauce graine servieren."],
+ "zeit_min": 100, "schwierigkeit": "mittel",
+ "q": ["Palm nut soup – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Palm_nut_soup", "Fufu – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fufu", "Ivorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ivorian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Westafrikas kaum bekannt."
+}
+]
+}

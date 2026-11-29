@@ -66,7 +66,8 @@ PORTS = {
     'anker-737-24k': [('USB-C1', 'C', 'USB-C1 / USB-C2'), ('USB-C2', 'C', 'USB-C1 / USB-C2'), ('USB-A', 'A', 'USB-A')],
     'anker-prime-20k-220w': [('USB-C1', 'C', 'USB-C1 / USB-C2'), ('USB-C2', 'C', 'USB-C1 / USB-C2'), ('USB-A', 'A', 'USB-A')],
     'anker-solix-c300-dc': [('USB-C 1', 'C', 'USB-C'), ('USB-C 2', 'C', 'USB-C'), ('USB-A', 'A', None), ('Kfz-Buchse 12 V', 'KFZ', 'Kfz-Buchse')],
-    'ecoflow-river-3': [('Steckdose 230 V', 'AC', None), ('USB-C', 'C', 'USB-C'), ('USB-A 1', 'A', None), ('USB-A 2', 'A', None), ('Kfz-Buchse 12,6 V', 'KFZ', 'Kfz-Buchse')],
+    # Steckdose zuletzt: Die Zuordnung nimmt zuerst die sparsameren Gleichstrom-Ausgänge.
+    'ecoflow-river-3': [('USB-C', 'C', 'USB-C'), ('USB-A 1', 'A', None), ('USB-A 2', 'A', None), ('Kfz-Buchse 12,6 V', 'KFZ', 'Kfz-Buchse'), ('Steckdose 230 V', 'AC', None)],
 }
 AC_W = {'ecoflow-river-3': 300}
 alle = pb['modelle'] + pb['alternative_powerstation']['modelle']

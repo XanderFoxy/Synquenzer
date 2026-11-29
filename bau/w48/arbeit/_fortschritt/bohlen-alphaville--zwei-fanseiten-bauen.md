@@ -35,6 +35,7 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
 - (20) Lauf 2 alle 6: ALLES OK (5/5 Lieder bohlen+alphaville, Filter, Karte, Merken, Offline). Prüfbilder in F/prueffotos-alle angesehen.
 - (21) kern: Suchtreffer im Katalog scrollt mit block:'start' + scroll-margin-top (Titel sichtbar, v. a. quer); CSS auch in _baustein-katalog.css
 - (22) Lauf 3 alle 6 ALLES OK. Danach: Bohlen-Hinweise mit rohen Video-Adressen -> Quellen ('Nutzer-Upload, nicht offiziell'); Apple-ID-Satz raus (LESER); Alphaville-Weblink-Namen ohne Marken (ohne_marken). bohlen+alphaville neu gebaut, FEHLT 0.
+- (23) Schlusslauf pruefe.js bohlen+alphaville: ALLES OK (Protokolle F/_pruef-lauf3.txt alle 6, F/_pruef-lauf4.txt Musik). FERTIG.
 ## Nächster Schritt
-- Schlusslauf pruefe.js bohlen alphaville, Bericht (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
+- nur noch Bericht an Hauptsitzung (nichts veröffentlicht, kein git) (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
 - danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder

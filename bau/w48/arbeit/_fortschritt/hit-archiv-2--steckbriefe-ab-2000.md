@@ -22,3 +22,4 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 - titel_hand.json + p1_titel_hand.py angewandt; s3_fakten.py läuft im Hintergrund (s3.log/s3.err) -> fakten.json
 - Texte (Format wie steckbriefe80-bau/texte: name | art | früher als | erste Veröff. | vorher | Durchbruch) kommen nach texte/t01..t08.txt
 - texte/t01-t03 geschrieben (21 Savage .. Kesha)
+- texte/t04, t05 geschrieben (bis Rihanna)
