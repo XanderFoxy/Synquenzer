@@ -211,7 +211,7 @@ export function ergebnisKarte(e, { titel = '', onNochmal, onWeiter, weiterText =
   const rg = ring(e.gesamt / 100, { text: 'Prozent', klasse: FARBE_WERT(e.gesamt / 100) });
   return h('section', { class: 'karte tr-erg' },
     h('div', { class: 'tr-erg-kopf' }, rg, h('div', null, h('p', { class: 'leise klein' }, titel || 'Ergebnis'),
-      h('h3', null, !e.gueltig ? 'Kaum etwas gehört' : e.gesamt >= 85 ? 'Sehr sauber' : e.gesamt >= 70 ? 'Gut gesungen' : e.gesamt >= 50 ? 'Auf dem Weg' : 'Noch wackelig – kein Problem'),
+      h('h3', null, !e.gueltig ? (e.atemUebung ? 'Kein „sss“ gehört' : 'Kaum etwas gehört') : e.gesamt >= 85 ? 'Sehr sauber' : e.gesamt >= 70 ? 'Gut gesungen' : e.gesamt >= 50 ? 'Auf dem Weg' : 'Noch wackelig – kein Problem'),
       e.durchgaenge && e.durchgaenge.length > 1 ? h('p', { class: 'leise klein' }, `Durchgänge: ${e.durchgaenge.map((x) => x + ' %').join(' · ')}`) : null)),
     h('div', { class: 'tr-balken-liste' }, balken),
     e.atem && e.atem.text ? h('p', { class: 'tr-atem klein' }, ic('uhr'), h('span', null, e.atem.text)) : null,
@@ -438,7 +438,7 @@ export function spieler(wurzel, plan, opt = {}) {
   function chip(k, e) {
     const D = plan.durchgaenge[k];
     const w = e && e.gueltig ? e.gesamt : null;
-    chips.append(h('span', { class: `tr-chip ${w == null ? '' : FARBE_WERT(w / 100)}` }, h('small', null, `${k + 1} · ${D.name.length > 18 ? D.name.slice(0, 17) + '…' : D.name}`), h('b', null, plan.art === 'bewegung' ? 'erledigt' : w == null ? (micOk ? 'kaum gehört' : 'ohne Mikro') : `${w} %`)));
+    chips.append(h('span', { class: `tr-chip ${w == null ? '' : FARBE_WERT(w / 100)}` }, h('small', null, `${k + 1} · ${D.name.length > 18 ? D.name.slice(0, 17) + '…' : D.name}`), h('b', null, plan.art === 'bewegung' ? 'erledigt' : w == null ? (!micOk ? 'ohne Mikro' : plan.art === 'atem' ? 'kein „sss“' : 'kaum gehört') : `${w} %`)));
   }
   function phase(t) { if (t !== letztePhase) { phasePill.textContent = t; letztePhase = t; } }
 
@@ -568,7 +568,9 @@ export function spieler(wurzel, plan, opt = {}) {
       const key = ph ? ph.text : s.phase;
       if (jetztT.__k !== key) {
         jetztT.__k = key;
-        jetztT.replaceChildren(h('b', null, ph ? ph.text : s.phase === 'zaehlen' ? 'Gleich geht es los' : '…'), h('span', { class: 'leise klein' }, ph ? `${ph.d} Schläge` : 'zähl innerlich mit'));
+        // Das Mikrofon misst nur das „sss“ beim Ausatmen – beim Einatmen und Halten ist Stille richtig, das wird auch so gesagt.
+        const mikroText = !micOk || plan.art !== 'atem' || !ph ? '' : ph.art === 'aus' ? ' · das Mikrofon misst dein „sss“' : ph.art === 'halten' ? ' · Stille ist hier richtig' : ' · ruhig, ohne Ton';
+        jetztT.replaceChildren(h('b', null, ph ? ph.text : s.phase === 'zaehlen' ? 'Gleich geht es los' : '…'), h('span', { class: 'leise klein' }, ph ? `${ph.d} Schläge${mikroText}` : 'zähl innerlich mit'));
         atemKreis.className = `tr-atemkreis ${ph ? ph.art : ''}`;
         if (ph) atemKreis.style.setProperty('--dauer', `${ph.d * A.sb}s`);
       }
@@ -667,12 +669,14 @@ export function spieler(wurzel, plan, opt = {}) {
       const kurz = p.art === 'ein' ? 'ein' : p.art === 'halten' ? 'halten' : p.art === 'aus' ? 'sss …' : '';
       if (kurz && bw > 30) g.fillText(kurz, x1 + bw / 2, hh / 2 + 4);
     }
-    // gemessenes Zischen (Pegel) als Linie
+    // gemessenes Zischen (Pegel) als Linie – nur in den Ausatem-Feldern, denn nur dort wird gemessen
     const A = aktiv;
+    const ausFeld = (b) => (D.phasen || []).some((p) => p.art === 'aus' && b >= p.b && b < p.b + p.d);
     if (A && A.frames.length) {
       g.strokeStyle = dunkel ? '#fff' : '#2b1d24'; g.lineWidth = 2; g.globalAlpha = 0.8; g.beginPath(); let offen = false;
       for (const f of A.frames) {
         if (f.t < A.tS) continue; const b = (f.t - A.tS) / A.sb; if (b > D.laenge) break;
+        if (!ausFeld(b)) { offen = false; continue; }
         const yy = hh - 30 - klemme((f.p + 70) / 50) * (hh - 60);
         offen ? g.lineTo(x(b), yy) : g.moveTo(x(b), yy); offen = true;
       }

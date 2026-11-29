@@ -21,5 +21,6 @@ Stand: Analyse läuft (Basis 0.2.0, neu wird 0.2.1)
 - Analyse trainer.js, bewertung.js(Atem), app.js Einheit/Übung/Liedzeile, mitsingen.js teilweise
 - B app.js Einheit FERTIG + getestet (werkzeug/logik/neuladen.cjs): Schritt 4 Durchgang 2 → pagehide+Neuladen → Schritt 4/7, Fortsetzen bei Durchgang 2, Chip 72 % bleibt, Meldung. Stand gt.einheitStand (3 h, selber Tag), gelöscht bei Abschluss/Neu beginnen.
 - C gebaut: ton.js mikrofon neuVerbinden() (Spur ended/muted/Nullen → neu holen, visibilitychange, pointerdown weckt ctx); vokalspiegel.js Analyser an Ausgang (Safari!), Puffer wiederverwenden, Neu-Verbinden; mitsingen.js Pause bei hidden/pagehide + resume aus interrupted; app.js audio() weckt jeden Nicht-running-Zustand, Zeile: Vorspielen stoppt bei hidden, Stimmlage-Countdown + Warm-up-Uhr warten bei hidden, 'Zeit um – noch einmal' startet neu.
+- D Atem FERTIG: bewertung.js Ruhe-Boden aus Halten+Einzähler (nicht Einatmen), Halten-Luft nur Hinweis, ehrliche Texte; trainer.js Untertitel je Phase ('Stille ist hier richtig' / 'misst dein sss'), Pegel-Linie nur in Ausatem-Feldern, Titel 'Kein „sss“ gehört', Chip 'kein „sss“'. Test werkzeug/logik/atem-test.mjs: leises sss -52 dB alt ungültig → neu 100 %.
 ## Nächster Schritt
-- C testen (Zeile-Mikro Unterbrechung), D Atem, E Knopf-Durchlauf + Long Tasks
+- E Knopf-Durchlauf (werkzeug/logik/knoepfe.cjs) + Long Tasks 4× Drossel, dann Atem im Browser, Zeile-Mikro Unterbrechung

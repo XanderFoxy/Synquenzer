@@ -508,8 +508,8 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
   // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
   //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel). Punktweise, monoton.
-  // Akzente nur dort, wo sie dunkler als ihre Umgebung sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
-  float akz = Ak*smoothstep(0.015, 0.07, k.b - l);
+  // Akzente nur dort, wo sie deutlich dunkler als die hellen Motiv-Töne sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
+  float akz = Ak*smoothstep(0.08, 0.22, kod1(anker.x) - l);
   if (modus == 1) x -= st*lk.x*sp(-x)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
   if (modus == 2) x += st*lk.x*sp(-x)*(1.0 - 0.8*akz);
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
