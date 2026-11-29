@@ -6,3 +6,5 @@ Stand: Start (29.11.)
 - [ ] Klavier
 - [ ] The Wall
 Ziel: arbeit/speicher/plan-musik.md
+- [x] Mischpult fertig -> Abschnitt 1 in arbeit/speicher/plan-musik.md (Quelle HEAD nach arbeit/speicher/_quelle-mischpult-HEAD extrahiert)
+Nächster Schritt: Synquenzer (push/index.html greppen)
