@@ -31,3 +31,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - disko (196 Seiten) + alb_en2/alb_de2 fertig; disko.py -> disko.json; baue_json neu
 - hand.json: 8 Handeinträge aus Artikeltexten (Kincade, Gaucho Mexicano, Zug nach Nirgendwo, Kleiner Prinz, Bianca, Rudern, Miezekatze, Herzlichst); disko.py: Doppeltitel in umgekehrter Reihenfolge
 - pruefe.py (Strukturprüfung) geschrieben; Ausgabe 476 Lieder, 464 geprüft; Fehler behoben (&nbsp;)
+- 05:1x Neustart/Fortsetzung: pruefe.py erneut -> 476 Lieder, 0 Fehler, 464 geprüft / 12 aus_wissen. Nächster Schritt: Stichproben (Inhalt), dann Bericht

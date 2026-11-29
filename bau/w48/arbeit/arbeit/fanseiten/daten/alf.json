@@ -7,7 +7,8 @@
   "grenzen_der_recherche": [
    "Aus dieser Sitzung waren nur de/en.wikipedia.org direkt lesbar. Presse, JustWatch, fernsehserien.de, Reddit und Commons-Bildserver waren gesperrt; Angaben daraus stammen aus Suchergebnissen (Titel, Ausschnitt, URL).",
    "Reddit-Threads konnten nicht direkt gelesen werden; die Fan-Theorie stammt aus einem Bericht von CBR über einen Reddit-Beitrag.",
-   "Streaming-Stand Deutschland nicht live geprüft – in der App als 'bitte selbst prüfen' kennzeichnen."
+   "Streaming-Stand Deutschland nicht live geprüft – in der App als 'bitte selbst prüfen' kennzeichnen.",
+   "Faktenprüfung 29.11.2026: 30 zentrale Aussagen erneut gegen Wikipedia (de/en) und Presseberichte geprüft – 25 bestätigt, 4 berichtigt, 1 als unsicher markiert (Haartrockner-Version der Melmac-Explosion)."
   ]
  },
  "steckbrief": {
@@ -21,7 +22,7 @@
   "genre": "Science-Fiction-Sitcom",
   "land": "USA",
   "sender_usa": "NBC, 22. September 1986 bis 24. März 1990",
-  "sender_de": "ZDF, ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988 mit „Hallo, da bin ich“) bis Frühjahr 1991, insgesamt 100 Folgen",
+  "sender_de": "ZDF, ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988 mit „Hallo, da bin ich“) bis Juni 1991, insgesamt 100 Folgen",
   "staffeln": 4,
   "folgen": "97 Folgen in der Erstausstrahlung (25/24/24/24), darunter drei Einstünder; geteilt ergibt das 100 Folgen. Die deutsche Wikipedia zählt 102.",
   "erfinder": "Paul Fusco und Tom Patchett",
@@ -45,16 +46,18 @@
    "ereignis": "Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.",
    "quellen": [
     "w_char"
-   ]
+   ],
+   "titel": "Die Idee mit der Handpuppe"
   },
   {
    "datum": "vor 1986",
-   "ereignis": "Manager Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Bei NBC-Chef Brandon Tartikoff niest die Puppe dem Manager auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“.",
+   "ereignis": "Manager Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Beim Verkaufsgespräch niest die Puppe NBC-Chef Brandon Tartikoff auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“ (die Anekdote stammt aus Brillsteins eigener Erzählung).",
    "quellen": [
     "w_char",
     "w_brill",
     "metv_sneeze"
-   ]
+   ],
+   "titel": "Der Nieser, der die Serie verkaufte"
   },
   {
    "datum": "22.09.1986",
@@ -62,7 +65,8 @@
    "quellen": [
     "w_en",
     "w_ep"
-   ]
+   ],
+   "titel": "Start bei NBC"
   },
   {
    "datum": "1987",
@@ -70,7 +74,8 @@
    "quellen": [
     "w_en",
     "w_char"
-   ]
+   ],
+   "titel": "Preise und Plüsch-Boom"
   },
   {
    "datum": "1987",
@@ -78,7 +83,8 @@
    "quellen": [
     "w_game1",
     "w_char"
-   ]
+   ],
+   "titel": "Erstes Spiel, Besuch im Weißen Haus"
   },
   {
    "datum": "26.09.1987",
@@ -86,7 +92,8 @@
    "quellen": [
     "w_anim",
     "w_de"
-   ]
+   ],
+   "titel": "ALF als Zeichentrickserie"
   },
   {
    "datum": "05.01.1988",
@@ -94,7 +101,8 @@
    "quellen": [
     "pcg_kult",
     "w_de"
-   ]
+   ],
+   "titel": "Start im ZDF"
   },
   {
    "datum": "1988",
@@ -103,17 +111,19 @@
     "w_char",
     "w_en",
     "w_tales"
-   ]
+   ],
+   "titel": "Comics und Märchen-Zeichentrick"
   },
   {
    "datum": "1989",
-   "ereignis": "Konsolenspiel für das Sega Master System; Tommi Piper landet mit „Hallo Alf, hier ist Rhonda“ zwölf Wochen in den deutschen Charts; ALF selbst gewinnt den Kids' Choice Award als Lieblings-TV-Darsteller und moderiert die Macy's Thanksgiving Parade.",
+   "ereignis": "Konsolenspiel für das Sega Master System; Tommi Piper landet mit „Hallo Alf, hier ist Rhonda“ zwölf Wochen in den deutschen Charts (bis Platz 43); ALF selbst gewinnt den Kids' Choice Award als Lieblings-TV-Darsteller und moderiert die Macy's Thanksgiving Parade.",
    "quellen": [
     "w_game",
     "w_piper",
     "w_en",
     "w_char"
-   ]
+   ],
+   "titel": "Konsolenspiel, Hitparade, Parade"
   },
   {
    "datum": "24.03.1990",
@@ -121,14 +131,16 @@
    "quellen": [
     "w_en",
     "w_de"
-   ]
+   ],
+   "titel": "Das Ende mit Cliffhanger"
   },
   {
-   "datum": "Frühjahr 1991",
-   "ereignis": "Das ZDF zeigt die letzten der insgesamt 100 deutschen Folgen.",
+   "datum": "1991",
+   "ereignis": "Das ZDF zeigt bis Juni 1991 die letzten der insgesamt 100 deutschen Folgen (laut Folgenliste der deutschen Wikipedia zuletzt am 28. Juni 1991).",
    "quellen": [
     "w_de"
-   ]
+   ],
+   "titel": "Die letzten Folgen im ZDF"
   },
   {
    "datum": "17.02.1996",
@@ -137,7 +149,8 @@
     "w_project",
     "w_film_de",
     "w_fusco"
-   ]
+   ],
+   "titel": "Project: ALF – der Film zum Finale"
   },
   {
    "datum": "1996–2004",
@@ -145,14 +158,16 @@
    "quellen": [
     "w_de",
     "w_char"
-   ]
+   ],
+   "titel": "ALF im Freizeitpark"
   },
   {
    "datum": "21.06.1998",
    "ereignis": "TV-Premiere des Films in Deutschland bei RTL: 3,19 Millionen Zuschauer.",
    "quellen": [
     "w_film_de"
-   ]
+   ],
+   "titel": "Der Film bei RTL"
   },
   {
    "datum": "2004",
@@ -160,7 +175,8 @@
    "quellen": [
     "w_talk",
     "w_en"
-   ]
+   ],
+   "titel": "Talkshow und gekürzte DVDs"
   },
   {
    "datum": "2009–2010",
@@ -168,7 +184,8 @@
    "quellen": [
     "w_de",
     "w_en"
-   ]
+   ],
+   "titel": "Ungekürzt auf DVD"
   },
   {
    "datum": "2012",
@@ -177,7 +194,8 @@
     "w_en",
     "dt_sony",
     "w_de"
-   ]
+   ],
+   "titel": "Kinofilm-Rechte, Haus abgerissen"
   },
   {
    "datum": "08/2018",
@@ -185,7 +203,8 @@
    "quellen": [
     "w_en",
     "slash_reboot"
-   ]
+   ],
+   "titel": "Neuauflage angekündigt – und abgesagt"
   },
   {
    "datum": "26.06.2019",
@@ -193,7 +212,8 @@
    "quellen": [
     "w_wright",
     "rs_wright"
-   ]
+   ],
+   "titel": "Abschied von Max Wright"
   },
   {
    "datum": "02/2022",
@@ -201,7 +221,8 @@
    "quellen": [
     "w_en",
     "shout_blog"
-   ]
+   ],
+   "titel": "Neuer Rechteinhaber"
   },
   {
    "datum": "07/2023",
@@ -210,7 +231,8 @@
     "w_en",
     "bw_me",
     "kino_me"
-   ]
+   ],
+   "titel": "Neue Kurzclips"
   },
   {
    "datum": "17.10.2023",
@@ -218,7 +240,8 @@
    "quellen": [
     "w_en",
     "w_project"
-   ]
+   ],
+   "titel": "Die große Komplettbox"
   },
   {
    "datum": "03/2024",
@@ -226,7 +249,8 @@
    "quellen": [
     "w_de",
     "w_char"
-   ]
+   ],
+   "titel": "Dauer-Livestream und Podcast"
   },
   {
    "datum": "13.06.2024",
@@ -234,7 +258,8 @@
    "quellen": [
     "w_gregory",
     "rs_gregory"
-   ]
+   ],
+   "titel": "Abschied von Benji Gregory"
   },
   {
    "datum": "14.06.2026",
@@ -243,7 +268,8 @@
     "w_schedeen",
     "tvline_schedeen",
     "thr_schedeen"
-   ]
+   ],
+   "titel": "Abschied von Anne Schedeen"
   },
   {
    "datum": "22.09.2026",
@@ -251,7 +277,8 @@
    "quellen": [
     "tvline_40",
     "space_40"
-   ]
+   ],
+   "titel": "40 Jahre ALF"
   }
  ],
  "macher": [
@@ -385,7 +412,7 @@
   {
    "name": "John LaMotta",
    "rolle": "Trevor Ochmonek, Nachbar",
-   "lebensdaten": "8. Januar 1939 – 2014",
+   "lebensdaten": "8. Januar 1939 – 29. Januar 2014",
    "was_wurde_aus_ihm": "Neffe des Boxers Jake LaMotta. Er spielte in 40 Folgen mit und war danach in kleinen Rollen u. a. in „Emergency Room“ und „Frasier“ zu sehen. Rückblickend nannte er ALF 2010 seine schlechteste Arbeit. Er starb 2014 in Los Angeles.",
    "quellen": [
     "w_lamotta"
@@ -461,7 +488,7 @@
   "einleitung": "In Westdeutschland wurde ALF ein Riesenerfolg – vor allem wegen der deutschen Stimme von Tommi Piper und der sehr freien Übersetzung.",
   "ausstrahlung": [
    {
-    "text": "ZDF ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988) bis Frühjahr 1991, insgesamt 100 Folgen im Vorabendprogramm. Später liefen die Folgen oft bei Privatsendern.",
+    "text": "ZDF ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988) bis Juni 1991, insgesamt 100 Folgen im Vorabendprogramm. Später liefen die Folgen oft bei Privatsendern.",
     "quellen": [
      "w_de",
      "pcg_kult"
@@ -486,7 +513,7 @@
    "punkte": [
     "Schon vor ALF eine bekannte Stimme: u. a. Little Joe in „Bonanza“, Nick Nolte in „Nur 48 Stunden“ und Sulu in „Star Trek IV“ und „V“; außerdem der Zauberer Rumburak in „Die Märchenbraut“.",
     "Ende der 1970er sang er bei der Krautrock-Band Amon Düül II.",
-    "1989 Album „Tommi Piper singt Alf – Alles Paradiso!“; die Single „Hallo Alf, hier ist Rhonda“ (Rhondas Stimme: Sopranistin Amélie Sandmann) war zwölf Wochen in den Charts. Weitere Singles: „Frohfest“ (1988), „Tujujahe (Es tut so wohl, schön faul zu sein)“ (1989), „Alf wird unser Bundeskanzler“ (1990); 1991 Album „Alf – Jetzt sing' ich!“.",
+    "1989 Album „Tommi Piper singt Alf – Alles Paradiso!“; die Single „Hallo Alf, hier ist Rhonda“ (Rhondas Stimme: Sopranistin Amélie Sandmann) war zwölf Wochen in den Charts, bestenfalls auf Platz 43. Weitere Singles: „Frohfest“ (1988), „Tujujahe (Es tut so wohl, schön faul zu sein)“ (1989), „Alf wird unser Bundeskanzler“ (1990); 1991 Album „Alf – Jetzt sing' ich!“.",
     "Später sagte er, ALF habe seiner Synchronkarriere eher geschadet, weil man ihn nur noch mit der Figur verband.",
     "Er sprach ALF auch bei späteren Gastauftritten, etwa in „Mr. Robot“, „Young Sheldon“ und „Bumblebee“ (2018).",
     "Weitere bekannte Arbeiten: Manny Calavera im PC-Spiel „Grim Fandango“ (1998); 2019 Platz 10 im Dschungelcamp."
@@ -802,7 +829,7 @@
   {
    "titel": "Melmac heißt wie Plastikgeschirr",
    "art": "Easter Egg",
-   "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er). In der Serie witzelt ALF, sein Planet sei auch daraus gemacht. Eine offizielle Bestätigung der Macher für die Namensherkunft fand sich nicht.",
+   "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er). Laut dem Magazin Looper witzelt ALF in der Serie, sein Planet sei daraus gemacht (in der Wikipedia nicht erwähnt, daher unsicher). Eine offizielle Bestätigung der Macher für die Namensherkunft fand sich nicht.",
    "quellen": [
     "w_melmac",
     "looper"
@@ -826,9 +853,9 @@
    ]
   },
   {
-   "titel": "Warum explodierte Melmac?",
+   "titel": "Wie wurde Melmac zerstört?",
    "art": "Widerspruch",
-   "text": "Laut englischer Wikipedia und Mental Floss durch einen Atomkrieg; die deutsche Wikipedia nennt als Grund, dass alle Bewohner gleichzeitig ihren Föhn einschalteten. ALF überlebte, weil er gerade mit der Orbit Guard unterwegs war.",
+   "text": "Melmac, ALFs Heimatplanet, ging in einem Atomkrieg unter – so erzählt es die Serie (laut englischer Wikipedia und Mental Floss). ALF überlebte nur, weil er gerade mit der Orbit Guard, der Raumpatrouille seines Planeten, unterwegs war. Darum ruft er in der Folge „Pennsylvania 6-5000“ sogar den US-Präsidenten an, damit es der Erde nicht genauso ergeht. Unsicher ist eine zweite Version aus der deutschen Wikipedia: Alle Bewohner hätten gleichzeitig ihren Haartrockner eingeschaltet – dort nur mit einem Blogartikel belegt, eine Folge wird nicht genannt.",
    "quellen": [
     "w_en",
     "w_de",
@@ -927,50 +954,58 @@
    "text": "Im Moselort Alf (Rheinland-Pfalz) wurden Ende der 1980er ständig die Ortsschilder gestohlen – die Gemeinde verkaufte schließlich eigens hergestellte Schilder ganz legal.",
    "quellen": [
     "w_de"
-   ]
+   ],
+   "titel": "Geklaute Ortsschilder an der Mosel"
   },
   {
    "text": "Nach den Nachbarn benannten sich die Düsseldorfer Rockband „Ochmoneks“ und 1988 der Baseballverein „BC Ochmoneks Lippstadt“; eine Kieler Punkband heißt „Gordon Shumway“. Die Antilopen Gang hat ein Lied namens „ALF“.",
    "quellen": [
     "w_de"
-   ]
+   ],
+   "titel": "Bands und Vereine mit Serien-Namen"
   },
   {
    "text": "Tommi Piper veröffentlichte 1990 als ALF die Single „Alf wird unser Bundeskanzler“.",
    "quellen": [
     "w_piper"
-   ]
+   ],
+   "titel": "Single: „Alf wird unser Bundeskanzler“"
   },
   {
-   "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ als Hochzeitsgast auf – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
+   "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ auf Trumps Hochzeit auf (Trump: Johnny Depp) – laut englischer Wikipedia sogar als Trauzeuge – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
    "quellen": [
     "w_de",
     "w_char"
-   ]
+   ],
+   "titel": "ALF in einer Trump-Satire"
   },
   {
    "text": "2020 behauptete ALF bei einem Summer-Game-Fest-Livestream, er habe die virtuelle Sängerin Hatsune Miku erfunden.",
    "quellen": [
     "w_char"
-   ]
+   ],
+   "titel": "Hat ALF Hatsune Miku erfunden?"
   },
   {
    "text": "2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsstadt – für eine ALF-Statue ein.",
    "quellen": [
     "w_char"
-   ]
+   ],
+   "titel": "Eine Statue für ALF?"
   },
   {
    "text": "Michu Meszaros, ALF im Kostüm, trat einst mit Pudeln auf, die auf den Hinterbeinen größer waren als er.",
    "quellen": [
     "w_michu"
-   ]
+   ],
+   "titel": "Der Mann im ALF-Kostüm"
   },
   {
    "text": "Eine Ähnlichkeit fiel in Deutschland auf: In der RTL-Sitcom „Nicht von dieser Welt“ spielte Jochen Busse einen Außerirdischen namens Yok bei einer Familie.",
    "quellen": [
     "w_de"
-   ]
+   ],
+   "titel": "Ein deutscher Doppelgänger?"
   }
  ],
  "zukunft": {

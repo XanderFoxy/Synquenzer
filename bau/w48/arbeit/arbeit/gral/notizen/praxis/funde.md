@@ -78,3 +78,19 @@
 - David Allen, Getting Things Done 2001, Neuausgabe 2015 (en.wikipedia)
 - Covey, 7 Habits 1989, >20 Mio bis 2012 (en.wikipedia)
 - Burkeman, Four Thousand Weeks 2021, NYT-Bestseller; ca. 4000 Wochen bei 80 Jahren (en.wikipedia)
+## Erste Hilfe / Survival
+- First Aid Manual (Margaret Austin, Rudy Crawford, Barry Klaassen), 10. Aufl. 2016, ISBN 978-0-241-24123-3, "Offizielles Handbuch der St John Ambulance, St Andrew's First Aid und dem britischen Roten Kreuz" (de.wikipedia Erste_Hilfe, Literatur); Verlag DK (aus Wissen)
+- dt. Literatur (de.wikipedia Erste Hilfe): Katie John, Erste-Hilfe-Handbuch, DK München 2002, ISBN 3-8310-0390-4; Henke, Erste Hilfe. Lebensrettende Sofortmaßnahmen, Kohlhammer 2005; Hörning (Malteser), Erste Hilfe für Ihr Kind, DK 2001; Esmarch, Die erste Hilfe bei plötzlichen Unglücksfällen, Vogel Leipzig 1882 (15. Aufl. 1899 auf archive.org b28143796); Weblink DRK https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ ; Wikibooks Erste Hilfe
+- Where There Is No Doctor (David Werner, Hesperian): 1970 span. "Donde No Hay Doctor", >1 Mio verkauft, >100 Sprachen, PDF kostenlos (en.wikipedia); WHO: evtl. meistgenutztes Gesundheitshandbuch der Welt (en.wikipedia Hesperian)
+- Lofty Wiseman: jüngster SAS-Auswahlbestehender 1959 (18 J.), 26 Jahre SAS; The SAS Survival Handbook 1986 (en.wikipedia)
+- Mors Kochanski (1940–2019): Bushcraft-Lehrer; Buch "Bushcraft" kanad. Bestseller (en.wikipedia)
+- BBK "Ratgeber für Notfallvorsorge und richtiges Handeln in Notsituationen": https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html (de.wikipedia BBK)
+## Heimwerken / Reparieren
+- So wird's gemacht (Delius Klasing): seit 1974 (VW Passat), >150 Bände, Gesamtauflage >7 Mio; Autor bis 2017 Hans-Rüdiger Etzold; ab Bd. 159 Haynes-Übersetzungen; Online-Ausgaben sowirdsgemacht.com (de.wikipedia)
+- Haynes Manuals: 15 Sprachen inkl. Deutsch, für Einsteiger und Fortgeschrittene DIY (en.wikipedia)
+- iFixit: seit 2003, kostenlose wiki-artige Reparaturanleitungen, Teardowns (en.wikipedia); de: https://www.ifixit.com/de-de (Geschwister-Notiz)
+- Pirsig, Zen and the Art of Motorcycle Maintenance 1974: 121 Absagen, "best-selling philosophy book of all time" (en.wikipedia). dt. "Zen und die Kunst ein Motorrad zu warten" (S. Fischer) aus Wissen
+- Matthew B. Crawford: Shop Class as Soulcraft (2009) – Artikel ohne Details; dt. "Ich schraube, also bin ich" aus Wissen
+- Selbst ist der Mann (Zeitschrift): 1990–2009 Inhalte in Buchform bei Moewig (de.wikipedia)
+- Reader's Digest Complete Do-it-yourself Manual (1973): aus Wissen, nicht belegt
+- Repair-Cafés: ca. 1.750 auf reparatur-initiativen.de (Geschwister-Notiz, Verbraucherzentrale)

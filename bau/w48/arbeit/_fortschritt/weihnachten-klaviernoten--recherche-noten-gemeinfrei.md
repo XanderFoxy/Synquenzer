@@ -31,3 +31,7 @@ Nächster Schritt: Node-Parsertest (einlesen.js), dann Recherche-JSON
 - Jingle-Bells-Oktavfehler behoben (g,4.), Grundton jetzt am tiefsten Akkordton (weniger Sprung)
 - Melodien+Silben geprueft: _bau/klavier/zeige.txt
 Nächster Schritt: Recherche-JSON daten-roh/noten-gemeinfrei.json (>=20 Lieder, Links aus Wikipedia-Vorlagen + WebSearch-Bestaetigung)
+## Stand 6
+- Commons-Lizenzen ueber de.wikipedia-API geholt -> _bau/klavier/roh-wiki/_commons_meta.json (Werkzeug commons_meta.py; en-API 429 -> de-API nehmen)
+- Fakten-Korrekturen fuer lieder_klavier.py offen: Kling Gloeckchen Text Enslin 1854, Melodie Urheber unbekannt (nicht Widmann); Ihr Kinderlein Text um 1808/10
+Nächster Schritt: WebSearch IMSLP/Mutopia-URLs bestaetigen, dann JSON schreiben

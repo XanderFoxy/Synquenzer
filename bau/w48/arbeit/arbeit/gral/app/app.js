@@ -101,6 +101,8 @@
   let renderToken = 0;
   let aktBereich = null; // { meta, daten, ab18 }
   let letzterHash = '';
+  let linkKlick = false;
+  let startZ = null;
   const scrollStand = new Map();
 
   const PREISE = [
@@ -160,6 +162,9 @@
       id: b.id, name: txt(b.name), titel: txt(b.titel) || txt(b.name), unter: txt(b.unter), stand: txt(b.stand),
       symbol: txt(b.symbol) || 'kelch', anzahl: zahlOk(b.anzahl) ? b.anzahl : 0, geprueft: txt(b.geprueft), datei: b.datei,
     }));
+    const zaehl = {};
+    bereiche.forEach((b) => { zaehl[b.titel] = (zaehl[b.titel] || 0) + 1; });
+    bereiche.forEach((b) => { b.kurz = zaehl[b.titel] > 1 && b.unter ? b.titel + ' – ' + b.unter : b.titel; });
     const vr = obj(o.vr_frage);
     return {
       stand: txt(o.stand), gebaut: txt(o.gebaut), bereiche,
@@ -190,7 +195,7 @@
     return arr(liste).filter((e) => Array.isArray(e) && idOk(e[0]) && idOk(e[1]) && txt(e[2]) && namen.has(e[0])).map((e) => {
       const b = namen.get(e[0]);
       return {
-        b: e[0], k: e[1], n: txt(e[2]), g: txt(e[3]), pl: txt(e[4]), gt: txt(e[5]), pr: arr(e[7]), bn: b.titel, sym: b.symbol,
+        b: e[0], k: e[1], n: txt(e[2]), g: txt(e[3]), pl: txt(e[4]), gt: txt(e[5]), pr: arr(e[7]), bn: b.kurz, sym: b.symbol,
         nameN: ' ' + norm(e[2]), prodN: ' ' + norm([e[3], e[4], e[5]].map(txt).join(' ')), bereichN: ' ' + norm(b.name), x: ' ' + txt(e[6]),
       };
     });
@@ -471,7 +476,7 @@
       `<span class="lupe">${lupe}</span><input id="q" type="search" placeholder="Was willst du kaufen?" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${esc(q)}">` +
       `<button type="button" class="leeren" data-aktion="leeren" aria-label="Suche leeren"${q ? '' : ' hidden'}>${svg('kreuzchen')}</button></form>` +
       `<div class="filter"><label class="vh" for="f-bereich">Bereich</label><select id="f-bereich"><option value="">Alle Bereiche</option>` +
-      INDEX.bereiche.map((b) => `<option value="${b.id}"${b.id === fb ? ' selected' : ''}>${esc(b.titel)}${b.unter && /^Bücher|^Umdenker/.test(b.titel) ? ' – ' + esc(b.unter) : ''}</option>`).join('') +
+      INDEX.bereiche.map((b) => `<option value="${b.id}"${b.id === fb ? ' selected' : ''}>${esc(b.kurz)}</option>`).join('') +
       `</select>${chipsHtml(fp, 'preis-suche')}</div><div id="treffer" aria-live="polite"></div></section>`;
     h += '<div id="start-rest">';
     h += `<section class="abschnitt" aria-labelledby="h-bereiche"><div class="abschnitt-kopf"><h2 id="h-bereiche">Bereiche</h2><span class="treffer-preis">${INDEX.kategorien} Kategorien</span></div>` +
@@ -503,17 +508,9 @@
     input.addEventListener('focus', () => { ladeSuche().catch(() => {}); }, { once: true });
     sel.addEventListener('change', () => { zustand.fb = sel.value; aktualisiere(true); });
     main.querySelector('[data-form="suche"]').addEventListener('submit', (ev) => { ev.preventDefault(); input.blur(); aktualisiere(true); });
-    main.addEventListener('click', function chipKlick(ev) {
-      const c = ev.target.closest('[data-aktion="preis-suche"]');
-      if (c) {
-        zustand.fp = preisVon(c.dataset.p).id;
-        main.querySelectorAll('[data-aktion="preis-suche"]').forEach((x) => x.setAttribute('aria-pressed', String(x === c)));
-        aktualisiere(true);
-      }
-      const l = ev.target.closest('[data-aktion="leeren"]');
-      if (l) { input.value = ''; zustand.q = ''; l.hidden = true; input.focus(); aktualisiere(true); }
-    });
-    if (q || fb || fp !== 'alle') startTreffer(zustand);
+    startZ = { zustand, aktualisiere };
+    if (q || fb || fp !== 'alle') return startTreffer(zustand);
+    return Promise.resolve();
   }
 
   async function startTreffer(z) {
@@ -550,7 +547,7 @@
   function neuListeHtml(l) {
     return '<ul class="neu-liste">' + l.map((n) => {
       const b = bereichMeta(n.b, false);
-      return `<li><a href="#/b/${n.b}/${n.k}">${esc(n.n)}<span class="neu-unter">${b ? esc(b.titel) + ' · ' : ''}Heiliger Gral: ${esc(txt(n.g))}</span></a>` +
+      return `<li><a href="#/b/${n.b}/${n.k}">${esc(n.n)}<span class="neu-unter">${b ? esc(b.kurz) + ' · ' : ''}Heiliger Gral: ${esc(txt(n.g))}</span></a>` +
         (datum(n.d) ? `<time datetime="${esc(n.d)}">geprüft ${datum(n.d)}</time>` : '') + '</li>';
     }).join('') + '</ul>';
   }
@@ -573,7 +570,7 @@
       (l.length ? '<ul class="treffer-liste">' + l.map((m) => {
         const b = bereichMeta(m.b, false);
         return `<li style="display:flex;gap:8px;align-items:center"><a class="treffer" style="flex:1" href="#/b/${m.b}/${m.k}">${symbol(b ? b.symbol : 'kelch')}<span><span class="treffer-name">${esc(txt(m.n))}</span>` +
-          `<span class="treffer-unter">${esc(b ? b.titel : txt(m.bn))}</span><span class="treffer-gral">Heiliger Gral: ${esc(txt(m.g))}</span></span></a>` +
+          `<span class="treffer-unter">${esc(b ? b.kurz : txt(m.bn))}</span><span class="treffer-gral">Heiliger Gral: ${esc(txt(m.g))}</span></span></a>` +
           `<button type="button" class="treffer-weg" data-aktion="merk-weg" data-b="${m.b}" data-k="${m.k}" aria-label="Entfernen: ${esc(txt(m.n))}">${svg('kreuzchen', ' width="18" height="18"')}</button></li>`;
       }).join('') + '</ul>' : '<p class="leer">Noch leer. Tippe auf einer Karte auf den Stern, um sie hier zu sammeln.</p>');
   }
@@ -595,7 +592,9 @@
       return;
     }
     if (aktBereich && aktBereich.meta.id === id && aktBereich.ab18 === ab18 && D.querySelector('.karten[data-b="' + id + '"]')) {
-      if (katId) zuKarte(katId, true);
+      if (katId && !D.getElementById('k-' + katId) && aktBereich.daten.kategorien.some((k) => k.id === katId)) {
+        renderBereich(aktBereich.daten, ab18, katId);
+      } else if (katId) zuKarte(katId, true);
       return;
     }
     setzeTitel(meta.titel);
@@ -615,7 +614,9 @@
   }
 
   function renderBereich(b, ab18, katId) {
-    const kats = b.kategorien.filter((k) => passtPreis(arr(k.plaketten).slice(0, 3).map((p) => p && p.preis), preisFilter));
+    const passt = (k) => passtPreis(arr(k.plaketten).slice(0, 3).map((p) => p && p.preis), preisFilter);
+    if (katId && b.kategorien.some((k) => k.id === katId && !passt(k))) preisFilter = 'alle';
+    const kats = b.kategorien.filter(passt);
     let h = `<a class="zurueck" href="${ab18 ? '#/ab18' : '#/'}">${svg('zurueck', ' width="18" height="18"')}${ab18 ? 'Ab-18-Bereich' : 'Alle Bereiche'}</a>` +
       `<header class="bereich-kopf">${symbol(b.symbol)}<div><h1>${esc(b.titel)}</h1>${b.unter ? `<p>${esc(b.unter)}</p>` : ''}` +
       `<p>${b.kategorien.length} Kategorien${b.stand ? ' · Stand ' + esc(b.stand) : ''}</p></div></header>`;
@@ -674,7 +675,7 @@
       `<section class="abschnitt"><div class="kacheln">${AB18.bereiche.map((b) => kachelHtml(b, true)).join('')}</div></section>`;
     if (merk.length) {
       h += `<section class="abschnitt"><div class="abschnitt-kopf"><h2>Gemerkt (nur hier sichtbar)</h2></div><ul class="treffer-liste">` +
-        merk.map((m) => { const b = bereichMeta(m.b, true); return b ? trefferHtml({ b: m.b, k: m.k, n: txt(m.n), g: txt(m.g), bn: b.titel, sym: b.symbol, pr: [] }, true) : ''; }).join('') + '</ul></section>';
+        merk.map((m) => { const b = bereichMeta(m.b, true); return b ? trefferHtml({ b: m.b, k: m.k, n: txt(m.n), g: txt(m.g), bn: b.kurz, sym: b.symbol, pr: [] }, true) : ''; }).join('') + '</ul></section>';
     }
     h += '<p class="treffer-info"><button type="button" class="knopf" data-aktion="ab18-nein">Bestätigung auf diesem Gerät löschen</button></p>';
     main.innerHTML = h;
@@ -699,7 +700,17 @@
     const el = ev.target.closest('[data-aktion]');
     if (!el) return;
     const a = el.dataset.aktion;
-    if (a === 'merk' && aktBereich) {
+    if (a === 'preis-suche' && startZ) {
+      startZ.zustand.fp = preisVon(el.dataset.p).id;
+      main.querySelectorAll('[data-aktion="preis-suche"]').forEach((x) => x.setAttribute('aria-pressed', String(x === el)));
+      startZ.aktualisiere(true);
+    } else if (a === 'leeren' && startZ) {
+      const input = D.getElementById('q');
+      if (input) { input.value = ''; input.focus(); }
+      startZ.zustand.q = '';
+      el.hidden = true;
+      startZ.aktualisiere(true);
+    } else if (a === 'merk' && aktBereich) {
       const k = aktBereich.daten.kategorien.find((x) => x.id === el.dataset.k);
       if (!k) return;
       const g = arr(k.plaketten)[0];
@@ -747,7 +758,9 @@
     try { params = new URLSearchParams(query || ''); } catch (e) { params = new URLSearchParams(); }
     const vorher = letzterHash;
     letzterHash = location.hash;
-    const merkenScroll = scrollStand.get(location.hash);
+    const merkenScroll = linkKlick ? null : scrollStand.get(location.hash);
+    linkKlick = false;
+    startZ = null;
     const istBereich = teile[0] === 'b' || (teile[0] === 'ab18' && teile[1] === 'b');
     if (!istBereich) { aktBereich = null; renderToken++; }
     if (teile[0] === 'b' && idOk(teile[1])) {
@@ -764,11 +777,16 @@
     if (teile[0] === 'neu') zeigeNeu();
     else if (teile[0] === 'merkliste') zeigeMerkliste();
     else if (teile[0] === 'vr-frage') zeigeVr();
-    else zeigeStart(params);
-    scrollTo(0, merkenScroll != null ? merkenScroll : 0);
     if (vorher) main.focus({ preventScroll: true });
+    if (teile[0] === 'neu' || teile[0] === 'merkliste' || teile[0] === 'vr-frage') { scrollTo(0, merkenScroll != null ? merkenScroll : 0); return; }
+    scrollTo(0, 0);
+    zeigeStart(params).then(() => { if (merkenScroll != null) scrollTo(0, merkenScroll); }, () => {});
   }
   addEventListener('hashchange', route);
+  D.addEventListener('click', (ev) => {
+    const a = ev.target.closest && ev.target.closest('a[href^="#/"]');
+    if (a && !ev.defaultPrevented && ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) linkKlick = true;
+  }, true);
 
   // ---------- Start ----------
   async function start() {
