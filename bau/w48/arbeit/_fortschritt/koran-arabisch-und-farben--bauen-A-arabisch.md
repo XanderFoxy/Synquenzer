@@ -41,3 +41,10 @@ Arbeitsordner: arbeit/koran/ (Stand 1.1). Daten/Plan: religion/v2/arabisch/ (PLA
 - Korrigiert: .vn/.fa 44 px (Ränder ausgeglichen, Bild gleich), SVG im Ikon-Knopf ltr (war in RTL abgeschnitten),
   Ortszeile kürzer („آية ٢٥٥ · جزء ٣ · حزب ٥ · ص ٤٢“ / „V. 10 · Juzʾ 15 · Ḥizb 30 · S. 294“), Pille im Arabisch-Modus „DE“
 ## Nächster Schritt: bau.py + beide Tests erneut, Fotos ansehen, dann Bericht
+
+## FERTIG (Fassung 1.2, SW koran-1.2-08635766)
+- Glyphen ۝/ۚ aus Bedienungstext entfernt (Kästchen in Systemschrift); ۝ nur noch in Amiri-Spannen
+- Prüfungen: node --check alle JS ok; test-orient 65/65; bau.py OK + Privatsphäre ✓; werkzeug/test.cjs Alles ok; werkzeug/test-arabisch.cjs Alles ok
+  (428×926, 926×428, 760×1000, keine Konsolenfehler). Fotos: arbeit/koran-ar-bausteine/fotos2/ (selbst angesehen)
+- Größen: app.js gz 20,6→33,2 KB, stil.css gz 9,4→11,3 KB; Arabisches (orient 3,9 KB, ar-meta 9,3 KB, Sure gz Ø3 KB, Schrift 46 KB) nur bei Bedarf
+- Nächster Schritt: Bericht per SubagentHandback (Hauptsitzung veröffentlicht)
