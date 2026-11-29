@@ -44,3 +44,7 @@ Start: 2026-11-29
 - Quer/breit: Kalender zweispaltig ab 860 px (.kal-seite), flache Querlage kompakter
 - NEU hits-bau/pruefe2.py (Verweise, Marken, Partner-Kennungen, Auftraggeber-Name): 0 Fehler (US-Listennamen ohne Markennamen)
 - NÄCHSTER: letzter Testlauf, Bericht
+## Stand 8 – FERTIG
+- Letzter Lauf: test2.js 0 Fehler (3 Größen, offline), test.js 0 Fehler, pruefe2.py 0 Fehler, node --check alle JS ok
+- Startdaten 117,5 KB roh / 31,4 KB gzip; entdecken.js 58 KB/17,5 KB gz erst bei Bedarf
+- Bericht an Hauptsitzung

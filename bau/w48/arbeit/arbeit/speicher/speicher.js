@@ -79,6 +79,7 @@
 
   /* ---------- Netz: text/plain = kein CORS-Vorabruf (schneller), keepalive beim Verlassen ---------- */
   function F(j) { var e = new Error(j.text || 'Speichern fehlgeschlagen.'); e.fehler = j.fehler || 'server'; e.status = j.status || 0; e.warte = j.warte_s; e.eintrag = j.name; return e; }
+  var ohneCode = function () { return F({ fehler: 'kein_code', text: 'Noch kein Speicher-Code auf diesem Gerät.' }); };
   var nochmalOk = function (e) { return e.fehler === 'netz' || e.status === 429 || (e.status >= 500 && e.fehler !== 'projekt_voll'); };
   function rufe(b, keep) {
     var c = W.AbortController && new AbortController(), t = c && setTimeout(function () { c.abort(); }, keep ? 10000 : 30000);
@@ -305,7 +306,15 @@
         return weg('dateien', schl(it.name), it.g);
       }, function (e) { throw e.fehler ? e : F({ fehler: 'netz', text: 'Keine Verbindung – die Datei wird nachgeholt.' }); });
   }
-  function dateienSenden() { return kette(Object.keys(DQ), function (n) { return DQ[n] && dateiSenden(DQ[n]); }); }
+  function dateienSenden() {
+    return kette(Object.keys(DQ), function (n) {
+      var it = DQ[n]; if (!it) return;
+      return dateiSenden(it).catch(function (e) { // nicht behebbar (Name/Typ): diese Datei melden, die anderen weiter senden
+        if (nochmalOk(e) || e.fehler === 'voll' || e.fehler === 'projekt_voll') throw e;
+        if (DQ[n] === it) delete DQ[n]; weg('dateien', schl(n), it.g); sende('fehler', { name: n, text: e.message, fehler: e.fehler });
+      });
+    });
+  }
   var datei = {
     hoch: function (name, blob, o) {
       try { bereitOk(); if (!DNAME.test(name) || name.indexOf('..') >= 0) throw new Error('Dateiname: A–Z, a–z, 0–9, Punkt, Strich, Unterstrich; Ordner mit /.'); } catch (e) { return Promise.reject(e); }
@@ -316,17 +325,18 @@
       return leg('dateien', schl(name), it).then(function () { return dateiSenden(it); })
         .then(function () { zuletzt = Date.now(); setze(); return { name: name, groesse: blob.size, typ: it.typ, gesichert: true }; }, function (e) {
           setze(); if (!nochmalOk(e)) { delete DQ[name]; weg('dateien', schl(name), it.g); throw e; }
-          wiederT = wiederT || setTimeout(senden, 15000); return { name: name, groesse: blob.size, typ: it.typ, gesichert: false, wartet: true };
+          clearTimeout(wiederT); wiederT = setTimeout(senden, 15000); return { name: name, groesse: blob.size, typ: it.typ, gesichert: false, wartet: true };
         });
     },
     hole: function (name) {
       if (DQ[name]) return Promise.resolve(DQ[name].blob); // noch nicht hochgeladen: die Kopie auf dem Gerät
-      if (!code) return Promise.reject(F({ fehler: 'kein_code', text: 'Kein Speicher-Code auf diesem Gerät.' }));
+      if (!code) return Promise.reject(ohneCode());
       return rufe({ aktion: 'datei_holen', code: code, app: O.app, name: name }).then(function (r) { return fetch(r.url, { credentials: 'omit' }); })
-        .then(function (x) { if (!x.ok) throw F({ fehler: 'netz', text: 'Datei ließ sich nicht laden (' + x.status + ').' }); return x.blob(); });
+        .then(function (x) { if (!x.ok) throw F({ fehler: 'netz', text: 'Datei ließ sich nicht laden (' + x.status + ').' }); return x.blob(); })
+        .catch(function (e) { if (e.fehler === 'netz' && /nachgeholt/.test(e.message)) e.message = 'Keine Verbindung – „' + name + '“ lässt sich gerade nicht aus der Cloud laden.'; throw e; });
     },
-    liste: function () { return rufe({ aktion: 'liste', code: code, app: O.app }).then(function (r) { return r.dateien; }); },
-    loesche: function (name) { delete DQ[name]; weg('dateien', schl(name)); return rufe({ aktion: 'loeschen', code: code, app: O.app, dateien: [name], geraet: geraet }); }
+    liste: function () { return code ? rufe({ aktion: 'liste', code: code, app: O.app }).then(function (r) { return r.dateien; }) : Promise.reject(ohneCode()); },
+    loesche: function (name) { delete DQ[name]; weg('dateien', schl(name)); setze(); return code ? rufe({ aktion: 'loeschen', code: code, app: O.app, dateien: [name], geraet: geraet }) : Promise.resolve({ ok: true, dateien_geloescht: [] }); }
   };
 
   /* ---------- Spiegel: localStorage-Schlüssel der App laufen automatisch mit (Wert = derselbe Text) ---------- */
@@ -346,6 +356,7 @@
   function hash(s) { for (var h = 5381, i = 0; i < s.length; i++) h = (h * 33 ^ s.charCodeAt(i)) >>> 0; return h.toString(36); }
   function roh(v, pfad, dat) { // IndexedDB-Inhalt -> JSON; Binäres wird eigene Datei
     if ((W.Blob && v instanceof Blob) || v instanceof ArrayBuffer || ArrayBuffer.isView(v)) {
+      if (!DNAME.test(pfad)) pfad = 'idb/lang/' + hash(pfad) + hash(pfad + '#');
       var b = v instanceof Blob ? v : new Blob([v]); dat.push({ name: pfad, blob: b }); return { $datei: pfad, typ: b.type, groesse: b.size };
     }
     if (v instanceof Date) return { $datum: isNaN(v) ? null : v.toISOString() };
@@ -365,7 +376,7 @@
         var t = d.transaction(s.store), c = t.objectStore(s.store).openCursor();
         c.onsuccess = function () {
           var z = c.result; if (!z) return;
-          var key = typeof z.key === 'string' ? z.key : J(z.key), name = 'idb:' + s.db + '/' + s.store + '/' + key, dat = [];
+          var key = typeof z.key === 'string' && z.key.charAt(0) !== '#' ? z.key : '#' + J(z.key), name = 'idb:' + s.db + '/' + s.store + '/' + key, dat = [];
           var w = roh(z.value, 'idb/' + seg(s.db) + '/' + seg(s.store) + '/' + seg(key), dat);
           if (name.length > 200) erg.uebersprungen.push(name.slice(0, 60) + '…'); else lokal.push({ name: name, t: J(w), dateien: dat });
           z.continue();
@@ -412,6 +423,25 @@
             .then(function () { return kette(hoch, function (h) { erg.hochgeladen++; return inReihe(function () { return stelle(h[0].name, h[0].t, h[1] || 0); }); }); });
         });
       }).then(function () { return leg('meta', mk, Date.now()); }).then(function () { return senden(); }).then(function () { erg.wartet = status().offen; return erg; });
+    });
+  }
+
+  function zurueck(v) { // Gegenstück zu roh(): Datum, Map/Set und Dateien wiederherstellen
+    if (Array.isArray(v)) return Promise.all(v.map(zurueck));
+    if (!v || typeof v !== 'object') return Promise.resolve(v);
+    var ks = Object.keys(v);
+    if (typeof v.$datei === 'string') return datei.hole(v.$datei);
+    if (ks.length === 1 && '$datum' in v) return Promise.resolve(new Date(v.$datum == null ? NaN : v.$datum));
+    if (v.$liste && (v.art === 'Map' || v.art === 'Set') && ks.length === 2) return zurueck(v.$liste).then(function (a) { return v.art === 'Map' ? new Map(a) : new Set(a); });
+    return Promise.all(ks.map(function (k) { return zurueck(v[k]); })).then(function (w) { var o = {}; ks.forEach(function (k, i) { o[k] = w[i]; }); return o; });
+  }
+  function idbAusCloud(s) { // -> [{ schluessel, wert }] aus einer früheren Übernahme dieses Stores; die App schreibt sie selbst in ihre DB
+    var vor = 'idb:' + s.db + '/' + s.store + '/';
+    return ladeAlle().then(function (a) {
+      return Promise.all(Object.keys(a).filter(function (n) { return n.indexOf(vor) === 0; }).sort().map(function (n) {
+        var k = n.slice(vor.length);
+        return zurueck(a[n]).then(function (w) { return { schluessel: k.charAt(0) === '#' ? JSON.parse(k.slice(1)) : k, wert: w }; });
+      }));
     });
   }
 
@@ -523,9 +553,9 @@
 
   W.Speicher = {
     version: '1.0', start: start, lade: lade, ladeAlle: ladeAlle, speichere: speichere, loesche: loesche, loescheAlle: loescheAlle,
-    abgleich: abgleich, senden: function () { return senden(); }, datei: datei, uebernehmeLokal: uebernehmeLokal, status: status, an: an,
+    abgleich: abgleich, senden: function () { return senden(); }, datei: datei, uebernehmeLokal: uebernehmeLokal, idbAusCloud: idbAusCloud, status: status, an: an,
     abzeichen: abzeichen, code: function () { return code ? zeige(code) : null; }, setzeCode: setzeCode, neuerCode: neuerCode, vergiss: vergiss,
     link: link, pruefeCode: function (x) { return !!norm(x); }, formatiere: function (x) { return zeige(norm(x)); },
-    uebersicht: function () { return code ? rufe({ aktion: 'liste', code: code }) : Promise.reject(F({ fehler: 'kein_code', text: 'Noch kein Speicher-Code auf diesem Gerät.' })); }
+    uebersicht: function () { return code ? rufe({ aktion: 'liste', code: code }) : Promise.reject(ohneCode()); }
   };
 })(window);

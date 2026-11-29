@@ -115,6 +115,7 @@
   // cfg: auftrag, start{id:{x,y}}, szene(pos)->svg (Teile tragen data-zieh="id"), bewerte(pos)->{art,text,ok}, einrasten(id,p)->p, grenzen{id:[x0,y0,x1,y1]}
   function ziehUebung(platz, api, cfg) {
     var h = huelle(platz, cfg.auftrag), pos = JSON.parse(JSON.stringify(cfg.start)), aktiv = null, ab = null, bewegt = false;
+    h.szene.classList.add('greif');
     if (cfg.hoch) h.szene.classList.add('hoch');
     if (cfg.extra) h.steuer.innerHTML = cfg.extra;
     function zeichne() {

@@ -17,3 +17,5 @@
 - Gefundene Fehler (werden jetzt behoben): uebernehmeLokal liest doppelt + Merker gilt je App statt je Quelle (LS-Spiegel blockiert spätere IDB-Übernahme); ladeAlle doppelter Lesegang; loeschen >500 Namen; lade() wartet bis 30 s aufs Netz; Option warte/warten verwechselbar -> entprellen.
 - uebersicht-neu neu kopiert (push war 13:36 neuer, keine eigenen Änderungen verloren).
 - Übersicht-Entwurf: APPS-Eintrag bekommt `sync: '<cloud-app-name>'` = angeschlossen; nur diese Kacheln bekommen #sync. Mini-Client inline (neuer_code/pruefen/liste), gleicher LS-Schlüssel `speicher-code` wie speicher.js.
+- ERLEDIGT Baustein 1: speicher.js 1.0 korrigiert (Sicherung vorher: arbeit/speicher/_speicher-v1.0-vor-fix.js). Neu: idbAusCloud({db,store}), Datei-Fehler blockieren nicht mehr alles, IDB-Schlüssel eindeutig (#JSON). 43 KB roh, 14,1 KB gzip; speicher.min.js (esbuild 0.24 aus npx-Cache, --target=safari15) 28,9 KB / 11,0 KB gzip.
+- NÄCHSTER Schritt: Übersicht-Bereich „Dein Speicher-Code“ in arbeit/speicher/uebersicht-neu/index.html.

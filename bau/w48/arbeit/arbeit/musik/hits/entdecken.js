@@ -373,7 +373,7 @@
       if (ende < von || r[0] > bis) return;
       var letzte = out[out.length - 1];
       if (letzte && letzte.li === r[1]) { letzte.z++; return; }
-      out.push({ ab: r[0], li: r[1], lied: dat.l[r[1]], f: r[2], z: 1, rh: ex.r || 'w', vorjahr: r[0] < von });
+      out.push({ ab: r[0], li: r[1], lied: dat.l[r[1]], f: r[2], z: 1, rh: ex.r || 'w', vorjahr: r[0] < von || (!out.length && r[3] > 1) });
     });
     return out;
   }
