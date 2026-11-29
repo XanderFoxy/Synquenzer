@@ -8,3 +8,4 @@
 - Recherche fast fertig (funde.md: alle Gebiete). Nächster: hilfe.py + teil1.py (kochen-de, kochen-international, kochwissenschaft, backen)
 - hilfe.py fertig (amazon, booklooker, links, q, wp, bild). Nächster: teil1.py
 - teil1.py fertig (kochen-grundkochbuch, kochen-international, kochwissenschaft, backen). Nächster: teil2.py (ernaehrung, fitness, geld, gewohnheiten, erste-hilfe)
+- teil2.py fertig (ernaehrung, fitness-krafttraining, geld-finanzen, gewohnheiten-selbstmanagement, erste-hilfe). Nächster: teil3.py (survival, heimwerken, garten, erziehung)

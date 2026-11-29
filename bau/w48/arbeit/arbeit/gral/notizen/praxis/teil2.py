@@ -105,7 +105,7 @@ K.append({
   "art": "Lehrbuch der Trainingswissenschaft",
   "produkt": "Optimales Training – Leistungsphysiologische Trainingslehre unter besonderer Berücksichtigung des Kinder- und Jugendtrainings",
   "hersteller": "Jürgen Weineck",
-  "jahr": "1980er (aus Wissen); 16. Auflage 2010",
+  "jahr": "16. Auflage 2010 (Erstauflage nicht geprüft)",
   "sprache_original": "Deutsch",
   "deutsche_ausgabe": "Spitta Verlag, Balingen, 16. durchgesehene Auflage 2010 (ISBN 978-3-938509-96-8).",
   "preis_ca_eur": 50,
@@ -119,7 +119,7 @@ K.append({
   "links": links("Optimales Training", "Weineck")
  },
  "preis_leistung": {
-  "produkt": "Fit ohne Geräte – Trainieren mit dem eigenen Körpergewicht",
+  "produkt": "Fit ohne Geräte",
   "hersteller": "Mark Lauren (mit Joshua Clark, aus Wissen)",
   "preis_ca_eur": 15,
   "preis_hinweis": "Schätzung Taschenbuch; kein Studio, keine Geräte nötig",

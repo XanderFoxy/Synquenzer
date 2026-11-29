@@ -12,7 +12,7 @@ const APP = path.resolve(process.argv[2]); const PORT = 8797;
     const page = await ctx.newPage();
     page.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
     page.on('pageerror', (e) => fehler.push(e.message));
-    await page.goto(`http://127.0.0.1:${PORT}/#/s/2/62`); await page.waitForSelector('.vers', { timeout: 15000 });
+    await page.goto(`http://127.0.0.1:${PORT}/#/s/2/62`); await page.waitForSelector('#v62', { timeout: 15000 });
     await page.click('#knopf-sprache'); await page.waitForTimeout(400);
     const r = await page.evaluate(() => {
       const t = document.querySelector('#toast'); const b = t.getBoundingClientRect();
