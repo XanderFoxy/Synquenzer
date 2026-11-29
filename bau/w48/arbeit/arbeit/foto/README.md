@@ -35,7 +35,7 @@ Schritt A aus `PLAN-1-0.md`. Gemessen an vier selbst gezeichneten 12-MP-Testbild
   - Gegenlicht: Licht formen bleibt schwach, und die globale Belichtung hält sofort an. Gebraucht wird „Motiv aufhellen“ als Vorschlag beim Halt.
   - Ganzkörper: Der breite Lichtfleck wirkt um die Person wie ein Spot (aura +8).
   - Dunkles Haar wird bei Licht formen in Ganzkörper/Gegenlicht etwas weicher (×0,83–0,92).
-  - Das Probebild der Grenze unterschätzt sehr feine Lichter-Zeichnung: Licht formen + Belichtung am Anschlag ergibt in der Vorschau 0,59 statt ≥ 0,75.
+  - Das Probebild der Grenze unterschätzt sehr feine Lichter-Zeichnung: Licht formen + Belichtung am Anschlag ergibt in der Vorschau 0,67–0,72 statt ≥ 0,75. Clipping und Umkehr bleiben dabei 0.
   - Die Schärfe-Zielwerte aus dem Plan (×1,35) sind nicht ganz erreicht.
   - Die Vorschau ist noch nicht schärfer verkleinert (C2).
   - Alle Zeiten sind auf dem iPhone nicht gemessen.

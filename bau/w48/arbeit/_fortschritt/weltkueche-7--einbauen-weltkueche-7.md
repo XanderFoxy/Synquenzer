@@ -14,3 +14,4 @@ Start: 2026-11-29
 - Nächster Schritt: Baustein B3 app.js (Länderseite #/l/<iso>, Favoriten, weltberühmt-Filter+Plakette, ladeLand statt ladeKontinent, kurz.json lazy)
 - [x] warum-Texte bereinigt (ergaenzen.warum_text: Arbeitsnotizen „jetzt ergänzt/vorhanden/App sollte“ raus, Verweise als Lesetext). Prüfliste werkzeug-wk7/warum_nachher.txt
 - Nächster Schritt: Tests lesen (Kompatibilität), dann app.js/index.html/stil.css (B3–B5)
+- Plan B3 (app.js) steht: Routen #/l/<iso>, #/favoriten (+Alias #/merkliste); Favoriten-Speicher wk.favoriten (+ Spiegel wk.merkliste für Tests/Zurückwechseln); Chip „Weltberühmt“ (S.welt) zeigt Gerichtkarten je Kontinent; Karten .gk mit Herz [data-fav]; kurz.json lazy (ladeKurz), Beinoten aus Anführungszeichen in der Suche (Punkte 5/4); Länderseite: l-held, „Das Gericht des Landes“ (refKarte), Verweis, details „Warum dieses Gericht?“ aus l-<iso>.json, „Mehr aus <Dativ>“.

@@ -13,3 +13,7 @@
 - speicher.js schreiben -> arbeit/speicher/speicher.js
 ## Neustart 2 (Container-Neustart erkannt)
 - Gefunden: arbeit/speicher/speicher.js (526 Zeilen, 40 KB, node --check OK, 06:38) – vor Neustart geschrieben, Fortschritt nicht nachgetragen. Wird geprüft statt neu geschrieben.
+- Geprüft: speicher.js ist vollständig (start/lade/speichere/datei/uebernehmeLokal/status/abzeichen/Ereignisse/Verschlüsselung optional). 13,4 KB gzip.
+- Gefundene Fehler (werden jetzt behoben): uebernehmeLokal liest doppelt + Merker gilt je App statt je Quelle (LS-Spiegel blockiert spätere IDB-Übernahme); ladeAlle doppelter Lesegang; loeschen >500 Namen; lade() wartet bis 30 s aufs Netz; Option warte/warten verwechselbar -> entprellen.
+- uebersicht-neu neu kopiert (push war 13:36 neuer, keine eigenen Änderungen verloren).
+- Übersicht-Entwurf: APPS-Eintrag bekommt `sync: '<cloud-app-name>'` = angeschlossen; nur diese Kacheln bekommen #sync. Mini-Client inline (neuer_code/pruefen/liste), gleicher LS-Schlüssel `speicher-code` wie speicher.js.

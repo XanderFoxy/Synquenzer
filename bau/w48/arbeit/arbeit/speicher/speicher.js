@@ -7,7 +7,7 @@
   var ADR = 'https://dbdnsryoivvezspgydpx.supabase.co/functions/v1/speicher?forceFunctionRegion=eu-central-1';
   var ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', TR = '\u0001', K_CODE = 'speicher-code', K_GER = 'speicher-geraet';
   var TYP = /^(audio\/(mpeg|mp4|aac|wav|x-wav|wave|webm|ogg|flac|x-flac|x-m4a|opus)|image\/(jpeg|png|webp|gif|heic|heif|avif)|video\/(mp4|quicktime|webm)|application\/(pdf|json|zip|gzip|octet-stream)|text\/(plain|csv))$/;
-  var O = { app: null, warte: 2500, intervall: 45000, spiegel: [], verschluesseln: false };
+  var O = { app: null, entprellen: 2500, intervall: 45000, spiegel: [], verschluesseln: false, warten: null, abzeichen: false };
   var D = W.document, J = JSON.stringify, LS = null, ST = W.Storage && W.Storage.prototype, ORIG = ST && { set: ST.setItem, get: ST.getItem, rem: ST.removeItem };
   try { LS = W.localStorage; } catch (e) {}
   var code = null, codeFehler = null, geraet = null, fehler = null, netzWeg = false, zuletzt = 0, gestartet = null;
@@ -149,11 +149,11 @@
     if (t === undefined) return Promise.reject(new Error('Dieser Wert lässt sich nicht speichern.'));
     var n = t.length * 3 < 2e6 ? 0 : te(t).length * (O.verschluesseln ? 1.34 : 1);
     if (n > 1999000) return Promise.reject(F({ fehler: 'eintrag_zu_gross', text: '„' + name + '“ ist zu groß für die Cloud (höchstens 2 MB je Eintrag). Auf dem Gerät bleibt es.' }));
-    return inReihe(function () { return stelle(name, t); }).then(function (r) { plane(o && o.sofort ? 0 : O.warte); setze(); return r; });
+    return inReihe(function () { return stelle(name, t); }).then(function (r) { plane(o && o.sofort ? 0 : O.entprellen); setze(); return r; });
   }
   function loesche(name) {
     try { bereitOk(); pruefeName(name); } catch (e) { return Promise.reject(e); }
-    return inReihe(function () { return stelle(name); }).then(function (r) { plane(O.warte); setze(); return r; });
+    return inReihe(function () { return stelle(name); }).then(function (r) { plane(O.entprellen); setze(); return r; });
   }
   function plane(ms) {
     var j = Date.now(); planErst = planErst || j; clearTimeout(planT);
@@ -183,9 +183,12 @@
         })
         .then(function () {
           return kette(Object.keys(dels), function (gz) {
-            var its = dels[gz];
-            return rufe({ aktion: 'loeschen', code: c, app: O.app, namen: its.map(function (x) { return x.name; }), geaendert: +gz, geraet: geraet }, keep)
-              .then(function () { return kette(its, fertig); });
+            var alleIts = dels[gz], teile = [];
+            for (var i = 0; i < alleIts.length; i += 500) teile.push(alleIts.slice(i, i + 500));
+            return kette(teile, function (its) {
+              return rufe({ aktion: 'loeschen', code: c, app: O.app, namen: its.map(function (x) { return x.name; }), geaendert: +gz, geraet: geraet }, keep)
+                .then(function () { return kette(its, fertig); });
+            });
           });
         });
     }).then(function () { return dateienSenden(); })
@@ -261,11 +264,14 @@
   function lade(name, o) {
     try { bereitOk(); } catch (e) { return Promise.reject(e); }
     var lokal = function () { var q = Q[name]; return q ? q : hol('werte', schl(name)); };
-    var p = !code || (o && o.lokal) ? Promise.resolve() : lies(code, [name]).then(function (es) { return kette(es, uebernimm); }, function (e) { if (e.fehler !== 'netz') fehler = e; setze(); });
+    var p = !code || (o && o.lokal) ? Promise.resolve() : Promise.race([
+      lies(code, [name]).then(function (es) { return kette(es, uebernimm); }, function (e) { if (e.fehler !== 'netz') fehler = e; setze(); }),
+      new Promise(function (ok) { setTimeout(ok, o && o.warten != null ? o.warten : 2500); }) // langsames Netz: nicht hängen, lokale Kopie nehmen
+    ]);
     return p.then(lokal).then(function (z) { return z && z.t !== undefined ? JSON.parse(z.t) : undefined; });
   }
   function ladeAlle() {
-    return abgleich().then(function () { return alle('werte', schl('')); }).then(function () {
+    return abgleich().then(function () {
       return op(function (d) {
         return new Promise(function (ok) {
           var a = {}, t = d.transaction('werte'), c = t.objectStore('werte').openCursor(IDBKeyRange.bound(schl(''), schl('￿')));
@@ -372,7 +378,7 @@
     try { bereitOk(); } catch (e) { return Promise.reject(e); }
     q = q || {}; o = o || {};
     if (!code) return Promise.resolve({ ohneCode: true });
-    var c = code, mk = 'uebernahme' + TR + O.app + TR + c.slice(0, 6), erg = { hochgeladen: 0, gleich: 0, behalten: 0, dateien: 0, uebersprungen: [] };
+    var c = code, mk = 'uebernahme' + TR + O.app + TR + c.slice(0, 6) + TR + hash(J([q.localStorage || [], q.indexedDB || []])), erg = { hochgeladen: 0, gleich: 0, behalten: 0, dateien: 0, uebersprungen: [] };
     return hol('meta', mk).then(function (schon) {
       if (schon && !o.nochmal) return { schon: schon };
       var lokal = [], muster = q.localStorage || [];
@@ -393,8 +399,7 @@
           });
           var namen = pruef.map(function (x) { return x.name; }), teile = [];
           while (namen.length) teile.push(namen.splice(0, 1000));
-          return kette(teile, function (t) { return lies(c, t); }).then(function () { return Promise.all(teile.length ? [] : []); })
-            .then(function () { return kette(teile, function (t) { return lies(c, t).then(function (es) { return kette(es, function (e) { return (e.geloescht ? Promise.resolve(undefined) : aus(e.wert, c)).then(function (t2) { wolke[e.name].t = t2; }); }); }); }); })
+          return kette(teile, function (t) { return lies(c, t).then(function (es) { return kette(es, function (e) { return (e.geloescht ? Promise.resolve(undefined) : aus(e.wert, c)).then(function (t2) { if (wolke[e.name]) wolke[e.name].t = t2; }); }); }); })
             .then(function () {
               return kette(pruef, function (x) {
                 var w = wolke[x.name];

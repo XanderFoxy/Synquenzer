@@ -27,3 +27,4 @@ Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Mot
 - Teil 1 erledigt: daten/_rahmen_bausteine/teil1_marke.json
 - jetzt: Teil 2 (Bildliste aus imageinfo.json bewerten + SVG-Motive je Produkt), dann Teil 3, dann rahmen.json
 - 13:50 teil2_bilder.json fertig (_rahmen_bausteine/, Skript skripte_rahmen/teil2_bilder.py); upload/thumb.wikimedia.org gesperrt -> keine Sichtpruefung. Naechst: teil2b_motive (SVG je Produkt)
+- 13:55 teil2b_motive.json fertig (45 Motive, 14 Vorlagen). Naechst: Teil 3 Lebensmittelsicherheit (URLs per WebSearch belegen)

@@ -1,0 +1,252 @@
+{
+ "kurz": "Pro Produkt eine eigene flache SVG-Zeichnung aus 14 Vorlagen (Burger als Querschnitt, Becher mit Löffel, Becher mit Strohhalm …). Klein (meist 2–5 kB), sofort da, gleicher Stil in der ganzen App.",
+ "stil": [
+  "Eigene Farbpalette mit natürlichen Lebensmittelfarben (Brötchen goldbraun, Salat grün, Käse orange-gelb); App-Flächen bewusst NICHT im Rot-Gelb einer Kette.",
+  "Keine Logos, keine bedruckten Becher/Schachteln, kein 'M'-Bogen, keine Maskottchen; Verpackung immer neutral.",
+  "Animation nur mit transform/opacity: Burger-Schichten fallen beim Öffnen nacheinander auf das Brötchen (translateY + opacity, ~40 ms versetzt); Becher füllen sich per scaleY.",
+  "Bei prefers-reduced-motion keine Animation; Schichten als Liste daneben (barrierefrei, aria-label je Schicht)."
+ ],
+ "vorlagen": {
+  "burger_querschnitt": "Seitenansicht, Schichten als runde Bänder von unten nach oben, beim Öffnen der Karte leicht auseinandergezogen (Explosionsansicht) mit dünnen Linien zu kurzen Beschriftungen; Sesam als kleine Ellipsen.",
+  "becher_loeffel": "Durchsichtiger Becher im Anschnitt: Eis-Lagen, Sauce oder Stückchen sichtbar, langer Löffel schräg darin.",
+  "becher_strohhalm": "Hoher Becher mit Deckel und Strohhalm, Inhalt halb durchsichtig (Farbe der Sorte), Eiswürfel als abgerundete Quadrate, kleine Bläschen.",
+  "glas_schichten": "Hohes Glas mit klar getrennten Schichten (Milch – Espresso – Schaum), Löffel daneben.",
+  "tasse_schaum": "Tasse von schräg oben, Schaumkrone mit einfacher Herz- oder Blattform, Untertasse.",
+  "schale_pommes": "Pommes stehend in einem neutralen Schälchen oder Körbchen mit Backpapier (keine Kettenverpackung), Salzkörner als Punkte.",
+  "dip_schaelchen": "Kleines rundes Schälchen von schräg oben, glänzende Sauce in der Sortenfarbe, ein eingetauchtes Stück (Nugget/Pommes) und 2–3 Zutaten-Symbole daneben.",
+  "teig_tasche": "Rechteckige Teigtasche, eine Hälfte aufgeschnitten mit sichtbarer Füllung, Zackenrand, Dampf-Linien.",
+  "wrap_rolle": "Wrap schräg halbiert, Querschnitt mit Füllungs-Kreisen (Hähnchenstreifen, Salat, Tomate, Sauce).",
+  "muffin_form": "Muffin im Papierförmchen, Kuppel mit Kruste/Stückchen; zweite Ansicht halbiert mit Kern.",
+  "waffel_tuete": "Waffeltüte mit Gittermuster, Softeis als hohe Spirale mit Spitze.",
+  "stapel_pfannkuchen": "Kleine Pfannkuchen-Stapel mit Butterwürfel und laufendem Sirup.",
+  "nugget_gruppe": "Vier Nuggets in typischen Formen (Glocke, Ball, Stiefel, Knochen) mit Panade-Punkten, Dip-Schälchen daneben.",
+  "roesti_taler": "Ovaler, goldener Rösti-Taler mit Raspel-Strichen, angebissene Ecke zeigt die Innenseite."
+ },
+ "motive": [
+  {
+   "id": "cheeseburger",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Brötchen unten – Patty – Käsescheibe – Senf/Ketchup-Tupfen – Gurkenscheiben – gehackte Zwiebeln – Brötchen oben (ohne Sesam)"
+  },
+  {
+   "id": "hamburger",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Brötchen unten – Patty – Senf/Ketchup – Gurke – Zwiebelwürfel – Brötchen oben"
+  },
+  {
+   "id": "doppel_cheeseburger",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Brötchen – Patty – Käse – Patty – Käse – Gurke/Zwiebeln/Sauce – Brötchen"
+  },
+  {
+   "id": "doppeldecker_spezialsauce",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Unterteil – Sauce – Salatstreifen – Käse – Patty – Mittelbrot – Sauce – Salat – Gurken – Zwiebeln – Patty – Sesam-Oberteil (drei Brotteile deutlich zeigen)"
+  },
+  {
+   "id": "viertelpfuender_kaese",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Sesam-Brötchen – dickes Patty – zwei Käsescheiben – Gurke – Zwiebelringe/-würfel – Ketchup/Senf – Oberteil"
+  },
+  {
+   "id": "big_tasty_bacon",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "großes Sesam-Brötchen – dickes Patty – Käse – Bacon-Wellen – Tomate – Salat – Zwiebeln – Rauchsauce-Tropfen"
+  },
+  {
+   "id": "chickenburger",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Brötchen – panierte Hähnchenscheibe (Panade-Punkte) – Salat – Sauce – Brötchen"
+  },
+  {
+   "id": "mcchicken_classic",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Sesam-Brötchen – längliches paniertes Hähnchen – Eisbergsalat – Mayonnaise-Welle – Oberteil"
+  },
+  {
+   "id": "fisch_burger",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "weiches, gedämpftes Brötchen ohne Sesam – halbe Käsescheibe – rechteckiges Fischfilet in Panade – Sauce Tartare mit Kräuterpunkten"
+  },
+  {
+   "id": "veggie_burger",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Brötchen – paniertes Gemüse-Patty (Erbsen/Mais-Punkte im Anschnitt) – Salat – Tomate – Sauce"
+  },
+  {
+   "id": "muffin_bacon_ei",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "flaches Muffin-Brötchen (Grieß-Punkte) – rundes Ei – Käse – Bacon – Oberteil; kleinere, flachere Form"
+  },
+  {
+   "id": "muffin_wurst_ei",
+   "vorlage": "burger_querschnitt",
+   "inhalt": "Muffin-Brötchen – Wurst-Patty – rundes Ei – Käse – Oberteil"
+  },
+  {
+   "id": "wrap_huhn",
+   "vorlage": "wrap_rolle",
+   "inhalt": "Hähnchenstreifen, Salat, Tomate, Käse, Sauce-Spirale (zwei Saucen-Farben als Umschalter)"
+  },
+  {
+   "id": "pommes",
+   "vorlage": "schale_pommes",
+   "inhalt": "dünne Stäbe, zwei Goldtöne; optional kleines Thermometer-Symbol 'zweimal frittieren'"
+  },
+  {
+   "id": "nuggets",
+   "vorlage": "nugget_gruppe",
+   "inhalt": "vier Formen, Dip-Schälchen in Sortenfarbe"
+  },
+  {
+   "id": "hash_brown",
+   "vorlage": "roesti_taler",
+   "inhalt": "ovaler Taler, Raspel-Struktur"
+  },
+  {
+   "id": "mini_pancakes",
+   "vorlage": "stapel_pfannkuchen",
+   "inhalt": "sechs kleine Pfannkuchen, zwei Stapel, Sirup"
+  },
+  {
+   "id": "spezialsauce",
+   "vorlage": "dip_schaelchen",
+   "inhalt": "rosa-orange, Gurkenwürfel-Punkte; daneben Gurke, Senf, Zwiebel"
+  },
+  {
+   "id": "suess_sauer",
+   "vorlage": "dip_schaelchen",
+   "inhalt": "orange-bernstein, durchscheinend; daneben Aprikose"
+  },
+  {
+   "id": "barbecue_sauce",
+   "vorlage": "dip_schaelchen",
+   "inhalt": "dunkelrotbraun; daneben Tomate und Rauchwolke"
+  },
+  {
+   "id": "sweet_chili_sauce",
+   "vorlage": "dip_schaelchen",
+   "inhalt": "durchsichtig rot mit Chili-Flocken; daneben Chilischote"
+  },
+  {
+   "id": "cocktail_dip",
+   "vorlage": "dip_schaelchen",
+   "inhalt": "hell-rosa, cremig; daneben Joghurtbecher und Tomate"
+  },
+  {
+   "id": "curry_sauce",
+   "vorlage": "dip_schaelchen",
+   "inhalt": "goldgelb; daneben Currypulver-Häufchen und Mango-Würfel"
+  },
+  {
+   "id": "eisbecher-stueckchen",
+   "vorlage": "becher_loeffel",
+   "inhalt": "weißes Softeis mit eingerührten Stückchen (Keks/Schoko), langer Löffel"
+  },
+  {
+   "id": "softeis-tuete",
+   "vorlage": "waffel_tuete",
+   "inhalt": "weiße Spirale, Waffelgitter"
+  },
+  {
+   "id": "sundae-karamell",
+   "vorlage": "becher_loeffel",
+   "inhalt": "Softeis mit Karamell-Strömen am Becherrand"
+  },
+  {
+   "id": "sundae-schoko",
+   "vorlage": "becher_loeffel",
+   "inhalt": "Softeis mit dunkler Schokosauce"
+  },
+  {
+   "id": "shake-vanille",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "cremeweiß, sehr dick (Strohhalm steht senkrecht)"
+  },
+  {
+   "id": "shake-erdbeer",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "zartrosa, Erdbeere als Symbol"
+  },
+  {
+   "id": "shake-schoko",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "hellbraun"
+  },
+  {
+   "id": "apfeltasche",
+   "vorlage": "teig_tasche",
+   "inhalt": "Blätterteig mit Apfelwürfeln und Zimt-Punkten; Hinweis-Symbol 'Füllung sehr heiß'"
+  },
+  {
+   "id": "muffin-schoko",
+   "vorlage": "muffin_form",
+   "inhalt": "dunkler Teig, Schokostücke"
+  },
+  {
+   "id": "muffin-heidelbeer",
+   "vorlage": "muffin_form",
+   "inhalt": "heller Teig, blaue Punkte, Zuckerkruste"
+  },
+  {
+   "id": "muffin-apfel-salzkaramell",
+   "vorlage": "muffin_form",
+   "inhalt": "Apfelwürfel; halbierte Ansicht mit Karamell-Kern"
+  },
+  {
+   "id": "kaffee-cappuccino",
+   "vorlage": "tasse_schaum",
+   "inhalt": "hohe, feste Schaumhaube"
+  },
+  {
+   "id": "kaffee-latte-macchiato",
+   "vorlage": "glas_schichten",
+   "inhalt": "drei Schichten Milch – Espresso – Schaum"
+  },
+  {
+   "id": "kaffee-flat-white",
+   "vorlage": "tasse_schaum",
+   "inhalt": "kleine Tasse, dünne glänzende Schaumschicht mit Herz"
+  },
+  {
+   "id": "kaffee-iced-latte",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "durchsichtiger Becher, Milch und Espresso als Wolken, Eiswürfel; Variante mit Softeis-Haube"
+  },
+  {
+   "id": "kaffee-frappe-vanille",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "hellbraun gemixt, Sahnehaube mit Sirup-Spirale, dicker Strohhalm"
+  },
+  {
+   "id": "kaffee-gewuerz-latte",
+   "vorlage": "tasse_schaum",
+   "inhalt": "Schaum mit Zimt-Stern, Zimtstange und Sternanis daneben"
+  },
+  {
+   "id": "limo-drachenfrucht",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "pink, Drachenfrucht-Scheibe (weiß mit schwarzen Punkten) und Zitrone"
+  },
+  {
+   "id": "limo-sauerkirsch",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "dunkelrot, zwei Kirschen"
+  },
+  {
+   "id": "energy-waldmeister",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "leuchtend grün, Waldmeister-Blätter-Quirl, Eis"
+  },
+  {
+   "id": "refresher-erdbeer-melone",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "hellrot, Melonenecke und Erdbeere"
+  },
+  {
+   "id": "cola-zapfhahn",
+   "vorlage": "becher_strohhalm",
+   "inhalt": "dunkelbraun mit vielen Bläschen und Eis, Frost am Becher; neutraler Becher ohne Aufdruck"
+  }
+ ]
+}
