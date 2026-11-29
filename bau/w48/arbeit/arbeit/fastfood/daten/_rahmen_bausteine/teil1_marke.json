@@ -1,0 +1,113 @@
+{
+ "kurz": "Kettenname und Produktnamen nur als Wort und nur beschreibend (\"Vorbild: …\"), so wenig wie nötig, nie als eigener Titel in Logo-Optik; keine Logos, Hausfarben, Maskottchen, Verpackungen oder Produktfotos der Kette; klarer Hinweis, dass keine Verbindung besteht und es Nachbauten sind.",
+ "konflikt_mit_app_regel": "Die Grundregel der Werkstatt sagt: keine Marken-/Produktnamen in der App-Oberfläche. Rechtlich wäre eine rein beschreibende Nennung als Vorbild meist zulässig (siehe unten), der Auftrag (eine Seite zu den Produkten einer bestimmten Kette) braucht sie aber auch zum Wiederfinden. Vorschlag zur Entscheidung durch die Hauptsitzung: Karten-Titel immer als eigener Gattungsname (z. B. \"Doppeldecker mit Spezialsauce\"), der Vorbild-Name nur klein in einer Zeile \"Vorbild:\" bzw. in der Suche/den Quellen. Alternativ ganz ohne Namen – dann ist die Seite schwerer zu finden.",
+ "regeln": [
+  {
+   "id": "m1",
+   "regel": "Eigener Gattungsname als Titel, Vorbild nur beschreibend in kleiner Zeile (\"Vorbild: …\", \"nach Art von …\"). Nicht \"Original-…\", nicht \"das echte Rezept\" – es sind Nachbauten.",
+   "warum": "Nominative/beschreibende Nutzung ist nur gedeckt, wenn sie zur Bezeichnung nötig ist und keine Nähe zur Marke vortäuscht."
+  },
+  {
+   "id": "m2",
+   "regel": "Nur so viel von der Marke wie nötig: Name als normaler Text in der Schrift der App. Kein Logo, keine Bildmarke, keine Hausschrift, kein Rot-Gelb-Farbschema der Kette, keine Maskottchen, keine Verpackungsmotive, keine Kettenwerbesprüche.",
+   "warum": "Zweite Stufe des New-Kids-Tests (\"only so much … as is reasonably necessary\"); in der EU Teil der \"anständigen Gepflogenheiten\"."
+  },
+  {
+   "id": "m3",
+   "regel": "Gut sichtbarer Hinweis (z. B. im Kopf oder Info-Blatt): \"Private Nachbau-Rezepte. Keine Verbindung zu den genannten Ketten oder Marken, nicht von ihnen geprüft oder unterstützt. Namen nur zur Beschreibung des Vorbilds; Marken gehören ihren Inhabern. Geschmack kann abweichen.\"",
+   "warum": "Dritte Stufe des New-Kids-Tests: nichts darf Sponsoring oder Billigung durch den Inhaber nahelegen."
+  },
+  {
+   "id": "m4",
+   "regel": "Keine Produktfotos der Kette, auch keine frei lizenzierten Commons-Fotos von Kettenprodukten oder -verpackungen (z. B. Commons-Kategorien zu einzelnen Kettenprodukten). Nur Fotos selbstgemachter oder kettenfremder Gerichte oder eigene Zeichnungen.",
+   "warum": "Fotos sind urheberrechtlich geschützt; auf Kettenfotos sind zudem Logos/Verpackungen (Markenschutz) zu sehen, und sie würden ein Originalprodukt vortäuschen."
+  },
+  {
+   "id": "m5",
+   "regel": "Keine Marke in Seitentitel-Logo, App-Symbol, Kurzlink oder Domain.",
+   "warum": "Das wäre markenmäßige Benutzung statt reiner Beschreibung."
+  },
+  {
+   "id": "m6",
+   "regel": "Herstellerangaben (Zutatenlisten, Allergen-PDFs, Pressemitteilungen) als Quelle verlinken und in eigenen Worten zusammenfassen, nicht abschreiben. Nachbau-Rezepte aus Blogs, Foren (z. B. Reddit) und Büchern: Idee/Verhältnisse mit Link nennen, Text und Fotos nie übernehmen.",
+   "warum": "Eine bloße Zutatenliste ist nach Auffassung des US Copyright Office nicht geschützt, die beschreibenden Texte und Fotos dazu können es sein."
+  },
+  {
+   "id": "m7",
+   "regel": "Seite werbefrei und nicht kommerziell halten (keine Banner, keine Partnerlinks zu Produkten).",
+   "warum": "Markenrecht greift nur bei Benutzung \"im geschäftlichen Verkehr\". Mit Werbung oder Verkauf wird die Seite eher geschäftlich – dann zählt nur noch die Schranke (§ 23 MarkenG / Art. 14 UMV)."
+  }
+ ],
+ "rechtslage": [
+  {
+   "raum": "Deutschland/EU",
+   "inhalt": "Ansprüche aus einer Marke setzen eine Benutzung im geschäftlichen Verkehr voraus (§ 14 Abs. 2 MarkenG; Art. 9 Abs. 2 UMV). Rein private Seiten fallen danach in der Regel nicht darunter. Auch im geschäftlichen Verkehr darf eine fremde Marke benutzt werden, um Waren oder Dienstleistungen als die des Inhabers zu bezeichnen oder auf sie Bezug zu nehmen (§ 23 MarkenG; Art. 14 Abs. 1 Buchst. c UMV in der Fassung 2017/1001), aber nur im Einklang mit den anständigen Gepflogenheiten in Gewerbe oder Handel (Abs. 2). Der EuGH (C-228/03 Gillette, 17.03.2005) versteht das als Pflicht, den berechtigten Interessen des Inhabers nicht in unlauterer Weise zuwiderzuhandeln – z. B. keinen Eindruck einer Handelsverbindung erwecken, Ruf nicht ausnutzen oder herabsetzen.",
+   "status": "Grundzüge über Suchauszüge und Fachseiten bestätigt; Gesetzeswortlaut (gesetze-im-internet.de, eur-lex) war aus dieser Sitzung nicht abrufbar. Die genaue Buchstaben-Zählung in Art. 14 UMV vor dem Einbau noch einmal nachsehen."
+  },
+  {
+   "raum": "USA (Vergleich)",
+   "inhalt": "\"Nominative fair use\" nach New Kids on the Block v. News America Publishing (9th Cir. 1992): (1) das Produkt ist ohne die Marke nicht ohne Weiteres zu bezeichnen, (2) es wird nur so viel der Marke benutzt wie nötig, (3) nichts deutet auf Sponsoring oder Billigung durch den Inhaber hin. Bestätigt u. a. in Playboy Enterprises v. Welles (9th Cir. 2002).",
+   "status": "über Wikipedia-Artikel und Urteilstext bei Justia (Suchauszug) bestätigt"
+  },
+  {
+   "raum": "Hinweis",
+   "inhalt": "Keine Rechtsberatung. Für eine private, werbefreie Rezeptseite ist das Risiko gering, wenn m1–m7 eingehalten werden."
+  }
+ ],
+ "quellen": [
+  {
+   "id": "r-wiki-nominative",
+   "titel": "Wikipedia (en) – Nominative use",
+   "url": "https://en.wikipedia.org/wiki/Nominative_use",
+   "status": "gelesen"
+  },
+  {
+   "id": "r-welles",
+   "titel": "Playboy Enterprises, Inc. v. Welles, 279 F.3d 796 (9th Cir. 2002) – Justia",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F3/279/796/506072",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "r-newkids",
+   "titel": "New Kids on the Block v. News America Publishing, Inc. (9th Cir. 1992) – Zusammenfassung The Fashion Law",
+   "url": "https://www.thefashionlaw.com/new-kids-on-the-block-v-new-america-publishing-inc/",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "r-umv14",
+   "titel": "Art. 14 VO (EU) 2017/1001 (Unionsmarkenverordnung) – Beschränkung der Wirkungen der Unionsmarke",
+   "url": "https://gesetze.legal/eu/vo_eu_2017_1001/14",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "r-markeng23",
+   "titel": "§ 23 MarkenG – Benutzung von Namen und beschreibenden Angaben; Ersatzteilgeschäft",
+   "url": "https://www.gesetze-im-internet.de/markeng/__23.html",
+   "status": "Suchauszug (Seite aus dieser Sitzung nicht erreichbar)"
+  },
+  {
+   "id": "r-markeng14",
+   "titel": "§ 14 MarkenG – Ausschließliches Recht des Inhabers einer Marke (\"im geschäftlichen Verkehr\")",
+   "url": "https://www.gesetze-im-internet.de/markeng/__14.html",
+   "status": "nicht direkt gelesen (Seite gesperrt); Inhalt über Fachseite r-plutte"
+  },
+  {
+   "id": "r-plutte",
+   "titel": "Plutte – Markenrecht: Handeln im geschäftlichen Verkehr",
+   "url": "https://www.ra-plutte.de/markenrecht-handlung-im-geschaeftlichen-verkehr/",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "r-gillette",
+   "titel": "EuGH, Urteil vom 17.03.2005, C-228/03 (Gillette/LA-Laboratories) – Leitsätze bei Haufe",
+   "url": "https://haufe.de/id/entscheidung/eugh-urteil-vom-17032005-c-22803-HI1516465.html",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "r-copyright-circ33",
+   "titel": "U.S. Copyright Office – Circular 33: Works Not Protected by Copyright (Rezepte als bloße Zutatenliste)",
+   "url": "https://www.copyright.gov/circs/circ33.pdf",
+   "status": "Suchauszug"
+  }
+ ]
+}
