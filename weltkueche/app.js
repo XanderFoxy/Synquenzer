@@ -3,7 +3,7 @@
 // (daten/app/k-<kontinent>.json) kommen erst, wenn man ein Gericht öffnet.
 'use strict';
 (() => {
-  const FASSUNG = '5';
+  const FASSUNG = '6';
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -83,8 +83,27 @@
     $('#merkliste-knopf').classList.toggle('aktiv', ansicht === 'merk');
   }
 
+  // Verlauf in der App: „Zurück“ führt dorthin, wo man herkam (z. B. zur Merkliste), nicht immer zum Start.
+  const VERLAUF_KEY = 'wk.verlauf';
+  const verlauf = (() => {   // nach Neuladen derselben Seite weiterverwenden (nur wenn sie zur Adresse passt)
+    try {
+      const v = JSON.parse(sessionStorage.getItem(VERLAUF_KEY));
+      return Array.isArray(v) && v.length && v.every((x) => typeof x === 'string') && v[v.length - 1] === (location.hash || '#/') ? v.slice(-50) : [];
+    } catch (e) { return []; }
+  })();
+  let ersetzen = false;
+  function ersetzeHash(h) { ersetzen = true; location.replace(h); }
+  function merkeVerlauf() {
+    const h = location.hash || '#/';
+    if (ersetzen && verlauf.length) verlauf[verlauf.length - 1] = h;
+    else if (verlauf.length >= 2 && verlauf[verlauf.length - 2] === h) verlauf.pop();
+    else if (verlauf[verlauf.length - 1] !== h) verlauf.push(h);
+    ersetzen = false;
+    try { sessionStorage.setItem(VERLAUF_KEY, JSON.stringify(verlauf.slice(-50))); } catch (e) { /* egal */ }
+  }
   function route() {
     if (!S.index) return;
+    merkeVerlauf();
     const h = decodeURIComponent(location.hash || '#/');
     const m = /^#\/g\/([^/]+)(\/kochen)?$/.exec(h);
     if (!(m && m[2])) kochenAus();
@@ -162,7 +181,8 @@
     }
     drin.sort((a, b) => b[0] - a[0] || a[1].land.lf.localeCompare(b[1].land.lf) || a[1].nr - b[1].nr);
     let h = `<p class="treffer-info">${drin.length ? `${drin.length} ${drin.length === 1 ? 'Treffer' : 'Treffer'}` : 'Nichts gefunden'}${S.filter !== 'alle' ? ` in ${esc(S.kontName[S.filter])}` : ''}</p>`;
-    if (drin.length) h += `<ul class="zeilen">${drin.slice(0, 120).map(([, g]) => zeile(g)).join('')}</ul>`;
+    // Erst die ersten Zeilen (mehr als ein Bildschirm), den Rest gleich danach in kleinen Stücken – so stockt das Tippen nicht
+    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(([, g]) => zeile(g)).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(([, g]) => zeile(g)); }
     if (S.filter !== 'alle' && draussen.length) {
       h += `<div class="leer"><p>${draussen.length} weitere Treffer in anderen Kontinenten.</p><button type="button" class="knopf zweit" data-f="alle">In allen Ländern suchen</button></div>`;
     } else if (!drin.length) {
@@ -171,9 +191,18 @@
     return h;
   }
 
+  let restTakt = 0;
   function zeigeStartInhalt() {
     const q = falten(S.suche.trim());
-    $('#start-inhalt').innerHTML = q ? suchErgebnis(q) : uebersicht();
+    clearTimeout(restTakt); S.suchRest = [];
+    const box = $('#start-inhalt');
+    box.innerHTML = q ? suchErgebnis(q) : uebersicht();
+    const stueck = () => {
+      const ul = $('.zeilen', box); if (!ul || !S.suchRest.length) return;
+      ul.insertAdjacentHTML('beforeend', S.suchRest.splice(0, 24).join(''));
+      if (S.suchRest.length) restTakt = setTimeout(stueck, 40);
+    };
+    if (S.suchRest.length) restTakt = setTimeout(stueck, 40);
   }
 
   function zeigeStart() {
@@ -185,8 +214,10 @@
 
   function setzeFilter(f) {
     if (!S.kontName[f] && f !== 'alle') return;
-    S.filter = f; sp.schreiben('filter', f);
-    renderChips(); zeigeStartInhalt();
+    if (f !== S.filter || S.suche.trim()) {   // schon gewählt und keine Suche: nicht alles neu zeichnen, nur hinscrollen
+      S.filter = f; sp.schreiben('filter', f);
+      renderChips(); zeigeStartInhalt();
+    }
     const w = $('#werkzeug');
     const ziel = w.getBoundingClientRect().top + window.scrollY - $('#kopf').offsetHeight;
     if (window.scrollY > ziel) window.scrollTo(0, ziel);
@@ -353,7 +384,7 @@
 
   async function zeigeGericht(id) {
     const g = S.byId[id];
-    if (!g) { location.replace('#/'); return; }
+    if (!g) { ersetzeHash('#/'); return; }
     const [t] = teile(g.n);
     zeige('seite', g.land.l);
     document.title = `${t} – ${g.land.l} | Weltküche`;
@@ -381,6 +412,9 @@
       S.portionen = Number.isInteger(p) && p > 0 && p <= 40 ? p : d.portionen;
       const e = sp.lesen('schritte.' + id, []);
       S.erledigt = Array.isArray(e) ? d.schritte.map((_, i) => !!e[i]) : [];
+      const zh = sp.lesen('zutaten.' + id, []);
+      S.zutatHaken = {};
+      if (Array.isArray(zh)) zh.forEach((i) => { if (Number.isInteger(i) && i >= 0 && i < d.zutaten.length) S.zutatHaken[i] = true; });
       $('#g-spalten').innerHTML = gerichtInhalt(d);
       $('#meta-portionen span').textContent = `für ${d.portionen}`;
       schrittFortschritt();
@@ -455,7 +489,9 @@
   }
 
   // ---------- Kochmodus ----------
-  const K = { offen: false, i: 0, lock: null, gepusht: false };
+  const K = { offen: false, i: 0, lock: null, gepusht: false, sperrBis: 0, wachAnfrage: null };
+  // Doppeltipp/Wischen + Tipp zählt nur einmal: kurz nach einem Schrittwechsel wird nicht weitergeschaltet
+  const kochenFrei = () => { const t = performance.now(); if (t < K.sperrBis) return false; K.sperrBis = t + 300; return true; };
   function oeffneKochen() {
     const a = S.aktuell;
     if (!a || !a.d || K.offen) return;
@@ -483,8 +519,9 @@
   }
   function kochenSchliessen() {
     if (/\/kochen$/.test(location.hash)) {
-      if (K.gepusht) history.back();
-      else location.replace('#/g/' + S.aktuell.id);
+      // auch nach Neuladen im Kochmodus: liegt das Gericht im Verlauf davor, dorthin zurück (sonst doppelter Eintrag, Zurück stockt)
+      if (K.gepusht || verlauf[verlauf.length - 2] === '#/g/' + S.aktuell.id) history.back();
+      else ersetzeHash('#/g/' + S.aktuell.id);
     } else kochenAus();
   }
   function kochenZeigen(richtung) {
@@ -518,13 +555,14 @@
     }, 170);
   }
   function kochenWeiter() {
+    if (!kochenFrei()) return;
     const n = S.aktuell.d.schritte.length;
     if (K.i >= n) { kochenSchliessen(); return; }
     schrittSetzen(K.i, true);
     K.i += 1;
     kochenZeigen(1);
   }
-  function kochenZurueck() { if (K.i > 0) { K.i -= 1; kochenZeigen(-1); } }
+  function kochenZurueck() { if (K.i > 0 && kochenFrei()) { K.i -= 1; kochenZeigen(-1); } }
   function kochenZutaten() {
     const a = S.aktuell; if (!a || !a.d) return;
     const f = S.portionen / a.d.portionen;
@@ -536,12 +574,18 @@
   function wachText(zustand, t) { const b = $('#wach'); b.dataset.zustand = zustand; $('#wach-text').textContent = t; }
   async function wachHalten() {
     if (!('wakeLock' in navigator)) { wachText('nein', 'Bildschirm geht evtl. aus'); return; }
+    if (K.wachAnfrage || document.visibilityState !== 'visible') return;   // läuft schon / im Hintergrund geht es nicht
     try {
-      K.lock = await navigator.wakeLock.request('screen');
+      K.wachAnfrage = navigator.wakeLock.request('screen');
+      const lock = await K.wachAnfrage;
+      K.wachAnfrage = null;
+      if (K.lock && !K.lock.released) { try { K.lock.release(); } catch (e) { /* egal */ } }
+      K.lock = lock;
       if (!K.offen) { loslassen(); return; }
       wachText('an', 'Bildschirm bleibt an');
       K.lock.addEventListener('release', () => { if (K.offen) wachText('aus', 'Bildschirm-Sperre wieder aktiv'); });
     } catch (e) {
+      K.wachAnfrage = null;
       wachText('nein', 'Bildschirm geht evtl. aus');
     }
   }
@@ -555,6 +599,28 @@
 
   // Timer aus dem Schritt-Text („10 Minuten“, „1½ Stunden“, „20–25 Minuten“ → kleinere Zahl)
   const T = { ende: 0, min: 0, gid: null, takt: 0, klingelt: false, audio: null, piepTakt: 0 };
+  // Der Timer steht im Gerätespeicher: wirft das iPhone die Seite im Hintergrund weg (Anruf, App-Wechsel), läuft er danach weiter.
+  function timerMerken(endeZeit) {
+    if (T.ende || T.klingelt) sp.schreiben('timer', { ende: T.ende || endeZeit || Date.now(), min: T.min, gid: T.gid, klingelt: T.klingelt });
+    else sp.weg('timer');
+  }
+  function timerHolen() {
+    const t = sp.lesen('timer', null);
+    if (!t || typeof t.ende !== 'number' || !S.byId[t.gid] || !(t.min > 0)) { sp.weg('timer'); return; }
+    const jetzt = Date.now();
+    T.min = t.min; T.gid = t.gid;
+    if (!t.klingelt && jetzt < t.ende) { T.ende = t.ende; clearInterval(T.takt); T.takt = setInterval(timerTick, 500); }
+    else if (jetzt - t.ende < 3 * 3600e3) { T.ende = 0; T.klingelt = true; meldung(`Timer ${dauerText(t.min)} ist abgelaufen`, 4000); }
+    else { sp.weg('timer'); return; }
+    timerAnzeige();
+  }
+  // Ton: iOS hält den Klang nach Anruf/App-Wechsel an („interrupted“/„suspended“) – bei der nächsten Berührung wieder an.
+  function tonBereit() {
+    try {
+      if (!T.audio) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) T.audio = new AC(); }
+      if (T.audio && T.audio.state !== 'running' && T.audio.state !== 'closed') T.audio.resume().catch(() => {});
+    } catch (e) { T.audio = null; }
+  }
   function zeitenAus(s) {
     const rx = /(\d+(?:[,.]\d+)?½?|½)\s*(?:(?:–|-|bis)\s*\d+(?:[,.]\d+)?½?\s*)?(Minuten|Minute|Min\.?|Stunden|Stunde|Std\.?)(?![A-Za-zäöüÄÖÜß])/g;
     const out = []; let m;
@@ -575,27 +641,30 @@
     let h = '';
     if (T.ende || T.klingelt) h += `<button type="button" class="timer-knopf laeuft${T.klingelt ? ' klingelt' : ''}" data-timer="stopp"><svg aria-hidden="true"><use href="#i-wecker"/></svg><span class="timer-rest">${T.klingelt ? 'Abgelaufen – stoppen' : uhr(T.ende - Date.now()) + ' · stoppen'}</span></button>`;
     h += zeiten.filter((z) => !(T.ende && z === T.min && T.gid === a.id)).map((z) => `<button type="button" class="timer-knopf" data-timer="${z}"><svg aria-hidden="true"><use href="#i-wecker"/></svg>Timer ${dauerText(z)}</button>`).join('');
-    if (h) h += '<p class="timer-hinweis">Der Timer läuft nur, solange die App offen ist. Ton nur, wenn das Telefon nicht stumm ist.</p>';
+    if (h) h += '<p class="timer-hinweis">Der Timer zählt weiter, auch wenn du kurz die App wechselst. Klingeln kann er nur bei offener App und wenn das Telefon nicht stumm ist.</p>';
     box.innerHTML = h;
   }
   function timerStart(min) {
-    try {
-      if (!T.audio) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) T.audio = new AC(); }
-      if (T.audio && T.audio.state === 'suspended') T.audio.resume();
-    } catch (e) { T.audio = null; }
+    tonBereit();
+    const ersetzt = T.ende && !T.klingelt;
+    clearInterval(T.piepTakt);
     T.ende = Date.now() + min * 60000; T.min = min; T.gid = S.aktuell ? S.aktuell.id : null; T.klingelt = false;
     clearInterval(T.takt); T.takt = setInterval(timerTick, 500);
-    meldung(`Timer ${dauerText(min)} läuft`);
+    timerMerken();
+    meldung(ersetzt ? `Timer ${dauerText(min)} läuft – der vorige ist gestoppt` : `Timer ${dauerText(min)} läuft`);
     timerAnzeige();
   }
   function timerStopp() {
     T.ende = 0; T.klingelt = false; clearInterval(T.takt); clearInterval(T.piepTakt);
+    timerMerken();
     timerAnzeige();
   }
   function timerTick() {
     if (!T.ende) return;
     if (Date.now() >= T.ende) {
+      const war = T.ende;
       T.ende = 0; T.klingelt = true; clearInterval(T.takt);
+      timerMerken(war);
       piep(); let n = 0; clearInterval(T.piepTakt);
       T.piepTakt = setInterval(() => { if (!T.klingelt || ++n > 15) { clearInterval(T.piepTakt); return; } piep(); }, 1400);
       try { if (navigator.vibrate) navigator.vibrate([300, 150, 300, 150, 300]); } catch (e) { /* egal */ }
@@ -622,6 +691,10 @@
   }
   function piep() {
     const a = T.audio; if (!a) return;
+    if (a.state !== 'running') { a.resume().then(() => { if (a.state === 'running') piepTon(a); }).catch(() => {}); return; }
+    piepTon(a);
+  }
+  function piepTon(a) {
     try {
       const t = a.currentTime;
       for (let i = 0; i < 3; i++) {
@@ -643,7 +716,7 @@
       <p>Die Geschichte ist nach bestem Wissen erzählt. Legenden und Unsicheres stehen als solche im Text („angeblich“, „Legende“). Hat ein Land kein festes Nationalgericht, sagt der Text das und nennt ein typisches Gericht. Streiten sich mehrere Länder um ein Gericht, steht es bei einem Land, und der Streit steht unter „Ursprung“.</p>
       <p>Nicht jede Angabe ließ sich online gegenprüfen – im Zweifel gilt die verlinkte Quelle.</p>
       <p>Die Länder sind die Mitglieder der Vereinten Nationen, dazu Taiwan. Länder auf zwei Kontinenten (Türkei, Russland, Zypern, Georgien, Armenien, Aserbaidschan) findest du unter beiden.</p>
-      <p>Kochmodus: Den Bildschirm wach halten kann die App nur, wenn der Browser es erlaubt. Der Timer läuft nur, solange die App offen ist. Merkliste, Haken und Portionen bleiben nur auf diesem Gerät.</p>
+      <p>Kochmodus: Den Bildschirm wach halten kann die App nur, wenn der Browser es erlaubt. Der Timer zählt weiter, auch wenn du kurz die App wechselst; klingeln kann er nur bei offener App. Merkliste, Haken und Portionen bleiben nur auf diesem Gerät.</p>
       </details><p class="fassung">Fassung ${FASSUNG} · Stand ${esc(S.index.stand || '')}</p>`;
   }
 
@@ -674,18 +747,29 @@
 
     $('#seite').addEventListener('click', (e) => {
       const z = e.target.closest('.zutat');
-      if (z) { const i = +z.dataset.zi; S.zutatHaken[i] = !S.zutatHaken[i]; z.setAttribute('aria-pressed', String(S.zutatHaken[i])); return; }
+      if (z) {
+        const i = +z.dataset.zi; S.zutatHaken[i] = !S.zutatHaken[i]; z.setAttribute('aria-pressed', String(S.zutatHaken[i]));
+        const an = Object.keys(S.zutatHaken).filter((k) => S.zutatHaken[k]).map(Number);
+        if (an.length) sp.schreiben('zutaten.' + S.aktuell.id, an); else sp.weg('zutaten.' + S.aktuell.id);
+        return;
+      }
       const s = e.target.closest('.schritt');
       if (s) { const i = +s.dataset.si; schrittSetzen(i, !S.erledigt[i]); return; }
       const p = e.target.closest('[data-p]');
       if (p) { portionenAendern(+p.dataset.p); return; }
       const sm = e.target.closest('[data-ziel]');
       if (sm) { e.preventDefault(); const ziel = document.getElementById(sm.dataset.ziel); if (ziel) ziel.scrollIntoView({ behavior: reduziert() ? 'auto' : 'smooth', block: 'start' }); return; }
-      if (e.target.closest('#schritte-weg')) { S.erledigt = S.erledigt.map(() => false); sp.weg('schritte.' + S.aktuell.id); $$('.schritt').forEach((b) => b.setAttribute('aria-pressed', 'false')); schrittFortschritt(); return; }
+      if (e.target.closest('#schritte-weg')) {
+        S.erledigt = S.erledigt.map(() => false); sp.weg('schritte.' + S.aktuell.id); $$('.schritt').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+        S.zutatHaken = {}; sp.weg('zutaten.' + S.aktuell.id); $$('.zutat').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+        schrittFortschritt(); return;
+      }
       if (e.target.closest('#nochmal-laden')) { $('#g-spalten').innerHTML = '<div class="lade-block" style="margin-top:18px"></div>'; fuelleGericht(S.aktuell.id); }
     });
+    let wegSperre = 0;
     $('#merk').addEventListener('click', (e) => {
       const b = e.target.closest('[data-weg]'); if (!b) return;
+      const t = performance.now(); if (t < wegSperre) return; wegSperre = t + 400;
       S.merk = S.merk.filter((x) => x !== b.dataset.weg); sp.schreiben('merkliste', S.merk); merkZahl(); zeigeMerk();
       meldung('Von der Merkliste genommen');
     });
@@ -707,10 +791,21 @@
       const b = e.target.closest('[data-timer]'); if (!b) return;
       if (b.dataset.timer === 'stopp') timerStopp(); else timerStart(+b.dataset.timer);
     });
-    $('#timer-pille').addEventListener('click', () => {
+    const pille = () => {
       if (T.klingelt) { timerStopp(); return; }
       if (T.gid) { K.gepusht = true; location.hash = '#/g/' + T.gid + '/kochen'; }
+    };
+    $('#timer-pille').addEventListener('click', pille);
+    $('#timer-pille').addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pille(); } });
+    // Sprunglink „Zum Inhalt“ (Tastatur): nur den Fokus setzen – als Adresse #ansicht hätte er das Gericht geschlossen
+    $('.sprung').addEventListener('click', (e) => { e.preventDefault(); $('#ansicht').focus(); });
+    // Zurück: dorthin, wo man herkam
+    $('#zurueck').addEventListener('click', (e) => {
+      e.preventDefault();
+      if (verlauf.length >= 2) history.back(); else location.hash = '#/';
     });
+    // Läuft ein Timer, macht die nächste Berührung den Ton wieder bereit (nach Anruf/Neuladen)
+    document.addEventListener('pointerup', () => { if (T.ende || T.klingelt) tonBereit(); }, { capture: true, passive: true });
     // Wischen im Kochmodus
     let start = null;
     const buehne = $('#kochen-buehne');
@@ -732,6 +827,7 @@
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible') {
         if (K.offen && (!K.lock || K.lock.released)) wachHalten();
+        if (T.audio && (T.ende || T.klingelt)) tonBereit();
         timerTick();
       }
     });
@@ -761,6 +857,7 @@
     renderChips();
     zeigeStartInhalt();
     fuss();
+    timerHolen();
     route();
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
       const anmelden = () => navigator.serviceWorker.register('sw.js').catch(() => {});

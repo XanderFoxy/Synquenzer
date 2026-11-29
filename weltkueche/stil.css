@@ -214,8 +214,9 @@ main { outline: none; }
 
 /* Trefferliste (Suche, Merkliste) */
 .treffer-info { padding: 14px var(--rand-r) 6px var(--rand); color: var(--text2); font-size: 14px; }
-.zeilen { list-style: none; margin: 0; padding: 0 var(--rand-r) 8px var(--rand); display: grid; gap: 8px; }
-@media (min-width: 740px) { .zeilen { grid-template-columns: 1fr 1fr; } }
+/* minmax(0, …): lange Untertitel kürzen (…) statt die Zeile über den Bildschirmrand zu schieben */
+.zeilen { list-style: none; margin: 0; padding: 0 var(--rand-r) 8px var(--rand); display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 740px) { .zeilen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .zeile {
   display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 12px; text-decoration: none;
   background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; box-shadow: var(--schatten);
