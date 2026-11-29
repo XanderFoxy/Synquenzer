@@ -1,6 +1,9 @@
 # Fortschritt: Dossier wissen_der_antike.json
-- [ ] 1. Vorhandene Dossiers lesen (wissenschaft, vorlaeufer, entstehung, schwein) – Format + Doppelungen
-- [ ] 2. Gliederung festlegen
-- [ ] 3. JSON schreiben nach religion/v2/dossiers-neu/wissen_der_antike.json
+- [x] 1. Vorhandene Dossiers gelesen (wissenschaft, vorlaeufer, entstehung, schwein, astrologie, religionen_vergleich, aelteste_schriften): wissenschaft.json deckt Embryo-Stufen, Berge, zwei Meere, Sonne/Mond-Hadithe, sieben Himmel, ausgebreitete Erde, Schatibi/Ghazali ab -> nur verweisen. religionen_vergleich deckt 50:38 (Gott ruht) ab.
+- [x] 2. Faktenprüfung per Wikipedia (Rohtexte in arbeit/wissen_antike/wiki/), URL-Prüfung in arbeit/wissen_antike/urlcheck.txt (sunnah.com 403 = Bot-Sperre, sefaria nicht erreichbar -> Format wie andere Dossiers)
+- [ ] 3. Bausteine schreiben: arbeit/wissen_antike/teil1.py .. teil4.py, bau.py -> religion/v2/dossiers-neu/wissen_der_antike.json
 - [ ] 4. python3-Prüfung
-Nächster Schritt: 1
+Gliederung (24 Abschnitte): Einleitung, Babylon, Kugel, Mondlicht, Ptolemäus/Sterne, Sonne nachts (Pesachim 94b), Himmel als Dach, Wasser süß/salzig, Berge/Beben, Geografie+Thamud, Schöpfungstage, Körper1 Ägypten, Körper2 Alexandria, Galen, Embryo-Fristen, antike Medizin, Prophetenmedizin, Seuchen, Dschinn/Dämonen, Epilepsie, Wissenswege, Nach dem Koran, Gelehrte, Bilanz
+Tabellen: Koranstelle<->Vorwissen<->heute; Zeitleiste; Körper von innen; Prophetenmedizin; Geister+Krankheit; Zwei Weltbilder
+Nicht aufnehmen (unsicher): Plinius Seen-Stelle, Maqlû-Knoten
+Nächster Schritt: 3 (teil1.py)

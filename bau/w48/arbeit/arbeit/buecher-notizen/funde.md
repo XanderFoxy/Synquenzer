@@ -15,3 +15,6 @@
 14. en.wikipedia Junior_Woodchucks: "Il Manuale delle Giovani Marmotte" Mondadori, 7 Baende 1969-1974, Tipps/Rat/Allgemeinbildung, in mehrere Sprachen uebersetzt. Dt. Ausgabe nicht belegt.
 15. Dangerous Book for Boys dt.: cbj 24.09.2007 "Das einzig wahre Handbuch fuer Vaeter und ihre Soehne" (penguin.de 9783570133613), TB cbj 2009 ISBN 978-3-570-22046-7, 296 S.
 16. Ankowitsch: "Dr. Ankowitschs Illustriertes Hausbuch" Eichborn 2006, 176 S. (eBay-Angebot); Kleines Universal-Handbuch unbelegt.
+17. Yps (de.wikipedia Yps): 1975-2000 woechentlich (G+J, ab 1999 Ehapa), Gimmicks inkl. Agenten-/Ueberlebensausruestung, jaehrliche Abenteuer-/Detektiv-/Agentenreihe, Bastelboegen, Hintergrundinfos. Kiosk.
+18. Frechverlag "Trick 17 - 1000 geniale Lifehacks" 2019 (eBay p/14042124451), Reihe Trick 17 (Pockezz 2018). Zu spaet fuer Kindheit.
+19. "Das grosse Buch der Spione, Detektive, Piraten & Forscher" F. Schneider Muenchen 1994, 116 S. (Songhurst, MacTaggart).

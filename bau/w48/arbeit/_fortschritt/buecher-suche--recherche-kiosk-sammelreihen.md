@@ -7,3 +7,5 @@
 - Naechster Schritt: Runde 2 (Usborne, Humboldt/Falken TB, Pixi-Wissen, Micky-Maus-Sammelreihe Details, Ankowitsch, 1000 Tricks Lenz, Yps)
 - Runde 2 teilweise: Micky-Maus-Sammelkarten Schlaues Buch 1994-2001 belegt (WP). Notizen Punkt 12.
 - Naechster: Ankowitsch, Unipart, Wie-geht-das/Was-ist-das Titel, Dangerous Book for Boys dt., Pixi-Wissen, dann JSON bauen.
+- Recherche weitgehend fertig (19 Rohfunde in funde.md). Geplante Top 3: MM-Sammelreihe Schlaues Buch (72), TTT Schlaue Tips&Tricks Schneider (70), Worst-Case Ullstein 2000 (60); Unipart 58.
+- Naechster Schritt: JSON bauen mit python3 (Skript arbeit/buecher-notizen/bau_json.py), pruefen.
