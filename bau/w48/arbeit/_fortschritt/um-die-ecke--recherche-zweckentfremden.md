@@ -13,3 +13,4 @@
 - teil3.py fertig (z27–z39). Nächster: finder.py (>=40 Paare), bau.py
 - finder.py fertig (50 Paare). Nächster: bau.py
 - bau.py läuft: daten/zweckentfremden.json erzeugt (39 Kniffe, 30 geprüft, 50 Finder-Paare). Markenprüfung ergänzt. Nächster: Stichproben-Gegenlese, Bericht
+- FERTIG 2026-11-29: daten/zweckentfremden.json (39 Kniffe, 30 geprüft, 13 vorsicht, 3 finger_weg, 3 Mythen, 50 Finder-Paare); Bausteine in bau-zweckentfremden.json/ (quellen.py, teil1-3.py, finder.py, bau.py, notizen.md). Offen: keine Bilder (Commons nicht erreichbar).
