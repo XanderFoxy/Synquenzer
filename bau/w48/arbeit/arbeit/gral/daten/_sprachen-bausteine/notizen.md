@@ -67,3 +67,7 @@
 - Duolingo meist als beste Gratis-App für Einstieg; Coffee Break Italian gratis Podcast; FSI-Kurs (gemeinfrei, US-Regierung) – aus_wissen; Online Italian Club (CEFR, gratis)
 ## Arabisch
 - Al Jazeera Learning Arabic (learning.aljazeera.net): gratis MSA, Kurzvideos, Einstufungstest, Stufen Einstieg bis Proficiency, Medien- + Allgemeinsprache, "News in Levels", Oberflächen EN/FR/TR/ES (McGill blog, Reading Matrix 2021)
+## Arabisch weitere: Learn Arabic with Maha (YouTube, Aussprache/Alphabet); Madinah Arabic (Alphabet, Lesen, ohne Registrierung, 1 Quelle); Language Transfer Intro to Arabic 38 Lektionen
+## Italienisch weitere: Podcast Italiano (Davide Gemello) >100 Folgen 3 Stufen, Gratis-Transkripte; Italy Made Easy A2–B1; Coffee Break Italian
+## Language Transfer: gratis, ohne Anmeldung, spendenfinanziert, App iOS/Android (apps.apple.com/app/id1519599004); Complete Spanish fertig (Flaggschiff), Complete German unfertig, Intro Italian ~45 Lektionen ~6 h, Intro Arabic 38 Lektionen (languagetransfer.org/courses)
+## vhs-Lernportal: Online-Tutoren gratis, Korrektur eingereichter Texte (DVV-Anleitung), Web; App nur A1 (Ulm-Liste, evtl. älter) ; Vorgänger ich-will-deutsch-lernen.de

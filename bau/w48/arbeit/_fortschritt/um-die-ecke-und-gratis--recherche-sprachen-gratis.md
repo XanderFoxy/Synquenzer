@@ -5,9 +5,9 @@ Je Angebot: produkt, hersteller, preis_ca_eur, preis_hinweis, warum, login_noeti
 Bausteine: .../arbeit/gral/daten/_sprachen-bausteine/ (notizen.md = Rechercheauszüge, kNN_<id>.py je Kategorie, bau.py)
 
 ## Stand
-- [ ] Recherche Deutsch (DW, vhs, Goethe, Deutsch-Akademie, Easy German, Onleihe, Duolingo/Busuu, Tandem, Modelltests, DWDS/Duden)
+- [x] Recherche Deutsch (Notizen in _sprachen-bausteine/notizen.md)
 - [ ] Bausteine Deutsch: einstieg-a1, alltag-a2-b1, beruf, pruefung, hoeren, sprechen, grammatik, wortschatz, kinder (+ apps-vergleich)
 - [ ] Weitere Sprachen: englisch, italienisch, arabisch, spanisch (je 3)
 - [ ] bau.py + JSON-Prüfung
 ## Nächster Schritt
-WebSearch, Notizen in _sprachen-bausteine/notizen.md
+Recherche fast fertig (offen: VOA-Status). Nächster Schritt: Bausteine k01..k14 schreiben + bau.py
