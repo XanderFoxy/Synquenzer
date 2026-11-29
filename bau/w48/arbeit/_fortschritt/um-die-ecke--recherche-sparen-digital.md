@@ -31,3 +31,4 @@
 - 15. Recherche Betrug/VPN ergänzt. Jetzt teil3.py schreiben
 - 16. teil3.py -> teil3.json (d18–d30) fertig. Nächster: zusammenbauen.py -> daten/sparen-digital.json
 - 17. Zusammengebaut: daten/sparen-digital.json (30 Kniffe, 29 geprüft, 1 aus_wissen). Nächster: Stichprobe Lesbarkeit, Bericht
+- 18. FERTIG. Ulm-URL klein geschrieben, final validiert. Nur noch Bericht (Handback).

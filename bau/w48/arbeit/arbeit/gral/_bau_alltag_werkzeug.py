@@ -335,7 +335,7 @@ K.append({
     "alternativen": [
         {"produkt": "Rimowa Original Cabin", "wofuer": "Aluminium-Status-„Gral“; Dellen gelten als Patina", "preis_ca_eur": 1300},
         {"produkt": "Samsonite S'Cure Spinner 55", "wofuer": "Rahmenverschluss statt Reißverschluss – nichts kann aufreißen, dafür schwerer", "preis_ca_eur": 140},
-        {"produkt": "Travelpro Platinum Elite", "wofuer": "Favorit von Flugpersonal in den USA, in Deutschland selten (Import)", "preis_ca_eur": null}
+        {"produkt": "Travelpro Platinum Elite", "wofuer": "Favorit von Flugpersonal in den USA, in Deutschland selten (Import)", "preis_ca_eur": None}
     ],
     "worauf_achten": [
         "Material: Polycarbonat oder Curv statt ABS (ABS bricht eher)",
@@ -401,7 +401,7 @@ K.append({
         {"produkt": "Roborock Saros Z70", "wofuer": "Mit Greifarm, der Socken und Kleinkram wegräumt – teure Kuriosität", "preis_ca_eur": 1800},
         {"produkt": "Ecovacs Deebot X8 Pro Omni", "wofuer": "Wischwalze statt Pads, die sich laufend mit Frischwasser reinigt – stark auf Fliesen", "preis_ca_eur": 700},
         {"produkt": "Roborock Q-Reihe (z. B. Q7)", "wofuer": "Nur saugen, LiDAR, günstig", "preis_ca_eur": 200},
-        {"produkt": "Dreame-Modell mit Valetudo", "wofuer": "Komplett ohne Cloud (Open-Source-Firmware, Rooten nötig) – für Datenschutz-Fans", "preis_ca_eur": null}
+        {"produkt": "Dreame-Modell mit Valetudo", "wofuer": "Komplett ohne Cloud (Open-Source-Firmware, Rooten nötig) – für Datenschutz-Fans", "preis_ca_eur": None}
     ],
     "worauf_achten": [
         "LiDAR- oder 3D-Navigation mit Karte (keine Zufallsfahrer)",
@@ -664,7 +664,7 @@ K.append({
     "alternativen": [
         {"produkt": "Emma One / Emma Original", "wofuer": "Bequeme Online-Bestellung, 100 Nächte, fast immer reduziert", "preis_ca_eur": 300},
         {"produkt": "Tempur-Matratze", "wofuer": "Visko-Schaum für Fans des „Einsinkens“, teuer", "preis_ca_eur": 1200},
-        {"produkt": "Taschenfederkern aus dem Fachhandel", "wofuer": "Wer vor Ort probeliegen und beraten werden will", "preis_ca_eur": null}
+        {"produkt": "Taschenfederkern aus dem Fachhandel", "wofuer": "Wer vor Ort probeliegen und beraten werden will", "preis_ca_eur": None}
     ],
     "worauf_achten": [
         "Probeschlafen (mindestens 100 Nächte) mit kostenloser Rückgabe",

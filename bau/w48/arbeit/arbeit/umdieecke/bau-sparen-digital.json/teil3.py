@@ -146,7 +146,7 @@ K.append(dict(
  quellen=[
   Q("Stadt München: München-Pass", "https://stadt.muenchen.de/service/suche/sozialpas/"),
   Q("gegen-hartz.de: Sozial-Pass richtig nutzen", "https://www.gegen-hartz.de/news/sozial-pass-viel-wert-bei-brgergeld-grundsicherung-und-sozialhilfe-wenn-man-den-ausweis-richtig-nutzt"),
-  Q("Stadt Ulm: LobbyCard und KinderBonusCard (Flyer)", "https://www.Ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/20220721-bm2bsflyer-lobbycard--kinderbonuscardweb.pdf")],
+  Q("Stadt Ulm: LobbyCard und KinderBonusCard (Flyer)", "https://www.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/20220721-bm2bsflyer-lobbycard--kinderbonuscardweb.pdf")],
  beleg="geprüft", beleg_hinweis="Frankfurt-Beispiel und Berlin-Angabe aus einer Ratgeberseite.",
  beste_wahl=False))
 
