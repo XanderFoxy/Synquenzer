@@ -28,3 +28,8 @@
 ## INIU P63-P1 (Leopard/Cougar 25000 100W): C1 bis 100 W inkl. 12V3A/15V3A/20V5A; C2 45 W; A 18 W; C1+C2 65+45. 
   https://www.bhphotovideo.com/c/product/1875335-REG/iniu_p63_p1_leopard_power_100w_power.html
 ## Baseus Blade HD 100W 20000: 74 Wh, 4 Ports, PDO nicht belegt.
+## EcoFlow RAPID Pro 27K 300W: 99,54 Wh, 699 g, 300 W gesamt, eingebautes 140-W-Kabel; PDO nicht belegt.
+  https://eu.ecoflow.com/collections/power-for-phones/products/rapid-pro-27k-power-bank ; macworld review
+## Anker SOLIX C300 DC (A17260Z1): 288 Wh, 300 W, 600 W Spitze, 2× USB-C 140 W bidirektional, USB-A, Kfz-Buchse 12 V (10 A noch unbelegt), 2,8 kg, ~25 dB (Herstellerangabe Bundle), US 249,99 $.
+  https://www.anker.com/eu-en/products/a17260z1 ; https://service.ankersolix.com/product-description/a08J1000000Y7GcIAK ; the-gadgeteer review
+## TalentCell 12-V-Akkupacks: Daten nicht belegt (nur eBay) -> nur als Bauart nennen, Etikett prüfen.

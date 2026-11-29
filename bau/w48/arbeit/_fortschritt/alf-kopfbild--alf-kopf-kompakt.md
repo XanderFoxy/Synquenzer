@@ -12,3 +12,4 @@
 - Nächster Schritt: Messung nachher (miss.js, Server Port 8944 auf fanseiten), Prüfbilder ansehen.
 - Nachher (Fassung 1.0-544e42dc): Kopf hoch 200px (22%, wie früher, SVG byte-gleich), quer 94px (22%), falt 200px (20%). TV-Karte im Bereich folgen: hoch 396x367, quer max 380px breit (321px hoch), falt 728x448. Keine Konsolenfehler. Prüfbilder: scratchpad/arbeit/alf-kopf/bilder/nachher-*.png angesehen, ok.
 - Nächster Schritt: pruefe.js nur alf, dann Bericht.
+- pruefe.js (alf, 3 Formate): Suche/Offline ok; einzige Meldungen = gesperrte Fremdadressen (Geschwister-Icons *.pages.dev). FERTIG, Bericht übergeben. Nichts veröffentlicht, kein git.
