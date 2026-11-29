@@ -72,7 +72,6 @@ const kalender = {
 
 // --- Gedichte ---
 const gedichte = extras.gedichte.map((g) => {
-  const ab = /Wikipedia/.test(g.pruefung) && !/^Text nach der gängigen/.test(g.pruefung) ? 'quelle' : 'gaengig';
   return {
     id: g.id, titel: g.titel, autor: g.autor, lebensdaten: g.lebensdaten, jahr: g.jahr || null, sprache: g.sprache,
     kurz: g.kurz, text: g.text,
@@ -95,7 +94,7 @@ const weltApp = {
 // --- Lieder-Artikel ---
 const lieder = gesch.artikel.map((a) => {
   const r = saeubern(ohne(a, 'sicherheit'));
-  r.bilder = (r.bilder || []).filter((b) => !/Etikett|Single von|Plattenlabel/i.test(a.bilder.find((x) => x.datei_url === b.datei_url).titel));
+  r.bilder = (r.bilder || []).filter((b) => !/Etikett|Decca|Single von/i.test(b.titel + ' ' + b.urheber));
   r.quellen = (r.quellen || []).filter((q) => !/Hal Leonard|halleonard/i.test(q.titel + q.url));
   r.noten = (a.noten_dateien || []).map((n) => ({ datei: n.datei, inhalt: saeubern(n.inhalt), hinweis: n.hinweis || null }));
   delete r.noten_dateien;
