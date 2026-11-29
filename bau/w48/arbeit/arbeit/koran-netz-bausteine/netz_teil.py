@@ -265,7 +265,7 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
                 if t not in vs:
                     vs.append(t)
         if len({(t[0], t[1]) for t in vs}) >= 2 and g['key'] != 'weitere':
-            gruppen.append({'th': g['key'], 't': g['label'], 'v': vs})
+            gruppen.append({'th': g['key'], 'label': g['label'], 'v': vs})   # Wortlaut der These: nur als „label“ (Kennzeichnung)
     NETZ_Z['gruppen'] = len(gruppen)
 
     # 4. je Sure eine Datei

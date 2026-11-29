@@ -14,3 +14,9 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
 - Probelauf: arbeit/koran-netz-bausteine/probe_netz.py (-t Beispiele). Messwerte: 6605 Verknüpfungen an 3204 Versen (a148 w310 g91 b6056),
   228 Themen-Gruppen, 1,13 MB gesamt, Sure 2: 106 kB / 33 kB gz. Suren-Leit hervortretend: s26 p17 h15 l15 g12 e11 w11 leer7.
 - Nächster Schritt: netz_teil.py in bau.py einbauen (FASSUNG 1.3, 'l' in index/notizen/suche/kategorien, 'leit' in index.json, netz/ leeren, Prüfung)
+
+## Schritt 2 fertig: bau.py 1.3 (Patch arbeit/koran-netz-bausteine/patch_bau13.py, läuft auf bau-1.2.py + netz_teil.py)
+- bau.py: FASSUNG 1.3, netz/ geleert+gebaut, 'l' in Notizen (s/NNN), 'vl' je Sure (Vers-Leit), index.json suren[].l + 'leit' (Namen/Kategorien),
+  kategorien.json notiz[id][3]=Leit, suche-de.json n[i][4]=Leit + 'l' {ref:Leit}, netz_pruefen(). Thesen-Gruppen-Titel als 'label' (Privatsphäre-Prüfung).
+- Lauf: OK, Privatsphäre ✓, SW koran-1.3-1617c96f (vor App-Änderungen). Netz 114 Dateien 1,13 MB.
+- Nächster Schritt: app.js (Leit-Symbole, Legende-Blatt, Rahmen an Surenkacheln/Notiz-Chips/Suchtreffern, Netz-Zeile, Netz-Blatt, Weg-Leiste, Wischen) + stil.css

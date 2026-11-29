@@ -3,12 +3,19 @@
 
 let ctx = null, ausgang = null, welle = null, rauschen = null;
 const stimmen = new Set();
+const zustandsHoerer = new Set();
 
-/** AudioContext holen/entsperren – im Tipp-Handler aufrufen. */
+/** Meldet Zustandswechsel des Tons (running / suspended / interrupted – z. B. Anruf, Mitteilung, App-Wechsel). */
+export function beiTonZustand(fn) { zustandsHoerer.add(fn); return () => zustandsHoerer.delete(fn); }
+export const tonZustand = () => (ctx ? ctx.state : 'aus');
+
+/** AudioContext holen/entsperren – im Tipp-Handler aufrufen. Ein geschlossener Kontext wird ersetzt. */
 export function audioKontext() {
+  if (ctx && ctx.state === 'closed') { ctx = null; stimmen.clear(); }
   if (!ctx) {
     const AC = window.AudioContext || window.webkitAudioContext;
-    ctx = new AC({ latencyHint: 'interactive' });
+    const c = (ctx = new AC({ latencyHint: 'interactive' }));
+    c.onstatechange = () => { if (ctx !== c) return; for (const fn of zustandsHoerer) { try { fn(c.state); } catch { /* Hörer egal */ } } };
     const komp = ctx.createDynamicsCompressor();
     komp.threshold.value = -14; komp.ratio.value = 3; komp.attack.value = 0.004; komp.release.value = 0.2;
     ausgang = ctx.createGain(); ausgang.gain.value = 0.9;
@@ -163,17 +170,24 @@ export function spieler(stueck, { onNote, onZeit, onEnde } = {}) {
     return out;
   }
 
-  function spiele(vonTakt, bisTakt, { schleife = false, tempoFaktor = 1, nurHand = null, vorlauf = 0.12, metronom = false } = {}) {
+  function spiele(vonTakt, bisTakt, { schleife = false, tempoFaktor = 1, nurHand = null, vorlauf = 0.12, metronom = false, ab = null } = {}) {
     stopp();
     const c = audioKontext();
     const { a, b } = bereich(vonTakt, bisTakt);
     const L = b - a;
     const auswahl = noten.filter((n) => n.t >= a - 1e-6 && n.t < b - 1e-6);
+    // ab: weiterspielen an dieser Stelle (nach einer Unterbrechung), sonst vom Bereichsanfang
+    const start = ab != null && ab > a + 1e-6 && ab < b - 1e-6 ? ab : a;
+    const sl = schlaege(a, b);
     const l = {
       a, b, L, auswahl, schleife, nurHand, faktor: tempoFaktor,
-      anker: { zeit: c.currentTime + vorlauf, v: a }, idx: 0, runde: 0, offen: [], timer: 0, raf: 0,
-      metronom, schlaege: schlaege(a, b), kIdx: 0, kRunde: 0,
+      anker: { zeit: c.currentTime + vorlauf, v: start }, idx: 0, runde: 0, offen: [], timer: 0, raf: 0,
+      metronom, schlaege: sl, kIdx: 0, kRunde: 0,
     };
+    if (start > a) {
+      while (l.idx < auswahl.length && auswahl[l.idx].t < start - 1e-6) l.idx++;
+      while (l.kIdx < sl.length && sl[l.kIdx].v < start - 1e-6) l.kIdx++;
+    }
     lauf = l;
     // Zeitachse in Sekunden (Grundtempo, mit Tempowechseln); in der Schleife wird sie Runde für Runde fortgesetzt
     const SA = karte.sek(a), SL = Math.max(1e-6, karte.sek(b) - SA);
@@ -248,6 +262,21 @@ export function spieler(stueck, { onNote, onZeit, onEnde } = {}) {
     l.raf = requestAnimationFrame(bild);
   }
 
+  /**
+   * Stelle, an der gerade gespielt wird (Viertel, im Bereich) – zurückgerückt auf den Anfang der Note,
+   * die gerade klingt, damit sie beim Weiterspielen noch einmal angeschlagen wird.
+   */
+  function position() {
+    if (!lauf || !ctx) return null;
+    const l = lauf;
+    let v = l.zeitZuV(ctx.currentTime - (ctx.outputLatency || 0));
+    if (!(v > l.a)) return l.a;
+    v = l.schleife ? l.a + ((((v - l.a) % l.L) + l.L) % l.L) : Math.min(v, l.b);
+    let p = l.a;
+    for (const n of l.auswahl) { if (n.t <= v + 1e-6) p = n.t; else break; }
+    return p;
+  }
+
   /** Tempo während des Spielens ändern (z. B. 0.5 = halbes Tempo) */
   function setzeTempo(f) {
     if (!lauf || !ctx) return;
@@ -259,5 +288,5 @@ export function spieler(stueck, { onNote, onZeit, onEnde } = {}) {
   /** Metronom während des Spielens an/aus */
   function setzeMetronom(an) { if (lauf) lauf.metronom = !!an; }
 
-  return { spiele, stopp, setzeTempo, setzeMetronom, get laeuft() { return !!lauf; } };
+  return { spiele, stopp, setzeTempo, setzeMetronom, position, get laeuft() { return !!lauf; } };
 }

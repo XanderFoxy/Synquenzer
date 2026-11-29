@@ -44,10 +44,10 @@ ers("""            ns.append({k: e[k] for k in ('id', 'ref', 'kat', 'titel', 'te
                                           'quellen', 'qv', 'frage', 'th') if e.get(k) or k in ('id', 'ref', 'titel', 'status')})
         vl = {}
         for a, js in sorted(anker.items()):
-            x = leit_von_kat([k for j in js for k in drin[j]['kat']])
-            if x:
-                vl[str(a)] = x
-                vers_leit[f'{nr}:{a}'] = x
+            lx = leit_von_kat([k for j in js for k in drin[j]['kat']])
+            if lx:
+                vl[str(a)] = lx
+                vers_leit[f'{nr}:{a}'] = lx
         for v, j in sorted(bereich.items()):
             if f'{nr}:{v}' not in vers_leit and drin[j].get('l'):
                 vers_leit[f'{nr}:{v}'] = drin[j]['l']""")
