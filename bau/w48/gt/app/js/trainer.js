@@ -344,7 +344,7 @@ export function spieler(wurzel, plan, opt = {}) {
   function zeigePause(grund) {
     const n = plan.durchgaenge.length, wo = n > 1 ? `bei Durchgang ${pause.k + 1} von ${n}` : 'mit dieser Übung';
     setzeStart(false); phase('Pausiert');
-    vonVornK.hidden = false;
+    vonVornK.hidden = pause.k === 0 && !ergebnisse.some(Boolean); // bei Durchgang 1 ist „Fortsetzen“ schon „von vorn“
     const D = plan.durchgaenge[pause.k];
     jetztK.__n = undefined; jetztT.__k = null;
     if (D) jetztT.replaceChildren(h('b', null, `Weiter: ${D.name}`), h('span', { class: 'leise klein' }, 'Tippe auf Fortsetzen.'));
