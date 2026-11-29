@@ -21,7 +21,7 @@ for l in open('jahr_11_20.txt',encoding='utf-8'):
     if l.startswith('#') or not l.strip(): continue
     y,p,t,a=l.rstrip('\n').split('|'); jahr.setdefault(int(y),[]).append(dict(pos=int(p),titel=t,interpret=a,titel_link=None,interpret_link=None))
 lieder={}
-def key(t,a): return norm(t)[:18]+'|'+norm(a)[:6]
+def key(t,a): return norm(t)[:18]+'|'+re.sub(r'^the ','',norm(a))[:6]
 for r in nr1:
     k=key(r['titel'],r['interpret'])
     lieder[k]=dict(titel=r['titel'],interpret=r['interpret'],de_link=r['titel_link'],interpret_link=r['interpret_link'],autor=r['autor'],nr1_ab=r['erst_nr1'],wochen_nr1=r['wochen_nr1'],laeufe=r['laeufe'],jahrescharts=[])

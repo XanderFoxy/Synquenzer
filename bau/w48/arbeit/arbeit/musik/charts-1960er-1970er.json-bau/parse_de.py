@@ -21,18 +21,19 @@ for y in range(1960, 1980):
             zeilen.append(dict(listjahr=y, ein=f['Chartein'], aus=f['Chartaus'], insges=f.get('Insges', ''), titel=clean(ti),
                                titel_link=(links(ti) or [None])[0], interpret=clean(ip), interpret_links=links(ip), weitere=[],
                                autor=clean(f.get('Autor', '')), info=clean(f.get('Info', ''))))
-        i = w.find('Jahreshitparade')
+    i = w.find('Jahreshitparade')
+    if '{{Jahreshitparaden Zeile' in w[i:]:
         for z in re.findall(r'\{\{Jahreshitparaden Zeile(.*?)\}\}\s*(?=\{\{Jahreshitparaden|\}\}|$)', w[i:], re.S):
             f = dict((k.strip(), v.strip()) for k, v in re.findall(r'\|\s*(\w+)\s*=([^\n]*)', z))
             if 'Position' in f:
                 jahrliste.setdefault(y, []).append(dict(pos=int(f['Position']), titel=clean(f.get('Single', '')), titel_link=(links(f.get('Single', '')) or [None])[0],
                                                         interpret=clean(f.get('InterpretS', '')), autor=clean(f.get('Autor', ''))))
-    else:
+    if '{{Nummer-eins-Hits Zeile' not in w:
         # Aufzählungsformat 1960-1971
         a = w.find('Singles'); b = w.find('| width="50%" |', w.find('|width="50%"|') + 20 if '|width="50%"|' in w else a + 50)
         teil = w[a:]
         # Singles-Spalte endet beim zweiten Spaltenbeginn
-        m2 = [m.start() for m in re.finditer(r'\n\|\s*width="50%"\s*\|', teil)]
+        m2 = [m.start() for m in re.finditer(r'\n\|\s*width="\d+%"\s*\|', teil)]
         if len(m2) >= 2: teil = teil[:m2[1]]
         else:
             e = teil.find('\n|}\n\n=='); e2 = teil.find('== Jahreshitparade')
@@ -63,10 +64,11 @@ for y in range(1960, 1980):
                 zeilen.append(dict(listjahr=y, ein=ein.isoformat(), aus=aus.isoformat(), insges=ins.group(1) if ins else '', dauer=dauer.group(1) if dauer else '',
                                    titel=clean(tis[0]), titel_link=(links(tis[0]) or [None])[0], titel_alle=[clean(x) for x in tis],
                                    interpret=ips[0], interpret_links=links(ip_raw.split("'''/'''")[0].split("''' / '''")[0]), weitere=ips[1:], autor='', info=''))
+    if '{{Jahreshitparaden Zeile' not in w[i:]:
         i = w.find('== Jahreshitparade')
         for pos, line in enumerate([l for l in w[i:].split('\n') if l.startswith('# ')], start=1):
             if pos > 10: break
-            mm = re.match(r"#\s*'''(.*?)'''\s*(?:–|:|-)\s*''(.*?)''\s*$", line.strip())
+            mm = re.match(r"#\s*(?:''')?(.*?)(?:''')?\s*(?:–|:|-)\s*''(.*?)''\s*$", line.strip())
             if mm:
                 jahrliste.setdefault(y, []).append(dict(pos=pos, titel=clean(mm.group(2)), titel_link=(links(mm.group(2)) or [None])[0], interpret=clean(mm.group(1)), autor=''))
             else:

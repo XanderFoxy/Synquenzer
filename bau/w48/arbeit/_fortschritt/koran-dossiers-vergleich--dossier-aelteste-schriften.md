@@ -18,3 +18,5 @@ siehe arbeit_aelteste/plan.md
 - Nächster: teil_c.py (15 Koran, 16 Tahrif, 17 Himmlische Urschrift, 18 Letzte Offenbarung, 19 Bilanz + 7 Tabellen + Thesen + Korrekturen), dann bau.py, URL-Prüfung (nur wikipedia erreichbar)
 - teil_c.py (Abschnitte 15–19) geschrieben, lauffähig (19 Abschnitte).
 - Nächster: teil_d.py (Tabellen, Thesen, Korrekturen), bau.py
+- teil_d.py + bau.py geschrieben; JSON erzeugt: religion/v2/dossiers-neu/aelteste_schriften.json
+- Nächster: Prüfung (JSON-Schema wie andere Dossiers, Verse gültig, Wikipedia-URLs per curl, Fakten-Gegenlese)
