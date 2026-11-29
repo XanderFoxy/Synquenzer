@@ -25,7 +25,7 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
     const breit = async (wo) => { const w = await p.evaluate(() => [document.documentElement.scrollWidth, innerWidth]); if (w[0] > w[1] + 1) throw new Error('waagrechter Überlauf ' + wo + ' ' + w); };
     await schritt('Start lädt, 13 Kniffe des Kapitels', async () => {
       await p.goto(URL0); await p.waitForSelector('.top'); const n = await p.locator('.raster .top').count(); if (n !== 13) throw new Error('nur ' + n); await breit('Start');
-      await p.screenshot({ path: path.join(BILD, tag + '-1-start.png') });
+      await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-1-start.png') });
     }, log);
     await schritt('Tippflächen ≥ 44 px (Kopf, Reiter)', async () => {
       const klein = await p.evaluate(() => [...document.querySelectorAll('.kopf a, .kopf button, .reiter a')].map(e => { const r = e.getBoundingClientRect(); return [e.textContent.trim().slice(0, 20), Math.round(r.width), Math.round(r.height)]; }).filter(x => x[1] < 44 || x[2] < 44));
@@ -33,12 +33,12 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
     }, log);
     await schritt('Kapitel öffnen (Register-Liste: Küche)', async () => {
       await p.locator('.kapliste .kap').first().tap(); await p.waitForSelector('.kapkopf'); await p.waitForSelector('.ut .zeile'); await breit('Kapitel');
-      await p.screenshot({ path: path.join(BILD, tag + '-2-kapitel.png') });
+      await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-2-kapitel.png') });
     }, log);
     await schritt('Karte öffnen, „Warum“ aufklappen', async () => {
       await p.locator('.ut .zeile').nth(1).tap(); await p.waitForSelector('.k-kopf h1');
       await p.locator('details.warum summary').tap(); if (!(await p.locator('details.warum[open]').count())) throw new Error('nicht offen');
-      await breit('Karte'); await p.screenshot({ path: path.join(BILD, tag + '-3-karte.png'), fullPage: false });
+      await breit('Karte'); await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-3-karte.png'), fullPage: false });
     }, log);
     await schritt('Merken und Merkliste', async () => {
       await p.locator('.merk').tap(); await p.waitForFunction(() => document.querySelector('.merk').getAttribute('aria-pressed') === 'true');
@@ -47,10 +47,10 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
     await schritt('Suche „Espresso“ findet den Latte-Kniff (k01)', async () => {
       await p.goto(URL0 + '#/suche'); await p.waitForSelector('#suchfeld'); await p.locator('#suchfeld').fill('Espresso');
       await p.waitForSelector('#treffer a[href*="/k01"]', { timeout: 4000 }); await breit('Suche');
-      await p.screenshot({ path: path.join(BILD, tag + '-4-suche.png') });
+      await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-4-suche.png') });
       await p.locator('#treffer a[href*="/k01"]').first().tap(); await p.waitForSelector('.k-kopf h1');
       const t = await p.locator('.k-kopf h1').textContent(); if (!/Latte/.test(t)) throw new Error(t);
-      await p.waitForTimeout(300); await p.screenshot({ path: path.join(BILD, tag + '-5-latte.png') });
+      await p.waitForTimeout(300); await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-5-latte.png') });
     }, log);
     await schritt('Filter: 5 Minuten + ohne Einkauf + spart am meisten', async () => {
       await p.goto(URL0 + '#/suche'); await p.waitForSelector('#suchfeld'); await p.locator('#suchfeld').fill('');
@@ -61,10 +61,10 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
     }, log);
     await schritt('Finger-weg-Karte ohne Schritte', async () => {
       await p.goto(URL0 + '#/n/billiger/db07'); await p.waitForSelector('.fw-karte'); if (await p.locator('.schritte').count()) throw new Error('hat Schritte');
-      await p.screenshot({ path: path.join(BILD, tag + '-6-fingerweg.png') });
+      await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-6-fingerweg.png') });
     }, log);
     await schritt('Mythos-Karte mit Stempel', async () => {
-      await p.goto(URL0 + '#/n/zweck/z16'); await p.waitForSelector('.stempel'); await p.screenshot({ path: path.join(BILD, tag + '-7-mythos.png') });
+      await p.goto(URL0 + '#/n/zweck/z16'); await p.waitForSelector('.stempel'); await p.waitForTimeout(400); await p.screenshot({ path: path.join(BILD, tag + '-7-mythos.png') });
     }, log);
     await schritt('Kombinator (Aus dem, was da ist)', async () => {
       await p.goto(URL0 + '#/k/daheim'); await p.waitForSelector('#kbchips .chip');

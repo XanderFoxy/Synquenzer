@@ -137,7 +137,7 @@
   // ---------- Streifen-Blätterer: gemeinfreie Strips von Commons, immer nur einer geladen ----------
   var MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
   function streifenBild(b, i) {
-    var e = b.eintraege[i], name = (e[1] === 'G' ? 'Garfield' : 'Jon') + '_-_' + e[0] + '.png', pfad = e[2] + '/' + name;
+    var e = b.folge[i], name = (e[1] === 'G' ? 'Garfield' : 'Jon') + '_-_' + e[0] + '.png', pfad = e[2] + '/' + name;
     var d = e[0].split('-');
     return {
       titel: (e[1] === 'G' ? '„Garfield“' : '„Jon“') + ' vom ' + (+d[2]) + '. ' + MONATE[+d[1] - 1] + ' ' + d[0],
@@ -149,20 +149,20 @@
     };
   }
   function streifenHtml(b) {
-    var i = Math.max(0, Math.min(b.eintraege.length - 1, b.start || 0)), x = streifenBild(b, i);
+    var i = Math.max(0, Math.min(b.folge.length - 1, b.start || 0)), x = streifenBild(b, i);
     return '<div class="streifen-karte" data-streifen="' + esc(b.id) + '" data-i="' + i + '">' +
       '<figure class="bild streifen"><a class="bild-gross" href="' + esc(x.gross) + '" target="_blank" rel="noopener noreferrer" aria-label="Groß ansehen">' +
       '<img src="' + esc(x.src) + '" data-alt="' + esc(x.alt_src) + '" data-alt2="' + esc(x.alt2) + '" width="' + x.w + '" height="' + x.h + '" alt="' + esc(x.titel) + '" decoding="async" referrerpolicy="no-referrer"></a>' +
       '<div class="ersatz">' + sym('foto') + '<span>Bild lädt gerade nicht – <a href="' + esc(x.seite) + '" target="_blank" rel="noopener noreferrer">auf Commons ansehen</a></span></div>' +
       '<figcaption><b data-st>' + esc(x.titel) + '</b> · ' + esc(b.quelle_text) + ' · <a data-sc href="' + esc(x.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>' +
       '<div class="streifen-leiste"><button class="knopf-rund" data-act="streifen" data-r="-1" aria-label="Älterer Strip">' + sym('zurueck') + '</button>' +
-      '<span class="streifen-zahl" data-sz aria-live="polite">' + (i + 1) + ' von ' + b.eintraege.length + '</span>' +
+      '<span class="streifen-zahl" data-sz aria-live="polite">' + (i + 1) + ' von ' + b.folge.length + '</span>' +
       '<button class="knopf" data-act="streifen" data-r="0">' + sym('mischen') + 'Zufall</button>' +
       '<button class="knopf-rund" data-act="streifen" data-r="1" aria-label="Neuerer Strip">' + sym('weiter') + '</button></div></div>';
   }
   function streifenZeige(box, i) {
     var b = ctx.bloecke && ctx.bloecke[box.dataset.streifen]; if (!b) return;
-    var n = b.eintraege.length; i = (i + n) % n;
+    var n = b.folge.length; i = (i + n) % n;
     var x = streifenBild(b, i), fig = $('figure', box), img = $('img', box);
     box.dataset.i = i; fig.classList.remove('kaputt');
     delete img.dataset.versucht; delete img.dataset.versucht2;
@@ -617,6 +617,8 @@
             var lb = {}; (k.filter || []).forEach(function (f) { lb[f[0]] = f[2] || f[1]; });
             eintrag(L, b, e.id, e.t, [tt, e.n].concat(e.f.map(function (x) { return lb[x] || x; })).filter(Boolean).join(' · '));
           });
+          else if (k.typ === 'strip') eintrag(L, b, k.id, k.titel || 'Strip des Tages', [k.ueber, k.text, k.hinweis].filter(Boolean).join(' · '));
+          else if (k.typ === 'streifen') eintrag(L, b, k.id, k.titel, [k.intro, k.quelle_text].filter(Boolean).join(' · '));
           else if (k.tage) k.tage.forEach(function (t) { eintrag(L, b, t.id, t.titel, [t.text].concat(t.zeilen.map(function (z) { return z.uhr + ' ' + z.was; })).filter(Boolean).join(' · ')); });
           else if (k.serien) k.serien.forEach(function (s) {
             eintrag(L, b, s.id, s.titel, [s.original, s.jahre, s.genre, s.land, s.text, s.kult, s.de].concat(s.stream.map(function (x) { return x.d; }), s.kaufen.map(function (x) { return x.art; })).filter(Boolean).join(' · '));
@@ -763,8 +765,8 @@
     } else if (act === 'streifen') {
       var sbox = b.closest('[data-streifen]'), sb2 = ctx.bloecke && ctx.bloecke[sbox.dataset.streifen], r = +b.dataset.r, si = +sbox.dataset.i;
       if (sb2) {
-        var ni = r ? si + r : Math.floor(Math.random() * sb2.eintraege.length);
-        if (!r && sb2.eintraege.length > 1 && ni === si) ni = (ni + 1) % sb2.eintraege.length;
+        var ni = r ? si + r : Math.floor(Math.random() * sb2.folge.length);
+        if (!r && sb2.folge.length > 1 && ni === si) ni = (ni + 1) % sb2.folge.length;
         streifenZeige(sbox, ni);
       }
     } else if (act === 'zufallsstrip') {

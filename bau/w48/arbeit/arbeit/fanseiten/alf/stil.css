@@ -185,7 +185,7 @@ details.quellen a{display:inline-block;padding:4px 0;overflow-wrap:anywhere}
 .mehrbild .bild{margin:0;border-radius:0}
 .bild.kaputt .ersatz{gap:6px;padding:12px;text-align:center;font-size:13px}
 .bild .ersatz span{display:block;max-width:30ch}
-.bild .ersatz a{color:var(--link)}
+.bild .ersatz a{color:var(--link);display:inline-flex;align-items:center;min-height:44px}
 /* Comic-Streifen: ganz zeigen, nie beschneiden */
 .bild.streifen img{height:auto;object-fit:contain;background:#fff}
 .bild.panel img{height:auto;max-height:340px;object-fit:contain;background:#fff}

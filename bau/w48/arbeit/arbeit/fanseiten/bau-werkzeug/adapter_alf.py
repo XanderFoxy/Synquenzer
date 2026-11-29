@@ -141,7 +141,8 @@ def baue(a, info):
     B = S.bereich('deutschland', 'Deutschland', 'Tommi Piper & „Null Problemo“', 'mikro')
     B.text(d['einleitung'])
     B.block('motiv', svg=motiv('mikrofon'), text='Eigene Zeichnung: Im Synchronstudio bekam ALF seine deutsche Stimme – samt dem Spruch, den es im Original so nicht gibt.')
-    B.karten([B.karte(None, x['text'], q=Q(x['quellen'])) for x in d['ausstrahlung']], titel='Im ZDF')
+    ZDF_TITEL = ['Wann und wie oft lief ALF?', 'Nie deutsch synchronisiert', 'Geteilt und gekürzt']
+    B.karten([B.karte(ZDF_TITEL[i] if i < len(ZDF_TITEL) else None, x['text'], q=Q(x['quellen'])) for i, x in enumerate(d['ausstrahlung'])], titel='Im ZDF')
     tp = d['tommi_piper']
     B.block('punkte', titel='Tommi Piper – die deutsche Stimme', intro=tp['kurz'], punkte=tp['punkte'], q=S.q(Q(tp['quellen'])),
             bilder=bilder('deutschland', 'tommi_piper'))

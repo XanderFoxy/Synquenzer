@@ -84,7 +84,7 @@ def baue(roh, info):
     B.block('strip', q=S.q(st['strip']['quelle']), **sk)
     B.text(st['jon_text'], titel='Garfield, wie ihn kaum jemand kennt', q=st['jon_quellen'])
     sf = st['streifen']
-    B.block('streifen', titel=sf['titel'], intro=sf['intro'], quelle_text=sf['quelle_text'], eintraege=sf['eintraege'],
+    B.block('streifen', titel=sf['titel'], intro=sf['intro'], quelle_text=sf['quelle_text'], folge=sf['eintraege'],
             q=S.q(sf['liste_quelle']))
     B.block('bilder', titel='Garfield in der echten Welt', bilder=bilder_fuer('strips:welt'))
     B.block('links', titel='Die Figuren offiziell ansehen', links=[{'t': x['titel'], 'u': x['url']} for x in st['figurenseiten']])

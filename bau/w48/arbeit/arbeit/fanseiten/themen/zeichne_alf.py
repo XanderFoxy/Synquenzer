@@ -140,7 +140,7 @@ def buehne():
            '<path d="M300 132 Q262 150 236 176 T164 214" fill="none" stroke="#FFE7C2" stroke-width="2.2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".55"/>'
            + planet_melmac(318, 118, 34, 'h') +
            schrift('MELMAC', 318 - breite('MELMAC', 9) / 2, 172, 9, '#F3B27A', 1.7, cls='melmac-schrift') +
-           raumschiff(196, 196, .62, 32, 'h') + haus('h') + '</svg>')
+           raumschiff(200, 192, .9, 32, 'h') + haus('h') + '</svg>')
     rahmen = '<div class="tv-rahmen" aria-hidden="true"></div><div class="tv-knoepfe" aria-hidden="true"><i></i><i></i><b></b></div>'
     return svg + rahmen
 
@@ -206,7 +206,8 @@ def mikrofon():
             '<path d="M120 146 V112" stroke="#9C8BB8" stroke-width="5"/><ellipse cx="120" cy="148" rx="26" ry="5" fill="#120D22"/>'
             '<path d="M104 112 Q120 120 136 112" stroke="#9C8BB8" stroke-width="4" fill="none"/>'
             '<rect x="104" y="40" width="32" height="64" rx="16" fill="#D9C7A8"/><path d="M106 56 H134 M106 66 H134 M106 76 H134 M106 86 H134" stroke="#A99472" stroke-width="2"/>'
-            '<circle cx="164" cy="66" r="22" fill="#17122B" opacity=".6" stroke="#9C8BB8" stroke-width="2"/><path d="M150 52 L178 80 M178 52 L150 80" stroke="#4A3868" stroke-width="1"/>'
+            '<path d="M140 66 H142" stroke="#9C8BB8" stroke-width="3"/><circle cx="164" cy="66" r="22" fill="#17122B" opacity=".55" stroke="#9C8BB8" stroke-width="2.4"/>'
+            '<path d="M150 56 H178 M146 64 H182 M146 72 H182 M150 80 H178 M156 46 V86 M164 44 V88 M172 46 V86" stroke="#4A3868" stroke-width="1"/>'
             # Schallwellen
             '<g class="wellen" fill="none" stroke="#7FD1C1" stroke-linecap="round" stroke-width="3"><path d="M196 52 Q206 66 196 80"/><path d="M208 44 Q224 66 208 88" opacity=".7"/>'
             '<path d="M220 36 Q242 66 220 96" opacity=".45"/></g>'
@@ -216,8 +217,9 @@ def mikrofon():
             '<g transform="translate(270 112) rotate(-6)"><rect x="-34" y="-12" width="68" height="44" rx="3" fill="#F7EFE4"/>'
             '<path d="M-26 0 H26 M-26 8 H18 M-26 16 H24 M-26 24 H10" stroke="#C4B6A6" stroke-width="2"/></g>'
             # Sprechblase
-            '<path d="M232 14 H352 Q358 14 358 20 V54 Q358 60 352 60 H262 L246 74 L250 60 H232 Q226 60 226 54 V20 Q226 14 232 14Z" fill="#F09A55"/>'
-            + schrift('NULL PROBLEMO!', 236, 31, 11, '#1B1209', 1.9, 2.6) + '</svg>')
+            '<path d="M238 8 H348 Q356 8 356 16 V64 Q356 72 348 72 H270 L252 86 L256 72 H238 Q230 72 230 64 V16 Q230 8 238 8Z" fill="#F09A55"/>'
+            + schrift('NULL', 293 - breite('NULL', 13, 2.6) / 2, 18, 13, '#1B1209', 2.2, 2.6)
+            + schrift('PROBLEMO!', 293 - breite('PROBLEMO!', 13, 2.6) / 2, 44, 13, '#1B1209', 2.2, 2.6) + '</svg>')
 
 def truemmer():
     W, H = 360, 170
