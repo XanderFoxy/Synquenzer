@@ -63,3 +63,4 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - Fast-Food-Nachbau wf_bd4fd2e0-e78 (neue App arbeit/fastfood/app → push/fastfood/, Projekt fastfood-nachgebaut direkt; Marke nur beschreibend, keine Logos/Produktfotos, eigene SVG-Zeichnungen).
 - 06:20 ALF-Kopfbild kompakt wf_8b4078af-4cc (beide Motive behalten, Kopf ≤30 % Höhe) → danach nur alf/ nach push (rm+tar), commit, auto-deploy alf-lexikon prüfen.
 - Werkzeug: bash scratchpad/deploy-sicher.sh <projekt> <commit> (im Hintergrund) – Cloudflare-Autodeploy ist unzuverlässig (viele übersprungene Einträge/Rate-Limit), daher nach jedem Push für direkte Projekte laufen lassen. 06:25 Weihnachtszeit 5 gepusht 4686b2b4 + Übersicht 60af3052.
+- 06:33 Hit-Archiv 1.0 gepusht a522977b, Projekt hit-archiv (destination_dir hits) angelegt, deploy-sicher läuft (ba2ooy70t), Übersicht 287572d4. Hit-Archiv 2 (wf_c7943a15-ff0) baut jetzt weiter in arbeit/musik/hits → danach erneut push/hits (rm+tar).

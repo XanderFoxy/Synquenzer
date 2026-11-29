@@ -694,7 +694,7 @@ def register_bauen(Q, themen_obj):
     reg = Q / 'register'
     tt = {k: kurztitel(o['titel']) for k, o in themen_obj.items()}
     # 1. Volltext der Themen: [key, anker, titel, text] – anker '' = ganzes Thema, abN, tabN, sek-…
-    th = []
+    th, thx = [], []
     for key, o in themen_obj.items():
         th.append([key, '', o['titel'], o.get('kurz', '')])
         for i, a in enumerate(o['abschnitte']):
@@ -708,9 +708,8 @@ def register_bauen(Q, themen_obj):
         if o.get('diskussion'):
             th.append([key, 'sek-diskussion', 'Für Diskussionen: Einwand und Antwort',
                        ' '.join(' '.join([d['titel'], d.get('frage', ''), d['einwand'], d['antwort']]) for d in o['diskussion'])])
-        if o['thesen']:
-            th.append([key, 'sek-thesen', 'Geprüfte Thesen',
-                       ' '.join((x['these'] + ' ' + x.get('bewertung', '')).strip() for x in o['thesen'])])
+        for x in o['thesen']:      # Feld „these“: Wortlaut der These (die Privatsphäre-Prüfung kennt das Feld)
+            thx.append({'k': key, 'these': x['these'], 'b': x.get('bewertung', '')})
     # 2. Stichwörter (Index A–Z): Ziele prüfen, Titel immer frisch aus dem Dossier
     sw = []
     p = reg / 'stichwortindex.json'
@@ -730,7 +729,7 @@ def register_bauen(Q, themen_obj):
         sw.sort(key=lambda x: sortier_wort(x[0]))
     else:
         warn('register/stichwortindex.json fehlt – kein Index A–Z')
-    schreib(AUS / 'suche-themen.json', {'t': th, 'tt': tt, 'sw': sw})
+    schreib(AUS / 'suche-themen.json', {'t': th, 'th': thx, 'tt': tt, 'sw': sw})
     ab = {k: [a['titel'] for a in o['abschnitte']] for k, o in themen_obj.items() if o['art'] == 'dossier'}
     schreib(AUS / 'stichworte.json', {'w': sw, 'ab': ab, 'tt': tt})
     # 3. Überschneidungen und Entdeckungen

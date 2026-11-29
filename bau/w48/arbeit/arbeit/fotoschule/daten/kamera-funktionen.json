@@ -2,27 +2,27 @@
   "meta": {
     "titel": "Profi-Funktionen der Handykamera – wo man sie findet",
     "stand": "2026-11-29",
-    "geltung_ios": "iOS 26 (laeuft laut Apple ab iPhone 11 und iPhone SE 2. Generation); Hinweise auch fuer iPhone-Modelle ab etwa 2020 (SE 2, 12er-Reihe und neuer).",
-    "geltung_android": "Android allgemein. Menues und Namen unterscheiden sich je nach Hersteller und Version stark; die Wege sind typische Beispiele, keine Garantie.",
-    "menuenamen": "Deutsche Menuebezeichnungen sind sinngemaess wiedergegeben; auf dem Geraet kann der Wortlaut leicht abweichen.",
-    "quellenlage": "Die Apple-Handbuchseiten waren im Bau-Container nicht direkt abrufbar (Netzsperre); Angaben stammen aus Suchtreffern der genannten Seiten und Fachwissen. Eintraege mit \"pruefen\": true vor Veroeffentlichung am Geraet oder auf der Quellseite gegenpruefen.",
-    "ui_hinweis": "Geraete- und App-Namen nur im Info-/Quellenbereich zeigen, sachlich und ohne Werbung. In der Hauptoberflaeche neutral formulieren (z. B. 'Belichtung sperren').",
+    "geltung_ios": "iOS 26 (läuft laut Apple ab iPhone 11 und iPhone SE 2. Generation); Hinweise auch für iPhone-Modelle ab etwa 2020 (SE 2, 12er-Reihe und neuer).",
+    "geltung_android": "Android allgemein. Menüs und Namen unterscheiden sich je nach Hersteller und Version stark; die Wege sind typische Beispiele, keine Garantie.",
+    "menuenamen": "Deutsche Menübezeichnungen sind sinngemäß wiedergegeben; auf dem Gerät kann der Wortlaut leicht abweichen.",
+    "quellenlage": "Die Apple-Handbuchseiten waren im Bau-Container nicht direkt abrufbar (Netzsperre); Angaben stammen aus Suchtreffern der genannten Seiten und Fachwissen. Einträge mit \"pruefen\": true vor Veröffentlichung am Gerät oder auf der Quellseite gegenprüfen.",
+    "ui_hinweis": "Geräte- und App-Namen nur im Info-/Quellenbereich zeigen, sachlich und ohne Werbung. In der Hauptoberfläche neutral formulieren (z. B. 'Belichtung sperren').",
     "felder": {
       "id": "eindeutige Kennung",
       "name": "Funktion",
       "wozu": "Nutzen in einem Satz",
       "wo": "Weg zur Funktion",
-      "modelle": "auf welchen Geraeten",
+      "modelle": "auf welchen Geräten",
       "profi_tipp": "kurzer Praxis-Tipp",
       "lektion_id": "passende Lektion (siehe aufgaben.json meta.lektionen)",
       "quellen": "Liste von URLs",
-      "pruefen": "true = Angabe unsicher, vor Veroeffentlichung pruefen"
+      "pruefen": "trü = Angabe unsicher, vor Veröffentlichung prüfen"
     }
   },
   "ios": {
     "bedienung_ios26": {
-      "kurz": "Die Kamera zeigt in iOS 26 nur noch Foto und Video im Vordergrund. Weitere Modi (Portraet, Pano, Zeitlupe usw.) erreicht man weiter durch seitliches Wischen. Wischt man im Fotomodus ueber dem Ausloeser nach oben (oder tippt auf die obere Leiste), erscheinen grosse Knoepfe fuer Blitz, Live, Timer, Belichtung, Stile, Format und Nachtmodus.",
-      "aeltere_ios": "Bis iOS 18 oeffnet der kleine Pfeil oben in der Mitte (oder Wischen nach oben ueber dem Modusband) dieselbe Steuerleiste.",
+      "kurz": "Die Kamera zeigt in iOS 26 nur noch Foto und Video im Vordergrund. Weitere Modi (Porträt, Pano, Zeitlupe usw.) erreicht man weiter durch seitliches Wischen. Wischt man im Fotomodus über dem Auslöser nach oben (oder tippt auf die obere Leiste), erscheinen grosse Knöpfe für Blitz, Live, Timer, Belichtung, Stile, Format und Nachtmodus.",
+      "aeltere_ios": "Bis iOS 18 öffnet der kleine Pfeil oben in der Mitte (oder Wischen nach oben über dem Modusband) dieselbe Steuerleiste.",
       "quellen": [
         "https://9to5mac.com/2025/06/09/ios-26-dramatically-overhauls-the-camera-interface/",
         "https://www.macrumors.com/guide/ios-26-camera-app/",
@@ -39,16 +39,18 @@
         "modelle": "alle iPhones",
         "profi_tipp": "Auf den wichtigsten hellen Bereich tippen, nicht auf den dunklen Hintergrund – so brennen Lichter seltener aus.",
         "lektion_id": "l02-fokus-belichtung",
-        "quellen": ["https://support.apple.com/guide/iphone/iph3dc593597/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph3dc593597/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-ae-af-sperre",
         "name": "Belichtung und Fokus sperren (AE/AF-Sperre)",
-        "wozu": "Haelt Schaerfe und Helligkeit fest, auch wenn man den Bildausschnitt danach veraendert oder sich etwas durchs Bild bewegt.",
+        "wozu": "Hält Schärfe und Helligkeit fest, auch wenn man den Bildausschnitt danach verändert oder sich etwas durchs Bild bewegt.",
         "wo": "Im Sucher auf das Motiv tippen und halten, bis oben 'AE/AF-Sperre' erscheint. Einmal irgendwo tippen hebt die Sperre auf.",
         "modelle": "alle iPhones",
-        "profi_tipp": "Erst sperren, dann neu ausrichten (z. B. Motiv aus der Mitte schieben). Fokus und Belichtung lassen sich in der eingebauten Kamera nicht getrennt sperren – das koennen nur Zusatz-Apps.",
+        "profi_tipp": "Erst sperren, dann neu ausrichten (z. B. Motiv aus der Mitte schieben). Fokus und Belichtung lassen sich in der eingebauten Kamera nicht getrennt sperren – das können nur Zusatz-Apps.",
         "lektion_id": "l02-fokus-belichtung",
         "quellen": [
           "https://support.apple.com/guide/iphone/iph3dc593597/ios",
@@ -62,18 +64,20 @@
         "wozu": "Macht das Bild vor der Aufnahme heller oder dunkler.",
         "wo": "Nach dem Tippen auf das Motiv neben dem gelben Feld nach oben (heller) oder unten (dunkler) ziehen.",
         "modelle": "alle iPhones",
-        "profi_tipp": "Bei hellen Himmeln, Schnee oder Gegenlicht leicht nach unten ziehen. Lieber etwas dunkler als ausgebrannt – Schatten lassen sich spaeter besser retten als weisse Flaechen.",
+        "profi_tipp": "Bei hellen Himmeln, Schnee oder Gegenlicht leicht nach unten ziehen. Lieber etwas dunkler als ausgebrannt – Schatten lassen sich später besser retten als weisse Flächen.",
         "lektion_id": "l02-fokus-belichtung",
-        "quellen": ["https://support.apple.com/guide/iphone/iph3dc593597/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph3dc593597/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-belichtungskorrektur",
-        "name": "Belichtungskorrektur fuer die ganze Serie",
-        "wozu": "Setzt einen festen Helligkeitswert (etwa -2 bis +2 Blendenstufen), der fuer alle folgenden Fotos gilt.",
-        "wo": "iOS 26: im Fotomodus ueber dem Ausloeser nach oben wischen > Belichtung > Regler. Dauerhaft merken: Einstellungen > Kamera > Einstellungen beibehalten > Belichtungsanpassung.",
+        "name": "Belichtungskorrektur für die ganze Serie",
+        "wozu": "Setzt einen festen Helligkeitswert (etwa -2 bis +2 Blendenstufen), der für alle folgenden Fotos gilt.",
+        "wo": "iOS 26: im Fotomodus über dem Auslöser nach oben wischen > Belichtung > Regler. Dauerhaft merken: Einstellungen > Kamera > Einstellungen beibehalten > Belichtungsanpassung.",
         "modelle": "iPhone 11 und neuer (Steuerleiste mit Belichtung)",
-        "profi_tipp": "Fuer Serien bei gleichem Licht (z. B. Abendhimmel) einmal einstellen statt bei jedem Bild neu tippen.",
+        "profi_tipp": "Für Serien bei gleichem Licht (z. B. Abendhimmel) einmal einstellen statt bei jedem Bild neu tippen.",
         "lektion_id": "l02-fokus-belichtung",
         "quellen": [
           "https://9to5mac.com/2025/06/09/ios-26-dramatically-overhauls-the-camera-interface/",
@@ -84,12 +88,14 @@
       {
         "id": "ios-raster",
         "name": "Raster (Gitterlinien)",
-        "wozu": "Blendet Linien fuer Drittelregel und gerade Horizonte ein.",
+        "wozu": "Blendet Linien für Drittelregel und gerade Horizonte ein.",
         "wo": "Einstellungen > Kamera > Raster einschalten.",
         "modelle": "alle iPhones",
         "profi_tipp": "Horizont auf eine der waagerechten Linien legen, wichtige Punkte (Augen, Turmspitze) auf einen Kreuzungspunkt.",
         "lektion_id": "l04-komposition-grundlagen",
-        "quellen": ["https://support.apple.com/guide/iphone/iphb362b394e/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iphb362b394e/ios"
+        ],
         "pruefen": false
       },
       {
@@ -98,18 +104,20 @@
         "wozu": "Zeigt, ob das Telefon gerade gehalten wird; beim Blick senkrecht nach unten zeigt ein Fadenkreuz die Ausrichtung.",
         "wo": "Einstellungen > Kamera > Wasserwaage (seit iOS 17 eigener Schalter, vorher mit dem Raster gekoppelt).",
         "modelle": "iPhones mit iOS 17 oder neuer",
-        "profi_tipp": "Fuer Essen von oben und Flachlagen: erst die Kreuze zur Deckung bringen, dann ausloesen.",
+        "profi_tipp": "Für Essen von oben und Flachlagen: erst die Kreuze zur Deckung bringen, dann auslösen.",
         "lektion_id": "l04-komposition-grundlagen",
-        "quellen": ["https://support.apple.com/guide/iphone/iph3dc593597/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph3dc593597/ios"
+        ],
         "pruefen": true
       },
       {
         "id": "ios-raw",
         "name": "RAW-Format (Apple ProRAW)",
-        "wozu": "Speichert deutlich mehr Bildinformation fuer die Nachbearbeitung (Lichter, Schatten, Weissabgleich).",
-        "wo": "Einstellungen > Kamera > Formate > Apple ProRAW (ab iPhone 14 Pro: 'ProRAW & Aufloesungssteuerung'). Danach in der Kamera oben auf 'RAW' tippen.",
+        "wozu": "Speichert deutlich mehr Bildinformation für die Nachbearbeitung (Lichter, Schatten, Weissabgleich).",
+        "wo": "Einstellungen > Kamera > Formate > Apple ProRAW (ab iPhone 14 Pro: 'ProRAW & Auflösungssteuerung'). Danach in der Kamera oben auf 'RAW' tippen.",
         "modelle": "nur Pro-Modelle: iPhone 12 Pro / Pro Max und neuere Pro-Modelle (13 Pro, 14 Pro, 15 Pro, 16 Pro, 17 Pro je mit Max), ab iOS 14.3. 48 MP nur ab iPhone 14 Pro und nur mit der Hauptkamera bei 1x.",
-        "profi_tipp": "Laut Apple ca. 25 MB pro Bild bei 12 MP und ca. 75 MB bei 48 MP – nur fuer wichtige Motive einschalten. Ohne Pro-Modell koennen Zusatz-Apps oft RAW (DNG) aufnehmen.",
+        "profi_tipp": "Laut Apple ca. 25 MB pro Bild bei 12 MP und ca. 75 MB bei 48 MP – nur für wichtige Motive einschalten. Ohne Pro-Modell können Zusatz-Apps oft RAW (DNG) aufnehmen.",
         "lektion_id": "l12-pro-modus-raw",
         "quellen": [
           "https://support.apple.com/119916",
@@ -120,22 +128,24 @@
       },
       {
         "id": "ios-aufloesung-format",
-        "name": "Dateiformat und Aufloesung",
-        "wozu": "HEIF spart Platz bei gleicher Qualitaet; JPEG ist ueberall lesbar. Hohe Aufloesung (24/48 MP) erlaubt mehr Zuschnitt.",
-        "wo": "Einstellungen > Kamera > Formate: 'Hohe Effizienz' (HEIF) oder 'Maximale Kompatibilitaet' (JPEG); bei 48-MP-Modellen zusaetzlich Standard-Aufloesung und Aufloesungssteuerung.",
+        "name": "Dateiformat und Auflösung",
+        "wozu": "HEIF spart Platz bei gleicher Qualität; JPEG ist überall lesbar. Hohe Auflösung (24/48 MP) erlaubt mehr Zuschnitt.",
+        "wo": "Einstellungen > Kamera > Formate: 'Hohe Effizienz' (HEIF) oder 'Maximale Kompatibilität' (JPEG); bei 48-MP-Modellen zusätzlich Standard-Auflösung und Auflösungssteuerung.",
         "modelle": "alle iPhones; 48-MP-Optionen ab iPhone 14 Pro und iPhone 15",
-        "profi_tipp": "Fuer Ausdrucke und spaeteres Zuschneiden die hoechste Aufloesung im Hauptobjektiv nutzen.",
+        "profi_tipp": "Für Ausdrucke und späteres Zuschneiden die höchste Auflösung im Hauptobjektiv nutzen.",
         "lektion_id": "l01-kamera-kennen",
-        "quellen": ["https://support.apple.com/119916"],
+        "quellen": [
+          "https://support.apple.com/119916"
+        ],
         "pruefen": true
       },
       {
         "id": "ios-nachtmodus",
         "name": "Nachtmodus",
-        "wozu": "Nimmt bei wenig Licht mehrere Bilder ueber einige Sekunden auf und verrechnet sie zu einem hellen, rauscharmen Foto.",
-        "wo": "Schaltet sich automatisch ein (Mond-Symbol wird gelb). Auf das Symbol tippen, um die Dauer zu aendern oder den Modus auszuschalten.",
-        "modelle": "iPhone 11 und neuer (nicht iPhone SE). Nachtmodus fuer Selfies laut aktueller Apple-Liste ab iPhone 14 (aeltere Handbuecher nennen iPhone 12).",
-        "profi_tipp": "Telefon auflegen oder aufs Stativ stellen – erkennt das iPhone, dass es ruhig steht, bietet es laengere Zeiten an (bei aelteren Pro-Modellen bis 30 s berichtet).",
+        "wozu": "Nimmt bei wenig Licht mehrere Bilder über einige Sekunden auf und verrechnet sie zu einem hellen, rauscharmen Foto.",
+        "wo": "Schaltet sich automatisch ein (Mond-Symbol wird gelb). Auf das Symbol tippen, um die Dauer zu ändern oder den Modus auszuschalten.",
+        "modelle": "iPhone 11 und neuer (nicht iPhone SE). Nachtmodus für Selfies laut aktueller Apple-Liste ab iPhone 14 (ältere Handbücher nennen iPhone 12).",
+        "profi_tipp": "Telefon auflegen oder aufs Stativ stellen – erkennt das iPhone, dass es ruhig steht, bietet es längere Zeiten an (bei älteren Pro-Modellen bis 30 s berichtet).",
         "lektion_id": "l09-nacht-wenig-licht",
         "quellen": [
           "https://support.apple.com/102519",
@@ -147,21 +157,23 @@
       {
         "id": "ios-makro",
         "name": "Makro (Nahaufnahme ab ca. 2 cm)",
-        "wozu": "Sehr nahe, scharfe Aufnahmen von Blueten, Insekten, Strukturen.",
+        "wozu": "Sehr nahe, scharfe Aufnahmen von Blüten, Insekten, Strukturen.",
         "wo": "Einfach nah ans Motiv gehen – die Kamera wechselt selbst aufs Ultraweitwinkel (Blumen-Symbol erscheint). Ein-/Ausschalten: Einstellungen > Kamera > Makro-Steuerung, dann Blumen-Symbol im Sucher.",
         "modelle": "iPhone 13 Pro und neuere Pro-Modelle; ausserdem Modelle mit Autofokus-Ultraweitwinkel wie iPhone 16 und 16 Plus. Einzelkamera-Modelle ohne Ultraweitwinkel haben kein Makro.",
-        "profi_tipp": "Ohne Makro-Modus: einen Schritt zurueck und mit 2x fotografieren, dann zuschneiden – oft schaerfer als zu nah mit 1x.",
+        "profi_tipp": "Ohne Makro-Modus: einen Schritt zurück und mit 2x fotografieren, dann zuschneiden – oft schärfer als zu nah mit 1x.",
         "lektion_id": "l11-makro-details",
-        "quellen": ["https://support.apple.com/guide/iphone/iphfaacf2eb0/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iphfaacf2eb0/26/ios"
+        ],
         "pruefen": true
       },
       {
         "id": "ios-fotografische-stile",
         "name": "Fotografische Stile",
-        "wozu": "Legt einen eigenen Grundlook fest (Ton, Farbe/Waerme), der Hauttoene schont – anders als ein Filter, der das ganze Bild gleich veraendert.",
-        "wo": "iOS 26: im Fotomodus nach oben wischen > Stile. Neueste Generation: Stil und Staerke lassen sich auch nachtraeglich in der Fotos-App aendern.",
-        "modelle": "iPhone 13 und neuer sowie iPhone SE 3. Generation; die neueste Stil-Generation (nachtraeglich aenderbar) ab iPhone 16 bzw. laut Apple-Liste auch iPhone 17 und iPhone Air.",
-        "profi_tipp": "Einen dezenten Stil waehlen und dabei bleiben – das gibt allen Fotos einer Serie denselben Charakter.",
+        "wozu": "Legt einen eigenen Grundlook fest (Ton, Farbe/Wärme), der Hauttöne schont – anders als ein Filter, der das ganze Bild gleich verändert.",
+        "wo": "iOS 26: im Fotomodus nach oben wischen > Stile. Neueste Generation: Stil und Stärke lassen sich auch nachträglich in der Fotos-App ändern.",
+        "modelle": "iPhone 13 und neuer sowie iPhone SE 3. Generation; die neueste Stil-Generation (nachträglich änderbar) ab iPhone 16 bzw. laut Apple-Liste auch iPhone 17 und iPhone Air.",
+        "profi_tipp": "Einen dezenten Stil wählen und dabei bleiben – das gibt allen Fotos einer Serie denselben Charakter.",
         "lektion_id": "l13-bearbeitung",
         "quellen": [
           "https://support.apple.com/guide/iphone/iph629d2cd37/26/ios",
@@ -174,40 +186,46 @@
         "id": "ios-frontkamera-spiegeln",
         "name": "Frontkamera spiegeln",
         "wozu": "Speichert Selfies so, wie man sich im Sucher sieht (spiegelverkehrt), statt seitenrichtig.",
-        "wo": "Einstellungen > Kamera > Frontkamera spiegeln (bei aelteren Modellen 'Frontfotos spiegeln').",
+        "wo": "Einstellungen > Kamera > Frontkamera spiegeln (bei älteren Modellen 'Frontfotos spiegeln').",
         "modelle": "iPhone XS/XR und neuer",
-        "profi_tipp": "Fuer Schrift im Bild (Schilder, T-Shirt) ausschalten, sonst steht sie spiegelverkehrt.",
+        "profi_tipp": "Für Schrift im Bild (Schilder, T-Shirt) ausschalten, sonst steht sie spiegelverkehrt.",
         "lektion_id": "l08-portraet",
-        "quellen": ["https://support.apple.com/guide/iphone/iph1b88429a6/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph1b88429a6/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-serienbild",
         "name": "Serienbild per Wischen",
-        "wozu": "Viele Bilder pro Sekunde – fuer Sport, Tiere, Kinder, Spruenge.",
-        "wo": "Ausloeser nach links wischen und halten; der Zaehler zeigt die Anzahl. Loslassen beendet die Serie. In der Fotos-App: Serie oeffnen > Auswaehlen > beste Bilder behalten.",
-        "modelle": "iPhone XS/XR und neuer (aeltere: Ausloeser gedrueckt halten)",
-        "profi_tipp": "Kurz vor dem Hoehepunkt starten und danach gnadenlos aussortieren – nur das eine beste Bild behalten.",
+        "wozu": "Viele Bilder pro Sekunde – für Sport, Tiere, Kinder, Sprünge.",
+        "wo": "Auslöser nach links wischen und halten; der Zähler zeigt die Anzahl. Loslassen beendet die Serie. In der Fotos-App: Serie öffnen > Auswählen > beste Bilder behalten.",
+        "modelle": "iPhone XS/XR und neuer (ältere: Auslöser gedrückt halten)",
+        "profi_tipp": "Kurz vor dem Höhepunkt starten und danach gnadenlos aussortieren – nur das eine beste Bild behalten.",
         "lektion_id": "l10-bewegung",
-        "quellen": ["https://support.apple.com/guide/iphone/ipha42c55cd0/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/ipha42c55cd0/26/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-lautstaerketaste",
-        "name": "Lautstaerketaste als Ausloeser",
-        "wozu": "Ausloesen ohne den Bildschirm zu beruehren – ruhiger, besonders quer gehalten.",
-        "wo": "In der Kamera eine Lautstaerketaste druecken = Foto; gedrueckt halten = Video (QuickTake). Serienbild mit 'Lauter': Einstellungen > Kamera > Lauter-Taste fuer Serienbilder.",
+        "name": "Lautstärketaste als Auslöser",
+        "wozu": "Auslösen ohne den Bildschirm zu berühren – ruhiger, besonders quer gehalten.",
+        "wo": "In der Kamera eine Lautstärketaste drücken = Foto; gedrückt halten = Video (QuickTake). Serienbild mit 'Lauter': Einstellungen > Kamera > Lauter-Taste für Serienbilder.",
         "modelle": "alle iPhones (Foto); QuickTake und Serienbild per Taste ab iPhone XS/XR",
-        "profi_tipp": "Telefon quer mit beiden Haenden halten, Ellbogen an den Koerper, ausatmen, Taste sanft druecken.",
+        "profi_tipp": "Telefon quer mit beiden Händen halten, Ellbogen an den Körper, ausatmen, Taste sanft drücken.",
         "lektion_id": "l01-kamera-kennen",
-        "quellen": ["https://support.apple.com/guide/iphone/ipha42c55cd0/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/ipha42c55cd0/26/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-kamerasteuerung",
         "name": "Kamerasteuerung (seitliche Taste)",
-        "wozu": "Kamera oeffnen, ausloesen und mit leichtem Druck plus Wischen Belichtung, Zoom, Tiefe oder Stil regeln.",
-        "wo": "Klick = Kamera oeffnen/ausloesen; leichter Druck = Regler; doppelter leichter Druck = Regler waehlen. AE/AF-Sperre ueber die Taste: Einstellungen > Kamera > Kamerasteuerung > Fokus und Belichtung sperren (ab iOS 18.2), dann leicht druecken und halten.",
+        "wozu": "Kamera öffnen, auslösen und mit leichtem Druck plus Wischen Belichtung, Zoom, Tiefe oder Stil regeln.",
+        "wo": "Klick = Kamera öffnen/auslösen; leichter Druck = Regler; doppelter leichter Druck = Regler wählen. AE/AF-Sperre über die Taste: Einstellungen > Kamera > Kamerasteuerung > Fokus und Belichtung sperren (ab iOS 18.2), dann leicht drücken und halten.",
         "modelle": "iPhone 16 und 17 Modelle mit Kamerasteuerung (nicht iPhone 16e)",
         "profi_tipp": "Belichtung als Standard-Regler legen: so bleibt der Daumen am Motiv und das Bild wird nicht verwackelt.",
         "lektion_id": "l02-fokus-belichtung",
@@ -220,76 +238,88 @@
       {
         "id": "ios-objektive-zoom",
         "name": "Echte Objektive statt Digitalzoom",
-        "wozu": "Die festen Stufen (z. B. 0,5x, 1x, 2x, 3x/4x/5x je nach Modell) liefern die beste Qualitaet; dazwischen und darueber wird nur vergroessert.",
-        "wo": "Die Zahlenknoepfe ueber dem Ausloeser antippen; Wischen auf den Knoepfen oeffnet das stufenlose Zoomrad.",
+        "wozu": "Die festen Stufen (z. B. 0,5x, 1x, 2x, 3x/4x/5x je nach Modell) liefern die beste Qualität; dazwischen und darüber wird nur vergrößert.",
+        "wo": "Die Zahlenknöpfe über dem Auslöser antippen; Wischen auf den Knöpfen öffnet das stufenlose Zoomrad.",
         "modelle": "alle iPhones mit mehreren Kameras; 2x aus dem 48-MP-Sensor ab iPhone 14 Pro bzw. iPhone 15",
-        "profi_tipp": "Lieber naeher herangehen als zoomen. Fuer Portraets 2x oder mehr: Gesichter wirken natuerlicher als mit 0,5x oder 1x aus der Naehe.",
+        "profi_tipp": "Lieber näher herangehen als zoomen. Für Porträts 2x oder mehr: Gesichter wirken natürlicher als mit 0,5x oder 1x aus der Nähe.",
         "lektion_id": "l07-brennweite",
-        "quellen": ["https://support.apple.com/guide/iphone/iph263472f78/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph263472f78/26/ios"
+        ],
         "pruefen": true
       },
       {
         "id": "ios-portraet",
-        "name": "Portraetmodus mit Tiefensteuerung",
-        "wozu": "Unscharfer Hintergrund; die Staerke der Unschaerfe (Blendenwert) laesst sich nachtraeglich aendern.",
-        "wo": "Zum Modus 'Portraet' wischen; in der Fotos-App > Bearbeiten > Blendenwert (f) anpassen. Ab iPhone 15 wird Tiefe bei erkannten Personen/Tieren oft auch im Fotomodus mitgespeichert.",
-        "modelle": "Portraetmodus je nach Modell; nachtraegliche Tiefensteuerung ab iPhone XS/XR",
-        "profi_tipp": "Abstand zum Hintergrund vergroessern wirkt natuerlicher als die Unschaerfe maximal aufzudrehen. Ränder an Haaren und Brillen kontrollieren.",
+        "name": "Porträtmodus mit Tiefensteuerung",
+        "wozu": "Unscharfer Hintergrund; die Stärke der Unschärfe (Blendenwert) lässt sich nachträglich ändern.",
+        "wo": "Zum Modus 'Porträt' wischen; in der Fotos-App > Bearbeiten > Blendenwert (f) anpassen. Ab iPhone 15 wird Tiefe bei erkannten Personen/Tieren oft auch im Fotomodus mitgespeichert.",
+        "modelle": "Porträtmodus je nach Modell; nachträgliche Tiefensteuerung ab iPhone XS/XR",
+        "profi_tipp": "Abstand zum Hintergrund vergrößern wirkt natürlicher als die Unschärfe maximal aufzudrehen. Ränder an Haaren und Brillen kontrollieren.",
         "lektion_id": "l08-portraet",
-        "quellen": ["https://support.apple.com/guide/iphone/iph263472f78/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph263472f78/26/ios"
+        ],
         "pruefen": true
       },
       {
         "id": "ios-live-langzeit",
         "name": "Live Photo als Langzeitbelichtung",
         "wozu": "Macht aus einem Live Photo ein Bild mit weich fliessendem Wasser oder Lichtspuren – ohne Filter.",
-        "wo": "Live einschalten (gelbes Kreis-Symbol), Telefon ruhig halten oder auflegen, fotografieren. In der Fotos-App das Bild oeffnen, oben auf 'Live' tippen > Langzeitbelichtung.",
+        "wo": "Live einschalten (gelbes Kreis-Symbol), Telefon ruhig halten oder auflegen, fotografieren. In der Fotos-App das Bild öffnen, oben auf 'Live' tippen > Langzeitbelichtung.",
         "modelle": "alle iPhones mit Live Photos",
         "profi_tipp": "Funktioniert nur, wenn alles Feste im Bild still steht – Stativ oder Mauer als Auflage nutzen.",
         "lektion_id": "l10-bewegung",
-        "quellen": ["https://support.apple.com/guide/iphone/iph263472f78/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph263472f78/26/ios"
+        ],
         "pruefen": true
       },
       {
         "id": "ios-panorama",
         "name": "Panorama",
-        "wozu": "Sehr breite Landschaften oder hohe Gebaeude (hochkant geschwenkt) in einem Bild.",
-        "wo": "Zum Modus 'Pano' wischen, Ausloeser tippen und das Telefon gleichmaessig dem Pfeil entlang auf der Mittellinie fuehren.",
+        "wozu": "Sehr breite Landschaften oder hohe Gebäude (hochkant geschwenkt) in einem Bild.",
+        "wo": "Zum Modus 'Pano' wischen, Auslöser tippen und das Telefon gleichmäßig dem Pfeil entlang auf der Mittellinie führen.",
         "modelle": "alle iPhones",
-        "profi_tipp": "Aus der Hand um das Telefon drehen, nicht um den eigenen Koerper; Belichtung vorher auf den hellsten Teil sperren.",
+        "profi_tipp": "Aus der Hand um das Telefon drehen, nicht um den eigenen Körper; Belichtung vorher auf den hellsten Teil sperren.",
         "lektion_id": "l06-perspektive",
-        "quellen": ["https://support.apple.com/guide/iphone/iph263472f78/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph263472f78/26/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-timer",
-        "name": "Selbstausloeser",
-        "wozu": "Verwacklungsfrei vom Stativ ausloesen oder selbst mit aufs Bild.",
-        "wo": "iOS 26: im Fotomodus nach oben wischen > Timer > Zeit waehlen.",
+        "name": "Selbstauslöser",
+        "wozu": "Verwacklungsfrei vom Stativ auslösen oder selbst mit aufs Bild.",
+        "wo": "iOS 26: im Fotomodus nach oben wischen > Timer > Zeit wählen.",
         "modelle": "alle iPhones",
-        "profi_tipp": "Auch ohne Gruppenfoto nuetzlich: auf Stativ verhindert der Timer das Wackeln durch den Fingerdruck.",
+        "profi_tipp": "Auch ohne Gruppenfoto nützlich: auf Stativ verhindert der Timer das Wackeln durch den Fingerdruck.",
         "lektion_id": "l09-nacht-wenig-licht",
-        "quellen": ["https://9to5mac.com/2025/06/09/ios-26-dramatically-overhauls-the-camera-interface/"],
+        "quellen": [
+          "https://9to5mac.com/2025/06/09/ios-26-dramatically-overhauls-the-camera-interface/"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-einstellungen-beibehalten",
         "name": "Einstellungen beibehalten",
-        "wozu": "Merkt sich Modus, Belichtungskorrektur, Stil, Nachtmodus, RAW usw. beim naechsten Oeffnen der Kamera.",
+        "wozu": "Merkt sich Modus, Belichtungskorrektur, Stil, Nachtmodus, RAW usw. beim nächsten Öffnen der Kamera.",
         "wo": "Einstellungen > Kamera > Einstellungen beibehalten.",
         "modelle": "alle iPhones (Umfang je nach Modell)",
-        "profi_tipp": "'Belichtungsanpassung' beibehalten nur, wenn man daran denkt – sonst ist das naechste Foto ungewollt zu dunkel.",
+        "profi_tipp": "'Belichtungsanpassung' beibehalten nur, wenn man daran denkt – sonst ist das nächste Foto ungewollt zu dunkel.",
         "lektion_id": "l01-kamera-kennen",
-        "quellen": ["https://support.apple.com/guide/iphone/iph3dc593597/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph3dc593597/ios"
+        ],
         "pruefen": false
       },
       {
         "id": "ios-fernausloeser-kopfhoerer",
-        "name": "Fernausloeser mit Ohrhoerern oder Uhr",
-        "wozu": "Ausloesen aus Entfernung ohne Zubehoerkauf.",
-        "wo": "iOS 26: unterstuetzte Ohrhoerer: Einstellungen > [Ohrhoerer] > Kamerasteuerung > 'Einmal druecken' oder 'Druecken und halten', dann am Stiel druecken. Smartwatch: App 'Kamera-Fernbedienung' (Standard: 3-s-Timer, Reichweite ca. 10 m).",
+        "name": "Fernauslöser mit Ohrhörern oder Uhr",
+        "wozu": "Auslösen aus Entfernung ohne Zubehörkauf.",
+        "wo": "iOS 26: unterstützte Ohrhörer: Einstellungen > [Ohrhörer] > Kamerasteuerung > 'Einmal drücken' oder 'Drücken und halten', dann am Stiel drücken. Smartwatch: App 'Kamera-Fernbedienung' (Standard: 3-s-Timer, Reichweite ca. 10 m).",
         "modelle": "iOS 26 mit AirPods 4, AirPods Pro 2/3 bzw. AirPods Max 2 (Liste laut Apple-Handbuch); Uhr-Fernbedienung mit gekoppelter Apple Watch",
-        "profi_tipp": "Kabelkopfhoerer mit Lautstaerketasten loesen in der Kamera-App meist ebenfalls aus (Erfahrungswert, nicht im Handbuch belegt).",
+        "profi_tipp": "Kabelkopfhörer mit Lautstärketasten lösen in der Kamera-App meist ebenfalls aus (Erfahrungswert, nicht im Handbuch belegt).",
         "lektion_id": "l09-nacht-wenig-licht",
         "quellen": [
           "https://support.apple.com/guide/airpods/dev8e2a2ba2e",
@@ -300,26 +330,28 @@
       {
         "id": "ios-aktionstaste",
         "name": "Aktionstaste als Kamera-Taste",
-        "wozu": "Kamera direkt in einem bestimmten Modus oeffnen (z. B. Foto, Portraet, Selfie).",
+        "wozu": "Kamera direkt in einem bestimmten Modus öffnen (z. B. Foto, Porträt, Selfie).",
         "wo": "Einstellungen > Aktionstaste > Kamera.",
         "modelle": "iPhone 15 Pro und neuer, iPhone 16 und neuer",
         "profi_tipp": "Auf den meistgenutzten Modus legen – schneller als jede Wischgeste.",
         "lektion_id": "l01-kamera-kennen",
-        "quellen": ["https://support.apple.com/guide/iphone/iph263472f78/26/ios"],
+        "quellen": [
+          "https://support.apple.com/guide/iphone/iph263472f78/26/ios"
+        ],
         "pruefen": true
       }
     ]
   },
   "android": {
-    "hinweis": "Android-Kameras unterscheiden sich je Hersteller. Die meisten aktuellen Mittel- und Oberklasse-Geraete haben einen Pro- oder Manuell-Modus. RAW (DNG) ist eine optionale Faehigkeit der Kamera-Schnittstelle und haengt vom Geraet ab.",
+    "hinweis": "Android-Kameras unterscheiden sich je Hersteller. Die meisten aktuellen Mittel- und Oberklasse-Geräte haben einen Pro- oder Manuell-Modus. RAW (DNG) ist eine optionale Fähigkeit der Kamera-Schnittstelle und hängt vom Gerät ab.",
     "funktionen": [
       {
         "id": "and-pro-modus",
         "name": "Pro-Modus / Manuell-Modus",
         "wozu": "ISO, Verschlusszeit, Weissabgleich, Fokus und Belichtungskorrektur selbst einstellen.",
         "wo": "Kamera-App > Modi oder 'Mehr' > 'Pro' bzw. 'Manuell' (bei vielen Herstellern). Bei manchen Pixel-Pro-Modellen: Einstellungen-Symbol > Reiter 'Pro' sowie Regler-Symbol unten rechts (Pro-Steuerung).",
-        "modelle": "viele Android-Geraete; Pixel-Pro-Steuerung ab Pixel 8 Pro (Pro-Modelle)",
-        "profi_tipp": "Immer nur einen Wert aendern und die anderen auf Automatik lassen – so lernt man, was jeder Regler bewirkt.",
+        "modelle": "viele Android-Geräte; Pixel-Pro-Steuerung ab Pixel 8 Pro (Pro-Modelle)",
+        "profi_tipp": "Immer nur einen Wert ändern und die anderen auf Automatik lassen – so lernt man, was jeder Regler bewirkt.",
         "lektion_id": "l12-pro-modus-raw",
         "quellen": [
           "https://www.samsung.com/uk/support/mobile-devices/what-are-the-different-camera-modes-and-how-do-i-use-them",
@@ -331,32 +363,36 @@
       {
         "id": "and-iso",
         "name": "ISO (Lichtempfindlichkeit)",
-        "wozu": "Hoeherer ISO-Wert hellt auf, bringt aber Bildrauschen.",
+        "wozu": "Höherer ISO-Wert hellt auf, bringt aber Bildrauschen.",
         "wo": "Pro-Modus > ISO",
-        "modelle": "Geraete mit Pro-Modus",
-        "profi_tipp": "So niedrig wie moeglich (oft 50–100 bei Tageslicht). Wird es zu dunkel, zuerst laengere Zeit mit Stativ, erst dann ISO hoch.",
+        "modelle": "Geräte mit Pro-Modus",
+        "profi_tipp": "So niedrig wie möglich (oft 50–100 bei Tageslicht). Wird es zu dunkel, zuerst längere Zeit mit Stativ, erst dann ISO hoch.",
         "lektion_id": "l12-pro-modus-raw",
-        "quellen": ["https://www.samsung.com/ae/support/mobile-devices/how-to-use-the-cameras-pro-mode-on-samsung-galaxy-phones"],
+        "quellen": [
+          "https://www.samsung.com/ae/support/mobile-devices/how-to-use-the-cameras-pro-mode-on-samsung-galaxy-phones"
+        ],
         "pruefen": false
       },
       {
         "id": "and-verschlusszeit",
         "name": "Verschlusszeit",
-        "wozu": "Kurze Zeit friert Bewegung ein, lange Zeit laesst Wasser fliessen und Lichter ziehen – und hellt auf.",
+        "wozu": "Kurze Zeit friert Bewegung ein, lange Zeit lässt Wasser fliessen und Lichter ziehen – und hellt auf.",
         "wo": "Pro-Modus > S, Zeit oder Verschluss",
-        "modelle": "Geraete mit Pro-Modus",
-        "profi_tipp": "Aus der Hand nicht laenger als etwa 1/30 s; fuer Sport 1/500 s oder kuerzer. Laut Samsung kann bei manuell gesetzter Zeit die ISO nicht auf Automatik und die Belichtungskorrektur nicht geaendert werden.",
+        "modelle": "Geräte mit Pro-Modus",
+        "profi_tipp": "Aus der Hand nicht länger als etwa 1/30 s; für Sport 1/500 s oder kürzer. Laut Samsung kann bei manuell gesetzter Zeit die ISO nicht auf Automatik und die Belichtungskorrektur nicht geändert werden.",
         "lektion_id": "l10-bewegung",
-        "quellen": ["https://www.samsung.com/ae/support/mobile-devices/how-to-use-the-cameras-pro-mode-on-samsung-galaxy-phones"],
+        "quellen": [
+          "https://www.samsung.com/ae/support/mobile-devices/how-to-use-the-cameras-pro-mode-on-samsung-galaxy-phones"
+        ],
         "pruefen": false
       },
       {
         "id": "and-weissabgleich",
         "name": "Weissabgleich (Kelvin)",
-        "wozu": "Stellt die Farbtemperatur ein, damit Weiss weiss wirkt – oder bewusst waermer/kuehler.",
-        "wo": "Pro-Modus > WB (Werte in Kelvin, z. B. 2500–10000 K). Auf manchen Pixel-Geraeten: Regler links nach Tippen in den Sucher (Schnellzugriff in den Einstellungen aktivieren).",
-        "modelle": "Geraete mit Pro-Modus; Farbtemperatur-Regler auf vielen Pixel-Geraeten",
-        "profi_tipp": "Gemischtes Licht (Lampe + Fenster) vermeiden oder auf die Hauptlichtquelle abstimmen. Fuer Sonnenuntergang nicht neutralisieren – die Waerme ist das Motiv.",
+        "wozu": "Stellt die Farbtemperatur ein, damit Weiss weiss wirkt – oder bewusst wärmer/kühler.",
+        "wo": "Pro-Modus > WB (Werte in Kelvin, z. B. 2500–10000 K). Auf manchen Pixel-Geräten: Regler links nach Tippen in den Sucher (Schnellzugriff in den Einstellungen aktivieren).",
+        "modelle": "Geräte mit Pro-Modus; Farbtemperatur-Regler auf vielen Pixel-Geräten",
+        "profi_tipp": "Gemischtes Licht (Lampe + Fenster) vermeiden oder auf die Hauptlichtquelle abstimmen. Für Sonnenuntergang nicht neutralisieren – die Wärme ist das Motiv.",
         "lektion_id": "l03-licht-lesen",
         "quellen": [
           "https://www.samsung.com/uk/support/mobile-devices/what-are-the-different-camera-modes-and-how-do-i-use-them",
@@ -368,20 +404,22 @@
         "id": "and-manueller-fokus",
         "name": "Manueller Fokus",
         "wozu": "Scharf stellen, wo der Autofokus versagt (durch Glas, Zaun, Makro, Nacht).",
-        "wo": "Pro-Modus > Fokus/MF: Regler Richtung Blume (nah) oder Berg (fern) ziehen; 'Manuell' antippen schaltet zurueck auf Autofokus. Manche Geraete zeigen Fokus-Hervorhebung (farbige Kanten).",
-        "modelle": "Geraete mit Pro-Modus",
-        "profi_tipp": "Ins Bild hineinzoomen (Vorschau-Lupe), dann fein drehen, bis die Kanten am kraeftigsten sind.",
+        "wo": "Pro-Modus > Fokus/MF: Regler Richtung Blume (nah) oder Berg (fern) ziehen; 'Manuell' antippen schaltet zurück auf Autofokus. Manche Geräte zeigen Fokus-Hervorhebung (farbige Kanten).",
+        "modelle": "Geräte mit Pro-Modus",
+        "profi_tipp": "Ins Bild hineinzoomen (Vorschau-Lupe), dann fein drehen, bis die Kanten am kräftigsten sind.",
         "lektion_id": "l11-makro-details",
-        "quellen": ["https://www.samsung.com/ae/support/mobile-devices/how-to-use-the-cameras-pro-mode-on-samsung-galaxy-phones"],
+        "quellen": [
+          "https://www.samsung.com/ae/support/mobile-devices/how-to-use-the-cameras-pro-mode-on-samsung-galaxy-phones"
+        ],
         "pruefen": false
       },
       {
         "id": "and-raw",
         "name": "RAW (DNG) speichern",
         "wozu": "Mehr Spielraum bei der Bearbeitung von Lichtern, Schatten und Farben.",
-        "wo": "Pixel: Kamera > Einstellungen > Weitere Einstellungen > Erweitert > RAW/JPEG-Steuerung, dann im Fotomodus 'RAW + JPEG'. Andere Hersteller: meist in den Pro-Modus-Einstellungen ('RAW-Kopien speichern' o. ae.).",
-        "modelle": "nur Geraete, deren Kamera die RAW-Faehigkeit meldet",
-        "profi_tipp": "RAW-Dateien sehen ungeschaerft und flau aus – das ist normal; erst die Bearbeitung macht sie stark.",
+        "wo": "Pixel: Kamera > Einstellungen > Weitere Einstellungen > Erweitert > RAW/JPEG-Steuerung, dann im Fotomodus 'RAW + JPEG'. Andere Hersteller: meist in den Pro-Modus-Einstellungen ('RAW-Kopien speichern' o. ä.).",
+        "modelle": "nur Geräte, deren Kamera die RAW-Fähigkeit meldet",
+        "profi_tipp": "RAW-Dateien sehen ungeschärft und flau aus – das ist normal; erst die Bearbeitung macht sie stark.",
         "lektion_id": "l12-pro-modus-raw",
         "quellen": [
           "https://support.google.com/pixelcamera/answer/9940184",
@@ -393,7 +431,7 @@
       {
         "id": "and-ae-af-sperre",
         "name": "Belichtung und Fokus sperren",
-        "wozu": "Wie beim iPhone: Schaerfe und Helligkeit festhalten, dann neu ausrichten.",
+        "wozu": "Wie beim iPhone: Schärfe und Helligkeit festhalten, dann neu ausrichten.",
         "wo": "Bei vielen Kamera-Apps auf das Motiv tippen und halten, bis 'AE/AF-Sperre' oder ein Schloss erscheint.",
         "modelle": "je nach Hersteller",
         "profi_tipp": "Ist keine Sperre vorhanden, hilft der Pro-Modus oder eine Zusatz-App mit getrennter Belichtungs- und Fokussperre.",
@@ -404,12 +442,14 @@
       {
         "id": "and-helligkeit-schatten",
         "name": "Helligkeits- und Schatten-Regler",
-        "wozu": "Bildhelligkeit und Schattentiefe getrennt einstellen – ideal fuer Gegenlicht und Silhouetten.",
+        "wozu": "Bildhelligkeit und Schattentiefe getrennt einstellen – ideal für Gegenlicht und Silhouetten.",
         "wo": "Pixel: in den Sucher tippen, Regler rechts (Schnellzugriff-Regler in den Kamera-Einstellungen aktivieren). Bei anderen Herstellern meist nur ein Sonnen-Regler.",
-        "modelle": "Pixel-Geraete (ab Pixel-Kamera-Version 9.7 wieder im Sucher), sonst unterschiedlich",
-        "profi_tipp": "Fuer Silhouetten vor dem Sonnenuntergang: Schatten ganz herunter, Helligkeit leicht herunter.",
+        "modelle": "Pixel-Geräte (ab Pixel-Kamera-Version 9.7 wieder im Sucher), sonst unterschiedlich",
+        "profi_tipp": "Für Silhouetten vor dem Sonnenuntergang: Schatten ganz herunter, Helligkeit leicht herunter.",
         "lektion_id": "l03-licht-lesen",
-        "quellen": ["https://www.digitalcameraworld.com/news/take-photos-with-a-google-pixel-youll-soon-be-able-to-adjust-camera-settings-faster"],
+        "quellen": [
+          "https://www.digitalcameraworld.com/news/take-photos-with-a-google-pixel-youll-soon-be-able-to-adjust-camera-settings-faster"
+        ],
         "pruefen": true
       },
       {
@@ -425,11 +465,11 @@
       },
       {
         "id": "and-lautstaerketaste",
-        "name": "Lautstaerketaste als Ausloeser",
-        "wozu": "Ruhiger ausloesen ohne Bildschirmtipp.",
-        "wo": "Kamera > Einstellungen > Aufnahmemethoden oder 'Lautstaerketasten-Aktion' > Foto aufnehmen (Alternativen oft Zoom oder Lautstaerke).",
+        "name": "Lautstärketaste als Auslöser",
+        "wozu": "Ruhiger auslösen ohne Bildschirmtipp.",
+        "wo": "Kamera > Einstellungen > Aufnahmemethoden oder 'Lautstärketasten-Aktion' > Foto aufnehmen (Alternativen oft Zoom oder Lautstärke).",
         "modelle": "die meisten Android-Kameras",
-        "profi_tipp": "Weitere Ausloeser je nach Geraet: Handflaechen-Geste, Sprachbefehl, Timer.",
+        "profi_tipp": "Weitere Auslöser je nach Gerät: Handflächen-Geste, Sprachbefehl, Timer.",
         "lektion_id": "l01-kamera-kennen",
         "quellen": [],
         "pruefen": true
@@ -437,8 +477,8 @@
       {
         "id": "and-serienbild",
         "name": "Serienbild",
-        "wozu": "Schnelle Folgen fuer Bewegung.",
-        "wo": "Je nach Hersteller: Ausloeser zum Bildschirmrand wischen oder gedrueckt halten (manchmal ist Halten stattdessen Video – in den Einstellungen festlegbar).",
+        "wozu": "Schnelle Folgen für Bewegung.",
+        "wo": "Je nach Hersteller: Auslöser zum Bildschirmrand wischen oder gedrückt halten (manchmal ist Halten stattdessen Video – in den Einstellungen festlegbar).",
         "modelle": "je nach Hersteller",
         "profi_tipp": "Danach sofort aussortieren, sonst ist der Speicher voll.",
         "lektion_id": "l10-bewegung",
@@ -448,10 +488,10 @@
       {
         "id": "and-nachtmodus",
         "name": "Nachtmodus",
-        "wozu": "Mehrbild-Aufnahme fuer helle, rauscharme Nachtfotos; bei manchen Geraeten mit Stativ sogar Sternenhimmel.",
-        "wo": "Kamera > Modus 'Nacht' (Name je nach Hersteller); bei manchen Geraeten automatisch vorgeschlagen.",
-        "modelle": "die meisten aktuellen Android-Geraete",
-        "profi_tipp": "Waehrend der Aufnahme nicht bewegen und erst nach dem Ende-Signal absetzen.",
+        "wozu": "Mehrbild-Aufnahme für helle, rauscharme Nachtfotos; bei manchen Geräten mit Stativ sogar Sternenhimmel.",
+        "wo": "Kamera > Modus 'Nacht' (Name je nach Hersteller); bei manchen Geräten automatisch vorgeschlagen.",
+        "modelle": "die meisten aktuellen Android-Geräte",
+        "profi_tipp": "Während der Aufnahme nicht bewegen und erst nach dem Ende-Signal absetzen.",
         "lektion_id": "l09-nacht-wenig-licht",
         "quellen": [],
         "pruefen": true
@@ -462,7 +502,7 @@
         "wozu": "Legt fest, ob Selfies wie in der Vorschau (gespiegelt) oder seitenrichtig gespeichert werden.",
         "wo": "Kamera > Einstellungen > z. B. 'Selfies wie in Vorschau speichern' (Name je nach Hersteller).",
         "modelle": "je nach Hersteller",
-        "profi_tipp": "Fuer Schrift im Bild auf seitenrichtig stellen.",
+        "profi_tipp": "Für Schrift im Bild auf seitenrichtig stellen.",
         "lektion_id": "l08-portraet",
         "quellen": [],
         "pruefen": true
@@ -470,14 +510,14 @@
     ]
   },
   "apps_kostenlos": {
-    "hinweis": "Nur kostenlose Apps, sachlich genannt, ohne Empfehlung einer Marke. Kostenpflichtige Kamera-Apps sind bewusst nicht aufgenommen. Bedingungen (Abo-Grenzen, Geraetelisten) aendern sich – vor dem Zeigen pruefen.",
+    "hinweis": "Nur kostenlose Apps, sachlich genannt, ohne Empfehlung einer Marke. Kostenpflichtige Kamera-Apps sind bewusst nicht aufgenommen. Bedingungen (Abo-Grenzen, Gerätelisten) ändern sich – vor dem Zeigen prüfen.",
     "liste": [
       {
         "name": "Open Camera",
         "plattform": "Android",
         "kosten": "kostenlos, quelloffen (GPLv3), ohne Werbung",
-        "kann": "manuelle ISO, Verschlusszeit, Fokus (mit Fokus-Hilfe), Weissabgleich, Belichtungskorrektur, Serienbild, RAW (DNG) – sofern das Geraet es zulaesst",
-        "hinweis": "Fuer manuelle Werte und RAW in den Einstellungen die Kamera-Schnittstelle 'Camera2' waehlen.",
+        "kann": "manuelle ISO, Verschlusszeit, Fokus (mit Fokus-Hilfe), Weissabgleich, Belichtungskorrektur, Serienbild, RAW (DNG) – sofern das Gerät es zulässt",
+        "hinweis": "Für manuelle Werte und RAW in den Einstellungen die Kamera-Schnittstelle 'Camera2' wählen.",
         "quellen": [
           "https://opencamera.org.uk/",
           "https://sourceforge.net/projects/opencamera/",
@@ -490,15 +530,17 @@
         "plattform": "iOS und Android",
         "kosten": "kostenloser Download; einige Funktionen (z. B. Synchronisation) nur im Abo",
         "kann": "Pro-Modus mit manuellen Werten, Aufnahme als JPEG oder DNG",
-        "hinweis": "Welche Kamera-Funktionen im kostenlosen Umfang bleiben, aendert sich – aktuell pruefen.",
-        "quellen": ["https://helpx.adobe.com/lightroom-cc/using/capture-photos-mobile-ios.html"],
+        "hinweis": "Welche Kamera-Funktionen im kostenlosen Umfang bleiben, ändert sich – aktuell prüfen.",
+        "quellen": [
+          "https://helpx.adobe.com/lightroom-cc/using/capture-photos-mobile-ios.html"
+        ],
         "pruefen": true
       },
       {
         "name": "Project Indigo",
         "plattform": "iOS",
         "kosten": "kostenlos, ohne Konto (Versuchs-App eines Forschungslabors)",
-        "kann": "natuerlicher wirkende Mehrbild-Verrechnung, manuelle Steuerung, RAW (DNG)",
+        "kann": "natürlicher wirkende Mehrbild-Verrechnung, manuelle Steuerung, RAW (DNG)",
         "hinweis": "Laut App-Store ab iOS 18.5; laut Berichten iPhone 12 Pro und neuere Pro-Modelle sowie alle iPhones ab 14, empfohlen ab iPhone 15 Pro. Rechenintensiv.",
         "quellen": [
           "https://apps.apple.com/app/id6742591546",
@@ -509,10 +551,10 @@
       },
       {
         "name": "Blackmagic Camera",
-        "plattform": "iOS; Android nur fuer ausgewaehlte Geraete",
+        "plattform": "iOS; Android nur für ausgewählte Geräte",
         "kosten": "kostenlos",
         "kann": "vor allem Video: manuelle Verschlusszeit, ISO, Weissabgleich (2500–10000 K), Histogramm, Fokus-Hervorhebung",
-        "hinweis": "Eher Film-Werkzeug; fuer Fotos nur bedingt sinnvoll. iOS ab 16.6 laut Hersteller.",
+        "hinweis": "Eher Film-Werkzeug; für Fotos nur bedingt sinnvoll. iOS ab 16.6 laut Hersteller.",
         "quellen": [
           "https://www.blackmagicdesign.com/products/blackmagiccamera/techspecs",
           "https://apps.apple.com/app/id6449580241",
@@ -522,18 +564,20 @@
       },
       {
         "name": "Expert RAW",
-        "plattform": "Android (nur bestimmte Geraete eines Herstellers, Bezug ueber dessen eigenen App-Store)",
+        "plattform": "Android (nur bestimmte Geräte eines Herstellers, Bezug über dessen eigenen App-Store)",
         "kosten": "kostenlos",
-        "kann": "RAW mit Mehrbild-Verrechnung, manuelle Werte, je nach Geraet Mehrfachbelichtung und Astro-Modus",
-        "hinweis": "Geraeteliste je Region unterschiedlich; Herstellerkonto noetig.",
-        "quellen": ["https://www.samsung.com/uk/support/mobile-devices/professional-photography-with-galaxy-expert-raw-app/"],
+        "kann": "RAW mit Mehrbild-Verrechnung, manuelle Werte, je nach Gerät Mehrfachbelichtung und Astro-Modus",
+        "hinweis": "Geräteliste je Region unterschiedlich; Herstellerkonto nötig.",
+        "quellen": [
+          "https://www.samsung.com/uk/support/mobile-devices/professional-photography-with-galaxy-expert-raw-app/"
+        ],
         "pruefen": true
       }
     ]
   },
   "ehrlich_gesagt": [
-    "Die eingebaute iPhone-Kamera bietet keine manuelle ISO, Verschlusszeit oder Fokus-Einstellung – dafuer braucht es Zusatz-Apps.",
-    "Eine Web-App kann die Kamera-Einstellungen des Telefons nicht fernsteuern; sie kann nur erklaeren, wo man sie findet.",
+    "Die eingebaute iPhone-Kamera bietet keine manuelle ISO, Verschlusszeit oder Fokus-Einstellung – dafür braucht es Zusatz-Apps.",
+    "Eine Web-App kann die Kamera-Einstellungen des Telefons nicht fernsteuern; sie kann nur erklären, wo man sie findet.",
     "Mehr Megapixel oder RAW ersetzen kein gutes Licht und keinen guten Bildaufbau."
   ]
 }

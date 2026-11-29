@@ -1,0 +1,36 @@
+{
+"land": "Libyen", "iso2": "LY",
+"referenz": {
+ "name_des_gerichts": "Bazin (Gerstenteig mit Lamm-Eintopf)",
+ "schon_vorhanden": true,
+ "warum": "Bazin ist das eigenständigste traditionelle Gericht Libyens und wird dort als Nationalgericht bezeichnet. Ehrlich zum Streit: Die gängige Übersicht nennt für Libyen Couscous, das im ganzen Maghreb Nationalgericht ist (in dieser Sammlung bei Algerien und Marokko), und im Alltag sind Nudelgerichte wie Imbakbaka mindestens so verbreitet. Imbakbaka wird hier ergänzt.",
+ "quelle": ["Libyan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Libyan_cuisine", "National dish – Wikipedia (englisch), Eintrag Libya: couscous|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Imbakbaka (würzige Nudeln aus einem Topf)",
+  "original": "Makarūna imbakbaka (مكرونة مبكبكة); im Osten Makarūna jāriya",
+  "kurz": "Kurze Nudeln, direkt in einer scharfen, tomatigen Soße mit Lamm oder Huhn, Kichererbsen und libyschen Gewürzen gegart – das Lieblings-Alltagsessen Libyens.",
+  "herkunft": "Nudeln sind in Libyen seit der italienischen Kolonialzeit (1911–1943) ein Grundnahrungsmittel, wurden aber ganz libysch weiterentwickelt. Bei Imbakbaka garen die Nudeln nicht in Wasser, sondern direkt in der würzigen Soße aus Tomatenmark, Fleisch, Kichererbsen und der Gewürzmischung Bzaar, bis sie die Soße aufgesogen haben. Das Gericht ist in vielen Haushalten Alltagskost, besonders in den kälteren Monaten; im Osten des Landes heißt es oft Makaruna Jariya.",
+  "urrezept": "Fleisch wird mit Zwiebeln, Tomatenmark, Chili, Kurkuma und Bzaar angebraten und mit Wasser aufgegossen; wenn es weich ist, kommen Kichererbsen und kurze Nudeln wie Hörnchen oder Fadennudeln dazu und garen in der Soße, bis sie dick ist.",
+  "heute": "Häufig mit Hähnchen; viele Familien würzen mit Harissa oder getrockneter Minze nach.",
+  "echt_tipps": ["Die Nudeln roh in die Soße geben, nicht vorkochen", "Reichlich Tomatenmark und Chili – die Soße soll kräftig rot sein", "Zum Schluss nur noch wenig Flüssigkeit lassen, die Nudeln dicken nach", "Mit Zitrone und eingelegten Chilis servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Lamm- oder Hähnchenfleisch, in kleinen Stücken", "4|EL|Olivenöl", "1|Stück|Zwiebel, fein gehackt", "3|EL|Tomatenmark", "1|TL|Chiliflocken oder 1 TL Harissa", "1|TL|Kurkuma", "2|TL|Bzaar oder Baharat (Gewürzmischung)", "1|TL|Paprikapulver", "1.2|l|Wasser", "1|Dose|Kichererbsen (400 g), abgetropft", "400|g|kurze Nudeln (z. B. Hörnchen oder Ditalini)", "2|TL|Salz", "1|Stück|Zitrone"],
+  "portionen": 4,
+  "schritte": [
+   "Öl im Topf erhitzen, Fleisch und Zwiebel 6–8 Minuten anbraten.",
+   "Tomatenmark, Chili, Kurkuma, Bzaar, Paprika und Salz zugeben und 2 Minuten rösten.",
+   "Wasser zugießen und zugedeckt köcheln, bis das Fleisch weich ist (Huhn 20, Lamm 50 Minuten).",
+   "Kichererbsen und rohe Nudeln einrühren und bei mittlerer Hitze 12–15 Minuten garen, bis die Nudeln weich sind und die Soße fast aufgesogen ist; öfter umrühren, bei Bedarf Wasser nachgießen.",
+   "5 Minuten ruhen lassen und mit Zitronenspalten servieren."
+  ],
+  "zeit_min": 75, "schwierigkeit": "leicht",
+  "quellen": ["Libyan cuisine – Wikipedia (englisch), Imbakbaka|https://en.wikipedia.org/wiki/Libyan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Libyens kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
