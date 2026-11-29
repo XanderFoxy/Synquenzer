@@ -1,0 +1,2049 @@
+{
+ "bereich": "Küche und Getränke",
+ "stand": "Nov 2026",
+ "hinweis": "Preise sind Momentaufnahmen deutscher Händler (Stand Nov 2026) und schwanken je Laden und Region; geschätzte Werte sind im Feld kosten.hinweis als Schätzung markiert. beleg \"geprüft\" = Kernaussage mit Quelle abgeglichen; \"aus_wissen\" = allgemeines Fachwissen ohne eigene Quellenprüfung. beleg_hinweis nennt, welche Teile geschätzt sind. Die Texte sind eigene Formulierungen; Rezepte wurden nicht abgeschrieben. Bilder: nur Dateinamen von Wikimedia Commons mit Lizenz und Urheber – beim Einbinden Lizenz und Urheber nennen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true",
+  "beleg_hinweis": "optional",
+  "zeit.hinweis": "optional"
+ },
+ "zaehlung": {
+  "kniffe": 39,
+  "geprueft": 34,
+  "aus_wissen": 5,
+  "vorsicht": 10,
+  "finger_weg": 3,
+  "mythen": 6,
+  "mit_bild": 5
+ },
+ "kniffe": [
+  {
+   "id": "k01",
+   "unterthema": "kaffee",
+   "titel": "Café-Latte aus der Dose",
+   "ziel": "Cappuccino oder Latte macchiato wie im Café – zu Hause, ohne Espressomaschine.",
+   "ueblicher_weg": "Im Café kaufen (im Schnitt gut 3 € pro Tasse) oder eine teure Siebträger- oder Vollautomaten-Maschine anschaffen.",
+   "kniff": "Einen gehäuften Teelöffel löslichen Espresso in nur 30–40 ml heißem Wasser auflösen – das ergibt einen kleinen, starken Schuss. Darauf kommt heiße, aufgeschäumte Milch.",
+   "schritte": [
+    "1 gehäuften Teelöffel Instant-Espresso in die Tasse geben.",
+    "30–40 ml heißes, nicht mehr sprudelndes Wasser darauf und gut verrühren – wenig Wasser ist der ganze Trick.",
+    "150–200 ml Milch erhitzen und aufschäumen (siehe Schraubglas-Kniff).",
+    "Cappuccino: Milch und Schaum auf den Espresso. Latte macchiato: erst Milch ins hohe Glas, dann den Espresso langsam am Löffel entlang darübergießen."
+   ],
+   "warum": "Löslicher Kaffee ist echter Kaffee: Geröstete Bohnen werden aufgebrüht, der Extrakt wird eingedickt und dann gefrier- oder sprühgetrocknet. Löst man das Pulver in sehr wenig Wasser, entsteht wieder ein Konzentrat – ähnlich kräftig wie ein Espresso-Schuss. Im Milchgetränk schrumpft der Unterschied zum Café: Milchfett und Milcheiweiß dämpfen Bitterstoffe, der Milchzucker rundet ab, und man schmeckt vor allem „kräftiger Kaffee mit Milch“. Darum ist der Abstand beim Latte viel kleiner als beim puren Espresso.",
+   "kosten": {
+    "ueblich_eur": 3.5,
+    "kniff_eur": 0.35,
+    "hinweis": "Café: Erhebungen 2025/26 nennen im Schnitt 3,14–3,80 € pro Cappuccino. Kniff: Pulver ca. 0,13 € pro Tasse (100 g für 7,29 €, laut Händler ca. 55 Tassen; im Preisvergleich 6,99–11,49 €), dazu Milch für geschätzt ca. 0,20 €."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [
+    {
+     "was": "Löslicher Espresso (Instant-Espresso), 100 g",
+     "wo": "Supermarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=instant+espresso"
+    }
+   ],
+   "grenzen": "Pur getrunken schmeckt Instant-Espresso flacher als frisch gebrühter: Es fehlt die echte Crema und ein Teil der flüchtigen Aromen (bei der günstigeren Sprühtrocknung geht mehr verloren als bei der Gefriertrocknung). Wer Espresso schwarz trinkt, merkt das. Im Milchgetränk ist der Unterschied klein.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": {
+    "commons_datei": "Instant_coffee.jpg",
+    "lizenz": "CC BY-SA 2.5",
+    "urheber": "Editor at Large"
+   },
+   "quellen": [
+    {
+     "titel": "Rossmann: Nescafé Gold Typ Espresso 100 g (Preis, Tassenzahl)",
+     "url": "https://www.rossmann.de/de/lebensmittel-nescafe-gold-typ-espresso/p/7613036600996"
+    },
+    {
+     "titel": "heise Preisvergleich: Instant-Espresso 100 g",
+     "url": "https://preisvergleich.heise.de/nestl-nescafe-gold-espresso-loeskaffee-a3496723.html"
+    },
+    {
+     "titel": "Statista: Durchschnittliche Cappuccino-Preise",
+     "url": "https://de.statista.com/infografik/amp/23067/durchschnittliche-cappuccino-preise"
+    },
+    {
+     "titel": "Kaffee im Café: So groß sind die Preisunterschiede (Sept. 2026)",
+     "url": "https://ms-aktuell.de/welt/kaffeepreise-cafes-19-09-2026/"
+    },
+    {
+     "titel": "Coffeeness: Was ist Instantkaffee? (Herstellung, Instant-Espresso)",
+     "url": "https://www.coffeeness.de/instantkaffee/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Preise und Herstellung geprüft; dass Milch Bitterstoffe dämpft, ist allgemeines Küchenwissen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k02",
+   "unterthema": "kaffee",
+   "titel": "Cold Brew im Schraubglas",
+   "ziel": "Milden, runden Eiskaffee, wie ihn Cafés als Cold Brew verkaufen.",
+   "ueblicher_weg": "Cold Brew im Café oder in Flaschen kaufen – oder heißen Kaffee kochen und abkühlen lassen, der dann oft bitter und schal schmeckt.",
+   "kniff": "Grob gemahlenen Kaffee über Nacht in kaltem Wasser im Kühlschrank ziehen lassen und abseihen. Das ergibt ein Konzentrat, das man mit Wasser oder Milch auf Eis streckt.",
+   "schritte": [
+    "Ca. 60–80 g grob gemahlenen Kaffee in ein großes Schraubglas geben.",
+    "500 ml kaltes Leitungswasser dazu, umrühren, Deckel zu.",
+    "12–18 Stunden in den Kühlschrank stellen.",
+    "Durch einen Papier-Kaffeefilter oder ein feines Sieb abgießen.",
+    "Konzentrat etwa 1:1 mit Wasser oder Milch und Eiswürfeln mischen."
+   ],
+   "warum": "Kaltes Wasser löst die Stoffe aus dem Kaffee langsamer und anders als 90 °C heißes. Eine Studie (Rao & Fuller 2018) fand: Der pH-Wert von Cold Brew und heiß gebrühtem Kaffee ist fast gleich (4,85–5,13), aber heißer Kaffee enthält mehr titrierbare Säuren und mehr Antioxidantien. Weniger gelöste Säuren und herbe Stoffe – darum schmeckt Cold Brew runder und milder. Die lange Ziehzeit gleicht die langsame Extraktion aus.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Hängt vom Kaffeepreis ab. Pro Glas braucht man etwa 15–20 g Kaffeepulver – mehr als für eine Tasse Filterkaffee."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5,
+    "hinweis": "5 Minuten Arbeit, dazu 12–18 Stunden Ziehzeit im Kühlschrank."
+   },
+   "kaufen": [
+    {
+     "was": "Großes Schraubglas (ca. 1 Liter)",
+     "wo": "Supermarkt oder Drogerie",
+     "link": "https://www.amazon.de/s?k=schraubglas+1+liter"
+    },
+    {
+     "was": "Papier-Kaffeefilter",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kaffeefilter+papier"
+    }
+   ],
+   "grenzen": "Cold Brew ist nicht automatisch „magenschonend“: Laut der Studie ist der pH-Wert praktisch derselbe wie bei heißem Kaffee – nur die Menge an titrierbaren Säuren ist kleiner. Er enthält weniger Antioxidantien. Das Konzentrat gehört in den Kühlschrank und sollte innerhalb weniger Tage getrunken werden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Rao & Fuller (2018): Acidity and Antioxidant Activity of Cold Brew Coffee, Scientific Reports",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6207714"
+    },
+    {
+     "titel": "EurekAlert: Hot brew coffee has higher antioxidants than cold brew",
+     "url": "https://www.eurekalert.org/news-releases/644962"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Säure- und pH-Werte aus der Studie; Mengenverhältnis und Haltbarkeit sind übliche Küchenpraxis.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k03",
+   "unterthema": "kaffee",
+   "titel": "Milchschaum aus dem Schraubglas",
+   "ziel": "Fester Milchschaum für Cappuccino – ohne Milchaufschäumer.",
+   "ueblicher_weg": "Einen elektrischen Milchaufschäumer oder eine Maschine mit Dampfdüse kaufen.",
+   "kniff": "Kalte Milch im halbvollen Schraubglas 30–60 Sekunden kräftig schütteln, Deckel ab und 30 Sekunden in die Mikrowelle – der Schaum steigt nach oben und wird stabil.",
+   "schritte": [
+    "Kalte Milch in ein mikrowellengeeignetes Schraubglas füllen – höchstens bis zur Hälfte.",
+    "Deckel fest zu und 30–60 Sekunden kräftig schütteln, bis sich das Volumen etwa verdoppelt hat.",
+    "Deckel abnehmen (wichtig!) und das Glas ca. 30 Sekunden in die Mikrowelle stellen.",
+    "Mit Topflappen herausnehmen, erst die warme Milch, dann mit einem Löffel den Schaum auf den Kaffee geben."
+   ],
+   "warum": "Beim Schütteln wird Luft in die Milch geschlagen. Die Milcheiweiße lagern sich an der Oberfläche jedes Luftbläschens an und bilden eine dünne Haut. Die kurze Erwärmung festigt diese Eiweißhaut – der Schaum trennt sich von der Milch, steigt nach oben und hält länger. Zu heiß darf es nicht werden: Über etwa 65–70 °C fällt Schaum leichter zusammen und die Milch schmeckt gekocht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Kostet nichts extra, wenn ein Schraubglas und eine Mikrowelle da sind – man spart die Anschaffung eines Aufschäumers."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Schraubglas ohne Metallteile innen (mikrowellengeeignet)",
+     "wo": "Supermarkt oder Drogerie",
+     "link": "https://www.amazon.de/s?k=schraubglas"
+    }
+   ],
+   "grenzen": "Der Schaum ist gröber als aus einer Dampfdüse – für Latte-Art-Muster reicht er nicht. Pflanzendrinks mit wenig Eiweiß schäumen schlecht; dafür gibt es eigens angereicherte „Barista“-Sorten.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Den Deckel unbedingt vor der Mikrowelle abnehmen – sonst baut sich Druck auf, und Metallteile im Deckel können Funken schlagen. Nur mikrowellengeeignetes Glas verwenden. Das Glas wird heiß: mit Topflappen anfassen. Milch nicht kochen lassen, sie kann überschäumen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Milch aufschäumen ohne Aufschäumer",
+     "url": "https://utopia.de/ratgeber/milch-aufschaeumen-mit-stabmixer-ohne-aufschaeumer-und-andere-varianten"
+    },
+    {
+     "titel": "Zwilling Magazin: Milch aufschäumen – die Grundlagen",
+     "url": "https://www.zwilling.com/de/magazin/kuechengeraete-ratgeber/kitchen-appliances_milk-frother.html"
+    },
+    {
+     "titel": "Küchenfibel: Milchschaum in der Mikrowelle",
+     "url": "https://www.kuechenfibel.de/faq/wie-mache-ich-milchschaum-in-der-mikrowelle"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Ablauf und Temperaturgrenze aus den Quellen; die Eiweiß-Erklärung ist allgemeine Lebensmittelchemie.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k04",
+   "unterthema": "kaffee",
+   "titel": "Kaffee-Eiswürfel",
+   "ziel": "Eiskaffee, der nicht wässrig wird.",
+   "ueblicher_weg": "Kaffee über normale Eiswürfel gießen – das Eis schmilzt und verdünnt den Kaffee.",
+   "kniff": "Übrig gebliebenen Kaffee in der Eiswürfelform einfrieren und statt Wassereis verwenden.",
+   "schritte": [
+    "Abgekühlten Rest-Kaffee in eine Eiswürfelform gießen.",
+    "Abgedeckt einfrieren.",
+    "Für Eiskaffee die Kaffeewürfel ins Glas, kalte Milch oder kalten Kaffee darüber."
+   ],
+   "warum": "Eiswürfel kühlen vor allem dadurch, dass sie schmelzen: Um 1 g Eis zu schmelzen, braucht man etwa 334 Joule – so viel, wie man braucht, um 1 g Wasser um rund 80 °C zu erwärmen. Diese Wärme holt sich das Eis aus dem Getränk. Dabei entsteht aber Schmelzwasser, das verdünnt. Gefrorener Kaffee wird beim Schmelzen wieder zu Kaffee – das Getränk bleibt gleich stark.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Nutzt Kaffee, der sonst weggegossen würde."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Kaffee-Eiswürfel nehmen im Gefrierfach Gerüche an – abgedeckt lagern und bald verbrauchen. Würfel aus Milchkaffee werden beim Auftauen leicht flockig.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Schmelzenthalpie (Schmelzwärme von Eis)",
+     "url": "https://de.wikipedia.org/wiki/Schmelzenthalpie"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "k05",
+   "unterthema": "getraenke",
+   "titel": "Wasser für 0,4 Cent",
+   "ziel": "Sauberes, kühles Trinkwasser im Alltag.",
+   "ueblicher_weg": "Mineralwasser in Kisten kaufen und schleppen – vom Discounter ca. 19 Cent pro Liter, Markenwasser in Glasflaschen 45 Cent bis über 1 € pro Liter.",
+   "kniff": "Leitungswasser trinken: Es kostet in Deutschland etwa 0,2–0,4 Cent pro Liter – rund fünfzig- bis über hundertmal weniger als Discounter-Wasser.",
+   "schritte": [
+    "Wasser, das länger in der Leitung stand (morgens, nach dem Urlaub), erst ablaufen lassen, bis es gleichmäßig kühl kommt – das ablaufende Wasser zum Blumengießen nutzen.",
+    "In eine Glaskaraffe oder Glasflasche füllen und im Kühlschrank kühlen.",
+    "Für Geschmack: Zitronen- oder Gurkenscheiben oder Minze hinein und am selben Tag trinken."
+   ],
+   "warum": "Trinkwasser aus der Leitung unterliegt in Deutschland der Trinkwasserverordnung und wird regelmäßig kontrolliert; laut Umweltbundesamt kann man es in der Regel bedenkenlos trinken. Der Preis ist so niedrig, weil kein Abfüllen, Verpacken, Transportieren und Kühlen im Laden nötig ist – das UBA nennt etwa einen Cent für fünf Liter (reiner Wasserpreis), mit Abwasser rechnen Verbrauchertester mit ca. 0,4 Cent pro Liter. Laut UBA verursacht Leitungswasser zudem nur einen Bruchteil der Umweltbelastung von Flaschenwasser.",
+   "kosten": {
+    "ueblich_eur": 0.19,
+    "kniff_eur": 0.004,
+    "hinweis": "Pro Liter. Leitungswasser je nach Wohnort verschieden: 0,2 Cent (nur Wasserpreis) bis ca. 0,4 Cent (mit Abwasser)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Glaskaraffe oder Glasflasche mit Verschluss",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=glaskaraffe"
+    }
+   ],
+   "grenzen": "Für die Leitungen im Haus ist der Eigentümer verantwortlich: In alten Häusern können noch Bleirohre oder sehr alte Leitungen liegen. Im Zweifel beim Vermieter oder Wasserversorger nachfragen oder das Wasser untersuchen lassen. Für Säuglingsnahrung gelten eigene Empfehlungen. Geschmack und Härte unterscheiden sich je nach Region.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Bei sehr alten Hausleitungen (mögliche Bleirohre) vorher klären, ob das Wasser im Haus einwandfrei ist.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Umweltbundesamt: Trinkwasser – Umwelttipps für den Alltag",
+     "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/essen-trinken/trinkwasser"
+    },
+    {
+     "titel": "Stiftung Warentest: Ist Leitungswasser besser als Mineralwasser?",
+     "url": "https://www.test.de/FAQ-Wasser-ist-Leitungswasser-besser-als-Mineralwasser-4745742-5578219/"
+    },
+    {
+     "titel": "Öko-Test: Was kostet ein Jahr Wassertrinken?",
+     "url": "https://www.oekotest.de/essen-trinken/Was-kostet-1-Jahr-Wassertrinken-Leitungswasser-Flaschenwasser-und-Wassersprudler-im-Vergleich_13825_1.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "k06",
+   "unterthema": "getraenke",
+   "titel": "Getränke in Minuten kalt",
+   "ziel": "Eine warme Flasche oder Dose schnell trinkkalt bekommen.",
+   "ueblicher_weg": "In den Kühlschrank oder ins Gefrierfach legen und lange warten – im Gefrierfach wird die Flasche dann oft vergessen.",
+   "kniff": "Die Flasche in einen Topf mit Eiswürfeln, kaltem Wasser und einer großen Handvoll Salz stellen und ab und zu drehen.",
+   "schritte": [
+    "Topf oder Schüssel halb mit Eiswürfeln füllen.",
+    "Kaltes Wasser dazu, bis das Eis knapp bedeckt ist, und kräftig Salz einstreuen und umrühren.",
+    "Flasche oder Dose hineinstellen, sodass sie möglichst weit im Eiswasser steht.",
+    "Alle ein bis zwei Minuten drehen. Nach einigen Minuten probieren."
+   ],
+   "warum": "Drei Effekte arbeiten zusammen: Wasser nimmt Wärme viel schneller auf als Luft – im Gefrierfach kühlt nur kalte Luft, im Eisbad umspült kaltes Wasser die ganze Flasche. Salz senkt den Gefrierpunkt: Die Eis-Salz-Mischung wird deutlich kälter als 0 °C (eine sogenannte Kältemischung). Und das schmelzende Eis entzieht der Umgebung dabei viel Wärme. Das Drehen bringt immer neues kaltes Wasser an die Flaschenwand.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur etwas Speisesalz und Eis."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "Richtwert je nach Flaschengröße und Eis-Menge, nicht selbst gemessen."
+   },
+   "kaufen": [],
+   "grenzen": "Braucht genug Eis – ein paar Würfel reichen nicht. Das Salzwasser ist danach nur noch zum Wegschütten. Dosen und Flaschen vor dem Öffnen kurz abspülen, damit kein Salzwasser ins Getränk läuft.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Getränke schnell kühlen mit diesem einfachen Trick",
+     "url": "https://utopia.de/ratgeber/getraenke-schnell-kuehlen-mit-diesem-einfachen-trick"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Getränke schnell kühlen – 6 Tricks",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/getraenke-schnell-kuehlen-tipps-mhsd-79217530.html"
+    },
+    {
+     "titel": "ZDF/funk: Getränke schlauer kühlen – die Wissenschaft der schnellen Erfrischung",
+     "url": "https://www.zdf.de/video/explainer/funk-collection-funk-996-636/funk-getraenke-schlauer-kuehlen---die-wissenschaft-der-schnellen-erfrischung-100"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k07",
+   "unterthema": "getraenke",
+   "titel": "Eistee in zehn Minuten",
+   "ziel": "Kalten Eistee, ohne stundenlang auf das Abkühlen zu warten und ohne gekauften Zucker-Eistee.",
+   "ueblicher_weg": "Fertig-Eistee kaufen (meist stark gesüßt) oder Tee kochen und stundenlang abkühlen lassen.",
+   "kniff": "Den Tee doppelt so stark mit sprudelnd kochendem Wasser aufgießen und direkt auf ein Gefäß voller Eiswürfel gießen – das Eis kühlt und verdünnt auf Trinkstärke in einem Schritt.",
+   "schritte": [
+    "Doppelte Menge Tee (z. B. 2 Beutel) mit 250 ml sprudelnd kochendem Wasser aufgießen.",
+    "Kräuter- und Früchtetee mindestens 5 Minuten ziehen lassen, Schwarztee 3–4 Minuten.",
+    "Wer süßen möchte: Zucker oder Honig jetzt im heißen Tee auflösen.",
+    "Einen hitzefesten Krug mit etwa 250 g Eiswürfeln füllen und den Tee durch ein Sieb darübergießen. Mit Zitrone servieren."
+   ],
+   "warum": "Das schmelzende Eis nimmt die Wärme des heißen Tees auf und liefert gleichzeitig genau das Wasser, das das starke Konzentrat auf normale Stärke bringt. Das kochende Wasser ist dabei wichtig: Getrocknete Kräuter und Früchte werden meist nicht erhitzt und können Keime tragen. Das Bundesinstitut für Risikobewertung rät deshalb, Kräuter- und Früchtetee immer sprudelnd kochend aufzugießen und mindestens fünf Minuten ziehen zu lassen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur Teebeutel, Leitungswasser und Eis – deutlich billiger als Fertig-Eistee, und man bestimmt den Zucker selbst."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Kräuter- oder Früchtetee „kalt angesetzt“ (Cold-Brew-Tee) ist bequem, tötet aber mögliche Keime nicht ab – davon raten Verbraucherschützer ab. Schwarztee kann beim schnellen Abkühlen trüb werden; das ist harmlos und nur eine Frage der Optik.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kochendes Wasser nicht in dünnwandige, kalte Gläser gießen – sie können springen. Kräuter- und Früchtetee nicht kalt ansetzen, sondern immer sprudelnd kochend aufgießen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "BfR: Kräutertees unbedingt mit kochendem Wasser aufgießen",
+     "url": "https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/"
+    },
+    {
+     "titel": "Öko-Test: Tee-Trend Cold Brew – Kräutertee nicht mit kaltem Wasser aufgießen",
+     "url": "https://www.oekotest.de/essen-trinken/Tee-Trend-Cold-Brew-Kraeutertee-nicht-mit-kaltem-Wasser-aufgiessen-_13031_1.html"
+    },
+    {
+     "titel": "Apotheken Umschau: Cold Brew – Kräutertee nicht kalt aufgießen",
+     "url": "https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/tee-trend-cold-brew-krautertee-nicht-mit-kaltem-wasser-aufgiessen-859071.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Hygieneregel geprüft (BfR); die Trübung von Schwarztee ist allgemeines Küchenwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k08",
+   "unterthema": "eis",
+   "titel": "Milcheis ohne Maschine",
+   "ziel": "Cremiges Milcheis im Fior-di-Latte-Stil wie aus der Eisdiele – ohne Eismaschine.",
+   "ueblicher_weg": "Eine Eismaschine kaufen – oder Eismasse ins Gefrierfach stellen und stundenlang alle halbe Stunde umrühren, sonst wird sie eisig und steinhart.",
+   "kniff": "Eine Dose gezuckerte Kondensmilch mit steif geschlagener Sahne verrühren und einfrieren. Die Masse bleibt von allein cremig – ganz ohne Rühren.",
+   "schritte": [
+    "400 ml gut gekühlte Schlagsahne steif schlagen.",
+    "Eine Dose (ca. 400 g) gezuckerte Kondensmilch mit einer Prise Salz und nach Wunsch etwas Vanille glatt rühren.",
+    "Ein Drittel der Sahne kräftig unterrühren, den Rest vorsichtig unterheben, damit die Luft drin bleibt.",
+    "In eine flache Dose füllen, abdecken und mindestens 6 Stunden einfrieren.",
+    "Vor dem Portionieren 5 Minuten antauen lassen."
+   ],
+   "warum": "Das große Problem beim Eis ohne Maschine sind grobe Eiskristalle. Gezuckerte Kondensmilch löst es doppelt: Ihr wurde ein großer Teil des Wassers entzogen, und sie enthält sehr viel gelösten Zucker (bis zu etwa 45 %). Weniger freies Wasser heißt weniger Material für Kristalle; der gelöste Zucker senkt den Gefrierpunkt, sodass ein Teil der Masse auch im Gefrierfach flüssig bleibt – das Eis bleibt löffelbar. Die Luft, die sonst die Eismaschine einrührt, steckt hier schon in der geschlagenen Sahne, deren Fett die Bläschen stabilisiert. Eingedickte Milch und Sahne liefern den milchigen Fior-di-Latte-Geschmack.",
+   "kosten": {
+    "ueblich_eur": 1.92,
+    "kniff_eur": 0.5,
+    "hinweis": "Pro Kugel. Eisdiele 2026 im Schnitt ca. 1,92 € pro Kugel (Umfrage). Kniff: Kondensmilch 400 g ca. 2,75–2,89 €, dazu zwei Becher Sahne (Preis geschätzt) – ergibt rund 10 Kugeln, also etwa 0,50 € pro Kugel (Schätzung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "10 Minuten Arbeit, dazu mindestens 6 Stunden im Gefrierfach."
+   },
+   "kaufen": [
+    {
+     "was": "Gezuckerte Kondensmilch, Dose ca. 400 g",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=gezuckerte+kondensmilch"
+    }
+   ],
+   "grenzen": "Echtes Fior di Latte aus der Eisdiele wird aus Milch, Sahne und Zucker in der Maschine gerührt – es ist leichter und weniger süß. Die Kondensmilch-Version ist süßer, reichhaltiger und schmeckt leicht nach Karamell. Direkt aus dem Gefrierfach ist sie fester als Softeis.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "America's Test Kitchen: Vanilla No-Churn Ice Cream",
+     "url": "https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream"
+    },
+    {
+     "titel": "Bigger Bolder Baking: Why no-churn ice cream works",
+     "url": "https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/"
+    },
+    {
+     "titel": "Wikipedia: Kondensmilch",
+     "url": "https://de.wikipedia.org/wiki/Kondensmilch"
+    },
+    {
+     "titel": "Supermarktcheck: Gezuckerte Kondensmilch 400 g (Preis)",
+     "url": "https://www.supermarktcheck.de/product/41176-nestle-milchmaedchen-kondensmilch-400g"
+    },
+    {
+     "titel": "Lecker: Die Eissaison 2026 – wie viel kostet eine Kugel?",
+     "url": "https://www.lecker.de/die-eissaison-2026-startet-wie-viel-kostet-eine-kugel-132912.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prinzip, Zuckergehalt und Preise geprüft; Sahnepreis und Kugelzahl geschätzt.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k09",
+   "unterthema": "eis",
+   "titel": "Softeis aus einer Zutat",
+   "ziel": "Cremiges Softeis ohne Sahne, ohne Zuckerzusatz und ohne Maschine.",
+   "ueblicher_weg": "Softeis kaufen oder eine Eismaschine benutzen.",
+   "kniff": "Sehr reife Bananen in Scheiben einfrieren und im Mixer pürieren – heraus kommt Softeis aus einer einzigen Zutat.",
+   "schritte": [
+    "Sehr reife Bananen (mit braunen Punkten) schälen und in 1–2 cm dicke Scheiben schneiden.",
+    "Nebeneinander in einer Dose mindestens 6 Stunden einfrieren.",
+    "Im Mixer oder Zerkleinerer pürieren, zwischendurch vom Rand schaben. Zuerst wird es krümelig – weitermixen, bis es glatt und cremig ist.",
+    "Sofort als Softeis essen oder für Kugeln eine Stunde nachfrieren. Nach Wunsch Kakao, Erdnussmus oder Beeren mitmixen."
+   ],
+   "warum": "Bananen sind anders als viele Früchte: Sie haben vergleichsweise wenig Wasser, viel Zucker und viel Pektin. Beim Mixen der gefrorenen Stücke sorgt das Pektin mit den feinen Fruchtfasern dafür, dass eine cremige Masse entsteht statt splittriger Eiskristalle – es übernimmt die Rolle, die Fett und Eiweiß im Milcheis spielen. Je reifer die Banane, desto mehr Stärke wurde schon zu Zucker abgebaut: Sie ist süßer, und der Zucker hält das Eis weicher.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ideal für überreife Bananen, die sonst im Müll landen würden."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5,
+    "hinweis": "5 Minuten Mixen, dazu mindestens 6 Stunden Gefrierzeit."
+   },
+   "kaufen": [
+    {
+     "was": "Standmixer oder Zerkleinerer (falls keiner da ist)",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=zerkleinerer"
+    }
+   ],
+   "grenzen": "Es schmeckt deutlich nach Banane – kein Ersatz für Vanilleeis. Ein schwacher Mixer schafft gefrorene Stücke kaum; dann ein paar Esslöffel Milch dazugeben. Im Gefrierfach wird das Eis nach einigen Stunden steinhart.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "The Kitchn: How to make creamy ice cream with just one ingredient",
+     "url": "https://www.thekitchn.com/how-to-make-creamy-ice-cream-w-93414"
+    },
+    {
+     "titel": "UMass: One-Ingredient Banana Ice Cream",
+     "url": "https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/recipes/one-ingredient-banana-ice-cream"
+    },
+    {
+     "titel": "The Kitchn: What no one tells you about 1-ingredient banana ice cream",
+     "url": "https://www.thekitchn.com/vegan-banana-ice-cream-taste-texture-259223"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Methode und Pektin-Erklärung laut The Kitchn (mit Zitat aus Modernist Cuisine); Wasser- und Zucker-Angaben sind allgemeines Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k10",
+   "unterthema": "eis",
+   "titel": "Frozen-Joghurt-Tafel",
+   "ziel": "Frozen Joghurt ohne Eismaschine und ohne Laden.",
+   "ueblicher_weg": "Frozen Joghurt im Laden kaufen oder Joghurt-Eis in der Maschine rühren.",
+   "kniff": "Gesüßten griechischen Joghurt dünn auf ein Blech streichen, einfrieren und in Stücke brechen. Dünne Schichten frieren so schnell durch, dass kaum große Eiskristalle entstehen.",
+   "schritte": [
+    "500 g griechischen Joghurt (10 % Fett) mit 2–3 Esslöffeln Honig oder Zucker glatt rühren.",
+    "Ein Blech oder eine flache Form mit Backpapier auslegen und den Joghurt etwa 1 cm dick aufstreichen.",
+    "Beeren, gehackte Nüsse oder Schokoraspel darauf streuen.",
+    "2–3 Stunden einfrieren, dann in Stücke brechen und in einer Dose im Gefrierfach aufbewahren."
+   ],
+   "warum": "Wie groß Eiskristalle werden, hängt vor allem davon ab, wie schnell etwas gefriert: Schnelles Gefrieren erzeugt viele kleine Kristalle, langsames wenige große. Eine dünne Schicht friert viel schneller durch als ein Block in der Dose. Zucker senkt den Gefrierpunkt und hält die Stücke mürbe; Fett und Eiweiß des griechischen Joghurts stören das Kristallwachstum zusätzlich. Die Milchsäure sorgt für den typisch frischen Frozen-Joghurt-Geschmack.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur Joghurt, etwas Süße und Belag nach Wahl."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "10 Minuten Arbeit, dazu 2–3 Stunden Gefrierzeit."
+   },
+   "kaufen": [
+    {
+     "was": "Griechischer Joghurt 10 % Fett",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=griechischer+joghurt"
+    }
+   ],
+   "grenzen": "Das Ergebnis ist eher ein knackiger Eis-Riegel als cremiges Softeis aus der Maschine. Magerjoghurt wird eisig und hart. Ob lebende Joghurtkulturen das Einfrieren überstehen, hängt vom Produkt ab – eine Gesundheitswirkung sollte man nicht erwarten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Frozen Yogurt",
+     "url": "https://de.wikipedia.org/wiki/Frozen_Yogurt"
+    },
+    {
+     "titel": "Wikipedia: Gefrierpunktserniedrigung",
+     "url": "https://de.wikipedia.org/wiki/Gefrierpunktserniedrigung"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "k11",
+   "unterthema": "bruehe",
+   "titel": "Fond-Gefühl aus dem Brühpulver",
+   "ziel": "Kräftige Brühe mit vollem, sämigem Mundgefühl für Soßen, Risotto und Suppen.",
+   "ueblicher_weg": "Knochen und Gemüse vier Stunden oder länger auskochen – oder Fond im Glas kaufen (ca. 4 € für 400 ml).",
+   "kniff": "Brühe aus Pulver anrühren und pro Liter 2–3 Blatt eingeweichte Gelatine darin auflösen. Die Gelatine bringt genau den vollen Körper, der einen lange gekochten Fond ausmacht.",
+   "schritte": [
+    "2–3 Blatt Gelatine 5 Minuten in kaltem Wasser einweichen.",
+    "1 Liter Brühe aus Pulver oder Würfel nach Packungsangabe anrühren, erhitzen und vom Herd nehmen.",
+    "Gelatine ausdrücken und in der heißen, nicht mehr kochenden Brühe auflösen.",
+    "Für Soßen einkochen lassen – die Gelatine macht sie glänzend und sämig. Nicht nachsalzen, bevor probiert ist."
+   ],
+   "warum": "Was einen stundenlang gekochten Fond so vollmundig macht, ist vor allem Gelatine: Beim langen Köcheln von Knochen, Haut und Bindegewebe wird deren Kollagen zu Gelatine abgebaut – deshalb wird gute Knochenbrühe im Kühlschrank wie Wackelpudding. Brühpulver liefert Salz und Würze, aber praktisch keine Gelatine. Blattgelatine ist genau dieses Kollagen-Produkt in reiner, geschmacksneutraler Form und löst sich schon bei etwa 50 °C. Zusammen ergibt das: Würze aus dem Pulver plus Körper aus der Gelatine.",
+   "kosten": {
+    "ueblich_eur": 10.0,
+    "kniff_eur": 0.5,
+    "hinweis": "Pro Liter, geschätzt. Fond im Glas ca. 4 € für 400 ml (Einzelangebote, Händlerpreis schwankt). Gemüsebrühe-Pulver ca. 0,19–0,21 € pro Liter (Drogerie-Bio-Ware), dazu 2–3 Blatt Gelatine (Preis geschätzt)."
+   },
+   "zeit": {
+    "ueblich_min": 240,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Blattgelatine (weiß)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=blattgelatine"
+    },
+    {
+     "was": "Brühe als Pulver (Gemüse oder Huhn)",
+     "wo": "Supermarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=gem%C3%BCsebr%C3%BChe+pulver"
+    }
+   ],
+   "grenzen": "Es fehlen die Röstaromen eines braunen Fonds und das Eigenaroma von Fleisch und Gemüse – pur als Suppe schmeckt man den Unterschied eher als in einer Soße. Brühpulver ist salzig: Beim Einkochen wird es salziger. Gelatine ist tierisch; Agar-Agar geliert anders und ersetzt das Mundgefühl nur teilweise.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apotheken Umschau: Knochenbrühe im Check (Kollagen wird zu Gelatine)",
+     "url": "https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/knochenbruehe-im-check-naehrstoffe-wirkung-und-risiken-1493795.html"
+    },
+    {
+     "titel": "REWE Lexikon: Gelatine",
+     "url": "https://www.rewe.de/lexikon/gelatine/"
+    },
+    {
+     "titel": "Rossmann: Bio-Gemüsebouillon (Preis pro Liter)",
+     "url": "https://www.rossmann.de/de/lebensmittel-alnatura-bio-gemuese-bouillon-nachfuellpack/p/4104420031746"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Gelatine/Kollagen-Prinzip und Brühe-Preis geprüft; Gelatine-Menge und Fond-Preis sind Schätzungen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k12",
+   "unterthema": "bruehe",
+   "titel": "Echte Brühe in einer Stunde",
+   "ziel": "Selbst gekochte Hühner- oder Knochenbrühe, ohne den halben Tag am Herd zu stehen.",
+   "ueblicher_weg": "Knochen oder Suppenhuhn vier Stunden und länger im offenen Topf köcheln lassen.",
+   "kniff": "Alles in den Schnellkochtopf: Unter Druck reichen 45–60 Minuten, um aus Knochen und Haut eine kräftige, gelierende Brühe zu ziehen.",
+   "schritte": [
+    "Hühnerteile oder Knochen, grob geschnittenes Suppengemüse und kaltes Wasser in den Schnellkochtopf – höchstens bis zur Markierung für maximale Füllung.",
+    "Deckel schließen, auf hoher Stufe erhitzen, bis der Druck erreicht ist, dann Hitze so weit herunterdrehen, dass der Druck gerade gehalten wird.",
+    "45–60 Minuten garen.",
+    "Herd aus und den Druck von selbst abfallen lassen. Erst öffnen, wenn das Ventil ganz unten ist.",
+    "Durch ein Sieb gießen, abkühlen lassen und kalt stellen."
+   ],
+   "warum": "Im Schnellkochtopf herrscht etwa 0,8 bar Überdruck. Dadurch kocht Wasser erst bei rund 117 °C statt bei 100 °C. Bei dieser höheren Temperatur läuft der Abbau von Kollagen zu Gelatine und das Herauslösen von Geschmacksstoffen deutlich schneller ab – laut Saveur gelingt die Umwandlung in weniger als einer Stunde. Weil im geschlossenen Topf nichts sprudelnd verkocht, geht auch kaum Flüssigkeit verloren.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Zutaten wie beim normalen Kochen; man spart vor allem Zeit und Herd-Energie."
+   },
+   "zeit": {
+    "ueblich_min": 240,
+    "kniff_min": 75,
+    "hinweis": "Inklusive Aufheizen und Druckabbau."
+   },
+   "kaufen": [
+    {
+     "was": "Schnellkochtopf",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schnellkochtopf"
+    }
+   ],
+   "grenzen": "America's Test Kitchen fand: Für einen ganz klaren, „sauberen“ Hühnergeschmack ist der offene Topf etwas besser; die Schnellkochtopf-Brühe schmeckt kräftiger und fleischiger – ideal für Eintöpfe, Schmorgerichte und Soßen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie über die Maximal-Markierung füllen, Ventil und Dichtung sauber halten, den Topf nie mit Gewalt öffnen und erst aufmachen, wenn der Druck vollständig abgebaut ist. Bedienungsanleitung des eigenen Topfs beachten.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Schnellkochtopf (Druck und Siedetemperatur)",
+     "url": "https://de.wikipedia.org/wiki/Schnellkochtopf"
+    },
+    {
+     "titel": "Saveur: Pressure Cooker Chicken Stock",
+     "url": "https://www.saveur.com/article/recipes/pressure-cooker-chicken-stock/"
+    },
+    {
+     "titel": "America's Test Kitchen: Making stock – pot versus pressure cooker",
+     "url": "https://www.americastestkitchen.com/how-tos/6585-making-stock-pot-versus-pressure-cooker"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k13",
+   "unterthema": "saucen",
+   "titel": "Hollandaise in zwei Minuten",
+   "ziel": "Sauce Hollandaise selbst machen – ohne Wasserbad und ohne minutenlanges Schlagen.",
+   "ueblicher_weg": "Eigelb über dem Wasserbad aufschlagen und die Butter tropfenweise einrühren (dauert, gerinnt leicht) – oder Fertigsauce kaufen.",
+   "kniff": "Eigelb, Zitronensaft und etwas Wasser in einen hohen Becher geben und heiße, flüssige Butter langsam dazugießen, während der Stabmixer läuft.",
+   "schritte": [
+    "125 g Butter schmelzen, bis sie heiß ist und leicht schäumt.",
+    "2 sehr frische Eigelb, 1 EL Zitronensaft, 1 EL Wasser und eine Prise Salz in einen hohen, schmalen Mixbecher geben.",
+    "Stabmixer auf den Boden stellen, einschalten und die heiße Butter in dünnem Strahl dazugießen; den Mixer dabei langsam nach oben ziehen.",
+    "Abschmecken und sofort servieren."
+   ],
+   "warum": "Hollandaise ist eine Emulsion: winzige Butterfett-Tröpfchen schweben in einer wässrigen Mischung aus Eigelb und Zitronensaft. Lecithin und Eiweiße aus dem Eigelb legen sich um jedes Tröpfchen und verhindern, dass sie wieder zusammenfließen. Der Stabmixer zerschlägt das Fett viel feiner und schneller als ein Schneebesen. Die heiße Butter erwärmt das Eigelb leicht – seine Eiweiße beginnen zu binden, die Soße wird dick. Wird es zu heiß (über etwa 70 °C), gerinnt das Eigelb zu Rührei.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kaum Unterschied zur klassischen Methode – der Gewinn ist Zeit und Gelingsicherheit."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Stabmixer mit hohem Mixbecher",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=stabmixer"
+    }
+   ],
+   "grenzen": "Etwas weniger luftig als die aufgeschlagene Wasserbad-Version. Gelingt nur in einem schmalen Becher, in dem der Mixkopf bedeckt ist. Lässt sich schlecht warmhalten oder aufwärmen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Eigelb wird nicht durcherhitzt – Salmonellen werden nicht sicher abgetötet. Nur frische, gekühlte Eier verwenden, sofort essen und Reste nicht aufheben. Kinder unter fünf Jahren, Schwangere, ältere und abwehrgeschwächte Menschen sollten Speisen mit rohem Ei meiden – für sie lieber pasteurisiertes Eigelb oder eine Fertigsauce.",
+   "mythos": false,
+   "bild": {
+    "commons_datei": "Hollandaise_sauce.jpg",
+    "lizenz": "CC BY-SA 4.0",
+    "urheber": "Mark Miller"
+   },
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Gut essen – Sauce hollandaise (Temperaturgrenze 70 °C)",
+     "url": "https://www.test.de/Gut-essen-mit-der-Stiftung-Warentest-Sauce-hollandaise-5297389-0/"
+    },
+    {
+     "titel": "Lecker: Blitz-Hollandaise mit dem Pürierstab",
+     "url": "https://www.lecker.de/blitz-hollandaise-mit-dem-puerierstab-in-5-minuten-fertig-71923.html"
+    },
+    {
+     "titel": "BfR: Fragen und Antworten zum Schutz vor Salmonellen",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k14",
+   "unterthema": "saucen",
+   "titel": "Käsesoße, die nie klumpt",
+   "ziel": "Glatte, cremige Käse-Pfeffer-Pasta (Cacio e pepe) ohne zähe Käseklumpen.",
+   "ueblicher_weg": "Geriebenen Pecorino direkt in die heiße Pasta mit Nudelwasser rühren und hoffen – oft entstehen Klumpen und eine wässrige Soße.",
+   "kniff": "Die Stärke gezielt dosieren: etwas Speisestärke in Wasser aufkochen, mit dem geriebenen Käse glatt mixen und die Creme erst neben dem Herd unter die Nudeln heben. Physiker haben das 2025 untersucht – 2–3 % Stärke bezogen auf die Käsemenge sind ideal.",
+   "schritte": [
+    "Für 2 Portionen: 4 g Speisestärke (ca. 1 gestrichener TL) in 150 ml kaltem Wasser verrühren und unter Rühren aufkochen, bis es klar und leicht dicklich ist. Etwas abkühlen lassen.",
+    "160 g fein geriebenen Pecorino dazugeben und mit dem Stabmixer zu einer glatten Creme mixen.",
+    "Gemahlenen Pfeffer in einer Pfanne kurz anrösten und mit einem Schuss Nudelwasser ablöschen.",
+    "Die abgegossenen Nudeln in die Pfanne, Herd aus, kurz abkühlen lassen. Dann die Käsecreme unterheben und mit etwas Nudelwasser auf die gewünschte Cremigkeit bringen."
+   ],
+   "warum": "Käse enthält Eiweiße, die beim Erhitzen aneinanderkleben. Eine Studie in Physics of Fluids (Bartolucci u. a., 2025) zeigte: Ohne Stärke bilden sich bei etwa 65 °C große, zähe Klumpen – die Forscher nennen das scherzhaft „Mozzarella-Phase“. Stärke lagert sich zwischen die Eiweiße und hält sie auseinander. Liegt sie unter etwa 1 % der Käsemenge, klumpt die Soße; bei 2–3 % bleibt sie am glattesten. Nudelwasser enthält zwar Stärke, aber unberechenbar wenig – mit abgemessener Speisestärke ist das Ergebnis jedes Mal gleich. Auch Natriumcitrat (Schmelzsalz) stabilisiert die Soße.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostet nur ein paar Gramm Speisestärke extra."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Speisestärke (Mais- oder Kartoffelstärke)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=speisest%C3%A4rke"
+    }
+   ],
+   "grenzen": "Die klassische Version nur mit Nudelwasser kann genauso gut werden – wenn genug Stärke im Wasser ist und die Temperatur stimmt. Wird die fertige Soße noch einmal stark erhitzt, kann sie trotzdem klumpen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bartolucci u. a. (2025): Phase behavior of Cacio e Pepe sauce, Physics of Fluids 37, 044122 (arXiv)",
+     "url": "https://arxiv.org/abs/2501.00536"
+    },
+    {
+     "titel": "AIP Publishing: A scientific method for flawless cacio e pepe",
+     "url": "https://publishing.aip.org/publications/latest-content/a-scientific-method-for-flawless-cacio-e-pepe/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "k15",
+   "unterthema": "saucen",
+   "titel": "Mayo aus Kichererbsenwasser",
+   "ziel": "Feste, cremige Mayonnaise – ohne rohes Ei.",
+   "ueblicher_weg": "Mayonnaise mit rohem Eigelb aufschlagen (Salmonellen-Risiko; das BfR rät bei nicht erhitzten Speisen von rohem Ei ab) oder fertig kaufen.",
+   "kniff": "Das Wasser aus einer Dose Kichererbsen („Aquafaba“) übernimmt die Rolle des Eigelbs – mit Öl und Stabmixer wird es in einer Minute zur festen Mayo.",
+   "schritte": [
+    "60 ml Flüssigkeit aus einer Kichererbsendose, 1 TL Senf, 1 EL Zitronensaft oder Essig und eine Prise Salz in einen hohen Mixbecher geben.",
+    "Stabmixer einschalten und etwa 200 ml neutrales Öl in dünnem Strahl dazugießen, bis die Masse fest wird.",
+    "Abschmecken, in ein sauberes Glas füllen, im Kühlschrank lagern und in wenigen Tagen aufbrauchen."
+   ],
+   "warum": "Beim Kochen wandern Eiweiße, Kohlenhydrate und andere lösliche Pflanzenstoffe aus den Kichererbsen ins Wasser. Diese Mischung kann – ähnlich wie Ei – Schaum bilden und Emulsionen stabilisieren: Sie umhüllt die Öltröpfchen, sodass sie nicht wieder zusammenfließen. Senf hilft beim Binden zusätzlich. Weil die Kichererbsen in der Dose schon erhitzt wurden, gibt es kein Rohei-Risiko.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Die Flüssigkeit wird sonst weggegossen – die Kichererbsen selbst kommen in Hummus, Salat oder Curry."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [
+    {
+     "was": "Kichererbsen in der Dose",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kichererbsen+dose"
+    }
+   ],
+   "grenzen": "Schmeckt eine Spur nach Hülsenfrüchten und ist weniger reichhaltig als Eigelb-Mayo. Aquafaba ist je nach Dose unterschiedlich dick – sehr dünne Flüssigkeit vorher etwas einkochen und abkühlen lassen. Wie jede Mayo im Kühlschrank lagern.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Aquafaba",
+     "url": "https://en.wikipedia.org/wiki/Aquafaba"
+    },
+    {
+     "titel": "BfR: Fragen und Antworten zum Schutz vor Salmonellen (rohes Ei)",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Eigenschaften von Aquafaba und BfR-Rat geprüft; Mengenangaben sind übliche Küchenpraxis.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k16",
+   "unterthema": "brot_pizza",
+   "titel": "Pizzateig ohne Hefe",
+   "ziel": "Pizza, Fladenbrot oder schnelle Brötchen in einer halben Stunde.",
+   "ueblicher_weg": "Hefeteig kneten und ein bis zwei Stunden gehen lassen.",
+   "kniff": "Mehl, Backpulver und griechischen Joghurt zu gleichen Teilen verkneten und sofort backen – keine Hefe, keine Gehzeit.",
+   "schritte": [
+    "250 g Mehl, 2 TL Backpulver und ½ TL Salz mischen.",
+    "250 g griechischen Joghurt dazugeben und zu einem glatten Teig kneten; klebt er, etwas Mehl dazu.",
+    "Dünn ausrollen, belegen und sofort bei 220–250 °C backen (Pizza ca. 10–12 Minuten).",
+    "Für Fladenbrot: dünne Fladen in einer heißen Pfanne ohne Fett von jeder Seite 2–3 Minuten backen."
+   ],
+   "warum": "Das Backpulver übernimmt die Arbeit der Hefe: Es besteht aus Natron und einem Säuerungsmittel, die mit Feuchtigkeit und Hitze Kohlendioxid bilden – die Gasbläschen lockern den Teig. Der Joghurt liefert Feuchtigkeit, Milchsäure, die die Reaktion unterstützt, sowie Fett und Eiweiß, die den Teig zart machen. Im englischen Original nimmt man „selbsttreibendes Mehl“, das ist nichts anderes als Mehl mit Backpulver und Salz – in Deutschland mischt man es einfach selbst.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ähnlich wie Hefeteig – der Gewinn ist die Zeit."
+   },
+   "zeit": {
+    "ueblich_min": 90,
+    "kniff_min": 25
+   },
+   "kaufen": [
+    {
+     "was": "Griechischer Joghurt (10 % Fett)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=griechischer+joghurt"
+    }
+   ],
+   "grenzen": "Kein Hefe-Aroma und keine großen Luftblasen wie bei neapolitanischer Pizza – der Teig ist eher dicht und weich, wie ein Fladenbrot. Er muss gleich nach dem Kneten gebacken werden, weil das Backpulver sofort zu arbeiten beginnt. Mit Magerjoghurt wird er zäher.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "WonderHowTo: Pizza dough with only two ingredients – why it works",
+     "url": "https://food-hacks.wonderhowto.com/how-to/make-pizza-dough-with-only-two-ingredients-why-works-0155706"
+    },
+    {
+     "titel": "WW: The lowdown on two-ingredient dough",
+     "url": "https://www.weightwatchers.com/ca/en/article/lowdown-two-ingredient-dough"
+    },
+    {
+     "titel": "Wikipedia: Backpulver",
+     "url": "https://de.wikipedia.org/wiki/Backpulver"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prinzip geprüft; Mengen sind übliche Küchenpraxis.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k17",
+   "unterthema": "brot_pizza",
+   "titel": "Brot vom Vortag wie frisch",
+   "ziel": "Brötchen oder Brot vom Vortag wieder außen knusprig und innen weich.",
+   "ueblicher_weg": "Wegwerfen oder neu kaufen.",
+   "kniff": "Das Brot ganz kurz unter Wasser halten und dann ein paar Minuten in den heißen Ofen oder Airfryer geben.",
+   "schritte": [
+    "Brötchen oder Brot kurz unter kaltes Wasser halten oder rundum befeuchten – es soll nass werden, aber nicht durchweichen.",
+    "In den auf ca. 180 °C vorgeheizten Ofen oder Airfryer legen.",
+    "Brötchen 5–8 Minuten, ein halbes Brot etwa 10–15 Minuten.",
+    "Kurz abkühlen lassen und gleich essen."
+   ],
+   "warum": "Altbackenes Brot ist meist gar nicht ausgetrocknet: Die Stärke in der Krume ordnet sich nach dem Backen langsam neu und kristallisiert (Retrogradation) – dabei wird das Wasser in ihr festgehalten und die Krume wird hart und ledrig. Erhitzt man das Brot auf etwa 60 °C, lösen sich diese Kristalle wieder, und die Krume wird weich. Das Wasser auf der Kruste verdampft im Ofen, schützt sie vor dem Verbrennen und lässt sie danach wieder knusprig werden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Rettet Brot, das sonst im Müll landen würde."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Funktioniert nur einmal: Danach wird das Brot noch schneller wieder altbacken – also sofort essen. Bei steinhartem Brot reicht es nicht mehr (dann Semmelbrösel oder Knödel). Schimmliges Brot nicht retten, sondern ganz wegwerfen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Staling – Mechanismus und Auffrischen bei 60 °C",
+     "url": "https://en.wikipedia.org/wiki/Staling"
+    },
+    {
+     "titel": "Gray & BeMiller (2003): Bread Staling – Molecular Basis and Control",
+     "url": "https://doi.org/10.1111/j.1541-4337.2003.tb00011.x"
+    },
+    {
+     "titel": "REWE Küchenlexikon: altbacken",
+     "url": "https://www.rewe.de/kuechenlexikon/altbacken/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k18",
+   "unterthema": "brot_pizza",
+   "titel": "Pizza von gestern in der Pfanne",
+   "ziel": "Kalte Pizza wieder wie frisch – mit knusprigem Boden und geschmolzenem Käse.",
+   "ueblicher_weg": "In die Mikrowelle (Boden wird weich und zäh) oder für ein Stück den ganzen Backofen aufheizen.",
+   "kniff": "Das Stück in eine Pfanne ohne Fett legen, einen Teelöffel Wasser daneben träufeln, Deckel drauf und bei mittlerer Hitze 5–8 Minuten erwärmen.",
+   "schritte": [
+    "Pizzastück in eine kalte oder leicht vorgewärmte Pfanne ohne Fett legen.",
+    "Bei mittlerer Hitze 2 Minuten anwärmen, bis der Boden zu knistern beginnt.",
+    "Einen Teelöffel Wasser neben die Pizza in die Pfanne geben (nicht darauf) und sofort den Deckel schließen.",
+    "Nach 3–5 Minuten ist der Käse geschmolzen. Für extra knusprig den Deckel zum Schluss schräg stellen."
+   ],
+   "warum": "Die Mikrowelle erhitzt vor allem das Wasser im Teig – der Dampf weicht den Boden von innen auf, und die abgekühlte Stärke wird gummiartig. In der Pfanne bekommt der Boden dagegen direkte Hitze von unten: Die Feuchtigkeit verdampft, und er wird knusprig. Der kleine Schluck Wasser verdampft unter dem Deckel und erwärmt den Belag von oben mit feuchter Hitze, sodass der Käse schmilzt, ohne dass Rand und Belag austrocknen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Für ein einzelnes Stück braucht die Pfanne weniger Energie als ein aufgeheizter Backofen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 8
+   },
+   "kaufen": [],
+   "grenzen": "Für mehrere Stücke gleichzeitig ist der Backofen praktischer. Sehr dick belegte Pizza wird oben nicht ganz so heiß wie aus dem Ofen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Pizza aufwärmen – so schmeckt sie wie frisch aus dem Ofen",
+     "url": "https://utopia.de/ratgeber/pizza-aufwaermen-so-schmeckt-sie-wie-frisch-aus-dem-ofen_189718"
+    },
+    {
+     "titel": "Öko-Test: Pizza aufwärmen – mit diesem Trick wird sie besonders knusprig",
+     "url": "https://www.oekotest.de/essen-trinken/Pizza-aufwaermen-Mit-diesem-Trick-wird-sie-besonders-knusprig_15213_1.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k19",
+   "unterthema": "suesses",
+   "titel": "Kuchen in zwei Minuten",
+   "ziel": "Schnell ein Stück warmer Schokokuchen für eine Person.",
+   "ueblicher_weg": "Einen ganzen Kuchen backen: Ofen vorheizen, Teig rühren, 45–60 Minuten backen.",
+   "kniff": "Den Teig für eine Portion direkt in einer großen Tasse anrühren und 1,5–2 Minuten in die Mikrowelle stellen.",
+   "schritte": [
+    "In einer großen mikrowellengeeigneten Tasse 4 EL Mehl, 3 EL Zucker, 2 EL Kakao, ¼ TL Backpulver und eine Prise Salz mischen.",
+    "3 EL Milch, 2 EL Öl und 1 Ei gründlich unterrühren, bis keine Klümpchen mehr da sind.",
+    "Die Tasse darf höchstens halb voll sein – der Teig steigt stark.",
+    "Bei ca. 800 Watt 1,5–2 Minuten garen; lieber zu kurz als zu lang.",
+    "Eine Minute ruhen lassen und mit Topflappen herausnehmen."
+   ],
+   "warum": "Mikrowellen erhitzen das Wasser im ganzen Teig fast gleichzeitig, statt die Hitze wie der Ofen langsam von außen nach innen zu schicken. Der entstehende Dampf und das Kohlendioxid aus dem Backpulver blähen den Teig in Sekunden auf, danach stocken Ei und Stärke und halten die Bläschen fest. Weil die Luft in der Mikrowelle nicht heiß wird, entsteht keine Kruste und keine Bräunung – der Kuchen wird gegart, nicht gebacken.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur Vorratszutaten; kein Vorheizen des Backofens."
+   },
+   "zeit": {
+    "ueblich_min": 60,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Keine Kruste, kein Ofenaroma. Das Zeitfenster ist eng: Ein paar Sekunden zu lange, und der Kuchen wird zäh und gummiartig. Schmeckt nur warm direkt aus der Tasse richtig gut.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur mikrowellengeeignete Tassen ohne Gold- oder Metallrand verwenden. Die Tasse wird sehr heiß – mit Topflappen herausnehmen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Lecker: Tassenkuchen – die besten Rezepte (Tipps zu Füllhöhe und Garzeit)",
+     "url": "https://www.lecker.de/tassenkuchen-die-besten-rezepte-51386.html"
+    },
+    {
+     "titel": "Für Sie: Kuchen aus der Tasse – Rezept und Tipps",
+     "url": "https://www.fuersie.de/kochen/backrezepte/artikel/kuchen-aus-der-tasse-rezept-und-tipps-0"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Praxis-Tipps geprüft; die Erklärung zu Dampf und Backpulver ist allgemeines Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k20",
+   "unterthema": "suesses",
+   "titel": "Mousse aus Schokolade und Wasser",
+   "ziel": "Luftige Mousse au Chocolat – ohne rohe Eier und ohne Sahne.",
+   "ueblicher_weg": "Klassische Mousse mit rohen Eiern, geschlagener Sahne und mehreren Stunden Kühlzeit.",
+   "kniff": "Die „Schokoladen-Chantilly“ des französischen Lebensmittelchemikers Hervé This: Schokolade in Wasser schmelzen und über Eiswasser aufschlagen, bis sie fest wird.",
+   "schritte": [
+    "200 g Zartbitterschokolade (mindestens 60 % Kakao) mit 170 ml Wasser bei kleiner Hitze schmelzen und glatt rühren.",
+    "Eine große Schüssel mit Eiswürfeln und kaltem Wasser füllen und die Schüssel mit der Schokomasse hineinstellen.",
+    "Mit Schneebesen oder Handrührgerät kräftig schlagen. Nach einigen Minuten wird die Masse heller und dicker.",
+    "Sobald sie wie weiche Mousse aussieht, sofort aufhören und in Gläser füllen.",
+    "Zu fest oder körnig geworden? Kurz wieder erwärmen und erneut aufschlagen."
+   ],
+   "warum": "Geschmolzene Schokolade und Wasser bilden zusammen eine Emulsion – Kakaobutter-Tröpfchen in Wasser, ganz ähnlich wie Sahne aus Milchfett-Tröpfchen in Wasser besteht. Beim Aufschlagen werden Luftbläschen eingeschlagen. Gleichzeitig kühlt das Eisbad die Masse, und die Kakaobutter beginnt zu kristallisieren: Die festen Fettkristalle halten die Luftbläschen fest – genau so, wie das Milchfett die Bläschen in Schlagsahne stabilisiert. Deshalb nennt This es „Chantilly“ (Schlagsahne) aus Schokolade.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur Schokolade und Leitungswasser – keine Sahne, keine Eier."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 10,
+    "hinweis": "Klassisch zusätzlich mehrere Stunden Kühlzeit; die Wasser-Mousse ist sofort fertig."
+   },
+   "kaufen": [
+    {
+     "was": "Zartbitterschokolade, mindestens 60 % Kakao",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=zartbitterschokolade+70"
+    }
+   ],
+   "grenzen": "Schmeckt sehr intensiv nach purer Schokolade – nur so gut wie die verwendete Tafel. Kippt schnell von luftig zu körnig und braucht beim Schlagen Aufmerksamkeit. Mit Milchschokolade (weniger Kakaobutter) wird sie kaum fest.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": {
+    "commons_datei": "Chocolate_coffee_mousse.jpg",
+    "lizenz": "CC BY 2.0",
+    "urheber": "Lu from Seattle, USA"
+   },
+   "quellen": [
+    {
+     "titel": "Food52: Hervé This' Chocolate Mousse",
+     "url": "https://food52.com/recipes/16044-herve-this-chocolate-mousse"
+    },
+    {
+     "titel": "Hervé This: Artikel in L'Actualité Chimique (französisch, PDF)",
+     "url": "https://new.societechimiquedefrance.fr/wp-content/uploads/2019/12/AC319-This.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "k21",
+   "unterthema": "suesses",
+   "titel": "Kekse aus drei Zutaten",
+   "ziel": "Schnelle Kekse ohne Mehl, ohne Butter und ohne Kühlzeit.",
+   "ueblicher_weg": "Mürbeteig aus Mehl, Butter, Zucker und Ei kneten, kalt stellen, ausrollen und ausstechen.",
+   "kniff": "Erdnussbutter, Zucker und ein Ei verrühren, Kugeln formen, flach drücken, 10 Minuten backen.",
+   "schritte": [
+    "250 g cremige Erdnussbutter, 150 g Zucker und 1 Ei zu einem Teig verrühren.",
+    "Walnussgroße Kugeln formen, auf ein Blech mit Backpapier legen und mit einer Gabel kreuzweise flach drücken.",
+    "Bei 180 °C (Ober-/Unterhitze) 8–10 Minuten backen – sie sehen dann noch weich aus.",
+    "Auf dem Blech vollständig abkühlen lassen; erst dann werden sie fest."
+   ],
+   "warum": "Erdnussbutter ist schon fast ein fertiger Teig: fein gemahlene Nüsse mit viel Fett, Eiweiß und etwas Stärke. Das Nussfett ersetzt die Butter, die Nussteilchen ersetzen das Mehl. Beim Backen gerinnt das Ei-Eiweiß und hält alles zusammen; der Zucker schmilzt und wird beim Abkühlen wieder fest – darum sind die Kekse erst kalt stabil. Ohne Mehl entsteht kein Klebergerüst, deshalb bleiben sie mürbe.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Drei Zutaten, kein Spezialeinkauf."
+   },
+   "zeit": {
+    "ueblich_min": 60,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Erdnussbutter (cremig)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=erdnussbutter+creamy"
+    }
+   ],
+   "grenzen": "Sehr mürbe und süß, brechen leicht. Nichts für Menschen mit Erdnussallergie – auch nicht als Mitbringsel ohne Hinweis. Glutenfrei nur, wenn alle Zutaten es sind.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": {
+    "commons_datei": "Peanut_butter_cookies,_September_2009.jpg",
+    "lizenz": "CC BY 2.0",
+    "urheber": "Janet Hudson"
+   },
+   "quellen": [
+    {
+     "titel": "Küchengötter: Einfache Peanutbutter Cookies ohne Mehl (Rezept-PDF)",
+     "url": "https://www.kuechengoetter.de/rezepte/download/Einfache-Peanutbutter-Cookies-98428.pdf"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Dass es funktioniert, zeigen viele Rezepte; die Erklärung ist allgemeines Backwissen ohne eigene Quelle.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k22",
+   "unterthema": "geraete",
+   "titel": "Airfryer statt Backofen",
+   "ziel": "Pommes, Ofengemüse oder Hähnchenteile knusprig garen – mit weniger Strom und ohne langes Vorheizen.",
+   "ueblicher_weg": "Den großen Backofen aufheizen oder in viel Öl frittieren.",
+   "kniff": "Für kleine Mengen (1–2 Personen) die Heißluftfritteuse nehmen: In einem Labortest der britischen Verbraucherorganisation Which? brauchte sie bei allen vier getesteten Gerichten weniger als die Hälfte des Stroms eines Backofens.",
+   "schritte": [
+    "Den Korb nur locker und möglichst in einer Lage füllen – die heiße Luft muss rundum strömen können.",
+    "Kartoffel- oder Gemüsestücke mit etwa 1 TL Öl vermischen, das sorgt für Bräunung.",
+    "Nach der Hälfte der Garzeit den Korb schütteln oder die Stücke wenden.",
+    "Backpapier nur verwenden, wenn Essen darauf liegt – nie leer und nie zum Vorheizen."
+   ],
+   "warum": "Ein Airfryer ist ein sehr kleiner Umluftofen mit starkem Gebläse. Der kleine Garraum ist in wenigen Minuten heiß, statt einen ganzen Backofen samt Blechen aufzuheizen – das spart den Großteil der Energie. Die schnell strömende heiße Luft trocknet die Oberfläche der Stücke rasch ab; erst eine trockene Oberfläche wird braun und knusprig (Bräunungsreaktionen zwischen Zucker und Eiweiß). Im Frittierfett passiert dasselbe – nur mit viel mehr Fett.",
+   "kosten": {
+    "ueblich_eur": 0.4,
+    "kniff_eur": 0.14,
+    "hinweis": "Beispiel Backkartoffeln pro Durchgang: Backofen 1,08 kWh, Airfryer 0,39 kWh (Testwerte laut Bericht), gerechnet mit 37 Cent pro kWh (BDEW-Durchschnitt 2026)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null,
+    "hinweis": "Meist etwas schneller, weil das lange Vorheizen entfällt."
+   },
+   "kaufen": [
+    {
+     "was": "Heißluftfritteuse",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=hei%C3%9Fluftfritteuse"
+    }
+   ],
+   "grenzen": "Bei großen Mengen kippt die Rechnung: Mehrere Durchgänge im Airfryer können mehr Strom brauchen als ein voller Backofen. Wer selten kocht, spart die Anschaffung nicht so schnell wieder ein. Pommes werden knusprig, schmecken aber nicht ganz wie frittiert.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Loses Backpapier oder Alufolie ohne Essen darauf kann vom Luftstrom an das Heizelement gedrückt werden und Feuer fangen – Hersteller warnen ausdrücklich davor. Gerät frei aufstellen, Lüftungsöffnungen nicht abdecken.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Spart ein Airfryer wirklich Strom im Vergleich zum Backofen? (Which?-Labortest)",
+     "url": "https://utopia.de/ratgeber/spart-ein-airfryer-wirklich-strom-im-vergleich-zum-backofen-v2_772771/"
+    },
+    {
+     "titel": "Home&Smart: Heißluftfritteuse spart Strom – aber wie viel?",
+     "url": "https://www.homeandsmart.de/heissluftfritteuse-spart-strom-aber-wieviel-0001-360445"
+    },
+    {
+     "titel": "BDEW-Strompreisanalyse",
+     "url": "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"
+    },
+    {
+     "titel": "Netzwelt: Backpapier im Airfryer – warum der Trick gefährlich werden kann",
+     "url": "https://www.netzwelt.de/news/259784-backpapier-airfryer-beliebte-trick-gefaehrlich-hersteller-stattdessen-empfehlen.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "k23",
+   "unterthema": "geraete",
+   "titel": "Mikrowelle als Dampfgarer",
+   "ziel": "Gemüse schnell, knackig und vitaminschonend garen.",
+   "ueblicher_weg": "Gemüse in einem Topf mit viel Wasser kochen.",
+   "kniff": "Gemüse mit 2–3 Esslöffeln Wasser in eine Schüssel geben, locker abdecken und 3–5 Minuten in der Mikrowelle garen – das ist im Prinzip Dämpfen.",
+   "schritte": [
+    "Gemüse in gleich große Stücke schneiden.",
+    "In eine mikrowellengeeignete Schüssel geben, 2–3 EL Wasser dazu.",
+    "Mit einem Teller oder Mikrowellendeckel abdecken, dabei einen kleinen Spalt lassen.",
+    "Auf hoher Stufe 3–5 Minuten garen, einmal umrühren, dann prüfen und bei Bedarf in 30-Sekunden-Schritten verlängern."
+   ],
+   "warum": "Vitamine gehen beim Garen vor allem auf zwei Wegen verloren: durch lange Hitze und dadurch, dass wasserlösliche Vitamine (zum Beispiel Vitamin C und B-Vitamine) ins Kochwasser übergehen, das man weggießt. In der Mikrowelle gart das Gemüse kurz und mit sehr wenig Wasser im eigenen Dampf – ähnlich wie beim Dämpfen oder wasserarmen Dünsten, das die Stiftung Warentest als besonders schonend einstuft. Die Mikrowellen selbst versetzen nur Wassermoleküle in Bewegung und erzeugen so Wärme; sie hinterlassen nichts im Essen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Für kleine Portionen meist sparsamer als einen Topf Wasser aufzukochen."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 6
+   },
+   "kaufen": [
+    {
+     "was": "Mikrowellengeeignete Schüssel mit Deckel",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=mikrowellen+dampfgarer+sch%C3%BCssel"
+    }
+   ],
+   "grenzen": "Die Mikrowelle erhitzt ungleichmäßig – gleich große Stücke und einmal Umrühren helfen. Es gibt keine Röstaromen; für Bratgemüse braucht man Pfanne oder Ofen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Beim Abnehmen der Abdeckung tritt heißer Dampf aus – von sich weg öffnen. Nur Folie oder Deckel verwenden, die für die Mikrowelle gedacht sind.",
+   "mythos": true,
+   "was_stimmt": "„Die Mikrowelle zerstört Vitamine“ stimmt so nicht. Verluste entstehen durch Hitze, lange Garzeiten und viel Kochwasser – nicht durch die Mikrowellen an sich. Weil das Garen kurz ist und kaum Wasser braucht, bleiben eher mehr Vitamine erhalten als beim Kochen im Topf.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Vitaminschonende Garmethoden – Dampf ist gesund",
+     "url": "https://www.test.de/Vitaminschonende-Garmethoden-Dampf-ist-gesund-1487944-0/"
+    },
+    {
+     "titel": "Lidl: Mythos – zerstört die Mikrowelle Vitamine?",
+     "url": "https://www.lidl.de/c/mythos-zerstoert-die-mikrowelle-vitamine/s10005536"
+    },
+    {
+     "titel": "Heidelberg24: Nicht die Vitamine zerkochen – wenig Wasser, niedrige Hitze",
+     "url": "https://www.heidelberg24.de/ratgeber/vitamin-d-vitamine-gemuese-garen-dampfen-braten-grillen-vitamin-c-vitamin-a-zr-93019245.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Grundsätze geprüft; die Garzeiten sind Richtwerte und hängen von Gerät und Gemüse ab.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k24",
+   "unterthema": "geraete",
+   "titel": "Nudeln garen mit ausgeschaltetem Herd",
+   "ziel": "Nudeln kochen und dabei deutlich weniger Energie verbrauchen.",
+   "ueblicher_weg": "Die Nudeln die ganze Packungszeit über sprudelnd kochen lassen.",
+   "kniff": "„Passives Garen“: Nudeln ins kochende Wasser, 2 Minuten sprudelnd kochen, dann Herd aus, Deckel drauf und für die Packungszeit ziehen lassen.",
+   "schritte": [
+    "Wasser mit Deckel zum Kochen bringen, salzen, Nudeln hinein und umrühren.",
+    "2 Minuten sprudelnd kochen lassen.",
+    "Herd ausschalten, Deckel fest auflegen.",
+    "Die auf der Packung angegebene Garzeit (oder 1–2 Minuten länger) ziehen lassen, dann probieren und abgießen."
+   ],
+   "warum": "Nudeln garen nicht wegen des Sprudelns, sondern weil die Stärke im heißen Wasser aufquillt und das Eiweiß fest wird – dafür reicht Wasser knapp unter dem Siedepunkt. Ein Topf mit Deckel verliert seine Wärme nur langsam; die meiste Energie geht beim offenen Kochen durch Verdampfen verloren. Den Tipp hat der Physik-Nobelpreisträger Giorgio Parisi bekannt gemacht. Ein Nudelhersteller wirbt mit bis zu 80 % weniger CO2 – das ist eine Herstellerangabe, unabhängig geprüft ist sie nicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Die Ersparnis hängt stark von Herd und Topf ab; belastbare unabhängige Messwerte fehlen."
+   },
+   "zeit": {
+    "ueblich_min": 12,
+    "kniff_min": 14
+   },
+   "kaufen": [],
+   "grenzen": "Auf dem Gasherd und in dünnen Töpfen kühlt das Wasser schneller ab – dann 1–2 Minuten länger ziehen lassen. Manche Köche finden, die Nudeln werden nicht ganz so bissfest. Bei sehr großen Mengen oder dicken Nudelsorten unbedingt probieren.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Nudeln passiv kochen – so einfach kannst du Energie sparen",
+     "url": "https://utopia.de/ratgeber/nudeln-passiv-kochen-so-einfach-kannst-du-energie-sparen/"
+    },
+    {
+     "titel": "Hackaday: Barilla's open-source tool for perfect pasta",
+     "url": "https://hackaday.com/2022/10/17/barillas-open-source-tool-for-perfect-pasta/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Methode geprüft; die 80-%-Angabe stammt vom Hersteller.",
+   "beste_wahl": false
+  },
+  {
+   "id": "k25",
+   "unterthema": "cent",
+   "titel": "Sattmacher für 50 Cent",
+   "ziel": "Eine warme, eiweißreiche und sättigende Mahlzeit für sehr wenig Geld.",
+   "ueblicher_weg": "Fertiggericht, Lieferdienst oder Imbiss – mehrere Euro pro Portion.",
+   "kniff": "Rote Linsen brauchen kein Einweichen und zerfallen in 15–20 Minuten zu einem cremigen Eintopf (Dal). Mit Zwiebel, Gewürzen und Dosentomaten wird daraus eine volle Mahlzeit für vier.",
+   "schritte": [
+    "1 Zwiebel und 1 Knoblauchzehe fein hacken und in 1 EL Öl glasig dünsten.",
+    "1 TL Currypulver (oder Kreuzkümmel und Kurkuma) kurz mitrösten.",
+    "250 g abgespülte rote Linsen, 1 Dose gehackte Tomaten und 750 ml Wasser dazugeben.",
+    "15–20 Minuten köcheln lassen, bis die Linsen zerfallen; ab und zu umrühren, mit Salz abschmecken.",
+    "Mit Reis oder Brot essen – ergibt 4 Portionen."
+   ],
+   "warum": "Rote Linsen werden geschält und meist halbiert verkauft. Ohne Schale dringt das Wasser sofort ins Innere: Die Stärke quillt in wenigen Minuten auf, die Linsen zerfallen von selbst und binden den Eintopf mit ihrer eigenen Stärke – ganz ohne Mehl oder Sahne. Linsen haben 25–30 % Eiweiß in der Trockenmasse und gehören damit zu den billigsten Eiweißquellen überhaupt. Mit Reis oder Brot dazu ergänzen sich Hülsenfrucht und Getreide gut.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.5,
+    "hinweis": "Pro Portion, geschätzt: 250 g rote Linsen ca. 0,50–0,75 € (500 g im Angebot 1,00–1,49 €), dazu Dosentomaten, Zwiebel, Gewürze; Reis oder Brot extra."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 25
+   },
+   "kaufen": [
+    {
+     "was": "Rote Linsen, 500 g",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=rote+linsen+500g"
+    }
+   ],
+   "grenzen": "Hülsenfrüchte können Blähungen machen – anfangs kleinere Portionen. Wer feste, ganze Linsen für einen Salat will, braucht Teller- oder Berglinsen; rote Linsen zerfallen immer. Hülsenfrüchte nie roh essen, sondern immer gar kochen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": {
+    "commons_datei": "3_types_of_lentil.png",
+    "lizenz": "CC BY-SA 2.5",
+    "urheber": "User:Justinc"
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Linse (Botanik) – Eiweißgehalt, Kochzeit",
+     "url": "https://de.wikipedia.org/wiki/Linse_(Botanik)"
+    },
+    {
+     "titel": "Prospektangebote: Rote Linsen (Angebotspreise 2026)",
+     "url": "https://www.prospektangebote.de/angebote/rote-linsen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Eiweißgehalt und Linsenpreise geprüft; der Portionspreis ist eine Schätzung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k26",
+   "unterthema": "cent",
+   "titel": "Frühstück für 30 Cent",
+   "ziel": "Ein sättigendes Frühstück, ohne morgens zu kochen.",
+   "ueblicher_weg": "Belegtes Brötchen beim Bäcker, Frühstück unterwegs oder Fertigmüsli.",
+   "kniff": "Abends Haferflocken mit Milch oder Joghurt in ein Glas geben („Overnight Oats“) – morgens ist ein cremiger Brei fertig.",
+   "schritte": [
+    "50 g Haferflocken mit 150 ml Milch (oder halb Joghurt, halb Milch) in ein Schraubglas geben.",
+    "Eine Prise Salz und nach Wunsch Zimt oder einen geriebenen Apfel dazu, umrühren.",
+    "Über Nacht in den Kühlschrank stellen.",
+    "Morgens Obst oder Nüsse darauf und kalt essen – oder 1–2 Minuten in der Mikrowelle erwärmen."
+   ],
+   "warum": "Haferflocken sind geschälte, gedämpfte und gewalzte Haferkörner. Durch das Dämpfen ist die Stärke schon teilweise aufgeschlossen, und das Walzen macht die Flocken dünn – darum quellen sie auch in kalter Milch weich. Hafer enthält viele lösliche Ballaststoffe (rund 10 g pro 100 g, darunter Glucane), die Flüssigkeit binden, den Brei cremig machen und lange satt halten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Haferflocken 50 g ca. 0,07 € (500 g ab 0,69 €), Milch geschätzt ca. 0,15–0,20 €, Obst je nach Saison extra."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2,
+    "hinweis": "2 Minuten am Abend, über Nacht quellen lassen."
+   },
+   "kaufen": [
+    {
+     "was": "Haferflocken, 500 g",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=haferflocken+500g"
+    }
+   ],
+   "grenzen": "Kalt eingeweicht ist die Konsistenz weicher als bei gekochtem Porridge – nicht jedermanns Sache. Im Kühlschrank aufbewahren und am nächsten Tag essen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Haferflocken (Herstellung, Ballaststoffe)",
+     "url": "https://de.wikipedia.org/wiki/Haferflocken"
+    },
+    {
+     "titel": "Supermarktcheck: Zarte Haferflocken 500 g (Preis)",
+     "url": "https://www.supermarktcheck.de/product/37860-ja-zarte-haferflocken-500g"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k27",
+   "unterthema": "reste",
+   "titel": "Gratis-Brühe aus Gemüseresten",
+   "ziel": "Gemüsebrühe, ohne Pulver zu kaufen und ohne extra Gemüse.",
+   "ueblicher_weg": "Brühpulver kaufen – und Schalen, Enden und Stängel wegwerfen.",
+   "kniff": "Saubere Gemüseabschnitte in einem Beutel im Gefrierfach sammeln. Ist der Beutel voll, alles mit Wasser bedecken und 45–60 Minuten auskochen.",
+   "schritte": [
+    "Saubere Reste sammeln: Zwiebelschalen und -enden, Möhrenenden, Lauchgrün, Selleriereste, Petersilien- und Kräuterstängel, Pilzstiele.",
+    "In einem Gefrierbeutel im Gefrierfach aufbewahren und nach und nach auffüllen.",
+    "Wenn der Beutel voll ist: alles in einen Topf, knapp mit kaltem Wasser bedecken, ein Lorbeerblatt und Pfefferkörner dazu.",
+    "45–60 Minuten leise köcheln, durch ein Sieb gießen, erst dann salzen.",
+    "Abgekühlt portionsweise einfrieren."
+   ],
+   "warum": "Viele Aromastoffe sitzen gerade in Schalen, Enden und Stängeln – Zwiebelschalen zum Beispiel geben der Brühe ihre goldene Farbe. Das Einfrieren hält die Reste frisch und hat einen Nebeneffekt: Eiskristalle beschädigen die Zellwände, sodass die Aromen beim Auskochen leichter ins Wasser übergehen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Kostet nur Energie zum Kochen – die Zutaten wären sonst Abfall."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 60
+   },
+   "kaufen": [],
+   "grenzen": "Kohl, Brokkoli und Rosenkohl machen die Brühe schweflig-bitter, Rote Bete färbt alles rot, viele Kartoffelschalen machen sie trüb. Nur gewaschene Reste verwenden – nichts Welkes, Faules oder Schimmliges. Ohne Salz schmeckt sie flacher als Pulverbrühe, deshalb am Ende kräftig abschmecken.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Brühe",
+     "url": "https://de.wikipedia.org/wiki/Br%C3%BChe"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "k28",
+   "unterthema": "reste",
+   "titel": "Der beste Bratreis ist von gestern",
+   "ziel": "Gebratener Reis, der körnig und leicht knusprig wird statt matschig.",
+   "ueblicher_weg": "Frisch gekochten, warmen Reis in die Pfanne geben – er klebt und wird breiig.",
+   "kniff": "Reis vom Vortag nehmen – richtig schnell abgekühlt und im Kühlschrank gelagert. Er ist trockener und fester, die Körner bleiben einzeln.",
+   "schritte": [
+    "Übrigen Reis direkt nach dem Essen flach in einer Dose ausbreiten, damit er schnell abkühlt, und spätestens nach einer Stunde in den Kühlschrank stellen.",
+    "Am nächsten Tag verwenden.",
+    "Pfanne oder Wok sehr heiß werden lassen, Öl dazugeben, den kalten Reis mit den Fingern zerkrümeln und hineingeben.",
+    "Unter Rühren braten, bis der Reis durch und durch dampfend heiß ist; dann Gemüse, Ei und Sojasoße dazu."
+   ],
+   "warum": "Beim Abkühlen ordnet sich die aufgequollene Reisstärke wieder neu (Retrogradation) – die Körner werden fester. Zugleich trocknet die Oberfläche im Kühlschrank etwas ab. Feste, trockene Körner kleben nicht aneinander, nehmen das Öl gleichmäßig auf und bekommen Röstaromen, statt im eigenen Dampf weich zu werden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Verwertet Reisreste, die sonst weggeworfen würden."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Reis, der stundenlang warm herumstand oder älter als ein bis zwei Tage ist, gehört nicht in die Pfanne, sondern in den Müll.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Reis enthält oft Sporen von Bacillus cereus, die das Kochen überleben. Zwischen etwa 7 und 48 °C können sie auskeimen und Giftstoffe bilden, die beim Aufwärmen nicht sicher zerstört werden. Deshalb: Reis schnell abkühlen (innerhalb einer Stunde), im Kühlschrank bei höchstens 7 °C lagern, innerhalb von ein bis zwei Tagen verbrauchen und beim Braten durch und durch heiß werden lassen. Nie lange lauwarm stehen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "BfR: Verbrauchertipps – Schutz vor lebensmittelbedingten Erkrankungen durch bakterielle Toxine",
+     "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-erkrankungen-durch-bakterielle-toxine.pdf"
+    },
+    {
+     "titel": "Pharmazeutische Zeitung: Fried-Rice-Syndrom vermeiden",
+     "url": "https://www.pharmazeutische-zeitung.de/fried-rice-syndrom-vermeiden-165908/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Hygieneregeln geprüft; die Erklärung zur Textur ist allgemeines Küchenwissen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k29",
+   "unterthema": "reste",
+   "titel": "Schlappes Gemüse wieder knackig",
+   "ziel": "Welken Salat, weiche Möhren, Radieschen oder Sellerie wieder knackig machen.",
+   "ueblicher_weg": "Wegwerfen.",
+   "kniff": "Das Gemüse 15–30 Minuten in eiskaltes Wasser legen.",
+   "schritte": [
+    "Welke Blätter oder Gemüsestücke putzen, Möhren und Sellerie am Ende frisch anschneiden.",
+    "In eine Schüssel mit kaltem Wasser und ein paar Eiswürfeln legen.",
+    "15–30 Minuten liegen lassen, dann gut abtropfen oder trockenschleudern."
+   ],
+   "warum": "Pflanzenzellen sind knackig, wenn sie prall mit Wasser gefüllt sind – der Wasserdruck in der Zelle (Turgor) spannt die Zellwände wie bei einem aufgepumpten Ball. Welkes Gemüse hat Wasser verloren, die Zellen sind schlaff, aber meist noch intakt. Im Wasserbad strömt durch Osmose Wasser zurück in die Zellen, und sie werden wieder prall. Der frische Anschnitt öffnet den Weg ins Gewebe.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Rettet Gemüse, das sonst im Müll landen würde."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [],
+   "grenzen": "Hilft nur, wenn das Gemüse bloß Wasser verloren hat. Matschiges, faulig riechendes oder schimmliges Gemüse wird davon nicht wieder gut. Nicht stundenlang im Wasser liegen lassen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Turgor",
+     "url": "https://de.wikipedia.org/wiki/Turgor"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "k30",
+   "unterthema": "frisch",
+   "titel": "Brot gehört nicht in den Kühlschrank",
+   "ziel": "Brot möglichst lange frisch und weich halten.",
+   "ueblicher_weg": "Brot in den Kühlschrank legen, damit es länger hält.",
+   "kniff": "Für 2–3 Tage bei Zimmertemperatur im Brotkasten oder Leinenbeutel lagern, Schnittfläche nach unten. Was länger halten soll, gleich in Scheiben einfrieren und direkt gefroren toasten.",
+   "schritte": [
+    "Für die nächsten 2–3 Tage: Brot am Stück in Brotkasten, Tontopf oder Leinenbeutel, die Schnittfläche nach unten auf das Brett.",
+    "Was in dieser Zeit nicht gegessen wird: am ersten Tag in Scheiben schneiden und portionsweise einfrieren.",
+    "Einzelne Scheiben gefroren in den Toaster oder für ein paar Minuten in den Ofen."
+   ],
+   "warum": "Brot wird altbacken, weil die Stärke in der Krume nach dem Backen langsam kristallisiert (Retrogradation) – nicht vor allem, weil es austrocknet. Diese Kristallbildung läuft knapp über dem Gefrierpunkt am schnellsten, also genau bei Kühlschranktemperatur. Bei −18 °C im Gefrierfach steht sie dagegen praktisch still. Zimmertemperatur ist für die kurze Lagerung am günstigsten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Weniger altes Brot im Müll."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Bei feucht-warmem Wetter schimmelt Brot bei Zimmertemperatur schnell – dann ist Einfrieren die beste Lösung. Eingefrorenes Brot schmeckt nach mehreren Monaten trockener.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "„Im Kühlschrank bleibt Brot länger frisch“ stimmt nur halb: Der Kühlschrank bremst Schimmel, macht Brot aber schneller altbacken. Besser: kurz bei Zimmertemperatur, länger im Gefrierfach.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Staling – Brot altert im Kühlschrank schneller",
+     "url": "https://en.wikipedia.org/wiki/Staling"
+    },
+    {
+     "titel": "ZDFheute: Brot frisch halten – so lagert man es richtig",
+     "url": "https://www.zdfheute.de/ratgeber/brot-frisch-halten-lagern-brotkasten-roggen-vollkorn-sauerteig-100.html"
+    },
+    {
+     "titel": "Lidl: Sollte ich Brot im Kühlschrank lagern?",
+     "url": "https://www.lidl.de/c/sollte-ich-brot-im-kuehlschrank-lagern/s10007449"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k31",
+   "unterthema": "frisch",
+   "titel": "Tomaten schmecken nur ungekühlt",
+   "ziel": "Tomaten mit vollem Aroma statt wässrigem Geschmack.",
+   "ueblicher_weg": "Tomaten im Kühlschrank aufbewahren.",
+   "kniff": "Ganze Tomaten bei Zimmertemperatur lagern, nicht neben Äpfeln. Wurden sie doch gekühlt, vor dem Essen einen Tag zimmerwarm liegen lassen.",
+   "schritte": [
+    "Ganze, unbeschädigte Tomaten in einer Schale bei Zimmertemperatur lagern, mit dem Stielansatz nach unten.",
+    "Nicht direkt neben Äpfel legen.",
+    "Reife Tomaten innerhalb weniger Tage essen.",
+    "Gekühlte Tomaten vor dem Essen mindestens einige Stunden, besser einen Tag, bei Zimmertemperatur liegen lassen."
+   ],
+   "warum": "Eine Studie der Universität Florida (Zhang u. a., PNAS 2016) zeigte: Die Aromastoffe der Tomate reagieren empfindlich auf Temperaturen unter etwa 12 °C. Eine Woche bei 5 °C senkt ihren Gehalt deutlich, weil die Kälte die Gene für die Aromabildung herunterfährt. Zucker und Säure bleiben gleich – deshalb schmeckt die Tomate dann „süß-sauer, aber nach nichts“. Nach dem Zurückwärmen erholen sich nur manche dieser Gene wieder.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Angeschnittene, sehr überreife oder beschädigte Tomaten gehören in den Kühlschrank und sollten bald gegessen werden. Bei großer Sommerhitze verderben reife Tomaten auch bei Zimmertemperatur schnell.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Zhang u. a. (2016): Chilling-induced tomato flavor loss, PNAS 113(44)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5098663"
+    },
+    {
+     "titel": "Öko-Test: Diese Lebensmittel sollte man nicht zusammen lagern (Ethylen)",
+     "url": "https://www.oekotest.de/essen-trinken/Diese-Lebensmittel-sollte-man-nicht-zusammen-lagern_15699_1.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k32",
+   "unterthema": "frisch",
+   "titel": "Harte Avocado schneller reif",
+   "ziel": "Unreife Avocado, Banane, Mango oder Kiwi schneller essreif bekommen.",
+   "ueblicher_weg": "Tagelang warten – oder teurere „verzehrfertige“ Ware kaufen.",
+   "kniff": "Die unreife Frucht zusammen mit einem reifen Apfel oder einer reifen Banane in eine Papiertüte stecken und bei Zimmertemperatur liegen lassen.",
+   "schritte": [
+    "Unreife Frucht und einen reifen Apfel (oder eine reife Banane) zusammen in eine Papiertüte legen.",
+    "Tüte locker verschließen und bei Zimmertemperatur liegen lassen.",
+    "Jeden Tag mit leichtem Daumendruck prüfen – oft ist eine Avocado nach ein bis drei Tagen weich.",
+    "Sobald sie reif ist, aus der Tüte nehmen und bald essen oder in den Kühlschrank legen."
+   ],
+   "warum": "Viele Früchte reifen auf ein Signal hin nach: das Pflanzengas Ethylen. Äpfel geben besonders viel davon ab, Bananen und Avocados reagieren stark darauf. In der Papiertüte sammelt sich das Gas um die Frucht, lässt aber Feuchtigkeit entweichen. Ethylen schaltet Reife-Enzyme ein: Stärke wird zu Zucker, und Enzyme bauen das Pektin zwischen den Zellen ab – die Frucht wird süßer und weicher.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Man kann unreife, oft günstigere Ware kaufen und selbst nachreifen lassen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1,
+    "hinweis": "1 Minute Arbeit; das Nachreifen dauert trotzdem ein bis mehrere Tage."
+   },
+   "kaufen": [],
+   "grenzen": "Klappt nur bei Früchten, die nachreifen (Avocado, Banane, Mango, Kiwi, Birne, Tomate) – nicht bei Zitrusfrüchten, Trauben oder Beeren. Umgekehrt gilt: Äpfel und Bananen getrennt lagern, wenn sie lange halten sollen. Plastiktüten fördern Schimmel.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Wegen Ethylen – diese Lebensmittel sollten nicht nebeneinander liegen",
+     "url": "https://www.oekotest.de/essen-trinken/Wegen-Ethylen-Diese-Lebensmittel-sollten-nicht-nebeneinander-liegen_15699_1.html"
+    },
+    {
+     "titel": "Öko-Test: Unreife Banane oder Mango gekauft? So reifen die Früchte schnell nach",
+     "url": "https://www.oekotest.de/essen-trinken/unreife-banane-oder-mango-gekauft-so-reifen-die-fruchte-schnell-nach_12549_1.html"
+    },
+    {
+     "titel": "Wikipedia (englisch): Pectin – Abbau beim Reifen",
+     "url": "https://en.wikipedia.org/wiki/Pectin"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k33",
+   "unterthema": "frisch",
+   "titel": "Der Avocadokern-Irrtum",
+   "ziel": "Angeschnittene Avocado oder Guacamole grün halten.",
+   "ueblicher_weg": "Den Kern in der Guacamole oder in der Avocadohälfte lassen.",
+   "kniff": "Statt auf den Kern auf Säure und Luftabschluss setzen: Schnittfläche mit Zitronen- oder Limettensaft bestreichen und Folie direkt auf die Oberfläche drücken.",
+   "schritte": [
+    "Schnittfläche der Avocado oder die glatt gestrichene Oberfläche der Guacamole dünn mit Zitronen- oder Limettensaft bestreichen.",
+    "Frischhaltefolie direkt auf die Oberfläche drücken, sodass keine Luft dazwischen bleibt.",
+    "Im Kühlschrank lagern.",
+    "Eine dünne braune Schicht vor dem Essen einfach abkratzen."
+   ],
+   "warum": "Das Braunwerden ist eine chemische Reaktion: Ein Enzym im Fruchtfleisch (Polyphenoloxidase) verwandelt mit Luftsauerstoff farblose Stoffe in braune. Der Kern schützt nur genau die Stelle, auf der er liegt – dort kommt keine Luft hin. Säure aus Zitrone oder Limette senkt den pH-Wert und bremst das Enzym, Vitamin C fängt zusätzlich Sauerstoff ab. Folie direkt auf der Oberfläche nimmt dem Enzym den Sauerstoff.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Säure und Folie verzögern das Braunwerden um einen bis wenige Tage, stoppen es aber nicht ganz. Der Zitronensaft verändert den Geschmack leicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Der Kern hält Guacamole nicht grün – er schützt nur die Fläche, die er bedeckt. Was wirklich hilft: Säure (Zitrone, Limette) und kein Luftkontakt.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Futura Sciences: Two ingredients are all you need to keep an avocado green",
+     "url": "https://www.futura-sciences.com/en/two-ingredients-are-all-you-need-to-keep-an-avocado-green-after-cutting-it_29228/"
+    },
+    {
+     "titel": "Live Science: Why do avocados turn brown so quickly?",
+     "url": "https://www.livescience.com/chemistry/why-do-avocados-turn-brown-so-quickly-and-are-they-ok-to-eat-at-that-point"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k34",
+   "unterthema": "frisch",
+   "titel": "Abgelaufen heißt nicht schlecht",
+   "ziel": "Weniger Lebensmittel wegwerfen und Geld sparen.",
+   "ueblicher_weg": "Alles wegwerfen, was das aufgedruckte Datum überschritten hat.",
+   "kniff": "Zwei Daten unterscheiden: Das Mindesthaltbarkeitsdatum („mindestens haltbar bis“) ist ein Qualitätsversprechen, kein Wegwerfdatum – nach Ablauf mit den Sinnen prüfen. Nur das Verbrauchsdatum („zu verbrauchen bis“) ist eine echte Grenze.",
+   "schritte": [
+    "Auf die Formulierung achten: „mindestens haltbar bis“ = MHD, „zu verbrauchen bis“ = Verbrauchsdatum.",
+    "MHD überschritten: Packung ansehen (aufgebläht, beschädigt?), öffnen, schauen, riechen, eine kleine Menge probieren.",
+    "Sieht, riecht und schmeckt alles normal, kann man es essen.",
+    "Verbrauchsdatum überschritten (z. B. Hackfleisch, frischer Fisch): nicht mehr essen – auch wenn es noch gut riecht."
+   ],
+   "warum": "Mit dem MHD sagt der Hersteller zu, dass ein ungeöffnetes, richtig gelagertes Produkt bis zu diesem Tag seine Eigenschaften wie Geschmack und Konsistenz behält. Laut Verbraucherzentrale ist es danach häufig noch bedenkenlos genießbar – Händler dürfen solche Ware sogar weiterverkaufen. Das Verbrauchsdatum ist dagegen für leicht verderbliche Lebensmittel vorgeschrieben, bei denen sich Keime vermehren können; nach Ablauf darf die Ware nicht mehr verkauft werden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Spart alles, was sonst ohne Grund im Müll landen würde."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Ist die Packung schon geöffnet, gilt das MHD nicht mehr. Die Sinnesprobe erkennt nicht jede Gefahr – darum gilt sie nur beim MHD, nie beim Verbrauchsdatum. Weiche Lebensmittel mit Schimmel komplett wegwerfen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Lebensmittel mit abgelaufenem Verbrauchsdatum („zu verbrauchen bis“) nicht mehr essen. Schwangere, Kleinkinder, ältere und abwehrgeschwächte Menschen sollten auch beim MHD besonders vorsichtig sein.",
+   "mythos": true,
+   "was_stimmt": "„Nach dem Datum ist es schlecht“ stimmt nur für das Verbrauchsdatum. Das Mindesthaltbarkeitsdatum ist kein Verfallsdatum – viele Produkte sind danach noch lange gut.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale: Mindesthaltbarkeitsdatum ist nicht gleich Verbrauchsdatum",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452"
+    },
+    {
+     "titel": "Verbraucherzentrale NRW: Mythen rund um das Mindesthaltbarkeitsdatum",
+     "url": "https://www.verbraucherzentrale.nrw/unsere-lebensmittel-mythen-mindesthaltbarkeitsdatum"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "k35",
+   "unterthema": "mythen",
+   "titel": "Verkocht der Alkohol wirklich?",
+   "ziel": "Wissen, wie viel Alkohol in Soße, Schmorbraten oder Kuchen bleibt – etwa wenn Kinder mitessen.",
+   "ueblicher_weg": "Annehmen, dass der Alkohol beim Kochen komplett verfliegt.",
+   "kniff": "Wer wirklich alkoholfrei kochen muss, ersetzt Wein durch Brühe mit einem Spritzer Essig oder Zitrone (Weißwein) oder Brühe mit etwas Traubensaft und Rotweinessig (Rotwein). Lange Schmorzeiten senken den Rest, aber nie auf null.",
+   "schritte": [
+    "Statt 100 ml Weißwein: 100 ml Brühe und 1 TL Weißweinessig oder Zitronensaft.",
+    "Statt 100 ml Rotwein: 80 ml Brühe, 20 ml roter Traubensaft und ein Spritzer Rotweinessig.",
+    "Wenn doch Wein: so früh wie möglich zugeben und ohne Deckel lange schmoren – das senkt den Rest am stärksten."
+   ],
+   "warum": "Alkohol siedet zwar schon bei 78 °C, verdampft aus einer Soße aber nur zusammen mit dem Wasser – und langsam. Messungen im Auftrag des US-Landwirtschaftsministeriums (Augustin u. a., 1992) ergaben ungefähr: Alkohol in kochende Flüssigkeit gegeben und sofort vom Herd: rund 85 % bleiben. Flambiert: rund 75 %. 15 Minuten gebacken oder geköchelt: rund 40 %. Nach 1 Stunde: rund 25 %, nach 2 Stunden: rund 10 %, nach 2,5 Stunden: rund 5 %.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Die Werte sind Durchschnitte aus Versuchen – Topfgröße, Deckel, Temperatur und Alkoholsorte verändern das Ergebnis. Ein Ersatz aus Brühe und Essig schmeckt nicht genau wie Wein, kommt aber in Soßen nah heran.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Gerichte mit Wein, Bier oder Schnaps sind auch nach langem Kochen nicht sicher alkoholfrei – das ist wichtig für Kinder, Schwangere und Menschen, die keinen Alkohol trinken dürfen oder wollen.",
+   "mythos": true,
+   "was_stimmt": "Alkohol verkocht nicht vollständig. Selbst nach zweieinhalb Stunden Schmoren bleibt etwa ein Zwanzigstel, nach kurzem Kochen oder Flambieren der größte Teil.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Augustin u. a. (1992): Alcohol retention in food preparation, J Am Diet Assoc (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1556354/"
+    },
+    {
+     "titel": "Idaho State University: No worries, the alcohol burns off during cooking – but does it really?",
+     "url": "https://isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prozentwerte aus der USDA-Tabelle, zitiert über Sekundärquellen; Ersatzmengen sind übliche Küchenpraxis.",
+   "beste_wahl": true
+  },
+  {
+   "id": "k36",
+   "unterthema": "mythen",
+   "titel": "Salz kocht nicht schneller, Öl klebt nicht weniger",
+   "ziel": "Nudelwasser schneller zum Kochen bringen und verhindern, dass Nudeln zusammenkleben.",
+   "ueblicher_weg": "Salz ins kalte Wasser, „damit es schneller kocht“, und Öl ins Wasser, „damit nichts klebt“.",
+   "kniff": "Was wirklich hilft: Deckel auf den Topf, Salz erst ins sprudelnde Wasser, kein Öl – und in den ersten zwei Minuten umrühren.",
+   "schritte": [
+    "Wasser mit Deckel aufkochen – das spart Zeit und Energie.",
+    "Salz erst ins sprudelnd kochende Wasser geben.",
+    "Nudeln hinein und in den ersten 1–2 Minuten mehrmals umrühren.",
+    "Kein Öl ins Wasser; die Soße erst nach dem Abgießen dazu."
+   ],
+   "warum": "Salz erhöht den Siedepunkt sogar – bei üblichen Mengen nur minimal (um Bruchteile eines Grades); einen messbaren Zeitvorteil gibt es nicht. Ins kalte Wasser gestreut, löst es sich langsam und kann am Boden von Edelstahltöpfen Flecken und Lochfraß machen. Öl schwimmt oben und berührt die Nudeln im Wasser kaum; beim Abgießen überzieht es sie aber mit einem Film, an dem die Soße schlechter haftet. Nudeln kleben, weil ihre Oberfläche in den ersten Minuten Stärke abgibt – Umrühren in dieser Zeit hält sie auseinander.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Öl im Nudelwasser spart sogar etwas."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Salz im Nudelwasser bleibt sinnvoll – für den Geschmack der Nudeln, nicht für die Kochzeit.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Salz macht Wasser nicht schneller kochend (eher minimal langsamer), und Öl verhindert das Kleben nicht – es sorgt nur dafür, dass die Soße abrutscht. Gegen Kleben hilft Umrühren.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Wann kommt das Salz ins Nudelwasser?",
+     "url": "https://www.oekotest.de/essen-trinken/Wann-kommt-das-Salz-ins-Nudelwasser-Am-Anfang--oder-erst-wenn-es-kocht_12807_1.html"
+    },
+    {
+     "titel": "Tagesspiegel: Warum kommt Salz erst kurz vor den Nudeln ins Wasser?",
+     "url": "https://www.tagesspiegel.de/gesundheit/warum-kommt-salz-erst-kurz-vor-den-nudeln-ins-wasser-1464145.html"
+    },
+    {
+     "titel": "Utopia: Mythos – Nudelwasser ohne Salz kocht schneller?",
+     "url": "https://utopia.de/ratgeber/mythos-nudelwasser-ohne-salz-kocht-schneller_179542"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k37",
+   "unterthema": "sicherheit",
+   "titel": "Ganze Eier in die Mikrowelle",
+   "ziel": "Ein Ei schnell garen oder ein gekochtes Ei aufwärmen.",
+   "ueblicher_weg": "Ei im Topf kochen.",
+   "kniff": "Finger weg: Eier mit Schale – und auch gekochte, geschälte Eier – nicht in der Mikrowelle erhitzen. Sichere schnelle Alternative: verquirltes Rührei in einer Tasse oder Schüssel, oder das Ei ganz normal im Topf mit wenig Wasser und Deckel kochen.",
+   "schritte": [],
+   "warum": "In der Mikrowelle erhitzt sich das Wasser im Inneren des Eis sehr schnell und ungleichmäßig. Der entstehende Dampf kann durch Schale oder festes Eiweiß nicht entweichen, der Druck steigt, bis das Ei platzt. Tückisch: Das passiert manchmal erst nach dem Herausnehmen, beim Anstechen oder Hineinbeißen – heißes Ei kann dann ins Gesicht spritzen. Bei verquirltem Ei gibt es keine geschlossene Hülle, in der sich Druck aufbauen kann.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch Spiegeleier können in der Mikrowelle platzen, wenn das Eigelb ganz bleibt – deshalb Eigelb vorher anstechen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Ganze Eier, gekochte Eier und Eier mit intaktem Eigelb nicht in der Mikrowelle erhitzen – Verbrühungs- und Verletzungsgefahr durch platzende Eier.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Diese 8 Lebensmittel gehören nicht in die Mikrowelle",
+     "url": "https://www.oekotest.de/essen-trinken/Diese-8-Lebensmittel-gehoeren-nicht-in-die-Mikrowelle_12093_1.html"
+    },
+    {
+     "titel": "Bosch: Was darf nicht in die Mikrowelle?",
+     "url": "https://www.bosch-home.com/de/service/hilfe-und-unterstuetzung/was-darf-nicht-in-die-mikrowelle"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k38",
+   "unterthema": "sicherheit",
+   "titel": "Selbst angesetztes Knoblauchöl im Regal",
+   "ziel": "Aromatisches Knoblauch-, Kräuter- oder Chiliöl auf Vorrat haben.",
+   "ueblicher_weg": "Fertiges Würzöl kaufen.",
+   "kniff": "Finger weg von selbst angesetztem Öl mit frischem Knoblauch, frischen Kräutern oder Chili, das wochenlang bei Zimmertemperatur steht. Sichere Alternative: Würzöl frisch für eine Mahlzeit anrühren und gleich verbrauchen – oder fertiges, industriell hergestelltes Würzöl kaufen.",
+   "schritte": [],
+   "warum": "An Knoblauch, Kräutern und Gemüse können Sporen des Bakteriums Clostridium botulinum haften, die aus dem Boden stammen. Im Öl gibt es keinen Sauerstoff, kaum Säure und genug Nährstoffe – bei Zimmertemperatur können die Sporen auskeimen und Botulinumtoxin bilden, eines der stärksten bekannten Gifte. Es riecht und schmeckt nach nichts. Ausbrüche durch Knoblauch in Öl sind aus den USA und Kanada bekannt; das Bundesinstitut für Risikobewertung rät davon ab, solche Öle im Haushalt herzustellen und aufzubewahren.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch der Kühlschrank macht selbst angesetztes Öl nicht zum Vorrat – laut Verbraucherhinweisen höchstens sehr kurz aufbewahren.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Bei Sehstörungen, Schluckbeschwerden oder Lähmungen nach dem Essen sofort ärztliche Hilfe holen (Verdacht auf Botulismus).",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "BfR: Selbst hergestellte Kräuteröle und in Öl eingelegtes Gemüse bergen gesundheitliche Risiken",
+     "url": "https://www.bfr.bund.de/cm/343/selbst-hergestellte-kraeuteroele-und-in-oel-eingelegte-gemuese-bergen-gesundheitliche-risiken.pdf"
+    },
+    {
+     "titel": "BfR: Selten, aber vermeidbar – Fragen und Antworten zum Botulismus",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "k39",
+   "unterthema": "sicherheit",
+   "titel": "Brennendes Fett mit Wasser löschen",
+   "ziel": "Ein Feuer im Topf oder in der Pfanne schnell löschen.",
+   "ueblicher_weg": "Der gefährliche Reflex: ein Glas Wasser darüberschütten.",
+   "kniff": "Finger weg vom Wasser. Sicher: Herd ausschalten, einen passenden Deckel oder ein Backblech auflegen und den Topf stehen lassen, bis er abgekühlt ist. Wenn das Feuer größer wird: Raum verlassen, Tür schließen, Notruf 112.",
+   "schritte": [],
+   "warum": "Brennendes Öl ist mehrere hundert Grad heiß. Wasser sinkt darin sofort nach unten, verdampft schlagartig und dehnt sich dabei um ein Vielfaches aus. Der Dampf reißt das brennende Fett als feinen Nebel mit nach oben – es entsteht eine meterhohe Stichflamme, die Fettexplosion. Ein Deckel dagegen nimmt dem Feuer den Sauerstoff. Gewöhnliche Haushalts-Löschdecken sind dafür oft ungeeignet, weil sie sich mit Fett vollsaugen können; für Fettbrände gibt es eigene Feuerlöscher (Brandklasse F).",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Fettbrandlöscher (Brandklasse F)",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=fettbrandl%C3%B6scher"
+    }
+   ],
+   "grenzen": "Auch andere wasserhaltige Flüssigkeiten (Getränke, Suppe) lösen eine Fettexplosion aus. Den brennenden Topf nicht wegtragen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Niemals Wasser auf brennendes Fett oder Öl. Deckel drauf, Herd aus – und bei Ausbreitung sofort raus und 112 rufen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Fettbrand (Fettexplosion, Löschen, Brandklasse F)",
+     "url": "https://de.wikipedia.org/wiki/Fettbrand"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "kaffee",
+   "titel": "Kaffee & Milchschaum",
+   "beschreibung": "Café-Getränke zu Hause – ohne teure Maschine.",
+   "kniffe": [
+    "k01",
+    "k02",
+    "k03",
+    "k04"
+   ],
+   "beste_wahl": "k01"
+  },
+  {
+   "id": "getraenke",
+   "titel": "Getränke",
+   "beschreibung": "Wasser, Eistee und schnell kalte Flaschen.",
+   "kniffe": [
+    "k05",
+    "k06",
+    "k07"
+   ],
+   "beste_wahl": "k05"
+  },
+  {
+   "id": "eis",
+   "titel": "Eis ohne Maschine",
+   "beschreibung": "Cremiges Eis aus dem Gefrierfach – ganz ohne Rühren.",
+   "kniffe": [
+    "k08",
+    "k09",
+    "k10"
+   ],
+   "beste_wahl": "k08"
+  },
+  {
+   "id": "bruehe",
+   "titel": "Brühe & Fond",
+   "beschreibung": "Kräftige Brühe ohne stundenlanges Köcheln.",
+   "kniffe": [
+    "k11",
+    "k12"
+   ],
+   "beste_wahl": "k11"
+  },
+  {
+   "id": "saucen",
+   "titel": "Saucen",
+   "beschreibung": "Emulsionen, die gelingen – und Soßen ohne Klumpen.",
+   "kniffe": [
+    "k13",
+    "k14",
+    "k15"
+   ],
+   "beste_wahl": "k14"
+  },
+  {
+   "id": "brot_pizza",
+   "titel": "Brot & Pizza schnell",
+   "beschreibung": "Teig ohne Hefe, Brot und Pizza von gestern wie frisch.",
+   "kniffe": [
+    "k16",
+    "k17",
+    "k18"
+   ],
+   "beste_wahl": "k16"
+  },
+  {
+   "id": "suesses",
+   "titel": "Tassenkuchen & Süßes",
+   "beschreibung": "Kuchen, Mousse und Kekse aus wenigen Zutaten.",
+   "kniffe": [
+    "k19",
+    "k20",
+    "k21"
+   ],
+   "beste_wahl": "k20"
+  },
+  {
+   "id": "geraete",
+   "titel": "Airfryer, Mikrowelle & Herd",
+   "beschreibung": "Die Geräte schlauer nutzen – und Energie sparen.",
+   "kniffe": [
+    "k22",
+    "k23",
+    "k24"
+   ],
+   "beste_wahl": "k22"
+  },
+  {
+   "id": "cent",
+   "titel": "Essen für Cent-Beträge",
+   "beschreibung": "Satt werden für wenige Cent pro Portion.",
+   "kniffe": [
+    "k25",
+    "k26"
+   ],
+   "beste_wahl": "k25"
+  },
+  {
+   "id": "reste",
+   "titel": "Reste retten",
+   "beschreibung": "Aus dem, was übrig ist, etwas Besseres machen.",
+   "kniffe": [
+    "k27",
+    "k28",
+    "k29"
+   ],
+   "beste_wahl": "k28"
+  },
+  {
+   "id": "frisch",
+   "titel": "Länger frisch",
+   "beschreibung": "Richtig lagern, schneller reifen, weniger wegwerfen.",
+   "kniffe": [
+    "k30",
+    "k31",
+    "k32",
+    "k33",
+    "k34"
+   ],
+   "beste_wahl": "k34"
+  },
+  {
+   "id": "mythen",
+   "titel": "Küchen-Mythen",
+   "beschreibung": "Was alle glauben – und was wirklich stimmt.",
+   "kniffe": [
+    "k35",
+    "k36"
+   ],
+   "beste_wahl": "k35"
+  },
+  {
+   "id": "sicherheit",
+   "titel": "Finger weg",
+   "beschreibung": "Gefährliche Abkürzungen: warum nicht – und was stattdessen.",
+   "kniffe": [
+    "k37",
+    "k38",
+    "k39"
+   ],
+   "beste_wahl": null
+  }
+ ]
+}

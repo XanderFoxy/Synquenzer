@@ -34,3 +34,6 @@ Kategorien-Plan (8): recht-grenze(pflicht), material-tpe-silikon, ganzkoerper-si
 Nächster Schritt: Generator-Skript bau/puppen_json.py schreiben -> JSON
 - [x] bau-puppen/teil1.py (Kopf + K1-K4) fertig
 - [x] bau-puppen/teil2.py (K5-K8) fertig
+- [x] arbeit/gral/daten/ab18-puppen.json geschrieben (8 Kategorien, ~52 KB), mit python3 geprüft, keine ID-Überschneidung mit erotik-ab18.json
+- Generator: bau-puppen/bauen.py (teil1.py, teil2.py) -> neu bauen: python3 bau-puppen/bauen.py arbeit/gral/daten/ab18-puppen.json
+- FERTIG. Nur noch Handback.

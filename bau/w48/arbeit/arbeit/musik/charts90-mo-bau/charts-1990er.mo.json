@@ -3017,7 +3017,8 @@
    },
    "original_album": {
     "titel": "Lauschgift",
-    "jahr": null
+    "jahr": 1995,
+    "jahr_quelle": "aus_wissen"
    },
    "kaufen": [
     {
@@ -3030,7 +3031,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Die%20Fantastischen%20Vier%20Lauschgift",
-     "hinweis": "Ursprüngliches Album „Lauschgift“: nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Ursprüngliches Album „Lauschgift“ (1995): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {
@@ -4049,7 +4050,8 @@
    },
    "original_album": {
     "titel": "Die neue S-Klasse",
-    "jahr": null
+    "jahr": 1997,
+    "jahr_quelle": "aus_wissen"
    },
    "kaufen": [
     {
@@ -4062,7 +4064,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Sabrina%20Setlur%20Die%20neue%20S-Klasse",
-     "hinweis": "Ursprüngliches Album „Die neue S-Klasse“: nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Ursprüngliches Album „Die neue S-Klasse“ (1997): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {
@@ -4683,19 +4685,30 @@
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
-    "art": "Single",
-    "titel": "La copa de la vida / The Cup of Life",
+    "art": "Album",
+    "titel": "Music of the World Cup: Allez! Ola! Ole!",
     "jahr": 1998,
-    "label": "Columbia",
-    "datum": "1998-03-09"
+    "label": "Sony Music Entertainment",
+    "datum": "1998-02-12",
+    "hinweis": "Die Single „La copa de la vida / The Cup of Life“ folgte 1998."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Vuelve",
+    "jahr": 1998,
+    "jahr_quelle": "aus_wissen"
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20La%20copa%20de%20la%20vida%20/%20The%20Cup%20of%20Life",
-     "hinweis": "Original-Single (1998, Columbia). Suchlink – im Shop die Ausgabe des Hit-Interpreten aus dem Erscheinungsjahr wählen (Single/Maxi), keine Sampler."
+     "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20Music%20of%20the%20World%20Cup%3A%20Allez%21%20Ola%21%20Ole%21",
+     "hinweis": "Erschien zuerst auf dem Album „Music of the World Cup: Allez! Ola! Ole!“ (1998). Suchlink – Originalalbum wählen, keine Sammlung."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20Vuelve",
+     "hinweis": "Ursprüngliches Album „Vuelve“ (1998): nächster Original-Weg, falls die Single digital fehlt."
     },
     {
      "shop": "iTunes/Apple Music",
@@ -9894,7 +9907,8 @@
    },
    "original_album": {
     "titel": "Tic Tac Toe",
-    "jahr": null
+    "jahr": 1996,
+    "jahr_quelle": "aus_wissen"
    },
    "kaufen": [
     {
@@ -9907,7 +9921,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Tic%20Tac%20Toe%20Tic%20Tac%20Toe",
-     "hinweis": "Ursprüngliches Album „Tic Tac Toe“: nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Ursprüngliches Album „Tic Tac Toe“ (1996): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {
@@ -10829,7 +10843,8 @@
    },
    "original_album": {
     "titel": "bayreuth eins",
-    "jahr": null
+    "jahr": 1998,
+    "jahr_quelle": "aus_wissen"
    },
    "kaufen": [
     {
@@ -10842,7 +10857,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Witt%20/%20Heppner%20bayreuth%20eins",
-     "hinweis": "Ursprüngliches Album „bayreuth eins“: nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Ursprüngliches Album „bayreuth eins“ (1998): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {
@@ -11578,7 +11593,8 @@
    },
    "original_album": {
     "titel": "4:99",
-    "jahr": null
+    "jahr": 1999,
+    "jahr_quelle": "aus_wissen"
    },
    "kaufen": [
     {
@@ -11591,7 +11607,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Die%20Fantastischen%20Vier%204%3A99",
-     "hinweis": "Ursprüngliches Album „4:99“: nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Ursprüngliches Album „4:99“ (1999): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {

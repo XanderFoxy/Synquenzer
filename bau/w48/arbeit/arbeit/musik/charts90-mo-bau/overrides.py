@@ -66,4 +66,4 @@ W = {
 # Albumjahre ohne gelesene Albumquelle (aus Wissen, im Datensatz markiert)
 AJ = {'Reim': 1990, 'The Three Musketeers: Original Motion Picture Soundtrack': 1993, 'Move Until We Fly': 1990, 'Sugar Tax': 1991, 'Tourism': 1992,
       'Four Weddings and a Funeral': 1994, 'Don Juan DeMarco: Original Motion Picture Soundtrack': 1995, 'The Mission': 1996, 'Never Say Never': 1998,
-      'Dance with Me': 1993, 'Replugged': 1993}
+      'Dance with Me': 1993, 'Replugged': 1993, 'Lauschgift': 1995, 'Die neue S-Klasse': 1997, 'Tic Tac Toe': 1996, '4:99': 1999, 'bayreuth eins': 1998, 'Vuelve': 1998}

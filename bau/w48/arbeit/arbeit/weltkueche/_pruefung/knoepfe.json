@@ -11,24 +11,6 @@
   },
   {
    "r": "#/",
-   "text": "Alle 194",
-   "sig": "button||chip|data-f=alle||button",
-   "wirkung": false,
-   "maxLongtask": 60,
-   "cls": 0,
-   "fehler": []
-  },
-  {
-   "r": "#/",
-   "text": "WeltberühmtSpanienGebrannter Käsekuchen ",
-   "sig": "a||highlight||#/g/*|",
-   "wirkung": true,
-   "maxLongtask": 64,
-   "cls": 0,
-   "fehler": []
-  },
-  {
-   "r": "#/",
    "text": "Über diese Sammlung",
    "sig": "summary|||||",
    "wirkung": false,
@@ -46,29 +28,20 @@
    "fehler": []
   },
   {
+   "r": "#/merkliste",
+   "text": "Gerichte entdecken",
+   "sig": "a||erst.knopf||#/|",
+   "wirkung": true,
+   "maxLongtask": 88,
+   "cls": 0,
+   "fehler": []
+  },
+  {
    "r": "merk+#/merkliste",
    "text": "Zum Inhalt",
    "sig": "a||sprung||#ansicht|",
    "wirkung": false,
    "maxLongtask": 0,
-   "cls": 0,
-   "fehler": []
-  },
-  {
-   "r": "merk+#/merkliste",
-   "text": "Zurück",
-   "sig": "a|#zurueck|kopf-knopf||#/|",
-   "wirkung": true,
-   "maxLongtask": 54,
-   "cls": 0,
-   "fehler": []
-  },
-  {
-   "r": "#/g/us-chili-con-carne",
-   "text": "Zurück",
-   "sig": "a|#zurueck|kopf-knopf||#/|",
-   "wirkung": true,
-   "maxLongtask": 64,
    "cls": 0,
    "fehler": []
   }

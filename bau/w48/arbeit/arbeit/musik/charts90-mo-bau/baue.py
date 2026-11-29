@@ -113,7 +113,10 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
         album = dict(titel=alb_name, jahr=aj[0] if aj else None)
         if ainfo:
             album['quelle'] = ainfo['url']
-            if 'various' in ainfo['artist'] and 'soundtrack' not in ainfo['typ']: kompil = album; album = None
+            if 'various' in ainfo['artist'] and 'soundtrack' not in ainfo['typ']:
+                kompil = album; album = None
+                alt = erstes_album((db or {}).get('album'))
+                if alt and alt != kompil['titel'] and alt not in ('–', '-'): album = dict(titel=alt, jahr=None)
             elif 'compilation' in ainfo['typ'] or 'greatest' in ainfo['typ']: album['art'] = 'Sammlung des Künstlers'
             elif 'soundtrack' in ainfo['typ']: album['art'] = 'Soundtrack'
             # erschien das Album sicher vor der Single? -> Album ist die Erstveröffentlichung

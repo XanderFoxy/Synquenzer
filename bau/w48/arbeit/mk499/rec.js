@@ -291,7 +291,6 @@ const bPack=el('button','mkr-btn go','Wellen an den Bau geben');on(bPack,'click'
 F.append(seg,bPack);
 d.append(H,tabs,B,F);
 Q.ui={d,own:H.querySelector('.mkr-own'),tabs,B,pr,pd,pb,dev,warn,bMic,cv,mv,sN,sT,sL,sS,bPrev,bRec,bNext,list,bTest,bFiles,bAna,bStop,inT,inF,tRes,bar:bar.firstChild,bT,fl,bSum,rp,bSto,sOwn,sPh,bPack};
-guardTouch(d);
 }
 function goStep(k){if(Q.rec)return;Q.k=clamp(k,1,NS);Q.last=null;render();const b=Q.ui&&Q.ui.list.querySelector('button[data-k="'+Q.k+'"]');if(b)try{b.scrollIntoView({block:'nearest',inline:'center'});}catch(e){}}
 function txtSt(s){return!s?'':s.st==='ok'?'✓ '+(s.why.length?s.why.join(' · '):'gut'):(s.st==='warn'?'△ ':'✗ ')+s.why.join(' · ');}
@@ -415,13 +414,13 @@ Q.ana=false;render();
 // ---------- Dateien ----------
 async function filesIn(list,test){
 const L=[...(list||[])];if(!L.length)return;
-if(test){const f=L[0];const it={name:f.name,f,m:{k:1},test:true};Q.files=[it].concat(Q.files.filter(x=>!x.test));await filesRun([it]);return;}
-Q.files=L.map(f=>({name:f.name,f,m:mapName(f.name)}));Q.prog=0;Q.progT=Q.files.length+' Dateien · '+Q.files.filter(x=>x.m).length+' zugeordnet';render();
+if(test){const f=L[0];const it={name:f.name,f,m:{k:1},test:true};Q.files=[it].concat(Q.files.filter(x=>!x.test));Q.filesV=(Q.filesV||0)+1;await filesRun([it]);return;}
+Q.files=L.map(f=>({name:f.name,f,m:mapName(f.name)}));Q.filesV=(Q.filesV||0)+1;Q.prog=0;Q.progT=Q.files.length+' Dateien · '+Q.files.filter(x=>x.m).length+' zugeordnet';render();
 if(Q.files.every(x=>x.m))filesRun();
 }
 function filesPaint(){
 const u=Q.ui;if(!u)return;const box=u.fl;
-if(box._n!==Q.files.length){box._n=Q.files.length;box.innerHTML='';
+if(box._v!==Q.filesV){box._v=Q.filesV;box.innerHTML='';
 Q.files.forEach((it,i)=>{const row=el('div','mkr-fr'),b=el('b','',esc(it.name)),sel=document.createElement('select');sel.setAttribute('aria-label','Zuordnung für '+it.name);
 const opts=[['','– zuordnen –'],['k1','Test'],['k2','Bezug (Säge)']];for(let n=1;n<=64;n++)opts.push(['k'+(n+2),'Welle '+n]);for(let g=1;g<=57;g+=8)opts.push(['g'+g,'Sammel '+g+'–'+(g+7)]);opts.push(['k'+NS,'Stille']);
 sel.innerHTML=opts.map(([v,l])=>'<option value="'+v+'">'+esc(l)+'</option>').join('');
