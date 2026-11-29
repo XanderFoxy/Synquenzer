@@ -33,3 +33,6 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 - roh/lied-artikel.json (Liedartikel mit Infobox Autor/Text/Musik/Produzent/Album)
 - werkzeug/merge.py -> teil-lieder.json: 995 Lieder für andere (121 mit DE-Chart, 141 mit geprüften Autorenangaben, 68 mit Mitautoren); eigene Acts (MT, BS, Bohlen, Steve Benson, Sunday, Monza, Major T. usw.) ausgeschlossen und gezählt
 - Nächster Schritt: werkzeug/alben.py (handverlesene Alben mit Belegen) + bau_json.py (Endformat bohlen-produktionen.json + Alphaville-Prüfung)
+## Stand 8
+- werkzeug/alben.py -> teil-alben-final.json (44 Alben/Soundtracks mit Belegen, DE-Albumcharts automatisch)
+- Nächster Schritt: Alphaville-Titel in der Liste suchen (Cover?), dann werkzeug/bau_json.py -> bohlen-produktionen.json, python3-Prüfung

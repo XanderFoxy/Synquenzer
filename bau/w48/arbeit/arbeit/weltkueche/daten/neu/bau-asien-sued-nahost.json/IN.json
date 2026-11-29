@@ -1,0 +1,157 @@
+{
+"land": "Indien", "iso2": "IN",
+"referenz": {
+ "name_des_gerichts": "Biryani",
+ "schon_vorhanden": true,
+ "warum": "Indien hat kein offizielles und nicht einmal ein allgemein anerkanntes Nationalgericht – die Küchen der Regionen sind zu verschieden; genannt werden unter anderem Khichdi, Dal, Biryani, Butter Chicken und Dosa. Biryani ist als Referenz am besten belegt: Es ist seit Jahren das meistbestellte Gericht der großen indischen Lieferdienste, wird im ganzen Land zu Hochzeiten und Festen gekocht und ist im Ausland eines der bekanntesten indischen Gerichte. Ehrlich zum Streit: Viele Inderinnen und Inder sehen eher Dal mit Reis oder Roti als das wahre Alltagsessen des Landes, und große Teile Indiens essen vegetarisch, Biryani dagegen meist mit Fleisch. Deshalb zeigen die weiteren Gerichte auch die vegetarische Alltagsküche sowie Süd- und Westindien.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag India|https://en.wikipedia.org/wiki/National_dish", "Biryani – Wikipedia (englisch): meistbestelltes Gericht bei indischen Lieferdiensten|https://en.wikipedia.org/wiki/Biryani"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Butter Chicken (Hähnchen in Tomaten-Butter-Soße)",
+  "original": "Murgh makhani (मुर्ग़ मखनी)",
+  "kurz": "Zartes Tandoori-Hähnchen in einer samtigen, mild-würzigen Soße aus Tomaten, Butter und Sahne – das Gericht, mit dem viele Menschen weltweit die indische Küche kennenlernen. Nicht zu verwechseln mit dem britisch geprägten Chicken Tikka Masala, das sehr ähnlich ist.",
+  "herkunft": "Butter Chicken wurde im Restaurant Moti Mahal in Daryaganj in Alt-Delhi bekannt, das nach der Teilung Indiens 1947 von Punjabi-Flüchtlingen aus Peschawar gegründet wurde; in den 1950er-Jahren machte es das Gericht berühmt. Der Überlieferung nach entstand es, um übrig gebliebenes Tandoori-Hähnchen in einer Soße aus Tomaten und Butter (makhan) wieder saftig zu machen. Wer genau es erfand, ist umstritten: Die Nachfahren von Kundan Lal Gujral und von Kundan Lal Jaggi streiten darüber seit 2024 sogar vor Gericht. Heute steht Butter Chicken auf den Karten indischer Restaurants auf allen Kontinenten.",
+  "urrezept": "Hähnchen wird in Joghurt, Ingwer, Knoblauch und Gewürzen mariniert und im Tandoor-Lehmofen gegrillt. Die Soße entsteht aus gekochten, passierten Tomaten mit viel Butter, Sahne, Kaschmir-Chili und getrockneten Bockshornkleeblättern (Kasuri Methi); das Fleisch zieht darin kurz durch.",
+  "heute": "Zu Hause wird das Hähnchen meist im Ofen oder in der Pfanne gegart. Viele Rezepte binden die Soße mit Cashewpaste. Es gibt vegetarische Fassungen mit Paneer (Paneer Makhani).",
+  "echt_tipps": ["Hähnchen mindestens 2 Stunden in Joghurt marinieren und sehr heiß anbraten oder grillen, damit Röstaromen entstehen", "Kaschmir-Chili gibt Farbe ohne große Schärfe", "Getrocknete Bockshornkleeblätter (Kasuri Methi) zwischen den Händen zerreiben und zum Schluss zugeben – sie machen den typischen Duft", "Die Tomatensoße fein passieren, damit sie samtig wird"],
+  "beruehmte_versionen": [{"wer": "Moti Mahal, Daryaganj (Delhi)", "was": "Das Restaurant, in dem das Gericht in den 1950er-Jahren bekannt wurde; um die Erfindung streiten heute zwei Gründerfamilien."}],
+  "zutaten": ["700|g|Hähnchenschenkel ohne Haut und Knochen, in Stücken", "150|g|Joghurt (Marinade)", "1|EL|Ingwerpaste", "1|EL|Knoblauchpaste", "2|TL|Kaschmir-Chilipulver", "1|TL|Garam Masala", "1|TL|Salz", "800|g|reife Tomaten oder passierte Tomaten", "80|g|Butter", "150|ml|Sahne", "2|EL|Cashewkerne, eingeweicht und püriert (nach Wunsch)", "1|EL|getrocknete Bockshornkleeblätter (Kasuri Methi)", "1|TL|Zucker oder Honig", "1|EL|Öl"],
+  "portionen": 4,
+  "schritte": [
+   "Hähnchen mit Joghurt, der Hälfte von Ingwer und Knoblauch, 1 TL Chili, Garam Masala und Salz mischen und mindestens 2 Stunden kühl marinieren.",
+   "Hähnchen auf einem Blech unter dem heißen Grill oder bei 250 °C Oberhitze 12–15 Minuten garen, bis es Röstflecken hat.",
+   "Tomaten grob schneiden, mit 100 ml Wasser 15 Minuten weich kochen und durch ein Sieb streichen.",
+   "Öl und die Hälfte der Butter im Topf erhitzen, restlichen Ingwer, Knoblauch und Chili 1 Minute anschwitzen, Tomatenpüree zugeben und 15 Minuten dick einkochen.",
+   "Cashewpaste, Zucker und restliche Butter einrühren, Hähnchen zugeben und 5 Minuten ziehen lassen.",
+   "Sahne und zerriebene Bockshornkleeblätter einrühren, abschmecken und mit Naan oder Reis servieren."
+  ],
+  "zeit_min": 60, "schwierigkeit": "mittel",
+  "quellen": ["Butter chicken – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Butter_chicken", "Butter Chicken – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Butter_Chicken"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "Steht in indischen Restaurants in Europa, Amerika, Australien und Asien auf praktisch jeder Karte und ist als Fertigsoße in Supermärkten vieler Länder erhältlich."
+ },
+ {
+  "name": "Samosa (frittierte Teigtaschen mit Kartoffel-Erbsen-Füllung)",
+  "original": "Samosa (समोसा); in Bengalen Shingara",
+  "kurz": "Knusprige, dreieckige Teigtaschen mit würziger Kartoffel-Erbsen-Füllung, dazu Minz- und Tamarindenchutney – Indiens berühmtester Snack.",
+  "herkunft": "Die Samosa stammt nicht ursprünglich aus Indien: Gefüllte Teigtaschen namens Sanbusak oder Sanbusaj sind schon in arabischen Kochbüchern des 10. bis 13. Jahrhunderts beschrieben, der Name geht auf das persische Sanbosag zurück. Köche aus Zentralasien und dem Nahen Osten brachten sie im 13. oder 14. Jahrhundert an die Höfe des Sultanats Delhi; der Dichter Amir Khusrau schrieb um 1300, die Fürsten äßen Samosas aus Fleisch, Ghee und Zwiebeln. Die heute typische Kartoffelfüllung ist jünger, denn Kartoffeln wurden in Indien erst lange nach 1600 verbreitet. Heute ist die Samosa in ganz Südasien und weit darüber hinaus Straßensnack, Teatime-Gebäck und Partyessen.",
+  "urrezept": "Ein mürber Teig aus Mehl, Salz und reichlich Ghee oder Öl wird zu Halbkreisen ausgerollt, zu Tüten geformt, mit Kartoffeln, Erbsen und Gewürzen wie Kreuzkümmel, Koriander, Chili und getrocknetem Mangopulver gefüllt, verschlossen und langsam in Öl ausgebacken.",
+  "heute": "Neben der Kartoffelfüllung gibt es Samosas mit Hackfleisch, Linsen, Paneer oder Nudeln. In Großbritannien, Ostafrika und den Golfstaaten gehören sie fest zur Alltagsküche, und Tiefkühl-Samosas gibt es in vielen Ländern.",
+  "echt_tipps": ["Fett in den Teig gut einreiben, bis er sich wie feuchter Sand anfühlt – das macht ihn mürbe mit kleinen Blasen", "Bei niedriger Hitze (etwa 150 °C) langsam ausbacken, nicht zu heiß", "Getrocknetes Mangopulver (Amchur) gibt der Füllung die Säure", "Mit grünem Minz-Koriander-Chutney und süß-saurem Tamarindenchutney servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["250|g|Weizenmehl", "60|ml|Öl oder geschmolzenes Ghee (Teig)", "1|TL|Ajowan (Königskümmel), nach Wunsch", "1|TL|Salz (Teig)", "90|ml|kaltes Wasser", "500|g|Kartoffeln, gekocht und grob zerdrückt", "100|g|Erbsen (TK)", "1|TL|Kreuzkümmelsamen", "1|EL|Ingwer, fein gehackt", "2|Stück|grüne Chilis, fein gehackt", "1|TL|Koriander, gemahlen", "1|TL|Garam Masala", "1|TL|Amchur (getrocknetes Mangopulver)", "2|EL|Koriandergrün, gehackt", "1|TL|Salz (Füllung)", "1|l|Öl zum Frittieren"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Ajowan und Salz mischen, Öl einreiben, bis die Masse krümelig ist, dann mit dem Wasser zu einem festen Teig kneten. 30 Minuten abgedeckt ruhen lassen.",
+   "Für die Füllung Kreuzkümmel in 1 EL Öl anrösten, Ingwer und Chili 1 Minute mitbraten, Erbsen, Kartoffeln und die übrigen Gewürze zugeben, 3 Minuten braten, Koriander unterheben und abkühlen lassen.",
+   "Teig in 6 Kugeln teilen, jede zu einem Oval ausrollen und quer halbieren.",
+   "Jeden Halbkreis zu einer Tüte formen, die Naht mit Wasser verkleben, füllen und den oberen Rand fest zusammendrücken.",
+   "Öl auf etwa 150 °C erhitzen und die Samosas 10–12 Minuten langsam goldbraun ausbacken, dabei wenden.",
+   "Auf Küchenpapier abtropfen lassen und warm mit Chutneys servieren."
+  ],
+  "zeit_min": 90, "schwierigkeit": "mittel",
+  "quellen": ["Samosa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Samosa", "Samosa – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Samosa"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "In Europa, Nordamerika, Afrika, Asien und Australien in Restaurants, Imbissen und Tiefkühltheken verbreitet und unter ihrem Namen allgemein bekannt."
+ },
+ {
+  "name": "Dal Tadka (gelbe Linsen mit Gewürzöl)",
+  "original": "Dāl tadkā (दाल तड़का)",
+  "kurz": "Weich gekochte gelbe Linsen, über die zum Schluss heißes Ghee mit Kreuzkümmel, Knoblauch und Chili gegossen wird – das Alltagsessen, das in fast jedem indischen Haushalt auf den Tisch kommt.",
+  "herkunft": "Dal bezeichnet in Indien sowohl getrocknete, geschälte Hülsenfrüchte als auch das daraus gekochte Gericht. Linsen, Erbsen und Bohnen sind seit Jahrtausenden Grundlage der Ernährung auf dem Subkontinent und für die vielen Vegetarier die wichtigste Eiweißquelle. Typisch ist das Tadka (auch Tarka, Chaunk oder Phoran): Gewürze werden in heißem Fett angeröstet und kurz vor dem Servieren über die gekochten Linsen gegossen. Jede Region hat ihre eigene Form, vom südindischen Sambar bis zum Dal Makhani aus dem Punjab.",
+  "urrezept": "Geschälte gelbe Straucherbsen (Toor Dal) oder Mungbohnen (Moong Dal) werden mit Kurkuma und Salz weich gekocht. In Ghee werden Kreuzkümmel, Knoblauch, getrocknete Chilis und eine Prise Asafoetida angeröstet und zischend über die Linsen gegossen.",
+  "heute": "Im Schnellkochtopf ist Dal in einer Viertelstunde fertig. In Restaurants kommt das Tadka oft am Tisch darüber, damit man das Zischen hört.",
+  "echt_tipps": ["Linsen vor dem Kochen gut waschen, bis das Wasser klar bleibt", "Das Tadka erst ganz am Ende zubereiten und sofort darübergießen", "Eine Prise Asafoetida (Hing) gibt die typische Tiefe", "Dal nicht zu dick kochen – er soll sich mit Reis vermischen lassen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["200|g|gelbe Linsen (Toor Dal oder Moong Dal)", "800|ml|Wasser", "0.5|TL|Kurkuma", "1|Stück|Tomate, gewürfelt", "1|TL|Salz", "2|EL|Ghee", "1|TL|Kreuzkümmelsamen", "3|Zehen|Knoblauch, in Scheiben", "2|Stück|getrocknete rote Chilis", "1|Prise|Asafoetida (Hing)", "0.5|TL|Kaschmir-Chilipulver", "2|EL|Koriandergrün, gehackt", "0.5|Stück|Zitrone (Saft)"],
+  "portionen": 4,
+  "schritte": [
+   "Linsen waschen, mit Wasser, Kurkuma und Tomate aufkochen, abschäumen und halb zugedeckt 30–35 Minuten weich kochen. Mit dem Schneebesen glatt rühren und salzen.",
+   "Ghee in einer kleinen Pfanne erhitzen, Kreuzkümmel darin aufploppen lassen.",
+   "Knoblauch zugeben und goldgelb braten, dann getrocknete Chilis und Asafoetida kurz mitbraten.",
+   "Pfanne vom Herd nehmen, Chilipulver einrühren und das heiße Gewürzöl sofort über die Linsen gießen.",
+   "Mit Koriander und Zitronensaft abschmecken und mit Reis oder Roti servieren."
+  ],
+  "zeit_min": 45, "schwierigkeit": "leicht",
+  "quellen": ["Dal – Wikipedia (englisch), Abschnitt Preparation/Tadka|https://en.wikipedia.org/wiki/Dal", "Dal (Gericht) – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Dal_(Gericht)"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In indischen Restaurants weltweit auf der Karte, aber als einzelnes Gericht weniger allgemein bekannt als Butter Chicken oder Samosa."
+ },
+ {
+  "name": "Palak Paneer (Frischkäse in Spinatsoße)",
+  "original": "Pālak panīr (पालक पनीर)",
+  "kurz": "Würfel aus mildem indischem Frischkäse in einer cremigen, würzigen Spinatsoße – Nordindiens bekanntestes vegetarisches Hauptgericht.",
+  "herkunft": "Paneer ist ein frischer, nicht reifender Käse, der durch Gerinnen heißer Milch mit Säure entsteht und in Nordindien die wichtigste Eiweißquelle der vegetarischen Küche ist. Palak Paneer verbindet ihn mit Spinat (Palak) und ist besonders mit der Punjabi-Küche und den Fernfahrer-Lokalen (Dhabas) am Straßenrand verbunden. Verwandt ist Saag Paneer, für das auch andere Blattgemüse wie Senfblätter verwendet werden.",
+  "urrezept": "Spinat wird kurz blanchiert und püriert, dann mit in Ghee angebratenen Zwiebeln, Tomaten, Ingwer, Knoblauch und Gewürzen gekocht. Zum Schluss kommen Paneerwürfel und etwas Sahne oder Butter hinein.",
+  "heute": "Paneer gibt es fertig zu kaufen; manche braten ihn vorher goldbraun an. Statt Paneer wird manchmal Tofu verwendet, dann ist das Gericht vegan.",
+  "echt_tipps": ["Spinat nur 1–2 Minuten blanchieren und in Eiswasser abschrecken, damit er leuchtend grün bleibt", "Paneer vor dem Einlegen 10 Minuten in heißes Salzwasser legen, dann wird er weich", "Die Soße nicht lange kochen, sonst wird sie graugrün", "Zum Schluss getrocknete Bockshornkleeblätter und einen Löffel Sahne"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|frischer Blattspinat", "250|g|Paneer, in Würfeln", "2|EL|Ghee oder Öl", "1|TL|Kreuzkümmelsamen", "1|Stück|Zwiebel, fein gehackt", "1|Stück|Tomate, gewürfelt", "1|EL|Ingwer, gerieben", "2|Zehen|Knoblauch, gehackt", "1|Stück|grüne Chili", "1|TL|Garam Masala", "0.5|TL|Kurkuma", "1|TL|getrocknete Bockshornkleeblätter (Kasuri Methi)", "3|EL|Sahne", "1|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Spinat waschen, 1–2 Minuten in kochendem Wasser blanchieren, in Eiswasser abschrecken und mit der Chili fein pürieren.",
+   "Paneerwürfel 10 Minuten in heißes Salzwasser legen.",
+   "Ghee erhitzen, Kreuzkümmel aufploppen lassen, Zwiebel goldgelb braten, Ingwer und Knoblauch 1 Minute mitbraten.",
+   "Tomate, Kurkuma und Garam Masala zugeben und 5 Minuten zu einer dicken Masse einkochen.",
+   "Spinatpüree und Salz einrühren, 3–4 Minuten erhitzen, Paneer abgießen und unterheben.",
+   "Bockshornkleeblätter zerreiben, mit der Sahne unterrühren und sofort mit Naan, Roti oder Reis servieren."
+  ],
+  "zeit_min": 40, "schwierigkeit": "leicht",
+  "quellen": ["Palak paneer – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Palak_paneer", "Paneer – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Paneer"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In indischen Restaurants weltweit Standard, aber außerhalb davon weniger allgemein bekannt als Butter Chicken oder Samosa."
+ },
+ {
+  "name": "Chana Masala (Kichererbsen-Curry)",
+  "original": "Chana masālā / Chhole (छोले)",
+  "kurz": "Kichererbsen in einer kräftigen, säuerlich-würzigen Tomaten-Zwiebel-Soße – in Nordindien mit frittiertem Brot als Chole Bhature ein Klassiker. International auch „Chole“ oder „Chickpea Curry“.",
+  "herkunft": "Chana Masala ist ein Grundgericht der nordindischen und pakistanischen Küche, besonders des Punjab. Kichererbsen werden über Nacht eingeweicht, weich gekocht und in einer Soße aus Zwiebeln, Tomaten, Ingwer, Knoblauch und Gewürzen geschmort; die Säure kommt von getrocknetem Mangopulver oder Granatapfelkernen. In Delhi und im Punjab isst man es oft mit Bhatura, einem aufgeblähten frittierten Brot, oder mit Kulcha.",
+  "urrezept": "Getrocknete Kichererbsen werden eingeweicht und mit Teeblättern oder schwarzem Tee gekocht, was ihnen eine dunkle Farbe gibt, und dann in einer gut gebratenen Zwiebel-Tomaten-Masala mit Kreuzkümmel, Koriander, Garam Masala und Amchur geschmort.",
+  "heute": "Viele nehmen Kichererbsen aus der Dose. Fertige Chana-Masala-Gewürzmischungen gibt es in jedem indischen Laden.",
+  "echt_tipps": ["Ein Teebeutel im Kochwasser macht die Kichererbsen dunkel wie im Punjab", "Die Zwiebel-Tomaten-Basis so lange braten, bis sich das Öl absetzt", "Ein paar Kichererbsen zerdrücken, das bindet die Soße", "Mit rohen Zwiebelringen, Ingwerstreifen und Zitrone servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["250|g|getrocknete Kichererbsen (oder 2 Dosen à 400 g, abgetropft)", "1|Stück|Teebeutel (schwarzer Tee)", "3|EL|Öl", "1|TL|Kreuzkümmelsamen", "2|Stück|Zwiebeln, fein gehackt", "1|EL|Ingwer-Knoblauch-Paste", "3|Stück|Tomaten, püriert", "2|TL|Koriander, gemahlen", "1|TL|Kaschmir-Chilipulver", "0.5|TL|Kurkuma", "1|TL|Garam Masala", "1|TL|Amchur (getrocknetes Mangopulver)", "1|TL|Salz", "1|Stück|Zitrone"],
+  "portionen": 4,
+  "schritte": [
+   "Getrocknete Kichererbsen über Nacht einweichen, abgießen und mit frischem Wasser und dem Teebeutel 60–90 Minuten weich kochen (Dosenware nur abspülen). 250 ml Kochwasser aufheben.",
+   "Öl erhitzen, Kreuzkümmel anrösten, Zwiebeln 10 Minuten goldbraun braten, Ingwer-Knoblauch-Paste 1 Minute mitbraten.",
+   "Tomaten, Koriander, Chili und Kurkuma zugeben und 10 Minuten braten, bis sich das Öl absetzt.",
+   "Kichererbsen, Salz und Kochwasser zugeben, einige Kichererbsen zerdrücken und 15 Minuten köcheln.",
+   "Garam Masala und Amchur einrühren und mit Zitronenspalten, Zwiebelringen und Brot oder Reis servieren."
+  ],
+  "zeit_min": 60, "schwierigkeit": "leicht",
+  "quellen": ["Chana masala – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chana_masala", "Chole bhature – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chole_bhature"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In indischen Restaurants verbreitet und unter Vegetariern international beliebt, aber nicht so allgemein bekannt wie Butter Chicken oder Samosa."
+ },
+ {
+  "name": "Vindaloo nach Goa-Art (Schweinefleisch in Essig-Knoblauch-Marinade)",
+  "original": "Vindalho / Vindaloo (Konkani, aus dem Portugiesischen „vinha d’alhos“)",
+  "kurz": "Schweinefleisch, mariniert in Essig, Knoblauch und getrockneten Chilis und langsam geschmort – scharf, säuerlich und ein Erbe der portugiesischen Zeit in Goa. In britischen Curryhäusern als „schärfstes Curry“ bekannt, das Original ist eher würzig als brennend.",
+  "herkunft": "Der Name stammt vom portugiesischen Gericht „Carne de vinha d’alhos“, Fleisch in Wein (Essig) und Knoblauch, das portugiesische Seeleute und Siedler nach Goa an der Westküste Indiens brachten, das von 1510 bis 1961 portugiesisch war. Goanische Köche ersetzten den Weinessig durch Palmessig und gaben Tamarinde, Chilis und Gewürze hinzu. Im 19. Jahrhundert übernahm die anglo-indische Küche das Gericht, und nach dem Zweiten Weltkrieg wurde es in britischen Curryhäusern als besonders scharfes Curry berühmt – oft mit Kartoffeln, weil man „aloo“ (Kartoffel) im Namen vermutete.",
+  "urrezept": "Schweinefleisch wird über Nacht in einer Paste aus getrockneten Kaschmir-Chilis, Knoblauch, Ingwer, Kreuzkümmel, Pfeffer, Zimt, Nelken und Palmessig mariniert und dann langsam mit Zwiebeln geschmort, bis die Soße dick ist.",
+  "heute": "In Goa bleibt Vindaloo vor allem ein Gericht katholischer Familien zu Weihnachten und Festen. Außerhalb wird es auch mit Huhn, Lamm oder Garnelen gekocht und meist viel schärfer als in Goa.",
+  "echt_tipps": ["Kaschmir-Chilis geben Farbe; die Schärfe kommt nur von wenigen scharfen Chilis", "Statt Palmessig hellen Weinessig oder Apfelessig nehmen", "Über Nacht marinieren – das Fleisch wird dadurch zart", "Am zweiten Tag schmeckt Vindaloo noch besser"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Schweineschulter oder -nacken, in 3-cm-Würfeln", "10|Stück|getrocknete Kaschmir-Chilis", "2|Stück|getrocknete scharfe Chilis", "8|Zehen|Knoblauch", "1|Stück|Ingwer (4 cm)", "1|TL|Kreuzkümmelsamen", "1|TL|schwarze Pfefferkörner", "6|Stück|Nelken", "1|Stück|Zimtstange (5 cm)", "0.5|TL|Kurkuma", "100|ml|Essig (Palm-, Wein- oder Apfelessig)", "3|EL|Öl", "2|Stück|Zwiebeln, fein gehackt", "1|TL|brauner Zucker", "2|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Chilis 20 Minuten in warmem Wasser einweichen. Mit Knoblauch, Ingwer, Kreuzkümmel, Pfeffer, Nelken, Zimt, Kurkuma und Essig zu einer glatten Paste pürieren.",
+   "Fleisch mit der Paste und Salz mischen und über Nacht zugedeckt im Kühlschrank marinieren.",
+   "Öl in einem schweren Topf erhitzen und die Zwiebeln 10 Minuten goldbraun braten.",
+   "Fleisch samt Marinade zugeben und 5 Minuten anbraten, dann 250 ml Wasser und den Zucker zugeben.",
+   "Zugedeckt bei kleiner Hitze 75–90 Minuten schmoren, bis das Fleisch zart und die Soße dick ist; bei Bedarf etwas Wasser nachgießen.",
+   "Mit Salz und Essig abschmecken und mit Reis oder Brot servieren."
+  ],
+  "zeit_min": 120, "schwierigkeit": "mittel",
+  "quellen": ["Vindaloo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Vindaloo", "Vindaloo – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Vindaloo"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Großbritannien und in indischen Restaurants vieler Länder sehr bekannt, aber vor allem in der britischen Curry-Form; als allgemein bekanntes Gericht auf allen Kontinenten zählt es nicht."
+ }
+],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Biryani", "grund": "In Restaurants und Imbissen auf allen Kontinenten verbreitet, in vielen Ländern auch als Fertiggericht; unter seinem Namen allgemein bekannt."}
+]
+}
