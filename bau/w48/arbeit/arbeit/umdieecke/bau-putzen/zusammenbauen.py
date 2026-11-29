@@ -49,7 +49,7 @@ for k in kniffe:
     if not k["mythos"] and "was_stimmt" in k: fehler.append(f"{k['id']}: was_stimmt ohne mythos")
     if k["beleg"] not in ("geprüft","aus_wissen"): fehler.append(f"{k['id']}: beleg")
     if not set(k["sinner"]) <= SINNER: fehler.append(f"{k['id']}: sinner {k['sinner']}")
-    if k["gefahr"] != "finger_weg" and not k["sinner"]: fehler.append(f"{k['id']}: sinner leer")
+    if k["unterthema"] != "sicherheit" and not k["sinner"]: fehler.append(f"{k['id']}: sinner leer")
     if not k["quellen"]: fehler.append(f"{k['id']}: keine quellen")
     for q in k["quellen"]:
         if set(q) != {"titel","url"}: fehler.append(f"{k['id']}: quellen-felder")

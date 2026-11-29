@@ -1,0 +1,2165 @@
+{
+ "bereich": "Sauber mit Köpfchen",
+ "stand": "Nov 2026",
+ "hinweis": "Putzen mit Physik und Chemie statt mit Muskelkraft. Grundidee ist der Sinnersche Kreis (Feld grundprinzip): Chemie, Temperatur, Mechanik und Zeit ersetzen einander – wer vorwärmt, einweicht oder das passende Mittel nimmt, muss weniger schrubben. Jeder Kniff nennt im Feld sinner, welche Hebel er hochdreht. Preise sind Momentaufnahmen deutscher Händler (Stand Nov 2026); Schätzungen sind in kosten.hinweis markiert, null = nicht erhoben oder nicht sinnvoll. beleg „geprüft“ = Kernaussage mit Quelle abgeglichen (überwiegend über Suchauszüge, einzelne Seiten waren aus der Recherche-Umgebung nicht abrufbar); „aus_wissen“ = allgemeines Fachwissen ohne eigene Quellenprüfung; beleg_hinweis nennt geschätzte oder unsichere Teile. Was nicht belegt ist, steht offen da (z. B. Ultraschall-Waschgeräte, Magnet-Kalkschutz). Eigene Texte, Quellen verlinkt, keine Affiliate-Links. Titel und Oberflächentexte sind markenfrei; Marken stehen höchstens in Quellentiteln und Links. Die Anleitung des eigenen Geräts geht jedem Kniff vor. Bilder: bild = null, die App zeichnet eigene Illustrationen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "sinner": "Liste der Hebel aus [chemie, temperatur, mechanik, zeit], die der Kniff nutzt; in der Finger-weg-Liste leer",
+  "was_stimmt": "nur bei mythos=true",
+  "sichere_alternative": "nur bei gefahr=finger_weg (dann schritte leer)",
+  "beleg_hinweis": "optional",
+  "zeit": "ueblich_min / kniff_min grob geschätzt in Minuten; zeit.hinweis sagt, ob Wartezeit enthalten ist; null = nicht sinnvoll",
+  "kosten": "ueblich_eur / kniff_eur pro Anwendung laut kosten.hinweis; null = nicht erhoben oder nicht sinnvoll",
+  "unterthemen.beste_wahl": "pro Unterthema der Kniff mit dem größten Nutzen für die meisten; in der Finger-weg-Liste null, dort nennt unterthemen.wichtigste die wichtigste Warnung",
+  "grundprinzip.faktoren.beispiele": "ids von Kniffen, die diesen Hebel besonders gut zeigen"
+ },
+ "zaehlung": {
+  "kniffe": 34,
+  "geprueft": 33,
+  "aus_wissen": 1,
+  "keine": 14,
+  "vorsicht": 17,
+  "finger_weg": 3,
+  "mythen": 4,
+  "mit_bild": 0,
+  "hebel": {
+   "chemie": 17,
+   "temperatur": 13,
+   "mechanik": 12,
+   "zeit": 15
+  }
+ },
+ "grundprinzip": {
+  "titel": "Der Sinnersche Kreis",
+  "kurz": "Sauber wird es durch vier Hebel: Chemie, Temperatur, Mechanik und Zeit. Dreht man einen herunter, müssen die anderen mehr leisten – und umgekehrt. Wer Muskelkraft sparen will, gibt dem Putzmittel mehr Zeit oder mehr Wärme.",
+  "herkunft": "Beschrieben 1959 von dem Chemiker Herbert Sinner, der für einen Waschmittelhersteller arbeitete. Das Modell wird bis heute in der Reinigungstechnik, in Großküchen und bei Spülmaschinen verwendet.",
+  "faktoren": [
+   {
+    "id": "chemie",
+    "name": "Chemie",
+    "frage": "Passt das Mittel zum Schmutz?",
+    "beschreibung": "Säure löst Kalk und Urinstein, Basen wie Natron oder Soda lösen Fett und Eiweiß, Tenside (Spülmittel) machen Fett wasserlöslich. Das richtige Mittel ersetzt viel Kraft – das falsche wirkt kaum oder schadet dem Material.",
+    "beispiele": [
+     "p01",
+     "p04",
+     "p15"
+    ]
+   },
+   {
+    "id": "temperatur",
+    "name": "Temperatur",
+    "frage": "Würde Wärme helfen – oder schaden?",
+    "beschreibung": "Wärme macht Fett weich und chemische Reaktionen schneller; Vorwärmen und heißes Einweichen sparen deshalb Schrubben. Aber nicht immer: Eiweiß gerinnt in der Hitze, und Zitronensäure bildet heiß eine neue Kalkschicht. Kälte ist auch ein Werkzeug – sie macht Kaugummi und Wachs spröde.",
+    "beispiele": [
+     "p12",
+     "p26",
+     "p28"
+    ]
+   },
+   {
+    "id": "mechanik",
+    "name": "Mechanik",
+    "frage": "Wie kommt die Kraft an den Schmutz?",
+    "beschreibung": "Reiben, Schaben, Wasserdruck, Schall. Das richtige Werkzeug bringt Kraft genau dorthin, wo sie gebraucht wird: der flache Glasschaber aufs Ceranfeld, die Saugglocke auf den Pfropfen, Ultraschall in die Ritze. Zu viel Mechanik am falschen Ort zerkratzt Oberflächen.",
+    "beispiele": [
+     "p07",
+     "p19",
+     "p21"
+    ]
+   },
+   {
+    "id": "zeit",
+    "name": "Zeit",
+    "frage": "Kann das Mittel einfach länger wirken?",
+    "beschreibung": "Der billigste Hebel. Einweichen über Nacht, eine Kompresse um die Armatur, eine Stunde Zitronensäure im Wasserkocher: Man selbst macht in dieser Zeit etwas anderes, und die Arbeit erledigt sich weitgehend allein.",
+    "beispiele": [
+     "p08",
+     "p11",
+     "p13"
+    ]
+   }
+  ],
+  "wasser": "Oft wird Wasser als fünfter Faktor in der Mitte des Kreises genannt: Es löst den Schmutz, trägt das Mittel heran und spült alles weg. Ohne Wasser arbeiten die anderen Hebel kaum.",
+  "regeln": [
+   "Erst überlegen, dann schrubben: Welcher Schmutz ist das – Kalk, Fett, Eiweiß, Verbranntes?",
+   "Zeit vor Kraft: Einweichen und wirken lassen ist fast immer leichter als Reiben.",
+   "Wärme ja – außer bei Eiweiß, Zitronensäure und empfindlichen Materialien.",
+   "Das passende Mittel statt mehr Mittel: Säure gegen Kalk, Base und Spülmittel gegen Fett.",
+   "Vorbeugen ist der kleinste Kreis: Ein Abzieher nach dem Duschen spart später alle vier Hebel.",
+   "Nie zwei Reiniger mischen – ein Mittel richtig eingesetzt reicht."
+  ],
+  "alltagsbeispiel": "Das Eco-Programm der Spülmaschine ist der Sinnersche Kreis in Reinform: weniger Temperatur, dafür deutlich längere Laufzeit – das Geschirr wird trotzdem sauber und es braucht weniger Energie.",
+  "quellen": [
+   {
+    "titel": "Wikipedia (englisch): Sinner's circle",
+    "url": "https://en.wikipedia.org/wiki/Sinner%27s_circle"
+   },
+   {
+    "titel": "Reinigungsgeräte-Hersteller: Der Sinnersche Kreis",
+    "url": "https://www.kaercher.com/de/home-garden/know-how/sinnerscher-kreis.html"
+   },
+   {
+    "titel": "RSSL: Making cleaning better – Sinner's circle and beyond",
+    "url": "https://www.rssl.com/insights/life-science-pharmaceuticals/making-cleaning-better-sinners-circle-and-beyond/"
+   },
+   {
+    "titel": "Hausgeräte-Hersteller: Sinner's circle beim Geschirrspülen",
+    "url": "https://m.miele.com/en/com/sinners-circle-5149.htm"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Eine Quelle (Uni-Broschüre) datiert das Prinzip auf „vor mehr als hundert Jahren“; wir folgen der verbreiteten Angabe 1959."
+ },
+ "siehe_auch": [
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db01",
+   "titel": "Zitronensäure statt Entkalker",
+   "warum": "Preisvergleich zum Entkalken (hier p01–p04)."
+  },
+  {
+   "datei": "nur-ein-geraet.json",
+   "id": "n05",
+   "titel": "Wasserkocher entkalken mit Zitronensäure – ohne Kochen",
+   "warum": "Derselbe Kniff aus Geräte-Sicht (hier p01)."
+  },
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db02",
+   "titel": "Natron statt Backofenspray",
+   "warum": "Preisvergleich zur Natronpaste (hier p08)."
+  },
+  {
+   "datei": "nur-ein-geraet.json",
+   "id": "n12",
+   "titel": "Wasser aus der Mikrowelle – ohne Siedeverzug",
+   "warum": "Ausführlich zum Siedeverzug (hier p10)."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z15",
+   "titel": "Silber putzen mit Alufolie, Salz und Natron",
+   "warum": "Derselbe Redox-Trick (hier p15)."
+  },
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db30",
+   "titel": "Natron und Essig zusammen?",
+   "warum": "Dieselbe Neutralisation als Putzmittel-Mythos (hier p20)."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z17",
+   "titel": "Mythos: Nasses Handy in den Reis",
+   "warum": "Ergänzt den Lautsprecher-Ton (hier p23)."
+  },
+  {
+   "datei": "weihnachten.json",
+   "id": "w-wachsfleck-buegeleisen",
+   "titel": "Wachsfleck weg mit Bügeleisen und Küchenpapier",
+   "warum": "Derselbe Wachs-Kniff zur Kerzenzeit (hier p27)."
+  },
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db07",
+   "titel": "Zwei Reiniger mischen für mehr Kraft",
+   "warum": "Dieselbe Chlorgas-Warnung (hier p31)."
+  },
+  {
+   "datei": "experimente.json",
+   "id": "fw06",
+   "titel": "Finger weg: Gas aus Abflussreiniger und Alufolie",
+   "warum": "Warum Rohrreiniger mit Aluminium gefährlich reagiert (hier p33)."
+  }
+ ],
+ "kniffe": [
+  {
+   "id": "p01",
+   "unterthema": "kalk",
+   "titel": "Wasserkocher entkalken mit Zitronensäure",
+   "ziel": "Die Kalkkruste im Wasserkocher loswerden – ohne Essiggeruch und ohne literweise Essig.",
+   "ueblicher_weg": "Essig oder Essigessenz einfüllen und aufkochen: Die Küche riecht danach stundenlang, und man braucht viel davon. Oder teure Fertig-Entkalker kaufen.",
+   "kniff": "2–3 Esslöffel Zitronensäure-Pulver in 1 Liter kaltem bis handwarmem Wasser lösen, einfüllen und mindestens eine Stunde stehen lassen – nicht kochen. Hier erledigt die Zeit die Arbeit, nicht die Hitze.",
+   "schritte": [
+    "Wasserkocher ausschalten, Stecker ziehen, abkühlen lassen.",
+    "2–3 EL Zitronensäure-Pulver in 1 l kaltem oder lauwarmem Leitungswasser auflösen und einfüllen, bis der Kalk bedeckt ist.",
+    "Mindestens 1 Stunde stehen lassen, bei dicker Kruste länger; zwischendurch einmal schwenken.",
+    "Ausgießen, lose Reste mit einer weichen Bürste oder einem Schwamm lösen.",
+    "Zwei- bis dreimal mit klarem Wasser ausspülen, dann einmal frisches Wasser aufkochen und wegschütten."
+   ],
+   "warum": "Kalk ist Calciumcarbonat. Säure verwandelt ihn in lösliche Salze, dabei entweicht Kohlendioxid – die feinen Bläschen sieht man. Zitronensäure ist dafür ideal: Sie riecht nicht, ist als Pulver lange haltbar, und wenige Löffel reichen. Ihr Haken: Wird die Lösung heiß, kann sich Calciumcitrat bilden, ein schwer lösliches Salz, das als neue Schicht hängen bleibt. Darum dreht man nach dem Sinnerschen Kreis nicht an der Temperatur, sondern an der Zeit: kalt, aber lange.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.35,
+    "hinweis": "Zitronensäure-Pulver 350 g für 3,65 € (Drogerie, Stand Nov 2026). Schätzung: 1 EL ≈ 15 g, also 2–3 EL ≈ 0,30–0,45 €."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 65,
+    "hinweis": "Davon nur etwa 5 Minuten Handarbeit, der Rest ist Warten."
+   },
+   "kaufen": [
+    {
+     "was": "Zitronensäure als Pulver",
+     "wo": "Drogerie oder Supermarkt (Reinigungsregal)",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=zitronens%C3%A4ure+pulver"
+    }
+   ],
+   "grenzen": "Bei sehr dicker Kruste zweimal wiederholen. Die Quellen nennen als Temperaturgrenze mal 40 °C, mal 60 °C – sicher ist nur: nicht kochen. Steht auf einem gekauften Entkalker ausdrücklich etwas anderes, gilt die Packung. Geräte mit Kunststoffinnenraum oder sichtbaren Dichtungen nicht über Nacht in Säure stehen lassen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ZDFheute: Zitronensäure im Haushalt – Dosierung und Risiken",
+     "url": "https://www.zdfheute.de/ratgeber/zitronensaeure-putzen-hausmittel-anwendung-kalk-risiken-100.html"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Haushaltstipp Wasserkocher entkalken",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/haushaltstipp-wasserkocher-entkalken-mhsd-78889556.html"
+    },
+    {
+     "titel": "Utopia: Wasserkocher entkalken mit Hausmitteln",
+     "url": "https://utopia.de/ratgeber/wasserkocher-entkalken-mit-hausmitteln-so-gehts/"
+    },
+    {
+     "titel": "Volksstimme: Zitronensäure oder Essigsäure – was wirkt wann?",
+     "url": "https://www.volksstimme.de/leben/haus-und-garten/zitronensaure-oder-essigsaure-was-wirkt-wann-4289941"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Dosierung und Calciumcitrat-Warnung in mehreren Ratgebern übereinstimmend; die genaue Temperaturgrenze ist uneinheitlich. Gramm pro Löffel geschätzt.",
+   "beste_wahl": true,
+   "sinner": [
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p02",
+   "unterthema": "kalk",
+   "titel": "Kaffeemaschine: Entkalker passend zur Hitze",
+   "ziel": "Filter- oder Padmaschine entkalken, ohne Dichtungen zu schädigen oder neue Ablagerungen zu erzeugen.",
+   "ueblicher_weg": "Essig durch die Maschine laufen lassen.",
+   "kniff": "Was das Wasser beim Entkalken selbst erhitzt, bekommt einen vom Hersteller freigegebenen Entkalker – meist auf Milch- oder Zitronensäurebasis mit Zusätzen. Reine Zitronensäure nur für Teile, die man kalt einlegen kann: Glaskanne, Wassertank, Filtereinsatz.",
+   "schritte": [
+    "In der Bedienungsanleitung nachsehen, welches Mittel und welches Programm vorgesehen sind.",
+    "Entkalker nach Packung verdünnen, in den Tank füllen und das Entkalkungsprogramm bzw. einen Durchlauf starten.",
+    "Bei Filtermaschinen ohne Programm: etwa die Hälfte durchlaufen lassen, Gerät 15–30 Minuten ausschalten, dann zu Ende laufen lassen.",
+    "Zwei- bis dreimal mit klarem Wasser nachspülen.",
+    "Abnehmbare Teile (Kanne, Tank) getrennt kalt in Zitronensäurelösung einlegen und gut ausspülen."
+   ],
+   "warum": "In der Maschine wird die Lösung beim Durchlaufen heiß. Reine Zitronensäure kann dabei mit dem Kalk Calciumcitrat bilden, das sich in Leitungen und am Heizrohr festsetzt – man tauscht Kalk gegen Citratablagerungen. Essig wiederum greift Gummidichtungen und Schläuche an, sie werden porös und spröde; Verbraucherschützer nennen Essig für Kaffee-, Espressomaschinen und Dampfbügeleisen tabu. Fertige Entkalker auf Milchsäure- oder gepufferter Zitronensäurebasis sind für diese Hitze gemacht. Milchsäure gilt als besonders mild, schafft aber starke Verkalkung nicht so schnell.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Fertig-Entkalker kosten je Anwendung meist etwas mehr als reine Zitronensäure – dafür passend zum Gerät."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 40
+   },
+   "kaufen": [
+    {
+     "was": "Entkalker für Kaffeemaschinen auf Milchsäurebasis",
+     "wo": "Drogerie, Supermarkt oder Elektronikmarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=entkalker+milchs%C3%A4ure+kaffeemaschine"
+    }
+   ],
+   "grenzen": "Bei Vollautomaten nur das vom Hersteller freigegebene Mittel und Programm verwenden – sonst drohen Schäden und Ärger mit der Garantie. Eine stark verkalkte Maschine braucht eventuell mehrere Durchgänge.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kein Essig in Kaffee- und Espressomaschinen oder Dampfbügeleisen: Dichtungen und Schläuche können porös werden und undicht werden.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Gegen Kalkablagerungen im Haushalt – Tipps",
+     "url": "https://www.test.de/Gegen-Kalkablagerungen-im-Haushalt-Tipps-1127837-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Kaffeevollautomaten umweltfreundlich entkalken",
+     "url": "https://www.test.de/Kaffeevollautomaten-So-entkalken-Sie-umweltfreundlich-6222368-0/"
+    },
+    {
+     "titel": "Utopia: Padmaschine entkalken – darauf musst du achten",
+     "url": "https://utopia.de/ratgeber/senseo-entkalken-darauf-musst-du-achten"
+    },
+    {
+     "titel": "Hausjournal: Kaffeemaschine mit Zitronensäure entkalken – geeignet oder nicht?",
+     "url": "https://www.hausjournal.net/kaffeemaschine-entkalken-zitronensaeure"
+    },
+    {
+     "titel": "Netzwelt: Kaffeemaschinen-Entkalker im Vergleich 2026",
+     "url": "https://www.netzwelt.de/kuechenmaschinen/kaufberatung-kaffeemaschinen-entkalker-vergleich-2026-8-guenstige-produkte-maschinen.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Pause zur Einwirkzeit mitten im Durchlauf ist ein gängiger Praxistipp ohne eigene Quellenprüfung.",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p03",
+   "unterthema": "kalk",
+   "titel": "Duschkopf im Beutel entkalken",
+   "ziel": "Verkalkte Düsen frei bekommen, ohne die Brause abzubauen.",
+   "ueblicher_weg": "Duschkopf abschrauben und in eine Schüssel Essig legen – oder jede Düse einzeln mit einer Nadel freistochern.",
+   "kniff": "Einen Gefrierbeutel mit Zitronensäurelösung über den Duschkopf stülpen und mit einem Gummiband festmachen, sodass die Düsen eintauchen. Danach die weichen Gummidüsen mit dem Daumen abreiben: ein bisschen Mechanik am Ende statt Kratzen am Anfang.",
+   "schritte": [
+    "2–3 EL Zitronensäure in 1 l lauwarmem Wasser lösen.",
+    "In einen stabilen Gefrierbeutel füllen, über den Duschkopf stülpen und mit Gummiband oder Klammer sichern – die Düsenplatte muss ganz eintauchen.",
+    "30–45 Minuten wirken lassen.",
+    "Beutel abnehmen, Wasser kurz laufen lassen und die Gummidüsen mit Daumen oder alter Zahnbürste abreiben.",
+    "Fest montierte Kopfbrausen gut abstützen oder abschrauben, damit der volle Beutel nicht abreißt."
+   ],
+   "warum": "Kalk sitzt vor allem in den engen Düsen. Im Beutel bleibt die Lösung ununterbrochen an genau dieser Stelle – lange Kontaktzeit, kein Ablaufen, wenig Mittel. Der angelöste Kalk ist weich und bröselt aus den flexiblen Düsen heraus, wenn man sie bewegt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.35,
+    "hinweis": "2–3 EL Zitronensäure, geschätzt 0,30–0,45 €; Gefrierbeutel und Gummiband hat man meist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 45,
+    "hinweis": "Davon etwa 5 Minuten Handarbeit."
+   },
+   "kaufen": [],
+   "grenzen": "Zitronensäure greift unedle Metalle wie Aluminium oder Zink sowie Marmor und Naturstein an – solche Teile dürfen nicht eintauchen oder bekleckert werden. Nicht über Nacht in der Säure lassen: Gummi- und Kunststoffteile leiden bei langer Einwirkung. Bei sehr starkem Kalk lieber zweimal kurz als einmal lang.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Duschkopf entkalken – so funktioniert der Gefrierbeutel-Trick",
+     "url": "https://www.oekotest.de/bauen-wohnen/duschkopf-entkalken-so-funktioniert-der-gefrierbeutel-trick_12115_1.html"
+    },
+    {
+     "titel": "Utopia: Duschkopf entkalken – die besten Hausmittel und Tipps",
+     "url": "https://utopia.de/ratgeber/duschkopf-entkalken-die-besten-hausmittel-und-tipps/"
+    },
+    {
+     "titel": "Baumarkt-Ratgeber: Duschkopf entkalken",
+     "url": "https://toom.de/selbermachen/wohnen-haushalt/reinigung-pflege/duschkopf-entkalken/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "zeit",
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p04",
+   "unterthema": "kalk",
+   "titel": "Kalk an Armaturen: die Zitronensäure-Kompresse",
+   "ziel": "Kalkränder am Wasserhahn, am Fuß der Armatur und im Strahlregler lösen – auch dort, wo Flüssigkeit sonst sofort abläuft.",
+   "ueblicher_weg": "Kalkreiniger aufsprühen und schrubben – das Mittel läuft ab, bevor es wirken kann.",
+   "kniff": "Küchenpapier in Zitronensäurelösung tränken und satt um die verkalkte Stelle wickeln. Das nasse Papier haftet und hält die Säure genau dort, wo sie gebraucht wird: Einwirkzeit statt Armkraft. Den Strahlregler vorn am Hahn abschrauben und in eine Tasse mit Lösung legen.",
+   "schritte": [
+    "2–3 EL Zitronensäure in 1 l warmem Wasser lösen (für kleine Mengen: ½ EL auf 100 ml).",
+    "Küchenpapier oder Wattepads tränken und satt um die Kalkstellen legen; Strahlregler abschrauben und in die Lösung legen.",
+    "Je nach Kalk 15 Minuten bis einige Stunden wirken lassen, das Papier feucht halten.",
+    "Abnehmen, mit weichem Tuch nachwischen, gründlich mit Wasser abspülen.",
+    "Zum Schluss trocken reiben – das verhindert neue Flecken."
+   ],
+   "warum": "Von senkrechten und runden Flächen läuft jedes Spray in Sekunden ab. Das getränkte Papier ist eine Kompresse: Es hält die Lösung stundenlang an Ort und Stelle, und der Kalk löst sich ohne Schrubben. Das Trockenreiben am Ende wirkt vorbeugend, denn Kalkflecken entstehen erst, wenn Tropfen verdunsten und ihre gelösten Mineralien zurücklassen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Ein bis zwei Esslöffel Zitronensäure reichen meist, geschätzt 0,15–0,30 €."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30,
+    "hinweis": "Bei starkem Kalk länger, Handarbeit nur wenige Minuten."
+   },
+   "kaufen": [],
+   "grenzen": "Nicht auf unedlen Metallen wie Aluminium oder Zink und nicht über Marmor- oder Natursteinablagen tropfen lassen. Bei farbig beschichteten oder empfindlichen Spezialoberflächen zuerst den Herstellerhinweis lesen. Dichtungen leiden bei häufiger Dauerbehandlung – lieber regelmäßig kurz als selten über Nacht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stuttgarter Zeitung: Wasserhahn entkalken ohne Schrauben",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/wasserhahn-entkalken-ohne-schrauben-mhsd-79215339.html"
+    },
+    {
+     "titel": "Reinigungsgeräte-Hersteller: Wasserhahn entkalken (Dosierung)",
+     "url": "https://www.kaercher.com/de/home-garden/know-how/wasserhahn-entkalken.html"
+    },
+    {
+     "titel": "Baumarkt-Ratgeber: Wasserhahn reinigen und entkalken",
+     "url": "https://toom.de/selbermachen/bad-sanitaer/waschbecken-armaturen/wasserhahn-reinigen-und-entkalken/"
+    },
+    {
+     "titel": "Utopia: Wasserhahn und Perlator entkalken",
+     "url": "https://utopia.de/ratgeber/wasserhahn-und-perlator-entkalken-so-funktionierts-mit-hausmitteln"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p05",
+   "unterthema": "kalk",
+   "titel": "Urinstein über Nacht lösen",
+   "ziel": "Harte, bräunliche Ränder im WC entfernen – ohne Spezialreiniger und ohne Schrubben.",
+   "ueblicher_weg": "Scharfen WC-Reiniger einfüllen und kräftig mit der Bürste arbeiten.",
+   "kniff": "Abends 3–4 EL Zitronensäure ins Becken geben und über Nacht wirken lassen. Der Extra-Kniff: vorher den Wasserstand im Becken senken, damit die Säure nicht im Wasser verdünnt wird.",
+   "schritte": [
+    "Wasserstand senken: Mit der Klobürste mehrmals kräftig in den Abfluss drücken oder Wasser mit einem Becher ausschöpfen.",
+    "3–4 EL Zitronensäure-Pulver ins Restwasser und auf die Ränder geben.",
+    "Über Nacht wirken lassen, nicht spülen.",
+    "Morgens mit der Bürste nacharbeiten und spülen; dicke Ablagerungen in weiteren Nächten wiederholen."
+   ],
+   "warum": "Urinstein besteht vor allem aus mineralischen Ablagerungen, die Säure lösen kann. Zwei Hebel aus dem Sinnerschen Kreis werden hochgedreht: Zeit (eine ganze Nacht) und Chemie – denn wer das Wasser im Becken absenkt, erhöht die Konzentration der Säure, ohne mehr Pulver zu kaufen. Verbraucherschützer halten einfache saure Reiniger für normale Verschmutzung und Kalk für völlig ausreichend.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.55,
+    "hinweis": "3–4 EL Zitronensäure, geschätzt 45–60 g für etwa 0,45–0,65 €."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5,
+    "hinweis": "Handarbeit; dazu eine Nacht Einwirkzeit."
+   },
+   "kaufen": [],
+   "grenzen": "Sehr dicke, alte Ablagerungen brauchen mehrere Nächte. Ablagerungen tief im Abflussbogen erreicht die Lösung nur, wenn der Wasserstand gesenkt wurde.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie zusammen mit oder kurz nach einem chlorhaltigen WC-Reiniger: Säure und Chlor bilden giftiges Chlorgas. Wurde vorher ein Chlorprodukt benutzt, mehrmals spülen, lüften und erst später die Säure nehmen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Urinstein entfernen und Toilette putzen – diese Hausmittel helfen",
+     "url": "https://www.oekotest.de/bauen-wohnen/urinstein-entfernen-und-toilette-putzen-diese-hausmittel-helfen_11052_1.html"
+    },
+    {
+     "titel": "Utopia: Urinstein entfernen",
+     "url": "https://utopia.de/ratgeber/urinstein-entfernen-so-wird-deine-toilette-blitzblank/"
+    },
+    {
+     "titel": "Bundesgesundheitsportal: Chemikalien im Haushalt (Chlorgas)",
+     "url": "https://gesund.bund.de/chemikalien-im-haushalt"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Das Absenken des Wasserstands ist eine eigene Ableitung aus dem Prinzip „höhere Konzentration“; dafür wurde keine eigene Quelle geprüft. Zusammensetzung von Urinstein: allgemeines Wissen.",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p06",
+   "unterthema": "kalk",
+   "titel": "Ist Essig der beste Entkalker?",
+   "ziel": "Wissen, wann Essig passt – und wann er mehr schadet als nützt.",
+   "ueblicher_weg": "Für jeden Kalkfleck Essig oder Essigessenz nehmen, weil „Essig ist das Hausmittel“.",
+   "kniff": "Für Kalk im Haushalt ist Zitronensäure meist die bessere Wahl: geruchlos, wenig Pulver reicht. Essig hat einen Vorteil – er bildet beim Erwärmen kein schwer lösliches Salz –, gehört aber nicht in Kaffee- und Espressomaschinen, Dampfbügeleisen, an Gummidichtungen, auf Fugen oder Naturstein.",
+   "schritte": [
+    "Teil lässt sich kalt einlegen oder einwickeln (Wasserkocher, Duschkopf, Armatur)? Zitronensäure.",
+    "Gerät erhitzt die Lösung selbst (Kaffeemaschine, Bügeleisen)? Nur den vom Hersteller freigegebenen Entkalker.",
+    "Marmor, Kalkstein, Fugen in der Nähe? Gar keine Säure (siehe „Finger weg“).",
+    "Essig nur dort, wo Geruch nicht stört und kein Gummi, Naturstein oder empfindliches Metall betroffen ist."
+   ],
+   "warum": "Beide Säuren lösen Kalk. Essigsäure ist aber flüchtig: Sie riecht, steigt beim Erwärmen als stechender Dampf auf und macht Gummi auf Dauer porös. Zitronensäure ist ein geruchloser Feststoff, den man genau dosieren kann. Ihre Schwäche ist die Hitze, weil sich dann Calciumcitrat bilden kann. Daraus ergibt sich die einfache Regel: kalt entkalken mit Zitronensäure, heiß im Gerät nur mit dem passenden Fertigmittel.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Beide sind billig: Essigessenz 25 % ca. 1,49 € für 400 g, Zitronensäure ca. 3,65 € für 350 g (Drogerie, Stand Nov 2026). Pro Anwendung jeweils im Cent-Bereich."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Welche Säure pro Gramm „stärker“ ist, hängt von Konzentration und Anwendung ab; für den Alltag zählt mehr, wo man sie einsetzen darf.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Essig entkalkt durchaus – „der beste“ ist er aber nicht. Zitronensäure schafft kalten Kalk genauso, ohne Geruch. Für Kaffeemaschinen und Dampfbügeleisen raten Verbraucherschützer ausdrücklich von Essig ab, weil Dichtungen und Schläuche Schaden nehmen.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Gegen Kalkablagerungen im Haushalt – Tipps",
+     "url": "https://www.test.de/Gegen-Kalkablagerungen-im-Haushalt-Tipps-1127837-0/"
+    },
+    {
+     "titel": "Öko-Test: Tafelessig, weißer Essig, Essigessenz – was ist der Unterschied?",
+     "url": "https://www.oekotest.de/bauen-wohnen/Tafelessig-weisser-Essig-Essigessenz-Co-Was-ist-der-Unterschied_14113_1.html"
+    },
+    {
+     "titel": "Volksstimme: Zitronensäure oder Essigsäure – was wirkt wann?",
+     "url": "https://www.volksstimme.de/leben/haus-und-garten/zitronensaure-oder-essigsaure-was-wirkt-wann-4289941"
+    },
+    {
+     "titel": "Utopia: Kaffeemaschine entkalken – diese Hausmittel wirken",
+     "url": "https://utopia.de/ratgeber/kaffeemaschine-entkalken-diese-hausmittel-wirken-natuerlich/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie"
+   ]
+  },
+  {
+   "id": "p07",
+   "unterthema": "herd_ofen",
+   "titel": "Glaskeramik-Kochfeld: Glasschaber statt Schrubben",
+   "ziel": "Eingebranntes vom Glaskeramik- oder Induktionsfeld entfernen, ohne Kratzer und ohne Kraft.",
+   "ueblicher_weg": "Mit Scheuermilch oder der rauen Schwammseite schrubben – das kostet Kraft und hinterlässt feine Kratzer.",
+   "kniff": "Eine Klinge im Halter (Glasschaber) flach ansetzen und die Kruste abschieben. Bei Zucker gilt: sofort, solange das Feld noch heiß ist (Platte aus), denn eingebrannter Zucker kann die Glasoberfläche beim Abkühlen dauerhaft schädigen.",
+   "schritte": [
+    "Platte ausschalten. Übergekochtes mit Zucker (Marmelade, süße Saucen) sofort vorsichtig mit dem Schaber zur Seite schieben – Topflappen an die Hand.",
+    "Alles andere: Feld abkühlen lassen und die Krusten mit ein paar Tropfen Wasser oder Spülmittel anfeuchten.",
+    "Den Schaber flach, etwa im Winkel von 30–45 Grad, ansetzen und mit leichtem Druck schieben.",
+    "Reste mit feuchtem Tuch aufnehmen und trocken nachpolieren; bei Bedarf ein Pflegemittel für Glaskeramik verwenden."
+   ],
+   "warum": "Die flach geführte Klinge hebelt die Kruste ab, statt über die ganze Fläche zu reiben – die Kraft wirkt nur dort, wo Schmutz ist. Scheuerpartikel dagegen schleifen überall feine Kratzer. Zucker karamellisiert auf dem heißen Glas und verbindet sich beim Abkühlen mit der Oberfläche; darum muss er weg, solange er noch weich ist.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Glasschaber mit Ersatzklingen kostet wenige Euro (Schätzung) und hält Jahre."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 3,
+    "hinweis": "Grobe Schätzung für eine normal verschmutzte Kochzone."
+   },
+   "kaufen": [
+    {
+     "was": "Glasschaber für Kochfelder mit Ersatzklingen",
+     "wo": "Haushaltswaren, Baumarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=glasschaber+kochfeld"
+    }
+   ],
+   "grenzen": "Nicht mit Ecke oder Kante der Klinge stochern; stumpfe oder schartige Klingen sofort tauschen. Nicht über Kunststoffrahmen und Bedienfelder schaben. Schon vorhandene Kratzer gehen davon nicht weg.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Die Klinge ist scharf: Schutzkappe aufsetzen, außer Reichweite von Kindern lagern. Bei heißem Feld nur mit dem Schaber arbeiten, nie mit den Fingern – Verbrennungsgefahr.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hausgeräte-Hersteller: Reinigung von Glaskeramik-Kochfeldern",
+     "url": "https://www.neff-home.com/de/service/hilfe-unterstuetzung/glaskeramik-kochfelder"
+    },
+    {
+     "titel": "Hausgeräte-Hersteller: Glaskeramik-Kochfeld – Kratzer vermeiden und entfernen",
+     "url": "https://www.bosch-home.com/de/service/hilfe-und-unterstuetzung/glaskeramik-kochfeld-kratzer-entfernen"
+    },
+    {
+     "titel": "t-online: Glaskeramik-Kochfeld – diesen Putzfehler vermeiden",
+     "url": "https://www.t-online.de/heim-garten/wohnen/id_88697420/glaskeramik-kochfeld-diesen-putzfehler-sollten-sie-unbedingt-vermeiden-.html"
+    },
+    {
+     "titel": "Drogerie-Ratgeber: Herdplatten reinigen",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/herdplatten-reinigen-2612564"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Winkelangabe aus einem Händler-Ratgeber; Hersteller nennen den Schaber als ersten Schritt. Zeitangaben geschätzt.",
+   "beste_wahl": true,
+   "sinner": [
+    "mechanik",
+    "temperatur"
+   ]
+  },
+  {
+   "id": "p08",
+   "unterthema": "herd_ofen",
+   "titel": "Backofen: Natronpaste über Nacht",
+   "ziel": "Eingebranntes Fett im Ofen lösen – ohne scharfes Ofenspray und ohne Schrubben.",
+   "ueblicher_weg": "Backofenspray mit starker Lauge benutzen (Handschuhe, Gestank) oder lange mit Stahlwolle kratzen.",
+   "kniff": "Natron mit etwa gleich viel Wasser zu einer Paste rühren, auf die Krusten streichen, Heizstäbe aussparen und über Nacht wirken lassen. Am Morgen wischt man ab, statt zu schrubben.",
+   "schritte": [
+    "Ofen ganz abkühlen lassen, Bleche und Roste herausnehmen.",
+    "4–6 EL Natron mit etwa gleich viel Wasser zu einer streichfähigen Paste rühren (große Öfen: mehr).",
+    "Paste auf Boden, Seitenwände und Innenseite der Tür streichen; Heizstäbe, Lüftergitter und Türdichtung aussparen.",
+    "Mindestens 4–6 Stunden, am besten über Nacht wirken lassen; die Paste darf antrocknen.",
+    "Mit feuchtem Schwamm abnehmen und mit klarem Wasser nachwischen, bis kein weißer Schleier mehr bleibt."
+   ],
+   "warum": "Natron ist leicht alkalisch. Alkalische Mittel lösen Fett und weichen verkrustete Reste auf – Natron tut das nur mild, deshalb ist es harmlos für Hände und Emaille. Die fehlende Kraft gleicht die lange Einwirkzeit aus: Über Nacht dringt die feuchte Paste in die Kruste ein. Das ist der Sinnersche Kreis im Alltag: wenig Chemie, keine Mechanik, viel Zeit.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Natron kostet in Supermarkt oder Drogerie wenige Euro je Packung; pro Ofen geschätzt unter 1 €."
+   },
+   "zeit": {
+    "ueblich_min": 45,
+    "kniff_min": 20,
+    "hinweis": "Handarbeit geschätzt; dazu eine Nacht Einwirkzeit."
+   },
+   "kaufen": [
+    {
+     "was": "Natron (Natriumhydrogencarbonat) als Pulver",
+     "wo": "Supermarkt (Backregal) oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=natron+pulver"
+    }
+   ],
+   "grenzen": "Jahrelange, dicke Krusten brauchen oft mehrere Durchgänge. Öfen mit selbstreinigender Spezialbeschichtung (katalytische Flächen) nicht so behandeln – Anleitung prüfen. Hat der Ofen eine Pyrolyse-Funktion, ist die meist bequemer.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hausgeräte-Hersteller: Backofen reinigen (Natron 1:1 mit Wasser)",
+     "url": "https://www.neff-home.com/de/produktberatung/backofen-reinigen"
+    },
+    {
+     "titel": "Hausjournal: Backofen reinigen mit Natron",
+     "url": "https://www.hausjournal.net/backofen-reinigen-mit-natron"
+    },
+    {
+     "titel": "Heidelberg24: Backofen lange nicht geputzt? Mit Natron wird er sauber",
+     "url": "https://www.heidelberg24.de/ratgeber/backofen-lange-nicht-geputzt-mit-natron-wird-er-wieder-blitzsauber-hausmittel-zr-94446912.html"
+    },
+    {
+     "titel": "Utopia: Backofen reinigen – Hausmittel statt Chemie",
+     "url": "https://utopia.de/ratgeber/backofen-reinigen-hausmittel-besser-als-chemie/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Hinweis zu katalytischen Flächen und Pyrolyse sowie Zeiten: allgemeines Wissen bzw. Schätzung.",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p09",
+   "unterthema": "herd_ofen",
+   "titel": "Backofen mit Dampf vorweichen",
+   "ziel": "Leichte bis mittlere Verschmutzung im Ofen lösen, bevor man wischt.",
+   "ueblicher_weg": "Kalt und trocken drauflosschrubben.",
+   "kniff": "Eine ofenfeste Schale mit Wasser (nach Wunsch mit Zitronensaft) bei 120–150 °C etwa 45–60 Minuten in den Ofen stellen. Der Dampf weicht Fett und Krusten auf; danach handwarm auswischen. Hat der Ofen ein eigenes Dampf- oder Hydrolyse-Reinigungsprogramm, nimmt man das.",
+   "schritte": [
+    "Grobe Krümel herausnehmen.",
+    "Ofenfeste Schale mit etwa 0,2–0,5 l Wasser auf den mittleren Rost stellen, nach Wunsch den Saft einer Zitrone dazu.",
+    "120–150 °C einstellen und 45–60 Minuten laufen lassen, Tür geschlossen halten.",
+    "Ofen abkühlen lassen, bis er nur noch handwarm ist, dann mit Schwamm und Spülwasser auswischen.",
+    "Hartnäckige Stellen danach mit der Natronpaste behandeln."
+   ],
+   "warum": "Der Wasserdampf schlägt sich an den kühleren Ofenwänden nieder, dringt in Fett und Krusten ein und weicht sie auf; die Wärme macht Fett zusätzlich weich. Temperatur und Zeit ersetzen so einen Teil der Mechanik. Reinigungsprogramme mit Dampf arbeiten nach demselben Prinzip – bei einem Hersteller zum Beispiel mit 0,4 l Wasser und einem Tropfen Spülmittel bei etwa 65 °C.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur Wasser und Strom für eine knappe Stunde Ofenbetrieb."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 70,
+    "hinweis": "Davon etwa 10 Minuten Handarbeit."
+   },
+   "kaufen": [],
+   "grenzen": "Nur für leichte bis mittlere Verschmutzung; dicke, verkohlte Krusten löst Dampf kaum. Ob Zitrone viel zur Wirkung beiträgt, ist nicht belegt – die Hauptarbeit macht der Dampf.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Beim Öffnen der Ofentür tritt heißer Dampf aus: Gesicht wegdrehen und kurz warten. Kein Wasser in den heißen Ofen gießen und die Schale nicht heiß herausnehmen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hausgeräte-Hersteller: Hydrolyse – Backofen mit Dampf reinigen",
+     "url": "https://www.neff-home.com/de/neff-entdecken/produkt-design-highlights/funktionen-von-a-z/easy-clean-hydrolyse-backofen-reinigen"
+    },
+    {
+     "titel": "Öko-Test: Backofen reinigen – Hausmittel sind oft wirkungsvoller als Chemie",
+     "url": "https://www.oekotest.de/essen-trinken/Backofen-reinigen-Hausmittel-sind-oft-wirkungsvoller-als-Chemie_600944_1.html"
+    },
+    {
+     "titel": "Reinigungsgeräte-Hersteller: Backofen reinigen – Tipps und Hausmittel",
+     "url": "https://www.kaercher.com/ch/home-garden/know-how/backofen-reinigen.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Temperatur und Dauer schwanken in den Quellen (120–150 °C, 45–60 Minuten).",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p10",
+   "unterthema": "herd_ofen",
+   "titel": "Mikrowelle: Dampf löst, Wischen genügt",
+   "ziel": "Angetrocknete Spritzer in der Mikrowelle in wenigen Minuten lösen.",
+   "ueblicher_weg": "Mit Schwamm und Reiniger an eingetrockneten Spritzern kratzen.",
+   "kniff": "Eine breite Schale Wasser 3–5 Minuten erhitzen und danach 5 Minuten bei geschlossener Tür stehen lassen – der Dampf weicht alles auf. Wichtig: einen nichtmetallischen, hitzefesten Gegenstand wie einen Glasstab in die Schale stellen, damit das Wasser nicht im Siedeverzug aufschäumt.",
+   "schritte": [
+    "Eine mikrowellengeeignete, eher breite als hohe Schale mit etwa 250 ml Wasser füllen; ein paar Zitronenscheiben sind nur für den Duft.",
+    "Einen hitzefesten Glasstab oder einen anderen nichtmetallischen Gegenstand hineinstellen.",
+    "Auf voller Leistung 3–5 Minuten erhitzen, bis es dampft.",
+    "Tür geschlossen lassen und 5 Minuten warten.",
+    "Schale mit Topflappen vorsichtig herausnehmen, Innenraum und Drehteller mit einem feuchten Tuch auswischen."
+   ],
+   "warum": "Der Dampf schlägt sich an Wänden und Decke nieder und weicht die Spritzer auf; bei geschlossener Tür bleiben Wärme und Feuchte länger drin. Zum Siedeverzug: In der Mikrowelle kann Wasser über 100 °C heiß werden, ohne zu sieden, weil ein glattes Gefäß kaum Stellen bietet, an denen Dampfblasen entstehen. Wird es dann bewegt, kocht es schlagartig auf. Ein Stab im Wasser liefert solche Keimstellen. Hohe, enge, glatte Gefäße und ganz ruhiges, reines Wasser erhöhen das Risiko.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur Wasser und wenige Minuten Strom."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 12
+   },
+   "kaufen": [],
+   "grenzen": "Ein Gerätehersteller rät ausdrücklich davon ab, die Mikrowelle mit Zitrone zu reinigen – die Anleitung des eigenen Geräts geht vor; reiner Wasserdampf reicht. Verbranntes am Grill-Heizstab löst Dampf nicht.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Siedeverzug: Wasser kann beim Herausnehmen plötzlich aufschäumen und Verbrühungen verursachen. Breite Schale, nichtmetallischen Stab hinein, nach dem Erhitzen warten und mit Topflappen herausnehmen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Mikrowelle reinigen – kennen Sie den Zitronentrick?",
+     "url": "https://www.oekotest.de/bauen-wohnen/Mikrowelle-reinigen-Kennen-Sie-den-Zitronentrick_13245_1.html"
+    },
+    {
+     "titel": "Öko-Test: Diese Lebensmittel gehören nicht in die Mikrowelle (Siedeverzug)",
+     "url": "https://www.oekotest.de/essen-trinken/Diese-8-Lebensmittel-gehoeren-nicht-in-die-Mikrowelle_12093_1.html"
+    },
+    {
+     "titel": "Testundtipps: Mikrowelle reinigen – was die Bedienungsanleitungen sagen",
+     "url": "https://testundtipps.de/kueche-lifestyle/kuechengeraete/mikrowelle/mikrowelle-reinigen"
+    },
+    {
+     "titel": "Hausgeräte-Hersteller: Mikrowelle reinigen mit Zitrone?",
+     "url": "https://www.bosch-home.com/de/service/hilfe-und-unterstuetzung/mikrowelle-reinigen-zitrone"
+    },
+    {
+     "titel": "Chemie-Lexikon: Siedeverzug",
+     "url": "https://www.chemie.de/lexikon/Siedeverzug.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Den Grund, warum ein Hersteller von Zitrone abrät, nennt die gesehene Kurzfassung nicht.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p11",
+   "unterthema": "herd_ofen",
+   "titel": "Bleche und Auflaufformen: einweichen mit Spülmaschinentab",
+   "ziel": "Eingebranntes auf Backblech, Auflaufform oder Bräter lösen.",
+   "ueblicher_weg": "Mit Stahlwolle schrubben – zerkratzt Beschichtung und Emaille.",
+   "kniff": "Einen zerbröselten Spülmaschinentab auf die Verschmutzung streuen, mit kochendem Wasser übergießen und über Nacht stehen lassen. Morgens reicht meist Abspülen.",
+   "schritte": [
+    "Blech auf eine hitzefeste Unterlage (zum Beispiel ein Holzbrett) oder in die Spüle stellen.",
+    "Handschuhe anziehen, einen Tab zerbröseln und auf die Krusten streuen.",
+    "Kochendes Wasser darübergießen, bis alles bedeckt ist.",
+    "Mindestens 1 Stunde, besser über Nacht einwirken lassen.",
+    "Abgießen, mit Schwamm nachwischen und gründlich mit klarem Wasser spülen."
+   ],
+   "warum": "Spülmaschinenmittel sind dafür gemacht, Eingebranntes ohne Bürste zu lösen: Sie sind alkalisch gegen Fett und enthalten meist Enzyme gegen Eiweiß- und Stärkereste sowie Sauerstoffbleiche. In der Maschine helfen Hitze und Wasserstrahl; im Einweichbad startet das kochende Wasser die Reaktion, und die lange Zeit ersetzt die fehlende Mechanik.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Ein Tab kostet je nach Sorte geschätzt 0,10–0,30 €."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 5,
+    "hinweis": "Handarbeit geschätzt; dazu Einwirkzeit über Nacht."
+   },
+   "kaufen": [],
+   "grenzen": "Öko-Test empfiehlt den Tab erst, wenn Natron oder Essig nicht reichen. Unbeschichtetes Aluminium kann durch starke Spülmittel dunkel anlaufen – erst an einer Ecke testen. Gusseisen nicht so einweichen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Spülmaschinenmittel können Haut und Augen reizen (Packungshinweise beachten): Handschuhe tragen, nicht spritzen, die Lauge von Kindern und Haustieren fernhalten. Vorsicht beim Hantieren mit kochendem Wasser.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Backblech reinigen – diese Hausmittel helfen bei Verkrustungen",
+     "url": "https://www.oekotest.de/essen-trinken/backblech-reinigen-diese-hausmittel-konnen-bei-verkrustungen-helfen_13073_1.html"
+    },
+    {
+     "titel": "Drogerie-Ratgeber: Backblech reinigen",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/backblech-reinigen-2612434"
+    },
+    {
+     "titel": "Für Sie: So reinigt sich das Backblech über Nacht",
+     "url": "https://www.fuersie.de/lifestyle/haushalt-so-reinigt-sich-ihr-backblech-ueber-nacht-von-selbst-11584.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zusammensetzung der Tabs sowie die Hinweise zu Aluminium und Gusseisen sind allgemeines Wissen; Preis geschätzt.",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "temperatur",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p12",
+   "unterthema": "herd_ofen",
+   "titel": "Fettfilter der Dunstabzugshaube heiß einweichen",
+   "ziel": "Klebrig-fettige Metallfilter wieder sauber bekommen.",
+   "ueblicher_weg": "Filter mühsam mit Spülmittel und Bürste schrubben – oder gar nicht reinigen.",
+   "kniff": "Filter in Spüle oder Eimer legen, ein Päckchen Backpulver (oder 2–3 EL Natron) darüberstreuen, mit kochendem Wasser bedecken, 30 Minuten warten, dann ausspülen. Edelstahlfilter dürfen meist auch in die Spülmaschine.",
+   "schritte": [
+    "Filter nach Anleitung abnehmen.",
+    "In Spülbecken oder Eimer legen und Backpulver oder Natron darüberstreuen.",
+    "Mit kochendem Wasser übergießen, bis der Filter bedeckt ist, und 30 Minuten einweichen.",
+    "Mit weicher Bürste kurz nacharbeiten, heiß ausspülen, gut trocknen lassen und wieder einsetzen.",
+    "Alternative: Edelstahlfilter senkrecht in die Spülmaschine stellen, wenn der Hersteller das erlaubt."
+   ],
+   "warum": "Küchenfett ist bei Zimmertemperatur zäh und klebt in den feinen Lagen des Filters. Heißes Wasser macht es flüssig (Temperatur), das alkalische Pulver hilft beim Lösen (Chemie), das Einweichen gibt beidem Zeit – die Bürste muss am Ende nur noch kurz ran.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Päckchen Backpulver oder etwas Natron, wenige Cent."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 40,
+    "hinweis": "Davon etwa 5–10 Minuten Handarbeit."
+   },
+   "kaufen": [],
+   "grenzen": "Aluminiumfilter nicht in die Spülmaschine und nicht in starke Lauge – sie laufen dunkel an. Aktivkohlefilter (bei Umluft) lassen sich so nicht reinigen; sie werden nach Herstellerangabe getauscht oder regeneriert.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kochendes Wasser: langsam gießen, Kinder fernhalten – Verbrühungsgefahr.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Dunstabzugshaube reinigen – so wird der Filter mit Backpulver sauber",
+     "url": "https://www.oekotest.de/bauen-wohnen/Dunstabzugshaube-reinigen-So-wird-der-Filter-mit-Backpulver-sauber_12307_1.html"
+    },
+    {
+     "titel": "Elektronikhändler-Ratgeber: Filter der Dunstabzugshaube reinigen",
+     "url": "https://www.coolblue.de/beratung/filter-dunstabzugshaube-reinigen.html"
+    },
+    {
+     "titel": "Hausgeräte-Hersteller: Hilfe zu Dunstabzügen",
+     "url": "https://www.neff-home.com/at/service/hilfe-unterstuetzung/dunstabzuege"
+    },
+    {
+     "titel": "Utopia: Dunstabzugshaube reinigen – Filter von Fett befreien",
+     "url": "https://utopia.de/ratgeber/dunstabzugshaube-reinigen-so-befreist-du-den-filter-von-fett/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Hinweis zu Aktivkohlefiltern: allgemeines Wissen; Zeiten geschätzt.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p13",
+   "unterthema": "toepfe",
+   "titel": "Eingebrannter Topf: Natron aufkochen statt schrubben",
+   "ziel": "Angebranntes am Topfboden lösen, ohne eine halbe Stunde mit Stahlwolle zu kratzen.",
+   "ueblicher_weg": "Mit Scheuermittel und Stahlwolle schrubben, bis der Arm müde ist – und dabei oft den Topf zerkratzen.",
+   "kniff": "Den Boden mit Wasser bedecken, 2–3 Esslöffel Natron (ersatzweise ein Päckchen Backpulver) hinein, kurz aufkochen, vom Herd nehmen und etwa eine Stunde stehen lassen. Danach lösen sich die Krusten meist mit einem Holzspatel oder Schwamm.",
+   "schritte": [
+    "Lose Reste entfernen, dann so viel Wasser einfüllen, dass alles Angebrannte bedeckt ist.",
+    "2–3 EL Natron oder 1 Päckchen Backpulver einrühren.",
+    "Aufkochen und einige Minuten leicht köcheln lassen – den Topf dabei nicht allein lassen, es kann schäumen.",
+    "Vom Herd nehmen und etwa 1 Stunde einweichen lassen.",
+    "Mit Holzspatel, Spülbürste oder Schwamm lösen, mit Spülmittel nachspülen. Hartnäckige Stellen: Vorgang wiederholen statt fester zu kratzen."
+   ],
+   "warum": "Hier arbeiten drei Teile des Sinnerschen Kreises zusammen, damit der vierte – die Muskelkraft – fast wegfallen kann. Natron ist leicht basisch und hilft, angebranntes Fett und Eiweiß anzulösen. Die Hitze macht diese Reaktionen schneller, und die Einweichzeit lässt das Wasser in die Kruste eindringen. Beim Kochen bilden sich zusätzlich Gasbläschen, die feine Reste vom Boden abheben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Schätzung: Natron 5 × 50 g für 1,95 € (Stand Nov 2026); 2–3 EL sind grob 30–40 g."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 75,
+    "hinweis": "Länger insgesamt, aber nur etwa 10 Minuten Handarbeit statt einer halben Stunde Schrubben."
+   },
+   "kaufen": [
+    {
+     "was": "Natron (Natriumhydrogencarbonat)",
+     "wo": "Drogerie oder Supermarkt (Backregal)",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Natron+Pulver"
+    }
+   ],
+   "grenzen": "Aluminiumtöpfe vertragen basische Mittel schlecht und können dunkel anlaufen – die Ratgeber empfehlen dort eher eine Lösung aus Essig und Salz. Bei Gusseisen und Antihaftbeschichtung nur Wasser mit Spülmittel aufkochen und keine Scheuermittel, keine Stahlwolle verwenden. Völlig verkohlte Schichten brauchen oft zwei Durchgänge.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Natronlösung schäumt beim Aufkochen leicht über – Topf höchstens halb füllen und dabeibleiben. Den heißen Topf mit Topflappen bewegen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Drogerie-Ratgeber: Angebrannten Topf reinigen",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/angebrannten-topf-reinigen-2063286"
+    },
+    {
+     "titel": "Utopia: Angebrannte Töpfe und Pfannen reinigen – die besten Hausmittel",
+     "url": "https://utopia.de/ratgeber/angebrannte-toepfe-und-pfannen-reinigen-das-sind-die-besten-hausmittel/"
+    },
+    {
+     "titel": "Öko-Test: Natron im Haushalt – Anwendungsmöglichkeiten",
+     "url": "https://www.oekotest.de/bauen-wohnen/Natron-im-Haushalt-10-anwendungsmoeglichkeiten-fuer-das-umweltfreundliche-Hausmittel_15070_1.html"
+    },
+    {
+     "titel": "Blick: Töpfe reinigen mit Hausmitteln",
+     "url": "https://www.blick.ch/life/toepfe-reinigen-mit-hausmitteln-so-entfernst-du-angebranntes-id15964554.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Vorgehen und Materialhinweise aus den Ratgebern; die chemische Erklärung ist allgemeines Fachwissen, Gramm pro Löffel geschätzt.",
+   "beste_wahl": true,
+   "sinner": [
+    "chemie",
+    "temperatur",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p14",
+   "unterthema": "toepfe",
+   "titel": "Edelstahltopf: Regenbogen und weiße Flecken weg",
+   "ziel": "Schillernde Verfärbungen und Kalkränder im Edelstahltopf entfernen.",
+   "ueblicher_weg": "Mit Scheuermilch polieren – das macht feine Kratzer, in denen sich wieder mehr festsetzt.",
+   "kniff": "Etwas Wasser mit einem Schuss Essig oder 1–2 Esslöffeln Zitronensäure in den Topf geben, schwenken und ein paar Minuten wirken lassen, dann ausspülen und sofort trocken reiben.",
+   "schritte": [
+    "Wasser in den Topf geben, bis die Flecken bedeckt sind.",
+    "Einen Schuss Essig oder 1–2 EL Zitronensäure einrühren.",
+    "Einige Minuten stehen lassen, dabei ein paarmal schwenken.",
+    "Ausgießen, mit klarem Wasser spülen und mit einem Tuch trocken reiben – Tropfen, die von allein trocknen, hinterlassen neue Kalkränder."
+   ],
+   "warum": "Die weißen Ränder sind Kalk und andere Mineralien aus dem Wasser – die löst Säure. Das Schillern entsteht, wenn starke Hitze eine hauchdünne Oxidschicht auf dem Stahl bildet. In so dünnen Schichten wird Licht teilweise ausgelöscht und verstärkt, ähnlich wie bei einer Seifenblase, und man sieht Farben. Diese Anlauffarben gelten als unbedenklich und verblassen mit der Säurebehandlung oft.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Schätzung, Cent-Bereich: ein Schuss Essig oder ein bis zwei Löffel Zitronensäure."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 8
+   },
+   "kaufen": [],
+   "grenzen": "Starke Anlauffarben gehen nicht immer ganz weg. Vorbeugen ist einfacher: einen leeren Topf nie auf der heißen Platte stehen lassen. Nur für Edelstahl – nicht für Aluminium, Gusseisen oder beschichtete Pfannen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Regenbogenfarbe im Topf – ist das bedenklich?",
+     "url": "https://utopia.de/ratgeber/regenbogenfarbe-im-topf-ist-das-bedenklich_907756/"
+    },
+    {
+     "titel": "Utopia: Flecken und Punkte am Topfboden",
+     "url": "https://utopia.de/ratgeber/flecken-und-punkte-am-topfboden-so-wirst-du-sie-los"
+    },
+    {
+     "titel": "t-online: Edelstahl reinigen mit Zitronensäure",
+     "url": "https://www.t-online.de/heim-garten/wohnen/id_73418548/edelstahl-reinigen-mit-zitronensaeure-zu-glaenzendem-ergebnis.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die physikalische Erklärung der Farben (Dünnschicht-Interferenz) ist allgemeines Fachwissen.",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie"
+   ]
+  },
+  {
+   "id": "p15",
+   "unterthema": "toepfe",
+   "titel": "Silber ohne Reiben: Alufolie und Salzwasser",
+   "ziel": "Angelaufenes Besteck wieder hell bekommen, ohne Silber wegzupolieren.",
+   "ueblicher_weg": "Mit Silberputzpaste jedes Teil einzeln polieren – mühsam, und jedes Polieren trägt ein wenig Silber ab.",
+   "kniff": "Eine Schüssel mit Alufolie auslegen, das Silber darauflegen, heißes Wasser mit Salz darübergießen. Nach einigen Minuten ist der schwarze Belag verschwunden – die Chemie ersetzt hier die Mechanik vollständig.",
+   "schritte": [
+    "Eine hitzefeste Schüssel (kein Metall) mit Alufolie auslegen.",
+    "Die Silberteile so hineinlegen, dass jedes die Folie berührt.",
+    "Heißes Wasser darübergießen und Salz einrühren; die Quellen nennen sehr unterschiedliche Mengen, etwa 1–2 Esslöffel pro Liter reichen meist. Natron kann man zusätzlich oder statt Salz nehmen.",
+    "Einige Minuten warten, bei starkem Belag länger. Es kann leicht nach faulen Eiern riechen – lüften.",
+    "Herausnehmen, klar abspülen, abtrocknen und mit einem weichen Tuch nachpolieren."
+   ],
+   "warum": "Der schwarze Belag ist Silbersulfid: Silber hat mit Schwefelverbindungen aus Luft und Essen reagiert. Aluminium ist ein unedleres Metall und gibt Elektronen leichter ab. Berühren sich beide in Salzwasser, entsteht eine winzige Batterie: Das Salz leitet den Strom, das Aluminium gibt Elektronen ab, und das Silbersulfid wird wieder zu Silber. Der Schwefel geht dabei weg – daher der Geruch. Anders als beim Polieren bleibt das Silber, wo es war.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Schätzung: ein Stück Alufolie und etwas Salz."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 15,
+    "hinweis": "Für ein ganzes Besteckset; der größte Teil ist Warten."
+   },
+   "kaufen": [],
+   "grenzen": "Nicht für Schmuck mit Steinen, Perlen, Klebestellen oder Emaille, nicht für vergoldete Teile und nicht, wenn die Schwärzung gewollt ist (dunkle Verzierungen in Vertiefungen) – die verschwindet mit. Abgenutzte, dünn versilberte Teile werden nicht wieder silbern, wo das Grundmetall durchscheint.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Mit heißem Wasser arbeiten: Teile mit Zange oder Gabel herausnehmen. Gut lüften.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Silber reinigen – Besteck und Schmuck mit Hausmitteln",
+     "url": "https://www.oekotest.de/freizeit-technik/Silber-reinigen-So-wird-Besteck-und-Schmuck-mit-Hausmitteln-sauber_10715_1.html"
+    },
+    {
+     "titel": "Utopia: Silber reinigen – Besteck und Schmuck mit Hausmitteln putzen",
+     "url": "https://utopia.de/ratgeber/silber-reinigen-besteck-und-schmuck-mit-hausmitteln-putzen"
+    },
+    {
+     "titel": "Unterrichtsmaterial (Sachsen): Silberreinigung als Redoxreaktion",
+     "url": "https://cms.sachsen.schule/fileadmin/_special/gruppen/807/Silber-Reinigung.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Salzmengen in den Quellen sehr uneinheitlich (Teelöffel bis mehrere Esslöffel pro Liter).",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "temperatur"
+   ]
+  },
+  {
+   "id": "p16",
+   "unterthema": "toepfe",
+   "titel": "Grillrost warm reinigen – ohne lose Drahtborsten",
+   "ziel": "Den Grillrost sauber bekommen, solange es noch leicht geht – und ohne Verletzungsgefahr.",
+   "ueblicher_weg": "Den Rost kalt und verkrustet am nächsten Tag mit einer Drahtbürste bearbeiten.",
+   "kniff": "Direkt nach dem Grillen den Rost noch einmal kurz heiß werden lassen, damit Reste verkohlen, und ihn dann warm abreiben – mit einem Grillschwamm, einem Schaber oder einer zusammengeknüllten Kugel Alufolie in der Grillzange.",
+   "schritte": [
+    "Nach dem Grillen den Rost über der Restglut oder bei geschlossenem Deckel 10–15 Minuten richtig heiß werden lassen.",
+    "Mit Grillhandschuh und Zange arbeiten: den warmen Rost mit Grillschwamm, Schaber oder einer Alufolie-Kugel abreiben.",
+    "Stark verkrustete Roste über Nacht in feuchtes Zeitungspapier wickeln oder in warmem Spülwasser einweichen und dann abbürsten.",
+    "Wer doch eine Drahtbürste nimmt: vor jedem Einsatz auf lockere Borsten prüfen und den Rost danach absuchen."
+   ],
+   "warum": "Warm ist Fett noch weich, und angebrannte Zuckerreste lassen sich lösen, bevor sie fest aushärten. Die kurze Extrahitze verwandelt Reste in spröde Kohle, die leicht abbröselt. Das spart viel Mechanik. Drahtbürsten haben einen unterschätzten Haken: Einzelne Stahlborsten brechen ab, bleiben am Rost hängen und landen im Essen. Ärzte berichten von verschluckten Borsten, die operativ entfernt werden mussten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Stück Alufolie oder ein Schwamm, den man ohnehin hat."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Emaillierte oder beschichtete Roste nicht mit Schabern aus Metall bearbeiten – Herstellerangaben beachten. Die Alufolie-Kugel ist ein verbreiteter Haushaltstrick, kein getestetes Werkzeug.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Am heißen Rost nur mit Grillhandschuh und langer Zange arbeiten. Bei Drahtbürsten auf lose Borsten achten: Eine verschluckte Borste kann ernste Verletzungen verursachen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Spektrum der Wissenschaft: Stahldraht-Grillbürsten – die unterschätzte Gefahr",
+     "url": "https://www.spektrum.de/kolumne/stahldraht-grillbuersten-die-unterschaetzte-gefahr-beim-bbq/2331691"
+    },
+    {
+     "titel": "PubMed: Fallserie zu verschluckten Drahtborsten von Grillbürsten (AJR)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22451548/"
+    },
+    {
+     "titel": "AARP: Are wire grill brushes dangerous?",
+     "url": "https://www.aarp.org/health/conditions-treatments/info-2024/are-wire-grill-brushes-dangerous.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Gefahr durch Drahtborsten belegt; die Alufolie-Kugel und das Ausbrennen sind verbreitete Praxis, nicht eigens getestet.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p17",
+   "unterthema": "bad",
+   "titel": "Fugen: Natronpaste, Zahnbürste – und Alkohol gegen Schimmel",
+   "ziel": "Graue Fliesenfugen wieder hell bekommen und kleine Schimmelflecken richtig behandeln.",
+   "ueblicher_weg": "Chlorreiniger auf die Fugen sprühen – das bleicht zwar, ist aber ätzend und laut Umweltbundesamt im Haushalt unnötig.",
+   "kniff": "Für Schmutz: Natron mit wenig Wasser zu einer Paste rühren, auf die Fugen streichen, eine Viertelstunde wirken lassen, mit einer alten Zahnbürste ausbürsten. Für kleine Schimmelflecken: erst mechanisch entfernen, dann mit 70-prozentigem Alkohol abwischen.",
+   "schritte": [
+    "Fugen gegen Schmutz: 2–3 EL Natron mit etwas Wasser zu einer streichfähigen Paste verrühren.",
+    "Mit Finger oder Zahnbürste in die Fugen streichen, etwa 15 Minuten wirken lassen.",
+    "Mit der Zahnbürste kräftig in Fugenrichtung bürsten, mit klarem Wasser abwischen.",
+    "Gegen kleine Schimmelflecken: Fenster öffnen, Handschuhe an, den Belag mit einem feuchten Tuch abwischen (nicht trocken abbürsten, sonst fliegen Sporen).",
+    "Danach mit 70-prozentigem Ethanol oder Isopropanol aus der Apotheke abwischen; Tuch in einer Tüte im Hausmüll entsorgen."
+   ],
+   "warum": "Die feine Natronpaste bleibt an senkrechten Fugen kleben, statt abzulaufen – das gibt ihr Zeit zu wirken, und die Zahnbürste passt mit ihren Borsten genau in die Rille. Gegen Schimmel wirkt Alkohol in der richtigen Verdünnung: 70 Prozent dringen besser in die Zellen ein als reiner Alkohol und verdunsten rückstandsfrei. Das Umweltbundesamt rät von Desinfektions- und Chlormitteln im Haushalt ab, weil sie die Gesundheit belasten können und das eigentliche Problem – die Feuchtigkeit – nicht lösen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Natron im Cent-Bereich; Alkohol aus der Apotheke einmalig einige Euro (Preis nicht erhoben)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [
+    {
+     "was": "Ethanol 70 % oder Isopropanol 70 %",
+     "wo": "Apotheke oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=isopropanol+70"
+    }
+   ],
+   "grenzen": "Schimmel, der in Silikonfugen hineingewachsen ist, bekommt man meist nicht mehr heraus – dann hilft nur neu verfugen. Größerer Befall (das Umweltbundesamt nennt als Richtwert etwa einen halben Quadratmeter) oder Schimmel, der immer wiederkommt, gehört in Fachhände; dann steckt meist Feuchtigkeit in der Wand. Brennspiritus wirkt auch, riecht aber stark.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Alkohol ist leicht entzündlich: nicht rauchen, keine offene Flamme, gut lüften. Nie Chlorreiniger zusammen mit sauren Mitteln verwenden (siehe „Finger weg“). Menschen mit Allergien, Asthma oder geschwächter Abwehr sollten Schimmel nicht selbst entfernen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Umweltbundesamt: Schimmelbekämpfung",
+     "url": "https://www.umweltbundesamt.de/schimmelbekaempfung"
+    },
+    {
+     "titel": "Umweltbundesamt: Pressemitteilung Schimmelbefall in der Wohnung",
+     "url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/schimmelbefall-in-der-wohnung"
+    },
+    {
+     "titel": "Landeshauptstadt München: Merkblatt Schimmel",
+     "url": "https://stadt.muenchen.de/dam/jcr:d1c61a59-c09c-443b-a6af-da43d57b3327/flyer_schimmel.pdf"
+    },
+    {
+     "titel": "Öko-Test: Fugen reinigen – diese Hausmittel helfen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Fugen-reinigen-Diese-Hausmittel-helfen-gegen-Schimmel_12032_1.html"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Fugen reinigen mit Natron",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/fugen-reinigen-natron-mhsd-79224353.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die halbe Quadratmeter-Grenze stammt aus den Leitfäden des Umweltbundesamts, wurde hier aber nicht im Volltext nachgelesen; Wirkdauer der Paste ist ein Richtwert.",
+   "beste_wahl": true,
+   "sinner": [
+    "chemie",
+    "mechanik",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p18",
+   "unterthema": "bad",
+   "titel": "Dreißig Sekunden Abzieher sparen das Entkalken",
+   "ziel": "Die Duschwand so halten, dass sie gar nicht erst verkalkt.",
+   "ueblicher_weg": "Alle paar Wochen mit Kalkreiniger und viel Schrubben die weißen Schleier entfernen.",
+   "kniff": "Nach jedem Duschen die Glaswand mit einem Abzieher von oben nach unten abziehen, die Ecken kurz mit einem Tuch trocken wischen und die Tür offen lassen.",
+   "schritte": [
+    "Abzieher griffbereit in die Dusche hängen.",
+    "Direkt nach dem Duschen von oben nach unten in Bahnen abziehen.",
+    "Rahmen, Ecken und Armatur kurz mit einem Mikrofasertuch trocken wischen.",
+    "Tür oder Vorhang offen lassen und lüften, damit der Rest schnell trocknet."
+   ],
+   "warum": "Kalkflecken entstehen erst, wenn Tropfen verdunsten: Das Wasser geht, der gelöste Kalk bleibt liegen. Zieht man das Wasser ab, solange es noch flüssig ist, kommt es gar nicht zur Ablagerung. Im Sinnerschen Kreis ist das der Sonderfall, in dem eine winzige Portion Mechanik zur richtigen Zeit alle anderen Faktoren überflüssig macht. Nebenbei bleibt weniger Feuchtigkeit im Bad – das hilft gegen Schimmel.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Einmalig ein Abzieher (Preis nicht erhoben); danach spart man Kalkreiniger."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 1,
+    "hinweis": "Üblich: gelegentliches Großputzen; Kniff: jedes Mal etwa eine halbe Minute."
+   },
+   "kaufen": [
+    {
+     "was": "Duschabzieher",
+     "wo": "Drogerie oder Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=duschabzieher"
+    }
+   ],
+   "grenzen": "Klappt am besten bei Glas; Kunststoffwände halten Kalk hartnäckiger fest. Schon vorhandene Kalkschleier muss man einmal mit Säure entfernen – dabei Gummidichtungen nicht lange einweichen, Säure macht sie porös.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Duschkabine reinigen – Ablagerungen mit Hausmitteln bekämpfen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Duschkabine-reinigen-So-bekaempfen-Sie-Ablagerungen-mit-Hausmitteln_11913_1.html"
+    },
+    {
+     "titel": "immowelt: Kalkfrei ohne Chemie – Tipps für die Duschwand",
+     "url": "https://www.immowelt.de/ratgeber/news/kalkfrei-ohne-chemie-diese-tipps-sorgen-endlich-fuer-eine-strahlend-saubere-duschwand"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zeitvergleich geschätzt.",
+   "beste_wahl": false,
+   "sinner": [
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p19",
+   "unterthema": "bad",
+   "titel": "Verstopfter Abfluss: erst Saugglocke, dann Siphon",
+   "ziel": "Einen langsam ablaufenden Abfluss frei bekommen, ohne ätzende Chemie.",
+   "ueblicher_weg": "Rohrreiniger aus der Flasche hineinkippen – ätzend, oft wirkungslos bei Haaren und gefährlich, wenn man danach doch mit der Saugglocke arbeitet.",
+   "kniff": "Den Überlauf mit einem nassen Lappen zuhalten, etwas Wasser im Becken stehen lassen und mit der Saugglocke kräftig pumpen. Hilft das nicht, den Siphon über einem Eimer abschrauben und ausspülen.",
+   "schritte": [
+    "Überlauföffnung mit einem nassen Lappen fest zudrücken – sonst entweicht der Druck dort.",
+    "So viel Wasser im Becken lassen, dass der Gummi der Saugglocke bedeckt ist.",
+    "Saugglocke aufsetzen und 10–15-mal kräftig drücken und ziehen, dann ruckartig abziehen.",
+    "Hilft das nicht: Eimer unter den Siphon stellen, Verschraubung von Hand lösen, Siphon ausleeren und reinigen, wieder dicht zuschrauben.",
+    "Haare direkt am Ablauf kann ein Kunststoff-Abflussreiniger mit Widerhaken herausziehen."
+   ],
+   "warum": "Die meisten Verstopfungen im Bad sitzen nah am Ablauf: Haare, Seifenreste, Fett. Die Saugglocke setzt das Wasser abwechselnd unter Druck und Sog, und weil Wasser sich kaum zusammendrücken lässt, kommt die Kraft fast vollständig beim Pfropfen an. Ist der Überlauf offen, verpufft sie dort. Das ist reine Mechanik – Chemie braucht es meist gar nicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Einmalig eine Saugglocke (Preis nicht erhoben), danach kostenlos."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Saugglocke",
+     "wo": "Baumarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=saugglocke"
+    }
+   ],
+   "grenzen": "Sitzt die Verstopfung tief in der Leitung oder laufen mehrere Abflüsse gleichzeitig schlecht ab, muss eine Fachfirma ran. Wurde vorher schon Rohrreiniger hineingekippt, nicht pumpen – ätzende Spritzer.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie mit der Saugglocke arbeiten, wenn Rohrreiniger im Abfluss steht: Die Lauge kann herausspritzen. Beim Siphon Handschuhe tragen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Abfluss reinigen – Verstopfungen mit Hausmitteln lösen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Abfluss-reinigen-So-loesen-Sie-mit-Hausmitteln-Verstopfungen-_600956_1.html"
+    },
+    {
+     "titel": "ADAC: Abfluss verstopft – was tun?",
+     "url": "https://www.adac.de/rund-ums-haus/wohnen/haushalt/abfluss-verstopft/"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Siphon reinigen",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/siphon-reinigen-mhsd-78889554.html"
+    },
+    {
+     "titel": "TCS: Abfluss entstopfen",
+     "url": "https://www.tcs.ch/de/produkte/pannenhilfe-reiseschutz/pannenhilfe-unfall/abfluss-entstopfen.php"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Anzahl der Pumpstöße ist ein Richtwert.",
+   "beste_wahl": false,
+   "sinner": [
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p20",
+   "unterthema": "bad",
+   "titel": "Natron und Essig: Wundermittel für den Abfluss?",
+   "ziel": "Wissen, was das Sprudeln im Abfluss wirklich bewirkt.",
+   "ueblicher_weg": "Natron in den Abfluss, Essig hinterher, sprudeln lassen – und glauben, die Mischung sei ein besonders starker Reiniger.",
+   "kniff": "Natron und Essig getrennt verwenden: Natron für Fett und Gerüche, Essig oder Zitronensäure für Kalk. Gegen eine echte Verstopfung zuerst die Saugglocke nehmen.",
+   "schritte": [
+    "Bei leichtem Geruch oder langsamem Ablauf: kräftig heißes (nicht kochendes) Wasser mit Spülmittel nachgießen.",
+    "Wer das Sprudeln trotzdem nutzen will: Abfluss danach mit heißem Wasser spülen und die Öffnung nicht fest verschließen.",
+    "Bei echter Verstopfung: Saugglocke oder Siphon (siehe vorheriger Kniff)."
+   ],
+   "warum": "Natron ist eine Base, Essig eine Säure. Treffen sie aufeinander, neutralisieren sie sich: Es entstehen Kohlendioxid, Wasser und ein harmloses Salz (Natriumacetat). Das Sprudeln sieht beeindruckend aus, aber danach ist kaum noch Reinigungskraft übrig – weder die basische Wirkung gegen Fett noch die saure gegen Kalk. Im Rohr kann das Gas lockere Beläge etwas aufwirbeln, gegen Haarpfropfen richtet es wenig aus.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Getrennt eingesetzt braucht man weniger Mittel, weil keins vom anderen verbraucht wird."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Als Spielerei oder Experiment ist die Reaktion sehenswert – als Reiniger ist sie keine gute Wahl.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Die Öffnung nicht abdecken oder verschließen: Das Gas baut Druck auf. Nie nach einem Rohrreiniger anwenden – Spritzgefahr.",
+   "mythos": true,
+   "was_stimmt": "Die Mischung reinigt nicht stärker, sondern schwächer als jedes Mittel allein, weil sich Säure und Base gegenseitig aufheben. Der Effekt im Abfluss ist höchstens mechanisch durch die Bläschen.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ZDFheute: Natron – was es beim Putzen kann",
+     "url": "https://www.zdfheute.de/ratgeber/natron-putzen-sodbrennen-unkraut-grundstoff-100.html"
+    },
+    {
+     "titel": "t-online: Sind Essig und Backpulver im Abfluss gefährlich?",
+     "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_100189250/sind-essig-und-backpulver-im-abfluss-gefaehrlich-tipps.html"
+    },
+    {
+     "titel": "Öko-Test: Abfluss reinigen mit Hausmitteln",
+     "url": "https://www.oekotest.de/bauen-wohnen/Abfluss-reinigen-So-loesen-Sie-mit-Hausmitteln-Verstopfungen-_600956_1.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie"
+   ]
+  },
+  {
+   "id": "p21",
+   "unterthema": "schall_magnet",
+   "titel": "Ultraschallreiniger: Schall putzt die Ritzen",
+   "ziel": "Brillengestelle, Ringe, Uhrenarmbänder aus Metall und Zahnschienen bis in die feinsten Ritzen sauber bekommen.",
+   "ueblicher_weg": "Mit Zahnbürste und Zahnstocher in Gelenken, Fassungen und Gliedern herumstochern – und trotzdem bleibt Schmutz in den Spalten.",
+   "kniff": "Den Gegenstand in den Ultraschallreiniger mit Wasser und einem Tropfen Spülmittel legen und 3–5 Minuten laufen lassen. Winzige, platzende Bläschen lösen den Schmutz genau dort, wo keine Bürste hinkommt.",
+   "schritte": [
+    "Vorher prüfen, ob der Gegenstand überhaupt hinein darf (siehe Grenzen).",
+    "Becken bis zur Markierung mit lauwarmem Leitungswasser füllen, einen Tropfen Spülmittel dazugeben.",
+    "Teile so hineinlegen, dass sie sich nicht gegenseitig berühren; Brillen mit den Gläsern nach oben.",
+    "Einen Durchgang von etwa 3–5 Minuten starten, nicht mit den Fingern ins laufende Bad fassen.",
+    "Herausnehmen, mit klarem Wasser abspülen, mit einem weichen Tuch trocknen."
+   ],
+   "warum": "Ein Schwinger am Beckenboden erzeugt Schall mit mehreren zehntausend Schwingungen pro Sekunde – zu hoch zum Hören. In den Unterdruckphasen der Welle reißt das Wasser zu winzigen Hohlräumen auf, in den Überdruckphasen fallen sie schlagartig in sich zusammen. Das heißt Kavitation. Jedes Zusammenfallen schickt einen kleinen Stoß und einen feinen Wasserstrahl gegen die Oberfläche und hebelt so Schmutz ab, auch in Spalten, die nur Bruchteile eines Millimeters breit sind. Das Spülmittel senkt die Oberflächenspannung, damit das Wasser überhaupt in die Ritzen kommt. Im Sinnerschen Kreis ist das Mechanik ohne Hand: Der Schall übernimmt die Bürste.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Einmalig ein Gerät für den Haushalt (Preis nicht erhoben), danach nur Wasser, Strom und ein Tropfen Spülmittel."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 6
+   },
+   "kaufen": [
+    {
+     "was": "Ultraschallreiniger für den Haushalt",
+     "wo": "Elektronikmarkt, Drogerie oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=ultraschallreiniger"
+    }
+   ],
+   "grenzen": "Nicht hinein gehören: Perlen, Perlmutt, Bernstein, Koralle, Opal, Türkis und andere poröse oder oft geölte, gefüllte oder beschichtete Steine (häufig Smaragd); Schmuck mit lockeren oder geklebten Steinen und Modeschmuck mit Klebestellen; Holz, Leder, nicht wasserdichte Uhren. Brillen mit Spezialbeschichtung oder Gestellen aus Horn und Holz: vorher beim Optiker fragen – schon beschädigte Beschichtungen können sich weiter lösen. Zahnprothesen und Schienen: Der Ultraschall ergänzt das tägliche Bürsten, ersetzt es aber nicht; dafür passenden Prothesenreiniger statt Essig oder Zitronensäure verwenden, die den Kunststoff angreifen können. Fett und Verfärbungen, die fest auf einer Fläche sitzen, löst Ultraschall kaum.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Edelstein-Institut GIA: Welche Edelsteine vertragen Ultraschallreiniger?",
+     "url": "https://4cs.gia.edu/en-us/blog/gems-ultrasonic-cleaners/"
+    },
+    {
+     "titel": "GIA: Tipps zur Schmuckpflege",
+     "url": "https://www.gia.edu/gia-news-research-tips-caring-jewelry"
+    },
+    {
+     "titel": "International Gem Society: Mechanische Reinigung von Edelsteinen",
+     "url": "https://www.gemsociety.org/article/mechanical-gemstone-cleaning/"
+    },
+    {
+     "titel": "wissenschaft.de: Großputz mit Ultraschall",
+     "url": "https://wissenschaft.de/artikel/grossputz-mit-ultraschall"
+    },
+    {
+     "titel": "Hersteller von Ultraschallgeräten: Wie Ultraschallreinigung funktioniert",
+     "url": "https://www.elma-ultrasonic.com/en/ultraschallreinigung"
+    },
+    {
+     "titel": "Apotheken Umschau: Zahnprothese reinigen und pflegen",
+     "url": "https://www.apotheken-umschau.de/gesund-bleiben/vorsorge/zahnprothese-reinigen-und-pflegen-828747.html"
+    },
+    {
+     "titel": "Dr. Gumpert: Prothesenreinigungsgerät mit Ultraschall – funktioniert das?",
+     "url": "https://www.dr-gumpert.de/html/prothesenreinigungsgeraet_ultraschall.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Laufzeit ist ein Richtwert; Wirkangaben speziell für Prothesen stammen laut einem Ratgeber oft von Geräteanbietern.",
+   "beste_wahl": true,
+   "sinner": [
+    "mechanik",
+    "chemie"
+   ]
+  },
+  {
+   "id": "p22",
+   "unterthema": "schall_magnet",
+   "titel": "Ultraschall-Waschgerät statt Waschmaschine?",
+   "ziel": "Einschätzen, ob ein kleines Ultraschallgerät in der Schüssel wirklich Wäsche wäscht.",
+   "ueblicher_weg": "Ein handgroßes Gerät kaufen, das laut Werbung in einer Schüssel Wasser die Waschmaschine ersetzt.",
+   "kniff": "Für kleine Handwäsche genügen lauwarmes Wasser, ein passendes Waschmittel, Einweichen und sanftes Durchdrücken. Wer ein Ultraschall-Waschgerät nutzt, sollte es als Zusatz für das Einweichen sehen, nicht als Ersatz für die Maschine.",
+   "schritte": [
+    "Handwäsche: Schüssel mit lauwarmem Wasser und etwas Fein- oder Wollwaschmittel füllen.",
+    "Wäsche 15–30 Minuten einweichen lassen, dann mehrmals sanft durchdrücken, nicht reiben.",
+    "Gründlich in klarem Wasser ausspülen, ausdrücken (nicht wringen), liegend oder hängend trocknen."
+   ],
+   "warum": "Ultraschall braucht für die Kavitation eine kräftige Schallleistung pro Liter Wasser – darum sind Reinigungsbecken klein. Ein handgroßer Schwinger in einer großen Schüssel verteilt seine Leistung auf viel Wasser, und weiche, dicht gepackte Stoffe dämpfen den Schall stark. Außerdem fehlen alle anderen Teile einer Wäsche: die Bewegung der Trommel, das Spülen und das Schleudern. Nach dem Sinnerschen Kreis fehlt also fast die ganze Mechanik – das müssen Zeit, Wärme und Waschmittel ausgleichen, und die leistet man auch ohne Gerät.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Gerätepreise nicht erhoben; Handwäsche kostet nur etwas Waschmittel."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Unabhängige Tests von Verbraucherorganisationen zu solchen Geräten haben wir nicht gefunden. Eine Fachstudie von 2023 untersuchte nur Flecken von Getränken, keine normale Alltagswäsche. Darum lautet die ehrliche Antwort: nicht belegt – weder dass es wirkt, noch dass es gar nichts bringt.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Ultraschall reinigt harte Gegenstände in kleinen Becken sehr gut. Dass ein kleines Gerät in der Schüssel Wäsche so sauber macht wie eine Waschmaschine, ist nicht belegt – und nach der Physik eher unwahrscheinlich, weil Spülen, Schleudern und Bewegung fehlen.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Energy Efficiency (Springer, 2023): Studie zu Ultraschall beim Waschen",
+     "url": "https://link.springer.com/article/10.1007/s12053-023-10115-7"
+    },
+    {
+     "titel": "Hersteller von Ultraschallgeräten: Wie Ultraschallreinigung funktioniert",
+     "url": "https://www.elma-ultrasonic.com/en/ultraschallreinigung"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Kein unabhängiger Verbrauchertest gefunden; die Physik-Begründung ist allgemeines Fachwissen, von der Studie wurde nur die Kurzfassung gesehen.",
+   "beste_wahl": false,
+   "sinner": [
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p23",
+   "unterthema": "schall_magnet",
+   "titel": "Tiefer Ton schüttelt Wasser aus dem Lautsprecher",
+   "ziel": "Gedämpften, kratzigen Klang nach Wasserkontakt schneller loswerden.",
+   "ueblicher_weg": "Das nasse Handy in Reis legen oder mit dem Föhn trocknen.",
+   "kniff": "Das abgetrocknete Handy mit dem Lautsprecher nach unten halten und einen tiefen Dauerton (häufig genannt: etwa 165 Hertz) bei hoher Lautstärke ein bis zwei Minuten abspielen. Die schwingende Membran schiebt Tropfen aus dem Gitter.",
+   "schritte": [
+    "Handy außen abtrocknen, Hülle abnehmen.",
+    "Mit dem Anschluss nach unten sanft gegen die Handfläche klopfen, damit Wasser aus den Öffnungen läuft.",
+    "Einen Tongenerator im Browser öffnen und einen tiefen Ton um 165 Hz einstellen.",
+    "Lautsprecher nach unten halten, Lautstärke hoch, ein bis zwei Minuten laufen lassen; Tropfen abwischen.",
+    "Danach das Gerät aufrecht an einem gut belüfteten Ort trocknen lassen und mit dem Laden warten, bis der Anschluss trocken ist."
+   ],
+   "warum": "Ein Lautsprecher ist eine Membran, die vor- und zurückschwingt und dabei Luft schiebt. Bei tiefen Tönen sind die Ausschläge am größten. Steht Wasser im feinen Gitter vor der Membran, wird es bei jedem Schwung ein Stück angeschoben, bis die Tropfen herausspritzen. Manche Smartwatches haben dafür eine eingebaute Funktion: Nach dem Schwimmen spielen sie einen Ton ab, der das Wasser ausstößt. Bei Handys gibt es keine solche Herstellerfunktion; ein Praxisversuch zeigte aber bei mehreren Modellen Wasser, das aus dem Lautsprecher kam.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostenlos – ein Tongenerator im Browser genügt, eine App braucht man nicht."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Der Ton erreicht nur den Lautsprecher – Ladebuchse, Mikrofon und das Innere bleiben nass. Versuche zeigen, dass oft nicht das ganze Wasser herauskommt. Bei Salz- oder Chlorwasser, Getränken oder Wasser im Gerät hilft nur Trocknen und im Zweifel eine Werkstatt. Reis ist übrigens keine gute Idee: Hersteller raten ab, weil feine Reispartikel in die Öffnungen gelangen können; ebenso kein Föhn, keine Druckluft, nichts in die Öffnungen stecken.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "heise: Wasser aus Smartphone-Lautsprechern entfernen",
+     "url": "https://www.heise.de/tipps-tricks/Wasser-aus-Smartphone-Lautsprechern-entfernen-7064996.html"
+    },
+    {
+     "titel": "GIGA: Funktioniert der Ton-Trick wirklich? (Praxisversuch)",
+     "url": "https://www.giga.de/tech/funktioniert-wirklich-dieser-unglaubliche-iphone-trick-ist-kein-mythos-mehr--01J6BX2542887AMJF3PPN0DJJE"
+    },
+    {
+     "titel": "futurezone: Smartphone nass – hilft der Ton aus dem Video?",
+     "url": "https://futurezone.at/digital-life/smartphone-nass-wasser-rettung-handy-lautsprecher-feucht-ton-video-youtube-reis/402941164"
+    },
+    {
+     "titel": "iphone-ticker: Wassersperre der Smartwatch in Zeitlupe",
+     "url": "https://www.iphone-ticker.de/apple-watch-die-wassersperre-funktion-in-zeitlupe-159033/"
+    },
+    {
+     "titel": "Smartphone-Hersteller (Support): Wenn Flüssigkeit ins Telefon gelangt ist",
+     "url": "https://support.apple.com/en-ch/102643"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Für Smartwatches eine offizielle Funktion; für Handys nur Praxisversuche von Fachmedien, keine Messung der Wassermenge. Die Frequenz 165 Hz ist ein verbreiteter Richtwert, kein Herstellerwert fürs Handy.",
+   "beste_wahl": false,
+   "sinner": [
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p24",
+   "unterthema": "schall_magnet",
+   "titel": "Magnet in der Tüte sammelt Nadeln ein",
+   "ziel": "Heruntergefallene Steck- und Nähnadeln, Schrauben oder Büroklammern schnell und vollständig aufsammeln.",
+   "ueblicher_weg": "Auf Knien den Teppich abtasten – und später barfuß die letzte Nadel finden.",
+   "kniff": "Einen Magneten in einen Gefrierbeutel stecken und langsam knapp über den Boden führen. Über einer Schale den Magneten aus dem Beutel ziehen – alle Nadeln fallen von allein ab.",
+   "schritte": [
+    "Einen kräftigen Magneten in einen Gefrier- oder Frühstücksbeutel stecken.",
+    "Den Beutel in langsamen, überlappenden Bahnen dicht über Teppich oder Boden führen.",
+    "Zum Suchen eine Taschenlampe flach auf den Boden legen: Ihr streifendes Licht lässt Nadeln glänzen und Schatten werfen.",
+    "Über einer Schale oder dem Nadelkissen den Magneten aus dem Beutel ziehen – die Nadeln fallen ab.",
+    "Zum Schluss mit einer Socke oder Feinstrumpfhose über der Staubsaugerdüse nachsaugen, um Reste zu finden."
+   ],
+   "warum": "Nadeln aus Stahl sind ferromagnetisch und werden vom Magneten angezogen. Die Kraft nimmt mit dem Abstand sehr schnell ab – eine dünne Folie stört kaum, aber sobald der Magnet einige Zentimeter weg ist, hält nichts mehr. Darum fallen die Nadeln ab, wenn man den Magneten herauszieht. Das streifende Licht der Taschenlampe nutzt Optik: Kleine erhabene Dinge werfen lange Schatten und reflektieren stark.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Kühlschrankmagnet und ein Beutel, die man meist ohnehin hat."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Nicht alles ist magnetisch: Messingnadeln, Aluminium, viele Edelstahlsorten und Glassplitter bleiben liegen. Kühlschrankmagnete sind schwach und müssen sehr nah heran; ein stärkerer Magnet fängt mehr.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Starke Neodym-Magnete können Finger einklemmen, gehören nicht in Kinderhände (mehrere verschluckte Magnete können sich im Darm anziehen und sind lebensgefährlich) und sollten Abstand zu Herzschrittmachern und Implantaten halten.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Helmholtz-Zentrum Berlin: Lehrmaterial Magnetismus",
+     "url": "https://helmholtz-berlin.de/media/media/projekte/schuelerlabor/lehrmaterial-magnetismus/info-und-experiment-magnetisierung.pdf"
+    },
+    {
+     "titel": "Magnet-Händler: Anwendung Nadelsammler",
+     "url": "https://www.supermagnete.es/eng/Magnet-applications/Pin-collector"
+    },
+    {
+     "titel": "Nähblog: Heruntergefallene Nadeln finden",
+     "url": "https://sewingtrip.com/?p=13362"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Der Beutel-Trick zum Abstreifen und die Sicherheitshinweise zu Neodym-Magneten sind allgemeines Wissen, nicht eigens nachgelesen.",
+   "beste_wahl": false,
+   "sinner": [
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p25",
+   "unterthema": "schall_magnet",
+   "titel": "Magnet an der Wasserleitung gegen Kalk?",
+   "ziel": "Wissen, ob Magnet- und andere physikalische Kalkschutzgeräte das Entkalken ersparen.",
+   "ueblicher_weg": "Ein Gerät an die Wasserleitung klemmen, das mit Magnetfeldern oder Strom den Kalk „umwandeln“ soll.",
+   "kniff": "Kein Geld für unbelegte Geräte ausgeben. Was nachweislich gegen Kalk hilft: Ablagerungen regelmäßig und kalt mit Zitronensäure entfernen, Duschwände abziehen, Wasserkocher nur mit nötiger Wassermenge füllen. Echte Enthärtung leistet eine Enthärtungsanlage – die muss fachgerecht eingebaut und gewartet werden.",
+   "schritte": [
+    "Wasserhärte beim örtlichen Wasserversorger nachsehen – sie steht meist auf dessen Internetseite.",
+    "Bei weichem bis mittlerem Wasser: einfach regelmäßig kalt entkalken (siehe Kniffe zum Kalk).",
+    "Bei sehr hartem Wasser und wirklich störendem Kalk: unabhängige Beratung zu Enthärtungsanlagen einholen, statt Magnetgeräte zu kaufen."
+   ],
+   "warum": "Kalk ist gelöstes Calcium- und Magnesiumcarbonat. Ein Magnetfeld entfernt davon nichts aus dem Wasser – die Geräte sollen nur verändern, in welcher Form der Kalk ausfällt. Ob das im Haushalt zuverlässig klappt, ist umstritten. In einem Vergleichstest der Stiftung Warentest im Jahr 2000 zeigten nur wenige der physikalischen Wasserbehandler überhaupt eine Wirkung, die meisten schnitten mangelhaft ab. Auch spätere Fachstellen in der Schweiz kamen zu keinem eindeutigen Ergebnis.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Gerätepreise nicht erhoben; Zitronensäure kostet pro Anwendung Cent-Beträge."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Der große Warentest ist alt; einzelne Geräte können sich seitdem verändert haben. Einige elektrochemische Verfahren zeigten in Prüfungen Wirkung, reine Magnete kaum. Wer ein Gerät erwägt, sollte auf unabhängige Prüfungen achten, nicht auf Werbeversprechen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Magnete an der Leitung machen das Wasser nicht weicher. Im großen Vergleichstest wirkten die meisten physikalischen Kalkschutzgeräte nicht; Fachleute sind sich bis heute uneinig. Belegt hilft nur: entkalken, vorbeugen oder eine echte Enthärtungsanlage.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Physikalische Wasserbehandler – Ein Schlag ins Wasser",
+     "url": "https://www.test.de/Physikalische-Wasserbehandler-Ein-Schlag-ins-Wasser-16891-0/"
+    },
+    {
+     "titel": "Beobachter (CH): Wasserbehandler – Kalkverhütung nicht kalkulierbar",
+     "url": "https://www.beobachter.ch/konsum/wasserbehandler-kalkverhutung-nicht-kalkulierbar-0"
+    },
+    {
+     "titel": "OST Ostschweizer Fachhochschule: Factsheet Kalkschutz",
+     "url": "https://ost.ch/fileadmin/dateiliste/3_forschung_dienstleistung/3.2_interdisziplinaere_themen/3.2.6_kmn_kompetenzzentrum_mathematik_und_naturwissenschaften/angewandte_chemie/pdf_angewandtechemie/240619_factsheet_kalkschutz_kmn.pdf"
+    },
+    {
+     "titel": "baulinks: Bericht zu physikalischen Wasserbehandlern",
+     "url": "https://www.baulinks.de/webplugin/2003/1037.php4"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Testergebnis nach Suchauszügen (nur 3 Geräte wirkten, 10 waren mangelhaft); den Volltext konnten wir nicht abrufen. sinner bezieht sich auf die empfohlene Alternative (kalt entkalken).",
+   "beste_wahl": false,
+   "sinner": [
+    "chemie",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p26",
+   "unterthema": "kaelte_dampf",
+   "titel": "Kaugummi einfrieren statt abkratzen",
+   "ziel": "Kaugummi aus Hose, Teppich oder Polster bekommen, ohne ihn tiefer einzureiben.",
+   "ueblicher_weg": "Am weichen Kaugummi ziehen und reiben – er zieht Fäden und arbeitet sich tiefer in die Fasern.",
+   "kniff": "Kälte statt Kraft: Kleidung im Beutel einige Stunden ins Gefrierfach legen, bei Teppich und Polster einen Beutel mit Eiswürfeln 10–15 Minuten auflegen. Der harte Kaugummi bricht und lässt sich mit einem stumpfen Messer abheben.",
+   "schritte": [
+    "Kleidung: Stück in einen Gefrierbeutel legen, Kaugummi nach außen, einige Stunden ins Gefrierfach.",
+    "Teppich, Polster, Autositz: Eiswürfel in einen dichten Beutel füllen und 10–15 Minuten auf den Kaugummi legen.",
+    "Den harten Kaugummi mit einem stumpfen Messer oder Löffelrand vorsichtig abheben, nicht schaben.",
+    "Reste bei Textilien: Küchen- oder Löschpapier darüberlegen und kurz mit dem warmen Bügeleisen ohne Dampf darübergehen; vorher an einer verdeckten Stelle testen.",
+    "Danach wie üblich waschen."
+   ],
+   "warum": "Kaugummi besteht aus einer gummiartigen Kunststoff-Grundmasse. Bei Körperwärme ist sie weich und klebrig, weil sich ihre langen Molekülketten gegeneinander verschieben können. In der Kälte frieren diese Bewegungen fast ein: Die Masse wird hart, spröde und klebt kaum noch. Hier wird der Sinnersche Kreis einmal umgedreht – nicht mehr Wärme, sondern gezielt weniger Wärme macht die Mechanik leicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur ein Gefrierbeutel und etwas Eis."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 20,
+    "hinweis": "Ohne Wartezeit im Gefrierfach; die Handarbeit dauert nur wenige Minuten."
+   },
+   "kaufen": [],
+   "grenzen": "Bei sehr flauschigem Teppich oder empfindlichem Stoff bleiben manchmal Reste in den Fasern. Bügeleisen nie direkt auf Kaugummi oder Kunstfasern setzen, die Hitze nicht vertragen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Kaugummi entfernen – Tipps und Tricks",
+     "url": "https://utopia.de/ratgeber/kaugummi-entfernen-tipps-und-tricks/"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Kaugummi entfernen",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/kaugummi-entfernen-mhsd-78931778.html"
+    },
+    {
+     "titel": "Freie Presse: Kaugummi von Textilien entfernen – Eiswürfel helfen",
+     "url": "https://www.freiepresse.de/ratgeber/bauen-wohnen/kaugummi-von-textilien-entfernen-helfen-da-eiswuerfel-artikel14266506"
+    },
+    {
+     "titel": "Famigros: Kaugummi entfernen",
+     "url": "https://famigros.migros.ch/de/familienleben/haushaltstipps/kaugummi-entfernen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Erklärung über die Molekülketten ist allgemeines Fachwissen.",
+   "beste_wahl": true,
+   "sinner": [
+    "temperatur",
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p27",
+   "unterthema": "kaelte_dampf",
+   "titel": "Kerzenwachs: erst kalt, dann warm",
+   "ziel": "Wachsflecken aus Tischdecke oder Teppich entfernen.",
+   "ueblicher_weg": "Mit dem Fingernagel am Wachs kratzen und dabei Fasern aufrauen – oder heißes Wasser darüberkippen, das das Wachs nur verteilt.",
+   "kniff": "Zwei Temperatur-Schritte: Erst einfrieren oder mit Eis kühlen, damit das Wachs spröde wird und sich größtenteils abheben lässt. Dann den Rest zwischen Küchen- oder Löschpapier mit dem Bügeleisen schmelzen – das Papier saugt ihn auf.",
+   "schritte": [
+    "Tischdecke einige Stunden ins Gefrierfach legen; bei Teppich einen Eiswürfelbeutel einige Minuten auflegen.",
+    "Hartes Wachs vorsichtig abbrechen und mit einem stumpfen Messer abheben.",
+    "Saugfähiges Küchen- oder Löschpapier unter und über den Fleck legen (beim Teppich nur darüber).",
+    "Mit dem Bügeleisen auf mittlerer Stufe ohne Dampf kurz darübergehen; Papier wechseln, sobald es sich vollgesogen hat.",
+    "Farbige Reste vor der Wäsche mit Gallseife oder Fleckenmittel vorbehandeln."
+   ],
+   "warum": "Kerzenwachs ist bei Raumtemperatur fest, in der Kälte spröde – so springt der dicke Teil ab, ohne die Fasern mitzureißen. Beim Bügeln wird der Rest wieder flüssig. Flüssigkeiten wandern in feine Zwischenräume hinein – das ist Kapillarwirkung –, und das saugfähige Papier hat viel mehr und feinere Zwischenräume als der Stoff. Darum zieht das Wachs ins Papier um.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Küchenpapier und ein paar Minuten Bügeleisen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15,
+    "hinweis": "Ohne die Zeit im Gefrierfach."
+   },
+   "kaufen": [],
+   "grenzen": "Farbiges Wachs hinterlässt oft einen Farbschatten, der erst in der Wäsche oder gar nicht ganz verschwindet. Beim Teppich das Bügeleisen nicht zu lange aufsetzen: Kunstfasern können schmelzen. Empfindliche Stoffe vorher an verdeckter Stelle testen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Bügeleisen nicht unbeaufsichtigt auf Papier oder Teppich stehen lassen, Kunstfasern können schmelzen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Wachsflecken entfernen – heiße und kalte Tipps",
+     "url": "https://www.oekotest.de/bauen-wohnen/Wachsflecken-entfernen-Diese-heissen-und-kalten-Tipps-helfen-bei-Kerzenwachs_13405_1.html"
+    },
+    {
+     "titel": "Utopia: Wachsflecken entfernen",
+     "url": "https://utopia.de/ratgeber/wachsflecken-entfernen-so-wirst-du-kerzenwachs-wieder-los"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Wachs von der Tischdecke entfernen",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/wachs-entfernen-tischdecke-mhsd-79223838.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Gallseife für Farbreste ist ein verbreiteter Haushaltstipp, nicht aus diesen Quellen.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "mechanik"
+   ]
+  },
+  {
+   "id": "p28",
+   "unterthema": "kaelte_dampf",
+   "titel": "Blut kalt, Fett warm: die richtige Temperatur wählen",
+   "ziel": "Flecken rausbekommen, statt sie mit der falschen Temperatur festzubrennen.",
+   "ueblicher_weg": "Jeden Fleck sofort mit möglichst heißem Wasser auswaschen – bei Blut und Ei macht genau das den Fleck dauerhaft.",
+   "kniff": "Eiweißflecken (Blut, Ei, Milch, Kakao) immer zuerst mit kaltem Wasser und etwas Seife auswaschen. Fettflecken dagegen mögen Wärme und Spülmittel.",
+   "schritte": [
+    "Fleck bestimmen: Eiweiß (Blut, Ei, Milch, Kakao) oder Fett (Öl, Butter, Soße)?",
+    "Eiweiß: sofort mit kaltem Wasser von der Rückseite ausspülen, mit Kernseife oder Gallseife einreiben, kalt auswaschen.",
+    "Fett: einen Tropfen Spülmittel einmassieren, kurz wirken lassen, dann mit warmem Wasser auswaschen.",
+    "Erst wenn der Fleck verschwunden ist, die Wäsche normal und – wenn das Pflegeetikett es erlaubt – auch heißer waschen."
+   ],
+   "warum": "Eiweiß gerinnt in der Wärme, wie beim Spiegelei: Ab etwa 40 Grad verknäulen sich die Eiweißketten, verhaken sich in der Faser und lassen sich dann kaum noch lösen. Kaltes Wasser hält sie beweglich. Fett ist dagegen bei Wärme weicher, und Spülmittel umhüllt die Fetttröpfchen, sodass sie sich vom Wasser wegspülen lassen. Der Sinnersche Kreis sagt: Mehr Temperatur hilft meist – aber nur, solange sie den Schmutz nicht fester macht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Wasser, Seife oder Spülmittel."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Eingetrocknete oder bereits heiß gewaschene Blutflecken gehen oft nicht mehr ganz raus. Bei empfindlichen Stoffen wie Seide und Wolle die Pflegehinweise beachten und vorsichtig tupfen statt reiben.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale Hamburg: Wie geht der Fleck raus?",
+     "url": "https://www.vzhh.de/themen/umwelt-nachhaltigkeit/wasch-reinigungsmittel/wie-geht-der-fleck-raus"
+    },
+    {
+     "titel": "Öko-Test: Blutflecken entfernen mit Hausmitteln",
+     "url": "https://www.oekotest.de/bauen-wohnen/Blutflecken-entfernen-So-klappts-mit-Hausmitteln_11851_1.html"
+    },
+    {
+     "titel": "Utopia: Flecken entfernen – die richtigen Hausmittel",
+     "url": "https://utopia.de/ratgeber/flecken-entfernen-die-richtigen-hausmittel-fuer-jeden-fleck/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Temperaturgrenze von etwa 40 °C nennt die Verbraucherzentrale; die Fett-Erklärung ist allgemeines Fachwissen.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "chemie"
+   ]
+  },
+  {
+   "id": "p29",
+   "unterthema": "kaelte_dampf",
+   "titel": "Gefrierfach abtauen mit einem Topf heißem Wasser",
+   "ziel": "Ein vereistes Gefrierfach in ein bis zwei Stunden statt einem halben Tag abtauen.",
+   "ueblicher_weg": "Tür auflassen und warten, bis das Eis von allein schmilzt – oder mit dem Messer am Eis hacken.",
+   "kniff": "Gerät ausschalten, leer räumen, einen Topf mit heißem (nicht kochendem) Wasser auf einen Untersetzer ins Fach stellen und die Tür schließen. Der warme Dampf löst das Eis in großen Platten.",
+   "schritte": [
+    "Gefriergut in Kühltasche oder mit Kühlakkus in Decken eingewickelt zwischenlagern.",
+    "Gerät ausschalten oder Stecker ziehen, Handtücher und eine flache Schale für Tauwasser unterlegen.",
+    "Einen Topf mit heißem Wasser auf einen hitzefesten Untersetzer ins Fach stellen, Tür schließen.",
+    "Alle 20–30 Minuten Wasser erneuern und gelöste Eisplatten mit der Hand oder einem Kunststoffschaber abnehmen.",
+    "Innen trocken wischen, Gerät einschalten, abkühlen lassen und erst dann wieder einräumen."
+   ],
+   "warum": "Bei geschlossener Tür bleibt die Wärme im Fach. Der Dampf aus dem Topf schlägt sich am kalten Eis nieder und gibt dabei viel Wärme ab – beim Kondensieren wird genau die Energie frei, die zum Verdampfen nötig war. So schmilzt das Eis vor allem dort, wo es an der Wand anliegt, und löst sich in Stücken. Abtauen lohnt sich auch beim Strom: Eine dicke Eisschicht isoliert und lässt das Gerät mehr arbeiten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nur heißes Wasser; durch das Abtauen sinkt eher der Stromverbrauch."
+   },
+   "zeit": {
+    "ueblich_min": 300,
+    "kniff_min": 90,
+    "hinweis": "Grobe Schätzung, stark abhängig von der Eisdicke; die Handarbeit ist jeweils kurz."
+   },
+   "kaufen": [],
+   "grenzen": "Heißes Wasser nicht direkt auf Eis und Kunststoff gießen – der Temperaturschock kann Innenwände reißen lassen. Bei Geräten mit Abtauautomatik (No-Frost) ist das meist unnötig; die Anleitung des Geräts geht vor.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kein Messer, Schraubenzieher oder Eispickel: Unter der Innenwand liegen Kältemittelleitungen, ein Loch macht das Gerät oft kaputt. Vorher Stecker ziehen und Tauwasser von Steckdosen fernhalten.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Gefrierschrank abtauen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Gefrierschrank-abtauen-Warum-jetzt-der-beste-Zeitpunkt-ist_13375_1.html"
+    },
+    {
+     "titel": "Utopia: Kühlschrank abtauen – schnell und sicher",
+     "url": "https://utopia.de/ratgeber/kuehlschrank-abtauen-so-geht-es-schnell-und-sicher_94742/"
+    },
+    {
+     "titel": "Energieversorger-Ratgeber: Gefrierfach energiesparend abtauen",
+     "url": "https://www.vattenfall.de/infowelt-energie/energiesparend-gefrierfach-abtauen"
+    },
+    {
+     "titel": "inFranken: Gefrierfach vereist – schnell und richtig abtauen",
+     "url": "https://www.infranken.de/ratgeber/haushalt-alltag/gefrierfach-vereist-so-tauen-sie-schnell-und-richtig-ab-art-6406865"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zeitangaben geschätzt; die Erklärung mit der Kondensationswärme ist allgemeines Fachwissen.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p30",
+   "unterthema": "kaelte_dampf",
+   "titel": "Duschdampf glättet leichte Falten",
+   "ziel": "Ein Hemd oder Kleid ohne Bügeleisen ordentlich aussehen lassen, etwa auf Reisen.",
+   "ueblicher_weg": "Bügelbrett aufbauen und bügeln – oder zerknittert losgehen.",
+   "kniff": "Das Kleidungsstück auf einem Bügel ins Bad hängen, während man heiß duscht, Tür und Fenster zu. Danach Falten mit der Hand glatt streichen und ein paar Minuten an der Luft hängen lassen.",
+   "schritte": [
+    "Kleidung auf einen Bügel hängen, Knöpfe schließen, Kragen und Nähte glatt zupfen.",
+    "Außer Reichweite des Wasserstrahls ins Bad hängen, warm duschen, Tür geschlossen lassen.",
+    "Nach 10–15 Minuten die Falten sanft nach unten glatt streichen.",
+    "Außerhalb des Bads einige Minuten nachtrocknen lassen, bevor man es anzieht.",
+    "Bad danach gut lüften."
+   ],
+   "warum": "Viele Fasern wie Baumwolle und Wolle werden von Wasserstoffbrücken in Form gehalten – auch in ihren Falten. Warme Feuchtigkeit lockert diese Bindungen, und das Gewicht des Stoffes zieht ihn auf dem Bügel gerade. Beim Trocknen bilden sich die Bindungen in der glatten Lage neu. Ein Bügeleisen macht dasselbe, nur mit mehr Hitze und Druck.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostenlos, wenn man ohnehin duscht."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 2,
+    "hinweis": "Handarbeit; die Wartezeit fällt mit dem Duschen zusammen."
+   },
+   "kaufen": [],
+   "grenzen": "Hilft bei leichten bis mittleren Falten, nicht bei scharfen Knicken in Leinen oder dicker Baumwolle. Seide und Stoffe, die Wasserflecken bekommen, nicht nass werden lassen. Viel Feuchtigkeit im Bad fördert Schimmel – darum danach lüften.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ZDFheute: Bügeln ohne Bügeleisen",
+     "url": "https://www.zdfheute.de/ratgeber/buegeln-ohne-buegeleisen-kleidung-faltenfrei-100.html"
+    },
+    {
+     "titel": "Drogerie-Ratgeber: Richtig bügeln",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/richtig-buegeln-2826964"
+    },
+    {
+     "titel": "Blick: Bügeln ohne Bügeleisen – Tipps für faltenfreie Kleidung",
+     "url": "https://www.blick.ch/life/mode/buegeln-ohne-buegeleisen-tipps-fuer-faltenfreie-kleidung-id16063195.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Erklärung mit den Wasserstoffbrücken ist allgemeines Fachwissen.",
+   "beste_wahl": false,
+   "sinner": [
+    "temperatur",
+    "zeit"
+   ]
+  },
+  {
+   "id": "p31",
+   "unterthema": "sicherheit",
+   "titel": "Chlorreiniger nie mit Säure – auch nicht nacheinander",
+   "ziel": "Toilette oder Fugen mit „doppelter Kraft“ reinigen.",
+   "ueblicher_weg": "Chlorhaltigen Reiniger und Kalk- oder WC-Reiniger zusammen oder kurz nacheinander verwenden, weil man denkt, zwei Mittel wirken stärker als eins.",
+   "kniff": "Finger weg: Chlorhaltige Reiniger nie mit sauren Mitteln mischen – dazu zählen Essig, Zitronensäure, Kalkreiniger und viele WC-Reiniger. Dabei entsteht giftiges Chlorgas. Auch nacheinander ist es gefährlich, wenn noch Reste im Becken sind.",
+   "schritte": [],
+   "warum": "Chlorreiniger enthalten meist Natriumhypochlorit. Kommt Säure dazu, wird daraus Chlorgas frei. Das Gas reizt Augen und Atemwege stark; auf den feuchten Schleimhäuten bildet sich Salzsäure. Schon in einem kleinen, schlecht gelüfteten Bad kann das zu Husten, Atemnot und in schweren Fällen zu Lungenschäden führen. Ähnlich riskant ist Chlor zusammen mit ammoniakhaltigen Mitteln, etwa manchen Glasreinigern.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvorteil – zwei Mittel kosten mehr als eins."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Steht auf der Packung ein Warnhinweis wie „Nicht zusammen mit anderen Produkten verwenden. Kann gefährliche Gase (Chlor) freisetzen“, ist das Produkt chlorhaltig.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nie Reiniger mischen. Nach einem chlorhaltigen Mittel gründlich nachspülen, lüften und warten, bevor ein saures Mittel benutzt wird. Wer versehentlich Gas eingeatmet hat: sofort an die frische Luft, bei Beschwerden den Giftnotruf anrufen (zum Beispiel Berlin 030 19240), bei Atemnot 112.",
+   "sichere_alternative": "Im Haushalt braucht man Chlorreiniger in aller Regel nicht – die Verbraucherzentrale rät davon ab. Kalk und Urinstein löst Zitronensäure, kleine Schimmelflecken behandelt man mit 70-prozentigem Alkohol, für die Toilette reicht ein normaler WC-Reiniger.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale NRW: Vorsicht bei Chlorreinigern (Pressemitteilung, PDF)",
+     "url": "https://www.presseportal.de/download/document/664c7523270000fd2c3f330f-20240521-wss-vorsich-chlorreinigern.pdf"
+    },
+    {
+     "titel": "Verbraucherzentrale Berlin: Chlorreiniger im Haushalt",
+     "url": "https://verbraucherzentrale-berlin.de/node/30586"
+    },
+    {
+     "titel": "gesund.bund.de: Chemikalien im Haushalt",
+     "url": "https://gesund.bund.de/chemikalien-im-haushalt"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Warnung zu Chlor und ammoniakhaltigen Mitteln ist allgemeines Fachwissen und nicht aus diesen Quellen.",
+   "beste_wahl": false,
+   "sinner": []
+  },
+  {
+   "id": "p32",
+   "unterthema": "sicherheit",
+   "titel": "Keine Säure auf Marmor, Kalkstein und Fugen",
+   "ziel": "Kalkflecken auf Marmor-Fensterbank, Naturstein-Waschtisch oder in Fliesenfugen loswerden.",
+   "ueblicher_weg": "Mit Essig, Zitrone oder Zitronensäure darübergehen, weil das ja auch im Bad gegen Kalk hilft.",
+   "kniff": "Finger weg: Marmor, Kalkstein, Travertin und ähnliche Natursteine bestehen selbst aus Kalk. Jede Säure löst sie an – es bleiben matte, raue Flecken, die man oft nur noch abschleifen kann. Auch zementhaltige Fugen leiden unter Säure.",
+   "schritte": [],
+   "warum": "Säure kann nicht unterscheiden zwischen Kalk, den man loswerden will, und Kalk, aus dem der Stein besteht. Marmor ist chemisch fast dasselbe wie Kesselstein: Calciumcarbonat. Wo Säure einwirkt, löst sie die polierte Oberfläche auf, und der Glanz ist weg. Die Säure „putzt“ also nicht, sie trägt Stein ab.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine matte Stelle schleifen und neu polieren zu lassen kostet ein Vielfaches eines Putzmittels."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Granit und viele andere Hartgesteine sind weniger empfindlich – im Zweifel aber gilt: unbekannten Stein wie Marmor behandeln. Säurehaltige Spritzer (Zitronensaft, Wein, Essig) auf Naturstein sofort abwischen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Kein Gesundheitsrisiko, aber ein bleibender Schaden: Auf Marmor, Kalkstein, Travertin und ungeschützten Fugen keine sauren Reiniger, keine Zitronensäure, keinen Essig und keine Scheuermilch verwenden.",
+   "sichere_alternative": "Naturstein mit lauwarmem Wasser und etwas Spülmittel oder einem pH-neutralen Steinreiniger und einem weichen Tuch reinigen, danach trocken wischen. Kalkflecken durch Abwischen nach dem Benutzen vorbeugen. Bei bereits matten Stellen einen Steinmetz fragen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Marmor reinigen – so klappt es nachhaltig",
+     "url": "https://utopia.de/ratgeber/marmor-reinigen-so-klappt-es-nachhaltig"
+    },
+    {
+     "titel": "Herold: Marmor reinigen und pflegen",
+     "url": "https://www.herold.at/blog/marmor-reinigen-pflegen-flecken/"
+    },
+    {
+     "titel": "vienna.at: Vorsicht beim Putzen – hier ist Essig die falsche Wahl",
+     "url": "https://www.vienna.at/vorsicht-beim-putzen-hier-ist-essig-die-falsche-wahl/10258193"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Aussagen zu Fugen und Granit sind allgemeines Fachwissen.",
+   "beste_wahl": false,
+   "sinner": []
+  },
+  {
+   "id": "p33",
+   "unterthema": "sicherheit",
+   "titel": "Rohrreiniger nicht nachkippen, nicht mischen, nicht pumpen",
+   "ziel": "Einen verstopften Abfluss frei bekommen, nachdem der erste Rohrreiniger nicht geholfen hat.",
+   "ueblicher_weg": "Noch eine Ladung Rohrreiniger hinterherkippen, ein anderes Produkt ausprobieren oder doch noch mit der Saugglocke pumpen.",
+   "kniff": "Finger weg: Chemische Rohrreiniger sind stark ätzend. Verschiedene Produkte können heftig miteinander reagieren, beim Pumpen spritzt die Lauge heraus, und Hausmittel wie Essig hinterher erzeugen Hitze und Spritzer. Hat ein Rohrreiniger nicht gewirkt, wird es mit mehr Chemie nicht besser.",
+   "schritte": [],
+   "warum": "Viele Rohrreiniger enthalten Natronlauge, oft dazu Aluminiumkörnchen: Beim Lösen wird es sehr heiß, und es entsteht brennbarer Wasserstoff. Andere enthalten Hypochlorit, das mit Säure Chlorgas bildet. Kippt man Produkte zusammen oder schüttet Säure nach, können diese Reaktionen unkontrolliert ablaufen. Mit der Saugglocke drückt man die Lauge dann direkt nach oben – in Richtung Gesicht. Gegen Haarpfropfen wirken die Mittel außerdem oft schlecht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Weitere Flaschen Rohrreiniger sind verschwendetes Geld, wenn die Verstopfung mechanisch sitzt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch vorbeugend regelmäßig Rohrreiniger zu benutzen, ist unnötig und belastet Rohre und Abwasser.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Steht schon Rohrreiniger im Abfluss: nicht pumpen, nichts nachkippen, nicht hineinsehen. Nach Packungsangabe mit reichlich Wasser nachspülen; steht das Wasser weiter, eine Fachfirma rufen und ihr sagen, welches Mittel drin ist. Bei Spritzern auf Haut oder in die Augen sofort lange mit Wasser spülen und ärztliche Hilfe holen.",
+   "sichere_alternative": "Erst gar keine Chemie: Saugglocke mit abgedichtetem Überlauf, Siphon über einem Eimer reinigen, eine Kunststoff-Abflussspirale für Haare. Liegt die Verstopfung tiefer, hilft eine Fachfirma.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Abfluss reinigen – Verstopfungen mit Hausmitteln lösen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Abfluss-reinigen-So-loesen-Sie-mit-Hausmitteln-Verstopfungen-_600956_1.html"
+    },
+    {
+     "titel": "t-online: Abfluss verstopft – was tun?",
+     "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_54760482/abfluss-reinigen-was-tun-wenn-der-abfluss-verstopft-ist-.html"
+    },
+    {
+     "titel": "ADAC: Abfluss verstopft",
+     "url": "https://www.adac.de/rund-ums-haus/wohnen/haushalt/abfluss-verstopft/"
+    },
+    {
+     "titel": "gesund.bund.de: Chemikalien im Haushalt",
+     "url": "https://gesund.bund.de/chemikalien-im-haushalt"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Reaktion von Natronlauge mit Aluminium (Hitze, Wasserstoff) ist allgemeines Fachwissen.",
+   "beste_wahl": false,
+   "sinner": []
+  },
+  {
+   "id": "p34",
+   "unterthema": "sicherheit",
+   "titel": "Die Anleitung des Geräts geht jedem Hausmittel vor",
+   "ziel": "Geräte reinigen und entkalken, ohne Garantie, Beschichtung oder Dichtungen zu ruinieren.",
+   "ueblicher_weg": "Den Tipp aus dem Internet einfach auf jedes Gerät anwenden – Essig in den Kaffeeautomaten, Backofenspray auf die selbstreinigende Rückwand, Scheuermilch aufs Glaskeramik-Kochfeld.",
+   "kniff": "Vor jedem Hausmittel kurz in die Anleitung schauen: Welches Entkalkungsmittel ist freigegeben, gibt es ein Reinigungsprogramm, welche Flächen dürfen nicht behandelt werden? Die Anleitung findet man meist auch als PDF auf der Seite des Herstellers.",
+   "schritte": [
+    "Typenschild suchen (oft in der Tür, am Boden oder an der Rückseite) und die Modellnummer notieren.",
+    "Anleitung als PDF auf der Herstellerseite suchen, falls das Papier fehlt.",
+    "Im Kapitel „Reinigung und Pflege“ nachsehen: freigegebene Mittel, Reinigungsprogramme, Flächen, die tabu sind.",
+    "Kaffeevollautomaten und Espressomaschinen: das eingebaute Entkalkungsprogramm mit dem freigegebenen Mittel nutzen.",
+    "Selbstreinigende Backöfen und beschichtete Rückwände: nur so reinigen, wie die Anleitung es beschreibt; keine Paste, kein Spray darauf."
+   ],
+   "warum": "Hausmittel sind gut, solange sie zum Material passen. Geräte bestehen aber aus vielen Materialien – Dichtungen, Schläuche, Beschichtungen, Glaskeramik –, die auf Säure, Lauge oder Schleifmittel unterschiedlich reagieren. Der Hersteller kennt sie und hat das Reinigungsprogramm oft genau auf Temperatur und Einwirkzeit abgestimmt. Wer sich nicht daran hält, riskiert Schäden und im Garantiefall Ärger.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostet nichts – schützt aber vor teuren Reparaturen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Anleitungen nennen gern die eigenen Pflegemittel des Herstellers. Oft gibt es günstigere Mittel mit gleichem Wirkstoff – entscheidend ist, dass Wirkstoff und Anwendung zur Freigabe passen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Vor dem Reinigen elektrischer Geräte immer den Stecker ziehen und das Gerät abkühlen lassen, sofern die Anleitung nichts anderes sagt.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Kaffeevollautomaten umweltfreundlich entkalken",
+     "url": "https://www.test.de/Kaffeevollautomaten-So-entkalken-Sie-umweltfreundlich-6222368-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Gegen Kalkablagerungen im Haushalt – Tipps",
+     "url": "https://www.test.de/Gegen-Kalkablagerungen-im-Haushalt-Tipps-1127837-0/"
+    },
+    {
+     "titel": "Hausgeräte-Hersteller: Glaskeramik-Kochfelder reinigen",
+     "url": "https://www.neff-home.com/de/service/hilfe-unterstuetzung/glaskeramik-kochfelder"
+    },
+    {
+     "titel": "Hausgeräte-Hersteller: Backofen reinigen",
+     "url": "https://www.neff-home.com/de/produktberatung/backofen-reinigen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Der Hinweis zu selbstreinigenden Backofenflächen ist allgemeines Wissen aus Gerätanleitungen und nicht aus diesen Quellen; Garantiefragen hängen vom Hersteller ab.",
+   "beste_wahl": false,
+   "sinner": []
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "kalk",
+   "titel": "Kalk lösen",
+   "beschreibung": "Wasserkocher, Kaffeemaschine, Duschkopf, Armaturen: kalt und mit Geduld statt mit Kraft.",
+   "kniffe": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06"
+   ],
+   "beste_wahl": "p01"
+  },
+  {
+   "id": "herd_ofen",
+   "titel": "Herd, Ofen & Mikrowelle",
+   "beschreibung": "Einweichen, Dampf und das richtige Werkzeug statt Schrubben.",
+   "kniffe": [
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12"
+   ],
+   "beste_wahl": "p07"
+  },
+  {
+   "id": "toepfe",
+   "titel": "Töpfe, Silber & Grill",
+   "beschreibung": "Angebranntes, Anlauffarben und Krusten mit Chemie und Wärme lösen.",
+   "kniffe": [
+    "p13",
+    "p14",
+    "p15",
+    "p16"
+   ],
+   "beste_wahl": "p13"
+  },
+  {
+   "id": "bad",
+   "titel": "Bad & Abfluss",
+   "beschreibung": "Fugen, Schimmel, Duschwand und Abfluss: Vorbeugen spart am meisten.",
+   "kniffe": [
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "beste_wahl": "p17"
+  },
+  {
+   "id": "schall_magnet",
+   "titel": "Schall & Magnete",
+   "beschreibung": "Ultraschall, tiefe Töne und Magnete: Physik, die putzt – und was nur Werbung ist.",
+   "kniffe": [
+    "p21",
+    "p22",
+    "p23",
+    "p24",
+    "p25"
+   ],
+   "beste_wahl": "p21"
+  },
+  {
+   "id": "kaelte_dampf",
+   "titel": "Kälte & Dampf",
+   "beschreibung": "Einfrieren, schmelzen, dampfen: die Temperatur als Werkzeug.",
+   "kniffe": [
+    "p26",
+    "p27",
+    "p28",
+    "p29",
+    "p30"
+   ],
+   "beste_wahl": "p26"
+  },
+  {
+   "id": "sicherheit",
+   "titel": "Finger weg",
+   "beschreibung": "Gefährliche Mischungen und Säure am falschen Ort: warum nicht – und was stattdessen.",
+   "kniffe": [
+    "p31",
+    "p32",
+    "p33",
+    "p34"
+   ],
+   "beste_wahl": null,
+   "wichtigste": "p31"
+  }
+ ]
+}
