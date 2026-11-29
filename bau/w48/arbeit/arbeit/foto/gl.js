@@ -735,6 +735,6 @@ export async function kodiereBild(bild, format = 'image/jpeg', qualitaet = 0.92)
 
 function leerePipeline() {
   const f = () => { throw new BildwerkFehler(FEHLER.GPU, 'WebGL2 ist auf diesem Gerät nicht verfügbar'); };
-  return { gl: null, faehigkeiten: null, statistik: {}, ladeQuelle: f, leseArbeitsbild: f, setzeRaster: f, entferneRaster() {}, registriereStufen() {}, rendereVorschau() {}, rendereMini: f, rendereLupe() {}, exportiere: f, zerstoere() {}, hatQuelle: () => false, _stufen: [] };
+  return { gl: null, faehigkeiten: null, statistik: {}, ladeQuelle: f, leseArbeitsbild: f, setzeRaster: f, entferneRaster() {}, registriereStufen() {}, rendereVorschau() {}, rendereMini: f, rendereAusschnitt: f, rendereLupe() {}, exportiere: f, zerstoere() {}, hatQuelle: () => false, _stufen: [] };
 }
 export { STUFE, KACHEL, ARBEITS_KANTE };

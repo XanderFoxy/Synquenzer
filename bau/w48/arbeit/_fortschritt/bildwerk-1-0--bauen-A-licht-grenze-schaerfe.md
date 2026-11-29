@@ -28,3 +28,5 @@ Tests: scratchpad/bw-test/a10/ (neu)
   Offen LF: Gegenlicht schwach (Himmel lässt keinen Platz), Ganzkörper aura +8 (breiter Spot). Jetzt: app.js.
 - 14:55 app.js gepatcht (bausteine/app-patch.py): Grenze (GZ, grenzeLauf, grenzBereichSuchen, setzeRegler-Anschlag), Knopf „Licht formen“ ganz oben im Auto-Modus (feld lform/kunst), Lupe (zeigeLupe), Vorschläge als Schalter, ladeBitmap verwirft Prüfung. grenze.js: pruefungFuer ignoriert reine Farb-/Effekt-Regler.
   Offen: modi.js lichtformAuto + Schärfe-Lupe, regler.js h.grenze, labor.js Bildmaßstab-Bänder, CSS, sw.js, README, Tests.
+- 15:15 modi.js (lformFeld/lichtformAuto, Schärfe: Bildmaßstab-Stufen oben + Lupe automatisch), labor.js Mehrband Struktur/Kontur (BILD_BAENDER, Shader cI1/cI2, schaerfeEinTipp 70/60), regler.js (Grenzmarke/Anschlag), index.html CSS (lform, lupe, grenze), sw.js v14 + grenze.js, gl.js leerePipeline. Alle node --check ok.
+  nächster Schritt: Messung Schärfe (mess-a.js schaerfe,eins) + Grenztest (neu: bw-test/a10/grenze-a.js) + Playwright UI
