@@ -229,7 +229,8 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
 
 /* ---- Jahrzehnt-Kopf ---- */
 .jz-hero { position: relative; padding-top: 18px; padding-bottom: 16px; overflow: hidden; }
-.jz-hero .bild { position: absolute; right: max(0px, var(--sr)); top: 0; width: 190px; height: auto; opacity: .95; pointer-events: none; }
+.jz-hero .bild { position: absolute; right: max(0px, var(--sr)); top: 4px; width: 138px; height: auto; opacity: .95; pointer-events: none; }
+.jz-hero p { padding-right: 96px; }
 .jz-hero h2 { margin: 0; font-size: 54px; line-height: .95; position: relative; }
 .jz-hero p { margin: 8px 0 0; color: var(--mute); max-width: 32ch; position: relative; font-size: 15px; }
 .jz-hero .zahlen { position: relative; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
@@ -445,7 +446,8 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
   .kachel, .kachel.gross { min-height: 206px; }
   .liste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .treffer { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .jz-hero .bild { width: 230px; }
+  .jz-hero .bild { width: 210px; }
+  .jz-hero p { padding-right: 0; }
   .jz-hero h2 { font-size: 64px; }
 }
 @media (min-width: 1060px) {

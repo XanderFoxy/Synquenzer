@@ -1,0 +1,64 @@
+{
+"land": "Afghanistan", "iso2": "AF",
+"referenz": {
+ "name_des_gerichts": "Kabuli Palau (Qabili Palau)",
+ "schon_vorhanden": true,
+ "warum": "Der Reis mit Lamm, Karotten und Rosinen wird in Übersichten zu Nationalgerichten für Afghanistan genannt und ist das Fest- und Gästeessen im ganzen Land. Kein Streit von Gewicht; Mantu und Ashak sind ebenso typisch, gelten aber als Festtags-Teigtaschen, nicht als das eine Nationalgericht.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Afghanistan|https://en.wikipedia.org/wiki/National_dish", "Kabuli pulao – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kabuli_pulao"]
+},
+"korrekturen": [
+ {"gericht": "Kabuli Palau (Reis mit Lamm, Karotten und Rosinen)", "feld": "kurz", "alt": "(kein Hinweis auf die internationale Schreibweise)", "neu": "Satz ergänzen: „International meist „Kabuli Pulao“ geschrieben.“", "grund": "Namens-Beinote: Unter dieser Schreibweise steht das Gericht auf Speisekarten und in Kochbüchern außerhalb Afghanistans.", "quelle": "https://en.wikipedia.org/wiki/Kabuli_pulao"},
+ {"gericht": "Ashak (Lauch-Teigtaschen mit Joghurt)", "feld": "kurz", "alt": "(kein Hinweis auf die internationale Schreibweise)", "neu": "Satz ergänzen: „Auf englischen Speisekarten meist „Aushak“.“", "grund": "Namens-Beinote für die gängige internationale Schreibweise.", "quelle": "https://en.wikipedia.org/wiki/Aushak"}
+],
+"neue_gerichte": [
+ {
+  "name": "Mantu (gedämpfte Fleisch-Teigtaschen)",
+  "original": "Mantu (Dari/Paschto)",
+  "kurz": "Hauchdünne Teigtaschen mit Rinderhack und Zwiebeln, gedämpft und mit Knoblauchjoghurt, Linsen-Tomaten-Soße und getrockneter Minze überzogen. Verwandt mit den türkischen Mantı und den zentralasiatischen Manty.",
+  "herkunft": "Mantu gehören zur großen Familie der Fleisch-Teigtaschen, die sich entlang der Seidenstraße von Zentralasien bis in die Türkei verbreitet haben; der Name ist mit dem chinesischen Mantou verwandt. In Afghanistan sind sie neben Ashak die wichtigste Teigtasche und gehören zu Familienfesten, zum Fastenbrechen und zu Besuch. Typisch afghanisch ist die Kombination aus Joghurt und einer roten Soße aus Linsen oder Spalterbsen mit Tomate, oft mit etwas Hackfleisch.",
+  "urrezept": "Ein fester Nudelteig aus Mehl, Wasser und Salz wird sehr dünn ausgerollt, in Quadrate geschnitten und mit gewürztem Hackfleisch und viel Zwiebel gefüllt. Die Taschen werden zu Bündeln gefaltet und im mehrstöckigen Dämpfer gegart, dann mit Knoblauchjoghurt, Linsen-Tomaten-Soße und getrockneter Minze angerichtet.",
+  "heute": "In Städten und in der Diaspora wird oft fertiger Teig für Teigtaschen verwendet. Manche Familien nehmen Lamm oder Hähnchen, manche lassen das Fleisch in der Soße weg.",
+  "echt_tipps": ["Viel fein gehackte Zwiebel in die Füllung, sie macht die Taschen saftig", "Den Dämpfeinsatz einölen, damit der dünne Teig nicht festklebt", "Joghurt kräftig mit Knoblauch und Salz abschmecken und getrocknete Minze erst zum Schluss darüberstreuen", "Die rote Soße eher dick halten, sie soll auf den Taschen liegen bleiben"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|Weizenmehl", "150|ml|Wasser", "1|TL|Salz (Teig)", "400|g|Rinderhack", "2|Stück|Zwiebeln, sehr fein gehackt", "1|TL|Koriander, gemahlen", "1|TL|schwarzer Pfeffer", "100|g|rote Linsen", "2|EL|Tomatenmark", "1|Dose|gehackte Tomaten (400 g)", "3|EL|Öl", "400|g|Joghurt", "2|Zehen|Knoblauch, gepresst", "1|EL|getrocknete Minze", "1|TL|Salz (Füllung und Soße)"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser und Salz zu einem festen, glatten Teig kneten, abdecken und 30 Minuten ruhen lassen.",
+   "Hackfleisch mit Zwiebeln, Koriander, Pfeffer und Salz gründlich verkneten.",
+   "Für die Soße Linsen in Öl kurz anschwitzen, Tomatenmark und Tomaten zugeben, mit 300 ml Wasser 20 Minuten dick einkochen und salzen.",
+   "Teig sehr dünn ausrollen, in Quadrate von etwa 8 cm schneiden, je einen Teelöffel Füllung daraufsetzen, gegenüberliegende Ecken zusammendrücken und die offenen Seiten zu einem Bündel schließen.",
+   "Taschen auf den geölten Dämpfeinsatz setzen und zugedeckt über kochendem Wasser 25–30 Minuten dämpfen.",
+   "Joghurt mit Knoblauch und einer Prise Salz verrühren. Die Hälfte auf eine Platte streichen, Mantu daraufsetzen, mit restlichem Joghurt und der roten Soße begießen und mit Minze bestreuen."
+  ],
+  "zeit_min": 100, "schwierigkeit": "mittel",
+  "quellen": ["Manti (food), Abschnitt Afghan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Manti_(food)", "Afghan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Afghan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Afghanistans vor allem in afghanischen Restaurants bekannt; die türkischen Mantı sind bekannter, aber auch sie sind kein Allgemeingut auf allen Kontinenten."
+ },
+ {
+  "name": "Bolani (gefülltes Fladenbrot)",
+  "original": "Bolānī",
+  "kurz": "Dünnes, in der Pfanne knusprig gebratenes Fladenbrot mit einer Füllung aus Kartoffeln und Lauch, dazu Joghurt und grüne Chilisoße – Afghanistans beliebtes Straßen- und Festessen.",
+  "herkunft": "Bolani sind ungesäuerte, gefüllte Fladen aus Afghanistan, die in der Pfanne gebraten werden. Klassische Füllungen sind Kartoffeln, Lauch oder Frühlingszwiebeln (Gandana), daneben Kürbis, rote Linsen oder Hackfleisch. Sie werden auf der Straße verkauft und zu Familienfesten, Verlobungen und Feiertagen gebacken; dazu trinkt man gern Dugh, ein salziges Joghurtgetränk.",
+  "urrezept": "Ein weicher Teig aus Mehl, Wasser, Salz und etwas Öl wird dünn ausgerollt, zur Hälfte mit gewürztem Kartoffelstampf oder gehacktem Lauch belegt, zu einem Halbmond zugeklappt und in wenig Öl auf beiden Seiten goldbraun gebraten.",
+  "heute": "In westlichen Ländern nehmen viele afghanische Familien zur Zeitersparnis fertige Teigblätter. Bolani werden auch auf Märkten und in Imbissen der Diaspora verkauft.",
+  "echt_tipps": ["Den Teig so dünn ausrollen, dass man fast hindurchsieht", "Die Kartoffelfüllung trocken halten, sonst reißt der Teig", "In nicht zu viel Öl braten und mehrmals wenden, bis Blasen und braune Flecken entstehen", "Mit Joghurt und einer scharfen grünen Chili-Koriander-Soße (Chatni) servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|Weizenmehl", "220|ml|Wasser", "2|EL|Öl (Teig)", "1|TL|Salz (Teig)", "600|g|mehligkochende Kartoffeln", "1|Bund|Frühlingszwiebeln oder 1 kleine Stange Lauch, fein geschnitten", "1|Bund|Koriandergrün, gehackt", "1|Stück|grüne Chili, fein gehackt", "1|TL|schwarzer Pfeffer", "1|TL|Salz (Füllung)", "6|EL|Öl zum Braten", "250|g|Joghurt zum Servieren"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser, Öl und Salz zu einem weichen, glatten Teig kneten und abgedeckt 30 Minuten ruhen lassen.",
+   "Kartoffeln in Salzwasser weich kochen, abgießen, gut ausdampfen lassen und grob stampfen. Frühlingszwiebeln, Koriander, Chili, Pfeffer und Salz untermischen.",
+   "Teig in 8 Stücke teilen und jedes auf bemehlter Fläche zu einem sehr dünnen Kreis von etwa 22 cm ausrollen.",
+   "Eine Hälfte jedes Kreises dünn mit Füllung bestreichen, dabei einen Rand frei lassen. Zuklappen und den Rand fest andrücken.",
+   "Je einen Bolani in einer großen Pfanne in etwas Öl bei mittlerer Hitze 2–3 Minuten pro Seite goldbraun braten.",
+   "In Stücke schneiden und warm mit Joghurt servieren."
+  ],
+  "zeit_min": 75, "schwierigkeit": "leicht",
+  "quellen": ["Bolani – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bolani", "Afghan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Afghan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Afghanistans und seiner Diaspora wenig bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
