@@ -1,0 +1,45 @@
+{
+"land": "Panama", "iso2": "PA",
+"referenz": {
+ "name_des_gerichts": "Sancocho (panamaische Hühnersuppe)",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt Sancocho als Nationalgericht Panamas; gemeint ist der Sancocho de gallina mit Ñame und Culantro.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Panamanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Panamanian_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Arroz con pollo panameño (Hühnerreis)",
+ "original": "Arroz con pollo",
+ "kurz": "Saftiger, gelb-oranger Reis mit Huhn, Paprika, Erbsen, Oliven und Kapern aus einem Topf – in Panama gehört er zu Weihnachten, Geburtstagen und jedem Familienfest.",
+ "herkunft": "Reis mit Huhn ist in ganz Lateinamerika verbreitet und geht auf spanische Reisgerichte zurück. Die englische Wikipedia nennt Arroz con pollo als Teil des traditionellen panamaischen Weihnachtsessens, zusammen mit Hühnertamales, Schweinebraten und Truthahn. Die Farbe kommt in Panama meist von Achiote (Annatto) oder Tomatenmark, der Geschmack von Culantro und einem Sofrito aus Zwiebel, Paprika und Knoblauch.",
+ "urrezept": "Huhn wird gekocht und gezupft, in der Brühe wird Reis mit Sofrito, Achiote und Gemüse gegart; zum Schluss kommen Huhn, Oliven, Kapern und Erbsen dazu.",
+ "heute": "Bei Festen in großen Töpfen, dazu Kartoffelsalat mit Roter Bete (ensalada de papas), Tamales und Brot.",
+ "echt_tipps": ["Reis in der Hühnerbrühe garen, nicht in Wasser", "Achiote-Öl selbst machen: Achiote-Samen kurz in heißem Öl ziehen lassen", "Culantro (Langer Koriander) gibt das typisch panamaische Aroma", "Grüne Oliven und Kapern nicht weglassen"],
+ "bv": [],
+ "z": ["1.2|kg|Hähnchenteile", "1.5|l|Wasser", "2|TL|Salz", "3|EL|Öl", "1|TL|Achiote-Samen oder 1 TL Achiote-Paste", "1|Stk|Zwiebel", "1|Stk|rote Paprika", "1|Stk|grüne Paprika", "3|Zehen|Knoblauch", "2|EL|Tomatenmark", "400|g|Langkornreis", "150|g|Erbsen", "100|g|Möhren, gewürfelt", "60|g|grüne Oliven", "1|EL|Kapern", "1|Bund|Culantro oder Koriander"],
+ "portionen": 6,
+ "schritte": ["Hähnchen mit Wasser und Salz 30 Minuten kochen, herausnehmen, zupfen. 1 l Brühe abmessen.", "Achiote-Samen 2 Minuten im heißen Öl ziehen lassen und herausnehmen (oder Paste ins Öl rühren).", "Zwiebel, Paprika und Knoblauch im roten Öl weich dünsten, Tomatenmark kurz mitrösten.", "Reis einrühren, 2 Minuten anschwitzen, Brühe, Möhren und gehackten Culantro zugeben und aufkochen.", "Zugedeckt bei kleiner Hitze 15 Minuten garen, dann Huhn, Erbsen, Oliven und Kapern unterheben und weitere 10 Minuten ziehen lassen.", "Auflockern und warm servieren."],
+ "zeit_min": 75, "schwierigkeit": "leicht",
+ "q": ["Panamanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Panamanian_cuisine", "Arroz con pollo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Arroz_con_pollo"],
+ "wb": false, "wbg": "Reis mit Huhn gibt es überall; die panamaische Form ist außerhalb Lateinamerikas nicht als eigenes Gericht bekannt."
+},
+{
+ "name": "Carimañolas (Maniok-Kroketten mit Fleischfüllung)",
+ "original": "Carimañolas",
+ "kurz": "Torpedoförmige Kroketten aus gekochtem, gestampftem Maniok, gefüllt mit würzigem Rinderhack und goldbraun frittiert – ein beliebtes Frühstück in Panama, zum Kaffee.",
+ "herkunft": "Carimañolas werden in Panama und an der Karibikküste Kolumbiens gegessen. Maniok wird in der Region seit vorspanischer Zeit angebaut; die Fleischfüllung und das Frittieren zeigen spanische und afrikanische Einflüsse. In Panama gehören Carimañolas zum typischen Frühstück, zusammen mit Hojaldras (frittiertem Brot) und Tortillas. Ein Entstehungsdatum ist nicht belegt.",
+ "urrezept": "Maniok wird weich gekocht und gestampft, um eine Füllung aus gewürztem Hackfleisch geformt und in Öl ausgebacken.",
+ "heute": "Am Frühstückstisch und an Ständen, auch mit Käse- oder Hühnerfüllung; dazu Kaffee oder ein Glas Saft.",
+ "echt_tipps": ["Maniok gut weich kochen und die faserige Mitte entfernen", "Noch warm stampfen, dann wird der Teig glatt", "Hände mit Öl einfetten beim Formen", "Bei 175 °C frittieren, damit die Kroketten nicht aufplatzen"],
+ "bv": [],
+ "z": ["1|kg|Maniok (Yuca), frisch oder tiefgekühlt", "1.5|TL|Salz", "1|EL|Butter", "300|g|Rinderhackfleisch", "1|Stk|kleine Zwiebel", "0.5|Stk|grüne Paprika", "2|Zehen|Knoblauch", "1|EL|Tomatenmark", "1|TL|Kreuzkümmel", "0.5|Bund|Culantro oder Koriander", "1|EL|Öl", "500|ml|Öl zum Frittieren"],
+ "portionen": 6,
+ "schritte": ["Maniok schälen, in Stücke schneiden und in Salzwasser 25 Minuten sehr weich kochen. Mittelfaser entfernen und noch warm mit Butter und 1 TL Salz glatt stampfen. Abkühlen lassen.", "Zwiebel, Paprika und Knoblauch fein hacken und in 1 EL Öl anschwitzen, Hack krümelig braten, Tomatenmark, Kreuzkümmel, Culantro und Salz zugeben. Abkühlen lassen.", "Mit geölten Händen eine Portion Maniokteig flach drücken, 1 EL Füllung darauf geben und zu einer länglichen, an den Enden spitzen Krokette schließen.", "In 175 °C heißem Öl portionsweise 4–5 Minuten goldbraun frittieren.", "Abtropfen lassen und warm servieren."],
+ "zeit_min": 75, "schwierigkeit": "mittel",
+ "q": ["Carimañola – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cariman%C3%B1ola", "Panamanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Panamanian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Panamas und Kolumbiens kaum bekannt."
+}
+]
+}

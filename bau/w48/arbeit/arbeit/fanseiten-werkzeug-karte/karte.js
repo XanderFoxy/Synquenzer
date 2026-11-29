@@ -8,6 +8,19 @@ const LON0 = -11, LON1 = 46, LAT0 = 64, LAT1 = 33, K = Math.cos(50 * Math.PI / 1
 const px = (lon, lat) => [(lon - LON0) * K * S, (LAT0 - lat) * S];
 const W = (LON1 - LON0) * K * S, H = (LAT0 - LAT1) * S;
 const RAND = 2; // Grad Rand, damit Küsten nicht am Bildrand abreißen
+function dp(pts, tol) {
+  if (pts.length < 3) return pts;
+  let max = 0, idx = 0; const [a, b] = [pts[0], pts[pts.length - 1]];
+  const dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1e-9;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const d = Math.abs(dy * pts[i][0] - dx * pts[i][1] + b[0] * a[1] - b[1] * a[0]) / l;
+    if (d > max) { max = d; idx = i; }
+  }
+  if (max <= tol) return [a, b];
+  return dp(pts.slice(0, idx + 1), tol).slice(0, -1).concat(dp(pts.slice(idx), tol));
+}
+function flaeche(pts) { let s = 0; for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; s += p[0] * q[1] - q[0] * p[1]; } return Math.abs(s / 2); }
+const TOL = +(process.env.TOL || 0.7), MINF = +(process.env.MINF || 3);
 function drin(lon, lat) { return lon > LON0 - RAND && lon < LON1 + RAND && lat < LAT0 + RAND && lat > LAT1 - RAND; }
 function linieZuPfad(ring, schliessen) {
   // nur Abschnitte im Ausschnitt; Punkte unter 0,8 Einheiten Abstand fallen weg
@@ -21,7 +34,8 @@ function linieZuPfad(ring, schliessen) {
     teil.push(p);
   }
   flush();
-  for (const t of aus) {
+  for (let t of aus) {
+    t = dp(t, TOL);
     d += 'M' + t.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
     if (schliessen && aus.length === 1 && t.length > 2) d += 'Z';
   }
@@ -43,7 +57,10 @@ for (const f of land.features) {
       if (l && Math.hypot(p[0] - l[0], p[1] - l[1]) < 0.9) continue;
       pts.push(p);
     }
-    if (pts.length > 2) dLand += 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + 'Z';
+    if (flaeche(pts) < MINF) continue;
+    let far = 0, fd = 0; pts.forEach((p, i) => { const d = Math.hypot(p[0] - pts[0][0], p[1] - pts[0][1]); if (d > fd) { fd = d; far = i; } });
+    let ps = dp(pts.slice(0, far + 1), TOL).slice(0, -1).concat(dp(pts.slice(far).concat([pts[0]]), TOL).slice(0, -1));
+    if (ps.length > 2) dLand += 'M' + ps.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + 'Z';
   }
 }
 const grenzen = topo.mesh(welt, welt.objects.countries, (a, b) => a !== b);
