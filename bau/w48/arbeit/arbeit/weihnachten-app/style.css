@@ -297,7 +297,9 @@ a.karte:active { transform: scale(.985); }
   background: rgba(200, 57, 58, .92); color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
 
 /* ---------- Kopf mit Suchknopf (Schritt B; Rest der Bereiche in bereiche.css) ---------- */
-.kopf.mit-suche { position: relative; padding-left: 52px; padding-right: 52px; }
+.kopf.mit-suche { position: relative; }
+.kopf.mit-suche > .schrift-titel, .kopf.mit-suche > p { padding-left: 52px; padding-right: 52px; }
+.kopf.mit-suche .segmente a { padding-left: 13px; padding-right: 13px; }
 .such-knopf { position: absolute; right: 0; top: 8px; text-decoration: none; }
 .such-knopf svg { width: 21px; height: 21px; }
 .seg-zahl { font-size: 12px; opacity: .75; margin-left: 2px; }

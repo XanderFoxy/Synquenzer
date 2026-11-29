@@ -391,9 +391,9 @@ h2 { font-size: 22px; }
 
 .legende { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
 .legende .chip { min-height: 40px; padding: 0 12px; font-size: 14px; }
-/* Tippfläche 44 px: unsichtbar 2 px über und unter den Chip (Zeilenabstand 6 px, nichts überlappt) */
+/* Tippfläche 44 px: unsichtbar 2 px über und unter den Chip (Rahmen 1,5 px mitgerechnet; Zeilenabstand 6 px, nichts überlappt) */
 .legende .chip { position: relative; }
-.legende .chip::after { content: ""; position: absolute; left: 0; right: 0; top: -2px; bottom: -2px; }
+.legende .chip::after { content: ""; position: absolute; left: -1.5px; right: -1.5px; top: -3.5px; bottom: -3.5px; }
 .legende .chip[aria-pressed="false"] { opacity: .45; }
 .marker { width: 16px; height: 16px; flex: none; background: var(--farbe); display: inline-block; }
 .marker.r-vorlaeufer { border-radius: 50%; background: transparent; border: 3px solid var(--farbe); }

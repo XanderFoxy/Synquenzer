@@ -17,3 +17,10 @@
 - Finanzen: Finanztest 11/2023: 13 Haushaltsbuch-Apps, mit Kontoverknüpfung besser; Finanzguru angeblich Testsieger (mystipendium, unbestätigt); Finanzguru Basis gratis (Multibanking, Vertragserkennung, Kündigungsservice, 1 Budget, 3 Mon Historie), Plus ~2,99€/Mon oder 0,99€/Woche (Preistests!). MoneyMoney 79,99 € Einmal (seit 09/2026, vorher 39,99), Entwicklung 2026 stockend (ifun 02.09.2026). Banking4 Home Einmalkauf 40 € Win / 9,99 € mobil (konto.org 04/2026). YNAB 101,99 €/J EU, Europa-Bankimport nur teils (Plaid seit 02/2025). Actual Budget: frei/Open Source, Enable Banking seit 26.6.0 experimentell, GoCardless keine Neukunden seit 07/2025.
 - Krypto-Wallet: Trezor Safe 5 ~129$, Safe 7 249 €/$ (TROPIC01 offen prüfbares Secure Element + EAL6+, Post-Quanten-Signatur für Firmware), BitBox02 Nova ~149$ (Swiss, microSD-Backup), Ledger Nano X 99-149$ (Bluetooth)
 - Krypto-Tracker/Steuer: Blockpit (AT, Anlage SO, WISO-Export, Tracking gratis, Report 49-549 €/J; BTC-ECHO Community Award Sieger 4,6/5), CoinTracking (Finanzwissen Testsieger 2026 92 %, Starter 39 €/J 200 Tx), Divly; DAC8 seit 01.01.2026 Meldepflicht; § 23 EStG 1 Jahr Haltefrist
+- Anytype: lokal gratis, P2P-Sync, EU-Backup-Knoten; Free-Speicher 100 MB–1 GB (uneinig); kein Web-Client
+- BitBox02 Nova ~175 € (1. Gen 149 €), microSD verschlüsselt, Bluetooth, iPhone; Multi + Bitcoin-only
+- Todoist Pro 60$/J seit 10.12.2025 (7$/Mon monatl.), Ramble Sprache→Aufgaben 38 Sprachen; TickTick Premium 35,99$/J
+- Mullvad 5 €/Mon (60 €/J), Kontonummer statt E-Mail, Bargeld per Post, 5 Geräte, kein Auto-Abo
+- Windscribe Free 10 GB/Mon (mit E-Mail; 2 GB ohne), unbegrenzt Geräte (security.org 07/2026)
+- YubiKey 5C NFC 58$, Security Key C NFC 29$, Firmware 5.7+: 100 Passkeys (vorher 25), Firmware nicht aktualisierbar; Token2 PIN+ R3 ~24$, 300 Passkeys, FIDO L2
+- Darkroom iOS: 4,99$/M, 32,99$/J, Lifetime 99,99$ (regional verschieden); Batch-Bearbeitung mobil; RAW/ProRAW
