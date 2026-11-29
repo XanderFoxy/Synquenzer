@@ -9,3 +9,4 @@
 - Notizen-Bausteine: scratchpad/arbeit/gral/notizen/buecher-nt-*.md bzw. Bausteine bau-nt/*.json
 - Schritt 2: Recherche (läuft)
 - [Neustart 2] Keine Notizen vom 1. Lauf gefunden -> Recherche neu begonnen. Arbeitsordner: scratchpad/arbeit/gral/notizen/natech/ (funde.md = Belege, hilfe.py, teil1.py.., bau.py)
+- Recherche-Stand: funde.md enthält Physik, Kosmos, Chemie, Bio, Medizin, Mathe, Informatik, Technik, Klima, Wiss.gesch. (teilw.). Offen: Aventis-Preis Bryson, Kuhn, Sobel, ggf. Gehirn. Danach Bau teil1.py/teil2.py -> bau.py

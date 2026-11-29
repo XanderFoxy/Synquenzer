@@ -24,3 +24,5 @@ Start: 2026-11-29
 - ERLEDIGT von Hand: geld-und-amt/amt-und-schriftverkehr.md, geld-und-amt/geld-ueberblick.md (quellen noch per Lint füllen)
 - ERLEDIGT von Hand: beziehungen/{menschen-als-rollen,_moc}, gesundheit-und-psyche/_moc, geld-und-amt/_moc (Titel 'Geld, Amt und Recht'), alltag/_moc. Nächster: ich/_moc, 30-wissen/_moc, dann Lint (quellen füllen, Links, Größen, Datenschutz)
 - ERLEDIGT: ich/_moc, 30-wissen/_moc (<=80 Z). Lint-Skript _fortschritt/sb2-ich-wissen-alltag-lint.py: quellen gefüllt. Nächster: Inhaltsprüfung Stichprobe + Vollständigkeit + Bericht
+- ERLEDIGT: Lint 0 Fehler (Frontmatter, Zeitstempel, Teil von, Verwandt, Links, Größen, Datenschutz-Suche), Vollständigkeit Zeile für Zeile geprüft (nur gewollte Umbauten).
+STATUS: FERTIG (30 Dateien). Offen für andere: index.md-Zeilen (Titel "Geld, Amt und Recht", amt-und-schriftverkehr jetzt mit seinen Aussagen), log.md-Eintrag (F4 geändert), 90-archiv/sb1/wissen-verweis.md, 10-projekte/alltag-ordnen.md, entwicklung/ziele.md.

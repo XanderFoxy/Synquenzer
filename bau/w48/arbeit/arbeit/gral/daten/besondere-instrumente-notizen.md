@@ -27,3 +27,11 @@ WebFetch: soundonsound.com, thomann.de nicht erreichbar -> nur WebSearch-Zusamme
 - Open.Theremin V4: Open Source Arduino, gemischt
 ## Looper
 - RC-600 (Guitar World/guitar.com best do-it-all), RC-5 (Top viele Listen), RC-505 MKII (Editor's choice), Sheeran Looper+ (Busking/Singer-Songwriter)
+- Etherwave: Thomann-Seite (AE) zeigt ca. 503 € (?), UK 859 £; Reverb: Modell 2022–2026; Theremini 399 $ / ab 428 € (Klarna); Open.Theremin V4 151 $ (ModularGrid 2022), CV Pitch/Vol, MIDI nur Community-Firmware
+## Wind (Forts.)
+- Travel Sax 2: ca. 659,90 € (musicstore.de), 335 g, 23 cm, Akku 6 h, Lautsprecher, Kopfhörer, MIDI + App, Alt-Mundstück + Adapter Sopran/Tenor/Bari; Kritik: klappernde laute Tasten, Plastik
+- EWI: kapazitive Sensor-Tasten (bewegen sich nicht); Aerophone: bewegliche Tasten (Kritik: Tastengeräusch). Bluetooth-MIDI Latenz (gearspace). Stef Haynes = Community-Reviewer.
+- AE-30 Pro ca. 1.749 $ GC; ZEN-Core + SuperNATURAL, Bewegungssensor, Lautsprecher; AE-20 Start 999 $, Tief 799 $, Bluetooth; Aerophone Brisa (Flöte, Nov 2025, 1.759 $, 100 Klänge)
+- EWI Solo 499 $ Start, Lautsprecher, Akku, Sax/Flöte/Oboe-Griffe, nur USB-MIDI; EWI5000 899 $, drahtlos, 3 GB SONiVOX, 12 h, vielerorts ausgelaufen
+- Sylphyo (Aodyo, FR): drahtlos, Gyroskop, 395 g V2, 8 h; 799 € / mit Link 999 €
+- WARBL: Open-Source USB-MIDI, IR-Sensoren messen Fingerabstand zum Tonloch (Slides/Vibrato wie Tin Whistle), Drucksensor, Dudelsack mit Sack; ~200 $ (unsicher), warbl.xyz

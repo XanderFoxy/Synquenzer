@@ -17,3 +17,4 @@ KURZLINK-REGEL (wichtig): Cloudflare-Projekt anlegen mit owner_id "214362350" un
 Garfield/ALF/80er: Projekte garfield-lexikon, alf-lexikon, 80er-serien um 04:40 angelegt + Deployment gestartet. weihnachts-app: deploy success 04:38 („Timed out“ bei Xander kam vor der ersten Bereitstellung).
 BIM BAM BINO Bau wf_a6758b3f-059 → danach push bimbambino/ + kurz/bim-bam-bino + Cloudflare-Projekt + Übersicht (gruppe lernen).
 FORTGESETZT: Gral-Bücher wf_68f0bdc3-d25, Um-die-Ecke Teil 3 + Bücher-Runde 2 wf_e73c7e9f-c3e (resume-Skripte). wf_0848667e-07c (Gratis/Sprachen/Putzen/Nähen) resume-Skript liegt bereit, noch nicht gestartet.
+(13) Weihnachts-Klaviernoten wf_20e6a009-83a → danach weihnachten/ neu veröffentlichen (wz-4). Weihnachten wz-3 online (f6d9bb4f). Neue Apps direkt auf pages.dev (destination_dir = App-Ordner): weihnachts-app, garfield-lexikon, alf-lexikon, 80er-serien – Deployment prüfen (API).
