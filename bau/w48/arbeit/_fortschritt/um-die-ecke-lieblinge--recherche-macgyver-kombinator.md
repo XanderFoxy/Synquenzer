@@ -12,4 +12,4 @@ teil2: mg-milchshake mg-frozen-yogurt mg-fior-di-latte mg-tassenkuchen mg-popcor
 teil3: mg-buttermilch mg-backpulver mg-puderzucker mg-paniermehl mg-kondensmilch mg-butter-schuetteln mg-labneh mg-paneer mg-karamell
 teil4: mg-dulce-de-leche mg-kakao-mix mg-sirup-limo mg-restebruehe mg-ohne-ei mg-topfdeckel mg-eischnee-gabel mg-kuehlakku mg-ohne-geraet
 ## Nächster Schritt
-- 34 Kniffe (teil1-4) + verzeichnis.json (15 Prinzipien, 17 Ersatz, 23 Werkzeug) FERTIG. Weiter: kombinator.json (>=60), bau.py
+- 34 Kniffe (teil1-4) + verzeichnis.json (15 Prinzipien, 17 Ersatz, 23 Werkzeug) + kombinator.json FERTIG. Weiter: bau.py -> daten/macgyver-kombinator.json

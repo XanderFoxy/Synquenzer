@@ -1,0 +1,3184 @@
+{
+ "bereich": "MacGyver-Küche und -Alltag: aus dem, was da ist",
+ "stand": "2026-11-29",
+ "hinweis": "Eigene Texte und Mengen, keine abgeschriebenen Rezepte. Preise: Richtwerte Discounter Deutschland Nov 2026 ohne Energie, null = keine verlässliche Zahl. beleg: studie | fachquelle | ratgeber | aus_wissen (Allgemeinwissen, ohne eigene Quelle). gefahr: keine | gering | mittel | hoch. bild: Schlüssel für ein selbst gezeichnetes SVG-Motiv.",
+ "kniffe": [
+  {
+   "id": "mg-eierwaffeln",
+   "rubrik": "lieblinge",
+   "titel": "Eierwaffeln aus einer Schüssel – ohne Mixer",
+   "ziel": "Knusprige, luftige Waffeln in rund 20 Minuten, mit Zutaten, die fast immer da sind.",
+   "ueblicher_weg": "Zum Waffelstand oder ins Café gehen, oder eine Fertig-Backmischung kaufen und trotzdem Ei, Milch und Fett dazugeben.",
+   "kniff": "Geschmolzene Butter statt weich geschlagener nehmen – dann reicht eine Gabel oder ein Schneebesen. Einen Teil der Milch durch Sprudelwasser ersetzen: weniger Fett und mehr Dampf machen die Waffel außen knuspriger. Wer zwei Minuten mehr hat, schlägt das Eiweiß extra steif und hebt es zum Schluss unter.",
+   "schritte": [
+    "Waffeleisen vorheizen. Etwa 100 g Butter schmelzen und kurz abkühlen lassen.",
+    "In einer Schüssel 3 Eier mit 2 bis 3 EL Zucker und einer Prise Salz mit der Gabel verquirlen, die Butter einrühren.",
+    "Rund 250 g Mehl mit 1 TL Backpulver darübersieben oder einfach dazugeben und glatt rühren.",
+    "Etwa 150 ml Milch und 100 ml Sprudelwasser nach und nach einrühren, bis der Teig dickflüssig vom Löffel läuft.",
+    "Eisen dünn mit Öl einpinseln, je eine Kelle Teig backen, bis kaum noch Dampf aufsteigt.",
+    "Fertige Waffeln nebeneinander auf ein Gitter legen, nicht stapeln – sonst werden sie durch den eigenen Dampf weich."
+   ],
+   "warum": "Das Ei bindet und macht den Teig zart, Backpulver und Kohlensäure lockern. Wasser verdampft im heißen Eisen schneller als fettreiche Milch, dadurch entsteht die trockene, knusprige Kruste. Gestapelte Waffeln dämpfen sich gegenseitig weich.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.9,
+    "hinweis": "Zutaten für 6 bis 8 Waffeln nach Discounter-Eigenmarken-Preisen (Richtwert Nov 2026, Eier sind 2026 teurer geworden). Für Waffeln am Stand oder im Café gibt es keinen verlässlichen Durchschnittspreis – meist zahlt man pro Stück ein Vielfaches."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Waffeleisen (falls keins da ist)",
+     "wo": "Elektromarkt oder Online-Händler",
+     "link": "https://duckduckgo.com/?q=Waffeleisen+Herzwaffeln"
+    }
+   ],
+   "grenzen": "Ohne Waffeleisen geht es nicht wirklich: Ein Kontaktgrill oder Sandwichmaker backt flachere Waffeln, die Pfanne macht daraus Pfannkuchen. Echte Hongkong-Eierwaffeln (mit Kugeln) brauchen ein eigenes Blasen-Waffeleisen.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Rohen Teig nicht naschen: Im Mehl können krankmachende Bakterien stecken, das Bundesinstitut für Risikobewertung rät davon ab. Das Waffeleisen wird sehr heiß – Kinder nur mit Aufsicht.",
+   "mythos": "„Mehr Butter macht Waffeln knuspriger“ – eher nicht. Viel Milch, Sahne oder Quark machen sie weicher; Sprudelwasser im Teig wirkt in die andere Richtung.",
+   "bild": "waffel",
+   "quellen": [
+    {
+     "titel": "Knusprige Waffeln: Die besten Tipps (Für Sie)",
+     "url": "https://www.fuersie.de/kochen-backen/knusprige-waffeln-die-besten-tipps-13601.html"
+    },
+    {
+     "titel": "Waffelteig Grundrezept mit Tipps zu Mineralwasser (lecker.de)",
+     "url": "https://www.lecker.de/waffelteig-so-geht-das-einfache-grundrezept-50352.html"
+    },
+    {
+     "titel": "BfR: E. coli in Mehl und Teig – rohen Teig nicht essen",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-grundteig",
+   "rubrik": "lieblinge",
+   "titel": "Ein Teig, fünf Gerichte: Mehl, Ei, Milch",
+   "ziel": "Aus den drei Grundzutaten je nach Laune Pfannkuchen, Crêpes, Kaiserschmarrn, Ofenpfannkuchen oder (mit Fett und Backpulver) Waffeln machen.",
+   "ueblicher_weg": "Für jedes Gericht ein eigenes Rezept suchen oder eine Backmischung kaufen.",
+   "kniff": "Sich ein einziges Verhältnis merken: auf 1 Ei etwa 50 g Mehl und 100 ml Milch, dazu eine Prise Salz. Mehr Milch ergibt dünne Crêpes, weniger Milch und ein Löffel Backpulver dicke, fluffige Pfannkuchen. In der Pfanne zerrupft wird daraus Kaiserschmarrn, im heißen Ofen in einer Form ein aufgehender Ofenpfannkuchen.",
+   "schritte": [
+    "Pro Person 2 Eier, 100 g Mehl, 200 ml Milch und eine Prise Salz glatt verrühren (erst Mehl mit wenig Milch, dann den Rest – so gibt es keine Klümpchen).",
+    "Crêpes: noch einen Schuss Milch dazu, hauchdünn in der Pfanne verteilen.",
+    "Dicke Pfannkuchen: Milch etwas reduzieren, 1 TL Backpulver einrühren, bei mittlerer Hitze mit Deckel backen.",
+    "Kaiserschmarrn: dicken Pfannkuchen anbacken, wenden, mit zwei Pfannenwendern zerreißen, etwas Zucker darüber karamellisieren lassen.",
+    "Ofenpfannkuchen: eine ofenfeste Form mit Butter im Ofen sehr heiß werden lassen (rund 220 °C), Teig hineingießen, 15 bis 20 Minuten backen, nicht öffnen."
+   ],
+   "warum": "Mehl liefert Stärke und Gerüst, das Ei bindet und gerinnt beim Erhitzen, die Milch macht den Teig flüssig. Im sehr heißen Ofen verdampft Wasser so schnell, dass der Teig wie ein Ballon aufgeht und das Ei-Gerüst die Form hält.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.75,
+    "hinweis": "Zutaten pro Person (2 Eier, 100 g Mehl, 200 ml Milch) nach Discounter-Richtwerten Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Ohne Ei hält der Teig schlechter zusammen (siehe Ersatz-Tabelle). Vollkornmehl braucht etwas mehr Milch und Ruhezeit.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Rohen Teig nicht naschen (Keime im Mehl, rohes Ei). Pfannkuchen durchbacken.",
+   "mythos": "„Der Teig muss eine Stunde ruhen“ – für Crêpes werden sie dadurch etwas geschmeidiger, für normale Pfannkuchen reicht es, sofort loszulegen.",
+   "bild": "pfanne",
+   "quellen": [
+    {
+     "titel": "BfR: E. coli in Mehl und Teig",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-french-toast",
+   "rubrik": "lieblinge",
+   "titel": "French-Toast-Sandwich aus Toast, Käse und Ei",
+   "ziel": "Ein knuspriges, warmes Käse-Sandwich mit Ei-Kruste in 10 Minuten – süß oder herzhaft.",
+   "ueblicher_weg": "Frühstück oder Snack im Schnellrestaurant oder Café holen.",
+   "kniff": "Das Sandwich erst zusammenbauen und dann im verquirlten Ei wenden – so wird es außen goldbraun, und der Käse schmilzt innen, während das Ei stockt. Ein Deckel auf der Pfanne lässt den Käse schneller schmelzen. Süße Variante mit altem Brot: Arme Ritter.",
+   "schritte": [
+    "2 Eier mit einem Schuss Milch und einer Prise Salz in einem tiefen Teller verquirlen.",
+    "Zwei Scheiben Toast mit Käse (und nach Wunsch Schinken) belegen und zusammenklappen.",
+    "Das Sandwich auf beiden Seiten kurz ins Ei drücken, nicht durchweichen lassen.",
+    "In einer Pfanne mit etwas Butter bei mittlerer Hitze 2 bis 3 Minuten pro Seite backen, Deckel drauf.",
+    "Süß: Brot ohne Käse ins Ei mit Milch und Zimt tauchen, backen, mit Zucker bestreuen."
+   ],
+   "warum": "Das Ei gerinnt in der Pfanne zu einer dünnen Kruste und bräunt mit der Butter. Der Deckel hält die Wärme oben im Sandwich, dadurch schmilzt der Käse, bevor die Unterseite verbrennt. Altes, trockenes Brot saugt die Eiermilch besser auf als frisches.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.95,
+    "hinweis": "2 Scheiben Toast, 2 Scheiben Käse, 2 Eier, Butter – Discounter-Richtwerte Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Sehr dünnes Brot fällt im Ei auseinander – dann nur einseitig kurz eintauchen.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Das Ei muss gestockt sein; für Kleinkinder, Schwangere und Ältere besonders gut durchbacken.",
+   "mythos": null,
+   "bild": "toast",
+   "quellen": [
+    {
+     "titel": "BfR: Schutz vor Salmonellen (Ei durcherhitzen)",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen/"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-burgersosse",
+   "rubrik": "lieblinge",
+   "titel": "Burgersoße wie die einer großen Kette",
+   "ziel": "Die typische cremig-säuerliche Burger-Soße in 3 Minuten aus Dingen aus dem Kühlschrank.",
+   "ueblicher_weg": "Fertige Burgersoße in der Flasche kaufen oder Burger auswärts essen.",
+   "kniff": "Die meisten Burger-Soßen bauen auf denselben Bausteinen auf: Mayonnaise als cremige Basis, etwas Ketchup für Farbe und Süße, Senf für Schärfe, fein gehackte Gewürzgurke und ein Schuss Gurkenwasser für die Säure, dazu Zwiebel- und Paprikapulver. Ein Spritzer Essig ersetzt Gurkenwasser.",
+   "schritte": [
+    "4 EL Mayonnaise, 1 EL Ketchup und 1 TL Senf verrühren.",
+    "Eine kleine Gewürzgurke sehr fein hacken und mit 1 bis 2 TL Gurkenwasser dazugeben.",
+    "Mit einer Prise Zwiebelpulver (oder etwas fein geriebener Zwiebel), Paprikapulver und wenig Zucker abschmecken.",
+    "10 Minuten im Kühlschrank durchziehen lassen – dann schmeckt sie runder."
+   ],
+   "warum": "Fett (Mayo) trägt Aromen und macht cremig, Säure (Gurke, Essig) macht frisch und schneidet durch das fette Fleisch, Zucker und Tomate runden ab. Dieses Dreieck Fett-Säure-Süße steckt in fast jeder Burger- und Dip-Soße.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Anteil aus vorhandenen Gläsern für 4 Burger, Richtwert. Eine Flasche Fertigsoße kostet je nach Marke unterschiedlich viel."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Kein Original-Rezept – Ketten halten ihre Rezepturen geheim. Das hier ist der gemeinsame Grundgeschmack, den man nach eigenem Geschmack verschiebt.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Mit selbst gemachter Mayo (rohes Ei) die Soße am selben Tag aufbrauchen und kühl halten.",
+   "mythos": null,
+   "bild": "sosse",
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-pfannenpizza",
+   "rubrik": "lieblinge",
+   "titel": "Pfannenpizza aus Toast oder Tortilla",
+   "ziel": "Eine knusprige Pizza in 10 Minuten, ohne Hefeteig und ohne den Ofen lange vorzuheizen.",
+   "ueblicher_weg": "Pizza liefern lassen oder Tiefkühlpizza im Ofen backen (Vorheizen plus Backzeit).",
+   "kniff": "Der Boden kommt aus dem Vorrat: eine Tortilla, ein Fladen oder Toastscheiben. Erst den Boden in der Pfanne kurz anrösten, dann belegen und den Deckel auflegen – unten wird es knusprig, oben schmilzt der Käse im eingeschlossenen Dampf.",
+   "schritte": [
+    "Tortilla (oder 2 bis 3 Toastscheiben nebeneinander) ohne Fett in die Pfanne legen und bei mittlerer Hitze 1 Minute anrösten.",
+    "Wenden, dünn mit Tomatenmark oder passierten Tomaten bestreichen, salzen, Oregano darüber.",
+    "Käse und Belag verteilen – lieber wenig, sonst wird es matschig.",
+    "Deckel drauf und 3 bis 5 Minuten backen, bis der Käse geschmolzen ist."
+   ],
+   "warum": "Die Pfanne gibt Hitze direkt von unten an den dünnen Boden, das macht ihn schneller knusprig als ein Ofen, der erst die ganze Luft heizen muss. Der Deckel staut die aufsteigende Wärme und schmilzt den Käse von oben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.2,
+    "hinweis": "Tortilla, Tomaten, Käse – Discounter-Richtwerte Nov 2026. Lieferpizza kostet ein Mehrfaches, schwankt aber stark."
+   },
+   "zeit": {
+    "ueblich_min": 40,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Kein luftiger Rand wie bei Hefeteig. Für mehrere Personen ist ein Blech im Ofen praktischer.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Den Deckel zum Körper hin wegdrehen – heißer Dampf.",
+   "mythos": null,
+   "bild": "pizza",
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-hash-browns",
+   "rubrik": "lieblinge",
+   "titel": "Hash Browns wie beim Frühstück einer großen Kette",
+   "ziel": "Knusprige Kartoffel-Taler aus 2 rohen Kartoffeln, in rund 15 Minuten.",
+   "ueblicher_weg": "Frühstück im Schnellrestaurant holen oder Tiefkühl-Rösti kaufen.",
+   "kniff": "Das Geheimnis ist Trockenheit: geriebene Kartoffeln in einem sauberen Küchentuch kräftig auswringen. Weniger Wasser heißt: kein Dämpfen, sondern Braten. Etwas Stärke oder Mehl bindet die Fasern zusammen.",
+   "schritte": [
+    "2 mittelgroße, eher festkochende Kartoffeln schälen und grob reiben.",
+    "In ein sauberes Küchentuch geben und über dem Spülbecken so fest wie möglich auswringen.",
+    "Mit 1 TL Stärke oder Mehl, Salz und nach Wunsch etwas Zwiebel mischen.",
+    "In reichlich heißem Öl flache Taler formen und pro Seite 4 bis 5 Minuten goldbraun braten, nicht zu früh wenden.",
+    "Auf Küchenpapier abtropfen lassen und sofort salzen."
+   ],
+   "warum": "Wasser kocht bei 100 °C – solange viel Wasser im Kartoffelteig ist, wird er nicht heißer und bräunt nicht. Ausgewrungen steigt die Temperatur an der Oberfläche schnell, die Stärke bildet eine knusprige Kruste.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.4,
+    "hinweis": "2 Kartoffeln plus Öl nach Discounter-Richtwerten Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Küchenreibe (grob)",
+     "wo": "Haushaltswaren",
+     "link": "https://duckduckgo.com/?q=Vierkantreibe+grob"
+    }
+   ],
+   "grenzen": "Geriebene Kartoffeln werden schnell grau – sofort weiterverarbeiten.",
+   "gefahr": "mittel",
+   "sicherheitshinweis": "Heißes Öl spritzt bei feuchtem Teig. Nie Wasser in brennendes Fett – Deckel drauf, Herd aus. Nicht zu dunkel braten (Acrylamid).",
+   "mythos": null,
+   "bild": "kartoffel",
+   "quellen": [
+    {
+     "titel": "Öko-Test: Knusprige Pommes – Stärke, Trocknen, Acrylamid",
+     "url": "https://www.oekotest.de/essen-trinken/knusprige-pommes-selber-machen-vier-entscheidende-tipps_12991_1.html"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-ofen-pommes",
+   "rubrik": "lieblinge",
+   "titel": "Ofen-Pommes, die wirklich knusprig werden",
+   "ziel": "Pommes aus frischen Kartoffeln ohne Fritteuse, außen knusprig, innen weich.",
+   "ueblicher_weg": "Pommes im Imbiss oder Schnellrestaurant holen oder Tiefkühlpommes kaufen.",
+   "kniff": "Drei Schritte machen den Unterschied: Stärke abwaschen, richtig trocknen, nicht stapeln. Ein Hauch Stärke auf den trockenen Stiften und ein vorgeheiztes Blech sorgen für die Kruste.",
+   "schritte": [
+    "Festkochende Kartoffeln in gleich dicke Stifte schneiden (gleich dick = gleich gar).",
+    "In kaltem Wasser 10 bis 30 Minuten wässern, bis das Wasser klarer bleibt, dann abgießen.",
+    "Mit einem Küchentuch sehr gründlich trocken tupfen.",
+    "Mit 1 bis 2 EL Öl und nach Wunsch 1 TL Stärke in einer Schüssel schwenken.",
+    "Einlagig auf das Blech legen, mit Abstand, bei höchstens 200 °C Ober-/Unterhitze (180 °C Umluft) 25 bis 35 Minuten backen, einmal wenden. Erst danach salzen."
+   ],
+   "warum": "Lose Stärke an der Oberfläche klebt und hält Feuchtigkeit – abgewaschen trocknen die Stifte schneller ab. Wasser auf der Oberfläche muss erst verdampfen, bevor es knusprig wird; einlagig kann der Dampf entweichen.",
+   "kosten": {
+    "ueblich_eur": 4.79,
+    "kniff_eur": 0.6,
+    "hinweis": "Üblich: eine große Portion Pommes bei einer Kette über einen Lieferdienst (Beispielpreis 2026, im Restaurant oft günstiger). Kniff: rund 500 g Kartoffeln plus Öl, ohne Stromkosten."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 45
+   },
+   "kaufen": [],
+   "grenzen": "Dauert länger als der Weg zum Imbiss – lohnt sich, wenn man ohnehin zu Hause isst oder für mehrere backt. Wird nie ganz wie aus der Fritteuse.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Acrylamid: goldgelb statt dunkelbraun backen, Ofen nicht über 200 °C (Umluft 180 °C), Kartoffeln nicht im Kühlschrank lagern.",
+   "mythos": "„Mehligkochende Kartoffeln für Pommes“ – laut Öko-Test werden festkochende knuspriger; mehlige werden innen schnell matschig.",
+   "bild": "pommes",
+   "quellen": [
+    {
+     "titel": "Öko-Test: Knusprige Pommes selber machen – vier Tipps",
+     "url": "https://www.oekotest.de/essen-trinken/knusprige-pommes-selber-machen-vier-entscheidende-tipps_12991_1.html"
+    },
+    {
+     "titel": "Spektrum: Die wahre Funktion der Pommeskruste",
+     "url": "https://www.spektrum.de/kolumne/eine-prise-chemie-die-wahre-funktion-der-pommeskruste/2304955"
+    },
+    {
+     "titel": "Beispielpreis große Pommes (Lieferdienst-Karte)",
+     "url": "https://wolt.com/de/deu/ulm/restaurant/mcdonalds-ulm-albert-einstein"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-knusper-nuggets",
+   "rubrik": "lieblinge",
+   "titel": "Knusper-Nuggets mit Cornflakes-Panade",
+   "ziel": "Knusprige Hähnchen-Nuggets aus dem Ofen, ohne Paniermehl und ohne Frittieren.",
+   "ueblicher_weg": "Nuggets im Schnellrestaurant holen oder Tiefkühl-Nuggets kaufen.",
+   "kniff": "Zerdrückte ungesüßte Cornflakes (oder Chips, Cracker, Haferflocken) sind eine fertige, schon geröstete Panade – darum werden sie im Ofen knusprig, ohne dass man frittieren muss. Zerdrücken geht im Gefrierbeutel mit einer Flasche.",
+   "schritte": [
+    "Etwa 400 g Hähnchenbrust in mundgerechte Stücke schneiden, salzen.",
+    "Rund 60 g Cornflakes in einen Gefrierbeutel geben und mit einer Flasche zu groben Bröseln rollen, mit Paprikapulver mischen.",
+    "Stücke erst in etwas Mehl, dann in verquirltem Ei, dann in den Bröseln wenden.",
+    "Auf ein Blech mit Backpapier legen, mit wenig Öl beträufeln.",
+    "Bei rund 200 °C etwa 15 bis 20 Minuten backen, bis innen nichts mehr rosa ist."
+   ],
+   "warum": "Mehl macht die Oberfläche trocken, damit das Ei haftet; das Ei ist der Kleber für die Brösel. Cornflakes sind bereits geröstet und trocken – sie bräunen schneller und bleiben knusprig, wo Paniermehl im Ofen eher blass bleibt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 6.8,
+    "hinweis": "Für rund 400 g Nuggets (2 bis 3 Portionen): Hähnchenbrust ist der Hauptposten, Richtwert Nov 2026. Bei Ketten schwanken Nugget-Preise je nach Größe und Angebot stark."
+   },
+   "zeit": {
+    "ueblich_min": 25,
+    "kniff_min": 30
+   },
+   "kaufen": [],
+   "grenzen": "Gezuckerte Frühstücksflocken verbrennen schneller und schmecken süß. Vegetarisch geht es mit festem Tofu oder Blumenkohl.",
+   "gefahr": "mittel",
+   "sicherheitshinweis": "Geflügel muss überall, auch innen, mindestens 2 Minuten 70 °C erreichen (BfR). Rohes Hähnchen nicht waschen, Brett und Hände danach gründlich reinigen.",
+   "mythos": "„Hähnchen vor dem Braten abwaschen“ – das verteilt Keime eher in der Küche, als dass es hilft.",
+   "bild": "nugget",
+   "quellen": [
+    {
+     "titel": "BfR: Verbrauchertipps Campylobacter (70 °C, 2 Minuten)",
+     "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-infektionen-mit-campylobacter.pdf"
+    },
+    {
+     "titel": "BfR: Hygieneregeln für Geflügel",
+     "url": "https://www.bfr.bund.de/presseinformation/mehr-salmonellen-infektionen-in-europa-hygieneregeln-helfen-gefluegel-sicher-zuzubereiten/"
+    },
+    {
+     "titel": "AOK: Geflügel waschen oder nicht?",
+     "url": "https://www.aok.de/pk/magazin/ernaehrung/lebensmittel/gefluegel-waschen-oder-nicht/"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-milchshake",
+   "rubrik": "lieblinge",
+   "titel": "Dicker Milchshake wie vom Burgerladen",
+   "ziel": "Ein richtig dicker, kalter Shake in 3 Minuten – mit Pürierstab oder sogar nur mit einem Schraubglas.",
+   "ueblicher_weg": "Shake im Schnellrestaurant kaufen.",
+   "kniff": "Das Verhältnis entscheidet: viel Eis, wenig Milch. Etwa 3 Kugeln Vanilleeis auf 100 ml sehr kalte Milch. Ohne Pürierstab: das Eis 5 Minuten antauen lassen, mit der Milch in ein großes Schraubglas geben und eine Minute kräftig schütteln. Ohne Eis: eine gefrorene Banane als Eis-Ersatz.",
+   "schritte": [
+    "Vanilleeis 5 Minuten bei Raumtemperatur antauen lassen.",
+    "3 Kugeln Eis und 100 ml kalte Milch in ein hohes Gefäß geben (für Schoko: 1 EL Kakao-Mix, für Erdbeere: einige Früchte).",
+    "Mit dem Pürierstab kurz mixen – nur bis es glatt ist, sonst wird es dünn.",
+    "Oder: alles in ein Schraubglas (höchstens halb voll), fest zudrehen, 60 Sekunden schütteln.",
+    "Sofort mit dickem Strohhalm trinken."
+   ],
+   "warum": "Die Dicke kommt von winzigen Eiskristallen und Luftbläschen im Speiseeis. Jede Extra-Milch und jede Extra-Sekunde Mixen schmilzt Kristalle weg. Wenig Flüssigkeit und kurzes Mixen halten den Shake löffeldick.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.7,
+    "hinweis": "3 Kugeln Eis aus einer Haushaltspackung plus Milch, Discounter-Richtwerte Nov 2026. Shake-Preise der Ketten schwanken je nach Größe; keine verlässliche Zahl gefunden."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Ohne Speiseeis oder gefrorene Früchte wird es nur ein kalter Milch-Mix, kein dicker Shake.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Schraubglas nur halb füllen und gut verschließen – sonst spritzt es.",
+   "mythos": null,
+   "bild": "shake",
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-frozen-yogurt",
+   "rubrik": "lieblinge",
+   "titel": "Frozen Yogurt in 2 Minuten",
+   "ziel": "Cremiges Softeis aus gefrorenem Obst und Joghurt – sofort löffelbar, ohne Eismaschine.",
+   "ueblicher_weg": "Frozen Yogurt oder Softeis im Laden kaufen.",
+   "kniff": "Das gefrorene Obst ist schon das Eis – es kühlt den Joghurt beim Pürieren sofort durch. Am besten eignen sich selbst eingefrorene Bananen- oder Mangostücke, denn Tiefkühlbeeren aus dem Handel sollen laut BfR vor dem Essen erhitzt werden.",
+   "schritte": [
+    "Reife Bananen oder Mango in Stücke schneiden und mindestens 4 Stunden flach einfrieren (vorher erledigen, hält Wochen).",
+    "Etwa 250 g gefrorene Stücke 5 Minuten antauen lassen.",
+    "Mit 150 g kaltem Joghurt und nach Wunsch 1 EL Honig oder Zucker in ein hohes Gefäß geben.",
+    "Mit dem Pürierstab in kurzen Stößen pürieren, zwischendurch mit dem Löffel nach unten drücken.",
+    "Sofort essen – das ist die Softeis-Konsistenz. Im Gefrierfach wird es nach einer Stunde fest."
+   ],
+   "warum": "Die gefrorenen Obststücke geben ihre Kälte an den Joghurt ab, beim schnellen Pürieren entstehen viele kleine Kristalle statt großer Eisbrocken. Bananen enthalten Pektin und wenig Wasser, deshalb werden sie besonders cremig.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.8,
+    "hinweis": "2 Bananen und 150 g Joghurt, Discounter-Richtwerte Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Pürierstab mit Mixbecher",
+     "wo": "Elektromarkt oder Haushaltswaren",
+     "link": "https://duckduckgo.com/?q=Stabmixer+mit+Mixbecher"
+    }
+   ],
+   "grenzen": "Schwache Pürierstäbe kämpfen mit steinhart gefrorenem Obst – Antauen lassen hilft. Ein Standmixer schafft es leichter.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Gekaufte Tiefkühlbeeren können Noroviren oder Hepatitis-A-Viren tragen; das BfR rät, sie vor dem Verzehr gut durchzuerhitzen – für rohe Eis-Rezepte darum lieber selbst eingefrorenes Obst nehmen. Pürierstab nie in die laufenden Messer fassen.",
+   "mythos": null,
+   "bild": "becher",
+   "quellen": [
+    {
+     "titel": "BfR: Tiefkühlbeeren vor dem Verzehr besser gut durchkochen",
+     "url": "https://www.bfr.bund.de/presseinformation/tiefkuehlbeeren-vor-dem-verzehr-besser-gut-durchkochen/"
+    },
+    {
+     "titel": "The Kitchn: Warum gefrorene Bananen cremig werden",
+     "url": "https://www.thekitchn.com/how-to-make-creamy-ice-cream-w-93414"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-fior-di-latte",
+   "rubrik": "lieblinge",
+   "titel": "Fior-di-Latte-Eis aus zwei Zutaten",
+   "ziel": "Cremiges Milcheis wie aus der Eisdiele – ohne Eismaschine und ohne Rühren im Gefrierfach.",
+   "ueblicher_weg": "Eis in der Eisdiele oder eine Packung Premium-Eis im Supermarkt kaufen.",
+   "kniff": "Gezuckerte Kondensmilch und steif geschlagene Sahne ersetzen die Eismaschine: Die Sahne bringt die Luft, die sonst durch Rühren hineinkommt, und die Kondensmilch hat so wenig freies Wasser und so viel Zucker, dass keine groben Eiskristalle entstehen.",
+   "schritte": [
+    "200 g kalte Sahne steif schlagen (ohne Mixer: im Schraubglas schütteln, siehe Kniff Butter schütteln – nach 2 bis 4 Minuten aufhören).",
+    "Etwa 200 g gezuckerte Kondensmilch (eine halbe Dose) mit einer Prise Salz und nach Wunsch etwas Zitronenabrieb oder Vanille glatt rühren.",
+    "Die Sahne in zwei Portionen vorsichtig unterheben, nicht rühren.",
+    "In eine Dose füllen, glatt streichen, abdecken und mindestens 6 Stunden einfrieren.",
+    "Vor dem Portionieren 5 Minuten antauen lassen."
+   ],
+   "warum": "Zucker senkt den Gefrierpunkt, dadurch bleibt ein Teil des Wassers ungefroren und das Eis weich und löffelbar. Weil Kondensmilch eingedickt ist, gibt es wenig Wasser, das zu harten Kristallen werden kann. Die Fettkügelchen der Schlagsahne halten die Luftbläschen fest.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 2.5,
+    "hinweis": "Für rund 500 ml Eis: 200 g Sahne plus halbe Dose gezuckerte Kondensmilch (Markendose um 2,75 Euro laut Händlerpreisen 2026, Eigenmarken günstiger). Eisdielen- und Markeneis-Preise schwanken stark."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Gezuckerte Kondensmilch (Dose oder Tube)",
+     "wo": "Supermarkt, Backregal oder Kaffeeregal",
+     "link": "https://duckduckgo.com/?q=gezuckerte+Kondensmilch+400+g"
+    }
+   ],
+   "grenzen": "Ungezuckerte Kondensmilch (Kaffeesahne-Art) funktioniert nicht – ihr fehlt der Zucker. Das Eis ist süßer und etwas dichter als Maschineneis. Wartezeit im Gefrierfach: mindestens 6 Stunden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": "„Ohne Eismaschine muss man alle 30 Minuten umrühren“ – bei dieser Art Eis nicht, das übernimmt die Zusammensetzung.",
+   "bild": "eis",
+   "quellen": [
+    {
+     "titel": "Bigger Bolder Baking: Why no-churn ice cream works",
+     "url": "https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/"
+    },
+    {
+     "titel": "America's Test Kitchen: Vanilla No-Churn Ice Cream",
+     "url": "https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream"
+    },
+    {
+     "titel": "Wikipedia: Kondensmilch",
+     "url": "https://de.wikipedia.org/wiki/Kondensmilch"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-tassenkuchen",
+   "rubrik": "lieblinge",
+   "titel": "Schoko-Tassenkuchen in 3 Minuten",
+   "ziel": "Ein warmer, saftiger Schokokuchen für eine Person – ohne Ofen, ohne Kuchenform.",
+   "ueblicher_weg": "Kuchen beim Bäcker holen oder ein ganzes Blech backen, obwohl man nur ein Stück will.",
+   "kniff": "Eine große Tasse ist Schüssel und Backform zugleich, die Mikrowelle backt in rund 90 Sekunden. Rühren mit der Gabel direkt in der Tasse – kein Abwasch außer Tasse und Gabel.",
+   "schritte": [
+    "In eine große Tasse (mindestens 300 ml, ohne Metallrand) 4 EL Mehl, 3 EL Zucker, 2 EL Kakao, eine Messerspitze Backpulver und eine Prise Salz geben, mit der Gabel mischen.",
+    "1 Ei, 3 EL Milch und 2 EL Öl dazu und gründlich verrühren, auch am Tassenboden.",
+    "Nach Wunsch ein Stück Schokolade in die Mitte drücken.",
+    "Bei 600 bis 800 Watt etwa 70 bis 100 Sekunden garen – die Oberfläche soll gerade fest, die Mitte noch leicht feucht sein.",
+    "1 Minute stehen lassen (gart nach), dann essen."
+   ],
+   "warum": "Die Mikrowelle erhitzt das Wasser im Teig von innen, der Dampf und das Backpulver blähen ihn in Sekunden auf, und das Ei stockt zu einem Gerüst. Zu lange gegart verdampft zu viel Wasser – dann wird er gummiartig.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.55,
+    "hinweis": "Zutaten für eine Tasse, Discounter-Richtwerte Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 4
+   },
+   "kaufen": [],
+   "grenzen": "Schmeckt warm am besten, kalt wird er schnell fest. Ohne Ei: 2 EL mehr Milch und 1 EL Apfelmus, wird dann eher puddingartig.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Keine Tassen mit Gold- oder Silberrand in die Mikrowelle (Funken). Die Tasse wird heiß – mit Topflappen anfassen. Den rohen Teig nicht naschen (Mehl, rohes Ei).",
+   "mythos": null,
+   "bild": "tasse",
+   "quellen": [
+    {
+     "titel": "BfR: E. coli in Mehl und Teig",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-popcorn",
+   "rubrik": "lieblinge",
+   "titel": "Kino-Popcorn im Topf",
+   "ziel": "Eine große Schüssel Popcorn in 5 Minuten für wenige Cent.",
+   "ueblicher_weg": "Popcorn im Kino oder fertig in der Tüte kaufen, oder Mikrowellen-Popcorn mit Aromazusatz.",
+   "kniff": "Drei Testkörner zeigen, wann das Öl heiß genug ist. Dann alle Körner in einer Lage hinein, Deckel einen Spalt offen lassen, damit der Dampf rauskommt – so wird das Popcorn knusprig statt zäh.",
+   "schritte": [
+    "2 EL Öl (Raps- oder Kokosöl) und 3 Maiskörner in einen großen Topf geben, Deckel drauf, auf hohe Hitze.",
+    "Sobald die 3 Körner aufgeplatzt sind, etwa 50 bis 60 g Popcornmais einstreuen, so dass der Boden einlagig bedeckt ist.",
+    "Deckel auflegen und leicht schräg stellen (kleiner Spalt), den Topf immer wieder kurz rütteln.",
+    "Wenn zwischen zwei Knallgeräuschen 2 bis 3 Sekunden Pause sind: sofort vom Herd nehmen.",
+    "Erst jetzt salzen oder mit Puderzucker bestäuben (Salz haftet besser, wenn man es fein mahlt)."
+   ],
+   "warum": "Im Maiskorn steckt Wasser, umschlossen von einer festen Hülle – wie ein winziger Schnellkochtopf. Bei rund 180 °C wird der Druck so groß, dass die Hülle schlagartig aufreißt und die Stärke zu Schaum aufbläht. Bei 170 °C platzt nur etwa ein Drittel; zu kaltes Öl macht also viele Blindgänger.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "50 bis 60 g Popcornmais plus Öl, Discounter-Richtwerte Nov 2026. Kinopreise schwanken stark."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Popcornmais",
+     "wo": "Supermarkt, Regal mit Reis und Hülsenfrüchten",
+     "link": "https://duckduckgo.com/?q=Popcornmais+500+g"
+    }
+   ],
+   "grenzen": "Normaler Futter- oder Zuckermais poppt nicht. Alte, ausgetrocknete Körner platzen schlechter.",
+   "gefahr": "mittel",
+   "sicherheitshinweis": "Heißes Öl: Topf nicht unbeaufsichtigt lassen, beim Öffnen den Deckel vom Gesicht weg kippen. Für Kinder unter etwa 4 Jahren kann Popcorn ein Erstickungsrisiko sein.",
+   "mythos": null,
+   "bild": "popcorn",
+   "quellen": [
+    {
+     "titel": "wissenschaft.de: Die Physik des Popcorns",
+     "url": "https://wissenschaft.de/artikel/die-physik-des-popcorns"
+    },
+    {
+     "titel": "phys.org: Physics of food – secrets of popcorn (Virot & Ponomarenko)",
+     "url": "https://phys.org/news/2015-02-physics-food-secrets-popcorn.html"
+    }
+   ],
+   "beleg": "studie",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-tortilla",
+   "rubrik": "lieblinge",
+   "titel": "Weiche Wraps aus Mehl, Wasser, Öl und Salz",
+   "ziel": "Frische Tortilla-Fladen für Wraps, Quesadillas oder Pfannenpizza – ohne Hefe, in 20 Minuten.",
+   "ueblicher_weg": "Eine Packung Wraps kaufen oder einen Wrap im Schnellrestaurant holen.",
+   "kniff": "Vier Zutaten, die immer da sind. Ausrollen mit einer Weinflasche statt Nudelholz, Backen in der trockenen Pfanne. Der Trick für weiche Fladen: direkt nach dem Backen unter einem Küchentuch stapeln – der eigene Dampf hält sie biegsam.",
+   "schritte": [
+    "250 g Mehl, eine halbe TL Salz und 3 EL Öl mischen, nach und nach etwa 130 ml warmes Wasser dazu.",
+    "2 bis 3 Minuten zu einem glatten, weichen Teig kneten, abgedeckt 10 Minuten ruhen lassen.",
+    "In 6 bis 8 Kugeln teilen und auf wenig Mehl mit einer Flasche sehr dünn ausrollen.",
+    "In einer heißen Pfanne ohne Fett je Seite 30 bis 45 Sekunden backen, bis Blasen und hellbraune Flecken kommen.",
+    "Sofort unter ein Küchentuch legen und stapeln."
+   ],
+   "warum": "Die Ruhezeit entspannt das Klebergerüst im Mehl, darum lässt sich der Teig danach dünn ausrollen, ohne zurückzuschnurren. Das Öl macht die Fladen zart. Im Tuch gestapelt halten sie die Feuchtigkeit – bei Waffeln will man genau das Gegenteil.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Zutaten für 6 bis 8 Fladen, Discounter-Richtwerte Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 20
+   },
+   "kaufen": [],
+   "grenzen": "Selbst gemachte Fladen halten nur 1 bis 2 Tage weich, Fertig-Wraps enthalten dafür oft Konservierungsstoffe. Mais-Tortillas brauchen spezielles Maismehl.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Trockene, sehr heiße Pfanne nicht leer auf höchster Stufe stehen lassen (beschichtete Pfannen vertragen das schlecht).",
+   "mythos": null,
+   "bild": "fladen",
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-soda-brot",
+   "rubrik": "lieblinge",
+   "titel": "Brot ohne Hefe: Sodabrot",
+   "ziel": "Frisches Brot in einer knappen Stunde, wenn keine Hefe im Haus ist.",
+   "ueblicher_weg": "Zum Bäcker gehen oder Hefeteig ansetzen und Stunden warten.",
+   "kniff": "Natron statt Hefe, und die Säure der Buttermilch löst den Trieb aus. Keine Gehzeit, kaum Kneten: Teig zusammenfügen, Kreuz einschneiden, ab in den Ofen. Keine Buttermilch? Milch mit Zitronensaft (siehe Kniff Buttermilch).",
+   "schritte": [
+    "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+    "Etwa 500 g Mehl, 1 gestrichenen TL Natron und 1 TL Salz mischen.",
+    "Rund 400 ml Buttermilch dazugeben und nur so lange mit einer Gabel oder der Hand verbinden, bis keine trockenen Stellen mehr da sind.",
+    "Zu einem runden Laib formen, auf ein Blech mit Backpapier legen, ein tiefes Kreuz einschneiden.",
+    "Etwa 35 bis 40 Minuten backen. Fertig ist es, wenn es beim Klopfen auf die Unterseite hohl klingt."
+   ],
+   "warum": "Natron ist eine Base. Trifft es auf die Milchsäure der Buttermilch, entsteht sofort Kohlendioxid, das den Teig lockert. Weil die Gasbildung gleich beginnt, muss der Teig schnell in den Ofen – und wird kompakter als Hefebrot.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.2,
+    "hinweis": "500 g Mehl, 400 ml Buttermilch, Natron – Discounter-Richtwerte Nov 2026. Bäckerbrot je nach Sorte und Region sehr unterschiedlich."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 50
+   },
+   "kaufen": [
+    {
+     "was": "Natron (Speisenatron, Päckchen)",
+     "wo": "Supermarkt, Backregal",
+     "link": "https://duckduckgo.com/?q=Natron+Backpulver+P%C3%A4ckchen"
+    }
+   ],
+   "grenzen": "Krume dichter und kuchenartiger als Hefebrot, am besten am selben Tag essen. Zu viel Natron ohne genug Säure schmeckt seifig.",
+   "gefahr": "gering",
+   "sicherheitshinweis": null,
+   "mythos": "„Natron und Backpulver sind dasselbe“ – Backpulver ist Natron plus Säure; Natron allein braucht eine saure Zutat im Teig.",
+   "bild": "brot",
+   "quellen": [
+    {
+     "titel": "Wikipedia: Soda bread",
+     "url": "https://en.wikipedia.org/wiki/Soda_bread"
+    },
+    {
+     "titel": "Utopia: Sodabrot – irisches Rezept ohne Hefe",
+     "url": "https://utopia.de/ratgeber/sodabrot-irisches-rezept-ohne-hefe"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-mayo",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Mayonnaise in 2 Minuten – mit Ei oder ohne",
+   "ziel": "Frische Mayo als Basis für Burgersoße, Dips und Salate – ohne dass sie gerinnt.",
+   "ueblicher_weg": "Ein Glas Mayonnaise kaufen.",
+   "kniff": "Pürierstab statt Schneebesen und ein ganzes Ei statt nur Eigelb: alles in ein hohes, schmales Gefäß, Stab auf den Boden, einschalten und langsam hochziehen. Das Öl wird von unten nach oben eingezogen – in einer Minute ist die Emulsion da. Ohne Ei: ungesüßter Sojadrink oder Kichererbsenwasser statt Ei.",
+   "schritte": [
+    "In ein hohes Gefäß, das kaum breiter als der Pürierstab ist: 1 zimmerwarmes Ei, 1 TL Senf, 1 EL Zitronensaft oder Essig, eine Prise Salz.",
+    "Etwa 200 ml neutrales Öl darübergießen und 1 Minute ruhen lassen, bis sich alles gesetzt hat.",
+    "Stab ganz auf den Boden drücken, einschalten und 10 bis 15 Sekunden unten lassen, bis es weiß wird.",
+    "Dann langsam nach oben ziehen, bis alles Öl eingezogen ist – nicht länger mixen.",
+    "Ohne Ei: statt Ei etwa 100 ml ungesüßten Sojadrink oder 3 EL Kichererbsenwasser aus der Dose nehmen."
+   ],
+   "warum": "Mayonnaise ist eine Emulsion: winzige Öltröpfchen schweben in wenig Wasser. Das Lecithin aus dem Eigelb (oder Eiweiße aus Soja und Kichererbsen) legt sich um die Tröpfchen und hält sie getrennt. Der Pürierstab macht die Tröpfchen so klein, dass es sofort klappt; kalte Zutaten verbinden sich schlechter.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.8,
+    "hinweis": "1 Ei, 200 ml Rapsöl, Senf, Zitrone – Discounter-Richtwerte Nov 2026. Ergibt etwa ein kleines Glas."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Mit kräftigem Olivenöl wird sie bitter – neutrales Öl nehmen. Selbst gemachte Mayo mit rohem Ei hält nur sehr kurz.",
+   "gefahr": "mittel",
+   "sicherheitshinweis": "Rohes Ei kann Salmonellen enthalten: nur frische Eier nehmen, sofort kühlen, innerhalb eines Tages aufbrauchen. Kleinkinder, Schwangere, Ältere und Menschen mit geschwächter Abwehr sollten keine Mayo mit rohem Ei essen – für sie die Variante ohne Ei.",
+   "mythos": null,
+   "bild": "glas",
+   "quellen": [
+    {
+     "titel": "Öko-Test: Mayonnaise selber machen",
+     "url": "https://www.oekotest.de/essen-trinken/mayonnaise-selber-machen-so-geht-s-viel-einfacher-als-gedacht_13968_1.html"
+    },
+    {
+     "titel": "REWE Lexikon: Mayonnaise (ganzes Ei, Pürierstab)",
+     "url": "https://www.rewe.de/lexikon/mayonnaise/"
+    },
+    {
+     "titel": "BfR: Schutz vor Salmonellen",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen/"
+    },
+    {
+     "titel": "LGL Bayern: Verbrauchertipps Eier",
+     "url": "https://www.lgl.bayern.de/lebensmittel/hygiene/hygienischer_umgang/verbrauchertipps/et_eier_milch_fleisch.htm"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-buttermilch",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Buttermilch aus Milch und Zitrone",
+   "ziel": "Das Rezept will Buttermilch, im Kühlschrank ist nur Milch – in 10 Minuten ist Ersatz fertig.",
+   "ueblicher_weg": "Extra in den Supermarkt fahren, um einen Becher Buttermilch zu kaufen.",
+   "kniff": "Auf 250 ml Milch 1 EL Zitronensaft oder normalen Essig geben, umrühren, 10 Minuten stehen lassen. Die Milch dickt leicht ein und wird säuerlich – genau das, was ein Teig mit Natron braucht.",
+   "schritte": [
+    "1 EL Zitronensaft oder Tafel- bzw. Apfelessig in einen Messbecher geben.",
+    "Mit Milch auf 250 ml auffüllen und kurz umrühren.",
+    "5 bis 10 Minuten bei Raumtemperatur stehen lassen, bis sie leicht dicklich wird.",
+    "Sofort verwenden. Alternative: Naturjoghurt mit etwas Milch oder Wasser glatt rühren."
+   ],
+   "warum": "Die Säure lässt das Milcheiweiß (Kasein) leicht gerinnen und senkt den pH-Wert. Diese Säure reagiert im Teig mit Natron zu Kohlendioxid, das lockert – deshalb funktionieren Pfannkuchen, Sodabrot und Muffins mit dem Ersatz fast wie mit echter Buttermilch.",
+   "kosten": {
+    "ueblich_eur": 0.75,
+    "kniff_eur": 0.3,
+    "hinweis": "Üblich: ein Becher Buttermilch 500 ml (Richtwert Discounter, Nov 2026) – plus Weg. Kniff: 250 ml Milch plus etwas Zitrone. Der eigentliche Gewinn ist der gesparte Weg."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Zum Trinken schmeckt der Ersatz anders als echte, gesäuerte Buttermilch. Nicht aufheben, sondern gleich verbrauchen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Keine Essigessenz nehmen – sie ist viel stärker als Tafelessig.",
+   "mythos": null,
+   "bild": "milch",
+   "quellen": [
+    {
+     "titel": "Öko-Test: Buttermilch selber machen",
+     "url": "https://www.oekotest.de/essen-trinken/buttermilch-selber-machen-zwei-methoden-die-sie-kennen-sollten_14040_1.html"
+    },
+    {
+     "titel": "Küchenfibel: Buttermilch-Ersatz",
+     "url": "https://www.kuechenfibel.de/?p=6376"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-backpulver",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Backpulver ist alle? Natron plus Säure",
+   "ziel": "Kuchen, Waffeln oder Pfannkuchen trotzdem locker bekommen.",
+   "ueblicher_weg": "Den Kuchen verschieben oder schnell ein Päckchen kaufen.",
+   "kniff": "Backpulver ist im Kern Natron, eine trockene Säure und etwas Stärke. Hat man nur Natron: etwa 1 gestrichenen TL (rund 5 g) für 500 g Mehl nehmen und eine saure Zutat in den Teig geben – Buttermilch, Joghurt, Quark oder 1 bis 2 EL Zitronensaft bzw. Essig in der Flüssigkeit. Auf Vorrat mischen geht mit 1 Teil Natron, 2 Teilen Weinstein und 1 Teil Stärke.",
+   "schritte": [
+    "Natron gleichmäßig unter das Mehl mischen (Klümpchen schmecken seifig).",
+    "Die Säure in die flüssigen Zutaten geben, nicht direkt aufs Natron.",
+    "Trockenes und Flüssiges zusammenrühren und den Teig sofort backen – die Reaktion beginnt gleich.",
+    "Vorrat: 1 Teil Natron, 2 Teile Weinsteinpulver, 1 Teil Speisestärke mischen, trocken und luftdicht lagern; davon etwa 15 g für 500 g Mehl."
+   ],
+   "warum": "Natron (Natriumhydrogencarbonat) ist eine Base. Mit Säure und Feuchtigkeit setzt es Kohlendioxid frei, das als Bläschen den Teig hebt. Im Backpulver ist die Säure schon drin; die Stärke hält beide Pulver trocken, damit sie nicht schon in der Dose reagieren.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Natron-Anteil für einen Kuchen, Richtwert. Der Vorteil ist, nicht losfahren zu müssen."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Natron",
+     "wo": "Supermarkt, Backregal",
+     "link": "https://duckduckgo.com/?q=Natron+P%C3%A4ckchen+Backregal"
+    },
+    {
+     "was": "Weinsteinpulver (für Vorratsmischung)",
+     "wo": "Supermarkt-Backregal, Bioladen oder Drogerie",
+     "link": "https://duckduckgo.com/?q=Weinsteinpulver+Backen"
+    }
+   ],
+   "grenzen": "Ohne Säure im Teig bleibt Natron teilweise ungenutzt und schmeckt seifig oder bitter. Teige, die lange stehen müssen (über Nacht), gehen damit nicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": "„Natron und Backpulver kann man 1:1 tauschen“ – nein. Natron ist rund dreimal so stark und braucht eine Säure.",
+   "bild": "zucker",
+   "quellen": [
+    {
+     "titel": "Utopia: Backpulver-Ersatz – 7 Zutaten",
+     "url": "https://utopia.de/ratgeber/backpulver-ersatz-diese-7-zutaten-haben-den-gleichen-effekt/"
+    },
+    {
+     "titel": "REWE Lexikon: Natron",
+     "url": "https://www.rewe.de/lexikon/natron/"
+    },
+    {
+     "titel": "Wunderweib: Weinstein-Backpulver selbst mischen (1:2:1)",
+     "url": "https://www.wunderweib.de/weinstein-diese-verwendung-hat-das-hausmittel-100095.html"
+    },
+    {
+     "titel": "Chemie.de Lexikon: Backpulver",
+     "url": "https://www.chemie.de/lexikon/Backpulver.html"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-puderzucker",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Puderzucker aus normalem Zucker",
+   "ziel": "Zum Bestäuben oder für Zuckerguss – in 1 Minute aus dem Zucker, der da ist.",
+   "ueblicher_weg": "Eine Packung Puderzucker kaufen.",
+   "kniff": "Haushaltszucker in einer Kaffeemühle, einem Mixer oder mit dem Pürierstab im hohen Becher zu Staub mahlen. Für den Vorrat etwa 3 Prozent Speisestärke untermischen (gut 1 TL auf 100 g), dann klumpt er nicht.",
+   "schritte": [
+    "100 g Zucker in die saubere, trockene Kaffeemühle oder den Mixbecher geben.",
+    "Öffnung mit einem Küchentuch abdecken und 30 bis 60 Sekunden mahlen.",
+    "1 Minute warten, bis sich der Zuckerstaub gesetzt hat, dann öffnen.",
+    "Nach Wunsch durch ein feines Sieb streichen; für Vorrat gut 1 TL Stärke untermischen und luftdicht lagern."
+   ],
+   "warum": "Puderzucker ist chemisch derselbe Zucker, nur fein gemahlen. Feiner Zucker zieht leicht Feuchtigkeit aus der Luft und verklebt – die Stärke nimmt diese Feuchtigkeit auf.",
+   "kosten": {
+    "ueblich_eur": 0.36,
+    "kniff_eur": 0.1,
+    "hinweis": "Pro 100 g: Puderzucker aus der Packung gegenüber Haushaltszucker, Discounter-Richtwerte Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Mit dem Standmixer wird er etwas gröber als aus der Kaffeemühle – zum Bestäuben reicht es, für glatten Zuckerguss lieber sieben.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Kaffeemühle vorher gründlich reinigen, sonst schmeckt der Zucker nach Kaffee.",
+   "mythos": null,
+   "bild": "zucker",
+   "quellen": [
+    {
+     "titel": "lecker.de: Puderzucker selber machen",
+     "url": "https://www.lecker.de/wie-kann-man-puderzucker-selber-machen-72616.html"
+    },
+    {
+     "titel": "Utopia: Puderzucker selber machen",
+     "url": "https://utopia.de/ratgeber/puderzucker-selber-machen-einfache-anleitung-fuer-feinen-zucker/"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-paniermehl",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Paniermehl und Croutons aus altem Brot",
+   "ziel": "Trockenes Brot nicht wegwerfen, sondern in Panade, Knusperstreusel oder Croutons verwandeln.",
+   "ueblicher_weg": "Paniermehl in der Tüte kaufen und das alte Brot wegwerfen.",
+   "kniff": "Altbackenes Brot ganz trocknen lassen (oder in der Restwärme des Ofens trocknen) und in einem Gefrierbeutel mit einer Flasche zerrollen – fertig ist das Paniermehl. Weiche Würfel in der Pfanne mit Öl werden zu Croutons.",
+   "schritte": [
+    "Brot- oder Brötchenreste ohne Schimmel in Scheiben oder Würfel schneiden.",
+    "2 bis 3 Tage offen liegen lassen oder nach dem Backen im abgeschalteten, noch warmen Ofen trocknen, bis sie ganz hart sind.",
+    "In einen Gefrierbeutel geben und mit einer Flasche zerrollen oder im Mixer mahlen.",
+    "Luftdicht in einem Glas lagern.",
+    "Croutons: frische Würfel in der Pfanne mit etwas Öl, Salz und nach Wunsch Knoblauch bei mittlerer Hitze goldbraun rösten."
+   ],
+   "warum": "Altbacken wird Brot, weil die Stärke wieder kristallisiert – trocken ist es aber nicht verdorben. Völlig getrocknetes Brot zerbröselt leicht und bräunt beim Braten schön, weil kaum noch Wasser drin ist.",
+   "kosten": {
+    "ueblich_eur": 0.89,
+    "kniff_eur": 0.0,
+    "hinweis": "Üblich: eine Tüte Paniermehl (Richtwert Nov 2026). Kniff: aus Resten, die sonst im Müll landen."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Nur vollständig getrocknetes Brot lässt sich lagern; halbtrockene Brösel können schimmeln.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Brot mit Schimmel komplett entsorgen – nicht abschneiden und nicht zu Bröseln verarbeiten. Schimmel kann unsichtbar das ganze Brot durchziehen.",
+   "mythos": "„Brot im Kühlschrank bleibt länger frisch“ – Kälte beschleunigt das Altbackenwerden eher. Zum Aufheben besser einfrieren.",
+   "bild": "krumen",
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale: Brot und Brötchen – Haltbarkeit und Lagerung",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/brot-und-broetchen-haltbarkeit-und-lagerung-58910"
+    },
+    {
+     "titel": "ZDFheute: Brot frisch halten",
+     "url": "https://www.zdfheute.de/ratgeber/brot-frisch-halten-lagern-brotkasten-roggen-vollkorn-sauerteig-100.html"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-kondensmilch",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Gezuckerte Kondensmilch selbst einkochen",
+   "ziel": "Für Eis, Karamell oder Kaffee, wenn keine Dose da ist.",
+   "ueblicher_weg": "Eine Dose oder Tube gezuckerte Kondensmilch kaufen.",
+   "kniff": "Milch und Zucker offen und langsam einkochen, bis etwa die Hälfte verdampft ist. Grober Richtwert: 500 ml Vollmilch mit 150 g Zucker ergeben etwa 250 ml dickliche, süße Milch.",
+   "schritte": [
+    "500 ml Vollmilch und 150 g Zucker in einem breiten Topf verrühren.",
+    "Unter Rühren einmal aufkochen, dann bei kleiner Hitze offen sanft köcheln lassen.",
+    "Alle paar Minuten rühren und den Boden abkratzen; die Haut, die sich bildet, einrühren.",
+    "Nach etwa 40 bis 60 Minuten ist die Menge ungefähr halbiert und leicht cremig.",
+    "Abkühlen lassen – sie wird beim Abkühlen dicker. Im Kühlschrank geschlossen einige Tage haltbar."
+   ],
+   "warum": "Beim Köcheln verdampft Wasser, Zucker und Milchbestandteile bleiben zurück. So entsteht dieselbe Grundidee wie bei der Dose: wenig Wasser, viel gelöster Zucker. Je länger man kocht, desto dicker und karamelliger wird es.",
+   "kosten": {
+    "ueblich_eur": 2.75,
+    "kniff_eur": 0.7,
+    "hinweis": "Üblich: Markendose 400 g laut Händlerpreisen 2026 (Eigenmarken günstiger). Kniff: rund 250 ml aus 500 ml Milch und 150 g Zucker, ohne Energiekosten."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 50
+   },
+   "kaufen": [],
+   "grenzen": "Mengen und Zeit sind Richtwerte – eine einheitliche geprüfte Angabe gibt es nicht. Selbst gekocht wird sie meist etwas dünner und heller als aus der Dose. Dauert lange; lohnt sich nur, wenn sonst ein Weg nötig wäre.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Milch kocht leicht über und brennt an – breiter Topf, kleine Hitze, dabeibleiben.",
+   "mythos": null,
+   "bild": "dose",
+   "quellen": [
+    {
+     "titel": "REWE Lexikon: Kondensmilch",
+     "url": "https://www.rewe.de/lexikon/kondensmilch/"
+    },
+    {
+     "titel": "Utopia: Homemade sweetened condensed milk",
+     "url": "https://utopia.org/guide/homemade-sweetened-condensed-milk"
+    },
+    {
+     "titel": "Wikipedia: Kondensmilch",
+     "url": "https://de.wikipedia.org/wiki/Kondensmilch"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-butter-schuetteln",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Schlagsahne und Butter im Schraubglas schütteln",
+   "ziel": "Ohne Mixer Sahne steif bekommen – und wer weiterschüttelt, hat Butter und Buttermilch.",
+   "ueblicher_weg": "Mit dem Handrührgerät schlagen oder Butter kaufen.",
+   "kniff": "Kalte Sahne in ein Schraubglas, höchstens halb voll, fest zudrehen und schütteln. Nach wenigen Minuten ist sie steif (stoppen für Schlagsahne). Wer weitermacht, spürt nach 10 bis 20 Minuten einen plötzlichen Ruck: Die Butter klumpt, die Buttermilch trennt sich ab.",
+   "schritte": [
+    "200 bis 250 ml kühlschrankkalte Sahne (mindestens 30 Prozent Fett) in ein großes Schraubglas geben – höchstens zur Hälfte füllen.",
+    "Deckel fest zudrehen und kräftig schütteln.",
+    "Schlagsahne: Wenn man die Sahne nicht mehr schwappen hört (meist nach 2 bis 4 Minuten), aufhören.",
+    "Butter: weiterschütteln, bis sich ein gelblicher Klumpen und dünne Flüssigkeit trennen.",
+    "Buttermilch abgießen (trinkbar), Butter unter kaltem Wasser kneten, bis das Wasser klar bleibt, nach Wunsch salzen."
+   ],
+   "warum": "Beim Schütteln stoßen die Fettkügelchen aneinander und verlieren ihre schützende Hülle. Erst halten sie Luftbläschen fest (Schlagsahne), dann verkleben sie miteinander zu einem Fettklumpen – das ist Butter. Was übrig bleibt, ist Buttermilch. Ausspülen entfernt Milchreste, die Butter sonst schnell sauer werden lassen.",
+   "kosten": {
+    "ueblich_eur": 0.38,
+    "kniff_eur": 1.3,
+    "hinweis": "Pro etwa 80 g Butter: gekaufte Butter (Eigenmarke 250 g um 1,19 Euro, Frühjahr 2026) ist günstiger als 250 ml Sahne. Der Kniff spart also kein Geld – er hilft, wenn Butter fehlt oder kein Mixer da ist, und ist ein schönes Experiment mit Kindern."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Selbst gemachte Butter hält im Kühlschrank nur 1 bis 3 Wochen. Pflanzliche Sahne-Ersatzprodukte funktionieren oft nicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Deckel muss dicht schließen; Glas nicht mit nassen Händen schütteln.",
+   "mythos": "„Butter selber machen spart Geld“ – meist nicht, laut Öko-Test.",
+   "bild": "glas",
+   "quellen": [
+    {
+     "titel": "Öko-Test: Butter selber machen – lässt sich so Geld sparen?",
+     "url": "https://www.oekotest.de/essen-trinken/butter-selber-machen-lasst-sich-so-geld-sparen_13662_1.html"
+    },
+    {
+     "titel": "Technisches Museum Wien: Experiment Alles in Butter",
+     "url": "https://www.technischesmuseum.at/jart/prj3/tmw/data/uploads/Experimente/Kueche/Alles%20in%20Butter.pdf"
+    },
+    {
+     "titel": "REWE: Selbst gemachte Butter (Haltbarkeit)",
+     "url": "https://www.rewe.de/rezepte/selbst-gemachte-butter/"
+    },
+    {
+     "titel": "Butterpreis 2026 (Lebensmittelpraxis)",
+     "url": "https://lebensmittelpraxis.de/handel-aktuell/47929-preise-steigen-butter-kostet-wieder-1-19-euro.html"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-labneh",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Frischkäse aus Joghurt (Labneh)",
+   "ziel": "Einen cremigen, streichfesten Frischkäse aus einem Becher Joghurt.",
+   "ueblicher_weg": "Frischkäse oder Labneh kaufen.",
+   "kniff": "Joghurt mit einer Prise Salz in ein Tuch (oder einen Kaffeefilter) im Sieb geben und über Nacht im Kühlschrank abtropfen lassen. Die Molke läuft ab, zurück bleibt ein dichter Frischkäse.",
+   "schritte": [
+    "500 g Naturjoghurt (Vollmilch) mit einer halben TL Salz verrühren.",
+    "Ein Sieb mit einem sauberen, dünnen Küchentuch oder einem großen Kaffeefilter auslegen und über eine Schüssel hängen.",
+    "Joghurt hineingeben, Tuch locker darüberschlagen.",
+    "Im Kühlschrank 12 bis 24 Stunden abtropfen lassen – je länger, desto fester.",
+    "Mit Olivenöl, Kräutern oder Gewürzen anrichten. Die Molke kann in Teig oder Smoothies."
+   ],
+   "warum": "Joghurt ist eingedickte Milch, in deren Eiweißnetz viel Wasser (Molke) hängt. Die Schwerkraft zieht die Molke durch das Tuch, das Eiweiß bleibt zurück. Das Salz zieht zusätzlich Wasser und würzt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.99,
+    "hinweis": "500 g Joghurt ergeben etwa 200 g Labneh (Richtwert Nov 2026). Preislich ähnlich wie einfacher Frischkäse – der Vorteil: keine Zusatzstoffe, und es klappt mit dem, was da ist."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Braucht eine Nacht Wartezeit. Hält etwa 5 Tage im Kühlschrank.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Immer im Kühlschrank abtropfen lassen, nicht bei Raumtemperatur. Sieb nicht in der Molke stehen lassen.",
+   "mythos": null,
+   "bild": "kaese",
+   "quellen": [
+    {
+     "titel": "SRF: Labneh",
+     "url": "https://www.srf.ch/radio-srf-1/kochen/rezepte/labneh"
+    },
+    {
+     "titel": "Cook's Illustrated: How to turn yogurt into labneh",
+     "url": "https://www.cooksillustrated.com/how_tos/14185-how-to-turn-yogurt-into-labneh"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-paneer",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Frischkäse aus Milch und Zitrone (Paneer)",
+   "ziel": "Bratfesten Käse für Curry oder Pfanne in 30 Minuten aus Milch und Säure.",
+   "ueblicher_weg": "Paneer oder Grillkäse im Spezialgeschäft suchen.",
+   "kniff": "Vollmilch aufkochen, vom Herd nehmen, Zitronensaft oder Essig einrühren – nach 1 bis 2 Minuten flockt sie aus. Die Flocken in einem Tuch abtropfen lassen und beschwert pressen. Kein Lab nötig.",
+   "schritte": [
+    "1 Liter Vollmilch unter Rühren aufkochen und vom Herd nehmen.",
+    "Etwa 3 EL Zitronensaft oder Essig einrühren; flockt sie nicht deutlich, noch 1 EL nachgeben.",
+    "Wenn sich weiße Flocken und gelbliche, klare Molke getrennt haben, durch ein Sieb mit Tuch abgießen.",
+    "Kurz mit kaltem Wasser abspülen (gegen den Säuregeschmack), Tuch zusammendrehen.",
+    "Zwischen zwei Brettern mit einem schweren Topf 20 bis 30 Minuten pressen, dann in Würfel schneiden."
+   ],
+   "warum": "Säure und Hitze lassen das Milcheiweiß Kasein ausfallen – die Eiweißteilchen verlieren ihre Ladung und klumpen. Weil der Käse nicht gereift ist und kein Lab enthält, schmilzt er beim Braten nicht, sondern bräunt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.4,
+    "hinweis": "1 Liter Vollmilch plus Zitrone, Richtwert Nov 2026. Die Ausbeute hängt von der Milch ab; eine geprüfte Zahl liegt nicht vor."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 35
+   },
+   "kaufen": [],
+   "grenzen": "H-Milch und stark erhitzte Milch flocken schlechter. Ohne Pressen wird es krümeliger Hüttenkäse – auch lecker.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Heiße Milch spritzt beim Abgießen – langsam gießen. Im Kühlschrank lagern und innerhalb einer Woche essen.",
+   "mythos": null,
+   "bild": "kaese",
+   "quellen": [
+    {
+     "titel": "Küchengötter: Paneer selber machen",
+     "url": "https://www.kuechengoetter.de/rezepte/download/Paneer-selber-machen-97725.pdf"
+    },
+    {
+     "titel": "Utopia: Labfreier Paneer",
+     "url": "https://utopia.de/ratgeber/kaese-selber-machen-ein-rezept-fuer-labfreien-paneer_79791/"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-karamell",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Karamellsoße aus Zucker, Sahne und Butter",
+   "ziel": "Eine glänzende Karamellsoße für Eis, Popcorn oder Waffeln in 10 Minuten.",
+   "ueblicher_weg": "Eine Flasche Karamellsirup oder ein Glas Karamellcreme kaufen.",
+   "kniff": "Zucker allein trocken schmelzen lassen, bis er bernsteinfarben ist, dann vom Herd nehmen und warme Sahne in kleinen Schüssen einrühren. Butter und eine Prise Salz machen sie rund. Rühren erst, wenn der Zucker flüssig ist – vorher bilden sich Klumpen.",
+   "schritte": [
+    "100 g Zucker gleichmäßig in einen Topf mit hellem Boden streuen (dann sieht man die Farbe).",
+    "Bei mittlerer Hitze schmelzen lassen, nur den Topf schwenken, nicht rühren.",
+    "Sobald alles flüssig und hell bernsteinfarben ist: Topf vom Herd.",
+    "100 ml angewärmte Sahne vorsichtig in kleinen Portionen einrühren – es zischt und dampft stark.",
+    "20 g Butter und eine Prise Salz einrühren. Abgekühlt wird die Soße dicker; im Kühlschrank etwa eine Woche haltbar."
+   ],
+   "warum": "Weißer Zucker beginnt um 160 bis 170 °C zu bräunen. Dabei zerfällt er in Hunderte neue Aromastoffe – süß, bitter, nussig. Sahne kühlt die heiße Masse ab und bringt Wasser hinein, so wird aus hartem Karamell eine Soße. Karamell selbst entsteht aus Zucker allein; erst mit Fett und Milch wird daraus die cremige Soße (oder fester Toffee).",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.75,
+    "hinweis": "100 g Zucker, 100 ml Sahne, 20 g Butter – Discounter-Richtwerte Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Wird der Zucker zu dunkel, schmeckt er bitter – dann neu anfangen. Kalte Sahne lässt den Zucker hart werden; dann bei kleiner Hitze rühren, bis er sich wieder löst.",
+   "gefahr": "hoch",
+   "sicherheitshinweis": "Geschmolzener Zucker wird über 180 °C heiß und klebt auf der Haut – schwere Verbrennungen. Nicht probieren, Kinder fernhalten, Arme bedecken, Topf beim Ablöschen vom Herd nehmen und mit langem Löffel rühren.",
+   "mythos": null,
+   "bild": "karamell",
+   "quellen": [
+    {
+     "titel": "lecker.de: Karamellisieren – Zauberei mit Zucker",
+     "url": "https://www.lecker.de/karamellisieren-zauberei-mit-zucker-49634.html"
+    },
+    {
+     "titel": "Öko-Test: Karamell ohne Klumpen",
+     "url": "https://www.oekotest.de/essen-trinken/Karamell-selber-machen-So-gelingt-Karamell-ohne-Klumpen_12150_1.html"
+    },
+    {
+     "titel": "Zwilling Magazin: Zucker karamellisieren",
+     "url": "https://www.zwilling.com/de/magazin/cook-and-create/how-to-caramelize.html"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-dulce-de-leche",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Milchkaramell aus Kondensmilch – die sichere Art",
+   "ziel": "Streichfähiges Milchkaramell (Dulce de leche) für Waffeln, Toast und Eis – ohne Explosionsgefahr.",
+   "ueblicher_weg": "Ein Glas Milchkaramell kaufen – oder der bekannte, aber riskante Trick: die geschlossene Dose stundenlang im Wasser kochen.",
+   "kniff": "Die Kondensmilch offen erhitzen statt in der geschlossenen Dose: in eine ofenfeste Form füllen, mit Alufolie abdecken und im Wasserbad im Ofen langsam bräunen lassen. Kein Druck, keine Dose, die platzen kann.",
+   "schritte": [
+    "Eine Dose gezuckerte Kondensmilch (etwa 400 g) in eine ofenfeste Form gießen, eine Prise Salz einrühren, mit Alufolie abdecken.",
+    "Die Form in eine größere Auflaufform stellen und heißes Wasser bis zur halben Höhe angießen.",
+    "Im Ofen bei rund 200 °C etwa 1 bis 1,5 Stunden garen, alle 20 Minuten umrühren und Wasser nachgießen.",
+    "Wenn die Masse karamellbraun ist, herausnehmen und glatt rühren (Klümpchen verschwinden beim Rühren).",
+    "Abgekühlt in ein sauberes Glas füllen, im Kühlschrank lagern."
+   ],
+   "warum": "Beim langen, sanften Erhitzen reagieren Milchzucker und Milcheiweiß miteinander (Maillard-Reaktion) – daher Farbe und Karamellgeschmack. Das Wasserbad hält die Temperatur gleichmäßig, damit nichts anbrennt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 2.75,
+    "hinweis": "Eine Markendose gezuckerte Kondensmilch 400 g laut Händlerpreisen 2026, Eigenmarken günstiger. Fertiges Milchkaramell im Glas ist je nach Marke oft teurer."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 90
+   },
+   "kaufen": [
+    {
+     "was": "Gezuckerte Kondensmilch",
+     "wo": "Supermarkt, Backregal oder Kaffeeregal",
+     "link": "https://duckduckgo.com/?q=gezuckerte+Kondensmilch+Dose"
+    }
+   ],
+   "grenzen": "Dauert lange und braucht den Ofen. Zeiten sind Richtwerte, je nach Form und Ofen unterschiedlich – lieber öfter nachsehen.",
+   "gefahr": "mittel",
+   "sicherheitshinweis": "Geschlossene Dosen nicht kochen: Stiftung Warentest nennt ein Explosionsrisiko, besonders wenn das Wasser verdampft und die Dose freiliegt. Wer es trotzdem tut, muss die Dose immer ganz unter Wasser halten, dabeibleiben und sie erst völlig abgekühlt öffnen.",
+   "mythos": "„Die Dose im Topf ist die einfachste Methode“ – sie ist bequem, aber die einzige mit echtem Unfallrisiko.",
+   "bild": "dose",
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Gut essen – offenes Einkochen statt Dose",
+     "url": "https://www.test.de/Gut-essen-mit-der-Stiftung-Warentest-Reisbaellchen-mit-Pflaumen-5231630-0/"
+    },
+    {
+     "titel": "America's Test Kitchen: Two ways to make dulce de leche",
+     "url": "https://www.americastestkitchen.com/articles/3904-two-ways-to-make-dulce-de-leche"
+    },
+    {
+     "titel": "Bake to the roots: Dose ganz bedeckt, nicht warm öffnen",
+     "url": "https://baketotheroots.de/dulce-de-leche-milchkaramell-aus-der-dose"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-kakao-mix",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Kakao-Mix und Schokosoße aus Backkakao",
+   "ziel": "Heiße Schokolade und Schokosoße ohne fertiges Instantpulver.",
+   "ueblicher_weg": "Kakao-Instantpulver oder Schokosoße in der Flasche kaufen.",
+   "kniff": "Fertiges Kakaopulver ist meist vor allem Zucker. Selbst gemischt: 2 Teile Zucker, 1 Teil ungesüßter Backkakao, eine Prise Salz. Der Trick gegen Klumpen: erst mit einem Schluck Milch zu einer glatten Paste rühren, dann auffüllen.",
+   "schritte": [
+    "Vorrat: 200 g Zucker (oder Puderzucker, löst sich schneller), 100 g Backkakao und eine Prise Salz in einem Schraubglas mischen und schütteln.",
+    "Pro Tasse 2 bis 3 TL Mix mit 2 EL Milch zu einer glatten Paste verrühren.",
+    "Mit heißer Milch auffüllen und umrühren.",
+    "Schokosoße: 2 EL Kakao, 3 EL Zucker und 4 EL Wasser oder Milch unter Rühren eine Minute köcheln, ein Stück Butter einrühren."
+   ],
+   "warum": "Kakaopulver enthält Fett und viel feines Pulver, das Wasser schlecht annimmt – darum schwimmt es oben und klumpt. Als Paste wird jedes Körnchen zuerst benetzt. Kurzes Kochen löst die Stärke im Kakao und macht die Soße dicker; Salz verstärkt den Schokogeschmack.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.08,
+    "hinweis": "Mix-Anteil pro Tasse ohne Milch, Discounter-Richtwerte Nov 2026. Fertigpulver-Preise je nach Marke sehr unterschiedlich."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 3
+   },
+   "kaufen": [
+    {
+     "was": "Backkakao, ungesüßt",
+     "wo": "Supermarkt, Backregal",
+     "link": "https://duckduckgo.com/?q=Backkakao+unges%C3%BC%C3%9Ft"
+    }
+   ],
+   "grenzen": "Wird nicht ganz so schnell löslich wie Instantpulver, das extra behandelt ist – die Paste gleicht das aus.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": null,
+   "bild": "kakao",
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-sirup-limo",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Zuckersirup als Basis für Limo und Eistee",
+   "ziel": "Mit einem Glas Sirup im Kühlschrank in einer Minute Zitronenlimo, Eistee oder Kaffee-Getränke mischen.",
+   "ueblicher_weg": "Limonade, Eistee oder Sirupflaschen kaufen.",
+   "kniff": "Zucker und Wasser im Verhältnis 1:1 kurz aufkochen, bis der Zucker gelöst ist – fertig ist Läuterzucker. Flüssiger Zucker löst sich sofort, auch in kalten Getränken, wo Kristallzucker am Boden liegen bleibt.",
+   "schritte": [
+    "200 g Zucker und 200 ml Wasser aufkochen, bis die Flüssigkeit klar ist. Abkühlen lassen, in ein sauberes Glas füllen, kühl lagern.",
+    "Zitronenlimo: Saft einer Zitrone, 2 bis 3 EL Sirup, Eiswürfel, mit etwa 300 ml Sprudelwasser auffüllen.",
+    "Eistee: 2 Teebeutel mit 500 ml sprudelnd kochendem Wasser aufgießen, ziehen lassen, herausnehmen und abkühlen lassen.",
+    "Den kalten Tee mit Zitrone, Sirup nach Geschmack und Eis mischen."
+   ],
+   "warum": "Zucker löst sich in heißem Wasser viel besser als in kaltem. Einmal gelöst, bleibt er gelöst – darum mischt sich Sirup sofort in jedes kalte Getränk. Die Säure der Zitrone balanciert die Süße (süß-sauer schmeckt frischer als nur süß).",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.35,
+    "hinweis": "Ein großes Glas Limo (Zitrone, Sirup, Sprudel aus der Leitung oder Flasche), Richtwert Nov 2026."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Selbst gemachte Limo hat genauso viel Zucker, wie man hineingibt – gesünder wird sie nur mit weniger Sirup.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Tee nicht kalt ansetzen: Das BfR rät, besonders Kräuter- und Früchtetee mit sprudelnd kochendem Wasser aufzugießen und erst danach abzukühlen, weil sonst Keime überleben können.",
+   "mythos": null,
+   "bild": "zitrone",
+   "quellen": [
+    {
+     "titel": "BfR: Kräutertees unbedingt mit kochendem Wasser aufgießen",
+     "url": "https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/"
+    },
+    {
+     "titel": "Öko-Test: Cold-Brew-Tee – nicht kalt aufgießen",
+     "url": "https://www.oekotest.de/essen-trinken/Tee-Trend-Cold-Brew-Kraeutertee-nicht-mit-kaltem-Wasser-aufgiessen-_13031_1.html"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-restebruehe",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Gemüsebrühe aus gesammelten Resten",
+   "ziel": "Eine kräftige Brühe aus Schalen und Abschnitten, die sonst im Müll landen.",
+   "ueblicher_weg": "Brühwürfel oder Instantbrühe kaufen.",
+   "kniff": "Einen Gefrierbeutel im Tiefkühlfach als Sammelbeutel nutzen: saubere Möhrenschalen, Zwiebelenden, Lauchgrün, Selleriereste, Kräuterstängel. Ist er voll, alles mit Wasser bedecken und eine Stunde köcheln.",
+   "schritte": [
+    "Saubere Gemüsereste ohne faule Stellen im Gefrierbeutel sammeln und einfrieren.",
+    "Wenn der Beutel voll ist, Inhalt in einen Topf geben, knapp mit Wasser bedecken, ein Lorbeerblatt und ein paar Pfefferkörner dazu.",
+    "Deckel drauf, 45 bis 60 Minuten leise köcheln lassen.",
+    "Durch ein Sieb abgießen, erst jetzt salzen.",
+    "Portionsweise einfrieren, zum Beispiel in Eiswürfelformen oder Schraubgläsern (nicht ganz voll)."
+   ],
+   "warum": "Beim Köcheln gehen Aromastoffe, Zucker und Mineralien aus dem Gemüse ins Wasser. Gerade Schalen und Enden sind sehr aromatisch. Erst am Ende salzen, weil die Brühe beim Einkochen sonst zu salzig werden kann.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Nur Gewürze und Energie – die Reste sind schon bezahlt. Instantbrühe ist ebenfalls günstig; der Gewinn liegt im Geschmack und in weniger Abfall."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 60
+   },
+   "kaufen": [],
+   "grenzen": "Kohl, Brokkoli und viele Zwiebelschalen machen die Brühe streng oder bitter – sparsam damit. Schnell geht sie nicht; sie ist ein Vorrat für später.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Keine grünen oder keimenden Kartoffelschalen verwenden (Solanin), nichts Schimmeliges oder Angefaultes. Brühe nach dem Kochen zügig abkühlen und kalt lagern.",
+   "mythos": null,
+   "bild": "topf",
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-ohne-ei",
+   "rubrik": "selbst_statt_kaufen",
+   "titel": "Backen ohne Ei: erst fragen, was das Ei tut",
+   "ziel": "Kuchen, Muffins oder Pfannkuchen auch ohne Ei hinbekommen.",
+   "ueblicher_weg": "Eier kaufen gehen oder ein fertiges Ei-Ersatzpulver besorgen.",
+   "kniff": "Das Ei hat im Teig einen Job: binden, lockern oder saftig machen. Den passenden Ersatz wählen: Leinsamen-Gel oder Banane zum Binden, etwas mehr Backpulver plus Sprudel zum Lockern, Joghurt oder Apfelmus für Saftigkeit, Kichererbsenwasser für Schaum.",
+   "schritte": [
+    "Binden (1 Ei): 1 EL gemahlene Leinsamen mit 3 EL Wasser verrühren, 10 Minuten quellen lassen.",
+    "Binden und süßen: eine halbe zerdrückte, reife Banane oder 3 bis 4 EL Apfelmus pro Ei.",
+    "Lockern: einen halben TL Backpulver mehr und 2 bis 3 EL Sprudelwasser pro fehlendem Ei.",
+    "Saftig: 3 bis 4 EL Joghurt oder Pflanzenjoghurt pro Ei.",
+    "Schaum: Das Wasser aus einer Dose Kichererbsen (Aquafaba) lässt sich wie Eiweiß steif schlagen; die Mengenangaben schwanken, als Richtwert etwa 3 EL für ein Eiweiß."
+   ],
+   "warum": "Eiweiß gerinnt beim Backen und hält den Teig zusammen, Eigelb emulgiert Fett und Wasser. Leinsamen bilden einen Schleim, der ebenfalls bindet; Bananen und Apfelmus binden über Pektin und Stärke; Kichererbsenwasser enthält gelöste Eiweiße und Stärke, die Schaum halten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Leinsamen-Ei kostet nur wenige Cent (Richtwert Nov 2026); Eier sind 2026 spürbar teurer geworden."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Leinsamen, geschrotet",
+     "wo": "Supermarkt oder Drogerie, Müsli-Regal",
+     "link": "https://duckduckgo.com/?q=Leinsamen+geschrotet"
+    }
+   ],
+   "grenzen": "Klappt gut, wenn 1 bis 2 Eier ersetzt werden. Rezepte, die fast nur aus Ei bestehen (Biskuit, Baiser mit Ei-Geschmack, Rührei), lassen sich so kaum nachbauen. Banane schmeckt man heraus.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": null,
+   "bild": "ei",
+   "quellen": [
+    {
+     "titel": "Öko-Test: Kuchen und Kekse backen ohne Ei",
+     "url": "https://www.oekotest.de/essen-trinken/kuchen-und-kekse-backen-ohne-ei-so-lasst-sich-ei-ersetzen_600705_1.html"
+    },
+    {
+     "titel": "lecker.de: Ei-Ersatz beim Backen – 12 Alternativen",
+     "url": "https://www.lecker.de/ei-ersatz-beim-backen-12-vegane-alternativen-69804.html"
+    },
+    {
+     "titel": "Verbraucherzentrale: Backzutaten einfach ersetzen",
+     "url": "https://www.verbraucherzentrale.de/node/12366"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-topfdeckel",
+   "rubrik": "alltag",
+   "titel": "Der Topfdeckel-Trick: schneller kochen, weniger Strom",
+   "ziel": "Wasser schneller heiß bekommen und beim Kochen Energie sparen – mit dem, was im Schrank liegt.",
+   "ueblicher_weg": "Ohne Deckel kochen, Eier in einem vollen Topf Wasser, Herdplatte bis zum Schluss voll an.",
+   "kniff": "Deckel drauf – die Verbraucherzentrale NRW nennt bis zu 65 Prozent Ersparnis, Öko-Test rund 40 Prozent im Schnitt. Eier brauchen nur zwei Finger hoch Wasser mit Deckel, sie garen im Dampf. Für Tee und kleine Mengen ist der Wasserkocher sparsamer, für einen großen Topf Nudelwasser bringt er laut Öko-Test kaum etwas.",
+   "schritte": [
+    "Immer einen passenden Deckel auflegen, auch beim Aufkochen.",
+    "Sobald es kocht, auf kleine Stufe zurückschalten – kochendes Wasser wird nicht heißer.",
+    "Eier: etwa 2 cm Wasser zum Kochen bringen, Eier hinein, Deckel drauf, nach gewohnter Zeit (je nach Größe und Härte) abschrecken.",
+    "Tee und kleine Mengen: Wasserkocher nehmen, nur so viel Wasser einfüllen wie gebraucht.",
+    "Beim Elektroherd die Platte einige Minuten vor Ende ausschalten und die Restwärme nutzen."
+   ],
+   "warum": "Ohne Deckel entweicht ständig heißer Dampf, und mit ihm geht viel Energie verloren – dieser Verlust muss nachgeheizt werden. Unter dem Deckel bleibt die Wärme im Topf. Dampf hat bei 100 °C so viel Wärme gespeichert, dass er Eier genauso gut gart wie Wasser.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Keine Anschaffung. Die Ersparnis hängt vom Herd ab; Quellen nennen 30 bis 65 Prozent weniger Energie beim Kochen mit Deckel."
+   },
+   "zeit": {
+    "ueblich_min": 12,
+    "kniff_min": 8
+   },
+   "kaufen": [],
+   "grenzen": "Milch, Nudeln und Reis schäumen mit Deckel leicht über – Deckel dann schräg auflegen. Bei Gas und Induktion fällt die Ersparnis unterschiedlich aus.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Deckel immer vom Körper weg anheben – der Dampf verbrüht schneller als man denkt.",
+   "mythos": "„Mit dem Wasserkocher vorkochen spart beim Nudelwasser immer Strom“ – in einer Öko-Test-Messung war der Verbrauch gleich; der große Gewinn kommt vom Deckel.",
+   "bild": "topf",
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale (Leseprobe Einfach nachhaltig): Deckel bis zu 65 % Ersparnis",
+     "url": "https://shop.verbraucherzentrale.de/media/2b/62/91/1742390659/Leseprobe%20Einfach%20nachhaltig%201A.pdf"
+    },
+    {
+     "titel": "Öko-Test: Kann man mit dem Wasserkocher Energie sparen?",
+     "url": "https://www.oekotest.de/freizeit-technik/kann-man-mit-dem-wasserkocher-energie-sparen_13190_1.html"
+    },
+    {
+     "titel": "Umweltbundesamt: Herd und Kochfelder",
+     "url": "https://www.umweltbundesamt.de/en/herd-kochfelder"
+    },
+    {
+     "titel": "Vattenfall: Eier energiesparend kochen (Test mit wenig Wasser)",
+     "url": "https://www.vattenfall.de/infowelt-energie/energie-sparen/eier-energiesparend-kochen-diese-methode-ist-die-beste"
+    }
+   ],
+   "beleg": "fachquelle",
+   "beste_wahl": true
+  },
+  {
+   "id": "mg-eischnee-gabel",
+   "rubrik": "alltag",
+   "titel": "Eier trennen mit der Flasche, Eischnee ohne Mixer",
+   "ziel": "Eigelb sauber herausholen und Eiweiß steif schlagen, wenn kein Rührgerät da ist.",
+   "ueblicher_weg": "Eiertrenner und Handrührgerät benutzen.",
+   "kniff": "Eier in einen Teller schlagen, eine leere, saubere Plastikflasche leicht zusammendrücken, die Öffnung aufs Eigelb setzen und loslassen – das Eigelb wird angesaugt. Für Eischnee zählt vor allem eine absolut fettfreie Schüssel, eine Prise Salz oder ein paar Tropfen Zitrone und Ausdauer mit dem Schneebesen.",
+   "schritte": [
+    "Eier vorsichtig auf einen flachen Teller schlagen.",
+    "Saubere, trockene Plastikflasche leicht drücken, Öffnung aufs Eigelb setzen, Druck lösen – Eigelb wird angesaugt. Über einer zweiten Schüssel wieder herausdrücken.",
+    "Schüssel und Schneebesen mit etwas Zitronensaft auswischen (entfernt Fettspuren).",
+    "Eiweiß mit einer Prise Salz zuerst langsam, dann schnell schlagen, bis Spitzen stehen bleiben.",
+    "Für festen Schnee am Ende nach und nach Zucker einrieseln lassen."
+   ],
+   "warum": "Beim Schlagen entfalten sich die Eiweiße und legen sich als Netz um Luftbläschen. Schon Spuren von Fett oder Eigelb stören dieses Netz, dann wird der Schnee nicht fest. Säure und Salz helfen den Eiweißen, sich zu vernetzen, und machen den Schaum stabiler.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Kein Gerät nötig."
+   },
+   "zeit": {
+    "ueblich_min": 3,
+    "kniff_min": 8
+   },
+   "kaufen": [],
+   "grenzen": "Von Hand dauert es mehrere Minuten und braucht Kraft; mit der Gabel noch länger. Für große Mengen (Baiser) lohnt ein Rührgerät.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Eischnee aus rohem Eiweiß nur in Gerichten verwenden, die anschließend gebacken werden – roh nicht für Kleinkinder, Schwangere, Ältere und Menschen mit geschwächter Abwehr.",
+   "mythos": "„Eier müssen für Eischnee eiskalt sein“ – kalte Eier lassen sich leichter trennen, zimmerwarmes Eiweiß schlägt sich eher schneller auf. Belegt ist vor allem: kein Fett, kein Eigelb.",
+   "bild": "schneebesen",
+   "quellen": [
+    {
+     "titel": "lecker.de: Eischnee schlagen – Schritt für Schritt",
+     "url": "https://www.lecker.de/eischnee-schlagen-so-gehts-schritt-fuer-schritt-49558.html"
+    },
+    {
+     "titel": "REWE: Eischnee – Fluff-Geheimnisse",
+     "url": "https://www.rewe.de/ernaehrung/eischnee"
+    },
+    {
+     "titel": "BfR: Schutz vor Salmonellen",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen/"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-kuehlakku",
+   "rubrik": "alltag",
+   "titel": "Kühlakku aus Schwamm, Flasche oder Erbsen",
+   "ziel": "Brotdose, Picknick oder eine Beule kühlen, wenn kein Kühlakku im Gefrierfach liegt.",
+   "ueblicher_weg": "Kühlakkus kaufen.",
+   "kniff": "Einen neuen, nassen Spülschwamm leicht auswringen, in einen Gefrierbeutel stecken und mindestens 12 Stunden einfrieren. Beim Auftauen saugt er sein Schmelzwasser teilweise selbst wieder auf, der Beutel hält den Rest. Noch einfacher: eine Plastikflasche mit Wasser (nicht ganz voll) einfrieren – später ist sie kaltes Trinkwasser.",
+   "schritte": [
+    "Neuen Spülschwamm nass machen und leicht auswringen.",
+    "In einen Gefrierbeutel geben, Luft herausdrücken, gut verschließen.",
+    "Mindestens 12 Stunden einfrieren. Er bleibt nach dem Gefrieren biegsamer als Eis.",
+    "Alternative: Plastikflasche zu drei Vierteln mit Leitungswasser füllen und einfrieren.",
+    "Für eine Beule: eine Packung Tiefkühlerbsen in ein dünnes Tuch wickeln – passt sich jeder Form an."
+   ],
+   "warum": "Gefrorenes Wasser nimmt beim Schmelzen viel Wärme auf, ohne selbst wärmer als 0 °C zu werden – das ist der eigentliche Kühleffekt. Ob das Wasser in einem Gel, einem Schwamm oder einer Flasche steckt, spielt dafür kaum eine Rolle.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Ein Schwamm und ein Gefrierbeutel, Richtwert. Kühlakkus gibt es ab wenigen Euro."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Hält nicht länger kalt als ein normaler Kühlakku gleicher Größe. Die Flasche darf nicht randvoll sein – Eis dehnt sich aus.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Gefrorenes nie direkt auf die Haut legen, immer ein Tuch dazwischen und höchstens etwa 15 bis 20 Minuten am Stück. Einen gebrauchten Spülschwamm nicht nehmen (Keime), und den Beutel nicht an Lebensmittel lecken lassen.",
+   "mythos": null,
+   "bild": "schwamm",
+   "quellen": [
+    {
+     "titel": "familie.de: Spülschwamm als Kühlakku",
+     "url": "https://www.familie.de/familienleben/warum-ihr-euren-spuelschwamm-im-sommer-einfrieren-solltet--01KZ88NDN29K1Y1RTSX17FAYS8"
+    },
+    {
+     "titel": "Utopia: Kühlpad selber machen",
+     "url": "https://utopia.de/ratgeber/kuehlpad-selber-machen-so-gehts-ohne-schaedliche-gele_384628/"
+    }
+   ],
+   "beleg": "ratgeber",
+   "beste_wahl": false
+  },
+  {
+   "id": "mg-ohne-geraet",
+   "rubrik": "alltag",
+   "titel": "Küche ohne Spezialgerät: was stattdessen geht",
+   "ziel": "Fehlendes Werkzeug mit Dingen ersetzen, die in jeder Küche liegen – Überblick zum Werkzeug-Verzeichnis.",
+   "ueblicher_weg": "Für jede Aufgabe ein eigenes Gerät kaufen.",
+   "kniff": "Fast jedes Küchengerät erledigt eine einfache Aufgabe: rollen, ausstechen, schütteln, schlagen, verschließen, sieben. Eine Flasche rollt, ein Glas sticht aus, ein Schraubglas schüttelt Sahne, Dressing und Milchschaum, eine Gabel schlägt, eine Wäscheklammer verschließt, ein Kaffeefilter siebt fein. Die vollständige Liste steht im Werkzeug-Verzeichnis.",
+   "schritte": [
+    "Nudelholz fehlt: glatte, saubere Glasflasche (Etikett ab) – leicht bemehlen.",
+    "Ausstecher fehlt: ein Trinkglas mit dünnem Rand, Rand in Mehl tauchen.",
+    "Milchaufschäumer fehlt: kalte Milch ins Schraubglas (höchstens halb voll), 30 bis 60 Sekunden schütteln, dann ohne Deckel etwa 30 Sekunden in die Mikrowelle – der Schaum wird fester.",
+    "Spritzbeutel fehlt: Gefrierbeutel füllen, eine Ecke knapp abschneiden.",
+    "Tütenclip fehlt: Wäscheklammer, oder Tüte zweimal falten und mit einem Gummiband sichern."
+   ],
+   "warum": "Werkzeug ersetzt nur Kraft, Form oder Dichtheit. Wer weiß, welche dieser drei Eigenschaften gebraucht wird, findet im Haushalt fast immer etwas mit derselben Eigenschaft.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Keine Anschaffung."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Ersatzwerkzeug ist langsamer oder ungenauer. Für Dinge, die man oft macht, lohnt sich das richtige Gerät.",
+   "gefahr": "gering",
+   "sicherheitshinweis": "Keine Flaschen mit Rissen oder unter Kohlensäure-Druck als Nudelholz nehmen. Heiße Flüssigkeiten nicht im geschlossenen Glas schütteln – erst kalt schütteln, dann offen erwärmen.",
+   "mythos": null,
+   "bild": "werkzeug",
+   "quellen": [
+    {
+     "titel": "Utopia: Milch aufschäumen ohne Aufschäumer",
+     "url": "https://utopia.de/ratgeber/milch-aufschaeumen-mit-stabmixer-ohne-aufschaeumer-und-andere-varianten"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false
+  }
+ ],
+ "verzeichnis": {
+  "prinzipien": [
+   {
+    "id": "p-ei-bindet",
+    "regel": "Ei bindet",
+    "kurz": "Eiweiß gerinnt beim Erhitzen und hält alles zusammen.",
+    "warum": "Hitze entfaltet die Eiweiße, sie verknüpfen sich zu einem festen Netz – darum hält ein Pfannkuchen, eine Panade oder ein Kuchen seine Form.",
+    "beispiele": [
+     "Pfannkuchen",
+     "Panade-Kleber",
+     "French Toast",
+     "Kuchen"
+    ],
+    "kniff_ids": [
+     "mg-grundteig",
+     "mg-french-toast",
+     "mg-knusper-nuggets",
+     "mg-ohne-ei"
+    ]
+   },
+   {
+    "id": "p-eigelb-emulgiert",
+    "regel": "Eigelb verbindet Öl und Wasser",
+    "kurz": "Das Lecithin im Eigelb hält Öltröpfchen in Wasser fest.",
+    "warum": "Lecithin-Moleküle haben eine wasserliebende und eine fettliebende Seite und legen sich um jedes Öltröpfchen. So entsteht eine stabile Emulsion statt zwei Schichten.",
+    "beispiele": [
+     "Mayonnaise",
+     "Dressing mit Senf",
+     "Hollandaise"
+    ],
+    "kniff_ids": [
+     "mg-mayo"
+    ]
+   },
+   {
+    "id": "p-saeure-frisch",
+    "regel": "Säure macht frisch",
+    "kurz": "Ein Spritzer Zitrone oder Essig hebt Fettes und Süßes auf.",
+    "warum": "Säure balanciert Fett und Zucker aus und lässt Gerichte leichter schmecken. In Milch lässt sie das Eiweiß gerinnen – nützlich für Buttermilch-Ersatz und Frischkäse.",
+    "beispiele": [
+     "Burgersoße",
+     "Limo",
+     "Buttermilch-Ersatz",
+     "Paneer"
+    ],
+    "kniff_ids": [
+     "mg-burgersosse",
+     "mg-sirup-limo",
+     "mg-buttermilch",
+     "mg-paneer"
+    ]
+   },
+   {
+    "id": "p-natron-saeure",
+    "regel": "Backpulver = Natron + Säure",
+    "kurz": "Base trifft Säure, es entsteht Kohlendioxid, der Teig geht auf.",
+    "warum": "Natron allein braucht eine saure Zutat im Teig (Buttermilch, Joghurt, Zitrone). Backpulver bringt die Säure schon mit, Stärke hält beides trocken.",
+    "beispiele": [
+     "Sodabrot",
+     "Pfannkuchen",
+     "Muffins"
+    ],
+    "kniff_ids": [
+     "mg-backpulver",
+     "mg-soda-brot",
+     "mg-buttermilch"
+    ]
+   },
+   {
+    "id": "p-staerke-dickt",
+    "regel": "Stärke dickt an und macht knusprig",
+    "kurz": "Beim Erhitzen in Flüssigkeit quillt Stärke und bindet; trocken gebraten wird sie zur Kruste.",
+    "warum": "Stärkekörner nehmen in heißer Flüssigkeit Wasser auf und platzen – die Soße wird dick. An einer trockenen Oberfläche bräunt Stärke dagegen und wird knusprig.",
+    "beispiele": [
+     "Soße binden",
+     "Hash Browns",
+     "Ofen-Pommes",
+     "Schokosoße"
+    ],
+    "kniff_ids": [
+     "mg-hash-browns",
+     "mg-ofen-pommes",
+     "mg-kakao-mix"
+    ]
+   },
+   {
+    "id": "p-zucker-karamell",
+    "regel": "Zucker + Hitze = Karamell, + Fett und Milch = Soße",
+    "kurz": "Weißer Zucker bräunt ab etwa 160 bis 170 °C; Sahne und Butter machen daraus Soße oder Toffee.",
+    "warum": "Beim Erhitzen zerfällt Zucker in viele neue Aromastoffe. Mit Milch entsteht zusätzlich die Maillard-Reaktion zwischen Zucker und Eiweiß – das ergibt Milchkaramell.",
+    "beispiele": [
+     "Karamellsoße",
+     "Milchkaramell",
+     "Karamell-Popcorn"
+    ],
+    "kniff_ids": [
+     "mg-karamell",
+     "mg-dulce-de-leche"
+    ]
+   },
+   {
+    "id": "p-wasser-raus",
+    "regel": "Wasser raus = Geschmack und Haltbarkeit rein",
+    "kurz": "Einkochen, Abtropfen und Trocknen konzentrieren.",
+    "warum": "Weniger Wasser heißt: mehr Geschmack pro Löffel, festere Konsistenz und weniger Platz für Keime und Schimmel.",
+    "beispiele": [
+     "Kondensmilch",
+     "Labneh",
+     "Paniermehl"
+    ],
+    "kniff_ids": [
+     "mg-kondensmilch",
+     "mg-labneh",
+     "mg-paniermehl"
+    ]
+   },
+   {
+    "id": "p-trocken-knusprig",
+    "regel": "Trocken ist knusprig",
+    "kurz": "Solange Wasser da ist, bleibt es bei 100 °C – erst danach bräunt es.",
+    "warum": "Verdampfendes Wasser kühlt die Oberfläche. Wer trocken tupft, auswringt, einlagig backt und nicht stapelt, bekommt eine Kruste statt Dampf.",
+    "beispiele": [
+     "Pommes",
+     "Hash Browns",
+     "Waffeln",
+     "Nuggets"
+    ],
+    "kniff_ids": [
+     "mg-ofen-pommes",
+     "mg-hash-browns",
+     "mg-eierwaffeln",
+     "mg-knusper-nuggets"
+    ]
+   },
+   {
+    "id": "p-fett-luft",
+    "regel": "Fett hält Luft – bis es verklebt",
+    "kurz": "Geschlagene Sahne fängt Luft; weiter geschlagen wird Butter daraus.",
+    "warum": "Fettkügelchen legen sich um Luftbläschen und stabilisieren Schaum. Werden sie zu lange bewegt, verkleben sie zu einem Fettklumpen.",
+    "beispiele": [
+     "Schlagsahne",
+     "Butter",
+     "Eis ohne Maschine"
+    ],
+    "kniff_ids": [
+     "mg-butter-schuetteln",
+     "mg-fior-di-latte"
+    ]
+   },
+   {
+    "id": "p-zucker-gefrierpunkt",
+    "regel": "Zucker hält Eis weich",
+    "kurz": "Gelöster Zucker senkt den Gefrierpunkt.",
+    "warum": "Je mehr Zucker gelöst ist, desto mehr Wasser bleibt bei Gefrierfach-Temperatur flüssig. Das Eis bleibt löffelbar und bildet kleinere Kristalle.",
+    "beispiele": [
+     "Fior-di-Latte-Eis",
+     "Frozen Yogurt",
+     "Milchshake"
+    ],
+    "kniff_ids": [
+     "mg-fior-di-latte",
+     "mg-frozen-yogurt",
+     "mg-milchshake"
+    ]
+   },
+   {
+    "id": "p-dampf-deckel",
+    "regel": "Deckel drauf – Dampf arbeitet mit",
+    "kurz": "Ein Deckel hält Wärme und Dampf im Topf.",
+    "warum": "Dampf trägt viel Wärme. Unter dem Deckel gart er Eier, schmilzt Käse auf Pfannenpizza und spart beim Kochen viel Energie.",
+    "beispiele": [
+     "Eier dämpfen",
+     "Pfannenpizza",
+     "Wasser aufkochen"
+    ],
+    "kniff_ids": [
+     "mg-topfdeckel",
+     "mg-pfannenpizza",
+     "mg-french-toast"
+    ]
+   },
+   {
+    "id": "p-balance",
+    "regel": "Fett, Säure, Süße, Salz ausbalancieren",
+    "kurz": "Schmeckt etwas flach, fehlt meist eins davon.",
+    "warum": "Fett trägt Aroma, Säure macht frisch, Süße rundet ab, Salz verstärkt alles. Fast jede Soße und jedes Getränk lässt sich mit diesen vier Reglern einstellen.",
+    "beispiele": [
+     "Burgersoße",
+     "Limo",
+     "Kakao"
+    ],
+    "kniff_ids": [
+     "mg-burgersosse",
+     "mg-sirup-limo",
+     "mg-kakao-mix"
+    ]
+   },
+   {
+    "id": "p-heiss-loesen",
+    "regel": "Heiß lösen, kalt genießen",
+    "kurz": "Zucker und Kakao lösen sich warm viel besser.",
+    "warum": "In warmem Wasser bewegen sich die Teilchen schneller, Zucker löst sich rasch. Einmal gelöst, bleibt er auch im kalten Getränk gelöst – darum Sirup statt Kristallzucker.",
+    "beispiele": [
+     "Zuckersirup",
+     "Eistee",
+     "Kakao-Paste"
+    ],
+    "kniff_ids": [
+     "mg-sirup-limo",
+     "mg-kakao-mix"
+    ]
+   },
+   {
+    "id": "p-ruhe-teig",
+    "regel": "Ruhe entspannt den Teig",
+    "kurz": "Ein paar Minuten Pause machen Teig dehnbar.",
+    "warum": "Beim Kneten spannt sich das Klebereiweiß im Mehl. In der Ruhezeit entspannt es sich, der Teig lässt sich dünn ausrollen und schnurrt nicht zurück.",
+    "beispiele": [
+     "Wraps",
+     "Crêpes"
+    ],
+    "kniff_ids": [
+     "mg-tortilla",
+     "mg-grundteig"
+    ]
+   },
+   {
+    "id": "p-salz-zieht",
+    "regel": "Salz zieht Wasser",
+    "kurz": "Salz holt Feuchtigkeit aus Lebensmitteln.",
+    "warum": "Salz zieht über Osmose Wasser aus Zellen. Das hilft beim Abtropfen (Labneh); bei Pommes salzt man deshalb erst nach dem Backen, damit sie trocken bleiben.",
+    "beispiele": [
+     "Labneh",
+     "Pommes nachsalzen",
+     "Brühe zum Schluss salzen"
+    ],
+    "kniff_ids": [
+     "mg-labneh",
+     "mg-ofen-pommes",
+     "mg-restebruehe"
+    ]
+   }
+  ],
+  "ersatz": [
+   {
+    "id": "e-ei",
+    "fehlt": "Ei",
+    "kniff_id": "mg-ohne-ei",
+    "ersatz": [
+     {
+      "nimm": "Leinsamen-Gel",
+      "menge": "1 EL gemahlene Leinsamen + 3 EL Wasser, 10 Min. quellen = 1 Ei",
+      "gut_fuer": "Binden in Kuchen, Muffins, Bratlingen",
+      "hinweis": "Leicht nussig, gut in Vollkorn und Herzhaftem."
+     },
+     {
+      "nimm": "Reife Banane",
+      "menge": "eine halbe zerdrückte Banane = 1 Ei",
+      "gut_fuer": "Süßes: Pfannkuchen, Muffins, Bananenbrot",
+      "hinweis": "Man schmeckt die Banane."
+     },
+     {
+      "nimm": "Apfelmus",
+      "menge": "3 bis 4 EL = 1 Ei",
+      "gut_fuer": "Saftige Kuchen",
+      "hinweis": "Etwas Backpulver extra, wird dichter."
+     },
+     {
+      "nimm": "Joghurt",
+      "menge": "3 bis 4 EL = 1 Ei",
+      "gut_fuer": "Rührkuchen, Muffins",
+      "hinweis": "Macht saftig, bindet schwächer."
+     },
+     {
+      "nimm": "Kichererbsenwasser (Aquafaba)",
+      "menge": "Richtwert etwa 3 EL pro Eiweiß, Angaben schwanken",
+      "gut_fuer": "Eischnee, Baiser, Mayo ohne Ei",
+      "hinweis": "Wird mit dem Rührgerät steif, von Hand sehr mühsam."
+     },
+     {
+      "nimm": "Mehl-Wasser-Brei",
+      "menge": "2 EL Mehl + 3 EL Wasser oder Milch",
+      "gut_fuer": "Panade-Kleber statt Ei",
+      "hinweis": "Haftet etwas schwächer als Ei."
+     }
+    ]
+   },
+   {
+    "id": "e-butter",
+    "fehlt": "Butter",
+    "kniff_id": null,
+    "ersatz": [
+     {
+      "nimm": "Neutrales Öl",
+      "menge": "etwa 80 ml Öl statt 100 g Butter",
+      "gut_fuer": "Rührkuchen, Muffins, Waffeln, Braten",
+      "hinweis": "Butter enthält rund ein Fünftel Wasser, deshalb weniger Öl. Kein Buttergeschmack; für Mürbeteig ungeeignet."
+     },
+     {
+      "nimm": "Margarine",
+      "menge": "1:1",
+      "gut_fuer": "Backen und Braten",
+      "hinweis": "Je nach Sorte unterschiedlicher Wasseranteil."
+     },
+     {
+      "nimm": "Butter aus Sahne schütteln",
+      "menge": "250 ml Sahne ergeben etwa 80 g Butter",
+      "gut_fuer": "Aufs Brot, zum Backen",
+      "hinweis": "Lohnt sich nur, wenn Sahne da ist und Butter fehlt."
+     },
+     {
+      "nimm": "Frischkäse oder Quark",
+      "menge": "nach Gefühl",
+      "gut_fuer": "Als Brotaufstrich",
+      "hinweis": "Nicht zum Braten."
+     }
+    ]
+   },
+   {
+    "id": "e-sahne",
+    "fehlt": "Sahne (zum Kochen)",
+    "kniff_id": null,
+    "ersatz": [
+     {
+      "nimm": "Milch + Butter",
+      "menge": "200 ml Milch + 1 bis 2 EL Butter, nach Wunsch 1 TL Stärke",
+      "gut_fuer": "Soßen, Suppen, Gratin",
+      "hinweis": "Lässt sich nicht steif schlagen."
+     },
+     {
+      "nimm": "Frischkäse + Milch",
+      "menge": "2 EL Frischkäse mit etwas Milch glatt rühren",
+      "gut_fuer": "Nudelsoße, Suppe",
+      "hinweis": "Nicht stark kochen, sonst flockt es."
+     },
+     {
+      "nimm": "Schmand oder Crème fraîche",
+      "menge": "mit etwas Wasser verdünnen",
+      "gut_fuer": "Soßen",
+      "hinweis": "Crème fraîche verträgt Kochen gut, Joghurt flockt."
+     },
+     {
+      "nimm": "Kokosmilch (Dose)",
+      "menge": "1:1",
+      "gut_fuer": "Curry, Suppen, Desserts",
+      "hinweis": "Schmeckt nach Kokos; das feste Fett einer gekühlten Dose lässt sich aufschlagen."
+     }
+    ]
+   },
+   {
+    "id": "e-backpulver",
+    "fehlt": "Backpulver",
+    "kniff_id": "mg-backpulver",
+    "ersatz": [
+     {
+      "nimm": "Natron + saure Zutat",
+      "menge": "etwa 1 TL Natron (5 g) für 500 g Mehl + Buttermilch, Joghurt oder 1 bis 2 EL Zitronensaft",
+      "gut_fuer": "Kuchen, Pfannkuchen, Sodabrot",
+      "hinweis": "Teig sofort backen; ohne Säure schmeckt es seifig."
+     },
+     {
+      "nimm": "Vorratsmischung",
+      "menge": "1 Teil Natron, 2 Teile Weinstein, 1 Teil Stärke; etwa 15 g für 500 g Mehl",
+      "gut_fuer": "Alles, wofür man Backpulver nimmt",
+      "hinweis": "Trocken lagern."
+     },
+     {
+      "nimm": "Eischnee + Sprudelwasser",
+      "menge": "Eiweiß steif unterheben, einen Teil der Flüssigkeit durch Sprudel ersetzen",
+      "gut_fuer": "Waffeln, Pfannkuchen",
+      "hinweis": "Lockert schwächer, reicht nicht für schwere Rührkuchen."
+     }
+    ]
+   },
+   {
+    "id": "e-hefe",
+    "fehlt": "Hefe",
+    "kniff_id": "mg-soda-brot",
+    "ersatz": [
+     {
+      "nimm": "Natron + Buttermilch (Sodabrot)",
+      "menge": "500 g Mehl, 1 TL Natron, 1 TL Salz, etwa 400 ml Buttermilch",
+      "gut_fuer": "Brot ohne Gehzeit",
+      "hinweis": "Dichtere, kuchenartige Krume."
+     },
+     {
+      "nimm": "Joghurt- oder Quark-Teig mit Backpulver",
+      "menge": "Mehl, Joghurt oder Quark, etwas Öl, Backpulver",
+      "gut_fuer": "Pizza, Fladen, Brötchen",
+      "hinweis": "Kein Hefe-Aroma, kein luftiger Rand."
+     },
+     {
+      "nimm": "Teig ganz ohne Trieb",
+      "menge": "Mehl, Wasser, Öl, Salz",
+      "gut_fuer": "Wraps, Fladen, dünne Pizza",
+      "hinweis": "Bleibt flach – genau richtig für Wraps."
+     }
+    ]
+   },
+   {
+    "id": "e-staerke",
+    "fehlt": "Speisestärke",
+    "kniff_id": null,
+    "ersatz": [
+     {
+      "nimm": "Mehl",
+      "menge": "etwa die doppelte Menge",
+      "gut_fuer": "Soßen binden",
+      "hinweis": "Mit kaltem Wasser anrühren und 2 bis 3 Minuten mitkochen, sonst schmeckt es mehlig."
+     },
+     {
+      "nimm": "Mehlbutter",
+      "menge": "gleiche Teile Butter und Mehl verkneten, flockenweise einrühren",
+      "gut_fuer": "Soßen, Suppen",
+      "hinweis": "Klumpt nicht, weil die Butter das Mehl trennt."
+     },
+     {
+      "nimm": "Rohe Kartoffel",
+      "menge": "fein gerieben in die Suppe",
+      "gut_fuer": "Suppen, Eintöpfe",
+      "hinweis": "Einige Minuten mitkochen."
+     },
+     {
+      "nimm": "Zarte Haferflocken",
+      "menge": "1 bis 2 EL",
+      "gut_fuer": "Suppen, Bratlinge",
+      "hinweis": "Macht leicht körnig."
+     }
+    ]
+   },
+   {
+    "id": "e-bruehe",
+    "fehlt": "Brühe",
+    "kniff_id": "mg-restebruehe",
+    "ersatz": [
+     {
+      "nimm": "Restebrühe aus dem Tiefkühlfach",
+      "menge": "1:1",
+      "gut_fuer": "Suppen, Risotto, Soßen",
+      "hinweis": "Erst am Ende salzen."
+     },
+     {
+      "nimm": "Wasser + Sojasauce + Tomatenmark",
+      "menge": "500 ml Wasser, 1 bis 2 TL Sojasauce, 1 TL Tomatenmark, ein Stück Butter",
+      "gut_fuer": "Soßen, Pfannengerichte",
+      "hinweis": "Herzhaft, aber kein Ersatz für eine kräftige Suppe."
+     },
+     {
+      "nimm": "Kochwasser von Gemüse",
+      "menge": "1:1",
+      "gut_fuer": "Soßen, Suppen",
+      "hinweis": "Salzen nach Geschmack."
+     },
+     {
+      "nimm": "Angeröstete Zwiebel + Kräuter + Salz",
+      "menge": "Zwiebel kräftig anbraten, mit Wasser ablöschen",
+      "gut_fuer": "Suppenbasis",
+      "hinweis": "Das Rösten bringt den Geschmack."
+     }
+    ]
+   },
+   {
+    "id": "e-buttermilch",
+    "fehlt": "Buttermilch",
+    "kniff_id": "mg-buttermilch",
+    "ersatz": [
+     {
+      "nimm": "Milch + Zitronensaft oder Essig",
+      "menge": "250 ml Milch + 1 EL, 10 Min. stehen lassen",
+      "gut_fuer": "Backen, Pfannkuchen, Sodabrot",
+      "hinweis": "Sofort verwenden."
+     },
+     {
+      "nimm": "Joghurt + Wasser",
+      "menge": "Joghurt mit etwas Wasser oder Milch glatt rühren",
+      "gut_fuer": "Backen, Dressing",
+      "hinweis": "Etwas dicker als Buttermilch."
+     }
+    ]
+   },
+   {
+    "id": "e-puderzucker",
+    "fehlt": "Puderzucker",
+    "kniff_id": "mg-puderzucker",
+    "ersatz": [
+     {
+      "nimm": "Zucker, fein gemahlen",
+      "menge": "1:1, für Vorrat etwa 3 % Stärke",
+      "gut_fuer": "Bestäuben, Zuckerguss",
+      "hinweis": "Kaffeemühle mahlt feiner als der Mixer."
+     }
+    ]
+   },
+   {
+    "id": "e-paniermehl",
+    "fehlt": "Paniermehl",
+    "kniff_id": "mg-paniermehl",
+    "ersatz": [
+     {
+      "nimm": "Altes Brot, getrocknet und zerrollt",
+      "menge": "1:1",
+      "gut_fuer": "Panade, Bindung in Frikadellen",
+      "hinweis": "Nur schimmelfreies Brot."
+     },
+     {
+      "nimm": "Cornflakes, Cracker oder Chips, zerdrückt",
+      "menge": "1:1",
+      "gut_fuer": "Knusper-Panade im Ofen",
+      "hinweis": "Chips sind salzig – weniger nachsalzen."
+     },
+     {
+      "nimm": "Zarte Haferflocken oder gemahlene Nüsse",
+      "menge": "1:1",
+      "gut_fuer": "Panade, Bratlinge",
+      "hinweis": "Nüsse bräunen schnell."
+     }
+    ]
+   },
+   {
+    "id": "e-kondensmilch",
+    "fehlt": "Gezuckerte Kondensmilch",
+    "kniff_id": "mg-kondensmilch",
+    "ersatz": [
+     {
+      "nimm": "Milch + Zucker eingekocht",
+      "menge": "Richtwert 500 ml Vollmilch + 150 g Zucker auf etwa die Hälfte einkochen",
+      "gut_fuer": "Eis, Kaffee, Karamell",
+      "hinweis": "Dauert 40 bis 60 Minuten, wird dünner als aus der Dose."
+     }
+    ]
+   },
+   {
+    "id": "e-saure-sahne",
+    "fehlt": "Schmand oder saure Sahne",
+    "kniff_id": "mg-labneh",
+    "ersatz": [
+     {
+      "nimm": "Griechischer Joghurt oder abgetropfter Joghurt",
+      "menge": "1:1",
+      "gut_fuer": "Dips, kalte Soßen, Kuchen",
+      "hinweis": "Joghurt flockt beim Kochen – erst zum Schluss unterrühren, nicht mehr kochen."
+     }
+    ]
+   },
+   {
+    "id": "e-frischkaese",
+    "fehlt": "Frischkäse",
+    "kniff_id": "mg-labneh",
+    "ersatz": [
+     {
+      "nimm": "Labneh aus Joghurt",
+      "menge": "500 g Joghurt ergeben etwa 200 g",
+      "gut_fuer": "Aufstrich, Dip, Käsekuchen",
+      "hinweis": "Braucht eine Nacht."
+     },
+     {
+      "nimm": "Magerquark + etwas Öl oder Sahne",
+      "menge": "glatt rühren",
+      "gut_fuer": "Aufstrich, Backen",
+      "hinweis": "Etwas säuerlicher."
+     }
+    ]
+   },
+   {
+    "id": "e-milch",
+    "fehlt": "Milch (zum Backen)",
+    "kniff_id": null,
+    "ersatz": [
+     {
+      "nimm": "Wasser + etwas Butter",
+      "menge": "250 ml Wasser + 1 EL geschmolzene Butter",
+      "gut_fuer": "Pfannkuchen, Waffeln, Kuchen",
+      "hinweis": "Waffeln werden damit sogar knuspriger."
+     },
+     {
+      "nimm": "Pflanzendrink",
+      "menge": "1:1",
+      "gut_fuer": "Backen, Kakao",
+      "hinweis": "Haferdrink ist leicht süßlich."
+     },
+     {
+      "nimm": "Sahne mit Wasser verdünnt",
+      "menge": "1 Teil Sahne, 2 Teile Wasser",
+      "gut_fuer": "Backen, Soßen",
+      "hinweis": "Etwas reichhaltiger."
+     }
+    ]
+   },
+   {
+    "id": "e-zitrone",
+    "fehlt": "Zitronensaft",
+    "kniff_id": null,
+    "ersatz": [
+     {
+      "nimm": "Essig",
+      "menge": "etwa die Hälfte bis gleiche Menge, Apfelessig ist milder",
+      "gut_fuer": "Dressing, Buttermilch-Ersatz, Paneer",
+      "hinweis": "Keine Essigessenz."
+     },
+     {
+      "nimm": "Zitronensäure-Pulver",
+      "menge": "eine Messerspitze in etwas Wasser",
+      "gut_fuer": "Backen, Limo, Marmelade",
+      "hinweis": "Ohne Zitronenaroma."
+     }
+    ]
+   },
+   {
+    "id": "e-wein",
+    "fehlt": "Wein zum Ablöschen",
+    "kniff_id": null,
+    "ersatz": [
+     {
+      "nimm": "Brühe + ein Spritzer Essig",
+      "menge": "1:1",
+      "gut_fuer": "Soßen, Risotto",
+      "hinweis": "Bringt die Säure, die der Wein sonst liefert."
+     },
+     {
+      "nimm": "Traubensaft + Essig",
+      "menge": "etwas Saft, wenige Tropfen Essig",
+      "gut_fuer": "Süßliche Soßen",
+      "hinweis": "Sparsam, sonst zu süß."
+     }
+    ]
+   },
+   {
+    "id": "e-honig",
+    "fehlt": "Honig oder Sirup",
+    "kniff_id": "mg-sirup-limo",
+    "ersatz": [
+     {
+      "nimm": "Zuckersirup 1:1",
+      "menge": "1:1",
+      "gut_fuer": "Getränke, Dressing, Müsli",
+      "hinweis": "Ohne Honigaroma."
+     }
+    ]
+   }
+  ],
+  "werkzeug": [
+   {
+    "id": "w-nudelholz",
+    "fehlt": "Nudelholz",
+    "nimm": "Glatte, saubere Glasflasche",
+    "so_gehts": "Etikett ablösen, Flasche leicht bemehlen und rollen.",
+    "achtung": "Keine Flaschen mit Rissen oder Kohlensäure-Druck.",
+    "kniff_id": "mg-tortilla"
+   },
+   {
+    "id": "w-ausstecher",
+    "fehlt": "Ausstecher",
+    "nimm": "Trinkglas oder Tasse mit dünnem Rand",
+    "so_gehts": "Rand in Mehl tauchen, kräftig aufdrücken, leicht drehen.",
+    "achtung": "Dünnwandige Gläser können brechen – nicht mit Gewalt drücken.",
+    "kniff_id": "mg-ohne-geraet"
+   },
+   {
+    "id": "w-shaker",
+    "fehlt": "Shaker (Dressing, Getränke)",
+    "nimm": "Schraubglas",
+    "so_gehts": "Höchstens halb füllen, Deckel fest zu, 20 bis 30 Sekunden schütteln.",
+    "achtung": "Keine heißen Flüssigkeiten schütteln.",
+    "kniff_id": "mg-ohne-geraet"
+   },
+   {
+    "id": "w-milchaufschaeumer",
+    "fehlt": "Milchaufschäumer",
+    "nimm": "Schraubglas und Mikrowelle",
+    "so_gehts": "Kalte Milch höchstens halb einfüllen, 30 bis 60 Sekunden schütteln, ohne Deckel 30 Sekunden erwärmen.",
+    "achtung": "Erst schütteln, dann offen erwärmen.",
+    "kniff_id": "mg-ohne-geraet"
+   },
+   {
+    "id": "w-schneebesen",
+    "fehlt": "Schneebesen",
+    "nimm": "Gabel",
+    "so_gehts": "Teller oder Schüssel leicht schräg halten, mit der Gabel schnell im Kreis schlagen.",
+    "achtung": "Für Eischnee viel Ausdauer nötig.",
+    "kniff_id": "mg-eischnee-gabel"
+   },
+   {
+    "id": "w-handruehrer",
+    "fehlt": "Handrührgerät für Sahne",
+    "nimm": "Schraubglas",
+    "so_gehts": "Kalte Sahne halb einfüllen, 2 bis 4 Minuten schütteln, bis sie nicht mehr schwappt.",
+    "achtung": "Zu lange geschüttelt wird es Butter.",
+    "kniff_id": "mg-butter-schuetteln"
+   },
+   {
+    "id": "w-tuetenclip",
+    "fehlt": "Tütenclip",
+    "nimm": "Wäscheklammer oder Falt-Trick",
+    "so_gehts": "Tüte oben zweimal umfalten und mit der Klammer oder einem Gummiband sichern.",
+    "achtung": null,
+    "kniff_id": "mg-ohne-geraet"
+   },
+   {
+    "id": "w-spritzbeutel",
+    "fehlt": "Spritzbeutel",
+    "nimm": "Gefrierbeutel",
+    "so_gehts": "Beutel in ein Glas stellen, füllen, Luft herausdrücken, eine Ecke knapp abschneiden.",
+    "achtung": "Erst klein abschneiden, nachschneiden geht immer.",
+    "kniff_id": "mg-ohne-geraet"
+   },
+   {
+    "id": "w-sieb-fein",
+    "fehlt": "Feines Sieb oder Mulltuch",
+    "nimm": "Kaffeefilter oder sauberes, dünnes Geschirrtuch",
+    "so_gehts": "In ein normales Sieb legen und darüber abgießen oder abtropfen lassen.",
+    "achtung": "Tuch vorher heiß ausspülen (Waschmittelreste).",
+    "kniff_id": "mg-labneh"
+   },
+   {
+    "id": "w-eiertrenner",
+    "fehlt": "Eiertrenner",
+    "nimm": "Leere Plastikflasche",
+    "so_gehts": "Ei auf einen Teller schlagen, Flasche drücken, aufs Eigelb setzen, loslassen.",
+    "achtung": "Flasche muss sauber und trocken sein.",
+    "kniff_id": "mg-eischnee-gabel"
+   },
+   {
+    "id": "w-waage",
+    "fehlt": "Küchenwaage",
+    "nimm": "Löffel und Tasse",
+    "so_gehts": "Grobe Richtwerte, gestrichen: 1 EL Mehl etwa 10 g, 1 EL Zucker etwa 15 g, 1 EL Flüssigkeit 15 ml; eine normale Tasse fasst etwa 200 bis 250 ml.",
+    "achtung": "Nur Richtwerte – beim Backen von Feingebäck lieber wiegen.",
+    "kniff_id": null
+   },
+   {
+    "id": "w-messbecher",
+    "fehlt": "Messbecher",
+    "nimm": "Joghurt- oder Sahnebecher mit Füllangabe",
+    "so_gehts": "Füllmenge steht auf dem Becher, zum Beispiel 200 g Sahne entsprechen etwa 200 ml.",
+    "achtung": null,
+    "kniff_id": null
+   },
+   {
+    "id": "w-moerser",
+    "fehlt": "Mörser",
+    "nimm": "Gefrierbeutel und Topfboden",
+    "so_gehts": "Gewürze oder Nüsse in den Beutel, mit dem Boden eines schweren Topfes zerdrücken oder mit einer Flasche rollen.",
+    "achtung": "Beutel kann bei harten Gewürzen reißen – doppelt nehmen.",
+    "kniff_id": "mg-paniermehl"
+   },
+   {
+    "id": "w-zitruspresse",
+    "fehlt": "Zitruspresse",
+    "nimm": "Gabel",
+    "so_gehts": "Zitrone halbieren, Gabel ins Fruchtfleisch stechen und drehen, dabei drücken.",
+    "achtung": "Kerne mit den Fingern auffangen.",
+    "kniff_id": "mg-sirup-limo"
+   },
+   {
+    "id": "w-knoblauchpresse",
+    "fehlt": "Knoblauchpresse",
+    "nimm": "Messer und etwas Salz",
+    "so_gehts": "Zehe mit der flachen Klinge andrücken, mit einer Prise Salz fein hacken und mit der Klinge zu Mus streichen.",
+    "achtung": "Klinge vom Körper weg führen.",
+    "kniff_id": null
+   },
+   {
+    "id": "w-daempfeinsatz",
+    "fehlt": "Dämpfeinsatz",
+    "nimm": "Metallsieb im Topf",
+    "so_gehts": "Wenig Wasser in den Topf, Sieb einhängen (darf das Wasser nicht berühren), Deckel drauf.",
+    "achtung": "Kein Kunststoffsieb über kochendem Wasser.",
+    "kniff_id": "mg-topfdeckel"
+   },
+   {
+    "id": "w-deckel",
+    "fehlt": "Passender Deckel",
+    "nimm": "Großer Teller oder Backblech",
+    "so_gehts": "Auf Topf oder Pfanne legen, damit Wärme und Dampf bleiben.",
+    "achtung": "Wird heiß – mit Topflappen abnehmen; Kunststoffteller nicht.",
+    "kniff_id": "mg-topfdeckel"
+   },
+   {
+    "id": "w-kuehlakku",
+    "fehlt": "Kühlakku",
+    "nimm": "Nasser Schwamm im Gefrierbeutel, gefrorene Wasserflasche, Tiefkühlerbsen",
+    "so_gehts": "Mindestens 12 Stunden einfrieren.",
+    "achtung": "Nie direkt auf die Haut.",
+    "kniff_id": "mg-kuehlakku"
+   },
+   {
+    "id": "w-waffeleisen",
+    "fehlt": "Waffeleisen",
+    "nimm": "Kontaktgrill oder Sandwichmaker",
+    "so_gehts": "Einfetten, wenig Teig einfüllen, schließen.",
+    "achtung": "Ergebnis flacher; Herstellerangaben zum Gerät beachten.",
+    "kniff_id": "mg-eierwaffeln"
+   },
+   {
+    "id": "w-popcornmaschine",
+    "fehlt": "Popcornmaschine",
+    "nimm": "Großer Topf mit Deckel",
+    "so_gehts": "Öl, drei Testkörner, dann eine Lage Mais, Deckel leicht schräg.",
+    "achtung": "Heißes Öl – dabeibleiben.",
+    "kniff_id": "mg-popcorn"
+   },
+   {
+    "id": "w-eismaschine",
+    "fehlt": "Eismaschine",
+    "nimm": "Kondensmilch-Sahne-Mischung oder gefrorene Früchte + Pürierstab",
+    "so_gehts": "Siehe Fior-di-Latte-Eis und Frozen Yogurt.",
+    "achtung": null,
+    "kniff_id": "mg-fior-di-latte"
+   },
+   {
+    "id": "w-ofen",
+    "fehlt": "Backofen",
+    "nimm": "Pfanne mit Deckel oder Mikrowelle",
+    "so_gehts": "Pizza und Fladen in der Pfanne mit Deckel, kleine Kuchen in der Tasse in der Mikrowelle.",
+    "achtung": "Keine Metallränder in der Mikrowelle.",
+    "kniff_id": "mg-pfannenpizza"
+   },
+   {
+    "id": "w-thermometer",
+    "fehlt": "Fleischthermometer",
+    "nimm": "Kein gleichwertiger Ersatz",
+    "so_gehts": "Notlösung bei Geflügel: dickstes Stück aufschneiden – nichts mehr rosa, Saft klar.",
+    "achtung": "Das BfR empfiehlt im Zweifel ein Thermometer; Geflügel muss innen mindestens 2 Minuten 70 °C erreichen.",
+    "kniff_id": "mg-knusper-nuggets"
+   }
+  ]
+ },
+ "kombinator": [
+  {
+   "habe": [
+    "Mehl",
+    "Ei",
+    "Milch"
+   ],
+   "ergibt": "Pfannkuchen oder Crêpes",
+   "kurz": "Pro Ei etwa 50 g Mehl und 100 ml Milch, Prise Salz, glatt rühren, dünn ausbacken.",
+   "kniff_id": "mg-grundteig"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Ei",
+    "Milch",
+    "Butter",
+    "Backpulver"
+   ],
+   "ergibt": "Eierwaffeln",
+   "kurz": "Geschmolzene Butter, Eier, Zucker verquirlen, Mehl und Backpulver rein, Milch plus Sprudel – ab ins Eisen.",
+   "kniff_id": "mg-eierwaffeln"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Ei",
+    "Milch",
+    "Zucker"
+   ],
+   "ergibt": "Kaiserschmarrn",
+   "kurz": "Dicken Pfannkuchen anbacken, in der Pfanne zerreißen, mit Zucker karamellisieren.",
+   "kniff_id": "mg-grundteig"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Ei",
+    "Milch",
+    "Butter"
+   ],
+   "ergibt": "Ofenpfannkuchen",
+   "kurz": "Butter in der Form im heißen Ofen schmelzen, Teig hinein, 15 bis 20 Minuten bei etwa 220 °C – Tür zu lassen.",
+   "kniff_id": "mg-grundteig"
+  },
+  {
+   "habe": [
+    "Toast",
+    "Käse",
+    "Ei"
+   ],
+   "ergibt": "French-Toast-Sandwich",
+   "kurz": "Käse-Sandwich bauen, kurz in verquirltes Ei drücken, mit Deckel in Butter goldbraun braten.",
+   "kniff_id": "mg-french-toast"
+  },
+  {
+   "habe": [
+    "Altes Brot",
+    "Ei",
+    "Milch",
+    "Zimt"
+   ],
+   "ergibt": "Arme Ritter",
+   "kurz": "Brot in Eiermilch mit Zimt tauchen, in Butter braten, mit Zucker bestreuen.",
+   "kniff_id": "mg-french-toast"
+  },
+  {
+   "habe": [
+    "Mayonnaise",
+    "Ketchup",
+    "Senf",
+    "Gewürzgurke"
+   ],
+   "ergibt": "Burgersoße",
+   "kurz": "4 EL Mayo, 1 EL Ketchup, 1 TL Senf, fein gehackte Gurke plus Gurkenwasser, ziehen lassen.",
+   "kniff_id": "mg-burgersosse"
+  },
+  {
+   "habe": [
+    "Tortilla",
+    "Passierte Tomaten",
+    "Käse"
+   ],
+   "ergibt": "Pfannenpizza",
+   "kurz": "Fladen anrösten, wenden, belegen, Deckel drauf, 3 bis 5 Minuten.",
+   "kniff_id": "mg-pfannenpizza"
+  },
+  {
+   "habe": [
+    "Toast",
+    "Tomatenmark",
+    "Käse"
+   ],
+   "ergibt": "Toastpizza aus der Pfanne",
+   "kurz": "Toast nebeneinander anrösten, dünn bestreichen, Käse drauf, Deckel drauf.",
+   "kniff_id": "mg-pfannenpizza"
+  },
+  {
+   "habe": [
+    "Tortilla",
+    "Käse"
+   ],
+   "ergibt": "Quesadilla",
+   "kurz": "Käse auf eine Hälfte, zuklappen, in der trockenen Pfanne von beiden Seiten braten, bis er schmilzt.",
+   "kniff_id": "mg-tortilla"
+  },
+  {
+   "habe": [
+    "Kartoffeln",
+    "Speisestärke",
+    "Öl"
+   ],
+   "ergibt": "Hash Browns",
+   "kurz": "Kartoffeln reiben, im Tuch kräftig auswringen, mit Stärke mischen, flach goldbraun braten.",
+   "kniff_id": "mg-hash-browns"
+  },
+  {
+   "habe": [
+    "Kartoffeln",
+    "Öl",
+    "Salz"
+   ],
+   "ergibt": "Ofen-Pommes",
+   "kurz": "Stifte wässern, sehr trocken tupfen, einlagig bei höchstens 200 °C backen, erst danach salzen.",
+   "kniff_id": "mg-ofen-pommes"
+  },
+  {
+   "habe": [
+    "Kartoffeln",
+    "Ei",
+    "Zwiebel",
+    "Mehl"
+   ],
+   "ergibt": "Kartoffelpuffer",
+   "kurz": "Wie Hash Browns, aber mit Ei und etwas Mehl gebunden, in Öl ausbacken.",
+   "kniff_id": "mg-hash-browns"
+  },
+  {
+   "habe": [
+    "Hähnchen",
+    "Cornflakes",
+    "Ei",
+    "Mehl"
+   ],
+   "ergibt": "Knusper-Nuggets aus dem Ofen",
+   "kurz": "Mehl, Ei, zerdrückte Cornflakes – bei etwa 200 °C backen, bis innen nichts mehr rosa ist.",
+   "kniff_id": "mg-knusper-nuggets"
+  },
+  {
+   "habe": [
+    "Hähnchen",
+    "Chips",
+    "Ei"
+   ],
+   "ergibt": "Chips-Nuggets",
+   "kurz": "Chips im Beutel zerrollen und als Panade nehmen – kaum nachsalzen.",
+   "kniff_id": "mg-knusper-nuggets"
+  },
+  {
+   "habe": [
+    "Speiseeis",
+    "Milch"
+   ],
+   "ergibt": "Dicker Milchshake",
+   "kurz": "3 Kugeln angetautes Eis auf 100 ml kalte Milch, kurz mixen oder im Schraubglas schütteln.",
+   "kniff_id": "mg-milchshake"
+  },
+  {
+   "habe": [
+    "Gefrorene Banane",
+    "Milch",
+    "Kakao"
+   ],
+   "ergibt": "Schoko-Bananen-Shake ohne Eis",
+   "kurz": "Gefrorene Banane, Milch und Kakao pürieren – die Banane ersetzt das Eis.",
+   "kniff_id": "mg-milchshake"
+  },
+  {
+   "habe": [
+    "Gefrorene Banane",
+    "Joghurt"
+   ],
+   "ergibt": "Frozen Yogurt",
+   "kurz": "Gefrorene Stücke kurz antauen, mit Joghurt pürieren, sofort löffeln.",
+   "kniff_id": "mg-frozen-yogurt"
+  },
+  {
+   "habe": [
+    "Gefrorene Banane"
+   ],
+   "ergibt": "Bananen-Softeis aus einer Zutat",
+   "kurz": "Nur gefrorene Bananenstücke pürieren, bis sie cremig werden.",
+   "kniff_id": "mg-frozen-yogurt"
+  },
+  {
+   "habe": [
+    "Kondensmilch",
+    "Sahne"
+   ],
+   "ergibt": "Fior-di-Latte-Eis",
+   "kurz": "Sahne steif, unter gezuckerte Kondensmilch heben, 6 Stunden einfrieren – ohne Rühren.",
+   "kniff_id": "mg-fior-di-latte"
+  },
+  {
+   "habe": [
+    "Kondensmilch",
+    "Sahne",
+    "Kakao"
+   ],
+   "ergibt": "Schokoeis ohne Maschine",
+   "kurz": "Wie Fior di Latte, Kakao vorher in die Kondensmilch rühren.",
+   "kniff_id": "mg-fior-di-latte"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Zucker",
+    "Kakao",
+    "Ei",
+    "Öl",
+    "Milch"
+   ],
+   "ergibt": "Schoko-Tassenkuchen",
+   "kurz": "Alles in der Tasse verrühren, 70 bis 100 Sekunden Mikrowelle, kurz ruhen lassen.",
+   "kniff_id": "mg-tassenkuchen"
+  },
+  {
+   "habe": [
+    "Popcornmais",
+    "Öl",
+    "Salz"
+   ],
+   "ergibt": "Popcorn",
+   "kurz": "Öl mit 3 Testkörnern erhitzen, dann eine Lage Mais, Deckel leicht schräg, rütteln.",
+   "kniff_id": "mg-popcorn"
+  },
+  {
+   "habe": [
+    "Popcornmais",
+    "Öl",
+    "Zucker",
+    "Sahne",
+    "Butter"
+   ],
+   "ergibt": "Karamell-Popcorn",
+   "kurz": "Popcorn machen, Karamellsoße darüberziehen, auf Backpapier abkühlen lassen.",
+   "kniff_id": "mg-karamell"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Wasser",
+    "Öl",
+    "Salz"
+   ],
+   "ergibt": "Weiche Wraps",
+   "kurz": "Teig kneten, 10 Minuten ruhen, dünn rollen, trocken in der Pfanne backen, im Tuch stapeln.",
+   "kniff_id": "mg-tortilla"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Natron",
+    "Salz",
+    "Buttermilch"
+   ],
+   "ergibt": "Sodabrot",
+   "kurz": "Kurz zusammenfügen, Laib formen, Kreuz einschneiden, etwa 35 bis 40 Minuten bei 200 °C.",
+   "kniff_id": "mg-soda-brot"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Natron",
+    "Salz",
+    "Milch",
+    "Zitrone"
+   ],
+   "ergibt": "Sodabrot ohne Buttermilch",
+   "kurz": "Erst Milch mit Zitrone 10 Minuten säuern, dann wie Sodabrot.",
+   "kniff_id": "mg-soda-brot"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Joghurt",
+    "Backpulver"
+   ],
+   "ergibt": "Schnelles Pfannenbrot",
+   "kurz": "Zu einem weichen Teig kneten, flach drücken, in der Pfanne mit Deckel backen.",
+   "kniff_id": "mg-backpulver"
+  },
+  {
+   "habe": [
+    "Mehl",
+    "Quark",
+    "Öl",
+    "Backpulver",
+    "Milch"
+   ],
+   "ergibt": "Pizzaboden ohne Hefe",
+   "kurz": "Quark-Öl-Teig kneten, ausrollen, belegen, sofort backen.",
+   "kniff_id": "mg-backpulver"
+  },
+  {
+   "habe": [
+    "Ei",
+    "Öl",
+    "Senf",
+    "Zitrone"
+   ],
+   "ergibt": "Mayonnaise",
+   "kurz": "Alles in ein hohes Gefäß, Pürierstab auf den Boden, einschalten, langsam hochziehen.",
+   "kniff_id": "mg-mayo"
+  },
+  {
+   "habe": [
+    "Sojadrink",
+    "Öl",
+    "Senf",
+    "Zitrone"
+   ],
+   "ergibt": "Mayonnaise ohne Ei",
+   "kurz": "Ungesüßten Sojadrink statt Ei, sonst genauso mit dem Pürierstab.",
+   "kniff_id": "mg-mayo"
+  },
+  {
+   "habe": [
+    "Mayonnaise",
+    "Knoblauch",
+    "Zitrone"
+   ],
+   "ergibt": "Knoblauch-Dip",
+   "kurz": "Knoblauch mit Salz zu Mus streichen, unter die Mayo rühren, mit Zitrone abschmecken.",
+   "kniff_id": "mg-mayo"
+  },
+  {
+   "habe": [
+    "Joghurt",
+    "Gurke",
+    "Knoblauch",
+    "Salz"
+   ],
+   "ergibt": "Joghurt-Gurken-Dip",
+   "kurz": "Gurke reiben und ausdrücken, mit Joghurt, Knoblauch und Salz mischen.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Milch",
+    "Zitrone"
+   ],
+   "ergibt": "Buttermilch-Ersatz",
+   "kurz": "1 EL Zitronensaft auf 250 ml Milch, 10 Minuten stehen lassen.",
+   "kniff_id": "mg-buttermilch"
+  },
+  {
+   "habe": [
+    "Milch",
+    "Essig"
+   ],
+   "ergibt": "Buttermilch-Ersatz",
+   "kurz": "1 EL Tafel- oder Apfelessig auf 250 ml Milch, 10 Minuten warten – keine Essigessenz.",
+   "kniff_id": "mg-buttermilch"
+  },
+  {
+   "habe": [
+    "Natron",
+    "Zitrone"
+   ],
+   "ergibt": "Backpulver-Ersatz im Teig",
+   "kurz": "1 TL Natron unters Mehl, Zitronensaft in die Flüssigkeit, sofort backen.",
+   "kniff_id": "mg-backpulver"
+  },
+  {
+   "habe": [
+    "Natron",
+    "Weinstein",
+    "Speisestärke"
+   ],
+   "ergibt": "Backpulver auf Vorrat",
+   "kurz": "1 Teil Natron, 2 Teile Weinstein, 1 Teil Stärke mischen, trocken lagern.",
+   "kniff_id": "mg-backpulver"
+  },
+  {
+   "habe": [
+    "Zucker"
+   ],
+   "ergibt": "Puderzucker",
+   "kurz": "In der Kaffeemühle oder im Mixer 30 bis 60 Sekunden mahlen, Tuch über die Öffnung.",
+   "kniff_id": "mg-puderzucker"
+  },
+  {
+   "habe": [
+    "Altes Brot"
+   ],
+   "ergibt": "Paniermehl",
+   "kurz": "Ganz trocknen lassen, im Gefrierbeutel mit einer Flasche zerrollen.",
+   "kniff_id": "mg-paniermehl"
+  },
+  {
+   "habe": [
+    "Altes Brot",
+    "Öl",
+    "Knoblauch"
+   ],
+   "ergibt": "Croutons",
+   "kurz": "Würfel in Öl mit Knoblauch und Salz goldbraun rösten.",
+   "kniff_id": "mg-paniermehl"
+  },
+  {
+   "habe": [
+    "Milch",
+    "Zucker"
+   ],
+   "ergibt": "Gezuckerte Kondensmilch",
+   "kurz": "Richtwert: 500 ml Vollmilch mit 150 g Zucker offen auf die Hälfte einkochen.",
+   "kniff_id": "mg-kondensmilch"
+  },
+  {
+   "habe": [
+    "Sahne"
+   ],
+   "ergibt": "Schlagsahne ohne Mixer",
+   "kurz": "Kalte Sahne halb ins Schraubglas, 2 bis 4 Minuten schütteln, bis sie nicht mehr schwappt.",
+   "kniff_id": "mg-butter-schuetteln"
+  },
+  {
+   "habe": [
+    "Sahne",
+    "Salz"
+   ],
+   "ergibt": "Butter und Buttermilch",
+   "kurz": "Weiterschütteln, bis sich Butter abtrennt, Buttermilch abgießen, Butter kalt auswaschen, salzen.",
+   "kniff_id": "mg-butter-schuetteln"
+  },
+  {
+   "habe": [
+    "Joghurt",
+    "Salz"
+   ],
+   "ergibt": "Labneh (Frischkäse)",
+   "kurz": "Gesalzenen Joghurt im Tuch oder Kaffeefilter über Nacht im Kühlschrank abtropfen lassen.",
+   "kniff_id": "mg-labneh"
+  },
+  {
+   "habe": [
+    "Milch",
+    "Zitrone",
+    "Salz"
+   ],
+   "ergibt": "Paneer (Bratkäse)",
+   "kurz": "Milch aufkochen, vom Herd, Zitronensaft rein, Flocken abseihen und pressen.",
+   "kniff_id": "mg-paneer"
+  },
+  {
+   "habe": [
+    "Zucker",
+    "Sahne",
+    "Butter",
+    "Salz"
+   ],
+   "ergibt": "Karamellsoße",
+   "kurz": "Zucker trocken bernsteinfarben schmelzen, vom Herd, warme Sahne in Schüssen, Butter und Salz.",
+   "kniff_id": "mg-karamell"
+  },
+  {
+   "habe": [
+    "Kondensmilch"
+   ],
+   "ergibt": "Milchkaramell",
+   "kurz": "Offen in der Form im Wasserbad im Ofen bräunen – nie die geschlossene Dose kochen.",
+   "kniff_id": "mg-dulce-de-leche"
+  },
+  {
+   "habe": [
+    "Kondensmilch",
+    "Kakao",
+    "Butter"
+   ],
+   "ergibt": "Schoko-Kugeln",
+   "kurz": "Unter Rühren einkochen, bis sich die Masse vom Topfboden löst, abkühlen, Kugeln rollen.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Kakao",
+    "Zucker",
+    "Milch"
+   ],
+   "ergibt": "Heiße Schokolade",
+   "kurz": "2 Teile Zucker, 1 Teil Kakao, Prise Salz – erst mit wenig Milch zur Paste rühren.",
+   "kniff_id": "mg-kakao-mix"
+  },
+  {
+   "habe": [
+    "Kakao",
+    "Zucker",
+    "Wasser",
+    "Butter"
+   ],
+   "ergibt": "Schokosoße",
+   "kurz": "2 EL Kakao, 3 EL Zucker, 4 EL Wasser eine Minute köcheln, Butter einrühren.",
+   "kniff_id": "mg-kakao-mix"
+  },
+  {
+   "habe": [
+    "Schokolade",
+    "Sahne"
+   ],
+   "ergibt": "Schoko-Ganache",
+   "kurz": "Heiße Sahne über gehackte Schokolade gießen, 2 Minuten warten, glatt rühren.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Zucker",
+    "Wasser"
+   ],
+   "ergibt": "Zuckersirup",
+   "kurz": "1:1 aufkochen, bis es klar ist – löst sich in jedem kalten Getränk.",
+   "kniff_id": "mg-sirup-limo"
+  },
+  {
+   "habe": [
+    "Zitrone",
+    "Zucker",
+    "Sprudelwasser"
+   ],
+   "ergibt": "Zitronenlimo",
+   "kurz": "Saft einer Zitrone, 2 bis 3 EL Sirup, Eis, mit Sprudel auffüllen.",
+   "kniff_id": "mg-sirup-limo"
+  },
+  {
+   "habe": [
+    "Tee",
+    "Zitrone",
+    "Zucker"
+   ],
+   "ergibt": "Eistee",
+   "kurz": "Tee mit sprudelnd kochendem Wasser aufgießen, abkühlen, mit Zitrone, Sirup und Eis mischen.",
+   "kniff_id": "mg-sirup-limo"
+  },
+  {
+   "habe": [
+    "Gemüsereste",
+    "Wasser"
+   ],
+   "ergibt": "Gemüsebrühe",
+   "kurz": "Gesammelte Reste knapp bedeckt eine Stunde köcheln, abseihen, erst dann salzen.",
+   "kniff_id": "mg-restebruehe"
+  },
+  {
+   "habe": [
+    "Wasser",
+    "Sojasauce",
+    "Tomatenmark",
+    "Butter"
+   ],
+   "ergibt": "Schnelle Brühe für Soßen",
+   "kurz": "500 ml Wasser, 1 bis 2 TL Sojasauce, 1 TL Tomatenmark, ein Stück Butter aufkochen.",
+   "kniff_id": "mg-restebruehe"
+  },
+  {
+   "habe": [
+    "Leinsamen",
+    "Wasser"
+   ],
+   "ergibt": "Ei-Ersatz zum Binden",
+   "kurz": "1 EL gemahlene Leinsamen mit 3 EL Wasser 10 Minuten quellen lassen = 1 Ei.",
+   "kniff_id": "mg-ohne-ei"
+  },
+  {
+   "habe": [
+    "Banane",
+    "Mehl",
+    "Milch",
+    "Backpulver"
+   ],
+   "ergibt": "Pfannkuchen ohne Ei",
+   "kurz": "Zerdrückte Banane bindet statt Ei, Backpulver lockert.",
+   "kniff_id": "mg-ohne-ei"
+  },
+  {
+   "habe": [
+    "Kichererbsen (Dose)",
+    "Zucker"
+   ],
+   "ergibt": "Baiser ohne Ei",
+   "kurz": "Kichererbsenwasser mit dem Rührgerät steif schlagen, Zucker einrieseln, bei niedriger Temperatur trocknen.",
+   "kniff_id": "mg-ohne-ei"
+  },
+  {
+   "habe": [
+    "Banane",
+    "Haferflocken"
+   ],
+   "ergibt": "Zwei-Zutaten-Kekse",
+   "kurz": "Reife Banane zerdrücken, mit zarten Haferflocken mischen, Häufchen bei etwa 180 °C backen, bis sie gebräunt sind.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Ei",
+    "Käse",
+    "Milch"
+   ],
+   "ergibt": "Käse-Omelett",
+   "kurz": "Eier mit einem Schuss Milch verquirlen, in Butter stocken lassen, Käse drauf, zuklappen.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Kartoffeln",
+    "Ei",
+    "Zwiebel",
+    "Öl"
+   ],
+   "ergibt": "Kartoffel-Tortilla",
+   "kurz": "Kartoffel- und Zwiebelscheiben in Öl weich garen, mit verquirlten Eiern in der Pfanne stocken lassen.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Reis (gekocht)",
+    "Ei",
+    "Sojasauce"
+   ],
+   "ergibt": "Gebratener Reis",
+   "kurz": "Kalten Reis vom Vortag scharf anbraten, Ei unterrühren, mit Sojasauce würzen. Reis nach dem Kochen schnell abkühlen und kalt lagern.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Nudeln",
+    "Butter",
+    "Hartkäse"
+   ],
+   "ergibt": "Cremige Käsenudeln",
+   "kurz": "Nudeln mit einer Kelle Nudelwasser, Butter und geriebenem Käse abseits der Hitze schwenken.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Apfel",
+    "Butter",
+    "Zucker",
+    "Zimt"
+   ],
+   "ergibt": "Pfannen-Bratapfel",
+   "kurz": "Apfelspalten in Butter braten, Zucker und Zimt darüber karamellisieren lassen.",
+   "kniff_id": null
+  },
+  {
+   "habe": [
+    "Ei",
+    "Wasser"
+   ],
+   "ergibt": "Gedämpfte Eier",
+   "kurz": "2 cm Wasser aufkochen, Eier hinein, Deckel drauf, nach gewohnter Zeit abschrecken.",
+   "kniff_id": "mg-topfdeckel"
+  },
+  {
+   "habe": [
+    "Ei",
+    "Plastikflasche"
+   ],
+   "ergibt": "Eier trennen ohne Eiertrenner",
+   "kurz": "Ei auf den Teller, Flasche drücken, aufs Eigelb setzen, loslassen.",
+   "kniff_id": "mg-eischnee-gabel"
+  },
+  {
+   "habe": [
+    "Ei",
+    "Salz",
+    "Zitrone"
+   ],
+   "ergibt": "Eischnee ohne Mixer",
+   "kurz": "Eiweiß in fettfreier Schüssel mit Prise Salz und Tropfen Zitrone von Hand steif schlagen.",
+   "kniff_id": "mg-eischnee-gabel"
+  },
+  {
+   "habe": [
+    "Milch",
+    "Schraubglas"
+   ],
+   "ergibt": "Milchschaum ohne Aufschäumer",
+   "kurz": "Kalte Milch halb ins Glas, schütteln, offen 30 Sekunden in die Mikrowelle.",
+   "kniff_id": "mg-ohne-geraet"
+  },
+  {
+   "habe": [
+    "Öl",
+    "Essig",
+    "Senf",
+    "Schraubglas"
+   ],
+   "ergibt": "Salatdressing",
+   "kurz": "3 Teile Öl, 1 Teil Essig, 1 TL Senf, Salz – im Glas 20 Sekunden schütteln.",
+   "kniff_id": "mg-ohne-geraet"
+  },
+  {
+   "habe": [
+    "Flasche"
+   ],
+   "ergibt": "Nudelholz-Ersatz",
+   "kurz": "Glatte Glasflasche ohne Etikett bemehlen und rollen.",
+   "kniff_id": "mg-ohne-geraet"
+  },
+  {
+   "habe": [
+    "Glas"
+   ],
+   "ergibt": "Plätzchen- oder Keks-Ausstecher",
+   "kurz": "Rand in Mehl tauchen, aufdrücken, leicht drehen.",
+   "kniff_id": "mg-ohne-geraet"
+  },
+  {
+   "habe": [
+    "Gefrierbeutel"
+   ],
+   "ergibt": "Spritzbeutel",
+   "kurz": "Füllen, Luft raus, eine Ecke knapp abschneiden.",
+   "kniff_id": "mg-ohne-geraet"
+  },
+  {
+   "habe": [
+    "Wäscheklammer"
+   ],
+   "ergibt": "Tütenclip",
+   "kurz": "Tüte zweimal falten, Klammer drauf.",
+   "kniff_id": "mg-ohne-geraet"
+  },
+  {
+   "habe": [
+    "Schwamm",
+    "Gefrierbeutel"
+   ],
+   "ergibt": "Kühlakku",
+   "kurz": "Neuen Schwamm nass im Beutel mindestens 12 Stunden einfrieren.",
+   "kniff_id": "mg-kuehlakku"
+  },
+  {
+   "habe": [
+    "Plastikflasche",
+    "Wasser"
+   ],
+   "ergibt": "Kühlakku zum Trinken",
+   "kurz": "Zu drei Vierteln füllen, einfrieren – kühlt und wird später Trinkwasser.",
+   "kniff_id": "mg-kuehlakku"
+  },
+  {
+   "habe": [
+    "Erbsen (TK)"
+   ],
+   "ergibt": "Kühlpack für Beulen",
+   "kurz": "In ein dünnes Tuch wickeln, höchstens 15 bis 20 Minuten auflegen.",
+   "kniff_id": "mg-kuehlakku"
+  },
+  {
+   "habe": [
+    "Joghurt",
+    "Kaffeefilter"
+   ],
+   "ergibt": "Griechischer Joghurt",
+   "kurz": "Joghurt im Filter 2 bis 3 Stunden im Kühlschrank abtropfen lassen – kürzer als Labneh.",
+   "kniff_id": "mg-labneh"
+  }
+ ],
+ "zutaten": [
+  "Altes Brot",
+  "Apfel",
+  "Backpulver",
+  "Banane",
+  "Butter",
+  "Buttermilch",
+  "Chips",
+  "Cornflakes",
+  "Ei",
+  "Erbsen (TK)",
+  "Essig",
+  "Flasche",
+  "Gefrierbeutel",
+  "Gefrorene Banane",
+  "Gemüsereste",
+  "Gewürzgurke",
+  "Glas",
+  "Gurke",
+  "Haferflocken",
+  "Hartkäse",
+  "Hähnchen",
+  "Joghurt",
+  "Kaffeefilter",
+  "Kakao",
+  "Kartoffeln",
+  "Ketchup",
+  "Kichererbsen (Dose)",
+  "Knoblauch",
+  "Kondensmilch",
+  "Käse",
+  "Leinsamen",
+  "Mayonnaise",
+  "Mehl",
+  "Milch",
+  "Natron",
+  "Nudeln",
+  "Passierte Tomaten",
+  "Plastikflasche",
+  "Popcornmais",
+  "Quark",
+  "Reis (gekocht)",
+  "Sahne",
+  "Salz",
+  "Schokolade",
+  "Schraubglas",
+  "Schwamm",
+  "Senf",
+  "Sojadrink",
+  "Sojasauce",
+  "Speiseeis",
+  "Speisestärke",
+  "Sprudelwasser",
+  "Tee",
+  "Toast",
+  "Tomatenmark",
+  "Tortilla",
+  "Wasser",
+  "Weinstein",
+  "Wäscheklammer",
+  "Zimt",
+  "Zitrone",
+  "Zucker",
+  "Zwiebel",
+  "Öl"
+ ]
+}

@@ -12,3 +12,13 @@
   https://www.abebooks.com/9783505102332/Schlaue-Tipps-Tricks-Tick-Trick-3505102334/plp , https://www.amazon.de/-/en/Schlaue-Tips-Tricks-Trick-Track/dp/3505111910
 ## Unipart: Suche findet nichts ausser Wikipedia. DNB nicht erreichbar (portal.dnb.de gesperrt).
 ## Worst-Case Ullstein-ISBN: nicht bestaetigt; LovelyBooks nennt dt. Titel "Das Worst-Case-Szenario-Survival-Handbuch: Ueberleben in Extremsituationen"; arsEdition 2020 ISBN 3845833343, 272 S.
+## Runde 2
+- Schneider Bd.1: rebuy listet 01.01.1995 (evtl. Platzhalter), 160 S. https://www.rebuy.de/i,2417151/buecher/schlaue-tipps-und-tricks-mit-tick-trick-und-track-bd-1-walt-disney
+- Schneider Bd.3: studibuch-Beschreibung "Wissen zu Natur, Technik, Handwerk" (Shoptext, nicht gesichert) https://shop.studibuch.de/9783505107825/...
+- Bd.4: Jahr weiter offen; Bd.5 nicht gefunden.
+- Loewe 1000 Tricks und Raetsel: DDB-Treffer Lenz/Loewe 1992 (Titel im Snippet nicht sichtbar) -> "vermutlich 1992"
+- Allgemeine Suche Kinder-Survival 90er: nur Coppenrath "Erste Hilfe fuer Kinder" 1990 (Hosentaschenbuechlein, ISBN 9783885476566), McNab Book of Danger 2009 -> nur "weitere"
+- Netz: portal.dnb.de und isbn.de gesperrt (ENOTFOUND)
+## Entscheidung Rangfolge
+1 Schneider (4 Baende, echte Buecher, TTT) 2 MM-Sammelreihe (Karten, Kiosk) 3 Worst-Case (Strichmenschen) 4 Unipart 5 Loewe-1000
+Frage: Enten (TTT) oder glatte Menschen wie auf Hinweisschildern?

@@ -5,4 +5,4 @@
   Widerspruch: Worst-Case Ullstein ISBN 3-548-36256-7 (2000, kiosk) vs 978-3-548-36310-3 (2002, pikto) -> pruefen
 - [~] Top-5 nachpruefen: MM, Schneider (4 Baende!), Unipart, Worst-Case teilweise; Notizen: arbeit/umdieecke/vorbild-notizen.md
 - [ ] daten/vorbild-buecher.json schreiben + python3-Pruefung
-Naechster Schritt: WebSearch
+Naechster Schritt: JSON bauen mit buecher_tools/bau_vorbild.py (Rangfolge in vorbild-notizen.md)
