@@ -18,7 +18,7 @@ for f in glob.glob('alben/*.json'):
         for s, b in find_templates(v['wikitext'], r'Infobox album'):
             h, n, p = split_params(b)
             ALB[k] = dict(titel=v['titel'], url=v['url'], released=plain(n.get('released', '')), label=plain(n.get('label', '')), typ=plain(n.get('type', '')).lower(),
-                          artist=plain(n.get('artist', '')))
+                          artist=plain(n.get('artist', '')).lower())
             break
 
 MON = {m: i + 1 for i, m in enumerate(['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'])}
@@ -113,12 +113,16 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
         album = dict(titel=alb_name, jahr=aj[0] if aj else None)
         if ainfo:
             album['quelle'] = ainfo['url']
-            if 'compilation' in ainfo['typ'] or 'greatest' in ainfo['typ']: album['art'] = 'Sammlung des Künstlers'
+            if 'various' in ainfo['artist'] and 'soundtrack' not in ainfo['typ']: kompil = album; album = None
+            elif 'compilation' in ainfo['typ'] or 'greatest' in ainfo['typ']: album['art'] = 'Sammlung des Künstlers'
             elif 'soundtrack' in ainfo['typ']: album['art'] = 'Soundtrack'
             # erschien das Album sicher vor der Single? -> Album ist die Erstveröffentlichung
             if album and frueher(aj, d_single):
                 erst = dict(art='Album', titel=alb_name, jahr=aj[0], label=label_kurz(ainfo['label']) or label, datum=dstr(aj) if aj[1] else None,
                             hinweis=f'Die Single „{re.sub(r" [(][^)]*(?:Remix|Mix)[^)]*[)]", "", titel)}“ folgte {d_single[0] if d_single else "später"}.')
+    if album and not album.get('jahr'):
+        for k, v in OV.AJ.items():
+            if album['titel'].startswith(k): album['jahr'] = v; album['jahr_quelle'] = 'aus_wissen'; break
     hinweis_album = None
     # Overrides
     o = OV.O.get(nr) or OV.W.get(nr) or {}
@@ -175,7 +179,7 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
         if u and u not in quellen: quellen.append(u)
     if chart.get('quelle') and chart['quelle'] not in quellen: quellen.append(chart['quelle'])
     rec = dict(id=f'h{jahr}-{nr if isinstance(nr, int) else "x"}', titel=titel, interpret=interpret, jahr=jahr, chart=chart, erstveroeffentlichung=erst)
-    if album: rec['original_album'] = {k: v for k, v in album.items() if k in ('titel', 'jahr', 'art')}
+    if album: rec['original_album'] = {k: v for k, v in album.items() if k in ('titel', 'jahr', 'art', 'jahr_quelle')}
     else: rec['original_album'] = None
     if hinweis_album: rec['album_hinweis'] = hinweis_album
     if vor: rec['vorlage'] = vor

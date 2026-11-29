@@ -22,3 +22,8 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - Hintergrund: art/de1.json + art/en1.json werden geholt (Log art/hole1.log)
 ## Nächster Schritt
 - Artikel auswerten (verknuepfe), fehlende raten, Infobox -> fakten.json; dann Hintergrund-Texte in Bausteinen
+- auswahl.py: TAUSCH 2000-2026 (Kylie, White Flag, SexyBack, Paparazzi, Skyfall, Lieblingsmensch, One Kiss, Atemlos) -> NR HAT SICH VERSCHOBEN; Texte daher nach TITEL schluesseln (titel|text), nicht nach nr
+- fakten.py (Datums-/Video-/Album-Parser), intro.py (Artikel-Einleitung) geschrieben
+- texte/entwurf_A_nr_alt.txt = Entwurf mit alter Nummerierung + einigen unsicheren Angaben -> NICHT verwenden, nur als Ideen
+## Nächster Schritt
+- warten auf art/de1.json + art/en1.json; dann verknuepfe.py (Runde 2: Gegenartikel ueber langlinks), dann Intros je ~70 lesen und Texte titel|text schreiben

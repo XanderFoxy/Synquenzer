@@ -7,3 +7,7 @@
 - Thomas Mann: gest. 12.8.1955 -> gemeinfrei seit 1.1.2026 (netzpolitik.org https://netzpolitik.org/2026/public-domain-day-diese-werke-sind-ab-heute-gemeinfrei/ ; Wikisource Author:Thomas Mann https://wikisource.org/wiki/Author:Thomas_Mann). Neue Übersetzungen/kommentierte Ausgaben bleiben geschützt.
 - Nobel 1929 Mann: "principally for his great novel, Buddenbrooks..." https://www.nobelprize.org/prizes/literature/1929/mann/facts/
 - Sebald Austerlitz: Platz 8 NYT "100 Best Books of the 21st Century" (Juli 2024) https://bookriot.com/best-books-of-the-21st-century-nyt ; Bertelsmann https://www.bertelsmann.com/en/media/news/the-100-best-books-of-the-21st-century.html
+- Erpenbeck Kairos: International Booker 2024 (21.5.2024), Übersetzer Michael Hofmann, erste deutsche Autorin https://thebookerprizes.com/ibp2024
+- Kehlmann Vermessung: >2,5 Mio in Deutschland, 50 Fremdsprachen (Rowohlt Rights https://www.rowohlt.de/verlag/rights/book/daniel-kehlmann-die-vermessung-der-welt-9783499241000); Goethe-Institut "7 deutschsprachige Bücher mit internationalem Erfolg" https://www.goethe.de/prj/ger/de/ihr/bks/27315651.html
+- Ende Unendliche Geschichte: Angaben schwanken (Thienemann: >9 Mio, 41 Sprachen; Uni Köln ~10 Mio/40 Sprachen; Deutsche Biographie 45 Sprachen) https://www.deutsche-biographie.de/sfz126264.html ; https://michaelende.de/en/node/5
+- Krabat 1971, Deutscher Jugendliteraturpreis 1972, nach sorbischer Sage https://en.wikipedia.org/wiki/Krabat_(novel) ; Goethe-Inst. Moderne Märchen https://www.goethe.de/lrn/prj/mlg/mad/mom/de8618686.htm

@@ -18,3 +18,6 @@
 - Don Quijote: Susanne Lange (Hanser 2008; dtv 2016 TB 1488 S., ISBN 978-3-423-14469-8, 20 €); Voß-Preis 2009. https://www.dtv.de/product/b501495f17764ff489311b7378f6fc7b/pdf-download (dtv)
 - Madame Bovary: Elisabeth Edl (Hanser 2012; dtv 2014 TB 768 S., ISBN 978-3-423-14343-1, 18 €). https://www.perlentaucher.de/buch/gustave-flaubert/madame-bovary-roman-2012.html
 - Anna Karenina: Rosemarie Tietze (Hanser 2009; dtv 2011 TB 1296 S., ISBN 978-3-423-13995-3, 20 €). https://www.perlentaucher.de/buch/leo-n-tolstoi/anna-karenina-roman-in-acht-teilen-2009.html
+- Ulysses: Wollschläger 1975 (Suhrkamp), revidiert 2006 (Harald Beck + Zürcher James Joyce Stiftung); TB-Preise unklar (Händler 16–20 €, kommentiert 68 €). https://logbuch-suhrkamp.de/harald-beck/uebersetzen-ist-ein-asymptotisches-handwerk ; engl. Original PG #4300 (aus Wissen; gemeinfrei EU seit 2012)
+- Hundert Jahre Einsamkeit: Dagmar Ploetz Neuübers. KiWi 2017 (ISBN 9783462050219), TB Fischer 2019 ISBN 9783596907052. https://perlentaucher.de/buch/gabriel-garcia-marquez/hundert-jahre-einsamkeit.html ; ältere Übers. Curt Meyer-Clason (dtv 10249)
+- Hamlet: Reclam UB 31 Schlegel-Tieck (ISBN 978-3-15-000031-1, 141 S.); Reclam zweispr. UB 18700; Reclam Hamburger/Dresen 978-3-15-020489-4 (~8 €)

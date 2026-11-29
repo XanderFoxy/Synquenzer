@@ -33,3 +33,4 @@ Notizen Runde 3:
 Kategorien-Plan (8): recht-grenze(pflicht), material-tpe-silikon, ganzkoerper-silikon, ganzkoerper-tpe, torso-leicht, ausstattung, pflege-lagerung, sicher-kaufen
 Nächster Schritt: Generator-Skript bau/puppen_json.py schreiben -> JSON
 - [x] bau-puppen/teil1.py (Kopf + K1-K4) fertig
+- [x] bau-puppen/teil2.py (K5-K8) fertig

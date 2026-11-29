@@ -140,7 +140,7 @@
     var titel = c.titel || '';
     var merkT = titel || (c.jahr ? c.jahr + ': ' : '') + String(c.text || '').slice(0, 60);
     var lang = (c.text || '').length > (opt.zl ? 330 : 260);
-    var f = opt.filter === 'plakette' && c.plakette ? c.plakette.t : opt.filter === 'chips' && c.chips && c.chips[0] ? c.chips[0].t : '';
+    var f = !opt.filter ? '' : c.f || (opt.filter === 'plakette' && c.plakette ? c.plakette.t : opt.filter === 'chips' && c.chips && c.chips[0] ? c.chips[0].t : '');
     var h = '<article class="karte" id="a-' + esc(c.id) + '"' + (f ? ' data-f="' + esc(f) + '"' : '') + '>';
     h += bilderHtml(c.bilder);
     h += '<div class="karte-kopf"><div>' + (c.jahr ? '<span class="zl-jahr">' + esc(c.jahr) + '</span>' : '') +
@@ -256,7 +256,7 @@
   function filterHtml(b) {
     var zahl = {}, reihe = [];
     b.karten.forEach(function (c) {
-      var f = b.filter === 'plakette' ? (c.plakette && c.plakette.t) : (c.chips && c.chips[0] && c.chips[0].t);
+      var f = c.f || (b.filter === 'plakette' ? (c.plakette && c.plakette.t) : (c.chips && c.chips[0] && c.chips[0].t));
       if (!f) return;
       if (!zahl[f]) { zahl[f] = 0; reihe.push(f); }
       zahl[f]++;

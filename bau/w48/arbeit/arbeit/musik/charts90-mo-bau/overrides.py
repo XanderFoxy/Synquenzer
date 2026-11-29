@@ -63,3 +63,7 @@ W = {
  200: dict(erst=dict(art='Single', titel='Ö la Palöma', jahr=1999, label=None)),
  'X:Truly Madly Deeply': dict(erst=dict(art='Single', titel='Truly Madly Deeply', jahr=1997, label='Columbia'), album=dict(titel='Savage Garden', jahr=1997)),
 }
+# Albumjahre ohne gelesene Albumquelle (aus Wissen, im Datensatz markiert)
+AJ = {'Reim': 1990, 'The Three Musketeers: Original Motion Picture Soundtrack': 1993, 'Move Until We Fly': 1990, 'Sugar Tax': 1991, 'Tourism': 1992,
+      'Four Weddings and a Funeral': 1994, 'Don Juan DeMarco: Original Motion Picture Soundtrack': 1995, 'The Mission': 1996, 'Never Say Never': 1998,
+      'Dance with Me': 1993, 'Replugged': 1993}
