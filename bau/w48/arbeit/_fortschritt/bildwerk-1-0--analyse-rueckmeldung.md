@@ -46,3 +46,7 @@ Messskript schreiben + laufen lassen
   Vorschlag auto-ton 2×: Farbton +26/137/2/41°; Auto-Ton 1×: Haut −90 % (Porträt), −53 % (Ganzkörper).
 - [x] Face-Swap: personen.js/hoch.js = nur „Gesicht auffrischen“ mit Fotos DERSELBEN Person (SFace-Prüfung), kein Tausch fremder Gesichter (Regel).
 - [ ] PLAN-1-0.md schreiben (nächster Schritt)
+- [x] Tabellen aus mess-10.json: plan10/tabellen.md (fertig formatiert für den Plan)
+- [ ] Läuft: plan10/grenze-10.js (EV-Reihe ±0,25…3) gegen Original → grenze-10.json und gegen Kopie mit Anker-Fix
+  (plan10/exp-anker/foto/gl.js: a0 = vec3(q.x,0,0) statt mix(q.x,0.5,0.6)) → grenze-10-anker.json. Logs grenze*.log
+- [ ] Danach PLAN-1-0.md in arbeit/foto/ schreiben (Gerüst wird parallel geschrieben)
