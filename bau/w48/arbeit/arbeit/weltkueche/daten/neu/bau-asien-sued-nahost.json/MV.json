@@ -1,0 +1,36 @@
+{
+"land": "Malediven", "iso2": "MV",
+"referenz": {
+ "name_des_gerichts": "Garudhiya (Thunfischbrühe)",
+ "schon_vorhanden": true,
+ "warum": "Garudhiya, die klare Thunfischbrühe mit Reis, Limette und Chili, wird als Nationalgericht der Malediven geführt und ist das ursprünglichste Essen der Fischerfamilien. Ehrlich zum Streit: Manche Übersichten nennen stattdessen Mas Huni, das Thunfisch-Kokos-Frühstück. Beide stehen bereits in der Sammlung; Garudhiya ist das ältere Grundgericht, aus dem auch die Würzpaste Rihaakuru entsteht.",
+ "quelle": ["Garudhiya – Wikipedia (englisch), Kategorie National dishes|https://en.wikipedia.org/wiki/Garudhiya", "National dish – Wikipedia (englisch), Eintrag Maldives: Mas huni|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Mas Riha (maledivisches Thunfisch-Curry)",
+  "original": "Mas riha (Dhivehi)",
+  "kurz": "Frischer Thunfisch in einem milden, duftenden Kokoscurry mit Curryblättern, Pandan und Chili – mittags mit Reis, morgens mit Fladenbrot und Tee.",
+  "herkunft": "Mas Riha bedeutet einfach Fischcurry und ist das häufigste Curry der Malediven. Gekocht wird es meist mit frischem Echtem Bonito (Skipjack), seltener mit Gelbflossen-Thun oder kleineren Thunfischarten, die traditionell mit Angelrute und Leine gefangen werden. Die Gewürze – Curryblätter, Pandanblatt, Zimt, Kardamom, Chili – erinnern an die Küchen Sri Lankas und Südindiens, mit denen die Malediven seit Jahrhunderten Handel treiben. Zum Frühstück isst man Mas Riha mit dem Fladenbrot Roshi und heißem Tee.",
+  "urrezept": "In Würfel geschnittener frischer Thunfisch wird mit gebratenen Zwiebeln, Knoblauch, Ingwer, Curryblättern, Pandan und gemahlenen Gewürzen in Wasser langsam gegart; zum Schluss kommt Kokosmilch dazu, und das Curry köchelt sanft weiter.",
+  "heute": "Zu Hause und in Resorts wird oft Thunfisch aus der Dose oder Tiefkühl-Thunfisch verwendet; manche Familien geben Kartoffeln oder Aubergine dazu.",
+  "echt_tipps": ["Echter Bonito oder Thunfisch in mundgerechten Würfeln, nicht zu klein", "Curryblätter und ein Stück Pandanblatt mitkochen", "Nach Zugabe der Kokosmilch nur noch sanft köcheln, damit sie nicht ausflockt", "Mit Reis, Limette und Roshi-Fladenbrot servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["600|g|frischer Thunfisch (Bonito oder Gelbflossen), in 3-cm-Würfeln", "2|EL|Kokosöl", "1|Stück|Zwiebel, fein geschnitten", "3|Zehen|Knoblauch, gehackt", "1|Stück|Ingwer (2 cm), gehackt", "10|Stück|Curryblätter", "1|Stück|Pandanblatt (nach Wunsch), verknotet", "1|Stück|Zimtstange", "3|Stück|Kardamomkapseln", "2|TL|Currypulver (Fischcurry)", "1|TL|Kurkuma", "1|TL|Chilipulver", "400|ml|Kokosmilch", "200|ml|Wasser", "1|TL|Salz", "1|Stück|Limette"],
+  "portionen": 4,
+  "schritte": [
+   "Kokosöl erhitzen, Zwiebel 5 Minuten goldgelb braten, Knoblauch, Ingwer, Curryblätter, Pandan, Zimt und Kardamom 1 Minute mitbraten.",
+   "Currypulver, Kurkuma und Chili einrühren und 30 Sekunden anrösten.",
+   "Wasser und Salz zugeben, aufkochen und den Thunfisch einlegen. 8 Minuten leise köcheln.",
+   "Kokosmilch einrühren und bei kleiner Hitze 10 Minuten sanft weitergaren, bis die Soße leicht bindet.",
+   "Mit Limettensaft abschmecken und mit Reis oder Fladenbrot servieren."
+  ],
+  "zeit_min": 35, "schwierigkeit": "leicht",
+  "quellen": ["Mas riha – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mas_riha", "Maldivian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Maldivian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der Malediven kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
