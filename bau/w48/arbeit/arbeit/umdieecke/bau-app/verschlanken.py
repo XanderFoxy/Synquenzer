@@ -119,7 +119,7 @@ def commons(bild):
     h = hashlib.md5(name.encode('utf-8')).hexdigest()
     from urllib.parse import quote
     q = quote(name)
-    thumb = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/480px-{q}'
+    thumb = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/500px-{q}'
     if name.lower().endswith('.svg'):
         thumb += '.png'
     return {'th': thumb, 'p': 'https://commons.wikimedia.org/wiki/File:' + q,

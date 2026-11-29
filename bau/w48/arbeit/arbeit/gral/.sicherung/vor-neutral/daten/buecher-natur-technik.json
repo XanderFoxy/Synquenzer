@@ -1,0 +1,1841 @@
+{
+ "bereich": "Bücher – Sachbuch & Lehrbuch: Naturwissenschaft und Technik",
+ "stand": "Nov 2026",
+ "hinweise": [
+  "Auswahl nach Bedeutung und Konsens, nicht nach Geschmack: Grundlage sind Umfragen und Preise (Royal Institution 2006 ‚bestes Wissenschaftsbuch aller Zeiten‘, Royal-Society-Umfrage 2017 mit 1.309 Teilnehmenden, Aventis- und Descartes-Preis, Pulitzerpreis), Bestsellerlisten, Rezensionen (Perlentaucher, bild der wissenschaft, Spektrum) sowie die Verbreitung an Hochschulen.",
+  "Jede Kategorie unterscheidet zwei Grale: ‚gral‘ ist das beste populäre Buch (für alle lesbar), ‚fach_standardwerk‘ das Lehr- oder Nachschlagewerk, auf das sich Fachleute einigen. ‚Preis-Leistung‘ ist der günstigste gute Weg ins Gebiet (kostenlos online, gebraucht, Vorauflage, Bibliothek). ‚Geheimtipp‘ ist ein hervorragendes, aber weniger bekanntes Buch.",
+  "Alle Preise ca., Stand Nov 2026, in Euro. Belegt sind nur: Bryson ‚Körper‘ (Taschenbuch 16 €), Macaulay (29,95 €), Gawande (gebunden 19,99 €), Mukherjee (gebunden 26 €); alle übrigen Preise sind Schätzungen und unter ‚neu_pruefen‘ vermerkt. In Deutschland gilt für neue Bücher die Buchpreisbindung.",
+  "Kauf-Links sind reine Suchlinks (Amazon.de, booklooker) ohne Affiliate.",
+  "Gemeinfrei ist in diesem Bereich nur Darwin (Original und alte Übersetzungen). Feynman-Vorlesungen, OpenStax, Automate the Boring Stuff, Nand to Tetris, MacKay und der IPCC-Bericht sind legal kostenlos lesbar, aber nicht gemeinfrei – sie stehen unter ‚kostenlos_legal_url‘, nicht unter ‚kostenlos_lesen_url‘.",
+  "Einige der besten kostenlosen Lehrwerke gibt es nur auf Englisch; das ist jeweils angegeben.",
+  "Mehrere Klassiker (Sagan, Weinberg, Feynman ‚QED‘, Sacks ‚Onkel Wolfram‘, Ramachandran) sind auf Deutsch vor allem gebraucht erhältlich; die Lieferbarkeit neu wurde nicht einzeln geprüft.",
+  "Lesezeit bezieht sich auf das populäre Buch (‚gral‘) und ist eine grobe Schätzung bei etwa 35–40 Seiten pro Stunde; Fachwerke liest man abschnittsweise.",
+  "‚worauf_die_leute_schwoeren‘ gibt verbreitete Lesermeinungen sinngemäß wieder und ist so gekennzeichnet; es sind keine wörtlichen Zitate.",
+  "Angaben mit dem Zusatz ‚aus Wissen‘ wurden bei der Recherche nicht einzeln mit einer Quelle belegt.",
+  "Keine Bilder: Wikimedia Commons war bei der Recherche nicht erreichbar, Lizenzen konnten nicht geprüft werden. Gemeinfreie Porträts (z. B. Darwin) lassen sich später mit geprüfter Lizenz ergänzen.",
+  "Die Websites der Royal Society, von Wikimedia Commons und einiger Verlage waren bei der Recherche nicht direkt abrufbar; die Angaben stammen aus Suchergebnissen. Links beim Einbau einmal anklicken."
+ ],
+ "kategorien": [
+  {
+   "id": "physik",
+   "name": "Physik",
+   "warum_wichtig": "Physik erklärt, warum die Welt so funktioniert, wie sie funktioniert – von der Uhr im Handy bis zu Schwarzen Löchern.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Eine kurze Geschichte der Zeit",
+    "hersteller": "Stephen Hawking",
+    "jahr": 1988,
+    "sprache_original": "Englisch (A Brief History of Time)",
+    "deutsche_ausgabe": "Übersetzt von Hainer Kober, Rowohlt; als rororo-Taschenbuch (Neuausgabe 2011) lieferbar, daneben eine illustrierte Ausgabe.",
+    "preis_ca_eur": 12,
+    "preis_hinweis": "ca., Taschenbuch; aktueller Ladenpreis nicht geprüft (Buchpreisbindung); gebraucht oft ab ca. 4–5 €",
+    "warum": "Hawking erklärt ohne eine einzige Formel außer E = mc², wie Raum, Zeit, Urknall und Schwarze Löcher zusammenhängen. Das Buch hat gezeigt, dass schwere Physik ein Massenpublikum finden kann, und gilt als das bekannteste Physik-Sachbuch überhaupt. Es stand in Großbritannien rekordverdächtig lange auf der Bestsellerliste und wurde in über 30 Sprachen übersetzt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein Forscher, der selbst an der Front der Kosmologie arbeitete, führt in knapp 250 Seiten von Newton bis zur Frage, ob die Zeit einen Anfang hat.",
+     "gegenueber": "Neuere Kurzbücher (etwa Rovellis ‚Sieben kurze Lektionen über Physik‘) sind leichter, aber weniger tief; Lehrbücher sind genauer, setzen aber Mathematik voraus.",
+     "beleg": "The Bookseller: Sunday Times kürte das Buch zum Spitzentitel der letzten 50 Jahre; laut Sunday Times 237 (nach späterer Zählung 264) Wochen auf der Bestsellerliste."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Eine+kurze+Geschichte+der+Zeit+Hawking&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine%20kurze%20Geschichte%20der%20Zeit"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Gerthsen Physik",
+    "hersteller": "begründet von Christian Gerthsen, herausgegeben von Dieter Meschede (mit Lutz Feld u. a.)",
+    "jahr": "1948 (erste Fassung als Vorlesungsskript); 26. Auflage 2026",
+    "sprache_original": "Deutsch",
+    "deutsche_ausgabe": "Springer, 26. Auflage 2026 (rund 1.050 Seiten); 25. Auflage 2015 bei Springer Spektrum.",
+    "preis_ca_eur": 80,
+    "preis_hinweis": "Schätzung, Preis der 26. Auflage nicht geprüft; ältere Auflagen gebraucht deutlich günstiger; über Hochschulbibliotheken oft als E-Book zugänglich",
+    "warum": "Der ‚Gerthsen‘ begleitet seit über 75 Jahren Generationen von Studierenden im deutschsprachigen Raum durch die Experimentalphysik: Mechanik, Wärme, Elektrizität, Optik, Atome, Kerne und Festkörper in einem Band. Er ist zugleich Lehrbuch und Nachschlagewerk – auch für Ingenieure und andere Naturwissenschaften.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die ganze Experimentalphysik in einem einzigen deutschsprachigen Band, laufend von Fachleuten aktualisiert.",
+     "gegenueber": "Die Feynman-Vorlesungen sind brillanter und eigenwilliger, aber älter und eher zum Verstehen als zum Nachschlagen; Halliday oder Tipler sind amerikanische Gegenstücke.",
+     "beleg": "Verlags- und Händlerangaben (jpc, wissenschaft.de) zur 26. Auflage und zur Entstehung 1948."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Gerthsen+Physik+Meschede&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Gerthsen%20Physik"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "The Feynman Lectures on Physics – kostenlos online lesen",
+    "hersteller": "Richard P. Feynman, Robert B. Leighton, Matthew Sands",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "online 0 € (englisch, nur zum Lesen im Browser); deutsche Ausgabe ‚Feynman-Vorlesungen über Physik‘ bei De Gruyter ca. 80 € pro Band",
+    "warum": "Die legendären Anfängervorlesungen des Nobelpreisträgers aus den 1960er-Jahren sind seit 2013/2014 vollständig und offiziell kostenlos im Netz – mit allen Formeln und Abbildungen. Kein anderes Physik-Lehrwerk dieser Klasse gibt es so umsonst. Wer Englisch liest, bekommt hier die eleganteste Einführung, die es gibt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Feynman erklärt jedes Gebiet so, als würde er es selbst gerade entdecken – mit Fragen statt Rezepten.",
+     "gegenueber": "Freie Lehrbücher wie OpenStax ‚University Physics‘ (CC BY 4.0) sind systematischer und mit Übungen, aber weniger inspirierend.",
+     "beleg": "APS News 10/2014: Caltech hat die vollständigen Vorlesungen frei online gestellt."
+    },
+    "kostenlos_legal_url": "https://www.feynmanlectures.caltech.edu",
+    "kostenlos_hinweis": "Frei lesbar, aber urheberrechtlich geschützt (nicht gemeinfrei); Herunterladen ist nicht gestattet.",
+    "links": [
+     {
+      "shop": "Caltech (kostenlos online lesen)",
+      "url": "https://www.feynmanlectures.caltech.edu"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Feynman+Vorlesungen+%C3%BCber+Physik+Mechanik&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Feynman%20Vorlesungen%20%C3%BCber%20Physik"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "QED – Die seltsame Theorie des Lichts und der Materie",
+    "hersteller": "Richard P. Feynman",
+    "jahr": "1985 (deutsch 1992)",
+    "deutsche_ausgabe": "Piper, 1992 (175 Seiten); spätere Piper-Ausgabe 2018. Oft nur noch gebraucht.",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "ca., meist gebraucht; Lieferbarkeit neu nicht geprüft",
+    "warum": "Vier Vorträge, in denen Feynman die Quantenelektrodynamik – die Theorie, für die er den Nobelpreis bekam – mit kleinen Pfeilen statt Formeln erklärt. Danach versteht man, warum Licht sich spiegelt und bricht, auf eine Weise, die selbst viele Physikstudenten erst spät lernen. Dünn, witzig und ehrlich: Feynman sagt offen, dass niemand die Natur auf dieser Ebene wirklich ‚versteht‘.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die genaueste Theorie der Physik, erklärt vom Mitbegründer selbst, ganz ohne Mathematik.",
+     "gegenueber": "Hawking bleibt beim großen Überblick; QED zeigt an einem einzigen Thema, wie Physiker wirklich denken.",
+     "beleg": "Deutsche Digitale Bibliothek (Piper 1992, ISBN 9783492115629); Wikipedia ‚QED (book)‘."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: das kürzeste Buch, nach dem man Quantenphysik zum ersten Mal ‚sieht‘; man sollte es langsam lesen und die Pfeil-Bilder mitzeichnen. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=QED+Die+seltsame+Theorie+des+Lichts+und+der+Materie+Feynman&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=QED%20Feynman"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Feynman-Vorlesungen über Physik",
+     "hersteller": "Richard P. Feynman u. a. (De Gruyter)",
+     "wofuer": "die Vorlesungen gedruckt auf Deutsch – zum Verstehen statt Nachschlagen"
+    },
+    {
+     "produkt": "University Physics (OpenStax)",
+     "hersteller": "OpenStax / Rice University",
+     "wofuer": "vollständiges, freies Lehrbuch auf Englisch mit Übungen (CC BY 4.0)"
+    },
+    {
+     "produkt": "Sieben kurze Lektionen über Physik",
+     "hersteller": "Carlo Rovelli",
+     "wofuer": "der schnellste Einstieg: moderne Physik an einem Abend (aus Wissen)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Hawking, QED) bis Fortgeschritten (Gerthsen, Feynman-Vorlesungen)",
+   "lesezeit_ca_h": 7,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Bei Hawking reicht das Taschenbuch; die illustrierte Ausgabe hilft bei Raum-Zeit-Bildern.",
+    "Für ein Lehrbuch ist eine ältere Auflage des Gerthsen gebraucht fast genauso gut – die klassische Physik ändert sich nicht."
+   ],
+   "vermeiden": [
+    "‚Quanten‘-Ratgeber, die Physik mit Esoterik vermischen"
+   ],
+   "quellen": [
+    {
+     "titel": "The Bookseller: Sunday Times nennt A Brief History of Time Spitzentitel der letzten 50 Jahre",
+     "url": "https://thebookseller.com/news/the-sunday-times-names-stephen-hawkings-a-brief-history-of-time-its-top-ranked-book-of-last-50-years",
+     "art": "presse"
+    },
+    {
+     "titel": "Rowohlt-Leseprobe ‚Eine kurze Geschichte der Zeit‘ (Übersetzung Hainer Kober)",
+     "url": "https://www.lesejury.de/media/samples/005/9783499626005_leseprobe.pdf",
+     "art": "verlag"
+    },
+    {
+     "titel": "APS News: Feynman Lectures now freely available online",
+     "url": "https://www.aps.org/apsnews/2014/10/feynman-lectures-now-freely-available-online",
+     "art": "presse"
+    },
+    {
+     "titel": "jpc: Gerthsen Physik, 26. Auflage 2026",
+     "url": "https://www.jpc.de/jpcng/books/detail/-/art/lutz-feld-gerthsen-physik/hnum/12171814",
+     "art": "katalog"
+    },
+    {
+     "titel": "wissenschaft.de: Gerthsen Physik (Rezension)",
+     "url": "https://wissenschaft.de/artikel/gerthsen-physik",
+     "art": "rezension"
+    },
+    {
+     "titel": "OpenStax University Physics, Vorwort (Lizenz CC BY 4.0)",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+     "art": "verlag"
+    },
+    {
+     "titel": "Deutsche Digitale Bibliothek: Feynman, QED (Piper 1992)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/3552QAMVYQLEEL6C2SKM2GKA2SJ36QM5",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Ladenpreise Hawking-Taschenbuch und Gerthsen 26. Auflage; Lieferbarkeit QED"
+  },
+  {
+   "id": "kosmos-astronomie",
+   "name": "Kosmos & Astronomie",
+   "warum_wichtig": "Der Blick ins All beantwortet die ältesten Fragen der Menschheit – woher wir kommen und wie klein und besonders unsere Erde ist.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Unser Kosmos. Eine Reise durch das Weltall",
+    "hersteller": "Carl Sagan",
+    "jahr": 1980,
+    "sprache_original": "Englisch (Cosmos)",
+    "deutsche_ausgabe": "Droemer Knaur, gebunden 1982, Taschenbuch 1989; derzeit vor allem gebraucht erhältlich.",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "gebraucht ca. 5–15 € (Lieferbarkeit neu nicht geprüft); englische Neuausgaben lieferbar",
+    "warum": "Das Buch zur legendären Fernsehserie: Sagan erzählt in 13 Kapiteln die Geschichte des Universums und zugleich die Geschichte, wie Menschen es entdeckt haben – von Eratosthenes bis zu den Voyager-Sonden. Es verbindet Astronomie, Geschichte und Staunen wie kaum ein anderes Werk und hat eine ganze Generation von Forschenden geprägt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Wissenschaft als große Erzählung über die Menschheit – nicht nur Fakten über Sterne, sondern warum es uns angeht.",
+     "gegenueber": "Hawking geht tiefer in die Physik; moderne Astronomie-Bücher sind aktueller, erreichen aber selten diese erzählerische Kraft.",
+     "beleg": "Wikipedia ‚Cosmos (Sagan book)‘ (13 Kapitel zu den 13 Folgen der Serie); Open Library (deutsche Droemer-Knaur-Ausgabe 1982)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Unser+Kosmos+Carl+Sagan&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Unser%20Kosmos%20Sagan"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Der neue Kosmos. Einführung in die Astronomie und Astrophysik",
+    "hersteller": "Albrecht Unsöld, Bodo Baschek",
+    "jahr": "1967 (erste Auflage, aus Wissen); 7. Auflage 2002",
+    "sprache_original": "Deutsch",
+    "deutsche_ausgabe": "Springer; 7. Auflage 2002; englisch als ‚The New Cosmos‘.",
+    "preis_ca_eur": 60,
+    "preis_hinweis": "Schätzung; neue Auflage nicht bestätigt; gebraucht deutlich günstiger, in Hochschulbibliotheken Standard",
+    "warum": "Der ‚Unsöld/Baschek‘ ist seit Jahrzehnten das deutschsprachige Grundlagenwerk der Astrophysik: Sterne, Sonnensystem, Milchstraße, Galaxien und Kosmologie mit der nötigen Physik. Unsöld war einer der Begründer der modernen Sternatmosphären-Forschung, das Buch ist entsprechend gründlich.",
+    "einzigartig": {
+     "was_nur_er_kann": "Bringt die ganze Astronomie auf Hochschulniveau in einem Band, mit Herleitungen statt nur Bildern.",
+     "gegenueber": "‚Astronomie – Die kosmische Perspektive‘ (Bennett u. a., deutsch mit Harald Lesch) ist bunter und einsteigerfreundlicher, aber weniger mathematisch.",
+     "beleg": "Springer-Verlagsseite und Katalog UB Heidelberg (Auflagengeschichte, Baschek ab 3. Auflage 1985)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Der+neue+Kosmos+Uns%C3%B6ld+Baschek&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der%20neue%20Kosmos"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Astronomy (OpenStax) – kostenloses Lehrbuch",
+    "hersteller": "OpenStax / Rice University",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "online 0 € (englisch, Web und PDF)",
+    "warum": "Ein vollständiges, von Fachleuten begutachtetes Einführungs-Lehrbuch der Astronomie, frei im Netz und unter offener Lizenz. Für Einsteiger mit etwas Englisch ist es der günstigste Weg vom Staunen zum echten Verständnis.",
+    "kostenlos_legal_url": "https://openstax.org/subjects/science",
+    "kostenlos_hinweis": "Offene Lizenz (Creative Commons), nicht gemeinfrei im rechtlichen Sinn; Titel auf der Fächerseite auswählen.",
+    "links": [
+     {
+      "shop": "OpenStax (kostenlos)",
+      "url": "https://openstax.org/subjects/science"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Die ersten drei Minuten. Der Ursprung des Universums",
+    "hersteller": "Steven Weinberg",
+    "jahr": "1977 (2. Fassung 1993 mit Nachwort)",
+    "deutsche_ausgabe": "Piper-Taschenbuch, 1997 (rund 200 Seiten); heute meist gebraucht.",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "gebraucht ca. 3–10 € (aus Händlerlisten geschätzt)",
+    "warum": "Ein späterer Physik-Nobelpreisträger rechnet nach, was in den ersten Minuten nach dem Urknall passiert ist – und zeigt, woher wir das überhaupt wissen. Kurz, klar und ein moderner Klassiker der Kosmologie. Einige Teilchen-Kapitel sind anspruchsvoll, die Geschichte der Entdeckung der Hintergrundstrahlung liest sich wie ein Krimi.",
+    "einzigartig": {
+     "was_nur_er_kann": "Erklärt den Urknall nicht als Bild, sondern als nachprüfbare Physik – Schritt für Schritt.",
+     "gegenueber": "Sagan erzählt breiter, Hawking spekulativer; Weinberg bleibt streng bei dem, was gemessen ist.",
+     "beleg": "Wikipedia ‚The First Three Minutes‘; Goodreads (Piper 1997, ISBN 9783492224789)."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: historische Passagen großartig, die Teilchen-Kapitel trocken – lohnt sich trotzdem, weil man danach Kosmologie-Nachrichten einordnen kann. (sinngemäß nach Leserrezension bei buecher.de)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Die+ersten+drei+Minuten+Weinberg&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Die%20ersten%20drei%20Minuten"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Astronomie – Die kosmische Perspektive",
+     "hersteller": "Jeffrey Bennett u. a., deutsch hg. von Harald Lesch (Pearson)",
+     "wofuer": "großes, farbiges Einführungslehrbuch für Schule und erstes Studium"
+    },
+    {
+     "produkt": "Eine kurze Geschichte der Zeit",
+     "hersteller": "Stephen Hawking",
+     "wofuer": "Schwarze Löcher und Urknall aus Sicht der Physik (siehe Physik)"
+    },
+    {
+     "produkt": "Unser Kosmos: Andere Welten",
+     "hersteller": "Ann Druyan",
+     "wofuer": "die Fortsetzung von Sagans Werk durch seine Mitautorin (2020)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Sagan) bis Fortgeschritten (Unsöld/Baschek)",
+   "lesezeit_ca_h": 12,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Sagans Zahlen sind von 1980 – Exoplaneten, Dunkle Energie und neue Teleskope fehlen. Als Erzählung zeitlos, als Faktenstand veraltet.",
+    "Wer selbst beobachten will, braucht zusätzlich eine Sternkarte oder ein Himmelsjahrbuch."
+   ],
+   "vermeiden": [
+    "Astrologie-Bücher im Astronomie-Regal"
+   ],
+   "quellen": [
+    {
+     "titel": "Open Library: Unser Kosmos (Droemer Knaur 1982)",
+     "url": "https://openlibrary.org/books/OL39468205M/Unser_Kosmos",
+     "art": "katalog"
+    },
+    {
+     "titel": "Wikipedia: Cosmos (Sagan book)",
+     "url": "https://en.wikipedia.org/wiki/Cosmos_(Sagan_book)",
+     "art": "lexikon"
+    },
+    {
+     "titel": "Springer: Der neue Kosmos",
+     "url": "https://www.springer.com/978-3-662-06533-4",
+     "art": "verlag"
+    },
+    {
+     "titel": "UB Heidelberg: Der neue Kosmos (Katalog)",
+     "url": "https://heibib.ub.uni-heidelberg.de/search/Record/26769654X",
+     "art": "katalog"
+    },
+    {
+     "titel": "Wikipedia: The First Three Minutes",
+     "url": "https://en.wikipedia.org/wiki/The_First_Three_Minutes",
+     "art": "lexikon"
+    },
+    {
+     "titel": "Astroshop: Astronomie – Die kosmische Perspektive (Pearson)",
+     "url": "https://www.astroshop.eu/non-fiction-books/pearson-astronomie-die-kosmische-perspektive/p,69255",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Ob Sagans ‚Unser Kosmos‘ neu lieferbar ist; aktuelle Auflage und Preis Unsöld/Baschek; Erstauflagejahr 1967 (aus Wissen)"
+  },
+  {
+   "id": "chemie",
+   "name": "Chemie",
+   "warum_wichtig": "Chemie steckt in allem, was wir essen, anziehen und benutzen – wer sie versteht, durchschaut Werbeversprechen und Alltagsgefahren.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Das periodische System",
+    "hersteller": "Primo Levi",
+    "jahr": 1975,
+    "sprache_original": "Italienisch (Il sistema periodico)",
+    "deutsche_ausgabe": "Übersetzt von Edith Plackmeyer (Hanser 1987); als dtv-Taschenbuch seit 1991 (272 Seiten).",
+    "preis_ca_eur": 13,
+    "preis_hinweis": "ca., dtv-Taschenbuch; Preis nicht einzeln geprüft; gebraucht ab ca. 4 €",
+    "warum": "Der Chemiker und Auschwitz-Überlebende Primo Levi erzählt sein Leben in 21 Kapiteln, jedes nach einem chemischen Element benannt. Daraus entsteht ein Buch über die Arbeit im Labor, über Freundschaft, Verfolgung und Überleben – und darüber, wie ein Chemiker die Welt sieht. Die Royal Institution kürte es 2006 zum ‚besten Wissenschaftsbuch aller Zeiten‘.",
+    "einzigartig": {
+     "was_nur_er_kann": "Verbindet echte Laborchemie mit Literatur von Weltrang; das Schlusskapitel verfolgt den Weg eines einzigen Kohlenstoffatoms durch die Natur.",
+     "gegenueber": "Unterhaltsame Chemie-Sachbücher (etwa von Mai Thi Nguyen-Kim) erklären mehr Stoff, berühren aber nicht so tief.",
+     "beleg": "Royal Institution, Abstimmung Oktober 2006 (Wikipedia ‚Best science book ever‘); Einwand von Kritikern: kein reines Sachbuch, zwei Kapitel sind erfunden."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Das+periodische+System+Primo+Levi&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das%20periodische%20System"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Chemie – Das Basiswissen der Chemie",
+    "hersteller": "Charles E. Mortimer, Ulrich Müller (bearbeitet von Johannes Beck)",
+    "jahr": "13. Auflage 2019/2020",
+    "sprache_original": "Englisch (ursprünglich), seit Jahrzehnten eigenständig deutsch weitergeführt",
+    "deutsche_ausgabe": "Georg Thieme Verlag, 13. Auflage (rund 720 Seiten).",
+    "preis_ca_eur": 70,
+    "preis_hinweis": "Schätzung, Preis nicht geprüft; Vorauflagen gebraucht ca. 10–25 €",
+    "warum": "Der ‚Mortimer‘ ist an deutschen Hochschulen das Standardbuch für alle, die Chemie als Grundlage brauchen – in Medizin, Biologie, Pharmazie und Technik. Er erklärt Atombau, Bindung, Reaktionen, Säuren und Basen und die Grundlagen der organischen Chemie in einem Band und wird regelmäßig überarbeitet.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die gesamte allgemeine Chemie verständlich in einem Band, auf die Bedürfnisse von Nicht-Chemikern zugeschnitten.",
+     "gegenueber": "Riedel oder Holleman-Wiberg gehen in der anorganischen Chemie viel tiefer, sind aber für Chemiker gedacht.",
+     "beleg": "Rezensionen BOKU Wien (2020) und Uni Würzburg; Bibliothekskataloge zur 13. Auflage."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Mortimer+Chemie+Basiswissen+Thieme&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Mortimer%20Chemie%20Basiswissen"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Mortimer – Vorauflage gebraucht",
+    "hersteller": "Charles E. Mortimer, Ulrich Müller",
+    "preis_ca_eur": 15,
+    "preis_hinweis": "gebraucht ca. 10–25 € (Schätzung nach Marktplatz-Angeboten, nicht einzeln geprüft)",
+    "warum": "Die Grundlagen der Chemie ändern sich kaum: Eine 11. oder 12. Auflage gebraucht leistet für Schule, Ausbildung oder Nebenfach fast dasselbe wie die neue für einen Bruchteil des Preises. Wer Englisch liest, findet mit OpenStax ‚Chemistry‘ zusätzlich ein vollständiges freies Lehrbuch.",
+    "links": [
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Mortimer%20Chemie"
+     },
+     {
+      "shop": "OpenStax (freie Lehrbücher, englisch)",
+      "url": "https://openstax.org/subjects/science"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Onkel Wolfram. Erinnerungen",
+    "hersteller": "Oliver Sacks",
+    "jahr": "2001 (deutsch 2002)",
+    "deutsche_ausgabe": "Übersetzt von Hainer Kober, Rowohlt 2002 (384 Seiten), Taschenbuch 2003.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "meist gebraucht ca. 4–12 € (Lieferbarkeit neu nicht geprüft)",
+    "warum": "Der berühmte Neurologe erzählt, wie er als Junge im London der 1940er-Jahre der Chemie verfiel – mit einem Onkel, der Glühlampen herstellte, einem Heimlabor und viel Leidenschaft für die Elemente. Nebenbei lernt man die Geschichte der Chemie von Lavoisier bis Mendelejew. Ein Rezensent nannte es eine ‚Liebeserklärung an die Chemie‘.",
+    "einzigartig": {
+     "was_nur_er_kann": "Zeigt, wie Neugier auf Stoffe entsteht – und erzählt die Geschichte des Periodensystems aus Kinderaugen.",
+     "gegenueber": "Levi schreibt als erwachsener Chemiker über Leben und Tod; Sacks über das Staunen beim Entdecken.",
+     "beleg": "Perlentaucher (Rowohlt 2002, ISBN 9783498063528); Rezension bild der wissenschaft."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: das Buch, das einem Lust macht, sofort Experimente zu machen; der Mittelteil zur Chemiegeschichte ist dichter, aber lohnend. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Onkel+Wolfram+Oliver+Sacks&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Onkel%20Wolfram"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Komisch, alles chemisch!",
+     "hersteller": "Mai Thi Nguyen-Kim",
+     "wofuer": "Alltagschemie locker erklärt – vom Morgenkaffee bis zum Putzmittel (aus Wissen)"
+    },
+    {
+     "produkt": "Die Löffelrätsel",
+     "hersteller": "Sam Kean",
+     "wofuer": "Anekdoten zu jedem Element des Periodensystems (deutscher Titel aus Wissen, bitte prüfen)"
+    },
+    {
+     "produkt": "Chemistry (OpenStax)",
+     "hersteller": "OpenStax / Rice University",
+     "wofuer": "kostenloses Einführungs-Lehrbuch auf Englisch"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Levi, Sacks) bis Fortgeschritten (Mortimer)",
+   "lesezeit_ca_h": 8,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Levi ist Literatur, kein Lehrbuch – wer Chemie lernen will, nimmt zusätzlich den Mortimer.",
+    "Beim Lehrbuch auf die Auflage achten, wenn Prüfungen nach einer bestimmten Auflage gestellt werden."
+   ],
+   "vermeiden": [
+    "‚Chemiefrei‘-Ratgeber – alles besteht aus Chemie"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Best science book ever (Royal Institution 2006)",
+     "url": "https://en.wikipedia.org/wiki/Best_science_book_ever",
+     "art": "kanonliste"
+    },
+    {
+     "titel": "BBVA OpenMind: Primo Levi and the Best Science Book ever Written",
+     "url": "https://www.bbvaopenmind.com/en/primo-levi-and-the-best-science-book-ever-written/",
+     "art": "presse"
+    },
+    {
+     "titel": "dtv: Das periodische System (Leseprobe)",
+     "url": "https://www.dtv.de/product/d126cbc929244d34ace415f79c4963e9/pdf-download",
+     "art": "verlag"
+    },
+    {
+     "titel": "BOKU-Rezensionsblog: Mortimer/Müller, Chemie",
+     "url": "https://bibwiki-neu.boku.ac.at/rezensionenblog/2020/01/08/mortimer-charles-e-mu%cc%88ller-ulrich-chemie",
+     "art": "rezension"
+    },
+    {
+     "titel": "Perlentaucher: Oliver Sacks, Onkel Wolfram",
+     "url": "https://www.perlentaucher.de/buch/oliver-sacks/onkel-wolfram.html",
+     "art": "rezension"
+    },
+    {
+     "titel": "wissenschaft.de: Onkel Wolfram (Rezension)",
+     "url": "https://wissenschaft.de/artikel/onkel-wolfram",
+     "art": "rezension"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preise dtv-Taschenbuch und Mortimer 13. Auflage; deutscher Titel von Sam Kean"
+  },
+  {
+   "id": "biologie-evolution",
+   "name": "Biologie & Evolution",
+   "warum_wichtig": "Die Evolution ist der rote Faden der ganzen Biologie – ohne sie ergibt nichts im Leben einen Sinn.",
+   "gral": {
+    "art": "bestes populäres Buch (zugleich das Gründungswerk des Fachs)",
+    "produkt": "Über die Entstehung der Arten",
+    "hersteller": "Charles Darwin",
+    "jahr": 1859,
+    "sprache_original": "Englisch (On the Origin of Species)",
+    "deutsche_ausgabe": "Erste Übersetzung von H. G. Bronn (1860, sehr frei); maßgeblich wurde die Übersetzung von J. Victor Carus (ab 1876); frei online auch eine Fassung von Richard Böhme. Heute mehrere günstige Taschenbuchausgaben.",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "online 0 € (gemeinfrei); gedruckt mehrere Ausgaben ca. 10–20 € (nicht einzeln geprüft)",
+    "warum": "Darwin zeigt mit einer Fülle eigener Beobachtungen – von Tauben bis zu Inselvögeln –, dass Arten sich durch natürliche Auslese verändern und alle Lebewesen verwandt sind. Er schrieb für gebildete Laien, nicht für Spezialisten, und das Buch gilt bis heute als eines der folgenreichsten Werke der Wissenschaft. In der Royal-Society-Umfrage 2017 landete es auf Platz 3 der inspirierendsten Wissenschaftsbücher.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die Originalbegründung der Evolutionstheorie – ein einziges langes Argument, das man selbst nachvollziehen kann.",
+     "gegenueber": "Moderne Bücher (Dawkins, Shubin) kennen Gene und Fossilfunde, die Darwin fehlten; dafür erklärt niemand die Grundidee so gründlich aus Beobachtungen.",
+     "beleg": "Royal Society, Umfrage Juli 2017 (1.309 Teilnehmende: 1. Dawkins, 2. Bryson, 3. Darwin), berichtet von The Bookseller."
+    },
+    "links": [
+     {
+      "shop": "Projekt Gutenberg-DE (kostenlos lesen)",
+      "url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Die+Entstehung+der+Arten+Darwin&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Die%20Entstehung%20der%20Arten"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Campbell Biologie",
+    "hersteller": "Lisa A. Urry, Michael L. Cain, Steven A. Wasserman, Peter V. Minorsky, Jane B. Reece (deutsch hg. von Jürgen J. Heinisch und Achim Paululat)",
+    "jahr": "11. deutsche Auflage 2019 (nach Campbell Biology, 11th edition 2016)",
+    "sprache_original": "Englisch",
+    "deutsche_ausgabe": "Pearson Deutschland, 11., aktualisierte Auflage 2019.",
+    "preis_ca_eur": 100,
+    "preis_hinweis": "Schätzung, Preis nicht geprüft; Vorauflagen gebraucht deutlich günstiger",
+    "warum": "Der ‚Campbell‘ ist weltweit das meistbenutzte Einführungs-Lehrbuch der Biologie und auch in Deutschland Standard im ersten Studienjahr. Von Molekülen und Zellen über Genetik und Evolution bis zu Ökologie deckt er alles ab, mit sehr guten Abbildungen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die ganze Biologie in einem Band, didaktisch aufgebaut und reich bebildert.",
+     "gegenueber": "Spezialwerke (z. B. Genetik, Zoologie) gehen tiefer; als Gesamtüberblick ist der Campbell unerreicht.",
+     "beleg": "Rezension BOKU Wien (11. Auflage 2019, Pearson Hallbergmoos); Verbreitung als Standard: aus Wissen."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Campbell+Biologie+Pearson&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Campbell%20Biologie"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Darwin – kostenlos und vollständig online",
+    "hersteller": "Projekt Gutenberg-DE / Project Gutenberg",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "0 €; deutsche Fassungen und englisches Original frei",
+    "warum": "Das Gründungswerk der Biologie kostet nichts: Projekt Gutenberg-DE hat eine lesbare deutsche Fassung, Project Gutenberg die erste deutsche Übersetzung von 1860 und das englische Original in mehreren Auflagen. Wer Englisch kann, liest am besten die 1. Auflage von 1859 – kürzer und frischer als spätere Fassungen.",
+    "kostenlos_url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/",
+    "links": [
+     {
+      "shop": "Projekt Gutenberg-DE (deutsch)",
+      "url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/"
+     },
+     {
+      "shop": "Project Gutenberg (Übersetzung Bronn 1860)",
+      "url": "https://www.gutenberg.org/ebooks/69172"
+     },
+     {
+      "shop": "Project Gutenberg (englisch, 1. Auflage 1859)",
+      "url": "https://www.gutenberg.org/ebooks/1228"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Der Fisch in uns. Eine Reise durch die 3,5 Milliarden Jahre alte Geschichte unseres Körpers",
+    "hersteller": "Neil Shubin",
+    "jahr": "2008",
+    "deutsche_ausgabe": "Übersetzt von Sebastian Vogel, S. Fischer 2008.",
+    "preis_ca_eur": 12,
+    "preis_hinweis": "ca., Taschenbuch/gebraucht; nicht einzeln geprüft",
+    "warum": "Der Paläontologe, der 2004 in der kanadischen Arktis den ‚Fisch mit Armen‘ Tiktaalik fand, zeigt an unserem eigenen Körper, wie viel Fisch, Reptil und Ur-Säugetier in uns steckt – von den Handknochen bis zum Schluckauf. Evolution wird damit nicht abstrakt, sondern fühlbar.",
+    "einzigartig": {
+     "was_nur_er_kann": "Erklärt Evolution vom eigenen Körper aus, erzählt von dem Forscher, der eines der wichtigsten Übergangsfossilien selbst gefunden hat.",
+     "gegenueber": "Dawkins argumentiert mit Genen und Logik; Shubin mit Knochen, Embryonen und Feldarbeit.",
+     "beleg": "Perlentaucher (S. Fischer 2008); wissenschaft.de nennt es einen preisgekrönten Bestseller."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: nach dem Buch schaut man auf die eigene Hand anders; ideal als erstes Evolutionsbuch. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Der+Fisch+in+uns+Shubin&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der%20Fisch%20in%20uns"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Das egoistische Gen",
+     "hersteller": "Richard Dawkins",
+     "wofuer": "Evolution aus Sicht der Gene – Platz 1 der Royal-Society-Umfrage 2017, in der Fachwelt teils umstritten"
+    },
+    {
+     "produkt": "Die Abstammung des Menschen",
+     "hersteller": "Charles Darwin",
+     "wofuer": "Darwins Anwendung auf den Menschen, ebenfalls frei bei Projekt Gutenberg-DE"
+    },
+    {
+     "produkt": "Campbell Biologie Gymnasiale Oberstufe",
+     "hersteller": "Pearson",
+     "wofuer": "die Schulfassung des Standardwerks"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Shubin) bis Fortgeschritten (Darwin im Original, Campbell)",
+   "lesezeit_ca_h": 16,
+   "gemeinfrei": true,
+   "gemeinfrei_hinweis": "Darwins Text und die alten Übersetzungen (Bronn 1860, Carus) sind gemeinfrei. Bei der Böhme-Fassung auf Projekt Gutenberg-DE wurden die Lebensdaten des Übersetzers nicht geprüft; Neuübersetzungen sind geschützt.",
+   "kostenlos_lesen_url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/",
+   "worauf_achten": [
+    "Darwin überarbeitete das Buch sechsmal; die 1. Auflage ist am kürzesten, die 6. am vollständigsten.",
+    "Die Bronn-Übersetzung von 1860 weicht stellenweise vom Original ab – zum Lesen lieber eine Carus-basierte oder neuere Fassung."
+   ],
+   "vermeiden": [
+    "Gekürzte ‚Zusammenfassungen in 15 Minuten‘, wenn man das Argument wirklich verstehen will"
+   ],
+   "quellen": [
+    {
+     "titel": "Royal Society: The Selfish Gene tops poll of most inspiring science books (2017)",
+     "url": "https://royalsociety.org/news/2017/07/science-book-prize-poll-results/",
+     "art": "kanonliste"
+    },
+    {
+     "titel": "The Bookseller: Dawkins tops inspiring science books list",
+     "url": "https://thebookseller.com/news/dawkins-tops-inspiring-science-books-list-595246",
+     "art": "presse"
+    },
+    {
+     "titel": "Projekt Gutenberg-DE: Die Entstehung der Arten durch Naturauslese",
+     "url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/",
+     "art": "gemeinfrei_text"
+    },
+    {
+     "titel": "Project Gutenberg: Über die Entstehung der Arten (Bronn 1860)",
+     "url": "https://www.gutenberg.org/ebooks/69172",
+     "art": "gemeinfrei_text"
+    },
+    {
+     "titel": "Project Gutenberg: On the Origin of Species (1. Auflage 1859)",
+     "url": "https://www.gutenberg.org/ebooks/1228",
+     "art": "gemeinfrei_text"
+    },
+    {
+     "titel": "BOKU-Rezensionsblog: Campbell Biologie, 11. Auflage",
+     "url": "https://bibwiki-neu.boku.ac.at/rezensionenblog/2019/11/22/urry-lisa-a-u-a-campbell-biologie",
+     "art": "rezension"
+    },
+    {
+     "titel": "Perlentaucher: Neil Shubin, Der Fisch in uns",
+     "url": "https://perlentaucher.de/buch/neil-shubin/der-fisch-in-uns.html",
+     "art": "rezension"
+    }
+   ],
+   "sicherheit": "belegt",
+   "neu_pruefen": "Preis Campbell 11. Auflage; Lieferbarkeit Shubin als Taschenbuch; Links zu Projekt Gutenberg-DE einmal anklicken"
+  },
+  {
+   "id": "medizin-koerper",
+   "name": "Medizin & Körper",
+   "warum_wichtig": "Wer seinen Körper versteht, stellt dem Arzt bessere Fragen und fällt seltener auf Gesundheitsmythen herein.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Eine kurze Geschichte des menschlichen Körpers",
+    "hersteller": "Bill Bryson",
+    "jahr": 2019,
+    "sprache_original": "Englisch (The Body. A Guide for Occupants)",
+    "deutsche_ausgabe": "Übersetzt von Sebastian Vogel, Goldmann; gebunden 2020 (24 €), Taschenbuch September 2022 (672 Seiten, 16 €).",
+    "preis_ca_eur": 16,
+    "preis_hinweis": "Taschenbuch 16 € laut Verlagsangabe 2022; als Hörbuch und E-Book erhältlich",
+    "warum": "Bryson reist vom Scheitel bis zur Sohle durch den Körper: Haut, Herz, Gehirn, Darm, Immunsystem, Schlaf, Geburt und Tod. Er fragt Ärzte und Forscher, erzählt die oft verrückte Geschichte medizinischer Entdeckungen und bleibt dabei erstaunlich genau. Ein Rundum-Überblick, den man nicht wie ein Lehrbuch, sondern wie einen Reisebericht liest.",
+    "einzigartig": {
+     "was_nur_er_kann": "Der ganze Körper in einem einzigen, unterhaltsamen Band – mit Medizingeschichte und aktuellem Forschungsstand.",
+     "gegenueber": "‚Darm mit Charme‘ oder Bücher über einzelne Krankheiten gehen bei einem Thema tiefer; Bryson bietet den Gesamtüberblick.",
+     "beleg": "Verlagsseite Penguin Random House (Goldmann) und Perlentaucher; Rezension bild der wissenschaft."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Eine+kurze+Geschichte+des+menschlichen+K%C3%B6rpers+Bryson&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine%20kurze%20Geschichte%20des%20menschlichen%20K%C3%B6rpers"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Nachschlagewerk",
+    "produkt": "Pschyrembel Klinisches Wörterbuch",
+    "hersteller": "Pschyrembel-Redaktion (begründet auf Otto Dornblüth, benannt nach Willibald Pschyrembel)",
+    "jahr": "Wurzel 1894; 270. Auflage",
+    "sprache_original": "Deutsch",
+    "deutsche_ausgabe": "De Gruyter, 270. Auflage (269. Auflage 2023); auch als kostenpflichtiges Online-Angebot.",
+    "preis_ca_eur": 60,
+    "preis_hinweis": "ca.; ein Schweizer Händler nennt CHF 62,40 für die 270. Auflage, Euro-Preis nicht geprüft",
+    "warum": "Der ‚Pschyrembel‘ ist das Nachschlagewerk, das in fast jeder Arztpraxis, Klinik und Pflegeschule im deutschsprachigen Raum steht. Er erklärt Fachbegriffe, Krankheiten, Untersuchungen und Wirkstoffe knapp und verlässlich – praktisch, wenn man einen Arztbrief verstehen will.",
+    "einzigartig": {
+     "was_nur_er_kann": "Über 125 Jahre gewachsene, laufend aktualisierte Fachsprache der Medizin in einem Band.",
+     "gegenueber": "Laienlexika vereinfachen stärker; Lehrbücher wie der ‚Herold‘ (Innere Medizin) sind ausführlicher, aber nur für ein Fach.",
+     "beleg": "Wikipedia ‚Pschyrembel Klinisches Wörterbuch‘; Rezension (Ursprung in Dornblüths Wörterbuch von 1894, ab 1901 ‚Klinisches Wörterbuch‘)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Pschyrembel+Klinisches+W%C3%B6rterbuch+De+Gruyter&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Pschyrembel%20Klinisches%20W%C3%B6rterbuch"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Bryson als Taschenbuch – oder kostenlos aus der Bibliothek",
+    "hersteller": "Goldmann / öffentliche Bibliotheken",
+    "preis_ca_eur": 16,
+    "preis_hinweis": "Taschenbuch 16 €; in vielen Stadtbibliotheken und über die Onleihe auszuleihen (Bestand je nach Bibliothek)",
+    "warum": "Das Taschenbuch kostet nur zwei Drittel der gebundenen Ausgabe und ist inhaltlich gleich. Wer gar nichts ausgeben will, leiht es aus – Bryson steht in praktisch jeder Bibliothek. Für Fragen zu einer konkreten Krankheit ist ein kostenloses, unabhängiges Portal wie gesundheitsinformation.de (IQWiG) oft verlässlicher als ein Buch.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Eine+kurze+Geschichte+des+menschlichen+K%C3%B6rpers+Taschenbuch+Bryson&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine%20kurze%20Geschichte%20des%20menschlichen%20K%C3%B6rpers"
+     },
+     {
+      "shop": "gesundheitsinformation.de (IQWiG, kostenlos)",
+      "url": "https://www.gesundheitsinformation.de"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Sterblich sein. Was am Ende wirklich zählt",
+    "hersteller": "Atul Gawande",
+    "jahr": "2014 (deutsch 2015)",
+    "deutsche_ausgabe": "S. Fischer 2015 (336 Seiten, 19,99 €), Fischer Taschenbuch 2017.",
+    "preis_ca_eur": 13,
+    "preis_hinweis": "ca., Taschenbuch; Preis nicht einzeln geprüft",
+    "warum": "Ein Chirurg fragt, was Medizin tun soll, wenn sie nicht mehr heilen kann: im Alter, bei unheilbarer Krankheit, am Lebensende. Gawande erzählt von Patienten und vom Sterben seines eigenen Vaters und zeigt, welche Gespräche wirklich helfen. Ein Buch, das fast jede Familie irgendwann brauchen kann.",
+    "einzigartig": {
+     "was_nur_er_kann": "Gibt konkrete Fragen an die Hand, mit denen man mit Ärzten und Angehörigen über Ziele statt nur über Behandlungen spricht.",
+     "gegenueber": "Mukherjee erzählt die große Geschichte des Krebses; Gawande bleibt beim Einzelnen und seinen Entscheidungen.",
+     "beleg": "Perlentaucher (S. Fischer 2015, ISBN 9783100024411); Open Library (Taschenbuch 2017)."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: sollte man lesen, bevor die Eltern alt werden, nicht erst danach. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Sterblich+sein+Gawande&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Sterblich%20sein"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Der König aller Krankheiten. Krebs – eine Biografie",
+     "hersteller": "Siddhartha Mukherjee",
+     "wofuer": "Geschichte der Krebsmedizin – Pulitzerpreis 2011, Wissensbuch des Jahres 2012"
+    },
+    {
+     "produkt": "Darm mit Charme",
+     "hersteller": "Giulia Enders",
+     "wofuer": "Verdauung locker erklärt, internationaler Bestseller aus Deutschland (aus Wissen)"
+    },
+    {
+     "produkt": "Sobotta Atlas der Anatomie",
+     "hersteller": "Sobotta (Elsevier)",
+     "wofuer": "der klassische Anatomie-Atlas im Medizinstudium (aus Wissen)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Bryson, Gawande) bis Fachleute und Pflege (Pschyrembel)",
+   "lesezeit_ca_h": 18,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Populäre Bücher ersetzen keine ärztliche Beratung – bei konkreten Beschwerden zählt die Diagnose.",
+    "Beim Pschyrembel reicht für Laien auch eine ältere Auflage, bei Medikamenten und Leitlinien aber immer die neueste."
+   ],
+   "vermeiden": [
+    "Wunderheilungs- und Entgiftungsbücher ohne Belege",
+    "Diät-Bestseller, die eine einzelne Studie zur Regel machen"
+   ],
+   "quellen": [
+    {
+     "titel": "Penguin Random House: Bryson, Eine kurze Geschichte des menschlichen Körpers",
+     "url": "https://www.penguin.de/buecher/bill-bryson-eine-kurze-geschichte-des-menschlichen-koerpers/buch/9783442313983",
+     "art": "verlag"
+    },
+    {
+     "titel": "Perlentaucher: Bryson, Eine kurze Geschichte des menschlichen Körpers",
+     "url": "https://www.perlentaucher.de/buch/bill-bryson/eine-kurze-geschichte-des-menschlichen-koerpers.html",
+     "art": "rezension"
+    },
+    {
+     "titel": "Wikipedia: Pschyrembel Klinisches Wörterbuch",
+     "url": "https://en.wikipedia.org/wiki/Pschyrembel_Klinisches_W%C3%B6rterbuch",
+     "art": "lexikon"
+    },
+    {
+     "titel": "Ex Libris: Pschyrembel, 270. Auflage",
+     "url": "https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/willibald-pschyrembel/pschyrembel-klinisches-woerterbuch/id/9783111318981/",
+     "art": "katalog"
+    },
+    {
+     "titel": "Perlentaucher: Gawande, Sterblich sein",
+     "url": "https://perlentaucher.de/buch/atul-gawande/sterblich-sein.html",
+     "art": "rezension"
+    },
+    {
+     "titel": "Perlentaucher: Mukherjee, Der König aller Krankheiten",
+     "url": "https://www.perlentaucher.de/buch/siddharta-mukherjee/der-koenig-aller-krankheiten.html",
+     "art": "rezension"
+    },
+    {
+     "titel": "wissenschaft.de: Der König aller Krankheiten (Wissensbuch des Jahres)",
+     "url": "https://wissenschaft.de/artikel/der-koenig-aller-krankheiten-2",
+     "art": "rezension"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Euro-Preis und Erscheinungsjahr Pschyrembel 270. Auflage; Taschenbuchpreis Gawande"
+  },
+  {
+   "id": "mathematik",
+   "name": "Mathematik",
+   "warum_wichtig": "Mathematik ist die Sprache aller Naturwissenschaften und Technik – und sie kann spannender sein als jeder Krimi.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Fermats letzter Satz. Die abenteuerliche Geschichte eines mathematischen Rätsels",
+    "hersteller": "Simon Singh",
+    "jahr": 1997,
+    "sprache_original": "Englisch (Fermat's Last Theorem)",
+    "deutsche_ausgabe": "Übersetzt von Klaus Fritz, dtv-Taschenbuch seit 2000 (368 Seiten, über 20 Auflagen).",
+    "preis_ca_eur": 13,
+    "preis_hinweis": "ca., dtv-Taschenbuch; Preis nicht einzeln geprüft; gebraucht ab ca. 3 €",
+    "warum": "Ein Satz, den sich ein Jurist um 1637 an den Rand eines Buches schrieb, hielt die besten Köpfe 358 Jahre lang zum Narren – bis Andrew Wiles ihn nach sieben Jahren heimlicher Arbeit bewies. Singh erzählt diese Jagd und nimmt nebenbei die ganze Mathematikgeschichte von Pythagoras bis heute mit. Das Buch wurde ein internationaler Bestseller und hat vielen Lesern gezeigt, was Mathematiker eigentlich tun.",
+    "einzigartig": {
+     "was_nur_er_kann": "Macht einen echten Beweis der Spitzenforschung als Abenteuergeschichte erlebbar, ohne dass man ihn rechnen muss.",
+     "gegenueber": "‚Gödel, Escher, Bach‘ ist tiefer und verspielter, aber viel schwerer; Lehrbücher erklären Methoden, nicht die Leidenschaft dahinter.",
+     "beleg": "dtv-Verlagsangaben (ET 1.3.2000, 23. Auflage); Wikipedia ‚Fermat's Last Theorem (book)‘."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Fermats+letzter+Satz+Simon+Singh&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Fermats%20letzter%20Satz"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Nachschlagewerk",
+    "produkt": "Taschenbuch der Mathematik (der ‚Bronstein‘)",
+    "hersteller": "I. N. Bronstein, K. A. Semendjajew, G. Musiol, H. Mühlig",
+    "jahr": "russisches Original 1945 (aus Wissen); 12. deutsche Auflage 2026",
+    "sprache_original": "Russisch",
+    "deutsche_ausgabe": "Verlag Europa-Lehrmittel (früher Harri Deutsch), 11. Auflage 2020 mit rund 1.280 Seiten, 12. Auflage 2026.",
+    "preis_ca_eur": 45,
+    "preis_hinweis": "Schätzung, Preis nicht geprüft; ältere Auflagen gebraucht ca. 10–20 €",
+    "warum": "Der ‚Bronstein‘ ist seit Jahrzehnten das Formel- und Nachschlagewerk, das Ingenieure, Physiker und Studierende neben sich liegen haben: Algebra, Analysis, Geometrie, Statistik, Integraltafeln. Er beweist wenig, sondern zeigt schnell, wie man etwas rechnet.",
+    "einzigartig": {
+     "was_nur_er_kann": "Fast die ganze angewandte Mathematik auf über 1.200 Seiten, inklusive umfangreicher Integraltafel – ideal zum schnellen Nachschlagen.",
+     "gegenueber": "Papula oder Lehrbücher der Analysis erklären ausführlicher, decken aber nur Teile ab.",
+     "beleg": "Europa-Lehrmittel (Leseprobe 12. Auflage); KIT-Katalog; Wikipedia ‚Handbook of Mathematics‘ (Verlagswechsel 2013)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Taschenbuch+der+Mathematik+Bronstein&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Taschenbuch%20der%20Mathematik"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Bronstein – ältere Auflage gebraucht",
+    "hersteller": "Harri Deutsch / Europa-Lehrmittel",
+    "preis_ca_eur": 15,
+    "preis_hinweis": "gebraucht ca. 10–20 € (Schätzung nach Marktplatz-Angeboten)",
+    "warum": "Formeln veralten nicht: Für Schule, Studium und Beruf leistet eine gebrauchte ältere Auflage fast dasselbe wie die neue. Fürs Lesevergnügen ist das dtv-Taschenbuch von Singh gebraucht für wenige Euro zu haben.",
+    "links": [
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Bronstein%20Taschenbuch%20der%20Mathematik"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Fermats%20letzter%20Satz"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Was ist Mathematik?",
+    "hersteller": "Richard Courant, Herbert Robbins",
+    "jahr": "1941 (deutsch 1962)",
+    "deutsche_ausgabe": "Springer, 5. Auflage (2001, Taschenbuch 2010).",
+    "preis_ca_eur": 40,
+    "preis_hinweis": "Schätzung; gebraucht deutlich günstiger",
+    "warum": "Zwei große Mathematiker zeigen, wie Mathematik wirklich aussieht: Zahlen, Konstruktionen mit Zirkel und Lineal, Topologie, Grenzwerte, Infinitesimalrechnung – mit echten Ideen statt bloßer Rechenrezepte. Das Buch ist seit über 80 Jahren im Druck und schlägt die Brücke zwischen Schulmathematik und Universität.",
+    "einzigartig": {
+     "was_nur_er_kann": "Führt Neugierige ohne Studium bis an echte mathematische Gedanken heran – mit Beweisen, die man nachvollziehen kann.",
+     "gegenueber": "Singh erzählt Geschichten über Mathematik; Courant und Robbins lassen einen selbst Mathematik machen.",
+     "beleg": "Springer-Verlagsseite (5. Auflage, Reihe ‚Golden Oldies‘); Wikipedia ‚What Is Mathematics?‘."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: das Buch, das man gern vor dem Studium gelesen hätte; man braucht Stift und Papier. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Was+ist+Mathematik+Courant+Robbins&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Was%20ist%20Mathematik"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Gödel, Escher, Bach",
+     "hersteller": "Douglas R. Hofstadter",
+     "wofuer": "Logik, Selbstbezug und Bewusstsein – Pulitzerpreis 1980, sehr anspruchsvoll (aus Wissen)"
+    },
+    {
+     "produkt": "Mathematik für Ingenieure und Naturwissenschaftler",
+     "hersteller": "Lothar Papula",
+     "wofuer": "das verbreitete Lehrbuch zum Rechnenlernen im Ingenieurstudium (aus Wissen)"
+    },
+    {
+     "produkt": "Geheime Botschaften",
+     "hersteller": "Simon Singh",
+     "wofuer": "Geschichte der Verschlüsselung – vom Caesar-Code bis zum Internet (aus Wissen)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Singh) bis Fortgeschritten (Courant/Robbins, Bronstein)",
+   "lesezeit_ca_h": 10,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Der Bronstein ist ein Nachschlagewerk, kein Lehrbuch – zum Lernen braucht man zusätzlich ein erklärendes Buch.",
+    "Prüfungen erlauben oft nur bestimmte Formelsammlungen; vorher nachfragen."
+   ],
+   "vermeiden": [
+    "Rechentrick-Bücher, die ‚Mathe ohne Verstehen‘ versprechen"
+   ],
+   "quellen": [
+    {
+     "titel": "Lesejury/dtv: Simon Singh, Fermats letzter Satz",
+     "url": "https://www.lesejury.de/simon-singh/buecher/fermats-letzter-satz/9783423330527",
+     "art": "verlag"
+    },
+    {
+     "titel": "Wikipedia: Fermat's Last Theorem (book)",
+     "url": "https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem_(book)",
+     "art": "lexikon"
+    },
+    {
+     "titel": "Europa-Lehrmittel: Leseprobe Taschenbuch der Mathematik, 12. Auflage",
+     "url": "https://www.europa-lehrmittel.de/leseprobe/56702-12.pdf",
+     "art": "verlag"
+    },
+    {
+     "titel": "Wikipedia: Bronshtein and Semendyayev (Handbook of Mathematics)",
+     "url": "https://en.wikipedia.org/wiki/Handbook_of_Mathematics",
+     "art": "lexikon"
+    },
+    {
+     "titel": "Springer: Courant/Robbins, Was ist Mathematik?",
+     "url": "https://www.springer.com/de/book/9783540637776",
+     "art": "verlag"
+    },
+    {
+     "titel": "Wikipedia: What Is Mathematics?",
+     "url": "https://en.wikipedia.org/wiki/What_Is_Mathematics%3F",
+     "art": "lexikon"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preise Bronstein 12. Auflage und Courant/Robbins; Jahr des russischen Originals (aus Wissen)"
+  },
+  {
+   "id": "informatik-programmieren",
+   "name": "Informatik & Programmieren",
+   "warum_wichtig": "Computer bestimmen Arbeit und Alltag – wer weiß, wie sie im Innersten funktionieren, lässt sich weniger vormachen.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Code. Wie Computer funktionieren",
+    "hersteller": "Charles Petzold",
+    "jahr": "1999 (2. Auflage 2022)",
+    "sprache_original": "Englisch (Code: The Hidden Language of Computer Hardware and Software)",
+    "deutsche_ausgabe": "mitp, Juli 2023 (Übersetzung der 2. Auflage, 472 Seiten).",
+    "preis_ca_eur": 30,
+    "preis_hinweis": "Schätzung, Preis nicht geprüft",
+    "warum": "Petzold baut einen Computer im Kopf des Lesers – vom Morsecode und der Taschenlampe über Relais und Logikgatter bis zu Speicher, Prozessor und Maschinensprache. Schritt für Schritt versteht man, wie aus Strom Rechnen wird. Seit 1999 empfehlen Programmierer das Buch Einsteigern, die das ‚Warum‘ hinter der Software verstehen wollen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Erklärt den Computer von ganz unten, ohne Vorwissen, und kommt trotzdem bis zur echten Prozessorarbeit.",
+     "gegenueber": "Programmierbücher lehren eine Sprache, aber nicht, was darunter passiert; Fachbücher zur Rechnerarchitektur setzen Studium voraus.",
+     "beleg": "jpc und O'Reilly-Leseprobe zur deutschen Ausgabe (mitp 2023); Empfehlung als Klassiker: aus Wissen."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Code+Wie+Computer+funktionieren+Petzold&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Code%20Wie%20Computer%20funktionieren"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Algorithmen – Eine Einführung",
+    "hersteller": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "jahr": "1990 (englisch, aus Wissen); 4. englische Auflage 2022",
+    "sprache_original": "Englisch (Introduction to Algorithms)",
+    "deutsche_ausgabe": "De Gruyter (früher Oldenbourg); 4. Auflage 2013 mit 1.319 Seiten, vollständig überarbeitete Neuauflage Oktober 2025 (rund 1.380 Seiten, 150 neue Übungen).",
+    "preis_ca_eur": 90,
+    "preis_hinweis": "Schätzung, Preis nicht geprüft; in Hochschulbibliotheken Standard",
+    "warum": "Der ‚Cormen‘ (nach den Autoren oft ‚CLRS‘ genannt) ist das weltweit verbreitetste Lehrbuch der Algorithmen: Sortieren, Suchen, Graphen, dynamische Programmierung, Komplexität. Fast jedes Informatikstudium nutzt es, und es dient als Nachschlagewerk für Bewerbungsgespräche und Berufspraxis.",
+    "einzigartig": {
+     "was_nur_er_kann": "Jeder Algorithmus mit Pseudocode, Korrektheitsbeweis und Laufzeitanalyse – vollständig und genau.",
+     "gegenueber": "Knuths ‚The Art of Computer Programming‘ ist tiefer, aber kaum als Einstieg nutzbar; Sedgewick ist praxisnäher, aber weniger umfassend.",
+     "beleg": "De Gruyter und Schweitzer (Neuauflage 2025); KIT-Katalog (4. Auflage 2013). Verbreitung: aus Wissen."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Algorithmen+Eine+Einf%C3%BChrung+Cormen&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Algorithmen%20Eine%20Einf%C3%BChrung"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Automate the Boring Stuff with Python – kostenlos online",
+    "hersteller": "Al Sweigart",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "online 0 € (englisch, Creative-Commons-Lizenz); gedruckt kostenpflichtig",
+    "warum": "Ein komplettes Programmier-Einsteigerbuch, das vom Autor selbst frei ins Netz gestellt wurde. Man lernt Python an Aufgaben, die sofort Zeit sparen: Dateien umbenennen, Tabellen auswerten, Webseiten abfragen. Für Anfänger ohne Budget der beste Start.",
+    "kostenlos_legal_url": "https://automatetheboringstuff.com/",
+    "kostenlos_hinweis": "Vom Autor unter Creative-Commons-Lizenz frei gegeben, nicht gemeinfrei.",
+    "links": [
+     {
+      "shop": "automatetheboringstuff.com (kostenlos)",
+      "url": "https://automatetheboringstuff.com/"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "The Elements of Computing Systems (Kurs ‚Nand to Tetris‘)",
+    "hersteller": "Noam Nisan, Shimon Schocken",
+    "jahr": "2005 (2. Auflage 2021, aus Wissen)",
+    "deutsche_ausgabe": "nur englisch (MIT Press); keine deutsche Ausgabe bekannt",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "Kursunterlagen und Projekte kostenlos (nicht-kommerziell); Buch gedruckt ca. 40–50 € (Schätzung)",
+    "warum": "Man baut einen Computer selbst – aus einem einzigen Logikbaustein (NAND) über Prozessor, Assembler und Compiler bis zu einem Betriebssystem, auf dem am Ende ein Spiel wie Tetris läuft. Zwölf Projekte, alles am eigenen Rechner im Simulator. Wer das durchzieht, versteht Computer vollständig.",
+    "einzigartig": {
+     "was_nur_er_kann": "Verbindet Hardware und Software in einem einzigen durchgängigen Bauprojekt – kein anderes Buch führt so lückenlos vom Gatter zum Programm.",
+     "gegenueber": "Petzold erklärt dasselbe zum Lesen; Nand to Tetris lässt es einen selbst bauen.",
+     "beleg": "nand2tetris.org (Kurs frei, Teil I Hardware Kap. 1–6, Teil II Software Kap. 7–12); Communications of the ACM."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: das lehrreichste Projekt, das man als Selbstlerner machen kann – aber man braucht einige Wochen Durchhaltevermögen. (sinngemäß aus Wissen)",
+    "kostenlos_legal_url": "https://www.nand2tetris.org/",
+    "links": [
+     {
+      "shop": "nand2tetris.org (Kurs kostenlos)",
+      "url": "https://www.nand2tetris.org/"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=The+Elements+of+Computing+Systems+Nisan+Schocken&i=stripbooks"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Structure and Interpretation of Computer Programs",
+     "hersteller": "Harold Abelson, Gerald Jay Sussman",
+     "wofuer": "der Klassiker über das Denken in Programmen, frei online (CC BY-SA 4.0 laut Wikipedia)"
+    },
+    {
+     "produkt": "The Art of Computer Programming",
+     "hersteller": "Donald E. Knuth",
+     "wofuer": "das monumentale Grundlagenwerk – für Spezialisten (aus Wissen)"
+    },
+    {
+     "produkt": "Moderne Betriebssysteme",
+     "hersteller": "Andrew S. Tanenbaum",
+     "wofuer": "das Standard-Lehrbuch zu Betriebssystemen (aus Wissen)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Petzold, Automate) bis Fortgeschritten (Cormen, Nand to Tetris)",
+   "lesezeit_ca_h": 14,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Bei Programmierbüchern auf die Sprachversion achten (z. B. Python 3) – veraltete Bücher frustrieren.",
+    "Algorithmen-Lehrbücher lohnen sich erst, wenn man schon etwas programmieren kann."
+   ],
+   "vermeiden": [
+    "‚In 24 Stunden lernen‘-Bücher und Kurse, die nur Befehle auswendig lernen lassen"
+   ],
+   "quellen": [
+    {
+     "titel": "jpc: Charles Petzold, Code (mitp 2023)",
+     "url": "https://www.jpc.de/jpcng/books/detail/-/art/charles-petzold-code/hnum/11476798",
+     "art": "katalog"
+    },
+    {
+     "titel": "O'Reilly: Code – Wie Computer funktionieren (deutsche Leseprobe)",
+     "url": "https://www.oreilly.com/library/view/code-wie/9783747506301/Text/k00.html",
+     "art": "verlag"
+    },
+    {
+     "titel": "De Gruyter: Cormen u. a., Algorithmen (Neuauflage)",
+     "url": "https://www.degruyterbrill.com/document/isbn/9783111327471/html",
+     "art": "verlag"
+    },
+    {
+     "titel": "Automate the Boring Stuff with Python (offizielle Seite)",
+     "url": "https://automatetheboringstuff.com/",
+     "art": "verlag"
+    },
+    {
+     "titel": "nand2tetris.org",
+     "url": "https://www.nand2tetris.org/",
+     "art": "institution"
+    },
+    {
+     "titel": "Communications of the ACM: Nand to Tetris",
+     "url": "https://cacm.acm.org/research/nand-to-tetris-building-a-modern-computer-system-from-first-principles",
+     "art": "studie"
+    },
+    {
+     "titel": "Wikipedia: Structure and Interpretation of Computer Programs",
+     "url": "https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs",
+     "art": "lexikon"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preise Petzold (mitp) und Cormen-Neuauflage; Erscheinungsjahre 1990/2005/2021 (aus Wissen)"
+  },
+  {
+   "id": "ingenieurwesen-erfindungen",
+   "name": "Ingenieurwesen & Erfindungen",
+   "warum_wichtig": "Von der Schraube bis zum Smartphone: Wer Maschinen versteht, kann reparieren, verbessern und selbst erfinden.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Das neue große Mammut-Buch der Technik",
+    "hersteller": "David Macaulay (mit Neil Ardley)",
+    "jahr": "1988 (englisch), aktualisierte Neuausgabe 2024",
+    "sprache_original": "Englisch (The Way Things Work)",
+    "deutsche_ausgabe": "Dorling Kindersley, 30.09.2024 (408 Seiten, vollständig überarbeitet, u. a. mit Cybersicherheit); frühere Ausgaben bei Tessloff (1991, 1999).",
+    "preis_ca_eur": 30,
+    "preis_hinweis": "29,95 € laut Verlagsangabe (2024)",
+    "warum": "Macaulay erklärt mit Hunderten detailreicher Zeichnungen, wie Hebel, Motoren, Kameras, Computer und Kraftwerke funktionieren – geordnet nach physikalischen Prinzipien statt nach Geräten. Ein liebenswertes Mammut führt durch das Buch. Es ist für Kinder gemacht und wird von Erwachsenen genauso gern gelesen; das Original wurde ein Bestseller der New York Times.",
+    "einzigartig": {
+     "was_nur_er_kann": "Zeigt in Schnittzeichnungen, dass tausend Geräte auf wenigen Grundprinzipien beruhen – so erkennt man Technik wieder, statt sie auswendig zu lernen.",
+     "gegenueber": "Fotobasierte Technik-Lexika zeigen Geräte, erklären aber selten das gemeinsame Prinzip dahinter.",
+     "beleg": "Dorling Kindersley (Verlagsangaben 2024); Katalog Technisches Museum Wien (Tessloff-Ausgabe 1999)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Das+neue+gro%C3%9Fe+Mammut-Buch+der+Technik+Macaulay&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das%20neue%20gro%C3%9Fe%20Mammut-Buch%20der%20Technik"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Dubbel – Taschenbuch für den Maschinenbau",
+    "hersteller": "begründet von Heinrich Dubbel; herausgegeben u. a. von Beate Bender und Dietmar Göhlich",
+    "jahr": "1914 (erste Auflage); 26. Auflage 2020",
+    "sprache_original": "Deutsch",
+    "deutsche_ausgabe": "Springer Vieweg, 26. Auflage 2020 in drei Bänden (Bd. 1 Grundlagen und Tabellen).",
+    "preis_ca_eur": 150,
+    "preis_hinweis": "Schätzung für das Gesamtwerk, nicht geprüft; über Hochschulbibliotheken oft als E-Book",
+    "warum": "Der ‚Dubbel‘ ist seit über hundert Jahren das Nachschlagewerk der Maschinenbauer: Mechanik, Festigkeit, Werkstoffe, Maschinenelemente, Thermodynamik, Fertigung, Antriebe. Zwischen 1914 und 1994 wurden rund 920.000 Exemplare verkauft – kaum ein Ingenieur im deutschsprachigen Raum kommt an ihm vorbei.",
+    "einzigartig": {
+     "was_nur_er_kann": "Das gesammelte Ingenieurwissen des Maschinenbaus mit Berechnungsverfahren und Tabellen, von Fachleuten laufend aktualisiert.",
+     "gegenueber": "Das ‚Tabellenbuch Metall‘ ist günstiger und für Ausbildung und Werkstatt ideal, aber knapper; ‚Hütte‘ deckt das Ingenieurwesen breiter, weniger tief ab.",
+     "beleg": "Rezension (Springer-Fachzeitschrift 2012) zur 23. Auflage; TUM-Katalog zur 26. Auflage; Verkaufszahl laut Wikipedia."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Dubbel+Taschenbuch+f%C3%BCr+den+Maschinenbau+Springer+Vieweg&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Dubbel%20Taschenbuch%20f%C3%BCr%20den%20Maschinenbau"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Mammut-Buch der Technik – ältere Ausgabe gebraucht",
+    "hersteller": "David Macaulay (Tessloff)",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "gebraucht ca. 5–15 € (Schätzung nach Marktplatz-Angeboten)",
+    "warum": "Die Grundprinzipien – Hebel, Zahnräder, Wärme, Elektrizität – sind in der Tessloff-Ausgabe von 1999 genauso gut erklärt. Es fehlt nur die neueste Digitaltechnik. Für Neugierige und Familien ist das der günstigste Weg zum Klassiker.",
+    "links": [
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Mammut-Buch%20der%20Technik"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Structures: Or Why Things Don't Fall Down",
+    "hersteller": "J. E. Gordon",
+    "jahr": 1978,
+    "deutsche_ausgabe": "nur englisch; keine deutsche Übersetzung gefunden",
+    "preis_ca_eur": 15,
+    "preis_hinweis": "ca., englisches Taschenbuch; nicht einzeln geprüft",
+    "warum": "Warum halten Brücken, Kathedralen, Flugzeugflügel und Knochen – und warum brechen manche plötzlich? Gordon, ein Mitbegründer der modernen Werkstoffwissenschaft, erklärt Spannung, Dehnung und Bruch mit Witz und vielen Alltagsbeispielen. Unter Ingenieuren gilt es als das Buch, das man Laien schenkt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Macht Statik und Festigkeitslehre ohne Formelwust verständlich – von der Hängebrücke bis zum Kleid im Schrägschnitt.",
+     "gegenueber": "Macaulay zeigt, wie Maschinen laufen; Gordon, warum Dinge halten oder versagen.",
+     "beleg": "Händlerangaben (Springer-Nachdruck der Ausgabe 1978, 395 Seiten); buecher.de zum Autor. Ruf unter Ingenieuren: aus Wissen."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: nach dem Buch sieht man in jeder Brücke und jedem Stuhl die Kräfte. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Structures+Or+Why+Things+Don%27t+Fall+Down+Gordon&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Structures%20Gordon"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Tabellenbuch Metall",
+     "hersteller": "Europa-Lehrmittel",
+     "wofuer": "das Standard-Tabellenbuch in Ausbildung und Werkstatt (aus Wissen)"
+    },
+    {
+     "produkt": "Das neue große Mammut-Buch der Technik",
+     "hersteller": "David Macaulay",
+     "wofuer": "als Geschenk für Kinder ab etwa 10 Jahren"
+    },
+    {
+     "produkt": "Längengrad",
+     "hersteller": "Dava Sobel",
+     "wofuer": "die Geschichte einer Erfindung, die die Seefahrt veränderte (siehe Wissenschaftsgeschichte)"
+    }
+   ],
+   "fuer_wen": "Einsteiger und Familien (Macaulay) bis Ingenieure (Dubbel)",
+   "lesezeit_ca_h": 10,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Macaulay ist ein Blätter- und Nachschlagebuch – man muss es nicht von vorn bis hinten lesen.",
+    "Für Ausbildung und Prüfung zählt oft eine bestimmte Auflage des Tabellenbuchs; vorher fragen."
+   ],
+   "vermeiden": [
+    "‚Erfindungen, die die Industrie verheimlicht‘-Bücher ohne Quellen"
+   ],
+   "quellen": [
+    {
+     "titel": "Dorling Kindersley: Das neue große Mammut-Buch der Technik (Verlagsblatt)",
+     "url": "https://www.dorlingkindersley.de/9783831049691.pdf",
+     "art": "verlag"
+    },
+    {
+     "titel": "Technisches Museum Wien, Katalog: Das neue Mammut-Buch der Technik (1999)",
+     "url": "https://webopac.technischesmuseum.at/Details/fullCatalogue/2731",
+     "art": "katalog"
+    },
+    {
+     "titel": "Springer-Fachzeitschrift: Rezension Dubbel 23. Auflage",
+     "url": "https://link.springer.com/content/pdf/10.1007/s35148-012-0348-5.pdf",
+     "art": "rezension"
+    },
+    {
+     "titel": "TUM-Katalog: Dubbel, Band 1 Grundlagen und Tabellen",
+     "url": "https://search.ub.tum.de/vufind/Record/DE-604.BV048597456",
+     "art": "katalog"
+    },
+    {
+     "titel": "Thalia: J. E. Gordon, Structures",
+     "url": "https://www.thalia.de/shop/home/artikeldetails/A1032472741",
+     "art": "katalog"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preis Dubbel 26. Auflage bzw. Nachfolgeauflage; deutsche Übersetzung von Gordon (DNB-Suche)"
+  },
+  {
+   "id": "klima-umwelt",
+   "name": "Klima & Umwelt",
+   "warum_wichtig": "Klimawandel und Artensterben sind die großen Themen unserer Zeit – wer die Fakten kennt, kann mitreden und vernünftig entscheiden.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Der stumme Frühling",
+    "hersteller": "Rachel Carson",
+    "jahr": 1962,
+    "sprache_original": "Englisch (Silent Spring)",
+    "deutsche_ausgabe": "Übersetzt von Margaret Auer; Biederstein 1963, dtv 1968; heute bei C.H. Beck (Paperback, mit Vorwort von Joachim Radkau bzw. in neuerer Ausgabe von Jill Lepore).",
+    "preis_ca_eur": 16,
+    "preis_hinweis": "Schätzung, Beck-Paperback; Preis nicht geprüft; gebraucht ab ca. 5 €",
+    "warum": "Die Meeresbiologin Rachel Carson zeigte 1962, wie Pestizide wie DDT sich in der Nahrungskette anreichern und Vögel, Fische und am Ende Menschen gefährden. Das Buch löste einen Sturm aus, verkaufte sich bis zu Carsons Tod 1964 rund eine Million Mal und gilt als Initialzündung der modernen Umweltbewegung. Es ist bis heute ein Musterbeispiel dafür, wie ein Sachbuch Politik verändern kann.",
+    "einzigartig": {
+     "was_nur_er_kann": "Verbindet genaue Wissenschaft mit literarischer Kraft so, dass es Gesetze und eine ganze Bewegung angestoßen hat.",
+     "gegenueber": "Neuere Klimabücher sind aktueller; keines hatte eine vergleichbare historische Wirkung.",
+     "beleg": "Christof Mauch, Zeithistorische Forschungen 2012 (deutsche Ausgaben 1963/1968); der Freitag / The Guardian (rund 1 Mio. Exemplare bis 1964)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Der+stumme+Fr%C3%BChling+Rachel+Carson&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der%20stumme%20Fr%C3%BChling"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "IPCC Sechster Sachstandsbericht – Synthesebericht (AR6 SYR)",
+    "hersteller": "Weltklimarat IPCC (Hunderte Autorinnen und Autoren aus aller Welt)",
+    "jahr": 2023,
+    "sprache_original": "Englisch",
+    "deutsche_ausgabe": "Hauptaussagen und Zusammenfassung für politische Entscheidungsträger auf Deutsch über die Deutsche IPCC-Koordinierungsstelle.",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "kostenlos als PDF",
+    "warum": "Der Synthesebericht fasst den gesamten sechsten Sachstandsbericht zusammen – den weltweiten Forschungsstand zu Ursachen, Folgen und Gegenmaßnahmen des Klimawandels. Er wurde im März 2023 in Interlaken von allen Regierungen Zeile für Zeile abgestimmt und diente als Grundlage der ersten globalen Bestandsaufnahme unter dem Pariser Abkommen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Keine andere Quelle bündelt so viele Studien mit so strenger Begutachtung und Angabe, wie sicher jede Aussage ist.",
+     "gegenueber": "Sachbücher wählen aus und erzählen; der IPCC wägt ab und kennzeichnet Unsicherheiten.",
+     "beleg": "Umweltbundesamt und Germanwatch zum Synthesebericht (58. IPCC-Sitzung, Interlaken, März 2023)."
+    },
+    "kostenlos_legal_url": "https://www.ipcc.ch/report/ar6/syr/",
+    "kostenlos_hinweis": "Frei abrufbar, aber kein gemeinfreier Text im rechtlichen Sinn.",
+    "links": [
+     {
+      "shop": "IPCC (Synthesebericht, kostenlos)",
+      "url": "https://www.ipcc.ch/report/ar6/syr/"
+     },
+     {
+      "shop": "Deutsche IPCC-Koordinierungsstelle",
+      "url": "https://www.de-ipcc.de/"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Der Klimawandel. Diagnose, Prognose, Therapie",
+    "hersteller": "Stefan Rahmstorf, Hans Joachim Schellnhuber",
+    "preis_ca_eur": 12,
+    "preis_hinweis": "ca., Reihe C.H. Beck Wissen; Preis nicht einzeln geprüft",
+    "warum": "Zwei der bekanntesten deutschen Klimaforscher vom Potsdam-Institut für Klimafolgenforschung fassen auf rund 140 Seiten zusammen, was man über Ursachen, Folgen und Lösungen wissen muss. Seit 2006 immer wieder überarbeitet (8. Auflage 2018) – der kompakteste seriöse Einstieg auf Deutsch zum Taschenbuchpreis.",
+    "einzigartig": {
+     "was_nur_er_kann": "Der ganze Stand der Klimaforschung an einem Nachmittag, von Forschern, die selbst am IPCC mitgearbeitet haben (aus Wissen).",
+     "gegenueber": "Der IPCC-Bericht ist umfassender, aber schwer lesbar; Meinungsbücher sind lebendiger, aber einseitiger.",
+     "beleg": "C.H. Beck-Leseprobe (8., vollständig überarbeitete Auflage 2018, 144 Seiten); PIK-Publikationsseite."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Der+Klimawandel+Diagnose+Prognose+Therapie+Rahmstorf+Schellnhuber&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der%20Klimawandel%20Rahmstorf"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Sustainable Energy – without the hot air",
+    "hersteller": "David J. C. MacKay",
+    "jahr": "2008",
+    "deutsche_ausgabe": "Englisch; freie Übersetzungen in andere Sprachen, laut Quellen auch Deutsch (Titel nicht geprüft).",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "kostenlos als PDF vom Autor; gedruckt ca. 20–30 € (Schätzung)",
+    "warum": "Ein Physikprofessor aus Cambridge rechnet mit einfachen Zahlen nach, wie viel Energie wir verbrauchen und wie viel Wind, Sonne, Kernkraft und Sparen realistisch liefern können. Ohne Ideologie, mit vielen Grafiken – danach kann man jede Energiedebatte selbst überschlagen. MacKay wurde später wissenschaftlicher Chefberater des britischen Energieministeriums.",
+    "einzigartig": {
+     "was_nur_er_kann": "Bringt alles auf eine Einheit (Kilowattstunden pro Person und Tag) und macht Energiefragen damit nachrechenbar.",
+     "gegenueber": "Die meisten Klima- und Energiebücher argumentieren; MacKay rechnet und lässt die Leser entscheiden.",
+     "beleg": "University of Cambridge Impact Map (über 75.000 gedruckte Exemplare, über 557.000 Downloads, 22 Sprachen); Physics World."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: das ehrlichste Energiebuch überhaupt; auch wer andere Schlüsse zieht, übernimmt seine Rechenweise. (sinngemäß aus Wissen)",
+    "kostenlos_legal_url": "http://www.withouthotair.com/",
+    "links": [
+     {
+      "shop": "withouthotair.com (kostenlos)",
+      "url": "http://www.withouthotair.com/"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Sustainable+Energy+without+the+hot+air+MacKay&i=stripbooks"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Die Grenzen des Wachstums",
+     "hersteller": "Donella und Dennis Meadows u. a. (Club of Rome)",
+     "wofuer": "der Bericht von 1972, der die Umweltdebatte weltweit prägte (aus Wissen)"
+    },
+    {
+     "produkt": "Der stumme Frühling",
+     "hersteller": "Rachel Carson",
+     "wofuer": "als Hörbuch oder Schullektüre zur Geschichte der Umweltbewegung"
+    },
+    {
+     "produkt": "IPCC – Zusammenfassung für die politische Entscheidungsfindung",
+     "hersteller": "IPCC / Deutsche IPCC-Koordinierungsstelle",
+     "wofuer": "die kurze, offizielle Fassung auf Deutsch"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Carson, Rahmstorf/Schellnhuber) bis Fortgeschritten (MacKay, IPCC)",
+   "lesezeit_ca_h": 9,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Bei Klimabüchern auf das Erscheinungsjahr achten – Zahlen zu Emissionen und Temperaturen ändern sich schnell.",
+    "Carsons Buch ist ein historisches Dokument; Details zu einzelnen Stoffen sind heute anders geregelt."
+   ],
+   "vermeiden": [
+    "Bücher, die den menschengemachten Klimawandel bestreiten – sie widersprechen dem Forschungsstand",
+    "Weltuntergangs-Bücher ohne Quellenangaben"
+   ],
+   "quellen": [
+    {
+     "titel": "Zeithistorische Forschungen: Christof Mauch über Silent Spring (2012)",
+     "url": "https://doks.zeitgeschichte-digital.de/doks/files/1603/ZF_1_2012_156_160_Mauch.pdf",
+     "art": "studie"
+    },
+    {
+     "titel": "der Freitag: Ein stilles Vermächtnis (Rachel Carson)",
+     "url": "https://www.freitag.de/autoren/the-guardian/ein-stilles-vermachtnis",
+     "art": "presse"
+    },
+    {
+     "titel": "Schweitzer: Carson, Der stumme Frühling (C.H. Beck)",
+     "url": "https://www.schweitzer-online.de/en/buch/Carson/stumme-Fruehling/9783406731778/B409303/",
+     "art": "katalog"
+    },
+    {
+     "titel": "Umweltbundesamt: IPCC-Synthesebericht",
+     "url": "https://www.umweltbundesamt.de/node/103683",
+     "art": "institution"
+    },
+    {
+     "titel": "Germanwatch: Kernbotschaften des Syntheseberichts",
+     "url": "https://www.germanwatch.org/de/blog/ipcc-treffen-interlaken-das-sind-die-wichtigsten-kernbotschaften-des-syntheseberichts",
+     "art": "presse"
+    },
+    {
+     "titel": "IPCC: AR6 Synthesis Report",
+     "url": "https://www.ipcc.ch/report/ar6/syr/",
+     "art": "institution"
+    },
+    {
+     "titel": "Perlentaucher: Rahmstorf/Schellnhuber, Der Klimawandel",
+     "url": "https://perlentaucher.de/buch/stefan-rahmstorf-hans-j-schellnhuber/der-klimawandel.html",
+     "art": "rezension"
+    },
+    {
+     "titel": "University of Cambridge: Sustainable energy – without the hot air (Impact)",
+     "url": "https://impactmap.cam.ac.uk/sustainable-energy-without-the-hot-air-and-a-global-calculator-for-energy-policy/",
+     "art": "institution"
+    },
+    {
+     "titel": "Physics World: Sustainability made simple",
+     "url": "https://physicsworld.com/a/sustainability-made-simple/",
+     "art": "rezension"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preise Beck-Ausgaben; deutsche MacKay-Übersetzung (Titel, Link); Links ipcc.ch/de-ipcc.de einmal anklicken"
+  },
+  {
+   "id": "wissenschaftsgeschichte",
+   "name": "Wissenschaftsgeschichte",
+   "warum_wichtig": "Wer weiß, wie Wissen entstanden ist, erkennt auch, warum man ihm trauen kann – und wann Vorsicht angebracht ist.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Eine kurze Geschichte von fast allem",
+    "hersteller": "Bill Bryson",
+    "jahr": 2003,
+    "sprache_original": "Englisch (A Short History of Nearly Everything)",
+    "deutsche_ausgabe": "Übersetzt von Sebastian Vogel, Goldmann (Taschenbuch seit 2005); auch eine Ausgabe für junge Leser.",
+    "preis_ca_eur": 14,
+    "preis_hinweis": "ca., Goldmann-Taschenbuch; Preis nicht einzeln geprüft; gebraucht ab ca. 3 €",
+    "warum": "Bryson wollte als Erwachsener endlich verstehen, wie man weiß, was man weiß – wie alt die Erde ist, wie schwer ein Atom, woher das Leben kommt. Er erzählt die Geschichte der Naturwissenschaften als Geschichte der oft schrulligen Menschen, die sie entdeckt haben. Das Buch gewann 2004 den Aventis-Preis für Wissenschaftsbücher und 2005 den EU-Descartes-Preis für Wissenschaftskommunikation.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein einziger Band vom Urknall bis zum Menschen, der Physik, Geologie, Chemie und Biologie verbindet – und dabei Spaß macht.",
+     "gegenueber": "Fachgeschichten sind genauer, aber auf ein Fach beschränkt; Bryson liefert den großen Zusammenhang.",
+     "beleg": "Physics World (Aventis-Preis 2004); Wikipedia (Descartes-Preis 2005); Royal-Society-Umfrage 2017 Platz 2."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Eine+kurze+Geschichte+von+fast+allem+Bryson&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine%20kurze%20Geschichte%20von%20fast%20allem"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Die Struktur wissenschaftlicher Revolutionen",
+    "hersteller": "Thomas S. Kuhn",
+    "jahr": 1962,
+    "sprache_original": "Englisch (The Structure of Scientific Revolutions)",
+    "deutsche_ausgabe": "Suhrkamp, Reihe suhrkamp taschenbuch wissenschaft Band 25 (seit 1973; 2. Auflage 1976 mit Postskriptum von 1969).",
+    "preis_ca_eur": 16,
+    "preis_hinweis": "ca., stw-Taschenbuch; Preis nicht einzeln geprüft",
+    "warum": "Kuhn zeigte, dass Wissenschaft nicht gleichmäßig voranschreitet, sondern in Phasen ‚normaler Wissenschaft‘ und plötzlicher Umbrüche, in denen ein ganzes Weltbild ersetzt wird. Von ihm stammt der Begriff ‚Paradigmenwechsel‘. Das Buch ist Pflichtlektüre in Wissenschaftsgeschichte und -philosophie und wird bis heute diskutiert.",
+    "einzigartig": {
+     "was_nur_er_kann": "Liefert das Denkmodell, mit dem man Umbrüche wie Kopernikus, Darwin oder Einstein überhaupt beschreiben kann.",
+     "gegenueber": "Popper fragt, wie Wissenschaft sein soll; Kuhn beschreibt, wie sie tatsächlich abläuft.",
+     "beleg": "Bibliothekskataloge (ÖAW, Open Library) zu Reihe und Auflagen; Begriff ‚Paradigmenwechsel‘: aus Wissen."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Die+Struktur+wissenschaftlicher+Revolutionen+Kuhn&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Die%20Struktur%20wissenschaftlicher%20Revolutionen"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Bryson als Taschenbuch gebraucht oder aus der Bibliothek",
+    "hersteller": "Goldmann / öffentliche Bibliotheken",
+    "preis_ca_eur": 4,
+    "preis_hinweis": "gebraucht ca. 3–6 € (Schätzung nach Marktplatz-Angeboten); in Bibliotheken fast immer vorhanden",
+    "warum": "Kaum ein Sachbuch wurde so oft verkauft – entsprechend viele gut erhaltene Exemplare gibt es gebraucht für wenige Euro. Der Inhalt ist zeitlos genug, dass ältere Auflagen völlig reichen.",
+    "links": [
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine%20kurze%20Geschichte%20von%20fast%20allem"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Längengrad",
+    "hersteller": "Dava Sobel",
+    "jahr": "1995 (deutsch 1996)",
+    "deutsche_ausgabe": "Berlin Verlag 1996; Taschenbuch BvT 2003; Piper (übersetzt von Matthias Fienbork), Neuausgabe 2025.",
+    "preis_ca_eur": 12,
+    "preis_hinweis": "ca., Piper-Taschenbuch; Preis nicht geprüft; gebraucht ab ca. 3 €",
+    "warum": "Im 18. Jahrhundert konnten Schiffe ihre Position in Ost-West-Richtung nicht bestimmen – Tausende Seeleute starben. Der Uhrmacher John Harrison löste das Problem mit einer Uhr, die auch auf schwankender See genau ging, und musste dafür jahrzehntelang gegen das Establishment kämpfen. Nur rund 240 Seiten, spannend wie ein Roman.",
+    "einzigartig": {
+     "was_nur_er_kann": "Zeigt an einer einzigen Erfindung, wie Technik, Wissenschaft und Politik zusammenhängen.",
+     "gegenueber": "Bryson bietet den großen Überblick; Sobel die perfekt erzählte Einzelgeschichte.",
+     "beleg": "Lesejury/Piper (Neuausgabe 31.10.2025); Rezension wissenschaft.de; Open Library."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: an einem Wochenende gelesen, danach schaut man Uhren anders an. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=L%C3%A4ngengrad+Dava+Sobel&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=L%C3%A4ngengrad"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Die Atombombe oder Die Geschichte des 8. Schöpfungstages",
+     "hersteller": "Richard Rhodes",
+     "wofuer": "die Entstehung der Kernphysik bis zur Bombe – Pulitzerpreis 1988 (aus Wissen)"
+    },
+    {
+     "produkt": "Galileos Tochter",
+     "hersteller": "Dava Sobel",
+     "wofuer": "Galilei und sein Prozess, erzählt über Briefe seiner Tochter"
+    },
+    {
+     "produkt": "Logik der Forschung",
+     "hersteller": "Karl Popper",
+     "wofuer": "das Gegenstück zu Kuhn: was eine wissenschaftliche Aussage ausmacht (aus Wissen)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Bryson, Sobel) bis Fortgeschritten (Kuhn)",
+   "lesezeit_ca_h": 18,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Bryson ist ein Erzähler, kein Historiker – für Zitate und Jahreszahlen in Arbeiten lieber Fachliteratur nutzen.",
+    "Kuhn ist dicht geschrieben; das Postskriptum am Ende beantwortet viele Missverständnisse."
+   ],
+   "vermeiden": [
+    "Bücher über ‚unterdrückte Genies‘ ohne Belege"
+   ],
+   "quellen": [
+    {
+     "titel": "Physics World: Bill Bryson bags book prize (Aventis 2004)",
+     "url": "https://physicsworld.com/a/bill-bryson-bags-book-prize/",
+     "art": "presse"
+    },
+    {
+     "titel": "Wikipedia: A Short History of Nearly Everything",
+     "url": "https://en.wikipedia.org/wiki/A_Short_History_of_Nearly_Everything",
+     "art": "lexikon"
+    },
+    {
+     "titel": "Goldmann-Leseprobe: Eine kurze Geschichte von fast allem",
+     "url": "https://lesejury.de/media/samples/717/9783442460717_leseprobe.pdf",
+     "art": "verlag"
+    },
+    {
+     "titel": "Open Library: Kuhn, Die Struktur wissenschaftlicher Revolutionen (stw 25)",
+     "url": "https://openlibrary.org/books/OL9050459M",
+     "art": "katalog"
+    },
+    {
+     "titel": "ÖAW-Bibliothek: Kuhn, Ausgaben",
+     "url": "https://oeaw.ac.at/resources/Record/990001684760504498/Versions",
+     "art": "katalog"
+    },
+    {
+     "titel": "Lesejury/Piper: Dava Sobel, Längengrad (2025)",
+     "url": "https://www.lesejury.de/dava-sobel/buecher/laengengrad/9783492407229",
+     "art": "verlag"
+    },
+    {
+     "titel": "wissenschaft.de: Längengrad (Rezension)",
+     "url": "https://wissenschaft.de/artikel/laengengrad-von-dava-sobel-2",
+     "art": "rezension"
+    }
+   ],
+   "sicherheit": "belegt",
+   "neu_pruefen": "Taschenbuchpreise Goldmann, Suhrkamp, Piper"
+  },
+  {
+   "id": "gehirn-denken",
+   "name": "Gehirn & Denken",
+   "warum_wichtig": "Das Gehirn steuert alles, was wir wahrnehmen und entscheiden – und es täuscht uns öfter, als wir glauben.",
+   "gral": {
+    "art": "bestes populäres Buch",
+    "produkt": "Der Mann, der seine Frau mit einem Hut verwechselte",
+    "hersteller": "Oliver Sacks",
+    "jahr": 1985,
+    "sprache_original": "Englisch (The Man Who Mistook His Wife for a Hat)",
+    "deutsche_ausgabe": "Übersetzt von Dirk van Gunsteren, Rowohlt (rororo-Taschenbuch seit 1990, Neuausgabe 2023 mit 352 Seiten).",
+    "preis_ca_eur": 14,
+    "preis_hinweis": "ca., rororo-Taschenbuch; Preis nicht einzeln geprüft; gebraucht ab ca. 3 €",
+    "warum": "Der Neurologe Oliver Sacks erzählt Fallgeschichten seiner Patienten: einen Musiker, der Gesichter nicht mehr erkennt, einen Mann ohne Gedächtnis, Zwillinge, die mit Primzahlen spielen. Jede Geschichte zeigt, was im Gehirn passiert, wenn ein Teil ausfällt – und wie Menschen trotzdem ihren Weg finden. Das Buch hat die Gattung der neurologischen Fallgeschichte für ein breites Publikum geöffnet.",
+    "einzigartig": {
+     "was_nur_er_kann": "Verbindet Hirnforschung mit tiefem Respekt für den einzelnen Menschen – Medizin als Erzählung.",
+     "gegenueber": "Lehrbücher erklären Hirnregionen; Sacks zeigt, wie sich ihr Ausfall von innen anfühlt.",
+     "beleg": "jpc und Open Library (Rowohlt-Ausgaben, Übersetzung Dirk van Gunsteren); Wirkung auf die Gattung: aus Wissen."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Der+Mann+der+seine+Frau+mit+einem+Hut+verwechselte+Oliver+Sacks&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der%20Mann%20der%20seine%20Frau%20mit%20einem%20Hut%20verwechselte"
+     }
+    ]
+   },
+   "fach_standardwerk": {
+    "art": "Fach-Standardwerk",
+    "produkt": "Neurowissenschaften. Ein grundlegendes Lehrbuch für Biologie, Medizin und Psychologie",
+    "hersteller": "Mark F. Bear, Barry W. Connors, Michael A. Paradiso (deutsch hg. von Andreas K. Engel)",
+    "jahr": "4. deutsche Auflage 2018",
+    "sprache_original": "Englisch (Neuroscience: Exploring the Brain)",
+    "deutsche_ausgabe": "Springer Spektrum 2018, übersetzt von Andreas Held und Monika Niehaus (rund 1.000 Seiten).",
+    "preis_ca_eur": 80,
+    "preis_hinweis": "Schätzung, Preis nicht geprüft; über Hochschulbibliotheken oft als E-Book",
+    "warum": "Das ‚Bear‘-Lehrbuch erklärt das Nervensystem vom einzelnen Neuron über Sinne und Bewegung bis zu Gedächtnis, Sprache und psychischen Erkrankungen – verständlich und hervorragend bebildert. Die 4. Auflage enthält neuere Methoden wie Optogenetik und Konnektomik. Es ist im Studium von Biologie, Medizin und Psychologie weit verbreitet.",
+    "einzigartig": {
+     "was_nur_er_kann": "Führt ohne Vorkenntnisse in die gesamte Hirnforschung ein und bleibt dabei auf Hochschulniveau.",
+     "gegenueber": "Kandels ‚Principles of Neural Science‘ ist das umfassendere Referenzwerk, aber deutlich schwerer.",
+     "beleg": "TUM-Katalog (4. Auflage 2018); Rezension Spektrum der Wissenschaft (3. Auflage)."
+    },
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Neurowissenschaften+Bear+Connors+Paradiso+Springer&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Neurowissenschaften%20Bear%20Connors%20Paradiso"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Sacks als rororo-Taschenbuch gebraucht",
+    "hersteller": "Rowohlt",
+    "preis_ca_eur": 4,
+    "preis_hinweis": "gebraucht ca. 3–6 € (Schätzung nach Marktplatz-Angeboten); in Bibliotheken fast immer vorhanden",
+    "warum": "Die Fallgeschichten veralten nicht – eine ältere Taschenbuchausgabe ist inhaltlich gleichwertig und kostet gebraucht oft weniger als ein Kaffee.",
+    "links": [
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der%20Mann%20der%20seine%20Frau%20mit%20einem%20Hut%20verwechselte"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Die blinde Frau, die sehen kann. Rätselhafte Phänomene unseres Bewußtseins",
+    "hersteller": "Vilayanur S. Ramachandran, Sandra Blakeslee",
+    "jahr": "1998 (deutsch 2001)",
+    "deutsche_ausgabe": "Rowohlt 2001 (rund 510 Seiten); oft nur noch gebraucht.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "gebraucht ca. 5–12 € (Schätzung)",
+    "warum": "Ramachandran erforscht Phantomschmerzen in amputierten Gliedmaßen – und heilte manche davon mit einem einfachen Spiegelkasten (aus Wissen). Aus solchen Fällen leitet er ab, wie das Gehirn unser Körperbild und Bewusstsein zusammensetzt. Spannend wie Sacks, aber mit mehr Experimenten, die man teils selbst nachmachen kann.",
+    "einzigartig": {
+     "was_nur_er_kann": "Zeigt, wie man mit einfachen, genialen Versuchen große Fragen zum Bewusstsein beantworten kann.",
+     "gegenueber": "Sacks beobachtet und erzählt; Ramachandran stellt Hypothesen auf und testet sie.",
+     "beleg": "Deutsche Digitale Bibliothek (Rowohlt 2001, ISBN 9783498057503); Rezension wissenschaft.de; Wikipedia ‚Phantoms in the Brain‘."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß: die Kapitel über Phantomglieder vergisst man nie. (sinngemäß aus Wissen)",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Die+blinde+Frau+die+sehen+kann+Ramachandran&i=stripbooks"
+     },
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Die%20blinde%20Frau%20die%20sehen%20kann"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Schnelles Denken, langsames Denken",
+     "hersteller": "Daniel Kahneman",
+     "wofuer": "Denkfehler und Entscheidungen, vom Wirtschaftsnobelpreisträger 2002; einige zitierte Studien ließen sich später nicht bestätigen (aus Wissen)"
+    },
+    {
+     "produkt": "Auf der Suche nach dem Gedächtnis",
+     "hersteller": "Eric Kandel",
+     "wofuer": "Autobiografie und Gedächtnisforschung eines Medizin-Nobelpreisträgers (aus Wissen)"
+    },
+    {
+     "produkt": "Onkel Wolfram",
+     "hersteller": "Oliver Sacks",
+     "wofuer": "Sacks' Kindheitserinnerungen (siehe Chemie)"
+    }
+   ],
+   "fuer_wen": "Einsteiger (Sacks, Ramachandran) bis Fortgeschritten (Bear u. a.)",
+   "lesezeit_ca_h": 9,
+   "gemeinfrei": false,
+   "worauf_achten": [
+    "Fallgeschichten sind Einzelfälle – sie zeigen Möglichkeiten, keine Diagnosen.",
+    "Bei Psychologie-Bestsellern prüfen, ob die zitierten Studien wiederholt bestätigt wurden."
+   ],
+   "vermeiden": [
+    "‚Gehirnjogging‘- und ‚10 % des Gehirns‘-Bücher – das ist ein Mythos"
+   ],
+   "quellen": [
+    {
+     "titel": "jpc: Sacks, Der Mann, der seine Frau mit einem Hut verwechselte (rororo 2023)",
+     "url": "https://www.jpc.de/jpcng/books/detail/-/art/oliver-sacks-der-mann-der-seine-frau-mit-einem-hut-verwechselte/hnum/11445302",
+     "art": "katalog"
+    },
+    {
+     "titel": "Open Library: Rowohlt-Taschenbuchausgabe (van Gunsteren)",
+     "url": "https://openlibrary.org/books/OL9048327M",
+     "art": "katalog"
+    },
+    {
+     "titel": "TUM-Katalog: Bear/Connors/Paradiso, Neurowissenschaften, 4. Auflage",
+     "url": "https://search.ub.tum.de/vufind/Record/DE-604.BV045274973",
+     "art": "katalog"
+    },
+    {
+     "titel": "Spektrum der Wissenschaft: Rezension Neurowissenschaften",
+     "url": "https://www.spektrum.de/rezension/neurowissenschaften/1010658",
+     "art": "rezension"
+    },
+    {
+     "titel": "Deutsche Digitale Bibliothek: Ramachandran, Die blinde Frau, die sehen kann",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/HPUTW23VAAOO2MDPXMZSIL56UZLIKBLD",
+     "art": "katalog"
+    },
+    {
+     "titel": "wissenschaft.de: Reise ins Wunderland (Rezension Ramachandran)",
+     "url": "https://wissenschaft.de/artikel/reise-ins-wunderland-die-blinde",
+     "art": "rezension"
+    },
+    {
+     "titel": "Perlentaucher: Kahneman, Schnelles Denken, langsames Denken",
+     "url": "https://perlentaucher.de/buch/daniel-kahneman/schnelles-denken-langsames-denken.html",
+     "art": "rezension"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preise rororo und Springer-Lehrbuch; Spiegelkasten-Angabe (aus Wissen)"
+  }
+ ]
+}

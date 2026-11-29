@@ -1,0 +1,26 @@
+# Notizen Apps-Recherche (nur WebSearch, WebFetch blockiert)
+- Obsidian: frei auch beruflich seit 20.02.2025 (obsidian.md/blog/free-for-work); Sync ~4$/Mon jährl.; Publish 8$/Mon
+- Todoist vs TickTick: TickTick Pomodoro+Habit+Kalender eingebaut; Things 3 Einmalkauf, nur Apple
+- Bitwarden Premium 19,80$/J seit Jan 2026 (vorher 10$), Families 47,88$/J (alternativeto 2026/1, Fast Company)
+- 1Password Indiv. 47,88$/J ab 27.03.2026 (vorher 35,88), Families 71,88$ (MacRumors 24.02.2026); EU: Abo endet, wenn man nicht zustimmt
+- Proton Pass Plus 1,99$/Mon jährl. (23,88$/J) nach Preissenkung; Free 10 Aliase, Plus unbegrenzt
+- test.de: Passwort-Manager-Test, zwei Testsieger 38-53 €/J; Open-Source-Seite nennt KeePassXC, Proton Pass, Bitwarden
+- VPN: rtings: Mullvad best VPN tested; Windscribe Free best free; Proton VPN Free no data cap; Update 24.04.2026. Mullvad seit Jan 2026 nur WireGuard (GotaTun Rust)
+- Windscribe Build-a-Plan 1$/Standort/Mon, min 3$; Pro jährlich 69$
+- 2FA: Ente Auth (E2E Sync, alle Plattformen, Audit), 2FAS, Aegis (Android)
+- AV-Test 2026: Defender 6/6 Schutz, 17,5–18 Punkte; Bitdefender 18 Punkte; AV-Comparatives Sep 2026 Bitdefender 99,98 %
+- uBlock Origin: Chrome-Store Aug 2026 alle MV2 entfernt; uBO voll nur Firefox; uBO Lite in Chrome
+- Foto: Lightroom (Generativ Entfernen, Wirecutter best), LR 1TB 14,99$/Mon ab 20.03.2026; Mobile-Plan 4,99$/Mon; Snapseed 3.0 iOS Juni 2025, 4.0 Android Mai 2026 (PetaPixel 11.05.2026), Kamera Pro-Modus, gratis ohne Werbung; Darkroom iOS
+- Video: LumaFusion 29,99$ einmalig, 6+6 Spuren (12 per Kauf), Creator Pass 9,99$/M; CapCut 2026: Pro umbenannt Standard, neue Pro teurer, 1080p+ Export teils bezahlt, AGB 15.04.2026 breite Lizenz; Edits (Meta) gratis ohne Wasserzeichen, 4K; VN gratis ohne WZ; DaVinci Resolve iPad gratis, Studio ~95$ einmalig; Premiere Rush endet 30.09.2026
+- Sprachen: Reddit: Anki = Vokabel-Gral (kein Kurs), Duolingo Begleiter; Babbel Grammatik; Busuu Community-Korrektur; test.de Vokabeltrainer: nur Busuu „gut“ (alt). AnkiMobile 24,99$ einmalig, FSRS eingebaut; AnkiDroid frei. Language Reactor Pro ~5$/Mon, Chrome-Erweiterung Netflix/YouTube, Doppel-Untertitel.
+- Rhetorik: Yoodli Starter 5 Sitzungen (lebenslang), Pro ~8$/Mon jährl. (11$ monatl.), Advanced 20$; Deutsch unterstützt (support.yoodli.ai Localization); Orai (vorbereitete Rede), VirtualSpeech (Quest, gratis+Add-ons, 3,4-3,7 Sterne)
+- Finanzen: Finanztest 11/2023: 13 Haushaltsbuch-Apps, mit Kontoverknüpfung besser; Finanzguru angeblich Testsieger (mystipendium, unbestätigt); Finanzguru Basis gratis (Multibanking, Vertragserkennung, Kündigungsservice, 1 Budget, 3 Mon Historie), Plus ~2,99€/Mon oder 0,99€/Woche (Preistests!). MoneyMoney 79,99 € Einmal (seit 09/2026, vorher 39,99), Entwicklung 2026 stockend (ifun 02.09.2026). Banking4 Home Einmalkauf 40 € Win / 9,99 € mobil (konto.org 04/2026). YNAB 101,99 €/J EU, Europa-Bankimport nur teils (Plaid seit 02/2025). Actual Budget: frei/Open Source, Enable Banking seit 26.6.0 experimentell, GoCardless keine Neukunden seit 07/2025.
+- Krypto-Wallet: Trezor Safe 5 ~129$, Safe 7 249 €/$ (TROPIC01 offen prüfbares Secure Element + EAL6+, Post-Quanten-Signatur für Firmware), BitBox02 Nova ~149$ (Swiss, microSD-Backup), Ledger Nano X 99-149$ (Bluetooth)
+- Krypto-Tracker/Steuer: Blockpit (AT, Anlage SO, WISO-Export, Tracking gratis, Report 49-549 €/J; BTC-ECHO Community Award Sieger 4,6/5), CoinTracking (Finanzwissen Testsieger 2026 92 %, Starter 39 €/J 200 Tx), Divly; DAC8 seit 01.01.2026 Meldepflicht; § 23 EStG 1 Jahr Haltefrist
+- Anytype: lokal gratis, P2P-Sync, EU-Backup-Knoten; Free-Speicher 100 MB–1 GB (uneinig); kein Web-Client
+- BitBox02 Nova ~175 € (1. Gen 149 €), microSD verschlüsselt, Bluetooth, iPhone; Multi + Bitcoin-only
+- Todoist Pro 60$/J seit 10.12.2025 (7$/Mon monatl.), Ramble Sprache→Aufgaben 38 Sprachen; TickTick Premium 35,99$/J
+- Mullvad 5 €/Mon (60 €/J), Kontonummer statt E-Mail, Bargeld per Post, 5 Geräte, kein Auto-Abo
+- Windscribe Free 10 GB/Mon (mit E-Mail; 2 GB ohne), unbegrenzt Geräte (security.org 07/2026)
+- YubiKey 5C NFC 58$, Security Key C NFC 29$, Firmware 5.7+: 100 Passkeys (vorher 25), Firmware nicht aktualisierbar; Token2 PIN+ R3 ~24$, 300 Passkeys, FIDO L2
+- Darkroom iOS: 4,99$/M, 32,99$/J, Lifetime 99,99$ (regional verschieden); Batch-Bearbeitung mobil; RAW/ProRAW

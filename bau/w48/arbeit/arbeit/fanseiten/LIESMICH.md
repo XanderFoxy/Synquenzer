@@ -31,3 +31,10 @@ Lokal ablegen (dann auch offline): `python3 -I bau-werkzeug/hole_bilder.py .` un
 
 ## Fassung
 Der Bau setzt in `sw.js` und `index.html` automatisch eine neue Fassung (Prüfsumme über alle Dateien) – so kommt jedes Update auf dem iPhone an.
+
+## „Wusstest du?“ (seit 29.11.2026)
+`S.wusst(text, ziel, titel=…)` – jede Karte braucht eine Überschrift (Thema oder Frage). Beim Bau ergänzt
+`fs_hilfe.wusstest_aufbereiten()` fehlende Titel aus dem Ziel-Eintrag, nimmt ganze Sätze (kein Schnitt nach „27.“ oder „Bros.“),
+setzt Bereich, Jahr und bis zu 2 Quellen dazu. Ohne Titel im Eintrag gibt es einen Ersatztitel und eine Warnung im Bau.
+Karten können `ersatz: {k: Kürzel, t: Hinweis}` haben (gezeichneter Platzhalter, wenn es kein freies Foto gibt);
+Themen können eigene Symbole mitbringen (`"symbole": {name: SVG-Pfade}` in themen/<thema>.json).

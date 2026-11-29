@@ -275,7 +275,7 @@
     h += '<header class="k-kopf"><div><h1>' + esc(k.t) + '</h1>' + (k.z ? '<p class="ziel">' + esc(k.z) + '</p>' : '') + '</div>' + MOTIV(k.ic || km.ic, '', 'Zeichnung') + '</header>';
     h += '<div class="k-marken">' + belegMarke(k) + gefahrMarke(k) + (k.my ? '<span class="marke-m">Mythos</span>' : '') + (k.me ? '<span class="marke-e">nur mit Erwachsenen</span>' : '') + (k.bw ? '<span class="marke-g" style="background:var(--karte2);color:var(--tinte)">beste Wahl</span>' : '') + '</div>';
     if (k.bi) {
-      h += '<figure class="foto"><img src="' + esc(k.bi.th) + '" alt="' + esc(k.t) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="1" width="480" height="360">' +
+      h += '<figure class="foto"><img src="' + esc(k.bi.th) + '" alt="' + esc(k.t) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="1" width="500" height="375">' +
         '<figcaption>Foto: ' + esc(k.bi.u) + ' · Lizenz ' + esc(k.bi.l) + ' · <a href="' + esc(k.bi.p) + '" target="_blank" rel="noopener">Bildseite auf Wikimedia Commons</a></figcaption></figure>';
     }
     if (!fw && k.gf === 'vorsicht' && (k.sh || k.gfo === 'hoch')) {
