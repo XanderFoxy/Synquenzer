@@ -32,3 +32,9 @@
 - Insta360 X6 699 € vs DJI Osmo 360 II 589 € (Herbst 2026); X6: 140 min Akku, 20 m wasserdicht; Osmo 360 II 105 GB intern, 8K60
 - Osmo Mobile 8: 159 € Start, ~132 €; 360°-Endlos-Schwenk + Apple DockKit; OM 8P mit Fernbedienung
 - Rode Wireless Pro: 32-bit float + Timecode; Go Gen 3: 32-bit float ohne Timecode
+## Runde 4 (Suchbudget danach ERSCHÖPFT – keine weiteren WebSearch möglich)
+- Sigma 28-45 f/1.8 (erstes VF-f/1.8-Zoom, 1349$/1299£), Tamron 28-75 G2 ~700 €, Sigma 18-50 ~480-550 €
+- Sigma 35 f/1.4 DG II (2026, 1059$/849£, 525 g, Dual-HLA, PetaPixel "Return of the King"), Sigma 56 f/1.4 ~400 €, Viltrox 75 f/1.8 EVO 329$
+- Licht: Godox SL60IIBi 169$, amaran 200x S 249$, amaran 150c (Pro Moviemaker 9/10, 359$), Elgato Key Light (2800 lm), Key Light Neo
+- Handy: ShiftCam SnapGrip, TELESIN-Griff (Thirsty Bear 09/2026), Manfrotto TwistGrip, Moment Cage
+## Plan: 16 Kategorien, Builder-Skript arbeit/gral/skripte/foto_video_bauen.py -> daten/foto-video.json
