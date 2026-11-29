@@ -326,7 +326,9 @@ const CSS = `.rg{font:15px system-ui,-apple-system,sans-serif;color:var(--text,#
 .rg-k{display:block;width:100%;max-width:340px;aspect-ratio:1;margin:6px auto;background:var(--flaeche2,#17191c);border-radius:10px;touch-action:none}
 .rg-chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.rg-chips button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid var(--linie,#2a2e33);background:var(--flaeche2,#17191c);color:var(--text,#e8e8e6);font:13px system-ui;padding:0 12px}
 .rg-chips button[aria-pressed=true]{border-color:var(--akzent,#d9a441);color:var(--akzent,#d9a441)}.rg-chips .punkt{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px;vertical-align:-1px}
-@media (prefers-reduced-motion:no-preference){.rg-z{transition:background-color .15s,border-color .15s}}`;
+.rg-z .grenzmarke{position:absolute;bottom:3px;width:2px;height:11px;margin-left:-1px;background:var(--grenze,#e0763b);border-radius:1px;pointer-events:none}.rg-z.grenze{border-color:var(--grenze,#e0763b)}
+@media (prefers-reduced-motion:no-preference){.rg-z{transition:background-color .15s,border-color .15s}.rg-z.anschlag{animation:rg-anschlag .32s ease-out}}
+@keyframes rg-anschlag{0%{transform:translateX(0)}35%{transform:translateX(-4px)}70%{transform:translateX(2px)}100%{transform:none}}`;
 function stil(container) {
   const doc = container.ownerDocument; if (doc.getElementById('rg-stil')) return;
   const s = doc.createElement('style'); s.id = 'rg-stil'; s.textContent = CSS; doc.head.appendChild(s);
@@ -355,7 +357,16 @@ function zeile(eltern, d, wert, onAendern) {
   };
   setze(v);
   const runde = (w) => { const s = d.schritt || 1; return Math.min(d.max, Math.max(d.min, Math.round(w / s) * s)); };
+  // 1.0 harte Tonwert-Grenze: Markierung des erlaubten Bereichs (lo/hi) und sanfter Anschlag
+  const marken = {};
+  const grenze = (o = {}) => {
+    for (const k of ['lo', 'hi']) { if (!(k in o)) continue; const w = o[k], an = w != null && w > d.min + 1e-6 && w < d.max - 1e-6;
+      let t = marken[k]; if (an && !t) { t = marken[k] = eltern.ownerDocument.createElement('i'); t.className = 'grenzmarke'; z.appendChild(t); }
+      if (t) { t.hidden = !an; if (an) { const tt = zuT(w); t.style.left = `calc(12px + ${tt * 100}% - ${tt * 24}px)`; } } }
+    if (o.anschlag) { z.classList.remove('anschlag'); void z.offsetWidth; z.classList.add('anschlag', 'grenze'); }
+  };
   z.addEventListener('pointerdown', (e) => {
+    z.classList.remove('grenze', 'anschlag'); for (const t of Object.values(marken)) t.hidden = true;
     const jetzt = e.timeStamp; if (jetzt - letzterTipp < 300) { setze(d.standard); onAendern(d.id, d.standard, 'start'); onAendern(d.id, d.standard, 'ende'); letzterTipp = 0; return; }
     letzterTipp = jetzt; start = { x: e.clientX, y: e.clientY, t: zuT(v ?? neutral), id: e.pointerId, bewegt: false, b: z.getBoundingClientRect().width };
     z.setPointerCapture?.(e.pointerId);
@@ -369,7 +380,7 @@ function zeile(eltern, d, wert, onAendern) {
   const ende = (e) => { if (!start || e.pointerId !== start.id) return; if (start.bewegt) { z.classList.remove('zieh'); onAendern(d.id, v, 'ende'); } start = null; };
   z.addEventListener('pointerup', ende); z.addEventListener('pointercancel', ende);
   z.addEventListener('keydown', (e) => { const s = (d.schritt || 1) * (e.shiftKey ? 10 : 1); if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const w = runde((v ?? neutral) + (e.key === 'ArrowRight' ? s : -s)); setze(w); onAendern(d.id, w, 'ende'); e.preventDefault(); } });
-  return { setze, el: z };
+  return { setze, el: z, grenze };
 }
 /** 0.7 Oberfläche: eine einzelne Reglerzeile (gleiche Bedienung wie reglerUI) für andere Module. d: { id, titel, min, max, standard, schritt?, einheit? }. */
 export function reglerZeile(eltern, d, wert, onAendern) { stil(eltern); return zeile(eltern, d, wert, onAendern); }
@@ -384,7 +395,7 @@ export function reglerUI(container, opts) {
     const h = container.ownerDocument.createElement('h3'); h.textContent = titel; wurzel.appendChild(h);
     for (const d of ds) zeilen.set(d.id, zeile(wurzel, d, opts.params?.[d.id] ?? d.standard, opts.onAendern || (() => {})));
   }
-  return { setze(params) { for (const [id, z] of zeilen) if (id in params) z.setze(params[id]); }, zerstoere() { wurzel.remove(); } };
+  return { setze(params) { for (const [id, z] of zeilen) if (id in params) z.setze(params[id]); }, grenze(id, o) { zeilen.get(id)?.grenze(o); }, zerstoere() { wurzel.remove(); } };
 }
 /** Gradationskurve: Tippen = Punkt, Ziehen = verschieben, aus dem Feld ziehen = löschen. */
 export function kurveUI(container, opts) {

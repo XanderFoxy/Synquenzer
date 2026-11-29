@@ -957,3 +957,6 @@ body.mit-weg { padding-bottom: calc(var(--leiste-h) + var(--sicher-u) + 16px + 6
 /* 1.5 Prüfung: Weg-Leiste „Zurück zu …“ bleibt erreichbar, wenn der Sprung (aus Filter, Suche, Thesen) in einem offenen Blatt landet */
 body.mit-weg .rueck { z-index: 42; }
 body.mit-weg .blatt-inhalt { padding-bottom: calc(var(--leiste-h) + var(--sicher-u) + 76px); }
+@media (orientation: landscape) and (min-width: 700px), (min-width: 1100px) {
+  body.mit-weg:has(#blatt.auf) .rueck { left: auto; width: min(480px, 52vw); bottom: calc(var(--sicher-u) + 12px); }
+}

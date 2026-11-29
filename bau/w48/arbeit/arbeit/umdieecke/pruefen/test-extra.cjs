@@ -21,7 +21,7 @@ const KAP = ['kueche','weihnachten','billiger','lieblinge','daheim','zweck','ein
       await p.goto(U + '#/n/' + kap + '/' + id); await p.waitForTimeout(350);
       const r = await p.evaluate(() => { const c = document.querySelector('.karte') || document.body; return { t: c.innerText, sch: !!c.querySelector('.schritte'),
         klein: [...c.querySelectorAll('a,button,summary')].filter(e => e.offsetParent !== null).map(e => { const q = e.getBoundingClientRect(); return [e.textContent.trim().slice(0,20), Math.round(q.width), Math.round(q.height)]; }).filter(x => x[2] < 44 && x[0]) }; });
-      if (!r.t.includes(muss)) fehler.push(id + ': Text fehlt ' + muss);
+      if (!r.t.toLowerCase().includes(muss.toLowerCase())) fehler.push(id + ': Text fehlt ' + muss); // innerText zeigt Großbuchstaben-Titel in Großbuchstaben
       if (id.startsWith('fw') && r.sch) fehler.push(id + ': hat Schritte');
       if (id.startsWith('fw') && !(await p.locator('.k-kopf .warnbild').count())) fehler.push(id + ': Warnschild fehlt');
       if (!id.startsWith('fw') && (await p.locator('.schritte li').count()) !== (await p.locator('.schritte li svg.sb').count())) fehler.push(id + ': Schrittbilder fehlen');

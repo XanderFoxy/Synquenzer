@@ -1,0 +1,45 @@
+{
+"land": "Mauritius", "iso2": "MU",
+"referenz": {
+ "name_des_gerichts": "Gefülltes Erbsen-Fladenbrot",
+ "schon_vorhanden": true,
+ "warum": "Die Wikipedia-Liste der Nationalgerichte nennt Dholl puri (mit gelben Spalterbsen gefülltes Fladenbrot) als Nationalgericht von Mauritius; es ist das verbreitetste Straßengericht der Insel.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Mauritian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mauritian_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Fisch in Senf-Kurkuma-Essig-Marinade",
+ "original": "Vindaye poisson (Morisyen: vinnday pwason)",
+ "kurz": "Gebratene Fischstücke in einer kalten, säuerlich-scharfen Marinade aus Senfkörnern, Kurkuma, Knoblauch, Essig und Zwiebeln – leuchtend gelb, hält sich mehrere Tage.",
+ "herkunft": "Vindaye ist laut Wikipedia eine Abwandlung des Vindaloo mit Essig, Senfkörnern und Kurkuma. Der Name geht wie Vindaloo auf das portugiesische ‚vinha d'alhos‘ (Wein und Knoblauch) zurück: Portugiesen brachten die Essig-Knoblauch-Marinade nach Goa, von dort gelangte sie mit Einwanderern und über die französischen Inseln des Indischen Ozeans nach Mauritius und Réunion. Auf Mauritius wird Vindaye meist mit Fisch oder Tintenfisch gemacht.",
+ "urrezept": "Fischstücke werden gesalzen und gebraten. In Öl werden Senfkörner, Knoblauch, Ingwer und Kurkuma kurz angeröstet, dann Zwiebeln und Chili zugegeben und mit Essig abgelöscht; diese Marinade wird über den Fisch gegossen.",
+ "heute": "Als kalte oder lauwarme Beilage mit Reis, Farata (Fladenbrot) oder als Füllung im Brot; an Festtagen auch mit Oktopus.",
+ "echt_tipps": ["Senfkörner zermörsern oder grob mahlen", "Fisch mit festem Fleisch nehmen, z. B. Thunfisch oder Schwertfisch", "Zwiebeln nur kurz garen, sie sollen knackig bleiben", "Einen Tag durchziehen lassen – dann schmeckt es am besten"],
+ "bv": [],
+ "z": ["700|g|festes Fischfilet (Thunfisch oder Schwertfisch), in Stücken", "1|TL|Salz", "1|TL|Kurkuma (für den Fisch)", "100|ml|Öl", "2|EL|Senfkörner, grob gemahlen", "4|Zehen|Knoblauch", "1|EL|frischer Ingwer, gerieben", "1|TL|Kurkuma (für die Marinade)", "2|Stk|Zwiebeln", "2|Stk|grüne Chilischoten", "80|ml|Weißweinessig", "1|TL|Zucker"],
+ "portionen": 4,
+ "schritte": ["Fisch mit Salz und Kurkuma einreiben und 15 Minuten ziehen lassen.", "In der Hälfte des Öls portionsweise auf beiden Seiten goldbraun braten und in eine flache Schale legen.", "Restliches Öl erhitzen, Senf, Knoblauch, Ingwer und Kurkuma darin 1 Minute anrösten.", "Zwiebeln in Ringe und Chilis längs schneiden, zugeben und 2 Minuten mitdünsten.", "Mit Essig ablöschen, Zucker und eine Prise Salz zugeben, kurz aufkochen.", "Die heiße Marinade über den Fisch gießen, abkühlen lassen und mindestens 2 Stunden, besser über Nacht, ziehen lassen. Mit Reis oder Brot servieren."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Mauritian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mauritian_cuisine", "Vindaloo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Vindaloo"],
+ "wb": false, "wbg": "Außerhalb von Mauritius und Réunion kaum bekannt (anders als das indische Vindaloo)."
+},
+{
+ "name": "Umgedrehte Reisschüssel",
+ "original": "Bol renversé",
+ "kurz": "Reis wird in eine Schüssel gedrückt, mit Spiegelei und kurz gebratenem Hähnchen und Gemüse in Sauce gefüllt und auf den Teller gestürzt – ein Klassiker der sino-mauritischen Küche.",
+ "herkunft": "Die Küche von Mauritius ist von indischen, afrikanischen, französischen und chinesischen Einwanderern geprägt. Laut Wikipedia gehört Bol renversé (‚umgestülpte Schüssel‘) zu den bekanntesten sino-mauritischen Gerichten, neben gebratenen Nudeln, gebratenem Reis und Fleischbällchen in Brühe (boulettes). Chinesische Einwanderer, vor allem Hakka, kamen ab dem 19. Jahrhundert als Händler auf die Insel.",
+ "urrezept": "Ein Spiegelei wird mit dem Eigelb nach unten in eine Schüssel gelegt, darauf kommt ein Pfannengericht aus Hähnchen, Garnelen und Gemüse in einer mit Stärke gebundenen Sauce, oben gekochter Reis. Dann wird die Schüssel auf den Teller gestürzt.",
+ "heute": "In fast jedem Restaurant und Schnellimbiss der Insel; mit Hähnchen, Rind oder Garnelen.",
+ "echt_tipps": ["Die Sauce mit Speisestärke binden, sonst läuft sie beim Stürzen weg", "Reis fest andrücken", "Ei mit dem Gelb nach unten zuerst in die Schüssel – nach dem Stürzen liegt es obenauf", "Sofort servieren"],
+ "bv": [],
+ "z": ["300|g|Langkornreis", "400|g|Hähnchenbrust, in Streifen", "2|EL|Sojasauce", "1|EL|Austernsauce", "2|EL|Öl", "2|Zehen|Knoblauch", "1|EL|frischer Ingwer, gerieben", "1|Stk|Zwiebel", "1|Stk|Karotte", "150|g|Pak Choi oder Chinakohl", "100|g|Champignons", "250|ml|Hühnerbrühe", "1|EL|Speisestärke", "4|Stk|Eier"],
+ "portionen": 4,
+ "schritte": ["Reis kochen und warm halten.", "Hähnchen mit 1 EL Sojasauce marinieren. In heißem Öl mit Knoblauch und Ingwer 3 Minuten scharf anbraten.", "Zwiebel, Karotte, Pak Choi und Champignons in Streifen bzw. Scheiben zugeben und 3 Minuten mitbraten.", "Brühe, restliche Sojasauce und Austernsauce angießen. Stärke mit wenig Wasser anrühren, einrühren und aufkochen, bis die Sauce bindet.", "Eier als Spiegeleier braten. Je ein Ei mit dem Eigelb nach unten in eine Schüssel legen, das Pfannengericht darauf verteilen und mit Reis auffüllen und fest andrücken.", "Teller auflegen, umdrehen und die Schüssel abheben."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Mauritian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mauritian_cuisine"],
+ "wb": false, "wbg": "Außerhalb von Mauritius kaum bekannt."
+}
+]
+}

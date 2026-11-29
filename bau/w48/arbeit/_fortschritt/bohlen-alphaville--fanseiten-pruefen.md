@@ -8,3 +8,4 @@ Start 2026-11-29. Prüfordner: F/pruefung/fanseiten-pruefen/ (F = scratchpad/arb
 - (2) charteintrag.py (Parser) + vergleich_prod.py -> 8 Jahresfehler, 1 unsicher (befunde.md)
 - (3) Bohlen Disko/Leben geprüft (befunde.md). Nächster: Alphaville-Stichproben 31-40, dann Termine
 - (4) Bohlen-Termine 2027 per Suche bestätigt (Berlin/Oberhausen/München/Hamburg/Magdeburg; Duisburg nur Presse = B)
+- (5) berichtige.py angewendet (8 Jahre, Touché unsicher, Album-Hinweise klarer, Spandau 31.08.2019, '30'-Anmerkung). Backup: F/pruefung/fanseiten-pruefen/vorher/. Nächster: Alphaville-Zeitleiste kurz prüfen, dann bauen + pruefe.js

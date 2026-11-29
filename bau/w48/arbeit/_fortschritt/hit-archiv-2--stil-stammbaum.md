@@ -11,5 +11,6 @@ Bauordner: arbeit/musik/_bau_stile/
 - 5. erledigt: teil3.py (25 Stile: two_tone..trip_hop)
 - 6. erledigt: teil4.py (26 Stile: britpop..hyperpop) -> gesamt 101 Stile
 - 7. erledigt: bau.py läuft: 101 Stile, 285 Kanten, 870 Lieder, 505 in Chart-Dateien; keine Fehler/Warnungen; daten/stile.json geschrieben. Jahre bei Treffern an Erstveröffentlichung der Chart-Datei angeglichen (6 bewusste Ausnahmen in EIGENES_JAHR).
+- 8. erledigt: Wikipedia-Titel per API (über WebFetch, curl bekam 429) geprüft; Ersatztabelle ERSATZ in basis.py; alle 205 Titel existieren.
 ## Nächster Schritt
-- Quellen-URLs (Wikipedia) prüfen: _bau_stile/pruef_quellen.py; dann Stichprobe + Bericht
+- Endprüfung JSON (python3 -m json.tool), Stichprobe, Bericht

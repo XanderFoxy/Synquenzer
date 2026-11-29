@@ -158,7 +158,9 @@ def herkunft(x, f):
     if hk and o and not b.get('herkunft') and x['name'] not in OHNE_ORIGIN:
         ho = herkunft_en(o)
         if ho and ',' in ho and ho.split(',')[0].strip() not in hk:
-            hk = f"{hk} (Karrierestart: {ho})"
+            hk = f"{hk} (aufgewachsen bzw. Karrierebeginn: {ho})"
+    if hk and ' / ' in hk:
+        hk = ' / '.join(H.LAND.get(p.strip(), p.strip()) for p in hk.split(' / '))
     return HERKUNFT_FIX.get(x['name'], hk or None)
 
 def aktiv(x, f):
@@ -174,7 +176,11 @@ GFIX = {'Independent': 'Indie', 'Christian': 'Christliche Popmusik', 'Folk-pop':
         'Neo blues': 'Neo-Blues', 'Garage rock': 'Garage Rock', 'Chipmunk soul': 'Chipmunk Soul', 'Film score': 'Filmmusik', 'Hawaiian': 'Hawaiische Musik', 'Siren jam': 'Siren Jam',
         'Brazilian bass': 'Brazilian Bass', 'Lithuania bass': None, 'Future rave': 'Future Rave', 'Progressive trance': 'Progressive Trance', 'Tech house': 'Tech House',
         'Funk metal': 'Funk Metal', 'Chopper rap': 'Chopper-Rap', 'Conscious hip-hop': 'Conscious Hip-Hop', 'Alternative pop': 'Alternative Pop', 'Australian hip-hop': 'Australischer Hip-Hop',
-        'Spoken word': 'Spoken Word', 'Carnival': 'Karnevalsmusik', 'Kölsch': None, 'Jazz rap': 'Jazz-Rap', 'Rock en español': 'Rock en español', 'Comedy rap': 'Comedy-Rap'}
+        'Spoken word': 'Spoken Word', 'Carnival': 'Karnevalsmusik', 'Kölsch': None, 'Jazz rap': 'Jazz-Rap', 'Rock en español': 'Rock en español', 'Comedy rap': 'Comedy-Rap',
+        'Abstract hip hop': 'Abstract Hip-Hop', 'UK garage': 'UK Garage', 'Electronic music': 'Elektronische Musik', 'Psychedelic rap': 'Psychedelic Rap',
+        'Electronic dance': 'Elektronische Tanzmusik', 'German rock': 'Deutschrock', 'Hip pop': 'Hip-Pop',
+        'R ’n’ B': 'R&B', 'RnB': 'R&B', 'Midwestern hip-hop': 'Midwest-Hip-Hop', 'Dancehall-pop': 'Dancehall-Pop', 'Alt-pop': 'Alt-Pop', 'African hip-hop': 'Afrikanischer Hip-Hop',
+        'Pop-folk': 'Pop-Folk', 'G-funk': 'G-Funk', 'Future-Bass': 'Future Bass', 'Alternative': 'Alternative Rock', 'Afro-rave': 'Afro-Rave', 'Funk': 'Funk'}
 def stil(x, f):
     if x['name'] in STIL_FIX: return STIL_FIX[x['name']]
     b = f.get('de_band') or {}; e = f.get('en_info') or {}
@@ -192,7 +198,8 @@ def stil(x, f):
     for g in out:
         c = canon(g)
         c = GFIX.get(c, c) if c else c
-        c = c.strip(' *') if c else c
+        c = re.sub(r'&nbsp;?', '', c).strip(' *;') if c else c
+        if c and (c.startswith('-') or len(c) < 2): c = None
         if c and c not in st and not re.search(r'(?i)list|discograph|^\W*$', c): st.append(c)
     return st[:4]
 
@@ -212,6 +219,7 @@ for x in I:
         js = [y for y in [jahr1(t['erste']), eh['jahr'] if eh else None, x['lieder'][0]['jahr']] if y]
         if js: ak = min(js); geschaetzt = True
     st = stil(x, f)
+    stq = 'eigene Einordnung nach den verlinkten Artikeln' if name in STIL_FIX else 'Wikipedia-Infobox (de/en)'
     # Video: offizielles Video aus den Archivdaten, wenn der erste Hit ein Archivtitel ist
     video = {'offiziell_url': None, 'suchlink': yt(f"{name} {titel_sauber(eh['titel'])} official video")}
     for l in x['lieder']:
@@ -235,7 +243,7 @@ for x in I:
     stat['geprueft' if sich == 'geprüft' else 'aus_wissen'] += 1
     e = {'name': name, 'art': t['art'], 'herkunft': hk, 'aktiv_seit': ak}
     if geschaetzt: e['aktiv_seit_geschaetzt'] = True
-    e.update({'vorher': vorher, 'erster_hit_de': eh, 'durchbruch': t['durchbruch'], 'stil': st, 'video': video, 'schon_vor_2000_erfolgreich': vor2000,
+    e.update({'vorher': vorher, 'erster_hit_de': eh, 'durchbruch': t['durchbruch'], 'stil': st, 'stil_quelle': stq if st else None, 'video': video, 'schon_vor_2000_erfolgreich': vor2000,
               'hits_im_archiv': [{'titel': l['titel'], 'jahr': l['jahr'], 'credit': l['gutschrift']} for l in x['lieder']],
               'quellen': Q, 'sicherheit': sich})
     out.append(e)

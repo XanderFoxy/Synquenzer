@@ -108,7 +108,7 @@ export const STANDARD = Object.freeze({
   effekte: { vignette: 0, korn: 0, tiefenschaerfe: null },
   entfernen: {}, auffrischen: { staerke: 0.6, augen: 1, haut: 0.5, haare: 0.8 },
   // 0.6 Labor – Bedeutung der Werte: labor.js (Kopf-Kommentar) und README „Labor-Schnittstelle“
-  mehrband: { fein: 0, haare: 0, textur: 0, kanten: 0, plastizitaet: 0, rauschSchwelle: 40, halo: 60, hautschutz: 60, hautRaster: null, akzentRaster: null, hautAuto: false },
+  mehrband: { struktur: 0, kontur: 0, fein: 0, haare: 0, textur: 0, kanten: 0, plastizitaet: 0, rauschSchwelle: 40, halo: 60, hautschutz: 60, hautRaster: null, akzentRaster: null, hautAuto: false },
   plastik: { stil: 'plastisch', staerke: 50, auto: true, fein: {}, pinsel: { striche: [] }, pinselStaerke: 100 },
   bereich: { punkt: null, ziel: null, modus: 'zusammen', toleranz: 35, weich: 30, belichtung: 0, lichter: 0, leuchten: 0, waerme: 0, saettigung: 0 },
   haarfarbe: { farbe: '#8a4b2a', staerke: 80, helligkeit: 0, glanz: 60 },

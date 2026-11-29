@@ -55,6 +55,15 @@ export const BAENDER = Object.freeze([
   { id: 'kanten', titel: 'Kanten / Architektur', beschreibung: 'Konturen, Fenster, Gebäude (≈ 5–10 px)', sigma: 8.0 },
   { id: 'plastizitaet', titel: 'Plastizität / Klarheit', beschreibung: 'Örtlicher Kontrast der Formen (≈ 20–60 px)', sigma: null },
 ]);
+/**
+ * 1.0 Stufen im BILDMASSSTAB (σ als Anteil der kurzen Seite): bei Ansicht als ganzes Bild (Handy, Vorschau, geteiltes Foto)
+ * sichtbar, im Export gleich stark. Struktur ≈ 2,4 px / Kontur ≈ 10 px bei 12 MP (≈ 0,8 / 3,2 px in der 1284er-Vorschau).
+ */
+export const BILD_BAENDER = Object.freeze([
+  { id: 'struktur', titel: 'Struktur', beschreibung: 'Haare, Augen, Stoff – im ganzen Bild sichtbar', anteil: 0.0008, min: 0.6 },
+  { id: 'kontur', titel: 'Kontur', beschreibung: 'Kanten und Formen knackig – im ganzen Bild sichtbar', anteil: 0.0033, min: 1.6 },
+]);
+const GI_MAX = [2.2, 1.6];
 const G_MAX = [2.4, 2.0, 1.6, 1.2], G5_MAX = 0.9;        // Verstärkung bei Regler 100
 const SIGMA_MIN = [0.5, 0.8, 1.3, 2.0];                 // kleinste Gauß-Stufe in der aktuellen Auflösung (Vorschau verkleinert)
 const RAUSCH_BAND = [0.715, 0.295, 0.133, 0.069];       // Anteil (σ) weißen Rauschens je Band – gemessen mit bandEnergie (nu)
@@ -360,6 +369,7 @@ const FS = {
   mb5: KOPF + `uniform sampler2D kA; uniform sampler2D kB; uniform vec2 s5;
 void main(){ float l = E().r; float bA = B(kA, s5.x, l), bB = B(kB, s5.y, bA); aus = vec4((bA - bB)*A(kA, s5.x)*A(kB, s5.y), bB, 0.0, 1.0); }`,
   mehrband: KOPF + `uniform sampler2D Lt; uniform sampler2D G1; uniform sampler2D G2; uniform sampler2D G3; uniform sampler2D G4; uniform sampler2D mmK; uniform sampler2D mmG; uniform sampler2D k5; uniform sampler2D haut; uniform sampler2D ak; uniform int mitAk;
+uniform sampler2D S1; uniform sampler2D S2; uniform vec2 gI; uniform vec2 gIN; uniform vec2 tauI; uniform int mitI; uniform int zeigeI;
 uniform vec4 gP; uniform vec4 gN; uniform float g5; uniform vec4 tau; uniform float ueber; uniform int mitHaut; uniform int hautSchaetzen; uniform float hschutz; uniform int zeige; uniform int mit5; uniform int mitMM;
 void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float a1 = F(G1), a2 = F(G2), a3 = F(G3), a4 = F(G4);
@@ -373,16 +383,21 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec4 cb = vec4(kern(d1, tau.x), kern(d2, tau.y), kern(d3, tau.z), kern(d4, tau.w)); // Rauschschwelle
   vec4 w = gP*sp*vec4(br, br, br, 1.0 - 0.7*smoothstep(0.2, 0.6, spG));               // Kanten-Band: harte Kanten sind schon scharf
   float e = l + w.x*cb.x + w.y*cb.y + w.z*cb.z;
+  // 1.0 Stufen im Bildmaßstab (Struktur, Kontur): gleiche Rauschschwelle, Haut geschont, harte Kanten weniger – und dieselbe Halo-Klemme
+  float s1 = l, s2 = l, cI1 = 0.0, cI2 = 0.0;
+  if (mitI == 1){ s1 = F(S1); s2 = F(S2); cI1 = kern(l - s1, tauI.x)*(1.0 - 0.75*hs)*(1.0 + 0.6*km.g)*br; cI2 = kern(s1 - s2, tauI.y)*(1.0 - 0.5*hs)*(1.0 - 0.5*smoothstep(0.2, 0.6, spK));
+    e += gI.x*cI1 + gI.y*cI2; }
   // Halo-Begrenzung: Überschwinger nur bis zu einem Anteil der örtlichen Spanne über das Min/Max (5×5) hinaus
   // 0.9.1: an harten Kanten (Arm vor Himmel) fast kein Überschwingen mehr – dort entstand ein heller/dunkler Saum
   if (mitMM == 1){ float dk = 0.0015 + ueber*spK*(1.0 - 0.95*smoothstep(0.15, 0.45, spK)); e = clamp(e, lk.x - dk, lk.y + dk); }
-  e -= gN.x*d1 + gN.y*d2 + gN.z*d3;                                                  // negative Regler: Band beruhigen
+  e -= gN.x*d1 + gN.y*d2 + gN.z*d3 + gIN.x*(l - s1) + gIN.y*(s1 - s2);            // negative Regler: Band beruhigen
   float e1 = e; e += w.w*cb.w;
   if (mitMM == 1){ float dg = 0.0015 + ueber*spG*(1.0 - 0.95*smoothstep(0.12, 0.4, spG)); e = clamp(e, min(e1, min(l, lg.x) - dg), max(e1, max(l, lg.y) + dg)); }
   e -= gN.w*d4;
   float c5 = 0.0;
   if (mit5 == 1){ float lc = clamp(e, 0.0, 1.0); c5 = F4(k5).r*(0.35 + 0.65*(1.0 - pow(abs(2.0*lc - 1.0), 2.0))); e += g5*c5*(g5 > 0.0 ? 1.0 - 0.4*hs : 1.0); }
-  if (zeige > 0){ float v = zeige == 1 ? abs(cb.x)*sp.x*br : zeige == 2 ? abs(cb.y)*sp.y*br : zeige == 3 ? abs(cb.z)*sp.z*br : zeige == 4 ? abs(cb.w)*sp.w : abs(c5);
+  if (zeigeI > 0){ float v = zeigeI == 1 ? abs(cI1) : abs(cI2); aus = vec4(ansicht(c, 1.0 - exp(-v/0.006), vec3(0.96, 0.68, 0.22)), 1.0); return; }
+  if (zeige > 0 && zeige <= 5){ float v = zeige == 1 ? abs(cb.x)*sp.x*br : zeige == 2 ? abs(cb.y)*sp.y*br : zeige == 3 ? abs(cb.z)*sp.z*br : zeige == 4 ? abs(cb.w)*sp.w : abs(c5);
     aus = vec4(ansicht(c, 1.0 - exp(-v/(zeige == 5 ? 0.012 : 0.006)), vec3(0.96, 0.68, 0.22)), 1.0); return; }
   aus = vec4(mitLuma(c, grenzeAuf(l, e - l)), p.a); }`,
 
@@ -665,32 +680,40 @@ function mbKarte(g, quelle) {   // auf dem ganzen Arbeitsbild
   const o = g.pass(prog(g, 'mb5'), { s5: [kA.s, kB.s] }, { ein: Lt, kA: kA.tex, kB: kB.tex }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h));
   g.frei(Lt); g.frei(kA.tex); g.frei(kB.tex); return o;
 }
-function mbStufen(p, zeige) { const v = mbWerte(p); let n = 0; for (let k = 0; k < 4; k++) if (v[k] !== 0 || zeige === k + 1) n = k + 1; return { v, n, mit5: v[4] !== 0 || zeige === 5 }; }
+function mbStufen(p, zeige) { const v = mbWerte(p); let n = 0; for (let k = 0; k < 4; k++) if (v[k] !== 0 || zeige === k + 1) n = k + 1;
+  const vi = BILD_BAENDER.map((b) => klemme(zahl(p[b.id]), -100, 100)); return { v, n, mit5: v[4] !== 0 || zeige === 5, vi, mitI: vi.some((x) => x !== 0) || zeige >= 6 }; }
+const sigmaBild = (ks) => BILD_BAENDER.map((b) => Math.max(b.min, b.anteil * ks));
 function rendereMehrband(ctx, ein, s, maske) {
-  const p = MB(s), px = ctx.pxProQuelle || 1, an = anzeigeFuer(ctx, s, 'band'), zeige = an ? klemme(an.band | 0, 1, 5) : 0;
-  const { v, n, mit5 } = mbStufen(p, zeige); if (!n && !mit5) return ein;
+  const p = MB(s), px = ctx.pxProQuelle || 1, an = anzeigeFuer(ctx, s, 'band'), zeige = an ? klemme(an.band | 0, 1, 7) : 0;
+  const { v, n, mit5, vi, mitI } = mbStufen(p, zeige); if (!n && !mit5 && !mitI) return ein;
   const sg = sigmaEff(px), Lt = luma(ctx, ein), G = []; let prev = Lt, ps = 0;
+  // 1.0 Bildmaßstab-Stufen: zwei Gauß-Stufen relativ zur Bildgröße
+  let S1 = null, S2 = null; const sI = sigmaBild(ctx.kurzeSeite);
+  if (mitI) { S1 = ctx.unschaerfe(Lt, sI[0] / ctx.kurzeSeite); S2 = ctx.unschaerfe(S1, Math.sqrt(Math.max(sI[1] * sI[1] - sI[0] * sI[0], 0.25)) / ctx.kurzeSeite); }
   for (let k = 0; k < n; k++) { const inc = Math.sqrt(Math.max(sg[k].s * sg[k].s - ps * ps, 0.0625)); const g = ctx.unschaerfe(prev, inc / ctx.kurzeSeite); G.push(g); prev = g; ps = sg[k].s; }
   while (G.length < 4) G.push(G.length ? G[G.length - 1] : Lt);
   // Grenzen: feine Bänder aus dem Bild selbst (Wimpern dürfen kräftiger werden), Kanten-Band aus der entrauschten Stufe G2 –
   // sonst weiten Rauschspitzen die Grenzen auf und ein breiter Saum bleibt neben harten Kanten stehen
-  const mmK = n ? minmax(ctx, Lt, klemme(Math.round(2 * px), 1, 4)) : null, mmG = n >= 4 ? minmax(ctx, G[1], klemme(Math.round(3 * px), 1, 8)) : mmK;
+  const mmK = (n || mitI) ? minmax(ctx, Lt, klemme(Math.round(2 * px), 1, 4)) : null, mmG = n >= 4 ? minmax(ctx, G[1], klemme(Math.round(3 * px), 1, 8)) : mmK;
   const k5 = mit5 ? ctx.karte('labor-mb5', mbKarte) : null;
   const ht = hautTex(ctx, p.hautRaster), sig = rauschJetzt(ctx.analyse, px), rs = 0.5 + 3.5 * klemme(zahl(p.rauschSchwelle, 40) / 100);
   const akT = p.akzentRaster ? ctx.raster(p.akzentRaster) : null, ak = ist1x1(akT) ? null : akT;
   const tau = RAUSCH_BAND.map((f) => Math.max(0.003, 2.2 * rs * sig * f));   // Schwelle ≈ 4× Rauschen IM Band (Std) bei Regler 40
   const gP = v.slice(0, 4).map((x, k) => (Math.max(x, 0) / 100) * G_MAX[k] * sg[k].a), gN = v.slice(0, 4).map((x) => Math.max(-x, 0) / 100);
+  const gI = vi.map((x, k) => (Math.max(x, 0) / 100) * GI_MAX[k]), gIN = vi.map((x) => Math.max(-x, 0) / 100);
+  const tauI = [Math.max(0.003, 2.2 * rs * sig * 0.45), Math.max(0.002, 2.2 * rs * sig * 0.12)];
   const o = ctx.pass(prog(ctx, 'mehrband'), {
+    gI, gIN, tauI, mitI: mitI ? 1 : 0, zeigeI: zeige >= 6 ? zeige - 5 : 0,
     gP, gN, g5: (v[4] / 100) * G5_MAX, tau, ueber: 0.02 + 0.25 * (1 - klemme(zahl(p.halo, 60) / 100)), mitHaut: ht ? 1 : 0,
     hautSchaetzen: !ht && ((ctx.gesichter || []).length || p.hautAuto) ? 1 : 0, hschutz: klemme(zahl(p.hautschutz, 60) / 100), zeige, mit5: k5 ? 1 : 0, mitMM: mmK ? 1 : 0, mitAk: ak ? 1 : 0,
-  }, { ein, Lt, G1: G[0], G2: G[1], G3: G[2], G4: G[3], mmK: mmK || Lt, mmG: mmG || Lt, k5: k5 || Lt, haut: ht || Lt, ak: ak || Lt });
-  for (const t of new Set([Lt, ...G, mmK, mmG])) if (t) ctx.frei(t);
+  }, { ein, Lt, G1: G[0], G2: G[1], G3: G[2], G4: G[3], mmK: mmK || Lt, mmG: mmG || Lt, k5: k5 || Lt, haut: ht || Lt, ak: ak || Lt, S1: S1 || Lt, S2: S2 || Lt });
+  for (const t of new Set([Lt, ...G, mmK, mmG, S1, S2])) if (t) ctx.frei(t);
   if (zeige) ctx.anzeigeFertig = true;
   return maskiere(ctx, ein, o, maske);
 }
 function randMehrband(s, ks, probe) {
-  const px = probe?.pxProQuelle ?? 1, { n } = mbStufen(MB(s), zeigtProbe(probe, s) ? 4 : 0); if (!n) return 0;
-  return Math.ceil(3 * sigmaEff(px)[n - 1].s) + 8 + 4;
+  const px = probe?.pxProQuelle ?? 1, { n, mitI } = mbStufen(MB(s), zeigtProbe(probe, s) ? 4 : 0); if (!n && !mitI) return 0;
+  return Math.max(n ? Math.ceil(3 * sigmaEff(px)[n - 1].s) : 0, mitI ? Math.ceil(3 * sigmaBild(ks)[1]) : 0) + 8 + 4;
 }
 
 // ---------------- 2) Licht & Schatten
@@ -1285,7 +1308,9 @@ export function detailPunkt(app) {
 export async function schaerfeEinTipp(app) {
   const v = await autoSchaerfe(app); let K = null; try { K = await motivKarteFuer(app); } catch { K = null; }
   const laut = v.rauschSchwelle > 55, u = (wert, min, max) => Math.round(klemme(Math.max(wert * 1.6, min), min, max));
-  const w = { fein: u(v.fein, laut ? 22 : 32, 70), haare: u(v.haare, laut ? 30 : 42, 75), textur: u(v.textur, 26, 60), kanten: u(v.kanten, 28, 55), plastizitaet: u(v.plastizitaet, 30, 55),
+  // 1.0: Struktur/Kontur im Bildmaßstab – sofort sichtbar, auch auf dem Handy und im geteilten Bild
+  const w = { struktur: laut ? 50 : 70, kontur: laut ? 45 : 60,
+    fein: u(v.fein, laut ? 22 : 32, 70), haare: u(v.haare, laut ? 30 : 42, 75), textur: u(v.textur, 26, 60), kanten: u(v.kanten, 28, 55), plastizitaet: u(v.plastizitaet, 30, 55),
     rauschSchwelle: Math.max(40, v.rauschSchwelle), halo: 65, hautschutz: 80, hautAuto: true, akzentRaster: K?.id || null };
   return { ...w, grund: v.grund };
 }
