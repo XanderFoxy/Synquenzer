@@ -173,11 +173,14 @@ for l in L:
     else:
         if original_album:
             kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=am(f'{si} {st}'), hinweis=f'Erstveröffentlichung als {ev["art"]} ({ev["jahr"]}). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. ' + hinw_shop))
-            kaufen.append(dict(shop='iTunes/Apple Music', art='naechstes_original', link=am(f'{si} {original_album["titel"]}'), hinweis=f'Ursprüngliches Album „{original_album["titel"]}“' + (f' ({original_album["jahr"]})' if original_album.get('jahr') else '') + '.'))
+            kaufen.append(dict(shop='iTunes/Apple Music', art='naechstes_original', link=am(f'{si} {original_album["titel"]}'), hinweis=f'Ursprüngliches Album „{original_album["titel"]}“' + (f' ({original_album["jahr"]})' if original_album.get('jahr') else '') + '.' + (' ' + original_album['hinweis'] if original_album.get('hinweis') else '')))
         else:
             kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=am(f'{si} {st}'), hinweis=f'Erschien als {ev["art"]} ({ev["jahr"]}); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. ' + hinw_shop))
     if alb_comp:
         kaufen.append(dict(shop='iTunes/Apple Music', art='compilation', link=am(f'{si} {alb_comp["titel"]}'), hinweis=f'„{alb_comp["titel"]}“ ist eine Sammlung – nur als letzter Ausweg.'))
+    for x in h.get('kaufen_extra', []):
+        kaufen.append(dict(shop='iTunes/Apple Music', art=x['art'], link=am(x['term']), hinweis=x['hinweis']))
+    kaufen.sort(key=lambda x: ['original', 'naechstes_original', 'compilation'].index(x['art']))
     # ---- Video
     if f.get('video'):
         video = dict(offiziell_url='https://www.youtube.com/watch?v=' + f['video'], hinweis='Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt.')
@@ -209,6 +212,7 @@ for l in L:
     if ev['art'] == 'Album' and len(satz) < 3: satz.append(f'Zuerst erschien es auf dem Album „{ev["titel"]}“ ({ev["jahr"]}).')
     elif original_album and 'soundtrack' in (original_album.get('typ') or '').lower() and len(satz) < 3:
         satz.append(f'Teil des Soundtracks „{original_album["titel"]}“.')
+    if h.get('hintergrund_zusatz'): satz.insert(1, h['hintergrund_zusatz'])
     # Autoren (aus Infobox bzw. Nummer-eins-Liste)
     autor = ''
     if en and en.get('writer'): autor = en['writer']

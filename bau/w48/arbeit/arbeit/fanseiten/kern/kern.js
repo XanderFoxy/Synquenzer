@@ -134,6 +134,42 @@
   function stripUrl(s, d) { return s.basis + d.getFullYear() + '/' + zwei(d.getMonth() + 1) + '/' + zwei(d.getDate()); }
   function isoTag(d) { return d.getFullYear() + '-' + zwei(d.getMonth() + 1) + '-' + zwei(d.getDate()); }
   function deTag(d) { return zwei(d.getDate()) + '.' + zwei(d.getMonth() + 1) + '.' + d.getFullYear(); }
+  // ---------- Streifen-Blätterer: gemeinfreie Strips von Commons, immer nur einer geladen ----------
+  var MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+  function streifenBild(b, i) {
+    var e = b.eintraege[i], name = (e[1] === 'G' ? 'Garfield' : 'Jon') + '_-_' + e[0] + '.png', pfad = e[2] + '/' + name;
+    var d = e[0].split('-');
+    return {
+      titel: (e[1] === 'G' ? '„Garfield“' : '„Jon“') + ' vom ' + (+d[2]) + '. ' + MONATE[+d[1] - 1] + ' ' + d[0],
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/' + pfad + '/960px-' + name,
+      alt_src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + pfad + '/960px-' + name,
+      alt2: 'https://upload.wikimedia.org/wikipedia/commons/' + pfad,
+      gross: 'https://upload.wikimedia.org/wikipedia/commons/' + pfad,
+      seite: 'https://commons.wikimedia.org/wiki/File:' + name, w: 960, h: Math.round(960 * e[4] / e[3])
+    };
+  }
+  function streifenHtml(b) {
+    var i = Math.max(0, Math.min(b.eintraege.length - 1, b.start || 0)), x = streifenBild(b, i);
+    return '<div class="streifen-karte" data-streifen="' + esc(b.id) + '" data-i="' + i + '">' +
+      '<figure class="bild streifen"><a class="bild-gross" href="' + esc(x.gross) + '" target="_blank" rel="noopener noreferrer" aria-label="Groß ansehen">' +
+      '<img src="' + esc(x.src) + '" data-alt="' + esc(x.alt_src) + '" data-alt2="' + esc(x.alt2) + '" width="' + x.w + '" height="' + x.h + '" alt="' + esc(x.titel) + '" decoding="async" referrerpolicy="no-referrer"></a>' +
+      '<div class="ersatz">' + sym('foto') + '<span>Bild lädt gerade nicht – <a href="' + esc(x.seite) + '" target="_blank" rel="noopener noreferrer">auf Commons ansehen</a></span></div>' +
+      '<figcaption><b data-st>' + esc(x.titel) + '</b> · ' + esc(b.quelle_text) + ' · <a data-sc href="' + esc(x.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>' +
+      '<div class="streifen-leiste"><button class="knopf-rund" data-act="streifen" data-r="-1" aria-label="Älterer Strip">' + sym('zurueck') + '</button>' +
+      '<span class="streifen-zahl" data-sz aria-live="polite">' + (i + 1) + ' von ' + b.eintraege.length + '</span>' +
+      '<button class="knopf" data-act="streifen" data-r="0">' + sym('mischen') + 'Zufall</button>' +
+      '<button class="knopf-rund" data-act="streifen" data-r="1" aria-label="Neuerer Strip">' + sym('weiter') + '</button></div></div>';
+  }
+  function streifenZeige(box, i) {
+    var b = ctx.bloecke && ctx.bloecke[box.dataset.streifen]; if (!b) return;
+    var n = b.eintraege.length; i = (i + n) % n;
+    var x = streifenBild(b, i), fig = $('figure', box), img = $('img', box);
+    box.dataset.i = i; fig.classList.remove('kaputt');
+    delete img.dataset.versucht; delete img.dataset.versucht2;
+    img.dataset.alt = x.alt_src; img.dataset.alt2 = x.alt2; img.alt = x.titel; img.height = x.h; img.src = x.src;
+    $('.bild-gross', box).href = x.gross; $('[data-sc]', box).href = x.seite; $('.ersatz a', box).href = x.seite;
+    $('[data-st]', box).textContent = x.titel; $('[data-sz]', box).textContent = (i + 1) + ' von ' + n;
+  }
   function stripHtml(s, kompakt, id) {
     var heute = new Date(), erst = new Date(s.start + 'T12:00:00');
     var jahre = heute.getFullYear() - erst.getFullYear() - (heute.getMonth() < erst.getMonth() || (heute.getMonth() === erst.getMonth() && heute.getDate() < erst.getDate()) ? 1 : 0);
@@ -297,6 +333,9 @@
           }).join('') + '</div></section>';
       case 'strip':
         return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + stripHtml(b, false, b.id) + '</section>';
+      case 'streifen':
+        ctx.bloecke = ctx.bloecke || {}; ctx.bloecke[b.id] = b;
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + (b.intro ? '<p class="unter" style="margin:-4px 0 10px">' + esc(b.intro) + '</p>' : '') + streifenHtml(b) + quellenHtml(b.q) + '</section>';
       case 'motiv':
         return '<section class="block motiv" id="a-' + b.id + '"><figure>' + b.svg + (b.text ? '<figcaption>' + esc(b.text) + '</figcaption>' : '') + '</figure></section>';
     }
@@ -721,6 +760,13 @@
       spur.scrollBy({ left: +b.dataset.r * w0, behavior: 'smooth' });
     } else if (act === 'vorschlag') {
       var feld = $('#such-feld'); feld.value = b.textContent; feld.dispatchEvent(new Event('input'));
+    } else if (act === 'streifen') {
+      var sbox = b.closest('[data-streifen]'), sb2 = ctx.bloecke && ctx.bloecke[sbox.dataset.streifen], r = +b.dataset.r, si = +sbox.dataset.i;
+      if (sb2) {
+        var ni = r ? si + r : Math.floor(Math.random() * sb2.eintraege.length);
+        if (!r && sb2.eintraege.length > 1 && ni === si) ni = (ni + 1) % sb2.eintraege.length;
+        streifenZeige(sbox, ni);
+      }
     } else if (act === 'zufallsstrip') {
       var sk = b.closest('[data-strip]'), sc = JSON.parse(sk.dataset.strip);
       var t0 = new Date(sc.start + 'T12:00:00').getTime(), t1 = Date.now();
@@ -749,6 +795,7 @@
     var img = e.target;
     if (!img || img.tagName !== 'IMG' || !img.closest('.bild')) return;
     if (img.dataset.alt && !img.dataset.versucht) { img.dataset.versucht = '1'; img.src = img.dataset.alt; return; }
+    if (img.dataset.alt2 && !img.dataset.versucht2) { img.dataset.versucht2 = '1'; img.src = img.dataset.alt2; return; }
     img.closest('.bild').classList.add('kaputt');
   }, true);
   zurueck.addEventListener('click', function () {

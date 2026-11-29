@@ -37,3 +37,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Auch prüfen: A Fifth of Beethoven (Album falsch = SNF-Soundtrack), Satisfaction ohne Album (US: Out of Our Heads)
 - us_nr1.py -> us_nr1.json (492 Einträge, Wochensummen je Jahr = 52/53 ok); baue_json nutzt es (Titel+Jahr±1+Interpret-Wort), Feld chart.wochen_platz_1, chart.wochen_bedeutung, Quelle = en-Liste der Nr.-1-Hits
 - us_peak_hand.json: 19 US-Höchstplätze aus Artikel-Fließtext von Hand -> alle 182 US-Einträge haben jetzt platz
+- Album-Korrekturen in hand.json (Sicherung hand.vorher.json): Fifth of Beethoven (Album statt SNF), Satisfaction (Out of Our Heads US), Ballroom Blitz (Desolation Boulevard US 1975), In the Summertime, Crying in the Chapel, Mull of Kintyre (kein Album; London Town nur Bonus, Wings Greatest = Compilation). Belege: art/alb_nach.json
+- baue_json: neue hand-Felder kaufen_extra, hintergrund_zusatz; original_album.hinweis fließt in Kauf-Hinweis

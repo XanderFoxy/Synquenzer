@@ -83,8 +83,8 @@ def planet_melmac(cx, cy, r, pre, ring=True, splitter=True):
                 rr = g * R.uniform(.6, 1.1)
                 ecken.append('%.1f %.1f' % (bx + math.cos(ww) * rr, by + math.sin(ww) * rr))
             farbe = ['#C9853F', '#9A6235', '#B5523B', '#E0A766'][i % 4]
-            teile.append('<g class="brocken b%d"><path d="M%sZ" fill="%s"/><path d="M%s" fill="none" stroke="#FFD27A" stroke-width="%.1f" opacity=".7"/></g>' % (
-                i % 3, ' L'.join(ecken), farbe, ' L'.join(ecken[:3]), max(.6, g * .12)))
+            teile.append('<g class="brocken b%d" style="--dx:%.1fpx;--dy:%.1fpx"><path d="M%sZ" fill="%s"/><path d="M%s" fill="none" stroke="#FFD27A" stroke-width="%.1f" opacity=".7"/></g>' % (
+                i % 3, math.cos(w) * r * .16, math.sin(w) * r * .16, ' L'.join(ecken), farbe, ' L'.join(ecken[:3]), max(.6, g * .12)))
         brocken = ''.join(teile)
     return d + glut + welle + ringe + kern + riss + brocken
 
