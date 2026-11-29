@@ -1,6 +1,6 @@
 # Fortschritt: Recherche Nähen/Flicken (naehen.json)
-- [ ] Format der anderen Dateien ansehen
-- [ ] Quellen per WebSearch
+- [x] Format angesehen: Vorlage nur-ein-geraet.json (bereich, stand, hinweis, felder, zaehlung, denkweise, unterthemen[id,titel,beschreibung,kniffe,beste_wahl], finger_weg_ids, kniffe[id,unterthema,titel,ziel,ueblicher_weg,kniff,schritte,warum,kosten{ueblich_eur,kniff_eur,hinweis},zeit{ueblich_min,kniff_min,hinweis},kaufen[{was,wo,link idealo-Suche}],grenzen,gefahr,sicherheitshinweis,mythos,bild:null,quellen[{titel,url}],beleg,beleg_hinweis,beste_wahl]); Herstellerquellen ohne Markennamen betiteln.
+- [ ] Quellen per WebSearch (Notizen: _fortschritt/naehen-quellen.md)
 - [ ] naehen.json schreiben (~20 Kniffe + stich_zeichnungen)
 - [ ] JSON prüfen
-Nächster Schritt: Format ansehen
+Nächster Schritt: WebSearch

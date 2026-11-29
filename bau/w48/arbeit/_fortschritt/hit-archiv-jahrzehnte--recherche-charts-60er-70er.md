@@ -29,3 +29,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - en4 fertig: kandidaten_waehlen -> 44 en-Treffer (such/treffer.json); de4 + disko laufen
 - de4 fertig; kandidaten_waehlen erneut; baue_json: min(en,de)-Datum, Konflikt Jahr>Chartjahr -> aus_wissen mit Hinweis, Infobox ohne Interpret nur bei passendem Jahr, Album-first auch bei type ''
 - disko (196 Seiten) + alb_en2/alb_de2 fertig; disko.py -> disko.json; baue_json neu
+- hand.json: 8 Handeinträge aus Artikeltexten (Kincade, Gaucho Mexicano, Zug nach Nirgendwo, Kleiner Prinz, Bianca, Rudern, Miezekatze, Herzlichst); disko.py: Doppeltitel in umgekehrter Reihenfolge

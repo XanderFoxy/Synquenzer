@@ -7,3 +7,6 @@
 - [x] notizen/weltlit/hilfe.py (links(), q(), Kanon-Quellen) + bau_teil1.py (Kat 1-6, lädt OK)
 - [x] bau_teil2.py (Kat 7-12) fertig, lädt OK; Bokklubben-Behauptungen auf geprüfte Titel korrigiert (siehe funde.md)
 - Nächster Schritt: bau_teil3.py (afrika, arabisch, sf-dystopie, fantasy, kinderbuch), dann bau.py -> JSON + python3-Prüfung: notizen/weltlit/bau_teil1.py (Kat 1-6), bau_teil2.py (7-12), bau_teil3.py (13-17), bau.py fügt zusammen -> daten/buecher-weltliteratur.json
+
+- [x] bau_teil3.py + bau.py fertig; JSON geschrieben und mit python3 geprüft: arbeit/gral/daten/buecher-weltliteratur.json (17 Kategorien, ~130 KB, Pflichtfeld-/URL-/Wortprüfung OK)
+- ERLEDIGT. Offen: Links einmal anklicken (Gutenberg-Seiten waren gesperrt), Preise mit neu_pruefen, Bilder fehlen (Commons gesperrt)

@@ -269,7 +269,7 @@ KATEGORIEN = [
     "gegenueber": "Normale Anthologien ordnen nach Ländern oder Epochen; Enzensberger stellt Dichter aus verschiedenen Kontinenten direkt nebeneinander.",
     "beleg": "Fachaufsatz in IASL (De Gruyter) zum Erfolg der Anthologie; Rezension 1961 (96 Dichter, 350 Gedichte)."
    },
-   "worauf_die_leute_schwoeren": "Sinngemäß: Die beste Art, in einer Woche zehn neue Lieblingsdichter zu finden. (sinngemäß aus Wissen)",
+   "worauf_die_leute_schwoeren": "Sinngemäß: Die beste Art, in einer Woche zehn Dichterinnen und Dichter zu entdecken, von denen man vorher nie gehört hat. (sinngemäß aus Wissen)",
    "links": links("Museum der modernen Poesie", "Enzensberger")
   },
   "alternativen": [

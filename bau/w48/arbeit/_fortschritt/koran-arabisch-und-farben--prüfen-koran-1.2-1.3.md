@@ -33,3 +33,7 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
 - Fixes stil.css: a.chip/kat-chip unsichtbarer Tipp-Rand (::after), .chips.zeile a.chip 44 px; Legende-Etiketten im Arabisch-Modus wieder
   deutsche Schrift; Querformat arabisch: Schiene rechts (gespiegelt). app.js: Legende-Satz zu den strengeren Netz-Regeln.
 ## Nächster Schritt: bau.py, p4 Lauf 2 + Fotos ansehen, dann Über-Text Sprungfeld-Beispiele, FASSUNG 1.3.1, alle Tests, Bericht
+- p4 Lauf 3 (p4_lauf3.txt): Alles ok (Render 50/50, RTL 3 Größen ohne Überlauf/Überlappung, Tippflächen ≥44 inkl. Blätter, Ortszeilen,
+  Seite 604, Sprungfeld neu, Netz 12/12 + Rückweg, Start/Offline). Zusätzlich gefixt: .ref-knopf 44, Tipp-Rand legende-knopf/nz-link/lg-kat a,
+  Über: Sprung-Beispiele DE + AR (الانتقال). Test-Wackler 3:141 war nur Timing (p4_debug3.cjs: gleich).
+## Nächster Schritt: Fotos 926x428 ansehen (Schiene rechts), Leistungszahlen gz, Privatsphäre-grep, FASSUNG 1.3.1, alle 3 Tests, Bericht

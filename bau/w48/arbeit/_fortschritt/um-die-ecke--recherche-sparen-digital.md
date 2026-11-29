@@ -29,3 +29,4 @@
 - 13. teil1.py -> teil1.json (d01–d07) fertig. Nächster: teil2.py (d08–d17)
 - 14. teil2.py -> teil2.json (d08–d17) fertig. Nächster: teil3.py (d18–d30), dann zusammenbauen.py
 - 15. Recherche Betrug/VPN ergänzt. Jetzt teil3.py schreiben
+- 16. teil3.py -> teil3.json (d18–d30) fertig. Nächster: zusammenbauen.py -> daten/sparen-digital.json

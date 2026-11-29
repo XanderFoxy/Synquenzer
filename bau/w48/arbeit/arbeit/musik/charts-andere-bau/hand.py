@@ -114,5 +114,6 @@ H = {
           kauf='Die Jahreslisten-Fassung ist der Remix mit Ariana Grande (2021); das Solo-Original steht auf „After Hours“ (2020).'),
  386: dict(t='Calm Down', art='S', jahr=2022, datum=None, kein_album=True, vorlage=('Rema', 2022, 'Solo-Fassung auf „Rave & Roses“'), sicher='w',
           kauf='Der Welthit ist der Remix mit Selena Gomez (2022); das Solo-Original steht auf Remas Album „Rave & Roses“ (2022).'),
- 401: dict(t='Janice STFU', art='A', erst='Iceman', jahr=2026, album='Iceman', album_jahr=2026),
+ 76: dict(t='Hey There Delilah', album='All That We Needed', album_jahr=2005, album_hinweis='später auch auf „Every Second Counts“ (2006)'),
+ 401: dict(t='Janice STFU', art='A', erst='Iceman', jahr=2026, datum='2026-05-15', album='Iceman', album_jahr=2026),
 }

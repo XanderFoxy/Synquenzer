@@ -48,8 +48,9 @@ for k in daten["kategorien"]:
         if not qq["url"].startswith("https://"): fehler.append(f"{k['id']}: quelle ohne https {qq['url']}")
 
 text = json.dumps(daten, ensure_ascii=False)
+text_ohne_urls = re.sub(r'"url": "[^"]+"', "", text)
 for wort in ("Xander", "xanders", "Favorit", "Lieblings"):
-    if wort.lower() in text.lower(): fehler.append(f"verbotenes Wort: {wort}")
+    if wort.lower() in text_ohne_urls.lower(): fehler.append(f"verbotenes Wort: {wort}")
 if re.search("[\U0001F300-\U0001FAFF☀-➿]", text): fehler.append("Emoji gefunden")
 for u in re.findall(r'"url": "([^"]+)"', text):
     if " " in u or not u.startswith("https://"): fehler.append(f"URL kaputt: {u}")

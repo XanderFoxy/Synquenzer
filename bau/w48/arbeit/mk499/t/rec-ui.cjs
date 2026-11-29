@@ -23,7 +23,7 @@ for(const t of['rec','dat','ber']){
 await tap('#mkRec .mkr-tabs button[data-t="'+t+'"]');await sleep(250);
 const L=await p.evaluate(()=>{const o={small:[],over:[],hx:0};const d=document.getElementById('mkRec');o.hx=Math.max(document.documentElement.scrollWidth-innerWidth,d.scrollWidth-d.clientWidth,d.querySelector('.mkr-b').scrollWidth-d.querySelector('.mkr-b').clientWidth);
 for(const e of d.querySelectorAll('button,select')){const r=e.getBoundingClientRect();if(!r.width||e.closest('[hidden]')||e.closest('.mkr-list'))continue;if(r.width<44-.5||r.height<44-.5)o.small.push((e.textContent||e.className).slice(0,20)+' '+Math.round(r.width)+'×'+Math.round(r.height));}
-const lb=d.querySelector('.mkr-list button');if(lb){const r=lb.getBoundingClientRect();if(r.width<44-.5||r.height<44-.5)o.small.push('Liste '+r.width+'×'+r.height);}
+const lb=d.querySelector('.mkr-list button');if(lb&&!lb.closest('[hidden]')){const r=lb.getBoundingClientRect();if(r.width<44-.5||r.height<44-.5)o.small.push('Liste '+r.width+'×'+r.height);}
 for(const e of d.querySelectorAll('.mkr-l li,.mkr-t,.mkr-s,.mkr-dev,.mkr-q,.mkr-fr b,.mkr-fr span,.mkr-h b')){if(e.closest('[hidden]'))continue;if(e.scrollWidth>e.clientWidth+1)o.over.push(e.className+':'+e.textContent.slice(0,30));}
 return o;});
 ok(L.small.length===0&&L.over.length===0&&L.hx<=0,'Reiter '+t+': Trefferflächen ≥ 44 '+(L.small.join(', ')||'✓')+' · Texte ganz lesbar '+(L.over.join(', ')||'✓')+' · kein Querscrollen ('+L.hx+')');
@@ -35,22 +35,22 @@ const hin=await p.evaluate(()=>{const o=[];for(const k of[1,2,3,12,66,67]){SYNQU
 const bad=JSON.stringify(hin).match(/korg|micro ?korg|ms[ -]?2000|radias|dwgs|\bvox\b|ag06|yamaha|garageband/ig);
 ok(!bad&&hin[2].l[0]==='OSC1 WAVE: 6. Stellung (Speicherwellen)'&&hin[2].l[1]==='OSC1 CONTROL 2 auf 1'&&hin[3].l[1]==='OSC1 CONTROL 2 auf 10'&&hin[4].l[1]==='OSC1 CONTROL 2 auf 64'&&hin[1].t==='Bezug: Säge'&&hin[5].t==='Stille','Hinweise je Schritt wie Teil D.3, 0 Markenwörter: '+hin.map(x=>x.k+' '+x.t).join(' · '));
 await p.evaluate(()=>SYNQUENZER.mkRec().step(1));await sleep(150);
-await tap('#mkRec .mkr-row .mkr-btn:last-child');X=await I();ok(X.step===2,'„Weiter ▸“ per Touch: Schritt '+X.step);
+await tap('#mkRec .mkr-next');X=await I();ok(X.step===2,'„Weiter ▸“ per Touch: Schritt '+X.step);
 await tap('#mkRec .mkr-list button[data-k="40"]');X=await I();ok(X.step===40,'Schritt-Liste per Touch: Schritt '+X.step);
 // Datei-Weg (nur im ersten Format, voll)
 if(w===428){
 await tap('#mkRec .mkr-tabs button[data-t="dat"]');
 const fileTap=async(sel,files)=>{const [fc]=await Promise.all([p.waitForEvent('filechooser',{timeout:8000}),tap(sel)]);await fc.setFiles(files);};
-await fileTap('#mkRec .mkr-p[data-p="dat"] .mkr-row .mkr-btn:nth-child(1)',[W('leise.wav')]);await p.waitForFunction(()=>!SYNQUENZER.mkRecInfo().lastFiles||!MKREC.Q.busy,null,{timeout:30000});await sleep(500);
+await fileTap('#mkRec .mkr-test',[W('leise.wav')]);await p.waitForFunction(()=>!SYNQUENZER.mkRecInfo().lastFiles||!MKREC.Q.busy,null,{timeout:30000});await sleep(500);
 let tr=await p.evaluate(()=>document.querySelector('#mkRec .mkr-p[data-p="dat"] .mkr-s').textContent);ok(/zu leise/.test(tr),'Testdatei „leise“: '+tr);
-await fileTap('#mkRec .mkr-p[data-p="dat"] .mkr-row .mkr-btn:nth-child(1)',[W('test.wav')]);await sleep(1500);
+await fileTap('#mkRec .mkr-test',[W('test.wav')]);await sleep(1500);
 tr=await p.evaluate(()=>document.querySelector('#mkRec .mkr-p[data-p="dat"] .mkr-s').textContent);ok(/^✓/.test(tr),'Testdatei „test“: '+tr);
 await p.evaluate(()=>{window.__lt=[];try{new PerformanceObserver(l=>{for(const e of l.getEntries())__lt.push(Math.round(e.duration));}).observe({entryTypes:['longtask']});}catch(e){}});
 const F=['ref-saege.aif','sw-01.wav','sw-02.aiff','sw-09-16.wav','stille.wav','sprachmemo.m4a','meine aufnahme.wav'].map(W);
-await fileTap('#mkRec .mkr-p[data-p="dat"] .mkr-row .mkr-btn:nth-child(2)',F);await sleep(800);
-X=await I();ok(X.files.length===7&&X.files.filter(f=>!f.m).length===1&&!X.files.some(f=>f.done),'7 Dateien gewählt, 6 über den Namen zugeordnet, „meine aufnahme“ wartet auf Zuordnung (kein Start)');
+await fileTap('#mkRec .mkr-files',F);await sleep(800);
+X=await I();ok(X.files.length===7&&X.files.filter(f=>!f.m&&!f.err).length===1&&X.files.filter(f=>f.err).length===1&&!X.files.some(f=>f.done),'7 Dateien gewählt, 6 über den Namen zugeordnet, M4A sofort abgewiesen, „meine aufnahme“ wartet auf Zuordnung (kein Start)');
 await p.selectOption('#mkRec .mkr-fl .mkr-fr:last-child select','k5');await sleep(200);
-const t0=Date.now();await tap('#mkRec .mkr-p[data-p="dat"] .mkr-row .mkr-btn:nth-child(3)');
+const t0=Date.now();await tap('#mkRec .mkr-ana');
 await p.waitForFunction(()=>SYNQUENZER.mkRecInfo().lastFiles&&!MKREC.Q.busy,null,{timeout:120000});await sleep(400);
 X=await I();const lt=await p.evaluate(()=>__lt);
 for(const f of X.files)console.log('   ',f.name,'→',JSON.stringify(f.m),f.msg);

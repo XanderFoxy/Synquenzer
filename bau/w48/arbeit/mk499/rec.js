@@ -109,28 +109,21 @@ else if(bits===32)x=v.getInt32(p,le)/2147483648;else x=le?(v.getUint8(p)-128)/12
 function pcm(v,off,len,ch,bits,fl,le,sr,lazy){
 const bps=bits>>3,fr=Math.floor(len/(ch*bps)),out=[];if(!fr||!ch||!bps)return{err:'leer'};if(!(bits===8||bits===16||bits===24||bits===32||fl&&bits===64))return{err:'fmt',why:bits+' Bit'};
 for(let c=0;c<ch;c++)out.push(new Float32Array(fr));if(lazy)return{fr,ch:out,m:{off,ch,bps,bits,fl,le}};
-for(let i=0,p=off;i<fr;i++)for(let c=0;c<ch;c++,p+=bps){let x;
-if(fl)x=bits===64?v.getFloat64(p,le):v.getFloat32(p,le);
-else if(bits===16)x=v.getInt16(p,le)/32768;
-else if(bits===24){const b0=v.getUint8(p),b1=v.getUint8(p+1),b2=v.getUint8(p+2);let u=le?b0|b1<<8|b2<<16:b2|b1<<8|b0<<16;if(u&8388608)u-=16777216;x=u/8388608;}
-else if(bits===32)x=v.getInt32(p,le)/2147483648;
-else if(bits===8)x=le?(v.getUint8(p)-128)/128:v.getInt8(p)/128;
-else return{err:'fmt',why:bits+' Bit'};
-out[c][i]=x;}
+pcmFill(v,{m:{off,ch,bps,bits,fl,le},ch:out},0,fr);
 return{sr,ch:out};
 }
-function readAudio(b){
-const v=new DataView(b),L=b.byteLength,t=o=>o+4<=L?String.fromCharCode(v.getUint8(o),v.getUint8(o+1),v.getUint8(o+2),v.getUint8(o+3)):'';
+function readAudio(b,lazy){
+const P_=(...a)=>lazy?{dec:a}:pcm(...a),v=new DataView(b),L=b.byteLength,t=o=>o+4<=L?String.fromCharCode(v.getUint8(o),v.getUint8(o+1),v.getUint8(o+2),v.getUint8(o+3)):'';
 if(L<12)return{err:'fmt'};const id=t(0),ty=t(8);
 if(id==='RIFF'&&ty==='WAVE'){let o=12,f=null,d=null;
 while(o+8<=L){const c=t(o),n=v.getUint32(o+4,true);if(c==='fmt '){let ff=v.getUint16(o+8,true);if(ff===65534&&n>=40)ff=v.getUint16(o+32,true);f={ff,ch:v.getUint16(o+10,true),sr:v.getUint32(o+12,true),bits:v.getUint16(o+22,true)};}else if(c==='data')d=[o+8,Math.min(n,L-o-8)];o+=8+n+(n&1);}
-if(!f||!d)return{err:'leer'};if(f.ff!==1&&f.ff!==3)return{err:'fmt',why:'WAV-Kodierung '+f.ff};return pcm(v,d[0],d[1],f.ch,f.bits,f.ff===3,true,f.sr);}
+if(!f||!d)return{err:'leer'};if(f.ff!==1&&f.ff!==3)return{err:'fmt',why:'WAV-Kodierung '+f.ff};return P_(v,d[0],d[1],f.ch,f.bits,f.ff===3,true,f.sr);}
 if(id==='FORM'&&(ty==='AIFF'||ty==='AIFC')){let o=12,c0=null,d=null;
 while(o+8<=L){const c=t(o),n=v.getUint32(o+4);if(c==='COMM')c0={ch:v.getUint16(o+8),bits:v.getUint16(o+14),sr:ext80(v,o+16),cp:ty==='AIFC'&&n>=22?t(o+26).toLowerCase():'none'};else if(c==='SSND'){const of=v.getUint32(o+8);d=[o+16+of,Math.min(n-8-of,L-o-16-of)];}o+=8+n+(n&1);}
 if(!c0||!d)return{err:'leer'};const cp=c0.cp;
-if(cp==='none'||cp==='twos')return pcm(v,d[0],d[1],c0.ch,c0.bits,false,false,c0.sr);
-if(cp==='sowt')return pcm(v,d[0],d[1],c0.ch,c0.bits,false,true,c0.sr);
-if(cp==='fl32'||cp==='fl64')return pcm(v,d[0],d[1],c0.ch,cp==='fl32'?32:64,true,false,c0.sr);
+if(cp==='none'||cp==='twos')return P_(v,d[0],d[1],c0.ch,c0.bits,false,false,c0.sr);
+if(cp==='sowt')return P_(v,d[0],d[1],c0.ch,c0.bits,false,true,c0.sr);
+if(cp==='fl32'||cp==='fl64')return P_(v,d[0],d[1],c0.ch,cp==='fl32'?32:64,true,false,c0.sr);
 return{err:'fmt',why:'AIFC „'+cp+'“'};}
 const sn=t(4)==='ftyp'?'M4A/AAC':id==='caff'?'CAF':id==='OggS'?'OGG':id.slice(0,3)==='ID3'||(v.getUint8(0)===255&&(v.getUint8(1)&224)===224)?'MP3':id==='fLaC'?'FLAC':'';
 return{err:'fmt',why:sn};
@@ -426,8 +419,8 @@ Q.ana=false;render();
 async function filesIn(list,test){
 const L=[...(list||[])];if(!L.length)return;
 if(test){const f=L[0];const it={name:f.name,f,m:{k:1},test:true};Q.files=[it].concat(Q.files.filter(x=>!x.test));Q.filesV=(Q.filesV||0)+1;await filesRun([it]);return;}
-Q.files=L.map(f=>({name:f.name,f,m:mapName(f.name)}));Q.filesV=(Q.filesV||0)+1;Q.prog=0;Q.progT=Q.files.length+' Dateien · '+Q.files.filter(x=>x.m).length+' zugeordnet';render();
-if(Q.files.every(x=>x.m))filesRun();
+Q.files=L.map(f=>{const x=/\.(m4a|aac|mp3|mp4|caf|ogg|oga|opus|flac|amr|mov)$/i.exec(f.name);return x?{name:f.name,f,m:null,err:1,cls:'err',msg:'✗ '+FMT_MSG(x[1].toUpperCase())}:{name:f.name,f,m:mapName(f.name)};});Q.filesV=(Q.filesV||0)+1;Q.prog=0;Q.progT=Q.files.length+' Dateien · '+Q.files.filter(x=>x.m).length+' zugeordnet';render();
+if(Q.files.every(x=>x.m||x.err))filesRun();
 }
 function filesPaint(){
 const u=Q.ui;if(!u)return;const box=u.fl;
@@ -446,10 +439,10 @@ const ctl=Q.busy={cancel:false,net0:netN()};Q.prog=0;let i=0;const t0=performanc
 for(const it of L){
 if(ctl.cancel)break;Q.progT='Datei '+(i+1)+' / '+L.length+': '+it.name;render();
 try{
-const buf=await it.f.arrayBuffer(),a=readAudio(buf);
+const buf=await it.f.arrayBuffer(),a0=readAudio(buf,1);let a=a0;if(a0.dec){const o={};await sliced(pcmG(...a0.dec,o),ctl);if(ctl.cancel)break;a=o.r;}
 if(a.err){it.err=1;it.cls='err';it.msg=a.err==='fmt'?FMT_MSG(a.why):'Datei ohne Ton-Daten';if(it.test){Q.ui.tRes.textContent='✗ '+it.msg;Q.ui.tRes.className='mkr-s err';}i++;Q.prog=i/L.length;render();continue;}
-const C=chanOf(a),sr=a.sr;await new Promise(r=>setTimeout(r,0));
-const D=tonesOf(C.x,sr);const chTxt=C.n>1?' · Signal auf Kanal '+C.c+(C.quiet?' (der andere ist still)':''):'';
+const C=chanOf(a),sr=a.sr,oE={};await sliced(envG(C.x,Math.max(1,Math.round(sr*.004)),oE),ctl);if(ctl.cancel)break;
+const D=tonesOf(C.x,sr,oE.E);const chTxt=C.n>1?' · Signal auf Kanal '+C.c+(C.quiet?' (der andere ist still)':''):'';
 if(it.m.g){
 const G=[];let g=[];for(const t of D.T){if(g.length&&t[0]-g[g.length-1][1]>2.5*sr){G.push(g);g=[];}g.push(t);}if(g.length)G.push(g);
 if(G.length!==8){it.err=1;it.cls='err';it.msg='✗ '+G.length+' Abschnitte erkannt (8 Wellen mit je ≥ 3 s Stille erwartet)';}
