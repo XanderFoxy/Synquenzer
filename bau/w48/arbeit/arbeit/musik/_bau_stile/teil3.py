@@ -89,7 +89,7 @@ S('dance_pop', 'Dance-Pop', 1982, 'New York und Los Angeles, USA', ['disco', 'sy
 S('alternative_rock', 'Alternative Rock und Indie-Rock', 1981, 'USA (Athens, Boston, Minneapolis) und Großbritannien (Manchester)', ['punk', 'post_punk', 'new_wave', 'folk_rock'],
   'Rock abseits der großen Plattenfirmen: Bands spielen für Studentenradios und kleine Labels, mit schrammeligen Gitarren, eigenwilligen Stimmen und Texten, die nicht nach Hit klingen wollen – bis sie in den 1990ern selbst den Mainstream erobern.',
   ['Studentenradios und unabhängige Plattenfirmen', 'Tourneen durch kleine Clubs im eigenen Kleinbus', 'Gitarren mit Effektpedalen'],
-  [('R.E.M.', 'Radio Free Europe', 1981), ('The Smiths', 'This Charming Man', 1983), ('Sonic Youth', 'Teen Age Riot', 1988), ('Pixies', 'Debaser', 1989)],
+  [('R.E.M.', 'Radio Free Europe', 1981), ('The Smiths', 'This Charming Man', 1983), ('Sonic Youth', 'Teen Age Riot', 1988), ('Pixies', 'Monkey Gone to Heaven', 1989)],
   [('Losing My Religion', 'R.E.M.', 1991), ("What's Up?", '4 Non Blondes', 1993), ('Runaway Train', 'Soul Asylum', 1993), ('Zombie', 'The Cranberries', 1994),
    ('Lemon Tree', 'Fools Garden', 1995), ('Teenage Dirtbag', 'Wheatus', 2000), ('Heavy Cross', 'Gossip', 2009), ('Dance with Somebody', 'Mando Diao', 2009),
    ('Radioactive', 'Imagine Dragons', 2012), ('Stressed Out', 'Twenty One Pilots', 2015), ('Heat Waves', 'Glass Animals', 2020)],

@@ -8,5 +8,6 @@ Bauordner: arbeit/musik/_bau_stile/
   Keine Produktnamen in technik (generisch: Drumcomputer, Bass-Synthesizer ...). quellen = Wikipedia-Artikel (de:/en:).
 - 3. erledigt: basis.py, teil1.py (26 Stile: ragtime..folk_rock)
 - 4. erledigt: teil2.py (25 Stile: rocksteady..post_punk)
+- 5. erledigt: teil3.py (25 Stile: two_tone..trip_hop)
 ## Nächster Schritt
-- teil3.py schreiben (two_tone..trip_hop, 25 Stile)
+- teil4.py schreiben (britpop..hyperpop, 26 Stile), dann bau.py
