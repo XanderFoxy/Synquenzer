@@ -99,7 +99,7 @@ async function lauf(browser, vp) {
   await page.click('#aktion-kochen'); await page.waitForSelector('#kochen:not([hidden])');
   for (let i = 0; i < 14; i++) {
     if (/Alle Schritte/.test(await page.textContent('#kochen-zaehler'))) break;
-    await page.click('#kochen-weiter'); await page.waitForTimeout(260);
+    await page.click('#kochen-weiter'); await page.waitForTimeout(360);   // Doppeltipp-Sperre 300 ms
   }
   ok(/Alle Schritte/.test(await page.textContent('#kochen-zaehler')), 'bis zum Ende durchklicken');
   await page.click('#kochen-weiter'); await page.waitForTimeout(250);

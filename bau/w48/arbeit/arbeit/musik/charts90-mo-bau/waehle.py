@@ -14,10 +14,10 @@ EXTRA=[l.rstrip('\n').split('|') for l in open('ergaenzung_uk_us.txt',encoding='
 STOP={'the','feat','featuring','and','und','with','vs','a','de','la','los','del','mc','dr','mr'}
 def toks(s): return set(w for w in norm((s or '').replace('(',' ').replace(')',' ')).split() if w not in STOP and len(w)>1)
 def artist_ok(box_artist, interpret):
+    ca=norm(box_artist or '').replace(' ',''); cb=norm(interpret or '').replace(' ','')
+    if len(ca)>=3 and len(cb)>=3 and (ca in cb or cb in ca): return 1
     a=toks(box_artist.replace('’',"'")); b=toks(interpret.replace('’',"'"))
     if not a or not b: return 0
-    ca=norm(box_artist).replace(' ',''); cb=norm(interpret).replace(' ','')
-    if ca and cb and (ca in cb or cb in ca): return 1
     return len(a&b)/min(len(a),len(b))
 def title_ok(name, titel):
     n=norm(name); t=norm(titel)
@@ -80,11 +80,14 @@ def waehle(titel, interpret, de_link, en_hint):
     for _,k in cand:
         e=en[k]
         for b in boxes(e['wikitext'],'en'):
-            s=artist_ok(b['artist'],interpret)*2+title_ok(b['name'] or e['titel'].split(' (')[0],titel)
+            ta=toks(b['artist']); tb=toks(interpret); jac=len(ta&tb)/max(1,len(ta|tb))
+            s=artist_ok(b['artist'],interpret)*2+title_ok(b['name'] or e['titel'].split(' (')[0],titel)+0.5*jac
             if artist_ok(b['artist'],interpret)>0 and s>bs: best=(k,b); bs=s
             if vorl is None: vorl=(k,b)
     if best:
         k,b=best; r['en']=en[k]['titel']; r['en_url']=en[k]['url']; r['en_box']=b
+        bb=boxes(en[k]['wikitext'],'en')
+        if bb and bb[0]['pos']!=b['pos'] and artist_ok(bb[0]['artist'],interpret)==0: r['ur_box']=bb[0]
         ids=yt_ids(en[k]['wikitext'],interpret)
         nb=len(boxes(en[k]['wikitext'],'en'))
         ok=[i for i in ids if i[1]] or ([i for i in ids if i[2]] if nb==1 else []) or (ids if nb==1 else [])
@@ -98,7 +101,7 @@ ENK=json.load(open('kopie/en_kand_treffer.json')) if os.path.exists('kopie/en_ka
 ENJ=json.load(open('kopie/en_titel_je_lied.json')) if os.path.exists('kopie/en_titel_je_lied.json') else {}
 HINT={22:['I Will Always Love You (Whitney Houston recording)','I Will Always Love You (Whitney Houston song)'],73:['Candle in the Wind 1997'],65:['Con te partirò','Time to Say Goodbye'],75:["It's Like That (Run–D.M.C. song)","It's Like That (Run-D.M.C. song)"],
       169:['Seven Days and One Week (song)','Seven Days and One Week'],122:['Abba-esque (EP)','Abba-esque','ABBA-esque'],127:['How Do You Do!'],168:['Captain Jack (Captain Jack song)','Captain Jack (song)'],188:['The Boy Is Mine (Brandy and Monica song)','The Boy Is Mine (song)']}
-DEHINT={105:'Herzilein (Lied)',107:'Ich hab’ geträumt von dir',8:'Beinhart (Lied)',113:'Ich bin der Martin, ne',194:'Sie sieht mich nicht',69:'Sonic Empire',75:'It’s Like That (Run-D.M.C.-Lied)',180:'Rescue Me (Bell-Book-&-Candle-Lied)'}
+DEHINT={2:'Pump ab das Bier',197:'MfG – Mit freundlichen Grüßen',183:'Stand by Me (Lied)',105:'Herzilein (Lied)',107:'Ich hab’ geträumt von dir',8:'Beinhart (Lied)',113:'Ich bin der Martin, ne',194:'Sie sieht mich nicht',69:'Sonic Empire',75:'It’s Like That (Run-D.M.C.-Lied)',180:'Rescue Me (Bell-Book-&-Candle-Lied)'}
 out=[]
 for l in L:
     k=str(l['nr'])

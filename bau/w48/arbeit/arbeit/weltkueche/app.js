@@ -474,7 +474,7 @@
   // ---------- Kochmodus ----------
   const K = { offen: false, i: 0, lock: null, gepusht: false, sperrBis: 0, wachAnfrage: null };
   // Doppeltipp/Wischen + Tipp zählt nur einmal: kurz nach einem Schrittwechsel wird nicht weitergeschaltet
-  const kochenFrei = () => { const t = performance.now(); if (t < K.sperrBis) return false; K.sperrBis = t + 320; return true; };
+  const kochenFrei = () => { const t = performance.now(); if (t < K.sperrBis) return false; K.sperrBis = t + 300; return true; };
   function oeffneKochen() {
     const a = S.aktuell;
     if (!a || !a.d || K.offen) return;

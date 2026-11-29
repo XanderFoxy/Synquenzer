@@ -64,15 +64,74 @@
   "nr": 1
  },
  {
-  "de": null,
+  "de": "Pump Up the Jam",
   "en": null,
   "en_box": null,
   "de_box": null,
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "30",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2026",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "24",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1989",
+    "titel": "Jahrescharts 1989 in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "36",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1989",
+    "titel": "Jahrescharts 1990 in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "16",
+    "wochen": "17",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2087",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "1",
+    "wochen": "15",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2087",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "32",
+    "wochen": null,
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Pump_Up_the_Jam",
   "en_url": null,
+  "de_vorlage": {
+   "pos": 0,
+   "name": "Pump Up the Jam",
+   "artist": "Technotronic",
+   "album": "Pump Up the Jam: The Album",
+   "album_link": null,
+   "released": "4. August 1989",
+   "label": "Swanyard • BCM",
+   "typ": ""
+  },
   "nr": 2
  },
  {
@@ -113,6 +172,17 @@
    "released": "19. August 1985",
    "label": "Paisley Park Records / Warner Bros. Records",
    "typ": ""
+  },
+  "ur_box": {
+   "pos": 190,
+   "name": "Nothing Compares 2 U",
+   "artist": "The Family",
+   "album": "The Family",
+   "album_link": "The Family (The Family album)",
+   "released": "",
+   "label": "Paisley Park",
+   "typ": "song",
+   "bseite": ""
   },
   "nr": 3
  },
@@ -168,15 +238,15 @@
   "de": "Tom’s Diner",
   "en": "Tom's Diner",
   "en_box": {
-   "pos": 88,
-   "name": "Tom's Diner",
-   "artist": "Suzanne Vega",
-   "album": "Solitude Standing",
-   "album_link": "Solitude Standing",
-   "released": "1987",
+   "pos": 10696,
+   "name": "Tom's Diner (DNA Remix)",
+   "artist": "DNA featuring Suzanne Vega",
+   "album": "",
+   "album_link": null,
+   "released": "1990-7-16",
    "label": "A&M",
    "typ": "single",
-   "bseite": "\"Left of Center\" / \"Luka\" (live)"
+   "bseite": ""
   },
   "de_box": {
    "pos": 0,
@@ -1367,6 +1437,17 @@
    "label": "Casablanca Records",
    "typ": ""
   },
+  "ur_box": {
+   "pos": 209,
+   "name": "Go West",
+   "artist": "Village People",
+   "album": "Go West",
+   "album_link": "Go West (Village People album)",
+   "released": "June 1979",
+   "label": "Casablanca",
+   "typ": "single",
+   "bseite": "Citizens of the World"
+  },
   "nr": 27
  },
  {
@@ -1816,6 +1897,17 @@
    "released": "19. November 1993",
    "label": "Atlantic Records",
    "typ": ""
+  },
+  "ur_box": {
+   "pos": 137,
+   "name": "I Swear",
+   "artist": "John Michael Montgomery",
+   "album": "Kickin' It Up",
+   "album_link": "Kickin' It Up",
+   "released": "November 19, 1993",
+   "label": "Atlantic Nashville",
+   "typ": "single",
+   "bseite": ""
   },
   "nr": 36
  },
@@ -2856,6 +2948,17 @@
    "label": "Capitol Records",
    "typ": ""
   },
+  "ur_box": {
+   "pos": 115,
+   "name": "Killing Me Softly with His Song",
+   "artist": "Lori Lieberman",
+   "album": "Lori Lieberman",
+   "album_link": null,
+   "released": "1972",
+   "label": "Capitol",
+   "typ": "single",
+   "bseite": ""
+  },
   "nr": 59
  },
  {
@@ -3548,15 +3651,15 @@
   "de": "It’s Like That (Run-D.M.C.-Lied)",
   "en": "It's Like That (Run-D.M.C. song)",
   "en_box": {
-   "pos": 85,
+   "pos": 4606,
    "name": "It's Like That",
-   "artist": "Run-D.M.C.",
-   "album": "Run-D.M.C.",
-   "album_link": "Run-D.M.C. (album)",
-   "released": "August 10, 1983",
-   "label": "Profile",
+   "artist": "Run-D.M.C. vs. Jason Nevins",
+   "album": "",
+   "album_link": null,
+   "released": "1997",
+   "label": "Sm:)e Communications",
    "typ": "single",
-   "bseite": "Sucker M.C.'s"
+   "bseite": ""
   },
   "de_box": {
    "pos": 0,
@@ -3830,6 +3933,17 @@
   ],
   "de_url": "https://de.wikipedia.org/wiki/Bailando",
   "en_url": "https://en.wikipedia.org/wiki/Bailando_(Paradisio_song)",
+  "ur_box": {
+   "pos": 81,
+   "name": "Bailando",
+   "artist": "Paradisio",
+   "album": "Paradisio",
+   "album_link": "Paradisio (album)",
+   "released": "1996",
+   "label": "Arcade Music Company / Dance Development",
+   "typ": "single",
+   "bseite": ""
+  },
   "nr": 80
  },
  {
@@ -4054,6 +4168,17 @@
    "label": "Ariola Records",
    "typ": ""
   },
+  "ur_box": {
+   "pos": 68,
+   "name": "Hijo de la Luna",
+   "artist": "Mecano",
+   "album": "Entre el cielo y el suelo",
+   "album_link": "Entre el cielo y el suelo",
+   "released": "1986",
+   "label": "Ariola",
+   "typ": "single",
+   "bseite": "\"Te busqué\" (ESP) / \"Por la cara\" (UK)"
+  },
   "nr": 84
  },
  {
@@ -4268,6 +4393,17 @@
    "released": "1949",
    "label": "",
    "typ": ""
+  },
+  "ur_box": {
+   "pos": 109,
+   "name": "Mambo No. 5",
+   "artist": "Pérez Prado",
+   "album": "",
+   "album_link": null,
+   "released": "1950",
+   "label": "",
+   "typ": "",
+   "bseite": ""
   },
   "nr": 89
  },
@@ -4616,6 +4752,17 @@
   "de_charts": [],
   "de_url": null,
   "en_url": "https://en.wikipedia.org/wiki/Kingston_Town_(song)",
+  "ur_box": {
+   "pos": 187,
+   "name": "Kingston Town",
+   "artist": "Lord Creator",
+   "album": "",
+   "album_link": null,
+   "released": "1970",
+   "label": "Clandisc",
+   "typ": "single",
+   "bseite": "\"Holly Holly\" (by The Fabulous Flames)"
+  },
   "nr": 97
  },
  {
@@ -5184,6 +5331,17 @@
   "de_charts": [],
   "de_url": null,
   "en_url": "https://en.wikipedia.org/wiki/The_Shoop_Shoop_Song_(It%27s_in_His_Kiss)",
+  "ur_box": {
+   "pos": 188,
+   "name": "It's in His Kiss",
+   "artist": "Betty Everett",
+   "album": "\"You're No Good\"",
+   "album_link": null,
+   "released": "1964-1",
+   "label": "Vee-Jay 585",
+   "typ": "single",
+   "bseite": "Hands Off"
+  },
   "nr": 111
  },
  {
@@ -5497,6 +5655,17 @@
    "label": "",
    "typ": ""
   },
+  "ur_box": {
+   "pos": 96,
+   "name": "Please Don't Go",
+   "artist": "KC and the Sunshine Band",
+   "album": "Do You Wanna Go Party",
+   "album_link": "Do You Wanna Go Party",
+   "released": "July 12, 1979",
+   "label": "TK",
+   "typ": "single",
+   "bseite": "I Bet'cha Didn't Know That"
+  },
   "nr": 123
  },
  {
@@ -5584,6 +5753,17 @@
    "released": "16. Juli 1973 (Album) / 8. August 1973 (Single)",
    "label": "Columbia Records",
    "typ": ""
+  },
+  "ur_box": {
+   "pos": 97,
+   "name": "Knockin' on Heaven's Door",
+   "artist": "Bob Dylan",
+   "album": "Pat Garrett & Billy the Kid",
+   "album_link": "Pat Garrett & Billy the Kid (album)",
+   "released": "August 1973",
+   "label": "Columbia",
+   "typ": "single",
+   "bseite": "Turkey Chase"
   },
   "nr": 125
  },
@@ -6202,6 +6382,17 @@
    "label": "",
    "typ": ""
   },
+  "ur_box": {
+   "pos": 144,
+   "name": "Can't Help Falling in Love",
+   "artist": "Elvis Presley",
+   "album": "Blue Hawaii",
+   "album_link": "Blue Hawaii (soundtrack)",
+   "released": "1961-11-21",
+   "label": "RCA Victor",
+   "typ": "single",
+   "bseite": "\"Rock-A-Hula Baby\""
+  },
   "nr": 139
  },
  {
@@ -6552,6 +6743,17 @@
    "released": "13. Oktober 1967",
    "label": "Page One Records, Fontana Records",
    "typ": ""
+  },
+  "ur_box": {
+   "pos": 139,
+   "name": "Love Is All Around",
+   "artist": "the Troggs",
+   "album": "Cellophane",
+   "album_link": "Cellophane (The Troggs album)",
+   "released": "13 October 1967",
+   "label": "Page One / Fontana",
+   "typ": "single",
+   "bseite": "When Will the Rain Come"
   },
   "nr": 149
  },
@@ -6949,6 +7151,17 @@
    "released": "1972",
    "label": "RAK Records",
    "typ": ""
+  },
+  "ur_box": {
+   "pos": 82,
+   "name": "Living Next Door to Alice",
+   "artist": "New World",
+   "album": "",
+   "album_link": null,
+   "released": "November 1972",
+   "label": "RAK",
+   "typ": "single",
+   "bseite": "Something to Say"
   },
   "nr": 158
  },
@@ -7399,9 +7612,7 @@
  {
   "de": null,
   "en": "Seven Days and One Week",
-  "en_box": null,
-  "de_box": null,
-  "en_vorlage": {
+  "en_box": {
    "pos": 35,
    "name": "Seven Days and One Week",
    "artist": "B.B.E.",
@@ -7412,7 +7623,9 @@
    "typ": "single",
    "bseite": "Hypnose"
   },
-  "yt": null,
+  "de_box": null,
+  "en_vorlage": null,
+  "yt": "lpkLcfbOra4",
   "de_charts": [],
   "de_url": null,
   "en_url": "https://en.wikipedia.org/wiki/Seven_Days_and_One_Week",
@@ -7816,6 +8029,17 @@
   "de_charts": [],
   "de_url": null,
   "en_url": "https://en.wikipedia.org/wiki/When_I_Die_(The_Real_Milli_Vanilli_song)",
+  "ur_box": {
+   "pos": 91,
+   "name": "When I Die",
+   "artist": "the Real Milli Vanilli",
+   "album": "The Moment of Truth",
+   "album_link": "The Moment of Truth (The Real Milli Vanilli album)",
+   "released": "",
+   "label": "Hansa",
+   "typ": "song",
+   "bseite": ""
+  },
   "nr": 179
  },
  {
@@ -8540,14 +8764,40 @@
   "nr": 196
  },
  {
-  "de": null,
+  "de": "MfG – Mit freundlichen Grüßen",
   "en": null,
   "en_box": null,
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "MfG – Mit freundlichen Grüßen",
+   "artist": "Die Fantastischen Vier",
+   "album": "4:99",
+   "album_link": "4:99",
+   "released": "21. März 1999",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "16",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   },
+   {
+    "platz": "12",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/MfG_%E2%80%93_Mit_freundlichen_Gr%C3%BC%C3%9Fen",
   "en_url": null,
   "nr": 197
  },
@@ -8899,6 +9149,17 @@
   "de_charts": [],
   "de_url": null,
   "en_url": "https://en.wikipedia.org/wiki/A_Whole_New_World",
+  "ur_box": {
+   "pos": 336,
+   "name": "A Whole New World",
+   "artist": "Brad Kane and Lea Salonga",
+   "album": "Aladdin: Original Motion Picture Soundtrack",
+   "album_link": "Aladdin (1992 soundtrack)",
+   "released": "1992-10-31",
+   "label": "Walt Disney",
+   "typ": "",
+   "bseite": ""
+  },
   "nr": "X:A Whole New World"
  },
  {
