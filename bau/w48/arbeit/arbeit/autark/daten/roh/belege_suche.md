@@ -24,3 +24,7 @@
 - Behringer Model D: 12 V DC 1 A Mitte + 2,1 mm (Reverb-Händler, Original-Netzteil). Crave: myVolts Ripcord 12 V Mitte + als kompatibel (Thomann) -> wahrsch.
 - iLoud Micro Monitor: Netzteil an DC-Eingang, Spannung offiziell nicht gefunden (Forum: 24 V 2,5 A, unsicher)
 - Akai MPK mini mk3: USB-Bus, kein Netzteil nötig (Akai-FAQ)
+- Yamaha AG06MK2 (usa.yamaha.com specs, selbst gelesen): USB Type-C, 5 V DC, 900 mA, max 4,5 W
+- Yamaha SEQTRAK (usa.yamaha.com specs, selbst gelesen): Li-Ion 2100 mAh 7,6 Wh; USB PD 4,8–5,2 V >=1,5 A; 6 W; 3–4 h; Laden 3–5 h
+- Roland TR-8S: PSD-Netzteil (PSD-120 u. a.) 5,7 V 2000 mA (Händler, Roland-Support nennt PSD). myVolts 5,7 V für TR-8S/MC-707 „centre negative“ (Händler). MC-707: Roland JP nennt PSD-100, Spannung nicht belegt
+- KA-350: Thomann „4,8 / 1,7 mm“, Mitte +, 9 V 1700 mA; Thomann-Liste nennt microKORG 2 und minilogue; Sweetwater-Rezension: für minilogue xd genutzt. drumlogue: nichts
