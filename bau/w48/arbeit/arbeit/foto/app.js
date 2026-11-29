@@ -44,6 +44,8 @@ export const ICON = {
   vorher: S('<path d="M12 4a8 8 0 1 0 0 16z" fill="currentColor" stroke="none" opacity=".85"/><circle cx="12" cy="12" r="8"/>'),
   pinsel: S('<path d="M14.5 4.5l5 5-7.5 7.5-5-5z"/><path d="M7 12c-2.5 0-3.5 2-3.5 4.5S2 20 2 20s5 .5 6.5-1.5S9 15 9 14"/>'),
   karte: S('<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 15l5-5 4 4 3-3 4 4"/>'),
+  // 1.0 Licht formen: Büste, Lichtseite gefüllt
+  lform: S('<circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20.5c.6-3.9 3.5-6.4 7.2-6.4s6.6 2.5 7.2 6.4"/><path d="M12 4.9a3.6 3.6 0 0 1 0 7.2z" fill="currentColor" stroke="none"/><path d="M12 14.1c3.7 0 6.6 2.5 7.2 6.4H12z" fill="currentColor" stroke="none" opacity=".55"/>'),
 };
 
 // ---------- IndexedDB ----------
@@ -136,6 +138,7 @@ export async function starte(wurzel, opts = {}) {
     if (!z.doc) return;
     const entwurf = { ...z.doc, ...structuredClone(schnapp(z.doc)) };
     const neu = fn(entwurf) || entwurf;
+    if (o.grenze !== false) grenzePlanen(z.doc.schritte);   // 1.0: harte Tonwert-Grenze über alle Schritte (nach dem Ziehen/Tippen)
     // 0.8: ohneVerlauf = Nachbesserung derselben Aktion (z. B. Kunstwerk eingemessen) – kein eigener Rückgängig-Schritt
     if (o.ohneVerlauf) { z.doc = { ...neu, geaendert: Date.now() }; nachAenderung(); return; }
     if (!(o.zusammenfassen && o.zusammenfassen === letzterSchluessel)) {
@@ -149,7 +152,7 @@ export async function starte(wurzel, opts = {}) {
   function nachAenderung() { emit('zustand', app.zustand()); kopfAktualisieren(); plane(); sichereBald(); if (z.doc?.schritte.some((s) => s.maske)) bauFehlendeMasken(); laborBereit(); }
   // 0.6 Labor: Modul erst laden, wenn ein Dokument Labor-Schritte hat (oder die Oberfläche app.labor() ruft); danach
   // fehlende Raster (Bereichs-Grenzen, Hautschutz) im Hintergrund nachbauen.
-  const LABOR_ARTEN = new Set([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST]);
+  const LABOR_ARTEN = new Set([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST, ART.LICHTFORM]);
   let laborP = null;
   function laborModul() {
     if (!laborP) laborP = lade('labor').then((L) => {
@@ -167,11 +170,11 @@ export async function starte(wurzel, opts = {}) {
   addEventListener('pointerup', () => setTimeout(zugEnde, 0), true); addEventListener('pointercancel', () => setTimeout(zugEnde, 0), true);
   // 0.7: Rückgängig/Wiederholen sagen, was sie tun („Rückgängig: Bereich 2 – Gelb“)
   function rueckgaengig() {
-    if (!vergangen.length || !z.doc) return; const s = vergangen.pop(); zukunft.push({ ...schnapp(z.doc), name: s.name });
+    if (!vergangen.length || !z.doc) return; grenzeVerwerfen(); const s = vergangen.pop(); zukunft.push({ ...schnapp(z.doc), name: s.name });
     z.doc = { ...z.doc, schritte: s.schritte, geometrie: s.geometrie }; letzterSchluessel = null; nachAenderung(); reiterNeu(); meldung(`Rückgängig: ${s.name}`);
   }
   function wiederholen() {
-    if (!zukunft.length || !z.doc) return; const s = zukunft.pop(); vergangen.push({ ...schnapp(z.doc), name: s.name });
+    if (!zukunft.length || !z.doc) return; grenzeVerwerfen(); const s = zukunft.pop(); vergangen.push({ ...schnapp(z.doc), name: s.name });
     z.doc = { ...z.doc, schritte: s.schritte, geometrie: s.geometrie }; letzterSchluessel = null; nachAenderung(); reiterNeu(); meldung(`Wiederholt: ${s.name}`);
   }
 
@@ -228,7 +231,7 @@ export async function starte(wurzel, opts = {}) {
   const zeiger = new Map(); let geste = null, halteTimer = 0, letzterTipp = null;
   const lokal = (e) => { const r = flaeche.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
   flaeche.addEventListener('pointerdown', (e) => {
-    if (!z.doc || e.target.closest('.zs-rahmen,.teilung,.toast')) return;
+    if (!z.doc || e.target.closest('.zs-rahmen,.teilung,.toast,.lupe')) return;
     try { flaeche.setPointerCapture?.(e.pointerId); } catch { /* künstliche Zeiger (Test) */ }
     zeiger.set(e.pointerId, lokal(e));
     if (zeiger.size === 1) {
@@ -290,6 +293,89 @@ export async function starte(wurzel, opts = {}) {
   teilEl.addEventListener('pointerdown', (e) => { e.stopPropagation(); teilEl.setPointerCapture(e.pointerId); teilEl.dataset.zieh = '1'; });
   teilEl.addEventListener('pointermove', (e) => { if (!teilEl.dataset.zieh) return; const p = lokal(e); z.vergleich = { teilung: Math.min(0.98, Math.max(0.02, p.x / canvas.clientWidth)) }; plane(); });
   const teilEnde = () => { delete teilEl.dataset.zieh; }; teilEl.addEventListener('pointerup', teilEnde); teilEl.addEventListener('pointercancel', teilEnde);
+
+  // ---------- 1.0 Lupe 1:1 (links vorher, rechts nachher) – erscheint beim Schärfen von selbst ----------
+  const lupeEl = document.createElement('button'); lupeEl.type = 'button'; lupeEl.className = 'lupe'; lupeEl.setAttribute('aria-label', '1:1-Lupe: links vorher, rechts nachher. Tippen schließt.');
+  lupeEl.innerHTML = '<canvas width="1" height="1"></canvas><b>1:1</b><span class="l-v">Vorher</span><span class="l-n">Nachher</span>'; flaeche.appendChild(lupeEl);
+  let lupeNr = 0, lupeTimer = 0;
+  const lupeZu = () => { clearTimeout(lupeTimer); lupeEl.classList.remove('an'); };
+  lupeEl.addEventListener('click', (e) => { e.stopPropagation(); lupeZu(); });
+  /** Lupe auf einen Quell-Punkt (normiert); o.dauer ms (Std 4 s). → true, wenn gezeigt */
+  async function zeigeLupe(punkt, o = {}) {
+    if (!z.doc || !pipeline.hatQuelle() || !punkt || !pipeline.rendereAusschnitt) return false;
+    const nr = ++lupeNr, dpr = Math.min(3, devicePixelRatio || 1), css = Math.round(Math.min(184, Math.max(128, Math.min(flaeche.clientWidth, flaeche.clientHeight) * 0.42))), k = Math.round(css * dpr);
+    try {
+      const doc = renderDoc(), v = await pipeline.rendereAusschnitt({ doc }, punkt, k, { vorher: true }); if (nr !== lupeNr) return false;
+      const n = await pipeline.rendereAusschnitt({ doc }, punkt, k); if (nr !== lupeNr) return false;
+      const c = lupeEl.querySelector('canvas'); c.width = n.b; c.height = n.h; const bild = new ImageData(n.b, n.h), h = n.b >> 1;
+      for (let y = 0; y < n.h; y++) { const z0 = y * n.b * 4; bild.data.set(v.daten.subarray(z0, z0 + h * 4), z0); bild.data.set(n.daten.subarray(z0 + h * 4, z0 + n.b * 4), z0 + h * 4); }
+      c.getContext('2d').putImageData(bild, 0, 0);
+      lupeEl.style.setProperty('--d', css + 'px'); lupeEl.classList.add('an'); clearTimeout(lupeTimer); lupeTimer = setTimeout(lupeZu, o.dauer || 4000);
+      return true;
+    } catch (e) { console.warn('Lupe', e); return false; }
+  }
+
+  // ---------- 1.0 Harte Tonwert-Grenze über ALLE Schritte (grenze.js) ----------
+  // Nach jeder Änderung (nicht während des Ziehens) rechnet die App ein Probebild der ganzen Kette und vergleicht es mit dem
+  // Bild ohne Licht-Schritte. Brennen Lichter aus, saufen Tiefen ab oder kippen Tonwerte, nimmt sie die letzte Änderung per
+  // Halbierung so weit zurück, dass alles hält, und sagt „Grenze erreicht“. Beim Ziehen der Licht-Regler sucht sie den
+  // erlaubten Bereich vorab, der Regler bleibt dort stehen.
+  const GRENZ_REGLER = new Set(['belichtung', 'kontrast', 'lichter', 'tiefen', 'weiss', 'schwarz']);
+  const GZ = { offen: false, anker: null, nr: 0, timer: 0, laeuft: null, vorSchl: null, vor: null, bereich: null, bereichNr: 0, letzt: null };
+  let grenzeP = null; const grenzeModul = () => (grenzeP ||= import('./grenze.js'));
+  const grenzProbe = (G, schritte) => pipeline.rendereMini({ doc: { ...z.doc, schritte }, vergleich: 'nachher' }, G.PROBE_KANTE, { roh: true });
+  async function grenzBezug(G, schritte) {
+    const basis = schritte.filter((s) => !G.pruefArt(s));
+    const schl = `${z.doc.id}|${z.doc.quelle.rasterId}|${JSON.stringify(z.doc.geometrie)}|${JSON.stringify(basis.map((s) => [s.id, s.an, s.deckkraft, s.params]))}`;
+    if (GZ.vorSchl !== schl) { GZ.vor = await grenzProbe(G, basis); GZ.vorSchl = schl; }
+    return GZ.vor;
+  }
+  async function grenzMessen(G, schritte, art) { const vor = await grenzBezug(G, schritte), nach = await grenzProbe(G, schritte); return G.tonPruefung(vor, nach, { nurClip: art === 'clip' }); }
+  function grenzePlanen(alt) {
+    if (!GZ.offen) { GZ.anker = alt; GZ.offen = true; }
+    clearTimeout(GZ.timer); GZ.timer = setTimeout(grenzeLauf, 140);
+  }
+  function grenzeVerwerfen() { clearTimeout(GZ.timer); GZ.offen = false; GZ.anker = null; GZ.nr++; GZ.bereich = null; }
+  async function grenzeLauf() {
+    if (!z.doc || !pipeline.hatQuelle() || !GZ.offen) { GZ.offen = false; return; }
+    if (z.qualitaet === 'zieh' || GZ.laeuft) { GZ.timer = setTimeout(grenzeLauf, 160); return; }
+    const G = await grenzeModul(); if (!z.doc || !GZ.offen) return;
+    const alt = GZ.anker, neu = z.doc.schritte, art = G.pruefungFuer(alt, neu);
+    if (!art) { GZ.offen = false; return; }
+    const nr = ++GZ.nr, opts = { nurClip: art === 'clip' };
+    const lauf = (async () => {
+      try {
+        const pA = await grenzMessen(G, alt, art), pN = await grenzMessen(G, neu, art);
+        if (nr !== GZ.nr || z.doc?.schritte !== neu) return;
+        if (G.erlaubt(pA, pN, opts)) { GZ.offen = false; GZ.letzt = pN; emit('grenze', { ok: true, werte: pN.werte }); return; }
+        let lo = 0, hi = 1;
+        for (let i = 0; i < 6; i++) { const t = 0.5 * (lo + hi); if (G.erlaubt(pA, await grenzMessen(G, G.zwischenSchritte(alt, neu, t), art), opts)) lo = t; else hi = t; if (nr !== GZ.nr || z.doc?.schritte !== neu) return; }
+        const begrenzt = G.zwischenSchritte(alt, neu, lo);
+        aendere((d) => { d.schritte = begrenzt; return d; }, { ohneVerlauf: true, grenze: false });
+        GZ.offen = false; GZ.letzt = null;
+        grenzeMelden(G.grenzText(pN.grund, lo), pN);
+      } catch (e) { console.warn('Grenze', e); GZ.offen = false; }
+    })();
+    GZ.laeuft = lauf; try { await lauf; } finally { if (GZ.laeuft === lauf) GZ.laeuft = null; }
+  }
+  /** Sanfte Rückmeldung: Meldung, Statuszeile stößt kurz an (nur transform), leichte Vibration wo es sie gibt. */
+  function grenzeMelden(text, p) {
+    meldung(text, 'grenze'); emit('grenze', { ok: false, text, grund: p?.grund || null, werte: p?.werte || null });
+    const st = $('.status'); if (st) { st.classList.remove('anschlag'); void st.offsetWidth; st.classList.add('anschlag'); }
+    try { navigator.vibrate?.(12); } catch { /* nicht überall */ }
+  }
+  /** Erlaubter Bereich eines Licht-Reglers über die ganze Kette (Halbierung, ≤ 2 × 6 Probebilder). */
+  async function grenzBereichSuchen(id) {
+    const G = await grenzeModul(), R = await lade('regler'); if (!z.doc) return;
+    const nr = ++GZ.bereichNr, d = R.REGLER.find((x) => x.id === id); if (!d) return;
+    const s0 = z.doc.schritte, v0 = globalerRegler(z.doc)?.params?.[id] ?? d.standard ?? 0;
+    const mit = (v) => { const l = structuredClone(s0); let s = l.find((x) => x.art === ART.REGLER && !x.maske); if (!s) { s = neuerSchritt(ART.REGLER); l.push(s); } s.params[id] = v; return l; };
+    const p0 = await grenzMessen(G, s0, 'voll'), ok = async (v) => G.erlaubt(p0, await grenzMessen(G, mit(v), 'voll'));
+    const such = async (bis) => { if (await ok(bis)) return bis; let a = v0, b = bis; for (let i = 0; i < 6; i++) { if (nr !== GZ.bereichNr) return null; const m = 0.5 * (a + b); if (await ok(m)) a = m; else b = m; } return a; };
+    const hi = await such(d.max); if (hi == null || nr !== GZ.bereichNr) return; const lo = await such(d.min); if (lo == null || nr !== GZ.bereichNr) return;
+    GZ.bereich = { id, lo: Math.min(lo, v0), hi: Math.max(hi, v0) };
+    emit('grenzbereich', { ...GZ.bereich, min: d.min, max: d.max });
+  }
 
   // ---------- Gerüst (0.7: Statuszeile oben, Modus-Leiste unten, Bildleiste über dem Bild) ----------
   $('#kopf').innerHTML = `<button data-k="menue" aria-label="Menü">${ICON.menue}</button>
@@ -522,12 +608,16 @@ export async function starte(wurzel, opts = {}) {
   // ---------- Schritte-Helfer ----------
   const globalerRegler = (d) => d.schritte.find((s) => s.art === ART.REGLER && !s.maske);
   function setzeRegler(id, wert, phase) {
-    if (phase === 'start') z.qualitaet = 'zieh';
+    if (phase === 'start') { z.qualitaet = 'zieh'; GZ.bereich = null; if (GRENZ_REGLER.has(id)) grenzBereichSuchen(id).catch((e) => console.warn('Grenze', e)); }
+    // 1.0: am Rand des erlaubten Bereichs stehen bleiben („Grenze erreicht“)
+    const b = GZ.bereich; let anschlag = false;
+    if (b && b.id === id && typeof wert === 'number') { if (wert > b.hi + 1e-9) { wert = Math.round(b.hi * 100) / 100; anschlag = true; } else if (wert < b.lo - 1e-9) { wert = Math.round(b.lo * 100) / 100; anschlag = true; } }
     aendere((d) => {
       let s = globalerRegler(d); if (!s) { s = neuerSchritt(ART.REGLER); d.schritte.push(s); }
       setzePfad(s.params, id, wert); return d;
     }, { zusammenfassen: 'regler:' + id, name: id });
-    if (phase === 'ende') { z.qualitaet = 'voll'; zugEnde(); plane(); }
+    if (anschlag) { emit('grenze', { ok: false, regler: id, anschlag: true }); if (!GZ.anschlagGemeldet) { GZ.anschlagGemeldet = true; grenzeMelden('Grenze erreicht – weiter geht es nicht, ohne dass Tonwerte kippen.'); } }
+    if (phase === 'ende') { z.qualitaet = 'voll'; zugEnde(); plane(); GZ.bereich = null; GZ.anschlagGemeldet = false; }
   }
   function setzePfad(o, pfad, wert) { const t = pfad.split('.'); let x = o; for (let i = 0; i < t.length - 1; i++) { x[t[i]] ??= {}; x = x[t[i]]; } x[t[t.length - 1]] = wert; }
   async function autoSchritte() {
@@ -583,24 +673,28 @@ export async function starte(wurzel, opts = {}) {
       } else if (id === 'auto') {
         setzeStatus('Du bearbeitest', 'Auto – Vorschläge');
         const vs = vorschlaegeListe();
-        // 0.8: „Kunstwerk“ zuerst – ein Tipp, danach Stil/Stärke darunter
-        wz.innerHTML = `<button class="kachel haupt kunst" data-kunst aria-pressed="${z.doc.schritte.some((s) => s.art === ART.KUNST && !s.maske)}">${ICON.kunst}<span>Kunstwerk</span></button>`
-          + kachel('Alles automatisch', 'data-auto', 'haupt') + vs.map((v, i) => kachel(v.titel, `data-vs="${i}" title="${esc(v.grund || '')}"`)).join('');
-        let kunstF = null;
-        const kunstFeld = async (sofort) => {
+        // 1.0: „Licht formen“ ganz oben (Abwedeln/Nachbelichten auf einen Tipp), dann „Kunstwerk“ – ein Tipp, Stil/Stärke darunter
+        const hat = (art) => z.doc.schritte.some((s) => s.art === art && !s.maske);
+        wz.innerHTML = `<button class="kachel haupt lform" data-lform aria-pressed="${hat(ART.LICHTFORM)}">${ICON.lform}<span>Licht formen</span></button>`
+          + `<button class="kachel haupt kunst" data-kunst aria-pressed="${hat(ART.KUNST)}">${ICON.kunst}<span>Kunstwerk</span></button>`
+          + kachel('Alles automatisch', 'data-auto', 'haupt') + vs.map((v, i) => kachel(v.titel, `data-vs="${i}" title="${esc(v.grund || '')}" aria-pressed="${!!v.id && z.doc.schritte.some((s) => s.vorschlag === v.id)}"`)).join('');
+        let feldF = null, feldArt = null;
+        const feld = async (art, sofort) => {
           const [Mo, L] = await Promise.all([lade('modi'), laborModul()]); if (nr !== reiterNeu.nr) return;
-          kunstF?.zerstoere?.();
+          feldF?.zerstoere?.(); feldArt = art;
           const wertAus = () => { clearTimeout(stZ.timer); stZ.temp = null; statusMalen(); };
-          kunstF = Mo.kunstAuto({ app, L, wz, rg, meldung, fehler, ui: { status: setzeStatus, wert: statusWert, wertAus, maske: setzeMaskenSchalter, maskeAn: () => maskeS.an, maskeAus } }, rg, sofort);
-          wz.querySelector('[data-kunst]')?.setAttribute('aria-pressed', 'true');
+          const c = { app, L, wz, rg, meldung, fehler, ui: { status: setzeStatus, wert: statusWert, wertAus, maske: setzeMaskenSchalter, maskeAn: () => maskeS.an, maskeAus } };
+          feldF = art === 'lform' ? Mo.lichtformAuto(c, rg, sofort) : Mo.kunstAuto(c, rg, sofort);
+          wz.querySelector(art === 'lform' ? '[data-lform]' : '[data-kunst]')?.setAttribute('aria-pressed', 'true');
         };
         wz.onclick = (e) => {
-          if (e.target.closest('[data-kunst]')) { const da = z.doc?.schritte.some((s) => s.art === ART.KUNST && !s.maske); if (!da || !kunstF) kunstFeld(!da).catch(fehler); return; }
-          if (e.target.closest('[data-auto]')) autoAnwenden().catch(fehler); const v = e.target.closest('[data-vs]'); if (v) vorschlagAnwenden(vs[Number(v.dataset.vs)]).catch(fehler);
+          if (e.target.closest('[data-lform]')) { const da = hat(ART.LICHTFORM); if (!da || feldArt !== 'lform') feld('lform', !da).catch(fehler); return; }
+          if (e.target.closest('[data-kunst]')) { const da = hat(ART.KUNST); if (!da || feldArt !== 'kunst') feld('kunst', !da).catch(fehler); return; }
+          if (e.target.closest('[data-auto]')) autoAnwenden().catch(fehler); const v = e.target.closest('[data-vs]'); if (v) vorschlagAnwenden(vs[Number(v.dataset.vs)], v).catch(fehler);
         };
-        reiterAufraeumen.push(() => { wz.onclick = null; kunstF?.zerstoere?.(); kunstF = null; });
+        reiterAufraeumen.push(() => { wz.onclick = null; feldF?.zerstoere?.(); feldF = null; feldArt = null; });
         rg.innerHTML = analyseText();
-        if (z.doc.schritte.some((s) => s.art === ART.KUNST && !s.maske)) kunstFeld(false).catch(fehler);
+        if (hat(ART.LICHTFORM)) feld('lform', false).catch(fehler); else if (hat(ART.KUNST)) feld('kunst', false).catch(fehler);
       } else if (id === 'regler') {
         const R = await lade('regler'); if (nr !== reiterNeu.nr) return;
         const gruppen = [['licht', 'Licht'], ['praesenz', 'Präsenz'], ['farbe', 'Farbe'], ['kurve', 'Kurve'], ['hsl', 'Farbtöne'], ['details', 'Details'], ['effekte', 'Effekte']];
@@ -617,6 +711,11 @@ export async function starte(wurzel, opts = {}) {
           else h = R.reglerUI(rg, { params, defs: R.REGLER.filter((d) => d.gruppe === z.reglerGruppe), onAendern: (rid, w, phase) => { setzeRegler(rid, w, phase); const d = R.REGLER.find((x) => x.id === rid); if (d) statusWert(gTitel, `${d.titel} ${R.reglerWert ? R.reglerWert(d, w) : w}`, phase); } });
         } catch (e) { platzhalter(rg, e); }
         if (h) { const ab = app.on('zustand', () => h.setze(globalerRegler(z.doc)?.params || neuerSchritt(ART.REGLER).params)); reiterAufraeumen.push(() => { ab(); h.zerstoere(); }); }
+        // 1.0: erlaubter Bereich (Markierung) und Anschlag an der Reglerzeile
+        if (h?.grenze) {
+          reiterAufraeumen.push(app.on('grenzbereich', (b) => h.grenze(b.id, { lo: b.lo, hi: b.hi })));
+          reiterAufraeumen.push(app.on('grenze', (g) => { if (g.regler) { h.grenze(g.regler, { anschlag: true }); statusWert('Grenze erreicht', 'Tonwerte bleiben durchgezeichnet', 'zieh'); } }));
+        }
       } else if (id === 'looks') {
         const L = await lade('looks'); if (nr !== reiterNeu.nr) return;
         const aktiv = z.doc.schritte.filter((s) => s.art === ART.LOOK && !s.maske).pop();
@@ -705,10 +804,16 @@ export async function starte(wurzel, opts = {}) {
     if (!z.doc.analyse && !z.analyseLaeuft) l.push({ id: 'ton-einfach', titel: 'Tonwerte richten', grund: 'Einfache Korrektur', schritte: null });
     return l.slice(0, 6);
   }
-  async function vorschlagAnwenden(v) {
-    const schritte = v.schritte === null ? await autoSchritte() : (v.schritte || []).map((s) => ({ ...structuredClone(s), id: neueId('s') }));
+  /** 1.0: Vorschlag = Schalter. Erster Tipp legt die Schritte (mit Merkmal vorschlag) an, zweiter nimmt sie heraus – nie doppelt. */
+  async function vorschlagAnwenden(v, knopf) {
+    if (v.id && z.doc.schritte.some((s) => s.vorschlag === v.id)) {
+      aendere((d) => { d.schritte = d.schritte.filter((s) => s.vorschlag !== v.id); return d; }, { name: `${v.titel} aus` });
+      knopf?.setAttribute('aria-pressed', 'false'); meldung(`${v.titel} – zurückgenommen`); return;
+    }
+    const schritte = (v.schritte === null ? await autoSchritte() : (v.schritte || []).map((s) => ({ ...structuredClone(s), id: neueId('s') }))).map((s) => (v.id ? { ...s, vorschlag: v.id } : s));
     aendere((d) => { d.schritte.push(...schritte); if (v.geometrie) d.geometrie = { ...d.geometrie, ...v.geometrie }; return d; }, { name: v.titel });
     if (v.geometrie) z.ansicht = { zoom: 1, mitteX: 0.5, mitteY: 0.5 };
+    if (schritte.length) knopf?.setAttribute('aria-pressed', 'true');
     meldung(v.titel);
   }
   function analyseText() {
@@ -756,7 +861,7 @@ export async function starte(wurzel, opts = {}) {
 
   // ---------- Ebenen ----------
   const ART_TITEL = { 'auto-ton': 'Auto-Ton', regler: 'Regler', kurve: 'Kurve', hsl: 'Farbtöne', look: 'Look', lokal: 'Lokal', schaerfe: 'Schärfe', rauschen: 'Rauschen', effekte: 'Effekte', entfernen: 'Entfernen', auffrischen: 'Auffrischen',
-    mehrband: 'Schärfe in Stufen', plastik: 'Licht und Schatten', bereich: 'Bereich', haarfarbe: 'Haarfarbe', fokus: 'Hintergrund' };
+    mehrband: 'Schärfe in Stufen', plastik: 'Licht und Schatten', bereich: 'Bereich', haarfarbe: 'Haarfarbe', fokus: 'Hintergrund', kunst: 'Kunstwerk', lichtform: 'Licht formen' };
   function ebenenBlatt() {
     if (!z.doc) return;
     blatt('Ebenen', (c) => {
@@ -917,6 +1022,11 @@ export async function starte(wurzel, opts = {}) {
     zeigeEinsZuEins, einsZuEinsAn,
     /** 0.9: Text des Hinweises, solange ein Finger zeichnet (null = „Pinsel aktiv …“), z. B. für Verlauf/Kreis ziehen. */
     tippHinweis(html) { tippText = html || null; pinselHinweisZeigen(); },
+    /** 1.0: runde 1:1-Lupe (links vorher, rechts nachher) auf einen Quell-Punkt; verschwindet nach o.dauer ms oder beim Tippen. */
+    zeigeLupe, lupeZu,
+    /** 1.0: harte Tonwert-Grenze – letzte Prüfung { werte } oder null; grenzeFertig() wartet, bis keine Prüfung mehr aussteht. */
+    grenzeLetzt: () => GZ.letzt,
+    async grenzeFertig(maxMs = 20000) { const t0 = performance.now(); while (performance.now() - t0 < maxMs) { if (!GZ.offen && !GZ.laeuft) return true; await new Promise((ok) => setTimeout(ok, 40)); } return false; },
   };
   /** Pinsel aktiv (ein Finger malt, kein Verschieben mit einem Finger, kein „Halten = Vorher“). Module setzen app.tippModus wie bisher. */
   Object.defineProperty(app, 'tippModus', { enumerable: true, get: () => tippModusWert, set: (v) => { tippModusWert = !!v; pinselHinweisZeigen(); } });

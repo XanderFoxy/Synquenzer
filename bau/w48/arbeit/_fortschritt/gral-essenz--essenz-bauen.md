@@ -21,3 +21,4 @@ Start: 2026-11-29
 - Nächster Schritt: Testlauf 2 (gesamt), dann Bericht.
 - [x] Testlauf 2: ALLES GRÜN (586 Prüfungen, _test_lauf2.txt), Version 20261129-809830ff. Startdaten: index.json 26 KB (gzip 10 KB), app.js gzip 18 KB, stil.css gzip 7,5 KB. Ab-18-Ausgabe: laut-Presse 55x, 30 Hersteller-Knöpfe, freihand-halterung da, keine Bilder.
 - Nächster Schritt: nur noch Bericht.
+- FERTIG (Bericht abgegeben).

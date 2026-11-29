@@ -12,3 +12,12 @@ Start: 2026-11-29. Arbeitsordner: arbeit/elektronik/. App-Daten werden mit `pyth
 - L12/L30: DC-Zeichen = gerade Linie, oft mit gestrichelter Linie darunter
 ## Nächster Schritt
 - fallbeispiele.json (Keyboard-Display-Angaben) + reparatur.json lesen, dann cfg_*.py / Übungs-JS rechnen prüfen
+## Stand 2 (Keyboard + Reparatur gelesen)
+- Keyboard-Display-Angaben per Websuche bestätigt: 320x240 hinterleuchtet (soundprogramming), 10 LCD-Taster A-J je 5 links/rechts + 8 LCD-Drehregler unten (Handbuch), 4x C/LR14 Pufferzellen (Handbuch), 64 Stimmen, 61 Tasten. yamaha.com-PDF nicht erreichbar (Netz gesperrt).
+- SICHERHEITSFEHLER gefunden (schwer): reparatur.json sicherheit[] (netz-aus "warten", elkos-entladen = Anleitung zum Entladen!, trenntrafo, eine-hand = Live-Messen, hochspannung-licht "nur ausgeschaltet anfassen", esd "falls an Netzspannung"),
+  Bäume g2 (Sicherung innen am Netzteil), g4/g5/g6/g8, d4, d5, e-d-licht, s5, w2, w4, f3, e-t-scan = Messen im offenen eingesteckten Gerät; e-g-kurzschluss-primaer ("mit Trenntrafo am Netzteil arbeiten"), e-g-netzteil-intern, e-g-elkos, e-s-elkos (Netzteil-Elkos selbst tauschen);
+  fehler elkos.loesung[0] (entladen), fehler hintergrundlicht (DIY Inverter stilllegen), werkzeug trenntrafo ("Netzteile im Betrieb messen");
+  Fall Keyboard: Schritt 1 "einige Minuten warten, damit Elkos entladen", Schritt 6 Testen bei offenem Gehäuse; Schritt 3 "Inverter prüfen und ersetzen"; Kurzfall Synth Schritt 5 "Inverter abklemmen, nur für Geübte"; Kassettendeck Schritt 5 Versorgung im Betrieb messen.
+- Plan: Patch-Skript bau/korrekturen.py (idempotent), angewendet auf daten/*.json + in daten_bauen.py; neuer gefahr-Typ "klein" in app.js gefahrBox; je Baum Ergebnis "e-*-netzgeraet" (Fachwerkstatt).
+## Nächster Schritt
+- cfg_*.py/Übungs-JS Rechnungen prüfen, dann korrekturen.py schreiben
