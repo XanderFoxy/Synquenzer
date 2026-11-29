@@ -1,3 +1,80 @@
+## 4.96.2 — MS 2000: Verzerrer „Falter“ braucht nur noch etwa so viel Rechenzeit wie „hart“ · 29.11.2026
+
+- **Falter schneller, gleicher Klang:** Der DRIVE-Typ **Falter** (Seite 07D/07E) rechnet anders, klingt aber gleich: Der Unterschied zum alten Klang liegt bei den Testklängen bei höchstens −104 dB, bei sehr heißem Eingang (Rauschen weit über Vollaussteuerung) bei höchstens etwa −90 dB, also weit unter der Hörschwelle. Beim Aufdrehen wird er weiter stetig heller, der Pegel bleibt gleich, Knacksen und gefaltete Fremdtöne wie bisher.
+- **Mehr Luft für Stimmen:** Der Verzerrer-Teil einer Falter-Stimme rechnet jetzt etwa so lang wie bei „hart“ oder „weich“ (ab STÄRKE 65 etwa das Anderthalbfache). Vorher brauchte er gut das Doppelte. Die ganze Stimme wird dadurch im Browser rund ein Zehntel billiger.
+- Unverändert und bitgleich: DRIVE aus, weich und hart, Filter 2, alle Routings, alle alten Klänge und Projekte, die anderen Engines, die Oberfläche.
+
+### Für Prüfer (Leistung MK11-09, Falter)
+
+**Bau:** `python3 scratchpad/f4962/build.py <eingang 4.96.1, md5 0b54465f2356e5f4977fd6f342bbdbb4> <ausgang>` (Teile `wk_fal.js`, `wk_falc.js`), zweimal bitgleich, md5 37537096ce99b768014f3e6d6aba22bf, 7 391 036 B (+2,4 KB). Geändert ist nur der Worklet-Block `sq-worklet-src` und `VERSION`. `sq-mk-src` ist unverändert, `sw.js` auch (kein Versionszähler).
+
+**Ursache der +37 %:**
+- Je Abtastwert liefen zwei `Math.round` (Bereichsreduktion des Sinus), ein Sinus-Polynom 7. Grades mit Faltung und in der Klemm-Stufe zwei ADAA-Divisionen. Das gilt auch dann, wenn die Klemme gar nicht greift (Q = 1, also STÄRKE bis 64).
+- In der Node-Messung (vm-Kontext) kostet jeder Zugriff auf `Math` oder auf eine globale `function` rund 25-mal so viel wie im Browser (Abfangschicht des vm-Moduls, gemessen 600 statt 58 ms je 10⁷ Aufrufe). Deshalb kostete der Falter dort ×8,6 von „hart“, im Hauptkontext dagegen ×2,3.
+
+**Änderung (nur `mkDrF`, neu `mkDrQ`, ein Aufruf in `mkF2`):**
+- **Sinus aus Tabelle:** 1024 Punkte, linear interpoliert, Fehler < 5·10⁻⁶. Die ADAA-Produktform sin(m)·sinc(h) bleibt. sinc wird mit 1 − h²/6 genähert (für |h| < 0,32 rad, Fehler < 10⁻⁴), darüber genau. Im Abtastwert gibt es keinen `Math`-Aufruf mehr; die Hilfen sind `const`-Pfeilfunktionen.
+- **Klemm-ADAA ohne Division im Normalfall:** Liegen beide Punkte innen, gilt der Mittelwert (mathematisch gleich). Liegen beide auf derselben Seite, gilt ±1. Nur beim Übergang wird geteilt (`mkFCA`).
+- **Zwei Schleifen:** Bei Q = 1 läuft `mkDrF` ganz ohne Klemm-Logik (Mittelwert), sonst `mkDrQ`. `mkF2` wählt zwischen beiden. Lag die Weiche in `mkDrF` selbst, wurde dessen Schleife um 60 % langsamer, sobald auch `mkDrQ` lief (gemessen 7 → 12 ms).
+- **12-kHz-Tiefpass vor dem Falter** als Biquad statt TPT-SVF: gleiche Übertragungsfunktion, 7 statt 12 Rechenschritte.
+- In `mkF2` stehen in der DRIVE-Zeile `Math.min`/`Math.max` jetzt als Vergleich da: gleiche Werte, je Block.
+- Zustände wie bisher: `v.du`, `v.dv`, `v.dc` und `v.dd[0..17]`, Löschen unter 1e-15 am Blockende.
+
+**Klang (Node-Offline, App-Worklet; Skripte `scratchpad/f4962/t/`):**
+
+| Prüfung | 4.96.1 | 4.96.2 |
+|---|---|---|
+| Abstand neu/alt, 27 Klänge, DRIVE 0–127 (`ft`) | – | max \|Δ\| 3,5·10⁻⁶, höchstens −104 dB |
+| Gefaltete Energie Säge C5, DRIVE 32/64/96/127 | −52,6 / −50,3 / −47,4 / −47,1 dB | gleich (Grenze −45) |
+| Säge C6, DRIVE 32/64/96/127 | −49,9 / −46,7 / −41,1 / −40,4 dB | gleich |
+| Helligkeit Sinus C4, DRIVE 0…127 in 1er-Schritten | monoton, 263 → 819 → 1255 Hz | monoton, Abweichung 0,000 % |
+| Pegel gegen aus | ≤ 0,04 dB | ≤ 0,04 dB |
+| M-KLICK: DRIVE-Sprünge 0↔127, 40→100, 64→127; Typ Falter↔hart, Falter→aus | ≤ 1,2 dB | ≤ 1,2 dB (je Fall gleich) |
+| Patch LFO1 → VERZERRER, Seq → DRIVE | – | −135 / −111 dB Abstand |
+| Sauberkeit: 36 Extremfälle (alles 127, Rauschen, Reso 127, alle Routings) | – | NaN 0, Denormale 0, Spitze 0,45 |
+| MK11-Abnahme `nt2` (MK11-02 … 08, SAUBER) | ALLES OK | ALLES OK, Ergebnisdatei identisch |
+| Bitgleich `bt` (80 Klänge: weich/hart/aus, Filter 2, Patch/Seq auf DRIVE, Typwechsel), `nt1` (60 Zufallsklänge) | – | max \|Δ\| 0 |
+
+**Rechenzeit:** 4 Stimmen, Muster wie MK11-09 (Akkord C3–E4, alle 0,5 s neu), Aufschlag je Stimme gegen „ohne Filter 2/Drive“. Jede Datei läuft in einem eigenen Prozess, die Einstellungen wechseln sich ab, gemessen wird CPU-Zeit, 2 × 31 Runden. Angegeben ist der Median der Runden, in Klammern das Verhältnis der Minima. Die Maschine streut um ±20 % und mehr (andere Prozesse).
+
+| Messung | Falter (DRIVE 64) | Falter DRIVE 127 | hart / weich (bitgleich, zum Vergleich) |
+|---|---|---|---|
+| **Node-Offline wie MK11-09 (vm)**, 4.96.1 | +44,8 / +45,1 % (+48,0 / +47,3 %) | +45,8 / +42,8 % | +9 / +8 % |
+| **Node-Offline wie MK11-09 (vm)**, 4.96.2 | **+5,9 / +7,7 % (+3,6 / +9,8 %)** | **+8,6 / +10,4 % (+5,0 / +9,1 %)** | +3,5…7,8 % |
+| Hauptkontext (wie im Browser), 4.96.1 → 4.96.2 | +51,7 / +54,3 → +29,9 / +34,9 % | +53,1 / +53,8 → +43,3 / +41,6 % | +25…29 % |
+| Chromium, Offline-Rendern, 2 × 16 Runden, 4.96.1 → 4.96.2 | +34,5 → +20,5 % (Minima +47,2 → +13,0 %) | +42,1 → +25,6 % | +19…22 % |
+| Befehle (valgrind, Hauptkontext, einfädig), 4.96.1 → 4.96.2 | +48,3 → +32,5 % | +41,7 → +36,3 % | +35…37 % |
+| Nur die Verzerrer-Funktion, Hauptkontext, ms je 10 s und Stimme | 14,6 → 8,7 (hart 6,4…7,1) | 14,6 → 11,2 | – |
+| Nur die Verzerrer-Funktion, vm | 61,7 → 7,4 (hart 7,5…7,7) | 67,6 → 9,6 | – |
+
+**Lesart:**
+- MK11-09 (Verzerrer ≤ +10 %, Node-Offline) ist jetzt für alle drei Typen erfüllt. Beim Falter mit DRIVE 127 liegt ein Lauf bei +10,4 %, also an der Grenze.
+- Die vm-Messung bläht den Kern um etwa das Dreifache auf: Kern 160 statt 33 ms je 10 s und Stimme, weil `tg()` fünfmal je Abtastwert als globale Funktion aufgerufen wird. Dadurch wirken dort alle Aufschläge kleiner, als sie im Browser sind.
+- Im Browser (Hauptkontext, Befehle, Chromium) kosten alle drei Typen etwa +20…35 %. Der Falter liegt jetzt bei hart und weich, vorher deutlich darüber.
+- Der größere Teil dieser +20…35 % kommt nicht von der Verzerrung selbst, sondern vom gemeinsamen Weg Filter 2/Drive (`mkF2`): eigener Block-Durchlauf und eine zweite Kopie der Filter-1-Schleife. Im Profil von 8 s Audio kosten `mkDrC` rund 17 ms und `mkDrF` rund 23 ms. Der Weg selbst kostet rund 45 ms gegenüber dem Kern.
+
+**Pflicht:**
+- „MS 2000“ genau 1× (`MK_LABEL`), „  live: true,“ genau 1×
+- Gerätewörter 0, Markenwörter im AM-Teil 0, Worklet ASCII
+- 38 Skript-Blöcke `node --check` ohne Fehler
+- Rauchtest in 428 × 926, 926 × 428 und 760 × 1000: Laden, ▶/■ per Touch, Menü, MS-2000-Platte – keine Konsolenfehler
+- Chromium-Renders mit Falter ohne Fehler
+
+**Adversariale Prüfung (zweiter Prüfer, 29.11.2026):**
+- Eigene Messung, nur die Verzerrer-Funktion wie `mkF2` aufgerufen, 4 Stimmen × 10 s, 3 × 10 Runden, ms je 10 s und Stimme: Hauptkontext Falter 64 **14,8…15,0 → 6,9…9,2**, Falter 127 **14,3…15,0 → 8,5…10,8**, hart 5,4…6,8. vm: Falter 64 **69…70 → 8,0…8,1**, Falter 127 **68,5…70,5 → 10,7…11,2**, hart 8,2…8,4.
+- Chromium (echtes AudioWorklet, 4 × 4 Runden, 6 s): Aufschlag Falter je Stimme +40 → +16 %, Falter 127 +47 → +24 %. Die Streuung ist groß, denn „hart“ ist bitgleich und lag in denselben Läufen bei +24 bzw. +8 %.
+- Klang direkt am Verzerrer, 10 Signale × 12 Abläufe, darunter Sinus, Säge, Rechteck, Rauschen 1× und 8×, Sinus 40× und 2000×, 11 kHz, 10⁻¹² sowie Sprünge 0↔127, 64↔65, 64↔80, Typwechsel und Sweep. Geprüft bei 22,05, 44,1, 48 und 96 kHz: NaN 0, Denormale 0. Größte Einzelabweichung 9,5·10⁻⁵, größter Energie-Abstand −91,6 dB, beides bei Rauschen 8×. Die Abweichung kommt von der einstufigen sinc-Näherung (1 − h²/6 bis |h| < 0,32). Mit dem zweiten Glied (+h⁴/120) wären es −104 dB, bei Rechenzeit im Messrauschen. Das ist nicht eingebaut, weil die Abweichung unhörbar ist.
+- Bitgleich nachgerechnet: `bt` 80 Klänge, `nt1` 60 Klänge und die Engines 0, 1, 2, 4 und 5 haben max |Δ| 0. Werksklänge in Chromium (alle 127 MS-2000-Plätze A01–H15, Init und 40 Klänge anderer Engines): 167 von 168 mit gleicher Prüfsumme. Der eine abweichende Klang („f-nass-quietsch“, analog) ist schon in 4.96.1 bei jedem Rendern anders (Zufall), liegt also nicht an 4.96.2.
+- MK11-09 selbst nachgemessen (`cpu2.cjs`, vm, 2 × 15 Runden): Falter 64 +43,6 / +47,8 % → **+6,6 / +7,5 %**, Falter 127 +43,4 / +47,3 % → **+10,7 / +8,7 %**, hart in denselben Läufen +4,8 … +9,3 %. Falter 127 liegt damit weiter an der Grenze von +10 %. Die Einzelrunden streuen von −18 bis +80 %.
+- Neue Namen kollidieren nicht mit dem übrigen Code. Die Ausschnitte, die die Seite aus dem Worklet liest (`MKW`, `LEVEL_LUT … V0d`), sind nicht berührt. `MK_DPG`/`MK_DPA*` sind jetzt ungenutzt, aber harmlos.
+- Gesang-Fähnchen in 4.96.2 weiter grün: `test494` 428×926 Touch 24/24, 926×428 Touch 24/24, 926×428 Maus 24/24, `adv1` 428×926 13/13, 926×428 13/13, `adv2` 9/9, ohne Konsolenfehler. Pflichtprüfung (`rules.py`): „MS 2000“ 1×, „  live: true,“ 1×, Markenwörter 0, Worklet ASCII, 38 Blöcke `node --check` ohne Fehler.
+
+**Offen:**
+- **Vorschlag, nicht gebaut:** den gemeinsamen Filter-2/Drive-Weg in `mkF2` zusammenlegen (ein Durchlauf statt zwei, Filter-1-Schleife nur einmal). Das würde weich, hart, Falter und Filter 2 im Browser grob um die Hälfte ihres Aufschlags entlasten. Bitgleich ist das machbar und prüfbar mit `bt`/`nt1`, gehört aber nicht zu diesem Auftrag.
+- Die Leistungs-Probe der App (Menü → Info) hat weiter keinen eigenen Falter-Fall.
+- iPhone-Werte fehlen weiter.
+- Die Node-Messung sollte künftig auch im Hauptkontext laufen (`HAUPT=1` in `scratchpad/f4962/t/wkload.cjs`), sonst täuscht sie bei `Math` und globalen Funktionen.
+
 ## 4.96.1 — Song-Loop: Gesang mit Vorlauf-Fähnchen in jedem Durchgang vollständig · 28.11.2026
 
 - **Song mit Loop:** Ein Gesang-Clip mit Vorlauf-Fähnchen beginnt jetzt auch nach jedem Rücksprung am Vorlauf-Fähnchen, wie in jeder anderen Runde. Vorher fehlte dort der Vorlauf. Lief die Gesang-Spur über das Loop-Ende hinaus weiter, war nach dem Rücksprung sogar die ganze erste Runde stumm – nur der Vorlauf klang kurz an und brach kurz vor der 1 ab.

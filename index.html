@@ -14069,6 +14069,12 @@ const MK_DK=(()=>{const K=new Float64Array(3*129),N=128;for(let t=1;t<=3;t++)for
 for(let i=0;i<N;i++){const x=Math.sin((i+.5)/N*1.5707963267948966)*g,y=t===1?mkSc(x):t===2?(x>1?1:x):Math.max(-1,Math.min(1,q*Math.sin(x)));e+=y*y;}K[(t-1)*129+a]=Math.SQRT1_2/Math.sqrt(e/N);}return K;})();
 function mkDKv(t,a){const x=a<0?0:a>127?127:a,i=x|0,f=x-i,o=(t-1)*129;return MK_DK[o+i]+(MK_DK[o+i+1]-MK_DK[o+i])*f;}
 const MK_DPG=Math.tan(Math.PI*Math.min(12000,.45*SR)*ISR),MK_DPA1=1/(1+MK_DPG*(MK_DPG+Math.SQRT2)),MK_DPA2=MK_DPG*MK_DPA1,MK_DPA3=MK_DPG*MK_DPA2;
+const MK_FSN=1024,MK_FSH=MK_FSN/(4*Math.PI),MK_FRAD=2*Math.PI/MK_FSN,MK_FK1=MK_FRAD*MK_FRAD/6,MK_FLIM=.1/(MK_FRAD*MK_FRAD);
+const MK_FTB=(()=>{const T=new Float64Array(2*MK_FSN);for(let j=0;j<MK_FSN;j++){const a=Math.sin(j*MK_FRAD),b=Math.sin((j+1)*MK_FRAD);T[2*j]=a;T[2*j+1]=b-a;}return T;})();
+const mkFsT=x=>{x+=262144;const i=x|0,j=(i&1023)<<1;return MK_FTB[j]+(x-i)*MK_FTB[j+1];};
+const mkFCA=(p,v)=>{const d=v-p;if(d>1e-6||d<-1e-6){const wa=v<0?-v:v,wp=p<0?-p:p;return((wa<=1?.5*v*v:wa-.5)-(wp<=1?.5*p*p:wp-.5))/d;}const m=.5*(v+p);return m>1?1:m<-1?-1:m;};
+const MK_FQ0=(()=>{const g=Math.tan(Math.PI*Math.min(12000,.45*SR)*ISR),k=Math.SQRT2,d=1/(1+k*g+g*g);return [g*g*d,2*(g*g-1)*d,(1-k*g+g*g)*d];})(),MK_FB0=MK_FQ0[0],MK_FA1=MK_FQ0[1],MK_FA2=MK_FQ0[2];
+const mkFz=s=>s<1e-15&&s>-1e-15?0:s;
 let MK_MV=false;
 function mkSmF(a,b){const d=b-a;if(d<1e-6&&d>-1e-6)return b;MK_MV=true;return a+d*MK_SM;}
 class MkSm{constructor(){this.cut=0.1;this.res=0.1;this.eg=0.1;this.fvel=0.1;this.kbd=0.1;this.c1=0.1;this.c2=0.1;this.m1=0.1;this.m2=0.1;this.mn=0.1;
@@ -14790,10 +14796,10 @@ A[n]=xa;B[n]=xb;D[n]=((sr>>>0)*2.3283064365386963e-10-.5)*MK_SEED+1e-20;
 }
 v.sr=sr>>>0;v.rng=nz>>>0;
 if(dty){
-const am=mkCl(Sm.da+xDr+(so&&so[35]?so[35]:0),0,127),G=dty===3?1+2.8*Math.min(am,64)/64:1+15*am/127,Q=1+15*Math.max(0,am-64)/63,K=mkDKv(dty,am),fresh=v.dgA<0;
+const am=mkCl(Sm.da+xDr+(so&&so[35]?so[35]:0),0,127),G=dty===3?1+2.8*(am<64?am:64)/64:1+15*am/127,Q=1+15*(am>64?am-64:0)/63,K=mkDKv(dty,am),fresh=v.dgA<0;
 v.dgA=fresh?G:v.dgB;v.dgB=G;v.dkA=fresh?K:v.dkB;v.dkB=K;v.dqA=fresh?Q:v.dqB;v.dqB=Q;
 if(v.dT!==dty){v.dT=dty;v.dc=dty===2?mkFh(v.du):dty===1?mkFs(v.du):mkFh(v.dv);}
-if(dty===3)this.mkDrF(v,A);else this.mkDrC(v,A,dty);
+if(dty===3){if(v.dqA!==1||v.dqB!==1)this.mkDrQ(v,A);else this.mkDrF(v,A);}else this.mkDrC(v,A,dty);
 }
 {const c0=mx[0],c1=mx[1],c2=mx[2],c3=mx[3],c4=mx[4];
 let s1=v.s1,s2=v.s2,s3=v.s3,s4=v.s4,gg=v.gA,kk=v.kA;const dg=(v.gB-v.gA)/CR,dk=(v.kB-v.kA)/CR;
@@ -14858,36 +14864,65 @@ z[8]=fl(wx0);z[9]=fl(wx1);z[10]=fl(wx2);z[11]=fl(wx3);z[12]=fl(wy0);z[13]=fl(wy1
 v.du=fl(pu);v.dc=pc;
 }
 mkDrF(v,A){
-const z=v.dd,h0=MK_HB[0],h1=MK_HB[1],h2=MK_HB[2],h3=MK_HB[3];
-let gd=v.dgA,kd=v.dkA,qd=v.dqA,pu=v.du,pv=v.dv,pF=v.dc;const dgd=(v.dgB-gd)/CR,dkd=(v.dkB-kd)/CR,dqd=(v.dqB-qd)/CR;
+// 4.96.2: Falter ohne Math-Aufrufe je Abtastwert. Sinus aus MK_FTB (1024 Punkte, linear, Fehler < 5e-6) in Indexeinheiten:
+// x = Mittelpunkt, h = Schrittweite/2; sinc(h) = 1 - h*h/6 fuer |h| < 0,32 rad (Fehler < 1e-4), darueber genau.
+// 12-kHz-Tiefpass als Biquad (gleiche Antwort wie der TPT-SVF, weniger Rechenschritte).
+// Bei Q = 1 (STAERKE bis 64) ist die Klemm-Stufe der Mittelwert (diese Schleife); sonst mkDrQ. Die Wahl trifft mkF2:
+// eine Weiche hier drin machte diese Schleife langsamer, sobald mkDrQ auch lief (gemessen).
+const z=v.dd,h0=MK_HB[0],h1=MK_HB[1],h2=MK_HB[2],h3=MK_HB[3],T=MK_FTB;
+let gd=v.dgA*MK_FSH,kd=.5*v.dkA,pu=v.du*MK_FSH,pv=v.dv;const dgd=(v.dgB-v.dgA)*MK_FSH/CR,dkd=.5*(v.dkB-v.dkA)/CR;
 let ux0=z[0],ux1=z[1],ux2=z[2],ux3=z[3],uy0=z[4],uy1=z[5],uy2=z[6],uy3=z[7],wx0=z[8],wx1=z[9],wx2=z[10],wx3=z[11],wy0=z[12],wy1=z[13],wy2=z[14],wy3=z[15],pf1=z[16],pf2=z[17];
 for(let n=0;n<CR;n++){
-gd+=dgd;kd+=dkd;qd+=dqd;
-const v3=A[n]-pf2,v1=MK_DPA1*pf1+MK_DPA2*v3,v2=pf2+MK_DPA2*pf1+MK_DPA3*v3;pf1=2*v1-pf1;pf2=2*v2-pf2;
+gd+=dgd;kd+=dkd;
+const q0=MK_FB0*A[n],v2=q0+pf1;pf1=2*q0-MK_FA1*v2+pf2;pf2=q0-MK_FA2*v2;
 let a=v2,b=v2,t;
 t=a;a=(a-uy0)*h0+ux0;ux0=t;uy0=a;t=b;b=(b-uy1)*h1+ux1;ux1=t;uy1=b;
 t=a;a=(a-uy2)*h2+ux2;ux2=t;uy2=a;t=b;b=(b-uy3)*h3+ux3;ux3=t;uy3=b;
 const ua=gd*a,ub=gd*b;
-let m=.5*(ua+pu),h=.5*(ua-pu),q=m*.15915494309189535;q-=Math.round(q);let r=q*6.283185307179586;if(r>1.5707963267948966)r=3.141592653589793-r;else if(r<-1.5707963267948966)r=-3.141592653589793-r;
-let s=r*r;const sa=r*(.99999748224983653+s*(-.1666516589542478+s*(.0083094937020576649-s*.00018446548000160273)));
-s=h*h;const ya=sa*(s<.25?1-s*(.16666666666666666-s*.008333333333333333):Math.sin(h)/h);
-m=.5*(ub+ua);h=.5*(ub-ua);q=m*.15915494309189535;q-=Math.round(q);r=q*6.283185307179586;if(r>1.5707963267948966)r=3.141592653589793-r;else if(r<-1.5707963267948966)r=-3.141592653589793-r;
-s=r*r;const sb=r*(.99999748224983653+s*(-.1666516589542478+s*(.0083094937020576649-s*.00018446548000160273)));
-s=h*h;const yb=sb*(s<.25?1-s*(.16666666666666666-s*.008333333333333333):Math.sin(h)/h);
+let x=ua+pu+262144,i=x|0,j=(i&1023)<<1,h=ua-pu,s=h*h;
+const ya=(T[j]+(x-i)*T[j+1])*(s<MK_FLIM?1-s*MK_FK1:mkFsT(h)/(h*MK_FRAD));
+x=ub+ua+262144;i=x|0;j=(i&1023)<<1;h=ub-ua;s=h*h;
+const yb=(T[j]+(x-i)*T[j+1])*(s<MK_FLIM?1-s*MK_FK1:mkFsT(h)/(h*MK_FRAD));
 pu=ub;
-const va=qd*ya,vb=qd*yb;let w=va<0?-va:va;const Fa=w<=1?.5*va*va:w-.5;w=vb<0?-vb:vb;const Fb=w<=1?.5*vb*vb:w-.5;
-let dd=va-pv,ca,cb;if(dd>1e-6||dd<-1e-6)ca=(Fa-pF)/dd;else{const mm=.5*(va+pv);ca=mm>1?1:mm<-1?-1:mm;}
-dd=vb-va;if(dd>1e-6||dd<-1e-6)cb=(Fb-Fa)/dd;else{const mm=.5*(vb+va);cb=mm>1?1:mm<-1?-1:mm;}
-pv=vb;pF=Fb;
-let l=cb,e=ca;
+let e=.5*(ya+pv),l=.5*(yb+ya);pv=yb;
 t=l;l=(l-wy0)*h0+wx0;wx0=t;wy0=l;t=l;l=(l-wy2)*h2+wx2;wx2=t;wy2=l;
 t=e;e=(e-wy1)*h1+wx1;wx1=t;wy1=e;t=e;e=(e-wy3)*h3+wx3;wx3=t;wy3=e;
-A[n]=.5*(l+e)*kd;
+A[n]=(l+e)*kd;
 }
-const fl=mkFl;
+const fl=mkFz;
 z[0]=fl(ux0);z[1]=fl(ux1);z[2]=fl(ux2);z[3]=fl(ux3);z[4]=fl(uy0);z[5]=fl(uy1);z[6]=fl(uy2);z[7]=fl(uy3);
 z[8]=fl(wx0);z[9]=fl(wx1);z[10]=fl(wx2);z[11]=fl(wx3);z[12]=fl(wy0);z[13]=fl(wy1);z[14]=fl(wy2);z[15]=fl(wy3);z[16]=fl(pf1);z[17]=fl(pf2);
-v.du=fl(pu);v.dv=fl(pv);v.dc=pF;
+pv=fl(pv);const w=pv<0?-pv:pv;v.du=fl(pu/MK_FSH);v.dv=pv;v.dc=w<=1?.5*pv*pv:w-.5;
+}
+mkDrQ(v,A){
+// Falter ab STAERKE 65 (Q > 1): Klemm-ADAA - beide Punkte innen = Mittelwert, beide auf derselben Seite = +-1, nur beim Uebergang die Division (mkFCA).
+const z=v.dd,h0=MK_HB[0],h1=MK_HB[1],h2=MK_HB[2],h3=MK_HB[3],T=MK_FTB;
+let gd=v.dgA*MK_FSH,kd=.5*v.dkA,qd=v.dqA,pu=v.du*MK_FSH,pv=v.dv,pin=pv<=1&&pv>=-1;const dgd=(v.dgB-v.dgA)*MK_FSH/CR,dkd=.5*(v.dkB-v.dkA)/CR,dqd=(v.dqB-qd)/CR;
+let ux0=z[0],ux1=z[1],ux2=z[2],ux3=z[3],uy0=z[4],uy1=z[5],uy2=z[6],uy3=z[7],wx0=z[8],wx1=z[9],wx2=z[10],wx3=z[11],wy0=z[12],wy1=z[13],wy2=z[14],wy3=z[15],pf1=z[16],pf2=z[17];
+for(let n=0;n<CR;n++){
+gd+=dgd;kd+=dkd;qd+=dqd;
+const q0=MK_FB0*A[n],v2=q0+pf1;pf1=2*q0-MK_FA1*v2+pf2;pf2=q0-MK_FA2*v2;
+let a=v2,b=v2,t;
+t=a;a=(a-uy0)*h0+ux0;ux0=t;uy0=a;t=b;b=(b-uy1)*h1+ux1;ux1=t;uy1=b;
+t=a;a=(a-uy2)*h2+ux2;ux2=t;uy2=a;t=b;b=(b-uy3)*h3+ux3;ux3=t;uy3=b;
+const ua=gd*a,ub=gd*b;
+let x=ua+pu+262144,i=x|0,j=(i&1023)<<1,h=ua-pu,s=h*h;
+const va=qd*(T[j]+(x-i)*T[j+1])*(s<MK_FLIM?1-s*MK_FK1:mkFsT(h)/(h*MK_FRAD));
+x=ub+ua+262144;i=x|0;j=(i&1023)<<1;h=ub-ua;s=h*h;
+const vb=qd*(T[j]+(x-i)*T[j+1])*(s<MK_FLIM?1-s*MK_FK1:mkFsT(h)/(h*MK_FRAD));
+pu=ub;
+const ain=va<=1&&va>=-1,bin=vb<=1&&vb>=-1;let e,l;
+if(ain&&pin)e=.5*(va+pv);else if(!ain&&!pin&&(va>1)===(pv>1))e=va>1?1:-1;else e=mkFCA(pv,va);
+if(bin&&ain)l=.5*(vb+va);else if(!bin&&!ain&&(vb>1)===(va>1))l=vb>1?1:-1;else l=mkFCA(va,vb);
+pv=vb;pin=bin;
+t=l;l=(l-wy0)*h0+wx0;wx0=t;wy0=l;t=l;l=(l-wy2)*h2+wx2;wx2=t;wy2=l;
+t=e;e=(e-wy1)*h1+wx1;wx1=t;wy1=e;t=e;e=(e-wy3)*h3+wx3;wx3=t;wy3=e;
+A[n]=(l+e)*kd;
+}
+const fl=mkFz;
+z[0]=fl(ux0);z[1]=fl(ux1);z[2]=fl(ux2);z[3]=fl(ux3);z[4]=fl(uy0);z[5]=fl(uy1);z[6]=fl(uy2);z[7]=fl(uy3);
+z[8]=fl(wx0);z[9]=fl(wx1);z[10]=fl(wx2);z[11]=fl(wx3);z[12]=fl(wy0);z[13]=fl(wy1);z[14]=fl(wy2);z[15]=fl(wy3);z[16]=fl(pf1);z[17]=fl(pf2);
+pv=fl(pv);const w=pv<0?-pv:pv;v.du=fl(pu/MK_FSH);v.dv=pv;v.dc=w<=1?.5*pv*pv:w-.5;
 }
 oscFmt(v,N,dt1,m,ob,wr){
 const Z=v.fz,T=MK_FA,L=MK_FL,B=MKW.fmtB,x=(m<0?0:m>1?1:m)*MK_FTN,i=x>=MK_FTN?MK_FTN-1:x|0,f=x-i,o=i*8,xv=x*4/MK_FTN,j=xv>=4?3:xv|0,u=xv-j,fresh=v.fzN<0;v.fzN=1;
@@ -30311,7 +30346,7 @@ const LOGO_SVG='<svg role="img" aria-label="One Day in Rome" shape-rendering="ge
 
 
 
-const VERSION = '4.96.1';
+const VERSION = '4.96.2';
 const clamp=(v,a,b)=>(v<a?a:v>b?b:v);
 const isNum=v=>typeof v==='number'&&Number.isFinite(v);
 const deep=o=>(o==null?o:JSON.parse(JSON.stringify(o)));
