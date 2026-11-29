@@ -137,6 +137,12 @@ async function dekodiere(ab, sr = 44100) {
   const off = new O(1, 1, sr);
   const b = await new Promise((ok, f) => { const p = off.decodeAudioData(ab, ok, f); if (p && p.then) p.then(ok, f); });
   if (b.numberOfChannels < 2) return b;
+  try { // auf Mono abmischen im Audio-Faden (kein Ruckeln beim Start) – Ersatz unten in JavaScript
+    const mix = new O(1, b.length, b.sampleRate), q = mix.createBufferSource();
+    q.buffer = b; q.connect(mix.destination); q.start(0);
+    const r = await mix.startRendering();
+    if (r && r.numberOfChannels === 1 && r.length === b.length) return r;
+  } catch (e) { /* weiter mit dem Ersatz */ }
   const m = off.createBuffer(1, b.length, b.sampleRate), d = m.getChannelData(0), k = b.numberOfChannels;
   for (let c = 0; c < k; c++) { const x = b.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] += x[i] / k; }
   return m;

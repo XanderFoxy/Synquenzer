@@ -136,6 +136,8 @@ export async function starte(wurzel, opts = {}) {
     if (!z.doc) return;
     const entwurf = { ...z.doc, ...structuredClone(schnapp(z.doc)) };
     const neu = fn(entwurf) || entwurf;
+    // 0.8: ohneVerlauf = Nachbesserung derselben Aktion (z. B. Kunstwerk eingemessen) – kein eigener Rückgängig-Schritt
+    if (o.ohneVerlauf) { z.doc = { ...neu, geaendert: Date.now() }; nachAenderung(); return; }
     if (!(o.zusammenfassen && o.zusammenfassen === letzterSchluessel)) {
       vergangen.push({ ...schnapp(z.doc), name: o.name || o.zusammenfassen || 'Änderung' }); if (vergangen.length > 100) vergangen.shift();
       zukunft.length = 0;

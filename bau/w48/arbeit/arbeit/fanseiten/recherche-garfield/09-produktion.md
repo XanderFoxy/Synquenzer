@@ -1,0 +1,11 @@
+# Wie ein Strip entsteht
+- R.C. Harvey "Jim Davis and His Fat Feline" (https://rcharvey.com/hindsight/garfield.html, älter, Stand evtl. veraltet): Davis konzentriert sich einmal im Monat 3-4 Tage intensiv auf den Strip, brainstormt mit Kollege (Brett Koth kommt fast eine Woche pro Monat) Gags für einen Monat; Strips werden geschrieben, skizziert, auf Geschmack & Übersetzbarkeit geprüft; Bleistift-Rohskizzen (Davis/Koth) -> Gary Barker macht "Blueline"-Reinzeichnung -> Eric Reaves Lettering -> Lori Barker (nicht verwandt) tuscht mit Winsor & Newton Series 7 Pinsel.
+- en-wiki: Davis schreibt + meist Rohskizzen; seit späten 1990ern Großteil durch Brett Koth & Gary Barker; Tusche/Farbe andere; Davis überwacht Produktion & Merchandising; einziger genannter Autor in Zeitungen.
+- de-wiki: Davis signiert zumeist.
+- Vorlauf: Veterans-Day-Streit 11.11.2010 ("National Stupid Day"-Strip mit Spinnen) – Davis: fast ein Jahr vorher fertig; Entschuldigung (CBS/AP 12.11.2010) https://www.cbsnews.com/news/garfield-creator-apologizes-for-ill-timed-strip
+- Seit 07.06.1999 täglich farbig (de-wiki)
+- Paws-Personal ~50 (Künstler + Lizenz-Verwaltung), Albany/Muncie Indiana
+- Boom! Studios Comics 2012 (Mark Evanier / Gary Barker); "Garfield - Seine neuen Abenteuer" (Egmont, Gary Barker)
+- Heritage Auctions: ab 2019 Original-Strips (2 Dailies/Woche), Dailies ~500-700 $, Sundays 1.500-3.000 $ (AP/WJLA); Grund: Verkleinerung Paws (Mental Floss)
+- Originale: Tusche über Blaustift auf Bristolkarton (Heritage-Lotbeschreibungen)
+- Bill Murray: nahm Rolle an, weil er Drehbuchautor Joel Cohen für Joel Coen hielt (GQ 2010, berichtet von Slashfilm/Cinemablend) https://www.slashfilm.com/510214/bill-murray-explains-garfield-continues-to-dismiss-ghostbusters-3/

@@ -205,14 +205,14 @@ let kunstNr = 0;
 async function kunstAnwenden(ctx, B, stil, nachVorlauf) {
   const { app, L, ui } = ctx, alt = kunstSchrittVon(app), m = MERK.kunst; stil = stil || alt?.params?.stil || m.stil; m.stil = stil;
   const titel = L.KUNST_STILE[stil]?.titel || stil, schl = `kunst-anwenden:${++kunstNr}`, opts = { stil, staerke: alt?.params?.staerke ?? 100, fein: alt?.params?.fein || {} };
-  const setze = (p) => { let id = null; app.aendere((d) => { let s = d.schritte.find((x) => x.art === ART.KUNST && !x.maske); if (!s) { s = L.kunstSchritt({}); d.schritte.push(s); } s.params = { ...s.params, ...p }; id = s.id; return d; }, { name: `Kunstwerk ${titel}`, zusammenfassen: schl }); return id; };
+  const setze = (p, nach) => { let id = null; app.aendere((d) => { let s = d.schritte.find((x) => x.art === ART.KUNST && !x.maske); if (!s) { s = L.kunstSchritt({}); d.schritte.push(s); } s.params = { ...s.params, ...p }; id = s.id; return d; }, { name: `Kunstwerk ${titel}`, zusammenfassen: schl, ohneVerlauf: !!nach }); return id; };
   ui.status('Kunstwerk', `${titel} …`);
   try {
     // 1) sofort sichtbar (Motiv-Karte + übliche Stärke), 2) danach eingemessen – beides EIN Rückgängig-Schritt
     const id = setze(await L.kunstVorlaeufig(app, opts)); nachVorlauf?.();
     ui.status('Kunstwerk', `${titel} – wird eingemessen …`);
     const p = await L.kunstVorbereiten(app, opts);
-    if (kunstSchrittVon(app)?.id === id && kunstSchrittVon(app)?.params?.stil === stil) setze({ kal: p.kal, kalLicht: p.kalLicht, pruefung: p.pruefung });
+    if (kunstSchrittVon(app)?.id === id && kunstSchrittVon(app)?.params?.stil === stil) setze({ kal: p.kal, kalLicht: p.kalLicht, pruefung: p.pruefung }, true);
     ui.status('Du bearbeitest', `Kunstwerk: ${titel} ${Math.round(kunstSchrittVon(app)?.params?.staerke ?? 100)} %`);
     return id;
   } catch (e) { ctx.fehler(e); ui.status('Kunstwerk', 'nicht möglich'); return null; }
