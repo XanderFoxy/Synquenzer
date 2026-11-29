@@ -201,7 +201,8 @@ Die Daten kommen nur stündlich (Konzerte alle 3 h). Deshalb blendet die Seite s
   Ohne Netz bleibt er stehen (Stand-Zeile: „offline“). Ist nur eine Quelle gestört, steht „letzter Stand von
   17:35 Uhr – Quelle gerade gestört“ (auch oben im Reiter). Konzerte und Neuerscheinungen laden unabhängig.
 - `sw.js` (nur `/mein-vorteil/`): Seite erst aus dem Netz, nach 3 s oder ohne Netz die letzte Kopie; Daten von
-  `raw.githubusercontent.com` gehen nie durch den Worker. Cache-Stufe `mein-vorteil-15` (29.11.2026: Filme – Jahr laut Apple,
+  `raw.githubusercontent.com` gehen nie durch den Worker. Cache-Stufe `mein-vorteil-16` (29.11.2026: Tippen auf Ausblenden, Filter oder „weitere“ zeichnet
+  zuerst nur den sichtbaren Bereich, die übrigen folgen in kleinen Schritten; Spartricks-Chips: Karten ab der siebten ein Bild später, Chip-Leiste rückt im nächsten Bild nach; `-15`: Filme – Jahr laut Apple,
   Most-Wanted-Push „Hast du ihn schon?“; `-14`: Most Wanted, Advent, Alle 3,99 €, Staffeln 4,99 €, Musik, Sammlung).
 - „Quellen & Hinweise (Vorteile)“ (unter „Mehr“): je Bereich Zahl und Stand, darunter klein je Quelle die Regel aus
   `status.<bereich>.quellen` des Radars – „Schnittstelle“ (Programm-Schnittstelle trotz robots.txt, Xanders Entscheidung

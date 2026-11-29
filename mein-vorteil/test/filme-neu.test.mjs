@@ -85,7 +85,7 @@ test('index.html: #besitz= wird im <head> übernommen (nur localStorage, Adresse
   assert.doesNotMatch(block.slice(0, block.indexOf('})();')), /fetch|XMLHttpRequest|sendBeacon|console\./, 'nie senden, nie loggen');
   assert.doesNotMatch(html, /filme\.json|filmkatalog\.json|musikstore\.json/, 'Daten-Adressen nur in filme.js');
   const sw = readFileSync(join(MV, 'sw.js'), 'utf8');
-  assert.match(sw, /const CACHE = 'mein-vorteil-15'/);
+  assert.match(sw, /const CACHE = 'mein-vorteil-16'/);
 });
 
 // --- Browser ----------------------------------------------------------------------------------------------------------------------

@@ -3093,7 +3093,7 @@ function zeichneWichtig() {
 // Zähler in der Leiste ([data-ziel] bzw. [data-reiter]), in der Überschrift (#h-… .zahl) und auf der Start-Kachel
 function setzeZahl(ab, n) {
   const t = n ? String(n) : '';
-  for (const a of document.querySelectorAll(`.sprung [data-ziel="${ab}"] .n, .sprung [data-reiter="${ab}"] .n, #h-${ab} .zahl, .kachel[data-sprung="${ab}"] .kn`)) a.textContent = t;
+  for (const a of document.querySelectorAll(`.sprung [data-ziel="${ab}"] .n, .sprung [data-reiter="${ab}"] .n, #h-${ab} .zahl, .kachel[data-sprung="${ab}"] .kn`)) if (a.textContent !== t) a.textContent = t; // unverändert: nicht anfassen (spart Neuberechnung)
 }
 // Neuzeichnen (Rückkehr zur Seite, neue Daten) schließt sonst jeden aufgeklappten Kasten („1 weiteres Angebot“, Quellen,
 // Vorlagen) – vorher merken, danach wieder öffnen
@@ -3106,7 +3106,11 @@ const ZEICHNER = { produkte: zeichneProdukte, technik: zeichneTechnik, cashback:
 const ZUSATZ = {}; // kurze Zeile rechts in „Du bist in“
 let erstesZeichnen = true;
 let gezeichnetAm = ''; // Kalendertag (Berlin) des letzten Zeichnens: nach Mitternacht neu (Essen-Kachel „heute“/„ab …“)
-function zeichne() {
+// Fassung 16: Nach einem Tipp (Ausblenden, Filter, „weitere“) wird zuerst nur der sichtbare Bereich neu gezeichnet; die übrigen
+// (unsichtbaren) Bereiche, Kacheln und Zahlen folgen gleich danach in kleinen Schritten – der Finger wartet nie auf alle 16 Bereiche.
+let zeichenLauf = 0;
+function zeichne({ schnell = false } = {}) {
+  const lauf = ++zeichenLauf;
   naechstesEnde = Infinity;
   gezeichnetAm = isoHeute();
   const main = $('haupt');
@@ -3116,17 +3120,27 @@ function zeichne() {
   letzteEinteilung = einteilen();
   letztePreisfehler = preisfehlerListe();
   const r = {};
-  for (const [ab, fn] of Object.entries(ZEICHNER)) {
-    r[ab] = fn(letzteEinteilung);
-    $('i-' + ab).innerHTML = r[ab].html;
+  const teil = ab => {
+    r[ab] = ZEICHNER[ab](letzteEinteilung);
+    const box = $('i-' + ab);
+    box.innerHTML = r[ab].html;
     setzeZahl(ab, r[ab].n);
     if ($('w-' + ab)) $('w-' + ab).innerHTML = r[ab].warum || '';
-  }
-  for (const d of main.querySelectorAll('[id^="i-"] details')) { const k = kastenSchluessel(d); if (offenVorher.has(k)) d.open = true; else if (zuVorher.has(k)) d.open = false; }
+    for (const d of box.querySelectorAll('details')) { const k = kastenSchluessel(d); if (offenVorher.has(k)) d.open = true; else if (zuVorher.has(k)) d.open = false; }
+    if (ab === 'produkte') $('w-deals').innerHTML = r.produkte.warum || ''; // Deals = Meine Produkte (+ Cashback, Snacks, Musik-Technik darunter)
+  };
+  const alle = Object.keys(ZEICHNER);
+  const sichtbar = schnell && $('start').hidden ? alle.filter(ab => { const s = $('i-' + ab)?.closest('.bereich, .reiter-seite'); return s && !s.hidden; }) : alle;
+  for (const ab of sichtbar) teil(ab);
   erstesZeichnen = false;
   $('technik').hidden = !letzteEinteilung.synths.length;
-  // Deals = Meine Produkte (+ Cashback, Snacks, Musik-Technik darunter)
-  $('w-deals').innerHTML = r.produkte.warum || '';
+  let editorSchon = false;
+  if (sichtbar.length < alle.length && !$('editor').hidden) { zeichneEditor(); editorSchon = true; }
+  const rest = alle.filter(ab => !sichtbar.includes(ab));
+  const schritt = () => { if (lauf !== zeichenLauf) return; const ab = rest.shift(); if (ab) { teil(ab); setTimeout(schritt, 0); } else schluss(r, editorSchon); };
+  if (rest.length) setTimeout(schritt, 0); else schluss(r, editorSchon);
+}
+function schluss(r, editorSchon) {
   // Zahl: Angebote der Film-Übersicht (Radar status.filme.kurz), mindestens die Film-Einträge (Push-Ereignisse)
   const filmeKurz = Number(S.vorteile?.d?.status?.filme?.kurz?.angebote);
   const filme = Math.max(letzteEinteilung.filme.filter(laeuftSchon).length, Number.isInteger(filmeKurz) && filmeKurz > 0 ? filmeKurz : 0);
@@ -3143,7 +3157,7 @@ function zeichne() {
   for (const [ab, n] of Object.entries(zahlen)) if (ab !== 'krypto') setzeZahl(ab, n);
   zeichneKacheln(t, zahlen);
   for (const [ab, n] of Object.entries(zahlen)) setzeZahl(ab, n); // auch auf den gerade gebauten Kacheln
-  if (!$('editor').hidden) zeichneEditor();
+  if (!editorSchon && !$('editor').hidden) zeichneEditor();
   zeichneKrypto();
   zeichneWichtig();
   zeigeStand();
@@ -3372,12 +3386,12 @@ document.querySelector('main').addEventListener('click', ev => {
 document.addEventListener('click', ev => {
   const b = ev.target.closest('button');
   if (!b || b.closest('#blatt')) return;
-  if (b.classList.contains('weg')) { weg.add(b.dataset.id); merk('mein-vorteil-weg', [...weg].slice(-300)); zeichne(); }
+  if (b.classList.contains('weg')) { weg.add(b.dataset.id); merk('mein-vorteil-weg', [...weg].slice(-300)); zeichne({ schnell: true }); }
   else if (b.dataset.blatt) oeffneBlatt(b.dataset.blatt);
-  else if (b.dataset.mehr) { offen.add(b.dataset.mehr); zeichne(); }
-  else if (b.dataset.nf) { setzeNebenFilter(b.dataset.nf); zeichne(); }
-  else if (b.id === 'zeigen') { weg = new Set(); merk('mein-vorteil-weg', []); merk('vorteile-weg', []); zeichne(); }
-  else if (b.dataset.nah) { nurNah = b.dataset.nah === '1'; merk('konz-alle', nurNah ? 0 : 1); zeichne(); }
+  else if (b.dataset.mehr) { offen.add(b.dataset.mehr); zeichne({ schnell: true }); }
+  else if (b.dataset.nf) { setzeNebenFilter(b.dataset.nf); zeichne({ schnell: true }); }
+  else if (b.id === 'zeigen') { weg = new Set(); merk('mein-vorteil-weg', []); merk('vorteile-weg', []); zeichne({ schnell: true }); }
+  else if (b.dataset.nah) { nurNah = b.dataset.nah === '1'; merk('konz-alle', nurNah ? 0 : 1); zeichne({ schnell: true }); }
   else if (b.classList.contains('kopie')) kopiere($(b.dataset.ziel).textContent, b);
   else if (b.id === 'liste-bearbeiten' || b.id === 'editor-fertig') {
     const auf = $('editor').hidden;
@@ -3386,9 +3400,9 @@ document.addEventListener('click', ev => {
     $('liste-bearbeiten').textContent = auf ? 'Fertig' : 'Liste bearbeiten';
     if (auf) zeichneEditor();
   }
-  else if (b.dataset.raus) { if (!meine.aus.includes(b.dataset.raus)) meine.aus.push(b.dataset.raus); merkMeine(); zeichne(); }
-  else if (b.dataset.rein) { meine.aus = meine.aus.filter(x => x !== b.dataset.rein); merkMeine(); zeichne(); }
-  else if (b.dataset.eigenRaus) { meine.eigene = meine.eigene.filter(x => x !== b.dataset.eigenRaus); merkMeine(); zeichne(); }
+  else if (b.dataset.raus) { if (!meine.aus.includes(b.dataset.raus)) meine.aus.push(b.dataset.raus); merkMeine(); zeichne({ schnell: true }); }
+  else if (b.dataset.rein) { meine.aus = meine.aus.filter(x => x !== b.dataset.rein); merkMeine(); zeichne({ schnell: true }); }
+  else if (b.dataset.eigenRaus) { meine.eigene = meine.eigene.filter(x => x !== b.dataset.eigenRaus); merkMeine(); zeichne({ schnell: true }); }
 });
 document.addEventListener('submit', ev => {
   if (ev.target.id !== 'neu-produkt') return;
