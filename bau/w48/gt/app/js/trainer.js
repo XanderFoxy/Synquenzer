@@ -47,7 +47,11 @@ export function sitzung() {
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!SZ.ctx || SZ.ctx.state === 'closed') {
     const c = SZ.ctx = new AC({ latencyHint: 'interactive' });
-    c.addEventListener('statechange', () => { if (c === SZ.ctx && (c.state === 'interrupted' || c.state === 'suspended')) stoere('ton'); });
+    // nur echte Unterbrechungen (Anruf, Mitteilungston) – ein kurzes Umschalten beim Mikrofon-Holen (< 0,3 s) zählt nicht
+    c.addEventListener('statechange', () => {
+      if (c !== SZ.ctx || (c.state !== 'interrupted' && c.state !== 'suspended')) return;
+      setTimeout(() => { if (c === SZ.ctx && c.state !== 'running' && c.state !== 'closed') stoere('ton'); }, 300);
+    });
     if (typeof takt.klickVorbereiten === 'function') takt.klickVorbereiten(c);
   }
   try { const p = SZ.ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* egal */ }

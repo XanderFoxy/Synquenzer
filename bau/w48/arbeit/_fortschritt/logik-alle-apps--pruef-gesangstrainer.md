@@ -18,5 +18,8 @@ Stand: Fixes eingebaut, Nachtest läuft
 - trainer.js: import wach; setzeStart→wach('trainer',an); zeigePause setzt durchText (B2); unterbrechen(≠hand)→mikroAbbauen() (B1); nach await mikrofon if(weg())return (B3)
 - mitsingen.js: import wach; spiele/pause/schliesse
 - app.js: wach dynamisch geladen; Zeile start/stopp/aufraeumen; Warm-up-Uhr start/pause/ende/zeigeSchritt/aufraeumen
+- Nachtest 1 ok: gegen.cjs alle (nurWeg: 2. Strom, wach 1/0; luecke/neuladen: Kopfzeile Durchgang 2/3; vorbereiten: Pausen-Hinweis bleibt), unterbrechung/neuladen/atem-test/atem-zeile/knoepfe/fuehrung-mikro/ruckler ok, keine Konsolenfehler. Summary-Zeilen #uebungen 34/34 ok, Verlauf löschen ok (einzel-pruef.cjs).
+- B5 mitsingen: Ton „interrupted“ bei sichtbarer Seite → spielte nicht weiter, Knopf zeigte Pause → jetzt statechange → pause() + Meldung (msTon ok).
+- B6 trainer: statechange 'ton' entprellt (300 ms), damit kurzes Umschalten beim Mikro-Neuholen keine Pausen-Schleife auslöst.
 ## Nächster Schritt
-- gegen.cjs + unterbrechung.cjs + neuladen.cjs + knoepfe.cjs erneut; Wake-Lock-Test (navigator.wakeLock attrappe)
+- gegen.cjs nurTon/stumm/nurWeg + unterbrechung.cjs nach B6; dann Bericht

@@ -7,3 +7,6 @@ Nächster Schritt: Diff lesen (summ-mikro.js zuerst), dann Fehlerfälle nachspie
 Nächster Schritt: summ-mikro.js fixen (weiter: startT nur wenn gesetzt, ungeeicht → kalib; nicht laufender Kontext → neuer Kontext im Tipp; Wächter: Kontext >1,5 s nicht laufend → Pause)
 - summ-mikro.js GEFIXT: weiter() verschiebt startT nur wenn gesetzt; ungeeicht → Raum messen; Kontext nicht laufend → neuer Kontext im Tipp; Wächter in bild() (Kontext 1,5 s nicht laufend → Pause 'ton'); Tipp bei „Antippen“ im Raum-Messen → neuer Kontext. gegen-summ.js A–F alle grün (mit Uhr +1 h).
 Nächster Schritt: Bauer-Tests summ-test/unterbrechung erneut; dann Hypnose/Klang/Meditation/Übung gegenprüfen (Doppeltipp, Pause, CPU 4×)
+- Befund: Doppeltipp-Zoom (iOS) in den Vollbild-Spielern Klang-Atem/Summ/Hypnose + allen Seiten (nur #sitzung,#blatt,#leiste hatten touch-action:manipulation; Viewport zoombar) → schnelles Mehrfachtippen zoomt die Seite. FIX: index.html html,body touch-action:manipulation (unsichtbar, Pinch bleibt).
+- Version: push/HEAD hat 0.2.4 schon veröffentlicht → meine Fassung 0.2.5 / atem-schale-v13
+Nächster Schritt: Version 0.2.5 + Prüfsummen, README-Zeile, dann Hypnose/Übung/Meditation Gegentests
