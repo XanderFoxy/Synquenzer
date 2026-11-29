@@ -29,3 +29,6 @@ Stand: Start 29.11.
 ## Stand 4 (CH fertig)
 - FERTIG: CH.json (Referenz Fondue vorhanden, Umfrage 2015 Statista; 3 neu: Raclette, Zürcher Geschnetzeltes, Birchermüesli)
 - Nächster: LI (Widerspruch Ribel/Käsknöpfle), LU, BE, NL, FR, MC, AD
+## Stand 5 (LI, LU fertig)
+- FERTIG: LI.json (Referenz Käsknöpfle, Streit Ribel; 1 neu Hafalaab; 1 Korrektur), LU.json (Referenz Judd; 3 neu Kniddelen, Gromperekichelcher, Bouneschlupp)
+- Nächster: BE (Waffeln, Waterzooi, Chicons au gratin), NL (Haring, Bitterballen, Stroopwafel), FR (8), MC (2), AD (2)

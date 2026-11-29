@@ -240,6 +240,8 @@ export async function zeige(el, lied, { stimme } = {}) {
     if (!ctx) {
       const AC = window.AudioContext || window.webkitAudioContext;
       ctx = new AC({ latencyHint: 'interactive' });
+      // Anruf/Mitteilungston: das System hält den Ton an („interrupted“) – sauber pausieren, ▶ spielt an derselben Stelle weiter
+      ctx.addEventListener('statechange', () => { if (spielt && !zu && (ctx.state === 'interrupted' || ctx.state === 'suspended')) { pause(); meld('Unterbrochen – tippe auf Abspielen, es geht an derselben Stelle weiter.'); } });
       gInst = ctx.createGain(); gInst.gain.value = basisIstMix ? 0.8 : 0.9; gInst.connect(ctx.destination);
       gVok = ctx.createGain(); gVok.gain.value = anteil(); gVok.connect(ctx.destination);
     }

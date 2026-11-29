@@ -11,3 +11,4 @@
 - Mehr Fakten: MacGyver -> Verb seit 2015 bei Oxford Dictionaries (en wiki 1985 series); Adenauer Soja-Wurst 1918 (en wiki); Bah Abba bis 14 °C kühler; Kontinentalsperre: Zichorie, Rübenzucker, Waid; Napoleon-Dekret 25.3.1811 32000 ha; Mitticool nur aus_wissen
 - Nächster Schritt: Commons-Bilder kurz prüfen, dann teilA_1.json (notfall+eingesperrt), teilA_2.json (mangelkueche), teilA_3.json (frugal), teilB.json (vorbilder)
 - ERLEDIGT teilA_1.json (ne01-ne05: Apollo13, Apollo17, MacGyver, Colditz, Alcatraz). Commons gesperrt -> bild:null. Nächster: teilA_2.json (mangelkueche)
+- ERLEDIGT teilA_2.json (ne06-ne12: Muckefuck, Rübenzucker, Margarine, Steckrübenwinter, Adenauer-Sojawurst, Kochkiste, DDR-Kaffee-Mix). Nächster: teilA_3.json (frugal ne13-ne19: Jugaad, Tonkühlschrank[aus_wissen], Pot-in-pot, Lichtflasche, Papiermikroskop, Kuba-Autos, Kuba-Gärten/Räder)

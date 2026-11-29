@@ -1,0 +1,286 @@
+{
+ "land": "Luxemburg",
+ "iso2": "LU",
+ "referenz": {
+  "name_des_gerichts": "Judd mat Gaardebounen",
+  "schon_vorhanden": true,
+  "warum": "Judd mat Gaardebounen (geräucherter Schweinehals mit Dicken Bohnen) wird in Wikipedia und in Luxemburger Quellen übereinstimmend als das Nationalgericht genannt. Bouneschlupp und Kniddelen werden ebenfalls oft zu den Nationalgerichten gezählt, aber nie als das eine.",
+  "quelle": [
+   {
+    "titel": "Luxembourg cuisine – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+   },
+   {
+    "titel": "Judd mat Gaardebounen – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+   },
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt Luxembourg",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   }
+  ]
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Kniddelen",
+   "original": "Kniddelen (Luxemburger Mehlklöße)",
+   "kurz": "Weiche Mehlklöße, mit dem Löffel ins Wasser gestochen und mit knusprigem Speck und Rahm übergossen, dazu Apfelmus – Luxemburger Hausmannskost, die jeder kennt.",
+   "herkunft": "Kniddelen sind große, gekochte Mehlklöße, größer als Spätzle und eher wie Knödel. Sie gehören zu den traditionellen Gerichten, die das Luxemburger Regierungsportal als Klassiker der Landesküche vorstellt, und werden oft zu den Nationalgerichten gezählt. Klassisch isst man sie mit ausgelassenem Räucherspeck, oft mit einer Rahm- oder Specksoße und Apfelkompott. Eine Entstehungsgeschichte ist nicht belegt; es ist ein Arme-Leute-Essen aus Mehl, Eiern und Milch.",
+   "urrezept": "Teig aus Mehl, Eiern, Milch und Salz, mit einem Löffel in siedendes Salzwasser gestochen, abgetropft und mit in Butter ausgelassenen Speckwürfeln übergossen.",
+   "heute": "Mit Speck und Rahm, mit brauner Butter und Schnittlauch oder vegetarisch mit Käse; in vielen Luxemburger Gasthäusern als Tagesgericht, inzwischen auch fertig im Supermarkt.",
+   "echt_tipps": [
+    "Löffel vor jedem Kloß in heißes Wasser tauchen, dann gleitet der Teig ab",
+    "Teig schlagen, bis er glatt und zäh ist",
+    "Kniddelen ziehen lassen, bis sie oben schwimmen, dann noch zwei Minuten",
+    "Apfelmus dazu ist in Luxemburg Tradition"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "geräucherter Bauchspeck, gewürfelt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Schnittlauchröllchen"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Apfelmus zum Servieren"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Eier, Milch, Salz und Muskat zu einem glatten, zähen Teig schlagen und 15 Minuten ruhen lassen.",
+    "Einen großen Topf Salzwasser aufkochen und die Hitze reduzieren, bis es nur noch siedet.",
+    "Mit einem in heißes Wasser getauchten Esslöffel walnussgroße Klöße abstechen und ins Wasser gleiten lassen. Garen, bis sie oben schwimmen, dann noch 2 Minuten ziehen lassen und abtropfen.",
+    "Inzwischen Speck ohne Fett knusprig auslassen, Zwiebel fein gewürfelt und Butter zugeben und glasig dünsten. Sahne angießen und kurz einkochen.",
+    "Kniddelen in die Pfanne geben, durchschwenken, mit Schnittlauch bestreuen und mit Apfelmus servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Kniddelen – Luxembourgish dumplings, luxembourg.public.lu (Regierungsportal)",
+     "url": "https://luxembourg.public.lu/en/society-and-culture/culinary-delights/kniddelen-luxembourgish-dumplings.html"
+    },
+    {
+     "titel": "I·ATE Food Term of the Week: Kniddelen – TermCoord (Europäisches Parlament)",
+     "url": "https://termcoord.eu/?p=40165"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Typisch luxemburgisch, außerhalb des Landes kaum bekannt."
+  },
+  {
+   "name": "Luxemburger Kartoffelpuffer",
+   "original": "Gromperekichelcher",
+   "kurz": "Knusprig frittierte Küchlein aus geriebenen Kartoffeln mit Zwiebel und Petersilie – Luxemburgs Lieblingssnack an Jahrmarkt- und Weihnachtsständen.",
+   "herkunft": "„Gromperen“ heißt auf Luxemburgisch Kartoffeln, „Kichelcher“ kleine Küchlein. Die Wikipedia beschreibt sie als Kartoffelpuffer mit Zwiebel und Petersilie, gewürzt und in Fett ausgebacken. Sie sind eng verwandt mit Reibekuchen und Kartoffelpuffern der Nachbarregionen; typisch luxemburgisch ist die Zubereitung mit Petersilie und das Ausbacken in reichlich Fett. Man kauft sie an Imbissständen auf Jahr- und Weihnachtsmärkten. Ein Entstehungsdatum ist nicht belegt.",
+   "urrezept": "Roh geriebene Kartoffeln, gut ausgedrückt, mit gehackter Zwiebel, Petersilie, Ei, etwas Mehl, Salz und Pfeffer gemischt, als flache Küchlein in heißem Fett goldbraun gebacken.",
+   "heute": "An Ständen in Papiertüten, zu Hause mit Apfelmus oder grünem Salat; beliebt auch als Beilage.",
+   "echt_tipps": [
+    "Geriebene Kartoffeln in einem Tuch sehr kräftig auspressen",
+    "Die abgesetzte Kartoffelstärke aus dem Saft wieder unterrühren",
+    "Fett heiß genug (etwa 175 °C), sonst saugen sie sich voll",
+    "Klein und flach formen, damit sie innen durchgaren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "glatte Petersilie"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Pflanzenöl zum Ausbacken"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Kartoffeln schälen und fein reiben, Zwiebeln ebenfalls reiben. In einem Küchentuch kräftig ausdrücken, den Saft auffangen.",
+    "Saft 5 Minuten stehen lassen, abgießen und die Stärke am Boden zur Kartoffelmasse geben.",
+    "Gehackte Petersilie, Eier, Mehl, Salz und Pfeffer unterrühren.",
+    "Öl in einer tiefen Pfanne etwa 2 cm hoch auf 175 °C erhitzen. Je einen Esslöffel Masse hineingeben, flach drücken und pro Seite 3 Minuten goldbraun backen.",
+    "Auf Küchenpapier abtropfen lassen und heiß, nach Belieben mit Apfelmus, servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Luxembourg cuisine – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Kartoffelpuffer gibt es vielerorts, die Luxemburger Gromperekichelcher als eigenes Gericht kennt man aber fast nur in Luxemburg."
+  },
+  {
+   "name": "Luxemburger Bohnensuppe",
+   "original": "Bouneschlupp",
+   "kurz": "Grüne Bohnen, Kartoffeln und Speck zu einer sämigen Suppe gekocht, oft mit Mettwurst – an kühlen Tagen in fast jedem Luxemburger Haushalt.",
+   "herkunft": "Bouneschlupp ist eine Suppe aus grünen Bohnen und wird in der englischen Wikipedia ebenfalls als Luxemburger Nationalgericht bezeichnet – neben Judd mat Gaardebounen. Sie ist ein typisches Gericht der bäuerlichen Küche, in der Gartenbohnen, Kartoffeln und Geräuchertes zusammenkamen. Ein Entstehungsdatum ist nicht belegt.",
+   "urrezept": "Grüne Bohnen in Stücken mit Kartoffeln, Zwiebeln und Speck in Brühe gekocht, mit etwas Mehlschwitze oder Sahne gebunden.",
+   "heute": "Oft mit Luxemburger Mettwurst (Mettwurscht) als Einlage und einem Schuss Sahne; dazu Brot.",
+   "echt_tipps": [
+    "Einen Teil der Kartoffeln zerdrücken, das bindet die Suppe",
+    "Bohnenkraut gehört zu Bohnen wie Lorbeer zur Brühe",
+    "Würste nur in der Suppe ziehen lassen, nicht kochen, sonst platzen sie",
+    "Am nächsten Tag aufgewärmt schmeckt sie noch besser"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "grüne Bohnen"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "geräucherter Bauchspeck"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Lauchstange"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "l",
+     "zutat": "Gemüse- oder Fleischbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Bohnenkraut, getrocknet"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "Mettwürste (geräucherte Kochwürste)"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Speck würfeln und in einem großen Topf auslassen. Zwiebel und Lauch klein schneiden und darin glasig dünsten.",
+    "Kartoffeln schälen, würfeln und mit der Brühe zugeben, 10 Minuten kochen.",
+    "Bohnen putzen, in 2–3 cm lange Stücke schneiden und mit Bohnenkraut zugeben. Weitere 20 Minuten köcheln, bis alles weich ist.",
+    "Mit einem Stampfer einen Teil der Kartoffeln im Topf zerdrücken. Sahne einrühren und abschmecken.",
+    "Mettwürste in die heiße Suppe legen und 10 Minuten ziehen lassen. In Scheiben schneiden oder ganz servieren, dazu Brot."
+   ],
+   "zeit_min": 50,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Luxembourg cuisine – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Nur in Luxemburg und der Großregion verbreitet."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}

@@ -1,0 +1,110 @@
+{
+ "land": "Zypern",
+ "iso2": "CY",
+ "referenz": {
+  "name_des_gerichts": "Halloumi (Halloúmi / Hellim)",
+  "schon_vorhanden": true,
+  "warum": "Zypern hat kein amtliches Nationalgericht. Im In- und Ausland ist Halloumi das bekannteste Lebensmittel der Insel: seit 2021 als geschützte Ursprungsbezeichnung (g. U.) unter dem griechischen und türkischen Namen in der EU eingetragen und Kulturgut beider Volksgruppen. Ehrlich: Halloumi ist ein Käse, kein Kochgericht; als warmes Gericht werden Kleftiko und Souvla am häufigsten als Nationalgerichte genannt – beide stehen hier mit dabei.",
+  "quelle": "https://eur-lex.europa.eu/eli/reg_impl/2021/591/oj ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Zyprischer Grillspieß",
+   "original": "Soúvla (σούβλα)",
+   "kurz": "Große Stücke Lamm, Schwein oder Huhn am langen Spieß, langsam über Holzkohle gedreht, bis sie außen knusprig und innen saftig sind – das zyprische Sonntags- und Festessen.",
+   "herkunft": "Souvla heißt einfach „Spieß“. Anders als beim griechischen Souvlaki werden große Fleischstücke, oft mit Knochen, verwendet und eineinhalb bis drei Stunden in großem Abstand zur Glut gegart. Der typische zyprische Grill ist der „foukou“, ein länglicher Kohlekasten mit motorgetriebenen Spießen, der in vielen Gärten steht. Souvla gehört auf Zypern zu Ostern, Weihnachten und fast jedem Familienfest; viele Dörfer haben eigene Würzungen, bekannt ist etwa die Souvla aus Lysi.",
+   "urrezept": "Grobe Stücke von Lammnacken, Schweineschulter oder Huhn werden auf lange Spieße gesteckt und weit über der Holzkohle gedreht, bis sie zu brutzeln beginnen; dann werden sie tiefer gesetzt und mit Salz, Oregano, Öl und etwas Wein bestrichen.",
+   "heute": "Mit Pita, Tomaten-Gurken-Salat, Zitrone und oft Halloumi vom Grill; daneben gibt es die Hackfleischwürstchen Sheftalia.",
+   "echt_tipps": [
+    "Große Stücke, am besten mit Knochen und etwas Fett",
+    "Anfangs weit weg von der Glut, erst später tiefer",
+    "Salz, Oregano und Öl erst aufbringen, wenn das Fleisch schon brutzelt",
+    "Geduld: 90 Minuten bis 3 Stunden je nach Fleisch"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Lysi",
+     "was": "Das Dorf ist für seine eigene Souvla-Würzung bekannt (Lysiotiki souvla)."
+    }
+   ],
+   "zutaten": [
+    {"menge": 1.5, "einheit": "kg", "zutat": "Schweineschulter oder Lammnacken, in faustgroßen Stücken (mit Knochen)"},
+    {"menge": 2, "einheit": "TL", "zutat": "grobes Salz"},
+    {"menge": 2, "einheit": "TL", "zutat": "getrockneter Oregano"},
+    {"menge": 4, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 100, "einheit": "ml", "zutat": "trockener Rotwein (nach Wunsch)"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Zitronen"},
+    {"menge": 4, "einheit": "Stk", "zutat": "Pita-Brote"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Tomaten"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Salatgurke"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 1, "einheit": "Bund", "zutat": "glatte Petersilie"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Fleischstücke trocken tupfen und gleichmäßig verteilt auf einen langen Grillspieß (Rotisserie) stecken, damit er sich ruhig dreht.",
+    "Holzkohle entzünden und warten, bis sie glüht und keine Flammen mehr schlagen. Die Kohle an die Seiten oder in eine Reihe unter den Spieß legen.",
+    "Den Spieß möglichst weit oberhalb der Glut drehen lassen, etwa 45 Minuten, bis das Fleisch brutzelt.",
+    "Salz, Oregano, Olivenöl und Wein mischen und das Fleisch damit bestreichen; Spieß etwas tiefer setzen.",
+    "Weitere 45–90 Minuten drehen und gelegentlich bestreichen, bis die Oberfläche tief goldbraun ist und das Fleisch am Knochen nachgibt (Schwein: Kerntemperatur mindestens 75 °C).",
+    "Tomaten, Gurke, Zwiebel und Petersilie grob schneiden und mit Salz und Zitronensaft anmachen.",
+    "Fleisch vom Spieß nehmen, kurz ruhen lassen und mit Pita, Salat und Zitronenspalten servieren. Ohne Rotisserie: Stücke im Kugelgrill bei indirekter Hitze garen."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Souvla – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Souvla"},
+    {"titel": "National dish – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/National_dish"},
+    {"titel": "Traditional Cypriot dishes – Cyprus Mail", "url": "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Zyperns kaum bekannt; im Ausland kennt man eher das griechische Souvlaki."
+  },
+  {
+   "name": "Schweinefleisch in Rotwein mit Koriander",
+   "original": "Aféleia (αφέλια)",
+   "kurz": "Schweinefleischwürfel, über Nacht in Rotwein mit grob zerstoßenem Koriandersamen mariniert und weich geschmort – würzig, dunkel und typisch zyprisch.",
+   "herkunft": "Afelia ist ein traditionelles Schweinefleischgericht Zyperns. Kennzeichen ist der grob zerstoßene Koriandersamen, der auf der Insel viel häufiger verwendet wird als in der übrigen griechischen Küche, zusammen mit trockenem Rotwein. Für die britische Zeit (ab 1878) ist überliefert, dass man statt Öl auch Butter nahm. Afelia gehört oft zu einem großen Meze-Essen.",
+   "urrezept": "Schweinefleisch in Würfeln wird mit Rotwein und zerstoßenem Koriandersamen mariniert, dann angebraten und in der Marinade geschmort, bis die Soße dick ist.",
+   "heute": "Mit Bulgur (Pourgouri), Kartoffeln aus dem Ofen und Joghurt; in Tavernen als Teil der Meze.",
+   "echt_tipps": [
+    "Schweineschulter mit etwas Fett, keine magere Lende",
+    "Koriandersamen grob im Mörser zerstoßen, nicht fein mahlen",
+    "Über Nacht marinieren",
+    "Die Soße zum Schluss dick einkochen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 1, "einheit": "kg", "zutat": "Schweineschulter ohne Knochen, in 3 cm Würfeln"},
+    {"menge": 400, "einheit": "ml", "zutat": "trockener Rotwein"},
+    {"menge": 2, "einheit": "EL", "zutat": "Koriandersamen, grob zerstoßen"},
+    {"menge": 3, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 2, "einheit": "Blatt", "zutat": "Lorbeer"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zimtstange (nach Wunsch)"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "TL", "zutat": "schwarzer Pfeffer, grob"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Fleisch mit Rotwein, Koriander, Lorbeer und Zimt in einer Schüssel mischen, abdecken und über Nacht (mindestens 6 Stunden) kühl marinieren.",
+    "Fleisch aus der Marinade nehmen und gut abtropfen lassen; die Marinade aufheben.",
+    "Olivenöl in einem schweren Topf stark erhitzen und das Fleisch portionsweise rundum braun anbraten.",
+    "Alles Fleisch zurück in den Topf geben, mit der Marinade ablöschen, salzen und pfeffern.",
+    "Zugedeckt bei kleiner Hitze 60–75 Minuten schmoren, bis das Fleisch weich ist.",
+    "Deckel abnehmen und die Soße 10 Minuten einkochen, bis sie dick ist und das Fleisch glänzt. Mit Bulgur oder Kartoffeln und Joghurt servieren."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Afelia – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Afelia"},
+    {"titel": "Traditional Cypriot dishes – Cyprus Mail", "url": "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein zyprisches Regionalgericht, im Ausland wenig bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Halloumi", "grund": "Wird weltweit im Supermarkt verkauft und auf Speisekarten vieler Länder gegrillt angeboten; als Name allgemein bekannt."}
+ ]
+}

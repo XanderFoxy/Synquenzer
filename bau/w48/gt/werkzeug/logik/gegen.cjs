@@ -166,6 +166,19 @@ const SZ = {
     await pk.tap({ force: true }); await p.waitForTimeout(300); const msPause = await p.evaluate(() => window.__wl);
     return { uhrAn, uhrWeg, uhrZurueck, uhrPause, msAn, msNachWeg, labelNachWeg: label, msWieder, msPause, fehler };
   },
+  async msTon(b) { // Mitsingen: Anruf/Mitteilungston hält den Ton an, Seite bleibt sichtbar
+    const { p, fehler } = await neu(b);
+    await p.goto(U + '#mitsingen/the-wall'); await p.waitForTimeout(500);
+    await warte(p, async () => !(await p.locator('#ansicht .rund-knopf').first().isDisabled()), 30000);
+    const pk = p.locator('#ansicht .rund-knopf').first();
+    await pk.tap({ force: true }); await p.waitForTimeout(2500);
+    const zeitVor = await p.evaluate(() => window.__ctxe.map((c) => c.currentTime.toFixed(2)).join(','));
+    await p.evaluate(async () => { for (const c of window.__ctxe) if (c.state === 'running') await c.suspend(); }); await p.waitForTimeout(500);
+    const pause = { label: await pk.getAttribute('aria-label'), status: await p.locator('.ms-status').first().innerText().catch(() => ''), wach: await p.evaluate(() => window.__wl), ctx: await p.evaluate(() => window.__ctxe.map((c) => c.state).join(',')) };
+    await pk.tap({ force: true }); await p.waitForTimeout(800);
+    const nach = { label: await pk.getAttribute('aria-label'), wach: await p.evaluate(() => window.__wl), ctx: await p.evaluate(() => window.__ctxe.map((c) => c.state).join(',')) };
+    return { zeitVor, pause, nach, fehler };
+  },
 };
 (async () => {
   const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-audio-capture=${G}werkzeug/fuehrung/ges3.wav`, '--autoplay-policy=no-user-gesture-required'] });

@@ -6,3 +6,5 @@ Stand: Recherche FERTIG (31 Lieder), alle Belege in Notizen
 - [ ] Baustein ng_teil2.py (Lieder 17-31)
 - [ ] ng_bau.py -> daten-roh/noten-geschuetzt.json + Pruefung
 - ERLEDIGT: ng_common.py + ng_teil1.py (16 Lieder) in recherche-notizen/
+- ERLEDIGT: ng_teil2.py (15 Lieder), ng_bau.py -> daten-roh/noten-geschuetzt.json (31 Lieder, 29 in DE geschuetzt; Winter Wonderland + Leise rieselt frei) – JSON geprueft (Pflichtfelder, URLs, Schutz-Logik, Rueck-Lesen OK)
+- Naechster Schritt: nur noch Bericht an Hauptsitzung

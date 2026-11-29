@@ -11,3 +11,5 @@ Nächster Schritt: bgg_teil1.py schreiben
 Nächster Schritt: bgg_teil2.py (geschichte-welt, geschichte-deutschland, antike-rom, politik-staat, soziologie, religionen)
 - [x] bgg_teil2.py (6 Kat.: geschichte-welt, geschichte-deutschland, geschichte-antike-rom, politik-staat, soziologie, religionen-vergleichend) fertig + importierbar
 Nächster Schritt: bgg_teil3.py (rechtschreibung, stil-schreiben, rhetorik, recht-laien, kunstgeschichte, musikgeschichte), dann bgg_bau.py
+- HINWEIS: WebSearch-Budget dieser Runde erschöpft (Limit 200). Rest aus vorhandenen Notizen; Aristoteles-Rhetorik: keine geprüfte kostenlose dt. Fassung -> gemeinfrei true ohne URL, mit Hinweis
+- gesetze-im-internet.de (amtlich, kostenlos) aus Wissen; James Gutenberg #621 belegt
