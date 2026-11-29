@@ -45,3 +45,6 @@ Stand: Start 29.11.
 - FERTIG: FR.json (Referenz Bœuf bourguignon NEU; 8 neu; Namen = im Deutschen übliche frz. Namen, dt. Übersetzung als Beinote in kurz)
 - NL: Stroopwafels umbenannt (Beinote Sirupwaffeln)
 - Nächster: MC (Stocafi, Fougasse monégasque), AD (Escudella + 1), dann zusammenführen -> daten/neu/dach-west.json
+## Stand 8 (MC, AD fertig – alle 10 Bausteine da)
+- FERTIG: MC.json (Referenz Barbagiuan; 2 neu Stocafi, Fougasse monégasque), AD.json (Referenz Escudella NEU; 1 neu Escudella; 2 Korrekturen Trinxat)
+- Nächster: zusammenführen -> daten/neu/dach-west.json, Schema-/Plausibilitätsprüfung, Bericht
