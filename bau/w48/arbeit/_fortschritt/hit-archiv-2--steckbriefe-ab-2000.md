@@ -25,3 +25,4 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 - texte/t04, t05 geschrieben (bis Rihanna)
 - texte/t06, t07 geschrieben (bis Íñigo Quintero)
 - s4_baue.py + fix.json + hilfen80.py geschrieben; erster Lauf: 411, geprüft 392, mit_datum 45 (zu wenig -> prüfen)
+- titel_hand: Bastille (Band), Finch en=None; s3 neu gelaufen

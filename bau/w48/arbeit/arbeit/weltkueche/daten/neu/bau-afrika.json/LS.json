@@ -1,0 +1,29 @@
+{
+"land": "Lesotho", "iso2": "LS",
+"referenz": {
+ "name_des_gerichts": "Maisbrei mit Blattgemüse",
+ "schon_vorhanden": false,
+ "warum": "Ein amtliches Nationalgericht hat Lesotho nicht. Die Wikipedia-Liste der Nationalgerichte nennt ‚Pap-pap‘ – gemeint ist Papa, der feste Maisbrei, den auch der Artikel ‚Cuisine of Lesotho‘ als Maisgericht neben Motoho aufführt. Im Bestand war nur der Sorghumbrei Motoho; Papa mit Blattgemüse (moroho) kommt deshalb neu dazu.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Cuisine of Lesotho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Lesotho"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Maisbrei mit Blattgemüse",
+ "original": "Papa le moroho",
+ "kurz": "Ein fester, weißer Maisbrei, dazu Kohl oder Spinat mit Zwiebeln, mild gewürzt – das tägliche Essen der Basotho im Hochland.",
+ "herkunft": "Papa heißt auf Sesotho der feste Maisbrei, der im ganzen südlichen Afrika Grundnahrungsmittel ist (Pap in Südafrika, Sadza in Simbabwe). Laut Wikipedia ist die Küche der Basotho von afrikanischen Traditionen und britischem Einfluss geprägt, die Saucen sind milder als in vielen anderen afrikanischen Ländern. Als moroho bezeichnet man das Blattgemüse, das zum Papa gegessen wird – Kohl, Spinat oder wild gesammelte Blätter.",
+ "urrezept": "Maismehl wird in kochendes Wasser eingerührt und zu einem festen Brei gegart. Kohl oder Spinat wird mit Zwiebeln in wenig Fett gedünstet und gesalzen.",
+ "heute": "Täglich, an Festtagen mit Fleisch oder Ochsenschwanz-Eintopf; dazu oft Rote-Bete- und Karottensalat.",
+ "echt_tipps": ["Brei mit einem Holzlöffel kräftig rühren, bis er sich vom Topf löst", "Gemüse mild würzen – Basotho-Küche ist wenig scharf", "Eine Tomate im Gemüse macht es saftiger", "Rote-Bete-Salat passt gut dazu"],
+ "bv": [],
+ "z": ["1|l|Wasser", "350|g|weißes Maismehl", "1|Prise|Salz", "0.5|Stk|Weißkohl oder 500 g Spinat", "1|Stk|Zwiebel", "1|Stk|Tomate", "2|EL|Öl", "0.5|TL|Salz (für das Gemüse)"],
+ "portionen": 4,
+ "schritte": ["Wasser mit Salz aufkochen, ein Drittel des Maismehls einrühren und 3 Minuten köcheln.", "Restliches Mehl nach und nach einarbeiten und kräftig rühren, bis ein fester, glatter Brei entsteht.", "Zugedeckt bei kleinster Hitze 15 Minuten nachgaren, zwischendurch einmal durchrühren.", "Kohl fein schneiden, Zwiebel und Tomate würfeln.", "Zwiebel im Öl glasig dünsten, Tomate und Kohl zugeben, salzen und zugedeckt 10 Minuten weich dünsten.", "Papa portionieren und mit dem Gemüse servieren."],
+ "zeit_min": 35, "schwierigkeit": "leicht",
+ "q": ["Cuisine of Lesotho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Lesotho", "Ugali – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ugali"],
+ "wb": false, "wbg": "Außerhalb des südlichen Afrikas kaum bekannt."
+}
+]
+}

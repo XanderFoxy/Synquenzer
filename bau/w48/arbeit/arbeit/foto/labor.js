@@ -594,7 +594,10 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
   //    Ohne genaue Personenmaske (praez 0) liegt die Motiv-Karte als weicher Fleck auch auf dem Hintergrund: dann wird nur Haut
   //    (und Augen/Lippen) aufgehellt und die Umgebung über den breiten Licht-Spot nachbelichtet – so entsteht kein Schein ums Motiv.
-  float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*Hs + 0.8*Ak, 0.0, 1.0), mD = mL*mix(wHaut, 1.0, praez), mF = mL*mix(0.3 + 0.7*wHaut, 1.0, praez);
+  //    Ohne Maske nur das Gesicht (Kern der Motiv-Karte ≥ 0,8 – der Körper ist dort höchstens 0,78): eine hautfarbene Wand neben
+  //    dem Körper würde sonst mit aufgehellt.
+  float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*Hs + 0.8*Ak, 0.0, 1.0), mG = smoothstep(0.8, 0.97, Mo)*wHaut;
+  float mD = mix(mG, mL, praez), mF = mix(mG, mL, praez);
   float evx = st*(ev.x*mD*auf - ev.y*(1.0 - mB)*hiS - ev.z*vr*vr*(1.0 - 0.6*mB)*hiS + fuell*mF*(1.0 - smoothstep(0.30, 0.62, b3)));
   float eL = kod1(lin1(l)*exp2(evx));
   //    Tonwerte spreizen (punktweise um die Bildmitte, im Motiv etwas mehr; nur so weit Platz ist – die Ränder hält toene())
@@ -619,7 +622,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 5) Tonwert-Wächter (weich, monoton), dann Farbe: Helligkeit skaliert RGB, entsättigt (Haut etwas mehr, Lichter neutraler)
   float e2 = toene(l, e), Y = max(dot(c, LW), 1e-7);
   vec3 o = c*(lin1(e2)/Y), q = zuOk(o); float wh = smoothstep(0.80, 0.97, clamp(e2, 0.0, 1.0));
-  q.yz *= max(1.0 - st*(satt*(1.0 + 0.5*Hs) + 0.12*wh), 0.0);
+  q.yz *= max(1.0 - st*(satt*(1.0 + 0.25*Hs) + 0.12*wh), 0.0);
   aus = vec4(gamutOk(q, max(max(c.r, max(c.g, c.b)), KGR)), p.a); }`,
 };
 export const SHADER = Object.freeze(Object.fromEntries(Object.entries(FS).map(([k, v]) => ['labor-' + k, v])));

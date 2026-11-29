@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Um die Ecke – das Handbuch der Abkürzungen</title>
+<meta name="description" content="Das Handbuch der Abkürzungen: dasselbe Ergebnis mit weniger Geld und weniger Zeit – ehrlich, mit Quellen und Grenzen.">
+<meta name="theme-color" content="#ffc400">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Um die Ecke">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="daten/start.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-band"><div class="kopf-zeile">
+    <a class="marke" href="#/" aria-label="Um die Ecke – zur Übersicht">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 2.5 61.5 32 32 61.5 2.5 32z" fill="#1A1A1A"/><path d="M32 8.5 55.5 32 32 55.5 8.5 32z" fill="#FFC400"/><path d="M19 41h14V23" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M19 41c7-3 12-9 14-17" fill="none" stroke="#1A1A1A" stroke-width="4.6" stroke-linecap="round"/><path d="m27.5 25 5.5-5 3.5 6.5" fill="none" stroke="#1A1A1A" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Um die Ecke</b><small>Das Handbuch der Abkürzungen</small></span>
+    </a>
+  </div></div>
+  <nav class="reiter" id="reiter" aria-label="Kapitel"></nav>
+</header>
+<main id="inhalt"><div class="lade" role="status"><p>Wird aufgeschlagen …</p></div></main>
+<footer class="appfuss">
+  <a class="spende" href="https://paypal.me/XanderFox" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v4a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16.5M8 3.5c-.8 1 .8 2 0 3.2M12 3.5c-.8 1 .8 2 0 3.2"/></svg><span>Hat dir ein Kniff Geld gespart? Gib einen Kaffee aus.</span></a>
+</footer>
+<nav class="messer" id="messer" aria-label="Werkzeuge">
+  <a href="#/finder" data-wz="finder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15.5V7a3.5 3.5 0 0 1 7 0v10.5a5 5 0 0 1-10 0V9"/></svg><span>Ich brauche</span></a>
+  <a href="#/rechner" data-wz="rechner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 6.5h7v3h-7zM8.6 13.6h.01M12 13.6h.01M15.4 13.6h.01M8.6 17.6h.01M12 17.6h.01M15.4 17.6h.01"/></svg><span>Rechner</span></a>
+  <a href="#/kombinator" data-wz="kombinator"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M6 9.5h12M9.5 5.2v1.6M9.5 12.5v3.5"/></svg><span>Was ist da?</span></a>
+  <a href="#/suche" data-wz="suche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5"/></svg><span>Suche</span></a>
+  <a href="#/merk" data-wz="merk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Merkliste</span><b class="zahl" id="merkzahl" hidden>0</b></a>
+  <a href="#/heute" data-wz="heute"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M10.5 15l1.5-1.5v4"/></svg><span>Heute</span></a>
+</nav>
+<noscript><p style="padding:16px">Dieses Handbuch braucht JavaScript.</p></noscript>
+<script src="motive.js" defer></script>
+<script src="schritt.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -282,7 +282,7 @@
     profi: 'Profi', leise: 'Am leisesten', erbe: 'Heute kaufen', umdenker: 'Der Umdenker', pflicht: 'Pflicht', wissen: 'Wissen',
   };
   const ROLLE_UNTER = {
-    gral: 'Für die meisten die beste Wahl', umdenker: 'Hat das Denken verändert', pl: 'Das meiste fürs Geld',
+    gral: 'Für die meisten das Richtige', umdenker: 'Hat das Denken verändert', pl: 'Das meiste fürs Geld',
     gt: 'Weniger bekannt, aber stark', fach: 'Für Fachleute', einsteiger: 'Zum Einstieg', profi: 'Für Profis',
     leise: 'Wenn es leise sein muss', erbe: 'Das Erbe heute', pflicht: 'Gehört dazu', wissen: 'Gut zu wissen',
   };
@@ -348,7 +348,7 @@
     if (preis) h += `<p class="essenz-preis">${esc(preis)}</p>`;
     if (txt(e.warum)) h += `<p class="essenz-warum">${esc(e.warum)}</p>`;
     const links = arr(e.links).filter((x) => obj(x) && okUrl(x.u));
-    h += '<div class="knoepfe">' + links.map((x, i) => linkKnopf(x, i === 0)).join('') +
+    h += '<div class="knoepfe">' + links.map((x, i) => linkKnopf(x, i === 0 && /hersteller|offizielle/i.test(txt(x.t) + ' ' + txt(x.v)))).join('') +
       (katLink ? `<a class="knopf" href="${katLink}">Vergleich in der Kategorie</a>` : '') + '</div>';
     h += '</div></div>';
     const q = obj(e.quelle);
@@ -557,7 +557,7 @@
     const items = l.map((x, i) => {
       const meta = idOk(x.b) ? bereichMeta(x.b, false) : null;
       const href = meta ? `#/b/${x.b}${idOk(x.k) ? '/' + x.k : ''}` : '';
-      const kopf = `<span class="rl-titel">${esc(x.t)}</span><span class="rl-unter">${esc([txt(x.a), ohneKlammer(x.j)].filter(Boolean).join(' · '))}</span>` +
+      const kopf = `<span class="rl-titel">${esc(x.t)}</span><span class="rl-unter">${esc([ohneKlammer(x.a), ohneKlammer(x.j).split(';')[0]].filter(Boolean).join(' · '))}</span>` +
         (txt(x.w) ? `<span class="rl-warum">${esc(x.w)}</span>` : '');
       return `<li><span class="rang">${zahlOk(x.r) ? x.r : i + 1}</span>` + (href ? `<a class="rl-link" href="${href}">${kopf}</a>` : `<span class="rl-link">${kopf}</span>`) +
         (okUrl(x.u) ? `<a class="rl-frei" href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">Kostenlos lesen${svg('extern')}</a>` : '') + '</li>';
@@ -915,7 +915,20 @@
   });
   main.addEventListener('error', (ev) => {
     const t = ev.target;
-    if (t && t.tagName === 'IMG') { const f = t.closest('figure'); if (f) f.remove(); }
+    if (t && t.tagName === 'IMG') {
+      const f = t.closest('figure');
+      if (!f) return;
+      // Startkarte: statt des Fotos den Knopf „Foto beim Hersteller“ zeigen, sonst das Bild still entfernen
+      const fl = f.classList.contains('essenz-bild') && f.querySelector('.foto-link');
+      if (fl) {
+        const d = D.createElement('div');
+        d.className = 'essenz-ohne-bild';
+        fl.className = 'knopf';
+        fl.firstChild.textContent = 'Foto beim Hersteller';
+        d.appendChild(fl);
+        f.replaceWith(d);
+      } else f.remove();
+    }
   }, true);
 
   // ---------- Router ----------

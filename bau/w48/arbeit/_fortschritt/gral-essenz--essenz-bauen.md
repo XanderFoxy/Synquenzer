@@ -17,3 +17,5 @@ Start: 2026-11-29
 - Nächster Schritt: bau_app.py laufen lassen, Test test.cjs erweitern (Essenz, Fotos, Suche Horror/Gratis/Buch, Tippflächen, kostenlos-lesen), testen.
 - [x] Test erweitert (werkzeug-app/test.cjs, alt: test_vor_1.1.cjs). Lauf 1: nur 2 Fehler (Querscrollen spartipps durch lange URL in Spar-Box) -> overflow-wrap behoben. Debug-Helfer werkzeug-app/dbg_breit.cjs.
 - Nächster Schritt: Prüfbilder ansehen (pruefbilder/gral-428x926-*.png), Feinschliff, Testlauf 2.
+- [x] Prüfbilder angesehen (pruefbilder/kurz/*.png, Skript werkzeug-app/bilder.cjs): Bestenliste, Essenz, Nr. 1, Bücher-Essenz, Kostenlos lesen sehen gut aus. Feinschliff: Bild-Fehler -> Knopf „Foto beim Hersteller“, gold nur für Hersteller/offizielle Seite, Untertitel „Für die meisten das Richtige“, Autor/Jahr kürzer.
+- Nächster Schritt: Testlauf 2 (gesamt), dann Bericht.

@@ -24,3 +24,5 @@ Tests: scratchpad/bw-test/a10/ (neu)
   Smoke (portraet klein): plastisch lok32 ×1,28 (Ziel 1,5), Überschwinger 39 % (!), aura 5,4 → nächster Schritt: Halo-Bremse an harten Kanten + kräftiger
 - 14:05 LF abgestimmt (klein): Licht = Haut aufhellen (Farbe je Pixel) + Umgebung über breiten Spot nachbelichten (kein Schein), Bänder mit geführten Basen (eps klein) + tanh-Kappe + Varianz-Halo-Bremse + an harten Kanten leiser (Umkehr!). Einmessen jetzt mit Umkehr ≤ 2,5 ‰ (grenze.js). Werte klein portraet kal5: lok32 1,38 / Umkehr 2,7 / aura −4,5. grenze.js pruefArt lichtform='voll'.
   nächster Schritt: 12-MP-Messung aller 4 Szenen (läuft im Hintergrund: bw-test/a10/mess-a-lf.json), parallel app.js (Grenze, Knopf, Lupe)
+- 14:35 LF 12 MP (mess-a-lf.json): plastisch lok32 Porträt 1,53 / Ganzkörper 1,43 / Landschaft 1,48 / Gegenlicht 1,09; Umkehr ≤ 2,9 ‰, Clip 0. Neu: Tonwert-Spreizung (Platz bis Weiß/Schwarz, punktweise), Aufhellen ohne Maske nur Gesicht (Wand hautfarben!), Haut −22…−35 %.
+  Offen LF: Gegenlicht schwach (Himmel lässt keinen Platz), Ganzkörper aura +8 (breiter Spot). Jetzt: app.js.

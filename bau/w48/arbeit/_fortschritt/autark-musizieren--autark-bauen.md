@@ -10,5 +10,6 @@ Plan/Entscheidungen:
 - Ordner: arbeit/autark/app/ (App), arbeit/autark/bau/ (Skripte, Tests)
 - Link: #setup=id1,id2,...  optional :p / :m = selbst gemessen Mitte +/−; optional &box=boxid
 - Tabs ohne Hash, Tab im Speicher; SW-Konvention wie elektronik (V, PRUEF, KERN, REST via bau/sw-liste.mjs)
-Nächster Schritt: speicher.js, symbole.js, index.html, app.css, app.js (Setup) schreiben
+- [x] speicher.js, symbole.js, index.html, app.css, app.js (Setup, Teilen, Polaritäts-Check, SW-Anmeldung) geschrieben, node --check ok
+Nächster Schritt: Schnelltest Setup im Browser (bau/test-kurz.cjs), dann einkauf.js, rechner.js, boxen.js, signal.js, wissen.js
 Entscheidung: Amazon-Suchlinks NICHT anzeigen (Regel: nur /dp/ASIN) – stattdessen Suchbegriff zum Kopieren.
