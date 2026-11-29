@@ -57,7 +57,7 @@ for g in geraete:
     g["quellen"] = q
     b = bilder.get(gid)
     if b and b.get("vorschau_url") and b.get("lizenz"):
-        g["bild"] = {"datei": b["datei"], "vorschau_url": b["vorschau_url"],
+        g["bild"] = {"datei": b["datei"], "vorschau_url": b["vorschau_url"].split("?utm_")[0],
                      "seite": b.get("beschreibung_url"), "urheber": b.get("urheber"),
                      "lizenz": b["lizenz"], "lizenz_url": b.get("lizenz_url"),
                      "geprueft": "en.wikipedia.org/w/api.php (imageinfo, extmetadata), 29.11.2026"}

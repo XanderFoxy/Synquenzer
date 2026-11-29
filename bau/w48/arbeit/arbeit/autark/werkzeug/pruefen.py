@@ -19,7 +19,7 @@ for x in g["geraete"]:
     if b is not None:
         for k in ("datei", "vorschau_url", "urheber", "lizenz"):
             if k not in b: f.append(x["id"] + " bild ohne " + k)
-        if not b["vorschau_url"].startswith("https://upload.wikimedia.org/"): f.append(x["id"] + " bild-url")
+        if not re.match(r"https://(upload|thumb)\.wikimedia\.org/[^?]+$", b["vorschau_url"]): f.append(x["id"] + " bild-url")
         if not re.search(r"(?i)cc|public domain|pd|gfdl|attribution", b["lizenz"] or ""): f.append(x["id"] + " lizenz?")
     if x["polaritaet"] is None and x["polaritaet_sicherheit"] != "unsicher": f.append(x["id"] + " geraten?")
 

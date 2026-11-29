@@ -1,6 +1,10 @@
 # hit-archiv-2 / stil-stammbaum
-Ziel: $SP/arbeit/musik/daten/stile.json (>=70 Stile, Kanten konsistent)
+Ziel: arbeit/musik/daten/stile.json (>=70 Stile, Kanten konsistent)
+Bauordner: arbeit/musik/_bau_stile/
 ## Stand
-- 1. Start: keine alte Fortschrittsdatei. Erkunde charts-*.json Struktur.
+- 1. erledigt: Chart-Korpus kompakt: _bau_stile/lieder_kompakt.json + lieder.txt (id|jahr|land|interpret|titel), 1634 Lieder, kein Genre-Feld -> Abgleich per Titel/Interpret.
+- 2. Plan: ~100 Stile in 4 Bausteinen teil1.py..teil4.py (je Liste STILE via basis.S()), bau.py fügt zusammen,
+  berechnet weiterentwicklung = Umkehr von wurzeln, gleicht typische_hits mit Charts ab (chart_id, chart_jahr), prüft Kanten, schreibt stile.json.
+  Keine Produktnamen in technik (generisch: Drumcomputer, Bass-Synthesizer ...). quellen = Wikipedia-Artikel (de:/en:).
 ## Nächster Schritt
-- Chart-Struktur ansehen, Python-Generator in scratchpad/arbeit/musik/_bau_stile/ schreiben (in Teilen).
+- basis.py + teil1.py schreiben (ragtime..blues_rock)
