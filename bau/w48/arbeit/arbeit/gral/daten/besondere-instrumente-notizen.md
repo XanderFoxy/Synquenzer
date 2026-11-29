@@ -35,3 +35,8 @@ WebFetch: soundonsound.com, thomann.de nicht erreichbar -> nur WebSearch-Zusamme
 - EWI Solo 499 $ Start, Lautsprecher, Akku, Sax/Flöte/Oboe-Griffe, nur USB-MIDI; EWI5000 899 $, drahtlos, 3 GB SONiVOX, 12 h, vielerorts ausgelaufen
 - Sylphyo (Aodyo, FR): drahtlos, Gyroskop, 395 g V2, 8 h; 799 € / mit Link 999 €
 - WARBL: Open-Source USB-MIDI, IR-Sensoren messen Fingerabstand zum Tonloch (Slides/Vibrato wie Tin Whistle), Drucksensor, Dudelsack mit Sack; ~200 $ (unsicher), warbl.xyz
+## MPE
+- Osmose: 1.799 $ (Review), MusicRadar 1.699 £ / 1.968 €; Haken-EaganMatrix-Engine hinter 6 Makros; Tasten: Anschlag, Druck nach Tastengrund (extra Weg), seitliche Bewegung; Engadget: „bahnbrechendes MPE-Keyboard, frustrierender Synth“; Osmose CE = nur Controller (SOS, MusicRadar-Review)
+- LinnStrument: Preise ab 1.1.2026 1.649 $ (200 Pads) / 1.149 $ (128); Okt 2026 10 % Rabatt (nur US-Shop); rogerlinndesign.com/more/price-increase
+- Erae II: 16.000 Kraftsensoren, <20 g, 8-Spur-Looper, MPE, Arp, Skalen, Layouts (Erae Lab), USB-C + TRS-MIDI, 24 CV/Gate-Ausgänge, offene API; 949 € Schneidersladen; Launch 799 € + MwSt; gearnews 4,5/5; Thomann 4,8/5 (13)
+!! WebSearch-Budget (200/Turn) aufgebraucht nach ca. 25 eigenen Suchen -> Rest aus Wissen (aus_wissen markieren)

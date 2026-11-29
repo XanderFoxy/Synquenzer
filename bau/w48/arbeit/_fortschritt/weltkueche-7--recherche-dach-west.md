@@ -1,0 +1,19 @@
+# Fortschritt: Weltküche Recherche DACH + West (Auftrag 7)
+Stand: Start 29.11.
+
+## Erledigt
+- Quelldaten gelesen: europa_nord_ost.json (DE, AT, CH, LI) + europa_west_sued.json (DE, AT, CH, LI, LU, BE, NL, FR, MC, AD)
+- Vorhanden: DE Sauerbraten, Currywurst | AT Wiener Schnitzel, Sachertorte | CH Käsefondue, Rösti | LI Käsknöpfle, Ribel | LU Judd mat Gaardebounen | BE Moules-frites, Stoofvlees | NL Boerenkoolstamppot, Erwtensoep | FR Pot-au-feu, Ratatouille | MC Barbagiuan | AD Trinxat
+- Ordner angelegt: daten/neu/, daten/neu/bau-dach-west.json/ (Bausteine je Land: <ISO>.json)
+
+## Plan neue Gerichte (Entwurf)
+- DE +8: Schnitzel (Schweineschnitzel/Jäger), Bratwurst, Schweinebraten+Knödel, Rinderrouladen, Käsespätzle, Kartoffelsalat, Brezel, Schwarzwälder Kirschtorte
+- AT +5/6: Tafelspitz, Kaiserschmarrn, Apfelstrudel, Wiener Saftgulasch, Semmelknödel/Marillenknödel
+- CH +3: Raclette, Zürcher Geschnetzeltes, Birchermüesli
+- LU +3, BE +3, NL +3, FR +8, MC +2, AD +2
+## Korrektur-Kandidaten
+- nord_ost Currywurst: Datum 4.9.1949 als Tatsache (nur Überlieferung)
+- LI: nord_ost "Käsknöpfle = Nationalgericht" vs west_sued "Ribel = Nationalspeise (Regierungsbroschüre)" -> Widerspruch klären
+
+## Nächster Schritt
+- Recherche Referenzgericht DE (Belege), dann Bausteine je Land schreiben
