@@ -21,3 +21,9 @@ Nächster Schritt: Sicherungen + Diffs
 - Nächster Schritt: MV nachmessen (Server 8773 jetzt Wurzel arbeit/mv!), Spartricks-Filter 102 ms ansehen; dann Ton-Post, Amt.
 - MV BEFUND (Bauer offen gelassen) + BEHOBEN spartricks.js: Chip-Tipp (Geld zurück, Einkaufen, Gratis, Freizeit) 55–80 ms lang (4×). Ursache: zeigeChip las offsetLeft direkt nach innerHTML → erzwungenes Layout 37–54 ms im Tipp. Jetzt zeigeChip im nächsten Bild + spaeter(l): Karten ab 7 ein Bild später einblenden (nicht bei Sprungziel S.ziel). Tipp-JS 6–27 ms, Long Tasks 3 Läufe: 0/0/1×55 (vorher 4–5 je Lauf). Vorher-Kopie gp-orig/spartricks.vor-gp.js.
 - Nächster Schritt: MV node --test, Bauer-mv.cjs nachlaufen (Knöpfe/Reiter), dann Ton-Post, Amt.
+- MV node --test 187/187 grün (nach spartricks.js). mv-bauer.cjs: Spartricks „Geld zurück" nicht mehr lang; offen: erstes Öffnen Essen 150/Filme 115/Deals 89/Konzerte 86/Spartricks 99 ms, Lokale 55, Konzerte „Bis 200 km" 52 (4×).
+- TON-POST geprüft: Bauer-Test grün (Neustart 144 ms nach Rückkehr), kurzer App-Wechsel (<4 s) → kein unnötiger Neustart, Doppeltipp Senden → je Datei 1 PUT. Keine Änderung.
+- AMT geprüft: 55 Knöpfe, „Ausführliche Fassung/Ganzen Block kopieren" nur in zugeklappten Kästen (Crawler-Artefakt) – aufgeklappt kopieren sie (2213/2400/5331 Zeichen). Links/Belege ok. Keine Änderung.
+- c2 quiz.js: neuGezeigt() auch nach Antwort. neu.json Punkt v070-redemittel, sw.js Kommentar. Vorher/Nachher Geistertipp (PORT 8781 = Bauer-Fassung): quer Sitzung 1/1+1/1, Quiz Doppel 9/11, Wettlauf 1/16 → nachher 0 überall. Prüfungsmodus Doppeltipp: kein Überspringen (beide).
+- Finale c2-Läufe grün: c2-bauer, c2rec2, rueck-sicht 100 % in 3 Größen, 0 Fehler.
+- Nächster Schritt: Abschlussprüfungen (Krypto-grep, Supabase-Zeilen unverändert, Dateiliste), Fotos, Bericht.

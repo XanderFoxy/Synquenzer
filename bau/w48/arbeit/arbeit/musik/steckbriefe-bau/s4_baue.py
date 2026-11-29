@@ -207,6 +207,10 @@ for x in I:
     if f.get('de_gruendung'): kand.append((f['de_gruendung'], 'de-Einleitung (gegründet)'))
     kand = [k for k in kand if k[0]]
     aktiv_seit, aq = (kand[0] if kand else (None, None))
+    if not aktiv_seit:
+        js = [s_['jahr'] for s_ in f.get('de_singles', []) if s_.get('jahr')] + [c['jahr'] for c in f.get('de_charts', []) if c.get('jahr')]
+        js = [j for j in js if 1900 < j < 2030]
+        if js: aktiv_seit, aq = min(js), 'Näherung: früheste in der de-Diskografie genannte Veröffentlichung'
     # Charteinträge DE (de-Wiki)
     ch = [c for c in f.get('de_charts', []) if c.get('pos_de')]
     for c in ch: c['cj'] = c.get('jahr_de') or c.get('jahr')
