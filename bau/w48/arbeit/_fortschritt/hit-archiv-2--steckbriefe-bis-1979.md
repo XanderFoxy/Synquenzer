@@ -20,3 +20,6 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - Fehler behoben: BKL-Erkennung traf {{Begriffsklärungshinweis}} (George Harrison u. a. fälschlich abgelehnt); Suche nur 3 Versuche (429). titel.json: Fehlende auf fertig=False, s2 läuft weiter
 - s3: frühere Namen nur aus Anführungszeichen/„unter dem Namen“; DE-Chartplätze aus en-Liedartikeln ({{single chart|West Germany|N}}) -> en_lied_de
 - s4: Solo-Herkunft = Geburtsort; Stil-Fallback aus de-Kurzbeschreibung; Aliasse aus Personendaten (Nachname, Vorname -> Vorname Nachname)
+- s5_final.py (Kopf/Hinweise/Zahlen, interne _felder -> belege/nicht_belegt) und s6_pruefe.py (Auffälligkeiten) geschrieben
+## Nächster Schritt
+- warten bis s2 fertig, dann: python3 s3_fakten.py (holt fehlende Artikel + /Diskografie), s4_baue.py, s6_pruefe.py -> hand.json für Lücken/Fehler, s5_final.py

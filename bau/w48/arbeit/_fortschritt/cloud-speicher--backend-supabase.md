@@ -25,3 +25,5 @@ Start: 29.11. (kein früherer Stand)
 ## Stand 5
 - index.ts: Regex-Zeile auf ‐-― (ASCII) umgestellt, Syntax ok. Deploy-Versuch 1: Supabase-MCP "Bad Gateway" (Funktion NICHT angekommen, 404). Erneut versuchen.
 - Inzwischen: backend/test.sh schreiben.
+## Stand 6
+- Funktion speicher v1 deployed (verify_jwt=false). Testskript: backend/test_runde.py (Ergebnis -> backend/test-ergebnis.txt).

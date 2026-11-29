@@ -1,0 +1,145 @@
+[
+  {
+    "id": "linse-und-halten",
+    "kapitel": "grundlagen",
+    "titel": "Linse putzen und ruhig halten",
+    "ziel": "Klare, scharfe Bilder ohne Schleier – die billigste Qualitätssteigerung, die es gibt.",
+    "erklaerung": "Das Handy steckt in Taschen, Finger berühren ständig die kleine Linse. Schon ein dünner Fettfilm wirkt wie ein Weichzeichner: Lampen bekommen Höfe und Strahlen, der Kontrast sinkt. Dazu kommt Bewegung: Bei wenig Licht belichtet die Kamera länger, und jedes Zittern wird zu Unschärfe. Der eingebaute Stabilisator hilft, ersetzt aber keine ruhige Haltung.",
+    "so_gehts": [
+      "Vor jedem wichtigen Foto die Linse mit einem weichen, sauberen Tuch abwischen (Brillentuch oder weiches Baumwollshirt).",
+      "Das Handy mit zwei Händen halten, die Ellbogen an den Körper drücken.",
+      "Ausatmen, kurz still halten, sanft auslösen – nicht auf den Bildschirm hämmern.",
+      "Wenn möglich anlehnen oder das Handy auf einer Mauer, Flasche oder Tasche abstützen.",
+      "Bei wenig Licht die Lautstärketaste oder den Selbstauslöser (3 Sekunden) nutzen."
+    ],
+    "profi_trick": "Linsen-Test in einer Sekunde: Halte die Kamera kurz gegen eine Lampe. Siehst du auf dem Bildschirm Nebel oder Lichtstrahlen um die Lampe, ist die Linse schmutzig.",
+    "typischer_fehler": "Abends mit einer Hand und ausgestrecktem Arm fotografieren – das Bild wirkt dann weich und verwackelt, obwohl die Kamera gut ist.",
+    "uebung": "Fotografiere am Abend eine Lampe oder Straßenlaterne zweimal: einmal ohne Putzen, einmal nach dem Putzen. Vergleiche die Lichthöfe in der Vergrößerung.",
+    "interaktiv": {
+      "typ": "vorher-nachher",
+      "beschreibung": "Gezeichnete Abendszene mit Lampen, über der ein Schleier liegt. Mit einer Wischgeste putzt man die „Linse“ frei (Schleier blendet per Opacity aus). Danach ein Ruhig-halten-Spiel: Eine Wasserwaagen-Blase soll drei Sekunden in der Mitte bleiben – mit Bewegungssensor nur nach Erlaubnis, sonst als Tipp-Variante."
+    },
+    "geraete_hinweise": {
+      "ios": "Die Lautstärketasten lösen aus. Der Selbstauslöser (3 oder 10 Sekunden) liegt hinter dem Pfeil oben in der Kamera-App. Auch kabelgebundene Kopfhörer mit Lautstärketaste funktionieren als Auslöser.",
+      "android": "Bei den meisten Kamera-Apps lösen die Lautstärketasten aus (in den Kamera-Einstellungen wählbar). Den Selbstauslöser findest du in der oberen Leiste oder in den Einstellungen; manche Geräte lösen auch per Handfläche oder Sprachbefehl aus."
+    },
+    "quellen": [
+      { "titel": "Bildstabilisator (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Bildstabilisator" },
+      { "titel": "Schärfe (Fotografie) (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Sch%C3%A4rfe_(Fotografie)" },
+      { "titel": "Lens flare (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Lens_flare" }
+    ]
+  },
+  {
+    "id": "raster-und-wasserwaage",
+    "kapitel": "grundlagen",
+    "titel": "Raster und Wasserwaage einschalten",
+    "ziel": "Hilfslinien auf dem Bildschirm haben, die beim Bildaufbau und beim geraden Halten helfen.",
+    "erklaerung": "Das Raster teilt das Sucherbild in neun gleich große Felder. Es ist nur auf dem Bildschirm zu sehen, nicht im Foto. So erkennst du sofort, ob ein Horizont schief ist und wo die Drittel-Punkte liegen. Die Wasserwaage zeigt, ob das Handy gerade gehalten wird – auch dann, wenn du von oben auf einen Tisch fotografierst.",
+    "so_gehts": [
+      "Die Kamera-Einstellungen öffnen und Raster bzw. Gitternetz einschalten.",
+      "Falls angeboten, zusätzlich die Wasserwaage einschalten.",
+      "Vor dem Auslösen eine waagerechte Linie im Motiv (Horizont, Tischkante) parallel zu einer Rasterlinie bringen.",
+      "Für Draufsichten das Handy flach halten, bis die Markierungen der Wasserwaage übereinanderliegen."
+    ],
+    "profi_trick": "Nutze das Raster auch für senkrechte Linien: Türrahmen und Hauswände parallel zu den senkrechten Rasterlinien ausrichten – so wirkt Architektur ruhig und gerade.",
+    "typischer_fehler": "Das Raster als Pflicht sehen und jedes Motiv auf einen Kreuzungspunkt quetschen. Es ist eine Hilfe zum Sehen, kein Gesetz.",
+    "uebung": "Fotografiere mit eingeschaltetem Raster fünf Dinge, bei denen eine Linie genau waagerecht oder senkrecht sein muss: Tischkante, Türrahmen, Regal, Fensterbank, Horizont.",
+    "interaktiv": {
+      "typ": "raster-spiel",
+      "beschreibung": "Gezeichnete, leicht schiefe Szene mit Raster-Overlay. Man dreht das Bild mit einem Drehregler, bis Horizont und Kanten parallel zum Raster liegen. Eine Gradanzeige zeigt die Abweichung; unter einem halben Grad gibt es eine Erfolgs-Animation."
+    },
+    "geraete_hinweise": {
+      "ios": "Einstellungen > Kamera > Raster. In neueren Systemversionen gibt es dort zusätzlich die Wasserwaage. Bei Draufsicht erscheinen zwei Kreuze, die sich decken, wenn das Gerät waagerecht ist.",
+      "android": "Kamera-App > Einstellungen (Zahnrad) > Rasterlinien oder Gitternetz. Viele Geräte bieten zusätzlich eine Wasserwaage oder Neigungsanzeige; der Name ist je nach Hersteller unterschiedlich."
+    },
+    "quellen": [
+      { "titel": "Drittel-Regel (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Drittel-Regel" },
+      { "titel": "Bildausschnitt (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Bildausschnitt" }
+    ]
+  },
+  {
+    "id": "fokus-belichtung-sperren",
+    "kapitel": "grundlagen",
+    "titel": "Fokus und Belichtung festhalten",
+    "ziel": "Die Kamera stellt dort scharf und misst dort das Licht, wo du es willst – nicht, wo sie rät.",
+    "erklaerung": "Die Automatik sucht sich selbst ein Motiv und richtet die Helligkeit nach einem Durchschnitt aus. Bei Gegenlicht, hellem Himmel oder kleinen Motiven liegt sie oft daneben. Ein Tipp auf den Bildschirm legt Schärfe und Messpunkt fest. Langes Drücken sperrt beides, damit sich nichts mehr ändert, wenn du den Ausschnitt neu wählst.",
+    "so_gehts": [
+      "Auf das wichtigste Motiv tippen – bei Menschen auf das Auge, das näher an der Kamera ist.",
+      "Den Finger lange halten, bis eine Sperr-Anzeige erscheint.",
+      "Jetzt den Bildausschnitt in Ruhe wählen; Schärfe und Helligkeit bleiben gleich.",
+      "Zum Lösen der Sperre erneut auf eine Stelle im Bild tippen."
+    ],
+    "profi_trick": "Bei Serien im gleichen Licht (Produktfotos, Panorama-Teile, Tischreihe) einmal sperren und dann alle Bilder machen – so sehen alle Aufnahmen gleich hell aus und passen zusammen.",
+    "typischer_fehler": "Antippen und dann das Handy weit schwenken, ohne zu sperren. Die Kamera misst neu und das Ergebnis ist wieder zufällig.",
+    "uebung": "Stelle eine Tasse vor ein helles Fenster. Mache drei Fotos: ohne Tippen, mit Tipp auf die Tasse, und gesperrt mit anschließend verändertem Ausschnitt. Vergleiche Schärfe und Helligkeit.",
+    "interaktiv": {
+      "typ": "tipp-spiel",
+      "beschreibung": "Gezeichnete Szene: Person vor hellem Fenster. Man tippt auf verschiedene Stellen; die Szene zeigt je nach Tipp-Ort andere Helligkeit und Schärfe (vorbereitete Ebenen, die per Opacity überblenden). Ziel: Gesicht scharf und richtig hell, Fenster nicht komplett weiß."
+    },
+    "geraete_hinweise": {
+      "ios": "Tippen setzt Fokus und Belichtung. Langes Drücken zeigt die Anzeige für die Fokus- und Belichtungssperre. Danach den Finger nach oben oder unten ziehen, um heller oder dunkler zu werden.",
+      "android": "Tippen stellt scharf. Die Sperre funktioniert je nach Gerät über langes Drücken oder ein Schloss-Symbol neben dem Fokuskreis. Im Pro- oder Manuell-Modus lassen sich Fokus und Belichtung getrennt einstellen."
+    },
+    "quellen": [
+      { "titel": "Autofokus (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Autofokus" },
+      { "titel": "Belichtungsmessung (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Belichtungsmessung" }
+    ]
+  },
+  {
+    "id": "belichtungskorrektur",
+    "kapitel": "grundlagen",
+    "titel": "Belichtungskorrektur – heller, dunkler, aber mit Grenze",
+    "ziel": "Bilder gezielt heller oder dunkler machen, ohne dass helle Stellen ausbrennen oder dunkle Stellen zu reinem Schwarz werden.",
+    "erklaerung": "Die Kamera möchte jedes Bild auf eine mittlere Helligkeit bringen. Schnee wird so grau, eine dunkle Bühne zu hell. Mit der Belichtungskorrektur sagst du: etwas heller oder etwas dunkler. Wichtig ist die Grenze: Was im Foto reines Weiß (ausgefressen) oder reines Schwarz (abgesoffen) ist, enthält keine Zeichnung mehr und lässt sich später nicht zurückholen. Deshalb gilt: Lieber eine Spur zu dunkel als zu hell – Schatten kann man aufhellen, ausgebrannte Lichter nicht.",
+    "so_gehts": [
+      "Das Motiv antippen.",
+      "Den Helligkeitsregler (Sonnen-Symbol oder Plus-Minus-Skala) langsam verschieben.",
+      "Auf die hellsten wichtigen Stellen schauen: Haben Wolken, Haut und weiße Kleidung noch Struktur? Dann passt es.",
+      "Erst dann auslösen. Im Zweifel ein zweites Bild eine Stufe dunkler machen."
+    ],
+    "profi_trick": "Viel Weiß im Bild (Schnee, Strand, weiße Wand) braucht meist etwas Plus, viel Dunkles (Konzert, Nacht, schwarzes Fell) etwas Minus – genau umgekehrt, als man denkt. Für Stimmung und Silhouetten bewusst dunkler belichten.",
+    "typischer_fehler": "Ein helles Fenster oder den Himmel einfach weiß ausbrennen lassen, weil das Gesicht hell genug aussieht. Die weißen Flächen sind dann für immer leer.",
+    "uebung": "Fotografiere ein weißes Blatt Papier bildfüllend einmal ohne Korrektur und einmal mit etwa +0,7 bis +1. Dann eine schwarze Jacke ohne Korrektur und mit etwa −0,7 bis −1. Welche Version sieht wie in echt aus?",
+    "interaktiv": {
+      "typ": "regler-sim",
+      "beschreibung": "Gezeichnete Szene mit Himmel, Gesicht und Schatten und einem Helligkeitsregler. Bereiche, die über die Grenze ausbrennen, bekommen ein Streifenmuster; Bereiche, die zu reinem Schwarz werden, eine blaue Markierung. Ein kleines Histogramm darunter zeigt, wann die Tonwerte an den Rand stoßen. Ziel: keine Warnflächen auf wichtigen Bildteilen."
+    },
+    "geraete_hinweise": {
+      "ios": "Nach dem Antippen am Fokusrahmen den Finger nach oben oder unten ziehen (Sonnen-Symbol). Alternativ über den Pfeil oben das Plus-Minus-Symbol öffnen und am Rad einstellen. Unter Einstellungen > Kamera > Einstellungen beibehalten lässt sich der Wert dauerhaft speichern.",
+      "android": "Nach dem Antippen erscheint meist ein Sonnen- oder Helligkeitsregler neben dem Fokuskreis. Im Pro-Modus heißt der Wert oft EV. Manche Geräte zeigen im Pro- oder Video-Modus eine Überbelichtungswarnung mit Streifen."
+    },
+    "quellen": [
+      { "titel": "Belichtungskorrektur (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Belichtungskorrektur" },
+      { "titel": "Exposure compensation (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Exposure_compensation" },
+      { "titel": "Clipping (photography) (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Clipping_(photography)" }
+    ]
+  },
+  {
+    "id": "objektiv-statt-digitalzoom",
+    "kapitel": "grundlagen",
+    "titel": "Objektiv wählen statt Digitalzoom",
+    "ziel": "Mit den echten Kameras des Handys arbeiten und den Qualitätsverlust durch Hineinzoomen vermeiden.",
+    "erklaerung": "Viele Handys haben mehrere Kameras: Ultraweitwinkel, Hauptkamera und oft ein Tele. Die festen Tasten wie 0,5×, 1×, 2× oder 3× schalten zwischen ihnen um. Werte dazwischen oder darüber hinaus sind meist digital: ein Ausschnitt, dessen Pixel hochgerechnet werden. Manche Geräte bieten auf der Hauptkamera eine Zwischenstufe, die einen Ausschnitt aus dem hochauflösenden Sensor nimmt – die ist meist noch gut. Die Hauptkamera hat in der Regel den besten Sensor, vor allem bei wenig Licht.",
+    "so_gehts": [
+      "Statt mit zwei Fingern zu spreizen, die festen Zoomstufen antippen.",
+      "Ist das Motiv zu klein: ein paar Schritte näher gehen.",
+      "Bei wenig Licht lieber die Hauptkamera nehmen und später leicht zuschneiden; die Tele-Kamera ist oft lichtschwächer, und manche Geräte schalten dann ohnehin auf die Hauptkamera mit Ausschnitt um.",
+      "Ultraweitwinkel für Räume, Architektur und weite Landschaften – nicht für Gesichter aus der Nähe."
+    ],
+    "profi_trick": "Für Porträts die Tele-Stufe (etwa 2× bis 3×) wählen und einen Schritt zurückgehen. Durch den größeren Abstand wirken Nase und Gesicht natürlicher als mit dem Weitwinkel aus kurzer Distanz.",
+    "typischer_fehler": "Beim Konzert oder bei einem Tier auf 10× und mehr digital zoomen – das Ergebnis ist matschig. Besser die stärkste echte Stufe wählen und später zuschneiden.",
+    "uebung": "Fotografiere dasselbe Schild aus derselben Entfernung mit jeder festen Zoomstufe und einmal mit dem stärksten Digitalzoom. Vergrößere alle Bilder am Bildschirm und vergleiche die Details.",
+    "interaktiv": {
+      "typ": "wisch-vergleich",
+      "beschreibung": "Zwei Ausschnitte einer gezeichneten Szene nebeneinander, getrennt durch einen Schieber: links echte Optik mit feinen Linien, rechts Digitalzoom mit grob hochgerechneten Kanten. Danach ein Zuordnungs-Quiz: Welche Stufe passt zu Porträt, Wohnzimmer, Berglandschaft, Konzert?"
+    },
+    "geraete_hinweise": {
+      "ios": "Die Zoomtasten über dem Auslöser antippen (je nach Modell 0,5×, 1×, 2×, 3× oder 5×). Gedrückthalten öffnet ein Zoomrad; alles zwischen den Tasten ist teilweise digital.",
+      "android": "Feste Stufen erscheinen als Zahlen oder Symbole über dem Auslöser. Hohe Werte wie 10× oder mehr sind bei vielen Geräten nur zum Teil optisch. Welche Stufen echte Linsen haben, steht im Datenblatt des Geräts."
+    },
+    "quellen": [
+      { "titel": "Digitalzoom (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Digitalzoom" },
+      { "titel": "Camera phone (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Camera_phone" }
+    ]
+  }
+]

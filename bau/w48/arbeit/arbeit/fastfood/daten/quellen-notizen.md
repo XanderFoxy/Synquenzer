@@ -16,3 +16,18 @@
 - Apfeltasche: DE frittiert bis heute (meinespeisekarten.de/mcdonalds-apfeltasche – schwache Quelle; ZDF besser/esser 2026 Nachbau "tiefgefroren und dann frittiert" laut gleicher Seite, thetvdb Folge 10451398); AT frittiert seit Einführung (heute.at/s/...120210825). USA: 1992 auf gebacken (bakingbusiness.com/articles/47122), 2018 Neurezeptur Gitterteig, weniger Fett 240 kcal/11 g vs 250/13; offiziell "100% American-grown apples, lattice crust, topped with sugar" (mcdonalds.com/us baked-hot-apple-pie); Tastingtable: Sorten u.a. Gala, Fuji, Rome (6 Sorten). CH: karamellisierte Äpfel, Hauch Zimt, Blätterteig. Sally's Blog Nachbau (sallys-blog.de) mit Blätterteig.
 - Wikipedia "McDonald's ice cream machine": Taylor C602 Kombi Shake+Softeis, 2 Behälter/2 Zylinder, gefriert in rotierenden Zylindern, Messer schaben ab; tägl. Erhitzen 66 °C (151 °F) zur Pasteurisierung + Rückkühlen ~4 h; seit 2017 auch Carpigiani.
 - Wikipedia "McFlurry": 1995 Ron McLellan, Bathurst (New Brunswick, Kanada), erste Sorte Oreo 7.6.1995; USA 1997/1998; Stückchen in Becher, mit Spezial-Löffel am Mixer eingerührt; gleiches Eis wie Tüte/Sundae.
+## Offizielle Zutatenlisten (Suchauszüge)
+- DE PDF 30.09.2019 (https://www.mcdonalds.com/content/dam/sites/de/unreferenced/Downloads/Inhaltsstoffliste_Standard_FC_30.09.2019.pdf):
+  * Eisbasis McFlurry/McSundae: "Milcheis 3,5 % Fett"
+  * "Milch Shake Mix 2,5 % Fett" + "Sirup Vanille", "Sirup Erdbeere" (Erdbeer: Zucker, Wasser, Glukosesirup, Erdbeersaftkonzentrat …); Auszug Vanille-Eintrag: Vollmilch, Zucker, Süßmolkenpulver, Glukosesirup, Sahne, Emulgator, Stabilisatoren, Vanillearoma (Zuordnung Mix/Sirup im Auszug unsicher)
+  * Karamell-Sauce: Glukosesirup, gezuckerte Kondensmilch (Vollmilch, Zucker), Butter, Pektin (Geliermittel), Salz, Stabilisator Natriumcitrat (Text im Auszug verstümmelt)
+  * Schoko-Sauce: im Auszug unvollständig
+- AT PDF 09.12.2025 (https://www.mcdonalds.at/wp-content/uploads/2025/12/standardprodukte-ab-09-12-2025.pdf): Milch Shake Mix (2,5 %) = Milch, Molkenpulver, Zucker, Glucosesirup, Stabilisator; Sirup Vanille = Wasser, Zucker, Glucosesirup, Frucht- und Gemüsekonzentrate, Säuerungsmittel … (abgeschnitten)
+- AT McCafé 03/2024: Schokosauce = gezuckerte Kondensmagermilch, Zucker, Stabilisator Natriumcitrat (Suchauszug)
+- meinespeisekarten.de/milchshake (Drittseite, 2026): Stabilisatoren Guarkernmehl E412, Carrageen E407, Johannisbrotkernmehl E410; drei feste Sorten Vanille, Erdbeere, Schoko auf gleichem Mix
+- karlsruhe-insider.de (schwach): Erdbeerversion mit Erdbeersaftkonzentrat und Rote-Bete-Pulver (Farbe) – nicht belastbar
+## DE McFlurry-Sorten (Produktseiten-Titel per Suche)
+- McFlurry® Original Mix & Match (mcflurry-ohne-wahlzutat-200194): "4 köstliche Toppings und 3 leckere Saucen"; Wahlzutaten lt. kaufDA 2024: Schokolinsen, Saucen Erdbeer/Karamell/Schoko/Rote Grütze
+- McFlurry® Original Smarties® Karamell-Sauce (4252); McFlurry® Twix-Karamell (201279); McFlurry® Snickers-Karamell (201278); Aktion: Caramel Coconut Crunch, Choc Pretzel, Golden Caramel Crunch (zuckerwelt-im-test.de 10.06.2026), Magnum Utopia (ab 25.3.), Billionaire (ab 29.4.) – Jahr unklar; KitKat White Erdbeersauce (Drittseite mcdomenu.de)
+- Vegane Schoko-Softeisbasis dauerhaft seit 2022, Topping Katjes Chocjes
+- DE Produktseite: Softeis aus "100 % Milch aus Bayern"
