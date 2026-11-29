@@ -8,6 +8,6 @@ Bausteine: .../arbeit/gral/daten/_gratis-bausteine/kNN-<id>.json (je Kategorie e
 - [ ] Recherche & Bausteine (21 Kategorien geplant): bilder-erzeugen, bild-bearbeiten, hochskalieren, video-schneiden, video-ki, lippensync, untertitel, sprachausgabe, musik-ki, stems, audio-reinigen, uebersetzen, chat, pdf, praesentation, logo-grafik, dateien-senden, bildschirmaufnahme, fotos-restaurieren, sprachen-lernen, dateien-umwandeln
 - [ ] Zusammenbau + JSON-Prüfung
 ## Erledigte Kategorien
-(noch keine)
+k01 bilder-erzeugen, k02 bild-bearbeiten, k03 hochskalieren (Bausteine geschrieben, bau.py prüft ok). Notizen für video-schneiden, video-ki, lippensync, untertitel, sprachausgabe stehen in _gratis-bausteine/notizen.md (recherchiert, Baustein noch offen).
 ## Nächster Schritt
-WebSearch je Kategorie, Baustein schreiben.
+k04 video-schneiden, k05 video-ki, k06 lippensync, k07 untertitel, k08 sprachausgabe aus notizen.md schreiben; dann recherchieren: musik-ki, stems, audio-reinigen, uebersetzen, chat, pdf, praesentation, logo, dateien-senden, bildschirmaufnahme, fotos-restaurieren, sprachen, dateien-umwandeln. Zusammenbau: python3 _gratis-bausteine/bau.py

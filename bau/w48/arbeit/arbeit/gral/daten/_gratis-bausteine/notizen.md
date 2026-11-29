@@ -32,3 +32,10 @@
 - Dreamface: ca. 5 Erstellungen/Tag, Wasserzeichen, 30 s (dreamina-Seite, unsicher)
 - Dreamina Lip Sync: 3/Tag, 10 s, Wasserzeichen (eigene Seite); Sync.so: 3/Monat 15 s Wasserzeichen; HeyGen 3 Videos/Monat Wasserzeichen (veed)
 - LatentSync (ByteDance, Apache 2.0, v1.6 06/2025) HF Space fffiloni/LatentSync, lokal 8-20 GB VRAM; MuseTalk lokal
+## untertitel
+- Aiko (Sindre Sorhus): gratis, Whisper lokal, kein Netz (macOS ohne Netzwerk-Berechtigung), iOS 18.5+, A12+, macOS 15.5+, Untertitel-Export, keine Bearbeitung; Mac large-v2, iOS medium/small
+- TurboScribe: gratis 3 Dateien/Tag je 30 min, Konto, Unlimited 20 $/Monat (10 $ jährlich)
+## sprachausgabe
+- TTSMaker: 20.000 Zeichen/Woche gratis, manche Stimmen unbegrenzt, kommerziell erlaubt, ohne Login
+- ElevenLabs Free: 10.000 Credits/Monat (~10 min), nicht kommerziell + Namensnennung (offizielle billing docs)
+- Chatterbox Multilingual (Resemble AI, MIT, 23 Sprachen inkl. Deutsch, Stimmklon aus 10 s), seit Aug 2026 kommerziell eingestellt, bleibt Open-Source-Archiv; V3 HF Space
