@@ -337,6 +337,7 @@ export function autoWeiter(knopf, bereich, ms, los) {
 let geschuetztSeit = 0, druckZeit = 0;
 addEventListener('pointerdown', () => { druckZeit = performance.now(); }, true);
 addEventListener('click', (e) => { if (!geschuetztSeit || e.detail === 0) return; const t = performance.now(); if (druckZeit < geschuetztSeit || t - geschuetztSeit < 400) { e.preventDefault(); e.stopPropagation(); } }, true);
+addEventListener('fs-weg', () => { geschuetztSeit = 0; });   // neue Seite: Wächter aus
 export function neuGezeigt() { geschuetztSeit = performance.now(); }
 // Kandidaten aus einer Grammatik-Datei
 export const kandidatenAus = (d, bereich = 'grammatik') => (d.uebungen || []).map((u) => ({ u, uid: `${bereich}/${d.id}/${u.id}`, pool: `${bereich}/${d.id}`, bereich, thema: `${bereich}/${d.id}`, typ: mischTyp(u) }));

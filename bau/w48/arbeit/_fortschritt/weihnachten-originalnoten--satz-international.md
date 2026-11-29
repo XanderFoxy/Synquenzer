@@ -29,3 +29,7 @@ Naechster Schritt: werkzeug/ly2.py (Parser) + satz.py (SATB-MusicXML)
 - Joy Mason: 20 Takte 2/4 geprueft (Tenor D3-D4, Bass Orgelpunkt D2 T.9-12)
 - Tochter Erstdruck: 16 Takte A+B geparst ok; Form A B A (A mit \bezug neu)
 Naechster Schritt: lieder_int.py + bauen_int.py schreiben, bauen
+## Stand 6 (gebaut)
+- 9 Dateien in daten/noten/original/: joy-to-the-world-original, tochter-zion-original, tochter-zion-standard, hark-the-herald-angels-sing-standard (SATB, satz.py); joy-/jingle-bells-/deck-the-halls-/we-wish-you-a-merry-christmas-/the-first-noel-standard (Melodie+LH, klavier_bau)
+- Daten: _bau/original-int/werkzeug/lieder_int.py, Bau: bauen_int.py, Bericht: _bau/original-int/bau-bericht.json
+Naechster Schritt: pruefen.py (Taktfuellung/Ties/Tonart) + Node-Parsertest + Sichtpruefung

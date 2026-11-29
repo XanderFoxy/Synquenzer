@@ -200,8 +200,8 @@ M(id='deck-the-halls-standard', titel='Deck the Halls – heute übliche Fassung
        "'Tis the sea -- son to be jol -- ly, fa la la la la, la la la la. "
        "Don we now our gay ap -- par -- el, fa la la, la la la, la la la. "
        "Troll the an -- cient Yule -- tide car -- ol, fa la la la la, la la la la.",
-  akkorde='F | F | C7:8 F:8 | F:4 C7:4 F:8 | F | F | C7:8 F:8 | F:4 C7:4 F:8 | '
-          'C7 | F:8 C7:8 | F:8 Bb:8 | C:4 G7:4 C:8 | F | F | Bb:8 F:8 | F:4 C7:4 F:8')
+  akkorde='F:12 C7:4 | F:4 C7:4 F:8 | C7:8 F:8 | F:4 C7:4 F:8 | F:12 C7:4 | F:4 C7:4 F:8 | C7:8 F:8 | F:4 C7:4 F:8 | '
+          'C7 | F:8 C7:8 | F:8 Bb:8 | C:4 G7:4 C:8 | F:12 C7:4 | F:4 C7:4 F:8 | Bb:8 F:8 | F:4 C7:4 F:8')
 
 M(id='we-wish-you-a-merry-christmas-standard', titel='We Wish You a Merry Christmas – heute übliche Fassung (leichter Klaviersatz)',
   urheber=[('composer', 'Volksweise aus dem Westen Englands'), ('lyricist', 'Volkslied (heutige Form durch A. Warrell, 1935, verbreitet)')],
@@ -214,11 +214,11 @@ M(id='we-wish-you-a-merry-christmas-standard', titel='We Wish You a Merry Christ
   quinten=1, takt=(3, 4), metronom=('quarter', False, 132), tempo_viertel=132, auftakt=4, schwierigkeit='leicht',
   bezug="c'",
   ly="d4 g4 g8 a g fis e4 c e a4 a8 b a g fis4 d d b'4 b8 c b a g4 e d8 d e4 a fis g2 "
-     "d4 g4 g g fis2 fis4 g4 fis e d2 a'4 b4 a g d4 d, d8 d e4 a fis g2",
+     "d4 g4 g g fis2 fis4 g4 fis e d2 a'4 b4 a g d'4 d, d8 d e4 a fis g2",
   text='We wish you a mer -- ry Christ -- mas, we wish you a mer -- ry Christ -- mas, '
        'we wish you a mer -- ry Christ -- mas and a hap -- py New Year! '
        'Good ti -- dings we bring to you and your kin; good ti -- dings for Christ -- mas and a hap -- py New Year!',
-  akkorde='- | G | C | A7 | D | B7 | Em | C:4 D7:8 | G:8 D7:4 | G | D | G:4 D:4 C:4 | G:8 D:4 | G | G | C:4 D7:8 | G')
+  akkorde='- | G | C | A7 | D | B7 | Em | C:4 D7:8 | G:8 D7:4 | G | D | G:4 D:4 C:4 | G:8 D:4 | G:4 D:4 G:4 | G | C:4 D7:8 | G')
 
 M(id='the-first-noel-standard', titel='The First Noel – heute übliche Melodie (leichter Klaviersatz)',
   urheber=[('composer', 'Englische Volksweise (gedruckt 1823/1833)'), ('lyricist', 'Englisches Volkslied')],
