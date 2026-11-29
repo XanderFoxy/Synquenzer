@@ -353,8 +353,10 @@
   // ---------- Katalog (seit 29.11.): große Listen wie Diskografien oder Auftritte ----------
   // Suche + mehrere Filtergruppen (zählen mit), Sortierung, stückweise Anzeige, Aufklappen mit Details und Links,
   // optional Ansicht „Karte“ (eigene SVG-Karte, Punkte je Ort). Links zum Kaufen/Video/Songtext werden erst hier aus
-  // Interpret + Titel gebaut (Suchlinks) – das spart viele Kilobyte Daten.
+  // Interpret + Titel gebaut (Suchlinks; der Kauf-Knopf sucht per kaufen.js die Kaufseite) – das spart viele Kilobyte Daten.
   var KAT = {}, KAT_SCHRITT = 40;
+  // Album-Einträge (Kaufseite des ganzen Albums); „Albumtitel“ = Lied auf einem Album
+  var ALBUM_ART = /^(Studio|Remix|Live|Solo|Video)?album(?![a-zäöü])|^(Kompilation|Box|Soundtrack|EP\b|Remix-\/Kompilationsalbum)/i;
   function zahlDe(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
   function katSuchtext(e) {
     if (e._s == null) {
@@ -415,12 +417,16 @@
     if (e.d && e.d.length) h += '<dl>' + e.d.map(function (z) {
       return '<dt>' + esc(z[0]) + '</dt><dd>' + (Array.isArray(z[1]) ? '<ul>' + z[1].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : esc(z[1])) + '</dd>';
     }).join('') + '</dl>';
-    var L = [], q = encodeURIComponent(e.s || [e.i, e.t].filter(Boolean).join(' ')), lk = e.lk || '';
-    if (lk.indexOf('k') >= 0 && su.k) L.push([su.kt || 'Kaufen & hören', su.k + q, 'tasche']);
+    var L = [], q = encodeURIComponent(e.s || [e.i, e.t].filter(Boolean).join(' ')), lk = e.lk || '', kauf = '';
+    // Kauf-Knopf (kaufen.js): sucht die Kaufseite im Store und öffnet sie direkt; ohne kaufen.js bleibt der Suchlink
+    if (lk.indexOf('k') >= 0 && su.k) {
+      if (window.FsKaufen) kauf = window.FsKaufen.knopfHtml({ t: e.t, i: e.i, s: e.s, al: e.al, j: e.j, album: ALBUM_ART.test(e.a || '') }, sym('tasche'));
+      else L.push([su.kt || 'Im Store kaufen', su.k + q, 'tasche']);
+    }
     if (e.v) L.push(['Offizielles Video', e.v, 'play']); else if (lk.indexOf('v') >= 0 && su.v) L.push(['Video suchen', su.v + q, 'play']);
     if (lk.indexOf('t') >= 0 && su.t) L.push([su.tt || 'Songtext (lizenziert)', su.t + q, 'notiz']);
     (e.l || []).forEach(function (x) { L.push([x[0], x[1], /^#/.test(x[1]) ? 'weiter' : 'extern']); });
-    if (L.length) h += '<div class="links kz-links">' + L.map(function (x) {
+    if (L.length || kauf) h += '<div class="links kz-links">' + kauf + L.map(function (x) {
       var intern = /^#/.test(x[1]);
       return '<a href="' + esc(x[1]) + '"' + (intern ? '' : ' target="_blank" rel="noopener noreferrer"') + '>' + sym(x[2]) + '<span>' + esc(x[0]) + '</span></a>';
     }).join('') + '</div>';
@@ -432,7 +438,7 @@
     var offen = an == null ? kn.getAttribute('aria-expanded') !== 'true' : an;
     kn.setAttribute('aria-expanded', String(offen));
     var m = $('.kz-mehr', li);
-    if (offen && !m) li.insertAdjacentHTML('beforeend', katDetail(st, e));
+    if (offen && !m) { li.insertAdjacentHTML('beforeend', katDetail(st, e)); if (window.FsKaufen) window.FsKaufen.vorbereiten(li); }
     else if (!offen && m) m.parentNode.removeChild(m);
     li.classList.toggle('offen', offen);
   }
@@ -938,6 +944,7 @@
     var b = e.target.closest('[data-act]');
     if (!b) return;
     var act = b.dataset.act;
+    if (act === 'kauf') { if (window.FsKaufen) window.FsKaufen.klick(b, e); return; }
     if (/^k(z|f|sort|mehr|reset|ortweg|ort|zoom|ansicht)$/.test(act)) { katKlick(b, act); return; }
     if (act === 'auf') {
       var k = b.closest('.karte'); var offen = k.classList.toggle('offen');

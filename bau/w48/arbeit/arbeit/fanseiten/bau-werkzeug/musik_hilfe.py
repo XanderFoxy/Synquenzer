@@ -3,7 +3,7 @@ import re
 
 MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
 # Suchlinks: werden im Browser aus „Interpret Titel“ gebaut (kern.js, Block „katalog“). Linktexte ohne Markennamen.
-SUCH = {'k': 'https://music.apple.com/de/search?term=', 'kt': 'Original kaufen & hören',
+SUCH = {'k': 'https://music.apple.com/de/search?term=', 'kt': 'Im Store kaufen',
         'v': 'https://www.youtube.com/results?search_query=',
         't': 'https://www.musixmatch.com/search?query=', 'tt': 'Songtext (lizenzierte Seite)'}
 SORTIERUNG = [['zeit', 'Älteste zuerst'], ['neu', 'Neueste zuerst'], ['chart', 'Beste Charts'], ['abc', 'A–Z']]

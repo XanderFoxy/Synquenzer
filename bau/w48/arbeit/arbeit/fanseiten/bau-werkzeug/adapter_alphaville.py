@@ -185,7 +185,7 @@ def baue(a, info):
                         f=['p:gold', 'a:single'] + jahrzehnt(x['jahr']) + chart_tags(x.get('chart_de')),
                         d=zeilen(('Hinweis', x.get('hinweis')), ('Charts DE', charts_text(x.get('chart_de')))), v=yt(x), lk='kvt', s=such, q=Q(x['quellen'])))
     B.block('katalog', titel='Alle Veröffentlichungen', intro='Singles, Alben, jeder Albumtitel mit Musik- und Text-Autoren, offizielle Remixe – dazu Marian Gold solo. '
-            'Antippen zeigt alle Angaben und die Links: Original kaufen, Video, Songtext.', platzhalter='Lied, Album oder Jahr suchen', wort='Einträge', wort1='Eintrag',
+            'Antippen zeigt alle Angaben und die Knöpfe: Im Store kaufen, Video, Songtext.', platzhalter='Lied, Album oder Jahr suchen', wort='Einträge', wort1='Eintrag',
             gruppen=[{'k': 'p', 't': 'Projekt', 'w': [['av', 'Alphaville'], ['gold', 'Marian Gold solo']]},
                      {'k': 'a', 't': 'Art', 'w': [['single', 'Singles'], ['promo', 'Promo- & Remix-Singles'], ['album', 'Studioalben'], ['titel', 'Albumtitel'],
                                                   ['live', 'Live & Video'], ['kompi', 'Best-of & Boxen'], ['remix', 'Offizielle Remixe']]},
@@ -261,7 +261,7 @@ def baue(a, info):
         'Nur offizielle Veröffentlichungen und Remixe – keine Fan-Remixe, keine KI-Versionen, keine Bootlegs.',
         'Keine Songtexte: Der Songtext-Knopf führt zur Suche bei einem Anbieter mit Lizenz der Musikverlage.',
         '„Offizielles Video“ nur, wenn Wikipedia das Musikvideo verlinkt; sonst ein Suchlink.',
-        'Alle Kauf-, Video- und Songtext-Knöpfe sind Suchlinks, keine Partner- oder Werbelinks. Niemand verdient an einem Klick.',
+        'Der Knopf „Im Store kaufen“ sucht den Titel über die öffentliche Suche des Stores und öffnet direkt die Kaufseite; Video- und Songtext-Knöpfe sind Suchlinks. Keine Partner- oder Werbelinks, niemand verdient an einem Klick.',
         'Angaben aus Fan-Archiven sind als „nicht offiziell“ markiert.'], stil='haken')
     B.text('Die Karte der Konzerte ist selbst gezeichnet aus den gemeinfreien Natural-Earth-Daten; die Lage der Orte stammt aus den Wikipedia-Artikeln der Städte.',
            titel='Zur Karte', ton='hinweis', q=['https://www.naturalearthdata.com/'])

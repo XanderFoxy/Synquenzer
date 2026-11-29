@@ -52,6 +52,14 @@ export function polaritaet(g, gem) {
   return { wert: g.polaritaet, sicherheit: g.polaritaet_sicherheit, abweichung: null, hohl };
 }
 
+// Polarität gilt erst als frei, wenn das Gerät selbst gemessen/abgelesen wurde
+// UND das Kabel seine Polarität vom Hersteller ausdrücklich angibt (sonst: Kabel messen).
+const PM = (x) => x === 'mitte_plus' || x === 'mitte_minus';
+export function polFrei(pol, o) {
+  return pol.sicherheit === 'gemessen' && PM(pol.wert) && !!o && PM(o.polaritaet) && o.polaritaet === pol.wert && o.polaritaet_sicherheit === 'sicher';
+}
+export const MESS_HINWEIS = 'Polarität vor dem ersten Einstecken messen';
+
 export function watt(g) {
   if (zahl(g.leistung_w) != null) return { w: g.leistung_w, art: 'angabe' };
   if (zahl(g.spannung_v) != null && zahl(g.strom_a) != null) return { w: Math.round(g.spannung_v * g.strom_a * 10) / 10, art: 'netzteil' };
@@ -88,7 +96,7 @@ const typFinden = (typen, art, v, pol) => typen.find((t) => t.art === art && t.v
 // Welches Kabel / welcher Adapter? Ergebnis: Titel, Erklärung, passende Typen (mit Suchbegriff), Stufe
 export function kabel(g, pol, typen) {
   const w = weg(g); const a = ampere(g);
-  const r = { weg: w, titel: '', text: '', typen: [], stufe: stufenText(w), messen: false, schluessel: null };
+  const r = { weg: w, titel: '', text: '', typen: [], stufe: stufenText(w), messen: false, pruefen: false, schluessel: null };
   const P = POL[pol.wert] || 'Polarität offen';
   if (w.weg === 'usb5') {
     r.titel = 'USB-Kabel an Powerbank oder USB-Ladegerät';
@@ -102,21 +110,23 @@ export function kabel(g, pol, typen) {
   } else if (w.weg === 'pd') {
     if (w.v === 15) r.typen = [typFinden(typen, 'pd_trigger', 15)].filter(Boolean);
     else if (pol.wert === 'mitte_plus' || pol.wert === 'mitte_minus') r.typen = [typFinden(typen, 'pd_trigger', w.v, pol.wert)].filter(Boolean);
-    else { r.typen = typen.filter((t) => t.art === 'pd_trigger' && t.v === w.v); r.messen = true; }
-    r.titel = `PD-Trigger ${fmt(w.v)} V, ${r.messen ? 'Polarität erst messen' : P}`;
-    r.text = `USB-C-Ladegerät oder Powerbank mit fester ${fmt(w.v)}-V-Stufe${a ? ` und mindestens ${fmt(a, 2)} A` : ''}. Der Trigger wandelt nichts um – fehlt die Stufe, kommt kein Strom.`;
+    else { r.typen = typen.filter((t) => t.art === 'pd_trigger' && t.v === w.v); r.messen = pol.hohl; }
+    r.pruefen = pol.sicherheit !== 'gemessen';
+    r.titel = `PD-Trigger ${fmt(w.v)} V, ${r.messen ? 'Polarität erst messen' : P + (r.pruefen ? ' – vorher messen' : ' (gemessen)')}`;
+    r.text = `USB-C-Ladegerät oder Powerbank mit fester ${fmt(w.v)}-V-Stufe${a ? ` und mindestens ${fmt(a, 2)} A` : ''}. Der Trigger wandelt nichts um – fehlt die Stufe, kommt kein Strom.${r.messen ? '' : ` Kabel gibt es mit beiden Polaritäten: das neue Kabel vor dem ersten Einstecken messen (Polaritäts-Check)${pol.sicherheit === 'wahrscheinlich' ? ', und am Gerät ablesen – die Angabe stammt nur von Händlern' : ''}.`}`;
     r.schluessel = `pd${w.v}${r.messen ? '?' : pol.wert}`;
   } else if (w.weg === 'stepup') {
     const t = (pol.wert === 'mitte_plus' || pol.wert === 'mitte_minus') ? typFinden(typen, 'step_up_usb_a', w.v, pol.wert) : null;
     r.messen = !(pol.wert === 'mitte_plus' || pol.wert === 'mitte_minus');
-    r.titel = `Step-up USB-A 5 V → ${fmt(w.v)} V, ${r.messen ? 'Polarität erst messen' : P}`;
-    r.text = `Kleiner Verbrauch: Ein Step-up-Kabel an einem USB-A-Port mit 1,5–2 A genügt.${a ? ` Gerät braucht ca. ${fmt(a, 2)} A.` : ''} Alternative: PD-Trigger ${fmt(w.v)} V mit gleicher Polarität.`;
+    r.pruefen = pol.sicherheit !== 'gemessen';
+    r.titel = `Step-up USB-A 5 V → ${fmt(w.v)} V, ${r.messen ? 'Polarität erst messen' : P + (r.pruefen ? ' – vorher messen' : ' (gemessen)')}`;
+    r.text = `Kleiner Verbrauch: Ein Step-up-Kabel an einem USB-A-Port mit 1,5–2 A genügt.${a ? ` Gerät braucht ca. ${fmt(a, 2)} A.` : ''} Alternative: PD-Trigger ${fmt(w.v)} V mit gleicher Polarität.${r.messen ? '' : ' Das neue Kabel vor dem ersten Einstecken messen (Polaritäts-Check).'}`;
     r.typen = t ? [t] : typen.filter((x) => x.art === 'step_up_usb_a' && x.v === w.v && (r.messen || x.pol === pol.wert));
     r.schluessel = `su${w.v}${r.messen ? '?' : pol.wert}`;
   } else if (w.weg === 'unklar') {
     r.titel = 'Erst Spannung ablesen';
     r.text = 'Spannung oder Polarität sind nicht belegt. Typenschild oder Original-Netzteil ablesen, dann passend wählen.';
-    r.messen = true; r.schluessel = 'unklar';
+    r.messen = true; r.pruefen = true; r.schluessel = 'unklar';
   } else {
     r.titel = 'Kein USB-Weg';
     r.text = g.polaritaet === 'intern'
@@ -136,12 +146,14 @@ export function suchbegriff(t) {
 export function warnungen(g, pol) {
   const w = [];
   if (pol.sicherheit === 'gemessen') {
-    w.push({ stufe: 'gut', text: `Selbst gemessen: ${POL[pol.wert]}.` });
+    w.push({ stufe: 'gut', text: `Selbst gemessen: ${POL[pol.wert]}. Jedes neue Kabel genauso messen, bevor es ins Gerät kommt.` });
     if (pol.abweichung) w.push({ stufe: 'rot', text: `Deine Messung weicht von den Daten ab (${POL[pol.abweichung]}). Noch einmal messen und am Original-Netzteil gegenprüfen.` });
   } else if (pol.hohl && (pol.wert == null || pol.sicherheit === 'unsicher')) {
     w.push({ stufe: 'rot', text: 'Polarität nicht belegt – vor dem ersten Einstecken messen. Falsch herum kann das Gerät kaputtgehen.' });
   } else if (pol.hohl && pol.sicherheit === 'wahrscheinlich') {
-    w.push({ stufe: 'gelb', text: 'Polarität nur von Händlern belegt, nicht vom Hersteller – einmal nachmessen.' });
+    w.push({ stufe: 'gelb', text: 'Polarität nur von Händlern belegt, nicht vom Hersteller – vor dem ersten Einstecken am Gerät ablesen und das Kabel messen.' });
+  } else if (pol.hohl && pol.sicherheit === 'sicher') {
+    w.push({ stufe: 'info', text: 'Polarität vom Hersteller belegt. Das Kabel trotzdem vor dem ersten Einstecken messen – Kabel gibt es mit beiden Polaritäten.' });
   }
   if (g.polaritaet === 'intern') w.push({ stufe: 'rot', text: 'Netzteil im Gerät: nicht per USB versorgbar.' });
   else if (g.usb_versorgbar === 'nein') w.push({ stufe: 'gelb', text: 'Nicht per USB versorgbar.' });
@@ -173,7 +185,18 @@ function steckerMass(s) {
 // Passt Produkt p zu Gerät g? Erst die geprüften Listen, sonst nachrechnen.
 export function pruefe(p, g, pol) {
   const zu = p.passt_zu.find((x) => x.geraet === g.id);
-  if (zu) return { stufe: /messen|nur wenn|prüfen|kaum Reserve|knapp/i.test(zu.bedingung) ? 'bedingt' : 'passt', text: zu.bedingung, quelle: 'geprüft' };
+  const o0 = p.ausgang || {};
+  const polAbh = pol.hohl && (p.art === 'pd_trigger' || p.art === 'step_up_usb_a' || p.art === 'netzteil');
+  if (zu) {
+    if (polAbh && pol.sicherheit === 'gemessen' && PM(o0.polaritaet) && o0.polaritaet !== pol.wert) {
+      return { stufe: 'nein', text: `falsche Polarität laut deiner Messung (Gerät ${POL[pol.wert]}, Kabel ${POL[o0.polaritaet]}) – Schaden möglich`, quelle: 'geprüft + Messung' };
+    }
+    let stufe = /messen|nur wenn|prüfen|kaum Reserve|knapp/i.test(zu.bedingung) ? 'bedingt' : 'passt';
+    let text = zu.bedingung;
+    if (polAbh && !polFrei(pol, o0)) { stufe = 'bedingt'; if (!/messen/i.test(text)) text += ' · ' + MESS_HINWEIS; }
+    if (p.art === 'adapter' && !/Sitz/.test(text)) { stufe = 'bedingt'; text += ' · Sitz an der Buchse prüfen'; }
+    return { stufe, text, quelle: 'geprüft' };
+  }
   const nein = p.passt_nicht.find((x) => x.geraet === g.id);
   if (nein) return { stufe: 'nein', text: nein.grund, quelle: 'geprüft' };
   const r = (stufe, text) => ({ stufe, text, quelle: 'berechnet' });
@@ -198,7 +221,7 @@ export function pruefe(p, g, pol) {
       return r('nein', `anderer Stecker (Gerät ${sm} mm, Kabel ${pm} mm)`);
     }
     const offen = [];
-    if (!(gp === 'mitte_plus' || gp === 'mitte_minus') || !(pp === 'mitte_plus' || pp === 'mitte_minus') || o.polaritaet_sicherheit === 'unsicher' || pol.sicherheit === 'unsicher') offen.push('Polarität erst messen');
+    if (!polFrei(pol, o)) offen.push(PM(gp) && PM(pp) ? MESS_HINWEIS : 'Polarität erst messen');
     if (ga != null && o.strom_a != null && o.strom_a < ga * 1.2) offen.push('kaum Ampere-Reserve');
     if (ga == null) offen.push('Gerätestrom nicht belegt');
     if (!sm) offen.push('Steckermaß am Gerät prüfen');
@@ -256,7 +279,7 @@ export function portKann(p, b) {
   if (p.typ === 'AC') return b.weg === 'pd' || b.weg === 'stepup' || b.weg === 'usb5' || b.weg === 'ac' ? { text: 'Original-Netzteil an 230 V', ac: true } : null;
   if (b.weg === 'ac' || b.weg === 'unklar') return null;
   if (p.typ === 'KFZ') {
-    if (b.weg === 'pd' && !b.direkt && Math.abs(b.v - 12) < 0.05) return { text: 'Kfz-Stecker → Hohlstecker, 12 V', hinweis: p.stufen[0] && p.stufen[0].v !== 12 ? `${fmt(p.stufen[0].v)} V – Toleranz im Handbuch prüfen` : null };
+    if (b.weg === 'pd' && !b.direkt && Math.abs(b.v - 12) < 0.05) return { text: 'Kfz-Stecker → Hohlstecker, 12 V', hinweis: (p.stufen[0] && p.stufen[0].v !== 12 ? `${fmt(p.stufen[0].v)} V – Toleranz im Handbuch prüfen; ` : '') + 'Polarität des Kabels erst messen' };
     return null;
   }
   if (b.weg === 'pd') {

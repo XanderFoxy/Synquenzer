@@ -6,3 +6,5 @@
   hi = Taktstrich nach Wellenende; vx1rRound Runde voll lang (Stille hinter Aufnahme)
 - Tests: Vorlage adv4990b/g/{lib,test494,adv1,adv2}.cjs -> s4991/t/
 - [ ] apply.py + Bausteine in s4991/
+- [x] s4991/apply.py + b_vtq.js gebaut -> s4991/neu.html (md5 6be6b939..., zweimal gleich), chk.py: 39 Blöcke node --check ok, MS 2000 1x, live-Zeile 1x
+- [ ] Tests s4991/t/ (Server Port 8812, srv/neu + srv/basis)

@@ -14,3 +14,5 @@
   adapter_bohlen.py (Und Alphaville?, Zur Alphaville-Fanseite; _AUS.add('/produktionen/alphaville_marian_gold')), baue.py KEINE_GESCHWISTER.
   Hinweis: frueher wurde "Staubelsbad" gesucht (recherche-bohlen/bohlen-auftritte.json kandidaten_staubelsbad) - Daten NICHT angefasst.
 - Naechster Schritt: kern/kaufen.js schreiben + in baue.py/kern.js einbinden.
+- [5] kern/kaufen.js geschrieben (node --check ok). Naechster Schritt: Einbau kern.js (katDetail/katAuf/Klick), baue.py (kaufen.js vor kern.js in app.js), CSS .kauf
+- [6] Patch angewendet: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/fanseiten/_patch-kaufen.py (kern.js katDetail/katAuf/Klick, kern.css .kauf, baue.py app.js=kaufen.js+kern.js, musik_hilfe kt). Texte in adapter_*/themen bohlen+alphaville auf 'Im Store kaufen' angepasst. Naechster Schritt: Bau + Test.

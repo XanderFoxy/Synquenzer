@@ -85,7 +85,8 @@ def baue(F, thema, alle_themen):
     vars_ = ''.join('--%s:%s;' % (k, v) for k, v in T['farben'].items())
     css = ':root{%scolor-scheme:%s}\n' % (vars_, T['color_scheme']) + open(os.path.join(F, 'kern', 'kern.css')).read() + '\n' + T.get('extra_css', '') + '\n'
     open(os.path.join(out, 'stil.css'), 'w').write(css)
-    shutil.copy(os.path.join(F, 'kern', 'kern.js'), os.path.join(out, 'app.js'))
+    # app.js = kaufen.js (Kauf-Knopf, eigenständig) + kern.js – eine Datei, eine Anfrage
+    open(os.path.join(out, 'app.js'), 'w').write(open(os.path.join(F, 'kern', 'kaufen.js')).read() + '\n' + open(os.path.join(F, 'kern', 'kern.js')).read())
     extra = []  # eigene Dateien des Themas (z. B. freie Schrift + Lizenz)
     for ziel, quelle in sorted(T.get('dateien', {}).items()):
         os.makedirs(os.path.dirname(os.path.join(out, ziel)) or out, exist_ok=True)

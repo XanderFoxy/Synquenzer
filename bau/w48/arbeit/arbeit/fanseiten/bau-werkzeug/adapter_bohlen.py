@@ -245,7 +245,7 @@ def baue(r, info):
                             lk='kv' if art_key == 'album' else 'kvt', s=(interpret.replace(' feat. ', ' ').replace(' & ', ' ') + ' ' + x['titel']),
                             q=S.q([DISKO])))
     B.block('katalog', titel='Alle Veröffentlichungen', intro='Singles, Alben, jeder Albumtitel, Best-of, Remixe und Videos – nur Offizielles. '
-            'Antippen zeigt Autoren, Produzenten, Charts und die Links: Original kaufen, Video, Songtext.',
+            'Antippen zeigt Autoren, Produzenten, Charts und die Knöpfe: Im Store kaufen, Video, Songtext.',
             platzhalter='Lied, Album oder Jahr suchen', wort='Einträge', wort1='Eintrag',
             gruppen=[{'k': 'p', 't': 'Projekt', 'w': [[k, v] for k, v in PROJEKT.items()]}, {'k': 'a', 't': 'Art', 'w': ART},
                      {'k': 'j', 't': 'Jahrzehnt', 'w': JAHRZEHNTE[:-1] + [['2020', '2020er']]}, {'k': 'h', 't': 'Charts', 'w': CHARTS}],
@@ -412,7 +412,7 @@ def baue(r, info):
         'Keine Songtexte: Der Songtext-Knopf führt zur Suche bei einem Anbieter mit Lizenz der Musikverlage.',
         '„Offizielles Video“ nur, wenn Wikipedia das Musikvideo verlinkt; sonst ein Suchlink.',
         'Höchster Platz in Deutschland laut den Wikipedia-Diskografien der Bands; ohne Angabe = nicht in den Charts oder nicht belegt.',
-        'Alle Kauf-, Video- und Songtext-Knöpfe sind Suchlinks, keine Partner- oder Werbelinks. Niemand verdient an einem Klick.'], stil='haken')
+        'Der Knopf „Im Store kaufen“ sucht den Titel über die öffentliche Suche des Stores und öffnet direkt die Kaufseite; Video- und Songtext-Knöpfe sind Suchlinks. Keine Partner- oder Werbelinks, niemand verdient an einem Klick.'], stil='haken')
     B.block('punkte', titel='Wie die Auftritte recherchiert wurden', punkte=au['methode'])
     B.block('punkte', titel='Offene Punkte', punkte=au['offene_punkte'], ton='unsicher')
     wn = ld['meta']['weiterfuehrend_nicht_geprueft']

@@ -1,109 +1,274 @@
 {
-"land": "Nigeria", "iso2": "NG",
-"referenz": {
- "name_des_gerichts": "Jollof-Reis",
- "schon_vorhanden": true,
- "warum": "Die Wikipedia-Liste der Nationalgerichte nennt für Nigeria mehrere: Tuwon shinkafa, Jollof-Reis, Pounded yam mit Egusi-Suppe (und Instant-Nudeln). Jollof-Reis ist das im In- und Ausland bekannteste und gilt als Festtagsessen schlechthin. Streit: Der Name geht auf das Jolof-Reich im heutigen Senegal zurück, und Ghana beansprucht den ‚besten‘ Jollof (‚Jollof wars‘).",
- "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Jollof rice – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jollof_rice"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [{"gericht": "Jollof-Reis", "grund": "Nicht weltberühmt nach dem einheitlichen Maßstab: In Westafrika und in den Diaspora-Gemeinden Großbritanniens und der USA sehr bekannt (Welt-Jollof-Tag), außerhalb westafrikanischer Lokale aber kaum erhältlich – daher bewusst false."}],
-"neue_gerichte": [
-{
- "name": "Gewürzte Rindfleischspieße vom Grill",
- "original": "Suya (auch tsire)",
- "kurz": "Hauchdünne Rindfleischscheiben, dick mit Yaji – einer scharfen Gewürzmischung aus gemahlenen Erdnüssen, Chili und Ingwer – eingerieben und über Holzkohle gegrillt; dazu rohe Zwiebeln und Tomaten.",
- "herkunft": "Suya ist laut Wikipedia ein traditionelles Grillfleisch der Hausa im Norden Nigerias und heute in ganz Westafrika und der Diaspora beliebt. Das Fleisch – Rind, Lamm, Ziege oder Huhn – wird dünn geschnitten und in Yaji mariniert, einer Gewürzmischung aus getrockneten Chilis, Ingwer, Zwiebel und gemahlenem Erdnusskuchen (Kuli-kuli). Eine feste Rezeptur für Yaji gibt es nicht. Suya ist vor allem ein abendliches Straßenessen.",
- "urrezept": "Dünne Fleischscheiben werden auf Holzspieße gesteckt, mit Yaji und Öl eingerieben und über Holzkohle gegrillt. Zum Servieren schneidet man das Fleisch vom Spieß, bestreut es mit weiterem Yaji und gibt rohe Zwiebel- und Tomatenscheiben dazu, im Norden auch Masa (Reisküchlein).",
- "heute": "Abends an den Ständen der ‚Mai Suya‘ (Suya-Griller), in Papier eingewickelt; auch in Bars und als Vorspeise in Restaurants.",
- "echt_tipps": ["Fleisch angefroren in 3–4 mm dünne Scheiben schneiden", "Yaji selbst mischen: geröstete Erdnüsse fein mahlen und Fett ausdrücken, mit Chili, Ingwer, Zwiebelpulver, Paprika und Salz mischen", "Spieße vor dem Grillen mit Öl beträufeln", "Mit extra Yaji, roher Zwiebel und Tomate servieren"],
- "bv": [],
- "z": ["700|g|Rinderhüfte oder Flanksteak", "120|g|geröstete ungesalzene Erdnüsse", "2|TL|Cayennepfeffer oder Chilipulver", "1|TL|Ingwerpulver", "1|TL|Zwiebelpulver", "1|TL|Knoblauchpulver", "1|TL|Paprikapulver", "1|TL|Salz", "1|Stk|Brühwürfel, zerbröselt", "3|EL|Erdnussöl", "1|Stk|rote Zwiebel", "2|Stk|Tomaten", "8|Stk|Holzspieße"],
- "portionen": 4,
- "schritte": ["Holzspieße 30 Minuten wässern. Fleisch 30 Minuten anfrieren lassen und gegen die Faser in sehr dünne Scheiben schneiden.", "Erdnüsse im Mixer fein mahlen, auf Küchenpapier ausdrücken, um etwas Öl zu entfernen, und mit Cayenne, Ingwer, Zwiebel-, Knoblauch- und Paprikapulver, Salz und Brühwürfel zu Yaji mischen.", "Fleischscheiben wellenförmig auf die Spieße stecken, mit Öl bepinseln und rundum dick mit Yaji einreiben; 30 Minuten ziehen lassen. Etwas Yaji zurückbehalten.", "Über heißer Holzkohle oder im Backofengrill je Seite 4–5 Minuten grillen, bis das Fleisch gar und leicht gebräunt ist.", "Fleisch vom Spieß streifen, mit restlichem Yaji bestreuen und mit Zwiebelringen und Tomatenscheiben servieren."],
- "zeit_min": 70, "schwierigkeit": "mittel",
- "q": ["Suya – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Suya", "Nigerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nigerian_cuisine"],
- "wb": false, "wbg": "In Westafrika und der Diaspora bekannt, außerhalb westafrikanischer Lokale aber kaum erhältlich."
-},
-{
- "name": "Ziegenfleisch-Pfeffersuppe",
- "original": "Goat meat pepper soup",
- "kurz": "Eine dünne, sehr würzige Brühe mit Ziegenfleisch, Chili, Kalebassen-Muskat und dem Basilikum-Kraut Scent leaf – heiß gegessen, gern abends und bei Erkältung.",
- "herkunft": "Pfeffersuppe (pepper soup) wird laut Wikipedia in Nigeria und Kamerun gegessen und aus verschiedenen Fleischsorten oder Fisch mit Chili, Salz, Scent leaf (afrikanisches Basilikum) und Kalebassen-Muskat gekocht. Trotz des Namens schmeckt sie nicht nur scharf, sondern nussig, leicht bitter und blumig. Manche Westafrikaner schreiben ihr heilende Wirkung zu. In Äquatorialguinea heißt die verwandte Fischsuppe Pepesup (siehe dort).",
- "urrezept": "Ziegenfleisch wird mit Zwiebeln, Salz und Brühe weich gekocht; dann kommen die gemahlene Pfeffersuppen-Gewürzmischung (u. a. Kalebassen-Muskat, Alligatorpfeffer), Chili und zum Schluss Scent leaf dazu.",
- "heute": "In Bars und Lokalen als Abendessen, zu Hause bei Erkältung; auch mit Wels (catfish pepper soup) oder Huhn. Fertige Pfeffersuppen-Gewürzmischung gibt es in Afrika-Läden.",
- "echt_tipps": ["Ziegenfleisch mit Knochen und etwas Fett nehmen", "Fertige ‚pepper soup spice‘ spart die Suche nach Einzelgewürzen", "Ersatz für Scent leaf: frisches Thai-Basilikum mit etwas Minze", "Die Suppe soll dünn bleiben – nicht binden"],
- "bv": [],
- "z": ["1|kg|Ziegenfleisch mit Knochen, in Stücken", "1|Stk|Zwiebel", "1.5|TL|Salz", "1.5|l|Wasser", "2|EL|Pfeffersuppen-Gewürzmischung (pepper soup spice)", "1|Stk|Kalebassen-Muskat (ehuru), geröstet und gemahlen, nach Belieben", "2|Stk|scharfe Chilischoten (Scotch Bonnet)", "1|Stk|Brühwürfel", "1|Handvoll|Scent leaf oder Thai-Basilikum"],
- "portionen": 4,
- "schritte": ["Fleisch waschen, mit gehackter Zwiebel, Salz und 200 ml Wasser in einen Topf geben und 10 Minuten im eigenen Saft dünsten.", "Restliches Wasser angießen und zugedeckt 60–75 Minuten köcheln, bis das Fleisch weich ist; abschäumen.", "Gewürzmischung, Kalebassen-Muskat, zerstoßene Chilis und Brühwürfel einrühren und 10 Minuten weiterköcheln.", "Scent leaf grob zupfen, zugeben und 2 Minuten ziehen lassen.", "Abschmecken und heiß in Schalen servieren."],
- "zeit_min": 100, "schwierigkeit": "leicht",
- "q": ["Peppersoup – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peppersoup", "Nigerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nigerian_cuisine"],
- "wb": false, "wbg": "Außerhalb Westafrikas kaum bekannt."
-},
-{
- "name": "Frittierte Bohnenbällchen",
- "original": "Àkàrà (Yoruba)",
- "kurz": "Geschälte Augenbohnen, mit Zwiebel und Chili zu einem luftigen Teig geschlagen und in Löffeln goldbraun frittiert – das Frühstück mit Maisbrei (Pap/Ogi) oder Brot.",
- "herkunft": "Akara stammt laut Wikipedia aus dem Yorubaland, das Teile Nigerias, Benins und Togos umfasst, und ist in ganz Westafrika, in der Karibik und in Brasilien verbreitet. Versklavte Yoruba brachten es nach Brasilien, wo daraus das Acarajé von Bahia wurde. In Nigeria isst man Akara morgens mit Ogi (Maisbrei) oder in Weißbrot.",
- "urrezept": "Augenbohnen werden eingeweicht, von den Häuten befreit und mit Zwiebel und Chili fein gemahlen. Der Teig wird kräftig aufgeschlagen, gesalzen und löffelweise in heißem Öl – früher oft Palmöl – ausgebacken.",
- "heute": "An Straßenständen frisch aus dem Topf; zu Hause mit fertigem Bohnenmehl.",
- "echt_tipps": ["Häute vollständig entfernen – sonst werden die Bällchen grau und fest", "Möglichst wenig Wasser beim Mahlen, der Teig muss dick sein", "Teig kräftig aufschlagen, bis er luftig ist, und erst kurz vor dem Ausbacken salzen", "Öl auf 175 °C – zu kalt saugen sie sich voll"],
- "bv": [],
- "z": ["300|g|getrocknete Augenbohnen", "1|Stk|Zwiebel", "1|Stk|scharfe Chilischote (Scotch Bonnet)", "1|TL|Salz", "80|ml|Wasser", "750|ml|Öl zum Ausbacken"],
- "portionen": 4,
- "schritte": ["Bohnen 1–2 Stunden einweichen, dann zwischen den Händen kräftig reiben, bis sich die Häute lösen; Häute mit Wasser abschwemmen, bis die Bohnen weiß sind.", "Bohnen mit Zwiebel, Chili und wenig Wasser im Mixer zu einem sehr feinen, dicken Teig mahlen.", "Teig mit einem Schneebesen oder Holzlöffel 3–5 Minuten kräftig aufschlagen, bis er heller und luftig ist; salzen.", "Öl auf 175 °C erhitzen und den Teig esslöffelweise hineingeben.", "Unter Wenden 4–5 Minuten goldbraun backen, abtropfen lassen und warm servieren."],
- "zeit_min": 45, "schwierigkeit": "mittel",
- "q": ["Akara – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Akara"],
- "wb": false, "wbg": "Unter dem Namen Akara fast nur in Westafrika und der Diaspora bekannt; die brasilianische Form Acarajé ist ein eigenes Gericht."
-},
-{
- "name": "Yoruba-Blattgemüse-Eintopf",
- "original": "Ẹ̀fọ́ riro",
- "kurz": "Blattgemüse, in einer roten Paprika-Chili-Sauce mit Palmöl, Fleisch, Räucherfisch und Krebsmehl geschmort – dicker Gemüse-‚Soup‘ der Yoruba, gegessen mit Pounded yam oder Eba.",
- "herkunft": "Efo riro ist laut Wikipedia ein Gemüse-Eintopf der Yoruba im Südwesten Nigerias. Klassisch kommen Celosia (ṣọkọ̀ yòkòtò) und Amaranth (ẹ̀fọ́ tẹ̀tẹ̀) hinein; heute oft Spinat. Grundlage ist eine Paste aus roten Paprikaschoten, Chili und Zwiebeln, die in Palmöl gebraten wird. Efo riro wird zu Hause und bei Feiern serviert und mit ‚Swallow‘ wie Iyan (Pounded yam), Eba oder Amala gegessen.",
- "urrezept": "Paprika, Chili und Zwiebeln werden grob püriert und in Palmöl eingekocht; dann kommen Fleisch, Räucherfisch, Krebsmehl und fermentierte Johannisbrotkerne (iru) dazu, zum Schluss das fein geschnittene Blattgemüse.",
- "heute": "Mit Spinat, Rind, Kutteln, Räucherfisch und Stockfisch; in Restaurants im ganzen Land und in der Diaspora.",
- "echt_tipps": ["Spinat vorher blanchieren und gut ausdrücken, sonst wird der Eintopf wässrig", "Paprikapaste so lange in Palmöl braten, bis sie nicht mehr sauer schmeckt", "Iru (fermentierte Johannisbrotkerne) gibt den typischen Geschmack – sparsam dosieren", "Gemüse nur 3–5 Minuten mitgaren"],
- "bv": [],
- "z": ["600|g|Blattspinat (oder Amaranth)", "3|Stk|rote Paprikaschoten", "2|Stk|scharfe Chilischoten (Scotch Bonnet)", "2|Stk|Zwiebeln", "100|ml|rotes Palmöl", "500|g|Rindfleisch, vorgekocht, in Stücken", "150|g|Räucherfisch", "2|EL|Krebsmehl (gemahlene Trockengarnelen)", "1|TL|Iru (fermentierte Johannisbrotkerne), nach Belieben", "1|Stk|Brühwürfel", "0.5|TL|Salz"],
- "portionen": 4,
- "schritte": ["Spinat waschen, grob schneiden, 1 Minute blanchieren, kalt abschrecken und kräftig ausdrücken.", "Paprika, Chilis und eine Zwiebel grob pürieren und in einem Topf 10 Minuten einkochen, bis die Flüssigkeit verdampft ist.", "Palmöl erhitzen, die zweite gehackte Zwiebel und Iru darin 3 Minuten braten, dann die Paprikapaste zugeben und 10 Minuten unter Rühren braten.", "Fleisch, zerpflückten Räucherfisch, Krebsmehl und Brühwürfel einrühren und 5 Minuten köcheln.", "Spinat unterheben, salzen und 3–5 Minuten mitgaren.", "Mit Pounded yam, Eba oder Reis servieren."],
- "zeit_min": 50, "schwierigkeit": "mittel",
- "q": ["Efo riro – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Efo_riro"],
- "wb": false, "wbg": "Außerhalb Nigerias und der Diaspora kaum bekannt."
-},
-{
- "name": "Ausgebackene Hefeteigbällchen (Puff-puff)",
- "original": "Puff-puff",
- "kurz": "Kleine, runde, fluffige Bällchen aus süßem Hefeteig, goldbraun frittiert – der Snack auf jeder nigerianischen Party.",
- "herkunft": "Puff-puff ist laut Wikipedia ein traditioneller Snack aus frittiertem Teig, der in ganz West- und Zentralafrika gegessen wird; der Name ‚Puff-puff‘ stammt aus Nigeria. In anderen Ländern heißt er Bofrot (Ghana), Mikate (Kongo), Beignet (Senegal, Kamerun) oder Vetkoek (südliches Afrika). Der Teig besteht aus Mehl, Hefe, Zucker, Salz, Wasser und manchmal Butter und Ei; gewürzt wird nach Geschmack, etwa mit Muskat, Zimt oder Vanille.",
- "urrezept": "Ein weicher, fast flüssiger Hefeteig aus Weizenmehl, Zucker, Salz und Wasser geht auf; mit der Hand werden kleine Portionen durch die Faust gedrückt und in heißes Öl gestreift.",
- "heute": "Auf Feiern als ‚small chops‘ zusammen mit Samosas und Frühlingsrollen; als Straßensnack in Tüten. Manche wälzen sie in Zucker.",
- "echt_tipps": ["Teig weicher als Brotteig – er soll vom Löffel reißen", "Mindestens 1 Stunde gehen lassen", "Mit der Faust portionieren, dann werden sie rund", "Öl 170 °C, sonst bleiben sie innen roh"],
- "bv": [],
- "z": ["400|g|Weizenmehl", "7|g|Trockenhefe", "100|g|Zucker", "0.5|TL|Salz", "0.5|TL|Muskat", "330|ml|lauwarmes Wasser", "1|l|Öl zum Ausbacken"],
- "portionen": 6,
- "schritte": ["Mehl, Hefe, Zucker, Salz und Muskat mischen.", "Wasser zugeben und mit der Hand oder einem Holzlöffel 3–5 Minuten zu einem glatten, sehr weichen Teig schlagen.", "Abgedeckt an einem warmen Ort 60–90 Minuten gehen lassen, bis er Blasen wirft und sich verdoppelt hat.", "Öl auf 170 °C erhitzen. Mit nasser Hand Teig greifen, durch die Faust drücken und kleine Bällchen ins Öl streifen.", "Unter Wenden 3–4 Minuten goldbraun ausbacken, abtropfen lassen und warm servieren."],
- "zeit_min": 110, "schwierigkeit": "leicht",
- "q": ["Puff-puff – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Puff-puff"],
- "wb": false, "wbg": "Ähnliches Ausbackgebäck gibt es weltweit, unter dem Namen Puff-puff aber fast nur in West- und Zentralafrika."
-},
-{
- "name": "Klebriger Reisbrei mit Baobab-Blatt-Suppe",
- "original": "Tuwon shinkafa da miyan kuka (Hausa)",
- "kurz": "Weicher, klebriger Reis, zu glatten Kugeln geformt, dazu eine dunkelgrüne, leicht schleimige Suppe aus getrockneten Baobab-Blättern und Okra mit Fleisch – das Alltagsessen des Nordens.",
- "herkunft": "Tuwon shinkafa ist laut Wikipedia ein ‚Swallow‘ aus weichem Reis aus Niger und dem Norden Nigerias; es steht auch in der Wikipedia-Liste der Nationalgerichte Nigerias. Gegessen wird es mit Suppen wie Miyan kuka, die laut Artikel ‚Nigerian cuisine‘ bei den Hausa sehr verbreitet ist und aus gemahlenen Baobab-Blättern und getrockneter Okra gekocht wird. Der Baobab wächst in den trockenen Savannen Afrikas und gilt dort als Lebensbaum.",
- "urrezept": "Weicher Rundkornreis wird mit reichlich Wasser so lange gekocht, bis er zerfällt, und dann mit einem Holzlöffel zu einem glatten Brei geschlagen und zu Kugeln geformt. Für die Suppe wird Fleisch mit Zwiebeln, Chili und Gewürzen gekocht, dann werden Baobab-Blattpulver und Okrapulver eingerührt.",
- "heute": "Täglich im Norden, oft mit Miyan taushe (Kürbis-Spinat-Eintopf) als Alternative; Baobab-Blattpulver (kuka) gibt es in Afrika-Läden.",
- "echt_tipps": ["Weichen Rundkorn- oder Milchreis nehmen, keinen Basmati", "Reis sehr weich kochen und kräftig schlagen, bis er glatt und klebrig ist", "Kuka-Pulver langsam einrühren, sonst klumpt es", "Fermentierte Johannisbrotkerne (daddawa) gehören in die Suppe"],
- "bv": [],
- "z": ["400|g|Rundkornreis", "1.2|l|Wasser (für den Reis)", "500|g|Rind- oder Ziegenfleisch, in Stücken", "1|Stk|Zwiebel", "1|TL|Salz", "1|l|Wasser (für die Suppe)", "2|EL|Erdnuss- oder Palmöl", "2|Stk|scharfe Chilischoten", "1|TL|Daddawa (fermentierte Johannisbrotkerne), nach Belieben", "1|Stk|Brühwürfel", "4|EL|Baobab-Blattpulver (kuka)", "1|EL|Okrapulver (getrocknete Okra), nach Belieben", "2|EL|Krebsmehl (gemahlene Trockengarnelen)"],
- "portionen": 4,
- "schritte": ["Fleisch mit gehackter Zwiebel, Salz und 1 l Wasser 45 Minuten köcheln.", "Reis waschen und mit 1,2 l Wasser aufkochen; zugedeckt bei kleiner Hitze 30–35 Minuten kochen, bis er sehr weich ist und das Wasser aufgenommen hat.", "Reis mit einem kräftigen Holzlöffel im Topf schlagen und zerdrücken, bis ein glatter, klebriger Brei entsteht; mit einer nassen Schale zu Kugeln formen und in Folie warm halten.", "In die Fleischbrühe Öl, zerstoßene Chilis, Daddawa, Brühwürfel und Krebsmehl geben und 5 Minuten köcheln.", "Kuka- und Okrapulver mit einem Schneebesen langsam einrühren und 5 Minuten unter Rühren weiterköcheln, bis die Suppe leicht dicklich ist.", "Tuwo-Kugeln mit der Suppe servieren."],
- "zeit_min": 70, "schwierigkeit": "mittel",
- "q": ["Tuwon shinkafa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tuwon_shinkafa", "Nigerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nigerian_cuisine", "Adansonia digitata (Baobab) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Adansonia_digitata"],
- "wb": false, "wbg": "Außerhalb Nordnigerias und Nigers kaum bekannt."
-}
-]
+ "land": "Nigeria",
+ "iso2": "NG",
+ "referenz": {
+  "name_des_gerichts": "Jollof-Reis",
+  "schon_vorhanden": true,
+  "warum": "Die Wikipedia-Liste der Nationalgerichte nennt für Nigeria mehrere: Tuwon shinkafa, Jollof-Reis, Pounded yam mit Egusi-Suppe (und Instant-Nudeln). Jollof-Reis ist das im In- und Ausland bekannteste und gilt als Festtagsessen schlechthin. Streit: Der Name geht auf das Jolof-Reich im heutigen Senegal zurück, und Ghana beansprucht den ‚besten‘ Jollof (‚Jollof wars‘). Nach dem einheitlichen Maßstab nicht ‚weltberühmt‘: in Westafrika und der Diaspora sehr bekannt, außerhalb westafrikanischer Lokale aber kaum erhältlich.",
+  "q": [
+   "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish",
+   "Jollof rice – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jollof_rice"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Gewürzte Rindfleischspieße vom Grill",
+   "original": "Suya (auch tsire)",
+   "kurz": "Hauchdünne Rindfleischscheiben, dick mit Yaji – einer scharfen Gewürzmischung aus gemahlenen Erdnüssen, Chili und Ingwer – eingerieben und über Holzkohle gegrillt; dazu rohe Zwiebeln und Tomaten.",
+   "herkunft": "Suya ist laut Wikipedia ein traditionelles Grillfleisch der Hausa im Norden Nigerias und heute in ganz Westafrika und der Diaspora beliebt. Das Fleisch – Rind, Lamm, Ziege oder Huhn – wird dünn geschnitten und in Yaji mariniert, einer Gewürzmischung aus getrockneten Chilis, Ingwer, Zwiebel und gemahlenem Erdnusskuchen (Kuli-kuli). Eine feste Rezeptur für Yaji gibt es nicht. Suya ist vor allem ein abendliches Straßenessen.",
+   "urrezept": "Dünne Fleischscheiben werden auf Holzspieße gesteckt, mit Yaji und Öl eingerieben und über Holzkohle gegrillt. Zum Servieren schneidet man das Fleisch vom Spieß, bestreut es mit weiterem Yaji und gibt rohe Zwiebel- und Tomatenscheiben dazu, im Norden auch Masa (Reisküchlein).",
+   "heute": "Abends an den Ständen der ‚Mai Suya‘ (Suya-Griller), in Papier eingewickelt; auch in Bars und als Vorspeise in Restaurants.",
+   "echt_tipps": [
+    "Fleisch angefroren in 3–4 mm dünne Scheiben schneiden",
+    "Yaji selbst mischen: geröstete Erdnüsse fein mahlen und Fett ausdrücken, mit Chili, Ingwer, Zwiebelpulver, Paprika und Salz mischen",
+    "Spieße vor dem Grillen mit Öl beträufeln",
+    "Mit extra Yaji, roher Zwiebel und Tomate servieren"
+   ],
+   "bv": [],
+   "z": [
+    "700|g|Rinderhüfte oder Flanksteak",
+    "120|g|geröstete ungesalzene Erdnüsse",
+    "2|TL|Cayennepfeffer oder Chilipulver",
+    "1|TL|Ingwerpulver",
+    "1|TL|Zwiebelpulver",
+    "1|TL|Knoblauchpulver",
+    "1|TL|Paprikapulver",
+    "1|TL|Salz",
+    "1|Stk|Brühwürfel, zerbröselt",
+    "3|EL|Erdnussöl",
+    "1|Stk|rote Zwiebel",
+    "2|Stk|Tomaten",
+    "8|Stk|Holzspieße"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Holzspieße 30 Minuten wässern. Fleisch 30 Minuten anfrieren lassen und gegen die Faser in sehr dünne Scheiben schneiden.",
+    "Erdnüsse im Mixer fein mahlen, auf Küchenpapier ausdrücken, um etwas Öl zu entfernen, und mit Cayenne, Ingwer, Zwiebel-, Knoblauch- und Paprikapulver, Salz und Brühwürfel zu Yaji mischen.",
+    "Fleischscheiben wellenförmig auf die Spieße stecken, mit Öl bepinseln und rundum dick mit Yaji einreiben; 30 Minuten ziehen lassen. Etwas Yaji zurückbehalten.",
+    "Über heißer Holzkohle oder im Backofengrill je Seite 4–5 Minuten grillen, bis das Fleisch gar und leicht gebräunt ist.",
+    "Fleisch vom Spieß streifen, mit restlichem Yaji bestreuen und mit Zwiebelringen und Tomatenscheiben servieren."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Suya – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Suya",
+    "Nigerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nigerian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "In Westafrika und der Diaspora bekannt, außerhalb westafrikanischer Lokale aber kaum erhältlich."
+  },
+  {
+   "name": "Ziegenfleisch-Pfeffersuppe",
+   "original": "Goat meat pepper soup",
+   "kurz": "Eine dünne, sehr würzige Brühe mit Ziegenfleisch, Chili, Kalebassen-Muskat und dem Basilikum-Kraut Scent leaf – heiß gegessen, gern abends und bei Erkältung.",
+   "herkunft": "Pfeffersuppe (pepper soup) wird laut Wikipedia in Nigeria und Kamerun gegessen und aus verschiedenen Fleischsorten oder Fisch mit Chili, Salz, Scent leaf (afrikanisches Basilikum) und Kalebassen-Muskat gekocht. Trotz des Namens schmeckt sie nicht nur scharf, sondern nussig, leicht bitter und blumig. Manche Westafrikaner schreiben ihr heilende Wirkung zu. In Äquatorialguinea heißt die verwandte Fischsuppe Pepesup (siehe dort).",
+   "urrezept": "Ziegenfleisch wird mit Zwiebeln, Salz und Brühe weich gekocht; dann kommen die gemahlene Pfeffersuppen-Gewürzmischung (u. a. Kalebassen-Muskat, Alligatorpfeffer), Chili und zum Schluss Scent leaf dazu.",
+   "heute": "In Bars und Lokalen als Abendessen, zu Hause bei Erkältung; auch mit Wels (catfish pepper soup) oder Huhn. Fertige Pfeffersuppen-Gewürzmischung gibt es in Afrika-Läden.",
+   "echt_tipps": [
+    "Ziegenfleisch mit Knochen und etwas Fett nehmen",
+    "Fertige ‚pepper soup spice‘ spart die Suche nach Einzelgewürzen",
+    "Ersatz für Scent leaf: frisches Thai-Basilikum mit etwas Minze",
+    "Die Suppe soll dünn bleiben – nicht binden"
+   ],
+   "bv": [],
+   "z": [
+    "1|kg|Ziegenfleisch mit Knochen, in Stücken",
+    "1|Stk|Zwiebel",
+    "1.5|TL|Salz",
+    "1.5|l|Wasser",
+    "2|EL|Pfeffersuppen-Gewürzmischung (pepper soup spice)",
+    "1|Stk|Kalebassen-Muskat (ehuru), geröstet und gemahlen, nach Belieben",
+    "2|Stk|scharfe Chilischoten (Scotch Bonnet)",
+    "1|Stk|Brühwürfel",
+    "1|Handvoll|Scent leaf oder Thai-Basilikum"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Fleisch waschen, mit gehackter Zwiebel, Salz und 200 ml Wasser in einen Topf geben und 10 Minuten im eigenen Saft dünsten.",
+    "Restliches Wasser angießen und zugedeckt 60–75 Minuten köcheln, bis das Fleisch weich ist; abschäumen.",
+    "Gewürzmischung, Kalebassen-Muskat, zerstoßene Chilis und Brühwürfel einrühren und 10 Minuten weiterköcheln.",
+    "Scent leaf grob zupfen, zugeben und 2 Minuten ziehen lassen.",
+    "Abschmecken und heiß in Schalen servieren."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Peppersoup – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peppersoup",
+    "Nigerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nigerian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Westafrikas kaum bekannt."
+  },
+  {
+   "name": "Frittierte Bohnenbällchen",
+   "original": "Àkàrà (Yoruba)",
+   "kurz": "Geschälte Augenbohnen, mit Zwiebel und Chili zu einem luftigen Teig geschlagen und in Löffeln goldbraun frittiert – das Frühstück mit Maisbrei (Pap/Ogi) oder Brot.",
+   "herkunft": "Akara stammt laut Wikipedia aus dem Yorubaland, das Teile Nigerias, Benins und Togos umfasst, und ist in ganz Westafrika, in der Karibik und in Brasilien verbreitet. Versklavte Yoruba brachten es nach Brasilien, wo daraus das Acarajé von Bahia wurde. In Nigeria isst man Akara morgens mit Ogi (Maisbrei) oder in Weißbrot.",
+   "urrezept": "Augenbohnen werden eingeweicht, von den Häuten befreit und mit Zwiebel und Chili fein gemahlen. Der Teig wird kräftig aufgeschlagen, gesalzen und löffelweise in heißem Öl – früher oft Palmöl – ausgebacken.",
+   "heute": "An Straßenständen frisch aus dem Topf; zu Hause mit fertigem Bohnenmehl.",
+   "echt_tipps": [
+    "Häute vollständig entfernen – sonst werden die Bällchen grau und fest",
+    "Möglichst wenig Wasser beim Mahlen, der Teig muss dick sein",
+    "Teig kräftig aufschlagen, bis er luftig ist, und erst kurz vor dem Ausbacken salzen",
+    "Öl auf 175 °C – zu kalt saugen sie sich voll"
+   ],
+   "bv": [],
+   "z": [
+    "300|g|getrocknete Augenbohnen",
+    "1|Stk|Zwiebel",
+    "1|Stk|scharfe Chilischote (Scotch Bonnet)",
+    "1|TL|Salz",
+    "80|ml|Wasser",
+    "750|ml|Öl zum Ausbacken"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Bohnen 1–2 Stunden einweichen, dann zwischen den Händen kräftig reiben, bis sich die Häute lösen; Häute mit Wasser abschwemmen, bis die Bohnen weiß sind.",
+    "Bohnen mit Zwiebel, Chili und wenig Wasser im Mixer zu einem sehr feinen, dicken Teig mahlen.",
+    "Teig mit einem Schneebesen oder Holzlöffel 3–5 Minuten kräftig aufschlagen, bis er heller und luftig ist; salzen.",
+    "Öl auf 175 °C erhitzen und den Teig esslöffelweise hineingeben.",
+    "Unter Wenden 4–5 Minuten goldbraun backen, abtropfen lassen und warm servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Akara – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Akara"
+   ],
+   "wb": false,
+   "wbg": "Unter dem Namen Akara fast nur in Westafrika und der Diaspora bekannt; die brasilianische Form Acarajé ist ein eigenes Gericht."
+  },
+  {
+   "name": "Yoruba-Blattgemüse-Eintopf",
+   "original": "Ẹ̀fọ́ riro",
+   "kurz": "Blattgemüse, in einer roten Paprika-Chili-Sauce mit Palmöl, Fleisch, Räucherfisch und Krebsmehl geschmort – dicker Gemüse-‚Soup‘ der Yoruba, gegessen mit Pounded yam oder Eba.",
+   "herkunft": "Efo riro ist laut Wikipedia ein Gemüse-Eintopf der Yoruba im Südwesten Nigerias. Klassisch kommen Celosia (ṣọkọ̀ yòkòtò) und Amaranth (ẹ̀fọ́ tẹ̀tẹ̀) hinein; heute oft Spinat. Grundlage ist eine Paste aus roten Paprikaschoten, Chili und Zwiebeln, die in Palmöl gebraten wird. Efo riro wird zu Hause und bei Feiern serviert und mit ‚Swallow‘ wie Iyan (Pounded yam), Eba oder Amala gegessen.",
+   "urrezept": "Paprika, Chili und Zwiebeln werden grob püriert und in Palmöl eingekocht; dann kommen Fleisch, Räucherfisch, Krebsmehl und fermentierte Johannisbrotkerne (iru) dazu, zum Schluss das fein geschnittene Blattgemüse.",
+   "heute": "Mit Spinat, Rind, Kutteln, Räucherfisch und Stockfisch; in Restaurants im ganzen Land und in der Diaspora.",
+   "echt_tipps": [
+    "Spinat vorher blanchieren und gut ausdrücken, sonst wird der Eintopf wässrig",
+    "Paprikapaste so lange in Palmöl braten, bis sie nicht mehr sauer schmeckt",
+    "Iru (fermentierte Johannisbrotkerne) gibt den typischen Geschmack – sparsam dosieren",
+    "Gemüse nur 3–5 Minuten mitgaren"
+   ],
+   "bv": [],
+   "z": [
+    "600|g|Blattspinat (oder Amaranth)",
+    "3|Stk|rote Paprikaschoten",
+    "2|Stk|scharfe Chilischoten (Scotch Bonnet)",
+    "2|Stk|Zwiebeln",
+    "100|ml|rotes Palmöl",
+    "500|g|Rindfleisch, vorgekocht, in Stücken",
+    "150|g|Räucherfisch",
+    "2|EL|Krebsmehl (gemahlene Trockengarnelen)",
+    "1|TL|Iru (fermentierte Johannisbrotkerne), nach Belieben",
+    "1|Stk|Brühwürfel",
+    "0.5|TL|Salz"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Spinat waschen, grob schneiden, 1 Minute blanchieren, kalt abschrecken und kräftig ausdrücken.",
+    "Paprika, Chilis und eine Zwiebel grob pürieren und in einem Topf 10 Minuten einkochen, bis die Flüssigkeit verdampft ist.",
+    "Palmöl erhitzen, die zweite gehackte Zwiebel und Iru darin 3 Minuten braten, dann die Paprikapaste zugeben und 10 Minuten unter Rühren braten.",
+    "Fleisch, zerpflückten Räucherfisch, Krebsmehl und Brühwürfel einrühren und 5 Minuten köcheln.",
+    "Spinat unterheben, salzen und 3–5 Minuten mitgaren.",
+    "Mit Pounded yam, Eba oder Reis servieren."
+   ],
+   "zeit_min": 50,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Efo riro – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Efo_riro"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Nigerias und der Diaspora kaum bekannt."
+  },
+  {
+   "name": "Ausgebackene Hefeteigbällchen (Puff-puff)",
+   "original": "Puff-puff",
+   "kurz": "Kleine, runde, fluffige Bällchen aus süßem Hefeteig, goldbraun frittiert – der Snack auf jeder nigerianischen Party.",
+   "herkunft": "Puff-puff ist laut Wikipedia ein traditioneller Snack aus frittiertem Teig, der in ganz West- und Zentralafrika gegessen wird; der Name ‚Puff-puff‘ stammt aus Nigeria. In anderen Ländern heißt er Bofrot (Ghana), Mikate (Kongo), Beignet (Senegal, Kamerun) oder Vetkoek (südliches Afrika). Der Teig besteht aus Mehl, Hefe, Zucker, Salz, Wasser und manchmal Butter und Ei; gewürzt wird nach Geschmack, etwa mit Muskat, Zimt oder Vanille.",
+   "urrezept": "Ein weicher, fast flüssiger Hefeteig aus Weizenmehl, Zucker, Salz und Wasser geht auf; mit der Hand werden kleine Portionen durch die Faust gedrückt und in heißes Öl gestreift.",
+   "heute": "Auf Feiern als ‚small chops‘ zusammen mit Samosas und Frühlingsrollen; als Straßensnack in Tüten. Manche wälzen sie in Zucker.",
+   "echt_tipps": [
+    "Teig weicher als Brotteig – er soll vom Löffel reißen",
+    "Mindestens 1 Stunde gehen lassen",
+    "Mit der Faust portionieren, dann werden sie rund",
+    "Öl 170 °C, sonst bleiben sie innen roh"
+   ],
+   "bv": [],
+   "z": [
+    "400|g|Weizenmehl",
+    "7|g|Trockenhefe",
+    "100|g|Zucker",
+    "0.5|TL|Salz",
+    "0.5|TL|Muskat",
+    "330|ml|lauwarmes Wasser",
+    "1|l|Öl zum Ausbacken"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Mehl, Hefe, Zucker, Salz und Muskat mischen.",
+    "Wasser zugeben und mit der Hand oder einem Holzlöffel 3–5 Minuten zu einem glatten, sehr weichen Teig schlagen.",
+    "Abgedeckt an einem warmen Ort 60–90 Minuten gehen lassen, bis er Blasen wirft und sich verdoppelt hat.",
+    "Öl auf 170 °C erhitzen. Mit nasser Hand Teig greifen, durch die Faust drücken und kleine Bällchen ins Öl streifen.",
+    "Unter Wenden 3–4 Minuten goldbraun ausbacken, abtropfen lassen und warm servieren."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Puff-puff – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Puff-puff"
+   ],
+   "wb": false,
+   "wbg": "Ähnliches Ausbackgebäck gibt es weltweit, unter dem Namen Puff-puff aber fast nur in West- und Zentralafrika."
+  },
+  {
+   "name": "Klebriger Reisbrei mit Baobab-Blatt-Suppe",
+   "original": "Tuwon shinkafa da miyan kuka (Hausa)",
+   "kurz": "Weicher, klebriger Reis, zu glatten Kugeln geformt, dazu eine dunkelgrüne, leicht schleimige Suppe aus getrockneten Baobab-Blättern und Okra mit Fleisch – das Alltagsessen des Nordens.",
+   "herkunft": "Tuwon shinkafa ist laut Wikipedia ein ‚Swallow‘ aus weichem Reis aus Niger und dem Norden Nigerias; es steht auch in der Wikipedia-Liste der Nationalgerichte Nigerias. Gegessen wird es mit Suppen wie Miyan kuka, die laut Artikel ‚Nigerian cuisine‘ bei den Hausa sehr verbreitet ist und aus gemahlenen Baobab-Blättern und getrockneter Okra gekocht wird. Der Baobab wächst in den trockenen Savannen Afrikas und gilt dort als Lebensbaum.",
+   "urrezept": "Weicher Rundkornreis wird mit reichlich Wasser so lange gekocht, bis er zerfällt, und dann mit einem Holzlöffel zu einem glatten Brei geschlagen und zu Kugeln geformt. Für die Suppe wird Fleisch mit Zwiebeln, Chili und Gewürzen gekocht, dann werden Baobab-Blattpulver und Okrapulver eingerührt.",
+   "heute": "Täglich im Norden, oft mit Miyan taushe (Kürbis-Spinat-Eintopf) als Alternative; Baobab-Blattpulver (kuka) gibt es in Afrika-Läden.",
+   "echt_tipps": [
+    "Weichen Rundkorn- oder Milchreis nehmen, keinen Basmati",
+    "Reis sehr weich kochen und kräftig schlagen, bis er glatt und klebrig ist",
+    "Kuka-Pulver langsam einrühren, sonst klumpt es",
+    "Fermentierte Johannisbrotkerne (daddawa) gehören in die Suppe"
+   ],
+   "bv": [],
+   "z": [
+    "400|g|Rundkornreis",
+    "1.2|l|Wasser (für den Reis)",
+    "500|g|Rind- oder Ziegenfleisch, in Stücken",
+    "1|Stk|Zwiebel",
+    "1|TL|Salz",
+    "1|l|Wasser (für die Suppe)",
+    "2|EL|Erdnuss- oder Palmöl",
+    "2|Stk|scharfe Chilischoten",
+    "1|TL|Daddawa (fermentierte Johannisbrotkerne), nach Belieben",
+    "1|Stk|Brühwürfel",
+    "4|EL|Baobab-Blattpulver (kuka)",
+    "1|EL|Okrapulver (getrocknete Okra), nach Belieben",
+    "2|EL|Krebsmehl (gemahlene Trockengarnelen)"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Fleisch mit gehackter Zwiebel, Salz und 1 l Wasser 45 Minuten köcheln.",
+    "Reis waschen und mit 1,2 l Wasser aufkochen; zugedeckt bei kleiner Hitze 30–35 Minuten kochen, bis er sehr weich ist und das Wasser aufgenommen hat.",
+    "Reis mit einem kräftigen Holzlöffel im Topf schlagen und zerdrücken, bis ein glatter, klebriger Brei entsteht; mit einer nassen Schale zu Kugeln formen und in Folie warm halten.",
+    "In die Fleischbrühe Öl, zerstoßene Chilis, Daddawa, Brühwürfel und Krebsmehl geben und 5 Minuten köcheln.",
+    "Kuka- und Okrapulver mit einem Schneebesen langsam einrühren und 5 Minuten unter Rühren weiterköcheln, bis die Suppe leicht dicklich ist.",
+    "Tuwo-Kugeln mit der Suppe servieren."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Tuwon shinkafa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tuwon_shinkafa",
+    "Nigerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nigerian_cuisine",
+    "Adansonia digitata (Baobab) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Adansonia_digitata"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Nordnigerias und Nigers kaum bekannt."
+  }
+ ]
 }

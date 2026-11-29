@@ -267,6 +267,7 @@
     if (ev.length) h += '<h4>Erstveröffentlichung</h4><p>' + ev.join(' · ') + (d.alb ? '<br>Ursprüngliches Album: „' + esc(d.alb.t) + '“' + (d.alb.j ? ' (' + d.alb.j + ')' : '') : '') + '</p>';
     if (d.nt && d.nt.length) h += d.nt.map(function (n) { return '<p class="hinweis-klein">' + esc(n) + '</p>'; }).join('');
     if (d.c && d.c.length) h += '<h4>Charts</h4><ul class="chart-liste">' + d.c.map(chartZeile).join('') + '</ul>';
+    h += mehrEntdecken(d, jz);
     if (d.aus) h += '<h4>Warum in der Liste</h4><p>' + esc(d.aus) + '</p>';
     h += '<h4>Video</h4><p class="hinweis-klein">' + (d.v && d.v.o
       ? 'Offizielles Musikvideo: Der Link stammt aus der Quelle und wurde nicht abgerufen.'
@@ -286,10 +287,22 @@
     return h;
   }
 
+  // Verweise von der Liedkarte: Steckbrief, Stil, Woche auf Platz 1, Jahrbuch
+  function mehrEntdecken(d, jz) {
+    var l = [];
+    (d.ki || []).forEach(function (k) { l.push('<a class="knopf" href="#/k/' + esc(k[0]) + '">' + icon('person') + '<span>Steckbrief<small>' + esc(k[1]) + '</small></span></a>'); });
+    (d.st || []).forEach(function (x) { l.push('<a class="knopf" href="#/stil/' + esc(x[0]) + '">' + icon('baum') + '<span>Stil<small>' + esc(x[1]) + '</small></span></a>'); });
+    var de1 = (d.c || []).filter(function (e) { return e.l === 'DE' && /^\d{4}-\d{2}-\d{2}$/.test(e.ab || ''); })[0];
+    if (de1) l.push('<a class="knopf" href="#/kalender?d=' + de1.ab + '">' + icon('kalender') + '<span>Woche auf Platz 1<small>ab ' + datum(de1.ab) + '</small></span></a>');
+    var j = jahrIn(d, jz);
+    if (j >= 1950) l.push('<a class="knopf" href="#/jahr/' + j + '">' + icon('buch') + '<span>Jahrbuch<small>' + j + '</small></span></a>');
+    return l.length ? '<h4>Mehr entdecken</h4><div class="verweise">' + l.join('') + '</div>' : '';
+  }
+
   /* ---------- Gemeinsame Teile ---------- */
-  function leiste(titel, zurueck) {
+  function leiste(titel, zurueck, klug) {
     return '<header class="leiste"><div class="wrap leiste-in">' +
-      '<a class="rund" href="' + zurueck + '" aria-label="Zurück">' + icon('zurueck') + '</a>' +
+      '<a class="rund" href="' + zurueck + '" aria-label="Zurück"' + (klug ? ' data-zurueck="1"' : '') + '>' + icon('zurueck') + '</a>' +
       '<div class="titelzeile kopf-schrift">' + titel + '</div>' +
       '<a class="rund" href="#/" data-suchsprung="1" aria-label="Suche über alle Jahrzehnte">' + icon('suche') + '</a>' +
       '<a class="rund" href="#/merk" aria-label="Merkliste">' + icon('korb') + '<span class="zahl" data-merkzahl></span></a>' +
@@ -329,7 +342,7 @@
       '<button type="button" class="leeren" data-leeren="1" aria-label="Suche leeren"' + (q ? '' : ' hidden') + '>' + icon('zu') + '</button></label></header>' +
       '<div id="such-filter" class="filter" hidden></div>' +
       '<section class="wrap" id="such-erg" hidden></section>' +
-      '<section class="wrap" id="start-inhalt">' + weg() + '<div class="kacheln">';
+      '<section class="wrap" id="start-inhalt">' + entdecken() + weg() + '<div class="kacheln">';
     JZ.forEach(function (jz) {
       var i = INFO[jz];
       var m = META && META.jahrzehnte[jz];
@@ -350,9 +363,21 @@
       try { history.replaceState(null, '', inp.value ? '#/?q=' + encodeURIComponent(inp.value) : '#/'); } catch (e) { /* egal */ }
       planeSuche();
     });
-    inp.addEventListener('focus', function () { ladeIndex().catch(function () {}); }, { once: true });
+    inp.addEventListener('focus', function () { ladeIndex().catch(function () {}); ladeRegister().catch(function () {}); }, { once: true });
     inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') inp.blur(); });
     if (q) planeSuche();
+  }
+  function entdecken() {
+    var k = META && META.extra && META.extra.kuenstler;
+    var E = [
+      ['kalender', '#/kalender', 'Nummer eins an deinem Tag', 'Datum wählen – wer war vorn?', 'e-kal'],
+      ['buch', '#/jahrbuch', 'Jahrbuch', 'Ein Kapitel je Jahr', 'e-buch'],
+      ['baum', '#/stile', 'Stil-Stammbaum', 'Von Blues bis Techno', 'e-baum'],
+      ['person', '#/kuenstler', 'Künstler A–Z', k ? k + ' Steckbriefe' : 'Steckbriefe', 'e-person']
+    ];
+    return '<nav class="entdecken" aria-label="Entdecken">' + E.map(function (e) {
+      return '<a class="e-kachel ' + e[4] + '" href="' + e[1] + '"><span class="e-icon">' + icon(e[0]) + '</span><span class="e-txt"><b>' + e[2] + '</b><small>' + e[3] + '</small></span></a>';
+    }).join('') + '<a class="e-zeile" href="#/charts">' + icon('info') + '<span>Chartgeschichte kurz erklärt: seit wann, wer zählt, warum wöchentlich</span>' + icon('pfeil') + '</a></nav>';
   }
   var suchTimer = 0;
   function planeSuche() { clearTimeout(suchTimer); suchTimer = setTimeout(zeichneSuche, 70); }
@@ -385,10 +410,11 @@
     ['DE', 'UK', 'US'].forEach(function (l) { f += chip('sland', l, l, SUCH.land === l); });
     f += '<span class="chip-trenner"></span><button type="button" class="chip schalter" data-f="sorig" aria-pressed="' + SUCH.orig + '"><span class="knubbel"></span>Nur Originale</button></div>';
     fl.innerHTML = f;
-    var h = '<div class="ergebnis-zeile"><span>' + (alle.length ? alle.length + (alle.length === 1 ? ' Treffer' : ' Treffer') : 'Kein Treffer') + (SUCH.orig ? ' · ohne Coverversionen' : '') + '</span>' +
+    var gruppen = suchGruppen(toks);
+    var h = gruppen + '<div class="ergebnis-zeile"><span>' + (alle.length ? alle.length + (alle.length === 1 ? ' Lied' : ' Lieder') : 'Kein Lied gefunden') + (SUCH.orig ? ' · ohne Coverversionen' : '') + '</span>' +
       ((SUCH.jz || SUCH.land || SUCH.orig) ? '<button type="button" data-f="sreset">Filter zurücksetzen</button>' : '') + '</div>';
     if (!alle.length) {
-      h += '<div class="leer"><b>Nichts gefunden</b>Andere Schreibweise versuchen – oder nur einen Teil des Titels oder Namens eingeben.</div>';
+      if (!gruppen) h += '<div class="leer"><b>Nichts gefunden</b>Andere Schreibweise versuchen – oder nur einen Teil des Titels oder Namens eingeben.</div>';
     } else {
       h += '<div class="treffer">';
       alle.slice(0, SUCH.max).forEach(function (p) { h += trefferHtml(p[1], toks); });
@@ -396,6 +422,43 @@
       if (alle.length > SUCH.max) h += '<button type="button" class="zweit-knopf mehr-treffer" data-f="smehr">Weitere ' + Math.min(60, alle.length - SUCH.max) + ' zeigen</button>';
     }
     erg.innerHTML = h;
+  }
+  // Interpreten und Stile in der Suche (Register wird beim ersten Suchen nachgeladen)
+  var regAngefragt = false;
+  function suchGruppen(toks) {
+    if (!REG) {
+      if (!regAngefragt) {
+        regAngefragt = true;
+        ladeRegister().then(function () { if (SUCH.q && document.getElementById('such-erg')) zeichneSuche(); }).catch(function () { regAngefragt = false; });
+      }
+      return '';
+    }
+    var t0 = ' ' + toks[0];
+    function passt(x) { for (var i = 0; i < toks.length; i++) { if (x.h.indexOf(toks[i]) < 0) return false; } return true; }
+    var ks = REG.k.filter(passt).map(function (x) { return [x.h.indexOf(t0) === 0 || (' ' + x.s).indexOf(t0) === 0 ? 0 : 1, x]; });
+    ks.sort(function (a, b) { return a[0] - b[0] || b[1].z - a[1].z || a[1].n.localeCompare(b[1].n); });
+    var ss = REG.s.filter(passt);
+    if (!ks.length && !ss.length) return '';
+    var ART = { s: 'Solo', b: 'Band', p: 'Projekt' };
+    var h = '<div class="such-gruppen">';
+    if (ks.length) {
+      h += '<h3 class="such-titel">' + icon('person') + 'Interpreten <small>' + ks.length + '</small></h3><div class="treffer">';
+      ks.slice(0, 6).forEach(function (p) {
+        var x = p[1];
+        h += '<a class="treffer-z" href="#/k/' + x.id + '"><span class="farbe f' + Math.max(1960, Math.min(2020, jzVon(x.j || 1960))) + '"></span><span><b>' + markiere(x.n, toks) + '</b><span>' +
+          esc([ART[x.art], x.j ? 'erster Hit ' + x.j : '', x.z ? x.z + (x.z === 1 ? ' Lied' : ' Lieder') + ' im Archiv' : ''].filter(Boolean).join(' · ')) + '</span></span><span class="rechts"><strong>Steckbrief</strong></span></a>';
+      });
+      h += '</div>';
+      if (ks.length > 6) h += '<a class="zweit-knopf such-mehr" href="#/kuenstler?q=' + encodeURIComponent(SUCH.q) + '">Alle ' + ks.length + ' Interpreten</a>';
+    }
+    if (ss.length) {
+      h += '<h3 class="such-titel">' + icon('baum') + 'Stile <small>' + ss.length + '</small></h3><div class="treffer">';
+      ss.slice(0, 4).forEach(function (x) {
+        h += '<a class="treffer-z" href="#/stil/' + x.id + '"><span class="farbe f-stil"></span><span><b>' + markiere(x.n, toks) + '</b><span>Stil · entstanden um ' + x.j + '</span></span><span class="rechts"><strong>Stammbaum</strong></span></a>';
+      });
+      h += '</div>';
+    }
+    return h + '<h3 class="such-titel">' + icon('platte') + 'Lieder</h3></div>';
   }
   function markiere(text, toks) {
     var t = esc(text);
@@ -665,9 +728,16 @@
   var aktuelleBasis = null;
   function zeigeBasis(pfad, such) {
     var m;
-    if ((m = pfad.match(/^\/jz\/(\d{4})$/)) && INFO[+m[1]]) { aktuelleBasis = pfad; zeigeJz(+m[1]); }
+    if ((m = pfad.match(/^\/jz\/(\d{4})$/)) && INFO[+m[1]]) {
+      aktuelleBasis = pfad;
+      var vj = 0;
+      try { vj = +(new URLSearchParams(such || '').get('jahr') || 0); } catch (e) { vj = 0; }
+      if (vj && jzVon(vj) === +m[1]) { FILTER[+m[1]] = FILTER[+m[1]] || { jahr: 0, land: '', orig: false }; FILTER[+m[1]].jahr = vj; }
+      zeigeJz(+m[1]);
+    }
     else if (pfad === '/merk') { aktuelleBasis = pfad; zeigeMerk(); }
     else if (pfad === '/info') { aktuelleBasis = pfad; zeigeInfo(); }
+    else if (EXT_PFAD.test(pfad)) { aktuelleBasis = pfad; zeigeExt(pfad, such); }
     else { aktuelleBasis = '/'; zeigeStart(such); }
     window.scrollTo(0, 0);
   }
@@ -692,7 +762,10 @@
       return;
     }
     schliesseSheet();
-    if (pfad === aktuelleBasis) return; // Sheet geschlossen – Ansicht und Scrollstand bleiben
+    if (pfad === aktuelleBasis) { // Sheet geschlossen – Ansicht und Scrollstand bleiben
+      if (EXT_PFAD.test(pfad) && window.HA_EXT && window.HA_EXT.gleicheBasis) window.HA_EXT.gleicheBasis(pfad, such);
+      return;
+    }
     zeigeBasis(pfad, such);
   }
 
@@ -779,6 +852,73 @@
   }
 
   window.addEventListener('hashchange', route);
+
+  /* ---------- Entdecken: Kalender, Jahrbuch, Steckbriefe, Stammbaum (eigene Datei, erst bei Bedarf) ---------- */
+  var EXT_PFAD = /^\/(kalender|jahrbuch|jahr\/\d{4}|kuenstler|k\/[a-z0-9-]+|stile|stil\/[a-z0-9_]+|charts)$/;
+  var extLaden = null;
+  function ladeExt() {
+    if (window.HA_EXT) return Promise.resolve(window.HA_EXT);
+    if (!extLaden) {
+      extLaden = new Promise(function (ok, nein) {
+        var s = document.createElement('script');
+        s.src = 'entdecken.js';
+        s.onload = function () { window.HA_EXT ? ok(window.HA_EXT) : nein(new Error('leer')); };
+        s.onerror = function () { s.remove(); nein(new Error('Laden')); };
+        document.head.appendChild(s);
+      }).catch(function (e) { extLaden = null; throw e; });
+    }
+    return extLaden;
+  }
+  function zeigeExt(pfad, such) {
+    main.innerHTML = leiste('', '#/') + '<div class="wrap">' + ladeHtml() + '</div>';
+    ladeExt().then(function (E) {
+      if (aktuelleBasis !== pfad) return;
+      E.zeige(pfad, such);
+    }).catch(function () {
+      if (aktuelleBasis !== pfad) return;
+      main.innerHTML = leiste('Entdecken', '#/') + '<div class="wrap">' + offlineHtml('Dieser Bereich ist') + '</div>';
+    });
+  }
+  // Register: Interpreten [id, name, erstes Jahr, Teil, Art, Lieder] und Stile [id, name, Jahr, Schreibweisen]
+  var REG = null;
+  function ladeRegister() {
+    return json('daten/register.json').then(function (r) {
+      if (!REG) {
+        REG = {
+          k: r.k.map(function (x) {
+            var n = norm(x[1]);
+            return { id: x[0], n: x[1], j: x[2], teil: x[3], art: x[4], z: x[5], h: ' ' + n + ' ' + n.replace(/^the /, ''), s: n.replace(/^the /, '') };
+          }),
+          s: r.s.map(function (x) { return { id: x[0], n: x[1], j: x[2], h: ' ' + norm(x[1] + ' ' + x[3]) }; })
+        };
+        REG.kId = {}; REG.k.forEach(function (x) { REG.kId[x.id] = x; });
+        REG.sId = {}; REG.s.forEach(function (x) { REG.sId[x.id] = x; });
+      }
+      return REG;
+    });
+  }
+  // Rückweg: in der App zurück, sonst zur festen Seite
+  var VERLAUF = [];
+  function merkeWeg() {
+    var h = location.hash || '#/';
+    if (VERLAUF.length >= 2 && VERLAUF[VERLAUF.length - 2] === h) VERLAUF.pop();
+    else if (VERLAUF[VERLAUF.length - 1] !== h) VERLAUF.push(h);
+    if (VERLAUF.length > 60) VERLAUF.shift();
+  }
+  window.addEventListener('hashchange', merkeWeg);
+  merkeWeg();
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[data-zurueck]');
+    if (!a) return;
+    if (VERLAUF.length >= 2) { ev.preventDefault(); history.back(); }
+  });
+  window.HA = {
+    esc: esc, sicher: sicher, norm: norm, icon: icon, json: json, datum: datum, MONATE: MONATE, INFO: INFO, JZ: JZ, LAND: LAND,
+    STUFE: STUFE, MOTIV: MOTIV, jzVon: jzVon, toast: toast, leiste: leiste, setzeLook: setzeLook, ladeHtml: ladeHtml,
+    offlineHtml: offlineHtml, chip: chip, plakette: plakette, main: main, warte: warte, kopiere: kopiere,
+    ladeIndex: ladeIndex, idx: function () { return IDX; }, ladeRegister: ladeRegister, reg: function () { return REG; },
+    basis: function () { return aktuelleBasis; }, meta: function () { return META; }
+  };
 
   /* ---------- Start ---------- */
   Merk.laden().then(function (s) { MERK = s; merkZaehler(); Array.prototype.forEach.call(document.querySelectorAll('[data-merk]'), function (b) { merkKnoepfe(b.getAttribute('data-id')); }); });
