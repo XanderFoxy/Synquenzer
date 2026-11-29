@@ -156,8 +156,12 @@
   }
   const VAR = { a: 'aäàáâāăą', o: 'oöòóôō', u: 'uüùúûū', e: 'eéèêē', i: 'iíìîī', s: 'sšṣś', h: 'hḥḫ', d: 'dḍḏ', t: 'tṭṯ', z: 'zẓž', g: 'gġǧ', c: 'cç', n: 'nñ' };
   function markRegex(terme) {
-    const teile = terme.filter((w) => w.length > 1).map((w) => w.split('').map((c) => VAR[c] ? `[${VAR[c]}]` : c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[ʿʾ\'’]?'));
-    return teile.length ? new RegExp('(' + teile.join('|') + ')', 'giu') : null;
+    const muster = (w) => w.split('').map((c) => VAR[c] ? `[${VAR[c]}]` : c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[ʿʾ\'’]?');
+    const teile = terme.filter((w) => w.length > 1).map((w) => [w, muster(w)]);
+    if (!teile.length) return null;
+    // kurze Wörter nur als ganzes Wort (wie bei der Suche) – ältere Browser ohne Lookbehind: einfach markieren
+    try { return new RegExp('(' + teile.map(([w, m]) => (w.length <= 3 ? `(?<![\\p{L}\\p{N}])${m}[sn]?(?![\\p{L}\\p{N}])` : m)).join('|') + ')', 'giu'); } catch (e) { /* weiter */ }
+    return new RegExp('(' + teile.map(([, m]) => m).join('|') + ')', 'giu');
   }
   const markiere = (t, rx) => rx ? esc(t).replace(rx, '<mark>$1</mark>') : esc(t);
   function auszug(t, rx, len) {
@@ -191,6 +195,8 @@
   }
 
   // ------------------------------------------------------------ Verlauf (eigener Stapel für den Zurück-Knopf)
+  // Die App stellt die Leseposition selbst wieder her (Scroll-Merker je Ort) – der Browser soll nicht dazwischenfunken.
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) { /* egal */ }
   let stapel = [];
   try { stapel = JSON.parse(sessionStorage.getItem('koran.stapel') || '[]'); } catch (e) { stapel = []; }
   let ersetzenNaechste = false;
@@ -218,6 +224,20 @@
     if (/^#\/filter\//.test(h)) return '#/filter';
     return '#/';
   }
+  // Kurzer Name eines Ortes (für „Zurück zu …“)
+  const KURZ_T = {};
+  function ortName(h) {
+    const m = /^#\/([^/]*)\/?([^/]*)\/?([^/]*)/.exec(h || '#/') || [];
+    const [, a, b, c] = m;
+    if (!a) return T('Start', 'البداية');
+    if (a === 's') return b ? T(`Sure ${b}${c ? ':' + c : ''}`, `سورة ${arName(+b)}`) : '';
+    if (a === 't') return KURZ_T[b] || 'Thema';
+    if (a === 'themen') return ({ thesen: 'Thesen', index: 'Themen A–Z', quer: 'Überschneidungen' })[b] || T('Themen', 'المواضيع');
+    if (a === 'filter') return b && KAT[b] ? 'Filter: ' + KAT[b].n : T('Filter', 'التصفية');
+    if (a === 'suche') return T('Suche', 'البحث');
+    if (a === 'fahnen') return T('Fähnchen', 'علاماتي');
+    return '';
+  }
 
   // „Zurück zu 2:256“ nach einem Sprung (Notiz-Karte, Querverweis, Netz) – der Weg steht in wegSprung()/wegPruefen()
   const rueckEl = $('#rueck');
@@ -225,14 +245,22 @@
   $('#weg-zu').addEventListener('click', () => { weg = []; wegMerken(); rueckEl.hidden = true; });
 
   // ------------------------------------------------------------ Kopf, Leiste
-  function kopfSetzen(titel, tab, unterseite, ortZeile) {
+  // ortZeile: zweite Zeile im Kopf (Pfadleiste) – in der Sure „Vers 12 von 286“ (Mushaf-Modus: Āya · Juzʾ · Ḥizb · Seite),
+  // Tipp öffnet „Springen zu“; im Dossier „Abschnitt 4 von 24 · Titel“, Tipp öffnet das Inhaltsverzeichnis (act 'inhalt').
+  function kopfSetzen(titel, tab, unterseite, ortZeile, ortAct) {
     const h1 = $('#seitentitel');
-    kopfOrtA = 0;
-    if (ortZeile) {   // Sure im Mushaf-/Arabisch-Modus: zweite Zeile mit Ort (Āya · Juzʾ · Ḥizb · Seite), Tipp öffnet „Springen zu“
-      h1.innerHTML = `<button type="button" class="kopf-ort-knopf" data-act="sprungblatt" aria-label="${T('Springen zu …', 'انتقل إلى …')}"><span class="kt">${esc(titel)}</span><small id="kopf-ort"></small></button>`;
+    kopfOrtA = 0; dosAkt = null;
+    kopf.classList.remove('mit-fortschritt');
+    if (ortZeile) {
+      const act = ortAct || 'sprungblatt';
+      h1.innerHTML = `<button type="button" class="kopf-ort-knopf" data-act="${act}" aria-label="${act === 'inhalt' ? 'Inhalt des Dossiers – wo bin ich?' : T('Springen zu …', 'انتقل إلى …')}"><span class="kt">${esc(titel)}</span><small id="kopf-ort"></small></button>`;
     } else h1.textContent = titel || '';
     kopf.classList.toggle('unterseite', !!unterseite);
     $('#zurueck').hidden = !unterseite;
+    // Kopf-Zurück sagt, wohin es geht (Bildschirmleser, Tooltip)
+    const ziel = stapel.length > 1 ? stapel[stapel.length - 2] : elternVon(location.hash);
+    const zn = ortName(ziel);
+    $('#zurueck').setAttribute('aria-label', T('Zurück', 'رجوع') + (zn && !einst.arUI ? ' zu ' + zn : ''));
     document.title = titel ? titel + ' – Koran im Faktencheck' : 'Koran im Faktencheck';
     $$('.leiste a').forEach((a) => a.classList.toggle('an', a.dataset.tab === tab));
     $('#knopf-suche').classList.toggle('an', tab === 'suche');
@@ -241,7 +269,12 @@
   let kopfOrtA = 0;
   function kopfOrt(a) {
     const el = $('#kopf-ort');
-    if (!el || !ORT || !SD || !a || a === kopfOrtA) return;
+    if (!el || !SD || !a || a === kopfOrtA) return;
+    if (!ORT || !ortZeigen()) {   // einfache Ansicht: nur „Vers 12 von 286“ (orient.js wird dafür nicht geladen)
+      kopfOrtA = a;
+      el.textContent = T(`Vers ${a} von ${SD.n}`, `آية ${arabZahl(a)} من ${arabZahl(SD.n)}`);
+      return;
+    }
     const l = ORT.lage(SD.nr, a);
     if (!l) return;
     kopfOrtA = a;
@@ -282,7 +315,7 @@
   let aktuellerHash = '';
   function seite(html, cls = '') {
     // Arabische Bedienung: Themen, Filter und Thesen gibt es nur auf Deutsch – das steht oben, ehrlich und kurz
-    const nurDe = einst.arUI && ['themen', 'thema', 'filter', 'thesen'].includes(ansicht.typ)
+    const nurDe = einst.arUI && ['themen', 'thema', 'filter', 'thesen', 'index', 'quer'].includes(ansicht.typ)
       ? '<p class="nur-de" dir="rtl" lang="ar">هذا القسم متوفر باللغة الألمانية فقط.</p>' : '';
     main.innerHTML = `<div class="seite ${cls}">${nurDe}${html}</div>`;
   }
@@ -321,6 +354,8 @@
       if (!a) await zeigeStart(t);
       else if (a === 's') await zeigeSure(t, +b, c ? parseInt(c, 10) : 0, d || '', ohneScroll);
       else if (a === 'themen' && b === 'thesen') await zeigeThesen(t);
+      else if (a === 'themen' && b === 'index') await zeigeIndex(t);
+      else if (a === 'themen' && b === 'quer') await zeigeQuer(t);
       else if (a === 'themen') await zeigeThemen(t);
       else if (a === 't') await zeigeThema(t, b, c);
       else if (a === 'filter') await zeigeFilter(t, b);
@@ -335,10 +370,13 @@
     }
     if (t !== token) return;
     if (ansicht.typ !== 'sure') {
-      const y = istZurueck ? scrollMerk.get(h) : 0;
-      window.scrollTo(0, y || 0);
+      // zurück: genau an die gemerkte Stelle; sonst im Dossier an den Abschnitt aus dem Link (#/t/schwein/ab3), sonst oben
+      const y = istZurueck ? scrollMerk.get(h) : null;
+      if (y == null && ansicht.typ === 'thema' && ansicht.anker && document.getElementById(ansicht.anker)) sprungZu(ansicht.anker);
+      else window.scrollTo(0, y || 0);
     }
     aktuellerHash = h;
+    if (ansicht.typ === 'thema') { dosAkt = null; dossierOrt(); }
     // zurück an der Stelle, von der aus man aus dem Netz gesprungen ist: Netz-Blatt wieder auf
     if (zurueckAuf && zurueckAuf.blatt === 'netz' && ansicht.typ === 'sure' && SD && SD.nr === zurueckAuf.s && !/\/n\d+$/.test(h)) netzBlatt(zurueckAuf.a);
   }
@@ -362,6 +400,12 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16l7-4 7 4V4z"/></svg>
         <span>${T(`<b>Weiterlesen: Sure ${zu.s}, Vers ${zu.a}</b><small>${esc(zuS.de)} · ${esc(zuS.name)}</small>`,
           `<b>تابع القراءة: ${esc(arName(zu.s))} ${arabZahl(zu.a)}</b><small lang="de">${esc(zuS.de)} · ${zu.s}:${zu.a}</small>`)}</span></a>` : '';
+    // zuletzt gelesenes Dossier (Abschnitt) – ein Tipp zurück an die Stelle
+    const zd = Sp.get('zuletzt-dossier', null);
+    const weiterD = zd && zd.key && zd.t && !einst.arUI ? `<a class="weiter-karte dossier" href="#/t/${esc(zd.key)}${zd.id ? '/' + esc(zd.id) : ''}">
+        ${WEG_IK.buch}<span><b>Weiterlesen im Dossier: ${esc(zd.t)}</b><small>${esc(zd.o || '')}</small></span></a>` : '';
+    // zwei Wege zu den Themen, die man sonst nicht findet (Daten erst beim Öffnen geladen)
+    const wege = startWegeHTML();
     const reiter = ortZeigen() ? `<div class="reiter" role="tablist"${RTL()}>${[['suren', 'Suren', 'السور'], ['juz', 'Juzʾ', 'الأجزاء'], ['hizb', 'Ḥizb', 'الأحزاب'], ['seite', 'Seiten', 'الصفحات']]
       .map(([r, de, ar]) => `<button type="button" role="tab" data-act="reiter" data-r="${r}" aria-selected="${startReiter === r}" class="${startReiter === r ? 'an' : ''}">${T(de, ar)}</button>`).join('')}</div>` : '';
     seite(`
@@ -377,10 +421,11 @@
         </div>
         <div class="held-knoepfe">
           <a class="knopf hell" href="#/s/1">${T('Mit Sure 1 beginnen', 'ابدأ بسورة الفاتحة')}</a>
-          ${T('<a class="knopf" href="#/filter">Stellen nach Thema</a>', '<button type="button" class="knopf" data-act="sprungblatt">انتقل إلى آية أو جزء أو صفحة</button>')}
+          ${T('<a class="knopf" href="#/filter">Stellen nach Kategorie</a>', '<button type="button" class="knopf" data-act="sprungblatt">انتقل إلى آية أو جزء أو صفحة</button>')}
         </div>
       </section>
-      ${weiter}
+      ${weiter}${weiterD}
+      ${wege}
       <a class="suchfeld-falsch" href="#/suche"${RTL()}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>${T('Suchen: Wort, Sure oder „4:34“', 'انتقال: ٢:٢٥٥ · البقرة ٢٥٥ · جزء عم · صفحة ٤٢')}</a>
       ${reiter}
       <div id="reiter-inhalt">${startReiter === 'suren' || !ortZeigen() ? surenListeHTML() : '<div class="lade"><div class="lade-zeile breit"></div><div class="lade-zeile"></div></div>'}</div>`);
@@ -388,6 +433,20 @@
     else ortAnwenden();
   }
   let startReiter = 'suren';
+  const WEG_IK = {
+    abc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18.5L7.5 5.5h1l4 13M5 14h6"/><path d="M14.5 6h6M14.5 10.5h6M14.5 15h4M14.5 19.5h6"/></svg>',
+    quer: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>',
+    buch: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10.5M9 8.5h6"/></svg>',
+    inhalt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/></svg>',
+  };
+  // Zwei Karten: Themen A–Z und Überschneidungen (Start und Themen-Seite) – Zahlen aus index.json, Daten erst beim Öffnen
+  function startWegeHTML() {
+    const z = (IDX && IDX.zahlen) || {};
+    return `<div class="wege"${einst.arUI ? ' lang="de" dir="ltr"' : ''}>
+      <a class="weg-karte" href="#/themen/index">${WEG_IK.abc}<span><b>Themen A–Z</b><small>${z.stichworte ? z.stichworte + ' Stichwörter, ' : ''}direkt zur Stelle</small></span></a>
+      <a class="weg-karte quer" href="#/themen/quer">${WEG_IK.quer}<span><b>Überschneidungen und Entdeckungen</b><small>${z.ueberschneidungen ? z.ueberschneidungen + ' Funde mit Urteil' : 'mit Urteil'}</small></span></a>
+    </div>`;
+  }
   function surenListeHTML() {
     return `<div class="ort-filter" role="group" aria-label="${T('Nach Ort filtern', 'تصفية حسب مكان النزول')}"${RTL()}>
         <button type="button" class="chip ${ortFilter === 'alle' ? 'an' : ''}" data-act="ort" data-o="alle">${T('Alle 114', 'الكل ١١٤')}</button>
@@ -472,14 +531,14 @@
     if (vers > S.v) vers = S.v;
     const titel = T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`);
     if (ansicht.typ === 'sure' && ansicht.nr === nr && SD && SD.nr === nr && $('#verse')) {
-      kopfSetzen(titel, 'lesen', true, ortZeigen() && !!ORT);
-      if (vers && !ohneScroll && vers !== ansicht.vers) springe(vers, !nid);
+      kopfSetzen(titel, 'lesen', true, true);
+      if (vers && !ohneScroll && vers !== ansicht.vers) springe(vers, !nid, !istZurueck);
       if (!ohneScroll) ansicht.vers = vers;
       kopfOrt(obersterVers() || vers || 1);
       if (nid) notizOeffnen(nid); else if (blattArt === 'notiz' || blattArt === 'netz') blattZu();
       return;
     }
-    kopfSetzen(titel, 'lesen', true);
+    kopfSetzen(titel, 'lesen', true, true);
     ansicht = { typ: 'sure', nr, vers };
     ladeAnzeige();
     // Netz parallel holen: ist es vor der Sure da, steht es gleich im ersten Bild, sonst wird es nachgetragen
@@ -494,9 +553,9 @@
     SD.nachId = {};
     d.notizen.forEach((n, i) => { SD.nachId[n.id] = i; });
     if (einst.uth && !u) toast(T('Mushaf-Text gerade nicht erreichbar – einfache Schrift', 'تعذّر تحميل الرسم العثماني – يظهر الخط الإملائي'));
-    kopfSetzen(T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+    kopfSetzen(T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`), 'lesen', true, true);
     sureAufbauen(vers);
-    if (vers) springe(vers, !nid);
+    if (vers) springe(vers, !nid, !istZurueck);
     else window.scrollTo(0, 0);
     kopfOrt(vers || 1);
     if (nid) notizOeffnen(nid);
@@ -661,7 +720,9 @@
     const klebt = uk && getComputedStyle(uk).position === 'sticky';
     return kopf.offsetHeight + (klebt ? uk.offsetHeight : 0) + 6;
   }
-  function springe(a, blitz) {
+  // kontext: Ankunft von außen (Dossier, Suche, Netz …) – hochkant bleibt der Schluss des Vorverses sichtbar, damit man
+  // den Zusammenhang sieht (quer mit wenig Höhe steht der Zielvers oben); der Kopf nennt Sure und „Vers x von y“.
+  function springe(a, blitz, kontext) {
     let el = document.getElementById('v' + a);
     if (!el && SD) { // noch nicht angehängt: bis dahin sofort einfügen
       const box = $('#verse');
@@ -670,22 +731,26 @@
       el = document.getElementById('v' + a);
     }
     if (!el) return;
-    const y = el.getBoundingClientRect().top + window.scrollY - versOffset();
+    let y = el.getBoundingClientRect().top + window.scrollY - versOffset();
+    const vor = kontext && a > 1 && window.innerHeight > 560 ? el.previousElementSibling : null;
+    if (vor) { y -= Math.min(vor.offsetHeight * 0.45, window.innerHeight * 0.2); kontextBis = Date.now() + 700; }
     window.scrollTo(0, Math.max(0, y));
     if (blitz) { el.classList.remove('ziel'); void el.offsetWidth; el.classList.add('ziel'); }
     Sp.set('zuletzt', { s: SD.nr, a });
     kopfOrtA = 0; kopfOrt(a);
   }
   // Ortszeile beim Scrollen nachführen (gedrosselt, nur im Mushaf-/Arabisch-Modus)
+  // nach einer Ankunft mit Zusammenhang (Vorvers sichtbar) nennt der Kopf den Zielvers, nicht den angeschnittenen Vorvers
+  let kontextBis = 0;
   let ortT = 0;
   window.addEventListener('scroll', () => {
-    if (ortT || ansicht.typ !== 'sure' || !SD || !ORT || !ortZeigen()) return;
+    if (ortT || ansicht.typ !== 'sure' || !SD || Date.now() < kontextBis) return;
     ortT = setTimeout(() => { ortT = 0; if (ansicht.typ === 'sure') kopfOrt(obersterVers()); }, 140);
   }, { passive: true });
   // Leseposition merken (für „Weiterlesen“)
   let merkT = 0;
   window.addEventListener('scroll', () => {
-    if (ansicht.typ !== 'sure' || !SD) return;
+    if (ansicht.typ !== 'sure' || !SD || Date.now() < kontextBis) return;
     clearTimeout(merkT);
     merkT = setTimeout(() => {
       const el = document.elementFromPoint(Math.min(window.innerWidth - 30, window.innerWidth / 2), versOffset() + 20);
@@ -725,7 +790,7 @@
       const a = obersterVers() || ansicht.vers || 0;
       await arabVorbereiten(SD.nr).then((u) => { if (u) SD.u = u; });
       if (ansicht.typ !== 'sure' || !SD) return;
-      kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+      kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, true);
       sureAufbauen(a);
       if (a) springe(a, false); else { window.scrollTo(0, 0); kopfOrt(1); }
       if (blattArt === 'einst') einstBlatt();
@@ -890,7 +955,7 @@
     if (k === 'uth' || k === 'mk') {
       ansichtWechsel().then(() => {
         if (ansicht.typ !== 'sure' || !SD) return;
-        kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+        kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, true);
         kopfOrt(obersterVers());
       });
     } else neuZeichnenAmOrt();
@@ -977,12 +1042,14 @@
     ladeAnzeige();
     const liste = await lade('themen.json');
     if (t !== token) return;
+    liste.forEach((x) => { KURZ_T[x.key] = x.titel.split(/[–:]/)[0].trim(); });
     const karte = (x) => `<a class="thema-karte ${x.art}" href="#/t/${esc(x.key)}"><b>${esc(x.titel)}</b><p>${esc(x.kurz)}</p>
       <span class="mini"><span>${x.z.abschnitte} Abschnitte</span>${x.z.tabellen ? `<span>${x.z.tabellen} Tabellen</span>` : ''}${x.z.korrekturen ? `<span>${x.z.korrekturen} Korrekturen</span>` : ''}${x.z.thesen ? `<span>${x.z.thesen} Thesen</span>` : ''}</span></a>`;
     const dos = liste.filter((x) => x.art === 'dossier'); const sam = liste.filter((x) => x.art !== 'dossier');
     const zt = IDX.zahlen || {};
     seite(`
       <div class="seiten-kopf"><h2>Themen</h2><p>${dos.length} Dossiers zu den großen Fragen – mit Tabellen, Korrekturen verbreiteter Irrtümer und geprüften Thesen. Versangaben sind antippbar.</p></div>
+      ${startWegeHTML()}
       <div class="thema-karten" style="margin-top:14px">${dos.map(karte).join('')}</div>
       ${sam.length ? `<h2 class="abschnitt-titel">Aus der ersten Recherche</h2><div class="thema-karten">${sam.map(karte).join('')}</div>` : ''}
       <h2 class="abschnitt-titel">Fragen und Thesen im Faktencheck</h2>
@@ -991,53 +1058,140 @@
         <p>Thesen des Initiators („These Xander“) – nicht übernommen, sondern geprüft: mit Ampel und Begründung.</p>
         <span class="mini"><span>${zt.thesen || 0} aus den Themen</span>${zt.thesen_vers ? `<span>${zt.thesen_vers} an Versen</span>` : ''}${zt.thesen_alt ? `<span>${zt.thesen_alt} aus der ersten Recherche</span>` : ''}</span></a></div>`);
   }
+  // ---- Dossier: Kopf mit Pfadleiste („Abschnitt 4 von 24 · …“), Fortschrittslinie, Inhaltsverzeichnis als Blatt.
+  // Beim Lesen zieht der Link (#/t/schwein/ab3) still mit – Zurück, Neuladen und geteilte Links landen am selben Abschnitt.
+  let THEMA = null;
+  let dosAnker = [];
+  let dosAkt = null;
   async function zeigeThema(t, key, abschnitt) {
-    kopfSetzen('Thema', 'themen', true);
-    ansicht = { typ: 'thema', key };
+    // gleiches Dossier (Inhaltsverzeichnis, Zurück innerhalb): nicht neu aufbauen, nur an die Stelle
+    if (ansicht.typ === 'thema' && ansicht.key === key && THEMA && THEMA.key === key && $('#sek-abschnitte')) {
+      ansicht.anker = abschnitt || '';
+      return;
+    }
+    kopfSetzen(KURZ_T[key] || 'Thema', 'themen', true);
+    ansicht = { typ: 'thema', key, anker: abschnitt || '' };
     ladeAnzeige();
     const d = await lade('themen/' + encodeURIComponent(key) + '.json');
     if (t !== token) return;
-    kopfSetzen(d.titel.split(/[–:]/)[0].trim(), 'themen', true);
-    const verseChips = (vs) => vs.length ? `<div class="verse-chips">${vs.map((v) => `<a class="chip" href="#/s/${v.split(':')[0]}/${parseInt(v.split(':')[1], 10)}">${esc(refHuebsch(v))}</a>`).join('')}</div>` : '';
+    THEMA = d;
+    const kurz = d.titel.split(/[–:]/)[0].trim();
+    KURZ_T[key] = kurz;
+    kopfSetzen(kurz, 'themen', true, true, 'inhalt');
+    kopf.classList.add('mit-fortschritt');
+    const dn = d.dn || {};
+    // „Dossier „Kaaba““ im Text -> Link zum Dossier (nur Namen, die es gibt)
+    const dosLinks = (html) => html.replace(/(Dossiers? )„([^“<]{2,40})“/g, (m, vor, name) => dn[name] ? `${vor}<a class="tref" href="#/t/${esc(dn[name])}">„${name}“</a>` : m);
+    const verseChips = (vs) => vs.length ? `<div class="verse-chips">${vs.map((v) => { const s = +v.split(':')[0]; const S = SUREN[s]; return `<a class="chip" href="#/s/${s}/${parseInt(v.split(':')[1], 10)}"${S ? ` title="Sure ${s} · ${esc(S.de)}"` : ''}>${esc(refHuebsch(v))}</a>`; }).join('')}</div>` : '';
     const quellen = (qs) => qs && qs.length ? `<details class="q"><summary>Quellen (${qs.length})</summary><ul class="quellen">${qs.map((q) => `<li>${q.u ? `<a href="${esc(q.u)}" target="_blank" rel="noopener noreferrer">${esc(q.t)}</a>` : esc(q.t)}</li>`).join('')}</ul></details>` : '';
+    const n = d.abschnitte.length;
     const abs = d.abschnitte.map((a, i) => `<section class="block" id="ab${i}">
-        <h3>${esc(a.titel)}</h3>
+        <h3><span class="ab-nr" aria-label="Abschnitt ${i + 1} von ${n}">${i + 1}</span>${esc(a.titel)}</h3>
         <div class="meta">${statusHTML(a.status)}</div>
         ${verseChips(a.verse)}
-        <div class="prosa">${absaetze(a.text)}</div>
+        <div class="prosa">${dosLinks(absaetze(a.text))}</div>
         ${a.einwand ? `<div class="diskussion"><div class="einwand"><b>Einwand</b>${inline(a.einwand)}</div>${a.antwort ? `<div class="antwort"><b>Antwort</b>${inline(a.antwort)}</div>` : ''}</div>` : ''}
         ${a.frage ? `<section class="feld frage"><h4>${IK.frage}Zum Nachdenken</h4><div class="prosa"><p>${inline(a.frage)}</p></div></section>` : ''}
         ${quellen(a.quellen)}
       </section>`).join('');
     const tabs = d.tabellen.map((tb, i) => `<section class="block" id="tab${i}"><h3>${esc(tb.titel)}</h3><div class="tabelle-huelle"><table class="tab">
         <thead><tr>${tb.spalten.map((s) => `<th>${esc(s)}</th>`).join('')}</tr></thead>
-        <tbody>${tb.zeilen.map((z) => `<tr>${z.map((c, j) => `<td data-l="${esc(tb.spalten[j])}">${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('');
+        <tbody>${tb.zeilen.map((z) => `<tr>${z.map((c, j) => `<td data-l="${esc(tb.spalten[j])}">${dosLinks(inline(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('');
     const X = '<svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg>';
     const H = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
     const kor = d.korrekturen.map((k) => `<div class="korrektur">
         ${k.behauptung ? `<div class="falsch"><span class="ikon">${X}</span><span>${inline(k.behauptung)}</span></div>` : ''}
-        <div class="richtig"><span class="ikon">${H}</span><span><b>Richtig ist:</b>${inline(k.richtig)}</span></div></div>`).join('');
+        <div class="richtig"><span class="ikon">${H}</span><span><b>Richtig ist:</b>${dosLinks(inline(k.richtig))}</span></div></div>`).join('');
     const th = d.thesen.map((x) => `<div class="these-karte klein ac-${ampelKl(x.status)}"><q>${esc(x.these)}</q>${ampelHTML(x.status)}${x.bewertung ? `<p>${inline(x.bewertung)}</p>` : '<p>Im Thema behandelt; ohne eigenes Kurzurteil.</p>'}</div>`).join('');
     const disk = (d.diskussion || []).map((x) => `<section class="block diskussion"><h3>${esc(x.titel)}</h3>
         ${x.frage ? `<p style="margin:0 0 6px;color:var(--ink2)"><b>Frage:</b> ${inline(x.frage)}</p>` : ''}
         <div class="einwand"><b>Einwand</b>${inline(x.einwand)}</div><div class="antwort"><b>Antwort</b>${inline(x.antwort)}</div>${quellen(x.quellen)}</section>`).join('');
-    const toc = [['abschnitte', 'Abschnitte', d.abschnitte.length], ['tabellen', 'Tabellen', d.tabellen.length], ['korrekturen', 'Korrekturen', d.korrekturen.length], ['diskussion', 'Für Diskussionen', (d.diskussion || []).length], ['thesen', 'Geprüfte Thesen', d.thesen.length]]
+    const toc = `<button type="button" class="chip inhalt-chip" data-act="inhalt">${WEG_IK.inhalt}Inhalt ${n}</button>` + [['abschnitte', 'Abschnitte', n], ['tabellen', 'Tabellen', d.tabellen.length], ['korrekturen', 'Korrekturen', d.korrekturen.length], ['diskussion', 'Für Diskussionen', (d.diskussion || []).length], ['thesen', 'Geprüfte Thesen', d.thesen.length]]
       .filter((x) => x[2]).map(([id, l, z]) => `<button type="button" class="chip" data-act="sprung" data-id="sek-${id}">${l} ${z}</button>`).join('');
     seite(`
-      <header class="thema-kopf"><div class="art">${d.art === 'dossier' ? 'Dossier' : 'Aus der ersten Recherche'}</div><h2>${esc(d.titel)}</h2><p class="lead">${inline(d.kurz)}</p></header>
+      <header class="thema-kopf"><div class="art">${d.art === 'dossier' ? 'Dossier' : 'Aus der ersten Recherche'}</div><h2>${esc(d.titel)}</h2><p class="lead">${dosLinks(inline(d.kurz))}</p></header>
       <div class="chips zeile inhalt-chips">${toc}</div>
       <div id="sek-abschnitte">${abs}</div>
       ${tabs ? `<h2 class="abschnitt-titel" id="sek-tabellen">Tabellen</h2>${tabs}` : ''}
       ${kor ? `<h2 class="abschnitt-titel" id="sek-korrekturen">Korrekturen: Das stimmt so nicht – richtig ist …</h2>${kor}` : ''}
       ${disk ? `<h2 class="abschnitt-titel" id="sek-diskussion">Für Diskussionen: Einwand und Antwort</h2>${disk}` : ''}
       ${th ? `<h2 class="abschnitt-titel these-titel" id="sek-thesen">Geprüfte Thesen<span class="these-marke">These Xander</span></h2>${th}` : ''}
-      <p style="margin-top:22px"><a class="knopf" href="#/themen">Alle Themen</a></p>`);
-    if (abschnitt && document.getElementById(abschnitt)) setTimeout(() => sprungZu(abschnitt), 30);
+      <p class="thema-fuss"><button type="button" class="knopf" data-act="inhalt">${WEG_IK.inhalt}Inhalt</button><a class="knopf" href="#/themen">Alle Themen</a></p>`);
+    dossierAnkerSammeln();
+  }
+  function dossierAnkerSammeln() {
+    const d = THEMA; dosAnker = [];
+    if (!d) return;
+    const n = d.abschnitte.length;
+    d.abschnitte.forEach((a, i) => dosAnker.push({ id: 'ab' + i, i, ort: `Abschnitt ${i + 1} von ${n} · ${a.titel}`, kurz: `Abschn. ${i + 1}` }));
+    d.tabellen.forEach((tb, i) => dosAnker.push({ id: 'tab' + i, ort: `Tabelle ${i + 1} von ${d.tabellen.length} · ${tb.titel}`, kurz: `Tabelle ${i + 1}` }));
+    if (d.korrekturen.length) dosAnker.push({ id: 'sek-korrekturen', ort: `Korrekturen (${d.korrekturen.length})`, kurz: 'Korrekturen' });
+    if ((d.diskussion || []).length) dosAnker.push({ id: 'sek-diskussion', ort: 'Für Diskussionen: Einwand und Antwort', kurz: 'Diskussion' });
+    if (d.thesen.length) dosAnker.push({ id: 'sek-thesen', ort: `Geprüfte Thesen (${d.thesen.length})`, kurz: 'Thesen' });
+    dosAnker.forEach((x) => { x.el = document.getElementById(x.id); });
+    dosAnker = dosAnker.filter((x) => x.el);
+  }
+  function dosAktEintrag() { return dosAnker.find((x) => x.id === dosAkt) || null; }
+  // Wo bin ich im Dossier? Kopfzeile, Fortschritt, Link, „zuletzt gelesen“ – beim Scrollen gedrosselt
+  function dossierOrt() {
+    if (ansicht.typ !== 'thema' || !THEMA || !dosAnker.length) return;
+    const grenze = kopf.offsetHeight + 72;
+    let akt = null;
+    for (const x of dosAnker) { if (x.el.getBoundingClientRect().top <= grenze) akt = x; else break; }
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    kopf.style.setProperty('--fp', max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)).toFixed(3) : '0');
+    const id = akt ? akt.id : '';
+    const el = $('#kopf-ort');
+    if (id === dosAkt && el && el.textContent) return;
+    dosAkt = id;
+    if (el) el.textContent = akt ? akt.ort : `Überblick · ${THEMA.abschnitte.length} Abschnitte – hier tippen für den Inhalt`;
+    const h = `#/t/${THEMA.key}${id ? '/' + id : ''}`;
+    if (location.hash !== h && /^#\/t\//.test(location.hash)) {
+      try { history.replaceState(history.state, '', h); } catch (e) { /* egal */ }
+      stapel[stapel.length - 1] = h; stapelMerken(); aktuellerHash = h;
+    }
+    if (THEMA.art === 'dossier') {
+      if (akt && akt.i != null) {
+        const gel = Sp.get('gelesen', {}) || {};           // angesehene Abschnitte je Dossier (Haken im Inhalt)
+        const l = Array.isArray(gel[THEMA.key]) ? gel[THEMA.key] : [];
+        if (!l.includes(akt.i)) { l.push(akt.i); gel[THEMA.key] = l; Sp.set('gelesen', gel); }
+      }
+      Sp.set('zuletzt-dossier', { key: THEMA.key, id, t: KURZ_T[THEMA.key] || '', o: akt ? akt.ort.split(' · ')[0] : 'Anfang' });
+    }
+  }
+  let dosT = 0;
+  window.addEventListener('scroll', () => {
+    if (dosT || ansicht.typ !== 'thema') return;
+    dosT = setTimeout(() => { dosT = 0; dossierOrt(); }, 90);
+  }, { passive: true });
+  // Inhaltsverzeichnis: alle Abschnitte, der aktuelle markiert und in der Mitte, gelesene mit Haken; oben der Pfad
+  function inhaltBlatt() {
+    const d = THEMA;
+    if (!d || ansicht.typ !== 'thema') return;
+    dossierOrt();
+    const gel0 = (Sp.get('gelesen', {}) || {})[d.key];
+    const gel = Array.isArray(gel0) ? gel0 : [];
+    const akt = dosAktEintrag();
+    const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    const zeile = (x, nr, titel, extra) => `<li><a class="inhalt-zeile${x.id === dosAkt ? ' an' : ''}" href="#/t/${esc(d.key)}/${x.id}" data-act="inhalt-sprung" data-id="${x.id}"${x.id === dosAkt ? ' aria-current="location"' : ''}>
+        <span class="nr">${nr}</span><span class="mitte"><b>${esc(titel)}</b>${extra || ''}</span>${x.i != null && gel.includes(x.i) && x.id !== dosAkt ? `<span class="gelesen" title="schon angesehen">${HAKEN}</span>` : ''}</a></li>`;
+    const abs = dosAnker.filter((x) => x.i != null).map((x) => { const a = d.abschnitte[x.i]; return zeile(x, x.i + 1, a.titel, `<small>${statusHTML(a.status)}${a.verse.length ? `<span>${a.verse.length} Verse</span>` : ''}</small>`); }).join('');
+    const rest = dosAnker.filter((x) => x.i == null).map((x) => zeile(x, x.id.startsWith('tab') ? 'T' + (+x.id.slice(3) + 1) : '·', x.ort.replace(/^Tabelle \d+ von \d+ · /, ''))).join('');
+    blattAuf(`
+      <div class="bk"><b style="font-size:17px" id="blatt-titel">Inhalt</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="Schließen">${IK.zu}</button></div>
+      <nav class="pfad" aria-label="Pfad"><a href="#/">Start</a><i aria-hidden="true">›</i><a href="#/themen">Themen</a><i aria-hidden="true">›</i><a href="#/t/${esc(d.key)}" data-act="inhalt-sprung" data-id="">${esc(KURZ_T[d.key] || d.titel)}</a></nav>
+      <p class="inhalt-wo"><b>Du bist hier:</b> ${esc(akt ? akt.ort : 'Anfang des Dossiers')}</p>
+      <ol class="inhalt-liste">${abs}</ol>
+      ${rest ? `<h2 class="abschnitt-titel">Tabellen, Korrekturen, Thesen</h2><ol class="inhalt-liste">${rest}</ol>` : ''}
+      <p class="such-info">Ein Tipp springt hin; „Zurück“ (oben links oder im Browser) bringt dich wieder an diese Stelle.</p>`, 'inhalt');
+    const an = blattInhalt.querySelector('.inhalt-zeile.an');
+    if (an) blattInhalt.scrollTop = Math.max(0, an.offsetTop - blattInhalt.clientHeight / 2 + an.offsetHeight / 2);
   }
   function sprungZu(id) {
     const el = document.getElementById(id);
     if (el) window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - kopf.offsetHeight - 10);
   }
+
 
   // ------------------------------------------------------------ Filter / Kategorien
   let filterStatus = '';
@@ -1126,6 +1280,101 @@
       ${teil3 ? `<h2 class="abschnitt-titel">Aus der ersten Recherche – ohne eigenes Kurzurteil</h2>${teil3}` : ''}`);
   }
 
+  // ------------------------------------------------------------ Themen A–Z (Stichwort-Index) und Überschneidungen (1.5)
+  // Beide Dateien werden erst geladen, wenn man die Seite öffnet. Geöffnete Stichwörter und Filter bleiben erhalten,
+  // damit „Zurück“ genau an dieselbe Stelle führt.
+  const WEG_VON = {
+    // Etikett nach dem Abschnitt, in dem der Link steht (nicht nach dem, der gerade oben am Kopf ist)
+    thema: (el) => { let x = null; for (let n = el; n && n !== main && !x; n = n.parentElement) if (n.id) x = dosAnker.find((d) => d.id === n.id) || null; x = x || dosAktEintrag(); return (THEMA && KURZ_T[THEMA.key] || 'Thema') + (x ? ' · ' + x.kurz : ''); },
+    suche: () => `Suche „${String(suchText).trim().slice(0, 22)}“`,
+    thesen: () => 'Thesen',
+    filter: () => (ansicht.k && KAT[ansicht.k] ? 'Filter: ' + KAT[ansicht.k].n : 'Filter'),
+    index: () => 'Themen A–Z',
+    quer: () => 'Überschneidungen',
+  };
+  let indexFilter = '';
+  const indexOffen = new Set();
+  const anfangsBuchstabe = (w) => { const n = norm(String(w).replace(/^[„"'‚]+/, '').replace(/^(al|as|an|ar|at|ad)-/i, '')).trim(); return (n[0] || '#').toUpperCase(); };
+  async function zeigeIndex(t) {
+    kopfSetzen('Themen A–Z', 'themen', true);
+    ansicht = { typ: 'index' };
+    if (!cache.has('stichworte.json')) ladeAnzeige();
+    const d = await lade('stichworte.json');
+    if (t !== token) return;
+    Object.entries(d.tt || {}).forEach(([k, v]) => { KURZ_T[k] = v; });
+    const gruppen = new Map();
+    d.w.forEach(([w, zs], j) => { const b = anfangsBuchstabe(w); if (!gruppen.has(b)) gruppen.set(b, []); gruppen.get(b).push([w, zs, j]); });
+    const dosZahl = (zs) => new Set(zs.map((z) => z[0])).size;
+    const gr = [...gruppen.entries()].map(([b, ws]) => `<section class="abc-gruppe" data-b="${esc(b)}"><h2 class="abschnitt-titel abc-titel" id="abc-${esc(b)}">${esc(b)}</h2>
+      <ul class="stichwort-liste">${ws.map(([w, zs, j]) => `<li data-n="${esc(norm(w))}"><details class="stichwort" data-j="${j}"${indexOffen.has(j) ? ' open' : ''}><summary><b>${esc(w)}</b><small>${zs.length} ${zs.length === 1 ? 'Stelle' : 'Stellen'}${dosZahl(zs) > 1 ? ` in ${dosZahl(zs)} Dossiers` : ''}</small></summary><ul class="eintraege"></ul></details></li>`).join('')}</ul></section>`).join('');
+    seite(`
+      <div class="seiten-kopf"><h2>Themen von A bis Z</h2><p>${d.w.length} Stichwörter aus allen Dossiers. Antippen zeigt die Abschnitte, ein zweiter Tipp springt hin – „Zurück“ bringt dich wieder hierher.</p></div>
+      <form class="index-such" id="index-form" role="search"><div class="feld-such">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <input id="index-ein" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Stichwort filtern, z. B. Schwein, Elohim, Hubal" value="${esc(indexFilter)}" aria-label="Stichwort filtern"></div></form>
+      <nav class="abc-leiste chips zeile" aria-label="Anfangsbuchstaben">${[...gruppen.keys()].map((b) => `<button type="button" class="chip" data-act="abc" data-b="${esc(b)}">${esc(b)}</button>`).join('')}</nav>
+      <div id="index-liste">${gr}</div>
+      <p class="leer" id="index-leer" hidden>Kein Stichwort passt. Die <a href="#/suche">Volltextsuche</a> findet auch Wörter im Text.</p>`);
+    const fuellen = (det) => {
+      const ul = det.querySelector('ul');
+      if (ul.childElementCount) return;
+      const [w, zs] = d.w[+det.dataset.j];
+      const wn = norm(w);
+      // das Dossier, das das Stichwort im Namen trägt, zuerst (Schwein -> „Das Schwein“)
+      const passt = (k) => (norm(d.tt[k] || '').includes(wn) ? 1 : 0);
+      const sortiert = zs.slice().sort((x, y) => passt(y[0]) - passt(x[0]));
+      ul.innerHTML = sortiert.map(([k, i]) => `<li><a class="eintrag" href="#/t/${esc(k)}/ab${i}"><span class="ref">${i + 1}</span><span class="mitte"><b>${esc((d.ab[k] || [])[i] || '')}</b><small>${esc(d.tt[k] || k)} · Abschnitt ${i + 1}</small></span></a></li>`).join('');
+    };
+    document.querySelectorAll('#index-liste details[open]').forEach(fuellen);
+    $('#index-liste').addEventListener('toggle', (e) => {
+      const det = e.target;
+      if (!det.matches || !det.matches('details.stichwort')) return;
+      const j = +det.dataset.j;
+      if (det.open) { indexOffen.add(j); fuellen(det); } else indexOffen.delete(j);
+    }, true);
+    const filtern = () => {
+      const q = norm($('#index-ein').value).trim();
+      indexFilter = $('#index-ein').value;
+      let sichtbar = 0;
+      document.querySelectorAll('#index-liste .abc-gruppe').forEach((g) => {
+        let n = 0;
+        g.querySelectorAll('li[data-n]').forEach((li) => { const an = !q || (' ' + li.dataset.n).includes(' ' + q); li.hidden = !an; if (an) n++; });
+        g.hidden = !n; sichtbar += n;
+      });
+      $('#index-leer').hidden = sichtbar > 0;
+      // genau ein Treffer: gleich aufklappen
+      const offen = [...document.querySelectorAll('#index-liste li[data-n]')].filter((li) => !li.hidden);
+      if (q && offen.length === 1) { const det = offen[0].querySelector('details'); if (!det.open) det.open = true; }
+    };
+    $('#index-ein').addEventListener('input', filtern);
+    $('#index-form').addEventListener('submit', (e) => { e.preventDefault(); $('#index-ein').blur(); });
+    if (indexFilter) filtern();
+  }
+
+  let querFilter = '';
+  const URTEIL = { belegt: ['belegt', 'gut gesichert'], umstritten: ['umstritten', 'in der Forschung strittig'], widerlegt: ['widerlegt', 'hält der Prüfung nicht stand'], offen: ['offen', 'nicht zu entscheiden'] };
+  async function zeigeQuer(t) {
+    kopfSetzen('Überschneidungen', 'themen', true);
+    ansicht = { typ: 'quer' };
+    if (!cache.has('ueberschneidungen.json')) ladeAnzeige();
+    const d = await lade('ueberschneidungen.json');
+    if (t !== token) return;
+    const z = {}; d.e.forEach((x) => { z[x.urteil] = (z[x.urteil] || 0) + 1; });
+    const liste = d.e.filter((x) => !querFilter || x.urteil === querFilter);
+    const karte = (x) => `<li class="quer-karte u-${esc(x.urteil)}"><a class="quer-link" href="#/t/${esc(x.d)}/ab${x.i}">
+        <span class="quer-kopf"><b>${esc(x.titel)}</b><span class="u-marke u-${esc(x.urteil)}" title="${esc((URTEIL[x.urteil] || [])[1] || '')}">${esc((URTEIL[x.urteil] || [x.urteil])[0])}</span></span>
+        <span class="quer-satz">${esc(x.satz)}</span>
+        <span class="quer-ziel">${WEG_IK.buch}<span>${esc(x.dt)} · Abschnitt ${x.i + 1}: ${esc(x.at)}</span></span></a>
+        ${x.q ? `<p class="quer-quelle">Quelle: ${x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.q)}</a>` : esc(x.q)}</p>` : ''}</li>`;
+    seite(`
+      <div class="seiten-kopf"><h2>Überschneidungen und Entdeckungen</h2><p>Wo Koran, Bibel und ältere Überlieferung sich überschneiden – und was die Forschung dazu sagt. Das Urteil gilt der Aussage auf der Karte; ein Tipp führt in den Abschnitt mit allen Belegen.</p></div>
+      <div class="chips zeile quer-filter" role="group" aria-label="Nach Urteil filtern">
+        <button type="button" class="chip ${querFilter ? '' : 'an'}" data-act="qfilter" data-u="" aria-pressed="${!querFilter}">Alle ${d.e.length}</button>
+        ${Object.keys(URTEIL).filter((u) => z[u]).map((u) => `<button type="button" class="chip ${querFilter === u ? 'an' : ''}" data-act="qfilter" data-u="${u}" aria-pressed="${querFilter === u}"><i class="u-punkt u-${u}"></i>${URTEIL[u][0]} ${z[u]}</button>`).join('')}
+      </div>
+      <ul class="quer-liste">${liste.map(karte).join('') || '<li class="leer">Keine Einträge mit diesem Urteil.</li>'}</ul>`);
+  }
+
   // ------------------------------------------------------------ Suche
   let SUCHE = null;
   let suchText = '';
@@ -1134,11 +1383,59 @@
     if (SUCHE) return SUCHE;
     const d = await lade('suche-de.json');
     const vn = [];
-    d.v.forEach((arr, i) => arr.forEach((t, j) => vn.push([i + 1, j + 1, norm(t), t])));
-    const nn = d.n.map((x) => [x, norm(x[2] + ' ' + x[3])]);
-    const tn = (d.t || []).map((x) => [x, norm(x[2] + ' ' + x[3])]);
-    SUCHE = { vn, nn, tn, tt: d.tt || {}, l: d.l || {} };
+    d.v.forEach((arr, i) => arr.forEach((t, j) => vn.push([i + 1, j + 1, ' ' + norm(t) + ' ', t])));
+    const nn = d.n.map((x) => [x, ' ' + norm(x[2] + ' ' + x[3]) + ' ']);
+    SUCHE = { vn, nn, l: d.l || {} };
     return SUCHE;
+  }
+  // Themen im Volltext (ab 1.5 eigene Datei, parallel zu suche-de.json geladen): Abschnitte, Tabellen, Korrekturen,
+  // Diskussion, geprüfte Thesen – dazu die Stichwörter des Index A–Z, die ihre Abschnitte nach oben holen.
+  let THSUCHE = null;
+  async function ladeSucheThemen() {
+    if (THSUCHE) return THSUCHE;
+    const d = await lade('suche-themen.json');
+    const tn = d.t.map((x) => ({ k: x[0], a: x[1], titel: x[2], text: x[3], hT: ' ' + norm(x[2]) + ' ', hX: ' ' + norm(x[3]) + ' ' }));
+    const th = {};
+    (d.th || []).forEach((x) => { (th[x.k] = th[x.k] || []).push(x.these + (x.b ? ' – ' + x.b : '')); });
+    Object.entries(th).forEach(([k, l]) => { const text = l.join(' · '); tn.push({ k, a: 'sek-thesen', titel: 'Geprüfte Thesen', text, hT: ' geprufte thesen ', hX: ' ' + norm(text) + ' ' }); });
+    Object.entries(d.tt || {}).forEach(([k, v]) => { KURZ_T[k] = v; });
+    THSUCHE = { tn, sw: (d.sw || []).map(([w, zs]) => ({ w, n: ' ' + norm(w) + ' ', zs })), tt: d.tt || {} };
+    return THSUCHE;
+  }
+  // Kurze Suchwörter (bis 3 Buchstaben) zählen nur als ganzes Wort – „Eva“ findet nicht „Evangelium“, „Ha-Adam“ nicht
+  // jedes „ha“; längere auch im Wort („Schwein“ in „Schweinefleisch“). h ist mit Leerzeichen umrahmt.
+  const passtWort = (h, w) => (w.length <= 3 ? h.includes(' ' + w + ' ') || h.includes(' ' + w + 's ') || h.includes(' ' + w + 'n ') : h.includes(w));
+  function zaehle(h, w) { let n = 0; let i = h.indexOf(w); while (i >= 0 && n < 10) { n++; i = h.indexOf(w, i + w.length); } return n; }
+  const REF_LABEL = (a) => (/^ab\d+$/.test(a) ? 'Abschn. ' + (+a.slice(2) + 1) : /^tab/.test(a) ? 'Tabelle' : { 'sek-korrekturen': 'Korrektur', 'sek-thesen': 'Thesen', 'sek-diskussion': 'Diskussion' }[a] || 'Thema');
+  function themenTreffer(TH, terme, rx) {
+    const phrase = terme.length > 1 ? ' ' + terme.join(' ') + ' ' : '';
+    const swSet = new Set();
+    TH.sw.forEach((s) => { if (terme.every((w) => passtWort(s.n, w))) s.zs.forEach(([k, i]) => swSet.add(k + '|ab' + i)); });
+    const nachDos = new Map();
+    for (const e of TH.tn) {
+      const sw = swSet.has(e.k + '|' + e.a);
+      const inTitel = terme.every((w) => passtWort(e.hT, w));
+      if (!sw && !inTitel && !terme.every((w) => passtWort(e.hT, w) || passtWort(e.hX, w))) continue;
+      let sc = (inTitel ? 60 : 0) + (sw ? 40 : 0) + (phrase && (e.hX.includes(phrase) || e.hT.includes(phrase)) ? 15 : 0) + zaehle(e.hX, terme[0]);
+      if (e.a === '' && inTitel) sc += 1000;
+      if (!nachDos.has(e.k)) nachDos.set(e.k, { k: e.k, max: 0, l: [], ganz: null });
+      const g = nachDos.get(e.k);
+      if (e.a === '') g.ganz = e; else g.l.push([sc, e]);
+      g.max = Math.max(g.max, sc);
+    }
+    const gs = [...nachDos.values()].sort((x, y) => y.max - x.max || y.l.length - x.l.length);
+    if (!gs.length) return { html: '', n: 0 };
+    const stellen = gs.reduce((x, g) => x + g.l.length, 0);
+    const zeile = ([, e]) => `<li><a class="eintrag such-thema" href="#/t/${esc(e.k)}/${e.a}"><span class="ref">${REF_LABEL(e.a)}</span><span class="mitte"><b>${markiere(e.titel, rx)}</b><small>${markiere(auszug(e.text, rx, 150), rx)}</small></span></a></li>`;
+    const html = `<h2 class="abschnitt-titel">Themen (${gs.length} ${gs.length === 1 ? 'Dossier' : 'Dossiers'} · ${stellen} ${stellen === 1 ? 'Stelle' : 'Stellen'})</h2><ul class="such-dossiers">${gs.slice(0, 12).map((g) => {
+      g.l.sort((x, y) => y[0] - x[0]);
+      const tt = TH.tt[g.k] || g.k;
+      const rest = g.l.slice(3, 40);
+      return `<li class="such-dossier"><a class="eintrag such-thema such-dkopf" href="#/t/${esc(g.k)}"><span class="ref">Dossier</span><span class="mitte"><b>${markiere(tt, rx)}</b><small>${g.l.length ? `${g.l.length} ${g.l.length === 1 ? 'Stelle' : 'Stellen'} im Dossier` : 'im Überblick des Dossiers'}</small></span></a>
+        ${g.l.length ? `<ul class="eintraege such-ab">${g.l.slice(0, 3).map(zeile).join('')}</ul>` : ''}
+        ${rest.length ? `<details class="such-mehr"><summary>${rest.length}${g.l.length > 40 ? '+' : ''} weitere in „${esc(tt)}“</summary><ul class="eintraege such-ab">${rest.map(zeile).join('')}</ul></details>` : ''}</li>`;
+    }).join('')}</ul>${gs.length > 12 ? `<p class="such-info">… und ${gs.length - 12} weitere Dossiers – Suche genauer eingrenzen.</p>` : ''}`;
+    return { html, n: gs.length };
   }
   async function zeigeSuche(t, q) {
     kopfSetzen(T('Suche', 'انتقال وبحث'), 'suche', true);
@@ -1167,7 +1464,7 @@
     const merk = istZurueck ? scrollMerk.get(location.hash) : 0;
     sucheAusfuehren(suchText).then(() => { if (merk && t === token) window.scrollTo(0, merk); });
     if (einst.arUI) ortBereit().catch(() => {});   // arabische Leser springen meist: nur die kleine Orientierung vorab
-    else ladeSuche().catch(() => {});      // Index schon holen, während getippt wird
+    else { ladeSucheThemen().catch(() => {}); ladeSuche().catch(() => {}); }      // Indizes schon holen, während getippt wird
   }
   function direktRef(q) {
     let m = /^\s*(?:sure\s*|q\s*)?(\d{1,3})\s*[:.,/ ]\s*(\d{1,3})\s*$/i.exec(q);
@@ -1186,8 +1483,8 @@
         <p class="such-info">للانتقال: رقم السورة والآية، أو اسم السورة، أو الجزء أو الحزب أو الربع أو الصفحة (مصحف المدينة). الأرقام العربية والغربية كلاهما مقبول.</p>
         <p class="such-info">البحث بالكلمات يعمل حاليًا في الترجمة الألمانية والتعليقات فقط، وليس في النص العربي.</p></div>`
         : `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
-        ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
-        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und Themen-Abschnitte und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
+        ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Ha-Adam', 'Elohim', 'Hubal', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen, den ganzen Text aller Themen-Dossiers mit ihren Stichwörtern (<a href="#/themen/index">Themen A–Z</a>) und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
       return;
     }
     let dr = direktRef(q);
@@ -1219,16 +1516,20 @@
     }
     box.innerHTML = html + (SUCHE ? '' : `<p class="such-info">${T('Suchindex wird geladen …', 'جارٍ تحميل فهرس البحث …')}</p>`);
     if (terme.join('').length < 2) return;
-    let S;
-    try { S = await ladeSuche(); } catch (e) { box.insertAdjacentHTML('beforeend', '<div class="hinweis fehler">Der Suchindex ließ sich nicht laden (offline?).</div>'); return; }
+    const pS = ladeSuche();
+    pS.catch(() => {});
+    let TH = null;
+    try { TH = await ladeSucheThemen(); } catch (e) { TH = null; }
     if (suchText !== q || !$('#such-erg')) return;
-    const nT = S.nn.filter(([, h]) => terme.every((w) => h.includes(w)));
-    const tT = S.tn.filter(([, h]) => terme.every((w) => h.includes(w)));
+    const tT = TH ? themenTreffer(TH, terme, rx) : { html: '', n: 0 };
+    if (!SUCHE) box.innerHTML = html + tT.html + `<p class="such-info">${T('Verse und Notizen werden geladen …', 'جارٍ تحميل الآيات …')}</p>`;
+    let S;
+    try { S = await pS; } catch (e) { box.innerHTML = html + tT.html + '<div class="hinweis fehler">Der Suchindex für Verse und Notizen ließ sich nicht laden (offline?).</div>'; return; }
+    if (suchText !== q || !$('#such-erg')) return;
+    const nT = S.nn.filter(([, h]) => terme.every((w) => passtWort(h, w)));
     const vT = [];
-    for (const v of S.vn) if (terme.every((w) => v[2].includes(w))) vT.push(v);
-    if (tT.length) {
-      html += `<h2 class="abschnitt-titel">Themen (${tT.length})</h2><ul class="eintraege">${tT.slice(0, 20).map(([x]) => `<li><a class="eintrag such-thema" href="#/t/${esc(x[0])}${x[1] >= 0 ? '/ab' + x[1] : ''}"><span class="ref">Thema</span><span class="mitte"><b>${markiere(x[2], rx)}</b><small>${x[1] >= 0 ? esc(S.tt[x[0]] || '') + ' · ' : ''}${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`).join('')}</ul>${tT.length > 20 ? `<p class="such-info">… und ${tT.length - 20} weitere – Suche genauer eingrenzen.</p>` : ''}`;
-    }
+    for (const v of S.vn) if (terme.every((w) => passtWort(v[2], w))) vT.push(v);
+    html += tT.html;
     if (nT.length || vT.length) html += `<p class="such-legende">${legendeKnopf('Rahmen und Zeichen = vorherrschende Art · Legende', 'lg-rahmen')}</p>`;
     if (nT.length) {
       html += `<h2 class="abschnitt-titel">Notizen (${nT.length})</h2><ul class="eintraege">${nT.slice(0, 40).map(([x]) => { const [s, a] = refTeile(x[1]); return `<li><a class="eintrag${x[4] ? ' l-' + x[4] : ''}" href="#/s/${s}/${a}/${esc(x[0])}"><span class="ref">${esc(refHuebsch(x[1]))}</span><span class="mitte">${x[4] ? `<span class="leit-zeile">${leitMarke(x[4], 'notiz')}</span>` : ''}<b>${markiere(x[2], rx)}</b><small>${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`; }).join('')}</ul>${nT.length > 40 ? `<p class="such-info">… und ${nT.length - 40} weitere – Suche genauer eingrenzen.</p>` : ''}`;
@@ -1237,7 +1538,7 @@
       html += `<h2 class="abschnitt-titel">Verse (${vT.length})</h2><ul class="eintraege">${vT.slice(0, suchMehr).map((v) => { const l = S.l[`${v[0]}:${v[1]}`] || ''; return `<li><a class="eintrag${l ? ' l-' + l : ''}" href="#/s/${v[0]}/${v[1]}"><span class="ref">${v[0]}:${v[1]}</span><span class="mitte">${l ? `<span class="leit-zeile">${leitMarke(l, 'vers')}</span>` : ''}<small style="color:var(--ink);font-size:14.5px">${markiere(auszug(v[3], rx, 220), rx)}</small></span></a></li>`; }).join('')}</ul>
         ${vT.length > suchMehr ? `<p style="text-align:center"><button type="button" class="knopf" data-act="mehr">Weitere ${Math.min(100, vT.length - suchMehr)} Verse zeigen</button></p>` : ''}`;
     }
-    if (!dr && !sTreffer.length && !tT.length && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
+    if (!dr && !sTreffer.length && !tT.n && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
     box.innerHTML = html;
   }
 
@@ -1564,6 +1865,7 @@
     const top = weg[weg.length - 1];
     const an = !!top && histPos === top.i + 1;
     rueckEl.hidden = !an;
+    document.body.classList.toggle('mit-weg', an);     // Platz unten, damit die Leiste nichts verdeckt
     if (!an) return;
     const frueher = weg.slice(0, -1).slice(-3);
     $('#rueck-knopf span').textContent = T('Zurück zu ', 'رجوع إلى ') + (/^\d+:\d+/.test(top.label) ? refZeigen(top.label) : top.label);
@@ -1625,10 +1927,17 @@
       }
       return;
     }
-    if (vref && main.contains(vref) && ansicht.typ === 'thema') {
-      e.preventDefault();
-      wegSprung(vref.getAttribute('href'), $('#seitentitel').textContent || 'Thema');
-      return;
+    // Sprünge aus Dossier, Suche, Thesen, Filter, Index und Überschneidungen: „Zurück zu …“ führt genau an diese Stelle
+    const sprungLink = e.target.closest('a[href^="#/s/"], a[href^="#/t/"]');
+    if (sprungLink && main.contains(sprungLink) && WEG_VON[ansicht.typ] && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
+      const ziel = sprungLink.getAttribute('href');
+      const imSelben = ansicht.typ === 'thema' && THEMA && ziel.startsWith(`#/t/${THEMA.key}/`);
+      if (!imSelben && ziel !== location.hash) {
+        e.preventDefault();
+        if (ansicht.typ === 'thema') dossierOrt();
+        wegSprung(ziel, WEG_VON[ansicht.typ](sprungLink));
+        return;
+      }
     }
     const el = e.target.closest('[data-act]');
     if (!el) {
@@ -1700,7 +2009,15 @@
     else if (act === 'ort') { ortFilter = el.dataset.o; $$('[data-act="ort"]').forEach((b) => b.classList.toggle('an', b === el)); ortAnwenden(); }
     else if (act === 'fstatus') { filterStatus = el.dataset.s; const y = window.scrollY; await zeigeFilter(token, ansicht.k); window.scrollTo(0, Math.min(y, 120)); }
     else if (act === 'tfilter') { thesenFilter = el.dataset.s; const y = window.scrollY; await zeigeThesen(token); window.scrollTo(0, y); }
-    else if (act === 'sprung') sprungZu(el.dataset.id);
+    else if (act === 'sprung') { if (ansicht.typ === 'thema' && THEMA) geh(`#/t/${THEMA.key}/${el.dataset.id}`); else sprungZu(el.dataset.id); }
+    else if (act === 'inhalt') inhaltBlatt();
+    else if (act === 'inhalt-sprung') {
+      e.preventDefault();
+      blattZu();
+      if (THEMA) geh(`#/t/${THEMA.key}${el.dataset.id ? '/' + el.dataset.id : ''}`);
+    }
+    else if (act === 'qfilter') { querFilter = el.dataset.u; const y = window.scrollY; await zeigeQuer(token); window.scrollTo(0, Math.min(y, 160)); }
+    else if (act === 'abc') { const z = document.getElementById('abc-' + el.dataset.b); if (z) window.scrollTo(0, z.getBoundingClientRect().top + window.scrollY - kopf.offsetHeight - ($('.abc-leiste') ? $('.abc-leiste').offsetHeight : 0) - 8); }
     else if (act === 'tipp') {
       const ein = $('#such-ein'); const q = el.dataset.q; ein.value = q; suchMehr = 100;
       const r = direktRef(q);
