@@ -22,3 +22,5 @@ Nächster Schritt: Überblick je App (Größe, Versionen, Audio/Mikro-Stellen)
 - MEIN AMT: 55 Knöpfe getippt, alle mit Wirkung, alle belege/-Links + Sprungziele vorhanden, keine langen Aufgaben beim Tippen/Suchen (4×), 0 Fehler. Keine Änderung (Inhalt unangetastet).
 - TON-POST: Befund: nach App-Wechsel hing der laufende Teil bis zu 60 s (Wache), Hinweis „Verbindung langsam“. BEHOBEN ton.js (bei Rückkehr hängender Teil sofort neu). Test tp.cjs: neuer Versuch 143 ms nach Rückkehr, 2 Dateien angekommen, 0 Fehler. Kein SW/keine Version in Ton-Post.
 - Nächster Schritt: MV Spartricks-Filter + Version 16, dann Abschluss-Bericht.
+- 05:15 MV Version 16: sw.js CACHE mein-vorteil-16 (+Kommentar), README Cache-Stufe, test/filme-neu.test.mjs erwartet -16. Testlauf läuft (tests-logik/mv-tests2.txt). c2 Fotos 428/926/760 ok (Balken im Knopf, kein Überlauf). Krypto-grep = 0.
+- Nächster Schritt: MV-Testergebnis prüfen, dann Bericht (SubagentHandback).

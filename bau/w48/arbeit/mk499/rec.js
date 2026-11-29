@@ -26,7 +26,7 @@ function tonesOf(x,sr){
 const D=Det(sr);detPush(D,x);const T=detEnd(D),out=[];
 for(const[s0,e0]of T){
 const a=Math.max(0,s0-3*D.hop),b=Math.min(x.length,e0+6*D.hop);let pk=0;for(let n=a;n<b;n++){const v=Math.abs(x[n]);if(v>pk)pk=v;}
-const th=.3*pk;let s=a,e=b-1;while(s<b&&Math.abs(x[s])<th)s++;while(e>s&&Math.abs(x[e])<th)e--;
+const th=.1*pk;let s=a,e=b-1;while(s<b&&Math.abs(x[s])<th)s++;while(e>s&&Math.abs(x[e])<th)e--;
 out.push({s,e:e+1,pk});}
 return{tones:out,noise:D.noise==null?-140:D.noise};
 }
@@ -54,12 +54,12 @@ if(b-a<Math.round(.45*sr)){o.ok=false;why.push('Ton zu kurz');return o;}
 let e=0;for(let n=a;n<b;n++)e+=x[n]*x[n];o.rms=db(Math.sqrt(e/(b-a)));
 const T0=sr/CF(j),W=Math.min(Math.round(.1*sr),Math.max(64,b-a-Math.ceil(2.2*T0)-4));
 const[T1,c1]=peakLag(x,a,W,T0,Math.max(2,T0*.06));o.T=T1;o.c1=c1;o.cent=1200*Math.log2(T0/T1);
-o.cr=RS.map(r=>{const L=r*T1;if(a+L+W+2>=b+Math.round(.1*sr))return-1;return peakLag(x,a,W,L,1.5)[1];});
+o.cl=RS.map(r=>{const L=r*T1;if(a+L+W+2>=b+Math.round(.1*sr))return[0,-1];return peakLag(x,a,W,L,1.5);});o.cr=o.cl.map(z=>z[1]);
 return o;
 }
 async function toneSpec(x,o,sr,r){
-const W=Math.min(Math.round(.1*sr),Math.max(64,o.b-o.a-Math.ceil(2.2*o.T*r)-4));let L=r*o.T;const Mx=Math.max(1,Math.floor((o.b-o.a-W-8)/L));
-for(let M=Math.min(2,Mx);;M=Math.min(Mx,M*4)){const[Lm]=peakLag(x,o.a,W,M*L,2.5);if(Lm>0)L=Lm/M;if(M>=Mx)break;}
+const W=Math.min(Math.round(.1*sr),Math.max(64,o.b-o.a-Math.ceil(2.2*o.T*r)-4)),q=RS.indexOf(r),z=q>=0&&o.cl?o.cl[q]:null;let L=z&&z[0]>0?z[0]:r*o.T;const Mx=Math.max(1,Math.floor((o.b-o.a-W-8)/L));
+for(let M=1;;M=Math.min(Mx,M*4)){const[Lm]=peakLag(x,o.a,W,M*L,2.5);if(Lm>0)L=Lm/M;if(M>=Mx)break;}
 const J=Math.floor((o.b-o.a)/L),h=J>>1;
 const K=Math.max(1,Math.min(Math.round(64*r),Math.floor(.47*L))),N1=Math.floor(h*L),a2=o.a+Math.round(h*L),N2=Math.min(Math.floor(h*L),o.b-a2);
 const X1=await dft(x,o.a,N1,L,K),X2=await dft(x,a2,N2,L,K),am=new Float32Array(K+1),ph=new Float32Array(K+1);let ed=0,es=0;
