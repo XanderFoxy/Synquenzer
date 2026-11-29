@@ -1,5 +1,5 @@
 # Rohdaten daten/garfield.json -> Normformat fanseite-1
-import json, re
+import json, re, urllib.parse
 from fs_hilfe import Seite, satz, commons_bild
 
 def qs(x):
@@ -8,6 +8,21 @@ def qs(x):
 def datum(d):
     m = re.match(r'^(\d{4})-(\d\d)-(\d\d)$', d or '')
     return '%s.%s.%s' % (m.group(3), m.group(2), m.group(1)) if m else d
+
+def daten_de(t):
+    return re.sub(r'(\d{4})-(\d\d)-(\d\d)', lambda m: '%s.%s.%s' % (m.group(3), m.group(2), m.group(1)), t or '')
+
+def strip_tag(t):
+    """Datum des ersten Zeitungs-Strips (für den Archiv-Link), sonst None."""
+    if not t:
+        return None
+    m = re.search(r'(\d{4})-(\d\d)-(\d\d) \(Strip\)', t) or (re.match(r'^(\d{4})-(\d\d)-(\d\d)$', t))
+    return '%s/%s/%s' % m.groups() if m else None
+
+FANWIKI = {'Die Spinnen': 'Spiders', 'Die Waage': 'Scale', 'Hubert und Reba': 'Hubert and Reba', 'Die Buddy Bears': 'Buddy Bears',
+           'Vito und Nunzio': 'Vito Cappelletti', 'Die Comic-Welt aus „Garfield Gets Real“': 'Garfield Gets Real', 'Drusilla und Minerva': 'Drusilla and Minerva',
+           'Garfields Vorfahren': 'Garfield ancestors', 'Ràoul': 'Raoul', 'Louis': 'Louis mouse', 'Jons Eltern': 'Arbuckle', 'Garfields Mutter': 'Garfield mother',
+           'Garfields Großvater': 'Garfield grandfather', 'Der große böse Hund': 'Big Vicious Dog', 'Guido und Fluffy': 'Guido Fluffy', 'Binky der Clown': 'Binky the Clown'}
 
 def spiel_plakette(st):
     s = st.lower()
@@ -35,9 +50,12 @@ def baue(roh, info):
         name = b['datei_url'].split('/')[-1]
         import urllib.parse
         i = info.get(urllib.parse.unquote(name), {})
-        src, alt, w, h = commons_bild(b['datei_url'], i)
-        S.bild(b['id'], src=src, alt_src=alt, w=w, h=h, titel=b['titel'], urheber=b['urheber'], lizenz=b['lizenz'],
-               lizenz_url=b.get('lizenz_url'), seite=b['seite_url'])
+        src, alt, w, h, alt2 = commons_bild(b['datei_url'], i)
+        extra = {k: b[k] for k in ('form', 'wort') if b.get(k)}
+        if b.get('form') in ('panel', 'streifen'):
+            extra['gross'] = b['datei_url']
+        S.bild(b['id'], src=src, alt_src=alt, alt2=alt2, w=w, h=h, titel=b['titel'], urheber=b['urheber'], lizenz=b['lizenz'],
+               lizenz_url=b.get('lizenz_url'), seite=b['seite_url'], **extra)
         bild_zu.setdefault(b['passt_zu'], []).append(b['id'])
     def bilder_fuer(schluessel):
         return bild_zu.pop(schluessel, None)
@@ -60,6 +78,18 @@ def baue(roh, info):
         {'k': 'Original', 'liste': sb['stimmen_original']}, {'k': 'Deutsch', 'liste': sb['stimmen_deutsch']},
         {'k': 'Deutsche Namen', 'v': sb['deutsche_namen']}])
 
+    st = g['strips']
+    B = S.bereich('strips', 'Strips & Bilder', 'Strip des Tages, Ur-Strips, Fotos', 'zeitung')
+    sk = {k: v for k, v in st['strip'].items() if k != 'quelle'}
+    B.block('strip', q=S.q(st['strip']['quelle']), **sk)
+    B.text(st['jon_text'], titel='Garfield, wie ihn kaum jemand kennt', q=st['jon_quellen'])
+    sf = st['streifen']
+    B.block('streifen', titel=sf['titel'], intro=sf['intro'], quelle_text=sf['quelle_text'], eintraege=sf['eintraege'],
+            q=S.q(sf['liste_quelle']))
+    B.block('bilder', titel='Garfield in der echten Welt', bilder=bilder_fuer('strips:welt'))
+    B.block('links', titel='Die Figuren offiziell ansehen', links=[{'t': x['titel'], 'u': x['url']} for x in st['figurenseiten']])
+    B.text(st['warum'], titel='Warum hier keine neueren Comic-Bilder?', ton='frage')
+
     B = S.bereich('zeitleiste', 'Zeitleiste', '1945 bis heute', 'uhr')
     karten = []
     for z in g['zeitleiste']:
@@ -80,12 +110,25 @@ def baue(roh, info):
     B = S.bereich('figuren', 'Figuren', 'Jon, Odie, Nermal & Co.', 'figuren')
     karten = []
     for f in g['figuren']:
-        chips = [{'t': 'erster Auftritt ' + datum(f['erster_auftritt'])}] if f.get('erster_auftritt') else []
+        chips = [{'t': f['gruppe']}]
+        ea = f.get('erster_auftritt')
+        if ea:
+            chips.append({'t': ('erster Auftritt ' if re.match(r'^\d{4}', ea) else 'zuerst in ') + daten_de(ea)})
         unter = f['art']
         if f.get('deutsch') and f['deutsch'] != f['name']:
             unter += ' · deutsch: ' + f['deutsch']
-        karten.append(B.karte(f['name'], f['text'], unter=unter, chips=chips, q=qs(f)))
-    B.karten(karten)
+        text = f['text'] + (' ' + f['text2'] if f.get('text2') else '')
+        links = []
+        tag = strip_tag(ea)
+        if f.get('figurenseite'):
+            links.append({'t': 'So sieht %s aus' % f['name'].split(' ')[0].replace('Dr.', 'Liz'), 'u': f['figurenseite']})
+        else:
+            links.append({'t': 'So sieht %s aus (Fan-Wiki)' % (f['name'] if len(f['name']) < 22 else 'das aus'),
+                          'u': 'https://garfield.fandom.com/wiki/Special:Search?query=' + urllib.parse.quote(FANWIKI.get(f['name'], f['name']))})
+        if tag:
+            links.append({'t': 'Erster Auftritt im Archiv', 'u': 'https://www.gocomics.com/garfield/' + tag})
+        karten.append(B.karte(f['name'], text, unter=unter, chips=chips, links=links, q=qs(f), bilder=bilder_fuer('figur:' + f['name'])))
+    B.karten(karten, filter='chips', intro=g['figuren_hinweis'])
 
     c = g['comics']
     B = S.bereich('comics', 'Comics & Strips', 'Erster Strip, Bände, Archive', 'heft')
@@ -134,19 +177,28 @@ def baue(roh, info):
     B = S.bereich('spiele', 'Spiele', 'Was es gab und was es noch gibt', 'spiel')
     B.text(g['spiele_hinweis']['warum_spiele_verschwinden'], titel='Warum gute Spiele verschwinden', ton='frage',
            q=g['spiele_hinweis']['quellen'])
+    sh = g['spiele_hinweis']
+    B.text(sh['vollstaendig'], titel='Sind wirklich alle Spiele dabei?', ton='hinweis', q=[q for q in sh['quellen'] if 'merchandise' in q])
+    B.block('punkte', titel='Die neuesten Spiele', punkte=['%s – „%s“ (%s; %s)' % (x['neu'], x['titel'], x['plattform'], x.get('entwickler') or '')
+                                                         for x in g['spiele'] if x.get('neu')], stil='haken')
     karten = []
     for x in g['spiele']:
         unter = ' · '.join(v for v in [x['jahr'], x['plattform'], x.get('entwickler')] if v)
         pl = spiel_plakette(x['status'])
         mehr = x['status'] if len(x['status']) > 30 else None
-        gruppe = pl['t']
+        jz = re.search(r'(\d{4})', x['jahr'])
+        gruppe = '%ser' % (int(jz.group(1)) // 10 * 10) if jz else 'ohne Jahr'
         if not mehr:
             pl = {'t': x['status'], 'ton': pl['ton']}
         chips = []
+        if x.get('neu'):
+            chips.append({'t': 'neu', 'ton': 'akzent'})
         if 'Fattest' in x['titel']:
             chips.append({'t': 'das Urlaubs-Fressspiel', 'ton': 'akzent'})
         karten.append(B.karte(x['titel'], x['warum_besonders'], unter=unter, plakette=pl, mehr=mehr, chips=chips, f=gruppe, q=qs(x)))
-    B.karten(karten, titel='Alle Spiele', filter='plakette')
+    B.karten(karten, titel='Alle %d Spiele, neueste zuerst' % len(karten), filter='jahrzehnt')
+    B.block('punkte', titel='Heute noch neu zu bekommen', punkte=[x['titel'] + ' (' + x['jahr'] + ')' for x in g['spiele']
+                                                              if spiel_plakette(x['status'])['t'] == 'erhältlich'], stil='haken')
     bl = g['spiele_bestenliste']
     B.block('punkte', titel='Die Fan-Lieblinge', punkte=bl['fuer_fans'], stil='rang')
     B.block('punkte', titel='Kurioses aus der Spielegeschichte', punkte=bl['kurios'])
@@ -190,6 +242,8 @@ def baue(roh, info):
     B.block('punkte', titel='Was noch nicht sicher ist', punkte=g['unsicher'], ton='unsicher')
     B.text(g['bilder_hinweis'], titel='Zu den Fotos')
     B.block('quellen', titel='Alle Quellen')
+
+    S.d['strip'] = dict(sk, mehr={'t': 'Mehr Strips & Ur-Strips von 1976', 'u': '#/b/strips'}, bild=S.d['bilder'].get('garfield-1976'))
 
     # übrige Bilder nicht verlieren
     rest = [i for ids in bild_zu.values() for i in ids]

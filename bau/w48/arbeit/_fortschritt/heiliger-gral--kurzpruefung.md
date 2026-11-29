@@ -6,3 +6,7 @@ Start 29.11. – Schritte:
 - [x] Browser-Test 428x926, 926x428, 760x1000: 285/285 OK (werkzeug-app/test.cjs), Bilder pruefbilder/kurz
 - [ ] 15 Stichproben
 - [ ] Bericht
+- [x] 15 Stichproben (je 1 Kategorie aus 15 Bereichen, Liste: arbeit/gral/pruefbilder/kurz/stichproben.txt)
+  - Fehler gefunden+behoben: umdenker-musik/polyphone-audiobearbeitung „Melodyne mit DNA" stand mit 241 € (= assistant OHNE DNA) -> 499 € (editor, wie in musik-software). Quelle daten/umdenker-musik.json + notizen/umdenker_musik_teil1.py, App neu gebaut (Version 20261129-2af61863)
+  - Weston „Die Kunst des guten Arguments" geprüft: Reclam 2020 (notizen/bgg-recherche.md) – richtig
+- [ ] Test nach Neubau

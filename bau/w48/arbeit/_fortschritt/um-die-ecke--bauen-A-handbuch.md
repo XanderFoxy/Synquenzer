@@ -13,3 +13,5 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/  Ausgabe: app/
 - 05:20 app/stil.css fertig (Papier-Look, Reiter, Karten, Balken, Finger-weg, Mythos-Stempel, quer/Falt-Medienregeln)
 - verschlanken.py: Shop-Suchlinks (ein Händler) -> Preisvergleich-Suche
 - Nächster: app/app.js (Motive, Router, Seiten), index.html
+- 05:35 app/motive.js (40 eigene Strichmotive + Startbild Ecke), app/app.js (Router, Start/Kapitel/Kniff/Suche/Merkliste, Kombinator, Finder), index.html, manifest.webmanifest, icon.svg, sw.js (VERSION ude-1) geschrieben, node --check ok
+- Nächster: Icons PNG (180/192/512) per Playwright aus icon.svg; Testlauf bau-app/test.cjs
