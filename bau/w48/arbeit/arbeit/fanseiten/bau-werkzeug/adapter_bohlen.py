@@ -6,7 +6,6 @@ from musik_hilfe import (SUCH, SORTIERUNG, JAHRZEHNTE, CHARTS, datum, jahr_aus, 
                          sortkey, beleg, BELEG, MARKE, marken_raus)
 from musik_orte import orte_aus, karte_fuer
 
-ALPHAVILLE_SEITE = 'https://alphaville-archiv.pages.dev/'
 
 # ---- bewusst nicht gezeigt (wird beim Bau gefüllt; jede Regel mit Grund) ----
 _AUS = set()
@@ -112,12 +111,6 @@ def baue(r, info):
     B.text('Diese Seite zeigt nur offizielle Veröffentlichungen laut den Wikipedia-Diskografien: keine Fan-Remixe, keine KI-Versionen, keine Bootlegs. '
            'Songtexte stehen hier nicht – der Knopf „Songtext“ führt zu einem Anbieter mit Lizenz der Musikverlage. Fotos gibt es keine, weil kein freies Bild '
            'geprüft werden konnte; Albumcover sind geschützt.', titel='Nur Offizielles', ton='hinweis')
-    alph = pr['alphaville_marian_gold']
-    B.text('%s Geprüft wurden u. a. die Wikipedia-Liste seiner Autorenbeteiligungen und Produktionen (%s), die Artikel und Diskografien zu Alphaville und Marian Gold '
-           'sowie eine Websuche – ohne Treffer. %s' % (alph['aussage'], alph['geprueft'][0]['quelle'].split('(')[-1].rstrip(')'), alph['zum_vergleich']),
-           titel='Und Alphaville?', ton='frage', q=U([x.get('url') for x in alph['geprueft']]))
-    _AUS.update({'/produktionen/alphaville_marian_gold/aussage', '/produktionen/alphaville_marian_gold/zum_vergleich'})
-    B.block('links', titel='Zur Alphaville-Fanseite', links=[{'t': 'Alphaville & Marian Gold – Fan-Archiv', 'u': ALPHAVILLE_SEITE}])
 
     # =================== Zeitleiste ===================
     B = S.bereich('zeitleiste', 'Zeitleiste', 'Von Berne bis heute', 'uhr')
@@ -349,8 +342,7 @@ def baue(r, info):
     B.block('links', titel='Selbst nachschlagen', links=[{'t': 'Werkdatenbank der Verwertungsgesellschaft (Autoren je Lied)', 'u': 'https://portal.gema.de/app/repertoiresuche/werksuche'},
                                                           {'t': 'Wikipedia-Liste aller Autorenbeteiligungen und Produktionen', 'u': pr['meta']['quellen'][0]['url']}])
     B.block('punkte', titel='Pseudonyme in den Credits', punkte=pr['meta']['pseudonyme_als_autor_produzent'], intro='Diese Namen stehen in der Liste für Bohlen selbst:')
-    _AUS.update({'/produktionen/alphaville_marian_gold/ergebnis', '/produktionen/alphaville_marian_gold/nicht_geprueft'})
-    _AUS.update('/produktionen/alphaville_marian_gold/geprueft[%d]/%s' % (i, k) for i in range(10) for k in ('quelle', 'auch_alphaville_titel_gesucht'))
+    _AUS.add('/produktionen/alphaville_marian_gold')   # bewusst kein Querverweis zur Alphaville-Seite (eigenständige Seiten, Wunsch 29.11.)
 
     # =================== Auftritte ===================
     B = S.bereich('auftritte', 'Auftritte', 'TV, Konzerte, Tourneen & nächste Termine', 'mikro')

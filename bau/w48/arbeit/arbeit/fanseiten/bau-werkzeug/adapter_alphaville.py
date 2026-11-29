@@ -6,11 +6,11 @@ from musik_hilfe import (SUCH, SORTIERUNG, JAHRZEHNTE, CHARTS, datum, jahr_aus, 
                          MARKE, marken_raus, fuer_leser, ohne_marken)
 from musik_orte import orte_aus, karte_fuer
 
-BOHLEN_SEITE = 'https://bohlen-archiv.pages.dev/'
 _AUS = set()
 _AUS_PRAEFIX = ['/hinweise/apple_music', '/hinweise/youtube',        # Bau-Hinweise zu den Suchlinks; die Regeln stehen in eigenen Worten unter „Quellen“
                 '/marian_gold/privates_bewusst_weggelassen',            # Privates bleibt draußen
-                '/konzerte/setlist_fm_beleg', '/format', '/stand', '/titel']
+                '/konzerte/setlist_fm_beleg', '/format', '/stand', '/titel',
+                '/verbindung_dieter_bohlen']                             # bewusst kein Querverweis zur Bohlen-Seite (eigenständige Seiten, Wunsch 29.11.)
 
 def auslassen(pfad, text):
     if pfad in _AUS or any(pfad == p or pfad.startswith(p + '/') for p in _AUS_PRAEFIX):
@@ -76,15 +76,6 @@ def baue(a, info):
     B.text('Diese Seite zeigt nur offizielle Veröffentlichungen und Remixe laut Wikipedia und Album-Credits: keine Fan-Remixe, keine KI-Versionen, keine Bootlegs. '
            'Songtexte stehen hier nicht – der Knopf „Songtext“ führt zu einem Anbieter mit Lizenz der Musikverlage. Fotos gibt es keine, weil kein freies Bild '
            'geprüft werden konnte; Albumcover sind geschützt.', titel='Nur Offizielles', ton='hinweis')
-    v = a['verbindung_dieter_bohlen']
-    gep = '; '.join(fuer_leser(g['was']) for g in v['geprueft'])
-    B.text('%s Geprüft: %s. %s' % (v['aussage'], gep, fuer_leser(v['verwechslungsgefahr'])),
-           titel='Und Dieter Bohlen?', ton='frage', q=U([q for g in v['geprueft'] for q in g['quellen']]))
-    _AUS.update({'/verbindung_dieter_bohlen/aussage', '/verbindung_dieter_bohlen/verwechslungsgefahr', '/verbindung_dieter_bohlen/ergebnis'})
-    _AUS.update('/verbindung_dieter_bohlen/geprueft[%d]/was' % i for i in range(len(v['geprueft'])))
-    B.block('punkte', titel='Nur Berührungspunkte', punkte=[x['text'] for x in v['nur_beruehrungspunkte']],
-            q=Q([q for x in v['nur_beruehrungspunkte'] for q in x['quellen']]))
-    B.block('links', titel='Zur Bohlen-Fanseite', links=[{'t': 'Dieter Bohlen, Modern Talking & Blue System – Fan-Archiv', 'u': BOHLEN_SEITE}])
     WEB = {'https://www.alphaville.earth/': 'Offizielle Website der Band', 'https://www.alphaville.info/': 'Band-Neuigkeiten („Moonbase“)',
            'https://www.alphaville.org/': 'Fan-Forum', 'https://music.apple.com/de/artist/alphaville/4157274': 'Alphaville beim Musikdienst (Künstlerseite)'}
     B.block('links', titel='Weblinks', links=[{'t': WEB.get(w['url'], ohne_marken(w['name'])), 'u': w['url']} for w in a['weblinks']])

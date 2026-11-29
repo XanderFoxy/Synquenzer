@@ -1,8 +1,10 @@
 # autark-pruefen – Fortschritt
 Start 2026-11-29. Aufgabe: adversariale Prüfung App scratchpad/arbeit/autark/app/.
-## Stand
-- [ ] 1 Sicherheit/Polarität vs kabel/ergebnis.md
-- [ ] 2 Powerbanks Datenblatt
-- [ ] 3 Boxen 10 Angaben
-- [ ] 4 Links/Bilder
-- [ ] 5 UI/Teilen/offline/Konsole
+Netz: Herstellerseiten (anker.com, service.anker.com, ugreen.com) gesperrt -> nur WebSearch-Auszüge.
+## Befunde
+- (1) 8 Beispielgeräte vs kabel/ergebnis.md: Werte stimmen (V/A/Pol/Sicherheit). Perform-VK-Beleg nennt "B&H", ergebnis nennt Adorama/Sonovente -> angleichen.
+- (1) FEHLER Sicherheit: logik.pruefe() gibt "passt" (grün) bei nur Händler-belegter Polarität (z. B. Asobilor 9V -> GAIA, myVolts PDT12P1 -> reface); geraetKarte zeigt passt_zu mit grüner LED auch bei "nur wenn Messung..."; kabel()-Titel ohne "erst messen" bei wahrscheinlich; Kfz->Hohlstecker ohne Messhinweis; Fußtext "vom Hersteller belegt ist sicher".
+- (2) Powerbanks: UGREEN 130W C1 12V3A/15V3A ok, C2 ohne 15V ok; Prime 26K 12V3A/15V3A an beiden C ok; Anker A1695: Anker-Seiten widersprechen (12V 3A vs 12V 1,5A an USB-C) -> konservativ 1,5 A rechnen, Hinweis. USB-A A1695 5V3A/9V2A/12V1,5A 33W (NZ/UK).
+- (3) Boxen geprüft: Thump GO f/Akku ok, 200 W laut Händler "Spitze", SPL 115 offen; EON ONE Compact alles ok; S1 Pro+ ok, 109 dB = Spitze (Dauer 103); STAGEPAS 1K mkII ok; CUBE Street II Akku ok.
+## Nächster Schritt
+- weitere Boxen (Soundboks Go, Hyperboom, iLoud MM Pro, Minirig 4, CUBE Street EX, Thump GO SPL), dann Fixes in logik.js/app.js/_bau_powerbanks.py/boxen-Daten, Tests.
