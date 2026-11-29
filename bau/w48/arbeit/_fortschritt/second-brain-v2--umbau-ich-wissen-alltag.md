@@ -18,3 +18,6 @@ Start: 2026-11-29
 - Amt: seine eigenen Aussagen ja (mit Datum), KEINE Bescheid-Inhalte/Grok-Entwurf/Nummern/Orte/Namen (AGENTS §10)
 - Sachbearbeiterin statt Namen; Vater als Rolle; Orte weg (nur Sachsen)
 - wie-man-ihm-hilft F2/F4 an Regel 29.11. angepasst (Vermerk im Text)
+- ERLEDIGT (Skript, 21 Dateien): ich/{denkweise,kommunikation,arbeitsweise,mindset-und-reflexion,staerken-und-werte,wie-man-ihm-hilft,zusammenarbeit-mit-ki}, 30-wissen/{9 Themen}, gesundheit-und-psyche/{belastung-und-grenzen,gesundheit-und-ruhe} (+ Ergänzungen aus Quellen), geld-und-amt/{krypto-und-trading,sparen-und-angebote}, alltag/lebensumstaende. Daten: $S/_fortschritt/sb2_ich_wissen_alltag_daten.py
+## Nächster Schritt
+- Stichprobe prüfen; dann von Hand: geld-und-amt/{geld-ueberblick,amt-und-schriftverkehr,_moc}, beziehungen/{menschen-als-rollen,_moc}, gesundheit-und-psyche/_moc, alltag/_moc, ich/_moc, 30-wissen/_moc; dann Lint + Datenschutz-grep

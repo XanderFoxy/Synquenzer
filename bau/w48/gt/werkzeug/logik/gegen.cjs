@@ -103,14 +103,14 @@ const SZ = {
   async mehrfach(b) { // schnelles Mehrfachtippen auf Start (5×), dann Ablauf
     const { p, fehler } = await neu(b, { cpu: 4 });
     await p.goto(U + '#uebung/vokal-leiter'); await p.waitForSelector('.tr-start'); await schneller(p);
-    for (let i = 0; i < 5; i++) await p.locator('.tr-start').tap({ noWaitAfter: true });
+    for (let i = 0; i < 5; i++) await p.locator('.tr-start').tap({ noWaitAfter: true, force: true });
     await p.waitForTimeout(1500);
     const a = await zustand(p);
     const letzte = await naechsterFertig(p, 0);
     const z = await zustand(p);
     // jetzt mitten im Durchgang 3× schnell: Stopp / Fortsetzen / Stopp
     await inDurchgang(p, 2, /Jetzt du|Hör zu/);
-    for (let i = 0; i < 3; i++) await p.locator('.tr-start').tap({ noWaitAfter: true });
+    for (let i = 0; i < 3; i++) await p.locator('.tr-start').tap({ noWaitAfter: true, force: true });
     await p.waitForTimeout(700);
     const c = await zustand(p);
     return { a, letzte, z, c, lt: await p.evaluate(() => window.__lt), fehler };
