@@ -14,3 +14,6 @@ Arbeitsordner Prüfung: scratchpad/koran15/pruef/
 - [x] Teil 1c: Berichtigungen koran15/pruef/korrektur.py (idempotent, auf dossiers/ + dossiers-1-5/), 15 Ersetzungen + 2 Quellen; Sicherung vorher .sicherung/koran-dossiers-vor-pruef15/
   FIX: Dtn 32,8 (nur 4QDtn j), Kuntillet C14, Gen 14,22 Textzeugen, Götterfamilie = Bild des Korans, alihah 34, Gen 3,20 vor Vertreibung, Hebat, Sir 25,24, Y-Adam 160-310 ka (Text+Tabelle), Poznik, Hu-Verteidigung gestrichen, Jes 34,14 rufen, Schwein-These Islam neutral
 - Nächster Schritt: Teil 2 Überschneidungen (register/ueberschneidungen.json Ziele inhaltlich), dann bau.py
+- [x] Teil 2: Überschneidungen 60/60 Ziele inhaltlich richtig (koran15/pruef/ueb_pruef.py, Log ueb_pruef.log); 5 Sätze berichtigt (eva-chawwa, dtn-32-8, elohim-einzahl-verb, koran-wir, schwein-sarazenen)
+  Stichwortindex: 20 falsche Ziele entfernt (Namenskollisionen: David Clines/Hume…, Samuel Noah Kramer, Nuh Ha Mim Keller, Nūḥ ibn Abī Maryam, Muqatil ibn Sulaiman, Alexander Heidel, al-Hira, Hunderte; Wortmitte: diagnostiziert/agnostisch, Dschalalain, unverfälscht) – koran15/pruef/index_kollision.py + index_fix.py (Liste index_weg.json); auf register/ + dossiers-1-5/
+- Nächster Schritt: bau.py neu (arbeit/koran/werkzeug/bau.py), Tests, dann Teil 3 Bedienung

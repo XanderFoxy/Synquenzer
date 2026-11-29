@@ -17,3 +17,4 @@ Start: 2026-11-29. Arbeitsordner: arbeit/umdieecke/buchlook/
 - Life Hacks: Original Adams Media 2014, 304 S.; rororo-Ausgabe in dieser Runde nicht bestätigt.
 - Unipart: kein weiterer Beleg.
 - Nächster Schritt: vergleich.json per Skript bauen (buchlook/bau_vergleich.py), dann stil.md
+- vergleich.json gebaut (bau_vergleich.py), nächster Schritt stil.md
