@@ -3,8 +3,8 @@
  "warum":"Russland hat kein amtliches Nationalgericht, und die Wikipedia-Liste nennt gleich zehn Kandidaten. Pelmeni sind im ganzen Land Alltagsessen und im In- und Ausland eines der bekanntesten russischen Gerichte. Ehrlich: Historisch gilt die Kohlsuppe Schtschi (‚Schtschi da kascha – pischtscha nascha‘) als das eigentliche Volksgericht, und im Ausland kennt man Bœuf Stroganoff, den Olivier-Salat und Bliny oft besser – alle sind hier vertreten. Borschtsch steht bei der Ukraine, wo die UNESCO seine Kochkultur 2022 als Erbe aufgenommen hat.",
  "quelle":"https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Pelmeni ; https://en.wikipedia.org/wiki/Russian_cuisine"},
 "korrekturen":[
- {"gericht":"Pelmeni (sibirische Teigtaschen)","feld":"original","alt":"Pelmeni","neu":"Pelmeni (пельмени)","grund":"Originalname auch in kyrillischer Schrift angeben, wie bei anderen Ländern mit eigener Schrift (z. B. Griechenland).","quelle":"https://ru.wikipedia.org/wiki/Пельмени"},
- {"gericht":"Schtschi (Kohlsuppe)","feld":"original","alt":"Shchi","neu":"Shchi (щи)","grund":"Originalname auch in kyrillischer Schrift angeben.","quelle":"https://ru.wikipedia.org/wiki/Щи"}],
+ {"gericht":"Pelmeni (sibirische Teigtaschen)","feld":"original","alt":"Pelmeni","neu":"Pelmeni (пельмени)","grund":"Originalname auch in kyrillischer Schrift angeben, wie bei anderen Ländern mit eigener Schrift (z. B. Griechenland).","quelle":"https://en.wikipedia.org/wiki/Pelmeni"},
+ {"gericht":"Schtschi (Kohlsuppe)","feld":"original","alt":"Shchi","neu":"Shchi (щи)","grund":"Originalname auch in kyrillischer Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Shchi"}],
 "weltberuehmt_vorhandene":[],
 "neue_gerichte":[
 {"name":"Russische Pfannkuchen","original":"Bliny (блины)",
@@ -31,7 +31,7 @@
  "portionen":4,
  "schritte":["Das Fleisch in 1 cm dicke, 5 cm lange Streifen schneiden, salzen und pfeffern.","Öl in einer großen Pfanne sehr heiß werden lassen und das Fleisch portionsweise 1–2 Minuten scharf anbraten; herausnehmen.","Butter in die Pfanne geben, Zwiebel fein gewürfelt und nach Wunsch die Pilze in Scheiben 5 Minuten braten.","Mehl darüberstäuben, kurz anschwitzen, mit Brühe ablöschen und den Senf einrühren; 3 Minuten köcheln lassen.","Hitze reduzieren, Schmand einrühren und das Fleisch mit dem ausgetretenen Saft zurück in die Soße geben.","Nur noch erhitzen, nicht kochen, und mit Kartoffelpüree oder Bandnudeln servieren."],
  "zeit_min":35,"schwierigkeit":"leicht",
- "quellen":["Wikipedia (en): Beef Stroganoff|https://en.wikipedia.org/wiki/Beef_Stroganoff","Wikipedia (en): Elena Molokhovets|https://en.wikipedia.org/wiki/Elena_Molokhovets"],
+ "quellen":["Wikipedia (en): Beef Stroganoff|https://en.wikipedia.org/wiki/Beef_Stroganoff","Wikipedia (en): A Gift to Young Housewives (Jelena Molochowez)|https://en.wikipedia.org/wiki/A_Gift_to_Young_Housewives"],
  "weltberuehmt":True,"weltberuehmt_grund":"Als ‚Beef Stroganoff‘ auf Speisekarten und in Kochbüchern auf allen Kontinenten verbreitet."},
 {"name":"Olivier-Salat (Russischer Salat)","original":"Salat Olivje (салат Оливье)",
  "kurz":"Gewürfelte Kartoffeln, Möhren, Erbsen, Gewürzgurken, Ei und Fleisch oder Wurst in Mayonnaise – der Salat zu jedem russischen Neujahrsfest. In vielen Ländern als ‚Russischer Salat‘ bekannt (z. B. Spanien: ensaladilla rusa).",
