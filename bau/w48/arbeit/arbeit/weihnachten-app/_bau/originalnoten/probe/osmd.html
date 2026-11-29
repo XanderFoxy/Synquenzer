@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#0d1226;font-family:sans-serif} #blatt{background:#fffaf0;margin:8px;border-radius:12px;overflow:hidden}</style>
+<script src="../lib/opensheetmusicdisplay-1.8.9.min.js"></script></head><body><div id="blatt"></div>
+<script>
+var p=new URLSearchParams(location.search), f=p.get('f')||'stille-nacht-original', z=+(p.get('z')||1), dp=p.get('dp')||'default';
+var osmd=new opensheetmusicdisplay.OpenSheetMusicDisplay('blatt',{autoResize:false,backend:'svg',drawingParameters:dp,drawTitle:false,drawSubtitle:false,drawComposer:false,drawLyricist:false,drawCredits:false,drawPartNames:false,drawPartAbbreviations:false,followCursor:false,
+ cursorsOptions:[{type:0,color:'#c8102e',alpha:0.35,follow:false}]});
+fetch('../../../daten/noten/original/'+f+'.musicxml').then(r=>r.text()).then(x=>osmd.load(x)).then(function(){osmd.zoom=z;osmd.render();osmd.cursor.show();
+ var steps=[];var c=osmd.cursor;c.reset();var i=0;while(!c.iterator.EndReached&&i<2000){steps.push({t:c.iterator.currentTimeStamp.RealValue*4,m:c.iterator.CurrentMeasureIndex,top:parseFloat(c.cursorElement.style.top),left:parseFloat(c.cursorElement.style.left),h:parseFloat(c.cursorElement.style.height)});c.next();i++;}
+ window.STEPS=steps; c.reset(); window.FERTIG=true;}).catch(e=>{window.FEHLER=String(e);console.error(e)});
+</script></body></html>
