@@ -29,3 +29,4 @@ Eigener Bauordner: scratchpad/arbeit/musik/charts90-mo-bau/
 - 04:05 alben/en_alben.json fertig (177); baue.py: Album-vor-Single, Künstler-Sammlung, Label-Kürzung, gleiche-Künstler-Vorlage
 - 04:10 charts-1990er.mo.json gebaut: 246 Lieder (93 Nr.1, 108 Top20, 45 UK/US), 240 geprüft. Nächster Schritt: pruefe.py, Abgleich mit Parallel-Datei, dann nach daten/ kopieren
 - 04:17 Feinschliff (Label der Single, Albumname aus Link-Text, DE-Chart erster Eintrag bei passender Infobox); pruefe.py ok
+- 04:20 Parallel-Datei daten/charts-1990er.json (215 Lieder, 03:48) gesichert als kopie/fremd_charts-1990er.json; Abgleich läuft

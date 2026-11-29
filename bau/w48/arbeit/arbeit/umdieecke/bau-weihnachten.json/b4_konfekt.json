@@ -25,9 +25,16 @@
         "kniff_eur": 3.0,
         "hinweis": "Zutaten geschätzt (Butter Nov 2026: 1,15 € für 250 g); ergibt rund 40 Stück. Gekaufter Stollen schwankt je nach Qualität zu stark für einen Richtwert."
       },
-      "zeit": { "ueblich_min": 240, "kniff_min": 45 },
+      "zeit": {
+        "ueblich_min": 240,
+        "kniff_min": 45
+      },
       "kaufen": [
-        { "was": "Magerquark", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=magerquark" }
+        {
+          "was": "Magerquark",
+          "wo": "Supermarkt",
+          "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=magerquark"
+        }
       ],
       "grenzen": "Kein echter Hefestollen: lockerer und kuchiger, weniger buttrig. Hält kürzer – gut verpackt innerhalb von etwa ein bis zwei Wochen essen. „Dresdner Stollen“ ist eine geschützte Herkunftsbezeichnung und darf so nicht heißen. Die Backzeit für die kleinen Stücke ist ein Erfahrungswert, nicht aus einer Quelle – lieber prüfen.",
       "gefahr": "keine",
@@ -35,9 +42,18 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Quark-Öl-Teig: Grundrezept, ohne Hefe und Ruhezeit (Utopia)", "url": "https://utopia.de/ratgeber/quark-oel-teig-grundrezept-mit-einfacher-anleitung/" },
-        { "titel": "Einfacher Quarkstollen (Bake to the Roots)", "url": "https://baketotheroots.de/einfacher-quarkstollen-ohne-rosinen" },
-        { "titel": "Stollen (Gebäck) – Quarkstollen, Dresdner Stollen g. g. A. (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Stollen_(Geb%C3%A4ck)" }
+        {
+          "titel": "Quark-Öl-Teig: Grundrezept, ohne Hefe und Ruhezeit (Utopia)",
+          "url": "https://utopia.de/ratgeber/quark-oel-teig-grundrezept-mit-einfacher-anleitung/"
+        },
+        {
+          "titel": "Einfacher Quarkstollen (Bake to the Roots)",
+          "url": "https://baketotheroots.de/einfacher-quarkstollen-ohne-rosinen"
+        },
+        {
+          "titel": "Stollen (Gebäck) – Quarkstollen, Dresdner Stollen g. g. A. (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Stollen_(Geb%C3%A4ck)"
+        }
       ],
       "beleg": "geprüft",
       "beste_wahl": false
@@ -62,9 +78,16 @@
         "kniff_eur": 1.5,
         "hinweis": "Schätzwerte für ca. 25 Kugeln; Kuchenreste mit 0 € gerechnet, Kuvertüre 200 g 1,99 € (2026)."
       },
-      "zeit": { "ueblich_min": 60, "kniff_min": 25 },
+      "zeit": {
+        "ueblich_min": 60,
+        "kniff_min": 25
+      },
       "kaufen": [
-        { "was": "Schokostreusel", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schokostreusel" }
+        {
+          "was": "Schokostreusel",
+          "wo": "Supermarkt",
+          "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schokostreusel"
+        }
       ],
       "grenzen": "Nur Reste nehmen, die noch einwandfrei sind – kein Schimmel, keine Sahne- oder Quarkfüllung. Ohne Konservierung kurz haltbar. Die Konsistenz hängt vom Kuchen ab, Mengen müssen angepasst werden.",
       "gefahr": "vorsicht",
@@ -72,7 +95,10 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Rumkugel – auch auf Gebäckbasis (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Rumkugel" }
+        {
+          "titel": "Rumkugel – auch auf Gebäckbasis (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Rumkugel"
+        }
       ],
       "beleg": "geprüft",
       "beste_wahl": false
@@ -97,9 +123,16 @@
         "kniff_eur": 3.0,
         "hinweis": "Zutaten für rund 300 g geschätzt (Mandeln ca. 2,50 € je 200 g). Für Marktpreise je 100 g wurde keine verlässliche aktuelle Quelle gefunden."
       },
-      "zeit": { "ueblich_min": null, "kniff_min": 20 },
+      "zeit": {
+        "ueblich_min": null,
+        "kniff_min": 20
+      },
       "kaufen": [
-        { "was": "Mandeln, ganz, mit Haut", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=mandeln+ganz" }
+        {
+          "was": "Mandeln, ganz, mit Haut",
+          "wo": "Supermarkt",
+          "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=mandeln+ganz"
+        }
       ],
       "grenzen": "Am Stand rührt eine Maschine gleichmäßig; in der Pfanne verbrennt der Zucker schneller, wenn man nicht ständig rührt. Kleine Mengen gelingen besser als große.",
       "gefahr": "vorsicht",
@@ -107,7 +140,10 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Gebrannte Mandeln (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gebrannte_Mandeln" }
+        {
+          "titel": "Gebrannte Mandeln (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Gebrannte_Mandeln"
+        }
       ],
       "beleg": "geprüft",
       "beste_wahl": true
@@ -132,9 +168,16 @@
         "kniff_eur": 3.0,
         "hinweis": "Kuvertüre 200 g 1,99 € (2026), Toppings und Pralinen zum Vergleich geschätzt."
       },
-      "zeit": { "ueblich_min": 120, "kniff_min": 20 },
+      "zeit": {
+        "ueblich_min": 120,
+        "kniff_min": 20
+      },
       "kaufen": [
-        { "was": "Kuvertüre", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kuvert%C3%BCre" }
+        {
+          "was": "Kuvertüre",
+          "wo": "Supermarkt",
+          "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kuvert%C3%BCre"
+        }
       ],
       "grenzen": "Ohne Thermometer gelingt das vereinfachte Temperieren nicht immer – dann wird die Schokolade streifig, schmeckt aber genauso. In warmen Räumen wird sie weich. Kein Ersatz für gefüllte Pralinen.",
       "gefahr": "keine",
@@ -142,9 +185,12 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Reif (Schokolade) – Kristallformen der Kakaobutter (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Reif_(Schokolade)" }
+        {
+          "titel": "Reif (Schokolade) – Kristallformen der Kakaobutter (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Reif_(Schokolade)"
+        }
       ],
-      "beleg": "geprüft",
+      "beleg": "aus_wissen",
       "beste_wahl": false
     }
   ]

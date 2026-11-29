@@ -25,9 +25,16 @@
         "kniff_eur": 3.0,
         "hinweis": "Schätzwerte: Zutaten für ein Glas gegenüber einem kleinen gekauften Präsent. Glas als Rest gerechnet."
       },
-      "zeit": { "ueblich_min": 120, "kniff_min": 15 },
+      "zeit": {
+        "ueblich_min": 120,
+        "kniff_min": 15
+      },
       "kaufen": [
-        { "was": "Schraubgläser (falls keine vorhanden)", "wo": "Drogerie oder online", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schraubglas+1+liter" }
+        {
+          "was": "Schraubgläser (falls keine vorhanden)",
+          "wo": "Drogerie oder online",
+          "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schraubglas+1+liter"
+        }
       ],
       "grenzen": "Der Beschenkte muss selbst backen – nichts für Menschen ohne Ofen oder Zeit. Nüsse werden mit der Zeit ranzig; die Haltbarkeit richtet sich nach der empfindlichsten Zutat.",
       "gefahr": "keine",
@@ -35,7 +42,10 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Backmischung im Glas selber machen (Öko-Test)", "url": "https://www.oekotest.de/essen-trinken/Backmischung-im-Glas-selber-machen-Originelles-und-leckeres-DIY-Geschenk_13393_1.html" }
+        {
+          "titel": "Backmischung im Glas selber machen (Öko-Test)",
+          "url": "https://www.oekotest.de/essen-trinken/Backmischung-im-Glas-selber-machen-Originelles-und-leckeres-DIY-Geschenk_13393_1.html"
+        }
       ],
       "beleg": "geprüft",
       "beste_wahl": true
@@ -60,7 +70,10 @@
         "kniff_eur": 0.5,
         "hinweis": "Schätzwerte; die Schote ist ein Rest, bezahlt wird nur der Zucker."
       },
-      "zeit": { "ueblich_min": 10, "kniff_min": 5 },
+      "zeit": {
+        "ueblich_min": 10,
+        "kniff_min": 5
+      },
       "kaufen": [],
       "grenzen": "Selbst aromatisierter Zucker ist milder als gekaufter Vanillezucker mit gemahlener Schote und erreicht dessen Mindestgehalt nicht unbedingt – deshalb beim Verschenken lieber „Zucker mit Vanille“ draufschreiben. Feuchte Schoten können im Zucker schimmeln: gut trocknen.",
       "gefahr": "keine",
@@ -68,9 +81,12 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Vanillin – Vanillezucker und Vanillinzucker (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Vanillin" }
+        {
+          "titel": "Vanillin – Vanillezucker und Vanillinzucker (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Vanillin"
+        }
       ],
-      "beleg": "geprüft",
+      "beleg": "aus_wissen",
       "beste_wahl": false
     },
     {
@@ -94,9 +110,16 @@
         "kniff_eur": 0.5,
         "hinweis": "Schätzwerte: eine Kerze im Glas gegenüber einem Stück Docht; Wachs und Glas sind Reste."
       },
-      "zeit": { "ueblich_min": 10, "kniff_min": 40 },
+      "zeit": {
+        "ueblich_min": 10,
+        "kniff_min": 40
+      },
       "kaufen": [
-        { "was": "Kerzendocht", "wo": "Bastelbedarf oder online", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kerzendocht" }
+        {
+          "was": "Kerzendocht",
+          "wo": "Bastelbedarf oder online",
+          "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kerzendocht"
+        }
       ],
       "grenzen": "Der Docht muss zum Glas passen: zu dünn – die Flamme ertrinkt im Wachs; zu dick – die Kerze rußt. Gemischte Wachssorten brennen manchmal unruhig, gemischte Duftkerzen riechen seltsam.",
       "gefahr": "vorsicht",
@@ -104,10 +127,22 @@
       "mythos": false,
       "bild": null,
       "quellen": [
-        { "titel": "Kerzenreste verwerten und neue Kerzen machen (Öko-Test)", "url": "https://www.oekotest.de/bauen-wohnen/kerzenreste-verwerten-und-neue-kerzen-aus-wachsresten-machen_12400_1.html" },
-        { "titel": "Kerzenreste verwerten (ZDFheute)", "url": "https://www.zdfheute.de/ratgeber/kerzenreste-verwerten-kerzen-selber-machen-100.html" },
-        { "titel": "Kerze – Wachs, Docht, Rußen (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Kerze" },
-        { "titel": "Fettbrand – warum kein Wasser (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Fettbrand" }
+        {
+          "titel": "Kerzenreste verwerten und neue Kerzen machen (Öko-Test)",
+          "url": "https://www.oekotest.de/bauen-wohnen/kerzenreste-verwerten-und-neue-kerzen-aus-wachsresten-machen_12400_1.html"
+        },
+        {
+          "titel": "Kerzenreste verwerten (ZDFheute)",
+          "url": "https://www.zdfheute.de/ratgeber/kerzenreste-verwerten-kerzen-selber-machen-100.html"
+        },
+        {
+          "titel": "Kerze – Wachs, Docht, Rußen (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Kerze"
+        },
+        {
+          "titel": "Fettbrand – warum kein Wasser (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Fettbrand"
+        }
       ],
       "beleg": "geprüft",
       "beste_wahl": false

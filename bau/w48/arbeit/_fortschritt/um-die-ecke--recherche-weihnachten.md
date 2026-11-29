@@ -26,3 +26,4 @@ WebSearch: BfR roher Teig, Alkohol-Rest beim Erhitzen, Adventskranz-Brände, §3
 - b4_konfekt (4) + b5_deko (4) fertig, gültig. Nächst: b6_verpacken, b7_geschenke, b8_kranz_kerzen, dann bau.py
 - b6_verpacken (2) + b7_geschenke (3) fertig, gültig. Nächst: b8_kranz_kerzen, dann bau.py
 - b8_kranz_kerzen (3) fertig; bau-weihnachten.py baut daten/weihnachten.json mit Prüfungen. ERGEBNIS: 28 Kniffe erzeugt.
+- Schokobruch + Vanillezucker auf aus_wissen gesetzt (Kern-Kniff ohne direkte Quelle). Endstand 26/28 geprüft. FERTIG bis auf Bericht.
