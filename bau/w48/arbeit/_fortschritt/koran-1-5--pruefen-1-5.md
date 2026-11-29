@@ -19,3 +19,10 @@ Arbeitsordner Prüfung: scratchpad/koran15/pruef/
 - Nächster Schritt: bau.py neu (arbeit/koran/werkzeug/bau.py), Tests, dann Teil 3 Bedienung
 - [x] Bau 6 (koran15/pruef/bau6.log): SW koran-1.5-3edeba08, alle Prüfungen ok; node --check alle JS ok; test.cjs/test-nav.cjs ok (Logs koran15/pruef/t-*.log)
 - Nächster Schritt: Teil 3 eigene Bedienungsprüfung nach navigation-plan.md (pruef/bedienung.cjs), Ladezeit Start
+- [x] Teil 3a: Ladezeit koran15/pruef/ladezeit.cjs (ladezeit.json): Start lädt index.html 4,7 KB + app.js 156 KB + stil.css 74 KB + daten/index.json 48 KB = rund 283 KB roh / rund 82 KB gz; Start sichtbar lokal 120–151 ms, keine Fehler
+- [x] Teil 3b: koran15/pruef/bedienung.cjs (Wege A–M, 3 Formate). Gefunden + behoben:
+  1) Pille nannte Abschnitt oben am Kopf statt Abschnitt des Links (Adam ab6 -> „Abschn. 6“) -> app.js WEG_VON.thema(el)
+  2) Vers-Chips im Dossier 34 px hoch -> stil.css unsichtbare Tippfläche ::after (44 px), Optik gleich
+  3) Filter/Suche -> Notiz: Pille unter dem Blatt verdeckt -> stil.css body.mit-weg .rueck z-index 42 + Abstand im Blatt
+  Sicherung vorher: koran15/pruef/app.vor-pruef.js, stil.vor-pruef.css. bedienung3.log: alles ok
+- Nächster Schritt: Prüfbild Filter->Notiz mit Pille ansehen, bau.py neu, alle 5 Tests, Bericht

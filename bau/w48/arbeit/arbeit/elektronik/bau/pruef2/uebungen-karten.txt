@@ -1,0 +1,77 @@
+spannung | sortieren Spannungs-Leiter :: None
+spannung | Mignon-Batterie, 1,5 V => Übungsbereich | Kleine Batterien sind ideal zum Üben und Messen.
+spannung | Batterieblock, 9 V => Übungsbereich | 9 V sind ungefährlich für den Körper. Nicht kurzschließen, sonst wird der Block heiß.
+spannung | Autobatterie, 12 V => Vorsicht | Die Spannung ist klein, aber sie liefert riesige Ströme. Ein Kurzschluss mit Werkzeug kann Funken, Brand und V
+spannung | Steckdose, 230 V Wechselspannung => Tabu | Netzspannung kann tödlich sein. In diesem Kurs wird hier nie gemessen oder gearbeitet.
+gleich-wechselstrom | Batterie => DC | Batterien liefern immer Gleichspannung: Plus bleibt Plus.
+gleich-wechselstrom | Steckdose => AC | Das Stromnetz liefert Wechselspannung mit 50 Hz. Tabu!
+gleich-wechselstrom | USB-Anschluss => DC | USB liefert 5 V Gleichspannung.
+gleich-wechselstrom | Ausgang eines einfachen Trafos => AC | Ein Trafo überträgt nur Wechselspannung. Erst ein Gleichrichter macht daraus Gleichspannung.
+smd-codes | Widerstand mit Aufdruck 472 => 4,7 kΩ | Zwei Ziffern plus Anzahl der Nullen: 47 und 2 Nullen = 4700 Ω = 4,7 kΩ.
+smd-codes | Widerstand mit Aufdruck 103 => 10 kΩ | 10 und 3 Nullen = 10 000 Ω = 10 kΩ.
+smd-codes | Widerstand mit Aufdruck 221 => 220 Ω | 22 und 1 Null = 220 Ω.
+smd-codes | Präzisionswiderstand mit Aufdruck 1002 => 10 kΩ | Vier Ziffern: drei Ziffern plus Nullen. 100 und 2 Nullen = 10 kΩ.
+smd-codes | Widerstand mit Aufdruck 4R7 => 4,7 Ω | Das R steht für das Komma: 4R7 = 4,7 Ω.
+smd-codes | Bauteil mit Aufdruck 000 => 0 Ω (Brücke) | 000 ist eine Drahtbrücke im Widerstandsgehäuse: 0 Ω.
+smd-codes | Kleiner Präzisionswiderstand mit Aufdruck 01C => 10 kΩ (EIA-96) | EIA-96-Code: 01 steht für 100, C für mal 100. Das ergibt 10 kΩ. Im Zweifel Tabelle nachschlagen.
+smd-codes | Kleiner beiger Kondensator ohne Aufdruck => Nicht ablesbar, Schaltplan nutzen | Keramik-Kondensatoren in SMD sind meist unbeschriftet. Den Wert verrät nur der Schaltplan oder ein Kapazitätsm
+smd-codes | Dreibeiniges Bauteil mit Aufdruck 1A => Im Kurzcode-Verzeichnis nachschlagen | Bei Transistoren ist der Aufdruck ein Kurzcode. Welcher Typ dahinter steckt, steht in einem SMD-Code-Verzeichn
+kondensator | Aufdruck 104 => 100 nF | 10 und 4 Nullen = 100 000 pF = 100 nF. Der häufigste Wert auf Platinen.
+kondensator | Aufdruck 103 => 10 nF | 10 und 3 Nullen = 10 000 pF = 10 nF.
+kondensator | Aufdruck 222 => 2,2 nF | 22 und 2 Nullen = 2200 pF = 2,2 nF.
+kondensator | Aufdruck 22 => 22 pF | Nur zwei Ziffern: Der Wert steht direkt in pF, also 22 pF.
+elko-polung | Angebot A: 470 µF, 25 V, 105 °C, stehend, Raster 5 mm => Passt | Gleiche Kapazität, gleiche Bauform, höhere Spannungsfestigkeit ist erlaubt. Nur die Höhe kurz prüfen.
+elko-polung | Angebot B: 470 µF, 10 V, 105 °C => Passt nicht | Die Spannung ist zu niedrig. Der Ersatz muss mindestens die Spannung des Originals aushalten.
+elko-polung | Angebot C: 47 µF, 16 V, 105 °C => Passt nicht | Ein Zehntel der Kapazität. Das Netzteil würde brummen oder die Spannung schwanken.
+elko-polung | Angebot D: 470 µF, 16 V, 85 °C => Passt nicht | Gleiche Werte, aber nur für 85 °C. An warmen Stellen altert er viel schneller. Besser 105 °C nehmen.
+transistor | B→E 0,65 V, B→C 0,63 V, C↔E OL => Gut | Beide Dioden um 0,6 V, zwischen C und E keine Verbindung: So soll es sein.
+transistor | B→E 0,01 V, B→C 0,64 V, C↔E 0,01 V => Durchgeschlagen | Fast 0 V heißt Kurzschluss. Der Transistor ist durchgeschlagen und muss getauscht werden.
+transistor | B→E OL, B→C 0,63 V, C↔E OL => Unterbrochen | Die Basis-Emitter-Diode zeigt OL: Im Inneren ist eine Verbindung unterbrochen.
+ic | Welche Zeile ist die Typbezeichnung? => XQ4051B | Die Typbezeichnung enthält meist Buchstaben und die Typnummer. Danach sucht man das Datenblatt.
+ic | Was bedeutet 9234 meistens? => Datumscode: 1992, Woche 34 | Vier Ziffern unter dem Typ sind oft ein Datumscode: Jahr und Kalenderwoche. Für die Suche ist er unwichtig.
+sicherung | Draht durchgehend, Glas klar => Intakt, Fehler liegt woanders | Die Sicherung sieht gut aus. Zur Sicherheit mit dem Durchgangsprüfer messen.
+sicherung | Draht in der Mitte sauber getrennt, Glas klar => Überlast oder Alterung | Ein sauber getrennter Draht deutet auf eine längere Überlast oder Alterung. Einmal gleichwertig ersetzen und b
+sicherung | Glas innen schwarz verrußt => Harter Kurzschluss | Schwarzer Ruß heißt: Ein sehr großer Strom ist geflossen. Erst die Ursache finden, bei Netzgeräten in der Fach
+sicherung | Wähle den richtigen Ersatz. => T 500 mA L 250 V | T heißt träge, F heißt flink, L steht für das Schaltvermögen. Strom, Charakteristik, Spannung und Bauform müss
+schalter-taster-poti | Eine Gummitaste reagiert nur bei starkem Druck. => Leitende Pille und Kontaktfläche vorsichtig mit Isopropanol reinigen | Schmutz und Oxid auf Pille oder Kontaktfläche erhöhen den Widerstand. Sanft reinigen hilft oft.
+schalter-taster-poti | Ein Drehregler kratzt beim Drehen im Ton. => Kontaktreiniger für Potis in die Öffnung und mehrmals durchdrehen | Oxid auf der Schleifbahn verursacht das Kratzen. Passender Reiniger und Bewegen löst es oft.
+schalter-taster-poti | Eine Taste löst doppelt aus (prellt). => Kontakt reinigen, sonst Taster tauschen | Abgenutzte oder verschmutzte Kontakte federn mehrmals. Reinigen oder Tausch des Tasters hilft.
+schaltplan-lesen | paare Symbol und Name :: [{'a': {'symbol': 'widerstand'}, 'b': {'text': 'Widerstand (Kasten)'}}, {'a': {'symbol': 'widerstand-us'}, 'b': {'text': 'Widerstand (Zickzack)'}}, {'a': {'symbol': 'elko'}, 'b': {'text': 'Elko (gepolt)'}}, {'a': {'symbol': 'diode'}, 'b': {'text': 'Diode'}}, {'a': {'symbol': 'led'}, 'b': {'text': 'L
+schaltplan-lesen | paare Symbol und Bauteil :: [{'a': {'symbol': 'widerstand'}, 'b': {'bauteil': 'widerstand'}}, {'a': {'symbol': 'elko'}, 'b': {'bauteil': 'elko'}}, {'a': {'symbol': 'diode'}, 'b': {'bauteil': 'diode'}}, {'a': {'symbol': 'led'}, 'b': {'bauteil': 'led'}}, {'a': {'symbol': 'transistor'}, 'b': {'bauteil': 'transistor'}}, {'a': {'sy
+serviceunterlagen-datenblatt | Wie hoch darf die Eingangsspannung höchstens sein? => 35 V | Unter Grenzwerte steht die maximale Eingangsspannung: 35 V.
+serviceunterlagen-datenblatt | Welcher Pin ist der Ausgang? => Pin 3 | Die Pinbelegung zeigt: 1 Eingang, 2 Masse, 3 Ausgang.
+serviceunterlagen-datenblatt | Welche Kondensatoren sieht die Beispielschaltung vor? => 330 nF am Eingang, 100 nF am Ausgang | Die Beispielschaltung zeigt 330 nF am Eingang und 100 nF am Ausgang, nah am Regler.
+serviceunterlagen-datenblatt | paare Symptom und Block :: [{'a': {'text': 'Kein Ton, Display geht'}, 'b': {'text': 'Verstärker und Ausgang'}}, {'a': {'text': 'Display dunkel, Ton geht'}, 'b': {'text': 'Display und Hintergrundlicht'}}, {'a': {'text': 'Tasten tot, Rest geht'}, 'b': {'text': 'Tastatur-Abfrage'}}, {'a': {'text': 'Gar nichts geht'}, 'b': {'text
+widerstand-durchgang-diodentest | Ist der Widerstand defekt? => Nicht sicher: Parallelpfade verfälschen die Messung | Eingebaut misst du alle Wege, die parallel liegen. Der Wert ist dann kleiner. Für eine sichere Aussage ein Bei
+widerstand-durchgang-diodentest | Ausgelötet zeigt er 9,9 kΩ. Und jetzt? => In Ordnung, wieder einlöten | 9,9 kΩ liegt in der Toleranz von 10 kΩ. Der Widerstand ist gut.
+arbeitsplatz-werkzeug | paare Werkzeug-Kiste :: [{'a': {'werkzeug': 'hebel'}, 'b': {'text': 'Gehäuse aufhebeln'}}, {'a': {'werkzeug': 'pinzette'}, 'b': {'text': 'SMD-Teil greifen'}}, {'a': {'werkzeug': 'litze'}, 'b': {'text': 'Lot entfernen'}}, {'a': {'werkzeug': 'multimeter'}, 'b': {'text': 'Durchgang prüfen'}}, {'a': {'werkzeug': 'zange'}, 'b':
+arbeitsplatz-werkzeug | sortieren Zerlegen mit Fotos :: ['Netzstecker ziehen, Batterien heraus', 'Foto vom geschlossenen Gerät', 'Schrauben lösen und nach Ort sortieren', 'Foto vor dem Abheben des Deckels', 'Deckel langsam abheben, auf kurze Kabel achten', 'Foto der Stecker, dann Stecker lösen']
+entloeten | sortieren Entlöt-Reihenfolge :: ['Gerät ausstecken', 'Foto machen', 'Etwas frisches Lot zugeben', 'Litze auflegen', 'Kolben auf die Litze drücken', 'Litze und Kolben zusammen abheben', 'Flussmittel reinigen', 'Bauteil prüfen']
+entloeten | Beim Herausziehen des Bauteils ist das Kupfer-Pad mit abgerissen. => Das Bein wurde gezogen, bevor das Lot ganz flüssig oder entfernt war | Erst wenn das Lot ganz weg oder flüssig ist, ziehen. Lieber noch einmal Litze nehmen und nicht zu lange heizen
+entloeten | Die Litze klebt nach dem Abheben des Kolbens fest. => Der Kolben wurde zuerst abgehoben | Kolben und Litze zusammen abheben. Sonst erstarrt das Lot und hält die Litze fest.
+platinen-leiterbahnen | sortieren Haarriss reparieren :: ['Riss mit Lupe und Durchgangsprüfer genau finden', 'Lötstopplack an beiden Seiten vorsichtig abschaben', 'Kupfer verzinnen', 'Dünnen Draht über den Riss löten', 'Durchgang erneut prüfen', 'Stelle mit Lack sichern']
+flachbandkabel-folienleiter | sortieren Klemmstecker-Trainer :: ['Foto: Lage und Kontaktseite merken', 'Klappe vorsichtig hochklappen (entriegeln)', 'Kabel gerade herausziehen', 'Kabel richtig herum gerade einschieben', 'Klappe schließen (verriegeln)', 'Sitz prüfen: Kabel gerade, Kontakte nicht sichtbar']
+flachbandkabel-folienleiter | Wie viele Pole hat das Kabel? => 12 | Zähle die Leiterbahnen am Ende: 12 Stück.
+flachbandkabel-folienleiter | Der Abstand von Mitte zu Mitte der Bahnen ist ... => Das Rastermaß | Das Rastermaß (zum Beispiel 1 mm oder 1,25 mm) muss genau passen.
+flachbandkabel-folienleiter | Die Kontakte liegen an beiden Enden auf derselben Seite. Das heißt ... => Gleichseitige Ausführung | Es gibt Kabel mit Kontakten auf derselben Seite und auf gegenüberliegenden Seiten. Das muss stimmen.
+steckverbinder-kontakte | paare Stecker-Memory :: [{'a': {'stecker': 'stiftleiste'}, 'b': {'text': 'Stiftleiste: Platine zu Platine'}}, {'a': {'stecker': 'zif'}, 'b': {'text': 'Klemmstecker für Folienkabel'}}, {'a': {'stecker': 'hohl'}, 'b': {'text': 'Hohlstecker: Steckernetzteil'}}, {'a': {'stecker': 'klinke'}, 'b': {'text': 'Klinke: Kopfhörer und
+steckverbinder-kontakte | sortieren Wackelkontakt-Szene :: ['Foto machen', 'Stecker ab- und wieder anstecken', 'Lötstellen der Buchse mit Lupe prüfen', 'Buchse nachlöten oder tauschen']
+netzteile-verstehen | Netzteil A: 12 V DC, 1,5 A, Mitte Plus => Passt | Spannung, Art und Polung stimmen. Mehr Strom als nötig ist erlaubt, das Gerät nimmt sich nur, was es braucht.
+netzteile-verstehen | Netzteil B: 12 V AC, 1 A => Passt nicht | Wechselspannung statt Gleichspannung. Das kann das Gerät beschädigen.
+netzteile-verstehen | Netzteil C: 12 V DC, 1 A, Mitte Minus => Passt nicht | Falsche Polung. Plus und Minus vertauscht kann die Elektronik zerstören.
+netzteile-verstehen | Netzteil D: 12 V DC, 0,3 A, Mitte Plus => Passt nicht | Zu wenig Strom. Das Netzteil wird überlastet, die Spannung bricht ein.
+displays-verstehen | Glas gesprungen, ausgelaufene Flecken => Modul ersetzen | Ein gebrochenes LCD-Glas lässt sich nicht reparieren. Typnummer suchen und Ersatzmodul besorgen.
+displays-verstehen | Einige Zeilen oder Spalten fehlen => Folienleiter und Stecker prüfen | Fehlende Zeilen kommen oft von einem schlechten Kontakt im Folienleiter.
+displays-verstehen | Display ganz dunkel. Tipp: Leuchte mit der Taschenlampe drauf. => Hintergrundlicht in der Fachwerkstatt prüfen lassen | Mit der Taschenlampe ist ein schwaches Bild zu sehen: Das LCD lebt, nur das Licht fehlt. Bei Röhre oder Leucht
+displays-verstehen | Bild sehr blass => Kontrastregler prüfen | Oft ist nur der Kontrast verstellt oder der Kontrastregler oxidiert.
+displays-verstehen | Bild flackert => Stecker und Lötstellen prüfen | Flackern deutet auf einen Wackelkontakt oder eine alternde Beleuchtung.
+displays-verstehen | Rückseite eines Moduls: Wo steht die Bezeichnung? => Auf dem Aufkleber am Modul | Typnummer und oft die Auflösung stehen auf einem Aufkleber oder Aufdruck an der Rückseite. Damit suchst du Ers
+ersatzteile-finden | Original Elko: 1000 µF, 25 V, 105 °C, stehend => 1000 µF, 35 V, 105 °C, stehend | Höhere Spannungsfestigkeit ist erlaubt. 16 V ist zu wenig, axial ist die falsche Bauform, 100 µF zu wenig Kapa
+ersatzteile-finden | Original Transistor: NPN, 40 V, 0,5 A, Beinfolge E-B-C => NPN, 45 V, 0,8 A, Beinfolge E-B-C | Gleicher Typ (NPN), Werte gleich oder höher, gleiche Beinfolge. PNP ist der falsche Typ, C-B-E die andere Bein
+ersatzteile-finden | Original Spannungsregler: 5 V Festspannung, 1 A, Gehäuse mit 3 Beinen und Kühlfahne => 5 V, 1,5 A, gleiche Bauform und Pinbelegung | 5 V, gleiche oder höhere Belastbarkeit, gleiche Bauform und Pinbelegung. 12 V zerstört die Logik, 0,1 A ist zu
+ersatzteile-finden | Original Sicherung: T 1 A, 250 V, 5 × 20 mm => T 1 A, 250 V, 5 × 20 mm | Exakt gleich: Strom, Charakteristik (T = träge), Spannung und Größe. Flink löst zu früh aus, 2 A schützt nicht
+ersatzteile-finden | Dein Gerät ist ein A-200 mit defekter Platine X7. Welches Spendergerät hilft? => B-50 | B-50 hat laut Liste dieselbe Platine X7. Vor dem Kauf trotzdem die Teilenummer am Spender vergleichen.
+reparatur-abschliessen | Im Gehäuse liegt etwas Kleines, Glänzendes. => Lose Schraube: entfernen | Eine lose Schraube kann einen Kurzschluss auslösen. Gerät schütteln und lauschen.
+reparatur-abschliessen | Ein Kabel liegt über dem Schraubloch des Deckels. => Eingeklemmtes Kabel: neu verlegen | Eingeklemmte Kabel scheuern durch. Vor dem Schließen alle Kabel in ihre Halter legen.
+reparatur-abschliessen | Eine Isolierfolie liegt lose neben der Platine. => Zurück an ihren Platz | Isolierfolien trennen Platine und Metallgehäuse. Ohne sie droht ein Kurzschluss.
+reparatur-abschliessen | Ein Folienkabel steckt schief, die Klappe ist offen. => Gerade einsetzen und verriegeln | Schief eingesetzt fehlen Kontakte. Klappe zu verriegelt das Kabel.

@@ -10,4 +10,5 @@
 - [ ] Bauen, node --check, Tests, Prüfbilder
 - [x] Bausteine geschrieben: bau-app/c/schritt.js, stil-c.css, index-c.html; bau-app/bau-c.py (app.js/motive.js/sw.js-Ersetzungen)
 - [x] Erster Bau gelaufen (python3 bau-app/bau-c.py), node --check ok
-- [ ] Tests anpassen (test-c.cjs ude-4 + neue Prüfungen), laufen lassen, Prüfbilder ansehen
+- [x] Tests angepasst: pruefen/test-c.cjs (ude-4, +Taschenmesser, +Kombinator, +Schrittbilder; Bilder d-*.png), test-extra.cjs (+760x1000, +Warnschild, +Schrittbilder). test-c: ALLES OK (3 Formate)
+- [ ] Prüfbilder ansehen, Feinschliff

@@ -24,11 +24,12 @@ const ICON = {
   umkehren: S('<path d="M4 8h13l-3-3M20 16H7l3 3"/>', 20),
   kunst: S('<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M6.5 16.5l4-4.5 3 3.2 2-1.9 2.5 3.2"/><path d="M16 7.2l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>', 20),
   lupe: S('<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M8.3 10.5h4.4M10.5 8.3v4.4"/>', 20),
+  lform: S('<circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20.5c.6-3.9 3.5-6.4 7.2-6.4s6.6 2.5 7.2 6.4"/><path d="M12 4.9a3.6 3.6 0 0 1 0 7.2z" fill="currentColor" stroke="none"/><path d="M12 14.1c3.7 0 6.6 2.5 7.2 6.4H12z" fill="currentColor" stroke="none" opacity=".55"/>', 20),
 };
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const klemme = (v, a, b) => Math.min(b, Math.max(a, v));
 /** Werte, die beim Wechsel zwischen den Modi erhalten bleiben (nur Bedienung, nicht im Dokument). */
-const MERK = { licht: { unter: 'auto', groesse: 44, deckkraft: 30, haerte: 30 }, schaerfe: { wirkung: true }, bereiche: { aktiv: null }, kunst: { stil: 'plastisch' } };
+const MERK = { licht: { unter: 'auto', groesse: 44, deckkraft: 30, haerte: 30 }, schaerfe: { wirkung: true }, bereiche: { aktiv: null }, kunst: { stil: 'plastisch' }, lform: { stil: 'plastisch' } };
 
 // ================================================================ Bausteine
 function knopf(html, attr = '', klasse = 'chip') { return `<button type="button" class="${klasse}" ${attr}>${html}</button>`; }
@@ -261,6 +262,65 @@ export function kunstAuto(ctx, el, sofort = false) {
   return f;
 }
 
+// ================================================================ 0b) Licht formen (1.0) – Abwedeln und Nachbelichten auf einen Tipp
+const LFORM_DEFS = [{ id: 'staerke', titel: 'Stärke', min: 0, max: 150, standard: 100, einheit: '%' }];
+const lformSchrittVon = (app) => app.zustand().doc?.schritte.filter((s) => s.art === ART.LICHTFORM && !s.maske).pop() || null;
+let lformNr = 0;
+/** Licht formen anwenden bzw. Stil wechseln: sofort sichtbar, dann eingemessen – EIN Rückgängig-Schritt. → Schritt-ID oder null */
+async function lformAnwenden(ctx, stil, nachVorlauf) {
+  const { app, L, ui } = ctx, alt = lformSchrittVon(app), m = MERK.lform; stil = stil || alt?.params?.stil || m.stil; m.stil = stil;
+  const titel = L.LF_STILE[stil]?.titel || stil, schl = `lform-anwenden:${++lformNr}`, opts = { stil, staerke: alt?.params?.staerke ?? 100 };
+  const setze = (p, nach) => { let id = null; app.aendere((d) => { let s = d.schritte.find((x) => x.art === ART.LICHTFORM && !x.maske); if (!s) { s = L.lichtformSchritt({}); d.schritte.push(s); } s.params = { ...s.params, ...p }; id = s.id; return d; }, { name: `Licht formen ${titel}`, zusammenfassen: schl, ohneVerlauf: !!nach }); return id; };
+  ui.status('Licht formen', `${titel} …`);
+  try {
+    const id = setze(await L.lichtformVorlaeufig(app, opts)); nachVorlauf?.();
+    ui.status('Licht formen', `${titel} – wird eingemessen …`);
+    const p = await L.lichtformVorbereiten(app, opts);
+    if (lformSchrittVon(app)?.id === id && lformSchrittVon(app)?.params?.stil === stil) setze({ kal: p.kal, pruefung: p.pruefung }, true);
+    ui.status('Du bearbeitest', `Licht formen: ${titel} ${Math.round(lformSchrittVon(app)?.params?.staerke ?? 100)} %`);
+    return id;
+  } catch (e) { ctx.fehler(e); ui.status('Licht formen', 'nicht möglich'); return null; }
+}
+/** Bedienfeld „Licht formen“: drei Stile, Stärke, 1:1 prüfen, Entfernen. */
+function lformFeld(ctx, el, opts = {}) {
+  const B = basis(ctx), { app, L, ui } = { ...ctx, ...B }; let griffe = [], laeuft = false;
+  const box = el.ownerDocument.createElement('div'); box.className = 'mo-kunst mo-lform'; el.prepend(box);
+  const lupe = einsZuEinsKnopf(ctx, B);
+  function status() { const s = lformSchrittVon(app); if (s) ui.status('Du bearbeitest', `Licht formen: ${L.LF_STILE[s.params.stil]?.titel || 'Plastisch'} ${Math.round(s.params.staerke ?? 100)} %`); }
+  function baue() {
+    box.textContent = ''; griffe = []; const s = lformSchrittVon(app);
+    if (!s && opts.ohneAnwenden) return;
+    knopfReihe(box, Object.entries(L.LF_STILE).map(([id, st]) => knopf(esc(st.titel), `data-lstil="${id}" aria-pressed="${(s?.params?.stil || '') === id}"`)).join(''));
+    if (!s) { hinweis(box, ICON.lform, 'Licht formen', 'Licht aufs Gesicht, Umgebung zurück, Formen und Details kräftig – auf einen Tipp. Nichts brennt aus, nichts säuft ab.'); return; }
+    griffe.push(regler(box, LFORM_DEFS, s.params, (d, w, phase) => {
+      B.setze(lformSchrittVon(app)?.id, null, d.id, w, phase, 'Licht formen'); B.wertStatus('Licht formen', d, w, phase); if (phase === 'ende') status();
+    }));
+    knopfReihe(box, lupe.html + knopf(`${ICON.muell}<span>Entfernen</span>`, 'data-k="weg"', 'chip leise'));
+    const pr = s.params.pruefung; if (pr) { const t = el.ownerDocument.createElement('p'); t.className = 'mo-leise';
+      t.textContent = `Eingemessen: örtlicher Kontrast im Motiv ×${String(pr.kontrastFaktor).replace('.', ',')} · neues Clipping ${String(pr.clipNeuProzent).replace('.', ',')} %` + (s.params.mess?.person ? '' : ' · Motiv aus Gesichtern geschätzt – Licht aufs Gesicht, Umgebung weich zurück'); box.appendChild(t); }
+    status(); ui.maske((an) => L.zeigeKarte(app, lformSchrittVon(app)?.id, an), 'Karte');
+  }
+  const sperre = () => { for (const b of box.querySelectorAll('[data-lstil]')) b.disabled = true; };
+  const anwenden = async (stil) => { if (laeuft) return; laeuft = true; await lformAnwenden(ctx, stil, () => { baue(); sperre(); }); laeuft = false; baue(); };
+  const klick = async (e) => {
+    const st = e.target.closest('[data-lstil]'), k = e.target.closest('[data-k]')?.dataset.k;
+    if (st && !laeuft) { sperre(); await anwenden(st.dataset.lstil); return; }
+    if (k === 'eins') lupe.klick(e.target.closest('[data-k]'));
+    if (k === 'weg') { const s = lformSchrittVon(app); if (s) { B.entferne(s.id, 'Licht formen entfernen'); ui.maske(null); baue(); opts.onWeg?.(); } }
+  };
+  box.addEventListener('click', klick);
+  B.aus.push(app.on('zustand', () => { const s = lformSchrittVon(app); if (s) for (const g of griffe) g.setze(s.params); }));
+  B.aus.push(() => { box.removeEventListener('click', klick); L.ansichtAus(app); box.remove(); });
+  baue();
+  return { ...B, baue, anwenden };
+}
+/** Für den Auto-Modus (app.js): Licht formen sofort anwenden und das Bedienfeld oben in el zeigen. */
+export function lichtformAuto(ctx, el, sofort = false) {
+  const f = lformFeld(ctx, el, { ohneAnwenden: !sofort });
+  if (sofort) f.anwenden();
+  return f;
+}
+
 // ================================================================ 1) Licht und Schatten (Abwedeln / Nachbelichten)
 const LICHT_AUTO = [
   { id: 'staerke', titel: 'Stärke', min: 0, max: 100, standard: 50, einheit: '%' },
@@ -369,7 +429,12 @@ function schaerfe(ctx) {
   const B = basis(ctx), { app, L, wz, rg, ui } = { ...ctx, ...B }, m = MERK.schaerfe;
   const schritt = () => B.doc()?.schritte.filter((s) => s.art === ART.MEHRBAND && !s.maske).pop() || null;
   const neu = () => L.mehrbandSchritt({});
-  const defs = [{ kopf: 'Bänder (+ schärfen, − beruhigen)' }, ...L.BAENDER.map((b, k) => ({ id: b.id, titel: b.titel, min: -100, max: 100, standard: 0, band: k + 1, hinweis: b.beschreibung })), ...SCHUTZ];
+  // 1.0: zuerst die Stufen im Bildmaßstab (im ganzen Bild sichtbar), dann die feinen Stufen in Bildpunkten (bei 1:1)
+  const defs = [{ kopf: 'Im ganzen Bild sichtbar' }, ...(L.BILD_BAENDER || []).map((b, k) => ({ id: b.id, titel: b.titel, min: -100, max: 100, standard: 0, band: 6 + k, hinweis: b.beschreibung })),
+    { kopf: 'Feine Stufen (bei 1:1)' }, ...L.BAENDER.map((b, k) => ({ id: b.id, titel: b.titel, min: -100, max: 100, standard: 0, band: k + 1, hinweis: b.beschreibung })), ...SCHUTZ];
+  // Lupe 1:1 auf dem wichtigsten Detail (Auge) – erscheint beim Schärfen von selbst
+  let lupeT = 0; const lupeZeigen = (ms = 0) => { clearTimeout(lupeT); lupeT = setTimeout(() => app.zeigeLupe?.(L.detailPunkt(app)), ms); };
+  B.aus.push(() => clearTimeout(lupeT));
   const status = (t) => ui.status(schritt() || t ? 'Du bearbeitest' : 'Schärfe in Stufen', t || (schritt() ? 'Schärfe in Stufen' : 'Auto oder Band ziehen'));
   let h = null, sicht = null; const lupe = einsZuEinsKnopf(ctx, B);
   function sichtbarkeit() {
@@ -377,7 +442,7 @@ function schaerfe(ctx) {
     const d = B.doc(); if (!d) return; const a = app.ansicht(), z = d.geometrie.zuschnitt, ausB = d.quelle.b * z.b, ausH = d.quelle.h * z.h;
     const px = Math.min(a.cssB / ausB, a.cssH / ausH) * (a.zoom || 1) * (a.dpr || 1);
     const weg = L.bandSichtbarkeit(px).filter((b) => !b.sichtbar).map((b) => L.BAENDER.find((x) => x.id === b.id)?.titel).filter(Boolean);
-    const t = weg.length ? `In dieser Ansicht nur angedeutet: ${weg.join(', ')}. Zum Prüfen auf 100 % zoomen (Doppeltipp ins Bild) oder das gesicherte Bild ansehen.` : 'Alle Bänder sind in dieser Ansicht sichtbar.';
+    const t = weg.length ? `Struktur und Kontur siehst du sofort. Nur bei 1:1 sichtbar: ${weg.join(', ')} – die Lupe zeigt es, oder Doppeltipp ins Bild.` : 'Alle Stufen sind in dieser Ansicht sichtbar.';
     if (sicht.textContent !== t) sicht.textContent = t;
   }
   function baue() {
@@ -389,7 +454,7 @@ function schaerfe(ctx) {
     h = regler(rg, defs, schritt()?.params || {}, (d, w, phase) => {
       const id = B.setze(schritt()?.id, neu, d.id, w, phase, 'Schärfe');
       if (d.band && m.wirkung) { if (phase === 'ende') L.ansichtAus(app); else if (id) L.zeigeBand(app, id, d.band); }
-      B.wertStatus('Schärfe', d, w, phase); if (phase === 'ende') { status(); const k = wz.querySelector('[data-a="null"]'); if (k) k.disabled = false; }
+      B.wertStatus('Schärfe', d, w, phase); if (phase === 'ende') { status(); const k = wz.querySelector('[data-a="null"]'); if (k) k.disabled = false; if (d.band && w > 0) lupeZeigen(120); }
     });
     sicht = document.createElement('p'); sicht.className = 'mo-leise'; rg.appendChild(sicht); sichtbarkeit();
     status();
@@ -404,11 +469,10 @@ function schaerfe(ctx) {
       const k = e.target.closest('button'); k.disabled = true; status('Schärfe wird gemessen …');
       try {
         const v = await L.schaerfeEinTipp(app);
-        const werte = {}; for (const id of ['fein', 'haare', 'textur', 'kanten', 'plastizitaet', 'rauschSchwelle', 'halo', 'hautschutz']) if (typeof v[id] === 'number') werte[id] = Math.round(v[id]);
+        const werte = {}; for (const id of ['struktur', 'kontur', 'fein', 'haare', 'textur', 'kanten', 'plastizitaet', 'rauschSchwelle', 'halo', 'hautschutz']) if (typeof v[id] === 'number') werte[id] = Math.round(v[id]);
         werte.hautAuto = true; werte.akzentRaster = v.akzentRaster || null;
-        B.setzeViele(schritt()?.id, neu, werte, 'Auto-Schärfe'); baue();
-        const weg = sicht?.textContent?.startsWith('In dieser Ansicht nur angedeutet');
-        ctx.meldung(weg ? 'Geschärft. Die feinsten Stufen siehst du mit „1:1 prüfen“.' : 'Geschärft – feine, mittlere und grobe Stufen zusammen.');
+        B.setzeViele(schritt()?.id, neu, werte, 'Auto-Schärfe'); baue(); lupeZeigen(60);
+        ctx.meldung('Geschärft – im ganzen Bild und in den feinen Stufen. Die Lupe zeigt 1:1: links vorher, rechts nachher.');
       } catch (err) { ctx.fehler(err); status(); } finally { k.disabled = false; }
     }
   };
