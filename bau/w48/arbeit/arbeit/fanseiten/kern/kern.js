@@ -121,7 +121,7 @@
   function bildHtml(id, b) {
     b = b || ctx.bilder[id]; if (!b) return '';
     var lz = b.lizenz_url ? '<a href="' + esc(b.lizenz_url) + '" target="_blank" rel="noopener noreferrer">' + esc(b.lizenz) + '</a>' : esc(b.lizenz);
-    var img = '<img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') +
+    var img = '<img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') + (b.alt2 ? ' data-alt2="' + esc(b.alt2) + '"' : '') +
       (b.w ? ' width="' + b.w + '" height="' + b.h + '"' : '') + ' alt="' + esc(b.titel) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
     // Streifen (Comic-Strips): ganz zeigen statt beschneiden; Antippen öffnet die große Fassung
     if (b.gross) img = '<a class="bild-gross" href="' + esc(b.gross) + '" target="_blank" rel="noopener noreferrer" aria-label="Groß ansehen: ' + esc(b.titel) + '">' + img + '</a>';

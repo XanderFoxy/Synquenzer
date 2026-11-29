@@ -213,6 +213,13 @@ details.quellen a{display:inline-block;padding:4px 0;overflow-wrap:anywhere}
 .strip-mehr{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:4px;font-weight:700;color:var(--link);text-decoration:none;border-top:1px solid var(--rand)}
 .strip-mehr .sym{width:18px;height:18px}
 .start-strip{margin:16px 0 0}
+.streifen-karte{border-radius:var(--r);background:var(--flaeche);box-shadow:var(--schatten);border:1px solid var(--rand);overflow:hidden}
+.streifen-karte .bild{margin:0;border-radius:0}
+.streifen-karte .bild img{min-height:90px}
+.streifen-leiste{display:flex;align-items:center;gap:6px;padding:6px 8px}
+.streifen-leiste .knopf-rund{background:var(--flaeche2)}
+.streifen-leiste .knopf-rund .sym{width:22px;height:22px}
+.streifen-zahl{flex:1;text-align:center;font-size:14px;font-weight:600;color:var(--text2);font-variant-numeric:tabular-nums}
 .start-strip>.bild{margin:0 0 10px;border-radius:var(--r)}
 
 /* Zeitleiste */
