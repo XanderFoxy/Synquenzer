@@ -6,11 +6,22 @@
 import { slug } from './sammeln.js';
 
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-let CTX = null;
+let CTX = null, CTX_FONT = '';
+const MASS = new Map();   // Schrift|Text → Breite (gleiche Texte werden beim Umbrechen und Neuzeichnen oft gemessen)
 function messer(familie) {
   if (CTX === null) { try { CTX = document.createElement('canvas').getContext('2d') || false; } catch { CTX = false; } }
   return (t, px, gewicht = 400) => {
-    if (CTX) { CTX.font = `${gewicht} ${px}px ${familie}`; return CTX.measureText(t).width; }
+    if (CTX) {
+      const f = `${gewicht} ${px}px ${familie}`, k = f + '|' + t;
+      let w = MASS.get(k);
+      if (w === undefined) {
+        if (CTX_FONT !== f) { CTX.font = f; CTX_FONT = f; }   // Schrift nur setzen, wenn sie wechselt (Setzen ist teuer)
+        w = CTX.measureText(t).width;
+        if (MASS.size > 20000) MASS.clear();
+        MASS.set(k, w);
+      }
+      return w;
+    }
     return String(t).length * px * (gewicht >= 600 ? 0.58 : 0.52);
   };
 }
