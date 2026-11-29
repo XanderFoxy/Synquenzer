@@ -17,3 +17,8 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - Regel: >10 Nr.1 im Jahr -> 10 mit den meisten Wochen auf 1 (Gleichstand: Laenge en-Artikel). International: 5 je Jahr aus US-Jahresliste, Dubletten zu DE-Nr.1 uebersprungen; 2026 = US-Nr.1 nach Wochen (Jahresliste noch nicht da)
 ## Nächster Schritt
 - auswahl.py -> lieder_basis.json; dann Artikel holen (de + en), Infobox auswerten
+- auswahl.py -> lieder_basis.json (401: 266 DE-Nr.1 2000-2026, 135 US/International), nr1_nicht_gewaehlt.json (161)
+- teil6070.py -> teil6070.json (278 Eintraege 60er/70er aus Fremd-Datei, mit Handtausch TAUSCH fuer Hey Jude, Whiter Shade, In the Ghetto, Amarillo, Theo Lodz, Those Were the Days)
+- Hintergrund: art/de1.json + art/en1.json werden geholt (Log art/hole1.log)
+## Nächster Schritt
+- Artikel auswerten (verknuepfe), fehlende raten, Infobox -> fakten.json; dann Hintergrund-Texte in Bausteinen
