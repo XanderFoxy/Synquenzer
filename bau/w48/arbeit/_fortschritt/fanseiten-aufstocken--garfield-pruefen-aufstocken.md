@@ -15,3 +15,6 @@ Start 29.11. Arbeitsordner: scratchpad/arbeit/fanseiten (nur dort arbeiten).
 - Nächster: adapter_garfield.py (neuer Bereich 'strips', Figuren gruppiert+Links, Spiele nach Jahrzehnt), daten/garfield.json ergänzen (Skript recherche-garfield/pruefung-2911/aufstocken.py), baue.py: START.strip durchreichen, preconnect thumb.wikimedia.org
 - 29.11. Skript recherche-garfield/pruefung-2911/aufstocken.py (liest vorher/garfield.json, schreibt daten/garfield.json): Stretch-Fehler korrigiert, 42 Figuren in 6 Gruppen, 37 Spiele (vorher 19), neuer Datenteil g['strips'] (strip-Kalender, Jon-Text, Figurenseiten). Ausgeführt OK.
 - Nächster: Bilder (jon-strips.json abwarten), adapter_garfield.py umbauen, baue.py START.strip
+- 29.11. 90 gemeinfreie Strips gefunden (recherche-garfield/pruefung-2911/jon-strips.json). kern: Blocktyp 'streifen' (Blätterer, lädt nur 1 Bild), Fehler-Kette alt→alt2. fs_hilfe.commons_bild: src = API-Vorschau (thumb.wikimedia.org), alt = upload/thumb, alt2 = Original (≤1700px); gibt jetzt 5 Werte (alf/bimbambino-Adapter angepasst). bilder-info.json neu geholt.
+- adapter_garfield.py umgebaut (Bereich 'strips', Figuren-Filter/Links/Bild, Spiele nach Jahrzehnt + Neueste), baue.py: START.strip + preconnect thumb. Bau garfield OK: Fassung 1.0-d396b0b5, 15 Bereiche, 294 KB.
+- Nächster: Playwright-Prüfung, dann alle bauen
