@@ -17,3 +17,6 @@ Vorhanden (wiederverwendbar): ../charts-1960er-1970er.json-bau/listen/de_listen.
 - parse_de.py -> de_laeufe.json (288 Läufe aus Jahreslisten 1954–1979, Dubletten an Jahresgrenzen noch drin). Auffällig: 1978 Wiki-Fehler "You're the One That I Want 1978-01-01–01-15" (Insges=6, Position zwischen 17.9. und 9.10.) => wohl 18.9.–8.10.1978, gegen en-Wiki prüfen; 1971 My Sweet Lord "2. Februar" (Tippfehler, Montag 1.2.)
 - parse_uk.py -> uk_wochen.json: 106 Läufe, 376 Wochen 14.11.1952–22.01.1960, keine Lücke, 4 geteilte Wochen (Ties)
 - Nächster Schritt: parse_us.py (rowspan-Tabellen; Hauptliste Best Sellers in Stores bis 28.7.1958, ab 4.8.1958 Hot 100), dann baue_json.py
+- wikitab.py (rowspan-Parser) + parse_us.py -> us_roh.json: 522 Ausgaben 1950-01-07..1959-12-28 (alle Billboard-Spalten roh), einziger Abstand 1957-04-27 -> 04-29 (Billboard stellte Ausgabetag Sa -> Mo um, keine Lücke)
+- läuft: roh/de.json + Deutsche Singlecharts, Automatenmarkt-/Musikmarkt-Chartsongs-Listen (Listengröße); roh/en_de.json = en-Wiki "List of number-one hits of YYYY (Germany)" 1954–1979 zum Gegenprüfen
+- Nächster Schritt: baue_json.py (DE Ausgaben aus Läufen, US Hauptliste + weitere Listen, UK)

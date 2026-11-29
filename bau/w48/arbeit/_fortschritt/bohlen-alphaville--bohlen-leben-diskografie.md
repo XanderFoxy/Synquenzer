@@ -34,3 +34,8 @@ Web-Recherche starten (Wikipedia de/en).
 - roh/ld_youtube_wiki.txt: offizielle Video-IDs aus en-Wikipedia-Infobox "External music video" (MT 20, BS 13)
 - YouTube/Apple/Discogs direkt nicht erreichbar -> Suchlinks; offiziell_url nur wo Wikipedia-Infobox belegt
 - Nächster Schritt: werkzeug/ld_bau.py schreiben (Leben manuell + Diskografie aus Teil-JSONs)
+
+## Update 5
+- [x] Baustein 1 werkzeug/ld_leben.py (Geburt, Familie knapp, Ausbildung, 39 Zeitleisten-Einträge, frühe Bands, Verlage, TV kurz)
+- [x] Baustein 3 werkzeug/ld_pseudo.py (12 Pseudonyme, Zählung aus roh/ld_pseudonym_zeilen.txt + de-liste.wiki)
+- [ ] Baustein 2 werkzeug/ld_bau.py (MT/BS Diskografie + Zusammenbau) – als Nächstes
