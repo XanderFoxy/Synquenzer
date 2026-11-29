@@ -1,0 +1,30 @@
+{
+"land": "Togo", "iso2": "TG",
+"referenz": {
+ "name_des_gerichts": "Fufu (gestampfter Yams)",
+ "schon_vorhanden": false,
+ "verweis": {"iso2": "GH", "gericht": "Fufu mit scharfer Tomatensuppe"},
+ "warum": "Die Wikipedia-Liste der Nationalgerichte nennt für Togo Fufu; laut Artikel ‚Togolese cuisine‘ ist Fufu dort sehr verbreitet und wird aus gekochtem, gestampftem Yams gemacht und mit Saucen gegessen. Das Fufu-Grundrezept steht in der Sammlung bei Ghana (dort aus Maniok und Kochbanane) – Verweis statt Doppelung; der Unterschied (Yams statt Maniok) sollte in der App beim Verweis genannt werden. Für das Erlebnis der togoischen Küche kommt Koklo mémé neu dazu; Gboma dessi ist vorhanden.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Togolese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Togolese_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Gegrilltes Hähnchen mit Chilisauce",
+ "original": "Koklo mémé (Ewe/Mina)",
+ "kurz": "Hähnchen, vorgegart, dann über Holzkohle knusprig gegrillt und mit einer scharfen, roten Paste aus Chili, Tomate, Zwiebel und Ingwer bestrichen – mit Akoumé oder Brot.",
+ "herkunft": "Laut Wikipedia gehört Koklo mémé – gegrilltes Hähnchen mit Chilisauce – zu den typischen Gerichten Togos. ‚Koklo‘ bedeutet in der Ewe-Sprache Huhn. Gegessen wird es an Grillständen in Lomé und zu Hause, oft mit Akoumé, dem festen Maisbrei, den die Wikipedia als Grundbeilage der togoischen Küche beschreibt.",
+ "urrezept": "Das Huhn wird mit Zwiebeln, Ingwer und Salz in wenig Wasser vorgegart, dann gegrillt und mit einer Paste aus Chili, Tomaten, Zwiebeln, Ingwer und Knoblauch bestrichen, die mit etwas Brühe und Öl eingekocht wurde.",
+ "heute": "Abends an Straßengrills; dazu Akoumé, Pommes oder Brot.",
+ "echt_tipps": ["Vorgaren macht das Fleisch zart, Grillen sorgt für die Kruste", "Die Brühe vom Vorgaren für die Chilipaste verwenden", "Paste erst gegen Ende auftragen, sonst verbrennt sie", "Mit Akoumé (Maisbrei) servieren"],
+ "bv": [],
+ "z": ["1.2|kg|Hähnchenteile", "1|Stk|Zwiebel", "1|EL|frischer Ingwer, gerieben", "1|TL|Salz", "300|ml|Wasser", "3|Stk|scharfe Chilischoten", "2|Stk|Tomaten", "1|Stk|Zwiebel (für die Paste)", "2|Zehen|Knoblauch", "1|TL|frischer Ingwer (für die Paste)", "3|EL|Öl"],
+ "portionen": 4,
+ "schritte": ["Hähnchen mit einer Zwiebel in Ringen, Ingwer, Salz und Wasser zugedeckt 20 Minuten vorgaren; herausnehmen, Brühe aufbewahren.", "Chilis, Tomaten, zweite Zwiebel, Knoblauch und Ingwer pürieren.", "Paste im Öl 10 Minuten einkochen, mit 100 ml Brühe verdünnen und salzen.", "Hähnchen über Holzkohle oder im Backofengrill 15–20 Minuten rundum knusprig grillen.", "In den letzten 5 Minuten mit der Chilipaste bestreichen und mit dem Rest der Paste servieren."],
+ "zeit_min": 60, "schwierigkeit": "leicht",
+ "q": ["Togolese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Togolese_cuisine"],
+ "wb": false, "wbg": "Außerhalb Togos kaum bekannt."
+}
+]
+}

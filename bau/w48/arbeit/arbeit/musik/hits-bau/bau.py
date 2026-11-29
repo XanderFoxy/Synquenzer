@@ -350,6 +350,9 @@ def main():
         d['ld'] = laender
         d['bp'] = bester_platz(d)
 
+    import bau_extra  # Hit-Archiv 2: Interpreten/Stile an die Lieder hängen
+    bau_extra.vorbereiten(alle, reihen)
+
     os.makedirs(ZIEL, exist_ok=True)
     meta = {'stand': 'Nov 2026', 'gesamt': len(reihen), 'roh': roh, 'jahrzehnte': {}}
     jz_listen = {}
@@ -392,7 +395,13 @@ def main():
     meta['suche_bytes'] = os.path.getsize(os.path.join(ZIEL, 'suche.json'))
     with open(os.path.join(ZIEL, 'meta.json'), 'w', encoding='utf-8') as fh:
         json.dump(meta, fh, ensure_ascii=False, separators=(',', ':'))
+    extra = bau_extra.schreiben(alle, reihen)
+    meta['extra'] = {k: v for k, v in extra.items() if isinstance(v, int)}
+    with open(os.path.join(ZIEL, 'meta.json'), 'w', encoding='utf-8') as fh:
+        json.dump(meta, fh, ensure_ascii=False, separators=(',', ':'))
     print(json.dumps(meta, ensure_ascii=False, indent=1))
+    if extra.get('jahres_nr1_abweichungen'):
+        print('Jahres-Nr.1 Abweichungen Archiv/Wochen-Datei:', extra['jahres_nr1_abweichungen'])
 
 
 if __name__ == '__main__':
