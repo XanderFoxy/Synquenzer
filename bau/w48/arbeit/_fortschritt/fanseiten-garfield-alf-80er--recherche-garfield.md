@@ -12,3 +12,4 @@ Notizen-Bausteine: arbeit/fanseiten/recherche-garfield/*.md (je Thema)
 - Netz: commons/upload.wikimedia/apps.apple/gamesbeat/reddit NICHT erreichbar per WebFetch; en.wikipedia API (imageinfo) geht -> Lizenzinfos darüber
 - 03-deutschland.md gespeichert (Bavaria 9/86-8/90, Ehapa 9/90-12/94; Grund Ende unbelegt)
 - 04-spiele.md gespeichert (Liste + Survival of the Fattest = Camping-Fressspiel)
+- 05-figuren-medien.md gespeichert (Figuren mit Debüts, Stimmen, Webkultur, Serie 2026, Film-Fortsetzung, Escape from Monday)
