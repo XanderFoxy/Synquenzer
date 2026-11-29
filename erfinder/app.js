@@ -72,6 +72,27 @@
   let AUFTR = [];              // je Person: [{a, r, j}]
   const zustand = { q: '', ampel: 'alle', bSort: 'zeit', bAmpel: 'alle', pq: '', pFilter: 'alle', rolle: null };
   const SCROLL = new Map();
+  // Anker je Seite: erster sichtbarer Link oben (href, wievielter mit diesem Ziel, Abstand von oben). Beim Zurückkommen
+  // wird genau dieser Link wieder an dieselbe Stelle gerückt – stimmt auch, wenn lange Listen erst beim Hinscrollen gesetzt werden.
+  const ANKER = new Map();
+  function ankerMerken(seite) {
+    const kopf = ($('#kopf')?.getBoundingClientRect().bottom || 0) + 4;
+    const links = [...main.querySelectorAll('a[href^="#/"]')];
+    const a = links.find((x) => { const r = x.getBoundingClientRect(); return r.height > 0 && r.top >= kopf; });
+    if (!a) { ANKER.delete(seite); return; }
+    const href = a.getAttribute('href');
+    ANKER.set(seite, { href, n: links.filter((x) => x.getAttribute('href') === href).indexOf(a), top: a.getBoundingClientRect().top });
+  }
+  function ankerZurueck(seite) {
+    const an = ANKER.get(seite); if (!an) return;
+    const a = [...main.querySelectorAll('a[href^="#/"]')].filter((x) => x.getAttribute('href') === an.href)[an.n];
+    if (!a) return;
+    // Einblende-Bewegung (translateY) rausrechnen, sonst landet die Liste um diese Pixel versetzt
+    let ver = 0;
+    try { const t = getComputedStyle(main).transform; if (t && t !== 'none') ver = new DOMMatrixReadOnly(t).m42; } catch (_) { /* alte Browser: ohne */ }
+    const d = a.getBoundingClientRect().top - ver - an.top;
+    if (Math.abs(d) > 1) window.scrollBy(0, d);
+  }
   const verlauf = [];
   let perKlick = false;
   let volltextBereit = false;
@@ -200,6 +221,7 @@
   window.addEventListener('hashchange', (e) => {
     const alt = new URL(e.oldURL).hash || '#/';
     SCROLL.set(alt, window.scrollY);
+    ankerMerken(alt);
     if (perKlick) verlauf.push(alt);
     else if (verlauf.length && verlauf[verlauf.length - 1] === (location.hash || '#/')) verlauf.pop();
     zeige();
@@ -226,6 +248,7 @@
     main.classList.add('einblenden');
     Promise.resolve(fertig).then(() => {
       window.scrollTo(0, scrollZiel);
+      if (scrollZiel) ankerZurueck(ziel);
       beobachteTitel();
     });
   }
