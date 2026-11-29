@@ -115,5 +115,11 @@ H = {
  386: dict(t='Calm Down', art='S', jahr=2022, datum=None, kein_album=True, vorlage=('Rema', 2022, 'Solo-Fassung auf „Rave & Roses“'), sicher='w',
           kauf='Der Welthit ist der Remix mit Selena Gomez (2022); das Solo-Original steht auf Remas Album „Rave & Roses“ (2022).'),
  76: dict(t='Hey There Delilah', album='All That We Needed', album_jahr=2005, album_hinweis='später auch auf „Every Second Counts“ (2006)'),
+ 185: dict(t='God’s Plan', album='Scorpion', album_jahr=2018, album_hinweis='Albumjahr aus Wissen ergänzt'),
+ 85: dict(t='Allein Allein', album='The Colour of Snow', album_jahr=2008, album_hinweis='Albumjahr aus Wissen ergänzt'),
+ 189: dict(t='Dance Monkey', album='The Kids Are Coming (EP)', album_jahr=2019, album_hinweis='Albumjahr aus Wissen ergänzt'),
+ 182: dict(t='Je ne parle pas français (Remix)', album='Que Walou', album_jahr=2018, album_hinweis='Albumjahr aus Wissen ergänzt'),
+ 219: dict(t='Abcdefu', album='A Study of the Human Experience Volume One (EP)', album_jahr=2022, album_hinweis='Albumjahr aus Wissen ergänzt'),
+ 68: dict(t='No No Never', album='Meanwhile, Back at the Ranch', album_jahr=2006, album_hinweis='Albumjahr aus Wissen ergänzt'),
  401: dict(t='Janice STFU', art='A', erst='Iceman', jahr=2026, datum='2026-05-15', album='Iceman', album_jahr=2026),
 }

@@ -1,0 +1,470 @@
+{
+ "id": "g21",
+ "titel": "Zeitverhältnisse und Tempusgebrauch",
+ "niveau": "C1",
+ "nr": 21,
+ "gruppe": "B",
+ "baustelle": true,
+ "pruefungsbezug": [
+  "S2",
+  "P1"
+ ],
+ "kurz": "als, wenn, nachdem, seit(dem), bis, ehe, sobald, solange; Zeitenfolge mit Plusquamperfekt, Futur II als Vermutung; seit und vor richtig verwenden (seit Langem, vor langer Zeit).",
+ "tafel": [
+  "als: einmalig in der Vergangenheit – wenn: wiederholt (immer wenn) oder in Gegenwart und Zukunft.",
+  "nachdem: vorzeitig – Plusquamperfekt + Präteritum oder Perfekt + Präsens.",
+  "seit(dem): Beginn in der Vergangenheit, dauert bis jetzt – meist Präsens: Seit ich hier wohne, …",
+  "bevor/ehe: danach; bis: Endpunkt; sobald: sofort danach; solange: gleich lange; während: gleichzeitig.",
+  "seit + Dativ für eine Dauer bis heute (seit drei Jahren, seit Langem) – vor + Dativ für einen Zeitpunkt (vor drei Jahren, vor langer Zeit).",
+  "Das ist lange her. – nie: seit lange her.",
+  "Vermutung: Futur I für die Gegenwart (Sie wird im Büro sein), Futur II für die Vergangenheit (Er wird den Zug verpasst haben)."
+ ],
+ "beispiele": [
+  "Nachdem sie die Prüfung bestanden hatte, feierte sie mit Freunden.",
+  "Seit ich jeden Tag lese, verstehe ich viel mehr.",
+  "Als ich in Wien ankam, regnete es.",
+  "Wenn ich nach Hause komme, koche ich zuerst einen Tee.",
+  "Das ist schon lange her – ich habe das Buch vor zehn Jahren gelesen."
+ ],
+ "fallen": [
+  {
+   "falsch": "seit lange her",
+   "richtig": "Das ist lange her. / seit Langem",
+   "warum": "„her“ steht mit „sein“: Das ist lange her. „seit“ braucht den Dativ: seit Langem."
+  },
+  {
+   "falsch": "Wenn ich gestern nach Hause kam, …",
+   "richtig": "Als ich gestern nach Hause kam, …",
+   "warum": "Einmalig in der Vergangenheit: als."
+  },
+  {
+   "falsch": "Nachdem sie gegessen hat, ging sie spazieren.",
+   "richtig": "Nachdem sie gegessen hatte, ging sie spazieren.",
+   "warum": "Zeitenfolge: Plusquamperfekt vor Präteritum."
+  },
+  {
+   "falsch": "Ich habe ihn seit drei Jahren gesehen.",
+   "richtig": "Ich habe ihn vor drei Jahren gesehen.",
+   "warum": "Zeitpunkt in der Vergangenheit: vor; Dauer bis jetzt: seit."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "n02",
+   "typ": "auswahl",
+   "frage": "Ehe die Kommission ihren Bericht vorlegte, ___ der Minister bereits zurückgetreten.",
+   "optionen": [
+    "hatte",
+    "war",
+    "ist",
+    "wurde"
+   ],
+   "richtig": 1,
+   "erklaerung": "Vorzeitigkeit in der Vergangenheit: Plusquamperfekt; „zurücktreten“ mit „sein“."
+  },
+  {
+   "id": "n04",
+   "typ": "auswahl",
+   "frage": "Wenn der Bericht erscheint, ___ die Kommission ihre Arbeit längst abgeschlossen haben.",
+   "optionen": [
+    "hat",
+    "wird",
+    "würde",
+    "ist"
+   ],
+   "richtig": 1,
+   "erklaerung": "Futur II: in der Zukunft abgeschlossen (wird … abgeschlossen haben)."
+  },
+  {
+   "id": "n05",
+   "typ": "auswahl",
+   "frage": "Er wird die Nachricht inzwischen erhalten ___.",
+   "optionen": [
+    "sein",
+    "haben",
+    "werden",
+    "hat"
+   ],
+   "richtig": 1,
+   "erklaerung": "Futur II als Vermutung über Vergangenes: wird … erhalten haben."
+  },
+  {
+   "id": "u07",
+   "typ": "auswahl",
+   "frage": "Sie beschäftigt sich schon seit ___ mit diesem Thema.",
+   "optionen": [
+    "Langem",
+    "Langen",
+    "Lange",
+    "Länge"
+   ],
+   "richtig": 0,
+   "hinweis": "Adverb, Dativ",
+   "erklaerung": "seit Langem (auch: seit langem) = schon lange.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n08",
+   "typ": "auswahl",
+   "frage": "___ sie die Stelle angetreten hatte, stellte sie die Abteilung neu auf.",
+   "optionen": [
+    "Solange",
+    "Kaum dass",
+    "Bis",
+    "Indem"
+   ],
+   "richtig": 1,
+   "erklaerung": "„kaum dass“ = unmittelbar nachdem; Plusquamperfekt im Nebensatz."
+  },
+  {
+   "id": "u09",
+   "typ": "auswahl",
+   "frage": "Er ist noch nicht da? Er ___ den Zug verpasst haben.",
+   "optionen": [
+    "hat",
+    "ist",
+    "wird",
+    "wurde"
+   ],
+   "richtig": 2,
+   "hinweis": "Futur II",
+   "erklaerung": "Futur II als Vermutung über Vergangenes: wird + Partizip II + haben.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n10",
+   "typ": "auswahl",
+   "frage": "___ die Verhandlungen andauern, äußert sich keine Seite öffentlich.",
+   "optionen": [
+    "Nachdem",
+    "Solange",
+    "Bevor",
+    "Sobald"
+   ],
+   "richtig": 1,
+   "erklaerung": "„solange“ = während der ganzen Zeit, in der …"
+  },
+  {
+   "id": "n11",
+   "typ": "auswahl",
+   "frage": "Welche Form passt? „In zwei Jahren ___ die Brücke fertiggestellt sein.“",
+   "optionen": [
+    "ist",
+    "wird",
+    "hat",
+    "würde"
+   ],
+   "richtig": 1,
+   "erklaerung": "Zukünftiger Zustand: wird … fertiggestellt sein."
+  },
+  {
+   "id": "u13",
+   "typ": "auswahl",
+   "frage": "Welche Zeitenfolge passt zu „nachdem“?",
+   "optionen": [
+    "Nachdem er essen wird, ging er spazieren.",
+    "Nachdem er aß, war er spazieren gegangen.",
+    "Nachdem er gegessen hatte, ging er spazieren.",
+    "Nachdem er gegessen hat, ging er spazieren."
+   ],
+   "richtig": 2,
+   "erklaerung": "Plusquamperfekt im Nebensatz, Präteritum im Hauptsatz."
+  },
+  {
+   "id": "u14",
+   "typ": "auswahl",
+   "frage": "„Er wird jetzt schon zu Hause sein.“ bedeutet:",
+   "optionen": [
+    "Ich vermute, dass er jetzt zu Hause ist.",
+    "Er ist sicher nicht zu Hause.",
+    "Er war gestern zu Hause.",
+    "Er kommt später nach Hause."
+   ],
+   "richtig": 0,
+   "erklaerung": "Futur I mit „jetzt“ oder „schon“ = Vermutung über die Gegenwart."
+  },
+  {
+   "id": "n15",
+   "typ": "auswahl",
+   "frage": "Bis er sich entschieden hatte, ___ das Angebot längst verfallen.",
+   "optionen": [
+    "hatte",
+    "war",
+    "ist",
+    "wird"
+   ],
+   "richtig": 1,
+   "erklaerung": "„verfallen“ mit „sein“; Erzählzeit Vergangenheit → Plusquamperfekt „war … verfallen“."
+  },
+  {
+   "id": "n16",
+   "typ": "auswahl",
+   "frage": "Welche Präposition passt? „___ Jahr und Tag hat sich hier nichts verändert.“",
+   "optionen": [
+    "Vor",
+    "Seit",
+    "Nach",
+    "Ab"
+   ],
+   "richtig": 1,
+   "erklaerung": "Feste Wendung: „seit Jahr und Tag“ = seit sehr langer Zeit."
+  },
+  {
+   "id": "u17",
+   "typ": "sortieren",
+   "ausgang": "Sie beendete das Studium. Danach zog sie nach Hamburg.",
+   "anweisung": "Verbinden Sie mit „nachdem“.",
+   "teile": [
+    "sie",
+    "zog",
+    "hatte,",
+    "nach Hamburg",
+    "beendet",
+    "das Studium",
+    "sie",
+    "Nachdem"
+   ],
+   "loesung": "Nachdem sie das Studium beendet hatte, zog sie nach Hamburg.",
+   "erklaerung": "Vorzeitigkeit: Plusquamperfekt im Nebensatz.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u18",
+   "typ": "sortieren",
+   "ausgang": "Er kommt nach Hause. Gleich danach ruft er seine Mutter an.",
+   "anweisung": "Verbinden Sie mit „sobald“.",
+   "teile": [
+    "nach Hause",
+    "er",
+    "Sobald",
+    "seine Mutter",
+    "ruft",
+    "er",
+    "an",
+    "kommt,"
+   ],
+   "loesung": "Sobald er nach Hause kommt, ruft er seine Mutter an.",
+   "erklaerung": "sobald: unmittelbare Folge; Präsens (oder Perfekt für Vorzeitigkeit).",
+   "aus": "umformen"
+  },
+  {
+   "id": "u19",
+   "typ": "sortieren",
+   "ausgang": "Wir müssen noch die Tickets kaufen. Erst dann fahren wir los.",
+   "anweisung": "Verbinden Sie mit „bevor“.",
+   "teile": [
+    "Bevor",
+    "wir",
+    "müssen",
+    "wir",
+    "kaufen",
+    "noch die Tickets",
+    "losfahren,"
+   ],
+   "loesung": "Bevor wir losfahren, müssen wir noch die Tickets kaufen.",
+   "erklaerung": "bevor: Die Handlung im Nebensatz kommt später.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u20",
+   "typ": "sortieren",
+   "ausgang": "Sie wohnt jetzt in Köln. Seitdem ist sie glücklicher.",
+   "anweisung": "Verbinden Sie mit „seit“.",
+   "teile": [
+    "sie",
+    "ist",
+    "in Köln",
+    "Seit sie",
+    "glücklicher",
+    "wohnt,"
+   ],
+   "loesung": "Seit sie in Köln wohnt, ist sie glücklicher.",
+   "erklaerung": "seit(dem) + Präsens: Der Zustand dauert an.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u21",
+   "typ": "sortieren",
+   "ausgang": "Vermutlich hat sie die Nachricht schon gelesen.",
+   "anweisung": "Formulieren Sie mit Futur II.",
+   "teile": [
+    "wird",
+    "schon gelesen",
+    "haben",
+    "Sie",
+    "die Nachricht"
+   ],
+   "loesung": "Sie wird die Nachricht schon gelesen haben.",
+   "erklaerung": "Futur II drückt eine Vermutung über Vergangenes aus.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u22",
+   "typ": "sortieren",
+   "ausgang": "Bis zu ihrer Rückkehr kümmert sich der Nachbar um die Katze.",
+   "anweisung": "Formulieren Sie mit „bis“ als Subjunktion.",
+   "teile": [
+    "um die Katze",
+    "sich",
+    "Bis sie",
+    "kümmert",
+    "zurückkehrt,",
+    "der Nachbar"
+   ],
+   "loesung": "Bis sie zurückkehrt, kümmert sich der Nachbar um die Katze.",
+   "erklaerung": "„bis zu“ + Nomen → „bis“ + Nebensatz.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u23",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "Als ich klein war,",
+     "verbrachte ich jeden Sommer bei meiner Großmutter."
+    ],
+    [
+     "Wenn ich Zeit habe,",
+     "gehe ich gern ins Museum."
+    ],
+    [
+     "Seit ich Yoga mache,",
+     "schlafe ich viel besser als früher."
+    ],
+    [
+     "Nachdem ich das Buch gelesen hatte,",
+     "sah ich mir die Verfilmung an."
+    ],
+    [
+     "Bevor du gehst,",
+     "schließ bitte das Fenster."
+    ]
+   ],
+   "erklaerung": "Zeitform und Bedeutung von Neben- und Hauptsatz müssen zusammenpassen."
+  },
+  {
+   "id": "u24",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "seit drei Jahren",
+     "Dauer bis heute"
+    ],
+    [
+     "vor drei Jahren",
+     "Zeitpunkt in der Vergangenheit"
+    ],
+    [
+     "in drei Jahren",
+     "Zeitpunkt in der Zukunft"
+    ],
+    [
+     "nach drei Jahren",
+     "Zeitpunkt nach Ablauf einer Frist"
+    ],
+    [
+     "für drei Jahre",
+     "geplante Dauer"
+    ]
+   ],
+   "erklaerung": "Zeitangaben mit Präposition: seit, vor, in, nach, für."
+  },
+  {
+   "id": "u25",
+   "typ": "sortieren",
+   "teile": [
+    "wir",
+    "der Regen",
+    "aufgehört",
+    "spazieren",
+    "gingen",
+    "Nachdem",
+    "hatte,"
+   ],
+   "loesung": "Nachdem der Regen aufgehört hatte, gingen wir spazieren.",
+   "erklaerung": "Nebensatz zuerst, dann im Hauptsatz sofort das Verb."
+  },
+  {
+   "id": "u26",
+   "typ": "sortieren",
+   "teile": [
+    "viel mehr",
+    "verstehe",
+    "ich",
+    "ich",
+    "lese,",
+    "Seit",
+    "jeden Tag"
+   ],
+   "loesung": "Seit ich jeden Tag lese, verstehe ich viel mehr.",
+   "erklaerung": "seit + Präsens im Nebensatz; danach Verb an Position 1 des Hauptsatzes."
+  },
+  {
+   "id": "u27",
+   "typ": "sortieren",
+   "teile": [
+    "der Zug",
+    "Als",
+    "wir",
+    "war",
+    "ankamen,",
+    "schon weg",
+    "am Bahnhof"
+   ],
+   "loesung": "Als wir am Bahnhof ankamen, war der Zug schon weg.",
+   "erklaerung": "als + Präteritum für ein einmaliges Ereignis."
+  },
+  {
+   "id": "n29",
+   "typ": "fehler",
+   "satz": "Bis zum Sommer wird die Sanierung abgeschlossen haben.",
+   "fehler": "abgeschlossen haben",
+   "korrektur": "abgeschlossen sein",
+   "erklaerung": "Die Sanierung wird abgeschlossen → zukünftiger Zustand: abgeschlossen sein."
+  },
+  {
+   "id": "n30",
+   "typ": "fehler",
+   "satz": "Nachdem er das Amt übernimmt, wird er die Behörde umbauen.",
+   "fehler": "übernimmt",
+   "korrektur": "übernommen hat",
+   "erklaerung": "Nach „nachdem“ steht die vorzeitige Zeitform: Perfekt zu Futur/Präsens."
+  },
+  {
+   "id": "u31",
+   "typ": "fehler",
+   "satz": "Nachdem sie gefrühstückt hat, verließ sie das Haus.",
+   "fehler": "hat",
+   "korrektur": "hatte",
+   "erklaerung": "Zeitenfolge: Plusquamperfekt vor Präteritum."
+  },
+  {
+   "id": "n33",
+   "typ": "rf",
+   "aussage": "Nach „bevor“ steht meist dieselbe Zeitform wie im Hauptsatz, weil die Nebensatzhandlung später liegt.",
+   "wert": true,
+   "erklaerung": "Bevor er ging, verabschiedete er sich."
+  },
+  {
+   "id": "n34",
+   "typ": "rf",
+   "aussage": "Das Futur II kann eine in der Zukunft abgeschlossene Handlung ausdrücken: Bis morgen werde ich den Text gelesen haben.",
+   "wert": true,
+   "erklaerung": "Daneben dient es als Vermutung über Vergangenes."
+  },
+  {
+   "id": "u35",
+   "typ": "rf",
+   "aussage": "Mit dem Futur II kann man eine Vermutung über Vergangenes ausdrücken.",
+   "wert": true,
+   "erklaerung": "Sie wird es vergessen haben."
+  },
+  {
+   "id": "u36",
+   "typ": "rf",
+   "aussage": "Nach „nachdem“ steht meist dieselbe Zeitform wie im Hauptsatz.",
+   "wert": false,
+   "erklaerung": "Nachdem verlangt Vorzeitigkeit: Plusquamperfekt + Präteritum oder Perfekt + Präsens."
+  }
+ ]
+}

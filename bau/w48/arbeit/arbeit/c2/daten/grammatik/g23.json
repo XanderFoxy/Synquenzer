@@ -1,0 +1,547 @@
+{
+ "id": "g23",
+ "titel": "Modalpartikeln",
+ "niveau": "C2",
+ "nr": 23,
+ "gruppe": "B",
+ "baustelle": false,
+ "pruefungsbezug": [
+  "P2",
+  "H2"
+ ],
+ "kurz": "doch, ja, eben, halt, wohl, schon, eigentlich, mal: Wirkung in Diskussion und Vortrag, Stellung im Mittelfeld.",
+ "tafel": [
+  "Modalpartikeln sind unbetont, stehen im Mittelfeld und nie allein im Vorfeld.",
+  "doch: Widerspruch oder Erinnerung an Bekanntes: Das ist doch klar! – in Aufforderungen freundlich drängend: Komm doch mit!",
+  "ja: Das ist bekannt (Wir wissen ja alle …) oder Staunen (Das ist ja unglaublich!) – nicht in Fragen.",
+  "eben / halt: Man kann es nicht ändern: Das ist eben so. – „halt“ klingt umgangssprachlicher.",
+  "wohl: Vermutung: Sie ist wohl krank. – schon: Beruhigung oder Einräumen: Das wird schon klappen. / Das stimmt schon, aber …",
+  "denn: interessierte Frage: Was ist denn los? – eigentlich: vorsichtige Frage, Themenwechsel: Wie spät ist es eigentlich?",
+  "mal: macht Aufforderungen beiläufig: Hör mal! – Reihenfolge: doch mal, ja doch, denn eigentlich."
+ ],
+ "beispiele": [
+  "Das ist doch genau der Punkt!",
+  "Wir wissen ja alle, wie schwierig die Lage ist.",
+  "Was hast du denn heute vor?",
+  "Das stimmt schon, aber man sollte auch die Kosten bedenken.",
+  "Dann müssen wir eben einen anderen Weg finden."
+ ],
+ "fallen": [
+  {
+   "falsch": "Was ist los denn?",
+   "richtig": "Was ist denn los?",
+   "warum": "Die Partikel steht im Mittelfeld vor der neuen Information."
+  },
+  {
+   "falsch": "Hast du ja morgen Zeit?",
+   "richtig": "Hast du denn morgen Zeit? / Hast du eigentlich morgen Zeit?",
+   "warum": "Unbetontes „ja“ steht nicht in Fragen."
+  },
+  {
+   "falsch": "Komm mal doch vorbei!",
+   "richtig": "Komm doch mal vorbei!",
+   "warum": "Reihenfolge: doch vor mal."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "u01",
+   "typ": "auswahl",
+   "frage": "Du kennst ihn ___! Er kommt immer zu spät.",
+   "optionen": [
+    "doch",
+    "denn",
+    "mal",
+    "etwa"
+   ],
+   "richtig": 0,
+   "hinweis": "Erinnerung an Bekanntes",
+   "erklaerung": "doch/ja: Der Sprecher erinnert an etwas, das beide wissen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u02",
+   "typ": "auswahl",
+   "frage": "Was ist ___ los? Du siehst so traurig aus.",
+   "optionen": [
+    "ja",
+    "halt",
+    "eben",
+    "denn"
+   ],
+   "richtig": 3,
+   "hinweis": "interessierte Frage",
+   "erklaerung": "„denn“ macht die Frage persönlicher und interessierter.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u03",
+   "typ": "auswahl",
+   "frage": "Komm ___ mal vorbei, wenn du Zeit hast!",
+   "optionen": [
+    "doch",
+    "denn",
+    "etwa",
+    "ja"
+   ],
+   "richtig": 0,
+   "hinweis": "freundliche Aufforderung",
+   "erklaerung": "„doch mal“: freundlich, leicht drängend; „ruhig“: Ermunterung, Erlaubnis; „einfach“: ohne Umstände.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u04",
+   "typ": "auswahl",
+   "frage": "Das ist ___ unglaublich! So etwas habe ich noch nie gesehen.",
+   "optionen": [
+    "denn",
+    "ja",
+    "bloß",
+    "etwa"
+   ],
+   "richtig": 1,
+   "hinweis": "Staunen",
+   "erklaerung": "„ja“ im Ausrufesatz drückt Staunen aus; „doch“, „einfach“ und „wirklich“ verstärken ebenfalls.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u05",
+   "typ": "auswahl",
+   "frage": "Wenn der Zug nicht fährt, müssen wir ___ ein Taxi nehmen.",
+   "optionen": [
+    "denn",
+    "etwa",
+    "eben",
+    "überhaupt"
+   ],
+   "richtig": 2,
+   "hinweis": "Es lässt sich nicht ändern.",
+   "erklaerung": "eben/halt: Man nimmt eine unabänderliche Lage hin.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u06",
+   "typ": "auswahl",
+   "frage": "Sie ist heute nicht gekommen. Sie ist ___ krank.",
+   "optionen": [
+    "etwa",
+    "denn",
+    "mal",
+    "wohl"
+   ],
+   "richtig": 3,
+   "hinweis": "Modalpartikel der Vermutung",
+   "erklaerung": "„wohl“ = vermutlich.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u07",
+   "typ": "auswahl",
+   "frage": "Keine Sorge, das wird ___ klappen.",
+   "optionen": [
+    "schon",
+    "denn",
+    "überhaupt",
+    "etwa"
+   ],
+   "richtig": 0,
+   "hinweis": "Beruhigung",
+   "erklaerung": "„schon“ beruhigt: Es wird gut gehen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u08",
+   "typ": "auswahl",
+   "frage": "Wie spät ist es ___? Ich habe die Zeit ganz vergessen.",
+   "optionen": [
+    "ja",
+    "eigentlich",
+    "eben",
+    "halt"
+   ],
+   "richtig": 1,
+   "erklaerung": "„eigentlich“ oder „denn“ machen die Frage beiläufiger.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n09",
+   "typ": "auswahl",
+   "frage": "Sie wird ___ nicht etwa krank sein?",
+   "optionen": [
+    "ja",
+    "doch",
+    "eben",
+    "halt"
+   ],
+   "richtig": 1,
+   "erklaerung": "„doch nicht etwa“: besorgte Frage, man hofft auf ein Nein."
+  },
+  {
+   "id": "u10",
+   "typ": "auswahl",
+   "frage": "Das stimmt ___, aber man muss auch die andere Seite sehen.",
+   "optionen": [
+    "etwa",
+    "mal",
+    "schon",
+    "denn"
+   ],
+   "richtig": 2,
+   "hinweis": "einräumend",
+   "erklaerung": "„schon“ räumt etwas ein, bevor „aber“ widerspricht.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u11",
+   "typ": "auswahl",
+   "frage": "Welche Partikel drückt eine Vermutung aus? „Er hat ___ den Bus verpasst.“",
+   "optionen": [
+    "denn",
+    "mal",
+    "wohl",
+    "ja"
+   ],
+   "richtig": 2,
+   "erklaerung": "wohl = vermutlich."
+  },
+  {
+   "id": "u12",
+   "typ": "auswahl",
+   "frage": "Wo steht die Modalpartikel richtig?",
+   "optionen": [
+    "Das hast du gestern schon gesagt doch.",
+    "Das hast du doch gestern schon gesagt.",
+    "Das doch hast du gestern schon gesagt."
+   ],
+   "richtig": 1,
+   "erklaerung": "Modalpartikeln stehen im Mittelfeld, nicht nach der rechten Satzklammer und nicht im Vorfeld."
+  },
+  {
+   "id": "u13",
+   "typ": "auswahl",
+   "frage": "„Was machst du denn hier?“ – Was bewirkt „denn“?",
+   "optionen": [
+    "Es verstärkt eine Drohung.",
+    "Es drückt einen Widerspruch aus.",
+    "Es macht die Frage interessierter und persönlicher.",
+    "Es leitet einen Grund ein."
+   ],
+   "richtig": 2,
+   "erklaerung": "„denn“ in Fragen: Interesse, manchmal Überraschung."
+  },
+  {
+   "id": "u14",
+   "typ": "auswahl",
+   "frage": "„Das ist eben so.“ bedeutet:",
+   "optionen": [
+    "Das ist nur eine Vermutung.",
+    "Das ist eine höfliche Bitte.",
+    "Man kann daran nichts ändern.",
+    "Das ist gerade eben passiert."
+   ],
+   "richtig": 2,
+   "erklaerung": "eben = Es ist nun einmal so."
+  },
+  {
+   "id": "n15",
+   "typ": "auswahl",
+   "frage": "Welche Partikel zeigt, dass man ein Nein erhofft? „Hast du ___ den Schlüssel verloren?“",
+   "optionen": [
+    "eben",
+    "etwa",
+    "halt",
+    "ja"
+   ],
+   "richtig": 1,
+   "erklaerung": "„etwa“ in Entscheidungsfragen: Befürchtung, man erwartet ein Nein."
+  },
+  {
+   "id": "u16",
+   "typ": "auswahl",
+   "frage": "In welchem Satz ist „ja“ eine Modalpartikel?",
+   "optionen": [
+    "Ja, das habe ich dir schon gesagt.",
+    "Das habe ich dir ja schon gesagt.",
+    "Hast du es ihm gesagt? – Ja.",
+    "Ja, gern."
+   ],
+   "richtig": 1,
+   "erklaerung": "Im Mittelfeld ist „ja“ Partikel; am Satzanfang oder allein ist es eine Antwort."
+  },
+  {
+   "id": "u17",
+   "typ": "sortieren",
+   "ausgang": "Das ist klar, das weißt du auch.",
+   "anweisung": "Drücken Sie das in einem kurzen Satz mit „doch“ aus.",
+   "teile": [
+    "klar",
+    "Das",
+    "ist",
+    "doch"
+   ],
+   "loesung": "Das ist doch klar.",
+   "erklaerung": "„doch“ erinnert an Bekanntes und klingt leicht vorwurfsvoll.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u18",
+   "typ": "sortieren",
+   "ausgang": "Komm mit!",
+   "anweisung": "Machen Sie die Aufforderung mit „doch“ und „mal“ freundlicher.",
+   "teile": [
+    "Komm",
+    "mal",
+    "mit",
+    "doch"
+   ],
+   "loesung": "Komm doch mal mit!",
+   "erklaerung": "Reihenfolge: doch vor mal.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u19",
+   "typ": "sortieren",
+   "ausgang": "Was ist los?",
+   "anweisung": "Fragen Sie interessiert mit „denn“.",
+   "teile": [
+    "ist",
+    "denn",
+    "los",
+    "Was"
+   ],
+   "loesung": "Was ist denn los?",
+   "erklaerung": "„denn“ steht in der Frage nach dem Verb im Mittelfeld.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u20",
+   "typ": "sortieren",
+   "ausgang": "Er ist vermutlich schon zu Hause.",
+   "anweisung": "Ersetzen Sie „vermutlich“ durch eine Modalpartikel.",
+   "teile": [
+    "ist",
+    "wohl",
+    "schon zu Hause",
+    "Er"
+   ],
+   "loesung": "Er ist wohl schon zu Hause.",
+   "erklaerung": "wohl = vermutlich.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u21",
+   "typ": "sortieren",
+   "ausgang": "Wir wissen alle, dass das nicht einfach ist.",
+   "anweisung": "Betonen Sie mit „ja“, dass es bekannt ist.",
+   "teile": [
+    "Wir",
+    "alle,",
+    "dass",
+    "wissen",
+    "nicht einfach",
+    "ist",
+    "ja",
+    "das"
+   ],
+   "loesung": "Wir wissen ja alle, dass das nicht einfach ist.",
+   "erklaerung": "„ja“ markiert gemeinsames Wissen.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u22",
+   "typ": "sortieren",
+   "ausgang": "So ist das Leben, man kann es nicht ändern.",
+   "anweisung": "Formulieren Sie kurz mit „eben“.",
+   "teile": [
+    "eben",
+    "So",
+    "ist",
+    "das Leben"
+   ],
+   "loesung": "So ist das Leben eben.",
+   "loesungen": [
+    "So ist eben das Leben.",
+    "Das Leben ist eben so."
+   ],
+   "erklaerung": "„eben“ drückt aus, dass man sich damit abfinden muss.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u23",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "doch",
+     "Widerspruch oder Erinnerung an Bekanntes"
+    ],
+    [
+     "ja",
+     "Das ist bekannt oder erstaunlich."
+    ],
+    [
+     "wohl",
+     "Vermutung"
+    ],
+    [
+     "denn",
+     "interessierte Frage"
+    ],
+    [
+     "eben",
+     "Man kann es nicht ändern."
+    ],
+    [
+     "mal",
+     "beiläufige, freundliche Aufforderung"
+    ]
+   ],
+   "erklaerung": "Die Grundbedeutung der häufigsten Modalpartikeln."
+  },
+  {
+   "id": "u24",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "Sie wollen jemanden beruhigen.",
+     "Das wird schon gut gehen."
+    ],
+    [
+     "Sie staunen.",
+     "Das ist ja fantastisch!"
+    ],
+    [
+     "Sie fragen interessiert nach.",
+     "Wo warst du denn so lange?"
+    ],
+    [
+     "Sie fordern freundlich auf.",
+     "Setz dich doch!"
+    ],
+    [
+     "Sie vermuten etwas.",
+     "Der Laden hat wohl schon zu."
+    ]
+   ],
+   "erklaerung": "Die Partikel trägt die Haltung des Sprechers."
+  },
+  {
+   "id": "u25",
+   "typ": "sortieren",
+   "teile": [
+    "doch",
+    "ist",
+    "genau",
+    "Das",
+    "der Punkt"
+   ],
+   "loesung": "Das ist doch genau der Punkt.",
+   "erklaerung": "„doch“ steht im Mittelfeld nach dem Verb."
+  },
+  {
+   "id": "u26",
+   "typ": "sortieren",
+   "teile": [
+    "eben",
+    "finden",
+    "einen anderen Weg",
+    "müssen",
+    "Wir"
+   ],
+   "loesung": "Wir müssen eben einen anderen Weg finden.",
+   "erklaerung": "„eben“ steht vor der neuen Information im Mittelfeld."
+  },
+  {
+   "id": "u27",
+   "typ": "sortieren",
+   "teile": [
+    "schon",
+    "Das",
+    "alles",
+    "gehen",
+    "wird",
+    "gut"
+   ],
+   "loesung": "Das wird schon alles gut gehen.",
+   "loesungen": [
+    "Das wird alles schon gut gehen."
+   ],
+   "erklaerung": "„schon“ beruhigt; es steht im Mittelfeld."
+  },
+  {
+   "id": "u28",
+   "typ": "sortieren",
+   "teile": [
+    "Du",
+    "völlig",
+    "hast",
+    "recht",
+    "ja"
+   ],
+   "loesung": "Du hast ja völlig recht.",
+   "erklaerung": "„ja“ (Zustimmung zu Bekanntem) steht direkt nach dem Verb."
+  },
+  {
+   "id": "u29",
+   "typ": "fehler",
+   "satz": "Was ist los denn?",
+   "fehler": "los denn",
+   "korrektur": "denn los",
+   "erklaerung": "Die Partikel steht vor dem Rest des Prädikats im Mittelfeld."
+  },
+  {
+   "id": "u30",
+   "typ": "fehler",
+   "satz": "Hast du ja morgen Zeit?",
+   "fehler": "ja",
+   "korrektur": [
+    "denn",
+    "eigentlich"
+   ],
+   "erklaerung": "Unbetontes „ja“ steht nicht in Fragen."
+  },
+  {
+   "id": "u31",
+   "typ": "fehler",
+   "satz": "Komm mal doch vorbei!",
+   "fehler": "mal doch",
+   "korrektur": "doch mal",
+   "erklaerung": "Feste Reihenfolge: doch mal."
+  },
+  {
+   "id": "u32",
+   "typ": "fehler",
+   "satz": "Das habe ich gesagt dir doch schon.",
+   "fehler": "gesagt dir doch schon",
+   "korrektur": "dir doch schon gesagt",
+   "erklaerung": "Partikeln und Pronomen stehen im Mittelfeld, das Partizip am Ende."
+  },
+  {
+   "id": "u33",
+   "typ": "rf",
+   "aussage": "Modalpartikeln können allein das Vorfeld besetzen.",
+   "wert": false,
+   "erklaerung": "Sie stehen nur im Mittelfeld."
+  },
+  {
+   "id": "u34",
+   "typ": "rf",
+   "aussage": "Unbetontes „ja“ steht nicht in Fragen.",
+   "wert": true,
+   "erklaerung": "In Fragen nimmt man „denn“ oder „eigentlich“."
+  },
+  {
+   "id": "u35",
+   "typ": "rf",
+   "aussage": "„halt“ bedeutet ungefähr dasselbe wie „eben“, wirkt aber umgangssprachlicher.",
+   "wert": true,
+   "erklaerung": "„halt“ ist vor allem im Süden und in der gesprochenen Sprache verbreitet."
+  },
+  {
+   "id": "u36",
+   "typ": "rf",
+   "aussage": "Modalpartikeln verändern den Wahrheitsgehalt eines Satzes.",
+   "wert": false,
+   "erklaerung": "Sie zeigen die Haltung des Sprechers, der Inhalt bleibt gleich."
+  }
+ ]
+}

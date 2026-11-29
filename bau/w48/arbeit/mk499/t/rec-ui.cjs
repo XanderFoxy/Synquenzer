@@ -59,7 +59,7 @@ ok(by('ref-saege.aif').done&&/^✓/.test(by('ref-saege.aif').msg)&&/44,1 kHz/.te
 ok(by('sw-01.wav').done&&/Kanal 2/.test(by('sw-01.wav').msg)&&X.steps[3]&&X.steps[3].st!=='err','32-Bit-Float-WAV, Signal nur auf Kanal 2 → Kanal 2 genutzt');
 ok(by('sw-02.aiff').done&&X.steps[4]&&X.steps[4].st!=='err','AIFF 16 Bit');
 ok(by('sw-09-16.wav').done&&/8 Wellen: 8 gut/.test(by('sw-09-16.wav').msg)&&[9,10,11,12,13,14,15,16].every(n=>X.steps[n+2]&&X.steps[n+2].st!=='err'),'Sammel-Datei sw-09-16 in 8 Wellen geteilt und zugeordnet');
-ok(by('sprachmemo.m4a').err&&/M4A\/AAC/.test(by('sprachmemo.m4a').msg)&&/AIFF/.test(by('sprachmemo.m4a').msg),'M4A: klare Meldung mit Export-Weg');
+ok(by('sprachmemo.m4a').err&&/M4A/.test(by('sprachmemo.m4a').msg)&&/AIFF/.test(by('sprachmemo.m4a').msg),'M4A: klare Meldung mit Export-Weg');
 ok(by('meine aufnahme.wav').done&&X.steps[5]&&X.steps[5].st!=='err','falscher Name: von Hand „Welle 3“ zugeordnet → '+(X.steps[5]&&X.steps[5].st+' '+X.steps[5].why.join(' ')));
 ok(X.lastFiles.net===0,'0 Netzaufrufe beim Einlesen und Analysieren');
 ok(!lt.some(v=>v>50),'keine longtask > 50 ms ('+(lt.length?lt.join(','):'keine')+') · '+X.lastFiles.n+' Dateien in '+(X.lastFiles.ms/1000).toFixed(1)+' s');

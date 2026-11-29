@@ -1,0 +1,511 @@
+{
+ "id": "g04",
+ "titel": "Rektion der Verben: Dativ, Akkusativ, Genitiv",
+ "niveau": "C1",
+ "nr": 4,
+ "gruppe": "A",
+ "baustelle": true,
+ "pruefungsbezug": [
+  "S1",
+  "S2",
+  "P1"
+ ],
+ "tafel": [
+  "Nur Dativ: helfen, danken, folgen, gratulieren, vertrauen, widersprechen, zustimmen, begegnen, nützen, schaden, gelingen.",
+  "Dativ der Person + Akkusativ der Sache: geben, schicken, empfehlen, erklären, vorwerfen, verweigern, verdanken – Er gibt mir die Videos.",
+  "Akkusativ der Person, oft verwechselt: fragen, bitten, anrufen, überzeugen, unterstützen, erinnern an – Er hat mich gefragt.",
+  "Doppelter Akkusativ: jemanden etwas lehren, jemanden etwas kosten – Das kostet mich Zeit.",
+  "Genitiv (gehoben): bedürfen, gedenken, sich bedienen, sich annehmen, sich entsinnen, sich enthalten.",
+  "Akkusativ der Person + Genitiv der Sache: beschuldigen, bezichtigen, verdächtigen, überführen – Man beschuldigte ihn des Betrugs."
+ ],
+ "beispiele": [
+  "Die Reform bedarf einer gründlichen Prüfung.",
+  "Die Opposition warf der Ministerin vor, wichtige Unterlagen zurückgehalten zu haben.",
+  "Die Autorin bedient sich eines unzuverlässigen Erzählers, um den Leser zu verunsichern.",
+  "Sie lehrte den jungen Kollegen das Handwerk des literarischen Übersetzens."
+ ],
+ "fallen": [
+  {
+   "falsch": "dass er mich Videos gibt",
+   "richtig": "dass er mir Videos gibt",
+   "warum": "„geben“: Person im Dativ."
+  },
+  {
+   "falsch": "Er hat mir gefragt.",
+   "richtig": "Er hat mich gefragt.",
+   "warum": "„fragen“ verlangt den Akkusativ."
+  },
+  {
+   "falsch": "Das kostet mir viel Zeit.",
+   "richtig": "Das kostet mich viel Zeit.",
+   "warum": "„kosten“: Person im Akkusativ."
+  },
+  {
+   "falsch": "Die Firma ist es gelungen.",
+   "richtig": "Der Firma ist es gelungen.",
+   "warum": "„gelingen“: Die Person (oder Institution) steht im Dativ."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "u01",
+   "typ": "auswahl",
+   "frage": "Die Reform bedarf ___ gründlichen Prüfung durch unabhängige Fachleute.",
+   "optionen": [
+    "eines",
+    "einer",
+    "einen",
+    "einem"
+   ],
+   "richtig": 1,
+   "erklaerung": "„bedürfen“ verlangt den Genitiv: einer gründlichen Prüfung.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u02",
+   "typ": "auswahl",
+   "frage": "Am 9. November gedenkt die Stadt ___ Opfer der Pogromnacht.",
+   "optionen": [
+    "das",
+    "den",
+    "der",
+    "die"
+   ],
+   "richtig": 2,
+   "erklaerung": "„gedenken“ verlangt den Genitiv: der Opfer.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u03",
+   "typ": "auswahl",
+   "frage": "Die Staatsanwaltschaft beschuldigte den Kassierer ___ Unterschlagung.",
+   "optionen": [
+    "die",
+    "das",
+    "den",
+    "der"
+   ],
+   "richtig": 3,
+   "erklaerung": "„jemanden einer Sache beschuldigen“: Person im Akkusativ, Sache im Genitiv.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u04",
+   "typ": "auswahl",
+   "frage": "In ihrem zweiten Roman bedient sich die Autorin ___ unzuverlässigen Erzählers.",
+   "optionen": [
+    "eines",
+    "einen",
+    "einem",
+    "einer"
+   ],
+   "richtig": 0,
+   "erklaerung": "„sich einer Sache bedienen“ verlangt den Genitiv.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u05",
+   "typ": "auswahl",
+   "frage": "Diesen Band kann ich ___ nur wärmstens empfehlen.",
+   "optionen": [
+    "Ihr",
+    "Ihnen",
+    "Sie",
+    "Ihrer"
+   ],
+   "richtig": 1,
+   "hinweis": "Sie (Höflichkeitsform)",
+   "erklaerung": "„empfehlen“: Person im Dativ – Ihnen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u06",
+   "typ": "auswahl",
+   "frage": "Der Kritiker widersprach ___ Regisseur in nahezu allen Punkten.",
+   "optionen": [
+    "dem",
+    "die",
+    "das",
+    "der"
+   ],
+   "richtig": 0,
+   "erklaerung": "„widersprechen“ verlangt den Dativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u07",
+   "typ": "auswahl",
+   "frage": "Diese Debatte hat ___ mehr Kraft gekostet, als ich erwartet hatte.",
+   "optionen": [
+    "meiner",
+    "ich",
+    "meinen",
+    "mich"
+   ],
+   "richtig": 3,
+   "hinweis": "ich",
+   "erklaerung": "„kosten“ verlangt standardsprachlich den Akkusativ der Person: Das hat mich Kraft gekostet.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u08",
+   "typ": "auswahl",
+   "frage": "Die Regierung verweigerte ___ ausländischen Journalisten die Akkreditierung.",
+   "optionen": [
+    "den",
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 0,
+   "erklaerung": "„jemandem etwas verweigern“: Dativ Plural den Journalisten.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u09",
+   "typ": "auswahl",
+   "frage": "Niemand konnte ___ ein Fehlverhalten nachweisen.",
+   "optionen": [
+    "ihn",
+    "ihm",
+    "er",
+    "seiner"
+   ],
+   "richtig": 1,
+   "hinweis": "er",
+   "erklaerung": "„jemandem etwas nachweisen“: Person im Dativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u10",
+   "typ": "auswahl",
+   "frage": "Den Erfolg der Ausstellung verdankt das Museum vor allem ___ neuen Kuratorin.",
+   "optionen": [
+    "die",
+    "das",
+    "den",
+    "der"
+   ],
+   "richtig": 3,
+   "erklaerung": "„jemandem etwas verdanken“: Person im Dativ (der Kuratorin).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u11",
+   "typ": "auswahl",
+   "frage": "Das neue Gesetz nützt vor allem ___ Mietern in Ballungsräumen.",
+   "optionen": [
+    "den",
+    "die",
+    "das",
+    "der"
+   ],
+   "richtig": 0,
+   "erklaerung": "„nützen“ verlangt den Dativ: den Mietern.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u12",
+   "typ": "auswahl",
+   "frage": "Sie lehrte ___ jungen Kollegen das Handwerk des Übersetzens.",
+   "optionen": [
+    "der",
+    "den",
+    "das",
+    "die"
+   ],
+   "richtig": 1,
+   "erklaerung": "„jemanden etwas lehren“ hat zwei Akkusative: den jungen Kollegen, das Handwerk.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u13",
+   "typ": "auswahl",
+   "frage": "Erst Jahre später entsann sie sich ___ Gesprächs wieder.",
+   "optionen": [
+    "diesem",
+    "diesen",
+    "dieses",
+    "dieser"
+   ],
+   "richtig": 2,
+   "erklaerung": "„sich einer Sache entsinnen“ verlangt den Genitiv.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u14",
+   "typ": "auswahl",
+   "frage": "Welches Verb verlangt den Genitiv?",
+   "optionen": [
+    "ähneln",
+    "begegnen",
+    "sich annehmen",
+    "vertrauen"
+   ],
+   "richtig": 2,
+   "erklaerung": "„sich einer Sache annehmen“ (sich darum kümmern) steht mit Genitiv; die anderen verlangen den Dativ."
+  },
+  {
+   "id": "u15",
+   "typ": "auswahl",
+   "frage": "„Die Diagnose hat ___ völlig überrascht.“",
+   "optionen": [
+    "ihm",
+    "ihn",
+    "seiner"
+   ],
+   "richtig": 1,
+   "erklaerung": "„überraschen“ verlangt den Akkusativ."
+  },
+  {
+   "id": "u16",
+   "typ": "auswahl",
+   "frage": "„Der Versuch ist ___ nicht gelungen.“",
+   "optionen": [
+    "ihrer",
+    "ihr",
+    "sie"
+   ],
+   "richtig": 1,
+   "erklaerung": "„gelingen“: Die Person steht im Dativ."
+  },
+  {
+   "id": "u17",
+   "typ": "auswahl",
+   "frage": "Welcher Satz ist korrekt?",
+   "optionen": [
+    "Man hat ihn des Diebstahls beschuldigt.",
+    "Man hat ihn den Diebstahl beschuldigt.",
+    "Man hat ihm des Diebstahls beschuldigt."
+   ],
+   "richtig": 0,
+   "erklaerung": "„beschuldigen“: Person im Akkusativ, Tatvorwurf im Genitiv."
+  },
+  {
+   "id": "u18",
+   "typ": "auswahl",
+   "frage": "„Alle wollten ___ zum Aufstieg gratulieren.“",
+   "optionen": [
+    "der Mannschaften",
+    "die Mannschaft",
+    "der Mannschaft"
+   ],
+   "richtig": 2,
+   "erklaerung": "„gratulieren“ verlangt den Dativ: der Mannschaft."
+  },
+  {
+   "id": "u19",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "helfen",
+     "jemandem"
+    ],
+    [
+     "unterstützen",
+     "jemanden"
+    ],
+    [
+     "gedenken",
+     "einer Sache"
+    ],
+    [
+     "kosten",
+     "jemanden etwas"
+    ],
+    [
+     "verweigern",
+     "jemandem etwas"
+    ]
+   ],
+   "erklaerung": "Die Rektion lernt man mit dem Verb: Dativ, Akkusativ, Genitiv, doppelter Akkusativ, Dativ + Akkusativ."
+  },
+  {
+   "id": "u20",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "Der Verteidiger widersprach",
+     "dem Gutachter."
+    ],
+    [
+     "Der Verteidiger befragte",
+     "den Gutachter."
+    ],
+    [
+     "Der Verteidiger bezichtigte den Gutachter",
+     "der Befangenheit."
+    ],
+    [
+     "Der Verteidiger bediente sich",
+     "eines zweiten Gutachtens."
+    ]
+   ],
+   "erklaerung": "widersprechen + Dativ, befragen + Akkusativ, bezichtigen + Akkusativ und Genitiv, sich bedienen + Genitiv."
+  },
+  {
+   "id": "u21",
+   "typ": "sortieren",
+   "teile": [
+    "den Besuchern",
+    "ausführlich",
+    "hat",
+    "erklärt",
+    "die Entstehungsgeschichte des Gemäldes",
+    "Die Kuratorin"
+   ],
+   "loesung": "Die Kuratorin hat den Besuchern die Entstehungsgeschichte des Gemäldes ausführlich erklärt.",
+   "loesungen": [
+    "Die Kuratorin hat den Besuchern ausführlich die Entstehungsgeschichte des Gemäldes erklärt."
+   ],
+   "erklaerung": "„jemandem etwas erklären“: Dativ vor Akkusativ; das Partizip schließt die Klammer."
+  },
+  {
+   "id": "u22",
+   "typ": "sortieren",
+   "teile": [
+    "vor",
+    "ihr",
+    "Befangenheit",
+    "Man",
+    "warf"
+   ],
+   "loesung": "Man warf ihr Befangenheit vor.",
+   "erklaerung": "„jemandem etwas vorwerfen“: Das Pronomen im Dativ steht früh im Mittelfeld, das Präfix „vor“ am Ende."
+  },
+  {
+   "id": "u23",
+   "typ": "sortieren",
+   "teile": [
+    "hat",
+    "sich",
+    "Der Verein",
+    "der Sache",
+    "angenommen",
+    "mit großem Engagement"
+   ],
+   "loesung": "Der Verein hat sich der Sache mit großem Engagement angenommen.",
+   "loesungen": [
+    "Der Verein hat sich mit großem Engagement der Sache angenommen."
+   ],
+   "erklaerung": "„sich einer Sache annehmen“ verlangt den Genitiv; das Reflexivpronomen steht direkt nach dem finiten Verb."
+  },
+  {
+   "id": "u24",
+   "typ": "fehler",
+   "satz": "Ich möchte Ihnen zum Jubiläum gratulieren und Sie für die Zusammenarbeit danken.",
+   "fehler": "Sie",
+   "korrektur": "Ihnen",
+   "erklaerung": "„danken“ verlangt den Dativ: Ihnen danken."
+  },
+  {
+   "id": "u25",
+   "typ": "fehler",
+   "satz": "Mit seiner Rede hat der Minister seinen Kritikern nicht überzeugt.",
+   "fehler": "seinen Kritikern",
+   "korrektur": "seine Kritiker",
+   "erklaerung": "„überzeugen“ verlangt den Akkusativ: seine Kritiker."
+  },
+  {
+   "id": "u26",
+   "typ": "fehler",
+   "satz": "Die Abgeordnete stimmte den Vorschlag ihrer Fraktion nach langem Zögern zu.",
+   "fehler": "den",
+   "korrektur": "dem",
+   "erklaerung": "„zustimmen“ verlangt den Dativ: dem Vorschlag."
+  },
+  {
+   "id": "u27",
+   "typ": "fehler",
+   "satz": "Er hat mir gefragt, ob ich den Essay schon gelesen habe.",
+   "fehler": "mir",
+   "korrektur": "mich",
+   "erklaerung": "„fragen“ verlangt den Akkusativ: mich."
+  },
+  {
+   "id": "u28",
+   "typ": "fehler",
+   "satz": "Die Polizei verdächtigte den Mann dem Betrug.",
+   "fehler": "dem",
+   "korrektur": "des",
+   "erklaerung": "„verdächtigen“: Person im Akkusativ, Tat im Genitiv: des Betrugs."
+  },
+  {
+   "id": "u29",
+   "typ": "fehler",
+   "satz": "Die Kommission ist es gelungen, alle Beteiligten an einen Tisch zu bringen.",
+   "fehler": "Die",
+   "korrektur": "Der",
+   "erklaerung": "„gelingen“: Die Institution steht im Dativ – Der Kommission ist es gelungen."
+  },
+  {
+   "id": "u30",
+   "typ": "rf",
+   "aussage": "„Das kostet mir viel Zeit“ ist standardsprachlich korrekt.",
+   "wert": false,
+   "erklaerung": "„kosten“ verlangt den Akkusativ der Person: Das kostet mich viel Zeit."
+  },
+  {
+   "id": "u31",
+   "typ": "rf",
+   "aussage": "„bedürfen“, „gedenken“ und „sich annehmen“ verlangen in gehobener Sprache den Genitiv.",
+   "wert": true,
+   "erklaerung": "Genitivverben gehören zur Schriftsprache und kommen in Prüfungstexten häufig vor."
+  },
+  {
+   "id": "u32",
+   "typ": "rf",
+   "aussage": "Bei „jemandem etwas vorwerfen“ steht die Person im Akkusativ.",
+   "wert": false,
+   "erklaerung": "Die Person steht im Dativ: Man warf ihr vor, …"
+  },
+  {
+   "id": "u33",
+   "typ": "sortieren",
+   "ausgang": "Das Gesundheitssystem braucht dringend eine Reform.",
+   "anweisung": "Ersetzen Sie „braucht“ durch eine Form von „bedürfen“.",
+   "teile": [
+    "bedarf",
+    "dringend einer Reform",
+    "Das Gesundheitssystem"
+   ],
+   "loesung": "Das Gesundheitssystem bedarf dringend einer Reform.",
+   "erklaerung": "„bedürfen“ verlangt den Genitiv: einer Reform.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u34",
+   "typ": "sortieren",
+   "ausgang": "Wir erinnern heute an die Opfer der Flutkatastrophe.",
+   "anweisung": "Verwenden Sie „gedenken“.",
+   "teile": [
+    "heute",
+    "gedenken",
+    "Wir",
+    "der Opfer",
+    "der Flutkatastrophe"
+   ],
+   "loesung": "Wir gedenken heute der Opfer der Flutkatastrophe.",
+   "loesungen": [
+    "Heute gedenken wir der Opfer der Flutkatastrophe."
+   ],
+   "erklaerung": "„gedenken“ steht ohne Präposition mit dem Genitiv.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u35",
+   "typ": "sortieren",
+   "ausgang": "Man warf ihm vor, Geld unterschlagen zu haben.",
+   "anweisung": "Verwenden Sie „beschuldigen“ und ein Nomen im Genitiv.",
+   "teile": [
+    "Man",
+    "ihn",
+    "beschuldigte",
+    "der Unterschlagung"
+   ],
+   "loesung": "Man beschuldigte ihn der Unterschlagung.",
+   "erklaerung": "„beschuldigen“: Person im Akkusativ (ihn), Tat im Genitiv (der Unterschlagung).",
+   "aus": "umformen"
+  }
+ ]
+}

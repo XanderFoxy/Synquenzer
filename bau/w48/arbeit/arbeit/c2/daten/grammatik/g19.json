@@ -1,0 +1,511 @@
+{
+ "id": "g19",
+ "titel": "Infinitivkonstruktionen",
+ "niveau": "C1",
+ "nr": 19,
+ "gruppe": "B",
+ "baustelle": false,
+ "pruefungsbezug": [
+  "S1",
+  "S2"
+ ],
+ "kurz": "zu-Infinitiv nach Verben, Nomen und Adjektiven, um/ohne/(an)statt … zu, Infinitiv Perfekt und Passiv, Korrelat es oder da(r)-.",
+ "tafel": [
+  "zu-Infinitiv nach vielen Verben (versuchen, beschließen, bedauern), Nomen (die Absicht, die Möglichkeit) und Adjektiven (bereit, froh).",
+  "Ohne „zu“: nach Modalverben, lassen, sehen, hören, bleiben, gehen.",
+  "Gleichzeitig: zu tun – vorzeitig: getan zu haben / gegangen zu sein.",
+  "Passiv: geprüft zu werden – Passiv vorzeitig: geprüft worden zu sein.",
+  "um … zu (Zweck), ohne … zu, (an)statt … zu – nur bei gleichem Subjekt, sonst damit / ohne dass / statt dass.",
+  "Korrelat: es (Es ist wichtig, …) oder da(r)- (Ich freue mich darauf, …).",
+  "Trennbare Verben: „zu“ zwischen Präfix und Stamm: anzurufen, aufzuhören."
+ ],
+ "beispiele": [
+  "Sie bedauert, die Chance nicht genutzt zu haben.",
+  "Er verließ den Raum, ohne sich zu verabschieden.",
+  "Ich freue mich darauf, euch bald wiederzusehen.",
+  "Es ist nicht leicht, nach so langer Zeit wieder anzufangen.",
+  "Statt die Ursachen zu bekämpfen, behandelt man nur die Symptome."
+ ],
+ "fallen": [
+  {
+   "falsch": "Ich habe vergessen, dich zu anrufen.",
+   "richtig": "Ich habe vergessen, dich anzurufen.",
+   "warum": "Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm."
+  },
+  {
+   "falsch": "Sie kann gut zu schwimmen.",
+   "richtig": "Sie kann gut schwimmen.",
+   "warum": "Nach Modalverben steht der Infinitiv ohne „zu“."
+  },
+  {
+   "falsch": "Ich schicke dir die Unterlagen, um sie zu prüfen.",
+   "richtig": "Ich schicke dir die Unterlagen, damit du sie prüfst.",
+   "warum": "Bei verschiedenen Subjekten steht „damit“ statt „um … zu“."
+  },
+  {
+   "falsch": "Er behauptet, die Aufgabe gelöst zu sein.",
+   "richtig": "Er behauptet, die Aufgabe gelöst zu haben.",
+   "warum": "Infinitiv Perfekt mit „haben“ oder „sein“ – wie im Perfekt des Verbs."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "u01",
+   "typ": "auswahl",
+   "frage": "Sie bedauert, die Chance nicht genutzt zu ___.",
+   "optionen": [
+    "werden",
+    "hatten",
+    "sein",
+    "haben"
+   ],
+   "richtig": 3,
+   "erklaerung": "Vorzeitigkeit: Infinitiv Perfekt (Partizip II + zu haben).",
+   "aus": "luecke"
+  },
+  {
+   "id": "n02",
+   "typ": "auswahl",
+   "frage": "Er verließ den Saal, ___ eine Erklärung abgegeben zu haben.",
+   "optionen": [
+    "um",
+    "ohne",
+    "damit",
+    "indem"
+   ],
+   "richtig": 1,
+   "erklaerung": "„ohne … zu“ mit Infinitiv Perfekt: Die erwartete Handlung ist ausgeblieben."
+  },
+  {
+   "id": "n03",
+   "typ": "auswahl",
+   "frage": "Er beklagt, von niemandem ___.",
+   "optionen": [
+    "gewarnt zu haben",
+    "gewarnt worden zu sein",
+    "gewarnt geworden zu sein",
+    "zu gewarnt sein"
+   ],
+   "richtig": 1,
+   "erklaerung": "„von niemandem“ verlangt Passiv; Vorzeitigkeit: Infinitiv Perfekt Passiv (gewarnt worden zu sein)."
+  },
+  {
+   "id": "n04",
+   "typ": "auswahl",
+   "frage": "Sie scheint die Warnung nicht ernst ___ zu haben.",
+   "optionen": [
+    "nehmen",
+    "genommen",
+    "zu nehmen",
+    "nahm"
+   ],
+   "richtig": 1,
+   "erklaerung": "„scheinen“ + Infinitiv Perfekt: ernst genommen zu haben."
+  },
+  {
+   "id": "u05",
+   "typ": "auswahl",
+   "frage": "___ die Ursachen zu bekämpfen, behandelt man nur die Symptome.",
+   "optionen": [
+    "Indem",
+    "Obwohl",
+    "Damit",
+    "Statt"
+   ],
+   "richtig": 3,
+   "erklaerung": "(an)statt … zu: Eine Handlung ersetzt eine andere, erwartete.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u06",
+   "typ": "auswahl",
+   "frage": "Der Patient hofft, bald aus dem Krankenhaus entlassen zu ___.",
+   "optionen": [
+    "geworden",
+    "worden",
+    "werden",
+    "wurden"
+   ],
+   "richtig": 2,
+   "erklaerung": "Infinitiv Passiv: Partizip II + zu werden.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u07",
+   "typ": "auswahl",
+   "frage": "Sie ist froh, die Prüfung endlich hinter sich gebracht zu ___.",
+   "optionen": [
+    "sein",
+    "haben",
+    "hatten",
+    "werden"
+   ],
+   "richtig": 1,
+   "erklaerung": "Infinitiv Perfekt: „bringen“ bildet das Perfekt mit „haben“.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u08",
+   "typ": "auswahl",
+   "frage": "Er bestand ___, die Rechnung allein zu bezahlen.",
+   "optionen": [
+    "dafür",
+    "darüber",
+    "darauf",
+    "daran"
+   ],
+   "richtig": 2,
+   "hinweis": "Korrelat",
+   "erklaerung": "bestehen auf → Korrelat „darauf“.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u10",
+   "typ": "auswahl",
+   "frage": "Der Angeklagte bestreitet, am Tatort gewesen zu ___.",
+   "optionen": [
+    "haben",
+    "gewesen",
+    "sein",
+    "werden"
+   ],
+   "richtig": 2,
+   "erklaerung": "„sein“ bildet das Perfekt mit „sein“: gewesen zu sein.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n11",
+   "typ": "auswahl",
+   "frage": "Welcher Satz ist korrekt?",
+   "optionen": [
+    "Er ist nicht zu überzeugen gewesen.",
+    "Er ist nicht zu überzeugt gewesen.",
+    "Er ist nicht überzeugen zu gewesen."
+   ],
+   "richtig": 0,
+   "erklaerung": "„sein + zu + Infinitiv“ im Perfekt: ist … zu überzeugen gewesen."
+  },
+  {
+   "id": "n12",
+   "typ": "auswahl",
+   "frage": "Es kommt ___ an, die Quellen sorgfältig zu prüfen.",
+   "optionen": [
+    "daran",
+    "darauf",
+    "es",
+    "dafür"
+   ],
+   "richtig": 1,
+   "erklaerung": "„ankommen auf“ → Korrelat „darauf“ vor dem Infinitivsatz."
+  },
+  {
+   "id": "u13",
+   "typ": "auswahl",
+   "frage": "Welcher Satz drückt Vorzeitigkeit im Passiv aus?",
+   "optionen": [
+    "Er freut sich, auszuwählen.",
+    "Er freut sich, ausgewählt zu sein worden.",
+    "Er freut sich, ausgewählt worden zu sein.",
+    "Er freut sich, ausgewählt zu werden."
+   ],
+   "richtig": 2,
+   "erklaerung": "Infinitiv Perfekt Passiv: Partizip II + worden + zu sein."
+  },
+  {
+   "id": "n15",
+   "typ": "auswahl",
+   "frage": "Welcher Satz ist korrekt?",
+   "optionen": [
+    "Er behauptet, sie nie getroffen zu haben.",
+    "Er behauptet, sie nie zu haben getroffen.",
+    "Er behauptet, nie sie getroffen zu haben."
+   ],
+   "richtig": 0,
+   "erklaerung": "Infinitiv Perfekt: Partizip + zu haben; Pronomen vor „nie“."
+  },
+  {
+   "id": "u16",
+   "typ": "auswahl",
+   "frage": "Welches Korrelat passt? „Ich habe mich ___ gewöhnt, früh aufzustehen.“",
+   "optionen": [
+    "darauf",
+    "es",
+    "dafür",
+    "daran"
+   ],
+   "richtig": 3,
+   "erklaerung": "sich gewöhnen an → daran."
+  },
+  {
+   "id": "n17",
+   "typ": "sortieren",
+   "ausgang": "Er hat die Vorwürfe nicht entkräftet. Er hat sie bloß wiederholt.",
+   "anweisung": "Verbinden Sie mit „statt … zu“ und beginnen Sie mit „Statt“.",
+   "teile": [
+    "er",
+    "die Vorwürfe",
+    "bloß",
+    "zu entkräften,",
+    "sie",
+    "wiederholt",
+    "Statt",
+    "hat"
+   ],
+   "loesung": "Statt die Vorwürfe zu entkräften, hat er sie bloß wiederholt.",
+   "erklaerung": "„(an)statt … zu“: Die erwartete Handlung wird durch eine andere ersetzt."
+  },
+  {
+   "id": "u18",
+   "typ": "sortieren",
+   "ausgang": "Ich habe den Termin verpasst. Das bedaure ich.",
+   "anweisung": "Formulieren Sie mit einem Infinitivsatz: Ich bedaure, …",
+   "teile": [
+    "Ich",
+    "bedaure,",
+    "zu haben",
+    "verpasst",
+    "den Termin"
+   ],
+   "loesung": "Ich bedaure, den Termin verpasst zu haben.",
+   "erklaerung": "Vorzeitigkeit: Infinitiv Perfekt.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u19",
+   "typ": "sortieren",
+   "ausgang": "Sie lernt Spanisch. Sie möchte in Madrid studieren.",
+   "anweisung": "Verbinden Sie mit „um … zu“.",
+   "teile": [
+    "lernt",
+    "um in Madrid",
+    "zu studieren",
+    "Sie",
+    "Spanisch,"
+   ],
+   "loesung": "Sie lernt Spanisch, um in Madrid zu studieren.",
+   "erklaerung": "Zweck bei gleichem Subjekt; „möchte“ fällt weg (oder: studieren zu können).",
+   "aus": "umformen"
+  },
+  {
+   "id": "u20",
+   "typ": "sortieren",
+   "ausgang": "Er hofft, dass er bald befördert wird.",
+   "anweisung": "Formulieren Sie mit einem Infinitivsatz.",
+   "teile": [
+    "bald befördert",
+    "hofft,",
+    "Er",
+    "zu werden"
+   ],
+   "loesung": "Er hofft, bald befördert zu werden.",
+   "erklaerung": "Gleiches Subjekt: Infinitiv Passiv mit „zu werden“.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u21",
+   "typ": "sortieren",
+   "ausgang": "Statt dass er sich entschuldigt, macht er anderen Vorwürfe.",
+   "anweisung": "Formulieren Sie mit „(an)statt … zu“.",
+   "teile": [
+    "Vorwürfe",
+    "er",
+    "zu entschuldigen,",
+    "Statt sich",
+    "macht",
+    "anderen"
+   ],
+   "loesung": "Statt sich zu entschuldigen, macht er anderen Vorwürfe.",
+   "erklaerung": "Gleiches Subjekt: (an)statt … zu ist eleganter als „statt dass“.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u22",
+   "typ": "sortieren",
+   "ausgang": "Es ist wichtig, dass man regelmäßig übt.",
+   "anweisung": "Formulieren Sie mit einem Infinitivsatz.",
+   "teile": [
+    "Es",
+    "regelmäßig zu üben",
+    "wichtig,",
+    "ist"
+   ],
+   "loesung": "Es ist wichtig, regelmäßig zu üben.",
+   "erklaerung": "Unpersönliches „man“ fällt im Infinitivsatz weg.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u23",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "sich gewöhnen",
+     "daran"
+    ],
+    [
+     "sich entscheiden",
+     "dafür"
+    ],
+    [
+     "sich ärgern",
+     "darüber"
+    ],
+    [
+     "sich verlassen",
+     "darauf"
+    ],
+    [
+     "sich fürchten",
+     "davor"
+    ],
+    [
+     "sich bemühen",
+     "darum"
+    ]
+   ],
+   "erklaerung": "Das Korrelat richtet sich nach der Präposition des Verbs (an, für, über, auf, vor, um)."
+  },
+  {
+   "id": "u24",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "um … zu",
+     "Zweck bei gleichem Subjekt"
+    ],
+    [
+     "damit",
+     "Zweck, auch bei verschiedenen Subjekten"
+    ],
+    [
+     "ohne … zu",
+     "Eine erwartete Handlung bleibt aus."
+    ],
+    [
+     "(an)statt … zu",
+     "Eine Handlung ersetzt eine andere."
+    ],
+    [
+     "Infinitiv Perfekt",
+     "Die Handlung liegt vor dem Hauptsatz."
+    ]
+   ],
+   "erklaerung": "Infinitivkonstruktionen und ihre Bedeutung."
+  },
+  {
+   "id": "u25",
+   "typ": "sortieren",
+   "teile": [
+    "wir",
+    "Statt",
+    "endlich handeln",
+    "diskutieren,",
+    "zu",
+    "sollten"
+   ],
+   "loesung": "Statt zu diskutieren, sollten wir endlich handeln.",
+   "erklaerung": "Steht der Infinitivsatz vorn, folgt im Hauptsatz direkt das Verb."
+  },
+  {
+   "id": "u26",
+   "typ": "sortieren",
+   "teile": [
+    "Er",
+    "zu kommen",
+    "mir",
+    "pünktlich",
+    "hat",
+    "versprochen,"
+   ],
+   "loesung": "Er hat mir versprochen, pünktlich zu kommen.",
+   "erklaerung": "Der Infinitivsatz steht nach der Satzklammer des Hauptsatzes."
+  },
+  {
+   "id": "u27",
+   "typ": "sortieren",
+   "teile": [
+    "Ich",
+    "habe",
+    "um alles",
+    "keine Zeit,",
+    "zu kümmern",
+    "mich"
+   ],
+   "loesung": "Ich habe keine Zeit, mich um alles zu kümmern.",
+   "erklaerung": "Infinitiv nach Nomen (keine Zeit); das Reflexivpronomen steht vorn im Infinitivsatz."
+  },
+  {
+   "id": "u28",
+   "typ": "sortieren",
+   "teile": [
+    "nie",
+    "zu haben",
+    "erhalten",
+    "den Brief",
+    "Sie",
+    "behauptet,"
+   ],
+   "loesung": "Sie behauptet, den Brief nie erhalten zu haben.",
+   "erklaerung": "Infinitiv Perfekt: Partizip II + zu haben am Ende."
+  },
+  {
+   "id": "n29",
+   "typ": "fehler",
+   "satz": "Die Mieter wehren sich dagegen, aus ihren Wohnungen verdrängt zu haben.",
+   "fehler": "verdrängt zu haben",
+   "korrektur": "verdrängt zu werden",
+   "erklaerung": "Die Mieter werden verdrängt → Infinitiv Passiv: verdrängt zu werden."
+  },
+  {
+   "id": "n30",
+   "typ": "fehler",
+   "satz": "Sie hat ihn das Projekt allein leiten zu lassen.",
+   "fehler": "leiten zu lassen",
+   "korrektur": "leiten lassen",
+   "erklaerung": "„lassen“ steht ohne „zu“; im Perfekt Ersatzinfinitiv: hat … leiten lassen."
+  },
+  {
+   "id": "n31",
+   "typ": "fehler",
+   "satz": "Er versprach, die Unterlagen nachzureichen und zu überprüfen sie.",
+   "fehler": "zu überprüfen sie",
+   "korrektur": "sie zu überprüfen",
+   "erklaerung": "Im Infinitivsatz steht „zu + Infinitiv“ am Ende, das Objekt davor."
+  },
+  {
+   "id": "u32",
+   "typ": "fehler",
+   "satz": "Er behauptet, die Aufgabe allein gelöst zu sein.",
+   "fehler": "sein",
+   "korrektur": "haben",
+   "erklaerung": "„lösen“ bildet das Perfekt mit „haben“: gelöst zu haben."
+  },
+  {
+   "id": "u33",
+   "typ": "rf",
+   "aussage": "Bei „um … zu“ müssen Hauptsatz und Infinitivsatz dasselbe Subjekt haben.",
+   "wert": true,
+   "erklaerung": "Sonst steht „damit“."
+  },
+  {
+   "id": "n34",
+   "typ": "rf",
+   "aussage": "Nach verneintem „brauchen“ steht standardsprachlich der Infinitiv mit „zu“: Du brauchst nicht zu kommen.",
+   "wert": true,
+   "erklaerung": "„brauchen“ wird wie ein Modalverb gebraucht, verlangt aber „zu“."
+  },
+  {
+   "id": "u35",
+   "typ": "rf",
+   "aussage": "Mit dem Infinitiv Perfekt drückt man aus, dass die Handlung vorher stattgefunden hat.",
+   "wert": true,
+   "erklaerung": "Sie bedauert, gegangen zu sein. – Erst ging sie, dann bedauert sie es."
+  },
+  {
+   "id": "n36",
+   "typ": "rf",
+   "aussage": "„Er pflegt früh aufzustehen.“ – Nach „pflegen“ im Sinne von „gewöhnlich tun“ steht ein Komma.",
+   "wert": false,
+   "erklaerung": "„pflegen“, „scheinen“, „drohen“ bilden mit dem Infinitiv eine Einheit: kein Komma."
+  }
+ ]
+}

@@ -1,0 +1,936 @@
+{
+ "id": "drill-praepositionen",
+ "titel": "Drill: Präpositionen und Rektion",
+ "niveau": "C1",
+ "kurz": "Kurz-Drill zu festen Präpositionen nach Verb, Adjektiv und Nomen, Kasus nach Präpositionen und präpositionalen Fügungen wie „in der Prüfung“ oder „unter Druck“.",
+ "tafel": [
+  "Feste Präpositionen gehören zum Wort – immer mit Kasus lernen: sich interessieren für + Akk., Interesse an + Dat.",
+  "Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen): wohin? → Akkusativ, wo? → Dativ.",
+  "Immer Dativ: aus, bei, mit, nach, seit, von, zu – immer Akkusativ: durch, für, gegen, ohne, um.",
+  "Genitiv in der Schriftsprache: wegen, trotz, während, aufgrund, anhand, innerhalb, mithilfe.",
+  "Feste Fügungen: in der Prüfung, auf Deutsch, im Deutschen, unter Druck stehen, im Vergleich zu, in diesem Zusammenhang.",
+  "Sachen nach Präposition: da(r)- + Präposition (davon, darüber) – nie „von das“."
+ ],
+ "beispiele": [
+  "Ich interessiere mich sehr für die deutsche Sprache.",
+  "In der Prüfung hat sie sich nicht aus der Ruhe bringen lassen.",
+  "Im Vergleich zum Vorjahr sind die Mieten gestiegen.",
+  "Davon habe ich lange geträumt."
+ ],
+ "fallen": [
+  {
+   "falsch": "unter Prüfung",
+   "richtig": "in der Prüfung",
+   "warum": "Fester Ausdruck mit „in“ + Dativ (auch: bei der Prüfung, während der Prüfung)."
+  },
+  {
+   "falsch": "mich nicht unter Druck fühlen",
+   "richtig": "mich nicht unter Druck gesetzt fühlen",
+   "warum": "Die feste Verbindung heißt „jemanden unter Druck setzen“; das Gefühl beschreibt man mit dem Partizip."
+  },
+  {
+   "falsch": "Interesse auf die deutsche Sprache",
+   "richtig": "Interesse an der deutschen Sprache / Interesse für die deutsche Sprache",
+   "warum": "„Interesse“ steht mit „an“ + Dativ (oder „für“ + Akkusativ), nie mit „auf“."
+  },
+  {
+   "falsch": "von das",
+   "richtig": "davon / von dem",
+   "warum": "Für Sachen steht das Pronominaladverb; als Artikel heißt es „von dem“ (vom)."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "u01",
+   "typ": "auswahl",
+   "frage": "Ich habe mich schon immer ___ die deutsche Sprache interessiert.",
+   "optionen": [
+    "für",
+    "auf",
+    "an",
+    "über"
+   ],
+   "richtig": 0,
+   "erklaerung": "sich interessieren für + Akkusativ (nicht: auf).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u02",
+   "typ": "auswahl",
+   "frage": "Ihr Interesse ___ der deutschen Sprache ist über die Jahre gewachsen.",
+   "optionen": [
+    "auf",
+    "über",
+    "für",
+    "an"
+   ],
+   "richtig": 3,
+   "erklaerung": "das Interesse an + Dativ („der deutschen Sprache“ ist Dativ).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u03",
+   "typ": "auswahl",
+   "frage": "___ der Prüfung war ich so nervös, dass ich die erste Frage zweimal lesen musste.",
+   "optionen": [
+    "In",
+    "Zu",
+    "Über",
+    "An"
+   ],
+   "richtig": 0,
+   "erklaerung": "Feste Fügung: in der Prüfung (auch: bei/während der Prüfung) – nicht „unter Prüfung“.",
+   "grundlage": true,
+   "aus": "luecke"
+  },
+  {
+   "id": "n05",
+   "typ": "auswahl",
+   "frage": "Die Behörde berief sich ___ eine Verordnung aus dem Jahr 1952.",
+   "optionen": [
+    "an",
+    "zu",
+    "auf",
+    "für"
+   ],
+   "richtig": 2,
+   "erklaerung": "„sich berufen auf“ + Akkusativ."
+  },
+  {
+   "id": "n06",
+   "typ": "auswahl",
+   "frage": "Die Bevölkerung lehnte sich ___ die Willkür der Obrigkeit auf.",
+   "optionen": [
+    "gegen",
+    "über",
+    "an",
+    "vor"
+   ],
+   "richtig": 0,
+   "erklaerung": "„sich auflehnen gegen“."
+  },
+  {
+   "id": "n07",
+   "typ": "auswahl",
+   "frage": "Viele Leser nahmen Anstoß ___ der derben Sprache des Romans.",
+   "optionen": [
+    "über",
+    "an",
+    "auf",
+    "für"
+   ],
+   "richtig": 1,
+   "erklaerung": "„Anstoß nehmen an“ + Dativ."
+  },
+  {
+   "id": "n08",
+   "typ": "auswahl",
+   "frage": "Der Erfolg der Reform steht und fällt ___ der Bereitschaft der Länder mitzuziehen.",
+   "optionen": [
+    "an",
+    "von",
+    "mit",
+    "bei"
+   ],
+   "richtig": 2,
+   "erklaerung": "„mit etwas stehen und fallen“ = vollständig davon abhängen."
+  },
+  {
+   "id": "n09",
+   "typ": "auswahl",
+   "frage": "Bevor sie unterschrieb, vergewisserte sie sich ___ Zustimmung des Vorstands.",
+   "optionen": [
+    "über die",
+    "von der",
+    "der",
+    "an der"
+   ],
+   "richtig": 2,
+   "erklaerung": "„sich einer Sache vergewissern“ verlangt den Genitiv, keine Präposition."
+  },
+  {
+   "id": "u10",
+   "typ": "auswahl",
+   "frage": "Wir müssen stärker ___ die Bedürfnisse älterer Menschen Rücksicht nehmen.",
+   "optionen": [
+    "auf",
+    "für",
+    "über",
+    "an"
+   ],
+   "richtig": 0,
+   "erklaerung": "Rücksicht nehmen auf + Akkusativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u11",
+   "typ": "auswahl",
+   "frage": "Die Kommission hat ausdrücklich ___ den Bericht der Expertengruppe Bezug genommen.",
+   "optionen": [
+    "für",
+    "über",
+    "an",
+    "auf"
+   ],
+   "richtig": 3,
+   "erklaerung": "Bezug nehmen auf + Akkusativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u12",
+   "typ": "auswahl",
+   "frage": "Viele Pendler leiden ___ den ständigen Zugausfällen.",
+   "optionen": [
+    "mit",
+    "von",
+    "unter",
+    "über"
+   ],
+   "richtig": 2,
+   "erklaerung": "leiden unter + Dativ (äußere Belastung); leiden an = an einer Krankheit.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u13",
+   "typ": "auswahl",
+   "frage": "Die Maßnahmen haben erheblich ___ einer Verbesserung der Luftqualität beigetragen.",
+   "optionen": [
+    "für",
+    "zu",
+    "auf",
+    "an"
+   ],
+   "richtig": 1,
+   "erklaerung": "beitragen zu + Dativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n14",
+   "typ": "auswahl",
+   "frage": "Die Kanzlerin sah sich ___ einer Welle der Kritik konfrontiert.",
+   "optionen": [
+    "von",
+    "mit",
+    "vor",
+    "gegen"
+   ],
+   "richtig": 1,
+   "erklaerung": "„sich mit etwas konfrontiert sehen“."
+  },
+  {
+   "id": "u15",
+   "typ": "auswahl",
+   "frage": "In seinem Essay setzt er sich kritisch ___ den Folgen der Digitalisierung auseinander.",
+   "optionen": [
+    "über",
+    "zu",
+    "an",
+    "mit"
+   ],
+   "richtig": 3,
+   "erklaerung": "sich auseinandersetzen mit + Dativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u16",
+   "typ": "auswahl",
+   "frage": "Der Verlag legt großen Wert ___ sorgfältige Übersetzungen.",
+   "optionen": [
+    "für",
+    "an",
+    "auf",
+    "über"
+   ],
+   "richtig": 2,
+   "erklaerung": "Wert legen auf + Akkusativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n17",
+   "typ": "auswahl",
+   "frage": "Der Verdacht beruht ___ einer anonymen Aussage.",
+   "optionen": [
+    "an",
+    "aus",
+    "auf",
+    "in"
+   ],
+   "richtig": 2,
+   "erklaerung": "„beruhen auf“ + Dativ."
+  },
+  {
+   "id": "u18",
+   "typ": "auswahl",
+   "frage": "___ diesem Zusammenhang möchte ich auf eine aktuelle Studie hinweisen.",
+   "optionen": [
+    "In",
+    "Zu",
+    "Auf",
+    "An"
+   ],
+   "richtig": 0,
+   "erklaerung": "Feste Fügung: in diesem Zusammenhang.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u19",
+   "typ": "auswahl",
+   "frage": "___ Vergleich zum Vorjahr sind die Preise deutlich gestiegen.",
+   "optionen": [
+    "Beim",
+    "Zum",
+    "Am",
+    "Im"
+   ],
+   "richtig": 3,
+   "erklaerung": "Feste Fügung: im Vergleich zu (+ Dativ).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u20",
+   "typ": "auswahl",
+   "frage": "___ diesen Umständen ist eine Einigung kaum möglich.",
+   "optionen": [
+    "Von",
+    "Mit",
+    "An",
+    "Unter"
+   ],
+   "richtig": 3,
+   "erklaerung": "Feste Fügung: unter diesen Umständen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n21",
+   "typ": "auswahl",
+   "frage": "Der Altkanzler erfreut sich nach wie vor ___ Gesundheit.",
+   "optionen": [
+    "bester",
+    "beste",
+    "besten",
+    "an bester"
+   ],
+   "richtig": 0,
+   "erklaerung": "„sich einer Sache erfreuen“ + Genitiv; ohne Artikel stark: bester Gesundheit."
+  },
+  {
+   "id": "u22",
+   "typ": "auswahl",
+   "frage": "___ Hilfe eines Wörterbuchs konnte sie den alten Brief entziffern.",
+   "optionen": [
+    "An",
+    "Mit",
+    "Zu",
+    "Über"
+   ],
+   "richtig": 1,
+   "erklaerung": "mit Hilfe (auch: mithilfe) + Genitiv.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u23",
+   "typ": "auswahl",
+   "frage": "___ der vorliegenden Daten lässt sich die These nicht belegen.",
+   "optionen": [
+    "Durch",
+    "Mit",
+    "Anhand",
+    "Nach"
+   ],
+   "richtig": 2,
+   "hinweis": "Genitiv",
+   "erklaerung": "anhand (= mit Hilfe von), aufgrund oder angesichts + Genitiv.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u24",
+   "typ": "auswahl",
+   "frage": "___ der nächsten zwei Wochen erhalten Sie eine schriftliche Antwort.",
+   "optionen": [
+    "Seit",
+    "Bis",
+    "Inmitten",
+    "Innerhalb"
+   ],
+   "richtig": 3,
+   "erklaerung": "innerhalb + Genitiv: in diesem Zeitraum.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n25",
+   "typ": "auswahl",
+   "frage": "Er fahndete jahrelang ___ dem verschollenen Manuskript.",
+   "optionen": [
+    "um",
+    "nach",
+    "auf",
+    "für"
+   ],
+   "richtig": 1,
+   "erklaerung": "„fahnden nach“ + Dativ."
+  },
+  {
+   "id": "n26",
+   "typ": "auswahl",
+   "frage": "Die Partei buhlt ___ die Gunst der jungen Wählerinnen und Wähler.",
+   "optionen": [
+    "nach",
+    "für",
+    "um",
+    "an"
+   ],
+   "richtig": 2,
+   "erklaerung": "„buhlen um“ + Akkusativ."
+  },
+  {
+   "id": "n27",
+   "typ": "auswahl",
+   "frage": "___ Ermangelung eines besseren Vorschlags stimmte der Rat zu.",
+   "optionen": [
+    "Aus",
+    "In",
+    "Zur",
+    "Bei"
+   ],
+   "richtig": 1,
+   "erklaerung": "Feste Wendung (gehoben): „in Ermangelung“ + Genitiv."
+  },
+  {
+   "id": "n28",
+   "typ": "auswahl",
+   "frage": "Das Gericht befand den Angeklagten ___ schuldig.",
+   "optionen": [
+    "als",
+    "zu",
+    "für",
+    "wegen"
+   ],
+   "richtig": 2,
+   "erklaerung": "„jemanden für schuldig befinden/erklären“."
+  },
+  {
+   "id": "n29",
+   "typ": "auswahl",
+   "frage": "Der Vorfall wirft ein bezeichnendes Licht ___ die Zustände in der Behörde.",
+   "optionen": [
+    "über",
+    "auf",
+    "an",
+    "in"
+   ],
+   "richtig": 1,
+   "erklaerung": "„ein Licht auf etwas werfen“ + Akkusativ."
+  },
+  {
+   "id": "n30",
+   "typ": "auswahl",
+   "frage": "Das Projekt scheiterte letztlich ___ der fehlenden Finanzierung.",
+   "optionen": [
+    "von",
+    "mit",
+    "an",
+    "über"
+   ],
+   "richtig": 2,
+   "erklaerung": "„scheitern an“ + Dativ."
+  },
+  {
+   "id": "n32",
+   "typ": "auswahl",
+   "frage": "Er tat den Einwand als Kleinigkeit ab und ging ___ Tagesordnung über.",
+   "optionen": [
+    "in die",
+    "zur",
+    "auf die",
+    "an die"
+   ],
+   "richtig": 1,
+   "erklaerung": "Feste Wendung: „zur Tagesordnung übergehen“."
+  },
+  {
+   "id": "n33",
+   "typ": "auswahl",
+   "frage": "Die Aussagen der Zeugen decken sich nicht ___ den Akten.",
+   "optionen": [
+    "zu",
+    "an",
+    "mit",
+    "bei"
+   ],
+   "richtig": 2,
+   "erklaerung": "„sich decken mit“ = übereinstimmen."
+  },
+  {
+   "id": "u34",
+   "typ": "auswahl",
+   "frage": "Welcher Satz ist korrekt?",
+   "optionen": [
+    "Auf der Prüfung war ich erstaunlich ruhig.",
+    "Unter der Prüfung war ich erstaunlich ruhig.",
+    "An der Prüfung war ich erstaunlich ruhig.",
+    "In der Prüfung war ich erstaunlich ruhig."
+   ],
+   "richtig": 3,
+   "erklaerung": "Feste Fügung: in der Prüfung.",
+   "grundlage": true
+  },
+  {
+   "id": "u35",
+   "typ": "auswahl",
+   "frage": "Welcher Kasus folgt auf „aufgrund“?",
+   "optionen": [
+    "Dativ",
+    "Akkusativ",
+    "Nominativ",
+    "Genitiv"
+   ],
+   "richtig": 3,
+   "erklaerung": "aufgrund + Genitiv: aufgrund des Wetters."
+  },
+  {
+   "id": "n37",
+   "typ": "auswahl",
+   "frage": "Die Gewerkschaft drängt ___ eine rasche Einigung.",
+   "optionen": [
+    "nach",
+    "auf",
+    "zu",
+    "für"
+   ],
+   "richtig": 1,
+   "erklaerung": "„drängen auf“ + Akkusativ (eine Einigung)."
+  },
+  {
+   "id": "n38",
+   "typ": "auswahl",
+   "frage": "Der Streit artete schließlich ___ eine Schlägerei aus.",
+   "optionen": [
+    "zu",
+    "auf",
+    "an",
+    "in"
+   ],
+   "richtig": 3,
+   "erklaerung": "„ausarten in“ + Akkusativ."
+  },
+  {
+   "id": "n39",
+   "typ": "auswahl",
+   "frage": "Der Begriff geht ___ einen römischen Rechtsgelehrten zurück.",
+   "optionen": [
+    "an",
+    "von",
+    "auf",
+    "zu"
+   ],
+   "richtig": 2,
+   "erklaerung": "„zurückgehen auf“ + Akkusativ = seinen Ursprung haben in."
+  },
+  {
+   "id": "u40",
+   "typ": "auswahl",
+   "frage": "„Sie engagiert sich seit Jahren ___ den Schutz der Wälder.“",
+   "optionen": [
+    "über",
+    "an",
+    "um",
+    "für"
+   ],
+   "richtig": 3,
+   "erklaerung": "sich engagieren für + Akkusativ."
+  },
+  {
+   "id": "u41",
+   "typ": "auswahl",
+   "frage": "Welche Verbindung ist korrekt?",
+   "optionen": [
+    "die Kritik an der Reform",
+    "die Kritik über die Reform",
+    "die Kritik für die Reform",
+    "die Kritik auf die Reform"
+   ],
+   "richtig": 0,
+   "erklaerung": "Kritik an + Dativ."
+  },
+  {
+   "id": "n42",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "sich ergötzen",
+     "an"
+    ],
+    [
+     "sich hüten",
+     "vor"
+    ],
+    [
+     "sich verwahren",
+     "gegen"
+    ],
+    [
+     "sich belaufen",
+     "auf"
+    ],
+    [
+     "münden",
+     "in"
+    ],
+    [
+     "sich auszeichnen",
+     "durch"
+    ]
+   ],
+   "erklaerung": "Gehobene Verben mit fester Präposition."
+  },
+  {
+   "id": "n43",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "erpicht",
+     "auf"
+    ],
+    [
+     "gefeit",
+     "gegen"
+    ],
+    [
+     "behaftet",
+     "mit"
+    ],
+    [
+     "befugt",
+     "zu"
+    ],
+    [
+     "bewandert",
+     "in"
+    ],
+    [
+     "erbost",
+     "über"
+    ]
+   ],
+   "erklaerung": "Adjektive mit fester Präposition (C1/C2)."
+  },
+  {
+   "id": "u44",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "die Angst",
+     "vor"
+    ],
+    [
+     "der Einfluss",
+     "auf"
+    ],
+    [
+     "die Teilnahme",
+     "an"
+    ],
+    [
+     "die Suche",
+     "nach"
+    ],
+    [
+     "der Beitrag",
+     "zu"
+    ],
+    [
+     "die Auseinandersetzung",
+     "mit"
+    ]
+   ],
+   "erklaerung": "Nomen mit fester Präposition."
+  },
+  {
+   "id": "u45",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "unter Zeitdruck",
+     "mit sehr wenig Zeit"
+    ],
+    [
+     "aus Versehen",
+     "nicht absichtlich"
+    ],
+    [
+     "im Voraus",
+     "schon vorher"
+    ],
+    [
+     "auf Anhieb",
+     "beim ersten Versuch"
+    ],
+    [
+     "in Kürze",
+     "bald"
+    ],
+    [
+     "ohne Weiteres",
+     "problemlos"
+    ]
+   ],
+   "erklaerung": "Feste Fügungen mit Präposition."
+  },
+  {
+   "id": "n46",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "die Absage",
+     "an"
+    ],
+    [
+     "der Anspruch",
+     "auf"
+    ],
+    [
+     "der Hang",
+     "zu"
+    ],
+    [
+     "die Abkehr",
+     "von"
+    ],
+    [
+     "die Gier",
+     "nach"
+    ],
+    [
+     "der Verstoß",
+     "gegen"
+    ]
+   ],
+   "erklaerung": "Nomen behalten oft die Präposition des Verbs (absagen → die Absage an)."
+  },
+  {
+   "id": "u47",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "anhand",
+     "mit Hilfe von"
+    ],
+    [
+     "hinsichtlich",
+     "in Bezug auf"
+    ],
+    [
+     "anstelle",
+     "statt"
+    ],
+    [
+     "zugunsten",
+     "zum Vorteil von"
+    ],
+    [
+     "infolge",
+     "als Folge von"
+    ],
+    [
+     "mangels",
+     "weil etwas fehlt"
+    ]
+   ],
+   "erklaerung": "Präpositionen mit Genitiv und ihre Bedeutung."
+  },
+  {
+   "id": "u48",
+   "typ": "fehler",
+   "satz": "Ich interessiere mich sehr auf die deutsche Literatur.",
+   "fehler": "auf",
+   "korrektur": "für",
+   "erklaerung": "sich interessieren für + Akkusativ."
+  },
+  {
+   "id": "u49",
+   "typ": "fehler",
+   "satz": "Unter der Prüfung habe ich vor Aufregung alles vergessen.",
+   "fehler": "Unter",
+   "korrektur": [
+    "In",
+    "Bei",
+    "Während"
+   ],
+   "erklaerung": "Feste Fügung: in (bei, während) der Prüfung."
+  },
+  {
+   "id": "u52",
+   "typ": "fehler",
+   "satz": "Sie hat lange über das nachgedacht.",
+   "fehler": "über das",
+   "korrektur": "darüber",
+   "erklaerung": "Sache nach Präposition: Pronominaladverb."
+  },
+  {
+   "id": "u53",
+   "typ": "fehler",
+   "satz": "Wegen dem schlechten Wetter wurde das Spiel abgesagt.",
+   "fehler": "dem schlechten Wetter",
+   "korrektur": "des schlechten Wetters",
+   "erklaerung": "In der Schriftsprache steht „wegen“ mit dem Genitiv."
+  },
+  {
+   "id": "n54",
+   "typ": "fehler",
+   "satz": "Die Reform zielt dafür ab, die Verfahren zu beschleunigen.",
+   "fehler": "dafür",
+   "korrektur": "darauf",
+   "erklaerung": "„abzielen auf“ → Korrelat „darauf“ vor dem Infinitivsatz (nicht „dafür“)."
+  },
+  {
+   "id": "n55",
+   "typ": "fehler",
+   "satz": "Die Ministerin hat sich entschieden für den Vorwurf der Vetternwirtschaft verwahrt.",
+   "fehler": "für",
+   "korrektur": "gegen",
+   "erklaerung": "„sich verwahren gegen“ = etwas entschieden zurückweisen."
+  },
+  {
+   "id": "u56",
+   "typ": "sortieren",
+   "ausgang": "Ich habe Angst davor, dass ich in der Prüfung etwas vergesse.",
+   "anweisung": "Formulieren Sie mit einem Infinitivsatz.",
+   "teile": [
+    "Ich",
+    "in der Prüfung",
+    "davor,",
+    "habe Angst",
+    "etwas",
+    "zu vergessen"
+   ],
+   "loesung": "Ich habe Angst davor, in der Prüfung etwas zu vergessen.",
+   "erklaerung": "Gleiches Subjekt: Infinitiv mit zu; das Korrelat „davor“ bleibt.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u57",
+   "typ": "sortieren",
+   "ausgang": "Weil es stark regnete, wurde das Konzert abgesagt.",
+   "anweisung": "Formulieren Sie mit „aufgrund“.",
+   "teile": [
+    "abgesagt",
+    "Aufgrund des starken Regens",
+    "wurde",
+    "das Konzert"
+   ],
+   "loesung": "Aufgrund des starken Regens wurde das Konzert abgesagt.",
+   "loesungen": [
+    "Das Konzert wurde aufgrund des starken Regens abgesagt."
+   ],
+   "erklaerung": "aufgrund + Genitiv; „stark regnen“ → „der starke Regen“.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u59",
+   "typ": "sortieren",
+   "ausgang": "Sie ist an der deutschen Sprache sehr interessiert.",
+   "anweisung": "Formulieren Sie mit „sich interessieren“.",
+   "teile": [
+    "Sie",
+    "sehr",
+    "sich",
+    "für die deutsche Sprache",
+    "interessiert"
+   ],
+   "loesung": "Sie interessiert sich sehr für die deutsche Sprache.",
+   "loesungen": [
+    "Für die deutsche Sprache interessiert sie sich sehr."
+   ],
+   "erklaerung": "interessiert an + Dativ → sich interessieren für + Akkusativ.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u61",
+   "typ": "sortieren",
+   "teile": [
+    "setzt sich",
+    "bessere Arbeitsbedingungen",
+    "für",
+    "ein",
+    "seit Jahren",
+    "Sie"
+   ],
+   "loesung": "Sie setzt sich seit Jahren für bessere Arbeitsbedingungen ein.",
+   "erklaerung": "sich einsetzen für + Akkusativ; das Präfix „ein“ steht am Ende."
+  },
+  {
+   "id": "u62",
+   "typ": "rf",
+   "aussage": "„sich interessieren“ steht mit „für“ + Akkusativ, das Nomen „Interesse“ meist mit „an“ + Dativ.",
+   "wert": true,
+   "erklaerung": "Ich interessiere mich für Literatur. – Mein Interesse an Literatur."
+  },
+  {
+   "id": "n63",
+   "typ": "rf",
+   "aussage": "„bewandert“ steht mit „in“ + Dativ: Sie ist in der Barockmusik sehr bewandert.",
+   "wert": true,
+   "erklaerung": "„in etwas bewandert sein“ = sich gut auskennen."
+  },
+  {
+   "id": "u64",
+   "typ": "auswahl",
+   "frage": "Die Kosten für die Sanierung belaufen sich ___ rund zwei Millionen Euro.",
+   "optionen": [
+    "an",
+    "für",
+    "über",
+    "auf"
+   ],
+   "richtig": 3,
+   "hinweis": "sich belaufen …",
+   "erklaerung": "„sich belaufen auf + Akk.“: einen Betrag erreichen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u65",
+   "typ": "auswahl",
+   "frage": "Die zähen Verhandlungen mündeten schließlich ___ einen tragfähigen Kompromiss.",
+   "optionen": [
+    "in",
+    "auf",
+    "zu",
+    "an"
+   ],
+   "richtig": 0,
+   "hinweis": "münden …",
+   "erklaerung": "„münden in + Akk.“: in etwas übergehen, zu etwas führen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u66",
+   "typ": "auswahl",
+   "frage": "Ihre Übersetzungen zeichnen sich ___ große Genauigkeit aus.",
+   "optionen": [
+    "aus",
+    "durch",
+    "mit",
+    "von"
+   ],
+   "richtig": 1,
+   "hinweis": "sich auszeichnen …",
+   "erklaerung": "„sich auszeichnen durch + Akk.“: durch eine Eigenschaft hervorstechen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u67",
+   "typ": "auswahl",
+   "frage": "Der Verband verwahrte sich entschieden ___ den Vorwurf der Einflussnahme.",
+   "optionen": [
+    "gegen",
+    "für",
+    "vor",
+    "an"
+   ],
+   "richtig": 0,
+   "hinweis": "sich verwahren …",
+   "erklaerung": "„sich verwahren gegen + Akk.“: etwas entschieden zurückweisen.",
+   "aus": "luecke"
+  }
+ ]
+}

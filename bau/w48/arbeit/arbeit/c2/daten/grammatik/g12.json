@@ -1,0 +1,541 @@
+{
+ "id": "g12",
+ "titel": "Konnektoren und zweiteilige Konjunktionen",
+ "niveau": "C1",
+ "nr": 12,
+ "gruppe": "A",
+ "baustelle": false,
+ "pruefungsbezug": [
+  "L3",
+  "S1",
+  "S2"
+ ],
+ "tafel": [
+  "Konjunktionen (und, aber, oder, denn, sondern) stehen auf Position 0: Das Verb bleibt an Position 2 – …, denn sie war krank.",
+  "Subjunktionen (weil, da, obwohl, dass, damit, sodass, während, indem) leiten Nebensätze ein: Verb am Ende.",
+  "Konjunktionaladverbien (deshalb, trotzdem, dennoch, folglich, allerdings) besetzen das Vorfeld: Deshalb bleibt sie. – oder stehen im Mittelfeld: Sie bleibt deshalb.",
+  "Zweiteilig: zwar … aber, entweder … oder, weder … noch, sowohl … als auch, nicht nur … sondern auch, je … desto/umso.",
+  "Bedeutung: Grund (weil, denn, deshalb), Gegengrund (obwohl, trotzdem), Folge (sodass, folglich), Zweck (damit), Mittel (indem), Gegensatz (während, wohingegen).",
+  "sondern nur nach einer Verneinung: nicht …, sondern …"
+ ],
+ "beispiele": [
+  "Zwar ist der Entwurf ambitioniert, aber er lässt viele Fragen offen.",
+  "Je besser man vorbereitet ist, desto gelassener geht man in die Prüfung.",
+  "Sie lernte die Sprache, indem sie täglich Zeitung las.",
+  "Die Partei hat die Wahl verloren, trotzdem hält sie an ihrem Kurs fest."
+ ],
+ "fallen": [
+  {
+   "falsch": "…, weil sie war krank.",
+   "richtig": "…, weil sie krank war.",
+   "warum": "Nach „weil“ steht das Verb am Ende."
+  },
+  {
+   "falsch": "…, deshalb wir müssen sparen.",
+   "richtig": "…, deshalb müssen wir sparen.",
+   "warum": "„deshalb“ besetzt das Vorfeld: Verb an Position 2."
+  },
+  {
+   "falsch": "weder … oder",
+   "richtig": "weder … noch",
+   "warum": "Zweiteilige Konnektoren sind fest."
+  },
+  {
+   "falsch": "nicht langweilig, aber anregend",
+   "richtig": "nicht langweilig, sondern anregend",
+   "warum": "Nach einer Verneinung berichtigt „sondern“."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "n01",
+   "typ": "auswahl",
+   "frage": "Die Reform ist ___ gescheitert, als sie die Betroffenen nicht einbezogen hat.",
+   "optionen": [
+    "sofern",
+    "insofern",
+    "soweit",
+    "sodass"
+   ],
+   "richtig": 1,
+   "erklaerung": "„insofern …, als“ schränkt eine Aussage auf einen Gesichtspunkt ein."
+  },
+  {
+   "id": "n02",
+   "typ": "auswahl",
+   "frage": "___ sehr die Opposition auch protestierte, die Mehrheit stand.",
+   "optionen": [
+    "Je",
+    "Obwohl",
+    "So",
+    "Als"
+   ],
+   "richtig": 2,
+   "erklaerung": "Konzessiv: „so sehr … auch“; der Hauptsatz folgt mit normaler Wortstellung."
+  },
+  {
+   "id": "n03",
+   "typ": "auswahl",
+   "frage": "Das Gutachten ist ___ widersprüchlich, ___ es kaum verwertbar ist.",
+   "optionen": [
+    "so … wie",
+    "derart … dass",
+    "zu … als",
+    "je … desto"
+   ],
+   "richtig": 1,
+   "erklaerung": "Folge mit Gradangabe: „derart …, dass“."
+  },
+  {
+   "id": "u04",
+   "typ": "auswahl",
+   "frage": "___ früher man sich anmeldet, desto günstiger ist die Tagung.",
+   "optionen": [
+    "Umso",
+    "So",
+    "Je",
+    "Desto"
+   ],
+   "richtig": 2,
+   "erklaerung": "„je + Komparativ …, desto + Komparativ …“",
+   "aus": "luecke"
+  },
+  {
+   "id": "n05",
+   "typ": "auswahl",
+   "frage": "Die Zahlen sind beeindruckend, ___ sie nur einen Teil der Wahrheit zeigen.",
+   "optionen": [
+    "zumal",
+    "sofern",
+    "wenngleich",
+    "sodass"
+   ],
+   "richtig": 2,
+   "erklaerung": "„wenngleich“ (gehoben) = obwohl."
+  },
+  {
+   "id": "u06",
+   "typ": "auswahl",
+   "frage": "Sie lernte die Sprache, ___ sie täglich Zeitungen und Romane las.",
+   "optionen": [
+    "trotzdem",
+    "dadurch",
+    "obwohl",
+    "indem"
+   ],
+   "richtig": 3,
+   "hinweis": "Konnektor: Mittel",
+   "erklaerung": "„indem“ nennt das Mittel oder die Art und Weise: Wie? – Indem …",
+   "aus": "luecke"
+  },
+  {
+   "id": "n07",
+   "typ": "auswahl",
+   "frage": "___ man der Studie glauben darf, ist der Effekt größer als vermutet.",
+   "optionen": [
+    "Sodass",
+    "Sofern",
+    "Indem",
+    "Zumal"
+   ],
+   "richtig": 1,
+   "erklaerung": "„sofern“ = vorausgesetzt, dass."
+  },
+  {
+   "id": "u08",
+   "typ": "auswahl",
+   "frage": "In den Städten steigen die Mieten, ___ die Löhne seit Jahren stagnieren.",
+   "optionen": [
+    "weil",
+    "während",
+    "dagegen",
+    "sodass"
+   ],
+   "richtig": 1,
+   "hinweis": "Konnektor: Gegensatz",
+   "erklaerung": "„während“ oder „wohingegen“ stellen zwei Sachverhalte gegenüber.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u09",
+   "typ": "auswahl",
+   "frage": "Die Bibliothek verlängerte ihre Öffnungszeiten, ___ auch Berufstätige sie nutzen können.",
+   "optionen": [
+    "indem",
+    "obwohl",
+    "damit",
+    "dafür"
+   ],
+   "richtig": 2,
+   "hinweis": "Konnektor: Zweck",
+   "erklaerung": "„damit“ bei unterschiedlichen Subjekten (die Bibliothek – Berufstätige).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u10",
+   "typ": "auswahl",
+   "frage": "Der Vortrag war ___ lehrreich, sondern auch unterhaltsam.",
+   "optionen": [
+    "sowohl",
+    "nicht",
+    "nicht nur",
+    "zwar"
+   ],
+   "richtig": 2,
+   "erklaerung": "„nicht nur …, sondern auch …“",
+   "aus": "luecke"
+  },
+  {
+   "id": "u11",
+   "typ": "auswahl",
+   "frage": "Es regnete stundenlang, ___ das Konzert abgesagt werden musste.",
+   "optionen": [
+    "damit",
+    "indem",
+    "obwohl",
+    "sodass"
+   ],
+   "richtig": 3,
+   "hinweis": "Konnektor: Folge",
+   "erklaerung": "„sodass“ leitet einen Folgesatz ein; Verb am Ende.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n12",
+   "typ": "auswahl",
+   "frage": "Er beteuerte seine Unschuld, ___ alle Indizien gegen ihn sprachen.",
+   "optionen": [
+    "zumal",
+    "obgleich",
+    "sofern",
+    "indem"
+   ],
+   "richtig": 1,
+   "erklaerung": "„obgleich“ (gehoben) = obwohl."
+  },
+  {
+   "id": "n14",
+   "typ": "auswahl",
+   "frage": "Welcher Satz ist korrekt?",
+   "optionen": [
+    "Er lehnte ab, zumal ihm die Zeit fehlte.",
+    "Er lehnte ab, zumal fehlte ihm die Zeit.",
+    "Er lehnte ab, zumal die Zeit fehlte ihm."
+   ],
+   "richtig": 0,
+   "erklaerung": "„zumal“ ist Subjunktion: Verb am Ende."
+  },
+  {
+   "id": "n15",
+   "typ": "auswahl",
+   "frage": "Welcher Satz ist korrekt?",
+   "optionen": [
+    "Die Mittel sind erschöpft, mithin ist das Projekt gescheitert.",
+    "Die Mittel sind erschöpft, mithin das Projekt ist gescheitert.",
+    "Die Mittel sind erschöpft, mithin das Projekt gescheitert ist."
+   ],
+   "richtig": 0,
+   "erklaerung": "„mithin“ (gehoben = folglich) ist ein Adverb im Vorfeld: Verb direkt danach."
+  },
+  {
+   "id": "n16",
+   "typ": "auswahl",
+   "frage": "Die Studie widerlegt die These nicht; ___ stützt sie sie in wesentlichen Punkten.",
+   "optionen": [
+    "hingegen",
+    "vielmehr",
+    "indessen",
+    "zumal"
+   ],
+   "richtig": 1,
+   "erklaerung": "„vielmehr“ berichtigt eine vorangehende Verneinung."
+  },
+  {
+   "id": "u17",
+   "typ": "auswahl",
+   "frage": "Welcher Konnektor drückt einen Gegensatz aus?",
+   "optionen": [
+    "wohingegen",
+    "indem",
+    "folglich"
+   ],
+   "richtig": 0,
+   "erklaerung": "„folglich“ = Folge, „indem“ = Mittel."
+  },
+  {
+   "id": "n18",
+   "typ": "auswahl",
+   "frage": "Er gab keine Erklärung ab, ___ dass er die Vorwürfe pauschal zurückwies.",
+   "optionen": [
+    "statt",
+    "ohne",
+    "außer",
+    "als"
+   ],
+   "richtig": 2,
+   "erklaerung": "„außer dass“ = abgesehen davon, dass."
+  },
+  {
+   "id": "n19",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "einerseits",
+     "andererseits"
+    ],
+    [
+     "wenn auch",
+     "so doch"
+    ],
+    [
+     "je nachdem",
+     "ob"
+    ],
+    [
+     "zu (+ Adjektiv)",
+     "als dass"
+    ],
+    [
+     "nicht nur",
+     "sondern auch"
+    ],
+    [
+     "so sehr",
+     "auch"
+    ]
+   ],
+   "erklaerung": "Zweiteilige Konnektoren (C1/C2)."
+  },
+  {
+   "id": "u20",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "weil",
+     "Grund"
+    ],
+    [
+     "obwohl",
+     "Gegengrund"
+    ],
+    [
+     "sodass",
+     "Folge"
+    ],
+    [
+     "damit",
+     "Zweck"
+    ],
+    [
+     "indem",
+     "Mittel, Art und Weise"
+    ],
+    [
+     "wohingegen",
+     "Gegensatz"
+    ]
+   ],
+   "erklaerung": "Wer die Bedeutung kennt, findet in Lesen Teil 3 die passende Lücke schneller."
+  },
+  {
+   "id": "u21",
+   "typ": "sortieren",
+   "teile": [
+    "offen",
+    "ambitioniert,",
+    "aber",
+    "er",
+    "ist",
+    "Zwar",
+    "viele Fragen",
+    "lässt",
+    "der Entwurf"
+   ],
+   "loesung": "Zwar ist der Entwurf ambitioniert, aber er lässt viele Fragen offen.",
+   "loesungen": [
+    "Zwar ist der Entwurf ambitioniert, aber viele Fragen lässt er offen."
+   ],
+   "erklaerung": "„zwar“ im Vorfeld, Verb an Position 2; nach „aber“ (Position 0) normale Hauptsatzstellung."
+  },
+  {
+   "id": "n22",
+   "typ": "sortieren",
+   "teile": [
+    "die Wogen",
+    "nicht",
+    "bemühte,",
+    "glätten",
+    "ließen sich",
+    "sie",
+    "So sehr",
+    "auch",
+    "sich"
+   ],
+   "loesung": "So sehr sie sich auch bemühte, die Wogen ließen sich nicht glätten.",
+   "loesungen": [
+    "So sehr sie sich auch bemühte, ließen sich die Wogen nicht glätten."
+   ],
+   "erklaerung": "„so sehr … auch“ steht vor dem Hauptsatz, der seine normale Wortstellung behält."
+  },
+  {
+   "id": "u23",
+   "typ": "sortieren",
+   "teile": [
+    "Je",
+    "desto",
+    "geht",
+    "man",
+    "ist,",
+    "vorbereitet",
+    "in die Prüfung",
+    "man",
+    "gelassener",
+    "besser"
+   ],
+   "loesung": "Je besser man vorbereitet ist, desto gelassener geht man in die Prüfung.",
+   "erklaerung": "je-Teil mit Verb am Ende, desto-Teil mit Verb direkt nach dem Komparativ.",
+   "loesungen": [
+    "Je besser vorbereitet man ist, desto gelassener geht man in die Prüfung."
+   ]
+  },
+  {
+   "id": "u24",
+   "typ": "sortieren",
+   "teile": [
+    "sich",
+    "sein Kreislauf",
+    "damit",
+    "stabilisiert",
+    "empfahl",
+    "Die Ärztin",
+    "viel Bewegung,",
+    "ihm"
+   ],
+   "loesung": "Die Ärztin empfahl ihm viel Bewegung, damit sich sein Kreislauf stabilisiert.",
+   "loesungen": [
+    "Die Ärztin empfahl ihm viel Bewegung, damit sein Kreislauf sich stabilisiert."
+   ],
+   "erklaerung": "„damit“ leitet einen Zwecksatz ein, das Verb steht am Ende."
+  },
+  {
+   "id": "n25",
+   "typ": "fehler",
+   "satz": "Die Sitzung wurde vertagt, zumal fehlten wichtige Unterlagen.",
+   "fehler": "fehlten wichtige Unterlagen",
+   "korrektur": "wichtige Unterlagen fehlten",
+   "erklaerung": "„zumal“ leitet einen Nebensatz ein: Verb am Ende."
+  },
+  {
+   "id": "n26",
+   "typ": "fehler",
+   "satz": "Die Kosten sind gestiegen, wohingegen die Einnahmen sind gesunken.",
+   "fehler": "die Einnahmen sind gesunken",
+   "korrektur": "die Einnahmen gesunken sind",
+   "erklaerung": "„wohingegen“ ist Subjunktion: finites Verb am Ende."
+  },
+  {
+   "id": "u28",
+   "typ": "fehler",
+   "satz": "Sowohl die Opposition als die Regierung lehnten den Vorschlag ab.",
+   "fehler": "als",
+   "korrektur": "als auch",
+   "erklaerung": "„sowohl … als auch“."
+  },
+  {
+   "id": "u29",
+   "typ": "fehler",
+   "satz": "Je mehr sie las, umso mehr Fragen sich stellten.",
+   "fehler": "sich stellten",
+   "korrektur": "stellten sich",
+   "erklaerung": "Nach „umso“ + Komparativ (+ Nomen) folgt sofort das Verb."
+  },
+  {
+   "id": "u30",
+   "typ": "fehler",
+   "satz": "Die Ausstellung war keineswegs langweilig, aber im Gegenteil äußerst anregend.",
+   "fehler": "aber",
+   "korrektur": "sondern",
+   "erklaerung": "Nach einer Verneinung berichtigt „sondern“."
+  },
+  {
+   "id": "n31",
+   "typ": "rf",
+   "aussage": "„mithin“ ist ein Adverb: Es kann allein das Vorfeld besetzen, danach folgt das finite Verb.",
+   "wert": true,
+   "erklaerung": "Mithin ist der Antrag abgelehnt."
+  },
+  {
+   "id": "n32",
+   "typ": "rf",
+   "aussage": "„wenngleich“ ist eine Subjunktion: Das Verb steht am Ende des Nebensatzes.",
+   "wert": true,
+   "erklaerung": "…, wenngleich die Mittel knapp sind."
+  },
+  {
+   "id": "u33",
+   "typ": "rf",
+   "aussage": "Mit „nicht …, sondern …“ wird eine verneinte Aussage berichtigt.",
+   "wert": true,
+   "erklaerung": "Nicht der Autor, sondern die Übersetzerin erhielt den Preis."
+  },
+  {
+   "id": "u34",
+   "typ": "sortieren",
+   "ausgang": "Das Konzept ist originell. Es ist schwer umzusetzen.",
+   "anweisung": "Verbinden Sie die Sätze mit „zwar … aber“.",
+   "teile": [
+    "ist",
+    "es",
+    "umzusetzen",
+    "schwer",
+    "zwar",
+    "aber",
+    "ist",
+    "Das Konzept",
+    "originell,"
+   ],
+   "loesung": "Das Konzept ist zwar originell, aber es ist schwer umzusetzen.",
+   "loesungen": [
+    "Zwar ist das Konzept originell, aber es ist schwer umzusetzen."
+   ],
+   "erklaerung": "„zwar“ im Mittelfeld oder im Vorfeld; nach „aber“ Hauptsatzstellung.",
+   "aus": "umformen"
+  },
+  {
+   "id": "n35",
+   "typ": "sortieren",
+   "ausgang": "Die Nachfrage brach ein. Der Verlag stellte die Reihe ein.",
+   "anweisung": "Verbinden Sie die Sätze mit „infolgedessen“.",
+   "teile": [
+    "ein",
+    "der Verlag",
+    "ein,",
+    "infolgedessen",
+    "stellte",
+    "Die Nachfrage",
+    "die Reihe",
+    "brach"
+   ],
+   "loesung": "Die Nachfrage brach ein, infolgedessen stellte der Verlag die Reihe ein.",
+   "erklaerung": "„infolgedessen“ ist ein Adverb: Verb direkt danach."
+  },
+  {
+   "id": "n36",
+   "typ": "sortieren",
+   "ausgang": "Der Text ist sehr schwierig. Man kann ihn nicht ohne Vorbereitung lesen.",
+   "anweisung": "Verbinden Sie die Sätze mit „zu …, als dass“.",
+   "teile": [
+    "ohne Vorbereitung",
+    "zu schwierig,",
+    "Der Text",
+    "als dass",
+    "man",
+    "lesen könnte",
+    "ist",
+    "ihn"
+   ],
+   "loesung": "Der Text ist zu schwierig, als dass man ihn ohne Vorbereitung lesen könnte.",
+   "erklaerung": "„zu …, als dass“ + Konjunktiv II: Die Folge tritt nicht ein."
+  }
+ ]
+}

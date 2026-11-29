@@ -15,3 +15,22 @@
 - Gelbe Seiten: https://www.gelbeseiten.de/ratgeber/hg/sos-reißverschluss-klemmt-4-tricks-fuer-schnelle-hilfe (Bleistift färbt auf hellem Stoff; Seife; vor Waschen schließen)
 - Bergzeit: https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/
 - ZDF: https://www.zdfheute.de/ratgeber/reissverschluss-reparieren-klettverschluss-druckverschluss-klemmt-100.html
+## Garn/Nadel
+- vergleich.org Nähgarn: https://www.vergleich.org/naehgarn/ (Polyester reißfest, dehnbar, schrumpft nicht)
+- Hersteller-Datenblatt Nähfaden (PDF, ohne Marke betiteln): https://www.stoffekontor.de/mediafiles/Sonstiges/Guetermann/353990_evp_naehfaden_de.pdf
+- kita.de Nähnadel Ratgeber: https://www.kita.de/ratgeber/freizeit/diy-bastelbedarf/naehnadel/ (Stopfnadel länger, kräftiger; Länge ≠ Dicke)
+- Hersteller Sharps Nr.1-5 (ohne Marke): https://www.prym.com/en/sewing-needles-sharps-no.-1-5-assorted-11212960 ; threadsmonthly best needles: https://threadsmonthly.com/?p=7018149 (Größe 7/8 Start)
+## Jeans/Flicken
+- dm Kleidung reparieren (Rückstich, Schritt: fester Rückstich + Flicken innen; Nadeln 2-3 Stärken): s.o.
+- superprof Jeans reparieren: https://www.superprof.de/blog/jeans-selber-reparieren-so-gehts/ (Flicken 1-2 cm größer, Reststück unterlegen damit nicht verklebt, ringsum umnähen)
+- Utopia Jeans flicken: https://utopia.de/ratgeber/jeans-flicken-so-klappt-es
+- Utopia Löcher im Schritt vermeiden: https://utopia.de/ratgeber/loecher-im-schritt-bei-jeans-vermeiden-so-gehts_924154/
+- iFixit Simple Jean Hole Repair: https://de.ifixit.com/Anleitung/Simple+Jean+Hole+Repair/102549
+- iFixit Hem jeans: https://de.ifixit.com/Anleitung/How+to+Hem+Jeans/44388?lang=en
+## Saumband
+- Hornbach-Anleitung (PDF, Hersteller ohne Marke): https://media.hornbach.at/hb/ownersmanual/as.46769472.pdf (feuchtes Tuch, bügeln bis trocken, abkühlen)
+- dm richtig bügeln: https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/richtig-buegeln-2826964
+## Stopfen
+- NABU Stopfanleitung PDF: https://bremen2014.nabu.de/imperia/md/nabu/images/regional/bremen/projekte/stopfanleitung.pdf (wie Weben mit einem Faden)
+- Utopia Löcher stopfen: https://utopia.de/ratgeber/loecher-stopfen-eine-einfache-schritt-fuer-schritt-anleitung/ (1 cm über Rand, Stopfei optional, weiter weg vom dünnen Rand einstechen)
+- fuersie Löcher stopfen: https://www.fuersie.de/diy/loecher-stopfen-schritt-fuer-schritt-anleitung-fuer-kleidung-12576.html

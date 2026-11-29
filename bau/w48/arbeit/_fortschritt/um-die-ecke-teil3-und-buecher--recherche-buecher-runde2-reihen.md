@@ -12,3 +12,5 @@
 - Weitere Fakten: US-Original 0811825558: 176 S., 18 cm, Paperback (Bibliothekskatalog Centre County). Extreme Edition 2005 Paperback 978-0-8118-4538-0. Life Hacks (Keith Bradford) dt.: "Life Hacks: 1000 Tricks, die das Leben leichter machen", Rowohlt TB/rororo 24.11.2015, 208 S., 978-3-499-63104-7, Ill. Kathy Konkle; Folgeband Uni Hacks 2018.
 - Ohne Treffer: Kiosk-Bookazines Survival, MacGyver-Reihe dt., Boys' Book of Survival dt.
 - Naechster Schritt: JSON buecher-runde2.json schreiben + pruefen.
+- ERLEDIGT: daten/buecher-runde2.json geschrieben (Bauskript werkzeug/buecher_runde2.py), JSON geprueft. 4 Kandidaten: 1 Worst-Case/Survival-Buch, 2 Life Hacks, 3 Micky-Maus Schlaues Buch, 4 SAS Collins Gem. Tick-Trick-Track ausgeschlossen.
+- Naechster Schritt: nur noch Bericht (5 Zeilen).

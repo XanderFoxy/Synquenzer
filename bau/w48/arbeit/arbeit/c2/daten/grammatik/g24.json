@@ -1,0 +1,542 @@
+{
+ "id": "g24",
+ "titel": "Wortbildung und Fremdwörter",
+ "niveau": "C2",
+ "nr": 24,
+ "gruppe": "B",
+ "baustelle": false,
+ "pruefungsbezug": [
+  "L1",
+  "S1",
+  "S2"
+ ],
+ "kurz": "Trennbare und untrennbare Präfixverben mit Bedeutungsunterschied, Ableitung und Komposition, Genus und Plural von Fremdwörtern (das Museum – die Museen, das Visum – die Visa).",
+ "tafel": [
+  "Trennbar, Präfix betont: Er fährt den Pfosten um. (umfahren = umstoßen) – untrennbar, Stamm betont: Er umfährt den Stau. (= herumfahren)",
+  "Doppelformen mit über-, unter-, um-, durch-, wieder-: übersetzen (Text) / übersetzen (mit der Fähre).",
+  "Untrennbar: Partizip ohne ge- (übersetzt, umfahren) – trennbar: mit ge- (übergesetzt, umgefahren).",
+  "Komposita: Das letzte Wort bestimmt Genus und Grundbedeutung: das Lehrbuch, die Buchhandlung.",
+  "Fugenelemente: Arbeitsplatz, Liebesbrief, Sonnenschein – oft ohne Regel, mitlernen.",
+  "Feminin: -ung, -heit, -keit, -schaft, -ion, -tät – neutral: -chen, -lein, -um, meist -ment – maskulin: -ismus, -ling, -or.",
+  "Fremdwörter mit besonderem Plural: das Museum – die Museen, das Praktikum – die Praktika, das Thema – die Themen, das Visum – die Visa."
+ ],
+ "beispiele": [
+  "Er fährt den Pfosten um. – Er umfährt den Stau.",
+  "Die Fähre setzt uns über. – Sie übersetzt den Roman ins Englische.",
+  "Für ihr Studium musste sie zwei Praktika absolvieren.",
+  "Der Wiederaufbau der Altstadt dauerte Jahrzehnte.",
+  "Das Bildungssystem steht vor großen Herausforderungen."
+ ],
+ "fallen": [
+  {
+   "falsch": "Sie hat den Text übergesetzt.",
+   "richtig": "Sie hat den Text übersetzt.",
+   "warum": "In eine andere Sprache: untrennbar, Partizip ohne ge-."
+  },
+  {
+   "falsch": "die Museums",
+   "richtig": "die Museen",
+   "warum": "Fremdwörter auf -um bilden den Plural meist auf -en oder -a."
+  },
+  {
+   "falsch": "die Praktikums",
+   "richtig": "die Praktika",
+   "warum": "Fremdwörter auf -um bilden den Plural oft auf -a oder -en (das Praktikum – die Praktika, das Museum – die Museen)."
+  },
+  {
+   "falsch": "Er hat den Pfosten umfahren. (gemeint: umgestoßen)",
+   "richtig": "Er hat den Pfosten umgefahren.",
+   "warum": "Umstoßen: trennbar (umgefahren); um etwas herumfahren: untrennbar (umfahren)."
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "u01",
+   "typ": "auswahl",
+   "frage": "Die Stadt hat drei große ___.",
+   "optionen": [
+    "Musea",
+    "Museumen",
+    "Museums",
+    "Museen"
+   ],
+   "richtig": 3,
+   "hinweis": "das Museum, Plural",
+   "erklaerung": "Fremdwörter auf -um: Plural meist auf -en.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u02",
+   "typ": "auswahl",
+   "frage": "Für ihr Studium musste sie zwei ___ absolvieren.",
+   "optionen": [
+    "Praktiken",
+    "Praktikums",
+    "Praktika",
+    "Praktikumme"
+   ],
+   "richtig": 2,
+   "hinweis": "das Praktikum, Plural",
+   "erklaerung": "Praktikum → Praktika (lateinischer Plural).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u03",
+   "typ": "auswahl",
+   "frage": "Sie hat den Roman aus dem Englischen ___.",
+   "optionen": [
+    "übergesetzt",
+    "übersetzt",
+    "geübersetzt",
+    "überzusetzt"
+   ],
+   "richtig": 1,
+   "hinweis": "übersetzen, Partizip II",
+   "erklaerung": "In eine andere Sprache übertragen: untrennbar, kein ge-.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u04",
+   "typ": "auswahl",
+   "frage": "Der Fährmann hat uns ans andere Ufer ___.",
+   "optionen": [
+    "übergesetzt",
+    "überzugesetzt",
+    "geübersetzt",
+    "übersetzt"
+   ],
+   "richtig": 0,
+   "hinweis": "übersetzen, Partizip II",
+   "erklaerung": "Ans andere Ufer bringen: trennbar, Partizip mit ge-.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u05",
+   "typ": "auswahl",
+   "frage": "Er hat aus Versehen ein Verkehrsschild ___.",
+   "optionen": [
+    "geumfahren",
+    "umgefahrt",
+    "umfahren",
+    "umgefahren"
+   ],
+   "richtig": 3,
+   "hinweis": "umfahren = umstoßen",
+   "erklaerung": "Umstoßen: trennbar, Partizip mit ge-.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u06",
+   "typ": "auswahl",
+   "frage": "Um den Stau zu ___, nahmen wir die Landstraße.",
+   "optionen": [
+    "umgefahren",
+    "umzufahren",
+    "umfahren",
+    "umfährt"
+   ],
+   "richtig": 2,
+   "hinweis": "um etwas herumfahren",
+   "erklaerung": "Untrennbar: „zu“ steht vor dem ganzen Verb (zu umfahren).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u07",
+   "typ": "auswahl",
+   "frage": "Wir haben den Stoff vor der Prüfung gründlich ___.",
+   "optionen": [
+    "wiedergeholt",
+    "wiederhohlt",
+    "wiederholt",
+    "gewiederholt"
+   ],
+   "richtig": 2,
+   "hinweis": "wiederholen = noch einmal lernen",
+   "erklaerung": "Untrennbar im Sinne von „noch einmal tun“: wiederholt. Trennbar hieße es „zurückholen“: wiedergeholt.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n08",
+   "typ": "auswahl",
+   "frage": "Welche Bildung ist korrekt?",
+   "optionen": [
+    "die Regierungserklärung",
+    "die Regierungerklärung",
+    "die Regierungenerklärung",
+    "die Regierungserklärungs"
+   ],
+   "richtig": 0,
+   "erklaerung": "Nach -ung steht im Kompositum das Fugen-s."
+  },
+  {
+   "id": "u09",
+   "typ": "auswahl",
+   "frage": "___ Lehrbuch ist schon ziemlich alt, aber immer noch gut.",
+   "optionen": [
+    "Der",
+    "Dem",
+    "Die",
+    "Das"
+   ],
+   "richtig": 3,
+   "erklaerung": "Das Grundwort „Buch“ bestimmt das Genus: das Lehrbuch.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n10",
+   "typ": "auswahl",
+   "frage": "Wie lautet der Plural von „das Genus“?",
+   "optionen": [
+    "die Genusse",
+    "die Genera",
+    "die Genüsse",
+    "die Genen"
+   ],
+   "richtig": 1,
+   "erklaerung": "Lateinischer Plural: die Genera."
+  },
+  {
+   "id": "u11",
+   "typ": "auswahl",
+   "frage": "„Der Lkw hat den Radfahrer umfahren.“ – Was bedeutet das?",
+   "optionen": [
+    "Er hat den Radfahrer angehalten.",
+    "Er ist hinter dem Radfahrer hergefahren.",
+    "Er ist um den Radfahrer herumgefahren.",
+    "Er hat den Radfahrer umgestoßen."
+   ],
+   "richtig": 2,
+   "erklaerung": "Partizip ohne ge- = untrennbar = herumfahren. „umgestoßen“ hieße „umgefahren“."
+  },
+  {
+   "id": "u12",
+   "typ": "auswahl",
+   "frage": "Welcher Plural von „das Visum“ ist korrekt?",
+   "optionen": [
+    "die Visas",
+    "die Visümer",
+    "die Visums",
+    "die Visa"
+   ],
+   "richtig": 3,
+   "erklaerung": "Visum → Visa (auch: Visen)."
+  },
+  {
+   "id": "n13",
+   "typ": "auswahl",
+   "frage": "Welche Vorsilbe bildet das Gegenteil von „legitim“?",
+   "optionen": [
+    "un-",
+    "il-",
+    "in-",
+    "a-"
+   ],
+   "richtig": 1,
+   "erklaerung": "Vor l wird lateinisch „in-“ zu „il-“: illegitim (ebenso illegal)."
+  },
+  {
+   "id": "u14",
+   "typ": "auswahl",
+   "frage": "„Die Polizei hat das Gebäude ___.“ (von allen Seiten eingeschlossen)",
+   "optionen": [
+    "geumstellt",
+    "umstellt",
+    "umstellen",
+    "umgestellt"
+   ],
+   "richtig": 1,
+   "erklaerung": "Einschließen: untrennbar, Partizip ohne ge-. „umgestellt“ hieße „anders angeordnet“."
+  },
+  {
+   "id": "u15",
+   "typ": "auswahl",
+   "frage": "Welches Suffix bildet maskuline Nomen?",
+   "optionen": [
+    "-heit",
+    "-ismus",
+    "-chen",
+    "-ung"
+   ],
+   "richtig": 1,
+   "erklaerung": "der Realismus, der Journalismus – -ung und -heit sind feminin, -chen neutral."
+  },
+  {
+   "id": "u16",
+   "typ": "auswahl",
+   "frage": "Wie lautet die Mehrzahl des Fremdworts „Lexikon“?",
+   "optionen": [
+    "die Lexikas",
+    "die Lexika",
+    "die Lexikons",
+    "die Lexikonen"
+   ],
+   "richtig": 1,
+   "erklaerung": "Lexikon → Lexika (auch: Lexiken)."
+  },
+  {
+   "id": "u17",
+   "typ": "auswahl",
+   "frage": "Er stieß mit dem Auto gegen die Laterne, und sie fiel um. – Formulieren Sie mit „umfahren“ im Perfekt.",
+   "optionen": [
+    "Er hat die Laterne umgefahren.",
+    "Er ist die Laterne umgefahren.",
+    "Er hat die Laterne umgefahrt.",
+    "Er hat die Laterne umfahren."
+   ],
+   "richtig": 0,
+   "erklaerung": "Umstoßen: trennbar, Partizip „umgefahren“.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u18",
+   "typ": "auswahl",
+   "frage": "Wir fuhren um die Innenstadt herum. – Formulieren Sie mit „umfahren“ im Präteritum.",
+   "optionen": [
+    "Wir fuhren die Innenstadt um.",
+    "Wir umfuhren die Innenstadt.",
+    "Wir umfuhren um die Innenstadt.",
+    "Wir umfahrten die Innenstadt."
+   ],
+   "richtig": 1,
+   "erklaerung": "Herumfahren: untrennbar, die Innenstadt wird Akkusativobjekt.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u19",
+   "typ": "sortieren",
+   "ausgang": "Man überträgt den Text in fünf Sprachen.",
+   "anweisung": "Formulieren Sie im Passiv mit „übersetzen“.",
+   "teile": [
+    "in fünf Sprachen",
+    "wird",
+    "Der Text",
+    "übersetzt"
+   ],
+   "loesung": "Der Text wird in fünf Sprachen übersetzt.",
+   "erklaerung": "Untrennbar: Partizip „übersetzt“.",
+   "aus": "umformen"
+  },
+  {
+   "id": "n20",
+   "typ": "auswahl",
+   "frage": "Welches Adjektiv bedeutet „nicht rückgängig zu machen, nicht umkehrbar“?",
+   "optionen": [
+    "irrelevant",
+    "irreversibel",
+    "irritabel",
+    "irrational"
+   ],
+   "richtig": 1,
+   "erklaerung": "irreversibel (lat. revertere = umkehren)."
+  },
+  {
+   "id": "u21",
+   "typ": "auswahl",
+   "frage": "das Datum, das Zentrum, das Album – Nennen Sie die Pluralformen mit Artikel, durch Kommas getrennt.",
+   "optionen": [
+    "die Datums, die Zentrums, die Albums",
+    "die Daten, die Zentren, die Alben",
+    "die Daten, die Zentra, die Albums",
+    "die Data, die Zentra, die Alba"
+   ],
+   "richtig": 1,
+   "erklaerung": "Fremdwörter auf -um: Plural auf -en.",
+   "aus": "umformen"
+  },
+  {
+   "id": "u22",
+   "typ": "auswahl",
+   "frage": "Die Altstadt wurde wieder aufgebaut. – Nominalisieren Sie mit Genitiv: der …",
+   "optionen": [
+    "der Wiederaufbau der Altstadt",
+    "der Wiederaufbau des Altstadts",
+    "die Wiederaufbauung der Altstadt",
+    "der Wiederaufbau die Altstadt"
+   ],
+   "richtig": 0,
+   "erklaerung": "wieder aufbauen → der Wiederaufbau (maskulin wie „der Bau“).",
+   "aus": "umformen"
+  },
+  {
+   "id": "u23",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "Sie übersetzt den Brief.",
+     "in eine andere Sprache übertragen"
+    ],
+    [
+     "Die Fähre setzt uns über.",
+     "ans andere Ufer bringen"
+    ],
+    [
+     "Er fährt das Schild um.",
+     "mit dem Fahrzeug umstoßen"
+    ],
+    [
+     "Er umfährt das Hindernis.",
+     "um etwas herumfahren"
+    ],
+    [
+     "Sie wiederholt die Frage.",
+     "noch einmal sagen"
+    ],
+    [
+     "Er holt sein Fahrrad wieder.",
+     "zurückholen"
+    ]
+   ],
+   "erklaerung": "Trennbar und untrennbar: gleiche Bausteine, andere Bedeutung."
+  },
+  {
+   "id": "u24",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "das Museum",
+     "die Museen"
+    ],
+    [
+     "das Praktikum",
+     "die Praktika"
+    ],
+    [
+     "das Thema",
+     "die Themen"
+    ],
+    [
+     "der Atlas",
+     "die Atlanten"
+    ],
+    [
+     "das Konto",
+     "die Konten"
+    ],
+    [
+     "das Lexikon",
+     "die Lexika"
+    ]
+   ],
+   "erklaerung": "Pluralformen häufiger Fremdwörter (bei einigen gibt es auch eingedeutschte Formen: Atlasse, Kontos, Lexiken)."
+  },
+  {
+   "id": "u25",
+   "typ": "sortieren",
+   "teile": [
+    "auf der Ringstraße",
+    "umfuhren",
+    "die Innenstadt",
+    "Wir"
+   ],
+   "loesung": "Wir umfuhren die Innenstadt auf der Ringstraße.",
+   "loesungen": [
+    "Auf der Ringstraße umfuhren wir die Innenstadt.",
+    "Die Innenstadt umfuhren wir auf der Ringstraße."
+   ],
+   "erklaerung": "Untrennbar: Das Verb bleibt ganz an Position 2."
+  },
+  {
+   "id": "u26",
+   "typ": "sortieren",
+   "teile": [
+    "die Mülltonne",
+    "fuhr",
+    "Er",
+    "um",
+    "beim Einparken"
+   ],
+   "loesung": "Er fuhr beim Einparken die Mülltonne um.",
+   "loesungen": [
+    "Beim Einparken fuhr er die Mülltonne um.",
+    "Die Mülltonne fuhr er beim Einparken um."
+   ],
+   "erklaerung": "Trennbar: Das Präfix „um“ steht am Satzende."
+  },
+  {
+   "id": "u27",
+   "typ": "sortieren",
+   "teile": [
+    "ans andere Ufer",
+    "Die Fähre",
+    "setzt",
+    "über",
+    "die Reisenden"
+   ],
+   "loesung": "Die Fähre setzt die Reisenden ans andere Ufer über.",
+   "loesungen": [
+    "Ans andere Ufer setzt die Fähre die Reisenden über.",
+    "Die Reisenden setzt die Fähre ans andere Ufer über."
+   ],
+   "erklaerung": "Trennbar: Das Präfix „über“ bildet die rechte Satzklammer."
+  },
+  {
+   "id": "u28",
+   "typ": "sortieren",
+   "teile": [
+    "das Gedicht",
+    "ins Spanische",
+    "übersetzt",
+    "hat",
+    "Er"
+   ],
+   "loesung": "Er hat das Gedicht ins Spanische übersetzt.",
+   "loesungen": [
+    "Das Gedicht hat er ins Spanische übersetzt.",
+    "Ins Spanische hat er das Gedicht übersetzt."
+   ],
+   "erklaerung": "Untrennbar: Partizip „übersetzt“ ohne ge- am Ende."
+  },
+  {
+   "id": "u29",
+   "typ": "fehler",
+   "satz": "Sie hat den Brief ins Französische übergesetzt.",
+   "fehler": "übergesetzt",
+   "korrektur": "übersetzt",
+   "erklaerung": "In eine andere Sprache: untrennbar, kein ge-."
+  },
+  {
+   "id": "u30",
+   "typ": "fehler",
+   "satz": "In der Stadt gibt es drei sehenswerte Museums.",
+   "fehler": "Museums",
+   "korrektur": "Museen",
+   "erklaerung": "Plural von „Museum“: Museen."
+  },
+  {
+   "id": "u32",
+   "typ": "fehler",
+   "satz": "Die Polizei hat das Haus umgestellt.",
+   "fehler": "umgestellt",
+   "korrektur": "umstellt",
+   "erklaerung": "Einschließen: untrennbar, Partizip ohne ge-."
+  },
+  {
+   "id": "u33",
+   "typ": "rf",
+   "aussage": "Bei untrennbaren Verben ist die Vorsilbe betont.",
+   "wert": false,
+   "erklaerung": "Bei untrennbaren Verben ist der Stamm betont (umFAHren), bei trennbaren das Präfix (UMfahren)."
+  },
+  {
+   "id": "u34",
+   "typ": "rf",
+   "aussage": "Bei Komposita bestimmt das letzte Wort das Genus: die Haustür, das Türschloss.",
+   "wert": true,
+   "erklaerung": "Das Grundwort steht am Ende."
+  },
+  {
+   "id": "n35",
+   "typ": "rf",
+   "aussage": "Bei Verben auf -eln fällt in der Ableitung auf -ung das e meist aus: wandeln → die Wandlung.",
+   "wert": true,
+   "erklaerung": "Ebenso: handeln → die Handlung, verwechseln → die Verwechslung."
+  },
+  {
+   "id": "u36",
+   "typ": "rf",
+   "aussage": "„übersetzen“ im Sinne von „in eine andere Sprache übertragen“ bildet das Partizip „übergesetzt“.",
+   "wert": false,
+   "erklaerung": "Richtig: übersetzt (untrennbar)."
+  }
+ ]
+}

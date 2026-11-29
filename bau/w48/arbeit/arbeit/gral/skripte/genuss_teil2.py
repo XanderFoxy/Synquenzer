@@ -120,7 +120,7 @@ K2.append({
   "Luftdicht und lichtgeschützt lagern."
  ],
  "vermeiden": [
-  "Tee mit zu heißem Wasser ‚verkochen‘ ist bei Schwarztee kein Problem – wohl aber zu lange Ziehzeit (über 6 Minuten wird er bitter).",
+  "Zu lange Ziehzeit: nach mehr als etwa 6 Minuten wird Schwarztee bitter und herb.",
   "Aromatisierte Billig-Mischungen, deren Grundtee kaum Eigengeschmack hat."
  ],
  "quellen": [

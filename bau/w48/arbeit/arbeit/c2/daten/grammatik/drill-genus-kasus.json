@@ -1,0 +1,868 @@
+{
+ "id": "drill-genus-kasus",
+ "titel": "Drill: Genus und Kasus",
+ "niveau": "C1",
+ "kurz": "Kurze Wiederholung zu Artikeln, Kasus und Pronomen – mit Wörtern aus Wissenschaft, Kultur und Gesellschaft.",
+ "tafel": [
+  "Genus mit dem Nomen lernen: die Lust, das Lehrbuch, die App, das Ergebnis, die Erkenntnis, das Fazit, der Kontext.",
+  "Pronomen und Relativpronomen übernehmen das Genus: die App – sie – die; das Gremium – es – das.",
+  "Person im Dativ bei geben, schicken, empfehlen, helfen, danken: Er gibt mir die Videos.",
+  "von, mit, aus, bei, nach, seit, zu: immer Dativ – von dem (vom) Buch, nie „von das“.",
+  "Für Sachen nach Präposition: davon, damit, darüber – für Personen: von ihr, mit ihm."
+ ],
+ "beispiele": [
+  "Die Dozentin hat mir ein paar Lernvideos empfohlen, die mir wirklich helfen.",
+  "Von dieser Debatte habe ich noch nie etwas gehört – davon war im Seminar keine Rede.",
+  "Das Fazit des Buches überzeugt, die Hypothese der Autorin dagegen nicht."
+ ],
+ "fallen": [
+  {
+   "falsch": "mein Lust",
+   "richtig": "meine Lust",
+   "warum": "die Lust"
+  },
+  {
+   "falsch": "eine App, der … heißt",
+   "richtig": "eine App, die … heißt",
+   "warum": "die App → die"
+  },
+  {
+   "falsch": "von das",
+   "richtig": "von dem / davon",
+   "warum": "von + Dativ; für Sachen: davon"
+  },
+  {
+   "falsch": "Er gibt mich Videos.",
+   "richtig": "Er gibt mir Videos.",
+   "warum": "Person im Dativ"
+  }
+ ],
+ "uebungen": [
+  {
+   "id": "u01",
+   "typ": "auswahl",
+   "frage": "Die Debatte über ___ Klimawandel wird oft sehr emotional geführt.",
+   "optionen": [
+    "den",
+    "die",
+    "der",
+    "das"
+   ],
+   "richtig": 0,
+   "erklaerung": "„der Wandel“ → der Klimawandel; „über“ + Akkusativ: den.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u02",
+   "typ": "auswahl",
+   "frage": "Nach all den Formularen hat sie ___ Lust verloren, sich weiter mit Bürokratie zu befassen.",
+   "optionen": [
+    "der",
+    "den",
+    "das",
+    "die"
+   ],
+   "richtig": 3,
+   "erklaerung": "„die Lust“ ist feminin.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u03",
+   "typ": "auswahl",
+   "frage": "___ Oberstufenbuch, mit dem sie früher gearbeitet hat, steht noch im Regal.",
+   "optionen": [
+    "Die",
+    "Den",
+    "Das",
+    "Der"
+   ],
+   "richtig": 2,
+   "erklaerung": "Das Grundwort „das Buch“ bestimmt das Genus: das Oberstufenbuch.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u04",
+   "typ": "auswahl",
+   "frage": "Gibt es eine App, ___ Fremdwörter mit Beispielsätzen erklärt?",
+   "optionen": [
+    "den",
+    "die",
+    "der",
+    "das"
+   ],
+   "richtig": 1,
+   "erklaerung": "„die App“ ist feminin; Subjekt im Relativsatz: die.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u05",
+   "typ": "auswahl",
+   "frage": "Das Intensivseminar hat ___ Teilnehmerinnen einiges abverlangt.",
+   "optionen": [
+    "den",
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 0,
+   "erklaerung": "„jemandem etwas abverlangen“: Dativ Plural – den Teilnehmerinnen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n06",
+   "typ": "auswahl",
+   "frage": "Die Satzung räumt ___ Vorsitzenden weitreichende Befugnisse ein. (gemeint ist eine Frau)",
+   "optionen": [
+    "die",
+    "der",
+    "dem",
+    "des"
+   ],
+   "richtig": 1,
+   "erklaerung": "„jemandem etwas einräumen“ → Dativ; feminin: der Vorsitzenden."
+  },
+  {
+   "id": "u07",
+   "typ": "auswahl",
+   "frage": "Wir sprachen über das neue Gesetz; ___ hatte ich bis dahin nichts gehört.",
+   "optionen": [
+    "darauf",
+    "damit",
+    "davon",
+    "daran"
+   ],
+   "richtig": 2,
+   "hinweis": "von + Pronomen, Sache",
+   "erklaerung": "Für eine Sache steht das Pronominaladverb: davon (nicht „von das“).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u08",
+   "typ": "auswahl",
+   "frage": "Die Veranstalter wiesen ausdrücklich auf ___ Gefahr einer Überfüllung hin.",
+   "optionen": [
+    "der",
+    "den",
+    "die",
+    "das"
+   ],
+   "richtig": 2,
+   "erklaerung": "„hinweisen auf“ + Akkusativ; „die Gefahr“ ist feminin.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u09",
+   "typ": "auswahl",
+   "frage": "In ___ Vorwort erläutert die Herausgeberin ihre Auswahlkriterien.",
+   "optionen": [
+    "ihrem",
+    "ihrer",
+    "ihren",
+    "ihres"
+   ],
+   "richtig": 0,
+   "erklaerung": "„das Vorwort“ ist neutral; „in“ (wo?) + Dativ: in ihrem Vorwort.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u10",
+   "typ": "auswahl",
+   "frage": "Die Wahl fiel schließlich auf ___ Kandidaten, den niemand auf der Rechnung hatte.",
+   "optionen": [
+    "einen",
+    "einer",
+    "eines",
+    "einem"
+   ],
+   "richtig": 0,
+   "erklaerung": "„fallen auf“ + Akkusativ; „der Kandidat“ (n-Deklination): einen Kandidaten.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u11",
+   "typ": "auswahl",
+   "frage": "Der Minister stellte sich ___ Fragen der Journalisten.",
+   "optionen": [
+    "der",
+    "dem",
+    "das",
+    "den"
+   ],
+   "richtig": 3,
+   "erklaerung": "„sich einer Sache stellen“: Dativ Plural – den Fragen.",
+   "aus": "luecke"
+  },
+  {
+   "id": "n12",
+   "typ": "auswahl",
+   "frage": "___ Ressentiment gegen Fremde lässt sich mit Statistiken allein nicht widerlegen.",
+   "optionen": [
+    "Der",
+    "Die",
+    "Das",
+    "Den"
+   ],
+   "richtig": 2,
+   "erklaerung": "„das Ressentiment“ (aus dem Französischen) ist neutral."
+  },
+  {
+   "id": "u13",
+   "typ": "auswahl",
+   "frage": "Die Rezensentin lobte vor allem ___ Fazit des Buches.",
+   "optionen": [
+    "den",
+    "das",
+    "der",
+    "die"
+   ],
+   "richtig": 1,
+   "erklaerung": "„das Fazit“ ist neutral.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u14",
+   "typ": "auswahl",
+   "frage": "Die Forschungsgruppe konnte ___ Hypothese nicht bestätigen.",
+   "optionen": [
+    "ihre",
+    "ihrem",
+    "ihrer",
+    "ihren"
+   ],
+   "richtig": 0,
+   "erklaerung": "„die Hypothese“ ist feminin.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u15",
+   "typ": "auswahl",
+   "frage": "Der Artikel beleuchtet ___ Phänomen aus soziologischer Sicht.",
+   "optionen": [
+    "der",
+    "die",
+    "den",
+    "das"
+   ],
+   "richtig": 3,
+   "erklaerung": "„das Phänomen“ ist neutral.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u16",
+   "typ": "auswahl",
+   "frage": "Ohne ___ Kontext ist das Zitat kaum zu verstehen.",
+   "optionen": [
+    "den",
+    "der",
+    "die",
+    "das"
+   ],
+   "richtig": 0,
+   "erklaerung": "„der Kontext“ ist maskulin; „ohne“ + Akkusativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u17",
+   "typ": "auswahl",
+   "frage": "Der Roman bricht mit jedem ___ Klischee über das Landleben.",
+   "optionen": [
+    "gängige",
+    "gängigen",
+    "gängiges",
+    "gängiger"
+   ],
+   "richtig": 1,
+   "hinweis": "gängig",
+   "erklaerung": "„das Klischee“; „mit“ + Dativ, nach „jedem“ schwach: jedem gängigen Klischee.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u18",
+   "typ": "auswahl",
+   "frage": "In ___ Fußnote verweist der Autor auf eine ältere Quelle.",
+   "optionen": [
+    "einem",
+    "eines",
+    "einer",
+    "einen"
+   ],
+   "richtig": 2,
+   "erklaerung": "„die Fußnote“ ist feminin; „in“ (wo?) + Dativ: in einer.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u19",
+   "typ": "auswahl",
+   "frage": "Die Zeugin widersprach ___ Protokoll in einem entscheidenden Punkt.",
+   "optionen": [
+    "der",
+    "die",
+    "das",
+    "dem"
+   ],
+   "richtig": 3,
+   "erklaerung": "„widersprechen“ + Dativ; „das Protokoll“ ist neutral.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u20",
+   "typ": "auswahl",
+   "frage": "Der Verlag lehnte ___ Manuskript ohne jede Begründung ab.",
+   "optionen": [
+    "der",
+    "den",
+    "die",
+    "das"
+   ],
+   "richtig": 3,
+   "erklaerung": "„das Manuskript“ ist neutral.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u21",
+   "typ": "auswahl",
+   "frage": "Kritiker bemängeln ___ fehlende Tiefe des Films.",
+   "optionen": [
+    "die",
+    "den",
+    "das",
+    "der"
+   ],
+   "richtig": 0,
+   "erklaerung": "„die Tiefe“ ist feminin.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u22",
+   "typ": "auswahl",
+   "frage": "Die Kommission prüft derzeit ___ Antrag der Bürgerinitiative.",
+   "optionen": [
+    "der",
+    "das",
+    "den",
+    "die"
+   ],
+   "richtig": 2,
+   "erklaerung": "„der Antrag“ ist maskulin, Akkusativ: den.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u23",
+   "typ": "auswahl",
+   "frage": "Sie widmete ___ ersten Roman ihrer Großmutter.",
+   "optionen": [
+    "ihren",
+    "ihrer",
+    "ihrem",
+    "ihres"
+   ],
+   "richtig": 0,
+   "erklaerung": "„der Roman“ im Akkusativ: ihren ersten Roman; die Person steht im Dativ (ihrer Großmutter).",
+   "aus": "luecke"
+  },
+  {
+   "id": "n24",
+   "typ": "auswahl",
+   "frage": "Nach der Affäre wurde der Minister ___ Amtes enthoben.",
+   "optionen": [
+    "seinem",
+    "seines",
+    "seinen",
+    "sein"
+   ],
+   "richtig": 1,
+   "erklaerung": "„jemanden eines Amtes entheben“ – gehobenes Verb mit Genitivobjekt."
+  },
+  {
+   "id": "n25",
+   "typ": "auswahl",
+   "frage": "Die Ausstellung verhalf ___ fast vergessenen Malerin zu später Anerkennung.",
+   "optionen": [
+    "die",
+    "des",
+    "der",
+    "den"
+   ],
+   "richtig": 2,
+   "erklaerung": "„jemandem zu etwas verhelfen“ → Dativ: der Malerin."
+  },
+  {
+   "id": "u26",
+   "typ": "auswahl",
+   "frage": "Nach drei Verhandlungstagen sprach das Gericht ___ Angeklagten frei.",
+   "optionen": [
+    "der",
+    "das",
+    "den",
+    "die"
+   ],
+   "richtig": 2,
+   "erklaerung": "„freisprechen“ + Akkusativ: den Angeklagten.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u27",
+   "typ": "auswahl",
+   "frage": "Die Debatte drehte sich vor allem um ___ rechtlichen Status der Geflüchteten.",
+   "optionen": [
+    "den",
+    "die",
+    "der",
+    "das"
+   ],
+   "richtig": 0,
+   "erklaerung": "„der Status“ ist maskulin; „um“ + Akkusativ.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u28",
+   "typ": "auswahl",
+   "frage": "Die Statistik verschleiert ___ eigentliche Ausmaß des Problems.",
+   "optionen": [
+    "der",
+    "den",
+    "die",
+    "das"
+   ],
+   "richtig": 3,
+   "erklaerung": "„das Ausmaß“ ist neutral.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u29",
+   "typ": "auswahl",
+   "frage": "Der Text folgt ___ klassischen Aufbau einer Novelle.",
+   "optionen": [
+    "die",
+    "das",
+    "dem",
+    "der"
+   ],
+   "richtig": 2,
+   "erklaerung": "„folgen“ + Dativ; „der Aufbau“: dem klassischen Aufbau.",
+   "aus": "luecke"
+  },
+  {
+   "id": "u30",
+   "typ": "auswahl",
+   "frage": "Am Ende des Seminars überreichte die Professorin ___ Teilnehmenden eine Urkunde.",
+   "optionen": [
+    "jedes",
+    "jeden",
+    "jedem",
+    "jede"
+   ],
+   "richtig": 2,
+   "erklaerung": "„jemandem etwas überreichen“: Dativ – jedem Teilnehmenden (Singular, maskulin/neutral) oder jeder Teilnehmenden (feminin).",
+   "aus": "luecke"
+  },
+  {
+   "id": "u31",
+   "typ": "auswahl",
+   "frage": "Welcher Artikel passt zu „Essay“?",
+   "optionen": [
+    "der oder das",
+    "nur das",
+    "nur die"
+   ],
+   "richtig": 0,
+   "erklaerung": "Bei „Essay“ sind beide Genera korrekt: der Essay und das Essay."
+  },
+  {
+   "id": "u32",
+   "typ": "auswahl",
+   "frage": "„Die App, ___ ich jeden Tag nutze, ist kostenlos.“",
+   "optionen": [
+    "der",
+    "die",
+    "den"
+   ],
+   "richtig": 1,
+   "erklaerung": "„nutzen“ + Akkusativ, feminin: die."
+  },
+  {
+   "id": "u33",
+   "typ": "auswahl",
+   "frage": "„___ habe ich noch nie gehört.“ (gemeint: von diesem Gesetz)",
+   "optionen": [
+    "Von das",
+    "Wovon",
+    "Davon"
+   ],
+   "richtig": 2,
+   "erklaerung": "Für eine Sache steht das Pronominaladverb: davon."
+  },
+  {
+   "id": "u34",
+   "typ": "auswahl",
+   "frage": "Welches Genus hat „Thematik“?",
+   "optionen": [
+    "feminin",
+    "maskulin",
+    "neutral"
+   ],
+   "richtig": 0,
+   "erklaerung": "Nomen auf -ik sind feminin: die Thematik, die Statistik, die Kritik."
+  },
+  {
+   "id": "n35",
+   "typ": "auswahl",
+   "frage": "Welches Nomen ist neutral?",
+   "optionen": [
+    "Habitus",
+    "Prozedere",
+    "Fauxpas",
+    "Ägide"
+   ],
+   "richtig": 1,
+   "erklaerung": "das Prozedere; aber der Habitus, der Fauxpas, die Ägide."
+  },
+  {
+   "id": "n36",
+   "typ": "auswahl",
+   "frage": "Welches Nomen ist maskulin?",
+   "optionen": [
+    "Faible",
+    "Ressentiment",
+    "Duktus",
+    "Akribie"
+   ],
+   "richtig": 2,
+   "erklaerung": "der Duktus; aber das Faible, das Ressentiment, die Akribie."
+  },
+  {
+   "id": "u37",
+   "typ": "auswahl",
+   "frage": "Welches Nomen ist maskulin?",
+   "optionen": [
+    "Labor",
+    "Konflikt",
+    "Gremium",
+    "Indiz"
+   ],
+   "richtig": 1,
+   "erklaerung": "der Konflikt; das Labor, das Indiz, das Gremium."
+  },
+  {
+   "id": "n38",
+   "typ": "auswahl",
+   "frage": "Die Kritikerin attestierte ___ Roman eine bemerkenswerte sprachliche Präzision.",
+   "optionen": [
+    "den",
+    "des",
+    "dem",
+    "der"
+   ],
+   "richtig": 2,
+   "erklaerung": "„jemandem/einer Sache etwas attestieren“ → Dativ: dem Roman."
+  },
+  {
+   "id": "u39",
+   "typ": "auswahl",
+   "frage": "Welches Nomen ist neutral?",
+   "optionen": [
+    "Aspekt",
+    "Genre",
+    "Methode",
+    "Prozess"
+   ],
+   "richtig": 1,
+   "erklaerung": "das Genre; die Methode, der Prozess, der Aspekt."
+  },
+  {
+   "id": "n40",
+   "typ": "auswahl",
+   "frage": "Die Kommission enthielt sich ___ Urteils über die Verantwortlichen.",
+   "optionen": [
+    "einem",
+    "eines",
+    "einen",
+    "ein"
+   ],
+   "richtig": 1,
+   "erklaerung": "„sich einer Sache enthalten“ verlangt den Genitiv."
+  },
+  {
+   "id": "u41",
+   "typ": "fehler",
+   "satz": "Ich habe mein Lust an Kriminalromanen erst spät entdeckt.",
+   "fehler": "mein",
+   "korrektur": "meine",
+   "erklaerung": "„die Lust“ ist feminin: meine Lust."
+  },
+  {
+   "id": "u42",
+   "typ": "fehler",
+   "satz": "Kennst du eine App, der Hörtexte langsamer abspielen kann?",
+   "fehler": "der",
+   "korrektur": "die",
+   "erklaerung": "„die App“ ist feminin; Subjekt im Relativsatz: die."
+  },
+  {
+   "id": "u43",
+   "typ": "fehler",
+   "satz": "Die Dozentin hat mich mehrere Lernvideos geschickt.",
+   "fehler": "mich",
+   "korrektur": "mir",
+   "erklaerung": "„jemandem etwas schicken“: Person im Dativ – mir."
+  },
+  {
+   "id": "u44",
+   "typ": "fehler",
+   "satz": "Das ist eine interessante These, aber von das bin ich nicht überzeugt.",
+   "fehler": "von das",
+   "korrektur": "davon",
+   "erklaerung": "„überzeugt sein von“; für eine Sache: davon."
+  },
+  {
+   "id": "u45",
+   "typ": "fehler",
+   "satz": "Der Lehrbuch erklärt die Regeln ausgesprochen anschaulich.",
+   "fehler": "Der",
+   "korrektur": "Das",
+   "erklaerung": "„das Buch“ → das Lehrbuch."
+  },
+  {
+   "id": "n46",
+   "typ": "fehler",
+   "satz": "Der Fauxpas des Botschafters war so peinlich, dass sie tagelang die Schlagzeilen beherrschte.",
+   "fehler": "sie",
+   "korrektur": "er",
+   "erklaerung": "„der Fauxpas“ ist maskulin → das Pronomen heißt „er“."
+  },
+  {
+   "id": "u47",
+   "typ": "fehler",
+   "satz": "Die Jury hat den Preis einen jungen Lyriker verliehen.",
+   "fehler": "einen",
+   "korrektur": "einem",
+   "erklaerung": "„jemandem etwas verleihen“: Dativ – einem jungen Lyriker."
+  },
+  {
+   "id": "u48",
+   "typ": "fehler",
+   "satz": "Die Hypothese ist reizvoll, doch er lässt sich kaum überprüfen.",
+   "fehler": "er",
+   "korrektur": "sie",
+   "erklaerung": "Das Pronomen verweist auf „die Hypothese“: sie."
+  },
+  {
+   "id": "u49",
+   "typ": "fehler",
+   "satz": "Viele Leser vermissen in dem Roman ein klarer Erzähler.",
+   "fehler": "ein klarer",
+   "korrektur": "einen klaren",
+   "erklaerung": "„vermissen“ + Akkusativ, maskulin: einen klaren Erzähler."
+  },
+  {
+   "id": "u50",
+   "typ": "fehler",
+   "satz": "Die Behörde hat dem Antrag des Vereins abgelehnt.",
+   "fehler": "dem",
+   "korrektur": "den",
+   "erklaerung": "„ablehnen“ + Akkusativ: den Antrag."
+  },
+  {
+   "id": "u51",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "Prozess",
+     "ein langwieriger"
+    ],
+    [
+     "Verfahren",
+     "ein aufwendiges"
+    ],
+    [
+     "Methode",
+     "eine bewährte"
+    ],
+    [
+     "Indizien",
+     "zahlreiche"
+    ]
+   ],
+   "erklaerung": "Die Endung zeigt das Genus: der Prozess, das Verfahren, die Methode, Plural die Indizien."
+  },
+  {
+   "id": "n52",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "der Gehalt",
+     "Inhalt, Substanz"
+    ],
+    [
+     "das Gehalt",
+     "Lohn, Einkommen"
+    ],
+    [
+     "der Erbe",
+     "Person, die etwas erbt"
+    ],
+    [
+     "das Erbe",
+     "Hinterlassenschaft"
+    ],
+    [
+     "der Bund",
+     "Bündnis, Vereinigung"
+    ],
+    [
+     "das Bund",
+     "Gebinde, z. B. ein Bund Petersilie"
+    ]
+   ],
+   "erklaerung": "Gleiche Form, anderes Genus, andere Bedeutung."
+  },
+  {
+   "id": "u53",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "Ich helfe",
+     "dem neuen Kollegen."
+    ],
+    [
+     "Ich unterstütze",
+     "den neuen Kollegen."
+    ],
+    [
+     "Ich erinnere mich",
+     "an den neuen Kollegen."
+    ],
+    [
+     "Ich nehme mich",
+     "des neuen Kollegen an."
+    ]
+   ],
+   "erklaerung": "helfen + Dativ, unterstützen + Akkusativ, sich erinnern an + Akkusativ, sich annehmen + Genitiv."
+  },
+  {
+   "id": "u54",
+   "typ": "zuordnen",
+   "paare": [
+    [
+     "der Kunde",
+     "Käufer"
+    ],
+    [
+     "die Kunde",
+     "Nachricht (gehoben)"
+    ],
+    [
+     "der Tor",
+     "Narr (gehoben)"
+    ],
+    [
+     "das Tor",
+     "großer Eingang"
+    ],
+    [
+     "der Mangel",
+     "Fehlen von etwas"
+    ],
+    [
+     "die Mangel",
+     "Gerät zum Glätten von Wäsche"
+    ]
+   ],
+   "erklaerung": "Gleiche Form, anderes Genus, andere Bedeutung."
+  },
+  {
+   "id": "u55",
+   "typ": "rf",
+   "aussage": "„Die Lust“ ist feminin; richtig heißt es also „meine Lust“.",
+   "wert": true,
+   "erklaerung": "Possessivartikel feminin im Nominativ: meine."
+  },
+  {
+   "id": "u56",
+   "typ": "rf",
+   "aussage": "„davon“ ersetzt „von das“, wenn eine Sache gemeint ist.",
+   "wert": true,
+   "erklaerung": "Präposition + Sache → da(r) + Präposition."
+  },
+  {
+   "id": "u57",
+   "typ": "rf",
+   "aussage": "„Das Ergebnis“ und „die Erkenntnis“ haben dasselbe Genus.",
+   "wert": false,
+   "erklaerung": "Beide enden auf -nis, aber: das Ergebnis (neutral), die Erkenntnis (feminin)."
+  },
+  {
+   "id": "n58",
+   "typ": "rf",
+   "aussage": "In „Er wurde des Landes verwiesen“ steht „des Landes“ im Genitiv, weil „jemanden eines Ortes verweisen“ ein Genitivobjekt verlangt.",
+   "wert": true,
+   "erklaerung": "Gehobene Wendung mit Genitiv (ebenso: jemanden des Saales verweisen)."
+  },
+  {
+   "id": "u59",
+   "typ": "sortieren",
+   "teile": [
+    "Die Dozentin",
+    "hat",
+    "ein paar Lernvideos",
+    "die",
+    "mir",
+    "wirklich",
+    "mir",
+    "empfohlen,",
+    "helfen"
+   ],
+   "loesung": "Die Dozentin hat mir ein paar Lernvideos empfohlen, die mir wirklich helfen.",
+   "erklaerung": "„empfehlen“ und „helfen“ verlangen den Dativ (mir); „die Lernvideos“ → Relativpronomen „die“ im Plural."
+  },
+  {
+   "id": "u60",
+   "typ": "sortieren",
+   "teile": [
+    "gehört",
+    "noch nie",
+    "etwas",
+    "Von",
+    "dieser Debatte",
+    "ich",
+    "habe"
+   ],
+   "loesung": "Von dieser Debatte habe ich noch nie etwas gehört.",
+   "erklaerung": "„von“ + Dativ (dieser Debatte); Vorfeld, dann das finite Verb."
+  },
+  {
+   "id": "u61",
+   "typ": "sortieren",
+   "ausgang": "Ich habe von dem Projekt erst gestern gehört.",
+   "anweisung": "Ersetzen Sie „von dem Projekt“ durch ein Pronominaladverb.",
+   "teile": [
+    "davon",
+    "gestern",
+    "Ich",
+    "gehört",
+    "habe",
+    "erst"
+   ],
+   "loesung": "Ich habe davon erst gestern gehört.",
+   "loesungen": [
+    "Ich habe erst gestern davon gehört."
+   ],
+   "erklaerung": "Sache nach Präposition → davon.",
+   "aus": "umformen"
+  },
+  {
+   "id": "n62",
+   "typ": "sortieren",
+   "ausgang": "Man trug ihr den Vorsitz an.",
+   "anweisung": "Formen Sie ins Passiv um und beginnen Sie mit „Ihr“.",
+   "teile": [
+    "angetragen",
+    "wurde",
+    "der Vorsitz",
+    "Ihr"
+   ],
+   "loesung": "Ihr wurde der Vorsitz angetragen.",
+   "erklaerung": "Im Passiv bleibt das Dativobjekt im Dativ (ihr); das Akkusativobjekt wird Subjekt (der Vorsitz)."
+  }
+ ]
+}
