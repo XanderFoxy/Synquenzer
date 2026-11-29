@@ -264,7 +264,7 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
         ergebnisse[i] = { erg, antwort: ctrl.antwort() };
         const auch = !erg.richtig && OFFEN.has(e.u.typ) ? '<button class="textknopf auch-richtig" data-auch>Meine Antwort ist auch richtig</button>' : '';
         fuss.innerHTML = `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Auswertung'}</button>${auch}`;
-        const wk = fuss.querySelector('[data-weiter]'); wk.focus({ preventScroll: true });
+        const wk = fuss.querySelector('[data-weiter]'); wk.focus({ preventScroll: true }); neuGezeigt();   // Doppeltipp auf Prüfen springt nicht gleich weiter
         const stelle = i; uhr?.halt(); uhr = autoWeiter(wk, view.querySelector('.sitzung'), weiterZeit(erg.richtig, e.u.erklaerung), () => { if (stelle === i) weiter(); });
       },
     });

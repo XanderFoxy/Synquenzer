@@ -1,0 +1,400 @@
+{
+ "land": "Georgien",
+ "iso2": "GE",
+ "referenz": {
+  "name_des_gerichts": "Chatschapuri (Käsebrot)",
+  "schon_vorhanden": true,
+  "warum": "Chatschapuri ist im In- und Ausland das bekannteste georgische Gericht; 2019 erklärte Georgien die Tradition seiner Zubereitung zum nationalen immateriellen Kulturdenkmal. Gleichrangig genannt werden die Teigtaschen Chinkali. Die georgische Küche ist vielfältig – die Walnuss- und Kräutergerichte hier zeigen ihre andere, oft vegetarische Seite.",
+  "quelle": "https://en.wikipedia.org/wiki/Khachapuri ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Georgian_cuisine"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Chatschapuri (Käsebrot)",
+   "feld": "original",
+   "alt": "Khachapuri",
+   "neu": "Khachapuri (ხაჭაპური)",
+   "grund": "Originalname auch in georgischer Schrift angeben.",
+   "quelle": "https://ka.wikipedia.org/wiki/ხაჭაპური"
+  },
+  {
+   "gericht": "Chinkali (georgische Teigtaschen)",
+   "feld": "original",
+   "alt": "Khinkali",
+   "neu": "Khinkali (ხინკალი)",
+   "grund": "Originalname auch in georgischer Schrift angeben.",
+   "quelle": "https://ka.wikipedia.org/wiki/ხინკალი"
+  }
+ ],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Georgischer Bohneneintopf",
+   "original": "Lobio (ლობიო)",
+   "kurz": "Rote Bohnen, weich gekocht und grob zerdrückt, mit Zwiebeln, Koriander, Knoblauch und Gewürzen – im Tontopf mit Maisbrot und eingelegtem Gemüse serviert.",
+   "herkunft": "Lobio heißt auf Georgisch einfach ‚Bohnen‘. Der Bohneneintopf ist eines der wichtigsten Alltagsgerichte Georgiens und wegen der vielen orthodoxen Fastentage sehr verbreitet. In Westgeorgien wird er gern mit Walnüssen gemacht, in der Region Ratscha mit Schinken (ratschuli lobio).",
+   "urrezept": "Rote Bohnen werden weich gekocht, teils zerdrückt und mit gebratenen Zwiebeln, Knoblauch, frischem Koriander, Bockshornklee (utskho suneli), Koriandersamen und etwas Essig abgeschmeckt.",
+   "heute": "Serviert in einem kleinen Tontopf (kotschobi) mit Maisbrot (mtschadi) und eingelegtem Gemüse (mzhave).",
+   "echt_tipps": [
+    "Die Bohnen nur grob zerdrücken, nicht pürieren",
+    "Viel frischen Koriander",
+    "Blauer Bockshornklee (utskho suneli) gibt den typischen Duft",
+    "Mit eingelegtem Gemüse und Maisbrot servieren"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Ratscha",
+     "was": "Bergregion, deren Lobio mit geräuchertem Schinken (ratschuli lobio) berühmt ist."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "getrocknete rote Kidneybohnen"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Sonnenblumenöl"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Koriandergrün"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Koriandersamen"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "blauer Bockshornklee (utskho suneli) oder Bockshornkleesamen, gemahlen"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Chiliflocken"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Weinessig"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Bohnen über Nacht einweichen, abgießen und in frischem Wasser 1 ½–2 Stunden weich kochen.",
+    "Zwiebeln fein würfeln und im Öl goldgelb braten.",
+    "Einen Teil des Kochwassers abgießen und die Bohnen mit einem Kartoffelstampfer grob zerdrücken.",
+    "Zwiebeln, zerdrückten Knoblauch, Gewürze, Essig und Salz unterrühren und 10 Minuten ziehen lassen.",
+    "Gehackten Koriander unterheben.",
+    "Heiß im Tontopf mit Maisbrot und eingelegtem Gemüse servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Lobio",
+     "url": "https://en.wikipedia.org/wiki/Lobio"
+    },
+    {
+     "titel": "Wikipedia (en): Georgian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Georgian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Georgiens wenig bekannt."
+  },
+  {
+   "name": "Gemüse-Walnuss-Bällchen",
+   "original": "Pkhali (ფხალი)",
+   "kurz": "Fein gehackter Spinat, Rote Bete oder Lauch, verknetet mit einer Paste aus Walnüssen, Knoblauch und Kräutern, mit Granatapfelkernen obenauf – Georgiens bunte Vorspeise.",
+   "herkunft": "Pkhali (auch mkhali) sind eine typische georgische Vorspeise und gehören auf jede Festtafel (supra). Sie zeigen die zentrale Rolle der Walnuss in der georgischen Küche. Als Fastenspeise ohne tierische Zutaten sind sie in der orthodoxen Fastenzeit besonders beliebt.",
+   "urrezept": "Gekochtes Gemüse wird ausgedrückt, fein gehackt und mit einer Paste aus gemahlenen Walnüssen, Knoblauch, Koriander, Bockshornklee, Essig und Salz verknetet, zu Bällchen geformt und mit Granatapfelkernen verziert.",
+   "heute": "Meist als bunte Auswahl aus grünem (Spinat), rotem (Rote Bete) und hellem Pkhali (Weißkohl oder Lauch) serviert.",
+   "echt_tipps": [
+    "Das Gemüse sehr gut ausdrücken",
+    "Walnüsse mit Knoblauch fein mahlen, bis Öl austritt",
+    "Mit Weinessig und Bockshornklee abschmecken",
+    "Mit Granatapfelkernen und einer Walnusshälfte belegen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Blattspinat"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Rote Bete, gekocht"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Walnusskerne"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Koriandergrün"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Koriandersamen"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "blauer Bockshornklee (utskho suneli)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Weinessig"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Granatapfel (Kerne)"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Den Spinat kurz blanchieren, kalt abschrecken und sehr gut ausdrücken; die Rote Bete fein reiben und ebenfalls ausdrücken.",
+    "Walnüsse mit Knoblauch, Koriandergrün, Gewürzen, Essig und Salz in einem Mixer zu einer feinen Paste mahlen.",
+    "Den Spinat fein hacken und mit der Hälfte der Paste verkneten.",
+    "Die Rote Bete mit der anderen Hälfte der Paste verkneten.",
+    "Aus beiden Massen kleine Bällchen oder Taler formen und mit dem Messerrücken ein Muster eindrücken.",
+    "Mit Granatapfelkernen belegen und gekühlt servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Pkhali",
+     "url": "https://en.wikipedia.org/wiki/Pkhali"
+    },
+    {
+     "titel": "Wikipedia (en): Georgian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Georgian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Georgiens kaum bekannt."
+  },
+  {
+   "name": "Auberginenröllchen mit Walnuss",
+   "original": "Badrijani nigvzit (ბადრიჯანი ნიგვზით)",
+   "kurz": "Dünne, gebratene Auberginenscheiben, gefüllt mit einer würzigen Walnusspaste, aufgerollt und mit Granatapfelkernen bestreut.",
+   "herkunft": "Die Auberginenröllchen gehören zu den beliebtesten georgischen Vorspeisen und stehen auf fast jeder Festtafel und in jedem georgischen Restaurant. Wie viele Gerichte des Landes vereinen sie Walnuss, Knoblauch, Koriander und Bockshornklee. Ohne Fleisch und Milchprodukte sind sie auch eine Fastenspeise.",
+   "urrezept": "Auberginen werden längs in dünne Scheiben geschnitten und in Öl gebraten, mit einer Paste aus Walnüssen, Knoblauch, Kräutern, Gewürzen und Essig bestrichen und aufgerollt.",
+   "heute": "Kalt als Vorspeise mit Granatapfelkernen und frischem Koriander.",
+   "echt_tipps": [
+    "Die Scheiben etwa 5 mm dick schneiden",
+    "Gut abtropfen lassen, damit sie nicht fettig sind",
+    "Die Paste mit etwas Wasser geschmeidig rühren",
+    "Vor dem Servieren eine Stunde kühlen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "große Auberginen"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Sonnenblumenöl"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Walnusskerne"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Koriandergrün"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "blauer Bockshornklee (utskho suneli)"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Chiliflocken"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Weinessig"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 50,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Granatapfel (Kerne)"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Auberginen längs in 5 mm dicke Scheiben schneiden, leicht salzen und 15 Minuten ziehen lassen; trocken tupfen.",
+    "Die Scheiben im Öl portionsweise von beiden Seiten goldbraun braten und auf Küchenpapier abtropfen lassen.",
+    "Walnüsse, Knoblauch, Koriandergrün, Gewürze, Essig, Salz und Wasser zu einer streichfähigen Paste mahlen.",
+    "Jede Auberginenscheibe dünn mit Paste bestreichen und von der schmalen Seite her aufrollen.",
+    "Mit Granatapfelkernen bestreuen und eine Stunde kühl stellen."
+   ],
+   "zeit_min": 50,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Georgian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Georgian_cuisine"
+    },
+    {
+     "titel": "Wikipedia (ka): ბადრიჯანი ნიგვზით",
+     "url": "https://ka.wikipedia.org/wiki/ბადრიჯანი_ნიგვზით"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Georgiens kaum bekannt."
+  },
+  {
+   "name": "Georgisches Tomaten-Huhn",
+   "original": "Tschachochbili (ჩახოხბილი)",
+   "kurz": "Hähnchenteile mit sehr vielen Zwiebeln und Tomaten geschmort, gewürzt mit Knoblauch, Koriander, Basilikum und Chmeli-Suneli.",
+   "herkunft": "Der Name kommt vom georgischen Wort ‚chochobi‘ für Fasan: Ursprünglich wurde das Gericht mit Fasan gekocht, heute fast immer mit Huhn. Es ist ein beliebtes Familiengericht, bei dem das Fleisch zunächst ohne Fett im eigenen Saft angebraten und dann mit Zwiebeln und Tomaten geschmort wird.",
+   "urrezept": "Geflügelteile werden ohne Öl angebraten, mit viel Zwiebel geschmort, dann mit Tomaten, Knoblauch, Chili, der Gewürzmischung Chmeli-Suneli und reichlich frischen Kräutern gegart.",
+   "heute": "Serviert mit Brot (shoti) zum Auftunken; manche geben Weißwein oder Paprika hinzu.",
+   "echt_tipps": [
+    "Das Huhn zuerst ohne Fett im eigenen Fett anbraten",
+    "Mindestens so viel Zwiebel wie Tomate",
+    "Chmeli-Suneli ist die typische georgische Gewürzmischung",
+    "Viel frischen Koriander und Basilikum erst zum Schluss"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1.2,
+     "einheit": "kg",
+     "zutat": "Hähnchenteile mit Haut"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "reife Tomaten"
+    },
+    {
+     "menge": 4,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Chmeli-Suneli (georgische Gewürzmischung)"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Chiliflocken"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Koriandergrün"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Basilikum"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Hähnchenteile in einem schweren Topf ohne Fett auf mittlerer Hitze von allen Seiten anbraten, bis Fett austritt.",
+    "Butter und die in Streifen geschnittenen Zwiebeln zugeben und 10 Minuten mitschmoren.",
+    "Die Tomaten überbrühen, häuten, würfeln und zugeben; zugedeckt 30 Minuten schmoren.",
+    "Zerdrückten Knoblauch, Chmeli-Suneli, Chili und Salz einrühren und weitere 10 Minuten offen köcheln lassen.",
+    "Die gehackten Kräuter unterheben und kurz ziehen lassen.",
+    "Mit Brot servieren."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Chakhokhbili",
+     "url": "https://en.wikipedia.org/wiki/Chakhokhbili"
+    },
+    {
+     "titel": "Wikipedia (en): Georgian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Georgian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Im postsowjetischen Raum bekannt, sonst kaum."
+  }
+ ]
+}
