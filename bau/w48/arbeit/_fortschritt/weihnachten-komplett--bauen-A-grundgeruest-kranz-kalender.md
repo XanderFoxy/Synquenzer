@@ -18,5 +18,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] _bau/test.js Lauf 1: alle Prüfungen grün (Kerzen 13 Datumsfälle, 3 Geräte, Türchen 1 auf/2 zu, Bereiche) -> _bau/test-ergebnis.txt, Bilder _bau/bilder/
 - [x] Patch 1 (_bau/patch1.py): Kranz-Mitte weicher, innere Zweige, Türtexte Silbentrennung, Tabs quer als Zeile, Bild-Ersatz offline; daten/lieder.json = leerer Platzhalter (kein 404)
 - [x] Test Lauf 2: OK 89 / FEHLER 0 inkl. Offline (SW) -> _bau/test-ergebnis.txt
+- [x] Patch 2 (_bau/patch2.py + Edits in app.js): Flammen/Schein/Funken als eigene HTML/SVG-Ebenen über ruhendem Kranz-SVG (kein Neuzeichnen des Kranzes pro Bild); Stern ohne Animation; quer: Kranz kleiner
+- [x] Test Lauf 3: OK 89 / FEHLER 0
 ## Nächster Schritt
-- Prüfbilder ansehen (_bau/fotos.js), ggf. Feinschliff, Bericht
+- Bericht (8 Zeilen) an Hauptsitzung

@@ -21,3 +21,8 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
 - Rom Knopf-Abtastung (skripte/knoepfe.js, neu): keine toten Knöpfe (nur „Zum Inhalt“-Sprunglink, ist für Tastatur), 284 interne Links alle gültig.
   Longtasks bei Reiterwechsel 55–146 ms unter 4× Drossel (Layout/Paint der langen Listen mit vielen SVG); content-visibility getestet: halbiert Layout, aber Zurück-Scroll-Position würde springen -> NICHT eingebaut.
 - Nächster Schritt: Rom Orte-Liste stückweise zeichnen (optional), dann Weltküche (Kochmodus-Timer, Wake Lock, Unterbrechung).
+- ERLEDIGT Weltküche Fixes (FASSUNG 6, weltkueche-6-54a34604): Zurück = dorthin wo man herkam (Verlauf), gleicher Filter zeichnet nicht neu,
+  Zutaten-Haken gespeichert, Kochmodus Doppeltipp-Sperre 320 ms, Wake Lock ohne Doppel-Anfrage, Timer im Gerätespeicher (überlebt Neuladen,
+  klingelt nach Rückkehr), Ton (AudioContext) nach Unterbrechung resume, Timer-Pille role=button, Hinweistext Timer angepasst.
+  Neuer Test skripte/pruefung_logik.js: 21 ok. knoepfe.js (Weltküche-Fassung) lief: keine toten Knöpfe, 199 Links ok.
+- Nächster Schritt: Gegenprobe alte Fassung mit pruefung_logik.js, dann pruefung.js + pruefung_offline.js, knoepfe erneut.
