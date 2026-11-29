@@ -71,3 +71,7 @@
 ## Italienisch weitere: Podcast Italiano (Davide Gemello) >100 Folgen 3 Stufen, Gratis-Transkripte; Italy Made Easy A2–B1; Coffee Break Italian
 ## Language Transfer: gratis, ohne Anmeldung, spendenfinanziert, App iOS/Android (apps.apple.com/app/id1519599004); Complete Spanish fertig (Flaggschiff), Complete German unfertig, Intro Italian ~45 Lektionen ~6 h, Intro Arabic 38 Lektionen (languagetransfer.org/courses)
 ## vhs-Lernportal: Online-Tutoren gratis, Korrektur eingereichter Texte (DVV-Anleitung), Web; App nur A1 (Ulm-Liste, evtl. älter) ; Vorgänger ich-will-deutsch-lernen.de
+## VOA Learning English: Zukunft unsicher (USAGM-Kürzungen 2025/26, Englisch-Ausgabe laut statemediamonitor Okt 2026 eingestellt) -> nicht empfehlen, nur Warnhinweis
+## Cambridge Write & Improve: gratis, ohne Konto nutzbar, Profil optional, automatische Rückmeldung mit GER-Stufe, >250 Aufgaben (writeandimprove.com, cambridgeenglish.org)
+## Coffee Break: Podcast gratis; Kurs Level 1 ca. 269 $ (copycatcafe Nov 2026) teuer; First Steps gratis (Lektion 1–5)
+## PLAN Kategorien: k01 einstieg-a1, k02 alltag-a2-b1, k03 beruf, k04 pruefung, k05 hoeren, k06 sprechen, k07 grammatik, k08 wortschatz, k09 kinder, k10 apps-vergleich, k11 englisch, k12 italienisch, k13 arabisch, k14 spanisch
