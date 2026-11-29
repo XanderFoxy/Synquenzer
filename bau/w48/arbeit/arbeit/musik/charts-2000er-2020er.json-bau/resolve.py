@@ -14,6 +14,7 @@ de_t=json.load(open('de_titel_je_lied.json')); en_t=json.load(open('en_titel_je_
 kd=json.load(open('kand_de.json')); ke=json.load(open('kand_en.json'))
 MAN_T=json.load(open('titel_manuell.json')) if os.path.exists('titel_manuell.json') else {}
 def artmatch(a_ours, a_box):
+    a_ours=a_ours.replace('P!nk','Pink').replace('Ke$ha','Kesha'); a_box=(a_box or '').replace('P!nk','Pink')
     t=[x for x in W.norm(a_ours).split() if x not in ('the','feat','and','vs','with','und','x') and len(x)>1]
     b=W.norm(a_box)
     if not b: return False
@@ -27,7 +28,7 @@ def hat_box(p, interp, lang):
     nm='Infobox Song|Infobox Single' if lang=='de' else 'Infobox song|Infobox single'
     for s,b in W.find_templates(p['wikitext'],nm):
         n,named,pos=W.split_params(b)
-        if artmatch(interp, named.get('interpret' if lang=='de' else 'artist','')): return True
+        if artmatch(interp, (named.get('interpret') or named.get('musiker','')) if lang=='de' else named.get('artist','')): return True
     return False
 treffer={}
 for l in L:
@@ -52,12 +53,13 @@ def de_info(nr, l):
         n,named,pos=W.split_params(b); boxes.append(named)
     box=None; y=chart_jahr(l)
     for nb in boxes:
-        if artmatch(l['interpret'], nb.get('interpret','')):
+        if artmatch(l['interpret'], nb.get('interpret') or nb.get('musiker','')):
             ry=W.year(W.plain(nb.get('veröffentlichung','')))
             if box is None or (y and ry and ry>=y-3): box=nb
             if y and ry and ry>=y-3: break
     if box:
         r['box']={k:W.plain(box.get(k,'')) for k in ('interpret','veröffentlichung','album','label','autor','musik','text')}
+        if not r['box']['interpret']: r['box']['interpret']=W.plain(box.get('musiker',''))
         r['box']['album_link']=W.first_link(box.get('album',''))
     else:
         r['box_andere']=[W.plain(nb.get('interpret','')) for nb in boxes]

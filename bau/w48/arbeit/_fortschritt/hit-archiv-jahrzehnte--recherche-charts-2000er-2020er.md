@@ -25,3 +25,6 @@ Bereich: je Jahr 2000–2026 Nr.-1-Singles DE + Jahres-Top-10 DE
 - 05:20 langlinks in de_art.json gesetzt (278 mit en). listen_en/en_nr1_2000..2026.txt geholt (en-Listen). titel_je_lied.py -> de_titel_je_lied.json (346), en_titel_je_lied.json (340), kand_de/kand_en (.json/.txt)
 - läuft: raw_hole.py en kand_en.txt en_art.json (Log en_art.log), raw_hole.py de kand_de.txt de_kand.json (Log de_kand.log) – bei Abbruch einfach neu starten (setzt fort)
 - danach: Treffer prüfen (Infobox-Interpret), Album-Artikel holen (alben_en), resolve.py/baue_json.py nach Muster charts-1990er.json-bau
+- 05:35 en_art.json (841), de_kand.json (650), de_erg/en_erg.json, titel_manuell.json; resolve.py (angepasst, musiker/P!nk) -> roh.json, ohne_box.txt; baue_json.py geschrieben (-> stufe1.json); notizen/hintergrund.json (510)
+- läuft: Diskografie-Seiten de (disko_kand.txt -> disko_de.json) für Lieder ohne Infobox
+- nächster Schritt: Album-Artikel holen (alben_en.json/alben_de.json), Diskografie auswerten -> manuell.json, baue_json, endfassung

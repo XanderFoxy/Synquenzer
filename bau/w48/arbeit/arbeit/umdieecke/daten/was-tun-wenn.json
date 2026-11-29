@@ -1,0 +1,2225 @@
+{
+ "bereich": "Was tun, wenn …? – MacGyver im Alltag",
+ "stand": "Nov 2026",
+ "hinweis": "Rund 40 Alltagspannen mit dem besten Kniff aus dem, was meist da ist – jeweils mit Begründung, Grenzen und Sicherheit; Mythen sind mit mythos=true gekennzeichnet. Erste Hilfe und Notrufe sind kurz nach allgemeiner Erste-Hilfe-Lehre beschrieben und ersetzen weder einen Kurs noch ärztliche Beratung – im Zweifel 112. Recherche-Stand 29.11.2026: Die Websuche war in dieser Runde nicht verfügbar; geprüft wurde über Wikipedia-Artikel und über Quellen, die in anderen Kapiteln dieser App schon geprüft sind. beleg „geprüft“ = Kernaussage mit Quelle abgeglichen; „aus_wissen“ = allgemeines Fach- oder Praxiswissen ohne eigene Quellenprüfung; beleg_hinweis sagt jeweils, was offen ist. Telefonnummern mit vor_veroeffentlichung_pruefen=true (deutsche Giftnotrufe) sind nicht gegengeprüft. Gefahr „finger_weg“ = bewusst ohne Schritte, nur mit Grund und sicherer Alternative. Keine Preisprüfung: kosten bleibt null, kaufen verlinkt nur eine Preisvergleich-Suche ohne Affiliate. Rechts-Hinweise sind allgemeine Information, keine Rechtsberatung. Eigene Texte, Quellen verlinkt; Oberflächentexte markenfrei, Marken höchstens in Quellentiteln. Bilder: bild = null, die App zeichnet eigene Illustrationen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "wenn": "Situation als Satzende zu „Was tun, wenn …?“",
+  "was_stimmt": "nur bei mythos=true",
+  "sichere_alternative": "nur bei gefahr=finger_weg (dann schritte leer)",
+  "beleg_hinweis": "optional; sagt, was geprüft ist und was nicht",
+  "kosten": "ueblich_eur / kniff_eur nicht belegt (null)",
+  "zeit": "grob geschätzte aktive Zeit in Minuten; null = nicht sinnvoll anzugeben",
+  "denkweise": "kurze Grundregeln für das ganze Kapitel",
+  "finger_weg_ids": "alle Kniffe mit gefahr=finger_weg",
+  "nummern": "Hilfe-Nummern für eine Notfall-Karte; wahl = Ziffern für tel:-Links; kosten null = normale Telefonkosten bzw. nicht geprüft; vor_veroeffentlichung_pruefen = Nummer in dieser Runde nicht gegengeprüft"
+ },
+ "zaehlung": {
+  "kniffe": 43,
+  "geprueft": 24,
+  "aus_wissen": 19,
+  "vorsicht": 17,
+  "finger_weg": 2,
+  "mythen": 7,
+  "mit_bild": 0,
+  "nummern": 18,
+  "nummern_vor_veroeffentlichung_pruefen": 7
+ },
+ "denkweise": [
+  {
+   "id": "d1",
+   "titel": "Erst Sicherheit, dann Kniff",
+   "text": "Bei Gefahr für Leib und Leben zuerst 112 – erst danach wird gebastelt. Kein Kniff ist es wert, sich dabei zu verletzen."
+  },
+  {
+   "id": "d2",
+   "titel": "Hebel statt Kraft",
+   "text": "Ein kleiner Druck am langen Ende wird am kurzen zur großen Kraft: Löffel unter dem Glasdeckel, Feuerzeug unter dem Kronkorken."
+  },
+  {
+   "id": "d3",
+   "titel": "Kälte macht spröde, Wärme macht weich",
+   "text": "Kaugummi und Wachs erst einfrieren und abbrechen; Etikettenkleber und klebrige Deckel erst anwärmen."
+  },
+  {
+   "id": "d4",
+   "titel": "Gleiten statt reißen",
+   "text": "Graphit, Wachs, Seife und Öl trennen Flächen: Reißverschluss, Türscharnier und Kaugummi im Haar geben dann nach."
+  },
+  {
+   "id": "d5",
+   "titel": "Vorher einrichten",
+   "text": "Notruf-App registrieren, Notfallpass im Handy ausfüllen, Zweitschlüssel bei Nachbarn, Powerbank geladen, Taschenlampe an einem festen Platz."
+  }
+ ],
+ "siehe_auch": [
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z17",
+   "titel": "Mythos: Nasses Handy in den Reis",
+   "warum": "Die ausführliche Fassung des Reis-Mythos; hier gekürzt als Situation."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z06",
+   "titel": "Zipper ab? Büroklammer oder Schlüsselring",
+   "warum": "Abgebrochener Griff am Reißverschluss steht dort."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z23",
+   "titel": "Bleistift und Kerze als Trockenschmiermittel",
+   "warum": "Bleistift, Kerze und Seife als Gleitmittel ausführlich – auch für Schubladen und Schlösser."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z38",
+   "titel": "Finger weg: Sicherung mit Alufolie oder Draht überbrücken",
+   "warum": "Gehört zum Kniff „Nur bei mir ist der Strom weg“: Sicherungen nie überbrücken."
+  },
+  {
+   "datei": "weihnachten.json",
+   "id": "w-wachsfleck-buegeleisen",
+   "titel": "Wachsfleck weg mit Bügeleisen und Küchenpapier",
+   "warum": "Wachs mit Bügeleisen und Küchenpapier Schritt für Schritt."
+  },
+  {
+   "datei": "strom-usb-reparieren.json",
+   "id": "su-radio-licht",
+   "titel": "Radio und Licht für den Stromausfall",
+   "warum": "Vorsorge für den Stromausfall: Radio, Licht und Powerbanks."
+  },
+  {
+   "datei": "strom-usb-reparieren.json",
+   "id": "su-powerstation",
+   "titel": "Powerstation: über USB und 12 V statt über 230 V",
+   "warum": "Strom ohne Steckdose, wenn ein Ausfall länger dauert."
+  },
+  {
+   "datei": "strom-usb-reparieren.json",
+   "id": "su-fw-aggregat",
+   "titel": "Stromerzeuger in Garage, Keller oder Wohnung",
+   "warum": "Stromerzeuger und Kohlenmonoxid – die Begründung zum Finger-weg-Kniff mit Grill und Gaskocher."
+  },
+  {
+   "datei": "kueche.json",
+   "id": "k39",
+   "titel": "Brennendes Fett mit Wasser löschen",
+   "warum": "Fettbrand in der Küche: Deckel drauf, nie Wasser."
+  },
+  {
+   "datei": "handy-privat.json",
+   "id": "h04",
+   "titel": "Ohne Grundgebühr nur für Wenignutzer",
+   "warum": "Günstige SIM-Karte ohne Grundgebühr, etwa für ein Notfall-Handy."
+  },
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db05",
+   "titel": "Gallseife statt Fleckenspray",
+   "warum": "Gallseife für Flecken, wenn man wieder zu Hause ist."
+  }
+ ],
+ "kniffe": [
+  {
+   "id": "wt-akku-leer",
+   "unterthema": "handy_strom",
+   "titel": "Handy fast leer, kein Ladegerät",
+   "wenn": "der Handy-Akku gleich leer ist und kein Ladegerät in der Nähe ist",
+   "ziel": "Mit dem Rest-Akku möglichst lange erreichbar bleiben und unterwegs Strom finden.",
+   "ueblicher_weg": "Weiter wie gewohnt nutzen, Apps einzeln wegwischen und hoffen.",
+   "kniff": "Sofort den Stromsparmodus an, Bildschirm dunkler – und bei schlechtem Empfang den Flugmodus nutzen und nur ab und zu kurz ausschalten. Strom gibt es oft an USB-Buchsen im Auto, am Laptop oder Fernseher und an Steckdosen in Zug, Café oder Bibliothek – mit dem eigenen Kabel.",
+   "schritte": [
+    "Stromsparmodus einschalten (viele Handys bieten ihn bei 20 % von selbst an).",
+    "Helligkeit herunter, automatische Bildschirmsperre auf 30 Sekunden.",
+    "Schwacher Empfang: Flugmodus an, alle 15–30 Minuten kurz aus, Nachrichten abholen, wieder an. WLAN lässt sich auch im Flugmodus einschalten.",
+    "Standort, Bluetooth und Hotspot aus, wenn man sie nicht braucht. Navigation, Video und Kamera sind die größten Verbraucher.",
+    "Was man gleich braucht (Adresse, Ticket, Nummer), als Bildschirmfoto sichern oder auf Papier schreiben, solange der Akku noch reicht.",
+    "Strom suchen: USB-Buchse im Auto, am Laptop oder Fernseher, Steckdose im Zug, im Café, in Bibliothek oder Bahnhof – freundlich fragen hilft oft.",
+    "Bei Kälte das Handy in der Innentasche nah am Körper tragen."
+   ],
+   "warum": "Bei schlechtem Empfang sendet das Funkteil mit mehr Leistung und sucht ständig nach Masten – das leert den Akku schneller als jede App. Der Bildschirm ist meist der größte einzelne Verbraucher. Lithium-Ionen-Akkus geben bei Kälte weniger Leistung ab; das Handy schaltet sich dann früher ab, obwohl noch Ladung da ist, und erholt sich in der Wärme wieder.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Apps einzeln zu schließen bringt meist kaum etwas: Moderne Handys frieren Apps im Hintergrund ohnehin ein, und der Neustart einer App kann mehr Strom kosten. USB-Buchsen an Laptop und Fernseher laden langsam. Fremde USB-Buchsen: siehe nächster Kniff.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeines Technikwissen zu Funk, Bildschirm und Akku-Verhalten bei Kälte; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "wt-usb-buchse",
+   "unterthema": "handy_strom",
+   "titel": "Öffentliche USB-Ladebuchse: lieber Steckdose",
+   "wenn": "man unterwegs an einer fremden USB-Buchse laden möchte",
+   "ziel": "Unterwegs laden, ohne dem Ladepunkt Zugriff auf das Handy zu geben.",
+   "ueblicher_weg": "Das Handy an Bahnhof, Flughafen oder Hotel an die USB-Buchse stecken – womöglich mit dem Kabel, das dort schon hängt.",
+   "kniff": "Am sichersten ist das eigene Netzteil an einer Steckdose oder die eigene Powerbank. Muss es die USB-Buchse sein: nur mit eigenem Kabel, und Fragen wie „Diesem Gerät vertrauen?“ oder „Dateiübertragung erlauben?“ immer ablehnen.",
+   "schritte": [
+    "Ein kleines Netzteil oder eine Powerbank einpacken – damit wird jede Steckdose zum sicheren Ladepunkt.",
+    "Nie ein fremdes Kabel benutzen, das an einer Ladestation hängt.",
+    "Fragt das Handy beim Anstecken nach Vertrauen oder Datenübertragung: ablehnen, nur „Laden“ wählen.",
+    "Wer oft an fremden Buchsen lädt: ein reines Ladekabel ohne Datenleitungen oder einen kleinen USB-Datenblocker benutzen.",
+    "Handy beim Laden gesperrt lassen."
+   ],
+   "warum": "Ein USB-Kabel führt Strom und Daten. Ein manipulierter Anschluss könnte versuchen, darüber auf das Handy zuzugreifen (Fachwort „Juice Jacking“). Steckdose, Netzteil und Powerbank haben keine Datenverbindung zum Ladepunkt; ein reines Ladekabel oder ein Datenblocker trennt die Datenleitungen ab.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "USB-Datenblocker oder reines Ladekabel",
+     "wo": "Elektronikhandel oder Preisvergleich",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+datenblocker"
+    }
+   ],
+   "grenzen": "Das Risiko im Alltag gilt als gering: Bis 2023 fanden Fachleute keine glaubwürdig belegten Fälle außerhalb von Forschungsversuchen. Forscher zeigten 2025 aber, dass präparierte Ladegeräte die Sicherheitsabfragen der Handys umgehen können – die einfache Vorsicht lohnt sich also.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Keine fremden Kabel benutzen und Abfragen zur Datenübertragung ablehnen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Juice jacking – Risiko und Schutz",
+     "url": "https://en.wikipedia.org/wiki/Juice_jacking"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Risiko, Warnungen 2023, Schutzmaßnahmen und die Forschung von 2025 per Wikipedia geprüft.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-handy-nass",
+   "unterthema": "handy_strom",
+   "titel": "Handy ins Wasser gefallen – nicht in Reis",
+   "wenn": "das Handy nass geworden oder ins Wasser gefallen ist",
+   "ziel": "Ein nass gewordenes Handy retten, ohne es zusätzlich zu beschädigen.",
+   "ueblicher_weg": "An- und ausschalten, föhnen oder über Nacht in eine Schüssel Reis legen.",
+   "kniff": "Raus, Hülle ab, außen trocken tupfen, mit der Ladebuchse nach unten sanft ausklopfen und an einem trockenen, luftigen Ort liegen lassen. Mindestens etwa 30 Minuten – im Zweifel deutlich länger – nicht laden. Reis, Föhn und Heizung weglassen.",
+   "schritte": [
+    "Sofort herausholen, Hülle abnehmen, außen mit einem Tuch abtrocknen.",
+    "Mit der Buchse nach unten leicht gegen die Handfläche klopfen, damit Wasser herausläuft.",
+    "Trocken und luftig hinlegen, gern vor einen Ventilator ohne Wärme – nicht in die Sonne, nicht auf die Heizung.",
+    "Nicht laden, solange das Handy Flüssigkeit meldet oder die Buchse feucht ist; bis zu einem Tag warten.",
+    "Kein Föhn, keine Druckluft, keine Wattestäbchen oder Papier in die Buchse.",
+    "Salz-, Chlor- oder süße Flüssigkeit (Limo, Kaffee): bald zum Fachbetrieb, auch wenn es läuft."
+   ],
+   "warum": "Reis nimmt Feuchte nur an seiner Oberfläche auf und trocknet nicht schneller als normale Raumluft – im Gerät sitzt das Wasser hinter Dichtungen und in Spalten. Dafür bringt Reis Stärkestaub und Bruchstücke genau an die Stellen, die sauber bleiben sollen. Luftzug und Geduld reichen; Hitze kann Akku und Dichtungen schaden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [],
+   "grenzen": "Hilft bei Spritzwasser und kurzem Eintauchen. Rückstände aus Salz- oder Süßwasser korrodieren die Elektronik weiter, auch wenn das Handy zunächst läuft.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nicht laden, solange es feucht ist. Wird es heiß, riecht verbrannt oder bläht sich auf: nicht mehr benutzen, auf eine feuerfeste Unterlage legen, Fachbetrieb.",
+   "mythos": true,
+   "was_stimmt": "Reis trocknet nicht besser als Raumluft und kann Partikel ins Handy bringen; ein großer Handy-Hersteller rät ausdrücklich davon ab und empfiehlt Ausklopfen und Lufttrocknen.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Macwelt: Hersteller warnt – keinen Reis zum Trocknen des Handys verwenden",
+     "url": "https://www.macwelt.de/article/2241565/apple-warnt-keinen-reis-zum-iphone-trocknen-verwenden.html"
+    },
+    {
+     "titel": "Notebookcheck: Warnung vor Reis, empfohlene Alternative",
+     "url": "https://www.notebookcheck.com/Apple-warnt-davor-feuchte-iPhones-in-Reis-zu-legen-empfiehlt-Alternative.804897.0.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Übernommen und gekürzt aus dem geprüften Kniff zweckentfremden.json z17; die Original-Hilfeseite des Herstellers ist über Berichte belegt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-kein-empfang",
+   "unterthema": "handy_strom",
+   "titel": "Kein Empfang",
+   "wenn": "das Handy kein Netz hat",
+   "ziel": "Trotzdem Hilfe rufen oder eine Nachricht absetzen.",
+   "ueblicher_weg": "Das Handy in die Luft halten und den Anruf immer wieder versuchen.",
+   "kniff": "Für den Notruf 112 braucht man das eigene Netz nicht – das Handy nutzt dafür jedes erreichbare Netz. Für alles andere: ein Stück höher oder ins Freie gehen, ans Fenster, Flugmodus kurz an und aus, WLAN-Telefonie nutzen – und eine kurze SMS statt eines Anrufs versuchen.",
+   "schritte": [
+    "Notfall: 112 wählen, auch wenn „Kein Netz“ oder „Nur Notrufe“ angezeigt wird.",
+    "Ort wechseln: raus aus Keller, Tiefgarage, Aufzug oder Tal, hinauf auf eine Anhöhe oder ans Fenster. Beton und Metall schirmen Funk ab.",
+    "Flugmodus 10 Sekunden ein- und wieder ausschalten – das Handy sucht dann neu nach dem stärksten Mast.",
+    "Gibt es WLAN: in den Einstellungen die WLAN-Telefonie einschalten, wenn der Tarif sie unterstützt.",
+    "Kurze SMS statt Anruf; sie geht raus, sobald kurz Verbindung da ist.",
+    "Für Wanderungen vorher: Offline-Karte laden und jemandem Ziel und Rückkehrzeit sagen."
+   ],
+   "warum": "Die Netze der Anbieter haben eigene Masten – wo der eigene fehlt, ist oft ein anderer da, und für Notrufe bucht sich das Handy dort ein. Eine SMS besteht aus wenigen Daten und kommt mit kurzen, schwachen Verbindungen aus; ein Gespräch braucht dauerhaft Verbindung. Höhe und freie Sicht helfen, weil Gelände, Beton und Metall Funkwellen dämpfen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Ohne SIM-Karte ist ein Notruf in Deutschland seit 2009 nicht möglich (siehe Mythos). Gibt es gar kein Netz, kommt auch kein Notruf durch – dann zum nächsten Ort mit Empfang oder an der Autobahn zur Notrufsäule. Manche neueren Handys können Notrufe per Satellit senden; ob das eigene Gerät das kann, steht in den Einstellungen. Ob eine SMS durchkommt, hängt vom Ort ab.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Notruf (Deutschland – Kosten, SIM-Pflicht seit 2009, fremde Netze, Standort, W-Fragen)",
+     "url": "https://de.wikipedia.org/wiki/Notruf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Notruf über fremde Netze und SIM-Pflicht seit 2009 per Wikipedia (Notruf) geprüft; SMS-, Flugmodus- und Höhen-Tipps sowie der Satelliten-Hinweis sind allgemeines Funkwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-kabel-kurz",
+   "unterthema": "handy_strom",
+   "titel": "Kabel zu kurz",
+   "wenn": "das Ladekabel oder Gerätekabel nicht bis zur Steckdose reicht",
+   "ziel": "Gerät dort nutzen, wo man es braucht – ohne Überhitzung und Stolperfalle.",
+   "ueblicher_weg": "Irgendeine Verlängerung nehmen, die Kabeltrommel aufgerollt lassen und Mehrfachsteckdosen hintereinanderstecken.",
+   "kniff": "Handy und Tablet: die Powerbank ist die beste „Verlängerung“ fürs Bett oder Sofa, sonst ein längeres USB-Kabel. 230-V-Geräte: Verlängerung mit passender Leistung, Kabeltrommel ganz abrollen, Mehrfachsteckdosen nie hintereinander.",
+   "schritte": [
+    "Handy: Powerbank laden und das Handy damit am Platz laden – kein Kabel quer durch den Raum.",
+    "Längeres USB-C-Kabel: Zum Laden reichen 2–3 m ohne Probleme.",
+    "Verlängerungskabel: Höchstleistung auf dem Etikett beachten; Heizlüfter, Wasserkocher und Kochplatte nur an Kabel, die dafür ausgelegt sind.",
+    "Kabeltrommel bei großen Verbrauchern immer ganz abrollen.",
+    "Nie mehrere Mehrfachsteckdosen hintereinanderstecken.",
+    "Kabel nicht unter den Teppich legen und nicht quer über Laufwege."
+   ],
+   "warum": "Jedes Kabel hat einen kleinen Widerstand und wird warm, wenn viel Strom fließt. Aufgerollt kann die Wärme nicht entweichen und staut sich, bis die Isolierung schmilzt. Hintereinandergesteckte Mehrfachsteckdosen bündeln viele Verbraucher auf einen Stecker und ein Kabel, die dafür nicht gebaut sind. Bei USB sinkt mit der Länge die Spannung etwas – lange, dünne Kabel laden langsamer.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Kabel für Datenübertragung (Kamera, Bildschirm) sind in der Länge enger begrenzt als reine Ladekabel. Draußen nur Verlängerungen für den Außenbereich mit Spritzwasserschutz.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Warme oder angeschmorte Stecker und Kabel sofort ausstecken. Heizgeräte möglichst direkt in die Wandsteckdose.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeines Elektro-Sicherheitswissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-kopfhoerer",
+   "unterthema": "handy_strom",
+   "titel": "Kopfhörerkabel verheddert",
+   "wenn": "das Kopfhörer- oder Ladekabel wieder ein Knäuel ist",
+   "ziel": "Knoten schnell lösen und künftig vermeiden.",
+   "ueblicher_weg": "Kräftig an beiden Enden ziehen – dabei ziehen sich die Knoten fest.",
+   "kniff": "Nicht ziehen, sondern lockern: Schlaufen weiten und das kürzeste freie Ende (meist den Stecker) zurück durch die Schlaufen führen. Gegen neue Knoten das Kabel in Achtern um zwei Finger wickeln, sichern und in eine kleine Dose legen.",
+   "schritte": [
+    "Knäuel auf eine Fläche legen, nicht an den Enden ziehen.",
+    "Mit einem Finger die Schlaufen aufweiten und den Stecker als kürzestes Ende durch die Schlaufen zurückführen.",
+    "Zum Verstauen: Kabel in Achtern um Zeige- und Mittelfinger wickeln, das Bündel mit dem Rest zweimal umwickeln oder mit einer Haar- oder Büroklammer sichern.",
+    "In eine kleine Dose oder ein Brillenetui legen statt lose in die Tasche."
+   ],
+   "warum": "In der Tasche wird ein Kabel ständig geschüttelt; seine Enden wandern zufällig durch Schlaufen. In Versuchen mit geschüttelten Schnüren bildeten sich schon nach Sekunden Knoten, umso häufiger, je länger und biegsamer die Schnur war. Ein fest gebündeltes Kabel hat keine freien Enden, die wandern könnten. Jeder Knoten ist nur eine Schlaufe, durch die ein Ende gewandert ist – also genau dieses Ende zurückführen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Kabellose Kopfhörer haben das Problem nicht, brauchen dafür einen Akku.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Raymer & Smith (2007): Spontaneous knotting of an agitated string (PNAS)",
+     "url": "https://doi.org/10.1073/pnas.0611320104"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Der Knotenversuch stammt aus der genannten Studie; die Studie selbst wurde in dieser Runde nicht geöffnet.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-stromausfall",
+   "unterthema": "zuhause",
+   "titel": "Stromausfall zu Hause",
+   "wenn": "plötzlich überall das Licht ausgeht",
+   "ziel": "Sicher Licht haben, Lebensmittel retten und erreichbar bleiben.",
+   "ueblicher_weg": "Überall Kerzen anzünden, immer wieder in den Kühlschrank schauen und das Handy wie gewohnt nutzen.",
+   "kniff": "Erst schauen, ob nur die eigene Wohnung betroffen ist (Nachbarn, Straßenlaternen) – dann gilt der nächste Kniff. Ist alles dunkel: Taschenlampe statt Kerzen, Kühlschrank und Gefriertruhe zu lassen, Handy sparen, Batterieradio an, Herd und Wärmegeräte ausschalten.",
+   "schritte": [
+    "Taschen- oder Stirnlampe nehmen. Kerzen nur standfest, fern von Vorhängen und nie unbeaufsichtigt.",
+    "Kühlschrank und Gefriertruhe geschlossen halten. Richtwerte: ungeöffneter Kühlschrank etwa 4 Stunden kühl, volle Gefriertruhe etwa 2 Tage, halb volle etwa 1 Tag.",
+    "Herd, Backofen, Bügeleisen und Heizlüfter ausschalten – sonst laufen sie unbemerkt wieder an. Eine Lampe eingeschaltet lassen, damit man merkt, wenn der Strom zurück ist.",
+    "Handy in den Stromsparmodus, Powerbank für das Wichtigste aufheben. Im Auto lässt sich per USB laden – Motor nur im Freien laufen lassen, nie in der Garage.",
+    "Informieren über ein Radio mit Batterie oder Kurbel; Mobilfunk und Internet fallen bei großen Ausfällen oft nach einiger Zeit aus.",
+    "Nach vielen Stunden: Lebensmittel prüfen. Aufgetautes Fleisch, Fisch und Milchprodukte, die lange warm waren, im Zweifel wegwerfen."
+   ],
+   "warum": "Kühlgeräte sind gut gedämmte Kisten: Geschlossen verlieren sie die Kälte nur langsam, jede geöffnete Tür lässt warme Luft hinein. Gefrorenes kühlt sich gegenseitig – je voller die Truhe, desto länger hält sie. Kerzen sind offene Flammen, die im Dunkeln und in der Aufregung leicht umfallen. Kommt der Strom zurück, laufen eingeschaltete Wärmegeräte ohne Aufsicht wieder an.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Die Zeitangaben sind Richtwerte und hängen von Gerät, Füllung und Raumtemperatur ab. Wer auf Strom für medizinische Geräte angewiesen ist, sollte vorher mit Arztpraxis und Versorger einen Notfallplan machen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie Grill, Gaskocher oder Stromerzeuger in Wohnung, Keller oder Garage betreiben – Kohlenmonoxid (siehe Finger-weg-Kniff).",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "BBK: Vorsorge für einen Stromausfall",
+     "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeine Vorsorge laut BBK (im Strom-Kapitel geprüft). Die Kühlzeiten (4 h / 2 Tage / 1 Tag) entsprechen der bekannten Empfehlung der US-Lebensmittelbehörde; diese Seite wurde in dieser Runde nicht geöffnet – vor Veröffentlichung verlinken.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-sicherung",
+   "unterthema": "zuhause",
+   "titel": "Nur bei mir ist der Strom weg",
+   "wenn": "die Nachbarn Licht haben, man selbst aber nicht",
+   "ziel": "Den Strom in der eigenen Wohnung sicher wieder einschalten.",
+   "ueblicher_weg": "Den Schalter im Sicherungskasten sofort wieder hochdrücken, ohne nach der Ursache zu schauen.",
+   "kniff": "Im Sicherungskasten zeigt ein Schalter nach unten (Sicherung) oder der große Fehlerstrom-Schalter ist gefallen. Erst das Gerät ausstecken, das den Ausfall wahrscheinlich ausgelöst hat, dann den Schalter wieder ganz hochdrücken.",
+   "schritte": [
+    "Überlegen, was gerade eingeschaltet wurde (Wasserkocher, Heizlüfter, Waschmaschine) – dieses Gerät ausstecken.",
+    "Im Sicherungskasten den Schalter suchen, der nach unten zeigt, und ihn ganz nach oben drücken.",
+    "Ist der Fehlerstrom-Schalter gefallen: alle Geräte im betroffenen Bereich ausstecken, Schalter einschalten, dann die Geräte einzeln wieder einstecken – das, bei dem er wieder fällt, ist defekt.",
+    "Fällt der Schalter sofort wieder: nicht festhalten oder überkleben, sondern eine Elektrofachkraft rufen; in Mietwohnungen den Vermieter.",
+    "Alte Schraubsicherungen: nur durch eine neue gleicher Stärke ersetzen."
+   ],
+   "warum": "Eine Sicherung schaltet ab, wenn zu viel Strom fließt – durch zu viele Geräte an einem Stromkreis oder einen Kurzschluss. Der Fehlerstrom-Schalter vergleicht den Strom, der zum Gerät hin- und wieder zurückfließt; fehlt ein kleiner Teil, fließt er woanders ab, im schlimmsten Fall durch einen Menschen. Dann trennt er in Sekundenbruchteilen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Riecht es verschmort oder ist eine Steckdose oder ein Gerät heiß oder schwarz: nicht wieder einschalten. Ist das ganze Haus dunkel, die Straße aber nicht: Vermieter oder Netzbetreiber anrufen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie eine Sicherung überbrücken (siehe Finger-weg im Kapitel Zweckentfremden) und einen fallenden Schalter nicht mit Gewalt festhalten.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeines Elektro-Wissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-glas-klemmt",
+   "unterthema": "zuhause",
+   "titel": "Schraubglas geht nicht auf",
+   "wenn": "der Deckel eines Glases nicht aufgeht",
+   "ziel": "Ein festsitzendes Glas ohne Kraftakt öffnen.",
+   "ueblicher_weg": "Mit aller Kraft drehen, das Glas an den Bauch pressen, jemand Starkes holen.",
+   "kniff": "Das Vakuum lösen statt drehen: einen Teelöffelrand unter den Deckelrand schieben und sanft hebeln, bis es „plopp“ macht – dann geht der Deckel leicht. Für mehr Griff einen Gummihandschuh oder ein breites Gummiband um den Deckel.",
+   "schritte": [
+    "Glas auf ein Tuch stellen, damit es nicht rutscht.",
+    "Den Rand eines Teelöffels an einer Stelle zwischen Deckel und Glas schieben und vorsichtig nach außen hebeln, bis Luft zischt.",
+    "Klemmt der Deckel noch: Gummihandschuh anziehen oder Gummiband um den Deckel legen und drehen.",
+    "Klebriger Inhalt (Honig, Marmelade): nur den Deckel etwa 30 Sekunden unter heißes Wasser halten.",
+    "Ohne Löffel: Glas schräg halten und mit dem Deckelrand einige Male rundum leicht auf ein Holzbrett klopfen."
+   ],
+   "warum": "Gläser werden heiß verschlossen; beim Abkühlen zieht sich die Luft darin zusammen, es entsteht Unterdruck. Die Außenluft presst den Deckel dann kräftig aufs Glas – eigenes Rechenbeispiel: bei 7 cm Deckel und einem halben Bar Unterdruck rund 20 kg. Lässt man Luft hinein, ist diese Kraft weg. Heißes Wasser löst festgeklebten Zucker im Gewinde und dehnt den Metalldeckel etwas mehr als das Glas. Gummi erhöht die Reibung zwischen Hand und Deckel.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Nicht mit einem Messer hebeln – die Klinge rutscht leicht ab. Kein heißes Wasser auf ein kaltes Glas aus dem Kühlschrank (Sprunggefahr). Nach dem Hebeln ist das Glas nicht mehr luftdicht: Inhalt in den Kühlschrank.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Physik (Unterdruck, Wärmeausdehnung, Reibung) ist allgemeines Wissen; der Kraftwert ist ein eigenes Rechenbeispiel.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-dose",
+   "unterthema": "zuhause",
+   "titel": "Dose ohne Dosenöffner",
+   "wenn": "eine Konservendose ohne Ringverschluss aufgehen soll und kein Öffner da ist",
+   "ziel": "Eine Konserve sicher öffnen, ohne sich zu schneiden.",
+   "ueblicher_weg": "Mit einem Messer in den Deckel stechen und rundherum hebeln.",
+   "kniff": "Mit einem stabilen Esslöffel: die Löffelspitze innen an den Falzrand setzen und kräftig hin- und herreiben, bis das dünne Blech durch ist; dann Stück für Stück weiter. Draußen geht es auch kopfüber auf rauem Stein: kreisend reiben, bis der Falz durch ist.",
+   "schritte": [
+    "Löffel mit kräftiger Spitze nehmen, Dose auf eine feste Unterlage stellen.",
+    "Spitze innen an den Rand setzen, wo der Deckel in den Falz übergeht, und unter Druck schnell hin- und herreiben.",
+    "Ist ein kleines Loch durch, den Löffel ein Stück weitersetzen und so rundherum arbeiten, bis sich der Deckel mit dem Löffel hochbiegen lässt.",
+    "Ohne Löffel: Dose kopfüber auf rauem Stein oder Beton kreisend reiben, bis am Rand Flüssigkeit austritt, dann den Deckel mit einem Gegenstand herausdrücken.",
+    "Den Deckel nie mit bloßen Fingern greifen – mit dem Löffel hochbiegen, mit einem Tuch anfassen."
+   ],
+   "warum": "Dosendeckel sind am Rand dünn und mit dem Dosenkörper verfalzt. Reiben mit Metall wirkt dort wie eine Feile und trägt das Blech genau an der Stelle ab, an der auch ein Dosenöffner schneidet. Rauer Stein schleift den Falz ab, bis sich Deckel und Dose voneinander lösen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Dauert einige Minuten und klappt mit dünnen Löffeln schlecht. Metallabrieb vor dem Essen vom Rand wischen. Aufgeblähte (gewölbte) Dosen nicht öffnen und den Inhalt nicht essen – Hinweis auf gefährliche Keime.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Schnittkanten sind scharf: Deckel nur mit Tuch anfassen, Kinder fernhalten.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "BfR: Fragen und Antworten zum Botulismus (aufgeblähte Konserven)",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Löffel- und Stein-Methode ist verbreitetes Praxiswissen ohne eigene Quellenprüfung; der Hinweis zu aufgeblähten Konserven stützt sich auf die BfR-Seite (in einem anderen Kapitel genutzt).",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-flasche",
+   "unterthema": "zuhause",
+   "titel": "Flasche ohne Öffner",
+   "wenn": "eine Flasche mit Kronkorken oder Korken aufgehen soll und kein Öffner da ist",
+   "ziel": "Kronkorken und Korken mit dem öffnen, was da ist.",
+   "ueblicher_weg": "An der Tischkante aufschlagen oder mit den Zähnen probieren.",
+   "kniff": "Kronkorken: ein Feuerzeug, einen Löffelstiel oder einen Schlüssel als Hebel nehmen – der Zeigefinger der Hand, die die Flasche hält, ist der Drehpunkt direkt unter dem Kronkorken. Korken: mit dem Stiel eines Kochlöffels in die Flasche drücken.",
+   "schritte": [
+    "Flasche am Hals fest umgreifen; der Zeigefinger liegt direkt unter dem Rand des Kronkorkens.",
+    "Feuerzeug-Boden oder Löffelstiel unter die Zacken setzen und auf dem Zeigefinger aufliegen lassen.",
+    "Kurz und kräftig nach unten drücken – der Kronkorken hebt sich; wenn nötig an einer zweiten Stelle wiederholen.",
+    "Wein: den Korken mit dem Stiel eines Kochlöffels langsam in die Flasche schieben, die Flasche dabei über die Spüle halten.",
+    "Lieber herausziehen: eine lange Holzschraube in den Korken drehen und mit einer Zange herausziehen."
+   ],
+   "warum": "Hebelgesetz: Der Finger wird zum Drehpunkt, Feuerzeug oder Löffel zum Hebel. Ein kleiner Druck am langen Ende erzeugt am kurzen Ende unter den Zacken eine große Kraft – genug, um das dünne Blech aufzubiegen. Ein Korken sitzt nur durch Reibung im Flaschenhals; ihn hineinzudrücken geht leichter, weil man mit dem ganzen Arm schieben kann.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Tischkanten und Arbeitsplatten bekommen dabei Kerben. Beim Hineindrücken kann Wein spritzen; Korkkrümel mit einem Sieb abfangen. Sekt- und Schaumweinflaschen nie so öffnen – der Korken steht unter Druck.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Hebel-Physik und Praxiswissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-fw-zaehne",
+   "unterthema": "zuhause",
+   "titel": "Kronkorken mit den Zähnen öffnen",
+   "wenn": "man versucht ist, die Flasche mit den Zähnen aufzumachen",
+   "ziel": "Eine Flasche öffnen, ohne sich die Zähne zu beschädigen.",
+   "ueblicher_weg": "Kronkorken zwischen die Backenzähne klemmen und hebeln.",
+   "kniff": "Finger weg: Zähne sind keine Werkzeuge. Sichere Alternative: Hebel mit Feuerzeug, Löffel oder Schlüssel über dem Zeigefinger (siehe Kniff davor).",
+   "schritte": [],
+   "warum": "Zahnschmelz ist hart, aber spröde. Beim Hebeln wirkt eine große Kraft auf eine kleine Kante – Ecken können abplatzen, Füllungen und Kronen brechen. Auch Verpackungen aufreißen oder Fäden durchbeißen belastet die Zähne punktuell.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Schäden zeigen sich oft erst später als feine Risse oder abgebrochene Kanten.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Zahnschäden durch Hebeln sind teuer und oft dauerhaft.",
+   "mythos": false,
+   "sichere_alternative": "Feuerzeug, Löffelstiel oder Schlüssel als Hebel über dem Zeigefinger; Verpackungen mit Schere oder Messer öffnen.",
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeines zahnärztliches Wissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-tuer-quietscht",
+   "unterthema": "zuhause",
+   "titel": "Tür quietscht",
+   "wenn": "eine Tür bei jedem Öffnen quietscht",
+   "ziel": "Die Tür dauerhaft leise machen.",
+   "ueblicher_weg": "Speiseöl auf das Scharnier geben oder Sprühöl daraufsprühen und hoffen.",
+   "kniff": "Das Geräusch kommt fast immer aus dem Scharnier: den Bolzen des Türbands nach oben herausziehen, säubern, dünn mit Fett, Vaselin oder einem Tropfen Maschinenöl einreiben und wieder einsetzen. Für den Moment hilft auch weiche Bleistiftmine oder trockene Seife am Bolzen.",
+   "schritte": [
+    "Tür ganz öffnen und einen Keil oder ein dickes Buch unter das Türblatt schieben, damit sie nicht absackt.",
+    "Den Bolzen des oberen Bandes mit einem Schraubendreher von unten nach oben herausklopfen.",
+    "Alten Schmutz abwischen, Bolzen dünn mit Vaselin, Fett oder Maschinenöl einreiben.",
+    "Bolzen einsetzen, Tür einige Male bewegen, Überschuss abwischen; dann das untere Band genauso.",
+    "Ohne Öl: Bleistiftmine am Bolzen reiben oder trockene Seife – das hilft für eine Weile."
+   ],
+   "warum": "Quietschen entsteht, wenn Metall trocken auf Metall reibt: Die Teile haften kurz aneinander und rutschen dann ruckartig weiter (Haftgleiten). Diese schnellen Rucke bringen die Tür zum Schwingen – wie ein Bogen eine Geigensaite. Ein Schmierfilm trennt die Flächen und macht die Bewegung gleichmäßig.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Speiseöl hilft nur kurz: Es wird mit der Zeit klebrig und ranzig und zieht Staub an. Kriechöl aus der Sprühdose löst eher Rost und Schmutz, als dass es lange schmiert. Kunststoffteile lieber mit Silikonspray behandeln.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Haushalts- und Physikwissen (Haftgleiten); in dieser Runde ohne eigene Quellenprüfung. Graphit als Trockenschmiermittel ist im Kapitel Zweckentfremden (z23) geprüft.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-tisch-wackelt",
+   "unterthema": "zuhause",
+   "titel": "Tisch wackelt",
+   "wenn": "ein Tisch oder Stuhl kippelt",
+   "ziel": "Den Tisch zum Stehen bringen, ohne etwas abzusägen.",
+   "ueblicher_weg": "Einen gefalteten Bierdeckel oder Zettel unterschieben, der nach dem nächsten Wischen weg ist.",
+   "kniff": "Bevor man etwas unterlegt: den Tisch drehen. Auf einem unebenen Boden gibt es meist innerhalb einer Vierteldrehung eine Stellung, in der alle vier Beine aufstehen. Hilft das nicht: Filzgleiter oder ein Stück Kork unter das kurze Bein – oder vorhandene Stellfüße nachdrehen.",
+   "schritte": [
+    "Herausfinden, welches Bein schwebt: auf zwei diagonal gegenüberliegende Ecken drücken.",
+    "Den Tisch langsam um seine Mitte drehen (höchstens eine Vierteldrehung) und dabei immer wieder prüfen.",
+    "Steht er nicht fest: Filzgleiter, Kork oder gefaltete Pappe unter das kurze Bein.",
+    "Stellfüße mit Gewinde vorhanden: diese nachdrehen.",
+    "Wackelt er auch auf ebenem Boden: lockere Schrauben an Beinen und Zarge nachziehen."
+   ],
+   "warum": "Drei Punkte stehen immer stabil, vier nur, wenn sie in einer Ebene liegen. Dreht man einen Tisch mit gleich langen Beinen auf einem gleichmäßig gewellten Boden, wechselt das schwebende Bein von einer Diagonale zur anderen – irgendwo dazwischen setzen alle vier auf. Mathematiker haben das für Tische mit gleich langen Beinen auf nicht zu steilem Boden gezeigt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Klappt nicht bei Stufen, Fugen mit scharfen Kanten oder wenn ein Bein wirklich kürzer ist. Nach dem Drehen steht der Tisch eventuell etwas schräg zur Wand.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Der mathematische Satz zum Drehen wackelnder Tische ist aus eigener Kenntnis; die Fachartikel wurden in dieser Runde nicht geöffnet.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-etikett",
+   "unterthema": "zuhause",
+   "titel": "Etikett hinterlässt Kleberreste",
+   "wenn": "ein Preisschild oder Etikett nur in Fetzen abgeht",
+   "ziel": "Etikett und Kleber rückstandslos entfernen.",
+   "ueblicher_weg": "Mit dem Fingernagel kratzen, bis nur noch ein klebriger, grauer Fleck bleibt.",
+   "kniff": "Erst Wärme, dann Öl: das Etikett mit dem Föhn anwärmen und langsam abziehen. Kleberreste mit etwas Speiseöl einreiben, kurz wirken lassen und mit Spülmittel abwaschen.",
+   "schritte": [
+    "Föhn auf warm, etwa 30 Sekunden auf das Etikett halten.",
+    "An einer Ecke langsam und flach abziehen; reißt es, noch einmal wärmen.",
+    "Klebereste mit einem Tropfen Speise- oder Babyöl einreiben, 5–10 Minuten wirken lassen.",
+    "Mit Schwamm und Spülmittel abwaschen, damit kein Ölfilm bleibt.",
+    "Gläser zum Wiederverwenden: einige Stunden in warmem Spülwasser einweichen, das Papier löst sich dann von selbst.",
+    "Kleine Reste lassen sich auch mit einem Stück Klebeband abtupfen."
+   ],
+   "warum": "Die meisten Etikettenkleber sind Haftklebstoffe auf Kautschuk- oder Acrylbasis. Wärme macht sie weich, sodass sie sich vom Untergrund lösen, statt das Papier zu zerreißen. Öl dringt in den fettlöslichen Kleber ein und quillt ihn auf – er verliert seine Klebkraft. Spülmittel nimmt danach Öl und Kleber auf.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Auf Papier, Pappe und Büchern kein Öl – es hinterlässt Fettflecken; dort nur Föhn. Nagellackentferner oder Waschbenzin lösen Kleber auch, greifen aber Kunststoff und Lack an: erst an versteckter Stelle testen und gut lüften. Föhn nicht zu dicht an Kunststoff halten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Haushalts- und Chemiewissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-wachs",
+   "unterthema": "zuhause",
+   "titel": "Kerzenwachs auf Tisch, Teppich oder Kleidung",
+   "wenn": "Kerzenwachs getropft ist",
+   "ziel": "Wachs vollständig entfernen, ohne es tiefer in die Fasern zu reiben.",
+   "ueblicher_weg": "Im noch weichen Wachs reiben und schrubben.",
+   "kniff": "Erst kalt, dann warm: Wachs hart werden lassen und das Meiste abheben; den Rest mit Küchenpapier und Bügeleisen (Stoff) oder Föhn (glatte Flächen) schmelzen und aufsaugen lassen.",
+   "schritte": [
+    "Nicht im weichen Wachs reiben.",
+    "Mit Eiswürfeln im Gefrierbeutel kühlen, bis das Wachs spröde ist, dann mit Löffel oder stumpfem Messer abheben.",
+    "Stoff und Teppich: Küchenpapier unter und auf den Rest, Bügeleisen ohne Dampf kurz andrücken, Papier wechseln, bis nichts mehr hineinzieht (ausführlich im Weihnachtskapitel).",
+    "Glatte Flächen (Tisch, Glas, Kerzenständer): mit dem Föhn kurz anwärmen und mit Küchenpapier abwischen.",
+    "Farbige Reste vor dem Waschen mit Gallseife oder Fleckenmittel vorbehandeln."
+   ],
+   "warum": "Kerzenwachs schmilzt schon bei etwa 50–60 °C. Kälte macht es spröde, sodass der dicke Teil abplatzt, statt zu schmieren. Geschmolzen zieht saugfähiges Papier das Wachs über Kapillarkräfte aus den Fasern – derselbe Effekt, mit dem der Docht das Wachs zur Flamme zieht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Nicht für hitzeempfindliche Kunstfasern, Kunstleder oder lackierte Möbel bei hoher Hitze – Pflegeetikett beachten. Farbstoff bunter Kerzen geht nicht immer ganz heraus.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Bügeleisen nie auf dem Stoff stehen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wachsflecken entfernen: heiße und kalte Tipps (Öko-Test)",
+     "url": "https://www.oekotest.de/bauen-wohnen/Wachsflecken-entfernen-Diese-heissen-und-kalten-Tipps-helfen-bei-Kerzenwachs_13405_1.html"
+    },
+    {
+     "titel": "Wachsflecken entfernen (Utopia)",
+     "url": "https://utopia.de/ratgeber/wachsflecken-entfernen-so-wirst-du-kerzenwachs-wieder-los_57481/"
+    },
+    {
+     "titel": "Kerze – Schmelzpunkt, Kapillarwirkung des Dochts (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Kerze"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Geprüft im Weihnachtskapitel (w-wachsfleck-buegeleisen); die Föhn-Variante für glatte Flächen ist allgemeines Haushaltswissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-kaugummi",
+   "unterthema": "zuhause",
+   "titel": "Kaugummi an Kleidung, Schuh oder in den Haaren",
+   "wenn": "Kaugummi irgendwo klebt",
+   "ziel": "Kaugummi entfernen, ohne Stoff oder Haare zu beschädigen.",
+   "ueblicher_weg": "Abzupfen und reiben – dabei zieht er Fäden und verteilt sich.",
+   "kniff": "Kleidung und Schuhsohle: hart frieren und abbrechen – Eiswürfel im Gefrierbeutel daraufhalten oder das Kleidungsstück für eine Stunde ins Gefrierfach. Haare: nicht frieren, sondern mit etwas Öl einweichen und herauskämmen.",
+   "schritte": [
+    "Kleidung: in einen Gefrierbeutel und 1–2 Stunden ins Gefrierfach, oder 10 Minuten Eiswürfel im Beutel auf den Kaugummi.",
+    "Den spröden Kaugummi mit einem stumpfen Messer oder Löffel abbrechen und abkratzen.",
+    "Reste mit etwas Spülmittel oder Gallseife einreiben und normal waschen.",
+    "Schuhsohle: gegen einen Eisbeutel halten oder im Beutel kurz ins Gefrierfach, dann abkratzen.",
+    "Haare: einen Teelöffel Speiseöl einmassieren, einige Minuten warten, mit einem feinen Kamm herausstreifen, Haare waschen."
+   ],
+   "warum": "Kaugummi besteht aus einer Kunststoff- oder Kautschuk-Grundmasse, die bei Körperwärme weich und klebrig ist. Kalt wird sie hart und spröde und verliert ihre Klebkraft – dann bricht sie ab, statt Fäden zu ziehen. Öl dringt in die fettlösliche Kaumasse ein und macht sie gleitfähig, sodass sie sich vom Haar löst.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Empfindliche Stoffe (Seide, Samt) nicht kratzen, sondern zur Reinigung bringen. Öl auf Kleidung hinterlässt einen Fettfleck, der vor dem Waschen behandelt werden muss.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Haushaltswissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-ausgesperrt",
+   "unterthema": "zuhause",
+   "titel": "Ausgesperrt – ohne Abzocke wieder rein",
+   "wenn": "die Tür zugefallen ist und der Schlüssel drinnen liegt",
+   "ziel": "Schnell und zu einem fairen Preis wieder in die Wohnung kommen.",
+   "ueblicher_weg": "Den ersten Treffer im Internet anrufen, ohne Preisabsprache – und am Ende bar ein Vielfaches zahlen.",
+   "kniff": "Erst die kostenlosen Wege: Zweitschlüssel bei Nachbarn, Familie oder Freunden, Vermieter, Hausverwaltung oder Hausmeister. Braucht es einen Schlüsseldienst: einen wirklich ortsansässigen Betrieb wählen, den Gesamtpreis samt Anfahrt am Telefon festmachen, Rechnung verlangen und unbar zahlen.",
+   "schritte": [
+    "Gefahr im Verzug (Herd an, Kind oder hilflose Person drinnen): sofort 112.",
+    "Zweitschlüssel? Vermieter, Hausverwaltung oder Hausmeister anrufen – oft gibt es eine Notfallnummer.",
+    "Schlüsseldienst: nicht den ersten Anzeigen-Treffer, sondern einen Betrieb mit echter Adresse im Ort (auf der Karte prüfen) oder über Nachbarn.",
+    "Am Telefon fragen: Was kostet das Öffnen einer zugefallenen Tür insgesamt, mit Anfahrt und Zuschlägen? Betrag und Uhrzeit notieren.",
+    "Vor Ort vor Beginn den Preis noch einmal bestätigen lassen. Nichts unter Druck unterschreiben, nicht bar zahlen, Rechnung mit Firmenadresse verlangen.",
+    "Wurde viel mehr verlangt als vereinbart: nur das Vereinbarte zahlen und sich bei der Verbraucherzentrale beraten lassen.",
+    "Vorbeugen: einen Zweitschlüssel bei einer Vertrauensperson in der Nähe hinterlegen."
+   ],
+   "warum": "Unseriöse Schlüsseldienste geben sich in Verzeichnissen und im Netz als örtlich aus, kommen aber von weit her und berechnen hohe Anfahrten und Zuschläge. Nach Angabe eines Fachverbands sollte eine einfache Türöffnung tagsüber nicht mehr als etwa 127 € kosten; eine Erhebung von 2020 fand über die Hälfte der Dienste zu teuer. Wer vorher nicht über Anfahrtskosten informiert wurde, muss sie nicht zahlen. Eine nur zugefallene, nicht abgeschlossene Tür lässt sich von Fachleuten meist ohne Schaden öffnen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Preise hängen von Uhrzeit, Region und Schloss ab; nachts, am Wochenende und bei abgeschlossener Tür wird es teurer. Der Richtwert von 127 € ist nicht neu und kann heute höher liegen. Die Polizei darf keinen bestimmten Schlüsseldienst empfehlen. Mit Rechnung und unbarer Zahlung ist die Türöffnung steuerlich absetzbar. Allgemeine Information, keine Rechtsberatung.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nicht selbst mit Karte, Draht oder Werkzeug an Tür und Schloss hebeln – das richtet oft mehr Schaden an als eine fachgerechte Öffnung.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Schlüsseldienst (Maschen, Richtpreis, Rechtslage)",
+     "url": "https://de.wikipedia.org/wiki/Schl%C3%BCsseldienst"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Maschen, Richtpreis, Erhebung 2020, Anfahrtskosten-Regel, Polizei-Hinweis und Steuer-Hinweis per Wikipedia (Schlüsseldienst) geprüft; die schadenfreie Öffnung zugefallener Türen ist Fachwissen ohne eigene Quellenprüfung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "wt-schluessel-verloren",
+   "unterthema": "zuhause",
+   "titel": "Schlüssel oder Geldbörse verloren",
+   "wenn": "Schlüsselbund, Geldbörse oder Karten weg sind",
+   "ziel": "Schaden verhindern und Verlorenes wiederfinden.",
+   "ueblicher_weg": "Erst einmal abwarten, ob es wieder auftaucht, und dann jede Bank einzeln suchen.",
+   "kniff": "Karten sofort über den Sperr-Notruf 116 116 sperren lassen (rund um die Uhr, in Deutschland kostenlos), danach Fundbüro und – bei Wohnungsschlüsseln – den Vermieter informieren. Schlüssel nie mit Name oder Adresse beschriften.",
+   "schritte": [
+    "116 116 anrufen und Bank-, Kredit- und SIM-Karten sowie Online-Banking sperren lassen; aus dem Ausland +49 116 116.",
+    "Girokarte: zusätzlich bei der Polizei melden und die Sperre für das Lastschrift-Bezahlen im Handel veranlassen lassen – die Kontokarte allein zu sperren reicht dafür nicht.",
+    "Personalausweis: beim Bürgeramt als verloren melden; die Online-Ausweisfunktion lässt sich ebenfalls über 116 116 sperren.",
+    "Beim Fundbüro der Stadt nachfragen (viele haben eine Online-Suche), auch bei Bahn und Verkehrsbetrieben.",
+    "Wohnungsschlüssel einer Schließanlage: Vermieter informieren. Ob die Haftpflichtversicherung den Austausch zahlt, steht in der Police (Stichwort Schlüsselverlust).",
+    "Vorbeugen: Schlüsselanhänger ohne Adresse; die Sperrnummer im Handy und auf Papier notieren."
+   ],
+   "warum": "Die zentrale Sperrnummer leitet an die angeschlossenen Banken und Anbieter weiter – man muss nicht erst die Nummer jeder einzelnen Bank suchen. Je schneller gesperrt ist, desto weniger kann missbraucht werden. Ein Schlüssel ohne Adresse ist für Finder wertlos; mit Adresse ist er eine Einladung.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jede Bank und jeder Anbieter ist an 116 116 angeschlossen; dann die Sperrnummer der Bank nutzen. Außerhalb der EU können beim Anruf Gebühren anfallen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Sperr-Notruf 116 116",
+     "url": "https://de.wikipedia.org/wiki/Sperr-Notruf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Sperr-Notruf (Umfang, gesonderte Lastschrift-Sperre, kostenlos, rund um die Uhr, Ausland) per Wikipedia geprüft; dass die Lastschrift-Sperre über die Polizei läuft, sowie Fundbüro- und Versicherungs-Hinweise sind allgemeines Wissen ohne eigene Prüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-fw-grill-drinnen",
+   "unterthema": "zuhause",
+   "titel": "Bei Stromausfall mit Grill oder Gaskocher drinnen heizen",
+   "wenn": "bei Stromausfall die Wohnung kalt wird und man drinnen kochen oder heizen will",
+   "ziel": "Warm bleiben und essen, ohne sich zu vergiften.",
+   "ueblicher_weg": "Holzkohlegrill, Gaskocher oder Campingheizer in die Wohnung, den Keller oder die Garage holen – „das Fenster ist ja gekippt“.",
+   "kniff": "Finger weg: Holzkohlegrill, Gaskocher, Heizer mit Gaskartusche, die nicht ausdrücklich für Innenräume zugelassen sind, und Stromerzeuger mit Motor gehören nie in Wohnung, Keller, Garage oder Zelt. Sichere Alternative: einen Raum warm halten, warm anziehen, Decken und Wärmflaschen; draußen mit Abstand zum Haus kochen.",
+   "schritte": [],
+   "warum": "Glut, Gasflammen und Motoren erzeugen Kohlenmonoxid. Das Gas ist farb- und geruchlos und verdrängt den Sauerstoff im Blut; erste Zeichen sind Kopfschmerz, Schwindel und Übelkeit, dann Bewusstlosigkeit und Tod. Ein gekipptes Fenster reicht nicht. Glühende Kohle gibt auch ohne sichtbare Flamme weiter Kohlenmonoxid ab.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch draußen können Abgase durch Fenster und Lüftungsöffnungen ins Haus ziehen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Kopfschmerz, Schwindel oder Übelkeit in einem Raum mit Glut oder Flamme: sofort an die frische Luft und 112.",
+   "mythos": false,
+   "sichere_alternative": "Alle in einem Raum zusammenziehen und Türen schließen, mehrere Lagen Kleidung, Decken, Wärmflaschen; warmes Essen draußen mit Abstand zum Haus zubereiten. Ein Kohlenmonoxid-Melder warnt rechtzeitig.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stadt Bonn: Gefahr durch Kohlenmonoxid",
+     "url": "https://www.bonn.de/kohlenmonoxid"
+    },
+    {
+     "titel": "Land Oberösterreich: CO-Gefahr durch Stromerzeuger und Geräte mit Verbrennungsmotor (PDF)",
+     "url": "https://www.land-oberoesterreich.gv.at/Mediendateien/Formulare/Dokumente_BH_KI/CO-Gefahr.pdf"
+    },
+    {
+     "titel": "Brandwacht Bayern: Tückisches Gift Kohlenmonoxid (PDF)",
+     "url": "https://prod.brandwacht.bayern.de/mam/archiv/beitraege_pdf/bw_artikel_64_tueckisches_gift.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "CO-Gefahr geprüft im Strom-Kapitel (su-fw-aggregat); die Übertragung auf Grill und Gaskocher folgt aus denselben Quellen zur Entstehung von Kohlenmonoxid bei Verbrennung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-reissverschluss",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Reißverschluss klemmt oder geht von allein auf",
+   "wenn": "der Reißverschluss hakt oder hinter dem Schieber wieder aufgeht",
+   "ziel": "Den Reißverschluss retten, ohne ihn tauschen zu lassen.",
+   "ueblicher_weg": "Mit Gewalt ziehen – oder die Jacke gleich zum Schneider bringen.",
+   "kniff": "Klemmt er: eingeklemmten Stoff vorsichtig rückwärts herauslösen und die Zähne mit Bleistift (Metall) oder Kerze bzw. trockener Seife (Kunststoff) einreiben. Geht er hinter dem Schieber wieder auf: Der Schieber ist ausgeleiert – mit einer Zange auf beiden Seiten ganz leicht zusammendrücken.",
+   "schritte": [
+    "Nicht mit Gewalt ziehen. Steckt Stoff oder Futter im Schieber: Schieber ein Stück zurück und den Stoff mit Fingernagel oder Zahnstocher herauslösen.",
+    "Schwergängig: mit weicher Bleistiftmine über die Metallzähne fahren, bei Kunststoffzähnen Kerzenwachs oder trockene Seife, dann einige Male auf und zu.",
+    "Geht er hinter dem Schieber auf: Schieber ganz nach unten fahren und mit einer Zange an der hinteren, offenen Seite auf beiden Seiten nur einen Hauch zusammendrücken; testen, wenn nötig in kleinen Schritten wiederholen.",
+    "Griff abgebrochen: Büroklammer oder Schlüsselring durch die Öse (Kapitel Zweckentfremden)."
+   ],
+   "warum": "Der Schieber ist ein Keil: Innen laufen zwei Kanäle zusammen und pressen die Zähne ineinander. Weitet er sich mit der Zeit, greifen die Zähne nicht mehr fest und rutschen hinter ihm wieder auseinander. Leichtes Zusammendrücken verengt die Kanäle wieder. Graphit und Wachs verringern die Reibung, sodass der Schieber gleitet statt hakt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Zu kräftig gedrückt, klemmt der Schieber ganz oder bricht – lieber in kleinen Schritten. Fehlen Zähne oder ist das Band gerissen, hilft nur ein neuer Reißverschluss.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Blick: Bleistift-Trick für klemmende Reißverschlüsse",
+     "url": "https://www.blick.ch/life/mode/bleistift-trick-so-reparierst-du-klemmende-reissverschluesse-id22000464.html"
+    },
+    {
+     "titel": "Bergzeit Magazin: Reißverschluss reparieren – die gängigsten Defekte",
+     "url": "https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/"
+    },
+    {
+     "titel": "Gelbe Seiten Ratgeber: Reißverschluss klemmt – 4 Tricks",
+     "url": "https://www.gelbeseiten.de/ratgeber/hg/sos-reißverschluss-klemmt-4-tricks-fuer-schnelle-hilfe"
+    },
+    {
+     "titel": "Hausjournal: Reißverschluss mit Kerzenwachs gängig machen",
+     "url": "https://www.hausjournal.net/reissverschluss-kerzenwachs"
+    },
+    {
+     "titel": "Wikipedia (en): Graphite (Schichten gleiten aneinander ab)",
+     "url": "https://en.wikipedia.org/wiki/Graphite"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Bleistift, Wachs und Seife geprüft (zweckentfremden.json z23). Das Zusammendrücken des Schiebers mit der Zange ist gängiges Reparaturwissen ohne eigene Quellenprüfung in dieser Runde.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-fleck",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Fleck auf der Kleidung unterwegs",
+   "wenn": "beim Essen unterwegs etwas auf Hemd oder Hose landet",
+   "ziel": "Den Fleck so behandeln, dass er später ganz herausgeht.",
+   "ueblicher_weg": "Mit der Serviette kräftig reiben und warten bis zu Hause.",
+   "kniff": "Schnell sein und tupfen statt reiben: mit kaltem Wasser von der Rückseite durch den Stoff spülen oder mit einer nassen Serviette tupfen. Fett: einen Tropfen Hand- oder Spülmittel einarbeiten. Blut und Eiweiß nie heiß.",
+   "schritte": [
+    "Festes (Soße, Krümel) mit Löffel oder Serviettenkante abheben.",
+    "Mit kaltem Wasser verdünnen, am besten von der Rückseite durch den Stoff – so wird der Fleck aus den Fasern herausgespült statt hinein.",
+    "Von außen nach innen tupfen, nicht reiben – Reiben verteilt den Fleck und raut die Fasern auf.",
+    "Fett (Pizza, Salatsoße): einen Tropfen Seife aus dem Spender oder Spülmittel einreiben, kurz wirken lassen, ausspülen.",
+    "Blut, Ei, Milch: nur kalt.",
+    "Zu Hause mit Gallseife vorbehandeln und waschen, bevor der Fleck eintrocknet."
+   ],
+   "warum": "Frische Flecken sitzen noch locker zwischen den Fasern, eingetrocknete sind fest gebunden. Wasser verdünnt wasserlösliche Flecken; Seife und Spülmittel umhüllen Fetttröpfchen, damit das Wasser sie mitnehmen kann. Eiweiß gerinnt bei Wärme wie ein Spiegelei und backt dann im Gewebe fest.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Ob Mineralwasser mit Kohlensäure besser hilft als Leitungswasser, ist nicht belegt – entscheidend ist schnelles Verdünnen. Salz auf Rotwein saugt etwas Flüssigkeit auf, ersetzt aber das Ausspülen nicht. Seide, Wolle und Stoffe mit „nur chemisch reinigen“ nur tupfen und zur Reinigung bringen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Gallseife (Gallensäuresalze, kaum Enzyme)",
+     "url": "https://de.wikipedia.org/wiki/Gallseife"
+    },
+    {
+     "titel": "Verbraucherzentrale Hamburg: Wie geht der Fleck raus?",
+     "url": "https://www.vzhh.de/themen/umwelt-nachhaltigkeit/wasch-reinigungsmittel/wie-geht-der-fleck-raus"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Gallseife und Fett-Wirkung geprüft (dasselbe-billiger.json db05); die Unterwegs-Schritte sind allgemeines Haushaltswissen ohne eigene Prüfung in dieser Runde.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-brillenschraube",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Brillenschraube locker oder verloren",
+   "wenn": "ein Brillenbügel wackelt oder abfällt",
+   "ziel": "Die Brille sofort wieder tragen können.",
+   "ueblicher_weg": "Mit Klebeband umwickeln oder die Brille bis zum Optiker in der Tasche lassen.",
+   "kniff": "Locker: mit der Spitze eines kleinen Taschenmessers oder einer Nagelfeile vorsichtig festdrehen. Verloren: als Notlösung einen Zahnstocher oder eine aufgebogene Büroklammer durch die Scharnierlöcher stecken und den Überstand abbrechen bzw. umbiegen.",
+   "schritte": [
+    "Über einer hellen Fläche arbeiten (weißes Tuch), damit die winzige Schraube nicht verschwindet.",
+    "Festdrehen mit Taschenmesser-Spitze, Nagelfeile oder einem kleinen Brillenschraubendreher; nur leicht anziehen.",
+    "Schraube weg: Bügel und Fassung übereinanderlegen, Zahnstocher oder Büroklammer durch die Löcher, Überstand abbrechen oder umbiegen.",
+    "Damit die Schraube hält: ein Tropfen farbloser Nagellack auf das Gewinde wirkt wie eine Schraubensicherung.",
+    "Danach zum Optiker: Viele ziehen Schrauben ohne Kosten nach oder setzen eine neue ein."
+   ],
+   "warum": "Brillenschrauben lockern sich durch das ständige Auf- und Zuklappen. Nagellack füllt beim Trocknen die winzigen Spalten im Gewinde und hält die Schraube wie ein schwacher Kleber – lösbar, wenn man fester dreht. Ein Zahnstocher füllt das Loch fast so genau wie die Schraube und überträgt die Kraft beim Tragen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Brillen-Reparaturset mit Mini-Schraubendreher und Ersatzschrauben",
+     "wo": "Drogerie, Optiker oder Preisvergleich",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=brillen+reparaturset"
+    }
+   ],
+   "grenzen": "Zu fest angezogen bricht die Schraube oder das Gewinde reißt aus. Die Notlösung hält nur wenige Tage. Kostenloses Nachziehen beim Optiker ist üblich, aber kein Anspruch.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Praxiswissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-brille-beschlagen",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Brille beschlägt",
+   "wenn": "die Brille beim Reinkommen aus der Kälte oder mit Maske beschlägt",
+   "ziel": "Klar sehen, ohne ständig zu putzen.",
+   "ueblicher_weg": "Brille alle paar Minuten am Pullover abwischen.",
+   "kniff": "Die Gläser mit einem Tropfen Spülmittel einreiben, kurz abspülen und nur trocken tupfen statt polieren – der hauchdünne Rest verhindert neuen Beschlag eine Weile. Mit Maske oder Schal: die Brille über den oberen Rand setzen.",
+   "schritte": [
+    "Einen Tropfen Spülmittel auf die nassen Gläser geben und mit den Fingern verteilen.",
+    "Kurz mit lauwarmem Wasser abspülen.",
+    "Mit einem sauberen Tuch nur abtupfen – kräftiges Polieren nimmt den Film wieder weg.",
+    "Maske: oberen Rand eng an die Nase drücken und die Brille darübersetzen, damit die Atemluft nicht nach oben steigt.",
+    "Aus der Kälte in den warmen Raum: Brille kurz abnehmen, bis sie sich angewärmt hat, oder vorher in der Innentasche wärmen."
+   ],
+   "warum": "Beschlag entsteht, wenn warme, feuchte Luft auf ein kälteres Glas trifft: Unter dem Taupunkt kondensiert der Wasserdampf zu winzigen Tröpfchen, die das Licht streuen. Tenside aus dem Spülmittel senken die Oberflächenspannung des Wassers – es bildet einen glatten, durchsichtigen Film statt vieler Tröpfchen. Antibeschlag-Mittel nutzen dasselbe Prinzip.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Hält nur einige Stunden. Spülmittel kann auf manchen Gläsern Schlieren hinterlassen; bei beschichteten Gläsern die Pflegehinweise des Optikers beachten. Taucher nutzen bei Masken auch Speichel – derselbe Effekt.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Anti-fog – Tenside gegen Beschlag",
+     "url": "https://en.wikipedia.org/wiki/Anti-fog"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Tensid-Prinzip und Schlieren-Hinweis per Wikipedia (Anti-fog) geprüft; Masken- und Aufwärm-Tipps allgemein.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-blase",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Schuh drückt, Blase droht",
+   "wenn": "ein Schuh reibt und es an der Ferse oder am Zeh brennt",
+   "ziel": "Eine Blase verhindern – oder eine vorhandene schützen.",
+   "ueblicher_weg": "Weiterlaufen, bis die Blase da ist, und sie dann aufstechen und die Haut abziehen.",
+   "kniff": "Früh handeln: Sobald eine Stelle brennt oder rot wird, Pflaster oder Tape glatt darüberkleben. Ist die Blase schon da: geschlossen lassen und ein Blasenpflaster (Hydrokolloid) darauf.",
+   "schritte": [
+    "Bei den ersten Anzeichen stehen bleiben, Socke glatt ziehen, Steinchen oder Falten entfernen.",
+    "Die rote Stelle mit Pflaster oder Tape faltenfrei abkleben – dann reibt der Schuh am Pflaster statt an der Haut.",
+    "Feuchte Socken wechseln: Nasse Haut reibt stärker.",
+    "Blase nicht aufstechen und die Haut nicht abziehen; ein Blasenpflaster schützt und polstert.",
+    "Sehr große, pralle Blase: am Rand mit einer desinfizierten Nadel anstechen, Flüssigkeit herausdrücken, die Haut als Schutz darauf lassen, keimfrei abdecken.",
+    "Zu Hause: neue Schuhe vorher auf kurzen Wegen einlaufen."
+   ],
+   "warum": "Eine Reibungsblase entsteht, wenn Scherkräfte die Hautschichten gegeneinander verschieben, bis sie sich trennen; in den Spalt läuft Gewebeflüssigkeit. Feuchte Haut ist weicher und reibt stärker. Die geschlossene Blasendecke ist der beste Schutz vor Keimen. Ein Hydrokolloid-Pflaster wirkt wie eine zweite Haut und hält die Stelle feucht, was das Heilen fördert.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Blasenpflaster (Hydrokolloid)",
+     "wo": "Drogerie, Apotheke oder Preisvergleich",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=blasenpflaster+hydrokolloid"
+    }
+   ],
+   "grenzen": "Rötung, Wärme, Eiter oder rote Streifen deuten auf eine Entzündung – dann zum Arzt. Puder hilft nur kurz und kann die Reibung später sogar erhöhen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Mit Diabetes oder Durchblutungsstörungen Blasen am Fuß immer ärztlich ansehen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Blister – Reibungsblasen, Vorbeugung",
+     "url": "https://en.wikipedia.org/wiki/Blister"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Entstehung, Blasendecke, Vorbeugung, Puder und Diabetes-Hinweis per Wikipedia (Blister) geprüft; die Nadel-Notlösung bei großen Blasen und das Hydrokolloid-Pflaster sind gängige Ratgeber-Empfehlungen ohne eigene Prüfung in dieser Runde.",
+   "beste_wahl": true
+  },
+  {
+   "id": "wt-kaelte",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Unterwegs friert man",
+   "wenn": "man draußen auskühlt und keine warme Kleidung mehr übrig ist",
+   "ziel": "Warm werden und Unterkühlung rechtzeitig erkennen.",
+   "ueblicher_weg": "Die nasse Kleidung anlassen, die Hände reiben und auf einen Schnaps hoffen.",
+   "kniff": "Trocken bleiben schlägt dick einpacken: die nasse innere Schicht ausziehen, mehrere dünne Lagen statt einer dicken, Kopf, Hals und Hände bedecken. Als Notlösung isolieren Zeitungspapier unter der Jacke oder eine Rettungsdecke um den Rumpf.",
+   "schritte": [
+    "Nasse Kleidung (Schweiß, Regen) wechseln oder wenigstens die nasse innere Lage ausziehen.",
+    "Zwiebelprinzip: mehrere dünne Schichten, zwischen denen Luft stehen bleibt.",
+    "Mütze, Schal und Handschuhe – unbedeckt kühlen Kopf und Hals schnell aus.",
+    "Notlösung: Zeitungspapier zwischen Pullover und Jacke, die Rettungsdecke aus dem Verbandkasten um den Rumpf, Windschutz suchen.",
+    "Bewegung wärmt, solange man nicht erschöpft ist; ein warmes, süßes Getränk ohne Alkohol.",
+    "Warnzeichen: starkes Zittern, dann Verwirrtheit, Zittern hört auf – 112, Person nur wenig bewegen, den Rumpf wärmen."
+   ],
+   "warum": "Wärme verliert der Körper vor allem durch Wind, Nässe und Kontakt mit kalten Flächen. Wasser leitet Wärme viel besser als Luft – nasse Kleidung kühlt deshalb schnell aus. Stillstehende Luft zwischen dünnen Lagen isoliert besser als eine dicke Schicht; Papier und Rettungsdecke halten Wind ab und schließen Luft ein.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Bei Unterkühlung (unter 35 °C) nicht reiben und nicht viel bewegen – kaltes Blut aus Armen und Beinen kann den Körperkern sonst weiter abkühlen. Warme Getränke nur, wenn die Person wach ist. Dass man die meiste Wärme über den Kopf verliert, ist übertrieben; er ist unbedeckt aber eine große Lücke. Alkohol: siehe Mythos.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Verwirrtheit oder plötzliches Aufhören des Zitterns bei Kälte ist ein Notfall: 112.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Hypothermie (Erste Hilfe bei Unterkühlung)",
+     "url": "https://de.wikipedia.org/wiki/Hypothermie"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Erste Hilfe bei Unterkühlung (wenig bewegen, nicht reiben, Rumpf wärmen, Getränke nur bei Bewusstsein, kein Alkohol) per Wikipedia geprüft; Kleidungs- und Kopf-Hinweise sind allgemeines Outdoor-Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-schnaps-mythos",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "„Ein Schnaps wärmt von innen“",
+   "wenn": "jemand bei Kälte einen Schnaps zum Aufwärmen anbietet",
+   "ziel": "Bei Kälte wirklich warm werden.",
+   "ueblicher_weg": "Bei Kälte einen Schnaps oder Glühwein „zum Aufwärmen“ trinken.",
+   "kniff": "Stimmt nicht: Alkohol erzeugt nur ein Wärmegefühl, der Körper verliert dabei schneller Wärme. Bei Kälte besser ein warmes, gesüßtes Getränk ohne Alkohol.",
+   "schritte": [
+    "Bei Kälte warmen Tee, Brühe oder Kakao trinken.",
+    "Wer friert und getrunken hat: besonders auf Warnzeichen achten und nicht allein draußen bleiben."
+   ],
+   "warum": "Alkohol weitet die Blutgefäße in der Haut. Warmes Blut strömt an die Oberfläche – das fühlt sich warm an, gibt die Wärme aber an die kalte Luft ab. Gleichzeitig dämpft Alkohol das Kältezittern und das Urteilsvermögen: Man merkt nicht, wie stark man auskühlt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Beim Glühwein kommt die Wärme vom heißen Getränk, nicht vom Alkohol.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Alkohol und Kälte zusammen erhöhen die Gefahr einer Unterkühlung, besonders nachts im Freien.",
+   "mythos": true,
+   "was_stimmt": "Alkohol erhöht den Wärmeverlust und gehört zu den häufigen Mitursachen von Unterkühlung.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Hypothermie (Erste Hilfe bei Unterkühlung)",
+     "url": "https://de.wikipedia.org/wiki/Hypothermie"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Wärmeverlust durch Alkohol per Wikipedia (Hypothermie) geprüft; Gefäßweitung und gedämpftes Zittern sind allgemeines Physiologie-Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-hitze",
+   "unterthema": "kleidung_unterwegs",
+   "titel": "Hitze unterwegs",
+   "wenn": "man in praller Sonne unterwegs ist und es kaum noch aushält",
+   "ziel": "Kühl bleiben und einen Hitzschlag rechtzeitig erkennen.",
+   "ueblicher_weg": "Weitergehen, erst trinken, wenn der Durst kommt, und Kopfschmerz ignorieren.",
+   "kniff": "Kühlen über Verdunstung: ein nasses Tuch oder eine nasse Mütze auf Nacken und Kopf, Unterarme unter kaltes Wasser, im Schatten Luft daran vorbeiziehen lassen. Regelmäßig trinken, bevor der Durst kommt. Verwirrtheit bei Hitze ist ein Notfall.",
+   "schritte": [
+    "Schatten suchen, Tempo herausnehmen, die Mittagsstunden meiden.",
+    "Tuch oder Mütze nass machen und auf Nacken und Kopf legen; Handgelenke und Unterarme unter kaltes Wasser halten.",
+    "Regelmäßig kleine Mengen Wasser trinken; bei viel Schwitzen auch etwas Salziges essen.",
+    "Helle, lockere Kleidung und eine Kopfbedeckung.",
+    "Kinder und Tiere nie im geparkten Auto lassen, auch nicht kurz.",
+    "Warnzeichen Hitzschlag: Verwirrtheit, Benommenheit, Krampfanfall, Bewusstlosigkeit – 112, in den Schatten bringen und sofort kühlen (nasse Tücher, Kühlakkus an Hals, Achseln und Leisten)."
+   ],
+   "warum": "Wasser braucht zum Verdunsten viel Wärme und nimmt sie der Haut ab – so kühlt auch Schweiß. Ein nasses Tuch verdunstet mehr Wasser, als die Haut allein schwitzen kann. An Hals und Unterarmen fließt viel Blut dicht unter der Haut, dort wirkt Kühlung besonders. Beim Hitzschlag steigt die Körperkerntemperatur über 40 °C, das Gehirn wird gestört, und schnelles Kühlen entscheidet.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Bei sehr feuchter Luft verdunstet wenig – nasse Tücher wirken dann schwächer. Beim Hitzschlag wird nur bis etwa 38–39 °C gekühlt; ist eine Wiederbelebung nötig, geht sie vor. Ältere Menschen spüren Durst schwächer.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Verwirrtheit, Bewusstlosigkeit oder Krampf bei Hitze: 112 und sofort kühlen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Hitzschlag bei Menschen",
+     "url": "https://de.wikipedia.org/wiki/Hitzschlag_bei_Menschen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Hitzschlag-Zeichen, Kühlstellen, Kühlziel und Vorrang der Wiederbelebung per Wikipedia geprüft; Verdunstungs- und Trink-Tipps sind allgemeines Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-kette-ab",
+   "unterthema": "fahrrad",
+   "titel": "Fahrradkette abgesprungen",
+   "wenn": "die Kette beim Schalten oder über eine Kante abspringt",
+   "ziel": "Die Kette in einer Minute wieder auflegen, ohne schwarze Hände.",
+   "ueblicher_weg": "Mit den Fingern an der Kette zerren und die Kurbel vorwärts treten.",
+   "kniff": "Bei Kettenschaltung: die Kette oben auf ein paar Zähne des vorderen Kettenblatts legen und die Kurbel langsam rückwärts drehen – die Kette läuft von selbst wieder auf. Für saubere Finger ein Blatt, ein Taschentuch oder einen Einweghandschuh nehmen.",
+   "schritte": [
+    "Absteigen, das Rad anlehnen oder auf Sattel und Lenker stellen.",
+    "Sprang die Kette vorn ab: sie mit Stöckchen, Taschentuch oder Handschuh oben auf die Zähne des kleinsten Kettenblatts legen.",
+    "Kurbel langsam rückwärts drehen; die Kette zieht sich von allein aufs Blatt.",
+    "Sprang sie hinten ab: das Schaltwerk mit der Hand nach vorn drücken, damit die Kette locker wird, und sie aufs Ritzel legen.",
+    "In einen mittleren Gang schalten und eine kurze Probefahrt machen.",
+    "Rad mit Nabenschaltung: springt die Kette oft ab, ist sie zu locker – das Hinterrad nachspannen (lassen)."
+   ],
+   "warum": "Das Schaltwerk hält die Kette mit einer Feder auf Spannung. Liegen ein paar Glieder auf den Zähnen, greift beim Drehen jeder Zahn das nächste Glied und zieht die Kette Stück für Stück aufs Blatt. Rückwärts drehen geht dank Freilauf, ohne dass sich das Hinterrad mitdreht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Springt die Kette immer wieder ab, ist die Schaltung verstellt, die Kette gelängt oder ein Zahn verbogen – das gehört in die Werkstatt. Klemmt die Kette zwischen Rahmen und Kettenblatt, nicht mit Gewalt drehen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Werkstattwissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-platten",
+   "unterthema": "fahrrad",
+   "titel": "Platten unterwegs",
+   "wenn": "der Reifen plötzlich weich ist",
+   "ziel": "Den Schlauch unterwegs flicken und den nächsten Platten vermeiden.",
+   "ueblicher_weg": "Aufpumpen und weiterfahren, bis er wieder platt ist – oder auf der Felge nach Hause rollen.",
+   "kniff": "Erst das Ventil prüfen, dann das Loch suchen: den Schlauch etwas aufpumpen und das Zischen mit Ohr oder Lippe suchen oder ihn durch eine Pfütze ziehen und auf Bläschen achten. Vor dem Einbau innen im Mantel nach dem Splitter tasten – sonst ist der nächste Platten sicher.",
+   "schritte": [
+    "Ventil prüfen: Beim Blitzventil die Überwurfmutter festdrehen und das Ventilgummi bzw. den Einsatz ansehen – manchmal liegt es nur daran.",
+    "Reifen mit Reifenhebern (zur Not mit einem stabilen Löffelstiel) von der Felge heben; keine Schraubendreher, die schneiden den Schlauch.",
+    "Hinterrad mit Nabenschaltung: Oft reicht es, den Schlauch nur an der kaputten Stelle herauszuziehen, ohne das Rad auszubauen.",
+    "Loch finden: Schlauch etwas aufpumpen, Zischen hören, an der Lippe spüren oder durch Wasser ziehen.",
+    "Stelle anrauen, Lösung dünn auftragen, warten, bis sie matt ist (einige Minuten), Flicken fest andrücken.",
+    "Vor dem Einbau mit der Hand vorsichtig innen am Mantel entlangtasten und Splitter, Dorn oder Glas entfernen.",
+    "Ohne Flickzeug: Rad schieben, nicht auf der platten Felge fahren."
+   ],
+   "warum": "Die Lösung im Flickzeug löst die Gummioberflächen von Schlauch und Flicken leicht an; ist das Lösungsmittel verdunstet, verbinden sie sich beim Andrücken fest. Zu früh angedrückt, bleibt Lösungsmittel eingeschlossen und der Flicken hält nicht. Wer den Fremdkörper im Mantel nicht findet, sticht den frisch geflickten Schlauch sofort wieder an.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Flickzeug und zwei Reifenheber",
+     "wo": "Fahrradladen oder Preisvergleich",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=fahrrad+flickzeug+reifenheber"
+    }
+   ],
+   "grenzen": "Merkpunkt: Ventil und Reifenaufdruck auf eine Linie setzen, dann findet man im Mantel die Stelle zum Loch leichter. Risse am Ventilfuß lassen sich nicht flicken – dann ein neuer Schlauch. Pannenspray ist nur eine Notlösung.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Werkstattwissen; in dieser Runde ohne eigene Quellenprüfung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "wt-stich",
+   "unterthema": "erste_hilfe",
+   "titel": "Wespen- oder Bienenstich",
+   "wenn": "eine Wespe oder Biene gestochen hat",
+   "ziel": "Schmerz und Schwellung klein halten und eine Allergie rechtzeitig erkennen.",
+   "ueblicher_weg": "Lange überlegen, wie man den Stachel „richtig“ herauskratzt, statt ihn sofort zu entfernen.",
+   "kniff": "Einen steckenden Stachel (bleibt meist nur bei Bienen) so schnell wie möglich entfernen – wie, ist fast egal: abkratzen oder mit den Fingern greifen. Danach kühlen. Stich in Mund oder Hals, Atemnot oder Ausschlag am ganzen Körper: sofort 112.",
+   "schritte": [
+    "Steckt ein Stachel: sofort mit Fingernagel, Karte oder Fingern heraus – jede Sekunde zählt mehr als die Technik.",
+    "Kühlen: Kühlakku oder Eiswürfel in ein Tuch gewickelt, kaltes Wasser.",
+    "Juckreiz: weiter kühlen; in der Apotheke gibt es Gels gegen Juckreiz.",
+    "Stich in Mund oder Rachen: 112 anrufen, bis Hilfe kommt Eis lutschen oder kaltes Wasser in kleinen Schlucken, den Hals außen kühlen.",
+    "Auf Allergiezeichen achten, meist in der ersten Stunde: Ausschlag oder Quaddeln fern vom Stich, Schwellung im Gesicht, Atemnot, Übelkeit, Schwindel – sofort 112. Wer ein Notfallset hat, benutzt es."
+   ],
+   "warum": "Der Bienenstachel hat Widerhaken und reißt mit der Giftblase ab; die Blase pumpt weiter Gift in die Haut. Ein Versuch zeigte: Die Giftmenge hängt nicht davon ab, ob man den Stachel abkratzt oder greift, sondern nur davon, wie lange er steckt. Kälte verengt die Gefäße und bremst Schwellung und Schmerz. Etwa 2 von 100 Menschen reagieren überempfindlich; eine schwere allergische Reaktion kann lebensbedrohlich sein.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Geräte, die die Stichstelle kurz auf 50–60 °C erwärmen, sollen gegen Juckreiz helfen; die Studie dazu hatte keine Vergleichsgruppe, die Wirkung ist also nicht sicher belegt – und bei Kindern droht Verbrennung. Wespen lassen den Stachel meist nicht stecken und können mehrmals stechen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Stich in Mund oder Rachen oder Allergiezeichen: sofort 112.",
+   "mythos": true,
+   "was_stimmt": "Der verbreitete Rat, den Stachel nie mit den Fingern zu greifen, weil man so mehr Gift hineindrückt, ist nicht belegt – entscheidend ist die Schnelligkeit.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Bee sting – Stachel entfernen, Studie Visscher u. a. 1996",
+     "url": "https://en.wikipedia.org/wiki/Bee_sting"
+    },
+    {
+     "titel": "Wikipedia: Insektenstich (Behandlung, Allergiezeichen)",
+     "url": "https://de.wikipedia.org/wiki/Insektenstich"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Stachel-Versuch (Visscher u. a. 1996), Kühlen, Anteil Überempfindlicher, Allergiezeichen und die Wärme-Studie per Wikipedia geprüft; „Eis lutschen“ bei Stichen im Mund ist eine verbreitete Erste-Hilfe-Empfehlung ohne eigene Prüfung in dieser Runde.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-verbrennung",
+   "unterthema": "erste_hilfe",
+   "titel": "Kleine Verbrennung",
+   "wenn": "man sich am Herd, Bügeleisen oder heißen Wasser verbrannt hat",
+   "ziel": "Schmerz lindern, Schaden begrenzen und wissen, wann es zum Arzt geht.",
+   "ueblicher_weg": "Eiswürfel drauf oder eiskaltes Wasser, danach eine Salbe oder ein Hausmittel.",
+   "kniff": "Sofort mit lauwarmem – nicht eiskaltem – Leitungswasser kühlen, bis der Schmerz nachlässt, dann locker und keimfrei abdecken. Kein Eis, keine Hausmittel, Blasen geschlossen lassen.",
+   "schritte": [
+    "Hitzequelle weg. Mit heißer Flüssigkeit getränkte Kleidung vorsichtig ausziehen; was an der Haut klebt, daran lassen.",
+    "Ringe und Uhren abnehmen, bevor die Stelle anschwillt.",
+    "Eine kleine Fläche (etwa handtellergroß) unter lauwarmes fließendes Wasser halten, bis der Schmerz deutlich nachlässt.",
+    "Locker mit einer sterilen Kompresse oder einem sauberen, fusselfreien Tuch abdecken.",
+    "Zum Arzt: bei Blasen größer als eine Münze, an Gesicht, Händen, Gelenken oder Genitalien, bei Kindern und älteren Menschen, oder wenn die Haut weiß, ledrig oder gefühllos ist.",
+    "Große Verbrennung (mehr als etwa zwei DIN-A4-Seiten) oder Stromunfall: 112, nicht großflächig kühlen, Person zudecken."
+   ],
+   "warum": "Nach dem Kontakt steckt die Hitze noch im Gewebe und schädigt weiter. Lauwarmes Wasser führt sie ab und lindert den Schmerz. Eis und eiskaltes Wasser verengen die Gefäße so stark, dass zusätzlich Kälteschäden entstehen können. Großflächiges Kühlen kühlt den ganzen Körper aus – bei großen Brandwunden ist Unterkühlung eine echte Gefahr. Die Blasendecke schützt vor Keimen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Wie lange man kühlen soll, wird unterschiedlich empfohlen: von etwa 2 Minuten für kleine Flächen bis zu 10–20 Minuten (Großbritannien) oder 5–15 Minuten (USA). Faustregel: kleine Fläche, bis der Schmerz nachlässt. Bei Kindern nur die betroffene Stelle und nicht zu lange.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Großflächig, im Gesicht oder an den Atemwegen, durch Strom oder Chemikalien: 112.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Verbrennung (Medizin) – Erste Hilfe",
+     "url": "https://de.wikipedia.org/wiki/Verbrennung_(Medizin)"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Kühlen mit lauwarmem Wasser, Dauer-Empfehlungen, kein Eis, keine Hausmittel, Unterkühlung ab etwa zwei DIN-A4-Seiten und Zudecken per Wikipedia geprüft. Die Arzt-Liste (Gesicht, Hände, Gelenke, Kinder) ist übliche Erste-Hilfe-Lehre ohne eigene Prüfung in dieser Runde.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-butter-mythos",
+   "unterthema": "erste_hilfe",
+   "titel": "„Butter, Mehl oder Zahnpasta auf die Brandwunde“",
+   "wenn": "jemand ein Hausmittel auf eine Verbrennung schmieren will",
+   "ziel": "Eine Brandwunde nicht zusätzlich verschlimmern.",
+   "ueblicher_weg": "Butter, Öl, Mehl, Zahnpasta oder Quark auf die verbrannte Haut geben.",
+   "kniff": "Stimmt nicht: Hausmittel gehören nicht auf eine Verbrennung. Nur lauwarmes Wasser zum Kühlen, dann locker abdecken.",
+   "schritte": [
+    "Hausmittel weglassen, kühlen und abdecken (siehe Kniff davor).",
+    "Salben und Gels nur nach ärztlichem Rat."
+   ],
+   "warum": "Fett hält die Wärme in der Haut, statt sie abzuführen. Mehl, Zahnpasta und Ähnliches verkleben die Wunde, bringen Keime hinein und müssen später mühsam und schmerzhaft entfernt werden; außerdem lässt sich die Tiefe der Verbrennung dann schlechter beurteilen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch „kühlende“ Hausmittel aus dem Kühlschrank sind nicht keimfrei.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Auf Brandwunden gehören weder Öl noch Mehl noch andere Hausmittel; Gels und Salben tragen nur Ärzte auf.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Verbrennung (Medizin) – Erste Hilfe",
+     "url": "https://de.wikipedia.org/wiki/Verbrennung_(Medizin)"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Verbot der Hausmittel per Wikipedia geprüft; die Begründungen (Wärmestau, Keime, Beurteilung) sind allgemeines Erste-Hilfe-Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-schnitt",
+   "unterthema": "erste_hilfe",
+   "titel": "Kleiner Schnitt in den Finger",
+   "wenn": "man sich beim Schneiden in den Finger geschnitten hat",
+   "ziel": "Die Blutung stillen und erkennen, wann die Wunde zum Arzt muss.",
+   "ueblicher_weg": "Ständig nachsehen, ob es noch blutet, und ein Hausmittel daraufgeben.",
+   "kniff": "Druck stillt Blut: ein sauberes Tuch oder eine Kompresse fest auf die Wunde drücken, die Hand über Herzhöhe halten und einige Minuten nicht nachsehen. Dann ein Pflaster. Klaffende, tiefe oder verschmutzte Wunden zum Arzt.",
+   "schritte": [
+    "Hilft man jemand anderem: wenn möglich Einmalhandschuhe aus dem Verbandkasten.",
+    "Kompresse, sauberes Taschentuch oder Geschirrtuch fest auf die Wunde drücken, 5–10 Minuten, ohne zwischendurch nachzusehen.",
+    "Die Hand hochhalten, über Herzhöhe.",
+    "Steht die Blutung: Pflaster oder Wundschnellverband; keine Hausmittel, kein Puder, keine Watte direkt auf die Wunde.",
+    "Zum Arzt: wenn die Wunde klafft oder tief ist, in Gesicht oder Gelenk liegt, Gefühl oder Beweglichkeit im Finger fehlt, Erde oder Straßenschmutz in der Wunde ist, ein Biss die Ursache war oder es nicht aufhört zu bluten.",
+    "Tetanus: Ist die letzte Impfung lange her oder unbekannt, bald beim Arzt nachfragen – bei verschmutzten Wunden innerhalb weniger Stunden.",
+    "Spritzt das Blut oder hört es trotz Druck nicht auf: 112 und weiter fest drücken."
+   ],
+   "warum": "Druck presst die Wundränder und die verletzten Gefäße zusammen; das Blut steht still und kann gerinnen. Jedes Nachsehen reißt das frische Gerinnsel wieder auf. Hochhalten senkt den Druck im verletzten Körperteil. Klaffende Wunden heilen besser und mit kleinerer Narbe, wenn sie früh genäht oder geklebt werden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Ob man kleine Wunden mit Leitungswasser ausspülen sollte, sehen Fachleute unterschiedlich; für die Wundreinigung gibt es Spüllösungen aus der Apotheke. Steckt ein Fremdkörper tief in der Wunde, nicht herausziehen. Wer blutverdünnende Medikamente nimmt, blutet länger.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Spritzende oder nicht stillbare Blutung: fest drücken und 112.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Wunde (Versorgung, Tetanus)",
+     "url": "https://de.wikipedia.org/wiki/Wunde"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Fremdkörper, Tetanus-Prüfung (innerhalb von 6–12 Stunden) und Wundspülung per Wikipedia (Wunde) geprüft; Druck, Hochhalten und die Arzt-Liste sind übliche Erste-Hilfe-Lehre ohne eigene Prüfung in dieser Runde.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-nasenbluten",
+   "unterthema": "erste_hilfe",
+   "titel": "Nasenbluten: Kopf nach vorn",
+   "wenn": "die Nase plötzlich blutet",
+   "ziel": "Nasenbluten schnell und ohne Übelkeit stoppen.",
+   "ueblicher_weg": "Den Kopf in den Nacken legen und ein Taschentuch in die Nase stopfen.",
+   "kniff": "Aufrecht hinsetzen, den Kopf leicht nach vorn beugen und die weichen Nasenflügel mindestens 5–10 Minuten fest zusammendrücken. Nicht den Kopf in den Nacken legen.",
+   "schritte": [
+    "Hinsetzen, Oberkörper und Kopf leicht nach vorn.",
+    "Mit Daumen und Zeigefinger den weichen unteren Teil der Nase (nicht den Knochen) zusammendrücken und durch den Mund atmen.",
+    "Mindestens 5–10 Minuten drücken, ohne zwischendurch loszulassen; Blut in den Mund ausspucken, nicht schlucken.",
+    "Ein kühles Tuch in den Nacken oder auf die Nase kann angenehm sein – ob es die Blutung verkürzt, ist umstritten.",
+    "Danach einige Stunden nicht schnäuzen und nicht schwer heben.",
+    "Zum Arzt oder 112: wenn es nach 20–30 Minuten Drücken nicht aufhört, nach einem Schlag oder Sturz auf den Kopf, bei sehr starker Blutung oder Schwindel, oder bei Einnahme blutverdünnender Medikamente."
+   ],
+   "warum": "Die meisten Nasenblutungen kommen aus einem feinen Gefäßgeflecht vorn an der Nasenscheidewand – genau dort, wo die weichen Nasenflügel aufliegen. Drücken presst dieses Geflecht zusammen. Mit dem Kopf im Nacken läuft das Blut in den Rachen: Man schluckt es, was Übelkeit und Erbrechen auslösen kann, und es kann in die Atemwege geraten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Häufiges Nasenbluten ohne erkennbaren Grund sollte ärztlich abgeklärt werden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Der Kopf gehört nach vorn, nicht in den Nacken – sonst läuft das Blut in den Rachen.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Nosebleed – Erste Hilfe",
+     "url": "https://en.wikipedia.org/wiki/Nosebleed"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Kopfhaltung, Drückstelle, Drückdauer (5 bis 30 Minuten), umstrittene Kälte und Arzt-Kriterien per Wikipedia (Nosebleed) geprüft; Herkunft aus dem vorderen Gefäßgeflecht und die Nach-Tipps sind allgemeines Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-reglos",
+   "unterthema": "erste_hilfe",
+   "titel": "Jemand bricht zusammen und reagiert nicht",
+   "wenn": "ein Mensch zusammenbricht und nicht mehr reagiert",
+   "ziel": "In den ersten Minuten das Richtige tun, bis der Rettungsdienst da ist.",
+   "ueblicher_weg": "Aus Angst, etwas falsch zu machen, abwarten und nichts tun.",
+   "kniff": "Prüfen – Rufen – Drücken: ansprechen und an den Schultern rütteln. Keine Reaktion: 112 (Lautsprecher an). Atmet die Person nicht normal: in der Mitte der Brust 5–6 cm tief und 100- bis 120-mal pro Minute drücken, bis Hilfe übernimmt. Ist ein Defibrillator (AED) in der Nähe: holen lassen und den Ansagen folgen.",
+   "schritte": [
+    "Eigene Sicherheit zuerst: Straßenverkehr, Strom, Feuer.",
+    "Laut ansprechen und an den Schultern rütteln.",
+    "Keine Reaktion: laut um Hilfe rufen, 112 wählen, Handy auf Lautsprecher – die Leitstelle hilft am Telefon weiter.",
+    "Kopf leicht nach hinten neigen und höchstens 10 Sekunden schauen, hören, fühlen: Atmet die Person normal? Schnappatmung zählt nicht als normale Atmung.",
+    "Atmet sie normal: in die stabile Seitenlage bringen und die Atmung immer wieder prüfen.",
+    "Atmet sie nicht normal: Handballen auf die Mitte der Brust, Arme gestreckt, 5–6 cm tief, 100- bis 120-mal pro Minute, nach jedem Drücken ganz entlasten.",
+    "Beatmen (30-mal drücken, 2-mal beatmen) nur, wer es gelernt hat und sich traut – Drücken allein ist viel besser als nichts.",
+    "Jemanden den nächsten Defibrillator holen lassen, einschalten, den Sprachansagen folgen; nicht aufhören zu drücken, bis der Rettungsdienst übernimmt."
+   ],
+   "warum": "Bei einem Herzstillstand bekommt das Gehirn keinen Sauerstoff mehr; schon nach wenigen Minuten entstehen bleibende Schäden. Das Drücken presst das Herz zwischen Brustbein und Wirbelsäule zusammen und hält einen Notkreislauf aufrecht. Der Defibrillator prüft den Herzrhythmus selbst und gibt nur einen Schock, wenn dieser helfen kann; er lässt sich ohne Vorwissen bedienen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Der größte Fehler ist, nichts zu tun. Rippen können beim Drücken brechen – das nimmt man in Kauf. Bei Kindern und Säuglingen gelten andere Techniken; ein Erste-Hilfe-Kurs übt alles praktisch.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Erst auf die eigene Sicherheit achten (Verkehr, Strom, Feuer), dann helfen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Herz-Lungen-Wiederbelebung (Laien: Prüfen – Rufen – Drücken)",
+     "url": "https://de.wikipedia.org/wiki/Herz-Lungen-Wiederbelebung"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prüfen – Rufen – Drücken, Drucktiefe, Takt, 30:2, Atmungsprüfung (höchstens 10 Sekunden, Schnappatmung) und Defibrillator per Wikipedia geprüft; stabile Seitenlage und Kurs-Hinweis sind allgemeine Erste-Hilfe-Lehre.",
+   "beste_wahl": true
+  },
+  {
+   "id": "wt-112",
+   "unterthema": "notruf",
+   "titel": "Notruf 112: richtig melden",
+   "wenn": "es brennt, ein Unfall passiert ist oder Lebensgefahr besteht",
+   "ziel": "Hilfe so schnell wie möglich an den richtigen Ort bringen.",
+   "ueblicher_weg": "Aufgeregt alles auf einmal erzählen – und auflegen, bevor die Leitstelle fertig ist.",
+   "kniff": "112 ist kostenlos, von jedem Telefon und in der ganzen EU erreichbar – für Feuer, Unfall und Lebensgefahr. Zuerst sagen, wo man ist, dann was passiert ist, und erst auflegen, wenn die Leitstelle es sagt.",
+   "schritte": [
+    "112 wählen (Polizei: 110). Bei gesperrtem Handy über „Notruf“ auf dem Sperrbildschirm.",
+    "Wo ist es? Adresse, Stockwerk; draußen markante Punkte, Kilometerschild an der Straße oder Koordinaten aus der Karten-App.",
+    "Was ist passiert? Wie viele Verletzte oder Betroffene? Welche Verletzungen?",
+    "Auf Rückfragen warten und den Anweisungen folgen; die Leitstelle begleitet auch eine Wiederbelebung am Telefon.",
+    "Wenn möglich jemanden zur Straße schicken, der den Rettungsdienst einweist; nachts Licht an.",
+    "Vorher einrichten: im Handy den Notfallpass bzw. die medizinischen Angaben ausfüllen – Rettungskräfte können sie auf dem Sperrbildschirm sehen."
+   ],
+   "warum": "Die Leitstelle schickt los, sobald der Ort klar ist; alles Weitere fragt sie gezielt nach – deshalb steht „Wo“ an erster Stelle. Handys übermitteln beim Notruf oft automatisch einen Standort (ein Teil der Leitstellen nutzt dafür seit 2019 ein genaueres Verfahren), aber nicht überall und nicht immer genau. Die eigene Ortsangabe bleibt wichtig.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Ohne SIM-Karte geht der Notruf in Deutschland nicht (siehe Mythos). 112 nicht für Fragen ohne Notfall – dafür 116 117 (Ärzte) oder 110 (Polizei). Wer nicht sprechen oder hören kann: Notruf-App nora oder Notruf-Fax der Leitstelle.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Notruf (Deutschland – Kosten, SIM-Pflicht seit 2009, fremde Netze, Standort, W-Fragen)",
+     "url": "https://de.wikipedia.org/wiki/Notruf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Kostenfreiheit, W-Fragen, Standortübermittlung (Pflicht seit 2012, AML seit Oktober 2019 bei einem Teil der Leitstellen), Fax und nora per Wikipedia (Notruf) geprüft; der Notfallpass auf dem Sperrbildschirm ist allgemeines Handy-Wissen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "wt-ohne-sim-mythos",
+   "unterthema": "notruf",
+   "titel": "„Den Notruf kann man auch ohne SIM-Karte wählen“",
+   "wenn": "man ein altes Handy ohne SIM-Karte als Notfall-Handy aufheben will",
+   "ziel": "Wissen, ob ein Handy im Notfall wirklich funktioniert.",
+   "ueblicher_weg": "Ein ausrangiertes Handy ohne SIM-Karte ins Handschuhfach legen, „für den Notruf reicht das“.",
+   "kniff": "In Deutschland nicht mehr: Seit 2009 braucht ein Handy für den Notruf eine SIM-Karte. Das eigene Netz muss aber nicht da sein – das Handy nutzt für den Notruf jedes erreichbare Netz.",
+   "schritte": [
+    "Notfall-Handy nur mit gültiger SIM-Karte aufheben (z. B. Prepaid ohne Grundgebühr, siehe Kapitel Handy) und regelmäßig laden.",
+    "Den Notruf auch bei gesperrtem Bildschirm über „Notruf“ wählen."
+   ],
+   "warum": "Bis 2009 waren Notrufe ohne SIM-Karte in Deutschland möglich. Weil zeitweise bis zu 80 % dieser Anrufe Missbrauch waren und sich die Anrufer nicht ermitteln ließen, wurde das abgeschafft. In manchen anderen Ländern geht es weiterhin.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Ob ein Notruf ohne SIM-Karte im Ausland klappt, hängt vom Land ab – nicht darauf verlassen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "In Deutschland braucht der Handy-Notruf eine SIM-Karte; ein fremdes Netz genügt dafür.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Notruf (Deutschland – Kosten, SIM-Pflicht seit 2009, fremde Netze, Standort, W-Fragen)",
+     "url": "https://de.wikipedia.org/wiki/Notruf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Notrufverordnung 2009, Missbrauchsanteil und Notruf über fremde Netze per Wikipedia geprüft; die Lage in anderen Ländern ist allgemein beschrieben.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-116117",
+   "unterthema": "notruf",
+   "titel": "Krank am Wochenende oder nachts: 116 117",
+   "wenn": "man nachts, am Wochenende oder an Feiertagen ärztliche Hilfe braucht, es aber nicht lebensbedrohlich ist",
+   "ziel": "Schnell die passende ärztliche Hilfe finden, ohne die Notaufnahme zu belasten.",
+   "ueblicher_weg": "Mit Fieber oder Rückenschmerzen in die Notaufnahme fahren oder 112 rufen.",
+   "kniff": "Für dringende, aber nicht lebensbedrohliche Beschwerden außerhalb der Sprechzeiten den ärztlichen Bereitschaftsdienst unter 116 117 anrufen – bundesweit, ohne Vorwahl, kostenlos. Er nennt die nächste Bereitschaftspraxis oder schickt, wenn nötig, eine Ärztin oder einen Arzt nach Hause.",
+   "schritte": [
+    "Erst fragen: Ist es lebensbedrohlich (Brustschmerz, Atemnot, Lähmung, Bewusstlosigkeit, starke Blutung)? Dann 112, nicht 116 117.",
+    "Sonst 116 117 wählen – ohne Vorwahl, aus Festnetz und Handy.",
+    "Beschwerden, Medikamentenliste und Versichertenkarte bereithalten.",
+    "Wer gehen kann, wird meist in eine Bereitschaftspraxis geschickt, oft an einem Krankenhaus, ohne Termin.",
+    "Notdienst-Apotheke: Aushang an jeder Apotheke."
+   ],
+   "warum": "Notaufnahme und Rettungsdienst sind für Lebensgefahr da; der Bereitschaftsdienst der niedergelassenen Ärzte deckt die Zeiten ab, in denen Praxen zu haben. So bekommt man schneller die passende Hilfe, und die Notaufnahme bleibt für schwere Fälle frei.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Hausbesuche gibt es nur, wenn sie medizinisch nötig sind; Wartezeiten von ein bis drei Stunden sind üblich.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Ärztlicher Bereitschaftsdienst (116 117)",
+     "url": "https://de.wikipedia.org/wiki/%C3%84rztlicher_Bereitschaftsdienst"
+    },
+    {
+     "titel": "116117 – Patientenservice (offizielle Seite)",
+     "url": "https://www.116117.de/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Nummer (bundesweit seit 2012, kostenlos), Zuständigkeit, Hausbesuche und Bereitschaftspraxen per Wikipedia geprüft; die offizielle Seite war von hier aus nicht erreichbar und ist nur verlinkt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-giftnotruf",
+   "unterthema": "notruf",
+   "titel": "Verdacht auf Vergiftung: Giftnotruf",
+   "wenn": "ein Kind Putzmittel, Tabletten, eine Pflanze oder Pilze erwischt hat",
+   "ziel": "Schnell erfahren, ob es gefährlich ist und was zu tun ist.",
+   "ueblicher_weg": "Selbst im Internet suchen, Milch geben oder Erbrechen auslösen.",
+   "kniff": "Ruhig bleiben, Reste aus dem Mund entfernen, Verpackung oder Pflanzenrest sichern und den Giftnotruf des eigenen Bundeslandes anrufen. Bewusstlos, Atemnot oder Krampf: sofort 112.",
+   "schritte": [
+    "Bewusstlos, Atemnot oder Krampfanfall: 112.",
+    "Sonst Reste aus dem Mund wischen und den Mund ausspülen lassen; nichts zum Erbrechen geben oder auslösen.",
+    "Verpackung, Flasche, Pflanzen- oder Pilzrest aufheben – das Etikett verrät die Inhaltsstoffe.",
+    "Giftnotruf anrufen (Liste der Nummern) und sagen: wer (Alter, Gewicht), was, wie viel, wann, welche Beschwerden.",
+    "Den Anweisungen folgen – oft reicht es, zu Hause zu beobachten.",
+    "Vorbeugen: Putzmittel und Medikamente hoch und verschlossen lagern, nie in Getränkeflaschen umfüllen."
+   ],
+   "warum": "Ob ein Stoff in einer Menge harmlos ist, kann nur jemand mit Fachwissen und Datenbank beurteilen; die Giftinformationszentren sind rund um die Uhr besetzt. Erbrechen auszulösen ist gefährlich: Erbrochenes kann in die Lunge geraten, und ätzende Stoffe verletzen die Speiseröhre ein zweites Mal.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine bundesweit einheitliche Giftnotruf-Nummer; zuständig ist das Zentrum des eigenen Bundeslandes. Österreich: 01 406 43 43, Schweiz: 145.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kein Erbrechen auslösen, keine Milch, kein Salzwasser – erst den Giftnotruf fragen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Giftinformationszentrum (Zentren und Zuständigkeit)",
+     "url": "https://de.wikipedia.org/wiki/Giftinformationszentrum"
+    },
+    {
+     "titel": "Wikipedia: Vergiftung (Erbrechen auslösen ist riskant)",
+     "url": "https://de.wikipedia.org/wiki/Vergiftung"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zentren, Zuständigkeit nach Ländern, keine bundesweite Nummer, AT/CH-Nummern und die Gefahr des Erbrechens per Wikipedia geprüft. ACHTUNG: Die deutschen Telefonnummern in „nummern“ stammen aus eigener Kenntnis und sind in dieser Runde nicht gegengeprüft (die Listen von Fachgesellschaft und Bundesamt waren nicht erreichbar) – vor Veröffentlichung prüfen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-gift-mythen",
+   "unterthema": "notruf",
+   "titel": "„Bei Vergiftung Milch trinken oder erbrechen“",
+   "wenn": "jemand rät, nach dem Verschlucken Milch zu geben oder den Finger in den Hals zu stecken",
+   "ziel": "Bei einer Vergiftung nichts schlimmer machen.",
+   "ueblicher_weg": "Milch zu trinken geben, Salzwasser einflößen oder Erbrechen auslösen.",
+   "kniff": "Stimmt nicht: weder Milch noch Salzwasser noch Finger in den Hals. Erst den Giftnotruf fragen – er sagt, ob und was getrunken werden soll.",
+   "schritte": [
+    "Nichts eingeben, bevor der Giftnotruf es rät; höchstens den Mund ausspülen.",
+    "Einer bewusstlosen Person nie etwas einflößen."
+   ],
+   "warum": "Milch ist kein Gegengift; bei manchen fettlöslichen Stoffen kann sie die Aufnahme ins Blut sogar fördern. Salzwasser zum Erbrechen kann selbst eine gefährliche Salzvergiftung auslösen, besonders bei Kindern. Erbrechen bringt ätzende Stoffe ein zweites Mal durch die Speiseröhre und kann in die Lunge führen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "In Einzelfällen empfiehlt der Giftnotruf, etwas Wasser oder Tee zu trinken – das entscheidet er je nach Stoff.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kein Salzwasser zum Erbrechen – für Kinder lebensgefährlich.",
+   "mythos": true,
+   "was_stimmt": "Milch ist kein Gegengift, und Erbrechen auszulösen ist ohne ärztlichen Rat gefährlich.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Vergiftung (Erbrechen auslösen ist riskant)",
+     "url": "https://de.wikipedia.org/wiki/Vergiftung"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Gefahr des Erbrechens (Lunge, Ätzstoffe) ist per Wikipedia geprüft; Milch- und Salzwasser-Warnung entsprechen den Hinweisen der Giftinformationszentren, deren Seiten von hier aus nicht erreichbar waren.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-nora",
+   "unterthema": "notruf",
+   "titel": "Notruf ohne Sprechen: die App nora",
+   "wenn": "man im Notfall nicht sprechen oder nicht hören kann – oder Sprechen gefährlich wäre",
+   "ziel": "Polizei, Feuerwehr oder Rettungsdienst auch ohne Telefongespräch erreichen.",
+   "ueblicher_weg": "Erst im Notfall eine App suchen und installieren.",
+   "kniff": "nora ist die offizielle, kostenlose Notruf-App der Bundesländer: Notfallart antippen, einige Fragen per Tippen beantworten, der Standort geht mit, danach chattet man mit der Leitstelle. Es gibt einen stillen Notruf. Wichtig: vorher installieren und registrieren – im Notfall dauert das zu lange.",
+   "schritte": [
+    "Im App-Store nach „nora Notruf“ suchen und installieren.",
+    "Registrieren: Name und Handynummer; gegen Missbrauch gibt es eine Bestätigung per SMS-Code und eine Identitätsprüfung.",
+    "Den Übungsmodus ausprobieren, damit man im Ernstfall weiß, wohin man tippt.",
+    "Standortzugriff erlauben.",
+    "Im Notfall: App öffnen, Art des Notfalls wählen, Fragen beantworten, im Chat bleiben."
+   ],
+   "warum": "Viele Menschen können nicht telefonieren – weil sie gehörlos sind, nicht sprechen können oder weil Sprechen sie in Gefahr bringen würde. Die App ersetzt das Gespräch durch wenige Fragen zum Antippen und einen Chat und schickt den Standort an die zuständige Leitstelle.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Die App ergänzt 110 und 112, sie ersetzt sie nicht – wer telefonieren kann, ruft an. Ohne mobiles Internet funktioniert sie nicht. Ein Fehlalarm ohne Notfall ist so strafbar wie beim Telefon.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: nora (Notruf-App der Bundesländer)",
+     "url": "https://de.wikipedia.org/wiki/Nora_(App)"
+    },
+    {
+     "titel": "Wikipedia: Notruf (Deutschland – Kosten, SIM-Pflicht seit 2009, fremde Netze, Standort, W-Fragen)",
+     "url": "https://de.wikipedia.org/wiki/Notruf"
+    },
+    {
+     "titel": "nora – offizielle Seite der Notruf-App",
+     "url": "https://www.nora-notruf.de/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Herausgeber (Bundesländer), Start 2021, kostenlos, Chat, stiller Notruf, Übungsmodus und Registrierung mit SMS-Code und Identitätsprüfung per Wikipedia geprüft; die offizielle Seite war von hier aus nicht erreichbar und ist nur verlinkt. Dass die App mobiles Internet braucht, ist allgemeines Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "wt-telefonseelsorge",
+   "unterthema": "notruf",
+   "titel": "Wenn alles zu viel wird: Telefonseelsorge",
+   "wenn": "man verzweifelt ist, Angst hat oder nicht mehr weiterweiß",
+   "ziel": "Sofort mit jemandem reden können – anonym und kostenlos.",
+   "ueblicher_weg": "Alles mit sich allein ausmachen und niemanden belasten wollen.",
+   "kniff": "Die Telefonseelsorge ist anonym und kostenlos erreichbar: 0800 111 0 111, 0800 111 0 222 oder 116 123. Bei akuter Gefahr für das eigene Leben oder das eines anderen: 112.",
+   "schritte": [
+    "Eine der Nummern wählen – egal welche; man muss keinen Namen nennen.",
+    "Wer lieber schreibt: Die Telefonseelsorge bietet auch Chat und Mail an.",
+    "Kinder und Jugendliche: Nummer gegen Kummer 116 111.",
+    "Wer sich um jemand anderen sorgt, darf ebenfalls anrufen und sich beraten lassen.",
+    "Akute Lebensgefahr: 112."
+   ],
+   "warum": "Reden entlastet, und ein fremdes Gegenüber macht es manchmal leichter, Dinge auszusprechen. Die Mitarbeitenden hören zu, ohne zu urteilen, und kennen weitere Hilfsangebote vor Ort.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Die Telefonseelsorge ersetzt keine Therapie. Ist eine Leitung besetzt, eine andere Nummer probieren.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Telefonseelsorge",
+     "url": "https://de.wikipedia.org/wiki/Telefonseelsorge"
+    },
+    {
+     "titel": "TelefonSeelsorge – offizielle Seite",
+     "url": "https://www.telefonseelsorge.de/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Nummern, Anonymität und Kostenfreiheit per Wikipedia geprüft. Erreichbarkeit rund um die Uhr, Chat/Mail und die Nummer gegen Kummer stammen aus den Hilfe-Listen anderer Apps dieses Projekts, nicht aus einer neuen Prüfung; die offizielle Seite war von hier aus nicht erreichbar.",
+   "beste_wahl": false
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "handy_strom",
+   "titel": "Handy & Strom",
+   "beschreibung": "Akku fast leer, kein Netz, ins Wasser gefallen, Kabel zu kurz – so bleibt das Handy einsatzbereit.",
+   "kniffe": [
+    "wt-akku-leer",
+    "wt-usb-buchse",
+    "wt-handy-nass",
+    "wt-kein-empfang",
+    "wt-kabel-kurz",
+    "wt-kopfhoerer"
+   ],
+   "beste_wahl": "wt-akku-leer"
+  },
+  {
+   "id": "zuhause",
+   "titel": "Zu Hause",
+   "beschreibung": "Stromausfall, klemmende Gläser, Dosen und Flaschen ohne Öffner, Kleber, Wachs, Kaugummi und ausgesperrt – Kniffe mit dem, was in jeder Wohnung liegt.",
+   "kniffe": [
+    "wt-stromausfall",
+    "wt-sicherung",
+    "wt-glas-klemmt",
+    "wt-dose",
+    "wt-flasche",
+    "wt-fw-zaehne",
+    "wt-tuer-quietscht",
+    "wt-tisch-wackelt",
+    "wt-etikett",
+    "wt-wachs",
+    "wt-kaugummi",
+    "wt-ausgesperrt",
+    "wt-schluessel-verloren",
+    "wt-fw-grill-drinnen"
+   ],
+   "beste_wahl": "wt-ausgesperrt"
+  },
+  {
+   "id": "kleidung_unterwegs",
+   "titel": "Kleidung & unterwegs",
+   "beschreibung": "Reißverschluss, Fleck, Brille, Blasen, Kälte und Hitze – Hilfe, wenn man nicht zu Hause ist.",
+   "kniffe": [
+    "wt-reissverschluss",
+    "wt-fleck",
+    "wt-brillenschraube",
+    "wt-brille-beschlagen",
+    "wt-blase",
+    "wt-kaelte",
+    "wt-schnaps-mythos",
+    "wt-hitze"
+   ],
+   "beste_wahl": "wt-blase"
+  },
+  {
+   "id": "fahrrad",
+   "titel": "Fahrrad",
+   "beschreibung": "Kette ab oder Platten – in wenigen Minuten wieder fahrbereit.",
+   "kniffe": [
+    "wt-kette-ab",
+    "wt-platten"
+   ],
+   "beste_wahl": "wt-platten"
+  },
+  {
+   "id": "erste_hilfe",
+   "titel": "Kleine Erste Hilfe",
+   "beschreibung": "Stich, Verbrennung, Schnitt, Nasenbluten und der Ernstfall Herzstillstand – kurz und nach allgemeiner Erste-Hilfe-Lehre. Ersetzt keinen Erste-Hilfe-Kurs und keine ärztliche Beratung.",
+   "kniffe": [
+    "wt-stich",
+    "wt-verbrennung",
+    "wt-butter-mythos",
+    "wt-schnitt",
+    "wt-nasenbluten",
+    "wt-reglos"
+   ],
+   "beste_wahl": "wt-reglos"
+  },
+  {
+   "id": "notruf",
+   "titel": "Notruf & Hilfe-Nummern",
+   "beschreibung": "Wen man wann anruft, was man sagt – und was man vorher im Handy einrichtet.",
+   "kniffe": [
+    "wt-112",
+    "wt-ohne-sim-mythos",
+    "wt-116117",
+    "wt-giftnotruf",
+    "wt-gift-mythen",
+    "wt-nora",
+    "wt-telefonseelsorge"
+   ],
+   "beste_wahl": "wt-112"
+  }
+ ],
+ "finger_weg_ids": [
+  "wt-fw-zaehne",
+  "wt-fw-grill-drinnen"
+ ],
+ "nummern": [
+  {
+   "id": "n-112",
+   "nummer": "112",
+   "wahl": "112",
+   "wer": "Feuerwehr und Rettungsdienst",
+   "wann": "Feuer, Unfall, Lebensgefahr – in der ganzen EU",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-110",
+   "nummer": "110",
+   "wahl": "110",
+   "wer": "Polizei",
+   "wann": "Straftat, Bedrohung, Gefahr durch Menschen",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-116117",
+   "nummer": "116 117",
+   "wahl": "116117",
+   "wer": "Ärztlicher Bereitschaftsdienst",
+   "wann": "dringend, aber nicht lebensbedrohlich, außerhalb der Sprechzeiten",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-116116",
+   "nummer": "116 116",
+   "wahl": "116116",
+   "wer": "Sperr-Notruf",
+   "wann": "Bank-, Kredit- und SIM-Karten, Online-Banking, Online-Ausweis sperren; aus dem Ausland +49 116 116",
+   "kosten": "in Deutschland kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-ts1",
+   "nummer": "0800 111 0 111",
+   "wahl": "08001110111",
+   "wer": "Telefonseelsorge",
+   "wann": "Krise, Verzweiflung, Sorgen – anonym",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-ts2",
+   "nummer": "0800 111 0 222",
+   "wahl": "08001110222",
+   "wer": "Telefonseelsorge",
+   "wann": "Krise, Verzweiflung, Sorgen – anonym",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-ts3",
+   "nummer": "116 123",
+   "wahl": "116123",
+   "wer": "Telefonseelsorge",
+   "wann": "Krise, Verzweiflung, Sorgen – anonym",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-116111",
+   "nummer": "116 111",
+   "wahl": "116111",
+   "wer": "Nummer gegen Kummer",
+   "wann": "Kinder und Jugendliche – anonym",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-116016",
+   "nummer": "116 016",
+   "wahl": "116016",
+   "wer": "Hilfetelefon Gewalt gegen Frauen",
+   "wann": "rund um die Uhr, anonym, mehrsprachig, auch für Angehörige",
+   "kosten": "kostenlos",
+   "region": null,
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-gift-berlin",
+   "nummer": "030 19240",
+   "wahl": "03019240",
+   "wer": "Giftnotruf Berlin",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Berlin (Brandenburg: Zuständigkeit prüfen)",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-bonn",
+   "nummer": "0228 19240",
+   "wahl": "022819240",
+   "wer": "Giftnotruf Bonn",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Nordrhein-Westfalen",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-erfurt",
+   "nummer": "0361 730730",
+   "wahl": "0361730730",
+   "wer": "Giftnotruf Erfurt",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt, Thüringen",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-freiburg",
+   "nummer": "0761 19240",
+   "wahl": "076119240",
+   "wer": "Giftnotruf Freiburg",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Baden-Württemberg",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-goettingen",
+   "nummer": "0551 19240",
+   "wahl": "055119240",
+   "wer": "Giftnotruf Göttingen (Nord)",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Bremen, Hamburg, Niedersachsen, Schleswig-Holstein",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-mainz",
+   "nummer": "06131 19240",
+   "wahl": "0613119240",
+   "wer": "Giftnotruf Mainz",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Rheinland-Pfalz, Hessen (Saarland: Zuständigkeit prüfen)",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-muenchen",
+   "nummer": "089 19240",
+   "wahl": "08919240",
+   "wer": "Giftnotruf München",
+   "wann": "Vergiftungsverdacht",
+   "kosten": null,
+   "region": "Bayern",
+   "beleg": "aus_wissen",
+   "vor_veroeffentlichung_pruefen": true
+  },
+  {
+   "id": "n-gift-at",
+   "nummer": "+43 1 406 43 43",
+   "wahl": "+4314064343",
+   "wer": "Giftnotruf Österreich",
+   "wann": "Vergiftungsverdacht in Österreich (im Land: 01 406 43 43)",
+   "kosten": null,
+   "region": "Österreich",
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  },
+  {
+   "id": "n-gift-ch",
+   "nummer": "145",
+   "wahl": "145",
+   "wer": "Giftnotruf Schweiz",
+   "wann": "Vergiftungsverdacht in der Schweiz",
+   "kosten": null,
+   "region": "Schweiz",
+   "beleg": "geprüft",
+   "vor_veroeffentlichung_pruefen": false
+  }
+ ]
+}

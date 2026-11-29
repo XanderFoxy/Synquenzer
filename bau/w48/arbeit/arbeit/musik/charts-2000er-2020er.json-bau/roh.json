@@ -715,14 +715,28 @@
    "einleitung": "Pesenka (russisch „Песенка“, dt. „Liedchen“), auch als Pesenka (La La La) bekannt, ist ein Lied des russischen Dance-Duos Ruki wwerch. Es wurde am 17. Februar 1998 gemeinsam mit ihrem dritten Studioalbum Sdelai pogromche! („Сделай погромче!“) veröffentlicht. 2000 veröffentlichte die deutsche Eurodance-Band ATC eine englischsprachige Coverversion des Liedes, die sich zu einem weltweiten Erfolg entwickelte. Weitere Coverversionen von unter anderem beFour, The Disco Boys, R3hab und Ava Max konnten ebenfalls die Chartplatzierungen zahlreicher Länder erreichen."
   },
   "en": {
-   "titel": "Pesenka",
-   "url": "https://en.wikipedia.org/wiki/Pesenka",
-   "box_andere": [
-    "Ruki Vverh!",
-    "beFour",
-    "Carolina Márquez featuring Flo Rida and Dale Saunders"
+   "titel": "Around the World (La La La La La)",
+   "url": "https://en.wikipedia.org/wiki/Around_the_World_%28La_La_La_La_La%29",
+   "jahr_abweichung": false,
+   "box": {
+    "type": "single",
+    "artist": "ATC",
+    "album": "Planet Pop",
+    "ep": "",
+    "released": "2000-5-22",
+    "label": "King Size / BMG",
+    "b-side": "World in Motion",
+    "writer": "Aleksey Potekhin / Sergey Zhukov / Alex Christensen / Peter Könemann",
+    "recorded": "",
+    "album_link": "Planet Pop",
+    "album_roh": "[[Planet Pop]]"
+   },
+   "youtube": [
+    "Se237UXFKlQ"
    ],
-   "de_peak_en": []
+   "de_peak_en": [
+    1
+   ]
   }
  },
  "12": {
@@ -7049,7 +7063,30 @@
    "nr": 102
   },
   "de": null,
-  "en": null
+  "en": {
+   "titel": "Femme Like U (Donne-moi ton corps)",
+   "url": "https://en.wikipedia.org/wiki/Femme_Like_U_%28Donne-moi_ton_corps%29",
+   "jahr_abweichung": false,
+   "box": {
+    "type": "single",
+    "artist": "K.Maro",
+    "album": "La Good Life",
+    "ep": "",
+    "released": "May 2004",
+    "label": "East West",
+    "b-side": "La Good Life",
+    "writer": "Cyril Kamar, Sonny Black",
+    "recorded": "",
+    "album_link": "La Good Life",
+    "album_roh": "[[La Good Life]]"
+   },
+   "youtube": [
+    "8qfM7offtiA"
+   ],
+   "de_peak_en": [
+    3
+   ]
+  }
  },
  "103": {
   "basis": {
@@ -10069,17 +10106,60 @@
    "nr": 149
   },
   "de": {
-   "titel": "Hard Candy (Album)",
-   "url": "https://de.wikipedia.org/wiki/Hard_Candy_(Album)",
-   "box_andere": [],
-   "charts": [],
-   "einleitung": "Hard Candy ist das elfte Studioalbum der US-amerikanischen Popsängerin Madonna aus dem Jahr 2008."
+   "titel": "4 Minutes",
+   "url": "https://de.wikipedia.org/wiki/4_Minutes",
+   "box": {
+    "interpret": "Madonna feat. Timbaland & Justin Timberlake",
+    "veröffentlichung": "17. März 2008 (Airplay) / 18. März 2008 (Single)",
+    "album": "Hard Candy",
+    "label": "Geffen Records",
+    "autor": "Madonna Ciccone, Nate Hills, Tim Mosley, Justin Timberlake",
+    "musik": "",
+    "text": "",
+    "album_link": "Hard Candy (Album)"
+   },
+   "charts": [
+    {
+     "jahr": "2008",
+     "nums": [
+      1,
+      31
+     ],
+     "ctx": "lionen Aufrufe auf YouTube. == Kommerzieller Erfolg == === Chartplatzierungen === {| style=\"width:100%;\" class=\"toptextcells\" | style=\"width:50%;\" | {{Chartplatzierungen | Titel = Chartplatzierungen |"
+    },
+    {
+     "jahr": null,
+     "nums": [
+      9
+     ],
+     "ctx": "\"width:100%;\" class=\"toptextcells\" | style=\"width:50%;\" | {{Chartplatzierungen | Titel = Chartplatzierungen | | | | | | style=\"width:50%;\" | {{Chartplatzierungen | Titel = Jahrescharts | Jahr = 2008 |"
+    }
+   ],
+   "einleitung": "4 Minutes ( für „4 Minuten“) ist ein Lied der US-amerikanischen Sängerin Madonna, in Zusammenarbeit mit dem Hip-Hop-Musiker Timbaland sowie dem Sänger Justin Timberlake aus dem Jahr 2008."
   },
   "en": {
-   "titel": "Hard Candy (Madonna album)",
-   "url": "https://en.wikipedia.org/wiki/Hard_Candy_%28Madonna_album%29",
-   "box_andere": [],
-   "de_peak_en": []
+   "titel": "4 Minutes",
+   "url": "https://en.wikipedia.org/wiki/4_Minutes",
+   "jahr_abweichung": false,
+   "box": {
+    "type": "single",
+    "artist": "Madonna featuring Justin Timberlake and Timbaland",
+    "album": "Hard Candy",
+    "ep": "",
+    "released": "2008-03-17",
+    "label": "Warner Bros.",
+    "b-side": "Ring My Bell",
+    "writer": "Madonna Ciccone / Timothy Mosley / Justin Timberlake / Nate Hills",
+    "recorded": "2007",
+    "album_link": "Hard Candy (Madonna album)",
+    "album_roh": "[[Hard Candy (Madonna album)|Hard Candy]]"
+   },
+   "youtube": [
+    "aAQZPBwz2CI"
+   ],
+   "de_peak_en": [
+    1
+   ]
   }
  },
  "150": {
@@ -10423,9 +10503,16 @@
   "de": {
    "titel": "So What (Pink-Lied)",
    "url": "https://de.wikipedia.org/wiki/So_What_%28Pink-Lied%29",
-   "box_andere": [
-    "Pink"
-   ],
+   "box": {
+    "interpret": "Pink",
+    "veröffentlichung": "11. August 2008",
+    "album": "Funhouse",
+    "label": "",
+    "autor": "Max Martin, Alecia Moore, Karl Schuster",
+    "musik": "",
+    "text": "",
+    "album_link": "Funhouse (Album)"
+   },
    "charts": [
     {
      "jahr": "2008",
@@ -10455,10 +10542,26 @@
   "en": {
    "titel": "So What (Pink song)",
    "url": "https://en.wikipedia.org/wiki/So_What_%28Pink_song%29",
-   "box_andere": [
-    "Pink"
+   "jahr_abweichung": false,
+   "box": {
+    "type": "single",
+    "artist": "Pink",
+    "album": "Funhouse",
+    "ep": "",
+    "released": "2008-8-11",
+    "label": "LaFace",
+    "b-side": "Could've Had Everything",
+    "writer": "Pink|Max Martin|Shellback",
+    "recorded": "2008",
+    "album_link": "Funhouse (Pink album)",
+    "album_roh": "[[Funhouse (Pink album)|Funhouse]]"
+   },
+   "youtube": [
+    "FJfFZqTlWrQ"
    ],
-   "de_peak_en": []
+   "de_peak_en": [
+    1
+   ]
   }
  },
  "158": {
@@ -14605,9 +14708,16 @@
   "de": {
    "titel": "Nur noch kurz die Welt retten",
    "url": "https://de.wikipedia.org/wiki/Nur_noch_kurz_die_Welt_retten",
-   "box_andere": [
-    ""
-   ],
+   "box": {
+    "interpret": "Tim Bendzko",
+    "veröffentlichung": "27. Mai 2011",
+    "album": "Wenn Worte meine Sprache wären",
+    "label": "Embassy of Music, Sony Music",
+    "autor": "",
+    "musik": "",
+    "text": "Tim Bendzko, Mo Brandis, Simon Triebel",
+    "album_link": "Wenn Worte meine Sprache wären (Album)"
+   },
    "charts": [
     {
      "jahr": null,
@@ -28700,12 +28810,28 @@
    "einleitung": "Blue (Da Ba Dee) ist ein Eurodance-Lied der italienischen Musikgruppe Eiffel 65. Es wurde von Jeffrey Jey, Maury Lobina und Massimo Gabutti im Jahr 1998 geschrieben und produziert. Das Lied wurde im Frühjahr / Sommer 1999 zunächst als Single, später dann auf dem Debütalbum Europop veröffentlicht. Es ist die erfolgreichste Single-Veröffentlichung der Gruppe und belegte in über 15 Ländern teils mehrere Wochen den ersten Platz der Verkaufscharts."
   },
   "en": {
-   "titel": "Blue (Da Ba Dee)",
-   "url": "https://en.wikipedia.org/wiki/Blue_%28Da_Ba_Dee%29",
-   "box_andere": [
-    "Eiffel 65"
+   "titel": "I'm Good (Blue)",
+   "url": "https://en.wikipedia.org/wiki/I%27m_Good_%28Blue%29",
+   "jahr_abweichung": false,
+   "box": {
+    "type": "single",
+    "artist": "David Guetta and Bebe Rexha",
+    "album": "",
+    "ep": "",
+    "released": "26 August 2022",
+    "label": "What a DJ / Warner",
+    "b-side": "",
+    "writer": "David Guetta / Bebe Rexha / Gianfranco Randone / Kamille / Massimo Gabutti / Maurizio Lobina / Plested",
+    "recorded": "2017 2022",
+    "album_link": null,
+    "album_roh": ""
+   },
+   "youtube": [
+    "90RLzVUuXe4"
    ],
-   "de_peak_en": []
+   "de_peak_en": [
+    1
+   ]
   }
  },
  "446": {

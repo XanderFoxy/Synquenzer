@@ -20,3 +20,6 @@ Präfix der IDs: wt-
 - [x] teil1.json gebaut (handy_strom + zuhause)
 - [x] teil2.json gebaut (kleidung_unterwegs + fahrrad)
 - [x] teil3.json + nummern.json gebaut (erste_hilfe + notruf + Nummernliste)
+- [x] FERTIG: daten/was-tun-wenn.json (121 KB) – 43 Kniffe, 6 Unterthemen, 18 Nummern; 24 geprüft / 19 aus_wissen, 7 Mythen, 2 finger_weg; Prüfungen (IDs, Felder, Emoji, Marken, JSON python+node) bestanden.
+- Bau: bau-was-tun-wenn/{gemeinsam,teil1,teil2,teil3,zusammen}.py; neu bauen: cd bau-was-tun-wenn && python3 teil1.py && python3 teil2.py && python3 teil3.py && python3 zusammen.py
+- Offen: deutsche Giftnotruf-Nummern (7) nicht gegengeprüft (vor_veroeffentlichung_pruefen=true); Kühlzeiten Stromausfall ohne verlinkte Quelle; WebSearch-Budget war erschöpft.

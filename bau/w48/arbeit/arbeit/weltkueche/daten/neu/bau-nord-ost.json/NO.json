@@ -1,0 +1,281 @@
+{
+ "land": "Norwegen",
+ "iso2": "NO",
+ "referenz": {
+  "name_des_gerichts": "Fårikål (Lamm-Kohl-Eintopf)",
+  "schon_vorhanden": true,
+  "warum": "Fårikål wurde in den 1970er-Jahren in einer Hörerabstimmung des norwegischen Rundfunks zum Nationalgericht gewählt, und eine neue Abstimmung 2014 bestätigte das. Ehrlich: Im Ausland denkt man bei Norwegen eher an Lachs; als Gericht mit Beleg ist Fårikål aber klar die Nummer eins.",
+  "quelle": "https://en.wikipedia.org/wiki/Fårikål ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Norwegische Fleischküchlein in brauner Soße",
+   "original": "Kjøttkaker i brun saus",
+   "kurz": "Kräftig gewürzte Rindfleischküchlein, die in dunkler Bratensoße ziehen – mit Salzkartoffeln, Erbsenpüree und Preiselbeeren das norwegische Familienessen.",
+   "herkunft": "Kjøttkaker sind seit Generationen ein Alltagsessen in Norwegen und gehören zum festen Repertoire von Hausmannskost und Kantinen. Anders als schwedische Köttbullar sind sie größer, flacher und meist nur aus Rindfleisch, gewürzt mit Muskat und Ingwer. Typisch ist, dass sie nach dem Anbraten in einer braunen Soße aus dunkel geröstetem Mehl und Brühe gar ziehen.",
+   "urrezept": "Rinderhack wird mit Salz kräftig verknetet, bis es zäh wird, dann mit Kartoffelmehl, Muskat, Ingwer, Pfeffer und Milch zu einer weichen Masse gerührt. Die Küchlein werden in Butter angebraten und in einer Soße aus braun geröstetem Mehl, Butter und Brühe fertig geschmort.",
+   "heute": "Serviert mit Salzkartoffeln, ertestuing (Erbsenpüree), Kohlrabi- oder Möhrengemüse und tyttebær (Preiselbeeren). Fertige Kjøttkaker gibt es in jedem norwegischen Supermarkt.",
+   "echt_tipps": [
+    "Das Fleisch zuerst nur mit Salz kneten, bis es klebt – so werden die Küchlein saftig",
+    "Muskat und Ingwer gehören dazu",
+    "Das Mehl für die Soße in Butter geduldig nussbraun rösten",
+    "Unbedingt Preiselbeeren dazu reichen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Rinderhack"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Kartoffelstärke"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Muskatnuss, gerieben"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "gemahlener Ingwer"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter (zum Braten)"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter (für die Soße)"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 600,
+     "einheit": "ml",
+     "zutat": "Rinderbrühe"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Kartoffeln"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Preiselbeerkompott"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Hackfleisch mit dem Salz 2–3 Minuten kräftig kneten, bis es zäh wird.",
+    "Kartoffelstärke und Gewürze einarbeiten, dann nach und nach die Milch einrühren.",
+    "Mit nassen Händen 12 flache Küchlein formen.",
+    "In Butter von beiden Seiten kräftig anbraten und herausnehmen.",
+    "Für die Soße die Butter schmelzen, das Mehl einrühren und unter Rühren 5–8 Minuten nussbraun rösten.",
+    "Nach und nach die Brühe einrühren, aufkochen und die Küchlein hineinlegen; zugedeckt 15 Minuten leise köcheln lassen.",
+    "Inzwischen die Kartoffeln in Salzwasser garen und alles mit Preiselbeeren servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Norwegian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+    },
+    {
+     "titel": "Wikipedia (no): Kjøttkake",
+     "url": "https://no.wikipedia.org/wiki/Kjøttkake"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Alltagsessen, das außerhalb Norwegens kaum bekannt ist."
+  },
+  {
+   "name": "Gedämpfte Lammrippen",
+   "original": "Pinnekjøtt",
+   "kurz": "Gesalzene, getrocknete Lammrippen, die über Birkenstäben gedämpft werden – zart, salzig und mit Steckrübenpüree das Weihnachtsessen Westnorwegens.",
+   "herkunft": "Das Salzen und Trocknen von Lammfleisch war in Westnorwegen eine alte Art, das Fleisch über den Winter haltbar zu machen. ‚Pinne‘ heißt Stab: Früher legte man die Rippen zum Dämpfen auf geschälte Birkenzweige im Topf, daher der Name. In vielen Familien im Westen und Norden des Landes ist Pinnekjøtt bis heute das Essen am Heiligabend, während man im Osten eher Schweinerippe (ribbe) isst.",
+   "urrezept": "Rippen vom Lamm werden mit grobem Salz eingerieben, einige Wochen gesalzen und dann luftgetrocknet, manchmal auch geräuchert. Vor dem Kochen wässert man sie über einen Tag und dämpft sie dann stundenlang über Birkenstäben.",
+   "heute": "In Norwegen kauft man das fertig gesalzene und getrocknete Fleisch vor Weihnachten im Supermarkt. Dazu gibt es kålrabistappe (Steckrübenpüree), Salzkartoffeln, manchmal Würstchen und das Fett aus dem Topf.",
+   "echt_tipps": [
+    "Das gesalzene Fleisch mindestens 24 Stunden in kaltem Wasser wässern und das Wasser einmal wechseln",
+    "Über Birkenstäben oder einem Dämpfeinsatz dämpfen – das Fleisch darf nicht im Wasser liegen",
+    "Zum Schluss kurz unter dem Ofengrill knusprig werden lassen",
+    "Ehrlich: Außerhalb Norwegens bekommt man das fertig gepökelte Fleisch nur schwer – selbst salzen und trocknen dauert Wochen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1.5,
+     "einheit": "kg",
+     "zutat": "Pinnekjøtt (gesalzene, getrocknete Lammrippen, in Stücke geteilt)"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Wasser (zum Dämpfen, je nach Topf)"
+    },
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "Steckrüben"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Möhren"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Kartoffeln"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Rippen in einen großen Behälter legen, mit kaltem Wasser bedecken und 24–30 Stunden wässern; das Wasser nach etwa 12 Stunden wechseln.",
+    "Birkenstäbe (oder einen Dämpfeinsatz) in einen großen Topf legen, so viel Wasser zugeben, dass es knapp darunter steht, und das Fleisch darauf schichten.",
+    "Zugedeckt bei schwacher Hitze etwa 3 Stunden dämpfen und regelmäßig Wasser nachfüllen.",
+    "Steckrüben und Möhren schälen, würfeln, weich kochen und mit Butter, Muskat, Pfeffer und etwas Kochflüssigkeit vom Fleisch zu Püree stampfen.",
+    "Kartoffeln in der Schale kochen.",
+    "Die Rippen zum Schluss 3–5 Minuten unter dem heißen Ofengrill knusprig werden lassen und mit Püree, Kartoffeln und dem Dämpffond servieren."
+   ],
+   "zeit_min": 210,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Pinnekjøtt",
+     "url": "https://en.wikipedia.org/wiki/Pinnekjøtt"
+    },
+    {
+     "titel": "Wikipedia (en): Norwegian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Regionales Weihnachtsgericht, im Ausland kaum bekannt."
+  },
+  {
+   "name": "Norwegische Kartoffelklöße",
+   "original": "Raspeballer (komle)",
+   "kurz": "Große, graue Klöße aus geriebenen rohen Kartoffeln, dazu gesalzenes Fleisch, Würstchen, Steckrübenpüree und zerlassene Butter – je nach Gegend Raspeball, Komle oder Kumle genannt.",
+   "herkunft": "Kartoffelklöße wurden in Norwegen im 19. Jahrhundert ein Grundnahrungsmittel, als die Kartoffel das Getreide als Hauptnahrung ergänzte. Das Gericht hat in fast jeder Gegend einen anderen Namen – raspeball, komle, kumle, klubb, potetball oder baill –, besonders verbreitet ist es an der Westküste. Die Klöße werden in der Brühe von gesalzenem Fleisch gekocht und nehmen so dessen Geschmack an.",
+   "urrezept": "Rohe Kartoffeln werden fein gerieben, mit etwas gekochter Kartoffel, Gerstenmehl und Salz zu einem festen Teig verknetet, zu großen Klößen geformt, manchmal mit einem Stück Speck in der Mitte, und in der Fleischbrühe gegart.",
+   "heute": "Man isst sie mit gesalzenem Lamm oder Schwein, Würstchen, Steckrübenpüree und reichlich zerlassener Butter oder Speckfett. Übrig gebliebene Klöße werden am nächsten Tag in Scheiben gebraten.",
+   "echt_tipps": [
+    "Die geriebenen Kartoffeln gut ausdrücken, damit der Teig hält",
+    "Etwas Gersten- oder Weizenmehl zugeben, bis der Teig formbar ist",
+    "Die Klöße nur leise sieden lassen, nie sprudelnd kochen",
+    "In der Brühe von gesalzenem Fleisch garen – das ist das Entscheidende"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1.5,
+     "einheit": "kg",
+     "zutat": "mehligkochende Kartoffeln, roh"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "gekochte Kartoffeln vom Vortag"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Gerstenmehl (oder Weizenmehl)"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "gepökeltes Schweine- oder Lammfleisch"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Brühwürstchen"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Steckrüben"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Butter (zerlassen)"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Das gepökelte Fleisch in einem großen Topf mit Wasser bedecken und etwa 1 Stunde leise köcheln lassen.",
+    "Rohe Kartoffeln schälen, fein reiben und in einem Tuch kräftig ausdrücken.",
+    "Mit den zerdrückten gekochten Kartoffeln, Mehl und Salz zu einem festen Teig verkneten.",
+    "Mit nassen Händen 8 faustgroße Klöße formen.",
+    "Das Fleisch herausnehmen, die Klöße in die siedende Brühe legen und 45 Minuten leise ziehen lassen; die Würstchen in den letzten 10 Minuten zugeben.",
+    "Steckrüben schälen, würfeln, weich kochen und stampfen.",
+    "Klöße mit Fleisch, Würstchen, Püree und zerlassener Butter servieren."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Raspeball",
+     "url": "https://en.wikipedia.org/wiki/Raspeball"
+    },
+    {
+     "titel": "Wikipedia (en): Norwegian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Traditionsgericht, das fast nur in Norwegen bekannt ist."
+  }
+ ]
+}

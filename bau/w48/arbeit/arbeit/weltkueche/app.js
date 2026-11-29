@@ -84,7 +84,13 @@
   }
 
   // Verlauf in der App: „Zurück“ führt dorthin, wo man herkam (z. B. zur Merkliste), nicht immer zum Start.
-  const verlauf = [];
+  const VERLAUF_KEY = 'wk.verlauf';
+  const verlauf = (() => {   // nach Neuladen derselben Seite weiterverwenden (nur wenn sie zur Adresse passt)
+    try {
+      const v = JSON.parse(sessionStorage.getItem(VERLAUF_KEY));
+      return Array.isArray(v) && v.length && v.every((x) => typeof x === 'string') && v[v.length - 1] === (location.hash || '#/') ? v.slice(-50) : [];
+    } catch (e) { return []; }
+  })();
   let ersetzen = false;
   function ersetzeHash(h) { ersetzen = true; location.replace(h); }
   function merkeVerlauf() {
@@ -93,6 +99,7 @@
     else if (verlauf.length >= 2 && verlauf[verlauf.length - 2] === h) verlauf.pop();
     else if (verlauf[verlauf.length - 1] !== h) verlauf.push(h);
     ersetzen = false;
+    try { sessionStorage.setItem(VERLAUF_KEY, JSON.stringify(verlauf.slice(-50))); } catch (e) { /* egal */ }
   }
   function route() {
     if (!S.index) return;
@@ -174,7 +181,8 @@
     }
     drin.sort((a, b) => b[0] - a[0] || a[1].land.lf.localeCompare(b[1].land.lf) || a[1].nr - b[1].nr);
     let h = `<p class="treffer-info">${drin.length ? `${drin.length} ${drin.length === 1 ? 'Treffer' : 'Treffer'}` : 'Nichts gefunden'}${S.filter !== 'alle' ? ` in ${esc(S.kontName[S.filter])}` : ''}</p>`;
-    if (drin.length) h += `<ul class="zeilen">${drin.slice(0, 120).map(([, g]) => zeile(g)).join('')}</ul>`;
+    // Erst die ersten Zeilen (mehr als ein Bildschirm), den Rest gleich danach – so stockt das Tippen nicht
+    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(([, g]) => zeile(g)).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(([, g]) => zeile(g)).join(''); }
     if (S.filter !== 'alle' && draussen.length) {
       h += `<div class="leer"><p>${draussen.length} weitere Treffer in anderen Kontinenten.</p><button type="button" class="knopf zweit" data-f="alle">In allen Ländern suchen</button></div>`;
     } else if (!drin.length) {
@@ -183,9 +191,13 @@
     return h;
   }
 
+  let restTakt = 0;
   function zeigeStartInhalt() {
     const q = falten(S.suche.trim());
-    $('#start-inhalt').innerHTML = q ? suchErgebnis(q) : uebersicht();
+    clearTimeout(restTakt); S.suchRest = '';
+    const box = $('#start-inhalt');
+    box.innerHTML = q ? suchErgebnis(q) : uebersicht();
+    if (S.suchRest) restTakt = setTimeout(() => { const ul = $('.zeilen', box); if (ul) ul.insertAdjacentHTML('beforeend', S.suchRest); S.suchRest = ''; }, 30);
   }
 
   function zeigeStart() {
@@ -502,7 +514,8 @@
   }
   function kochenSchliessen() {
     if (/\/kochen$/.test(location.hash)) {
-      if (K.gepusht) history.back();
+      // auch nach Neuladen im Kochmodus: liegt das Gericht im Verlauf davor, dorthin zurück (sonst doppelter Eintrag, Zurück stockt)
+      if (K.gepusht || verlauf[verlauf.length - 2] === '#/g/' + S.aktuell.id) history.back();
       else ersetzeHash('#/g/' + S.aktuell.id);
     } else kochenAus();
   }
@@ -748,8 +761,10 @@
       }
       if (e.target.closest('#nochmal-laden')) { $('#g-spalten').innerHTML = '<div class="lade-block" style="margin-top:18px"></div>'; fuelleGericht(S.aktuell.id); }
     });
+    let wegSperre = 0;
     $('#merk').addEventListener('click', (e) => {
       const b = e.target.closest('[data-weg]'); if (!b) return;
+      const t = performance.now(); if (t < wegSperre) return; wegSperre = t + 400;
       S.merk = S.merk.filter((x) => x !== b.dataset.weg); sp.schreiben('merkliste', S.merk); merkZahl(); zeigeMerk();
       meldung('Von der Merkliste genommen');
     });
