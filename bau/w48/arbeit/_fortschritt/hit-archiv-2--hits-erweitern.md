@@ -35,3 +35,7 @@ Start: 2026-11-29
 ## Stand 5 (alles verbaut, vor Test)
 - index.html: Symbole i-kalender/buch/baum/person/zufall/ort + Beschreibung; stil.css: Block „Entdecken (Hit-Archiv 2)“ (+ @media 700px); sw.js VERSION hit-archiv-3, LISTE + entdecken.js/register/jahre, Cache-Regex für nr1-/kuenstler-/stile/geschichte
 - NÄCHSTER: Playwright-Test hits-bau/test2.js (Start, Kalender-Stichproben, Jahr, Steckbrief, Stammbaum, Suche, offline, 44px, Konsolenfehler) in 428x926/926x428/760x1000
+## Stand 6 (Test 1. Runde)
+- hits-bau/test2.js (Prüflauf Entdecken) + smoke.js; Ergebnis test2-ergebnis.txt; Fotos hits-bau/fotos2/
+- 1. Runde: fast alles OK; Fehler: Mini-Baum-Link „Disco“ 43x44 (Mini-Chip-Mindestbreite), siehe grep FEHLER
+- Startdaten 117 KB roh / 31,3 KB gzip (vorher 90 KB / 25,6 KB)

@@ -89,6 +89,68 @@ REF_FEST = {'TH': 'Tom Yum Goong', 'MX': 'Tacos al pastor'}
 SCHWIERIGKEIT = {'leicht': 'leicht', 'mittel': 'mittel', 'anspruchsvoll': 'anspruchsvoll', 'schwer': 'anspruchsvoll'}
 
 
+# „Warum dieses Gericht?“ – die Recherche-Texte enthalten Arbeitsnotizen über die Sammlung („jetzt ergänzt“, „vorhanden“,
+# „Die App sollte …“). Für die Anzeige werden sie in Lesetext umgeschrieben; reine Arbeitsnotizen fallen weg.
+WARUM_WEG = [   # ganze Sätze, die nur über den Datenbestand sprechen
+    r'^In der Sammlung (?:war|stand|steht|fehlte)\b.*', r'^Im Bestand\b.*', r'^Die App sollte\b.*', r'^Alle vier sind nun in der Sammlung\.',
+    r'^Beide (?:sind|stehen) (?:bereits )?(?:vorhanden|in der Sammlung)\.$', r'^Der Eintrag ist vorhanden\b.*', r'^Deshalb kommt .* neu dazu\.$',
+    r'^Pilau kommt deshalb neu dazu\.$', r'^Ugali mit Sukuma wiki .* neu dazu\.$', r'^Nshima kommt deshalb .* neu dazu\.$',
+    r'^Dolma und Quzi werden hier ergänzt\.$', r'^Imbakbaka wird hier ergänzt\.$', r'^Die Küstenküche wird hier mit .* ergänzt\.$',
+    r'^Für das Erlebnis der togoischen Küche\b.*',
+]
+WARUM_ERSETZEN = [
+    (r'Damit dasselbe Rezept nicht doppelt steht, verweist Mauretanien auf den Eintrag bei Senegal \(Ceebu jën\)\.',
+     'Das Rezept steht deshalb bei Senegal (Ceebu jën).'),
+    (r'und steht in der Sammlung bereits bei Sudan \(‚Kisra mit Okra-Eintopf‘, Datei [a-z_]+\.json\) – deshalb Verweis statt doppeltem Rezept\.',
+     'und das Rezept steht deshalb bei Sudan (‚Kisra mit Okra-Eintopf‘).'),
+    (r'Das Fufu-Grundrezept steht in der Sammlung bei Ghana \(dort aus Maniok und Kochbanane\) – Verweis statt Doppelung; der Unterschied \(Yams statt Maniok\) sollte in der App beim Verweis genannt werden\.',
+     'Das Fufu-Grundrezept steht deshalb bei Ghana; dort wird es aus Maniok und Kochbanane gestampft, in Togo aus Yams.'),
+    (r'Damit nicht dreimal dasselbe Rezept in der Sammlung steht, kommt hier diese Erdnuss-Fassung dazu; ',
+     'Hier steht die Fassung mit Erdnusspaste; '),
+    (r'In der Sammlung fehlte es bei Tunesien \(vorhanden sind Shakshuka und Brik\), darum wird die tunesische Fassung ergänzt: feiner Grieß',
+     'Die tunesische Fassung hat feinen Grieß'),
+    (r'; in der Sammlung stand es bisher nur bei Angola', ''),
+    (r'; bisher stand es nur bei Bahrain \(mit Hähnchen\), darum fehlte bei Katar das Referenzgericht', '; bei Bahrain steht die Fassung mit Hähnchen'),
+    (r'Beide sind vorhanden; die Paella steht im Fokus,', 'Beide stehen hier; die Paella steht vorn,'),
+    (r'Jareesh ist bereits vorhanden, Maqshush wird ergänzt; als Referenz bleibt', 'Beide stehen hier ebenfalls; als Gericht des Landes bleibt'),
+    (r'\(es ist unten als eigenes Gericht aufgenommen\)', '(es steht unten als eigenes Gericht)'),
+    (r'Als Referenzgericht wird hier', 'Als Gericht des Landes steht hier'),
+    (r' geführt, weil', ', weil'),
+    (r'fürs Hochland stehen jetzt (.*?) in der Sammlung, für die Küste', r'fürs Hochland stehen hier \1, für die Küste'),
+    (r'Darum wird sie hier als eigenes Gericht ergänzt\.', 'Darum steht sie hier als eigenes Gericht.'),
+    (r'(?:^|(?<=\. ))Ergänzt wird ', 'Hier steht '), (r'(?:^|(?<=\. ))Ergänzt werden ', 'Hier stehen außerdem '),
+    (r'Beide werden hier ergänzt; ', ''),
+    (r'und ist deshalb hier als eigenes Gericht ergänzt', 'und steht hier als eigenes Gericht'),
+    (r' – deshalb kommt Injera als eigenes Grundrezept neu dazu', ' – deshalb steht Injera hier auch als eigenes Grundrezept'),
+    (r'; der Schinken ist als typische Vorspeisenplatte ergänzt', '; der Schinken steht hier als typische Vorspeisenplatte'),
+    (r'; beide werden hier ergänzt', '; beide stehen hier ebenfalls'), (r' und wird hier ergänzt', ' und steht hier ebenfalls'),
+    (r', die beide schon in der App stehen \(Mămăligă bei Moldau\)', ' (Mămăligă steht bei Moldau)'),
+    (r'; alle drei werden in den Übersichten genannt und stehen nun in der Sammlung', '; alle drei werden in den Übersichten genannt'),
+    (r'\(dort mit roten Bohnen, jetzt bei Nicaragua ergänzt\)', '(dort mit roten Bohnen, siehe Nicaragua)'),
+    (r'Beide stehen bereits in der Sammlung; ', ''), (r' und stehen bereits in der Sammlung', ''),
+    (r'\s*\((?:jetzt |hier )?(?:ergänzt|vorhanden)\)', ''), (r', (?:jetzt |hier )?(?:ergänzt|vorhanden)\)', ')'), (r', vorhanden;', ';'),
+    (r'\b(der|die|das|den|dem|Der|Die|Das) vorhandene[nm]? ', r'\1 '),
+    (r', die hier ergänzt (?:ist|wird)', ''), (r', das deshalb (?:hier ergänzt ist|neu dazukommt)', ''),
+    (r' – (?:beide|drei davon) sind hier ergänzt', ''), (r' – (?:sie|er) (?:ist|wird) hier (?:als zweites Gericht )?ergänzt', ''),
+    (r'; die ersten beiden sind hier ergänzt', ''), (r'; Dhido wird deshalb hier ergänzt', ''), (r'; Hühnercurry mit Roti ist jetzt ergänzt', ''),
+    (r'; beide sind jetzt ergänzt', ''), (r'; es kommt deshalb als zweites Gericht neu dazu', ''), (r' und kommt deshalb neu dazu', ''),
+    (r' und (?:hier|jetzt) ergänzt', ''), (r'; sie ist bereits vorhanden', ''), (r'; er ist schon in der App', ''),
+    (r'\s*\(Verweis dort\)', ''),
+    (r'\bsteht als Referenz\b', 'steht hier als Gericht des Landes'), (r'\bals Referenz\b', 'als Gericht des Landes'),
+    (r'\bdas Referenzgericht\b', 'das Gericht des Landes'),
+    (r'\b[Ii]n (?:dieser|der) Sammlung ', 'hier '),
+]
+
+
+def warum_text(t):
+    saetze = re.split(r'(?<=[.!?])\s+(?=[A-ZÄÖÜ„])', (t or '').strip())
+    saetze = [x for x in saetze if not any(re.search(rx, x) for rx in WARUM_WEG)]
+    t = ' '.join(saetze)
+    for rx, neu in WARUM_ERSETZEN:
+        t = re.sub(rx, neu, t)
+    return re.sub(r'\s{2,}', ' ', t).strip()
+
+
 def _titel_aus_url(u):
     p = urlparse(u)
     host = p.netloc.replace('www.', '')
@@ -235,7 +297,7 @@ def ergaenzen(laender, falten):
                 bericht['neu'] += 1
             # 4. Referenzgericht
             r = l['referenz']
-            ziel['ref'] = {'name': r['name_des_gerichts'], 'warum': r.get('warum', ''), 'quelle': quellen(r.get('quelle'))}
+            ziel['ref'] = {'name': r['name_des_gerichts'], 'warum': warum_text(r.get('warum', '')), 'quelle': quellen(r.get('quelle'))}
             if r.get('verweis'):
                 ziel['verweis'] = {'iso': r['verweis']['iso2'].upper(), 'gericht': r['verweis']['gericht']}
                 bericht['verweis'] += 1

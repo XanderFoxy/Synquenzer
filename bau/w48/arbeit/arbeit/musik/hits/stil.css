@@ -507,6 +507,8 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
 .kal-fuss { margin-top: 8px; }
 .kal-fuss p { margin: 6px 0 0; }
 .quelle-link { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-weight: 700; }
+.kal-fuss .quelle-link { gap: 6px; font-size: 13px; color: var(--karte-mute); text-decoration: none; }
+.kal-fuss .quelle-link svg { font-size: 14px; }
 .leer-karte .k-titel { font-size: 22px; }
 .leer-karte .zweit-knopf { margin-top: 10px; color: var(--karte-ink); text-decoration: none; }
 .kal-vergleich { margin: 24px 0 0; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }

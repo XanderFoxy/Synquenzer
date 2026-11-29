@@ -9,9 +9,40 @@ Web-App für das iPhone (Safari): <https://xanderfoxy.github.io/Synquenzer/foto/
 - Jede KI-Funktion hat einen einfacheren Weg ohne Modell („Ohne Modell“).
 - Gespeicherte Personen für „Gesicht auffrischen“ (Name, Referenzfotos, Merkmals-Vektoren) liegen nur auf dem Gerät (IndexedDB) und lassen sich mit „Alle löschen“ entfernen. Die Nutzungsprotokolle der Bild-Laufzeit (MediaPipe) werden gesperrt; außer den Modell-Downloads geht nichts ins Netz.
 
+## Licht formen, harte Tonwert-Grenze, Schärfe sofort sichtbar (1.0.0-a)
+
+Schritt A aus `PLAN-1-0.md`. Gemessen an vier selbst gezeichneten 12-MP-Testbildern (Porträt, Ganzkörper, Gegenlicht, Landschaft) in der Handy-Vorschau (lange Kante 1284 px). Skripte: `bw-test/a10/` (`mess-a.js`, `grenze-a.js`, `ui-a.js`). Keine fremden Fotos. Die Zielwerte sind eigene Startwerte und müssen an echten Fotos bestätigt werden.
+
+- **Licht formen** (neuer Knopf ganz oben im Modus Auto, eigene Schritt-Art `lichtform`): Abwedeln und Nachbelichten auf einen Tipp, drei Stile (Natürlich, Plastisch, Dramatisch) und ein Stärke-Regler (0–150 %). Das Kunstwerk bleibt unverändert daneben.
+  - Licht: Gesicht/Haut auf, Umgebung und Ränder weich zurück. Ohne Personen-Modell kennt die App den Körper nicht genau. Deshalb hellt sie dann nur das Gesicht auf (eine hautfarbene Wand neben dem Körper würde sonst mitleuchten) und belichtet die Umgebung über einen breiten, weichen Lichtfleck nach. Mit Modell folgt das Licht der Personenmaske, kantengeführt.
+  - Formen und Details: kantenerhaltende Basen (geführte Filter) im Bildmaßstab (0,35 %, 1,2 % und 4 % der kurzen Seite). So sieht man die Wirkung in der Vorschau und im Export gleich. Große Ausschläge an harten Kanten sind gekappt, und die Bänder bleiben im Min/Max eines Fensters in Struktur-Größe. Das verhindert helle Säume neben großen Flächen. Dazu kommt eine Tonwert-Spreizung um die Bildmitte, aber nur so weit, wie bis Weiß/Schwarz Platz ist.
+  - Haut: Details geschont, etwas entsättigt; Haare und Stoff gelten nicht als Haut.
+  - Einmessen beim Tipp: örtlicher Kontrast im Motiv auf das Ziel des Stils, dann dieselbe Prüfung wie die harte Grenze. Der erste Tipp bleibt damit in voller Stärke.
+  - Gemessen (Plastisch, örtlicher Kontrast 32 px im Motiv): Porträt ×1,47, Ganzkörper ×1,50, Landschaft ×1,46, Gegenlicht ×1,07. Neu geclippt 0, Tonwert-Umkehr ≤ 1,5 ‰, Haut-Feindetail ×1,10–1,25, Haut-Buntheit −17…−38 %.
+- **Harte Tonwert-Grenze** (`grenze.js`, rein und in Node testbar): Nach jeder Änderung rechnet die App ein Probebild der ganzen Kette (256 px) und vergleicht es mit dem Bild ohne Licht-Schritte.
+  - Geprüft wird auf neue Clip-Pixel, neue gleißende bzw. abgesoffene Fläche, Zeichnung in Lichtern und Tiefen und Tonwert-Umkehr. Bei einer Verletzung nimmt die App die letzte Änderung per Halbierung zurück und sagt „Grenze erreicht“. Die Statuszeile stößt dabei kurz an.
+  - Beim Ziehen von Belichtung, Kontrast, Lichter, Tiefen, Weiß und Schwarz sucht die App vorab den erlaubten Bereich. Der Regler bleibt dann am Rand stehen, die Zeile zeigt eine Markierung, und die Statuszeile zeigt den echten Wert.
+  - Reine Farb- und Effekt-Regler lösen keine Prüfung aus. Bei der Schärfe wird nur auf Clipping geprüft.
+  - Messung: 10 × Belichtung plus über die Reglerzeile stoppt bei +0,63 bis +0,95 EV. Im Gegenlicht bleibt es bei 0, weil der Himmel schon an der Grenze liegt. 10 × minus stoppt bei −1,61 bis −1,77 EV. In allen vier Szenen gibt es 0 neue Clip-Pixel und 0 ‰ Umkehr (vorher bis 290 ‰).
+  - Im Tonwert-Wächter (`gl.js`) zieht der Farbraum-Teil jetzt zu einem Grau gleicher Helligkeit statt zu einem dunkleren.
+  - Vorschläge im Modus Auto sind Schalter: Ein zweiter Tipp nimmt einen Vorschlag zurück, nichts wird doppelt angehängt.
+- **Schärfe sofort sichtbar**:
+  - Zwei neue Stufen im Bildmaßstab, „Struktur“ (0,08 %) und „Kontur“ (0,33 % der kurzen Seite), stehen oben in „Schärfe“. Auto-Schärfe setzt sie kräftig (70/60).
+  - Jede Stufe geht höchstens 60 % des Wegs bis zum örtlichen Min/Max. Kanten werden dadurch steiler, ohne Saum, und Nachbarpixel tauschen nicht die Reihenfolge.
+  - Beim Schärfen erscheint von selbst eine runde 1:1-Lupe auf dem Auge (links vorher, rechts nachher). Sie blendet über opacity/transform ein und schließt nach 4 s oder per Tipp.
+  - Vorschau-Kantensteilheit: Porträt ×1,21, Ganzkörper ×1,23, Landschaft ×1,31 (vorher ×1,13/×1,12/×1,20), Gegenlicht ×0,96. Haare: Porträt ×1,30. 1:1 örtlicher Kontrast ×1,17–1,31, Überschwinger 0,2–0,7 % (Gegenlicht 2,7 %).
+- **Offen**:
+  - Gegenlicht: Licht formen bleibt schwach, und die globale Belichtung hält sofort an. Gebraucht wird „Motiv aufhellen“ als Vorschlag beim Halt.
+  - Ganzkörper: Der breite Lichtfleck wirkt um die Person wie ein Spot (aura +8).
+  - Dunkles Haar wird bei Licht formen in Ganzkörper/Gegenlicht etwas weicher (×0,83–0,92).
+  - Das Probebild der Grenze unterschätzt sehr feine Lichter-Zeichnung: Licht formen + Belichtung am Anschlag ergibt in der Vorschau 0,59 statt ≥ 0,75.
+  - Die Schärfe-Zielwerte aus dem Plan (×1,35) sind nicht ganz erreicht.
+  - Die Vorschau ist noch nicht schärfer verkleinert (C2).
+  - Alle Zeiten sind auf dem iPhone nicht gemessen.
+
 ## Dateien
 
-`index.html`, die ES-Module (`app.js`, `gl.js`, `regler.js`, `looks.js`, `analyse.js`, `auswahl.js`, `entfernen.js`, `hoch.js`, `batch.js`, `zuschnitt.js`, `modelle.js`, `personen.js`, `labor.js`, `modi.js`, `masken.js`, `maskenui.js`, `typen.js`, `rpc.js`), die Worker `wk-rechnen.js` und `wk-ki.js` sowie `sw.js` (Service Worker für den Offline-Betrieb). Es gibt keinen Build-Schritt. `labor.js` wird erst geladen, wenn ein Dokument Labor-Schritte hat oder die Oberfläche `app.labor()` ruft. `modi.js` (Oberfläche der Modi Licht, Schärfe, Bereiche, Haare, Hintergrund) lädt erst, wenn einer dieser Modi geöffnet wird. `masken.js` (Masken rechnen, rein, im Rechen-Worker) und `maskenui.js` (Oberfläche „Masken“) laden erst mit dem Modus „Masken“ bzw. wenn eine Maske neu gebaut werden muss.
+`index.html`, die ES-Module (`app.js`, `gl.js`, `regler.js`, `looks.js`, `analyse.js`, `auswahl.js`, `entfernen.js`, `hoch.js`, `batch.js`, `zuschnitt.js`, `modelle.js`, `personen.js`, `labor.js`, `modi.js`, `masken.js`, `maskenui.js`, `grenze.js`, `typen.js`, `rpc.js`), die Worker `wk-rechnen.js` und `wk-ki.js` sowie `sw.js` (Service Worker für den Offline-Betrieb). Es gibt keinen Build-Schritt. `labor.js` wird erst geladen, wenn ein Dokument Labor-Schritte hat oder die Oberfläche `app.labor()` ruft. `modi.js` (Oberfläche der Modi Licht, Schärfe, Bereiche, Haare, Hintergrund) lädt erst, wenn einer dieser Modi geöffnet wird. `masken.js` (Masken rechnen, rein, im Rechen-Worker) und `maskenui.js` (Oberfläche „Masken“) laden erst mit dem Modus „Masken“ bzw. wenn eine Maske neu gebaut werden muss.
 
 ## Modelle und Lizenzen
 
