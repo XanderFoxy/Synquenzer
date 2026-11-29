@@ -10,7 +10,7 @@
     'https://unpkg.com/opensheetmusicdisplay@1.8.9/build/opensheetmusicdisplay.min.js'
   ];
   var OSMD_SRI = 'sha384-fg0GMOE+ryaeFG8a+kaykJwFk/KI5rLyPkxfxxHjlfBbC8HkEuNcl44thRQD6MzE';
-  var ZOOMS = [0.55, 0.65, 0.75, 0.85, 1, 1.15, 1.3];
+  var ZOOMS = [0.55, 0.65, 0.75, 0.85, 0.95, 1.1, 1.25];
   var osmdVersprechen = null;
   function osmdLaden() {
     if (window.opensheetmusicdisplay) return Promise.resolve(window.opensheetmusicdisplay);
@@ -41,6 +41,11 @@
     '<rect x="8.5" y="2.5" width="12" height="16" rx="1.8" fill="currentColor" opacity=".18"/><rect x="8.5" y="2.5" width="12" height="16" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/>' +
     '<path d="M11 7h7M11 9.5h7M11 12h7M11 14.5h7" stroke="currentColor" stroke-width=".9"/><ellipse cx="13.2" cy="14.4" rx="1.6" ry="1.15" fill="currentColor"/><path d="M14.7 14.2V8.6" stroke="currentColor" stroke-width="1.1"/></svg>';
 
+  function naechsterZoom(z) {
+    var j = 0;
+    ZOOMS.forEach(function (x, i) { if (Math.abs(x - z) < Math.abs(ZOOMS[j] - z)) j = i; });
+    return j;
+  }
   function hatNoten(e, w) { return !!(e[w] && e[w].datei); }
   function startFassung(e) { return hatNoten(e, 'original') && e.original.art !== 'keine_erstfassung' ? 'original' : 'heute'; }
   function knopfName(e) { var o = e.original; return o.knopf + (o.jahr ? ' (' + o.jahr + ')' : ''); }
@@ -116,8 +121,8 @@
         W.quellenHtml(e.weiter) +
         H.nachbarn(l, i, function (y) { return fassungsHref(y); }, function (y) { return y.titel; }) + '</article>';
 
-      var A = aktuell = blattA = { e: e, w: w, osmd: null, st: null, sp: null, schritte: [], k: 0, start: 0, koepfe: {}, farbig: [], breite: 0, nr: 0,
-        zoom: ZOOMS.indexOf(+W.filter.blattZoom) >= 0 ? +W.filter.blattZoom : (window.innerWidth < 600 ? 0.75 : 0.9) };
+      var A = aktuell = blattA = { e: e, w: w, osmd: null, st: null, sp: null, schritte: [], k: 0, start: 0, koepfe: {}, farbig: {}, breite: 0, nr: 0,
+        zoom: ZOOMS[naechsterZoom(+W.filter.blattZoom || (window.innerWidth < 600 ? 0.75 : 0.95))] };
       var play = $('#nt-play', ziel);
       play.addEventListener('click', function () {
         if (!A.sp) return;
@@ -140,7 +145,7 @@
       });
       $$('[data-zoom]', ziel).forEach(function (b) {
         b.addEventListener('click', function () {
-          var j = ZOOMS.indexOf(A.zoom); if (j < 0) j = 2;
+          var j = naechsterZoom(A.zoom);
           j = Math.max(0, Math.min(ZOOMS.length - 1, j + (+b.dataset.zoom)));
           if (ZOOMS[j] === A.zoom) return;
           A.zoom = ZOOMS[j]; W.filterSetzen('blattZoom', A.zoom);
@@ -194,7 +199,7 @@
   function fassungLaden(A) {
     var e = A.e, w = A.w, f = e[w] || {}, nr = ++A.nr;
     if (A.sp) A.sp.stopp();
-    A.sp = null; A.st = null; A.start = 0; A.k = 0; A.schritte = []; A.farbig = [];
+    A.sp = null; A.st = null; A.start = 0; A.k = 0; A.schritte = []; A.farbig = {};
     var info = $('#bl-info'), q = $('#bl-quelle'), sp = $('#bl-spieler'), ohne = $('#bl-ohne'), play = $('#nt-play');
     if (info) info.innerHTML = infoHtml(e, w);
     if (q) q.innerHTML = quelleHtml(e, w);
@@ -260,7 +265,7 @@
     var box = $('#bl-osmd');
     if (!box || !A.osmd || !A.st) return;
     var pos = A.sp && A.sp.laeuft() ? A.sp.position() : A.start;
-    A.farbig = [];
+    A.farbig = {};
     A.osmd.zoom = A.zoom;
     A.osmd.render();
     A.breite = box.clientWidth;
@@ -283,23 +288,29 @@
     if (k < A.k || k - A.k > 48) { c.reset(); A.k = 0; }
     while (A.k < k && !c.iterator.EndReached) { c.next(); A.k++; }
   }
+  // Färbt die Noten unter dem Cursor rot – je System (0 = rechte, 1 = linke Hand). Gehaltene Noten bleiben rot,
+  // bis in derselben Hand eine neue Note oder Pause beginnt. Nur die Hand, die gerade erklingt.
   function markieren(A, an) {
-    A.farbig.forEach(function (g) { g.classList.remove('bl-an'); });
-    A.farbig = [];
-    if (!an || !A.osmd) return;
-    var hand = A.sp ? A.sp.hand : 'beide';
-    var noten = [];
+    if (!A.farbig || A.farbig.length !== undefined) A.farbig = A.farbig && A.farbig.length !== undefined ? { alle: A.farbig } : {};
+    function weg(k) { (A.farbig[k] || []).forEach(function (g) { g.classList.remove('bl-an'); }); delete A.farbig[k]; }
+    if (!an || !A.osmd) { Object.keys(A.farbig).forEach(weg); return; }
+    weg('alle');
+    var hand = A.sp ? A.sp.hand : 'beide', neu = {}, noten = [];
     try { noten = A.osmd.cursor.GNotesUnderCursor() || []; } catch (x) { noten = []; }
     noten.forEach(function (gn) {
       var n = gn.sourceNote;
-      if (!n || n.isRest()) return;
-      if (hand !== 'beide') {
-        var st = n.ParentStaff, idx = st && st.ParentInstrument ? st.ParentInstrument.Staves.indexOf(st) : 0;
-        if ((hand === 'rechts') !== (idx === 0)) return;
-      }
+      if (!n) return;
+      var st = n.ParentStaff, idx = st && st.ParentInstrument ? Math.max(0, st.ParentInstrument.Staves.indexOf(st)) : 0;
+      if (!neu[idx]) neu[idx] = [];
+      if (n.isRest()) return;
       var g = gn.getSVGGElement ? gn.getSVGGElement() : null;
-      if (g) { g.classList.add('bl-an'); A.farbig.push(g); }
+      if (g && neu[idx].indexOf(g) < 0) neu[idx].push(g);
     });
+    Object.keys(neu).forEach(function (k) {
+      weg(k);
+      if (hand === 'beide' || (hand === 'rechts') === (k === '0')) { neu[k].forEach(function (g) { g.classList.add('bl-an'); }); A.farbig[k] = neu[k]; }
+    });
+    Object.keys(A.farbig).forEach(function (k) { if (hand !== 'beide' && (hand === 'rechts') !== (k === '0')) weg(k); });
   }
   function blattZeit(A, q, ohneScroll) {
     var s = A.schritte;
@@ -334,7 +345,10 @@
   function blattAntippen(A, ev) {
     if (!A.sp || !A.schritte.length) return;
     var box = $('#bl-osmd'), r = box.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
-    var zeile = A.schritte.filter(function (s) { return y >= s.y - 12 && y <= s.y + s.h + 12; });
+    if (y < 0 || y > r.height) return;
+    var abst = function (s) { return y < s.y ? s.y - y : y > s.y + s.h ? y - s.y - s.h : 0; }, best = Infinity;
+    A.schritte.forEach(function (s) { best = Math.min(best, abst(s)); });
+    var zeile = A.schritte.filter(function (s) { return abst(s) === best; });
     if (!zeile.length) return;
     var z = zeile[0];
     zeile.forEach(function (s) { if (s.x <= x + 6) z = s; });

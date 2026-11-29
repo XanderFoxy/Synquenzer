@@ -1,77 +1,204 @@
 {
-"land": "Kanada", "iso2": "CA",
-"referenz": {
- "name_des_gerichts": "Poutine (Pommes mit Käsebruch und Bratensoße)",
- "schon_vorhanden": true,
- "warum": "Kanada hat kein offizielles Nationalgericht. Die englische Wikipedia nennt als Nationalgerichte Poutine und Butter Tarts, die Liste der Nationalgerichte zusätzlich Donair, Nanaimo Bar und Tourtière. Die Poutine ist im In- und Ausland das bekannteste kanadische Gericht. Ehrlich zum Streit: Sie stammt aus Québec und war lange regional; die Butter Tart aus Ontario gilt manchen als das kanadischere Gericht (jetzt ergänzt).",
- "q": ["Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine", "National dish – Wikipedia (englisch), Abschnitt Canada|https://en.wikipedia.org/wiki/National_dish"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Tourtière (Fleischpastete aus Québec)",
- "original": "Tourtière",
- "kurz": "Eine gedeckte Pastete mit fein gewürztem Schweinehack, Zwiebel, Zimt und Nelke – in Québec das Essen für den Weihnachtsabend und Silvester.",
- "herkunft": "Die Tourtière ist eine traditionelle Fleischpastete der französischsprachigen Kanadier in Québec und gehört zum Réveillon, dem Festessen nach der Christmette und an Silvester. Entgegen einer verbreiteten Annahme leitet sich der Name nicht von der Wandertaube (französisch tourte) ab, die heute ausgestorben ist, sondern von der tiefen Backform, der tourtière. Je nach Region wird sie aus Schweine-, Rind- oder Kalbfleisch, in der Region Saguenay–Lac-Saint-Jean als tiefe Pastete mit Wild und Kartoffelwürfeln gebacken.",
- "urrezept": "Gehacktes Schweinefleisch wird mit Zwiebel, Kartoffel und Gewürzen wie Zimt, Nelke und Piment gegart, in eine mit Mürbeteig ausgelegte Form gefüllt, gedeckt und gebacken.",
- "heute": "Zu den Feiertagen in fast jeder Québecer Familie, warm mit Ketchup, Rote-Bete-Pickles oder Chutney; im Handel auch fertig gebacken.",
- "echt_tipps": ["Die Füllung mit etwas zerdrückter Kartoffel binden – so lässt sich die Pastete sauber schneiden", "Zimt, Nelke und Piment sparsam, aber deutlich", "Füllung vollständig abkühlen lassen, bevor sie in den Teig kommt", "Mit Ketchup oder Fruchtchutney servieren, wie in Québec üblich"],
- "bv": ["Saguenay–Lac-Saint-Jean|Region in Québec mit einer eigenen, tiefen Tourtière aus mehreren Fleischsorten und Kartoffelwürfeln."],
- "z": ["375|g|Weizenmehl", "1|TL|Salz", "220|g|kalte Butter oder Schmalz", "7|EL|Eiswasser", "700|g|Schweinehackfleisch", "1|Stk|große Zwiebel, fein gehackt", "1|Zehe|Knoblauch", "1|Stk|mehligkochende Kartoffel, gekocht und zerdrückt", "200|ml|Wasser oder Brühe", "0.5|TL|Zimt", "0.25|TL|gemahlene Nelke", "0.25|TL|gemahlener Piment", "1|TL|getrocknetes Bohnenkraut", "1|TL|Salz", "0.5|TL|schwarzer Pfeffer", "1|Stk|Ei zum Bestreichen"],
- "portionen": 6,
- "schritte": ["Mehl, Salz und kaltes Fett zu Krümeln reiben, Eiswasser zugeben und rasch zu einem Teig zusammenfügen. Halbieren und 1 Stunde kühlen.", "Hackfleisch, Zwiebel, Knoblauch, Wasser und Gewürze in einem Topf verrühren und bei kleiner Hitze 30 Minuten unter gelegentlichem Rühren köcheln, bis die Flüssigkeit fast verdampft ist.", "Zerdrückte Kartoffel unterrühren, abschmecken und vollständig abkühlen lassen.", "Ofen auf 200 °C vorheizen. Eine Teighälfte ausrollen und eine Pie-Form (23 cm) auslegen, Füllung einfüllen.", "Mit der zweiten Teigplatte decken, Ränder zusammendrücken, Dampflöcher einschneiden und mit Ei bestreichen.", "15 Minuten backen, dann bei 180 °C weitere 30–35 Minuten goldbraun backen. Warm servieren."],
- "zeit_min": 150, "schwierigkeit": "mittel",
- "q": ["Tourtière – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tourti%C3%A8re", "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine"],
- "wb": false, "wbg": "Außerhalb Kanadas kaum bekannt oder erhältlich."
-},
-{
- "name": "Butter Tarts (Törtchen mit Butter-Sirup-Füllung)",
- "original": "Butter tarts",
- "kurz": "Kleine Mürbeteigtörtchen mit einer Füllung aus Butter, braunem Zucker und Ei, außen knusprig und innen leicht flüssig, oft mit Rosinen – der Stolz vieler Orte in Ontario.",
- "herkunft": "Butter Tarts gelten als typisch kanadisch, besonders für Ontario. Das früheste veröffentlichte kanadische Rezept stammt aus Barrie in Ontario und steht im Kochbuch des Frauenvereins des Royal Victoria Hospital von 1900. Ähnliche Zucker-Butter-Füllungen kennt man aus Schottland und aus dem Zuckerkuchen (tarte au sucre) Québecs. Heute gibt es in Ontario eigene Butter-Tart-Feste und -Routen; über Rosinen oder Pekannüsse in der Füllung wird gern gestritten.",
- "urrezept": "Mürbeteig in kleinen Förmchen wird mit einer Mischung aus Butter, Zucker, Ei und Sirup gefüllt und gebacken, bis die Füllung am Rand fest und in der Mitte noch weich ist.",
- "heute": "In Bäckereien, auf Bauernmärkten und zu Hause; die Füllung ist mal fest, mal „runny“ (flüssig), mit Rosinen, Pekannüssen oder ganz pur.",
- "echt_tipps": ["Brauner Zucker und etwas Ahorn- oder Zuckerrübensirup geben die Karamellnote", "Förmchen nur zu zwei Dritteln füllen, die Masse steigt", "Nicht zu lange backen, sonst wird die Füllung fest statt sämig", "Rosinen vorher kurz in heißem Wasser quellen lassen"],
- "bv": ["Midland, Ontario|Veranstaltet ein großes jährliches Butter-Tart-Festival mit Wettbewerb."],
- "z": ["250|g|Weizenmehl", "0.5|TL|Salz", "150|g|kalte Butter", "4|EL|Eiswasser", "80|g|weiche Butter für die Füllung", "180|g|brauner Zucker", "80|ml|Ahornsirup oder heller Sirup", "1|Stk|Ei", "1|TL|Vanilleextrakt", "1|TL|Apfelessig", "1|Prise|Salz", "60|g|Rosinen (nach Belieben)"],
- "portionen": 12,
- "schritte": ["Mehl, Salz und kalte Butter zu Krümeln reiben, Eiswasser einarbeiten, zu einer Kugel formen und 30 Minuten kühlen.", "Ofen auf 200 °C vorheizen. Teig 3 mm dünn ausrollen, Kreise von 10 cm ausstechen und in die Mulden eines Muffinblechs drücken.", "Weiche Butter, braunen Zucker, Sirup, Ei, Vanille, Essig und Salz glatt verrühren.", "Einige Rosinen in jedes Törtchen geben und die Füllung zu zwei Dritteln einfüllen.", "12–15 Minuten backen, bis der Teig goldbraun ist und die Füllung blubbert.", "Im Blech 10 Minuten abkühlen lassen, dann vorsichtig herauslösen."],
- "zeit_min": 75, "schwierigkeit": "leicht",
- "q": ["Butter tart – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Butter_tart", "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine"],
- "wb": false, "wbg": "Außerhalb Kanadas kaum bekannt."
-},
-{
- "name": "Nanaimo Bars (Schichtschnitten ohne Backen)",
- "original": "Nanaimo bars",
- "kurz": "Drei Schichten ohne Backen: ein Boden aus Keksbröseln, Kokos und Nüssen, eine Vanille-Buttercreme und oben Schokolade – benannt nach der Stadt Nanaimo in British Columbia.",
- "herkunft": "Die Schnitten sind nach der Stadt Nanaimo auf Vancouver Island benannt. Das früheste sicher belegte gedruckte Rezept unter diesem Namen steht 1953 in einem Kochbuch einer Zeitung aus Vancouver; ähnliche Rezepte kursierten vorher unter anderen Namen, und eine Lebensmittelgeografin führt den Boden auf ein Rezept für ungebackenen Schokoladenkuchen von 1947 zurück. Wer die Schnitten erfand, ist daher ungeklärt. Die Stadt Nanaimo hat sie zu ihrem Wahrzeichen gemacht.",
- "urrezept": "Ein Boden aus Butter, Zucker, Kakao, Ei, Keksbröseln, Kokosraspeln und Nüssen wird in eine Form gedrückt, mit einer Creme aus Butter, Vanillepuddingpulver und Puderzucker bestrichen und mit geschmolzener Schokolade überzogen.",
- "heute": "In Cafés, Bäckereien und auf Kuchenbuffets in ganz Kanada, auch mit Erdnussbutter, Minze oder Mokka in der mittleren Schicht.",
- "echt_tipps": ["Jede Schicht gut fest werden lassen, bevor die nächste kommt", "Vanillepuddingpulver gibt der Creme ihre Farbe und den typischen Geschmack", "Schokolade mit etwas Butter schmelzen, dann bricht sie beim Schneiden nicht", "Mit einem in heißes Wasser getauchten Messer schneiden"],
- "bv": ["Nanaimo, British Columbia|Die namensgebende Stadt bewirbt die Schnitten als Wahrzeichen."],
- "z": ["120|g|Butter für den Boden", "50|g|Zucker", "5|EL|Kakaopulver", "1|Stk|Ei", "200|g|Butterkekse, fein zerbröselt", "60|g|Kokosraspeln", "50|g|Walnüsse oder Mandeln, gehackt", "100|g|weiche Butter für die Creme", "3|EL|Sahne", "2|EL|Vanillepuddingpulver", "250|g|Puderzucker", "150|g|Zartbitterschokolade", "20|g|Butter für die Glasur"],
- "portionen": 16,
- "schritte": ["Butter, Zucker und Kakao im Wasserbad schmelzen, das verquirlte Ei einrühren und unter Rühren 2 Minuten erhitzen, bis die Masse etwas dicker wird.", "Vom Herd nehmen, Keksbrösel, Kokos und Nüsse unterrühren und fest in eine mit Backpapier ausgelegte quadratische Form (20 cm) drücken. 30 Minuten kühlen.", "Weiche Butter, Sahne, Puddingpulver und Puderzucker zu einer glatten Creme schlagen, auf den Boden streichen und 30 Minuten kühlen.", "Schokolade mit der Butter schmelzen, etwas abkühlen lassen und über die Creme streichen.", "Mindestens 1 Stunde kühlen, dann in 16 Quadrate schneiden."],
- "zeit_min": 150, "schwierigkeit": "leicht",
- "q": ["Nanaimo bar – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nanaimo_bar"],
- "wb": false, "wbg": "Außerhalb Nordamerikas kaum bekannt."
-},
-{
- "name": "Bannock (Pfannenbrot der Indigenen Kanadas)",
- "original": "Bannock (auch Indian bread, frybread; Inuktitut: palauga)",
- "kurz": "Ein schnelles, dickes Fladenbrot aus Mehl, Backpulver, Fett und Wasser, in der Pfanne, am Stock über dem Feuer oder frittiert – das verbreitetste Gericht der Indigenen Küche Kanadas, von der Arktis bis zur Pazifikküste.",
- "herkunft": "Bannock ist heute ein Brot der First Nations, Inuit und Métis in ganz Kanada; die kanadische Küchengeschichte nennt es das universellste Gericht der Indigenen Küche. Woher es stammt, ist umstritten: Brote aus Mais, Wurzeln und Baumsaft gab es wohl schon vor dem Kontakt mit Europäern, der Name und die Form mit Weizenmehl kamen dagegen vermutlich mit schottischen Pelzhändlern, deren „bannock“ ein flaches Hafer- oder Gerstenbrot war. Für viele Indigene ist Bannock zugleich ein Zeichen des Überlebens, weil Mehl, Fett und Backpulver zu den Rationen gehörten, mit denen Gemeinschaften nach dem Verlust ihres Landes auskommen mussten.",
- "urrezept": "Mehl, Backpulver, Salz, Fett und Wasser werden rasch zu einem Teig verbunden, flach gedrückt und in der Eisenpfanne, auf heißen Steinen oder um einen Stock gewickelt über dem Feuer gebacken.",
- "heute": "Zu Suppen und Eintöpfen, bei Powwows frittiert mit Zucker oder Marmelade, als „bannock tacos“ mit Hackfleisch und in modernen Indigenen Restaurants mit Beeren.",
- "echt_tipps": ["Teig nur kurz zusammenkneten, sonst wird er zäh", "In einer gusseisernen Pfanne mit etwas Schmalz bei mittlerer Hitze backen", "Für die frittierte Form Teig dünner drücken und in der Mitte ein kleines Loch machen", "Sofort warm essen"],
- "bv": [],
- "z": ["300|g|Weizenmehl", "1|EL|Backpulver", "1|TL|Salz", "1|EL|Zucker (nach Belieben)", "40|g|Schmalz oder Butter, geschmolzen", "220|ml|Wasser oder Milch", "2|EL|Schmalz oder Öl für die Pfanne"],
- "portionen": 4,
- "schritte": ["Mehl, Backpulver, Salz und Zucker in einer Schüssel mischen.", "Geschmolzenes Fett und Wasser zugeben und mit einer Gabel nur so lange rühren, bis ein weicher Teig entsteht.", "Teig mit bemehlten Händen zu einem runden Fladen von etwa 2 cm Dicke drücken.", "Fett in einer gusseisernen Pfanne bei mittlerer Hitze erhitzen, den Fladen hineinlegen und zugedeckt 8–10 Minuten backen, bis die Unterseite goldbraun ist.", "Wenden und weitere 8–10 Minuten backen, bis er durchgebacken ist. In Stücke reißen und warm servieren."],
- "zeit_min": 30, "schwierigkeit": "leicht",
- "q": ["Bannock (Indigenous American food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bannock_(Indigenous_American_food)", "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine"],
- "wb": false, "wbg": "Außerhalb Nordamerikas kaum bekannt."
-}
-]
+ "land": "Kanada",
+ "iso2": "CA",
+ "referenz": {
+  "name_des_gerichts": "Poutine (Pommes mit Käsebruch und Bratensoße)",
+  "schon_vorhanden": true,
+  "warum": "Kanada hat kein offizielles Nationalgericht. Die englische Wikipedia nennt als Nationalgerichte Poutine und Butter Tarts, die Liste der Nationalgerichte zusätzlich Donair, Nanaimo Bar und Tourtière. Die Poutine ist im In- und Ausland das bekannteste kanadische Gericht. Ehrlich zum Streit: Sie stammt aus Québec und war lange regional; die Butter Tart aus Ontario gilt manchen als das kanadischere Gericht (jetzt ergänzt).",
+  "q": [
+   "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine",
+   "National dish – Wikipedia (englisch), Abschnitt Canada|https://en.wikipedia.org/wiki/National_dish"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Tourtière (Fleischpastete aus Québec)",
+   "original": "Tourtière",
+   "kurz": "Eine gedeckte Pastete mit fein gewürztem Schweinehack, Zwiebel, Zimt und Nelke – in Québec das Essen für den Weihnachtsabend und Silvester.",
+   "herkunft": "Die Tourtière ist eine traditionelle Fleischpastete der französischsprachigen Kanadier in Québec und gehört zum Réveillon, dem Festessen nach der Christmette und an Silvester. Entgegen einer verbreiteten Annahme leitet sich der Name nicht von der Wandertaube (französisch tourte) ab, die heute ausgestorben ist, sondern von der tiefen Backform, der tourtière. Je nach Region wird sie aus Schweine-, Rind- oder Kalbfleisch, in der Region Saguenay–Lac-Saint-Jean als tiefe Pastete mit Wild und Kartoffelwürfeln gebacken.",
+   "urrezept": "Gehacktes Schweinefleisch wird mit Zwiebel, Kartoffel und Gewürzen wie Zimt, Nelke und Piment gegart, in eine mit Mürbeteig ausgelegte Form gefüllt, gedeckt und gebacken.",
+   "heute": "Zu den Feiertagen in fast jeder Québecer Familie, warm mit Ketchup, Rote-Bete-Pickles oder Chutney; im Handel auch fertig gebacken.",
+   "echt_tipps": [
+    "Die Füllung mit etwas zerdrückter Kartoffel binden – so lässt sich die Pastete sauber schneiden",
+    "Zimt, Nelke und Piment sparsam, aber deutlich",
+    "Füllung vollständig abkühlen lassen, bevor sie in den Teig kommt",
+    "Mit Ketchup oder Fruchtchutney servieren, wie in Québec üblich"
+   ],
+   "bv": [
+    "Saguenay–Lac-Saint-Jean|Region in Québec mit einer eigenen, tiefen Tourtière aus mehreren Fleischsorten und Kartoffelwürfeln."
+   ],
+   "z": [
+    "375|g|Weizenmehl",
+    "1|TL|Salz",
+    "220|g|kalte Butter oder Schmalz",
+    "7|EL|Eiswasser",
+    "700|g|Schweinehackfleisch",
+    "1|Stk|große Zwiebel, fein gehackt",
+    "1|Zehe|Knoblauch",
+    "1|Stk|mehligkochende Kartoffel, gekocht und zerdrückt",
+    "200|ml|Wasser oder Brühe",
+    "0.5|TL|Zimt",
+    "0.25|TL|gemahlene Nelke",
+    "0.25|TL|gemahlener Piment",
+    "1|TL|getrocknetes Bohnenkraut",
+    "1|TL|Salz",
+    "0.5|TL|schwarzer Pfeffer",
+    "1|Stk|Ei zum Bestreichen"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Mehl, Salz und kaltes Fett zu Krümeln reiben, Eiswasser zugeben und rasch zu einem Teig zusammenfügen. Halbieren und 1 Stunde kühlen.",
+    "Hackfleisch, Zwiebel, Knoblauch, Wasser und Gewürze in einem Topf verrühren und bei kleiner Hitze 30 Minuten unter gelegentlichem Rühren köcheln, bis die Flüssigkeit fast verdampft ist.",
+    "Zerdrückte Kartoffel unterrühren, abschmecken und vollständig abkühlen lassen.",
+    "Ofen auf 200 °C vorheizen. Eine Teighälfte ausrollen und eine Pie-Form (23 cm) auslegen, Füllung einfüllen.",
+    "Mit der zweiten Teigplatte decken, Ränder zusammendrücken, Dampflöcher einschneiden und mit Ei bestreichen.",
+    "15 Minuten backen, dann bei 180 °C weitere 30–35 Minuten goldbraun backen. Warm servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Tourtière – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tourti%C3%A8re",
+    "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Kanadas kaum bekannt oder erhältlich."
+  },
+  {
+   "name": "Butter Tarts (Törtchen mit Butter-Sirup-Füllung)",
+   "original": "Butter tarts",
+   "kurz": "Kleine Mürbeteigtörtchen mit einer Füllung aus Butter, braunem Zucker und Ei, außen knusprig und innen leicht flüssig, oft mit Rosinen – der Stolz vieler Orte in Ontario.",
+   "herkunft": "Butter Tarts gelten als typisch kanadisch, besonders für Ontario. Das früheste veröffentlichte kanadische Rezept stammt aus Barrie in Ontario und steht im Kochbuch des Frauenvereins des Royal Victoria Hospital von 1900. Ähnliche Zucker-Butter-Füllungen kennt man aus Schottland und aus dem Zuckerkuchen (tarte au sucre) Québecs. Heute gibt es in Ontario eigene Butter-Tart-Feste und -Routen; über Rosinen oder Pekannüsse in der Füllung wird gern gestritten.",
+   "urrezept": "Mürbeteig in kleinen Förmchen wird mit einer Mischung aus Butter, Zucker, Ei und Sirup gefüllt und gebacken, bis die Füllung am Rand fest und in der Mitte noch weich ist.",
+   "heute": "In Bäckereien, auf Bauernmärkten und zu Hause; die Füllung ist mal fest, mal „runny“ (flüssig), mit Rosinen, Pekannüssen oder ganz pur.",
+   "echt_tipps": [
+    "Brauner Zucker und etwas Ahorn- oder Zuckerrübensirup geben die Karamellnote",
+    "Förmchen nur zu zwei Dritteln füllen, die Masse steigt",
+    "Nicht zu lange backen, sonst wird die Füllung fest statt sämig",
+    "Rosinen vorher kurz in heißem Wasser quellen lassen"
+   ],
+   "bv": [
+    "Midland, Ontario|Veranstaltet ein großes jährliches Butter-Tart-Festival mit Wettbewerb."
+   ],
+   "z": [
+    "250|g|Weizenmehl",
+    "0.5|TL|Salz",
+    "150|g|kalte Butter",
+    "4|EL|Eiswasser",
+    "80|g|weiche Butter für die Füllung",
+    "180|g|brauner Zucker",
+    "80|ml|Ahornsirup oder heller Sirup",
+    "1|Stk|Ei",
+    "1|TL|Vanilleextrakt",
+    "1|TL|Apfelessig",
+    "1|Prise|Salz",
+    "60|g|Rosinen (nach Belieben)"
+   ],
+   "portionen": 12,
+   "schritte": [
+    "Mehl, Salz und kalte Butter zu Krümeln reiben, Eiswasser einarbeiten, zu einer Kugel formen und 30 Minuten kühlen.",
+    "Ofen auf 200 °C vorheizen. Teig 3 mm dünn ausrollen, Kreise von 10 cm ausstechen und in die Mulden eines Muffinblechs drücken.",
+    "Weiche Butter, braunen Zucker, Sirup, Ei, Vanille, Essig und Salz glatt verrühren.",
+    "Einige Rosinen in jedes Törtchen geben und die Füllung zu zwei Dritteln einfüllen.",
+    "12–15 Minuten backen, bis der Teig goldbraun ist und die Füllung blubbert.",
+    "Im Blech 10 Minuten abkühlen lassen, dann vorsichtig herauslösen."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Butter tart – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Butter_tart",
+    "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Kanadas kaum bekannt."
+  },
+  {
+   "name": "Nanaimo Bars (Schichtschnitten ohne Backen)",
+   "original": "Nanaimo bars",
+   "kurz": "Drei Schichten ohne Backen: ein Boden aus Keksbröseln, Kokos und Nüssen, eine Vanille-Buttercreme und oben Schokolade – benannt nach der Stadt Nanaimo in British Columbia.",
+   "herkunft": "Die Schnitten sind nach der Stadt Nanaimo auf Vancouver Island benannt. Das früheste sicher belegte gedruckte Rezept unter diesem Namen steht 1953 in einem Kochbuch einer Zeitung aus Vancouver; ähnliche Rezepte kursierten vorher unter anderen Namen, und eine Lebensmittelgeografin führt den Boden auf ein Rezept für ungebackenen Schokoladenkuchen von 1947 zurück. Wer die Schnitten erfand, ist daher ungeklärt. Die Stadt Nanaimo hat sie zu ihrem Wahrzeichen gemacht.",
+   "urrezept": "Ein Boden aus Butter, Zucker, Kakao, Ei, Keksbröseln, Kokosraspeln und Nüssen wird in eine Form gedrückt, mit einer Creme aus Butter, Vanillepuddingpulver und Puderzucker bestrichen und mit geschmolzener Schokolade überzogen.",
+   "heute": "In Cafés, Bäckereien und auf Kuchenbuffets in ganz Kanada, auch mit Erdnussbutter, Minze oder Mokka in der mittleren Schicht.",
+   "echt_tipps": [
+    "Jede Schicht gut fest werden lassen, bevor die nächste kommt",
+    "Vanillepuddingpulver gibt der Creme ihre Farbe und den typischen Geschmack",
+    "Schokolade mit etwas Butter schmelzen, dann bricht sie beim Schneiden nicht",
+    "Mit einem in heißes Wasser getauchten Messer schneiden"
+   ],
+   "bv": [
+    "Nanaimo, British Columbia|Die namensgebende Stadt bewirbt die Schnitten als Wahrzeichen."
+   ],
+   "z": [
+    "120|g|Butter für den Boden",
+    "50|g|Zucker",
+    "5|EL|Kakaopulver",
+    "1|Stk|Ei",
+    "200|g|Butterkekse, fein zerbröselt",
+    "60|g|Kokosraspeln",
+    "50|g|Walnüsse oder Mandeln, gehackt",
+    "100|g|weiche Butter für die Creme",
+    "3|EL|Sahne",
+    "2|EL|Vanillepuddingpulver",
+    "250|g|Puderzucker",
+    "150|g|Zartbitterschokolade",
+    "20|g|Butter für die Glasur"
+   ],
+   "portionen": 16,
+   "schritte": [
+    "Butter, Zucker und Kakao im Wasserbad schmelzen, das verquirlte Ei einrühren und unter Rühren 2 Minuten erhitzen, bis die Masse etwas dicker wird.",
+    "Vom Herd nehmen, Keksbrösel, Kokos und Nüsse unterrühren und fest in eine mit Backpapier ausgelegte quadratische Form (20 cm) drücken. 30 Minuten kühlen.",
+    "Weiche Butter, Sahne, Puddingpulver und Puderzucker zu einer glatten Creme schlagen, auf den Boden streichen und 30 Minuten kühlen.",
+    "Schokolade mit der Butter schmelzen, etwas abkühlen lassen und über die Creme streichen.",
+    "Mindestens 1 Stunde kühlen, dann in 16 Quadrate schneiden."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Nanaimo bar – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nanaimo_bar"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Nordamerikas kaum bekannt."
+  },
+  {
+   "name": "Bannock (Pfannenbrot der Indigenen Kanadas)",
+   "original": "Bannock (auch Indian bread, frybread, alatiq)",
+   "kurz": "Ein schnelles, dickes Fladenbrot aus Mehl, Backpulver, Fett und Wasser, in der Pfanne, am Stock über dem Feuer oder frittiert – das verbreitetste Gericht der Indigenen Küche Kanadas, von der Arktis bis zur Pazifikküste.",
+   "herkunft": "Bannock ist heute ein Brot der First Nations, Inuit und Métis in ganz Kanada; die Darstellung der kanadischen Küche nennt es das universellste Gericht der Indigenen Küche, gebacken in der Arktis ebenso wie in den Prärien und an der Pazifikküste. Woher es stammt, ist umstritten: Brote aus Mais, Wurzeln und Baumsaft gab es wohl schon vor dem Kontakt mit Europäern; nach anderen Angaben brachten schottische Pelzhändler Brot und Namen mit – ihr „bannock“ war ein flaches Hafer- oder Gerstenbrot. Wieder andere Quellen sehen den Ursprung des frittierten Frybread erst in den 1860er-Jahren bei den in Fort Sumner internierten Navajo, die mit Mehlrationen auskommen mussten.",
+   "urrezept": "Mehl, Backpulver, Salz, Fett und Wasser werden rasch zu einem Teig verbunden, flach gedrückt und in der Eisenpfanne, auf heißen Steinen oder um einen Stock gewickelt über dem Feuer gebacken.",
+   "heute": "Zu Suppen und Eintöpfen, bei Powwows frittiert mit Zucker oder Marmelade, als „bannock tacos“ mit Hackfleisch und in modernen Indigenen Restaurants mit Beeren.",
+   "echt_tipps": [
+    "Teig nur kurz zusammenkneten, sonst wird er zäh",
+    "In einer gusseisernen Pfanne mit etwas Schmalz bei mittlerer Hitze backen",
+    "Für die frittierte Form Teig dünner drücken und in der Mitte ein kleines Loch machen",
+    "Sofort warm essen"
+   ],
+   "bv": [],
+   "z": [
+    "300|g|Weizenmehl",
+    "1|EL|Backpulver",
+    "1|TL|Salz",
+    "1|EL|Zucker (nach Belieben)",
+    "40|g|Schmalz oder Butter, geschmolzen",
+    "220|ml|Wasser oder Milch",
+    "2|EL|Schmalz oder Öl für die Pfanne"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Backpulver, Salz und Zucker in einer Schüssel mischen.",
+    "Geschmolzenes Fett und Wasser zugeben und mit einer Gabel nur so lange rühren, bis ein weicher Teig entsteht.",
+    "Teig mit bemehlten Händen zu einem runden Fladen von etwa 2 cm Dicke drücken.",
+    "Fett in einer gusseisernen Pfanne bei mittlerer Hitze erhitzen, den Fladen hineinlegen und zugedeckt 8–10 Minuten backen, bis die Unterseite goldbraun ist.",
+    "Wenden und weitere 8–10 Minuten backen, bis er durchgebacken ist. In Stücke reißen und warm servieren."
+   ],
+   "zeit_min": 30,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Bannock (Indigenous American food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bannock_(Indigenous_American_food)",
+    "Canadian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Canadian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Nordamerikas kaum bekannt."
+  }
+ ]
 }

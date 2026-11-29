@@ -8,7 +8,8 @@ US6 MX6 BR5 PE5 AR4 CA4 CU2 JM3 CO3 CL3 VE3 EC3 BO2 PY2 UY2 GY2 SR2 | AG1 BS1 BB
 ## Bausteinformat (bau-amerika-ozeanien.json/XX.json)
 zutaten als "menge|einheit|zutat", quellen als "titel|url", beruehmte_versionen als "wer|was"; bauen.py wandelt um.
 ## Länder fertig (Bausteine)
-- US (7 neu, Fakten per Wiki geprüft)
+- US (7 neu), MX (6), BR (5), PE (5), AR (4), CA (4) – Fakten per en-Wiki geprüft
+- Hinweis: es./pt.wikipedia per Proxy gesperrt (403), en/de gehen; holen.py mit Pausen (429)
 ## Werkzeuge
 - _recherche-ao/bauen.py baut Ziel-JSON + prüft; _recherche-ao/holen.py holt Wiki-Text (wiki/)
 ## Nächster Schritt

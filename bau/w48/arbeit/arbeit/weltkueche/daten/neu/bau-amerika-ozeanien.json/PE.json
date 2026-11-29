@@ -1,95 +1,259 @@
 {
-"land": "Peru", "iso2": "PE",
-"referenz": {
- "name_des_gerichts": "Ceviche (in Limettensaft gegarter roher Fisch)",
- "schon_vorhanden": true,
- "warum": "Peru hat das Ceviche zum Kulturerbe der Nation erklärt und ihm einen eigenen Feiertag gewidmet; 2023 nahm die UNESCO das peruanische Ceviche in die Liste des immateriellen Kulturerbes der Menschheit auf. Die englische Wikipedia nennt als Nationalgerichte Ceviche und Pollo a la brasa. Im Ausland ist Ceviche das bekannteste peruanische Gericht. Ehrlich zum Streit: Im Alltag essen Peruaner wohl am häufigsten Pollo a la brasa (jetzt ergänzt).",
- "q": ["National dish – Wikipedia (englisch), Abschnitt Peru|https://en.wikipedia.org/wiki/National_dish", "Ceviche – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ceviche", "Peruanisches Ceviche – UNESCO|https://ich.unesco.org/en/RL/practices-and-meanings-associated-with-the-preparation-and-consumption-of-ceviche-an-expression-of-peruvian-traditional-cuisine-01929"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [
- {"gericht": "Ceviche (in Limettensaft gegarter roher Fisch)", "grund": "Unter dem Namen auf allen Kontinenten bekannt und auch in Fisch-, Fusion- und Hotelrestaurants angeboten, nicht nur in peruanischen Lokalen."}
-],
-"neue_gerichte": [
-{
- "name": "Pollo a la brasa (peruanisches Grillhähnchen)",
- "original": "Pollo a la brasa",
- "kurz": "Ein ganzes Hähnchen, mit Knoblauch, Kreuzkümmel, Sojasauce und dunklem Bier mariniert und am Drehspieß über Holzkohle knusprig gegart – mit Pommes, Salat und grüner Chilisoße das Lieblingsessen Perus.",
- "herkunft": "Pollo a la brasa entstand in den 1950er-Jahren am Stadtrand von Lima. Als Erfinder gilt der Schweizer Einwanderer Roger Schuler, der in seinem Landgasthof La Granja Azul Hähnchen am Drehspieß über Holzkohle garte und sie mit den Händen essen ließ; dazu entwickelte er mit einem Partner einen Grill mit mehreren Spießen. Die Würzmischung bekam ihren peruanischen Charakter durch Ají, Knoblauch und Kreuzkümmel. Heute gibt es in Peru Tausende Pollerías, und das Land feiert jedes Jahr im Juli einen eigenen Tag des Pollo a la brasa.",
- "urrezept": "Hähnchen wird über Nacht in einer Marinade aus Salz, Knoblauch, Kreuzkümmel und Gewürzen eingelegt und am Drehspieß über Holzkohle gegart; serviert mit Pommes frites.",
- "heute": "Als Viertel-, halbes oder ganzes Hähnchen mit dicken Pommes, Salat und Soßen – vor allem einer grünen Ají-Soße mit Huacatay (Schwarzer Minze) und Mayonnaise. Am Sonntag ist es das Familienessen schlechthin.",
- "echt_tipps": ["Mindestens 6 Stunden, besser über Nacht marinieren", "Ají-panca-Paste und etwas Sojasauce geben die dunkle Farbe", "Ohne Drehspieß im Ofen auf einem Gitter bei 200 °C, über einer Schale Wasser", "Grüne Soße: Ají amarillo oder Jalapeño, Koriander, Huacatay, Limette, Mayonnaise"],
- "bv": ["La Granja Azul (Santa Clara, bei Lima)|Gasthof, in dem Roger Schuler das Gericht in den 1950er-Jahren bekannt gemacht haben soll."],
- "z": ["1.6|kg|ganzes Hähnchen", "6|Zehen|Knoblauch", "2|EL|Ají-panca-Paste (ersatzweise 1 EL edelsüßes Paprikapulver und 1 TL Chilipaste)", "2|EL|Sojasauce", "100|ml|dunkles Bier", "2|EL|Limettensaft", "2|TL|gemahlener Kreuzkümmel", "1|TL|getrockneter Oregano", "1|TL|Paprikapulver, geräuchert", "2|TL|Salz", "1|TL|schwarzer Pfeffer", "2|EL|Öl", "2|Stk|grüne Chilis (Ají amarillo oder Jalapeño)", "1|Bund|Koriandergrün", "4|EL|Mayonnaise", "1|kg|festkochende Kartoffeln für Pommes"],
- "portionen": 4,
- "schritte": ["Knoblauch, Ají-panca-Paste, Sojasauce, Bier, Limettensaft, Kreuzkümmel, Oregano, Paprika, Salz, Pfeffer und Öl glatt pürieren.", "Hähnchen innen und außen damit einreiben, auch unter die Haut, und über Nacht zugedeckt im Kühlschrank marinieren.", "Ofen auf 200 °C vorheizen (oder Drehspieß über Holzkohle). Hähnchen auf ein Gitter über eine Fettpfanne mit etwas Wasser setzen.", "60–75 Minuten garen, bis die Haut dunkel und knusprig ist und der Saft an der Keule klar austritt; zwischendurch mit Marinade bestreichen.", "Für die Soße Chilis, Koriander, einen Spritzer Limette, Mayonnaise und Salz fein pürieren.", "Kartoffeln in dicke Stäbchen schneiden und im Ofen oder in der Fritteuse zu Pommes backen. Hähnchen zerteilen und mit Pommes, Salat und Soße servieren."],
- "zeit_min": 100, "schwierigkeit": "leicht",
- "q": ["Pollo a la brasa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Pollo_a_la_brasa", "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"],
- "wb": false, "wbg": "Peruanische Hähnchenlokale gibt es in den USA und einigen Großstädten, unter diesem Namen ist das Gericht aber nicht weltweit verbreitet."
-},
-{
- "name": "Ají de gallina (Huhn in cremiger Gelbchili-Soße)",
- "original": "Ají de gallina",
- "kurz": "Zartes, gezupftes Huhn in einer samtigen, leuchtend gelben Soße aus mildem Ají amarillo, Brot, Milch und Walnüssen, mit Kartoffeln, Reis, Ei und Olive – Limas Seelentröster.",
- "herkunft": "Ají de gallina gilt als Nachfahre des „manjar blanco“, einer mittelalterlichen Speise aus gemahlenen Mandeln, Milch, Zucker und Huhn, die über das maurische Spanien nach Europa gekommen war und dort zur Süßspeise wurde. Im kolonialen Peru verband sich das Gericht mit einheimischen Chilis zu einem herzhaften Hauptgericht. Eine mündliche Überlieferung, nach der Köche französischer Adliger, die vor der Revolution flohen, das Gericht in Lima geprägt hätten, ist nicht belegt.",
- "urrezept": "Gekochtes, zerzupftes Huhn wird in einer Soße aus Zwiebel, Knoblauch, gelbem Chili, in Milch eingeweichtem Brot, gemahlenen Nüssen und Käse gegart.",
- "heute": "Ein klassisches Mittagessen in Familien und Lokalen Limas, serviert über gekochten gelben Kartoffeln, mit weißem Reis, einem halben Ei und einer schwarzen Olive. Statt Henne nimmt man heute meist Hähnchen.",
- "echt_tipps": ["Ají-amarillo-Paste aus dem Lateinamerika-Laden ist mild-fruchtig, nicht sehr scharf", "Weißbrot oder Kekse ohne Rinde in Brühe oder Kondensmilch einweichen und fein pürieren", "Etwas Parmesan rundet die Soße ab", "Soße sanft köcheln lassen und ständig rühren – sie brennt leicht an"],
- "bv": [],
- "z": ["800|g|Hähnchenbrust und -schenkel", "1|l|Wasser", "1|TL|Salz", "4|Scheiben|Toastbrot ohne Rinde", "250|ml|Kondensmilch, ungezuckert (oder Milch)", "2|EL|Öl", "1|Stk|große rote Zwiebel, fein gewürfelt", "3|Zehen|Knoblauch", "4|EL|Ají-amarillo-Paste", "50|g|Walnüsse oder Pekannüsse, gemahlen", "30|g|Parmesan, gerieben", "6|Stk|gelbe, festkochende Kartoffeln", "3|Stk|Eier, hart gekocht", "8|Stk|schwarze Oliven"],
- "portionen": 4,
- "schritte": ["Hähnchen im Salzwasser 25 Minuten gar ziehen lassen, herausnehmen, abkühlen und in feine Fasern zupfen. 500 ml Brühe aufheben.", "Brot in der Kondensmilch einweichen und fein pürieren.", "Zwiebel und Knoblauch im Öl langsam goldgelb dünsten, Ají-Paste zugeben und 5 Minuten mitbraten.", "Brotpüree und 300 ml Brühe einrühren und unter Rühren 10 Minuten köcheln, bis die Soße dick und glänzend ist.", "Hähnchen, Nüsse und Parmesan unterrühren und weitere 5 Minuten köcheln; mit Brühe auf eine cremige Konsistenz bringen und salzen.", "Kartoffeln kochen, halbieren und auf Teller legen, Ají de gallina darüber geben, mit Eihälften und Oliven garnieren und mit Reis servieren."],
- "zeit_min": 70, "schwierigkeit": "mittel",
- "q": ["Ají de gallina – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina", "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"],
- "wb": false, "wbg": "Außerhalb Perus fast nur in peruanischen Restaurants zu finden."
-},
-{
- "name": "Causa limeña (geschichtete Kartoffeltorte)",
- "original": "Causa limeña",
- "kurz": "Kalte Schichten aus gelbem Kartoffelpüree mit Limette und Ají amarillo, gefüllt mit Hühner- oder Thunfischsalat und Avocado – Perus Kartoffelvielfalt als bunte Vorspeise.",
- "herkunft": "Peru ist ein Ursprungsland der Kartoffel, und Kartoffelgerichte mit Chili gab es schon vor der Ankunft der Spanier. In der Kolonialzeit kam die Limette dazu, und die Causa erhielt ihre heutige Form. Der Name wird oft vom Quechua-Wort kawsay abgeleitet, das „Lebensunterhalt“ oder „Nahrung“ bedeutet; andere Erzählungen verbinden ihn mit Kriegszeiten, in denen Frauen das Gericht „für die Sache“ (por la causa) verkauft hätten – belegt ist keine Deutung.",
- "urrezept": "Gekochte gelbe Kartoffeln werden zerdrückt und mit Limettensaft, Ají amarillo, Öl und Salz zu einem festen Teig geknetet, der in Schichten mit einer Füllung angerichtet wird.",
- "heute": "Als kalte Vorspeise in Familien und Restaurants, als Torte, in Rollen oder Türmchen; beliebte Füllungen sind Hühnersalat mit Mayonnaise, Thunfisch, Krabben oder Oktopus, dazu Avocado, Ei und Oliven.",
- "echt_tipps": ["Gelbe, mehlige Kartoffeln nehmen (in Peru papa amarilla) und noch warm durchpressen", "Kräftig mit Limette und Salz abschmecken – kalt schmeckt alles milder", "Zwischen den Schichten Avocadoscheiben legen", "Vor dem Servieren mindestens 1 Stunde kühlen"],
- "bv": [],
- "z": ["1|kg|mehligkochende gelbe Kartoffeln", "3|EL|Ají-amarillo-Paste", "3|Stk|Limetten (Saft)", "4|EL|Pflanzenöl", "1.5|TL|Salz", "300|g|gegartes Hähnchenfleisch, fein gezupft", "1|Stk|kleine rote Zwiebel, sehr fein gewürfelt", "5|EL|Mayonnaise", "2|Stk|reife Avocados", "2|Stk|Eier, hart gekocht", "8|Stk|schwarze Oliven", "0.5|Bund|glatte Petersilie"],
- "portionen": 6,
- "schritte": ["Kartoffeln in der Schale weich kochen, pellen und noch warm durch eine Presse drücken.", "Mit Ají-Paste, Saft von 2 Limetten, Öl und Salz zu einem glatten, festen Teig verkneten. Abkühlen lassen.", "Hähnchen mit Zwiebel, Mayonnaise, etwas Limettensaft und Salz mischen.", "Avocados in Scheiben schneiden und mit Limette beträufeln.", "Eine Form mit Frischhaltefolie auslegen. Ein Drittel des Kartoffelteigs glatt hineindrücken, Hähnchensalat darauf verteilen, zweites Drittel Teig, Avocado, letztes Drittel Teig.", "Mindestens 1 Stunde kühlen, stürzen, in Stücke schneiden und mit Ei, Oliven und Petersilie garnieren."],
- "zeit_min": 90, "schwierigkeit": "leicht",
- "q": ["Causa limeña – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Causa_lime%C3%B1a", "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"],
- "wb": false, "wbg": "Außerhalb Perus fast nur in peruanischen Restaurants bekannt."
-},
-{
- "name": "Papa a la huancaína (Kartoffeln in Käse-Chili-Soße)",
- "original": "Papa a la huancaína",
- "kurz": "Gekochte Kartoffeln unter einer cremigen, gelben Soße aus Frischkäse und Ají amarillo, mit Ei und Olive auf Salatblättern – die bekannteste kalte Vorspeise Perus.",
- "herkunft": "Der Name bedeutet „Kartoffeln nach Art von Huancayo“, einer Stadt im zentralen Hochland. Woher das Gericht wirklich stammt, ist umstritten. Die bekannteste Erzählung führt es auf den Bau der Zentralbahn von Lima nach Huancayo zurück: Eine Frau aus Huancayo habe den Bauarbeitern gekochte Kartoffeln mit einer Käse-Chili-Soße verkauft. Belegt ist das nicht. Heute wird die Vorspeise im ganzen Land im Alltag und an Feiertagen gegessen.",
- "urrezept": "Frischkäse, gelbe Chilis, Zwiebel und Knoblauch werden auf dem Mahlstein (batán) zu einer Soße verrieben und über gekochte Kartoffeln gegeben.",
- "heute": "Heute meist im Mixer mit Kondensmilch, Salzcrackern und Öl; die Soße dient auch als Dip für frittierten Maniok oder zu Nudeln.",
- "echt_tipps": ["Ají amarillo vorher kurz anrösten oder als Paste nehmen", "Queso fresco ersetzt man gut mit mildem Feta und etwas Frischkäse", "Einige Salzcracker binden die Soße, ohne sie mehlig zu machen", "Kartoffeln abkühlen lassen – das Gericht wird kalt serviert"],
- "bv": [],
- "z": ["1|kg|festkochende gelbe Kartoffeln", "200|g|queso fresco oder milder Feta", "3|EL|Ají-amarillo-Paste", "1|Stk|kleine Zwiebel", "1|Zehe|Knoblauch", "2|EL|Öl", "150|ml|ungezuckerte Kondensmilch", "4|Stk|Salzcracker", "1|Prise|Salz", "1|Stk|Kopfsalat (Blätter)", "3|Stk|Eier, hart gekocht", "8|Stk|schwarze Oliven"],
- "portionen": 6,
- "schritte": ["Kartoffeln in der Schale weich kochen, pellen, abkühlen lassen und in dicke Scheiben schneiden.", "Zwiebel und Knoblauch grob schneiden und im Öl 3 Minuten anschwitzen, Ají-Paste kurz mitbraten.", "Mit Käse, Kondensmilch und Crackern im Mixer zu einer glatten, dickflüssigen Soße pürieren; mit Salz abschmecken.", "Salatblätter auf eine Platte legen, Kartoffelscheiben darauf verteilen.", "Großzügig mit der Soße übergießen und mit Eihälften und Oliven garnieren. Kalt servieren."],
- "zeit_min": 40, "schwierigkeit": "leicht",
- "q": ["Papa a la huancaína – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Papa_a_la_huanca%C3%ADna", "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"],
- "wb": false, "wbg": "Außerhalb Perus kaum bekannt."
-},
-{
- "name": "Anticuchos de corazón (Rinderherz-Spieße)",
- "original": "Anticuchos de corazón",
- "kurz": "Rinderherz in Würfeln, in Ají panca, Essig und Kreuzkümmel mariniert und auf Spießen über Glut gegrillt – das Abendessen der Straßenstände von Lima, mit Kartoffel und Mais.",
- "herkunft": "Der Name kommt aus dem Quechua und wird meist als „Schnitte nach Art der Anti“ gedeutet, also nach Art der Völker im Osten der Anden; Fleischspieße kannte man schon im Inkareich, damals vor allem von Lamas. In der Kolonialzeit kamen Knoblauch und Essig hinzu, und Rindfleisch, besonders das billige Herz, ersetzte das Lama. Häufig wird erzählt, versklavte Afrikaner hätten die Innereien verwertet, die ihre Herren nicht aßen; das gilt als plausible Überlieferung. Heute gibt es Anticuchos in Peru, Bolivien, Chile und Ecuador.",
- "urrezept": "Fleisch wird in einer Marinade aus Chili, Essig, Knoblauch und Gewürzen eingelegt, auf Rohrstöckchen gesteckt und über Holzkohle gegrillt, dabei mit der Marinade bestrichen.",
- "heute": "Abends an Straßenständen und in Anticucherías, mit gekochter Kartoffel, Maiskolben und scharfer Soße; im Oktober, zur Prozession des Señor de los Milagros in Lima, besonders viele.",
- "echt_tipps": ["Herz sorgfältig von Sehnen, Fett und Häutchen befreien", "Mindestens 3 Stunden marinieren", "Nur kurz bei großer Hitze grillen – lange Garzeit macht Herz zäh", "Mit einem Pinsel aus Maisblättern die Marinade auftragen"],
- "bv": [],
- "z": ["1|kg|Rinderherz (beim Metzger vorbestellen)", "4|EL|Ají-panca-Paste", "4|Zehen|Knoblauch, gepresst", "100|ml|Rotweinessig", "2|TL|gemahlener Kreuzkümmel", "1|TL|getrockneter Oregano", "1|TL|Salz", "1|TL|schwarzer Pfeffer", "4|EL|Öl", "4|Stk|Kartoffeln, gekocht", "2|Stk|Maiskolben, gekocht", "12|Stk|Holzspieße, gewässert"],
- "portionen": 4,
- "schritte": ["Herz parieren: Fett, Sehnen und Häutchen entfernen und in 3 cm große Würfel schneiden.", "Ají-Paste, Knoblauch, Essig, Kreuzkümmel, Oregano, Salz, Pfeffer und Öl verrühren, das Fleisch darin mindestens 3 Stunden marinieren.", "Je 3–4 Würfel auf einen Spieß stecken.", "Holzkohlegrill sehr heiß werden lassen. Spieße 2–3 Minuten pro Seite grillen und dabei mit Marinade bestreichen; innen sollen sie rosa bleiben.", "Mit Kartoffelscheiben (kurz mitgegrillt), Maisstücken und scharfer Soße servieren."],
- "zeit_min": 210, "schwierigkeit": "mittel",
- "q": ["Anticucho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Anticucho", "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"],
- "wb": false, "wbg": "Außerhalb der Andenländer fast unbekannt."
-}
-]
+ "land": "Peru",
+ "iso2": "PE",
+ "referenz": {
+  "name_des_gerichts": "Ceviche (in Limettensaft gegarter roher Fisch)",
+  "schon_vorhanden": true,
+  "warum": "Peru hat das Ceviche zum Kulturerbe der Nation erklärt und ihm einen eigenen Feiertag gewidmet; 2023 nahm die UNESCO das peruanische Ceviche in die Liste des immateriellen Kulturerbes der Menschheit auf. Die englische Wikipedia nennt als Nationalgerichte Ceviche und Pollo a la brasa. Im Ausland ist Ceviche das bekannteste peruanische Gericht. Ehrlich zum Streit: Im Alltag essen Peruaner wohl am häufigsten Pollo a la brasa (jetzt ergänzt).",
+  "q": [
+   "National dish – Wikipedia (englisch), Abschnitt Peru|https://en.wikipedia.org/wiki/National_dish",
+   "Ceviche – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ceviche",
+   "Peruanisches Ceviche – UNESCO|https://ich.unesco.org/en/RL/practices-and-meanings-associated-with-the-preparation-and-consumption-of-ceviche-an-expression-of-peruvian-traditional-cuisine-01929"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [
+  {
+   "gericht": "Ceviche (in Limettensaft gegarter roher Fisch)",
+   "grund": "Unter dem Namen auf allen Kontinenten bekannt und auch in Fisch-, Fusion- und Hotelrestaurants angeboten, nicht nur in peruanischen Lokalen."
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Pollo a la brasa (peruanisches Grillhähnchen)",
+   "original": "Pollo a la brasa",
+   "kurz": "Ein ganzes Hähnchen, mit Knoblauch, Kreuzkümmel, Sojasauce und dunklem Bier mariniert und am Drehspieß über Holzkohle knusprig gegart – mit Pommes, Salat und grüner Chilisoße das Lieblingsessen Perus.",
+   "herkunft": "Pollo a la brasa entstand in den 1950er-Jahren am Stadtrand von Lima. Als Erfinder gilt der Schweizer Einwanderer Roger Schuler, der in seinem Landgasthof La Granja Azul Hähnchen am Drehspieß über Holzkohle garte und sie mit den Händen essen ließ; dazu entwickelte er mit einem Partner einen Grill mit mehreren Spießen. Die Würzmischung bekam ihren peruanischen Charakter durch Ají, Knoblauch und Kreuzkümmel. Heute gibt es in Peru Tausende Pollerías, und das Land feiert jedes Jahr im Juli einen eigenen Tag des Pollo a la brasa.",
+   "urrezept": "Hähnchen wird über Nacht in einer Marinade aus Salz, Knoblauch, Kreuzkümmel und Gewürzen eingelegt und am Drehspieß über Holzkohle gegart; serviert mit Pommes frites.",
+   "heute": "Als Viertel-, halbes oder ganzes Hähnchen mit dicken Pommes, Salat und Soßen – vor allem einer grünen Ají-Soße mit Huacatay (Schwarzer Minze) und Mayonnaise. Am Sonntag ist es das Familienessen schlechthin.",
+   "echt_tipps": [
+    "Mindestens 6 Stunden, besser über Nacht marinieren",
+    "Ají-panca-Paste und etwas Sojasauce geben die dunkle Farbe",
+    "Ohne Drehspieß im Ofen auf einem Gitter bei 200 °C, über einer Schale Wasser",
+    "Grüne Soße: Ají amarillo oder Jalapeño, Koriander, Huacatay, Limette, Mayonnaise"
+   ],
+   "bv": [
+    "La Granja Azul (Santa Clara, bei Lima)|Gasthof, in dem Roger Schuler das Gericht in den 1950er-Jahren bekannt gemacht haben soll."
+   ],
+   "z": [
+    "1.6|kg|ganzes Hähnchen",
+    "6|Zehen|Knoblauch",
+    "2|EL|Ají-panca-Paste (ersatzweise 1 EL edelsüßes Paprikapulver und 1 TL Chilipaste)",
+    "2|EL|Sojasauce",
+    "100|ml|dunkles Bier",
+    "2|EL|Limettensaft",
+    "2|TL|gemahlener Kreuzkümmel",
+    "1|TL|getrockneter Oregano",
+    "1|TL|Paprikapulver, geräuchert",
+    "2|TL|Salz",
+    "1|TL|schwarzer Pfeffer",
+    "2|EL|Öl",
+    "2|Stk|grüne Chilis (Ají amarillo oder Jalapeño)",
+    "1|Bund|Koriandergrün",
+    "4|EL|Mayonnaise",
+    "1|kg|festkochende Kartoffeln für Pommes"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Knoblauch, Ají-panca-Paste, Sojasauce, Bier, Limettensaft, Kreuzkümmel, Oregano, Paprika, Salz, Pfeffer und Öl glatt pürieren.",
+    "Hähnchen innen und außen damit einreiben, auch unter die Haut, und über Nacht zugedeckt im Kühlschrank marinieren.",
+    "Ofen auf 200 °C vorheizen (oder Drehspieß über Holzkohle). Hähnchen auf ein Gitter über eine Fettpfanne mit etwas Wasser setzen.",
+    "60–75 Minuten garen, bis die Haut dunkel und knusprig ist und der Saft an der Keule klar austritt; zwischendurch mit Marinade bestreichen.",
+    "Für die Soße Chilis, Koriander, einen Spritzer Limette, Mayonnaise und Salz fein pürieren.",
+    "Kartoffeln in dicke Stäbchen schneiden und im Ofen oder in der Fritteuse zu Pommes backen. Hähnchen zerteilen und mit Pommes, Salat und Soße servieren."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Pollo a la brasa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Pollo_a_la_brasa",
+    "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Peruanische Hähnchenlokale gibt es in den USA und einigen Großstädten, unter diesem Namen ist das Gericht aber nicht weltweit verbreitet."
+  },
+  {
+   "name": "Ají de gallina (Huhn in cremiger Gelbchili-Soße)",
+   "original": "Ají de gallina",
+   "kurz": "Zartes, gezupftes Huhn in einer samtigen, leuchtend gelben Soße aus mildem Ají amarillo, Brot, Milch und Walnüssen, mit Kartoffeln, Reis, Ei und Olive – Limas Seelentröster.",
+   "herkunft": "Ají de gallina gilt als Nachfahre des „manjar blanco“, einer mittelalterlichen Speise aus gemahlenen Mandeln, Milch, Zucker und Huhn, die über das maurische Spanien nach Europa gekommen war und dort zur Süßspeise wurde. Im kolonialen Peru verband sich das Gericht mit einheimischen Chilis zu einem herzhaften Hauptgericht. Eine mündliche Überlieferung, nach der Köche französischer Adliger, die vor der Revolution flohen, das Gericht in Lima geprägt hätten, ist nicht belegt.",
+   "urrezept": "Gekochtes, zerzupftes Huhn wird in einer Soße aus Zwiebel, Knoblauch, gelbem Chili, in Milch eingeweichtem Brot, gemahlenen Nüssen und Käse gegart.",
+   "heute": "Ein klassisches Mittagessen in Familien und Lokalen Limas, serviert über gekochten gelben Kartoffeln, mit weißem Reis, einem halben Ei und einer schwarzen Olive. Statt Henne nimmt man heute meist Hähnchen.",
+   "echt_tipps": [
+    "Ají-amarillo-Paste aus dem Lateinamerika-Laden ist mild-fruchtig, nicht sehr scharf",
+    "Weißbrot oder Kekse ohne Rinde in Brühe oder Kondensmilch einweichen und fein pürieren",
+    "Etwas Parmesan rundet die Soße ab",
+    "Soße sanft köcheln lassen und ständig rühren – sie brennt leicht an"
+   ],
+   "bv": [],
+   "z": [
+    "800|g|Hähnchenbrust und -schenkel",
+    "1|l|Wasser",
+    "1|TL|Salz",
+    "4|Scheiben|Toastbrot ohne Rinde",
+    "250|ml|Kondensmilch, ungezuckert (oder Milch)",
+    "2|EL|Öl",
+    "1|Stk|große rote Zwiebel, fein gewürfelt",
+    "3|Zehen|Knoblauch",
+    "4|EL|Ají-amarillo-Paste",
+    "50|g|Walnüsse oder Pekannüsse, gemahlen",
+    "30|g|Parmesan, gerieben",
+    "6|Stk|gelbe, festkochende Kartoffeln",
+    "3|Stk|Eier, hart gekocht",
+    "8|Stk|schwarze Oliven"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Hähnchen im Salzwasser 25 Minuten gar ziehen lassen, herausnehmen, abkühlen und in feine Fasern zupfen. 500 ml Brühe aufheben.",
+    "Brot in der Kondensmilch einweichen und fein pürieren.",
+    "Zwiebel und Knoblauch im Öl langsam goldgelb dünsten, Ají-Paste zugeben und 5 Minuten mitbraten.",
+    "Brotpüree und 300 ml Brühe einrühren und unter Rühren 10 Minuten köcheln, bis die Soße dick und glänzend ist.",
+    "Hähnchen, Nüsse und Parmesan unterrühren und weitere 5 Minuten köcheln; mit Brühe auf eine cremige Konsistenz bringen und salzen.",
+    "Kartoffeln kochen, halbieren und auf Teller legen, Ají de gallina darüber geben, mit Eihälften und Oliven garnieren und mit Reis servieren."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Ají de gallina – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+    "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Perus fast nur in peruanischen Restaurants zu finden."
+  },
+  {
+   "name": "Causa limeña (geschichtete Kartoffeltorte)",
+   "original": "Causa limeña",
+   "kurz": "Kalte Schichten aus gelbem Kartoffelpüree mit Limette und Ají amarillo, gefüllt mit Hühner- oder Thunfischsalat und Avocado – Perus Kartoffelvielfalt als bunte Vorspeise.",
+   "herkunft": "Peru ist ein Ursprungsland der Kartoffel, und Kartoffelgerichte mit Chili gab es schon vor der Ankunft der Spanier. In der Kolonialzeit kam die Limette dazu, und die Causa erhielt ihre heutige Form. Der Name wird oft vom Quechua-Wort kawsay abgeleitet, das „Lebensunterhalt“ oder „Nahrung“ bedeutet; andere Erzählungen verbinden ihn mit Kriegszeiten, in denen Frauen das Gericht „für die Sache“ (por la causa) verkauft hätten – belegt ist keine Deutung.",
+   "urrezept": "Gekochte gelbe Kartoffeln werden zerdrückt und mit Limettensaft, Ají amarillo, Öl und Salz zu einem festen Teig geknetet, der in Schichten mit einer Füllung angerichtet wird.",
+   "heute": "Als kalte Vorspeise in Familien und Restaurants, als Torte, in Rollen oder Türmchen; beliebte Füllungen sind Hühnersalat mit Mayonnaise, Thunfisch, Krabben oder Oktopus, dazu Avocado, Ei und Oliven.",
+   "echt_tipps": [
+    "Gelbe, mehlige Kartoffeln nehmen (in Peru papa amarilla) und noch warm durchpressen",
+    "Kräftig mit Limette und Salz abschmecken – kalt schmeckt alles milder",
+    "Zwischen den Schichten Avocadoscheiben legen",
+    "Vor dem Servieren mindestens 1 Stunde kühlen"
+   ],
+   "bv": [],
+   "z": [
+    "1|kg|mehligkochende gelbe Kartoffeln",
+    "3|EL|Ají-amarillo-Paste",
+    "3|Stk|Limetten (Saft)",
+    "4|EL|Pflanzenöl",
+    "1.5|TL|Salz",
+    "300|g|gegartes Hähnchenfleisch, fein gezupft",
+    "1|Stk|kleine rote Zwiebel, sehr fein gewürfelt",
+    "5|EL|Mayonnaise",
+    "2|Stk|reife Avocados",
+    "2|Stk|Eier, hart gekocht",
+    "8|Stk|schwarze Oliven",
+    "0.5|Bund|glatte Petersilie"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Kartoffeln in der Schale weich kochen, pellen und noch warm durch eine Presse drücken.",
+    "Mit Ají-Paste, Saft von 2 Limetten, Öl und Salz zu einem glatten, festen Teig verkneten. Abkühlen lassen.",
+    "Hähnchen mit Zwiebel, Mayonnaise, etwas Limettensaft und Salz mischen.",
+    "Avocados in Scheiben schneiden und mit Limette beträufeln.",
+    "Eine Form mit Frischhaltefolie auslegen. Ein Drittel des Kartoffelteigs glatt hineindrücken, Hähnchensalat darauf verteilen, zweites Drittel Teig, Avocado, letztes Drittel Teig.",
+    "Mindestens 1 Stunde kühlen, stürzen, in Stücke schneiden und mit Ei, Oliven und Petersilie garnieren."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Causa limeña – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Causa_lime%C3%B1a",
+    "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Perus fast nur in peruanischen Restaurants bekannt."
+  },
+  {
+   "name": "Papa a la huancaína (Kartoffeln in Käse-Chili-Soße)",
+   "original": "Papa a la huancaína",
+   "kurz": "Gekochte Kartoffeln unter einer cremigen, gelben Soße aus Frischkäse und Ají amarillo, mit Ei und Olive auf Salatblättern – die bekannteste kalte Vorspeise Perus.",
+   "herkunft": "Der Name bedeutet „Kartoffeln nach Art von Huancayo“, einer Stadt im zentralen Hochland. Woher das Gericht wirklich stammt, ist umstritten. Die bekannteste Erzählung führt es auf den Bau der Zentralbahn von Lima nach Huancayo zurück: Eine Frau aus Huancayo habe den Bauarbeitern gekochte Kartoffeln mit einer Käse-Chili-Soße verkauft. Belegt ist das nicht. Heute wird die Vorspeise im ganzen Land im Alltag und an Feiertagen gegessen.",
+   "urrezept": "Frischkäse, gelbe Chilis, Zwiebel und Knoblauch werden auf dem Mahlstein (batán) zu einer Soße verrieben und über gekochte Kartoffeln gegeben.",
+   "heute": "Heute meist im Mixer mit Kondensmilch, Salzcrackern und Öl; die Soße dient auch als Dip für frittierten Maniok oder zu Nudeln.",
+   "echt_tipps": [
+    "Ají amarillo vorher kurz anrösten oder als Paste nehmen",
+    "Queso fresco ersetzt man gut mit mildem Feta und etwas Frischkäse",
+    "Einige Salzcracker binden die Soße, ohne sie mehlig zu machen",
+    "Kartoffeln abkühlen lassen – das Gericht wird kalt serviert"
+   ],
+   "bv": [],
+   "z": [
+    "1|kg|festkochende gelbe Kartoffeln",
+    "200|g|queso fresco oder milder Feta",
+    "3|EL|Ají-amarillo-Paste",
+    "1|Stk|kleine Zwiebel",
+    "1|Zehe|Knoblauch",
+    "2|EL|Öl",
+    "150|ml|ungezuckerte Kondensmilch",
+    "4|Stk|Salzcracker",
+    "1|Prise|Salz",
+    "1|Stk|Kopfsalat (Blätter)",
+    "3|Stk|Eier, hart gekocht",
+    "8|Stk|schwarze Oliven"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Kartoffeln in der Schale weich kochen, pellen, abkühlen lassen und in dicke Scheiben schneiden.",
+    "Zwiebel und Knoblauch grob schneiden und im Öl 3 Minuten anschwitzen, Ají-Paste kurz mitbraten.",
+    "Mit Käse, Kondensmilch und Crackern im Mixer zu einer glatten, dickflüssigen Soße pürieren; mit Salz abschmecken.",
+    "Salatblätter auf eine Platte legen, Kartoffelscheiben darauf verteilen.",
+    "Großzügig mit der Soße übergießen und mit Eihälften und Oliven garnieren. Kalt servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Papa a la huancaína – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Papa_a_la_huanca%C3%ADna",
+    "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Perus kaum bekannt."
+  },
+  {
+   "name": "Anticuchos de corazón (Rinderherz-Spieße)",
+   "original": "Anticuchos de corazón",
+   "kurz": "Rinderherz in Würfeln, in Ají panca, Essig und Kreuzkümmel mariniert und auf Spießen über Glut gegrillt – das Abendessen der Straßenstände von Lima, mit Kartoffel und Mais.",
+   "herkunft": "Der Name kommt aus dem Quechua und wird meist als „Schnitte nach Art der Anti“ gedeutet, also nach Art der Völker im Osten der Anden; Fleischspieße kannte man schon im Inkareich, damals vor allem von Lamas. In der Kolonialzeit kamen Knoblauch und Essig hinzu, und Rindfleisch, besonders das billige Herz, ersetzte das Lama. Häufig wird erzählt, versklavte Afrikaner hätten die Innereien verwertet, die ihre Herren nicht aßen; das ist eine verbreitete, aber nicht sicher belegte Erzählung. Heute gibt es Anticuchos in Peru, Bolivien, Chile und Ecuador.",
+   "urrezept": "Fleisch wird in einer Marinade aus Chili, Essig, Knoblauch und Gewürzen eingelegt, auf Rohrstöckchen gesteckt und über Holzkohle gegrillt, dabei mit der Marinade bestrichen.",
+   "heute": "Abends an Straßenständen und in Anticucherías, mit gekochter Kartoffel, Maiskolben und scharfer Soße; im Oktober, zur Prozession des Señor de los Milagros in Lima, besonders viele.",
+   "echt_tipps": [
+    "Herz sorgfältig von Sehnen, Fett und Häutchen befreien",
+    "Mindestens 3 Stunden marinieren",
+    "Nur kurz bei großer Hitze grillen – lange Garzeit macht Herz zäh",
+    "Mit einem Pinsel aus Maisblättern die Marinade auftragen"
+   ],
+   "bv": [],
+   "z": [
+    "1|kg|Rinderherz (beim Metzger vorbestellen)",
+    "4|EL|Ají-panca-Paste",
+    "4|Zehen|Knoblauch, gepresst",
+    "100|ml|Rotweinessig",
+    "2|TL|gemahlener Kreuzkümmel",
+    "1|TL|getrockneter Oregano",
+    "1|TL|Salz",
+    "1|TL|schwarzer Pfeffer",
+    "4|EL|Öl",
+    "4|Stk|Kartoffeln, gekocht",
+    "2|Stk|Maiskolben, gekocht",
+    "12|Stk|Holzspieße, gewässert"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Herz parieren: Fett, Sehnen und Häutchen entfernen und in 3 cm große Würfel schneiden.",
+    "Ají-Paste, Knoblauch, Essig, Kreuzkümmel, Oregano, Salz, Pfeffer und Öl verrühren, das Fleisch darin mindestens 3 Stunden marinieren.",
+    "Je 3–4 Würfel auf einen Spieß stecken.",
+    "Holzkohlegrill sehr heiß werden lassen. Spieße 2–3 Minuten pro Seite grillen und dabei mit Marinade bestreichen; innen sollen sie rosa bleiben.",
+    "Mit Kartoffelscheiben (kurz mitgegrillt), Maisstücken und scharfer Soße servieren."
+   ],
+   "zeit_min": 210,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Anticucho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Anticucho",
+    "Peruvian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peruvian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb der Andenländer fast unbekannt."
+  }
+ ]
 }

@@ -4,6 +4,1129 @@
  "weltberuehmt_massstab": "weltberuehmt = true nur, wenn das Gericht unter seinem Namen (oder direkter Übersetzung) auf mehreren Kontinenten bekannt und außerhalb des Herkunftslandes verbreitet erhältlich ist (Restaurants, Bäckereien, Supermärkte), nicht nur in Lokalen mit Landesküche.",
  "laender": [
   {
+   "land": "Kanada",
+   "iso2": "CA",
+   "referenz": {
+    "name_des_gerichts": "Poutine (Pommes mit Käsebruch und Bratensoße)",
+    "schon_vorhanden": true,
+    "warum": "Kanada hat kein offizielles Nationalgericht. Die englische Wikipedia nennt als Nationalgerichte Poutine und Butter Tarts, die Liste der Nationalgerichte zusätzlich Donair, Nanaimo Bar und Tourtière. Die Poutine ist im In- und Ausland das bekannteste kanadische Gericht. Ehrlich zum Streit: Sie stammt aus Québec und war lange regional; die Butter Tart aus Ontario gilt manchen als das kanadischere Gericht (jetzt ergänzt).",
+    "quelle": [
+     {
+      "titel": "Canadian cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Canadian_cuisine"
+     },
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Canada",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Tourtière (Fleischpastete aus Québec)",
+     "original": "Tourtière",
+     "kurz": "Eine gedeckte Pastete mit fein gewürztem Schweinehack, Zwiebel, Zimt und Nelke – in Québec das Essen für den Weihnachtsabend und Silvester.",
+     "herkunft": "Die Tourtière ist eine traditionelle Fleischpastete der französischsprachigen Kanadier in Québec und gehört zum Réveillon, dem Festessen nach der Christmette und an Silvester. Entgegen einer verbreiteten Annahme leitet sich der Name nicht von der Wandertaube (französisch tourte) ab, die heute ausgestorben ist, sondern von der tiefen Backform, der tourtière. Je nach Region wird sie aus Schweine-, Rind- oder Kalbfleisch, in der Region Saguenay–Lac-Saint-Jean als tiefe Pastete mit Wild und Kartoffelwürfeln gebacken.",
+     "urrezept": "Gehacktes Schweinefleisch wird mit Zwiebel, Kartoffel und Gewürzen wie Zimt, Nelke und Piment gegart, in eine mit Mürbeteig ausgelegte Form gefüllt, gedeckt und gebacken.",
+     "heute": "Zu den Feiertagen in fast jeder Québecer Familie, warm mit Ketchup, Rote-Bete-Pickles oder Chutney; im Handel auch fertig gebacken.",
+     "echt_tipps": [
+      "Die Füllung mit etwas zerdrückter Kartoffel binden – so lässt sich die Pastete sauber schneiden",
+      "Zimt, Nelke und Piment sparsam, aber deutlich",
+      "Füllung vollständig abkühlen lassen, bevor sie in den Teig kommt",
+      "Mit Ketchup oder Fruchtchutney servieren, wie in Québec üblich"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Saguenay–Lac-Saint-Jean",
+       "was": "Region in Québec mit einer eigenen, tiefen Tourtière aus mehreren Fleischsorten und Kartoffelwürfeln."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 375,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 220,
+       "einheit": "g",
+       "zutat": "kalte Butter oder Schmalz"
+      },
+      {
+       "menge": 7,
+       "einheit": "EL",
+       "zutat": "Eiswasser"
+      },
+      {
+       "menge": 700,
+       "einheit": "g",
+       "zutat": "Schweinehackfleisch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "große Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "mehligkochende Kartoffel, gekocht und zerdrückt"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Wasser oder Brühe"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Zimt"
+      },
+      {
+       "menge": 0.25,
+       "einheit": "TL",
+       "zutat": "gemahlene Nelke"
+      },
+      {
+       "menge": 0.25,
+       "einheit": "TL",
+       "zutat": "gemahlener Piment"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrocknetes Bohnenkraut"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei zum Bestreichen"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Mehl, Salz und kaltes Fett zu Krümeln reiben, Eiswasser zugeben und rasch zu einem Teig zusammenfügen. Halbieren und 1 Stunde kühlen.",
+      "Hackfleisch, Zwiebel, Knoblauch, Wasser und Gewürze in einem Topf verrühren und bei kleiner Hitze 30 Minuten unter gelegentlichem Rühren köcheln, bis die Flüssigkeit fast verdampft ist.",
+      "Zerdrückte Kartoffel unterrühren, abschmecken und vollständig abkühlen lassen.",
+      "Ofen auf 200 °C vorheizen. Eine Teighälfte ausrollen und eine Pie-Form (23 cm) auslegen, Füllung einfüllen.",
+      "Mit der zweiten Teigplatte decken, Ränder zusammendrücken, Dampflöcher einschneiden und mit Ei bestreichen.",
+      "15 Minuten backen, dann bei 180 °C weitere 30–35 Minuten goldbraun backen. Warm servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Tourtière – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Tourti%C3%A8re"
+      },
+      {
+       "titel": "Canadian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Canadian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Kanadas kaum bekannt oder erhältlich."
+    },
+    {
+     "name": "Butter Tarts (Törtchen mit Butter-Sirup-Füllung)",
+     "original": "Butter tarts",
+     "kurz": "Kleine Mürbeteigtörtchen mit einer Füllung aus Butter, braunem Zucker und Ei, außen knusprig und innen leicht flüssig, oft mit Rosinen – der Stolz vieler Orte in Ontario.",
+     "herkunft": "Butter Tarts gelten als typisch kanadisch, besonders für Ontario. Das früheste veröffentlichte kanadische Rezept stammt aus Barrie in Ontario und steht im Kochbuch des Frauenvereins des Royal Victoria Hospital von 1900. Ähnliche Zucker-Butter-Füllungen kennt man aus Schottland und aus dem Zuckerkuchen (tarte au sucre) Québecs. Heute gibt es in Ontario eigene Butter-Tart-Feste und -Routen; über Rosinen oder Pekannüsse in der Füllung wird gern gestritten.",
+     "urrezept": "Mürbeteig in kleinen Förmchen wird mit einer Mischung aus Butter, Zucker, Ei und Sirup gefüllt und gebacken, bis die Füllung am Rand fest und in der Mitte noch weich ist.",
+     "heute": "In Bäckereien, auf Bauernmärkten und zu Hause; die Füllung ist mal fest, mal „runny“ (flüssig), mit Rosinen, Pekannüssen oder ganz pur.",
+     "echt_tipps": [
+      "Brauner Zucker und etwas Ahorn- oder Zuckerrübensirup geben die Karamellnote",
+      "Förmchen nur zu zwei Dritteln füllen, die Masse steigt",
+      "Nicht zu lange backen, sonst wird die Füllung fest statt sämig",
+      "Rosinen vorher kurz in heißem Wasser quellen lassen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Midland, Ontario",
+       "was": "Veranstaltet ein großes jährliches Butter-Tart-Festival mit Wettbewerb."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "kalte Butter"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Eiswasser"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "weiche Butter für die Füllung"
+      },
+      {
+       "menge": 180,
+       "einheit": "g",
+       "zutat": "brauner Zucker"
+      },
+      {
+       "menge": 80,
+       "einheit": "ml",
+       "zutat": "Ahornsirup oder heller Sirup"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Vanilleextrakt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Apfelessig"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Rosinen (nach Belieben)"
+      }
+     ],
+     "portionen": 12,
+     "schritte": [
+      "Mehl, Salz und kalte Butter zu Krümeln reiben, Eiswasser einarbeiten, zu einer Kugel formen und 30 Minuten kühlen.",
+      "Ofen auf 200 °C vorheizen. Teig 3 mm dünn ausrollen, Kreise von 10 cm ausstechen und in die Mulden eines Muffinblechs drücken.",
+      "Weiche Butter, braunen Zucker, Sirup, Ei, Vanille, Essig und Salz glatt verrühren.",
+      "Einige Rosinen in jedes Törtchen geben und die Füllung zu zwei Dritteln einfüllen.",
+      "12–15 Minuten backen, bis der Teig goldbraun ist und die Füllung blubbert.",
+      "Im Blech 10 Minuten abkühlen lassen, dann vorsichtig herauslösen."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Butter tart – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Butter_tart"
+      },
+      {
+       "titel": "Canadian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Canadian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Kanadas kaum bekannt."
+    },
+    {
+     "name": "Nanaimo Bars (Schichtschnitten ohne Backen)",
+     "original": "Nanaimo bars",
+     "kurz": "Drei Schichten ohne Backen: ein Boden aus Keksbröseln, Kokos und Nüssen, eine Vanille-Buttercreme und oben Schokolade – benannt nach der Stadt Nanaimo in British Columbia.",
+     "herkunft": "Die Schnitten sind nach der Stadt Nanaimo auf Vancouver Island benannt. Das früheste sicher belegte gedruckte Rezept unter diesem Namen steht 1953 in einem Kochbuch einer Zeitung aus Vancouver; ähnliche Rezepte kursierten vorher unter anderen Namen, und eine Lebensmittelgeografin führt den Boden auf ein Rezept für ungebackenen Schokoladenkuchen von 1947 zurück. Wer die Schnitten erfand, ist daher ungeklärt. Die Stadt Nanaimo hat sie zu ihrem Wahrzeichen gemacht.",
+     "urrezept": "Ein Boden aus Butter, Zucker, Kakao, Ei, Keksbröseln, Kokosraspeln und Nüssen wird in eine Form gedrückt, mit einer Creme aus Butter, Vanillepuddingpulver und Puderzucker bestrichen und mit geschmolzener Schokolade überzogen.",
+     "heute": "In Cafés, Bäckereien und auf Kuchenbuffets in ganz Kanada, auch mit Erdnussbutter, Minze oder Mokka in der mittleren Schicht.",
+     "echt_tipps": [
+      "Jede Schicht gut fest werden lassen, bevor die nächste kommt",
+      "Vanillepuddingpulver gibt der Creme ihre Farbe und den typischen Geschmack",
+      "Schokolade mit etwas Butter schmelzen, dann bricht sie beim Schneiden nicht",
+      "Mit einem in heißes Wasser getauchten Messer schneiden"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Nanaimo, British Columbia",
+       "was": "Die namensgebende Stadt bewirbt die Schnitten als Wahrzeichen."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Butter für den Boden"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 5,
+       "einheit": "EL",
+       "zutat": "Kakaopulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Butterkekse, fein zerbröselt"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Kokosraspeln"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Walnüsse oder Mandeln, gehackt"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "weiche Butter für die Creme"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Vanillepuddingpulver"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Puderzucker"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Zartbitterschokolade"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "Butter für die Glasur"
+      }
+     ],
+     "portionen": 16,
+     "schritte": [
+      "Butter, Zucker und Kakao im Wasserbad schmelzen, das verquirlte Ei einrühren und unter Rühren 2 Minuten erhitzen, bis die Masse etwas dicker wird.",
+      "Vom Herd nehmen, Keksbrösel, Kokos und Nüsse unterrühren und fest in eine mit Backpapier ausgelegte quadratische Form (20 cm) drücken. 30 Minuten kühlen.",
+      "Weiche Butter, Sahne, Puddingpulver und Puderzucker zu einer glatten Creme schlagen, auf den Boden streichen und 30 Minuten kühlen.",
+      "Schokolade mit der Butter schmelzen, etwas abkühlen lassen und über die Creme streichen.",
+      "Mindestens 1 Stunde kühlen, dann in 16 Quadrate schneiden."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Nanaimo bar – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Nanaimo_bar"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Nordamerikas kaum bekannt."
+    },
+    {
+     "name": "Bannock (Pfannenbrot der Indigenen Kanadas)",
+     "original": "Bannock (auch Indian bread, frybread, alatiq)",
+     "kurz": "Ein schnelles, dickes Fladenbrot aus Mehl, Backpulver, Fett und Wasser, in der Pfanne, am Stock über dem Feuer oder frittiert – das verbreitetste Gericht der Indigenen Küche Kanadas, von der Arktis bis zur Pazifikküste.",
+     "herkunft": "Bannock ist heute ein Brot der First Nations, Inuit und Métis in ganz Kanada; die Darstellung der kanadischen Küche nennt es das universellste Gericht der Indigenen Küche, gebacken in der Arktis ebenso wie in den Prärien und an der Pazifikküste. Woher es stammt, ist umstritten: Brote aus Mais, Wurzeln und Baumsaft gab es wohl schon vor dem Kontakt mit Europäern; nach anderen Angaben brachten schottische Pelzhändler Brot und Namen mit – ihr „bannock“ war ein flaches Hafer- oder Gerstenbrot. Wieder andere Quellen sehen den Ursprung des frittierten Frybread erst in den 1860er-Jahren bei den in Fort Sumner internierten Navajo, die mit Mehlrationen auskommen mussten.",
+     "urrezept": "Mehl, Backpulver, Salz, Fett und Wasser werden rasch zu einem Teig verbunden, flach gedrückt und in der Eisenpfanne, auf heißen Steinen oder um einen Stock gewickelt über dem Feuer gebacken.",
+     "heute": "Zu Suppen und Eintöpfen, bei Powwows frittiert mit Zucker oder Marmelade, als „bannock tacos“ mit Hackfleisch und in modernen Indigenen Restaurants mit Beeren.",
+     "echt_tipps": [
+      "Teig nur kurz zusammenkneten, sonst wird er zäh",
+      "In einer gusseisernen Pfanne mit etwas Schmalz bei mittlerer Hitze backen",
+      "Für die frittierte Form Teig dünner drücken und in der Mitte ein kleines Loch machen",
+      "Sofort warm essen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zucker (nach Belieben)"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Schmalz oder Butter, geschmolzen"
+      },
+      {
+       "menge": 220,
+       "einheit": "ml",
+       "zutat": "Wasser oder Milch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Schmalz oder Öl für die Pfanne"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Mehl, Backpulver, Salz und Zucker in einer Schüssel mischen.",
+      "Geschmolzenes Fett und Wasser zugeben und mit einer Gabel nur so lange rühren, bis ein weicher Teig entsteht.",
+      "Teig mit bemehlten Händen zu einem runden Fladen von etwa 2 cm Dicke drücken.",
+      "Fett in einer gusseisernen Pfanne bei mittlerer Hitze erhitzen, den Fladen hineinlegen und zugedeckt 8–10 Minuten backen, bis die Unterseite goldbraun ist.",
+      "Wenden und weitere 8–10 Minuten backen, bis er durchgebacken ist. In Stücke reißen und warm servieren."
+     ],
+     "zeit_min": 30,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Bannock (Indigenous American food) – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Bannock_(Indigenous_American_food)"
+      },
+      {
+       "titel": "Canadian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Canadian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Nordamerikas kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Mexiko",
+   "iso2": "MX",
+   "referenz": {
+    "name_des_gerichts": "Tacos – in der Sammlung vertreten durch Tacos al pastor",
+    "schon_vorhanden": true,
+    "warum": "Mexiko hat kein gesetzlich festgelegtes Nationalgericht; die traditionelle mexikanische Küche als Ganzes steht seit 2010 auf der UNESCO-Liste des immateriellen Kulturerbes. Die englische Wikipedia nennt als Nationalgerichte Taco, Mole poblano und Chiles en nogada. Der Taco ist im In- und Ausland das bekannteste und alltäglichste mexikanische Gericht; Tacos al pastor sind die bekannteste Taco-Art und stehen bereits in der Sammlung. Ehrlich zum Streit: Als festliches „Nationalgericht“ wird oft der Mole poblano bezeichnet (vorhanden), als patriotisches Gericht in den Farben der Flagge gelten die Chiles en nogada (jetzt ergänzt).",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Mexico",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Taco – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Taco"
+     },
+     {
+      "titel": "Traditionelle mexikanische Küche – UNESCO",
+      "url": "https://ich.unesco.org/en/RL/traditional-mexican-cuisine-ancestral-ongoing-community-culture-the-michoacan-paradigm-00400"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Guacamole (Avocadocreme)",
+     "original": "Guacamole",
+     "kurz": "Grob zerdrückte Avocado mit Limette, Zwiebel, Chili und Koriander – frisch im Steinmörser gemacht, zu Tortillachips, Tacos und fast allem.",
+     "herkunft": "Der Name kommt aus dem Nahuatl, der Sprache der Azteken: āhuacamōlli heißt „Avocadosoße“, aus āhuacatl (Avocado) und mōlli (Soße). Avocados wurden in Mexiko schon Jahrtausende vor der Ankunft der Spanier gegessen, und eine Avocadosoße kannten bereits die Azteken. Zwiebel, Limette und Koriander kamen erst mit den Spaniern dazu. Mexiko ist heute mit großem Abstand der größte Avocado-Erzeuger der Welt, vor allem im Bundesstaat Michoacán.",
+     "urrezept": "Reife Avocados werden im molcajete, einem Mörser aus Lavastein, zerdrückt und mit Chili und Salz gewürzt; je nach Region kommen Tomate und Kräuter dazu.",
+     "heute": "Als Vorspeise mit Tortillachips, als Beilage zu Tacos und Gegrilltem; jede Familie hat ihre Fassung – mit oder ohne Tomate, fein oder stückig. Mit Limette und Folie direkt auf der Oberfläche bleibt sie länger grün.",
+     "echt_tipps": [
+      "Zuerst Zwiebel, Chili, Koriander und Salz im Mörser zu einer Paste reiben, dann die Avocado nur grob einarbeiten",
+      "Avocados müssen auf leichten Druck nachgeben, dürfen aber keine braunen Stellen haben",
+      "Weiße Zwiebel statt roter, Serrano-Chili statt Jalapeño",
+      "Erst kurz vor dem Servieren anrichten"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "reife Avocados (Sorte Hass)"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "weiße Zwiebel, sehr fein gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Serrano-Chili, entkernt und fein gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Koriandergrün (eine Handvoll Blätter), gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Limette (Saft)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "grobes Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Tomate, entkernt und gewürfelt (nach Belieben)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Zwiebel, Chili, die Hälfte des Korianders und das Salz im Mörser zu einer groben Paste reiben.",
+      "Avocados halbieren, Kern entfernen, Fruchtfleisch herauslöffeln und dazugeben.",
+      "Mit dem Stößel grob zerdrücken – es sollen Stücke bleiben.",
+      "Limettensaft, restlichen Koriander und nach Belieben Tomate unterheben und abschmecken.",
+      "Sofort mit Tortillachips oder warmen Maistortillas servieren."
+     ],
+     "zeit_min": 15,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Guacamole – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Guacamole"
+      },
+      {
+       "titel": "Guacamole – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Guacamole"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Unter dem Namen weltweit bekannt, in Restaurants aller Art und fertig in Supermärkten auf allen Kontinenten erhältlich."
+    },
+    {
+     "name": "Chiles en nogada (gefüllte Chilis in Walnusssoße)",
+     "original": "Chiles en nogada",
+     "kurz": "Geröstete Poblano-Chilis mit einer Füllung aus Fleisch, Früchten und Mandeln, überzogen mit weißer Walnusssoße, Granatapfelkernen und Petersilie – grün, weiß und rot wie die mexikanische Flagge.",
+     "herkunft": "Die Chiles en nogada stammen aus Puebla und sind mit der Unabhängigkeit Mexikos verbunden. Der Überlieferung nach wurden sie 1821 zum ersten Mal für Agustín de Iturbide zubereitet, als er nach der Unterzeichnung des Vertrags von Córdoba in die Stadt kam; als Köchinnen werden die Klarissen oder die Augustinerinnen des Klosters Santa Mónica genannt. Belegt ist diese Geschichte nicht. Die Farben Grün (Chili, Petersilie), Weiß (Nogada) und Rot (Granatapfel) machen das Gericht zum patriotischen Festessen rund um den Unabhängigkeitstag am 16. September.",
+     "urrezept": "Poblano-Chilis werden geröstet, gehäutet und mit einem Picadillo aus Hackfleisch, Äpfeln, Birnen, Pfirsichen, Kochbanane, Mandeln, Rosinen und Gewürzen gefüllt. Darüber kommt eine Soße aus frischen, geschälten Walnüssen, Frischkäse und Milch, dazu Granatapfelkerne und Petersilie.",
+     "heute": "Gegessen wird das Gericht vor allem im August und September, wenn frische Walnüsse und Granatäpfel Saison haben, meist zimmerwarm. Viele Restaurants in Puebla bieten es nur in dieser Zeit an. Ob die Chilis paniert und frittiert werden (capeados) oder nicht, ist ein beliebter Streitpunkt.",
+     "echt_tipps": [
+      "Frische Walnüsse nehmen und die bittere Haut abziehen – sonst wird die Soße grau und bitter",
+      "Chilis über der offenen Flamme rösten, schwitzen lassen und vorsichtig häuten, ohne sie zu zerreißen",
+      "Die Füllung soll süß-würzig sein; Obst nicht zu Brei kochen",
+      "Zimmerwarm servieren, nicht heiß"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Puebla",
+       "was": "Die Stadt gilt als Heimat des Gerichts; in der Saison von August bis September bieten es dort zahlreiche Restaurants an."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "große Poblano-Chilis"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "gemischtes Hackfleisch (Schwein und Rind)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Apfel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Birne"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Pfirsich (oder 2 Hälften aus der Dose)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "reife Kochbanane"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Mandeln, gehackt"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Rosinen"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Zimt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "frische Walnusskerne, gehäutet"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Ziegenfrischkäse oder mexikanischer Frischkäse (queso fresco)"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "trockener Sherry (nach Belieben)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Granatapfel (Kerne)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Walnüsse 1 Stunde in Milch einweichen, dann die dünne braune Haut abziehen.",
+      "Chilis direkt über der Gasflamme oder unter dem Grill rundum schwärzen, 10 Minuten in einer verschlossenen Tüte schwitzen lassen, häuten, seitlich aufschlitzen und entkernen.",
+      "Für die Füllung Zwiebel und Knoblauch in Öl anschwitzen, Hackfleisch krümelig braten. Gehackte Tomaten zugeben und 5 Minuten köcheln.",
+      "Apfel, Birne, Pfirsich und Kochbanane klein würfeln und mit Mandeln, Rosinen, Zimt und Salz zugeben. 15 Minuten garen, bis das Obst weich, aber nicht zerfallen ist.",
+      "Walnüsse mit Frischkäse, 200 ml Milch, Zucker und Sherry glatt pürieren; die Soße soll dickflüssig sein.",
+      "Chilis mit der Füllung füllen, auf Teller legen und dick mit der Nogada überziehen.",
+      "Mit Granatapfelkernen und Petersilienblättern bestreuen und zimmerwarm servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "anspruchsvoll",
+     "quellen": [
+      {
+       "titel": "Chiles en nogada – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Chiles_en_nogada"
+      },
+      {
+       "titel": "Chiles en nogada – Wikipedia (spanisch)",
+       "url": "https://es.wikipedia.org/wiki/Chiles_en_nogada"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Mexiko berühmt, außerhalb aber fast nur in mexikanischen Restaurants und meist nur saisonal zu finden."
+    },
+    {
+     "name": "Pozole rojo (Maissuppe mit Schweinefleisch)",
+     "original": "Pozole rojo",
+     "kurz": "Eine kräftige rote Suppe aus großen, aufgeplatzten Maiskörnern und zartem Schweinefleisch, am Tisch mit Radieschen, Kohl, Zwiebel, Oregano und Limette vollendet – das Festessen zur Nacht der Unabhängigkeit.",
+     "herkunft": "Pozole (Nahuatl pozolli) ist ein vorspanisches Gericht: Mais galt den Azteken und anderen Völkern Mesoamerikas als heilige Pflanze, und die Suppe aus nixtamalisiertem Mais – in Kalklauge gekocht, bis die Körner aufplatzen – wurde zu besonderen Anlässen gegessen. Schweinefleisch kam mit den Spaniern dazu. Es gibt drei Hauptformen: weißen Pozole ohne Chili, roten mit getrockneten Chilis (vor allem aus Jalisco) und grünen mit Kürbiskernen und Tomatillos (Guerrero). Heute gehört Pozole zur „Noche mexicana“ am 15. September, dem Vorabend des Unabhängigkeitstags.",
+     "urrezept": "Nixtamalisierter Mais wird so lange mit Schweinefleisch gekocht, bis die Körner aufblühen; für die rote Fassung kommt eine Paste aus eingeweichten getrockneten Chilis dazu. Gewürzt wird am Tisch.",
+     "heute": "In Pozolerías und zu Hause bei Festen, Geburtstagen und am Nationalfeiertag, mit Tostadas und manchmal Sauerrahm. Statt Schwein nehmen manche Huhn.",
+     "echt_tipps": [
+      "Fertig gegarten Pozole-Mais (maíz pozolero) aus der Dose oder dem Glas nehmen, wenn man keinen frischen Nixtamal bekommt",
+      "Fleisch mit Knochen (Schulter und etwas Schweinskopf oder Haxe) gibt die beste Brühe",
+      "Chilis nur kurz rösten, sonst werden sie bitter",
+      "Die Beilagen sind kein Beiwerk: Jeder würzt seine Schale selbst"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Jalisco",
+       "was": "Bekannt für den roten Pozole mit Guajillo-Chilis."
+      },
+      {
+       "wer": "Guerrero",
+       "was": "Bekannt für den grünen Pozole, der donnerstags gegessen wird."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Schweineschulter, in großen Stücken"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Schweinshaxe oder Schweinerippen mit Knochen"
+      },
+      {
+       "menge": 3,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "weiße Zwiebel, halbiert"
+      },
+      {
+       "menge": 6,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "vorgegarter Pozole-Mais (Abtropfgewicht)"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "getrocknete Guajillo-Chilis"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "getrocknete Ancho-Chilis"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter mexikanischer Oregano plus mehr zum Servieren"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Radieschen, in Scheiben"
+      },
+      {
+       "menge": 0.25,
+       "einheit": "Stk",
+       "zutat": "Weißkohl oder Eisbergsalat, fein geschnitten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "weiße Zwiebel, fein gehackt (zum Servieren)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Limetten in Spalten"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Tostadas (knusprige Maistortillas)"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Fleisch mit Wasser, halbierter Zwiebel, 4 Knoblauchzehen und Salz aufkochen, abschäumen und 1,5 Stunden sanft köcheln.",
+      "Chilis entstielen, entkernen, in einer trockenen Pfanne kurz rösten und 20 Minuten in heißem Wasser einweichen.",
+      "Chilis mit 2 Knoblauchzehen, Oregano und etwas Einweichwasser glatt pürieren und durch ein Sieb in den Topf streichen.",
+      "Abgespülten Pozole-Mais zugeben und alles weitere 45 Minuten köcheln, bis das Fleisch zerfällt.",
+      "Fleisch herausnehmen, von Knochen lösen, grob zupfen und zurückgeben. Mit Salz abschmecken.",
+      "In tiefen Schalen servieren; Radieschen, Kohl, Zwiebel, Oregano, Limette und Tostadas getrennt dazustellen."
+     ],
+     "zeit_min": 180,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Pozole – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Pozole"
+      },
+      {
+       "titel": "Pozole – Wikipedia (spanisch)",
+       "url": "https://es.wikipedia.org/wiki/Pozole"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Mexiko und bei Mexikanern in den USA sehr verbreitet, sonst fast nur in mexikanischen Lokalen."
+    },
+    {
+     "name": "Enchiladas verdes (Tortillas in grüner Tomatillo-Soße)",
+     "original": "Enchiladas verdes",
+     "kurz": "Maistortillas, kurz in grüne Tomatillo-Chili-Soße getaucht, mit Hühnerfleisch gerollt und mit Sahne, Frischkäse und Zwiebel bestreut. Außerhalb Mexikos kennt man Enchiladas meist als überbackenen Auflauf im Tex-Mex-Stil.",
+     "herkunft": "Tortillas in Chilisoße zu tauchen und zu rollen, war schon in vorspanischer Zeit üblich; das Nahuatl-Wort dafür war chīllapītzalli. Der spanische Name heißt „mit Chili gewürzt“. Enchiladas stehen schon im ersten mexikanischen Kochbuch, „El cocinero mexicano“ von 1831, und im Kochwörterbuch von Mariano Galván Rivera von 1845. Je nach Soße heißen sie rojas, verdes oder, mit Mole, enmoladas. Die überbackene, käsige Form mit Weizentortillas entwickelte sich in der Tex-Mex-Küche der USA.",
+     "urrezept": "Maistortillas werden kurz in heißem Fett weich gemacht, in eine Chilisoße getaucht, um eine Füllung gerollt oder gefaltet und mit Zwiebel und Käse bestreut.",
+     "heute": "Zum Frühstück, Mittag- oder Abendessen in Fondas und zu Hause; die grüne Fassung mit Tomatillos und Serrano-Chilis ist besonders in Zentralmexiko beliebt, oft mit Huhn und Crema.",
+     "echt_tipps": [
+      "Tortillas vor dem Eintauchen kurz in Öl wenden, sonst reißen sie in der Soße",
+      "Tomatillos kochen oder rösten – roh ist die Soße zu scharf-sauer",
+      "Nicht lange überbacken: In Mexiko werden Enchiladas meist sofort serviert",
+      "Mit Crema und zerbröseltem Frischkäse, nicht mit viel Schmelzkäse"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Hähnchenbrust oder -schenkel ohne Haut"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, halbiert"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 750,
+       "einheit": "g",
+       "zutat": "Tomatillos (frisch, sonst aus der Dose)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Serrano-Chilis"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Koriandergrün"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Hühnerbrühe (vom Kochen)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 12,
+       "einheit": "Stk",
+       "zutat": "Maistortillas"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Crema oder Schmand"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "mexikanischer Frischkäse (queso fresco) oder milder Feta"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine weiße Zwiebel in feinen Ringen"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Hähnchen mit halber Zwiebel, 1 Knoblauchzehe und Salz in Wasser 20 Minuten gar ziehen lassen, abkühlen und zupfen. Brühe aufheben.",
+      "Tomatillos schälen, waschen und mit den Chilis 10 Minuten kochen, bis sie olivgrün sind.",
+      "Tomatillos, Chilis, restliche Zwiebel und Knoblauch, Koriander und 250 ml Brühe glatt pürieren. In 1 EL Öl 10 Minuten einkochen und salzen.",
+      "Tortillas einzeln wenige Sekunden in heißem Öl wenden, bis sie weich sind, und abtropfen lassen.",
+      "Jede Tortilla in die heiße Soße tauchen, mit Huhn füllen, aufrollen und auf Teller legen.",
+      "Mit restlicher Soße übergießen, mit Crema, Frischkäse und Zwiebelringen bestreuen und sofort servieren."
+     ],
+     "zeit_min": 60,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Enchilada – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Enchilada"
+      },
+      {
+       "titel": "Enchilada – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Enchilada"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Unter dem Namen auf mehreren Kontinenten bekannt, in Tex-Mex-Ketten, Kantinen und als Supermarkt-Set verbreitet."
+    },
+    {
+     "name": "Cochinita pibil (Schweinefleisch in Achiote aus Yucatán)",
+     "original": "Cochinita pibil",
+     "kurz": "Schweinefleisch in leuchtend roter Achiote-Bitterorangen-Marinade, in Bananenblättern stundenlang gegart, bis es zerfällt – mit pinken Zwiebeln und Habanero, das Sonntagsessen der Halbinsel Yucatán.",
+     "herkunft": "Cochinita pibil ist ein Gericht der Maya-Küche der Halbinsel Yucatán. „Pibil“ kommt vom Maya-Wort pib, dem Erdofen, in dem das Fleisch in Bananenblättern über heißen Steinen vergraben und langsam gegart wird. „Cochinita“ bedeutet Ferkel: Ursprünglich wurde ein ganzes Spanferkel genommen, Schweine kamen aber erst mit den Spaniern. Typisch ist die Marinade aus Achiote (Annatto), der Saft der Bitterorange und Gewürze wie Kreuzkümmel, Oregano und Pfeffer.",
+     "urrezept": "Ein Ferkel oder Schweinefleisch wird mit Achiote-Paste und Bitterorangensaft mariniert, in Bananenblätter gewickelt und im Erdofen pib mehrere Stunden gegart.",
+     "heute": "In Mérida und ganz Yucatán vor allem sonntags zum Frühstück oder Mittag, in Tacos, Tortas (Brötchen) oder auf Tellern, immer mit sauer eingelegten roten Zwiebeln und Habanero-Salsa. Zu Hause wird meist im Ofen gegart.",
+     "echt_tipps": [
+      "Bitterorange (naranja agria) ersetzen durch Orangensaft mit Limetten- und etwas Grapefruitsaft",
+      "Fleisch über Nacht marinieren",
+      "Bananenblätter kurz über der Flamme weich machen, damit sie nicht reißen",
+      "Die eingelegten Zwiebeln mindestens 1 Stunde vorher machen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Mérida, Yucatán",
+       "was": "Hauptstadt der Cochinita; viele Familienlokale verkaufen sie vor allem am Sonntagvormittag, bis sie aus ist."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.5,
+       "einheit": "kg",
+       "zutat": "Schweineschulter ohne Knochen, in großen Würfeln"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Achiote-Paste (recado rojo)"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Orangensaft, frisch gepresst"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Grapefruitsaft"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 4,
+       "einheit": "Blatt",
+       "zutat": "Bananenblätter (Asialaden oder tiefgekühlt)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "rote Zwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Habanero-Chili"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Limettensaft für die Zwiebeln"
+      },
+      {
+       "menge": 16,
+       "einheit": "Stk",
+       "zutat": "Maistortillas"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Achiote-Paste mit Orangen-, Limetten- und Grapefruitsaft, Knoblauch, Kreuzkümmel, Oregano, Pfeffer und Salz glatt pürieren.",
+      "Fleisch damit gut einreiben und zugedeckt über Nacht im Kühlschrank marinieren.",
+      "Ofen auf 160 °C vorheizen. Einen Bräter mit überlappenden Bananenblättern auslegen, Fleisch mit Marinade hineingeben und die Blätter darüber zusammenschlagen. Deckel oder Alufolie auflegen.",
+      "3,5–4 Stunden garen, bis das Fleisch zerfällt.",
+      "Inzwischen Zwiebeln in feine Ringe schneiden, Habanero sehr fein hacken, mit Limettensaft und einer Prise Salz mischen und ziehen lassen.",
+      "Fleisch im Saft mit zwei Gabeln zerzupfen und in warmen Tortillas mit den eingelegten Zwiebeln servieren."
+     ],
+     "zeit_min": 270,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Cochinita pibil – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cochinita_pibil"
+      },
+      {
+       "titel": "Cochinita pibil – Wikipedia (spanisch)",
+       "url": "https://es.wikipedia.org/wiki/Cochinita_pibil"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Mexikos vor allem in mexikanischen Restaurants zu finden."
+    },
+    {
+     "name": "Tamales verdes (gedämpfte Maistaschen mit Huhn)",
+     "original": "Tamales verdes de pollo",
+     "kurz": "Lockerer Maisteig mit Huhn in grüner Soße, in Maisblätter gewickelt und gedämpft – das uralte Essen Mesoamerikas, das man am 2. Februar für die ganze Runde bezahlt, wenn man im Dreikönigskuchen die Figur gefunden hat.",
+     "herkunft": "Tamales (Nahuatl tamalli) gehören zu den ältesten Gerichten Mesoamerikas: Schon die Maya, Azteken und ältere Kulturen nahmen die Maisteigpäckchen als tragbaren Proviant mit und reichten sie bei Ritualen und Festen. Schmalz, Schweine- und Hühnerfleisch kamen mit den Spaniern hinzu. Heute gibt es in Mexiko Hunderte regionaler Formen, in Maisblättern im Norden und Zentrum, in Bananenblättern im Süden. Ein bekannter Brauch: Wer am 6. Januar in der Rosca de Reyes die kleine Jesusfigur findet, lädt am 2. Februar (Candelaria) zu Tamales ein.",
+     "urrezept": "Nixtamalisierter Mais wird zu Teig gemahlen, mit Fett aufgeschlagen, auf Maisblätter gestrichen, mit Fleisch oder Bohnen in Chilisoße gefüllt, eingewickelt und gedämpft.",
+     "heute": "Zum Frühstück am Straßenstand, oft mit einem heißen Maisgetränk (atole) oder als „guajolota“ im Brötchen, und in großen Mengen zu Weihnachten und zur Candelaria. Beliebt sind auch rote Tamales mit Schweinefleisch und Tamales mit Chilistreifen und Käse (rajas con queso).",
+     "echt_tipps": [
+      "Fett und Teig lange schlagen: Ein Teigklecks muss in kaltem Wasser schwimmen, dann wird der Tamal locker",
+      "Maisblätter mindestens 30 Minuten in heißem Wasser einweichen",
+      "Aufrecht in den Dämpfeinsatz stellen, offene Seite nach oben",
+      "Garprobe: Der Teig löst sich sauber vom Blatt"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 24,
+       "einheit": "Stk",
+       "zutat": "getrocknete Maisblätter (Hojas para tamal)"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Masa harina (Instant-Maismehl für Tortillas oder Tamales)"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Schweineschmalz oder Pflanzenfett, zimmerwarm"
+      },
+      {
+       "menge": 600,
+       "einheit": "ml",
+       "zutat": "warme Hühnerbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "gegartes, gezupftes Hähnchenfleisch"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "grüne Tomatillo-Chili-Soße (wie bei den Enchiladas verdes)"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Maisblätter in heißem Wasser 30 Minuten einweichen, dann abtropfen lassen.",
+      "Masa harina mit 500 ml warmer Brühe zu einem weichen Teig verkneten und 10 Minuten quellen lassen.",
+      "Schmalz mit Backpulver und Salz 3–4 Minuten schaumig schlagen. Teig nach und nach zugeben und weiterschlagen, bis ein Klecks in kaltem Wasser schwimmt; bei Bedarf restliche Brühe zugeben.",
+      "Hähnchen mit der grünen Soße mischen.",
+      "Auf die glatte Seite jedes Blatts 2 EL Teig dünn ausstreichen, 1 EL Füllung in die Mitte geben, die Seiten übereinanderschlagen und das spitze Ende nach unten falten.",
+      "Tamales aufrecht in einen Dämpfeinsatz stellen, mit übrigen Blättern abdecken und zugedeckt 75–90 Minuten über kochendem Wasser dämpfen; Wasser nachfüllen.",
+      "10 Minuten ruhen lassen und in den Blättern servieren (die Blätter isst man nicht)."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Tamale – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Tamale"
+      },
+      {
+       "titel": "Tamal – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Tamal"
+      },
+      {
+       "titel": "Candlemas – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Candlemas"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In ganz Lateinamerika und im Süden der USA verbreitet, auf anderen Kontinenten aber kaum außerhalb lateinamerikanischer Lokale."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Tacos al pastor (Schweinefleisch vom Drehspieß)",
+     "grund": "Tacos sind weltweit verbreitet, auch in Imbissketten und als Supermarkt-Sets; al pastor ist die bekannteste Taco-Füllung und steht auf Taco-Karten auf mehreren Kontinenten."
+    }
+   ]
+  },
+  {
    "land": "Vereinigte Staaten",
    "iso2": "US",
    "referenz": {
@@ -726,6 +1849,1483 @@
     {
      "gericht": "Chili con Carne (Texas-Chili)",
      "grund": "Unter diesem Namen weltweit bekannt, als Kantinen-, Party- und Fertiggericht auch in Europa und Asien verbreitet."
+    }
+   ]
+  },
+  {
+   "land": "Argentinien",
+   "iso2": "AR",
+   "referenz": {
+    "name_des_gerichts": "Asado (argentinisches Grillfest)",
+    "schon_vorhanden": true,
+    "warum": "Das Asado gilt in Argentinien allgemein als Nationalgericht und ist im Ausland das Bild der argentinischen Küche schlechthin; die englische Wikipedia nennt Asado, Empanada, Matambre und Locro. Ehrlich zum Streit: Locro (vorhanden) ist das Gericht der Nationalfeiertage, Empanadas (jetzt ergänzt) sind im Alltag mindestens so verbreitet; Uruguay beansprucht das Asado ebenso.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Argentina",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Asado – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Asado"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Empanadas argentinas (gebackene Teigtaschen mit Rindfleisch)",
+     "original": "Empanadas de carne (criollas)",
+     "kurz": "Handliche Teigtaschen mit saftigem Rindfleisch, Zwiebel, Ei und Olive, mit dem typischen geflochtenen Rand (repulgue) im Ofen gebacken – jede Provinz Argentiniens schwört auf ihre eigene Art.",
+     "herkunft": "Teigtaschen kamen mit den Spaniern nach Südamerika; ihr Vorbild sind Empanadas aus Galicien und anderen Regionen Spaniens. In Argentinien hat jede Region ihre eigene Form entwickelt: Die Empanadas aus Salta sind klein, saftig und scharf, mit Kartoffeln und Chili, die aus Tucumán werden mit von Hand geschnittenem Fleisch im Lehmofen gebacken, und in Famaillá in der Provinz Tucumán findet jährlich ein nationales Empanada-Fest statt. Am Rand erkennt man die Füllung: Jede Bäckerei hat ihre eigenen Faltmuster.",
+     "urrezept": "Ein Teig aus Mehl, Rinderfett und Salzwasser wird zu runden Scheiben ausgerollt, mit gehacktem Rindfleisch, Zwiebel, Paprika, Kreuzkümmel, Ei und Oliven gefüllt, mit einem gedrehten Rand verschlossen und im Lehmofen gebacken oder frittiert.",
+     "heute": "Als Vorspeise vor dem Asado, als schnelles Abendessen vom Lieferdienst und bei jedem Fest; neben Rindfleisch gibt es Huhn, Schinken-Käse, Mais (humita) und Spinat.",
+     "echt_tipps": [
+      "Fleisch von Hand würfeln statt zu wolfen – dann bleibt es saftig (Art von Tucumán)",
+      "Füllung am Vortag kochen und kalt einfüllen, das Fett bindet und hält sie zusammen",
+      "Ei und Olive erst beim Füllen dazugeben",
+      "Rand fest zusammendrücken und eindrehen, sonst läuft der Saft aus"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Salta",
+       "was": "Kleine, saftige, scharfe Empanadas mit Kartoffeln."
+      },
+      {
+       "wer": "Famaillá (Tucumán)",
+       "was": "Ort des nationalen Empanada-Festes."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Rindertalg oder Schmalz, geschmolzen"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "warmes Wasser"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Rinderhüfte oder -nacken, sehr fein gewürfelt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln, fein gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "rote Paprika, fein gewürfelt"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Frühlingszwiebeln, in Ringen"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "edelsüßes Paprikapulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Chiliflocken"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier, hart gekocht und gehackt"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "grüne Oliven, gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei zum Bestreichen"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Mehl mit Salz mischen, geschmolzenes Fett und warmes Wasser einarbeiten und zu einem glatten Teig kneten. Abgedeckt 30 Minuten ruhen lassen.",
+      "Zwiebeln und Paprika im Öl weich dünsten, Fleisch zugeben und nur kurz anbraten, bis es grau ist. Mit Paprikapulver, Kreuzkümmel, Chili und Salz würzen, Frühlingszwiebeln unterrühren. Vollständig abkühlen lassen (am besten über Nacht).",
+      "Teig 3 mm dünn ausrollen und Kreise von 12 cm ausstechen.",
+      "Je 1 EL Füllung, etwas Ei und Olive in die Mitte geben, Teig zum Halbmond falten, Ränder zusammendrücken und eindrehen.",
+      "Ofen auf 220 °C vorheizen. Empanadas mit verquirltem Ei bestreichen und 15–18 Minuten goldbraun backen.",
+      "Kurz abkühlen lassen und aus der Hand essen."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Empanada – Wikipedia (englisch), Abschnitt Argentina",
+       "url": "https://en.wikipedia.org/wiki/Empanada"
+      },
+      {
+       "titel": "Empanada – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Empanada"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Empanadas sind auf mehreren Kontinenten bekannt, die argentinische Form wird außerhalb Südamerikas aber vor allem in argentinischen Lokalen angeboten."
+    },
+    {
+     "name": "Milanesa a la napolitana (panierte Fleischscheibe mit Schinken, Tomate und Käse)",
+     "original": "Milanesa a la napolitana",
+     "kurz": "Ein dünnes, paniertes Rindsschnitzel, belegt mit Tomatensoße, Kochschinken und geschmolzenem Käse, dazu Pommes – ein Klassiker aus Buenos Aires, der trotz des Namens nichts mit Neapel zu tun hat.",
+     "herkunft": "Die Milanesa kam mit italienischen Einwanderern nach Argentinien; ihr Vorbild ist das Mailänder Kotelett (cotoletta alla milanese). In Argentinien und Uruguay wird sie meist aus Rindfleisch gemacht und gehört zu den häufigsten Alltagsgerichten. Die Variante „a la napolitana“ entstand nach verbreiteter Erzählung in den 1940er-Jahren in Buenos Aires, als ein Koch eine angebrannte Milanesa mit Schinken, Tomatensoße und Käse überdeckte; benannt sei sie nach dem Restaurant, nicht nach der Stadt Neapel. Das ist eine Legende ohne sicheren Beleg.",
+     "urrezept": "Dünn geklopfte Rindfleischscheiben werden in gewürztem Ei und Semmelbröseln gewendet und in Öl ausgebacken, dann mit Tomatensoße, Schinken und Mozzarella belegt und im Ofen überbacken.",
+     "heute": "In jedem Bodegón und zu Hause, mit Pommes oder Kartoffelpüree; als Sandwich (sándwich de milanesa) und in einer Riesenform zum Teilen.",
+     "echt_tipps": [
+      "Fleisch aus der Oberschale sehr dünn klopfen",
+      "Ei mit Knoblauch, Petersilie und Salz würzen und die Scheiben darin eine Stunde ziehen lassen",
+      "Doppelt panieren für eine dicke Kruste",
+      "Nur kurz überbacken, damit die Panade knusprig bleibt"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Rinderoberschale (je 150 g)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Öl zum Ausbacken"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "passierte Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Kochschinken"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Mozzarella, in Scheiben"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Kartoffeln für Pommes"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Fleisch zwischen Frischhaltefolie dünn klopfen.",
+      "Eier mit Knoblauch, Petersilie und Salz verquirlen, Fleisch hineinlegen und 1 Stunde im Kühlschrank ziehen lassen.",
+      "Scheiben in Semmelbröseln wenden, noch einmal kurz ins Ei und wieder in die Brösel drücken.",
+      "In heißem Öl pro Seite 2–3 Minuten goldbraun ausbacken und abtropfen lassen.",
+      "Ofen auf 220 °C (Grill) vorheizen. Passierte Tomaten mit Oregano und Salz würzen und dünn auf die Milanesas streichen, mit Schinken und Mozzarella belegen.",
+      "5–6 Minuten überbacken, bis der Käse schmilzt, und mit Pommes servieren."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Milanesa – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Milanesa"
+      },
+      {
+       "titel": "Milanesa – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Milanesa"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Lateinamerika weit verbreitet, sonst kaum außerhalb argentinischer oder uruguayischer Lokale bekannt."
+    },
+    {
+     "name": "Choripán (Chorizo im Brot mit Chimichurri)",
+     "original": "Choripán",
+     "kurz": "Eine gegrillte, längs aufgeschnittene Bratwurst aus Schweine- und Rindfleisch im knusprigen Brötchen mit grüner Chimichurri-Soße – der erste Happen jedes Asado und das Essen vor dem Fußballstadion.",
+     "herkunft": "Der Name verbindet chorizo (Wurst) und pan (Brot). Würste gehören in Argentinien und Uruguay zum Asado; sie sind schnell gar und werden der Runde als Erstes gereicht, oft im Brot. Daraus wurde ein eigenes Straßengericht, verkauft an Grillständen an Straßen, Uferpromenaden und vor Stadien. Dazu gehört die Chimichurri-Soße aus Petersilie, Knoblauch, Oregano, Essig und Öl, deren Herkunft und Name umstritten sind.",
+     "urrezept": "Argentinische Chorizo aus grobem Schweine- und Rindfleisch wird über Glut gegrillt, längs halbiert (mariposa) und in ein Stück Baguette oder Brötchen gelegt, mit Chimichurri.",
+     "heute": "Beim Asado, an Ständen in Buenos Aires und im ganzen Land, bei Demonstrationen, Konzerten und Spielen; dazu manchmal Salsa criolla aus Tomate, Paprika und Zwiebel.",
+     "echt_tipps": [
+      "Grobe, ungeräucherte Grillwurst nehmen – spanische Paprika-Chorizo schmeckt anders",
+      "Langsam bei mittlerer Hitze grillen und nicht einstechen",
+      "Chimichurri einige Stunden vorher anrühren, damit die Kräuter durchziehen",
+      "Brot kurz auf dem Grill rösten"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "grobe Grillwürste aus Schwein und Rind (argentinische Chorizo oder grobe Bratwurst)"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "Baguettebrötchen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie, fein gehackt"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Chiliflocken"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Rotweinessig"
+      },
+      {
+       "menge": 120,
+       "einheit": "ml",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Tomaten für die Salsa criolla (nach Belieben)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel für die Salsa criolla (nach Belieben)"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Für die Chimichurri Petersilie, Knoblauch, Oregano, Chili, Essig, Öl und Salz verrühren und mindestens 2 Stunden ziehen lassen.",
+      "Würste auf den Grill legen und bei mittlerer Glut 20–25 Minuten rundum braun grillen.",
+      "Würste längs aufschneiden, aufklappen und mit der Schnittfläche kurz nachgrillen.",
+      "Brötchen aufschneiden und kurz rösten.",
+      "Wurst ins Brot legen, großzügig mit Chimichurri und nach Wunsch mit Tomaten-Zwiebel-Salsa belegen."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Choripán – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Chorip%C3%A1n"
+      },
+      {
+       "titel": "Chimichurri – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Chimichurri"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb des Río-de-la-Plata-Raums kaum verbreitet."
+    },
+    {
+     "name": "Alfajores de maicena (Speisestärke-Kekse mit Dulce de leche)",
+     "original": "Alfajores de maicena",
+     "kurz": "Zwei mürbe, zartschmelzende Kekse aus Speisestärke mit dickem Dulce de leche dazwischen und Kokosraspeln am Rand – in Argentinien zu jedem Mate und an jedem Kiosk.",
+     "herkunft": "Das Wort alfajor kommt über das Andalusische aus dem Arabischen und bezeichnete in Spanien ein Mandel-Honig-Gebäck. Mit den Spaniern kam es nach Südamerika, wo daraus Doppelkekse mit Dulce de leche wurden, der in Milch und Zucker eingekochten Karamellcreme des Río-de-la-Plata-Raums. Argentinien und Uruguay sind heute die Hochburgen: Neben den hausgemachten Alfajores aus Speisestärke gibt es industriell hergestellte, mit Schokolade überzogene Sorten.",
+     "urrezept": "Ein Mürbeteig aus Speisestärke, wenig Mehl, Butter, Zucker und Eigelb wird zu kleinen Talern gebacken, je zwei werden mit Dulce de leche zusammengesetzt und am Rand in Kokosraspeln gerollt.",
+     "heute": "Hausgemacht in Bäckereien und Familien, industriell an jedem Kiosk; Mar del Plata und Córdoba sind für eigene Sorten bekannt.",
+     "echt_tipps": [
+      "Mehr Speisestärke als Mehl – das macht die Kekse so zart",
+      "Nur leicht backen: Sie sollen hell bleiben",
+      "Dicken Dulce de leche zum Backen (repostero) verwenden, der läuft nicht",
+      "Einen Tag durchziehen lassen, dann werden sie weicher"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Speisestärke"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "weiche Butter"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eigelb"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Vanilleextrakt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "abgeriebene Zitronenschale"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Cognac oder Milch"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Dulce de leche (dick, zum Backen)"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Kokosraspeln"
+      }
+     ],
+     "portionen": 20,
+     "schritte": [
+      "Speisestärke, Mehl und Backpulver mischen.",
+      "Butter mit Zucker cremig rühren, Eigelbe, Vanille, Zitronenschale und Cognac unterrühren.",
+      "Mehlmischung zügig einarbeiten, bis ein weicher Teig entsteht. In Folie 30 Minuten kühlen.",
+      "Ofen auf 170 °C vorheizen. Teig 5 mm dick ausrollen, Kreise von 5 cm ausstechen und auf ein Blech legen.",
+      "10–12 Minuten backen, bis die Unterseite gerade fest ist; die Kekse sollen hell bleiben. Abkühlen lassen.",
+      "Je einen Keks dick mit Dulce de leche bestreichen, einen zweiten aufsetzen und den Rand in Kokosraspeln rollen."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Alfajor – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Alfajor"
+      },
+      {
+       "titel": "Dulce de leche – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Dulce_de_leche"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Südamerika und Spanien verbreitet, sonst wenig bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Brasilien",
+   "iso2": "BR",
+   "referenz": {
+    "name_des_gerichts": "Feijoada (schwarzer Bohneneintopf mit Schweinefleisch)",
+    "schon_vorhanden": true,
+    "warum": "Die Feijoada wird in Brasilien und international allgemein als Nationalgericht bezeichnet; die englische Wikipedia nennt Feijoada und Churrasco. Sie wird im ganzen Land, traditionell samstags, gegessen. Ehrlich zum Streit: Das Churrasco (Grillfleisch, vor allem im Süden) ist ebenso ein Aushängeschild und jetzt ergänzt; die Moqueca aus Bahia (vorhanden) wurde in einer Umfrage sogar vor der Feijoada genannt.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Brazil",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Feijoada – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Feijoada"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Churrasco mit Picanha (brasilianisches Grillfleisch)",
+     "original": "Churrasco de picanha",
+     "kurz": "Die Hüftkappe vom Rind mit ihrem Fettdeckel, nur mit grobem Salz am Spieß über Glut gegrillt und hauchdünn abgeschnitten – Brasiliens liebstes Grillfleisch, dazu Farofa und Vinagrete.",
+     "herkunft": "Das Churrasco stammt von den Gaúchos, den Viehhirten der Pampa im Süden Brasiliens, vor allem in Rio Grande do Sul. Sie garten Rindfleisch an großen Spießen, die schräg neben der Glut im Boden steckten, gewürzt nur mit grobem Salz. Aus dem Süden verbreitete sich das Grillen im ganzen Land; die Churrascarias mit „espeto corrido“ oder Rodízio, bei dem Kellner die Spieße an den Tisch bringen und direkt auf den Teller schneiden, wurden in ganz Brasilien und später weltweit bekannt. Die Picanha, die Hüftkappe, gilt in Brasilien als das begehrteste Grillstück.",
+     "urrezept": "Große Fleischstücke werden mit grobem Salz eingerieben, auf Spieße gesteckt und neben oder über Holzkohle- oder Holzglut gegart; man schneidet die äußere, gare Schicht ab und grillt den Rest weiter.",
+     "heute": "Am Wochenende im Garten mit Familie und Freunden oder in der Churrascaria. Dazu gibt es Farofa (geröstetes Maniokmehl), Vinagrete (Tomaten-Zwiebel-Salsa), Reis, Pão de queijo und gegrillte Würste und Hühnerherzen.",
+     "echt_tipps": [
+      "Nur grobes Salz (sal grosso), kein Pfeffer und keine Marinade",
+      "Picanha in drei bis vier dicke Scheiben schneiden, zu einem C biegen und mit der Fettseite außen auf den Spieß stecken",
+      "Fettdeckel nicht entfernen – er macht das Stück saftig",
+      "Quer zur Faser in dünne Scheiben schneiden"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Rio Grande do Sul",
+       "was": "Heimat der Gaúchos und des Churrasco; dort wird traditionell über Holzglut gegrillt."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "Picanha (Hüftkappe) am Stück mit Fettdeckel"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "grobes Meersalz"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Weißweinessig"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Maniokmehl (farinha de mandioca)"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Frühstücksspeck, gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Holzkohlegrill anheizen, bis die Kohle weiß überzogen ist.",
+      "Picanha quer zur Faser in 3–4 cm dicke Scheiben schneiden, jede Scheibe C-förmig biegen und auf einen langen Spieß stecken, Fettseite außen. Rundum kräftig mit grobem Salz bestreuen.",
+      "Für die Vinagrete Tomaten, Zwiebel und Paprika fein würfeln, mit Essig, Öl, gehackter Petersilie und Salz mischen.",
+      "Für die Farofa Speck in der Butter knusprig braten, Maniokmehl einrühren und bei mittlerer Hitze unter Rühren 5–8 Minuten goldbraun rösten. Salzen.",
+      "Spieß zuerst mit der Fettseite nahe an die Glut legen, bis das Fett knusprig ist, dann höher und unter Wenden 20–30 Minuten grillen, bis das Fleisch innen rosa ist.",
+      "Salz abklopfen, das Fleisch in dünnen Scheiben vom Spieß schneiden und sofort mit Farofa und Vinagrete servieren."
+     ],
+     "zeit_min": 70,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Churrasco – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Churrasco"
+      },
+      {
+       "titel": "Picanha – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Picanha"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Brasilianische Churrascarias gibt es auf mehreren Kontinenten, das Gericht wird außerhalb Brasiliens aber vor allem in solchen Landesküche-Lokalen angeboten."
+    },
+    {
+     "name": "Pão de queijo (Käsebällchen aus Maniokstärke)",
+     "original": "Pão de queijo",
+     "kurz": "Kleine, goldene Käsebrötchen aus Maniokstärke – außen knusprig, innen zäh-weich und glutenfrei, warm zum Kaffee. Wörtlich „Käsebrot“.",
+     "herkunft": "Pão de queijo stammt aus Minas Gerais. Nach dem Goldfund bei Ouro Preto um 1700 lebten dort viele Menschen, vor allem Versklavte, von Maniok; aus der Stärke, die beim Auswaschen der geriebenen Wurzel zurückbleibt, wurden kleine Brote gebacken. Später kamen Käse und Milch der Milchwirtschaft von Minas dazu. Ab der Mitte des 20. Jahrhunderts wurde das Gebäck in ganz Brasilien populär, heute gibt es es auch tiefgekühlt.",
+     "urrezept": "Süße und saure Maniokstärke (polvilho doce und azedo) wird mit heißer Milch und Öl überbrüht, mit Eiern und geriebenem Käse aus Minas zu einem Teig verknetet, zu Kugeln geformt und gebacken.",
+     "heute": "Zum Frühstück und Nachmittagskaffee, in Bäckereien und Cafés im ganzen Land; dazu ein kleiner Kaffee (cafezinho).",
+     "echt_tipps": [
+      "Eine Mischung aus süßer und saurer Maniokstärke ergibt die typische Mischung aus Knusper und Zähigkeit",
+      "Stärke unbedingt mit kochender Milch überbrühen",
+      "Würziger, gereifter Käse – Parmesan ersetzt den Minas-Käse am ehesten",
+      "Mit geölten Händen formen; roh lassen sich die Kugeln einfrieren"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "süße Maniokstärke (polvilho doce, Tapiokastärke)"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "saure Maniokstärke (polvilho azedo) – ersatzweise nur süße"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Sonnenblumenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Parmesan oder würziger Hartkäse, fein gerieben"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Beide Stärken in einer Schüssel mischen.",
+      "Milch, Öl und Salz aufkochen und sofort über die Stärke gießen; mit einem Löffel verrühren, bis sie krümelig wird. Etwas abkühlen lassen.",
+      "Eier einzeln einarbeiten, dann den Käse; mit den Händen kneten, bis ein glatter, klebriger Teig entsteht.",
+      "Ofen auf 200 °C vorheizen. Mit geölten Händen walnussgroße Kugeln formen und mit Abstand auf ein Blech setzen.",
+      "20–25 Minuten backen, bis sie aufgegangen und goldbraun sind. Warm servieren."
+     ],
+     "zeit_min": 45,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Pão de queijo – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo"
+      },
+      {
+       "titel": "Pão de queijo – Wikipedia (portugiesisch)",
+       "url": "https://pt.wikipedia.org/wiki/P%C3%A3o_de_queijo"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Bekannt und tiefgekühlt in einigen Ländern erhältlich, außerhalb Brasiliens aber vor allem in brasilianischen Cafés und Bäckereien."
+    },
+    {
+     "name": "Coxinha (Hähnchen-Krokette in Keulenform)",
+     "original": "Coxinha de frango",
+     "kurz": "Eine tropfenförmige, knusprig frittierte Krokette mit cremiger Hühnerfüllung – „Keulchen“ heißt sie, weil sie wie eine Hähnchenkeule aussieht; Brasiliens Lieblingssnack an jeder Bar.",
+     "herkunft": "Coxinha bedeutet „kleiner Schenkel“: Die Form soll an eine Hähnchenkeule erinnern. Die Krokette stammt aus dem Bundesstaat São Paulo; in ihrer heutigen Form entstand sie womöglich im 19. Jahrhundert in Limeira. Eine oft erzählte Geschichte verbindet sie mit dem Sohn der Prinzessin Isabel, der nur Hähnchenkeulen gegessen haben soll, bis eine Köchin eine Keule aus Teig formte – belegt ist das nicht. Im 20. Jahrhundert wurde die Coxinha mit der Industrialisierung São Paulos zum günstigen Imbiss der Arbeiter und Bars.",
+     "urrezept": "Ein Teig aus Mehl und Hühnerbrühe umhüllt gezupftes, gewürztes Hühnerfleisch; die Kroketten werden zu Tropfen geformt, paniert und frittiert.",
+     "heute": "In jeder Bäckerei und Bar (lanchonete), auf Kindergeburtstagen als Mini-Coxinhas; besonders beliebt ist die Füllung mit cremigem Frischkäse (catupiry).",
+     "echt_tipps": [
+      "Teig mit der Brühe abbrennen wie einen Brandteig und gut auskühlen lassen",
+      "Füllung saftig, aber nicht flüssig – sonst platzen die Kroketten",
+      "Hände leicht mit Öl einfetten, dann klebt der Teig nicht",
+      "Bei 175 °C frittieren, damit sie gleichmäßig goldbraun werden"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Hähnchenbrust"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Bund",
+       "zutat": "Petersilie und Frühlingszwiebel, gehackt"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Frischkäse (z. B. Doppelrahmstufe)"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Öl zum Frittieren"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Hähnchen mit halber Zwiebel, Knoblauch und 1 TL Salz im Wasser 20 Minuten kochen. Herausnehmen, fein zupfen. Brühe abseihen und 600 ml abmessen.",
+      "Restliche Zwiebel fein hacken, in Butter anschwitzen, Tomatenmark und Hähnchen 3 Minuten mitbraten, Kräuter und Frischkäse unterrühren, abkühlen lassen.",
+      "Brühe mit 1 TL Salz und 1 EL Butter aufkochen, Mehl auf einmal hineinschütten und kräftig rühren, bis sich ein glatter Kloß vom Topfboden löst. Auf der Arbeitsfläche kurz kneten und abkühlen lassen.",
+      "Walnussgroße Teigstücke flach drücken, 1 TL Füllung daraufgeben, Teig darüber schließen und zu einem Tropfen mit Spitze formen.",
+      "Durch verquirlte Eier ziehen und in Semmelbröseln wenden.",
+      "Bei 175 °C in Portionen 4–5 Minuten goldbraun frittieren und auf Küchenpapier abtropfen lassen."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Coxinha – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Coxinha"
+      },
+      {
+       "titel": "Coxinha – Wikipedia (portugiesisch)",
+       "url": "https://pt.wikipedia.org/wiki/Coxinha"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Brasiliens fast nur in brasilianischen Lokalen und Bäckereien zu finden."
+    },
+    {
+     "name": "Brigadeiro (Schokoladentrüffel aus Kondensmilch)",
+     "original": "Brigadeiro",
+     "kurz": "Weiche Schokoladenkugeln aus eingekochter Kondensmilch, Kakao und Butter, in Schokostreuseln gewälzt – ohne sie ist in Brasilien kein Kindergeburtstag denkbar.",
+     "herkunft": "Der Brigadeiro ist nach einem Präsidentschaftskandidaten benannt: Für die Kampagne von Brigadeiro (Luftwaffen-General) Eduardo Gomes bei der Wahl 1945 erfand die Konditorin Heloísa Nabuco de Oliveira die Süßigkeit, die bei Veranstaltungen verkauft wurde. Gomes verlor die Wahl gegen Eurico Gaspar Dutra, die Süßigkeit aber blieb. Weil in der Nachkriegszeit frische Milch, Eier und Zucker knapp waren, war gezuckerte Kondensmilch eine praktische Grundlage.",
+     "urrezept": "Gezuckerte Kondensmilch wird mit Kakao und Butter unter ständigem Rühren eingekocht, bis sich die Masse vom Topfboden löst, nach dem Abkühlen zu Kugeln gerollt und in Schokoladenstreuseln gewälzt.",
+     "heute": "Auf jeder Feier in kleinen Papierförmchen, als „gourmet“-Variante mit dunkler Schokolade, Pistazie oder Kokos (beijinho) und weich aus dem Glas mit dem Löffel.",
+     "echt_tipps": [
+      "Bei kleiner Hitze ständig rühren; fertig ist die Masse, wenn sie beim Neigen des Topfes als Ganzes nachrutscht",
+      "Vor dem Rollen mindestens 2 Stunden kühlen",
+      "Hände mit etwas Butter einfetten",
+      "Gute Schokostreusel aus echter Schokolade machen den Unterschied"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 397,
+       "einheit": "g",
+       "zutat": "gezuckerte Kondensmilch (1 Dose)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Kakaopulver, ungesüßt"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Butter plus etwas zum Formen"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Schokoladenstreusel"
+      }
+     ],
+     "portionen": 20,
+     "schritte": [
+      "Kondensmilch, Kakao und Butter in einem Topf mit schwerem Boden verrühren.",
+      "Bei kleiner bis mittlerer Hitze unter ständigem Rühren 10–15 Minuten einkochen, bis die Masse dick ist und sich als Ganzes vom Topfboden löst.",
+      "Auf einen gebutterten Teller geben, abkühlen lassen und 2 Stunden kühlen.",
+      "Mit gebutterten Händen kleine Kugeln (etwa 15 g) rollen.",
+      "In Schokostreuseln wälzen und in Papierförmchen setzen."
+     ],
+     "zeit_min": 30,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Brigadeiro – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Brigadeiro"
+      },
+      {
+       "titel": "Brigadeiro – Wikipedia (portugiesisch)",
+       "url": "https://pt.wikipedia.org/wiki/Brigadeiro"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Bekannt bei Brasilianern im Ausland und in Konditoreien einiger Großstädte, aber nicht verbreitet erhältlich."
+    },
+    {
+     "name": "Acarajé (Bohnenkrapfen aus Bahia)",
+     "original": "Acarajé",
+     "kurz": "Knusprige Krapfen aus geschälten Augenbohnen, in Palmöl ausgebacken und mit Garnelen und würziger Paste gefüllt – das Straßenessen Salvadors, verkauft von Frauen in weißen Kleidern.",
+     "herkunft": "Acarajé geht auf den Akara der Yoruba zurück, einen Bohnenkrapfen aus dem Gebiet des heutigen Nigeria, Benin und Togo. Versklavte Yoruba brachten ihn nach Bahia. Dort ist er bis heute auch eine rituelle Speise des Candomblé, die der Gottheit Iansã (Oyá) geopfert wird. Verkauft wird er von den „Baianas de Acarajé“, Frauen in weißen Baumwollkleidern und Kopftüchern; ihr Handwerk ist beim brasilianischen Denkmalamt IPHAN als immaterielles Kulturerbe eingetragen.",
+     "urrezept": "Augenbohnen werden eingeweicht, geschält, mit Zwiebel und Salz zu einem Teig gemahlen und luftig geschlagen; Löffel davon werden in heißem Palmöl (dendê) ausgebacken.",
+     "heute": "Aufgeschnitten und gefüllt mit Vatapá (Brotpaste mit Garnelen, Erdnüssen und Kokos), Caruru (Okra-Gericht), getrockneten Garnelen und Salat; man bestellt „quente“ (scharf) oder „frio“ (mild).",
+     "echt_tipps": [
+      "Die Bohnen müssen ganz von der Schale befreit werden – reiben und abspülen, bis die Haut aufschwimmt",
+      "Teig kräftig schlagen, bis er heller und luftig wird",
+      "Echtes Palmöl (dendê) gibt Farbe und Geschmack; mit Erdnussöl gemischt raucht es weniger",
+      "Getrocknete Garnelen gibt es im Afro- und Asialaden"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Baianas de Acarajé, Salvador",
+       "was": "Die Verkäuferinnen in weißer Tracht, deren Handwerk als Kulturerbe Brasiliens anerkannt ist."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "getrocknete Augenbohnen (Black-eyed peas)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "große Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Palmöl (dendê), gemischt mit 500 ml Erdnussöl"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "getrocknete Garnelen"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Weißbrot vom Vortag"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Kokosmilch"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "geröstete Erdnüsse"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Cashewkerne"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Stück Ingwer (2 cm)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Palmöl für die Paste"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Chili (Malagueta oder Bird's Eye)"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Bohnen über Nacht einweichen, dann zwischen den Händen reiben, bis die Schalen abgehen, und die Schalen mehrmals abspülen.",
+      "Bohnen mit halber Zwiebel und Salz fein mahlen und den Teig mit dem Holzlöffel oder Rührgerät 5 Minuten luftig schlagen.",
+      "Für die Vatapá-Paste Brot in Kokosmilch einweichen und mit Erdnüssen, Cashews, Ingwer, der Hälfte der getrockneten Garnelen und restlicher Zwiebel pürieren. In 2 EL Palmöl unter Rühren 10 Minuten zu einer dicken Paste kochen.",
+      "Für die Salsa Tomaten und Chili fein würfeln und salzen.",
+      "Öl auf 175 °C erhitzen. Mit zwei Löffeln längliche Klöße abstechen und 4–5 Minuten goldbraun ausbacken; abtropfen lassen.",
+      "Krapfen seitlich aufschneiden, mit Vatapá, Salsa und restlichen Garnelen füllen und warm essen."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "anspruchsvoll",
+     "quellen": [
+      {
+       "titel": "Acarajé – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Acaraj%C3%A9"
+      },
+      {
+       "titel": "Acarajé – Wikipedia (portugiesisch)",
+       "url": "https://pt.wikipedia.org/wiki/Acaraj%C3%A9"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Vor allem in Bahia verbreitet; außerhalb Brasiliens kaum erhältlich."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Peru",
+   "iso2": "PE",
+   "referenz": {
+    "name_des_gerichts": "Ceviche (in Limettensaft gegarter roher Fisch)",
+    "schon_vorhanden": true,
+    "warum": "Peru hat das Ceviche zum Kulturerbe der Nation erklärt und ihm einen eigenen Feiertag gewidmet; 2023 nahm die UNESCO das peruanische Ceviche in die Liste des immateriellen Kulturerbes der Menschheit auf. Die englische Wikipedia nennt als Nationalgerichte Ceviche und Pollo a la brasa. Im Ausland ist Ceviche das bekannteste peruanische Gericht. Ehrlich zum Streit: Im Alltag essen Peruaner wohl am häufigsten Pollo a la brasa (jetzt ergänzt).",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Peru",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Ceviche – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Ceviche"
+     },
+     {
+      "titel": "Peruanisches Ceviche – UNESCO",
+      "url": "https://ich.unesco.org/en/RL/practices-and-meanings-associated-with-the-preparation-and-consumption-of-ceviche-an-expression-of-peruvian-traditional-cuisine-01929"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Pollo a la brasa (peruanisches Grillhähnchen)",
+     "original": "Pollo a la brasa",
+     "kurz": "Ein ganzes Hähnchen, mit Knoblauch, Kreuzkümmel, Sojasauce und dunklem Bier mariniert und am Drehspieß über Holzkohle knusprig gegart – mit Pommes, Salat und grüner Chilisoße das Lieblingsessen Perus.",
+     "herkunft": "Pollo a la brasa entstand in den 1950er-Jahren am Stadtrand von Lima. Als Erfinder gilt der Schweizer Einwanderer Roger Schuler, der in seinem Landgasthof La Granja Azul Hähnchen am Drehspieß über Holzkohle garte und sie mit den Händen essen ließ; dazu entwickelte er mit einem Partner einen Grill mit mehreren Spießen. Die Würzmischung bekam ihren peruanischen Charakter durch Ají, Knoblauch und Kreuzkümmel. Heute gibt es in Peru Tausende Pollerías, und das Land feiert jedes Jahr im Juli einen eigenen Tag des Pollo a la brasa.",
+     "urrezept": "Hähnchen wird über Nacht in einer Marinade aus Salz, Knoblauch, Kreuzkümmel und Gewürzen eingelegt und am Drehspieß über Holzkohle gegart; serviert mit Pommes frites.",
+     "heute": "Als Viertel-, halbes oder ganzes Hähnchen mit dicken Pommes, Salat und Soßen – vor allem einer grünen Ají-Soße mit Huacatay (Schwarzer Minze) und Mayonnaise. Am Sonntag ist es das Familienessen schlechthin.",
+     "echt_tipps": [
+      "Mindestens 6 Stunden, besser über Nacht marinieren",
+      "Ají-panca-Paste und etwas Sojasauce geben die dunkle Farbe",
+      "Ohne Drehspieß im Ofen auf einem Gitter bei 200 °C, über einer Schale Wasser",
+      "Grüne Soße: Ají amarillo oder Jalapeño, Koriander, Huacatay, Limette, Mayonnaise"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "La Granja Azul (Santa Clara, bei Lima)",
+       "was": "Gasthof, in dem Roger Schuler das Gericht in den 1950er-Jahren bekannt gemacht haben soll."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.6,
+       "einheit": "kg",
+       "zutat": "ganzes Hähnchen"
+      },
+      {
+       "menge": 6,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Ají-panca-Paste (ersatzweise 1 EL edelsüßes Paprikapulver und 1 TL Chilipaste)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Sojasauce"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "dunkles Bier"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Paprikapulver, geräuchert"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "grüne Chilis (Ají amarillo oder Jalapeño)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Koriandergrün"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Mayonnaise"
+      },
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "festkochende Kartoffeln für Pommes"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Knoblauch, Ají-panca-Paste, Sojasauce, Bier, Limettensaft, Kreuzkümmel, Oregano, Paprika, Salz, Pfeffer und Öl glatt pürieren.",
+      "Hähnchen innen und außen damit einreiben, auch unter die Haut, und über Nacht zugedeckt im Kühlschrank marinieren.",
+      "Ofen auf 200 °C vorheizen (oder Drehspieß über Holzkohle). Hähnchen auf ein Gitter über eine Fettpfanne mit etwas Wasser setzen.",
+      "60–75 Minuten garen, bis die Haut dunkel und knusprig ist und der Saft an der Keule klar austritt; zwischendurch mit Marinade bestreichen.",
+      "Für die Soße Chilis, Koriander, einen Spritzer Limette, Mayonnaise und Salz fein pürieren.",
+      "Kartoffeln in dicke Stäbchen schneiden und im Ofen oder in der Fritteuse zu Pommes backen. Hähnchen zerteilen und mit Pommes, Salat und Soße servieren."
+     ],
+     "zeit_min": 100,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Pollo a la brasa – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Pollo_a_la_brasa"
+      },
+      {
+       "titel": "Peruvian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Peruanische Hähnchenlokale gibt es in den USA und einigen Großstädten, unter diesem Namen ist das Gericht aber nicht weltweit verbreitet."
+    },
+    {
+     "name": "Ají de gallina (Huhn in cremiger Gelbchili-Soße)",
+     "original": "Ají de gallina",
+     "kurz": "Zartes, gezupftes Huhn in einer samtigen, leuchtend gelben Soße aus mildem Ají amarillo, Brot, Milch und Walnüssen, mit Kartoffeln, Reis, Ei und Olive – Limas Seelentröster.",
+     "herkunft": "Ají de gallina gilt als Nachfahre des „manjar blanco“, einer mittelalterlichen Speise aus gemahlenen Mandeln, Milch, Zucker und Huhn, die über das maurische Spanien nach Europa gekommen war und dort zur Süßspeise wurde. Im kolonialen Peru verband sich das Gericht mit einheimischen Chilis zu einem herzhaften Hauptgericht. Eine mündliche Überlieferung, nach der Köche französischer Adliger, die vor der Revolution flohen, das Gericht in Lima geprägt hätten, ist nicht belegt.",
+     "urrezept": "Gekochtes, zerzupftes Huhn wird in einer Soße aus Zwiebel, Knoblauch, gelbem Chili, in Milch eingeweichtem Brot, gemahlenen Nüssen und Käse gegart.",
+     "heute": "Ein klassisches Mittagessen in Familien und Lokalen Limas, serviert über gekochten gelben Kartoffeln, mit weißem Reis, einem halben Ei und einer schwarzen Olive. Statt Henne nimmt man heute meist Hähnchen.",
+     "echt_tipps": [
+      "Ají-amarillo-Paste aus dem Lateinamerika-Laden ist mild-fruchtig, nicht sehr scharf",
+      "Weißbrot oder Kekse ohne Rinde in Brühe oder Kondensmilch einweichen und fein pürieren",
+      "Etwas Parmesan rundet die Soße ab",
+      "Soße sanft köcheln lassen und ständig rühren – sie brennt leicht an"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Hähnchenbrust und -schenkel"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Toastbrot ohne Rinde"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Kondensmilch, ungezuckert (oder Milch)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "große rote Zwiebel, fein gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Ají-amarillo-Paste"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Walnüsse oder Pekannüsse, gemahlen"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Parmesan, gerieben"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "gelbe, festkochende Kartoffeln"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier, hart gekocht"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "schwarze Oliven"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Hähnchen im Salzwasser 25 Minuten gar ziehen lassen, herausnehmen, abkühlen und in feine Fasern zupfen. 500 ml Brühe aufheben.",
+      "Brot in der Kondensmilch einweichen und fein pürieren.",
+      "Zwiebel und Knoblauch im Öl langsam goldgelb dünsten, Ají-Paste zugeben und 5 Minuten mitbraten.",
+      "Brotpüree und 300 ml Brühe einrühren und unter Rühren 10 Minuten köcheln, bis die Soße dick und glänzend ist.",
+      "Hähnchen, Nüsse und Parmesan unterrühren und weitere 5 Minuten köcheln; mit Brühe auf eine cremige Konsistenz bringen und salzen.",
+      "Kartoffeln kochen, halbieren und auf Teller legen, Ají de gallina darüber geben, mit Eihälften und Oliven garnieren und mit Reis servieren."
+     ],
+     "zeit_min": 70,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Ají de gallina – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina"
+      },
+      {
+       "titel": "Peruvian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Perus fast nur in peruanischen Restaurants zu finden."
+    },
+    {
+     "name": "Causa limeña (geschichtete Kartoffeltorte)",
+     "original": "Causa limeña",
+     "kurz": "Kalte Schichten aus gelbem Kartoffelpüree mit Limette und Ají amarillo, gefüllt mit Hühner- oder Thunfischsalat und Avocado – Perus Kartoffelvielfalt als bunte Vorspeise.",
+     "herkunft": "Peru ist ein Ursprungsland der Kartoffel, und Kartoffelgerichte mit Chili gab es schon vor der Ankunft der Spanier. In der Kolonialzeit kam die Limette dazu, und die Causa erhielt ihre heutige Form. Der Name wird oft vom Quechua-Wort kawsay abgeleitet, das „Lebensunterhalt“ oder „Nahrung“ bedeutet; andere Erzählungen verbinden ihn mit Kriegszeiten, in denen Frauen das Gericht „für die Sache“ (por la causa) verkauft hätten – belegt ist keine Deutung.",
+     "urrezept": "Gekochte gelbe Kartoffeln werden zerdrückt und mit Limettensaft, Ají amarillo, Öl und Salz zu einem festen Teig geknetet, der in Schichten mit einer Füllung angerichtet wird.",
+     "heute": "Als kalte Vorspeise in Familien und Restaurants, als Torte, in Rollen oder Türmchen; beliebte Füllungen sind Hühnersalat mit Mayonnaise, Thunfisch, Krabben oder Oktopus, dazu Avocado, Ei und Oliven.",
+     "echt_tipps": [
+      "Gelbe, mehlige Kartoffeln nehmen (in Peru papa amarilla) und noch warm durchpressen",
+      "Kräftig mit Limette und Salz abschmecken – kalt schmeckt alles milder",
+      "Zwischen den Schichten Avocadoscheiben legen",
+      "Vor dem Servieren mindestens 1 Stunde kühlen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "mehligkochende gelbe Kartoffeln"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Ají-amarillo-Paste"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Limetten (Saft)"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Pflanzenöl"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "gegartes Hähnchenfleisch, fein gezupft"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine rote Zwiebel, sehr fein gewürfelt"
+      },
+      {
+       "menge": 5,
+       "einheit": "EL",
+       "zutat": "Mayonnaise"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "reife Avocados"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier, hart gekocht"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "schwarze Oliven"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Kartoffeln in der Schale weich kochen, pellen und noch warm durch eine Presse drücken.",
+      "Mit Ají-Paste, Saft von 2 Limetten, Öl und Salz zu einem glatten, festen Teig verkneten. Abkühlen lassen.",
+      "Hähnchen mit Zwiebel, Mayonnaise, etwas Limettensaft und Salz mischen.",
+      "Avocados in Scheiben schneiden und mit Limette beträufeln.",
+      "Eine Form mit Frischhaltefolie auslegen. Ein Drittel des Kartoffelteigs glatt hineindrücken, Hähnchensalat darauf verteilen, zweites Drittel Teig, Avocado, letztes Drittel Teig.",
+      "Mindestens 1 Stunde kühlen, stürzen, in Stücke schneiden und mit Ei, Oliven und Petersilie garnieren."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Causa limeña – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Causa_lime%C3%B1a"
+      },
+      {
+       "titel": "Peruvian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Perus fast nur in peruanischen Restaurants bekannt."
+    },
+    {
+     "name": "Papa a la huancaína (Kartoffeln in Käse-Chili-Soße)",
+     "original": "Papa a la huancaína",
+     "kurz": "Gekochte Kartoffeln unter einer cremigen, gelben Soße aus Frischkäse und Ají amarillo, mit Ei und Olive auf Salatblättern – die bekannteste kalte Vorspeise Perus.",
+     "herkunft": "Der Name bedeutet „Kartoffeln nach Art von Huancayo“, einer Stadt im zentralen Hochland. Woher das Gericht wirklich stammt, ist umstritten. Die bekannteste Erzählung führt es auf den Bau der Zentralbahn von Lima nach Huancayo zurück: Eine Frau aus Huancayo habe den Bauarbeitern gekochte Kartoffeln mit einer Käse-Chili-Soße verkauft. Belegt ist das nicht. Heute wird die Vorspeise im ganzen Land im Alltag und an Feiertagen gegessen.",
+     "urrezept": "Frischkäse, gelbe Chilis, Zwiebel und Knoblauch werden auf dem Mahlstein (batán) zu einer Soße verrieben und über gekochte Kartoffeln gegeben.",
+     "heute": "Heute meist im Mixer mit Kondensmilch, Salzcrackern und Öl; die Soße dient auch als Dip für frittierten Maniok oder zu Nudeln.",
+     "echt_tipps": [
+      "Ají amarillo vorher kurz anrösten oder als Paste nehmen",
+      "Queso fresco ersetzt man gut mit mildem Feta und etwas Frischkäse",
+      "Einige Salzcracker binden die Soße, ohne sie mehlig zu machen",
+      "Kartoffeln abkühlen lassen – das Gericht wird kalt serviert"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "festkochende gelbe Kartoffeln"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "queso fresco oder milder Feta"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Ají-amarillo-Paste"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "ungezuckerte Kondensmilch"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Salzcracker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kopfsalat (Blätter)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier, hart gekocht"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "schwarze Oliven"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Kartoffeln in der Schale weich kochen, pellen, abkühlen lassen und in dicke Scheiben schneiden.",
+      "Zwiebel und Knoblauch grob schneiden und im Öl 3 Minuten anschwitzen, Ají-Paste kurz mitbraten.",
+      "Mit Käse, Kondensmilch und Crackern im Mixer zu einer glatten, dickflüssigen Soße pürieren; mit Salz abschmecken.",
+      "Salatblätter auf eine Platte legen, Kartoffelscheiben darauf verteilen.",
+      "Großzügig mit der Soße übergießen und mit Eihälften und Oliven garnieren. Kalt servieren."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Papa a la huancaína – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Papa_a_la_huanca%C3%ADna"
+      },
+      {
+       "titel": "Peruvian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Perus kaum bekannt."
+    },
+    {
+     "name": "Anticuchos de corazón (Rinderherz-Spieße)",
+     "original": "Anticuchos de corazón",
+     "kurz": "Rinderherz in Würfeln, in Ají panca, Essig und Kreuzkümmel mariniert und auf Spießen über Glut gegrillt – das Abendessen der Straßenstände von Lima, mit Kartoffel und Mais.",
+     "herkunft": "Der Name kommt aus dem Quechua und wird meist als „Schnitte nach Art der Anti“ gedeutet, also nach Art der Völker im Osten der Anden; Fleischspieße kannte man schon im Inkareich, damals vor allem von Lamas. In der Kolonialzeit kamen Knoblauch und Essig hinzu, und Rindfleisch, besonders das billige Herz, ersetzte das Lama. Häufig wird erzählt, versklavte Afrikaner hätten die Innereien verwertet, die ihre Herren nicht aßen; das ist eine verbreitete, aber nicht sicher belegte Erzählung. Heute gibt es Anticuchos in Peru, Bolivien, Chile und Ecuador.",
+     "urrezept": "Fleisch wird in einer Marinade aus Chili, Essig, Knoblauch und Gewürzen eingelegt, auf Rohrstöckchen gesteckt und über Holzkohle gegrillt, dabei mit der Marinade bestrichen.",
+     "heute": "Abends an Straßenständen und in Anticucherías, mit gekochter Kartoffel, Maiskolben und scharfer Soße; im Oktober, zur Prozession des Señor de los Milagros in Lima, besonders viele.",
+     "echt_tipps": [
+      "Herz sorgfältig von Sehnen, Fett und Häutchen befreien",
+      "Mindestens 3 Stunden marinieren",
+      "Nur kurz bei großer Hitze grillen – lange Garzeit macht Herz zäh",
+      "Mit einem Pinsel aus Maisblättern die Marinade auftragen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Rinderherz (beim Metzger vorbestellen)"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Ají-panca-Paste"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, gepresst"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Rotweinessig"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Kartoffeln, gekocht"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Maiskolben, gekocht"
+      },
+      {
+       "menge": 12,
+       "einheit": "Stk",
+       "zutat": "Holzspieße, gewässert"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Herz parieren: Fett, Sehnen und Häutchen entfernen und in 3 cm große Würfel schneiden.",
+      "Ají-Paste, Knoblauch, Essig, Kreuzkümmel, Oregano, Salz, Pfeffer und Öl verrühren, das Fleisch darin mindestens 3 Stunden marinieren.",
+      "Je 3–4 Würfel auf einen Spieß stecken.",
+      "Holzkohlegrill sehr heiß werden lassen. Spieße 2–3 Minuten pro Seite grillen und dabei mit Marinade bestreichen; innen sollen sie rosa bleiben.",
+      "Mit Kartoffelscheiben (kurz mitgegrillt), Maisstücken und scharfer Soße servieren."
+     ],
+     "zeit_min": 210,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Anticucho – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Anticucho"
+      },
+      {
+       "titel": "Peruvian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb der Andenländer fast unbekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Ceviche (in Limettensaft gegarter roher Fisch)",
+     "grund": "Unter dem Namen auf allen Kontinenten bekannt und auch in Fisch-, Fusion- und Hotelrestaurants angeboten, nicht nur in peruanischen Lokalen."
     }
    ]
   }
