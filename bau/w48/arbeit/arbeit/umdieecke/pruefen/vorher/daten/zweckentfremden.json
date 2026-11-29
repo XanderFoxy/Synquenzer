@@ -1,0 +1,2592 @@
+{
+ "bereich": "Zweckentfremden, Basteln, Reparieren",
+ "stand": "Nov 2026",
+ "hinweis": "Dinge, die schon die richtige Form haben – und warum sie dasselbe leisten wie das Spezialteil. Gebastelt wird nur mit Einwegbatterien; alles mit Netzstrom oder eingebautem Lithium-Akku steht unter gefahr \"finger_weg\" und hat bewusst keine Schritte, nur die Begründung und eine sichere Alternative. beleg \"geprüft\" = Kernaussage mit Quelle abgeglichen; \"aus_wissen\" = allgemeines Fach- oder Werkstattwissen, beleg_hinweis nennt, was geschätzt ist. Preise sind Momentaufnahmen aus Shop- und Vergleichsseiten im Nov. 2026 oder als Richtwert gekennzeichnet; null = nicht geprüft. Hersteller- und Händlerseiten sind als Quelle ohne Markennamen betitelt; der Link führt zum Original. Texte sind eigene Formulierungen. Bilder: keine – Motive bei Bedarf selbst als SVG zeichnen (z. B. Büroklammer, Foldback-Klammer, Bürstenroboter, PET-Trichter).",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true",
+  "beleg_hinweis": "optional",
+  "zeit.hinweis": "optional",
+  "kosten": "Euro; ueblich_eur = typischer Kauf-/Standardweg, kniff_eur = Kosten des Kniffs; null = nicht geprüft",
+  "denkweise": "kurze Grundregeln für das ganze Kapitel",
+  "finger_weg_ids": "alle Kniffe mit gefahr=finger_weg, zum Sammeln in einer eigenen Ansicht",
+  "formfaktor_finder": "Liste ‚ich brauche … → nimm …‘; kniff verweist auf die ausführliche Karte, beleg wird von dort übernommen"
+ },
+ "zaehlung": {
+  "kniffe": 39,
+  "geprueft": 30,
+  "aus_wissen": 9,
+  "vorsicht": 13,
+  "finger_weg": 3,
+  "mythen": 3,
+  "mit_bild": 0,
+  "finder_paare": 50,
+  "finder_mit_kniff": 40
+ },
+ "denkweise": [
+  {
+   "id": "d1",
+   "titel": "Erst fragen, was das Ding mechanisch tut",
+   "text": "Klemmen, führen, bündeln, teilen, leiten, abdichten: Wer weiß, welche Aufgabe gebraucht wird, findet in der Schublade meist schon etwas mit genau dieser Form."
+  },
+  {
+   "id": "d2",
+   "titel": "Gleiches Prinzip, anderer Gegenstand",
+   "text": "Zahnseide ist ein Tortendraht, eine Flaschenschulter ein Trichter, eine Foldback-Klammer ein Kabelhalter. Das Ergebnis ist gleich, weil das Prinzip gleich ist."
+  },
+  {
+   "id": "d3",
+   "titel": "Batterie ja, Steckdose nein",
+   "text": "Gebastelt wird nur mit Einwegbatterien bis etwa 4,5 Volt. Was am Netz hing oder einen eingebauten Lithium-Akku hat, bleibt zu und geht zur Sammelstelle."
+  },
+  {
+   "id": "d4",
+   "titel": "Ehrlich messen",
+   "text": "Das Handy misst gut genug für den Alltag – für Kaufentscheidungen auf den Millimeter oder einen Streit mit Nachbarn braucht es echtes Werkzeug."
+  },
+  {
+   "id": "d5",
+   "titel": "Erst fotografieren, dann schrauben",
+   "text": "Jede Reparatur beginnt mit einem Foto und einem Platz für die Schrauben. Das kostet nichts und rettet den Zusammenbau."
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "kleinteile",
+   "titel": "Die Kramschublade",
+   "beschreibung": "Büroklammer, Klammern, Kabelbinder, Gummiband – kleine Teile mit genau der richtigen Form.",
+   "kniffe": [
+    "z01",
+    "z02",
+    "z03",
+    "z04",
+    "z05",
+    "z06",
+    "z07"
+   ],
+   "beste_wahl": "z03"
+  },
+  {
+   "id": "haushalt",
+   "titel": "Haushalt umgedacht",
+   "beschreibung": "Zahnseide, PET-Flasche, Strohhalm, Papprolle, Tennisball und Silica-Tütchen.",
+   "kniffe": [
+    "z08",
+    "z09",
+    "z10",
+    "z11",
+    "z12",
+    "z13",
+    "z14"
+   ],
+   "beste_wahl": "z08"
+  },
+  {
+   "id": "alufolie_mythen",
+   "titel": "Alufolie & Hausmittel-Mythen",
+   "beschreibung": "Was Alufolie wirklich kann – und drei Tipps, die nicht halten, was sie versprechen.",
+   "kniffe": [
+    "z15",
+    "z16",
+    "z17",
+    "z18",
+    "z19"
+   ],
+   "beste_wahl": "z15"
+  },
+  {
+   "id": "reparieren",
+   "titel": "Reparieren mit Bordmitteln",
+   "beschreibung": "Holz, Reißverschluss, Kabel und Batteriefach wieder in Ordnung bringen.",
+   "kniffe": [
+    "z20",
+    "z21",
+    "z22",
+    "z23",
+    "z24",
+    "z25",
+    "z26"
+   ],
+   "beste_wahl": "z20"
+  },
+  {
+   "id": "handy_messen",
+   "titel": "Das Handy als Messkoffer",
+   "beschreibung": "Wasserwaage, Maßband, Lupe, Schallpegel und Infrarot-Test – mit ehrlichen Grenzen.",
+   "kniffe": [
+    "z27",
+    "z28",
+    "z29",
+    "z30"
+   ],
+   "beste_wahl": "z27"
+  },
+  {
+   "id": "basteln",
+   "titel": "Ausschlachten & Basteln",
+   "beschreibung": "Motoren aus Batterie-Spielzeug, kleine Roboter, Halter aus Holz und dem Bibliotheks-Drucker.",
+   "kniffe": [
+    "z31",
+    "z32",
+    "z33",
+    "z34",
+    "z35",
+    "z36"
+   ],
+   "beste_wahl": "z33"
+  },
+  {
+   "id": "finger_weg",
+   "titel": "Finger weg",
+   "beschreibung": "Drei Basteleien, die lebensgefährlich sind – nur warum, und was man stattdessen tut.",
+   "kniffe": [
+    "z37",
+    "z38",
+    "z39"
+   ],
+   "beste_wahl": null
+  }
+ ],
+ "finger_weg_ids": [
+  "z37",
+  "z38",
+  "z39"
+ ],
+ "kniffe": [
+  {
+   "id": "z01",
+   "unterthema": "kleinteile",
+   "titel": "SIM-Fach auf mit der Büroklammer",
+   "ziel": "Das SIM-Fach am Handy öffnen, wenn der kleine Auswurfstift weg ist.",
+   "ueblicher_weg": "Den Original-Stift suchen, einen neuen bestellen oder in den Laden gehen.",
+   "kniff": "Eine normale Büroklammer aufbiegen: Ihr Draht hat fast genau die Dicke des Auswurfstifts. Gerade in das kleine Loch neben dem Fach drücken – das Fach springt heraus.",
+   "schritte": [
+    "Eine kleine Metall-Büroklammer nehmen (keine mit Kunststoffüberzug – der Überzug passt nicht ins Loch).",
+    "Das äußere Ende gerade aufbiegen, so dass ein etwa 1,5 cm langes, gerades Stück absteht.",
+    "Handy ausschalten oder zumindest den Bildschirm sperren.",
+    "Den Draht senkrecht (im rechten Winkel) in das kleine Loch neben dem SIM-Fach stecken – nicht in ein Mikrofonloch.",
+    "Mit sanftem, gleichmäßigem Druck schieben, bis das Fach ein Stück herauskommt. Dann mit den Fingern herausziehen."
+   ],
+   "warum": "Im Loch sitzt ein kleiner Hebel, der den Riegel des Fachs löst. Er braucht nur einen dünnen, steifen Stift, der gerade drückt – genau das ist ein aufgebogener Stahldraht. Der Original-Stift ist im Grunde auch nur ein Stück Draht mit Griff.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Die Büroklammer liegt meist schon in der Schublade; Ersatz-Auswurfstifte kosten online wenige Euro (Richtwert)."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Büroklammern aus Metall (Packung)",
+     "wo": "Supermarkt oder Schreibwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=b%C3%BCroklammern+metall"
+    },
+    {
+     "was": "Ersatz-SIM-Auswurfstift",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=sim+nadel+auswurfstift"
+    }
+   ],
+   "grenzen": "Keine Nähnadeln, Reißzwecken oder Ohrringstecker – sie können abbrechen oder innen etwas beschädigen. Geht das Fach mit sanftem Druck nicht auf, nichts erzwingen, sondern zum Fachhändler. Steckt eine SIM-Karte ohne Halter im Schacht, hilft die Büroklammer nicht.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur gerade und ohne Gewalt drücken. Das Loch neben dem Fach ist das richtige – Mikrofon- und Lautsprecheröffnungen sehen ähnlich aus und gehen dabei kaputt.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "heise: iPhone-SIM-Karte einlegen (Büroklammer als Notlösung, vorsichtig)",
+     "url": "https://www.heise.de/tipps-tricks/iPhone-SIM-Karte-einlegen-4514130.html"
+    },
+    {
+     "titel": "Ratgeber eines Mobilfunkanbieters: SIM-Karte im Handy wechseln",
+     "url": "https://www.blau.de/guide/tipps/iphone-sim-karte-wechseln/"
+    },
+    {
+     "titel": "Ratgeber: SIM-Karte wechseln – keine Nähnadeln oder Reißzwecken",
+     "url": "https://www.recharge.com/blog/de-ch/ch/anleitung-sim-karte-im-iphone-wechseln-iphone-8-17"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z02",
+   "unterthema": "kleinteile",
+   "titel": "Handyständer aus einer großen Büroklammer",
+   "ziel": "Das Handy zum Videoschauen oder Videotelefonieren schräg aufstellen.",
+   "ueblicher_weg": "Einen Handyständer kaufen.",
+   "kniff": "Eine große Büroklammer so umbiegen, dass die äußere Schlaufe als Stütze nach hinten steht und die innere Schlaufe vorne als Auflage dient. Die Spitze vorne nach oben biegen – sie hält den Rand des Handys.",
+   "schritte": [
+    "Eine große, stabile Büroklammer nehmen (etwa 5 cm lang).",
+    "Die äußere Schlaufe von der inneren wegbiegen, bis beide von der Seite gesehen ein „V“ mit etwa 60 bis 70 Grad bilden.",
+    "Das freie Ende der inneren Schlaufe etwa 1 cm nach oben biegen – das wird die Lippe, an der das Handy unten anliegt.",
+    "Den Ständer hinstellen, das Handy quer oder hochkant hineinlehnen und den Winkel durch Nachbiegen anpassen.",
+    "Wackelt es, eine zweite Klammer daneben genauso biegen und beide nebeneinander benutzen."
+   ],
+   "warum": "Ein Ständer muss nur zwei Dinge leisten: das Handy unten am Wegrutschen hindern und hinten abstützen. Der Stahldraht einer Büroklammer ist federhart, behält also eine Biegung, und die beiden Schlaufen liefern schon die zwei nötigen Stützflächen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Kaufständer gibt es ab wenigen Euro; die Büroklammer kostet praktisch nichts."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [
+    {
+     "was": "Große Büroklammern (ca. 5 cm)",
+     "wo": "Schreibwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=b%C3%BCroklammern+gro%C3%9F+50+mm"
+    }
+   ],
+   "grenzen": "Für schwere, große Handys ist eine einzelne Klammer grenzwertig: Sie kann langsam nachgeben. Auf glatten Tischen rutscht der Draht leicht. Für den Dauereinsatz ist ein Halter aus einem Holzrest (siehe „Handyhalter aus dem Holzrest“) stabiler.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Büroklammer",
+     "url": "https://de.wikipedia.org/wiki/B%C3%BCroklammer"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Biegeanleitung und Winkel sind eigene Erfahrungswerte; belegt ist nur, dass Büroklammern aus federhartem Stahldraht bestehen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z03",
+   "unterthema": "kleinteile",
+   "titel": "Foldback-Klammer als Kabelhalter",
+   "ziel": "Ladekabel am Schreibtisch griffbereit halten, damit sie nicht ständig hinter den Tisch fallen.",
+   "ueblicher_weg": "Kabelhalter, Kabelkanäle oder Organizer kaufen.",
+   "kniff": "Foldback-Klammern (die schwarzen Klemmen für Papierstapel) an die Tischkante klemmen und die Kabel durch die silbernen Bügel fädeln. Der Stecker ist dicker als der Bügel und bleibt hängen.",
+   "schritte": [
+    "Pro Kabel eine Foldback-Klammer an die Tischkante klemmen – am besten mittlere Größe (etwa 25 bis 32 mm).",
+    "Die beiden Metallbügel nach oben klappen.",
+    "Das Kabel durch die Öffnung zwischen Bügel und Klemme fädeln, so dass der Stecker oben liegen bleibt.",
+    "Wenn ein Kabel zu weit durchrutscht: einen kleinen Kabelbinder oder ein Stück Klebeband als Stopper ums Kabel legen."
+   ],
+   "warum": "Die Klemme hält sich mit Federkraft an der Platte fest, und die Bügel bilden eine Öse, die enger ist als jeder Stecker. Damit hat die Papierklemme genau den Aufbau eines gekauften Kabelhalters: Klemmen plus Führung mit Anschlag.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Foldback-Klammern kosten im Mehrfachpack nur wenige Euro; spezielle Kabelhalter sind meist teurer (keine Preisprüfung, Richtwert)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Foldback-Klammern, Mehrfachpack",
+     "wo": "Schreibwarenladen oder Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=foldback+klammern"
+    }
+   ],
+   "grenzen": "Die Klammer kann auf empfindlichen Kanten Abdrücke hinterlassen – ein Stück Filz oder Karton dazwischen hilft. Für sehr dicke Kabel oder schwere Netzteile ist die Öse zu klein.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Gelbe Seiten Ratgeber: Kabelsalat vermeiden (Foldback-Klammern)",
+     "url": "https://www.gelbeseiten.de/ratgeber/hg/kabelsalat-vermeiden-diese-4-tipps-sind-stylish-und-praktisch"
+    },
+    {
+     "titel": "Blog eines Energieversorgers: Ordnung im Home-Office – Wege aus dem Kabelsalat",
+     "url": "https://www.enbw.com/blog/wohnen/smart-home/in-reih-und-glied-wege-aus-dem-kabelsalat/"
+    },
+    {
+     "titel": "Galaxus: Auf Foldback-Klammern möchte ich nie mehr verzichten",
+     "url": "https://www.galaxus.at/de/page/auf-foldback-klammern-moechte-ich-nie-mehr-verzichten-40169"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "z04",
+   "unterthema": "kleinteile",
+   "titel": "Wäscheklammer hält den Nagel",
+   "ziel": "Einen kleinen Nagel einschlagen, ohne sich auf den Daumen zu hauen.",
+   "ueblicher_weg": "Den Nagel mit den Fingern festhalten und hoffen.",
+   "kniff": "Den Nagel mit einer Holz-Wäscheklammer am Schaft fassen. So bleibt der Daumen außerhalb der Trefferzone, bis der Nagel von allein steht.",
+   "schritte": [
+    "Eine Wäscheklammer aus Holz nehmen.",
+    "Den Nagel kurz unter dem Kopf in die Klammer klemmen.",
+    "Klammer festhalten, Nagelspitze auf die Markierung setzen.",
+    "Mit kleinen, kontrollierten Schlägen ansetzen, bis der Nagel allein im Material steht.",
+    "Klammer abziehen und den Nagel fertig einschlagen."
+   ],
+   "warum": "Die Wäscheklammer ist eine kleine Zange mit Federkraft – sie verlängert die Finger um ein paar Zentimeter. Ein Fehlschlag trifft dann Holz statt Daumen. Baumärkte empfehlen aus demselben Grund Pappstreifen oder eine Spitzzange.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Die Wäscheklammer ist meist schon da."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Wäscheklammern aus Holz",
+     "wo": "Supermarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=w%C3%A4scheklammern+holz"
+    }
+   ],
+   "grenzen": "Plastik-Wäscheklammern können bei einem Fehlschlag splittern – dann lieber Holz oder einen Pappstreifen nehmen, durch den man den Nagel sticht. Für sehr kleine Nägel ist auch die Klammer zu grob; dann hilft ein Stück Pappe.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Gelbe Seiten Ratgeber: Wäscheklammern aus Holz – 5 Verwendungen",
+     "url": "https://www.gelbeseiten.de/ratgeber/hg/waescheklammern-aus-holz-5-geniale-verwendungen-fuer-die-alleskoenner"
+    },
+    {
+     "titel": "fuersie.de: 7 Haushaltstricks mit Wäscheklammern",
+     "url": "https://www.fuersie.de/lifestyle/7-clevere-haushaltstricks-mit-waescheklammern-8818.html"
+    },
+    {
+     "titel": "Ratgeber eines Baumarkts: Nagelkunde (Nagel mit Pappe oder Zange halten)",
+     "url": "https://www.bauhaus.at/beratung/tipps-ideen/nagelkunde"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z05",
+   "unterthema": "kleinteile",
+   "titel": "Kabelbinder lösen statt abschneiden",
+   "ziel": "Einen Kabelbinder wieder öffnen, etwa um ein Kabel nachzuziehen oder etwas neu zu bündeln.",
+   "ueblicher_weg": "Den Binder abschneiden und einen neuen nehmen.",
+   "kniff": "Im Kopf des Kabelbinders sitzt eine kleine Sperrzunge. Wer sie mit einer Nadel oder einem sehr schmalen Schraubendreher ein Stück von der Zahnung wegdrückt, kann das Band zurückziehen.",
+   "schritte": [
+    "In den Kopf des Binders schauen: Auf der Seite, wo das Band hineingeht, liegt eine kleine Kunststoffzunge auf den Zähnen.",
+    "Eine Nadel, eine aufgebogene Büroklammer oder einen Uhrmacher-Schraubendreher zwischen Zunge und Band schieben.",
+    "Die Zunge damit leicht anheben und gleichzeitig das Band langsam zurückziehen.",
+    "Nicht mit Gewalt hebeln – bricht die Zunge ab, hält der Binder nicht mehr."
+   ],
+   "warum": "Ein Kabelbinder ist eine Ratsche: Die Zähne auf dem Band und die Sperrzunge im Kopf lassen das Band nur in eine Richtung durch. Hebt man die Zunge aus den Zähnen, ist die Sperre aufgehoben. Hersteller bauen lösbare Binder genau so – nur mit einer verlängerten Zunge, die man mit dem Finger erreicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Spart einen neuen Binder; das lohnt sich vor allem bei langen oder breiten Bindern."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Lösbare Kabelbinder",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kabelbinder+l%C3%B6sbar"
+    },
+    {
+     "was": "Klett-Kabelbinder",
+     "wo": "Baumarkt oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=klett+kabelbinder"
+    }
+   ],
+   "grenzen": "Jedes Öffnen nutzt Zähne und Zunge etwas ab – ein wiederverwendeter Binder hält weniger fest. Für alles, was sicher halten muss, einen neuen nehmen. Wer oft umbündelt, ist mit lösbaren Bindern oder Klettband besser bedient.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "RS: Kabelbinder-Leitfaden (Aufbau, Sperrzunge, lösbare Typen)",
+     "url": "https://at.rs-online.com/web/content/discovery-portal/produktratgeber/kabelbinder-leitfaden"
+    },
+    {
+     "titel": "Wie funktionieren Kabelbinder? Verriegelungsmechanismus und Typen",
+     "url": "https://viox.com/de/how-do-cable-ties-work/"
+    },
+    {
+     "titel": "Wikipedia: Kabelbinder",
+     "url": "https://de.wikipedia.org/wiki/Kabelbinder"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Aufbau (Sperrzunge, Zahnung, lösbare Typen) und die Abnutzung beim Wiederverwenden sind belegt. Den Nadel-Trick selbst habe ich in keiner geprüften Quelle beschrieben gefunden – er ist Werkstatt-Erfahrungswissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z06",
+   "unterthema": "kleinteile",
+   "titel": "Zipper ab? Büroklammer oder Schlüsselring",
+   "ziel": "Einen Reißverschluss weiter benutzen, wenn der Griff (Zipper) abgebrochen ist.",
+   "ueblicher_weg": "Den Reißverschluss vom Schneider tauschen lassen oder die Jacke wegpacken.",
+   "kniff": "Solange der Schieber selbst heil ist, braucht man nur einen neuen Griff: eine Büroklammer, einen kleinen Schlüsselring oder ein Stück Schnur durch die Öse des Schiebers fädeln.",
+   "schritte": [
+    "Prüfen, ob die kleine Öse am Schieber noch da ist.",
+    "Eine Büroklammer leicht aufbiegen, durch die Öse schieben und wieder schließen – oder einen kleinen Schlüsselring eindrehen.",
+    "Schöner und leiser: ein Stück dünne Schnur durchfädeln und verknoten.",
+    "Notlösung für unterwegs: einen schmalen Kabelbinder durch die Öse ziehen und den Überstand kürzen."
+   ],
+   "warum": "Der Schieber macht die eigentliche Arbeit: Er drückt die Zähne zusammen oder trennt sie. Der Griff ist nur ein Hebel zum Ziehen. Alles, was durch die Öse passt und Zug aushält, ersetzt ihn.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Ein Zipper-Reparaturset kostet einige Euro, eine Schneiderreparatur deutlich mehr (keine Preisprüfung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Zipper-Ersatzgriffe",
+     "wo": "online oder Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=zipper+ersatz+rei%C3%9Fverschluss+anh%C3%A4nger"
+    }
+   ],
+   "grenzen": "Hilft nur, wenn der Schieber selbst noch funktioniert. Fehlt die Öse ganz oder ist der Schieber verbogen, braucht es einen neuen Schieber. Metall kann an empfindlichem Stoff scheuern – Schnur ist schonender.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bergzeit Magazin: Reißverschluss reparieren – die gängigsten Defekte",
+     "url": "https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/"
+    },
+    {
+     "titel": "Gelbe Seiten Ratgeber: Büroklammer-Tricks",
+     "url": "https://www.gelbeseiten.de/ratgeber/hg/bueroklammer-tricks-kleine-helfer-fuer-zu-hause-und-unterwegs"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Büroklammer, Schlüsselring und Schnur sind belegt; der Kabelbinder ist eine eigene Variante nach demselben Prinzip.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z07",
+   "unterthema": "kleinteile",
+   "titel": "Gummiband auf die rundgedrehte Schraube",
+   "ziel": "Eine Schraube lösen, deren Kreuzschlitz rundgedreht ist.",
+   "ueblicher_weg": "Schraube ausbohren oder einen Schraubenausdreher kaufen.",
+   "kniff": "Ein breites Gummiband oder ein Einmachgummi flach auf den Schraubenkopf legen und den Schraubendreher durch das Gummi hindurch aufsetzen. Das Gummi füllt die ausgefransten Stellen und gibt wieder Halt.",
+   "schritte": [
+    "Passenden Schraubendreher wählen – lieber eine Nummer größer als zu klein.",
+    "Ein breites Gummiband oder Einmachgummi flach über den Schraubenkopf legen.",
+    "Den Schraubendreher fest durch das Gummi in den Schlitz drücken.",
+    "Mit viel Druck und langsam drehen. Rutscht es, ein dickeres Gummi oder ein Stück Luftballon nehmen."
+   ],
+   "warum": "Rundgedreht heißt: Die Flanken im Kreuzschlitz sind abgeschliffen, die Klinge findet keine Kante mehr und rutscht heraus. Das Gummi wird zwischen Klinge und Kopf gepresst, passt sich den Resten an und erhöht die Reibung – so kann wieder Kraft übertragen werden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Ein Schraubenausdreher-Satz kostet im Baumarkt ab etwa 10 € (Momentaufnahme Nov. 2026)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Schraubenausdreher-Satz (falls das Gummi nicht reicht)",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schraubenausdreher+set"
+    }
+   ],
+   "grenzen": "Klappt nur bei leicht ausgefransten Köpfen und Schrauben, die nicht festgerostet sind. Bei völlig zerstörtem Kopf hilft nur ein Schraubenausdreher oder Ausbohren. Wer die Wahl hat, nimmt künftig Schrauben mit Sternantrieb (Innensechsrund) – die rutschen deutlich seltener.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "t-online: Kaputte Schrauben lösen – so funktioniert der Gummi-Trick",
+     "url": "https://www.t-online.de/heim-garten/bauen/id_47526530/kaputte-schrauben-loesen-so-funktioniert-der-gummi-trick.html"
+    },
+    {
+     "titel": "Hausjournal: Schraube rundgedreht – was tun?",
+     "url": "https://www.hausjournal.net/schraube-rund-was-tun"
+    },
+    {
+     "titel": "Ratgeber eines Baumarkts: Schrauben-Tipps (Schraubenausdreher)",
+     "url": "https://toom.de/selbermachen/werkstatt-maschinen/heimwerkerpraxis/schrauben-tipps/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z08",
+   "unterthema": "haushalt",
+   "titel": "Zahnseide ist ein Tortendraht",
+   "ziel": "Tortenböden, Käsekuchen, Zimtschnecken oder weichen Käse sauber schneiden, ohne sie zu zerquetschen.",
+   "ueblicher_weg": "Mit dem Messer sägen oder einen Tortenbodenschneider kaufen.",
+   "kniff": "Ungewachste Zahnseide ohne Minzgeschmack ist ein dünner, reißfester Faden – genau wie der Draht eines Tortenschneiders. Für Böden rundherum einritzen, den Faden in die Rille legen, Enden kreuzen und zuziehen.",
+   "schritte": [
+    "Zahnseide ohne Aroma nehmen (Minze schmeckt man im Kuchen).",
+    "Tortenboden: rundherum mit einem Messer etwa 1 cm tief anritzen, Zahnstocher als Höhenmarke helfen.",
+    "Einen langen Faden in die Rille legen, die Enden vorne kreuzen und gleichmäßig zuziehen – der Faden schneidet sich zur Mitte durch.",
+    "Zimtschnecken oder Teigrolle: Faden unter die Rolle schieben, Enden oben kreuzen und zuziehen.",
+    "Weichen Käse oder Kuchenstücke: Faden straff zwischen beiden Händen spannen und nach unten drücken."
+   ],
+   "warum": "Ein Messer drückt mit seiner Breite auf weiche Masse und schiebt sie zur Seite – deshalb quetscht es. Ein dünner Faden konzentriert die Kraft auf eine winzige Fläche und teilt, ohne zu verdrängen. Beim Zuziehen um den Boden kommt der Schnitt von allen Seiten gleichzeitig und bleibt darum gerade.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Tortenbodenschneider kostet etwa 5 bis 25 € (Momentaufnahme Nov. 2026); eine Packung Zahnseide wenige Euro."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Zahnseide ohne Aroma (ungewachst)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=zahnseide+ungewachst+ohne+aroma"
+    }
+   ],
+   "grenzen": "Der Boden muss ganz ausgekühlt sein, sehr lockere Böden vorher kurz kühlen. Für harte Krusten oder Nüsse ist der Faden zu schwach. Gewachste Zahnseide gleitet zwar gut, kann aber bei fettarmem Teig leichte Spuren hinterlassen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "REWE: Torte schneiden – so gelingt es (Zahnseide ohne Menthol)",
+     "url": "https://www.rewe.de/ernaehrung/torte-schneiden"
+    },
+    {
+     "titel": "Heidelberg24: Torte, Zimtschnecken und Mozzarella mit Zahnseide schneiden",
+     "url": "https://www.heidelberg24.de/ratgeber/kuechen-hack-tipp-torte-schneiden-zimtschnecken-gebaeck-zahnseide-zr-92311385.html"
+    },
+    {
+     "titel": "lecker.de: Torten schneiden – einfach und gleichmäßig",
+     "url": "https://www.lecker.de/torten-schneiden-83268.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "z09",
+   "unterthema": "haushalt",
+   "titel": "Trichter aus der PET-Flasche",
+   "ziel": "Flüssigkeiten, Reis oder Zucker sauber in eine enge Öffnung füllen.",
+   "ueblicher_weg": "Einen Trichter kaufen oder freihändig kippen und danebenschütten.",
+   "kniff": "Der obere Teil einer PET-Flasche ist schon ein Trichter: unterhalb der Schulter abschneiden, umdrehen, fertig. Mit Deckel und einem kleinen Loch darin wird er sogar zum Dosierer.",
+   "schritte": [
+    "Eine saubere, leere PET-Flasche nehmen (0,5 bis 1,5 l, je nach Bedarf).",
+    "Etwa 5 bis 8 cm unter dem Hals rundherum abschneiden – am besten mit einer Haushaltsschere, nachdem man mit dem Cutter ein Startloch gemacht hat.",
+    "Schnittkante kurz mit Schleifpapier glätten oder mit Klebeband abkleben.",
+    "Den Flaschenhals in die Öffnung stecken und einfüllen. Für Flüssigkeiten nicht ganz dicht einstecken, sonst staut sich die Luft."
+   ],
+   "warum": "Ein Trichter ist ein Kegel, der eine große Öffnung auf eine kleine verengt – die Schulter der Flasche hat genau diese Form, und der Hals ist ein genormtes, glattes Auslaufrohr. Dass Luft entweichen muss, gilt für jeden Trichter: Sitzt er dicht, blockiert die eingeschlossene Luft den Fluss.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Kaufpreis eines einfachen Kunststofftrichters: wenige Euro (Richtwert)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "PET wird schon um etwa 80 °C weich – nicht für kochendes Wasser oder heißes Fett. Einen Trichter, der einmal Öl, Benzin oder Putzmittel gesehen hat, nicht mehr für Lebensmittel nehmen. Frische Schnittkanten können scharf sein.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Beim Schneiden die Flasche festhalten und vom Körper weg schneiden; nur kalte oder lauwarme Flüssigkeiten einfüllen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Polyethylenterephthalat (Glasübergang ca. 80 °C)",
+     "url": "https://de.wikipedia.org/wiki/Polyethylenterephthalat"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Temperaturgrenze (Glasübergang von PET um 80 °C) ist belegt; die Bastelschritte sind allgemeines Erfahrungswissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z10",
+   "unterthema": "haushalt",
+   "titel": "Gießhilfe aus der PET-Flasche",
+   "ziel": "Topfpflanzen über ein verlängertes Wochenende mit Wasser versorgen.",
+   "ueblicher_weg": "Nachbarn fragen oder ein Bewässerungssystem kaufen.",
+   "kniff": "Kleine Löcher in den Deckel einer PET-Flasche stechen, Flasche füllen und kopfüber in die feuchte Erde stecken. Sie gibt das Wasser langsam ab, während die Erde abtrocknet.",
+   "schritte": [
+    "Mit einer heißen Nadel oder einem dünnen Nagel zwei bis drei kleine Löcher in den Deckel stechen.",
+    "Die Pflanze vorher gründlich gießen – in nasser Erde läuft die Flasche langsamer leer.",
+    "Flasche füllen, zuschrauben, umdrehen und den Hals schräg einige Zentimeter tief in die Erde drücken.",
+    "Unbedingt einen Probelauf ein paar Tage vor der Reise machen: Leert sie sich zu schnell, weniger oder kleinere Löcher, zu langsam: ein Loch mehr.",
+    "Für größere Kübel eine größere Flasche oder zwei Flaschen nehmen."
+   ],
+   "warum": "Wasser kann nur aus der Flasche laufen, wenn Luft nachströmen kann. Solange die Erde nass ist, verschließt sie die Löcher fast; trocknet sie aus, kommt Luft hinein und Wasser fließt nach. So regelt sich die Abgabe ein Stück weit selbst. Gekaufte Tonkegel arbeiten nach demselben Prinzip, nur gleichmäßiger.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Tonkegel für Flaschen kosten im 4er-Set etwa 10 bis 15 € (Momentaufnahme Nov. 2026); die Flasche ist da."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Tonkegel für Flaschenbewässerung (gleichmäßiger)",
+     "wo": "Baumarkt oder Gartencenter",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=tonkegel+bew%C3%A4sserung+flasche"
+    }
+   ],
+   "grenzen": "Hält meist nur einige Tage – für zwei Wochen Urlaub reicht es selten. Wie schnell die Flasche leer ist, hängt stark von Erde, Wärme und Pflanze ab; ohne Probelauf ist es ein Glücksspiel. In lockerer, sandiger Erde läuft sie schnell aus. Stehendes Wasser im Topf kann Wurzeln faulen lassen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Pflanzen bewässern im Urlaub – 4 Tricks",
+     "url": "https://www.oekotest.de/bauen-wohnen/pflanzen-bewaessern-im-urlaub-4-tricks-damit-ihre-pflanzen-ueberleben_11917_1.html"
+    },
+    {
+     "titel": "ZDFheute: Bewässerung für Pflanzen – diese Systeme helfen im Urlaub",
+     "url": "https://www.zdfheute.de/ratgeber/garten-urlaub-pflanzen-giessen-waessern-100.html"
+    },
+    {
+     "titel": "Utopia: Pflanzen bewässern im Urlaub – DIY-Ideen",
+     "url": "https://utopia.de/ratgeber/pflanzen-bewaessern-im-urlaub-diy-bewaesserungsideen"
+    },
+    {
+     "titel": "Gartenjournal: Bewässerung mit PET-Flaschen",
+     "url": "https://www.gartenjournal.net/bewaesserung-mit-pet-flaschen"
+    },
+    {
+     "titel": "Baumarkt-Angebot: Tonkegel für Wein- und PET-Flaschen (4 Stück, Preisbeispiel)",
+     "url": "https://www.hornbach.de/p/topfpflanzenbewaesserung-hydro-wine-4-stk-tonkegel-fuer-wein-pet-flaschen/12421685/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z11",
+   "unterthema": "haushalt",
+   "titel": "Strohhalm gegen Ketten-Knäuel",
+   "ziel": "Eine feine Halskette auf Reisen transportieren, ohne dass sie sich verknotet.",
+   "ueblicher_weg": "Ein Schmuckkästchen mit Fächern kaufen – oder später mühsam entwirren.",
+   "kniff": "Die Kette durch einen Trinkhalm fädeln und den Verschluss außen schließen. Im Halm liegt sie gestreckt und kann sich nicht um sich selbst wickeln.",
+   "schritte": [
+    "Einen sauberen Trinkhalm nehmen (Kunststoff, Papier ist zu weich) – bei langen Ketten zwei Halme hintereinander.",
+    "Ein Kettenende durch den Halm fallen lassen oder mit einem Faden durchziehen.",
+    "Den Verschluss außen um den Halm herum schließen.",
+    "Halm ins Kulturbeutel- oder Brillenetui legen."
+   ],
+   "warum": "Ketten verknoten sich, weil die lose Kette beim Schütteln Schlaufen bildet, durch die andere Teile schlüpfen. Im engen Röhrchen kann sie keine Schlaufen bilden – sie bleibt eine gerade Linie.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Für dicke Ketten oder Anhänger ist der Halm zu eng. Einen dicken Anhänger außen am Verschluss hängen lassen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Verbreiteter Reisetipp; keine geprüfte Quelle gefunden.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z12",
+   "unterthema": "haushalt",
+   "titel": "Papprolle macht das Handy lauter",
+   "ziel": "Musik oder einen Wecker vom Handy lauter hören, ohne Lautsprecherbox.",
+   "ueblicher_weg": "Eine kleine Funk-Lautsprecherbox kaufen.",
+   "kniff": "Einen Schlitz in die Mitte einer Klopapierrolle schneiden, das Handy mit dem Lautsprecher nach innen hineinstecken. Die Rolle lenkt den Schall, der sonst in alle Richtungen verpufft, nach vorne. Zwei Pappbecher an den Enden wirken als Trichter und helfen noch etwas mehr.",
+   "schritte": [
+    "Handy an die Rollenmitte halten und die Breite markieren.",
+    "Einen Schlitz schneiden, der genau so breit ist wie das Handy – es soll stramm sitzen.",
+    "Handy so einstecken, dass die Lautsprecheröffnung im Inneren der Rolle liegt.",
+    "Für mehr Wirkung: in zwei Pappbecher seitlich ein rundes Loch in Rollengröße schneiden und die Becher auf die Rollenenden stecken – Öffnungen nach vorne."
+   ],
+   "warum": "Ein Handy-Lautsprecher ist winzig und bewegt nur wenig Luft; ein großer Teil des Schalls breitet sich nach hinten und zur Seite aus. Rohr und Trichter bündeln ihn und koppeln ihn besser an die Luft – sie fügen keine Energie hinzu, sondern verteilen sie geschickter. In einem einfachen Test stieg der Pegel mit einem Pappbecher-Aufsatz von 59 auf 72 dB, das klingt deutlich lauter.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Kleine Funk-Lautsprecher kosten ab etwa 20 € (Richtwert); die Rolle ist Abfall."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Bass wird dadurch nicht kräftiger – nur Mitten und Höhen klingen lauter, teils auch etwas hohl. Die 13 dB stammen aus einem einzelnen Versuch mit einer Pegel-App, nicht aus einer Labormessung. Bei Handys mit Lautsprechern an beiden Enden hilft die Rolle nur dem eingesteckten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "iphone-ticker: Passive Klangverstärker – Pappbecher im Test (59 auf 72 dB, Einzeltest 2012)",
+     "url": "https://www.iphone-ticker.de/passive-iphone-klangverstarker-gute-noten-fur-den-pappbecher-33730/"
+    },
+    {
+     "titel": "Techbook: Handy-Lautsprecher aus einer Klopapierrolle basteln",
+     "url": "https://www.techbook.de/mobile-lifestyle/sound-to-go/wie-man-aus-einer-klopapier-rolle-einen-handy-lautsprecher-bastelt"
+    },
+    {
+     "titel": "Radiomuseum: Lautsprecher (Trichter passt Schall an, statt ihn zu verstärken; PDF)",
+     "url": "https://www.radiomuseum.org/forumdata/users/133/PDF/Lautsprecher.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prinzip (Trichter bündelt, verstärkt nicht) belegt; der Messwert stammt aus einem einzelnen, halbwissenschaftlichen Test.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z13",
+   "unterthema": "haushalt",
+   "titel": "Tennisbälle plustern die Daunenjacke auf",
+   "ziel": "Eine gewaschene Daunenjacke oder Bettdecke wieder bauschig bekommen, ohne verklumpte Daunen.",
+   "ueblicher_weg": "In die Reinigung bringen oder spezielle Trocknerbälle kaufen.",
+   "kniff": "Zwei bis drei saubere Tennisbälle mit in den Trockner geben. Sie springen in der Trommel herum, klopfen die nassen Daunenklumpen auseinander und verteilen sie wieder.",
+   "schritte": [
+    "Jacke nach Pflegeetikett waschen (meist Schonprogramm, Daunenwaschmittel, kein Weichspüler).",
+    "Mit zwei bis drei sauberen, hellen Tennisbällen in den Trockner – möglichst allein, damit Platz ist.",
+    "Bei niedriger bis mittlerer Temperatur trocknen und nicht länger als etwa eine Stunde am Stück, dazwischen ausschütteln.",
+    "Meist sind mehrere Durchgänge nötig, bis die Daunen innen ganz trocken sind."
+   ],
+   "warum": "Nasse Daunen kleben zu Klumpen zusammen und trocknen in diesem Zustand fest. Die Bälle wirken wie viele kleine Hände, die die Jacke ständig durchkneten. Einige Hersteller von Daunenjacken empfehlen genau das – einer legt seinen Jacken sogar Tennisbälle bei.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Trocknerbälle gibt es im 2er-Set ab etwa 3,50 € (Momentaufnahme Nov. 2026); Tennisbälle sind oft schon da."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Trocknerbälle (Alternative zu Tennisbällen)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=trocknerb%C3%A4lle"
+    }
+   ],
+   "grenzen": "Neue, knallgelbe Bälle können bei heller Wäsche abfärben oder nach Gummi riechen – vorher waschen oder Trocknerbälle nehmen. Ohne Trockner hilft nur häufiges Aufschütteln von Hand. Für normale Wäsche ist ein Nutzen der Bälle (etwa kürzere Trockenzeit) nicht belegt.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Ratgeber einer Drogeriekette: Daunenjacke waschen (Tennisbälle im Trockner)",
+     "url": "https://www.rossmann.de/de/haushalt/ratgeber/waschen/daunenjacke-waschen"
+    },
+    {
+     "titel": "Waschanleitung eines Sportartikelherstellers für Daunenjacken (PDF)",
+     "url": "https://www.atomic.com/sites/default/files/care-instructions/DAUNENJACKEN_Waschanleitung_DE.pdf"
+    },
+    {
+     "titel": "Outdoor-Hersteller: Daunenjacke und Daunenschlafsack richtig waschen und trocknen",
+     "url": "https://www.vaude.com/be/en/blog/post/how-do-i-wash-and-dry-my-down-jacket-and-down-sleeping-bag-correctly.html"
+    },
+    {
+     "titel": "Ratgeber eines Discounters: Daunenjacke waschen oder reinigen (max. 60 °C, max. 1 h am Stück)",
+     "url": "https://www.lidl.de/c/daunenjacke-waschen-oder-reinigen/s10005515"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z14",
+   "unterthema": "haushalt",
+   "titel": "Silica-Tütchen sammeln statt wegwerfen",
+   "ziel": "Werkzeug, Kamera, Dokumente oder Saatgut trocken halten, damit nichts rostet oder schimmelt.",
+   "ueblicher_weg": "Trockenmittel-Boxen kaufen.",
+   "kniff": "Die kleinen Tütchen aus Schuh- und Elektronikkartons sind Trockenmittel. Ein paar davon in die Werkzeugkiste, Kameratasche oder Dokumentenbox legen – sie ziehen die Feuchte aus der Luft.",
+   "schritte": [
+    "Tütchen aus neuen Kartons sammeln und in einem dicht verschlossenen Glas aufbewahren, bis man sie braucht.",
+    "Zwei bis drei Tütchen in die Werkzeugkiste, die Kameratasche oder die Box mit wichtigen Papieren legen.",
+    "Gesättigte Tütchen können trocknen: im Originalbeutel nur bei höchstens 80 °C, am besten in der Restwärme nach dem Backen. Extra den Ofen dafür anzuschalten lohnt sich nicht.",
+    "Blaue oder orangefarbene Perlen nicht im Ofen regenerieren, sondern entsorgen."
+   ],
+   "warum": "Kieselgel ist poröses Siliziumdioxid mit einer riesigen inneren Oberfläche, an der sich Wasserdampf anlagert. Es trocknet die Luft in einem geschlossenen Behälter, bis es gesättigt ist. Wärme treibt das Wasser wieder aus.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Die Tütchen sind kostenlos dabei. Regenerieren nur mit Restwärme – sonst übersteigen die Stromkosten den Wert."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Wirkt nur in geschlossenen Behältern, nicht in einem offenen Regal. Die Menge ist klein – für einen ganzen Schrank reichen ein paar Tütchen nicht. Blaues Gel enthält einen Farbindikator, der als gesundheitsschädlich gilt.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Außer Reichweite von Kindern und Haustieren aufbewahren und nicht aufreißen. Weißes Kieselgel gilt als ungiftig, aber kleine Kinder können ein Tütchen in den Mund nehmen oder verschlucken; bei blauem oder orangem Gel ist der Farbstoff bedenklich. Nicht in der Mikrowelle trocknen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale NRW: Sind Päckchen mit Silica-Gel giftig?",
+     "url": "https://www.verbraucherzentrale.nrw/wissen/projekt-schadstoffberatung/schadstoffberatung-kleidung-schuhe-accessoires/sind-paeckchen-mit-silicagel-giftig-76001"
+    },
+    {
+     "titel": "Öko-Test: Silica-Gel nicht wegwerfen – wofür man die Tütchen nutzen kann",
+     "url": "https://www.oekotest.de/bauen-wohnen/Silica-Gel-nicht-wegwerfen-Wofuer-Sie-die-Tuetchen-noch-verwenden-koennen_11467_1.html"
+    },
+    {
+     "titel": "Heidelberg24: Kieselgel-Beutel – Haushaltstricks (max. 80 °C im Beutel)",
+     "url": "https://www.heidelberg24.de/ratgeber/kieselgel-beutel-diese-haushalt-tricks-sollten-sie-kennen-silica-tipps-tricks-zr-94401096.html"
+    },
+    {
+     "titel": "Wikipedia: Kieselgel",
+     "url": "https://de.wikipedia.org/wiki/Kieselgel"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Temperaturgrenze 80 °C im Beutel und der Energie-Hinweis stammen aus Verbraucherratgebern; die Angaben schwanken leicht.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z15",
+   "unterthema": "alufolie_mythen",
+   "titel": "Silber putzen mit Alufolie, Salz und Natron",
+   "ziel": "Angelaufenes Silberbesteck oder schlichten Silberschmuck wieder hell bekommen, ohne zu schrubben.",
+   "ueblicher_weg": "Silberputzmittel oder ein Tauchbad kaufen und jedes Teil einzeln polieren.",
+   "kniff": "Eine Schüssel mit Alufolie auslegen, heißes Wasser mit Salz und Natron hinein, das Silber so einlegen, dass es die Folie berührt. Nach ein paar Minuten ist der schwarze Belag weg – ganz ohne Reiben.",
+   "schritte": [
+    "Eine Schüssel (kein Silber, kein Metall) mit Alufolie auslegen.",
+    "Heißes Wasser hineingießen und je etwa einen Esslöffel Salz und Natron pro Liter einrühren (die Quellen nennen leicht unterschiedliche Mengen).",
+    "Die Silberteile hineinlegen. Wichtig: Jedes Teil muss die Folie berühren.",
+    "Einige Minuten warten – es riecht nach faulen Eiern, das ist normal. Gut lüften.",
+    "Herausnehmen, mit klarem Wasser abspülen, abtrocknen und mit einem weichen Tuch nachpolieren."
+   ],
+   "warum": "Der dunkle Belag ist Silbersulfid: Silber hat mit Schwefelverbindungen aus Luft, Ei oder Zwiebeln reagiert. Aluminium ist ein unedleres Metall und gibt in der Salzlösung Elektronen an das Silbersulfid ab – das Silber wird zurückverwandelt, der Schwefel wandert weg. Salz macht das Wasser leitfähig. Anders als beim Polieren wird dabei kein Silber abgetragen; genau das tun gekaufte Tauchbäder auf chemischem Weg auch.",
+   "kosten": {
+    "ueblich_eur": 5.49,
+    "kniff_eur": 0.3,
+    "hinweis": "Tauchbad 375 ml etwa 5,50 €, 150–200 ml oft 8–12 € (Momentaufnahme Nov. 2026); für den Kniff braucht man ein Stück Folie, Salz und Natron (Richtwert)."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Natron (Backnatron)",
+     "wo": "Supermarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=natron+backnatron"
+    },
+    {
+     "was": "Alufolie",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=alufolie"
+    }
+   ],
+   "grenzen": "Nicht für Schmuck mit Steinen, Perlen, Klebestellen oder Emaille, und nicht für Stücke, deren Schwärzung gewollt ist (oxidierte Verzierungen) – die verschwindet auch. Bei dünn versilberten, abgenutzten Teilen kommt das Grundmetall nicht zurück. Sehr dicker Belag braucht eventuell einen zweiten Durchgang.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Heißes Wasser – nicht mit den Fingern hineingreifen, Teile mit einer Holzzange herausnehmen. Der entstehende Geruch (Schwefelwasserstoff) ist in dieser Menge unangenehm, aber trotzdem gut lüften.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Sächsischer Bildungsserver: Silber-Reinigung (Unterrichtsmaterial, PDF)",
+     "url": "https://cms.sachsen.schule/fileadmin/_special/gruppen/807/Silber-Reinigung.pdf"
+    },
+    {
+     "titel": "Öko-Test: Silber reinigen – so wird Besteck und Schmuck mit Hausmitteln sauber",
+     "url": "https://www.oekotest.de/freizeit-technik/Silber-reinigen-So-wird-Besteck-und-Schmuck-mit-Hausmitteln-sauber_10715_1.html"
+    },
+    {
+     "titel": "chemie.de Lexikon: Silberpflege",
+     "url": "https://www.chemie.de/lexikon/Silberpflege.html"
+    },
+    {
+     "titel": "ZDFheute: Silber richtig reinigen",
+     "url": "https://www.zdfheute.de/ratgeber/silber-silberschmuck-reinigen-hausmittel-glanz-100.html"
+    },
+    {
+     "titel": "Wikipedia (en): Tarnish",
+     "url": "https://en.wikipedia.org/wiki/Tarnish"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "z16",
+   "unterthema": "alufolie_mythen",
+   "titel": "Mythos: Alufolie schneiden schärft die Schere",
+   "ziel": "Eine stumpfe Schere wieder scharf bekommen.",
+   "ueblicher_weg": "Gefaltete Alufolie mehrmals durchschneiden – so steht es in vielen Haushaltstipps.",
+   "kniff": "Das Folienschneiden reinigt und glättet die Schneiden etwas, schärft sie aber nicht wirklich. Wer eine spürbar stumpfe Schere hat, nimmt einen Schleifstein oder feines Schleifpapier – oder lässt sie schleifen.",
+   "schritte": [
+    "Erst prüfen: Klebt die Schere oder ist sie wirklich stumpf? Klebereste und Schmutz mit Alkohol oder Spülmittel entfernen.",
+    "Ist sie danach noch stumpf: feines Schleifpapier (etwa 120er bis 180er Körnung) mehrfach falten und einige Male durchschneiden, oder die Fase der Klinge mit einem Schleifstein im Originalwinkel abziehen.",
+    "Gute Stoff-, Haar- oder Küchenscheren besser zum Schleifdienst bringen."
+   ],
+   "warum": "Schärfen heißt: Stahl abtragen, bis wieder eine feine Kante entsteht. Aluminiumfolie ist viel weicher als Scherenstahl und kann ihn kaum abtragen. Was man spürt, ist vor allem, dass Schmutz und kleine Grate an der Kante abgewischt werden – die Schere gleitet leichter und wirkt kurz schärfer.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Schleifdienste nehmen je nach Schere einige Euro; Schleifpapier hat man oft schon (keine Preisprüfung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Schleifpapier fein (Körnung 120–180)",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schleifpapier+k%C3%B6rnung+180"
+    }
+   ],
+   "grenzen": "Auch Schleifpapier ist nur eine Notlösung für einfache Haushaltsscheren. Wellenschliff- oder Spezialscheren nicht selbst schleifen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Alufolie reinigt die Schneiden und glättet Grate – das fühlt sich kurz schärfer an. Abtragen und damit wirklich schärfen kann die weiche Folie den harten Stahl kaum. Gemessen hat den Effekt niemand; die Einschätzung folgt aus den Materialeigenschaften.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "lecker.de: So einfach kann man Scheren zu Hause schleifen",
+     "url": "https://www.lecker.de/schere-schaerfen-84890.html"
+    },
+    {
+     "titel": "antwort.net: Schärft das Schneiden von Alufolie stumpfe Scheren?",
+     "url": "https://www.antwort.net/a/antwort.net/stimmt-es-dass-man-stumpfe-scheren-wieder-schaerfen-kann-indem-man-mehrmals-durch-ein-stueck-alufolie-schneidet.html"
+    },
+    {
+     "titel": "House Digest: Can aluminum really sharpen your dull scissors?",
+     "url": "https://www.housedigest.com/1900917/sharpen-scissors-aluminum-foil-hack-budget-friendly-kitchen-diy/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Quellen widersprechen sich (Ratgeber pro, Fachantwort skeptisch); eine Messung gibt es nicht. Die Bewertung folgt dem Härteunterschied.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z17",
+   "unterthema": "alufolie_mythen",
+   "titel": "Mythos: Nasses Handy in den Reis",
+   "ziel": "Ein nass gewordenes Handy retten.",
+   "ueblicher_weg": "Das Handy in einen Beutel mit Reis legen – der bekannteste Hausmittel-Tipp.",
+   "kniff": "Lieber nicht in Reis: Feine Körner und Stärkestaub können in Ladebuchse und Öffnungen geraten. Besser das Handy mit der Buchse nach unten sanft ausklopfen, an einen trockenen, luftigen Platz stellen und frühestens nach etwa 30 Minuten wieder an ein Kabel anschließen.",
+   "schritte": [
+    "Handy aus dem Wasser holen, Hülle abnehmen, außen abtrocknen.",
+    "Mit der Ladebuchse nach unten leicht in die Hand klopfen, damit Wasser herausläuft.",
+    "An einen trockenen Ort mit etwas Luftzug stellen (nicht in die pralle Sonne, nicht auf die Heizung).",
+    "Mindestens etwa 30 Minuten warten, bevor man ein Ladekabel einsteckt. Meldet das Handy weiter Flüssigkeit, länger warten – bis zu einem Tag.",
+    "Kein Föhn, keine Druckluft, keine Wattestäbchen oder Papiertücher in die Buchse."
+   ],
+   "warum": "Reis trocknet nicht schneller als normale Raumluft, weil er die Feuchte nur von außen aufnimmt – im Gerät sitzt das Wasser hinter Dichtungen und Spalten. Gleichzeitig bringt er Staub und kleine Bruchstücke an genau die Stellen, die man trocken und sauber haben will. Luftzug und Geduld reichen; Hitze kann Akku und Dichtungen schaden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30,
+    "hinweis": "Mindestens etwa 30 Minuten warten; im Zweifel länger."
+   },
+   "kaufen": [],
+   "grenzen": "Hilft nur bei Spritzwasser oder kurzem Eintauchen. War das Handy lange unter Wasser, in Salz- oder Chlorwasser oder in einer süßen Flüssigkeit, bitte zum Fachbetrieb – Rückstände korrodieren die Elektronik weiter, auch wenn das Gerät erst einmal läuft.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Ein nasses Handy nicht laden, solange es noch feucht ist. Riecht es verbrannt, wird es heiß oder bläht sich auf: nicht mehr benutzen, auf eine feuerfeste Unterlage legen und zum Fachbetrieb.",
+   "mythos": true,
+   "was_stimmt": "Ein Handy-Hersteller rät ausdrücklich vom Reis ab, weil Partikel in das Gerät gelangen können, und empfiehlt Ausklopfen und Lufttrocknen. Reis schadet nicht immer, bringt aber keinen Vorteil gegenüber trockener Luft.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Macwelt: Hersteller warnt – keinen Reis zum Trocknen des Handys verwenden",
+     "url": "https://www.macwelt.de/article/2241565/apple-warnt-keinen-reis-zum-iphone-trocknen-verwenden.html"
+    },
+    {
+     "titel": "Notebookcheck: Warnung vor Reis, empfohlene Alternative",
+     "url": "https://www.notebookcheck.com/Apple-warnt-davor-feuchte-iPhones-in-Reis-zu-legen-empfiehlt-Alternative.804897.0.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Herstellerempfehlung ist über Berichte belegt; die Original-Hilfeseite habe ich nicht selbst geöffnet.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z18",
+   "unterthema": "alufolie_mythen",
+   "titel": "Mythos: Zahnpasta poliert Display-Kratzer weg",
+   "ziel": "Kratzer auf dem Handy-Display loswerden.",
+   "ueblicher_weg": "Zahnpasta auf das Display reiben – ein Tipp, der seit Jahren kursiert.",
+   "kniff": "Zahnpasta lässt höchstens hauchfeine Kratzer etwas weniger auffallen und kann bestehende Kratzer sogar vergrößern. Der echte Kniff ist billiger als jede Reparatur: ein Schutzglas aufkleben, bevor es passiert, und bei tiefen Kratzern das Glas tauschen lassen.",
+   "schritte": [
+    "Erst prüfen, ob der Kratzer nur in einer alten Schutzfolie oder einem Schutzglas sitzt – dann einfach das Schutzglas wechseln.",
+    "Für ein neues Handy gleich ein passendes Schutzglas kaufen und staubfrei aufkleben (im Bad nach dem Duschen ist die Luft fast staubfrei).",
+    "Bei tiefen Kratzern, Rissen oder Splittern im Display: Reparatur beim Fachbetrieb anfragen."
+   ],
+   "warum": "Zahnpasta enthält feine Schleifkörper. Ein Kratzer im Glas ist eine Rille; um ihn verschwinden zu lassen, müsste man die Oberfläche rundherum auf die Tiefe der Rille abschleifen – das schafft Zahnpasta auf gehärtetem Glas nicht, sie raut die Umgebung eher an. Ein Handy-Hersteller hat in einem Video gezeigt, dass Kratzer dadurch schlimmer werden können.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Schutzglas kostet je nach Modell etwa 5 bis 15 € (Richtwert, keine Preisprüfung) – viel weniger als ein neues Display."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Schutzglas für das eigene Handy-Modell",
+     "wo": "Elektronikmarkt oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schutzglas+handy+display"
+    }
+   ],
+   "grenzen": "Gegen Risse, Splitter oder Kratzer, in denen der Fingernagel hängenbleibt, hilft gar kein Hausmittel. Ob Zahnpasta zusätzlich die fettabweisende Beschichtung des Glases abreibt, ist naheliegend, aber in den Quellen nicht gemessen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "was_stimmt": "Zahnpasta ist ein mildes Schleifmittel. Hauchfeine Kratzer können danach weniger sichtbar sein, gröbere werden eher größer. Mehrere Ratgeber und ein Herstellervideo raten davon ab.",
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Netzwelt: Display-Kratzer entfernen – Herstellervideo zeigt, warum Zahnpasta schadet",
+     "url": "https://www.netzwelt.de/news/211570-kratzer-display-entfernen-xiaomi-zeigt-euch-geht.html"
+    },
+    {
+     "titel": "Ratgeber eines Mobilfunkanbieters: Smartphone-Mythen und Hausrezepte",
+     "url": "https://www.vodafone.de/featured/article/smartphone-mythen-und-hausrezepte-fuer-den-ernstfall-welche-tipps-und-tricks-helfen-wirklich-170057"
+    },
+    {
+     "titel": "Ratgeber eines Elektronikhändlers: Kratzer vom Handydisplay entfernen – funktioniert das?",
+     "url": "https://trendblog.euronics.de/mobile-web/kratzer-vom-handydisplay-entfernen-funktioniert-das-wirklich-104487/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z19",
+   "unterthema": "alufolie_mythen",
+   "titel": "Kleine Batterie im großen Fach: Adapter statt Alufolie",
+   "ziel": "Ein Gerät, das AA-Batterien braucht, mit AAA-Batterien betreiben, wenn nur die kleineren da sind.",
+   "ueblicher_weg": "Neue AA-Batterien kaufen – oder den Spalt mit zusammengeknüllter Alufolie füllen.",
+   "kniff": "Alufolie kann den Spalt überbrücken, ist aber eine riskante Notlösung. Besser ist eine Adapterhülse aus Kunststoff, die eine AAA-Zelle auf AA-Größe bringt – sie kostet wenig und kann nichts kurzschließen.",
+   "schritte": [
+    "Wenn möglich: AAA-auf-AA-Adapterhülsen vorrätig halten und die kleine Batterie hineinstecken.",
+    "Nur als kurze Notlösung mit Folie: ein kleines, festes Folienpäckchen falten und nur zwischen den flachen Minuspol der Batterie und die Feder legen.",
+    "Die Folie darf nie seitlich den Batteriemantel berühren. Batterie nach dem Einsatz prüfen: Ist sie warm, sofort herausnehmen.",
+    "Folie wieder entfernen, sobald richtige Batterien da sind."
+   ],
+   "warum": "Die Geräte prüfen nur, ob am Plus- und Minuskontakt die Spannung ankommt – AA und AAA haben beide 1,5 V. Der Unterschied ist die Größe und damit die Kapazität. Die Gefahr bei der Folie: Bei Alkalibatterien ist der Stahlbecher der Pluspol, nur eine dünne Folie isoliert ihn. Berührt die Alufolie gleichzeitig den Mantel (etwa an einer eingerissenen Stelle) und den Minuskontakt, schließt sie die Batterie kurz – sie wird heiß und kann auslaufen. Eine Kunststoffhülse leitet nur über die vorgesehenen Kontakte.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Adapterhülsen gibt es online je nach Set ab etwa 2 € (Momentaufnahme Nov. 2026)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "AAA-auf-AA-Adapterhülsen",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=batterie+adapter+aaa+auf+aa"
+    }
+   ],
+   "grenzen": "Eine AAA-Zelle hat deutlich weniger Kapazität als eine AA-Zelle – das Gerät läuft also kürzer. Für Geräte mit hoher Stromaufnahme (Blitz, Spielzeug mit Motor) lohnt es sich kaum. Bei Akkus und Lithiumzellen die Folien-Notlösung ganz lassen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Folie nur am flachen Minuspol, nie um die Batterie wickeln. Wird die Batterie warm, sofort herausnehmen. Nie bei Akkus oder Lithium-Batterien.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "PC-Welt: Trick – kleine Batterie in große verwandeln (keine Dauerlösung)",
+     "url": "https://www.pcwelt.de/article/1998347/trick-kleine-batterie-im-grosse-batterie-verwandeln.html"
+    },
+    {
+     "titel": "Popular Science: How to turn AAA batteries into AAs",
+     "url": "https://www.popsci.com/diy/aluminum-foil-battery-trick/"
+    },
+    {
+     "titel": "Wikipedia (en): Alkaline battery (Stahlbecher ist der Pluspol-Anschluss)",
+     "url": "https://en.wikipedia.org/wiki/Alkaline_battery"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Folientrick und „keine Dauerlösung“ sind belegt; die Kurzschlussgefahr über den Mantel ist aus dem Aufbau der Alkalizelle abgeleitet (Stahlbecher = Pluspol).",
+   "beste_wahl": false
+  },
+  {
+   "id": "z20",
+   "unterthema": "reparieren",
+   "titel": "Ausgeleiertes Schraubloch: Zahnstocher und Holzleim",
+   "ziel": "Eine Schraube, die in Holz oder Spanplatte nicht mehr greift (Scharnier, Griff, Leiste), wieder festbekommen.",
+   "ueblicher_weg": "Neues Loch daneben bohren, Reparaturknete kaufen oder das Möbelstück abschreiben.",
+   "kniff": "Das Loch mit Holzleim und ein paar Zahnstochern oder Streichhölzern (ohne Kopf) füllen, bündig abschneiden, trocknen lassen und die Schraube neu eindrehen. Das Holz hat wieder Fasern, in die sich das Gewinde schneiden kann.",
+   "schritte": [
+    "Schraube herausdrehen und Holzkrümel aus dem Loch pusten.",
+    "Einen Tropfen Holzleim in das Loch geben.",
+    "So viele Zahnstocher oder Streichhölzer (Köpfe abbrechen) hineinstecken, bis das Loch stramm gefüllt ist.",
+    "Bündig mit einem Cutter abschneiden und den Leim trocknen lassen – je nach Leim 12 bis 24 Stunden.",
+    "Mit einem dünnen Bohrer oder Nagel kurz vorstechen und die Schraube neu eindrehen."
+   ],
+   "warum": "Eine Holzschraube hält, weil ihr Gewinde sich in Holzfasern schneidet. Ist das Loch ausgeleiert, sind diese Fasern zerrieben – es gibt nichts mehr zum Greifen. Zahnstocher bringen neues Holz in das Loch, der Leim verbindet es mit dem alten. Im Prinzip ist das ein selbstgemachter Holzdübel.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Holzleim und Zahnstocher sind oft da; Reparaturknete oder ein Handwerkereinsatz kosten deutlich mehr (keine Preisprüfung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "Arbeitszeit etwa 10 Minuten, dazu 12–24 Stunden Trockenzeit."
+   },
+   "kaufen": [
+    {
+     "was": "Holzleim (Weißleim)",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=holzleim"
+    }
+   ],
+   "grenzen": "Für stark belastete Stellen (Türscharniere, schwere Schranktüren, oft benutzte Griffe) ist die Lösung zu schwach – dort das Loch aufbohren und einen Holzdübel einleimen oder eine Gewindebuchse setzen. Bei zerbröselter Spanplatte am Rand hält auch das nicht immer.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Blog eines Klebstoffherstellers: Schrank-Scharnier reparieren (Holzleim und Dübel/Zahnstocher)",
+     "url": "https://blog.weicon.de/index.php/schrank-scharnier-reparieren"
+    },
+    {
+     "titel": "Woodworker-Forum: Ausgerissenes Schraubloch – Streichholz mit Leim (Erfahrungsbericht)",
+     "url": "https://www.woodworker.de/forum/posts/1292433/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Quellen sind ein Herstellerblog und Erfahrungsberichte aus einem Fachforum; die Trockenzeit schwankt dort zwischen 12 und 24 Stunden.",
+   "beste_wahl": true
+  },
+  {
+   "id": "z21",
+   "unterthema": "reparieren",
+   "titel": "Delle im Holz: feuchtes Tuch und Bügeleisen",
+   "ziel": "Eine Druckstelle in Massivholz (Tisch, Dielen, Holzspielzeug) verschwinden lassen.",
+   "ueblicher_weg": "Abschleifen und neu ölen oder einen Fachbetrieb holen.",
+   "kniff": "Ein feuchtes Baumwolltuch auf die Delle legen und kurz mit dem Bügeleisen andrücken. Der Dampf dringt ins Holz, die gequetschten Fasern quellen auf und richten sich wieder auf.",
+   "schritte": [
+    "Nur bei Massivholz, das geölt, gewachst oder unbehandelt ist – zuerst an einer unauffälligen Stelle testen.",
+    "Ein paar Tropfen Wasser direkt in die Delle geben und kurz einziehen lassen.",
+    "Ein feuchtes (nicht tropfnasses) Baumwolltuch darüberlegen.",
+    "Bügeleisen auf niedriger bis mittlerer Stufe ohne Dampfstoß einige Sekunden aufsetzen, absetzen, nachsehen – lieber mehrmals kurz als einmal lang.",
+    "Gut trocknen lassen, dann bei Bedarf leicht anschleifen und wie vorher ölen oder wachsen."
+   ],
+   "warum": "Bei einer Delle ist das Holz nicht weg, sondern nur zusammengedrückt: Die Zellwände sind eingeknickt. Holz nimmt Wasser auf und quillt – mit Wärme geht das schneller. Die Zellen füllen sich wieder und drücken die Oberfläche zurück. Bei einem Kratzer, wo Holz fehlt, klappt das nicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Kostet nur Strom für ein paar Minuten Bügeln."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Funktioniert nur bei Druckstellen, nicht bei Kerben oder Kratzern, wo Holz abgetragen ist. Lack oder Lasur lassen kein Wasser durch – dort hilft es erst nach dem Abschleifen. Nicht bei Furnier (der Leim darunter kann sich lösen) und nie bei Laminat (die Trägerplatte quillt dauerhaft auf).",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Bügeleisen nie direkt auf das Holz setzen – es kann Brandflecken geben. Immer mit Tuch und nur kurz arbeiten. Heißer Dampf kann die Finger verbrühen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "heimwerker.de: Holz ausbessern und reparieren (Delle mit Bügeleisen, Wollstufe)",
+     "url": "https://www.heimwerker.de/holz-ausbessern-und-reparieren/"
+    },
+    {
+     "titel": "Utopia: Holz ausbessern und reparieren",
+     "url": "https://utopia.de/ratgeber/holz-ausbessern-und-reparieren-so-einfach-gehts_360370/"
+    },
+    {
+     "titel": "Ratgeber eines Baumarkts: Schäden im Holz ausbessern",
+     "url": "https://www.bauhaus.at/ratgeber/renovieren-modernisieren/schaeden-im-holz-ausbessern"
+    },
+    {
+     "titel": "t-online: Dellen und matte Stellen im Parkett entfernen",
+     "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_87546344/so-entfernen-sie-dellen-und-matte-stellen-im-parkett.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Temperaturangaben schwanken zwischen den Ratgebern (Wollstufe bis höchste Stufe); hier die vorsichtige Variante.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z22",
+   "unterthema": "reparieren",
+   "titel": "Walnuss gegen helle Kratzer im Holz",
+   "ziel": "Kleine, helle Kratzer in dunklem, geöltem Holz unsichtbar machen.",
+   "ueblicher_weg": "Retuschierstifte oder ein Reparaturset mit Wachs kaufen.",
+   "kniff": "Eine geschälte Walnusshälfte kräftig über den Kratzer reiben. Öl und Farbstoffe der Nuss dunkeln die helle Stelle ab, danach mit einem weichen Tuch nachpolieren.",
+   "schritte": [
+    "Die Stelle vorher sauber und trocken wischen.",
+    "Eine Walnuss knacken, die Kernhälfte nehmen.",
+    "Fest und in Faserrichtung über den Kratzer reiben, bis er sich dunkel färbt.",
+    "Einige Minuten einziehen lassen, dann mit einem weichen Tuch nachpolieren.",
+    "Für helle Hölzer eine Haselnuss nehmen – sie färbt weniger stark."
+   ],
+   "warum": "Ein heller Kratzer fällt auf, weil das frische Holz darunter heller ist als die gealterte, geölte Oberfläche. Walnüsse enthalten viel Öl und braune Farbstoffe. Das Öl dringt in die angeritzten Fasern ein und dunkelt sie wie ein Holzöl nach, die Farbstoffe gleichen den Ton an.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Reparatursets mit Wachs oder Markern kosten etwa 10 bis 30 € (Momentaufnahme Nov. 2026); eine Walnuss kostet Cent."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [
+    {
+     "was": "Möbel-Reparaturset (für tiefere Kratzer)",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=m%C3%B6bel+reparaturset+wachs+holz"
+    }
+   ],
+   "grenzen": "Hilft nur bei oberflächlichen Kratzern in geöltem oder gewachstem Holz, nicht bei lackierten Flächen, Laminat oder tiefen Kerben. Auf sehr hellem Holz kann die Stelle zu dunkel werden – erst unauffällig testen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Bei Nussallergie nicht anwenden – auch Hautkontakt und Rückstände auf dem Tisch (z. B. bei Kindern) können Reaktionen auslösen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "selbst.de: Praxis-Tipp – Walnüsse gegen Kratzer",
+     "url": "https://www.selbst.de/praxis-tipp-walnuesse-gegen-kratzer-32528.html"
+    },
+    {
+     "titel": "immowelt Ratgeber: Kratzer im Holz – Möbel mit einem einfachen Trick aufpolieren",
+     "url": "https://www.immowelt.de/ratgeber/news/kratzer-im-holz-wie-du-deine-moebel-mit-einem-einfachen-trick-aufpolierst"
+    },
+    {
+     "titel": "Stadt Münster, Umwelttipps: Möbelpflege (PDF)",
+     "url": "https://www.stadt-muenster.de/fileadmin//user_upload/stadt-muenster/67_umwelt/pdf/tipps/tipp_moebelpflege.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z23",
+   "unterthema": "reparieren",
+   "titel": "Bleistift und Kerze als Trockenschmiermittel",
+   "ziel": "Einen klemmenden Reißverschluss, eine schwergängige Holzschublade oder ein hakeliges Schloss wieder leicht laufen lassen.",
+   "ueblicher_weg": "Spezialschmiermittel kaufen oder Öl nehmen, das Schmutz anzieht.",
+   "kniff": "Bei Metall-Reißverschlüssen mit einer weichen Bleistiftmine über die Zähne fahren; bei Kunststoff-Reißverschlüssen und Holzschubladen mit einem Kerzenstummel oder einem Stück trockener Seife über die Laufflächen reiben.",
+   "schritte": [
+    "Reißverschluss: Zähne mit einer weichen Bleistiftmine (B oder 2B) einreiben, den Schieber ein paarmal hin- und herziehen.",
+    "Bei hellen Stoffen oder Kunststoff-Zähnen statt Graphit lieber Kerzenwachs oder trockene Seife nehmen – Graphit färbt ab.",
+    "Holzschublade: Schublade herausnehmen, die Laufleisten unten und die Führung im Korpus mit einem Kerzenstummel einreiben.",
+    "Überschüssige Krümel abwischen und mehrmals auf und zu ziehen."
+   ],
+   "warum": "Graphit besteht aus Schichten, die nur schwach zusammenhalten und leicht aufeinander abgleiten – feiner Graphitstaub legt sich als gleitender Film zwischen die Teile. Paraffinwachs und Seife bilden eine dünne, glatte, trockene Schicht. Anders als Öl bleiben sie nicht flüssig und binden weniger Staub.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Bleistift, Kerze oder Seife sind meist da."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Hilft nicht, wenn Zähne fehlen, verbogen sind oder Stoff im Schieber steckt – dann erst den Stoff vorsichtig herausziehen. Graphit kann sich auf Dauer mit Schmutz zu einer Paste verbinden; bei Schlössern sparsam bleiben. Klemmt eine Schublade, weil sie aufgequollen oder verzogen ist, hilft Wachs nur wenig.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Blick: Bleistift-Trick für klemmende Reißverschlüsse",
+     "url": "https://www.blick.ch/life/mode/bleistift-trick-so-reparierst-du-klemmende-reissverschluesse-id22000464.html"
+    },
+    {
+     "titel": "Bergzeit Magazin: Reißverschluss reparieren – die gängigsten Defekte",
+     "url": "https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/"
+    },
+    {
+     "titel": "Gelbe Seiten Ratgeber: Reißverschluss klemmt – 4 Tricks",
+     "url": "https://www.gelbeseiten.de/ratgeber/hg/sos-reißverschluss-klemmt-4-tricks-fuer-schnelle-hilfe"
+    },
+    {
+     "titel": "Hausjournal: Reißverschluss mit Kerzenwachs gängig machen",
+     "url": "https://www.hausjournal.net/reissverschluss-kerzenwachs"
+    },
+    {
+     "titel": "Wikipedia (en): Graphite (Schichten gleiten aneinander ab)",
+     "url": "https://en.wikipedia.org/wiki/Graphite"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Reißverschluss-Tipps belegt; die Schubladen-Anwendung mit Wachs ist verbreitetes Werkstattwissen ohne eigene geprüfte Quelle.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z24",
+   "unterthema": "reparieren",
+   "titel": "Kugelschreiberfeder als Knickschutz am Ladekabel",
+   "ziel": "Ein Ladekabel davor schützen, am Stecker zu brechen.",
+   "ueblicher_weg": "Alle paar Monate ein neues Kabel kaufen oder einen Silikon-Knickschutz bestellen.",
+   "kniff": "Die Feder aus einem alten Kugelschreiber über das Kabel direkt hinter dem Stecker drehen. Sie verteilt die Biegung auf ein längeres Stück, statt sie an einer Stelle zu bündeln.",
+   "schritte": [
+    "Einen Druckkugelschreiber aufschrauben und die Feder herausnehmen.",
+    "Die Feder etwas aufziehen und am Kabel direkt hinter dem Stecker ansetzen.",
+    "Wie eine Schraube auf das Kabel drehen, bis sie am Stecker anliegt. Das dichter gewickelte Ende zum Stecker.",
+    "Bei Bedarf mit einem Stück Klebeband oder Schrumpfschlauch sichern."
+   ],
+   "warum": "Kabel brechen fast immer dort, wo das steife Steckergehäuse auf das weiche Kabel trifft: Jede Biegung knickt die feinen Kupferlitzen an derselben Stelle, bis sie ermüden. Die Feder macht den Übergang allmählich steifer – das Kabel biegt sich in einem weiten Bogen statt in einem scharfen Knick.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Neue Ladekabel und Silikon-Knickschütze kosten jeweils einige Euro (keine Preisprüfung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [
+    {
+     "was": "Silikon-Knickschutz für Kabel (Alternative)",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kabel+knickschutz+silikon"
+    }
+   ],
+   "grenzen": "Wirkt vorbeugend – ein schon gebrochenes Kabel heilt dadurch nicht. Dass die Feder die Lebensdauer verlängert, ist plausibel, aber nicht in Tests gemessen. Nur für Handy-Ladekabel mit Kleinspannung, nie an Netzkabeln von Geräten.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Ein Ladekabel mit sichtbaren Drähten, Brandspuren oder Wackelkontakt nicht weiter benutzen, sondern ersetzen – beschädigte Kabel können heiß werden. Die Feder darf nicht bis an die Metallkontakte des Steckers reichen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "PC-Welt: Kabel vor dem Knicken schützen (Kugelschreiberfeder)",
+     "url": "https://www.pcwelt.de/article/1166702/kabel-vor-knicken-schuetzen.html"
+    },
+    {
+     "titel": "Techbook: Ständig Kabelbruch? Der Kugelschreiber-Trick",
+     "url": "https://www.techbook.de/mobile-lifestyle/staendig-kabelbruch-probier-den-kugelschreiber-trick"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Anleitung belegt; zur Wirksamkeit gibt es keine Messung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z25",
+   "unterthema": "reparieren",
+   "titel": "Ausgelaufene Batterie: Essig gegen weiße Kruste",
+   "ziel": "Ein Gerät (Fernbedienung, Taschenlampe, Spielzeug) retten, in dem eine Batterie ausgelaufen ist.",
+   "ueblicher_weg": "Das Gerät wegwerfen.",
+   "kniff": "Die weiße Kruste aus Alkalibatterien ist eine Lauge. Ein Wattestäbchen, leicht mit Essig oder Zitronensaft getränkt, neutralisiert sie; danach mit Isopropanol (Reinigungsalkohol) nachwischen und trocknen lassen.",
+   "schritte": [
+    "Handschuhe anziehen, am besten auch eine Schutzbrille.",
+    "Batterien herausnehmen und in eine Plastiktüte stecken.",
+    "Ein Wattestäbchen oder eine alte Zahnbürste leicht mit Essig oder Zitronensaft befeuchten – nicht tropfnass.",
+    "Die Kruste an den Kontakten vorsichtig abtupfen und abreiben. Leichtes Schäumen ist normal.",
+    "Mit einem zweiten Stäbchen und etwas Isopropanol nachwischen, damit keine Säure zurückbleibt, und vollständig trocknen lassen.",
+    "Nur wenn nötig, letzte Reste mit einem Glasfaserstift oder feinem Schleifpapier vorsichtig abschaben, dann neue Batterien einlegen."
+   ],
+   "warum": "Alkalibatterien enthalten Kaliumhydroxid, eine starke Lauge. Läuft sie aus, reagiert sie mit Luft zu weißen Krusten und frisst die Kontakte an. Essig und Zitronensaft sind schwache Säuren und neutralisieren die Lauge, so dass sie sich lösen lässt. Der Alkohol nimmt Wasser und Säurereste mit und verdunstet ohne Rückstände.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Essig und Wattestäbchen sind meist da; Isopropanol gibt es in der Apotheke oder Drogerie (keine Preisprüfung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Isopropanol (Reinigungsalkohol)",
+     "wo": "Apotheke oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=isopropanol+99"
+    }
+   ],
+   "grenzen": "Sind Leiterbahnen oder Kabel im Inneren schon zerfressen, reicht Reinigen nicht. Wenig Flüssigkeit verwenden – zu viel läuft ins Gerät. Gilt für Alkalibatterien; bei aufgeblähten oder ausgelaufenen Lithium-Akkus nicht selbst hantieren.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Die Lauge reizt Haut und Augen: Handschuhe und am besten Schutzbrille tragen, Krümel nicht wegpusten. Ausgelaufene Batterien gehören zur Batteriesammelstelle, nicht in den Hausmüll; vorher die Pole abkleben.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "heise: Batterie ausgelaufen – was tun?",
+     "url": "https://www.heise.de/tipps-tricks/Batterie-ausgelaufen-was-tun-7138622.html"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Batterie ausgelaufen – Reinigung und Entsorgung",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/batterie-ausgelaufen-mhsd-78889041.html"
+    },
+    {
+     "titel": "Wikipedia (en): Battery leakage (Kaliumhydroxid in Alkalibatterien)",
+     "url": "https://en.wikipedia.org/wiki/Battery_leakage"
+    },
+    {
+     "titel": "Umweltbundesamt: Batterien und Akkus – Umwelttipps",
+     "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/batterien-akkus"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z26",
+   "unterthema": "reparieren",
+   "titel": "Erst fotografieren, dann schrauben",
+   "ziel": "Ein Gerät öffnen (Spielzeug, Fernbedienung, Möbelbeschlag) und es danach wieder richtig zusammenbauen.",
+   "ueblicher_weg": "Losschrauben und hoffen, dass man sich alles merkt.",
+   "kniff": "Vor jedem Schritt ein Handyfoto machen und die Schrauben in der Reihenfolge des Ausbaus in einen Eierkarton legen – jede Mulde ist ein Schritt.",
+   "schritte": [
+    "Vor dem ersten Schritt das Gerät von allen Seiten fotografieren.",
+    "Einen Eierkarton bereitlegen und die Mulden mit Bleistift nummerieren.",
+    "Bei jedem Schritt: erst ein Foto, dann ausbauen, dann die Schrauben dieses Schritts in die nächste Mulde.",
+    "Kabel und Stecker vor dem Abziehen besonders genau fotografieren – auch, wie herum sie stecken.",
+    "Zum Zusammenbauen rückwärts vorgehen: letzte Mulde zuerst, die Fotos von hinten nach vorne ansehen."
+   ],
+   "warum": "Die meisten Reparaturen scheitern nicht am Defekt, sondern am Zusammenbau: verschieden lange Schrauben am falschen Ort, vergessene Clips, verdrehte Stecker. Fotos sind ein kostenloses Protokoll, der Eierkarton ist ein Sortierkasten mit fester Reihenfolge. Profis nutzen Magnetmatten mit Feldern – das Prinzip ist dasselbe.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Magnetische Schraubenmatten kosten einige Euro; der Eierkarton ist Altpapier (keine Preisprüfung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Schützt nicht vor Gefahren im Gerät: Alles, was am Netzstrom hängt oder einen eingebauten Akku hat, gehört nicht auf den Basteltisch (siehe „Finger weg“). Winzige Schrauben springen aus der Mulde – ein Stück Kreppband mit der Klebeseite nach oben hält sie fest.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "iFixit: Anleitungen und Grundregeln für Reparaturen (Startseite)",
+     "url": "https://de.ifixit.com/"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeine Werkstattpraxis; die Quelle führt zu einer großen Reparatur-Plattform mit Anleitungen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z27",
+   "unterthema": "handy_messen",
+   "titel": "Wasserwaage und Maßband sind schon im Handy",
+   "ziel": "Ein Bild gerade aufhängen, ein Regal ausrichten oder schnell nachmessen, ob ein Möbelstück in die Nische passt.",
+   "ueblicher_weg": "Wasserwaage und Zollstock holen oder kaufen.",
+   "kniff": "Die vorinstallierte Mess-App vieler Handys hat eine Wasserwaage (Handy flach oder hochkant an die Kante halten) und ein Maßband über die Kamera. Für ein Bild oder ein Regal reicht das fast immer.",
+   "schritte": [
+    "Mess-App öffnen (bei vielen Handys vorinstalliert; sonst eine Wasserwaagen-App aus dem App-Laden).",
+    "Wasserwaage: das Handy mit der langen Kante an die Oberkante von Bild oder Regal halten, bis 0° angezeigt wird.",
+    "Liegt das Handy flach auf dem Rücken, macht der Kamerabuckel es schief – dann in der Hülle messen oder hochkant an der Kante.",
+    "Maßband: Kamera langsam über den Raum schwenken, Startpunkt antippen, zum Endpunkt fahren, Endpunkt antippen.",
+    "Bei wichtigen Maßen zweimal messen und das Ergebnis als groben Wert nehmen."
+   ],
+   "warum": "Im Handy steckt ein Beschleunigungssensor, der die Richtung der Schwerkraft misst – genau das zeigt die Luftblase einer Wasserwaage. Das Kamera-Maßband rechnet aus der Bewegung des Handys und den Kamerabildern, wie weit Punkte im Raum auseinanderliegen. Pro-Modelle mit Tiefensensor messen dabei genauer, weil sie die Entfernung direkt erfassen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Ein einfacher Zollstock oder eine kleine Wasserwaage kostet wenige Euro (keine Preisprüfung) – das Handy ist schon da."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Das Kamera-Maßband liefert Schätzwerte: Für einen Schrankkauf auf den Zentimeter genau lieber den Zollstock nehmen. Die Genauigkeit hängt stark davon ab, wie genau man die Punkte setzt, und schlechtes Licht verschlechtert sie. Die Wasserwaage ist nur so gerade wie die Kante, an der man misst.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "GIGA: Handy als Wasserwaage verwenden und für die Kamera aktivieren",
+     "url": "https://www.giga.de/tech/iphone-als-wasserwaage-verwenden-und-sie-fuer-die-kamera-aktivieren--01JH5TYFJAN74WDD8PH2PXY6MB"
+    },
+    {
+     "titel": "iphone-ticker: Maßband-App ersetzt die Wasserwaage – überraschend genau",
+     "url": "https://www.iphone-ticker.de/ios-12-apples-ar-massband-app-ersetzt-die-wasserwaage-131434/"
+    },
+    {
+     "titel": "Macwelt: Objekte mit dem AR-Maßband messen (Genauigkeit hängt an den gesetzten Punkten)",
+     "url": "https://www.macwelt.de/article/968734/ios-14-objekte-mit-augmented-reality-massband-messen.html"
+    },
+    {
+     "titel": "appgefahren: Pro-Modelle mit Tiefensensor messen Personengröße",
+     "url": "https://www.appgefahren.de/?p=288160"
+    },
+    {
+     "titel": "Netzwelt: Lineal, Wasserwaage, Lupe – das Smartphone ersetzt die halbe Werkzeugkiste",
+     "url": "https://www.netzwelt.de/news/257466-lineal-wasserwaage-lupe-smartphone-ersetzt-halbe-werkzeugkisteso-findet-versteckten-tools.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "z28",
+   "unterthema": "handy_messen",
+   "titel": "Handy als Lupe und Schaufenster in enge Ecken",
+   "ziel": "Ein winziges Typenschild, eine Seriennummer oder Kleingedrucktes lesen – auch hinter Waschmaschine oder Schrank.",
+   "ueblicher_weg": "Eine Lupe suchen oder das Gerät hervorziehen.",
+   "kniff": "Mit der Kamera und Taschenlampe ein Foto machen und dann im Bild hineinzoomen. Für Dinge direkt vor der Nase gibt es bei vielen Handys eine eingebaute Lupenfunktion.",
+   "schritte": [
+    "Für Typenschilder in engen Spalten: Taschenlampe des Handys einschalten, das Handy mit ausgestrecktem Arm hineinhalten und ein Foto machen – oder ein Video drehen und später anhalten.",
+    "Das Foto in der Galerie öffnen und mit zwei Fingern vergrößern.",
+    "Für Kleingedrucktes vor sich: die Lupenfunktion in den Bedienungshilfen einschalten oder in der Kamera zoomen.",
+    "Nicht zu nah herangehen – Handykameras werden unterhalb einiger Zentimeter unscharf. Lieber etwas Abstand und später vergrößern."
+   ],
+   "warum": "Eine Handykamera hat deutlich mehr Bildpunkte, als der Bildschirm zeigt. Im Foto steckt also mehr Detail, als man auf den ersten Blick sieht, und Vergrößern holt es hervor. Die eingebaute Taschenlampe leuchtet genau dahin, wo die Kamera hinschaut.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Bei sehr kleinen Dingen (Splitter in der Haut, Platinen) ersetzt das keine echte Lupe mit fester Vergrößerung. Spiegelnde Typenschilder lieber schräg fotografieren, sonst blendet die Lampe.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Netzwelt: Lineal, Wasserwaage, Lupe – das Smartphone ersetzt die halbe Werkzeugkiste",
+     "url": "https://www.netzwelt.de/news/257466-lineal-wasserwaage-lupe-smartphone-ersetzt-halbe-werkzeugkisteso-findet-versteckten-tools.html"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Dass Handys Lupe und Taschenlampe mitbringen, ist belegt; der Foto-und-Zoom-Ablauf ist eigene Praxis.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z29",
+   "unterthema": "handy_messen",
+   "titel": "Wie laut ist es wirklich? Schallpegel-App",
+   "ziel": "Einschätzen, ob Musik, Werkzeug oder Straßenlärm in einem Bereich liegt, der das Gehör belastet.",
+   "ueblicher_weg": "Ein Schallpegelmessgerät kaufen oder ausleihen.",
+   "kniff": "Eine gute Schallpegel-App auf dem Handy liefert für den Alltag brauchbare Richtwerte. Eine US-Arbeitsschutzbehörde hat Apps geprüft: Die besten lagen im Mittel innerhalb von etwa ±2 dB eines Profigeräts.",
+   "schritte": [
+    "Eine Schallpegel-App installieren – zum Beispiel die kostenlose Physik-App der RWTH Aachen oder die Schallpegel-App eines US-Arbeitsschutzinstituts (nur für ein Betriebssystem).",
+    "Hülle abnehmen, die das Mikrofon verdecken könnte.",
+    "Handy ruhig halten, Mikrofon in Richtung Geräuschquelle, nicht in der Tasche messen.",
+    "Einige Sekunden messen und den Mittelwert ablesen, nicht nur die Spitze.",
+    "Als grobe Orientierung: Über längere Zeit dauerhaft sehr laut (Arbeitsschutz beginnt bei etwa 80 dB(A) Tagesmittel) – dann Gehörschutz."
+   ],
+   "warum": "Ein Schallpegelmesser ist im Kern ein Mikrofon mit genauer Auswertung. Das Handy hat ein Mikrofon und genug Rechenleistung; was ihm fehlt, ist die Kalibrierung. Gute Apps gleichen das für bekannte Handymodelle aus, deshalb liegen sie im Alltagsbereich nah an echten Messgeräten.",
+   "kosten": {
+    "ueblich_eur": 150,
+    "kniff_eur": 0,
+    "hinweis": "Ein geeichtes Klasse-2-Gerät kostet etwa 100 bis 200 € (Momentaufnahme Nov. 2026); viele Apps sind kostenlos."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Schallpegelmessgerät Klasse 2 (wenn es amtlich sein muss)",
+     "wo": "Elektronikversand",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schallpegelmessger%C3%A4t+klasse+2"
+    }
+   ],
+   "grenzen": "Gilt nicht für jedes Handy und jede App: In der US-Prüfung von 2014 erfüllten nur wenige Apps das ±2-dB-Kriterium, und die Ergebnisse auf Geräten mit unterschiedlicher Hardware schwankten stärker. Sehr leise und sehr laute Geräusche misst das Handymikrofon schlecht. Für Streit mit Nachbarn oder vor Gericht zählt nur ein geeichtes Gerät mit korrektem Messverfahren.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "NIOSH (US-Arbeitsschutzinstitut): So how accurate are these smartphone sound measurement apps? (2014)",
+     "url": "https://www.cdc.gov/niosh/blogs/2014/sound-app.html"
+    },
+    {
+     "titel": "Sun et al.: Prüfung einer Schallpegel-App im Labor und Bergwerk (±1 dBA mit externem Mikrofon)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345572"
+    },
+    {
+     "titel": "Projektseite der kostenlosen Physik-App der RWTH Aachen",
+     "url": "https://phyphox.org/"
+    },
+    {
+     "titel": "Universität des Saarlandes: Anleitung Smartphone-Sensoren mit der Physik-App der RWTH (PDF)",
+     "url": "https://www.uni-saarland.de/fileadmin/upload/fakultaet-nt/gp-physik/Anleitungen_GP-Ia/PhyPhox.pdf"
+    },
+    {
+     "titel": "heimwerker.de: Schallpegelmessgerät-Test (Klasse 2: ±1,5–2 dB, 100–200 €)",
+     "url": "https://www.heimwerker.de/schallpegelmessgeraet-test/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Genauigkeitsangaben aus den Studien; die 80-dB(A)-Schwelle ist der bekannte untere Auslösewert des Arbeitsschutzes (aus Wissen, nicht eigens geprüft).",
+   "beste_wahl": false
+  },
+  {
+   "id": "z30",
+   "unterthema": "handy_messen",
+   "titel": "Handykamera sieht das Licht der Fernbedienung",
+   "ziel": "Prüfen, ob eine Fernbedienung kaputt ist oder nur die Batterien leer sind.",
+   "ueblicher_weg": "Neue Batterien kaufen, ausprobieren, dann eine neue Fernbedienung bestellen.",
+   "kniff": "Die vordere Kamera auf die Spitze der Fernbedienung richten und eine Taste drücken. Viele Kamerasensoren sehen das unsichtbare Infrarotlicht als weißes oder violettes Blinken.",
+   "schritte": [
+    "Kamera-App öffnen und auf die Selfie-Kamera umschalten (die hintere Kamera filtert Infrarot oft heraus).",
+    "Die Fernbedienung mit der Leuchtdiode vorne direkt auf die Kamera richten.",
+    "Eine Taste gedrückt halten und auf den Bildschirm schauen.",
+    "Blinkt es: Die Fernbedienung sendet – der Fehler liegt eher am Fernseher oder an der Sichtlinie. Blinkt nichts: Batterien wechseln und noch einmal prüfen.",
+    "Bleibt es dunkel, auch mit einer zweiten Kamera (z. B. Laptop-Webcam) testen, bevor man die Fernbedienung abschreibt."
+   ],
+   "warum": "Fernbedienungen senden Licht im nahen Infrarot, knapp jenseits dessen, was das Auge sieht. Kamerasensoren sind dafür noch empfindlich. Viele Hauptkameras haben einen Filter, der das herausnimmt, weil es Farben verfälscht – Frontkameras und Webcams haben ihn oft nicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Klappt nicht mit jedem Handy: Bei manchen Modellen filtern beide Kameras das Infrarot, dann sieht man nichts, obwohl die Fernbedienung funktioniert. Viele neue Fernbedienungen senden per Funk statt mit Licht – die blinken grundsätzlich nicht. Test: Hält man die Hand vor die Fernbedienung und der Fernseher reagiert trotzdem, ist es eine Funk-Fernbedienung.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Support eines TV-Herstellers: Fernseher reagiert nicht – IR-Test mit Kamera (bei manchen Handys wegen IR-Filter nicht möglich)",
+     "url": "https://www.philips.de/c-f/XC000014135/was-soll-ich-tun-wenn-der-fernseher-nicht-auf-die-infrarot-fernbedienung-reagiert"
+    },
+    {
+     "titel": "Support eines TV-Herstellers: IR-Signal der Fernbedienung prüfen",
+     "url": "https://www.samsung.com/de/support/problembehebung-tv-fernbedienung/samsung-fernbedienung-ir-signal-pruefen"
+    },
+    {
+     "titel": "Spektrum der Wissenschaft: Arbeitsblatt Infrarot mit dem Handy sichtbar machen (PDF)",
+     "url": "https://www.spektrum.de/sixcms/media.php/1308/Arbeitsblatt-IR-Handy.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z31",
+   "unterthema": "basteln",
+   "titel": "Vibrationsmotor aus der alten Batterie-Zahnbürste",
+   "ziel": "Einen kleinen Motor für Bastelprojekte (Bürstenroboter, Kritzelmaschine) bekommen.",
+   "ueblicher_weg": "Motoren bestellen.",
+   "kniff": "Einfache elektrische Zahnbürsten mit wechselbaren AA- oder AAA-Batterien und manche Spielzeuge enthalten einen kleinen Gleichstrommotor mit Unwucht. Bei Geräten mit herausnehmbaren Batterien lässt er sich mit etwas Geduld ausbauen.",
+   "schritte": [
+    "Nur Geräte nehmen, deren Batterien man selbst herausnehmen kann (Batteriefach mit Deckel). Batterien zuerst entnehmen.",
+    "Fotos machen, dann das Gehäuse an Schrauben oder Klipsen vorsichtig öffnen.",
+    "Den Motor herauslösen; die beiden Anschlussdrähte möglichst lang abschneiden.",
+    "Probelauf mit einer einzelnen 1,5-V-Batterie: die zwei Drähte kurz an Plus und Minus halten.",
+    "Restliches Gerät zum Wertstoffhof oder zur Elektro-Sammelstelle im Handel bringen."
+   ],
+   "warum": "Damit eine Zahnbürste vibriert, dreht ein Motor ein außermittiges Gewicht. Die Masse schleudert bei jeder Umdrehung zur Seite und bringt das Gehäuse zum Zittern. Genau diesen Effekt brauchen Bürstenroboter und Kritzelmaschinen – man spart sich also den Kauf.",
+   "kosten": {
+    "ueblich_eur": 2,
+    "kniff_eur": 0,
+    "hinweis": "Neue Mini-Vibrationsmotoren kosten etwa 1 bis 3 € pro Stück (Momentaufnahme Nov. 2026)."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Mini-Vibrationsmotor 3 V (wenn kein Altgerät da ist)",
+     "wo": "Elektronikversand",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=vibrationsmotor+3v+mini"
+    }
+   ],
+   "grenzen": "Viele Zahnbürsten haben einen fest eingebauten Akku – die nicht aufhebeln, sondern so wie sie sind zur Sammelstelle bringen. Alte Handys enthalten fast immer einen Lithium-Akku; ausbauen nur, wenn der Akku ohne Werkzeug herausnehmbar ist. Die Motoren sind winzig und schwer zu befestigen; ein neuer Motor mit Kabel ist bequemer.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur Geräte mit herausnehmbaren Einwegbatterien zerlegen. Eingebaute Akkus (besonders Lithium) nie anbohren, biegen oder aufhebeln – sie können brennen. Aufgeblähte oder beschädigte Akkus sofort zur Sammelstelle, Pole vorher abkleben.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Umweltbundesamt: Lithium-Batterien und -Akkus",
+     "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/lithium-batterien-akkus"
+    },
+    {
+     "titel": "Verbraucherzentrale: Rückgabepflicht für Batterien und Akkus",
+     "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/nach-gebrauch-zurueck-rueckgabepflicht-fuer-batterien-und-akkus-10411"
+    },
+    {
+     "titel": "Elektronik-Versand: Mini-Vibrationsmotor 3 V (Preisbeispiel)",
+     "url": "https://eu.robotshop.com/de/products/seeedstudio-mini-vibrationsmotor"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Sicherheits- und Entsorgungsregeln sind belegt; dass Batterie-Zahnbürsten einen Unwuchtmotor enthalten, ist allgemeines Technikwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z32",
+   "unterthema": "basteln",
+   "titel": "Kritzelmaschine aus Becher, Stiften und Spielzeugmotor",
+   "ziel": "Ein Bastelprojekt, das sich bewegt und dabei Muster malt – ohne Bausatz.",
+   "ueblicher_weg": "Einen Roboter-Bausatz kaufen.",
+   "kniff": "Drei Filzstifte als Beine an einen Pappbecher kleben, oben einen kleinen Motor mit einem schiefen Gewicht darauf, dazu eine AA-Batterie. Die Unwucht lässt den Becher zittern und tanzen – die Stifte zeichnen die Bewegung auf.",
+   "schritte": [
+    "Einen Pappbecher umgedreht hinstellen.",
+    "Drei Filzstifte gleichmäßig verteilt mit Klebeband außen an den Becher kleben, Spitzen nach unten, Kappen ab.",
+    "Einen kleinen 1,5-bis-3-V-Motor oben auf den Becher kleben.",
+    "Auf die Motorachse außermittig ein Gewicht setzen: ein Stück Radiergummi, Korken oder einen Klecks Knete.",
+    "Eine AA-Batterie mit Klebeband am Becher befestigen und die Motordrähte an Plus und Minus halten oder kleben.",
+    "Auf ein großes Blatt Papier stellen. Mehr Gewicht oder ein längerer Hebel ändert das Muster."
+   ],
+   "warum": "Ein Gewicht, das nicht in der Mitte der Achse sitzt, zieht bei jeder Umdrehung in eine andere Richtung. Diese wechselnden Kräfte schütteln den ganzen Becher, und weil er nur auf drei Stiftspitzen steht, rutscht er dabei hin und her. Was auf dem Papier entsteht, ist eine Aufzeichnung der Schwingung.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1,
+    "hinweis": "Becher, Stifte und Batterie sind meist da; ein Mini-Motor kostet um 1–3 €, wenn keiner aus Spielzeug übrig ist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [
+    {
+     "was": "Kleiner Gleichstrommotor 1,5–3 V",
+     "wo": "Elektronikversand",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=gleichstrommotor+3v+bastel"
+    }
+   ],
+   "grenzen": "Das Gewicht muss frei drehen können – ein schräger Becher kann es bremsen. Filzstifte trocknen ohne Kappe aus. Nicht auf dem Tisch ohne Unterlage laufen lassen, die Stifte malen über den Rand.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Exploratorium: Scribbling Machines (Kritzelmaschinen, PDF)",
+     "url": "https://annex.exploratorium.edu/pie/downloads/Scribbling_Machines.pdf"
+    },
+    {
+     "titel": "Make: Scribble Machine",
+     "url": "https://makezine.com/projects/scribble-machine/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z33",
+   "unterthema": "basteln",
+   "titel": "Bürstenroboter aus Zahnbürstenkopf",
+   "ziel": "Einen winzigen Roboter bauen, der von selbst über den Tisch krabbelt.",
+   "ueblicher_weg": "Einen Mini-Roboter-Bausatz kaufen.",
+   "kniff": "Ein abgetrennter Zahnbürstenkopf, ein kleiner Vibrationsmotor und eine 3-V-Knopfzelle reichen: Der Motor rüttelt, die schräg stehenden Borsten verwandeln das Rütteln in Vorwärtslaufen.",
+   "schritte": [
+    "Den Kopf einer alten Handzahnbürste etwa 3 cm unter den Borsten mit einer Zange oder Säge abtrennen (ein Erwachsener hilft).",
+    "Doppelseitiges Klebeband auf den Rücken des Kopfes kleben.",
+    "Den Vibrationsmotor darauf setzen – das drehende Gewicht muss frei sein und darf den Kopf nicht berühren.",
+    "Die Knopfzelle (3 V) dahinter aufkleben. Einen Motordraht fest an einen Pol der Zelle kleben.",
+    "Den zweiten Draht an den anderen Pol halten oder mit einer kleinen Büroklammer als Schalter andrücken – der Roboter läuft los.",
+    "Ausprobieren: Borsten leicht nach hinten biegen, dann läuft er gerader und schneller."
+   ],
+   "warum": "Die Borsten stehen nicht ganz senkrecht, sondern leicht schräg. Bei jedem Rüttler federn sie ein und schieben den Kopf dabei ein Stückchen in Richtung der Neigung – wie viele winzige Beine, die alle gleichzeitig einen Schritt machen. Der Vibrationsmotor ist derselbe Typ wie in alten Handys.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 3,
+    "hinweis": "Motor etwa 1–3 €, eine Knopfzelle 3 V etwa ein bis zwei Euro (Richtwert); die Zahnbürste ist alt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Mini-Vibrationsmotor 3 V mit Kabel",
+     "wo": "Elektronikversand",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=vibrationsmotor+3v+mini"
+    },
+    {
+     "was": "Knopfzelle 3 V (CR2032)",
+     "wo": "Drogerie oder Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=cr2032"
+    }
+   ],
+   "grenzen": "Der Roboter läuft nur auf glatten Flächen gut. Die Knopfzelle hält bei Dauerlauf nicht lange; zwischendurch den Kontakt lösen. Ohne Schalter lässt man den Draht leicht hängen – dann läuft der Motor, bis die Zelle leer ist.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Knopfzellen sind für kleine Kinder lebensgefährlich: Bleibt eine verschluckte Zelle in der Speiseröhre stecken, kann sie schon nach etwa zwei Stunden schwere Verätzungen verursachen. Zellen und fertige Roboter außer Reichweite von Kleinkindern aufbewahren, die Zelle fest verkleben. Bei Verdacht auf Verschlucken sofort in eine Kinderklinik oder Notaufnahme – nicht auf Beschwerden warten.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Bristlebot",
+     "url": "https://en.wikipedia.org/wiki/Bristlebot"
+    },
+    {
+     "titel": "MINT-Arbeitsblatt eines Chemiekonzerns: Rasender Roboter (Bürstenroboter, PDF)",
+     "url": "https://www.basf.com/global/de/documents/about-us/Sites/Schwarzheide/engagement/forschen-und-experimentieren/BASF%20MINT%20Arbeitsbl%C3%A4tter%20RasenderRoborter%20D.pdf.assetdownload.pdf"
+    },
+    {
+     "titel": "BfR: Gefährliche Verätzungen im Hals – Fragen und Antworten zu Knopfzellen",
+     "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/"
+    },
+    {
+     "titel": "Apotheken Umschau: Knopfzelle, Magnet oder Gelperle verschluckt – ein Notfall",
+     "url": "https://apotheken-umschau.de/therapie/erste-hilfe/bei-kindern/bei-verschluckten-magneten-zum-arzt-917751.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "z34",
+   "unterthema": "basteln",
+   "titel": "Büroklammer als Achse, Strohhalm als Lager",
+   "ziel": "Ein Windrad, einen Propeller oder kleine Räder drehbar lagern, ohne Bastelteile zu kaufen.",
+   "ueblicher_weg": "Achsen und Lager aus dem Modellbaubedarf bestellen.",
+   "kniff": "Eine gerade gebogene Büroklammer ist eine glatte, steife Achse. Ein Stück Trinkhalm darüber ist die Lagerbuchse: Achse durch den Halm, Halm am Gestell festkleben, Propeller oder Rad auf die Achse – fertig ist ein leicht drehendes Lager.",
+   "schritte": [
+    "Eine große Büroklammer möglichst gerade biegen.",
+    "Ein Stück Trinkhalm (2–3 cm) als Lager auf das Gestell kleben, zum Beispiel auf eine PET-Flasche oder einen Holzrest.",
+    "Den Draht durch den Halm schieben.",
+    "Den Propeller (aus Pappe oder aus dem Boden einer PET-Flasche geschnitten) mittig durchstechen und auf das eine Drahtende stecken, mit einem Tropfen Kleber sichern.",
+    "Das andere Drahtende zu einer kleinen Öse biegen, damit die Achse nicht herausrutscht."
+   ],
+   "warum": "Ein Lager braucht zwei Dinge: eine glatte, gerade Achse und eine Hülse, in der sie mit wenig Reibung drehen kann. Stahldraht ist glatt und biegt sich kaum, der Kunststoff des Halms ist ebenfalls glatt und gibt nur eine kleine Berührungsfläche. Zusammen reibt fast nichts.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Für schnelle Motoren oder Lasten taugt das nicht: Der Halm verschleißt, der Draht verbiegt sich. Papierhalme quellen und reiben. Die Drahtenden sind spitz – umbiegen oder mit Klebeband abdecken.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Verbreitete Bastelpraxis; keine eigene Quelle geprüft.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z35",
+   "unterthema": "basteln",
+   "titel": "Handyhalter aus einem Holzrest",
+   "ziel": "Einen stabilen Handyständer für Küche oder Schreibtisch – auch für schwere, große Handys.",
+   "ueblicher_weg": "Einen Ständer kaufen.",
+   "kniff": "In ein kurzes Stück Kantholz oder Brettrest einen schrägen Sägeschnitt setzen, der etwas breiter ist als Handy plus Hülle. Das Handy steht im Schlitz wie in einem Notenständer.",
+   "schritte": [
+    "Ein Holzstück von etwa 8 bis 12 cm Länge und mindestens 3 cm Höhe suchen.",
+    "Werkstück fest einspannen (Schraubzwinge oder Schraubstock).",
+    "Etwa ein Drittel von der Vorderkante entfernt einen Schnitt leicht schräg nach hinten setzen, etwa 1,5 cm tief.",
+    "Ist ein Schnitt zu schmal für die Hülle, einen zweiten Schnitt direkt daneben setzen und den Steg dazwischen herausbrechen.",
+    "Kanten schleifen, nach Wunsch ölen. Ein Stück Filz unten verhindert Kratzer und Rutschen."
+   ],
+   "warum": "Ein Ständer hält, wenn der Schwerpunkt des Handys über der Grundfläche bleibt. Ein Holzklotz ist schwer und breit, der schräge Schlitz stützt das Handy unten und hinten zugleich. Die Breite eines Sägeblatts liegt dabei schon nahe an der Dicke eines Handys.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Japansäge oder Feinsäge",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=feins%C3%A4ge+japans%C3%A4ge"
+    }
+   ],
+   "grenzen": "Ist die Säge zu dünn für Handy mit Hülle, braucht man zwei Schnitte. Zu flacher Winkel: Das Handy kippt nach hinten. Für Ladekabel unten eine Kerbe oder ein Loch vorsehen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Beim Sägen das Holz immer einspannen und die freie Hand aus der Sägelinie nehmen. Kinder sägen nur mit einem Erwachsenen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Eigene Bastelanleitung; Maße sind Richtwerte.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z36",
+   "unterthema": "basteln",
+   "titel": "3D-Druck ohne eigenen Drucker: die Stadtbibliothek",
+   "ziel": "Eine passgenaue Halterung, einen Ersatzknopf oder einen Kabelclip drucken, ohne einen 3D-Drucker zu kaufen.",
+   "ueblicher_weg": "Einen eigenen 3D-Drucker kaufen oder einen Druckdienst bezahlen.",
+   "kniff": "Viele Stadtbibliotheken haben einen Makerspace mit 3D-Drucker, den man nach einer kostenlosen Einführung nutzen kann. Fertige Vorlagen für Halter, Clips und Ersatzteile gibt es zu Hunderttausenden auf Vorlagen-Plattformen im Netz.",
+   "schritte": [
+    "Auf der Webseite der eigenen Stadtbibliothek nach „Makerspace“ oder „3D-Drucker“ suchen.",
+    "Einführungskurs buchen (oft kostenlos, Altersgrenze und Bibliotheksausweis beachten).",
+    "Eine passende Vorlage als STL- oder OBJ-Datei herunterladen und die Lizenz prüfen.",
+    "Wichtige Maße vorher nachmessen und die Vorlage bei Bedarf in der Software skalieren.",
+    "Termin buchen und drucken."
+   ],
+   "warum": "3D-Drucker sind teuer in Anschaffung, Platz und Einarbeitung, aber für Einzelteile ist die Maschine meist nur ein paar Stunden im Monat beschäftigt. Bibliotheken teilen das Gerät – wie früher den Kopierer. Die Vorlagen sind gezeichnete Bauteile, die andere schon getestet haben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "In Köln ist die Nutzung kostenlos, in Berlin-Reinickendorf ebenfalls nach Einweisung; Regeln und Materialkosten unterscheiden sich je Bibliothek."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jede Bibliothek hat einen Drucker, und manche drucken nur unter Aufsicht oder nur kleine Teile. Gedruckter Kunststoff (oft PLA) wird schon bei etwa 50 bis 60 °C weich – nicht für Teile im heißen Auto oder an Heizungen. Nichts Sicherheitsrelevantes drucken (Kindersitz, Kletterzeug, Halter für Schweres über dem Kopf). Bei den Vorlagen gilt die Lizenz: Manche erlauben keine kommerzielle Nutzung.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stadtbibliothek Köln: 3D-Drucker und 3D-Scanner (kostenlos nach Einführung, ab 16)",
+     "url": "https://www.stadt-koeln.de/leben-in-koeln/stadtbibliothek/mint/3-d-drucker-und-3-d-scanner"
+    },
+    {
+     "titel": "Stadtbibliothek Reinickendorf (Berlin): 3D-Druck nach Einweisung",
+     "url": "https://www.berlin.de/stadtbibliothek-reinickendorf/aktuelles/veranstaltungen/artikel.1259630.php"
+    },
+    {
+     "titel": "Wikipedia: Polylactide (wird bei etwa 50–60 °C weich)",
+     "url": "https://de.wikipedia.org/wiki/Polylactide"
+    },
+    {
+     "titel": "Creative Commons: Die Lizenzen im Überblick",
+     "url": "https://creativecommons.org/licenses/?lang=de"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zwei Bibliotheken als Beispiele geprüft; ein Überblick für ganz Deutschland fehlt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "z37",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Netzkabel mit Isolierband flicken",
+   "ziel": "Ein beschädigtes Kabel einer Lampe, eines Föhns oder einer Verlängerung weiter benutzen.",
+   "ueblicher_weg": "Die Stelle mit Isolier- oder Klebeband umwickeln.",
+   "kniff": "Finger weg: Ein angeschmortes, eingerissenes oder aufgescheuertes Netzkabel wird durch Klebeband nicht sicher. Alternative: sofort ausstecken und das Kabel oder das Gerät von einer Elektrofachkraft tauschen lassen – bei billigen Geräten ist ein neues Gerät oft die günstigere Lösung.",
+   "schritte": [],
+   "warum": "An Netzkabeln liegen 230 Volt. Ist die Isolierung beschädigt oder ein Leiter angebrochen, kann man einen Stromschlag bekommen, und an der Bruchstelle können Lichtbögen entstehen, die heiß genug für einen Kabelbrand sind. Band rutscht, wird mit der Zeit porös und schützt nicht gegen Knicken. Fachratgeber nennen das Flicken beweglicher Leitungen keine fachgerechte Reparatur.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Kleine, rein oberflächliche Kratzer im äußeren Mantel ohne freiliegende Adern sind etwas anderes – im Zweifel trotzdem prüfen lassen. Handy-Ladekabel mit Kleinspannung sind weniger gefährlich, gehören bei Schäden aber ebenfalls ersetzt.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Beschädigte Netzkabel sofort ausstecken und nicht mehr benutzen. Arbeiten an Netzspannung nur durch eine Elektrofachkraft.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "sanier.de: Kabelbruch – was tun? (Isolierband reicht nicht)",
+     "url": "https://www.sanier.de/elektroinstallation/kabelbruch-was-tun"
+    },
+    {
+     "titel": "sanier.de: Kabel richtig isolieren",
+     "url": "https://www.sanier.de/elektroinstallation/kabel-richtig-isolieren"
+    },
+    {
+     "titel": "Aktion Das sichere Haus: Strom und Kinder (Flyer, PDF)",
+     "url": "https://das-sichere-haus.de/fileadmin/user_data/Broschueren/Haushalt/aktion-dsh-flyer-strom-2016.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z38",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Sicherung mit Alufolie oder Draht überbrücken",
+   "ziel": "Strom wieder haben, wenn eine alte Schraubsicherung durchgebrannt ist und kein Ersatz da ist.",
+   "ueblicher_weg": "Den Sicherungseinsatz mit Alufolie oder Draht „flicken“ – ein alter, lebensgefährlicher Trick.",
+   "kniff": "Finger weg: Eine überbrückte Sicherung schützt nichts mehr – das ist verboten und kann einen Wohnungsbrand auslösen. Alternative: passende Ersatzsicherung mit gleichem Nennstrom einsetzen (eine Packung im Sicherungskasten bereitlegen) oder beim Sicherungsautomaten nur den Hebel wieder einschalten; fliegt sie erneut, eine Elektrofachkraft rufen.",
+   "schritte": [],
+   "warum": "Die Sicherung ist absichtlich die schwächste Stelle im Stromkreis: Wird zu viel Strom gezogen oder gibt es einen Kurzschluss, brennt sie durch, bevor die Leitungen in der Wand heiß werden. Folie oder Draht halten viel mehr aus – dann wird stattdessen die Leitung in der Wand zur Sicherung und kann verschmoren. Fachinformationen nennen solche Stellen ausdrücklich als erhebliche Brandgefahr.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Ersatz-Schraubsicherungen im passenden Nennstrom",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=schraubsicherung"
+    }
+   ],
+   "grenzen": "Brennt dieselbe Sicherung immer wieder durch, ist im Stromkreis etwas defekt oder überlastet – das findet nur eine Fachkraft. Niemals eine stärkere Sicherung einsetzen als vorgesehen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nie überbrücken, nie eine stärkere Sicherung nehmen. Bei wiederholtem Auslösen eine Elektrofachkraft holen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "SBZ Monteur: Sicherungen flicken mit Draht oder Alufolie ist verboten (PDF)",
+     "url": "https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_163150.pdf"
+    },
+    {
+     "titel": "Electrosuisse: Gefährliche Elektroinstallationen im Altbau – Merkblatt (PDF)",
+     "url": "https://www.schibli.com/wp-content/uploads/2021/01/Electrosuisse_Gefaehrliche-Elektroinstallationen-im-Altbau_Merkblatt-fuer-Hauseigentuemer.pdf"
+    },
+    {
+     "titel": "Aktion Das sichere Haus: Strom und Kinder (Flyer, PDF)",
+     "url": "https://das-sichere-haus.de/fileadmin/user_data/Broschueren/Haushalt/aktion-dsh-flyer-strom-2016.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "z39",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Netzgeräte und Akkus ausschlachten",
+   "ziel": "Bauteile für Bastelprojekte aus alten Geräten holen.",
+   "ueblicher_weg": "Mikrowelle, Netzteil, alten Röhrenfernseher oder Akkus aus Handy, Laptop und E-Zigarette zerlegen – wie in vielen Videos gezeigt.",
+   "kniff": "Finger weg von allem, was am Netz hing oder einen eingebauten Lithium-Akku hat. Alternative: Teile nur aus Geräten mit wechselbaren Einwegbatterien nehmen (Spielzeug, Batterie-Zahnbürste) oder Kleinteile wie Motoren und Batteriehalter für wenige Euro neu kaufen. Alte Netzgeräte und Akkus gehören unzerlegt zur Sammelstelle.",
+   "schritte": [],
+   "warum": "In Mikrowellen sitzen ein Hochspannungstransformator und ein Kondensator, der auch ausgesteckt noch eine tödliche Ladung halten kann. Netzteile und alte Fernseher speichern ebenfalls gefährliche Spannungen. Lithium-Akkus können bei Beschädigung, Biegen oder Kurzschluss heiß werden, Gase abgeben und brennen – oft mit Verzögerung. Für Bastelprojekte reichen 1,5 bis 4,5 Volt aus Einwegbatterien, und daran kann man sich nicht verletzen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Batteriehalter für AA-Batterien mit Kabel",
+     "wo": "Elektronikversand",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=batteriehalter+aa+kabel"
+    }
+   ],
+   "grenzen": "Wer ernsthaft Elektronik lernen will, fängt mit Batterie-Bausätzen an und lässt sich in einem Makerspace oder Repair-Café zeigen, was sicher ist. Für Geräte mit eingebautem Akku gilt: Akku nur entnehmen, wenn das mit einfachen Handgriffen möglich ist, sonst das ganze Gerät abgeben.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Keine Netzgeräte öffnen, keine eingebauten Akkus aufhebeln. Aufgeblähte, heiße oder beschädigte Akkus auf eine nicht brennbare Unterlage legen, Pole abkleben und schnell zur Sammelstelle bringen; bei Rauch oder Feuer Abstand halten und die 112 rufen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hausjournal: Die Mikrowelle funktioniert nicht mehr (Kondensator hält Spannung auch ausgesteckt)",
+     "url": "https://www.hausjournal.net/mikrowelle-reparieren"
+    },
+    {
+     "titel": "Umweltbundesamt: Lithium-Batterien und -Akkus",
+     "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/lithium-batterien-akkus"
+    },
+    {
+     "titel": "Verbraucherzentrale: Rückgabepflicht für Batterien und Akkus",
+     "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/nach-gebrauch-zurueck-rueckgabepflicht-fuer-batterien-und-akkus-10411"
+    },
+    {
+     "titel": "Stiftung Gemeinsames Rücknahmesystem: Factsheet Lithiumbatterien und Akkus (PDF)",
+     "url": "https://www.batterie-zurueck.de/assets/Mediathek/Factsheet/231024_Factsheet_Lithiumbatterien-und-Akkus.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Restladung im Mikrowellen-Kondensator und Akku-Regeln sind belegt; der Hinweis zu Netzteilen und Röhrenfernsehern ist allgemeines Elektrowissen.",
+   "beste_wahl": false
+  }
+ ],
+ "formfaktor_finder": [
+  {
+   "id": "f01",
+   "ich_brauche": "einen SIM-Auswurfstift",
+   "nimm": "eine aufgebogene Büroklammer",
+   "weil": "Der Draht hat fast die Dicke des Original-Stifts.",
+   "kniff": "z01",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f02",
+   "ich_brauche": "einen Reset-Knopf in einem winzigen Loch drücken",
+   "nimm": "eine aufgebogene Büroklammer oder einen Zahnstocher",
+   "weil": "Dünn, steif und lang genug, um durch das Loch zu reichen.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f03",
+   "ich_brauche": "einen Zipper-Griff",
+   "nimm": "eine Büroklammer, einen Schlüsselring oder eine Schnur",
+   "weil": "Alles, was durch die Öse passt und Zug aushält, ist ein Hebel zum Ziehen.",
+   "kniff": "z06",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f04",
+   "ich_brauche": "einen Kabelbinder wieder öffnen",
+   "nimm": "eine Nadel oder einen Uhrmacher-Schraubendreher",
+   "weil": "Damit hebt man die Sperrzunge aus der Zahnung.",
+   "kniff": "z05",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f05",
+   "ich_brauche": "eine Achse für ein Windrad",
+   "nimm": "eine gerade gebogene Büroklammer",
+   "weil": "Glatter, steifer Stahldraht.",
+   "kniff": "z34",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f06",
+   "ich_brauche": "ein Lager für die Achse",
+   "nimm": "ein Stück Trinkhalm",
+   "weil": "Glatte Kunststoffhülse mit kleiner Berührungsfläche.",
+   "kniff": "z34",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f07",
+   "ich_brauche": "einen Kabelhalter am Schreibtisch",
+   "nimm": "eine Foldback-Klammer an der Tischkante",
+   "weil": "Klemme plus Öse, die enger ist als der Stecker.",
+   "kniff": "z03",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f08",
+   "ich_brauche": "eine Hilfe, um einen Nagel zu halten",
+   "nimm": "eine Holz-Wäscheklammer",
+   "weil": "Eine Federzange, die die Finger verlängert.",
+   "kniff": "z04",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f09",
+   "ich_brauche": "einen Tütenclip",
+   "nimm": "eine Wäscheklammer oder Foldback-Klammer",
+   "weil": "Federkraft drückt die Tüte flach zusammen.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f10",
+   "ich_brauche": "einen Handyständer für zwischendurch",
+   "nimm": "eine große Büroklammer",
+   "weil": "Zwei Schlaufen ergeben Stütze und Auflage.",
+   "kniff": "z02",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f11",
+   "ich_brauche": "einen stabilen Handyständer",
+   "nimm": "einen Holzrest mit schrägem Sägeschnitt",
+   "weil": "Schwerer Klotz, Schlitz stützt unten und hinten.",
+   "kniff": "z35",
+   "gefahr": "vorsicht",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f12",
+   "ich_brauche": "einen Kabelsortierer für die Schublade",
+   "nimm": "leere Klopapierrollen in einem Schuhkarton",
+   "weil": "Jede Rolle ist ein Fach, das ein aufgewickeltes Kabel zusammenhält.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f13",
+   "ich_brauche": "einen Ordner für Ketten auf Reisen",
+   "nimm": "einen Trinkhalm",
+   "weil": "Im engen Rohr kann die Kette keine Schlaufen bilden.",
+   "kniff": "z11",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f14",
+   "ich_brauche": "einen Tubenquetscher",
+   "nimm": "eine Foldback-Klammer am Tubenende",
+   "weil": "Die Klemme drückt die leere Tube flach und hält sie so.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f15",
+   "ich_brauche": "einen Tortendraht",
+   "nimm": "Zahnseide ohne Aroma",
+   "weil": "Dünner, reißfester Faden, der teilt statt drückt.",
+   "kniff": "z08",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f16",
+   "ich_brauche": "einen Käseschneider für Weichkäse",
+   "nimm": "Zahnseide oder einen Nähfaden",
+   "weil": "Ein Faden quetscht weiche Masse nicht zur Seite.",
+   "kniff": "z08",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f17",
+   "ich_brauche": "einen Eierschneider-Ersatz",
+   "nimm": "einen straff gespannten Faden",
+   "weil": "Dasselbe Prinzip wie die Drähte im Eierschneider.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f18",
+   "ich_brauche": "einen Trichter",
+   "nimm": "den oberen Teil einer PET-Flasche",
+   "weil": "Die Schulter ist ein Kegel, der Hals ein glattes Auslaufrohr.",
+   "kniff": "z09",
+   "gefahr": "vorsicht",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f19",
+   "ich_brauche": "eine Gießhilfe für den Urlaub",
+   "nimm": "eine PET-Flasche mit Löchern im Deckel",
+   "weil": "Wasser fließt erst nach, wenn die Erde trocknet und Luft hineinlässt.",
+   "kniff": "z10",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f20",
+   "ich_brauche": "eine Pipette",
+   "nimm": "einen Trinkhalm, oben mit dem Finger zugehalten",
+   "weil": "Der Luftdruck hält die Flüssigkeit im Halm, bis man loslässt.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f21",
+   "ich_brauche": "einen Schallverstärker fürs Handy",
+   "nimm": "eine Klopapierrolle mit Schlitz",
+   "weil": "Das Rohr bündelt den Schall nach vorne.",
+   "kniff": "z12",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f22",
+   "ich_brauche": "einen größeren Schalltrichter",
+   "nimm": "zwei Pappbecher an den Rollenenden",
+   "weil": "Trichter koppeln Schall besser an die Luft.",
+   "kniff": "z12",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f23",
+   "ich_brauche": "ein Trockenmittel für die Werkzeugkiste",
+   "nimm": "gesammelte Silica-Tütchen",
+   "weil": "Kieselgel bindet Wasserdampf an seiner riesigen inneren Oberfläche.",
+   "kniff": "z14",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f24",
+   "ich_brauche": "eine Schuhtrocknung über Nacht",
+   "nimm": "zusammengeknülltes Zeitungspapier",
+   "weil": "Papier saugt Feuchte auf und wird bei Bedarf gewechselt.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f25",
+   "ich_brauche": "Trocknerbälle für Daunen",
+   "nimm": "zwei bis drei saubere Tennisbälle",
+   "weil": "Sie klopfen die nassen Daunenklumpen auseinander.",
+   "kniff": "z13",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f26",
+   "ich_brauche": "ein Schmiermittel für Reißverschlüsse",
+   "nimm": "eine weiche Bleistiftmine",
+   "weil": "Graphitschichten gleiten aufeinander ab.",
+   "kniff": "z23",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f27",
+   "ich_brauche": "ein Gleitmittel für Holzschubladen",
+   "nimm": "einen Kerzenstummel",
+   "weil": "Wachs bildet eine glatte, trockene Schicht.",
+   "kniff": "z23",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f28",
+   "ich_brauche": "mehr Griff auf einer rundgedrehten Schraube",
+   "nimm": "ein breites Gummiband",
+   "weil": "Gummi füllt die Lücken und erhöht die Reibung.",
+   "kniff": "z07",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f29",
+   "ich_brauche": "einen rutschfesten Griff für ein festes Schraubglas",
+   "nimm": "ein Gummiband um den Deckel oder einen Gummihandschuh",
+   "weil": "Gummi vergrößert die Reibung zwischen Hand und glattem Deckel.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f30",
+   "ich_brauche": "einen Knickschutz am Ladekabel",
+   "nimm": "die Feder aus einem Kugelschreiber",
+   "weil": "Sie verteilt die Biegung auf ein längeres Stück.",
+   "kniff": "z24",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f31",
+   "ich_brauche": "Füllmaterial für ein ausgeleiertes Schraubloch",
+   "nimm": "Zahnstocher und Holzleim",
+   "weil": "Bringt neue Holzfasern in das Loch.",
+   "kniff": "z20",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f32",
+   "ich_brauche": "einen Silberreiniger",
+   "nimm": "Alufolie, Salz und Natron in heißem Wasser",
+   "weil": "Aluminium wandelt das Silbersulfid chemisch zurück.",
+   "kniff": "z15",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f33",
+   "ich_brauche": "einen Batteriekontakt-Reiniger",
+   "nimm": "Essig oder Zitronensaft auf einem Wattestäbchen",
+   "weil": "Die Säure neutralisiert die Lauge aus Alkalibatterien.",
+   "kniff": "z25",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f34",
+   "ich_brauche": "einen Holz-Retuschierstift für dunkles Holz",
+   "nimm": "eine Walnusshälfte",
+   "weil": "Öl und Farbstoffe der Nuss dunkeln helle Kratzer ab.",
+   "kniff": "z22",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f35",
+   "ich_brauche": "einen Dellen-Entferner für Massivholz",
+   "nimm": "ein feuchtes Tuch und das Bügeleisen",
+   "weil": "Dampf lässt die gequetschten Holzfasern wieder quellen.",
+   "kniff": "z21",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f36",
+   "ich_brauche": "einen Sortierkasten für Schrauben",
+   "nimm": "einen Eierkarton",
+   "weil": "Jede Mulde ist ein Arbeitsschritt.",
+   "kniff": "z26",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f37",
+   "ich_brauche": "ein Reparaturprotokoll",
+   "nimm": "Handyfotos vor jedem Schritt",
+   "weil": "Ein kostenloses Bildgedächtnis für den Zusammenbau.",
+   "kniff": "z26",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f38",
+   "ich_brauche": "eine Wasserwaage",
+   "nimm": "die Mess-App im Handy",
+   "weil": "Der Beschleunigungssensor misst die Richtung der Schwerkraft.",
+   "kniff": "z27",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f39",
+   "ich_brauche": "ein Maßband für eine grobe Messung",
+   "nimm": "das Kamera-Maßband im Handy",
+   "weil": "Die Kamera schätzt Abstände aus Bild und Bewegung.",
+   "kniff": "z27",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f40",
+   "ich_brauche": "eine Lupe für ein Typenschild hinter dem Gerät",
+   "nimm": "Handyfoto mit Taschenlampe, dann hineinzoomen",
+   "weil": "Das Foto hat mehr Bildpunkte, als der Bildschirm zeigt.",
+   "kniff": "z28",
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f41",
+   "ich_brauche": "ein Schallpegelmessgerät für eine Alltagsschätzung",
+   "nimm": "eine gute Schallpegel-App",
+   "weil": "Die besten Apps lagen in einer Prüfung im Mittel bei etwa ±2 dB.",
+   "kniff": "z29",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f42",
+   "ich_brauche": "einen Infrarot-Tester für die Fernbedienung",
+   "nimm": "die Selfie-Kamera des Handys",
+   "weil": "Viele Kamerasensoren sehen nahes Infrarot.",
+   "kniff": "z30",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f43",
+   "ich_brauche": "eine Stoppuhr oder einen Taktgeber",
+   "nimm": "die Uhr-App des Handys",
+   "weil": "Sie zeigt Sekunden und Rundenzeiten und hat einen Wecker mit Ton.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f44",
+   "ich_brauche": "einen Vibrationsmotor",
+   "nimm": "den Motor einer alten Batterie-Zahnbürste",
+   "weil": "Er dreht schon ein Unwuchtgewicht.",
+   "kniff": "z31",
+   "gefahr": "vorsicht",
+   "beleg": "aus_wissen"
+  },
+  {
+   "id": "f45",
+   "ich_brauche": "einen kleinen Roboter",
+   "nimm": "Zahnbürstenkopf, Vibrationsmotor und Knopfzelle",
+   "weil": "Schräge Borsten machen aus Rütteln Vorwärtslaufen.",
+   "kniff": "z33",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f46",
+   "ich_brauche": "eine Zeichenmaschine",
+   "nimm": "Pappbecher, drei Filzstifte und einen Spielzeugmotor",
+   "weil": "Die Unwucht schüttelt den Becher, die Stifte zeichnen mit.",
+   "kniff": "z32",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f47",
+   "ich_brauche": "einen Batterie-Schalter für Bastelprojekte",
+   "nimm": "eine Büroklammer, die auf den Pol gedrückt wird",
+   "weil": "Metall schließt den Stromkreis, Wegklappen öffnet ihn.",
+   "kniff": "z33",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f48",
+   "ich_brauche": "eine Halterung, die es nicht zu kaufen gibt",
+   "nimm": "eine 3D-Druck-Vorlage und den Drucker der Stadtbibliothek",
+   "weil": "Andere haben das Teil schon gezeichnet und getestet.",
+   "kniff": "z36",
+   "gefahr": "keine",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f49",
+   "ich_brauche": "einen Adapter von AAA auf AA",
+   "nimm": "eine Adapterhülse statt Alufolie",
+   "weil": "Die Hülse leitet nur über die vorgesehenen Kontakte.",
+   "kniff": "z19",
+   "gefahr": "vorsicht",
+   "beleg": "geprüft"
+  },
+  {
+   "id": "f50",
+   "ich_brauche": "Bodenschutz unter Stuhlbeinen",
+   "nimm": "aufgeschlitzte Tennisbälle",
+   "weil": "Der weiche Filz gleitet leise und schont den Boden.",
+   "kniff": null,
+   "gefahr": "keine",
+   "beleg": "aus_wissen"
+  }
+ ]
+}

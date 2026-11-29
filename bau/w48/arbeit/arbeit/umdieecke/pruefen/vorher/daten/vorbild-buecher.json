@@ -1,0 +1,491 @@
+{
+ "stand": "2026-11-29",
+ "auftrag": "Xander sucht eine illustrierte Ratgeber-Reihe aus seiner Kindheit: viele Bände, Anleitungen fürs praktische Leben (bauen, Erste Hilfe, von A nach B kommen), Figuren vereinfacht wie Vektor- oder Comicgrafik, Gefühl wie das Schlaue Buch vom Fähnlein Fieselschweif, Titel vielleicht mit „1000 Tricks“, „Wie geht das?“ oder „Was ist das?“. Neue Merkmale aus Runde 2: glatte, symbolische Vektormenschen (keine Comicfiguren); viele Bände zu verschiedenen Themen; vermutlich ein Best-of-Sammelband; Notfälle, Überleben, Tricks (MacGyver-artig); sehr farbige Cover, z. B. Orange; weich wie ein Magazin, aber dicker; länglich oder quadratisch; Kiosk oder Bahnhofsbuchhandel.",
+ "grundlage": [
+  "daten/buecher-kiosk.json",
+  "daten/buecher-piktogramm.json",
+  "daten/buecher-wissensreihen.json",
+  "daten/buecher-runde2.json"
+ ],
+ "hinweis_intern": "Das Feld passt_zu_xander (Passung in Prozent je Merkmal) ist nur für die Hauptsitzung gedacht und wird NICHT in App-Daten übernommen.",
+ "ergebnis_kurz": "Wahrscheinlichste Reihe ist die Worst-Case-Reihe, deutsch als „Survival-Buch“ bei Ullstein (2000, 2001) und List (2008); der Best-of-Band „The Complete Worst-Case Scenario Survival Handbook“ (2007) erschien nur englisch und gebunden. Ein oranges Cover und der Verkauf am Kiosk sind weiterhin nicht belegt. Die Reihe mit Tick, Trick und Track ist ausgeschlossen.",
+ "top": [
+  {
+   "rang": 1,
+   "reihe": "Worst-Case-Reihe von Joshua Piven und David Borgenicht, auf Deutsch als „Survival-Buch“-Reihe",
+   "verlag": "Deutsch: Ullstein Taschenbuch, München (Grundband Nr. 36256), Folgebände bei Ullstein und List; später Gräfe und Unzer (2018) und arsEdition (2020). Original: Chronicle Books, San Francisco",
+   "jahre": "Deutsch: Grundband 2000 (181 S.), „Das Travel Survival Buch“ 2001 (197 S.), „Das Christmas-Survival-Buch“ 2008. Original: ab 1999 mit vielen Themenbänden, Sammelband 2007",
+   "baende_isbn": [
+    "Das Survival-Buch: Überleben in Extremsituationen (Ullstein TB 2000): 978-3-548-36256-4",
+    "Das Survival-Buch, spätere Ausgabe (Ullstein, Jahr nicht belegt): 978-3-548-37401-7",
+    "Das Travel Survival Buch (Ullstein TB 2001): 978-3-548-36310-3",
+    "Das Christmas-Survival-Buch (List TB 2008): 978-3-548-60871-6",
+    "Der Alleskönner (Gräfe und Unzer 2018, 508 S., gebunden): 978-3-8338-6403-2",
+    "Das Worst-Case-Szenario-Survival-Handbuch (arsEdition 2020, 272 S.): 978-3-8458-3334-7",
+    "Original: The Worst-Case Scenario Survival Handbook (Chronicle 1999, 176 S.): 978-0-8118-2555-9"
+   ],
+   "best_of_band": {
+    "titel": "The Complete Worst-Case Scenario Survival Handbook",
+    "angaben": "Chronicle Books, Okt./Nov. 2007, über 100 der beliebtesten Szenarien aus elf Bänden, 512 S., gebunden mit CD-ROM, etwa 18,5 × 15 cm, ISBN 978-0-8118-6136-6",
+    "sprache": "nur englisch belegt",
+    "deutsch": "Ein deutscher Sammelband bis 2010 ist nicht belegt. „Der Alleskönner“ (GU 2018) ist vielleicht einer, aber gebunden und zu spät.",
+    "beleg": "Bestand per Wikipedia heute bestätigt (Liste nennt „The Complete …“ und „The Complete …: Man Skills“); Seitenzahl, Bindung und Inhalt aus Händlerangaben der Vorrunde."
+   },
+   "merkmal_pruefung": {
+    "cover_orange": "Nicht belegt. Das Original von 1999 ist gelb mit schwarz-roter Schrift und einem Warnschild mit fliehender Figur (Beschreibung eines Museumsshops). Die Farben der deutschen Ullstein-Cover und der Folgebände sind nicht gesehen.",
+    "weiche_bindung": "Ja für Original und die deutschen Ullstein- und List-Bände (Taschenbuch). Nein für den Sammelband 2007 und „Der Alleskönner“ 2018 (gebunden).",
+    "format": "Handlich und hochkant, Original etwa 18 cm hoch (Bibliothekskatalog). Fast quadratisch und groß ist nur „The Ultimate …“ von 2012 (etwa 26 × 21 cm).",
+    "best_of_band": "Ja, aber nur englisch und gebunden (2007).",
+    "kiosk": "Nicht belegt. Dass Ullstein-Taschenbücher im Bahnhofsbuchhandel lagen, ist eine Vermutung."
+   },
+   "warum_das_es_sein_koennte": "Trifft die glatten, gesichtslosen Figuren am besten, die jeden Notfall in nummerierten Schritten zeigen wie die Sicherheitskarte im Flugzeug. Viele Themenbände, ein Sammelband mit dem Besten aus elf Bänden, weich gebundene Taschenbücher in der richtigen Zeit.",
+   "was_nicht_passt": "Auf Deutsch nur drei Bände bis 2008 belegt. Der Sammelband ist englisch und gebunden. Ein oranges Cover und der Verkauf am Kiosk sind nicht belegt.",
+   "coverseite_link": "https://www.abebooks.co.uk/9783548362564/Survival-Buch-%C3%9Cberleben-Extremsituationen-Piven-Joshua-3548362567/plp",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Survival-Buch+Piven"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Survival-Buch+Piven"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-survival-buch-piven/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Survival-Buch+Piven"
+    },
+    {
+     "seite": "ZVAB (ISBN Grundband)",
+     "url": "https://www.zvab.com/servlet/SearchResults?isbn=9783548362564"
+    },
+    {
+     "seite": "booklooker (Travel Survival Buch)",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Travel+Survival+Buch"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "AbeBooks: Das Survival-Buch, Ullstein 2000, ISBN 3548362567",
+     "url": "https://www.abebooks.co.uk/9783548362564/Survival-Buch-%C3%9Cberleben-Extremsituationen-Piven-Joshua-3548362567/plp"
+    },
+    {
+     "titel": "ZVAB: ISBN 9783548362564",
+     "url": "https://www.zvab.com/servlet/SearchResults?isbn=9783548362564&cm_sp=mbc-_-ISBN-_-all"
+    },
+    {
+     "titel": "Deutsche Digitale Bibliothek: Ullstein 36256, 2000, 181 S.",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6XFNVJT4YLMZXVQKXN4GTHTE35KDWRK4"
+    },
+    {
+     "titel": "Goodreads: Ausgaben, darunter Das Travel Survival Buch (Ullstein TB 2001, 197 S.)",
+     "url": "https://www.goodreads.com/work/editions/540400-the-worst-case-scenario-survival-handbook?page=1"
+    },
+    {
+     "titel": "LovelyBooks: Das Travel Survival Buch",
+     "url": "https://www.lovelybooks.de/autor/Joshua-Piven/Das-Travel-Survival-Buch-144754880-w/"
+    },
+    {
+     "titel": "LovelyBooks: Das Christmas-Survival-Buch",
+     "url": "https://www.lovelybooks.de/autor/Joshua-Piven/Das-Christmas-Survival-Buch-143757690-w/"
+    },
+    {
+     "titel": "LovelyBooks: Autorenseite David Borgenicht (deutsche Titel)",
+     "url": "https://www.lovelybooks.de/autor/David-Borgenicht/"
+    },
+    {
+     "titel": "eBay-Produktseite: Der Alleskönner (GU 2018)",
+     "url": "https://www.ebay.de/p/241091303"
+    },
+    {
+     "titel": "eBay-Produktseite: arsEdition 2020",
+     "url": "https://www.ebay.de/p/7042134240"
+    },
+    {
+     "titel": "Bibliothekskatalog: Original 1999, 176 S., 18 cm",
+     "url": "https://search.centrecountylibrary.org/Record/120185/Description"
+    },
+    {
+     "titel": "Wikipedia (en): Worst-Case Scenario series",
+     "url": "https://en.wikipedia.org/wiki/Worst-Case_Scenario_series"
+    },
+    {
+     "titel": "Schweitzer: The Complete Worst-Case Scenario Survival Handbook (über 100 Szenarien aus elf Bänden)",
+     "url": "https://www.schweitzer-online.de/en/buch/Piven/Complete-Worst-Case-Scenario/9780811861366/A3879994/"
+    },
+    {
+     "titel": "Barnes & Noble: Complete, gebunden mit CD-ROM",
+     "url": "https://www.barnesandnoble.com/w/the-complete-worst-case-scenario-survival-handbook-joshua-piven/1102406086"
+    },
+    {
+     "titel": "Hardie Grant: Ultimate Worst-Case (Brenda Brown, 26,1 × 21,1 cm)",
+     "url": "https://publishing.hardiegrant.com/en-us/books/ultimate-worst-case-scenario-survival-handbook-by-chronicle-books/9781452108285"
+    },
+    {
+     "titel": "Publishers Weekly: Book of Survival Questions (Illustratorin Brenda Brown)",
+     "url": "https://www.publishersweekly.com/9780811845397"
+    },
+    {
+     "titel": "Museum of Science Shop: Cover-Beschreibung (gelb, schwarz-rot, Warnschild)",
+     "url": "https://shop.mos.org/products/the-worst-case-scenario-survival-handbook"
+    },
+    {
+     "titel": "Publishers Weekly: Travel",
+     "url": "https://www.publishersweekly.com:443/9780811831314"
+    },
+    {
+     "titel": "Publishers Weekly: Holidays",
+     "url": "https://publishersweekly.com/9780811835992"
+    },
+    {
+     "titel": "Publishers Weekly: College",
+     "url": "https://publishersweekly.com/9780811842303"
+    },
+    {
+     "titel": "QBD: Christmas (2002, 176 S.)",
+     "url": "https://www.qbd.com.au/the-worst-case-scenario-survival-handbook-christmas/joshua-piven/9780811837590"
+    },
+    {
+     "titel": "Quirk Books: Extreme Edition",
+     "url": "https://quirkbooks.com/?p=13380"
+    },
+    {
+     "titel": "Quirk Books: Life",
+     "url": "https://www.quirkbooks.com/?p=13403"
+    },
+    {
+     "titel": "Chronicle Books: Pocket Guide New York City",
+     "url": "https://www.chroniclebooks.com/products/the-worst-case-scenario-pocket-guide-new-york-city-1"
+    }
+   ],
+   "sicherheit": "Bände, Jahre und ISBN aus Katalog- und Händlerangaben der Vorrunde, Prüfziffern nachgerechnet. Heute nur Wikipedia erreichbar: Sammelband bestätigt, Farbe, Bindung und Kiosk dort nicht erwähnt. Kein Cover selbst gesehen.",
+   "passt_zu_xander": {
+    "vektormenschen": 85,
+    "viele_themen": 55,
+    "best_of_band": 65,
+    "notfall_survival_tricks": 90,
+    "farbige_cover": 60,
+    "weich_nicht_hardcover": 75,
+    "format_laenglich_oder_quadratisch": 65,
+    "kiosk_bahnhof": 35,
+    "zeitraum_1995_2010": 80,
+    "gesamt": 68
+   }
+  },
+  {
+   "rang": 2,
+   "reihe": "Micky-Maus-Sammelreihe „Das schlaue Buch“, darunter die Serie „Survival“ (Karten für einen Sammelordner)",
+   "verlag": "Egmont Ehapa, als Beilage im wöchentlichen Micky-Maus-Heft",
+   "jahre": "1. Serie Hefte 27/1994–24/1996, „Survival“ 24/1997–5/1998 (eigener Sammelordner als Beilage), „Detektive – Das Handbuch“ 12–23/1998, „Das schlaue Buch 2000“ 12–28/2000 (Ausschneideseiten statt Pappkarten), „Das neue schlaue Buch“ 18/2001–31/2001",
+   "baende_isbn": [],
+   "best_of_band": {
+    "titel": null,
+    "angaben": "Kein Sammelband in der Quelle genannt (heute bei Wikipedia nachgelesen)."
+   },
+   "merkmal_pruefung": {
+    "cover_orange": "Nicht belegt.",
+    "weiche_bindung": "Nein: Pappkarten bzw. Ausschneideseiten zum Abheften, kein Buch.",
+    "format": "Karten im Sammelordner, Maße nicht belegt.",
+    "best_of_band": "Nicht belegt.",
+    "kiosk": "Ja, als Beilage im Micky-Maus-Heft; die Survival-Serie wurde im Heft mit Artikeln zum Thema begleitet."
+   },
+   "warum_das_es_sein_koennte": "Lag sicher am Kiosk, lief über sieben Jahre in mehreren Serien, eine davon nur zum Überleben, und trägt den Namen des Schlauen Buchs.",
+   "was_nicht_passt": "Karten im Ordner statt dicker, weicher Bücher. Zeichenstil nicht belegt. Disney-Umfeld, das ausdrücklich nicht gemeint ist.",
+   "coverseite_link": "https://www.kleinanzeigen.de/s-micky-maus-schlaue-buch-sammelordner/k0",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Micky+Maus+schlaue+Buch+Survival"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Micky+Maus+schlaue+Buch+Survival"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-micky-maus-schlaue-buch-survival/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Micky+Maus+schlaue+Buch+Survival"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Micky Maus (Zeitschrift), Sammelkarten",
+     "url": "https://de.wikipedia.org/wiki/Micky_Maus_(Zeitschrift)#Sammelkarten"
+    },
+    {
+     "titel": "Wikipedia: Das Schlaue Buch",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "Serien, Hefte und Sammelordner laut Wikipedia, heute erneut nachgelesen. Zeichenstil, Farben und Maße nicht belegt.",
+   "passt_zu_xander": {
+    "vektormenschen": 20,
+    "viele_themen": 70,
+    "best_of_band": 30,
+    "notfall_survival_tricks": 75,
+    "farbige_cover": 40,
+    "weich_nicht_hardcover": 30,
+    "format_laenglich_oder_quadratisch": 30,
+    "kiosk_bahnhof": 95,
+    "zeitraum_1995_2010": 90,
+    "gesamt": 53
+   }
+  },
+  {
+   "rang": 3,
+   "reihe": "SAS Survival Guide (John „Lofty“ Wiseman), Kleinformat-Reihe Collins Gem",
+   "verlag": "HarperCollins (Collins Gem); die große Ausgabe erschien deutsch 1987 bei Heyne",
+   "jahre": "Gem-Ausgabe 2004, 2. Auflage ohne belegtes Jahr",
+   "baende_isbn": [
+    "SAS Survival Guide (Collins Gem 2004): 978-0-00-718330-2",
+    "SAS Survival Guide, 2. Auflage (Collins Gem): 978-0-00-813378-8"
+   ],
+   "best_of_band": {
+    "titel": null,
+    "angaben": "Nein."
+   },
+   "merkmal_pruefung": {
+    "cover_orange": "Nicht belegt.",
+    "weiche_bindung": "Ja, Taschenbuch im Kleinformat.",
+    "format": "Taschenformat, Maße nicht belegt.",
+    "best_of_band": "Nein.",
+    "kiosk": "Nicht belegt."
+   },
+   "warum_das_es_sein_koennte": "Klassisches kleines, weiches Überlebensbuch mit Strichzeichnungen; die Gem-Reihe hat viele Themen.",
+   "was_nicht_passt": "Englisch, eine deutsche Kleinformat-Ausgabe ist nicht belegt. Nur Wildnis, keine glatten Piktogramm-Figuren belegt, kein Sammelband.",
+   "coverseite_link": "https://www.williamcollinsbooks.co.uk/products/sas-survival-guide-how-to-survive-in-the-wild-on-land-or-sea-collins-gem-john-lofty-wiseman-9780008133788/",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=SAS+Survival+Guide+Collins+Gem"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=SAS+Survival+Guide+Collins+Gem"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-sas-survival-guide-collins-gem/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=SAS+Survival+Guide+Collins+Gem"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "imusic: SAS Survival Guide 2004, Collins Gem",
+     "url": "https://imusic.uk/books/9780007183302/john-lofty-wiseman-2004-sas-survival-guide-how-to-survive-anywhere-on-land-or-at-sea-collins-gem-taschenbuch"
+    },
+    {
+     "titel": "William Collins: SAS Survival Guide (Collins Gem)",
+     "url": "https://www.williamcollinsbooks.co.uk/products/sas-survival-guide-how-to-survive-in-the-wild-on-land-or-sea-collins-gem-john-lofty-wiseman-9780008133788/"
+    }
+   ],
+   "sicherheit": "Nur als Gegenprobe, schwache Passung.",
+   "passt_zu_xander": {
+    "vektormenschen": 30,
+    "viele_themen": 20,
+    "best_of_band": 10,
+    "notfall_survival_tricks": 90,
+    "farbige_cover": 50,
+    "weich_nicht_hardcover": 80,
+    "format_laenglich_oder_quadratisch": 60,
+    "kiosk_bahnhof": 40,
+    "zeitraum_1995_2010": 70,
+    "gesamt": 50
+   }
+  },
+  {
+   "rang": 4,
+   "reihe": "„Life Hacks“ (Keith Bradford), deutsch bei rororo",
+   "verlag": "Rowohlt Taschenbuch (rororo); Original Adams Media (USA)",
+   "jahre": "„Life Hacks: 1000 Tricks, die das Leben leichter machen“ 2015 (208 S.), „Uni Hacks“ 2018",
+   "baende_isbn": [
+    "Life Hacks (rororo 2015): 978-3-499-63104-7"
+   ],
+   "best_of_band": {
+    "titel": null,
+    "angaben": "Nicht belegt."
+   },
+   "merkmal_pruefung": {
+    "cover_orange": "Nicht belegt.",
+    "weiche_bindung": "Ja, Taschenbuch.",
+    "format": "Taschenbuch, Maße nicht belegt.",
+    "best_of_band": "Nicht belegt.",
+    "kiosk": "Nicht belegt."
+   },
+   "warum_das_es_sein_koennte": "Genau der Gedanke, mit Alltagsdingen Probleme zu lösen, und „1000 Tricks“ im Titel.",
+   "was_nicht_passt": "Erst ab 2015, also zu spät für die Kindheit. Kein Notfallbuch im engeren Sinn.",
+   "coverseite_link": "https://www.ebay.de/p/211677458",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Life+Hacks+Bradford"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Life+Hacks+Bradford"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-life-hacks-bradford/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Life+Hacks+Bradford"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "eBay-Produktseite: Life Hacks (2015, Taschenbuch)",
+     "url": "https://www.ebay.de/p/211677458"
+    },
+    {
+     "titel": "Galaxus: Life Hacks (deutsch, 2015)",
+     "url": "https://www.galaxus.ch/en/s18/product/life-hacks-german-keith-bradford-2015-guidebooks-6512882"
+    },
+    {
+     "titel": "Galaxus: Uni Hacks (deutsch, 2018)",
+     "url": "https://www.galaxus.ch/en/s18/product/uni-hacks-german-keith-bradford-2018-guidebooks-7201470"
+    },
+    {
+     "titel": "Simon & Schuster: Life Hacks (Original)",
+     "url": "https://www.simonandschuster.biz/books/Life-Hacks/Keith-Bradford/Life-Hacks-Series/9781440582851"
+    }
+   ],
+   "sicherheit": "Titel, Jahr, ISBN aus Händlerangaben, Prüfziffer stimmt.",
+   "passt_zu_xander": {
+    "vektormenschen": 45,
+    "viele_themen": 55,
+    "best_of_band": 20,
+    "notfall_survival_tricks": 85,
+    "farbige_cover": 50,
+    "weich_nicht_hardcover": 80,
+    "format_laenglich_oder_quadratisch": 50,
+    "kiosk_bahnhof": 30,
+    "zeitraum_1995_2010": 5,
+    "gesamt": 47
+   }
+  },
+  {
+   "rang": 5,
+   "reihe": "Unipart-Verlag: Bücher nach Art des Schlauen Buchs",
+   "verlag": "Unipart-Verlag",
+   "jahre": "um 1990",
+   "warum_das_es_sein_koennte": "Laut Wikipedia mehrere Bücher mit Survival-Tipps, kurzem Allgemeinwissen und Comic-Zeichnungen, ausdrücklich nach dem Vorbild des Schlauen Buchs – passt zu Inhalt und Zeit.",
+   "was_nicht_passt": "Im Netz fast nicht dokumentiert: nur ein Titel bekannt („Das geheime Buch für drinnen und draußen“, ISBN 978-3-8122-3173-2), kein Coverfoto gefunden, Vertrieb unbekannt.",
+   "coverseite_link": "https://www.zvab.com/servlet/SearchResults?kn=9783812231732",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-das-geheime-buch-f%C3%BCr-drinnen-und-drau%C3%9Fen/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Das Schlaue Buch",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "Nur eine Quelle (Wikipedia). Gezielte Suche fand keinen weiteren Beleg.",
+   "merkmal_pruefung": {
+    "cover_orange": "Nicht belegt.",
+    "weiche_bindung": "Nicht belegt.",
+    "format": "Nicht belegt.",
+    "best_of_band": "Nicht belegt.",
+    "kiosk": "Nicht belegt."
+   },
+   "passt_zu_xander": {
+    "gesamt": null,
+    "hinweis": "In Runde 2 nicht bewertet; zu wenig belegt."
+   }
+  }
+ ],
+ "frage_an_xander": "Stand auf dem Umschlag das Wort „Survival“ oder „Worst-Case“, und zeigte jede Seite einen Notfall in nummerierten Schritten mit Figuren ohne Gesicht?",
+ "frage_trennt": "Ja zu beidem: Rang 1 (deutsch „Survival-Buch“, Ullstein; waren die Bücher englisch, die Originalreihe mit dem Sammelband „The Complete …“). Karten zum Abheften: Rang 2. Kleines englisches Taschenbuch nur zur Wildnis: Rang 3. Nichts davon: keine der Reihen, dann nach Verlag oder Laden (Kiosk, Bahnhof) fragen.",
+ "ausgeschlossen": [
+  {
+   "reihe": "Schlaue Tips und Tricks mit Tick, Trick & Track (Schneider-Buch)",
+   "grund": "Xander: „nichts mit Tick, Trick und Track“ – Disney-Enten statt glatter Figuren."
+  },
+  {
+   "reihe": "Schlaue Tips und Tricks mit Tick, Trick & Track: Bände und ISBN",
+   "grund": "Zur Nachschlage behalten: Bd. 1: 978-3-505-10233-2; Bd. 2: 978-3-505-10458-9; Bd. 3: 978-3-505-10782-5; Bd. 4: 978-3-505-11191-4"
+  }
+ ],
+ "weitere": [
+  {
+   "reihe": "Loewe-Kinderbücher mit „1000“ im Titel („Das Buch der 1000 Tricks und Rätsel“, „Trickkiste: 1000 Langeweile-Killer-Tips“)",
+   "jahre": "vermutlich um 1992 bzw. vor 2000",
+   "kurz": "Einziger Treffer mit „1000“ im Titel, aber eher Rätsel und Zaubertricks als Notfälle. ISBN 978-3-7855-2749-8 und 978-3-473-51819-7.",
+   "quelle": "https://www.deutsche-digitale-bibliothek.de/item/JOFLJLV6DSZOU7TKZHIGK65EVY6SC3Q7"
+  },
+  {
+   "reihe": "Benny Blu (Kinderleicht Wissen Verlag)",
+   "jahre": "ab 2004",
+   "kurz": "Billige Mini-Sachhefte, über 130 Titel, auch „Erste Hilfe“. Aber spät und eher für Kleinere; Kiosk nicht belegt."
+  },
+  {
+   "reihe": "„Ich kann alles! Das Handbuch für Jungs“ (Fischer, aus „The Boys' Book“, Zeichnungen Niki Catlow)",
+   "jahre": "2007",
+   "kurz": "Lauter Anleitungen mit einfachen Figuren, aber für eine Kindheit in den 90ern zu spät."
+  },
+  {
+   "reihe": "Tessloff „Wer?, Was?, Wann?, Wie?, Wo?“",
+   "jahre": "um 1995",
+   "kurz": "Titel ähnelt der Erinnerung, aber nur Fragen und Antworten, keine Anleitungen."
+  },
+  {
+   "reihe": "SAS Survival Handbook (Heyne)",
+   "jahre": "deutsch 1987",
+   "kurz": "Strichzeichnungen, Anleitungen und Erste Hilfe, aber für Erwachsene."
+  },
+  {
+   "reihe": "„Erste Hilfe für Kinder – Ein Hosentaschenbüchlein für den Notfall“ (Coppenrath)",
+   "jahre": "1990",
+   "kurz": "Kleines Bilderbuch zu 15 Notfällen; Einzeltitel, keine Reihe. ISBN 978-3-88547-656-6.",
+   "quelle": "https://diebuchsuche.de/buch-9783885476566.html"
+  },
+  {
+   "reihe": "Yps",
+   "jahre": "1975–2000",
+   "kurz": "Kiosk-Heft mit Gimmick und Comics, aber Heft statt Ratgeberbuch."
+  },
+  {
+   "reihe": "Das schlaue Buch – Die Geheimnisse des Fähnlein Fieselschweif (Egmont Comic Collection)",
+   "jahre": "2016",
+   "kurz": "Sammelband, zu spät für die Kindheit, gut als heutiger Ersatz. ISBN 978-3-7704-3869-3."
+  },
+  {
+   "reihe": "Dangerous Book for Boys (cbj)",
+   "jahre": "2007",
+   "kurz": "Anleitungsbuch im Retro-Stil, zu spät."
+  }
+ ],
+ "ohne_treffer_gesucht": [
+  "Kiosk-Bookazines zu Survival/Tricks 1995–2010",
+  "deutsche MacGyver-Trickbuch-Reihe",
+  "deutsche Ausgabe des „Boys' Book of Survival“",
+  "Kiosk-Sonderheft-Reihe mit Haushalts-Tricks und Best-of"
+ ],
+ "grenzen": "Die Websuche war in dieser Runde aufgebraucht, und von den Seiten war nur Wikipedia erreichbar (AbeBooks, Deutsche Digitale Bibliothek und Schweitzer nicht freigegeben). Deshalb ist die Farbe der deutschen Cover nicht geprüft, und Bindung, Format und Kiosk stützen sich auf die Vorrunde. Kein Cover selbst gesehen. Die Gebraucht-Links sind Suchanfragen, keine geprüften Angebote. Cover nur ansehen, nicht kopieren."
+}

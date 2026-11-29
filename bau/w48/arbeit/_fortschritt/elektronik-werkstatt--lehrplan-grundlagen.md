@@ -9,6 +9,10 @@ Auftrag: lehrplan.json (>=30 Lektionen) in arbeit/elektronik/daten/. Kein git, n
 - Teil 5 (E Reparieren, 42-46): fehlersuche-systematisch, alterungsfehler, displays-verstehen, ersatzteile-finden, nachbauen-emulieren
 
 ## Stand
-- [ ] Quellen-URLs pruefen (werkzeug/urls.txt -> werkzeug/urls-ok.txt)
+- [x] Quellen-URLs pruefen: nur de/en.wikipedia.org erreichbar (ifixit, sparkfun, repaircafe usw. vom Proxy gesperrt). Gepruefte Liste: arbeit/elektronik/werkzeug/urls-ok.txt + urls-titel.tsv (Weiterleitungen -> kanonische Titel nehmen, z.B. Strommessgerät, Schmelzsicherung, Z-Diode, Schutzdiode, Antistatikband, Schneidklemme, Pitch_(Elektronik), Lot_(Metall), Stiftleiste, Fluoreszenzanzeige, 2-Propanol, Repair-Café)
 - [ ] Teil 1  - [ ] Teil 2  - [ ] Teil 3  - [ ] Teil 4  - [ ] Teil 5
 - [ ] zusammenfuehren + pruefen (werkzeug/zusammenfuehren.py)
+
+## Schema je Lektion
+{id, nr, modul, titel, ziel, erklaerung, merksatz, interaktiv{typ,titel,ablauf,daten?}, quiz[3x{frage,antworten[4],richtig(0-basiert),erklaerung}], sicherheit(null|{stufe:hinweis|achtung|gefahr,text}), quellen[{titel,url}], dauer_min, stufe 1-3}
+Zusatz: Lektion 47 reparatur-abschliessen (Teil 5).

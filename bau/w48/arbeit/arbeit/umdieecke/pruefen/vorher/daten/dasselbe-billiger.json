@@ -1,0 +1,2120 @@
+{
+ "bereich": "Das ist dasselbe, nur billiger",
+ "stand": "Nov 2026",
+ "hinweis": "Grundstoff statt Markenprodukt: Für jedes Ziel der günstigere Weg zum selben Ergebnis – mit Erklärung, warum er dasselbe leistet, und ehrlichen Grenzen. Preise sind Momentaufnahmen deutscher Händler (Stand Nov 2026, teils österreichische Händlerseiten als Richtwert), in kosten.hinweis mit Einheit und Herkunft; Rechenbeispiele sind als solche markiert. beleg „geprüft“ = Kernaussage mit Quelle abgeglichen; beleg_hinweis nennt Teile, die nur aus allgemeinem Fachwissen stammen. Arznei-Kniffe sind allgemeine Information, kein medizinischer Rat. Keine Affiliate-Links, eigene Texte, Quellen verlinkt. Titel und Oberflächentexte sind markenfrei; Marken stehen höchstens in Quellentiteln. Bilder: bild = null, die App zeichnet eigene Illustrationen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true",
+  "sichere_alternative": "nur bei gefahr=finger_weg (dann schritte leer)",
+  "beleg_hinweis": "optional",
+  "kosten": "ueblich_eur / kniff_eur je Einheit aus kosten.hinweis (pro Anwendung, pro Kilo, pro 100 ml, pro Waschgang …); null = nicht belegt",
+  "zeit": "grob geschätzte aktive Arbeitszeit in Minuten, Einwirk- und Wartezeit nicht mitgerechnet; null = nicht sinnvoll anzugeben"
+ },
+ "zaehlung": {
+  "kniffe": 35,
+  "geprueft": 35,
+  "aus_wissen": 0,
+  "vorsicht": 14,
+  "finger_weg": 1,
+  "mythen": 10,
+  "mit_bild": 0
+ },
+ "siehe_auch": [
+  {
+   "datei": "kueche.json",
+   "id": "k01",
+   "titel": "Café-Latte aus der Dose",
+   "warum": "Xanders Beispiel Instant-Espresso + Milchschaum steht dort und wird hier nicht wiederholt."
+  },
+  {
+   "datei": "kueche.json",
+   "id": "k08",
+   "titel": "Milcheis ohne Maschine",
+   "warum": "Xanders Beispiel Eis aus Kondensmilch und Sahne steht dort."
+  },
+  {
+   "datei": "kueche.json",
+   "id": "k05",
+   "titel": "Wasser für 0,4 Cent",
+   "warum": "Leitungswasser statt Flaschenwasser – ebenfalls „dasselbe, nur billiger“."
+  }
+ ],
+ "kniffe": [
+  {
+   "id": "db01",
+   "unterthema": "putzen",
+   "titel": "Zitronensäure statt Entkalker",
+   "ziel": "Wasserkocher, Filterkaffeemaschine oder Eierkocher wieder kalkfrei bekommen.",
+   "ueblicher_weg": "Eine Flasche Marken-Entkalker kaufen: 500 ml für etwa 7–12 €, das reicht für rund fünf Anwendungen.",
+   "kniff": "Reine Zitronensäure als Pulver kaufen (350 g kosten in der Drogerie rund 3 €) und selbst in Wasser auflösen. Drei Esslöffel tun dasselbe wie eine Portion Flüssig-Entkalker.",
+   "schritte": [
+    "2–3 Esslöffel Zitronensäure-Pulver in 1 Liter lauwarmes Wasser rühren, bis es klar ist.",
+    "In den Wasserkocher füllen oder durch die Kaffeemaschine laufen lassen, aber nicht aufkochen.",
+    "Eine halbe Stunde wirken lassen, ausgießen.",
+    "Zwei- bis dreimal mit klarem Wasser nachspülen oder Wasser durchlaufen lassen."
+   ],
+   "warum": "Kalk ist Calciumcarbonat. Jede Säure verwandelt ihn in ein lösliches Salz und Kohlendioxid, das ist das leise Sprudeln. Viele flüssige Entkalker enthalten genau solche Säuren (Zitronen-, Milch- oder Amidosulfonsäure) mit viel Wasser in einer Flasche. Mit dem Pulver bezahlt man nur die Säure. Wichtig ist die Temperatur: Wird die Lösung sehr heiß, fällt schwer lösliches Calciumcitrat aus und bildet einen neuen Belag. Deshalb lauwarm statt kochend.",
+   "kosten": {
+    "ueblich_eur": 1.4,
+    "kniff_eur": 0.3,
+    "hinweis": "Pro Anwendung. Marken-Entkalker 500 ml 7–12 € für etwa 5 Anwendungen (1,40–2,40 €). Zitronensäure 350 g 2,95 € (8,43 €/kg); 3 Esslöffel sind etwa 35 g. Im 5-kg-Sack online sinkt der Kilopreis auf rund 3,60 €."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 7
+   },
+   "kaufen": [
+    {
+     "was": "Zitronensäure-Pulver (rein)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Zitronens%C3%A4ure+Pulver"
+    }
+   ],
+   "grenzen": "Kaffeevollautomaten und Espressomaschinen lieber mit dem Entkalker des Herstellers pflegen: Dort laufen hohe Temperaturen durch feine Leitungen, und Garantiebedingungen schreiben oft das eigene Mittel vor. Zitronensäure greift Marmor, Kalkstein, manche Fliesenfugen und Aluminium an. Wird die Lösung gekocht, kann neuer Belag entstehen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Pulver reizt Augen und Haut. Nicht in die Augen bringen, für Kinder unerreichbar lagern und nie mit chlorhaltigen Reinigern zusammen verwenden.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "dm: Reine Zitronensäure, 350 g (Preis)",
+     "url": "https://www.dm.de/p/d/3138975/heitmann-pure-pulver-reine-citronen-saeure"
+    },
+    {
+     "titel": "ZDFheute: Putzen mit Zitronensäure – Anwendung und Risiken",
+     "url": "https://www.zdfheute.de/ratgeber/zitronensaeure-putzen-hausmittel-anwendung-kalk-risiken-100.html"
+    },
+    {
+     "titel": "Verbraucherzentrale NRW: Umweltbewusst entkalken",
+     "url": "https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/nachhaltigkeit/umweltbewusst-entkalken-105079"
+    },
+    {
+     "titel": "Öko-Test: Putzmittel selber machen aus Essig, Zitronensäure, Soda, Natron",
+     "url": "https://www.oekotest.de/bauen-wohnen/Putzmittel-selber-machen-aus-Hausmitteln-wie-Essig-Zitronensaeure-Soda-Natron_11294_1.html"
+    },
+    {
+     "titel": "Wikipedia: Citronensäure (Calciumcitrat bei Hitze)",
+     "url": "https://de.wikipedia.org/wiki/Citronens%C3%A4ure"
+    },
+    {
+     "titel": "billiger.de: Preisliste Flüssig-Entkalker",
+     "url": "https://www.billiger.de/pricelist/731808114"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db02",
+   "unterthema": "putzen",
+   "titel": "Natron statt Backofenspray",
+   "ziel": "Den Backofen von Fett und Angebranntem befreien.",
+   "ueblicher_weg": "Backofenspray aufsprühen, Fenster auf, Handschuhe an – und hoffen, dass der Geruch bald verfliegt.",
+   "kniff": "Natron mit wenig Wasser zu einer Paste rühren, im kalten Ofen verstreichen und über Nacht wirken lassen. Am Morgen lässt sich der Schmutz meist einfach abwischen.",
+   "schritte": [
+    "Etwa 100 g Natron mit so viel Wasser verrühren, dass eine streichfähige Paste entsteht.",
+    "Im kalten Ofen auf Boden und Wände streichen, Heizstäbe und Dichtung aussparen.",
+    "Über Nacht einwirken lassen.",
+    "Mit feuchtem Tuch und weichem Schaber abnehmen, mit klarem Wasser nachwischen."
+   ],
+   "warum": "Natron (Natriumhydrogencarbonat) ist schwach alkalisch. Es lockert Fett und verkohlten Zucker langsam an, und die feuchte Paste weicht die Kruste auf. Backofensprays arbeiten nach demselben Prinzip – Lauge gegen Fett –, nur mit deutlich stärkeren Laugen, die schneller, aber auch ätzender wirken. Beim Natron ersetzt die lange Einwirkzeit die starke Chemie.",
+   "kosten": {
+    "ueblich_eur": 2.95,
+    "kniff_eur": 0.78,
+    "hinweis": "Pro Reinigung grob: eine Flasche Eigenmarken-Backofenspray 2,95 € (Markensprays teurer); etwa 100 g Natron, das sind zwei 50-g-Tütchen aus der 5er-Packung für 1,95 €."
+   },
+   "zeit": {
+    "ueblich_min": 40,
+    "kniff_min": 25
+   },
+   "kaufen": [
+    {
+     "was": "Natron (Natriumhydrogencarbonat)",
+     "wo": "Drogerie oder Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Natron+Pulver"
+    }
+   ],
+   "grenzen": "Braucht eine Nacht statt einer halben Stunde. Jahrealte, mehrfach eingebrannte Krusten löst Natron oft nicht vollständig. Öfen mit Selbstreinigung (Pyrolyse) oder katalytischer Beschichtung nach Anleitung des Herstellers reinigen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Rossmann-Ratgeber: Backofen reinigen",
+     "url": "https://www.rossmann.de/de/haushalt/ratgeber/alltagstipps/backofen-reinigen"
+    },
+    {
+     "titel": "Öko-Test: Natron im Haushalt – 10 Anwendungen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Natron-im-Haushalt-10-anwendungsmoeglichkeiten-fuer-das-umweltfreundliche-Hausmittel_15070_1.html"
+    },
+    {
+     "titel": "dm: Backofenreiniger (Preise)",
+     "url": "https://www.dm.de/haushalt/putzen-und-reinigen/spezialreiniger/backofenreiniger-2612488"
+    },
+    {
+     "titel": "dm: Natron 5 × 50 g (Preis)",
+     "url": "https://www.dm.de/p/d/1012533/"
+    },
+    {
+     "titel": "Wikipedia: Natriumhydrogencarbonat",
+     "url": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db03",
+   "unterthema": "putzen",
+   "titel": "Soda statt Fettlöser",
+   "ziel": "Verklebte Dunstabzugsfilter, Grillroste oder fettige Küchenfliesen sauber bekommen.",
+   "ueblicher_weg": "Für jede Fettstelle einen eigenen Spezialreiniger kaufen: Fettlöser, Grillreiniger, Filterreiniger.",
+   "kniff": "Reine Soda (Waschsoda, Natriumcarbonat) in heißem Wasser auflösen und die fettigen Teile darin einweichen. 500 g kosten in der Drogerie unter 2 €.",
+   "schritte": [
+    "Handschuhe anziehen.",
+    "2–3 Esslöffel Soda in eine Schüssel oder Spüle mit heißem Wasser geben und auflösen.",
+    "Filter oder Rost einlegen und 20–30 Minuten einweichen.",
+    "Mit Bürste nacharbeiten und gründlich mit klarem Wasser abspülen."
+   ],
+   "warum": "Soda ist deutlich stärker alkalisch als Natron. Lauge verwandelt Fett zum Teil in Seife (Verseifung) und löst es so vom Untergrund. Viele Fettlöser beruhen auf genau diesem Prinzip – alkalische Salze und Tenside. Heißes Wasser macht das Fett zusätzlich weich.",
+   "kosten": {
+    "ueblich_eur": 3.45,
+    "kniff_eur": 1.65,
+    "hinweis": "Pro Packung: Spezial-Reinigerspray 500 ml etwa 2–4 € (Beispiel 3,45 €); reine Soda 500 g 1,65 € (Drogerie) – reicht für viele Einweichbäder."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Reine Soda (Natriumcarbonat)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=reine+Soda+Pulver"
+    }
+   ],
+   "grenzen": "Nicht für Aluminium (Filter aus Alu können dunkel anlaufen), Linoleum, Marmor, Granit, lackierte oder geölte Flächen. Soda kann Farben bleichen. Für Glas und empfindliche Oberflächen ist sie zu scharf.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Soda-Lauge reizt Haut und Augen und entfettet die Haut stark: Handschuhe tragen, Spritzer sofort mit Wasser abspülen. Nicht mit Natron verwechseln und für Kinder unerreichbar lagern.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "dm: Reine Soda 500 g (Preis)",
+     "url": "https://www.dm.de/p/d/1034041/heitmann-pure-reine-soda-pulver-multifunktional"
+    },
+    {
+     "titel": "Utopia: Soda – Anwendung im Haushalt",
+     "url": "https://utopia.de/ratgeber/soda/"
+    },
+    {
+     "titel": "t-online: Waschsoda als Fleckenmittel (Handschuhe)",
+     "url": "https://www.t-online.de/leben/id_79396664/waschsoda-ist-ein-wahrer-fleckenteufel-ganz-ohne-chemie.html"
+    },
+    {
+     "titel": "Öko-Test: Putzmittel aus Hausmitteln (wofür Soda nicht geeignet ist)",
+     "url": "https://www.oekotest.de/bauen-wohnen/Putzmittel-selber-machen-aus-Hausmitteln-wie-Essig-Zitronensaeure-Soda-Natron_11294_1.html"
+    },
+    {
+     "titel": "Wikipedia: Natriumcarbonat",
+     "url": "https://de.wikipedia.org/wiki/Natriumcarbonat"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db04",
+   "unterthema": "putzen",
+   "titel": "Essigessenz statt Marken-Kalkspray",
+   "ziel": "Kalkflecken an Fliesen, Duschwand und Waschbecken entfernen.",
+   "ueblicher_weg": "Einen Marken-Bad- und Kalkreiniger kaufen, 500 ml für etwa 3–4 €.",
+   "kniff": "Eine Flasche Essigessenz (25 %) mit drei Teilen Wasser verdünnen. Aus 400 ml für etwa 2 € werden 1,6 Liter Putzlösung.",
+   "schritte": [
+    "In eine leere, beschriftete Sprühflasche 1 Teil Essigessenz und 3 Teile Wasser füllen.",
+    "Auf die Kalkflecken sprühen und einige Minuten wirken lassen.",
+    "Mit Schwamm abwischen und mit klarem Wasser nachspülen.",
+    "Flasche deutlich beschriften („Putzessig – nicht trinken“)."
+   ],
+   "warum": "Essigsäure löst Kalk genauso wie die Säuren in Kalkreinigern. Essigessenz ist nur sehr konzentriert: Verdünnt hat sie ungefähr die Stärke von Haushaltsessig. Man kauft also Säure statt Wasser, Duft und Sprühkopf.",
+   "kosten": {
+    "ueblich_eur": 3.95,
+    "kniff_eur": 0.61,
+    "hinweis": "Pro 500 ml Putzlösung: Marken-Kalkreiniger 3,25–3,95 €; Essigessenz 400 ml 1,95 € ergibt 1,6 l (≈ 0,61 € je 500 ml). Ehrlich: Drogerie-Eigenmarken-Kalkreiniger kosten nur rund 0,85 € je 500 ml – gegen die lohnt sich der Kniff kaum."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 12
+   },
+   "kaufen": [
+    {
+     "was": "Essigessenz 25 %",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Essigessenz"
+    },
+    {
+     "was": "Leere Sprühflasche",
+     "wo": "Drogerie oder Baumarkt",
+     "link": "https://www.amazon.de/s?k=leere+Spr%C3%BChflasche"
+    }
+   ],
+   "grenzen": "Nicht auf Marmor, Kalkstein und anderem Naturstein – die Säure frisst den Stein an. Essig kann auf Dauer Silikonfugen, Gummidichtungen und manche Armaturen-Beschichtungen angreifen; in Kaffeevollautomaten und Waschmaschinen nicht verwenden. Der Geruch ist stärker als bei Fertigreinigern.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Unverdünnte Essigessenz ist ätzend: Spritzer in Augen und auf Haut vermeiden, sofort mit viel Wasser spülen. Kindersicher lagern und nie mit Speiseessig verwechseln. Nie mit chlorhaltigen Reinigern mischen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Essig und Essigessenz als Hausmittel (Verdünnung)",
+     "url": "https://utopia.de/ratgeber/essig-essigessenz-hausmittel/"
+    },
+    {
+     "titel": "Öko-Test: Tafelessig, weißer Essig, Essigessenz – der Unterschied",
+     "url": "https://www.oekotest.de/bauen-wohnen/Tafelessig-weisser-Essig-Essigessenz-Co-Was-ist-der-Unterschied_14113_1.html"
+    },
+    {
+     "titel": "dm: Bad- und Kalkreiniger (Preise)",
+     "url": "https://www.dm.de/haushalt/putzen-und-reinigen/bad-und-kalkreiniger"
+    },
+    {
+     "titel": "dm.at: Essigessenz 400 ml (Preis)",
+     "url": "https://www.dm.at/p/d/1919488/"
+    },
+    {
+     "titel": "t-online: Essig greift Dichtungen an",
+     "url": "https://www.t-online.de/heim-garten/haushaltstipps/id_73418522/wasserkocher-entkalken-zitronen-und-andere-hausmittel.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db05",
+   "unterthema": "putzen",
+   "titel": "Gallseife statt Fleckenspray",
+   "ziel": "Fett-, Öl- und Make-up-Flecken aus der Wäsche bekommen.",
+   "ueblicher_weg": "Ein Vorwasch- oder Fleckenspray kaufen: 500–750 ml für etwa 3,50–7 €.",
+   "kniff": "Ein Stück Gallseife (100 g ab etwa 0,85 €) anfeuchten, den Fleck damit einreiben, kurz einwirken lassen und normal waschen.",
+   "schritte": [
+    "Fleck und Seife mit etwas Wasser anfeuchten.",
+    "Den Fleck kräftig mit der Seife einreiben, bei festen Stoffen mit einer alten Zahnbürste nacharbeiten.",
+    "10–15 Minuten einwirken lassen.",
+    "Das Wäschestück wie gewohnt waschen."
+   ],
+   "warum": "Gallseife ist Kernseife mit Rindergalle. Die Gallensäuresalze darin sind starke Emulgatoren: Sie umhüllen Fetttröpfchen, sodass Wasser sie abtragen kann – derselbe Vorgang, den die Galle bei der Verdauung von Fett leistet. Das ist der Hauptgrund, warum Fleckensprays bei Fett helfen. Enzyme enthält Gallseife dagegen praktisch nicht.",
+   "kosten": {
+    "ueblich_eur": 3.45,
+    "kniff_eur": 0.85,
+    "hinweis": "Pro Packung: Vorwaschspray 500 ml 3,45 € (Beispiel), andere bis 6,95 € für 750 ml; Eigenmarken-Gallseife 100 g 0,85 €. Ein Stück reicht für sehr viele Flecken."
+   },
+   "zeit": {
+    "ueblich_min": 3,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Gallseife (Stück)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Gallseife"
+    }
+   ],
+   "grenzen": "Bei Eiweiß- und Stärkeflecken (Blut, Ei, Soße) helfen die Enzyme im Vollwaschmittel mehr; Blut immer kalt auswaschen. Bei Wolle, Seide und farbempfindlichen Stoffen erst an einer versteckten Stelle testen. Gallseife enthält einen tierischen Bestandteil.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Gallseife (Gallensäuresalze, kaum Enzyme)",
+     "url": "https://de.wikipedia.org/wiki/Gallseife"
+    },
+    {
+     "titel": "Verbraucherzentrale Hamburg: Wie geht der Fleck raus?",
+     "url": "https://www.vzhh.de/themen/umwelt-nachhaltigkeit/wasch-reinigungsmittel/wie-geht-der-fleck-raus"
+    },
+    {
+     "titel": "dm.at: Gallseife 100 g (Preis)",
+     "url": "https://www.dm.at/p/d/1121472/denkmit-gallseife"
+    },
+    {
+     "titel": "dm.at: Fleckenentferner- und Vorwaschspray 500 ml (Preis)",
+     "url": "https://www.dm.at/p/d/1403556/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db06",
+   "unterthema": "putzen",
+   "titel": "Isopropanol statt Bildschirmreiniger",
+   "ziel": "Fingerabdrücke von Handy, Tablet, Laptop-Display oder Tastatur entfernen.",
+   "ueblicher_weg": "Ein Bildschirmreiniger-Spray kaufen: 200 ml für etwa 8–12 €.",
+   "kniff": "Isopropanol (Isopropylalkohol) aus Baumarkt oder Drogerie mit destilliertem Wasser auf etwa 70 % verdünnen und damit ein weiches Tuch leicht befeuchten.",
+   "schritte": [
+    "In eine kleine, beschriftete Sprühflasche 7 Teile Isopropanol (99 %) und 3 Teile destilliertes Wasser füllen.",
+    "Das Gerät ausschalten und vom Strom nehmen.",
+    "Die Lösung auf ein Mikrofasertuch sprühen – nie direkt auf das Gerät.",
+    "Sanft wischen und trocknen lassen; mit trockenem Tuch nachpolieren."
+   ],
+   "warum": "Fingerabdrücke bestehen vor allem aus Hautfett. Alkohol löst Fett und verdunstet ohne Rückstände. Viele Bildschirmreiniger sind im Kern Wasser mit einigen Prozent Isopropanol und Tensid. Ein großer Gerätehersteller empfiehlt für seine Displays selbst 70-prozentigen Isopropylalkohol auf einem Tuch. Destilliertes Wasser verhindert Kalkränder.",
+   "kosten": {
+    "ueblich_eur": 7.99,
+    "kniff_eur": 1.1,
+    "hinweis": "Pro 200 ml: Bildschirmreiniger 7,99–11,99 €; Isopropanol 99,9 % 1 l 5,60–11 € (Baumarkt) – 140 ml davon plus 60 ml destilliertes Wasser (0,38 €/l) kosten etwa 0,80–1,60 €."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 4
+   },
+   "kaufen": [
+    {
+     "was": "Isopropanol 99,9 %",
+     "wo": "Baumarkt, Drogerie oder Apotheke",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Isopropanol+99%2C9"
+    },
+    {
+     "was": "Destilliertes Wasser",
+     "wo": "Baumarkt oder Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=destilliertes+Wasser+5+l"
+    }
+   ],
+   "grenzen": "Displays mit matter Spezialbeschichtung (z. B. Nanotextur) nur mit dem beiliegenden Tuch reinigen. Manche Fernseh- und Monitorhersteller raten von Alkohol ab – Anleitung lesen. Nie Spiritus, Glasreiniger mit Ammoniak oder Scheuermittel nehmen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Isopropanol ist leicht entzündlich: fern von Flammen und Funken verwenden, gut lüften, Dämpfe nicht einatmen. Nur am ausgeschalteten Gerät. Für Kinder unerreichbar und beschriftet aufbewahren, nicht trinken.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apple Support: Apple-Produkte reinigen (70 % Isopropylalkohol)",
+     "url": "https://support.apple.com/en-gb/104948"
+    },
+    {
+     "titel": "Wikipedia: 2-Propanol",
+     "url": "https://de.wikipedia.org/wiki/2-Propanol"
+    },
+    {
+     "titel": "MediaMarkt: Bildschirmreiniger 200 ml (Preisbeispiel)",
+     "url": "https://www.mediamarkt.at/de/product/_hama-00221093-bildschirmreiniger-spray-reinigungstuch-200-ml-tv-buro-1951492.html"
+    },
+    {
+     "titel": "Büromarkt: Bildschirmreiniger-Sprays (Preise)",
+     "url": "https://www.bueromarkt-ag.de/bildschirmreiniger,m-ausfuehrung:spray.html"
+    },
+    {
+     "titel": "Bauhaus: Destilliertes Wasser 5 l (Preis)",
+     "url": "https://www.bauhaus.info/schmierstoffe-additive/destilliertes-wasser/p/30101609"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db07",
+   "unterthema": "putzen",
+   "titel": "Zwei Reiniger mischen für mehr Kraft",
+   "ziel": "Hartnäckigen Schmutz im Bad oder WC „mit doppelter Kraft“ wegbekommen.",
+   "ueblicher_weg": "Manche kippen Chlorreiniger und Kalk- oder WC-Reiniger zusammen, weil „mehr hilft mehr“ verspricht.",
+   "kniff": "Finger weg – nie zwei Reiniger mischen. Stattdessen ein Mittel nach dem anderen verwenden und dazwischen gründlich mit Wasser spülen. Für Kalk reicht Säure, für Fett Seife oder Soda.",
+   "schritte": [],
+   "warum": "Chlorhaltige Reiniger enthalten Natriumhypochlorit. Trifft es auf eine Säure – Essig, Zitronensäure, viele Kalk- und WC-Reiniger –, wird Chlorgas frei. Mit ammoniakhaltigen Mitteln entstehen andere giftige Gase. Schon kleine Mengen reizen Augen und Atemwege, größere schädigen die Lunge. Stärker sauber macht die Mischung nicht: Die Stoffe verbrauchen sich gegenseitig.",
+   "was_stimmt": "Falsch ist: „Zwei Reiniger zusammen wirken doppelt.“ Richtig ist: Säure und Lauge oder Chlor heben sich auf oder bilden giftige Gase. Behörden und Herstellerverbände warnen ausdrücklich davor. Im normalen Haushalt braucht man Chlorreiniger meist gar nicht; Verbraucherschützer empfehlen ein paar wenige Grundmittel.",
+   "sichere_alternative": "Erst ein Mittel, dann gründlich mit Wasser spülen, dann das nächste. Für Kalk: Zitronensäure oder verdünnte Essigessenz. Für Fett: Seife, Spülmittel oder Soda. Für Schimmel in Fugen: Ratgeber der Verbraucherzentralen lesen statt zu mischen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvorteil – die Mischung ist teurer und gefährlicher als ein einzelnes Mittel."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch nacheinander kann es gefährlich werden, wenn Reste in Abfluss oder WC stehen bleiben – deshalb dazwischen immer gründlich spülen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nie Reiniger mischen. Riecht es nach Chlor oder brennen Augen und Hals: Raum sofort verlassen, lüften, an die frische Luft gehen. Bei Atembeschwerden den Giftnotruf oder 112 anrufen.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "gesund.bund.de: Chemikalien im Haushalt",
+     "url": "https://gesund.bund.de/chemikalien-im-haushalt"
+    },
+    {
+     "titel": "IKW: Sicherer Umgang mit Wasch-, Pflege- und Reinigungsmitteln (PDF)",
+     "url": "https://www.ikw.org/fileadmin/IKW_Dateien/downloads/Haushaltspflege/2023_10_01_Sicherer_Umgang_mit_WPR-Produkten.pdf"
+    },
+    {
+     "titel": "BAG Schweiz: Javelwasser (Chlorbleiche) sicher verwenden",
+     "url": "https://www.bag.admin.ch/de/javelwasser"
+    },
+    {
+     "titel": "Verbraucherzentrale: Haushaltsreiniger – Sauberkeit ohne aggressive Putzmittel",
+     "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/haushaltsreiniger-sauberkeit-ohne-aggressive-putzmittel-5613"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db08",
+   "unterthema": "bad_garten",
+   "titel": "Das teure Magnesium-Bad",
+   "ziel": "Nach Sport oder einem langen Tag die Muskeln in der Wanne entspannen.",
+   "ueblicher_weg": "Ein Spezial-Badesalz „für die Muskeln“ oder Magnesium-Flocken kaufen, weil Magnesium angeblich über die Haut in die Muskeln geht.",
+   "kniff": "Das warme Wasser ist der eigentliche Wirkstoff. Wer Salz im Bad mag, nimmt das günstigste Badesalz der Drogerie oder schlichtes Bittersalz – teure Magnesium-Mischungen bringen nachweislich nicht mehr.",
+   "schritte": [
+    "Wanne mit angenehm warmem Wasser füllen (nicht zu heiß).",
+    "Nach Geschmack eine Handvoll einfaches Badesalz oder Bittersalz einrühren – oder ganz ohne.",
+    "15–20 Minuten baden, danach eincremen, wenn die Haut zu Trockenheit neigt."
+   ],
+   "warum": "Die Haut ist eine Barriere, die Salze kaum durchlässt. Für die Behauptung, dass Magnesium aus Bad oder Öl nennenswert über die Haut in den Körper gelangt, gibt es laut Verbrauchertestern keine belastbaren Studien. Entspannend wirkt die Wärme: Sie lockert Muskeln und fördert die Durchblutung. „Epsom-Salz“ aus der Apotheke ist übrigens dasselbe wie Bittersalz: Magnesiumsulfat-Heptahydrat.",
+   "was_stimmt": "Falsch ist: „Magnesium-Badesalz füllt die Magnesiumspeicher über die Haut auf.“ Richtig ist: Das ist nicht belegt. Ein warmes Bad entspannt – mit oder ohne teures Salz. Wer wirklich zu wenig Magnesium hat, klärt das mit Arzt oder Apotheke.",
+   "kosten": {
+    "ueblich_eur": 1.06,
+    "kniff_eur": 0.18,
+    "hinweis": "Pro 100 g: Marken-Muskelbadesalz 750 g 7,95 € (1,06 €/100 g, Drogerie); Eigenmarken-Badesalz 1,5 kg 2,65 € (0,18 €/100 g, Drogerie). Epsom-Salz aus der Apotheke: 1 kg etwa 11 €. Ganz ohne Salz: 0 €."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Einfaches Badesalz",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Badesalz+1%2C5+kg"
+    }
+   ],
+   "grenzen": "Wer ein Salzbad einfach angenehm findet, darf es genießen – es ist nur kein Magnesium-Ersatz. Bittersalz aus dem Gartenmarkt ist Düngerware und nicht für die Haut ausgezeichnet; für die Wanne Ware aus Drogerie oder Apotheke nehmen. Bei Hautkrankheiten, Herz-Kreislauf-Problemen oder in der Schwangerschaft vorher ärztlich fragen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Bittersalz nicht trinken – innerlich wirkt es stark abführend.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "DocCheck: Magnesiumöl – kein Beleg für Aufnahme über die Haut (mit Stiftung-Warentest-Bezug)",
+     "url": "https://www.doccheck.com/de/detail/articles/876-magnesiumoel-transdermaler-bullshit"
+    },
+    {
+     "titel": "Utopia: Bittersalz – Anwendung, Wirkung, Nebenwirkungen",
+     "url": "https://utopia.de/ratgeber/bittersalz-anwendung-wirkung-und-nebenwirkungen/"
+    },
+    {
+     "titel": "Wikipedia: Magnesiumsulfat (Bittersalz, Abführmittel)",
+     "url": "https://de.wikipedia.org/wiki/Magnesiumsulfat"
+    },
+    {
+     "titel": "dm.at: Muskel-Badesalz 750 g (Preis)",
+     "url": "https://www.dm.at/p/d/1765035/tetesept-badesalz-muskel-entspannung"
+    },
+    {
+     "titel": "Shop Apotheke: Epsom-Salz 1 kg (Preis)",
+     "url": "https://www.shop-apotheke.com/beauty/11103341/epsom-salz-vitalbad.htm"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "beleg_hinweis": "Dass die Wärme des Bades die Muskeln lockert, ist allgemeines Wissen ohne eigene Quellenprüfung."
+  },
+  {
+   "id": "db09",
+   "unterthema": "bad_garten",
+   "titel": "Bittersalz statt Koniferendünger",
+   "ziel": "Gelb oder braun werdende Nadeln an Thuja-Hecke, Tanne oder Kiefer wieder grün bekommen.",
+   "ueblicher_weg": "Einen Spezial-Koniferendünger kaufen: 2,5 kg für etwa 12–14 €.",
+   "kniff": "Wenn Magnesiummangel die Ursache ist, hilft Bittersalz aus dem Gartenmarkt genauso – im 7,5-kg-Sack für rund 1,50 € pro Kilo.",
+   "schritte": [
+    "Zuerst die Ursache klären: am besten eine Bodenprobe analysieren lassen. Bei Magnesiummangel vergilben oft zuerst die älteren Nadeln.",
+    "Bei Magnesiummangel etwa 50 g Bittersalz pro Quadratmeter im Wurzelbereich streuen und gut einwässern.",
+    "Für schnelle Hilfe: 200 g in 10 Liter Wasser lösen und die Nadeln besprühen – nur bei bedecktem Himmel, nicht in praller Sonne.",
+    "Nicht häufiger düngen als auf der Packung angegeben."
+   ],
+   "warum": "Magnesium sitzt im Zentrum jedes Chlorophyll-Moleküls, des grünen Blattfarbstoffs. Fehlt es, vergilben die Nadeln. Bittersalz ist Magnesiumsulfat: Es löst sich sofort und liefert Magnesium und Schwefel. Koniferendünger enthält ebenfalls Magnesium, dazu Stickstoff, Phosphor und Kalium. Fehlt nur Magnesium, ist das Ergebnis dasselbe.",
+   "kosten": {
+    "ueblich_eur": 5.2,
+    "kniff_eur": 1.53,
+    "hinweis": "Pro Kilo: Koniferendünger 2,5 kg 12–14 € (etwa 5 €/kg); Garten-Bittersalz 7,5 kg 11,49 € (1,53 €/kg, Baumarkt)."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Bittersalz (Gartendünger)",
+     "wo": "Baumarkt oder Gartenmarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Bittersalz+D%C3%BCnger"
+    }
+   ],
+   "grenzen": "Braune Nadeln haben viele Ursachen: Trockenheit, Frost, Pilze, Streusalz – oder Kaliummangel. Dann hilft Bittersalz nicht, und zu viel Magnesium kann die Aufnahme anderer Nährstoffe stören. Es ersetzt keinen Volldünger, wenn auch Stickstoff oder Kalium fehlen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hornbach: Bittersalz 7,5 kg (Preis)",
+     "url": "https://www.hornbach.de/p/bittersalz-7-5-kg/6541332/"
+    },
+    {
+     "titel": "OBI: Koniferendünger 2,5 kg (Preis)",
+     "url": "https://www.obi.de/p/3678661/neudorff-azet-koniferen-duenger-2-5-kg"
+    },
+    {
+     "titel": "selbst.de: Bittersalz als Dünger",
+     "url": "https://www.selbst.de/bittersalz-als-duenger-58514.html"
+    },
+    {
+     "titel": "Herstellerblatt Bittersalz (Dosierung, PDF)",
+     "url": "https://res.cloudinary.com/baywa-ag-p/raw/upload/f_auto/A19716576.pdf"
+    },
+    {
+     "titel": "Wikipedia: Magnesiumsulfat",
+     "url": "https://de.wikipedia.org/wiki/Magnesiumsulfat"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db10",
+   "unterthema": "bad_garten",
+   "titel": "Seifenblasen-Lauge selbst mischen",
+   "ziel": "Viel Seifenblasen-Flüssigkeit für Kindergeburtstag oder Garten – gern auch für Riesenblasen.",
+   "ueblicher_weg": "Fertige Seifenblasen-Flüssigkeit kaufen: 1 Liter etwa 4 €, kleine Röhrchen pro Milliliter deutlich mehr.",
+   "kniff": "Destilliertes Wasser, Spülmittel und ein Schuss Glycerin mischen und einen Tag ruhen lassen. Die Blasen halten länger als bei vielen Fertiglösungen.",
+   "schritte": [
+    "1 Liter destilliertes oder abgekochtes, abgekühltes Wasser in eine Schüssel geben.",
+    "50–70 ml Spülmittel langsam einrühren, ohne Schaum zu schlagen.",
+    "1–2 Esslöffel Glycerin dazugeben; für Riesenblasen zusätzlich eine Messerspitze Guarkernmehl vorher in etwas Wasser klümpchenfrei anrühren.",
+    "Abgedeckt über Nacht ruhen lassen, dann vorsichtig umrühren und pusten."
+   ],
+   "warum": "Reines Wasser hat eine hohe Oberflächenspannung – Blasen platzen sofort. Spülmittel senkt sie auf etwa ein Drittel und bildet eine dünne Doppelschicht um eine Wasserhaut. Blasen platzen, wenn das Wasser in der Haut nach unten abläuft und verdunstet. Glycerin zieht Wasser an und hält die Haut feucht; Guarkernmehl macht sie zäh und elastisch. Destilliertes Wasser vermeidet Kalk, der die Seifenwirkung stört.",
+   "kosten": {
+    "ueblich_eur": 3.99,
+    "kniff_eur": 1.9,
+    "hinweis": "Pro Liter: Fertig-Flüssigkeit 1 l 3,99 € (Drogerie). Selbst gemischt: Spülmittel 60 ml ≈ 0,20 €, Glycerin 30 ml ≈ 1,40 € (100 ml 4,69 €, Apotheke), destilliertes Wasser ≈ 0,40 €. Ohne Glycerin unter 1 €."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Glycerin 85 %",
+     "wo": "Apotheke oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Glycerin+85"
+    },
+    {
+     "was": "Guarkernmehl",
+     "wo": "Supermarkt (Backregal) oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Guarkernmehl"
+    }
+   ],
+   "grenzen": "Das Ergebnis hängt stark vom Spülmittel ab – ausprobieren. Bei trockener, heißer Luft platzen Blasen schneller, Luftfeuchtigkeit hilft. Die Lauge brennt in den Augen und gehört nicht in kleine Kinderhände ohne Aufsicht (nicht trinken).",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Seifenblasen einfach selbst machen",
+     "url": "https://www.oekotest.de/kinder-familie/schillernde-wunder-so-machen-sie-seifenblasen-einfach-selbst_601210_1.html"
+    },
+    {
+     "titel": "Pharmazeutische Zeitung: So gelingen die größten Seifenblasen",
+     "url": "https://www.pharmazeutische-zeitung.de/so-gelingen-die-groessten-seifenblasen-136245/"
+    },
+    {
+     "titel": "Wikipedia: Seifenblase (Oberflächenspannung, Platzen)",
+     "url": "https://de.wikipedia.org/wiki/Seifenblase"
+    },
+    {
+     "titel": "Wikipedia: Glycerin (hygroskopisch)",
+     "url": "https://de.wikipedia.org/wiki/Glycerin"
+    },
+    {
+     "titel": "Rossmann: Seifenblasen-Flüssigkeit 1 l (Preis)",
+     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-seifenblasen-fluessigkeit/p/4006149400950"
+    },
+    {
+     "titel": "Shop Apotheke: Glycerin 85 % 100 ml (Preis)",
+     "url": "https://www.shop-apotheke.com/beauty/14165101/henry-lamotte-oils-glycerin-85.htm"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db11",
+   "unterthema": "bad_garten",
+   "titel": "Bügelwasser ohne Duft-Aufpreis",
+   "ziel": "Das Dampfbügeleisen vor Kalk schützen.",
+   "ueblicher_weg": "Fertiges „Bügelwasser“ mit Duft kaufen, 1 Liter für etwa 0,90–1,35 €.",
+   "kniff": "Destilliertes Wasser aus dem 5-Liter-Kanister nehmen (0,38 € pro Liter) und – so wie viele Hersteller raten – bei hartem Wasser halb und halb mit Leitungswasser mischen. Bei weichem Wasser reicht oft Leitungswasser allein.",
+   "schritte": [
+    "In der Anleitung des Bügeleisens nachsehen, welches Wasser erlaubt ist.",
+    "Wasserhärte erfragen (Wasserversorger) oder messen.",
+    "Bei hartem Wasser 1 Teil destilliertes Wasser mit 1 Teil Leitungswasser mischen; bei weichem Wasser Leitungswasser nehmen.",
+    "Wer Duft mag: lieber Duft im Weichspüler als im Bügeleisen."
+   ],
+   "warum": "Kalk im Dampfbügeleisen kommt aus dem gelösten Calcium und Magnesium im Leitungswasser. Bügelwasser ist im Kern entmineralisiertes Wasser – oft mit Duftstoff. Den Kalkschutz leistet das destillierte Wasser genauso, ohne Duft-Aufpreis. Ganz ohne Mineralien rät mancher Hersteller ab, weil reines destilliertes Wasser in einigen Geräten Korrosion fördern oder Tropfen verursachen kann – daher die Mischung.",
+   "kosten": {
+    "ueblich_eur": 1.35,
+    "kniff_eur": 0.19,
+    "hinweis": "Pro Liter: Duft-Bügelwasser 0,89–1,35 €; destilliertes Wasser 5 l 1,89 € (0,38 €/l, Baumarkt), 1:1 mit Leitungswasser gemischt ≈ 0,19 €/l."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Destilliertes Wasser, 5-l-Kanister",
+     "wo": "Baumarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=destilliertes+Wasser+5+l"
+    }
+   ],
+   "grenzen": "Die Herstelleranleitung geht vor: Manche Geräte wollen ausdrücklich Leitungswasser, andere vertragen nur bestimmte Mischungen. Kein Wasser aus dem Wäschetrockner, kein Regenwasser und keine Zusätze wie Essig ins Bügeleisen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Philips: Welches Wasser fürs Bügeleisen (hartes Wasser 1:1)",
+     "url": "https://www.home-appliances.philips/de/de/u/garment-care-ironing"
+    },
+    {
+     "titel": "De'Longhi FAQ: Warum kein reines destilliertes Wasser",
+     "url": "https://www.delonghi.com/de-de/faqs/Warum-sollte-kein-destilliertes-Wasser-für-mein-Dampfbügeleisen-verwendet-werden/a/1755"
+    },
+    {
+     "titel": "Baur-Magazin: Welches Wasser fürs Bügeleisen",
+     "url": "https://www.baur.de/magazin/buegeleisen-wasser"
+    },
+    {
+     "titel": "dm: Bügelwasser 1 l (Preis)",
+     "url": "https://www.dm.de/p/d/3123144/denkmit-buegelwasser-waeschetraum"
+    },
+    {
+     "titel": "Bauhaus: Destilliertes Wasser 5 l (Preis)",
+     "url": "https://www.bauhaus.info/schmierstoffe-additive/destilliertes-wasser/p/30101609"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db12",
+   "unterthema": "basteln",
+   "titel": "Modellgips aus dem Baumarkt",
+   "ziel": "Gipsfiguren gießen, Abdrücke machen, Modelle oder Deko bauen.",
+   "ueblicher_weg": "Bastel-Modelliergips im Bastelregal kaufen: 1 kg für etwa 3,50 €.",
+   "kniff": "Im Baumarkt Modellgips im 5-kg-Sack kaufen: etwa 6 €, also rund 1,20 € pro Kilo – ein Drittel des Bastelpreises für denselben weißen Gips.",
+   "schritte": [
+    "Kaltes Wasser in einen Becher geben (etwa halb so viel Wasser wie Gips nach Gewicht, Packung beachten).",
+    "Gips locker einstreuen, bis kleine Inseln stehen bleiben, nicht rühren.",
+    "Eine Minute sumpfen lassen, dann klümpchenfrei verrühren.",
+    "In die Form gießen, leicht klopfen gegen Luftblasen; nach dem Abbinden (etwa 20–30 Minuten) entformen und trocknen lassen."
+   ],
+   "warum": "Beide Packungen enthalten dasselbe: gebrannten Gips, also Calciumsulfat-Halbhydrat. Mit Wasser bildet es wieder Calciumsulfat-Dihydrat – feine Kristallnadeln verfilzen, der Brei wird hart und dabei warm. Modellgips ist besonders fein gemahlen und weiß; die Bastelpackung ist meist ein kleineres Gebinde davon. Stuckgips ist noch billiger, aber gröber und für feine Abgüsse weniger geeignet.",
+   "kosten": {
+    "ueblich_eur": 3.55,
+    "kniff_eur": 1.23,
+    "hinweis": "Pro Kilo: Bastel-Modelliergips 1 kg 3,55 € (Bastelmarke im Baumarkt); Modellgips 5 kg 5,75–7,45 € (1,15–1,49 €/kg, Baumarkt), Beispiel 6,15 €."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Modellgips 5 kg",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Modellgips+5+kg"
+    }
+   ],
+   "grenzen": "Ein großer Sack lohnt nur, wenn man mehr als ein, zwei Kilo braucht. Gips zieht Feuchtigkeit: offen gelagert klumpt er und bindet schlecht ab – trocken und gut verschlossen lagern. Reste nie in den Abfluss gießen, sie verstopfen ihn.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Gips wird beim Abbinden warm. Nie Hände oder andere Körperteile ganz in Gips eingießen – sie lassen sich nicht mehr herausziehen, und die Wärme kann Verbrennungen verursachen. Staub nicht einatmen, Kinder nur mit Aufsicht.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hornbach: Modelliergips 5 kg (Preis)",
+     "url": "https://www.hornbach.de/p/lugato-gips-modelliergips-weiss-5-kg/12865137/"
+    },
+    {
+     "titel": "toom: Modellgips 5 kg",
+     "url": "https://toom.de/p/modell-gips-5-kg/3050186"
+    },
+    {
+     "titel": "Bauhaus: Bastel-Modelliergips 1 kg (Preis)",
+     "url": "https://www.bauhaus.at/modelliermasse-bastelbeton/glorex-modelliergips-alabit/p/18532721"
+    },
+    {
+     "titel": "Lernhelfer: Gips (Chemie des Abbindens)",
+     "url": "https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/gips"
+    },
+    {
+     "titel": "Wikipedia: Gips",
+     "url": "https://de.wikipedia.org/wiki/Gips"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db13",
+   "unterthema": "basteln",
+   "titel": "Tapetenkleister für Pappmaché",
+   "ziel": "Kleister für Pappmaché, Laternen oder Masken – in großer Menge.",
+   "ueblicher_weg": "Spezial-Bastelkleister kaufen: kleine Packung mit 25 g für etwa 3,50–4 €.",
+   "kniff": "Im Baumarkt Tapetenkleister für Papiertapeten aus reiner Methylcellulose kaufen. 125 g kosten etwa 5–6,50 € und ergeben viele Liter Kleister.",
+   "schritte": [
+    "Auf der Packung prüfen: reine Methylcellulose, ohne Kunstharz und ohne Konservierungsmittel.",
+    "Pulver nach Packungsangabe in kaltes Wasser einrühren.",
+    "Quellen lassen, am besten über Nacht; dann noch einmal umrühren.",
+    "Zeitungspapier in Streifen reißen, durch den Kleister ziehen und in Schichten auflegen."
+   ],
+   "warum": "Methylcellulose ist abgewandelte Pflanzenfaser (Cellulose), die in Wasser zu einem klaren Gel aufquillt und beim Trocknen klebt. Bastelkleister für Kinder enthält denselben Stoff – nur in kleiner Packung. Spezialkleister für schwere Tapeten bekommen dagegen Kunstharze und Konservierer dazu; die sind fürs Basteln unnötig.",
+   "kosten": {
+    "ueblich_eur": 3.49,
+    "kniff_eur": 1.0,
+    "hinweis": "Pro 25 g Pulver: Bastelkleister 25 g 3,49–3,99 €; reiner Methylcellulose-Tapetenkleister 125 g 4,99–6,49 € (≈ 1,00–1,30 € je 25 g)."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Tapetenkleister für Papiertapeten (reine Methylcellulose)",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Tapetenkleister+Methylcellulose"
+    }
+   ],
+   "grenzen": "Nur Kleister aus reiner Methylcellulose ist gleichwertig. Vlies- und Spezialkleister enthalten oft Harze oder Biozide – nicht für Kinderhände. Angesetzter Kleister ohne Konservierer hält nur einige Tage.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Kleister (reine Methylcellulose für Pappmaché)",
+     "url": "https://de.wikipedia.org/wiki/Kleister"
+    },
+    {
+     "titel": "Wikipedia: Methylcellulose",
+     "url": "https://de.wikipedia.org/wiki/Methylcellulose"
+    },
+    {
+     "titel": "toom: Tapetenkleister Papier 125 g (reine Methylcellulose)",
+     "url": "https://toom.de/p/tapetenkleister-papier-transparent-125-g/8150284"
+    },
+    {
+     "titel": "Henkel: Technisches Datenblatt Kleister für Papiertapeten (PDF)",
+     "url": "https://datasheets.tdx.henkel.com/METYLAN-Papier-de_DE.pdf"
+    },
+    {
+     "titel": "Büromarkt: Bastel- und Tapetenkleister (Preise)",
+     "url": "https://www.bueromarkt-ag.de/tapetenkleister.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db14",
+   "unterthema": "basteln",
+   "titel": "Knetsilikon aus Kartusche und Stärke",
+   "ziel": "Eine einfache Gießform oder ein knetbares Gummi-Teil selbst herstellen.",
+   "ueblicher_weg": "Abformsilikon aus dem Fachhandel kaufen: 1 kg für etwa 22–40 €, Knetsilikon 250 g um 22 €.",
+   "kniff": "Normales Silikon aus der Kartusche (das nach Essig riecht) mit Speisestärke verkneten. Die Masse wird nach einigen Stunden gummiartig fest – bekannt als „Oogoo“.",
+   "schritte": [
+    "Handschuhe anziehen, gut lüften.",
+    "Etwa gleiche Mengen Silikon und Speisestärke in einer Schale verrühren und dann verkneten, bis die Masse nicht mehr klebt.",
+    "Zügig verarbeiten (etwa 10–15 Minuten): um das Modell drücken oder in Form bringen; das Modell vorher dünn mit Spülmittel einstreichen.",
+    "Einige Stunden aushärten lassen, dann entformen."
+   ],
+   "warum": "Essigvernetzendes Silikon härtet mit Feuchtigkeit aus der Luft – deshalb wird es in dicker Schicht nur langsam von außen nach innen fest. Speisestärke bringt Feuchtigkeit gleichmäßig in die ganze Masse und macht sie zugleich knetbar. So härtet sie durch und wird zu einem gummiartigen Block, ähnlich wie Abformmasse.",
+   "kosten": {
+    "ueblich_eur": 22.0,
+    "kniff_eur": 6.0,
+    "hinweis": "Für eine kleine Form: Knetsilikon 250 g 21,90 €; Silikonkartusche 310 ml 4–14 € (Baumarkt) plus Speisestärke. Abformsilikon 1 kg 22–40 €."
+   },
+   "zeit": {
+    "ueblich_min": 15,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Silikon (essigvernetzend), Kartusche",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Silikon+310+ml+transparent"
+    },
+    {
+     "was": "Kartuschenpistole",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Kartuschenpistole"
+    }
+   ],
+   "grenzen": "Nicht gleich gut bei feinen Details: Die Masse schrumpft beim Aushärten um etwa 10–15 % und gibt weniger scharf ab als echtes Abformsilikon. Nicht lebensmittelecht – keine Backformen oder Formen für Schokolade. Sanitärsilikon enthält oft Mittel gegen Schimmel; dafür Silikon ohne diese Zusätze wählen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Beim Aushärten wird Essigsäure frei: gut lüften, nicht in Augen oder Mund bringen, Handschuhe tragen. Nichts für kleine Kinder. Nicht mit Lebensmitteln in Kontakt bringen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Make: How to make cheap castable silicone",
+     "url": "https://makezine.com/article/science/how-to-make-cheap-castable-silicone"
+    },
+    {
+     "titel": "Hackaday: Oogoo, a home-made substitute",
+     "url": "https://hackaday.com/2010/10/11/oogoo-a-home-made-sugru-substitute"
+    },
+    {
+     "titel": "Hornbach: Abformsilikon (Preise)",
+     "url": "https://www.hornbach.at/p/abformsilikon-formbaumasse-hochelastisch-additionsvernetzend-2x-500-g/12183346/"
+    },
+    {
+     "titel": "OBI: Silikon 310 ml (Preis)",
+     "url": "https://www.obi.de/p/8215667/obi-sanitaer-silikon-weiss-310-ml"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "beleg_hinweis": "Mischverhältnis, Verarbeitungszeit und Schrumpf stammen aus Bastler-Anleitungen (Make, Hackaday), nicht aus Herstellerangaben."
+  },
+  {
+   "id": "db15",
+   "unterthema": "basteln",
+   "titel": "Gießharz im Großgebinde",
+   "ziel": "Epoxid-Gießharz für Schmuck, Untersetzer oder Tischplatten.",
+   "ueblicher_weg": "Kleine Bastel-Sets kaufen: 240 ml für etwa 17 € – das sind rund 70 € pro Liter.",
+   "kniff": "Wer mehr als ein kleines Projekt plant, kauft dasselbe Gießharz im Kilo-Gebinde: Je nach Größe zahlt man etwa 14–22 € pro Kilo statt 50–70 €.",
+   "schritte": [
+    "Gesamtmenge für das Projekt ausrechnen (Länge × Breite × Schichtdicke).",
+    "Gießharz für die passende Schichtdicke wählen – nicht Laminier- oder Beschichtungsharz.",
+    "Kilo-Preise vergleichen (Harz und Härter zusammen).",
+    "Genau nach Gewicht mischen, wie auf dem Datenblatt angegeben."
+   ],
+   "warum": "In der kleinen Bastelpackung und im großen Eimer steckt dieselbe Chemie: Epoxidharz und Härter vernetzen beim Mischen zu einem festen Kunststoff. Der hohe Bastelpreis bezahlt kleine Flaschen, Verpackung und Marke. Entscheidend für das Ergebnis ist der Harztyp (Gieß- oder Beschichtungsharz), nicht die Packungsgröße.",
+   "kosten": {
+    "ueblich_eur": 70.63,
+    "kniff_eur": 22.07,
+    "hinweis": "Pro Liter bzw. Kilo: Bastel-Gießharz 240 ml 16,95 € (70,63 €/l); 500-g-Set um 49,90 €/kg; 6,75-kg-Gebinde 148,95 € (22,07 €/kg, Baumarkt); andere Kilo-Gebinde 14–22 €/kg."
+   },
+   "zeit": {
+    "ueblich_min": 30,
+    "kniff_min": 30
+   },
+   "kaufen": [
+    {
+     "was": "Epoxid-Gießharz Kilo-Gebinde",
+     "wo": "Baumarkt oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Epoxidharz+Gie%C3%9Fharz+kg"
+    },
+    {
+     "was": "Nitril-Handschuhe",
+     "wo": "Baumarkt oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Nitrilhandschuhe"
+    }
+   ],
+   "grenzen": "Lohnt sich nur bei echtem Bedarf: Angebrochene Gebinde halten nicht ewig, Härter kann nachdunkeln. Zu dicke Schichten eines ungeeigneten Harzes werden beim Aushärten sehr heiß, vergilben oder reißen. Ein falsches Mischverhältnis verdirbt alles.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Flüssiges Epoxid kann Allergien auslösen – manchmal erst nach Wochen, und dann dauerhaft. Immer Nitril-Handschuhe und lange Ärmel tragen, gut lüften, Haut nicht berühren lassen. Nichts für Kinder. Ausgehärtetes Harz gilt als unbedenklich.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "DGUV/IFA: Praxishilfen Epoxidharze",
+     "url": "https://www.dguv.de/ifa/praxishilfen/praxishilfen-gefahrstoffe/epoxidharze/index.jsp"
+    },
+    {
+     "titel": "Suva: Epoxidharze und arbeitsmedizinische Aspekte",
+     "url": "https://www.suva.ch/de-ch/download/factsheets/epoxidharze-und-arbeitsmedizinische-aspekte/epoxidharze-und-arbeitsmedizinische-aspekte--3601-36.d"
+    },
+    {
+     "titel": "Hornbach: Epoxidharz-Artikelliste (Preise)",
+     "url": "https://www.hornbach.de/shop/Spachtelmasse/Epoxidharz/S28049/artikelliste.html"
+    },
+    {
+     "titel": "Wikipedia: Epoxidharz",
+     "url": "https://de.wikipedia.org/wiki/Epoxidharz"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db16",
+   "unterthema": "basteln",
+   "titel": "Holzleim statt Bastelkleber",
+   "ziel": "Papier, Pappe, Holz und Stoff fest verkleben – in Mengen.",
+   "ueblicher_weg": "Kleine Flaschen Bastelkleber kaufen: 120 ml für etwa 2,50 €.",
+   "kniff": "Weißen Holzleim (D2) aus dem Baumarkt nehmen. Er ist derselbe Dispersionskleber und kostet im großen Gebinde pro Kilo deutlich weniger.",
+   "schritte": [
+    "Weißleim D2 im größeren Gebinde kaufen.",
+    "In eine kleine Flasche mit Spitze umfüllen; für Papier mit wenig Wasser streichfähig verdünnen.",
+    "Dünn auftragen, Teile zusammendrücken.",
+    "Gut trocknen lassen – Holz eine Stunde oder länger pressen."
+   ],
+   "warum": "Weißleim ist eine Dispersion aus Polyvinylacetat (PVAc) in Wasser. Verdunstet das Wasser, verschmelzen die Kunststoffteilchen zu einem festen, klaren Film. Weißer Bastelkleber beruht auf derselben Art Dispersion. Im Baumarkt bezahlt man mehr Leim und weniger Verpackung.",
+   "kosten": {
+    "ueblich_eur": 20.75,
+    "kniff_eur": 12.6,
+    "hinweis": "Pro Kilo: Bastelkleber 120 ml 2,49 € (≈ 20,75 €/kg); Holzleim D2 750 g 9,45 € (12,60 €/kg, Baumarkt). Größere Gebinde sind oft noch günstiger."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 6
+   },
+   "kaufen": [
+    {
+     "was": "Weißleim / Holzleim D2",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Holzleim+D2"
+    }
+   ],
+   "grenzen": "Kinder-Bastelkleber sind oft auswaschbar; getrockneter Holzleim geht aus Kleidung kaum heraus. Für Kinderhände Kleber wählen, der als Kinder- oder Schulkleber ausgewiesen ist. Wasserfeste Leime (D3, D4) sind teurer und für Basteln unnötig.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Holzleim (Weißleim = PVAc-Dispersion)",
+     "url": "https://de.wikipedia.org/wiki/Holzleim"
+    },
+    {
+     "titel": "Wikipedia: Polyvinylacetat",
+     "url": "https://de.wikipedia.org/wiki/Polyvinylacetat"
+    },
+    {
+     "titel": "Hornbach: Holzleim D2 750 g (Preis)",
+     "url": "https://www.hornbach.de/p/uhu-holzleim-weissleim-original-d2-750-g/7448398/"
+    },
+    {
+     "titel": "Hornbach: Holzkaltleim 1 kg",
+     "url": "https://www.hornbach.de/p/baufan-holzkaltleim-weissleim-1-kg/2540285/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "beleg_hinweis": "Der Preis für Bastelkleber (120 ml 2,49 €) stammt aus einer Händler-Suchanzeige ohne eigene Seite; dass weißer Bastelkleber ebenfalls PVAc-Dispersion ist, ist allgemeines Fachwissen."
+  },
+  {
+   "id": "db17",
+   "unterthema": "apotheke",
+   "titel": "Ibuprofen ohne Markenaufpreis",
+   "ziel": "Ein gängiges Schmerzmittel für die Hausapotheke kaufen.",
+   "ueblicher_weg": "Zum bekannten Markenpräparat aus der Werbung greifen: 20 Tabletten Ibuprofen 400 mg für etwa 8–9 €.",
+   "kniff": "Auf der Packung nach Wirkstoff und Menge suchen – „Ibuprofen 400 mg“ – und das günstigste Präparat mit genau dieser Angabe nehmen. 20 Tabletten gibt es ab etwa 1,55 €.",
+   "schritte": [
+    "Auf der Markenpackung Wirkstoff, Menge pro Tablette und Darreichungsform ablesen (z. B. Ibuprofen 400 mg, Filmtablette).",
+    "In Apotheke oder Drogerie nach dem Präparat mit genau derselben Angabe fragen.",
+    "Packungsgröße vergleichen und den Preis pro Tablette ausrechnen.",
+    "Vor der Einnahme die Packungsbeilage lesen."
+   ],
+   "warum": "Ein Generikum enthält denselben Wirkstoff in derselben Menge wie das Original. Für die Zulassung muss der Hersteller zeigen, dass der Wirkstoff im Blut genauso ankommt (Bioäquivalenz): Die Werte müssen in einem engen Bereich um das Original liegen, in der Praxis weichen sie meist nur wenige Prozent ab. Verbrauchertester kommen zu dem Schluss, dass Generika so wirksam sind wie das Original. Unterschiede gibt es bei Hilfsstoffen, Farbe, Form und Preis.",
+   "kosten": {
+    "ueblich_eur": 7.99,
+    "kniff_eur": 1.55,
+    "hinweis": "Pro 20 Tabletten à 400 mg: Markenpräparat 7,99–8,89 € (Versandapotheke); Drogerie-Generikum 1,55 € (Drogerie), Generika in Versandapotheken 1,95–2,39 €."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 4
+   },
+   "kaufen": [
+    {
+     "was": "Ibuprofen 400 mg (Generikum)",
+     "wo": "Apotheke oder Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Ibuprofen+400+mg+20+St%C3%BCck"
+    }
+   ],
+   "grenzen": "Andere Salzformen (z. B. Lysinat) oder Schmelz- und Brausetabletten sind nicht 1:1 vergleichbar – gleiche Darreichungsform wählen; ein schnellerer Wirkungseintritt von Lysinat ist laut einer Studie nicht belegt. Wer Hilfsstoffe wie Laktose nicht verträgt, schaut auf die Liste der sonstigen Bestandteile. Kombipräparate (mit Koffein o. Ä.) raten Tester ab.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Allgemeine Information, kein medizinischer Rat. Schmerzmittel ohne ärztlichen Rat höchstens 4 Tage am Stück und nicht mehr als 10 Tage im Monat nehmen. Bei Magen-, Nieren- oder Herzerkrankungen, Asthma, in der Schwangerschaft, bei Kindern oder wenn man andere Medikamente nimmt: vorher in der Apotheke oder ärztlich fragen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Generikum (Bioäquivalenz, Hilfsstoffe)",
+     "url": "https://de.wikipedia.org/wiki/Generikum"
+    },
+    {
+     "titel": "Wikipedia: Bioäquivalenz",
+     "url": "https://de.wikipedia.org/wiki/Bio%C3%A4quivalenz"
+    },
+    {
+     "titel": "Stiftung Warentest: Generika – so gut wie das Original",
+     "url": "https://www.test.de/Generika-Medikamente-5104352-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Schmerzmittel – Einnahmedauer, Monopräparate",
+     "url": "https://www.test.de/presse/pressemitteilungen/Schmerzmittel-Viele-Mittel-helfen-bergen-aber-Risiken-5582817-0/"
+    },
+    {
+     "titel": "dm: Ibuprofen 400 mg, 20 Filmtabletten (Preis)",
+     "url": "https://www.dm.de/p/d/3087817/puren-ibu-puren-akut-400-mg-filmtabletten"
+    },
+    {
+     "titel": "DocMorris: Marken-Ibuprofen 400 mg (Preis)",
+     "url": "https://www.docmorris.de/dolormin-extra-400-mg-ibuprofen/00091089"
+    },
+    {
+     "titel": "Wikipedia: Ibuprofen (Lysinat-Studie)",
+     "url": "https://de.wikipedia.org/wiki/Ibuprofen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db18",
+   "unterthema": "apotheke",
+   "titel": "Allergietablette mit gleichem Wirkstoff",
+   "ziel": "Tabletten gegen Heuschnupfen für die Pollensaison besorgen.",
+   "ueblicher_weg": "Eine bekannte Marke kaufen: 20 Tabletten Cetirizin 10 mg für etwa 5,40 €.",
+   "kniff": "Ein Generikum mit „Cetirizin 10 mg“ und derselben Darreichungsform wählen. 20 Stück gibt es ab etwa 0,65–2,70 € – im Preisvergleich der Versandapotheken.",
+   "schritte": [
+    "Wirkstoff und Menge auf der gewohnten Packung ablesen (Cetirizindihydrochlorid 10 mg).",
+    "Im Apotheken-Preisvergleich oder vor Ort nach derselben Angabe suchen.",
+    "Versandkosten mitrechnen oder mit anderen Einkäufen bündeln.",
+    "Packungsbeilage lesen, besonders den Hinweis zur Müdigkeit."
+   ],
+   "warum": "Cetirizin blockiert die Andockstellen (H1-Rezeptoren) für Histamin, den Botenstoff, der bei Allergien Niesen, Jucken und tränende Augen auslöst. Diese Wirkung kommt vom Wirkstoff, und der ist in allen Präparaten derselbe. Generika müssen bei der Zulassung zeigen, dass sie im Körper gleich ankommen.",
+   "kosten": {
+    "ueblich_eur": 5.39,
+    "kniff_eur": 1.5,
+    "hinweis": "Pro 20 Tabletten à 10 mg: bekannte Marke 5,39 €; Generika 0,65–2,67 € zuzüglich möglicher Versandkosten (Preisvergleiche). 1,50 € ist ein mittlerer Wert dieser Spanne."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Cetirizin 10 mg (Generikum)",
+     "wo": "Apotheke oder Versandapotheke",
+     "link": "https://www.medizinfuchs.de/cetirizin.html"
+    }
+   ],
+   "grenzen": "Cetirizin kann bei manchen Menschen müde machen – egal welcher Hersteller. Bei Kindern, in Schwangerschaft und Stillzeit oder bei Nierenproblemen vorher fragen. Andere Wirkstoffe (z. B. Loratadin) sind nicht dasselbe Mittel.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Allgemeine Information, kein medizinischer Rat. Vor der Einnahme Packungsbeilage lesen; bei Unsicherheit, Dauergebrauch oder anderen Medikamenten in der Apotheke oder ärztlich beraten lassen. Kann die Fahrtüchtigkeit beeinträchtigen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Cetirizin",
+     "url": "https://de.wikipedia.org/wiki/Cetirizin"
+    },
+    {
+     "titel": "medizinfuchs: Cetirizin-Preisvergleich",
+     "url": "https://www.medizinfuchs.de/cetirizin.html"
+    },
+    {
+     "titel": "billiger.de: Cetirizin 10 mg, 20 Stück (Preise)",
+     "url": "https://www.billiger.de/pricelist/82256204-cetirizin-abz-10mg-filmtabletten-20-st"
+    },
+    {
+     "titel": "Wikipedia: Generikum",
+     "url": "https://de.wikipedia.org/wiki/Generikum"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db19",
+   "unterthema": "apotheke",
+   "titel": "Wirken Generika schwächer?",
+   "ziel": "Sicher sein, dass das billige Medikament genauso hilft.",
+   "ueblicher_weg": "Viele glauben, das Original wirke besser – „billig kann nicht gleich gut sein“ – und zahlen den Aufpreis.",
+   "kniff": "Beim Kauf rezeptfreier Mittel auf Wirkstoff, Menge und Darreichungsform achten. Stimmen die überein, ist das Generikum die gleiche Arznei zum kleineren Preis.",
+   "schritte": [
+    "Wirkstoff und Menge auf beiden Packungen vergleichen.",
+    "Darreichungsform vergleichen (Tablette, Brausetablette, Saft …).",
+    "Bei verschriebenen Medikamenten nichts eigenmächtig tauschen, sondern in der Apotheke oder Praxis fragen."
+   ],
+   "warum": "Generika dürfen erst auf den Markt, wenn das Patent abgelaufen ist und sie in Studien gezeigt haben, dass Menge und Geschwindigkeit der Aufnahme ins Blut dem Original entsprechen. Der niedrige Preis kommt daher, dass die teure Erforschung schon bezahlt ist – nicht von einem schwächeren Inhalt.",
+   "was_stimmt": "Falsch ist: „Generika sind schwächer als das Original.“ Richtig ist: Sie enthalten denselben Wirkstoff in derselben Menge und müssen gleich gut aufgenommen werden; Verbrauchertester sehen keinen Wirkungsunterschied. Ein wahrer Kern: Hilfsstoffe, Größe und Farbe können abweichen. Bei Wirkstoffen mit enger therapeutischer Breite (etwa bei Schilddrüse, Epilepsie oder Blutverdünnung) ist ein Wechsel nur mit ärztlicher Begleitung sinnvoll.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ersparnis je nach Mittel, oft ein Vielfaches – siehe Ibuprofen und Cetirizin."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Gilt nicht für Nahrungsergänzungsmittel oder Kosmetik mit ähnlichem Namen – nur für zugelassene Arzneimittel mit gleichem Wirkstoff. Wer auf einen Hilfsstoff allergisch reagiert, prüft die Liste der sonstigen Bestandteile.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Allgemeine Information, kein medizinischer Rat. Verschriebene Medikamente nie eigenmächtig absetzen oder tauschen.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apotheken Umschau: Stimmt es, dass Generika schlechter wirken?",
+     "url": "https://www.apotheken-umschau.de/print/au/ab26-07/stimmt-es-dass-generika-schlechter-wirken-als-die-originalpraeparate-1543757.html"
+    },
+    {
+     "titel": "Stiftung Warentest: Generika",
+     "url": "https://www.test.de/Generika-Medikamente-5104352-0/"
+    },
+    {
+     "titel": "Wikipedia: Generikum (enge therapeutische Breite)",
+     "url": "https://de.wikipedia.org/wiki/Generikum"
+    },
+    {
+     "titel": "Wikipedia: Bioäquivalenz",
+     "url": "https://de.wikipedia.org/wiki/Bio%C3%A4quivalenz"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db20",
+   "unterthema": "eigenmarken",
+   "titel": "Der Hersteller-Code im Oval",
+   "ziel": "Herausfinden, ob ein billiges Milch-, Käse- oder Wurstprodukt aus demselben Betrieb kommt wie die Marke.",
+   "ueblicher_weg": "Zur Marke greifen, weil man nicht weiß, wer die Eigenmarke herstellt.",
+   "kniff": "Auf tierischen Lebensmitteln das kleine Oval mit Buchstaben und Zahlen suchen (z. B. „DE BY 123 EG“). Es nennt den Betrieb, der das Produkt zuletzt verarbeitet oder verpackt hat – bei Marke und Eigenmarke vergleichbar.",
+   "schritte": [
+    "Auf Joghurt, Käse, Wurst oder Butter das ovale Kennzeichen suchen.",
+    "Länderkürzel, Bundesland-Kürzel und Betriebsnummer notieren.",
+    "Mit dem Oval auf der Markenpackung vergleichen.",
+    "Bei Bedarf die Nummer in der amtlichen Liste zugelassener Betriebe nachschlagen."
+   ],
+   "warum": "Für Lebensmittel tierischer Herkunft schreibt das EU-Recht dieses Identitätskennzeichen vor. Es steht für den zugelassenen Betrieb, nicht für die Marke. Steht auf zwei Packungen dieselbe Nummer, kommen sie aus demselben Werk. Viele Markenhersteller produzieren auch für Handelsmarken. Tests von Verbraucher-Magazinen finden bei Eigenmarken in der Regel eine Qualität auf Markenniveau.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Die Ersparnis hängt vom Produkt ab; Eigenmarken sind meist deutlich günstiger als die Marke. Kein verlässlicher Durchschnittswert belegt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Gleicher Betrieb heißt nicht gleiches Rezept: Werke stellen oft mehrere Varianten mit anderer Zusammensetzung her – Zutatenliste und Nährwerte vergleichen. Das Oval gibt es nur bei tierischen Lebensmitteln; bei Nudeln, Süßigkeiten oder Drogeriewaren hilft höchstens die Angabe „Hergestellt für …“ mit Adresse.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "LGL Bayern: Identitätskennzeichen bei tierischen Lebensmitteln",
+     "url": "https://www.lgl.bayern.de/lebensmittel/kennzeichnung/echtheit_herkunft/et_identitaetskennzeichen_tierische_lm.htm"
+    },
+    {
+     "titel": "Verbraucherzentrale: Zahlen, Zeichen, Codes und Siegel",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/zahlen-zeichen-codes-und-siegel-8382"
+    },
+    {
+     "titel": "Stiftung Warentest: Genusstauglichkeitszeichen – was bedeutet es?",
+     "url": "https://www.test.de/Genusstauglichkeitszeichen-Was-bedeutet-eigentlich-dieses-Zeichen-19555-0/"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Wer hinter der Eigenmarke steckt",
+     "url": "https://www.stuttgarter-zeitung.de/wirtschaft/aldi-lidl-oder-edeka-wie-kunden-erkennen-wer-hinter-der-eigenmarke-steckt-78857451.html"
+    },
+    {
+     "titel": "Öko-Test: Markenartikel vs. Eigenmarken – die Qualität stimmt in der Regel",
+     "url": "https://www.oekotest.de/essen-trinken/Markenartikel-vs-Eigenmarken-vom-Discounter-Die-Qualitaet-stimmt-in-der-Regel_98128_1.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db21",
+   "unterthema": "eigenmarken",
+   "titel": "Günstige Sonnencreme schützt genauso",
+   "ziel": "Zuverlässigen Sonnenschutz für Familie und Urlaub kaufen.",
+   "ueblicher_weg": "Teure Markensonnencreme kaufen, weil der höhere Preis mehr Schutz verspricht.",
+   "kniff": "Eine günstige Sonnencreme mit gutem aktuellem Testergebnis nehmen. Unter den Testsiegern der Verbrauchertester sind regelmäßig preiswerte Eigenmarken.",
+   "schritte": [
+    "Aktuelles Testergebnis nachsehen (Verbraucher-Testmagazine, jährlich im Frühsommer).",
+    "Lichtschutzfaktor passend zu Hauttyp und Reiseziel wählen.",
+    "Genug Creme kaufen – sparsames Auftragen senkt den Schutz stark.",
+    "Großzügig eincremen und nach dem Baden und Abtrocknen nachcremen."
+   ],
+   "warum": "Den Schutz liefern UV-Filter. In der EU dürfen dafür nur Stoffe aus einer festen Liste verwendet werden – günstige und teure Cremes greifen auf denselben Vorrat zurück. Ob der angegebene Lichtschutzfaktor erreicht wird, prüfen Tester im Labor. Dabei fallen mal teure, mal billige Produkte durch; ein Zusammenhang mit dem Preis zeigt sich nicht.",
+   "kosten": {
+    "ueblich_eur": 21.52,
+    "kniff_eur": 1.46,
+    "hinweis": "Pro 100 ml: Spanne im Sonnenschutz-Test der Stiftung Warentest 1,46–21,52 €. Gute Produkte gibt es am unteren Ende der Spanne."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Sonnencreme LSF 30 oder 50 (Eigenmarke)",
+     "wo": "Drogerie oder Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Sonnencreme+LSF+50"
+    }
+   ],
+   "grenzen": "Billig ist nicht automatisch gut – auch günstige Cremes fallen manchmal durch. Ein Test prüft einzelne Proben; Rezepturen können sich ändern. Teurere Produkte punkten manchmal mit Hautgefühl oder Duft, nicht mit Schutz. „Wasserfest“ heißt nur: Nach zweimal Baden ist noch etwa die Hälfte des Schutzes da.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Sonnencreme ist nur ein Teil des Schutzes: Mittagssonne meiden, Kleidung, Hut und Schatten nutzen. Für Babys und Kleinkinder gelten eigene Regeln – ärztlich fragen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Sonnenschutzmittel im Test",
+     "url": "https://www.test.de/thema/sonnenschutzmittel/"
+    },
+    {
+     "titel": "Blick: Günstigste Sonnencreme schlägt im Test teure Marken (Juni 2025)",
+     "url": "https://www.blick.ch/wirtschaft/preis-und-qualitaet-die-guenstigste-sonnencreme-schlaegt-im-test-teure-marken-id22142551.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Dass alle in der EU verkauften Cremes UV-Filter aus derselben zugelassenen Liste nutzen, ist allgemeines Fachwissen (EU-Kosmetikrecht), hier nicht eigens mit Quelle belegt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db22",
+   "unterthema": "eigenmarken",
+   "titel": "Waschpulver der Eigenmarke",
+   "ziel": "Weiße und helle Wäsche sauber bekommen.",
+   "ueblicher_weg": "Das bekannte Markenwaschmittel kaufen: etwa 34 Cent pro Waschgang.",
+   "kniff": "Ein Vollwaschmittel-Pulver der Drogerie- oder Discounter-Eigenmarke nehmen. Im Test 2025 wuschen solche Pulver für 16 Cent pro Waschgang sogar etwas besser als ein Markenprodukt für 34 Cent.",
+   "schritte": [
+    "Für Weißes und Helles ein Vollwaschmittel als Pulver wählen, für Buntes ein Colorwaschmittel.",
+    "Wasserhärte beim Wasserversorger erfragen.",
+    "Nach Härte und Verschmutzung dosieren – nicht nach Gefühl.",
+    "Messbecher behalten und immer gleich dosieren."
+   ],
+   "warum": "Ein Vollwaschmittel besteht aus denselben Bausteinen: Tenside lösen Schmutz, Enzyme zerlegen Eiweiß, Stärke und Fett, Bleiche entfernt Obst- oder Teeflecken, Enthärter binden Kalk. Pulver kann Sauerstoffbleiche enthalten, flüssige Mittel nicht – deshalb schneiden Pulver bei Flecken oft besser ab. Diese Bausteine gibt es bei Eigenmarken genauso.",
+   "kosten": {
+    "ueblich_eur": 0.34,
+    "kniff_eur": 0.16,
+    "hinweis": "Pro Waschgang (Stiftung Warentest 4/2025): Eigenmarken-Pulver 16 Cent, Note 1,6; Marken-Universalmittel 34 Cent, Note 1,9."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Vollwaschmittel-Pulver (Eigenmarke)",
+     "wo": "Drogerie oder Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Vollwaschmittel+Pulver"
+    }
+   ],
+   "grenzen": "Vollwaschmittel mit Bleiche können Buntes ausbleichen – für farbige Wäsche Colorwaschmittel, für Wolle und Seide Feinwaschmittel nehmen. Testergebnisse gelten für die geprüfte Rezeptur; Eigenmarken wechseln manchmal den Hersteller.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Vollwaschmittel im Test",
+     "url": "https://www.test.de/thema/waschmittel/"
+    },
+    {
+     "titel": "Stiftung Warentest: Waschmittel – Pulver ist besser",
+     "url": "https://www.test.de/Waschmittel-Pulver-ist-besser-4324833-0"
+    },
+    {
+     "titel": "Heidelberg24: Eigenmarken-Waschmittel schlägt Markenprodukte (Test 4/2025)",
+     "url": "https://www.heidelberg24.de/verbraucher/einkauf-test/denkmit-waschmittel-test-schlaegt-teure-markenprodukte-94516317.html"
+    },
+    {
+     "titel": "Öko-Test: Was kostet eigentlich einmal Wäschewaschen?",
+     "url": "https://www.oekotest.de/geld-versicherungen/1x-Waeschewaschen-Was-kostet-das-eigentlich_13395_1.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db23",
+   "unterthema": "technik",
+   "titel": "Kompatible Druckerpatronen",
+   "ziel": "Mit dem Tintenstrahldrucker zu Hause drucken, ohne dass die Tinte mehr kostet als der Drucker.",
+   "ueblicher_weg": "Immer die Originalpatronen des Druckerherstellers nachkaufen.",
+   "kniff": "Patronen von Fremdherstellern nehmen, die in Tests gut abgeschnitten haben. Verbrauchertester fanden bei mehr als der Hälfte rund 60 % Ersparnis pro Seite, teils bis 90 % – bei fast gleicher Druckqualität.",
+   "schritte": [
+    "Genaue Patronennummer aus dem Drucker oder der Anleitung ablesen.",
+    "Testergebnisse für den eigenen Druckerhersteller nachlesen – die Qualität schwankt je Marke.",
+    "Preis pro Seite vergleichen, nicht den Packungspreis (Reichweite steht auf der Packung).",
+    "Vor Software-Updates des Druckers in Foren oder beim Patronenanbieter prüfen, ob die Patronen danach noch erkannt werden."
+   ],
+   "warum": "Druckerhersteller verkaufen Geräte oft günstig und verdienen an der Tinte. Tinte ist aber ein austauschbarer Stoff aus Farbmitteln, Wasser und Zusätzen. Fremdhersteller bauen Patrone und Chip nach und füllen eigene Tinte ein. Wo das gut gemacht ist, entsteht dasselbe Druckbild. Und: Die Garantie bleibt – will der Hersteller sie wegen Fremdtinte verweigern, muss er den Schaden durch die Tinte nachweisen.",
+   "kosten": {
+    "ueblich_eur": 0.118,
+    "kniff_eur": 0.043,
+    "hinweis": "Pro Textseite, Beispiel aus Stiftung Warentest 4/2022: Original 11,8 Cent, geprüfte Alternative 4,3 Cent (andere noch billiger). Farbfoto-Beispiel: Original etwa 1,60 €, Alternative 0,10 €."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Kompatible Patronen (Patronennummer eintragen)",
+     "wo": "online oder Elektronikmarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kompatible+Druckerpatronen"
+    }
+   ],
+   "grenzen": "Nicht jede Alternative ist besser: Bei einer Druckermarke waren Fremdpatronen im Test merklich schlechter, einzelne Nachbauten pro Seite sogar teurer als das Original. Fotos mit manchen Fremdtinten bleichen schneller aus. Updates der Druckersoftware können Fremdpatronen sperren.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Druckerpatronen – großes Sparpotenzial, Probleme bei Kompatibilität",
+     "url": "https://www.test.de/Druckerpatronen-Grosses-Sparpotenzial-Probleme-bei-Kompatibilitaet-4852283-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Druckerpatronen im Test",
+     "url": "https://www.test.de/Druckerpatronen-im-Test-4852283-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Dauertest – mit Fremdtinten über 90 % sparen",
+     "url": "https://www.test.de/presse/pressemitteilungen/Drucker-Dauertest-Mit-Fremdtinten-problemlos-ueber-90-Prozent-sparen-1497636-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Wenn billige Fremdtinte den Drucker beschädigt (Garantie)",
+     "url": "https://www.test.de/Druckerpatronen-Wenn-billige-Fremdtinte-den-Drucker-beschaedigt-5017483-0/"
+    },
+    {
+     "titel": "t-online: Druckerpatronen-Test – teuer ist oft nicht besser",
+     "url": "https://www.t-online.de/ratgeber/id_86597998/druckerpatronen-test-bei-stiftung-warentest-teuer-ist-oft-nicht-besser.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db24",
+   "unterthema": "technik",
+   "titel": "Reparatur statt Neugerät",
+   "ziel": "Eine kaputte Waschmaschine, einen Staubsauger oder ein Handy wieder zum Laufen bringen.",
+   "ueblicher_weg": "Bei einem Defekt gleich ein neues Gerät kaufen.",
+   "kniff": "Erst reparieren lassen: Seit dem 31. Juli 2026 verlängert sich die Gewährleistung um 12 Monate, wenn man im Garantiefall Reparatur statt Austausch wählt. Für bestimmte Geräte müssen Hersteller auch danach eine Reparatur anbieten – gegen angemessene Bezahlung.",
+   "schritte": [
+    "Gerät noch in der Gewährleistung? Beim Händler Reparatur verlangen – das bringt 12 Monate extra.",
+    "Nach Ablauf: beim Hersteller nach Reparatur und Ersatzteilpreis fragen (Pflicht u. a. für Waschmaschinen, Geschirrspüler, Kühlgeräte, Staubsauger, Handys und Tablets).",
+    "Kostenvoranschlag mit dem Neupreis vergleichen.",
+    "Nach einem Reparaturbonus des Bundeslandes schauen; kleine Defekte im Repair-Café prüfen lassen."
+   ],
+   "warum": "Meist geht nur ein Teil kaputt: eine Pumpe, ein Akku, ein Display, ein Kohlebürsten-Satz. Das Ersatzteil liefert genau dieselbe Funktion wie im neuen Gerät. Das neue EU-Recht auf Reparatur (Richtlinie 2024/1799) soll genau das wieder lohnend machen: Ersatzteile zu fairen Preisen und Reparaturpflichten für die Hersteller.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Stark abhängig von Gerät und Defekt. Einige Bundesländer zahlen einen Reparaturbonus (z. B. Sachsen bis zu 50 %, höchstens 200 € je Reparatur); Angebote ändern sich."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Die Herstellerpflicht gilt nur für die Gerätearten auf der EU-Liste und nicht kostenlos. Bei sehr alten, ineffizienten Geräten (z. B. Kühlschränke) kann ein Neugerät über die Stromkosten günstiger sein. Selbst an Netzstrom-Geräten schrauben ist gefährlich – das gehört in Fachhände.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Geräte, die am Netzstrom hängen, nicht selbst öffnen oder reparieren – Lebensgefahr durch Stromschlag. Reparaturen an Netzgeräten nur durch Fachbetriebe.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale Niedersachsen: Neues Recht auf Reparatur erklärt",
+     "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/neues-recht-auf-reparatur-anspruch-auf-reparatur-und-laengere-gewaehrleistung-erklaert-123854"
+    },
+    {
+     "titel": "Europäisches Verbraucherzentrum: Recht auf Reparatur",
+     "url": "https://www.evz.de/?p=8679"
+    },
+    {
+     "titel": "DIHK: Recht auf Reparatur – reparieren statt wegwerfen",
+     "url": "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/recht-regeln-und-sicherheit/gesetzliche-neuregelungen/recht-auf-reparatur-reparieren-statt-wegwerfen-141686"
+    },
+    {
+     "titel": "Handwerksblatt: Reparaturbonus in Sachsen ist zurück",
+     "url": "https://www.handwerksblatt.de/themen-specials/reparieren-statt-wegwerfen/reparaturbonus-in-sachsen-ist-zurueck"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db25",
+   "unterthema": "technik",
+   "titel": "Akkus statt Einwegbatterien",
+   "ziel": "Fernbedienungen, Spielzeug, Taschenlampen und Controller mit Strom versorgen.",
+   "ueblicher_weg": "Immer wieder neue Alkali-Batterien kaufen.",
+   "kniff": "Einmal NiMH-Akkus mit geringer Selbstentladung („ready to use“) und ein Ladegerät kaufen. Ein Satz guter Akkus ersetzt laut Test mehr als 150 Einwegbatterien.",
+   "schritte": [
+    "Akkus mit dem Hinweis „geringe Selbstentladung“ oder „vorgeladen“ wählen.",
+    "Ein Ladegerät für NiMH-Akkus kaufen, möglichst mit Einzelschacht-Überwachung.",
+    "Leere Akkus aufladen statt wegwerfen.",
+    "Für Rauchmelder und sehr selten genutzte Geräte weiter langlebige Batterien nehmen."
+   ],
+   "warum": "Eine Alkali-Batterie liefert 1,5 Volt, ein NiMH-Akku 1,2 Volt. Das klingt nach weniger, reicht aber für die meisten Geräte, weil die Spannung einer Batterie beim Entladen ohnehin schnell unter 1,2 Volt sinkt, während der Akku seine Spannung lange hält. Akkus mit geringer Selbstentladung verlieren im Jahr nur etwa 15 % ihrer Ladung und halten Hunderte Ladezyklen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 4.99,
+    "hinweis": "Vier AA-Akkus 2100 mAh der Drogerie-Eigenmarke 3,99–4,99 €, dazu ein Ladegerät. Laut einem Händler-Testbericht rechnet sich das nach 5–6 Ladungen. Den Batteriepreis haben wir nicht eigens belegt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "NiMH-Akkus AA, geringe Selbstentladung",
+     "wo": "Drogerie, Elektronikmarkt oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=NiMH+Akku+AA+2100"
+    },
+    {
+     "was": "Ladegerät für NiMH-Akkus",
+     "wo": "Elektronikmarkt oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Ladeger%C3%A4t+NiMH+AA"
+    }
+   ],
+   "grenzen": "Manche Geräte zeigen mit 1,2 Volt früher „leer“ an oder laufen schwächer. In Rauchmeldern, Uhren und Fernbedienungen, die jahrelang mit einer Batterie auskommen, lohnen Akkus kaum. Nach vielen Schnellladungen verlieren auch gute Akkus Kapazität.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur Akkus laden, nie Einwegbatterien – sie können auslaufen oder platzen. Ladegerät passend zum Akku-Typ verwenden. Alte Akkus und Batterien gehören in die Sammelbox im Handel, nicht in den Hausmüll.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Top-Akkus ersetzen mehr als 150 Batterien",
+     "url": "https://www.test.de/Akkus-und-Ladegeraete-Top-Akkus-im-Test-ersetzen-mehr-als-150-Batterien-4721461-0/"
+    },
+    {
+     "titel": "Wikipedia: Nickel-Metallhydrid-Akkumulator (1,2 V, Selbstentladung)",
+     "url": "https://de.wikipedia.org/wiki/Nickel-Metallhydrid-Akkumulator"
+    },
+    {
+     "titel": "Rossmann: NiMH-Akkus AA 2100 mAh (Preis)",
+     "url": "https://www.rossmann.de/de/haushalt-rubin-nimh-akkus-2100-mah-aa/p/4068134111890"
+    },
+    {
+     "titel": "Galaxus: Akkus im Saldo-Test – die günstigen schlagen die teuren",
+     "url": "https://www.galaxus.at/de/page/akkus-im-saldo-test-die-guenstigen-schlagen-die-teuren-41922"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Dass die Spannung von Alkali-Batterien beim Entladen schnell sinkt, ist allgemeines Fachwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db26",
+   "unterthema": "technik",
+   "titel": "Neues Gerät ohne Netzteil kaufen",
+   "ziel": "Ein neues Handy, Tablet, Kopfhörer oder einen Laptop laden.",
+   "ueblicher_weg": "Bei jedem Gerät ein neues Netzteil mitkaufen – die Schublade quillt über.",
+   "kniff": "Das vorhandene USB-C-Netzteil weiterverwenden und das Gerät, wo angeboten, ohne Netzteil kaufen. Seit 2024 (Handys, Kleingeräte) und April 2026 (Laptops) haben neue Geräte in der EU USB-C und müssen auch ohne Netzteil erhältlich sein.",
+   "schritte": [
+    "Auf dem neuen Gerät oder der Packung das Ladesymbol lesen: Es zeigt, wie viel Watt es mindestens und höchstens braucht und ob es USB PD (Schnellladen) kann.",
+    "Auf dem vorhandenen Netzteil die Watt-Angabe prüfen.",
+    "Reicht das Netzteil, das Gerät ohne Netzteil kaufen.",
+    "Für Laptops über 60 Watt ein Kabel nehmen, das für diese Leistung ausgewiesen ist."
+   ],
+   "warum": "USB-C mit dem Standard „USB Power Delivery“ ist eine gemeinsame Sprache: Netzteil und Gerät handeln aus, mit welcher Spannung und Stromstärke geladen wird. Ein gutes 65-Watt-Netzteil lädt deshalb das Handy genauso sicher wie den Laptop. Das Netzteil im Karton wäre technisch dasselbe Teil noch einmal.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ersparnis = Preis des nicht gekauften Netzteils; je nach Leistung unterschiedlich, hier nicht beziffert."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Ein schwaches Netzteil lädt einen Laptop nur langsam oder gar nicht. Nicht jedes Kabel kann hohe Leistung übertragen. Billige No-Name-Netzteile ohne Prüfzeichen meiden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "t-online: Laptop kaufen – ab jetzt gilt USB-C-Pflicht",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101213502/laptop-kaufen-ab-jetzt-gilt-usb-c-pflicht-das-sollten-kaeufer-wissen.html"
+    },
+    {
+     "titel": "Ebner Stolz: USB-C-Pflicht in der EU – Änderungen 2026",
+     "url": "https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/wirtschaftsrecht-commercial/usb-c-pflicht-eu-aenderungen-2026-106316.html"
+    },
+    {
+     "titel": "GameStar: Was ist eigentlich Power Delivery? (Kabel über 60 W)",
+     "url": "https://www.gamestar.de/artikel/was-ist-eigentlich-power-delivery,3434479.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db27",
+   "unterthema": "technik",
+   "titel": "Generalüberholt statt neu",
+   "ziel": "Ein gutes Smartphone oder Tablet für weniger Geld.",
+   "ueblicher_weg": "Das Gerät neu zum vollen Preis kaufen.",
+   "kniff": "Ein generalüberholtes („refurbished“) Gerät bei einem gut getesteten Händler kaufen. Im Test waren solche Handys im Schnitt rund ein Drittel billiger als neu, beim besten Shop etwa halb so teuer.",
+   "schritte": [
+    "Händler wählen, die in Tests gut abgeschnitten haben.",
+    "Zustandsklasse, Akku-Zustand und Gewährleistungsdauer im Angebot lesen.",
+    "Gerät nach Erhalt sofort prüfen: Akku, Kamera, Display, Tasten, Lautsprecher, Mobilfunk.",
+    "Bei Mängeln innerhalb der Frist zurückgeben oder reklamieren."
+   ],
+   "warum": "Ein generalüberholtes Gerät ist ein gebrauchtes, das geprüft, gereinigt, bei Bedarf repariert und zurückgesetzt wurde. Technisch ist es dasselbe Modell mit derselben Rechenleistung und Kamera. Den Preisunterschied macht der Wertverlust nach dem ersten Verkauf.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Im Test (Stiftung Warentest 3/2023) im Schnitt etwa 1/3 günstiger als neu, beim besten Shop etwa 50 %."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 30
+   },
+   "kaufen": [
+    {
+     "was": "Generalüberholtes Smartphone",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=refurbished+Smartphone"
+    }
+   ],
+   "grenzen": "Im Test hatten 9 von 45 Handys inakzeptable Mängel, nur 6 von 9 Shops waren gut. Die Gewährleistung darf bei Gebrauchtware auf ein Jahr verkürzt sein. Ältere Modelle bekommen früher keine Sicherheits-Updates mehr – vor dem Kauf prüfen, wie lange noch.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: Onlineshops für refurbished Smartphones im Test",
+     "url": "https://www.test.de/Onlineshops-fuer-refurbished-Smartphones-im-Test-5086377-0/"
+    },
+    {
+     "titel": "Stiftung Warentest: Sechs von neun Shops sind gut (Pressemitteilung)",
+     "url": "https://www.test.de/presse/pressemitteilungen/Generalueberholte-Handys-Sechs-von-neun-getesteten-Onlineshops-sind-gut-5973195-0/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db28",
+   "unterthema": "technik",
+   "titel": "Neuer Akku statt neues Handy",
+   "ziel": "Ein Handy, dessen Akku nicht mehr durch den Tag hält, weiter nutzen.",
+   "ueblicher_weg": "Ein neues Handy kaufen, weil „der Akku hin ist“.",
+   "kniff": "Nur den Akku tauschen lassen – beim Hersteller-Service oder in einer Fachwerkstatt. Das Handy ist danach so ausdauernd wie neu, kostet aber nur einen Bruchteil.",
+   "schritte": [
+    "In den Einstellungen den Akku-Zustand ansehen (viele Handys zeigen die verbleibende Kapazität).",
+    "Beim Hersteller-Service oder einer Werkstatt den Preis für den Akkutausch erfragen.",
+    "Mit dem Preis eines neuen Geräts vergleichen und prüfen, wie lange das Handy noch Updates bekommt.",
+    "Daten vorher sichern."
+   ],
+   "warum": "Lithium-Ionen-Akkus altern mit jeder Ladung und mit der Zeit, besonders bei Wärme und dauernd vollem Akku – die Kapazität sinkt. Prozessor, Display und Kamera altern dagegen kaum. Ein frischer Akku stellt genau das wieder her, was nachgelassen hat. Ab 18. Februar 2027 schreibt die EU-Batterieverordnung vor, dass Akkus in Handys und Tablets grundsätzlich vom Nutzer selbst tauschbar sein müssen – mit Ausnahmen für besonders langlebige, wasserdichte Geräte.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Preis für den Akkutausch je nach Modell und Anbieter sehr verschieden; hier nicht beziffert. Neugerät oft ein Vielfaches."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Lohnt nicht, wenn das Handy bald keine Sicherheits-Updates mehr bekommt oder andere Teile defekt sind. Viele aktuelle Premium-Handys fallen unter die Ausnahmen der Verordnung und bleiben verklebt. Billige Nachbau-Akkus können schwächer oder unsicher sein.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Verklebte Akkus nicht selbst heraushebeln: Ein beschädigter Lithium-Akku kann brennen. Aufgeblähte Akkus nicht weiter laden, nicht durchstechen und zur Sammelstelle bringen. Selbst tauschen nur, wenn das Gerät dafür gebaut ist.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: EU-Batterieverordnung – austauschbare Akkus bald Pflicht",
+     "url": "https://www.test.de/EU-Batterieverordnung-Austauschbare-Akkus-sind-bald-Pflicht-6321797-0/"
+    },
+    {
+     "titel": "futurezone: EU-Batterieverordnung – Fragen und Antworten",
+     "url": "https://futurezone.at/netzpolitik/eu-batterie-verordnung-austauschbar-akku-pflicht-smartphone-tablet-fragen-antworten/402531319"
+    },
+    {
+     "titel": "vol.at: Nicht alle Geräte brauchen Wechselakkus",
+     "url": "https://www.vol.at/neue-entscheidung-der-eu-nicht-alle-geraete-brauchen-wechselakkus/10324976"
+    },
+    {
+     "titel": "Wikipedia: Lithium-Ionen-Akkumulator (Alterung)",
+     "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db29",
+   "unterthema": "irrtuemer",
+   "titel": "Gips aus der Erde ernten?",
+   "ziel": "Gips zum Basteln umsonst bekommen – aus Gartenerde, Blumenerde oder vom Feld.",
+   "ueblicher_weg": "Man hört, Gips stecke im Boden oder in der Blumenerde, und man könne ihn herausholen.",
+   "kniff": "Nicht suchen, kaufen: Modellgips aus dem Baumarkt kostet etwa 1,20 € pro Kilo. Gips aus Erde zu gewinnen ist praktisch unmöglich und würde viel mehr kosten.",
+   "schritte": [
+    "Für Bastelprojekte Modellgips im 5-kg-Sack im Baumarkt kaufen (siehe „Modellgips aus dem Baumarkt“).",
+    "Für den Garten, falls ein schwerer Lehmboden lockerer werden soll: Düngegips aus dem Gartenhandel nach Beratung verwenden."
+   ],
+   "warum": "Gips (Calciumsulfat-Dihydrat) ist ein natürliches Mineral. In Deutschland stammt er vor allem aus Gesteinslagern, die vor Jahrmillionen beim Eindunsten eines Meeres entstanden sind, und aus der Rauchgasreinigung von Kohlekraftwerken („REA-Gips“). Im Boden ist er dagegen nur in Spuren fein verteilt und löst sich langsam im Regenwasser – etwa 2 Gramm pro Liter. Es gibt keine Möglichkeit, ihn zu Hause sinnvoll von Erde, Sand und Humus zu trennen.",
+   "was_stimmt": "Ein wahrer Kern: Gips kommt in der Natur vor, und Landwirte und Gärtner streuen ihn sogar auf den Boden – als Bodenverbesserer für schwere Lehmböden und als Calcium- und Schwefeldünger (schon im 18. Jahrhundert warb der „Gipsapostel“ J. F. Mayer dafür). Auch manche Phosphatdünger enthalten Gips. Aber: Was im Boden landet, ist fein verteilt und löst sich auf. Blumenerde besteht aus Torf oder Kompost, Ton, Kalk und Dünger – „erntbaren“ Gips enthält sie nicht. Aus echtem Gipsgestein kann man durch Erhitzen tatsächlich gebrannten Gips machen; früher geschah das sogar im Backofen. Gipsgestein in der Natur zu sammeln ist in Schutzgebieten aber verboten, und der Baumarkt ist billiger.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.23,
+    "hinweis": "Pro Kilo Modellgips im 5-kg-Sack (6,15 €, Baumarkt). Gips „ernten“: kein realistischer Preis, weil es praktisch nicht geht."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [
+    {
+     "was": "Modellgips 5 kg",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Modellgips+5+kg"
+    }
+   ],
+   "grenzen": "In sehr trockenen Gegenden der Welt gibt es Böden mit viel Gips – in Mitteleuropa ist das die Ausnahme. Düngegips im Garten hilft nur bei bestimmten Böden; bei sauren Böden ist Kalk das Mittel der Wahl.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Gips (Löslichkeit, Lagerstätten, REA-Gips, Gipsapostel, Brennen)",
+     "url": "https://de.wikipedia.org/wiki/Gips"
+    },
+    {
+     "titel": "Umweltbundesamt: Factsheet Gips (PDF)",
+     "url": "https://www.umweltbundesamt.de/sites/default/files/medien/3521/dokumente/factsheet_gips_fi_barrierefrei.pdf"
+    },
+    {
+     "titel": "Landwirtschaftsministerium Luxemburg: Gips-Kalk-Versuchsbericht 2022 (PDF)",
+     "url": "https://agriculture.public.lu/dam-assets/veroeffentlichungen/berichte/innovation-forschung/gips-kalk-power-bericht-2022.pdf"
+    },
+    {
+     "titel": "Planet Wissen: Gips und Alabaster",
+     "url": "https://www.planet-wissen.de/technik/werkstoffe/alabaster/pwiegips100.html"
+    },
+    {
+     "titel": "Hornbach: Modelliergips 5 kg (Preis)",
+     "url": "https://www.hornbach.de/p/lugato-gips-modelliergips-weiss-5-kg/12865137/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Dass manche Phosphatdünger (Superphosphat) Gips enthalten, dass Blumenerde keinen nennenswerten Gips enthält und dass Sammeln in Schutzgebieten verboten ist, ist allgemeines Fachwissen ohne eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db30",
+   "unterthema": "irrtuemer",
+   "titel": "Natron und Essig zusammen?",
+   "ziel": "Mit Hausmitteln besonders kräftig putzen.",
+   "ueblicher_weg": "Natron und Essig zusammenkippen, weil es so schön sprudelt – das muss ja wirken.",
+   "kniff": "Die beiden getrennt einsetzen: Essig oder Zitronensäure gegen Kalk, Natron gegen Fett und Gerüche. Zusammen heben sie sich fast auf.",
+   "schritte": [
+    "Bei Kalk: nur Säure (verdünnte Essigessenz oder Zitronensäure).",
+    "Bei Fett, Angebranntem oder Geruch: nur Natron als Paste oder Lösung.",
+    "Wer beides braucht: nacheinander, mit Wasser dazwischen."
+   ],
+   "warum": "Natron ist eine schwache Lauge, Essig eine Säure. Treffen sie aufeinander, neutralisieren sie sich: Es entstehen Kohlendioxid (das Sprudeln), Wasser und gelöstes Natriumacetat. Übrig bleibt eine schwach salzige Lösung, die kaum besser reinigt als Wasser. Das Schäumen sieht aktiv aus, ist aber vor allem Gas, das entweicht.",
+   "was_stimmt": "Falsch ist: „Natron plus Essig ist ein Super-Reiniger.“ Richtig ist: Die beiden verbrauchen sich gegenseitig. Verbraucherschützer und der Herstellerverband für Reinigungsmittel weisen darauf hin. Ein wahrer Kern: Die Sprudelbläschen können lockeren Schmutz kurz bewegen – etwa in einem leicht verstopften Abfluss –, aber eine Saugglocke wirkt dort meist besser.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Getrennt eingesetzt braucht man weniger Mittel, weil keins vom anderen verbraucht wird."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Keine – außer: Für echte Verstopfungen hilft kein Hausmittel-Sprudel; dann mechanisch (Saugglocke, Spirale) oder Fachbetrieb.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ZDFheute: Natron – Putzen, Sodbrennen, Unkraut (Verbraucherzentrale Bayern)",
+     "url": "https://www.zdfheute.de/ratgeber/natron-putzen-sodbrennen-unkraut-grundstoff-100.html"
+    },
+    {
+     "titel": "Rheinpfalz: Einfach putzen – so geht’s (IKW)",
+     "url": "https://www.rheinpfalz.de/wirtschaft_artikel,-einfach-putzen-so-gehts-_arid,5287904.html"
+    },
+    {
+     "titel": "Wikipedia: Natriumhydrogencarbonat",
+     "url": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "beleg_hinweis": "Der „wahre Kern“ zum Abfluss ist allgemeines Wissen."
+  },
+  {
+   "id": "db31",
+   "unterthema": "irrtuemer",
+   "titel": "E10 schadet dem Motor?",
+   "ziel": "Beim Tanken sparen, ohne das Auto zu gefährden.",
+   "ueblicher_weg": "Aus Sorge um den Motor teureres Super E5 tanken.",
+   "kniff": "Prüfen, ob das Auto E10 verträgt – das tun fast alle Benziner – und dann E10 tanken. Es kostet meist 4–6 Cent pro Liter weniger.",
+   "schritte": [
+    "In der Verträglichkeitsliste der Deutschen Automobil Treuhand (DAT) oder beim Hersteller nach dem eigenen Modell suchen; oft steht es auch im Tankdeckel oder in der Anleitung.",
+    "Steht das Auto drauf: einfach E10 tanken, Mischen mit E5 ist kein Problem.",
+    "Für Motorrad, Oldtimer, Rasenmäher und Kleingeräte eigens nachsehen."
+   ],
+   "warum": "E10 ist Superbenzin mit bis zu 10 % Bioethanol statt bis zu 5 %. Die Mindest-Oktanzahl ist dieselbe (95). Ethanol enthält etwas weniger Energie als Benzin, deshalb steigt der Verbrauch um etwa 1,5 % – das sind meist weniger als 0,3 Liter auf 100 Kilometer. Der Preisvorteil ist größer als dieser Mehrverbrauch.",
+   "was_stimmt": "Falsch ist: „E10 macht den Motor kaputt.“ Richtig ist: Laut Automobilclub vertragen fast alle Benziner E10; für die wenigen Ausnahmen gibt es eine Liste. Ein wahrer Kern: Der Verbrauch steigt ein wenig, sodass die Ersparnis kleiner ist als der Preisunterschied an der Zapfsäule – aber unterm Strich bleibt sie.",
+   "kosten": {
+    "ueblich_eur": 87.5,
+    "kniff_eur": 86.28,
+    "hinweis": "Rechenbeispiel pro 50 Liter E5, Preise angenommen: E5 1,75 €/l = 87,50 €; E10 5 Cent billiger, 1,5 % mehr Verbrauch = 50,75 l × 1,70 € = 86,28 €. Netto je nach Preisabstand etwa 0,70–1,70 € pro Tankfüllung."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Die Ersparnis pro Tankfüllung ist klein – sie summiert sich übers Jahr. Für Fahrzeuge, die nicht auf der Liste stehen, gilt: kein E10. Kleingeräte, die lange stehen, mögen Ethanol im Tank oft nicht – Herstellerangabe lesen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ADAC: E10 tanken – was Autofahrer wissen müssen",
+     "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/e10-tanken/"
+    },
+    {
+     "titel": "DAT: E10-Verträglichkeitsliste (PDF)",
+     "url": "https://dynamic-www.dat.de/fileadmin/de/download/E10Vertraeglichkeit.pdf"
+    },
+    {
+     "titel": "auto zeitung: Super E10 – Vor- und Nachteile",
+     "url": "https://www.autozeitung.de/super-e10-vorteile-nachteile-199224.html"
+    },
+    {
+     "titel": "Wikipedia: E10 (Kraftstoff)",
+     "url": "https://de.wikipedia.org/wiki/E10_(Kraftstoff)"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db32",
+   "unterthema": "irrtuemer",
+   "titel": "Super Plus für mehr Leistung?",
+   "ziel": "Mehr Leistung oder weniger Verbrauch aus dem Auto holen.",
+   "ueblicher_weg": "Ab und zu Super Plus oder einen teuren „Premium“-Kraftstoff tanken, damit der Motor „besser läuft“.",
+   "kniff": "Den Kraftstoff tanken, den der Hersteller vorschreibt – meist Super (95 Oktan) oder E10. Mehr Oktan als vorgeschrieben bringt messbar nichts.",
+   "schritte": [
+    "Im Tankdeckel oder in der Anleitung nachsehen, welche Oktanzahl das Auto braucht.",
+    "Steht dort 95: Super oder E10 tanken.",
+    "Nur wenn dort ausdrücklich 98 vorgeschrieben ist, Super Plus tanken."
+   ],
+   "warum": "Die Oktanzahl gibt an, wie klopffest ein Benzin ist – also wie gut es gegen ungewollte Selbstentzündung im Zylinder geschützt ist. Sie ist kein Maß für Energie. Ein Motor, der für 95 Oktan gebaut ist, klopft mit 95 nicht; mehr Klopffestigkeit kann er nicht in Leistung umsetzen. Tests des Automobilclubs maßen mit Premiumsprit Leistungsunterschiede unter 2 % – im Bereich der Messungenauigkeit.",
+   "was_stimmt": "Falsch ist: „Super Plus gibt jedem Auto mehr Kraft.“ Richtig ist: Nur Motoren, die für 98 Oktan ausgelegt sind, nutzen es. Für alle anderen ist der Aufpreis rausgeworfenes Geld.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Der Aufpreis für Super Plus und Premiumsorten ist von Tankstelle zu Tankstelle verschieden; hier nicht beziffert."
+   },
+   "zeit": {
+    "ueblich_min": 5,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Schreibt der Hersteller 98 Oktan vor, dann Super Plus tanken. Manche Motoren mit Klopfregelung vertragen 95, liefern dann aber etwas weniger Leistung – Anleitung beachten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ADAC: Premiumkraftstoffe – lohnt sich das?",
+     "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/premiumkraftstoffe/"
+    },
+    {
+     "titel": "Quarks: Bringt teures Premium-Benzin etwas?",
+     "url": "https://www.quarks.de/?p=16083"
+    },
+    {
+     "titel": "Wikipedia: Oktanzahl",
+     "url": "https://de.wikipedia.org/wiki/Oktanzahl"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db33",
+   "unterthema": "irrtuemer",
+   "titel": "Teures HDMI-Kabel, besseres Bild?",
+   "ziel": "Fernseher und Spielkonsole oder Receiver mit bestem Bild verbinden.",
+   "ueblicher_weg": "Ein teures Marken-HDMI-Kabel mit Goldsteckern kaufen, weil es „schärfere Farben“ verspricht.",
+   "kniff": "Ein günstiges, offiziell zertifiziertes Kabel der passenden Klasse nehmen. Bei kurzen Strecken liefert es exakt dasselbe Bild.",
+   "schritte": [
+    "Bedarf klären: Für Full HD reicht ein „High Speed“-Kabel; für 4K mit 120 Hz oder 8K ein „Ultra High Speed“-Kabel.",
+    "Auf das offizielle Zertifizierungs-Etikett achten (mit Prüfcode).",
+    "So kurz wie möglich kaufen.",
+    "Bei Bildaussetzern erst Kabel tauschen, nicht gleich ein teureres kaufen."
+   ],
+   "warum": "HDMI überträgt das Bild digital – als Folge von Nullen und Einsen. Entweder kommen die Daten an, dann ist das Bild perfekt, oder sie kommen nicht an, dann gibt es sichtbare Aussetzer, Funkeln oder Schwarzbild. „Ein bisschen schärfer“ oder „sattere Farben“ gibt es bei digitaler Übertragung nicht. Wichtig ist nur, dass das Kabel die nötige Datenrate schafft – das garantiert die Zertifizierungsklasse, nicht der Preis.",
+   "was_stimmt": "Falsch ist: „Teure HDMI-Kabel machen das Bild besser.“ Richtig ist: Bei kurzen Strecken (in Tests bis etwa 1,5 m) sind Unterschiede unerheblich. Bei langen Kabeln und hohen Datenraten kann ein schlechtes Kabel Aussetzer verursachen – dann hilft ein zertifiziertes, nicht unbedingt ein teures.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 21.67,
+    "hinweis": "Ein zertifiziertes Ultra-High-Speed-Kabel (2 m, 48 Gbit/s) gibt es ab etwa 22 € (Preisvergleich); für Full HD reichen deutlich billigere High-Speed-Kabel. Preise teurer Marken-Kabel hier nicht beziffert."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Ultra High Speed HDMI-Kabel, zertifiziert, 2 m",
+     "wo": "Elektronikmarkt oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Ultra+High+Speed+HDMI+zertifiziert+2m"
+    }
+   ],
+   "grenzen": "Sehr lange Strecken (über etwa 5–10 m) brauchen oft aktive oder optische Kabel. Billigste Kabel ohne Zertifizierung können bei 4K mit 120 Hz versagen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stiftung Warentest: HDMI-Kabel – eine Frage der Länge",
+     "url": "https://www.test.de/HDMI-Kabel-Eine-Frage-der-Laenge-4218619-0/"
+    },
+    {
+     "titel": "hifi.de: HDMI-Kabel kaufen – Fehler vermeiden",
+     "url": "https://hifi.de/ratgeber/hdmi-kabel-kaufen-fehler-vermeiden-55070"
+    },
+    {
+     "titel": "GIGA: HDMI-Kabel – 5 wichtige Unterschiede",
+     "url": "https://www.giga.de/artikel/hdmi-kabel-5-wichtige-unterschiede-um-das-richtige-zu-finden/"
+    },
+    {
+     "titel": "Geizhals: HDMI-Kabel 2 m (Preise)",
+     "url": "https://geizhals.at/diverse-hdmi-kabel-2m-a175530.html"
+    },
+    {
+     "titel": "Wikipedia: High Definition Multimedia Interface",
+     "url": "https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Längengrenze für aktive Kabel ist ein grober Erfahrungswert.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db34",
+   "unterthema": "irrtuemer",
+   "titel": "Akku erst ganz leer machen?",
+   "ziel": "Den Handy- oder Laptop-Akku möglichst lange gesund halten – damit man nicht früh einen neuen braucht.",
+   "ueblicher_weg": "Den Akku immer erst ganz leerlaufen lassen und dann auf 100 % laden, damit er „sich nichts merkt“.",
+   "kniff": "Laden, wann es passt. Lithium-Ionen-Akkus mögen Teilladungen und hassen Tiefentladung, Hitze und dauerhaft 100 %. Die Ladeschonung im Handy nutzen.",
+   "schritte": [
+    "Nicht bis 0 % leerlaufen lassen; nachladen, wann es passt.",
+    "Die Funktion „optimiertes Laden“ oder eine Ladegrenze (z. B. 80 %) einschalten, wenn vorhanden.",
+    "Handy beim Laden nicht in der Sonne, unter dem Kissen oder im heißen Auto liegen lassen.",
+    "Zum Lagern über Monate etwa halb voll laden."
+   ],
+   "warum": "Der „Memory-Effekt“ betraf ältere Nickel-Cadmium-Akkus: Wurden sie immer nur halb entladen, schienen sie sich die kleinere Kapazität zu „merken“. Lithium-Ionen-Akkus haben diesen Effekt nicht. Sie altern dagegen schneller, wenn sie tief entladen werden, lange bei voller Ladung liegen oder heiß werden. Ganz leer machen schadet also eher, als dass es nützt.",
+   "was_stimmt": "Falsch ist: „Akkus muss man erst ganz leer machen.“ Richtig ist: Das galt für alte Nickel-Cadmium-Akkus. Handy-, Laptop- und E-Bike-Akkus sind Lithium-Ionen-Akkus – für sie sind Teilladungen gut, Tiefentladung und Hitze schlecht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ersparnis: Der Akku hält länger, ein Akkutausch oder Neugerät kommt später."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "Die Akku-Anzeige mancher Geräte wird mit der Zeit ungenau; gelegentliches volles Laden kann sie neu einstellen – das ist aber keine Pflege des Akkus selbst.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Lithium-Ionen-Akkumulator (Tiefentladung, Teilladung, Alterung)",
+     "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"
+    },
+    {
+     "titel": "Wikipedia: Memory-Effekt",
+     "url": "https://de.wikipedia.org/wiki/Memory-Effekt"
+    },
+    {
+     "titel": "Wikipedia: Nickel-Metallhydrid-Akkumulator (Batterieträgheitseffekt)",
+     "url": "https://de.wikipedia.org/wiki/Nickel-Metallhydrid-Akkumulator"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Der Hinweis zur Akku-Anzeige ist allgemeines Fachwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db35",
+   "unterthema": "irrtuemer",
+   "titel": "Eco-Programm dauert länger – kostet mehr?",
+   "ziel": "Geschirr sauber bekommen und dabei Strom sparen.",
+   "ueblicher_weg": "Das Kurz- oder Normalprogramm wählen, weil ein Programm von drei bis vier Stunden ja mehr Strom fressen müsse.",
+   "kniff": "Das Eco-Programm nehmen. Es braucht laut Automobilclub-Ratgeber 30–50 % weniger Energie als heißere Programme – gerade weil es länger dauert.",
+   "schritte": [
+    "Maschine voll beladen.",
+    "Eco-Programm wählen und laufen lassen, ruhig über Nacht oder wenn der Strom günstig ist.",
+    "Etwa einmal im Monat ein heißes Programm laufen lassen, damit sich in der Maschine kein Fett und kein Belag festsetzt."
+   ],
+   "warum": "Den meisten Strom braucht eine Spülmaschine (und Waschmaschine) zum Aufheizen des Wassers. Eco heizt weniger hoch und gleicht das mit Zeit aus: Das Geschirr weicht länger ein, Spülmittel und Enzyme haben mehr Zeit zu wirken. Die Pumpe, die dabei länger läuft, braucht vergleichsweise wenig. Tests fanden beim Eco-Programm genauso sauberes Geschirr.",
+   "was_stimmt": "Falsch ist: „Lange Programme verbrauchen mehr Strom.“ Richtig ist: Entscheidend ist die Temperatur, nicht die Dauer. Niedrige Temperatur plus lange Einweichzeit macht genauso sauber und spart deutlich Energie.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Laut ADAC 30–50 % weniger Energie pro Spülgang; der Eurobetrag hängt von Gerät und Strompreis ab."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Wer es eilig hat, wartet länger. Bei stark eingetrocknetem oder eingebranntem Geschirr kann ein heißeres Programm nötig sein. Nur heißes Spülen ab und zu verhindert Fett- und Geruchsbildung in der Maschine.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ADAC: Eco-Modus – was er bedeutet und wie viel er spart",
+     "url": "https://www.adac.de/rund-ums-haus/energie/spartipps/eco-modus-bedeutung/"
+    },
+    {
+     "titel": "Öko-Test: Eco-Programm bei der Spülmaschine – spart das wirklich Geld?",
+     "url": "https://www.oekotest.de/freizeit-technik/Eco-Programm-bei-der-Spuelmaschine-Spart-das-wirklich-Geld_13544_1.html"
+    },
+    {
+     "titel": "Utopia: Deshalb dauert das Eco-Programm länger",
+     "url": "https://utopia.de/ratgeber/deshalb-dauert-das-eco-programm-der-spuelmaschine-laenger_206389"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "putzen",
+   "titel": "Putzen mit Grundstoffen",
+   "beschreibung": "Fünf Pulver und Flaschen ersetzen ein Regal voller Spezialreiniger.",
+   "kniffe": [
+    "db01",
+    "db02",
+    "db03",
+    "db04",
+    "db05",
+    "db06",
+    "db07"
+   ],
+   "beste_wahl": "db01"
+  },
+  {
+   "id": "bad_garten",
+   "titel": "Bad, Wäsche und Garten",
+   "beschreibung": "Salze und Flüssigkeiten, die es als Grundstoff für einen Bruchteil gibt.",
+   "kniffe": [
+    "db08",
+    "db09",
+    "db10",
+    "db11"
+   ],
+   "beste_wahl": "db09"
+  },
+  {
+   "id": "basteln",
+   "titel": "Basteln wie im Baumarkt",
+   "beschreibung": "Gips, Kleister, Leim und Harz: gleicher Stoff, anderer Laden, kleiner Kilopreis.",
+   "kniffe": [
+    "db12",
+    "db13",
+    "db14",
+    "db15",
+    "db16"
+   ],
+   "beste_wahl": "db12"
+  },
+  {
+   "id": "apotheke",
+   "titel": "Gleicher Wirkstoff",
+   "beschreibung": "Auf der Packung zählt der Wirkstoff, nicht der Markenname. Allgemeine Information, kein medizinischer Rat.",
+   "kniffe": [
+    "db17",
+    "db18",
+    "db19"
+   ],
+   "beste_wahl": "db17"
+  },
+  {
+   "id": "eigenmarken",
+   "titel": "Eigenmarke statt Marke",
+   "beschreibung": "Wer dahintersteckt, wie man es erkennt – und wo Tests gleiche Qualität zeigen.",
+   "kniffe": [
+    "db20",
+    "db21",
+    "db22"
+   ],
+   "beste_wahl": "db20"
+  },
+  {
+   "id": "technik",
+   "titel": "Technik: Tinte, Akku, Ersatzteil",
+   "beschreibung": "Nachfüllen, reparieren, weiterverwenden – statt neu kaufen.",
+   "kniffe": [
+    "db23",
+    "db24",
+    "db25",
+    "db26",
+    "db27",
+    "db28"
+   ],
+   "beste_wahl": "db23"
+  },
+  {
+   "id": "irrtuemer",
+   "titel": "Spar-Irrtümer",
+   "beschreibung": "Was viele glauben – und was wirklich dasselbe bringt.",
+   "kniffe": [
+    "db29",
+    "db30",
+    "db31",
+    "db32",
+    "db33",
+    "db34",
+    "db35"
+   ],
+   "beste_wahl": "db31"
+  }
+ ]
+}

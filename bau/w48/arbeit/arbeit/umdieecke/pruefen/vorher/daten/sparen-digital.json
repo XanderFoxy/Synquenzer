@@ -1,0 +1,1606 @@
+{
+ "bereich": "Digitales günstiger",
+ "stand": "Nov 2026",
+ "hinweis": "Preise sind Momentaufnahmen für Deutschland (Stand Nov 2026) und ändern sich bei Digital-Diensten oft; vor einem Abschluss den Preis auf der offiziellen Seite prüfen. Überschläge und Rechenbeispiele sind in kosten.hinweis als solche markiert. beleg \"geprüft\" = Kernaussage mit Quelle abgeglichen; \"aus_wissen\" = allgemeines Fachwissen ohne eigene Quellenprüfung; beleg_hinweis nennt Teile, die nur aus einer Quelle oder aus allgemeinem Wissen stammen. Nur legale Wege: Länder-/VPN-Tricks, Graumarkt-Codes und Generatoren stehen ausschließlich als finger_weg ohne Schritte darin. Dienstnamen (z. B. TikTok, Spotify) stehen nur in Texten und Quellen als Beispiel, die Titel sind markenfrei. Texte sind eigene Formulierungen. Bilder: keine passende frei lizenzierte Commons-Datei gewählt (bild = null), die App zeichnet eigene Illustrationen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true",
+  "beleg_hinweis": "optional",
+  "kosten": "ueblich_eur / kniff_eur je Einheit, die in kosten.hinweis steht (pro Monat, pro Jahr, pro Kauf)"
+ },
+ "zaehlung": {
+  "kniffe": 30,
+  "geprueft": 29,
+  "aus_wissen": 1,
+  "vorsicht": 5,
+  "finger_weg": 3,
+  "mythen": 3,
+  "mit_bild": 0
+ },
+ "kniffe": [
+  {
+   "id": "d01",
+   "unterthema": "app_web",
+   "titel": "Münzen im Browser kaufen",
+   "ziel": "Münzen für Geschenke in einer Kurzvideo-App (z. B. TikTok) aufladen – für weniger Geld.",
+   "ueblicher_weg": "Direkt in der App auf dem iPhone kaufen, mit einem Tipp über das Apple-Konto.",
+   "kniff": "Die Münzen nicht in der App, sondern im Browser auf der offiziellen Münz-Seite des Anbieters (tiktok.com/coin) kaufen. Sie landen im selben Konto und sind laut mehreren Ratgebern rund 20–25 % günstiger.",
+   "schritte": [
+    "Im Browser (nicht in der App) die Adresse tiktok.com/coin selbst eintippen.",
+    "Mit demselben Konto anmelden wie in der App.",
+    "Paket wählen und mit Karte oder Bezahldienst zahlen.",
+    "In der App nachsehen: Der Münzstand ist sofort derselbe."
+   ],
+   "warum": "Wer in einer iPhone- oder Android-App Digitales verkauft, muss dafür das Bezahlsystem der App-Plattform nutzen – und die Plattform behält eine Provision ein: üblich sind 30 %, bei kleinen Anbietern und bei Abos ab dem zweiten Jahr 15 %. Viele Anbieter schlagen diese Gebühr auf den App-Preis auf. Auf der eigenen Webseite rechnet der Anbieter über einen normalen Zahlungsdienst ab, der nur wenige Prozent kostet, und gibt einen Teil des Unterschieds weiter. Die Münze ist dieselbe Gutschrift im selben Konto – nur die Kasse ist eine andere.",
+   "kosten": {
+    "ueblich_eur": 1.09,
+    "kniff_eur": 0.82,
+    "hinweis": "App Store (DE): 70 Münzen 1,09 €. Webpreis: Ratgeber nennen 20–25 % weniger, der Anbieter selbst nannte rund 25 %. 0,82 € ist ein Überschlag mit 25 %, kein abgelesener Webpreis. Bei großen Paketen spart man entsprechend mehr."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Im Browser gibt es teils nur feste Pakete. Ob der Webverkauf so bleibt, entscheidet der Anbieter; Berichte erwähnen Streit mit der App-Plattform darüber. Münzen sind Ausgeben, nicht Sparen: Gekaufte Münzen bekommt man in der Regel nicht zurück. Kaufen, senden und empfangen dürfen Geschenke laut Richtlinie der Plattform nur Menschen ab 18 Jahren.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Die Adresse immer selbst eintippen. Seiten, die „Gratis-Münzen“ oder einen „Münz-Generator“ versprechen, sind Betrug und wollen Login- oder Zahlungsdaten abgreifen. Für Kinder: Ausgabegrenzen in den Familien-Einstellungen setzen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "GIGA: TikTok-Münzen kaufen und aufladen – so geht’s",
+     "url": "https://www.giga.de/tipp/tiktok-muenzen-kaufen-aufladen-so-gehts/"
+    },
+    {
+     "titel": "iphone-ticker: Videodienst umgeht App-Store-Provision",
+     "url": "https://www.iphone-ticker.de/umsatz-ohne-apple-beteiligung-tiktok-spielt-mit-dem-feuer-234079/"
+    },
+    {
+     "titel": "netzwelt: TikTok-Coins günstig kaufen",
+     "url": "https://www.netzwelt.de/news/220175-tiktok-coins-guenstig-kaufen-so-gehts.html"
+    },
+    {
+     "titel": "App Store (DE): App-Eintrag mit In-App-Preisen",
+     "url": "https://apps.apple.com/DE/app/id835599320"
+    },
+    {
+     "titel": "Apple Newsroom: App Store Small Business Program (15 %)",
+     "url": "https://www.apple.com/de/newsroom/2020/11/apple-announces-app-store-small-business-program/"
+    },
+    {
+     "titel": "TikTok Newsroom: Geschenke-Richtlinie – Kauf erst ab 18",
+     "url": "https://newsroom.tiktok.com/aktualisierung-unserer-geschenke-richtlinien-zum-schutz-unserer-community?lang=de-DE"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Ersparnis-Spanne aus mehreren Ratgebern; genauer Webpreis nicht abgelesen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "d02",
+   "unterthema": "app_web",
+   "titel": "Abo im Browser abschließen",
+   "ziel": "Ein Musik-, Video- oder Werbefrei-Abo zum niedrigeren Preis bekommen.",
+   "ueblicher_weg": "Das Abo in der iPhone-App abschließen – es wird dann über das Apple-Konto abgerechnet.",
+   "kniff": "Das gleiche Abo auf der Webseite des Anbieters abschließen. Beispiel YouTube Premium (Stand Juni 2026): im Web 14,99 € im Monat, über den App Store laut Bericht 16,99 €.",
+   "schritte": [
+    "Nachsehen, wo das Abo läuft: iPhone-Einstellungen → eigener Name → Abonnements.",
+    "Läuft es dort: kündigen und das Ende des bezahlten Zeitraums abwarten.",
+    "Danach im Browser auf der Seite des Anbieters mit demselben Konto neu abschließen.",
+    "In der App einfach anmelden – alles ist freigeschaltet wie vorher."
+   ],
+   "warum": "Den Preis im App Store legt der Anbieter selbst fest, nicht Apple. Weil die Plattform bei Abos 15–30 % Provision einbehält, verlangen manche Anbieter in der App mehr, um am Ende gleich viel zu verdienen. Inhalt, Qualität und Konto sind identisch – es ändert sich nur, wer das Geld einzieht.",
+   "kosten": {
+    "ueblich_eur": 16.99,
+    "kniff_eur": 14.99,
+    "hinweis": "YouTube Premium Einzelabo pro Monat: Web 14,99 € (mehrere Quellen), App Store 16,99 € (eine Quelle). Unterschied 24 € im Jahr. Andere Dienste: selbst vergleichen – manche verkaufen in der App gar nicht."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jeder Dienst ist in der App teurer; manche bieten den Abschluss in der App gar nicht an. Beim Umzug kann eine Lücke von ein paar Tagen entstehen, und Probe-Angebote gelten oft nur für Neukunden. Der App-Store-Weg hat einen Vorteil: alle Abos an einer Stelle kündbar.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ifun.de: YouTube Premium über den App Store wird noch teurer",
+     "url": "https://www.ifun.de/youtube-premium-ueber-den-app-store-wird-es-noch-teurer-283390/"
+    },
+    {
+     "titel": "mobiflip: YouTube dreht an der Preisschraube (Juni 2026)",
+     "url": "https://www.mobiflip.de/youtube-dreht-an-der-preisschraube-viele-nutzer-in-deutschland-zahlen-jetzt-deutlich-mehr/"
+    },
+    {
+     "titel": "teltarif: YouTube Premium auf iOS günstiger bekommen",
+     "url": "https://www.teltarif.de/so-gehts/youtube-premium-guenstiger-ios.html"
+    },
+    {
+     "titel": "MonsterDealz: YouTube-Premium-Preise 2026 inkl. App Store",
+     "url": "https://www.monsterdealz.de/magazin/youtube-premium-preiserhoehung"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "App-Store-Preis 16,99 € nur aus einer Quelle.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d03",
+   "unterthema": "app_web",
+   "titel": "Spielwährung im Hersteller-Shop",
+   "ziel": "Edelsteine, Juwelen oder Pässe für ein Handyspiel kaufen und mehr dafür bekommen.",
+   "ueblicher_weg": "Im Spiel auf „Kaufen“ tippen und über die App-Plattform bezahlen.",
+   "kniff": "Viele große Spielefirmen haben einen eigenen, offiziellen Web-Shop (z. B. der Supercell Store). Dort gibt es für das gleiche Geld oft Bonus-Gegenstände oder Shop-Punkte obendrauf.",
+   "schritte": [
+    "Auf der offiziellen Seite des Spieleherstellers nach „Store“ oder „Shop“ suchen.",
+    "Mit dem Spielkonto des Herstellers anmelden (dasselbe wie im Spiel).",
+    "Angebot mit dem In-App-Preis vergleichen – nur kaufen, wenn es wirklich mehr gibt.",
+    "Im Spiel abholen: Die Ware erscheint im Postfach oder direkt im Konto."
+   ],
+   "warum": "Es ist dasselbe Prinzip wie bei Münzen und Abos: Im eigenen Shop spart der Hersteller die Provision der App-Plattform. Statt den Preis zu senken, legen viele Hersteller lieber etwas drauf – mehr Edelsteine oder Bonuspunkte für denselben Betrag.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Beispiel aus einem Ratgeber-Blog: 1.045 statt 950 Edelsteine für denselben Preis (rund 10 % mehr) – nicht unabhängig geprüft. Der Hersteller selbst nennt nur allgemein „Store-Boni“."
+   },
+   "zeit": {
+    "ueblich_min": 1,
+    "kniff_min": 4
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jedes Spiel hat einen offiziellen Web-Shop, und nicht jedes Angebot dort ist besser. Ein Herstellerkonto ist Pflicht. Achtung bei fremden „Top-up“-Seiten mit Tiefstpreisen: Sie sind keine offiziellen Shops.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur im offiziellen Shop des Herstellers kaufen. Fremde Aufladeseiten verbietet z. B. der Hersteller ausdrücklich; dort drohen Betrug und die Sperre des Spielkontos.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Supercell Support: What is the Supercell Store?",
+     "url": "https://support.supercell.com/supercell-store/en/articles/what-is-the-supercell-store-3.html"
+    },
+    {
+     "titel": "Supercell: New store features",
+     "url": "https://supercell.com/en/news/new-store-features/"
+    },
+    {
+     "titel": "pocketgamer.biz: Supercell bringt weiteres Spiel in den Web-Store",
+     "url": "https://www.pocketgamer.biz/supercell-to-bring-clash-royale-to-web-store"
+    },
+    {
+     "titel": "topuplist: Edelstein-Pakete 2026 (Web vs. App)",
+     "url": "https://topuplist.com/de/blogs/detail/brawl-stars-gems-price-best-value-packs-2026"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prinzip vom Hersteller bestätigt; Zahlenbeispiel nur aus einem Blog.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d04",
+   "unterthema": "kasse",
+   "titel": "Guthabenkarte nur mit Bonus",
+   "ziel": "Guthaben für App Store, Spiele oder Musik aufladen – und dabei 10 % oder mehr sparen.",
+   "ueblicher_weg": "Guthaben irgendwann an der Kasse kaufen oder direkt mit Karte im Store zahlen.",
+   "kniff": "Guthabenkarten nur während einer Bonus-Aktion im Supermarkt oder in der Drogerie kaufen. 2026 gab es z. B. 10 % zurück (als Einkaufsgutschein des Markts); früher auch 15–20 % Extra-Guthaben direkt auf die Karte.",
+   "schritte": [
+    "Ausgaben fürs nächste halbe Jahr grob schätzen (Abo, Spiele, Musik).",
+    "Prospekte, Händler-Apps oder Apple-Fach-Nachrichtenseiten auf „Bonus auf Guthabenkarten“ beobachten.",
+    "In der Aktionswoche passend kaufen, oft muss dafür die Kundenkarte oder Händler-App an der Kasse gescannt werden.",
+    "Den Bonus-Coupon rechtzeitig einlösen – er gilt oft nur wenige Tage."
+   ],
+   "warum": "Händler nutzen Guthabenkarten als Lockangebot: Sie verdienen an der Karte selbst wenig, holen aber Kunden in den Laden. Das Guthaben ist dasselbe wie beim normalen Kauf – man bezahlt es nur mit einem Rabatt, den der Händler oder der Kartenanbieter trägt.",
+   "kosten": {
+    "ueblich_eur": 100.0,
+    "kniff_eur": 90.0,
+    "hinweis": "Pro 100 € Guthaben, wenn ein 10-%-Bonus voll genutzt wird (Beispiele 2026: Supermarkt im Mai, Discounter mit App im Juli/August). Vorsicht: Oft ist der Bonus ein Einkaufsgutschein des Markts, kein Extra-Guthaben."
+   },
+   "zeit": {
+    "ueblich_min": 2,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Guthabenkarte (App Store, Spiele-Store oder Musik) in einer Bonus-Aktion",
+     "wo": "Supermarkt, Drogerie, Discounter",
+     "link": "https://www.mydealz.de/search?q=guthabenkarte+bonus"
+    }
+   ],
+   "grenzen": "Lohnt nur, wenn man das Geld ohnehin ausgegeben hätte. Coupons haben Mindesteinkauf oder kurze Laufzeit. Guthaben lässt sich nicht auszahlen und gilt nur im Store-Land der Karte (deutsche Karte = deutsches Konto).",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Niemals einen Kartencode am Telefon, per Chat oder E-Mail weitergeben. Wer Bezahlung per Guthabenkarte verlangt (angebliches Amt, Paketdienst, Gewinnspiel, „Support“), ist ein Betrüger.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "mydealz: Apple-Guthaben-Aktionen 2026 (Übersicht)",
+     "url": "https://www.mydealz.de/magazin/apple-guthaben-netto-payback-extra-punkte-oktober-rabatt-10-prozent-iphone-18-iphone-duo-74862"
+    },
+    {
+     "titel": "mydealz: Apple Geschenkkarte – 10 % zurück als Supermarkt-Bonus",
+     "url": "https://www.mydealz.de/deals/apple-geschenkkarte-10-cashback-rewe-bonus-2858336"
+    },
+    {
+     "titel": "iphone-ticker: Themenseite Apple-Guthaben (Bonus-Aktionen)",
+     "url": "https://www.iphone-ticker.de/tag/apple-guthaben/"
+    },
+    {
+     "titel": "ifun.de: Apple-Guthaben mit bis zu 15 % Bonus",
+     "url": "https://www.ifun.de/apple-guthaben-diese-woche-gibt-es-bis-zu-15-bonus-152223/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Aktionsdaten 2026 aus Deal-Portalen; ob und wann wieder Aktionen kommen, ist offen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "d05",
+   "unterthema": "kasse",
+   "titel": "Preiswecker stellen",
+   "ziel": "Ein Gerät, Spiel oder Zubehör zum günstigen Zeitpunkt kaufen, ohne täglich nachzuschauen.",
+   "ueblicher_weg": "Immer wieder selbst Preise vergleichen – oder genervt zum gerade aktuellen Preis kaufen.",
+   "kniff": "Im Preisvergleich beim Produkt einen Wunschpreis eintragen. Sobald ein Shop ihn erreicht, kommt eine E-Mail oder Push-Meldung. Der Preisverlauf zeigt vorher, ob der Wunschpreis realistisch ist.",
+   "schritte": [
+    "Produkt im Preisvergleich suchen (z. B. idealo oder Geizhals).",
+    "Preisverlauf öffnen: Wie tief war der Preis in den letzten Monaten?",
+    "Wunschpreis knapp über dem bisherigen Tiefstwert eintragen, E-Mail bestätigen.",
+    "Bei der Meldung schnell prüfen: Versandkosten, seriöser Shop, gleiche Ausführung."
+   ],
+   "warum": "Online-Preise schwanken ständig – Händler passen sie oft mehrmals pro Woche an. Der Preiswecker nutzt genau das: Er wartet automatisch auf den Tiefpunkt. Das Produkt ist dasselbe, nur der Kaufzeitpunkt ist besser.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Der Dienst ist kostenlos, weil die Shops die Portale bezahlen. Die Ersparnis hängt vom Produkt ab."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Preisvergleiche erfassen nur Online-Shops, nicht den Laden um die Ecke. Laut Verbraucherschützern sind sie nur scheinbar kostenlos (Werbeplätze, Provisionen). Bei sehr gefragten Produkten wird der Wunschpreis vielleicht nie erreicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Finanztip: Preisvergleich – die besten Preissuchmaschinen",
+     "url": "https://finanztip.de/preisvergleich/"
+    },
+    {
+     "titel": "ZDFheute: Preisvergleichs-Apps mit Preisalarm",
+     "url": "https://www.zdfheute.de/ratgeber/preisvergleich-app-preise-vergleichen-preisalarm-100.html"
+    },
+    {
+     "titel": "GIGA: idealo-Funktionen (Preisverlauf, Preiswecker)",
+     "url": "https://www.giga.de/ratgeber/tipps/idealo-preisvergleich-mehr-sparen-mit-allen-funktionen-der-seite/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d06",
+   "unterthema": "kasse",
+   "titel": "Preis gefallen? Widerrufen",
+   "ziel": "Nach einem Online-Kauf nicht draufzahlen, wenn der Preis kurz danach sinkt.",
+   "ueblicher_weg": "Sich ärgern und den höheren Preis behalten.",
+   "kniff": "Online gekaufte Ware darf man in der Regel innerhalb von 14 Tagen ohne Grund widerrufen. Fällt der Preis, kann man zurückschicken und günstiger neu bestellen – oder den Händler zuerst freundlich um die Differenz bitten.",
+   "schritte": [
+    "Prüfen: Ist der Kauf weniger als 14 Tage her und ist das Angebot noch zu haben?",
+    "Zuerst beim Händler höflich nach einer Preis-Anpassung fragen; manche haben eine Tiefpreis-Garantie.",
+    "Klappt das nicht: neu zum niedrigeren Preis bestellen, dann den alten Kauf über den Widerrufs-Knopf im Kundenkonto widerrufen.",
+    "Die erste Ware innerhalb von 14 Tagen zurückschicken, Beleg aufheben."
+   ],
+   "warum": "Das Widerrufsrecht im Online-Handel gibt Käufern 14 Tage Bedenkzeit – einen Grund muss man nicht nennen. Seit 19. Juni 2026 müssen Online-Shops dafür einen gut sichtbaren Widerrufs-Knopf anbieten. Ergebnis: dieselbe Ware zum neuen Preis. Der Bundesgerichtshof hat 2016 entschieden, dass es nicht rechtsmissbräuchlich ist, unter Hinweis auf den Widerruf einen Preisnachlass zu verlangen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ersparnis = Preisunterschied minus eventuelle Rücksendekosten. Einen gesetzlichen Anspruch auf Erstattung der Differenz gibt es nicht."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Gilt nicht für Käufe im Laden (dort nur freiwilliger Umtausch) und nicht für alles: z. B. versiegelte Hygieneartikel nach dem Öffnen oder Maßanfertigungen. Rücksendekosten können anfallen. Das Recht ist kein Dauer-Leihschein: Ware muss ohne übermäßige Gebrauchsspuren zurück.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "netzwelt: Black Friday gekauft, dann fällt der Preis – welche Regeln gelten",
+     "url": "https://www.netzwelt.de/news/260807-black-friday-gekauft-dann-faellt-preis-regeln-gelten-amazon-mediamarkt.html"
+    },
+    {
+     "titel": "Europäisches Verbraucherzentrum: Widerrufsrecht beim Online-Einkauf",
+     "url": "https://www.evz.de/de/verbraucherthemen/einkaufen/einkaufen-im-internet/widerruf-beim-onlinekauf/"
+    },
+    {
+     "titel": "Finanztip: Vertrag widerrufen (Widerrufsbutton ab Juni 2026)",
+     "url": "https://finanztip.de/vertrag-widerrufen/"
+    },
+    {
+     "titel": "LTO: BGH VIII ZR 146/15 – Widerruf trotz Tiefpreisgarantie nicht rechtsmissbräuchlich",
+     "url": "https://www.lto.de/recht/nachrichten/n/bgh-urteil-viii-zr-146-15-widerruf-fernabsatzvertrag-online-handel-rechtsmissbrauch/print.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d07",
+   "unterthema": "kasse",
+   "titel": "Digitalen Fehlkauf zurückgeben",
+   "ziel": "Geld für eine App, ein In-App-Paket oder ein Spiel zurückbekommen, das man versehentlich oder vergeblich gekauft hat.",
+   "ueblicher_weg": "Den Kauf abhaken – „digital kann man ja nicht zurückgeben“.",
+   "kniff": "Beim iPhone über die Apple-Seite „Problem melden“ (reportaproblem.apple.com) eine Erstattung beantragen – innerhalb von 14 Tagen meist ohne lange Begründung. Bei PC-Spielen erstattet z. B. Steam in der Regel, wenn der Kauf höchstens 14 Tage her ist und man höchstens 2 Stunden gespielt hat.",
+   "schritte": [
+    "iPhone: reportaproblem.apple.com öffnen und mit dem Apple-Konto anmelden.",
+    "„Rückerstattung anfordern“ wählen, Grund angeben (z. B. „versehentlich gekauft“), den Kauf auswählen.",
+    "PC-Spiel: im Hilfe-Bereich des Spieleladens „Rückerstattung“ wählen; die 2-Stunden-Grenze im Blick behalten.",
+    "Antwort abwarten – das Geld kommt aufs ursprüngliche Zahlungsmittel oder Guthaben."
+   ],
+   "warum": "Bei digitalen Inhalten erlischt das gesetzliche Widerrufsrecht meist, sobald man dem sofortigen Download zustimmt. Die großen Plattformen haben deshalb eigene, freiwillige Rückgaberegeln – sie wollen, dass Kunden ohne Angst kaufen. Wer sie kennt, holt sein Geld zurück, statt es abzuschreiben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Erstattet wird der volle Kaufpreis, wenn der Antrag angenommen wird."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keinen Anspruch: Anträge werden geprüft und manchmal abgelehnt, bei Apple wird teils an den App-Anbieter verwiesen. Wer häufig erstatten lässt, bekommt eher Absagen. Verbrauchte Spielwährung ist meist nicht erstattbar.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "heise: App Store – App zurückgeben, so geht’s",
+     "url": "https://www.heise.de/tipps-tricks/App-Store-App-zurueckgeben-so-geht-s-7486175.html"
+    },
+    {
+     "titel": "netzwelt: App Store – Käufe zurückgeben",
+     "url": "https://www.netzwelt.de/galerie/19107-app-store-so-gibst-musik-filme-tv-sendungen-apps-buecher-ueck.html"
+    },
+    {
+     "titel": "heise: Steam – Spiel zurückgeben",
+     "url": "https://www.heise.de/tipps-tricks/Steam-Spiel-zurueckgeben-so-geht-s-4338921.html"
+    },
+    {
+     "titel": "Steam: Rückerstattungen (offizielle Seite)",
+     "url": "https://store.steampowered.com/steam_refunds/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Aussage zum Erlöschen des Widerrufsrechts bei digitalen Inhalten aus allgemeinem Rechtswissen (§ 356 Abs. 5 BGB).",
+   "beste_wahl": false
+  },
+  {
+   "id": "d08",
+   "unterthema": "teilen",
+   "titel": "Familienabo statt Einzelabos",
+   "ziel": "Musik-Streaming für alle im Haushalt – ohne für jeden ein eigenes Abo.",
+   "ueblicher_weg": "Jede Person im Haushalt schließt ihr eigenes Einzelabo ab.",
+   "kniff": "Ein Familien- oder Duo-Abo nehmen und die anderen im selben Haushalt einladen. Beim Musikdienst Spotify kostet „Family“ 21,99 € für bis zu 6 Konten – bei 6 Personen rund 3,67 € pro Kopf statt 12,99 €.",
+   "schritte": [
+    "Zählen, wie viele Personen unter einem Dach denselben Dienst nutzen.",
+    "Ab 2 Personen Duo, ab 3 Personen Familie durchrechnen.",
+    "Eine Person schließt das Familienabo ab und lädt die anderen per Link ein.",
+    "Alle behalten ihr eigenes Konto mit eigenen Playlists und Empfehlungen; alte Einzelabos danach kündigen."
+   ],
+   "warum": "Anbieter verkaufen Familien-Tarife bewusst günstiger pro Kopf: Ein Haushalt soll als Ganzes beim Dienst bleiben, statt dass jeder einzeln überlegt. Jedes Mitglied bekommt ein vollwertiges eigenes Konto – das Ergebnis ist dasselbe wie beim Einzelabo, nur geteilt bezahlt.",
+   "kosten": {
+    "ueblich_eur": 12.99,
+    "kniff_eur": 3.67,
+    "hinweis": "Spotify DE (unverändert seit Aug. 2025): Individual 12,99 €, Duo 17,99 € (2 Personen, 9 € pro Kopf), Family 21,99 € für bis zu 6 Konten. 3,67 € gilt bei 6 Personen. Ähnlich: YouTube Premium Familie 27,99 € für bis zu 6 (seit Juni 2026)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Erlaubt nur für Menschen, die wirklich unter derselben Adresse wohnen; Anbieter können das prüfen. Wer allein wohnt, hat nichts davon. Der Abo-Inhaber zahlt alles und muss das Geld selbst einsammeln.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "iphone-ticker: Spotify-Preisrunde 2026 – Deutschland vorerst unverändert",
+     "url": "https://www.iphone-ticker.de/spotify-preiserhoehung-2026-neue-preisrunde-in-europa-laeuft-an-283281/"
+    },
+    {
+     "titel": "Notebookcheck: Spotify Premium in Deutschland teurer (Aug. 2025)",
+     "url": "https://www.notebookcheck.com/Spotify-Premium-ist-in-Deutschland-jetzt-noch-teurer-als-angekuendigt.1089328.0.html"
+    },
+    {
+     "titel": "Spotify: Premium-Tarife (offizielle Seite)",
+     "url": "https://www.spotify.com/de/premium/"
+    },
+    {
+     "titel": "deskmodder: YouTube Premium wird teurer (Juni 2026)",
+     "url": "https://www.deskmodder.de/blog/2026/06/11/youtube-premium-wird-in-deutschland-teurer-google-erhoeht-die-preise-fuer-alle-abos/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "d09",
+   "unterthema": "teilen",
+   "titel": "Einmal kaufen, ganze Familie",
+   "ziel": "Bezahlte Apps, Filme, Bücher und Speicher nicht für jedes Familienmitglied neu kaufen.",
+   "ueblicher_weg": "Jedes Familienmitglied kauft dieselbe App oder denselben Film auf seinem eigenen Konto.",
+   "kniff": "Die Familienfreigabe auf dem iPhone einschalten. Bis zu 6 Personen teilen dann Käufe, viele Abos und den Cloud-Speicher – jede Person behält trotzdem ihr eigenes Konto.",
+   "schritte": [
+    "Einstellungen → eigener Name → Familie → Familienfreigabe einrichten.",
+    "Bis zu 5 weitere Personen einladen (Kinder können auch ein Kinderkonto bekommen).",
+    "„Käufe teilen“ einschalten – das müssen alle Beteiligten tun.",
+    "Im App Store unter „Gekauft“ die Käufe der Familie ansehen und gratis laden; für Kinder „Kaufanfrage“ aktivieren."
+   ],
+   "warum": "Apple verkauft eine Lizenz pro Familie, wenn der App-Anbieter das erlaubt. Der Kauf ist an die Familiengruppe gebunden, nicht nur an ein Konto – deshalb kann jedes Mitglied ihn laden, ohne erneut zu zahlen. Die Funktion selbst kostet nichts.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Funktion kostenlos; man spart jeden doppelten Kauf. Wie viel, hängt davon ab, was die Familie kauft."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jede App ist teilbar – das entscheidet der Anbieter (In-App-Käufe meist nicht). Alle Käufe laufen über die Zahlungsart des Organisators. Wer die Gruppe verlässt, verliert den Zugriff auf geteilte Käufe der anderen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apple Support: Funktionsweise der Familienfreigabe",
+     "url": "https://support.apple.com/de-de/HT201060"
+    },
+    {
+     "titel": "Vodafone featured: Apple-Familienfreigabe – so funktioniert’s",
+     "url": "https://www.vodafone.de/featured/article/apple-familienfreigabe-so-funktioniert-das-feature-79078"
+    },
+    {
+     "titel": "Macwelt: Familienfreigabe – warum nur sechs Mitglieder",
+     "url": "https://www.macwelt.de/article/979967/familienfreigabe-warum-nur-sechs-mitglieder-erlaubt-sind.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d10",
+   "unterthema": "teilen",
+   "titel": "Konsolen-Abo für acht",
+   "ziel": "Online spielen und die Spiele-Sammlung der Konsole für mehrere Leute freischalten.",
+   "ueblicher_weg": "Jeder Spieler kauft eine eigene Einzelmitgliedschaft – oft sogar Monat für Monat.",
+   "kniff": "Bei der Nintendo-Konsole gibt es eine Familienmitgliedschaft für 12 Monate: bis zu 8 Konten in einer Familiengruppe, zusammen 34,99 € – kaum mehr als zwei Einzel-Jahresabos.",
+   "schritte": [
+    "Im Nintendo-Konto eine Familiengruppe anlegen und die Mitspieler einladen.",
+    "Familienmitgliedschaft für 12 Monate kaufen (im Online-Shop oder als Code im Handel).",
+    "Prüfen, ob alle Konten der Gruppe Online-Spiel und die Klassiker-Sammlung sehen.",
+    "Automatische Verlängerung im Konto kontrollieren und Preis vergleichen."
+   ],
+   "warum": "Die Mitgliedschaft hängt an der Familiengruppe, nicht an einem einzelnen Konto. Für den Anbieter ist es fast kein Mehraufwand, ob 1 oder 8 Konten online spielen – darum ist der Aufpreis klein. Jeder bekommt denselben Zugang wie mit einem eigenen Abo.",
+   "kosten": {
+    "ueblich_eur": 19.99,
+    "kniff_eur": 4.37,
+    "hinweis": "Einzel 12 Monate 19,99 € (monatlich 3,99 €). Familie 12 Monate 34,99 € = 4,37 € pro Person bei 8 Personen. Mit Erweiterungspaket: Einzel 39,99 €, Familie 69,99 €. Händler-Codes sind zeitweise billiger."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Familienmitgliedschaft 12 Monate (Code)",
+     "wo": "online oder Elektronikmarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=nintendo+switch+online+familienmitgliedschaft+12+monate"
+    }
+   ],
+   "grenzen": "Die Familiengruppe ist für Familie oder enge Freunde gedacht; der Verwalter sieht und steuert die Gruppe. Nur als 12-Monats-Paket. Wer nur ein paar Wochen spielt, fährt mit dem 1- oder 3-Monats-Abo besser.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "GIGA: Nintendo-Switch-Familienmitgliedschaft einrichten",
+     "url": "https://www.giga.de/tipp/nintendo-switch-familienmitgliedschaft-einrichten-alle-infos/"
+    },
+    {
+     "titel": "netzwelt: Nintendo Switch Online – Abos und Preise",
+     "url": "https://www.netzwelt.de/nintendo-switch/nintendo-switch-online/index.html"
+    },
+    {
+     "titel": "Nintendo: Nintendo Switch Online – FAQ",
+     "url": "https://www.nintendo.com/de-ch/Support/Nintendo-Account/Nintendo-Switch-Online-FAQ-1442566.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d11",
+   "unterthema": "teilen",
+   "titel": "Zusatzplatz statt Passwort teilen",
+   "ziel": "Jemandem außerhalb des eigenen Haushalts (z. B. Kind in der WG, Oma) die Video-Serien ermöglichen.",
+   "ueblicher_weg": "Das eigene Passwort weitergeben – oder die andere Person zahlt ein volles eigenes Abo.",
+   "kniff": "Beim Video-Dienst Netflix einen offiziellen Zusatzplatz („Zusatzmitglied“) buchen: 5,99 € im Monat statt eines eigenen Standard-Abos für 15,99 €.",
+   "schritte": [
+    "Im Konto unter „Mitgliedschaft“ bzw. „Zusätzliche Mitglieder“ nachsehen, ob der eigene Tarif Plätze hat (Standard 1, Premium 2).",
+    "Platz kaufen und die Einladung an die E-Mail-Adresse der Person schicken.",
+    "Die Person richtet ein eigenes Login mit eigenem Profil ein.",
+    "Wer schon ein Profil hatte, kann es samt Verlauf übertragen."
+   ],
+   "warum": "Ein Konto ist laut Nutzungsbedingungen für einen Haushalt gedacht. Der Zusatzplatz ist der vom Anbieter vorgesehene Weg für eine Person außerhalb: Sie bekommt ein eigenes Login mit vollem Zugriff, kostet aber nur einen Teil eines Abos, weil sie das Hauptkonto mitnutzt.",
+   "kosten": {
+    "ueblich_eur": 15.99,
+    "kniff_eur": 5.99,
+    "hinweis": "Stand nach Preiserhöhung vom 3. Sept. 2026: Standard 15,99 €, Premium 21,99 €, Zusatzmitglied 5,99 €. Ob es Zusatzplätze auch im Werbe-Tarif (6,99 €) gibt, ist in den Quellen widersprüchlich."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Ein Zusatzplatz kann nur ein Gerät gleichzeitig streamen und gilt nur im selben Land. Für mehrere Personen im eigenen Haushalt braucht man ihn nicht – die gehören ohnehin dazu.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Passwort an Menschen außerhalb des Haushalts weiterzugeben, widerspricht den Nutzungsbedingungen; der Dienst kann solche Geräte sperren. Außerdem sieht dann jemand anderes Zahlungsdaten und Konto – lieber den offiziellen Zusatzplatz nutzen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ifun.de: Netflix wird teurer – Premium kostet jetzt 21,99 €",
+     "url": "https://www.ifun.de/netflix-wird-teurer-premium-abo-kostet-jetzt-2199-euro-288115/"
+    },
+    {
+     "titel": "GamePro: Netflix-Preiserhöhung Deutschland 2026",
+     "url": "https://www.gamepro.de/artikel/netflix-deutschland-preiserhoehung-2026,3459094.html"
+    },
+    {
+     "titel": "Vodafone featured: Was kostet Netflix 2026?",
+     "url": "https://www.vodafone.de/featured/article/was-kostet-netflix-alle-preise-im-ueberblick-125907"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d12",
+   "unterthema": "laufzeit",
+   "titel": "Jahresabo statt Monatsabo",
+   "ziel": "Ein Abo, das man sowieso das ganze Jahr nutzt, billiger bezahlen.",
+   "ueblicher_weg": "Monatlich zahlen, weil das beim Abschluss voreingestellt ist.",
+   "kniff": "Bei Diensten, die man dauerhaft nutzt, auf den Jahrestarif wechseln. Beispiel Konsolen-Online-Abo (Nintendo): 12 × 3,99 € = 47,88 € – als Jahresabo 19,99 €.",
+   "schritte": [
+    "Alle laufenden Abos auflisten (iPhone: Einstellungen → Name → Abonnements; dazu Kontoauszug durchsehen).",
+    "Für jedes ehrlich fragen: Nutze ich das wirklich jeden Monat?",
+    "Nur für diese Dienste den Jahrespreis mit 12 Monatspreisen vergleichen.",
+    "Wechseln und einen Kalender-Erinnerer kurz vor die Verlängerung setzen."
+   ],
+   "warum": "Anbieter tauschen Rabatt gegen Sicherheit: Wer für ein Jahr vorauszahlt, kündigt nicht spontan, und das Geld ist sofort da. Diesen Vorteil geben sie als Preisnachlass weiter. Der Dienst ist derselbe – man zahlt nur seltener und weniger.",
+   "kosten": {
+    "ueblich_eur": 47.88,
+    "kniff_eur": 19.99,
+    "hinweis": "Konsolen-Online-Abo (Nintendo) Einzel. Weitere Beispiele: YouTube Premium 12 × 14,99 € = 179,88 € gegen 149,99 € Jahresabo; Microsoft 365 Single 12 × 10 € = 120 € gegen 99 €, Family 12 × 13 € = 156 € gegen 129 € (rund 17 % weniger)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Lohnt nur bei Diensten, die man wirklich durchgehend nutzt; wer nach drei Monaten aufhört, zahlt drauf. Das Geld ist auf einmal weg. Manche Dienste haben keinen Jahrestarif (z. B. für Familien), und Preiserhöhungen kommen trotzdem bei der Verlängerung.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "netzwelt: Nintendo Switch Online – Abos und Preise",
+     "url": "https://www.netzwelt.de/nintendo-switch/nintendo-switch-online/index.html"
+    },
+    {
+     "titel": "mobiflip: YouTube-Premium-Preise Juni 2026 (inkl. Jahresabo)",
+     "url": "https://www.mobiflip.de/youtube-dreht-an-der-preisschraube-viele-nutzer-in-deutschland-zahlen-jetzt-deutlich-mehr/"
+    },
+    {
+     "titel": "Microsoft: Microsoft 365 für Privatpersonen (Preise)",
+     "url": "https://www.microsoft.com/de-de/microsoft-365"
+    },
+    {
+     "titel": "Hagel-IT: Was kostet Microsoft 365 für Privatpersonen?",
+     "url": "https://www.hagel-it.de/microsoft-365-insights/was-kostet-microsoft-365-fuer-privatpersonen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "d13",
+   "unterthema": "laufzeit",
+   "titel": "Streaming im Wechsel",
+   "ziel": "Die Serien und Filme mehrerer Dienste sehen, ohne alle gleichzeitig zu bezahlen.",
+   "ueblicher_weg": "Drei oder vier Video-Abos laufen parallel – die meisten davon ungenutzt.",
+   "kniff": "Immer nur einen Dienst gleichzeitig buchen, dort gezielt schauen, was man sehen will, und gleich nach dem Abschluss wieder kündigen. Nächsten Monat ist der nächste Dienst dran.",
+   "schritte": [
+    "Eine Merkliste anlegen: Welche Serie läuft bei welchem Dienst?",
+    "Einen Dienst mit monatlicher Laufzeit buchen.",
+    "Sofort kündigen – das Abo läuft trotzdem bis zum Ende des bezahlten Monats.",
+    "Nächsten Monat den nächsten Dienst der Liste buchen."
+   ],
+   "warum": "Video-Dienste rechnen pro Monat ab, und die meisten Monatsabos sind jederzeit zum Ende des Zeitraums kündbar. Wer nacheinander statt nebeneinander bucht, sieht über das Jahr fast alles Gewünschte – zahlt aber zu jedem Zeitpunkt nur einen Dienst. In Umfragen sagt ein großer Teil, das schon einmal gemacht zu haben.",
+   "kosten": {
+    "ueblich_eur": 30.98,
+    "kniff_eur": 15.99,
+    "hinweis": "Rechenbeispiel pro Monat: zwei Abos parallel (Netflix Standard 15,99 € + YouTube Premium 14,99 €) gegen eines im Wechsel. Mit mehr Diensten wächst der Unterschied."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Funktioniert nur mit monatlich kündbaren Tarifen – günstige Jahres- oder 12-Monats-Pakete sind nicht dafür gedacht. Neue Folgen kommen oft wöchentlich; man schaut dann eben später alles am Stück. Probe-Angebote gibt es meist nur einmal.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Finanztip: Abo-Hopping – so optimierst du deine Streaming-Kosten",
+     "url": "https://www.finanztip.de/daily/abo-hopping-so-optimierst-du-deine-streaming-kosten/"
+    },
+    {
+     "titel": "Verivox: Streaming-Anbieter kündigen",
+     "url": "https://www.verivox.de/streaming/anbieter-kuendigen/"
+    },
+    {
+     "titel": "Europäisches Verbraucherzentrum: Online-Abos und Kündigung",
+     "url": "https://www.evz.de/de/online-handel/online-abos/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d14",
+   "unterthema": "laufzeit",
+   "titel": "Kündigen mit einem Klick",
+   "ziel": "Ein Online-Abo oder einen Vertrag schnell und ohne Hotline loswerden.",
+   "ueblicher_weg": "Kündigungsadresse suchen, Brief schreiben oder in der Warteschleife hängen – und es dann aufschieben.",
+   "kniff": "Auf der Webseite des Anbieters den Knopf „Verträge hier kündigen“ suchen. Jedes Unternehmen, bei dem man online Verträge abschließen kann, muss ihn haben. Nach der Mindestlaufzeit ist ein Vertrag außerdem mit höchstens einem Monat Frist kündbar.",
+   "schritte": [
+    "Auf der Anbieter-Seite (oft unten bei Kontakt/Impressum) „Verträge hier kündigen“ suchen.",
+    "Name, Kundennummer und gewünschten Termin eintragen; „zum nächstmöglichen Termin“ ist erlaubt.",
+    "Auf „jetzt kündigen“ tippen und die Bestätigungsseite als Bildschirmfoto speichern.",
+    "Die Bestätigungs-E-Mail aufheben – sie ist der Beweis."
+   ],
+   "warum": "Das Gesetz für faire Verbraucherverträge schreibt den Kündigungsknopf seit 1. Juli 2022 vor (§ 312k BGB), auch für ältere Verträge. Seit 1. März 2022 dürfen sich neue Verträge nach der Mindestlaufzeit nicht mehr um ein ganzes Jahr verlängern, sondern nur noch unbefristet mit höchstens einem Monat Kündigungsfrist. Die Kündigung ist genauso wirksam wie ein Brief – nur schneller.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Spart Porto und Zeit; vor allem aber die Monate, die man aus Bequemlichkeit weiterzahlt."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Eine Mindestlaufzeit (bis 24 Monate) bleibt gültig – der Knopf beendet nur zum frühestmöglichen Termin. Für Telefon- und Internetverträge gelten eigene, ähnliche Regeln aus dem Telekommunikationsgesetz. Fehlt der Knopf, hilft die Verbraucherzentrale; manche Anbieter setzen die Pflicht noch immer nicht um.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "IHK Hannover: Kündigungsbutton bei Dauerschuldverhältnissen ab Juli 2022",
+     "url": "https://www.ihk.de/hannover/hauptnavigation/recht/wirtschafts-und-wettbewerbsrecht2/wirtschaftsrecht/dauerschuldverhaeltnisse-pflicht-fuer-kuendigungsbutton-ab-juli-5584142"
+    },
+    {
+     "titel": "Bundesregierung: Faire Verbraucherverträge",
+     "url": "https://www.bundesregierung.de/breg-de/themen/buerokratieabbau/faire-verbrauchervertraege-1829172"
+    },
+    {
+     "titel": "Verbraucherzentrale: Gesetz für fairere Verträge",
+     "url": "https://www.verbraucherzentrale.de/node/55274"
+    },
+    {
+     "titel": "vzbv: Marktcheck – jeder siebte Anbieter mit rechtswidrigen AGB",
+     "url": "https://www.vzbv.de/meldungen/marktcheck-jeder-siebte-anbieter-mit-rechtswidrigen-agb"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d15",
+   "unterthema": "gleichwertig",
+   "titel": "Gratis-Mediatheken zuerst",
+   "ziel": "Filme, Serien und Dokus schauen, ohne ein weiteres Abo abzuschließen.",
+   "ueblicher_weg": "Für jeden Film-Abend ein bezahltes Streaming-Abo buchen.",
+   "kniff": "Zuerst in den kostenlosen, legalen Angeboten suchen: Mediatheken von ARD, ZDF und arte, werbefinanzierte Gratis-Dienste mit Filmkanälen und das Video-Streaming der Stadtbibliothek.",
+   "schritte": [
+    "Mediathek-Apps der öffentlich-rechtlichen Sender laden (ohne Anmeldung nutzbar).",
+    "Einen werbefinanzierten Gratis-Dienst mit Film- und Serienkanälen dazunehmen.",
+    "Mit einer Film-Such-Seite oder der Suche der Apps nachsehen, wo ein Titel gratis läuft.",
+    "Erst wenn er dort fehlt, an ein bezahltes Abo denken."
+   ],
+   "warum": "Die öffentlich-rechtlichen Mediatheken sind über den Rundfunkbeitrag bereits bezahlt – jeder Haushalt finanziert sie ohnehin mit. Werbefinanzierte Dienste verdienen an Werbespots statt an Abos. Die Filme sind legal lizenziert, nur bezahlt man mit Werbung oder gar nicht.",
+   "kosten": {
+    "ueblich_eur": 15.99,
+    "kniff_eur": 0,
+    "hinweis": "Vergleich: ein Standard-Video-Abo (15,99 € im Monat, Stand Sept. 2026) gegen 0 € für Mediatheken und werbefinanzierte Dienste."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Viele Sendungen sind nur eine begrenzte Zeit abrufbar; große neue Serien laufen meist nur bei Bezahldiensten. Gratis-Dienste zeigen Werbung und haben oft ältere Filme. Ab Ende 2026 sollen ZDF-Inhalte zusätzlich kostenlos auf einer privaten Plattform laufen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verivox: Kostenlose Streaming-Alternativen",
+     "url": "https://www.verivox.de/streaming/kostenlose-alternativen/"
+    },
+    {
+     "titel": "teltarif: ZDF-Inhalte auf Joyn ab dem 4. Quartal 2026",
+     "url": "https://www.teltarif.de/arch/2026/kw30/s104838.html"
+    },
+    {
+     "titel": "GIGA: Kostenlos Serien schauen – legale Quellen",
+     "url": "https://www.giga.de/extra/tv-serien/tipps/kostenlos-serien-schauen-die-besten-legalen-quellen-im-netz/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d16",
+   "unterthema": "gleichwertig",
+   "titel": "Selbes Netz, kleiner Preis",
+   "ziel": "Mit dem Handy telefonieren und surfen – im gleichen Mobilfunknetz, aber für viel weniger Geld.",
+   "ueblicher_weg": "Vertrag direkt beim großen Netzbetreiber im Laden abschließen.",
+   "kniff": "Einen Tarif bei einem Discounter oder einer Zweitmarke nehmen, die dasselbe Netz nutzt. Beispiel aus einem Vergleich: 100 GB im gleichen Netz für 14,99 € statt 41,95 € beim Netzbetreiber.",
+   "schritte": [
+    "Herausfinden, welches Netz am Wohnort und auf dem Arbeitsweg am besten funktioniert (Netzkarten der Betreiber).",
+    "In einem unabhängigen Tarifvergleich nur Tarife in diesem Netz anzeigen lassen.",
+    "Monatlich kündbaren Tarif oder Prepaid wählen, die Rufnummer mitnehmen.",
+    "Alten Vertrag fristgerecht kündigen (Knopf „Verträge hier kündigen“)."
+   ],
+   "warum": "In Deutschland gibt es nur wenige echte Mobilfunknetze. Discounter mieten Kapazität in genau diesen Netzen und verkaufen sie unter eigenem Namen weiter – ohne teure Läden und Werbung. Die Funkmasten, über die man telefoniert, sind dieselben; laut Vergleichsportalen ist die Netzqualität sehr ähnlich.",
+   "kosten": {
+    "ueblich_eur": 41.95,
+    "kniff_eur": 14.99,
+    "hinweis": "Beispiel pro Monat, 100 GB im selben Netz (Vergleich eines Fachportals, mit Aktionen). Finanztip nennt z. B. 25 GB Prepaid im Telekom-Netz für 9,77 € im Monat. Preise ändern sich oft."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [],
+   "grenzen": "Manche Discounter haben eine gedrosselte Höchstgeschwindigkeit, nicht immer das neueste Netz (z. B. 5G) oder weniger Service im Laden. Wer ein neues Handy mitfinanzieren will, bekommt das hier meist nicht. Nicht jeder Discounter ist in jedem Fall billiger – vergleichen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Finanztip: Mobilfunkanbieter-Vergleich – Netzbetreiber gegen Discounter",
+     "url": "https://finanztip.de/handytarife/mobilfunkanbieter-vergleich/"
+    },
+    {
+     "titel": "Finanztip: Allnet-Flat-Vergleich",
+     "url": "https://www.finanztip.de/handytarife/allnet-flat/"
+    },
+    {
+     "titel": "inside-digital: Mobilfunk-Discounter",
+     "url": "https://www.inside-digital.de/thema/mobilfunk-discounter"
+    },
+    {
+     "titel": "Verivox: Handy-Discounter",
+     "url": "https://www.verivox.de/handy/discounter/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Preisbeispiel aus einem Fachportal, Stand nicht genau datiert.",
+   "beste_wahl": true
+  },
+  {
+   "id": "d17",
+   "unterthema": "gleichwertig",
+   "titel": "Office ohne Abo",
+   "ziel": "Briefe, Tabellen und Präsentationen schreiben, die andere problemlos öffnen können.",
+   "ueblicher_weg": "Ein Office-Abo für 99 € im Jahr abschließen.",
+   "kniff": "Mit einem kostenlosen Konto die Office-Programme im Browser nutzen – oder ein freies Office-Paket installieren, das die üblichen Dateiformate öffnen und speichern kann.",
+   "schritte": [
+    "Für gelegentliche Briefe: im Browser die kostenlose Web-Version von Word, Excel und PowerPoint öffnen und mit einem Gratis-Konto anmelden.",
+    "Wer offline arbeiten will: ein freies Office-Paket wie LibreOffice von der offiziellen Seite laden.",
+    "Beim Speichern das gewünschte Format wählen (z. B. .docx oder PDF).",
+    "Wichtige Dokumente vor dem Versand als PDF exportieren – dann sehen sie überall gleich aus."
+   ],
+   "warum": "Die Web-Versionen sind dieselben Programme in abgespeckter Form; der Anbieter hofft, dass man später ein Abo kauft. Freie Office-Pakete werden von einer Gemeinschaft entwickelt und können die gängigen Office-Dateiformate lesen und schreiben. Für normale Briefe und Tabellen ist das Ergebnis gleich.",
+   "kosten": {
+    "ueblich_eur": 99.0,
+    "kniff_eur": 0,
+    "hinweis": "Microsoft 365 Single 99 € pro Jahr (oder 10 € im Monat). Web-Version mit Gratis-Konto und freies Office-Paket: 0 €."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Die Web-Version kann deutlich weniger und funktioniert nur mit Internet. Bei komplizierten Dokumenten (Makros, besondere Schriften, aufwendige Layouts) kann ein freies Office-Paket das Aussehen leicht verändern. Die Gratis-Web-Version ist laut Lizenz nicht für Firmen gedacht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Microsoft: Kostenloses Office im Web",
+     "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+     "titel": "PC-Welt: Microsoft Office kostenlos nutzen",
+     "url": "https://www.pcwelt.de/article/1206617/microsoft-office-kostenlos.html"
+    },
+    {
+     "titel": "LibreOffice (deutschsprachige Projektseite)",
+     "url": "https://de.libreoffice.org/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Aussage zur Dateikompatibilität freier Office-Pakete aus allgemeinem Wissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d18",
+   "unterthema": "bibliothek",
+   "titel": "E-Books und Hörbücher leihen",
+   "ziel": "Bücher, Hörbücher und Zeitschriften auf Handy, Tablet oder E-Reader lesen und hören – ohne sie zu kaufen.",
+   "ueblicher_weg": "Jedes E-Book einzeln kaufen oder ein Hörbuch-Abo bezahlen.",
+   "kniff": "Mit dem Ausweis der Stadtbibliothek die Onleihe nutzen: E-Books, Hörbücher, Zeitungen und Zeitschriften digital ausleihen, rund um die Uhr, ohne Weg zur Bücherei. Die Ausleihe selbst kostet nichts.",
+   "schritte": [
+    "Auf onleihe.de nachsehen, ob die eigene Stadt- oder Gemeindebücherei mitmacht.",
+    "Bibliotheksausweis holen (vor Ort, manchmal online) – Bescheid mitnehmen, falls es eine Ermäßigung gibt.",
+    "Onleihe-App laden, Bibliothek wählen, mit Ausweisnummer und Passwort anmelden.",
+    "Titel ausleihen; nach der Leihfrist verschwindet er von selbst – Mahngebühren gibt es dafür nicht."
+   ],
+   "warum": "Bibliotheken kaufen Lizenzen für digitale Medien und verleihen sie wie gedruckte Bücher: ein Exemplar, eine Person, eine Frist. Weil die Datei nach Ablauf automatisch gesperrt wird, kann nichts verloren gehen oder zu spät kommen. Der Text ist derselbe wie beim gekauften E-Book.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 10.0,
+    "hinweis": "Nur die Jahresgebühr des Ausweises, je Stadt verschieden: z. B. Berlin 10 € (ermäßigt 5 €, mit Bürgergeld/Grundsicherung frei), Heidelberg 24 € (ab Juli 2026), Köln 30 €. Ausleihe selbst kostenlos."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Beliebte Neuheiten haben Wartelisten, weil jede Lizenz nur einmal gleichzeitig verliehen wird. Manche E-Reader eines großen Versandhändlers unterstützen das Format nicht. Das Angebot ist je Bibliothek unterschiedlich groß.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Onleihe: teilnehmende Bibliotheken",
+     "url": "https://www.onleihe.de/"
+    },
+    {
+     "titel": "Stadtbibliothek Karlsruhe: Flyer Online-Medien (Leihfristen, Grenzen)",
+     "url": "https://stadtbibliothek.karlsruhe.de/fileadmin/user_upload/07_Mandantenseiten/Stadtbibliothek/Stadtbibliothek_pdf/SB_Flyer_Online-Medien_03-2025_WEB.pdf"
+    },
+    {
+     "titel": "Berliner Bibliotheken (VÖBB): Gebühren und Befreiungen",
+     "url": "https://www.berlin.de/bibliotheken-mh/service/artikel.106384.php"
+    },
+    {
+     "titel": "Stadt Heidelberg: Gebühren der Stadtbücherei ab Juli 2026",
+     "url": "https://www.heidelberg.de/HD/Presse/12_06_2026+stadtbuecherei_+gebuehren+steigen+leicht+an.html"
+    },
+    {
+     "titel": "Stadt Köln: Stadtbibliothek Jahresbeitrag",
+     "url": "https://www.stadt-koeln.de/artikel/05051/index.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "d19",
+   "unterthema": "bibliothek",
+   "titel": "Filme mit dem Bibliotheksausweis",
+   "ziel": "Spielfilme, Dokus, Kinderfilme und Serien streamen, ohne Abo.",
+   "ueblicher_weg": "Ein weiteres Video-Abo abschließen.",
+   "kniff": "Viele Bibliotheken bieten das werbefreie Film-Streaming filmfriend an. Man meldet sich mit der Ausweisnummer an und schaut ohne Zusatzkosten.",
+   "schritte": [
+    "Auf der Seite der eigenen Bibliothek unter „Digitale Angebote“ nach Film-Streaming suchen.",
+    "Auf der Streaming-Seite oder in der App die eigene Bibliothek auswählen.",
+    "Mit Ausweisnummer und Passwort bzw. PIN anmelden.",
+    "Schauen – auch auf dem Fernseher, wenn die App es dort gibt."
+   ],
+   "warum": "Die Bibliothek bezahlt eine Lizenz für alle ihre Kunden, ähnlich wie für Zeitschriften im Lesesaal. Für den Einzelnen ist der Zugang darum im Ausweis enthalten. Laut Anbieter ist der Dienst werbefrei und auf Bildung und gute Filme ausgerichtet.",
+   "kosten": {
+    "ueblich_eur": 15.99,
+    "kniff_eur": 0,
+    "hinweis": "Vergleich: ein Standard-Video-Abo 15,99 € im Monat gegen 0 € zusätzlich zum Bibliotheksausweis."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jede Bibliothek macht mit. Das Programm ist kleiner als bei großen Diensten: eher Arthouse, Klassiker, Dokus und Kinderfilme als die neuesten Blockbuster.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "filmfriend: Über uns",
+     "url": "https://www.filmfriend.de/about-us"
+    },
+    {
+     "titel": "ifun.de: filmfriend – Video-Streaming der Bibliotheken",
+     "url": "https://www.ifun.de/filmfriend-video-streamingportal-der-bibliotheken-111737/"
+    },
+    {
+     "titel": "Stadtbibliothek Treptow-Köpenick: Digitale Angebote",
+     "url": "https://www.berlin.de/stadtbibliothek-treptow-koepenick/angebote/digitale-medien/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d20",
+   "unterthema": "bibliothek",
+   "titel": "Zeitungen über die Bücherei",
+   "ziel": "Tageszeitungen und Magazine digital lesen, auch Artikel hinter Bezahlschranken.",
+   "ueblicher_weg": "Mehrere Digital-Abos von Zeitungen abschließen oder einzelne Artikel kaufen.",
+   "kniff": "Mit dem Bibliotheksausweis auf die Presse-Datenbanken der Bücherei zugreifen: Dienste wie PressReader (Tausende Zeitungen weltweit), Genios (rund 400 deutsche Zeitungen und Zeitschriften) oder Munzinger – je nach Bibliothek.",
+   "schritte": [
+    "Auf der Bibliotheks-Seite unter „Digitale Angebote“ nach Presse- oder Zeitungs-Datenbanken suchen.",
+    "Den gewünschten Dienst öffnen und sich mit „Bibliothek oder Gruppe“ und der Ausweisnummer anmelden.",
+    "Zeitung wählen und lesen; bei manchen Diensten auch auf dem Handy in einer App.",
+    "Für Recherchen das Archiv nutzen – z. B. 90 Tage zurück."
+   ],
+   "warum": "Bibliotheken kaufen eine Sammellizenz für ihre Kunden, so wie früher den Zeitungsständer im Lesesaal. Es sind dieselben Ausgaben und Artikel wie im Bezahl-Abo, nur über den Zugang der Bibliothek.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0,
+    "hinweis": "Im Bibliotheksausweis enthalten (z. B. laut Stadtbibliothek Heilbronn „mit einem gültigen Bibliotheksausweis kostenlos“). Welche Dienste es gibt, ist je Bibliothek verschieden."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jede Zeitung ist dabei, und die Auswahl hängt von der Bibliothek ab. Manche Dienste laufen nur im Browser oder nur für eine bestimmte Zeit pro Anmeldung. Lokalzeitungen fehlen öfter.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stadtbibliothek Heilbronn: Digitale Medien 2026",
+     "url": "https://stadtbibliothek.heilbronn.de/fileadmin/daten/stadtbibliothek/PDF/Digitale_Medien_2026.pdf"
+    },
+    {
+     "titel": "Stadtbücherei Münster: So nutzen Sie PressReader",
+     "url": "https://www.stadt-muenster.de/buecherei/angebote/online/ebooks-und-emedien/so-nutzen-sie-pressreader"
+    },
+    {
+     "titel": "Stadtbücherei Heidelberg: Digitale Angebote",
+     "url": "https://www.heidelberg.de/stadtbuecherei/startseite/ausleihe/digitale+angebote.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d21",
+   "unterthema": "ermaessigung",
+   "titel": "Rundfunkbeitrag: befreien lassen",
+   "ziel": "Mit Bürgergeld oder anderen Sozialleistungen den Rundfunkbeitrag nicht mehr zahlen.",
+   "ueblicher_weg": "Weiter 18,36 € im Monat zahlen, weil die Befreiung nicht von allein kommt.",
+   "kniff": "Mit dem Bewilligungsbescheid einen Antrag auf Befreiung beim Beitragsservice stellen – online oder per Formular. Wer etwa Bürgergeld (seit Juli 2026 neue Grundsicherung) bekommt, spart 220,32 € im Jahr.",
+   "schritte": [
+    "Auf rundfunkbeitrag.de das Formular „Befreiung oder Ermäßigung beantragen“ öffnen.",
+    "Ausfüllen und eine Kopie oder ein Foto des aktuellen Bescheids beilegen (z. B. vom Jobcenter).",
+    "Absenden und Antwort abwarten; in einer Bedarfsgemeinschaft reicht ein Antrag für den Haushalt.",
+    "Bei jedem neuen Bescheid rechtzeitig einen Folgeantrag stellen – die Befreiung gilt nur so lange wie der Bescheid."
+   ],
+   "warum": "Der Rundfunkstaatsvertrag befreit Menschen, die bestimmte Sozialleistungen erhalten, vom Beitrag (§ 4 RBStV). Entscheidend ist der Bezug der Leistung, nicht ihr Name – deshalb gilt das auch nach der Umbenennung des Bürgergelds. Die Befreiung gibt es aber nur auf Antrag. Der Befreiungsbescheid öffnet oft weitere Türen, z. B. einen Sozialtarif für das Telefon-Festnetz.",
+   "kosten": {
+    "ueblich_eur": 220.32,
+    "kniff_eur": 0,
+    "hinweis": "Rundfunkbeitrag 2026: 18,36 € im Monat = 220,32 € im Jahr. Mit Merkzeichen RF im Schwerbehindertenausweis: Ermäßigung auf 6,12 €. Rückwirkend höchstens 3 Jahre laut einer Ratgeberseite."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [],
+   "grenzen": "Ohne gültigen Bescheid keine Befreiung. Wer knapp über der Grenze liegt, kann eine Härtefall-Befreiung beantragen, braucht dafür aber meist einen Ablehnungsbescheid vom Amt. Für die Zeit vor dem Antrag gibt es nur begrenzt Geld zurück.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Beitragsservice: Befreiung und Ermäßigung (offiziell)",
+     "url": "https://www.rundfunkbeitrag.de/"
+    },
+    {
+     "titel": "betanet: Rundfunkbeitrag – Befreiung und Ermäßigung",
+     "url": "https://www.betanet.de/rundfunkbeitrag-befreiung-ermaessigung.html"
+    },
+    {
+     "titel": "gegen-hartz.de: Wer nichts beantragt, zahlt weiter",
+     "url": "https://www.gegen-hartz.de/news/buergergeld-wer-nichts-beantragt-zahlt-weiter-den-rundfunkbeitrag"
+    },
+    {
+     "titel": "Verbraucherzentrale: Sozialtarif der Telekom (mit Befreiungsbescheid)",
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/sozialtarif-der-telekom-wer-kann-sparen-10377"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "d22",
+   "unterthema": "ermaessigung",
+   "titel": "Deutschlandticket zum Sozialpreis",
+   "ziel": "Bus und Bahn mit dem Deutschlandticket nutzen – für deutlich weniger als 63 € im Monat.",
+   "ueblicher_weg": "Das normale Deutschlandticket für 63 € im Monat kaufen.",
+   "kniff": "Beim örtlichen Verkehrsverbund oder Sozialamt nach dem Sozial-Deutschlandticket fragen. Einige Länder und Städte geben es mit Bescheid günstiger ab, z. B. Berlin als „Berlin-Ticket S“ für 27,50 €.",
+   "schritte": [
+    "Auf der Seite des eigenen Verkehrsverbunds oder der Stadt „Deutschlandticket Sozial“ suchen.",
+    "Berechtigung prüfen: meist Bürgergeld/Grundsicherung, Sozialhilfe, Wohngeld oder Asylleistungen.",
+    "Nachweis besorgen (Bescheid, Sozialpass oder Berechtigungskarte).",
+    "Ticket im Abo beim Verkehrsunternehmen bestellen – es gilt bundesweit wie das normale."
+   ],
+   "warum": "Das Deutschlandticket hat einen bundesweiten Grundpreis, aber Länder und Kommunen dürfen aus eigenem Geld Rabatte für Menschen mit wenig Einkommen dazugeben. Man fährt mit genau demselben Ticket überall im Nahverkehr – nur der Zuschuss ist anders.",
+   "kosten": {
+    "ueblich_eur": 63.0,
+    "kniff_eur": 27.5,
+    "hinweis": "Grundpreis 63 € im Monat seit 1.1.2026. Sozialpreise je Ort, Angaben in den Quellen teils widersprüchlich: Berlin 27,50 €, Bremen 25 €, Hamburg 19–27,50 €, Hessen rund 44 €, NRW meist 53 €. Für 2027 wird eine weitere Erhöhung gemeldet."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keinen bundesweiten Sozialtarif – in vielen Regionen gibt es gar keinen Rabatt. Meist nur im Abo und nur mit Wohnsitz im Gebiet. Wer nur selten fährt, ist mit Einzelfahrten eventuell billiger.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "buerger-geld.org: Deutschlandticket Sozial – Preise nach Ländern",
+     "url": "https://www.buerger-geld.org/news/finanzen/deutschlandticket-sozial-hamburg-2750-euro-nrw-53-euro-ohne-rabatt-63-euro/"
+    },
+    {
+     "titel": "Finanztip: Deutschlandticket",
+     "url": "https://finanztip.de/deutschlandticket/"
+    },
+    {
+     "titel": "gegen-hartz.de: Hier ist das Deutschlandticket 2026 günstiger",
+     "url": "https://www.gegen-hartz.de/news/buergergeld-hier-ist-das-deutschlandticket-2026-guenstiger-zu-haben"
+    },
+    {
+     "titel": "netzwelt: So bekommt man das Deutschlandticket günstiger",
+     "url": "https://www.netzwelt.de/news/249215-trotz-preiserhoehung-so-bekommt-deutschlandticket-guenstiger.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Regionale Sozialpreise in den Quellen uneinheitlich; vor Ort prüfen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d23",
+   "unterthema": "ermaessigung",
+   "titel": "Sozialpass: Kultur fast gratis",
+   "ziel": "Museum, Kino, Theater, Schwimmbad und Bücherei für wenig Geld nutzen.",
+   "ueblicher_weg": "Vollen Eintritt zahlen – oder aus Kostengründen gar nicht hingehen.",
+   "kniff": "Bei der Stadt den örtlichen Sozial- oder Kulturpass beantragen (Name je Stadt verschieden, z. B. München-Pass, Kulturpass Frankfurt für 1 € im Jahr). Zusätzlich vermitteln Kulturlogen oft kostenlose Restkarten.",
+   "schritte": [
+    "Auf der Seite der Stadt nach „Sozialpass“, „Kulturpass“ oder „Familienpass“ suchen.",
+    "Kurzen Antrag mit Bescheid stellen (Bürgergeld, Grundsicherung, Wohngeld oder Kinderzuschlag – je nach Stadt).",
+    "Liste der Partner ansehen: Museen, Kinos, Bäder, Volkshochschule, Bücherei.",
+    "Zusätzlich bei der örtlichen Kulturloge anmelden, falls es eine gibt."
+   ],
+   "warum": "Viele Städte wollen, dass alle am Kulturleben teilnehmen können, und zahlen deshalb die Ermäßigung aus dem eigenen Haushalt. Kulturlogen bekommen nicht verkaufte Plätze geschenkt, die sonst leer blieben. Die Vorstellung ist dieselbe, nur der Eintritt nicht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Je Stadt verschieden; Beispiel Frankfurt: Kulturpass 1 € für ein Jahr. Berlin hat den Berlin-Pass abgeschafft, die Ermäßigungen laufen dort über die Berechtigung zum Sozialticket."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [],
+   "grenzen": "Gilt meist nur in der ausstellenden Stadt; nicht jede Stadt hat einen Pass. Bearbeitung dauert oft 2–4 Wochen. Restkarten der Kulturlogen gibt es nicht für jede Wunschvorstellung.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stadt München: München-Pass",
+     "url": "https://stadt.muenchen.de/service/suche/sozialpas/"
+    },
+    {
+     "titel": "gegen-hartz.de: Sozial-Pass richtig nutzen",
+     "url": "https://www.gegen-hartz.de/news/sozial-pass-viel-wert-bei-brgergeld-grundsicherung-und-sozialhilfe-wenn-man-den-ausweis-richtig-nutzt"
+    },
+    {
+     "titel": "Stadt Ulm: LobbyCard und KinderBonusCard (Flyer)",
+     "url": "https://www.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/20220721-bm2bsflyer-lobbycard--kinderbonuscardweb.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Frankfurt-Beispiel und Berlin-Angabe aus einer Ratgeberseite.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d24",
+   "unterthema": "ermaessigung",
+   "titel": "Halber Preis für Junge",
+   "ziel": "Musik-, Video- oder Versand-Abos als Studentin, Student oder junger Mensch billiger bekommen.",
+   "ueblicher_weg": "Den normalen Preis zahlen, weil man den Rabatt nicht kennt.",
+   "kniff": "Beim Abschluss den Studierenden- oder Jugendtarif wählen und den Status nachweisen. Beispiele: Musik-Streaming (Spotify) Student 6,99 € statt 12,99 €; Versand-und-Video-Mitgliedschaft (Amazon Prime) für Studierende und 18- bis 24-Jährige 4,49 € statt 8,99 €.",
+   "schritte": [
+    "Auf der Tarifseite des Dienstes nach „Student“, „Studierende“ oder „Jugend“ suchen.",
+    "Mit Hochschul-E-Mail oder Immatrikulationsbescheinigung über den Prüfdienst bestätigen.",
+    "Probezeit nutzen, aber das Ende im Kalender eintragen.",
+    "Jährliche Neu-Bestätigung nicht vergessen, sonst springt der volle Preis an."
+   ],
+   "warum": "Anbieter gewinnen junge Kunden lieber früh und günstig, in der Hoffnung, dass sie später zum vollen Preis bleiben. Der Rabatt ist Werbegeld. Der Dienst ist derselbe wie im normalen Tarif.",
+   "kosten": {
+    "ueblich_eur": 8.99,
+    "kniff_eur": 4.49,
+    "hinweis": "Versand-und-Video-Mitgliedschaft pro Monat (Studierende/18–24). Musik-Streaming: 12,99 € gegen 6,99 €. Bei Video- und Apple-Musik-Studentenpreisen sind die Quellen widersprüchlich – selbst prüfen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Nur mit Nachweis, der regelmäßig erneuert werden muss; Musik-Student-Tarife meist erst ab 18. Wer nicht mehr studiert, muss wechseln – unberechtigt weiterzunutzen verstößt gegen die Bedingungen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "MonsterDealz: Prime für Studierende 2026 – Kosten und Verifizierung",
+     "url": "https://www.monsterdealz.de/magazin/amazon-prime-student"
+    },
+    {
+     "titel": "mydealz: Prime Student – Bedingungen",
+     "url": "https://www.mydealz.de/magazin/amazon-prime-student-so-gibt-es-12-monate-kostenlos-statt-6-71385"
+    },
+    {
+     "titel": "Notebookcheck: Spotify-Preise in Deutschland (inkl. Student)",
+     "url": "https://www.notebookcheck.com/Spotify-Premium-ist-in-Deutschland-jetzt-noch-teurer-als-angekuendigt.1089328.0.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d25",
+   "unterthema": "mythen",
+   "titel": "Mythos: In der App gilt der echte Preis",
+   "ziel": "Wissen, ob der Preis in der App wirklich der offizielle ist.",
+   "ueblicher_weg": "Annehmen, dass ein Abo oder Paket überall gleich viel kostet – und bequem in der App kaufen.",
+   "kniff": "Vor jedem In-App-Kauf kurz auf der Webseite des Anbieters nachsehen. Ist es dort billiger, dort kaufen (siehe „Münzen im Browser“ und „Abo im Browser“).",
+   "schritte": [
+    "Preis in der App merken.",
+    "Im Browser die offizielle Seite des Anbieters öffnen und denselben Tarif suchen.",
+    "Ist der Webpreis niedriger: dort mit demselben Konto kaufen."
+   ],
+   "warum": "Der Preis in der App wird vom Anbieter festgelegt. Weil die App-Plattform davon 15–30 % Provision einbehält, setzen viele Anbieter den App-Preis höher an. Den „einen echten Preis“ gibt es also nicht – es gibt einen Preis pro Kasse.",
+   "was_stimmt": "Falsch ist: „In der App ist es genauso teuer.“ Richtig ist: Viele Anbieter verlangen in der App mehr, weil sie dort Provision abgeben müssen. Beispiele 2026: Münzen einer Kurzvideo-App rund 20–25 % teurer, ein Video-Werbefrei-Abo 16,99 € statt 14,99 €.",
+   "kosten": {
+    "ueblich_eur": 16.99,
+    "kniff_eur": 14.99,
+    "hinweis": "Beispiel YouTube Premium pro Monat (App Store laut einer Quelle gegen Web)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [],
+   "grenzen": "Manche Anbieter halten die Preise gleich oder verkaufen in der App gar nicht. Seit 2026 ändern sich wegen neuer EU-Regeln die Gebühren der App-Plattformen – die Lücke kann kleiner oder größer werden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apple Community: Preis im App Store legt der Anbieter fest",
+     "url": "https://communities.apple.com/de/thread/256266332"
+    },
+    {
+     "titel": "ifun.de: YouTube Premium über den App Store wird noch teurer",
+     "url": "https://www.ifun.de/youtube-premium-ueber-den-app-store-wird-es-noch-teurer-283390/"
+    },
+    {
+     "titel": "Macwelt: App-Store-Provision 15 % für kleine Entwickler",
+     "url": "https://www.macwelt.de/article/980474/apple-senkt-app-store-provision-kleine-entwickler-zahlen-nur-15-prozent.html"
+    },
+    {
+     "titel": "Apple Newsroom: Änderungen für Apps in der EU (Aug. 2026)",
+     "url": "https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "d26",
+   "unterthema": "mythen",
+   "titel": "Mythos: Inkognito macht billiger",
+   "ziel": "Flüge, Hotels oder Technik nicht teurer angezeigt bekommen, nur weil man schon öfter gesucht hat.",
+   "ueblicher_weg": "Im privaten Fenster (Inkognito) suchen oder Cookies löschen, in der Hoffnung auf niedrigere Preise.",
+   "kniff": "Statt auf Inkognito zu setzen, das tun, was nachweislich hilft: Preise mehrerer Anbieter vergleichen, flexibel bei Datum und Ort sein, einen Preiswecker stellen und immer den Endpreis (mit Gepäck, Versand) vergleichen.",
+   "schritte": [
+    "In zwei oder drei Vergleichsportalen und direkt beim Anbieter suchen.",
+    "Mit flexiblen Daten (±3 Tage) oder anderen Abflugorten probieren.",
+    "Preiswecker stellen, statt immer wieder neu zu laden.",
+    "Endpreise vergleichen, nicht Lockpreise."
+   ],
+   "warum": "Preise im Netz schwanken ständig – je nach Nachfrage, Restplätzen und Tageszeit. Wer zweimal sucht und beim zweiten Mal mehr sieht, hält das leicht für „Strafe fürs Suchen“. Belege dafür, dass Shops den Preis nach dem Suchverlauf hochsetzen, gibt es kaum; eine Studie für das Bundesjustizministerium fand nur geringen Einfluss der technischen Ausstattung der Nutzer. Inkognito schadet nicht, bringt aber beim Preis meist nichts.",
+   "was_stimmt": "Falsch ist: „Im Inkognito-Modus sind Flüge und Waren billiger.“ Richtig ist: Preise schwanken durch Nachfrage und Zeitpunkt; Vergleichen, Flexibilität und Preiswecker sparen nachweislich, Inkognito kaum.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Keine feste Zahl – die Ersparnis kommt vom Vergleichen und vom Zeitpunkt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Ganz ausschließen kann man persönliche Preise nicht, Studien finden aber bisher wenig davon. Inkognito ist auch kein Schutz vor Verfolgung im Netz: Webseiten und Anbieter sehen trotzdem die Verbindung.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale Hamburg: Dynamische Preise im Online-Shop",
+     "url": "https://vzhh.de/print/pdf/node/4037"
+    },
+    {
+     "titel": "The Flight Club: Inkognito spart keinen Euro (Aug. 2026)",
+     "url": "https://www.theflightclub.it/de/2026/08/wenn-du-fluge-im-inkognito-modus-suchst-sparst-du-keinen-einzigen-euro/"
+    },
+    {
+     "titel": "leinetal24: Browser-Verlauf löschen – werden Flüge günstiger?",
+     "url": "https://www.leinetal24.de/leben/reise/reise-guenstig-verlauf-buchung-mythos-wahrheit-flug-preis-browser-urlaub-zr-92046352.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Keine große unabhängige Studie speziell zu Inkognito gefunden; Aussage stützt sich auf Verbraucherzentrale und Branchen-Beobachtungen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d27",
+   "unterthema": "mythen",
+   "titel": "Mythos: Zurückbuchen ist Kündigen",
+   "ziel": "Ein ungewolltes Abo sicher und ohne Ärger beenden.",
+   "ueblicher_weg": "Die Lastschrift bei der Bank zurückholen und glauben, damit sei das Abo erledigt.",
+   "kniff": "Zuerst richtig kündigen (Kündigungsknopf, Bestätigung speichern). Eine Rückbuchung nur bei wirklich unberechtigten Abbuchungen nutzen – und dann zusätzlich dem Anbieter schreiben.",
+   "schritte": [
+    "Abo über den Kündigungsknopf oder schriftlich kündigen, Bestätigung aufheben.",
+    "Wurde danach trotzdem abgebucht: Anbieter mit Beweis zur Erstattung auffordern.",
+    "Erst wenn das nicht hilft: Lastschrift innerhalb von 8 Wochen über die Bank zurückgeben.",
+    "Bei Streit die Verbraucherzentrale fragen."
+   ],
+   "warum": "Die Rückbuchung holt nur Geld zurück – der Vertrag läuft rechtlich weiter. Der Anbieter hat dann eine offene Forderung, kann Rücklastschrift-Gebühren und Mahnkosten verlangen und an ein Inkassobüro abgeben. Viele Plattformen sperren außerdem das Konto, wenn Zahlungen zurückgeholt werden. Erst die Kündigung beendet den Vertrag.",
+   "was_stimmt": "Falsch ist: „Wenn ich das Geld zurückbuche, ist das Abo gekündigt.“ Richtig ist: Nur die Kündigung beendet den Vertrag. Eine Rückbuchung ohne Kündigung führt oft zu Mahnungen, Gebühren und Inkasso.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Mögliche Folgekosten einer Rückbuchung: Rücklastschrift-Gebühr und Mahnkosten. Rückbuchungsfrist bei erlaubter Lastschrift 8 Wochen, bei nicht erlaubter bis 13 Monate."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Bei echten Fehlabbuchungen oder Betrug ist die Rückbuchung richtig und wichtig – dann sofort auch die Bank informieren. Bei Kreditkarte und Bezahldiensten gelten eigene Regeln.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Eine Rückbuchung ohne Kündigung kann zu Mahnungen, Inkasso und gesperrten Konten bei Spiele- oder App-Plattformen führen – samt Verlust gekaufter Inhalte. Immer zuerst kündigen und belegen.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Europäisches Verbraucherzentrum: Warum App löschen und Geld zurückholen nicht ausreichen",
+     "url": "https://www.evz.de/aktuelles/pressemitteilungen/vertrag-beenden/"
+    },
+    {
+     "titel": "Verivox: Rücklastschrift – Fristen und Folgen",
+     "url": "https://www.verivox.de/girokonto/themen/ruecklastschrift/"
+    },
+    {
+     "titel": "teltarif: Falsche Rechnung – Lastschrift widerrufen oder nicht?",
+     "url": "https://www.teltarif.de/verbraucher/falsche-rechnung/sepa-widerruf.html"
+    },
+    {
+     "titel": "Finanztip: Rücklastschrift-Gebühren",
+     "url": "https://www.finanztip.de/blog/ruecklastschrift-die-typischen-5-euro-sind-zu-viel/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Kontosperren bei Plattformen nach Rückbuchungen aus allgemeinem Wissen und Berichten, nicht aus einer offiziellen Quelle.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d28",
+   "unterthema": "sicherheit",
+   "titel": "Billig-Land per VPN oder Store-Wechsel",
+   "ziel": "Apps, Münzen oder Streaming zu den niedrigeren Preisen eines anderen Landes bekommen.",
+   "ueblicher_weg": "Deal-Seiten werben damit, per VPN, ausländischem Store-Konto oder Gutscheinkarten aus einem Billigland zu kaufen.",
+   "kniff": "Finger weg – das verstößt in aller Regel gegen die Nutzungsbedingungen. Stattdessen die legalen Wege nehmen: im Browser statt in der App kaufen, Jahres- oder Familienabo, Guthaben mit Bonus.",
+   "schritte": [],
+   "warum": "Ein Store-Konto ist an das Land gebunden, in dem man wohnt: Für einen Wechsel verlangt Apple eine Zahlungsart und Rechnungsadresse aus dem neuen Land. Ein VPN ändert nur die angezeigte Internet-Adresse, nicht das Konto-Land – und Video-Dienste schließen das Umgehen von Länderkatalogen in ihren Bedingungen aus. Das Gesetz verbietet VPNs nicht, aber der Vertrag mit dem Anbieter schon. Folgen können sein: gesperrtes Konto, verlorene gekaufte Inhalte und Guthaben, gekündigte Abos, zurückgebuchte oder abgelehnte Zahlungen. Bei Guthabenkarten aus dem Ausland von Dritthändlern kommt das Betrugsrisiko dazu.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Der Preisvorteil kann durch Sperre und Verlust aller Käufe auf dem Konto ins Gegenteil kippen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Erlaubt ist: im Urlaub in der EU das eigene deutsche Abo weiter nutzen (EU-Portabilität) und nach einem echten Umzug das Store-Land ordentlich wechseln.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Kein VPN- oder Länder-Trick für Käufe. Sichere Alternativen: Münzen und Abos im Browser kaufen, Jahres- und Familientarife, Guthabenkarten mit Bonus, Studierenden- oder Sozialtarife.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apple Support: Land oder Region des Apple Accounts ändern",
+     "url": "https://support.apple.com/de-DE/118283"
+    },
+    {
+     "titel": "Apple Support: Zahlungsmethoden für den Apple Account",
+     "url": "https://support.apple.com/de-de/HT206142"
+    },
+    {
+     "titel": "GIGA: Geoblocking umgehen – was man beachten sollte (mit Anwalts-Einschätzung)",
+     "url": "https://www.giga.de/tipp/geoblocking-umgehen-laendersperren-bei-netflix-co.-ausschalten-das-sollte-man-beachten/"
+    },
+    {
+     "titel": "Vodafone featured: Netflix im Urlaub nutzen (EU-Portabilität)",
+     "url": "https://www.vodafone.de/featured/article/netflix-im-urlaub-nutzen-so-streamst-du-im-ausland-213052"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Konkrete Sperr-Fälle nicht offiziell belegt; Risiken nach Nutzungsbedingungen und Berichten.",
+   "beste_wahl": false
+  },
+  {
+   "id": "d29",
+   "unterthema": "sicherheit",
+   "titel": "Spiele-Keys vom Graumarkt",
+   "ziel": "PC- oder Konsolenspiele weit unter dem offiziellen Preis bekommen.",
+   "ueblicher_weg": "Auf Key-Marktplätzen Codes für einen Bruchteil des Ladenpreises kaufen.",
+   "kniff": "Finger weg von Codes unbekannter Herkunft. Sicher günstiger wird es über offizielle Rabattaktionen der Spieleläden, Preiswecker, ältere Spiele-Editionen oder Spiele-Abos mit Familienkonto.",
+   "schritte": [],
+   "warum": "Auf Graumarkt-Plattformen verkaufen oft Privatleute oder unbekannte Händler. Ein Teil der Codes stammt laut Entwicklern und Fachpresse aus Käufen mit gestohlenen Kreditkarten. Fliegt das auf, wird die Zahlung zurückgebucht und der Code gesperrt – das Spiel verschwindet, das Geld ist weg. Hersteller können in ihren Bedingungen solche Codes deaktivieren, und im schlimmsten Fall gerät das ganze Spielkonto in Gefahr.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Scheinbar 50–80 % billiger, aber mit dem Risiko, alles zu verlieren."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Nicht jeder Code dort ist illegal – aber als Käufer kann man die Herkunft nicht prüfen. Offizielle Händler mit Lizenz des Herstellers sind etwas anderes.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nur bei offiziellen Spieleläden oder autorisierten Händlern kaufen. Sichere Alternativen: Rabattaktionen im offiziellen Store, Preiswecker, Rückgabe-Regeln nutzen, Familien-Abo.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "PC-Welt: Spiele-Keys online kaufen – ist das legal?",
+     "url": "https://www.pcwelt.de/article/2225257/spiele-keys-online-kaufen-legal.html"
+    },
+    {
+     "titel": "PC-Welt: Entwickler warnt vor Key-Resellern",
+     "url": "https://www.pcwelt.de/article/1178759/entwickler-warnt-vor-key-resellern.html"
+    },
+    {
+     "titel": "web.de: Das riskante Geschäft mit Software-Keys",
+     "url": "https://web.de/magazine/digital/riskante-geschaeft-software-keys-32313628"
+    },
+    {
+     "titel": "Europakonsument: Verdächtige Key-Dienste",
+     "url": "https://europakonsument.at/en/page/suspicious-key-services"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "d30",
+   "unterthema": "sicherheit",
+   "titel": "Gratis-Guthaben-Generatoren",
+   "ziel": "Kostenlos Münzen, Edelsteine oder Guthaben bekommen.",
+   "ueblicher_weg": "Videos und Seiten versprechen „unendlich Münzen“ oder einen Gutschein-Generator – man muss nur Login, Telefonnummer oder eine kleine Gebühr eingeben.",
+   "kniff": "Finger weg – solche Generatoren gibt es nicht. Wer echtes Gratis-Guthaben will, nutzt offizielle Treueprogramme, Bonus-Aktionen im Handel oder die Belohnungen im Spiel selbst.",
+   "schritte": [],
+   "warum": "Guthaben-Codes erzeugt nur der Anbieter selbst in seinem System; ein fremdes Programm kann keine gültigen Codes „ausrechnen“. Die Seiten wollen etwas anderes: Login-Daten (dann wird das Konto übernommen), Telefonnummern für teure Abos, Zahlungsdaten oder Schadsoftware. Wer gestohlene oder erschlichene Codes einlöst, riskiert zudem Ärger mit dem Recht und die Sperre des Kontos.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Statt Gratis-Guthaben: Gefahr von Konto-Verlust, Abo-Fallen und gestohlenen Zahlungsdaten."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Echte Gratis-Angebote gibt es – aber nur direkt vom Anbieter (z. B. Tagesbelohnungen, offizielle Gewinnspiele, Treuepunkte im Handel), nie über fremde Generatoren.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nie Login-Daten, Bestätigungscodes oder Kartencodes auf fremden Seiten eingeben. Sichere Alternativen: Guthabenkarten mit Bonus, Münzen im Browser kaufen, Familien-Ausgabegrenzen für Kinder.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ZDFheute: Betrugsmasche mit Gutscheinkarten",
+     "url": "https://www.zdfheute.de/ratgeber/betrugsmasche-gutscheinkarten-geschenkkarten-betrug-100.html"
+    },
+    {
+     "titel": "netzwelt: Polizei warnt vor Guthabenkarten-Trick",
+     "url": "https://www.netzwelt.de/news/247751-polizei-warnt-guthabenkarten-trick-kostet-euch-vermoegen.html"
+    },
+    {
+     "titel": "t-online: Betrugsmasche bei Gutscheinkarten – Polizei warnt",
+     "url": "https://www.t-online.de/digital/id_100433768/betrugsmasche-bei-gutscheinkarten-polizei-warnt.html"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Quellen belegen Betrug mit Gutscheinkarten allgemein; dass Generatoren keine gültigen Codes erzeugen können und auf Datenklau zielen, ist allgemeines Fachwissen.",
+   "beste_wahl": false
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "app_web",
+   "titel": "App oder Browser",
+   "beschreibung": "Dasselbe Digitale, nur an einer anderen Kasse gekauft.",
+   "kniffe": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "beste_wahl": "d01"
+  },
+  {
+   "id": "kasse",
+   "titel": "Schlau bezahlen",
+   "beschreibung": "Guthaben mit Bonus, Preiswecker und das Recht auf Rückgabe.",
+   "kniffe": [
+    "d04",
+    "d05",
+    "d06",
+    "d07"
+   ],
+   "beste_wahl": "d04"
+  },
+  {
+   "id": "teilen",
+   "titel": "Teilen, aber legal",
+   "beschreibung": "Familien- und Zusatzplätze statt doppelter Abos.",
+   "kniffe": [
+    "d08",
+    "d09",
+    "d10",
+    "d11"
+   ],
+   "beste_wahl": "d08"
+  },
+  {
+   "id": "laufzeit",
+   "titel": "Abos schlau takten",
+   "beschreibung": "Jahrespreis, Wechsel-Streaming und Kündigen mit einem Klick.",
+   "kniffe": [
+    "d12",
+    "d13",
+    "d14"
+   ],
+   "beste_wahl": "d12"
+  },
+  {
+   "id": "gleichwertig",
+   "titel": "Gleiches Ergebnis, kleiner Preis",
+   "beschreibung": "Gleiches Netz, gleiche Dateien, gleiche Filme – ohne teures Abo.",
+   "kniffe": [
+    "d15",
+    "d16",
+    "d17"
+   ],
+   "beste_wahl": "d16"
+  },
+  {
+   "id": "bibliothek",
+   "titel": "Bibliotheksausweis",
+   "beschreibung": "Bücher, Filme und Zeitungen digital – im Ausweis enthalten.",
+   "kniffe": [
+    "d18",
+    "d19",
+    "d20"
+   ],
+   "beste_wahl": "d18"
+  },
+  {
+   "id": "ermaessigung",
+   "titel": "Ermäßigung mit Bescheid",
+   "beschreibung": "Was Bürgergeld, Studium oder kleines Einkommen öffnen.",
+   "kniffe": [
+    "d21",
+    "d22",
+    "d23",
+    "d24"
+   ],
+   "beste_wahl": "d21"
+  },
+  {
+   "id": "mythen",
+   "titel": "Spar-Mythen",
+   "beschreibung": "Was alle glauben – und was wirklich stimmt.",
+   "kniffe": [
+    "d25",
+    "d26",
+    "d27"
+   ],
+   "beste_wahl": "d25"
+  },
+  {
+   "id": "sicherheit",
+   "titel": "Finger weg",
+   "beschreibung": "Verlockende Abkürzungen: warum nicht – und was stattdessen.",
+   "kniffe": [
+    "d28",
+    "d29",
+    "d30"
+   ],
+   "beste_wahl": null
+  }
+ ]
+}

@@ -1,0 +1,1502 @@
+{
+ "bereich": "Nur ein Gerät da",
+ "stand": "Nov 2026",
+ "hinweis": "Was man sicher mit einem einzigen Gerät machen kann – und was Geräte kaputt macht oder gefährlich ist. gefahr \"finger_weg\" = bewusst ohne Schritte: nur warum es gefährlich ist und die sichere Alternative. beleg \"geprüft\" = Kernaussage mit Quelle abgeglichen; \"aus_wissen\" = allgemeines Fachwissen oder eigene Richtwerte, beleg_hinweis nennt, welche Teile geschätzt sind. Zeiten sind Richtwerte – Geräteleistung und Packungsangabe gehen vor; bei Widerspruch gilt immer die Bedienungsanleitung des eigenen Geräts. Herstelleranleitungen sind als Quelle ohne Markennamen betitelt; der Link führt zum Original. Die Texte sind eigene Formulierungen. Bilder: keine – Motive bei Bedarf selbst als SVG zeichnen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true",
+  "beleg_hinweis": "optional",
+  "zeit.hinweis": "optional",
+  "denkweise": "kurze Grundregeln für das ganze Kapitel",
+  "finger_weg_ids": "alle Kniffe mit gefahr=finger_weg, zum Sammeln in einer eigenen Ansicht"
+ },
+ "zaehlung": {
+  "kniffe": 27,
+  "geprueft": 15,
+  "aus_wissen": 12,
+  "vorsicht": 13,
+  "finger_weg": 8,
+  "mythen": 0,
+  "mit_bild": 0
+ },
+ "denkweise": [
+  {
+   "id": "d1",
+   "titel": "Wärme leihen, nicht hineinkippen",
+   "text": "Ein Gerät, das nur Wasser kann, macht das Wasser heiß – gegart wird in einem eigenen Gefäß daneben. So bleibt das Gerät heil und man ist trotzdem satt."
+  },
+  {
+   "id": "d2",
+   "titel": "Deckel drauf ist halbe Energie",
+   "text": "Die meiste Wärme geht über die offene Oberfläche verloren. Deckel, Teller oder eine Decke um den Topf halten sie fest – dann gart Restwärme fertig, was sonst die Platte erledigen müsste."
+  },
+  {
+   "id": "d3",
+   "titel": "Vorwärmen, bevor es zählt",
+   "text": "Ein kaltes Gefäß klaut dem heißen Wasser zuerst Wärme. Einmal mit heißem Wasser ausspülen – und Thermobehälter, Schüssel oder Becher halten die Hitze deutlich länger."
+  },
+  {
+   "id": "d4",
+   "titel": "Was quellen kann, muss nicht kochen",
+   "text": "Vorgegarte und dünne Zutaten – Couscous, feiner Bulgur, Haferflocken, Glas- und Instant-Nudeln – brauchen nur heißes Wasser und Zeit."
+  },
+  {
+   "id": "d5",
+   "titel": "Heizdrähte und Heizplatten sind keine Pfanne",
+   "text": "Was auf glühende Drähte oder eine trocken laufende Heizplatte tropft, brennt. Toaster, Wasserkocher und Kontaktgrill nur so benutzen, wie sie gebaut sind – die anderen Geräte haben dafür sichere Wege."
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "wasserkocher",
+   "titel": "Nur ein Wasserkocher",
+   "beschreibung": "Quellen lassen statt kochen – und was den Kocher kaputt macht.",
+   "kniffe": [
+    "n01",
+    "n02",
+    "n03",
+    "n04",
+    "n05",
+    "n06",
+    "n07"
+   ],
+   "beste_wahl": "n01"
+  },
+  {
+   "id": "warmhalten",
+   "titel": "Thermoskanne & Kochkiste",
+   "beschreibung": "Einmal heiß machen, dann die gespeicherte Wärme arbeiten lassen.",
+   "kniffe": [
+    "n08",
+    "n09"
+   ],
+   "beste_wahl": "n09"
+  },
+  {
+   "id": "mikrowelle",
+   "titel": "Nur eine Mikrowelle",
+   "beschreibung": "Popcorn, Kartoffeln und heißes Wasser – sicher.",
+   "kniffe": [
+    "n10",
+    "n11",
+    "n12"
+   ],
+   "beste_wahl": "n10"
+  },
+  {
+   "id": "pfanne_topf",
+   "titel": "Nur ein Topf oder eine Pfanne",
+   "beschreibung": "Weniger Wasser, Herd früher aus, Deckel als Ofen.",
+   "kniffe": [
+    "n13",
+    "n14",
+    "n15",
+    "n16"
+   ],
+   "beste_wahl": "n13"
+  },
+  {
+   "id": "toaster",
+   "titel": "Nur ein Toaster",
+   "beschreibung": "Was geht – und drei Tricks, die Brände auslösen.",
+   "kniffe": [
+    "n17",
+    "n18",
+    "n19",
+    "n20"
+   ],
+   "beste_wahl": null
+  },
+  {
+   "id": "kontaktgrill",
+   "titel": "Sandwichmaker & Kontaktgrill",
+   "beschreibung": "Fladen, Quesadilla, Käsetoast – und was nicht zwischen die Platten gehört.",
+   "kniffe": [
+    "n21",
+    "n22"
+   ],
+   "beste_wahl": "n21"
+  },
+  {
+   "id": "heissluft",
+   "titel": "Nur eine Heißluftfritteuse",
+   "beschreibung": "Der kleine Umluftofen – mit einer wichtigen Papier-Regel.",
+   "kniffe": [
+    "n23",
+    "n24"
+   ],
+   "beste_wahl": "n23"
+  },
+  {
+   "id": "reiskocher",
+   "titel": "Nur ein Reiskocher",
+   "beschreibung": "Getreide, Linsen und Dampfgaren in einem Gerät.",
+   "kniffe": [
+    "n25"
+   ],
+   "beste_wahl": "n25"
+  },
+  {
+   "id": "buegeleisen",
+   "titel": "Nur ein Bügeleisen",
+   "beschreibung": "Die echte Notlösung für ein warmes Sandwich.",
+   "kniffe": [
+    "n26"
+   ],
+   "beste_wahl": null
+  },
+  {
+   "id": "spuelmaschine",
+   "titel": "Spülmaschine",
+   "beschreibung": "Ein Internet-Trick, den man lassen sollte.",
+   "kniffe": [
+    "n27"
+   ],
+   "beste_wahl": null
+  }
+ ],
+ "finger_weg_ids": [
+  "n06",
+  "n07",
+  "n18",
+  "n19",
+  "n20",
+  "n22",
+  "n24",
+  "n27"
+ ],
+ "kniffe": [
+  {
+   "id": "n01",
+   "unterthema": "wasserkocher",
+   "titel": "Couscous und Bulgur: nur Wasser drauf",
+   "ziel": "Eine warme, sättigende Mahlzeit, wenn nur ein Wasserkocher da ist.",
+   "ueblicher_weg": "Getreide oder Reis im Topf auf dem Herd kochen.",
+   "kniff": "Instant-Couscous und feiner Bulgur müssen nicht kochen. Kochendes Wasser aus dem Kocher darübergießen, Deckel oder Teller drauf und quellen lassen – fertig in 5 bis 15 Minuten.",
+   "schritte": [
+    "Couscous oder feinen Bulgur in eine Schüssel oder einen Topf geben, eine Prise Salz dazu.",
+    "Couscous: etwa gleich viel bis anderthalbmal so viel kochendes Wasser (nach Volumen) darübergießen. Feiner Bulgur: 1:1 bis 1:2 – die Packung nennt die genaue Menge.",
+    "Sofort mit Deckel, Teller oder Frischhaltefolie abdecken.",
+    "Couscous 5–10 Minuten, Bulgur 10–15 Minuten stehen lassen.",
+    "Mit einer Gabel auflockern. Etwas Öl, Brühpulver, Gewürze oder Gemüse aus der Dose untermischen."
+   ],
+   "warum": "Beide sind schon vorgegart: Couscous wird aus Hartweizengrieß zu Kügelchen geformt, gedämpft und getrocknet, Bulgur ist vorgekochter, getrockneter und geschroteter Weizen. Die Stärke darin ist also schon verkleistert – sie muss nur noch Wasser aufnehmen, nicht mehr garen. Dafür reicht die Wärme von frisch gekochtem Wasser. Der Deckel hält Wärme und Dampf im Gefäß, sonst kühlt die Oberfläche aus und die oberen Körner bleiben hart.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Herd nötig; man braucht nur einmal den Wasserkocher."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "Couscous 5–10 Minuten, feiner Bulgur 10–15 Minuten Quellzeit."
+   },
+   "kaufen": [
+    {
+     "was": "Instant-Couscous oder feiner Bulgur (Schnellbulgur)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=couscous"
+    }
+   ],
+   "grenzen": "Grober Bulgur muss kurz aufkochen – mit nur heißem Wasser bleibt er hart. Zu lange quellen lassen macht Couscous matschig. Wer zu wenig Wasser nimmt, bekommt harte Körnchen; dann einen Schuss heißes Wasser nachgießen und noch einmal abdecken.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Öko-Test: Couscous zubereiten",
+     "url": "https://www.oekotest.de/essen-trinken/Couscous-zubereiten-So-leicht-kochen-Sie-den-Koernchenklassiker_13736_1.html"
+    },
+    {
+     "titel": "Utopia: Couscous zubereiten – ohne Kochen",
+     "url": "https://utopia.de/ratgeber/couscous-zubereiten-schnell-und-einfach-ohne-kochen"
+    },
+    {
+     "titel": "Utopia: Bulgur kochen",
+     "url": "https://utopia.de/ratgeber/bulgur-kochen-so-kannst-du-den-weizengries-zubereiten/"
+    },
+    {
+     "titel": "REWE Lexikon: Couscous",
+     "url": "https://www.rewe.de/lexikon/couscous/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Mengen und Zeiten aus den Quellen; die Spannen schwanken je nach Sorte – Packungsangabe geht vor.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n02",
+   "unterthema": "wasserkocher",
+   "titel": "Dünne Nudeln im Gefäß ziehen lassen",
+   "ziel": "Nudeln essen, wenn nur ein Wasserkocher da ist – ohne den Kocher zu ruinieren.",
+   "ueblicher_weg": "Nudeln im Topf auf dem Herd kochen – oder, aus der Not, direkt im Wasserkocher (siehe „Finger weg“).",
+   "kniff": "Das Wasser im Kocher kochen, die Nudeln aber in einem eigenen Gefäß mit Deckel garen lassen. Das klappt zuverlässig mit dünnen Sorten: Instant-Nudeln, Glasnudeln, Reisnudeln, Fadennudeln.",
+   "schritte": [
+    "Nudeln in eine hitzefeste Schüssel, einen Topf oder einen großen Becher legen.",
+    "Mit reichlich frisch gekochtem Wasser übergießen, bis alles gut bedeckt ist.",
+    "Sofort abdecken (Deckel, Teller).",
+    "Instant-Nudeln 3–5 Minuten, Glas- und dünne Reisnudeln je nach Packung ca. 5–10 Minuten ziehen lassen.",
+    "Probieren. Noch zu fest? Wasser abgießen, frisch gekochtes nachgießen, weitere Minuten abdecken.",
+    "Abgießen und würzen – Brühpulver, Sojasoße, etwas Öl."
+   ],
+   "warum": "Wie schnell eine Nudel gar wird, hängt vor allem von ihrer Dicke ab: Die Wärme und das Wasser müssen bis zur Mitte vordringen. Bei dünnen Sorten ist der Weg kurz, Instant-Nudeln sind zudem schon vorgegart und getrocknet. Glasnudeln bestehen meist aus Bohnenstärke und brauchen gar kein Kochen, nur heißes Wasser. Normale Hartweizen-Spaghetti dagegen brauchen über viele Minuten fast kochend heißes Wasser – in einer offenen Schüssel kühlt es zu schnell ab.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Keine Extrakosten."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 8,
+    "hinweis": "3–10 Minuten je nach Nudelsorte."
+   },
+   "kaufen": [],
+   "grenzen": "Für normale, dicke Hartweizennudeln reicht einmal Übergießen nicht – sie werden außen weich und bleiben innen hart. Dann besser: Nudeln über Nacht in kaltem Wasser einweichen und danach mit frisch gekochtem Wasser 1–2 Minuten ziehen lassen (der Einweich-Trick verkürzt die Garzeit stark, die Nudeln werden aber etwas weicher als gewohnt). Oder einen vorgewärmten Thermobehälter nehmen (siehe dort).",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Glasnudeln kochen",
+     "url": "https://utopia.de/ratgeber/glasnudeln-kochen-so-gehts/"
+    },
+    {
+     "titel": "Utopia: Reisnudeln kochen",
+     "url": "https://utopia.de/ratgeber/reisnudeln-kochen-so-gehts/"
+    },
+    {
+     "titel": "Utopia: Nudeln in nur einer Minute kochen (Einweich-Trick)",
+     "url": "https://utopia.de/ratgeber/nudeln-kochen-in-nur-einer-minute-trick-spart-energie-und-zeit"
+    },
+    {
+     "titel": "Heidelberg24: Nudeln im Wasserkocher (Nudeln kleben an der Heizspirale)",
+     "url": "https://www.heidelberg24.de/ratgeber/essen-nudeln-rezept-kochplatte-topfersatz-spaghetti-nudelwasser-wasserkocher-zr-92119727.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zeiten für Glas- und Reisnudeln aus den Quellen; Instant-Nudeln nach üblicher Packungsangabe. Die Erklärung zur Nudeldicke ist allgemeines Küchenwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n03",
+   "unterthema": "wasserkocher",
+   "titel": "Eier mit Wasser aus dem Kocher garen",
+   "ziel": "Gekochte Eier ohne Herd und ohne Eierkocher.",
+   "ueblicher_weg": "Eier im Topf auf dem Herd kochen – oder sie direkt in den Wasserkocher legen (siehe „Finger weg“).",
+   "kniff": "Die Eier in einen Topf oder eine dicke Schüssel mit Deckel legen und mit kochendem Wasser aus dem Kocher übergießen. Weil das Wasser abkühlt, wird es nach einigen Minuten einmal durch frisch gekochtes ersetzt.",
+   "schritte": [
+    "Eier vorher eine Weile bei Zimmertemperatur liegen lassen – kalte Eier platzen in heißem Wasser leichter.",
+    "Gefäß einmal mit heißem Wasser ausspülen (vorwärmen), dann die Eier hineinlegen.",
+    "Mit reichlich kochendem Wasser übergießen, bis die Eier gut bedeckt sind. Deckel drauf.",
+    "Nach etwa 5 Minuten das Wasser abgießen und frisch gekochtes nachgießen, wieder abdecken.",
+    "Nach insgesamt etwa 10–12 Minuten ist ein Ei der Größe M meist wachsweich, nach 15 Minuten und mehr eher fest.",
+    "Kalt abschrecken, damit es nicht nachgart. Beim ersten Mal ein Ei als Probe aufschlagen."
+   ],
+   "warum": "Eiweiß und Eigelb werden nicht erst bei 100 °C fest, sondern schon bei deutlich niedrigeren Temperaturen – darum garen Eier auch in Wasser, das nicht mehr sprudelt. Es dauert nur länger. Im offenen Gefäß kühlt das Wasser aber stetig ab; Deckel, vorgewärmtes Gefäß und einmaliges Nachgießen halten es lange genug heiß. Dasselbe Prinzip nutzt die Restwärme-Methode auf dem Herd: Wasser einmal zum Kochen bringen, ausschalten, Deckel drauf – die gespeicherte Wärme gart die Eier fertig.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Keine Extrakosten; zwei Kocherfüllungen Wasser."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 12,
+    "hinweis": "Etwa 10–12 Minuten wachsweich, 15 Minuten und mehr hart – Erfahrungswerte, siehe Grenzen."
+   },
+   "kaufen": [],
+   "grenzen": "Die Zeiten sind Richtwerte: Wie schnell das Wasser abkühlt, hängt von Gefäß, Wassermenge und Eigröße ab. Genaue Messungen für diese Methode gibt es nicht. Wer es genau braucht, nimmt einen Topf auf dem Herd (Kochzeit ab dem Sieden: ca. 7–9 Minuten wachsweich für Größe M).",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Mit kochendem Wasser hantieren: Gefäß auf eine feste Unterlage stellen, Wasser langsam gießen. Eier nie mit Schale in der Mikrowelle erhitzen – sie können platzen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Eier kochen mit der Restwärme-Methode",
+     "url": "https://utopia.de/ratgeber/eier-kochen-mit-der-ogi-methode-energiesparend-zum-perfekten-fruehstuecksei/"
+    },
+    {
+     "titel": "Öko-Test: So lange müssen harte und weiche Eier kochen",
+     "url": "https://www.oekotest.de/essen-trinken/Eier-kochen-So-lange-muessen-harte-und-weiche-Eier-kochen_600957_1.html"
+    },
+    {
+     "titel": "Ratgeber eines Energieversorgers: Eier energiesparend kochen",
+     "url": "https://www.vattenfall.de/infowelt-energie/energie-sparen/eier-energiesparend-kochen-diese-methode-ist-die-beste"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Restwärme-Methode und die Kochzeiten sind belegt; die Zeiten für das Übergießen aus dem Kocher sind eigene Schätzwerte ohne Messung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n04",
+   "unterthema": "wasserkocher",
+   "titel": "Haferbrei aus dem Becher",
+   "ziel": "Ein warmes Frühstück in fünf Minuten, nur mit heißem Wasser.",
+   "ueblicher_weg": "Haferbrei im Topf mit Milch köcheln und rühren.",
+   "kniff": "Zarte Haferflocken mit heißem Wasser übergießen, abdecken, kurz quellen lassen. Wer Milch hat, rührt am Ende einen Schuss kalte Milch unter – sie muss dafür nicht in den Kocher.",
+   "schritte": [
+    "4–5 Esslöffel zarte (feine) Haferflocken in einen Becher oder eine Schüssel geben, eine Prise Salz dazu.",
+    "Etwa doppelt so viel heißes Wasser wie Flocken darübergießen und umrühren.",
+    "Abdecken und 3–5 Minuten quellen lassen.",
+    "Umrühren, nach Wunsch Milch, Obst, Zucker, Zimt oder Nüsse dazu."
+   ],
+   "warum": "Haferflocken sind gedämpfte und gewalzte Haferkörner. Zarte Flocken sind dünn, Wasser dringt schnell ein, die Stärke quillt auf und bindet – das ergibt die breiige Konsistenz. Kernige Flocken sind dicker und brauchen länger. Milch kommt bewusst erst zum Schluss dazu: So bleibt der Wasserkocher sauber, und Milch, die nicht erhitzt werden muss, kann auch nicht anbrennen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Keine Extrakosten."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Zarte Haferflocken",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=haferflocken+zart"
+    }
+   ],
+   "grenzen": "Mit Wasser schmeckt er weniger cremig als mit Milch gekocht. Kernige Flocken bleiben körniger; für sie das Wasser einmal erneuern oder 10 Minuten warten. Ohne jede Wärme geht es auch: Flocken über Nacht mit Milch oder Wasser im Kühlschrank einweichen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Allgemeines Küchenwissen; Mengen sind übliche Richtwerte, keine eigene Quellenprüfung.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n05",
+   "unterthema": "wasserkocher",
+   "titel": "Wasserkocher entkalken mit Zitronensäure – ohne Kochen",
+   "ziel": "Kalk loswerden, ohne Flaschen voll Essig und ohne das Gerät zu beschädigen.",
+   "ueblicher_weg": "Essig hineinkippen und aufkochen – stinkt, und Essig kann Dichtungen und Metallteile angreifen.",
+   "kniff": "Ein paar Löffel Zitronensäure-Pulver in warmem Leitungswasser im Kocher auflösen und einwirken lassen – nicht kochen. Danach ausgießen und gründlich spülen.",
+   "schritte": [
+    "Den Kocher etwa halb mit warmem Leitungswasser füllen (nicht kochend).",
+    "2–3 Esslöffel Zitronensäure-Pulver pro Liter einrühren.",
+    "30–60 Minuten einwirken lassen. Es sprudelt leicht – das ist der Kalk, der sich auflöst.",
+    "Ausgießen, Reste mit einer Spülbürste lösen.",
+    "Zwei- bis dreimal mit klarem Wasser füllen, aufkochen und das Wasser weggießen, damit keine Säure zurückbleibt."
+   ],
+   "warum": "Kalk ist vor allem Calciumcarbonat. Säure löst ihn auf: Es entstehen ein lösliches Salz und Kohlendioxid – das sind die Bläschen. Bei Zitronensäure gibt es aber einen Haken: In heißem Wasser kann sich mit dem Kalk Calciumcitrat bilden, das schwer löslich ist und sich als neuer Belag absetzen kann. Darum warm einwirken lassen, nicht kochen. Entkalken lohnt sich auch beim Strom: Eine Kalkschicht auf der Heizplatte bremst die Wärmeübertragung, das Gerät braucht länger.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Pro Durchgang nur ein paar Löffel Pulver – deutlich weniger Menge als mit Essig."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 60,
+    "hinweis": "5 Minuten Arbeit, 30–60 Minuten Einwirken."
+   },
+   "kaufen": [
+    {
+     "was": "Zitronensäure-Pulver",
+     "wo": "Drogerie oder Supermarkt (Putzmittel-Regal)",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=zitronensäure+pulver"
+    }
+   ],
+   "grenzen": "Die Quellen sind sich bei der Temperatur nicht ganz einig – manche lassen die Lösung aufkochen. Auf der sicheren Seite ist, wer nur warmes Wasser nimmt. Säuren nicht über Nacht im Gerät lassen. Steht in der Bedienungsanleitung ein bestimmtes Entkalkungsmittel, gilt das. Kalk selbst ist nicht giftig; er macht nur Flocken im Tee und kostet Strom.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Zitronensäure-Pulver nicht in die Augen bringen; nach dem Entkalken mehrmals mit klarem Wasser nachspülen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Verbraucherzentrale NRW: Umweltbewusst entkalken",
+     "url": "https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/nachhaltigkeit/umweltbewusst-entkalken-105079"
+    },
+    {
+     "titel": "Öko-Test: Wasserkocher entkalken – und sofort Energie sparen",
+     "url": "https://www.oekotest.de/bauen-wohnen/Wasserkocher-entkalken--und-sofort-Energie-sparen-So-gehts_13389_1.html"
+    },
+    {
+     "titel": "ZDFheute: Zitronensäure im Haushalt – Anwendung und Risiken",
+     "url": "https://www.zdfheute.de/ratgeber/zitronensaeure-putzen-hausmittel-anwendung-kalk-risiken-100.html"
+    },
+    {
+     "titel": "Ratgeber eines Discounters: Wasserkocher kalt entkalken",
+     "url": "https://www.lidl.de/c/wasserkocher-schnell-und-gruendlich-entkalken/s10005424"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Kernaussagen (Zitronensäure geeignet, nicht kochen, nicht über Nacht) aus mehreren Quellen; die Dosierung ist ein üblicher Ratgeber-Wert.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n06",
+   "unterthema": "wasserkocher",
+   "titel": "Essen im Wasserkocher kochen",
+   "ziel": "Nudeln, Eier, Suppe, Milch oder Instant-Gerichte direkt im Wasserkocher zubereiten.",
+   "ueblicher_weg": "Topf auf dem Herd.",
+   "kniff": "Finger weg: Nudeln, Eier, Milch, Suppe oder Instant-Gerichte nicht direkt im Wasserkocher garen. Sichere Alternative: Wasser im Kocher erhitzen und das Essen in einem eigenen Gefäß mit Deckel ziehen lassen (siehe „Dünne Nudeln im Gefäß“, „Couscous“ und „Eier mit Wasser aus dem Kocher“).",
+   "schritte": [],
+   "warum": "Wasserkocher sind nur für Wasser gebaut – Herstelleranleitungen sagen ausdrücklich, dass Milch, Suppen und andere Flüssigkeiten das Gerät zerstören können. Was dabei passiert: Stärke aus Nudeln macht das Wasser schaumig wie Seifenwasser, der Schaum steigt über und läuft in Deckel, Schalter und Sockel – dorthin, wo Strom fließt. Nudeln, Eiweiß und Milch kleben an der Heizplatte oder Heizspirale und brennen dort fest; der Belag lässt sich kaum entfernen, das Gerät heizt schlechter und kann überhitzen. Dazu kommt: Außerdem schaltet der Kocher ab, sobald das Wasser kocht – zum Garen müsste man ihn also immer wieder neu einschalten. Und der nächste Tee schmeckt nach Suppe. Wer so ein Gerät beschädigt, verliert meist auch die Garantie.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Für reines Wasser für Tee, Kaffee, Instant-Gerichte und die Quellmethode ist der Wasserkocher dagegen die sparsamste Art, Wasser heiß zu machen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Kocht doch einmal etwas über: Stecker ziehen, Gerät ganz abkühlen und trocknen lassen, bevor es wieder benutzt wird. Ist Flüssigkeit in den Sockel gelaufen, das Gerät nicht mehr benutzen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bedienungsanleitung Wasserkocher (Hersteller-PDF A): nur für Wasser – Milch und Suppen zerstören das Gerät",
+     "url": "https://www.tchibo.de/newmedia/document/545f9f87eac79e5/wasserkocher.pdf"
+    },
+    {
+     "titel": "Bedienungsanleitung Wasserkocher (Hersteller-PDF B): nur kaltes Trinkwasser ohne Kohlensäure",
+     "url": "https://www.zwilling.com/on/demandware.static/-/Library-Sites-ZwillingSharedLibrary/default/dwbc363f78/images/PCM-pdf/8001272.pdf"
+    },
+    {
+     "titel": "Bedienungsanleitung Wasserkocher (Hersteller-PDF C): nicht für Milch, Tee oder Lebensmittel",
+     "url": "https://severin.com/wp-content/uploads/2026/07/3472_009387_WK_Manual.pdf"
+    },
+    {
+     "titel": "Spektrum: Die Thermodynamik überkochenden Nudelwassers",
+     "url": "https://www.spektrum.de/kolumne/schlichting-die-thermodynamik-ueberkochenden-nudelwassers/2307496"
+    },
+    {
+     "titel": "Heidelberg24: Nudeln im Wasserkocher (Nudeln kleben an der Heizspirale)",
+     "url": "https://www.heidelberg24.de/ratgeber/essen-nudeln-rezept-kochplatte-topfersatz-spaghetti-nudelwasser-wasserkocher-zr-92119727.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "„Nur Wasser“ steht in mehreren Herstelleranleitungen; dass Stärke schäumt, ist belegt. Wie genau Schaum und Beläge einzelne Bauteile schädigen, ist allgemeines Technikwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n07",
+   "unterthema": "wasserkocher",
+   "titel": "Popcorn im Wasserkocher",
+   "ziel": "Popcorn machen, wenn nur ein Wasserkocher da ist.",
+   "ueblicher_weg": "Topf mit Deckel oder Mikrowelle.",
+   "kniff": "Finger weg: Maiskörner (mit oder ohne Öl) nicht im leeren Wasserkocher erhitzen. Sichere Alternative: Popcorn in einer Glasschüssel mit Teller in der Mikrowelle oder im Topf mit Deckel (siehe dort). Gibt es nur den Wasserkocher, ist Popcorn leider nicht drin.",
+   "schritte": [],
+   "warum": "Popcorn platzt erst bei rund 180 °C. Ein Wasserkocher ist dafür gebaut, Wasser auf höchstens 100 °C zu bringen – das Wasser kühlt die Heizplatte dabei ständig. Ohne Wasser wird der Boden in kurzer Zeit viel heißer. Dann springt entweder der Trockengeh- bzw. Überhitzungsschutz an und das Gerät schaltet ab, bevor etwas platzt, oder Öl und Körner verbrennen auf der Heizplatte: Rauch, Gestank, festgebrannte Rückstände bis hin zu Brandgefahr. Kunststoffteile in der Nähe des Bodens können sich verformen. Laut den Anleitungen ist jede andere Verwendung als Wasserkochen nicht vorgesehen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Gilt für alle Wasserkocher, auch solche aus Glas oder Edelstahl.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Hat es angefangen zu qualmen: Stecker ziehen, Deckel zu lassen, nicht mit Wasser löschen, abkühlen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bedienungsanleitung Wasserkocher (Hersteller-PDF A): nur für Wasser – Milch und Suppen zerstören das Gerät",
+     "url": "https://www.tchibo.de/newmedia/document/545f9f87eac79e5/wasserkocher.pdf"
+    },
+    {
+     "titel": "Bedienungsanleitung Wasserkocher (Hersteller-PDF B): nur kaltes Trinkwasser ohne Kohlensäure",
+     "url": "https://www.zwilling.com/on/demandware.static/-/Library-Sites-ZwillingSharedLibrary/default/dwbc363f78/images/PCM-pdf/8001272.pdf"
+    },
+    {
+     "titel": "Virot & Ponomarenko (2015): Popcorn – critical temperature, jump and sound, J. R. Soc. Interface",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Platztemperatur (ca. 180 °C) und „nur Wasser“ laut Hersteller sind belegt. Eine Quelle, die Popcorn im Wasserkocher ausdrücklich prüft, gibt es nicht – die Begründung ist aus diesen Fakten abgeleitet.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n08",
+   "unterthema": "warmhalten",
+   "titel": "Thermobehälter als Mini-Kochkiste",
+   "ziel": "Unterwegs, im Büro oder ohne Herd ein warmes Essen fertig garen lassen – mit nur einmal heißem Wasser.",
+   "ueblicher_weg": "Essen in der Kantine kaufen oder kalt essen.",
+   "kniff": "Einen breiten Thermobehälter für Speisen erst mit kochendem Wasser vorwärmen, dann Couscous, Bulgur, Haferflocken, Glasnudeln oder rote Linsen mit frisch gekochtem Wasser hineingeben und verschließen. Die Wärme bleibt drin und gart nach.",
+   "schritte": [
+    "Behälter randvoll mit kochendem Wasser füllen, Deckel zu, 5 Minuten stehen lassen, ausgießen.",
+    "Zutat einfüllen, z. B. 50–60 g Couscous, Bulgur, Haferflocken oder Glasnudeln.",
+    "Mit frisch gekochtem Wasser auffüllen (Mengen wie bei der Quellmethode, eher etwas mehr), Brühpulver dazu, umrühren.",
+    "Sofort fest verschließen und 15–30 Minuten stehen lassen.",
+    "Innerhalb von etwa 2–3 Stunden essen."
+   ],
+   "warum": "Eine Thermoskanne verliert kaum Wärme, weil zwischen Innen- und Außenwand ein Vakuum liegt, das Wärme schlecht weiterleitet. Ist der Behälter kalt, zieht die dicke Innenwand aus Stahl aber erst einmal viel Wärme aus dem Wasser – darum vorwärmen. Danach bleibt das Wasser lange so heiß, dass vorgegarte oder dünne Zutaten durchgaren. Im Rezeptheft eines Herstellers werden die Gerichte fertig gekocht eingefüllt – Garen im Behälter selbst klappt verlässlich nur mit Zutaten, die ohnehin nur quellen müssen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Strom außer einmal Wasserkochen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 25,
+    "hinweis": "5 Minuten Vorbereitung, 15–30 Minuten Nachgaren."
+   },
+   "kaufen": [
+    {
+     "was": "Thermobehälter für Speisen mit breiter Öffnung (ca. 0,5 l)",
+     "wo": "Haushaltswarengeschäft oder Kaufhaus",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=thermobehälter+speisen"
+    }
+   ],
+   "grenzen": "Eine schmale Trinkflasche eignet sich schlecht: schwer zu füllen und zu reinigen. Reis und dicke Nudeln werden ungleichmäßig – besser zu Hause im Topf kochen und heiß einfüllen. Nicht stundenlang stehen lassen: Mit der Zeit fällt die Temperatur in einen Bereich, in dem sich Keime vermehren.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Bundesinstitut für Risikobewertung rät, warmgehaltene Speisen über 65 °C zu halten und spätestens drei Stunden nach der Zubereitung zu essen. Gekochten Reis nicht lauwarm aufbewahren – Sporen von Bacillus cereus überleben das Kochen und vermehren sich bei lauwarmer Temperatur.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "BfR: Die Warmhaltetemperatur von Speisen sollte über 65 °C liegen",
+     "url": "https://www.bfr.bund.de/cm/349/the_temperature_at_which_food_is_kept_warm_should_be_higher_than_65_c.pdf"
+    },
+    {
+     "titel": "BfR: Schutz vor lebensmittelbedingten Erkrankungen beim Heißhalten von Speisen",
+     "url": "https://www.bfr.bund.de/cm/343/schutz-vor-lebensmittelbedingten-erkrankungen-beim-heisshalten-von-speisen.pdf"
+    },
+    {
+     "titel": "Rezeptheft eines Thermobehälter-Herstellers (PDF)",
+     "url": "https://cdn.shopify.com/s/files/1/0434/6422/9017/files/Rezepte_1x1_-_Blockhutte_Thermobehaelter_1.pdf"
+    },
+    {
+     "titel": "Öko-Test: Reis aufwärmen – Regeln schon beim Kochen",
+     "url": "https://www.oekotest.de/essen-trinken/Reis-aufwaermen-Bereits-beim-Kochen-sind-einige-Regeln-wichtig_12017_1.html"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Temperatur- und Zeitregel stammt vom BfR (geprüft). Mengen und Zeiten für das Garen im Behälter sind eigene Richtwerte.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n09",
+   "unterthema": "warmhalten",
+   "titel": "Kochkiste: Herd aus, Decke drum",
+   "ziel": "Mit einer einzigen Herdplatte und kurzer Kochzeit Reis, Kartoffeln, Linsen oder Eintopf garen – und viel Strom sparen.",
+   "ueblicher_weg": "Alles auf dem Herd die ganze Garzeit lang köcheln lassen.",
+   "kniff": "Nur kurz aufkochen, Topf vom Herd nehmen und dick einpacken – in Decken, Handtücher, einen Schlafsack oder eine Kiste mit Dämmung. Die gespeicherte Wärme gart weiter.",
+   "schritte": [
+    "Gericht mit genug Flüssigkeit im Topf mit gut schließendem Deckel aufkochen.",
+    "Kurz sprudelnd kochen lassen: z. B. weißer Reis ca. 1 Minute, Kartoffeln ca. 5 Minuten.",
+    "Deckel drauf lassen, Topf auf ein Brett oder Tuch (nicht auf die Herdplatte!) stellen.",
+    "Rundherum und oben dick in Decken oder Handtücher wickeln.",
+    "Ruhen lassen: weißer Reis ca. 20 Minuten, Kartoffeln ca. 45 Minuten, Vollkornreis etwa eine Stunde.",
+    "Auspacken, prüfen – ist es noch nicht gar, kurz aufkochen und wieder einpacken."
+   ],
+   "warum": "Wasser speichert sehr viel Wärme. Ein Topf kocht nicht wegen der Herdplatte, sondern weil das heiße Wasser die Wärme an das Essen abgibt. Die Herdplatte muss nur den Wärmeverlust ausgleichen – und der geht über die Oberfläche des Topfs verloren. Dicke Dämmung bremst diesen Verlust, das Wasser bleibt lange so heiß, dass Stärke verkleistert und Gemüse weich wird. Früher war die Kochkiste – oft mit Heu gepolstert – in vielen Haushalten üblich.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ratgeber nennen 30 bis 50 Prozent weniger Energie – gemessen ist das nicht einheitlich."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 30,
+    "hinweis": "Kurze Kochzeit auf dem Herd, dafür länger ziehen lassen."
+   },
+   "kaufen": [],
+   "grenzen": "Funktioniert am besten mit viel Flüssigkeit: Reis, Getreide, Kartoffeln, Hülsenfrüchte, Suppen, Eintöpfe. Nichts zum Braten oder Knusprigwerden. Kleine Mengen kühlen schneller aus als große.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie einen Topf eingewickelt auf einer heißen oder eingeschalteten Herdplatte stehen lassen – Brandgefahr. Das fertige Essen nicht stundenlang lauwarm in der Kiste lassen, sondern essen oder zügig abkühlen und in den Kühlschrank stellen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Lifehack aus Omas Zeiten – Kochkiste",
+     "url": "https://utopia.de/ratgeber/lifehack-beim-kochen-energie-sparen_632299/"
+    },
+    {
+     "titel": "BUND Naturschutz Kreisgruppe Altötting: Die Kochkiste (PDF)",
+     "url": "https://altoetting.bund-naturschutz.de/fileadmin/kreisgruppen/altoetting/pdf/Themen/Energie/Kochkiste.pdf"
+    },
+    {
+     "titel": "Öko-Test: Sparsam kochen – welche Speisen wie effizient",
+     "url": "https://www.oekotest.de/freizeit-technik/sparsam-kochen-wie-man-welche-speisen-effizient-zubereitet_14455_1.html"
+    },
+    {
+     "titel": "BfR: Die Warmhaltetemperatur von Speisen sollte über 65 °C liegen",
+     "url": "https://www.bfr.bund.de/cm/349/the_temperature_at_which_food_is_kept_warm_should_be_higher_than_65_c.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Prinzip, Eignung und Zeiten aus Ratgebern und dem BUND-Merkblatt; die Spar-Angaben schwanken je nach Quelle.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n10",
+   "unterthema": "mikrowelle",
+   "titel": "Popcorn aus der Mikrowelle – Glasschüssel und Teller",
+   "ziel": "Popcorn ohne Popcornmaschine und ohne fertige Mikrowellentüte.",
+   "ueblicher_weg": "Fertiges Mikrowellen-Popcorn in der Spezialtüte kaufen oder Popcorn im Kino holen.",
+   "kniff": "Eine Handvoll Popcornmais in eine mikrowellengeeignete Glasschüssel, einen Teller lose obendrauf, bei voller Leistung erhitzen, bis es kaum noch knallt. Kein Öl nötig.",
+   "schritte": [
+    "2–3 Esslöffel Popcornmais in eine große, mikrowellengeeignete Glas- oder Keramikschüssel geben (der Boden sollte nur einlagig bedeckt sein).",
+    "Einen mikrowellengeeigneten Teller lose obenauf legen – nicht luftdicht verschließen.",
+    "Bei voller Leistung starten: Richtwert ca. 3–4 Minuten bei 800–900 Watt, bei 600 Watt länger.",
+    "Dabeibleiben und zuhören. Wenn zwischen zwei Knallen 2–3 Sekunden Pause liegen: sofort stoppen.",
+    "Schüssel mit Topflappen herausnehmen, Teller vom Körper weg abheben (Dampf!), salzen oder zuckern."
+   ],
+   "warum": "Im Maiskorn steckt etwas Wasser, eingeschlossen in einer harten Schale. Die Mikrowelle erhitzt genau dieses Wasser. Bei rund 180 °C ist der Dampfdruck im Korn so hoch, dass die Schale aufreißt; die Stärke bläht sich schlagartig auf und erstarrt zu Schaum. Der lose Teller hält die springenden Körner in der Schüssel, lässt aber Dampf entweichen – sonst wird das Popcorn zäh. Weil die Mikrowelle das Korn selbst und nicht das Fett erhitzt, braucht es kein Öl.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Popcornmais ist im Supermarkt günstig; fertige Mikrowellentüten kosten pro Portion meist deutlich mehr (Schätzung)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Popcornmais",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=popcornmais"
+    },
+    {
+     "was": "Mikrowellengeeignete Glasschüssel",
+     "wo": "Haushaltswaren",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=glasschüssel+mikrowelle"
+    }
+   ],
+   "grenzen": "Nicht alle Körner platzen – ein paar bleiben immer übrig. Wer weiterlaufen lässt, bis auch die letzten knallen, riskiert verbranntes Popcorn und Rauch. Ohne Öl haftet Salz schlecht; ein paar Tropfen geschmolzene Butter oder Öl hinterher helfen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie unbeaufsichtigt laufen lassen und nicht länger als nötig – verbranntes Popcorn kann in der Mikrowelle schwelen. Die Glasschüssel wird heiß. Eine einfache braune Papiertüte statt der Schüssel ist verbreitet, aber nicht dafür gemacht: Die US-Lebensmittelbehörde USDA rät davon ab, und es gab Rückrufe wegen Papiertüten, die in der Mikrowelle Feuer fingen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Ratgeber eines Discounters: Popcorn aus der Mikrowelle (Zeiten nach Watt)",
+     "url": "https://www.lidl.de/c/lecker-wie-im-kino-popcorn-aus-der-mikrowelle/s10005706"
+    },
+    {
+     "titel": "Universität Wien, Chemiedidaktik: Experiment des Monats Januar 2023 (Popcorn)",
+     "url": "https://chemiedidaktik.univie.ac.at/fileadmin/user_upload/i_chemiedidaktik/Experiment-des-Monats/EXPERIMENT_DES_MONATS__Jan23.pdf"
+    },
+    {
+     "titel": "REWE: Popcorn selber machen",
+     "url": "https://www.rewe.de/ernaehrung/popcorn/"
+    },
+    {
+     "titel": "Virot & Ponomarenko (2015): Popcorn – critical temperature, jump and sound, J. R. Soc. Interface",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489"
+    },
+    {
+     "titel": "The Takeout: Warum der Papiertüten-Popcorn-Trick riskant ist (USDA rät ab)",
+     "url": "https://www.thetakeout.com/2148184/paper-bag-popcorn-hack-dangerous/"
+    },
+    {
+     "titel": "CPSC: Rückruf von Popcorn in Papiertüten wegen Brandgefahr (2020)",
+     "url": "https://www.cpsc.gov/Recalls/2020/Fully-Popped-Recalls-Poppin-Cobs-10-Pack-Microwave-Popcorn-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-Uncommon-Good-Stores"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zeiten, Fertig-Signal und Papiertüten-Warnung aus den Quellen; der Preisvergleich ist eine Schätzung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n11",
+   "unterthema": "mikrowelle",
+   "titel": "Kartoffeln aus der Mikrowelle",
+   "ziel": "Gekochte Kartoffeln oder Ofenkartoffel-Ersatz in gut zehn Minuten, ohne Herd.",
+   "ueblicher_weg": "Kartoffeln 20–25 Minuten im Topf kochen oder eine Stunde im Backofen backen.",
+   "kniff": "Kartoffeln waschen, mehrmals mit der Gabel einstechen, in eine mikrowellengeeignete Schüssel mit einem Schluck Wasser legen, abdecken und garen.",
+   "schritte": [
+    "Mittelgroße Kartoffeln waschen und rundherum mehrmals mit einer Gabel einstechen.",
+    "In eine mikrowellengeeignete Schüssel legen, 2–3 Esslöffel Wasser dazu, mit einem Teller oder Mikrowellendeckel abdecken.",
+    "Bei ca. 700 Watt etwa 10–12 Minuten garen (bei mehr Watt kürzer); nach der Hälfte wenden.",
+    "Mit einem Messer prüfen: gleitet es leicht hinein, sind sie gar. Sonst in 1-Minuten-Schritten nachgaren.",
+    "Deckel vom Körper weg abheben – heißer Dampf."
+   ],
+   "warum": "Die Mikrowelle erhitzt das Wasser in der ganzen Kartoffel gleichzeitig, statt die Wärme langsam von außen nach innen zu leiten wie Kochwasser. Das spart viel Zeit. Das Wasser in der Kartoffel wird zu Dampf; die Schale hält ihn fest, der Druck steigt. Die Gabel-Löcher lassen den Dampf heraus, damit die Kartoffel nicht aufplatzt. Der Schluck Wasser und der Deckel sorgen für feuchten Dampf rundherum, damit die Schale nicht austrocknet.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kürzere Garzeit; die Mikrowelle heizt nur das Essen, nicht einen ganzen Ofen."
+   },
+   "zeit": {
+    "ueblich_min": 25,
+    "kniff_min": 12
+   },
+   "kaufen": [],
+   "grenzen": "Große Kartoffeln garen ungleichmäßig – lieber halbieren oder mehrere kleine nehmen. Eine knusprige Ofenkartoffel-Schale gibt es so nicht; dafür danach kurz in die Pfanne oder Heißluftfritteuse.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Kartoffeln unbedingt einstechen, sonst können sie platzen. Schüssel und Kartoffeln werden sehr heiß.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Kartoffeln in der Mikrowelle garen",
+     "url": "https://utopia.de/ratgeber/kartoffeln-in-der-mikrowelle-garen-schnell-und-einfach/"
+    },
+    {
+     "titel": "Lecker: Kartoffeln in der Mikrowelle garen",
+     "url": "https://www.lecker.de/kartoffeln-der-mikrowelle-garen-so-gehts-79118.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zeiten und Anstechen aus den Quellen (Angaben für 700 Watt).",
+   "beste_wahl": false
+  },
+  {
+   "id": "n12",
+   "unterthema": "mikrowelle",
+   "titel": "Wasser aus der Mikrowelle – ohne Siedeverzug",
+   "ziel": "Heißes Wasser für Tee, Instant-Nudeln oder Couscous, wenn kein Wasserkocher da ist.",
+   "ueblicher_weg": "Wasser im Wasserkocher oder Topf erhitzen.",
+   "kniff": "Wasser in der Mikrowelle nie ganz allein in einer glatten Tasse erhitzen: einen mikrowellengeeigneten Stab (Glas, Holz) oder einen Löffel mit hineinstellen, nicht länger als nötig erhitzen und vor dem Herausnehmen kurz warten.",
+   "schritte": [
+    "Wasser in ein mikrowellengeeignetes Gefäß füllen, höchstens zu zwei Dritteln.",
+    "Einen Glas- oder Holzstab bzw. einen mikrowellengeeigneten Löffel hineinstellen – Metall darf die Garraumwände nicht berühren.",
+    "In kurzen Schritten erhitzen (z. B. 1–2 Minuten pro Becher), nicht minutenlang „zur Sicherheit“.",
+    "Nach dem Ende 20–30 Sekunden warten, erst dann vorsichtig herausnehmen.",
+    "Pulver oder Teebeutel langsam zugeben, nicht in einem Schwung hineinschütten."
+   ],
+   "warum": "Auf dem Herd bilden sich die Dampfblasen am heißen Topfboden, an winzigen Unebenheiten. In der Mikrowelle wird das Wasser im Inneren erhitzt; in einem glatten Gefäß fehlen solche Keimstellen. Dann kann Wasser über 100 °C heiß werden, ohne zu sprudeln – es sieht ruhig aus. Eine kleine Erschütterung, ein Löffel oder Kaffeepulver lösen das Sieden dann schlagartig aus, und kochendes Wasser schießt heraus. Ein Stab im Wasser bietet Ansatzpunkte für Blasen, die Pause lässt die Überhitzung abklingen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Der Wasserkocher ist für Wasser sparsamer; die Mikrowelle ist die Notlösung."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Der Wasserkocher bleibt die bessere Wahl: schneller und sparsamer für Wasser. Manchen Mikrowellen liegt dafür sogar ein Glasstab bei.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Siedeverzug kann schwere Verbrühungen verursachen – Gesicht nicht über das Gefäß halten, Gefäß nicht ruckartig bewegen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Wasser in der Mikrowelle kochen – warum du es lassen solltest",
+     "url": "https://utopia.de/ratgeber/wasser-in-der-mikrowelle-kochen-warum-du-es-nicht-tun-solltest_915226/"
+    },
+    {
+     "titel": "Gebrauchsanleitung eines Geräteherstellers: Hinweis zum Siedeverzug",
+     "url": "https://media3.bosch-home.com/Documents/9001430325/de-DE/140965771.html"
+    },
+    {
+     "titel": "Apotheken Umschau: FAQ zur Mikrowelle",
+     "url": "https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/faq-zur-mikrowelle-1002279.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Phänomen und Gegenmittel (Löffel/Stab) aus den Quellen; die Zeitangaben sind Richtwerte.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n13",
+   "unterthema": "pfanne_topf",
+   "titel": "Nudeln passiv garen: 2 Minuten kochen, dann Herd aus",
+   "ziel": "Nudeln mit einem Bruchteil der Energie kochen – ideal, wenn nur eine schwache Platte oder wenig Strom da ist.",
+   "ueblicher_weg": "Nudeln die ganze Packungszeit sprudelnd kochen lassen.",
+   "kniff": "Nudeln ins kochende Wasser, 2 Minuten sprudelnd kochen, dann Herd aus, Deckel drauf und die restliche Packungszeit (plus 1–2 Minuten) im heißen Wasser ziehen lassen.",
+   "schritte": [
+    "Wasser mit Deckel zum Kochen bringen, salzen.",
+    "Nudeln hineingeben, umrühren und 2 Minuten sprudelnd kochen.",
+    "Herd ausschalten, Deckel fest auflegen.",
+    "Die auf der Packung angegebene Kochzeit abwarten, eher 1–2 Minuten länger. Zwischendurch einmal umrühren.",
+    "Probieren, abgießen."
+   ],
+   "warum": "Nudeln werden nicht durch das Sprudeln gar, sondern durch die Temperatur: Die Stärke im Teig verkleistert schon unter 100 °C, sie braucht nur lange genug sehr heißes Wasser. Der Physik-Nobelpreisträger Giorgio Parisi wies darauf hin, dass beim offenen Kochen viel Wärme über die Verdunstung verloren geht – mit Deckel bleibt das Wasser nach dem Abschalten lange heiß genug. Ein großer Nudelhersteller warb 2022 mit dieser Methode und nannte bis zu 80 Prozent weniger CO₂; ein italienischer Lebensmittelverband nannte bis zu 47 Prozent Energieersparnis.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Spar-Angaben stammen vom Hersteller bzw. Branchenverband; je nach Herd und Topf weniger."
+   },
+   "zeit": {
+    "ueblich_min": 10,
+    "kniff_min": 12,
+    "hinweis": "Etwa so lange wie üblich, nur die Platte ist fast die ganze Zeit aus."
+   },
+   "kaufen": [],
+   "grenzen": "Manche Köche finden das Ergebnis etwas weicher oder „gummiartiger“; andere merken keinen Unterschied – einfach ausprobieren. Bei sehr dünnem Topf und wenig Wasser kühlt es schneller ab; dann die Wartezeit verlängern. Auf Ceran- und Gusseisen-Platten gibt es zusätzlich Restwärme.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Fine Dining Lovers: Passives Nudelkochen – Spitzenkoch gegen Nobelpreisträger",
+     "url": "https://www.finedininglovers.com/explore/articles/can-passive-pasta-reduce-energy-bills-italian-chef-vs-nobel-laureate"
+    },
+    {
+     "titel": "L'Unione Sarda: Nudeln kochen ohne Flamme",
+     "url": "https://www.unionesarda.it/en/cooking-pasta-without-fire-the-new-fashion-to-save-gas-w0vv124e"
+    },
+    {
+     "titel": "Utopia: Nudeln passiv kochen",
+     "url": "https://utopia.de/ratgeber/nudeln-passiv-kochen-so-einfach-kannst-du-energie-sparen/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Methode und Spar-Angaben aus den Quellen; die Zahlen sind Angaben von Hersteller und Verband, keine unabhängige Messung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n14",
+   "unterthema": "pfanne_topf",
+   "titel": "Nudeln in der Pfanne mit wenig Wasser",
+   "ziel": "Nudeln kochen, wenn nur eine Pfanne da ist – ohne großen Topf, mit weniger Wasser und gleich mit Soße.",
+   "ueblicher_weg": "Einen großen Topf mit mehreren Litern Wasser zum Kochen bringen.",
+   "kniff": "Kurze Nudeln oder halbierte Spaghetti in eine breite Pfanne legen, gerade mit kaltem Wasser bedecken, salzen und unter Rühren kochen, bis sie gar sind. Das stärkehaltige Restwasser bindet direkt die Soße.",
+   "schritte": [
+    "Nudeln in eine breite, hohe Pfanne geben (lange Nudeln halbieren, damit sie flach liegen).",
+    "Kaltes Wasser zugeben, bis die Nudeln knapp bedeckt sind, salzen.",
+    "Bei großer Hitze aufkochen und unter häufigem Rühren kochen. Ab dem Sieden ca. 1–2 Minuten vor der Packungszeit probieren – kalt gestartet sind Nudeln oft früher fertig.",
+    "Wird das Wasser zu knapp, einen Schluck nachgießen.",
+    "Am Ende sollte nur noch ein wenig sämige Flüssigkeit übrig sein – Käse, Öl oder Soße dazu, durchschwenken."
+   ],
+   "warum": "Nudeln nehmen beim Kochen immer ungefähr gleich viel Wasser auf, egal ob der Topf groß oder klein ist. Viel Wasser braucht man eigentlich nur, damit sie nicht zusammenkleben – das erledigt hier das Umrühren. Weil die Stärke sich in wenig Wasser löst, wird das Restwasser dick und bindet eine Soße wie im Restaurant. Kalt starten geht, weil die Nudeln schon während des Aufheizens Wasser aufnehmen – darum sind sie oft etwas früher fertig, als die Packung angibt. Tests einer US-Testküche fanden: 450 g Nudeln in rund einem Liter kaltem Wasser gestartet wurden genauso al dente wie in vier Litern kochendem Wasser.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Weniger Wasser muss heiß werden – das spart Zeit und Energie."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 12
+   },
+   "kaufen": [],
+   "grenzen": "Frische Eiernudeln eignen sich nicht – sie kleben und zerfallen. Man muss dabeibleiben und rühren. Gefüllte Nudeln (Tortellini) gehen schlecht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "America's Test Kitchen: Nudeln in kaltem Wasser starten",
+     "url": "https://www.americastestkitchen.com/cooksillustrated/articles/7181-start-pasta-in-cold-water"
+    },
+    {
+     "titel": "Food52: Der beste Weg, Nudeln zu kochen – nach vielen Tests",
+     "url": "https://food52.com/blog/25118"
+    },
+    {
+     "titel": "Science News Explores: Wie viel Wasser brauchen Nudeln wirklich?",
+     "url": "https://www.snexplores.org/article/how-much-water-cook-pasta"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Testergebnis aus der Testküche; die Erklärung zur Wasseraufnahme stützen mehrere Quellen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n15",
+   "unterthema": "pfanne_topf",
+   "titel": "Pfanne mit Deckel als Mini-Ofen",
+   "ziel": "Pizza, Tiefkühlpizza, Brot oder Brötchen warm und knusprig machen – ohne Backofen.",
+   "ueblicher_weg": "Den Backofen 15 Minuten vorheizen.",
+   "kniff": "Die Pfanne bei kleiner bis mittlerer Hitze, Deckel drauf: Unten wird es knusprig, die eingeschlossene heiße Luft schmilzt den Käse oben. Ohne Deckel tut es ein großer Teller oder eine zweite Pfanne.",
+   "schritte": [
+    "Pfanne ohne Fett (beschichtet) oder mit etwas Backpapier auf kleine bis mittlere Stufe stellen.",
+    "Pizza, Pizzastück, Fladen oder aufgeschnittenes Brötchen hineinlegen.",
+    "Deckel drauf, ca. 5–10 Minuten backen, bis der Käse geschmolzen und der Boden knusprig ist.",
+    "Für weicheren Teig und schneller geschmolzenen Käse: 1–2 Esslöffel Wasser neben die Pizza in die Pfanne geben und sofort Deckel drauf.",
+    "Für knusprigeren Boden: Deckel einen Spalt offen lassen, damit Dampf entweicht."
+   ],
+   "warum": "Ein Backofen wärmt mit heißer Luft von allen Seiten. In der Pfanne kommt die Hitze nur von unten – darum wird der Boden schnell knusprig, die Oberseite bleibt aber kalt. Der Deckel schließt heiße Luft und Dampf ein und macht die Pfanne zu einem kleinen Ofen. Ein Schluck Wasser verdampft sofort; der Dampf transportiert viel mehr Wärme als trockene Luft und lässt den Käse schnell schmelzen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Platte statt eines ganzen Backofens."
+   },
+   "zeit": {
+    "ueblich_min": 25,
+    "kniff_min": 10,
+    "hinweis": "Mit Ofen inkl. Vorheizen etwa 20–30 Minuten (Schätzung)."
+   },
+   "kaufen": [],
+   "grenzen": "Eine ganze, große Tiefkühlpizza passt meist nicht in die Pfanne – in Stücke brechen. Bei zu hoher Hitze verbrennt der Boden, bevor der Belag warm ist.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Stuttgarter Zeitung: Pizza in der Pfanne zubereiten",
+     "url": "https://www.stuttgarter-zeitung.de/wissen/pizza-in-der-pfanne-zubereiten-mhsd-78928277"
+    },
+    {
+     "titel": "t-online: So schmeckt aufgewärmte Pizza wieder (Pfanne)",
+     "url": "https://www.t-online.de/leben/essen-und-trinken/id_81525128/mit-diesem-trick-schmeckt-aufgewaermte-pizza-richtig-lecker.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Ablauf, Hitze und Zeiten aus den Quellen; der Zeitvergleich zum Ofen ist geschätzt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n16",
+   "unterthema": "pfanne_topf",
+   "titel": "Popcorn im Topf oder in der Pfanne mit Deckel",
+   "ziel": "Popcorn wie im Kino, wenn nur ein Topf oder eine Pfanne mit Deckel da ist.",
+   "ueblicher_weg": "Popcornmaschine kaufen oder Popcorn im Kino holen.",
+   "kniff": "Wenig Öl und drei Testkörner erhitzen; wenn sie platzen, den Rest in einer Schicht dazu, Deckel drauf und den Topf immer wieder rütteln, bis es kaum noch knallt.",
+   "schritte": [
+    "2 Esslöffel hitzebeständiges Öl und 3 Maiskörner in einen Topf oder eine hohe Pfanne mit Deckel geben, auf mittlere bis hohe Stufe.",
+    "Sobald die Testkörner platzen, ca. 80 g Popcornmais in einer Schicht dazugeben, Deckel drauf.",
+    "Topf vom Herd nehmen, 30 Sekunden warten (alle Körner werden gleich warm), dann zurück auf die Platte.",
+    "Immer wieder kurz rütteln. Wenn zwischen zwei Knallen 2–3 Sekunden Pause liegen: vom Herd nehmen.",
+    "Deckel vom Körper weg öffnen, sofort in eine Schüssel umfüllen und würzen."
+   ],
+   "warum": "Popcorn platzt bei etwa 180 °C, wenn der Dampfdruck im Korn die Schale sprengt. Das Öl überträgt die Hitze gleichmäßig auf die ganze Kornoberfläche, statt nur auf die Stelle, die den Boden berührt. Die Testkörner zeigen, dass das Öl heiß genug ist; die kurze Pause lässt alle Körner gleichzeitig auf Temperatur kommen – so platzen mehr und weniger verbrennen. Der Deckel hält die Körner drin, Rütteln verhindert Anbrennen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Popcornmais ist günstig; Kino-Popcorn kostet ein Vielfaches (ohne genaue Zahl)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 6
+   },
+   "kaufen": [
+    {
+     "was": "Popcornmais",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=popcornmais"
+    }
+   ],
+   "grenzen": "Ein Glasdeckel ist praktisch, weil man sieht, wann es fertig ist. Zucker erst hinterher oder ganz am Ende zugeben – er verbrennt sehr schnell.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Heißes Öl: nie unbeaufsichtigt lassen. Fängt Öl Feuer, Deckel drauf und Platte aus – niemals mit Wasser löschen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Virot & Ponomarenko (2015): Popcorn – critical temperature, jump and sound, J. R. Soc. Interface",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489"
+    },
+    {
+     "titel": "REWE: Popcorn selber machen",
+     "url": "https://www.rewe.de/ernaehrung/popcorn/"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Platztemperatur belegt; Mengen und Ablauf sind übliche Küchenpraxis. Ausführliche Fassung auch im Kapitel Küche.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n17",
+   "unterthema": "toaster",
+   "titel": "Belegter Toast aus dem Toaster – nur mit Toaster-Tasche",
+   "ziel": "Käsetoast oder warmes Sandwich, wenn nur ein normaler Toaster da ist.",
+   "ueblicher_weg": "Sandwichmaker, Kontaktgrill oder Backofen benutzen.",
+   "kniff": "Den Toast mit Belag in eine wiederverwendbare, hitzebeständige Toaster-Tasche stecken und diese aufrecht in den Toaster stellen. Die Tasche fängt schmelzenden Käse auf, bevor er an die Heizdrähte kommt.",
+   "schritte": [
+    "Die Gebrauchsanleitung der Tasche lesen: Sie muss ausdrücklich für Toaster freigegeben sein.",
+    "Sandwich dünn belegen (eine Scheibe Käse, etwas Schinken), Tasche nur so weit füllen, dass sie leicht in den Schlitz passt.",
+    "Tasche aufrecht in den Toaster stellen, der Rand muss oben herausschauen.",
+    "Auf mittlerer Stufe toasten, dabeibleiben.",
+    "Tasche mit einer Holz- oder Kunststoffzange herausziehen, nicht mit den Fingern – sie ist sehr heiß."
+   ],
+   "warum": "Der Toaster gart mit Strahlungswärme von glühenden Heizdrähten links und rechts. Die dünne, beschichtete Tasche lässt die Wärme durch, hält aber geschmolzenen Käse und Krümel zurück. Genau die sind das Problem: Fett und Käse, die auf die heißen Drähte tropfen, können sich entzünden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Die Taschen gibt es im Mehrfachpack und sind laut Anbietern wiederverwendbar."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 4
+   },
+   "kaufen": [
+    {
+     "was": "Wiederverwendbare Toaster-Taschen",
+     "wo": "Haushaltswaren oder online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=toaster+taschen"
+    }
+   ],
+   "grenzen": "Unabhängige Prüfungen dieser Taschen haben wir nicht gefunden – die Angaben stammen von den Anbietern. Nicht jeder Toaster hat breite Schlitze. Dicke Sandwiches passen nicht. Beschädigte oder angebräunte Taschen wegwerfen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie ohne Tasche Käse oder Belag in den Toaster. Tasche nicht über die vom Anbieter genannte Höchsttemperatur bzw. Stufe hinaus benutzen und das Gerät nicht unbeaufsichtigt lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "London Fire Brigade: Brand im Studentenwohnheim durch quer gelegten Toaster (Feb. 2023)",
+     "url": "https://london-fire.gov.uk/incidents/2023/february/fire-at-student-accommodation-avery-hill"
+    },
+    {
+     "titel": "Ratgeber eines Discounters: Toaster reinigen (Krümel und Brandgefahr)",
+     "url": "https://www.lidl.de/c/tschuess-kruemel-tipps-zum-reinigen-des-toasters/s10005345"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Die Brandgefahr durch Käse und Krümel an Heizdrähten ist belegt (Feuerwehr). Zur Sicherheit der Taschen selbst gibt es nur Anbieterangaben.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n18",
+   "unterthema": "toaster",
+   "titel": "Toaster quer legen, um Käse zu überbacken",
+   "ziel": "Käsetoast oder überbackene Brote im Toaster, indem man ihn auf die Seite legt.",
+   "ueblicher_weg": "Grill im Backofen.",
+   "kniff": "Finger weg: Einen Toaster nie auf die Seite legen, um darin Käse oder Belag zu überbacken. Sichere Alternative: Brot normal toasten, belegen und den Käse in der Pfanne mit Deckel, im Sandwichmaker oder kurz in der Mikrowelle schmelzen.",
+   "schritte": [],
+   "warum": "Der Trick ging als Internet-Tipp um – und hat echte Brände ausgelöst. Die Londoner Feuerwehr wurde 2023 zu einem Küchenbrand in einem Studentenwohnheim gerufen: Jemand hatte einen Toaster auf die Seite gelegt, Brot und Käse hineingelegt und ihn unbeaufsichtigt laufen lassen. Die Feuerwehr erklärt: Trockene Krümel aus dem Boden des Toasters fallen auf die heißen Heizdrähte und entzünden sich, Käse und Fett tropfen direkt darauf, und das liegende Gerät gibt seine Hitze nach unten an die Arbeitsfläche ab. Ein Toaster ist nur für den aufrechten Betrieb gebaut.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch kurzzeitig oder „nur mit Aufsicht“ bleibt das Risiko – die Krümel liegen bei jedem Toaster im Inneren.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Brennt es im Toaster: Stecker ziehen (wenn gefahrlos möglich), Toaster nicht schütteln, kein Wasser darauf. Bei offenem Feuer 112 rufen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "London Fire Brigade: Brand im Studentenwohnheim durch quer gelegten Toaster (Feb. 2023)",
+     "url": "https://london-fire.gov.uk/incidents/2023/february/fire-at-student-accommodation-avery-hill"
+    },
+    {
+     "titel": "ITV News: Warnung vor Käsetoast im Toaster (Feb. 2023)",
+     "url": "https://itv.com/news/london/2023-02-15/warning-about-making-cheese-on-toast-in-a-toaster"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "n19",
+   "unterthema": "toaster",
+   "titel": "Popcorn im Toaster",
+   "ziel": "Popcorn machen, wenn nur ein Toaster da ist.",
+   "ueblicher_weg": "Topf mit Deckel oder Mikrowelle.",
+   "kniff": "Finger weg: Maiskörner – auch in Alufolie oder einer Tüte – nicht in den Toaster stecken. Sichere Alternative: Popcorn in der Mikrowelle in einer Glasschüssel mit Teller oder im Topf mit Deckel. Gibt es nur den Toaster, lieber Toast mit etwas Süßem.",
+   "schritte": [],
+   "warum": "Im Toaster liegen offene, glühende Heizdrähte, und der Schlitz ist oben offen. Lose Körner fallen auf den Boden und an die Drähte, wo sie verkohlen und sich – wie Krümel – entzünden können. Platzt ein Korn doch, springt es aus dem Schlitz oder verkeilt sich zwischen den Drähten; dann kommt man nur noch mit Werkzeug an es heran – und da liegt Strom an. Öl verschlimmert alles, es tropft auf die Drähte und brennt. In Alufolie gewickelt kann Folie die Drähte berühren, und es gibt keinen Platz zum Aufpoppen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Gilt für alle Toaster-Bauarten, auch mit Brötchenaufsatz.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Steckt etwas fest: erst Stecker ziehen, abkühlen lassen, dann mit Holz- oder Kunststoffzange herausholen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "London Fire Brigade: Brand im Studentenwohnheim durch quer gelegten Toaster (Feb. 2023)",
+     "url": "https://london-fire.gov.uk/incidents/2023/february/fire-at-student-accommodation-avery-hill"
+    },
+    {
+     "titel": "Hersteller-FAQ: Toaster reinigen (Stecker ziehen, abkühlen lassen)",
+     "url": "https://www.delonghi.com/de-de/faqs/Wie-kann-ich-meinen-Toaster-reinigen/a/1645"
+    },
+    {
+     "titel": "Virot & Ponomarenko (2015): Popcorn – critical temperature, jump and sound, J. R. Soc. Interface",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Keine Quelle prüft Popcorn im Toaster ausdrücklich. Die Begründung stützt sich auf belegte Feuerwehr-Warnungen zu Krümeln und Fett an Heizdrähten und auf Herstellerhinweise zum Stecker-Ziehen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n20",
+   "unterthema": "toaster",
+   "titel": "Mit Gabel oder Messer im Toaster stochern",
+   "ziel": "Ein festgeklemmtes Toastbrot schnell herausholen.",
+   "ueblicher_weg": "Toaster umdrehen und schütteln oder mit dem Besteck hineingreifen.",
+   "kniff": "Finger weg: Nie mit Gabel, Messer oder anderem Metall in einen eingesteckten Toaster greifen. Sichere Alternative: Stecker ziehen, abkühlen lassen, dann mit einer Holz- oder Kunststoffzange herausholen – oder den Toaster über einem Teller vorsichtig umdrehen.",
+   "schritte": [],
+   "warum": "Die Heizdrähte im Toaster liegen offen und hängen am Stromnetz. Je nach Bauart können sie auch bei hochgestelltem Hebel noch mit dem Netz verbunden sein, solange der Stecker steckt. Metall ist ein guter Leiter: Berührt die Gabel einen Draht, kann der Strom durch die Hand fließen – ein Stromschlag mit 230 Volt. Außerdem verbiegt und beschädigt das Stochern die dünnen Drähte, die dann ungleichmäßig heizen oder durchbrennen. Hersteller raten zur Reinigung ausdrücklich, das Gerät vorher vom Strom zu trennen und abkühlen zu lassen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch Holzbesteck erst bei gezogenem Stecker – die Drähte sind heiß, und Holz kann ankokeln.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Bei einem Stromschlag: Stromkreis unterbrechen (Sicherung raus), erst dann die Person berühren, 112 rufen. Krümelschublade regelmäßig leeren – Krümel sind eine häufige Brandursache.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hersteller-FAQ: Toaster reinigen (Stecker ziehen, abkühlen lassen)",
+     "url": "https://www.delonghi.com/de-de/faqs/Wie-kann-ich-meinen-Toaster-reinigen/a/1645"
+    },
+    {
+     "titel": "Ratgeber eines Discounters: Toaster reinigen (Krümel und Brandgefahr)",
+     "url": "https://www.lidl.de/c/tschuess-kruemel-tipps-zum-reinigen-des-toasters/s10005345"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Stecker ziehen und abkühlen lassen ist Herstellerhinweis; dass Metall an spannungsführenden Drähten einen Stromschlag auslösen kann, ist allgemeines Elektrowissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n21",
+   "unterthema": "kontaktgrill",
+   "titel": "Fladenbrot, Tortilla und Toast wie vom Imbiss",
+   "ziel": "Brot und Fladen schnell warm, weich oder knusprig machen – und daraus eine ganze Mahlzeit, mit nur einem Sandwichmaker oder Kontaktgrill.",
+   "ueblicher_weg": "Backofen vorheizen oder Brot kalt essen.",
+   "kniff": "Der Kontaktgrill ist ein kleiner Ofen mit zwei heißen Platten. Fladenbrot oder Pita 1–2 Minuten zwischen die Platten legen; Tortilla mit Käse und Resten füllen, zuklappen – fertig ist eine Quesadilla. Toast mit Käse wird zum Croque.",
+   "schritte": [
+    "Gerät vorheizen, bis die Kontrolllampe Bereitschaft zeigt.",
+    "Fladen oder Pita aufwärmen: kurz unter dem Wasserhahn anfeuchten oder mit etwas Wasser bespritzen, 1–2 Minuten zwischen die Platten.",
+    "Quesadilla: Tortilla halb mit geriebenem Käse und Resten (Bohnen, Gemüse, Hähnchen) belegen, zuklappen, 3–4 Minuten grillen.",
+    "Käsetoast: zwei Scheiben Toast mit Käse und Belag, Außenseiten dünn mit Butter bestreichen, 3–4 Minuten.",
+    "Nicht überfüllen: Der Deckel soll sich auf das Brot legen, ohne Füllung herauszudrücken."
+   ],
+   "warum": "Kontaktwärme von oben und unten überträgt Hitze viel schneller als heiße Luft im Ofen – darum geht es in Minuten. Die Platten pressen das Brot an, die Oberfläche bräunt (es entstehen Röstaromen), und der Käse schmilzt und klebt alles zusammen. Ein Hauch Wasser auf dem Fladen verdampft und macht ihn weich statt trocken, so wie frisch aus dem Imbiss-Grill.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kurze Heizzeit, kein Ofen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Kontaktgrill oder Sandwichmaker",
+     "wo": "Elektrohandel",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kontaktgrill"
+    }
+   ],
+   "grenzen": "Klassische Sandwichmaker mit Dreiecks-Mulden eignen sich nur für Toast. Für große Fladen braucht man einen Kontaktgrill mit glatten oder gerippten Platten.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Platten und Deckel werden sehr heiß – nur am Griff anfassen. Herauslaufenden Käse und Fett nicht ins Scharnier laufen lassen; Fettauffangschale regelmäßig prüfen und erst nach dem Abkühlen leeren. Keine Metallgegenstände auf der Antihaftbeschichtung benutzen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bedienungsanleitung Kontaktgrill (Hersteller-PDF A)",
+     "url": "https://dls.delonghigroup.com/files/docs/5/DE-1791013IDL.pdf"
+    },
+    {
+     "titel": "Bedienungsanleitung Kontaktgrill (Hersteller-PDF B)",
+     "url": "https://severin.com/wp-content/uploads/2026/03/severin-kg2389-bedienungsanleitung-manual.pdf"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Bedienung, Fettschale und Hitze-Hinweise aus Herstelleranleitungen; Zeiten und die Füllideen sind übliche Küchenpraxis.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n22",
+   "unterthema": "kontaktgrill",
+   "titel": "Popcorn im Kontaktgrill oder Sandwichmaker",
+   "ziel": "Popcorn machen, wenn nur ein Klapp-, Kontakt- oder Fladenbrotgrill da ist.",
+   "ueblicher_weg": "Topf mit Deckel oder Mikrowelle.",
+   "kniff": "Finger weg: Keine Maiskörner zwischen die Platten eines Kontaktgrills, Sandwichmakers oder Imbiss-Fladengrills legen. Sichere Alternative: Topf oder Pfanne mit Deckel, oder Glasschüssel mit Teller in der Mikrowelle.",
+   "schritte": [],
+   "warum": "Popcorn braucht rund 180 °C und vor allem Platz: Beim Aufplatzen wird das Korn ein Vielfaches größer. Zwischen zwei aufeinanderliegenden Platten gibt es diesen Platz nicht – Körner, die platzen, springen mit Wucht zur Seite heraus, andere werden an die Platte gepresst und verkohlen. Harte Körner zerkratzen die Antihaftbeschichtung. Öl läuft zur Seite, in die Fettrinne und bis ins Scharnier und kann dort verbrennen. Beim Öffnen springen heiße Körner heraus. Das Gerät ist dafür nicht gebaut; Mindestens eine Anleitung nennt jeden davon abweichenden Gebrauch als Grund für den Verlust der Garantie.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Auch aufgeklappt als flacher Tischgrill fehlt der Deckel, der die Körner hält – das Popcorn springt durch die Küche.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Qualmt es: Stecker ziehen, Gerät geschlossen abkühlen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bedienungsanleitung Kontaktgrill (Hersteller-PDF A)",
+     "url": "https://dls.delonghigroup.com/files/docs/5/DE-1791013IDL.pdf"
+    },
+    {
+     "titel": "Bedienungsanleitung Kontaktgrill (Hersteller-PDF B)",
+     "url": "https://severin.com/wp-content/uploads/2026/03/severin-kg2389-bedienungsanleitung-manual.pdf"
+    },
+    {
+     "titel": "Virot & Ponomarenko (2015): Popcorn – critical temperature, jump and sound, J. R. Soc. Interface",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Keine Quelle prüft das ausdrücklich. Begründung aus belegter Platztemperatur, Bauweise der Geräte und Herstellerhinweisen zum bestimmungsgemäßen Gebrauch.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n23",
+   "unterthema": "heissluft",
+   "titel": "Heißluftfritteuse als Mini-Backofen",
+   "ziel": "Brötchen aufbacken, Reste knusprig machen, Ofengemüse oder Pizzastücke – schneller als im großen Ofen.",
+   "ueblicher_weg": "Den Backofen 10–15 Minuten vorheizen.",
+   "kniff": "Die Heißluftfritteuse ist ein kleiner Umluftofen mit starkem Ventilator. Alles, was im Ofen bei Umluft geht, geht hier in kleiner Menge – meist bei etwa 20 Grad weniger und kürzer.",
+   "schritte": [
+    "Gerät 2–3 Minuten vorheizen (leer, ohne Papier).",
+    "Aufback-Brötchen: ca. 160–180 °C, 3–5 Minuten. Pizza- oder Pommes-Reste: ca. 180 °C, 3–5 Minuten.",
+    "Gemüse in Stücken mit etwas Öl: ca. 180–200 °C, 10–15 Minuten, nach der Hälfte schütteln.",
+    "Korb nur einlagig füllen, damit die Luft überall hinkommt.",
+    "Nach Sicht und Geruch prüfen – die Geräte sind unterschiedlich stark."
+   ],
+   "warum": "Wärme wird umso schneller übertragen, je schneller heiße Luft an der Oberfläche vorbeiströmt. Im kleinen Garraum wirbelt der Ventilator die Luft sehr stark – die Oberfläche trocknet schnell und wird knusprig, ohne dass das Innere austrocknet. Weil nur ein kleiner Raum heiß werden muss, entfällt das lange Vorheizen eines großen Ofens.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kleiner Garraum, kurze Zeit; für große Mengen ist der Backofen sinnvoller."
+   },
+   "zeit": {
+    "ueblich_min": 20,
+    "kniff_min": 8,
+    "hinweis": "Mit Ofen inkl. Vorheizen grob 15–25 Minuten (Schätzung)."
+   },
+   "kaufen": [],
+   "grenzen": "Nur kleine Mengen. Teige, die flüssig sind (Rührteig ohne Form), tropfen durch den Korb. Leichte Dinge können vom Luftstrom angehoben werden.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Backpapier oder Alufolie nie lose und nie ohne Essen darauf einlegen – beides kann vom Ventilator ins Heizelement gesaugt werden und Feuer fangen. Papier passend zuschneiden, nicht beim Vorheizen einlegen, nicht über den Korbrand ragen lassen. Gerät mit Abstand zur Wand und zu Hängeschränken betreiben.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Lebensmittelpraxis: Wie die Heißluftfritteuse funktioniert",
+     "url": "https://lebensmittelpraxis.de/warenkunden/47544-produktwissen-kleiner-garraum-grosse-wirkung-wie-die-heissluftfritteuse-funktioniert.html"
+    },
+    {
+     "titel": "Utopia: Backpapier im Airfryer – was im schlimmsten Fall passiert",
+     "url": "https://utopia.de/ratgeber/backpapier-im-airfryer-das-kann-im-schlimmsten-fall-passieren_877213/"
+    },
+    {
+     "titel": "Netzwelt: Backpapier im Airfryer – was Hersteller empfehlen",
+     "url": "https://www.netzwelt.de/news/259784-backpapier-airfryer-beliebte-trick-gefaehrlich-hersteller-stattdessen-empfehlen.html"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Funktionsweise und Backpapier-Warnung belegt; Temperaturen und Zeiten sind übliche Richtwerte ohne eigene Quellenprüfung.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n24",
+   "unterthema": "heissluft",
+   "titel": "Popcorn in der Heißluftfritteuse",
+   "ziel": "Popcorn machen, wenn nur eine Heißluftfritteuse da ist.",
+   "ueblicher_weg": "Topf mit Deckel oder Mikrowelle.",
+   "kniff": "Finger weg, außer die Anleitung Ihres Geräts sieht Popcorn ausdrücklich vor. Sichere Alternative: Topf mit Deckel oder Glasschüssel mit Teller in der Mikrowelle.",
+   "schritte": [],
+   "warum": "Der starke Ventilator wirbelt leichte Dinge herum. Fertig gepoppte Körner wiegen fast nichts – sie fliegen im Garraum umher, können am Heizelement landen, dort verkohlen und einen Brand auslösen. Dazu kommt: Nicht jedes Gerät wird heiß genug, damit die Körner zuverlässig platzen; viele werden nur hart und trocken. Verbraucherratgeber raten deshalb zu Topf oder Mikrowelle.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt Geräte mit eigener Popcorn-Funktion oder speziellem Einsatz – dann gilt deren Anleitung.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Qualmt es: Gerät ausschalten, Stecker ziehen, Korb geschlossen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Berliner Kurier: Diese Lebensmittel gehören nicht in die Heißluftfritteuse",
+     "url": "https://www.berliner-kurier.de/verbraucher/airfryer-diese-lebensmittel-duerfen-nicht-in-die-heissluftfritteuse-li.2291518"
+    },
+    {
+     "titel": "t-online: Diese Gerichte dürfen nicht in den Airfryer",
+     "url": "https://www.t-online.de/leben/essen-und-trinken/id_100272672/tabu-diese-gerichte-duerfen-auf-keinen-fall-in-den-airfryer.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Brandgefahr durch fliegende Körner und zu geringe Temperatur aus Verbraucherratgebern; eine allgemeine Herstellerwarnung speziell zu Popcorn haben wir nicht gefunden.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n25",
+   "unterthema": "reiskocher",
+   "titel": "Reiskocher kann mehr als Reis",
+   "ziel": "Mit nur einem Reiskocher eine ganze Mahlzeit machen: Getreide, Linsen, gedämpftes Gemüse.",
+   "ueblicher_weg": "Mehrere Töpfe auf dem Herd.",
+   "kniff": "Im Reiskocher gelingen auch Hirse, Quinoa, Bulgur und rote Linsen – mit dem Reis-Programm und passender Wassermenge. Mit Dämpfeinsatz gart oben gleichzeitig Gemüse, Fisch oder Klöße im Dampf.",
+   "schritte": [
+    "Getreide oder rote Linsen abspülen, in den Topf geben.",
+    "Wasser nach Packungsangabe zugeben (Faustwert für Hirse und Quinoa: etwa doppelte Menge), Reis-Programm starten.",
+    "Dämpfen: Wasser nach Anleitung einfüllen, Gemüse in Stücken in den Dämpfeinsatz, Deckel zu.",
+    "Nach dem Abschalten noch 5–10 Minuten geschlossen ruhen lassen.",
+    "Haferbrei oder Milchreis nur, wenn das Gerät ein eigenes Programm dafür hat."
+   ],
+   "warum": "Ein einfacher Reiskocher steuert nicht nach der Uhr, sondern nach der Temperatur: Solange Wasser im Topf ist, kann der Boden nicht viel heißer als 100 °C werden. Ist das Wasser aufgesogen oder verdampft, steigt die Bodentemperatur – ein Thermostat merkt das und schaltet auf Warmhalten. Darum funktioniert er mit allem, was eine feste Menge Wasser aufsaugt. Der Dampf, der dabei entsteht, gart im Einsatz darüber zusätzlich Gemüse.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Gerät für eine ganze Mahlzeit."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 25,
+    "hinweis": "Je nach Getreide 15–40 Minuten."
+   },
+   "kaufen": [
+    {
+     "was": "Reiskocher mit Dämpfeinsatz",
+     "wo": "Elektrohandel",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=reiskocher+dampfgareinsatz"
+    }
+   ],
+   "grenzen": "Nudeln und Milch schäumen stark – ohne eigenes Programm nicht in den Reiskocher. Linsen und Getreide nicht über die Maximal-Markierung füllen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Keine Milch in Geräte ohne Milch-Programm: Laut Anleitung kann sie überkochen, das Gerät beschädigen und es besteht Stromschlaggefahr. Dampfauslass nie abdecken und während des Kochens nicht berühren. Gekochten Reis nicht stundenlang auf Warmhalten oder lauwarm stehen lassen (BfR: über 65 °C halten, spätestens nach drei Stunden essen – oder rasch abkühlen und in den Kühlschrank).",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bedienungsanleitung Reiskocher (Hersteller-PDF A): keine Milch, Dampfventil frei halten",
+     "url": "https://www.tchibo.de/newmedia/document/4eb5278a1c257c8e/anleitung.pdf"
+    },
+    {
+     "titel": "Bedienungsanleitung Reiskocher (Hersteller-PDF B) mit Programmen für Haferbrei und Milchreis",
+     "url": "https://www.gastroback.de/media/pdf/3b/e8/06/42519_-_IM_ger-eng_-_20250930_-_OnlyView.pdf"
+    },
+    {
+     "titel": "Stiftung Warentest: Reiskocher – bei drei drohen Verbrennungen",
+     "url": "https://www.test.de/presse/pressemitteilungen/Reiskocher-Sechs-ueberzeugen-bei-drei-drohen-Verbrennungen-6298975-0/"
+    },
+    {
+     "titel": "TÜV SÜD: Der Reis ist heiß (Jan. 2026)",
+     "url": "https://www.tuvsud.com/de-de/presse-und-medien/2026/januar/der-reis-ist-heiss"
+    },
+    {
+     "titel": "BfR: Die Warmhaltetemperatur von Speisen sollte über 65 °C liegen",
+     "url": "https://www.bfr.bund.de/cm/349/the_temperature_at_which_food_is_kept_warm_should_be_higher_than_65_c.pdf"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Sicherheitshinweise aus Herstelleranleitungen und BfR geprüft; die Funktionsweise des Thermostats und die Getreide-Mengen sind allgemeines Wissen.",
+   "beste_wahl": true
+  },
+  {
+   "id": "n26",
+   "unterthema": "buegeleisen",
+   "titel": "Bügeleisen als Notfall-Kontaktgrill",
+   "ziel": "Ein warmes Käsesandwich im Hotelzimmer oder wenn wirklich nur ein Bügeleisen da ist.",
+   "ueblicher_weg": "Zimmerservice, Imbiss oder Sandwichmaker.",
+   "kniff": "Das Sandwich dicht in Alufolie einpacken, auf eine hitzefeste Unterlage legen und das heiße Bügeleisen (ohne Dampf) von beiden Seiten daraufdrücken.",
+   "schritte": [
+    "Dampffunktion ausschalten, Wassertank leeren.",
+    "Sandwich mit Käse dünn belegen, Außenseiten dünn mit Butter bestreichen.",
+    "In Alufolie wickeln und die Ränder fest umknicken, damit nichts herausläuft.",
+    "Auf ein Holzbrett oder eine andere hitzefeste Fläche legen – nicht auf Stoff, Teppich oder Kunststoff.",
+    "Bügeleisen auf mittlere Stufe, auflegen und je Seite ca. 30–60 Sekunden andrücken; vorsichtig nachsehen und bei Bedarf wiederholen.",
+    "Bügeleisen danach auf die Abstellfläche stellen, nicht auf das Brett legen."
+   ],
+   "warum": "Die Bügelsohle ist eine heiße Metallplatte mit Thermostat – im Prinzip eine Hälfte eines Kontaktgrills. Alufolie leitet Wärme sehr gut weiter, schützt das Brot vor der Sohle und die Sohle vor Fett und Käse. Die geschlossene Folie hält zudem die Wärme im Paket, sodass der Käse auch in der Mitte schmilzt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Extra-Gerät; ein Stück Alufolie."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Alufolie",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=alufolie"
+    }
+   ],
+   "grenzen": "Bügeleisen sind nicht für Lebensmittel gemacht – das ist eine echte Notlösung. Auf Reiseseiten verbreitet, aber ohne Freigabe von Herstellern. Läuft Käse auf die Sohle, gibt er Flecken auf die nächste Wäsche.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie unbeaufsichtigt lassen, Bügeleisen nicht auf brennbare Unterlagen legen. Die Sohle und die Folie werden sehr heiß – Folie erst nach kurzem Abkühlen öffnen. Kein Dampf auf Lebensmittel (Kalk und Rückstände aus dem Tank).",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Tasting Table: Käsetoast mit dem Bügeleisen auf Reisen",
+     "url": "https://www.tastingtable.com/2023935/grilled-cheese-hack-iron/"
+    },
+    {
+     "titel": "Foodie: Käsetoast im Hotelzimmer mit dem Bügeleisen",
+     "url": "https://www.foodie.com/2174005/hotel-room-grilled-cheese-iron-hack/"
+    },
+    {
+     "titel": "Popular Science: Einfache Mahlzeiten im Hotelzimmer",
+     "url": "https://www.popsci.com/how-to-cook-in-a-hotel-room/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Ablauf und Folien-Schutz aus Reise- und Food-Seiten; die Quellen sind Ratgeber, keine Hersteller.",
+   "beste_wahl": false
+  },
+  {
+   "id": "n27",
+   "unterthema": "spuelmaschine",
+   "titel": "In der Spülmaschine garen",
+   "ziel": "Fisch, Gemüse oder Fleisch im Spülgang mitgaren – Strom sparen und gleichzeitig spülen.",
+   "ueblicher_weg": "Topf, Pfanne oder Backofen.",
+   "kniff": "Finger weg: Lebensmittel nicht in der Spülmaschine garen, auch nicht eingeschweißt oder in Folie. Sichere Alternative: Fisch in einem Topf mit wenig Wasser und Deckel bei kleinster Hitze ziehen lassen, oder die Kochkiste bzw. den Thermobehälter nutzen.",
+   "schritte": [],
+   "warum": "Der Trick wird in Blogs gefeiert, hat aber zwei echte Probleme. Erstens die Hygiene: Die Temperatur in der Maschine lässt sich nicht steuern und schwankt je nach Programm stark – besonders Eco-Programme arbeiten mit niedrigeren Temperaturen über längere Zeit. Ob das Innere von Fisch oder Fleisch lange genug heiß genug wird, weiß man nicht; eine Prüfung nur mit dem Auge ist kein verlässlicher Maßstab. Zweitens Schadstoffe: Verpackung, Alufolie oder Bratschläuche liegen in heißem Wasser mit aggressivem Reiniger und säurehaltigem Klarspüler. Eine Lebensmittelexpertin der Verbraucherzentrale Schleswig-Holstein hält die Methode deshalb für falsch.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Das gilt besonders für Geflügel, Hackfleisch und Eier, bei denen eine sichere Kerntemperatur wichtig ist.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Erhitzte Speisen sollten bis zum Essen überall mindestens 60 °C heiß bleiben (Verbraucherzentrale).",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Kochen im Geschirrspüler (mit Kritik der Verbraucherzentrale Schleswig-Holstein)",
+     "url": "https://utopia.de/ratgeber/kochen-geschirrspueler-spuelmaschine"
+    },
+    {
+     "titel": "Verbraucherzentrale: Hygiene in der Küche – Lebensmittel sicher zubereiten",
+     "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/hygiene-in-der-kueche-lebensmittel-sicher-zubereiten-8338"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Kritik der Verbraucherzentrale und die 60-°C-Regel aus den Quellen; dass Eco-Programme mit niedrigeren Temperaturen arbeiten, ist allgemeines Gerätewissen.",
+   "beste_wahl": false
+  }
+ ]
+}
