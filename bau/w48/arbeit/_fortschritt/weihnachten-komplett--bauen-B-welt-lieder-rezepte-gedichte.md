@@ -24,5 +24,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] _bau/patch3.py auf app.js angewandt (VERSION 2, Lader bereicheLaden/bereich(), window.WZ; app.js 64,7 -> 43 KB). Sicherung Stand A: _bau/vorher-A/
 - [x] index.html: Suchknöpfe, Lieder-Segmente, v-suche, i-suche, ?v=2; style.css: .kopf.mit-suche
 - [x] bereiche.css geschrieben; sw.js wz-2 mit KERN + REST (alle Dateien)
+- [x] alter Test _bau/test.js nach Umbau: OK 89 FEHLER 0 (_bau/test-ergebnis.txt)
+- [x] _bau/test-b.js geschrieben (19 KB, noch nicht gelaufen/geprüft)
 ## Nächster Schritt
-- alter Test _bau/test.js laufen lassen, dann _bau/test-b.js schreiben + laufen in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
+- _bau/test-b.js laufen lassen, Fehler beheben in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
