@@ -1,7 +1,9 @@
 /* Koran im Faktencheck – App (ohne Bibliotheken).
    Start lädt nur daten/index.json; Suren, Themen, Filter, Thesen und Suchindex erst, wenn man sie öffnet.
    Im Mittelpunkt steht der Koran: Geprüfte Thesen (gekennzeichnet „These Xander“) stehen am Ende einer Notiz in einem
-   kleinen Kasten und gesammelt unter Themen → „Fragen und Thesen im Faktencheck“ (#/themen/thesen). */
+   kleinen Kasten und gesammelt unter Themen → „Fragen und Thesen im Faktencheck“ (#/themen/thesen).
+   1.3: Leit-Arten (Randstreifen + Zeichen + Etikett) an Suren, Versen, Notizen, Suchtreffern; Legende „Anteil der
+   Anmerkungen je Art“; Widerspruchs-Netz je Vers (daten/netz/NNN.json, parallel zur Sure geladen) mit Weg-Leiste. */
 'use strict';
 (() => {
   const APP_URL = 'https://xanderfoxy.github.io/Synquenzer/koran/';
@@ -217,20 +219,10 @@
     return '#/';
   }
 
-  // „Zurück zu 2:256“ nach einem Sprung aus der Notiz-Karte
-  let rueckZiel = null;
+  // „Zurück zu 2:256“ nach einem Sprung (Notiz-Karte, Querverweis, Netz) – der Weg steht in wegSprung()/wegPruefen()
   const rueckEl = $('#rueck');
-  $('#rueck-knopf').addEventListener('click', () => { if (rueckZiel) history.back(); });
-  function rueckZeigen() {
-    const h = location.hash;
-    if (rueckZiel && h === rueckZiel.nach) {
-      rueckEl.querySelector('span').textContent = 'Zurück zu ' + rueckZiel.label;
-      rueckEl.hidden = false;
-    } else {
-      if (rueckZiel && h !== rueckZiel.nach) rueckZiel = null;
-      rueckEl.hidden = true;
-    }
-  }
+  $('#rueck-knopf').addEventListener('click', () => wegZurueck());
+  $('#weg-zu').addEventListener('click', () => { weg = []; wegMerken(); rueckEl.hidden = true; });
 
   // ------------------------------------------------------------ Kopf, Leiste
   function kopfSetzen(titel, tab, unterseite, ortZeile) {
@@ -283,6 +275,8 @@
     $('#knopf-suche').setAttribute('aria-label', ar ? 'انتقال وبحث' : 'Suche');
     $('#knopf-ueber').setAttribute('aria-label', ar ? 'عن التطبيق' : 'Über diese App');
     $('#zurueck').setAttribute('aria-label', ar ? 'رجوع' : 'Zurück');
+    $('#weg-zu').setAttribute('aria-label', ar ? 'إخفاء شريط الرجوع' : 'Weg ausblenden');
+    if (!rueckEl.hidden) wegZeigen();
   }
   const scrollMerk = new Map();
   let aktuellerHash = '';
@@ -309,6 +303,7 @@
     let kurz = null;
     try { kurz = /^#\/?([0-9٠-٩]{1,3})(?:[:.,]([0-9٠-٩]{1,3}))?$/.exec(decodeURIComponent(location.hash)); } catch (e) { kurz = null; }
     if (kurz) { const s = +west(kurz[1]); const a = kurz[2] ? +west(kurz[2]) : 0; location.replace(`#/s/${s}${a ? '/' + a : ''}`); return; }
+    histPosSetzen(ersetzenNaechste);
     stapelAktualisieren();
     if (aktuellerHash && ansicht.typ !== 'sure') scrollMerk.set(aktuellerHash, window.scrollY);
     const h = location.hash || '#/';
@@ -319,7 +314,7 @@
       try { await indexLaden(); } catch (e) { fehlerAnzeige(e); return; }
       if (t !== token) return;
     }
-    rueckZeigen();
+    const zurueckAuf = wegPruefen();
     const [a, b, c, d] = teile;
     if (a !== 's' || ansicht.typ !== 'sure' || +b !== ansicht.nr) blattZu(true);
     try {
@@ -344,6 +339,8 @@
       window.scrollTo(0, y || 0);
     }
     aktuellerHash = h;
+    // zurück an der Stelle, von der aus man aus dem Netz gesprungen ist: Netz-Blatt wieder auf
+    if (zurueckAuf && zurueckAuf.blatt === 'netz' && ansicht.typ === 'sure' && SD && SD.nr === zurueckAuf.s && !/\/n\d+$/.test(h)) netzBlatt(zurueckAuf.a);
   }
 
   async function indexLaden() {
@@ -396,7 +393,7 @@
         <button type="button" class="chip ${ortFilter === 'alle' ? 'an' : ''}" data-act="ort" data-o="alle">${T('Alle 114', 'الكل ١١٤')}</button>
         <button type="button" class="chip ${ortFilter === 'mk' ? 'an' : ''}" data-act="ort" data-o="mk"><i style="background:var(--mk)"></i>${T('Mekka', 'مكية')}</button>
         <button type="button" class="chip ${ortFilter === 'md' ? 'an' : ''}" data-act="ort" data-o="md"><i style="background:var(--md)"></i>${T('Medina', 'مدنية')}</button>
-        <span class="legende">${T('Balken = Notizen nach Kategorie', 'الشريط = التعليقات حسب الفئة')}</span>
+        ${legendeKnopf(T('Balken: Anteil der Anmerkungen je Art', 'الشريط: نسبة التعليقات حسب النوع'), 'lg-balken')}
       </div>
       <ul class="suren" id="surenliste">${IDX.suren.map((s) => sureZeile(s)).join('')}</ul>`;
   }
@@ -404,18 +401,18 @@
     const ges = Object.values(s.k).reduce((x, y) => x + y, 0) || 1;
     const bar = KATLISTE.filter((k) => s.k[k.k]).map((k) => `<i class="k-${k.k}" style="flex:${s.k[k.k]}"></i>`).join('');
     if (einst.arUI) {
-      return `<li class="sure-zeile o-${s.o}" data-o="${s.o}" dir="rtl" lang="ar"><a href="#/s/${s.nr}">
+      return `<li class="sure-zeile o-${s.o}${s.l ? ' l-' + s.l : ''}" data-o="${s.o}" dir="rtl" lang="ar"><a href="#/s/${s.nr}">
       <span class="nr">${arabZahl(s.nr)}</span>
       <span class="sure-name"><b>سورة ${esc(arName(s.nr))}</b><small>آياتها ${arabZahl(s.v)} · ${ortAr(s)}</small></span>
       <span class="sure-de" lang="de">${esc(s.de)}</span>
-      <span class="sure-meta"><span>تعليقات: ${arabZahl(s.z)}</span><span class="bar" aria-hidden="true" data-g="${ges}">${bar}</span></span>
+      <span class="sure-meta">${leitMarke(s.l, 'sure')}<span>تعليقات: ${arabZahl(s.z)}</span><span class="bar" aria-hidden="true" data-g="${ges}">${bar}</span></span>
     </a></li>`;
     }
-    return `<li class="sure-zeile o-${s.o}" data-o="${s.o}"><a href="#/s/${s.nr}">
+    return `<li class="sure-zeile o-${s.o}${s.l ? ' l-' + s.l : ''}" data-o="${s.o}"><a href="#/s/${s.nr}">
       <span class="nr">${s.nr}</span>
       <span class="sure-name"><b>${esc(s.de)}</b><small>${esc(s.name)} · ${ortDe(s)}</small></span>
       <span class="sure-ar" lang="ar">${esc(s.ar.replace(/^سُ?و?ْ?رَ?ةُ?\s*/, ''))}</span>
-      <span class="sure-meta"><span>${s.v} Verse · ${s.z} Notizen</span><span class="bar" aria-hidden="true" data-g="${ges}">${bar}</span></span>
+      <span class="sure-meta">${leitMarke(s.l, 'sure')}<span>${s.v} Verse · ${s.z} Notizen</span><span class="bar" aria-hidden="true" data-g="${ges}">${bar}</span></span>
     </a></li>`;
   }
   // Reiter auf der Startseite: Suren | Juzʾ | Ḥizb (mit Vierteln) | Seiten (Medina-Mushaf)
@@ -479,15 +476,20 @@
       if (vers && !ohneScroll && vers !== ansicht.vers) springe(vers, !nid);
       if (!ohneScroll) ansicht.vers = vers;
       kopfOrt(obersterVers() || vers || 1);
-      if (nid) notizOeffnen(nid); else if (blattArt === 'notiz') blattZu();
+      if (nid) notizOeffnen(nid); else if (blattArt === 'notiz' || blattArt === 'netz') blattZu();
       return;
     }
     kopfSetzen(titel, 'lesen', true);
     ansicht = { typ: 'sure', nr, vers };
     ladeAnzeige();
+    // Netz parallel holen: ist es vor der Sure da, steht es gleich im ersten Bild, sonst wird es nachgetragen
+    let netzDa = null;
+    const netzP = lade('netz/' + pad3(nr) + '.json');
+    netzP.then((n) => { netzDa = n; }, () => {});
     const [d, u] = await Promise.all([lade('s/' + pad3(nr) + '.json'), arabVorbereiten(nr)]);
     if (t !== token) return;
     SD = d;
+    if (netzDa) SD.netz = netzDa;
     SD.u = u;
     SD.nachId = {};
     d.notizen.forEach((n, i) => { SD.nachId[n.id] = i; });
@@ -498,6 +500,7 @@
     else window.scrollTo(0, 0);
     kopfOrt(vers || 1);
     if (nid) notizOeffnen(nid);
+    if (!d.netz) netzP.then((n) => { if (SD === d) { d.netz = n; netzEinsetzenAlle(); } }, () => { /* offline: ohne Netz */ });
   }
   // Was die Sure im Mushaf-/Arabisch-Modus zusätzlich braucht – alles erst jetzt geladen, danach im Cache
   async function arabVorbereiten(nr) {
@@ -542,6 +545,7 @@
         ${ar ? '<p class="nur-de" dir="rtl" lang="ar">المقدمة والتعليقات باللغة الألمانية فقط.</p>' : ''}
         ${felder}
         ${katZ.length ? `<div class="kat-uebersicht"><span class="bar" aria-hidden="true">${katZ.map((k) => `<i class="k-${k.k}" style="flex:${S.k[k.k]}"></i>`).join('')}</span>
+          <div class="kat-erkl">${legendeKnopf('Balken: Anteil der Anmerkungen je Art', 'lg-balken')}${S.l ? leitMarke(S.l, 'sure') : ''}</div>
           <div class="chips">${katZ.map((k) => `<button type="button" class="chip" data-act="alle" data-k="${k.k}">${dot(k.k)}${esc(k.n)} ${S.k[k.k]}</button>`).join('')}</div></div>` : ''}
       </section>
       ${basmalaHTML()}
@@ -622,17 +626,15 @@
     const ank = d.anker[a] || [];
     const ber = d.bereich[a];
     let cls = 'v'; let st = '';
-    const farbeVon = (i) => { const n = d.notizen[i]; return n && n.kat && n.kat[0] ? `--kb:var(--k-${n.kat[0]})` : ''; };
-    if (ank.length) { cls += ' ank'; st = farbeVon(ank[0]); } else if (ber != null) { cls += ' inb'; st = farbeVon(ber); }
+    const leitVon = (i) => (d.notizen[i] && d.notizen[i].l) || '';
+    const vl = (d.vl && d.vl[a]) || (ank.length ? leitVon(ank[0]) : ber != null ? leitVon(ber) : '');
+    if (ank.length) cls += ' ank'; else if (ber != null) cls += ' inb';
+    if (vl && (ank.length || ber != null)) st = `--kb:var(--lc-${vl})`;
     const ref = `${d.nr}:${a}`;
     const fl = !!FAHNEN[ref];
     const kats = [];
     ank.forEach((i) => (d.notizen[i].kat || []).forEach((k) => { if (!kats.includes(k)) kats.push(k); }));
-    const chips = ank.map((i) => {
-      const n = d.notizen[i];
-      return `<button type="button" class="nc" data-act="notiz" data-n="${i}" style="${farbeVon(i)}">
-        <span class="dots">${(n.kat || []).slice(0, 5).map(dot).join('')}</span><span class="nct">${esc(n.titel)}</span>${statusHTML(n.status)}<span class="pfeil"></span></button>`;
-    }).join('');
+    const chips = ank.map((i) => ncHTML(d.notizen[i], i, 'notiz', '')).join('');
     const refZ = einst.arUI ? `${arabZahl(d.nr)}:${arabZahl(a)}` : ref;
     return `<article class="${cls}" id="v${a}" data-a="${a}" style="${st}">
       ${randHTML(a)}
@@ -643,7 +645,15 @@
       <p class="de">${esc(de)}</p>
       ${einst.en && en ? `<p class="en" lang="en">${esc(en)}</p>` : ''}
       ${chips ? `<div class="nl">${chips}</div>` : ''}
+      ${netzZeile(a)}
     </article>`;
+  }
+  // Notiz-Chip: oben Zeichen + Leit-Art + Kategorie-Punkte, darunter der Titel (Randstreifen in der Leit-Farbe)
+  function ncHTML(n, j, act, vorTitel) {
+    const l = n.l || '';
+    return `<button type="button" class="nc${l ? ' l-' + l : ''}" data-act="${act}" data-n="${j}">
+        <span class="nc-mitte"><span class="nc-art">${l ? `${LEIT_IK[l]}<span>${esc(leitKurz(l))}</span>` : ''}<span class="dots">${(n.kat || []).slice(0, 5).map(dot).join('')}</span></span>
+        <span class="nct">${vorTitel || ''}${esc(n.titel)}</span></span>${statusHTML(n.status)}<span class="pfeil"></span></button>`;
   }
   const FAHNE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5c4-2 7 2 12 0v8c-5 2-8-2-12 0z"/></svg>';
   function versOffset() {
@@ -782,6 +792,7 @@
         ${statusHTML(n.status)}
         <button type="button" class="ikon-knopf zu" data-act="zu" aria-label="Schließen">${IK.zu}</button>
       </div>
+      ${n.l ? `<div class="leit-band">${leitMarke(n.l, 'notiz')}<small>vorherrschende Art dieser Notiz</small>${legendeKnopf('Legende', 'lg-rahmen')}</div>` : ''}
       <h3 id="blatt-titel">${esc(n.titel)}</h3>
       ${(n.kat || []).length ? `<div class="katz">${n.kat.map((k) => `<span>${dot(k)}${esc(KAT[k] ? KAT[k].n : k)}</span>`).join('')}</div>` : ''}
       ${versTxt ? `<blockquote class="verszitat"><small>Vers ${s}:${a} · eigene Übersetzung</small>${esc(versTxt)}</blockquote>` : ''}
@@ -791,10 +802,11 @@
       ${n.vgl ? `<section class="feld vgl"><h4>${IK.vgl}Vergleich: Bibel, Talmud, vorislamisch</h4><div class="prosa">${absaetze(n.vgl)}</div></section>` : ''}
       ${n.frage ? `<section class="feld frage"><h4>${IK.frage}Zum Nachdenken</h4><div class="prosa"><p>${inline(n.frage)}</p></div></section>` : ''}
       ${theseKasten(n.th)}
-      ${(n.qv || []).length ? `<h2 class="abschnitt-titel">Querverweise</h2><div class="qv">${n.qv.map((q) => `<button type="button" class="chip" data-act="qv" data-ref="${esc(q)}">${esc(refHuebsch(q))}</button>`).join('')}</div>` : ''}
+      ${(n.qv || []).length ? `<h2 class="abschnitt-titel">Querverweise</h2><div class="qv">${n.qv.map((q) => { const t = netzArtFuer(a, n.id, q); return `<button type="button" class="chip${t ? ' nz-c nz-' + t : ''}" data-act="qv" data-ref="${esc(q)}"${t ? ` title="${esc(netzT(t, 0))}"` : ''}>${t ? NETZ_IK[t] + `<span class="unsichtbar">${esc(netzT(t, 0))} </span>` : ''}${esc(refHuebsch(q))}</button>`; }).join('')}</div>` : ''}
       ${(n.quellen || []).length ? `<h2 class="abschnitt-titel">Quellen</h2><ul class="quellen">${n.quellen.map((q) => `<li>${q.u ? `<a href="${esc(q.u)}" target="_blank" rel="noopener noreferrer">${esc(q.t)}</a>` : esc(q.t)}</li>`).join('')}</ul>` : ''}
       <div class="aktionen">
         <button type="button" class="knopf" data-act="kopie" data-id="${esc(n.id)}">${IK.kopie}Karte kopieren</button>
+        <button type="button" class="knopf nz-knopf" data-act="netz" data-a="${a}">${NETZ_IK.t}Netz zu ${s}:${a}</button>
         <button type="button" class="knopf" data-act="fahne-blatt" data-ref="${s}:${a}">${FAHNE_SVG.replace('<svg', '<svg style="width:19px;height:19px"')}${FAHNEN[`${s}:${a}`] ? 'Fähnchen entfernen' : 'Fähnchen setzen'}</button>
       </div>
       ${andere.length ? `<div class="weitere"><h2 class="abschnitt-titel">Weitere Notizen zu ${s}:${a}</h2><ul class="liste-notizen">${andere.map((j) => notizZeile(SD.notizen[j], j)).join('')}</ul></div>` : ''}`;
@@ -818,8 +830,7 @@
       ${th.map(eins).join('')}</section>`;
   }
   function notizZeile(n, j) {
-    return `<li><button type="button" class="nc" data-act="notiz-wechsel" data-n="${j}" style="${n.kat && n.kat[0] ? `--kb:var(--k-${n.kat[0]})` : ''}">
-      <span class="dots">${(n.kat || []).slice(0, 5).map(dot).join('')}</span><span class="nct"><small style="color:var(--ink3);font-weight:700">${esc(refHuebsch(n.ref))}</small> ${esc(n.titel)}</span>${statusHTML(n.status)}<span class="pfeil"></span></button></li>`;
+    return `<li>${ncHTML(n, j, 'notiz-wechsel', `<small style="color:var(--ink3);font-weight:700">${esc(refHuebsch(n.ref))}</small> `)}</li>`;
   }
   function notizKarteText(n) {
     const [s, a] = refTeile(n.ref);
@@ -1058,10 +1069,10 @@
         letzte = s;
       }
       anzahl++;
-      html += `<li><a class="eintrag" href="#/s/${s}/${a}/${id}"><span class="ref">${esc(refHuebsch(n[0]))}</span><span class="mitte"><b>${esc(n[1])}</b></span>${statusHTML(n[2])}</a></li>`;
+      html += `<li><a class="eintrag${n[3] ? ' l-' + n[3] : ''}" href="#/s/${s}/${a}/${id}"><span class="ref">${esc(refHuebsch(n[0]))}</span><span class="mitte">${n[3] ? `<span class="leit-zeile">${leitMarke(n[3], 'notiz')}</span>` : ''}<b>${esc(n[1])}</b></span>${statusHTML(n[2])}</a></li>`;
     });
     if (letzte) html += '</ul>';
-    seite(`<div class="seiten-kopf"><h2>${dot(k)} ${esc(KAT[k].n)}</h2><p>${esc(KAT[k].t)} · ${ids.length} Stellen</p></div>
+    seite(`<div class="seiten-kopf"><h2>${dot(k)} ${esc(KAT[k].n)}</h2><p>${esc(KAT[k].t)} · ${ids.length} Stellen</p>${legendeKnopf('Rahmen = vorherrschende Art der Notiz', 'lg-rahmen')}</div>
       <div class="chips zeile" style="margin:12px 0 4px">
         <button type="button" class="chip ${filterStatus ? '' : 'an'}" data-act="fstatus" data-s="">Alle ${ids.length}</button>
         ${Object.keys(STATUS).map((s) => `<button type="button" class="chip ${filterStatus === s ? 'an' : ''}" data-act="fstatus" data-s="${s}">${STATUS[s][0]} ${zs[s] || 0}</button>`).join('')}
@@ -1125,7 +1136,7 @@
     const vn = [];
     d.v.forEach((arr, i) => arr.forEach((t, j) => vn.push([i + 1, j + 1, norm(t), t])));
     const nn = d.n.map((x) => [x, norm(x[2] + ' ' + x[3])]);
-    SUCHE = { vn, nn };
+    SUCHE = { vn, nn, l: d.l || {} };
     return SUCHE;
   }
   async function zeigeSuche(t, q) {
@@ -1199,7 +1210,7 @@
     const terme = n.split(' ').filter(Boolean);
     const rx = markRegex(terme);
     const sTreffer = IDX.suren.filter((s) => { const h = norm(s.de + ' ' + s.name + ' sure ' + s.nr); return terme.every((w) => h.includes(w)); }).slice(0, 12);
-    if (sTreffer.length && !dr) html += `<h2 class="abschnitt-titel">Suren</h2><ul class="eintraege">${sTreffer.map((s) => `<li><a class="eintrag" href="#/s/${s.nr}"><span class="ref">${s.nr}</span><span class="mitte"><b>${markiere(s.de, rx)}</b><small>${markiere(s.name, rx)} · ${s.v} Verse</small></span></a></li>`).join('')}</ul>`;
+    if (sTreffer.length && !dr) html += `<h2 class="abschnitt-titel">Suren</h2><ul class="eintraege">${sTreffer.map((s) => `<li><a class="eintrag${s.l ? ' l-' + s.l : ''}" href="#/s/${s.nr}"><span class="ref">${s.nr}</span><span class="mitte">${s.l ? `<span class="leit-zeile">${leitMarke(s.l, 'sure')}</span>` : ''}<b>${markiere(s.de, rx)}</b><small>${markiere(s.name, rx)} · ${s.v} Verse</small></span></a></li>`).join('')}</ul>`;
     // Arabische Schrift: die Volltextsuche kennt nur den deutschen Text – den großen Index dafür gar nicht erst laden
     if (/[؀-ۿ]/.test(q) && !/[a-zäöüß]/i.test(q)) {
       box.innerHTML = html + (dr ? '' : `<div class="leer" dir="rtl" lang="ar"><p><b>لم يُعثر على موضع.</b><br>مثال: ٢:٢٥٥ أو البقرة ٢٥٥ أو جزء عم أو صفحة ٤٢. البحث بالكلمات يعمل حاليًا في النص الألماني فقط.</p></div>`);
@@ -1213,11 +1224,12 @@
     const nT = S.nn.filter(([, h]) => terme.every((w) => h.includes(w)));
     const vT = [];
     for (const v of S.vn) if (terme.every((w) => v[2].includes(w))) vT.push(v);
+    if (nT.length || vT.length) html += `<p class="such-legende">${legendeKnopf('Rahmen und Zeichen = vorherrschende Art · Legende', 'lg-rahmen')}</p>`;
     if (nT.length) {
-      html += `<h2 class="abschnitt-titel">Notizen (${nT.length})</h2><ul class="eintraege">${nT.slice(0, 40).map(([x]) => { const [s, a] = refTeile(x[1]); return `<li><a class="eintrag" href="#/s/${s}/${a}/${esc(x[0])}"><span class="ref">${esc(refHuebsch(x[1]))}</span><span class="mitte"><b>${markiere(x[2], rx)}</b><small>${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`; }).join('')}</ul>${nT.length > 40 ? `<p class="such-info">… und ${nT.length - 40} weitere – Suche genauer eingrenzen.</p>` : ''}`;
+      html += `<h2 class="abschnitt-titel">Notizen (${nT.length})</h2><ul class="eintraege">${nT.slice(0, 40).map(([x]) => { const [s, a] = refTeile(x[1]); return `<li><a class="eintrag${x[4] ? ' l-' + x[4] : ''}" href="#/s/${s}/${a}/${esc(x[0])}"><span class="ref">${esc(refHuebsch(x[1]))}</span><span class="mitte">${x[4] ? `<span class="leit-zeile">${leitMarke(x[4], 'notiz')}</span>` : ''}<b>${markiere(x[2], rx)}</b><small>${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`; }).join('')}</ul>${nT.length > 40 ? `<p class="such-info">… und ${nT.length - 40} weitere – Suche genauer eingrenzen.</p>` : ''}`;
     }
     if (vT.length) {
-      html += `<h2 class="abschnitt-titel">Verse (${vT.length})</h2><ul class="eintraege">${vT.slice(0, suchMehr).map((v) => `<li><a class="eintrag" href="#/s/${v[0]}/${v[1]}"><span class="ref">${v[0]}:${v[1]}</span><span class="mitte"><small style="color:var(--ink);font-size:14.5px">${markiere(auszug(v[3], rx, 220), rx)}</small></span></a></li>`).join('')}</ul>
+      html += `<h2 class="abschnitt-titel">Verse (${vT.length})</h2><ul class="eintraege">${vT.slice(0, suchMehr).map((v) => { const l = S.l[`${v[0]}:${v[1]}`] || ''; return `<li><a class="eintrag${l ? ' l-' + l : ''}" href="#/s/${v[0]}/${v[1]}"><span class="ref">${v[0]}:${v[1]}</span><span class="mitte">${l ? `<span class="leit-zeile">${leitMarke(l, 'vers')}</span>` : ''}<small style="color:var(--ink);font-size:14.5px">${markiere(auszug(v[3], rx, 220), rx)}</small></span></a></li>`; }).join('')}</ul>
         ${vT.length > suchMehr ? `<p style="text-align:center"><button type="button" class="knopf" data-act="mehr">Weitere ${Math.min(100, vT.length - suchMehr)} Verse zeigen</button></p>` : ''}`;
     }
     if (!dr && !sTreffer.length && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
@@ -1255,6 +1267,13 @@
       ${Object.keys(STATUS).map((s) => `<p>${statusHTML(s)} ${esc(STATUS[s][1])}</p>`).join('')}
       <h3>Kategorien</h3>
       <div class="chips">${KATLISTE.map((k) => `<a class="chip" href="#/filter/${k.k}">${dot(k.k)}${esc(k.n)}</a>`).join('')}</div>
+      <h3>Farben, Rahmen und Netz</h3>
+      <ul>
+        <li><b>Der farbige Balken</b> zeigt den Anteil der Anmerkungen je Art – nicht, wie „bedenklich“ eine Sure ist.</li>
+        <li><b>Randstreifen, Zeichen und Etikett</b> nennen die vorherrschende Art: Widerspruch, Wissenschaft, Psychologie, Geschichte/Überlieferung, Gewalt, Ethik &amp; Recht oder Sprache. Bei einer Sure ist es die Art, die dort im Vergleich zum ganzen Koran hervortritt.</li>
+        <li><b>Das Netz</b> verknüpft Stellen, die Notizen, Dossiers und Thesen-Prüfungen schon nennen: Widerspruch, Aufhebung, Gegenstimme, gleiches Thema, erwähnt in. Die Art liest das Werkzeug aus Stichwörtern im Satz; der Satz steht immer dabei. Es kann danebenliegen – im Zweifel gilt die Notiz.</li>
+      </ul>
+      <p>${legendeKnopf('Legende öffnen', 'lg-balken')}</p>
       <h3>Ehrlich gesagt</h3>
       <ul>
         <li>Texte, Übersetzung und Notizen wurden mit KI-Unterstützung erarbeitet und geprüft. Fehler sind trotzdem möglich – darum sind die Quellen verlinkt. Im Zweifel gilt das arabische Original.</li>
@@ -1284,15 +1303,311 @@
     </div>`);
   }
 
+  // ------------------------------------------------------------ Leit-Arten, Legende, Widerspruchs-Netz (1.3)
+  // Leit-Art = Randstreifen + gezeichnetes Zeichen + Kurz-Etikett (nie nur Farbe). Die Zuordnung rechnet werkzeug/bau.py
+  // aus (Feld „l“): Notiz/Vers = die Gruppe mit den meisten Kategorien, Sure = was dort im Vergleich zum Koran hervortritt.
+  const LEIT_IK = {
+    w: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2.5L5.5 13.5h5.5l-1 8 8-11h-5.5z"/></svg>',
+    s: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.4 15h9.2"/></svg>',
+    p: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 21v-3.2H7.4a1.9 1.9 0 0 1-1.9-1.9v-2.4L3.8 13l1.7-3.4A7 7 0 0 1 19.5 10c0 2.6-1.1 4.5-3 5.9V21"/><path d="M11 8.4a2 2 0 0 1 3.6 1.1c0 1.2-1 1.5-1.6 2.1"/></svg>',
+    h: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h11M6.5 21h11"/><path d="M8 3v2.5c0 2.6 4 4 4 6.5s-4 3.9-4 6.5V21M16 3v2.5c0 2.6-4 4-4 6.5s4 3.9 4 6.5V21"/></svg>',
+    g: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4l-9.2 9.2"/><path d="M20 4h-3.6M20 4v3.6"/><path d="M7.2 11.8l5 5"/><path d="M9.6 14.4L4 20"/></svg>',
+    e: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.6" y="5.6" width="8" height="4.4" rx="1" transform="rotate(45 12.6 7.8)"/><path d="M11 9.6L4.4 16.2"/><path d="M12 20.5h8.5"/></svg>',
+    l: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>',
+  };
+  const LEIT_KURZ = { w: ['Widerspruch', 'تعارض'], s: ['Wissenschaft', 'علم'], p: ['Psychologie', 'علم النفس'], h: ['Geschichte', 'تاريخ ورواية'], g: ['Gewalt', 'عنف'], e: ['Ethik & Recht', 'أخلاق وأحكام'], l: ['Sprache', 'لغة'] };
+  const leitName = (l) => { const x = IDX && IDX.leit && IDX.leit.find((y) => y.k === l); return x ? x.n : (LEIT_KURZ[l] || [''])[0]; };
+  const leitKurz = (l) => (LEIT_KURZ[l] ? T(LEIT_KURZ[l][0], LEIT_KURZ[l][1]) : '');
+  // wo = 'sure' | 'notiz' | 'vers' (nur für den Tooltip / Vorleser)
+  function leitMarke(l, wo) {
+    if (!LEIT_KURZ[l]) return '';
+    const sag = wo === 'sure' ? T(`Tritt in dieser Sure hervor: ${leitName(l)}`, `الأبرز في هذه السورة: ${LEIT_KURZ[l][1]}`)
+      : T(`Vorherrschende Art: ${leitName(l)}`, `النوع الغالب: ${LEIT_KURZ[l][1]}`);
+    return `<span class="leit l-${l}" title="${esc(sag)}"><span class="unsichtbar">${esc(sag)}</span>${LEIT_IK[l]}<span aria-hidden="true">${esc(leitKurz(l))}</span></span>`;
+  }
+  const INFO_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle class="voll" cx="12" cy="7.6" r="1.2"/></svg>';
+  const legendeKnopf = (text, fokus) => `<button type="button" class="legende-knopf" data-act="legende" data-f="${fokus}">${INFO_SVG}<span>${text}</span></button>`;
+  const NETZ_IK = {
+    w: LEIT_IK.w,
+    a: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14.5L15 4.5M20 16H5.5L9 19.5"/></svg>',
+    g: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h11v8H8.3l-3.3 3v-3H3.5z"/><path d="M17.5 8.5h3v8h-1.5v3l-3.3-3H10.5v-1.5"/></svg>',
+    t: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6"/><circle cx="18" cy="7" r="2.6"/><circle cx="12" cy="17.5" r="2.6"/><path d="M8.4 8.6l2.3 6.4M15.6 8.6l-2.3 6.4M8.7 7h6.6"/></svg>',
+    b: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
+  };
+  const NETZ_TXT = {
+    w: [['Widerspruch zu', 'تعارض مع'], ['Steht im Widerspruch zu …', 'تتعارض مع …']],
+    a: [['Aufhebung', 'نسخ'], ['Aufhebung (Abrogation) mit …', 'النسخ مع …']],
+    g: [['Gegenstimme', 'رأي مخالف'], ['Gegenstimmen', 'آراء مخالفة']],
+    t: [['Gleiches Thema', 'الموضوع نفسه'], ['Gleiches Thema …', 'الموضوع نفسه …']],
+    b: [['Erwähnt in', 'مذكورة في'], ['Erwähnt in Notizen bei …', 'مذكورة في تعليقات عند …']],
+  };
+  const netzT = (t, lang) => T(NETZ_TXT[t][lang][0], NETZ_TXT[t][lang][1]);
+
+  // Legende: Balken, Rahmen, Netz – erklärt in eigenen Worten
+  function legendeBlatt(fokus) {
+    const S = ansicht.typ === 'sure' && SD ? SUREN[SD.nr] : null;
+    const katZ = S ? KATLISTE.filter((k) => S.k[k.k]) : [];
+    const beispiel = katZ.length ? `<div class="lg-beispiel"><span class="bar" aria-hidden="true">${katZ.map((k) => `<i class="k-${k.k}" style="flex:${S.k[k.k]}"></i>`).join('')}</span>
+      <small>Sure ${S.nr}: ${S.z} Notizen. ${katZ.slice().sort((x, y) => S.k[y.k] - S.k[x.k]).slice(0, 3).map((k) => `${esc(k.n)} ${S.k[k.k]}`).join(' · ')} …</small></div>` : '';
+    const leit = (IDX.leit || []).map((x) => `<li><span class="leit l-${x.k}">${LEIT_IK[x.k]}<span>${esc(LEIT_KURZ[x.k][0])}</span></span>
+      <span class="lg-mitte"><b>${esc(x.n)}</b><small>${x.kat.map((k) => `<span class="lg-k">${dot(k)}${esc(KAT[k] ? KAT[k].n : k)}</span>`).join('')}</small></span></li>`).join('');
+    const netz = [['w', 'Der Satz, in dem die Stelle genannt wird, spricht von Spannung oder Widerspruch.'],
+      ['a', 'Der Satz spricht von Aufhebung (Abrogation): Eine Stelle soll eine andere ersetzt haben. Ob und wie weit, war unter Gelehrten immer umstritten.'],
+      ['g', 'Der Satz gibt eine Gegenposition wieder – etwa, wie muslimische Ausleger die Stelle lesen.'],
+      ['t', 'Ein Dossier-Abschnitt oder eine Thesen-Prüfung behandelt die Stellen gemeinsam.'],
+      ['b', 'Eine Notiz an einem anderen Vers nennt diese Stelle.']]
+      .map(([t, s]) => `<li><span class="nz-art nz-${t}">${NETZ_IK[t]}<span>${NETZ_TXT[t][0][0]}</span></span><small>${s}</small></li>`).join('');
+    blattAuf(`
+      <div class="bk"${RTL()}><b style="font-size:17px" id="blatt-titel">${T('Farben, Rahmen und Netz', 'الألوان والإطارات والشبكة')}</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
+      ${einst.arUI ? '<p class="nur-de" dir="rtl" lang="ar">هذا الشرح باللغة الألمانية فقط.</p>' : ''}
+      <div class="legende-blatt" lang="de" dir="ltr">
+        <section id="lg-balken"><h4>Der farbige Balken</h4>
+          <p><b>Anteil der Anmerkungen je Art</b> – nicht „Prozent bedenklich“.</p>
+          <p>Jede Notiz gehört zu einer oder mehreren von 14 Arten. Der Balken einer Sure zeigt, wie sich ihre Notizen auf diese Arten verteilen: Ein langer Abschnitt heißt „viele Anmerkungen dieser Art“. Hat eine Notiz drei Arten, zählt sie bei allen dreien.</p>
+          ${beispiel}
+          <p>Der Balken sagt nicht, wie viel vom Text kritisch ist oder wie „schlimm“ eine Sure ist. Eine kurze Sure mit zwei Notizen hat einen genauso vollen Balken wie eine lange mit hundert – wie viele Notizen es sind, steht daneben.</p>
+          <ul class="lg-kat">${KATLISTE.map((k) => `<li><a href="#/filter/${k.k}">${dot(k.k)}<b>${esc(k.n)}</b></a><small>${esc(k.t)}</small></li>`).join('')}</ul>
+        </section>
+        <section id="lg-rahmen"><h4>Rahmen, Zeichen und Etikett</h4>
+          <p>Suren, Verse, Notizen und Suchtreffer tragen einen farbigen Randstreifen, ein Zeichen und ein kurzes Etikett. Dafür sind die 14 Arten zu sieben Leit-Arten zusammengefasst:</p>
+          <ul class="lg-leit">${leit}</ul>
+          <p><b>Notiz und Vers:</b> die Leit-Art, zu der die meisten ihrer Arten gehören (bei Gleichstand die zuerst genannte).</p>
+          <p><b>Sure:</b> was dort im Vergleich zum ganzen Koran am stärksten hervortritt – nicht einfach die häufigste Art (das wäre fast überall Geschichte), sondern die, die hier auffällig oft vorkommt. Bei wenigen Notizen zählt das vorsichtig.</p>
+          <p>Eine Orientierung zum schnellen Finden – keine Wertung.</p>
+        </section>
+        <section id="lg-netz"><h4>Das Netz</h4>
+          <p>Unter vielen Versen steht eine Netz-Zeile. Sie verknüpft Stellen, die in Notizen, Dossiers und Thesen-Prüfungen schon genannt sind – automatisch, nichts wird dazuerfunden:</p>
+          <ul class="lg-netz">${netz}</ul>
+          <p>Zu jeder Verknüpfung stehen der Satz, aus dem sie stammt, und die Notiz mit ihrem Status. Die Einordnung richtet sich nach Stichwörtern im Satz und kann danebenliegen – im Zweifel gilt die Notiz; dort stehen auch die Gegenpositionen.</p>
+          <p>Ein Tipp auf eine Versangabe springt hin. Die Leiste unten führt zurück („← Zurück zu 2:256“), auch mit Wischen zur Seite. Frühere Stationen des Wegs stehen klein davor.</p>
+        </section>
+      </div>`, 'legende');
+    if (fokus) {
+      const el = document.getElementById(fokus);
+      if (el) blattInhalt.scrollTop = Math.max(0, el.offsetTop - 64);
+    }
+  }
+
+  // ---- Netz der offenen Sure (daten/netz/NNN.json – parallel zur Sure geladen, blockiert nichts)
+  function netzVers(a) {
+    const N = SD && SD.netz;
+    if (!N) return null;
+    if (!SD.netzC) SD.netzC = {};
+    if (SD.netzC[a] !== undefined) return SD.netzC[a];
+    const roh = N.v[a] || [];
+    const gs = (N.vg[a] || []).map((i) => N.g[i]).filter(Boolean);
+    if (!roh.length && !gs.length) { SD.netzC[a] = null; return null; }
+    const art = { a: new Map(), w: new Map(), g: new Map(), b: new Map() };
+    roh.forEach(([t, z, qi, satz]) => {
+      const m = art[t]; if (!m) return;
+      if (!m.has(z)) m.set(z, []);
+      m.get(z).push({ q: N.q[qi] || {}, satz: satz || '' });
+    });
+    // Gleiches Thema: alle anderen Stellen der Gruppen (Reihenfolge wie in der Gruppe, ohne Doppel)
+    const eigen = `${SD.nr}:${a}`;
+    const thema = [];
+    gs.forEach((g) => g.v.forEach((z) => {
+      const [s, v] = refTeile(z);
+      const bis = +(String(z).split('-')[1] || v);
+      if (s === SD.nr && v <= a && a <= bis) return;
+      if (z !== eigen && !thema.includes(z)) thema.push(z);
+    }));
+    SD.netzC[a] = { art, gs, thema };
+    return SD.netzC[a];
+  }
+  function netzZeile(a) {
+    const x = netzVers(a);
+    if (!x) return '';
+    const chip = (z, t) => `<button type="button" class="nz-z nz-${t}" data-act="netz-sprung" data-z="${esc(z)}" data-von="${a}"><span>${einst.arUI ? esc(z.replace(/\d/g, (d) => ARZ[d])) : esc(refHuebsch(z))}</span></button>`;
+    const teil = (t, max) => {
+      const zs = t === 't' ? x.thema : [...x.art[t].keys()];
+      if (!zs.length) return '';
+      return `<span class="nz-gruppe"><span class="nz-art nz-${t}">${NETZ_IK[t]}<span>${netzT(t, 0)}</span></span>${zs.slice(0, max).map((z) => chip(z, t)).join('')}${zs.length > max ? `<button type="button" class="nz-z nz-plus" data-act="netz" data-a="${a}" data-f="nz-${t}" aria-label="${T(`${zs.length - max} weitere`, `${arabZahl(zs.length - max)} أخرى`)}"><span>+${zl(zs.length - max)}</span></button>` : ''}</span>`;
+    };
+    const stark = x.art.w.size + x.art.a.size;
+    const gesamt = stark + x.art.g.size + x.art.b.size + x.thema.length;
+    const html = teil('w', 3) + teil('a', 2) + (stark ? '' : teil('t', 2))
+      + (x.art.g.size ? `<button type="button" class="nz-z nz-g nz-gg" data-act="netz" data-a="${a}" data-f="nz-g"><span>${NETZ_IK.g}${netzT('g', 0)} ${zl(x.art.g.size)}</span></button>` : '')
+      + `<button type="button" class="nz-mehr" data-act="netz" data-a="${a}" aria-label="${T(`Netz zu Vers ${SD.nr}:${a}: ${gesamt} Verknüpfungen`, `شبكة الآية: ${arabZahl(gesamt)}`)}"><span>${NETZ_IK.t}${T('Netz', 'الشبكة')} ${zl(gesamt)}</span></button>`;
+    return `<div class="netz-zeile"${RTL()}>${html}</div>`;
+  }
+  // Nachtragen, wenn das Netz nach den Versen kam – ohne dass der Text unter dem Finger wegrutscht
+  function netzEinsetzenAlle() {
+    const box = $('#verse');
+    if (!box || !SD || !SD.netz) return;
+    const anker = (() => { const el = document.elementFromPoint(window.innerWidth / 2, versOffset() + 20); return el && el.closest && el.closest('.v'); })();
+    const vorher = anker ? anker.getBoundingClientRect().top : 0;
+    for (const el of box.children) {
+      if (el.querySelector('.netz-zeile')) continue;
+      const z = netzZeile(+el.dataset.a);
+      if (z) el.insertAdjacentHTML('beforeend', z);
+    }
+    if (anker) { const d = anker.getBoundingClientRect().top - vorher; if (Math.abs(d) > 1) window.scrollBy(0, d); }
+  }
+  async function netzBlatt(a, fokus) {
+    if (!SD) return;
+    const nr = SD.nr;
+    if (!SD.netz) {
+      try { SD.netz = await lade('netz/' + pad3(nr) + '.json'); } catch (e) { toast(T('Netz gerade nicht erreichbar (offline?)', 'الشبكة غير متاحة الآن')); return; }
+      if (!SD || SD.nr !== nr) return;
+    }
+    const x = netzVers(a);
+    const rz = einst.arUI ? `${arabZahl(nr)}:${arabZahl(a)}` : `${nr}:${a}`;
+    const sprung = (z, t) => `<button type="button" class="chip nz-c nz-${t}" data-act="netz-sprung" data-z="${esc(z)}" data-von="${a}" data-blatt="1">${t !== 'b' && t !== 't' ? NETZ_IK[t] : ''}${esc(refHuebsch(z))}</button>`;
+    const sname = (z) => { const S = SUREN[refTeile(z)[0]]; return S ? esc(T(S.de, 'سورة ' + arName(S.nr))) : ''; };
+    const quelle = (q) => {
+      if (q.n) {
+        const [s, v] = refTeile(q.r);
+        return `<div class="nz-quelle">${T('aus der Notiz', 'من التعليق')} <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/s/${s}/${v}/${esc(q.n)}" data-von="${a}" data-blatt="1">„${esc(q.t)}“</button> <span class="nz-bei">${esc(refHuebsch(q.r))}</span> ${statusHTML(q.st)}</div>`;
+      }
+      if (q.d) return `<div class="nz-quelle">${T('aus dem Dossier', 'من الملف')} <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/t/${esc(q.d)}/ab${q.i}" data-von="${a}" data-blatt="1">„${esc(q.t)}“</button> ${statusHTML(q.st)}</div>`;
+      return '';
+    };
+    const karten = (t) => {
+      const m = x ? x.art[t] : null;
+      if (!m || !m.size) return '';
+      const li = [...m.entries()].map(([z, belege]) => {
+        const gesehen = new Set();
+        const b = belege.filter(({ q, satz }) => { const k = (q.n || q.d + q.i) + '|' + satz; if (gesehen.has(k)) return false; gesehen.add(k); return true; });
+        return `<li class="nz-karte nz-${t}"><div class="nz-kopf">${sprung(z, t)}<small>${sname(z)}</small></div>
+          ${b.map(({ q, satz }) => `<div class="nz-beleg">${satz ? `<p class="nz-satz">${inline(satz)}</p>` : ''}${quelle(q)}${q.gg && t !== 'g' ? `<p class="nz-gegen"><b>${NETZ_IK.g}Gegenstimme in der Notiz:</b> ${inline(q.gg)}</p>` : ''}</div>`).join('')}</li>`;
+      }).join('');
+      return `<h2 class="abschnitt-titel nz-titel nz-${t}" id="nz-${t}"${RTL()}>${NETZ_IK[t]}${netzT(t, 1)} <small>${zl(m.size)}</small></h2><ul class="nz-liste" lang="de" dir="ltr">${li}</ul>`;
+    };
+    const gruppen = x && x.gs.length ? `<h2 class="abschnitt-titel nz-titel nz-t" id="nz-t"${RTL()}>${NETZ_IK.t}${netzT('t', 1)} <small>${zl(x.gs.length)}</small></h2>
+      <ul class="nz-liste" lang="de" dir="ltr">${x.gs.map((g) => {
+        const andere = g.v.filter((z) => { const [s, v] = refTeile(z); const bis = +(String(z).split('-')[1] || v); return !(s === nr && v <= a && a <= bis); });
+        const kopf = g.th ? `<b>${esc(g.label)}</b><small><span class="these-marke">These Xander</span> geprüft an ${andere.length + 1} Stellen · <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/themen/thesen" data-von="${a}" data-blatt="1">alle Thesen</button></small>`
+          : `<b>${esc(g.t)}</b><small>Dossier: ${esc(String(g.tt || '').split(/[–:]/)[0].trim())} · <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/t/${esc(g.d)}/ab${g.i}" data-von="${a}" data-blatt="1">Abschnitt lesen</button></small>`;
+        return `<li class="nz-karte nz-t"><div class="nz-gkopf">${kopf}</div><div class="nz-chips">${andere.map((z) => sprung(z, 't')).join('')}</div></li>`;
+      }).join('')}</ul>` : '';
+    const erwaehnt = x && x.art.b.size ? `<h2 class="abschnitt-titel nz-titel nz-b" id="nz-b"${RTL()}>${NETZ_IK.b}${netzT('b', 1)} <small>${zl(x.art.b.size)}</small></h2>
+      <ul class="nz-liste nz-kurz" lang="de" dir="ltr">${[...x.art.b.entries()].map(([z, bl]) => `<li>${sprung(z, 'b')}<span>${bl.map(({ q }) => esc(q.t || '')).filter((v, i, arr) => v && arr.indexOf(v) === i).map((v) => `„${v}“`).join(' · ')}</span></li>`).join('')}</ul>` : '';
+    const leer = !x ? `<div class="leer"><p>${T('Zu diesem Vers gibt es keine Verknüpfungen.', 'لا توجد روابط لهذه الآية.')}</p></div>` : '';
+    blattAuf(`
+      <div class="bk"${RTL()}><button type="button" class="chip ref-knopf" data-act="zumvers" data-a="${a}">${rz}</button><b style="font-size:17px" id="blatt-titel">${T('Netz', 'الشبكة')}</b>
+        <button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
+      <p class="such-info nz-intro"${RTL()}>${T('Verknüpft aus Versangaben, die in Notizen, Dossiers und Thesen-Prüfungen schon stehen – mit dem Satz, aus dem jede Verknüpfung stammt. Im Zweifel gilt die Notiz mit ihren Gegenpositionen.', 'روابط مستخرجة من الإحالات الموجودة في التعليقات والملفات – مع الجملة التي جاءت منها. التفاصيل والآراء المخالفة في التعليق نفسه (بالألمانية).')}
+        ${legendeKnopf(T('Legende', 'الدليل'), 'lg-netz')}</p>
+      ${leer}${karten('w')}${karten('a')}${karten('g')}${gruppen}${erwaehnt}`, 'netz');
+    blattInhalt.dataset.a = a;
+    if (fokus) { const el = document.getElementById(fokus); if (el) blattInhalt.scrollTop = Math.max(0, el.offsetTop - 60); }
+  }
+  // Art, mit der eine Notiz eine Stelle verknüpft (für die Querverweis-Chips in der Notiz-Karte)
+  function netzArtFuer(a, nid, z) {
+    const x = netzVers(a);
+    if (!x) return '';
+    for (const t of ['a', 'w', 'g']) {
+      const b = x.art[t].get(z);
+      if (b && b.some(({ q }) => q.n === nid)) return t;
+    }
+    return '';
+  }
+
+  // ---- Weg: jeder Sprung merkt sich, woher er kam („← Zurück zu 2:256“); Positionen stehen in history.state.i
+  let histPos = 0;
+  let histBekannt = false;
+  let weg = [];
+  try { weg = JSON.parse(sessionStorage.getItem('koran.weg') || '[]'); } catch (e) { weg = []; }
+  if (!Array.isArray(weg)) weg = [];
+  const wegMerken = () => { try { sessionStorage.setItem('koran.weg', JSON.stringify(weg.slice(-30))); } catch (e) { /* egal */ } };
+  function histPosSetzen(ersetzt) {
+    const st = history.state;
+    if (st && typeof st.i === 'number') { histPos = st.i; histBekannt = true; return; }
+    histPos = histBekannt ? (ersetzt ? histPos : histPos + 1) : 0;
+    histBekannt = true;
+    try { history.replaceState(Object.assign({}, st && typeof st === 'object' ? st : {}, { i: histPos }), ''); } catch (e) { /* egal */ }
+  }
+  function wegSprung(ziel, label, vonVers, extra) {
+    // in einer Sure ohne Vers im Link: Vers ergänzen (ohne neuen Eintrag), damit „zurück“ genau dort landet
+    if (vonVers && ansicht.typ === 'sure' && SD && /^#\/s\/\d+(?:\/\d+)?$/.test(location.hash)) {
+      const h = `#/s/${SD.nr}/${vonVers}`;
+      if (location.hash !== h) {
+        try { history.replaceState(history.state, '', h); } catch (e) { /* egal */ }
+        stapel[stapel.length - 1] = h; stapelMerken(); aktuellerHash = h; ansicht.vers = vonVers;
+      }
+    }
+    weg.push(Object.assign({ i: histPos, label }, extra || {}));
+    wegMerken();
+    blattGepusht = false;
+    geh(ziel);
+  }
+  // nach jeder Navigation: Stationen, hinter die man zurückgegangen ist, fallen weg
+  function wegPruefen() {
+    let zurueckAuf = null;
+    while (weg.length && weg[weg.length - 1].i >= histPos) { const e = weg.pop(); if (e.i === histPos) zurueckAuf = e; }
+    wegMerken();
+    wegZeigen();
+    return zurueckAuf;
+  }
+  function wegZeigen() {
+    const top = weg[weg.length - 1];
+    const an = !!top && histPos === top.i + 1;
+    rueckEl.hidden = !an;
+    if (!an) return;
+    const frueher = weg.slice(0, -1).slice(-3);
+    $('#rueck-knopf span').textContent = T('Zurück zu ', 'رجوع إلى ') + (einst.arUI ? String(top.label).replace(/\d/g, (d) => ARZ[d]) : top.label);
+    $('#weg-kruemel').innerHTML = (weg.length > 4 ? '<span class="weg-mehr">…</span>' : '') + frueher.map((e) => `<button type="button" data-act="weg-k" data-i="${e.i}" aria-label="${T('Zurück bis ', 'رجوع حتى ')}${esc(e.label)}">${esc(einst.arUI ? String(e.label).replace(/\d/g, (d) => ARZ[d]) : e.label)}</button><i aria-hidden="true">›</i>`).join('');
+    $('#weg-kruemel').hidden = !frueher.length;
+  }
+  function wegZurueck(i) {
+    const top = weg[weg.length - 1];
+    if (!top) return;
+    const ziel = i == null ? top.i : i;
+    if (ziel < histPos) history.go(ziel - histPos);
+  }
+  // Wischen zur Seite = zurück auf dem Weg (im Browser bleibt der Bildschirmrand frei für dessen eigene Geste)
+  const alsApp = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  const wischEl = $('#wisch-pfeil');
+  let wisch = null;
+  document.addEventListener('touchstart', (e) => {
+    wisch = null;
+    if (rueckEl.hidden || e.touches.length !== 1 || !blatt.hidden) return;
+    const t = e.touches[0];
+    if (!alsApp && (t.clientX < 28 || t.clientX > window.innerWidth - 28)) return;
+    if (e.target.closest && e.target.closest('.chips.zeile, .tabelle-huelle, input, textarea, .reiter')) return;
+    wisch = { x: t.clientX, y: t.clientY, an: false, dx: 0 };
+  }, { passive: true });
+  document.addEventListener('touchmove', (e) => {
+    if (!wisch) return;
+    const t = e.touches[0];
+    const dx = (t.clientX - wisch.x) * (einst.arUI ? -1 : 1);
+    const dy = t.clientY - wisch.y;
+    if (!wisch.an) {
+      if (Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx)) { wisch = null; return; }
+      if (dx > 16 && dx > Math.abs(dy) * 1.6) wisch.an = true; else return;
+    }
+    wisch.dx = dx;
+    const p = Math.max(0, Math.min(1, dx / 110));
+    wischEl.style.opacity = String(p);
+    wischEl.style.transform = `translateX(${(einst.arUI ? -1 : 1) * (p * 64 - 56)}px) scale(${0.7 + p * 0.3})`;
+    wischEl.classList.toggle('bereit', p >= 1);
+  }, { passive: true });
+  const wischEnde = () => {
+    if (wisch && wisch.an && wisch.dx >= 110) wegZurueck();
+    wisch = null;
+    wischEl.style.opacity = '0'; wischEl.style.transform = ''; wischEl.classList.remove('bereit');
+  };
+  document.addEventListener('touchend', wischEnde, { passive: true });
+  document.addEventListener('touchcancel', wischEnde, { passive: true });
+
   // ------------------------------------------------------------ Klicks (ein Verteiler für alles)
   document.addEventListener('click', async (e) => {
     const vref = e.target.closest('a.vref');
-    if (vref && blatt.contains(vref) && blattArt === 'notiz' && SD) {
+    if (vref && blatt.contains(vref) && (blattArt === 'notiz' || blattArt === 'netz') && SD) {
       e.preventDefault();
-      const n = SD.notizen[SD.nachId[blattInhalt.dataset.id]];
-      rueckZiel = { label: refHuebsch(n.ref).split(',')[0], nach: vref.getAttribute('href') };
-      blattGepusht = false;
-      geh(vref.getAttribute('href'));
+      if (blattArt === 'notiz') {
+        const n = SD.notizen[SD.nachId[blattInhalt.dataset.id]];
+        wegSprung(vref.getAttribute('href'), refHuebsch(n.ref).split(',')[0]);
+      } else {
+        const a = +blattInhalt.dataset.a;
+        wegSprung(vref.getAttribute('href'), `${SD.nr}:${a}`, a, { blatt: 'netz', s: SD.nr, a });
+      }
+      return;
+    }
+    if (vref && main.contains(vref) && ansicht.typ === 'thema') {
+      e.preventDefault();
+      wegSprung(vref.getAttribute('href'), $('#seitentitel').textContent || 'Thema');
       return;
     }
     const el = e.target.closest('[data-act]');
@@ -1315,10 +1630,7 @@
     else if (act === 'qv') {
       const [s, a] = refTeile(el.dataset.ref);
       const n = SD && SD.notizen[SD.nachId[blattInhalt.dataset.id]];
-      const ziel = `#/s/${s}/${a}`;
-      rueckZiel = { label: n ? refHuebsch(n.ref).split(',')[0] : 'Notiz', nach: ziel };
-      blattGepusht = false;
-      geh(ziel);
+      wegSprung(`#/s/${s}/${a}`, n ? refHuebsch(n.ref).split(',')[0] : 'Notiz');
     } else if (act === 'vers') {
       const a = +el.closest('.v').dataset.a;
       const link = `${APP_URL}#${SD.nr}:${a}`;     // kurzer Teilen-Link, öffnet #/s/2/255
@@ -1335,6 +1647,14 @@
       await spracheWechsel();
       toast(T('Bedienung auf Deutsch', 'الواجهة الآن بالعربية – الترجمة والتعليقات بالألمانية'));
     } else if (act === 'sprungblatt') sprungBlatt();
+    else if (act === 'legende') legendeBlatt(el.dataset.f || '');
+    else if (act === 'netz') netzBlatt(+el.dataset.a, el.dataset.f || '');
+    else if (act === 'netz-sprung') {
+      if (!SD) return;
+      const von = +(el.dataset.von || 0);
+      const ziel = el.dataset.h || `#/s/${refTeile(el.dataset.z)[0]}/${refTeile(el.dataset.z)[1]}`;
+      wegSprung(ziel, `${SD.nr}:${von}`, von, el.dataset.blatt ? { blatt: 'netz', s: SD.nr, a: von } : null);
+    } else if (act === 'weg-k') wegZurueck(+el.dataset.i);
     else if (act === 'sprung-tipp') { const ein = $('#sprung-ein'); if (ein) { ein.value = el.dataset.q; ein.dispatchEvent(new Event('input')); $('#sprung-form').requestSubmit ? $('#sprung-form').requestSubmit() : $('#sprung-form').dispatchEvent(new Event('submit', { cancelable: true })); } }
     else if (act === 'reiter') reiterZeigen(el.dataset.r);
     else if (act === 'fahne') fahneUmschalten(`${SD.nr}:${el.closest('.v').dataset.a}`);

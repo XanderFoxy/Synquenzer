@@ -651,3 +651,164 @@ details.hizb summary b { font-weight: 700; font-size: 16px; }
 .ar-box { background: var(--bg2); border: 1px solid var(--line); border-inline-start: 4px solid var(--akz); border-radius: var(--r); padding: 4px 16px 6px; margin-top: 12px; }
 .ar-box h3 { font-family: var(--arab) !important; }
 .ar-box li { font-size: 15.5px; line-height: 1.8; }
+
+/* ---------- 1.3: Leit-Arten (Rahmen + Zeichen + Etikett), Legende, Widerspruchs-Netz, Weg-Leiste ---------- */
+:root {
+  --lc-w: var(--k-widerspruch); --lc-s: var(--k-wissenschaft); --lc-p: var(--k-psychologie); --lc-h: var(--k-ueberlieferung);
+  --lc-g: var(--k-gewalt); --lc-e: var(--k-ethik); --lc-l: var(--k-sprache);
+  --nz-w: var(--k-widerspruch); --nz-a: var(--k-abrogation); --nz-g: var(--deu); --nz-t: var(--akz); --nz-b: var(--ink3);
+}
+.l-w { --lf: var(--lc-w); } .l-s { --lf: var(--lc-s); } .l-p { --lf: var(--lc-p); } .l-h { --lf: var(--lc-h); }
+.l-g { --lf: var(--lc-g); } .l-e { --lf: var(--lc-e); } .l-l { --lf: var(--lc-l); }
+/* Etikett: Schrift dunkler gemischt, damit es auch klein gut lesbar bleibt (nicht nur Farbe: Zeichen + Wort) */
+.leit {
+  display: inline-flex; align-items: center; gap: 4px; flex: none; max-width: 100%;
+  font: 700 11.5px/1 var(--sans); letter-spacing: .1px; white-space: nowrap; border-radius: 999px; padding: 3px 8px 3px 6px;
+  color: var(--ink2); color: color-mix(in srgb, var(--lf, var(--ink3)) 62%, var(--ink));
+  background: var(--bg3); background: color-mix(in srgb, var(--lf, var(--ink3)) 13%, transparent);
+}
+.leit svg, .nc-art svg { width: 13px; height: 13px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.leit-zeile { display: block; margin: 0 0 4px; }
+html[data-ui="ar"] .leit { font: 700 12.5px/1.2 var(--arab); letter-spacing: 0; }
+
+/* Surenkachel: Randstreifen + Etikett in der Zeile unter dem Namen */
+.sure-zeile[class*=" l-"] a { border-inline-start: 4px solid var(--lf); padding-inline-start: 10px; }
+.sure-meta .leit { padding: 3px 7px 3px 5px; }
+.sure-meta > span:not(.bar):not(.leit) { white-space: nowrap; }
+/* Suchtreffer, Filter: Randstreifen */
+.eintrag[class*=" l-"] { border-inline-start: 4px solid var(--lf); padding-inline-start: 10px; }
+
+/* Notiz-Chips am Vers: zweizeilig – oben Zeichen + Leit-Art + Punkte, darunter der Titel */
+.nc[class*=" l-"] { border-left-color: var(--lf); }
+.nc-mitte { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.nc-art { display: flex; align-items: center; gap: 5px; font: 800 10.5px/1.1 var(--sans); letter-spacing: .55px; text-transform: uppercase; color: var(--ink3); color: color-mix(in srgb, var(--lf, var(--ink3)) 70%, var(--ink)); }
+.nc-art .dots { margin-inline-start: 2px; }
+.nc-art .dots .d { width: 7px; height: 7px; }
+html[data-ui="ar"] .nc-art { font: 700 12px/1.2 var(--arab); letter-spacing: 0; text-transform: none; }
+.nc .nct { font-size: 14.5px; }
+
+/* Legende-Knopf (klein, antippbar 44 px) */
+.legende-knopf {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 6px; margin: 0; border: 0; background: none;
+  color: var(--akz); font: 650 12.5px/1.25 var(--sans); text-align: start; border-radius: 10px;
+}
+.legende-knopf svg { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.legende-knopf svg .voll { fill: currentColor; stroke: none; }
+.legende-knopf span { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--akz) 35%, transparent); text-underline-offset: 3px; }
+.legende-knopf:active { background: var(--bg3); }
+.ort-filter .legende-knopf { margin-inline-start: auto; }
+html[data-ui="ar"] .legende-knopf { font: 650 13.5px/1.4 var(--arab); }
+.kat-erkl { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; margin-top: -4px; }
+.kat-erkl .legende-knopf { margin-inline-start: -6px; }
+.such-legende { margin: 2px 0 -8px; }
+.leit-band { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 2px; }
+.leit-band small { color: var(--ink3); font-size: 12.5px; }
+.leit-band .legende-knopf { margin-inline-start: auto; min-height: 36px; }
+
+/* Legende-Blatt */
+.legende-blatt section { padding: 6px 0 12px; border-bottom: 1px solid var(--line); }
+.legende-blatt section:last-child { border-bottom: 0; }
+.legende-blatt h4 { margin: 10px 0 6px; font: 700 18px/1.3 var(--serif); }
+.legende-blatt p { margin: 0 0 9px; font-size: 15px; line-height: 1.55; color: var(--ink2); }
+.legende-blatt p b { color: var(--ink); }
+.lg-beispiel { margin: 4px 0 12px; padding: 10px 12px; background: var(--bg); border-radius: 12px; }
+.lg-beispiel .bar { height: 9px; border-radius: 5px; }
+.lg-beispiel small { display: block; margin-top: 6px; color: var(--ink3); font-size: 12.5px; }
+.lg-kat, .lg-leit, .lg-netz { list-style: none; margin: 6px 0 10px; padding: 0; display: grid; gap: 6px; }
+.lg-kat { grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+.lg-kat li { display: flex; flex-direction: column; min-width: 0; }
+.lg-kat a { display: inline-flex; align-items: center; gap: 7px; min-height: 32px; text-decoration: none; color: var(--ink); font-size: 14px; }
+.lg-kat small { color: var(--ink3); font-size: 11.5px; line-height: 1.35; margin: -2px 0 4px 16px; }
+.lg-leit li, .lg-netz li { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; background: var(--bg); border-radius: 12px; }
+.lg-leit .leit { min-width: 118px; margin-top: 1px; }
+.lg-mitte { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.lg-mitte b { font-size: 14px; }
+.lg-mitte small { display: flex; flex-wrap: wrap; gap: 2px 10px; color: var(--ink3); font-size: 12px; }
+.lg-k { display: inline-flex; align-items: center; gap: 5px; }
+.lg-netz small { color: var(--ink2); font-size: 13.5px; line-height: 1.45; }
+.lg-netz .nz-art { min-width: 118px; }
+
+/* Netz-Zeile unter einem Vers */
+.netz-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; margin: 6px 0 -6px; margin-inline-start: -4px; }
+.ohne-notizen .netz-zeile { display: none; }
+.nz-gruppe { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 2px; margin-inline-end: 6px; }
+.nz-art { display: inline-flex; align-items: center; gap: 4px; font: 800 10.5px/1 var(--sans); letter-spacing: .5px; text-transform: uppercase; color: var(--nz, var(--ink3)); padding: 0 4px; }
+.nz-art svg, .nz-z svg, .nz-mehr svg, .nz-c svg, .nz-titel svg, .nz-gegen svg, .nz-knopf svg { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+html[data-ui="ar"] .nz-art { font: 700 12px/1.2 var(--arab); letter-spacing: 0; text-transform: none; }
+.nz-w { --nz: var(--nz-w); } .nz-a { --nz: var(--nz-a); } .nz-g { --nz: var(--nz-g); } .nz-t { --nz: var(--nz-t); } .nz-b { --nz: var(--nz-b); }
+/* Tippfläche 44 px, sichtbar eine kleine Pille */
+.nz-z, .nz-mehr { min-height: 44px; min-width: 44px; padding: 0 1px; border: 0; background: none; display: inline-grid; place-items: center; color: var(--ink); }
+.nz-z > span, .nz-mehr > span {
+  display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 10px; border-radius: 999px; white-space: nowrap;
+  font: 700 13px/1 var(--sans); border: 1px solid var(--line2); background: var(--bg2);
+  border-color: color-mix(in srgb, var(--nz, var(--line2)) 45%, var(--line)); transition: transform .12s;
+}
+.nz-z:active > span, .nz-mehr:active > span { transform: scale(.94); }
+.nz-plus > span { color: var(--ink3); padding: 0 8px; }
+.nz-gg > span { color: var(--nz-g); background: var(--deu-w); border-color: transparent; font-size: 12px; }
+.nz-mehr { margin-inline-start: auto; }
+.nz-mehr > span { color: var(--akz); background: var(--akz-weich); border-color: transparent; font-size: 12.5px; }
+
+/* Netz-Blatt */
+.nz-intro { display: block; margin: 0 0 4px; line-height: 1.5; }
+.nz-intro .legende-knopf { min-height: 36px; padding: 0 2px; }
+.nz-titel { display: flex; align-items: center; gap: 7px; color: var(--nz, var(--ink)); }
+.nz-titel svg { width: 19px; height: 19px; }
+.nz-titel small { font: 700 12px/1 var(--sans); color: var(--ink3); background: var(--bg3); border-radius: 999px; padding: 4px 8px; }
+.nz-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.nz-karte { background: var(--bg); border: 1px solid var(--line); border-inline-start: 4px solid var(--nz, var(--line2)); border-radius: 12px; padding: 8px 12px 10px; }
+.nz-kopf { display: flex; align-items: center; gap: 10px; }
+.nz-kopf small { color: var(--ink3); font-size: 13px; }
+.nz-c { min-height: 44px; gap: 6px; font-weight: 700; color: var(--ink); }
+.nz-c.nz-w, .nz-c.nz-a, .nz-c.nz-g { border-color: color-mix(in srgb, var(--nz) 50%, var(--line2)); }
+.nz-c svg { color: var(--nz); }
+.nz-beleg + .nz-beleg { border-top: 1px dashed var(--line2); margin-top: 8px; padding-top: 8px; }
+.nz-satz { margin: 6px 0 4px; font: 15px/1.55 var(--serif); color: var(--ink); }
+.nz-satz::before { content: "„"; } .nz-satz::after { content: "“"; }
+.nz-quelle { font-size: 13px; color: var(--ink3); line-height: 1.5; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; }
+.nz-quelle .st { font-size: 11px; padding: 2px 7px; }
+.nz-bei { font-weight: 700; color: var(--ink2); }
+.nz-link { border: 0; background: none; padding: 6px 0; margin: 0; color: var(--akz); font: 650 13px/1.35 var(--sans); text-align: start; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--akz) 35%, transparent); text-underline-offset: 3px; min-height: 32px; }
+.nz-gegen { margin: 8px 0 0; padding: 8px 10px; border-radius: 10px; background: var(--deu-w); color: var(--ink2); font-size: 13.5px; line-height: 1.5; }
+.nz-gegen b { display: inline-flex; align-items: center; gap: 5px; color: var(--deu); font-size: 12px; }
+.nz-gkopf b { display: block; font: 650 15px/1.35 var(--serif); }
+.nz-gkopf small { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--ink3); font-size: 12.5px; margin-top: 2px; }
+.nz-gkopf .these-marke { margin: 0; }
+.nz-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.nz-kurz li { display: flex; align-items: center; gap: 10px; padding: 2px 0; border-bottom: 1px dashed var(--line); }
+.nz-kurz li:last-child { border-bottom: 0; }
+.nz-kurz li span { font-size: 13px; color: var(--ink2); line-height: 1.4; min-width: 0; }
+.qv .nz-c { min-height: 44px; }
+.nz-knopf svg { width: 18px; height: 18px; }
+
+/* Weg-Leiste: „← Zurück zu 2:256“, davor frühere Stationen, dahinter Ausblenden */
+.rueck .weg-leiste {
+  pointer-events: auto; display: flex; align-items: center; gap: 0; max-width: calc(100% - 24px); min-height: 48px; padding: 2px 4px;
+  border-radius: 999px; background: var(--ink); color: var(--bg); box-shadow: 0 6px 20px rgba(0,0,0,.25); animation: hoch .25s ease-out;
+}
+.rueck .weg-leiste button {
+  min-height: 44px; border: 0; background: none; color: inherit; box-shadow: none; animation: none; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 6px; font-weight: 700; padding: 0 10px;
+}
+.rueck #rueck-knopf { padding: 0 12px 0 8px; font-size: 14.5px; white-space: nowrap; }
+.rueck .weg-leiste button:active { background: rgba(127, 127, 127, .25); }
+.weg-kruemel { display: inline-flex; align-items: center; min-width: 0; overflow: hidden; opacity: .72; }
+.weg-kruemel button { font-size: 12.5px; padding: 0 6px !important; min-width: 44px; justify-content: center; }
+.weg-kruemel i { font-style: normal; opacity: .7; }
+.weg-mehr { padding: 0 2px 0 8px; }
+.rueck .weg-zu { width: 44px; padding: 0 !important; justify-content: center; opacity: .75; border-inline-start: 1px solid rgba(127, 127, 127, .35) !important; border-radius: 0 999px 999px 0 !important; }
+.rueck .weg-zu svg { width: 16px; height: 16px; }
+.rueck[dir="rtl"] .weg-zu { border-radius: 999px 0 0 999px !important; }
+.rueck[dir="rtl"] .weg-kruemel i { transform: scaleX(-1); display: inline-block; }
+.rueck[dir="rtl"] .weg-zu svg { transform: none; }
+/* Wisch-Anzeige am Rand (nur transform/opacity) */
+.wisch-pfeil {
+  position: fixed; z-index: 36; top: 50%; left: 0; width: 48px; height: 48px; margin-top: -24px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--ink); color: var(--bg); opacity: 0; pointer-events: none;
+  transform: translateX(-56px); box-shadow: 0 6px 20px rgba(0,0,0,.25);
+}
+.wisch-pfeil svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.wisch-pfeil.bereit { background: var(--akz); color: #fff; }
+html[data-ui="ar"] .wisch-pfeil { left: auto; right: 0; }
+html[data-ui="ar"] .wisch-pfeil svg { transform: scaleX(-1); }
+@media (max-width: 380px) { .weg-kruemel { display: none !important; } }

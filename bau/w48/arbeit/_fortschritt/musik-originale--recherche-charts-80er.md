@@ -26,3 +26,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - ACHTUNG Cover: bei manchen Liedern ist der de-Artikel der des Originals (You Can't Hurry Love, Venus, Caravan of Love, The Twist, Always on My Mind, Looking for Freedom, In the Army Now, Only You, Whenever You Need Somebody, Girl You Know It's True, Wonderful World) -> Infobox-Daten dort = Original, nicht Hit-Fassung. Manuell setzen.
 - en_titel.txt (358 Titel/Ratetitel) -> en_art.json (läuft, langsam wegen 429)
 - Plan: tabelle.json (baue_tabelle.py) -> kompakt ausgeben -> je ~40 Lieder Datensätze von Hand in texte_A.py, texte_B.py ... (erst, album, hintergrund, sicherheit)
+- texte_A.txt fertig (1-56)

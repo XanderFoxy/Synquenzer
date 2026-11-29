@@ -36,7 +36,7 @@ for L in lieder:
         L["video"] = {"url": yt(L["titel"].split(" (")[0]), "art": "suche",
                       "hinweis": "YouTube-Suche – für Volks-/Kirchenlieder gibt es kein offizielles Originalvideo."}
     else:
-        L["video"] = {"url": yt(f'{L["interpret"]} {L["titel"]} official'), "art": "suche",
+        L["video"] = {"url": yt(f'{L["interpret"].split(" (")[0].split(" / ")[0]} {L["titel"].split(" (")[0]} official'), "art": "suche",
                       "hinweis": "YouTube-Suche. Offizielle Videos laufen meist über den Kanal des Künstlers oder Labels (Häkchen/„Official“). Direkte Video-Links waren von hier aus nicht prüfbar."}
     L.setdefault("ungeprueft", [])
     # Prüfungen

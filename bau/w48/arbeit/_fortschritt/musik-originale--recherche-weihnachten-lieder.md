@@ -23,3 +23,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Nächster: teil_b.py (1960er–heute), teil_c.py (deutsch + Carols), bau.py
 - BAUSTEIN FERTIG: teil_b.py (29 Pop/Klassiker 1960–2021)
 - BAUSTEIN FERTIG: teil_c.py (20 deutsche + 6 Carols). Nächster: bau.py
+- FERTIG: bau.py -> arbeit/musik/daten/weihnachten.json (80 Lieder, 79 geprüft = 98,8 %, 51 ganz ohne offene Einzelpunkte; JSON mit python3 geprüft, alle Quellen-URLs existieren)
+- Nur noch: Bericht an Hauptsitzung

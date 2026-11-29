@@ -71,8 +71,8 @@ class Bereich:
         self.d['bloecke'].append(b)
         return b
 
-    def text(self, text, titel=None, ton=None, q=None):
-        return self.block('text', titel=titel, text=text, ton=ton, q=self.s.q(q))
+    def text(self, text, titel=None, ton=None, q=None, **kw):
+        return self.block('text', titel=titel, text=text, ton=ton, q=self.s.q(q), **kw)
 
     def karte(self, titel, text=None, **kw):
         c = {'id': self.nid(), 'titel': titel}
