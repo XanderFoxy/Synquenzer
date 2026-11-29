@@ -1,0 +1,672 @@
+/* Fanseiten-Kern 1.0 – eine Datei für alle Fanseiten. Inhalt kommt aus <script id="start"> und daten/<bereich>.json. */
+(function () {
+  'use strict';
+  var START = JSON.parse(document.getElementById('start').textContent);
+  var ID = START.id;
+  var main = document.getElementById('ansicht');
+  var kopfTitel = document.getElementById('kopf-titel');
+  var zurueck = document.getElementById('zurueck');
+
+  var SYM = {
+    ausweis: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.2c.8-1.5 1.9-2.2 3.2-2.2s2.4.7 3.2 2.2M14.5 10h4M14.5 13.5h3"/>',
+    uhr: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+    stift: '<path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/>',
+    hand: '<path d="M7 21v-6.5C5.4 13.3 5 11.4 5 9.5a7 7 0 0 1 14 0c0 1.9-.4 3.8-2 5V21"/><circle cx="9.5" cy="9" r="1.1"/><circle cx="14.5" cy="9" r="1.1"/><path d="M10 13.2h4"/>',
+    figuren: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.6 14.2c3 .2 5.4 2.6 5.4 5.8"/>',
+    heft: '<path d="M4 4h16v12H9.5L4 20z"/><path d="M8 8h8M8 11.5h5"/>',
+    tv: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 3l4 4 4-4"/>',
+    film: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/>',
+    spiel: '<path d="M6.5 8h11a4.5 4.5 0 0 1 4.5 4.5v.3a3.7 3.7 0 0 1-6.6 2.3L14 13.5h-4l-1.4 1.6A3.7 3.7 0 0 1 2 12.8v-.3A4.5 4.5 0 0 1 6.5 8z"/><path d="M7 10.3v3.4M5.3 12h3.4"/><circle cx="16" cy="11" r=".9"/><circle cx="18" cy="13" r=".9"/>',
+    buch: '<path d="M3.5 5h6a2.5 2.5 0 0 1 2.5 2.5V20a2 2 0 0 0-2-2H3.5z"/><path d="M20.5 5h-6A2.5 2.5 0 0 0 12 7.5V20a2 2 0 0 1 2-2h6.5z"/>',
+    lupe: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',
+    stern: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+    siegel: '<circle cx="12" cy="9.5" r="6"/><path d="M9.4 9.6l1.8 1.8 3.4-3.6M8.6 14.6L7 21l5-2.5 5 2.5-1.6-6.4"/>',
+    rakete: '<path d="M12 2.5c3 2.5 4.5 6 4.5 9.8L15 16H9l-1.5-3.7C7.5 8.5 9 5 12 2.5z"/><circle cx="12" cy="9" r="1.7"/><path d="M9 16l-3 3 .8-4.2M15 16l3 3-.8-4.2M10.6 19.4L12 22l1.4-2.6"/>',
+    kette: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/>',
+    flagge: '<path d="M5 21V4"/><path d="M5 4h12.5l-2.2 4 2.2 4H5"/>',
+    play: '<circle cx="12" cy="12" r="9"/><path d="M10 8.3v7.4l6-3.7z"/>',
+    haus: '<path d="M3 11l9-7 9 7"/><path d="M5 9.8V20h14V9.8"/><path d="M10 20v-5h4v5"/>',
+    zurueck: '<path d="M15 5l-7 7 7 7"/>',
+    weiter: '<path d="M9 5l7 7-7 7"/>',
+    runter: '<path d="M6 9l6 6 6-6"/>',
+    extern: '<path d="M14 4h6v6M20 4l-8.5 8.5"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+    mischen: '<path d="M3 17h3.5c3.5 0 5.5-10 9-10H21"/><path d="M3 7h3.5c1.5 0 2.6 1.6 3.6 3.6M13.9 13.4c1 2 2 3.6 3.6 3.6H21"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
+    birne: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+    haken: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+    frage: '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17.2v.1"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.1"/>',
+    foto: '<rect x="3" y="6.5" width="18" height="13.5" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6.5l1.5-2.2h4l1.5 2.2"/>',
+    blitz: '<path d="M13 2.5L4.5 14H11l-1 7.5L18.5 10H12z"/>',
+    maske: '<path d="M4 5c3 1 7 1 10 0v6a5 5 0 0 1-10 0z"/><path d="M7.4 9h.1M10.5 9h.1M7.5 12.4c.8.8 2.2.8 3 0"/><path d="M14 8.6c2 .6 4 .6 6-.3V14a5 5 0 0 1-7.6 4.3"/>',
+    lachen: '<circle cx="12" cy="12" r="9"/><path d="M7.8 13.5c.9 2.2 2.4 3.3 4.2 3.3s3.3-1.1 4.2-3.3z"/><path d="M8.6 9.4h.1M15.3 9.4h.1"/>',
+    pinsel: '<path d="M18.6 3.4l2 2-9 9-2-2z"/><path d="M9.5 12.5C7.4 12.5 6 14 6 16c0 1.3-.7 2.3-2 3 3 1 7 .5 7.5-3.5"/>',
+    geschenk: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12"/><path d="M12 8C11 5 7 4 7 6.5S10 8 12 8zM12 8c1-3 5-4 5-1.5S14 8 12 8z"/>',
+    disc: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M16.8 7.2a6.5 6.5 0 0 1 1.6 2.6"/>',
+    puzzle: '<path d="M5 8h3.2a2 2 0 1 1 3.6 0H15v3.2a2 2 0 1 1 0 3.6V18h-3.2a2 2 0 1 0-3.6 0H5v-3.2a2 2 0 1 0 0-3.6z"/>',
+    x: '<path d="M6 6l12 12M18 6L6 18"/>',
+    warnung: '<path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.1"/>'
+  };
+  function sym(n, cls) { return '<svg class="sym' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (SYM[n] || SYM.stern) + '</svg>'; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function $(s, e) { return (e || document).querySelector(s); }
+  function $$(s, e) { return Array.prototype.slice.call((e || document).querySelectorAll(s)); }
+
+  // Speicher nur für Bequemlichkeit (gemerkte Einträge): darf fehlen.
+  function lies(k, d) { try { var v = localStorage.getItem('fs-' + ID + '-' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  function schreib(k, v) { try { localStorage.setItem('fs-' + ID + '-' + k, JSON.stringify(v)); } catch (e) { /* privat */ } }
+
+  // Daten erst laden, wenn gebraucht
+  var cache = {};
+  function lade(bid) {
+    if (!cache[bid]) {
+      cache[bid] = fetch('daten/' + bid + '.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+      cache[bid].catch(function () { delete cache[bid]; });
+    }
+    return cache[bid];
+  }
+  function bereichMeta(id) { for (var i = 0; i < START.bereiche.length; i++) if (START.bereiche[i].id === id) return START.bereiche[i]; return null; }
+
+  // Suchnormalisierung (mit Rückzuordnung für Hervorhebung)
+  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss'); }
+  function normMap(s) {
+    var out = '', map = [];
+    for (var i = 0; i < s.length; i++) {
+      var n = norm(s[i]);
+      for (var j = 0; j < n.length; j++) { out += n[j]; map.push(i); }
+    }
+    return { s: out, map: map };
+  }
+  function hervor(text, woerter, max) {
+    var t = String(text || '');
+    var nm = normMap(t), ranges = [];
+    woerter.forEach(function (w) {
+      if (!w) return;
+      var p = 0, k;
+      while ((k = nm.s.indexOf(w, p)) !== -1) { ranges.push([nm.map[k], nm.map[k + w.length - 1] + 1]); p = k + w.length; }
+    });
+    var von = 0, bis = t.length;
+    if (max && t.length > max) {
+      var erst = ranges.length ? Math.min.apply(null, ranges.map(function (r) { return r[0]; })) : 0;
+      von = Math.max(0, erst - Math.round(max * 0.3));
+      if (von > 0) { var sp = t.indexOf(' ', von); if (sp > 0 && sp < erst) von = sp + 1; }
+      bis = Math.min(t.length, von + max);
+    }
+    ranges.sort(function (a, b) { return a[0] - b[0]; });
+    var html = von > 0 ? '… ' : '', pos = von;
+    ranges.forEach(function (r) {
+      if (r[1] <= pos || r[0] >= bis) return;
+      var a = Math.max(r[0], pos), b = Math.min(r[1], bis);
+      html += esc(t.slice(pos, a)) + '<mark>' + esc(t.slice(a, b)) + '</mark>';
+      pos = b;
+    });
+    html += esc(t.slice(pos, bis)) + (bis < t.length ? ' …' : '');
+    return html;
+  }
+
+  // ---------- Bausteine ----------
+  var ctx = { q: {}, bilder: {}, b: '' };
+  var TON_SYM = { gruen: 'haken', rot: 'x', gelb: 'warnung', grau: 'frage', akzent: 'stern' };
+
+  function quellenHtml(q) {
+    if (!q || !q.length) return '';
+    var li = q.map(function (i) {
+      var x = ctx.q[i]; if (!x) return '';
+      return '<li><a href="' + esc(x.u) + '" target="_blank" rel="noopener noreferrer">' + esc(x.t) + '</a></li>';
+    }).join('');
+    return '<details class="quellen"><summary>' + sym('kette') + q.length + (q.length === 1 ? ' Quelle' : ' Quellen') + '</summary><ul>' + li + '</ul></details>';
+  }
+  function bildHtml(id) {
+    var b = ctx.bilder[id]; if (!b) return '';
+    var lz = b.lizenz_url ? '<a href="' + esc(b.lizenz_url) + '" target="_blank" rel="noopener noreferrer">' + esc(b.lizenz) + '</a>' : esc(b.lizenz);
+    return '<figure class="bild"><img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') +
+      (b.w ? ' width="' + b.w + '" height="' + b.h + '"' : '') + ' alt="' + esc(b.titel) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+      '<div class="ersatz">' + sym('foto') + '</div>' +
+      '<figcaption>' + esc(b.titel) + ' · Foto: ' + esc(b.urheber) + ' · ' + lz + ' · <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>';
+  }
+  function bilderHtml(ids) {
+    if (!ids || !ids.length) return '';
+    if (ids.length === 1) return bildHtml(ids[0]);
+    return '<div class="bild mehrbild">' + ids.slice(0, 2).map(bildHtml).join('') + '</div>';
+  }
+  function plakette(p, extra) {
+    if (!p) return '';
+    return '<span class="chip ton-' + esc(p.ton || 'grau') + (extra ? ' ' + extra : '') + '">' + sym(TON_SYM[p.ton] || 'info') + esc(p.t) + '</span>';
+  }
+  function merkKnopf(id, titel) {
+    var an = istGemerkt(id);
+    return '<button class="knopf-rund merk" data-act="merk" data-id="' + esc(id) + '" data-t="' + esc(titel) + '" aria-pressed="' + an + '" aria-label="Merken">' + sym('stern') + '</button>';
+  }
+  function karteHtml(c, opt) {
+    opt = opt || {};
+    var titel = c.titel || '';
+    var merkT = titel || (c.jahr ? c.jahr + ': ' : '') + String(c.text || '').slice(0, 60);
+    var lang = (c.text || '').length > (opt.zl ? 330 : 260);
+    var f = !opt.filter ? '' : c.f || (opt.filter === 'plakette' && c.plakette ? c.plakette.t : opt.filter === 'chips' && c.chips && c.chips[0] ? c.chips[0].t : '');
+    var h = '<article class="karte" id="a-' + esc(c.id) + '"' + (f ? ' data-f="' + esc(f) + '"' : '') + '>';
+    h += bilderHtml(c.bilder);
+    h += '<div class="karte-kopf"><div>' + (c.jahr ? '<span class="zl-jahr">' + esc(c.jahr) + '</span>' : '') +
+      (titel ? '<h3>' + esc(titel) + '</h3>' : '') + (c.unter ? '<p class="unter">' + esc(c.unter) + '</p>' : '') + '</div>' + merkKnopf(c.id, merkT) + '</div>';
+    var chips = (c.plakette ? plakette(c.plakette) : '') + (c.chips || []).map(function (x) { return x.ton ? plakette(x) : '<span class="chip">' + esc(x.t) + '</span>'; }).join('');
+    if (c.status) chips += '<span class="chip">' + esc(c.status) + '</span>';
+    if (chips) h += '<div class="chips">' + chips + '</div>';
+    if (c.text) h += '<p class="text' + (lang ? ' klemm' : '') + '">' + esc(c.text) + '</p>';
+    if (c.mehr) h += '<div class="mehr"><p>' + esc(c.mehr) + '</p></div>';
+    if (lang || c.mehr) h += '<button class="mehr-knopf" data-act="auf">' + (c.mehr && !lang ? 'Mehr' : 'Weiterlesen') + sym('runter') + '</button>';
+    if (c.einordnung) h += '<p class="einordnung ton-' + esc(c.einordnung.ton) + '">' + sym(c.einordnung.ton === 'gruen' ? 'haken' : 'frage') + esc(c.einordnung.t) + '</p>';
+    if (c.links) h += linksHtml(c.links);
+    h += quellenHtml(c.q);
+    return h + '</article>';
+  }
+  function linksHtml(links) {
+    return '<div class="links">' + links.map(function (l) {
+      var intern = /^\.\.\//.test(l.u);
+      return '<a href="' + esc(l.u) + '"' + (intern ? '' : ' target="_blank" rel="noopener noreferrer"') + '>' + sym(intern ? 'weiter' : 'extern') + '<span>' + esc(l.t) + '</span></a>';
+    }).join('') + '</div>';
+  }
+  function titelHtml(b, ikon) { return b.titel ? '<h3 class="block-titel">' + (ikon ? sym(ikon) : '') + esc(b.titel) + '</h3>' : ''; }
+
+  function blockHtml(b) {
+    var h = '';
+    switch (b.typ) {
+      case 'text': {
+        var ton = b.ton || 'normal';
+        h = '<div class="text-block ton-' + ton + '" id="a-' + b.id + '">';
+        if (ton === 'unsicher') h += '<span class="etikett">' + sym('warnung') + 'Noch unsicher</span>';
+        if (b.titel) h += '<h3>' + (ton === 'frage' ? sym('birne') : '') + esc(b.titel) + '</h3>';
+        h += bilderHtml(b.bilder) + '<p>' + esc(b.text) + '</p>';
+        if (b.plakette) h += '<div class="chips">' + plakette(b.plakette) + '</div>';
+        return '<section class="block">' + h + quellenHtml(b.q) + '</div></section>';
+      }
+      case 'fakten': {
+        var zeilen = b.zeilen.map(function (z) {
+          var v = z.chips ? '<div class="chips">' + z.chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join('') + '</div>'
+            : z.liste ? '<ul>' + z.liste.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : esc(z.v);
+          return '<div class="zeile"><dt>' + esc(z.k) + '</dt><dd>' + v + '</dd></div>';
+        }).join('');
+        if (b.stil === 'mag') {
+          return '<section class="block" id="a-' + b.id + '"><div class="mag-hasst">' + b.zeilen.map(function (z, i) {
+            return '<div><b>' + sym(i ? 'x' : 'haken') + esc(z.k) + '</b><div class="chips">' + (z.chips || []).map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join('') + '</div></div>';
+          }).join('') + '</div></section>';
+        }
+        if (b.stil === 'ausweis') {
+          return '<section class="block" id="a-' + b.id + '"><div class="fakten ausweis"><div class="ausweis-kopf">' + sym('ausweis') +
+            '<div><small>Steckbrief</small><b>' + esc(START.titel) + '</b></div></div>' + (b.bilder ? '<div style="padding:12px 14px 0">' + bilderHtml(b.bilder) + '</div>' : '') +
+            '<dl>' + zeilen + '</dl><div style="padding:0 14px 8px">' + quellenHtml(b.q) + '</div></div></section>';
+        }
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="fakten">' + bilderHtml(b.bilder) + '<dl>' + zeilen + '</dl>' + quellenHtml(b.q) + '</div></section>';
+      }
+      case 'karten': {
+        h = '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + (b.intro ? '<p class="unter" style="margin:-4px 0 10px">' + esc(b.intro) + '</p>' : '');
+        if (b.filter) h += filterHtml(b);
+        return h + '<div class="raster">' + b.karten.map(function (c) { return karteHtml(c, { filter: b.filter }); }).join('') + '</div></section>';
+      }
+      case 'zeitleiste': {
+        var dek = [], gesehen = {};
+        b.karten.forEach(function (c, i) {
+          var m = /(\d{4})/.exec(c.jahr || ''); if (!m) return;
+          var d = Math.floor(+m[1] / 10) * 10;
+          if (!gesehen[d]) { gesehen[d] = 1; dek.push([d, i]); }
+        });
+        h = '<section class="block zl" id="a-' + b.id + '">' + titelHtml(b);
+        if (dek.length > 2) h += '<div class="zl-dekaden" role="group" aria-label="Jahrzehnt wählen">' + dek.map(function (d, i) {
+          return '<button data-act="dekade" data-i="' + d[1] + '"' + (i ? '' : ' class="an"') + '>' + (d[0] < 2000 ? String(d[0]).slice(2) : d[0]) + 'er</button>';
+        }).join('') + '</div>';
+        h += '<div class="zl-wrap"><div class="zl-spur" tabindex="0" aria-label="Zeitleiste, seitlich wischen">' +
+          b.karten.map(function (c) { return karteHtml(c, { zl: true }); }).join('') + '</div></div>';
+        h += '<div class="zl-pfeile"><span>' + b.karten.length + ' Stationen · seitlich wischen</span>' +
+          '<button class="knopf-rund" data-act="zl" data-r="-1" aria-label="Zurück">' + sym('zurueck') + '</button>' +
+          '<button class="knopf-rund" data-act="zl" data-r="1" aria-label="Weiter">' + sym('weiter') + '</button></div>';
+        return h + '</section>';
+      }
+      case 'schritte':
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="schritte">' + bilderHtml(b.bilder) + '<ol>' + b.schritte.map(function (s) {
+          return '<li><b>' + esc(s.titel) + '</b><p>' + esc(s.text) + '</p></li>';
+        }).join('') + '</ol></div></section>';
+      case 'punkte': {
+        var rang = b.stil === 'rang';
+        var ikon = b.stil === 'haken' ? 'haken' : b.ton === 'unsicher' ? 'frage' : 'weiter';
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="punkte-block' + (rang ? ' rang' : '') + (b.ton ? ' ton-' + b.ton : '') + '">' +
+          bilderHtml(b.bilder) + (b.intro ? '<p>' + esc(b.intro) + '</p>' : '') + '<ul>' + b.punkte.map(function (p, i) {
+            return '<li>' + (rang ? '<b>' + (i + 1) + '</b>' : sym(ikon)) + esc(p) + '</li>';
+          }).join('') + '</ul>' + quellenHtml(b.q) + '</div></section>';
+      }
+      case 'links':
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="links-block"><ul>' + b.links.map(function (l) {
+          return '<li><a href="' + esc(l.u) + '" target="_blank" rel="noopener noreferrer">' + sym('extern') + '<span>' + esc(l.t) + '</span></a></li>';
+        }).join('') + '</ul></div></section>';
+      case 'balken': {
+        var max = Math.max.apply(null, b.zeilen.map(function (z) { return z.zahl || 0; })) || 1;
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="balken">' + b.zeilen.map(function (z) {
+          return '<div class="zeile"><span class="jahr">' + esc(z.k) + '</span><div class="spur"><div class="balken-f" style="--w:' + Math.max(0.03, (z.zahl || 0) / max).toFixed(3) + '"></div><div class="wert">' + esc(z.v) + '</div></div></div>';
+        }).join('') + quellenHtml(b.q) + '</div></section>';
+      }
+      case 'tabelle':
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="tabelle-block"><table><thead><tr>' + b.kopf.map(function (k) { return '<th>' + esc(k) + '</th>'; }).join('') +
+          '</tr></thead><tbody>' + b.zeilen.map(function (z) { return '<tr>' + z.map(function (x) { return '<td>' + esc(x) + '</td>'; }).join('') + '</tr>'; }).join('') +
+          '</tbody></table>' + quellenHtml(b.q) + '</div></section>';
+      case 'bilder':
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + '<div class="bild-galerie">' + b.bilder.map(bildHtml).join('') + '</div></section>';
+      case 'quellen':
+        return quellenBlockHtml(b);
+      case 'serien':
+        return serienHtml(b);
+    }
+    return '';
+  }
+
+  function filterHtml(b) {
+    var zahl = {}, reihe = [];
+    b.karten.forEach(function (c) {
+      var f = c.f || (b.filter === 'plakette' ? (c.plakette && c.plakette.t) : (c.chips && c.chips[0] && c.chips[0].t));
+      if (!f) return;
+      if (!zahl[f]) { zahl[f] = 0; reihe.push(f); }
+      zahl[f]++;
+    });
+    if (reihe.length < 2) return '';
+    return '<div class="filter" role="group" aria-label="Filtern" data-block="' + b.id + '"><button data-act="filter" data-f="" aria-pressed="true">Alle <i>' + b.karten.length + '</i></button>' +
+      reihe.map(function (f) { return '<button data-act="filter" data-f="' + esc(f) + '" aria-pressed="false">' + esc(f) + ' <i>' + zahl[f] + '</i></button>'; }).join('') + '</div>';
+  }
+
+  function quellenBlockHtml(b) {
+    var alle = Object.keys(ctx.q).map(function (k) { return ctx.q[k]; });
+    var gruppen = {}, ordnung = [];
+    alle.forEach(function (x) { var g = x.art || 'Weitere Quellen'; if (!gruppen[g]) { gruppen[g] = []; ordnung.push(g); } gruppen[g].push(x); });
+    ordnung.sort(function (a, c) { return gruppen[c].length - gruppen[a].length; });
+    var h = '<section class="block" id="a-' + b.id + '">' + titelHtml(b) +
+      '<div class="eingabe-wrap">' + sym('lupe') + '<input class="eingabe" type="search" data-act="qfilter" placeholder="' + alle.length + ' Quellen durchsuchen" aria-label="Quellen durchsuchen"></div>';
+    ordnung.forEach(function (g) {
+      h += '<div class="links-block" style="margin-bottom:12px" data-gruppe><h3 class="block-titel" style="font-size:16px">' + esc(g) + ' <span class="unter" style="display:inline">(' + gruppen[g].length + ')</span></h3><ul class="quellen-liste">' +
+        gruppen[g].map(function (x) {
+          var host = ''; try { host = new URL(x.u).hostname.replace(/^www\./, ''); } catch (e) { /* */ }
+          return '<li data-s="' + esc(norm(x.t + ' ' + x.u)) + '"><a href="' + esc(x.u) + '" target="_blank" rel="noopener noreferrer"><b>' + esc(x.t) + '</b><small>' + esc(host) + '</small></a></li>';
+        }).join('') + '</ul></div>';
+    });
+    return h + '</section>';
+  }
+
+  // ---------- 80er: Serien mit Filtern ----------
+  var VERF = [['', 'Alle'], ['stream', 'Im Stream'], ['gratis', 'Gratis'], ['kauf', 'Zu kaufen'], ['nurkauf', 'Nur zu kaufen'], ['teilweise', 'Nur teilweise'], ['nicht', 'Nicht erhältlich']];
+  var HERK = [['', 'Überall her'], ['de', 'Aus Deutschland'], ['int', 'International']];
+  var PL_SYM = { gratis: 'geschenk', abo: 'tv', kauf: 'disc', keins: 'x', unklar: 'frage' };
+  function serienHtml(b) {
+    var S = b.serien, gf = START.genrefarben || {};
+    function zahl(fn) { var n = 0; S.forEach(function (s) { if (fn(s)) n++; }); return n; }
+    var h = '<section class="block" id="a-' + b.id + '"><div class="stand-hinweis">' + sym('info') + '<div><b>Stand ' + esc(b.stand) + '.</b> ' + esc(b.hinweis) + '</div></div>';
+    h += '<div class="eingabe-wrap">' + sym('lupe') + '<input class="eingabe" type="search" data-act="sfilter" placeholder="Serie oder Sender suchen" aria-label="Serien durchsuchen"></div>';
+    h += '<div class="filter-titel">Verfügbarkeit</div><div class="filter" data-gruppe="v">' + VERF.map(function (v) {
+      var n = v[0] ? zahl(function (s) { return s.f.indexOf(v[0]) >= 0; }) : S.length;
+      return '<button data-act="sf" data-k="v" data-w="' + v[0] + '" aria-pressed="false">' + (v[0] ? sym(v[0] === 'gratis' ? 'geschenk' : v[0] === 'stream' ? 'tv' : v[0] === 'nicht' ? 'x' : v[0] === 'teilweise' ? 'puzzle' : 'disc') : '') + esc(v[1]) + ' <i>' + n + '</i></button>';
+    }).join('') + '</div>';
+    h += '<div class="filter-titel">Genre</div><div class="filter" data-gruppe="g"><button data-act="sf" data-k="g" data-w="" aria-pressed="false">Alle <i>' + S.length + '</i></button>' +
+      b.genres.map(function (g) { return '<button data-act="sf" data-k="g" data-w="' + esc(g) + '" aria-pressed="false">' + esc(g) + ' <i>' + zahl(function (s) { return s.genre === g; }) + '</i></button>'; }).join('') + '</div>';
+    h += '<div class="filter-titel">Herkunft</div><div class="filter" data-gruppe="h">' + HERK.map(function (v) {
+      return '<button data-act="sf" data-k="h" data-w="' + v[0] + '" aria-pressed="false">' + esc(v[1]) + ' <i>' + (v[0] ? zahl(function (s) { return s.herkunft === v[0]; }) : S.length) + '</i></button>';
+    }).join('') + '</div>';
+    h += '<p class="treffer-zahl" id="s-zahl" aria-live="polite"></p><div class="leer" id="s-leer" hidden></div><div class="serien-raster">';
+    S.forEach(function (s) {
+      var farbe = gf[s.genre] || ['var(--akzent)', 'var(--akzent-text)'];
+      var c = '<article class="karte serie" id="a-' + esc(s.id) + '" data-g="' + esc(s.genre) + '" data-h="' + s.herkunft + '" data-f="' + s.f.join(' ') + '" data-s="' +
+        esc(norm([s.titel, s.original, s.genre, s.land, s.de].concat(s.stream.map(function (x) { return x.d; })).join(' '))) + '" style="--g-bg:' + farbe[0] + ';--g-fg:' + farbe[1] + '">';
+      c += '<div class="band">' + sym((START.genresymbole || {})[s.genre] || 'play') + esc(s.genre) + '<span>' + esc(s.jahre) + '</span></div>';
+      c += '<div class="karte-kopf"><div><h3>' + esc(s.titel) + '</h3><p class="unter">' + esc(s.land) + (s.original ? ' · Original: ' + esc(s.original) : '') + '</p></div>' + merkKnopf(s.id, s.titel) + '</div>';
+      c += '<p class="text">' + esc(s.text) + '</p>';
+      c += '<div class="p-zeile"><small>Streamen</small>' + s.stream.map(function (x) {
+        return '<span class="pl pl-' + x.art + (x.unsicher ? ' pl-unsicher' : '') + '">' + sym(PL_SYM[x.art] || 'tv') + esc(x.d) + '</span>';
+      }).join('') + '</div>';
+      c += '<div class="p-zeile"><small>Kaufen</small>' + (s.kaufen.length ? s.kaufen.map(function (k) { return '<span class="pl pl-kauf">' + sym('disc') + esc(k.art) + '</span>'; }).join('') : '<span class="pl pl-keins">nichts gefunden</span>') +
+        (s.f.indexOf('teilweise') >= 0 ? '<span class="pl pl-teil">' + sym('puzzle') + 'nur teilweise</span>' : '') + '</div>';
+      c += '<div class="mehr"><dl><dt>Warum Kult</dt><dd>' + esc(s.kult) + '</dd>' + (s.de ? '<dt>Im deutschen Fernsehen</dt><dd>' + esc(s.de) + '</dd>' : '') +
+        '<dt>Streaming – wie sicher?</dt><dd><ul>' + s.stream.map(function (x) { return '<li><b>' + esc(x.d) + ':</b> ' + esc(x.stand) + '</li>'; }).join('') + '</ul></dd>' +
+        (s.kaufen.length ? '<dt>Kaufen</dt><dd><ul>' + s.kaufen.map(function (k) { return '<li><b>' + esc(k.art) + ':</b> ' + esc(k.hinweis) + '</li>'; }).join('') + '</ul></dd>' : '') +
+        '<dt>Wie vollständig?</dt><dd>' + esc(s.status) + (s.status_warum ? ' – ' + esc(s.status_warum) : '') + '</dd></dl></div>';
+      c += '<button class="mehr-knopf" data-act="auf">Details' + sym('runter') + '</button>';
+      var links = [];
+      if (s.pruefen) links.push({ t: 'Verfügbarkeit prüfen', u: s.pruefen });
+      if (s.fanseite) links.push({ t: 'Zur Fanseite', u: s.fanseite });
+      if (links.length) c += linksHtml(links);
+      c += quellenHtml(s.q) + '</article>';
+      h += c;
+    });
+    return h + '</div></section>';
+  }
+  var sf = { v: '', g: '', h: '', s: '' };
+  function serienFiltern(hashAktualisieren) {
+    var n = 0, w = norm(sf.s).split(/\s+/).filter(Boolean);
+    $$('.serie').forEach(function (el) {
+      var ok = (!sf.v || el.dataset.f.split(' ').indexOf(sf.v) >= 0) && (!sf.g || el.dataset.g === sf.g) && (!sf.h || el.dataset.h === sf.h) &&
+        w.every(function (x) { return el.dataset.s.indexOf(x) >= 0; });
+      el.hidden = !ok; if (ok) n++;
+    });
+    $$('.filter[data-gruppe] button').forEach(function (bt) { bt.setAttribute('aria-pressed', String(sf[bt.dataset.k] === bt.dataset.w)); });
+    var z = $('#s-zahl'); if (z) z.textContent = n + (n === 1 ? ' Serie' : ' Serien');
+    var leer = $('#s-leer');
+    if (leer) {
+      leer.hidden = n > 0;
+      leer.innerHTML = sym(sf.v === 'nicht' ? 'haken' : 'lupe') + (sf.v === 'nicht' && !sf.s
+        ? 'Gute Nachricht: Stand ' + esc(START.stand) + ' ist keine dieser Serien ganz verschwunden. Von jeder gibt es mindestens einen Teil zu kaufen oder im Stream.'
+        : 'Keine Serie passt zu dieser Auswahl.') + '<br><button class="knopf" style="margin-top:12px" data-act="sreset">Filter zurücksetzen</button>';
+    }
+    if (hashAktualisieren) {
+      var p = []; ['v', 'g', 'h'].forEach(function (k) { if (sf[k]) p.push(k + '=' + encodeURIComponent(sf[k])); });
+      try { history.replaceState(null, '', '#/b/' + ctx.b + (p.length ? '?' + p.join('&') : '')); } catch (e) { /* */ }
+    }
+  }
+
+  // ---------- Ansichten ----------
+  var token = 0;
+  function setKopf(titel, zurueckSichtbar) {
+    kopfTitel.textContent = titel;
+    zurueck.hidden = !zurueckSichtbar;
+    document.title = titel === START.titel ? START.titel + ' – ' + START.untertitel : titel + ' · ' + START.titel;
+  }
+  function setNav(art) { $$('.leiste a').forEach(function (a) { if (a.dataset.nav === art) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); }
+  function neu(html) { main.innerHTML = html; main.classList.remove('ansicht-neu'); void main.offsetWidth; main.classList.add('ansicht-neu'); }
+
+  function kachelHtml(k, i) {
+    var f = START.kachelfarben[i % START.kachelfarben.length];
+    return '<a class="kachel" href="#/b/' + esc(k.ziel) + '" style="--k-bg:' + f[0] + ';--k-fg:' + f[1] + '">' + sym(k.symbol) +
+      (k.anzahl ? '<span class="anz">' + k.anzahl + '</span>' : '') + '<span><b>' + esc(k.titel) + '</b><small>' + esc(k.kurz) + '</small></span></a>';
+  }
+  var wkLetzt = -1;
+  function wkHtml() {
+    var w = START.wusstest; if (!w || !w.length) return '';
+    var i; do { i = Math.floor(Math.random() * w.length); } while (w.length > 1 && i === wkLetzt);
+    wkLetzt = i;
+    var z = w[i].ziel.split('/');
+    return '<div class="wk-kopf">' + sym('birne') + 'Wusstest du?</div><p class="wk-text">' + esc(w[i].text) + '</p><div class="wk-knoepfe">' +
+      '<a class="knopf voll" href="#/b/' + esc(z[0]) + '/' + esc(z[1]) + '">Mehr dazu' + sym('weiter') + '</a>' +
+      '<button class="knopf" data-act="wk">' + sym('mischen') + 'Noch eins</button></div>';
+  }
+  function zeigeStart() {
+    setKopf(START.titel, false); setNav('start');
+    var hero = document.getElementById('hero');
+    var gs = (START.geschwister || []).filter(function (g) { return g.id !== ID; });
+    var h = '<section class="buehne">' + (hero ? hero.innerHTML : '') + '<div class="buehne-text"><h1>' + esc(START.titel) + '</h1><p>' + esc(START.untertitel) + '</p>' +
+      '<div class="chips"><span class="chip">' + sym('uhr') + 'Stand ' + esc(START.stand) + '</span>' + (START.anzahl ? '<span class="chip">' + START.anzahl + ' ' + esc(START.anzahl_wort || 'Einträge') + '</span>' : '') + '</div></div></section>';
+    h += '<section class="wk" id="wk" aria-live="polite">' + wkHtml() + '</section>';
+    h += '<h2 class="abschnitt-titel">Entdecken</h2><nav class="kacheln" aria-label="Bereiche">' + START.kacheln.map(kachelHtml).join('') + '</nav>';
+    if (gs.length) h += '<h2 class="abschnitt-titel">Weitere Fanseiten</h2><div class="geschwister">' + gs.map(function (g) {
+      return '<a class="gs" href="' + esc(g.url) + '"><img src="' + esc(g.icon) + '" alt="" width="44" height="44" loading="lazy">' + esc(g.titel) + '</a>';
+    }).join('') + '</div>';
+    h += '<footer class="fuss"><details><summary>Über diese Seite</summary>' + START.ueber.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+      '<p>' + esc(START.hinweis) + '</p></details><p>Fassung ' + esc(START.version) + ' · Stand ' + esc(START.stand) + ' · keine Werbung, keine Partner-Links</p></footer>';
+    neu(h);
+  }
+
+  function zeigeBereich(r, t) {
+    var meta = bereichMeta(r.b);
+    if (!meta) { location.hash = '#/start'; return; }
+    setKopf(meta.titel, true); setNav('start');
+    var idx = START.bereiche.indexOf(meta);
+    var f = START.kachelfarben[(meta.kachel != null ? meta.kachel : idx) % START.kachelfarben.length];
+    var kopf = '<div class="b-kopf" style="--k-bg:' + f[0] + ';--k-fg:' + f[1] + '"><div class="ikon">' + sym(meta.symbol) + '</div><div><h2>' + esc(meta.titel) + '</h2><p>' + esc(meta.kurz) + '</p></div></div>';
+    var springer = START.bereiche.length > 2 ? '<nav class="springer" aria-label="Bereiche">' + START.bereiche.map(function (b) {
+      return '<a href="#/b/' + b.id + '"' + (b.id === r.b ? ' aria-current="true"' : '') + '>' + sym(b.symbol) + esc(b.titel) + '</a>';
+    }).join('') + '</nav>' : '';
+    neu(kopf + springer + '<p class="unter" id="laedt">Lädt …</p>');
+    var sp = $('.springer [aria-current]'); if (sp) sp.scrollIntoView({ block: 'nearest', inline: 'center' });
+    lade(r.b).then(function (d) {
+      if (t !== token) return;
+      ctx = { q: d.q || {}, bilder: d.bilder || {}, b: r.b };
+      var html = d.bloecke.map(blockHtml).join('');
+      var nxt = START.bereiche[(idx + 1) % START.bereiche.length];
+      if (START.bereiche.length > 2) html += '<div class="weiter"><a class="knopf voll" href="#/b/' + nxt.id + '">Weiter: ' + esc(nxt.titel) + sym('weiter') + '</a></div>';
+      var l = $('#laedt'); if (l) l.outerHTML = html;
+      initBloecke(r);
+      if (r.anker) markiere(r.anker);
+    }).catch(function () {
+      if (t !== token) return;
+      var l = $('#laedt');
+      if (l) l.outerHTML = '<div class="leer">' + sym('warnung') + 'Dieser Bereich ließ sich gerade nicht laden – vermutlich keine Verbindung und noch nicht offline gespeichert.<br><button class="knopf" style="margin-top:12px" data-act="neu">Nochmal versuchen</button></div>';
+    });
+  }
+
+  var beobachter = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('sichtbar'); beobachter.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -10% 0px' }) : null;
+  function initBloecke(r) {
+    $$('.balken').forEach(function (b) { if (beobachter) beobachter.observe(b); else b.classList.add('sichtbar'); });
+    $$('.zl-spur').forEach(function (sp) {
+      var raf = 0;
+      sp.addEventListener('scroll', function () {
+        if (raf) return;
+        raf = requestAnimationFrame(function () {
+          raf = 0;
+          var karten = sp.children, links = sp.scrollLeft + 30, akt = 0;
+          for (var i = 0; i < karten.length; i++) if (karten[i].offsetLeft <= links) akt = i;
+          var knoepfe = $$('.zl-dekaden button', sp.closest('.zl')), wahl = null;
+          knoepfe.forEach(function (k) { if (+k.dataset.i <= akt) wahl = k; });
+          knoepfe.forEach(function (k) { k.classList.toggle('an', k === wahl); });
+        });
+      }, { passive: true });
+    });
+    if ($('.serie')) {
+      sf = { v: r.p.get('v') || '', g: r.p.get('g') || '', h: r.p.get('h') || '', s: '' };
+      serienFiltern(false);
+    }
+  }
+
+  function markiere(anker) {
+    var el = document.getElementById('a-' + anker);
+    if (!el) return;
+    if (el.hidden) {
+      if (el.classList.contains('serie')) { sf = { v: '', g: '', h: '', s: '' }; var e = $('[data-act="sfilter"]'); if (e) e.value = ''; serienFiltern(true); }
+      else { var fb = el.closest('.block'); var alle = fb && $('[data-act="filter"][data-f=""]', fb); if (alle) alle.click(); }
+    }
+    if (el.classList.contains('karte')) el.classList.add('offen');
+    var sp = el.closest('.zl-spur');
+    var hin = function () {
+      if (sp) { sp.scrollLeft = el.offsetLeft - 16; sp.closest('.zl').scrollIntoView({ block: 'center' }); }
+      else el.scrollIntoView({ block: 'center' });
+    };
+    hin(); setTimeout(hin, 250);
+    el.classList.remove('markiert'); void el.offsetWidth; el.classList.add('markiert');
+    setTimeout(function () { el.classList.remove('markiert'); }, 2600);
+  }
+
+  // ---------- Suche ----------
+  var index = null, indexLaedt = null;
+  function eintrag(list, b, a, t, x) { list.push({ b: b, a: a, t: t, x: x, n: norm(t), nx: norm(x) }); }
+  function baueIndex() {
+    if (indexLaedt) return indexLaedt;
+    indexLaedt = Promise.all(START.bereiche.map(function (b) { return lade(b.id).then(function (d) { return [b, d]; }); })).then(function (alle) {
+      var L = [];
+      alle.forEach(function (bd) {
+        var b = bd[0], d = bd[1];
+        d.bloecke.forEach(function (k) {
+          var tt = k.titel || b.titel;
+          if (k.karten) k.karten.forEach(function (c) {
+            eintrag(L, b, c.id, c.titel || c.jahr || tt, [c.titel ? c.jahr : '', c.unter, c.text, c.mehr, (c.chips || []).map(function (x) { return x.t; }).join(' '),
+              c.plakette && c.plakette.t, c.einordnung && c.einordnung.t, c.status].filter(Boolean).join(' · '));
+          });
+          else if (k.zeilen && k.typ === 'fakten') k.zeilen.forEach(function (z) { eintrag(L, b, k.id, z.k, z.v || (z.chips || z.liste || []).join(', ')); });
+          else if (k.zeilen && k.typ === 'balken') eintrag(L, b, k.id, tt, k.zeilen.map(function (z) { return z.k + ': ' + z.v; }).join(' · '));
+          else if (k.typ === 'tabelle') eintrag(L, b, k.id, tt, k.zeilen.map(function (z) { return z.join(' '); }).join(' · '));
+          else if (k.typ === 'text') eintrag(L, b, k.id, tt, k.text);
+          else if (k.schritte) k.schritte.forEach(function (s) { eintrag(L, b, k.id, s.titel, s.text); });
+          else if (k.punkte) eintrag(L, b, k.id, tt, [k.intro].concat(k.punkte).filter(Boolean).join(' · '));
+          else if (k.links) k.links.forEach(function (l) { eintrag(L, b, k.id, l.t, tt); });
+          else if (k.serien) k.serien.forEach(function (s) {
+            eintrag(L, b, s.id, s.titel, [s.original, s.jahre, s.genre, s.land, s.text, s.kult, s.de].concat(s.stream.map(function (x) { return x.d; }), s.kaufen.map(function (x) { return x.art; })).filter(Boolean).join(' · '));
+          });
+        });
+      });
+      index = L;
+      return L;
+    });
+    indexLaedt.catch(function () { indexLaedt = null; });
+    return indexLaedt;
+  }
+  function suche(q) {
+    var w = norm(q).split(/[\s,.;:!?„“"()]+/).filter(Boolean);
+    if (!w.length || !index) return { w: w, r: [] };
+    var r = [];
+    index.forEach(function (e) {
+      var s = 0;
+      for (var i = 0; i < w.length; i++) {
+        var inT = e.n.indexOf(w[i]), inX = e.nx.indexOf(w[i]);
+        if (inT < 0 && inX < 0) return;
+        s += inT >= 0 ? (inT === 0 ? 6 : 4) : 1;
+      }
+      r.push([s, e]);
+    });
+    r.sort(function (a, b) { return b[0] - a[0]; });
+    return { w: w, r: r.map(function (x) { return x[1]; }) };
+  }
+  function zeigeSuche(r) {
+    setKopf('Suche', true); setNav('suche');
+    var q = r.p.get('q') || '';
+    neu('<div class="suche-kopf"><div class="eingabe-wrap" style="margin:0">' + sym('lupe') + '<input class="eingabe" id="such-feld" type="search" enterkeyhint="search" autocomplete="off" placeholder="Alles durchsuchen …" aria-label="Alles durchsuchen" value="' + esc(q) + '"></div></div>' +
+      '<p class="treffer-zahl" id="such-info" aria-live="polite">Lädt alle Bereiche …</p><ul class="treffer" id="such-liste"></ul>');
+    var feld = $('#such-feld');
+    var los = function () {
+      var v = feld.value;
+      try { history.replaceState(null, '', '#/suche' + (v ? '?q=' + encodeURIComponent(v) : '')); } catch (e) { /* */ }
+      var info = $('#such-info'), liste = $('#such-liste');
+      if (!index) return;
+      if (!v.trim()) {
+        info.textContent = 'Zum Beispiel:';
+        liste.innerHTML = '<li class="vorschlaege">' + (START.vorschlaege || []).map(function (x) { return '<button data-act="vorschlag">' + esc(x) + '</button>'; }).join('') + '</li>';
+        return;
+      }
+      var e = suche(v);
+      info.textContent = e.r.length ? e.r.length + (e.r.length === 1 ? ' Treffer' : ' Treffer') + (e.r.length > 80 ? ' – die ersten 80' : '') : 'Nichts gefunden. Anders schreiben oder ein Wort weniger versuchen.';
+      liste.innerHTML = e.r.slice(0, 80).map(function (x) {
+        return '<li><a href="#/b/' + esc(x.b.id) + '/' + esc(x.a) + '"><small>' + sym(x.b.symbol) + esc(x.b.titel) + '</small><b>' + hervor(x.t, e.w) + '</b><span>' + hervor(x.x, e.w, 150) + '</span></a></li>';
+      }).join('');
+    };
+    var timer = 0;
+    feld.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(los, 110); });
+    feld.addEventListener('keydown', function (e) { if (e.key === 'Enter') feld.blur(); });
+    if (!q) setTimeout(function () { try { feld.focus({ preventScroll: true }); } catch (e) { /* */ } }, 60);
+    baueIndex().then(los).catch(function () { $('#such-info').textContent = 'Die Suche braucht beim ersten Mal eine Verbindung.'; });
+  }
+
+  // ---------- Merken ----------
+  function gemerkt() { return lies('merk', []); }
+  function istGemerkt(id) { return gemerkt().some(function (m) { return m.b === ctx.b && m.id === id; }); }
+  function zaehler() { var z = $('#merk-zahl'); if (z) z.textContent = gemerkt().length || ''; }
+  function zeigeMerken() {
+    setKopf('Gemerkt', true); setNav('merken');
+    var m = gemerkt();
+    if (!m.length) { neu('<div class="leer" style="margin-top:20px">' + sym('stern') + 'Noch nichts gemerkt. Tippe bei einem Eintrag auf den Stern – er landet dann hier.<br><a class="knopf voll" style="margin-top:14px" href="#/start">Zum Start</a></div>'); return; }
+    neu('<p class="treffer-zahl" style="margin-top:16px">' + m.length + ' gemerkt · nur auf diesem Gerät</p><ul class="treffer">' + m.map(function (x) {
+      var b = bereichMeta(x.b) || { titel: '', symbol: 'stern' };
+      return '<li style="position:relative"><a href="#/b/' + esc(x.b) + '/' + esc(x.id) + '" style="padding-right:56px"><small>' + sym(b.symbol) + esc(b.titel) + '</small><b>' + esc(x.t) + '</b></a>' +
+        '<button class="knopf-rund merk" style="position:absolute;right:6px;top:50%;margin:-22px 0 0;color:var(--stern)" data-act="entmerk" data-b="' + esc(x.b) + '" data-id="' + esc(x.id) + '" aria-label="Nicht mehr merken">' + sym('x') + '</button></li>';
+    }).join('') + '</ul>');
+  }
+
+  // ---------- Router ----------
+  var vorwaerts = false, scrollMerk = {}, aktKey = '', stapel = 0;
+  function route() {
+    var h = location.hash.replace(/^#\/?/, '');
+    var teil = h.split('?'), pfad = teil[0].split('/').filter(Boolean).map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
+    var p = new URLSearchParams(teil[1] || '');
+    if (pfad[0] === 'b' && pfad[1]) return { art: 'b', b: pfad[1], anker: pfad[2], p: p, key: 'b/' + pfad[1] };
+    if (pfad[0] === 'suche') return { art: 'suche', p: p, key: 'suche' };
+    if (pfad[0] === 'merken') return { art: 'merken', p: p, key: 'merken' };
+    return { art: 'start', p: p, key: 'start' };
+  }
+  function zeige() {
+    if (aktKey) scrollMerk[aktKey] = window.scrollY;
+    var r = route(), t = ++token;
+    var zurueckNav = !vorwaerts;
+    if (vorwaerts) stapel++; else if (stapel > 0) stapel--;
+    if (r.art === 'start') stapel = 0;
+    vorwaerts = false;
+    aktKey = r.key;
+    if (r.art === 'b') {
+      if (r.b === ctx.b && cache[r.b] && main.querySelector('.b-kopf') && r.anker && $('#a-' + CSS.escape(r.anker))) { markiere(r.anker); return; }
+      zeigeBereich(r, t);
+    } else if (r.art === 'suche') zeigeSuche(r);
+    else if (r.art === 'merken') zeigeMerken();
+    else zeigeStart();
+    if (!r.anker) {
+      var y = zurueckNav && scrollMerk[r.key] ? scrollMerk[r.key] : 0;
+      if (y && r.art === 'b') lade(r.b).then(function () { requestAnimationFrame(function () { window.scrollTo(0, y); }); });
+      else window.scrollTo(0, y);
+    }
+  }
+  window.addEventListener('hashchange', zeige);
+
+  // ---------- Bedienung ----------
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (a) { vorwaerts = true; if (a.getAttribute('href') === location.hash) { vorwaerts = false; zeige(); e.preventDefault(); } return; }
+    var b = e.target.closest('[data-act]');
+    if (!b) return;
+    var act = b.dataset.act;
+    if (act === 'auf') {
+      var k = b.closest('.karte'); var offen = k.classList.toggle('offen');
+      b.firstChild.textContent = offen ? 'Weniger' : (k.classList.contains('serie') ? 'Details' : ($('.klemm', k) ? 'Weiterlesen' : 'Mehr'));
+    } else if (act === 'merk') {
+      var m = gemerkt(), id = b.dataset.id, i = -1;
+      m.forEach(function (x, j) { if (x.b === ctx.b && x.id === id) i = j; });
+      if (i >= 0) m.splice(i, 1); else m.unshift({ b: ctx.b, id: id, t: b.dataset.t });
+      schreib('merk', m); b.setAttribute('aria-pressed', String(i < 0)); zaehler();
+      toast(i < 0 ? 'Gemerkt' : 'Nicht mehr gemerkt');
+    } else if (act === 'entmerk') {
+      schreib('merk', gemerkt().filter(function (x) { return !(x.b === b.dataset.b && x.id === b.dataset.id); })); zaehler(); zeigeMerken();
+    } else if (act === 'wk') {
+      var wk = $('#wk'); wk.innerHTML = wkHtml(); wk.classList.remove('wk-neu'); void wk.offsetWidth; wk.classList.add('wk-neu');
+    } else if (act === 'filter') {
+      var blk = b.closest('.block'), f = b.dataset.f;
+      $$('[data-act="filter"]', blk).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      $$('.karte', blk).forEach(function (c) { c.hidden = !!f && c.dataset.f !== f; });
+    } else if (act === 'sf') {
+      sf[b.dataset.k] = sf[b.dataset.k] === b.dataset.w ? '' : b.dataset.w; serienFiltern(true);
+    } else if (act === 'sreset') {
+      sf = { v: '', g: '', h: '', s: '' }; var fe = $('[data-act="sfilter"]'); if (fe) fe.value = ''; serienFiltern(true);
+    } else if (act === 'dekade') {
+      var sp = $('.zl-spur', b.closest('.zl')), ziel = sp.children[+b.dataset.i];
+      if (ziel) sp.scrollTo({ left: ziel.offsetLeft - 16, behavior: 'smooth' });
+    } else if (act === 'zl') {
+      var spur = $('.zl-spur', b.closest('.zl')), w0 = spur.firstElementChild ? spur.firstElementChild.offsetWidth + 12 : 300;
+      spur.scrollBy({ left: +b.dataset.r * w0, behavior: 'smooth' });
+    } else if (act === 'vorschlag') {
+      var feld = $('#such-feld'); feld.value = b.textContent; feld.dispatchEvent(new Event('input'));
+    } else if (act === 'neu') zeige();
+  });
+  document.addEventListener('input', function (e) {
+    var t = e.target;
+    if (t.dataset.act === 'sfilter') { sf.s = t.value; serienFiltern(false); }
+    else if (t.dataset.act === 'qfilter') {
+      var w = norm(t.value).split(/\s+/).filter(Boolean);
+      $$('.quellen-liste li').forEach(function (li) { li.hidden = !w.every(function (x) { return li.dataset.s.indexOf(x) >= 0; }); });
+      $$('[data-gruppe]').forEach(function (g) { g.hidden = !$('li:not([hidden])', g); });
+    }
+  });
+  // Fotos: Ersatzadresse, sonst gezeichneter Platzhalter
+  document.addEventListener('error', function (e) {
+    var img = e.target;
+    if (!img || img.tagName !== 'IMG' || !img.closest('.bild')) return;
+    if (img.dataset.alt && !img.dataset.versucht) { img.dataset.versucht = '1'; img.src = img.dataset.alt; return; }
+    img.closest('.bild').classList.add('kaputt');
+  }, true);
+  zurueck.addEventListener('click', function () {
+    if (stapel > 0) history.back(); else { vorwaerts = true; location.hash = '#/start'; }
+  });
+
+  var toastT = 0;
+  function toast(text, knopf, fn) {
+    var t = $('#toast');
+    t.innerHTML = esc(text) + (knopf ? '<button>' + esc(knopf) + '</button>' : '');
+    if (knopf) $('button', t).onclick = fn;
+    t.classList.add('da'); clearTimeout(toastT);
+    toastT = setTimeout(function () { t.classList.remove('da'); }, knopf ? 8000 : 1600);
+  }
+
+  // Offline
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    var hatteSteuerung = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').catch(function () { /* ohne Offline weiter */ });
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (hatteSteuerung) toast('Neue Fassung ist da', 'Neu laden', function () { location.reload(); });
+      hatteSteuerung = true;
+    });
+  }
+
+  zaehler();
+  zeige();
+})();

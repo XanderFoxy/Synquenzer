@@ -1,0 +1,29 @@
+{
+ "name": "Garfield – Fan-Lexikon",
+ "short_name": "Garfield",
+ "description": "Alles über den Kater: Entstehung, Macher, Figuren, Hefte in Deutschland, Spiele, Easter Eggs, Sammeln.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FFF4E0",
+ "theme_color": "#F28C1B",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

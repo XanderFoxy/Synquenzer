@@ -1,0 +1,29 @@
+{
+ "name": "Serien der 80er – wo streamen, wo kaufen",
+ "short_name": "80er-Serien",
+ "description": "68 Kult-Serien der 80er: worum es geht, warum sie Kult sind und wo man sie heute in Deutschland streamen oder kaufen kann.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0E0322",
+ "theme_color": "#0E0322",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

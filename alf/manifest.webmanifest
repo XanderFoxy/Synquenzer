@@ -1,0 +1,29 @@
+{
+ "name": "ALF – Fan-Lexikon",
+ "short_name": "ALF",
+ "description": "Alles über ALF: Macher, Puppenspiel, Darsteller, Tommi Piper, Folgen, Ableger, Easter Eggs und wo man die Serie heute sieht.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17122B",
+ "theme_color": "#17122B",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
