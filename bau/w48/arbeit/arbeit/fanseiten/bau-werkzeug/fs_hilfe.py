@@ -49,8 +49,15 @@ class Seite:
     def bild(self, id, **kw):
         self.d['bilder'][id] = dict(id=id, **kw)
 
-    def wusst(self, text, ziel):
-        self.d['wusstest'].append({'text': text, 'ziel': ziel})
+    def wusst(self, text, ziel, titel=None, eigen=False):
+        """Wusstest-du-Karte. titel = Überschrift (Thema/Frage); fehlt er, setzt wusstest_aufbereiten() den Titel des Ziel-Eintrags ein.
+        eigen=True: der Text ist bewusst so geschrieben und wird nicht aus dem Eintrag neu gekürzt."""
+        w = {'text': text, 'ziel': ziel}
+        if titel:
+            w['titel'] = titel
+        if eigen:
+            w['eigen'] = True
+        self.d['wusstest'].append(w)
 
     def speichern(self, pfad):
         json.dump(self.d, open(pfad, 'w'), ensure_ascii=False, indent=0)
@@ -91,14 +98,109 @@ class Bereich:
     def karten(self, karten, titel=None, intro=None, filter=False, typ='karten'):
         return self.block(typ, titel=titel, intro=intro, filter=filter or None, karten=karten)
 
+ABKUERZUNGEN = {'bzw', 'ca', 'dt', 'engl', 'evtl', 'ggf', 'inkl', 'jh', 'jr', 'mio', 'mrd', 'nr', 'st', 'dr', 'prof', 'vgl', 'z', 'b', 'u', 'a',
+                'usw', 'etc', 'bros', 'co', 'inc', 'ltd', 'mr', 'mrs', 'vs', 'jan', 'feb', 'febr', 'apr', 'aug', 'sept', 'sep', 'okt', 'nov', 'dez',
+                'abb', 's', 'bd', 'hg', 'orig', 'sog', 'tlw', 'ehem', 'gest', 'geb', 'max', 'min', 'std'}
+
+def saetze(text):
+    """Zerlegt Text in Sätze. Trennt NICHT nach Ordnungszahlen („27. Juni“), Initialen („James M. Jaffee“),
+    bekannten Abkürzungen („Warner Bros.“, „u. a.“) und nicht innerhalb von Klammern oder Anführungszeichen."""
+    t = re.sub(r'\s+', ' ', text.strip())
+    out, start, tiefe = [], 0, 0
+    for i, ch in enumerate(t):
+        if ch in '(„“«':
+            tiefe += 1 if ch in '(„«' else 0
+        if ch in ')“»' and tiefe > 0:
+            tiefe -= 1
+        if ch not in '.!?' or tiefe > 0:
+            continue
+        rest = t[i + 1:]
+        if not re.match(r'\s+[A-ZÄÖÜ„"\'(]', rest):
+            continue
+        wort = re.search(r'([\wÄÖÜäöüß]+)$', t[start:i])
+        w = wort.group(1) if wort else ''
+        if ch == '.' and (w.isdigit() or (len(w) == 1 and w.isalpha()) or w.lower() in ABKUERZUNGEN):
+            continue
+        out.append(t[start:i + 1].strip())
+        start = i + 1
+    if t[start:].strip():
+        out.append(t[start:].strip())
+    return out
+
+def kurz_text(text, ziel=300, hart=380):
+    """Ganze Sätze bis etwa `ziel` Zeichen (mindestens ein Satz); nur ein überlanger Einzelsatz wird hart gekürzt."""
+    t = re.sub(r'\s+', ' ', (text or '').strip())
+    if len(t) <= hart:
+        return t
+    s = saetze(t)
+    out = s[0]
+    for x in s[1:]:
+        if len(out) + 1 + len(x) > ziel:
+            break
+        out += ' ' + x
+    if len(out) > hart:
+        out = out[:ziel].rsplit(' ', 1)[0].rstrip(',;:–- ') + ' …'
+    return out
+
 def satz(text, minimum=50, maximum=190):
-    """Erster Satz (für Wusstest-du-Karten)."""
-    t = text.strip()
-    for m in re.finditer(r'[.!?](?=\s+[A-ZÄÖÜ„])', t):
-        if m.end() >= minimum:
-            s = t[:m.end()]
-            return s if len(s) <= maximum + 40 else s[:maximum].rsplit(' ', 1)[0] + ' …'
-    return t if len(t) <= maximum + 40 else t[:maximum].rsplit(' ', 1)[0] + ' …'
+    """Erster Satz (für Wusstest-du-Karten); seit 29.11. mit sauberer Satzgrenze (keine Schnitte nach „27.“ oder „Bros.“)."""
+    s = saetze(text)
+    if not s:
+        return ''
+    out = s[0]
+    for x in s[1:]:
+        if len(out) >= minimum:
+            break
+        out += ' ' + x
+    return out if len(out) <= maximum + 40 else kurz_text(out, maximum, maximum + 40)
+
+def wusstest_aufbereiten(norm, warn=print):
+    """Jede Wusstest-du-Karte bekommt eine Überschrift, einen vollständigen Text, ihren Bereich und bis zu 2 Quellen.
+    Titel: aus den Daten (wusst(titel=…)), sonst Titel des Ziel-Eintrags, sonst Bereich + Jahr/Anfang des Textes (mit Warnung).
+    Text: ganze Sätze aus dem Ziel-Eintrag (nicht mehr mitten im Satz abgeschnitten); doppelte Titel-/Jahr-Präfixe entfallen."""
+    eintrag = {}
+    btitel = {}
+    for b in norm['bereiche']:
+        btitel[b['id']] = b['titel']
+        for blk in b['bloecke']:
+            for k in blk.get('karten', []) + blk.get('serien', []):
+                eintrag[b['id'] + '/' + str(k.get('id'))] = k
+    ersatz = []
+    neu = []
+    for w in norm.get('wusstest', []):
+        bid = w['ziel'].split('/')[0]
+        k = eintrag.get(w['ziel'], {})
+        titel = (w.get('titel') or k.get('titel') or '').strip()
+        text = w['text'].strip()
+        if not w.get('eigen'):
+            # Präfixe „Titel: “ und „Jahr: “ entfernen – beides steht jetzt in der Überschrift
+            for p in (k.get('titel'), k.get('jahr')):
+                if p and text.startswith(p + ': '):
+                    text = text[len(p) + 2:]
+            # Quelle des Textes im Eintrag suchen und daraus ganze Sätze nehmen
+            kern_ = text.rstrip(' …').rstrip('.')[:60]
+            for feld in ('text', 'kult', 'mehr'):
+                v = k.get(feld)
+                if isinstance(v, str) and kern_ and kern_ in v:
+                    text = kurz_text(v)
+                    break
+        if not titel:
+            if k.get('jahr'):
+                titel = '%s · %s' % (btitel.get(bid, ''), k['jahr'])
+            else:
+                titel = btitel.get(bid, 'Wusstest du?') + ': ' + ' '.join(text.split()[:5]) + ' …'
+            ersatz.append(w['ziel'])
+        x = {'titel': titel, 'text': text, 'ziel': w['ziel'], 'bereich': btitel.get(bid, '')}
+        if k.get('jahr') and k['jahr'] not in titel:
+            x['jahr'] = k['jahr']
+        qs = [norm['quellen'][i] for i in (k.get('q') or []) if isinstance(i, int) and i < len(norm['quellen'])][:2]
+        if qs:
+            x['q'] = [{'t': q['t'], 'u': q['u']} for q in qs]
+        neu.append(x)
+    norm['wusstest'] = neu
+    if ersatz:
+        warn('%s: %d Wusstest-du-Karten ohne eigenen Titel – Ersatztitel aus Bereich gesetzt: %s' % (norm.get('id'), len(ersatz), ', '.join(ersatz[:6])))
+    return ersatz
 
 def commons_bild(datei_url, info):
     """Vorschau-Adressen für ein Commons-Bild (500 px, kleiner Bilder unverändert)."""

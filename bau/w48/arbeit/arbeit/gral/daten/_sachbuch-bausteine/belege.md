@@ -22,3 +22,11 @@
 - Hasinger (de.wikipedia): Das Schicksal des Universums. Eine Reise vom Anfang zum Ende, C.H.Beck (4. überarb. Aufl. 2009), Goldmann TB 2009; MPE Garching 2001–08, IPP 2008–11, ESA-Wissenschaftsdirektor (ab 2018), Gründungsdirektor DZA Görlitz; bdw Wissensbuch 2008 Überblick
 - Lesch/Müller Kosmologie für Fußgänger. Eine Reise durchs Universum, Goldmann 2014 (aktualisierte Neuausgabe); Hörbuch Komplett-Media 2001
 - Kommer (de.wikipedia): Souverän investieren mit Indexfonds und ETFs, Campus, seit 2002, >150.000 Ex., 7. Aufl. 2025; Deutscher Finanzbuchpreis 2016; gründete 2017 Gerd Kommer Invest GmbH (Interessenkonflikt nennen)
+## Netz: nur *.wikipedia.org erreichbar (zeno, projekt-gutenberg, gutenberg.org, wikisource, commons, booklooker -> blockiert). URLs nur aus Wikipedia-Weblinks übernehmen.
+- Überschneidung festgestellt: geist-gesellschaft hat Nagel (PL), Weischedel (GT), Precht (alt) bei Philosophie; Gombrich (PL) + MacGregor (GT) bei Weltgeschichte; Haffner (GT) bei Geschichte Deutschland; Rom komplett (SPQR, Mommsen, Weeber) -> Rom streichen, dafür Tiere (Lorenz); PL/GT variieren
+- Italienische Reise (de.wikipedia Weblinks): https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/johann-wolfgang-goethe-italienische-reise/ ; http://www.zeno.org/nid/20004859618 ; 1816/17 + 1829
+- Twain The Awful German Language: 1880 Anhang D "A Tramp Abroad"; https://en.wikisource.org/wiki/A_Tramp_Abroad/Appendix_D ; dt. "Die schreckliche deutsche Sprache"; Vortrag Wien 1897 "Die Schrecken der deutschen Sprache"
+- Schopenhauer Aphorismen 1851 (Parerga, A. W. Hayn Berlin); Google Books 1862: https://books.google.de/books?id=9ps9AAAAYAAJ&pg=PR1
+- Klemperer LTI (de.wikipedia): 1947 Aufbau Berlin; Reclam Leipzig 1966 (RUB 278); 2010 Ausg. hg. Elke Fröhlich; 36 Kapitel; Sprache des NS durch ständige Wiederholung
+- Watzlawick Anleitung zum Unglücklichsein (de.wikipedia): 1983 Piper; >1 Mio in D; Parodie auf Ratgeber; Motto "Unglücklich sein kann jeder; sich unglücklich machen aber will gelernt sein." (kurzes Zitat ok); engl. The Situation Is Hopeless, but Not Serious
+- Riemann Grundformen der Angst (de.wikipedia): 1961 Ernst Reinhardt; >1 Mio bis 2026; 48. Aufl. 2026 (Artikel uneinheitlich); 4 Typen schizoid, depressiv, zwanghaft, hysterisch

@@ -1,7 +1,12 @@
 # Um die Ecke – Bauen A (Handbuch-App)
-Stand: Start (kein früherer Fortschritt vorhanden)
+Stand: Baustein 1 fertig (Daten), 05:14 UTC
 Arbeitsordner: .../scratchpad/arbeit/umdieecke/  Ausgabe: app/
 ## Erledigt
-- Daten gesichtet: 13 Kniff-Dateien + 5 Buch-Rechercheddateien in daten/
+- Daten gesichtet: 13 Kniff-Dateien (410 Kniffe) + 5 Buch-Recherchedateien (keine Kniffe, nicht in die App; Vorbild-Bücher enthalten Comic-Marken)
+- bau-app/verschlanken.py -> app/daten/start.json (11 KB), k-<kapitel>.json (13 Stück, 43-100 KB), suche.json (131 KB, 45 KB gz, erst bei Suche/Filter geladen)
+  - gefahr gering->keine, mittel/hoch->vorsicht; beleg praxis/fachquelle/... -> geprüft (mit Quelle); Lieblinge ohne Unterthemen -> eigene Gruppen
+  - Kniff des Kapitels: feste Wahl aus Rechercheberichten (k01, Glühwein, db17, z15, ex01, d21, ne01), sonst berechnet
+  - Suche: 'espresso' findet k01
 ## Nächster Schritt
-- Schema-Varianten prüfen, Verschlank-Skript bau-app/verschlanken.py schreiben
+- app/index.html, stil.css, app.js (Hash-Routen: #/, #/k/<kap>, #/n/<kap>/<id>, #/suche, #/merk), SVG-Motive, sw.js, manifest, Icons
+- dann bau-app/test.cjs (Playwright 428x926, 926x428, 760x1000)

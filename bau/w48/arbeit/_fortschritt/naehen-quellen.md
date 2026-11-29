@@ -51,3 +51,9 @@
 - Utopia Naht reparieren ohne Maschine: https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/
 - iFixit Backstitch on a loose hem: https://nl.ifixit.com/Guide/Backstitch+on+a+Loose+Hem/185388?lang=en
 - GU Kreativratgeber Grundtechniken Nähen PDF: https://www.gu.de/wp-content/uploads/2019/07/kreativratgeber_grundtechniken_naehen_download_low-res.pdf
+## Runde 3 Nadel/Garn
+- kita.de Nähnadel: stumpfe Wollnadel für Strick (gleitet zwischen Maschen), Stärke nach Stoffdicke
+- Garnhersteller-Wiki Nummerierung (ohne Marke betiteln): https://www.amann.com/knowledgehub/amann-wiki/sewing-thread-numbering-explained-tex-nm-denier-and-ticket-numbers/fine-grade-specifications-for-sewing-threads-and-embroidery-threads/
+- vergleich.org Nähgarn: Polyester robust/dehnbar; Baumwolle für Naturstoffe; Jeansgarn eher Stärke 30 (kleinere Zahl = dicker)
+- Hand-Nadelnummern: höhere Zahl = feiner (Sharps 1–12) -> aus_wissen + Hersteller Sharps 1-5 Link
+Plan Kniffe: unsichtbar(Leiter, Blind, Rückstich, Faden sichern) hose(Seitennaht, Schritt, Knie, Saum kürzen, Saumband) knopf_rv(Knopf Stiel, RV klemmt, RV Schieber Zange) stopfen(Stopfen, Fadenzieher) material(Nadel, Garn, Einfädeln/Faden-Länge) notfall(Sicherheitsnadel, Textilkleber, Klebeband Saum, finger_weg Sekundenkleber)

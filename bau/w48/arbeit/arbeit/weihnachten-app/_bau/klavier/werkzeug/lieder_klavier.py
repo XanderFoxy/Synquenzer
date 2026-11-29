@@ -77,7 +77,7 @@ L(id='alle-jahre-wieder', titel='Alle Jahre wieder (leichte Klavierfassung)',
   akkorde='C:8 G7:8 | C:8 G:8 | C:8 F:4 C:4 | G7 | C:8 F:4 C:4 | F:8 G:8 | C:8 G7:8 | C')
 
 L(id='ihr-kinderlein-kommet', titel='Ihr Kinderlein, kommet (leichte Klavierfassung)',
-  urheber=[('composer', 'Johann Abraham Peter Schulz (1794)'), ('lyricist', 'Christoph von Schmid (um 1798)')],
+  urheber=[('composer', 'Johann Abraham Peter Schulz (1794)'), ('lyricist', 'Christoph von Schmid (um 1808/10)')],
   rechte='gemeinfrei (Schulz † 1800, von Schmid † 1854) – eigener Satz, frei verwendbar',
   quelle='Melodie nach dem Notenbeispiel in Wikipedia (de) „Ihr Kinderlein, kommet“ (dort D-Dur, 2/4, Auftakt), hier nach C-Dur transponiert. Text: 1. Strophe (von Schmid).',
   melodie_url=WIKI_DE + 'Ihr_Kinderlein,_kommet',
@@ -90,7 +90,7 @@ L(id='ihr-kinderlein-kommet', titel='Ihr Kinderlein, kommet (leichte Klavierfass
   akkorde='- | C | C | G7 | C | C | C | G7 | C | G7 | G7 | C | F | C | C | G7 | C:6')
 
 L(id='kling-gloeckchen', titel='Kling, Glöckchen, klingelingeling (leichte Klavierfassung)',
-  urheber=[('composer', 'Volksweise (19. Jh.)'), ('lyricist', 'Karl Enslin (um 1850)')],
+  urheber=[('composer', 'Melodie: Urheber unbekannt (ohne Komponist gedruckt 1862)'), ('lyricist', 'Karl Enslin (gedruckt 1854)')],
   rechte='gemeinfrei (Volksweise; Enslin † 1875) – eigener Satz, frei verwendbar',
   quelle='Melodie nach dem Notenbeispiel in Wikipedia (de) „Kling, Glöckchen, klingelingeling“ (F-Dur, 2/4). Text: 1. Strophe (Enslin).',
   melodie_url=WIKI_DE + 'Kling,_Glöckchen,_klingelingeling',
@@ -104,7 +104,7 @@ L(id='kling-gloeckchen', titel='Kling, Glöckchen, klingelingeling (leichte Klav
   akkorde='F | F | C7 | F | C:4 F:4 | F:4 C:4 | C7 | C7:4 F:4 | C | C | Dm:4 G7:4 | G7:4 C:4 | F | F | C7 | F')
 
 L(id='lasst-uns-froh-und-munter-sein', titel='Lasst uns froh und munter sein (leichte Klavierfassung)',
-  urheber=[('composer', 'Volksweise aus dem Hunsrück (19. Jh.)'), ('lyricist', 'Volksgut (19. Jh.)')],
+  urheber=[('composer', 'Volksweise (19. Jh., möglicherweise aus dem Hunsrück)'), ('lyricist', 'Volksgut (19. Jh.)')],
   rechte='gemeinfrei (Volkslied) – eigener Satz, frei verwendbar',
   quelle='Melodie nach dem Notenbeispiel in Wikipedia (de) „Lasst uns froh und munter sein“ (C-Dur, 4/4; Balken = eine Silbe). Text: 1. Strophe mit Kehrreim.',
   melodie_url=WIKI_DE + 'Lasst_uns_froh_und_munter_sein',
@@ -185,3 +185,21 @@ L(id='jingle-bells', titel='Jingle Bells – Refrain (leichte Klavierfassung)',
   text='Jin -- gle bells, jin -- gle bells, jin -- gle all the way! Oh what fun it is to ride in a one -- horse o -- pen sleigh, hey! '
        'Jin -- gle bells, jin -- gle bells, jin -- gle all the way! Oh what fun it is to ride in a one -- horse o -- pen sleigh!',
   akkorde='G | G | G | G | C | C:4 G:12 | A7 | D7 | G | G | G | G | C | C:4 G:12 | D7 | G')
+
+L(id='stille-nacht-original', titel='Stille Nacht – Originalmelodie, zweistimmig (Klavierfassung, D-Dur)',
+  urheber=[('composer', 'Franz Xaver Gruber (1818)'), ('lyricist', 'Joseph Mohr (1816)')],
+  rechte='gemeinfrei (Gruber † 1863, Mohr † 1848) – eigener Satz, frei verwendbar',
+  quelle='Beide Singstimmen nach dem als „Originalmelodie“ bezeichneten Notenbeispiel in Wikipedia (de) „Stille Nacht, heilige Nacht“ (zwei Stimmen, D-Dur 6/8, wie im Autograph Mohrs um 1820/25 mit Gitarre). Rechte Hand spielt beide Stimmen; linke Hand ersetzt die Gitarre. Welche Handschrift genau zugrunde liegt, nennt die Seite nicht.',
+  melodie_url=WIKI_DE + 'Stille_Nacht,_heilige_Nacht',
+  quinten=2, takt=(6, 8), metronom=('quarter', True, 44), tempo_viertel=66, schwierigkeit='mittel',
+  bezug="c''", sprache='deutsch',
+  ly="a8. h16 a8 fis4 r8 a8. h16 a8 fis4 r8 e'8. dis16 e8 cis4 r8 d8. cis16 d8 a4 r8 h4 h8 d8. cis16 h8 "
+     "a8. h16 a8 fis4 r8 h4 h8 d8. cis16 h8 a8. h16 a8 fis4 r8 cis'8. cis16 cis8 e8. d16 cis8 d4. fis4 r8 "
+     "d8. a16 fis8 a8. g16 e8 d4.~ d4 r8",
+  bezug2="c'",
+  ly2="fis8. g16 fis8 d4 r8 fis8. g16 fis8 d4 r8 g8. fis16 g8 e4 r8 fis8. e16 fis8 fis4 r8 g4 g8 h8. a16 g8 "
+      "fis8. g16 fis8 d4 r8 g4 g8 h8. a16 g8 fis8. g16 fis8 d4 r8 e8. e16 e8 g8. fis16 e8 fis4. a4 r8 "
+      "fis8. fis16 d8 fis8. e16 cis8 d4.~ d4 r8",
+  text='Stil -- _ le Nacht! Hei -- li -- ge Nacht! Al -- _ les schläft; ein -- _ sam wacht nur das trau -- te hei -- li -- ge Paar. '
+       'Hol -- der Knab im lo -- cki -- gen Haar, schlaf in himm -- li -- scher Ruh! _ Schlaf _ in himm -- li -- scher Ruh!',
+  akkorde='D | D | A7 | D | G | D | G | D | A7 | D | D:6 A7:6 | D')
