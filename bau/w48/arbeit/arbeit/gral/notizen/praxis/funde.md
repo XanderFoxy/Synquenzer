@@ -20,3 +20,16 @@
 - Jeffrey Hamelman, Bread: A Baker's Book of Techniques and Recipes (2004); Leiter King Arthur Bakery (en.wikipedia)
 - Ken Forkish, Flour Water Salt Yeast (Ten Speed 2012)
 - Rose Levy Beranbaum, The Cake Bible (1988); Reverse-Creaming-Methode
+## Musik
+- Diether de la Motte, Harmonielehre: Bärenreiter + dtv 1976; dtv 2004 ISBN 3-423-30166-X; 18. Aufl. Bärenreiter 2018 ISBN 978-3-7618-2115-2; "Schriften zählen zur Standardliteratur für Studierende der Musik" (de.wikipedia)
+- Wieland Ziegenrücker, ABC Musik. Allgemeine Musiklehre, 6. Aufl. Breitkopf & Härtel 2009, ISBN 978-3-7651-0309-4 (446 Lehrsätze); Praktische Musiklehre 3 Bde mit CD 2006–2010 (de.wikipedia)
+- Stefan Kostka (Tonal Harmony mit Dorothy Payne) – Artikel ohne Buchdetails; aus Wissen: Standard-Lehrbuch US-Colleges
+- Mark Levine, The Jazz Theory Book (1995): "staple in jazz theory", >750 Notenbeispiele (en.wikipedia). dt. "Das Jazz Theorie Buch" Advance Music (aus Wissen)
+- Bob Katz, Mastering Audio: The Art and the Science (Focal Press 2007, 2. Aufl.; 1. 2002 aus Wissen); "von manchen als definitive work on mastering" (Sound On Sound); K-System (en.wikipedia)
+- Bobby Owsinski, The Mixing Engineer's Handbook 6. Aufl. 2025 (1. 1999); Mastering Engineer's Handbook 5. Aufl. 2024 (en.wikipedia)
+- Michael Dickreiter: Handbuch der Tonstudiotechnik, De Gruyter 2014, 2 Bde, "Standardwerk Tonstudiotechnik" (de.wikipedia); für Tonstudio-/Rundfunkberufe
+- Richard Miller, The Structure of Singing: System and Art in Vocal Technique (Schirmer 1986); Oberlin-Professor (en.wikipedia)
+- Cathrine Sadolin, Complete Vocal Technique (Shout Publications, Kopenhagen 2008); CVI seit 2005, 528 autorisierte Lehrer, >30 Länder (en.wikipedia)
+- Peter Bursch: "Peter Bursch's Gitarrenbuch" 1975 Bestseller; Okt. 1997 Auszeichnung für 1 Mio verkaufte Ex.; "Gitarrenlehrer der Nation" (de.wikipedia)
+- Ferdinand Beyer (1803–1863): Vorschule im Klavierspiel op. 101 (1851), "bis heute von Lehrern verwendet" (de.wikipedia) -> gemeinfrei
+- Kenny Werner, Effortless Mastery: >90.000 verkauft (Stand 2014), 20th anniversary ed. 2016 (en.wikipedia)

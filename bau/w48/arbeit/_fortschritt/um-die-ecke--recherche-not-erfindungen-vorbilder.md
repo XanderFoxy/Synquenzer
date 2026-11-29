@@ -15,3 +15,4 @@
 - ERLEDIGT teilA_3.json (ne13-ne19 frugal). Teil A = 19 Kniffe. Nächster: teilB_vorbilder.json aus daten/vorbild-buecher.json + buecher-*.json zusammenstellen
 - Teil B: Kandidaten aus daten/buecher-*.json in bau-not-und-vorbilder.json/kandidaten_auszug.txt gesammelt; schreibe teilB_vorbilder.json (14 Einträge + nicht_gefunden)
 - ERLEDIGT teilB_vorbilder.json (14 Vorbilder + 5 nicht gefunden) via teilB_bau.py. Nächster: zusammenführen -> daten/not-und-vorbilder.json + Prüfung
+- ERLEDIGT daten/not-und-vorbilder.json (19 Kniffe, 18 geprüft=95%, 14 Vorbilder). Nächster: Wikipedia-Links prüfen, dann Bericht

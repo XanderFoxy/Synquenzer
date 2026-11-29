@@ -166,6 +166,15 @@ const SZ = {
     await pk.tap({ force: true }); await p.waitForTimeout(300); const msPause = await p.evaluate(() => window.__wl);
     return { uhrAn, uhrWeg, uhrZurueck, uhrPause, msAn, msNachWeg, labelNachWeg: label, msWieder, msPause, fehler };
   },
+  async blip(b) { // kurzes Umschalten (< 0,3 s, z. B. beim Mikrofon-Holen) darf die Übung nicht anhalten
+    const { p, fehler } = await neu(b);
+    await p.goto(U + '#uebung/vokal-leiter'); await p.waitForSelector('.tr-start'); await schneller(p);
+    await p.locator('.tr-start').tap(); await inDurchgang(p, 1, /Jetzt du/);
+    await p.evaluate(async () => { for (const c of window.__ctxe) { await c.suspend(); setTimeout(() => c.resume(), 80); } }); await p.waitForTimeout(700);
+    const z = await zustand(p);
+    const letzte = await naechsterFertig(p, 0);
+    return { z, letzte, fehler };
+  },
   async msTon(b) { // Mitsingen: Anruf/Mitteilungston hält den Ton an, Seite bleibt sichtbar
     const { p, fehler } = await neu(b);
     await p.goto(U + '#mitsingen/the-wall'); await p.waitForTimeout(500);

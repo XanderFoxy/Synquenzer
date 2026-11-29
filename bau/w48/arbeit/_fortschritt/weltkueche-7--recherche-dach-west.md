@@ -35,3 +35,9 @@ Stand: Start 29.11.
 ## Stand 6 (BE, NL fertig)
 - FERTIG: BE.json (Referenz Moules-frites; 3 neu: Lütticher Waffeln, Waterzooi, Chicons au gratin; 1 Korrektur Beinote Carbonade), NL.json (Referenz Stamppot; 3 neu: Matjes/Hollandse Nieuwe, Bitterballen, Stroopwafels)
 - Nächster: FR (Bœuf bourguignon, Coq au vin, Blanquette, Cassoulet, Quiche lorraine, Crêpes, Croissant, Crème brûlée), dann MC, AD, Zusammenführen
+## FR Recherche (Zwischenstand, gesichert)
+- Referenz FR = Bœuf bourguignon (NEU): Ipsos bva 2026 „Plat qui représente le mieux la France à travers le monde": Bourguignon 46 %, Cassoulet 27 %, Blanquette 23 %, Escargots/Raclette 18 % (n=1000); Ipsos 2025: 39/31/22, Confit 20 %
+  URLs: https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf ; https://www.ipsos.com/fr-fr/boeuf-bourguignon-cassoulet-et-blanquette-de-veau-les-3-plats-ambassadeurs-de-la-france
+- Pot-au-feu: National Geographic „national dish", Raymond Blanc „most celebrated dish" (en.wiki) -> Streit nennen
+- Fakten: Bourguignon 1867 Larousse, erst im 20. Jh. als burgundisch, Julia Child 1961; Coq au vin erst frühes 20. Jh. dokumentiert (1906 Richardin), Legende Caesar; Blanquette: Fleisch blanchiert, Eigelb-Sahne-Zitrone; Cassoulet: Legende 1355 Belagerung Castelnaudary (keine Belagerung), Trinität Castelnaudary/Carcassonne/Toulouse, Confrérie 1970; Quiche: 1586 Karl III. Lothringen, Wort 1605 lothr./1805 frz., evtl. von „Kuchen", trad. ohne Käse; Crêpes: Chandeleur 2.2., Galette Buchweizen; Croissant: Kipferl 13. Jh., August Zang Boulangerie Viennoise 1838/39 Paris, erstes Rezept 1905, Türkenlegende ohne Belege; Crème brûlée: Massialot 1691, burnt cream 1702, Trinity 1879, 1980er Le Cirque
+- fr.wikipedia NICHT erreichbar

@@ -1,0 +1,1522 @@
+{
+ "bereich": "Erfindungsreichtum aus der Not – wahre Geschichten genialer Improvisation – und Xanders Vorbild-Bücher",
+ "stand": "Nov 2026",
+ "hinweis": "Teil A sind Geschichten, keine Bauanleitungen: titel = die Geschichte, kniff = die Idee, warum = das Prinzip, heute = wie man das Prinzip im Alltag nutzt. ‚schritte‘ erzählt den Ablauf der Geschichte. Keine Markennamen in Titeln und Texten; Bilder: keine frei lizenzierte Datei geprüft (Commons war aus dieser Sitzung nicht erreichbar), die App zeichnet eigene Illustrationen.",
+ "felder_extra": {
+  "art": "immer ‚geschichte‘",
+  "jahr": "wann es passierte",
+  "ort": "wo",
+  "heute": "Brücke in den Alltag",
+  "wusstest_du": "Zusatzwissen (optional)",
+  "siehe_auch": "Querverweis auf Kniffe anderer Bereiche (optional)",
+  "beleg_hinweis": "was genau ungeprüft ist (optional)"
+ },
+ "zaehlung": {
+  "kniffe": 19,
+  "geprueft": 18,
+  "aus_wissen": 1,
+  "anteil_geprueft": 0.95,
+  "vorsicht": 4,
+  "finger_weg": 0,
+  "vorbilder": 14
+ },
+ "unterthemen": [
+  {
+   "id": "notfall",
+   "titel": "Wenn nichts mehr geht",
+   "beschreibung": "Raumfahrt-Pannen und das MacGyver-Denken: Mit dem lösen, was gerade da ist.",
+   "bild_idee": "Klebebandrolle und Planet",
+   "kniffe": [
+    "ne01",
+    "ne02",
+    "ne03"
+   ],
+   "beste_wahl": "ne01"
+  },
+  {
+   "id": "eingesperrt",
+   "titel": "Erfinderisch hinter Mauern",
+   "beschreibung": "Zwei wahre Fluchtgeschichten – nur erzählt, keine Anleitung: Was Menschen aus Bettlatten, Seife und Regenmänteln machten.",
+   "bild_idee": "Schlüsselloch mit Flügel",
+   "kniffe": [
+    "ne04",
+    "ne05"
+   ],
+   "beste_wahl": "ne04"
+  },
+  {
+   "id": "mangelkueche",
+   "titel": "Küche aus der Not",
+   "beschreibung": "Ersatzkaffee, Rübenzucker, Margarine, Kochkiste – und ein Ersatz, der schiefging.",
+   "bild_idee": "Tasse mit Ähre",
+   "kniffe": [
+    "ne06",
+    "ne07",
+    "ne08",
+    "ne09",
+    "ne10",
+    "ne11",
+    "ne12"
+   ],
+   "beste_wahl": "ne07"
+  },
+  {
+   "id": "frugal",
+   "titel": "Viel aus wenig",
+   "beschreibung": "Frugale Erfindungen aus Indien, Nigeria, Brasilien, Kuba und einem Uni-Labor: billig, einfach, genial.",
+   "bild_idee": "Tontopf mit Tropfen",
+   "kniffe": [
+    "ne13",
+    "ne14",
+    "ne15",
+    "ne16",
+    "ne17",
+    "ne18",
+    "ne19"
+   ],
+   "beste_wahl": "ne15"
+  }
+ ],
+ "kniffe": [
+  {
+   "id": "ne01",
+   "unterthema": "notfall",
+   "art": "geschichte",
+   "jahr": "1970",
+   "ort": "Weltraum, auf dem Weg zum Mond",
+   "titel": "Der Briefkasten, der drei Astronauten rettete",
+   "ziel": "Drei Astronauten müssen vier Tage in einer Mondfähre überleben, die nur für zwei Leute und zwei Tage gebaut war – und die Luft füllt sich mit Kohlendioxid.",
+   "ueblicher_weg": "Passende Ersatzteile benutzen. Die gab es nicht: Die Filterpatronen der Fähre reichten nicht, und die vielen Patronen aus der Kapsel hatten eine andere Form und Größe.",
+   "kniff": "Ingenieure in Houston legten alles auf den Tisch, was auch an Bord lag, und bauten daraus einen Adapter: Plastikhüllen aus Handbüchern, Gewebeklebeband und ein paar andere Teile. Die Bauanleitung wurde den Astronauten eine Stunde lang über Funk vorgelesen. Spitzname des Gebildes: „der Briefkasten“.",
+   "schritte": [
+    "11. April 1970: Apollo 13 startet zum Mond.",
+    "Zwei Tage später explodiert ein Sauerstofftank. Strom und Lebenserhaltung im Hauptteil fallen aus, die drei ziehen in die kleine Mondfähre um.",
+    "Die Luft wird von Patronen mit Lithiumhydroxid gereinigt – in der Fähre gibt es zu wenige, die aus der Kapsel passen nicht.",
+    "Am Boden basteln Ingenieure nur mit Dingen, die es auch im Raumschiff gibt.",
+    "Ein Funker liest die Schritte vor, zwei Astronauten bauen mit. Der Kohlendioxid-Wert fällt sofort.",
+    "17. April 1970: Die Kapsel landet sicher im Südpazifik."
+   ],
+   "warum": "Lithiumhydroxid bindet Kohlendioxid chemisch – dafür ist die Form der Patrone egal. Wichtig ist nur, dass die Luft durch das Pulver strömt. Der Adapter tat nichts anderes, als den Luftstrom des Gebläses durch die ‚falsche‘ Patrone zu lenken. Prinzip: Trenne, was ein Teil TUT, von seiner Form. Und: Erst aufschreiben, was wirklich da ist, dann planen.",
+   "heute": "Passt ein Teil nicht, frag: Welche Aufgabe hat es eigentlich? Oft reicht ein Übergangsstück aus Pappe und Klebeband, damit Luft, Wasser oder Licht dorthin kommt, wo es hin soll.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 60,
+    "hinweis": "Das Vorlesen der Bauanleitung über Funk dauerte etwa eine Stunde."
+   },
+   "kaufen": [],
+   "grenzen": "Es hat nur geklappt, weil Hunderte Fachleute am Boden mitdachten und genau wussten, was an Bord lag. Ohne dieses Wissen hilft auch Klebeband nicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Apollo 13 – Abschnitt zum Kohlendioxid-Filter",
+     "url": "https://en.wikipedia.org/wiki/Apollo_13"
+    },
+    {
+     "titel": "Wikipedia (deutsch): Apollo 13",
+     "url": "https://de.wikipedia.org/wiki/Apollo_13"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "ne02",
+   "unterthema": "notfall",
+   "art": "geschichte",
+   "jahr": "1972",
+   "ort": "Auf dem Mond",
+   "titel": "Ein Kotflügel aus Landkarten",
+   "ziel": "Das Mondauto braucht wieder einen Kotflügel, sonst schleudern die Räder Mondstaub über Astronauten, Armaturen und Funkgeräte.",
+   "ueblicher_weg": "Ein Ersatzteil anbauen – auf dem Mond gibt es keines. Erster Versuch: das abgebrochene Stück mit Klebeband wieder ankleben.",
+   "kniff": "Weil Klebeband auf dem staubigen Teil nicht hielt, bauten die Astronauten einen neuen Kotflügel aus ihren steifen, beschichteten Landkarten, etwas Gewebeband und zwei Klemmen, die eigentlich eine Lampe in der Mondfähre hielten.",
+   "schritte": [
+    "Apollo 17, Dezember 1972: Ein Astronaut bleibt mit dem Hammerstiel an der Verlängerung des Kotflügels hängen – sie bricht ab.",
+    "Die beiden kleben sie mit Band wieder an. Auf dem Staub hält das Band nicht, nach etwa einer Stunde Fahrt ist das Teil weg.",
+    "Ohne Kotflügel sind sie bald voller Staub.",
+    "Vor dem zweiten Ausflug bauen sie aus Karten, Band und zwei Lampen-Klemmen einen Ersatz.",
+    "Der Ersatz hält. Die Karten kamen mit zur Erde und liegen heute in einem Museum in Washington."
+   ],
+   "warum": "Ein Kotflügel muss nur eine steife Fläche sein, die den Staub nach unten lenkt – genau das ist eine beschichtete Karte. Und: Klebeband haftet nicht auf Staub, Fett oder Nässe, weil der Kleber dann nur die Schmutzschicht festhält statt das Teil. Klemmen halten dagegen durch Druck, egal wie schmutzig die Fläche ist.",
+   "heute": "Hält Kleben nicht (staubig, ölig, nass), lieber klemmen, binden oder schrauben – oder die Fläche erst gründlich säubern.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Die Lösung war nur für ein paar Ausfahrten gedacht. Vor dem Rückflug wurde sie wieder abgebaut, weil die Klemmen in der Fähre gebraucht wurden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Lunar Roving Vehicle – Abschnitt zu den Pannen",
+     "url": "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne03",
+   "unterthema": "notfall",
+   "art": "geschichte",
+   "jahr": "1985–1992",
+   "ort": "Fernsehserie aus den USA",
+   "titel": "Das MacGyver-Prinzip",
+   "ziel": "Ein Problem lösen, obwohl das richtige Werkzeug fehlt.",
+   "ueblicher_weg": "Das passende Werkzeug suchen, kaufen oder auf Hilfe warten.",
+   "kniff": "Die Serienfigur MacGyver trägt nur ein Taschenmesser und Klebeband bei sich und fragt bei allem, was herumliegt: Was KANN das, statt: Wofür ist das gedacht? Seine Basteleien hießen bei Fans „MacGyverisms“; seit 2015 führt ein großes englisches Wörterbuch „to MacGyver“ als Verb für „improvisiert reparieren“.",
+   "schritte": [
+    "1985 startet die Serie: Ein Held, der lieber tüftelt als kämpft und keine Schusswaffe trägt.",
+    "Die Autoren holen sich Ideen von wissenschaftlichen Beratern, echten Ereignissen und Zuschauern.",
+    "Gefährliche Chemie zeigt die Serie absichtlich falsch oder lässt einen Schritt weg.",
+    "Aus dem Namen wird ein Wort: Wer etwas aus Kram repariert, hat es „gemacgyvert“."
+   ],
+   "warum": "Die Psychologie nennt die Bremse im Kopf „funktionale Gebundenheit“: Wir sehen Dinge nur in ihrer üblichen Aufgabe. Im berühmten Kerzenversuch von Karl Duncker (1945) sollten Leute eine Kerze an die Wand bringen – mit Kerze, Reißzwecken und Streichhölzern in Schachteln. Kaum jemand kam darauf, die leere Schachtel als Halter an die Wand zu pinnen. Wer Dinge nach ihren Eigenschaften (steif, hohl, leitet, saugt) betrachtet statt nach ihrem Namen, findet solche Lösungen viel öfter.",
+   "heute": "Übung: Nimm einen Gegenstand und zähle fünf Eigenschaften auf, nicht seinen Zweck. Eine Schachtel ist: steif, hohl, leicht, beschreibbar, stapelbar.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostet nichts außer Nachdenken."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Die Serie ist erfunden. Vieles, was dort in Sekunden klappt, würde in echt länger dauern, gar nicht funktionieren oder gefährlich sein.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Fernsehtricks mit Chemikalien, Strom oder Feuer nicht nachmachen – die Serie hat solche Einzelheiten absichtlich verändert oder weggelassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): MacGyver (1985 TV series) – „MacGyver“ und „MacGyverism“",
+     "url": "https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)"
+    },
+    {
+     "titel": "Wikipedia (englisch): Functional fixedness – Kerzenversuch von Duncker",
+     "url": "https://en.wikipedia.org/wiki/Functional_fixedness"
+    },
+    {
+     "titel": "Wikipedia (deutsch): Funktionale Gebundenheit",
+     "url": "https://de.wikipedia.org/wiki/Funktionale_Gebundenheit"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne04",
+   "unterthema": "eingesperrt",
+   "art": "geschichte",
+   "jahr": "1944–1945",
+   "ort": "Schloss Colditz, Sachsen",
+   "titel": "Ein Segelflugzeug aus Bettlatten",
+   "ziel": "Britische Kriegsgefangene wollen aus einem streng bewachten Schloss fliehen – über den Fluss, 60 Meter tiefer.",
+   "ueblicher_weg": "Tunnel graben. Genau darauf achteten die Wachen aber – sie schauten nach unten, nicht nach oben.",
+   "kniff": "Auf dem Dachboden über der Kapelle bauten sie heimlich ein Segelflugzeug für zwei Personen: Rippen aus Bettlatten, Holme aus Dielenbrettern, Steuerseile aus Stromkabeln ungenutzter Räume, bespannt mit karierten Schlafsäcken. Die Theorie stand in einem Flugzeugbau-Buch aus der Gefängnisbücherei.",
+   "schritte": [
+    "Ein Offizier bemerkt: Das Kapellendach ist von den Wachen aus nicht zu sehen.",
+    "Zwei Tüftler leiten den Bau, zwölf Helfer arbeiten mit. Eine falsche Wand versteckt die Werkstatt.",
+    "Über 30 Flügelrippen entstehen, vor allem aus Bettlatten. Die Spannweite: rund 10 Meter, Gewicht: 110 kg.",
+    "Gekochte Hirse aus den Lagerrationen dichtet den Stoff ab.",
+    "Starten sollte es mit Schwung von einer fallenden, mit Beton gefüllten Badewanne.",
+    "Im April 1945 wird das Lager befreit, bevor der Segler je fliegt.",
+    "2000 fliegt ein Nachbau erfolgreich – zwei der alten Erbauer schauen zu. 2012 startet ein ferngesteuerter Nachbau vom echten Dach und landet sicher auf einer Wiese jenseits des Flusses."
+   ],
+   "warum": "Ein Segelflugzeug braucht keinen Motor, nur einen leichten Rahmen, Flügel mit dem richtigen Querschnitt (Profil) und Anfangsschwung. Dann trägt die Luft. Das Material ist zweitrangig, solange es leicht und steif genug ist. Stoff allein lässt Luft durch – ein stärkehaltiger Brei macht ihn dicht und straff, ähnlich wie früher Spannlack. Prinzip: Wer die Physik versteht, kann das Material frei wählen.",
+   "heute": "Vor dem Basteln erst verstehen, WORAUF es ankommt (hier: Profil, Gewicht, Schwung) – dann darf das Material billig sein.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Das Original ist nie geflogen; ob die Flucht geklappt hätte, weiß niemand. Erst die Nachbauten zeigten, dass die Bauweise trägt.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur als Geschichte. Selbst gebaute Fluggeräte, die Menschen tragen, sind lebensgefährlich und brauchen in Deutschland eine Zulassung. Zum Ausprobieren: Papier- oder Balsaflieger.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Colditz Cock",
+     "url": "https://en.wikipedia.org/wiki/Colditz_Cock"
+    },
+    {
+     "titel": "Wikipedia (deutsch): Schloss Colditz",
+     "url": "https://de.wikipedia.org/wiki/Schloss_Colditz"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "ne05",
+   "unterthema": "eingesperrt",
+   "art": "geschichte",
+   "jahr": "1962",
+   "ort": "Gefängnisinsel in der Bucht von San Francisco",
+   "titel": "Köpfe aus Seife, ein Floß aus Regenmänteln",
+   "ziel": "Drei Häftlinge wollen von einer Gefängnisinsel fliehen, ohne dass in der Nacht jemand ihr Fehlen bemerkt.",
+   "ueblicher_weg": "Aus diesem Gefängnis galt Flucht als unmöglich: Gitter, Wachen, kaltes Wasser mit starker Strömung.",
+   "kniff": "Sie formten aus Seife, Zahnpasta, Betonstaub und Klopapier Köpfe mit echten Haaren vom Friseurboden, die in den Betten ‚schliefen‘. Aus über 50 Regenmänteln nähten sie ein Schlauchboot und Schwimmwesten und pumpten es mit einer umgebauten Ziehharmonika auf.",
+   "schritte": [
+    "Ein halbes Jahr lang erweitern sie nachts die Lüftungsöffnungen unter ihren Waschbecken – mit Löffeln, alten Sägeblättern und einem Bohrer aus einem Staubsaugermotor.",
+    "Ein Akkordeon in der Musikstunde übertönt den Lärm; bemalte Pappe verdeckt die Löcher.",
+    "In einem leeren Gang über den Zellen entsteht die geheime Werkstatt. Ideen holen sie sich aus Bastelzeitschriften.",
+    "11. Juni 1962: Die Puppenköpfe liegen in den Betten, drei Männer klettern über das Dach. Ein vierter bleibt zurück – sein Loch war zu eng geworden.",
+    "Sie paddeln los. Gefunden wurden sie nie. Das FBI hält es für sehr wahrscheinlich, dass sie im eiskalten Wasser ertranken."
+   ],
+   "warum": "Ein Regenmantel ist gummierter, wasserdichter Stoff – im Grunde dasselbe Material wie ein Schlauchboot. Ein Akkordeon hat einen Blasebalg, also eine Luftpumpe. Wer Dinge nach ihrem Material und ihrer Mechanik betrachtet statt nach ihrem Namen, sieht plötzlich Ersatzteile überall.",
+   "heute": "Bei jedem kaputten Ding fragen: Aus welchem Stoff ist das, und welche Mechanik steckt drin? Ein alter Regenmantel taugt als Plane, ein Blasebalg als Pumpe.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null,
+    "hinweis": "Die Vorbereitung dauerte etwa sechs Monate."
+   },
+   "kaufen": [],
+   "grenzen": "Kein Vorbild: Es war der Ausbruch verurteilter Straftäter, und er endete vermutlich tödlich. Erzählt wird er nur wegen des Erfindergeists. Was aus den drei Männern wurde, ist bis heute nicht geklärt.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): June 1962 Alcatraz escape attempt",
+     "url": "https://en.wikipedia.org/wiki/June_1962_Alcatraz_escape_attempt"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne06",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "ab etwa 1680, verstärkt 1781 und ab 1806",
+   "ort": "Mitteleuropa",
+   "titel": "Muckefuck: Kaffee ohne Kaffeebohne",
+   "ziel": "Ein warmes, braunes, röstig-bitteres Getränk am Morgen – auch wenn Bohnenkaffee zu teuer oder gar nicht zu haben ist.",
+   "ueblicher_weg": "Bohnenkaffee kaufen. Der war lange ein teures Luxusgut: In Preußen gab es ab 1781 ein staatliches Kaffeemonopol, ab 1806 sperrte Napoleons Kontinentalsperre die Einfuhr aus Übersee.",
+   "kniff": "Heimische Pflanzenteile rösten und mahlen wie Kaffeebohnen: Wurzeln der Wegwarte (Zichorie), gekeimte Gerste (Malzkaffee), Roggen, Eicheln, Bucheckern oder Löwenzahnwurzeln. Aufgebrüht wird das Pulver genau wie Kaffee.",
+   "schritte": [
+    "Um 1680 verbreitet sich Bohnenkaffee in Mitteleuropa – und gleich danach der billigere Zichorienkaffee aus der Wurzel der Wegwarte.",
+    "1781 macht Preußen Kaffee zum Staatsgeschäft, er wird teuer. Leute rösten Gerste und Roggen.",
+    "Ab 1806 kommt durch die Kontinentalsperre kaum noch Ware aus Übersee: Ersatzkaffee wird Alltag.",
+    "In Kriegs- und Notzeiten wird Bohnenkaffee wieder gestreckt oder ganz ersetzt.",
+    "Heute steht Getreidekaffee als Pulver ganz normal im Supermarkt."
+   ],
+   "warum": "Der typische Kaffeegeschmack kommt zum großen Teil aus dem Rösten: Bei starker Hitze reagieren Zucker und Eiweiß in der Pflanze zu braunen, röstig-bitteren Stoffen. Das passiert bei Gerste oder Zichorienwurzel ähnlich wie bei der Kaffeebohne – deshalb schmeckt das Getränk ‚kaffeeig‘. Was fehlt, ist das Koffein: Getreide und Zichorie enthalten keines.",
+   "wusstest_du": "Woher das Wort kommt, ist umstritten. Oft hört man, es komme vom französischen „mocca faux“ (falscher Mokka). Der Duden sieht den Ursprung dagegen im Rheinland: „Mucken“ für braunen Holzmulm und „fuck“ für faul – also ein spöttisches Wort für dünnen Kaffee.",
+   "heute": "Getreidekaffee ist gut für abends oder für Kinder, weil er nicht wach hält. Mit aufgeschäumter Milch wird daraus ein ‚Milchkaffee‘ ohne Koffein.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Preise für Getreidekaffee in dieser Runde nicht geprüft; er gehört im Supermarkt meist zu den günstigeren Heißgetränken."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Getreidekaffee (löslich)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=getreidekaffee"
+    },
+    {
+     "was": "Zichorienkaffee",
+     "wo": "Supermarkt oder online",
+     "link": "https://www.amazon.de/s?k=zichorienkaffee"
+    }
+   ],
+   "grenzen": "Es schmeckt milder und runder, aber nicht wie guter Bohnenkaffee – und es macht nicht wach. Wer Koffein will, ist mit löslichem Bohnenkaffee besser bedient.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Kaffeeähnliches Getränk (Kaffee-Ersatz, Malz-, Zichorienkaffee, Muckefuck)",
+     "url": "https://de.wikipedia.org/wiki/Kaffeeähnliches_Getränk"
+    },
+    {
+     "titel": "Wikipedia: Kontinentalsperre (Abschnitt Ersatzstoffe)",
+     "url": "https://de.wikipedia.org/wiki/Kontinentalsperre"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "siehe_auch": [
+    "kueche.json: k01 (Café-Latte aus löslichem Pulver)"
+   ]
+  },
+  {
+   "id": "ne07",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "1747–1813",
+   "ort": "Berlin und Kunern in Schlesien",
+   "titel": "Zucker aus der Futterrübe",
+   "ziel": "Süßen wie mit Rohrzucker aus Übersee – ohne Zuckerrohr, das in Europa nicht wächst.",
+   "ueblicher_weg": "Rohrzucker aus den Kolonien kaufen, der mit Schiffen kam und auf Plantagen von versklavten Menschen geerntet wurde.",
+   "kniff": "Zucker direkt aus einer heimischen Rübe gewinnen. Der Chemiker Marggraf wies 1747 Zucker in der Runkelrübe nach, sein Schüler Achard züchtete süßere Rüben und baute 1801 in Kunern die erste Rübenzuckerfabrik der Welt.",
+   "schritte": [
+    "1747: Andreas Sigismund Marggraf zeigt in Berlin, dass in der Runkelrübe Zucker steckt – und lässt es dabei.",
+    "Ab 1783 testet Franz Carl Achard viele Pflanzen und züchtet die Rübe weiter.",
+    "1799 bekommt er vom König 50.000 Taler. 1802 laufen in Kunern 250 Tonnen Rüben durch die Fabrik, vier Prozent werden zu Zucker.",
+    "Achard sieht im Rübenzucker auch eine Waffe gegen die Sklaverei.",
+    "Napoleons Kontinentalsperre macht Rohrzucker knapp. 1811 befiehlt er in Frankreich Rübenanbau auf 32.000 Hektar, 1812 gibt es dort schon 150 Fabriken.",
+    "1813 fällt die Sperre, billiger Rohrzucker kommt zurück, Achard stirbt 1821 arm. Doch die Zuckerrübe bleibt – bis heute."
+   ],
+   "warum": "Weißer Zucker ist Saccharose – ganz gleich, ob sie aus Zuckerrohr oder Zuckerrübe stammt. Nach dem Reinigen ist es chemisch derselbe Stoff, nur der Rohstoff ist ein anderer. Prinzip: Nicht das Produkt ersetzen, sondern denselben Stoff aus einer anderen Quelle holen.",
+   "heute": "Weißer Haushaltszucker schmeckt gleich, egal woher er kommt. Brauner Zucker schmeckt anders, weil noch Sirupreste (Melasse) daran haften – nicht weil er aus Rohr ist.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Rübenzucker war anfangs teurer als Rohrzucker und überlebte vielerorts nur dank Schutzzöllen. Erst bessere Züchtung machte ihn dauerhaft günstig.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Franz Carl Achard",
+     "url": "https://de.wikipedia.org/wiki/Franz_Carl_Achard"
+    },
+    {
+     "titel": "Wikipedia: Kontinentalsperre (Ersatzstoffe, Dekret von 1811)",
+     "url": "https://de.wikipedia.org/wiki/Kontinentalsperre"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "ne08",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "1869",
+   "ort": "Frankreich",
+   "titel": "Butter für Soldaten: die erste Margarine",
+   "ziel": "Ein Brotaufstrich wie Butter, der billiger ist und länger hält – für Soldaten und für arme Familien.",
+   "ueblicher_weg": "Butter. Die war teuer und wurde schnell ranzig.",
+   "kniff": "Kaiser Napoleon III. suchte einen haltbaren Butterersatz für seine Truppen. Der Chemiker Hippolyte Mège-Mouriès vermischte 1869 Milch, Wasser und Rindernierenfett zu einer streichfähigen Masse und nannte sie „preiswerte Butter“, später Margarine.",
+   "schritte": [
+    "Der Kaiser will Butterersatz für das Heer.",
+    "1869 hat Mège-Mouriès Erfolg: ein Gemisch aus Milch, Wasser und Rinderfett.",
+    "1871 verkauft er sein Patent – er hatte wenig Geschäftssinn.",
+    "Später kommen Pflanzenöle dazu. Heute sind in der Regel etwa 90 Prozent der Fette in Margarine pflanzlich.",
+    "In Deutschland musste Margarine bis 1985 Stärke enthalten, damit man sie mit einem Tropfen Jod von Butter unterscheiden konnte."
+   ],
+   "warum": "Butter ist im Kern feine Wassertröpfchen, eingeschlossen in Fett (eine Emulsion). Margarine baut genau diesen Aufbau nach, nur mit anderen Fetten. Ob sie streichfähig ist, hängt daran, bei welcher Temperatur die Fette weich werden – das lässt sich durch die Mischung einstellen.",
+   "heute": "Zum Braten und für viele Rührteige funktioniert Margarine wie Butter. Für den Geschmack zählt oft das Milchfett.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Geschmack ist nicht gleich. Fettarme Sorten (Halbfett) enthalten viel Wasser und taugen nicht zum Backen oder Braten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Margarine (Geschichte, Jodprobe bis 1985)",
+     "url": "https://de.wikipedia.org/wiki/Margarine"
+    },
+    {
+     "titel": "Wikipedia: Hippolyte Mège-Mouriès",
+     "url": "https://de.wikipedia.org/wiki/Hippolyte_Mège-Mouriès"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne09",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "1916/17",
+   "ort": "Deutsches Reich",
+   "titel": "Der Steckrübenwinter: Alles aus einer Rübe",
+   "ziel": "Satt werden, als Kartoffeln, Getreide und Fleisch fehlen.",
+   "ueblicher_weg": "Kartoffeln, Brot und Fleisch. Im Herbst 1916 halbierte eine Kartoffelfäule die Ernte, dazu kam die Seeblockade im Ersten Weltkrieg.",
+   "kniff": "Die Steckrübe (Kohlrübe), sonst Viehfutter, wurde zum Hauptnahrungsmittel – als Suppe, Auflauf, ‚Kotelett‘, Pudding, Marmelade und sogar als Brot. Spitzname: „Hindenburg-Knolle“.",
+   "schritte": [
+    "Vor dem Krieg kauft Deutschland etwa ein Drittel seiner Lebensmittel im Ausland.",
+    "Die britische Seeblockade schneidet den Nachschub ab; Bürokratie und falsche Preispolitik machen es schlimmer.",
+    "Der verregnete Herbst 1916 lässt die Kartoffeln faulen.",
+    "Im Winter kommt fast jede Mahlzeit aus Steckrüben.",
+    "Anfang 1918 gibt es in Deutschland rund 11.000 Ersatz-Lebensmittel."
+   ],
+   "warum": "Die Rübe wächst auch auf kargem Boden, lässt sich lange lagern und füllt den Magen mit Wasser, Stärke und Ballaststoffen. Weil sie selbst wenig Eigengeschmack hat, nimmt sie in Suppe, Brei oder Marmelade den Geschmack der Zutaten an.",
+   "heute": "Steckrübeneintopf ist heute ein günstiges Wintergericht – als Ergänzung, nicht als Ersatz für alles.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Ehrlich: Satt im Bauch hieß nicht gut ernährt. Die Rübe liefert wenig Energie und kaum Eiweiß oder Fett – viele Menschen hungerten trotzdem. Ein Ersatz, der nur den Magen füllt, ist kein gleichwertiges Essen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Steckrübenwinter",
+     "url": "https://de.wikipedia.org/wiki/Steckrübenwinter"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne10",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "1916–1918",
+   "ort": "Köln",
+   "titel": "Die Sojawurst des späteren Kanzlers",
+   "ziel": "Eine Großstadt im Krieg mit Brot und Wurst versorgen, obwohl Weizen und Fleisch fehlen.",
+   "ueblicher_weg": "Weizenbrot und Fleischwurst – beides war kaum noch zu bekommen.",
+   "kniff": "Konrad Adenauer, damals in der Kölner Stadtverwaltung und später der erste Bundeskanzler, ließ „Kölner Brot“ aus Reis-, Gersten- und Maismehl backen. 1918 erfand er eine Wurst auf Sojabasis, um die Stadt zu ernähren.",
+   "schritte": [
+    "Im Krieg kümmert sich Adenauer in Köln um die Versorgung der Bürger.",
+    "Statt Weizen kommen andere Mehle ins Brot.",
+    "Die Kölner finden es fade und nennen ihn spöttisch „Graupenauer“.",
+    "1918 folgt die Sojawurst.",
+    "Köln kommt besser durch die Hungerjahre 1918/19 als viele andere deutsche Städte."
+   ],
+   "warum": "Brot braucht vor allem Stärke – die liefern auch Reis, Gerste und Mais. Fleischwurst liefert vor allem Eiweiß – das steckt auch reichlich in Sojabohnen. Prinzip: Nicht das Lebensmittel ersetzen, sondern den Nährstoff, auf den es ankommt.",
+   "heute": "Das Prinzip steckt in jedem Pflanzen-Würstchen im Kühlregal: Eiweiß aus Soja oder Erbsen statt aus Fleisch.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Ohne Weizen-Kleber wird Brot fester und krümeliger; geschmeckt hat beides den Leuten damals wenig.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Steckrübenwinter (Abschnitt zu Adenauer und dem Kölner Brot)",
+     "url": "https://de.wikipedia.org/wiki/Steckrübenwinter"
+    },
+    {
+     "titel": "Wikipedia (englisch): Konrad Adenauer (Sojawurst 1918)",
+     "url": "https://en.wikipedia.org/wiki/Konrad_Adenauer"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne11",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "Ende 19. Jahrhundert bis 1949",
+   "ort": "Deutschland, zuletzt das blockierte West-Berlin",
+   "titel": "Die Kochkiste: Herd aus, Essen gart weiter",
+   "ziel": "Eintopf, Suppe oder Reis fertig garen, obwohl Brennholz, Kohle oder Strom knapp sind.",
+   "ueblicher_weg": "Den Topf stundenlang auf dem Herd köcheln lassen.",
+   "kniff": "Das Essen nur kurz aufkochen und den heißen Topf dann in eine Kiste stellen, die mit Heu, Stroh, Zeitungspapier oder Decken ausgestopft ist. Dort gart es ohne weitere Energie über Stunden fertig.",
+   "schritte": [
+    "Ende des 19. Jahrhunderts wird die Kochkiste verbreitet, um sparsames Haushalten zu zeigen – berufstätige Frauen kochen morgens an, mittags ist das Essen fertig.",
+    "Im Ersten Weltkrieg werben Kochbücher für sie, weil Brennstoff knapp ist.",
+    "1926 plant die berühmte Frankfurter Küche eine Kochkiste gleich mit ein.",
+    "1948/49, während der Berlin-Blockade, gibt es oft nur nachts kurz Strom: Gekocht wird in der Nacht, gar ist es am Mittag."
+   ],
+   "warum": "Zum Garen braucht Essen eine hohe Temperatur über eine gewisse Zeit – aber nicht ständig neue Energie. Ein heißer Topf verliert seine Wärme nur über die Oberfläche an die Luft. Die Dämmung bremst diesen Verlust so stark, dass die Speise lange heiß genug bleibt, um weiterzugaren.",
+   "heute": "Funktioniert auch heute: mit Decke und Karton oder mit einer gekauften Thermobox. Die Anleitung für zuhause steht in „Nur ein Gerät“.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ratgeber nennen 30 bis 50 Prozent weniger Energie beim Kochen – einheitlich gemessen ist das nicht."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null,
+    "hinweis": "Garzeit in der Kiste ist länger als auf dem Herd, aber man muss nicht danebenstehen."
+   },
+   "kaufen": [
+    {
+     "was": "Thermo-Kochbox oder Thermotopf",
+     "wo": "online oder Haushaltswarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=thermotopf"
+    }
+   ],
+   "grenzen": "Braten und Knusprigmachen gehen so nicht – nur Garen in Flüssigkeit. Kleine Mengen kühlen schneller ab als ein voller Topf.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Essen muss in der Kiste heiß bleiben. Ist es nach Stunden nur noch lauwarm, vor dem Essen noch einmal richtig aufkochen – im lauwarmen Bereich vermehren sich Keime. Gerichte mit Fleisch oder Reis nicht über Nacht lauwarm stehen lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Kochkiste",
+     "url": "https://de.wikipedia.org/wiki/Kochkiste"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "siehe_auch": [
+    "nur-ein-geraet.json: n09 (Kochkiste: Herd aus, Decke drum)",
+    "nur-ein-geraet.json: n08 (Thermobehälter als Mini-Kochkiste)"
+   ]
+  },
+  {
+   "id": "ne12",
+   "unterthema": "mangelkueche",
+   "art": "geschichte",
+   "jahr": "1977",
+   "ort": "DDR",
+   "titel": "Kaffee-Mix: Wenn der Ersatz die Maschine verstopft",
+   "ziel": "Kaffee für alle anbieten, obwohl das Geld für Bohnen aus dem Ausland fehlt.",
+   "ueblicher_weg": "Reinen Röstkaffee verkaufen – dafür brauchte der Staat Devisen, die er kaum hatte.",
+   "kniff": "Der Staat brachte eine Mischung mit 49 Prozent Ersatzkaffee auf den Markt, für 4 Mark je 125 Gramm statt 7,50 Mark für die billigste echte Sorte. Unter anderem war Erbsenmehl darin.",
+   "schritte": [
+    "In den 1970ern trinken die DDR-Bürger viel Kaffee – rund 3,6 Kilo pro Kopf und Jahr.",
+    "Nach einer Missernte in Brasilien 1975/76 steigt der Kaffeepreis auf dem Weltmarkt stark – die DDR müsste ein Vielfaches an Devisen ausgeben.",
+    "Die billigste echte Sorte verschwindet, dafür kommt der Kaffee-Mix.",
+    "In Gaststätten fallen Kaffeemaschinen aus: Das Eiweiß im Erbsenmehl quillt unter Hitze und Druck auf und verstopft die Filter.",
+    "Die Leute lehnen die Mischung ab, schreiben Beschwerden und erfinden Spottnamen. Viele lassen sich Kaffee im Westpaket schicken."
+   ],
+   "warum": "Ein Ersatz muss nicht nur ähnlich schmecken, sondern auch zum Weg passen, auf dem er benutzt wird. Eine Kaffeemaschine drückt heißes Wasser durch das Pulver. Kaffeepulver bleibt dabei körnig, Erbseneiweiß dagegen quillt und bildet eine dichte, klebrige Schicht – das Wasser kommt nicht mehr durch.",
+   "heute": "Bevor man etwas ersetzt, fragen: Muss es nur gleich schmecken – oder auch gleich durch die Maschine, in den Ofen, in die Form?",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "DDR-Preise 1977: 4 Mark (Mischung) gegen 7,50 Mark (billigste echte Sorte), jeweils 125 g."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Das ist die Geschichte eines Kniffs, der NICHT funktioniert hat – billiger ja, gleichwertig nein. Wichtig für das ganze Handbuch: Eine Abkürzung zählt nur, wenn das Ergebnis wirklich dasselbe ist.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Kaffeekrise in der DDR",
+     "url": "https://de.wikipedia.org/wiki/Kaffeekrise_in_der_DDR"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne13",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "Alltag in Südasien, als Begriff weltweit seit etwa 2010",
+   "ort": "Indien, Pakistan, Bangladesch",
+   "titel": "Jugaad: Die Kunst des Gut-genug",
+   "ziel": "Ein Problem lösen, obwohl Geld und passende Teile fehlen.",
+   "ueblicher_weg": "Ein fertiges, teures Produkt kaufen – oder auf eine Lösung von oben warten.",
+   "kniff": "„Jugaad“ (Hindi, etwa: geschickter Behelf) heißt: knappe Mittel klug und ungewöhnlich einsetzen. Bekanntestes Beispiel sind selbst gebaute Dorffahrzeuge aus Holzbrettern, Blech und Teilen alter Maschinen, angetrieben von einem Dieselmotor für Bewässerungspumpen.",
+   "schritte": [
+    "Auf dem Land fehlen Busse und Geld für Autos.",
+    "Mechaniker bauen aus Brettern, Blech und Teilen alter Geländewagen ein Fahrzeug, oft für umgerechnet nur einige hundert Dollar.",
+    "Den Antrieb liefert ein Pumpenmotor, der sonst Felder bewässert.",
+    "Die Fahrzeuge schaffen etwa 60 km/h und transportieren manchmal über 20 Menschen.",
+    "Heute lehren Wirtschaftsprofessoren Jugaad als Denkweise, und große Firmen nutzen sie, um Entwicklungskosten zu sparen."
+   ],
+   "warum": "Jugaad konzentriert sich auf die Kernaufgabe und lässt alles andere weg: Ein Fahrzeug muss fahren und laden können – Komfort, Verkleidung und Neuteile sind Zugabe. Der gleiche Motor kann Wasser pumpen oder Räder drehen, denn er liefert in beiden Fällen nur eine Drehbewegung.",
+   "heute": "Bei jedem Wunsch fragen: Was ist die eine Sache, die es wirklich können muss? Oft erledigt ein Gerät, das du schon hast, genau diese Sache.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Wikipedia nennt für ein Jugaad-Fahrzeug etwa 50.000 Rupien (rund 520 US-Dollar zum dort genannten Kurs)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Gut genug ist nicht immer sicher genug: Die Fahrzeuge haben oft schlechte Bremsen, Unfälle sind häufig. Bei Bremsen, Gas, Strom und Gesundheit ist Jugaad keine gute Idee.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Jugaad",
+     "url": "https://en.wikipedia.org/wiki/Jugaad"
+    },
+    {
+     "titel": "Wikipedia (englisch): Frugal innovation",
+     "url": "https://en.wikipedia.org/wiki/Frugal_innovation"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne14",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "2001 bis etwa 2005",
+   "ort": "Gujarat, Indien",
+   "titel": "Der Kühlschrank aus Ton",
+   "ziel": "Wasser, Milch und Gemüse kühl halten, wo es keinen Strom gibt oder er zu teuer ist.",
+   "ueblicher_weg": "Ein elektrischer Kühlschrank – teuer in Kauf und Betrieb und ohne Stromnetz nutzlos.",
+   "kniff": "Ein Töpfer aus Gujarat, Mansukhbhai Prajapati, baute einen ganzen Schrank aus gebranntem Ton: Oben steht Wasser, das langsam durch die Wände sickert und außen verdunstet – das kühlt das Innere, ganz ohne Strom.",
+   "schritte": [
+    "Im Januar 2001 zerstört ein schweres Erdbeben in Gujarat auch viele Tonwaren.",
+    "Laut seiner eigenen, oft erzählten Geschichte liest der Töpfer in der Zeitung eine Bildunterschrift wie „Kühlschrank der Armen zerbrochen“ – gemeint sind Wasserkrüge aus Ton.",
+    "Er tüftelt jahrelang an einem Schrank aus Ton mit Wasserbehälter oben und Fächern unten.",
+    "Der Tonkühlschrank wird in Indien bekannt und als Erfindung von unten ausgezeichnet."
+   ],
+   "warum": "Wenn Wasser verdunstet, nimmt es Wärme mit – dasselbe Prinzip wie Schwitzen. Gebrannter, aber unglasierter Ton ist porös: Er lässt Wasser langsam nach außen durch. Dort verdunstet es und entzieht dem Inneren Wärme. Uralte Wasserkrüge aus Ton (in Indien Matka oder Ghara) nutzen das bis heute.",
+   "heute": "Ein unglasierter Tonkrug hält Wasser auf dem Balkon im trockenen Sommer spürbar kühler als eine Glasflasche.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein verlässlicher Preis gefunden."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Er kühlt nur um einige Grad und nur, wenn die Luft trocken ist. Fleisch, Fisch und Milchprodukte brauchen dauerhaft echte Kühlschrank-Temperaturen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Pot-in-pot refrigerator – Prinzip und indische Tonkrüge",
+     "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Name des Erfinders, Erdbeben-Anlass und Auszeichnung aus Wissen, in dieser Runde nicht nachgeprüft (Websuche erschöpft, kein Wikipedia-Artikel gefunden). Das Kühlprinzip ist belegt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne15",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "1990er (Prinzip seit etwa 2500 v. Chr.)",
+   "ort": "Nordnigeria",
+   "titel": "Topf im Topf: Kühlen mit nassem Sand",
+   "ziel": "Tomaten, Paprika und Blattgemüse in der Wüstenhitze länger frisch halten, ganz ohne Strom.",
+   "ueblicher_weg": "Ein Kühlschrank – auf dem Land in Nordnigeria meist nicht zu haben. Gemüse verdarb in wenigen Tagen und musste schnell billig verkauft werden.",
+   "kniff": "Der Lehrer Mohammed Bah Abba aus einer Töpferfamilie stellte einen kleinen Tontopf in einen großen und füllte den Zwischenraum mit nassem Sand. Ein feuchtes Tuch kommt obendrauf. Das Innere wird bis zu 14 Grad kühler.",
+   "schritte": [
+    "Schon im alten Ägypten fächelten Menschen Wasserkrüge aus Ton, um sie zu kühlen. Die Idee geriet in Vergessenheit.",
+    "In den 1990ern holt Bah Abba sie zurück und lässt arbeitslose Töpfer die ersten 5.000 Doppeltöpfe herstellen.",
+    "Weil viele Menschen nicht lesen können, erklärt er die Erfindung mit einem gefilmten Theaterstück.",
+    "2001 bekommt er einen Preis über 75.000 Dollar und verbreitet die Töpfe in ganz Nigeria. Ein Paar kostet dort etwa 40 US-Cent."
+   ],
+   "warum": "Verdunstungskälte: Das Wasser im Sand wandert durch den porösen äußeren Topf nach außen und verdunstet. Für jedes Gramm verdunstetes Wasser wird viel Wärme verbraucht – sie wird dem Sand und dem inneren Topf entzogen. Je trockener und wärmer die Luft und je mehr Wind, desto stärker die Kühlung.",
+   "heute": "Für heiße, trockene Tage auf dem Balkon reicht schon eine Getränkeflasche in einem nassen Tuch im Luftzug – dasselbe Prinzip.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "In Nigeria etwa 40 US-Cent pro Paar (laut Wikipedia). Unglasierte Tontöpfe gibt es in Deutschland im Baumarkt oder Gartencenter; Preis hier nicht geprüft."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Unglasierte Terrakotta-Töpfe in zwei Größen",
+     "wo": "Baumarkt oder Gartencenter",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=terrakotta+topf+unglasiert"
+    }
+   ],
+   "grenzen": "Funktioniert gut nur bei trockener Luft (unter etwa 40 Prozent Luftfeuchte) und über 25 Grad – in einem feuchten deutschen Sommer kaum. Nicht für Fleisch, Milchprodukte oder Medikamente, die dauerhaft unter 20 Grad bleiben müssen; Zwiebeln, Knoblauch und Getreide mögen die Feuchte nicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Pot-in-pot refrigerator",
+     "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator"
+    },
+    {
+     "titel": "Wikipedia (englisch): Mohammed Bah Abba",
+     "url": "https://en.wikipedia.org/wiki/Mohammed_Bah_Abba"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "ne16",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "2002, weltweit ab 2011",
+   "ort": "Brasilien – später die Philippinen und viele andere Länder",
+   "titel": "Die Lichtflasche: eine Lampe aus Wasser",
+   "ziel": "Dunkle Hütten tagsüber hell machen – ohne Strom und ohne Fenster.",
+   "ueblicher_weg": "Elektrisches Licht anschalten, auch am Tag. Wer keinen Strom hat oder ihn nicht bezahlen kann, sitzt im Dunkeln.",
+   "kniff": "Der Mechaniker Alfredo Moser steckte eine durchsichtige Plastikflasche voll Wasser so durch ein Loch im Wellblechdach, dass die eine Hälfte draußen in der Sonne, die andere drinnen im Raum steckt. Das Wasser verteilt das Sonnenlicht im Zimmer.",
+   "schritte": [
+    "2001/02 gibt es in Brasilien eine Energiekrise mit vielen Stromausfällen.",
+    "Moser probiert, was Wasserflaschen mit Sonnenlicht machen, und setzt sie ins Dach.",
+    "Ein Schuss Chlorbleiche verhindert, dass Algen das Wasser trüben.",
+    "Ab 2011 verbreitet eine Stiftung auf den Philippinen die Idee, Nachbarn bauen und verdienen damit Geld.",
+    "Bis 2014 leuchten solche Flaschen in über einer Million Wohnungen weltweit; später kommen kleine Solarzellen dazu, damit sie auch nachts leuchten."
+   ],
+   "warum": "Wasser bricht Licht: Ein Lichtstrahl, der in die Flasche fällt, wird abgelenkt und tritt unten in alle Richtungen wieder aus – statt nur einen hellen Fleck auf dem Dach zu erzeugen, wird der ganze Raum beleuchtet. Bei Sonne ist das etwa so hell wie eine Glühbirne mit 40 bis 60 Watt.",
+   "heute": "Die Idee lebt in gekauften Tageslicht-Röhren für fensterlose Flure und Bäder – das sind Profi-Bauteile mit Abdichtung.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Flasche und Wasser kosten fast nichts; teuer wäre bei uns die fachgerechte Dachabdichtung."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Leuchtet nur, wenn die Sonne scheint, nachts gar nicht. Gedacht für dünne Wellblechdächer in warmen Ländern – für deutsche Ziegeldächer mit Dämmung ungeeignet, dort würde es undicht und feucht.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur als Geschichte – keine Löcher ins eigene Dach bohren. Arbeiten auf dem Dach sind gefährlich, und Chlorbleiche darf nie mit sauren Reinigern gemischt werden, weil dabei giftiges Gas entsteht.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Alfredo Moser",
+     "url": "https://en.wikipedia.org/wiki/Alfredo_Moser"
+    },
+    {
+     "titel": "Wikipedia (englisch): Liter of Light",
+     "url": "https://en.wikipedia.org/wiki/Liter_of_Light"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne17",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "2011–2017",
+   "ort": "Stanford (USA), gedacht für Feldstationen weltweit",
+   "titel": "Ein Mikroskop aus Papier",
+   "ziel": "Krankheitserreger wie Malaria-Parasiten sehen, auch dort, wo ein Labormikroskop unbezahlbar ist.",
+   "ueblicher_weg": "Ein Labormikroskop – teuer, empfindlich und oft mehr wert als ein Jahresgehalt.",
+   "kniff": "Der Forscher Manu Prakash entwarf ein Faltmikroskop aus einem gestanzten Karton, einer winzigen Glaskugel als Linse und einer LED. Es wiegt 8 Gramm, vergrößert 140-fach und kostet an Material weniger als einen US-Dollar. Später kam eine Zentrifuge aus Papier dazu, die wie ein Schwirrknopf-Spielzeug mit Schnüren gedreht wird.",
+   "schritte": [
+    "2011 sieht Prakash auf einer Forschungsstation in Thailand ein teures Mikroskop, das niemand anzufassen wagt.",
+    "Er will ein Gerät, das robust ist und das die Leute selbst zusammenbauen – damit es ihnen gehört.",
+    "Das Faltmikroskop passt auf einen A4-Bogen und ist in etwa sieben Minuten gefaltet.",
+    "Mit Magneten lässt es sich vor eine Handykamera setzen, um Fotos zu machen.",
+    "Mit derselben Denkweise entsteht die Papierzentrifuge, die Blut für einen Malaria-Test trennt."
+   ],
+   "warum": "Das Prinzip ist über 350 Jahre alt: Antoni van Leeuwenhoek sah die ersten Einzeller mit einer winzigen, kugelförmigen Linse dicht vor dem Auge. Je kleiner und runder die Linse, desto stärker biegt sie das Licht und desto stärker vergrößert sie. Den teuren Rest eines Mikroskops – Stativ, Tisch, Linsensystem – ersetzt gefaltetes Papier, das Linse und Probe im richtigen Abstand hält.",
+   "heute": "Für Kinder ein toller Einstieg: Ein Faltmikroskop-Bausatz kostet einen Bruchteil eines Labormikroskops und zeigt Zwiebelzellen, Pollen und Wassertierchen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Materialkosten laut Erfindern unter 1 US-Dollar; fertige Bausätze im Handel kosten deutlich mehr. Preise in dieser Runde nicht geprüft."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 7,
+    "hinweis": "Zusammenbau laut Wikipedia in etwa sieben Minuten."
+   },
+   "kaufen": [
+    {
+     "was": "Faltmikroskop aus Papier (Bausatz)",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=papiermikroskop+bausatz"
+    }
+   ],
+   "grenzen": "Ein ernsthafter Ersatz für ein Labormikroskop ist es nur für bestimmte Aufgaben. Das Bild ist kleiner und das Scharfstellen fummeliger.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Foldscope",
+     "url": "https://en.wikipedia.org/wiki/Foldscope"
+    },
+    {
+     "titel": "Wikipedia (englisch): Manu Prakash (Faltmikroskop und Papierzentrifuge)",
+     "url": "https://en.wikipedia.org/wiki/Manu_Prakash"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne18",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "seit 1962",
+   "ort": "Kuba",
+   "titel": "Kubas Straßenkreuzer, die nie sterben",
+   "ziel": "Autos aus den 1950ern fahrbereit halten, obwohl es seit Jahrzehnten keine Ersatzteile dafür gibt.",
+   "ueblicher_weg": "Kaputtes Teil beim Händler bestellen oder ein neues Auto kaufen – beides war in Kuba praktisch unmöglich.",
+   "kniff": "Kubanische Schrauber bauen Haushaltsdinge und sowjetische Technik in amerikanische Oldtimer ein. Viele Sammeltaxis bekamen einen sowjetischen Dieselmotor. Ein Auto, das nicht mehr zu retten ist, wird ausgeschlachtet, damit andere weiterfahren.",
+   "schritte": [
+    "Bis 1959 kaufen viele Kubaner große amerikanische Autos.",
+    "1962 beginnt das US-Embargo – Ersatzteile kommen nicht mehr.",
+    "Statt der Originalteile kommt hinein, was da ist: umgebaute Haushaltsdinge und Teile aus sowjetischer Technik.",
+    "Heute fahren schätzungsweise noch rund 60.000 dieser Wagen. Die Kubaner nennen sie „Almendrón“ – große Mandel, wegen der runden Form."
+   ],
+   "warum": "Ein Auto ist im Kern nur ein Satz von Aufgaben: Motor dreht, Getriebe übersetzt, Bremse reibt, Dichtung dichtet. Jedes Teil, das dieselbe Aufgabe in derselben Größe erfüllt, kann einspringen – egal von welchem Hersteller. Und ein Spenderauto ist ein ganzes Ersatzteillager.",
+   "heute": "Bevor du ein Gerät wegwirfst: Oft ist nur ein Teil kaputt. Gebrauchte Teile gibt es beim Autoverwerter, im Repair-Café oder aus einem zweiten defekten Gerät.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Viele Umbauten würden bei uns keine Prüfung bestehen. Bei Bremsen, Lenkung und Gas gilt: nur geprüfte Teile vom Fachbetrieb.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Yank tank – Classic American cars in Cuba",
+     "url": "https://en.wikipedia.org/wiki/Yank_tank"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "ne19",
+   "unterthema": "frugal",
+   "art": "geschichte",
+   "jahr": "1990er",
+   "ort": "Havanna und andere kubanische Städte",
+   "titel": "Gemüse auf dem Parkplatz",
+   "ziel": "Eine Stadt ernähren, als Öl, Kunstdünger und die Hälfte der Lebensmittel plötzlich wegfallen.",
+   "ueblicher_weg": "Lebensmittel einführen und auf großen Feldern mit Maschinen, Kunstdünger und Spritzmitteln anbauen – genau das brach nach dem Ende der Sowjetunion zusammen.",
+   "kniff": "Die Menschen bauten Gemüse überall in der Stadt an: auf Dächern, Innenhöfen, leeren Grundstücken und Parkplätzen – in Hochbeeten aus niedrigen Betonmauern, gefüllt mit Kompost, bewässert mit Tropfschläuchen. Diese Stadtgärten heißen „Organopónicos“.",
+   "schritte": [
+    "1989–1993 schrumpft Kubas Wirtschaft um ein Drittel, der Außenhandel bricht um drei Viertel ein.",
+    "Kunstdünger, Spritzmittel und Treibstoff fehlen, die Menschen essen viel weniger.",
+    "Zuerst pflanzen Leute auf eigene Faust auf jedem freien Stück Land, dann hilft der Staat.",
+    "Ab 1993 bringen Fachleute aus Australien den Menschen naturnahes Gärtnern (Permakultur) bei.",
+    "Für den Verkehr verteilt der Staat rund 1,2 Millionen Fahrräder aus China, eine halbe Million wird in Kuba gebaut."
+   ],
+   "warum": "Pflanzen brauchen Nährstoffe, nicht unbedingt Kunstdünger. Kompost aus Küchen- und Gartenresten liefert dieselben Nährstoffe, nur langsamer, und hält zusätzlich Wasser im Boden. Ein Hochbeet braucht keinen guten Boden darunter – es bringt seine Erde selbst mit, deshalb geht es sogar auf Beton.",
+   "heute": "Ein Hochbeet oder Balkonkasten mit eigener Komposterde liefert Kräuter und Salat mitten in der Stadt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Geschichte, kein Einkauf."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Die Gärten brauchen viel Handarbeit und werden bis heute stark vom Staat unterstützt. Ganz ernähren konnten sie das Land nicht; Grundnahrungsmittel wie Weizen, Reis und Öl kommen weiter größtenteils aus dem Ausland.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Organopónicos",
+     "url": "https://en.wikipedia.org/wiki/Organop%C3%B3nicos"
+    },
+    {
+     "titel": "Wikipedia (englisch): Special Period",
+     "url": "https://en.wikipedia.org/wiki/Special_Period"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  }
+ ],
+ "vorbilder": [
+  {
+   "rang": 1,
+   "titel": "Schlaue Tips und Tricks mit Tick, Trick & Track (mindestens 4 Bände)",
+   "verlag": "Egmont Schneider, München (Disney-Lizenz); Bd. 3 gezeichnet von Fernando Güell",
+   "jahre": "Bd. 1: 1995 (Händlerangabe), Bd. 2: 1997, Bd. 3: 1998, Bd. 4: Jahr nicht belegt (vermutlich um 1999)",
+   "isbn": [
+    "978-3-505-10233-2 (Bd. 1)",
+    "978-3-505-10458-9 (Bd. 2)",
+    "978-3-505-10782-5 (Bd. 3)",
+    "978-3-505-11191-4 (Bd. 4)"
+   ],
+   "was_drin_war": "Praktische Tipps und Tricks, erzählt von Tick, Trick und Track – laut einem Händlertext zu Natur, Technik und Handwerk. Bd. 3 hat 156 Seiten mit vielen Zeichnungen. Innenseiten nicht selbst gesehen.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Das ist das ‚Schlaue Buch‘ aus den Comics, das man endlich wirklich in der Hand halten konnte – mit den drei Neffen, die immer einen Ausweg wissen. Genau das Gefühl, das ‚Um die Ecke‘ wecken soll.",
+   "passt_zu": [
+    "Schlaues Buch",
+    "Tipps und Tricks",
+    "90er-Kindheit"
+   ],
+   "quellen": [
+    {
+     "titel": "Deutsche Digitale Bibliothek: Bd. 3 (1998, 156 S., Ill. Fernando Güell)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/5YY6WGFS3LP6HX4IIJOQIR34WUXEI2ER"
+    },
+    {
+     "titel": "Amazon.de: Bd. 2",
+     "url": "https://www.amazon.de/Schlaue-Tipps-Tricks-Trick-Track/dp/3505104582"
+    },
+    {
+     "titel": "AbeBooks: Bd. 1 (Egmont Schneider 1995)",
+     "url": "https://www.abebooks.com/9783505102332/Schlaue-Tipps-Tricks-Tick-Trick-3505102334/plp"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Bände und ISBN aus Katalog- und Händlerangaben; Jahr von Bd. 1 evtl. Platzhalter, Bd. 4 ohne Jahr; Themen nur aus einem Shoptext.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Schlaue+Tips+und+Tricks+Tick+Trick+Track",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Schlaue+Tips+und+Tricks+Tick+Trick+Track"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Schlaue+Tips+und+Tricks+Tick+Trick+Track"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "titel": "Micky-Maus-Sammelreihe „Das schlaue Buch“ (Karten und Ausschneideseiten für den Ordner)",
+   "verlag": "Egmont Ehapa, als Beilage im wöchentlichen Micky-Maus-Heft",
+   "jahre": "1. Serie Hefte 27/1994–24/1996, „Survival“ 24/1997–5/1998 (eigener Ordner), „Detektive – Das Handbuch“ 12–23/1998, „Das schlaue Buch 2000“ 12–28/2000, „Das neue schlaue Buch“ 18/2001–31/2001",
+   "isbn": [],
+   "was_drin_war": "Wissen und Tipps im Stil des Schlauen Buchs zum Sammeln; eine ganze Serie nur zum Überleben draußen, eine zu Detektiv-Tricks. Wie die Karten gezeichnet waren, steht in keiner gefundenen Quelle.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Jede Woche ein neues Stück ‚Schlaues Buch‘ vom Kiosk – Sammeln, Abheften, Nachschlagen. Das macht süchtig und passt zu einer App, die Kniff für Kniff wächst.",
+   "passt_zu": [
+    "Schlaues Buch",
+    "Micky-Maus-Tipps",
+    "Kiosk",
+    "Survival"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Micky Maus (Zeitschrift), Sammelkarten",
+     "url": "https://de.wikipedia.org/wiki/Micky_Maus_(Zeitschrift)"
+    },
+    {
+     "titel": "Wikipedia: Das Schlaue Buch",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "belegt",
+   "sicherheit_hinweis": "Serien und Heftnummern laut Wikipedia; Zeichenstil und Einzelthemen nicht belegt.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Micky+Maus+schlaue+Buch+Sammelordner",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Micky+Maus+schlaue+Buch+Sammelordner"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Micky+Maus+schlaue+Buch+Sammelordner"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "titel": "Das Survival-Buch: Überleben in Extremsituationen (deutsche Ausgabe der Worst-Case-Reihe)",
+   "verlag": "Ullstein Taschenbuch, München; Folgebände bei Ullstein und List. Original: Chronicle Books (USA), Autoren Joshua Piven und David Borgenicht",
+   "jahre": "Grundband 2000 (181 S.), „Das Travel Survival Buch“ 2001, „Das Christmas-Survival-Buch“ 2008; Original ab 1999; Neuausgabe arsEdition 2020",
+   "isbn": [
+    "978-3-548-36256-4 (Ullstein 2000)",
+    "978-3-548-36310-3 (Travel, 2001)",
+    "978-3-8458-3334-7 (arsEdition 2020)"
+   ],
+   "was_drin_war": "Schritt-für-Schritt-Anleitungen für Notfälle und verrückte Lagen, gezeigt mit schlichten Figuren ohne Gesicht wie auf Sicherheitskarten im Flugzeug.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Die glatten Strichfiguren und die nummerierten Schritte – man versteht alles in drei Bildern. Wenn Xander ‚Menschen wie auf Hinweisschildern‘ im Kopf hat, ist es wohl diese Reihe.",
+   "passt_zu": [
+    "Anleitungen in Bildern",
+    "Piktogramm-Figuren",
+    "Notfälle"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): Worst-Case Scenario series",
+     "url": "https://en.wikipedia.org/wiki/Worst-Case_Scenario_series"
+    },
+    {
+     "titel": "Deutsche Digitale Bibliothek: Ullstein 36256, 2000, 181 S.",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/6XFNVJT4YLMZXVQKXN4GTHTE35KDWRK4"
+    },
+    {
+     "titel": "LovelyBooks: Das Travel Survival Buch",
+     "url": "https://www.lovelybooks.de/autor/Joshua-Piven/Das-Travel-Survival-Buch-144754880-w/"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Bände und ISBN aus Katalog und Händlern; Farben der deutschen Cover und Verkauf am Kiosk nicht belegt. Für Erwachsene geschrieben.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Survival-Buch+Piven",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Survival-Buch+Piven"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Survival-Buch+Piven"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "titel": "Das Schlaue Buch des Fähnlein Fieselschweif (das Comic-Vorbild) – heute als Sammelband „Das schlaue Buch – Die Geheimnisse des Fähnlein Fieselschweif“",
+   "verlag": "Comic-Vorbild: Disney-Geschichten von Carl Barks; Sammelband: Egmont Comic Collection, Köln",
+   "jahre": "Im Comic ab 1954 (erste Geschichte im März 1954 gedruckt); Sammelband 2016 (440 S.)",
+   "isbn": [
+    "978-3-7704-3869-3 (Sammelband 2016)"
+   ],
+   "was_drin_war": "Im Comic ein dünnes Pfadfinderbuch, in dem angeblich die Antwort auf jede Frage des Lebens steht. Der Sammelband vereint Comics rund ums Fähnlein und das Buch; ob echte Anleitungen enthalten sind, ist nicht geprüft.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Die Idee, dass ein kleines Buch für jede Lage einen Trick hat – das ist der Kern aller Bücher auf dieser Liste und der Kern von ‚Um die Ecke‘.",
+   "passt_zu": [
+    "Schlaues Buch",
+    "Fähnlein Fieselschweif"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Das Schlaue Buch",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "belegt",
+   "sicherheit_hinweis": "Comic-Herkunft und Sammelband laut Wikipedia; der Sammelband ist zu spät für Xanders Kindheit, taugt aber als heutiger Ersatz.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das+schlaue+Buch+Geheimnisse+des+F%C3%A4hnlein+Fieselschweif",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Das+schlaue+Buch+Geheimnisse+des+F%C3%A4hnlein+Fieselschweif"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Das+schlaue+Buch+Geheimnisse+des+F%C3%A4hnlein+Fieselschweif"
+    }
+   ]
+  },
+  {
+   "rang": 5,
+   "titel": "Das geheime Buch für drinnen und draußen (Unipart-Verlag) und ähnliche Unipart-Bücher",
+   "verlag": "Unipart-Verlag",
+   "jahre": "um 1990",
+   "isbn": [
+    "978-3-8122-3173-2 (laut Wikipedia)"
+   ],
+   "was_drin_war": "Laut Wikipedia bewusst am Schlauen Buch orientiert: Survival-Tipps, kurz gefasstes Allgemeinwissen und Comic-Zeichnungen.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Ein echtes ‚Schlaues Buch‘ zum Anfassen, noch vor den Disney-Ausgaben – geheimnisvoll schon durch den Titel.",
+   "passt_zu": [
+    "Schlaues Buch",
+    "Survival",
+    "Comic"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Das Schlaue Buch (Abschnitt zu realen Nachahmungen)",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "unsicher",
+   "sicherheit_hinweis": "Im Netz kaum dokumentiert; weitere Titel außer diesem nicht belegt.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    }
+   ]
+  },
+  {
+   "rang": 6,
+   "titel": "Das Buch der 1000 Tricks und Rätsel / Trickkiste: 1000 Langeweile-Killer-Tips",
+   "verlag": "Loewe, Bindlach (Trickkiste auch als Lizenzausgabe bei Ravensburger); Autor des Trick-Buchs: Nikolaus Lenz",
+   "jahre": "vermutlich um 1992 (Katalog-Treffer Lenz/Loewe 1992); Schreibweise „Tips“ deutet auf die Zeit vor 2000",
+   "isbn": [
+    "978-3-7855-2749-8 (1000 Tricks und Rätsel)",
+    "978-3-473-51819-7 (Trickkiste)"
+   ],
+   "was_drin_war": "Zaubertricks, Rätsel und Beschäftigungsideen für Kinder – 349 bzw. 251 Seiten.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Die ‚1000‘ im Titel – ein Buch, das nie leer wird. Passt zu Xanders Erinnerung an ‚1000 Dinge‘ und ‚1000 Tricks‘.",
+   "passt_zu": [
+    "1000 Dinge",
+    "Tricks"
+   ],
+   "quellen": [
+    {
+     "titel": "Deutsche Digitale Bibliothek: Trickkiste – 1000 Langeweile-Killer-Tips",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/JOFLJLV6DSZOU7TKZHIGK65EVY6SC3Q7"
+    },
+    {
+     "titel": "eBay-Produktseite: Das Buch der 1000 Tricks und Rätsel",
+     "url": "https://www.ebay.de/p/1506190108"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Titel und ISBN belegt, Erscheinungsjahr nicht sicher; eine feste Reihe ist nicht belegt.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Buch+der+1000+Tricks+und+R%C3%A4tsel",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Buch+der+1000+Tricks+und+R%C3%A4tsel"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Buch+der+1000+Tricks+und+R%C3%A4tsel"
+    }
+   ]
+  },
+  {
+   "rang": 7,
+   "titel": "Wer?, Was?, Wann?, Wie?, Wo? – interessante Fragen, spannende Antworten",
+   "verlag": "Tessloff, Nürnberg (Schwesterbände u. a. „Jetzt weiß ich warum!“, „Wie ist das möglich?“, „Unglaublich – aber wahr“)",
+   "jahre": "um 1995 (Katalogangabe)",
+   "isbn": [
+    "978-3-7886-0382-3"
+   ],
+   "was_drin_war": "Allgemeinwissen als Frage und Antwort auf 190 Seiten. Anleitungen sind nicht belegt.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Der Titel klingt fast genau wie Xanders Erinnerung ‚Wer? Wie? Was?‘. Jede Seite eine Frage, die man sich selbst nie gestellt hätte.",
+   "passt_zu": [
+    "Wer? Wie? Was?",
+    "Fragen und Antworten"
+   ],
+   "quellen": [
+    {
+     "titel": "Deutsche Digitale Bibliothek: Wer?, Was?, Wann?, Wie?, Wo? (nur als Suchtreffer gesehen)",
+     "url": "https://deutsche-digitale-bibliothek.de/item/IRXPDCCUGMAVBEJ6UBKUTYEMCKWLDKSA"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Titel und ISBN belegt; Jahr nur aus Katalog-Suchtreffer; ein Buch mit genau dem Titel „Wer? Wie? Was?“ wurde nicht gefunden.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Tessloff+Wer+Was+Wann+Wie+Wo",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Tessloff+Wer+Was+Wann+Wie+Wo"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Tessloff+Wer+Was+Wann+Wie+Wo"
+    }
+   ]
+  },
+  {
+   "rang": 8,
+   "titel": "WAS IST WAS",
+   "verlag": "Tessloff, Nürnberg",
+   "jahre": "1961–1963 als Monatshefte, danach Bücher; klassische Reihe bis Band 147 (2024)",
+   "isbn": [],
+   "was_drin_war": "Sachbücher zu Geschichte, Tieren, Weltall, Technik für 8- bis 12-Jährige, je 48 Seiten mit vielen Bildern. Keine Anleitungen.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Fast jedes Kinderzimmer hatte ein paar Bände – das gute Gefühl, ein Thema ganz zu verstehen.",
+   "passt_zu": [
+    "Was ist was",
+    "Wissen"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Was ist was",
+     "url": "https://de.wikipedia.org/wiki/Was_ist_was"
+    }
+   ],
+   "sicherheit": "belegt",
+   "sicherheit_hinweis": "Reihe gut belegt; als Anleitungsbuch passt sie nicht.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Was+ist+was+Tessloff",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Was+ist+was+Tessloff"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Was+ist+was+Tessloff"
+    }
+   ]
+  },
+  {
+   "rang": 9,
+   "titel": "Wieso? Weshalb? Warum?",
+   "verlag": "Ravensburger Buchverlag",
+   "jahre": "Hauptreihe spätestens 1999 belegt (Band 5); Startjahr nicht sicher geprüft",
+   "isbn": [],
+   "was_drin_war": "Sachwissen für kleinere Kinder mit Klappen, Frage und Antwort; rund 250 Bände in drei Altersstufen, z. B. „Pass auf im Straßenverkehr“.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Klappen aufmachen und dahinter die Antwort finden – ein frühes ‚Aha‘. Eher für die Zeit vor der Schule.",
+   "passt_zu": [
+    "Wieso? Weshalb? Warum?",
+    "Fragen und Antworten"
+   ],
+   "quellen": [
+    {
+     "titel": "eBay-Produktseite: Pass auf im Straßenverkehr (Band 5, 1999)",
+     "url": "https://www.ebay.de/p/4121537"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Reihe sicher, Startjahr nicht geprüft.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Wieso+Weshalb+Warum+Ravensburger",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Wieso+Weshalb+Warum+Ravensburger"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Wieso+Weshalb+Warum+Ravensburger"
+    }
+   ]
+  },
+  {
+   "rang": 10,
+   "titel": "Das Mammut-Buch der Technik (David Macaulay)",
+   "verlag": "Tessloff, Nürnberg; später Dorling Kindersley",
+   "jahre": "1991, Neuausgabe 1999 (Original „The Way Things Work“ 1988)",
+   "isbn": [
+    "3-7886-0133-7 (1991, laut Händlerangebot)"
+   ],
+   "was_drin_war": "Wie Maschinen funktionieren – erklärt mit witzigen Zeichnungen und einem Mammut, das alles ausprobieren muss.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Das ‚Warum‘ hinter jedem Trick – genau das Feld ‚warum‘ in jedem Kniff dieser App.",
+   "passt_zu": [
+    "Wie geht das?",
+    "Technik erklärt"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia (englisch): The Way Things Work",
+     "url": "https://en.wikipedia.org/wiki/The_Way_Things_Work"
+    },
+    {
+     "titel": "Technisches Museum Wien: Das neue Mammut-Buch der Technik (1999)",
+     "url": "https://webopac.technischesmuseum.at/Details/fullCatalogue/2731"
+    }
+   ],
+   "sicherheit": "belegt",
+   "sicherheit_hinweis": "Ausgaben belegt; Erklärbuch, keine Lebens-Tipps.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Mammut-Buch+der+Technik",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Mammut-Buch+der+Technik"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Mammut-Buch+der+Technik"
+    }
+   ]
+  },
+  {
+   "rang": 11,
+   "titel": "Yps (Heft mit Gimmick)",
+   "verlag": "Gruner + Jahr, ab 1999 Egmont Ehapa",
+   "jahre": "1975–2000 wöchentlich; Neuauflage für Erwachsene 2012–2017",
+   "isbn": [],
+   "was_drin_war": "Comics, Bastelbögen und jede Woche ein Gimmick – Urzeitkrebse, Detektiv- und Agenten-Ausrüstung, Abenteuer-Zelt – mit Erklärseiten dazu.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Am Kiosk gab es zum Lesen gleich etwas zum Ausprobieren dazu.",
+   "passt_zu": [
+    "Kiosk",
+    "Ausprobieren"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Yps",
+     "url": "https://de.wikipedia.org/wiki/Yps"
+    }
+   ],
+   "sicherheit": "belegt",
+   "sicherheit_hinweis": "Heft, kein Ratgeberbuch.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Yps+Heft+Gimmick",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Yps+Heft+Gimmick"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Yps+Heft+Gimmick"
+    }
+   ]
+  },
+  {
+   "rang": 12,
+   "titel": "Die drei ??? verraten Tips und Tricks – Geheimwissen für Detektive / Das grosse Buch der Spione, Detektive, Piraten & Forscher",
+   "verlag": "Kosmos (1998) / F. Schneider, München (1994)",
+   "jahre": "1994, 1998",
+   "isbn": [],
+   "was_drin_war": "Detektiv- und Spionagetricks, Spiele und Wissen zu einem Thema.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Geheimwissen, das sonst keiner hat – das gleiche Gefühl wie ‚den Weg kennt kaum jemand‘.",
+   "passt_zu": [
+    "Tricks",
+    "Geheimwissen"
+   ],
+   "quellen": [
+    {
+     "titel": "eBay-Produktseite: Die drei ??? verraten Tips und Tricks (1998)",
+     "url": "https://www.ebay.de/p/1204381305"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Titel belegt, Inhalt nicht selbst gesehen.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Die+drei+Fragezeichen+verraten+Tips+und+Tricks",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Die+drei+Fragezeichen+verraten+Tips+und+Tricks"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Die+drei+Fragezeichen+verraten+Tips+und+Tricks"
+    }
+   ]
+  },
+  {
+   "rang": 13,
+   "titel": "Ich kann alles! Das Handbuch für Jungs / Dangerous Book for Boys (deutsch)",
+   "verlag": "Fischer Taschenbuch (2007, Original Buster Books) / cbj (2007, Original HarperCollins)",
+   "jahre": "beide 2007",
+   "isbn": [
+    "978-3-570-13361-3 (Dangerous Book, cbj 2007)"
+   ],
+   "was_drin_war": "Anleitungen zu Knoten, Basteln, Tricks und Abenteuern draußen, mit einfachen Zeichnungen.",
+   "warum_er_es_liebte_vermutung": "Vermutung: Passt nur, wenn Xander die Bücher als Jugendlicher hatte – für die Kindheit sind sie zu spät.",
+   "passt_zu": [
+    "Anleitungen",
+    "Abenteuer"
+   ],
+   "quellen": [
+    {
+     "titel": "Penguin Random House: Dangerous Book for Boys (cbj)",
+     "url": "https://www.penguin.de/buecher/conn-iggulden-dangerous-book-for-boys/buch/9783570133613"
+    }
+   ],
+   "sicherheit": "belegt",
+   "sicherheit_hinweis": "Erscheinungsjahre belegt, für die 90er zu spät.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Ich+kann+alles+Handbuch+f%C3%BCr+Jungs",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Ich+kann+alles+Handbuch+f%C3%BCr+Jungs"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Ich+kann+alles+Handbuch+f%C3%BCr+Jungs"
+    }
+   ]
+  },
+  {
+   "rang": 14,
+   "titel": "Trick 17 – 1000 geniale Lifehacks, die dir den Tag retten",
+   "verlag": "frechverlag (Topp)",
+   "jahre": "Reihe ab etwa 2016, dieser Band 2019",
+   "isbn": [],
+   "was_drin_war": "Alltagstricks und Lifehacks in kurzen Bild-Tipps.",
+   "warum_er_es_liebte_vermutung": "Kann nicht das Kindheitsbuch sein (viel zu spät). Steht hier, weil ‚1000‘ und ‚Tricks‘ passen – als heutiger Vergleich, was es schon gibt.",
+   "passt_zu": [
+    "1000 Dinge",
+    "Lifehacks"
+   ],
+   "quellen": [
+    {
+     "titel": "eBay-Produktseite: Trick 17 – 1000 geniale Lifehacks",
+     "url": "https://www.ebay.de/p/14042124451"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "Nur über Händlerseite belegt.",
+   "gebraucht_kaufen_link": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Trick+17+1000+geniale+Lifehacks",
+   "weitere_suchlinks": [
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Trick+17+1000+geniale+Lifehacks"
+    },
+    {
+     "seite": "eBay",
+     "url": "https://www.ebay.de/sch/i.html?_nkw=Trick+17+1000+geniale+Lifehacks"
+    }
+   ]
+  }
+ ],
+ "vorbilder_nicht_gefunden": [
+  {
+   "gesucht": "„Das große Buch der Tricks“",
+   "ergebnis": "Kein Buch mit genau diesem Titel belegt gefunden. Am nächsten: „Das Buch der 1000 Tricks und Rätsel“ (Loewe) und „Das grosse Buch der Spione, Detektive, Piraten & Forscher“ (Schneider 1994). Nichts erfunden."
+  },
+  {
+   "gesucht": "„1000 Dinge, die …“ als Kinder-Ratgeberreihe",
+   "ergebnis": "Keine Reihe mit diesem Titel belegt. Mit ‚1000‘ im Titel gefunden: die Loewe-Bücher (vermutlich um 1992) und Trick 17 (2019, zu spät)."
+  },
+  {
+   "gesucht": "Micky-Maus-Bastel- und Tipps-Bücher als eigene Bücher",
+   "ergebnis": "Belegt sind die Sammelreihen im Heft (1994–2001) und die Schneider-Bücher mit Tick, Trick und Track. Weitere eigene Micky-Maus-Bastelbücher wurden in dieser Runde nicht geprüft."
+  },
+  {
+   "gesucht": "„Wer? Wie? Was?“ als genauer Reihentitel",
+   "ergebnis": "Nicht gefunden. Ähnlich: Tessloff „Wer?, Was?, Wann?, Wie?, Wo?“ (um 1995) und Ravensburger „Wieso? Weshalb? Warum?“."
+  },
+  {
+   "gesucht": "Ein Universal-Handbuch für Erwachsene im Geist des Schlauen Buchs",
+   "ergebnis": "Wikipedia nennt ein Universal-Handbuch von Christian Ankowitsch als bewusste Nachahmung; Titel, Verlag und Jahr hier nicht nachgeprüft."
+  }
+ ],
+ "frage_an_xander": "Waren auf den Bildern Tick, Trick und Track – oder glatte, gesichtslose Menschen wie auf Hinweisschildern? Und war es ein dickes Buch, mehrere Bände oder Karten im Ordner vom Kiosk?",
+ "grundlage": "Zusammengeführt aus den Vorrecherchen daten/vorbild-buecher.json, buecher-kiosk.json, buecher-wissensreihen.json, buecher-piktogramm.json, buecher-runde2.json; Comic-Herkunft des Schlauen Buchs heute neu bei Wikipedia nachgelesen.",
+ "grenzen": "Kataloge der Nationalbibliothek waren nicht erreichbar, die Websuche war in dieser Runde aufgebraucht. Innenseiten und Zeichenstile sind nicht selbst gesehen. Die Gebraucht-Links sind Suchanfragen, keine geprüften Angebote. Alles unter ‚warum_er_es_liebte_vermutung‘ ist ausdrücklich eine Vermutung."
+}
