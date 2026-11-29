@@ -33,3 +33,6 @@
 - Patties (mcdonalds.com/us FAQ how-do-you-make-your-beef-patties; corporate really-mcds-burgers): nur Salz+Pfeffer auf dem heißen Grill. 10:1 = 10 Pattys je Pfund (453,6 g) = ~45 g roh, gefroren (foodrepublic 2286887). QP US 4 oz (113 g) roh (US-Seite), tastingtable: 4,25 oz -> ~2,8 oz gegart. US QP frisch, sonst gefroren.
 - Pancakes-Klon (copykat mcdonalds-pancakes, homemadeheather, laurafuentes): Mehl, Backpulver, Salz, Zucker, Ei, Milch, Öl; nicht übermixen; wenden wenn Ränder trocken + Blasen.
 - BBQ-Klon (forktospoon tangy-bbq, foodrepublic 1952121, eathealthy365): Mischung zweier Fertig-BBQ-Saucen + Sirup; 1 h ziehen lassen; Original laut forktospoon ohne Ketchup.
+- Spezialsauce Haracz (thetakeout 1849433775, amazingribs big-mac-sauce-recipe, cheapism): Basis Mayo, KEIN Ketchup, Prise Kurkuma + Glutamat; anderer Leak: Mayo + gelber Senf + süßes Relish.
+- McMuffin Bacon & Egg DE (…/product/mcmuffin-bacon-egg-1528.html): Bacon 100% Schwein aus DE, Ei, Cheese. Eier Frühstück 100% Freiland aus DE (…/qualitaet-lieferkette/zutaten.html). AT: Muffin (geröstet), Bacon, Ei, Cheddar-Schmelzkäse. Sausage & Egg DE: …/product/mcmuffin-sausage-egg.html
+- McChicken-Klon (eathealthy365, thefoodxp, feedgrump, basicswithbails): gewolftes Hähnchen (Brust allein trocken -> Schenkel dazu), Patties vorfrieren, feine Panade, Mayo + Eisberg in Streifen, Bun anrösten.

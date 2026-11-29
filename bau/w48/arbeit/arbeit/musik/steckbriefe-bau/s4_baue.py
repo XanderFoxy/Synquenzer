@@ -144,7 +144,10 @@ def archiv_de(x):
             if w.get('land') == 'DE' and w.get('platz') and not w.get('jahresplatz'): p = p or w['platz']
         m = DEPLATZ.search(l.get('hintergrund') or '')
         if m and not p: p = int(m.group(1))
-        if p: out.append((l['jahr'], l['titel'], p, l))
+        jp = c.get('jahresplatz') if c.get('land') == 'DE' else None
+        for w in l.get('weitere_charts') or []:
+            if w.get('land') == 'DE' and w.get('jahresplatz'): jp = jp or w['jahresplatz']
+        if p or jp: out.append((l['jahr'], l['titel'], p, l, jp))
     return out
 
 def lied_zu(x, titel):
@@ -237,21 +240,26 @@ for x in I:
     ad = archiv_de(x)
     for e in f.get('en_lied_de', []):
         if not any(gleich(e['titel'], t[1]) for t in ad):
-            ad.append((e['jahr'], e['titel'], e['platz'], dict(lied_zu(x, e['titel']) or {}, _en_url=e.get('url'))))
+            ad.append((e['jahr'], e['titel'], e['platz'], dict(lied_zu(x, e['titel']) or {}, _en_url=e.get('url')), None))
     ad = sorted(ad, key=lambda t: t[0])
     if ad and (not erster or ad[0][0] < erster['jahr']):
-        j, t, p, l = ad[0]
+        j, t, p, l, jp = ad[0]
         erster = {'titel': t, 'jahr': j, 'hoechster_platz': p,
                   'beleg': ('en-Wiki-Liedartikel (Chart-Tabelle, Höchstplatz Deutschland)' if l.get('_en_url') else 'Hit-Archiv') + ' – frühere deutsche Chart-Einträge nicht ausgeschlossen'}
         if l.get('_en_url'): erster['quelle'] = l['_en_url']
         if (l.get('chart') or {}).get('erstmals_platz_1'): erster['datum_platz_1'] = l['chart']['erstmals_platz_1']
+        if jp: erster['jahreshitparade_platz'] = jp
+        if p is None: erster['hinweis'] = 'Höchstplatz nicht belegt – belegt ist der Platz in der Jahreshitparade.'
+    elif ad and erster:
+        for t_ in ad:
+            if t_[4] and gleich(t_[1], erster['titel']): erster['jahreshitparade_platz'] = t_[4]
     if erster:
         erster.setdefault('datum_einstieg', None)
         erster['datum_einstieg'] = h.get('datum_einstieg', erster['datum_einstieg'])
     # Durchbruch-Lied: erster Top-10-Hit DE
     top10 = None
-    pool = [(c['cj'], c['titel'], c['pos_de']) for c in ch_sorted if c['pos_de'] <= 10] + [(t[0], t[1], t[2]) for t in ad if t[2] <= 10]
-    if e1: pool.append((int(e1['woche_ab'][:4]), e1['titel'], 1))
+    pool = [(c['cj'], c['titel'], c['pos_de'], None) for c in ch_sorted if c['pos_de'] <= 10] + [(t[0], t[1], t[2], t[4]) for t in ad if (t[2] and t[2] <= 10) or (not t[2] and t[4] and t[4] <= 10)]
+    if e1: pool.append((int(e1['woche_ab'][:4]), e1['titel'], 1, None))
     if pool: top10 = sorted(pool, key=lambda t: t[0])[0]
     # Archiv-Hits
     hits = [{'id': l['id'], 'titel': l['titel'], 'jahr': l['jahr'], 'als': l['gutschrift'] if l['gutschrift'] != name else None} for l in x['lieder']]
@@ -293,17 +301,21 @@ for x in I:
         kx = (f.get('lied_kontext') or {}).get((lz or {}).get('id'))
         eu = {'esc_sieg': 'Siegerlied beim Eurovision Song Contest', 'esc': 'Beitrag zum Eurovision Song Contest',
               'film': 'aus einem Film'}.get(kx, '')
+    def pt(p_, jp_=None):
+        return f"Platz {p_}" if p_ else (f"Platz {jp_} der Jahreshitparade" if jp_ else 'Platz nicht belegt')
+    if erster: erster_pt = pt(erster.get('hoechster_platz'), erster.get('jahreshitparade_platz'))
     if h.get('durchbruch'): durch = h['durchbruch']
     elif erster and erster['hoechster_platz'] == 1:
         durch = f"Gleich der erste deutsche Chart-Hit „{erster['titel']}“ ({erster['jahr']}) ging bis auf Platz 1" + (
             f" – nach {vorher['jahre_bis_erster_hit']} Jahren Anlauf." if (vorher['jahre_bis_erster_hit'] or 0) >= 3 else '.')
     elif erster and top10 and gleich(top10[1], erster['titel']):
-        durch = f"Mit „{erster['titel']}“ kam {erster['jahr']} der erste deutsche Chart-Hit, gleich in die Top 10 (Platz {erster['hoechster_platz']})" + (
+        durch = (f"Mit „{erster['titel']}“ kam {erster['jahr']} der erste deutsche Chart-Hit, gleich in die Top 10 ({erster_pt})" if erster.get('hoechster_platz') else
+                 f"Mit „{erster['titel']}“ kam {erster['jahr']} der erste große Erfolg in Deutschland ({erster_pt})") + (
             f", nach {vorher['jahre_bis_erster_hit']} Jahren Anlauf." if (vorher['jahre_bis_erster_hit'] or 0) >= 3 else '.')
     elif erster and top10:
-        durch = f"Der erste deutsche Chart-Eintrag war {erster['jahr']} „{erster['titel']}“ (Platz {erster['hoechster_platz']}); den Sprung in die Top 10 brachte {top10[0]} „{top10[1]}“ (Platz {top10[2]})."
+        durch = f"Der erste deutsche Chart-Eintrag war {erster['jahr']} „{erster['titel']}“ ({erster_pt}); den Sprung in die Top 10 brachte {top10[0]} „{top10[1]}“ ({pt(top10[2], top10[3])})."
     elif erster:
-        durch = f"In Deutschland kam {erster['jahr']} „{erster['titel']}“ in die Charts (Platz {erster['hoechster_platz']}); ein Top-10-Hit ist hier nicht belegt."
+        durch = f"In Deutschland kam {erster['jahr']} „{erster['titel']}“ in die Charts ({erster_pt}); ein Top-10-Hit ist hier nicht belegt."
     else:
         c = erster_archiv['chart'] or {}
         if c.get('land') == 'US':

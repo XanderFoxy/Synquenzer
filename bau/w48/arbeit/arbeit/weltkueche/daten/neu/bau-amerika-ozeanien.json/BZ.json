@@ -1,0 +1,45 @@
+{
+"land": "Belize", "iso2": "BZ",
+"referenz": {
+ "name_des_gerichts": "Geschmortes Hähnchen mit Reis und Bohnen",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt Rice and Beans als Nationalgericht Belizes; gegessen wird es fast immer mit geschmortem Hähnchen (stew chicken), wie im Bestand.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Belizean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Belizean_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Hudut (Fisch in Kokosbrühe mit Kochbananenbrei)",
+ "original": "Hudut (Garifuna: hudutu mit sere)",
+ "kurz": "Gebratener Fisch in einer Kokosbrühe mit Kräutern, dazu ein Kloß aus gestampften grünen und reifen Kochbananen – das bekannteste Gericht der Garifuna an der Küste Belizes.",
+ "herkunft": "Hudut stammt aus der Küche der Garifuna, Nachfahren von Westafrikanern und indigenen Kariben, die Ende des 18. Jahrhunderts von St. Vincent an die Küste Mittelamerikas verbannt wurden und sich unter anderem im Süden Belizes niederließen. Hudutu heißt der im Holzmörser gestampfte Kochbananenbrei, sere die Fischsuppe in Kokosmilch; die Kriol-Küche Belizes kennt mit „fish seré“ ein ähnliches Gericht. Sprache, Tanz und Musik der Garifuna wurden von der UNESCO als Meisterwerk des immateriellen Erbes anerkannt.",
+ "urrezept": "Grüne und reife Kochbananen werden gekocht und im Holzmörser zu einem zähen Kloß gestampft; dazu kommt in Kokosmilch gegarter Fisch mit Knoblauch, Pfeffer und Kräutern.",
+ "heute": "Besonders rund um Dangriga und den Garifuna Settlement Day am 19. November; man taucht Stücke des Breis in die Suppe.",
+ "echt_tipps": ["Mischung aus grünen und reifen Kochbananen gibt Halt und eine feine Süße", "Bananen noch heiß stampfen, sonst werden sie körnig", "Fisch mit festem Fleisch nehmen (Snapper, Makrele, Königsfisch)", "Culantro oder Koriander und Basilikum in die Brühe"],
+ "bv": ["Dangriga|Stadt der Garifuna in Belize, Zentrum der Feiern zum Garifuna Settlement Day."],
+ "z": ["4|Stk|grüne Kochbananen", "2|Stk|reife Kochbananen", "800|g|Fischfilet oder ganze Fische (z. B. Snapper), in Stücken", "1|Stk|Limette", "1.5|TL|Salz", "1|TL|schwarzer Pfeffer", "3|EL|Öl", "800|ml|Kokosmilch", "300|ml|Wasser", "1|Stk|Zwiebel", "4|Zehen|Knoblauch", "1|Stk|Habanero-Chili (ganz)", "1|Bund|Koriander oder Culantro", "4|Blatt|Basilikum"],
+ "portionen": 4,
+ "schritte": ["Fisch mit Limettensaft, Salz und Pfeffer würzen und 15 Minuten ziehen lassen.", "Kochbananen schälen, grüne 20 Minuten, reife 10 Minuten in Salzwasser kochen.", "Heiße Bananen im Mörser oder mit einem Kartoffelstampfer und etwas Kochwasser zu einem glatten, zähen Brei stampfen und zu Kugeln formen.", "Fisch in Öl kurz auf beiden Seiten anbraten und herausnehmen.", "Zwiebel und Knoblauch anschwitzen, Kokosmilch und Wasser zugeben, ganzen Chili und Kräuter einlegen und 10 Minuten köcheln.", "Fisch in die Brühe legen und 8–10 Minuten sanft garen. Mit dem Bananenbrei in tiefen Tellern servieren."],
+ "zeit_min": 70, "schwierigkeit": "mittel",
+ "q": ["Belizean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Belizean_cuisine", "Garifuna – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Garifuna"],
+ "wb": false, "wbg": "Außerhalb Mittelamerikas kaum bekannt."
+},
+{
+ "name": "Fry Jacks (ausgebackene Frühstücksteigtaschen)",
+ "original": "Fry jacks",
+ "kurz": "Luftig aufgeblähte, frittierte Teigstücke zum Frühstück, mit Bohnenmus, Käse, Eiern oder Honig – Belizes Morgenritual.",
+ "herkunft": "Fry Jacks sind eines der typischen Frühstücksbrote Belizes, neben Weizentortillas und Johnny Cakes. Teig aus Weizenmehl, Fett und Backpulver kam mit der britisch-karibischen Küche ins Land; das Ausbacken in Fett ähnelt den „bakes“ der englischsprachigen Karibik und den sopaipillas Lateinamerikas. Ein Entstehungsdatum ist nicht bekannt.",
+ "urrezept": "Ein Teig aus Mehl, Backpulver, Salz, Fett und Wasser oder Milch wird ausgerollt, in Dreiecke oder Rechtecke geschnitten und in heißem Öl ausgebacken, bis er aufgeht.",
+ "heute": "Zum Frühstück mit refried beans, Rührei, Käse und Speck oder süß mit Honig und Marmelade; man kann sie aufschneiden und füllen.",
+ "echt_tipps": ["Teig 20 Minuten ruhen lassen, dann geht er beim Ausbacken besser auf", "Dünn ausrollen und nicht zu große Stücke schneiden", "Öl 180 °C heiß – so blähen sie sich sofort", "Mit dem Löffel Öl über die Oberseite schöpfen"],
+ "bv": [],
+ "z": ["300|g|Weizenmehl", "2|TL|Backpulver", "1|TL|Salz", "30|g|Butter oder Schmalz", "180|ml|lauwarme Milch oder Wasser", "500|ml|Öl zum Ausbacken"],
+ "portionen": 4,
+ "schritte": ["Mehl, Backpulver und Salz mischen, Fett einreiben.", "Milch nach und nach einarbeiten und zu einem weichen, glatten Teig kneten. Zugedeckt 20 Minuten ruhen lassen.", "Teig 4 mm dünn ausrollen und in Dreiecke oder Rechtecke von etwa 8 cm schneiden.", "Öl auf 180 °C erhitzen und die Stücke portionsweise je Seite 1 Minute ausbacken, bis sie aufgebläht und goldbraun sind.", "Abtropfen lassen und warm mit Bohnen, Ei und Käse oder mit Honig servieren."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Belizean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Belizean_cuisine"],
+ "wb": false, "wbg": "Außerhalb Belizes kaum bekannt."
+}
+]
+}

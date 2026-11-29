@@ -1,0 +1,133 @@
+{
+"land": "Marokko", "iso2": "MA",
+"referenz": {
+ "name_des_gerichts": "Couscous mit sieben Gemüsen",
+ "schon_vorhanden": false,
+ "warum": "Für Marokko werden in den Übersichten Couscous und Tajine als Nationalgerichte genannt. Couscous wird traditionell jeden Freitag nach dem Mittagsgebet gegessen und ist seit 2020 gemeinsam mit Algerien, Mauretanien und Tunesien UNESCO-Kulturerbe; das bekannteste marokkanische Couscous ist das „mit sieben Gemüsen“. In der Sammlung stand Couscous bisher nur bei Algerien, darum fehlte es bei Marokko. Ehrlich zum Streit: Im Ausland ist die Tajine mindestens so bekannt; sie ist bereits vorhanden. Beide gelten als Nationalgerichte.",
+ "quelle": ["Couscous – Wikipedia (englisch), Abschnitt Marokko: Freitagsgericht, sieben Gemüse|https://en.wikipedia.org/wiki/Couscous", "National dish – Wikipedia (englisch), Eintrag Morocco: couscous, tagine|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [
+ {"gericht": "Pastilla (süß-salzige Hähnchenpastete)", "feld": "kurz", "alt": "(kein Hinweis auf Schreibweisen)", "neu": "Satz ergänzen: „In Marokko „Bastila“ (auch Bstilla) gesprochen und geschrieben.“", "grund": "Namens-Beinote: Das Feld original nennt Bastila; im Text sollte erklärt werden, dass beide Namen dasselbe Gericht meinen.", "quelle": "https://en.wikipedia.org/wiki/Pastilla"}
+],
+"neue_gerichte": [
+ {
+  "name": "Couscous mit sieben Gemüsen",
+  "original": "Seksu bi sebʿa khodra (كسكس بسبع خضار); französisch Couscous aux sept légumes",
+  "kurz": "Federleichter, über der Brühe gedämpfter Grieß, hoch aufgetürmt mit Lamm oder Rind, Kichererbsen und sieben Gemüsen wie Karotten, Rüben, Kürbis, Zucchini und Kohl – Marokkos Freitagsessen.",
+  "herkunft": "Couscous ist ein Gericht der Amazigh (Berber) Nordafrikas und wird in Marokko traditionell freitags nach dem Mittagsgebet für die ganze Familie gekocht. Die bekannteste Form ist das Couscous mit sieben Gemüsen; die Zahl sieben gilt als Glückszahl, die Auswahl der Gemüse richtet sich nach der Jahreszeit. Gedämpft wird der Grieß im zweiteiligen Couscoussier über dem Eintopf, mehrmals, bis jedes Korn locker ist. Eine süß-salzige Variante ist Couscous mit Tfaya, karamellisierten Zwiebeln und Rosinen.",
+  "urrezept": "Fleisch kocht mit Zwiebeln, Tomaten, Kichererbsen, Safran, Ingwer, Pfeffer und Smen (gesalzener Butter) zu einer Brühe, in die nach Garzeit gestaffelt die Gemüse kommen. Darüber wird der von Hand befeuchtete Grieß im Aufsatz zwei- bis dreimal gedämpft, dazwischen mit Wasser und Butter aufgelockert. Serviert wird auf einer großen Platte: Grieß als Berg, Fleisch in der Mitte, Gemüse ringsum, Brühe extra.",
+  "heute": "Zu Hause wird oft Instant-Couscous verwendet, der nur mit Brühe übergossen wird; gedämpft schmeckt er deutlich lockerer.",
+  "echt_tipps": ["Grieß mit den Händen befeuchten und zwischen den Dämpfgängen auflockern", "Gemüse nach Garzeit staffeln: zuerst Karotten und Rüben, zuletzt Zucchini und Kürbis", "Mit Butter oder Smen abschmecken", "Brühe extra reichen, damit jeder selbst übergießt"],
+  "beruehmte_versionen": [],
+  "zutaten": ["800|g|Lammschulter oder Rindfleisch mit Knochen, in großen Stücken", "4|EL|Olivenöl", "2|Stück|Zwiebeln, gehackt", "2|Stück|Tomaten, gerieben", "1|Prise|Safranfäden", "1|TL|Ingwer, gemahlen", "1|TL|schwarzer Pfeffer", "1|TL|Kurkuma", "1|Bund|Koriander und Petersilie, zusammengebunden", "2|l|Wasser", "1|Dose|Kichererbsen (400 g), abgetropft", "3|Stück|Karotten, längs halbiert", "2|Stück|weiße Rüben, geviertelt", "200|g|Weißkohl, in Spalten", "2|Stück|Zucchini, längs halbiert", "400|g|Kürbis, in großen Stücken", "1|Stück|Aubergine oder Kohlrabi, in Stücken (siebtes Gemüse)", "500|g|mittlerer Couscous (nicht Instant)", "40|g|Butter", "3|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Öl im unteren Topf des Couscoussiers erhitzen, Fleisch, Zwiebeln, Tomaten und Gewürze 10 Minuten anschwitzen, Kräuterbund und Wasser zugeben und 45 Minuten köcheln.",
+   "Grieß in einer großen Schüssel mit 150 ml Salzwasser und 2 EL Öl befeuchten, mit den Händen locker reiben und in den Dämpfaufsatz geben. 15 Minuten offen über der Brühe dämpfen.",
+   "Karotten, Rüben und Kohl in die Brühe geben. Grieß zurück in die Schüssel, mit 150 ml Wasser befeuchten, auflockern und weitere 15 Minuten dämpfen.",
+   "Kichererbsen, Zucchini, Kürbis und Aubergine in die Brühe geben und 20 Minuten garen.",
+   "Grieß ein letztes Mal auflockern, mit der Butter vermengen und 10 Minuten dämpfen.",
+   "Grieß als Berg auf eine große Platte geben, Fleisch in die Mitte, Gemüse ringsum anordnen, mit etwas Brühe begießen und die restliche Brühe extra servieren."
+  ],
+  "zeit_min": 120, "schwierigkeit": "mittel",
+  "quellen": ["Couscous – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Couscous", "Moroccan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Moroccan_cuisine", "UNESCO: Couscous|https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "Couscous ist auf allen Kontinenten bekannt, in Supermärkten weltweit erhältlich und steht in vielen Ländern auf den Speisekarten."
+ },
+ {
+  "name": "Harira (Tomaten-Linsen-Suppe zum Fastenbrechen)",
+  "original": "Ḥrīra (الحريرة)",
+  "kurz": "Eine sämige Suppe aus Tomaten, Linsen, Kichererbsen, etwas Fleisch und vielen Kräutern, mit Zitrone und Mehl gebunden – im Ramadan die erste warme Mahlzeit nach Sonnenuntergang, mit Datteln und Gebäck.",
+  "herkunft": "Harira ist eine Suppe aus Marokko und dem Westen Algeriens; woher sie genau stammt, ist umstritten – manche sehen den Ursprung in Marokko, die algerische Post bezeichnet sie als algerisches Gericht andalusischer Herkunft. In Marokko gehört sie im Ramadan fast jeden Abend zum Fastenbrechen, zusammen mit Datteln und dem Sesamgebäck Chebakia, wird aber auch das ganze Jahr gekocht. Gebunden wird sie mit „Tadouira“, einer Mischung aus Mehl und Wasser, oft mit Ei oder Zitrone.",
+  "urrezept": "Lamm- oder Rindfleischwürfel werden mit Zwiebeln, Sellerie, Petersilie, Koriander, Tomaten und Gewürzen wie Ingwer, Pfeffer, Kurkuma und Zimt angeschwitzt, mit Wasser aufgegossen und mit Linsen und Kichererbsen gekocht. Zum Schluss kommen Fadennudeln oder Reis und die Mehl-Wasser-Bindung dazu.",
+  "heute": "Es gibt vegetarische Harira und Fertigmischungen; jede Familie hat ihre eigene Gewürzmischung.",
+  "echt_tipps": ["Reichlich Petersilie, Koriander und Sellerieblätter", "Die Bindung (Tadouira) langsam einrühren und ständig rühren, damit nichts klumpt", "Mit Zitronensaft abschmecken", "Mit Datteln und Brot servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["250|g|Lamm- oder Rindfleisch, klein gewürfelt", "3|EL|Olivenöl", "1|Stück|Zwiebel, fein gehackt", "2|Stück|Selleriestangen mit Grün, fein gehackt", "1|Bund|Petersilie, fein gehackt", "1|Bund|Koriandergrün, fein gehackt", "1|TL|Ingwer, gemahlen", "1|TL|Kurkuma", "1|TL|schwarzer Pfeffer", "0.5|TL|Zimt", "800|g|Tomaten, püriert", "2|EL|Tomatenmark", "100|g|braune Linsen", "1|Dose|Kichererbsen (400 g), abgetropft", "2|l|Wasser", "50|g|Fadennudeln", "3|EL|Mehl, in 200 ml Wasser glatt gerührt", "1|Stück|Zitrone", "2|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Öl im großen Topf erhitzen, Fleisch, Zwiebel, Sellerie, die Hälfte der Kräuter und die Gewürze 5 Minuten anschwitzen.",
+   "Tomaten, Tomatenmark, Linsen und Wasser zugeben, aufkochen und halb zugedeckt 45 Minuten köcheln.",
+   "Kichererbsen und restliche Kräuter zugeben und 10 Minuten köcheln.",
+   "Fadennudeln zugeben und 5 Minuten garen.",
+   "Die Mehlmischung unter ständigem Rühren langsam einlaufen lassen und 5 Minuten köcheln, bis die Suppe seidig gebunden ist. Salzen.",
+   "Mit Zitronenspalten, Datteln und Brot servieren."
+  ],
+  "zeit_min": 80, "schwierigkeit": "leicht",
+  "quellen": ["Harira – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Harira", "Harira – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Harira"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Marokko, Algerien und der Diaspora sehr bekannt, sonst wenig verbreitet."
+ },
+ {
+  "name": "Tangia aus Marrakesch (Lamm im Tonkrug)",
+  "original": "Ṭanjia marrakchia (الطنجية المراكشية)",
+  "kurz": "Lammhaxe mit Salzzitrone, ganzem Kreuzkümmel, Knoblauch und Safran in einem bauchigen Tonkrug, über Nacht in der Asche gegart – butterzart, das Wahrzeichen Marrakeschs.",
+  "herkunft": "Tangia heißt sowohl der krugförmige Tontopf als auch das darin gegarte Gericht; beide stammen aus Marrakesch. Der Krug wird mit Fleisch, Salzzitrone, Kreuzkümmel, Knoblauch, Safran und etwas Öl gefüllt, mit Pergament verschlossen und traditionell über Nacht in die Asche einer Feuerstelle oder des Ofens eines Hammam, eines öffentlichen Bades, gestellt. In der Altstadt von Marrakesch kann man den Krug heute noch zum Heizer eines Hammam bringen und am nächsten Tag abholen.",
+  "urrezept": "Lammhaxe oder anderes Fleisch kommt mit Salzzitronen, ganzem Kreuzkümmel, Knoblauch, in Wasser aufgelöstem Safran und zwei Esslöffeln Olivenöl in den Krug, der mit Pergament verschlossen und viele Stunden in der Glut gegart wird.",
+  "heute": "Zu Hause im geschlossenen Schmortopf bei niedriger Temperatur im Backofen.",
+  "echt_tipps": ["Kein Wasser zugeben außer dem Safranwasser – das Fleisch gart im eigenen Saft", "Salzzitrone und viel ganzer Kreuzkümmel sind unverzichtbar", "Topf sehr dicht verschließen", "Mindestens 5 Stunden bei niedriger Hitze garen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.5|kg|Lammhaxen oder Lammschulter mit Knochen", "2|Stück|Salzzitronen, geviertelt", "1|EL|ganzer Kreuzkümmel", "8|Zehen|Knoblauch, ganz", "1|Prise|Safranfäden in 100 ml warmem Wasser", "2|EL|Olivenöl", "30|g|Smen (gesalzene Butter) oder Butter", "1|TL|Salz", "4|Stück|Fladenbrote zum Servieren"],
+  "portionen": 4,
+  "schritte": [
+   "Backofen auf 130 °C vorheizen.",
+   "Fleisch mit allen Zutaten außer dem Brot in einem Schmortopf oder Tonkrug vermengen.",
+   "Mit Backpapier abdecken, Deckel fest aufsetzen oder mit Alufolie dicht verschließen.",
+   "6 Stunden im Ofen garen, bis das Fleisch vom Knochen fällt.",
+   "Fleisch mit dem Saft in eine Schüssel geben und mit Brot servieren."
+  ],
+  "zeit_min": 375, "schwierigkeit": "leicht",
+  "quellen": ["Tangia – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tangia", "Moroccan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Moroccan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Marokkos kaum bekannt."
+ },
+ {
+  "name": "Rfissa (Huhn mit Linsen und Bockshornklee auf Fladenbrot)",
+  "original": "Rfīsa (الرفيسة)",
+  "kurz": "Zerzupfte, dünne Pfannenbrote, übergossen mit einer duftenden Hühnerbrühe mit Linsen, Bockshornklee und Ras el-Hanout – das Festessen für Feiern und für junge Mütter.",
+  "herkunft": "Rfissa ist ein traditionelles marokkanisches Gericht für Feiern. Es wird besonders Frauen nach einer Geburt serviert, weil dem Bockshornklee (Helba) nachgesagt wird, er stärke nach der Entbindung. Rfissa ist ein Abkömmling des Tharid, eines alten arabischen Brotgerichts. Weil es aus der ländlichen Küche stammt, tauchte es in marokkanischen Kochbüchern, die lange von der städtischen Oberschicht aus Fès geprägt waren, erst in den 1990er-Jahren auf.",
+  "urrezept": "Huhn wird mit Zwiebeln, Linsen, eingeweichten Bockshornkleesamen, Ras el-Hanout, Safran und Smen geschmort. Msemen oder Meloui, blättrige Pfannenbrote, oder altbackenes Brot werden zerzupft, auf eine Platte gegeben, mit der Brühe getränkt und mit Huhn und Linsen belegt.",
+  "heute": "Statt selbst gebackenem Msemen nehmen viele gekaufte Fladenbrote; die Brühe bleibt das Herzstück.",
+  "echt_tipps": ["Bockshornkleesamen über Nacht einweichen, das mildert die Bitterkeit", "Reichlich Zwiebeln, die zu einer süßen Soße zerkochen", "Ras el-Hanout und Safran zusammen verwenden", "Das Brot vor dem Begießen kurz dämpfen oder erwärmen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.2|kg|Hähnchenteile mit Knochen", "4|EL|Olivenöl", "30|g|Smen oder Butter", "4|Stück|Zwiebeln, in Streifen", "2|EL|Bockshornkleesamen, über Nacht eingeweicht", "100|g|braune Linsen", "2|TL|Ras el-Hanout", "1|TL|Ingwer, gemahlen", "1|TL|Kurkuma", "1|Prise|Safranfäden", "1|Bund|Koriander und Petersilie, zusammengebunden", "1.2|l|Wasser", "6|Stück|Msemen oder dünne Fladenbrote", "2|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Öl und Smen im Topf erhitzen, Hähnchen, Zwiebeln und Gewürze 10 Minuten anschwitzen.",
+   "Bockshornklee, Kräuterbund und Wasser zugeben und zugedeckt 30 Minuten köcheln.",
+   "Linsen zugeben und 30 Minuten weiterköcheln, bis Huhn und Linsen weich sind und die Zwiebeln zerfallen.",
+   "Brote erwärmen und in Streifen zupfen, auf eine große Platte geben.",
+   "Brot mit reichlich Brühe tränken, Hähnchen, Linsen und Zwiebeln daraufgeben und heiß servieren."
+  ],
+  "zeit_min": 90, "schwierigkeit": "mittel",
+  "quellen": ["Rfissa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Rfissa", "Moroccan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Moroccan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Marokkos kaum bekannt."
+ },
+ {
+  "name": "Zaalouk (gekochter Auberginen-Tomaten-Salat)",
+  "original": "Zaʿlūk (زعلوك)",
+  "kurz": "Gegrillte Auberginen und Tomaten, mit Knoblauch, Kreuzkümmel, Paprika und Olivenöl zu einer weichen, würzigen Creme geschmort – lauwarm mit Brot.",
+  "herkunft": "Zaalouk ist einer der beliebtesten gekochten Salate Marokkos, die zu Beginn eines Essens in kleinen Schälchen aufgetragen werden. Die Aubergine wird gegrillt oder gekocht und mit Tomaten, Knoblauch und Gewürzen eingekocht. Die amerikanische Kochbuchautorin Paula Wolfert nannte ihn einen der besten aller gekochten marokkanischen Salate. Verwandt sind Baba Ghanoush aus der Levante und der Paprikasalat Taktouka.",
+  "urrezept": "Auberginen werden über Glut gegrillt oder in Wasser gekocht, geschält und mit Tomaten, Knoblauch, Paprika, Kreuzkümmel, Olivenöl und Kräutern zerdrückt und eingekocht, bis eine weiche Masse entsteht.",
+  "heute": "Oft werden die Auberginen gewürfelt und direkt in der Pfanne mit den Tomaten geschmort.",
+  "echt_tipps": ["Auberginen über der Flamme rösten für Rauchgeschmack", "Ganz einkochen, bis kaum Flüssigkeit übrig ist", "Mit Olivenöl, Zitrone und frischem Koriander abschmecken", "Lauwarm oder kalt servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["2|Stück|Auberginen (etwa 700 g)", "4|Stück|Tomaten, geschält und gewürfelt", "3|Zehen|Knoblauch, gehackt", "5|EL|Olivenöl", "1|TL|Kreuzkümmel, gemahlen", "1|TL|Paprikapulver (edelsüß)", "0.5|TL|Chilipulver", "1|Bund|Koriander und Petersilie, gehackt", "1|EL|Zitronensaft", "1|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Auberginen über der Gasflamme oder im Ofen bei 230 °C rösten, bis die Haut schwarz und das Innere weich ist; schälen und grob hacken.",
+   "Olivenöl in einer Pfanne erhitzen, Knoblauch kurz anschwitzen, Tomaten und Gewürze zugeben und 10 Minuten einkochen.",
+   "Auberginen und die Hälfte der Kräuter zugeben, mit einer Gabel zerdrücken und 10–15 Minuten unter Rühren dick einkochen.",
+   "Mit Zitronensaft, Salz und restlichen Kräutern abschmecken, mit Olivenöl beträufeln und mit Brot servieren."
+  ],
+  "zeit_min": 45, "schwierigkeit": "leicht",
+  "quellen": ["Zaalouk – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Zaalouk", "Moroccan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Moroccan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Marokkos vor allem in marokkanischen Restaurants bekannt."
+ }
+],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Hähnchen-Tajine mit Salzzitrone und Oliven", "grund": "Tajine ist als Gericht und als Topf auf allen Kontinenten bekannt; Tajine-Töpfe und -Gewürze werden weltweit verkauft und das Gericht steht in vielen Restaurants auf der Karte."}
+]
+}
