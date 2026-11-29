@@ -28,3 +28,6 @@ Quellen: https://www.regioactive.de/alphaville/tour-termine-tickets ; https://ww
 - 29.11.2025 Warschau EXPO XXI (jambase)
 - setlist.fm Künstlerseite: https://www.setlist.fm/setlists/alphaville-53d6ffb1.html
 - jambase ZAG Arena 13.03.2027: https://www.jambase.com/show/alphaville-zag-arena-20270313
+- 05.02.2027 Stockholm Avicii Arena „Star Night“ 19:00, 18+, mit Thomas Anders (Modern Talking), Sandra, Samantha Fox, Katrina, Johnny Logan, Ivana Spagna, Baccara, Lasse Holm (Hallenseite) https://aviciiarena.se/en/events/music-show/star-night/
+  (Göteborg-Ausgabe 13.03.2026 Scandinavium – Line-up dort nicht geprüft)
+- 30.01.2027 Prag O2 arena: Alphaville + Tublatanka + Argema („45 Jahre“, drei eigene Konzerte) – Hallen-Ankündigung https://www.o2arena.cz/three-legends-one-night-alphaville-tublatanka-and-argema-will-celebrate-45-years-at-the-o2-arena  (KEINE 80s Super Show)

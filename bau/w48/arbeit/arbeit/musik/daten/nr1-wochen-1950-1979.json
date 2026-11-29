@@ -7644,6 +7644,12 @@
  ],
  "de_luecken": [
   {
+   "von": "1971-01-01",
+   "bis": "1971-01-03",
+   "rhythmus": "keine Ausgabe",
+   "grund": "Übergang zu Wochencharts: die erste Wochenliste gilt ab Montag, 4. Januar 1971; für den 1. bis 3. Januar 1971 gibt es keine Ausgabe."
+  },
+  {
    "von": "1960-12-01",
    "bis": "1960-12-31",
    "rhythmus": "monatlich",
@@ -17227,10 +17233,11 @@
   "de_halbmonatlich": 144,
   "de_woechentlich": 470,
   "de_abgedeckte_wochen": 1344.1,
-  "de_luecken": 1,
+  "de_luecken": 2,
   "de_verschiedene_nr1": 228,
   "us_wochen": 522,
-  "us_verschiedene_nr1": 121,
+  "us_verschiedene_nr1": 123,
+  "us_geteilte_wochen": 2,
   "uk_wochen": 372,
   "uk_geteilte_wochen": 4,
   "uk_verschiedene_nr1": 94

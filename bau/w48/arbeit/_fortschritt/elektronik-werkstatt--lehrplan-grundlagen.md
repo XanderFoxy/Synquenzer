@@ -10,7 +10,7 @@ Auftrag: lehrplan.json (>=30 Lektionen) in arbeit/elektronik/daten/. Kein git, n
 
 ## Stand
 - [x] Quellen-URLs pruefen: nur de/en.wikipedia.org erreichbar (ifixit, sparkfun, repaircafe usw. vom Proxy gesperrt). Gepruefte Liste: arbeit/elektronik/werkzeug/urls-ok.txt + urls-titel.tsv (Weiterleitungen -> kanonische Titel nehmen, z.B. Strommessgerät, Schmelzsicherung, Z-Diode, Schutzdiode, Antistatikband, Schneidklemme, Pitch_(Elektronik), Lot_(Metall), Stiftleiste, Fluoreszenzanzeige, 2-Propanol, Repair-Café)
-- [x] Teil 1 (daten/teile/teil1.json, 12 Lektionen, JSON ok)  - [x] Teil 2 (teil2.json, 15 Lektionen, JSON ok)  - [x] Teil 3 (teil3.json, 6 Lektionen, JSON ok)  - [ ] Teil 4  - [ ] Teil 5
+- [x] Teil 1 (daten/teile/teil1.json, 12 Lektionen, JSON ok)  - [x] Teil 2 (teil2.json, 15 Lektionen, JSON ok)  - [x] Teil 3 (teil3.json, 6 Lektionen, JSON ok)  - [x] Teil 4 (teil4.json, 8 Lektionen, JSON ok)  - [ ] Teil 5
 - [ ] zusammenfuehren + pruefen (werkzeug/zusammenfuehren.py)
 
 ## Schema je Lektion

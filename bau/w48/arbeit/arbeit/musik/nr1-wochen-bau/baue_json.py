@@ -157,11 +157,11 @@ out = dict(
         beleg='Weblinks der de-Wiki-Listen 1977 („Offizielle deutsche Charts: Singles … ab Januar 1977“, for-date-221094000000) und 1978 (for-date-252543600000 = 2. Januar 1978); dasselbe Muster verwenden tausende Wikipedia-Einzelnachweise für spätere Wochen.',
         beleg_links=['https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1977)', 'https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1978)'],
         hinweis='Nur ab Januar 1977 belegt; für ältere Ausgaben ist kein Archiv-Link belegt (null). Seite selbst aus der Recherche-Umgebung nicht abrufbar, daher nicht live getestet.'),
-    de=de, de_luecken=[dict(l, grund='Keine Ausgabe: Umstellung der Monatsbenennung (Dezember 1960 fehlt in allen Quellen).' if l['von'].startswith('1960-12') else 'Keine Nummer eins in der Quelle') for l in de_luecken],
+    de=de, de_luecken=[dict(von='1971-01-01', bis='1971-01-03', rhythmus='keine Ausgabe', grund='Übergang zu Wochencharts: die erste Wochenliste gilt ab Montag, 4. Januar 1971; für den 1. bis 3. Januar 1971 gibt es keine Ausgabe.')] + [dict(l, grund='Keine Ausgabe: Umstellung der Monatsbenennung (Dezember 1960 fehlt in allen Quellen).' if l['von'].startswith('1960-12') else 'Keine Nummer eins in der Quelle') for l in de_luecken],
     us=us, uk=uk)
 out['zahlen'] = dict(de_ausgaben=len(de), de_monatlich=sum(1 for x in de if x['rhythmus'] == 'monatlich'), de_halbmonatlich=sum(1 for x in de if x['rhythmus'] == 'halbmonatlich'),
-                     de_woechentlich=sum(1 for x in de if x['rhythmus'] == 'wöchentlich'), de_abgedeckte_wochen=round(wochen_de, 1), de_luecken=len(de_luecken),
-                     de_verschiedene_nr1=sum(1 for x in de if x['erste_woche_auf_1']), us_wochen=len(us), us_verschiedene_nr1=sum(1 for x in us if x['erste_woche_auf_1']) + 1,
+                     de_woechentlich=sum(1 for x in de if x['rhythmus'] == 'wöchentlich'), de_abgedeckte_wochen=round(wochen_de, 1), de_luecken=len(de_luecken) + 1,
+                     de_verschiedene_nr1=sum(1 for x in de if x['erste_woche_auf_1']), us_wochen=len(us), us_verschiedene_nr1=sum(1 for x in us if x['erste_woche_auf_1']) + 1 + sum(1 for x in us if x.get('geteilt_mit', {}).get('erste_woche_auf_1')), us_geteilte_wochen=sum(1 for x in us if 'geteilt_mit' in x),
                      uk_wochen=len(uk), uk_geteilte_wochen=sum(1 for x in uk if 'geteilt_mit' in x),
                      uk_verschiedene_nr1=sum(1 for x in uk if x['erste_woche_auf_1']) + sum(1 for x in uk if x.get('geteilt_mit', {}).get('erste_woche_auf_1')))
 json.dump(out, open(ZIEL, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
