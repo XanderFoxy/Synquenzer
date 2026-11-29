@@ -1,9 +1,20 @@
 # Fortschritt: Bildwerk Bau-Schritt A (Kunstwerk + Tonwert-Schutz + Schärfe) -> 0.8.0
 - [x] Start; Sicherung 0.7.0 nach scratchpad/.sicherung/foto-vor-A/ (alle Dateien)
-- [ ] Code lesen (labor.js KOPF/plastik/mehrband/bereich, modi.js licht/schaerfe, app.js Auto, gl.js rendereLupe/rendereMini, wk-rechnen.js)
-- [ ] A1 Tonwert-Wächter toene() in labor.js
-- [ ] A2 Schritt kunst + Motiv-Karte + Stile + Ziel-Stärke
-- [ ] A3 Schärfe-Knopf + Lupe
-- [ ] UI, Version 0.8.0, sw.js, README
-- [ ] Messung (kunst-mess.js), Playwright 428x926/926x428/760x1000
-Nächster Schritt: Code lesen
+- [x] Code gelesen (labor.js, modi.js licht/schaerfe, app.js Auto/API, gl.js rendereRegion/Mini/Export, regler.js, typen.js)
+- Entwurf (fest):
+  * Wächter global in gl.js rendereRegion nach den Stufen (Referenz = Bild nach Retusche, vor WB): Pass 'waechter'
+    toene(l0,e): Schulter Knie max(l0,0.86) -> Grenze max(0.985,l0); Fuß Boden min(l0,max(0.02,0.2*l0)), Knie min(l0,Boden+0.10); tanh-weich, monoton
+    Farbe: RGB*Y-Verhältnis (Farbton+C/L fest), Gamut: OKLab-Bisektion auf C, Kanal-Grenze max(origMax, lin(0.985))
+  * labor grenzeAuf -> toene-basiert
+  * Neue Art 'kunst' (STUFE 88) in labor.js: Motiv-Raster RGBA8 (R Motiv, G Akzent Augen/Lippen, B Haut) CPU aus Führungsbild 1024->256
+    Shader: Licht je Ort (EV, linear), Formen (dbKarte r/g), feine Bänder G1..G3 mit kern()+Halo-Klemme, S-Kurve, toene, Farbe OKLab
+    Stile natuerlich/plastisch/dramatisch/lowkey/highkey; params {stil, staerke 100, fein{licht,details,umgebung}, kal, mess{eBg,eMo}, karte}
+    kunstVorbereiten(app, stil): Karte + Kalibrierung (Bisektion auf rendereMini, Ziel lok. Kontrast Motiv)
+  * UI: Auto-Modus Kachel „Kunstwerk“ (zuerst) + Regler darunter; Licht-Modus erster Chip „Kunstwerk“; „Automatisch“ legt sofort an
+  * Schärfe: Auto-Schärfe kräftiger (Untergrenzen), hautAuto, Akzent-Raster; Chip „1:1 prüfen“ (app.zeigeEinsZuEins)
+- [ ] gl.js Wächter
+- [ ] labor.js toene + kunst
+- [ ] modi.js/app.js UI
+- [ ] Version 0.8.0, sw.js v11, README
+- [ ] Messung, Playwright
+Nächster Schritt: gl.js Wächter schreiben

@@ -542,8 +542,7 @@
       const label = m && m[1] ? m[1].slice(1, -1).trim() : '';
       let rest = m ? x.t.slice(m[0].length) : x.t;
       if (m) rest = rest.charAt(0).toUpperCase() + rest.slice(1);
-      const am = x.a ? ampelHTML(x.a) : '';
-      return `<div class="th">${label || am ? `<div class="th-kopf">${label ? `<b>${esc(label)}</b>` : ''}${am}</div>` : ''}<p>${inline(rest)}</p></div>`;
+      return `<div class="th">${label ? `<div class="th-kopf">${esc(label)}</div>` : ''}<p>${inline(rest)}</p></div>`;
     };
     return `<section class="feld these" aria-label="${th.length > 1 ? 'Geprüfte Thesen' : 'Geprüfte These'}">
       <h4>${IK.these}${th.length > 1 ? 'Geprüfte Thesen' : 'Geprüfte These'}<span class="these-marke">These Xander</span></h4>

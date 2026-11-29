@@ -627,8 +627,8 @@ function blattApp(a, wege) {
       <div class="s-kopf"><b>${esc(relName(w.von))}</b><span class="datum">${esc(spanne(w.von, w.bis))}</span>${w.version ? `<span class="ver">${esc(w.version)}</span>` : ''}</div>
       ${punkte(liste(w.neu, 9))}</li>`).join('')}</ol>` : '<p class="leer-text">Für diese App gibt es noch keinen Verlauf.</p>'}
     <div class="blaettern">
-      <button type="button" data-geh="${vor ? 'app=' + esc(vor.id) : ''}" data-ersetzen${vor ? '' : ' disabled'}>‹ ${esc(vor ? vor.name : '')}</button>
-      <button type="button" data-geh="${nach ? 'app=' + esc(nach.id) : ''}" data-ersetzen${nach ? '' : ' disabled'}>${esc(nach ? nach.name : '')} ›</button>
+      <button type="button" data-geh="${vor ? 'app=' + esc(vor.id) : ''}" data-ersetzen${vor ? '' : ' disabled'}>‹ ${esc(vor ? vor.chip || vor.name : '')}</button>
+      <button type="button" data-geh="${nach ? 'app=' + esc(nach.id) : ''}" data-ersetzen${nach ? '' : ' disabled'}>${esc(nach ? nach.chip || nach.name : '')} ›</button>
     </div>`;
   dlg.style.cssText = farbStil(a);
 }
@@ -730,6 +730,8 @@ addEventListener('pointerdown', () => { langOffen = false; }, true);
 addEventListener('keydown', () => { langOffen = false; }, true);
 addEventListener('click', e => { if (langOffen) { langOffen = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true);
 addEventListener('contextmenu', e => { if (langOffen) e.preventDefault(); }, true);
+// iPhone zeigt das Eindrücken (:active) nur, wenn es irgendwo einen touchstart-Empfänger gibt
+addEventListener('touchstart', () => {}, { passive: true });
 document.addEventListener('click', e => {
   if (e.target.closest('[data-zu]')) { schliessen(); return; }
   const info = e.target.closest('[data-info]'); if (info) { geh('app=' + info.dataset.info); return; }

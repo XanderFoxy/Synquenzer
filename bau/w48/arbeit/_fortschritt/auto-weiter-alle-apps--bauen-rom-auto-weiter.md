@@ -8,3 +8,5 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
   Zustand 'frage'|'antwort'|'weg' + Schritt-Token; pointerdown auf .erklaerung = anhalten; visibilitychange = anhalten.
   Zeitreise: nach Prüfen FLIP in richtige Reihenfolge, Countdown 3 s/6,5 s -> zeige(true); Antippen = anhalten; Prüfen-Sperre 450 ms.
   Karteikarten: Raus-Animation 200 ms, Sperre gegen Doppeltipp, Umdrehen-Sperre 350 ms.
+- Baustein quiz.js fertig (rom-auto-bausteine/quiz.js), nächster: zeitreise.js
+- Bausteine eingebaut

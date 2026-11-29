@@ -76,6 +76,7 @@
     flugzeug: '<path d="M10.5 20.5 12 15l-7.5 1.5v-2L12 10V4.8a1.5 1.5 0 0 1 3 0V10l6.5 4.5v2L15 15l1.5 5.5z"/>',
     telefon: '<path d="M5 4h3.5l1.5 4-2 1.3a10.5 10.5 0 0 0 6.7 6.7l1.3-2 4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/>',
     pfeil: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    pause: '<path d="M9 5.5v13M15 5.5v13"/>',
   };
   IK.antik = IK.saeule;
   const ic = (n, k = '') => `<svg class="ic ${k}" viewBox="0 0 24 24" aria-hidden="true">${IK[n] || IK.info}</svg>`;
@@ -550,6 +551,32 @@
     return { tab: 'lernen', titel: 'Lernen', html };
   }
 
+  /* ----- Automatisch weiter (Quiz, Zeitreise) -----
+     Nach einer Lösung läuft ein kurzer Countdown als Balken, dann geht es von selbst weiter.
+     Antippen hält an (dann Weiter-Knopf), der Knopf bleibt für Ungeduldige. Verlässt man die App, hält er ebenfalls an.
+     sperre: so lange nach einem Wechsel werden Tipps ignoriert – ein Doppeltipp überspringt oder zählt nichts doppelt. */
+  const AUTO = { richtig: 1200, falsch: 2500, zrRichtig: 3000, zrFalsch: 6500, sperre: 450 };
+  const autoZeile = (text) => `<div class="auto-zeile"><span class="auto-leiste" aria-hidden="true"><i></i></span><span class="auto-text">${ic('uhr', 'klein')}${text}</span></div>`;
+  function countdown(ctx, zeile, ms, los) {
+    const leiste = $('.auto-leiste', zeile);
+    let uhr = 0;
+    const aus = () => { clearTimeout(uhr); uhr = 0; document.removeEventListener('visibilitychange', weg); };
+    const halt = () => {
+      if (!uhr) return false;
+      aus();
+      leiste.classList.add('angehalten');
+      $('.auto-text', zeile).innerHTML = `${ic('pause', 'klein')}Angehalten – weiter mit dem Knopf`;
+      return true;
+    };
+    const weg = () => { if (document.hidden) halt(); };
+    leiste.style.setProperty('--ms', ms + 'ms');
+    leiste.classList.add('laeuft');
+    uhr = setTimeout(() => { aus(); if (ctx.aktiv()) los(); }, ms);
+    document.addEventListener('visibilitychange', weg);
+    ctx.aufraeumen.push(aus);
+    return { halt, laeuft: () => !!uhr };
+  }
+
   async function vQuiz(stufe) {
     stufe = +stufe;
     if (!STUFEN[stufe]) return nichtGefunden('Diese Stufe gibt es nicht.', '#/lernen');
@@ -560,19 +587,29 @@
     const html = `<div id="quiz"></div>`;
     return {
       tab: 'lernen', titel: `Quiz · ${STUFEN[stufe].name}`, zurueck: '#/lernen', html,
-      nach: () => {
+      nach: (el, ctx) => {
         const box = $('#quiz');
+        // Ablauf je Frage: 'frage' → Antwort → 'antwort' (Countdown läuft) → nächste Frage bzw. Ergebnis.
+        // schritt nummeriert die Fragen: nur Countdown/Knopf der aktuellen Frage dürfen weiterschalten.
+        let zustand = 'frage', schritt = 0, bereitAb = 0, uhr = null;
         const frage = () => {
           const f = runde[i];
           const ep = f.epoche && G.ep[f.epoche];
           box.innerHTML = `<div class="rein">
-            <div class="quiz-kopf"><span>Frage ${i + 1} von ${runde.length}</span><span>${punkte} richtig</span></div>
+            <div class="quiz-kopf"><span>Frage ${i + 1} von ${runde.length}</span><span class="quiz-punkte">${punkte} richtig</span></div>
             <div class="fortschritt"><i style="transform:scaleX(${(i / runde.length).toFixed(3)})"></i></div>
             <div class="frage-karte">${ep ? `<span class="ep-tag" style="--f:${ep.farbe}">${esc(ep.name)}</span>` : ''}<h2>${esc(f.frage)}</h2></div>
             <div class="antworten" id="antworten">${f.antworten.map((a, k) => `<button type="button" class="antwort" data-k="${k}"><span class="nr">${ROEM_NR[k]}</span><span>${esc(a)}</span></button>`).join('')}</div>
-            <div id="nachher"></div></div>`;
+            <div id="nachher" role="status"></div></div>`;
+          zustand = 'frage';
+          schritt++;
+          uhr = null;
+          bereitAb = performance.now() + AUTO.sperre;
         };
         const antwort = (k) => {
+          if (zustand !== 'frage' || performance.now() < bereitAb) return;
+          zustand = 'antwort';
+          bereitAb = performance.now() + AUTO.sperre;
           const f = runde[i];
           const gut = k === f.richtig;
           if (gut) punkte++; else fehler.push(f);
@@ -583,18 +620,38 @@
             if (n === f.richtig) { b.classList.add('richtig'); b.insertAdjacentHTML('beforeend', ic('haken', 'zeichen')); }
             else if (n === k) { b.classList.add('falsch'); b.insertAdjacentHTML('beforeend', ic('kreuz', 'zeichen')); }
             else b.classList.add('blass');
+            if (n === k) b.classList.add('gewaehlt');
             b.disabled = true;
           });
           const letzte = i === runde.length - 1;
-          $('#nachher').innerHTML = `<div class="erklaerung ${gut ? 'gut' : 'schlecht'}"><b>${ic(gut ? 'haken' : 'kreuz')}${gut ? 'Richtig!' : 'Leider nicht.'}</b><p>${gut ? '' : `Richtig ist: <b style="display:inline">${esc(f.antworten[f.richtig])}</b>. `}${esc(f.erklaerung || '')}</p></div>
+          $('#nachher').innerHTML = `<div class="erklaerung ${gut ? 'gut' : 'schlecht'}"><b>${ic(gut ? 'haken' : 'kreuz')}${gut ? 'Richtig!' : 'Leider nicht.'}</b><p>${gut ? '' : `Richtig ist: <b style="display:inline">${esc(f.antworten[f.richtig])}</b>. `}${esc(f.erklaerung || '')}</p>
+              ${autoZeile(`${letzte ? 'Gleich zum Ergebnis' : 'Gleich weiter'} · Tippen hält an`)}</div>
             <div class="knopf-reihe"><button type="button" class="knopf" data-q="weiter">${letzte ? 'Zum Ergebnis' : 'Weiter'} ${ic('pfeil')}</button></div>`;
-          $('.quiz-kopf span:last-child').textContent = `${punkte} richtig`;
+          const pz = $('.quiz-punkte', box);
+          pz.textContent = `${punkte} richtig`;
+          if (gut) pz.classList.add('hoch');
+          $('.fortschritt i', box).style.transform = `scaleX(${((i + 1) / runde.length).toFixed(3)})`;
+          const meinSchritt = schritt;
+          uhr = countdown(ctx, $('#nachher .auto-zeile'), gut ? AUTO.richtig : AUTO.falsch, () => weiter(meinSchritt));
           const w = $('[data-q="weiter"]');
           w.focus({ preventScroll: true });
           const r = w.getBoundingClientRect();
           if (r.bottom > window.innerHeight - 70) window.scrollBy({ top: r.bottom - window.innerHeight + 90, behavior: ruhig() ? 'auto' : 'smooth' });
         };
+        const weiter = (s) => {
+          if (zustand !== 'antwort' || s !== schritt) return;
+          zustand = 'weg';
+          if (uhr) uhr.halt();
+          i++;
+          if (i >= runde.length) ende(); else { frage(); window.scrollTo(0, 0); }
+        };
+        // Antippen der Frage, Antworten oder Erklärung hält den Countdown an (nicht direkt nach dem Antworten: Doppeltipp).
+        const anhalten = () => {
+          if (zustand !== 'antwort' || !uhr || performance.now() < bereitAb) return;
+          if (uhr.halt()) $('[data-q="weiter"]').focus({ preventScroll: true });
+        };
         const ende = () => {
+          zustand = 'ende';
           const st = punkte >= 9 ? 3 : punkte >= 7 ? 2 : punkte >= 5 ? 1 : 0;
           sp.quiz = sp.quiz || {};
           const neu = st > (sp.quiz[stufe] || 0);
@@ -612,13 +669,11 @@
             ${fehler.length ? `<section class="abschnitt"><h2>${ic('lorbeer')}Das solltest du dir merken</h2><div class="fehler-liste">${fehler.map((f) => `<div class="karte"><b>${esc(f.frage)}</b><span>${esc(f.antworten[f.richtig])}</span><p class="leise klein-text" style="margin:4px 0 0">${esc(f.erklaerung || '')}</p></div>`).join('')}</div></section>` : ''}</div>`;
           window.scrollTo(0, 0);
         };
+        box.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('.knopf-reihe')) anhalten(); });
         box.addEventListener('click', (ev) => {
           const a = ev.target.closest('.antwort');
-          if (a && !a.disabled) { antwort(+a.dataset.k); return; }
-          if (ev.target.closest('[data-q="weiter"]')) {
-            i++;
-            if (i >= runde.length) ende(); else { frage(); window.scrollTo(0, 0); }
-          }
+          if (a) { if (!a.disabled) antwort(+a.dataset.k); return; }
+          if (ev.target.closest('[data-q="weiter"]')) weiter(schritt);
         });
         if (runde.length) frage(); else box.innerHTML = '<p class="leer">Keine Fragen vorhanden.</p>';
       },
@@ -649,6 +704,8 @@
         const nummern = () => $$('.zr-karte', l).forEach((k, i) => { $('.zr-nr', k).textContent = ROEM_NR[i]; });
         nummern();
         ctx.aufraeumen.push(ziehbar(l, nummern));
+        // Doppeltipp-Schutz: Prüfen erst kurz nach dem Aufbau, Anhalten erst kurz nach dem Prüfen
+        let bereitAb = performance.now() + AUTO.sperre, geprueft = false, uhr = null;
         l.addEventListener('keydown', (ev) => {
           const k = ev.target.closest('.zr-karte');
           if (!k || l.classList.contains('zr-fertig')) return;
@@ -657,7 +714,29 @@
           else return;
           nummern(); k.focus();
         });
+        // Nach dem Prüfen gleiten die Karten an ihren richtigen Platz (nur transform, FLIP)
+        const sortieren = () => {
+          const karten = $$('.zr-karte', l);
+          const vor = new Map(karten.map((k) => [k, k.getBoundingClientRect().top]));
+          sortiert.forEach((e) => { const k = karten.find((x) => x.dataset.id === e.id); if (k) l.appendChild(k); });
+          nummern();
+          l.classList.add('ruht', 'zr-sortiert');
+          karten.forEach((k) => { const d = vor.get(k) - k.getBoundingClientRect().top; k.style.transform = d ? `translateY(${d}px)` : ''; });
+          void l.offsetWidth;
+          l.classList.remove('ruht');
+          karten.forEach((k) => { k.style.transform = ''; });
+        };
+        const anhalten = (ev) => {
+          if (!uhr || performance.now() < bereitAb) return;
+          if (ev && ev.target && ev.target.closest && ev.target.closest('[data-aktion="neu"]')) return;
+          if (uhr.halt()) { const n = $('[data-aktion="neu"]', el); if (n) n.focus({ preventScroll: true }); }
+        };
+        ['pointerdown', 'wheel', 'keydown'].forEach((t) => el.addEventListener(t, anhalten, { passive: true }));
+        ctx.aufraeumen.push(() => ['pointerdown', 'wheel', 'keydown'].forEach((t) => el.removeEventListener(t, anhalten, { passive: true })));
         $('#zr-pruefen').addEventListener('click', () => {
+          if (geprueft || performance.now() < bereitAb) return;
+          geprueft = true;
+          bereitAb = performance.now() + AUTO.sperre;
           const karten = $$('.zr-karte', l);
           let ok = 0;
           karten.forEach((k, i) => {
@@ -667,7 +746,7 @@
             k.classList.add(gut ? 'ok' : 'nein');
             const sm = $('small', k);
             sm.hidden = false;
-            sm.textContent = jahrKurz(e) + (e.mythos ? ' (Sage)' : '');
+            sm.textContent = jahrKurz(e) + (e.mythos ? ' (Sage)' : '') + (gut ? '' : ` · bei dir ${ROEM_NR[i]}`);
           });
           l.classList.add('zr-fertig');
           const st = ok === 6 ? 3 : ok >= 4 ? 2 : ok >= 2 ? 1 : 0;
@@ -677,11 +756,17 @@
           sp.zr.runden = (sp.zr.runden || 0) + 1;
           if (ok === 6) sp.zr.perfekt = (sp.zr.perfekt || 0) + 1;
           speichern();
-          $('#zr-unten').outerHTML = `<section class="karte ergebnis rein" style="margin-top:16px">${sterneHtml(st, true)}
+          $('#zr-unten').outerHTML = `<section class="karte ergebnis rein" id="zr-ergebnis" style="margin-top:16px">${sterneHtml(st, true)}
             <h2>${ok === 6 ? 'Perfekt – du kennst die Zeit!' : ok >= 4 ? 'Fast!' : 'Die Zeit ist knifflig.'}</h2>
             <p class="punktzahl">${ok} von 6 an der richtigen Stelle</p>${neu ? '<p class="leise">Neuer Bestwert!</p>' : ''}
+            ${ok < 6 ? '<p class="leise klein-text">Die Karten rutschen an ihren richtigen Platz. Rot: hier lagst du daneben.</p>' : ''}
+            ${autoZeile('Gleich neue Runde · Tippen hält an')}
             <div class="knopf-reihe"><button type="button" class="knopf" data-aktion="neu">${ic('drehen')}Neue Runde</button><a class="knopf leise-knopf" href="#/lernen">Übersicht</a></div></section>
             <section class="abschnitt"><h2>${ic('saeule')}Richtige Reihenfolge</h2><div class="liste-luft">${sortiert.map((e) => evKarte(e, G)).join('')}</div></section>`;
+          if (ok < 6) setTimeout(() => { if (ctx.aktiv()) sortieren(); }, ruhig() ? 0 : 650);
+          uhr = countdown(ctx, $('#zr-ergebnis .auto-zeile'), ok === 6 ? AUTO.zrRichtig : AUTO.zrFalsch, () => zeige(true));
+          const z = $('#zr-ergebnis .knopf-reihe').getBoundingClientRect();
+          if (z.bottom > window.innerHeight - 70) window.scrollBy({ top: z.bottom - window.innerHeight + 90, behavior: ruhig() ? 'auto' : 'smooth' });
         });
       },
     };
@@ -779,9 +864,12 @@
     const html = `<div id="kk"></div>`;
     return {
       tab: 'lernen', titel: D.name, zurueck: '#/lernen', html,
-      nach: () => {
+      nach: (el, ctx) => {
         const box = $('#kk');
+        // gesperrt: während die Karte hinausfliegt, zählt kein weiterer Tipp (Doppeltipp auf „Gewusst“ zählt nur einmal)
+        let gesperrt = false, ruheBis = 0;
         const zeige = () => {
+          gesperrt = false;
           if (!stapel.length) {
             box.innerHTML = `<section class="karte ergebnis rein">${sterneHtml(deckSterne(deck), true)}<h2>Stapel geschafft!</h2>
               <p class="punktzahl">${st.g.length} von ${karten.length} gewusst</p>
@@ -800,26 +888,36 @@
               <div class="kk-hinten">${k.hinten}</div></div></div></div>
             <div class="knopf-reihe"><button type="button" class="knopf zweit" data-kk="nochmal" disabled>${ic('drehen')}Nochmal</button>
               <button type="button" class="knopf" data-kk="gewusst" disabled>${ic('haken')}Gewusst</button></div></div>`;
+          ruheBis = performance.now() + AUTO.sperre;   // frische Karte: kurz unempfindlich gegen den zweiten Tipp eines Doppeltipps
         };
         const drehen = () => {
           const kk = $('#kkarte');
-          if (!kk) return;
+          const t = performance.now();
+          if (!kk || gesperrt || t < ruheBis) return;
+          ruheBis = t + 350;   // Doppeltipp dreht nicht gleich wieder zurück
           kk.classList.toggle('offen');
           $$('[data-kk="nochmal"],[data-kk="gewusst"]', box).forEach((b) => { b.disabled = false; });
         };
         box.addEventListener('click', (ev) => {
           if (ev.target.closest('#kkarte')) { drehen(); return; }
           const b = ev.target.closest('[data-kk]');
-          if (!b) return;
+          if (!b || b.disabled || gesperrt) return;
           const was = b.dataset.kk;
-          if (was === 'gewusst') {
+          if (was === 'gewusst' || was === 'nochmal') {
+            // Sofort weiter zur nächsten Karte: die alte fliegt kurz hinaus (rechts = gewusst, links = nochmal)
+            gesperrt = true;
             const k = stapel.shift();
-            if (!st.g.includes(k.id)) st.g.push(k.id);
-            speichern();
-          } else if (was === 'nochmal') {
-            const k = stapel.shift();
-            stapel.splice(Math.min(stapel.length, 3), 0, k);
-          } else if (was === 'alle') { alleGewusst = true; stapel = mischen(karten); }
+            if (was === 'gewusst') { if (!st.g.includes(k.id)) st.g.push(k.id); speichern(); }
+            else stapel.splice(Math.min(stapel.length, 3), 0, k);
+            const bue = $('.kk-buehne', box);
+            if (bue && !ruhig()) {
+              bue.classList.add(was === 'gewusst' ? 'raus-rechts' : 'raus-links');
+              const t = setTimeout(() => { if (ctx.aktiv()) zeige(); }, 200);
+              ctx.aufraeumen.push(() => clearTimeout(t));
+            } else zeige();
+            return;
+          }
+          if (was === 'alle') { alleGewusst = true; stapel = mischen(karten); }
           else if (was === 'offen') { alleGewusst = false; stapel = mischen(karten.filter((k) => !st.g.includes(k.id))); }
           else if (was === 'vergessen') { st.g = []; speichern(); alleGewusst = false; stapel = mischen(karten); }
           zeige();

@@ -745,20 +745,6 @@ def absatz_teilen(p):
     return p, passagen
 
 
-def kasten_ampel(t):
-    m = THESE_RE.search(t)
-    if not m:
-        return ''
-    label = m.group(1)[1:-1].strip() if m.group(1) else ''
-    rest = t[m.end():]
-    if not label:
-        mm = re.match(r'„([^“]{3,140})“\s*[:–-]?\s*', rest) or re.match(r'([^.:]{3,140})[.:]\s*', rest)
-        if mm:
-            rest = rest[mm.end():]
-    a = ampel(satz_bis_ende(rest, 0))
-    return '' if a == 'ohne' else a
-
-
 def thesen_kasten(notizen):
     for e in notizen:
         th = []
@@ -783,7 +769,7 @@ def thesen_kasten(notizen):
                 fehler(f'Thesen-Kasten {e["id"]} ({fld}): Zeichen gingen verloren oder kamen dazu: '
                        f'weg {dict(weg)}, dazu {dict(dazu)}')
         if th:
-            e['th'] = [dict({'t': x}, **({'a': kasten_ampel(x)} if kasten_ampel(x) else {})) for x in th]
+            e['th'] = [{'t': x} for x in th]
             KASTEN_Z['notizen'] += 1
     leer = sum(1 for e in notizen if e.get('th') and not e['text'])
     print(f'Thesen-Kasten: {sum(len(e.get("th", [])) for e in notizen)} Passagen aus dem Fließtext von '
