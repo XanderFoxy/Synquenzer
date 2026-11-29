@@ -8,3 +8,10 @@
 - No-churn: Kondensmilch wenig freies Wasser + viel gelöster Zucker -> Gefrierpunktserniedrigung, kleine Kristalle; Sahne bringt Luft (ersetzt Rühren) https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream ; https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/
 - Wiki Kondensmilch: gezuckert bis 45 % Zucker https://de.wikipedia.org/wiki/Kondensmilch
 - Preis Milchmädchen 400 g: Rewe 2,75 € (29.09.2026 laut supermarktcheck), Knuspr 2,89 € https://www.supermarktcheck.de/product/41176-nestle-milchmaedchen-kondensmilch-400g ; https://www.knuspr.de/21686-nestle-milchmadchen-gezuckerte-kondensmilch
+## Saucen
+- Cacio e pepe: Bartolucci et al. 2025 Physics of Fluids 37, 044122, DOI 10.1063/5.0255841, arXiv 2501.00536 https://arxiv.org/abs/2501.00536 ; Stärke <1 % der Käsemasse -> Klumpen ("Mozzarella-Phase") ab ~65 °C; 2–3 % Stärke:Käse ideal; Natriumcitrat Alternative; AIP: https://publishing.aip.org/publications/latest-content/a-scientific-method-for-flawless-cacio-e-pepe/
+## Sicherheit
+- BfR: selbst hergestellte Kräuteröle/Knoblauch in Öl -> Botulismus-Risiko, rät von Lagerung im Haushalt ab https://www.bfr.bund.de/cm/343/selbst-hergestellte-kraeuteroele-und-in-oel-eingelegte-gemuese-bergen-gesundheitliche-risiken.pdf ; FAQ Botulismus https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus
+- Reis/B. cereus: Sporen überleben Kochen, vermehren sich 7–48 °C (BfR); schnell (≤1 h) abkühlen, flach, Kühlschrank ≤7 °C, 1–2 Tage; Aufwärmen gut durcherhitzen. BfR Verbrauchertipps bakterielle Toxine https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-erkrankungen-durch-bakterielle-toxine.pdf ; PZ https://www.pharmazeutische-zeitung.de/fried-rice-syndrom-vermeiden-165908/
+## Mythen
+- Alkohol verkocht: USDA Retention Factors Rel. 6 / Augustin et al. 1992 J Am Diet Assoc https://pubmed.ncbi.nlm.nih.gov/1556354/ : 15 min 40 %, 1 h 25 %, 2 h 10 %, 2,5 h 5 %; flambiert 75 %, in kochende Flüssigkeit+vom Herd 85 %; https://isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html
