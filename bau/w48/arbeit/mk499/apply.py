@@ -102,6 +102,9 @@ rep("const bPanic=btn('Alle Töne aus');on(bPanic,'click',()=>{panic();toast('Al
     "const bMkw=btn('Eigene Speicherwellen ▸');bMkw.classList.add('mmkw');on(bMkw,'click',()=>{closeMenu();mkRecOpen();});row(s5,null,bMkw).appendChild(el('span','small','für '+MK_LABEL+': Wellen deines Geräts aufnehmen oder als Dateien laden – bleibt nur auf diesem Gerät'));")
 rep("mkRender:(sound,ev,o)=>mkRender(sound,ev,o),mkScope:t=>mkScopeOf(t),mkInfo:()=>mkInfo(),",
     "mkRender:(sound,ev,o)=>mkRender(sound,ev,o),mkScope:t=>mkScopeOf(t),mkInfo:()=>mkInfo(),mkRecInfo:()=>mkRecInfo(),mkRec:()=>(mkRecLoad()?MKREC.api:null),")
+# Offline-Render (Test-API): eigene Wellen sind 8 Oktav-Saetze gross – etwas laenger warten, bis das Worklet sie hat (ohne eigene Wellen unveraendert 20 ms)
+rep("E.flush();\nawait new Promise(r=>setTimeout(r,20));\nconst b=await oc.startRendering();",
+    "E.flush();\nawait new Promise(r=>setTimeout(r,typeof MKOWN!=='undefined'&&MKOWN.n()?120:20));\nconst b=await oc.startRendering();")
 rep("const VERSION = '4.98.0';", "const VERSION = '4.99.0';")
 open(dst, 'wb').write(s.encode('utf-8'))
 print('geschrieben', dst, len(s.encode('utf-8')), hashlib.md5(s.encode('utf-8')).hexdigest())

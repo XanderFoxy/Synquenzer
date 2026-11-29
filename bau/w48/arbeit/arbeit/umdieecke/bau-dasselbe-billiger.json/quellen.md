@@ -26,3 +26,7 @@
 ## C basteln
 - Modellgips 5 kg Hornbach 5,75–7,45 € (1,15–1,49 €/kg) https://www.hornbach.de/p/lugato-gips-modelliergips-weiss-5-kg/12865137/ (6,15 €) ; Bastel-Modelliergips 1 kg 3,55 € (Bauhaus, Bastelmarke) https://www.bauhaus.at/modelliermasse-bastelbeton/glorex-modelliergips-alabit/p/18532721 ; toom 5 kg https://toom.de/p/modell-gips-5-kg/3050186
 - Gips-Chemie: Halbhydrat -> Dihydrat beim Abbinden; Stuckgips 130–160 °C gebrannt; lernhelfer https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/gips ; Planet Wissen https://www.planet-wissen.de/technik/werkstoffe/alabaster/pwiegips100.html ; Stuckgips Datenblatt Saint-Gobain https://www.saintgobainformula.com/en/products/plaster/stuckgips
+- WP Seifenblase: Drainage oben, Verdunstung dünnt aus -> platzen; Seife senkt Oberflächenspannung auf ~1/3 und bremst Verdunstung https://de.wikipedia.org/wiki/Seifenblase ; WP Glycerin hygroskopisch, Feuchthaltemittel https://de.wikipedia.org/wiki/Glycerin
+- WP Kleister: Tapetenkleister Methylcellulose+Stärke, oft Harze/Biozide; „Zum Basteln/Pappmaché pH-neutrale Kleister aus reiner Methylcellulose geeignet"; reine MC am Vortag ansetzen https://de.wikipedia.org/wiki/Kleister
+- WP Gallseife: Gallensäuresalze (Glycochol-, Taurocholsäure) emulgieren; Enzyme praktisch nicht vorhanden https://de.wikipedia.org/wiki/Gallseife
+- Wiki-Auszüge liegen in arbeit/umdieecke/wiki/de_*.txt

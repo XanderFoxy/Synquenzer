@@ -116,12 +116,20 @@ const pruef = (ok, text) => { if (!ok) { fehler++; befunde.push(text); console.l
       const tipp = async (wo) => {
         const klein = await page.evaluate(() => {
           const out = [];
-          for (const e of document.querySelectorAll('button, a, summary, input, select, [role="button"]')) {
+          const blatt = document.getElementById('blatt');
+          const wurzel = blatt && !blatt.hidden ? blatt : document;   // offenes Blatt: nur was man dort antippen kann
+          const px = (v) => (v && v.endsWith('px') ? parseFloat(v) : 0);
+          for (const e of wurzel.querySelectorAll('button, a, summary, input, select, [role="button"]')) {
             if (e.offsetParent === null || e.closest('[hidden], .sprung')) continue;
             if (e.tagName === 'A' && e.closest('p, li .txt, .txt, .lizenz, .nz-satz, .nz-gegen') && !e.classList.contains('chip')) continue; // Fließtext-Links
-            const b = e.getBoundingClientRect();
+            const ziel = e.closest('.vers-sprung') || e;   // Eingabe im 44-px-Feld samt Beschriftung
+            const b = ziel.getBoundingClientRect();
             if (b.width === 0) continue;
-            if (b.width < 44 - 0.5 || b.height < 44 - 0.5) out.push(`${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0] || e.id} ${Math.round(b.width)}×${Math.round(b.height)}`);
+            // unsichtbarer Tipp-Rand (::after mit negativem Abstand) zählt mit
+            const a = getComputedStyle(ziel, '::after');
+            const ext = a.content !== 'none' && a.position === 'absolute' ? [-px(a.top), -px(a.bottom), -px(a.left), -px(a.right)].map((x) => Math.max(0, x)) : [0, 0, 0, 0];
+            const bw = b.width + ext[2] + ext[3], bh = b.height + ext[0] + ext[1];
+            if (bw < 44 - 0.5 || bh < 44 - 0.5) out.push(`${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0] || e.id} ${Math.round(bw)}×${Math.round(bh)}`);
           }
           return out;
         });

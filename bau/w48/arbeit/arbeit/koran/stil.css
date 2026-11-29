@@ -269,6 +269,12 @@ button.chip { min-height: 44px; }
 .kat-uebersicht .bar { height: 8px; border-radius: 4px; }
 .kat-uebersicht .chips { gap: 6px; }
 .kat-uebersicht .chip { min-height: 30px; font-size: 12.5px; padding: 0 10px; }
+/* 1.3.1 Tippflächen ≥ 44 px: Chip-Leisten wie die Knopf-Chips daneben; umbrochene Chips bekommen einen unsichtbaren Rand –
+   das Aussehen bleibt, nur der Finger trifft leichter */
+.chips.zeile a.chip { min-height: 44px; }
+a.chip, .kat-uebersicht .chip { position: relative; }
+a.chip::after { content: ''; position: absolute; inset: -5px -2px; }
+.kat-uebersicht .chip::after { content: ''; position: absolute; inset: -7px -3px; }
 
 .verse { margin-top: 10px; }
 .basmala { text-align: center; padding: 16px 8px 12px; margin-top: 10px; border-bottom: 1px solid var(--line); }
