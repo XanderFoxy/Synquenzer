@@ -1,5 +1,5 @@
 # Fortschritt weltkueche-7 recherche asien-ost
-Stand: Schritt 9 – asien-ost.json zusammengebaut (62 neu, 3 Korr., 13 weltberuehmt neu), Schema ok. Weiter: URL-Check.
+Stand: Schritt 10 – URL-Check: 4 tote Wikipedia-Links ersetzt; UNESCO/nhandan/baovanhoa/inquirer im Netz hier nicht erreichbar (000), nicht geprüft. asien-ost.json final. Nur noch Bericht.
 Bausteine: daten/neu/bau-asien-ost.json/<ISO2>.json  (je Land fertiges Objekt im Zielschema)
 Ziel: daten/neu/asien-ost.json
 

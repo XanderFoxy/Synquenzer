@@ -1,16 +1,30 @@
 {
- "land": "China", "iso2": "CN",
+ "land": "China",
+ "iso2": "CN",
  "referenz": {
   "name_des_gerichts": "Peking-Ente",
   "schon_vorhanden": true,
   "warum": "China hat kein gesetzlich festgelegtes Nationalgericht. Die Peking-Ente steht in den gängigen Übersichten zu Nationalgerichten an erster Stelle, wird Staatsgästen serviert und ist im Ausland das bekannteste chinesische Festgericht. Ehrlich zum Streit: Im Alltag ganz Chinas sind Teigtaschen (Jiaozi), Nudeln und Hot Pot verbreiteter; die Ente ist eine Pekinger Spezialität und eher Festessen. Wegen der Größe des Landes zeigen die weiteren Gerichte die großen Regionalküchen: Sichuan, Kanton, Shanghai/Jiangnan und Chongqing.",
   "quelle": [
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt China", "url": "https://en.wikipedia.org/wiki/National_dish"},
-   {"titel": "Peking duck – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Peking_duck"}
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt China",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   },
+   {
+    "titel": "Peking duck – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Peking_duck"
+   }
   ]
  },
  "korrekturen": [
-  {"gericht": "Jiaozi (chinesische Teigtaschen)", "feld": "kurz", "alt": "(kein Hinweis auf den internationalen Namen)", "neu": "Satz ergänzen: „International meist einfach „Dumplings“ genannt; verwandt mit Gyoza und Mandu.“", "grund": "Namens-Beinote: Unter „Dumplings“ kennen die meisten Menschen außerhalb Chinas das Gericht.", "quelle": "https://en.wikipedia.org/wiki/Jiaozi"}
+  {
+   "gericht": "Jiaozi (chinesische Teigtaschen)",
+   "feld": "kurz",
+   "alt": "(kein Hinweis auf den internationalen Namen)",
+   "neu": "Satz ergänzen: „International meist einfach „Dumplings“ genannt; verwandt mit Gyoza und Mandu.“",
+   "grund": "Namens-Beinote: Unter „Dumplings“ kennen die meisten Menschen außerhalb Chinas das Gericht.",
+   "quelle": "https://en.wikipedia.org/wiki/Jiaozi"
+  }
  ],
  "neue_gerichte": [
   {
@@ -27,23 +41,82 @@
     "Die Sauce in zwei bis drei Schritten mit Stärke binden, damit sie glänzend am Tofu haftet"
    ],
    "beruehmte_versionen": [
-    {"wer": "Chen Mapo Doufu, Chengdu", "was": "Lokal, das sich auf die namensgebende Köchin beruft und als Stammhaus des Gerichts gilt."}
+    {
+     "wer": "Chen Mapo Doufu, Chengdu",
+     "was": "Lokal, das sich auf die namensgebende Köchin beruft und als Stammhaus des Gerichts gilt."
+    }
    ],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "Tofu (weich bis mittelfest)"},
-    {"menge": 150, "einheit": "g", "zutat": "Rinderhack (oder Schweinehack)"},
-    {"menge": 2, "einheit": "EL", "zutat": "Doubanjiang (Saubohnen-Chilipaste)"},
-    {"menge": 1, "einheit": "EL", "zutat": "fermentierte schwarze Bohnen, grob gehackt"},
-    {"menge": 1, "einheit": "TL", "zutat": "Chilipulver"},
-    {"menge": 1, "einheit": "TL", "zutat": "Sichuanpfeffer"},
-    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch, fein gehackt"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ingwer (ca. 2 cm), fein gehackt"},
-    {"menge": 250, "einheit": "ml", "zutat": "Hühner- oder Rinderbrühe"},
-    {"menge": 1, "einheit": "TL", "zutat": "helle Sojasauce"},
-    {"menge": 1, "einheit": "EL", "zutat": "Speisestärke, in 3 EL Wasser angerührt"},
-    {"menge": 3, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Lauchzwiebeln (statt Knoblauchlauch), in Ringen"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Tofu (weich bis mittelfest)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Rinderhack (oder Schweinehack)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Doubanjiang (Saubohnen-Chilipaste)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "fermentierte schwarze Bohnen, grob gehackt"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Chilipulver"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sichuanpfeffer"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, fein gehackt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ingwer (ca. 2 cm), fein gehackt"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "Hühner- oder Rinderbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "helle Sojasauce"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Speisestärke, in 3 EL Wasser angerührt"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Lauchzwiebeln (statt Knoblauchlauch), in Ringen"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -57,8 +130,14 @@
    "zeit_min": 30,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Wikipedia (en): Mapo tofu", "url": "https://en.wikipedia.org/wiki/Mapo_tofu"},
-    {"titel": "Wikipedia (de): Mapo Doufu", "url": "https://de.wikipedia.org/wiki/Mapo_Doufu"}
+    {
+     "titel": "Wikipedia (en): Mapo tofu",
+     "url": "https://en.wikipedia.org/wiki/Mapo_tofu"
+    },
+    {
+     "titel": "Wikipedia (de): Mapo Doufu",
+     "url": "https://de.wikipedia.org/wiki/Mapo_Doufu"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Sichuan-Restaurants weltweit zu finden, außerhalb Asiens aber weniger allgemein bekannt als etwa Gong-Bao-Huhn."
@@ -78,22 +157,86 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "Hähnchenschenkel ohne Knochen und Haut"},
-    {"menge": 1, "einheit": "EL", "zutat": "helle Sojasauce (für die Marinade)"},
-    {"menge": 1, "einheit": "EL", "zutat": "Shaoxing-Reiswein (oder trockener Sherry)"},
-    {"menge": 2, "einheit": "TL", "zutat": "Speisestärke"},
-    {"menge": 10, "einheit": "Stück", "zutat": "getrocknete Chilischoten, halbiert und entkernt"},
-    {"menge": 1, "einheit": "TL", "zutat": "Sichuanpfeffer"},
-    {"menge": 4, "einheit": "Stück", "zutat": "Lauchzwiebeln, in 2 cm langen Stücken"},
-    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch, in Scheiben"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ingwer (ca. 2 cm), in Scheiben"},
-    {"menge": 80, "einheit": "g", "zutat": "geröstete, ungesalzene Erdnüsse"},
-    {"menge": 1.5, "einheit": "EL", "zutat": "schwarzer Reisessig (Zhenjiang-Essig)"},
-    {"menge": 1, "einheit": "EL", "zutat": "Zucker"},
-    {"menge": 1, "einheit": "EL", "zutat": "helle Sojasauce (für die Sauce)"},
-    {"menge": 1, "einheit": "TL", "zutat": "Speisestärke (für die Sauce)"},
-    {"menge": 2, "einheit": "EL", "zutat": "Wasser"},
-    {"menge": 3, "einheit": "EL", "zutat": "Öl"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Hähnchenschenkel ohne Knochen und Haut"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "helle Sojasauce (für die Marinade)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Shaoxing-Reiswein (oder trockener Sherry)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Speisestärke"
+    },
+    {
+     "menge": 10,
+     "einheit": "Stück",
+     "zutat": "getrocknete Chilischoten, halbiert und entkernt"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sichuanpfeffer"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Lauchzwiebeln, in 2 cm langen Stücken"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, in Scheiben"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ingwer (ca. 2 cm), in Scheiben"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "geröstete, ungesalzene Erdnüsse"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "EL",
+     "zutat": "schwarzer Reisessig (Zhenjiang-Essig)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "helle Sojasauce (für die Sauce)"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Speisestärke (für die Sauce)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Öl"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -107,8 +250,14 @@
    "zeit_min": 30,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Wikipedia (en): Kung Pao chicken", "url": "https://en.wikipedia.org/wiki/Kung_Pao_chicken"},
-    {"titel": "Wikipedia (de): Gong Bao Ji Ding", "url": "https://de.wikipedia.org/wiki/Gong_Bao_Ji_Ding"}
+    {
+     "titel": "Wikipedia (en): Kung Pao chicken",
+     "url": "https://en.wikipedia.org/wiki/Kung_Pao_chicken"
+    },
+    {
+     "titel": "Wikipedia (en): Ding Baozhen",
+     "url": "https://en.wikipedia.org/wiki/Ding_Baozhen"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Als „Kung Pao Chicken“ bzw. „Gong Bao“ auf den Speisekarten chinesischer Restaurants in Europa, Amerika und Australien Standard und weit über die Auswanderer hinaus bekannt."
@@ -127,23 +276,82 @@
     "Nur 7–8 Minuten dämpfen, sofort essen und dazu schwarzen Essig mit feinen Ingwerstreifen reichen"
    ],
    "beruehmte_versionen": [
-    {"wer": "Din Tai Fung, Taipeh", "was": "Restaurant, das seit den 1970er-Jahren Xiaolongbao serviert und sie mit Filialen in vielen Ländern international bekannt gemacht hat."}
+    {
+     "wer": "Din Tai Fung, Taipeh",
+     "was": "Restaurant, das seit den 1970er-Jahren Xiaolongbao serviert und sie mit Filialen in vielen Ländern international bekannt gemacht hat."
+    }
    ],
    "zutaten": [
-    {"menge": 250, "einheit": "g", "zutat": "Schweineschwarte (ersatzweise 400 ml kräftige Brühe mit 6 Blatt Gelatine)"},
-    {"menge": 750, "einheit": "ml", "zutat": "Wasser (für das Gelee)"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Lauchzwiebeln"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ingwer (ca. 4 cm)"},
-    {"menge": 300, "einheit": "g", "zutat": "Schweinehack, nicht zu mager"},
-    {"menge": 1, "einheit": "EL", "zutat": "helle Sojasauce"},
-    {"menge": 1, "einheit": "EL", "zutat": "Shaoxing-Reiswein"},
-    {"menge": 1, "einheit": "TL", "zutat": "Zucker"},
-    {"menge": 1, "einheit": "TL", "zutat": "Sesamöl"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"},
-    {"menge": 250, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 125, "einheit": "ml", "zutat": "lauwarmes Wasser (für den Teig)"},
-    {"menge": 4, "einheit": "EL", "zutat": "schwarzer Reisessig (Zhenjiang-Essig)"}
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Schweineschwarte (ersatzweise 400 ml kräftige Brühe mit 6 Blatt Gelatine)"
+    },
+    {
+     "menge": 750,
+     "einheit": "ml",
+     "zutat": "Wasser (für das Gelee)"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Lauchzwiebeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ingwer (ca. 4 cm)"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Schweinehack, nicht zu mager"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "helle Sojasauce"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Shaoxing-Reiswein"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sesamöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "weißer Pfeffer"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 125,
+     "einheit": "ml",
+     "zutat": "lauwarmes Wasser (für den Teig)"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "schwarzer Reisessig (Zhenjiang-Essig)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -159,8 +367,14 @@
    "zeit_min": 210,
    "schwierigkeit": "anspruchsvoll",
    "quellen": [
-    {"titel": "Wikipedia (en): Xiaolongbao", "url": "https://en.wikipedia.org/wiki/Xiaolongbao"},
-    {"titel": "Wikipedia (de): Xiaolongbao", "url": "https://de.wikipedia.org/wiki/Xiaolongbao"}
+    {
+     "titel": "Wikipedia (en): Xiaolongbao",
+     "url": "https://en.wikipedia.org/wiki/Xiaolongbao"
+    },
+    {
+     "titel": "Wikipedia (de): Xiaolongbao",
+     "url": "https://de.wikipedia.org/wiki/Xiaolongbao"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Unter Feinschmeckern international bekannt und in Großstädten zu finden, im Alltag außerhalb Asiens aber nicht allgemein verbreitet."
@@ -180,18 +394,66 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 120, "einheit": "g", "zutat": "Weizenstärke"},
-    {"menge": 30, "einheit": "g", "zutat": "Tapiokastärke"},
-    {"menge": 170, "einheit": "ml", "zutat": "kochendes Wasser"},
-    {"menge": 1, "einheit": "EL", "zutat": "Schmalz oder neutrales Öl"},
-    {"menge": 300, "einheit": "g", "zutat": "rohe Garnelen, geschält und ohne Darm"},
-    {"menge": 40, "einheit": "g", "zutat": "Bambussprossen, fein gewürfelt"},
-    {"menge": 30, "einheit": "g", "zutat": "Schweinerückenspeck, fein gewürfelt (nach Wunsch)"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Zucker"},
-    {"menge": 1, "einheit": "TL", "zutat": "Sesamöl"},
-    {"menge": 1, "einheit": "TL", "zutat": "Speisestärke"},
-    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"}
+    {
+     "menge": 120,
+     "einheit": "g",
+     "zutat": "Weizenstärke"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Tapiokastärke"
+    },
+    {
+     "menge": 170,
+     "einheit": "ml",
+     "zutat": "kochendes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Schmalz oder neutrales Öl"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "rohe Garnelen, geschält und ohne Darm"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Bambussprossen, fein gewürfelt"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Schweinerückenspeck, fein gewürfelt (nach Wunsch)"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sesamöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Speisestärke"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "weißer Pfeffer"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -205,8 +467,14 @@
    "zeit_min": 75,
    "schwierigkeit": "anspruchsvoll",
    "quellen": [
-    {"titel": "Wikipedia (en): Har gow", "url": "https://en.wikipedia.org/wiki/Har_gow"},
-    {"titel": "Wikipedia (en): Dim sum", "url": "https://en.wikipedia.org/wiki/Dim_sum"}
+    {
+     "titel": "Wikipedia (en): Har gow",
+     "url": "https://en.wikipedia.org/wiki/Har_gow"
+    },
+    {
+     "titel": "Wikipedia (en): Dim sum",
+     "url": "https://en.wikipedia.org/wiki/Dim_sum"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Dim Sum ist weltweit bekannt, und Har Gow sind sein bekanntestes Stück – in Dim-Sum-Lokalen und Tiefkühltheken auf allen Kontinenten zu finden."
@@ -226,23 +494,91 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "Schweineschulter oder -nacken"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ei"},
-    {"menge": 1, "einheit": "EL", "zutat": "helle Sojasauce"},
-    {"menge": 1, "einheit": "EL", "zutat": "Shaoxing-Reiswein"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 80, "einheit": "g", "zutat": "Kartoffelstärke"},
-    {"menge": 1, "einheit": "l", "zutat": "Öl zum Frittieren"},
-    {"menge": 200, "einheit": "g", "zutat": "Ananas, in Stücken"},
-    {"menge": 1, "einheit": "Stück", "zutat": "rote Paprika"},
-    {"menge": 1, "einheit": "Stück", "zutat": "grüne Paprika"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Zwiebel"},
-    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
-    {"menge": 4, "einheit": "EL", "zutat": "Reisessig"},
-    {"menge": 3, "einheit": "EL", "zutat": "Zucker"},
-    {"menge": 3, "einheit": "EL", "zutat": "Tomatenketchup"},
-    {"menge": 100, "einheit": "ml", "zutat": "Wasser"},
-    {"menge": 1, "einheit": "TL", "zutat": "Speisestärke (für die Sauce)"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Schweineschulter oder -nacken"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "helle Sojasauce"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Shaoxing-Reiswein"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Kartoffelstärke"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Öl zum Frittieren"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Ananas, in Stücken"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "rote Paprika"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "grüne Paprika"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Reisessig"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Tomatenketchup"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Speisestärke (für die Sauce)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -256,8 +592,14 @@
    "zeit_min": 45,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Wikipedia (en): Sweet and sour pork", "url": "https://en.wikipedia.org/wiki/Sweet_and_sour_pork"},
-    {"titel": "Wikipedia (en): Sweet and sour", "url": "https://en.wikipedia.org/wiki/Sweet_and_sour"}
+    {
+     "titel": "Wikipedia (en): Sweet and sour pork",
+     "url": "https://en.wikipedia.org/wiki/Sweet_and_sour_pork"
+    },
+    {
+     "titel": "Wikipedia (en): Sweet and sour",
+     "url": "https://en.wikipedia.org/wiki/Sweet_and_sour"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Als „Sweet and Sour Pork“ auf den Speisekarten chinesischer Restaurants weltweit und als Fertigsauce in Supermärkten vieler Länder."
@@ -277,16 +619,56 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 600, "einheit": "g", "zutat": "Schweinebauch mit Schwarte"},
-    {"menge": 30, "einheit": "g", "zutat": "Kandiszucker oder Zucker"},
-    {"menge": 3, "einheit": "EL", "zutat": "Shaoxing-Reiswein"},
-    {"menge": 2, "einheit": "EL", "zutat": "helle Sojasauce"},
-    {"menge": 1, "einheit": "EL", "zutat": "dunkle Sojasauce"},
-    {"menge": 4, "einheit": "Scheiben", "zutat": "Ingwer"},
-    {"menge": 3, "einheit": "Stück", "zutat": "Lauchzwiebeln, in langen Stücken"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Sternanis"},
-    {"menge": 500, "einheit": "ml", "zutat": "heißes Wasser"},
-    {"menge": 1, "einheit": "EL", "zutat": "Öl"}
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Schweinebauch mit Schwarte"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Kandiszucker oder Zucker"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Shaoxing-Reiswein"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "helle Sojasauce"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "dunkle Sojasauce"
+    },
+    {
+     "menge": 4,
+     "einheit": "Scheiben",
+     "zutat": "Ingwer"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Lauchzwiebeln, in langen Stücken"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Sternanis"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "heißes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Öl"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -300,8 +682,14 @@
    "zeit_min": 105,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Wikipedia (en): Red braised pork belly", "url": "https://en.wikipedia.org/wiki/Red_braised_pork_belly"},
-    {"titel": "Wikipedia (en): Dongpo pork", "url": "https://en.wikipedia.org/wiki/Dongpo_pork"}
+    {
+     "titel": "Wikipedia (en): Red braised pork belly",
+     "url": "https://en.wikipedia.org/wiki/Red_braised_pork_belly"
+    },
+    {
+     "titel": "Wikipedia (en): Dongpo pork",
+     "url": "https://en.wikipedia.org/wiki/Dongpo_pork"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In China allgegenwärtig, im Ausland aber vor allem in chinesischen Lokalen und bei Kennern bekannt."
@@ -321,24 +709,96 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 150, "einheit": "g", "zutat": "Rindertalg (oder neutrales Öl)"},
-    {"menge": 40, "einheit": "g", "zutat": "getrocknete Chilischoten"},
-    {"menge": 2, "einheit": "EL", "zutat": "Sichuanpfeffer"},
-    {"menge": 3, "einheit": "EL", "zutat": "Doubanjiang (Saubohnen-Chilipaste)"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ingwer (ca. 5 cm), in Scheiben"},
-    {"menge": 8, "einheit": "Zehen", "zutat": "Knoblauch"},
-    {"menge": 3, "einheit": "Stück", "zutat": "Sternanis"},
-    {"menge": 3, "einheit": "Blatt", "zutat": "Lorbeer"},
-    {"menge": 2, "einheit": "l", "zutat": "Rinder- oder Hühnerbrühe"},
-    {"menge": 1, "einheit": "EL", "zutat": "Zucker"},
-    {"menge": 500, "einheit": "g", "zutat": "Rindfleisch, sehr dünn geschnitten"},
-    {"menge": 300, "einheit": "g", "zutat": "fester Tofu, in Scheiben"},
-    {"menge": 300, "einheit": "g", "zutat": "Pilze (z. B. Enoki, Shiitake)"},
-    {"menge": 1, "einheit": "Stück", "zutat": "kleiner Chinakohl"},
-    {"menge": 100, "einheit": "g", "zutat": "Glasnudeln"},
-    {"menge": 8, "einheit": "EL", "zutat": "Sesamöl (für den Dip)"},
-    {"menge": 4, "einheit": "Zehen", "zutat": "Knoblauch, gepresst (für den Dip)"},
-    {"menge": 1, "einheit": "Bund", "zutat": "Koriander"}
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Rindertalg (oder neutrales Öl)"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "getrocknete Chilischoten"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Sichuanpfeffer"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Doubanjiang (Saubohnen-Chilipaste)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ingwer (ca. 5 cm), in Scheiben"
+    },
+    {
+     "menge": 8,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Sternanis"
+    },
+    {
+     "menge": 3,
+     "einheit": "Blatt",
+     "zutat": "Lorbeer"
+    },
+    {
+     "menge": 2,
+     "einheit": "l",
+     "zutat": "Rinder- oder Hühnerbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Rindfleisch, sehr dünn geschnitten"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "fester Tofu, in Scheiben"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Pilze (z. B. Enoki, Shiitake)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "kleiner Chinakohl"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Glasnudeln"
+    },
+    {
+     "menge": 8,
+     "einheit": "EL",
+     "zutat": "Sesamöl (für den Dip)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, gepresst (für den Dip)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Koriander"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -352,15 +812,27 @@
    "zeit_min": 75,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Wikipedia (en): Hot pot", "url": "https://en.wikipedia.org/wiki/Hot_pot"},
-    {"titel": "Wikipedia (de): Chinesischer Feuertopf", "url": "https://de.wikipedia.org/wiki/Chinesischer_Feuertopf"}
+    {
+     "titel": "Wikipedia (en): Hot pot",
+     "url": "https://en.wikipedia.org/wiki/Hot_pot"
+    },
+    {
+     "titel": "Wikipedia (en): Sichuan cuisine",
+     "url": "https://en.wikipedia.org/wiki/Sichuan_cuisine"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Asien und in vielen Großstädten weltweit stark verbreitet, außerhalb davon aber noch kein Allgemeingut."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Peking-Ente (knusprig gebratene Ente mit Pfannkuchen)", "grund": "Unter ihrem Namen weltweit bekannt und in chinesischen Restaurants auf allen Kontinenten zu bekommen."},
-  {"gericht": "Jiaozi (chinesische Teigtaschen)", "grund": "Als „Dumplings“ weltweit verbreitet – in Restaurants, Imbissen und Tiefkühltheken auf allen Kontinenten."}
+  {
+   "gericht": "Peking-Ente (knusprig gebratene Ente mit Pfannkuchen)",
+   "grund": "Unter ihrem Namen weltweit bekannt und in chinesischen Restaurants auf allen Kontinenten zu bekommen."
+  },
+  {
+   "gericht": "Jiaozi (chinesische Teigtaschen)",
+   "grund": "Als „Dumplings“ weltweit verbreitet – in Restaurants, Imbissen und Tiefkühltheken auf allen Kontinenten."
+  }
  ]
 }

@@ -1,12 +1,19 @@
 {
- "land": "Myanmar", "iso2": "MM",
+ "land": "Myanmar",
+ "iso2": "MM",
  "referenz": {
   "name_des_gerichts": "Mohinga",
   "schon_vorhanden": true,
   "warum": "Mohinga wird allgemein als inoffizielles Nationalgericht Myanmars bezeichnet: Die Fischsuppe mit Reisnudeln wird im ganzen Land zum Frühstück gegessen und steht in Übersichten zu Nationalgerichten an erster Stelle, gefolgt vom Teeblattsalat Lahpet Thoke. Ein amtlich festgelegtes Nationalgericht gibt es nicht.",
   "quelle": [
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt Myanmar", "url": "https://en.wikipedia.org/wiki/National_dish"},
-   {"titel": "Mohinga – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Mohinga"}
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt Myanmar",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   },
+   {
+    "titel": "Mohinga – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Mohinga"
+   }
   ]
  },
  "korrekturen": [],
@@ -26,22 +33,86 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "dünne Reisnudeln"},
-    {"menge": 400, "einheit": "g", "zutat": "Hähnchenschenkel ohne Knochen, fein gehackt"},
-    {"menge": 3, "einheit": "Stück", "zutat": "Tomaten, gewürfelt"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Zwiebel, gehackt"},
-    {"menge": 6, "einheit": "Zehen", "zutat": "Knoblauch (4 gehackt, 2 in Scheiben für das Öl)"},
-    {"menge": 1, "einheit": "TL", "zutat": "Paprikapulver"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Kurkuma"},
-    {"menge": 2, "einheit": "EL", "zutat": "Sojasauce"},
-    {"menge": 1, "einheit": "EL", "zutat": "Fischsauce"},
-    {"menge": 1, "einheit": "TL", "zutat": "Zucker"},
-    {"menge": 5, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 60, "einheit": "g", "zutat": "geröstete Erdnüsse, grob zerstoßen"},
-    {"menge": 2, "einheit": "EL", "zutat": "gerösteter Sesam"},
-    {"menge": 3, "einheit": "Stück", "zutat": "Lauchzwiebeln, in Ringen"},
-    {"menge": 150, "einheit": "g", "zutat": "eingelegter Senfkohl"},
-    {"menge": 800, "einheit": "ml", "zutat": "Hühnerbrühe (zum Dazureichen)"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "dünne Reisnudeln"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Hähnchenschenkel ohne Knochen, fein gehackt"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Tomaten, gewürfelt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel, gehackt"
+    },
+    {
+     "menge": 6,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch (4 gehackt, 2 in Scheiben für das Öl)"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Paprikapulver"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Kurkuma"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Sojasauce"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Fischsauce"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 5,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "geröstete Erdnüsse, grob zerstoßen"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "gerösteter Sesam"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Lauchzwiebeln, in Ringen"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "eingelegter Senfkohl"
+    },
+    {
+     "menge": 800,
+     "einheit": "ml",
+     "zutat": "Hühnerbrühe (zum Dazureichen)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -55,8 +126,14 @@
    "zeit_min": 45,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Wikipedia (en): Shan noodles", "url": "https://en.wikipedia.org/wiki/Shan_noodles"},
-    {"titel": "Wikipedia (en): Burmese cuisine", "url": "https://en.wikipedia.org/wiki/Burmese_cuisine"}
+    {
+     "titel": "Wikipedia (en): Shan khauk swè",
+     "url": "https://en.wikipedia.org/wiki/Shan_khauk_sw%C3%A8"
+    },
+    {
+     "titel": "Wikipedia (en): Burmese cuisine",
+     "url": "https://en.wikipedia.org/wiki/Burmese_cuisine"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Außerhalb Myanmars vor allem in burmesischen Restaurants bekannt."
@@ -76,22 +153,86 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 600, "einheit": "g", "zutat": "Hähnchenschenkel ohne Knochen, in Stücken"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Zwiebeln (1 gehackt, 1 in feinen Ringen zum Servieren)"},
-    {"menge": 4, "einheit": "Zehen", "zutat": "Knoblauch, gehackt"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ingwer (ca. 3 cm), gerieben"},
-    {"menge": 1, "einheit": "TL", "zutat": "Kurkuma"},
-    {"menge": 1, "einheit": "TL", "zutat": "Paprikapulver"},
-    {"menge": 3, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 1, "einheit": "l", "zutat": "Hühnerbrühe"},
-    {"menge": 400, "einheit": "ml", "zutat": "Kokosmilch"},
-    {"menge": 4, "einheit": "EL", "zutat": "Kichererbsenmehl"},
-    {"menge": 2, "einheit": "EL", "zutat": "Fischsauce"},
-    {"menge": 400, "einheit": "g", "zutat": "Weizen- oder Eiernudeln"},
-    {"menge": 4, "einheit": "Stück", "zutat": "Eier, hart gekocht"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Limetten"},
-    {"menge": 1, "einheit": "Bund", "zutat": "Koriander"},
-    {"menge": 1, "einheit": "TL", "zutat": "Chiliflocken"}
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Hähnchenschenkel ohne Knochen, in Stücken"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln (1 gehackt, 1 in feinen Ringen zum Servieren)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, gehackt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ingwer (ca. 3 cm), gerieben"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Kurkuma"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Paprikapulver"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Hühnerbrühe"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Kokosmilch"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Kichererbsenmehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Fischsauce"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Weizen- oder Eiernudeln"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Eier, hart gekocht"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Limetten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Koriander"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Chiliflocken"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -105,8 +246,14 @@
    "zeit_min": 50,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Wikipedia (en): Ohn no khao swè", "url": "https://en.wikipedia.org/wiki/Ohn_no_khao_sw%C3%A8"},
-    {"titel": "Wikipedia (en): Burmese cuisine", "url": "https://en.wikipedia.org/wiki/Burmese_cuisine"}
+    {
+     "titel": "Wikipedia (en): Ohn no khao swè",
+     "url": "https://en.wikipedia.org/wiki/Ohn_no_khao_sw%C3%A8"
+    },
+    {
+     "titel": "Wikipedia (en): Burmese cuisine",
+     "url": "https://en.wikipedia.org/wiki/Burmese_cuisine"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Außerhalb Myanmars vor allem in burmesischen Restaurants bekannt."
