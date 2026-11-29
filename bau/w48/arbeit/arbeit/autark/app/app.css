@@ -195,9 +195,10 @@ select.feld { appearance: none; background-image: linear-gradient(45deg, transpa
 .geraet .kopf h3 { font-size: 1.05rem; color: var(--text); }
 .geraet .kopf .her { font-size: .82rem; color: var(--leise); }
 .geraet .innen { padding: 4px 14px 14px; color: var(--text); }
-.fakten { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 6px 0 10px; }
-.fakten .wert b { font-size: 1rem; color: var(--text); text-shadow: none; }
-.fakten .wert.pol b { font-size: .92rem; }
+.fakten { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 6px 0 10px; }
+.fakten .wert b { font-size: 1rem; color: var(--text); text-shadow: none; white-space: nowrap; }
+.fakten .wert.pol { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; }
+.fakten .wert.pol b { font-size: .92rem; display: inline; }
 .kabel-box { border: 1px solid var(--rand2); border-left: 4px solid var(--strom); border-radius: 10px; padding: 10px 12px; background: #120f11; }
 .kabel-box b { display: block; }
 .kabel-box p { margin: 4px 0 0; font-size: .9rem; color: #d6dbe0; }

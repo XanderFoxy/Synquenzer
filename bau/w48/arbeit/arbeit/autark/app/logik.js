@@ -145,7 +145,7 @@ export function warnungen(g, pol) {
   }
   if (g.polaritaet === 'intern') w.push({ stufe: 'rot', text: 'Netzteil im Gerät: nicht per USB versorgbar.' });
   else if (g.usb_versorgbar === 'nein') w.push({ stufe: 'gelb', text: 'Nicht per USB versorgbar.' });
-  if (pol.hohl && /unsicher|nachmessen|wahrscheinlich|nicht belegt/i.test(g.stecker || 'unsicher')) w.push({ stufe: 'gelb', text: `Steckermaß nicht sicher belegt (${g.stecker || 'unbekannt'}) – Buchse nachmessen.` });
+  if (pol.hohl && /unsicher|nachmessen|wahrscheinlich|nicht belegt/i.test(g.stecker || 'unsicher')) w.push({ stufe: 'gelb', text: `Steckermaß nicht sicher belegt – Buchse nachmessen. Angabe: ${g.stecker || 'keine'}.` });
   if (zahl(g.spannung_v) == null && g.polaritaet !== 'intern') w.push({ stufe: 'gelb', text: 'Spannung nicht belegt – Typenschild ablesen.' });
   return w;
 }
