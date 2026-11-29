@@ -48,7 +48,8 @@ NEUTRAL = [
     (r'‚[Gg]ral‘', '‚Beste Wahl‘'), (r'„Gral“ =', '„Beste Wahl“ ='), (r'\bGral im Bereich', 'Beste Wahl im Bereich'),
     (r'\(Gral ', '(Beste Wahl '), (r'\(Gral,', '(Beste Wahl,'), (r'Hauptplatz \(Gral,', 'Hauptplatz (Beste Wahl,'),
     (r'und nicht Gral\b', 'und nicht Beste Wahl'), (r'wie der Gral der', 'wie die Beste Wahl der'),
-    (r'Heiliger Gral:', 'Beste Wahl:'),
+    (r'Heiliger Gral:', 'Beste Wahl:'), (r'Wie der Gral,', 'Wie die Beste Wahl,'), (r'Der Gral der', 'Die Beste Wahl der'),
+    (r'^Gral, Preis-Leistung', 'Beste Wahl, Preis-Leistung'), (r'Siehe Gral\.', 'Siehe Beste Wahl.'), (r'\bals Gral\b', 'als Beste Wahl'),
 ]
 NEUTRAL = [(re.compile(a), b) for a, b in NEUTRAL]
 
@@ -196,6 +197,7 @@ LABEL = {
     'login_noetig': 'Konto nötig', 'kostenlos_umfang': 'Kostenlos-Umfang', 'datenschutz_hinweis': 'Datenschutz',
     'zuletzt_geprueft': 'Zuletzt geprüft', 'wasserzeichen': 'Wasserzeichen', 'werbung': 'Werbung', 'plattform': 'Plattform',
     'niveau': 'Niveau', 'sprache': 'Sprache', 'sicherheit': 'Wie gut belegt',
+    'gral': 'Beste Wahl', 'preis_leistung': 'Preis-Leistung', 'geheimtipp': 'Geheimtipp',
 }
 EINHEIT = {'fov_h_grad': ' °', 'fov_v_grad': ' °', 'gewicht_g': ' g', 'lesezeit_ca_h': ' Std. (ca.)'}
 WORT = {'aufloesung': 'Auflösung', 'laenge': 'Länge', 'fuer': 'für', 'groesse': 'Größe', 'hoehe': 'Höhe', 'staerke': 'Stärke',

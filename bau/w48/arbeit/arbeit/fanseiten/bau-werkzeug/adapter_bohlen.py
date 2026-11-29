@@ -382,8 +382,19 @@ def baue(r, info):
             fa_ = 'tv' if art == 'TV' else 'absage' if art.startswith('Absage') else 'live'
             wo = ', '.join(w for w in [x.get('ort'), x.get('stadt'), x.get('land')] if w and w != 'None')
             tu = x.get('termine_unbelegt')
+            # Video-Adressen im Hinweis (Nutzer-Uploads) nicht als Rohtext zeigen, sondern als Beleg in den Quellen (29.11.)
+            hw, vq = x.get('hinweis'), []
+            if hw and re.search(r'https?://', hw):
+                vq = re.findall(r'https?://\S+', hw)
+                for n_, u_ in enumerate(vq):
+                    S.quelle_meta(u_, titel='Mitschnitt %d auf einer Videoplattform (Nutzer-Upload, nicht offiziell)' % (n_ + 1), art='Video (nicht offiziell)')
+                hw = re.sub(r'\s*:?\s*https?://\S+\s*,?', '', hw)
+                if hw.startswith('Mitschnitte: Kaunas'):
+                    hw = 'Mitschnitte aus Kaunas und Kiew gibt es als Nutzer-Uploads (siehe Quellen)'
+                hw = hw.replace('Video „Blue System Leipzig – 1990“', 'Video „Blue System Leipzig – 1990“ als Nutzer-Upload (siehe Quellen)')
+                _AUS.add('/auftritte/%s[%d]/hinweis' % (teil, i))
             d = zeilen(('Wann', datum(x.get('datum')) or x.get('datum_text')), ('Genauer', x.get('datum_text') if x.get('datum') and x.get('datum_text') else None),
-                       ('Wo', wo), ('Gesungen', x.get('titel')), ('Hinweis', x.get('hinweis')), ('Beleg', BELEG.get(x['beleg'], ('',))[0]),
+                       ('Wo', wo), ('Gesungen', x.get('titel')), ('Hinweis', hw), ('Beleg', BELEG.get(x['beleg'], ('',))[0]),
                        ('Termine (nur aus gelöschtem, unbelegtem Artikel)', ['%s %s' % (datum(t['datum']), t['stadt']) for t in tu] if tu else None))
             links = [['Setliste ansehen', x['setlist_link']]] if x.get('setlist_link') else None
             such = None
@@ -391,7 +402,7 @@ def baue(r, info):
                 such = '%s %s %s %d' % (k.split(' (')[0].split(',')[0], x.get('titel') or '', x['anlass'].split(',')[0].split(' (')[0].split(' – ')[0], j)
             P.append(posten(id='%s%d' % (pre, i + 1), t=x['anlass'], i=k, j=j, z=sortkey(x.get('datum'), j) if j else '9999', a=art,
                             ot=x.get('stadt') or x.get('land'), o=o, f=['a:' + fa_] + fk + jahrzehnt(j) + ['b:' + x['beleg']], d=d,
-                            p=beleg(x['beleg']), lk='v' if such else None, s=re.sub(r'\s+', ' ', such) if such else None, l=links, q=Q(S, x.get('quelle'))))
+                            p=beleg(x['beleg']), lk='v' if such else None, s=re.sub(r'\s+', ' ', such) if such else None, l=links, q=Q(S, list(x.get('quelle') or []) + vq)))
     B.block('katalog', titel='Chronik der Auftritte', intro='Fernsehen, Konzerte und Tourneen von Modern Talking, Blue System und Dieter Bohlen. '
             'Mit „Karte“ siehst du, wo – Punkt antippen zeigt die Auftritte dort.', platzhalter='Ort, Sendung oder Jahr suchen', wort='Auftritte', wort1='Auftritt',
             gruppen=[{'k': 'a', 't': 'Art', 'w': [['tv', 'Fernsehen'], ['live', 'Konzerte & Touren'], ['absage', 'Absagen']]},

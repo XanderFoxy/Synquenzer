@@ -336,7 +336,7 @@ float A(sampler2D k, float s){ return 1.0 - 0.85*smoothstep(0.55, 0.95, K(k, s).
 // 1.0 Halo-Bremse aus dem Koeffizienten ā eines geführten Filters: Varianz im Fenster v = eps·ā/(1−ā); starke Kanten (Streuung
 // ≳ 16–32 Stufen im Fenster) → Band leiser. Gesichtszüge und Texturen liegen darunter und bleiben voll.
 float ws(float d, float sr){ float t = d/sr; return exp(-0.5*t*t); }
-float vBremse(float a, float eps){ float v = eps*clamp(a, 0.0, 0.999)/max(1.0 - a, 1e-3); return 1.0 - 0.85*smoothstep(0.004, 0.016, v); }
+float vBremse(float a, float eps){ float v = eps*clamp(a, 0.0, 0.999)/max(1.0 - a, 1e-3); return 1.0 - 0.85*smoothstep(0.003, 0.012, v); }
 // Ansicht „wo wirkt es“: Bild grau gedämpft, Farbe f (kodiert) mit Gewicht w
 vec3 ansicht(vec3 c, float w, vec3 f){ float g = 0.1 + 0.5*kod1(dot(c, LW)); return lin(mix(vec3(g), f, clamp(w, 0.0, 1.0)*0.88)); }
 `;
@@ -882,7 +882,7 @@ const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
 const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;
 // eps der geführten Filter (kodierte Helligkeit²): groß genug, dass Gesichtszüge im Band bleiben (örtlicher Kontrast), klein genug,
 // dass harte Kanten (Arm vor Himmel, Haar vor Wand) erhalten bleiben – dort greift zusätzlich die Halo-Bremse
-const LF_EPS = [0.006, 0.008, 0.006];   // Basen (Anteil kurze Seite): Details | Struktur | Form/Licht; Motiv-Maske geführt
+const LF_EPS = [0.004, 0.003, 0.0015];   // Basen (Anteil kurze Seite): Details | Struktur | Form/Licht; Motiv-Maske geführt
 /** Shader-Werte eines Licht-formen-Schritts (rein, testbar). */
 export function lichtformWerte(p) {
   const stil = LF_STILE[p.stil] || LF_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5), kal = klemme(zahl(p.kal, 1), 0, 3), m = p.mess || {};
@@ -1242,7 +1242,7 @@ export async function lichtformVorbereiten(app, opts = {}) {
   const andere = d.schritte.filter((s) => s.art !== ART.LICHTFORM || s.maske), mini = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, 512, { roh: true });
   const probe = (kal) => mini([...andere, lichtformSchritt({ ...basis, staerke: 100, kal })]);
   const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h), lc0 = oertlicherKontrast(vorher, gew, 16);
-  let lo = 0.3, hi = 4, kal = 1.4, best = { kal: 1, q: 0, abw: Infinity, bild: null };
+  let lo = 0.3, hi = 5, kal = 1.6, best = { kal: 1, q: 0, abw: Infinity, bild: null };
   for (let i = 0; i < 4; i++) {
     const bild = await probe(kal), q = oertlicherKontrast(bild, gew, 16) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
     if (abw < best.abw) best = { kal, q, abw, bild };

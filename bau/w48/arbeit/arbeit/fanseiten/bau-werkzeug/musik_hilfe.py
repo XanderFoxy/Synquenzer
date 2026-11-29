@@ -108,6 +108,7 @@ LESER = [
     (r' \(über Suchmaschinen-Auszug gelesen\)', ' (gelesen über Suchergebnisse)'),
     (r'1313 Zeilen, rund 1000 Werke; Schwester-Recherche recherche-bohlen/bohlen-produktionen\.json', 'rund 1000 Werke'),
     (r' \(laut Schwester-Recherche\)', ''),
+    (r' Apple-ID laut en-Wikipedia: id\d+\.', ''),
     (r'„songtext_link“ führt zur Suche bei Musixmatch \(Anbieter mit Verlagslizenzen\)', 'Der Knopf „Songtext“ führt zur Suche bei einem Anbieter mit Lizenz der Musikverlage'),
 ]
 _LESER_RX = [(re.compile(a), b) for a, b in LESER]

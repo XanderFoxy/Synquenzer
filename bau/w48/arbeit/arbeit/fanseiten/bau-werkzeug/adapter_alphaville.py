@@ -3,7 +3,7 @@
 import re
 from fs_hilfe import Seite
 from musik_hilfe import (SUCH, SORTIERUNG, JAHRZEHNTE, CHARTS, datum, jahr_aus, jahrzehnt, chart_tags, charts_text, zeilen, posten, sortkey,
-                         MARKE, marken_raus, fuer_leser)
+                         MARKE, marken_raus, fuer_leser, ohne_marken)
 from musik_orte import orte_aus, karte_fuer
 
 BOHLEN_SEITE = 'https://bohlen-archiv.pages.dev/'
@@ -87,7 +87,7 @@ def baue(a, info):
     B.block('links', titel='Zur Bohlen-Fanseite', links=[{'t': 'Dieter Bohlen, Modern Talking & Blue System – Fan-Archiv', 'u': BOHLEN_SEITE}])
     WEB = {'https://www.alphaville.earth/': 'Offizielle Website der Band', 'https://www.alphaville.info/': 'Band-Neuigkeiten („Moonbase“)',
            'https://www.alphaville.org/': 'Fan-Forum', 'https://music.apple.com/de/artist/alphaville/4157274': 'Alphaville beim Musikdienst (Künstlerseite)'}
-    B.block('links', titel='Weblinks', links=[{'t': WEB.get(w['url'], w['name']), 'u': w['url']} for w in a['weblinks']])
+    B.block('links', titel='Weblinks', links=[{'t': WEB.get(w['url'], ohne_marken(w['name'])), 'u': w['url']} for w in a['weblinks']])
     _AUS.update('/weblinks[%d]/name' % i for i, w in enumerate(a['weblinks']))
 
     # =================== Zeitleiste ===================

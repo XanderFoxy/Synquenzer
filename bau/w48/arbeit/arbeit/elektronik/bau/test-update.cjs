@@ -20,6 +20,7 @@ const KOPIE = path.join(__dirname, 'pruef', '_update-kopie');
     out.push('Erststart: Worker übernimmt still, Banner sichtbar=' + await p.$eval('#update', (e) => getComputedStyle(e).display !== 'none'));
     // neue Fassung: sw.js ändern
     const sw = path.join(KOPIE, 'sw.js'); fs.writeFileSync(sw, fs.readFileSync(sw, 'utf8').replace(/const PRUEF = '[^']*'/, "const PRUEF = 'neu-123'"));
+    { const t = new Date(Date.now() + 5000); fs.utimesSync(sw, t, t); } // Testserver vergleicht nur ganze Sekunden (304)
     console.log('sw neu:', fs.readFileSync(sw, 'utf8').match(/const PRUEF = '[^']*'/)[0]);
     const upd = await p.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); window._st = []; r.addEventListener('updatefound', () => { const w = r.installing; window._st.push('found'); w.addEventListener('statechange', () => window._st.push(w.state)); }); try { await r.update(); return 'ok'; } catch (e) { return 'fehler ' + e.message; } });
     await p.waitForTimeout(2500); console.log('update:', upd, await p.evaluate(() => window._st.join(',')));
