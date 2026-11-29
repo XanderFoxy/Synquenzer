@@ -33,3 +33,6 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - auswahl.py: US-Dublettenpruefung jetzt Titel+Interpret (neu: Mario Let Me Love You, Maroon 5 Sugar, Halsey Without Me, DaBaby Rockstar); verknuepfe.py danach neu laufen lassen + diese 4 en-Artikel holen
 ## Nächster Schritt
 - Texte 2019-2026 DE (hg_C) und US/International 2000-2026 (hg_D, hg_E); Runde-2-Fetch abwarten
+- texte/hg_C.txt (DE 2019-2026) + texte/hg_D.txt (US/International 2000-2026, Rockstar@2018/@2020) fertig -> ALLE Hintergrundtexte 2000-2026 da
+## Nächster Schritt
+- Runde 2 abwarten, dann en Mario/Maroon5/Halsey/DaBaby + Alben holen; hand.json (Cover/Remix/Album-Korrekturen) + baue_json.py

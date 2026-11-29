@@ -11,3 +11,6 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
   * Tabelle Zeitstrahl: Buch Mormon "Originale erhalten" -> zu stark
   * A21: "Westkirche gab bald ... auf" -> "allmählich (Spätantike/Frühmittelalter; Augustinus um 400)"
   * Prüfen per Web: A12 Lodewijk Ort / Stroumsa Siegel-These; A14 "Simon" als Ersatzperson bei Muslimen
+  * A12 geprüft (Wikipedia Mani/Manichaeism): Ort = L. J. R. Ort (1967) hält "letzter Prophet" bei al-Biruni für koranisch geprägt; Stroumsa/Colpe: "Siegel" bei Mani = Beglaubigung. -> Satz präzisieren.
+  * A14 "Simon" als Ersatzperson: Wikipedia Substitution hypothesis stützt (Judas oder Simon von Kyrene) -> bleibt.
+  * Doppelung NEU untereinander: religionen_vergleich A2/A3/A4 überschneiden sich mit aelteste_schriften + vorgeschichte -> kürzen und verweisen.

@@ -7,3 +7,5 @@
 - Nächster Schritt: pruef-abnahme.js (Messungen) schreiben und laufen lassen
 - [x] pruef-abnahme.js + messen.js laufen (Porträt 58 s): Clipping nie höher (alle 17 Ops). AUFFÄLLIG: highkey Tonwert-Umkehr 13,9 ‰, Regler +2 EV Umkehr 37 ‰, Low-Key Aura +9,5 Stufen, Haare im Low-Key ×0,33, Schärfe-Tipp nur fein ×1,09 (Haare ×1,13), Überschwinger Kunst 63 %/Schärfe 26 % (Metrik prüfen), Hintergrund −2EV Saum 49 Stufen (weiche Maskenkante). Haut ohne Modell nur Gesicht 0,23 (Arme 0,02!) – mit Tipp/Modell 0,98
 - Nächster Schritt: 1:1-Ausschnitte ansehen (ausschnitt.js), Ursachen der Umkehr finden
+- [x] Sicherung 0.9.0 → scratchpad/.sicherung/foto-vor-pruef10/; Arbeitskopie für Fixes: scratchpad/arbeit/foto-p10 (Harness: BW_WURZEL=…, BW_AUS=…)
+- Befund Low-Key: Kurve punktweise → Rauschen/Haut-Textur ×1,23, Haare ×0,33 (zerdrückt); High-Key Haut-Textur ×0,65. Plan: Key-Kurve aus kantenerhaltender Basis (karte.a = b2) als Licht-Gewinn → Textur bleibt

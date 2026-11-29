@@ -11,3 +11,4 @@
 - 6. Recherche: Store-Land, Inkognito, Key-Reseller gespeichert
 - 7. Recherche: Familienfreigabe, YouTube Familie, faire Verträge gespeichert
 - 8. Recherche: Preisalarm, Gratis-Streaming, Abo-Hopping gespeichert
+- 9. Recherche: M365, Supercell-Webshop, Rücklastschrift gespeichert. Noch offen: Mobilfunk-Discounter, Studentenrabatt, Kultur-/Sozialpass, Office gratis, Google Play Guthaben

@@ -55,3 +55,9 @@
   https://www.verivox.de/streaming/kostenlose-alternativen/ ; https://www.teltarif.de/arch/2026/kw30/s104838.html ; https://www.giga.de/extra/tv-serien/tipps/kostenlos-serien-schauen-die-besten-legalen-quellen-im-netz/
 ## Abo-Hopping: nur monatlich kündbare Tarife; gleich nach Abschluss kündigen, läuft bis Monatsende; Finanztip „Serial Churn" ~60 %
   https://www.finanztip.de/daily/abo-hopping-so-optimierst-du-deine-streaming-kosten/ ; https://www.verivox.de/streaming/anbieter-kuendigen/ ; https://www.evz.de/de/online-handel/online-abos/
+## Microsoft 365 DE: Single 10 €/Mon oder 99 €/Jahr; Family (6 Pers.) 13 €/Mon oder 129 €/Jahr -> Jahr spart ~17 %
+  https://www.microsoft.com/de-de/microsoft-365 ; https://www.hagel-it.de/microsoft-365-insights/was-kostet-microsoft-365-fuer-privatpersonen ; https://www.pcwelt.de/article/2933906/microsoft-365-family-zum-super-preis-fur-bis-zu-6-personen.html
+## Spielwährung Webshop: Supercell Store – Store-Bonus/Punkte, Beispiel Brawl Stars 1045 statt 950 Edelsteine für 49,99 $ (nur Blog topuplist); Supercell ID nötig; Drittanbieter verboten -> Sperre
+  https://support.supercell.com/supercell-store/en/articles/what-is-the-supercell-store-3.html ; https://supercell.com/en/news/new-store-features/ ; https://www.pocketgamer.biz/supercell-to-bring-clash-royale-to-web-store
+## Rücklastschrift: 8 Wochen autorisiert / 13 Monate nicht autorisiert; ersetzt Kündigung NICHT; Inkasso/Rücklastschriftgebühr möglich; Kündigung dokumentieren
+  https://www.evz.de/aktuelles/pressemitteilungen/vertrag-beenden/ ; https://www.verivox.de/girokonto/themen/ruecklastschrift/ ; https://www.teltarif.de/verbraucher/falsche-rechnung/sepa-widerruf.html ; https://www.finanztip.de/blog/ruecklastschrift-die-typischen-5-euro-sind-zu-viel/

@@ -39,3 +39,6 @@
 - Handy: ShiftCam SnapGrip, TELESIN-Griff (Thirsty Bear 09/2026), Manfrotto TwistGrip, Moment Cage
 ## Plan: 16 Kategorien, Builder-Skript arbeit/gral/skripte/foto_video_bauen.py -> daten/foto-video.json
 - [x] Teil 1 (Kat. 1–8) geschrieben: arbeit/gral/skripte/fv_teil1.py
+- [x] Teil 2 (Kat. 9–16) + fv_bauen.py geschrieben
+- [x] daten/foto-video.json gebaut und mit python3 geprüft: 16 Kategorien, ~105 KB, 14x teilweise, 2x aus_wissen
+- FERTIG. Offen zum Nachprüfen (Suchbudget erschöpft): Licht/Ringlicht/Handy-Zubehör-Preise, Z8/Z6III/Hero13-Europreise, Pocket-3-Nachfolger, Bilder (keine)

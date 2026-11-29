@@ -94,3 +94,20 @@
   https://www.beobachter.ch/konsum/wasserbehandler-kalkverhutung-nicht-kalkulierbar-0
   https://ost.ch/fileadmin/dateiliste/3_forschung_dienstleistung/3.2_interdisziplinaere_themen/3.2.6_kmn_kompetenzzentrum_mathematik_und_naturwissenschaften/angewandte_chemie/pdf_angewandtechemie/240619_factsheet_kalkschutz_kmn.pdf
   https://www.baulinks.de/webplugin/2003/1037.php4
+## Kaugummi / Wachs
+- Gefrierbeutel einige Stunden ins Gefrierfach oder Eiswürfel im Beutel 10–15 min -> brüchig, mit stumpfem Messer abheben; Rest: Küchenpapier/Löschpapier + Bügeleisen (nicht direkt), vorher testen
+  https://utopia.de/ratgeber/kaugummi-entfernen-tipps-und-tricks/
+  https://www.stuttgarter-zeitung.de/wissen/kaugummi-entfernen-mhsd-78931778.html
+  https://www.freiepresse.de/ratgeber/bauen-wohnen/kaugummi-von-textilien-entfernen-helfen-da-eiswuerfel-artikel14266506
+  https://famigros.migros.ch/de/familienleben/haushaltstipps/kaugummi-entfernen
+## Blut kalt
+- VZ HH: Eiweißflecken (Ei, Blut, Kakao) mit kaltem Wasser + Seife vorbehandeln, Eiweiß fixiert ab ca. 40 °C; Öko-Test: Hämoglobin gerinnt warm
+  https://www.vzhh.de/themen/umwelt-nachhaltigkeit/wasch-reinigungsmittel/wie-geht-der-fleck-raus
+  https://www.oekotest.de/bauen-wohnen/Blutflecken-entfernen-So-klappts-mit-Hausmitteln_11851_1.html
+  https://utopia.de/ratgeber/flecken-entfernen-die-richtigen-hausmittel-fuer-jeden-fleck/
+## Gefrierfach abtauen
+- Topf heißes (nicht kochendes) Wasser auf Untersetzer rein, Tür zu (Miele lt. Quelle); nicht heißes Wasser direkt aufs Eis (Kunststoff reißt); kein Messer (Leitungen); 1–2 h
+  https://www.oekotest.de/bauen-wohnen/Gefrierschrank-abtauen-Warum-jetzt-der-beste-Zeitpunkt-ist_13375_1.html
+  https://utopia.de/ratgeber/kuehlschrank-abtauen-so-geht-es-schnell-und-sicher_94742/
+  https://www.vattenfall.de/infowelt-energie/energiesparend-gefrierfach-abtauen
+  https://www.infranken.de/ratgeber/haushalt-alltag/gefrierfach-vereist-so-tauen-sie-schnell-und-richtig-ab-art-6406865
