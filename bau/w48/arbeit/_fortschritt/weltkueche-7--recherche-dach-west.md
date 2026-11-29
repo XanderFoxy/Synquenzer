@@ -22,3 +22,7 @@ Stand: Start 29.11.
 - Netz: nur Wikipedia (WebFetch) + WebSearch erreichbar; Tourismus-/Amtsseiten blockiert -> Quellen v. a. Wikipedia
 - FERTIG: daten/neu/bau-dach-west.json/DE.json (Referenz Bratwurst, 7 neue Gerichte: Bratwurst, Jägerschnitzel, Schweinebraten, Rouladen, Käsespätzle, Kartoffelsalat, Brezel, Schwarzwälder) – geprüft
 - Nächster: AT (Tafelspitz, Kaiserschmarrn, Apfelstrudel, Saftgulasch, Tiroler Speckknödel, Marillenknödel)
+- (Korrektur: DE hat 8 neue Gerichte, gesamt 10)
+## Stand 3 (AT fertig)
+- FERTIG: AT.json (Referenz Wiener Schnitzel vorhanden; 6 neu: Tafelspitz, Kaiserschmarrn, Apfelstrudel, Saftgulasch, Speckknödel, Marillenknödel; 2 Korrekturen Sachertorte nord_ost)
+- Nächster: CH (Raclette, Zürcher Geschnetzeltes, Birchermüesli), dann LI, LU

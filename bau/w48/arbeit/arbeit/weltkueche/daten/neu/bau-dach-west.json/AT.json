@@ -1,0 +1,325 @@
+{
+ "land": "Österreich",
+ "iso2": "AT",
+ "referenz": {
+  "name_des_gerichts": "Wiener Schnitzel",
+  "schon_vorhanden": true,
+  "warum": "Das Wiener Schnitzel gilt im In- und Ausland als das österreichische Nationalgericht; die englische Wikipedia führt es als einziges Nationalgericht Österreichs, und es steht im Register der Traditionellen Lebensmittel des österreichischen Landwirtschaftsministeriums. Den Namen „Wiener Schnitzel“ schützt das Österreichische Lebensmittelbuch für die Kalbfleisch-Variante. Kein ernsthafter Gegenkandidat; der Apfelstrudel wird manchmal ebenfalls „Nationalspeise“ genannt.",
+  "quelle": [
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt Austria", "url": "https://en.wikipedia.org/wiki/National_dish"},
+   {"titel": "Wiener Schnitzel – Traditionelle Lebensmittel, Bundesministerium (Österreich)", "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/speisen/wiener_schnitzel.html"},
+   {"titel": "Wiener Schnitzel – Wikipedia", "url": "https://de.wikipedia.org/wiki/Wiener_Schnitzel"}
+  ]
+ },
+ "korrekturen": [
+  {
+   "gericht": "Sachertorte (europa_nord_ost.json)",
+   "feld": "herkunft",
+   "alt": "Der Streit endete 1963 mit einem Vergleich: Das Hotel nennt seine Torte ‚Original Sacher-Torte‘, Demel die seine ‚Eduard-Sacher-Torte‘.",
+   "neu": "Der Streit endete 1963 mit einer außergerichtlichen Einigung: Das Hotel nennt seine Torte ‚Original Sacher-Torte‘; Demel versah seine zunächst mit dem Siegel ‚Eduard-Sacher-Torte‘ und nennt sie heute ‚Demels Sachertorte‘.",
+   "grund": "Heutiger Name bei Demel fehlte; die Fassung in europa_west_sued.json nennt ihn bereits richtig.",
+   "quelle": "https://de.wikipedia.org/wiki/Sachertorte"
+  },
+  {
+   "gericht": "Sachertorte (europa_nord_ost.json)",
+   "feld": "herkunft",
+   "alt": "Die Torte geht auf Franz Sacher zurück, der sie 1832 als 16-jähriger Kochlehrling für Fürst Metternich gebacken haben soll …",
+   "neu": "… gebacken haben soll; diese Geschichte stützt sich auf eine spätere Aussage seines Sohnes, zeitgenössische Belege gibt es nicht.",
+   "grund": "Die Entstehung 1832 ist nur überliefert; europa_west_sued.json stellt das bereits korrekt dar – beide Dateien angleichen.",
+   "quelle": "https://en.wikipedia.org/wiki/Sachertorte"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Tafelspitz",
+   "original": "Tafelspitz (Wiener gesottenes Rindfleisch)",
+   "kurz": "Zartes Rindfleisch, sanft in Brühe gegart, dazu Apfelkren, Schnittlauchsauce und Röstkartoffeln – und die Suppe vorweg. Wiener Hofküche zum Nachkochen.",
+   "herkunft": "Tafelspitz ist sowohl ein Teilstück der Rinderkeule als auch das Gericht daraus: ein ganzes Stück Rindfleisch, in Wasser mit Suppengrün oder in Brühe gekocht und in Scheiben geschnitten. Gesottenes Rindfleisch vom Hinterschlegel gilt als Leibspeise Kaiser Franz Josephs I.; der Name wird damit erklärt, dass es bei Hof als letzter Fleischgang auf die Tafel kam – belegt ist diese Deutung nicht. Gesottenes Rindfleisch hat in Wien eine lange Tradition mit vielen Teilstücken wie Kavalierspitz oder Schulterscherzl; die österreichische Tageszeitung Kurier vergibt seit 1999 einen eigenen Tafelspitz-Preis an Restaurants.",
+   "urrezept": "Ein ganzes Stück Tafelspitz mit Knochen, Wurzelgemüse und einer angerösteten Zwiebel in Wasser stundenlang knapp unter dem Siedepunkt gegart; die Brühe als Suppe, das Fleisch mit Kren (Meerrettich) und Beilagen.",
+   "heute": "Oft im Kupfertopf mit der Suppe serviert: erst die Brühe mit Nudeln oder Frittaten, dann Fleisch mit Apfelkren, Schnittlauchsauce, Röstkartoffeln und Rahmspinat; gern mit Markknochen auf Schwarzbrot.",
+   "echt_tipps": [
+    "Fleisch in heißes, nicht kaltes Wasser legen, dann bleibt es saftiger",
+    "Nie sprudelnd kochen – nur leise ziehen lassen, sonst wird es faserig",
+    "Eine halbierte Zwiebel ohne Fett schwarz anrösten: Sie färbt die Suppe goldbraun",
+    "Gegen die Faser in fingerdicke Scheiben schneiden"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 1.5, "einheit": "kg", "zutat": "Tafelspitz vom Rind (mit Fettdeckel)"},
+    {"menge": 4, "einheit": "Stk", "zutat": "Rindsknochen (Markknochen)"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, ungeschält halbiert"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Karotten"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Petersilienwurzel"},
+    {"menge": 150, "einheit": "g", "zutat": "Knollensellerie"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Lauchstange"},
+    {"menge": 10, "einheit": "Stk", "zutat": "Pfefferkörner"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Lorbeerblätter"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 2, "einheit": "Stk", "zutat": "säuerliche Äpfel für den Apfelkren"},
+    {"menge": 3, "einheit": "EL", "zutat": "frisch geriebener Kren (Meerrettich)"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft"},
+    {"menge": 150, "einheit": "g", "zutat": "Sauerrahm für die Schnittlauchsauce"},
+    {"menge": 1, "einheit": "Stk", "zutat": "hart gekochtes Ei"},
+    {"menge": 1, "einheit": "Bund", "zutat": "Schnittlauch"},
+    {"menge": 800, "einheit": "g", "zutat": "festkochende Kartoffeln für Röstkartoffeln"},
+    {"menge": 2, "einheit": "EL", "zutat": "Butterschmalz"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Zwiebelhälften mit der Schnittfläche in einer trockenen Pfanne fast schwarz rösten. Knochen kurz kalt abspülen.",
+    "In einem großen Topf etwa 4 l Wasser aufkochen, Knochen und Fleisch einlegen, Hitze sofort reduzieren und den aufsteigenden Schaum abschöpfen.",
+    "Röstzwiebel, Pfeffer und Lorbeer zugeben und das Fleisch knapp unter dem Siedepunkt 2,5–3 Stunden ziehen lassen. In der letzten Stunde das grob geschnittene Gemüse und das Salz zugeben.",
+    "Für den Apfelkren Äpfel fein reiben, sofort mit Zitronensaft mischen und den Kren unterrühren. Für die Schnittlauchsauce das Eigelb zerdrücken, mit Sauerrahm glatt rühren, gehacktes Eiweiß und Schnittlauch unterheben, salzen.",
+    "Kartoffeln kochen, auskühlen lassen, in Scheiben schneiden und mit gehackter Zwiebel im Butterschmalz goldbraun rösten.",
+    "Suppe abseihen und abschmecken, als Vorspeise servieren. Das Fleisch gegen die Faser in Scheiben schneiden und mit etwas heißer Suppe, Apfelkren, Schnittlauchsauce und Röstkartoffeln anrichten."
+   ],
+   "zeit_min": 210,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Tafelspitz (Gericht) – Wikipedia", "url": "https://de.wikipedia.org/wiki/Tafelspitz_(Gericht)"},
+    {"titel": "Tafelspitz – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Tafelspitz"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Klassiker der Wiener Küche, international aber vor allem Wien-Reisenden bekannt."
+  },
+  {
+   "name": "Kaiserschmarrn",
+   "original": "Kaiserschmarrn",
+   "kurz": "Ein fluffiger Pfannkuchen, in der Pfanne in Stücke gerissen, karamellisiert und mit Staubzucker bestreut – dazu Zwetschkenröster. Österreichs liebste Süßspeise.",
+   "herkunft": "Der Name verweist auf Kaiser Franz Joseph I., doch wie die Speise zu ihm kam, erzählen nur Legenden: Mal soll ein Hofkonditor 1854 für Kaiserin Elisabeth eine leichte Mehlspeise erfunden haben, die dann der Kaiser aß; mal soll ein Senn („Kaser“) dem Kaiser nach einer Jagd einen „Kaserschmarrn“ serviert haben. Belegt ist keine dieser Geschichten. „Schmarrn“ bedeutet im Bairisch-Österreichischen etwas Zerrissenes und auch „Unsinn“. In der Zeit der Donaumonarchie verbreitete sich das Gericht im ganzen Habsburgerreich.",
+   "urrezept": "Dicker Eierteig aus Mehl, Milch, Eiern und Zucker, in Butter gebacken, mit zwei Gabeln zerrissen, mit Rosinen versetzt und mit Zucker bestreut; dazu Zwetschkenröster (Pflaumenkompott).",
+   "heute": "Traditionell mit Zwetschkenröster, heute oft auch mit Apfelmus oder Preiselbeeren; mit oder ohne Rosinen. Auf Almhütten wird er gern in der Pfanne serviert.",
+   "echt_tipps": [
+    "Eiweiß getrennt steif schlagen und unterheben, dann wird der Schmarrn luftig",
+    "Bei mittlerer Hitze backen und erst wenden, wenn die Unterseite goldbraun ist",
+    "Zum Schluss mit etwas Zucker und Butter in der Pfanne karamellisieren",
+    "Rosinen vorher in Rum oder Wasser einweichen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 4, "einheit": "Stk", "zutat": "Eier, getrennt"},
+    {"menge": 250, "einheit": "ml", "zutat": "Milch"},
+    {"menge": 130, "einheit": "g", "zutat": "glattes Weizenmehl"},
+    {"menge": 30, "einheit": "g", "zutat": "Kristallzucker"},
+    {"menge": 1, "einheit": "Pck", "zutat": "Vanillezucker"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
+    {"menge": 40, "einheit": "g", "zutat": "Rosinen"},
+    {"menge": 2, "einheit": "EL", "zutat": "Rum oder Wasser zum Einweichen"},
+    {"menge": 40, "einheit": "g", "zutat": "Butter"},
+    {"menge": 2, "einheit": "EL", "zutat": "Zucker zum Karamellisieren"},
+    {"menge": 2, "einheit": "EL", "zutat": "Staubzucker (Puderzucker)"},
+    {"menge": 500, "einheit": "g", "zutat": "Zwetschken (Pflaumen) für den Röster"},
+    {"menge": 60, "einheit": "g", "zutat": "Zucker für den Röster"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zimtstange"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Für den Röster Zwetschken entsteinen und vierteln, mit Zucker, Zimt und einem Schuss Wasser 15 Minuten weich dünsten.",
+    "Rosinen einweichen. Eigelb mit Milch, Mehl, Vanillezucker und Salz glatt rühren.",
+    "Eiweiß mit dem Kristallzucker steif schlagen und locker unter den Teig heben.",
+    "Die Hälfte der Butter in einer großen Pfanne schmelzen, Teig etwa 2 cm hoch eingießen, Rosinen darüberstreuen und bei mittlerer Hitze 5 Minuten backen, bis die Unterseite goldbraun ist.",
+    "Teig vierteln, wenden und weitere 3–4 Minuten backen. Mit zwei Gabeln in mundgerechte Stücke reißen.",
+    "Restliche Butter und 2 EL Zucker zugeben und unter Schwenken kurz karamellisieren. Mit Staubzucker bestreuen und mit dem Zwetschkenröster servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Kaiserschmarrn – Wikipedia", "url": "https://de.wikipedia.org/wiki/Kaiserschmarrn"},
+    {"titel": "Kaiserschmarrn – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Kaiserschmarrn"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Im Alpenraum allgegenwärtig, außerhalb Mitteleuropas aber wenig verbreitet."
+  },
+  {
+   "name": "Apfelstrudel",
+   "original": "Apfelstrudel (Wiener Apfelstrudel)",
+   "kurz": "Hauchdünn von Hand ausgezogener Teig um säuerliche Äpfel, Rosinen, Zimt und Butterbrösel – warm mit Schlagobers oder Vanillesoße. International „apple strudel“.",
+   "herkunft": "Der Strudel kam während der Habsburgermonarchie aus Ungarn nach Wien; den hauchdünn gezogenen Teig sollen die Ungarn zur Zeit der osmanischen Belagerungen im 16. und 17. Jahrhundert kennengelernt haben. Schriftlich erwähnt wird der Apfelstrudel erstmals 1696. Er steht im Register der Traditionellen Lebensmittel Österreichs (gemeinsam mit Milchrahm- und Topfenstrudel) und wird oft als österreichische Nationalspeise bezeichnet. Die Füllung aus säuerlichen Apfelscheiben, dunklen Rosinen und in Butter gerösteten Semmelbröseln mit Zimt und Zucker ist bis heute klassisch.",
+   "urrezept": "Strudelteig aus Mehl, Wasser, Öl und Salz, auf einem bemehlten Tuch über den Handrücken hauchdünn ausgezogen, mit Butter beträufelt, mit Apfelscheiben, Rosinen, Butterbröseln, Zucker und Zimt belegt, mithilfe des Tuchs eingerollt und gebacken.",
+   "heute": "In Konditoreien und Kaffeehäusern meist aus gezogenem Teig, zu Hause oft mit fertigem Strudel- oder Blätterteig. Warm mit Schlagobers, Vanillesoße oder Vanilleeis.",
+   "echt_tipps": [
+    "Teig gut kneten, mit Öl bestreichen und mindestens 30 Minuten warm ruhen lassen – dann lässt er sich ziehen",
+    "Über die Handrücken ausziehen, nicht mit den Fingerspitzen, sonst reißt er",
+    "Säuerliche, feste Äpfel nehmen, damit die Füllung nicht matschig wird",
+    "Dicke Teigränder abschneiden, bevor man rollt"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "glattes Weizenmehl (Type 480 oder 405)"},
+    {"menge": 125, "einheit": "ml", "zutat": "lauwarmes Wasser"},
+    {"menge": 3, "einheit": "EL", "zutat": "neutrales Öl"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
+    {"menge": 1.2, "einheit": "kg", "zutat": "säuerliche Äpfel"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft"},
+    {"menge": 80, "einheit": "g", "zutat": "Zucker"},
+    {"menge": 1, "einheit": "TL", "zutat": "Zimt"},
+    {"menge": 60, "einheit": "g", "zutat": "dunkle Rosinen"},
+    {"menge": 80, "einheit": "g", "zutat": "Semmelbrösel"},
+    {"menge": 120, "einheit": "g", "zutat": "Butter (für Brösel und zum Bestreichen)"},
+    {"menge": 2, "einheit": "EL", "zutat": "Staubzucker zum Bestreuen"}
+   ],
+   "portionen": 8,
+   "schritte": [
+    "Mehl, Wasser, Öl und Salz 10 Minuten zu einem glatten, seidigen Teig kneten. Zur Kugel formen, mit Öl bestreichen und zugedeckt 30–60 Minuten bei Raumtemperatur ruhen lassen.",
+    "Äpfel schälen, entkernen, in dünne Scheiben schneiden und mit Zitronensaft, Zucker, Zimt und Rosinen mischen. Brösel in 40 g Butter goldbraun rösten. Restliche Butter schmelzen.",
+    "Ofen auf 190 °C Ober-/Unterhitze vorheizen. Ein großes Tuch mit Mehl bestäuben, Teig darauf ausrollen und dann mit bemehlten Handrücken vorsichtig zu einem papierdünnen Rechteck ausziehen. Dicke Ränder abschneiden.",
+    "Teig mit etwas flüssiger Butter beträufeln, auf zwei Dritteln die Brösel und darauf die Äpfel verteilen.",
+    "Seiten einschlagen und den Strudel mit Hilfe des Tuchs aufrollen. Mit der Naht nach unten auf ein Blech mit Backpapier legen und mit Butter bestreichen.",
+    "40–45 Minuten goldbraun backen, dabei zweimal mit Butter bestreichen. Etwas abkühlen lassen, mit Staubzucker bestreuen und lauwarm servieren."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "schwer",
+   "quellen": [
+    {"titel": "Apfelstrudel – Wikipedia", "url": "https://de.wikipedia.org/wiki/Apfelstrudel"},
+    {"titel": "Apple strudel – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Apple_strudel"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Als „apple strudel“ weltweit bekannt und auf mehreren Kontinenten in Cafés, Bäckereien und Tiefkühlregalen zu finden."
+  },
+  {
+   "name": "Wiener Saftgulasch",
+   "original": "Saftgulasch / Rindsgulasch (Wiener Art)",
+   "kurz": "Rindfleisch, das nur im eigenen Saft mit sehr viel Zwiebeln und Paprika schmort, bis die Soße dunkel und sämig ist – mit Semmel oder Knödel. Nicht zu verwechseln mit der ungarischen Gulaschsuppe.",
+   "herkunft": "Das Gericht stammt von ungarischen Hirtenspeisen ab. Was man außerhalb Ungarns „Gulasch“ nennt, heißt dort Pörkölt oder Paprikás; ungarisch gulyás ist eine Suppe. In Österreich ist es zuerst 1827 in Anna Dorns „Großem Wiener Kochbuch“ als „Ungarisches Kolaschfleisch“ belegt. Daraus entwickelte sich in Wien das Saftgulasch: Rindswadschinken wird ohne Mehl und mit sehr wenig Wasser geschmort, der Saft immer wieder eingekocht – so entsteht die dunkle, kräftige Soße. Mit Würstel, Spiegelei und Essiggurke heißt es Fiakergulasch, nach den Wiener Kutschern.",
+   "urrezept": "Wadschinken in großen Würfeln mit gleich viel Zwiebeln in Schmalz, edelsüßem Paprika, Kümmel, Majoran und etwas Essig langsam geschmort, nur mit wenig Wasser, bis die Zwiebeln ganz zerfallen.",
+   "heute": "Im Beisl mit Kaisersemmel oder Semmelknödel, als Fiakergulasch mit Frankfurter Würstel, Spiegelei und gefächerter Gurke. Aufgewärmt schmeckt es am zweiten Tag am besten.",
+   "echt_tipps": [
+    "Zwiebeln und Fleisch etwa im Verhältnis 1 : 1 – die Zwiebeln binden die Soße",
+    "Paprikapulver nie in heißem Fett anbrennen lassen, sonst wird es bitter",
+    "Kein Mehl: Die Soße wird nur durch Einkochen und die Zwiebeln sämig",
+    "Wadschinken (Rinderwade) nehmen – das Bindegewebe macht die Soße glänzend"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Fiakergulasch", "was": "Wiener Variante mit gebratenem Frankfurter Würstel, Spiegelei und fächerförmig geschnittener Essiggurke."}
+   ],
+   "zutaten": [
+    {"menge": 1, "einheit": "kg", "zutat": "Rindswadschinken (Rinderwade)"},
+    {"menge": 1, "einheit": "kg", "zutat": "Zwiebeln"},
+    {"menge": 3, "einheit": "EL", "zutat": "Schweineschmalz oder Öl"},
+    {"menge": 3, "einheit": "EL", "zutat": "edelsüßes Paprikapulver"},
+    {"menge": 1, "einheit": "TL", "zutat": "scharfes Paprikapulver"},
+    {"menge": 1, "einheit": "EL", "zutat": "Tomatenmark"},
+    {"menge": 1, "einheit": "EL", "zutat": "Weißweinessig"},
+    {"menge": 1, "einheit": "TL", "zutat": "Kümmel, gemahlen"},
+    {"menge": 1, "einheit": "TL", "zutat": "Majoran, getrocknet"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Knoblauchzehen"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Lorbeerblatt"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 750, "einheit": "ml", "zutat": "Wasser (nach und nach)"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Fleisch in 4–5 cm große Würfel schneiden, Zwiebeln fein schneiden.",
+    "Zwiebeln im Schmalz bei mittlerer Hitze 20–25 Minuten goldbraun rösten.",
+    "Topf vom Herd nehmen, Tomatenmark und beide Paprikapulver einrühren und sofort mit Essig und etwa 150 ml Wasser ablöschen.",
+    "Fleisch, Salz, Kümmel, Majoran, gehackten Knoblauch und Lorbeer zugeben. Zugedeckt bei kleiner Hitze 2,5–3 Stunden schmoren.",
+    "Immer nur so viel Wasser nachgießen, dass nichts anbrennt; den Saft zwischendurch einkochen lassen, bis er dunkel glänzt.",
+    "Wenn das Fleisch weich ist und die Zwiebeln zerfallen sind, abschmecken und mit Semmel oder Knödel servieren."
+   ],
+   "zeit_min": 200,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Gulasch – Wikipedia", "url": "https://de.wikipedia.org/wiki/Gulasch"},
+    {"titel": "Goulash – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Goulash"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Gulasch ist weltweit bekannt, gilt aber als ungarisch; die Wiener Saftgulasch-Variante ist vor allem in Österreich verbreitet."
+  },
+  {
+   "name": "Tiroler Speckknödel",
+   "original": "Speckknödel (Tiroler Knödel)",
+   "kurz": "Brotknödel mit geräuchertem Speck und Kräutern, in kräftiger Rindsuppe oder mit Sauerkraut – Hüttenessen der Tiroler Berge.",
+   "herkunft": "Knödel aus altbackenem Brot sind im ganzen Alpenraum ein Resteessen der Bauernküche: Brot, Milch, Eier und was die Räucherkammer hergab. In Tirol und Südtirol ist der Speckknödel besonders verbreitet; als Tiroler Knödel bezeichnet man auch eine Variante mit magerem Geselchtem statt Speck. Man isst sie in Rindsuppe oder als Hauptgericht mit Sauerkraut, Krautsalat oder grünem Salat. Ein belegtes Entstehungsdatum gibt es nicht.",
+   "urrezept": "Würfel von altbackenem Weißbrot mit Milch und Eiern eingeweicht, mit gewürfeltem Speck, Zwiebel und Petersilie vermengt, mit etwas Mehl gebunden, zu Knödeln gedreht und in Salzwasser oder Suppe gekocht.",
+   "heute": "Als Suppeneinlage in klarer Rindsuppe oder „trocken“ mit Sauerkraut und zerlassener Butter; oft mit Schnittlauch bestreut. Es gibt auch Käse- und Spinatknödel.",
+   "echt_tipps": [
+    "Nur gut abgetrocknetes Knödelbrot verwenden, frisches wird matschig",
+    "Masse 15 Minuten ziehen lassen, bevor man formt",
+    "Mit nassen Händen fest drehen, damit die Knödel nicht zerfallen",
+    "Einen Probeknödel kochen; zerfällt er, etwas Mehl oder Brösel zugeben"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "Knödelbrot (Würfel von altbackenen Semmeln)"},
+    {"menge": 150, "einheit": "g", "zutat": "Tiroler Speck oder Bauchspeck, fein gewürfelt"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 1, "einheit": "EL", "zutat": "Butter"},
+    {"menge": 200, "einheit": "ml", "zutat": "Milch"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Eier"},
+    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 3, "einheit": "EL", "zutat": "gehackte Petersilie und Schnittlauch"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
+    {"menge": 1.5, "einheit": "l", "zutat": "kräftige Rindsuppe zum Servieren"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Zwiebel fein würfeln und mit dem Speck in Butter glasig anschwitzen, etwas abkühlen lassen.",
+    "Milch mit Eiern, Salz und Muskat verquirlen, über das Knödelbrot gießen, Speck, Zwiebel und Kräuter zugeben und alles locker vermengen. 15 Minuten ziehen lassen.",
+    "Mehl unterkneten. Mit nassen Händen 8 Knödel fest formen.",
+    "Knödel in leicht wallendem Salzwasser 15 Minuten gar ziehen lassen.",
+    "Rindsuppe erhitzen, je zwei Knödel in einen tiefen Teller geben, mit Suppe übergießen und mit Schnittlauch bestreuen – oder mit Sauerkraut servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Speckknödel – Wikipedia", "url": "https://de.wikipedia.org/wiki/Speckkn%C3%B6del"},
+    {"titel": "Knödel – Wikipedia", "url": "https://de.wikipedia.org/wiki/Kn%C3%B6del"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Regionale Alpenküche (Tirol, Südtirol, Bayern), außerhalb kaum verbreitet."
+  },
+  {
+   "name": "Marillenknödel",
+   "original": "Marillenknödel",
+   "kurz": "Eine ganze Marille (Aprikose) in zartem Topfenteig, gekocht und in goldenen Butterbröseln gewälzt – Österreichs Sommer-Süßspeise.",
+   "herkunft": "Obstknödel sind in der österreichischen Mehlspeisküche seit Langem verbreitet; Marillenknödel besonders in den Marillengebieten wie der Wachau in Niederösterreich und dem Vinschgau in Südtirol. Als Teig dienen vor allem Topfenteig, Kartoffelteig oder Brandteig. Die gekochten Knödel werden in gebräunten Bröseln gewälzt und mit Staubzucker bestreut. Ein Entstehungsdatum ist nicht belegt.",
+   "urrezept": "Ganze, entkernte Marillen, statt Kern mit einem Stück Würfelzucker gefüllt, in Kartoffel- oder Topfenteig gehüllt, in Salzwasser gekocht und in Butterbröseln gewälzt.",
+   "heute": "Meist mit Topfenteig, in der Marillenzeit im Juli in jedem Gasthaus der Wachau. Ähnlich gibt es Zwetschkenknödel im Spätsommer.",
+   "echt_tipps": [
+    "Reife, aber feste Marillen nehmen",
+    "Statt des Kerns ein Stück Würfelzucker hineinstecken",
+    "Teig gut um die Frucht schließen, damit kein Wasser eindringt",
+    "Nur leise sieden lassen – sprudelndes Wasser reißt die Knödel auf"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Wachau", "was": "Marillenknödel aus der Wachauer Marille, dem bekanntesten Marillenanbaugebiet Österreichs."}
+   ],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "Topfen (Quark, 20 % Fett), gut abgetropft"},
+    {"menge": 50, "einheit": "g", "zutat": "weiche Butter"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Ei"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
+    {"menge": 100, "einheit": "g", "zutat": "griffiges Weizenmehl"},
+    {"menge": 50, "einheit": "g", "zutat": "Weizengrieß"},
+    {"menge": 8, "einheit": "Stk", "zutat": "Marillen (Aprikosen)"},
+    {"menge": 8, "einheit": "Stk", "zutat": "Würfelzucker"},
+    {"menge": 80, "einheit": "g", "zutat": "Butter für die Brösel"},
+    {"menge": 100, "einheit": "g", "zutat": "Semmelbrösel"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zucker für die Brösel"},
+    {"menge": 2, "einheit": "EL", "zutat": "Staubzucker zum Bestreuen"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Topfen, weiche Butter, Ei und Salz glatt rühren, Mehl und Grieß unterkneten. Teig zugedeckt 30 Minuten kühl ruhen lassen.",
+    "Marillen waschen, seitlich aufschneiden, den Kern entfernen und je ein Stück Würfelzucker hineinstecken.",
+    "Teig zu einer Rolle formen und in 8 Stücke teilen. Jedes Stück flach drücken, eine Marille daraufsetzen, rundum einschlagen und mit bemehlten Händen glatt rollen.",
+    "Knödel in leicht siedendem Salzwasser 12–15 Minuten ziehen lassen, bis sie oben schwimmen.",
+    "Inzwischen Brösel in Butter mit dem Zucker goldbraun rösten.",
+    "Knödel mit dem Schaumlöffel herausheben, in den Bröseln wälzen und mit Staubzucker bestreut servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Marillenknödel – Wikipedia", "url": "https://de.wikipedia.org/wiki/Marillenkn%C3%B6del"},
+    {"titel": "Knödel – Wikipedia", "url": "https://de.wikipedia.org/wiki/Kn%C3%B6del"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Typisch österreichisch und südtirolerisch, international kaum verbreitet."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Wiener Schnitzel", "grund": "Weltweit eine der bekanntesten Speisen Europas, auf allen Kontinenten auf Speisekarten zu finden."},
+  {"gericht": "Sachertorte", "grund": "Weltweit bekannte Torte, wird aus Wien in viele Länder verschickt und vielfach nachgebacken."}
+ ]
+}
