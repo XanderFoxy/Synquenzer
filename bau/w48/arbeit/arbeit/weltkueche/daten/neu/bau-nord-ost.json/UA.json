@@ -1,0 +1,393 @@
+{
+ "land": "Ukraine",
+ "iso2": "UA",
+ "referenz": {
+  "name_des_gerichts": "Borschtsch (Rote-Bete-Suppe)",
+  "schon_vorhanden": true,
+  "warum": "Borschtsch ist das Gericht, das die Ukraine am stärksten verkörpert: 2022 nahm die UNESCO die ‚Kultur des ukrainischen Borschtsch-Kochens‘ in die Liste des dringend erhaltungsbedürftigen immateriellen Kulturerbes auf. Gleich danach werden Varenyky (Teigtaschen) als Nationalgericht genannt.",
+  "quelle": "https://ich.unesco.org/en/USL/culture-of-ukrainian-borscht-cooking-01852 ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Borschtsch (Rote-Bete-Suppe)",
+   "feld": "original",
+   "alt": "Borshch",
+   "neu": "Borshch (борщ)",
+   "grund": "Originalname auch in ukrainischer Schrift angeben.",
+   "quelle": "https://uk.wikipedia.org/wiki/Борщ"
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {
+   "gericht": "Borschtsch (Rote-Bete-Suppe)",
+   "grund": "Als ‚Borscht‘ weltweit bekannt und in Kochbüchern und Restaurants auf mehreren Kontinenten verbreitet."
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Ukrainische Teigtaschen",
+   "original": "Varenyky (вареники)",
+   "kurz": "Gekochte Teigtaschen mit Kartoffel, Quark, Sauerkraut oder Sauerkirschen, serviert mit Schmand und gebratenen Zwiebeln – oder süß mit Zucker.",
+   "herkunft": "Der Name kommt von ‚variti‘, kochen. Varenyky sind seit Jahrhunderten ein Grundgericht der ukrainischen Bauernküche und tauchen schon in der Literatur des 18. und 19. Jahrhunderts auf, etwa bei Mykola Hohol (Gogol). Zum Heiligabend gehören sie mit Kartoffel- oder Sauerkrautfüllung zu den zwölf fleischlosen Gerichten. Eng verwandt sind die polnischen Pierogi.",
+   "urrezept": "Ein Teig aus Mehl, Wasser oder Kefir und Salz wird dünn ausgerollt, in Kreise geschnitten, gefüllt, zu Halbmonden gefaltet und in Salzwasser gekocht.",
+   "heute": "Beliebteste Füllungen sind Kartoffel mit Zwiebel, Quark (syr) und Sauerkirschen; dazu gibt es Schmand, Zwiebeln und Speckgrieben (shkvarky) oder bei süßen Füllungen Zucker und Schmand.",
+   "echt_tipps": [
+    "Einen weichen Teig mit etwas Kefir oder warmem Wasser kneten und ruhen lassen",
+    "Den Rand gut zusammendrücken oder zu einer Kordel drehen",
+    "In reichlich leicht siedendem Salzwasser garen",
+    "Sofort mit Butter schwenken, damit sie nicht zusammenkleben"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 450,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "warmes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Öl oder Schmalz"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Schmand"
+    }
+   ],
+   "portionen": 5,
+   "schritte": [
+    "Mehl, Ei, warmes Wasser und Salz zu einem weichen Teig kneten und abgedeckt 30 Minuten ruhen lassen.",
+    "Kartoffeln kochen und stampfen; eine Zwiebel fein würfeln, im Öl goldbraun braten und unter den Brei mischen; salzen und abkühlen lassen.",
+    "Den Teig 2 mm dick ausrollen und Kreise von 7 cm ausstechen.",
+    "Je einen Teelöffel Füllung daraufgeben, zu Halbmonden falten und die Ränder fest andrücken.",
+    "In siedendem Salzwasser garen, bis sie aufschwimmen, dann 2–3 Minuten ziehen lassen und mit Butter schwenken.",
+    "Die zweite Zwiebel in Ringen braun braten und mit Schmand über die Varenyky geben."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Varenyky",
+     "url": "https://en.wikipedia.org/wiki/Varenyky"
+    },
+    {
+     "titel": "Wikipedia (en): Ukrainian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Osteuropa und bei ukrainischen Gemeinden (etwa in Kanada) bekannt, sonst eher unter dem polnischen Namen Pierogi."
+  },
+  {
+   "name": "Ukrainische Kohlrouladen",
+   "original": "Holubtsi (голубці)",
+   "kurz": "Kohlblätter, gefüllt mit Reis oder Buchweizen und Hackfleisch – oder zu Weihnachten fleischlos mit Pilzen –, in Tomaten-Schmand-Soße geschmort.",
+   "herkunft": "Holubtsi (‚Täubchen‘) sind die ukrainische Form der in Ost- und Südosteuropa verbreiteten Kohlrouladen. Sie gehören zu Festen, Hochzeiten und zum Heiligabend, wo sie in der fleischlosen Fassung mit Reis, Buchweizen oder Hirse und Pilzen gekocht werden. In der Westukraine füllt man gern Buchweizen ein, im Osten eher Reis.",
+   "urrezept": "Blanchierte Weißkohlblätter werden mit einer Mischung aus halb gegartem Getreide und Hackfleisch oder Pilzen gerollt und langsam in Brühe, Tomaten und Schmand geschmort.",
+   "heute": "Serviert mit Schmand; in der Westukraine gibt es auch Röllchen aus Sauerkrautblättern.",
+   "echt_tipps": [
+    "Getreide nur halb gar kochen – es quillt in der Rolle weiter",
+    "Fest rollen und dicht an dicht in den Topf schichten",
+    "Langsam und zugedeckt schmoren",
+    "Fleischlose Fassung: Buchweizen mit gebratenen Pilzen und Zwiebeln"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Weißkohl (ca. 1,5 kg)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Reis oder Buchweizen"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Schweine- oder Rinderhack"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Möhre"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "passierte Tomaten"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Brühe"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Schmand"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Den Strunk herausschneiden, den Kohl in kochendem Wasser blanchieren und die weichen Blätter nach und nach ablösen; Mittelrippen flach schneiden.",
+    "Reis oder Buchweizen halb gar kochen.",
+    "Zwiebeln und geriebene Möhre im Öl weich dünsten; die Hälfte mit Hackfleisch, Getreide, Salz und Pfeffer verkneten.",
+    "Je einen Esslöffel Füllung auf ein Blatt geben, Seiten einschlagen und fest rollen.",
+    "Die Rollen dicht in einen Topf schichten, die restlichen Zwiebeln, Tomaten und Brühe darübergeben und zugedeckt 1 Stunde leise schmoren.",
+    "Den Schmand einrühren, 10 Minuten weiterköcheln und servieren."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Cabbage roll",
+     "url": "https://en.wikipedia.org/wiki/Cabbage_roll"
+    },
+    {
+     "titel": "Wikipedia (en): Ukrainian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Kohlrouladen sind verbreitet, der ukrainische Name aber kaum außerhalb Osteuropas bekannt."
+  },
+  {
+   "name": "Knoblauch-Brötchen zum Borschtsch",
+   "original": "Pampushky z chasnykom (пампушки з часником)",
+   "kurz": "Weiche, kleine Hefebrötchen, noch warm mit Knoblauch-Dill-Öl übergossen – die klassische Begleitung zum Borschtsch.",
+   "herkunft": "Pampushky sind kleine Hefebrötchen, die in der Ukraine traditionell zum Borschtsch gegessen werden. Sie werden dicht nebeneinander gebacken, sodass sie zusammenwachsen, und gleich nach dem Backen mit einer Mischung aus Knoblauch, Öl, Salz und Dill bestrichen. Es gibt sie auch süß, dann ausgebacken und mit Mohn oder Marmelade.",
+   "urrezept": "Ein weicher Hefeteig wird zu kleinen Kugeln geformt, eng nebeneinander gebacken und heiß mit zerdrücktem Knoblauch in Sonnenblumenöl bestrichen.",
+   "heute": "In Restaurants in Kyjiw und überall dort, wo Borschtsch serviert wird; oft auch mit Speck (salo) dazu.",
+   "echt_tipps": [
+    "Kugeln dicht nebeneinander in die Form setzen, damit sie weich bleiben",
+    "Unraffiniertes Sonnenblumenöl gibt den typischen Geschmack",
+    "Knoblauch mit Salz zu Paste zerdrücken",
+    "Noch warm bestreichen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "frische Hefe"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "lauwarmes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Sonnenblumenöl (Teig)"
+    },
+    {
+     "menge": 6,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Sonnenblumenöl (zum Bestreichen)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Dill"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei (zum Bestreichen)"
+    }
+   ],
+   "portionen": 16,
+   "schritte": [
+    "Hefe mit Zucker im Wasser auflösen, mit Mehl, Salz und Öl zu einem weichen Teig kneten und 1 Stunde gehen lassen.",
+    "Den Teig in 16 Kugeln teilen und dicht nebeneinander in eine gefettete Form setzen.",
+    "30 Minuten gehen lassen und mit verquirltem Ei bestreichen.",
+    "Bei 190 °C etwa 20–25 Minuten goldbraun backen.",
+    "Knoblauch mit einer Prise Salz zerdrücken und mit Öl und fein gehacktem Dill verrühren.",
+    "Die heißen Brötchen sofort damit bestreichen und warm zum Borschtsch servieren."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Pampushka",
+     "url": "https://en.wikipedia.org/wiki/Pampushka"
+    },
+    {
+     "titel": "Wikipedia (en): Ukrainian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb der Ukraine kaum bekannt."
+  },
+  {
+   "name": "Kiewer Kotelett (Chicken Kyiv)",
+   "original": "Kotleta po-kyjiwsky (котлета по-київськи)",
+   "kurz": "Panierte, gerollte Hähnchenbrust mit einem Kern aus Kräuterbutter, die beim Anschneiden herausläuft. International als ‚Chicken Kiev‘ bzw. heute ‚Chicken Kyiv‘ bekannt.",
+   "herkunft": "Die Herkunft ist umstritten. Gefüllte Geflügelkoteletts kamen im 19. Jahrhundert aus der französischen Küche (côtelette de volaille) in die russische Oberschicht. Eine Überlieferung in Kyjiw schreibt die Erfindung dem Restaurant des Hotels Continental im frühen 20. Jahrhundert zu; einer der frühesten Belege für ‚Kiewer Koteletts‘ stammt dagegen aus einer Moskauer Rezeptsammlung von 1915. Nach dem Zweiten Weltkrieg wurde das Gericht in den USA und Großbritannien sehr bekannt; 2022 stellten mehrere britische Supermärkte auf die Schreibweise ‚Chicken Kyiv‘ um.",
+   "urrezept": "Eine flach geklopfte Hähnchenbrust wird um ein Stück kalte Butter, oft mit Kräutern, gerollt, in Mehl, Ei und Semmelbröseln paniert und in heißem Fett ausgebacken.",
+   "heute": "In der Ukraine oft mit dem Flügelknochen als ‚Griff‘ serviert, dazu Kartoffelpüree oder Pommes; weltweit als Tiefkühlprodukt verbreitet.",
+   "echt_tipps": [
+    "Die Butter mit Kräutern zu einer Rolle formen und gut einfrieren",
+    "Die Brust dünn klopfen und die Butter rundum fest einschließen",
+    "Doppelt panieren, damit nichts ausläuft",
+    "Erst ausbacken, dann im Ofen fertig garen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Hotel Continental, Kyjiw",
+     "was": "Laut Kyjiwer Überlieferung Geburtsort des Gerichts (nicht belegt)."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Hähnchenbrustfilets"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "weiche Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Dill oder Petersilie"
+    },
+    {
+     "menge": 1,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Semmelbrösel"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Öl zum Ausbacken"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Butter mit gehackten Kräutern, Knoblauch und einer Prise Salz verkneten, zu einer Rolle formen, in vier Stücke teilen und 30 Minuten einfrieren.",
+    "Die Hähnchenbrüste zwischen Folie auf 5 mm klopfen, salzen und pfeffern.",
+    "Je ein Stück gefrorene Butter auf das Fleisch legen, die Seiten einschlagen und fest aufrollen.",
+    "In Mehl, Ei und Semmelbröseln wenden, noch einmal durch Ei und Brösel ziehen und 15 Minuten kühlen.",
+    "In 170 °C heißem Öl 5–6 Minuten goldbraun ausbacken.",
+    "Im Ofen bei 180 °C weitere 10 Minuten garen und sofort servieren."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Chicken Kiev",
+     "url": "https://en.wikipedia.org/wiki/Chicken_Kiev"
+    },
+    {
+     "titel": "NPR: Classic Comfort Dish Chicken Kiev Got Its Start In France",
+     "url": "https://www.npr.org/sections/thesalt/2013/01/29/170595236/classic-comfort-dish-chicken-kiev-got-its-start-in-france"
+    }
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Als ‚Chicken Kiev/Kyiv‘ in Supermärkten und Restaurants in Europa, Nordamerika und Australien verbreitet."
+  }
+ ]
+}

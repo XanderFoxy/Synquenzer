@@ -10,3 +10,9 @@ Nächster Schritt: Quellen per WebFetch (Mutopia .ly, hymnary) testen
 - Erreichbar: de/en.wikipedia (Rate-Limit, langsam!), raw.githubusercontent.com (Mutopia-Quelltexte: .../MutopiaProject/master/ftp/<Pfad>), WebSearch. NICHT: Commons/upload, IMSLP, CPDL, mutopiaproject.org, gutenberg, archive.org, fr/nl/... wikipedia.
 - Geholt: roh/mutopia/antioch.ly (cyberhymnal, Dunlop), mendelssohn.ly (Pfad Mendelssohn-BartholdyF/mendelssohn/)
 - Fakt Jingle Bells (en-wiki): Original 1857 As-Dur, Refrain-Akkorde As–Es/G–Fm–C–Des–As/Es–Es7–As; Strophe fast gleich wie heute; Text-Unterschiede: hills/fields, Oh what sport/What fun it is, joy/fun.
+## Stand 3 (Quellen je Lied)
+- Tochter Zion: original = Erstdruck Ranke/Reichardt G-Dur 4/4 SATB (de-wiki <score>, Quelle Reichardt "Christliche liebliche Lieder" Nr.12, Cranz Hamburg); Handel-Bezug laut de-wiki: ATB = Händel T.57-72 (außer T.13-14), Sopran T.5-8 aus Varianten T.29-30/55-56. Standard = F-Dur 2/2 SATB (en-wiki <score>).
+- Joy: original = Mason 1839 Modern Psalmist No.144 SATB (en-wiki). Mutopia antioch.ly (cyberhymnal, Tippfehler moeglich).
+- Hark: SATB en-wiki (IMSLP PMLP576994) == Mutopia mendelssohn.ly (cyberhymnal) -> Cummings-Harmonisierung (en-wiki: Cummings' original harmonisation bis heute fuer Str.1-2)
+- Parser einlesen.js: ignoriert Wiederholungen + Liedtext -> Wiederholungen ausschreiben.
+- Offen: Jingle 1857 Refrain-Noten, O Holy Night Original-Tonart, Deck/WeWish/FirstNoel Originalnoten (keine Notenquelle erreichbar)
