@@ -26,3 +26,9 @@ Ziel: arbeit/gral/daten/musik-hardware.json (mind. 8 Kategorien)
 - Speaker: rtings top portable JBL Boombox 4 (Sep 2026); Flip 7 bester Allrounder (TechRadar); Bose Flex 2 schwimmt; Motion 300 günstig, Höhen dumpf (rtings)
 - Mikro: SM7dB = SM7B + eingebauter Vorverstärker +18/+28 dB, ~499 $; SM7B braucht ~60 dB Gain; NT1 4,5 dBA Eigenrauschen; AT2020 Budget
 - test.de: Lautsprecher 166 geprüft (Ton 70%), keine Testsieger-Namen sichtbar
+- Synth: Hydrasynth Explorer ~533 € (8 St., Poly-AT, 37 Tasten), MiniFreak ~509–599 € (6 St.), Minilogue XD ~555 € (4 St. analog), Take 5 ~1499 €
+- M8 Model:02 (3,5" Display, Mikro); Tracker+ ; Polyend Play+ 799 $ (4 Engines ACD/FAT/VAP/WTFM)
+- MIDI: MPK Mini IV 99 $; Launchkey Mini 37 MK4 149,99 $ (16 Pads poly AT); KeyStep 37
+- Monitore: Kali LP-UNF £299/€349 (4,5", 39 Hz -10 dB), Edifier MR4 ~110–130
+- Kopfh.: HD 490 Pro (rtings: studiotauglicher als HD 600), DT 900 Pro X 343 g
+- NÄCHSTER SCHRITT: Wikimedia-Bilder prüfen (optional), dann JSON schreiben
