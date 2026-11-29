@@ -130,15 +130,19 @@ function teilPerson(c, p) {
   const I = personen(c); if (!I) throw klassenFehlen();
   if (!I.anzahl) return { maske: leer(c.b, c.h), info: { leer: true, text: 'Keine Person erkannt – für andere Motive „Antippen“ nutzen.' } };
   const nr = p.punkt ? waehlePerson(c, p.punkt) : 0, w = personWeich(c, nr);
-  const m = verfeinereKante(zuU8(w, c.b, c.h), c.fuehrung, { haar: true });
+  const m = kanteZweifach(zuU8(w, c.b, c.h), c.fuehrung);
   return { maske: m, info: { personen: I.anzahl, nr, text: I.anzahl > 1 && !nr ? `${I.anzahl} Personen erkannt – auf eine tippen, um nur sie zu wählen.` : '' } };
 }
 /** Hintergrund = alles außer den Personen. */
 function teilHintergrund(c) {
   const I = personen(c); if (!I) throw klassenFehlen();
   const w = personWeich(c, 0); for (let i = 0; i < w.length; i++) w[i] = 1 - w[i];
-  return { maske: verfeinereKante(zuU8(w, c.b, c.h), c.fuehrung, { haar: true }), info: { personen: I.anzahl } };
+  return { maske: kanteZweifach(zuU8(w, c.b, c.h), c.fuehrung), info: { personen: I.anzahl } };
 }
+/** 0.9.1: Personenkante zweimal am Bild ausrichten. Die Modell-Karte (256 px) ist sehr weich; nach einem Durchgang blieb ein Übergang von
+ *  ±7 px (Führungsbild) – beim kräftigen Abdunkeln des Hintergrunds ein heller Saum um die Person. Der zweite Durchgang (kleinerer Radius)
+ *  zieht die Kante an harte Bildkanten heran; weiche Haare bleiben weich, weil der Filter dort der Bildstruktur folgt. */
+function kanteZweifach(m, fuehrung) { return verfeinereKante(verfeinereKante(m, fuehrung, { haar: true }), fuehrung, { haar: true, radius: 0.003, band: 0.008 }); }
 
 // Gesichtspunkte (Face-Mesh-Nummern): Augen, Brauen, Lippen – gehören nicht zur Haut
 const AUGE_R = [33, 7, 163, 144, 145, 153, 154, 155, 133, 173, 157, 158, 159, 160, 161, 246], AUGE_L = [263, 249, 390, 373, 374, 380, 381, 382, 362, 398, 384, 385, 386, 387, 388, 466];

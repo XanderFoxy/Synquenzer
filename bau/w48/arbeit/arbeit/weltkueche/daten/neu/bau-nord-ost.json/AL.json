@@ -1,0 +1,178 @@
+{
+ "land": "Albanien",
+ "iso2": "AL",
+ "referenz": {
+  "name_des_gerichts": "Tavë kosi (Lamm mit Joghurt überbacken)",
+  "schon_vorhanden": true,
+  "warum": "Tavë kosi aus Elbasan gilt allgemein als Nationalgericht Albaniens und steht an erster Stelle der Wikipedia-Liste; daneben wird die Schichtpfannkuchen-Torte Flija genannt, die hier ergänzt ist.",
+  "quelle": "https://en.wikipedia.org/wiki/Tavë_kosi ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Tavë kosi (Lamm mit Joghurt überbacken)",
+   "feld": "dublette",
+   "alt": "‚Tavë kosi (Lamm mit Joghurt überbacken)‘ (europa_nord_ost.json) und ‚Lamm mit Joghurtkruste‘ (europa_west_sued.json)",
+   "neu": "Nur einen Eintrag behalten (Texte zusammenführen)",
+   "grund": "Doppelter Eintrag desselben Gerichts im selben Land.",
+   "quelle": "Datenabgleich europa_nord_ost.json / europa_west_sued.json"
+  }
+ ],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Albanischer Byrek",
+   "original": "Byrek",
+   "kurz": "Dünne Teigblätter mit Füllung aus Spinat und Schafskäse, Fleisch oder Kürbis, im runden Blech knusprig gebacken – in Albanien zu jeder Tageszeit.",
+   "herkunft": "Gefüllte Teigblätter verbreiteten sich mit der osmanischen Küche, und der albanische Byrek ist bis heute eines der häufigsten Alltagsessen des Landes, verkauft in unzähligen kleinen Byrektore. In Albanien werden zwei Formen unterschieden: der ‚byrek‘ aus vielen dünnen Teigblättern und der ‚lakror‘ des Südens, ein Fladen aus wenigen dickeren Blättern, der traditionell unter einer Glutglocke gebacken wird.",
+   "urrezept": "Ein Teig aus Mehl, Wasser und Salz wird in viele dünne Blätter ausgerollt, die mit Öl oder Butter bestrichen und mit einer Füllung aus Spinat oder Wildkräutern und Schafskäse, aus Fleisch und Zwiebeln oder aus Kürbis geschichtet werden.",
+   "heute": "Zum Frühstück mit Joghurt oder dhallë (Ayran); besonders beliebt sind byrek me spinaq (Spinat) und byrek me mish (Fleisch).",
+   "echt_tipps": [
+    "Fertige Filo- oder Yufka-Blätter sparen viel Zeit",
+    "Jede Lage dünn mit Öl oder Butter bestreichen",
+    "Spinat gut ausdrücken, sonst wird der Boden matschig",
+    "Vor dem Backen in Stücke schneiden"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Filo- oder Yufkablätter"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Blattspinat"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Schafskäse (Feta)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Joghurt"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Frühlingszwiebeln"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ofen auf 190 °C vorheizen und ein rundes Blech von etwa 30 cm fetten.",
+    "Spinat waschen, kurz zusammenfallen lassen, gut ausdrücken und hacken; mit zerbröseltem Käse, Joghurt, Eiern und gehackten Frühlingszwiebeln mischen und leicht salzen.",
+    "Öl und Butter zusammen schmelzen.",
+    "Die Hälfte der Teigblätter einzeln ins Blech legen und jedes Blatt mit Fett bestreichen.",
+    "Die Füllung verteilen und mit den übrigen Blättern bedecken, jedes wieder bestreichen; überhängende Ränder einschlagen.",
+    "In Stücke schneiden und 40–45 Minuten goldbraun backen."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Börek",
+     "url": "https://en.wikipedia.org/wiki/Börek"
+    },
+    {
+     "titel": "Wikipedia (en): Albanian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Albanian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Als Börek-Familie in Südosteuropa und Nahost verbreitet, die albanische Form ist aber kaum international bekannt."
+  },
+  {
+   "name": "Schichtfladen unter der Glocke",
+   "original": "Flija (fli)",
+   "kurz": "Dünne Teigstreifen aus einem Pfannkuchenteig, Schicht für Schicht unter einer glühenden Glocke gebacken und mit Sahne und Butter bestrichen, bis ein hoher, saftiger Fladen entsteht.",
+   "herkunft": "Flija stammt aus dem Norden Albaniens und dem Kosovo und ist ein Gericht für Feste und lange gemeinsame Nachmittage: Das Backen dauert mehrere Stunden, weil jede Schicht einzeln unter der Glocke (saç) mit Glut von oben gegart wird. Die Wikipedia-Liste nennt Flija neben Tavë kosi als albanisches Nationalgericht. In Kosovo gilt sie ebenfalls als typisches Nationalgericht.",
+   "urrezept": "Ein flüssiger Teig aus Mehl, Wasser und Salz wird in Strahlen wie Speichen in eine runde Form gegossen, unter der heißen Glocke gebacken, mit einer Mischung aus Sahne und Butter bestrichen; die Lücken werden in der nächsten Schicht gefüllt, bis 15–20 Schichten entstanden sind.",
+   "heute": "Zuhause bäckt man sie im Ofen unter dem Grill. Gegessen wird sie mit Joghurt, Honig, Käse oder eingelegtem Gemüse.",
+   "echt_tipps": [
+    "Den Teig dünnflüssig wie Pfannkuchenteig anrühren",
+    "Die Streifen versetzt gießen, sodass jede Schicht die Lücken der vorigen füllt",
+    "Jede Schicht mit Sahne-Butter bestreichen",
+    "Zuhause: Ofengrill auf höchster Stufe, Form nah an den Grill"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 700,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Sahne oder Schmand"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "zerlassene Butter"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Joghurt (zum Servieren)"
+    }
+   ],
+   "portionen": 8,
+   "schritte": [
+    "Mehl, Wasser und Salz zu einem glatten, dünnflüssigen Teig verrühren und 15 Minuten ruhen lassen.",
+    "Sahne und Butter verrühren. Eine runde Form (ca. 28 cm) mit Butter fetten und den Ofengrill auf höchste Stufe stellen.",
+    "Mit einem Löffel Teigstreifen vom Rand zur Mitte wie Speichen in die Form gießen, mit Lücken dazwischen.",
+    "Unter dem Grill 3–5 Minuten backen, bis die Oberfläche fleckig gebräunt ist, und mit der Sahne-Butter bestreichen.",
+    "Die nächste Schicht in die Lücken der vorigen gießen, backen und bestreichen; so weitermachen, bis der Teig verbraucht ist (15–20 Schichten).",
+    "Zum Schluss 10 Minuten ruhen lassen, in Stücke schneiden und mit Joghurt servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Flia",
+     "url": "https://en.wikipedia.org/wiki/Flia"
+    },
+    {
+     "titel": "Wikipedia (en): National dish",
+     "url": "https://en.wikipedia.org/wiki/National_dish"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Albaniens und des Kosovo kaum bekannt."
+  }
+ ]
+}
