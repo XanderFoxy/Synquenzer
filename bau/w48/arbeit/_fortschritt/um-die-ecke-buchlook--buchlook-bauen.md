@@ -13,4 +13,6 @@
 - [x] Tests angepasst: pruefen/test-c.cjs (ude-4, +Taschenmesser, +Kombinator, +Schrittbilder; Bilder d-*.png), test-extra.cjs (+760x1000, +Warnschild, +Schrittbilder). test-c: ALLES OK (3 Formate)
 - [x] Feinschliff 1: lange Titel (Kopfbild ragte raus), Querleiste 76px, Bildfolge align-content, Stempel nowrap
 - [x] Neu: pruefen/test-alle-karten.cjs (alle 410 Karten, 428 + 926): ALLES OK; test-extra.cjs ALLES OK
-- [ ] Restliche Prüfbilder ansehen, Schlussbericht
+- [x] Feinschliff 2: Grundton --c Tinte/Gelb (Kombinator-Chips), doppelte Überschrift auf Werkzeugseite weg, Quer-Scrollabstand
+- [x] Endlauf: test-c ALLES OK (3 Formate), test-extra ALLES OK, test-alle-karten ALLES OK (410×2); Daten unverändert; VEROEFFENTLICHEN.txt + schritt.js
+- [x] FERTIG – Bericht an Hauptsitzung (nichts veröffentlicht, kein git)

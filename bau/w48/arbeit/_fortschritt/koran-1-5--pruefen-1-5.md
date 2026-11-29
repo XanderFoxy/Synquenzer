@@ -31,3 +31,4 @@ Arbeitsordner Prüfung: scratchpad/koran15/pruef/
 - [x] Ladezeit final: Startdaten 280 KB roh / 80 KB gz (+ index.html 4,7/1,8 KB), Start sichtbar 143–183 ms lokal
 - Offener Punkt (nicht geändert): Etikett „These Xander“ 348× in daten + 9× app.js sichtbar – Grundregel „kein Xander in der Oberfläche“ vs. bewusst beibehaltenes Etikett -> Entscheidung Xander
 - Nächster Schritt: Bericht
+## FERTIG (Bericht abgegeben)
