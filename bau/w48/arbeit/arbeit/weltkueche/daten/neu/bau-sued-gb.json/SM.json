@@ -1,0 +1,116 @@
+{
+ "land": "San Marino",
+ "iso2": "SM",
+ "referenz": {
+  "name_des_gerichts": "Drei-Berge-Torte (Torta Tre Monti)",
+  "schon_vorhanden": true,
+  "warum": "San Marino hat kein amtliches Nationalgericht; seine Küche ähnelt stark der Küche der Nachbarregionen Emilia-Romagna und Marken. Die Torta Tre Monti, benannt nach den drei Türmen des Monte Titano aus dem Staatswappen, ist das bekannteste Erzeugnis des Landes und wird in Listen von Nationalgerichten als einziges für San Marino genannt. Als herzhaftes Gericht gelten die Nidi di rondine als typisch.",
+  "quelle": "https://en.wikipedia.org/wiki/Torta_Tre_Monti ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Drei-Berge-Torte",
+   "feld": "herkunft",
+   "alt": "Kommerziell hergestellt wird sie seit 1942 von der Konditorei La Serenissima in San Marino.",
+   "neu": "Kommerziell hergestellt wird sie seit 1942 von der Konditorei La Serenissima in San Marino (Angabe nach der englischen Wikipedia; weitere unabhängige Belege fehlen).",
+   "grund": "Nur zur Vorsicht markieren: Die Jahreszahl 1942 und der Hersteller stehen im Wikipedia-Artikel zur Torte, nicht aber im Übersichtsartikel zur Küche San Marinos; ein zweiter Beleg wurde nicht gefunden. Nicht falsch, aber nur einfach belegt.",
+   "quelle": "https://en.wikipedia.org/wiki/Torta_Tre_Monti ; https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Schwalbennester",
+   "original": "Nidi di rondine",
+   "kurz": "Frische Nudelplatten, mit Schinken, Käse und Ragù gerollt, in Scheiben geschnitten und mit Tomatensoße und Béchamel überbacken – nebeneinander in der Form sehen sie aus wie Schwalbennester.",
+   "herkunft": "Die Nidi di rondine gelten als typisches Festtagsgericht San Marinos und der angrenzenden Romagna und Marken. Der Name kommt vom Aussehen: Die aufgerollten, in Scheiben geschnittenen Nudelplatten stehen spiralförmig nebeneinander in der Form wie kleine Nester. Gefüllt werden sie mit Schinken, Rindfleisch-Ragù oder Tomatensoße und viel Parmesan. Wer das Gericht erfunden hat und seit wann es so heißt, ist nicht dokumentiert.",
+   "urrezept": "Dünne Platten aus frischem Eiernudelteig werden mit Schinken, Käse und etwas Ragù oder Béchamel belegt, aufgerollt, in dicke Scheiben geschnitten, aufrecht in eine Form mit Tomatensoße gestellt, mit Béchamel und Parmesan bedeckt und gebacken.",
+   "heute": "Ein Sonntags- und Festtagsessen; in Restaurants in San Marino und der Umgebung von Rimini.",
+   "echt_tipps": [
+    "Frische, dünne Eiernudelplatten verwenden",
+    "Fest aufrollen, damit die Spirale beim Schneiden hält",
+    "Scheiben aufrecht und dicht nebeneinander in die Form stellen",
+    "Mit viel geriebenem Parmesan goldbraun überbacken"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 6, "einheit": "Stk", "zutat": "frische Lasagneplatten (Eiernudelteig, ca. 400 g)"},
+    {"menge": 200, "einheit": "g", "zutat": "gekochter oder geräucherter Schinken in dünnen Scheiben"},
+    {"menge": 150, "einheit": "g", "zutat": "Fontina oder junger Käse in dünnen Scheiben"},
+    {"menge": 300, "einheit": "g", "zutat": "Rinderhack (für das Ragù)"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, fein gehackt"},
+    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 500, "einheit": "g", "zutat": "Tomatenpassata"},
+    {"menge": 40, "einheit": "g", "zutat": "Butter (Béchamel)"},
+    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl (Béchamel)"},
+    {"menge": 500, "einheit": "ml", "zutat": "Vollmilch (Béchamel)"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 80, "einheit": "g", "zutat": "Parmigiano Reggiano, gerieben"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Zwiebel im Olivenöl andünsten, Hack krümelig braten, Passata und ½ TL Salz zugeben und 30 Minuten zu einem Ragù einkochen.",
+    "Für die Béchamel Butter schmelzen, Mehl einrühren, Milch nach und nach zugeben und unter Rühren 8 Minuten köcheln. Mit Muskat und Salz würzen.",
+    "Backofen auf 190 °C vorheizen. Den Boden einer Auflaufform mit einem Drittel des Ragùs bedecken.",
+    "Jede Nudelplatte dünn mit Béchamel bestreichen, mit Schinken und Käse belegen und etwas Ragù darauf verteilen. Von der langen Seite fest aufrollen.",
+    "Die Rollen in 4–5 cm dicke Scheiben schneiden und aufrecht, mit der Spirale nach oben, dicht nebeneinander in die Form stellen.",
+    "Restliches Ragù und die Béchamel darübergeben, mit Parmesan bestreuen.",
+    "30–35 Minuten backen, bis die Oberfläche goldbraun und die Ränder knusprig sind. 10 Minuten ruhen lassen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Sammarinese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"},
+    {"titel": "What's eaten where: San Marino – Cyprus Mail", "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein regionales Festtagsgericht, außerhalb San Marinos und der Romagna kaum bekannt."
+  },
+  {
+   "name": "Bohnensuppe mit Schwarte",
+   "original": "Fagioli con le cotiche",
+   "kurz": "Borlotti-Bohnen, lange mit Schweineschwarte, Tomate, Sellerie, Zwiebel und Knoblauch gekocht – die kräftige Weihnachtssuppe San Marinos.",
+   "herkunft": "Die Bohnensuppe mit Schweineschwarte (cotiche) gehört in San Marino traditionell zur Weihnachtszeit. Sie ist ein Gericht der bäuerlichen Küche, in der vom Schwein nach dem Schlachten im Winter alles verwertet wurde; ähnliche Suppen gibt es in der ganzen Romagna und in Mittelitalien. Eine genaue Herkunft oder ein ältestes Rezept ist nicht dokumentiert.",
+   "urrezept": "Eingeweichte Borlotti-Bohnen werden mit vorgekochter, in Streifen geschnittener Schweineschwarte, einem Soffritto aus Zwiebel, Sellerie und Knoblauch und Tomate langsam gekocht, bis Bohnen und Schwarte weich sind und die Suppe sämig wird.",
+   "heute": "Ein Wintergericht, oft mit geröstetem Brot oder Piadina; man isst es heiß, gern am nächsten Tag aufgewärmt.",
+   "echt_tipps": [
+    "Schwarte vorher abbrühen und gründlich säubern",
+    "Borlotti-Bohnen über Nacht einweichen",
+    "Langsam köcheln, bis die Suppe sämig ist",
+    "Zum Schluss mit gutem Olivenöl beträufeln"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 400, "einheit": "g", "zutat": "getrocknete Borlotti-Bohnen, über Nacht eingeweicht"},
+    {"menge": 300, "einheit": "g", "zutat": "Schweineschwarte (beim Metzger vorbestellen)"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, fein gehackt"},
+    {"menge": 1, "einheit": "Stange", "zutat": "Staudensellerie, fein gehackt"},
+    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch, gehackt"},
+    {"menge": 3, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 300, "einheit": "g", "zutat": "Tomatenpassata"},
+    {"menge": 1, "einheit": "Zweig", "zutat": "Rosmarin"},
+    {"menge": 2, "einheit": "l", "zutat": "Wasser"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Pfeffer"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Die Schwarte über einer Flamme oder mit einem Messer von Borsten säubern, in kochendem Wasser 10 Minuten abbrühen, abgießen und wiederholen. Abgekühlt in fingerbreite Streifen schneiden.",
+    "Eingeweichte Bohnen mit 2 l frischem Wasser, der Schwarte und dem Rosmarin aufsetzen und 1 Stunde leise köcheln.",
+    "Inzwischen Zwiebel, Sellerie und Knoblauch im Olivenöl 8 Minuten weich dünsten, Passata zugeben und 10 Minuten einkochen.",
+    "Die Tomatenmischung zu den Bohnen geben und weitere 45–60 Minuten köcheln, bis Bohnen und Schwarte ganz weich sind.",
+    "Mit Salz und Pfeffer abschmecken, einen Teil der Bohnen mit dem Löffel am Topfrand zerdrücken, damit die Suppe sämig wird.",
+    "Rosmarinzweig entfernen und heiß mit geröstetem Brot servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Sammarinese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"},
+    {"titel": "What's eaten where: San Marino – Cyprus Mail", "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein bäuerliches Wintergericht der Region, außerhalb kaum bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}

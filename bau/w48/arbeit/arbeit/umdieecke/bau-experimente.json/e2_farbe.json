@@ -1,0 +1,161 @@
+{
+ "unterthema": {
+  "id": "farbe",
+  "titel": "Farben und Geheimschrift",
+  "beschreibung": "Gemüse als Messgerät, Saft als Geheimtinte, Papier als Pumpe."
+ },
+ "kniffe": [
+  {
+   "id": "ex06",
+   "unterthema": "farbe",
+   "titel": "Rotkohl zeigt sauer und basisch",
+   "ziel": "Herausfinden, was im Haushalt sauer, neutral oder basisch ist – mit Farben von Pink über Lila bis Blau und Grün.",
+   "ueblicher_weg": "pH-Teststreifen oder ein Indikator aus dem Chemiekasten kaufen.",
+   "kniff": "Ein paar Rotkohlblätter mit heißem Wasser ausziehen: Der violette Sud ist ein echter Säure-Base-Anzeiger, wie ihn Chemiker benutzen.",
+   "schritte": [
+    "Drei, vier Rotkohlblätter klein schneiden, mit heißem Wasser übergießen oder kurz aufkochen und zehn Minuten ziehen lassen.",
+    "Den Sud durch ein Sieb abgießen und abkühlen lassen; er ist violett.",
+    "In mehrere Gläser je einen Fingerbreit Sud geben.",
+    "Nacheinander Zitronensaft, Essig, Leitungswasser, Natron-Wasser und Seifen- oder Waschpulver-Wasser dazugeben und die Farben vergleichen.",
+    "Tipp: Kaffeefilter im Sud tränken, trocknen und in Streifen schneiden – das sind eigene Teststreifen."
+   ],
+   "warum": "Rotkohl steckt voller Anthocyane, Pflanzenfarbstoffe, deren Moleküle je nach Säuregrad ihre Bauform und damit ihre Farbe ändern: in Säure rot bis pink, neutral violett, in Lauge blau bis grün. Genau so arbeiten Indikatoren im Labor. Das erklärt auch, warum derselbe Kohl je nach Zubereitung röter oder blauer aussieht – im Norden heißt er Rotkohl, im Süden Blaukraut.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Ein Rotkohlkopf kostet um 1–2 € (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt); für den Versuch reichen wenige Blätter, der Rest wird Essen. pH-Teststreifen haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Rotkohl (frisch)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Rotkohl+frisch"
+    }
+   ],
+   "grenzen": "Der Sud zeigt nur grob sauer, neutral oder basisch, keinen genauen pH-Wert. Er hält gekühlt nur wenige Tage. Für Aquarium, Pool oder Gartenboden lieber echte Teststreifen nehmen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Nur milde Haushaltsstoffe testen – keine Abfluss- oder WC-Reiniger, die sind ätzend.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Universität Bremen, Chemiedidaktik: Rotkohl-Indikator (PDF)",
+     "url": "https://projekte.chemiedidaktik.uni-bremen.de/salis_zusatz/salis_pdf/rotkohlindikator_79.pdf"
+    },
+    {
+     "titel": "Universität Bayreuth, Didaktik der Chemie: Indikator Rotkohl (PDF)",
+     "url": "https://daten.didaktikchemie.uni-bayreuth.de/umethoden/methodenbausteine/32_Indikator_Rotkohl/mb32_rotkohl.pdf"
+    },
+    {
+     "titel": "Universität Wien, Chemiedidaktik: Experiment des Monats Nov. 2022 (PDF)",
+     "url": "https://chemiedidaktik.univie.ac.at/fileadmin/user_upload/i_chemiedidaktik/Experiment-des-Monats/Experiment_des_Monats__Nov22.pdf"
+    },
+    {
+     "titel": "Wikipedia (de): Anthocyane",
+     "url": "https://de.wikipedia.org/wiki/Anthocyane"
+    },
+    {
+     "titel": "Wikipedia (de): Rotkohl",
+     "url": "https://de.wikipedia.org/wiki/Rotkohl"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": false
+  },
+  {
+   "id": "ex07",
+   "unterthema": "farbe",
+   "titel": "Geheimtinte aus Zitronensaft",
+   "ziel": "Eine Botschaft schreiben, die erst sichtbar wird, wenn man das Papier erwärmt.",
+   "ueblicher_weg": "Einen Geheimstift mit UV-Lämpchen kaufen.",
+   "kniff": "Mit Zitronensaft und Wattestäbchen schreiben, trocknen lassen, dann mit einem Föhn auf heißer Stufe oder einem Bügeleisen ohne Dampf erwärmen: Die Schrift wird braun.",
+   "schritte": [
+    "Etwas Zitronensaft in ein Schälchen pressen.",
+    "Mit einem Wattestäbchen oder Pinsel auf weißes Papier schreiben oder malen.",
+    "Vollständig trocknen lassen – jetzt ist nichts mehr zu sehen.",
+    "Zum Lesen das Papier mit dem Föhn auf heißer Stufe anblasen oder ein Erwachsener bügelt es ohne Dampf: Die Schrift erscheint hellbraun."
+   ],
+   "warum": "Säure und Zucker aus dem Saft bleiben in den Papierfasern zurück. Beim Erwärmen bräunen diese Stellen bei geringerer Hitze als das übrige Papier – sie karamellisieren und verkohlen leicht. Das saubere Papier daneben bleibt hell. Geheimtinten, die durch Wärme sichtbar werden, kannte man schon in der Antike; Milch oder Zwiebelsaft funktionieren ähnlich.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Eine Zitrone reicht für viele Briefe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Geheimstifte mit UV-Lampe haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Die Botschaft bleibt nach dem Erwärmen sichtbar, ein Zettel ist also nur einmal geheim. Beim UV-Stift ist das anders: Die Schrift leuchtet nur unter der Lampe und bleibt sonst unsichtbar.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Papier nie über Kerze, Gasflamme oder Herdplatte halten – es fängt schnell Feuer. Bügeleisen bedient ein Erwachsener.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Geheimtinte",
+     "url": "https://de.wikipedia.org/wiki/Geheimtinte"
+    },
+    {
+     "titel": "Wikipedia (en): Invisible ink",
+     "url": "https://en.wikipedia.org/wiki/Invisible_ink"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Dass Wärme die Schrift sichtbar macht, ist belegt; die genaue Chemie des Bräunens ist vereinfacht beschrieben."
+  },
+  {
+   "id": "ex08",
+   "unterthema": "farbe",
+   "titel": "Wandernde Farben im Küchenpapier",
+   "ziel": "Wasser, das von allein bergauf klettert und in leeren Gläsern neue Mischfarben entstehen lässt.",
+   "ueblicher_weg": "Kapillarwirkung kennen die meisten nur aus dem Schulbuch oder aus einem Experimentierkasten.",
+   "kniff": "Sieben Gläser im Kreis, jedes zweite mit gefärbtem Wasser, dazwischen gefaltete Küchenpapierstreifen als Brücken. Nach ein paar Stunden sind die leeren Gläser orange, grün und lila gefüllt.",
+   "schritte": [
+    "Sieben Gläser in einen Kreis stellen.",
+    "Glas 1, 3, 5 und 7 zu drei Vierteln mit Wasser füllen und rot, gelb, blau und wieder rot färben; die anderen bleiben leer.",
+    "Küchenpapier längs zu Streifen falten und jeweils von einem vollen in ein leeres Nachbarglas hängen.",
+    "Warten und alle halbe Stunde nachschauen: Das Wasser wandert in die leeren Gläser, die Farben mischen sich."
+   ],
+   "warum": "Zwischen den Fasern des Papiers liegen winzige Spalten. Wasser haftet an den Fasern und zieht sich in diesen engen Räumen nach oben – das nennt man Kapillarwirkung. Auf dieselbe Weise steigt Wasser in Pflanzenstängeln und in einem Stück Würfelzucker. Es fließt so lange, bis in beiden Gläsern ungefähr gleich viel steht; dort treffen sich zwei Farben und mischen sich.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Küchenpapier und etwas Lebensmittelfarbe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Lebensmittelfarbe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Lebensmittelfarbe+fl%C3%BCssig"
+    }
+   ],
+   "grenzen": "Braucht Geduld: Erst nach Stunden sind die Gläser deutlich gefüllt, ganz gleich hoch erst über Nacht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Kapillarität",
+     "url": "https://de.wikipedia.org/wiki/Kapillarit%C3%A4t"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Das Prinzip ist belegt; Zeitangaben sind Richtwerte."
+  }
+ ]
+}
