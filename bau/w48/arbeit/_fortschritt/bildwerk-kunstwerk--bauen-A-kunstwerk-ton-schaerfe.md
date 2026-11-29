@@ -43,3 +43,8 @@ Nächster Schritt: Playwright-Oberflächentest (428x926, 926x428, 760x1000), dan
 - [x] UI-Test bw-test/kunst/kunst-ui-test.js: ALLES OK in 428x926/926x428/760x1000 (sichtbar 0,5–0,7 s, eingemessen ≈2,4 s Software-GL)
 - [x] sw.js SCHALE v11; node --check alle JS ok
 Nächster Schritt: alte Oberflächen-Probe (bw-test/oberflaeche-test.js) auf Rückschritte, README, Bericht
+- [x] Gamut: Bisektion zu dunklerem Grau-Anker (mix(L,0.5,0.6)), Kanal-Grenze 252/255 (gl.js + labor.js) → warme helle Flächen kippen nicht nach Weiß
+- [x] Rückschritt-Proben: bw-test/oberflaeche-test.js 72/72 OK; bw-test/labor-test.js 38 OK (ein Kriterium an 0.8 angepasst: Wärme ≥ Original−2
+      statt +2, weil Kanäle ≤252 bleiben); kunst-ui-test.js ALLES OK (3 Größen); kunst-abnahme.json final (0 neue Clip-Pixel)
+- [x] README Abschnitt 0.8; sw.js v11; VERSION 0.8.0; Prüfskripte kopiert nach scratchpad/arbeit/foto-pruefung-08/
+- FERTIG – nächster Schritt: Bericht an Hauptsitzung

@@ -3,14 +3,14 @@ Ziel: arbeit/musik/daten/weihnachten-extras.json
 Bausteine in scratchpad/arbeit/musik/weihnachten-extras-bau/ (gedichte.json, rezepte.json, advent.json) -> am Ende zusammenfuegen.
 
 ## Stand
-- [ ] Gedichte (mind. 15, gemeinfrei, Volltext mit Quelle)
+- [x] Gedichte: 18 fertig -> bau/gedichte.json (Skript gedichte_bau.py, Wikipedia-Texte in wp_texte.json)
 - [ ] Rezepte (mind. 20, eigene Worte)
 - [ ] Adventskalender (24)
 - [ ] Adventssonntage 2026 pruefen
 - [ ] Zusammenfuegen + python3 pruefen
 
 ## Naechster Schritt
-Gedichte recherchieren.
+Rezepte schreiben (rezepte_bau.py -> rezepte.json), eigene Worte.
 
 ## Notiz 1 (Netz)
 - Netz: nur de/en.wikipedia.org erreichbar (Wikisource, Gutenberg, zeno gesperrt). Hilfsskript bau/wp.py (Suche + Wikitext).

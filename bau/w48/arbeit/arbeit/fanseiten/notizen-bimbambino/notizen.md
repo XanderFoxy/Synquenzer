@@ -40,3 +40,12 @@
 - Bobobobs Apple TV DE-Seite listet Deutsch-Ton (Stand Suche 11/2026)
 - David der Kabauter bei Joyn verfügbar (Suche 11/2026)
 - Logo-Schrift: KEIN Beleg gefunden
+## Sendezeiten (yuma-city.de Saber-Rider-Fanseite, Rekonstruktion aus Programmzeitschriften)
+- So 09.07.1989: laut Programmzeitschriften BBB 14:00–14:55 (Saber-Rider-Start geplant, fiel aus); echter Start Do 20.07.1989
+- bis So 15.10.1989: BBB + separater 20:00-Uhr-"Cartoons"-Block
+- Reform 16.10.1989: BBB auf 16:30, dann auf 2 Std. bis 18:30 ausgedehnt; 20-Uhr-Cartoons aufgelöst; BBB täglich 7:00 wiederholt
+- Ende 1989: Saber Rider ca. 17:50–17:55; letzte Folge Erstlauf So 31.12.1989
+- URLs: https://www.yuma-city.de/saber-rider-and-the-star-sheriffs/deutsche-fassung/rekonstruktion-fernsehprogramm/ , https://www.yuma-city.de/2023/10/30/saber-rider-und-die-erstausstrahlung-in-deutschland/
+- cinesg.de/upfronts/tele5chronicle.htm: 11.01.1988 Tele 5 Start (löst musicbox ab); Jan 1988 erste BBB
+- wunschliste wannliefwas kabel-eins 1993: Captain Future 21.01.1993–30.09.1993
+- fernsehserien Kommentar: Kabelkanal 16.01.1993–23.12.1994, ab 24.12.1994 Kabel 1 (Umbenennung)
