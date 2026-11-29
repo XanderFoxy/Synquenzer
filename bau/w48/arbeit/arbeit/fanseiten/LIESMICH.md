@@ -44,3 +44,15 @@ Themen können eigene Symbole mitbringen (`"symbole": {name: SVG-Pfade}` in them
 - Blocktyp `streifen`: Blätterer für gemeinfreie Commons-Strips, `folge` = [[datum, 'J'|'G', 'a/ab', breite, höhe], …]; lädt immer nur ein Bild.
 - Bilder: `form` ('streifen' | 'panel' = nie beschneiden), `wort` ('Zeichnung' statt 'Foto'), `gross` (Antippen öffnet Original).
 - Adressen: `fs_hilfe.commons_bild` nimmt zuerst die Vorschau-Adresse, die die Wikipedia-API meldet (seit 2026 thumb.wikimedia.org), dann den klassischen upload-Pfad, dann das Original (≤1700 px). Liefert 5 Werte.
+
+## Kauf-Knopf „Im Store kaufen“ (seit 29.11.2026)
+`kern/kaufen.js` ist eigenständig (kein Bezug auf kern.js) und wird beim Bau vor kern.js in `app.js` gelegt – eine Datei, eine Anfrage.
+Beim Aufklappen eines Katalog-Eintrags mit `lk` ⊃ `k` sucht der Knopf den Titel über die öffentliche Such-Schnittstelle des Stores
+(`itunes.apple.com/search`, `country=de&media=music&entity=song|album&limit=10`, JSONP über `callback`, Zeitlimit 6 s), wählt die passende
+Fassung (Interpret + Titel normalisiert; Single oder das Album aus den Daten vor Sammlungen; Erscheinungsjahr bevorzugt; Karaoke/Live/Remix
+nach hinten) und setzt die Kaufseite mit `app=itunes` (öffnet auf dem iPhone die Store-App statt der Musik-App). Ergebnis je Lied 30 Tage
+im Gerät (localStorage `fs-kauf1:*`, „nichts gefunden“ nur 1 Tag). Ohne Treffer oder offline: ehrlicher Hinweis + Suchlink.
+Andere Seiten (z. B. Hit-Archiv): `kaufen.js` einbinden, `FsKaufen.knopfHtml({t, i, s, al, j, album}, symbolSvg)` ausgeben,
+nach dem Einfügen `FsKaufen.vorbereiten(container)` und im Klick-Handler bei `data-act="kauf"` `FsKaufen.klick(a, event)` aufrufen.
+Test mit nachgebildeter Store-Antwort: `node pruefung/test-kauf.js http://127.0.0.1:8765/ <bildordner>`.
+`baue.py` → `KEINE_GESCHWISTER`: Seitenpaare, die sich bewusst nicht gegenseitig verlinken (Bohlen ↔ Alphaville).

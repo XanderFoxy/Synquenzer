@@ -19,3 +19,4 @@
 - [7] Bau ok (alle 6 Seiten), Fassungen: bohlen 1.0-3cb959c4, alphaville 1.0-6cf139e9. Naechster Schritt: Kauf-Test mit Mock + pruefe.js
 - [8] Kauf-Test /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/fanseiten/pruefung/test-kauf.js: KAUF-TEST OK (Single/Original-Album statt Sammlung, Cache, Album entity=album, Frueh-Tippen, kein Treffer, offline, quer). Fix: pruefe() gibt laufende Suche je Knopf zurueck. Fotos /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/fanseiten/prueffotos-kauf/. Naechster Schritt: pruefe.js alle Seiten.
 - [9] CSS-Fix Fallback-Farbe, pruefe.js akzeptiert 'Im Store'. Neu gebaut: bohlen 1.0-41fa25d5, alphaville 1.0-4a689e2c. Naechster Schritt: pruefe.js alle Seiten + Kauf-Test erneut.
+- [10] pruefe.js alle 6 Seiten x 3 Formate: ALLES OK (nur gesperrte Fremdadressen). Kauf-Test erneut OK. LIESMICH.md ergaenzt. Rest: Bericht.

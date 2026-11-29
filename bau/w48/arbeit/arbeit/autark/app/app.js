@@ -206,12 +206,14 @@ function fotoHtml(g) {
 
 function setupWarnungen(gs) {
   const w = [];
-  const hohl = gs.map((g) => ({ g, p: pol(g) })).filter((x) => x.p.hohl && x.g.spannung_v != null);
+  // Geräte, die über USB (5 V) laufen, brauchen kein Hohlstecker-Kabel – hier nicht mitzählen
+  const hohl = gs.map((g) => ({ g, p: pol(g) })).filter((x) => x.p.hohl && x.g.spannung_v != null && L.weg(x.g).weg !== 'usb5');
   const nachV = {};
   for (const x of hohl) { (nachV[x.g.spannung_v] ||= []).push(x); }
   for (const [v, xs] of Object.entries(nachV)) {
-    const plus = xs.filter((x) => x.p.wert === 'mitte_plus').map((x) => x.g.modell);
-    const minus = xs.filter((x) => x.p.wert === 'mitte_minus').map((x) => x.g.modell);
+    const nm = (x) => x.g.modell + (x.p.sicherheit === 'unsicher' ? ' ?' : '');
+    const plus = xs.filter((x) => x.p.wert === 'mitte_plus').map(nm);
+    const minus = xs.filter((x) => x.p.wert === 'mitte_minus').map(nm);
     if (plus.length && minus.length) w.push({ stufe: 'rot', text: `${L.fmt(+v)} V gibt es hier mit Mitte + (${plus.join(', ')}) und Mitte − (${minus.join(', ')}). Kabel farbig markieren und nie vertauschen.` });
   }
   const messen = hohl.filter((x) => x.p.wert == null || x.p.sicherheit === 'unsicher').map((x) => x.g.modell);

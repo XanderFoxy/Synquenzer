@@ -588,7 +588,7 @@ void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   float br = vBremse(K(k2, s.x).r, eps.x)*vBremse(K(k3, s.y).r, eps.y);
   vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
   aus = vec4(b2, b3, br, mo); }`,
-  lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm; uniform sampler2D mmW;
+  lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D k2; uniform sampler2D k3; uniform vec4 s23; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm; uniform sampler2D mmW;
 uniform int mitMk; uniform int mitHaut; uniform int mitLf; uniform int zeige;
 uniform float st; uniform float s1; uniform float eps1; uniform float praez; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv; uniform vec3 spr;
 uniform vec4 reg; uniform float seiten;
@@ -608,7 +608,9 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float HsG = Hs*(1.0 - 0.8*smoothstep(0.06, 0.16, span));
   { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);
-  vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
+  // Basen LIVE aus der Helligkeit dieser Stufe (die Karte hat nur die Motiv-Maske): sonst stünde eine vorher geänderte Belichtung als
+  // falsches „Band“ im Bild – helle Säume an allen Kanten
+  vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = B(k2, s23.x, l), b3 = B(k3, s23.y, b2), br = vBremse(K(k2, s23.x).r, s23.z)*vBremse(K(k3, s23.y).r, s23.w), mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
   vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = vBremse(ab.x, eps1);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
@@ -960,6 +962,7 @@ function rendereLichtform(ctx, ein, s, maske) {
   const p = LF(s), w = lichtformWerte({ ...p, analyse: ctx.analyse?.belichtung }), zeige = !!anzeigeFuer(ctx, s, 'karte');
   if (w.st <= 0 && !zeige) return ein;
   const px = ctx.pxProQuelle || 1, ks = ctx.kurzeSeite, Lt = luma(ctx, ein);
+  const k2 = gfKoeff(ctx, Lt, RLF[1] * ks, LF_EPS[1]), k3 = gfKoeff(ctx, Lt, RLF[2] * ks, LF_EPS[2]);
   const k1 = gfKoeff(ctx, Lt, Math.max(1.5, RLF[0] * ks), LF_EPS[0]), mm = minmax(ctx, Lt, klemme(Math.round(Math.max(1, RLF[0] * ks * 0.5)), 1, 4));
   // Min/Max-Hülle in Struktur-Größe (halbe Auflösung, Radius ≈ 1,2 % der kurzen Seite)
   const Lh = ctx.pass(prog(ctx, 'halb'), {}, { ein: Lt }, 'r16f', ctx.temp('r16f', Math.ceil(Lt.b / 2), Math.ceil(Lt.h / 2)));
@@ -969,17 +972,17 @@ function rendereLichtform(ctx, ein, s, maske) {
   const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
   const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
   const o = ctx.pass(prog(ctx, 'lichtform'), {
-    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], praez: p.mess?.person ? 1 : 0, ev: w.ev,
+    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], s23: [k2.s, k3.s, LF_EPS[1], LF_EPS[2]], praez: p.mess?.person ? 1 : 0, ev: w.ev,
     // feinste Stufe erst, wenn sie mindestens 2,5 Pixel breit ist (Probebilder/Miniaturen: sonst Pixel-Schärfung mit Tonwert-Umkehr)
     gD: [w.gD[0] * klemme((RLF[0] * ks / 2.5) ** 2, 0, 1), w.gD[1] * klemme((RLF[1] * ks / 5) ** 2, 0, 1), w.gD[2]],
     tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve, spr: w.spr,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
-  }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm, mmW });
-  for (const t of [Lt, k1.tex, mm, mmW]) ctx.frei(t);
+  }, { ein, Lt, k1: k1.tex, k2: k2.tex, k3: k3.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm, mmW });
+  for (const t of [Lt, k1.tex, k2.tex, k3.tex, mm, mmW]) ctx.frei(t);
   if (zeige) ctx.anzeigeFertig = true;
   return maskiere(ctx, ein, o, maske);
 }
-function randLichtform(s, ks) { return Math.ceil(3 * Math.max(1.5, RLF[0] * ks) + 2 * RLF[1] * ks) + 16; }
+function randLichtform(s, ks) { return Math.ceil(2.4 * RLF[2] * ks + 2 * RLF[1] * ks) + 16; }   // geführte Basen bis 4 % live (Kacheln beim Sichern)
 
 /**
  * Motiv-Karte (CPU, klein): wo liegt das Bildwichtige? Gesichter (+ Körper darunter), Personenmaske (falls vorhanden),
