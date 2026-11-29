@@ -732,91 +732,112 @@
    "art": "pd_trigger",
    "fuer": "Boss/Zoom-Pedale, GAIA SH-01, microKORG (2002)",
    "suche": "https://www.amazon.de/s?k=USB+C+PD+Trigger+Kabel+9V+5%2C5x2%2C1+center+negative",
-   "hinweis": "Ladegerät muss 9 V liefern (fast alle PD-Geräte)."
+   "hinweis": "Ladegerät muss 9 V liefern (fast alle PD-Geräte).",
+   "id": "pd-trigger-9-v-mitte-minus"
   },
   {
    "typ": "PD-Trigger 9 V, Mitte +",
    "art": "pd_trigger",
    "fuer": "Korg volca/minilogue (Stecker prüfen)",
    "suche": "https://www.amazon.de/s?k=USB+C+PD+Trigger+Kabel+9V+center+positive",
-   "hinweis": "Bei Korg oft 4,8 x 1,7 mm."
+   "hinweis": "Bei Korg oft 4,8 x 1,7 mm.",
+   "id": "pd-trigger-9-v-mitte-plus"
   },
   {
    "typ": "PD-Trigger 12 V, Mitte +",
    "art": "pd_trigger",
    "fuer": "reface, EssenceFM, MiniFreak, Model D",
    "suche": "https://www.amazon.de/s?k=USB+C+PD+Trigger+Kabel+12V+5%2C5x2%2C1+innen+plus",
-   "hinweis": "Ladegerät/Powerbank muss die 12-V-Stufe ausdrücklich haben."
+   "hinweis": "Ladegerät/Powerbank muss die 12-V-Stufe ausdrücklich haben.",
+   "id": "pd-trigger-12-v-mitte-plus"
   },
   {
    "typ": "PD-Trigger 12 V, Mitte −",
    "art": "pd_trigger",
    "fuer": "TC-Helicon Perform-VK, VoiceLive Play",
    "suche": "https://www.amazon.de/s?k=USB+C+12V+center+negative+step+up+tip",
-   "hinweis": "Selten; meist als myVolts-Tip."
+   "hinweis": "Selten; meist als myVolts-Tip.",
+   "id": "pd-trigger-12-v-mitte-minus"
   },
   {
    "typ": "PD-Trigger 15 V",
    "art": "pd_trigger",
    "fuer": "nur Geräte mit 15-V-Buchse (selten)",
    "suche": "https://www.amazon.de/s?k=USB+C+PD+Trigger+Kabel+15V+5%2C5x2%2C1",
-   "hinweis": "Nie an 9- oder 12-V-Geräte stecken."
+   "hinweis": "Nie an 9- oder 12-V-Geräte stecken.",
+   "id": "pd-trigger-15-v"
   },
   {
    "typ": "Step-up USB-A 5 V → 9 V, Mitte −",
    "art": "step_up_usb_a",
    "fuer": "Pedale und kleine 9-V-Geräte bis ca. 0,6 A",
    "suche": "https://www.amazon.de/s?k=USB+5V+auf+9V+Step+Up+Kabel+5%2C5x2%2C1+innen+minus",
-   "hinweis": "Braucht einen USB-Port mit ≥ 1,5–2 A."
+   "hinweis": "Braucht einen USB-Port mit ≥ 1,5–2 A.",
+   "id": "step-up-usb-a-5-v-auf-9-v-mitte-minus"
   },
   {
    "typ": "Step-up USB-A 5 V → 12 V, Mitte +",
    "art": "step_up_usb_a",
    "fuer": "12-V-Geräte bis ca. 0,5 A (z. B. reface)",
    "suche": "https://www.amazon.de/s?k=USB+5V+auf+12V+Step+Up+Kabel+5%2C5x2%2C1+innen+plus",
-   "hinweis": "Angebote mit „12 V 2 A aus USB-A“ sind unrealistisch."
+   "hinweis": "Angebote mit „12 V 2 A aus USB-A“ sind unrealistisch.",
+   "id": "step-up-usb-a-5-v-auf-12-v-mitte-plus"
+  },
+  {
+   "typ": "Step-up USB-A 5 V → 12 V, Mitte −",
+   "art": "step_up_usb_a",
+   "fuer": "12-V-Geräte mit Mitte − und kleinem Strom (bis ca. 0,5 A)",
+   "suche": "https://www.amazon.de/s?k=USB+5V+auf+12V+Step+Up+Kabel+5%2C5x2%2C1+innen+minus",
+   "hinweis": "Für 1-A-Geräte wie Perform-VK zu schwach; dort PD-Tip 12 V Mitte − nehmen.",
+   "id": "step-up-usb-a-5-v-auf-12-v-mitte-minus"
   },
   {
    "typ": "Polaritäts-Umkehradapter",
    "art": "adapter",
    "fuer": "Notfall, wenn nur ein Kabel mit falscher Polarität da ist",
    "suche": "https://www.amazon.de/s?k=Polarit%C3%A4tswandler+Adapter+5%2C5x2%2C1+Hohlstecker",
-   "hinweis": "Klar beschriften – Verwechslung zerstört Geräte."
+   "hinweis": "Klar beschriften – Verwechslung zerstört Geräte.",
+   "id": "polaritaets-umkehradapter"
   },
   {
    "typ": "Stecker-Adapter 5,5x2,1 Buchse → 5,5x2,5 Stecker",
    "art": "adapter",
    "fuer": "Geräte mit 2,5-mm-Buchse (z. B. Elektron)",
    "suche": "https://www.amazon.de/s?k=Adapter+5%2C5x2%2C1+Buchse+auf+5%2C5x2%2C5+Stecker",
-   "hinweis": "Polarität bleibt gleich."
+   "hinweis": "Polarität bleibt gleich.",
+   "id": "stecker-adapter-55x21-buchse-auf-55x25-stecker"
   },
   {
    "typ": "Stecker-Adapter 5,5x2,1 Buchse → 3,5x1,35 Stecker",
    "art": "adapter",
    "fuer": "kleine Geräte mit 3,5-mm-Buchse",
    "suche": "https://www.amazon.de/s?k=Adapter+5%2C5x2%2C1+Buchse+auf+3%2C5x1%2C35+Stecker",
-   "hinweis": "Nur für geringe Ströme."
+   "hinweis": "Nur für geringe Ströme.",
+   "id": "stecker-adapter-55x21-buchse-auf-35x135-stecker"
   },
   {
    "typ": "Stecker-Adapter 5,5x2,1 Buchse → 4,8x1,7 Stecker",
    "art": "adapter",
    "fuer": "Korg volca/minilogue (laut Händler 4,8 x 1,7 mm)",
    "suche": "https://www.amazon.de/s?k=Adapter+5%2C5x2%2C1+Buchse+auf+4%2C8x1%2C7+Stecker",
-   "hinweis": "Vorher am Original-Netzteil nachmessen."
+   "hinweis": "Vorher am Original-Netzteil nachmessen.",
+   "id": "stecker-adapter-55x21-buchse-auf-48x17-stecker"
   },
   {
    "typ": "USB-C-Kabel 3 A / 60 W (C auf C)",
    "art": "kabel",
    "fuer": "Zuleitung zu PD-Tips, RØDECaster, SP-404MKII",
    "suche": "https://www.amazon.de/s?k=USB+C+auf+USB+C+Kabel+60W+3A",
-   "hinweis": "Billige Ladekabel schaffen oft nur 2 A."
+   "hinweis": "Billige Ladekabel schaffen oft nur 2 A.",
+   "id": "usb-c-kabel-3-a-60-w-c-auf-c"
   },
   {
    "typ": "Ground-Loop-Isolator 3,5 mm",
    "art": "adapter",
    "fuer": "Brummen bei gemeinsamer Powerbank",
    "suche": "https://www.amazon.de/s?k=Ground+Loop+Isolator+3%2C5mm+Klinke",
-   "hinweis": "In die Audioleitung, nicht in die Stromleitung."
+   "hinweis": "In die Audioleitung, nicht in die Stromleitung.",
+   "id": "ground-loop-isolator-35-mm"
   }
  ]
 }

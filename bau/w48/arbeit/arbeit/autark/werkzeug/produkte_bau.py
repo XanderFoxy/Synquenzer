@@ -202,6 +202,14 @@ typen = [
   "suche": such("Ground Loop Isolator 3,5mm Klinke"), "hinweis": "In die Audioleitung, nicht in die Stromleitung."},
 ]
 
+typen.insert(7, {"typ": "Step-up USB-A 5 V → 12 V, Mitte −", "art": "step_up_usb_a",
+  "fuer": "12-V-Geräte mit Mitte − und kleinem Strom (bis ca. 0,5 A)",
+  "suche": such("USB 5V auf 12V Step Up Kabel 5,5x2,1 innen minus"),
+  "hinweis": "Für 1-A-Geräte wie Perform-VK zu schwach; dort PD-Tip 12 V Mitte − nehmen."})
+import re as _re
+for _t in typen:
+    _t.setdefault("id", _re.sub(r"-+", "-", _re.sub(r"[^a-z0-9]+", "-", _t["typ"].lower()
+        .replace("→", "auf").replace("ä", "ae").replace("−", "minus").replace("+", "plus").replace(",", ""))).strip("-"))
 out = {"stand": "2026-11-29",
        "hinweis": "Links ohne Partner-Parameter. Preise und Polaritäten der Händler vor dem Kauf auf der Seite prüfen. herkunft: einkaufskorb = vom Nutzer genannt, empfehlung = aus der Recherche, variante = gleiche Ware mit anderer Polarität.",
        "produkte": produkte, "typen": typen}

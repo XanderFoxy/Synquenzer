@@ -1,0 +1,146 @@
+{
+ "stand": "2026-11-29",
+ "wissen": [
+  {
+   "id": "pd_trigger",
+   "titel": "Was macht ein PD-Trigger?",
+   "kurz": "Ein kleiner Chip im Kabel fragt das USB-C-Ladegerät nach einer festen Spannung (z. B. 9 V oder 12 V) und gibt sie am Hohlstecker aus.",
+   "punkte": [
+    "Er wandelt nichts um: Das Ladegerät oder die Powerbank muss die Spannung selbst liefern können.",
+    "Fehlt die Stufe, liefert das Kabel nichts, 5 V oder eine andere Stufe – das Gerät startet nicht oder macht Aussetzer.",
+    "Ein Trigger-Kabel ist fest auf eine Spannung eingestellt. Kabel mit Display zum Umstellen sind riskant: ein Fehlgriff auf 15/20 V kann das Gerät zerstören.",
+    "Es gibt sie als Kabel am Stück oder als Aufsteck-Tip; beim Tip braucht man zusätzlich ein USB-C-Kabel für 3 A."
+   ],
+   "quelle": "kabel/ergebnis.md, Händlerangaben DSD TECH/QUARKZMAN/myVolts"
+  },
+  {
+   "id": "step_up",
+   "titel": "Was macht ein Step-up-Kabel?",
+   "kurz": "Ein Wandler im Kabel macht aus den 5 V eines normalen USB-A-Anschlusses 9 V oder 12 V.",
+   "punkte": [
+    "Funktioniert an jeder Powerbank, auch ohne PD.",
+    "Die Leistung ist begrenzt: Was oben herauskommt, muss unten hinein. 12 V × 0,8 A = 9,6 W – dafür braucht der USB-Port rund 2 A bei 5 V.",
+    "Gut für kleine Verbraucher: Effektpedale, kleine 9-V-Synths bis ca. 0,6 A, 12-V-Geräte bis ca. 0,5 A.",
+    "Angebote mit „12 V 2 A aus USB-A“ sind physikalisch nicht machbar.",
+    "Wandler können warm werden; ein sehr heißes Kabel ist überlastet."
+   ],
+   "quelle": "kabel/produkte.md (Rechnung), Händlerangaben"
+  },
+  {
+   "id": "ampere_reserve",
+   "titel": "Warum Ampere-Reserve?",
+   "kurz": "Das Gerät nimmt sich nur so viel Strom, wie es braucht. Mehr Ampere an der Quelle schaden nie – zu wenig schon.",
+   "punkte": [
+    "Faustregel: Die Quelle sollte etwa 20–50 % mehr Strom liefern können, als das Gerät braucht.",
+    "Steht nur Watt da: Strom = Watt ÷ Volt (z. B. 9 W ÷ 12 V = 0,75 A).",
+    "Zu wenig Strom zeigt sich als Neustarts, Knacken, Aussetzer bei lauten Stellen oder heiße Kabel.",
+    "Die Spannung dagegen muss genau passen – nie mehr Volt als angegeben."
+   ],
+   "quelle": "allgemeines Elektrowissen"
+  },
+  {
+   "id": "polaritaet",
+   "titel": "Polarität erkennen",
+   "kurz": "Beim Hohlstecker ist entweder der innere Stift plus (Mitte +) oder minus (Mitte −). Falsch herum kann das Gerät kaputtgehen.",
+   "punkte": [
+    "Symbol neben der Buchse oder auf dem Original-Netzteil: Zeigt der Punkt in der Mitte zum „+“, ist die Mitte plus; zeigt er zum „−“, ist sie minus.",
+    "Multimeter auf „DC 20 V“ stellen, Kabel ans Ladegerät stecken, rote Spitze in das Loch des Steckers, schwarze außen an die Hülse.",
+    "Zeigt es +9 V/+12 V: Mitte plus. Zeigt es −9 V/−12 V: Mitte minus.",
+    "Effektpedale (Boss, Zoom, EHX, TC-Helicon) sind fast immer Mitte −, viele Synthesizer (Korg volca, Arturia, Yamaha reface) Mitte + – trotzdem jedes Mal prüfen.",
+    "Steht nirgends etwas: als „unsicher“ behandeln und messen."
+   ],
+   "quelle": "kabel/ergebnis.md"
+  },
+  {
+   "id": "stecker",
+   "titel": "Stecker-Größen",
+   "kurz": "Hohlstecker werden mit Außen- und Innendurchmesser angegeben, z. B. 5,5 x 2,1 mm.",
+   "punkte": [
+    "5,5 x 2,1 mm: am häufigsten (Pedale, viele Synths).",
+    "5,5 x 2,5 mm: sieht gleich aus, aber ein 2,1er-Stecker wackelt darin; ein 2,5er-Stecker passt nicht in eine 2,1er-Buchse.",
+    "3,5 x 1,35 mm: kleine Geräte.",
+    "4,8 x 1,7 mm: laut Händler beim Korg-Netzteil KA-350 (volca, minilogue).",
+    "Federnde myVolts-Tips passen in 2,1 und 2,5 mm.",
+    "Stecker-Adapter ändern nur die Größe, nie Spannung oder Polarität."
+   ],
+   "quelle": "Händlerangaben (Thomann zum KA-350 und PSU-3c)"
+  },
+  {
+   "id": "ladegeraet_stufen",
+   "titel": "Das Ladegerät muss die Stufe ausdrücklich haben",
+   "kurz": "Auf dem Ladegerät oder der Powerbank steht bei „Output“ jede Stufe einzeln, z. B. „5V⎓3A, 9V⎓3A, 12V⎓3A, 15V⎓3A, 20V⎓3,25A“.",
+   "punkte": [
+    "Für ein 12-V-Kabel muss „12V“ dort stehen – viele Geräte haben nur 5/9/15/20 V.",
+    "Ein Bereich wie „PPS 3,3–11 V“ ersetzt die feste 12-V-Stufe nicht.",
+    "9 V hat fast jedes USB-C-Ladegerät ab 18–20 W.",
+    "Die Ampere hinter der Stufe müssen zum Gerät passen (z. B. EssenceFM 12 V ≥ 2 A, RØDECaster 15 V ≥ 2 A).",
+    "Bei Mehrport-Geräten gelten die Werte oft nur für einen Port allein."
+   ],
+   "quelle": "kabel/ergebnis.md"
+  },
+  {
+   "id": "mehrport",
+   "titel": "Mehrport-Ladegeräte schalten beim Einstecken kurz ab",
+   "kurz": "Wird ein weiteres Gerät eingesteckt, teilen viele Mehrport-Ladegeräte und Powerbanks die Leistung neu auf und schalten dafür alle Ports kurz ab.",
+   "punkte": [
+    "Dann startet ein Synth oder ein Pedal mitten im Spiel neu.",
+    "Abhilfe: alles vor dem Auftritt einstecken und nichts mehr umstecken.",
+    "Sicherer: ein Gerät pro Ladegerät oder Powerbank.",
+    "Ob ein bestimmtes Modell das macht, steht selten im Datenblatt – zu Hause testen."
+   ],
+   "quelle": "allgemein bekannt; für einzelne Modelle nicht geprüft"
+  },
+  {
+   "id": "brumm",
+   "titel": "Brummen und Masseschleifen bei gemeinsamer Powerbank",
+   "kurz": "Hängen mehrere Geräte an derselben Powerbank und sind zusätzlich über Audiokabel verbunden, gibt es zwei Wege für die Masse. Das kann brummen, sirren oder pfeifen.",
+   "punkte": [
+    "Typisch: Synth und Mischpult an einer Powerbank, dazu ein Klinkenkabel zwischen beiden; oder Laden während des Spielens.",
+    "Auch Step-up-Wandler und Ladegeräte können hohes Pfeifen ins Signal bringen.",
+    "Hilft: jedes Gerät mit eigener Powerbank versorgen.",
+    "Hilft: Ground-Loop-Isolator (Übertrager) in die Audioleitung, z. B. 3,5-mm-Klinke; oder DI-Box mit Ground-Lift.",
+    "Hilft: Netzteile mit getrennten (isolierten) Ausgängen für Pedalboards.",
+    "Erst ausprobieren: Brummt es nicht, braucht man nichts davon."
+   ],
+   "quelle": "allgemeines Elektrowissen; Thomann-Rezension (Brummen bei USB-Strom am Zoom)"
+  },
+  {
+   "id": "laufzeit",
+   "titel": "Wie lange hält die Powerbank?",
+   "kurz": "Laufzeit in Stunden ≈ Wattstunden der Powerbank × 0,8 ÷ Verbrauch aller Geräte in Watt.",
+   "punkte": [
+    "Wattstunden stehen auf dem Gehäuse (Wh). Fehlen sie: mAh × 3,6 V ÷ 1000 (z. B. 20.000 mAh ≈ 72 Wh).",
+    "Der Faktor 0,8 berücksichtigt die Verluste beim Umwandeln.",
+    "Beispiel: 72 Wh × 0,8 ÷ 12 W (Synth + Pedal + kleines Mischpult) ≈ 4,8 Stunden.",
+    "Im Flugzeug sind Powerbanks bis 100 Wh im Handgepäck üblich erlaubt – vorher bei der Airline nachsehen.",
+    "Manche Powerbanks schalten bei sehr kleinem Strom ab (z. B. nur ein Pedal); dann hilft ein Modus für Kleingeräte, falls vorhanden."
+   ],
+   "quelle": "eigene Rechnung; allgemein bekannt"
+  },
+  {
+   "id": "usb_bus",
+   "titel": "USB-Bus-Strom: die einfachste Lösung",
+   "kurz": "Geräte mit „USB bus power“ laufen direkt an jeder Powerbank oder jedem USB-Ladegerät mit 5 V.",
+   "punkte": [
+    "Den nötigen Strom beachten: 0,5 A (Roland Boutique, AIRA Compact) bis 1,8 A (GAIA 2).",
+    "Ein iPhone liefert nur wenig Strom: Mischpulte und Interfaces brauchen am iPhone oft eine eigene Stromquelle (z. B. USB-C-Hub mit Ladeanschluss).",
+    "Manche Geräte (z. B. GAIA 2) gehen nur an USB-C, nicht an USB-A."
+   ],
+   "quelle": "Herstellerangaben Roland/Yamaha"
+  },
+  {
+   "id": "sicherheit",
+   "titel": "Sicherheit",
+   "kurz": "Wenige Regeln verhindern fast alle Schäden.",
+   "punkte": [
+    "Nie mehr Volt als angegeben; Polarität vor dem ersten Einstecken prüfen.",
+    "Kabel mit falscher Polarität klar markieren (z. B. Klebeband „Mitte −“).",
+    "Erst Stromkabel ans Gerät, dann an die Quelle; Lautstärke vorher runter.",
+    "Heiße Kabel oder Wandler sofort abziehen – sie sind überlastet.",
+    "Powerbanks nicht in praller Sonne oder im heißen Auto lassen; aufgeblähte Akkus nicht mehr benutzen.",
+    "Original-Netzteile behalten: Herstellergarantie gilt oft nur mit ihnen (z. B. Kodamo)."
+   ],
+   "quelle": "allgemein bekannt; Kodamo-Handbuch (Garantie)"
+  }
+ ]
+}
