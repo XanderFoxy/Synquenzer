@@ -34,3 +34,16 @@
 ## Mentos: en.wikipedia Soda geyser: physikalisch, Keimbildung, Oberflächenrauheit, Diät-Limo besser, salz geht auch https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption
 ## Zitronenbatterie: en.wikipedia Lemon battery: ~0,9 V, ~1 mA, mind. 2 Zellen für LED, Energie aus Zink nicht Zitrone https://en.wikipedia.org/wiki/Lemon_battery
 ## Knicklicht: de.wikipedia Leuchtstab: Glasröhrchen mit H2O2, Phenol-Nebenprodukt, nicht auf Haut/Augen https://de.wikipedia.org/wiki/Leuchtstab ; en Glow stick: Temperaturabhängigkeit https://en.wikipedia.org/wiki/Glow_stick
+## Knicklicht Temperatur: en.wikipedia Glow stick: Kühlen/Einfrieren pausiert, beim Aufwärmen leuchtet es weiter. Produkt: 15 cm ~30 min sehr hell, 2 h hell, ~10 h schwach: https://www.campingwagner.de/de/p/basicnature-knicklicht-15cm_m7956
+## Kerze im Glas (Mythos)
+- TU Delft Show the Physics demo27: Wasser steigt erst nach dem Erlöschen, Abkühlung: https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo27/demo27.html
+- ERIC EJ934557 (Vera et al.): Erklärung über O2-Verbrauch als falsch bekannt, Lavoisier: https://eric.ed.gov/?id=EJ934557
+- Uni Bremen Kerzenflamme hebt Wasser: https://projekte.chemiedidaktik.uni-bremen.de/salis_zusatz/salis_pdf/kerzenflamme_hebt_wasser_50.pdf
+## Lichtmalerei iPhone
+- Apple Support Live Photos (Langzeitbelichtung-Effekt, 1,5 s vor/nach): https://support.apple.com/de-de/104966
+- heise Langzeitbelichtung mit dem iPhone: https://www.heise.de/tipps-tricks/Langzeitbelichtung-mit-dem-iPhone-so-klappt-s-6047270.html
+## Alaun
+- aponeo Deo-Kristall Kali-Alaun 100 g 7,49 €: https://www.aponeo.de/09198334-mineral-deo-original-deodorant-kristall.html
+- ZHdK Sicherheitsblatt Alaun: Löslichkeit 110 g/l bei 20 °C: https://blog.zhdk.ch/werkstattlehre/files/2019/10/SA_Kristalle_Sicherheitsblatt_Alaun.pdf
+- Kaliumalaun 250 g 8,26 €: https://www.soin-et-nature.com/de/18441-kaliumalaun-250g-cooper.html
+## ACHTUNG: WebSearch-Budget der Runde aufgebraucht (nach 15 Suchen dieses Agenten). Rest nur Wikipedia per curl + aus_wissen.
