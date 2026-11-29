@@ -36,3 +36,9 @@ Arbeitsordner: religion/v2/arabisch/ (quellen/, app/, werkzeug/, pruef/)
 - deute(): ٢:٢٥٥ / 2:255 / #2:255 / #/s/2/255 / البقرة ٢٥٥ / سورة البقرة آية ٢٥٥ / Baqara 255 / جزء ٣ / حزب ٥ / ربع 240 / صفحة ٤٢ / ص ٤٢ (=Seite; „سورة ص ٢٤“=Sure 38) / Fehler ehrlich
 - Befund: Seite 604 beginnt 112:1, Seite 440 beginnt 35:45 (Ende Fāṭir), Ḥizb 60 = 87:1, letztes Viertel 100:9
 ## Nächster Schritt: Schrift-Test (Amiri Quran woff2 laden, Playwright-Bild 428x926 + 926x428 ansehen)
+
+## Baustein 3 fertig (02:58): Schrift-Test
+- pruef/schrift/bau-test.cjs -> test.html, probe-*.png, schirm-*.png (428x926, 926x428, 760x1000): Amiri Quran geladen, keine Konsolenfehler, keine Querverschiebung; Vokale, ۥ ۦ ٰ ۢ ۜ ۣ ۨ ۪ ۫ ۬ ۭ, ۝+Ziffer, ۞, ۩ sauber. ۝ ohne Webfont = Kästchen -> nur mit Amiri Quran nutzen.
+- Amiri Quran arabic-Teilmenge woff2 = 45,7 KB (fonts.gstatic.com v19) -> app/schrift/ + OFL.txt
+## Nächster Schritt: PLAN-ARABISCH.md schreiben, dann Abschlussbericht
+- 03:02 bau_arabisch.py erkennt ۞/۩ im Text (meta.text.rub_zeichen_im_text / sajda_zeichen_im_text, heute 0). Sure 55: App mk, Tanzil md (nur Hinweis im Plan).

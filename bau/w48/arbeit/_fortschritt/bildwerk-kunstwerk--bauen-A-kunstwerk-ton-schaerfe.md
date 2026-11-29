@@ -24,3 +24,9 @@ Nächster Schritt: gl.js Wächter schreiben
       (Bausteine auch in scratchpad/arbeit/kunst-block.js, kunst-app.js)
 - [x] typen.js 0.8.0, ART/STUFE KUNST 88, STANDARD.kunst; app.js LABOR_ARTEN + KUNST
 Nächster Schritt: Abnahme-Messung bw-test/kunst/kunst-abnahme.js, dann UI (modi.js kunstBlock, Auto-Kachel, Schärfe-Tipp, 1:1)
+- [x] Erste Abnahme (bw-test/kunst/kunst-abnahme.js → kunst-abnahme.json, Bilder bw-test/kunst/bilder/): 0 neue Clip-Pixel überall
+      (auch Regler Belichtung +1,5/−2,5, Weiß/Schwarz/Kontrast, Bereich +1 EV), Farbton ≤0,63°, keine Lücken; lokaler Kontrast Motiv ×1,40–1,63
+      PROBLEME: (1) Aura/Halo um die Person (Licht folgt weicher Silhouette), (2) Gesicht flacher (Abwedeln drückt Lichter in die Schulter),
+      (3) Einmessen läuft immer an die Grenze (Mini-Maß 8er-Blöcke zu klein).
+      LÖSUNG (in Arbeit): Licht nur über breite Spot-Karte (Alpha-Kanal, σ≈16 %), Low/High-Key als punktweise Kurve im Log-Raum
+      (Anker = helle Motiv-Töne), Abwedeln nur obere Mitten, Volumen = Kontrast um Motiv-Mittel (punktweise), Mini-Maß 16er-Blöcke, Ziele neu
