@@ -27,3 +27,5 @@ Nächster Schritt: Sicherungen + Diffs
 - c2 quiz.js: neuGezeigt() auch nach Antwort. neu.json Punkt v070-redemittel, sw.js Kommentar. Vorher/Nachher Geistertipp (PORT 8781 = Bauer-Fassung): quer Sitzung 1/1+1/1, Quiz Doppel 9/11, Wettlauf 1/16 → nachher 0 überall. Prüfungsmodus Doppeltipp: kein Überspringen (beide).
 - Finale c2-Läufe grün: c2-bauer, c2rec2, rueck-sicht 100 % in 3 Größen, 0 Fehler.
 - Nächster Schritt: Abschlussprüfungen (Krypto-grep, Supabase-Zeilen unverändert, Dateiliste), Fotos, Bericht.
+- MV sw.js-Kommentar + README ergänzt (Spartricks), filme-neu + spartricks Tests 23/23 grün. Krypto-grep 0. c2 Supabase-/rpc-Zeilen unverändert. Fotos tests-gp/c2-quiz-rueck-{926,428,760}.png, c2-redemittel-*.png (kein seitliches Scrollen).
+- FERTIG: Server beendet, Bericht übergeben.

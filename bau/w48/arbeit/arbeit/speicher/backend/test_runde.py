@@ -30,10 +30,12 @@ def anfrage(methode, url, body=None, kopf=None, origin=GUT, roh=None):
     req = urllib.request.Request(url, data=daten, method=methode, headers=h)
     t = time.time()
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=40) as r:
             status, text, hk = r.status, r.read(), dict(r.headers)
     except urllib.error.HTTPError as e:
         status, text, hk = e.code, e.read(), dict(e.headers)
+    except (TimeoutError, OSError) as e:
+        status, text, hk = 0, json.dumps({"_ausnahme": type(e).__name__}).encode(), {}
     ms = (time.time() - t) * 1000
     return status, text, {k.lower(): v for k, v in hk.items()}, ms
 
