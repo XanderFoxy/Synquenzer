@@ -50,3 +50,7 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - Framework 13: AI 300 Board Feb 2025, Board einzeln ab 449$, passt ins alte Gehaeuse mit DDR5-5600+RZ717 (frame.work/blog/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series)
 - Fairphone 6: 599 € UVP, Updates bis 2033, 8 Jahre; Shop 519 €; Fairphone 6+ 649 € (notebookcheck 1044176, tvmovie 160943)
 - (Kodamo EssenceFM: 7" Multitouch, 300 Stimmen, 6-OP, Prototyp SynthFest 2019 - Musikteil, nur Querverweis)
+- Nest 4. Gen nur USA/Kanada; Google bringt keine neuen Nest-Thermostate nach Europa (April 2025, engadget google-wont-bring-new-nest-thermostats-to-europe, 9to5google 2025/04/25) -> Erbe DE: tado X
+- Nespresso 2025: +6,0% organisch, Vertuo Treiber, Europa Marktanteil unter Druck (Nestle FY2025); ~7 Mrd € Umsatz (drweb)
+- Insta360 X6: 12.08.2026, 669,99/699,99$, 2x 1"-aequiv. Sensoren, 8K (techradar insta360-x6-review, insta360.com/blog/insta360-x6-launch.html); DJI Osmo 360 II 13.08.2026
+- DJI Mini 5 Pro: 799 € (Fly More 999/1129), 1"-50MP, 249,9 g (notebookcheck 1115841, t3)

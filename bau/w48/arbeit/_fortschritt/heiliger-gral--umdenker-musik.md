@@ -43,3 +43,12 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - MPC Live III: 1649 EUR / 1699 $ (MusicRadar review, SoS); 
 - Quad Cortex ~1599–1850 $, Kemper Player ~598–698 EUR, Tonex One ~158–244 EUR
 - ANC: rtings 2026 bestes XM6 (~459 $), Bose QC Ultra 2 (449 $) Komfort; Engadget Bose
+- Sonos Era 100 219 $ (sonos.com), Era 100 SL guenstiger ohne Mikro (2026, Tom's Guide)
+- TR-8S ~699 $ / RD-8 MKII ~200–320 (musicradar, frontdeskreview)
+- Push 3 Standalone 1899 EUR Launch 2023, Controller 949 EUR (MusicRadar)
+- Minimoog Reissue 2022 4999 $, Tribute Edition Apr 2026 (synthtopia), Behringer Model D ~200–399
+- ROLI Grand 2013 ab 2000 $, Administration Sept 2021 -> Luminary, Rise 2 1299 EUR (SoS, MusicTech)
+- Trueplay 29.09.2015 mit Play:5, iPhone-Mikro (sonos newsroom, MacRumors)
+- djay Pro AI Neural Mix Juni 2020 (digitaldjtips, Engadget), Serato Stems 2022
+- miniDSP Flex mit Dirac ~925 $, DDRC-24 ~725 $ (parts-express); Dirac Live Lizenz 349/499 $
+- NAECHSTER SCHRITT: JSON schreiben (Python-Generator in arbeit/gral/notizen/umdenker_musik_bau.py)

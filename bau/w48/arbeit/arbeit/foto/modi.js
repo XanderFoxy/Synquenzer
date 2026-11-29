@@ -671,3 +671,5 @@ export function modusUI(id, ctx) {
   if (id === 'haare' || id === 'hintergrund') return maskenModus(ctx, id);
   throw new Error('Unbekannter Modus ' + id);
 }
+/** 0.9 Masken (maskenui.js): derselbe Pinsel auf der Bildfläche (ein Finger malt, zwei Finger zoomen). */
+export { pinsel as pinselFlaeche };

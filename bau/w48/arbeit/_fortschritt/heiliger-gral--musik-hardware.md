@@ -36,4 +36,5 @@ Ziel: arbeit/gral/daten/musik-hardware.json (mind. 8 Kategorien)
 - Minirig 4: 5 h max / 30 h mittel / 100 h leise, 30 W PD-Schnellladen 1,5 h, BT 5.0 AAC, 1x50 W RMS, Powerbank (juno/rtings/digitaldjtips)
 - RØDE NT1 5th Gen: XLR + USB-C 32-bit float in einem, ~249 $ (musictech, windowscentral)
 - Plan: 10 Kategorien (taschenstudio, groovebox-sampler, synth-einsteiger, synth-fortgeschritten, midi-keyboards, audio-interfaces, studio-kopfhoerer, mini-monitore, tragbare-lautsprecher, gesangsmikrofone); Bilder weglassen
-- NÄCHSTER SCHRITT: ein paar Quellen-URLs holen, dann JSON schreiben
+- URLs: Proxy sperrt die meisten Herstellerseiten (000) -> nur per Suche belegte URLs + Hersteller-Startseiten + Amazon-Suchlinks. 200 ok: roland sp-404mk2, korg minilogue_xd, korg multipoly, rode.com/de-de/products/nt1-5th-generation
+- NÄCHSTER SCHRITT: gral-werkzeug/bau_musik.py schreiben -> JSON
