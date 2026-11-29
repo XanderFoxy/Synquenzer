@@ -1,0 +1,261 @@
+[
+{
+ "id": "k22",
+ "unterthema": "geraete",
+ "titel": "Airfryer statt Backofen",
+ "ziel": "Pommes, Ofengemüse oder Hähnchenteile knusprig garen – mit weniger Strom und ohne langes Vorheizen.",
+ "ueblicher_weg": "Den großen Backofen aufheizen oder in viel Öl frittieren.",
+ "kniff": "Für kleine Mengen (1–2 Personen) die Heißluftfritteuse nehmen: In einem Labortest der britischen Verbraucherorganisation Which? brauchte sie bei allen vier getesteten Gerichten weniger als die Hälfte des Stroms eines Backofens.",
+ "schritte": [
+  "Den Korb nur locker und möglichst in einer Lage füllen – die heiße Luft muss rundum strömen können.",
+  "Kartoffel- oder Gemüsestücke mit etwa 1 TL Öl vermischen, das sorgt für Bräunung.",
+  "Nach der Hälfte der Garzeit den Korb schütteln oder die Stücke wenden.",
+  "Backpapier nur verwenden, wenn Essen darauf liegt – nie leer und nie zum Vorheizen."
+ ],
+ "warum": "Ein Airfryer ist ein sehr kleiner Umluftofen mit starkem Gebläse. Der kleine Garraum ist in wenigen Minuten heiß, statt einen ganzen Backofen samt Blechen aufzuheizen – das spart den Großteil der Energie. Die schnell strömende heiße Luft trocknet die Oberfläche der Stücke rasch ab; erst eine trockene Oberfläche wird braun und knusprig (Bräunungsreaktionen zwischen Zucker und Eiweiß). Im Frittierfett passiert dasselbe – nur mit viel mehr Fett.",
+ "kosten": {
+  "ueblich_eur": 0.4,
+  "kniff_eur": 0.14,
+  "hinweis": "Beispiel Backkartoffeln pro Durchgang: Backofen 1,08 kWh, Airfryer 0,39 kWh (Testwerte laut Bericht), gerechnet mit 37 Cent pro kWh (BDEW-Durchschnitt 2026)."
+ },
+ "zeit": {"ueblich_min": null, "kniff_min": null, "hinweis": "Meist etwas schneller, weil das lange Vorheizen entfällt."},
+ "kaufen": [
+  {"was": "Heißluftfritteuse", "wo": "online", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=hei%C3%9Fluftfritteuse"}
+ ],
+ "grenzen": "Bei großen Mengen kippt die Rechnung: Mehrere Durchgänge im Airfryer können mehr Strom brauchen als ein voller Backofen. Wer selten kocht, spart die Anschaffung nicht so schnell wieder ein. Pommes werden knusprig, schmecken aber nicht ganz wie frittiert.",
+ "gefahr": "vorsicht",
+ "sicherheitshinweis": "Loses Backpapier oder Alufolie ohne Essen darauf kann vom Luftstrom an das Heizelement gedrückt werden und Feuer fangen – Hersteller warnen ausdrücklich davor. Gerät frei aufstellen, Lüftungsöffnungen nicht abdecken.",
+ "mythos": false,
+ "bild": null,
+ "quellen": [
+  {"titel": "Utopia: Spart ein Airfryer wirklich Strom im Vergleich zum Backofen? (Which?-Labortest)", "url": "https://utopia.de/ratgeber/spart-ein-airfryer-wirklich-strom-im-vergleich-zum-backofen-v2_772771/"},
+  {"titel": "Home&Smart: Heißluftfritteuse spart Strom – aber wie viel?", "url": "https://www.homeandsmart.de/heissluftfritteuse-spart-strom-aber-wieviel-0001-360445"},
+  {"titel": "BDEW-Strompreisanalyse", "url": "https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/"},
+  {"titel": "Netzwelt: Backpapier im Airfryer – warum der Trick gefährlich werden kann", "url": "https://www.netzwelt.de/news/259784-backpapier-airfryer-beliebte-trick-gefaehrlich-hersteller-stattdessen-empfehlen.html"}
+ ],
+ "beleg": "geprüft",
+ "beste_wahl": true
+},
+{
+ "id": "k23",
+ "unterthema": "geraete",
+ "titel": "Mikrowelle als Dampfgarer",
+ "ziel": "Gemüse schnell, knackig und vitaminschonend garen.",
+ "ueblicher_weg": "Gemüse in einem Topf mit viel Wasser kochen.",
+ "kniff": "Gemüse mit 2–3 Esslöffeln Wasser in eine Schüssel geben, locker abdecken und 3–5 Minuten in der Mikrowelle garen – das ist im Prinzip Dämpfen.",
+ "schritte": [
+  "Gemüse in gleich große Stücke schneiden.",
+  "In eine mikrowellengeeignete Schüssel geben, 2–3 EL Wasser dazu.",
+  "Mit einem Teller oder Mikrowellendeckel abdecken, dabei einen kleinen Spalt lassen.",
+  "Auf hoher Stufe 3–5 Minuten garen, einmal umrühren, dann prüfen und bei Bedarf in 30-Sekunden-Schritten verlängern."
+ ],
+ "warum": "Vitamine gehen beim Garen vor allem auf zwei Wegen verloren: durch lange Hitze und dadurch, dass wasserlösliche Vitamine (zum Beispiel Vitamin C und B-Vitamine) ins Kochwasser übergehen, das man weggießt. In der Mikrowelle gart das Gemüse kurz und mit sehr wenig Wasser im eigenen Dampf – ähnlich wie beim Dämpfen oder wasserarmen Dünsten, das die Stiftung Warentest als besonders schonend einstuft. Die Mikrowellen selbst versetzen nur Wassermoleküle in Bewegung und erzeugen so Wärme; sie hinterlassen nichts im Essen.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Für kleine Portionen meist sparsamer als einen Topf Wasser aufzukochen."},
+ "zeit": {"ueblich_min": 15, "kniff_min": 6},
+ "kaufen": [
+  {"was": "Mikrowellengeeignete Schüssel mit Deckel", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=mikrowellen+dampfgarer+sch%C3%BCssel"}
+ ],
+ "grenzen": "Die Mikrowelle erhitzt ungleichmäßig – gleich große Stücke und einmal Umrühren helfen. Es gibt keine Röstaromen; für Bratgemüse braucht man Pfanne oder Ofen.",
+ "gefahr": "vorsicht",
+ "sicherheitshinweis": "Beim Abnehmen der Abdeckung tritt heißer Dampf aus – von sich weg öffnen. Nur Folie oder Deckel verwenden, die für die Mikrowelle gedacht sind.",
+ "mythos": true,
+ "was_stimmt": "„Die Mikrowelle zerstört Vitamine“ stimmt so nicht. Verluste entstehen durch Hitze, lange Garzeiten und viel Kochwasser – nicht durch die Mikrowellen an sich. Weil das Garen kurz ist und kaum Wasser braucht, bleiben eher mehr Vitamine erhalten als beim Kochen im Topf.",
+ "bild": null,
+ "quellen": [
+  {"titel": "Stiftung Warentest: Vitaminschonende Garmethoden – Dampf ist gesund", "url": "https://www.test.de/Vitaminschonende-Garmethoden-Dampf-ist-gesund-1487944-0/"},
+  {"titel": "Lidl: Mythos – zerstört die Mikrowelle Vitamine?", "url": "https://www.lidl.de/c/mythos-zerstoert-die-mikrowelle-vitamine/s10005536"},
+  {"titel": "Heidelberg24: Nicht die Vitamine zerkochen – wenig Wasser, niedrige Hitze", "url": "https://www.heidelberg24.de/ratgeber/vitamin-d-vitamine-gemuese-garen-dampfen-braten-grillen-vitamin-c-vitamin-a-zr-93019245.html"}
+ ],
+ "beleg": "geprüft",
+ "beleg_hinweis": "Grundsätze geprüft; die Garzeiten sind Richtwerte und hängen von Gerät und Gemüse ab.",
+ "beste_wahl": false
+},
+{
+ "id": "k24",
+ "unterthema": "geraete",
+ "titel": "Nudeln garen mit ausgeschaltetem Herd",
+ "ziel": "Nudeln kochen und dabei deutlich weniger Energie verbrauchen.",
+ "ueblicher_weg": "Die Nudeln die ganze Packungszeit über sprudelnd kochen lassen.",
+ "kniff": "„Passives Garen“: Nudeln ins kochende Wasser, 2 Minuten sprudelnd kochen, dann Herd aus, Deckel drauf und für die Packungszeit ziehen lassen.",
+ "schritte": [
+  "Wasser mit Deckel zum Kochen bringen, salzen, Nudeln hinein und umrühren.",
+  "2 Minuten sprudelnd kochen lassen.",
+  "Herd ausschalten, Deckel fest auflegen.",
+  "Die auf der Packung angegebene Garzeit (oder 1–2 Minuten länger) ziehen lassen, dann probieren und abgießen."
+ ],
+ "warum": "Nudeln garen nicht wegen des Sprudelns, sondern weil die Stärke im heißen Wasser aufquillt und das Eiweiß fest wird – dafür reicht Wasser knapp unter dem Siedepunkt. Ein Topf mit Deckel verliert seine Wärme nur langsam; die meiste Energie geht beim offenen Kochen durch Verdampfen verloren. Den Tipp hat der Physik-Nobelpreisträger Giorgio Parisi bekannt gemacht. Ein Nudelhersteller wirbt mit bis zu 80 % weniger CO2 – das ist eine Herstellerangabe, unabhängig geprüft ist sie nicht.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Die Ersparnis hängt stark von Herd und Topf ab; belastbare unabhängige Messwerte fehlen."},
+ "zeit": {"ueblich_min": 12, "kniff_min": 14},
+ "kaufen": [],
+ "grenzen": "Auf dem Gasherd und in dünnen Töpfen kühlt das Wasser schneller ab – dann 1–2 Minuten länger ziehen lassen. Manche Köche finden, die Nudeln werden nicht ganz so bissfest. Bei sehr großen Mengen oder dicken Nudelsorten unbedingt probieren.",
+ "gefahr": "keine",
+ "sicherheitshinweis": null,
+ "mythos": false,
+ "bild": null,
+ "quellen": [
+  {"titel": "Utopia: Nudeln passiv kochen – so einfach kannst du Energie sparen", "url": "https://utopia.de/ratgeber/nudeln-passiv-kochen-so-einfach-kannst-du-energie-sparen/"},
+  {"titel": "Hackaday: Barilla's open-source tool for perfect pasta", "url": "https://hackaday.com/2022/10/17/barillas-open-source-tool-for-perfect-pasta/"}
+ ],
+ "beleg": "geprüft",
+ "beleg_hinweis": "Methode geprüft; die 80-%-Angabe stammt vom Hersteller.",
+ "beste_wahl": false
+},
+{
+ "id": "k25",
+ "unterthema": "cent",
+ "titel": "Sattmacher für 50 Cent",
+ "ziel": "Eine warme, eiweißreiche und sättigende Mahlzeit für sehr wenig Geld.",
+ "ueblicher_weg": "Fertiggericht, Lieferdienst oder Imbiss – mehrere Euro pro Portion.",
+ "kniff": "Rote Linsen brauchen kein Einweichen und zerfallen in 15–20 Minuten zu einem cremigen Eintopf (Dal). Mit Zwiebel, Gewürzen und Dosentomaten wird daraus eine volle Mahlzeit für vier.",
+ "schritte": [
+  "1 Zwiebel und 1 Knoblauchzehe fein hacken und in 1 EL Öl glasig dünsten.",
+  "1 TL Currypulver (oder Kreuzkümmel und Kurkuma) kurz mitrösten.",
+  "250 g abgespülte rote Linsen, 1 Dose gehackte Tomaten und 750 ml Wasser dazugeben.",
+  "15–20 Minuten köcheln lassen, bis die Linsen zerfallen; ab und zu umrühren, mit Salz abschmecken.",
+  "Mit Reis oder Brot essen – ergibt 4 Portionen."
+ ],
+ "warum": "Rote Linsen werden geschält und meist halbiert verkauft. Ohne Schale dringt das Wasser sofort ins Innere: Die Stärke quillt in wenigen Minuten auf, die Linsen zerfallen von selbst und binden den Eintopf mit ihrer eigenen Stärke – ganz ohne Mehl oder Sahne. Linsen haben 25–30 % Eiweiß in der Trockenmasse und gehören damit zu den billigsten Eiweißquellen überhaupt. Mit Reis oder Brot dazu ergänzen sich Hülsenfrucht und Getreide gut.",
+ "kosten": {
+  "ueblich_eur": null,
+  "kniff_eur": 0.5,
+  "hinweis": "Pro Portion, geschätzt: 250 g rote Linsen ca. 0,50–0,75 € (500 g im Angebot 1,00–1,49 €), dazu Dosentomaten, Zwiebel, Gewürze; Reis oder Brot extra."
+ },
+ "zeit": {"ueblich_min": null, "kniff_min": 25},
+ "kaufen": [
+  {"was": "Rote Linsen, 500 g", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=rote+linsen+500g"}
+ ],
+ "grenzen": "Hülsenfrüchte können Blähungen machen – anfangs kleinere Portionen. Wer feste, ganze Linsen für einen Salat will, braucht Teller- oder Berglinsen; rote Linsen zerfallen immer. Hülsenfrüchte nie roh essen, sondern immer gar kochen.",
+ "gefahr": "keine",
+ "sicherheitshinweis": null,
+ "mythos": false,
+ "bild": {"commons_datei": "3_types_of_lentil.png", "lizenz": "CC BY-SA 2.5", "urheber": "User:Justinc"},
+ "quellen": [
+  {"titel": "Wikipedia: Linse (Botanik) – Eiweißgehalt, Kochzeit", "url": "https://de.wikipedia.org/wiki/Linse_(Botanik)"},
+  {"titel": "Prospektangebote: Rote Linsen (Angebotspreise 2026)", "url": "https://www.prospektangebote.de/angebote/rote-linsen"}
+ ],
+ "beleg": "geprüft",
+ "beleg_hinweis": "Eiweißgehalt und Linsenpreise geprüft; der Portionspreis ist eine Schätzung.",
+ "beste_wahl": true
+},
+{
+ "id": "k26",
+ "unterthema": "cent",
+ "titel": "Frühstück für 30 Cent",
+ "ziel": "Ein sättigendes Frühstück, ohne morgens zu kochen.",
+ "ueblicher_weg": "Belegtes Brötchen beim Bäcker, Frühstück unterwegs oder Fertigmüsli.",
+ "kniff": "Abends Haferflocken mit Milch oder Joghurt in ein Glas geben („Overnight Oats“) – morgens ist ein cremiger Brei fertig.",
+ "schritte": [
+  "50 g Haferflocken mit 150 ml Milch (oder halb Joghurt, halb Milch) in ein Schraubglas geben.",
+  "Eine Prise Salz und nach Wunsch Zimt oder einen geriebenen Apfel dazu, umrühren.",
+  "Über Nacht in den Kühlschrank stellen.",
+  "Morgens Obst oder Nüsse darauf und kalt essen – oder 1–2 Minuten in der Mikrowelle erwärmen."
+ ],
+ "warum": "Haferflocken sind geschälte, gedämpfte und gewalzte Haferkörner. Durch das Dämpfen ist die Stärke schon teilweise aufgeschlossen, und das Walzen macht die Flocken dünn – darum quellen sie auch in kalter Milch weich. Hafer enthält viele lösliche Ballaststoffe (rund 10 g pro 100 g, darunter Glucane), die Flüssigkeit binden, den Brei cremig machen und lange satt halten.",
+ "kosten": {
+  "ueblich_eur": null,
+  "kniff_eur": 0.3,
+  "hinweis": "Haferflocken 50 g ca. 0,07 € (500 g ab 0,69 €), Milch geschätzt ca. 0,15–0,20 €, Obst je nach Saison extra."
+ },
+ "zeit": {"ueblich_min": null, "kniff_min": 2, "hinweis": "2 Minuten am Abend, über Nacht quellen lassen."},
+ "kaufen": [
+  {"was": "Haferflocken, 500 g", "wo": "Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=haferflocken+500g"}
+ ],
+ "grenzen": "Kalt eingeweicht ist die Konsistenz weicher als bei gekochtem Porridge – nicht jedermanns Sache. Im Kühlschrank aufbewahren und am nächsten Tag essen.",
+ "gefahr": "keine",
+ "sicherheitshinweis": null,
+ "mythos": false,
+ "bild": null,
+ "quellen": [
+  {"titel": "Wikipedia: Haferflocken (Herstellung, Ballaststoffe)", "url": "https://de.wikipedia.org/wiki/Haferflocken"},
+  {"titel": "Supermarktcheck: Zarte Haferflocken 500 g (Preis)", "url": "https://www.supermarktcheck.de/product/37860-ja-zarte-haferflocken-500g"}
+ ],
+ "beleg": "geprüft",
+ "beste_wahl": false
+},
+{
+ "id": "k27",
+ "unterthema": "reste",
+ "titel": "Gratis-Brühe aus Gemüseresten",
+ "ziel": "Gemüsebrühe, ohne Pulver zu kaufen und ohne extra Gemüse.",
+ "ueblicher_weg": "Brühpulver kaufen – und Schalen, Enden und Stängel wegwerfen.",
+ "kniff": "Saubere Gemüseabschnitte in einem Beutel im Gefrierfach sammeln. Ist der Beutel voll, alles mit Wasser bedecken und 45–60 Minuten auskochen.",
+ "schritte": [
+  "Saubere Reste sammeln: Zwiebelschalen und -enden, Möhrenenden, Lauchgrün, Selleriereste, Petersilien- und Kräuterstängel, Pilzstiele.",
+  "In einem Gefrierbeutel im Gefrierfach aufbewahren und nach und nach auffüllen.",
+  "Wenn der Beutel voll ist: alles in einen Topf, knapp mit kaltem Wasser bedecken, ein Lorbeerblatt und Pfefferkörner dazu.",
+  "45–60 Minuten leise köcheln, durch ein Sieb gießen, erst dann salzen.",
+  "Abgekühlt portionsweise einfrieren."
+ ],
+ "warum": "Viele Aromastoffe sitzen gerade in Schalen, Enden und Stängeln – Zwiebelschalen zum Beispiel geben der Brühe ihre goldene Farbe. Das Einfrieren hält die Reste frisch und hat einen Nebeneffekt: Eiskristalle beschädigen die Zellwände, sodass die Aromen beim Auskochen leichter ins Wasser übergehen.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0, "hinweis": "Kostet nur Energie zum Kochen – die Zutaten wären sonst Abfall."},
+ "zeit": {"ueblich_min": null, "kniff_min": 60},
+ "kaufen": [],
+ "grenzen": "Kohl, Brokkoli und Rosenkohl machen die Brühe schweflig-bitter, Rote Bete färbt alles rot, viele Kartoffelschalen machen sie trüb. Nur gewaschene Reste verwenden – nichts Welkes, Faules oder Schimmliges. Ohne Salz schmeckt sie flacher als Pulverbrühe, deshalb am Ende kräftig abschmecken.",
+ "gefahr": "keine",
+ "sicherheitshinweis": null,
+ "mythos": false,
+ "bild": null,
+ "quellen": [
+  {"titel": "Wikipedia: Brühe", "url": "https://de.wikipedia.org/wiki/Br%C3%BChe"}
+ ],
+ "beleg": "aus_wissen",
+ "beste_wahl": false
+},
+{
+ "id": "k28",
+ "unterthema": "reste",
+ "titel": "Der beste Bratreis ist von gestern",
+ "ziel": "Gebratener Reis, der körnig und leicht knusprig wird statt matschig.",
+ "ueblicher_weg": "Frisch gekochten, warmen Reis in die Pfanne geben – er klebt und wird breiig.",
+ "kniff": "Reis vom Vortag nehmen – richtig schnell abgekühlt und im Kühlschrank gelagert. Er ist trockener und fester, die Körner bleiben einzeln.",
+ "schritte": [
+  "Übrigen Reis direkt nach dem Essen flach in einer Dose ausbreiten, damit er schnell abkühlt, und spätestens nach einer Stunde in den Kühlschrank stellen.",
+  "Am nächsten Tag verwenden.",
+  "Pfanne oder Wok sehr heiß werden lassen, Öl dazugeben, den kalten Reis mit den Fingern zerkrümeln und hineingeben.",
+  "Unter Rühren braten, bis der Reis durch und durch dampfend heiß ist; dann Gemüse, Ei und Sojasoße dazu."
+ ],
+ "warum": "Beim Abkühlen ordnet sich die aufgequollene Reisstärke wieder neu (Retrogradation) – die Körner werden fester. Zugleich trocknet die Oberfläche im Kühlschrank etwas ab. Feste, trockene Körner kleben nicht aneinander, nehmen das Öl gleichmäßig auf und bekommen Röstaromen, statt im eigenen Dampf weich zu werden.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0, "hinweis": "Verwertet Reisreste, die sonst weggeworfen würden."},
+ "zeit": {"ueblich_min": null, "kniff_min": 10},
+ "kaufen": [],
+ "grenzen": "Reis, der stundenlang warm herumstand oder älter als ein bis zwei Tage ist, gehört nicht in die Pfanne, sondern in den Müll.",
+ "gefahr": "vorsicht",
+ "sicherheitshinweis": "Reis enthält oft Sporen von Bacillus cereus, die das Kochen überleben. Zwischen etwa 7 und 48 °C können sie auskeimen und Giftstoffe bilden, die beim Aufwärmen nicht sicher zerstört werden. Deshalb: Reis schnell abkühlen (innerhalb einer Stunde), im Kühlschrank bei höchstens 7 °C lagern, innerhalb von ein bis zwei Tagen verbrauchen und beim Braten durch und durch heiß werden lassen. Nie lange lauwarm stehen lassen.",
+ "mythos": false,
+ "bild": null,
+ "quellen": [
+  {"titel": "BfR: Verbrauchertipps – Schutz vor lebensmittelbedingten Erkrankungen durch bakterielle Toxine", "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-erkrankungen-durch-bakterielle-toxine.pdf"},
+  {"titel": "Pharmazeutische Zeitung: Fried-Rice-Syndrom vermeiden", "url": "https://www.pharmazeutische-zeitung.de/fried-rice-syndrom-vermeiden-165908/"}
+ ],
+ "beleg": "geprüft",
+ "beleg_hinweis": "Hygieneregeln geprüft; die Erklärung zur Textur ist allgemeines Küchenwissen.",
+ "beste_wahl": true
+},
+{
+ "id": "k29",
+ "unterthema": "reste",
+ "titel": "Schlappes Gemüse wieder knackig",
+ "ziel": "Welken Salat, weiche Möhren, Radieschen oder Sellerie wieder knackig machen.",
+ "ueblicher_weg": "Wegwerfen.",
+ "kniff": "Das Gemüse 15–30 Minuten in eiskaltes Wasser legen.",
+ "schritte": [
+  "Welke Blätter oder Gemüsestücke putzen, Möhren und Sellerie am Ende frisch anschneiden.",
+  "In eine Schüssel mit kaltem Wasser und ein paar Eiswürfeln legen.",
+  "15–30 Minuten liegen lassen, dann gut abtropfen oder trockenschleudern."
+ ],
+ "warum": "Pflanzenzellen sind knackig, wenn sie prall mit Wasser gefüllt sind – der Wasserdruck in der Zelle (Turgor) spannt die Zellwände wie bei einem aufgepumpten Ball. Welkes Gemüse hat Wasser verloren, die Zellen sind schlaff, aber meist noch intakt. Im Wasserbad strömt durch Osmose Wasser zurück in die Zellen, und sie werden wieder prall. Der frische Anschnitt öffnet den Weg ins Gewebe.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0, "hinweis": "Rettet Gemüse, das sonst im Müll landen würde."},
+ "zeit": {"ueblich_min": null, "kniff_min": 30},
+ "kaufen": [],
+ "grenzen": "Hilft nur, wenn das Gemüse bloß Wasser verloren hat. Matschiges, faulig riechendes oder schimmliges Gemüse wird davon nicht wieder gut. Nicht stundenlang im Wasser liegen lassen.",
+ "gefahr": "keine",
+ "sicherheitshinweis": null,
+ "mythos": false,
+ "bild": null,
+ "quellen": [
+  {"titel": "Wikipedia: Turgor", "url": "https://de.wikipedia.org/wiki/Turgor"}
+ ],
+ "beleg": "aus_wissen",
+ "beste_wahl": false
+}
+]
