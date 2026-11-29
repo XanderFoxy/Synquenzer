@@ -24,15 +24,51 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 800, "einheit": "g", "zutat": "mehligkochende Kartoffeln"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
-    {"menge": 1.5, "einheit": "l", "zutat": "Wasser"},
-    {"menge": 250, "einheit": "g", "zutat": "Grünkohl oder Couve-galega, ohne Stiele"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Chouriço oder andere Räucherwurst (ca. 150 g)"},
-    {"menge": 60, "einheit": "ml", "zutat": "Olivenöl"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"}
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Grünkohl oder Couve-galega, ohne Stiele"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Chouriço oder andere Räucherwurst (ca. 150 g)"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -46,9 +82,18 @@
    "zeit_min": 40,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Caldo verde – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Caldo_verde"},
-    {"titel": "Caldo verde – Wikipedia (deutsch)", "url": "https://de.wikipedia.org/wiki/Caldo_verde"},
-    {"titel": "O que têm o Pastel de Belém e o Caldo Verde em comum? (Sieben Wunder 2011) – Marketeer", "url": "https://marketeer.sapo.pt/?p=18789"}
+    {
+     "titel": "Caldo verde – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Caldo_verde"
+    },
+    {
+     "titel": "Caldo verde – Wikipedia (deutsch)",
+     "url": "https://de.wikipedia.org/wiki/Caldo_verde"
+    },
+    {
+     "titel": "O que têm o Pastel de Belém e o Caldo Verde em comum? (Sieben Wunder 2011) – Marketeer",
+     "url": "https://marketeer.sapo.pt/?p=18789"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Außerhalb Portugals vor allem in portugiesischen Gemeinden (Brasilien, Frankreich, Nordamerika) verbreitet, nicht allgemein weltbekannt."
@@ -73,14 +118,46 @@
     }
    ],
    "zutaten": [
-    {"menge": 1.2, "einheit": "kg", "zutat": "frische, ganze Sardinen (ca. 16–20 Stück)"},
-    {"menge": 3, "einheit": "EL", "zutat": "grobes Meersalz"},
-    {"menge": 4, "einheit": "Scheiben", "zutat": "Bauernbrot oder Maisbrot (broa)"},
-    {"menge": 800, "einheit": "g", "zutat": "kleine Kartoffeln (Beilage)"},
-    {"menge": 3, "einheit": "Stk", "zutat": "rote oder grüne Paprika (Salat)"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, in Ringen (Salat)"},
-    {"menge": 4, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 1, "einheit": "EL", "zutat": "Weißweinessig"}
+    {
+     "menge": 1.2,
+     "einheit": "kg",
+     "zutat": "frische, ganze Sardinen (ca. 16–20 Stück)"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "grobes Meersalz"
+    },
+    {
+     "menge": 4,
+     "einheit": "Scheiben",
+     "zutat": "Bauernbrot oder Maisbrot (broa)"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "kleine Kartoffeln (Beilage)"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "rote oder grüne Paprika (Salat)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel, in Ringen (Salat)"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Weißweinessig"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -95,9 +172,18 @@
    "zeit_min": 50,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Sardine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Sardine"},
-    {"titel": "National dish – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/National_dish"},
-    {"titel": "O que têm o Pastel de Belém e o Caldo Verde em comum? (Sieben Wunder 2011) – Marketeer", "url": "https://marketeer.sapo.pt/?p=18789"}
+    {
+     "titel": "Sardine – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Sardine"
+    },
+    {
+     "titel": "National dish – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/National_dish"
+    },
+    {
+     "titel": "O que têm o Pastel de Belém e o Caldo Verde em comum? (Sieben Wunder 2011) – Marketeer",
+     "url": "https://marketeer.sapo.pt/?p=18789"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Gegrillte Sardinen gibt es rund ums Mittelmeer; als portugiesisches Gericht ist es vor allem Reisenden bekannt, nicht weltweit verbreitet."
@@ -122,20 +208,76 @@
     }
    ],
    "zutaten": [
-    {"menge": 600, "einheit": "g", "zutat": "Rinderbrust oder Rinderbein"},
-    {"menge": 400, "einheit": "g", "zutat": "Schweinerippchen oder Schweinebauch"},
-    {"menge": 4, "einheit": "Stk", "zutat": "Hähnchenkeulen"},
-    {"menge": 150, "einheit": "g", "zutat": "geräucherter Speck am Stück"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Chouriço"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Morcela (Blutwurst)"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Farinheira (nach Wunsch)"},
-    {"menge": 6, "einheit": "Stk", "zutat": "mittelgroße Kartoffeln"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Möhren"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Weiße Rüben"},
-    {"menge": 0.5, "einheit": "Stk", "zutat": "Wirsing"},
-    {"menge": 200, "einheit": "g", "zutat": "Grünkohl oder Spitzkohl"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 4, "einheit": "l", "zutat": "Wasser"}
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Rinderbrust oder Rinderbein"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Schweinerippchen oder Schweinebauch"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "Hähnchenkeulen"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "geräucherter Speck am Stück"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Chouriço"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Morcela (Blutwurst)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Farinheira (nach Wunsch)"
+    },
+    {
+     "menge": 6,
+     "einheit": "Stk",
+     "zutat": "mittelgroße Kartoffeln"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Möhren"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Weiße Rüben"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk",
+     "zutat": "Wirsing"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Grünkohl oder Spitzkohl"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 4,
+     "einheit": "l",
+     "zutat": "Wasser"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -149,14 +291,23 @@
    "zeit_min": 180,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Cozido à portuguesa – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cozido_%C3%A0_portuguesa"},
-    {"titel": "National dish – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/National_dish"}
+    {
+     "titel": "Cozido à portuguesa – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Cozido_%C3%A0_portuguesa"
+    },
+    {
+     "titel": "National dish – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/National_dish"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Portugal ein Klassiker, im Ausland kaum bekannt."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Puddingtörtchen (Pastel de nata)", "grund": "Wird weltweit in Bäckereien und Cafés verkauft – von Macau und Hongkong über Europa bis Amerika – und ist unter seinem portugiesischen Namen bekannt."}
+  {
+   "gericht": "Puddingtörtchen",
+   "grund": "Wird weltweit in Bäckereien und Cafés verkauft – von Macau und Hongkong über Europa bis Amerika – und ist unter seinem portugiesischen Namen bekannt."
+  }
  ]
 }

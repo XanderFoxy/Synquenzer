@@ -42,3 +42,18 @@
 - Betty Edwards, Drawing on the Right Side of the Brain 1979, 4. Aufl.; "dominant book on its subject, standard text in many art schools", übersetzt u. a. ins Deutsche (en.wikipedia). dt. Titel "Garantiert zeichnen lernen" (Rowohlt) aus Wissen
 - Kimon Nicolaïdes (1891–1938): The Natural Way to Draw (1941), "widely used"; Kontur, Geste, Masse, Gedächtniszeichnen (en.wikipedia)
 - Andrew Loomis (1892–1959): Lehrbücher, Titan-Faksimiles 2011–2013 (en.wikipedia)
+## Frei/gemeinfrei (aus Wikipedia-Vorlagen belegt; gutenberg.org/imslp/wikisource/commons per Netz NICHT erreichbar, Links aus Wikipedia-Vorlagen übernommen)
+- Mrs Beeton: Project Gutenberg Nr. 10136 (en.wikipedia {{gutenberg|no=10136}})
+- Lilli Lehmann, How to Sing (engl. von Meine Gesangskunst 1902, Übers. Richard Aldrich): Project Gutenberg Nr. 19116; Lehmann gest. 1929
+- Ruskin: Gutenberg-Autorenseite id 359 (Elements of Drawing 1857)
+- Beyer: IMSLP Category:Beyer,_Ferdinand
+- Davidis: de.wikisource Autorenseite (Vorlage Wikisource im Artikel)
+- Seneca De brevitate vitae: la.wikisource (lat.)
+- Harald Mante: "Bildaufbau" Otto Maier 1969 (Lizenzen 5 Sprachen); "Das Foto – Bildaufbau und Farbdesign" Verlag Photographie 2000, 2. Aufl. 2007 ISBN 978-3-933131-94-2, nominiert Dt. Fotobuchpreis 2008; überträgt Bauhaus-Gestaltung (Kandinsky, Klee, Itten) auf Fotografie (de.wikipedia)
+- Manuel García II (1805–1906): Erfinder Laryngoskop 1854; Traité complet de l'art du chant 1840/1847 (en.wikipedia)
+## Bilder (Lizenz per en.wikipedia API imageinfo geprüft)
+- Beeton Titelseite: https://commons.wikimedia.org/wiki/File:Title_page_of_%27Household_Management%27_Wellcome_L0042710.jpg  Public domain (Wellcome)
+- John Ruskin 1863 (W. & D. Downey): Public domain
+- Lilli Lehmann.jpg: Public domain, unattributed
+- Kimon Nicolaides 1930s (Ben Ross zugeschr.): Public domain
+- Cover Schulkochbuch 1911 (E. Henneking): "Copyrighted free use"

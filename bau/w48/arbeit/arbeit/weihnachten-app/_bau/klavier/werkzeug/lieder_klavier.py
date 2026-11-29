@@ -51,7 +51,7 @@ L(id='o-du-froehliche', titel='O du fröhliche (leichte Klavierfassung)',
      "c4 h a g c a g f e2 d c1",
   text='O du fröh -- li -- che, _ o du se -- li -- ge, _ gna -- den -- brin -- gen -- de Weih -- nachts -- zeit! '
        'Welt _ ging ver -- lo -- _ ren, Christ _ ist ge -- bo -- _ ren: Freu -- _ e, _ freu -- e dich, o Chris -- ten -- heit!',
-  akkorde='C:8 F:8 | G7:8 C:8 | C:8 F:8 | G7:8 C:8 | C | F:8 C:8 | G:8 F:8 | C | G | G7 | C | C | C:8 F:8 | F:8 G7:8 | C:8 G7:8 | C')
+  akkorde='C:8 F:8 | G7:8 C:8 | C:8 F:8 | G7:8 C:8 | C | F:8 G:8 | G:8 F:8 | C | G | G7 | C | C | C:8 F:8 | F:8 G7:8 | C:8 G7:8 | C')
 
 L(id='leise-rieselt-der-schnee', titel='Leise rieselt der Schnee (leichte Klavierfassung)',
   urheber=[('composer', 'Melodie: Volksweise bzw. Eduard Ebel zugeschrieben (unbelegt)'), ('lyricist', 'Eduard Ebel (1895)')],

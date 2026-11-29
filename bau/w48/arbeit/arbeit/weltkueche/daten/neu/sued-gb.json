@@ -1,0 +1,3522 @@
+{
+ "laender": [
+  {
+   "land": "Italien",
+   "iso2": "IT",
+   "referenz": {
+    "name_des_gerichts": "Neapolitanische Pizza (Pizza napoletana)",
+    "schon_vorhanden": true,
+    "warum": "Italien hat kein amtliches Nationalgericht. Pizza und Pasta gelten im In- und Ausland als Inbegriff der italienischen Küche; die neapolitanische Pizza ist seit 2010 als garantiert traditionelle Spezialität in der EU eingetragen, und die Kunst der neapolitanischen Pizzaioli steht seit 2017 auf der UNESCO-Liste. Ehrlich: Viele Italiener würden eher ein Nudelgericht nennen – deshalb stehen hier mehrere Pasta-Klassiker gleichrangig daneben.",
+    "quelle": "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722 ; https://en.wikipedia.org/wiki/National_dish"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Tagliatelle mit Ragù alla bolognese",
+     "original": "Tagliatelle al ragù alla bolognese",
+     "kurz": "Breite Eiernudeln mit einem stundenlang geschmorten Fleischragù aus Rind, Pancetta, Weißwein, Milch und nur wenig Tomate. International als „Spaghetti Bolognese“ bekannt – in Bologna isst man das Ragù aber mit frischen Tagliatelle, nicht mit Spaghetti.",
+     "herkunft": "Fleischragùs zur Pasta tauchen in der Gegend um Bologna im späten 18. Jahrhundert auf: Ein frühes Rezept stammt von Alberto Alvisi, dem Koch des Kardinals Barnaba Chiaramonti (später Papst Pius VII.) in Imola. Pellegrino Artusi veröffentlichte 1891 in seinem Kochbuch „Maccheroni alla bolognese“ – noch ganz ohne Tomate. Am 17. Oktober 1982 hinterlegte die Accademia Italiana della Cucina eine Referenzfassung des „klassischen Ragù alla bolognese“ bei der Handelskammer Bologna; im April 2023 folgte eine überarbeitete Fassung. Die Accademia betont selbst, dass es nicht das einzig mögliche Rezept ist. „Spaghetti Bolognese“ entstand außerhalb Italiens, vermutlich unter Auswanderern; ein frühes Beispiel ist ein amerikanisches Kochbuch von 1917.",
+     "urrezept": "Gehacktes Rindfleisch und fein gewürfelte Pancetta werden mit einem Soffritto aus Zwiebel, Möhre und Staudensellerie angebraten, mit trockenem Weißwein abgelöscht, mit etwas Tomatenmark oder Passata und Brühe sehr langsam geschmort; Milch macht das Ragù mild. Kein Knoblauch, keine Kräuter.",
+     "heute": "In Bologna gehört das Ragù zu frischen Tagliatelle und in die grüne Lasagne. Weltweit kocht man es meist tomatenreicher und kürzer, oft mit Spaghetti – als „Spag Bol“ ist es etwa in Großbritannien und Australien ein Alltagsessen.",
+     "echt_tipps": [
+      "Breite, frische Eiernudeln statt Spaghetti – sie halten die Soße",
+      "Wenig Tomate: Das Ragù ist braun-rot, keine Tomatensoße mit Fleisch",
+      "Weißwein, nicht Rotwein; Milch gegen Ende",
+      "Mindestens zwei, besser drei Stunden leise köcheln lassen",
+      "Kein Knoblauch, kein Oregano, kein Basilikum"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Accademia Italiana della Cucina (Bologna)",
+       "was": "Hinterlegte 1982 und erneut 2023 eine Referenzfassung bei der Handelskammer Bologna."
+      },
+      {
+       "wer": "Pellegrino Artusi",
+       "was": "Beschrieb 1891 in „La scienza in cucina e l'arte di mangiar bene“ eine frühe Bologneser Fleischsoße für Makkaroni."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Rinderhack, grob (aus Bauch oder Schulter)"
+      },
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Pancetta, fein gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel (ca. 60 g), fein gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Möhre (ca. 60 g), fein gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stange",
+       "zutat": "Staudensellerie (ca. 60 g), fein gewürfelt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "trockener Weißwein"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Tomatenpassata (oder 2 EL Tomatenmark)"
+      },
+      {
+       "menge": 300,
+       "einheit": "ml",
+       "zutat": "Fleischbrühe, heiß"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Vollmilch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "frische Eier-Tagliatelle (oder 320 g getrocknete)"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Parmigiano Reggiano, gerieben"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Pancetta im Olivenöl in einem schweren Topf bei mittlerer Hitze 5 Minuten auslassen.",
+      "Zwiebel, Möhre und Sellerie zugeben und 8–10 Minuten weich dünsten, ohne dass sie braun werden.",
+      "Das Hackfleisch zugeben, mit dem Kochlöffel zerkleinern und 8–10 Minuten braten, bis es nicht mehr rosa ist und leise brutzelt.",
+      "Mit dem Weißwein ablöschen und einkochen lassen, bis der Alkoholgeruch verflogen ist (etwa 3 Minuten).",
+      "Passata und die Hälfte der Brühe einrühren, salzen und pfeffern. Halb zugedeckt bei kleinster Hitze 2½ Stunden leise köcheln lassen; wird es zu trocken, etwas Brühe nachgießen.",
+      "In der letzten halben Stunde die Milch nach und nach einrühren. Das Ragù soll dick und glänzend sein, nicht wässrig.",
+      "Tagliatelle in reichlich Salzwasser nach Packungsangabe kochen (frische 2–3 Minuten), abgießen und eine Tasse Kochwasser aufheben.",
+      "Nudeln im Topf mit dem Ragù mischen, bei Bedarf mit einem Schuss Kochwasser geschmeidig machen und mit Parmigiano servieren."
+     ],
+     "zeit_min": 190,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Ragù alla bolognese – Rezept der Accademia Italiana della Cucina (Fassung 2023, PDF)",
+       "url": "https://accademiaitalianadellacucina.it/sites/default/files/Rag%C3%B9%20alla%20bolognese%20-%20ricetta%20aggiornata%2020%20aprile%202023.pdf"
+      },
+      {
+       "titel": "Ragù alla bolognese – Bologna Welcome (Tourismus Bologna)",
+       "url": "https://www.bolognawelcome.com/en/home/live/food-drink/gastronomic-tradition/traditional-recipes/ragu-alla-bolognese"
+      },
+      {
+       "titel": "Bolognese sauce – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"
+      },
+      {
+       "titel": "Sauce Bolognese – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Sauce_Bolognese"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „Spaghetti Bolognese“ eines der weltweit meistgekochten Nudelgerichte – in Restaurants, Kantinen, Fertigsoßen und Kochbüchern auf allen Kontinenten."
+    },
+    {
+     "name": "Lasagne nach Bologneser Art",
+     "original": "Lasagne verdi alla bolognese",
+     "kurz": "Grüne Nudelplatten, Schicht um Schicht mit Ragù, Béchamel und Parmigiano, im Ofen goldbraun überbacken – das Sonntagsessen der Emilia-Romagna.",
+     "herkunft": "Breite Teigplatten heißen schon in der Antike ähnlich (griechisch „laganon“, lateinisch „laganum“). Ein mittelalterliches Kochbuch aus Süditalien, der „Liber de coquina“ (um 1300), beschreibt bereits gekochte Teigblätter, die mit Käse geschichtet werden. Die Bologneser Form mit Fleischragù und Béchamel setzte sich erst viel später durch; typisch für Bologna ist, dass der Nudelteig mit Spinat grün gefärbt wird. Daneben gibt es eigene Lasagne-Traditionen, etwa die neapolitanische Karnevals-Lasagne mit Ricotta und kleinen Fleischbällchen.",
+     "urrezept": "Grüne Eiernudelplatten (mit Spinat) werden kurz vorgegart und abwechselnd mit Ragù alla bolognese, Béchamelsoße und geriebenem Parmigiano geschichtet, dann im Ofen gebacken, bis die Oberfläche knusprig ist.",
+     "heute": "Weltweit eines der bekanntesten Ofengerichte, oft mit Tomatensoße, Mozzarella oder als vegetarische Variante; in Italien gibt es viele regionale Formen.",
+     "echt_tipps": [
+      "Ragù nach Bologneser Art, nicht Tomatensoße mit Hack",
+      "Béchamel und Parmigiano statt Mozzarella oder Cheddar",
+      "Viele dünne Schichten statt weniger dicker",
+      "Vor dem Anschneiden 15 Minuten ruhen lassen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Neapel",
+       "was": "Lasagna di Carnevale mit Ricotta, kleinen Fleischbällchen und Tomatenragù – das süditalienische Gegenstück."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Rinderhack, grob (Ragù)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Pancetta, fein gewürfelt (Ragù)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, fein gewürfelt (Ragù)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Möhre, fein gewürfelt (Ragù)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stange",
+       "zutat": "Staudensellerie, fein gewürfelt (Ragù)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Olivenöl (Ragù)"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "trockener Weißwein (Ragù)"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Tomatenpassata (Ragù)"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Fleischbrühe (Ragù)"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Vollmilch (Ragù)"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "grüne Lasagneplatten (frisch oder getrocknet)"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Butter (Béchamel)"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Weizenmehl (Béchamel)"
+      },
+      {
+       "menge": 800,
+       "einheit": "ml",
+       "zutat": "Vollmilch (Béchamel)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss, frisch gerieben"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Parmigiano Reggiano, gerieben"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "Butter für die Form und in Flöckchen"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Für das Ragù Pancetta im Olivenöl auslassen, Zwiebel, Möhre und Sellerie 10 Minuten weich dünsten, das Hack krümelig braten, mit Wein ablöschen, Passata, Brühe und 1 TL Salz zugeben und halb zugedeckt 2½ Stunden leise köcheln; in der letzten halben Stunde die Milch einrühren. Das Ragù kann auch am Vortag gekocht werden.",
+      "Für die Béchamel die Butter schmelzen, das Mehl einrühren und 2 Minuten anschwitzen, ohne dass es braun wird.",
+      "Die Milch nach und nach mit dem Schneebesen einrühren und unter Rühren 8–10 Minuten köcheln lassen, bis die Soße cremig ist. Mit Salz und Muskat würzen.",
+      "Backofen auf 190 °C Ober-/Unterhitze vorheizen. Frische Lasagneplatten 1 Minute in Salzwasser vorgaren und auf einem Tuch abtropfen lassen (getrocknete nach Packung).",
+      "Eine gebutterte Auflaufform (ca. 20 × 30 cm) mit etwas Béchamel ausstreichen. Dann schichten: Platten, Ragù, Béchamel, Parmigiano – fünf- bis sechsmal wiederholen.",
+      "Mit Béchamel, reichlich Parmigiano und Butterflöckchen abschließen.",
+      "35–40 Minuten backen, bis die Oberfläche goldbraun und am Rand knusprig ist.",
+      "15 Minuten ruhen lassen, dann in Stücke schneiden."
+     ],
+     "zeit_min": 240,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Lasagna – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Lasagna"
+      },
+      {
+       "titel": "Bolognese sauce – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"
+      },
+      {
+       "titel": "Lasagne – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Lasagne"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Lasagne ist auf allen Kontinenten in Restaurants, Kantinen und als Fertiggericht verbreitet und praktisch überall unter diesem Namen bekannt."
+    },
+    {
+     "name": "Mailänder Safranrisotto",
+     "original": "Risotto alla milanese",
+     "kurz": "Goldgelber Risotto mit Safran, Butter, Rindermark und Grana – cremig wie eine Welle, oft zusammen mit Ossobuco serviert.",
+     "herkunft": "Reis wird in der Poebene seit dem späten Mittelalter angebaut. Eine beliebte Legende erzählt, ein flämischer Glasmaler, der am Mailänder Dom arbeitete und Safran als Farbstoff benutzte, habe ihn bei einer Hochzeit in ein Reisgericht gegeben – belegt ist das nicht. Das erste Rezept, das man als Risotto erkennt, stammt von 1809: Reis in Butter angeröstet, mit Mark, Zwiebel und nach und nach zugegossener Brühe mit Safran. Wer das Gericht erfunden hat, lässt sich nicht sagen.",
+     "urrezept": "Rundkornreis wird in Butter mit Zwiebel und Rindermark angeröstet, mit Weißwein abgelöscht und unter Rühren nach und nach mit heißer Fleischbrühe gegart; Safran gibt Farbe und Duft. Zum Schluss werden kalte Butter und geriebener Käse kräftig eingerührt (mantecatura).",
+     "heute": "In Mailand oft als „risotto giallo“ bezeichnet und klassisch zum geschmorten Kalbshaxen-Gericht Ossobuco serviert. Reste werden am nächsten Tag als knuspriger Reiskuchen (risotto al salto) gebraten.",
+     "echt_tipps": [
+      "Reis nicht waschen – die Stärke macht ihn cremig",
+      "Carnaroli oder Vialone Nano statt gewöhnlichem Milchreis",
+      "Brühe immer heiß und in kleinen Mengen zugießen",
+      "Echter Safran (Fäden oder Pulver), kein Kurkuma",
+      "Zum Schluss vom Herd nehmen und kalte Butter mit Käse einrühren"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Mailänder Tradition",
+       "was": "Risotto alla milanese mit Ossobuco als gemeinsames Hauptgericht – eine der wenigen Ausnahmen von der italienischen Folge erster und zweiter Gang."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 320,
+       "einheit": "g",
+       "zutat": "Risottoreis (Carnaroli oder Vialone Nano)"
+      },
+      {
+       "menge": 1.2,
+       "einheit": "l",
+       "zutat": "Rinder- oder Fleischbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel, sehr fein gehackt"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Rindermark (nach Wunsch; sonst mehr Butter)"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Butter, davon 40 g kalt gewürfelt"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "trockener Weißwein"
+      },
+      {
+       "menge": 0.2,
+       "einheit": "g",
+       "zutat": "Safranfäden oder -pulver"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Grana Padano oder Parmigiano Reggiano, gerieben"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Die Brühe in einem Topf erhitzen und am Siedepunkt halten. Den Safran in einer kleinen Tasse mit 3 EL heißer Brühe einweichen.",
+      "20 g Butter und das Mark in einem breiten Topf schmelzen, die Zwiebel darin 5 Minuten glasig dünsten.",
+      "Den Reis zugeben und 2 Minuten unter Rühren rösten, bis die Körner glasig glänzen.",
+      "Mit dem Wein ablöschen und rühren, bis er aufgesogen ist.",
+      "Jeweils eine Kelle heiße Brühe zugießen und unter häufigem Rühren einkochen lassen, bevor die nächste folgt. Nach etwa 10 Minuten den Safran mit seiner Flüssigkeit einrühren.",
+      "Nach insgesamt 16–18 Minuten ist der Reis cremig, aber im Kern noch bissfest. Leicht flüssig lassen.",
+      "Vom Herd nehmen, die kalte Butter und den Käse kräftig einrühren, 2 Minuten zugedeckt ruhen lassen und sofort auf flachen Tellern servieren."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Risotto – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Risotto_alla_milanese"
+      },
+      {
+       "titel": "Risotto – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Risotto"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Risotto als Gattung ist weltbekannt; die Mailänder Safranfassung selbst kennt man außerhalb Italiens aber vor allem aus italienischen Restaurants und Kochbüchern – nach dem einheitlichen Maßstab nicht weltweit verbreitet."
+    },
+    {
+     "name": "Trofie mit Genueser Pesto",
+     "original": "Trofie al pesto (pesto alla genovese)",
+     "kurz": "Kleine gedrehte Nudeln aus Ligurien mit einer im Mörser geriebenen Soße aus Basilikum, Pinienkernen, Knoblauch, Käse und Olivenöl – oft mit Kartoffeln und grünen Bohnen.",
+     "herkunft": "Pesto kommt aus Genua und der ligurischen Küste; der Name kommt von „pestare“, zerstoßen. Mit Knoblauch und Käse zerriebene Kräutersoßen sind alt, Basilikum als Hauptzutat ist aber erst seit den 1850er-Jahren belegt – in den genuesischen Kochbüchern von Emanuele Rossi (1852) und Giovanni Battista Ratto (1863). Das Basilikum aus Ligurien ist als „Basilico Genovese“ in der EU geschützt (g. U.), und in Genua wird regelmäßig eine Weltmeisterschaft im Pesto-Mörsern ausgetragen. Klassisch dazu sind Trofie oder Trenette, in Ligurien gern mit Kartoffeln und grünen Bohnen im selben Topf gekocht.",
+     "urrezept": "Junge Basilikumblätter werden mit Knoblauch, grobem Salz und Pinienkernen im Marmormörser mit einem Holzstößel zerrieben, dann kommen Parmigiano und Pecorino (traditionell Fiore Sardo) und mildes ligurisches Olivenöl dazu – ohne Erhitzen.",
+     "heute": "Pesto gibt es weltweit im Glas; frisch gemörsert schmeckt es deutlich anders. Varianten mit anderen Kräutern, Nüssen oder Tomate (Pesto rosso) sind eigene Soßen.",
+     "echt_tipps": [
+      "Junges, kleinblättriges Basilikum, Blätter trocken tupfen",
+      "Im Mörser reiben statt im Mixer – sonst wird es bitter und dunkel",
+      "Pesto nie erhitzen, nur mit der heißen Pasta und etwas Kochwasser mischen",
+      "Mildes Olivenöl, nicht scharf-pfeffrig"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Campionato Mondiale di Pesto Genovese al Mortaio (Genua)",
+       "was": "Wettbewerb, bei dem Teilnehmer aus vielen Ländern Pesto im Marmormörser zubereiten."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Basilikumblätter (junge, kleine Blätter)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "grobes Meersalz"
+      },
+      {
+       "menge": 15,
+       "einheit": "g",
+       "zutat": "Pinienkerne"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Parmigiano Reggiano, fein gerieben"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "Pecorino (z. B. Fiore Sardo), fein gerieben"
+      },
+      {
+       "menge": 80,
+       "einheit": "ml",
+       "zutat": "mildes Olivenöl extra vergine"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Trofie oder Trenette"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "festkochende Kartoffeln, in kleinen Würfeln (nach Wunsch)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "grüne Bohnen, in Stücken (nach Wunsch)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Knoblauch mit dem groben Salz im Mörser zu einer Paste reiben.",
+      "Die Basilikumblätter portionsweise zugeben und mit kreisenden Bewegungen gegen die Mörserwand reiben, bis eine grüne Creme entsteht.",
+      "Pinienkerne zugeben und mitreiben, dann beide Käsesorten einarbeiten.",
+      "Zum Schluss das Olivenöl in dünnem Strahl einrühren. Das Pesto beiseitestellen – nicht erhitzen.",
+      "Kartoffeln in reichlich Salzwasser 5 Minuten vorkochen, dann Nudeln und Bohnen dazugeben und alles zusammen bissfest garen.",
+      "Abgießen, dabei eine halbe Tasse Kochwasser auffangen.",
+      "Nudeln, Kartoffeln und Bohnen in einer Schüssel mit dem Pesto und 2–3 EL Kochwasser mischen, bis alles cremig glänzt. Sofort servieren."
+     ],
+     "zeit_min": 35,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Pesto – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Pesto"
+      },
+      {
+       "titel": "Pesto – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Pesto"
+      },
+      {
+       "titel": "Trofie – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Trofie"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Pesto wird auf allen Kontinenten im Supermarkt verkauft und ist unter diesem Namen weltweit bekannt."
+    },
+    {
+     "name": "Tiramisu",
+     "original": "Tiramisù",
+     "kurz": "Löffelbiskuits in Espresso getränkt, dazu eine Creme aus Mascarpone, Eigelb und Zucker, mit Kakao bestäubt – das Dessert, das „zieh mich hoch“ heißt.",
+     "herkunft": "Tiramisù ist erstaunlich jung und seine Herkunft umstritten. Venetien verweist auf das Restaurant Le Beccherie in Treviso, wo es in den 1960er- oder frühen 1970er-Jahren auf die Karte kam; das Rezept des Hauses wurde 2010 bei der Accademia Italiana della Cucina hinterlegt. Friaul verweist auf frühere Schichtdesserts, etwa im Hotel Roma in Tolmezzo, wo eine Rechnung von 1959 als Beleg angeführt wird. Beide Regionen haben ihren Anspruch auch behördlich angemeldet; ein schriftlicher Beweis, der den Streit eindeutig entscheidet, fehlt. Weltweit bekannt wurde das Dessert ab den 1980er-Jahren.",
+     "urrezept": "Eigelb wird mit Zucker cremig aufgeschlagen und mit Mascarpone verrührt; Löffelbiskuits werden kurz in kalten Espresso getaucht und mit der Creme geschichtet, obenauf Kakao. Die Treviser Fassung kommt ohne Alkohol und ohne Eischnee aus.",
+     "heute": "Viele Rezepte geben Marsala, Amaretto oder Eischnee dazu; es gibt Varianten mit Erdbeeren, Zitrone oder Pistazie. Der 21. März wird in Italien als Tiramisù-Tag gefeiert.",
+     "echt_tipps": [
+      "Biskuits nur kurz eintauchen, sonst zerfallen sie",
+      "Espresso vorher abkühlen lassen",
+      "Mindestens 6 Stunden, besser über Nacht kühlen",
+      "Kakao erst kurz vor dem Servieren darübersieben"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Le Beccherie (Treviso)",
+       "was": "Gilt in Venetien als Geburtsort; die Hausfassung wurde 2010 bei der Accademia Italiana della Cucina hinterlegt."
+      },
+      {
+       "wer": "Hotel Roma (Tolmezzo, Friaul)",
+       "was": "Wird in Friaul als früherer Ursprung genannt; als Beleg gilt eine Rechnung von 1959."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "sehr frische Eier (Eigelb; siehe Hinweis in Schritt 1)"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Mascarpone, kalt"
+      },
+      {
+       "menge": 300,
+       "einheit": "ml",
+       "zutat": "starker Espresso, abgekühlt"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Löffelbiskuits (Savoiardi)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "ungesüßtes Kakaopulver"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Eier trennen. Hinweis: Die Creme enthält rohes Eigelb – nur ganz frische Eier verwenden; für Schwangere, Kleinkinder und ältere Menschen besser pasteurisiertes Ei nehmen.",
+      "Eigelb mit dem Zucker 5 Minuten hell und dickcremig aufschlagen.",
+      "Mascarpone löffelweise unterrühren, bis eine glatte Creme entsteht (nicht zu lange schlagen).",
+      "Den kalten Espresso in einen flachen Teller gießen. Die Löffelbiskuits nacheinander 1–2 Sekunden je Seite eintauchen und eine Form (ca. 20 × 25 cm) damit auslegen.",
+      "Die Hälfte der Creme darauf verstreichen, eine zweite Lage getränkter Biskuits auflegen und mit der restlichen Creme abschließen.",
+      "Abgedeckt mindestens 6 Stunden, besser über Nacht, kühl stellen.",
+      "Kurz vor dem Servieren dick mit Kakao bestäuben."
+     ],
+     "zeit_min": 30,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Tiramisu – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Tiramisu"
+      },
+      {
+       "titel": "Storia del tiramisù – Dissapore",
+       "url": "https://www.dissapore.com/cucina/storia-del-tiramisu/"
+      },
+      {
+       "titel": "Everything you need to know about Italy's tiramisu rivalry – Culture Trip",
+       "url": "https://theculturetrip.com/europe/italy/articles/everything-you-need-to-know-about-italys-tiramisu-rivalry"
+      },
+      {
+       "titel": "Tiramisu – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Tiramisu"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Steht weltweit auf Dessertkarten und im Kühlregal; eines der bekanntesten italienischen Wörter überhaupt."
+    },
+    {
+     "name": "Sizilianische Reisbällchen",
+     "original": "Arancine (Palermo) / Arancini (Catania)",
+     "kurz": "Knusprig frittierte Reisbällchen mit Safranreis, gefüllt mit Ragù und Erbsen oder Schinken und Käse – Siziliens berühmtestes Straßenessen.",
+     "herkunft": "Der Name bedeutet „kleine Orangen“, nach Form und Farbe. Oft heißt es, die Reisbällchen stammten aus dem 10. Jahrhundert, als Sizilien unter arabischer Herrschaft stand und Reis und Safran auf die Insel kamen – ein Beleg für das frittierte Bällchen aus dieser Zeit fehlt, und manche Forscher setzen den Ursprung erst im 18. Jahrhundert an. Auf Sizilien wird bis heute gestritten: In Palermo sagt man „arancina“ und formt sie rund, in Catania „arancino“ und oft spitz wie ein Kegel.",
+     "urrezept": "Mit Safran gekochter Rundkornreis wird mit Käse gebunden, abgekühlt, um eine Füllung aus Fleischragù mit Erbsen und Käse geformt, paniert und in heißem Öl frittiert.",
+     "heute": "In Bars und Imbissen auf ganz Sizilien, mit vielen Füllungen: Schinken und Mozzarella (al burro), Spinat, Pistazie oder Auberginen. In Palermo, Syrakus und Trapani isst man sie traditionell am 13. Dezember (Santa Lucia), wenn auf Brot und Pasta verzichtet wird.",
+     "echt_tipps": [
+      "Reis am Vortag kochen und gut auskühlen lassen – dann hält er die Form",
+      "Hände beim Formen mit Wasser anfeuchten",
+      "Panade aus dünnem Mehl-Wasser-Teig und feinen Semmelbröseln",
+      "In ausreichend heißem Öl (170–175 °C) frittieren"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Palermo und Catania",
+       "was": "Die beiden Städte streiten um Name und Form: rund und weiblich (arancina) gegen kegelförmig und männlich (arancino)."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Rundkornreis (z. B. Originario oder Arborio)"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Gemüse- oder Fleischbrühe"
+      },
+      {
+       "menge": 0.2,
+       "einheit": "g",
+       "zutat": "Safran"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Pecorino oder Caciocavallo, gerieben"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Rinderhack"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Tomatenpassata"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Erbsen (TK)"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Caciocavallo oder Mozzarella, gewürfelt"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Weizenmehl (Panade)"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Wasser (Panade)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "feine Semmelbrösel"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Pflanzenöl zum Frittieren"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Reis in der Brühe mit dem Safran zugedeckt bei kleiner Hitze 15–18 Minuten garen, bis die Flüssigkeit aufgesogen ist. Butter und geriebenen Käse unterrühren, auf einem Blech ausbreiten und vollständig abkühlen lassen (am besten über Nacht).",
+      "Für die Füllung Zwiebel im Olivenöl andünsten, Hack krümelig braten, Passata und Salz zugeben und 30 Minuten dick einkochen. Die Erbsen in den letzten 5 Minuten zugeben. Abkühlen lassen.",
+      "Mit feuchten Händen eine Portion Reis (ca. 80 g) flach drücken, 1 EL Ragù und einen Käsewürfel daraufsetzen und zu einer Kugel (oder einem Kegel) schließen.",
+      "Mehl und Wasser zu einem glatten, dünnen Teig verrühren. Jedes Bällchen darin wenden und dann rundum in Semmelbröseln wälzen.",
+      "Öl in einem hohen Topf auf 170–175 °C erhitzen. Die Bällchen portionsweise 4–5 Minuten goldbraun frittieren. Vorsicht mit heißem Öl: Topf höchstens zur Hälfte füllen.",
+      "Auf Küchenpapier abtropfen lassen und warm servieren."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "anspruchsvoll",
+     "quellen": [
+      {
+       "titel": "Arancini – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Arancini"
+      },
+      {
+       "titel": "Arancini – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Arancini"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Italiens vor allem in italienischen Lokalen und Feinkostläden bekannt, nicht allgemein verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Neapolitanische Pizza",
+     "grund": "Pizza ist eines der weltweit meistgegessenen Gerichte, auf allen Kontinenten unter diesem Namen bekannt; die neapolitanische Form ist ihr Ursprung."
+    },
+    {
+     "gericht": "Spaghetti Carbonara",
+     "grund": "Auf Speisekarten weltweit verbreitet und eines der bekanntesten Nudelgerichte überhaupt."
+    }
+   ]
+  },
+  {
+   "land": "San Marino",
+   "iso2": "SM",
+   "referenz": {
+    "name_des_gerichts": "Drei-Berge-Torte (Torta Tre Monti)",
+    "schon_vorhanden": true,
+    "warum": "San Marino hat kein amtliches Nationalgericht; seine Küche ähnelt stark der Küche der Nachbarregionen Emilia-Romagna und Marken. Die Torta Tre Monti, benannt nach den drei Türmen des Monte Titano aus dem Staatswappen, ist das bekannteste Erzeugnis des Landes und wird in Listen von Nationalgerichten als einziges für San Marino genannt. Als herzhaftes Gericht gelten die Nidi di rondine als typisch.",
+    "quelle": "https://en.wikipedia.org/wiki/Torta_Tre_Monti ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Schwalbennester",
+     "original": "Nidi di rondine",
+     "kurz": "Frische Nudelplatten, mit Schinken, Käse und Ragù gerollt, in Scheiben geschnitten und mit Tomatensoße und Béchamel überbacken – nebeneinander in der Form sehen sie aus wie Schwalbennester.",
+     "herkunft": "Die Nidi di rondine gelten als typisches Festtagsgericht San Marinos und der angrenzenden Romagna und Marken. Der Name kommt vom Aussehen: Die aufgerollten, in Scheiben geschnittenen Nudelplatten stehen spiralförmig nebeneinander in der Form wie kleine Nester. Gefüllt werden sie mit Schinken, Rindfleisch-Ragù oder Tomatensoße und viel Parmesan. Wer das Gericht erfunden hat und seit wann es so heißt, ist nicht dokumentiert.",
+     "urrezept": "Dünne Platten aus frischem Eiernudelteig werden mit Schinken, Käse und etwas Ragù oder Béchamel belegt, aufgerollt, in dicke Scheiben geschnitten, aufrecht in eine Form mit Tomatensoße gestellt, mit Béchamel und Parmesan bedeckt und gebacken.",
+     "heute": "Ein Sonntags- und Festtagsessen; in Restaurants in San Marino und der Umgebung von Rimini.",
+     "echt_tipps": [
+      "Frische, dünne Eiernudelplatten verwenden",
+      "Fest aufrollen, damit die Spirale beim Schneiden hält",
+      "Scheiben aufrecht und dicht nebeneinander in die Form stellen",
+      "Mit viel geriebenem Parmesan goldbraun überbacken"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "frische Lasagneplatten (Eiernudelteig, ca. 400 g)"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "gekochter oder geräucherter Schinken in dünnen Scheiben"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Fontina oder junger Käse in dünnen Scheiben"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Rinderhack (für das Ragù)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Tomatenpassata"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Butter (Béchamel)"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Weizenmehl (Béchamel)"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Vollmilch (Béchamel)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Parmigiano Reggiano, gerieben"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Zwiebel im Olivenöl andünsten, Hack krümelig braten, Passata und ½ TL Salz zugeben und 30 Minuten zu einem Ragù einkochen.",
+      "Für die Béchamel Butter schmelzen, Mehl einrühren, Milch nach und nach zugeben und unter Rühren 8 Minuten köcheln. Mit Muskat und Salz würzen.",
+      "Backofen auf 190 °C vorheizen. Den Boden einer Auflaufform mit einem Drittel des Ragùs bedecken.",
+      "Jede Nudelplatte dünn mit Béchamel bestreichen, mit Schinken und Käse belegen und etwas Ragù darauf verteilen. Von der langen Seite fest aufrollen.",
+      "Die Rollen in 4–5 cm dicke Scheiben schneiden und aufrecht, mit der Spirale nach oben, dicht nebeneinander in die Form stellen.",
+      "Restliches Ragù und die Béchamel darübergeben, mit Parmesan bestreuen.",
+      "30–35 Minuten backen, bis die Oberfläche goldbraun und die Ränder knusprig sind. 10 Minuten ruhen lassen."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Sammarinese cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+      },
+      {
+       "titel": "What's eaten where: San Marino – Cyprus Mail",
+       "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Ein regionales Festtagsgericht, außerhalb San Marinos und der Romagna kaum bekannt."
+    },
+    {
+     "name": "Bohnensuppe mit Schwarte",
+     "original": "Fagioli con le cotiche",
+     "kurz": "Borlotti-Bohnen, lange mit Schweineschwarte, Tomate, Sellerie, Zwiebel und Knoblauch gekocht – die kräftige Weihnachtssuppe San Marinos.",
+     "herkunft": "Die Bohnensuppe mit Schweineschwarte (cotiche) gehört in San Marino traditionell zur Weihnachtszeit. Sie ist ein Gericht der bäuerlichen Küche, in der vom Schwein nach dem Schlachten im Winter alles verwertet wurde; ähnliche Suppen gibt es in der ganzen Romagna und in Mittelitalien. Eine genaue Herkunft oder ein ältestes Rezept ist nicht dokumentiert.",
+     "urrezept": "Eingeweichte Borlotti-Bohnen werden mit vorgekochter, in Streifen geschnittener Schweineschwarte, einem Soffritto aus Zwiebel, Sellerie und Knoblauch und Tomate langsam gekocht, bis Bohnen und Schwarte weich sind und die Suppe sämig wird.",
+     "heute": "Ein Wintergericht, oft mit geröstetem Brot oder Piadina; man isst es heiß, gern am nächsten Tag aufgewärmt.",
+     "echt_tipps": [
+      "Schwarte vorher abbrühen und gründlich säubern",
+      "Borlotti-Bohnen über Nacht einweichen",
+      "Langsam köcheln, bis die Suppe sämig ist",
+      "Zum Schluss mit gutem Olivenöl beträufeln"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "getrocknete Borlotti-Bohnen, über Nacht eingeweicht"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Schweineschwarte (beim Metzger vorbestellen)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stange",
+       "zutat": "Staudensellerie, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, gehackt"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Tomatenpassata"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zweig",
+       "zutat": "Rosmarin"
+      },
+      {
+       "menge": 2,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Pfeffer"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Die Schwarte über einer Flamme oder mit einem Messer von Borsten säubern, in kochendem Wasser 10 Minuten abbrühen, abgießen und wiederholen. Abgekühlt in fingerbreite Streifen schneiden.",
+      "Eingeweichte Bohnen mit 2 l frischem Wasser, der Schwarte und dem Rosmarin aufsetzen und 1 Stunde leise köcheln.",
+      "Inzwischen Zwiebel, Sellerie und Knoblauch im Olivenöl 8 Minuten weich dünsten, Passata zugeben und 10 Minuten einkochen.",
+      "Die Tomatenmischung zu den Bohnen geben und weitere 45–60 Minuten köcheln, bis Bohnen und Schwarte ganz weich sind.",
+      "Mit Salz und Pfeffer abschmecken, einen Teil der Bohnen mit dem Löffel am Topfrand zerdrücken, damit die Suppe sämig wird.",
+      "Rosmarinzweig entfernen und heiß mit geröstetem Brot servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Sammarinese cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine"
+      },
+      {
+       "titel": "What's eaten where: San Marino – Cyprus Mail",
+       "url": "https://cyprus-mail.com/2023/02/11/whats-eaten-where-san-marino-rich-people-and-even-richer-desserts"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Ein bäuerliches Wintergericht der Region, außerhalb kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Malta",
+   "iso2": "MT",
+   "referenz": {
+    "name_des_gerichts": "Maltesischer Kanincheneintopf (Stuffat tal-Fenek)",
+    "schon_vorhanden": true,
+    "warum": "Gilt allgemein als Nationalgericht Maltas; Kaninchen ist das beliebteste Fleisch der Inseln, und das gesellige Kaninchenessen „Fenkata“ ist eine feste Tradition. Daneben ist die Ftira (seit 2020 UNESCO-Kulturerbe) das stärkste Symbol der maltesischen Esskultur.",
+    "quelle": "https://en.wikipedia.org/wiki/Stuffat_tal-Fenek ; https://en.wikipedia.org/wiki/National_dish"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Gefülltes maltesisches Sauerteig-Fladenbrot",
+     "original": "Ftira (Mehrzahl: ftajjar)",
+     "kurz": "Ein flaches, ringförmiges Sauerteigbrot mit knuspriger Kruste, aufgeschnitten und gefüllt mit Tomate, Thunfisch, Kapern, Oliven, Zwiebel und Olivenöl – Maltas Mittagessen zum Mitnehmen.",
+     "herkunft": "Die Ftira ist ein flaches, gesäuertes Brot, das auf Malta nach Angaben einheimischer Fachleute seit dem 16. Jahrhundert gebacken wird. 2020 nahm die UNESCO „Il-Ftira, die Kochkunst und Kultur des flachen Sauerteigbrots in Malta“ als erstes maltesisches Element in die Liste des immateriellen Kulturerbes auf. Gegessen wird sie meist aufgeschnitten und gefüllt; auf Gozo gibt es die Ftira Għawdxija, die eher wie eine Pizza mit dünnen Kartoffelscheiben belegt oder wie eine Calzone zusammengeklappt wird.",
+     "urrezept": "Ein weicher Sauerteig aus Mehl, Wasser, Salz und Sauerteigansatz wird zu flachen Ringen geformt und im heißen Ofen gebacken. Das Brot wird halbiert, mit Olivenöl und Tomate eingerieben und mit Thunfisch, Kapern, Oliven, Zwiebel, Minze oder Basilikum gefüllt.",
+     "heute": "In Bäckereien und Snackbars überall auf Malta; die Füllung erinnert an Ħobż biż-żejt, das maltesische Brot mit Öl und Tomate. Wer keine maltesische Ftira bekommt, nimmt ein flaches, knuspriges Sauerteigbrot.",
+     "echt_tipps": [
+      "Ein knuspriges Sauerteigbrot mit weicher Krume",
+      "Brotinneres großzügig mit Olivenöl und reifer Tomate (oder Tomatenpaste, kunserva) einreiben",
+      "Kapern, Oliven und Thunfisch in Öl gehören dazu",
+      "Frische Minze oder Basilikum zum Schluss"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Gozo",
+       "was": "Ftira Għawdxija – offen gebacken mit dünnen Kartoffelscheiben, Zwiebeln, Sardellen oder Käse."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Weizenmehl Type 550"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "aktiver Weizensauerteig (oder 7 g Trockenhefe als Ersatz)"
+      },
+      {
+       "menge": 330,
+       "einheit": "ml",
+       "zutat": "lauwarmes Wasser"
+      },
+      {
+       "menge": 10,
+       "einheit": "g",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 6,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "reife Tomaten"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark (nach Wunsch)"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Thunfisch in Öl, abgetropft"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Kapern"
+      },
+      {
+       "menge": 16,
+       "einheit": "Stk",
+       "zutat": "schwarze Oliven, entsteint"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel, in dünnen Ringen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Minze oder Basilikum"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Mehl, Sauerteig, Wasser und Salz zu einem weichen Teig verkneten (10 Minuten), abgedeckt 4–5 Stunden gehen lassen, bis er sich deutlich vergrößert hat (mit Hefe etwa 1½ Stunden).",
+      "Teig in 4 Stücke teilen, rund formen und 30 Minuten entspannen lassen.",
+      "Jedes Stück zu einem flachen Fladen von 18–20 cm drücken und in der Mitte ein Loch von etwa 4 cm formen, sodass ein Ring entsteht. Auf bemehltem Backpapier nochmals 45 Minuten gehen lassen.",
+      "Backofen mit Blech oder Backstein auf 250 °C vorheizen. Die Ringe 15–18 Minuten backen, bis sie goldbraun sind und hohl klingen. Abkühlen lassen.",
+      "Jede Ftira waagerecht aufschneiden. Die Schnittflächen mit Olivenöl beträufeln, mit halbierten Tomaten kräftig einreiben (oder dünn mit Tomatenmark bestreichen) und leicht salzen.",
+      "Mit Thunfisch, Kapern, Oliven, Zwiebelringen und Minze oder Basilikum belegen, zuklappen und leicht andrücken. Sofort essen oder in Papier eingewickelt mitnehmen."
+     ],
+     "zeit_min": 420,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Il-Ftira, culinary art and culture of flattened sourdough bread in Malta – UNESCO",
+       "url": "https://ich.unesco.org/en/RL/il-ftira-culinary-art-and-culture-flattened-sourdough-bread-in-malta-01580"
+      },
+      {
+       "titel": "Ftira – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Ftira"
+      },
+      {
+       "titel": "UNESCO-Anerkennung der Ftira – Pressemitteilung der Regierung Maltas (17.12.2020)",
+       "url": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2020/December/17/pr202621en.aspx"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "UNESCO-Kulturerbe, aber außerhalb Maltas kaum verbreitet."
+    },
+    {
+     "name": "Maltesischer Makkaroni-Auflauf im Teigmantel",
+     "original": "Timpana",
+     "kurz": "Makkaroni in Tomaten-Hackfleisch-Soße, mit Ei und Käse gebunden und in einem knusprigen Teigmantel gebacken – Nudelauflauf und Pastete in einem.",
+     "herkunft": "Der Name kommt vermutlich vom italienischen „timballo“, einer in Teig gebackenen Nudelspeise – ein Zeichen der engen Verbindung Maltas zu Sizilien und Süditalien. Typisch maltesisch ist, dass vorgekochte Makkaroni mit einer Tomatensoße mit etwas Rinderhack (früher oft Corned Beef) und einer Mischung aus rohem Ei und geriebenem Käse gebunden und dann ganz in Mürbe- oder Blätterteig eingeschlagen gebacken werden. Ohne Teighülle heißt das Gericht Imqarrun il-forn.",
+     "urrezept": "Vorgegarte Makkaroni werden mit einer Tomatensoße mit wenig Hackfleisch, mit Eiern und geriebenem Käse vermischt, in eine mit Teig ausgelegte Form gefüllt, mit einem Teigdeckel verschlossen und gebacken; manchmal kommen hart gekochte Eier hinein.",
+     "heute": "Ein Familien- und Festtagsessen, auch beim traditionellen maltesischen Weihnachtsessen; in Pastizzerien gibt es Stücke zum Mitnehmen.",
+     "echt_tipps": [
+      "Makkaroni nur halb gar kochen – sie garen im Ofen weiter",
+      "Ei-Käse-Mischung erst unter die etwas abgekühlte Soße rühren",
+      "Teigdeckel mit Ei bestreichen und einstechen",
+      "Vor dem Anschneiden 15 Minuten ruhen lassen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Imqarrun il-forn",
+       "was": "Die gleiche Füllung ohne Teighülle, als Auflauf überbacken."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Makkaroni oder Penne"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Rinderhack"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Tomatenpassata"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier (2 für die Füllung, 1 zum Bestreichen)"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Parmesan oder Pecorino, gerieben"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Mürbeteig oder Blätterteig (fertig)"
+      },
+      {
+       "menge": 10,
+       "einheit": "g",
+       "zutat": "Butter für die Form"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Zwiebel und Knoblauch im Olivenöl weich dünsten, Hack zugeben und krümelig braten.",
+      "Passata, Tomatenmark, Salz und Pfeffer zugeben und 25 Minuten dick einkochen. Etwas abkühlen lassen.",
+      "Nudeln in Salzwasser nur halb gar kochen (etwa die Hälfte der Packungszeit) und abgießen.",
+      "2 Eier mit dem Käse verquirlen. Nudeln, Soße und Ei-Käse-Mischung gründlich vermengen.",
+      "Backofen auf 190 °C vorheizen. Eine gebutterte runde oder eckige Form (ca. 24 cm) mit zwei Dritteln des Teigs auslegen, sodass der Rand bedeckt ist.",
+      "Die Nudelmasse einfüllen und glatt streichen. Mit dem restlichen Teig abdecken, die Ränder fest zusammendrücken, mit verquirltem Ei bestreichen und mehrmals einstechen.",
+      "45–50 Minuten backen, bis der Teig tief goldbraun ist. 15 Minuten ruhen lassen und in Stücke schneiden."
+     ],
+     "zeit_min": 110,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Pastitsio – Abschnitt Malta (Timpana) – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Pastitsio"
+      },
+      {
+       "titel": "Timpana: the pasta pie that delivers a taste of home – SBS Food",
+       "url": "https://www.sbs.com.au/food/article/timpana-the-pasta-pie-that-delivers-a-taste-of-home-for-maltese-australians/9l9kpwcl0"
+      },
+      {
+       "titel": "You Say Timpana, I Say Timpano – Saveur",
+       "url": "https://www.saveur.com/timpana-maltese-baked-pasta-how-to/"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Ein maltesisches Familiengericht, im Ausland kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Spanien",
+   "iso2": "ES",
+   "referenz": {
+    "name_des_gerichts": "Paella aus Valencia (Paella valenciana)",
+    "schon_vorhanden": true,
+    "warum": "Im Ausland das mit Abstand bekannteste spanische Gericht; die Tourismusbehörde spain.info stellt es als Aushängeschild vor. Ehrlich: Paella ist eigentlich ein Regionalgericht aus Valencia. Als Alltags-Nationalgericht, das in ganz Spanien gegessen wird, gilt vielen die Tortilla de patatas – die englische Wikipedia führt sie als Nationalgericht. Beide sind vorhanden; die Paella steht im Fokus, weil sie das Land weltweit am stärksten verkörpert.",
+    "quelle": "https://www.spain.info/es/receta/paella/ ; https://en.wikipedia.org/wiki/National_dish"
+   },
+   "korrekturen": [
+    {
+     "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+     "feld": "name",
+     "alt": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+     "neu": "Baskischer Käsekuchen (San Sebastián Cheesecake)",
+     "grund": "„Gebrannter Käsekuchen“ ist nur eine seltene Übersetzung des englischen „burnt“. In Spanien heißt der Kuchen „tarta de queso de La Viña“ oder „tarta de queso vasca“, international „Basque cheesecake“, „Basque burnt cheesecake“ oder „San Sebastián cheesecake“; in deutschen Rezepten ist „Baskischer Käsekuchen“ bzw. „San Sebastian Cheesecake“ üblich. Das Wort „burnt“ ist laut Wikipedia vor Ort wenig gebräuchlich.",
+     "quelle": "https://en.wikipedia.org/wiki/Basque_cheesecake ; https://www.sansebastianturismoa.eus/en/blog/food-drink/4779-why-san-sebastian-cheesecake-is-conquering-the-world ; https://www.lecker.de/san-sebastian-cheesecake-128940.html"
+    },
+    {
+     "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+     "feld": "kurz",
+     "alt": "Außen fast schwarz karamellisiert, innen cremig und halb flüssig – der Käsekuchen, der aus einer Pintxo-Bar die Welt erobert hat.",
+     "neu": "Außen tief dunkel karamellisiert, innen cremig und halb flüssig – der Käsekuchen aus einer Pintxo-Bar in San Sebastián, der die Welt erobert hat. International „Basque (burnt) cheesecake“ oder „San Sebastián cheesecake“, im Deutschen auch „gebrannter Käsekuchen“; in Spanien „tarta de queso de La Viña“.",
+     "grund": "Beinote mit den international gebräuchlichen Namen, damit man das Gericht wiedererkennt. „Fast schwarz“ abgeschwächt: Das Original aus La Viña ist meist tief goldbraun bis dunkel, nicht ganz schwarz; die sehr dunkle Fassung ist eher die internationale Deutung.",
+     "quelle": "https://en.wikipedia.org/wiki/Basque_cheesecake ; https://www.nationalgeographic.com/travel/article/what-is-basque-burnt-cheesecake-where-to-eat-san-sebastian"
+    },
+    {
+     "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+     "feld": "herkunft",
+     "alt": "… und die New York Times nannte ihn den „Geschmack des Jahres“.",
+     "neu": "… und die New York Times nahm ihn in ihre Trendvorschau für 2021 auf („Geschmack des Jahres“).",
+     "grund": "Präzisierung: Die Nennung bezog sich auf die Vorschau der New York Times auf das Jahr 2021; ohne Jahr klingt es wie eine allgemeine Auszeichnung. Wikipedia nennt als Entstehungsjahr 1988 – das passt zur vorhandenen Angabe „Ende der 1980er-Jahre“.",
+     "quelle": "https://en.wikipedia.org/wiki/Basque_cheesecake"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Andalusischer Gazpacho",
+     "original": "Gazpacho andaluz",
+     "kurz": "Kalte Suppe aus reifen Tomaten, Paprika, Gurke, Knoblauch, altbackenem Brot, Olivenöl und Essig – im andalusischen Sommer eher getrunken als gelöffelt.",
+     "herkunft": "Gazpacho stammt aus Andalusien. Lange war er eine einfache Speise der Landarbeiter aus altbackenem Brot, Knoblauch, Olivenöl, Salz, Essig und Wasser, im Mörser zerstoßen – verwandt mit der weißen Mandelsuppe Ajoblanco. Woher das Wort kommt, ist nicht sicher geklärt. Die heute weltweit bekannte rote Fassung entstand erst im 19. Jahrhundert, als Tomaten und Paprika aus Amerika hinzukamen.",
+     "urrezept": "Knoblauch wird im Mörser mit Salz zerrieben, eingeweichtes altbackenes Brot und Olivenöl werden zu einer Paste verarbeitet, dann kommen sehr reife Tomaten, Paprika, Gurke und Essig hinzu; mit kaltem Wasser verdünnt.",
+     "heute": "Meist im Mixer zubereitet und im Sommer aus dem Glas getrunken; in Spanien auch fertig im Kühlregal. Der dickere Salmorejo aus Córdoba ist ein naher Verwandter.",
+     "echt_tipps": [
+      "Nur sehr reife, aromatische Tomaten",
+      "Sherryessig und gutes Olivenöl",
+      "Gut durchkühlen lassen – nie mit Eiswürfeln verwässern",
+      "Wenig Knoblauch, er wird beim Stehen stärker"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Córdoba",
+       "was": "Salmorejo – die dicke, cremige Schwester des Gazpacho, mit Ei und Schinken bestreut."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "sehr reife Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika (italienische Sorte, ca. 100 g)"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Salatgurke"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "altbackenes Weißbrot ohne Rinde"
+      },
+      {
+       "menge": 80,
+       "einheit": "ml",
+       "zutat": "Olivenöl extra vergine"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Sherryessig"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "kaltes Wasser"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Brot in etwas Wasser 10 Minuten einweichen und ausdrücken.",
+      "Tomaten grob schneiden, Paprika entkernen, Gurke schälen und alles in grobe Stücke schneiden.",
+      "Gemüse, Knoblauch, Brot, Salz und Essig im Mixer sehr fein pürieren.",
+      "Bei laufendem Gerät das Olivenöl in dünnem Strahl zugeben, bis die Suppe hell und cremig wird.",
+      "Durch ein Sieb streichen, mit kaltem Wasser auf die gewünschte Dicke bringen und abschmecken.",
+      "Mindestens 2 Stunden kühlen. In Gläsern oder Schalen servieren, nach Wunsch mit fein gewürfelter Gurke, Paprika und Brotwürfeln."
+     ],
+     "zeit_min": 20,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Gazpacho – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Gazpacho"
+      },
+      {
+       "titel": "Gazpacho – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Gazpacho"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als kalte spanische Suppe weltweit auf Speisekarten und in Kochbüchern unter diesem Namen bekannt."
+    },
+    {
+     "name": "Oktopus nach galicischer Art",
+     "original": "Pulpo a la gallega (galicisch: Polbo á feira)",
+     "kurz": "Zarter Oktopus in Scheiben auf dem Holzteller, mit grobem Salz, Paprika und Olivenöl – das Jahrmarktsessen Galiciens.",
+     "herkunft": "Der galicische Name „polbo á feira“ heißt „Oktopus nach Jahrmarktsart“: Er wurde auf ländlichen Märkten und Wallfahrtsfesten in Kupferkesseln gekocht und gleich ausgegeben. Besonders die Binnenprovinzen Ourense und Lugo sind dafür bekannt – damals kam frischer Fisch kaum ins Landesinnere, getrockneter Oktopus aber schon. Gekocht wird er traditionell von spezialisierten Köchinnen, den pulpeiras.",
+     "urrezept": "Der Oktopus wird am Kopf gehalten und dreimal kurz ins kochende Wasser getaucht, damit sich die Fangarme einrollen, dann im Kupferkessel weich gekocht, mit der Schere in Scheiben geschnitten und auf Holztellern mit grobem Salz, süßem und scharfem Paprika und Olivenöl angerichtet.",
+     "heute": "In Pulperías in ganz Galicien und auf Festen; oft mit gekochten Kartoffeln (cachelos). Statt frischem nimmt man meist tiefgekühlten Oktopus – das Einfrieren macht ihn genauso zart wie früheres Klopfen.",
+     "echt_tipps": [
+      "Oktopus vorher einfrieren und langsam auftauen – das macht ihn zart",
+      "Dreimal kurz eintauchen, bevor er ganz ins Wasser kommt",
+      "Nach dem Kochen 15–20 Minuten im heißen Wasser ruhen lassen",
+      "Mit der Schere schneiden und auf einem Holzbrett servieren"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "San Froilán (Lugo)",
+       "was": "Beim Stadtfest im Oktober ist Polbo á feira das typische Essen."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 2,
+       "einheit": "kg",
+       "zutat": "Oktopus, tiefgekühlt und aufgetaut"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "festkochende Kartoffeln (nach Wunsch)"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "grobes Meersalz"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "süßes Paprikapulver (pimentón dulce)"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "scharfes Paprikapulver (pimentón picante)"
+      },
+      {
+       "menge": 60,
+       "einheit": "ml",
+       "zutat": "Olivenöl extra vergine"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Den Oktopus 1–2 Tage im Kühlschrank auftauen lassen und abspülen.",
+      "In einem großen Topf reichlich Wasser (ohne Salz) zum Kochen bringen.",
+      "Den Oktopus am Kopf halten und dreimal für einige Sekunden ins kochende Wasser tauchen, bis sich die Fangarme einrollen. Dann ganz hineingeben.",
+      "Etwa 15 Minuten pro Kilo leise köcheln lassen (bei 2 kg rund 30–40 Minuten). Garprobe: Eine Gabel lässt sich leicht in den dicksten Teil stechen.",
+      "Vom Herd nehmen und 15–20 Minuten im Wasser ruhen lassen. Nach Wunsch die Kartoffeln mit Schale im Oktopuswasser garen.",
+      "Fangarme mit der Schere in 1 cm dicke Scheiben schneiden, Kartoffeln in Scheiben darunterlegen.",
+      "Mit grobem Salz und beiden Paprikasorten bestreuen, mit Olivenöl beträufeln und warm servieren."
+     ],
+     "zeit_min": 70,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Polbo á feira – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Pulpo_a_la_gallega"
+      },
+      {
+       "titel": "Galicische Küche – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Galicische_K%C3%BCche"
+      },
+      {
+       "titel": "Galician cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Galician_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Spanien sehr bekannt, im Ausland aber vor allem in spanischen Tapas-Bars – nicht weltweit verbreitet."
+    },
+    {
+     "name": "Madrider Kichererbseneintopf",
+     "original": "Cocido madrileño",
+     "kurz": "Kichererbsen, Rind, Huhn, Speck, Chorizo und Gemüse, stundenlang in einem Topf gegart und in drei Gängen serviert: erst Suppe mit Nudeln, dann Kichererbsen und Gemüse, zuletzt das Fleisch.",
+     "herkunft": "Die genaue Herkunft ist unsicher. Viele Quellen sehen im Cocido eine Weiterentwicklung der Adafina, eines langsam gegarten Eintopfs der sephardischen Juden, der am Sabbat ohne Kochen gegessen werden konnte. Nach den Zwangsbekehrungen kam Schweinefleisch hinzu – auch, um nicht als heimlich jüdisch verdächtigt zu werden. Im 19. und 20. Jahrhundert wurde der Cocido zum günstigen, sättigenden Essen der Madrider Tavernen.",
+     "urrezept": "Eingeweichte Kichererbsen werden mit Rinderbein, Huhn, Speck, Schinkenknochen, Chorizo und Blutwurst lange gesiedet, später kommen Kartoffeln, Möhren und Kohl dazu. Serviert wird in „vuelcos“: Brühe mit feinen Nudeln, dann Kichererbsen und Gemüse, dann die Fleischplatte.",
+     "heute": "Ein Winteressen; viele Madrider Restaurants bieten es an bestimmten Wochentagen an. Aus Resten macht man Kroketten und Ropa vieja.",
+     "echt_tipps": [
+      "Kichererbsen über Nacht einweichen und erst ins heiße Wasser geben",
+      "Chorizo und Kohl getrennt garen, damit die Brühe klar bleibt",
+      "Die drei Gänge getrennt servieren",
+      "Den Schaum zu Beginn sorgfältig abschöpfen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Madrider Tavernen",
+       "was": "Halten den Cocido als Wochentagsgericht in der Tradition, oft im Tontopf je Gast."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "getrocknete Kichererbsen, über Nacht eingeweicht"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Rinderbein oder Rinderbrust"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Suppenhuhn (oder 2 Hähnchenkeulen)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "durchwachsener Speck am Stück"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Schinkenknochen (nach Wunsch)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Chorizo zum Kochen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Blutwurst (morcilla)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "mittelgroße Kartoffeln"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Möhren"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Weißkohl oder Wirsing"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zehe",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "feine Suppennudeln"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 3,
+       "einheit": "l",
+       "zutat": "Wasser"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Rindfleisch, Huhn, Speck und Schinkenknochen im kalten Wasser aufsetzen, aufkochen und den Schaum gründlich abschöpfen.",
+      "Die eingeweichten, abgetropften Kichererbsen in einem Netz oder lose dazugeben, sobald das Wasser kocht. Bei kleiner Hitze 2½ Stunden sieden lassen.",
+      "Kartoffeln und Möhren zugeben und weitere 30 Minuten garen; erst jetzt salzen.",
+      "Inzwischen Chorizo und Blutwurst mit dem Kohl in einem zweiten Topf in Wasser 30 Minuten garen. Kohl abgießen und mit Knoblauch in etwas Öl anbraten.",
+      "Etwa 1,5 l Brühe abnehmen, aufkochen und die Nudeln darin garen – das ist der erste Gang.",
+      "Als zweiten Gang Kichererbsen, Kartoffeln, Möhren und Kohl auf einer Platte anrichten.",
+      "Zum Schluss Fleisch und Würste in Stücke schneiden und als dritten Gang servieren."
+     ],
+     "zeit_min": 210,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Cocido madrileño – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cocido_madrile%C3%B1o"
+      },
+      {
+       "titel": "Cocido madrileño – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Cocido_madrile%C3%B1o"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Typisch für Madrid und in Spanien sehr bekannt, im Ausland aber kaum verbreitet."
+    },
+    {
+     "name": "Spanische Schinkenkroketten",
+     "original": "Croquetas de jamón",
+     "kurz": "Außen knusprig, innen fast flüssig: Kroketten aus sehr dicker Béchamel mit Serrano- oder Ibérico-Schinken – die beliebteste Tapa in jeder spanischen Bar.",
+     "herkunft": "Kroketten stammen aus der französischen Küche; das Wort kommt von „croquer“, knuspern, und frühe Rezepte gibt es seit dem späten 17. Jahrhundert. In Spanien wurde daraus eine eigene Form: Statt Kartoffel dient eine dicke Béchamel als Bindung. Traditionell verwertete man so Reste von Brathuhn oder Eintopf (Cocido). Heute gibt es in spanischen Städten eigene Krokettenbars, die croqueterías.",
+     "urrezept": "Aus Butter oder Olivenöl, Mehl und Milch wird eine sehr dicke Béchamel gekocht, in die fein gehackter Schinken (oder Reste von Huhn oder Cocido) kommt; die abgekühlte Masse wird geformt, in Ei und Bröseln paniert und frittiert.",
+     "heute": "Neben Schinken auch mit Huhn, Stockfisch, Pilzen, Blutwurst oder Käse; viele Familien machen sie in großen Mengen und frieren sie ein.",
+     "echt_tipps": [
+      "Béchamel lange kochen, bis sie sich vom Topfboden löst",
+      "Masse über Nacht kühlen – dann lässt sie sich formen",
+      "Doppelt panieren hält die Füllung im Inneren",
+      "In heißem Öl kurz frittieren, damit sie nicht aufplatzen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 70,
+       "einheit": "g",
+       "zutat": "Butter (oder halb Butter, halb Olivenöl)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel, sehr fein gehackt (nach Wunsch)"
+      },
+      {
+       "menge": 90,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 750,
+       "einheit": "ml",
+       "zutat": "Vollmilch, warm"
+      },
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Serrano- oder Ibérico-Schinken, sehr fein gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz (vorsichtig, der Schinken ist salzig)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier (Panade)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "feine Semmelbrösel (Panade)"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Olivenöl oder Pflanzenöl zum Frittieren"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Butter in einem Topf schmelzen, die Zwiebel darin glasig dünsten und den Schinken 1 Minute mitbraten.",
+      "Mehl einrühren und 3 Minuten unter Rühren anschwitzen.",
+      "Die warme Milch nach und nach mit dem Schneebesen einrühren. Bei kleiner Hitze unter ständigem Rühren 15–20 Minuten kochen, bis die Masse sehr dick ist und sich vom Topf löst. Mit Muskat und wenig Salz würzen.",
+      "In eine Form streichen, die Oberfläche mit Frischhaltefolie bedecken und mindestens 6 Stunden, besser über Nacht, kühlen.",
+      "Mit zwei Löffeln oder feuchten Händen kleine Rollen formen, erst in verquirltem Ei, dann in Bröseln wenden (für extra Halt zweimal).",
+      "Öl auf 180 °C erhitzen und die Kroketten portionsweise 2 Minuten goldbraun frittieren. Vorsicht mit heißem Öl.",
+      "Auf Küchenpapier abtropfen lassen und sofort servieren."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Croquette – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Croquette"
+      },
+      {
+       "titel": "Krokette – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Krokette"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Kroketten an sich sind weltweit verbreitet, die spanische Béchamel-Schinkenkrokette kennt man im Ausland aber vor allem aus Tapas-Bars."
+    },
+    {
+     "name": "Churros mit heißer Schokolade",
+     "original": "Churros con chocolate",
+     "kurz": "Frittiertes Spritzgebäck, außen knusprig und gerillt, zum Eintunken in dicke, heiße Trinkschokolade – Spaniens Frühstück nach langen Nächten.",
+     "herkunft": "Woher die Churros kommen, ist nicht geklärt. Der Food-Historiker Michael Krondl weist darauf hin, dass frittierte Teige aus Mehl und Wasser schon in der römischen Antike beschrieben werden. Die Erzählung, portugiesische Seefahrer hätten die Idee aus China mitgebracht, gilt als unbelegt. In Spanien wurden Churros zum Straßen- und Café-Gebäck; die Madrider Chocolatería San Ginés, gegründet 1894, ist berühmt dafür, sie rund um die Uhr zu servieren. Mit den Spaniern kamen sie nach Lateinamerika, wo es viele gefüllte Varianten gibt.",
+     "urrezept": "Kochendes Salzwasser wird mit Mehl zu einem festen Teig verrührt, durch eine Spritze mit Sterntülle direkt ins heiße Öl gedrückt, goldbraun frittiert und mit Zucker bestreut; dazu dicke, mit Stärke gebundene Trinkschokolade.",
+     "heute": "Zum Frühstück, als Nachmittagssnack oder nach dem Ausgehen. Die dickeren Porras sind vor allem in Madrid beliebt; in Lateinamerika gibt es Churros oft mit Dulce de leche gefüllt.",
+     "echt_tipps": [
+      "Spanischer Churro-Teig: nur Mehl, Wasser und Salz – ohne Ei",
+      "Geschlossene Sterntülle verwenden – die Rillen verhindern, dass der Teig im Öl aufplatzt",
+      "Öl auf 180–190 °C halten",
+      "Schokolade so dick kochen, dass der Churro darin stehen bleibt"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Chocolatería San Ginés (Madrid)",
+       "was": "Seit 1894 ein Treffpunkt für Churros und Porras mit Schokolade, auch spät in der Nacht."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Weizenmehl (Type 405)"
+      },
+      {
+       "menge": 300,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Sonnenblumenöl oder Olivenöl zum Frittieren"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Zucker zum Bestreuen"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Vollmilch (Schokolade)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Zartbitterschokolade (Schokolade)"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Speisestärke (Schokolade)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zucker (Schokolade)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Für die Schokolade die Stärke in 100 ml kalter Milch glatt rühren. Restliche Milch mit Zucker erhitzen, die gehackte Schokolade darin schmelzen, die Stärkemilch einrühren und unter Rühren 3–4 Minuten köcheln, bis sie dick ist. Warm halten.",
+      "Wasser mit dem Salz aufkochen, vom Herd nehmen und das Mehl auf einmal hineinschütten. Kräftig zu einem glatten, festen Teig rühren und 5 Minuten abkühlen lassen.",
+      "Das Öl in einem hohen Topf oder einer tiefen Pfanne auf 180–190 °C erhitzen (höchstens zur Hälfte füllen).",
+      "Den Teig in einen stabilen Spritzbeutel oder eine Churro-Spritze mit geschlossener Sterntülle füllen.",
+      "Stränge von 10–15 cm direkt ins Öl spritzen und mit einer Schere abschneiden. Nicht zu viele auf einmal.",
+      "2–3 Minuten frittieren, einmal wenden, bis sie goldbraun sind. Auf Küchenpapier abtropfen lassen.",
+      "Mit Zucker bestreuen und sofort mit der heißen Schokolade servieren."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Churro – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Churro"
+      },
+      {
+       "titel": "Chocolatería San Ginés – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Chocolater%C3%ADa_San_Gin%C3%A9s"
+      },
+      {
+       "titel": "Churros con chocolate de San Ginés – esMadrid (Tourismus Madrid)",
+       "url": "https://www.esmadrid.com/churros-con-chocolate-receta-san-gines-madrid"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "In ganz Lateinamerika, den USA, auf den Philippinen und an Jahrmärkten und Freizeitparks vieler Länder verbreitet und unter diesem Namen bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Paella aus Valencia",
+     "grund": "Das weltweit bekannteste spanische Gericht, auf Speisekarten aller Kontinente."
+    },
+    {
+     "gericht": "Spanische Kartoffeltortilla",
+     "grund": "Als „Spanish omelette“ bzw. Tortilla weltweit bekannt und in Tapas-Lokalen vieler Länder verbreitet."
+    },
+    {
+     "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+     "grund": "Als Basque cheesecake seit Ende der 2010er-Jahre ein weltweiter Trend in Cafés und Bäckereien von Asien bis Amerika; war bereits so gekennzeichnet."
+    }
+   ]
+  },
+  {
+   "land": "Portugal",
+   "iso2": "PT",
+   "referenz": {
+    "name_des_gerichts": "Bacalhau (gesalzener Stockfisch) – vertreten durch Stockfisch nach Brás-Art (Bacalhau à Brás)",
+    "schon_vorhanden": true,
+    "warum": "Kein Lebensmittel steht so sehr für Portugal wie der Bacalhau, der „treue Freund“ (fiel amigo) mit angeblich 365 Rezepten; er führt die Liste der portugiesischen Nationalgerichte an. Bacalhau à Brás ist eine der beliebtesten Zubereitungen im ganzen Land. Ehrlich: Bacalhau ist eher eine Zutat mit vielen Gerichten als ein einzelnes Gericht; daneben werden Cozido à portuguesa und Caldo verde oft als Nationalgerichte genannt, und im Ausland ist das Pastel de nata am bekanntesten.",
+    "quelle": "https://en.wikipedia.org/wiki/Bacalhau ; https://en.wikipedia.org/wiki/National_dish"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Grüne Kohlsuppe",
+     "original": "Caldo verde",
+     "kurz": "Samtige Kartoffelsuppe mit hauchfein geschnittenem Grünkohl, Olivenöl und einer Scheibe Chouriço obenauf – Portugals Suppe für Feste und lange Nächte.",
+     "herkunft": "Caldo verde („grüne Brühe“) stammt aus der Provinz Minho im Norden Portugals und ist heute im ganzen Land und in portugiesischen Gemeinden weltweit verbreitet. Typisch ist ein dunkelgrüner Blattkohl (couve-galega), der so fein geschnitten wird, dass Märkte ihn fertig geschnitten verkaufen. 2011 wurde die Suppe bei einer landesweiten Abstimmung zu einem der „Sieben Wunder der portugiesischen Gastronomie“ gewählt. In Portugal gehört sie zu Hochzeiten, Volksfesten und als spätes Essen nach dem Feiern.",
+     "urrezept": "Kartoffeln und Zwiebel werden mit Knoblauch in Wasser weich gekocht und zerstampft oder püriert, dann kommt der in hauchdünne Streifen geschnittene Kohl für wenige Minuten hinein; mit Olivenöl, Salz und Pfeffer abgeschmeckt und mit einer Scheibe Chouriço serviert.",
+     "heute": "Wird in Tonschalen (tigelas) serviert, dazu Maisbrot (broa). Ähnlich ist der galicische Caldo galego.",
+     "echt_tipps": [
+      "Den Kohl wirklich hauchdünn schneiden – Blätter aufrollen und in feinste Streifen",
+      "Kohl nur 3–5 Minuten garen, er soll leuchtend grün bleiben",
+      "Zum Schluss einen guten Schuss Olivenöl roh darüber",
+      "Chouriço in Scheiben obenauf, nicht in der Suppe zerkochen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Grünkohl oder Couve-galega, ohne Stiele"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Chouriço oder andere Räucherwurst (ca. 150 g)"
+      },
+      {
+       "menge": 60,
+       "einheit": "ml",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Kartoffeln, Zwiebel und Knoblauch schälen, grob schneiden und mit Wasser, Salz und 2 EL Olivenöl aufsetzen. 20 Minuten weich kochen.",
+      "Die Wurst im Ganzen 10 Minuten in der Suppe mitkochen, herausnehmen und in dünne Scheiben schneiden.",
+      "Die Kohlblätter übereinanderlegen, fest aufrollen und mit einem scharfen Messer in hauchdünne Streifen schneiden.",
+      "Die Kartoffeln in der Brühe fein pürieren.",
+      "Den Kohl einrühren und 3–5 Minuten offen köcheln lassen, bis er weich, aber noch grün ist. Mit Salz und Pfeffer abschmecken.",
+      "In Schalen füllen, je ein paar Wurstscheiben auflegen und mit dem restlichen Olivenöl beträufeln."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Caldo verde – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Caldo_verde"
+      },
+      {
+       "titel": "Caldo verde – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Caldo_verde"
+      },
+      {
+       "titel": "O que têm o Pastel de Belém e o Caldo Verde em comum? (Sieben Wunder 2011) – Marketeer",
+       "url": "https://marketeer.sapo.pt/?p=18789"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Portugals vor allem in portugiesischen Gemeinden (Brasilien, Frankreich, Nordamerika) verbreitet, nicht allgemein weltbekannt."
+    },
+    {
+     "name": "Gegrillte Sardinen",
+     "original": "Sardinhas assadas",
+     "kurz": "Ganze Sardinen, nur mit grobem Salz über Holzkohle gegrillt und auf einer Scheibe Brot gegessen – der Duft der Lissabonner Sommerfeste.",
+     "herkunft": "Sardinen werden an Portugals ganzer Küste gefangen und sind im Sommer, wenn sie fett sind, am besten. Untrennbar verbunden sind sie mit den Volksfesten im Juni (Santos Populares), vor allem mit dem Fest des heiligen Antonius in Lissabon in der Nacht vom 12. auf den 13. Juni, wenn in den Altstadtgassen überall Grills qualmen. 2011 wurde die gegrillte Sardine zu einem der „Sieben Wunder der portugiesischen Gastronomie“ gewählt.",
+     "urrezept": "Frische, ganze Sardinen werden ungeschuppt und unausgenommen mit grobem Salz bestreut und über Holzkohle von beiden Seiten gegrillt, dann auf eine Scheibe Brot gelegt, das den Saft aufnimmt.",
+     "heute": "Dazu gibt es meist Salzkartoffeln und einen Salat aus gegrillten Paprika; ein portugiesisches Sprichwort sagt, die Sardine solle auf das Brot tropfen. Die Sardine ist zugleich ein Symbol Lissabons und ziert jedes Jahr Plakate und Andenken zu den Juni-Festen.",
+     "echt_tipps": [
+      "Nur ganz frische Sardinen (klare Augen, feste Haut), am besten von Juni bis September",
+      "Traditionell nicht ausnehmen und nicht schuppen – das hält sie saftig",
+      "Grobes Meersalz 20–30 Minuten vorher aufstreuen",
+      "Über heißer Holzkohle grillen, nicht über Flammen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Festas de Lisboa (Santo António)",
+       "was": "In der Nacht zum 13. Juni grillen Lissabons Altstadtviertel wie Alfama Sardinen auf der Straße."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "frische, ganze Sardinen (ca. 16–20 Stück)"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "grobes Meersalz"
+      },
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Bauernbrot oder Maisbrot (broa)"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "kleine Kartoffeln (Beilage)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "rote oder grüne Paprika (Salat)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, in Ringen (Salat)"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Weißweinessig"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Sardinen kalt abspülen, trocken tupfen und rundum mit dem groben Salz bestreuen. 20–30 Minuten kühl ruhen lassen.",
+      "Holzkohle anzünden und warten, bis sie mit weißer Asche bedeckt ist und keine Flammen mehr schlagen.",
+      "Kartoffeln in der Schale in Salzwasser 20 Minuten garen.",
+      "Paprika auf dem Grill rundum schwärzen, in einer Schüssel abgedeckt abkühlen lassen, häuten, in Streifen schneiden und mit Zwiebelringen, 2 EL Olivenöl, Essig und Salz anmachen.",
+      "Überschüssiges Salz von den Sardinen abschütteln, Fische auf den geölten Rost oder in einen Fischgrillkorb legen.",
+      "3–4 Minuten je Seite grillen, bis die Haut knusprig ist und sich das Fleisch an der Gräte leicht löst.",
+      "Je eine Sardine auf eine Brotscheibe legen, mit Kartoffeln, Paprikasalat und einem Schuss Olivenöl servieren. Man isst sie mit den Fingern."
+     ],
+     "zeit_min": 50,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Sardine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Sardine"
+      },
+      {
+       "titel": "National dish – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/National_dish"
+      },
+      {
+       "titel": "O que têm o Pastel de Belém e o Caldo Verde em comum? (Sieben Wunder 2011) – Marketeer",
+       "url": "https://marketeer.sapo.pt/?p=18789"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Gegrillte Sardinen gibt es rund ums Mittelmeer; als portugiesisches Gericht ist es vor allem Reisenden bekannt, nicht weltweit verbreitet."
+    },
+    {
+     "name": "Portugiesischer Fleisch- und Gemüsetopf",
+     "original": "Cozido à portuguesa",
+     "kurz": "Rind, Schwein, Huhn und Räucherwürste, zusammen mit Kohl, Möhren, Rüben und Kartoffeln in einem Topf gegart – Portugals großes Familienessen am Sonntag.",
+     "herkunft": "Der Cozido ist ein ländliches Siedegericht, wie es ähnlich in vielen Ländern Südeuropas vorkommt (Cocido in Spanien, Pot-au-feu in Frankreich). Er gilt als Teil des portugiesischen Kulturerbes und als eines der Nationalgerichte. Typisch sind die portugiesischen Würste: Chouriço, die Blutwurst Morcela und die Mehlwurst Farinheira. Es gibt viele regionale Fassungen; auf der Azoreninsel São Miguel wird der Cozido in Furnas in der vulkanisch heißen Erde gegart.",
+     "urrezept": "Verschiedene Fleischstücke vom Rind und Schwein, Huhn und Speck werden lange in Wasser gesiedet; nacheinander kommen Würste, Kartoffeln, Möhren, Rüben und Kohl hinzu. Fleisch und Gemüse werden auf großen Platten angerichtet, in manchen Regionen gibt es dazu Reis, der in der Brühe gekocht wird.",
+     "heute": "Ein Gericht für viele Esser, oft sonntags oder in Restaurants an festen Wochentagen. Der Cozido das Furnas auf den Azoren ist eine Attraktion für Reisende.",
+     "echt_tipps": [
+      "Fleisch nach Garzeit staffeln: Rind zuerst, Würste und Gemüse später",
+      "Blutwurst und Farinheira nur kurz und am Rand garen, damit sie nicht platzen",
+      "Mehrere Kohlsorten (Wirsing, Spitzkohl, Grünkohl) machen ihn typisch",
+      "Die Brühe für Reis oder Suppe aufheben"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Furnas (São Miguel, Azoren)",
+       "was": "Der Topf wird in Erdlöcher am heißen Vulkanboden gestellt und gart dort viele Stunden."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Rinderbrust oder Rinderbein"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Schweinerippchen oder Schweinebauch"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Hähnchenkeulen"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "geräucherter Speck am Stück"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Chouriço"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Morcela (Blutwurst)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Farinheira (nach Wunsch)"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "mittelgroße Kartoffeln"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Möhren"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Weiße Rüben"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Wirsing"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Grünkohl oder Spitzkohl"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 4,
+       "einheit": "l",
+       "zutat": "Wasser"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Rindfleisch im großen Topf mit kaltem Wasser aufsetzen, aufkochen und den Schaum abschöpfen. 1 Stunde leise sieden lassen.",
+      "Schweinefleisch und Speck zugeben und weitere 45 Minuten garen.",
+      "Hähnchenkeulen und Chouriço zugeben und 30 Minuten garen. Jetzt salzen.",
+      "Kartoffeln, Möhren und Rüben schälen, in große Stücke schneiden und zugeben.",
+      "Wirsing in Spalten schneiden und mit dem Grünkohl obenauf legen. Morcela und Farinheira vorsichtig dazulegen und alles weitere 25–30 Minuten garen, bis das Gemüse weich ist.",
+      "Fleisch und Würste in Stücke schneiden und mit dem Gemüse auf großen Platten anrichten. Etwas Brühe darübergießen; den Rest als Suppe oder für Reis verwenden."
+     ],
+     "zeit_min": 180,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Cozido à portuguesa – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cozido_%C3%A0_portuguesa"
+      },
+      {
+       "titel": "National dish – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/National_dish"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Portugal ein Klassiker, im Ausland kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Puddingtörtchen",
+     "grund": "Wird weltweit in Bäckereien und Cafés verkauft – von Macau und Hongkong über Europa bis Amerika – und ist unter seinem portugiesischen Namen bekannt."
+    }
+   ]
+  },
+  {
+   "land": "Griechenland",
+   "iso2": "GR",
+   "referenz": {
+    "name_des_gerichts": "Moussaka (Mousakás)",
+    "schon_vorhanden": true,
+    "warum": "Die geschichtete Ofen-Moussaka mit Béchamel ist im In- und Ausland das bekannteste griechische Gericht und steht in fast jeder Liste griechischer Nationalgerichte. Ehrlich: Viele Griechen nennen die Bohnensuppe Fasolada das „eigentliche“ Nationalessen, weil sie seit jeher in jeder Familie gekocht wird; im Ausland sind auch Souvlaki/Gyros und der Bauernsalat sehr bekannt. Ein amtliches Nationalgericht gibt es nicht.",
+    "quelle": "https://en.wikipedia.org/wiki/Moussaka ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Fasolada"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Griechischer Bauernsalat",
+     "original": "Choriátiki saláta (χωριάτικη σαλάτα)",
+     "kurz": "Tomaten, Gurke, Zwiebel, Paprika und Oliven, obenauf eine dicke Scheibe Feta mit Oregano und viel Olivenöl – ganz ohne Blattsalat. International als „Greek salad“ bekannt.",
+     "herkunft": "Choriátiki heißt „ländlich, aus dem Dorf“ – der Salat gilt als einfaches Essen der Bauern aus dem, was im Sommer im Garten wächst; in Griechenland wird er auch „Sommersalat“ genannt. Wann genau die heutige Form entstand, ist nicht belegt. Mit dem Tourismus wurde er weltweit bekannt; außerhalb Griechenlands wird „Greek salad“ allerdings oft mit Blattsalat zubereitet, den das Original nicht enthält.",
+     "urrezept": "Tomaten in Spalten, Gurke und Zwiebel in Scheiben, grüne Paprika, Kalamata-Oliven, darauf ein Stück Feta, gewürzt mit Salz und getrocknetem Oregano und mit Olivenöl übergossen – nicht gemischt serviert.",
+     "heute": "Auf den Kykladen kommen oft Kapern oder Kapernblätter dazu, im Norden Minze oder Petersilie. Den Saft am Tellerboden tunkt man mit Brot auf.",
+     "echt_tipps": [
+      "Kein Blattsalat",
+      "Feta als ganzes Stück obenauf, nicht zerbröselt",
+      "Reife Sommertomaten in groben Spalten",
+      "Großzügig gutes Olivenöl und getrockneter griechischer Oregano",
+      "Erst am Tisch mischen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Kykladen",
+       "was": "Mit Kapern oder eingelegten Kapernblättern."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "reife Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Salatgurke"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "rote Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika"
+      },
+      {
+       "menge": 16,
+       "einheit": "Stk",
+       "zutat": "Kalamata-Oliven"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Feta (am Stück)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 5,
+       "einheit": "EL",
+       "zutat": "Olivenöl extra vergine"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Kapern (nach Wunsch)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Tomaten in grobe Spalten schneiden und in eine flache Schüssel legen, leicht salzen.",
+      "Gurke schälen (nach Wunsch streifig), längs halbieren und in dicke Halbmonde schneiden.",
+      "Zwiebel in dünne Ringe, Paprika in Ringe schneiden und beides auf den Tomaten verteilen.",
+      "Oliven (und Kapern) darüberstreuen.",
+      "Den Feta als ganze Scheibe obenauf legen, mit Oregano bestreuen und alles mit dem Olivenöl übergießen.",
+      "Ungemischt mit Brot servieren und erst am Tisch mischen."
+     ],
+     "zeit_min": 15,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Greek salad – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Greek_salad"
+      },
+      {
+       "titel": "Bauernsalat – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Bauernsalat"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „Greek salad“ auf Speisekarten weltweit – von Imbissen bis zu Hotelrestaurants auf allen Kontinenten."
+    },
+    {
+     "name": "Griechische Bohnensuppe",
+     "original": "Fasoláda (φασολάδα)",
+     "kurz": "Weiße Bohnen, lange mit Tomate, Möhre, Sellerie, Zwiebel und reichlich Olivenöl gekocht – das Alltagsessen, das viele Griechen ihr wahres Nationalgericht nennen.",
+     "herkunft": "Bohnensuppen kennt man in ganz Südosteuropa und im Nahen Osten, von der italienischen Fagiolata bis zur türkischen Kuru fasulye. In Griechenland ist die Fasolada so verbreitet, dass sie manchmal „Nationalspeise der Griechen“ genannt wird – inoffiziell, aber mit gutem Grund: Hülsenfrüchte waren über Generationen das günstige Grundnahrungsmittel, und in den orthodoxen Fastenzeiten, in denen kein Fleisch gegessen wird, ist die Bohnensuppe ein Klassiker.",
+     "urrezept": "Getrocknete weiße Bohnen werden eingeweicht und mit Zwiebel, Möhre, Staudensellerie, Tomate und einem großzügigen Schuss Olivenöl weich gekocht, bis die Suppe sämig ist.",
+     "heute": "Ein Winter- und Fastenessen, mit Brot, Oliven, Feta oder eingelegtem Fisch dazu. Auf Zypern sehr ähnlich zubereitet.",
+     "echt_tipps": [
+      "Bohnen über Nacht einweichen",
+      "Das Olivenöl ist eine Hauptzutat, nicht nur Fett zum Anbraten",
+      "Erst salzen, wenn die Bohnen weich sind",
+      "Am nächsten Tag schmeckt sie noch besser"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "getrocknete weiße Bohnen, über Nacht eingeweicht"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln, gewürfelt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Möhren, in Scheiben"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stange",
+       "zutat": "Staudensellerie mit Grün, in Stücken"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "gehackte Tomaten (Dose oder frisch)"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Blatt",
+       "zutat": "Lorbeer"
+      },
+      {
+       "menge": 2,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie (nach Wunsch)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Eingeweichte Bohnen abgießen, mit frischem Wasser bedecken, 5 Minuten kochen und wieder abgießen.",
+      "Bohnen mit 2 l Wasser und Lorbeer aufsetzen und 45 Minuten leise köcheln, bis sie fast weich sind.",
+      "Zwiebeln, Möhren, Sellerie, Tomaten, Tomatenmark und die Hälfte des Olivenöls zugeben.",
+      "Weitere 45–60 Minuten köcheln, bis die Bohnen ganz weich sind und die Suppe sämig wird; bei Bedarf Wasser nachgießen.",
+      "Jetzt salzen und pfeffern, das restliche Olivenöl einrühren und 5 Minuten ziehen lassen.",
+      "Mit gehackter Petersilie, Brot, Oliven und Feta servieren."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Fasolada – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Fasolada"
+      },
+      {
+       "titel": "Fasolada – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Fasolada"
+      },
+      {
+       "titel": "Fasolada: Greece's National Dish Is Perfect for Easter Lent – Greek Reporter",
+       "url": "https://greekreporter.com/2025/03/12/fasolada-greeces-national-dish-perfect-easter-lent/"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Im Ausland wenig bekannt; ein Alltagsgericht, das man vor allem in Griechenland und Zypern isst."
+    },
+    {
+     "name": "Spinat-Feta-Pita",
+     "original": "Spanakópita (σπανακόπιτα)",
+     "kurz": "Hauchdünne Teigblätter (Phyllo), knusprig gebacken, gefüllt mit Spinat, Feta, Frühlingszwiebeln und Dill – Griechenlands beliebteste herzhafte Pita.",
+     "herkunft": "Der Name setzt sich aus „spanáki“ (Spinat) und „píta“ (Kuchen, Pastete) zusammen. Gefüllte Teigblätter-Pasteten sind im ganzen früheren Osmanischen Reich verbreitet und mit dem türkischen Börek verwandt; in Griechenland gibt es Dutzende Pita-Arten mit Käse, Kräutern, Gemüse oder Fleisch, besonders in den Bergregionen des Nordwestens. Die Spinatpita ist die bekannteste davon; in Fastenzeiten wird sie ohne Käse gebacken.",
+     "urrezept": "Spinat (oft gemischt mit Wildkräutern), Frühlingszwiebeln und Dill werden mit Feta und Ei vermengt, zwischen geölte Lagen von Teigblättern gefüllt und goldbraun gebacken.",
+     "heute": "Als großes Blech, in Dreiecken (spanakopitákia) für Feste oder vom Bäcker zum Frühstück. Die Teigblätter kauft man meist fertig.",
+     "echt_tipps": [
+      "Spinat gut ausdrücken – sonst weicht der Teig durch",
+      "Jede Teigschicht mit Olivenöl bestreichen",
+      "Viel frischer Dill und Frühlingszwiebel",
+      "Vor dem Backen in Stücke einschneiden"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "frischer Blattspinat (oder 600 g TK-Spinat, aufgetaut)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Frühlingszwiebeln, in Ringen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Dill, gehackt"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Feta, zerbröselt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Phyllo- oder Filoteig (ca. 12 Blätter)"
+      },
+      {
+       "menge": 120,
+       "einheit": "ml",
+       "zutat": "Olivenöl"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Spinat waschen, grob hacken und in einem großen Topf ohne Wasser zusammenfallen lassen. Abkühlen lassen und kräftig ausdrücken.",
+      "Frühlingszwiebeln in 2 EL Olivenöl 3 Minuten weich dünsten.",
+      "Spinat, Frühlingszwiebeln, Dill, Feta, Eier, Pfeffer und Muskat vermengen. Wegen des Fetas kaum salzen.",
+      "Backofen auf 180 °C Umluft vorheizen. Eine Form (ca. 25 × 35 cm) einölen.",
+      "Die Hälfte der Teigblätter einzeln einlegen und jedes dünn mit Olivenöl bestreichen; die Ränder dürfen überstehen.",
+      "Füllung verteilen, überstehende Ränder darüberklappen und mit den restlichen geölten Teigblättern abdecken.",
+      "Oberfläche mit Öl bestreichen, mit einem scharfen Messer in Stücke einschneiden und mit etwas Wasser besprenkeln.",
+      "40–45 Minuten backen, bis die Pita tief goldbraun und knusprig ist. Lauwarm servieren."
+     ],
+     "zeit_min": 80,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Spanakopita – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Spanakopita"
+      },
+      {
+       "titel": "Spanakopita – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Spanakopita"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Bekannt aus griechischen Restaurants und Bäckereien im Ausland, aber nicht allgemein weltweit verbreitet."
+    },
+    {
+     "name": "Tzatziki",
+     "original": "Tzatzíki (τζατζίκι)",
+     "kurz": "Dicker, abgetropfter Joghurt mit geriebener Gurke, Knoblauch, Olivenöl und Dill – kühl, frisch und zu fast allem vom Grill.",
+     "herkunft": "Das Wort kam über das Türkische (cacık) ins Griechische. Joghurt mit Gurke und Knoblauch ist im ganzen Raum vom Balkan bis Persien bekannt; als Vorläufer gilt die „jājaq“ aus einem Bagdader Kochbuch des 10. Jahrhunderts (Kitab al-Tabikh), und das erste osmanische Kochbuch beschreibt Cacık 1844 als „Joghurt mit Gurke und Knoblauch“. Die griechische Form ist besonders dick, weil man abgetropften Joghurt nimmt, und wird als Vorspeise (Meze) oder Soße gegessen, während Cacık in der Türkei oft flüssiger ist.",
+     "urrezept": "Abgetropfter Schaf- oder Kuhmilchjoghurt wird mit geriebener, ausgedrückter Gurke, zerdrücktem Knoblauch, Salz, Olivenöl und etwas Essig verrührt, oft mit Dill oder Minze.",
+     "heute": "Fester Bestandteil von Souvlaki und Gyros in der Pita und auf jeder griechischen Meze-Platte; weltweit im Kühlregal erhältlich.",
+     "echt_tipps": [
+      "Griechischen Joghurt mit 10 % Fett oder selbst abgetropften Joghurt",
+      "Gurke reiben, salzen und gut ausdrücken",
+      "Frischer Knoblauch, aber mit Maß",
+      "Mindestens eine Stunde durchziehen lassen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Türkei",
+       "was": "Cacık – meist dünnflüssiger, oft mit Minze, auch als kalte Suppe."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "griechischer Joghurt (10 % Fett)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Salatgurke (ca. 350 g)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, sehr fein gerieben"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Olivenöl extra vergine"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Weißweinessig oder Zitronensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "frischer Dill, gehackt"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Gurke ungeschält grob reiben, mit ½ TL Salz mischen und 10 Minuten ziehen lassen.",
+      "Die Gurke in einem sauberen Tuch kräftig ausdrücken, bis kaum noch Wasser kommt.",
+      "Joghurt mit Knoblauch, Essig, 2 EL Olivenöl und dem restlichen Salz glatt rühren.",
+      "Gurke und Dill unterheben.",
+      "Abgedeckt mindestens 1 Stunde kühlen.",
+      "Vor dem Servieren mit dem restlichen Olivenöl beträufeln, nach Wunsch mit einer Olive garnieren."
+     ],
+     "zeit_min": 15,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Tzatziki – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Tzatziki"
+      },
+      {
+       "titel": "Tzatziki – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Tzatziki"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Weltweit im Supermarkt und in griechischen wie nicht-griechischen Imbissen erhältlich und unter diesem Namen allgemein bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Moussaka",
+     "grund": "Das bekannteste griechische Ofengericht, weltweit auf Speisekarten griechischer und internationaler Restaurants."
+    },
+    {
+     "gericht": "Souvlaki",
+     "grund": "Fleischspieß im Pita-Brot, weltweit als griechisches Straßenessen bekannt – zusammen mit dem eng verwandten Gyros."
+    }
+   ]
+  },
+  {
+   "land": "Zypern",
+   "iso2": "CY",
+   "referenz": {
+    "name_des_gerichts": "Halloumi (Halloúmi / Hellim)",
+    "schon_vorhanden": true,
+    "warum": "Zypern hat kein amtliches Nationalgericht. Im In- und Ausland ist Halloumi das bekannteste Lebensmittel der Insel: seit 2021 als geschützte Ursprungsbezeichnung (g. U.) unter dem griechischen und türkischen Namen in der EU eingetragen und Kulturgut beider Volksgruppen. Ehrlich: Halloumi ist ein Käse, kein Kochgericht; als warmes Gericht werden Kleftiko und Souvla am häufigsten als Nationalgerichte genannt – beide stehen hier mit dabei.",
+    "quelle": "https://eur-lex.europa.eu/eli/reg_impl/2021/591/oj ; https://en.wikipedia.org/wiki/National_dish"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Zyprischer Grillspieß",
+     "original": "Soúvla (σούβλα)",
+     "kurz": "Große Stücke Lamm, Schwein oder Huhn am langen Spieß, langsam über Holzkohle gedreht, bis sie außen knusprig und innen saftig sind – das zyprische Sonntags- und Festessen.",
+     "herkunft": "Souvla heißt einfach „Spieß“. Anders als beim griechischen Souvlaki werden große Fleischstücke, oft mit Knochen, verwendet und eineinhalb bis drei Stunden in großem Abstand zur Glut gegart. Der typische zyprische Grill ist der „foukou“, ein länglicher Holzkohlegrill, heute oft mit elektrisch gedrehten Spießen. Souvla gehört auf Zypern zu Ostern, Weihnachten und fast jedem Familienfest; viele Dörfer haben eigene Würzungen, bekannt ist etwa die Souvla aus Lysi.",
+     "urrezept": "Grobe Stücke von Lammnacken, Schweineschulter oder Huhn werden auf lange Spieße gesteckt und weit über der Holzkohle gedreht, bis sie zu brutzeln beginnen; dann werden sie tiefer gesetzt und mit Salz, Oregano, Öl und etwas Wein bestrichen.",
+     "heute": "Mit Pita, Tomaten-Gurken-Salat, Zitrone und oft Halloumi vom Grill; daneben gibt es die Hackfleischwürstchen Sheftalia.",
+     "echt_tipps": [
+      "Große Stücke, am besten mit Knochen und etwas Fett",
+      "Anfangs weit weg von der Glut, erst später tiefer",
+      "Salz, Oregano und Öl erst aufbringen, wenn das Fleisch schon brutzelt",
+      "Geduld: 90 Minuten bis 3 Stunden je nach Fleisch"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Lysi",
+       "was": "Das Dorf ist für seine eigene Souvla-Würzung bekannt (Lysiotiki souvla)."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.5,
+       "einheit": "kg",
+       "zutat": "Schweineschulter oder Lammnacken, in faustgroßen Stücken (mit Knochen)"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "grobes Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "trockener Rotwein (nach Wunsch)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zitronen"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Pita-Brote"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Salatgurke"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Fleischstücke trocken tupfen und gleichmäßig verteilt auf einen langen Grillspieß (Rotisserie) stecken, damit er sich ruhig dreht.",
+      "Holzkohle entzünden und warten, bis sie glüht und keine Flammen mehr schlagen. Die Kohle an die Seiten oder in eine Reihe unter den Spieß legen.",
+      "Den Spieß möglichst weit oberhalb der Glut drehen lassen, etwa 45 Minuten, bis das Fleisch brutzelt.",
+      "Salz, Oregano, Olivenöl und Wein mischen und das Fleisch damit bestreichen; Spieß etwas tiefer setzen.",
+      "Weitere 45–90 Minuten drehen und gelegentlich bestreichen, bis die Oberfläche tief goldbraun ist und das Fleisch am Knochen nachgibt (Schwein: Kerntemperatur mindestens 75 °C).",
+      "Tomaten, Gurke, Zwiebel und Petersilie grob schneiden und mit Salz und Zitronensaft anmachen.",
+      "Fleisch vom Spieß nehmen, kurz ruhen lassen und mit Pita, Salat und Zitronenspalten servieren. Ohne Rotisserie: Stücke im Kugelgrill bei indirekter Hitze garen."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Souvla – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Souvla"
+      },
+      {
+       "titel": "National dish – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/National_dish"
+      },
+      {
+       "titel": "Traditional Cypriot dishes – Cyprus Mail",
+       "url": "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Zyperns kaum bekannt; im Ausland kennt man eher das griechische Souvlaki."
+    },
+    {
+     "name": "Schweinefleisch in Rotwein mit Koriander",
+     "original": "Aféleia (αφέλια)",
+     "kurz": "Schweinefleischwürfel, über Nacht in Rotwein mit grob zerstoßenem Koriandersamen mariniert und weich geschmort – würzig, dunkel und typisch zyprisch.",
+     "herkunft": "Afelia ist ein traditionelles Schweinefleischgericht Zyperns. Kennzeichen sind trockener Rotwein und grob zerstoßener Koriandersamen. Für die britische Zeit (ab 1878) ist überliefert, dass man statt Öl auch Butter nahm. Afelia gehört oft zu einem großen Meze-Essen in der Taverne.",
+     "urrezept": "Schweinefleisch in Würfeln wird mit Rotwein und zerstoßenem Koriandersamen mariniert, dann angebraten und in der Marinade geschmort, bis die Soße dick ist.",
+     "heute": "Mit Bulgur (Pourgouri), Kartoffeln aus dem Ofen und Joghurt; in Tavernen als Teil der Meze.",
+     "echt_tipps": [
+      "Schweineschulter mit etwas Fett, keine magere Lende",
+      "Koriandersamen grob im Mörser zerstoßen, nicht fein mahlen",
+      "Über Nacht marinieren",
+      "Die Soße zum Schluss dick einkochen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Schweineschulter ohne Knochen, in 3 cm Würfeln"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "trockener Rotwein"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Koriandersamen, grob zerstoßen"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Blatt",
+       "zutat": "Lorbeer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zimtstange (nach Wunsch)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer, grob"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Fleisch mit Rotwein, Koriander, Lorbeer und Zimt in einer Schüssel mischen, abdecken und über Nacht (mindestens 6 Stunden) kühl marinieren.",
+      "Fleisch aus der Marinade nehmen und gut abtropfen lassen; die Marinade aufheben.",
+      "Olivenöl in einem schweren Topf stark erhitzen und das Fleisch portionsweise rundum braun anbraten.",
+      "Alles Fleisch zurück in den Topf geben, mit der Marinade ablöschen, salzen und pfeffern.",
+      "Zugedeckt bei kleiner Hitze 60–75 Minuten schmoren, bis das Fleisch weich ist.",
+      "Deckel abnehmen und die Soße 10 Minuten einkochen, bis sie dick ist und das Fleisch glänzt. Mit Bulgur oder Kartoffeln und Joghurt servieren."
+     ],
+     "zeit_min": 100,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Afelia – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Afelia"
+      },
+      {
+       "titel": "Traditional Cypriot dishes – Cyprus Mail",
+       "url": "https://cyprus-mail.com/2025/12/09/traditional-cypriot-dishes-a-guide-to-the-most-popular-foods-in-cyprus"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Ein zyprisches Regionalgericht, im Ausland wenig bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Halloumi",
+     "grund": "Wird weltweit im Supermarkt verkauft und auf Speisekarten vieler Länder gegrillt angeboten; als Name allgemein bekannt."
+    }
+   ]
+  },
+  {
+   "land": "Vereinigtes Königreich",
+   "iso2": "GB",
+   "referenz": {
+    "name_des_gerichts": "Fish and Chips (Backfisch mit Pommes)",
+    "schon_vorhanden": true,
+    "warum": "Im In- und Ausland das Gericht, das man am stärksten mit Großbritannien verbindet; es war in beiden Weltkriegen eine der wenigen nicht rationierten Speisen. Ehrlich: Ein amtliches Nationalgericht gibt es nicht. Genannt werden auch der Sonntagsbraten, das Full English Breakfast und Chicken Tikka Masala, das Außenminister Robin Cook 2001 „ein wahres britisches Nationalgericht“ nannte. Schottland und Wales haben eigene Nationalgerichte (Haggis, Cawl) – beide stehen hier mit dabei.",
+    "quelle": "https://en.wikipedia.org/wiki/Fish_and_chips ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+   },
+   "korrekturen": [
+    {
+     "gericht": "Fish and Chips (Backfisch mit Pommes)",
+     "feld": "herkunft",
+     "alt": "Genannt werden Joseph Malin um 1860 im Londoner Stadtteil Bow und John Lees 1863 in Mossley in Lancashire.",
+     "neu": "Genannt werden der jüdische Einwanderer Joseph Malin, der in den 1860er-Jahren in London einen Laden eröffnete, und John Lees in Mossley in Lancashire (um 1863).",
+     "grund": "Die genaue Ortsangabe „Bow“ und das Jahr 1860 stehen nicht in der zitierten Quelle; Wikipedia nennt nur London in den 1860er-Jahren. Vorsichtiger formuliert, damit nichts Unbelegtes behauptet wird.",
+     "quelle": "https://en.wikipedia.org/wiki/Fish_and_chips"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Englisches Frühstück",
+     "original": "Full English breakfast",
+     "kurz": "Speck, Würstchen, Spiegelei, Blutwurst, gebratene Tomate, Pilze und Toast, dazu oft Baked Beans und Tee – das große warme Frühstück der Britischen Inseln.",
+     "herkunft": "Große warme Frühstücke tauchen in Großbritannien erst im 19. Jahrhundert auf; vorher aß man morgens meist Brot, Porridge oder Grütze. In der viktorianischen Zeit wurden gebratene Frühstücke populär – Isabella Beeton führt 1861 in ihrem Haushaltsbuch „fried ham and eggs“ auf. Jeder Landesteil hat seine Fassung: das Full Scottish mit Lorne-Wurst, Kartoffel-Scones und Haggis, das Full Welsh mit Laverbread (Seetang) und Herzmuscheln und in Nordirland das Ulster Fry mit Soda-Farls und Kartoffelbrot. Baked Beans und Hash Browns sind spätere, heute aber fast überall übliche Zugaben.",
+     "urrezept": "Bacon und Frühstückswürstchen werden in der Pfanne gebraten, im Fett danach Eier, halbierte Tomaten, Pilze und Brot; dazu Black Pudding und eine Kanne Tee.",
+     "heute": "In Cafés („greasy spoons“), Pubs und Hotels den ganzen Tag erhältlich; „English breakfast“ steht auch in Hotels weltweit auf dem Buffet.",
+     "echt_tipps": [
+      "Britischer Back Bacon (mit Rückenstück), nicht amerikanischer Streifenspeck",
+      "Würstchen langsam braten, damit sie nicht platzen",
+      "Tomaten und Pilze im Bratfett garen",
+      "Alles zur selben Zeit fertig haben – den Ofen bei 80 °C zum Warmhalten nutzen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Ulster Fry (Nordirland)",
+       "was": "Mit Soda-Farls und Kartoffelbrot, beides in der Pfanne gebraten."
+      },
+      {
+       "wer": "Full Scottish",
+       "was": "Mit Lorne-Wurst (Scheibenwurst), Tattie-Scones und oft Haggis."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Schweinswürstchen (britische Art)"
+      },
+      {
+       "menge": 8,
+       "einheit": "Scheiben",
+       "zutat": "Back Bacon oder Frühstücksspeck"
+      },
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Black Pudding (Blutwurst), ca. 1 cm dick"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Tomaten, halbiert"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "braune Champignons"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Baked Beans (1 Dose)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Toastbrot"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Pflanzenöl"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz und Pfeffer"
+      }
+     ],
+     "portionen": 2,
+     "schritte": [
+      "Backofen auf 80 °C zum Warmhalten einschalten. Würstchen in 1 EL Öl bei mittlerer Hitze 15 Minuten rundum braten und warm stellen.",
+      "Bacon in derselben Pfanne von beiden Seiten knusprig braten, dann die Blutwurstscheiben je Seite 2 Minuten. Alles warm stellen.",
+      "Tomaten mit der Schnittfläche nach unten und die Pilze mit der Butter ins Bratfett geben und 5 Minuten braten, salzen und pfeffern.",
+      "Baked Beans in einem kleinen Topf erhitzen.",
+      "Pfanne auswischen, restliches Öl erhitzen und die Eier als Spiegeleier braten, bis das Eiweiß fest ist.",
+      "Toast rösten und buttern. Alles auf vorgewärmten Tellern anrichten und mit Tee servieren."
+     ],
+     "zeit_min": 35,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Full breakfast – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Full_breakfast"
+      },
+      {
+       "titel": "Full English Breakfast – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Full_English_Breakfast"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „English breakfast“ weltweit in Hotels und Cafés angeboten und allgemein bekannt."
+    },
+    {
+     "name": "Hackfleischauflauf mit Kartoffelpüree",
+     "original": "Shepherd's pie (mit Lamm) / Cottage pie (mit Rind)",
+     "kurz": "Würziges Hackfleisch in Soße mit Zwiebel, Möhre und Erbsen, bedeckt mit Kartoffelpüree und im Ofen goldbraun gebacken – britisches Seelenfutter.",
+     "herkunft": "Der Name „Cottage pie“ ist zuerst 1791 belegt: Der Pfarrer James Woodforde erwähnt ihn in seinem Tagebuch. „Shepherd's pie“ taucht erst im 19. Jahrhundert auf. Ursprünglich war der Auflauf eine Art, Reste vom Sonntagsbraten zu verwerten, nachdem die Kartoffel zum billigen Grundnahrungsmittel geworden war. Heute unterscheidet man meist: Shepherd's pie (Schäfer) mit Lamm, Cottage pie mit Rind – streng eingehalten wird das aber nicht.",
+     "urrezept": "Reste von gebratenem Fleisch werden gehackt, mit Zwiebel und Bratensoße vermischt, in eine Form gegeben, mit Kartoffelpüree bedeckt und im Ofen überbacken.",
+     "heute": "Mit frischem Hackfleisch zubereitet, in Pubs, Kantinen und Familien; Abwandlungen sind etwa die Cumberland pie mit Brösel-Käse-Kruste oder vegetarische Fassungen mit Linsen.",
+     "echt_tipps": [
+      "Shepherd's pie mit Lamm, Cottage pie mit Rind",
+      "Füllung gut einkochen, damit sie nicht wässrig ist",
+      "Püree mit der Gabel aufrauen – die Spitzen werden knusprig",
+      "Füllung vor dem Belegen etwas abkühlen lassen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Frankreich",
+       "was": "Hachis Parmentier – das französische Gegenstück, benannt nach dem Kartoffelförderer Antoine Parmentier."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Lammhack (oder Rinderhack für Cottage pie)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, gewürfelt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Möhren, gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Pflanzenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Worcestershiresoße"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Lamm- oder Rinderbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Thymian"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Erbsen (TK)"
+      },
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Milch, warm"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Pfeffer"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Öl in einer großen Pfanne erhitzen, das Hack darin krümelig und braun braten, Fett bei Bedarf abgießen.",
+      "Zwiebel und Möhren zugeben und 8 Minuten weich braten.",
+      "Mehl und Tomatenmark einrühren, 1 Minute mitbraten, dann Worcestershiresoße, Brühe und Thymian zugeben. 25 Minuten köcheln, bis die Soße dick ist. Erbsen unterrühren, mit Salz und Pfeffer abschmecken.",
+      "Inzwischen Kartoffeln schälen, in Salzwasser 20 Minuten weich kochen, abgießen und mit Butter und Milch zu einem glatten Püree stampfen.",
+      "Backofen auf 200 °C vorheizen. Die Fleischmischung in eine Auflaufform (ca. 20 × 30 cm) füllen und etwas abkühlen lassen.",
+      "Das Püree darauf verteilen und die Oberfläche mit einer Gabel aufrauen.",
+      "25–30 Minuten backen, bis das Püree goldbraun ist und die Soße am Rand blubbert."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Shepherd's pie – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Shepherd%27s_pie"
+      },
+      {
+       "titel": "Shepherd’s Pie – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Shepherd%E2%80%99s_Pie"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Großbritannien, Irland und dem Commonwealth sehr verbreitet, aber nicht allgemein weltweit."
+    },
+    {
+     "name": "Haggis mit Steckrüben- und Kartoffelpüree",
+     "original": "Haggis, neeps and tatties",
+     "kurz": "Schottlands Nationalgericht: würzige Füllung aus Schafsinnereien, Hafer, Zwiebel und Pfeffer, dazu Steckrüben- (neeps) und Kartoffelpüree (tatties) und oft ein Schluck Whisky.",
+     "herkunft": "Gerichte aus Innereien, die im Magen eines Tieres gegart werden, sind uralt. Das Wort „hagws“ oder „hagese“ ist zuerst um 1430 in England belegt, der Haggis gilt aber als schottisch. Zum Nationalgericht wurde er durch Robert Burns' Gedicht „Address to a Haggis“ von 1786; seitdem wird er beim Burns Supper am 25. Januar, dem Geburtstag des Dichters, feierlich hereingetragen und mit dem Gedicht „angesprochen“. In die USA darf echter Haggis seit 1971 nicht eingeführt werden, weil Schafslunge dort als Lebensmittel verboten ist.",
+     "urrezept": "Herz, Leber und Lunge vom Schaf werden gekocht, fein gehackt und mit geröstetem Hafer, Zwiebel, Nierenfett, Gewürzen und Brühe vermischt, in einen Schafsmagen gefüllt und mehrere Stunden gesiedet.",
+     "heute": "Fast alle Schotten kaufen den Haggis fertig beim Metzger, heute meist in Kunstdarm; es gibt auch vegetarischen Haggis. Er taucht im Full Scottish Breakfast, in Pies oder als „Haggis bon bons“ auf.",
+     "echt_tipps": [
+      "Fertigen Haggis vom Metzger nehmen – die Herstellung erfordert Schafsinnereien, die man außerhalb Schottlands kaum bekommt",
+      "Langsam erhitzen (sieden oder im Ofen), damit die Hülle nicht platzt",
+      "Steckrübe und Kartoffel getrennt stampfen",
+      "Beim Burns Supper wird vorher das Gedicht vorgetragen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Robert Burns",
+       "was": "„Address to a Haggis“ (1786) – das Gedicht, das den Haggis zum schottischen Nationalgericht machte."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Haggis, fertig vom Metzger (ca. 500 g; auch vegetarisch erhältlich)"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Steckrübe (Swede)"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 50,
+       "einheit": "ml",
+       "zutat": "Milch, warm"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Schnittlauch (nach Wunsch)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Den Haggis fest in Alufolie wickeln und im Ofen bei 180 °C etwa 60–75 Minuten erhitzen (oder nach Angabe des Metzgers in knapp siedendem Wasser garen – nicht sprudelnd kochen).",
+      "Steckrübe schälen, in Würfel schneiden und in Salzwasser 25–30 Minuten weich kochen.",
+      "Kartoffeln schälen, in Stücke schneiden und in einem zweiten Topf 20 Minuten weich kochen.",
+      "Steckrübe abgießen, gut ausdampfen lassen und mit der Hälfte der Butter, Pfeffer und Muskat grob stampfen.",
+      "Kartoffeln abgießen und mit der restlichen Butter und der Milch glatt stampfen, salzen.",
+      "Den Haggis aufschneiden, die Füllung herauslöffeln und mit den beiden Pürees auf Tellern anrichten. Nach Wunsch mit Schnittlauch bestreuen."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Haggis – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Haggis"
+      },
+      {
+       "titel": "Haggis – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Haggis"
+      },
+      {
+       "titel": "Burns supper – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Burns_supper"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Dem Namen nach weltweit bekannt, gegessen wird er aber fast nur in Schottland und von schottischen Gemeinden im Ausland – nach dem Maßstab „weltweit verbreitet“ nicht."
+    },
+    {
+     "name": "Walisischer Lamm-Lauch-Eintopf",
+     "original": "Cawl (cawl Cymreig)",
+     "kurz": "Lamm, Lauch, Steckrübe, Möhren und Kartoffeln, langsam zu einer klaren, kräftigen Brühe gekocht – das inoffizielle Nationalgericht von Wales, mit Brot und Käse.",
+     "herkunft": "„Cawl“ heißt im Walisischen einfach Suppe oder Brühe; das Wort ist seit dem 14. Jahrhundert belegt. Gemeint ist ein Eintopf, der vor allem im Südwesten von Wales im Winter gekocht wurde – ursprünglich eher mit gesalzenem Speck oder Rind, Steckrüben und anderem Wintergemüse; Kartoffeln kamen erst in der zweiten Hälfte des 18. Jahrhunderts dazu. Traditionell wurde zuerst die Brühe und danach Fleisch und Gemüse gegessen. Heute verbindet man Cawl vor allem mit Lamm und Lauch, den Symbolen von Wales, und er gilt als das Nationalgericht des Landes.",
+     "urrezept": "Fleisch wird in mittleren Stücken mit Steckrübe, Möhren und Lauch lange in Wasser gesiedet, die Brühe mit etwas Hafer oder Mehl gebunden und als erster Gang serviert, Fleisch und Gemüse als zweiter.",
+     "heute": "Meist als ein Gang in der Schüssel, mit Brot und einem Stück walisischem Käse (etwa Caerphilly). Im Norden kennt man die verwandte Lobsgows. Viele Familien sagen, Cawl schmecke am zweiten Tag am besten.",
+     "echt_tipps": [
+      "Lammnacken oder -schulter mit Knochen für eine kräftige Brühe",
+      "Lauch zum Teil erst kurz vor Schluss zugeben, damit er grün bleibt",
+      "Nicht andicken – die Brühe bleibt eher klar",
+      "Mit Brot und Käse auf einem eigenen Teller servieren"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Nordwales",
+       "was": "Lobsgows – kleiner geschnittene Zutaten, ungebundene Brühe, in einem Gang."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Lammnacken oder Lammschulter mit Knochen, in Stücken"
+      },
+      {
+       "menge": 2,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Möhren, in dicken Scheiben"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Steckrübe, gewürfelt"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "festkochende Kartoffeln, in Stücken"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stange",
+       "zutat": "Lauch, in Ringen"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie, gehackt"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Lammfleisch mit dem kalten Wasser in einem großen Topf aufsetzen, aufkochen und den Schaum abschöpfen.",
+      "Zwiebel und Thymian zugeben und zugedeckt bei kleiner Hitze 1½ Stunden leise sieden lassen.",
+      "Möhren und Steckrübe zugeben und 20 Minuten garen.",
+      "Kartoffeln und zwei Drittel des Lauchs zugeben und weitere 20 Minuten köcheln, bis alles weich ist.",
+      "Fleisch herausnehmen, vom Knochen lösen und in mundgerechten Stücken zurückgeben. Mit Salz und Pfeffer abschmecken.",
+      "Den restlichen Lauch einrühren und 5 Minuten ziehen lassen. Mit Petersilie, Brot und Käse servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Cawl – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cawl"
+      },
+      {
+       "titel": "List of Welsh dishes – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/List_of_Welsh_dishes"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Nationalgericht von Wales, außerhalb kaum bekannt."
+    },
+    {
+     "name": "Scones mit Clotted Cream und Marmelade",
+     "original": "Cream tea (scones, clotted cream and jam)",
+     "kurz": "Warme, mürbe Scones, dick bestrichen mit Clotted Cream und Erdbeermarmelade, dazu eine Kanne Tee – mit dem ewigen Streit, was zuerst aufs Scone kommt.",
+     "herkunft": "Das Wort „scone“ ist im Schottischen schon im frühen 16. Jahrhundert belegt (Gavin Douglas, 1513). Der Cream Tea gehört besonders zu Devon und Cornwall im Südwesten Englands, wo Clotted Cream hergestellt wird – „Cornish clotted cream“ ist in Großbritannien eine geschützte Ursprungsbezeichnung. Woher der Brauch stammt, ist umstritten; in Devon verweist man auf Hinweise, dass im Kloster Tavistock schon im 11. Jahrhundert Brot mit Rahm und Konfitüre gegessen wurde. Bis heute streiten beide Grafschaften: In Devon kommt zuerst die Sahne, dann die Marmelade, in Cornwall umgekehrt – serviert wird in beiden Gegenden beides.",
+     "urrezept": "Scones aus Mehl, Backpulver, Butter und Milch werden frisch gebacken, warm aufgebrochen und mit Clotted Cream und Erdbeerkonfitüre bestrichen; dazu Tee mit Milch.",
+     "heute": "In Tearooms, Cafés und auf Ausflugszielen in ganz Großbritannien; Scones sind auch Teil des Afternoon Tea.",
+     "echt_tipps": [
+      "Butter kalt einarbeiten und den Teig nur kurz kneten",
+      "Ausstecher gerade nach unten drücken, nicht drehen – dann gehen sie hoch auf",
+      "Clotted Cream, keine Schlagsahne; meist keine Butter dazu",
+      "Scones warm servieren und mit den Händen aufbrechen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Devon",
+       "was": "Erst Clotted Cream, dann Marmelade."
+      },
+      {
+       "wer": "Cornwall",
+       "was": "Erst Marmelade, dann Clotted Cream."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 350,
+       "einheit": "g",
+       "zutat": "Weizenmehl Type 405"
+      },
+      {
+       "menge": 4,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 90,
+       "einheit": "g",
+       "zutat": "kalte Butter, in Würfeln"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 175,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei zum Bestreichen"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Clotted Cream"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Erdbeerkonfitüre"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Backofen auf 220 °C vorheizen, ein Blech mit Backpapier belegen. Milch mit Zitronensaft verrühren und kurz stehen lassen.",
+      "Mehl, Backpulver und Salz mischen. Die kalte Butter mit den Fingerspitzen einreiben, bis die Mischung wie feine Brösel aussieht. Zucker unterrühren.",
+      "Milch zugeben und mit einem Messer rasch zu einem weichen Teig zusammenbringen – nicht kneten.",
+      "Teig auf bemehlter Fläche 3 cm dick ausdrücken und mit einem Ausstecher (5–6 cm) gerade nach unten Kreise ausstechen, ohne zu drehen. Reste vorsichtig zusammendrücken.",
+      "Scones auf das Blech setzen und nur oben mit verquirltem Ei bestreichen.",
+      "10–12 Minuten backen, bis sie hoch aufgegangen und goldbraun sind. Kurz auf einem Gitter abkühlen lassen.",
+      "Warm aufbrechen und mit Clotted Cream und Erdbeerkonfitüre servieren – in welcher Reihenfolge, entscheidet jeder selbst. Dazu Tee."
+     ],
+     "zeit_min": 30,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Cream tea – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cream_tea"
+      },
+      {
+       "titel": "Scone – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Scone"
+      },
+      {
+       "titel": "Clotted cream – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Clotted_cream"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Scones gibt es in Cafés und Bäckereien auf allen Kontinenten (Nordamerika, Australien, Japan); der Name ist allgemein bekannt. Der Cream Tea als Ritual ist vor allem britisch."
+    },
+    {
+     "name": "Hähnchen Tikka Masala",
+     "original": "Chicken tikka masala",
+     "kurz": "Im Tandoor oder Ofen gegrillte, in Joghurt und Gewürzen marinierte Hähnchenstücke in einer cremigen, würzigen Tomatensoße – das Curry, das als britisches Nationalgericht bezeichnet wurde.",
+     "herkunft": "Chicken Tikka Masala ist ein Gericht der südasiatischen Restaurants in Großbritannien. Am bekanntesten ist der Anspruch von Ali Ahmed Aslam vom Restaurant Shish Mahal in Glasgow: Er erzählte, er habe in den 1970er-Jahren für einen Gast, dem das Hähnchen zu trocken war, eine Soße improvisiert – angeblich aus Tomatensuppe aus der Dose und Gewürzen. Ein Londoner Gastronom gab später an, gerade die Suppen-Geschichte sei für Journalisten erfunden worden, und ein anderer Glasgower Wirt nannte die 1950er-Jahre; auch Köche in Indien erheben Anspruch. Belegt ist keine Version. Berühmt wurde das Gericht durch eine Rede des Außenministers Robin Cook am 19. April 2001, der es als „wahres britisches Nationalgericht“ und Beispiel für die Kraft der Vielfalt bezeichnete.",
+     "urrezept": "Hähnchenstücke werden in Joghurt mit Knoblauch, Ingwer und Gewürzen mariniert und im Tandoor gegrillt (Chicken Tikka), dann in einer Soße aus Tomate, Sahne, Zwiebel und Gewürzmischung (masala) gekocht.",
+     "heute": "Steht auf den Karten indischer Restaurants weltweit und gehört in Großbritannien zu den beliebtesten Gerichten überhaupt; eng verwandt ist das indische Butter Chicken (murgh makhani).",
+     "echt_tipps": [
+      "Hähnchen mindestens 2 Stunden, besser über Nacht marinieren",
+      "Hähnchenstücke sehr heiß grillen, damit sie leicht angeröstete Ränder bekommen",
+      "Gewürze in Fett anrösten, bevor die Tomate dazukommt",
+      "Zum Schluss Sahne und getrocknete Bockshornkleeblätter (kasuri methi)"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Shish Mahal (Glasgow)",
+       "was": "Ali Ahmed Aslam beanspruchte die Erfindung in den 1970er-Jahren; er starb 2022."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 700,
+       "einheit": "g",
+       "zutat": "Hähnchenschenkel oder -brust ohne Haut, in 4 cm Stücken"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Naturjoghurt (Marinade)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, gerieben (Marinade und Soße)"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "frischer Ingwer, gerieben (Marinade und Soße)"
+      },
+      {
+       "menge": 3,
+       "einheit": "TL",
+       "zutat": "Garam Masala (Marinade und Soße)"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Kashmiri-Chilipulver oder edelsüßes Paprikapulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kurkuma"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Ghee oder Pflanzenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "große Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "passierte Tomaten"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrocknete Bockshornkleeblätter (kasuri methi, nach Wunsch)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Koriandergrün"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Joghurt mit je der Hälfte von Knoblauch und Ingwer, 1 TL Garam Masala, 1 TL Chilipulver, Kreuzkümmel, 1 TL Salz und Zitronensaft verrühren. Hähnchen darin wenden und mindestens 2 Stunden (besser über Nacht) kühl marinieren.",
+      "Backofengrill auf höchste Stufe vorheizen. Hähnchen auf ein Blech mit Gitter legen und 10–12 Minuten grillen, einmal wenden, bis die Ränder leicht schwarz werden.",
+      "Ghee in einem Topf erhitzen und die Zwiebel 10 Minuten goldbraun braten.",
+      "Restlichen Knoblauch und Ingwer 1 Minute mitbraten, dann restliches Garam Masala, Chilipulver und Kurkuma 30 Sekunden anrösten.",
+      "Tomaten und das restliche Salz zugeben und 15 Minuten einkochen, bis sich das Fett absetzt. Nach Wunsch fein pürieren.",
+      "Sahne und Bockshornkleeblätter einrühren, das gegrillte Hähnchen zugeben und 5–8 Minuten in der Soße ziehen lassen, bis es durchgegart ist.",
+      "Mit Koriandergrün bestreuen und mit Reis oder Naan servieren."
+     ],
+     "zeit_min": 60,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Chicken tikka masala – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+      },
+      {
+       "titel": "Who created chicken tikka masala? – NPR (2022)",
+       "url": "https://www.npr.org/2022/12/23/1145119758/chicken-tikka-masala-ali-ahmed-aslam-shish-mahal"
+      },
+      {
+       "titel": "Chicken Tikka Masala – Wikipedia (deutsch)",
+       "url": "https://de.wikipedia.org/wiki/Chicken_Tikka_Masala"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Steht auf den Karten indischer Restaurants weltweit und wird als Fertigsoße international verkauft."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Fish and Chips (Backfisch mit Pommes)",
+     "grund": "Weltweit bekannt und auf allen Kontinenten in Imbissen und Pubs zu finden."
+    }
+   ]
+  },
+  {
+   "land": "Irland",
+   "iso2": "IE",
+   "referenz": {
+    "name_des_gerichts": "Irish Stew (irischer Lammeintopf)",
+    "schon_vorhanden": true,
+    "warum": "Allgemein als Nationalgericht Irlands anerkannt und das bekannteste irische Gericht im Ausland. Ehrlich: Ebenso typisch sind das Sodabrot (in Listen irischer Nationalgerichte neben dem Stew genannt) sowie Speck mit Kohl; ein amtliches Nationalgericht gibt es nicht.",
+    "quelle": "https://en.wikipedia.org/wiki/Irish_stew ; https://en.wikipedia.org/wiki/National_dish"
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Irisches Sodabrot",
+     "original": "Brown soda bread (wheaten bread; irisch: arán sóide)",
+     "kurz": "Ein schnelles Vollkornbrot ohne Hefe, nur mit Natron und Buttermilch gelockert, mit einem tiefen Kreuz in der Kruste – warm mit Butter das Brot zu jedem irischen Essen.",
+     "herkunft": "Der irische Weizen ist kleberarm und eignet sich schlecht für Hefebrot. Mit dem Natron (bread soda), das Anfang des 19. Jahrhunderts aufkam, ließ sich daraus trotzdem lockeres Brot backen; in Irland ist Sodabrot seit den 1830er-Jahren bekannt und war um 1860 das übliche Hausbrot im ganzen Land, gebacken im Topf über dem Torffeuer oder auf der Herdplatte. Das Kreuz, das man vor dem Backen einschneidet, soll nach altem Volksglauben die Feen herauslassen und als Segen dienen – praktisch sorgt es dafür, dass das Brot gleichmäßig durchbäckt. Im Norden heißt das Vollkornbrot „wheaten“, die flachen Viertel aus Weißmehl „soda farls“.",
+     "urrezept": "Grobes Vollkorn- und Weißmehl werden mit Salz und Natron gemischt und mit Buttermilch rasch zu einem weichen Teig verrührt, rund geformt, kreuzweise eingeschnitten und sofort gebacken.",
+     "heute": "Zum Frühstück, zu Suppe und Eintopf, mit Räucherlachs; viele Familien geben Haferflocken, Melasse oder Ei dazu. In Nordirland gehört der gebratene Soda-Farl zum Ulster Fry.",
+     "echt_tipps": [
+      "Buttermilch – ihre Säure lässt das Natron arbeiten",
+      "Teig nur kurz verrühren, nicht kneten",
+      "Sofort nach dem Mischen in den heißen Ofen",
+      "Tief kreuzweise einschneiden und zum Abkühlen in ein Tuch wickeln"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Nordirland",
+       "was": "Soda farls – flache, in Viertel geschnittene Fladen aus Weißmehl, auf der Platte gebacken und im Ulster Fry gebraten."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "grobes Weizenvollkornmehl"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Weizenmehl Type 405"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "kernige Haferflocken (nach Wunsch)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Natron (Backsoda)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 450,
+       "einheit": "ml",
+       "zutat": "Buttermilch"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zuckerrübensirup oder Melasse (nach Wunsch)"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Backofen auf 220 °C Ober-/Unterhitze vorheizen und ein Blech mit Mehl bestäuben.",
+      "Beide Mehlsorten, Haferflocken, Natron (durch ein Sieb, damit keine Klümpchen bleiben) und Salz in einer großen Schüssel mischen.",
+      "Buttermilch (mit dem Sirup verrührt) auf einmal zugeben und mit einem Löffel oder der Hand rasch zu einem weichen, klebrigen Teig verbinden – nicht kneten.",
+      "Auf bemehlter Fläche zu einem runden Laib von etwa 5 cm Höhe formen und auf das Blech legen.",
+      "Mit einem bemehlten Messer ein tiefes Kreuz bis fast zum Boden einschneiden.",
+      "15 Minuten bei 220 °C backen, dann auf 200 °C herunterschalten und weitere 25–30 Minuten backen, bis das Brot beim Klopfen auf die Unterseite hohl klingt.",
+      "In ein sauberes Küchentuch gewickelt auf einem Gitter abkühlen lassen und am selben Tag mit Butter essen."
+     ],
+     "zeit_min": 55,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Irish soda bread – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Irish_soda_bread"
+      },
+      {
+       "titel": "Soda bread – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Soda_bread"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Bekannt vor allem in Irland, Großbritannien und bei irischen Gemeinden in Nordamerika (besonders um den St. Patrick's Day), nicht weltweit verbreitet."
+    },
+    {
+     "name": "Irische Kartoffelpfannkuchen",
+     "original": "Boxty (irisch: bacstaí)",
+     "kurz": "Pfannkuchen aus fein geriebenen rohen und gestampften gekochten Kartoffeln mit Mehl und Buttermilch, in Butter goldbraun gebraten – außen knusprig, innen zart.",
+     "herkunft": "Boxty ist ein traditioneller irischer Kartoffelpfannkuchen und vor allem mit den nördlichen Midlands, Nord-Connacht und dem Süden Ulsters verbunden, besonders mit den Grafschaften Leitrim, Mayo, Sligo, Fermanagh, Longford und Cavan. Typisch ist, dass fein geriebene rohe Kartoffel verwendet wird – das gibt die feine, glatte Konsistenz. Ein alter Reim sagt: „Boxty on the griddle, boxty in the pan, if you can't make boxty, you'll never get a man.“",
+     "urrezept": "Geriebene rohe Kartoffel wird ausgedrückt, mit gestampften gekochten Kartoffeln, Mehl, Salz und Buttermilch zu einem dicken Teig verrührt und auf der Herdplatte oder in der Pfanne gebacken.",
+     "heute": "Als Beilage zum Frühstück oder als Hauptgericht, gefüllt oder mit Lachs, Speck oder Pilzen; auch Restaurants in Dublin und außerhalb der Herkunftsgegend haben es inzwischen auf der Karte. Neben dem Pfannkuchen gibt es Boxty-Knödel und Boxty-Brot.",
+     "echt_tipps": [
+      "Rohe Kartoffeln fein reiben und kräftig ausdrücken",
+      "Halb rohe, halb gekochte Kartoffeln",
+      "Die abgesetzte Stärke aus dem Kartoffelwasser wieder unterrühren",
+      "In Butter bei mittlerer Hitze langsam braten"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "rohe mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "gekochte Kartoffeln, gestampft"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Buttermilch"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Butter zum Braten"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Die rohen Kartoffeln schälen und fein reiben. In einem sauberen Tuch über einer Schüssel kräftig ausdrücken; das Wasser 5 Minuten stehen lassen.",
+      "Das Wasser vorsichtig abgießen, die abgesetzte Stärke am Boden behalten.",
+      "Geriebene und gestampfte Kartoffeln mit der Stärke, Mehl, Backpulver und Salz mischen.",
+      "Die Buttermilch nach und nach einrühren, bis ein dicker, streichfähiger Teig entsteht.",
+      "Etwas Butter in einer schweren Pfanne bei mittlerer Hitze schmelzen. Je 2 EL Teig hineingeben und zu Pfannkuchen von 1 cm Dicke verstreichen.",
+      "4–5 Minuten je Seite goldbraun braten, bis sie innen durchgegart sind. Warm halten und mit der restlichen Butter weiterbraten. Warm servieren, z. B. mit Speck, Räucherlachs oder Spiegelei."
+     ],
+     "zeit_min": 45,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Boxty – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Boxty"
+      },
+      {
+       "titel": "Irish cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Irish_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Ein irisches Regionalgericht, außerhalb Irlands kaum bekannt."
+    },
+    {
+     "name": "Dubliner Wurst-Speck-Kartoffeltopf",
+     "original": "Dublin coddle (irisch: cadal)",
+     "kurz": "Schweinswürstchen, Speckscheiben, Kartoffeln und Zwiebeln, Schicht um Schicht im geschlossenen Topf sanft gegart – ein blasser, aber herzhafter Dubliner Klassiker.",
+     "herkunft": "Coddle wird besonders mit Dublin verbunden und war oft eine Art, Reste zu verwerten. Der Name kommt vom englischen „to coddle“, sanft unter dem Siedepunkt garen. Es soll ein Lieblingsessen der Schriftsteller Jonathan Swift und Seán O'Casey gewesen sein und kommt in mehreren Texten über Dublin vor, auch bei James Joyce. Weil es für Uneingeweihte wenig appetitlich aussieht, verteidigen Dubliner ihr Gericht gern – viele Liebhaber halten es sogar für Schummelei, die Würstchen vorher anzubraten.",
+     "urrezept": "Grob geschnittene Schweinswürstchen und Speckscheiben (rashers) werden mit Kartoffeln und Zwiebeln geschichtet und in der Brühe, die beim Kochen von Speck und Würsten entsteht, im fest verschlossenen Topf gegart; gewürzt nur mit Salz, Pfeffer und etwas Petersilie, früher manchmal mit Graupen.",
+     "heute": "Ein Winteressen, traditionell mit Sodabrot zum Auftunken; manche bräunen Würste und Speck doch vorher an.",
+     "echt_tipps": [
+      "Würstchen traditionell nicht anbraten",
+      "Ein Topf mit gut schließendem Deckel – oben dämpft, unten köchelt es",
+      "Nur Salz, Pfeffer und Petersilie",
+      "Mit Sodabrot servieren"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Schweinswürstchen (irische oder britische Art)"
+      },
+      {
+       "menge": 8,
+       "einheit": "Scheiben",
+       "zutat": "Back Bacon oder Frühstücksspeck"
+      },
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "mehligkochende Kartoffeln, in dicken Stücken"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "große Zwiebeln, in Scheiben"
+      },
+      {
+       "menge": 600,
+       "einheit": "ml",
+       "zutat": "Wasser oder milde Brühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz (vorsichtig, der Speck ist salzig)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie, gehackt"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Würstchen und Speck in große Stücke schneiden.",
+      "In einem schweren Topf mit Deckel (oder Bräter) eine Lage Zwiebeln, dann Kartoffeln, dann Wurst und Speck schichten; mit Pfeffer und Petersilie bestreuen. Wiederholen, mit Kartoffeln abschließen.",
+      "Wasser oder Brühe angießen, sodass die Zutaten etwa zu zwei Dritteln bedeckt sind.",
+      "Aufkochen lassen, dann Deckel fest schließen und bei sehr kleiner Hitze (oder im Ofen bei 150 °C) 1½–2 Stunden sanft garen.",
+      "Abschmecken, mit Petersilie bestreuen und in tiefen Tellern mit Sodabrot servieren."
+     ],
+     "zeit_min": 135,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Coddle – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Coddle"
+      },
+      {
+       "titel": "Irish cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Irish_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Typisch für Dublin, außerhalb Irlands kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Irish Stew (irischer Lammeintopf)",
+     "grund": "Unter seinem Namen weltweit bekannt und in Kochbüchern und Pubs vieler Länder verbreitet."
+    }
+   ]
+  }
+ ]
+}

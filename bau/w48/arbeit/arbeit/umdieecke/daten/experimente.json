@@ -1,0 +1,1936 @@
+{
+ "bereich": "Effekte mit Hausmitteln statt Chemiebaukasten",
+ "stand": "Nov 2026",
+ "hinweis": "Sichere Experimente aus Küche, Bad und Bastelkiste, die denselben Aha-Effekt bringen wie Sets aus dem Spielwarenhandel – mit Erklärung, warum es funktioniert, und ehrlichen Grenzen. Dazu ein sicherer Feuerwerk-Ersatz und eine Finger-weg-Liste: Dort stehen bewusst keine Schritte, nur warum etwas gefährlich oder verboten ist und eine sichere Alternative. Keine Netzstrom-Basteleien, keine Pyrotechnik, keine giftigen Gase. Preise sind Momentaufnahmen deutscher Händler (Stand Nov 2026); wo kein Beleg vorlag, steht in kosten.hinweis „Richtwert“ oder der Wert ist null. Preise für fertige Experimentiersets haben wir nicht erhoben (ueblich_eur meist null). beleg „geprüft“ = Kernaussage mit Quelle abgeglichen; beleg_hinweis nennt Teile aus allgemeinem Wissen. Eigene Texte, Quellen verlinkt, keine Affiliate-Links. Titel und Oberflächentexte sind markenfrei; Marken stehen höchstens in Quellentiteln. Bilder: bild = null (Wikimedia Commons war aus der Recherche-Umgebung nicht erreichbar), die App zeichnet eigene Illustrationen.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true",
+  "sichere_alternative": "nur bei gefahr=finger_weg (dann schritte leer)",
+  "beleg_hinweis": "optional",
+  "mit_erwachsenen": "true = nur zusammen mit Erwachsenen (Hitze, Flamme, Peroxid, Magnete, Druck)",
+  "kosten": "ueblich_eur / kniff_eur je Durchgang laut kosten.hinweis; null = nicht belegt oder nicht sinnvoll",
+  "zeit": "grob geschätzte aktive Arbeitszeit in Minuten, Warte- und Wachstumszeit nicht mitgerechnet; null = nicht sinnvoll",
+  "unterthemen.beste_wahl": "pro Unterthema der Kniff mit dem größten Aha-Effekt; in der Finger-weg-Liste null, dort nennt unterthemen.wichtigste die wichtigste Warnung"
+ },
+ "zaehlung": {
+  "kniffe": 35,
+  "experimente": 28,
+  "geprueft": 29,
+  "aus_wissen": 6,
+  "keine": 18,
+  "vorsicht": 10,
+  "finger_weg": 7,
+  "mythen": 3,
+  "mit_erwachsenen": 9,
+  "mit_bild": 0
+ },
+ "siehe_auch": [
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db10",
+   "titel": "Seifenblasen-Lauge selbst mischen",
+   "warum": "Grundrezept der Lauge für die Riesen- und Frost-Seifenblasen (ex27, ex28)."
+  },
+  {
+   "datei": "dasselbe-billiger.json",
+   "id": "db07",
+   "titel": "Zwei Reiniger mischen für mehr Kraft",
+   "warum": "Dieselbe Chlorgas-Warnung aus Putz-Sicht (hier fw03 aus Experimentier-Sicht)."
+  },
+  {
+   "datei": "strom-usb-reparieren.json",
+   "id": "su-fw-akku-oeffnen",
+   "titel": "Lithium-Akkus öffnen, Zellen tauschen, aufgeblähte Akkus zusammendrücken",
+   "warum": "Ausführlichere Akku-Warnung (hier fw04)."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z39",
+   "titel": "Finger weg: Netzgeräte und Akkus ausschlachten",
+   "warum": "Verwandte Warnung zu Netzgeräten."
+  },
+  {
+   "datei": "strom-usb-reparieren.json",
+   "id": "su-akku-entsorgen",
+   "titel": "Alte Akkus sicher abgeben",
+   "warum": "Wohin mit alten Akkus (Alternative zu fw04)."
+  }
+ ],
+ "kniffe": [
+  {
+   "id": "ex01",
+   "unterthema": "schaum",
+   "titel": "Elefantenzahnpasta mit Hefe",
+   "ziel": "Ein dicker, bunter Schaumturm, der aus der Flasche quillt – der Klassiker aus Wissenschaftsshows.",
+   "ueblicher_weg": "Ein Schaum-Experimentierset kaufen oder die Show-Version nachmachen wollen, die mit hochkonzentriertem Wasserstoffperoxid (über 12 %) und Kaliumiodid arbeitet – Stoffe, die nicht in Kinderhände gehören.",
+   "kniff": "Schwaches 3-%-Wasserstoffperoxid aus der Apotheke und ein Päckchen Trockenhefe tun dasselbe in klein. Der Turm wird niedriger als im Fernsehen, dafür ist er sicher und kostet ein paar Euro.",
+   "schritte": [
+    "Eine leere, schmale 0,5-Liter-Plastikflasche in eine Auflaufform, Wanne oder Spüle stellen.",
+    "Etwa 50–100 ml 3-%-Wasserstoffperoxid hineingießen, dazu einen kräftigen Spritzer Spülmittel und ein paar Tropfen Lebensmittelfarbe. Kurz schwenken.",
+    "In einer Tasse ein Päckchen Trockenhefe mit drei Esslöffeln warmem, nicht heißem Wasser verrühren und eine Minute stehen lassen.",
+    "Die Hefe zügig in die Flasche gießen und die Hände wegnehmen: Der Schaum steigt sofort.",
+    "Zum Schluss alles mit viel Wasser in den Ausguss spülen."
+   ],
+   "warum": "Wasserstoffperoxid zerfällt von allein in Wasser und Sauerstoff, nur so langsam, dass man nichts sieht. Hefe enthält das Enzym Katalase, das genau diesen Zerfall enorm beschleunigt. Der frei werdende Sauerstoff wird vom Spülmittel in unzählige Bläschen eingesperrt – das ist der Schaum. Die Show-Version nutzt denselben Zerfall mit viel stärkerem Peroxid; darum ist sie größer, schneller und heißer. Das Prinzip ist identisch, nur entsteht weniger Gas.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 4.2,
+    "hinweis": "Wasserstoffperoxid 3 %, 100 ml: 3,67–4,49 € in Versandapotheken (Nov 2026), reicht für ein bis zwei Türme. Trockenhefe und Spülmittel: wenige Cent (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Fertige Schaum-Experimentiersets gibt es im Spielwarenhandel; deren Preis haben wir nicht belegt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Wasserstoffperoxid-Lösung 3 %",
+     "wo": "Apotheke",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Wasserstoffperoxid+3%25+100+ml"
+    },
+    {
+     "was": "Trockenhefe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Trockenhefe"
+    }
+   ],
+   "grenzen": "Mit 3 % wächst nur ein kleiner Schaumturm aus der Flasche, kein meterhoher Strahl wie in Videos. Stärkere Lösungen nicht kaufen: Sie verätzen Haut und Augen und gehören nur in Schule oder Labor. Der Schaum ist nicht essbar, auch wenn er wie Zahnpasta aussieht.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Schutzbrille oder wenigstens eine Brille tragen, Peroxid nicht in die Augen bringen und nicht trinken. Nur 3-%-Lösung verwenden; Kinder experimentieren mit Erwachsenen. Den Schaum nicht in den Mund nehmen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Merck Curiosity Labs: Elefantenzahnpasta (Anleitung mit 3 % und Hefe, PDF)",
+     "url": "https://perfqws.sigmaaldrich.com/deepweb/assets/sigmaaldrich/marketing/global/documents/185/519/ger-recipe-card-elephanttoothpaste-mk.pdf"
+    },
+    {
+     "titel": "Universität Würzburg, Erlebnis Chemie: Elefantenzahnpasta (PDF)",
+     "url": "https://www.chemie.uni-wuerzburg.de/fileadmin/08020000/pdf/erlebnis/elefantenzahnpasta.pdf"
+    },
+    {
+     "titel": "Science on Stage: Lilus Haus – Die Elefanten-Zahnpasta",
+     "url": "https://science-on-stage.de//lilubadezimmer-ab-e"
+    },
+    {
+     "titel": "Wikipedia (en): Elephant's toothpaste",
+     "url": "https://en.wikipedia.org/wiki/Elephant%27s_toothpaste"
+    },
+    {
+     "titel": "aponeo: Wasserstoffperoxid-Lösung 3 %, 100 ml (Preis)",
+     "url": "https://www.aponeo.de/04652515-wasserstoffperoxid-loesung-3.html"
+    },
+    {
+     "titel": "DocMorris: Wasserstoffperoxid-Lösung 3 %, 100 ml (Preis)",
+     "url": "https://www.docmorris.de/wasserstoffperoxid-loesung-3-caelo-hvpa/07582643"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Mengen in den Schritten sind eigene Richtwerte; die Anleitungen der Quellen nennen ähnliche Mengen (etwa 30 ml)."
+  },
+  {
+   "id": "ex02",
+   "unterthema": "schaum",
+   "titel": "Vulkan aus Natron und Essig",
+   "ziel": "Ein brodelnder Vulkan für Tisch, Garten oder Sandkasten.",
+   "ueblicher_weg": "Ein Vulkan-Bastelset mit Gipsform und Reaktionspulver kaufen.",
+   "kniff": "Ein kleines Glas als Krater, Knete, Sand oder Alufolie als Berg – und als Lava Natron, Spülmittel, rote Lebensmittelfarbe und ein Schuss Essig. Das ist dieselbe Säure-plus-Natron-Reaktion wie in Brausepulver.",
+   "schritte": [
+    "Ein kleines Glas auf ein Tablett stellen und mit Knete, feuchtem Sand oder Alufolie zu einem Berg formen; die Öffnung bleibt frei.",
+    "Zwei Teelöffel Natron, einen Spritzer Spülmittel und etwas rote Lebensmittelfarbe ins Glas geben.",
+    "Einen Schuss Essig (etwa 50 ml) hineingießen – der Vulkan bricht aus.",
+    "Nachlegen geht beliebig oft: erst Natron, dann Essig."
+   ],
+   "warum": "Natron ist ein Salz der Kohlensäure. Trifft es auf eine Säure wie Essig, spaltet es Kohlenstoffdioxid ab. Das Gas will nach oben, das Spülmittel hält es in Bläschen fest, und so quillt schäumende „Lava“ über den Rand. Backpulver und Brausetabletten arbeiten genauso: Sie enthalten Natron und eine trockene Säure, die erst mit Wasser reagiert.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.15,
+    "hinweis": "Pro Ausbruch: Natron 5 × 50 g kostet in der Drogerie 1,95 €, zwei Teelöffel (etwa 8 g) also rund 6 Cent; ein Schuss Haushaltsessig einige Cent (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Vulkan-Bastelsets haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Natron",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Natron+5x50g"
+    },
+    {
+     "was": "Lebensmittelfarbe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Lebensmittelfarbe+fl%C3%BCssig"
+    }
+   ],
+   "grenzen": "Ein Ausbruch dauert nur Sekunden; ein gekaufter Gipsvulkan sieht schöner aus. Essig riecht – lieber in der Küche oder draußen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Essig nicht in die Augen bringen; Lebensmittelfarbe färbt Kleidung.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Natriumhydrogencarbonat",
+     "url": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat"
+    },
+    {
+     "titel": "Wikipedia (de): Brausetablette",
+     "url": "https://de.wikipedia.org/wiki/Brausetablette"
+    },
+    {
+     "titel": "dm: Natron 5 × 50 g (Preis)",
+     "url": "https://www.dm.de/p/d/1012533/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false
+  },
+  {
+   "id": "ex03",
+   "unterthema": "schaum",
+   "titel": "Luftballon aufblasen ohne Puste",
+   "ziel": "Einen Luftballon füllen, ohne zu pusten – zum Staunen oder wenn die Puste fehlt.",
+   "ueblicher_weg": "Pusten, bis man rot ist, oder eine Ballonpumpe kaufen.",
+   "kniff": "Natron in den Ballon, Essig in die Flasche, Ballon überstülpen und das Pulver hineinrieseln lassen: Das entstehende Gas bläst ihn auf.",
+   "schritte": [
+    "Mit einem kleinen Papiertrichter zwei Teelöffel Natron in einen schlaffen Luftballon füllen.",
+    "Eine leere 0,5-Liter-Flasche zu einem Drittel mit Essig füllen.",
+    "Den Ballon über den Flaschenhals ziehen, ohne dass schon Natron hineinfällt.",
+    "Den Ballon aufrichten: Das Natron rieselt in den Essig, es zischt, und der Ballon wird prall.",
+    "Ballon abnehmen, zuknoten und loslassen: Er sinkt zu Boden."
+   ],
+   "warum": "Natron und Essigsäure bilden Kohlenstoffdioxid – mehr Gas, als in die Flasche passt, also weicht es in den Ballon aus. Weil Kohlenstoffdioxid dichter ist als Luft, schwebt der Ballon nicht, sondern fällt. Das ist ein schöner Beweis, dass ein anderes Gas drin ist als beim Pusten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.15,
+    "hinweis": "Pro Ballon: zwei Teelöffel Natron (rund 6 Cent bei 1,95 € für 250 g) und etwa 150 ml Essig (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Natron",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Natron+5x50g"
+    }
+   ],
+   "grenzen": "Der Ballon wird kleiner als gepustet, und er fliegt nicht. Für Partydeko ist eine Pumpe praktischer.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Ballonreste sind für kleine Kinder eine Erstickungsgefahr; Essig nicht in die Augen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Natriumhydrogencarbonat",
+     "url": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat"
+    },
+    {
+     "titel": "Wikipedia (de): Trockeneis",
+     "url": "https://de.wikipedia.org/wiki/Trockeneis"
+    },
+    {
+     "titel": "dm: Natron 5 × 50 g (Preis)",
+     "url": "https://www.dm.de/p/d/1012533/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "„Kohlenstoffdioxid ist dichter als Luft“ steht im Wikipedia-Artikel Trockeneis; die Reaktion im Artikel Brausetablette."
+  },
+  {
+   "id": "ex04",
+   "unterthema": "schaum",
+   "titel": "Brauserakete aus der Dose",
+   "ziel": "Eine kleine Rakete, die mit lautem Plopp in die Höhe schießt – ganz ohne Treibsatz.",
+   "ueblicher_weg": "Eine Wasserrakete oder eine Spielzeugrakete mit Pumpe kaufen.",
+   "kniff": "Eine kleine Dose mit eng schließendem Steckdeckel, etwas Wasser und ein Stück Brausetablette: Der Gasdruck sprengt den Deckel ab und die Dose fliegt.",
+   "schritte": [
+    "Draußen arbeiten. Eine kleine Dose mit Steckdeckel nehmen, etwa ein leeres Brausetabletten-Röhrchen oder eine alte Filmdose.",
+    "Einen Fingerbreit Wasser hineingeben.",
+    "Ein Viertel einer Brausetablette hineinwerfen, Deckel sofort fest aufdrücken.",
+    "Die Dose mit dem Deckel nach unten auf den Boden stellen und zwei große Schritte zurückgehen.",
+    "Nach einigen Sekunden knallt der Deckel ab und die Dose springt hoch."
+   ],
+   "warum": "Die Brausetablette enthält Natron und eine feste Säure. Im Wasser reagieren sie und bilden Kohlenstoffdioxid. In der geschlossenen Dose steigt dadurch der Druck, bis der Deckel nachgibt. Gas und Wasser schießen nach unten heraus, und nach dem Rückstoßprinzip fliegt die Dose nach oben – wie bei einer echten Rakete, nur mit Sprudelgas statt Treibstoff.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.05,
+    "hinweis": "Ein Viertel einer Brausetablette kostet wenige Cent (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt); die Dose ist Abfall, der weiterlebt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Brausetabletten (z. B. Vitamin C)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Brausetabletten+Vitamin+C"
+    }
+   ],
+   "grenzen": "Wie hoch es geht, hängt stark vom Deckel ab: Schraubdeckel oder lose Deckel funktionieren nicht. Manchmal dauert es länger als erwartet – dann nicht über die Dose beugen.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur draußen; nie über die Dose beugen und nie auf Menschen oder Tiere richten. Keine Glasgefäße und keine Schraubflaschen verwenden – sie können bersten. Passiert nichts, eine Minute warten, dann von der Seite den Deckel lösen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Brausetablette",
+     "url": "https://de.wikipedia.org/wiki/Brausetablette"
+    },
+    {
+     "titel": "Wikipedia (de): Rückstoßantrieb",
+     "url": "https://de.wikipedia.org/wiki/R%C3%BCcksto%C3%9Fantrieb"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Die Gasbildung ist im Artikel Brausetablette belegt; Aufbau und Mengen sind ein verbreiteter Schulversuch, den wir nicht eigens nachgeprüft haben."
+  },
+  {
+   "id": "ex05",
+   "unterthema": "schaum",
+   "titel": "Farbexplosion in der Milch",
+   "ziel": "Farben, die in einem Teller Milch von allein wirbeln und auseinanderstieben – ein stilles Mini-Feuerwerk.",
+   "ueblicher_weg": "Ein Marmorier- oder Zauberfarben-Set kaufen.",
+   "kniff": "Vollmilch, ein paar Tropfen Lebensmittelfarbe und ein Wattestäbchen mit Spülmittel reichen.",
+   "schritte": [
+    "Einen flachen Teller etwa einen Zentimeter hoch mit Vollmilch füllen.",
+    "In die Mitte einzelne Tropfen verschiedener Lebensmittelfarben setzen, nicht umrühren.",
+    "Ein Wattestäbchen in Spülmittel tauchen und mitten in die Farbe tupfen – und still halten.",
+    "Mit einem frischen Spülmittel-Tupfer an anderer Stelle geht es weiter, bis die Bewegung aufhört."
+   ],
+   "warum": "Auf der Milch liegt eine Art gespannte Haut: die Oberflächenspannung. Spülmittel enthält Tenside, die diese Spannung schlagartig senken. Die Haut zieht sich dort zurück, wo sie noch stark ist, und reißt die Farbe mit zum Rand. Weil sich die Tenside nach und nach verteilen und sich auch an die Fetttröpfchen der Milch hängen, wirbelt es eine ganze Weile weiter.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Ein Teller Milch und Tropfen Farbe: rund 30 Cent (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Lebensmittelfarbe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Lebensmittelfarbe+fl%C3%BCssig"
+    }
+   ],
+   "grenzen": "Mit fettarmer Milch oder Wasser ist der Effekt deutlich schwächer. Die Milch kann man danach nicht mehr trinken.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Oberflächenspannung",
+     "url": "https://de.wikipedia.org/wiki/Oberfl%C3%A4chenspannung"
+    },
+    {
+     "titel": "Wikipedia (de): Tensid",
+     "url": "https://de.wikipedia.org/wiki/Tensid"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Dass Tenside die Oberflächenspannung senken, steht in den Quellen; die Rolle des Milchfetts ist allgemeines Schulwissen."
+  },
+  {
+   "id": "ex06",
+   "unterthema": "farbe",
+   "titel": "Rotkohl zeigt sauer und basisch",
+   "ziel": "Herausfinden, was im Haushalt sauer, neutral oder basisch ist – mit Farben von Pink über Lila bis Blau und Grün.",
+   "ueblicher_weg": "pH-Teststreifen oder ein Indikator aus dem Chemiekasten kaufen.",
+   "kniff": "Ein paar Rotkohlblätter mit heißem Wasser ausziehen: Der violette Sud ist ein echter Säure-Base-Anzeiger, wie ihn Chemiker benutzen.",
+   "schritte": [
+    "Drei, vier Rotkohlblätter klein schneiden, mit heißem Wasser übergießen oder kurz aufkochen und zehn Minuten ziehen lassen.",
+    "Den Sud durch ein Sieb abgießen und abkühlen lassen; er ist violett.",
+    "In mehrere Gläser je einen Fingerbreit Sud geben.",
+    "Nacheinander Zitronensaft, Essig, Leitungswasser, Natron-Wasser und Seifen- oder Waschpulver-Wasser dazugeben und die Farben vergleichen.",
+    "Tipp: Kaffeefilter im Sud tränken, trocknen und in Streifen schneiden – das sind eigene Teststreifen."
+   ],
+   "warum": "Rotkohl steckt voller Anthocyane, Pflanzenfarbstoffe, deren Moleküle je nach Säuregrad ihre Bauform und damit ihre Farbe ändern: in Säure rot bis pink, neutral violett, in Lauge blau bis grün. Genau so arbeiten Indikatoren im Labor. Das erklärt auch, warum derselbe Kohl je nach Zubereitung röter oder blauer aussieht – im Norden heißt er Rotkohl, im Süden Blaukraut.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.3,
+    "hinweis": "Ein Rotkohlkopf kostet um 1–2 € (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt); für den Versuch reichen wenige Blätter, der Rest wird Essen. pH-Teststreifen haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Rotkohl (frisch)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Rotkohl+frisch"
+    }
+   ],
+   "grenzen": "Der Sud zeigt nur grob sauer, neutral oder basisch, keinen genauen pH-Wert. Er hält gekühlt nur wenige Tage. Für Aquarium, Pool oder Gartenboden lieber echte Teststreifen nehmen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Nur milde Haushaltsstoffe testen – keine Abfluss- oder WC-Reiniger, die sind ätzend.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Universität Bremen, Chemiedidaktik: Rotkohl-Indikator (PDF)",
+     "url": "https://projekte.chemiedidaktik.uni-bremen.de/salis_zusatz/salis_pdf/rotkohlindikator_79.pdf"
+    },
+    {
+     "titel": "Universität Bayreuth, Didaktik der Chemie: Indikator Rotkohl (PDF)",
+     "url": "https://daten.didaktikchemie.uni-bayreuth.de/umethoden/methodenbausteine/32_Indikator_Rotkohl/mb32_rotkohl.pdf"
+    },
+    {
+     "titel": "Universität Wien, Chemiedidaktik: Experiment des Monats Nov. 2022 (PDF)",
+     "url": "https://chemiedidaktik.univie.ac.at/fileadmin/user_upload/i_chemiedidaktik/Experiment-des-Monats/Experiment_des_Monats__Nov22.pdf"
+    },
+    {
+     "titel": "Wikipedia (de): Anthocyane",
+     "url": "https://de.wikipedia.org/wiki/Anthocyane"
+    },
+    {
+     "titel": "Wikipedia (de): Rotkohl",
+     "url": "https://de.wikipedia.org/wiki/Rotkohl"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": false
+  },
+  {
+   "id": "ex07",
+   "unterthema": "farbe",
+   "titel": "Geheimtinte aus Zitronensaft",
+   "ziel": "Eine Botschaft schreiben, die erst sichtbar wird, wenn man das Papier erwärmt.",
+   "ueblicher_weg": "Einen Geheimstift mit UV-Lämpchen kaufen.",
+   "kniff": "Mit Zitronensaft und Wattestäbchen schreiben, trocknen lassen, dann mit einem Föhn auf heißer Stufe oder einem Bügeleisen ohne Dampf erwärmen: Die Schrift wird braun.",
+   "schritte": [
+    "Etwas Zitronensaft in ein Schälchen pressen.",
+    "Mit einem Wattestäbchen oder Pinsel auf weißes Papier schreiben oder malen.",
+    "Vollständig trocknen lassen – jetzt ist nichts mehr zu sehen.",
+    "Zum Lesen das Papier mit dem Föhn auf heißer Stufe anblasen oder ein Erwachsener bügelt es ohne Dampf: Die Schrift erscheint hellbraun."
+   ],
+   "warum": "Säure und Zucker aus dem Saft bleiben in den Papierfasern zurück. Beim Erwärmen bräunen diese Stellen bei geringerer Hitze als das übrige Papier – sie karamellisieren und verkohlen leicht. Das saubere Papier daneben bleibt hell. Geheimtinten, die durch Wärme sichtbar werden, kannte man schon in der Antike; Milch oder Zwiebelsaft funktionieren ähnlich.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Eine Zitrone reicht für viele Briefe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Geheimstifte mit UV-Lampe haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Die Botschaft bleibt nach dem Erwärmen sichtbar, ein Zettel ist also nur einmal geheim. Beim UV-Stift ist das anders: Die Schrift leuchtet nur unter der Lampe und bleibt sonst unsichtbar.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Papier nie über Kerze, Gasflamme oder Herdplatte halten – es fängt schnell Feuer. Bügeleisen bedient ein Erwachsener.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Geheimtinte",
+     "url": "https://de.wikipedia.org/wiki/Geheimtinte"
+    },
+    {
+     "titel": "Wikipedia (en): Invisible ink",
+     "url": "https://en.wikipedia.org/wiki/Invisible_ink"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Dass Wärme die Schrift sichtbar macht, ist belegt; die genaue Chemie des Bräunens ist vereinfacht beschrieben."
+  },
+  {
+   "id": "ex08",
+   "unterthema": "farbe",
+   "titel": "Wandernde Farben im Küchenpapier",
+   "ziel": "Wasser, das von allein bergauf klettert und in leeren Gläsern neue Mischfarben entstehen lässt.",
+   "ueblicher_weg": "Kapillarwirkung kennen die meisten nur aus dem Schulbuch oder aus einem Experimentierkasten.",
+   "kniff": "Sieben Gläser im Kreis, jedes zweite mit gefärbtem Wasser, dazwischen gefaltete Küchenpapierstreifen als Brücken. Nach ein paar Stunden sind die leeren Gläser orange, grün und lila gefüllt.",
+   "schritte": [
+    "Sieben Gläser in einen Kreis stellen.",
+    "Glas 1, 3, 5 und 7 zu drei Vierteln mit Wasser füllen und rot, gelb, blau und wieder rot färben; die anderen bleiben leer.",
+    "Küchenpapier längs zu Streifen falten und jeweils von einem vollen in ein leeres Nachbarglas hängen.",
+    "Warten und alle halbe Stunde nachschauen: Das Wasser wandert in die leeren Gläser, die Farben mischen sich."
+   ],
+   "warum": "Zwischen den Fasern des Papiers liegen winzige Spalten. Wasser haftet an den Fasern und zieht sich in diesen engen Räumen nach oben – das nennt man Kapillarwirkung. Auf dieselbe Weise steigt Wasser in Pflanzenstängeln und in einem Stück Würfelzucker. Es fließt so lange, bis in beiden Gläsern ungefähr gleich viel steht; dort treffen sich zwei Farben und mischen sich.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Küchenpapier und etwas Lebensmittelfarbe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Lebensmittelfarbe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Lebensmittelfarbe+fl%C3%BCssig"
+    }
+   ],
+   "grenzen": "Braucht Geduld: Erst nach Stunden sind die Gläser deutlich gefüllt, ganz gleich hoch erst über Nacht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Kapillarität",
+     "url": "https://de.wikipedia.org/wiki/Kapillarit%C3%A4t"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Das Prinzip ist belegt; Zeitangaben sind Richtwerte."
+  },
+  {
+   "id": "ex09",
+   "unterthema": "fluessig",
+   "titel": "Lavalampe aus Öl und Brausetablette",
+   "ziel": "Bunte Blasen, die in einer Flasche auf- und absteigen wie in einer Lavalampe.",
+   "ueblicher_weg": "Eine elektrische Lavalampe kaufen.",
+   "kniff": "Eine Flasche zu drei Vierteln mit Speiseöl, den Rest mit gefärbtem Wasser, dann ein Stück Brausetablette hinein: Bunte Wasserkugeln steigen auf und sinken wieder.",
+   "schritte": [
+    "Eine durchsichtige Flasche oder ein hohes Glas zu etwa drei Vierteln mit hellem Speiseöl füllen.",
+    "Den Rest mit Wasser auffüllen und ein paar Tropfen Lebensmittelfarbe dazugeben; die Farbe sinkt durchs Öl ins Wasser.",
+    "Ein Viertel einer Brausetablette hineinwerfen.",
+    "Zuschauen; wenn es aufhört zu blubbern, das nächste Stück nachlegen. Mit einer Handy-Taschenlampe von unten leuchtet es schöner."
+   ],
+   "warum": "Öl und Wasser mischen sich nicht, und Öl ist leichter – es schwimmt oben. Die Brausetablette sinkt ins Wasser und bildet dort Kohlenstoffdioxid. Die Gasbläschen nehmen Wassertropfen mit nach oben; oben entweicht das Gas, und der schwerere Tropfen sinkt zurück. In einer echten Lavalampe erledigt Wärme diesen Auf und Ab: Unten erwärmt die Lampe das Wachs, es dehnt sich aus, wird leichter und steigt, oben kühlt es ab und sinkt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.5,
+    "hinweis": "Speiseöl lässt sich für viele Durchgänge wiederverwenden; eine Brausetablette reicht für vier Schübe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Fertige Lavalampen haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Brausetabletten (z. B. Vitamin C)",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Brausetabletten+Vitamin+C"
+    }
+   ],
+   "grenzen": "Läuft nur, solange die Tablette sprudelt – jeweils ein, zwei Minuten. Eine echte Lavalampe läuft stundenlang ruhig. Das Öl danach verschlossen in den Restmüll, nicht in den Ausguss.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Flasche gut verschließen, wenn Kinder sie schütteln wollen; Öl auf dem Boden macht ihn rutschig.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Lavalampe",
+     "url": "https://de.wikipedia.org/wiki/Lavalampe"
+    },
+    {
+     "titel": "Wikipedia (de): Brausetablette",
+     "url": "https://de.wikipedia.org/wiki/Brausetablette"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Entsorgungstipp für Speiseöl ist allgemeiner Rat und nicht eigens belegt."
+  },
+  {
+   "id": "ex10",
+   "unterthema": "fluessig",
+   "titel": "Regenbogen im Glas mit Zucker",
+   "ziel": "Fünf Farbschichten übereinander in einem Glas, die sich nicht vermischen.",
+   "ueblicher_weg": "Für einen Dichteturm Honig, Sirup, Spülmittel, Öl und Alkohol zusammenkaufen oder ein Set nehmen.",
+   "kniff": "Nur Zucker, Wasser und Lebensmittelfarbe: Fünf Lösungen mit unterschiedlich viel Zucker sind unterschiedlich schwer und stapeln sich.",
+   "schritte": [
+    "Fünf Gläser mit je drei Esslöffeln warmem Wasser füllen.",
+    "Zucker einrühren: ins erste keinen, ins zweite einen, dann zwei, drei und vier Esslöffel; rühren, bis alles gelöst ist.",
+    "Jedes Glas mit einer anderen Farbe einfärben.",
+    "In ein schmales hohes Glas zuerst die süßeste Lösung gießen.",
+    "Die nächste langsam über einen umgedrehten Löffel an der Glaswand einlaufen lassen, und so weiter bis zur ungezuckerten oben."
+   ],
+   "warum": "Je mehr Zucker im Wasser gelöst ist, desto dichter wird die Lösung – ein Löffel davon wiegt mehr. Das Schwerere bleibt unten, das Leichtere schwimmt obenauf, solange nichts wirbelt. Der Löffel bremst den Strahl, damit die Schichten nicht durcheinandergeraten. Ganz still hält der Regenbogen aber nicht: Zucker und Farbe wandern langsam von selbst ineinander, nach Stunden verschwimmen die Grenzen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Zehn Esslöffel Zucker und etwas Farbe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Lebensmittelfarbe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Lebensmittelfarbe+fl%C3%BCssig"
+    }
+   ],
+   "grenzen": "Braucht eine ruhige Hand; schnell eingegossen vermischt sich alles. Schmeckt süß, ist aber nach dem Versuch eher etwas zum Wegschütten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Dichte",
+     "url": "https://de.wikipedia.org/wiki/Dichte"
+    },
+    {
+     "titel": "Wikipedia (de): Saccharose",
+     "url": "https://de.wikipedia.org/wiki/Saccharose"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Allgemeines Physikwissen zur Dichte; Mengen nicht eigens nachgeprüft."
+  },
+  {
+   "id": "ex11",
+   "unterthema": "fluessig",
+   "titel": "Glibber aus Speisestärke",
+   "ziel": "Eine Masse, die hart wird, wenn man draufschlägt, und zerfließt, wenn man sie sanft hält.",
+   "ueblicher_weg": "Fertigen Schleim oder eine Spielmasse mit Zusatzstoffen kaufen.",
+   "kniff": "Speisestärke und Wasser, ungefähr zwei Teile Stärke auf einen Teil Wasser. Das ist eine echte nicht-newtonsche Flüssigkeit, wie sie Physiker vorführen.",
+   "schritte": [
+    "Eine Packung Speisestärke in eine Schüssel geben (Mais- oder Kartoffelstärke).",
+    "Nach und nach Wasser einrühren, bei 400 g Stärke etwa 200–250 ml, bis die Masse zäh wie Honig fließt.",
+    "Mit der Faust schnell draufschlagen: Sie fühlt sich hart an. Langsam einen Finger hineinschieben: Er sinkt ein.",
+    "Eine Handvoll zwischen den Händen schnell zur Kugel rollen – sobald man aufhört, zerfließt sie.",
+    "Reste nicht in den Ausguss: antrocknen lassen und in den Müll."
+   ],
+   "warum": "Die Stärkekörner liegen dicht an dicht im Wasser. Bewegt man sich langsam, gleitet das Wasser zwischen ihnen wie ein Schmiermittel. Bei einem schnellen Stoß haben die Körner keine Zeit auszuweichen, sie verhaken sich, und die Masse verhält sich für einen Augenblick wie ein Feststoff. Physiker nennen das Scherverdickung oder Dilatanz – je schneller die Kraft, desto zäher die Masse.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 1.0,
+    "hinweis": "Eine Packung Speisestärke (400 g) kostet um 1 € (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Fertige Spielmassen haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Speisestärke",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Speisest%C3%A4rke+400g"
+    }
+   ],
+   "grenzen": "Trocknet in einigen Stunden aus und wird krümelig, mit etwas Wasser lebt sie wieder auf. Klebt nicht, aber krümelt – auf einer abwaschbaren Unterlage spielen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Nicht in den Ausguss kippen, das kann den Abfluss verstopfen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Non-Newtonian fluid",
+     "url": "https://en.wikipedia.org/wiki/Non-Newtonian_fluid"
+    },
+    {
+     "titel": "Wikipedia (de): Dilatanz (Fluid)",
+     "url": "https://de.wikipedia.org/wiki/Dilatanz_%28Fluid%29"
+    },
+    {
+     "titel": "Wikipedia (de): Stärke",
+     "url": "https://de.wikipedia.org/wiki/St%C3%A4rke"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Mischungsverhältnis aus der englischen Wikipedia (1 Teil Wasser auf 1,5–2 Teile Stärke); Abfluss-Hinweis ist allgemeiner Rat."
+  },
+  {
+   "id": "ex12",
+   "unterthema": "fluessig",
+   "titel": "Wolke in der Flasche",
+   "ziel": "Eine echte kleine Wolke, die auf Druck erscheint und wieder verschwindet.",
+   "ueblicher_weg": "Ein Wetter-Experimentierset kaufen oder glauben, dafür brauche man Trockeneis oder eine Nebelmaschine.",
+   "kniff": "Eine leere Plastikflasche, ein Schluck warmes Wasser, ein Hauch Streichholzrauch – zusammendrücken, loslassen, und die Flasche füllt sich mit Nebel.",
+   "schritte": [
+    "Einen Schluck warmes Wasser in eine leere, durchsichtige 1,5-Liter-Plastikflasche geben und schwenken.",
+    "Ein Erwachsener zündet ein Streichholz an, bläst es aus und hält es kurz in die Flaschenöffnung, damit etwas Rauch hineinzieht.",
+    "Deckel fest zuschrauben.",
+    "Die Flasche kräftig zusammendrücken, ein paar Sekunden halten und plötzlich loslassen: Nebel erscheint.",
+    "Erneut drücken – die Wolke verschwindet. Beliebig oft wiederholen."
+   ],
+   "warum": "Beim Loslassen dehnt sich die Luft in der Flasche schlagartig aus und kühlt sich dabei ab, ohne dass Wärme hinein- oder hinausgeht (Physiker sagen: adiabatisch). Kältere Luft kann weniger Wasserdampf halten; fällt sie unter den Taupunkt, wird der Dampf zu winzigen Tröpfchen. Dazu brauchen die Tröpfchen Keime, an denen sie sich bilden können – das sind die Rauchteilchen. Am Himmel passiert dasselbe: Aufsteigende Luft dehnt sich aus, kühlt ab, und Staub, Salz und Ruß dienen als Keime.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.05,
+    "hinweis": "Eine leere Plastikflasche und ein Streichholz (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Die Wolke ist zart; vor einem dunklen Hintergrund sieht man sie am besten. Ohne Rauch wird sie deutlich schwächer.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Das Streichholz bedient ein Erwachsener und bläst es vollständig aus, bevor es an die Flasche kommt. Nur Rauch, keine Flamme in die Flasche; nicht in der Nähe von Vorhängen oder Papier.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Adiabatische Zustandsänderung",
+     "url": "https://de.wikipedia.org/wiki/Adiabatische_Zustands%C3%A4nderung"
+    },
+    {
+     "titel": "Wikipedia (de): Taupunkt",
+     "url": "https://de.wikipedia.org/wiki/Taupunkt"
+    },
+    {
+     "titel": "Wikipedia (de): Keimbildung",
+     "url": "https://de.wikipedia.org/wiki/Keimbildung"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Physik belegt; Aufbau ist ein verbreiteter Schulversuch, Mengen sind Richtwerte."
+  },
+  {
+   "id": "ex13",
+   "unterthema": "strom",
+   "titel": "Zitronenbatterie: Der Strom kommt aus dem Zink",
+   "ziel": "Eine Leuchtdiode mit Obst zum Leuchten bringen.",
+   "ueblicher_weg": "Ein Kartoffeluhr-Experimentierset mit Elektroden und Mini-Uhr kaufen.",
+   "kniff": "Verzinkte Schrauben aus dem Baumarkt, Kupferdraht, drei bis vier Zitronen in Reihe und eine rote LED: genau das steckt auch im Set.",
+   "schritte": [
+    "Jede Zitrone auf dem Tisch weich rollen.",
+    "In jede Zitrone eine verzinkte Schraube und daneben, ohne dass sie sich berühren, ein Stück blanken Kupferdraht oder eine Kupfermünze stecken.",
+    "Die Zitronen hintereinander verbinden: Kupfer der ersten an Zink der zweiten, Kupfer der zweiten an Zink der dritten – mit Krokodilklemmen oder abisoliertem Draht.",
+    "Am Ende bleiben ein freies Kupfer (Plus) und ein freies Zink (Minus). Das lange Bein der LED an Plus, das kurze an Minus halten.",
+    "Leuchtet nichts: LED umdrehen, eine Zitrone mehr anschließen und den Raum abdunkeln – das Licht ist schwach."
+   ],
+   "warum": "Zink gibt seine Elektronen viel lieber ab als Kupfer. Im sauren Saft löst sich das Zink langsam auf; die zurückgelassenen Elektronen fließen über den Draht zum Kupfer – das ist der Strom. Eine Zitrone liefert etwa 0,9 Volt und höchstens rund ein Milliampere. Eine LED braucht mehr Spannung, deshalb schaltet man mehrere Zitronen hintereinander. So funktionierte im Jahr 1800 auch Voltas erste Batterie, nur mit Salzwasser statt Zitronensaft.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 3.0,
+    "hinweis": "Vier Zitronen und ein paar verzinkte Schrauben kosten zusammen um 2–3 €, LED und Krokodilklemmen-Kabel einige Euro und halten ewig (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Kartoffeluhr-Sets haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Verzinkte Schrauben",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=verzinkte+Schrauben"
+    },
+    {
+     "was": "Krokodilklemmen-Kabel",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=Krokodilklemmen+Kabel+Set"
+    },
+    {
+     "was": "Rote Leuchtdioden (LED)",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=LED+rot+5mm"
+    }
+   ],
+   "grenzen": "Viel zu schwach für ein Handy oder eine Glühlampe: Eine Zitrone bringt nur rund 0,7 Milliwatt. Die Zitronen nach dem Versuch nicht mehr essen – im Saft hat sich Zink gelöst.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Nur mit Obst, Essig oder Salzwasser und kleinen LEDs arbeiten, nie mit Netzstrom oder Akkus.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Lemon battery",
+     "url": "https://en.wikipedia.org/wiki/Lemon_battery"
+    },
+    {
+     "titel": "Wikipedia (de): Voltasche Säule",
+     "url": "https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": false,
+   "was_stimmt": "Die Energie steckt nicht in der Zitrone, sondern im Zink: Es wird beim Versuch nach und nach verbraucht. Die Zitrone liefert nur den sauren, leitenden Saft. Essig oder Salzwasser im Glas tun dasselbe – Kartoffeln auch.",
+   "beleg_hinweis": "Spannung, Strom und Energiequelle aus der englischen Wikipedia; dass man die Zitronen nicht mehr essen sollte, ist vorsichtiger Rat."
+  },
+  {
+   "id": "ex14",
+   "unterthema": "strom",
+   "titel": "Der einfachste Elektromotor der Welt",
+   "ziel": "Einen Draht sehen, der sich von allein um eine Batterie dreht.",
+   "ueblicher_weg": "Einen Elektromotor-Bausatz kaufen.",
+   "kniff": "Eine AA-Batterie, ein runder Neodym-Magnet unter dem Minuspol und ein gebogener Kupferdraht: schon dreht sich der Draht.",
+   "schritte": [
+    "Einen runden Neodym-Magneten (etwas breiter als die Batterie) flach hinlegen und eine AA-Batterie mit dem Minuspol nach unten daraufstellen.",
+    "Ein Stück blanken Kupferdraht (etwa 20 cm) so biegen, dass er oben in einer kleinen Mulde auf dem Pluspol aufliegt und unten mit beiden Enden locker seitlich am Magneten schleift.",
+    "Draht aufsetzen und loslassen: Er beginnt zu kreisen. Biegung so lange anpassen, bis er rund läuft.",
+    "Nach einer halben Minute abnehmen – Draht und Batterie werden warm."
+   ],
+   "warum": "Der Strom fließt vom Pluspol durch den Draht in den Magneten und zurück zum Minuspol. Wo er dabei quer durch das Magnetfeld fließt, wirkt auf ihn eine seitliche Kraft, die Lorentzkraft. Weil Strom- und Feldrichtung gleich bleiben, schiebt sie den Draht immer weiter im Kreis. Michael Faraday führte dieses Prinzip schon 1821 vor; jeder Elektromotor nutzt dieselbe Kraft, nur geschickter umgeschaltet.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 3.0,
+    "hinweis": "Ein Neodym-Scheibenmagnet und ein Stück Kupferdraht kosten zusammen einige Euro (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt); die Batterie ist meist da. Motor-Bausätze haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Neodym-Scheibenmagnet",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=Neodym+Scheibenmagnet+12mm"
+    },
+    {
+     "was": "Kupferdraht blank",
+     "wo": "Baumarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Kupferdraht+blank+1mm"
+    }
+   ],
+   "grenzen": "Kaum Kraft, nur ein Vorführstück. Der Draht schließt die Batterie praktisch kurz: Sie ist bald leer.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur kurz laufen lassen: Draht und Batterie werden heiß. Nur normale AA-Batterien, nie Lithium-Akkus oder größere Batterien. Neodym-Magnete sind für kleine Kinder lebensgefährlich, wenn sie mehrere verschlucken (Darmverletzung), und quetschen Finger ein.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Homopolarmotor",
+     "url": "https://de.wikipedia.org/wiki/Homopolarmotor"
+    },
+    {
+     "titel": "Wikipedia (en): Homopolar motor",
+     "url": "https://en.wikipedia.org/wiki/Homopolar_motor"
+    },
+    {
+     "titel": "Wikipedia (de): Neodym-Eisen-Bor",
+     "url": "https://de.wikipedia.org/wiki/Neodym-Eisen-Bor"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Prinzip und Magnetgefahr belegt; die Erwärmung beim Kurzschluss ist allgemeines Elektrowissen."
+  },
+  {
+   "id": "ex15",
+   "unterthema": "strom",
+   "titel": "Kompass aus einer Nähnadel",
+   "ziel": "Norden finden, ohne einen Kompass zu besitzen.",
+   "ueblicher_weg": "Einen Kompass kaufen oder die Handy-App öffnen.",
+   "kniff": "Eine Nähnadel mit einem Magneten magnetisieren und auf einem Korkscheibchen in einer Wasserschale schwimmen lassen: Sie dreht sich in Nord-Süd-Richtung.",
+   "schritte": [
+    "Eine Nähnadel 30- bis 50-mal immer in dieselbe Richtung über einen Kühlschrankmagneten streichen.",
+    "Eine dünne Scheibe von einem Korken schneiden (oder ein kleines Blatt nehmen) und die Nadel darauflegen.",
+    "Den Kork in eine Schale mit Wasser setzen, weit weg von Metall und Elektrogeräten.",
+    "Warten, bis die Nadel zur Ruhe kommt: Sie zeigt Nord-Süd. Welche Spitze nach Norden zeigt, einmal mit dem Sonnenstand oder einer Karte prüfen."
+   ],
+   "warum": "Stahl besteht aus winzigen magnetischen Bereichen, sogenannten Weiss-Bezirken, die normalerweise kreuz und quer liegen. Das Streichen richtet viele davon gleich aus – die Nadel wird selbst ein schwacher Magnet. Auf dem Wasser dreht sie sich fast ohne Reibung und folgt dem Magnetfeld der Erde. Solche schwimmenden Nadeln waren im Mittelalter die ersten Kompasse der Seefahrer.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Nadel, Kork und Magnet sind meist im Haus. Kompasse haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Ungenau und störanfällig: Stahl, Lautsprecher und Magnete in der Nähe lenken ab, und die Nadel verliert ihren Magnetismus mit der Zeit. Für Wanderungen einen richtigen Kompass mitnehmen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Die Nadel ist spitz – kleine Kinder nur mit Hilfe.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Kompass",
+     "url": "https://de.wikipedia.org/wiki/Kompass"
+    },
+    {
+     "titel": "Wikipedia (de): Weiss-Bezirk",
+     "url": "https://de.wikipedia.org/wiki/Weiss-Bezirk"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Zahl der Striche ist ein Richtwert."
+  },
+  {
+   "id": "ex16",
+   "unterthema": "strom",
+   "titel": "Wasserstrahl biegen mit dem Luftballon",
+   "ziel": "Einen Wasserstrahl aus der Ferne ablenken – wie Zauberei.",
+   "ueblicher_weg": "Elektrostatik kennen viele nur aus der Schule mit großen Apparaten.",
+   "kniff": "Einen Luftballon an den Haaren oder einem Wollpulli reiben und dicht an einen dünnen Wasserstrahl halten: Der Strahl biegt sich zum Ballon hin.",
+   "schritte": [
+    "Einen Luftballon aufblasen und zuknoten.",
+    "Den Wasserhahn so weit aufdrehen, dass ein dünner, ruhiger Strahl läuft.",
+    "Den Ballon kräftig an trockenen Haaren oder einem Wollpullover reiben.",
+    "Ihn langsam bis auf ein, zwei Zentimeter an den Strahl heranführen, ohne ihn zu berühren: Der Strahl knickt zum Ballon ab."
+   ],
+   "warum": "Beim Reiben gehen Elektronen von den Haaren auf den Ballon über – er ist danach elektrisch geladen. Ein geladener Körper zieht im Wasser die entgegengesetzten Ladungen auf seine Seite, und weil sich ungleiche Ladungen anziehen, wird der ganze Strahl zum Ballon gezogen. Dieselbe Reibungselektrizität lässt Haare zu Berge stehen und den Ballon an der Wand kleben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Ein Luftballon (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Klappt bei trockener Winterluft am besten; bei feuchtem Wetter oder nassem Ballon kaum.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Ballonreste sind für kleine Kinder eine Erstickungsgefahr.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Reibungselektrizität",
+     "url": "https://de.wikipedia.org/wiki/Reibungselektrizit%C3%A4t"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Das Aufladen durch Reiben ist belegt; die Erklärung der Ablenkung ist vereinfachtes Schulwissen."
+  },
+  {
+   "id": "ex17",
+   "unterthema": "kristalle",
+   "titel": "Salzkristalle am Faden",
+   "ziel": "Glitzernde kleine Würfelkristalle selbst wachsen sehen.",
+   "ueblicher_weg": "Ein Kristallzucht-Set aus dem Spielwarenhandel kaufen.",
+   "kniff": "Heißes Wasser mit so viel Speisesalz, bis sich nichts mehr löst, einen Wollfaden oder Pfeifenputzer hineinhängen und ein paar Tage warten.",
+   "schritte": [
+    "Ein Glas mit heißem Leitungswasser füllen und unter Rühren Salz einstreuen, bis ein Rest am Boden liegen bleibt.",
+    "Die klare Lösung in ein sauberes Glas abgießen.",
+    "Einen Wollfaden oder Pfeifenputzer an einen Bleistift binden, quer übers Glas legen und in die Lösung hängen lassen.",
+    "Das Glas an einen ruhigen, warmen Ort stellen und mit einem Papier gegen Staub abdecken.",
+    "Täglich nachsehen: Mit dem Verdunsten des Wassers wachsen am Faden Würfelchen."
+   ],
+   "warum": "In einer gesättigten Lösung ist so viel Salz gelöst, wie das Wasser halten kann. Verdunstet Wasser, bleibt zu viel Salz übrig, und die Teilchen lagern sich geordnet am Faden an. Kochsalz bildet dabei immer Würfel, weil seine Bausteine in einem würfelförmigen Gitter sitzen. Anders als bei Zucker oder Alaun hilft Abkühlen bei Salz kaum: Seine Löslichkeit hängt nur wenig von der Temperatur ab – das Wachsen kommt hier vor allem vom Verdunsten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Rund 100 g Speisesalz (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Kristallzucht-Sets haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Salzkristalle bleiben klein und wachsen eher als Kruste. Große, klare Einzelkristalle gelingen mit Alaun viel besser. Geduld: mehrere Tage bis Wochen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Heißes Wasser gießt ein Erwachsener ein.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Natriumchlorid",
+     "url": "https://de.wikipedia.org/wiki/Natriumchlorid"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Würfelgitter und geringe Temperaturabhängigkeit der Löslichkeit stehen im Wikipedia-Artikel; Zeitangaben sind Richtwerte."
+  },
+  {
+   "id": "ex18",
+   "unterthema": "kristalle",
+   "titel": "Kandis am Holzspieß",
+   "ziel": "Essbare Zuckerkristalle am Stab – wie die Kandissticks im Café.",
+   "ueblicher_weg": "Kandis oder Zucker-Rührstäbchen kaufen.",
+   "kniff": "Dicker Zuckersirup und ein in Zucker gewälzter Holzspieß: In ein bis zwei Wochen wachsen am Stab klare Zuckerkristalle.",
+   "schritte": [
+    "Einen Holzspieß anfeuchten, in Zucker wälzen und trocknen lassen – das sind die Startkeime.",
+    "Ein Erwachsener erhitzt 250 ml Wasser mit etwa 500 g Zucker unter Rühren, bis alles klar gelöst ist, und lässt den Sirup 20 Minuten abkühlen.",
+    "Den Sirup in ein hohes, sauberes Glas gießen.",
+    "Den Spieß mit einer Wäscheklammer so befestigen, dass er frei im Sirup hängt und Boden und Wand nicht berührt.",
+    "Abgedeckt an einen ruhigen Ort stellen und ein bis zwei Wochen nicht bewegen."
+   ],
+   "warum": "Heißes Wasser löst viel mehr Zucker als kaltes. Kühlt der Sirup ab, ist mehr Zucker gelöst, als das Wasser eigentlich halten kann – die Lösung ist übersättigt. Der überschüssige Zucker sucht sich einen Platz zum Anlagern und findet die Zuckerkörnchen am Spieß. Genau so entstand früher Fadenkandis: Zuckersaft kristallisierte über Tage an durchgespannten Fäden.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.8,
+    "hinweis": "Ein halbes Kilo Zucker (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Kandissticks haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [],
+   "grenzen": "Dauert ein bis zwei Wochen; manchmal kristallisiert der Sirup stattdessen am Boden. Das Glas klebt danach, mit heißem Wasser löst sich alles wieder.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Heißer Zuckersirup klebt auf der Haut und verbrennt stark. Kochen und Eingießen übernimmt ein Erwachsener; Kinder erst an das abgekühlte Glas.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Kandiszucker",
+     "url": "https://de.wikipedia.org/wiki/Kandiszucker"
+    },
+    {
+     "titel": "Wikipedia (en): Rock candy",
+     "url": "https://en.wikipedia.org/wiki/Rock_candy"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "Mengenverhältnis ist ein Richtwert; Prinzip und Dauer (sechs bis sieben Tage) aus der englischen Wikipedia."
+  },
+  {
+   "id": "ex19",
+   "unterthema": "kristalle",
+   "titel": "Alaun-Kristalle wie Edelsteine",
+   "ziel": "Große, klare Kristalle in Achteck-Form, die aussehen wie geschliffene Steine.",
+   "ueblicher_weg": "Ein Kristallzucht-Set aus dem Spielwarenhandel kaufen.",
+   "kniff": "Kaliumalaun als Pulver kaufen, in heißem Wasser lösen, einen kleinen Impfkristall ziehen und an einem Faden in frischer Lösung weiterwachsen lassen.",
+   "schritte": [
+    "In 200 ml heißem Wasser so viel Alaun lösen, bis ein kleiner Rest liegen bleibt (grob 50 g).",
+    "Abkühlen lassen; über Nacht bilden sich am Boden kleine Kristalle.",
+    "Den schönsten herausnehmen und mit einem dünnen Nylonfaden (Angelschnur) umknoten.",
+    "Die Lösung vom Bodensatz abgießen, leicht erwärmen, bis sie wieder klar ist, und abkühlen lassen.",
+    "Den Impfkristall am Faden hineinhängen, ohne Boden oder Wand zu berühren, mit Papier abdecken und nicht bewegen. Alle paar Tage die Lösung so erneuern – der Kristall wächst weiter."
+   ],
+   "warum": "Die Löslichkeit von Alaun steigt stark mit der Temperatur. Kühlt eine heiß gesättigte Lösung ab, muss Alaun aus der Lösung heraus und lagert sich am liebsten an einem schon vorhandenen Kristall an. Gibt es nur einen Keim, wächst ein großer Einzelkristall in der typischen Achteck-Form (Oktaeder) statt vieler kleiner. Viele Kristallzucht-Sets arbeiten nach demselben Prinzip.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 8.26,
+    "hinweis": "Kaliumalaun 250 g für 8,26 € bei einem Online-Händler (Nov 2026), reicht für mehrere Kristalle. Notfalls geht ein Deo-Kristall aus Alaun (100 g 7,49 € in der Versandapotheke), der erst zerkleinert werden muss. Kristallzucht-Sets haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Kaliumalaun (Pulver)",
+     "wo": "Apotheke",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Kaliumalaun+Pulver"
+    }
+   ],
+   "grenzen": "Alaun gibt es nicht im Supermarkt, manchmal muss man es bestellen oder in der Apotheke fragen – Achtung, gleichnamige Schüßler-Salze sind etwas anderes. Die Kristalle sind wasserlöslich und werden an feuchter Luft oder beim Anfassen mit nassen Fingern matt.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Alaun nicht essen und Kristalle nicht in den Mund nehmen; von kleinen Kindern fernhalten. Beim Lösen in heißem Wasser hilft ein Erwachsener.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Aluminiumkaliumsulfat",
+     "url": "https://de.wikipedia.org/wiki/Aluminiumkaliumsulfat"
+    },
+    {
+     "titel": "ZHdK Werkstattlehre: Sicherheitsblatt Alaun (Löslichkeit 110 g/l bei 20 °C, PDF)",
+     "url": "https://blog.zhdk.ch/werkstattlehre/files/2019/10/SA_Kristalle_Sicherheitsblatt_Alaun.pdf"
+    },
+    {
+     "titel": "Soin et Nature: Kaliumalaun 250 g (Preis)",
+     "url": "https://www.soin-et-nature.com/de/18441-kaliumalaun-250g-cooper.html"
+    },
+    {
+     "titel": "aponeo: Deo-Kristall aus Alaun, 100 g (Preis)",
+     "url": "https://www.aponeo.de/09198334-mineral-deo-original-deodorant-kristall.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": true,
+   "beleg_hinweis": "„Viele Sets arbeiten nach demselben Prinzip“ ist allgemeines Wissen; die Mengenangabe ist ein Richtwert."
+  },
+  {
+   "id": "ex20",
+   "unterthema": "druck",
+   "titel": "Bonbon-Fontäne: Physik, keine Chemie",
+   "ziel": "Eine meterhohe Fontäne aus einer Limoflasche im Garten.",
+   "ueblicher_weg": "Ein Fontänen-Set mit Aufsatzrohr kaufen oder glauben, dafür brauche man Chemikalien.",
+   "kniff": "Eine Flasche Light-Cola und eine Rolle Minz-Kaudragees mit harter Zuckerhülle. Ein Papierröhrchen lässt alle Dragees auf einmal hineinfallen.",
+   "schritte": [
+    "Draußen eine 1,5- oder 2-Liter-Flasche Light-Cola auf ebenen Boden stellen und öffnen.",
+    "Aus Papier ein Röhrchen rollen, das genau auf den Flaschenhals passt, und fünf bis sechs Kaudragees hineinstapeln; unten eine Karte als Sperre darunterhalten.",
+    "Röhrchen auf die Öffnung setzen, Karte wegziehen – alle Dragees fallen gleichzeitig.",
+    "Sofort zwei, drei große Schritte zurück."
+   ],
+   "warum": "In der Limo ist viel Kohlenstoffdioxid gelöst, das hinaus will. Für jedes neue Bläschen braucht es aber einen Startpunkt. Die Oberfläche der Dragees ist voller winziger Unebenheiten – Millionen Startpunkte auf einmal. Das Gas schießt schlagartig heraus und reißt die Flüssigkeit mit. Zusatzstoffe in Light-Getränken gelten als Verstärker, weil sie den Schaum stabiler machen; Auch Körnchen von grobem Salz lösen Schaum aus, nur schwächer.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 2.5,
+    "hinweis": "Eine 1,5-Liter-Flasche Light-Cola und eine Rolle Kaudragees zusammen um 2–3 € (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Fontänen-Aufsätze haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Light-Cola, 1,5 l",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Cola+light+1%2C5+l"
+    },
+    {
+     "was": "Minz-Kaudragees (Rolle)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Kaudragees+Mint+Rolle"
+    }
+   ],
+   "grenzen": "Die Fontäne dauert nur Sekunden, die Limo ist danach schal und klebt – nur auf Rasen oder Pflaster, das man abspritzen kann.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nicht über die Flasche beugen und nie auf Menschen oder Tiere richten. Nach dem Einwerfen keinen Deckel aufschrauben – die Flasche kann platzen oder der Deckel wegschießen.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Diet Coke and Mentos eruption",
+     "url": "https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": true,
+   "was_stimmt": "Es ist keine chemische Reaktion und keine Explosion: Die Dragees verändern die Limo nicht, sie geben dem schon gelösten Gas nur Startplätze – Physiker nennen das Keimbildung. Darum klappt es mit jeder kohlensäurehaltigen Limo, mit Light-Getränken nur am stärksten.",
+   "beleg_hinweis": "Mechanismus aus der englischen Wikipedia (dort auch: Diät-Getränke wirken am stärksten, die Gründe sind nicht abschließend geklärt). Marken bewusst weggelassen."
+  },
+  {
+   "id": "ex21",
+   "unterthema": "druck",
+   "titel": "Mythos: Die Kerze verbraucht den Sauerstoff",
+   "ziel": "Verstehen, warum Wasser in ein Glas steigt, wenn eine Kerze darunter erlischt.",
+   "ueblicher_weg": "Die Erklärung aus vielen Kinderbüchern übernehmen: Die Flamme verbraucht den Sauerstoff, deshalb rückt Wasser nach.",
+   "kniff": "Selbst genau hinschauen: Das Wasser steigt erst, wenn die Flamme ausgeht – nicht, während sie brennt. Das zeigt, dass Abkühlen die Hauptrolle spielt.",
+   "schritte": [
+    "Einen Teller etwa einen Zentimeter hoch mit Wasser füllen und mit Lebensmittelfarbe färben.",
+    "Ein Teelicht in die Mitte stellen; ein Erwachsener zündet es an.",
+    "Ein großes Glas zügig über das Teelicht stülpen.",
+    "Genau beobachten: Am Anfang blubbern oft ein paar Luftblasen unter dem Rand heraus. Dann geht die Flamme aus – und erst jetzt steigt das Wasser im Glas."
+   ],
+   "warum": "Die Flamme erhitzt die Luft im Glas, warme Luft dehnt sich aus, und ein Teil entweicht als Blasen. Geht die Flamme aus, kühlt die Restluft ab und zieht sich zusammen. Der Druck im Glas fällt, und der äußere Luftdruck schiebt das Wasser hinein. Der Sauerstoff wird zwar verbraucht, doch dabei entstehen Kohlenstoffdioxid und Wasserdampf – der Gasraum schrumpft dadurch viel weniger, als die Schulbuch-Erklärung behauptet. Schon Lavoisier stellte fest, dass sich das Volumen durch den Sauerstoffverbrauch kaum ändert.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Ein Teelicht (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Wie groß der Anteil jedes Effekts genau ist, wird in der Fachliteratur noch diskutiert – einig ist man sich, dass das Abkühlen den größten Teil ausmacht.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Offene Flamme nur mit Erwachsenen, nicht in der Nähe von Vorhängen oder Papier. Das Glas wird warm; Teelicht und Glas erst anfassen, wenn alles abgekühlt ist.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ERIC: Vera u. a., Burning a Candle in a Vessel – a Simple Experiment with a Long History",
+     "url": "https://eric.ed.gov/?id=EJ934557"
+    },
+    {
+     "titel": "Universität Bremen, Chemiedidaktik: Kerzenflamme hebt Wasser (PDF)",
+     "url": "https://projekte.chemiedidaktik.uni-bremen.de/salis_zusatz/salis_pdf/kerzenflamme_hebt_wasser_50.pdf"
+    },
+    {
+     "titel": "TU Delft, Show the Physics: Why does the water rise?",
+     "url": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo27/demo27.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "was_stimmt": "Das Wasser steigt vor allem, weil die zuvor erhitzte Luft wieder abkühlt. Der Sauerstoffverbrauch erklärt, warum die Flamme ausgeht – aber kaum, warum das Wasser steigt.",
+   "beleg_hinweis": "Kernaussage aus den Quellen-Zusammenfassungen (ERIC-Eintrag, TU Delft); die Volltexte der Fachartikel haben wir nicht gelesen."
+  },
+  {
+   "id": "ex22",
+   "unterthema": "druck",
+   "titel": "Wasserglas mit Postkarte umdrehen",
+   "ziel": "Ein volles Glas kopfüber halten, ohne dass Wasser herausläuft.",
+   "ueblicher_weg": "Kennt man als Zaubertrick und glaubt, es sei ein Kniff mit Kleber oder Spezialglas.",
+   "kniff": "Glas randvoll, eine Postkarte drauf, festhalten, über der Spüle umdrehen und die Hand wegnehmen: Die Karte bleibt kleben, das Wasser bleibt drin.",
+   "schritte": [
+    "Ein Glas mit glattem Rand randvoll mit Wasser füllen.",
+    "Eine Postkarte oder einen Bierdeckel aus Pappe flach auflegen und mit der flachen Hand andrücken.",
+    "Über der Spüle das Glas mitsamt Karte zügig umdrehen.",
+    "Die Hand langsam von der Karte nehmen: Sie bleibt hängen."
+   ],
+   "warum": "Die Luft drückt von allen Seiten, auch von unten – mit etwa einem Kilogramm pro Quadratzentimeter. Das Wasser im Glas wiegt viel weniger. Weil keine Luft ins Glas nachströmen kann, solange die Karte dicht anliegt, hält der Luftdruck von unten Karte und Wasser fest. Der dünne Wasserfilm am Rand dichtet die Karte dabei ab.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Glas und Postkarte sind im Haus."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Klappt am sichersten mit glattem Rand, fester Karte und randvollem Glas. Kommt Luft hinein oder neigt man das Glas stark, tropft es.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Immer über der Spüle oder draußen üben; kein dünnwandiges Glas über Fliesen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Luftdruck",
+     "url": "https://de.wikipedia.org/wiki/Luftdruck"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Der Luftdruck (rund 10 Tonnen Luft je Quadratmeter) steht im Wikipedia-Artikel; der Versuch selbst ist Schulwissen."
+  },
+  {
+   "id": "ex23",
+   "unterthema": "glanz",
+   "titel": "Konfettikanone aus der Papprolle",
+   "ziel": "Ein Konfetti-Plopp für Silvester, Geburtstag oder Hochzeit.",
+   "ueblicher_weg": "Party-Knaller mit Zugschnur oder Konfetti-Shooter kaufen. Die mit Zugschnur sind kleine Feuerwerkskörper mit Treibladung.",
+   "kniff": "Eine Klopapier- oder Küchenrolle, ein Luftballon und Papierkonfetti: Der Ballon wird zur Schleuder, die das Konfetti hinausschießt – beliebig oft wieder ladbar.",
+   "schritte": [
+    "Bei einem Luftballon den Hals verknoten und die obere Kuppe (etwa ein Drittel) abschneiden.",
+    "Den Ballon mit der offenen Seite über ein Ende der Papprolle ziehen und mit Klebeband rundum festkleben.",
+    "Die Rolle mit Papier, Klebeband oder Stiften verzieren.",
+    "Eine Handvoll Papierkonfetti von oben hineinwerfen; es liegt auf der Ballonhaut.",
+    "Rolle schräg nach oben halten, am Knoten nach hinten ziehen und loslassen."
+   ],
+   "warum": "Der gedehnte Ballon speichert Energie wie eine Steinschleuder. Beim Loslassen schnellt die Haut nach vorn, stößt die Luft in der Rolle an und mit ihr das Konfetti. Ein gekaufter Party-Knaller schafft den Ausstoß dagegen mit einer winzigen Treibladung – das ist Feuerwerk im Kleinformat, mit Knall und Pulverrauch.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Ein Luftballon und eine Handvoll Konfetti aus dem Locher (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt); die Rolle ist Abfall. Party-Knaller haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Es plöppt nur, ein Knall fehlt. Das Konfetti fliegt ein, zwei Meter weit. Draußen nur Papierkonfetti verwenden und hinterher auffegen – Plastikglitter bleibt in der Umwelt.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Nie auf Gesichter oder Augen zielen. Ballonreste sind für kleine Kinder eine Erstickungsgefahr.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Konfetti",
+     "url": "https://de.wikipedia.org/wiki/Konfetti"
+    },
+    {
+     "titel": "Wikipedia (de): Pyrotechnik",
+     "url": "https://de.wikipedia.org/wiki/Pyrotechnik"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Bauweise ist ein verbreiteter Bastelversuch; dass Party-Knaller pyrotechnische Gegenstände sind, ist allgemeines Wissen und nicht eigens belegt."
+  },
+  {
+   "id": "ex24",
+   "unterthema": "glanz",
+   "titel": "Lichtmalerei: Feuerwerk mit dem Handy malen",
+   "ziel": "Leuchtende Spiralen, Namen und Funkenbögen auf einem Foto – wie Feuerwerk, nur leise.",
+   "ueblicher_weg": "Raketen und Batterien kaufen oder für Lichtspuren eine Systemkamera mit Langzeitbelichtung nehmen.",
+   "kniff": "Das Handy fest hinstellen, im Dunkeln mit einer Taschenlampe, einem Knicklicht oder einer Lichterkette in die Luft malen und lange belichten. Handys mit Live-Foto-Funktion schaffen das sogar ohne Extra-App über den Effekt „Langzeitbelichtung“.",
+   "schritte": [
+    "Das Handy fest hinstellen (Stativ, Bücherstapel, gegen eine Tasse gelehnt) – es darf sich nicht bewegen.",
+    "Raum oder Garten dunkel machen; ein Helfer steht mit Taschenlampe, Fahrradlicht oder Knicklicht vor der Kamera.",
+    "Mit Live-Foto-Funktion: Live-Foto einschalten, auslösen und dabei schnell malen. Danach in der Fotos-App das Bild öffnen und im Live-Foto-Menü „Langzeitbelichtung“ wählen.",
+    "Handys ohne diese Funktion: im Pro- oder Manuell-Modus eine Verschlusszeit von mehreren Sekunden einstellen oder eine Kamera-App mit Langzeitbelichtung nutzen.",
+    "Tipp: Die Lampe zur Kamera richten und dunkle Kleidung tragen – dann sieht man nur das Licht, nicht den Maler."
+   ],
+   "warum": "Bei einer Langzeitbelichtung sammelt der Bildsensor über Sekunden alles Licht ein. Eine bewegte Lampe hinterlässt dabei eine durchgehende Spur, der dunkle Hintergrund bleibt fast schwarz. Bei Live-Fotos nimmt das Handy 1,5 Sekunden vor und nach dem Auslösen auf und kann diese Einzelbilder zu einem Bild verrechnen – das Ergebnis sieht aus wie eine Langzeitbelichtung.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Handy und Taschenlampe sind meist da; ein Knicklicht als Pinsel kostet wenige Cent bis gut einen Euro (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Feuerwerk haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Kleines Handy-Stativ",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=Handy+Stativ+klein"
+    }
+   ],
+   "grenzen": "Der Live-Foto-Effekt gibt nur rund drei Sekunden zum Malen, und das Bild wird etwas weicher als ein normales Foto. Für lange Lichtbilder über viele Sekunden braucht man eine Kamera-App mit manueller Verschlusszeit oder eine Systemkamera. Kein Knall und kein Rauch – für viele genau der Vorteil.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Im Dunkeln auf Stolperfallen achten; draußen nicht auf Straßen malen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Apple Support: Live Photos aufnehmen und bearbeiten (Langzeitbelichtung)",
+     "url": "https://support.apple.com/de-de/104966"
+    },
+    {
+     "titel": "heise: Langzeitbelichtung mit dem iPhone – so klappt's",
+     "url": "https://www.heise.de/tipps-tricks/Langzeitbelichtung-mit-dem-iPhone-so-klappt-s-6047270.html"
+    },
+    {
+     "titel": "Wikipedia (de): Light Painting",
+     "url": "https://de.wikipedia.org/wiki/Light_Painting"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "1,5 Sekunden vor und nach dem Auslösen laut Hersteller-Hilfe (Stand Nov 2026); „etwas weicher“ beruht auf Nutzerberichten. Der Pro-Modus anderer Handys heißt je nach Hersteller anders."
+  },
+  {
+   "id": "ex25",
+   "unterthema": "glanz",
+   "titel": "Knicklichter: länger oder heller",
+   "ziel": "Leuchtende Deko für Silvester, Party oder Nachtwanderung, die genau dann leuchtet, wenn man sie braucht.",
+   "ueblicher_weg": "Knicklichter knicken, eine Nacht nutzen, wegwerfen.",
+   "kniff": "Die Leuchtreaktion hängt von der Temperatur ab: Im Gefrierfach pausiert ein geknicktes Knicklicht fast ganz und leuchtet nach dem Auftauen weiter; in warmem Wasser leuchtet es heller, ist aber schneller verbraucht.",
+   "schritte": [
+    "Knicklicht knicken und schütteln, bis es leuchtet.",
+    "Für eine Pause: in einen Gefrierbeutel stecken und ins Gefrierfach legen – es dimmt fast aus.",
+    "Für später: herausnehmen, in der Hand warm werden lassen; es leuchtet weiter.",
+    "Für eine kurze, helle Show: ein paar Minuten in warmes Leitungswasser legen (nicht kochend)."
+   ],
+   "warum": "In einem Knicklicht steckt ein dünnes Glasröhrchen mit Wasserstoffperoxid. Beim Knicken bricht es, das Peroxid reagiert mit einem Oxalsäureester, und die frei werdende Energie bringt einen Farbstoff zum Leuchten – kaltes Licht ganz ohne Strom (Chemilumineszenz). Wie fast alle chemischen Reaktionen läuft sie bei Wärme schneller und bei Kälte langsamer. Deshalb lässt sie sich im Gefrierfach fast anhalten.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Knicklichter kosten je nach Größe wenige Cent bis über einen Euro pro Stück (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Gespart wird hier Leuchtzeit, nicht Geld."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Knicklichter",
+     "wo": "online",
+     "link": "https://www.amazon.de/s?k=Knicklichter"
+    }
+   ],
+   "grenzen": "Ein Knicklicht ist Einwegmüll; wer oft Leuchtdeko braucht, fährt mit LED-Leuchtstäben und Akku auf Dauer besser (nicht eigens durchgerechnet). Ein geknicktes Knicklicht verbraucht sich auch im Gefrierfach sehr langsam weiter.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nie aufschneiden oder zerbeißen: Glassplitter und eine Flüssigkeit, die Haut und Augen reizt. Ausgelaufenes mit viel Wasser abspülen; bei Spritzern ins Auge lange spülen und ärztlich abklären lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Leuchtstab",
+     "url": "https://de.wikipedia.org/wiki/Leuchtstab"
+    },
+    {
+     "titel": "Wikipedia (en): Glow stick",
+     "url": "https://en.wikipedia.org/wiki/Glow_stick"
+    },
+    {
+     "titel": "Wikipedia (de): Thermisches Durchgehen",
+     "url": "https://de.wikipedia.org/wiki/Thermisches_Durchgehen"
+    },
+    {
+     "titel": "Camping Wagner: Knicklicht 15 cm (Leuchtdauer laut Händler)",
+     "url": "https://www.campingwagner.de/de/p/basicnature-knicklicht-15cm_m7956"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Pause im Gefrierfach: englische Wikipedia; schnellere Reaktion bei Wärme: RGT-Regel (Wikipedia, Thermisches Durchgehen)."
+  },
+  {
+   "id": "ex26",
+   "unterthema": "glanz",
+   "titel": "Feuerwerk im Wasserglas",
+   "ziel": "Bunte Farbschweife, die wie Feuerwerk langsam im Glas niedersinken und aufplatzen.",
+   "ueblicher_weg": "Feuerwerk kaufen, um bunte Lichtbögen zu sehen.",
+   "kniff": "Ein paar Tropfen Lebensmittelfarbe in zwei Esslöffel Öl rühren und auf ein Glas Wasser gießen: Einzelne Farbtropfen sinken durchs Öl und zerplatzen im Wasser zu Farbwolken.",
+   "schritte": [
+    "Ein großes Glas zu drei Vierteln mit lauwarmem Wasser füllen.",
+    "In einer Tasse zwei Esslöffel Speiseöl mit je zwei Tropfen verschiedener Lebensmittelfarben verrühren, bis die Farbe in kleine Kügelchen zerfallen ist.",
+    "Die Ölmischung vorsichtig auf das Wasser gießen.",
+    "Abwarten: Nach und nach sinken die Farbkügelchen ins Wasser und öffnen sich zu Schweifen."
+   ],
+   "warum": "Lebensmittelfarbe ist wasserlöslich und mischt sich nicht mit Öl; im Öl bleibt sie als Tröpfchen gefangen. Die Farbtropfen sind schwerer als Öl und sinken. Erreichen sie das Wasser, löst sich die Farbe schlagartig und breitet sich in Schlieren aus – wie eine aufplatzende Rakete in Zeitlupe.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.2,
+    "hinweis": "Zwei Esslöffel Öl und ein paar Tropfen Farbe (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Lebensmittelfarbe",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Lebensmittelfarbe+fl%C3%BCssig"
+    }
+   ],
+   "grenzen": "Das Schauspiel dauert nur wenige Minuten, dann ist das Wasser gleichmäßig gefärbt. Pulverfarbe klappt schlechter als flüssige.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Lebensmittelfarbstoff",
+     "url": "https://de.wikipedia.org/wiki/Lebensmittelfarbstoff"
+    },
+    {
+     "titel": "Wikipedia (de): Emulsion",
+     "url": "https://de.wikipedia.org/wiki/Emulsion"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Verbreiteter Küchenversuch; Prinzip (Öl und Wasser mischen sich nicht) ist Schulwissen."
+  },
+  {
+   "id": "ex27",
+   "unterthema": "glanz",
+   "titel": "Riesenseifenblasen mit dem Schnurstab",
+   "ziel": "Seifenblasen, so groß wie ein Kind – als Hingucker für Feste.",
+   "ueblicher_weg": "Ein Riesenseifenblasen-Set mit Fertiglauge kaufen; ein Liter Fertigflüssigkeit kostet in der Drogerie 3,99 €.",
+   "kniff": "Zwei Stöcke, eine Baumwollschnur und selbst gemischte Lauge mit etwas Guarkernmehl: Damit gelingen Riesenblasen wie mit einem gekauften Set.",
+   "schritte": [
+    "Lauge nach dem Grundrezept mischen (Wasser, Spülmittel, Glycerin, eine Messerspitze Guarkernmehl) und über Nacht ruhen lassen – siehe „Seifenblasen-Lauge selbst mischen“.",
+    "An die Spitzen zweier etwa 50 cm langer Stöcke eine rund 2 m lange Baumwollschnur als Schlaufe knoten, sodass sie zwischen den Stöcken durchhängt.",
+    "Die Stöcke zusammenhalten und die Schnur ganz in die Lauge tauchen, bis sie vollgesogen ist.",
+    "Herausheben, die Stöcke langsam auseinanderziehen und rückwärts gehen oder den Wind arbeiten lassen.",
+    "Zum Abschließen die Stöcke wieder zusammenführen – die Blase löst sich."
+   ],
+   "warum": "Eine Seifenblase ist ein hauchdünner Wasserfilm zwischen zwei Lagen Seifenmolekülen. Je länger dieser Film nicht austrocknet und reißt, desto größer kann die Blase werden. Glycerin hält Wasser fest, Guarkernmehl macht die Lauge zäher und den Film elastischer. Die Baumwollschnur saugt viel Lauge auf und gibt sie als großen Film wieder ab.",
+   "kosten": {
+    "ueblich_eur": 3.99,
+    "kniff_eur": 1.9,
+    "hinweis": "Pro Liter: Fertigflüssigkeit 3,99 € (Drogerie, Nov 2026); selbst gemischt rund 1,90 €, ohne Glycerin unter 1 € (siehe Bereich „Dasselbe, nur billiger“). Stöcke und Schnur sind meist da."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Glycerin",
+     "wo": "Apotheke",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Glycerin+85%25+100+ml"
+    },
+    {
+     "was": "Guarkernmehl",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Guarkernmehl"
+    }
+   ],
+   "grenzen": "Bei Sonne und trockener Luft platzen die Blasen schnell; am besten gelingen sie an feuchten, windstillen Tagen oder abends. Die Lauge braucht eine Nacht Ruhe.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Lauge brennt in den Augen. Auf Pflaster und Fliesen wird es rutschig.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Seifenblase",
+     "url": "https://de.wikipedia.org/wiki/Seifenblase"
+    },
+    {
+     "titel": "Pharmazeutische Zeitung: So gelingen die größten Seifenblasen",
+     "url": "https://www.pharmazeutische-zeitung.de/so-gelingen-die-groessten-seifenblasen-136245/"
+    },
+    {
+     "titel": "Rossmann: Seifenblasen-Flüssigkeit 1 l (Preis)",
+     "url": "https://www.rossmann.de/de/baby-und-spielzeug-ideenwelt-seifenblasen-fluessigkeit/p/4006149400950"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Schnurstab-Maße sind eigene Richtwerte."
+  },
+  {
+   "id": "ex28",
+   "unterthema": "glanz",
+   "titel": "Gefrorene Seifenblasen bei strengem Frost",
+   "ziel": "Seifenblasen, die bei Frost zu Eiskugeln mit Eisblumen erstarren.",
+   "ueblicher_weg": "Die meisten kennen das nur aus Videos.",
+   "kniff": "An einem sehr kalten Tag eine Seifenblase vorsichtig auf Schnee oder eine kalte Fläche setzen: Eiskristalle wachsen über die Kugel.",
+   "schritte": [
+    "Seifenblasen-Lauge drinnen bei Zimmertemperatur bereithalten.",
+    "Bei strengem Frost (etwa −10 °C oder kälter) draußen eine windstille Ecke suchen.",
+    "Mit einem Strohhalm eine kleine Blase pusten und vorsichtig auf Schnee oder eine kalte Fläche setzen.",
+    "Zusehen, wie die Eismuster wachsen – mit der Handykamera im Nahbereich filmen."
+   ],
+   "warum": "Die Seifenhaut ist viel dünner als ein Haar und gibt ihre Wärme sofort an die eisige Umgebung ab. Das Wasser darin gefriert von der Berührungsstelle aus, und die Eiskristalle wachsen als feine Muster über die Kugel. Ab etwa −15 °C gefrieren Blasen zuverlässig, sobald sie eine Fläche berühren; unter etwa −25 °C sogar schon in der Luft.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Lauge vom Sommer oder ein Rest Fertigflüssigkeit reicht."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [],
+   "grenzen": "Solche Temperaturen sind in Deutschland selten – in vielen Wintern klappt es nur in klaren, kalten Nächten oder in den Bergen. Bei −10 °C gefrieren kleine Blasen auf Schnee innerhalb weniger Sekunden, größere platzen leicht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Bei strengem Frost Finger und Gesicht schützen und nicht zu lange draußen bleiben.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Soap bubble",
+     "url": "https://en.wikipedia.org/wiki/Soap_bubble"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Temperaturschwellen aus der englischen Wikipedia; „in Deutschland selten“ ist allgemeines Klimawissen."
+  },
+  {
+   "id": "fw01",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Böller und Feuerwerk selbst bauen",
+   "ziel": "Mehr Knall und Effekt an Silvester als mit gekauftem Feuerwerk – oder ganz ohne Kaufen.",
+   "ueblicher_weg": "Videos zeigen, wie Pulver aus Knallern gesammelt, in Rohre gestopft oder wie Kugelbomben aus dem Ausland mitgebracht werden.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Selbst gebaute, umgebaute oder ungeprüfte Feuerwerkskörper sind in Deutschland verboten; Besitz, Weitergabe und Abbrennen sind nach dem Sprengstoffgesetz strafbar – mit bis zu drei Jahren Haft oder hoher Geldstrafe. Vor allem sind sie unberechenbar: Die schwersten Silvesterverletzungen – zerfetzte Hände, abgerissene Finger, verlorene Augen – werden in Berichten meist selbstgebastelten oder illegalen Knallern zugeschrieben. Zum Jahreswechsel 2024/25 starben in Deutschland mindestens fünf Menschen durch Feuerwerk, und Augenkliniken zählten mindestens 905 Augenverletzte.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvergleich: Hier gibt es nichts zu sparen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine sichere Variante zum Selberbauen. Auch „harmlose“ Umbauten gekaufter Knaller fallen unter das Verbot.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Gefundene Knaller ohne Prüfzeichen oder Kugelbomben nicht anfassen und nicht anzünden, sondern die Polizei rufen. Blindgänger nie ein zweites Mal anzünden. Bei Verletzungen sofort 112.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Gewerbeaufsicht Bremen: Infoblatt Silvester (ungeprüfte Böller verboten, Strafen, PDF)",
+     "url": "https://www.gewerbeaufsicht.bremen.de/sixcms/media.php/13/Infoblatt_Silvester_FINAL.pdf"
+    },
+    {
+     "titel": "Bundesregierung: Sicher durch die Silvesternacht",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/sicher-durch-die-silvesternacht-450446"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: So groß ist die Verletzungsgefahr durch Böller",
+     "url": "https://www.stuttgarter-zeitung.de/panorama/vorsicht-kracher-so-gross-ist-verletzungsgefahr-durch-boeller-78974386.html"
+    },
+    {
+     "titel": "Stuttgarter Zeitung: Silvester-Bilanz – mindestens fünf Menschen sterben durch Böller",
+     "url": "https://www.stuttgarter-zeitung.de/panorama/silvester-bilanz-fuer-deutschland-mindestens-fuenf-menschen-sterben-durch-boeller-in-der-silvesternacht-79152141.html"
+    },
+    {
+     "titel": "Deutsche Ophthalmologische Gesellschaft: Pressemitteilung Feuerwerk, Dez. 2025 (PDF)",
+     "url": "https://dog.org/wp-content/uploads/sites/11/2025/12/DOG_PM_Feuerwerk_Dezember_2025_F.pdf"
+    },
+    {
+     "titel": "ADAC: Silvester-Feuerwerk – auf Nummer sicher ins neue Jahr",
+     "url": "https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/silvester-feuerwerk-gefahren/"
+    },
+    {
+     "titel": "Wikipedia (de): Pyrotechnik",
+     "url": "https://de.wikipedia.org/wiki/Pyrotechnik"
+    },
+    {
+     "titel": "Wikipedia (de): Wunderkerze",
+     "url": "https://de.wikipedia.org/wiki/Wunderkerze"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Konfettikanone aus der Papprolle, Lichtmalerei mit dem Handy, Knicklichter und Riesenseifenblasen (alle in „Glanz statt Böller“). Wer Feuerwerk kauft: nur geprüfte Ware mit CE-Zeichen aus dem Fachhandel, nur in der erlaubten Zeit und nach Gebrauchsanweisung. Wunderkerzen bis 30 cm sind Kleinstfeuerwerk der Kategorie F1 und dürfen das ganze Jahr an Personen ab 12 Jahren verkauft werden – auch sie nur nach Gebrauchsanweisung abbrennen.",
+   "beleg_hinweis": "Die Zahl der Augenverletzten unterscheidet sich je nach Quelle (905 laut Augenärzte-Gesellschaft, 881 in einer anderen Auswertung). „CE-Zeichen“ ist allgemeines Wissen über die Kennzeichnung."
+  },
+  {
+   "id": "fw02",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: der „Knast-Tauchsieder“ aus Besteck",
+   "ziel": "Wasser heiß machen ohne Wasserkocher – im Wohnheim, auf Reisen oder weil es in Videos so einfach aussieht.",
+   "ueblicher_weg": "Videos zeigen „Gefängnis-Tricks“, bei denen Metallteile direkt an ein Stromkabel gehängt und ins Wasser getaucht werden.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Dabei liegt der Netzstrom mit 230 Volt ungeschützt im Wasser. Wasser, Gefäß und alles Metall, das es berührt, können unter Spannung stehen – ein Griff ins Glas oder an das Kabel kann tödlich sein. Ein Fehlerstromschalter schützt nicht in jedem Fall, und in manchen Altbauten fehlt er ganz. Früher gab es Tauchsieder, die genau nach diesem Prinzip mit zwei Elektroden arbeiteten; sie hatten deshalb Schutzkäfige, damit niemand die Elektroden berührt oder einen Kurzschluss auslöst. Heute nutzt man geschlossene Heizstäbe und Wasserkocher mit Überhitzungsschutz.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Reise-Tauchsieder mit Prüfzeichen oder ein kleiner Wasserkocher ist günstig zu haben; Preise haben wir nicht eigens belegt."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Reise-Tauchsieder mit Prüfzeichen",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Reise+Tauchsieder"
+    },
+    {
+     "was": "Kleiner Reise-Wasserkocher",
+     "wo": "online",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Reisewasserkocher"
+    }
+   ],
+   "grenzen": "Es gibt keine sichere Variante zum Selberbauen.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nie blanke Drähte oder Metallteile an eine Steckdose anschließen. Bei einem Stromunfall erst den Strom abschalten (Sicherung oder Stecker ziehen, ohne den Verletzten zu berühren), dann helfen und 112 rufen – auch wenn es dem Verletzten scheinbar gut geht.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Tauchsieder",
+     "url": "https://de.wikipedia.org/wiki/Tauchsieder"
+    },
+    {
+     "titel": "Aktion Das Sichere Haus: Sicher mit Strom (Faltblatt, PDF)",
+     "url": "https://das-sichere-haus.de/fileadmin/user_data/Broschueren/Haushalt/aktion-dsh-flyer-strom-2016.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Ein Reise-Tauchsieder mit Prüfzeichen, ein kleiner Wasserkocher oder heißes Wasser aus der Thermoskanne. Wer sehen will, wie Strom funktioniert: Zitronenbatterie oder Elektromotor aus Batterie und Magnet (in „Strom und Magnet ohne Steckdose“).",
+   "beleg_hinweis": "Das Elektroden-Prinzip und die Schutzkäfige beschreibt der Wikipedia-Artikel Tauchsieder; Hinweise zu Fehlerstromschalter und Erster Hilfe sind allgemeines Sicherheitswissen."
+  },
+  {
+   "id": "fw03",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Reiniger mischen für die „Chemie-Show“",
+   "ziel": "Eine starke Reaktion mit Dingen aus dem Putzschrank – oder doppelte Putzkraft.",
+   "ueblicher_weg": "Chlorreiniger mit WC-Reiniger, Essig oder Entkalker zusammenkippen, um zu sehen, was passiert.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Chlorreiniger enthalten Aktivchlor. Trifft es auf Säure – viele WC-Reiniger, Essig, Zitronensäure, Entkalker –, wird giftiges Chlorgas frei. Es verätzt Augen, Atemwege und Lunge; schon kleine Mengen reizen stark. Auch nacheinander benutzt können Reste im Becken oder Abfluss reagieren. Chlorgas ist schwerer als Luft und sammelt sich am Boden – im Ersten Weltkrieg wurde es als Giftgas eingesetzt. Sauberer wird durch das Mischen nichts.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvergleich: Hier gibt es nichts zu sparen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine sichere Mischung für eine Show.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Nie Reiniger mischen. Riecht es nach Chlor oder brennen Augen und Hals: Raum sofort verlassen, lüften, an die frische Luft. Bei Atembeschwerden den Giftnotruf oder 112 anrufen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Rossmann Ratgeber: Reinigen mit Chlorreiniger",
+     "url": "https://www.rossmann.de/de/haushalt/ratgeber/alltagstipps/reinigen-mit-chlorreiniger"
+    },
+    {
+     "titel": "gesund.bund.de: Chemikalien im Haushalt",
+     "url": "https://gesund.bund.de/chemikalien-im-haushalt"
+    },
+    {
+     "titel": "Spektrum der Wissenschaft: Tod durch Giftgas aus Putzmitteln",
+     "url": "https://www.spektrum.de/kolumne/unwahrscheinlich-toedlich-tod-durch-giftgas-aus-putzmitteln/2215424"
+    },
+    {
+     "titel": "Wikipedia (de): Chlor",
+     "url": "https://de.wikipedia.org/wiki/Chlor"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Für eine sichere Chemie-Show: Rotkohl-Farbwechsel, Vulkan und Elefantenzahnpasta mit Hefe (in diesem Bereich). Beim Putzen immer nur ein Mittel, dann gründlich mit Wasser spülen."
+  },
+  {
+   "id": "fw04",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Akkus öffnen",
+   "ziel": "Sehen, was in einem Akku steckt, Zellen für Basteleien gewinnen oder einen aufgeblähten Akku „retten“.",
+   "ueblicher_weg": "Handy-, Powerbank- oder E-Zigaretten-Akkus aufschneiden, anbohren oder flachdrücken.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Lithium-Akkus speichern viel Energie auf kleinem Raum und enthalten einen brennbaren Elektrolyten. Wird eine Zelle beschädigt, kann ein innerer Kurzschluss eine sich selbst verstärkende Erhitzung auslösen – Fachleute sagen thermisches Durchgehen. Der Akku zischt, brennt mit Stichflammen und setzt giftige Gase frei, manchmal erst Minuten oder Stunden nach der Beschädigung. Solche Brände lassen sich schwer löschen; Versicherer und Feuerwehren warnen ausdrücklich davor, Akkus zu öffnen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvergleich: Hier gibt es nichts zu sparen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine sichere Variante für zu Hause.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Raucht, zischt oder bläht sich ein Akku: nicht mehr laden, Abstand halten, Raum verlassen und 112 rufen. Nur wenn es gefahrlos geht, das Gerät auf einen nicht brennbaren Untergrund oder ins Freie bringen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Die Versicherer (GDV): Akkubrände – was tun?",
+     "url": "https://www.dieversicherer.de/versicherer/wohnen/news/akkubraende-143978"
+    },
+    {
+     "titel": "Universität Kassel, Brandschutz: Lithium-Ionen-Akkus",
+     "url": "https://www.uni-kassel.de/hochschulverwaltung/themen/arbeitssicherheit-und-umweltschutz/brandschutz/lithium-ionen-akkus.html"
+    },
+    {
+     "titel": "Wikipedia (de): Thermisches Durchgehen",
+     "url": "https://de.wikipedia.org/wiki/Thermisches_Durchgehen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Wie eine Batterie funktioniert, zeigt die Zitronenbatterie (in „Strom und Magnet ohne Steckdose“). Alte oder aufgeblähte Akkus in die Sammelbox im Handel oder zum Wertstoffhof; Akkutausch in der Fachwerkstatt oder im Repair-Café."
+  },
+  {
+   "id": "fw05",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Thermit",
+   "ziel": "Die spektakuläre Glut aus Videos, bei der flüssiges Metall durch Metall frisst.",
+   "ueblicher_weg": "Rost und Aluminiumpulver mischen und anzünden, wie es im Netz gezeigt wird.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Die Thermitreaktion erreicht rund 2400 °C – weit heißer als jedes Feuer –, spritzt flüssiges Eisen und lässt sich, einmal gestartet, nicht mehr stoppen. Wasser macht es schlimmer: Es verdampft schlagartig, und es kann zu einer Dampfexplosion kommen, die glühende Teile in alle Richtungen schleudert. Zum Zünden braucht man pyrotechnische Anzündmittel – damit ist man mitten in verbotenen Sprengstoff-Basteleien. In der Industrie verschweißt man mit Thermit Bahnschienen, mit Ausbildung, Schutzausrüstung und Sicherheitsabstand.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvergleich: Hier gibt es nichts zu sparen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine sichere Variante für zu Hause.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Keine Metallpulver mit Metalloxiden mischen oder erhitzen. Brennende Metalle nie mit Wasser löschen – Abstand halten und 112 rufen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Thermit",
+     "url": "https://de.wikipedia.org/wiki/Thermit"
+    },
+    {
+     "titel": "Wikipedia (en): Thermite",
+     "url": "https://en.wikipedia.org/wiki/Thermite"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Für das „Wow“: Elefantenzahnpasta mit Hefe oder die Bonbon-Fontäne. Wer die echte Reaktion sehen will: Schauvorlesungen der Chemie an Universitäten und Schülerlabore zeigen so etwas hinter Schutzscheiben.",
+   "beleg_hinweis": "Dass Universitäten Schauvorlesungen anbieten, ist allgemeines Wissen; ob die Thermitreaktion dort vorkommt, hängt vom Programm ab."
+  },
+  {
+   "id": "fw06",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Gas aus Abflussreiniger und Alufolie",
+   "ziel": "Selbst gemachtes Gas für Ballons, die schweben, oder eine Flasche, die knallt.",
+   "ueblicher_weg": "Videos zeigen Abflussreiniger-Granulat mit Alufolie in einer Flasche.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Abflussreiniger besteht zum großen Teil aus Natriumhydroxid, einer sehr starken Lauge, oft mit Aluminiumspänen. Mit Aluminium entsteht dabei Hitze und Wasserstoff. Die heiße Lauge verätzt Haut und vor allem Augen schwer, die Flasche kann platzen, und Wasserstoff bildet mit Luft Knallgas, das schon durch einen kleinen Funken explodiert.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvergleich: Hier gibt es nichts zu sparen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine sichere Variante für zu Hause.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Abflussreiniger nur nach Gebrauchsanweisung im Abfluss benutzen. Bei Spritzern ins Auge sofort minutenlang mit Wasser spülen und ärztliche Hilfe holen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Natriumhydroxid",
+     "url": "https://de.wikipedia.org/wiki/Natriumhydroxid"
+    },
+    {
+     "titel": "Wikipedia (de): Knallgas",
+     "url": "https://de.wikipedia.org/wiki/Knallgas"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Den Ballon ohne Puste mit Natron und Essig füllen (in „Schäumt, zischt, sprudelt“) – er schwebt nicht, ist aber harmlos. Schwebende Ballons füllt man mit Ballongas (Helium) aus dem Handel."
+  },
+  {
+   "id": "fw07",
+   "unterthema": "finger_weg",
+   "titel": "Finger weg: Trockeneis in verschlossener Flasche",
+   "ziel": "Einen lauten Knall oder Nebel-Effekte mit Trockeneis.",
+   "ueblicher_weg": "Trockeneis in eine Plastikflasche stecken und zuschrauben – im Netz als „Trockeneisbombe“ bekannt.",
+   "kniff": "Nicht machen – auch nicht „nur ein bisschen“ oder „nur zum Testen“.",
+   "schritte": [],
+   "warum": "Trockeneis ist gefrorenes Kohlenstoffdioxid mit etwa −78 °C, das ohne zu schmelzen direkt zu Gas wird. In einem geschlossenen Behälter steigt der Druck, bis er birst – ohne Vorwarnung und mit scharfen Splittern. Bei Hautkontakt verursacht Trockeneis Kälteverbrennungen, und in kleinen, schlecht gelüfteten Räumen kann sich so viel Kohlenstoffdioxid am Boden sammeln, dass es erstickend wirkt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kein Preisvergleich: Hier gibt es nichts zu sparen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Es gibt keine sichere Variante mit Deckel.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Trockeneis nur mit dicken Handschuhen anfassen, nie in den Mund, nie verschließen und nur in gut gelüfteten Räumen verwenden.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Trockeneis",
+     "url": "https://de.wikipedia.org/wiki/Trockeneis"
+    },
+    {
+     "titel": "Wikipedia (en): Dry ice",
+     "url": "https://en.wikipedia.org/wiki/Dry_ice"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "sichere_alternative": "Nebel ohne Risiko: die Wolke in der Flasche (in „Seltsame Flüssigkeiten“). Wer Trockeneis für Deko nutzt: nur in offenen Gefäßen mit warmem Wasser, gut gelüftet, mit Handschuhen und durch Erwachsene."
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "schaum",
+   "titel": "Schäumt, zischt, sprudelt",
+   "beschreibung": "Hefe, Natron und Essig statt Chemiekasten: dieselben Reaktionen, nur aus dem Küchenschrank.",
+   "kniffe": [
+    "ex01",
+    "ex02",
+    "ex03",
+    "ex04",
+    "ex05"
+   ],
+   "beste_wahl": "ex01"
+  },
+  {
+   "id": "farbe",
+   "titel": "Farben und Geheimschrift",
+   "beschreibung": "Gemüse als Messgerät, Saft als Geheimtinte, Papier als Pumpe.",
+   "kniffe": [
+    "ex06",
+    "ex07",
+    "ex08"
+   ],
+   "beste_wahl": "ex06"
+  },
+  {
+   "id": "fluessig",
+   "titel": "Seltsame Flüssigkeiten",
+   "beschreibung": "Öl, Zucker und Stärke zeigen Dichte, Glibber und sogar eine Wolke.",
+   "kniffe": [
+    "ex09",
+    "ex10",
+    "ex11",
+    "ex12"
+   ],
+   "beste_wahl": "ex11"
+  },
+  {
+   "id": "strom",
+   "titel": "Strom und Magnet ohne Steckdose",
+   "beschreibung": "Obst, eine Batterie, ein Magnet und ein Luftballon zeigen, wie Elektrizität funktioniert – nie mit Netzstrom.",
+   "kniffe": [
+    "ex13",
+    "ex14",
+    "ex15",
+    "ex16"
+   ],
+   "beste_wahl": "ex13"
+  },
+  {
+   "id": "kristalle",
+   "titel": "Kristalle züchten",
+   "beschreibung": "Salz, Zucker und Alaun wachsen am Faden – statt Kristallzucht-Set.",
+   "kniffe": [
+    "ex17",
+    "ex18",
+    "ex19"
+   ],
+   "beste_wahl": "ex19"
+  },
+  {
+   "id": "druck",
+   "titel": "Luftdruck und Gas",
+   "beschreibung": "Fontänen, Kerzen und Wassergläser – und zwei Irrtümer, die in vielen Büchern stehen.",
+   "kniffe": [
+    "ex20",
+    "ex21",
+    "ex22"
+   ],
+   "beste_wahl": "ex20"
+  },
+  {
+   "id": "glanz",
+   "titel": "Glanz statt Böller",
+   "beschreibung": "Sicherer Feuerwerk-Ersatz: Konfetti, Lichtspuren, Leuchten und Blasen – ohne Sprengstoff und ohne Verletzte.",
+   "kniffe": [
+    "ex23",
+    "ex24",
+    "ex25",
+    "ex26",
+    "ex27",
+    "ex28"
+   ],
+   "beste_wahl": "ex24"
+  },
+  {
+   "id": "finger_weg",
+   "titel": "Finger weg!",
+   "beschreibung": "Beliebt in Videos, gefährlich oder verboten. Hier steht nur, warum – und was stattdessen genauso viel Spaß macht.",
+   "wichtigste": "fw01",
+   "kniffe": [
+    "fw01",
+    "fw02",
+    "fw03",
+    "fw04",
+    "fw05",
+    "fw06",
+    "fw07"
+   ],
+   "beste_wahl": null
+  }
+ ]
+}

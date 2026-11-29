@@ -22,3 +22,7 @@ Nächster Schritt: werkzeug/ly_lesen.py (relative-Leser) + klavier_bau.py
 - Fakt: Eduard Ebel 1839–1905 (de-wiki), NICHT †1929 -> Text gemeinfrei seit 1976; Melodie Urheber unbelegt. Originaltext: "still und starr liegt der See".
 - Entscheidungen: Lyrics je Note explizit mit "_" fuer Melisma; LH-Muster Grundton+Akkord, Stimmfuehrung automatisch (3 Toene, 7er ohne Quinte)
 Nächster Schritt: werkzeug/klavier_bau.py + lieder_klavier.py (Liederdaten) schreiben
+## Stand 4
+- werkzeug/klavier_bau.py + lieder_klavier.py + bauen.py fertig; 13 Klavierfassungen gebaut nach arbeit/weihnachten-app/daten/noten/<id>-klavier.musicxml (vorhandene Melodie-Dateien unberuehrt)
+- Bau-Bericht: _bau/klavier/bau-bericht.json (keine Kollisionen RH/LH; Fremdtoene = Durchgaenge, geprueft)
+Nächster Schritt: Node-Parsertest (einlesen.js), dann Recherche-JSON
