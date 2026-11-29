@@ -1,0 +1,90 @@
+
+/* Speicher-Code: Knopf oben, Zeile „einrichten“, Blatt. Farbe = Akzent (lila), gesichert = grün, fehlt = gelb */
+.sp-knopf { position: relative; }
+.sp-knopf svg { width: 23px; height: 23px; }
+.sp-punkt { position: absolute; right: 5px; top: 6px; width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--fl); background: var(--tx2); }
+.sp-punkt.ok { background: var(--neu); }
+.sp-punkt.teil { background: var(--bra-akz); }
+.sp-punkt.aus { background: transparent; border-color: transparent; }
+.sp-punkt.prueft { animation: sp-puls 1s ease-in-out infinite alternate; }
+@keyframes sp-puls { to { opacity: .3; } }
+.sp-zeile { display: flex; align-items: center; gap: 10px; min-height: 52px; margin-bottom: 12px; padding: 6px 12px; border-radius: 16px; text-decoration: none;
+  background: color-mix(in srgb, var(--akz) 11%, var(--fl)); border: 1px solid color-mix(in srgb, var(--akz) 38%, var(--rand)); transition: transform .12s ease; }
+.sp-zeile:active { transform: scale(.98); }
+.sp-zeile > svg:first-child { width: 26px; height: 26px; color: var(--akz); }
+.sp-zeile .b-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sp-zeile strong { font-size: 16px; line-height: 1.25; }
+.sp-zeile small { font-size: 13px; line-height: 1.3; color: var(--tx2); }
+@media (max-height: 520px) and (min-width: 600px) { .leiste .sp-zeile { flex: 1 1 230px; min-width: 0; margin: 0; } }
+
+.sp-vorteile { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 6px 0 16px; }
+.sp-vorteile > div { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px 10px; border-radius: 16px; text-align: center;
+  background: color-mix(in srgb, var(--akz) 9%, var(--fl)); min-width: 0; }
+.sp-vorteile span { width: 40px; height: 40px; margin-bottom: 4px; border-radius: 50%; display: grid; place-items: center; background: var(--akz); color: var(--akz-tx); }
+.sp-vorteile span svg { width: 22px; height: 22px; }
+.sp-vorteile b { font-size: 15px; line-height: 1.2; }
+.sp-vorteile small { font-size: 13px; line-height: 1.25; color: var(--tx2); }
+.sp-haupt, .sp-zweit { width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 16px;
+  font-size: 17px; font-weight: 750; transition: transform .12s ease, opacity .2s; }
+.sp-haupt { border: 0; background: var(--akz); color: var(--akz-tx); }
+.sp-zweit { border: 1px solid var(--rand); background: var(--fl); }
+.sp-haupt:active, .sp-zweit:active { transform: scale(.98); }
+.sp-haupt:disabled, .sp-zweit:disabled { opacity: .55; }
+.sp-haupt svg, .sp-zweit svg { width: 21px; height: 21px; stroke-width: 2.4; }
+.sp-oder { display: flex; align-items: center; gap: 10px; margin: 16px 0 4px; color: var(--tx2); font-size: 14px; }
+.sp-oder::before, .sp-oder::after { content: ""; flex: 1; height: 1px; background: var(--rand); }
+.sp-feld { width: 100%; min-height: 52px; margin: 2px 0 0; padding: 0 14px; border-radius: 14px; border: 1px solid var(--rand); background: var(--fl);
+  font: 700 16px/1.2 ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: .03em; text-transform: uppercase; outline: none; -webkit-appearance: none; appearance: none; }
+.sp-feld::placeholder { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--tx2); }
+.sp-feld:focus { border-color: var(--akz); box-shadow: 0 0 0 3px color-mix(in srgb, var(--akz) 25%, transparent); }
+.sp-feld.gut { border-color: var(--neu); }
+.sp-feld.falsch { border-color: var(--bra-akz); }
+.sp-meldung { min-height: 22px; margin: 6px 2px 8px; font-size: 14px; line-height: 1.35; color: var(--tx2); }
+.sp-meldung.falsch { color: var(--bra-tx); }
+.sp-leise { margin: 14px 2px 0; font-size: 14px; color: var(--tx2); text-align: center; }
+
+.sp-karte { margin-top: 6px; padding: 14px; border-radius: 20px; background: color-mix(in srgb, var(--akz) 10%, var(--fl)); border: 1px solid color-mix(in srgb, var(--akz) 30%, var(--rand)); }
+.sp-karte .etikett { margin-top: 0; }
+.sp-karte.frisch { animation: sp-rein .45s cubic-bezier(.2, .85, .25, 1); }
+@keyframes sp-rein { from { transform: scale(.96); opacity: 0; } }
+.sp-code-zeile { display: flex; flex-direction: column; gap: 10px; }
+.sp-code { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0; user-select: all; -webkit-user-select: all; }
+.sp-code span { padding: 8px 0; border-radius: 10px; background: var(--fl); text-align: center; font: 800 21px/1.2 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  letter-spacing: .06em; font-variant-numeric: tabular-nums; min-width: 0; }
+@media (min-width: 560px) { .sp-code { grid-template-columns: repeat(6, minmax(0, 1fr)); } .sp-code span { font-size: 19px; } }
+.sp-code-zeile .kopie { align-self: stretch; min-height: 48px; font-size: 16px; }
+.sp-hinweis { display: flex; align-items: flex-start; gap: 8px; margin: 12px 2px 0; font-size: 15px; line-height: 1.4; font-weight: 600; }
+.sp-hinweis svg { width: 20px; height: 20px; margin-top: 1px; color: var(--akz); }
+.sp-stand { display: flex; align-items: center; gap: 12px; margin: 18px 0 6px; }
+.sp-stand > span { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--alt-bg); color: var(--tx2); }
+.sp-stand > span svg { width: 24px; height: 24px; stroke-width: 2.6; }
+.sp-stand.ok > span { background: var(--neu-bg); color: var(--neu); }
+.sp-stand.teil > span { background: var(--bra-bg); color: var(--bra-akz); }
+.sp-stand.prueft > span svg { animation: sp-dreh 1s linear infinite; }
+@keyframes sp-dreh { to { transform: rotate(360deg); } }
+.sp-stand div { flex: 1; min-width: 0; }
+.sp-stand b { display: block; font-size: 18px; line-height: 1.25; }
+.sp-stand small { display: block; font-size: 14px; line-height: 1.35; color: var(--tx2); }
+.sp-apps { list-style: none; margin: 4px 0 0; padding: 0; border-radius: 16px; border: 1px solid var(--rand); background: var(--fl); overflow: hidden; }
+.sp-apps li + li { border-top: 1px solid var(--rand); }
+.sp-app { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 8px 12px; text-decoration: none; }
+.sp-app-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sp-app-tx b { font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.sp-app-tx small { font-size: 13.5px; line-height: 1.3; color: var(--tx2); }
+.sp-app > .sp-marke { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; }
+.sp-app > .sp-marke svg { width: 17px; height: 17px; stroke-width: 2.8; }
+.sp-marke.ok { background: var(--neu-bg); color: var(--neu); }
+.sp-marke.fehlt { background: var(--bra-bg); color: var(--bra-akz); }
+.sp-platz { margin: 12px 2px 0; }
+.sp-balken { height: 8px; border-radius: 4px; background: var(--alt-bg); overflow: hidden; }
+.sp-balken i { display: block; height: 100%; border-radius: inherit; background: var(--akz); transform-origin: left; transition: transform .5s ease; }
+.sp-platz small { display: block; margin-top: 5px; font-size: 13px; color: var(--tx2); }
+.sp-reihe { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 16px; }
+details.sp-mehr { margin-top: 18px; border-top: 1px solid var(--rand); }
+details.sp-mehr > summary { list-style: none; cursor: pointer; min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  font-size: 15px; font-weight: 700; color: var(--tx2); }
+details.sp-mehr > summary::-webkit-details-marker { display: none; }
+details.sp-mehr > summary svg { width: 20px; height: 20px; transition: transform .15s; }
+details.sp-mehr[open] > summary svg { transform: rotate(180deg); }
+details.sp-mehr p { margin: 0 0 10px; font-size: 15px; color: var(--tx2); }
+.sp-weg { width: 100%; min-height: 48px; border-radius: 14px; border: 1px solid var(--bra-rand); background: var(--bra-bg); color: var(--bra-tx); font-size: 16px; font-weight: 750; }

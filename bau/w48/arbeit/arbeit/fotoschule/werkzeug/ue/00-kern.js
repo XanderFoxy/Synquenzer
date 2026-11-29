@@ -47,8 +47,11 @@
     (cfg.schalter || []).forEach(function (s) { w[s.id] = s.wert; });
     h.steuer.innerHTML = (cfg.regler || []).map(reglerHtml).join('') + (cfg.schalter || []).map(schalterHtml).join('') + (cfg.extra || '');
     if (cfg.hoch) h.szene.classList.add('hoch');
+    var erst = true;
     var zeichne = rafDrossel(function () {
-      h.szene.innerHTML = cfg.szene(w);
+      if (!cfg.aktualisiere || erst) h.szene.innerHTML = cfg.szene(w);
+      if (cfg.aktualisiere) cfg.aktualisiere(h.szene, w);
+      erst = false;
       (cfg.regler || []).forEach(function (r) { var o = $('input[data-k="' + r.id + '"]', h.steuer).nextElementSibling; o.textContent = r.fmt ? r.fmt(w[r.id], w) : w[r.id]; });
       var b = cfg.bewerte(w);
       rueck(h.rueck, b.art, b.text);

@@ -175,35 +175,54 @@
 
   // ---------- Start ----------
   function imFilter(l) { return S.filter === 'alle' || l.k === S.filter || (l.a && l.a.includes(S.filter)); }
+  const passt = (g) => imFilter(g.land) && (!S.welt || g.w);
 
   function renderChips() {
     const k = S.index.kontinente;
+    const welt = S.gerichte.filter((g) => g.w).length;
     $('#chips').innerHTML =
+      `<button type="button" class="chip welt-chip" data-welt aria-pressed="${S.welt}"><svg aria-hidden="true"><use href="#i-plakette"/></svg>Weltberühmt <small>${welt}</small></button>` +
       `<button type="button" class="chip" data-f="alle" aria-pressed="${S.filter === 'alle'}"><svg aria-hidden="true" style="width:18px;height:18px"><use href="#i-welt"/></svg>Alle <small>${S.laender.length}</small></button>` +
       k.map((x) => `<button type="button" class="chip" data-f="${x.id}" data-k="${x.id}" aria-pressed="${S.filter === x.id}"><i></i>${esc(x.name)} <small>${x.laender}</small></button>`).join('');
   }
 
+  // Länderkarte: das Gericht des Landes, darunter wie viele es noch gibt – führt zur Länderseite
   function karte(l) {
-    const g = l.g[0];
-    const nat = l.g.slice(1).filter((x) => !x.x);
-    const welt = l.g.filter((x) => x.x);
-    let mehr = '';
-    if (nat.length) mehr += 'und ' + esc(teile(nat[0].n)[0]);
-    if (welt.length) mehr += (mehr ? ' · ' : '') + `<span class="welt">+ ${esc(welt[0].x)}</span>`;
-    return `<a class="karte" href="#/g/${esc(g.id)}" data-k="${l.k}">${symbol(g.y)}<span class="karte-land">${esc(l.l)}</span><span class="karte-gericht">${esc(teile(g.n)[0])}</span>${mehr ? `<span class="karte-mehr">${mehr}</span>` : ''}</a>`;
+    const g = l.ref;
+    const weitere = l.g.length - (g.land === l ? 1 : 0);
+    const mehr = weitere > 0 ? `+ ${weitere} ${weitere === 1 ? 'weiteres Gericht' : 'weitere Gerichte'}` : '';
+    return `<a class="karte" href="#/l/${l.i.toLowerCase()}" data-k="${l.k}">${symbol(g.y)}<span class="karte-land">${esc(l.l)}</span><span class="karte-gericht">${esc(teile(g.n)[0])}</span>${mehr ? `<span class="karte-mehr">${mehr}</span>` : ''}</a>`;
+  }
+
+  // Gerichtkarte (Länderseite, weltberühmt-Ansicht): Herz zum Merken, Plakette, Zeit und Schwierigkeit
+  function gkarte(g, mitLandZeile = false, gross = false) {
+    const [t, u] = teile(g.n);
+    const unter = u || (falten(g.o) !== falten(t) ? g.o : '');
+    const stufe = ['', 'leicht', 'mittel', 'anspruchsvoll'][g.s] || 'mittel';
+    return `<div class="gk${gross ? ' gross' : ''}" data-k="${g.land.k}"><a class="gk-link" href="#/g/${esc(g.id)}">${symbol(g.y, gross ? 'gross' : '')}<span class="gk-text">${mitLandZeile ? `<span class="gk-land">${esc(g.land.l)}</span>` : ''}<b>${esc(t)}</b>${unter ? `<small class="gk-unter">${esc(unter)}</small>` : ''}<span class="gk-kurz" data-kurz="${esc(g.id)}">${esc(g.u || '')}</span><span class="gk-meta"><span class="gk-zeit"><svg aria-hidden="true"><use href="#i-uhr"/></svg>${dauer(g.t)}</span><span class="gk-stufe">${punkteHtml(g.s)}${stufe}</span>${g.w ? plakette() : ''}</span>${gross ? '<span class="gk-los">Zum Rezept<svg aria-hidden="true"><use href="#i-weiter"/></svg></span>' : ''}</span></a>${herz(g)}</div>`;
   }
 
   function highlights() {
-    const out = [];
-    const welt = S.gerichte.find((g) => g.x); if (welt) out.push(welt);
-    const chili = S.gerichte.find((g) => g.land.i === 'US' && /chili/i.test(g.n)); if (chili) out.push(chili);
-    const koshari = S.gerichte.find((g) => g.land.i === 'EG' && /koshari/i.test(g.n)); if (koshari) out.push(koshari);
+    const out = (S.index.hl || []).map((id) => S.byId[id]).filter(Boolean);
     if (!out.length) return '';
     return `<div class="abschnitt-kopf"><h2>Unbedingt probieren</h2></div><div class="highlights">${out.map((g) =>
-      `<a class="highlight" href="#/g/${esc(g.id)}" data-k="${g.land.k}">${g.x ? `<span class="welt-band"><svg aria-hidden="true"><use href="#i-stern"/></svg>${esc(g.x)}</span>` : ''}${symbol(g.y)}<span class="land-zeile">${esc(g.land.l)}</span><b>${esc(teile(g.n)[0])}</b><small>${esc(g.u)}</small></a>`).join('')}</div>`;
+      `<div class="hl-wrap"><a class="highlight" href="#/g/${esc(g.id)}" data-k="${g.land.k}">${g.w ? plakette('welt-band') : ''}${symbol(g.y)}<span class="land-zeile">${esc(g.land.l)}</span><b>${esc(teile(g.n)[0])}</b><small data-kurz="${esc(g.id)}">${esc(g.u || '')}</small></a>${herz(g, 'herz hl-herz')}</div>`).join('')}</div>`;
+  }
+
+  // Filter „weltberühmt“: die Gerichte selbst statt der Länder, nach Kontinenten
+  function weltUebersicht() {
+    const gruppen = S.filter === 'alle' ? S.index.kontinente : S.index.kontinente.filter((k) => k.id === S.filter);
+    let h = `<p class="welt-info"><svg aria-hidden="true"><use href="#i-plakette"/></svg><span>Weltberühmt heißt hier: unter diesem Namen auf mehreren Kontinenten bekannt und auch außerhalb von Lokalen der Landesküche zu haben.</span></p>`;
+    for (const k of gruppen) {
+      const gs = S.gerichte.filter((g) => g.w && (g.land.k === k.id || (S.filter === k.id && g.land.a && g.land.a.includes(k.id))));
+      if (!gs.length) continue;
+      h += `<section class="kontinent-block welt-block" aria-labelledby="kw-${k.id}"><div class="abschnitt-kopf"><h2 id="kw-${k.id}">${esc(k.name)}</h2><span>${gs.length} ${gs.length === 1 ? 'Gericht' : 'Gerichte'}</span></div><div class="gk-raster">${gs.map((g) => gkarte(g, true)).join('')}</div></section>`;
+    }
+    return h;
   }
 
   function uebersicht() {
+    if (S.welt) return weltUebersicht();
     let h = S.filter === 'alle' ? highlights() : '';
     const gruppen = S.filter === 'alle' ? S.index.kontinente : S.index.kontinente.filter((k) => k.id === S.filter);
     for (const k of gruppen) {
@@ -213,11 +232,10 @@
     return h;
   }
 
-  function zeile(g, zusatz = '') {
+  function zeile(g, zusatz = '', kl = 'merk-zeile', beinote = '') {
     const [t, u] = teile(g.n);
-    const unter = [g.land.l, u || (falten(g.o) !== falten(t) ? g.o : '')].filter(Boolean).join(' · ');
-    const welt = g.x ? ` · ${esc(g.x)}` : '';
-    return `<li class="${zusatz ? 'merk-zeile' : ''}"><a class="zeile" href="#/g/${esc(g.id)}" data-k="${g.land.k}">${symbol(g.y, 'klein')}<span class="zeile-text"><b>${esc(t)}</b><small>${esc(unter)}${welt}</small></span><svg aria-hidden="true"><use href="#i-weiter"/></svg></a>${zusatz}</li>`;
+    const unter = [g.land.l, u || (falten(g.o) !== falten(t) ? g.o : ''), beinote ? `auch „${beinote}“` : ''].filter(Boolean).join(' · ');
+    return `<li class="${zusatz ? kl : ''}"><a class="zeile" href="#/g/${esc(g.id)}" data-k="${g.land.k}">${symbol(g.y, 'klein')}<span class="zeile-text"><b>${esc(t)}</b><small>${esc(unter)}${g.w ? ' · weltberühmt' : ''}</small></span><svg aria-hidden="true"><use href="#i-weiter"/></svg></a>${zusatz}</li>`;
   }
 
   function suchErgebnis(q) {
@@ -229,6 +247,7 @@
         if (g.land.lf.startsWith(w) || g.tf.startsWith(w)) s = 6;
         else if (g.land.lf.includes(' ' + w) || g.tf.includes(' ' + w) || g.tf.includes('(' + w)) s = 5;
         else if (g.land.lf.includes(w) || g.tf.includes(w)) s = 4;
+        else if (g.bf.some(([, b]) => b.startsWith(w) || b.includes(' ' + w))) s = 4;   // Beinote: „Dumplings“, „Swedish meatballs“
         else if (g.uf.includes(w)) s = 1;
         if (!s) return 0;
         p += s;
@@ -238,13 +257,19 @@
     const drin = [], draussen = [];
     for (const g of S.gerichte) {
       const p = bewerte(g);
-      if (p) (imFilter(g.land) ? drin : draussen).push([p, g]);
+      if (p) (passt(g) ? drin : draussen).push([p, g]);
     }
     drin.sort((a, b) => b[0] - a[0] || a[1].land.lf.localeCompare(b[1].land.lf) || a[1].nr - b[1].nr);
-    let h = `<p class="treffer-info">${drin.length ? `${drin.length} ${drin.length === 1 ? 'Treffer' : 'Treffer'}` : 'Nichts gefunden'}${S.filter !== 'alle' ? ` in ${esc(S.kontName[S.filter])}` : ''}</p>`;
+    // Traf nur eine Beinote, steht sie in der Zeile (sonst wüsste man nicht, warum „Dumplings“ Jiaozi findet)
+    const notiz = (g) => { if (woerter.every((w) => g.tf.includes(w) || g.land.lf.includes(w))) return ''; const b = g.bf.find(([, f]) => woerter.some((w) => f.includes(w))); return b ? b[0] : ''; };
+    const z = ([, g]) => zeile(g, herz(g, 'herz zeile-herz'), 'mit-herz', notiz(g));
+    const wo = [S.welt ? 'weltberühmt' : '', S.filter !== 'alle' ? `in ${esc(S.kontName[S.filter])}` : ''].filter(Boolean).join(', ');
+    let h = `<p class="treffer-info">${drin.length ? `${drin.length} Treffer` : 'Nichts gefunden'}${wo ? ` ${wo}` : ''}</p>`;
     // Erst die ersten Zeilen (mehr als ein Bildschirm), den Rest gleich danach in kleinen Stücken – so stockt das Tippen nicht
-    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(([, g]) => zeile(g)).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(([, g]) => zeile(g)); }
-    if (S.filter !== 'alle' && draussen.length) {
+    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(z).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(z); }
+    if (S.welt && draussen.length) {
+      h += `<div class="leer"><p>${draussen.length} weitere Treffer, die nicht als weltberühmt markiert sind.</p><button type="button" class="knopf zweit" data-welt-aus>Alle Gerichte durchsuchen</button></div>`;
+    } else if (S.filter !== 'alle' && draussen.length) {
       h += `<div class="leer"><p>${draussen.length} weitere Treffer in anderen Kontinenten.</p><button type="button" class="knopf zweit" data-f="alle">In allen Ländern suchen</button></div>`;
     } else if (!drin.length) {
       h += `<div class="leer"><svg aria-hidden="true"><use href="#i-suche"/></svg><b>Kein Gericht gefunden</b><p>Versuch es mit dem Land, z. B. „Peru“, oder mit einer Zutat wie „Kokos“.</p></div>`;
@@ -273,6 +298,14 @@
     if (warVersteckt) requestAnimationFrame(() => window.scrollTo(0, S.startScroll));
   }
 
+  function setzeWelt(an) {
+    S.welt = an; sp.schreiben('welt', an);
+    renderChips(); zeigeStartInhalt();
+    const w = $('#werkzeug');
+    const ziel = w.getBoundingClientRect().top + window.scrollY - $('#kopf').offsetHeight;
+    if (window.scrollY > ziel) window.scrollTo(0, ziel);
+  }
+
   function setzeFilter(f) {
     if (!S.kontName[f] && f !== 'alle') return;
     if (f !== S.filter || S.suche.trim()) {   // schon gewählt und keine Suche: nicht alles neu zeichnen, nur hinscrollen
@@ -286,37 +319,98 @@
     if (aktiv && aktiv.scrollIntoView) aktiv.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
 
-  // ---------- Merkliste ----------
-  const gemerkt = (id) => S.merk.includes(id);
+  // ---------- Favoriten (früher Merkliste) ----------
   function merkZahl() {
-    const z = $('#merk-zahl'); z.textContent = String(S.merk.length); z.hidden = !S.merk.length;
+    const z = $('#merk-zahl'); z.textContent = String(S.fav.length); z.hidden = !S.fav.length;
   }
-  function merkUmschalten(id) {
-    if (gemerkt(id)) { S.merk = S.merk.filter((x) => x !== id); meldung('Von der Merkliste genommen'); }
-    else { S.merk = [id, ...S.merk]; meldung('Auf der Merkliste – auch offline da, wenn einmal geöffnet'); }
-    sp.schreiben('merkliste', S.merk);
-    merkZahl(); merkKnopf();
+  let favSperre = {};
+  function favUmschalten(id) {
+    const t = performance.now(); if (t < (favSperre[id] || 0)) return; favSperre = { [id]: t + 350 };   // Doppeltipp zählt einmal
+    const an = !istFav(id);
+    S.fav = an ? [id, ...S.fav.filter((x) => x !== id)] : S.fav.filter((x) => x !== id);
+    favSchreiben();
+    meldung(an ? 'Bei den Favoriten – oben beim Herz' : 'Aus den Favoriten genommen');
+    if (an) { const g = S.byId[id]; if (g) ladeLand(g.land.i).catch(() => {}); }   // Rezept gleich holen: geht dann auch offline
+    merkZahl(); favKnoepfe();
+  }
+  function favKnoepfe() {
+    $$('[data-fav]').forEach((b) => { const an = String(istFav(b.dataset.fav)); if (b.getAttribute('aria-pressed') !== an) b.setAttribute('aria-pressed', an); });
+    merkKnopf();
   }
   function merkKnopf() {
     const a = S.aktuell; if (!a) return;
-    const an = gemerkt(a.id);
+    const an = istFav(a.id);
     const b = $('#aktion-merken');
     b.setAttribute('aria-pressed', String(an));
-    b.querySelector('span').textContent = an ? 'Gemerkt' : 'Merken';
+    b.querySelector('span').textContent = an ? 'Favorit' : 'Zu Favoriten';
   }
   function zeigeMerk() {
-    zeige('merk', 'Merkliste');
-    document.title = 'Merkliste – Weltküche';
+    zeige('merk', 'Meine Favoriten');
+    document.title = 'Meine Favoriten – Weltküche';
     const box = $('#merk');
-    const liste = S.merk.map((id) => S.byId[id]).filter(Boolean);
-    let h = `<div class="merk-kopf"><h1 tabindex="-1">Merkliste</h1><p>${liste.length ? `${liste.length} ${liste.length === 1 ? 'Gericht' : 'Gerichte'} – gespeichert nur auf diesem Gerät.` : 'Noch leer.'}</p></div>`;
+    const liste = S.fav.map((id) => S.byId[id]).filter(Boolean);
+    let h = `<div class="merk-kopf"><h1 tabindex="-1">Meine Favoriten</h1><p>${liste.length ? `${liste.length} ${liste.length === 1 ? 'Gericht' : 'Gerichte'} – nur auf diesem Gerät gespeichert. Einmal geladene Rezepte gehen auch offline.` : 'Noch leer.'}</p></div>`;
     if (liste.length) {
-      h += `<ul class="zeilen" style="margin-top:12px">${liste.map((g) => zeile(g, `<button type="button" class="zeile-weg" data-weg="${esc(g.id)}" aria-label="${esc(teile(g.n)[0])} von der Merkliste nehmen"><svg><use href="#i-x"/></svg></button>`)).join('')}</ul>`;
+      h += `<ul class="zeilen" style="margin-top:12px">${liste.map((g) => zeile(g, `<button type="button" class="zeile-weg herz-weg" data-weg="${esc(g.id)}" aria-label="${esc(teile(g.n)[0])} aus den Favoriten nehmen"><svg aria-hidden="true"><use href="#i-herz"/></svg></button>`)).join('')}</ul>`;
     } else {
-      h += `<div class="leer"><svg aria-hidden="true"><use href="#i-merken"/></svg><b>Was willst du kochen?</b><p>Tippe bei einem Gericht unten auf „Merken“ – dann findest du es hier wieder.</p><a class="knopf erst" href="#/">Gerichte entdecken</a></div>`;
+      h += `<div class="leer"><svg aria-hidden="true"><use href="#i-herz"/></svg><b>Noch keine Favoriten</b><p>Tippe bei einem Gericht auf das Herz – dann findest du es hier wieder.</p><a class="knopf erst" href="#/">Gerichte entdecken</a></div>`;
     }
     box.innerHTML = h;
     window.scrollTo(0, 0);
+  }
+
+  // ---------- Länderseite ----------
+  function quellenListe(q) {
+    const l = (q || []).filter((x) => sicher(x.url));
+    return l.length ? `<ul class="quellen">${l.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span><b>${esc(x.titel)}</b><small>${esc(host(x.url))}</small></span><svg aria-hidden="true"><use href="#i-link"/></svg></a></li>`).join('')}</ul>` : '';
+  }
+  function landSeite(l) {
+    const ref = l.ref, fremd = ref.land !== l;
+    const rest = l.g.filter((g) => g !== ref);
+    const welt = l.g.filter((g) => g.w).length;
+    return `<article class="land-seite" data-k="${l.k}">
+      <header class="l-held" data-k="${l.k}">
+        <p class="l-kontinent">${esc(S.kontName[l.k] || '')}</p>
+        <h1 tabindex="-1">${esc(l.l)}</h1>
+        <p class="l-zahl">${l.g.length} ${l.g.length === 1 ? 'Gericht' : 'Gerichte'}${welt ? ` · ${welt} weltberühmt` : ''}</p>
+      </header>
+      <section class="l-block" aria-labelledby="h-ref">
+        <h2 class="l-titel" id="h-ref">Das Gericht des Landes</h2>
+        ${gkarte(ref, fremd, true)}
+        ${fremd ? `<p class="l-verweis">Das Rezept steht ${esc(mitLand('bei', ref.land))} – dort ist es ebenso zu Hause. <a class="knopf zweit" href="#/l/${ref.land.i.toLowerCase()}">${esc(ref.land.l)} ansehen</a></p>` : ''}
+        <details class="warum" id="l-warum" hidden><summary><svg aria-hidden="true"><use href="#i-buch"/></svg>Warum dieses Gericht?</summary><div id="l-warum-text"></div></details>
+      </section>
+      ${rest.length ? `<section class="l-block" aria-labelledby="h-mehr"><h2 class="l-titel" id="h-mehr">Mehr ${esc(mitLand('aus', l))}</h2><div class="gk-raster">${rest.map((g) => gkarte(g)).join('')}</div></section>` : ''}
+    </article>`;
+  }
+  function landFuellen(iso, d) {
+    if (S.landIso !== iso || !d) return;
+    const box = $('#l-warum');
+    const info = d.land || {};
+    if (box && info.warum) {
+      $('#l-warum-text').innerHTML = `<p>${text(info.warum)}</p>${quellenListe(info.quelle)}`;
+      box.hidden = false;
+    }
+    // Kurztexte stehen auch in der Landesdatei – falls kurz.json noch unterwegs ist
+    $$('#land [data-kurz]').forEach((el) => { if (!el.textContent && d.g[el.dataset.kurz]) el.textContent = d.g[el.dataset.kurz].kurz; });
+  }
+  function zeigeLand(iso) {
+    const l = S.byIso[iso];
+    if (!l) { ersetzeHash('#/'); return; }
+    const gleich = S.landIso === iso && $('#land').firstElementChild;
+    zeige('land', l.l);
+    document.title = `${l.l} – Weltküche`;
+    if (gleich) {   // vom Gericht zurück: dieselbe Seite an derselben Stelle (Herzen ggf. auffrischen)
+      favKnoepfe();
+      requestAnimationFrame(() => window.scrollTo(0, S.zurueckNav ? S.landScroll : 0));
+      return;
+    }
+    S.landIso = iso;
+    $('#land').innerHTML = landSeite(l);
+    window.scrollTo(0, 0);
+    const h1 = $('#land h1'); if (h1) h1.focus({ preventScroll: true });
+    ladeLand(iso).then((d) => landFuellen(iso, d)).catch(() => {});
+    if (!S.kurzDa) ladeKurz().catch(() => {});
   }
 
   // ---------- Gericht ----------
@@ -324,22 +418,21 @@
     const [t, u] = teile(g.n);
     const zeigOriginal = falten(g.o) !== falten(t) && falten(g.o) !== falten(g.n);
     const land = g.land;
-    const tabs = land.g.length > 1 ? `<nav class="g-tabs" aria-label="Gerichte aus ${esc(land.l)}">${land.g.map((x) =>
-      `<a class="g-tab" href="#/g/${esc(x.id)}" ${x.id === g.id ? 'aria-current="page"' : ''}>${x.x ? '<svg class="stern" aria-hidden="true"><use href="#i-stern"/></svg>' : ''}<span>${esc(teile(x.n)[0])}</span></a>`).join('')}</nav>` : '';
+    // Reiter: zuerst die Länderseite, dann alle Gerichte des Landes (das Gericht des Landes vorn)
+    const tabs = `<nav class="g-tabs" aria-label="Gerichte ${esc(mitLand('aus', land))}"><a class="g-tab alle" href="#/l/${land.i.toLowerCase()}"><svg aria-hidden="true"><use href="#i-raster"/></svg><span>${esc(land.l)}</span></a>${land.g.length > 1 ? land.g.map((x) =>
+      `<a class="g-tab" href="#/g/${esc(x.id)}" ${x.id === g.id ? 'aria-current="page"' : ''}>${x.w ? '<svg class="stern" aria-hidden="true"><use href="#i-plakette"/></svg>' : ''}<span>${esc(teile(x.n)[0])}</span></a>`).join('') : ''}</nav>`;
     const stufe = ['', 'leicht', 'mittel', 'anspruchsvoll'][g.s] || 'mittel';
     return `<article class="gericht" data-k="${land.k}">
       <header class="g-held" data-k="${land.k}">
         <div class="g-oben"><div class="g-sym"><svg aria-hidden="true"><use href="#s-${esc(g.y)}"/></svg></div>
-          <p class="g-ueber"><span class="land">${esc(land.l)}</span>${g.x
-            ? `<span class="abzeichen welt"><svg aria-hidden="true"><use href="#i-stern"/></svg>${esc(g.x)}</span>`
-            : `<span class="abzeichen">${land.g.filter((x) => !x.x).length > 1 ? (g.nr === 0 ? 'Nationalgericht' : 'Auch typisch') : 'Nationalgericht'}</span>`}</p></div>
+          <p class="g-ueber"><span class="land">${esc(land.l)}</span><span class="abz-reihe"><span class="abzeichen">${g.r ? 'Das Gericht des Landes' : 'Auch typisch'}</span>${g.w ? plakette('abzeichen welt') : ''}</span></p></div>
         <h1 tabindex="-1">${esc(t)}</h1>
         ${u ? `<p class="g-unter">${esc(u)}</p>` : ''}
         ${zeigOriginal ? `<p class="g-original">${esc(g.o)}</p>` : ''}
         <p class="g-kurz">${esc(g.u)}</p>
         <ul class="g-meta">
-          <li><svg aria-hidden="true"><use href="#i-uhr"/></svg>${g.t >= 60 ? `${Math.floor(g.t / 60)} Std${g.t % 60 ? ` ${g.t % 60} Min` : ''}` : `${g.t} Min`}</li>
-          <li><span class="punkte" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= g.s ? 'an' : ''}"></i>`).join('')}</span>${stufe}</li>
+          <li><svg aria-hidden="true"><use href="#i-uhr"/></svg>${dauer(g.t)}</li>
+          <li>${punkteHtml(g.s)}${stufe}</li>
           <li id="meta-portionen"><svg aria-hidden="true"><use href="#i-personen"/></svg><span>…</span></li>
         </ul>
       </header>
@@ -361,7 +454,7 @@
       punkte.push(['i-stern', v.length > 1 ? 'Wer es berühmt machte' : 'Wer es berühmt machte', v.map((x) =>
         `<div class="zl-version"><b>${esc(x.wer)}</b><p>${text(x.was)}</p>${sicher(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Dort ansehen (${esc(host(x.url))})<svg aria-hidden="true"><use href="#i-link"/></svg></a>` : ''}</div>`).join('')]);
     }
-    punkte.push(['i-heute', 'Heute', `<p>${text(d.heute)}</p>`]);
+    punkte.push(['i-heute', 'Heute', `<p>${text(d.heute)}</p>${d.weltberuehmt && d.weltberuehmt_grund ? `<p class="welt-grund"><svg aria-hidden="true"><use href="#i-plakette"/></svg><span><b>Weltberühmt:</b> ${text(d.weltberuehmt_grund)}</span></p>` : ''}`]);
     return `<ol class="zeitleiste">${punkte.map(([i, t, h]) => `<li class="zl-punkt"><span class="zl-marke"><svg aria-hidden="true"><use href="#${i}"/></svg></span><div class="zl-titel">${t}</div>${h}</li>`).join('')}</ol>`;
   }
 
@@ -464,9 +557,9 @@
   async function fuelleGericht(id) {
     const g = S.byId[id];
     try {
-      const daten = await ladeKontinent(g.land.k);
+      const daten = await ladeLand(g.land.i);
       if (!S.aktuell || S.aktuell.id !== id) return;
-      const d = daten[id];
+      const d = daten.g[id];
       if (!d) throw new Error('Gericht fehlt in den Daten');
       S.aktuell.d = d;
       const p = sp.lesen('portionen.' + id, null);
@@ -532,7 +625,7 @@
   }
   function zufallZu() { $('#zufall').hidden = true; }
   function wuerfeln() {
-    const pool = S.gerichte.filter((g) => imFilter(g.land));
+    const pool = S.gerichte.filter(passt);
     if (!pool.length) return;
     let g;
     do { g = pool[Math.floor(Math.random() * pool.length)]; } while (pool.length > 1 && g === S.letzterZufall);
@@ -542,11 +635,12 @@
     const k = $('#zufall-karte');
     const [t, u] = teile(g.n);
     k.dataset.k = g.land.k;
-    k.innerHTML = `${symbol(g.y)}<span class="land-zeile">${esc(g.land.l)}</span><b id="zufall-titel">${esc(t)}</b>${u ? `<small>${esc(u)}</small>` : ''}<p>${esc(g.u)}</p>`;
+    k.innerHTML = `${symbol(g.y)}<span class="land-zeile">${esc(g.land.l)}</span><b id="zufall-titel">${esc(t)}</b>${u ? `<small>${esc(u)}</small>` : ''}${g.w ? plakette() : ''}<p data-kurz="${esc(g.id)}">${esc(g.u || '')}</p>${herz(g)}`;
+    if (!g.u) ladeKurz().catch(() => {});
     k.classList.remove('neu'); void k.offsetWidth; k.classList.add('neu');
-    $('#zufall-aus').textContent = S.filter === 'alle' ? `Aus ${S.gerichte.length} Gerichten der ganzen Welt` : `Aus ${S.kontName[S.filter]} (${pool.length} Gerichte)`;
+    $('#zufall-aus').textContent = (S.welt ? `Aus ${pool.length} weltberühmten Gerichten` : S.filter === 'alle' ? `Aus ${S.gerichte.length} Gerichten der ganzen Welt` : `Aus ${S.kontName[S.filter]} (${pool.length} Gerichte)`) + (S.welt && S.filter !== 'alle' ? ` – ${S.kontName[S.filter]}` : '');
     $('#zufall-ansehen').href = '#/g/' + g.id;
-    ladeKontinent(g.land.k).catch(() => {});
+    ladeLand(g.land.i).catch(() => {});
   }
 
   // ---------- Kochmodus ----------
@@ -773,11 +867,12 @@
   // ---------- Fuß ----------
   function fuss() {
     $('#fuss').innerHTML = `<details><summary>Über diese Sammlung</summary>
-      <p>Von jedem Land ein Nationalgericht, bei vielen ein zweites. Alle Texte und Rezepte sind für diese App selbst geschrieben. Rezepte bekannter Köche stehen nur als Link drin.</p>
+      <p>Von jedem Land das Gericht des Landes und dazu, was man dort sonst gern isst – bei großen Küchen bis zu zehn Gerichte. Warum gerade dieses Gericht für das Land steht, sagt die Länderseite unter „Warum dieses Gericht?“, mit Quellen. Alle Texte und Rezepte sind für diese App selbst geschrieben. Rezepte bekannter Köche stehen nur als Link drin.</p>
+      <p>„Weltberühmt“ heißt: unter diesem Namen auf mehreren Kontinenten bekannt und auch außerhalb von Lokalen der Landesküche zu haben. Das ist eine Einschätzung nach den genannten Quellen, keine Messung.</p>
       <p>Die Geschichte ist nach bestem Wissen erzählt. Legenden und Unsicheres stehen als solche im Text („angeblich“, „Legende“). Hat ein Land kein festes Nationalgericht, sagt der Text das und nennt ein typisches Gericht. Streiten sich mehrere Länder um ein Gericht, steht es bei einem Land, und der Streit steht unter „Ursprung“.</p>
       <p>Nicht jede Angabe ließ sich online gegenprüfen – im Zweifel gilt die verlinkte Quelle.</p>
       <p>Die Länder sind die Mitglieder der Vereinten Nationen, dazu Taiwan. Länder auf zwei Kontinenten (Türkei, Russland, Zypern, Georgien, Armenien, Aserbaidschan) findest du unter beiden.</p>
-      <p>Kochmodus: Den Bildschirm wach halten kann die App nur, wenn der Browser es erlaubt. Der Timer zählt weiter, auch wenn du kurz die App wechselst; klingeln kann er nur bei offener App. Merkliste, Haken und Portionen bleiben nur auf diesem Gerät.</p>
+      <p>Kochmodus: Den Bildschirm wach halten kann die App nur, wenn der Browser es erlaubt. Der Timer zählt weiter, auch wenn du kurz die App wechselst; klingeln kann er nur bei offener App. Favoriten, Haken und Portionen bleiben nur auf diesem Gerät.</p>
       </details><p class="fassung">Fassung ${FASSUNG} · Stand ${esc(S.index.stand || '')}</p>`;
   }
 
@@ -792,13 +887,28 @@
     });
     suche.addEventListener('keydown', (e) => { if (e.key === 'Enter') suche.blur(); });
     $('#suche-x').addEventListener('click', () => { suche.value = ''; S.suche = ''; $('#suche-x').hidden = true; zeigeStartInhalt(); suche.focus(); });
-    $('#chips').addEventListener('click', (e) => { const b = e.target.closest('[data-f]'); if (b) setzeFilter(b.dataset.f); });
-    $('#start-inhalt').addEventListener('click', (e) => { const b = e.target.closest('button[data-f]'); if (b) setzeFilter(b.dataset.f); });
+    $('#chips').addEventListener('click', (e) => {
+      if (e.target.closest('[data-welt]')) { setzeWelt(!S.welt); return; }
+      const b = e.target.closest('[data-f]'); if (b) setzeFilter(b.dataset.f);
+    });
+    $('#start-inhalt').addEventListener('click', (e) => {
+      if (e.target.closest('[data-welt-aus]')) { setzeWelt(false); return; }
+      const b = e.target.closest('button[data-f]'); if (b) setzeFilter(b.dataset.f);
+    });
+    if (!('requestIdleCallback' in window)) window.requestIdleCallback = (f) => setTimeout(f, 200);
+    $('#suche').addEventListener('focus', () => { ladeKurz().catch(() => {}); }, { once: true });
+    // Herz auf jeder Gerichtkarte (Länderseite, weltberühmt, Suche, Highlights, Zufall)
+    document.addEventListener('click', (e) => {
+      const b = e.target.closest && e.target.closest('[data-fav]'); if (!b) return;
+      e.preventDefault(); favUmschalten(b.dataset.fav);
+    });
     // Daten schon beim Antippen holen (spart die Zeit bis zum Loslassen)
     document.addEventListener('pointerdown', (e) => {
-      const a = e.target.closest && e.target.closest('a[href^="#/g/"]'); if (!a) return;
-      const g = S.byId[decodeURIComponent(a.getAttribute('href').slice(4))];
-      if (g) ladeKontinent(g.land.k).catch(() => {});
+      const a = e.target.closest && e.target.closest('a[href^="#/g/"], a[href^="#/l/"]'); if (!a) return;
+      const h = a.getAttribute('href');
+      if (h.startsWith('#/l/')) { if (S.byIso[h.slice(4).toUpperCase()]) ladeLand(h.slice(4).toUpperCase()).catch(() => {}); return; }
+      const g = S.byId[decodeURIComponent(h.slice(4))];
+      if (g) ladeLand(g.land.i).catch(() => {});
     }, { passive: true });
 
     $('#zufall-knopf').addEventListener('click', zufallOeffnen);
@@ -831,10 +941,10 @@
     $('#merk').addEventListener('click', (e) => {
       const b = e.target.closest('[data-weg]'); if (!b) return;
       const t = performance.now(); if (t < wegSperre) return; wegSperre = t + 400;
-      S.merk = S.merk.filter((x) => x !== b.dataset.weg); sp.schreiben('merkliste', S.merk); merkZahl(); zeigeMerk();
-      meldung('Von der Merkliste genommen');
+      S.fav = S.fav.filter((x) => x !== b.dataset.weg); favSchreiben(); merkZahl(); zeigeMerk();
+      meldung('Aus den Favoriten genommen');
     });
-    $('#aktion-merken').addEventListener('click', () => { if (S.aktuell) merkUmschalten(S.aktuell.id); });
+    $('#aktion-merken').addEventListener('click', () => { if (S.aktuell) favUmschalten(S.aktuell.id); });
     $('#aktion-kochen').addEventListener('click', () => {
       const a = S.aktuell; if (!a) return;
       if (!a.d) { meldung('Rezept lädt noch …'); return; }
@@ -920,6 +1030,7 @@
     fuss();
     timerHolen();
     route();
+    requestIdleCallback(() => ladeKurz().catch(() => {}), { timeout: 1500 });
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
       const anmelden = () => navigator.serviceWorker.register('sw.js').catch(() => {});
       if (document.readyState === 'complete') anmelden(); else window.addEventListener('load', anmelden);

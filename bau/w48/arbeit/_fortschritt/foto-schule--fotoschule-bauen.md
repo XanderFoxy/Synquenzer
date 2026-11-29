@@ -20,3 +20,6 @@ Start: 29.11. (kein früherer Stand gefunden)
   10-szenen.js (SVG-Helfer) + 20..80 je Kapitel (U['lektion-id']=function(platz,api)) + 99-ende.js (Export).
 - labor.js (Canvas, lazy aus uebungen.js) für Lektionen 4, 26, 38, 39, 40, 41, 42.
 - CSS: .szene touch-action pan-y als Standard, .szene.greif = none (nur Zieh/Mal-Übungen).
+- 05-kern2.js (kette, zeichenUebung, halteUebung, labor-Lader), 10-szenen.js (Z.*-Zeichenhelfer, hell(), mischF()), 20-grundlagen.js (L1–L5) geschrieben.
+- reglerUebung kann cfg.aktualisiere (Szene einmal zeichnen, danach nur Opacity umschalten).
+- Nächster Schritt: 30-bildaufbau.js (L6–L15), 40-licht.js, 50-kamera.js, 60-genres.js, 70-bearbeitung.js, 80-rest.js, 99-ende.js, labor.js

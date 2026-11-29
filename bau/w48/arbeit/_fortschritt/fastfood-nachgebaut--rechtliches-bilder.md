@@ -2,10 +2,10 @@
 Ziel: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/fastfood/daten/rahmen.json
 Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Motive, (3) Lebensmittelsicherheit
 ## Stand
-- [ ] 1 Markenrecht
-- [ ] 2 Bilder
-- [ ] 3 Lebensmittelsicherheit
-- [ ] rahmen.json schreiben
+- [x] 1 Markenrecht
+- [x] 2 Bilder
+- [x] 3 Lebensmittelsicherheit
+- [x] rahmen.json schreiben
 ## 06:35 Zwischenstand
 - Netz: commons.wikimedia.org, bfr.bund.de, gesetze-im-internet.de NICHT erreichbar (ENOTFOUND). en.wikipedia.org/w/api.php geht (UA noetig, 429 bei schnellen Anfragen -> 7 s Pause).
 - Skript: scratchpad/skripte_rahmen/commons_suche.py (Dateisuche ns6 ueber enwiki, extmetadata). Lauf im Hintergrund -> daten/_rahmen_roh/wp_suche.json + .log
@@ -31,3 +31,4 @@ Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Mot
 - 14:00 Teil 3 Quellen per WebSearch belegt (BfR 70C/2min, BfR Rohei, StMI Fettbrand, AGES/VZ 175C, BfR <180C, Eis: VZ Bayern via heidelberg24 + Herstelleranleitung). Naechst: teil3_sicherheit.py schreiben
 - 14:08 teil3_sicherheit.json fertig (6 Themen, 14 Quellen; Konflikt Pommes 180-185 C / Ofen 220 C notiert). Naechst: rahmen_bauen.py -> rahmen.json
 - 14:12 rahmen.json fertig (/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/fastfood/daten/rahmen.json, Skript skripte_rahmen/rahmen_bauen.py). Nur noch Bericht.
+- FERTIG 14:13, Bericht abgegeben
