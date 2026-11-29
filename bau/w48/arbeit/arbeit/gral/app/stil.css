@@ -332,6 +332,131 @@ td { color: var(--text-2); min-width: 90px; }
   border-radius: 14px; border: 1px solid var(--gold); background: #0d1730; color: var(--text); box-shadow: 0 12px 30px rgba(0, 0, 0, .5); font-size: .92rem;
 }
 
+/* ---------- 1.1: Essenz, Beste Wahl, Bestenliste ---------- */
+.klein { font-size: .8rem; color: var(--text-3); }
+.abschnitt-info { color: var(--text-2); font-size: .92rem; margin: -4px 0 6px; }
+.nr {
+  display: inline-grid; place-items: center; height: 26px; padding: 0 9px; border-radius: 999px;
+  background: #140f03; color: var(--gold-hell); font: 800 .76rem/1 var(--sans); letter-spacing: .04em; white-space: nowrap;
+}
+.baender { align-items: center; }
+.baender .nr { background: transparent; border: 1.5px solid var(--gold); height: 24px; }
+.band-unter { font-size: .78rem; color: var(--text-2); }
+
+/* Startkarte je Bereich */
+.essenz {
+  margin: 4px 0 18px; padding: 16px; border-radius: 20px; border: 2px solid var(--gold);
+  background: radial-gradient(130% 90% at 0% 0%, rgba(241, 210, 122, .16), rgba(14, 24, 48, .96) 55%), var(--karte);
+  box-shadow: 0 0 0 1px rgba(241, 210, 122, .12) inset, 0 18px 50px rgba(0, 0, 0, .45), 0 0 40px rgba(212, 175, 55, .1);
+}
+.essenz-band { margin-bottom: 12px; }
+.nr1-abzeichen {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 4px; border-radius: 999px;
+  background: linear-gradient(180deg, #f6e3a1, #d4af37 55%, #9c7a26); color: #140f03;
+  font: 700 .76rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase;
+}
+.nr1-abzeichen svg { width: 16px; height: 16px; }
+.essenz-koerper { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.essenz-kat { font: 700 .74rem/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+.essenz h2 { font-size: clamp(1.5rem, 5.4vw, 2.1rem); color: var(--gold-hell); overflow-wrap: anywhere; }
+.essenz .p-herst { margin-top: 4px; }
+.essenz-preis { font-weight: 700; color: var(--gold-hell); font-size: 1.15rem; margin: 8px 0 0; }
+.essenz-warum { font-size: 1rem; color: var(--text); margin: 8px 0 0; }
+.essenz-bild { margin: 0; }
+.essenz-bild img { max-height: 300px; background: radial-gradient(circle at 50% 40%, #1c2c54, #070b16 75%); }
+.essenz-bild figcaption { display: flex; flex-wrap: wrap; gap: 0 6px; align-items: center; font-size: .74rem; }
+.essenz-bild .zeigt { flex-basis: 100%; }
+.foto-link { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: .82rem; }
+.foto-link svg { width: 13px; height: 13px; }
+.essenz-ohne-bild {
+  display: grid; place-items: center; gap: 12px; padding: 22px 12px; border-radius: 14px; text-align: center;
+  border: 1px dashed var(--linie-stark); background: rgba(5, 7, 13, .35);
+}
+.sym-rahmen.gross { width: 84px; height: 84px; border-radius: 20px; }
+.sym-rahmen.gross svg { width: 46px; height: 46px; }
+.essenz-spar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; margin-top: 16px; }
+.spar-box { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; border: 1px solid; min-width: 0; }
+.spar-box h3 { display: flex; align-items: center; gap: 8px; font: 700 .78rem/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 4px; }
+.spar-box h3 svg { width: 18px; height: 18px; }
+.spar-box p { font-size: .92rem; color: var(--text); margin: 0 0 4px; }
+.spar-box p.klein { color: var(--text-3); font-size: .8rem; }
+.spar-box .knopf { align-self: flex-start; margin-top: auto; }
+.spar-box.quelle { border-color: rgba(195, 207, 223, .4); background: rgba(195, 207, 223, .06); }
+.spar-box.quelle h3 { color: var(--silber); }
+.spar-box.umweg { border-color: rgba(127, 209, 185, .45); background: rgba(127, 209, 185, .07); }
+.spar-box.umweg h3 { color: var(--jade); }
+.spar-preis { font-size: 1.25rem; font-weight: 700; }
+.spar-box .ersparnis { font-weight: 700; color: var(--jade); }
+.kat-titel { font-size: 1.25rem; color: var(--gold-hell); margin: 22px 0 10px; padding-top: 16px; border-top: 1px solid var(--linie); }
+
+/* Beste Wahl groß, die anderen klar unterscheidbar darunter */
+.plakette.nr1 {
+  grid-column: 1 / -1; gap: 8px; padding: 18px; border: 2px solid var(--gold);
+  background: linear-gradient(165deg, rgba(212, 175, 55, .2), rgba(8, 14, 30, .7) 60%);
+  box-shadow: 0 0 0 1px rgba(241, 210, 122, .14) inset, 0 12px 36px rgba(212, 175, 55, .12);
+}
+.plakette.nr1 .p-name { font-size: clamp(1.3rem, 4.6vw, 1.6rem); color: var(--gold-hell); }
+.plakette.nr1 .p-preis { font-size: 1.12rem; }
+.plakette.nr1 .band { font-size: .8rem; padding: 5px 12px 5px 7px; }
+.plakette.nr1 .band svg { width: 18px; height: 18px; }
+.plakette:not(.nr1) .p-name { font-size: 1.06rem; }
+.plakette.r-pl:not(.nr1), .plakette.r-gt:not(.nr1) { border-top: 3px solid var(--farbe); }
+.alt-liste { font-size: .92rem; }
+.alt-zus { color: var(--text-2); font-size: .85rem; }
+.alt-siehe { display: inline-flex; align-items: center; min-height: 44px; font-size: .86rem; }
+.streit { margin: 12px 0 0; padding: 10px 12px; font-size: .9rem; color: var(--text-2); border-left: 3px solid var(--gold-tief); background: rgba(212, 175, 55, .05); border-radius: 0 10px 10px 0; }
+.streit strong { color: var(--text); }
+
+/* Startseite: Bestenliste nach Gruppen */
+.gruppe { margin: 22px 0 0; }
+.gruppe-titel { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font: 700 .8rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.gruppe-titel::after { content: ""; flex: 1; height: 1px; background: var(--linie); }
+.ek-raster { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.kachel.ek { display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 14px 16px 16px; border-color: var(--linie-stark); }
+.ek-kopf { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; }
+.kachel.ek .sym-rahmen { width: 40px; height: 40px; border-radius: 10px; }
+.kachel.ek .sym-rahmen svg { width: 22px; height: 22px; }
+.ek-bereich .kachel-titel { font-size: .98rem; }
+.ek-abzeichen {
+  display: inline-flex; align-self: flex-start; align-items: center; gap: 7px; padding: 3px 11px 3px 3px; border-radius: 999px;
+  background: linear-gradient(180deg, #ecca6a, #b8902c); color: #140f03; font: 700 .7rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase;
+}
+.ek-abzeichen .nr { height: 20px; padding: 0 7px; font-size: .68rem; }
+.ek-produkt { font: 600 1.18rem/1.25 var(--serif); color: var(--gold-hell); overflow-wrap: anywhere; }
+.ek-warum { font-size: .88rem; color: var(--text-2); display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ek-fuss { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: auto; font-size: .82rem; }
+.ek-preis { color: var(--text); font-weight: 700; }
+.ek-spar { color: var(--jade); }
+
+/* Bücher-Essenz und Kostenlos lesen */
+.buch-essenz { margin-top: 14px; padding: 14px 16px 6px; border-radius: var(--radius); border: 1px solid var(--linie-stark); background: linear-gradient(160deg, rgba(212, 175, 55, .08), rgba(14, 24, 48, .92) 45%); }
+.abschnitt-kopf.klein { margin-bottom: 4px; }
+.abschnitt-kopf.klein h3 { font-size: 1.1rem; color: var(--gold-hell); }
+.abschnitt-kopf.klein a { display: inline-flex; align-items: center; min-height: 44px; }
+.rangliste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 0 20px; }
+.rangliste li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 0 10px; align-items: start; padding: 6px 0; margin: 0; border-bottom: 1px solid var(--linie); }
+.rang { display: grid; place-items: center; width: 30px; height: 30px; margin-top: 7px; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold-hell); font: 700 .85rem/1 var(--sans); }
+.rl-link { display: flex; flex-direction: column; justify-content: center; min-height: 44px; color: var(--text); text-decoration: none; }
+a.rl-link:hover .rl-titel { color: var(--gold-hell); }
+.rl-titel { font-weight: 600; }
+.rl-unter { font-size: .82rem; color: var(--text-3); }
+.rl-warum { font-size: .86rem; color: var(--text-2); }
+.rl-frei { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; gap: 5px; min-height: 44px; font-size: .85rem; color: var(--jade); text-decoration: none; }
+.rl-frei svg { width: 14px; height: 14px; }
+.frei-chip { display: inline-flex; align-items: center; gap: 6px; }
+.frei-chip svg { width: 16px; height: 16px; }
+.frei-chip[aria-pressed="true"] { background: linear-gradient(180deg, #a6e6d3, #5fb79d); color: #04140f; border-color: transparent; font-weight: 600; }
+.chip-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; font-size: .88rem; }
+.frei-liste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 10px; }
+.frei-liste li { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 12px 14px; border: 1px solid var(--linie); border-radius: 12px; background: linear-gradient(180deg, var(--karte), #0b1429); }
+.frei-titel { font: 600 1.02rem/1.3 var(--serif); color: var(--text); }
+.frei-unter { font-size: .84rem; color: var(--text-2); }
+.frei-hinweis { font-size: .84rem; color: var(--text-3); }
+@media (min-width: 700px) {
+  .essenz { padding: 22px; }
+  .essenz-koerper { grid-template-columns: minmax(0, 40%) minmax(0, 1fr); align-items: start; gap: 22px; }
+}
+
 @media (max-width: 520px) {
   .kopf .marke span { font-size: 1.02rem; }
   .nav-knopf { padding: 0 10px; font-size: .85rem; }

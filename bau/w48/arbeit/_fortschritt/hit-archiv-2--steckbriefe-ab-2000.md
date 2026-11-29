@@ -24,3 +24,4 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 - texte/t01-t03 geschrieben (21 Savage .. Kesha)
 - texte/t04, t05 geschrieben (bis Rihanna)
 - texte/t06, t07 geschrieben (bis Íñigo Quintero)
+- s4_baue.py + fix.json + hilfen80.py geschrieben; erster Lauf: 411, geprüft 392, mit_datum 45 (zu wenig -> prüfen)

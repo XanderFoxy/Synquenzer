@@ -13,3 +13,5 @@ Start: 2026-11-29
 - Nächster Schritt: app.js (Essenz-Karte, Bestenliste, Beste Wahl groß, Kostenlos lesen), stil.css, index.html/manifest Name, Test erweitern.
 - [x] app.js Teil 1 (arbeit/gral/_patch_app_1.py, Original vor Patch: arbeit/gral/_app_vor_patch.js): Name im Kopfkommentar, Index/Bereich-Prüfung (e, gruppen, buecher, frei), ROLLE gral='Beste Wahl' + ROLLE_UNTER, essenzHtml/essenzBildHtml, Plakette Nr. 1 (Klasse nr1), Alternativen siehe/fsk, Streitpunkt. node --check ok.
 - Nächster Schritt: _patch_app_2.py (Startseite Bestenliste+Gruppen+Bücher-Essenz, Bereichsseite Essenz zuerst + Chip Kostenlos lesen, Ansicht #/kostenlos-lesen, Router, Titel)
+- [x] app.js Teil 2 (_patch_app_2.py): Bestenliste nach Gruppen, Bücher-Essenz, #/kostenlos-lesen, Essenz oben im Bereich, Chip Kostenlos lesen. index.html/manifest/sw/css umbenannt (Nur das Beste). CSS-Baustein _css_essenz.css eingefügt; Tippflächen auf 44 px.
+- Nächster Schritt: bau_app.py laufen lassen, Test test.cjs erweitern (Essenz, Fotos, Suche Horror/Gratis/Buch, Tippflächen, kostenlos-lesen), testen.
