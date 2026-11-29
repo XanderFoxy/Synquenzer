@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Kandidaten je Gericht als kompakte Textliste (zum Bewerten). Aufruf: uebersicht.py [von] [bis] [max_kand]"""
-import html, json, os, re, sys
+import html, json, os, re, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kandidaten import *
 
@@ -78,16 +78,23 @@ def main():
     AB = json.load(open(os.path.join(W, 'artikel_bilder.json')))
     I = json.load(open(os.path.join(W, 'bildinfo.json')))
     ex = json.load(open(os.path.join(W, 'extra.json'))) if os.path.exists(os.path.join(W, 'extra.json')) else {}
+    U = json.load(open(os.path.join(W, 'unterschriften.json'))) if os.path.exists(os.path.join(W, 'unterschriften.json')) else {}
+    nur = set(os.environ.get('NUR', '').split()) if os.environ.get('NUR') else None
     a = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     b = int(sys.argv[2]) if len(sys.argv) > 2 else len(G)
     mx = int(sys.argv[3]) if len(sys.argv) > 3 else 6
     for i, g in enumerate(G[a:b], a):
+        if nur and g['gericht_id'] not in nur:
+            continue
         ks = kandidaten(g, art, AB, I, ex.get(g['gericht_id'], []))
         print(f'## {i} {g["gericht_id"]} | {g["gericht"]} | {g["original"]} | {g["kurz"][:110]}')
         for j, e in enumerate(ks[:mx]):
             ii = e['ii']
             print(f'  {j}{"*" if e["lead"] else ""} {e["name"][:70]} [{meta(ii,"LicenseShortName")}, {ii["width"]}x{ii["height"]}]'
                   f' D: {meta(ii,"ImageDescription")[:150]} | K: {kats(ii)}')
+            u = U.get(urllib.parse.unquote(e['name']).replace('_', ' '))
+            if u:
+                print('      U: ' + ' || '.join(x[:110] for x in u[:2]))
         if len(ks) > mx:
             print(f'  (+{len(ks)-mx} weitere)')
 

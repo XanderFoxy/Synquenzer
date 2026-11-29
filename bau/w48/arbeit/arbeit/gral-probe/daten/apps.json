@@ -1,0 +1,1925 @@
+{
+ "bereich": "Apps und Software für den Alltag",
+ "stand": "Nov 2026",
+ "hinweise": [
+  "Alle Preise ca., Stand Nov 2026; Dollar-Preise grob in Euro umgerechnet (1 $ ≈ 0,86 €), Abos als Jahrespreis. App-Store-Preise schwanken je nach Land.",
+  "Bei Krypto-Themen geht es nur um Werkzeuge (Aufbewahrung, Übersicht, Steuer-Export) – keine Anlage- oder Steuerberatung.",
+  "Für reine Apps gibt es keinen sinnvollen Amazon-Link (Amazon hat seinen Android-App-Store im August 2025 eingestellt, aus_wissen); dort stehen Hersteller- und offizielle App-Store-Links. Amazon-Suchlinks (ohne Affiliate) nur bei Geräten und Software-Lizenzen.",
+  "Recherche über Websuche (Testlabore, Fachpresse, Hersteller, Reddit-Auswertungen); direkte Seitenabrufe waren in dieser Umgebung gesperrt, deshalb ist Unbelegtes mit (aus_wissen) markiert.",
+  "Bilder bewusst weggelassen: Wikimedia-Lizenzen konnten ohne Seitenabruf nicht geprüft werden."
+ ],
+ "kategorien": [
+  {
+   "id": "notizen",
+   "name": "Notizen & zweites Gehirn",
+   "warum_wichtig": "Hier landet alles, was man nicht vergessen will – wer früh ein offenes System wählt, muss nie wieder mühsam umziehen.",
+   "gral": {
+    "produkt": "Obsidian",
+    "hersteller": "Dynalist Inc. (Obsidian)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Programm gratis, seit 20.02.2025 auch für die Arbeit ohne Lizenzpflicht; optional Obsidian Sync ca. 4 $/Monat bei Jahreszahlung (rund 42 €/Jahr), Publish ca. 8 $/Monat.",
+    "warum": "Jede Notiz ist eine normale Markdown-Textdatei in einem Ordner auf dem eigenen Gerät – lesbar mit jedem Editor, auch wenn es die Firma irgendwann nicht mehr gibt. Notizen verlinkt man mit [[Doppelklammern]], sieht die Zusammenhänge als Graph und erweitert das Programm mit Tausenden Community-Plugins. Läuft offline, startet schnell, gibt es für Windows, Mac, Linux, iPhone und Android. Testberichte 2026 nennen es durchweg die stärkste Wahl für reine Notizen und persönliche Wissensdatenbanken.",
+    "einzigartig": {
+     "was_nur_er_kann": "Eine voll verknüpfte Wissensdatenbank mit riesigem Plugin-Ökosystem, die trotzdem nur aus gewöhnlichen Markdown-Dateien in einem eigenen Ordner besteht – keine Datenbank, kein Zwang zur Cloud.",
+     "gegenueber": "Notion, Evernote und OneNote speichern in eigenen Formaten auf eigenen Servern; Joplin und Logseq nutzen zwar Markdown, haben aber ein deutlich kleineres Erweiterungs-Angebot (aus_wissen).",
+     "beleg": "Obsidian-Preisseite und Blog „Obsidian is now free for work“ (Feb 2025); Vergleichstests 2026 (tech-insider, dev.to) heben Local-first-Speicherung und Anpassbarkeit hervor."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://obsidian.md"
+     },
+     {
+      "shop": "Preise",
+      "url": "https://obsidian.md/pricing"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Joplin",
+    "hersteller": "Joplin (Open Source, Laurent Cozic)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: komplett gratis; optional bezahltes Joplin Cloud (aus_wissen).",
+    "warum": "Open Source, für alle Plattformen, mit Web-Clipper. Der Clou: Synchronisierung über einen Speicher, den man ohnehin hat (Nextcloud, Dropbox, OneDrive, WebDAV) – Ende-zu-Ende-verschlüsselt und ohne Aufpreis. Damit bekommt man das, wofür andere ein Sync-Abo verlangen, für 0 €.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://joplinapp.org"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Anytype",
+    "hersteller": "Any Association (Anytype)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: lokale Nutzung gratis inkl. Gerät-zu-Gerät-Sync; bezahlte Stufen für mehr Online-Backup-Speicher, Preise je nach Quelle unterschiedlich – auf anytype.io prüfen.",
+    "warum": "Bietet die Datenbanken, Tabellen, Kanban-Boards und verknüpften „Objekte“, für die man Notion liebt – aber alles liegt zuerst verschlüsselt auf dem eigenen Gerät. Synchronisiert wird Ende-zu-Ende-verschlüsselt über Backup-Knoten in der EU, im lokalen WLAN direkt von Gerät zu Gerät oder über einen eigenen Server. Für 0 € also Notion-Komfort mit Obsidian-Datenhoheit.",
+    "einzigartig": {
+     "was_nur_er_kann": "Notion-artige Datenbanken mit Beziehungen und Ansichten, komplett lokal gespeichert und Ende-zu-Ende-verschlüsselt, mit Peer-to-Peer-Sync im eigenen Netz auch ohne Internet.",
+     "gegenueber": "Notion: Daten unverschlüsselt auf Notion-Servern; Obsidian: Tabellenansichten (Bases) und Plugins, aber kein Objekt-/Beziehungsmodell; Joplin: gar keine Datenbanken (aus_wissen).",
+     "beleg": "Reviews 2026 (makerstack, aisotools, fabric.so): Local-first, verschlüsselte lokale Datenbank, P2P- und EU-Backup-Sync; kein Web-Client."
+    },
+    "worauf_die_leute_schwoeren": "In PKM-Foren gilt Anytype sinngemäß als „das Notion für Leute, die ihre Daten nicht hergeben wollen“; gelobt werden Offline-Fähigkeit und Verschlüsselung, kritisiert die Lernkurve und der fehlende Web-Zugang (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://anytype.io"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Notion",
+     "wofuer": "Team-Wikis, Projektdatenbanken, Zusammenarbeit online",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Apple Notizen",
+     "wofuer": "schnelles Festhalten auf iPhone/Mac, gratis vorinstalliert",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Google Keep",
+     "wofuer": "Zettel, Einkaufslisten, Erinnerungen auf Android",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Logseq",
+     "wofuer": "Gliederungs-/Tagebuch-Notizen, Open Source",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Microsoft OneNote",
+     "wofuer": "handschriftliche Notizen mit Stift, Schule/Uni",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Offenes Format bzw. vollständiger Export (Markdown), damit man nie festsitzt",
+    "Funktioniert offline und auf allen eigenen Geräten",
+    "Verschlüsselung beim Sync, wenn private Inhalte drin sind",
+    "Schnelle Suche und Verknüpfungen zwischen Notizen",
+    "Kosten für Sync über Jahre gerechnet"
+   ],
+   "vermeiden": [
+    "Evernote: Gratisversion stark beschnitten (1 Notizbuch, 50 Notizen) und mehrere Preiserhöhungen seit der Übernahme 2023 (aus_wissen)",
+    "Sensible Tagebücher oder Gesundheitsdaten in Cloud-Notizen ohne Ende-zu-Ende-Verschlüsselung",
+    "Apps ohne vernünftigen Export – der Umzug nach Jahren wird sonst zur Qual"
+   ],
+   "quellen": [
+    {
+     "titel": "Obsidian – Preise",
+     "url": "https://obsidian.md/pricing",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Obsidian ist jetzt kostenlos für die Arbeit",
+     "url": "https://obsidian.md/blog/free-for-work/",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Best Note-Taking Apps 2026: Tested and Ranked",
+     "url": "https://tech-insider.org/ca/best-note-taking-apps/",
+     "art": "test"
+    },
+    {
+     "titel": "Obsidian Review 2026 nach 3 Jahren",
+     "url": "https://dev.to/onsen/obsidian-review-2026-honest-opinion-after-3-years-1pif",
+     "art": "presse"
+    },
+    {
+     "titel": "Joplin vs. Obsidian 2026",
+     "url": "https://clickup.com/blog/joplin-vs-obsidian/",
+     "art": "presse"
+    },
+    {
+     "titel": "Anytype Review 2026",
+     "url": "https://makerstack.co/reviews/anytype-review/",
+     "art": "test"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06 (Sync-Preise von Obsidian und Anytype)"
+  },
+  {
+   "id": "aufgaben",
+   "name": "Aufgaben & To-do",
+   "warum_wichtig": "Ein Kopf, der sich nichts merken muss, ist frei – aber nur, wenn man der Liste wirklich vertraut und sie überall dabei hat.",
+   "gral": {
+    "produkt": "Todoist (Pro)",
+    "hersteller": "Doist",
+    "preis_ca_eur": 55,
+    "preis_hinweis": "ca., Stand Nov 2026: Pro seit 10.12.2025 60 $/Jahr bzw. 7 $/Monat; brauchbare Gratisversion vorhanden.",
+    "warum": "Die beste Schnelleingabe: Man tippt „Müll rausbringen jeden 2. Dienstag 19 Uhr #Haushalt“ und Todoist erkennt Datum, Wiederholung und Projekt. Läuft auf allen Plattformen inklusive Web, Uhr und Browser-Erweiterung, hat starke Filter und eine offene Schnittstelle. Neu ist „Ramble“: frei ins Handy sprechen, die App macht daraus einzelne Aufgaben – laut Testbericht in 38 Sprachen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ramble: Man redet einfach drauflos („morgen Zahnarzt anrufen, Freitag Geschenk für Mama, nächste Woche Reifen wechseln“), und Todoist zerlegt das in mehrere getrennte Aufgaben mit Datum und Projekt.",
+     "gegenueber": "TickTick, Microsoft To Do und Things 3 nehmen per Diktat nur eine Aufgabe pro Eingabe auf; eine KI-Zerlegung in mehrere Aufgaben gibt es dort nicht in dieser Form (aus_wissen).",
+     "beleg": "Todoist-Hilfe zur Preisänderung 2025; morgen.so-Preisübersicht 2026 zu Ramble (38 Sprachen, auf Google Gemini aufgebaut)."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.todoist.com"
+     },
+     {
+      "shop": "Preise",
+      "url": "https://www.todoist.com/pricing"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Microsoft To Do",
+    "hersteller": "Microsoft",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: komplett gratis mit Microsoft-Konto (aus_wissen).",
+    "warum": "Ohne Werbung, ohne Abo, auf Windows, Mac, iPhone, Android und im Web. „Mein Tag“ baut jeden Morgen eine frische Tagesliste, Listen lassen sich mit Familie teilen, und die Aufgaben tauchen auch in Outlook auf. Für die meisten privaten Listen reicht das völlig (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://to-do.office.com"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "TickTick (Premium)",
+    "hersteller": "Appest (TickTick)",
+    "preis_ca_eur": 32,
+    "preis_hinweis": "ca., Stand Nov 2026: Premium ca. 35,99 $/Jahr; Gratisversion vorhanden.",
+    "warum": "Kostet weniger als Todoist Pro, packt aber Kalenderansicht, Pomodoro-Timer mit Zeiterfassung, Gewohnheits-Tracker und Eisenhower-Matrix in eine einzige App. Wer sonst drei Apps (Aufgaben, Fokus-Timer, Habit-Tracker) bräuchte, spart sich zwei Abos.",
+    "einzigartig": {
+     "was_nur_er_kann": "Aufgabenliste, Kalender, Pomodoro-Fokus-Timer und Gewohnheits-Tracker in einer App mit gemeinsamer Statistik.",
+     "gegenueber": "Todoist hat weder Pomodoro-Timer noch Gewohnheits-Tracker; Things 3 und Microsoft To Do ebenfalls nicht.",
+     "beleg": "Testbericht 2026 (dev.to/onsen): TickTick hat eingebaute Zeiterfassung und Pomodoro, die Todoist fehlen; toolfinder: r/productivity tendiert zu TickTick für mehr Funktionen ohne Aufpreis."
+    },
+    "worauf_die_leute_schwoeren": "In r/productivity sinngemäß: „Todoist ist eleganter, aber TickTick kann mehr für weniger Geld“ – vor allem der Kalender und der Pomodoro-Timer werden gelobt.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://ticktick.com"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Things 3",
+     "wofuer": "schönste To-do-App, nur Apple, Einmalkauf (Mac ca. 50 €, iPhone ca. 10 €)",
+     "preis_ca_eur": 60
+    },
+    {
+     "produkt": "Apple Erinnerungen",
+     "wofuer": "gratis, mit Siri und geteilten Einkaufslisten",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Google Tasks",
+     "wofuer": "gratis, eingebaut in Gmail und Google Kalender",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Sunsama / Akiflow",
+     "wofuer": "Tagesplanung mit Zeitblöcken für Vielbeschäftigte (teuer)",
+     "preis_ca_eur": 200
+    }
+   ],
+   "worauf_achten": [
+    "Läuft auf allen Geräten, die man nutzt (auch Web/PC)",
+    "Schnelle Eingabe mit Datums-Erkennung",
+    "Wiederkehrende Aufgaben und Erinnerungen, die zuverlässig klingeln",
+    "Geteilte Listen für Familie oder WG",
+    "Export, falls man später wechselt"
+   ],
+   "vermeiden": [
+    "Große Projektmanagement-Tools (ClickUp, Asana) für private Listen – man pflegt dann mehr das System als die Aufgaben",
+    "Kleine Ein-Personen-Apps ohne Export: Wird die App eingestellt, sind die Listen weg",
+    "Mehrere Aufgaben-Apps parallel – Vertrauen entsteht nur mit einer einzigen Liste"
+   ],
+   "quellen": [
+    {
+     "titel": "Todoist Pro pricing update 2025",
+     "url": "https://www.todoist.com/help/articles/todoist-pro-pricing-update-in-2025-bxBvHZuJZ",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Todoist Pricing 2026 (morgen.so)",
+     "url": "https://morgen.so/blog-posts/todoist-pricing",
+     "art": "presse"
+    },
+    {
+     "titel": "Todoist vs. TickTick 2026 (Asian Efficiency)",
+     "url": "https://www.asianefficiency.com/task-management/todoist-vs-ticktick/",
+     "art": "test"
+    },
+    {
+     "titel": "Todoist Review 2026 nach täglicher Nutzung",
+     "url": "https://dev.to/onsen/todoist-review-2026-honest-opinion-after-daily-use-moe",
+     "art": "presse"
+    },
+    {
+     "titel": "Best Todoist Alternatives 2026 (Reddit-Tendenz)",
+     "url": "https://toolfinder.com/alternatives/todoist",
+     "art": "reddit"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-03 (Preise, KI-Funktionen)"
+  },
+  {
+   "id": "passwort-manager",
+   "name": "Passwort-Manager",
+   "warum_wichtig": "Das wichtigste Sicherheitswerkzeug überhaupt: ein langes, einzigartiges Passwort pro Konto – ohne dass man sich ein einziges davon merken muss.",
+   "gral": {
+    "produkt": "1Password (Einzelperson)",
+    "hersteller": "AgileBits Inc.",
+    "preis_ca_eur": 42,
+    "preis_hinweis": "ca., Stand Nov 2026: seit 27.03.2026 47,88 $/Jahr (vorher 35,88 $), Familie 71,88 $/Jahr für 5 Personen; in der EU wird das Abo gekündigt, wenn man der Preiserhöhung nicht zustimmt.",
+    "warum": "Gilt in fast allen Vergleichen als das ausgereifteste Paket: sehr gute Apps auf allen Systemen, zuverlässiges Ausfüllen, Passkeys, und „Watchtower“ warnt vor geleakten, schwachen oder doppelten Passwörtern. Zusätzlich zum Master-Passwort schützt ein geheimer 34-stelliger Schlüssel den Tresor – ein gestohlener Datensatz ist damit praktisch nicht knackbar (aus_wissen). Kein Gratis-Tarif.",
+    "einzigartig": {
+     "was_nur_er_kann": "Reisemodus: Vor einer Grenzkontrolle schaltet man ihn ein, und alle Tresore, die nicht als „reisesicher“ markiert sind, werden vom Gerät entfernt – als hätte es sie nie gegeben; danach mit einem Klick zurück.",
+     "gegenueber": "Bitwarden, Proton Pass, KeePassXC und Apple Passwörter haben keine vergleichbare Funktion (aus_wissen).",
+     "beleg": "1Password-Funktionsbeschreibung Travel Mode (aus_wissen); Vergleich tech-insider 2026: 1Password gewinnt bei Feinschliff und Ökosystem."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://1password.com"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Bitwarden (Gratis bzw. Premium)",
+    "hersteller": "Bitwarden Inc.",
+    "preis_ca_eur": 17,
+    "preis_hinweis": "ca., Stand Nov 2026: Gratisversion unbegrenzt; Premium seit Jan 2026 19,80 $/Jahr (vorher 10 $) inkl. 5 GB Speicher, Familie 47,88 $/Jahr.",
+    "warum": "Schon die Gratisversion erlaubt unbegrenzt viele Passwörter auf unbegrenzt vielen Geräten – das bietet kaum jemand. Open Source, regelmäßig extern geprüft, Passkeys, und wer will, kann den Server sogar selbst betreiben. Stiftung Warentest nennt Bitwarden unter den sicheren quelloffenen Passwort-Managern.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://bitwarden.com"
+     },
+     {
+      "shop": "Preise",
+      "url": "https://bitwarden.com/pricing/"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Proton Pass (Plus)",
+    "hersteller": "Proton AG (Schweiz)",
+    "preis_ca_eur": 24,
+    "preis_hinweis": "ca., Stand Nov 2026: Plus nach Preissenkung 1,99 $/Monat bei Jahreszahlung (23,88 $/Jahr); Gratisversion mit 10 E-Mail-Aliasen.",
+    "warum": "Etwa die Hälfte von 1Password, aber mit eingebautem 2FA-Code-Generator und unbegrenzt vielen Wegwerf-E-Mail-Adressen: Bei jeder neuen Anmeldung erzeugt man eine eigene Adresse, die an das echte Postfach weiterleitet. Gibt es ein Datenleck oder Spam, schaltet man genau diese eine Adresse ab. Open Source, extern geprüft, Schweizer Firma.",
+    "einzigartig": {
+     "was_nur_er_kann": "Wegwerf-E-Mail-Aliase direkt im Anmeldeformular jeder Webseite anlegen – unbegrenzt und ohne zusätzlichen Dienst oder Konto.",
+     "gegenueber": "Bitwarden und 1Password können Aliase nur über einen externen Dienst (SimpleLogin, addy.io, Fastmail) erzeugen; KeePassXC gar nicht.",
+     "beleg": "Proton-Ankündigung der Preissenkung (Neowin, BGR); allaboutcookies-Vergleich Proton Pass vs. Bitwarden 2026; Free: 10 Aliase, Plus: unbegrenzt."
+    },
+    "worauf_die_leute_schwoeren": "Auf Reddit sinngemäß: „Bitwarden ist der vernünftige Standard – Proton Pass, wenn man ohnehin Proton nutzt oder die Aliase will“; 1Password gilt als die bequemste, aber teuerste Wahl (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://proton.me/pass"
+     },
+     {
+      "shop": "Preise",
+      "url": "https://proton.me/pass/pricing"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "KeePassXC",
+     "wofuer": "komplett offline, Tresor als eigene Datei, gratis und Open Source",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Apple Passwörter",
+     "wofuer": "gratis, wer nur Apple-Geräte nutzt",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Google Passwortmanager",
+     "wofuer": "gratis in Chrome und Android",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Bitwarden Familie",
+     "wofuer": "bis zu 6 Personen für ca. 41 €/Jahr",
+     "preis_ca_eur": 41
+    }
+   ],
+   "worauf_achten": [
+    "Zero-Knowledge-Verschlüsselung: Der Anbieter kann den Tresor nicht lesen",
+    "Externe Sicherheitsprüfungen bzw. offener Quellcode",
+    "Passkey-Unterstützung und gutes automatisches Ausfüllen auf dem Handy",
+    "Notfallzugang für Angehörige und vollständiger Export",
+    "Verlängerungspreis, nicht nur der Lockpreis im ersten Jahr"
+   ],
+   "vermeiden": [
+    "LastPass: Einbruch 2022, bei dem verschlüsselte Kundentresore gestohlen wurden; später wurden Krypto-Diebstähle damit in Verbindung gebracht (aus_wissen)",
+    "Passwörter nur im Browser ohne Gerätesperre speichern",
+    "Das Master-Passwort irgendwo digital notieren – auf Papier an einem sicheren Ort ist besser"
+   ],
+   "quellen": [
+    {
+     "titel": "Bitwarden erhöht Preise für Premium und Families (Jan 2026)",
+     "url": "https://alternativeto.net/news/2026/1/bitwarden-enhances-premium-and-families-plans-with-more-security-features-and-raises-prices",
+     "art": "presse"
+    },
+    {
+     "titel": "1Password Getting More Expensive Starting in March",
+     "url": "https://www.macrumors.com/2026/02/24/1password-march-price-increase/",
+     "art": "presse"
+    },
+    {
+     "titel": "Proton Pass Plus Is Getting Cheaper",
+     "url": "https://bgr.com/tech/proton-pass-plus-is-getting-cheaper/",
+     "art": "presse"
+    },
+    {
+     "titel": "Stiftung Warentest: Diese Passwortmanager sind sicher",
+     "url": "https://www.test.de/Schutz-im-Netz-Diese-Passwortmanager-sind-sicher-6279000-0/",
+     "art": "test"
+    },
+    {
+     "titel": "Proton Pass vs Bitwarden vs 1Password 2026",
+     "url": "https://tech-insider.org/proton-pass-vs-bitwarden-vs-1password-2026/",
+     "art": "test"
+    },
+    {
+     "titel": "Password managers by Reddit (Cybernews)",
+     "url": "https://cybernews.com/best-password-managers/password-managers-by-reddit/",
+     "art": "reddit"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-03 (Preisrunden 2026 bei allen drei Anbietern)"
+  },
+  {
+   "id": "vpn",
+   "name": "VPN",
+   "warum_wichtig": "Schützt im fremden WLAN und verbirgt den Surfverlauf vor Provider und Webseiten – aber nur, wenn der VPN-Anbieter selbst vertrauenswürdig ist.",
+   "gral": {
+    "produkt": "Mullvad VPN",
+    "hersteller": "Mullvad VPN AB (Schweden)",
+    "preis_ca_eur": 60,
+    "preis_hinweis": "ca., Stand Nov 2026: fest 5 €/Monat (60 €/Jahr) inkl. MwSt., keine Rabatt-Tricks, keine automatische Verlängerung; 5 Geräte.",
+    "warum": "rtings.com nennt Mullvad das beste VPN, das sie getestet haben. Man bekommt keine E-Mail-Anmeldung, sondern nur eine zufällige Kontonummer; bezahlen kann man sogar mit Bargeld im Briefumschlag. Seit Januar 2026 nur noch WireGuard mit eigener Rust-Umsetzung (GotaTun). Schwächen: Streaming-Dienste lassen sich kaum entsperren, und eine verlorene Kontonummer kann niemand wiederherstellen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein Konto ganz ohne persönliche Daten: keine E-Mail, kein Name – nur eine zufällige Nummer, bezahlbar mit Bargeld per Post, zum seit Jahren gleichen Festpreis.",
+     "gegenueber": "NordVPN, Surfshark, ExpressVPN und Proton VPN verlangen eine E-Mail-Adresse; nur wenige kleine Anbieter wie IVPN arbeiten ähnlich (aus_wissen).",
+     "beleg": "rtings.com „Best VPN“ (Update April 2026); Preis- und Kontomodell laut Preisprüfung 22.10.2026 (costbench) und mullvad.net/pricing; Gizmodo-Test 2026 zum WireGuard-Umstieg."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://mullvad.net"
+     },
+     {
+      "shop": "Preise",
+      "url": "https://mullvad.net/pricing"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Proton VPN Free",
+    "hersteller": "Proton AG (Schweiz)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: dauerhaft gratis; bezahlte Plus-Stufe mit Streaming und Secure Core.",
+    "warum": "Eines der ganz wenigen seriösen Gratis-VPNs ohne Datenlimit und ohne Werbung, von einer Firma, die mit Abos Geld verdient statt mit Nutzerdaten. rtings empfiehlt es ausdrücklich, wenn man kein Datenlimit will. Einschränkungen: 1 Gerät, Server werden zugeteilt, je nach Quelle 5–10 Länder.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://protonvpn.com/free-vpn"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Windscribe (Pro oder Build-a-Plan)",
+    "hersteller": "Windscribe Limited (Kanada)",
+    "preis_ca_eur": 60,
+    "preis_hinweis": "ca., Stand Nov 2026: Pro ca. 69 $/Jahr; Build-a-Plan 1 $ pro Standort und Monat, mind. ca. 3 $; Gratis 10 GB/Monat (mit E-Mail-Bestätigung, ohne nur 2 GB).",
+    "warum": "Für ungefähr den Mullvad-Preis darf man unbegrenzt viele Geräte gleichzeitig verbinden (Mullvad: 5) und bekommt mit „R.O.B.E.R.T.“ einen einstellbaren Werbe- und Tracker-Blocker. Die Gratisversion mit 10 GB im Monat ist laut rtings die beste kostenlose VPN-Lösung. Wer nur ein, zwei Länder braucht, stellt sich sein Abo für ein paar Dollar selbst zusammen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Build-a-Plan: Das VPN-Abo aus einzelnen Ländern selbst zusammenbauen (z. B. nur Deutschland und USA) und mitten im Monat ohne Aufpreis ändern.",
+     "gegenueber": "Mullvad, Proton VPN, NordVPN und Surfshark verkaufen nur Komplettpakete.",
+     "beleg": "Windscribe-Hilfe „What is the difference between Build-a-Plan and Pro“; rtings: Windscribe Free als beste Gratis-VPN; security.org 07/2026: 10 GB und unbegrenzte Geräte."
+    },
+    "worauf_die_leute_schwoeren": "Sinngemäß in VPN-Foren: „Mullvad für maximale Anonymität, Windscribe, wenn die ganze Familie mit vielen Geräten dran soll – und Windscribe Free statt dubioser Gratis-VPNs“ (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://windscribe.com"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Proton VPN Plus",
+     "wofuer": "Streaming, Secure Core (Umweg über sichere Länder), 10 Geräte",
+     "preis_ca_eur": 60
+    },
+    {
+     "produkt": "IVPN",
+     "wofuer": "Datenschutz-Anbieter ähnlich Mullvad, auch ohne E-Mail",
+     "preis_ca_eur": 70
+    },
+    {
+     "produkt": "NordVPN",
+     "wofuer": "Mainstream, gutes Streaming – auf Verlängerungspreise achten",
+     "preis_ca_eur": 60
+    },
+    {
+     "produkt": "Tailscale",
+     "wofuer": "unterwegs sicher ins eigene Heimnetz, privat gratis",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Unabhängig geprüfte No-Log-Politik (Audits)",
+    "Verlängerungspreis statt Lockangebot für 2–3 Jahre",
+    "WireGuard-Protokoll und Kill-Switch",
+    "Wie viele Geräte gleichzeitig erlaubt sind",
+    "Streaming nur, wenn man es wirklich braucht"
+   ],
+   "vermeiden": [
+    "Gratis-VPNs unbekannter Herkunft – sie verdienen oft mit Nutzerdaten; 2026 wurden Daten von rund 21 Mio. Nutzern dreier Android-VPNs zum Verkauf angeboten (Cybernews)",
+    "Mehrjahres-Lockangebote, die danach deutlich teurer verlängern",
+    "Ein VPN als Virenschutz oder Anonymitäts-Garantie missverstehen – es verschiebt nur, wem man vertraut"
+   ],
+   "quellen": [
+    {
+     "titel": "rtings.com – The Best VPN Services",
+     "url": "https://rtings.com/vpn/reviews/best/vpn",
+     "art": "test"
+    },
+    {
+     "titel": "rtings.com – Mullvad VPN Review",
+     "url": "https://rtings.com/vpn/reviews/mullvad/mullvad",
+     "art": "test"
+    },
+    {
+     "titel": "Mullvad – Preise",
+     "url": "https://mullvad.net/pricing",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Gizmodo – Mullvad VPN Test 2026",
+     "url": "https://gizmodo.com/best-vpn/mullvad-vpn",
+     "art": "test"
+    },
+    {
+     "titel": "rtings.com – Proton VPN Free Review",
+     "url": "https://www.rtings.com/vpn/reviews/proton/vpn-free",
+     "art": "test"
+    },
+    {
+     "titel": "Windscribe – Build-a-Plan vs. Pro",
+     "url": "https://windscribe.com/knowledge-base/articles/what-is-the-difference-between-the-build-a-plan-and-regular-pro-plan",
+     "art": "hersteller"
+    },
+    {
+     "titel": "security.org – Windscribe Review 2026",
+     "url": "https://www.security.org/vpn/windscribe",
+     "art": "test"
+    }
+   ],
+   "sicherheit": "belegt",
+   "neu_pruefen": "2027-04 (nächstes rtings-Update, Preise)"
+  },
+  {
+   "id": "zwei-faktor-app",
+   "name": "Zwei-Faktor-App (Authenticator)",
+   "warum_wichtig": "Selbst wenn ein Passwort geklaut wird, kommt ohne den Code vom Handy niemand ins Konto – vorausgesetzt, die Codes sind sauber gesichert.",
+   "gral": {
+    "produkt": "Ente Auth",
+    "hersteller": "Ente Technologies",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: laut Hersteller gratis „für immer“.",
+    "warum": "Kostenlos und Open Source, mit Ende-zu-Ende-verschlüsseltem Cloud-Backup: Geht das Handy verloren, sind die Codes nicht weg. Läuft auf iPhone, Android, Windows, macOS und Linux; die Codes kann man zusätzlich im Browser ansehen. Der Code wurde laut Hersteller von Cure53, Symbolic Software und Fallible extern geprüft; wer will, nutzt die App ganz offline.",
+    "einzigartig": {
+     "was_nur_er_kann": "Gratis-Authenticator mit Ende-zu-Ende-verschlüsseltem Sync auf allen großen Plattformen – inklusive Linux-Desktop und Web-Ansicht – und veröffentlichten externen Prüfungen.",
+     "gegenueber": "Aegis: nur Android, kein Sync; Google Authenticator: Sync ohne Ende-zu-Ende-Verschlüsselung (aus_wissen); 2FAS: keine Desktop-App (aus_wissen); Authy: Desktop-App 2024 eingestellt (aus_wissen).",
+     "beleg": "Help Net Security Produktvorstellung 16.04.2026; GitHub-Repository ente-io/ente (README: frei, Audits)."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://ente.io/auth/"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Aegis Authenticator (Android)",
+    "hersteller": "Beem Development (Open Source)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis, Open Source (aus_wissen).",
+    "warum": "Für Android-Nutzer der Datenschutz-Klassiker: alles lokal in einem verschlüsselten Tresor, automatische verschlüsselte Backups in einen selbst gewählten Ordner, Import aus fast jeder anderen App. Keine Cloud, kein Konto (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://getaegis.app"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "2FAS Auth",
+    "hersteller": "2FAS",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis, Open Source (aus_wissen).",
+    "warum": "Gratis für iPhone und Android, mit Backup über iCloud/Google Drive – und einer Browser-Erweiterung, die das Abtippen erspart: Am PC fordert man den Code an, bestätigt am Handy, und er landet direkt im Anmeldefeld.",
+    "einzigartig": {
+     "was_nur_er_kann": "Browser-Erweiterung, die den 2FA-Code nach Bestätigung am Handy automatisch in das Anmeldefeld am PC einträgt.",
+     "gegenueber": "Ente Auth, Aegis und Google Authenticator haben keine solche Kopplung mit dem Browser (aus_wissen).",
+     "beleg": "iTechGuides: starke Importe, Backups und Browser-Abdeckung; tech-insider 2026: in r/2fas_com als „Best 2FA App of the Year“ gefeiert."
+    },
+    "worauf_die_leute_schwoeren": "In r/privacy sinngemäß: „Die beste 2FA-App ist die, mit der du nach einem Handyverlust wieder reinkommst“ – deshalb Apps mit verschlüsseltem Backup statt reiner Lokal-Apps ohne Export.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://2fas.com"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "2FA im Passwort-Manager (Proton Pass, 1Password, Bitwarden Premium)",
+     "wofuer": "Codes werden mit ausgefüllt – bequem, aber alles an einem Ort",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Microsoft Authenticator",
+     "wofuer": "Push-Bestätigung für Microsoft-Konten",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Google Authenticator",
+     "wofuer": "einfach und bekannt, Sync über Google-Konto",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Verschlüsseltes Backup oder Export – sonst droht bei Handyverlust die Aussperrung",
+    "App-Sperre mit PIN oder Fingerabdruck",
+    "Open Source bzw. geprüfter Code",
+    "Import aus der bisherigen App (z. B. Google Authenticator)",
+    "Läuft auf allen Geräten, die man braucht"
+   ],
+   "vermeiden": [
+    "SMS als einzigen zweiten Faktor (SIM-Tausch-Betrug)",
+    "Authy: Desktop-App eingestellt, 2024 wurden rund 33 Mio. Telefonnummern abgegriffen (aus_wissen)",
+    "Wiederherstellungscodes der Konten nicht ausdrucken – sie sind der Notausgang"
+   ],
+   "quellen": [
+    {
+     "titel": "Help Net Security: Ente Auth encrypts, backs up, and syncs 2FA",
+     "url": "https://www.helpnetsecurity.com/2026/04/16/product-showcase-ente-auth-authenticator-app/",
+     "art": "presse"
+    },
+    {
+     "titel": "GitHub ente-io/ente",
+     "url": "https://github.com/ente-io/ente",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Best authenticator app 2026 (tech-insider)",
+     "url": "https://tech-insider.org/best-authenticator-app-2026/",
+     "art": "test"
+    },
+    {
+     "titel": "The Best Authenticator Apps in 2026 (iTechGuides)",
+     "url": "https://www.itechguides.com/directory/authenticator-apps/",
+     "art": "presse"
+    },
+    {
+     "titel": "privacytools.io – 2FA",
+     "url": "https://www.privacytools.io/2fa",
+     "art": "presse"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06"
+  },
+  {
+   "id": "sicherheitsschluessel",
+   "name": "Sicherheitsschlüssel (Hardware-Passkey)",
+   "warum_wichtig": "Der einzige zweite Faktor, den kein Phishing-Trick abgreifen kann – für E-Mail, Passwort-Manager und Bankzugänge die stärkste Absicherung.",
+   "gral": {
+    "produkt": "YubiKey 5C NFC",
+    "hersteller": "Yubico (Schweden)",
+    "preis_ca_eur": 62,
+    "preis_hinweis": "ca., Stand Nov 2026: Hersteller 58 $; in Deutschland inkl. MwSt. meist um 60–65 €.",
+    "warum": "Der Standard, auf den Sicherheitsleute schwören: USB-C plus NFC zum Antippen ans Handy, robust und ohne Akku. Ab Firmware 5.7 speichert er 100 Passkeys (vorher 25). Neben FIDO2/Passkeys spricht er auch Smartcard (PIV), OpenPGP, Einmalpasswörter und TOTP-Codes. Die Firmware lässt sich nicht nachträglich ändern – das ist Absicht, man sollte aber ein aktuelles Modell kaufen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein Schlüssel für praktisch jedes Verfahren: FIDO2/Passkeys, U2F, PIV-Smartcard, OpenPGP, Yubico OTP und OATH-Codes – plus NFC.",
+     "gegenueber": "Google Titan und der blaue Yubico Security Key können nur FIDO/U2F; Token2-Schlüssel decken viel ab, aber kein Yubico OTP.",
+     "beleg": "Yubico: YubiKey 5 Übersicht; Vergleich journalarta 15.11.2026 und Corbado-Ratgeber (100 Passkeys ab Firmware 5.7)."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.yubico.com/products/yubikey-5-overview/"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=YubiKey+5C+NFC"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Yubico Security Key C NFC",
+    "hersteller": "Yubico",
+    "preis_ca_eur": 30,
+    "preis_hinweis": "ca., Stand Nov 2026: Hersteller 29 $.",
+    "warum": "Kann „nur“ FIDO2/Passkeys und U2F – genau das, was Google, Microsoft, Apple, Bitwarden, 1Password und die meisten Webseiten brauchen. Gleiche Bauqualität wie der YubiKey 5, halber Preis; zwei Stück kosten so viel wie einer der großen.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.yubico.com"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Yubico+Security+Key+C+NFC"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Token2 PIN+ (Release 3)",
+    "hersteller": "Token2 Sàrl (Schweiz)",
+    "preis_ca_eur": 27,
+    "preis_hinweis": "ca., Stand Nov 2026: Hersteller ca. 24 $ zzgl. Versand/MwSt.",
+    "warum": "Speichert bis zu 300 Passkeys – dreimal so viele wie ein YubiKey 5 – und kostet weniger als die Hälfte. FIDO-L2-zertifiziert, je nach Modell auch TOTP, PIV und OpenPGP. Wer viele Konten auf Passkeys umstellt, stößt beim YubiKey irgendwann an die Grenze, beim Token2 so schnell nicht.",
+    "einzigartig": {
+     "was_nur_er_kann": "Bis zu 300 gespeicherte Passkeys auf einem Schlüssel für rund 25 €.",
+     "gegenueber": "YubiKey 5 (Firmware 5.7+): 100 Passkeys; Google Titan: rund 250 (aus_wissen); ältere YubiKeys nur 25.",
+     "beleg": "Token2-Produktvergleich FIDO-Schlüssel; Vergleich guptadeepak 2026 (PIN+ bis 300); Erfahrungsberichte im GrapheneOS-Forum."
+    },
+    "worauf_die_leute_schwoeren": "In Sicherheitsforen sinngemäß: „Kauf immer zwei Schlüssel – YubiKey, wenn man alles will, Token2, wenn es günstig sein soll und viele Passkeys draufmüssen.“",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://token2.com/site/page/product-comparison-fido-security-keys"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Token2+PIN++FIDO2"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Google Titan Security Key",
+     "wofuer": "FIDO2 mit vielen Passkey-Plätzen",
+     "preis_ca_eur": 35
+    },
+    {
+     "produkt": "Nitrokey 3",
+     "wofuer": "Open-Source-Firmware, aus Deutschland",
+     "preis_ca_eur": 50
+    },
+    {
+     "produkt": "Passkeys im Handy/Passwort-Manager",
+     "wofuer": "gratis, phishing-sicher, aber nicht vom Gerät getrennt",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Passender Anschluss (USB-C, USB-A, NFC fürs Handy)",
+    "Anzahl der Passkey-Speicherplätze",
+    "FIDO2-Zertifizierung",
+    "Immer zwei Schlüssel einrichten – einer bleibt als Ersatz zu Hause",
+    "Bei YubiKey die Firmware-Version prüfen (nicht nachrüstbar)"
+   ],
+   "vermeiden": [
+    "Nur einen einzigen Schlüssel registrieren – geht er verloren, ist man ausgesperrt",
+    "No-Name-Schlüssel ohne FIDO-Zertifizierung",
+    "Kauf bei unbekannten Marktplatz-Händlern statt beim Hersteller oder autorisierten Händlern (Fälschungsrisiko, aus_wissen)"
+   ],
+   "quellen": [
+    {
+     "titel": "Yubico – YubiKey 5 Übersicht",
+     "url": "https://yubico.com/products/yubikey-5-overview",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Token2 – Produktvergleich FIDO-Schlüssel",
+     "url": "https://token2.com/site/page/product-comparison-fido-security-keys",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Corbado – Best FIDO2 Hardware Security Keys",
+     "url": "https://www.corbado.com/blog/best-fido2-hardware-security-keys",
+     "art": "test"
+    },
+    {
+     "titel": "YubiKey vs Titan vs Token2 (2026)",
+     "url": "https://journalarta.com/en/2026/11/15/yubikey-vs-titan-vs-token2-business-security-keys-2026/",
+     "art": "presse"
+    },
+    {
+     "titel": "GrapheneOS-Forum: Token2-Erfahrungen",
+     "url": "https://discuss.grapheneos.org/d/13051-hardware-fido-keys-from-token2-anyone-tried-them",
+     "art": "reddit"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06 (YubiKey-Firmware 5.8, neue Token2-Modelle)"
+  },
+  {
+   "id": "virenschutz",
+   "name": "Virenschutz (PC & Handy)",
+   "warum_wichtig": "Ein guter Schutz läuft unsichtbar im Hintergrund – ein schlechter bremst, nervt mit Werbung oder verkauft sogar die eigenen Daten.",
+   "gral": {
+    "produkt": "Bitdefender Total Security",
+    "hersteller": "Bitdefender (Rumänien)",
+    "preis_ca_eur": 45,
+    "preis_hinweis": "ca., Stand Nov 2026: erstes Jahr oft stark rabattiert, Verlängerung teurer (aus_wissen); Lizenz für mehrere Geräte inkl. Mac/Android/iOS.",
+    "warum": "Seit Jahren in der Spitzengruppe der Testlabore: bei AV-Test 2026 in den Durchgängen Mai/Juni und Juli/August jeweils die volle Punktzahl von 18, bei AV-Comparatives im September 2026 99,98 % von 10.000 Schadprogrammen blockiert – und das bei geringer Systembremse. Das Paket deckt PC, Mac und Handy ab.",
+    "einzigartig": {
+     "was_nur_er_kann": "„Scam Copilot“: Man wirft verdächtige Nachrichten, Links oder Screenshots in einen Chat und bekommt eine Einschätzung, ob es Betrug ist – zusätzlich zu Spitzenwerten bei Schutz und Leistung (aus_wissen).",
+     "gegenueber": "Microsoft Defender hat keinen solchen Betrugs-Chat; Norton bietet mit „Genie“ etwas Ähnliches, liegt im Test aber nicht durchgehend gleichauf (aus_wissen).",
+     "beleg": "PC-Welt und PCGH zu AV-Test 2026 (18 Punkte); PC-Welt zu AV-Comparatives Malware Protection Test Sep 2026 (99,98 %)."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.bitdefender.de"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Bitdefender+Total+Security"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Microsoft Defender (in Windows eingebaut)",
+    "hersteller": "Microsoft",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: in Windows 10/11 enthalten.",
+    "warum": "Kostet nichts, ist schon da und erreicht bei AV-Test 2026 in der Schutzwirkung 6 von 6 Punkten; im Real-World-Test wurde Zero-Day-Schadsoftware vollständig blockiert. Gesamtpunkte 17,5–18 – der kleine Abzug betrifft die Systemlast, nicht den Schutz. Für die meisten Privatnutzer reicht er völlig.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.microsoft.com/de-de/windows/comprehensive-security"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Malwarebytes Free (als Zweitscanner neben Defender)",
+    "hersteller": "Malwarebytes",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Scanner gratis, Echtzeitschutz kostet extra (aus_wissen).",
+    "warum": "Läuft nicht dauerhaft mit, sondern wird bei Verdacht gestartet – und findet gerade das, was klassische Virenscanner oft durchwinken: Adware, Browser-Entführer, „PC-Optimierer“ und andere unerwünschte Programme. Zusammen mit dem Gratis-Defender ergibt das für 0 € ein Duo, das viele Bezahlpakete übertrifft (aus_wissen).",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein Gratis-Scanner, der sich problemlos neben einem anderen Virenschutz betreiben lässt und sich auf Adware und unerwünschte Programme spezialisiert (aus_wissen).",
+     "gegenueber": "Die meisten Virenschutz-Pakete lassen sich nicht parallel zu einem zweiten Echtzeitschutz betreiben und behandeln unerwünschte Programme weniger streng (aus_wissen).",
+     "beleg": "Langjähriger Konsens in r/antivirus und r/techsupport (aus_wissen); keine eigene Testlabor-Quelle 2026 gefunden."
+    },
+    "worauf_die_leute_schwoeren": "In r/antivirus sinngemäß seit Jahren: „Defender + uBlock Origin + gesunder Menschenverstand reicht – und Malwarebytes Free für eine Zweitmeinung, wenn etwas komisch ist.“",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.malwarebytes.com"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "ESET Home Security",
+     "wofuer": "sehr leichtgewichtig, wenig Fehlalarme",
+     "preis_ca_eur": 40
+    },
+    {
+     "produkt": "Norton 360",
+     "wofuer": "Komplettpaket mit VPN und Darknet-Überwachung (Verlängerung teuer)",
+     "preis_ca_eur": 50
+    },
+    {
+     "produkt": "Bitdefender Mobile Security",
+     "wofuer": "Android-Schutz vor Betrugs-Links und Schad-Apps",
+     "preis_ca_eur": 15
+    }
+   ],
+   "worauf_achten": [
+    "Aktuelle Ergebnisse unabhängiger Labore (AV-Test, AV-Comparatives)",
+    "Verlängerungspreis nach dem Rabattjahr",
+    "Systembelastung und Fehlalarme",
+    "Datenschutz des Herstellers",
+    "Nur EIN Echtzeit-Schutz gleichzeitig"
+   ],
+   "vermeiden": [
+    "Avast/AVG Gratis: Die US-Handelsbehörde FTC verhängte 2024 16,5 Mio. $ Strafe, weil Avast Browserdaten über die Tochter Jumpshot verkauft hatte",
+    "Kaspersky: BSI-Warnung seit März 2022, Verkaufsverbot in den USA 2024 (aus_wissen)",
+    "„Cleaner“-, „Booster“- und „Akku-Spar“-Apps auf Android – meist Werbeschleudern",
+    "Zwei Echtzeit-Virenscanner parallel (bremst und stört sich gegenseitig)"
+   ],
+   "quellen": [
+    {
+     "titel": "AV-TEST – Antivirus für Windows (Privatanwender)",
+     "url": "https://www.av-test.org/en/antivirus/home-windows/",
+     "art": "test"
+    },
+    {
+     "titel": "PCGH – Antivirusprogramm-Test 2026",
+     "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/Specials/Antivirusprogramm-Test-2026-Virenschutz-Windows-11-1553421/",
+     "art": "test"
+    },
+    {
+     "titel": "PC-Welt – Virenschutz-Test (AV-Test/AV-Comparatives 2026)",
+     "url": "https://www.pcwelt.de/article/2255713",
+     "art": "presse"
+    },
+    {
+     "titel": "FTC finalizes order with Avast (Juni 2024)",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2024/06/ftc-finalizes-order-avast-banning-it-selling-or-licensing-web-browsing-data-advertising-requiring-it",
+     "art": "presse"
+    },
+    {
+     "titel": "Stiftung Warentest – Antivirenprogramme im Test",
+     "url": "https://www.test.de/Antivirenprogramme-im-Test-4993310-detail/SW18056-3!SW18056-2503-20/",
+     "art": "test"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-02 (nächste AV-Test-Runde)"
+  },
+  {
+   "id": "werbeblocker",
+   "name": "Werbe- & Trackerblocker",
+   "warum_wichtig": "Weniger Werbung heißt schnellere Seiten, weniger Datensammelei und deutlich weniger Betrugsanzeigen – eine der wirksamsten Gratis-Schutzmaßnahmen.",
+   "gral": {
+    "produkt": "uBlock Origin (in Firefox)",
+    "hersteller": "Raymond Hill (Open Source)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis, keine bezahlten Ausnahmen.",
+    "warum": "Der Blocker, auf den das Netz schwört: blockiert Werbung, Tracker und Schadseiten, braucht wenig Speicher und lässt keine „akzeptable Werbung“ gegen Geld durch. In einem Test im April 2026 erreichte er im AdBlock Tester 100 von 100 Punkten. Wichtig: Die volle Version läuft nur noch in Firefox – Google hat bis 31.08.2026 alle Manifest-V2-Erweiterungen aus dem Chrome Web Store entfernt; Mozilla hat zugesagt, uBlock Origin weiter zu unterstützen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die volle, unbeschnittene Filter-Engine mit dynamischen Regeln, Skript-Filtern und Element-Auswahl, gratis und ohne Werbe-Ausnahmen.",
+     "gegenueber": "uBlock Origin Lite und alle Chrome-Blocker unter Manifest V3 dürfen nicht mehr so tief eingreifen; Adblock Plus lässt in der Grundeinstellung „akzeptable Werbung“ durch (aus_wissen).",
+     "beleg": "PCWorld: „Firefox is now the last major browser that still supports uBlock Origin“; uBlock-README auf GitHub (Chrome-Store-Entfernung 31.08.2026); allaboutcookies-Test 04/2026 (100/100)."
+    },
+    "links": [
+     {
+      "shop": "Firefox-Erweiterung",
+      "url": "https://addons.mozilla.org/de/firefox/addon/ublock-origin/"
+     },
+     {
+      "shop": "Projektseite",
+      "url": "https://github.com/gorhill/uBlock"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Brave Browser",
+    "hersteller": "Brave Software",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis.",
+    "warum": "Wer bei Chrome-Technik bleiben will: Brave hat den Werbe- und Trackerblocker („Shields“) fest eingebaut – also unabhängig von Googles Erweiterungsregeln – und das auch auf Android und iPhone, wo Erweiterungen sonst kaum gehen.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://brave.com"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "NextDNS",
+    "hersteller": "NextDNS Inc.",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis bis 300.000 Anfragen/Monat (danach nur noch normales DNS ohne Filter bis Monatsende); Pro 1,99 $/Monat bzw. 19,90 $/Jahr unbegrenzt.",
+    "warum": "Filtert nicht im Browser, sondern im Namensdienst: Einmal als „Privates DNS“ im Handy eingetragen (oder im Router), verschwinden Werbung und Tracker auch in Apps, Spielen und auf dem Smart-TV – ohne zusätzliche App. Unbegrenzt viele Geräte, alle Funktionen schon gratis, inklusive Protokoll, was blockiert wurde.",
+    "einzigartig": {
+     "was_nur_er_kann": "Werbe- und Trackerschutz für das ganze Gerät und alle Apps, ohne etwas zu installieren – per Privatem DNS (Android) bzw. Profil (iPhone) –, mit Statistik pro Gerät.",
+     "gegenueber": "uBlock Origin und Brave wirken nur im Browser; Pi-hole kann Ähnliches, braucht aber eigene Hardware zu Hause und hilft unterwegs nicht.",
+     "beleg": "NextDNS-Hilfeforum (300.000 Anfragen, Verhalten danach); Preisübersichten 2026 (Pro 19,90 $/Jahr)."
+    },
+    "worauf_die_leute_schwoeren": "In r/privacy und r/pihole sinngemäß: „NextDNS als privates DNS ins Handy – Werbung in Apps ist weg, und für 20 Dollar im Jahr ist das Limit egal.“ (aus_wissen)",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://nextdns.io"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "uBlock Origin Lite",
+     "wofuer": "Chrome/Edge – abgespeckt, aber gratis und offiziell",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "AdGuard",
+     "wofuer": "systemweiter Blocker als App für Windows/Mac/Android",
+     "preis_ca_eur": 30
+    },
+    {
+     "produkt": "Pi-hole",
+     "wofuer": "Werbefilter fürs ganze Heimnetz auf einem Raspberry Pi",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Browser-Wahl: volle Filterleistung nur noch in Firefox",
+    "Keine bezahlten Ausnahmen („akzeptable Werbung“)",
+    "Seriöser Anbieter – ein Blocker sieht alles, was man aufruft",
+    "Filterlisten regelmäßig aktualisiert",
+    "Ausnahmen für Seiten, die man unterstützen will"
+   ],
+   "vermeiden": [
+    "Nachgemachte Blocker mit ähnlichem Namen im Chrome Web Store (teils Datenschleudern, aus_wissen)",
+    "Mehrere Blocker gleichzeitig – verursacht Fehler auf Webseiten",
+    "Darauf hoffen, dass die alte uBlock-Origin-Version in Chrome weiterläuft – sie ist dort abgeschaltet"
+   ],
+   "quellen": [
+    {
+     "titel": "PCWorld: Firefox ist der letzte große Browser mit uBlock Origin",
+     "url": "https://pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html",
+     "art": "presse"
+    },
+    {
+     "titel": "uBlock Origin README (GitHub)",
+     "url": "https://raw.githubusercontent.com/gorhill/uBlock/HEAD/README.md",
+     "art": "hersteller"
+    },
+    {
+     "titel": "uBlock Origin Review (allaboutcookies)",
+     "url": "https://allaboutcookies.org/ublock-origin-review",
+     "art": "test"
+    },
+    {
+     "titel": "NextDNS-Hilfe: kostenlose Nutzung",
+     "url": "https://help.nextdns.io/t/35y8bqa/nextdns-free-usage",
+     "art": "hersteller"
+    },
+    {
+     "titel": "PC Gamer: Firefox – uBlock Origin isn't going anywhere",
+     "url": "https://pcgamer.com/software/browsers/firefox-stunts-on-edge-as-microsoft-gears-up-to-neuter-adblockers-ublock-origin-isnt-going-anywhere?hl=en-GB",
+     "art": "presse"
+    }
+   ],
+   "sicherheit": "belegt",
+   "neu_pruefen": "2027-03 (Firefox-Zusage zu Manifest V2)"
+  },
+  {
+   "id": "foto-mobil",
+   "name": "Fotobearbeitung am Handy",
+   "warum_wichtig": "Die Kamera hat man immer dabei – mit der richtigen App wird aus einem guten Handyfoto eines, das wie von einer großen Kamera aussieht.",
+   "gral": {
+    "produkt": "Adobe Lightroom (Mobil)",
+    "hersteller": "Adobe",
+    "preis_ca_eur": 60,
+    "preis_hinweis": "ca., Stand Nov 2026: Grundfunktionen gratis mit Adobe-Konto; Mobil-Abo ca. 4,99 $/Monat (Europa ähnlich); der große 1-TB-Lightroom-Tarif kostet seit 20.03.2026 14,99 $/Monat bei Jahresbindung.",
+    "warum": "Das Werkzeug der Profis im Taschenformat: RAW- und ProRAW-Bearbeitung, KI-Masken für Himmel, Motiv und einzelne Personen, Presets, und alles synchronisiert mit dem PC. Das generative Entfernen störender Dinge wurde bei Wirecutter 2026 als bestes im Test bewertet. Nachteil: Abo und Adobe-Konto auch für die Gratisnutzung.",
+    "einzigartig": {
+     "was_nur_er_kann": "Automatische KI-Masken, die Himmel, Hintergrund, einzelne Personen und sogar Gesichtsteile getrennt auswählen – kombiniert mit dem laut Wirecutter besten generativen Entfernen am Handy.",
+     "gegenueber": "Snapseed und Darkroom haben keine so feinen automatischen Personen-Masken; generatives Entfernen in dieser Qualität fehlt dort (aus_wissen).",
+     "beleg": "Lovable-Ratgeber 2026 mit Verweis auf Wirecutter (generatives Entfernen = bestes im Test); Adobe-FAQ zur Preisänderung vom 20.03.2026."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.adobe.com/de/products/photoshop-lightroom.html"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Snapseed",
+    "hersteller": "Google",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis, ohne Werbung, Abo oder In-App-Käufe.",
+    "warum": "Nach Jahren Stillstand komplett erneuert: Version 3.0 (iPhone, Juni 2025) und 4.0 (Android, Mai 2026) mit neuer Oberfläche, Film-Looks nach Kodak, Fujifilm und Polaroid, Pinsel, Reparatur-Werkzeug und einer eingebauten Kamera mit Profi-Modus (ISO, Belichtungszeit, Fokus). Mehr braucht man für Alltagsfotos kaum.",
+    "links": [
+     {
+      "shop": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/snapseed/id439438619"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Darkroom (iPhone/iPad)",
+    "hersteller": "Bergen Co. (Darkroom)",
+    "preis_ca_eur": 35,
+    "preis_hinweis": "ca., Stand Nov 2026: Jahresabo je nach App-Store-Land ca. 33–50 $, alternativ „Unlock Everything Forever“ ca. 100–130 $ einmalig.",
+    "warum": "Arbeitet direkt in der iCloud-Fotomediathek – kein Import, kein Doppelspeichern. Kann RAW/ProRAW, Farbkurven und Farbkorrektur und vor allem viele Fotos auf einmal bearbeiten. Mit der Einmalkauf-Option entkommt man dem Abo-Zwang, den Lightroom hat.",
+    "einzigartig": {
+     "was_nur_er_kann": "Stapelbearbeitung vieler Fotos direkt am iPhone, ohne die Bilder vorher aus der Fotomediathek zu importieren – plus Kauf auf Lebenszeit statt Abo.",
+     "gegenueber": "Snapseed kann gar keine Stapelbearbeitung; Lightroom kann Einstellungen auf mehrere Fotos übertragen, aber nur nach Import in die eigene Bibliothek und nur im Abo (aus_wissen).",
+     "beleg": "App-Store-Rezensionen (einziger Editor mit so vielen Werkzeugen, der mobil Batch-Bearbeitung erlaubt); The Verge laut Store-Eintrag: umfangreiche RAW-/ProRAW-Unterstützung."
+    },
+    "worauf_die_leute_schwoeren": "Unter iPhone-Fotografen sinngemäß: „Lightroom, wenn man auch am PC arbeitet – Darkroom, wenn man alles am iPhone macht und kein Abo will“ (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://darkroom.co"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/id953286746"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "VSCO",
+     "wofuer": "Film-Looks und Foto-Community",
+     "preis_ca_eur": 30
+    },
+    {
+     "produkt": "Photoshop (Mobil)",
+     "wofuer": "Ebenen, Montagen, generatives Füllen",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Apple Fotos / Google Fotos",
+     "wofuer": "eingebaut, schnelle Korrekturen, Radierer",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Picsart",
+     "wofuer": "Collagen, Sticker, Social-Media-Spielereien",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "RAW-Unterstützung, wenn das Handy RAW kann",
+    "Lokale Anpassungen (Masken, Pinsel) statt nur Filter",
+    "Abo oder Einmalkauf – über drei Jahre gerechnet",
+    "Export in voller Auflösung ohne Wasserzeichen",
+    "Verfügbar auf iPhone und Android?"
+   ],
+   "vermeiden": [
+    "Filter-Apps mit „Gratis-Test“, der automatisch in ein teures Wochenabo übergeht (aus_wissen)",
+    "Apps, die private Fotos zur KI-Bearbeitung in unbekannte Clouds hochladen",
+    "Darkroom auf Android suchen – gibt es nur für Apple"
+   ],
+   "quellen": [
+    {
+     "titel": "Best photo editing apps iPhone/Android 2026 (Lovable, mit Wirecutter-Verweis)",
+     "url": "https://lovable.dev/guides/best-photo-editing-apps-iphone-android-2026",
+     "art": "test"
+    },
+    {
+     "titel": "Fstoppers – Best Mobile Apps for Photographers 2026",
+     "url": "https://fstoppers.com/guide/best-mobile-apps-photographers-2026",
+     "art": "presse"
+    },
+    {
+     "titel": "PetaPixel – Neuer Snapseed endlich auf Android (05/2026)",
+     "url": "https://petapixel.com/2026/05/11/after-years-of-waiting-a-new-snapseed-finally-arrived-on-android/",
+     "art": "presse"
+    },
+    {
+     "titel": "9to5Google – Snapseed 3.0 für iPhone",
+     "url": "https://9to5google.com/2025/06/12/snapseed-3-0-update-iphone/",
+     "art": "presse"
+    },
+    {
+     "titel": "Adobe – Lightroom-Preisänderung FAQ",
+     "url": "https://helpx.adobe.com/lightroom/desktop/kb/lightroom-1tb-plan-faq.html",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Darkroom im App Store",
+     "url": "https://apps.apple.com/app/id953286746",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-05 (Snapseed-Updates, Adobe-Preise)"
+  },
+  {
+   "id": "video-mobil",
+   "name": "Videoschnitt am Handy/Tablet",
+   "warum_wichtig": "Reels, Urlaubsfilme, Erklärvideos – wer am Handy schneiden kann, braucht keinen PC mehr, solange die App nicht heimlich Rechte oder Qualität abzwackt.",
+   "gral": {
+    "produkt": "LumaFusion",
+    "hersteller": "LumaTouch",
+    "preis_ca_eur": 33,
+    "preis_hinweis": "ca., Stand Nov 2026: Einmalkauf ca. 29,99 $ (Euro-Store ähnlich); Zusatzpakete je ca. 19,99 $ einmalig; optional Creator Pass 9,99 $/Monat.",
+    "warum": "Das Schnittprogramm, das sich am Handy wie eine echte PC-Software verhält: 6 Video- und 6 Audiospuren (per Zusatzkauf 12), Keyframes, Farbkorrektur, Tonmischung, Anschluss externer Monitore – auf iPhone, iPad, Android und ChromeOS. Kein Abo-Zwang, keine Wasserzeichen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Eine echte Mehrspur-Schnitt-Timeline wie am PC (6+6 Spuren, erweiterbar) als Einmalkauf auf iPhone, iPad, Android und ChromeOS.",
+     "gegenueber": "CapCut setzt 2026 immer mehr auf Abos; Edits ist auf Kurzvideos ausgelegt; DaVinci Resolve gibt es nur für das iPad, nicht für Handys.",
+     "beleg": "TechRepublic 2026 (Android-Version 29,99 $ einmalig, 6+6 Spuren); PetaPixel zu LumaFusion 5.2."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://luma-touch.com"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/lumafusion/id1062022008"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Edits (von Instagram)",
+    "hersteller": "Meta",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis; Meta schließt spätere Bezahlfunktionen nicht aus.",
+    "warum": "Kostenlos, ohne Wasserzeichen, mit 4K-Export, Hintergrund-Austausch per Tipp, automatischen Untertiteln und eigener Kamera mit Greenscreen. Für Reels, Shorts und TikToks das, wofür man bei CapCut inzwischen zahlen soll.",
+    "links": [
+     {
+      "shop": "Hersteller (Ankündigung)",
+      "url": "https://about.fb.com/news/2025/04/introducing-edits-streamlined-video-creation-app/"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "DaVinci Resolve für iPad",
+    "hersteller": "Blackmagic Design (Australien)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis; Studio-Upgrade einmalig ca. 95 $ (aus Tests); volle Funktionen ab iPad mit M1-Chip.",
+    "warum": "Dieselbe Software, mit der Kinofilme farbkorrigiert werden, kostenlos auf dem iPad: Schnitt- und Farbseite, Bedienung mit Finger und Apple Pencil. Projekte lassen sich direkt mit der Desktop-Version austauschen – man fängt im Zug an und macht am PC weiter.",
+    "einzigartig": {
+     "was_nur_er_kann": "Hollywood-Farbkorrektur kostenlos auf dem iPad, mit Projektdateien, die direkt in der Profi-Desktop-Version weiterbearbeitet werden können.",
+     "gegenueber": "LumaFusion, CapCut und Edits haben keine Farbkorrektur dieser Klasse und kein Projektformat, das ein Profi-Schnittprogramm am PC direkt öffnet.",
+     "beleg": "TechRadar-Test DaVinci Resolve für iPad; App-Store-Eintrag (gratis, Studio als In-App-Kauf); CineD First Look."
+    },
+    "worauf_die_leute_schwoeren": "Unter Hobby-Filmern sinngemäß: „Wer ein iPad mit M-Chip hat, braucht nichts anderes – Resolve ist gratis und besser als fast alles, was Geld kostet“ (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.blackmagicdesign.com/de/products/davinciresolve"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/davinci-resolve-for-ipad/id1581363826"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "CapCut",
+     "wofuer": "Kurzvideos mit Vorlagen und KI-Schnitt – 2026 vieles hinter Bezahlschranke",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "VN Video Editor",
+     "wofuer": "gratis ohne Wasserzeichen, Mehrspur",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "InShot",
+     "wofuer": "einfachster Einstieg für schnelle Clips",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "iMovie",
+     "wofuer": "gratis auf iPhone/iPad, ganz simpel",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Export ohne Wasserzeichen in 1080p/4K",
+    "Mehrere Spuren und Keyframes, wenn man mehr als Reels macht",
+    "Abo oder Einmalkauf",
+    "Nutzungsbedingungen: Welche Rechte bekommt der Anbieter an meinen Videos?",
+    "Leistung des eigenen Geräts (Tablet mit viel Speicher hilft)"
+   ],
+   "vermeiden": [
+    "CapCut: 2026 wurden Funktionen wie Export über 1080p teils kostenpflichtig, und die Bedingungen vom 15.04.2026 räumen laut Berichten eine sehr weitreichende Lizenz an eigenen Inhalten ein",
+    "Adobe Premiere Rush: wird zum 30.09.2026 eingestellt",
+    "Apps, die das fertige Video nur mit Wasserzeichen exportieren"
+   ],
+   "quellen": [
+    {
+     "titel": "TechRepublic – Best Video Editing Apps for Android 2026",
+     "url": "https://www.techrepublic.com/article/news-best-video-editing-apps-android-2026/",
+     "art": "test"
+    },
+    {
+     "titel": "Pixflow – CapCut, VN, InShot, LumaFusion im Vergleich 2026",
+     "url": "https://pixflow.net/blog/best-mobile-video-editing-apps/",
+     "art": "test"
+    },
+    {
+     "titel": "CapCut-Hilfe: Preisänderung",
+     "url": "https://www.capcut.com/help/pricing-change",
+     "art": "hersteller"
+    },
+    {
+     "titel": "async.com: CapCut-Nutzungsbedingungen und Preise 2026",
+     "url": "https://async.com/blog/capcut-terms-of-service/",
+     "art": "presse"
+    },
+    {
+     "titel": "Meta: Introducing Edits",
+     "url": "https://about.fb.com/news/2025/04/introducing-edits-streamlined-video-creation-app/",
+     "art": "hersteller"
+    },
+    {
+     "titel": "TechRadar – DaVinci Resolve for iPad review",
+     "url": "https://www.techradar.com/pro/software-services/davinci-resolve-for-ipad-review",
+     "art": "test"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-04 (CapCut-Bedingungen, Edits-Funktionen)"
+  },
+  {
+   "id": "sprachen-lernen",
+   "name": "Sprachen lernen",
+   "warum_wichtig": "Eine neue Sprache öffnet Länder, Menschen und Jobs – aber nur Apps, die echtes Behalten und echte Inhalte fördern, bringen einen über das Anfängerniveau hinaus.",
+   "gral": {
+    "produkt": "Anki (mit FSRS)",
+    "hersteller": "Ankitects (Damien Elmes); AnkiDroid von Freiwilligen",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: PC/Mac/Linux und AnkiDroid gratis; AnkiMobile fürs iPhone einmalig ca. 24,99 $ (finanziert die Entwicklung).",
+    "warum": "Das Werkzeug, auf das Sprachlerner auf Reddit am meisten schwören – für Vokabeln und Sätze, nicht als Kurs. Karteikarten kommen genau dann wieder, wenn man sie fast vergessen hätte. Der eingebaute FSRS-Algorithmus lernt aus der eigenen Lerngeschichte und spart gegenüber starren Plänen viele Wiederholungen. Tausende fertige Decks, eigene Karten mit Ton und Bild.",
+    "einzigartig": {
+     "was_nur_er_kann": "Man stellt die gewünschte Behaltensquote ein (z. B. 90 %), und FSRS berechnet für jede einzelne Karte aus der eigenen Lerngeschichte den besten Wiederholungstag.",
+     "gegenueber": "Duolingo, Babbel und Busuu legen die Wiederholungen selbst fest; die Behaltensquote kann man dort nicht steuern und eigene Karten kaum anlegen.",
+     "beleg": "FSRS-Wiki „The optimal retention“; AnkiMobile-Eintrag im App Store (gleiche SM-2/FSRS-Planung wie Desktop); italki-Auswertung von Reddit-Empfehlungen."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://apps.ankiweb.net"
+     },
+     {
+      "shop": "AnkiDroid (Google Play)",
+      "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki"
+     },
+     {
+      "shop": "AnkiMobile (App Store)",
+      "url": "https://apps.apple.com/de/app/ankimobile-flashcards/id373493387"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Duolingo (Gratisversion)",
+    "hersteller": "Duolingo Inc.",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis mit Werbung; Super/Max kosten extra.",
+    "warum": "Unschlagbar darin, eine tägliche Gewohnheit aufzubauen: kurze Lektionen, Spielmechanik, Dutzende Sprachen, gratis. Auf Reddit gilt es als guter Begleiter für den Einstieg – nicht als Kurs, der allein flüssig macht.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.duolingo.com"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Language Reactor",
+    "hersteller": "Language Reactor",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Grundfunktionen gratis; Pro ca. 5 $/Monat; eigenes Netflix-Abo nötig; nur als Erweiterung für Chrome am Computer.",
+    "warum": "Macht Netflix und YouTube zum Sprachkurs: Original- und Übersetzungsuntertitel gleichzeitig, Wort anklicken für die Bedeutung, nach jedem Satz automatisch anhalten und wiederholen, Wörter direkt nach Anki schicken. So lernt man mit echten Serien statt künstlicher Übungssätze – genau das, was in Sprachforen als „verständlicher Input“ empfohlen wird.",
+    "einzigartig": {
+     "was_nur_er_kann": "Doppelte Untertitel bei Netflix und YouTube plus Satz-für-Satz-Steuerung und Export ins eigene Anki-Deck.",
+     "gegenueber": "Duolingo, Babbel und Busuu arbeiten mit eigenen Übungssätzen; Netflix selbst zeigt nur eine Untertitelspur.",
+     "beleg": "Chrome-Web-Store-Eintrag Language Reactor; Vergleiche 2026 (Trancy – Konkurrent, daher nicht neutral; Lingopie-Review)."
+    },
+    "worauf_die_leute_schwoeren": "In r/languagelearning sinngemäß: „Anki für Wörter, Serien mit Language Reactor für das Hörverstehen, und dann so früh wie möglich mit echten Menschen sprechen.“",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.languagereactor.com"
+     },
+     {
+      "shop": "Chrome Web Store",
+      "url": "https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Babbel",
+     "wofuer": "strukturierter Kurs mit Grammatik, gut für Deutschsprachige",
+     "preis_ca_eur": 80
+    },
+    {
+     "produkt": "Busuu",
+     "wofuer": "Kurs plus Korrekturen durch Muttersprachler",
+     "preis_ca_eur": 70
+    },
+    {
+     "produkt": "italki",
+     "wofuer": "Online-Stunden mit echten Lehrern, Sprechen üben",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Pimsleur",
+     "wofuer": "Hören und Sprechen unterwegs, z. B. im Auto",
+     "preis_ca_eur": 200
+    }
+   ],
+   "worauf_achten": [
+    "Wird wirklich gesprochen und gehört, nicht nur getippt?",
+    "Gutes Wiederholungssystem für Vokabeln",
+    "Echte Inhalte (Serien, Texte) ab dem mittleren Niveau",
+    "Grammatik-Erklärungen auf Deutsch",
+    "Abo-Preis gegenüber einem echten Lehrer"
+   ],
+   "vermeiden": [
+    "Nur die Duolingo-Serie (Streak) jagen, ohne echte Inhalte – häufigste Reddit-Kritik",
+    "„Lebenslang“-Angebote unbekannter Sprach-Apps",
+    "Die Erwartung, mit einer einzigen App fließend zu werden"
+   ],
+   "quellen": [
+    {
+     "titel": "italki: Best language learning apps according to Reddit",
+     "url": "https://www.italki.com/en/blog/best-language-learning-apps-reddit",
+     "art": "reddit"
+    },
+    {
+     "titel": "FSRS – The optimal retention",
+     "url": "https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-optimal-retention",
+     "art": "hersteller"
+    },
+    {
+     "titel": "AnkiMobile im App Store",
+     "url": "https://apps.apple.com/app/id373493387",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Anki-Doku: Warum AnkiMobile mehr kostet",
+     "url": "https://docs.ankiweb.net/faqs/why-does-ankimobile-cost-more-than-a-typical-mobile-app",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Stiftung Warentest: Englisch-Vokabeltrainer (nur einer gut)",
+     "url": "https://www.test.de/Handy-Nur-ein-Englisch-Vokabeltrainer-ist-gut-4244518-0/",
+     "art": "test"
+    },
+    {
+     "titel": "Language Reactor im Chrome Web Store",
+     "url": "https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06"
+  },
+  {
+   "id": "rhetorik",
+   "name": "Rhetorik & frei sprechen",
+   "warum_wichtig": "Wer klar und ruhig spricht, überzeugt im Job, im Vorstellungsgespräch und im Streit – und man kann es trainieren wie einen Muskel.",
+   "gral": {
+    "produkt": "Yoodli",
+    "hersteller": "Yoodli Inc. (USA)",
+    "preis_ca_eur": 85,
+    "preis_hinweis": "ca., Stand Nov 2026: Starter gratis (5 Sitzungen insgesamt, nicht pro Monat); Pro ca. 8 $/Monat bei Jahreszahlung (11 $ monatlich), Advanced ca. 20 $/Monat – Preise laut mehreren Übersichten, auf yoodli.ai prüfen.",
+    "warum": "Ein KI-Trainer mit Gegenüber: Man übt Vorstellungsgespräche, Verkaufsgespräche, Gehaltsverhandlungen oder schwierige Feedback-Gespräche mit einer KI-Person, die antwortet und nachhakt. Danach gibt es Auswertungen zu Füllwörtern, Tempo, Pausen und Wirkung. Deutsch wird unterstützt – Transkript, KI-Stimme und Rückmeldung laufen dann auf Deutsch.",
+    "einzigartig": {
+     "was_nur_er_kann": "Live-Rollenspiel mit einer KI, die zurückredet (z. B. kritischer Chef, Kunde, Prüfer) – auch auf Deutsch – mit anschließender Auswertung von Füllwörtern und Sprechtempo.",
+     "gegenueber": "Orai und Speeko werten nur vorbereitete Reden aus und antworten nicht im Gespräch.",
+     "beleg": "Yoodli-Hilfeseite „Language localization“ (Deutsch als Übungssprache); Vergleich gadgetreview/preply: Orai reagiert nicht im Gespräch, Yoodli am besten für realistische Rollenspiele."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://yoodli.ai"
+     },
+     {
+      "shop": "Preise",
+      "url": "https://yoodli.ai/pricing"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Orai",
+    "hersteller": "Orai",
+    "preis_ca_eur": 45,
+    "preis_hinweis": "ca., Stand Nov 2026: Jahresabo je nach Quelle/Land ca. 40–60 $, Lebenslang ca. 100–120 $.",
+    "warum": "Ein günstiger Trainer für vorbereitete Reden und Präsentationen: man nimmt sich auf, die App zählt Füllwörter, misst Tempo, Energie und Klarheit und führt durch kurze Lektionen. Für Referate und Vorträge reicht das oft. Achtung: ausgerichtet auf Englisch (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://orai.com"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/orai-improve-public-speaking/id1203178170"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "VirtualSpeech (VR, Meta Quest)",
+    "hersteller": "VirtualSpeech Ltd. (Großbritannien)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: App im Meta-Store gratis mit Zusatzkäufen (ältere Herstellerangabe ca. 5–8 $/Monat); VR-Brille nötig.",
+    "warum": "Gegen Lampenfieber hilft nur Üben vor Publikum – hier steht man in der VR-Brille wirklich in einem Saal, Konferenzraum oder Interview, mit eigenen Folien und Notizen. Die App bewertet Blickkontakt, Tempo und Füllwörter. Bewertungen sind gemischt (Store ca. 3,4–3,7 Sterne), aber kein Handy-Trainer erzeugt dieses „Ich stehe da vorne“-Gefühl.",
+    "einzigartig": {
+     "was_nur_er_kann": "Üben vor einem räumlichen virtuellen Publikum mit eigenen Folien und Blickkontakt-Bewertung.",
+     "gegenueber": "Yoodli, Orai und Speeko laufen nur am Handy oder Computer, ohne Publikum im Raum.",
+     "beleg": "Meta-Store-Eintrag VirtualSpeech; Steam-Rezension („beste Public-Speaking-App in VR“); Quest Store DB (Kritik an Bedienung und Preis)."
+    },
+    "worauf_die_leute_schwoeren": "Unter VR-Nutzern sinngemäß: „Komisch am Anfang, aber nach ein paar Runden vor dem virtuellen Saal ist das echte Meeting entspannter.“ (aus_wissen)",
+    "links": [
+     {
+      "shop": "Meta Quest Store",
+      "url": "https://www.meta.com/experiences/virtualspeech/3973230756042512/"
+     },
+     {
+      "shop": "Hersteller",
+      "url": "https://virtualspeech.com"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Toastmasters-Club vor Ort",
+     "wofuer": "echtes Publikum, Feedback, auch deutschsprachige Clubs (kein App)",
+     "preis_ca_eur": 120
+    },
+    {
+     "produkt": "Speeko",
+     "wofuer": "Kurse und Auswertung am iPhone (Englisch)",
+     "preis_ca_eur": 65
+    },
+    {
+     "produkt": "Ummo",
+     "wofuer": "gezielt Füllwörter abtrainieren",
+     "preis_ca_eur": 0
+    },
+    {
+     "produkt": "Vocal Image",
+     "wofuer": "Stimmtraining: Klang, Tiefe, Ausdruck",
+     "preis_ca_eur": 60
+    }
+   ],
+   "worauf_achten": [
+    "Funktioniert die Auswertung auf Deutsch?",
+    "Rollenspiel mit Gegenüber oder nur Rede-Analyse?",
+    "Messwerte für Füllwörter, Tempo und Pausen",
+    "Datenschutz: Wo landen Audio- und Videoaufnahmen?",
+    "Zahl der Gratis-Sitzungen vor dem Abo"
+   ],
+   "vermeiden": [
+    "Apps, die nur Englisch auswerten, wenn man auf Deutsch üben will",
+    "„Lebenslang“-Deals über Rabattseiten ohne Update-Zusage",
+    "Nur aufnehmen und nie vor echten Menschen sprechen – die App ersetzt die Bühne nicht"
+   ],
+   "quellen": [
+    {
+     "titel": "Yoodli – Language Localization Overview",
+     "url": "https://support.yoodli.ai/en/articles/15346192-yoodli-language-localization-overview",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Yoodli – Preise",
+     "url": "https://yoodli.ai/pricing",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Yoodli Pricing 2026 (aitoolsbakery)",
+     "url": "https://aitoolsbakery.com/blog/yoodli-pricing-2026/",
+     "art": "presse"
+    },
+    {
+     "titel": "The Best Apps for Becoming a Better Public Speaker",
+     "url": "https://www.gadgetreview.com/?p=383963",
+     "art": "test"
+    },
+    {
+     "titel": "Preply – Best public speaking apps",
+     "url": "https://preply.com/en/blog/best-public-speaking-apps/",
+     "art": "presse"
+    },
+    {
+     "titel": "VirtualSpeech im Meta Quest Store",
+     "url": "https://www.meta.com/experiences/virtualspeech/3973230756042512/",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06 (Preise der KI-Trainer ändern sich schnell)"
+  },
+  {
+   "id": "finanzen-haushaltsbuch",
+   "name": "Finanzen & Haushaltsbuch",
+   "warum_wichtig": "Wer sieht, wohin das Geld fließt, findet vergessene Abos und spart oft hunderte Euro im Jahr – ohne auf etwas Wichtiges zu verzichten.",
+   "gral": {
+    "produkt": "Finanzguru",
+    "hersteller": "dwins GmbH (Frankfurt)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Basis dauerhaft gratis; Plus je nach Angebot ca. 2,99 €/Monat oder 0,99 €/Woche (Anbieter testet unterschiedliche Preise – vor Abschluss genau prüfen).",
+    "warum": "Verbindet alle deutschen Konten und Karten in einer App, sortiert die Ausgaben automatisch und erkennt Verträge und Abos aus den Kontobewegungen. Kündigen geht direkt aus der App – schon in der Gratisversion. Finanztest (11/2023) prüfte 13 Haushaltsbuch-Apps: Apps mit Kontoverknüpfung schnitten besser ab; ein Ratgeber nennt Finanzguru den Testsieger (Ergebnis auf test.de hinter Bezahlschranke, daher nicht selbst bestätigt). Plus bringt Budgets, Prognosen und die ganze Buchungshistorie (gratis: 3 Monate).",
+    "einzigartig": {
+     "was_nur_er_kann": "Erkennt Verträge und Abos automatisch aus den Kontobewegungen und kündigt sie mit wenigen Klicks direkt aus der App – kostenlos.",
+     "gegenueber": "YNAB, MoneyMoney, Banking4 und Actual Budget haben keinen eingebauten Kündigungsservice.",
+     "beleg": "test.de Haushaltsbuch-Apps (11/2023, Kontoverknüpfung besser); Tests von neuebanken.de und giga.de zu Gratisumfang (Multibanking, Vertragserkennung, Kündigungsservice, 1 Budget)."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://finanzguru.de"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/id1214803607"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Banking4 Home",
+    "hersteller": "Subsembly GmbH",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "ca., Stand Nov 2026: Einmalkauf ca. 9,99 € (Android/iOS) bzw. ca. 40 € (Windows) laut konto.org (Stand April 2026); Business/Professional im Abo.",
+    "warum": "Ein Einmalkauf statt Abo: Banking4 spricht per FinTS direkt mit der eigenen Bank, ohne dass die Kontodaten über die Server eines Start-ups laufen (aus_wissen). Kategorien, Budgets, Kassenbuch und Überweisungen auf Android, iPhone, Mac und Windows. Für Leute, die Kontrolle ohne Monatskosten wollen.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://subsembly.com"
+     },
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/de/app/id508439497"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Actual Budget",
+    "hersteller": "Actual Budget (Open-Source-Projekt)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: gratis und Open Source; für Sync ein eigener kleiner Server oder ein günstiger Hoster nötig.",
+    "warum": "Bietet die Umschlag-Methode, für die YNAB berühmt ist („jedem Euro eine Aufgabe geben“), für 0 € statt rund 102 € im Jahr. Die Daten bleiben bei einem selbst. Seit Version 26.6 gibt es (noch als experimentell markiert) automatischen Abruf europäischer Bankkonten über Enable Banking; Version 26.11 erwähnt automatisches Bank-Syncen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die YNAB-Budgetmethode als kostenlose Open-Source-Software, die man selbst betreibt – mit EU-Bankanbindung über Enable Banking.",
+     "gegenueber": "YNAB kostet ca. 102 €/Jahr und bindet deutsche Banken nur teilweise an; Finanzguru und MoneyMoney haben keine echte Umschlag-Budgetierung.",
+     "beleg": "Actual-Doku „Enable Banking“ und Release 26.6.0; YNAB-Preis im App Store (EU ca. 101,99 €/Jahr) und YNAB-Supportseite „Direct Import in Europe“."
+    },
+    "worauf_die_leute_schwoeren": "In r/ynab und r/selfhosted sinngemäß: „Actual ist das, was YNAB früher war – nur kostenlos und mit eigenen Daten“ (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://actualbudget.org"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "YNAB",
+     "wofuer": "die Budget-Methode mit Kursen und Community; deutsche Banken nur teilweise",
+     "preis_ca_eur": 102
+    },
+    {
+     "produkt": "MoneyMoney (Mac)",
+     "wofuer": "Mac-Banking-Klassiker, seit 09/2026 79,99 € einmalig; Entwicklung 2026 zeitweise ins Stocken geraten",
+     "preis_ca_eur": 80
+    },
+    {
+     "produkt": "Outbank",
+     "wofuer": "Multibanking im Abo",
+     "preis_ca_eur": 50
+    },
+    {
+     "produkt": "Tabellenkalkulation",
+     "wofuer": "volle Kontrolle, null Kosten, aber Handarbeit",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Verbindung zu deutschen Banken (FinTS/PSD2) zuverlässig?",
+    "Wo liegen die Daten, wer verdient woran?",
+    "Automatische Kategorien und Vertragserkennung",
+    "Einmalkauf oder Abo – über Jahre gerechnet",
+    "Export als CSV, falls man wechselt"
+   ],
+   "vermeiden": [
+    "Apps, die Daten an Dritte weitergeben – Finanztest bemängelte das z. B. bei Money Manager (Note 3,1)",
+    "Plus-Abos abschließen, ohne den angezeigten Preis zu prüfen (Finanzguru testet verschiedene Preise)",
+    "Bank-PIN oder TAN in Apps unbekannter Herkunft eingeben"
+   ],
+   "quellen": [
+    {
+     "titel": "test.de – Haushaltsbuch per App (13 Apps)",
+     "url": "https://www.test.de/Haushaltsbuch-App-Test-5600647-0/",
+     "art": "test"
+    },
+    {
+     "titel": "test.de Presse – Budgetplaner mit Kontoverknüpfung besser",
+     "url": "https://www.test.de/presse/pressemitteilungen/Haushaltsbuch-per-App-Budgetplaner-mit-Kontoverknuepfung-besser-6053771-0/",
+     "art": "test"
+    },
+    {
+     "titel": "neuebanken.de – Finanzguru Test",
+     "url": "https://www.neuebanken.de/finanzguru-test/",
+     "art": "test"
+    },
+    {
+     "titel": "konto.org – Banking 4",
+     "url": "https://www.konto.org/software/banking-4/",
+     "art": "presse"
+    },
+    {
+     "titel": "ifun.de – MoneyMoney verdoppelt Preis",
+     "url": "https://www.ifun.de/moneymoney-verdoppelt-preis-support-weiter-unter-druck-287998/",
+     "art": "presse"
+    },
+    {
+     "titel": "Actual Budget – Enable Banking",
+     "url": "https://actualbudget.org/docs/advanced/bank-sync/enable-banking",
+     "art": "hersteller"
+    },
+    {
+     "titel": "YNAB – Direct Import in Europe",
+     "url": "https://support.ynab.com/en_us/direct-import-in-europe-Syae1z_A9.md",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-01 (neuer Finanztest möglich, MoneyMoney-Entwicklung)"
+  },
+  {
+   "id": "krypto-wallet",
+   "name": "Krypto-Hardware-Wallet (allgemein, keine Anlageberatung)",
+   "warum_wichtig": "Wer Kryptowährungen besitzt, sollte die Schlüssel selbst halten – ein Hardware-Wallet hält sie offline und damit außer Reichweite von Schadsoftware und Börsenpleiten.",
+   "gral": {
+    "produkt": "Trezor Safe 5",
+    "hersteller": "SatoshiLabs / Trezor (Tschechien)",
+    "preis_ca_eur": 169,
+    "preis_hinweis": "ca., Stand Nov 2026: offizieller Preis ca. 169 € (Händler Juli 2026); auch als Bitcoin-only-Version.",
+    "warum": "Kombiniert, was in Krypto-Foren am meisten zählt: vollständig quelloffene Firmware, ein zertifizierter Sicherheitschip (EAL6+), Farb-Touchscreen mit Vibrations-Rückmeldung und eine einfache App. Mehrere Vergleiche 2026 nennen ihn die beste Wahl für die meisten – gleiche Grundsicherheit wie das teurere Safe 7.",
+    "einzigartig": {
+     "was_nur_er_kann": "Mehrteiliges Backup (Shamir/„Multi-share“): Die Wiederherstellung wird z. B. auf 3 Zettel verteilt, von denen 2 reichen – ein einzelner gefundener Zettel nützt einem Dieb nichts.",
+     "gegenueber": "Ledger und BitBox sichern nur über eine einzelne Wörterliste; Ledger bietet stattdessen den bezahlten Cloud-Dienst „Recover“ (aus_wissen).",
+     "beleg": "BTC-ECHO-Test Trezor Safe 5 (169 €); Händler-/Verzeichniseinträge mit „Shamir-Backup“ bzw. „multi-share backup“; Cointelegraph-Vergleich 2026."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://trezor.io/trezor-safe-5"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Trezor+Safe+5"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Trezor Safe 3",
+    "hersteller": "SatoshiLabs / Trezor",
+    "preis_ca_eur": 79,
+    "preis_hinweis": "ca., Stand Nov 2026: rund 79 € (Test 2026, nur eine Quelle).",
+    "warum": "Gleiche quelloffene Trezor-Software und ebenfalls ein Sicherheitschip (aus_wissen), aber mit kleinem Display und Tasten statt Touchscreen. Für weniger als die Hälfte des Safe 5 bekommt man den Kern dessen, worauf es ankommt: Schlüssel offline, Bestätigung am Gerät.",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://trezor.io/trezor-safe-3"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=Trezor+Safe+3"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "BitBox02 Nova",
+    "hersteller": "BitBox Swiss (Schweiz)",
+    "preis_ca_eur": 175,
+    "preis_hinweis": "ca., Stand Nov 2026: ca. 175 € (Multi- und Bitcoin-only-Edition gleich teuer); erste Generation ca. 149 €.",
+    "warum": "Kaum teurer als das Safe 5, aber mit einem zusätzlichen verschlüsselten Backup auf microSD-Karte, Bluetooth und iPhone-Unterstützung, kratzfestem Glas-OLED und in der Schweiz entwickelt. Die Bitcoin-only-Version hat weniger Code und damit weniger Angriffsfläche. Die 24 Wörter auf Papier oder Stahl sollte man trotzdem zusätzlich aufbewahren.",
+    "einzigartig": {
+     "was_nur_er_kann": "Backup und Wiederherstellung über eine verschlüsselte microSD-Karte direkt im Gerät – zusätzlich zur Wörterliste.",
+     "gegenueber": "Trezor und Ledger sichern nur über Wörterlisten (Ledger zusätzlich über den kostenpflichtigen Cloud-Dienst Recover).",
+     "beleg": "Cointelegraph-Review BitBox02; Freenance-Review 2026; niederländischer Test mit Herstellerpreis 175 € (Stand 01.11.2026)."
+    },
+    "worauf_die_leute_schwoeren": "In r/Bitcoin sinngemäß: „BitBox02 Bitcoin-only ist die schlichte, sichere Wahl – Trezor, wenn man Open Source plus viele Coins will.“ (aus_wissen)",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://bitbox.swiss"
+     },
+     {
+      "shop": "Amazon.de (Suche)",
+      "url": "https://www.amazon.de/s?k=BitBox02+Nova"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Trezor Safe 7",
+     "wofuer": "prüfbarer Sicherheitschip TROPIC01, Post-Quanten-Signaturen für Firmware",
+     "preis_ca_eur": 249
+    },
+    {
+     "produkt": "Ledger Nano X / Flex",
+     "wofuer": "sehr viele Coins, Bluetooth – Firmware nicht quelloffen",
+     "preis_ca_eur": 130
+    },
+    {
+     "produkt": "Coldcard",
+     "wofuer": "Bitcoin-only für Fortgeschrittene, komplett offline nutzbar",
+     "preis_ca_eur": 180
+    }
+   ],
+   "worauf_achten": [
+    "Nur direkt beim Hersteller oder autorisierten Händlern kaufen",
+    "Quelloffene Firmware und Sicherheitschip",
+    "Wörterliste auf Papier oder Stahl, niemals als Foto oder in der Cloud",
+    "Unterstützt das Gerät die Coins, die man wirklich hat?",
+    "Gute Begleit-App ohne Zwang zu Konto oder Cloud"
+   ],
+   "vermeiden": [
+    "Gebrauchte Geräte oder Geräte mit beiliegender „vorausgefüllter“ Wörterliste – klassischer Betrug",
+    "Wörter digital speichern (Foto, Notiz-App, Mail)",
+    "Gefälschte Wallet-Apps und Support-„Mitarbeiter“, die nach den Wörtern fragen",
+    "Nach dem Ledger-Kundendatenleck 2020 kursieren bis heute Phishing-Briefe und -Mails (aus_wissen)"
+   ],
+   "quellen": [
+    {
+     "titel": "Cointelegraph – Crypto hardware wallets compared for 2026",
+     "url": "https://cointelegraph.com/news/crypto-hardware-wallets-compared-for-2026",
+     "art": "test"
+    },
+    {
+     "titel": "BTC-ECHO – Trezor Safe 5 Test und Erfahrungen",
+     "url": "https://www.btc-echo.de/reviews/erfahrungen/trezor-safe-5-test-und-erfahrungen/",
+     "art": "test"
+    },
+    {
+     "titel": "BTC-ECHO – Bitcoin-Wallet-Vergleich 2026",
+     "url": "https://www.btc-echo.de/news/bitcoin-wallet-vergleich-2026-223535/",
+     "art": "presse"
+    },
+    {
+     "titel": "Trezor – Safe 7 (TROPIC01, Post-Quanten)",
+     "url": "https://trezor.io/trezor-safe-7",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Cointelegraph – BitBox02 Review",
+     "url": "https://cointelegraph.com/learn/articles/bitbox02-review",
+     "art": "test"
+    },
+    {
+     "titel": "Freenance – BitBox02 Review 2026",
+     "url": "https://freenance.io/products/bitbox02-review-2026-swiss-hardware-wallet-bitcoin-only-multi-asset/",
+     "art": "presse"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-03 (neue Modelle, Preise)"
+  },
+  {
+   "id": "krypto-tracker-steuer",
+   "name": "Krypto-Portfolio-Tracker & Steuer (allgemein, keine Anlage- oder Steuerberatung)",
+   "warum_wichtig": "Seit 1.1.2026 melden Krypto-Anbieter Kundendaten nach DAC8 an die Steuerbehörden – die eigenen Aufzeichnungen müssen also zu dem passen, was das Finanzamt ohnehin sieht.",
+   "gral": {
+    "produkt": "Blockpit",
+    "hersteller": "Blockpit AG (Österreich)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Portfolio-Tracking gratis; Steuerreport je nach Anzahl der Transaktionen ca. 49–549 € pro Steuerjahr.",
+    "warum": "Auf das deutsche und österreichische Steuerrecht zugeschnitten: zeigt, welche Bestände schon länger als ein Jahr gehalten werden (in Deutschland nach § 23 EStG dann in der Regel steuerfrei), füllt die Anlage SO vor und exportiert für WISO Steuer. Deutsche Oberfläche. Beim BTC-ECHO Community Award vorne mit 4,6 von 5 Sternen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Haltefrist-Ansicht, die für jeden Bestand zeigt, ab welchem Tag ein Verkauf nach deutscher Ein-Jahres-Regel steuerfrei wäre – plus vorausgefüllte Anlage SO und WISO-Export.",
+     "gegenueber": "Internationale Tracker wie CoinStats, Delta oder CoinGecko kennen die deutsche Haltefrist nicht; Koinly kann deutsche Berichte, ist aber weniger auf DACH ausgerichtet (aus_wissen).",
+     "beleg": "Tangem-Ratgeber und KoinX zu Krypto-Steuertools in Deutschland 2026; BTC-ECHO Community Award; CoinTracker-Steuerleitfaden Deutschland 2026 (DAC8)."
+    },
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.blockpit.io"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "CoinGecko (App)",
+    "hersteller": "CoinGecko",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Portfolio-Funktion gratis (aus_wissen).",
+    "warum": "Wer nur sehen will, was die eigenen Bestände wert sind, trägt sie in der kostenlosen CoinGecko-App von Hand ein – ganz ohne Börsen-Schlüssel oder Wallet-Verknüpfung. Unabhängige Kursdaten zu Tausenden Coins, Preisalarme (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://www.coingecko.com"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "rotki",
+    "hersteller": "Rotki Solutions GmbH (Open Source)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "ca., Stand Nov 2026: Kern gratis (AGPL-3.0); Premium mit Sync und mehr Grenzen je nach Quelle ab ca. 9 €/Monat.",
+    "warum": "Läuft auf dem eigenen Computer, die Datenbank ist mit AES-256 verschlüsselt, und Wallet-Adressen, Kontostände und Handelsdaten landen nie auf einem fremden Server. Trotzdem: Börsen, Wallets, DeFi und Staking, mit einstellbarer Gewinn-/Verlust-Rechnung für Steuer-Exporte.",
+    "einzigartig": {
+     "was_nur_er_kann": "Komplette Portfolio- und Steuerauswertung, ohne dass Adressen und Bestände je beim Anbieter gespeichert werden – quelloffen und lokal.",
+     "gegenueber": "Blockpit, CoinTracking, Koinly und CoinStats verarbeiten alle Daten in ihrer eigenen Cloud.",
+     "beleg": "rotki-Doku Premium; stateofsurveillance-Eintrag (SQLCipher, AES-256, AGPL-3.0); Gate-Wiki rotki Review."
+    },
+    "worauf_die_leute_schwoeren": "In datenschutzbewussten Krypto-Foren sinngemäß: „Wer seine ganze Wallet-Historie keinem Start-up geben will, nimmt rotki“ (aus_wissen).",
+    "links": [
+     {
+      "shop": "Hersteller",
+      "url": "https://rotki.com"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "CoinTracking",
+     "wofuer": "Finanzwissen-Testsieger 2026 (92 %), viele Börsen, ab ca. 39 €/Jahr",
+     "preis_ca_eur": 39
+    },
+    {
+     "produkt": "Koinly",
+     "wofuer": "international, viele Länder",
+     "preis_ca_eur": 50
+    },
+    {
+     "produkt": "Divly",
+     "wofuer": "schnellster Weg zum deutschen Steuerbericht",
+     "preis_ca_eur": 50
+    },
+    {
+     "produkt": "CoinStats",
+     "wofuer": "Tracking mit sehr vielen DeFi-Protokollen",
+     "preis_ca_eur": 0
+    }
+   ],
+   "worauf_achten": [
+    "Deutsche Steuerlogik: Haltefrist, FIFO, Anlage SO",
+    "Importe für die eigenen Börsen und Wallets",
+    "Preis nach Zahl der Transaktionen im Steuerjahr",
+    "Börsen-Schlüssel nur mit Leserechten anlegen",
+    "Export für Steuerberater"
+   ],
+   "vermeiden": [
+    "Börsen-API-Schlüssel mit Handels- oder Auszahlungsrechten in einen Tracker eintragen",
+    "Unbekannte Tracker-Apps aus Werbeanzeigen (Phishing-Gefahr)",
+    "Den Steuerbericht ungeprüft übernehmen – Fehler bei Importen sind häufig"
+   ],
+   "quellen": [
+    {
+     "titel": "Tangem – Top 10 Crypto Tax Reporting Tools in Germany (2026)",
+     "url": "https://tangem.com/en/blog/post/crypto-tax-tools-germany/",
+     "art": "presse"
+    },
+    {
+     "titel": "CoinTracker – Germany Crypto Tax Guide 2026",
+     "url": "https://cointracker.io/blog/germany-crypto-tax-guide",
+     "art": "presse"
+    },
+    {
+     "titel": "Finanzwissen – Krypto-Steuer-Tools im Vergleich",
+     "url": "https://finanzwissen.de/vergleich/krypto-steuer-tools/",
+     "art": "test"
+    },
+    {
+     "titel": "BTC-ECHO – Community Award Krypto-Steuer-Tools",
+     "url": "https://www.btc-echo.de/news/btc-echo-community-award-die-besten-krypto-steuer-tools-165400/",
+     "art": "presse"
+    },
+    {
+     "titel": "rotki – Premium-Doku",
+     "url": "https://docs.rotki.com/premium/",
+     "art": "hersteller"
+    },
+    {
+     "titel": "stateofsurveillance – rotki",
+     "url": "https://stateofsurveillance.org/resources/rotki/",
+     "art": "presse"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-02 (Steuersaison, Preise, DAC8-Praxis)"
+  }
+ ]
+}

@@ -20,5 +20,10 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
   (Wikipedia-API 429 häufig; colimit=max nötig; holt nur Fehlende nach)
 - (7) F/bau-werkzeug/musik_hilfe.py (SUCH-Links, datum, Filter-Tags, Belegstufen) + musik_daten.py (daten/bohlen.json, daten/alphaville.json)
 - (8) adapter_bohlen.py fertig: normalisiere -> FEHLT 0 (7 Bereiche, 13 Wusstest-Karten). Staubelsbad bewusst nicht auf der Seite.
+- (9) themen/bohlen.json + alphaville.json, themen/zeichne_musik.py -> *-buehne.svg/*-icon.svg (Kassette/Memphis; Sternenhimmel/Stadt/Mondsichel)
+  ACHTUNG: themen/zeichne.py überschreibt alf-buehne.svg (vorbestehend) -> nicht laufen lassen bzw. danach aus _vorher-musik zurückholen (erledigt, Hinweis in zeichne.py)
+- (10) bohlen gebaut (baue.py . bohlen): 7 Bereiche, 1696 Einträge, ~820 KB (gz Daten ~80 KB); Screens ok, Karte ok. Koordinaten 83/84 (nur Burbank fehlt).
+- (11) musik_hilfe.marken_raus (TikTok/YouTube/setlist.fm/… in Fließtexten umschreiben), in adapter_bohlen eingebaut, FEHLT 0
 ## Nächster Schritt
-- themen/bohlen.json + SVG (zeichne_musik.py), dann bauen + im Browser ansehen; danach adapter_alphaville.py
+- adapter_alphaville.py schreiben (Struktur: steckbrief, zeitleiste, gold, diskografie, mitwirkungen, konzerte, quellen), bauen, ansehen
+- danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder

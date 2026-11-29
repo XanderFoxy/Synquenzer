@@ -1,0 +1,2395 @@
+{
+  "bereich": "Umdenker – Musik und Klang",
+  "art": "umdenker",
+  "stand": "Nov 2026",
+  "beschreibung": "Produkte, die ein Konzept, das längst funktionierte, aus einer ganz neuen Richtung bedienbar gemacht haben – und genau damit gegen ihre Konkurrenz gewonnen (oder ehrlich: verloren) haben. Je Eintrag: das Umdenken, das ausschlaggebende Argument, was daraus wurde und wer es heute am besten umsetzt.",
+  "erstellt": "2026-11-29",
+  "felder_hinweis": "preis_ca_eur = heutiger Euro-Preis, null wenn nicht belegt (dann preis_hinweis lesen). ergebnis: erfolg | teilerfolg | misserfolg. erbe_kauf = konkrete Kauf-Empfehlung zum heutigen Erben.",
+  "methodik": "WebSearch in Fachpresse (Sound On Sound, MusicRadar, MusicTech, CDM, Engadget), Wikipedia/Britannica, Herstellerseiten, Behörden-Meldungen (FDA via Presse), Testseiten (rtings) und Musiker-Foren (Elektronauts). Reddit nicht direkt abrufbar. Keine Affiliate-Links. Eigene Formulierungen.",
+  "hinweise": [
+    "Ergebnis ehrlich bewertet: Der Erfinder gewinnt nicht immer (ROLI, TR-808 als Produkt, OP-Z ohne Display).",
+    "Euro-Preise nur, wo belegt; sonst null mit preis_hinweis.",
+    "Wo ein ‚Erster‘-Anspruch nicht eindeutig ist (EssenceFM, djay Neural Mix, Melodyne DNA), steht das in sicherheit_hinweis."
+  ],
+  "kategorien": [
+    {
+      "id": "fm-synthesizer",
+      "name": "FM-Synthesizer",
+      "warum_wichtig": "FM-Synthese klingt glasklar, metallisch und lebendig, galt aber 40 Jahre lang als kaum programmierbar.",
+      "gral": {
+        "produkt": "Kodamo EssenceFM (MKII)",
+        "hersteller": "Kodamo (Frankreich)",
+        "jahr": 2020,
+        "preis_ca_eur": 1300,
+        "preis_hinweis": "ca. 1.090–1.300 € je nach Händler, Stand Nov 2026",
+        "erhaeltlich": true,
+        "warum": "Sechs Operatoren, bis zu 300 Stimmen, dazu klassische Filter wie bei einem analogen Synth. Der große Touchscreen zeigt Operatoren, Hüllkurven und Wellenformen als Grafik, die man direkt mit dem Finger verändert; eigene Wellenformen lassen sich zeichnen, MPE wird unterstützt.",
+        "einzigartig": {
+          "was_nur_er_kann": "FM wird sichtbar: Man zieht Hüllkurven und Operator-Verhältnisse auf dem Bildschirm, statt Zahlenkolonnen auf einem Zwei-Zeilen-Display abzuarbeiten.",
+          "gegenueber": "Yamaha DX7 (1983): Dutzende Parameter über Folientasten und einen einzigen Datenschieber – berühmt für den Klang, berüchtigt für die Bedienung.",
+          "beleg": "Perfect Circuit nennt die Touch-Oberfläche ‚intuitiv, macht FM-Programmierung schnell und einfach‘; Bonedo-Test 4,5/5 lobt die extrem reaktionsschnelle Touch-Bedienung; Thomann-Kunden 4,6/5."
+        },
+        "links": [
+          {
+            "shop": "Perfect Circuit (Händler)",
+            "url": "https://www.perfectcircuit.com/kodamo-essence-fm.html"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Kodamo+EssenceFM"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Kodamo+EssenceFM"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "FM-Klänge entstehen aus Zahlen (Frequenzverhältnisse, Modulationstiefen, achtstufige Hüllkurven), die man blind über Menüs eingibt. Ergebnis: Die meisten DX7-Besitzer nutzten nur Werks-Presets.",
+        "neuer_ansatz": "Ein Touchscreen als ‚Fenster‘ in die Klangerzeugung plus Drehregler, und hinter der FM ein vertrauter subtraktiver Filter – man kann wie bei einem Analog-Synth arbeiten und FM dosiert dazunehmen.",
+        "ausschlaggebendes_argument": "Man sieht, was man hört. Wer nie FM verstanden hat, kann hier ausprobieren und sofort erkennen, welcher Operator was macht.",
+        "was_daraus_wurde": "Ehrlich: ein gefeiertes Nischenprodukt einer kleinen, 2019 gegründeten Firma, kein Massenerfolg. ‚Der erste bedienbare FM-Synth‘ ist eher Gefühl als Tatsache – zur selben Zeit gingen Korg (opsix, 2021, Operator-Mischpult mit Fadern) und Elektron (Digitone, 2018, vereinfachte FM mit wenigen Makros) dasselbe Problem auf anderen Wegen an. Kodamo hat später mit VFM37/VFM61 eigene Keyboard-Synths nachgelegt.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Wer FM wirklich verstehen und gestalten will: EssenceFM (bester Überblick am Bildschirm). Wer günstig und mit Tasten einsteigen will: Korg opsix mk II (Operator-Fader, deutlich billiger). Wer FM im Groove-Kontext will: Elektron Digitone II.",
+        "erbe_kauf": {
+          "produkt": "Kodamo EssenceFM MKII",
+          "preis_ca_eur": 1300,
+          "empfehlung": "Für alle, die FM wirklich sehen und gestalten wollen. Günstiger mit Tastatur: Korg opsix mk II (Preis vor Kauf prüfen)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Korg opsix mk II",
+          "wofuer": "FM mit Operator-Mischpult und Tastatur, günstiger Einstieg",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Elektron Digitone II",
+          "wofuer": "FM in einer Groovebox mit Elektron-Sequencer",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Yamaha DX7 (gebraucht) / Dexed (gratis Plugin)",
+          "wofuer": "Original-FM; Dexed bildet den DX7 kostenlos am Computer mit grafischem Editor nach",
+          "preis_ca_eur": 0
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MusicRadar: EssenceFM – 300-Stimmen-Synth, FM-Hardware der Zukunft",
+          "url": "https://musicradar.com/news/essencefm-is-a-300-voice-synth-that-looks-like-the-fm-hardware-of-the-future",
+          "art": "presse"
+        },
+        {
+          "titel": "Perfect Circuit: Kodamo Essence FM MKII",
+          "url": "https://www.perfectcircuit.com/kodamo-essence-fm.html",
+          "art": "presse"
+        },
+        {
+          "titel": "Bonedo: Test Kodamo EssenceFM",
+          "url": "https://www.bonedo.de/?p=553430",
+          "art": "test"
+        },
+        {
+          "titel": "Thomann: Kundenbewertungen EssenceFM MKII",
+          "url": "https://www.thomann.co.uk/kodamo_essence_fm_mkii_reviews.htm",
+          "art": "test"
+        },
+        {
+          "titel": "MATRIXSYNTH: Superbooth 20HE – Kodamo EssenceFM",
+          "url": "https://www.matrixsynth.com/2020/04/superbooth-20he-new-kodamo-essensefm.html",
+          "art": "presse"
+        },
+        {
+          "titel": "Elektronauts-Forum: Kodamo EssenceFM (Nutzer-Vergleich mit Yamaha FS1R)",
+          "url": "https://www.elektronauts.com/t/kodamo-essencefm/96116?page=2",
+          "art": "reddit"
+        },
+        {
+          "titel": "MusicTech: Big Review Korg opsix (DX7 als ‚Programmier-Albtraum‘)",
+          "url": "https://musictech.com/reviews/hardware-instruments/the-big-review-korg-opsix/",
+          "art": "test"
+        },
+        {
+          "titel": "Sound On Sound: Korg opsix Test (Feb. 2021)",
+          "url": "https://www.soundonsound.com/reviews/korg-opsix",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "sicherheit_hinweis": "‚Erster bedienbarer FM-Synth‘ ist umstritten: Korg opsix (2021) und Elektron Digitone (2018) verfolgten zeitgleich dasselbe Ziel; kein unabhängiger Großtest (z. B. Sound On Sound) zum EssenceFM gefunden.",
+      "neu_pruefen": "2027-06 (Preis/Verfügbarkeit Kodamo prüfen)"
+    },
+    {
+      "id": "sequencer-parameter-locks",
+      "name": "Step-Sequencer / Drumcomputer",
+      "warum_wichtig": "Der Sequencer bestimmt, ob ein Beat lebt oder nach Maschine klingt.",
+      "gral": {
+        "produkt": "Elektron Parameter-Locks (eingeführt mit dem Machinedrum SPS-1)",
+        "hersteller": "Elektron (Schweden)",
+        "jahr": 2001,
+        "preis_ca_eur": 1000,
+        "preis_hinweis": "heute am besten im Digitakt II, ca. 945–1.049 €, Stand Nov 2026",
+        "erhaeltlich": true,
+        "warum": "Jeder einzelne Schritt eines Musters kann eigene Werte für praktisch jeden Klangparameter speichern – Filter, Tonhöhe, Hall, sogar ein anderes Sample. Dadurch wird der Sequencer selbst zum Sounddesign-Werkzeug.",
+        "einzigartig": {
+          "was_nur_er_kann": "Klangänderungen werden an den Schritt ‚genagelt‘: Taste halten, Regler drehen, fertig – ohne Automationskurven, ohne Computer.",
+          "gegenueber": "Klassische Step-Sequencer (z. B. Roland TR-Reihe): nur an/aus plus Akzent; Klangänderungen musste man live von Hand drehen oder in der DAW automatisieren.",
+          "beleg": "Perfect Circuit: Der Machinedrum führte 2001 die Elektron-Sequencer-Idee ein, auf die jedes spätere Elektron-Gerät aufbaut; das Machinedrum-Handbuch nennt Parameter-Locks eine ‚Geheimwaffe‘."
+        },
+        "links": [
+          {
+            "shop": "Elektron (Hersteller)",
+            "url": "https://www.elektron.se/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Elektron+Digitakt+II"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Elektron+Digitakt+II"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Sequencer speichern Noten; der Klang bleibt pro Spur gleich.",
+        "neuer_ansatz": "Der Sequencer speichert Klang-Zustände pro Schritt.",
+        "ausschlaggebendes_argument": "Ein 16-Schritt-Muster kann klingen wie 16 verschiedene Instrumente – lebendige, sich verändernde Beats in einer kleinen Kiste.",
+        "was_daraus_wurde": "Großer Erfolg: Parameter-Locks wurden das Markenzeichen von Elektron und sind in allen Geräten seit 2001 drin. Ähnliche Ideen tauchen heute in vielen Grooveboxen auf, oft unter anderem Namen. Vorläufer gab es (Forum-Diskussionen nennen Yamaha RY30 und nanoloop), aber erst Elektron machte es zum Bedienprinzip.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Elektron Digitakt II (Sampler, 16 Spuren) – die reinste Form des Konzepts. Für Klangsynthese: Digitone II oder Syntakt.",
+        "erbe_kauf": {
+          "produkt": "Elektron Digitakt II",
+          "preis_ca_eur": 1000,
+          "empfehlung": "Reinste Form der Parameter-Locks: Sampler mit 16 Stereo-Spuren."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Elektron Syntakt",
+          "wofuer": "Drum- und Synth-Maschine mit Parameter-Locks",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Teenage Engineering OP-XY",
+          "wofuer": "Step-Komponenten und Sequencer-Tricks in edlem Taschenformat",
+          "preis_ca_eur": 2080
+        },
+        {
+          "produkt": "Polyend Play+",
+          "wofuer": "Sample- und Synth-Groovebox mit Schritt-Effekten",
+          "preis_ca_eur": 800
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Perfect Circuit: Elektron Syntakt (Geschichte des Elektron-Sequencers)",
+          "url": "https://perfectcircuit.com/signal/elektron-syntakt",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Die Geschichte von Elektron in 10 Geräten",
+          "url": "https://musicradar.com/news/story-of-elektron",
+          "art": "presse"
+        },
+        {
+          "titel": "Elektron: Machinedrum-Handbuch OS 1.63 (PDF)",
+          "url": "https://www.elektron.se/wp-content/uploads/2024/09/machinedrum_manual_OS1.63.pdf",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Elektronauts-Forum: The History of P-Locking",
+          "url": "https://www.elektronauts.com/t/the-history-of-p-locking/98234",
+          "art": "reddit"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "daw-session-ansicht",
+      "name": "Musikprogramme (DAW) für Live-Auftritte",
+      "warum_wichtig": "Wer mit dem Computer auftritt, braucht ein Programm, das sich wie ein Instrument spielen lässt.",
+      "gral": {
+        "produkt": "Ableton Live – Session-Ansicht",
+        "hersteller": "Ableton (Berlin)",
+        "jahr": 2001,
+        "preis_ca_eur": 279,
+        "preis_hinweis": "Live 12 Intro 79 € / Standard 279 € / Suite 599 €; Live 13 ist für Anfang 2027 angekündigt, Käufe von Live 12 bekommen das Upgrade gratis (Stand Nov 2026)",
+        "erhaeltlich": true,
+        "warum": "Statt eines Zeitstrahls von links nach rechts gibt es ein Raster aus ‚Clips‘, die man in beliebiger Reihenfolge startet. Alles läuft automatisch im Takt, Audio wird passend gedehnt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein Song wird nicht abgespielt, sondern live zusammengesetzt – jede Kombination aus Loops ist sofort hörbar und bleibt synchron.",
+          "gegenueber": "Cubase, Logic, Pro Tools (2001): rein linear, Wiedergabe von Anfang bis Ende wie ein Tonband.",
+          "beleg": "MusicRadar (20 Jahre Live) und Wikipedia: Version 1.0 am 30.10.2001; die Session-Ansicht erlaubte erstmals, sich vom linearen Abspielen zu lösen."
+        },
+        "links": [
+          {
+            "shop": "Ableton (Hersteller)",
+            "url": "https://www.ableton.com/de/live/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Ableton+Live+12"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Musiksoftware = digitales Mehrspur-Tonband.",
+        "neuer_ansatz": "Musiksoftware = Instrument zum Improvisieren; das Tonband (Arrangement) ist nur noch eine zweite Ansicht.",
+        "ausschlaggebendes_argument": "Die Gründer (Monolake: Gerhard Behles, Robert Henke) bauten es für ihre eigenen Live-Sets – das Werkzeug kam aus der Bühnenpraxis, nicht aus dem Studio.",
+        "was_daraus_wurde": "Riesenerfolg; Live ist Standard für elektronische Live-Musik. Das Clip-Raster wurde kopiert (z. B. Bitwig, Logic Live Loops) und hat eine eigene Hardware-Gattung erzeugt (Launchpad, Push).",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Ableton Live 12 Standard (jetzt kaufen = Live 13 gratis). Ohne Computer: Ableton Move (ca. 450–500 €) oder Push 3 Standalone.",
+        "erbe_kauf": {
+          "produkt": "Ableton Live 12 Standard",
+          "preis_ca_eur": 279,
+          "empfehlung": "Jetzt kaufen – das Upgrade auf Live 13 (Anfang 2027) ist inklusive."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Bitwig Studio 6",
+          "wofuer": "Clip-Raster plus starke Modulation",
+          "preis_ca_eur": 399
+        },
+        {
+          "produkt": "Logic Pro (Mac) – Live Loops",
+          "wofuer": "Clip-Raster im Apple-Programm, Einmalkauf",
+          "preis_ca_eur": 230
+        },
+        {
+          "produkt": "Ableton Move",
+          "wofuer": "Live-Prinzip als kleine Standalone-Kiste",
+          "preis_ca_eur": 499
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Ableton Live",
+          "url": "https://en.wikipedia.org/wiki/Ableton_Live",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: 20 Jahre Ableton Live – erzählt von Gründern und Entwicklern",
+          "url": "https://www.musicradar.com/news/story-of-ableton-live-at-20",
+          "art": "presse"
+        },
+        {
+          "titel": "Robert Henke: Ableton Live (eigene Seite)",
+          "url": "https://roberthenke.com/technology/ableton_live.html",
+          "art": "hersteller"
+        },
+        {
+          "titel": "zplane-Interview mit Gerhard Behles",
+          "url": "https://products.zplane.de/blog/gerhard-behles-interview-ableton",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "2027-03 (Live 13 erschienen?)"
+    },
+    {
+      "id": "tragbare-workstation",
+      "name": "Tragbare Musik-Workstations",
+      "warum_wichtig": "Ein Gerät, mit dem man unterwegs ganze Stücke baut, ohne Laptop.",
+      "gral": {
+        "produkt": "Teenage Engineering OP-1 (heute OP-1 Field)",
+        "hersteller": "Teenage Engineering (Schweden)",
+        "jahr": 2011,
+        "preis_ca_eur": 1890,
+        "preis_hinweis": "OP-1 Field ca. 1.890 € (Thomann), Launch 2022 für 1.999 $",
+        "erhaeltlich": true,
+        "warum": "Synthesizer, Sampler, Effekte, Sequencer und ein ‚Tonband‘-Recorder mit Akku in einem flachen Alu-Gehäuse. Man nimmt auf wie auf eine Bandmaschine statt Spuren und Dateien zu verwalten.",
+        "einzigartig": {
+          "was_nur_er_kann": "Die Bandmaschinen-Metapher (Spulen, Schneiden, Bandmodi) macht Aufnehmen spielerisch und schnell – Entscheidungen statt endlosem Editieren.",
+          "gegenueber": "Laptop mit DAW (unendlich viele Möglichkeiten, aber Menüs und Ablenkung) und frühere Grooveboxen (nur Muster, keine Aufnahme ganzer Songs).",
+          "beleg": "Sound On Sound und MusicRadar testeten den OP-1 Field; Perfect Circuit: Field verbessert ‚fast jeden Aspekt‘ des Originals; gearnews beschreibt die Bandmodi."
+        },
+        "links": [
+          {
+            "shop": "Teenage Engineering (Hersteller)",
+            "url": "https://teenage.engineering/products/op-1"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=OP-1+Field"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Teenage+Engineering+OP-1+Field"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Mobile Musikgeräte = Spielzeug oder abgespeckte Studiogeräte.",
+        "neuer_ansatz": "Bewusste Begrenzung (vier Spuren, Bandlogik, Farben statt Text) als kreativer Vorteil – ein Instrument mit Charakter statt Werkzeugkasten.",
+        "ausschlaggebendes_argument": "Man macht tatsächlich Musik statt zu klicken – überall, mit Akku.",
+        "was_daraus_wurde": "Kultgerät mit treuer Fangemeinde. Als die Produktion 2018 stoppte, stiegen Gebrauchtpreise in den vierstelligen Bereich; 2019 kam es teurer zurück, der Field (2022) wurde für seinen Preis viel kritisiert (MusicRadar: Preis eigentlich nicht wert, gearnews: Preis schreckt ab).",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Wer das Original-Gefühl will: OP-1 Field. Wer weniger ausgeben will: andere ‚Taschenstudios‘ wie Dirtywave M8 oder Polyend Tracker+ (Tracker-Prinzip, weniger verspielt).",
+        "erbe_kauf": {
+          "produkt": "Teenage Engineering OP-1 Field",
+          "preis_ca_eur": 1890,
+          "empfehlung": "Wenn Charakter und Spaß wichtiger sind als Preis-Leistung; gebraucht deutlich günstiger."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Dirtywave M8",
+          "wofuer": "Tracker im Taschenformat, sehr tief",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Polyend Tracker+",
+          "wofuer": "Tracker-Groovebox mit Synths",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Teenage Engineering EP-133 K.O. II",
+          "wofuer": "günstiger Sampler im Taschenrechner-Look",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MusicRadar: Test Teenage Engineering OP-1 Field",
+          "url": "https://www.musicradar.com/reviews/teenage-engineering-op-1-field",
+          "art": "test"
+        },
+        {
+          "titel": "Sound On Sound: Teenage Engineering OP-1 Field",
+          "url": "https://www.soundonsound.com/reviews/teenage-engineering-op-1-field",
+          "art": "test"
+        },
+        {
+          "titel": "Perfect Circuit: OP-1 Field Review",
+          "url": "https://perfectcircuit.com/signal/teenage-engineering-op-1-field-review",
+          "art": "test"
+        },
+        {
+          "titel": "gearnews: OP-1 Field Test",
+          "url": "https://www.gearnews.com/teenage-engineering-op-1-field-review/",
+          "art": "test"
+        },
+        {
+          "titel": "MusicRadar: OP-1 vs OP-1 Field",
+          "url": "https://www.musicradar.com/news/op-1-vs-op-1-field-synth-best-buy",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "groovebox-ohne-bildschirm",
+      "name": "Grooveboxen ohne eigenen Bildschirm",
+      "warum_wichtig": "Kleine Komplettgeräte für Beats und Songs – je kleiner, desto eher hat man sie dabei.",
+      "gral": {
+        "produkt": "Teenage Engineering OP-Z",
+        "hersteller": "Teenage Engineering (Schweden)",
+        "jahr": 2018,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Launch 569 €; bei großen Händlern inzwischen eingestellt, gebraucht erhältlich. Nachfolger-Prinzip: OP-XY (ca. 2.080–2.260 €)",
+        "erhaeltlich": false,
+        "warum": "16 Spuren (Drums, Bass, Lead, Akkorde, Effekte – sogar Licht und Video) in einem Gerät so groß wie ein Lineal. Statt eines eingebauten Bildschirms nutzt er auf Wunsch das Smartphone oder Tablet als Anzeige; ‚Step Components‘ würfeln, wiederholen oder überspringen einzelne Schritte.",
+        "einzigartig": {
+          "was_nur_er_kann": "Verzicht auf den Bildschirm: Das Gerät ist dadurch winzig und günstig, das Handy liefert die Übersicht. Dazu steuert es Bühnenlicht und Videos mit (Spuren für Licht/Visuals).",
+          "gegenueber": "Grooveboxen mit Display (Akai MPC, Elektron) – größer, schwerer, teurer.",
+          "beleg": "MusicRadar, Sound On Sound, Engadget testeten den OP-Z: funktioniert allein, besser mit der kostenlosen App; Kritikpunkt: Farbcodes der Regler muss man auswendig lernen."
+        },
+        "links": [
+          {
+            "shop": "Teenage Engineering (Hersteller)",
+            "url": "https://teenage.engineering/products/op-xy"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Teenage+Engineering+OP-XY"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Teenage+Engineering+OP-Z"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Jede Groovebox braucht einen eigenen Bildschirm.",
+        "neuer_ansatz": "Der Bildschirm, den ohnehin jeder in der Tasche hat, wird mitbenutzt.",
+        "ausschlaggebendes_argument": "Ein vollständiges Musik- (und Licht-)Studio, das in die Jackentasche passt.",
+        "was_daraus_wurde": "Kult unter Fans, aber steile Lernkurve ohne Handy. Bemerkenswert ehrlich: Teenage Engineering ist beim Nachfolger OP-XY (2024) wieder zu einem eingebauten Bildschirm zurückgekehrt – die Idee ‚ohne Display‘ war mutig, aber nicht für alle die bessere Bedienung.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Kauf-Empfehlung für Neukauf: OP-XY (Sequencer-Erbe des OP-Z plus Display, Updates bis OS 1.2 mit Drum-Synth und Mehrkanal-Audio über USB-C). Günstig: gebrauchter OP-Z.",
+        "erbe_kauf": {
+          "produkt": "Teenage Engineering OP-XY",
+          "preis_ca_eur": 2080,
+          "empfehlung": "Neukauf: OP-XY; gebrauchter OP-Z als günstiger Einstieg ins Prinzip."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Teenage Engineering OP-XY",
+          "wofuer": "Nachfolger mit Bildschirm und Tastatur",
+          "preis_ca_eur": 2080
+        },
+        {
+          "produkt": "Ableton Move",
+          "wofuer": "kleine Standalone-Groovebox mit Ableton-Anbindung",
+          "preis_ca_eur": 499
+        },
+        {
+          "produkt": "Elektron Digitakt II",
+          "wofuer": "Sample-Groovebox mit starkem Sequencer",
+          "preis_ca_eur": 1000
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MusicRadar: Teenage Engineering OP-Z Test",
+          "url": "https://www.musicradar.com/reviews/teenage-engineering-op-z",
+          "art": "test"
+        },
+        {
+          "titel": "Sound On Sound: Teenage Engineering OP-Z",
+          "url": "https://www.soundonsound.com/reviews/teenage-engineering-op-z",
+          "art": "test"
+        },
+        {
+          "titel": "Engadget: OP-Z review – Small synth, big dreams",
+          "url": "https://www.engadget.com/2019-02-19-teenage-engineering-op-z-review-synth.html",
+          "art": "test"
+        },
+        {
+          "titel": "Cult of Mac: OP-Z nutzt das iPhone als Bildschirm",
+          "url": "https://www.cultofmac.com/news/op-z-pocket-synthesizer-uses-the-iphone-as-its-screen",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "OP-Z bei großen Händlern eingestellt; OP-XY-Preis schwankt (Aktionen bis −30 % im Sommer 2026).",
+      "neu_pruefen": "2027-03 (OP-XY-Updates, Preis)",
+      "im_vergleich": {
+        "produkte": [
+          "Teenage Engineering OP-Z",
+          "Teenage Engineering OP-XY"
+        ],
+        "ehrlicher_vergleich": "Der OP-Z ist der mutigere Umdenker (kein Bildschirm, Handy als Anzeige, Licht- und Videospuren); der OP-XY ist die alltagstauglichere Weiterentwicklung mit eingebautem Display und Tastatur. Wer nur Beats mit Klangänderung pro Schritt baut, ist mit einem Elektron Digitakt II oft schneller."
+      }
+    },
+    {
+      "id": "ausdrucks-keyboards-mpe",
+      "name": "Ausdrucksstarke Keyboards (MPE)",
+      "warum_wichtig": "Eine normale Klaviatur kennt nur ‚wie fest‘ und ‚wie lange‘ – Geige oder Gesang können viel mehr.",
+      "gral": {
+        "produkt": "ROLI Seaboard (und der daraus entstandene MPE-Standard)",
+        "hersteller": "ROLI (London), heute Luminary/ROLI",
+        "jahr": 2013,
+        "preis_ca_eur": 1299,
+        "preis_hinweis": "Seaboard RISE 2 ca. 1.299 € (Launch-Preis, nur direkt bei ROLI)",
+        "erhaeltlich": true,
+        "warum": "Die Tasten sind eine durchgehende weiche Fläche: Man kann jeden Ton einzeln biegen, gleiten lassen, durch Druck lauter machen und durch Hoch-/Runterstreichen die Klangfarbe ändern.",
+        "einzigartig": {
+          "was_nur_er_kann": "Vibrato, Glissando und Klangformung für jeden Finger einzeln – innerhalb eines Akkords.",
+          "gegenueber": "Normale MIDI-Keyboards: Pitchbend-Rad verbiegt immer alle Töne gleichzeitig.",
+          "beleg": "MIDI Association: MPE gibt jeder Note einen eigenen MIDI-Kanal; am 28.01.2018 offiziell als MIDI-Erweiterung ratifiziert. ROLI: 2015 trafen sich Roland Lamb, Roger Linn und Keith McMillen mit Software-Herstellern, um MPE zu ermöglichen."
+        },
+        "links": [
+          {
+            "shop": "ROLI (Hersteller)",
+            "url": "https://roli.com/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=ROLI+Seaboard"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Klaviatur = 88 Schalter mit Anschlagstärke.",
+        "neuer_ansatz": "Klaviatur = Fläche mit fünf Dimensionen pro Finger (Anschlag, Druck, Gleiten, Hoch/Runter, Loslassen).",
+        "ausschlaggebendes_argument": "Synthesizer bekommen Ausdruck wie akustische Instrumente.",
+        "was_daraus_wurde": "Zwiespältig: ROLI selbst ging 2021 in die Insolvenzverwaltung (Neustart als Luminary), die Seaboard-Fläche blieb Nische. Gewonnen hat aber die Idee: MPE ist offizieller MIDI-Standard und steckt heute in Ableton, Logic, Bitwig und vielen Hardware-Synths.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Wer echte Klaviertasten will: Expressive E Osmose (normale Tasten, die man zusätzlich seitlich bewegen und drücken kann, ca. 1.799 €; Controller-Version Osmose CE ca. 999 €). Günstig: Synths mit polyphonem Aftertouch wie ASM Hydrasynth Explorer (ca. 530 €).",
+        "erbe_kauf": {
+          "produkt": "Expressive E Osmose",
+          "preis_ca_eur": 1799,
+          "empfehlung": "MPE mit echten Tasten. Wer lieber auf einer weichen Fläche gleitet: ROLI Seaboard RISE 2."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Expressive E Osmose",
+          "wofuer": "MPE mit normalen Tasten plus Seitwärts-Bewegung, eingebauter EaganMatrix-Synth",
+          "preis_ca_eur": 1799
+        },
+        {
+          "produkt": "Expressive E Osmose CE",
+          "wofuer": "gleiche Tastatur ohne Klangerzeuger",
+          "preis_ca_eur": 999
+        },
+        {
+          "produkt": "ASM Hydrasynth Explorer",
+          "wofuer": "günstiger Synth mit polyphonem Aftertouch",
+          "preis_ca_eur": 530
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MIDI Association: MIDI Polyphonic Expression (MPE)",
+          "url": "https://www.midi.org/midi-articles/midi-polyphonic-expression-mpe",
+          "art": "hersteller"
+        },
+        {
+          "titel": "ROLI: MPE-Geschichte",
+          "url": "https://roli.com/mpe",
+          "art": "hersteller"
+        },
+        {
+          "titel": "MusicTech: ROLI meldet sich mit Seaboard RISE 2 zurück (Luminary)",
+          "url": "https://www.musictech.net/news/gear/roli-luminary-announces-rise-2-mpe-seaboard-controller-after-two-years/",
+          "art": "presse"
+        },
+        {
+          "titel": "Sound On Sound: ROLI launches Seaboard RISE 2",
+          "url": "https://www.soundonsound.com/news/roli-launches-seaboard-rise-2",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Expressive E Osmose CE Test",
+          "url": "https://www.musicradar.com/music-tech/midi-controllers/expressive-e-osmose-ce-review",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Firma ROLI scheiterte 2021 (Neustart als Luminary), der MPE-Standard setzte sich durch.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "tonhoehenkorrektur",
+      "name": "Tonhöhenkorrektur für Gesang",
+      "warum_wichtig": "Fast jede heutige Popproduktion nutzt sie – unauffällig oder als hörbarer Effekt.",
+      "gral": {
+        "produkt": "Auto-Tune",
+        "hersteller": "Antares Audio Technologies (Erfinder: Andy Hildebrand)",
+        "jahr": 1997,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Auto-Tune Pro 11: Kauflizenz Liste ca. 460–500 $, häufig 50 % Rabatt; oder Abo ‚Auto-Tune Unlimited‘ 24,99 $/Monat",
+        "erhaeltlich": true,
+        "warum": "Erkennt die Tonhöhe der Stimme in Echtzeit und zieht sie auf den nächsten richtigen Ton. Mit langsamer Einstellung unhörbar, mit Geschwindigkeit null entsteht der berühmte ‚Roboter-Effekt‘.",
+        "einzigartig": {
+          "was_nur_er_kann": "Echtzeit-Korrektur schon beim Singen – und als Nebenprodukt ein völlig neuer Gesangsklang.",
+          "gegenueber": "Vorher: so lange singen, bis es passt, oder Bandstücke mühsam zusammenschneiden.",
+          "beleg": "Red Bull Music Academy/NPR: Hildebrand übertrug Autokorrelation aus der Erdöl-Seismik (Exxon) auf Gesang; Chers ‚Believe‘ (19.10.1998) war der erste Hit, der Auto-Tune als Effekt nutzte."
+        },
+        "links": [
+          {
+            "shop": "Antares (Hersteller)",
+            "url": "https://www.antarestech.com/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Antares+Auto-Tune+Pro+11"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Antares+Auto-Tune"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Falsche Töne korrigiert man durch neue Aufnahmen.",
+        "neuer_ansatz": "Mathematik aus der Ölsuche: Dieselbe Methode, die Echos im Gestein findet, erkennt sich wiederholende Schwingungen – also Tonhöhe.",
+        "ausschlaggebendes_argument": "Spart Studiozeit und rettet die emotional beste Aufnahme, auch wenn ein Ton schief ist. Danach eine zweite Umdeutung durch die Nutzer: Der Fehler (zu schnelle Korrektur) wurde zum Stilmittel.",
+        "was_daraus_wurde": "Gigantischer Erfolg und Dauer-Streitthema (‚Betrug‘ vs. ‚Instrument‘). Hildebrand selbst hatte nicht erwartet, dass jemand es so extrem einsetzt. Heute Branchenstandard von Pop bis Rap.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Für Live und Effekt: Auto-Tune Pro 11. Für unhörbare Feinarbeit lieber Melodyne. Gratis: Logic Pro Flex Pitch (Mac).",
+        "erbe_kauf": {
+          "produkt": "Antares Auto-Tune Pro 11",
+          "preis_ca_eur": null,
+          "empfehlung": "Für Echtzeit und den typischen Effekt; Rabattaktionen (oft −50 %) abwarten."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Celemony Melodyne 5",
+          "wofuer": "Offline-Bearbeitung jeder Note, natürlicher",
+          "preis_ca_eur": 241
+        },
+        {
+          "produkt": "Waves Tune Real-Time",
+          "wofuer": "günstige Echtzeit-Korrektur",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Logic Pro Flex Pitch",
+          "wofuer": "in Logic enthalten",
+          "preis_ca_eur": 0
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Red Bull Music Academy: Instrumental Instruments – Auto-Tune",
+          "url": "https://daily.redbullmusicacademy.com/2017/09/instrumental-instruments-auto-tune",
+          "art": "presse"
+        },
+        {
+          "titel": "NPR: 25 Jahre ‚Believe‘ – der Song, der Pop veränderte",
+          "url": "https://www.npr.org/2023/10/19/1207028349/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Wie Chers ‚Believe‘ Pop für immer veränderte",
+          "url": "https://musicradar.com/news/25-years-of-chers-believe-auto-tune",
+          "art": "presse"
+        },
+        {
+          "titel": "Production Expert: Auto-Tune Pro 11 verfügbar",
+          "url": "https://pro-tools-expert.com/production-expert-1/antares-auto-tune-pro-11-now-available",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Euro-Preis nicht belegt, nur Dollar-Listenpreise.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "polyphone-audiobearbeitung",
+      "name": "Noten in Audioaufnahmen bearbeiten",
+      "warum_wichtig": "Einen falschen Ton in einem aufgenommenen Gitarren- oder Klavierakkord korrigieren – ohne neu aufzunehmen.",
+      "gral": {
+        "produkt": "Celemony Melodyne mit DNA (Direct Note Access)",
+        "hersteller": "Celemony (München)",
+        "jahr": 2009,
+        "preis_ca_eur": 499,
+        "preis_hinweis": "DNA gibt es ab Melodyne 5 editor, ca. 499 €; studio ca. 849 €; ohne DNA: assistant ca. 241 €, essential ca. 99 €",
+        "erhaeltlich": true,
+        "warum": "Zeigt eine Audioaufnahme als einzelne Noten-‚Blobs‘ an, die man wie MIDI verschiebt, verlängert oder in der Lautstärke ändert – auch wenn mehrere Töne gleichzeitig klingen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Einzelne Töne innerhalb eines Akkords einer fertigen Aufnahme verändern (z. B. Dur zu Moll).",
+          "gegenueber": "Auto-Tune und frühere Tonhöhenkorrektur: nur einstimmiges Material (eine Stimme, ein Instrument).",
+          "beleg": "Vorgestellt auf der Musikmesse Frankfurt im März 2008, erschienen als Melodyne editor im November 2009; Sound On Sound testete Melodyne DNA editor. ‚Zum ersten Mal in der Aufnahmegeschichte‘ ist die Formulierung des Herstellers."
+        },
+        "links": [
+          {
+            "shop": "Celemony (Hersteller)",
+            "url": "https://www.celemony.com/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Melodyne+5"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Melodyne+5"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Audio ist eine Wellenform – was aufgenommen ist, ist fest.",
+        "neuer_ansatz": "Audio ist eine Ansammlung von Noten, die man einzeln greifen kann.",
+        "ausschlaggebendes_argument": "Die perfekte Aufnahme mit einem kleinen Fehler muss nicht mehr weggeworfen werden.",
+        "was_daraus_wurde": "Erfolg: Melodyne ist der Standard für natürliche Gesangs- und Instrumenten-Korrektur; Celemonys ARA-Schnittstelle bringt es direkt in viele DAWs (Studio One, Logic, Cubase u. a.).",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Melodyne 5 assistant (Gesang/einstimmig) – DNA für Akkorde gibt es ab editor.",
+        "erbe_kauf": {
+          "produkt": "Celemony Melodyne 5 assistant",
+          "preis_ca_eur": 241,
+          "empfehlung": "Für Gesang und einstimmige Instrumente; für Akkorde (DNA) die Version editor."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Hit'n'Mix RipX DAW",
+          "wofuer": "Songs in Stems zerlegen und Noten darin bearbeiten",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Steinberg SpectraLayers Pro",
+          "wofuer": "spektrale Bearbeitung und Stem-Trennung",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Sound On Sound: Celemony Melodyne DNA editor",
+          "url": "https://www.soundonsound.com/reviews/celemony-melodyne-dna-editor",
+          "art": "test"
+        },
+        {
+          "titel": "MusicRadar: Musikmesse 08 – polyphones Audio in Melodyne bearbeiten",
+          "url": "https://www.musicradar.com/news/tech/musikmesse-08-edit-polyphonic-audio-files-in-melodyne-142319",
+          "art": "presse"
+        },
+        {
+          "titel": "AudioTechnology: 10 Jahre Polyphonie – Melodyne mit DNA",
+          "url": "https://audiotechnology.com/news/10-years-of-polyphony-melodyne-with-dna",
+          "art": "presse"
+        },
+        {
+          "titel": "Celemony: Technologien (DNA, ARA)",
+          "url": "https://www.celemony.com/ara",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "‚Erstmals in der Aufnahmegeschichte‘ ist eine Herstelleraussage.",
+      "neu_pruefen": "2027-06 (Melodyne 6?)"
+    },
+    {
+      "id": "drumcomputer-808",
+      "name": "Drumcomputer",
+      "warum_wichtig": "Der Klang einer Drum-Maschine prägt ganze Musikrichtungen.",
+      "gral": {
+        "produkt": "Roland TR-808 Rhythm Composer",
+        "hersteller": "Roland (Japan)",
+        "jahr": 1980,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Original nur gebraucht und teuer (Sammlerpreise); Erben: Roland TR-8S ca. 700 $, Behringer RD-8 MKII ca. 200–320 €",
+        "erhaeltlich": false,
+        "warum": "Erzeugt alle Klänge analog per Schaltung statt mit Aufnahmen echter Drums. Die tiefe, lang ausklingende Bassdrum und das knallige Händeklatschen klingen nach nichts Realem – genau das wurde ihr Markenzeichen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Die ‚808‘-Bassdrum, die man lang und tief stimmen kann – heute ein eigenes Wort für den Bass im Hip-Hop und Trap.",
+          "gegenueber": "Linn LM-1 (1980): echte Schlagzeug-Samples, realistischer, aber ein Vielfaches teurer.",
+          "beleg": "Wikipedia/Smithsonian: Kommerzieller Flop (rund 12.000 Stück), gebraucht bald unter 100 $, dann Grundstein von Electro und Hip-Hop (‚Planet Rock‘, 1982)."
+        },
+        "links": [
+          {
+            "shop": "Roland (Hersteller)",
+            "url": "https://www.roland.com/de/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Roland+TR-8S"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Roland+TR-8S"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ein Drumcomputer soll einen Schlagzeuger möglichst echt ersetzen – daran gemessen war die 808 gescheitert.",
+        "neuer_ansatz": "Nicht Roland, sondern die Nutzer drehten es um: Der künstliche Klang ist kein Mangel, sondern ein neues Instrument.",
+        "ausschlaggebendes_argument": "Spottbillig gebraucht + leicht programmierbar + ein Bass, den kein echtes Schlagzeug hat.",
+        "was_daraus_wurde": "Ehrlich: als Produkt ein Misserfolg (Produktion nach ca. zwei bis drei Jahren eingestellt, u. a. weil die verwendeten Transistoren nicht mehr lieferbar waren), kulturell einer der wichtigsten Klangerzeuger überhaupt. Ein Umdenker durch Zufall.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Kauf-Empfehlung: Roland TR-8S (808, 909 u. a. per ACB-Nachbildung plus eigene Samples) für Vielseitigkeit; Behringer RD-8 MKII für echten Analog-808-Klang zum kleinen Preis.",
+        "erbe_kauf": {
+          "produkt": "Roland TR-8S",
+          "preis_ca_eur": null,
+          "empfehlung": "Vielseitig (808, 909 u. a. plus eigene Samples). Nur echter Analog-808-Klang zum kleinen Preis: Behringer RD-8 MKII (ca. 200–320 €)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Roland TR-8S",
+          "wofuer": "808/909/707 nachgebildet plus Samples und FM",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Behringer RD-8 MKII",
+          "wofuer": "analoger 808-Nachbau, sehr günstig",
+          "preis_ca_eur": 260
+        },
+        {
+          "produkt": "Roland TR-08 (Boutique)",
+          "wofuer": "kleine 808-Neuauflage",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Roland TR-808",
+          "url": "https://en.wikipedia.org/wiki/Roland_TR-808",
+          "art": "presse"
+        },
+        {
+          "titel": "Smithsonian Magazine: Geschichte der TR-808",
+          "url": "https://www.smithsonianmag.com/arts-culture/history-tr-808-drum-machine-180975205/",
+          "art": "presse"
+        },
+        {
+          "titel": "Roland: The Future Is Still 808",
+          "url": "https://www.roland.com/uk/promos/roland_tr-808/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "MusicRadar: Behringer RD-8 MKII",
+          "url": "https://www.musicradar.com/news/behringer-says-that-the-rd-8-mkii-is-an-even-more-authentic-808-style-analogue-drum-machine",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Als Produkt ein Flop, kulturell ein Welterfolg; Produktionsende 1982 oder 1983 je nach Quelle; TR-8S-Euro-Preis nicht belegt (ca. 700 $).",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "sampler-pads",
+      "name": "Sampler / Beatmaschinen",
+      "warum_wichtig": "Mit Samples Beats bauen ist die Grundlage von Hip-Hop und vieler elektronischer Musik.",
+      "gral": {
+        "produkt": "Akai MPC60 (Pads im 4×4-Raster)",
+        "hersteller": "Akai Professional mit Roger Linn",
+        "jahr": 1988,
+        "preis_ca_eur": 1649,
+        "preis_hinweis": "Original 1988: 5.000 $; heutiges Erbe MPC Live III ca. 1.649 € (MusicRadar)",
+        "erhaeltlich": false,
+        "warum": "Samples werden mit den Fingern auf 16 anschlagdynamischen Gummipads gespielt, dazu ein Sequencer mit Linns berühmtem ‚Swing‘, der starre Raster menschlich wippen lässt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Der Sampler wird zum Schlaginstrument: Beats werden eingetrommelt statt programmiert.",
+          "gegenueber": "Fairlight CMI, E-mu Emulator (frühe 80er): Samples per Klaviatur und Bildschirm/Computer – teuer und eher Studiogerät.",
+          "beleg": "Sound On Sound (MPC60 Revisited) und Wikipedia: Das 4×4-Raster stammt aus Linns früheren Geräten (Linn 9000, MidiStudio) und wurde durch die MPC zum Industriestandard."
+        },
+        "links": [
+          {
+            "shop": "Akai Professional (Hersteller)",
+            "url": "https://www.akaipro.com/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Akai+MPC+Live+III"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Akai+MPC+Live+III"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Sampler = Klaviatur-Instrument, das echte Instrumente nachahmt.",
+        "neuer_ansatz": "Sampler = Trommel für beliebige Klangschnipsel, mit Groove-Gefühl im Sequencer.",
+        "ausschlaggebendes_argument": "Ein Gerät, eine Hand voll Pads, fertiger Beat – ohne Computer und mit Groove.",
+        "was_daraus_wurde": "Riesenerfolg: Die MPC wurde das Herzstück vieler Hip-Hop-Studios; das 4×4-Raster übernahmen Native Instruments (Maschine), Ableton (Push), Novation und viele mehr.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Akai MPC Live III (Akku, ausdrucksstarke Pads, neue Sequencer-Werkzeuge). Günstiger Klassiker-Ersatz: Roland SP-404MKII.",
+        "erbe_kauf": {
+          "produkt": "Akai MPC Live III",
+          "preis_ca_eur": 1649,
+          "empfehlung": "Akku, Standalone, ausdrucksstarke Pads – das MPC-Prinzip in moderner Form."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Roland SP-404MKII",
+          "wofuer": "kompakter Sampler mit Effekten, Lo-Fi-Liebling",
+          "preis_ca_eur": 470
+        },
+        {
+          "produkt": "Ableton Move",
+          "wofuer": "Pads + Ableton-Anbindung, klein",
+          "preis_ca_eur": 499
+        },
+        {
+          "produkt": "Koala Sampler (iOS/Android-App)",
+          "wofuer": "MPC-Prinzip auf dem Handy",
+          "preis_ca_eur": 6
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Sound On Sound: Akai MPC60 Revisited",
+          "url": "https://www.soundonsound.com/music-business/akai-mpc60-revisited",
+          "art": "presse"
+        },
+        {
+          "titel": "Wikipedia: Akai MPC",
+          "url": "https://en.wikipedia.org/wiki/Akai_MPC",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Die Geschichte der Akai MPC (MPC60 bis MPC Live III)",
+          "url": "https://www.musicradar.com/music-tech/its-the-heart-of-my-studio-the-story-of-the-akai-mpc-from-the-mpc60-to-the-mpc-live-iii",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Akai MPC Live 3 Test",
+          "url": "https://www.musicradar.com/music-tech/akai-mpc-live-3-review",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Partnerschaftsbeginn Akai–Linn je nach Quelle 1986 oder 1988.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "tragbarer-synthesizer",
+      "name": "Synthesizer für die Bühne",
+      "warum_wichtig": "Erst als Synthesizer transportabel und sofort spielbar wurden, kamen sie in Bands und auf Bühnen.",
+      "gral": {
+        "produkt": "Moog Minimoog Model D",
+        "hersteller": "R. A. Moog (Bob Moog mit Jim Scott, Bill Hemsath, Chad Hunt)",
+        "jahr": 1970,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Neuauflage 2022 um 5.000 $; Bob-Moog-Tribute-Edition 2026 um 4.000 $; Software-Version für iPhone/iPad ca. 15 $; Behringer-Nachbau ca. 200–400 €",
+        "erhaeltlich": true,
+        "warum": "Die Bausteine eines großen Modularsystems (Oszillatoren, Filter, Hüllkurven) sind fest hinter der Frontplatte verdrahtet. Vorne bleiben nur Regler, Tastatur und die zwei Räder für Tonhöhe und Modulation – in einem Gehäuse, das man tragen kann.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ohne ein einziges Kabel sofort ein fetter Synth-Klang; die Bedienung von links nach rechts folgt dem Signalweg.",
+          "gegenueber": "Moog-Modularsysteme (1960er): schrankgroß, teuer, ohne Kabelgewirr kein Ton.",
+          "beleg": "MusicTech: Hemsaths Prototyp verlegte alle Verbindungen hinter die Frontplatte; Vorstellung auf der AES-Messe im Oktober 1970; gilt als Archetyp aller späteren Synthesizer-Keyboards."
+        },
+        "links": [
+          {
+            "shop": "Moog (Hersteller)",
+            "url": "https://www.moogmusic.com/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Minimoog+Model+D"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Minimoog+Model+D"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ein Synthesizer ist ein Labor aus Modulen, die man für jeden Klang neu verkabelt.",
+        "neuer_ansatz": "Die sinnvollste Verkabelung wird fest eingebaut – weniger Freiheit, dafür sofort spielbar.",
+        "ausschlaggebendes_argument": "Tourtauglich und für Keyboarder ohne Technikstudium bedienbar.",
+        "was_daraus_wurde": "Großer Erfolg und Vorlage für fast alle Synth-Keyboards danach (Produktion bis 1981, mehrere Neuauflagen). Das Rad-Paar links neben der Tastatur ist bis heute Standard.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Für Sammler: Moog Model D Neuauflage/Tribute-Edition. Für den Klang zum kleinen Preis: Behringer Model D oder die offizielle Minimoog-App (iOS). Moderne Alternative mit Speicherplätzen: Moog Subsequent 37 oder Korg Minilogue XD.",
+        "erbe_kauf": {
+          "produkt": "Behringer Model D",
+          "preis_ca_eur": 300,
+          "empfehlung": "Klang des Originals zum Bruchteil des Preises; für Sammler die Moog-Neuauflage."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Behringer Model D",
+          "wofuer": "günstiger analoger Nachbau im Eurorack-Format",
+          "preis_ca_eur": 300
+        },
+        {
+          "produkt": "Moog Minimoog Model D (iOS-App)",
+          "wofuer": "offizielle Software-Version",
+          "preis_ca_eur": 15
+        },
+        {
+          "produkt": "Korg Minilogue XD",
+          "wofuer": "vierstimmig analog mit Speichern",
+          "preis_ca_eur": 555
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MusicTech: Wie der Minimoog Model D zur Ikone wurde",
+          "url": "https://musictech.com/features/opinion-analysis/how-the-minimoog-model-d-became-a-massive-miniature-icon/",
+          "art": "presse"
+        },
+        {
+          "titel": "Magnetic Mag: Minimoog Model D kehrt 2022 in Produktion zurück",
+          "url": "https://magneticmag.com/2022/11/minimoog-model-d-returns-to-production/",
+          "art": "presse"
+        },
+        {
+          "titel": "Synthtopia: Minimoog Model D Bob Moog Tribute Edition (2026)",
+          "url": "https://www.synthtopia.com/content/2026/04/14/moog-intros-minimoog-model-d-bob-moog-tribute-edition/",
+          "art": "presse"
+        },
+        {
+          "titel": "Apple Logic Pro Handbuch: Der Minimoog",
+          "url": "https://help.apple.com/logicpro-instruments/mac/10.1/en.lproj/lgsife418277.html",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Moog-Preise nur in Dollar belegt.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "modularsynth-eurorack",
+      "name": "Modular-Synthesizer",
+      "warum_wichtig": "Modulare Systeme sind die freieste Form, Klang zu bauen – waren aber lange nur etwas für Reiche.",
+      "gral": {
+        "produkt": "Doepfer A-100 (Begründer des Eurorack-Formats)",
+        "hersteller": "Doepfer Musikelektronik (Gräfelfing bei München, Dieter Döpfer)",
+        "jahr": 1995,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Basissysteme und einzelne Module bei Doepfer und im Handel; Einstieg am Computer gratis mit VCV Rack Free",
+        "erhaeltlich": true,
+        "warum": "Kleine Module in einem verbreiteten Industrie-Baugruppenformat, mit offen veröffentlichten mechanischen und elektrischen Maßen. Dadurch kann jede Firma Module bauen, die in jedes Gehäuse passen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein offener Standard statt eines geschlossenen Systems – Module hunderter Hersteller lassen sich frei mischen.",
+          "gegenueber": "Moog (5U) und Buchla: große, teure, untereinander inkompatible Systeme eines einzigen Herstellers.",
+          "beleg": "Wikipedia: Doepfer A-100 begründete Eurorack (1995; im Eurorack-Artikel 1996), Spezifikation offen; über 15.000 Module (Stand 2022); TechCrunch spricht von hunderten Herstellern."
+        },
+        "links": [
+          {
+            "shop": "Doepfer (Hersteller)",
+            "url": "https://doepfer.de/"
+          },
+          {
+            "shop": "VCV Rack (gratis Eurorack-Simulation)",
+            "url": "https://vcvrack.com/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Doepfer+A-100"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ein Modularsystem kauft man komplett bei einem Hersteller.",
+        "neuer_ansatz": "Ein Format wie eine Steckdosennorm: Doepfer liefert den Rahmen, alle anderen dürfen mitbauen.",
+        "ausschlaggebendes_argument": "Klein, bezahlbar und offen – jeder kann mit wenigen Modulen anfangen und wachsen.",
+        "was_daraus_wurde": "Erfolg, mit dem niemand rechnete: Ab Mitte der 2000er stiegen Firmen wie Make Noise und Tiptop Audio ein, heute ist Eurorack das dominierende Modularformat mit riesigem Ökosystem.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung für Einsteiger: erst gratis mit VCV Rack am Computer üben, dann ein halbmodulares Gerät (z. B. Moog Mother-32 oder Make Noise 0-Coast), das sich später ins Rack einbauen lässt.",
+        "erbe_kauf": {
+          "produkt": "VCV Rack Free, danach Moog Mother-32",
+          "preis_ca_eur": 0,
+          "empfehlung": "Erst kostenlos am Computer üben, dann mit einem halbmodularen Gerät einsteigen."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "VCV Rack Free",
+          "wofuer": "Eurorack-Simulation am Computer, kostenlos",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "Moog Mother-32",
+          "wofuer": "halbmodularer Analog-Synth, Eurorack-kompatibel",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Make Noise 0-Coast",
+          "wofuer": "halbmodularer Einstieg mit ‚Westküsten‘-Klang",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Doepfer A-100",
+          "url": "https://en.wikipedia.org/wiki/Doepfer_A-100",
+          "art": "presse"
+        },
+        {
+          "titel": "Wikipedia: Eurorack",
+          "url": "https://wikipedia.com/wiki/Eurorack",
+          "art": "presse"
+        },
+        {
+          "titel": "Sound On Sound: Modular Profile – Dieter Doepfer",
+          "url": "https://www.soundonsound.com/people/modular-profile-dieter-doepfer",
+          "art": "presse"
+        },
+        {
+          "titel": "TechCrunch: Meet the makers of modular",
+          "url": "https://techcrunch.com/2019/09/28/meet-the-makers-of-modular/amp",
+          "art": "presse"
+        },
+        {
+          "titel": "Perfect Circuit: Doepfer-Interview 2025",
+          "url": "https://www.perfectcircuit.com/signal/doepfer-interview-2025-1",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Startjahr A-100: 1995 (Doepfer, die meisten Quellen) bzw. 1996 (Wikipedia Eurorack).",
+      "neu_pruefen": "2027-12"
+    },
+    {
+      "id": "grid-controller",
+      "name": "Raster-Controller (Leuchttasten)",
+      "warum_wichtig": "Die heute übliche Art, Musik-Software live zu spielen.",
+      "gral": {
+        "produkt": "monome grid",
+        "hersteller": "monome (Brian Crabtree, Kelli Cain; USA)",
+        "jahr": 2006,
+        "preis_ca_eur": null,
+        "preis_hinweis": "monome wird in kleinen Serien direkt verkauft; Massen-Erbe: Novation Launchpad, Ableton Push 3 (Controller ca. 949 €, Standalone ca. 1.899 €)",
+        "erhaeltlich": true,
+        "warum": "Ein Kasten mit einem Raster hinterleuchteter Tasten – ohne jede Beschriftung. Was eine Taste tut und wann sie leuchtet, bestimmt allein die Software.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein ‚leeres‘ Instrument: Dasselbe Gerät ist Sequencer, Sample-Zerschneider oder Spielfeld, je nach Programm.",
+          "gegenueber": "MIDI-Controller mit fest beschrifteten Knöpfen und Fadern für eine bestimmte Aufgabe.",
+          "beleg": "Wikipedia (Monome): großer Einfluss; zusammen mit Yamahas Tenori-on (2007, Toshio Iwai) löste er das Interesse an Raster-Controllern aus, aus dem Akai APC40 und Novation Launchpad (2009, 199 $) hervorgingen. CDM: monome-Prototypen kamen vor dem Tenori-on."
+        },
+        "links": [
+          {
+            "shop": "monome (Hersteller)",
+            "url": "https://monome.org/"
+          },
+          {
+            "shop": "Novation (Launchpad)",
+            "url": "https://novationmusic.com/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Novation+Launchpad"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ein Controller ist eine Fernbedienung mit festen Funktionen.",
+        "neuer_ansatz": "Minimalismus: Licht + Raster, Bedeutung kommt aus der Software (offenes Protokoll OSC statt MIDI).",
+        "ausschlaggebendes_argument": "Man sieht den Rhythmus als Lichtmuster und spielt ihn mit den Fingern.",
+        "was_daraus_wurde": "monome selbst blieb eine kleine, handgefertigte Nische – die Idee wurde Massenware: Launchpad, APC und Push machten das Leucht-Raster zum Standard für Ableton Live.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Novation Launchpad (günstigster Weg ins Clip-Spielen) oder Ableton Push 3 (Raster mit Anschlagdynamik und MPE, auch ohne Computer).",
+        "erbe_kauf": {
+          "produkt": "Novation Launchpad",
+          "preis_ca_eur": null,
+          "empfehlung": "Günstigster Einstieg ins Clip-Spielen mit Ableton Live; ohne Computer: Ableton Push 3."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Novation Launchpad X / Mini MK3",
+          "wofuer": "Raster-Controller für Ableton, günstig",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Ableton Push 3 Standalone",
+          "wofuer": "Raster-Instrument ohne Computer",
+          "preis_ca_eur": 1899
+        },
+        {
+          "produkt": "Akai APC64",
+          "wofuer": "Raster plus Touch-Streifen",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Monome",
+          "url": "https://wikipedia.com/wiki/Monome",
+          "art": "presse"
+        },
+        {
+          "titel": "CDM: Yamaha liefert Toshio Iwais Tenori-on aus (mit Korrektur zu monome)",
+          "url": "https://cdm.link/2007/03/12/yamaha-to-ship-toshio-iwais-tenori-on-but-will-open-hardware-win/",
+          "art": "presse"
+        },
+        {
+          "titel": "Wikipedia: Yamaha Tenori-on",
+          "url": "https://en.wikipedia.org/wiki/Tenori-On",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Push 3 macht Ableton Live standalone",
+          "url": "https://www.musicradar.com/news/ableton-push-3-standalone-live",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Launchpad-Euro-Preis nicht belegt.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "musik-unterwegs",
+      "name": "Musik unterwegs hören",
+      "warum_wichtig": "Seit 1979 ist Musik ein persönlicher Soundtrack – überall.",
+      "gral": {
+        "produkt": "Sony Walkman TPS-L2",
+        "hersteller": "Sony (Japan)",
+        "jahr": 1979,
+        "preis_ca_eur": null,
+        "preis_hinweis": "nur noch gebraucht/Sammler; Sony baut weiter Walkman-Musikplayer (NW-Serie) für Hi-Res-Fans",
+        "erhaeltlich": false,
+        "warum": "Sony nahm seinen Reporter-Kassettenrekorder ‚Pressman‘, warf Aufnahmeteil und Lautsprecher raus und gab ihm Stereo-Verstärker und federleichte Kopfhörer. Dazu zwei Kopfhörerbuchsen und eine ‚Hotline‘-Taste zum Reden.",
+        "einzigartig": {
+          "was_nur_er_kann": "Stereo-Musik nur für dich, beim Gehen, Joggen, Bahnfahren – vorher gab es tragbare Musik nur laut für alle.",
+          "gegenueber": "Kassettenrekorder und Ghettoblaster mit Lautsprecher, größer und mit Aufnahmefunktion.",
+          "beleg": "Mental Floss/IEEE Spectrum: Marktstart 1. Juli 1979; Marktforscher warnten, ohne Aufnahme kaufe es niemand; erster Monat nur ca. 3.000 Stück, dann Welterfolg."
+        },
+        "links": [
+          {
+            "shop": "Sony Deutschland (Walkman-Player)",
+            "url": "https://www.sony.de/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Sony+Walkman"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ein tragbares Kassettengerät muss aufnehmen und einen Lautsprecher haben.",
+        "neuer_ansatz": "Weglassen als Erfindung: nur Wiedergabe, nur Kopfhörer – dafür klein und persönlich.",
+        "ausschlaggebendes_argument": "Musik wird privat und mobil.",
+        "was_daraus_wurde": "Gegen die Marktforschung ein Welterfolg; ‚Walkman‘ wurde zum Gattungsbegriff. Das Prinzip lebt im iPod und im Smartphone mit Kopfhörern weiter.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Heute erledigt das ein Smartphone mit guten kabellosen Kopfhörern. Wer bewusst ein reines Musikgerät will (ohne Ablenkung, Hi-Res): aktuelle Sony-Walkman-Player der NW-Serie.",
+        "erbe_kauf": {
+          "produkt": "Smartphone + kabellose Kopfhörer",
+          "preis_ca_eur": null,
+          "empfehlung": "Kein Extra-Gerät nötig; reiner Musikplayer nur für Hi-Res-Fans (Sony-Walkman-NW-Serie)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Smartphone + kabellose Kopfhörer",
+          "wofuer": "Standard heute",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Sony Walkman NW-Serie",
+          "wofuer": "reiner Musikplayer mit Hi-Res",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Mental Floss: Der Sony Walkman wird 40",
+          "url": "https://www.mentalfloss.com/article/65620/july-1-1979-sonys-walkman-changes-recorded-history",
+          "art": "presse"
+        },
+        {
+          "titel": "IEEE Spectrum: Consumer Electronics Hall of Fame – Sony Walkman",
+          "url": "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman",
+          "art": "presse"
+        },
+        {
+          "titel": "Wikipedia: TPS-L2",
+          "url": "https://wikipedia.com/wiki/TPS-L2",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "—"
+    },
+    {
+      "id": "musiksammlung-navigation",
+      "name": "Große Musiksammlung bedienen",
+      "warum_wichtig": "Tausende Titel nützen nichts, wenn man sie nicht schnell findet.",
+      "gral": {
+        "produkt": "Apple iPod mit Scroll- bzw. Click-Wheel",
+        "hersteller": "Apple",
+        "jahr": 2001,
+        "preis_ca_eur": null,
+        "preis_hinweis": "nicht mehr erhältlich (Apple hat die iPod-Reihe eingestellt); gebraucht",
+        "erhaeltlich": false,
+        "warum": "Statt Pfeiltasten ein Rad, das man mit dem Daumen dreht: Je schneller man dreht, desto schneller rauscht die Liste. Ab 2004 waren die Tasten ins Rad selbst integriert (Click Wheel).",
+        "einzigartig": {
+          "was_nur_er_kann": "Mit einer Hand blind durch über 1.000 Lieder blättern – das Werbeversprechen war ‚1.000 Songs in deiner Tasche‘.",
+          "gegenueber": "Frühe MP3-Player mit Pfeiltasten, kleinen Speichern und mühsamer Übertragung.",
+          "beleg": "Wikipedia (iPod click wheel) und Macworld-Zeitleiste: erster iPod Oktober 2001 mit mechanischem Rad, 2002 berührungsempfindlich, 2004 Click Wheel (iPod mini)."
+        },
+        "links": [
+          {
+            "shop": "Apple (Musik heute: Apple Music)",
+            "url": "https://www.apple.com/de/apple-music/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Mehr Lieder = mehr Tasten und Menüs.",
+        "neuer_ansatz": "Eine einzige Dreh-Bewegung, deren Tempo die Liste steuert; dazu automatischer Abgleich mit iTunes am Computer.",
+        "ausschlaggebendes_argument": "Die eigene ganze Sammlung in der Hosentasche – und bedienbar ohne Hinschauen.",
+        "was_daraus_wurde": "Riesenerfolg, der Apple neu aufstellte und den Weg zum iPhone ebnete. Durch Smartphones und Streaming überflüssig geworden und eingestellt; die Dreh-Idee lebt z. B. in der Digital Crown der Apple Watch weiter.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Heute: Smartphone mit Streaming-App. Keine Kauf-Empfehlung für ein Nachfolgegerät nötig.",
+        "erbe_kauf": {
+          "produkt": "Smartphone mit Streaming-App",
+          "preis_ca_eur": null,
+          "empfehlung": "Kein Kauf nötig."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Smartphone mit Streaming",
+          "wofuer": "Standard heute",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: iPod click wheel",
+          "url": "https://en.wikipedia.org/wiki/IPod_click_wheel",
+          "art": "presse"
+        },
+        {
+          "titel": "Macworld: iPod-Zeitleiste",
+          "url": "https://www.macworld.com/article/1053499/ipodtimeline.html",
+          "art": "presse"
+        },
+        {
+          "titel": "TechRadar: 10 Jahre iPod",
+          "url": "https://www.techradar.com/news/portable-devices/mp3-players/10-years-of-ipod-the-gadget-that-put-apple-in-your-pocket-634046/2",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "—"
+    },
+    {
+      "id": "geraeuschunterdrueckung",
+      "name": "Kopfhörer mit Geräuschunterdrückung",
+      "warum_wichtig": "Ruhe im Flugzeug, in der Bahn, im Großraumbüro – und leiser hören schont die Ohren.",
+      "gral": {
+        "produkt": "Bose QuietComfort (Idee 1978, Flieger-Headset 1989, erste QuietComfort 2000)",
+        "hersteller": "Bose (Amar Bose)",
+        "jahr": 2000,
+        "preis_ca_eur": null,
+        "preis_hinweis": "heutiges Bose-Spitzenmodell QuietComfort Ultra (2. Gen.) ca. 449 $; Testsieger rtings 2026: Sony WH-1000XM6 ca. 459 $",
+        "erhaeltlich": true,
+        "warum": "Mikrofone hören den Umgebungslärm, die Elektronik erzeugt den genau umgekehrten Schall und löscht ihn im Ohr aus – besonders tiefes Brummen wie Triebwerke.",
+        "einzigartig": {
+          "was_nur_er_kann": "Lärm wird nicht nur abgedämpft, sondern aktiv ‚weggerechnet‘.",
+          "gegenueber": "Passive Gehörschützer und dicke Polster: helfen bei hohen Tönen, kaum bei tiefem Dröhnen.",
+          "beleg": "Bose Aviation: Amar Bose skizzierte die Idee 1978 auf einem Flug Europa–USA, weil die Bord-Kopfhörer im Lärm nutzlos waren; Bose-Pressestelle: erste QuietComfort im Jahr 2000, 22 Jahre nach Forschungsbeginn."
+        },
+        "links": [
+          {
+            "shop": "Bose (Hersteller)",
+            "url": "https://www.bose.de/"
+          },
+          {
+            "shop": "Sony (WH-1000XM6)",
+            "url": "https://www.sony.de/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Sony+WH-1000XM6"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Bose+QuietComfort+Ultra+Headphones"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Gegen Lärm hilft nur Dämmung.",
+        "neuer_ansatz": "Schall gegen Schall: Physik der Auslöschung, zuerst für Piloten, dann für alle.",
+        "ausschlaggebendes_argument": "Wer einmal im Flugzeug Ruhe hatte, will nicht mehr zurück.",
+        "was_daraus_wurde": "Großer Erfolg: Bose war jahrelang Maßstab (QC15 ab 2009 Branchenstandard), heute ist aktive Geräuschunterdrückung in fast allen besseren Kopfhörern. Sony hat Bose in vielen Tests überholt.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Sony WH-1000XM6 (rtings 2026: beste getestete Kopfhörer, bessere Mikrofone). Wer Brille trägt oder große Ohren hat: Bose QuietComfort Ultra (2. Gen.) wegen Sitz und Komfort.",
+        "erbe_kauf": {
+          "produkt": "Sony WH-1000XM6",
+          "preis_ca_eur": null,
+          "empfehlung": "Bestes Gesamtpaket laut rtings 2026 (ca. 459 $); mit Brille oder großen Ohren: Bose QuietComfort Ultra (2. Gen.)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Sony WH-1000XM6",
+          "wofuer": "bestes Gesamtpaket laut rtings 2026",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Bose QuietComfort Ultra Headphones (2. Gen.)",
+          "wofuer": "Komfort, Reisen",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Apple AirPods Pro 3",
+          "wofuer": "Geräuschunterdrückung im Ohr",
+          "preis_ca_eur": 249
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Bose Aviation: Geschichte",
+          "url": "https://boseaviation.com/about/history/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Bose Pressroom: QuietComfort 25 (Rückblick bis 2000/QC15)",
+          "url": "https://www.bose.com/pressroom/bose-quietcomfort-25-acoustic-noise-cancelling-headphones",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Wikipedia: Bose Corporation",
+          "url": "https://en.wikipedia.com/wiki/BOSE",
+          "art": "presse"
+        },
+        {
+          "titel": "rtings: Sony WH-1000XM6 vs Bose QuietComfort Ultra (2nd Gen)",
+          "url": "https://www.rtings.com/headphones/tools/compare/bose-quietcomfort-ultra-headphones-2nd-gen-sony-wh-1000xm6/112689/63313",
+          "art": "test"
+        },
+        {
+          "titel": "Engadget: Beste Noise-Cancelling-Kopfhörer 2026",
+          "url": "https://www.engadget.com/best-noise-canceling-headphones-130029881.html",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Euro-Preise nicht belegt, nur Dollar.",
+      "neu_pruefen": "2027-05 (neue Sony/Bose-Generation)"
+    },
+    {
+      "id": "kabellose-ohrhoerer",
+      "name": "Kabellose Ohrhörer",
+      "warum_wichtig": "Heute die meistgenutzte Art, Musik zu hören.",
+      "gral": {
+        "produkt": "Apple AirPods (1. Generation)",
+        "hersteller": "Apple",
+        "jahr": 2016,
+        "preis_ca_eur": 249,
+        "preis_hinweis": "heutiges Spitzenmodell AirPods Pro 3: UVP 249 €, im Handel oft ca. 185–200 €",
+        "erhaeltlich": true,
+        "warum": "Zwei völlig kabellose Hörer in einem Etui, das gleichzeitig Aufbewahrung und Akku ist. Deckel auf neben dem iPhone – ein Tipp, verbunden; danach automatisch auf allen Apple-Geräten des Kontos.",
+        "einzigartig": {
+          "was_nur_er_kann": "Das Etui als Ladegerät und ‚Kopplungsknopf‘ zugleich – Bluetooth ohne Bluetooth-Menü.",
+          "gegenueber": "Bluetooth-Headsets mit Kabel zwischen den Hörern, umständlicher Kopplung und schwacher Verbindung.",
+          "beleg": "Apple-Pressemitteilung 7.9.2016 (W1-Chip, Ein-Tipp-Einrichtung, über 24 h mit Etui); IEEE Spectrum Hall of Fame: erst verspottet, dann millionenfach verkauft (Schätzung 14–16 Mio. im Jahr 2017)."
+        },
+        "links": [
+          {
+            "shop": "Apple (AirPods)",
+            "url": "https://www.apple.com/de/airpods/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Apple+AirPods+Pro+3"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Kopfhörer = Kabel; Bluetooth = Kompromiss.",
+        "neuer_ansatz": "Die Schachtel ist Teil des Produkts: laden, aufbewahren, koppeln in einem.",
+        "ausschlaggebendes_argument": "Rausnehmen, reinstecken, hört – kein Kabelsalat, keine Einstellungen.",
+        "was_daraus_wurde": "Erst Spott (‚abgeschnittene Zahnbürstenköpfe‘), dann einer der größten Elektronik-Erfolge des Jahrzehnts. Das Lade-Etui ist heute bei allen Herstellern Standard.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Für iPhone-Nutzer: AirPods Pro 3 (Geräuschunterdrückung, Hörgerätefunktion). Für Android: Modelle mit Google Fast Pair (z. B. von Sony, Samsung, Google) – ähnlich schnelles Koppeln.",
+        "erbe_kauf": {
+          "produkt": "Apple AirPods Pro 3",
+          "preis_ca_eur": 249,
+          "empfehlung": "Für iPhone-Nutzer; im Handel oft ca. 185–200 €."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Apple AirPods 4",
+          "wofuer": "günstiger, offene Bauform",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Sony WF-1000X-Reihe",
+          "wofuer": "Android/iPhone, starke Geräuschunterdrückung",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Apple Newsroom: Apple Reinvents the Wireless Headphone with AirPods (7.9.2016)",
+          "url": "https://www.apple.com/newsroom/2016/09/apple-reinvents-the-wireless-headphones-with-airpods.html",
+          "art": "hersteller"
+        },
+        {
+          "titel": "IEEE Spectrum: Consumer Electronics Hall of Fame – Apple AirPods",
+          "url": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-apple-airpods",
+          "art": "presse"
+        },
+        {
+          "titel": "iMore: Eine Geschichte der AirPods – vom Meme zur Weltherrschaft",
+          "url": "https://www.imore.com/airpods/a-timeline-of-airpods-from-memes-to-world-domination",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Verkaufszahlen sind Schätzungen, Apple nennt keine.",
+      "neu_pruefen": "2027-09 (neue AirPods)"
+    },
+    {
+      "id": "hoergeraete",
+      "name": "Hörgeräte",
+      "warum_wichtig": "Millionen Menschen hören schlechter, aber nur ein Teil trägt ein Hörgerät – aus Kosten- und Schamgründen.",
+      "gral": {
+        "produkt": "Apple AirPods Pro – Hörgerätefunktion (Software)",
+        "hersteller": "Apple",
+        "jahr": 2024,
+        "preis_ca_eur": 249,
+        "preis_hinweis": "Funktion kostenlos per Software-Update; Hardware: AirPods Pro 2 oder AirPods Pro 3 (UVP 249 €)",
+        "erhaeltlich": true,
+        "warum": "Ein Hörtest von wenigen Minuten am iPhone erstellt ein Hörprofil; danach verstärken die Ohrhörer Sprache und Umgebung passend dazu – für leichte bis mittlere Schwerhörigkeit, ab 18 Jahren.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein Gerät, das viele ohnehin besitzen, wird per Update zum zugelassenen Hörgerät – ohne Termin, ohne Stigma.",
+          "gegenueber": "Klassische Hörgeräte über den Akustiker: oft mehrere tausend Euro, Anpassung vor Ort, sichtbares ‚Hilfsmittel‘.",
+          "beleg": "FDA-Zulassung am 12.09.2024 als erstes rezeptfreies Hörgeräte-Software-Produkt; Studie mit 118 Erwachsenen zeigte ähnlichen Nutzen wie professionell angepasste Geräte (MacRumors, NPR, MedTech Dive); Apple bietet die Funktion auch in Deutschland an."
+        },
+        "links": [
+          {
+            "shop": "Apple (Hörgesundheit)",
+            "url": "https://www.apple.com/de/airpods-pro/hearing-health/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=AirPods+Pro+3"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Hörgerät = Medizinprodukt vom Fachhandel.",
+        "neuer_ansatz": "Hörgerät = Software-Funktion auf Unterhaltungs-Ohrhörern.",
+        "ausschlaggebendes_argument": "Niedrige Schwelle: Test zu Hause, Gerät schon im Ohr, sieht aus wie Musikhören.",
+        "was_daraus_wurde": "Neu und vielversprechend; ehrlich: nur für leichte bis mittlere Hörminderung gedacht und kein Ersatz für eine ärztliche Untersuchung bei stärkerem oder plötzlichem Hörverlust. Akkulaufzeit im Hörgerätemodus begrenzt (Apple: bis zu ca. 10 h bei Pro 3).",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: AirPods Pro 3 (oder vorhandene AirPods Pro 2) mit iPhone. Bei stärkerem Hörverlust: HNO-Arzt und Hörakustiker.",
+        "erbe_kauf": {
+          "produkt": "Apple AirPods Pro 3",
+          "preis_ca_eur": 249,
+          "empfehlung": "Mit iPhone für leichte bis mittlere Hörminderung; bei stärkerem Hörverlust zum HNO-Arzt."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Klassisches Hörgerät vom Akustiker",
+          "wofuer": "für stärkere Hörminderung, individuelle Anpassung",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MacRumors: Apple erhält FDA-Zulassung für Hörgerätefunktion",
+          "url": "https://www.macrumors.com/2024/09/12/airpods-pro-2-hearing-aid-fda-authorization",
+          "art": "presse"
+        },
+        {
+          "titel": "NPR: FDA genehmigt AirPods als Hörgeräte",
+          "url": "https://www.npr.org/2024/09/14/nx-s1-5112400/fda-airpods-hearing-aids-software-update",
+          "art": "presse"
+        },
+        {
+          "titel": "MedTech Dive: Apple FDA hearing aid software",
+          "url": "https://www.medtechdive.com/news/apple-fda-hearing-aid-software-airpods/726933/",
+          "art": "presse"
+        },
+        {
+          "titel": "Apple Deutschland: Hörgesundheit mit AirPods Pro",
+          "url": "https://www.apple.com/de/airpods-pro/hearing-health/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "hifi.de: AirPods Pro 3 im Test",
+          "url": "https://hifi.de/test/airpods-pro-3-test-243322",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Langzeit-Bilanz steht noch aus; Zulassung zuerst in den USA (FDA), in Deutschland laut Apple verfügbar.",
+      "neu_pruefen": "2027-09"
+    },
+    {
+      "id": "multiroom",
+      "name": "Musik in allen Räumen (Multiroom)",
+      "warum_wichtig": "Dieselbe Musik synchron in Küche, Wohnzimmer und Bad – oder überall etwas anderes.",
+      "gral": {
+        "produkt": "Sonos ZonePlayer ZP100",
+        "hersteller": "Sonos (USA)",
+        "jahr": 2005,
+        "preis_ca_eur": null,
+        "preis_hinweis": "heutiger Einstieg: Sonos Era 100 (Liste ca. 219 $, oft im Angebot); 2026 neu: günstigeres Era 100 SL ohne Mikrofon",
+        "erhaeltlich": false,
+        "warum": "Jeder Player baut mit den anderen ein eigenes Funknetz (SonosNet, ein ‚Mesh‘), über das alle Räume exakt synchron spielen. Gesteuert wurde anfangs mit einem Handgerät mit Bildschirm, später mit Handy-Apps.",
+        "einzigartig": {
+          "was_nur_er_kann": "Multiroom ohne Kabelverlegung und ohne Installateur – Gerät hinstellen, fertig.",
+          "gegenueber": "Fest verkabelte Multiroom-Anlagen vom Fachbetrieb, teuer und unflexibel.",
+          "beleg": "Sound & Vision: erstes Unterhaltungselektronik-Produkt mit dieser Funk-Mesh-Technik; ZP100 im Januar 2005 für 499 $ vorgestellt; Firmengründung August 2002 (Sonos)."
+        },
+        "links": [
+          {
+            "shop": "Sonos (Hersteller)",
+            "url": "https://www.sonos.com/de-de/home"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Sonos+Era+100"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Musik im ganzen Haus = Kabel in jeder Wand.",
+        "neuer_ansatz": "Lautsprecher sind kleine Computer, die sich gegenseitig vernetzen.",
+        "ausschlaggebendes_argument": "Einfach erweiterbar – Raum für Raum.",
+        "was_daraus_wurde": "Sonos hat die Kategorie geschaffen und lange beherrscht. Ehrlich: Eine missglückte neue App 2024 kostete viel Vertrauen (aus Presseberichten bekannt, hier nicht einzeln belegt); Konkurrenz durch AirPlay 2 und Google Cast-Multiroom.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Sonos Era 100 als Einstieg (Stereo, Trueplay-Klanganpassung). Wer nur Apple nutzt: AirPlay-2-Lautsprecher bzw. HomePod.",
+        "erbe_kauf": {
+          "produkt": "Sonos Era 100",
+          "preis_ca_eur": null,
+          "empfehlung": "Einstieg ins Sonos-System (Liste ca. 219 $, oft im Angebot)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Sonos Era 100 SL",
+          "wofuer": "günstigere Variante ohne Mikrofon",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Apple HomePod (AirPlay 2)",
+          "wofuer": "Multiroom im Apple-Umfeld",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Bluesound (BluOS)",
+          "wofuer": "Hi-Res-Multiroom",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Sound & Vision: Sonos Digital Music System (Test)",
+          "url": "https://www.soundandvision.com/hometheaterinabox/805sonos/",
+          "art": "test"
+        },
+        {
+          "titel": "SmallNetBuilder: Music Meets Wireless Mesh Network",
+          "url": "https://www.smallnetbuilder.com/smarthome/smarthome-reviews/musicmeetswirelessmeshnetwork/",
+          "art": "test"
+        },
+        {
+          "titel": "Westport Tech Museum: Sonos ZonePlayer ZP100",
+          "url": "https://www.westporttechmuseum.com/products/sonos-zoneplayer-zp100-2005-2008",
+          "art": "presse"
+        },
+        {
+          "titel": "Sonos: How it started",
+          "url": "https://www.sonos.com/en/how-it-started",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Tom's Guide: Sonos Play und Era 100 SL (2026)",
+          "url": "https://www.tomsguide.com/audio/speakers/sonos-launches-two-new-speakers-for-2026-what-you-need-to-know-about-sonos-play-and-era-100-sl",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "sicherheit_hinweis": "Sonos-App-Ärger 2024 aus allgemeiner Berichterstattung, hier nicht einzeln belegt; Euro-Preis nicht belegt.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "raumkorrektur",
+      "name": "Raumkorrektur für Lautsprecher",
+      "warum_wichtig": "Der Raum verfälscht den Klang oft stärker als der Unterschied zwischen zwei Lautsprechern.",
+      "gral": {
+        "produkt": "Dirac Live",
+        "hersteller": "Dirac Research (Uppsala, Schweden; 2001 aus der Universität Uppsala ausgegründet)",
+        "jahr": null,
+        "preis_ca_eur": null,
+        "preis_hinweis": "steckt in vielen AV-Receivern/Prozessoren; z. B. miniDSP Flex mit Dirac ca. 925 $, Dirac-Lizenzen ca. 349 $ (Stereo) / 499 $ (Mehrkanal)",
+        "erhaeltlich": true,
+        "warum": "Misst mit Mikrofon an mehreren Hörplätzen die komplette Impulsantwort von Lautsprecher plus Raum und korrigiert nicht nur, welche Frequenzen zu laut sind, sondern auch, wann der Schall ankommt (Zeit- und Phasenfehler).",
+        "einzigartig": {
+          "was_nur_er_kann": "‚Mixed-Phase‘-Filter: korrigiert Zeitverhalten und Frequenzgang zusammen – Bässe werden präziser, die Stereomitte schärfer.",
+          "gegenueber": "Klassische Raumkorrektur (meist minimalphasige Equalizer): biegt nur die Lautstärke einzelner Frequenzen zurecht.",
+          "beleg": "Dirac (Herstellerseite ‚correction, not EQ‘) und Audioholics-Interview mit Mathias Johansson: die meisten anderen Systeme sind minimalphasig; Mix-Test von Dirac Live im Studio."
+        },
+        "links": [
+          {
+            "shop": "Dirac (Hersteller)",
+            "url": "https://www.dirac.com/"
+          },
+          {
+            "shop": "miniDSP (Geräte mit Dirac)",
+            "url": "https://www.minidsp.com/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=miniDSP+Dirac+Live"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Raum reparieren = Equalizer nachdrehen oder Dämmplatten kleben.",
+        "neuer_ansatz": "Den Raum vermessen wie ein Arzt und das Zeitverhalten mitkorrigieren.",
+        "ausschlaggebendes_argument": "Hörbar klarerer Klang aus vorhandenen Lautsprechern – ohne Umbau.",
+        "was_daraus_wurde": "Erfolg in Heimkino, Studio und Autos (BMW-Unterstützung half früh). Die Idee kam im Alltag an: Sonos Trueplay (2015) misst den Raum mit dem iPhone-Mikrofon, IK Multimedia ARC liefert Messmikrofone für Studio-Monitore mit.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung Heimkino: AV-Receiver/Prozessor mit Dirac Live. Für kleines Homestudio: IK iLoud Micro Monitor 2 (angekündigt Nov 2026, Versand ab Dez 2026, ca. 350 €/Paar inkl. ARC-Messmikrofon). Für Sonos-Besitzer: Trueplay einschalten (gratis).",
+        "erbe_kauf": {
+          "produkt": "AV-Receiver oder Prozessor mit Dirac Live",
+          "preis_ca_eur": null,
+          "empfehlung": "Heimkino; kleines Homestudio: IK iLoud Micro Monitor 2 mit ARC-Messmikrofon (ca. 350 €/Paar)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Sonos Trueplay",
+          "wofuer": "Raumanpassung per iPhone-Mikrofon, gratis in Sonos",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "IK Multimedia ARC / iLoud Micro Monitor 2",
+          "wofuer": "Studio-Monitore mit Messmikrofon und Korrektur",
+          "preis_ca_eur": 350
+        },
+        {
+          "produkt": "Audyssey (in vielen Denon/Marantz-Receivern)",
+          "wofuer": "verbreitete Raumkorrektur im Heimkino",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Dirac: Correction, not EQ",
+          "url": "https://www.dirac.com/home/correction-not-eq",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Audioholics: Interview mit Mathias Johansson (Dirac)",
+          "url": "https://www.audioholics.com/dirac-room-correction-interview",
+          "art": "presse"
+        },
+        {
+          "titel": "Mix: Dirac Live Room Calibration – a real-world review",
+          "url": "https://www.mixonline.com/technology/dirac-live-room-calibration-correction-a-real-world-review",
+          "art": "test"
+        },
+        {
+          "titel": "Dealroom: Dirac (gegründet 2001, Spinout Universität Uppsala)",
+          "url": "https://dealroom.co/companies/dirac/",
+          "art": "presse"
+        },
+        {
+          "titel": "MacRumors: Sonos stellt Trueplay vor (2015)",
+          "url": "https://www.macrumors.com/2015/11/10/sonos-introduces-trueplay/",
+          "art": "presse"
+        },
+        {
+          "titel": "Sonos Newsroom: Trueplay und neuer PLAY:5",
+          "url": "https://sonos.com/newsroom/sonos-introduces-trueplay-tuning-software-and-new-flagship-play-5-smart-speaker",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "sicherheit_hinweis": "Erscheinungsjahr von Dirac Live nicht belegt; Firmengründung 2001 (Dealroom, eine Quelle nennt 2010).",
+      "neu_pruefen": "2027-06 (Startjahr Dirac Live belegen)"
+    },
+    {
+      "id": "3d-klang-objekte",
+      "name": "Raumklang / 3D-Audio",
+      "warum_wichtig": "Klang von oben, hinten, mitten im Raum – im Kino, im Wohnzimmer und inzwischen im Kopfhörer.",
+      "gral": {
+        "produkt": "Dolby Atmos (objektbasierter Ton)",
+        "hersteller": "Dolby Laboratories",
+        "jahr": 2012,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Format, kein Einzelprodukt; zu Hause über Atmos-Soundbars, AV-Receiver oder Kopfhörer mit Streaming (z. B. Apple Music, Tidal, Amazon Music)",
+        "erhaeltlich": true,
+        "warum": "Statt jeden Klang fest einem Kanal (vorne links, hinten rechts …) zuzuweisen, bekommt jeder Klang eine Position im Raum (X/Y/Z) als Zusatzinfo. Das Wiedergabegerät rechnet selbst aus, wie es diese Position mit seinen vorhandenen Lautsprechern darstellt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Eine einzige Mischung passt sich an jedes System an – vom Kinosaal mit Deckenlautsprechern bis zur Soundbar oder zum Kopfhörer.",
+          "gegenueber": "5.1/7.1-Kanalmischungen: für eine feste Lautsprecherzahl gemacht, keine Höhe.",
+          "beleg": "Wikipedia: erste Installation im El Capitan Theatre, Los Angeles, zur Premiere von Pixars ‚Merida/Brave‘ im Juni 2012; Spuren können Kanal oder ‚Objekt‘ mit Positionsdaten sein; Konkurrent DTS:X folgte 2015."
+        },
+        "links": [
+          {
+            "shop": "Dolby (Hersteller)",
+            "url": "https://www.dolby.com/de/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Dolby+Atmos+Soundbar"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Raumklang = mehr Kanäle.",
+        "neuer_ansatz": "Raumklang = Klangobjekte mit Koordinaten; der Lautsprecher-Aufbau wird erst bei der Wiedergabe berücksichtigt.",
+        "ausschlaggebendes_argument": "Einmal mischen, überall richtig abspielen – das machte Atmos für Kinos, Heimkino und Musik-Streaming gleichzeitig attraktiv.",
+        "was_daraus_wurde": "Erfolg: in Kino, Heimkino, Spielen und Musik-Streaming verbreitet. Ehrlich: Bei Musik ist der Mehrwert umstritten – manche Atmos-Mischungen klingen schwächer als die Stereo-Version, und über Kopfhörer ist es immer eine Simulation.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Fürs Wohnzimmer: Soundbar mit nach oben strahlenden Lautsprechern oder AV-Receiver mit Deckenboxen. Für Musik zum Ausprobieren: Kopfhörer + Streamingdienst mit Atmos (ohne Zusatzkosten bei mehreren Diensten).",
+        "erbe_kauf": {
+          "produkt": "Soundbar mit Atmos oder AV-Receiver mit Deckenlautsprechern",
+          "preis_ca_eur": null,
+          "empfehlung": "Zuerst für Filme; bei Musik vorher Probe hören."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "DTS:X",
+          "wofuer": "objektbasierter Konkurrent",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Sony 360 Reality Audio",
+          "wofuer": "objektbasiertes Musikformat",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Dolby Atmos",
+          "url": "https://en.wikipedia.org/wiki/Dolby_Atmos",
+          "art": "presse"
+        },
+        {
+          "titel": "TechRadar: Ist Dolby Atmos die Zukunft des Kinotons?",
+          "url": "https://www.techradar.com/news/audio/is-dolby-atmos-the-future-of-cinema-sound-1088428",
+          "art": "presse"
+        },
+        {
+          "titel": "Mix: Immersive Sound im Kino",
+          "url": "https://www.mixonline.com/sfp/immersive-sound-cinema-423230",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Objektzahl (bis 128 Spuren) je nach Quelle unterschiedlich angegeben.",
+      "neu_pruefen": "2027-12"
+    },
+    {
+      "id": "stem-trennung-ki",
+      "name": "Songs in Spuren zerlegen (Stem-Trennung)",
+      "warum_wichtig": "Aus einer fertigen Mischung Gesang, Schlagzeug, Bass und Rest zurückholen – zum Üben, Remixen, Restaurieren.",
+      "gral": {
+        "produkt": "Deezer Spleeter (frei, quelloffen) – der Durchbruch der KI-Stemtrennung für alle",
+        "hersteller": "Deezer Research (Paris)",
+        "jahr": 2019,
+        "preis_ca_eur": 0,
+        "preis_hinweis": "kostenlos (MIT-Lizenz); heutiges Erbe meist in DAWs eingebaut (z. B. Logic Pro, Ableton Live Suite, FL Studio) oder gratis mit UVR5",
+        "erhaeltlich": true,
+        "warum": "Ein neuronales Netz, trainiert an sehr vielen Songs, lernt, wie Stimme, Drums oder Bass klingen, und trennt eine Stereo-Datei in 2, 4 oder 5 Spuren – auf normalen Computern, schneller als Echtzeit.",
+        "einzigartig": {
+          "was_nur_er_kann": "Jeder konnte plötzlich kostenlos eine fertige Mischung ‚entmischen‘ – vorher war das nur mit Tricks und sehr begrenzt möglich.",
+          "gegenueber": "Frühere ‚Karaoke‘-Tricks (Mitte auslöschen per Phasendrehung): nimmt nur, was genau in der Mitte liegt, mit vielen Fehlern.",
+          "beleg": "MusicRadar/CDM (Nov. 2019) und das Fachpaper im Journal of Open Source Software: vortrainierte Modelle für 2/4/5 Spuren, offen veröffentlicht. Peter Jacksons Team nutzte eine ähnliche eigene KI (‚MAL‘), um Lennons Stimme für ‚Now and Then‘ (2023) zu befreien (NPR, MusicRadar)."
+        },
+        "links": [
+          {
+            "shop": "Spleeter auf GitHub",
+            "url": "https://github.com/deezer/spleeter"
+          },
+          {
+            "shop": "Apple Logic Pro (Stem Splitter)",
+            "url": "https://www.apple.com/de/logic-pro/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Eine fertige Mischung ist wie ein gebackener Kuchen – die Zutaten bekommt man nicht zurück.",
+        "neuer_ansatz": "Die KI hört wie ein Mensch, welche Anteile zu welchem Instrument gehören, und rechnet sie auseinander.",
+        "ausschlaggebendes_argument": "Gratis und für jeden – dadurch explodierte die Anwendung (Üben ohne Gesang, Remixe, DJ-Sets, Restaurierung alter Aufnahmen).",
+        "was_daraus_wurde": "Großer Erfolg der Idee; Spleeter selbst wird kaum noch weiterentwickelt, bessere Modelle (Meta Demucs, Roformer) haben übernommen. Heute ist Stem-Trennung Standardfunktion in vielen Programmen. Rechtlich heikel bleibt die Nutzung fremder Songs für Veröffentlichungen.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Mac-Nutzer – Logic Pro (Stem Splitter, seit Logic Pro 13 auch Schlagzeug in Einzelteile). Kostenlos und sehr gut: Ultimate Vocal Remover (UVR5) mit Roformer-Modellen. Bestes Bezahl-Spezialwerkzeug: Steinberg SpectraLayers Pro.",
+        "erbe_kauf": {
+          "produkt": "Ultimate Vocal Remover 5 (gratis) oder Logic Pro (Mac)",
+          "preis_ca_eur": 0,
+          "empfehlung": "UVR5 ist kostenlos und Forum-Favorit; Mac-Nutzer haben den Stem Splitter in Logic."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Ultimate Vocal Remover 5 (UVR5)",
+          "wofuer": "gratis, Forum-Favorit mit Roformer-Modellen",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "Steinberg SpectraLayers Pro",
+          "wofuer": "Profi-Werkzeug, spektrale Nacharbeit",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "LALAL.AI",
+          "wofuer": "Online-Dienst, einfach",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "MusicRadar: Deezer stellt Spleeter vor",
+          "url": "https://musicradar.com/news/deezer-introduces-spleeter-a-free-tool-that-anyone-can-use-to-create-stems-from-stereo-audio-files",
+          "art": "presse"
+        },
+        {
+          "titel": "CDM: Deezers Spleeter – Open-Source-KI zum Stem-Trennen",
+          "url": "https://cdm.link/2019/11/deezers-spleeter-open-source-ai-tool-to-split-stems/",
+          "art": "presse"
+        },
+        {
+          "titel": "Journal of Open Source Software: Spleeter-Paper (PDF)",
+          "url": "https://joss.theoj.org/papers/10.21105/joss.02154.pdf",
+          "art": "test"
+        },
+        {
+          "titel": "NPR: Wie KI half, ‚Now and Then‘ zu vollenden",
+          "url": "https://www.npr.org/sections/world-cafe/2023/11/02/1208848690/the-beatles-last-song-now-and-then",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Wie KI-Stemtrennung den ‚letzten‘ Beatles-Song möglich machte",
+          "url": "https://www.musicradar.com/news/ai-stem-separation-now-and-then-the-beatles",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "dj-echtzeit-stems",
+      "name": "DJ-Software mit Live-Spurtrennung",
+      "warum_wichtig": "DJs können live aus zwei Songs einen neuen machen – Gesang des einen über den Beat des anderen.",
+      "gral": {
+        "produkt": "algoriddim djay Pro AI – Neural Mix",
+        "hersteller": "algoriddim (München)",
+        "jahr": 2020,
+        "preis_ca_eur": null,
+        "preis_hinweis": "djay gratis mit Pro-Abo für alle Funktionen (Preis im App Store prüfen)",
+        "erhaeltlich": true,
+        "warum": "Trennt jeden Song während des Auflegens in Gesang, Drums und Instrumente – ohne vorher vorbereitete Dateien. Lief 2020 zuerst auf iPhone/iPad mit Apples Neural Engine.",
+        "einzigartig": {
+          "was_nur_er_kann": "Live-Acapella oder Live-Instrumental aus jedem beliebigen Track auf Knopfdruck, sogar auf dem Tablet.",
+          "gegenueber": "Das ‚Stems‘-Dateiformat von Native Instruments (2015): funktionierte nur mit eigens vorbereiteten Mehrspur-Dateien, die kaum ein Label lieferte.",
+          "beleg": "Digital DJ Tips und Engadget (Juni 2020): Neural Mix trennt Gesang, Instrumente und Drums in Echtzeit; Serato zog 2022 mit ‚Serato Stems‘ (DJ Pro 3.0) nach (MusicRadar)."
+        },
+        "links": [
+          {
+            "shop": "algoriddim (Hersteller)",
+            "url": "https://algoriddim.com/neural-mix"
+          },
+          {
+            "shop": "Serato Stems",
+            "url": "https://serato.com/dj/pro/stems"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "DJs mischen ganze Songs; Acapellas muss man suchen oder kaufen.",
+        "neuer_ansatz": "Jeder Song wird beim Abspielen zum Baukasten.",
+        "ausschlaggebendes_argument": "Mashups und kreative Übergänge ohne Vorbereitung – mit der eigenen Musiksammlung.",
+        "was_daraus_wurde": "Durchgesetzt: Echtzeit-Stems sind heute in den großen DJ-Programmen angekommen (zuerst djay und VirtualDJ 2020, dann Serato 2022, weitere folgten). Klangqualität bei schnellem Hin- und Herschalten noch nicht perfekt.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: Für iPad/Mac-Einsteiger djay Pro; für Clubs mit Serato-Hardware: Serato DJ Pro mit Stems.",
+        "erbe_kauf": {
+          "produkt": "algoriddim djay Pro",
+          "preis_ca_eur": null,
+          "empfehlung": "Einstieg auf iPad/Mac; im Club mit Serato-Hardware: Serato DJ Pro."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Serato DJ Pro (Stems)",
+          "wofuer": "Club-Standard mit Echtzeit-Stems",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "VirtualDJ",
+          "wofuer": "früh mit Echtzeit-Stems, für Windows/Mac",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Digital DJ Tips: Gesang, Drums und Melodie live trennen mit djay Pro AI",
+          "url": "https://www.digitaldjtips.com/2020/06/djay-pro-ai-talkthrough-review/",
+          "art": "test"
+        },
+        {
+          "titel": "Engadget: djay Pro AI Neural Mix",
+          "url": "https://www.engadget.com/djay-pro-ai-machine-learning-neural-mix-isolate-audio-elements-on-the-fly-130014409.html",
+          "art": "presse"
+        },
+        {
+          "titel": "MusicRadar: Serato bringt Stem-Trennung (DJ Jazzy Jeff: ‚mein Gehirn brennt‘)",
+          "url": "https://www.musicradar.com/news/serato-dj-stems-audio-separation",
+          "art": "presse"
+        },
+        {
+          "titel": "Digital DJ Tips: Echtzeit-Stems kommen zu Serato (2022)",
+          "url": "https://www.digitaldjtips.com/2022/10/real-time-stems-separation-comes-to-serato-dj-software/",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "‚Erster‘ ist nicht sicher: VirtualDJ brachte Echtzeit-Stems ebenfalls 2020; Abo-Preise nicht belegt.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "gitarrenverstaerker-profiling",
+      "name": "Gitarrenverstärker digital",
+      "warum_wichtig": "Der Verstärker ist die halbe Gitarre – aber Röhrenverstärker sind schwer, laut und teuer.",
+      "gral": {
+        "produkt": "Kemper Profiling Amplifier",
+        "hersteller": "Kemper (Recklinghausen, Christoph Kemper)",
+        "jahr": 2011,
+        "preis_ca_eur": 650,
+        "preis_hinweis": "günstigster Kemper heute: Profiler Player ca. 600–700 €; Profiler Head/Stage deutlich teurer",
+        "erhaeltlich": true,
+        "warum": "Statt einen Verstärker im Werk am Computer nachzubauen, ‚fotografiert‘ der Kemper den Klang eines echten Verstärkers samt Box und Mikrofon: Er schickt Testsignale hindurch und lernt aus dem, was zurückkommt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Den eigenen Lieblingsverstärker (oder den eines Studios) einmal erfassen und überall mitnehmen.",
+          "gegenueber": "Modeling, z. B. Line 6 POD (1998, rote ‚Bohne‘ mit 16 Werks-Nachbildungen): Hersteller entscheidet, welche Verstärker es gibt.",
+          "beleg": "Thomann-Ratgeber Amp-Modeling: POD 1998 als damaliger Stand der Technik; Unterschied Profiling = Nutzer erstellen ihre Sounds selbst. Guitar World (Test Profiler MK2): Kemper hat ‚Capture‘-Technik bei Tonex, Quad Cortex und Helix Stadium nach sich gezogen."
+        },
+        "links": [
+          {
+            "shop": "Kemper (Hersteller)",
+            "url": "https://www.kemper-amps.com/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Kemper+Profiler+Player"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Kemper+Profiler+Player"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Digitaler Verstärker = Nachbau nach Schaltplan durch den Hersteller.",
+        "neuer_ansatz": "Digitaler Verstärker = Messgerät, das jeden realen Verstärker abbildet – die Nutzer bauen die Klangbibliothek.",
+        "ausschlaggebendes_argument": "Profis konnten ihren echten Bühnen-Sound im Koffer mitnehmen – identisch jeden Abend, ohne Röhrenverstärker.",
+        "was_daraus_wurde": "Großer Erfolg: Kemper wurde Standard auf vielen Bühnen und in Studios; die Grundidee (‚Capture‘) haben fast alle Konkurrenten übernommen. Kritik: veraltet wirkende Bedienoberfläche.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: günstig und hervorragend – IK Multimedia TONEX One (ca. 160–240 €, Captures abspielen). Mittelklasse: Kemper Profiler Player. Premium-Bodeneffektgerät: Neural DSP Quad Cortex (ca. 1.600–1.850 $; Quad Cortex Mini angekündigt).",
+        "erbe_kauf": {
+          "produkt": "IK Multimedia TONEX One",
+          "preis_ca_eur": 200,
+          "empfehlung": "Günstigster Weg zu Profi-Captures; mehr Bedienung und Bühnen-Komfort: Kemper Profiler Player."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "IK Multimedia TONEX One",
+          "wofuer": "Captures im Mini-Pedal, sehr günstig",
+          "preis_ca_eur": 200
+        },
+        {
+          "produkt": "Neural DSP Quad Cortex",
+          "wofuer": "Capture + Modeling im Profi-Bodengerät",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Line 6 Helix Stadium",
+          "wofuer": "Modeling-Marktführer mit Capture",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Thomann Online-Ratgeber: Was ist Amp-Modeling?",
+          "url": "https://www.thomann.de/de/onlineexpert_page_amp_modeling_what_is_amp_modeling.html",
+          "art": "presse"
+        },
+        {
+          "titel": "Guitar World: Kemper Profiler Head MK2 Test",
+          "url": "https://www.guitarworld.com/gear/combo-amps/kemper-profiler-head-mk2-review",
+          "art": "test"
+        },
+        {
+          "titel": "Killer Guitar Rigs: Quad Cortex vs Kemper Profiler",
+          "url": "https://killerguitarrigs.com/neural-dsp-quad-cortex-vs-kemper-profiler/",
+          "art": "test"
+        },
+        {
+          "titel": "guitarguitar: Quad Cortex in 2026 – Langzeittest",
+          "url": "https://www.guitarguitar.co.uk/news/142078",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Preise aus Händler-Momentaufnahmen.",
+      "neu_pruefen": "2027-03 (Quad Cortex Mini Preis)"
+    },
+    {
+      "id": "musik-erkennen",
+      "name": "Musik erkennen",
+      "warum_wichtig": "‚Was läuft da gerade?‘ – früher oft eine Frage für immer.",
+      "gral": {
+        "produkt": "Shazam",
+        "hersteller": "Shazam Entertainment (London), seit 2018 Apple",
+        "jahr": 2002,
+        "preis_ca_eur": 0,
+        "preis_hinweis": "kostenlos (App, in iPhone/Android integriert)",
+        "erhaeltlich": true,
+        "warum": "Hört wenige Sekunden zu, sucht im Klangbild nur die markantesten Spitzen (eine Art Sternenkarte), bildet daraus einen ‚Fingerabdruck‘ und findet ihn in einer riesigen Datenbank – auch bei Lärm in der Kneipe.",
+        "einzigartig": {
+          "was_nur_er_kann": "Erkennung aus kurzen, verrauschten Ausschnitten in Sekunden – anfangs (2002 in Großbritannien) sogar per normalem Handy-Anruf.",
+          "gegenueber": "Vorher: Radiosender anrufen, Plattenhändler fragen, Textzeilen raten.",
+          "beleg": "Avery Wang (2003): ‚An Industrial-Strength Audio Search Algorithm‘ – Spektrogramm-Spitzen als ‚Konstellationskarte‘, Paare von Spitzen als Suchschlüssel; Start als kommerzieller Dienst 2002."
+        },
+        "links": [
+          {
+            "shop": "Shazam",
+            "url": "https://www.shazam.com/de"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Musik erkennen = Musikwissen eines Menschen.",
+        "neuer_ansatz": "Nicht die Melodie erkennen, sondern ein robustes Muster weniger lauter Punkte – unempfindlich gegen Lärm und schnell durchsuchbar.",
+        "ausschlaggebendes_argument": "Funktioniert fast immer und in Sekunden.",
+        "was_daraus_wurde": "Großer Erfolg; 2018 von Apple übernommen und tief ins iPhone integriert. Dieselbe Fingerabdruck-Idee nutzen heute Plattformen, um Urheberrechte in Videos zu erkennen.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kostenlos: Shazam. Wer nur noch die Melodie im Kopf hat: Google-Suche ‚Song suchen‘ (summen) oder SoundHound.",
+        "erbe_kauf": {
+          "produkt": "Shazam",
+          "preis_ca_eur": 0,
+          "empfehlung": "Kostenlos."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "SoundHound",
+          "wofuer": "erkennt auch Gesummtes",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "Google ‚Song suchen‘ (summen)",
+          "wofuer": "Melodie summen statt Aufnahme",
+          "preis_ca_eur": 0
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Avery Wang: An Industrial-Strength Audio Search Algorithm (PDF)",
+          "url": "https://www.princeton.edu/~cuff/ele201/files/Wang03-shazam.pdf",
+          "art": "test"
+        },
+        {
+          "titel": "TechSpot: How Shazam Works",
+          "url": "https://techspot.com/article/2753-how-shazam-works",
+          "art": "presse"
+        },
+        {
+          "titel": "Northwestern University: Audio Fingerprinting (Kursunterlage, PDF)",
+          "url": "https://users.cs.northwestern.edu/~zra446/doc/Rafii%20-%20Audio%20Fingerprinting%20-%20NU%20EECS%20352%202014.pdf",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Details zum frühen ‚2580‘-Anrufdienst nur aus einer Quelle.",
+      "neu_pruefen": "—"
+    },
+    {
+      "id": "musik-streaming",
+      "name": "Musik besitzen vs. Musik streamen",
+      "warum_wichtig": "Wie wir Musik bezahlen, bestimmt, wie Künstler leben und wie wir Musik entdecken.",
+      "gral": {
+        "produkt": "Spotify",
+        "hersteller": "Spotify (Stockholm; Daniel Ek, Martin Lorentzon)",
+        "jahr": 2008,
+        "preis_ca_eur": 12.99,
+        "preis_hinweis": "Premium Individual 12,99 €/Monat in Deutschland (seit Aug 2025); kostenlos mit Werbung",
+        "erhaeltlich": true,
+        "warum": "Nicht mehr Songs kaufen und verwalten, sondern Zugriff auf fast alle Musik sofort – kostenlos mit Werbung oder gegen Monatsabo. Gegründet ausdrücklich als Antwort auf die Piraterie.",
+        "einzigartig": {
+          "was_nur_er_kann": "Freemium bei Musik: so bequem wie illegales Herunterladen, aber legal und mit Bezahlung an die Rechteinhaber.",
+          "gegenueber": "iTunes-Downloadkauf (pro Lied bezahlen) und Tauschbörsen wie Napster/Pirate Bay.",
+          "beleg": "Britannica: Gründung 2006, Start 2008 in Schweden mit Lizenzen der großen Labels, Freemium-Modell; Idee ‚besser als Piraterie, aber mit Vergütung für die Musikindustrie‘."
+        },
+        "links": [
+          {
+            "shop": "Spotify Premium",
+            "url": "https://www.spotify.com/de/premium/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Musik ist ein Produkt, das man besitzt (Platte, CD, Datei).",
+        "neuer_ansatz": "Musik ist ein Dienst wie Wasser aus der Leitung – man bezahlt für Zugang.",
+        "ausschlaggebendes_argument": "Bequemer als Piraterie: sofort, überall, alles.",
+        "was_daraus_wurde": "Gewaltiger Erfolg und Rettung der Musikindustrie-Umsätze – aber dauerhaft kritisiert für sehr niedrige Auszahlungen pro Stream an Künstler (aus allgemeiner Berichterstattung, hier nicht einzeln belegt). Preise steigen seit 2023 regelmäßig.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Spotify bleibt Marktführer mit den besten Playlists/Empfehlungen. Wer bessere Klangqualität oder Künstler fairer bezahlen will: Apple Music (verlustfrei inklusive), Qobuz oder Bandcamp-Käufe.",
+        "erbe_kauf": {
+          "produkt": "Spotify Premium",
+          "preis_ca_eur": 12.99,
+          "empfehlung": "Beste Empfehlungen und Playlists; für Klangqualität Apple Music oder Qobuz."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Apple Music",
+          "wofuer": "verlustfreie Qualität und Atmos inklusive",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Qobuz",
+          "wofuer": "Hi-Res-Streaming und Downloadkauf",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Bandcamp",
+          "wofuer": "Musik direkt bei Künstlern kaufen",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Britannica: Spotify",
+          "url": "https://www.britannica.com/topic/Spotify",
+          "art": "presse"
+        },
+        {
+          "titel": "TechRadar: Great tech innovators – Daniel Ek",
+          "url": "https://techradar.com/news/world-of-tech/great-tech-innovators-daniel-ek-1295794",
+          "art": "presse"
+        },
+        {
+          "titel": "GameStar: Spotify-Preiserhöhung USA 2026 – was das für Deutschland bedeutet",
+          "url": "https://www.gamestar.de/artikel/spotify-preiserhoehung-usa-2026-deutschland-folgt,3446362.html",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Startdatum/-länder 2008 je nach Quelle verschieden.",
+      "neu_pruefen": "2027-03 (Preis Deutschland)"
+    },
+    {
+      "id": "gesangssynthese",
+      "name": "Gesang aus dem Computer",
+      "warum_wichtig": "Eine Stimme singen lassen, ohne Sänger – für Demos, Chöre, Produktionen.",
+      "gral": {
+        "produkt": "Hatsune Miku (Vocaloid 2)",
+        "hersteller": "Crypton Future Media (Sapporo) mit Yamahas Vocaloid-Technik",
+        "jahr": 2007,
+        "preis_ca_eur": null,
+        "preis_hinweis": "heute: Synthesizer V Studio 2 Pro ca. 99 $ inkl. einer Stimme; VOCALOID7 ca. 129 $",
+        "erhaeltlich": true,
+        "warum": "Man gibt Noten und Text ein, die Software singt. Der Clou bei Miku: Die Stimme bekam ein Gesicht – eine Figur mit Namen, Alter und Aussehen, die Fans für eigene Lieder, Videos und Bilder nutzen durften.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein Musikprogramm wurde zum Popstar: Tausende Produzenten schrieben Lieder ‚für sie‘, später gab es Konzerte mit Projektion.",
+          "gegenueber": "Frühere Vocaloid-Stimmen (2004, z. B. MEIKO) als reine Klangbibliotheken – technisch ähnlich, kommerziell schwach.",
+          "beleg": "Wikipedia: Miku erschien am 31.08.2007 und war bald die meistverkaufte Software bei Amazon Japan; Yamaha-Forscherseite (Hideki Kenmochi): erste Vocaloid-Produkte verkauften sich schlecht, Miku war ein ‚beispielloser Hit‘."
+        },
+        "links": [
+          {
+            "shop": "Crypton Future Media (Hatsune Miku)",
+            "url": "https://www.crypton.co.jp/"
+          },
+          {
+            "shop": "Dreamtonics (Synthesizer V)",
+            "url": "https://dreamtonics.com/"
+          },
+          {
+            "shop": "VOCALOID (Yamaha)",
+            "url": "https://www.vocaloid.com/en/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Gesangssoftware = Werkzeug, das einen Sänger ersetzen soll.",
+        "neuer_ansatz": "Gesangssoftware = Figur, um die eine Gemeinschaft entsteht.",
+        "ausschlaggebendes_argument": "Nicht die Technik, sondern Charakter + offene Nutzungsrechte für Fans machten den Unterschied.",
+        "was_daraus_wurde": "Riesenerfolg in Japan und weltweit (eigene Musikszene, Konzerte). Technisch ist Vocaloid inzwischen von KI-Sängern überholt; Crypton setzte zeitweise auf eigene Technik, Miku kam 2024 als ‚V6 AI‘ zu Vocaloid zurück (Fan-Wiki, nicht amtlich belegt).",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung für natürlich klingenden KI-Gesang: Synthesizer V Studio 2 Pro (Sound On Sound: ‚erstaunliche Technik zu überraschend kleinem Preis‘). Für Cubase-Nutzer und Vocaloid-Stimmen: VOCALOID7.",
+        "erbe_kauf": {
+          "produkt": "Dreamtonics Synthesizer V Studio 2 Pro",
+          "preis_ca_eur": 95,
+          "empfehlung": "Natürlichster KI-Gesang zum kleinen Preis (99 $ inkl. einer Stimme)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Synthesizer V Studio 2 Pro",
+          "wofuer": "aktueller Maßstab für KI-Gesang",
+          "preis_ca_eur": 95
+        },
+        {
+          "produkt": "Yamaha VOCALOID7",
+          "wofuer": "Nachfolger der Original-Technik",
+          "preis_ca_eur": 120
+        },
+        {
+          "produkt": "ACE Studio",
+          "wofuer": "KI-Gesang im Abo",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Hatsune Miku",
+          "url": "https://en.wikipedia.org/wiki/Hatsune_Miku",
+          "art": "presse"
+        },
+        {
+          "titel": "Yamaha: Forscher Hideki Kenmochi (Vocaloid)",
+          "url": "https://www.yamaha.com/en/tech-design/research/student/researcher-hideki-kenmochi",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Red Bull Music Academy: The Making of Vocaloid",
+          "url": "https://daily.redbullmusicacademy.com/2014/11/vocaloid-feature",
+          "art": "presse"
+        },
+        {
+          "titel": "Sound On Sound: Dreamtonics Synthesizer V Studio 2 Pro (Test)",
+          "url": "https://www.soundonsound.com/reviews/dreamtonics-synthesizer-v-studio-2-pro",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Verkaufszahlen von Miku nur aus Wikipedia/Fan-Wikis.",
+      "neu_pruefen": "2027-06"
+    },
+    {
+      "id": "e-drums",
+      "name": "Elektronisches Schlagzeug",
+      "warum_wichtig": "Schlagzeug üben, ohne dass Nachbarn ausziehen.",
+      "gral": {
+        "produkt": "Roland V-Drums TD-10 mit Netzfellen (Mesh Heads)",
+        "hersteller": "Roland, Netzfell zusammen mit Remo entwickelt",
+        "jahr": 1997,
+        "preis_ca_eur": null,
+        "preis_hinweis": "TD-10 nur gebraucht; heutige V-Drums mit Netzfellen von Einsteiger- bis Profiklasse",
+        "erhaeltlich": false,
+        "warum": "Statt harter Gummi- oder Plastikpads ein dreilagiges Netzfell, das wie ein Trampolin federt: Der Stock prallt zurück wie bei einem echten Fell, aber es ist sehr leise. Die Spannung lässt sich wie bei einer Trommel einstellen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Spielgefühl eines akustischen Fells bei Zimmerlautstärke.",
+          "gegenueber": "E-Drums der 80er/90er (z. B. Simmons, harte Pads): unnatürlicher Rückprall, schmerzhaft für Handgelenke, laut beim Anschlag.",
+          "beleg": "Roland: TD-10 (1997) mit ‚weltweit erstem Netzfell für Snare und Toms‘, entwickelt mit Remo; Wikipedia: Mesh-Felle werden bis heute von Remo gefertigt."
+        },
+        "links": [
+          {
+            "shop": "Roland V-Drums (Hersteller)",
+            "url": "https://www.roland.com/de/categories/drums_percussion/v-drums_kits/"
+          },
+          {
+            "shop": "Thomann (Suche)",
+            "url": "https://www.thomann.de/de/search_dir.html?sw=Roland+V-Drums"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Roland+V-Drums"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "E-Drum-Pad = harter Sensor, auf den man schlägt.",
+        "neuer_ansatz": "E-Drum-Pad = echtes Fell, nur luftdurchlässig – Sensor darunter.",
+        "ausschlaggebendes_argument": "Schlagzeuger konnten zu Hause üben und dabei dieselbe Technik wie am echten Set trainieren.",
+        "was_daraus_wurde": "Durchschlagender Erfolg: Netzfelle sind heute Standard bei fast allen besseren E-Drums, und Roland ist Marktführer.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Kauf-Empfehlung: ein Roland-V-Drums-Set mit Netzfellen in der eigenen Preisklasse; Budget-Alternative: Sets mit Netzfellen von Alesis oder Millenium (Spielgefühl einfacher).",
+        "erbe_kauf": {
+          "produkt": "Roland V-Drums mit Netzfellen",
+          "preis_ca_eur": null,
+          "empfehlung": "Set nach Budget wählen – Netzfelle sind das Wichtigste."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Alesis-Sets mit Netzfellen",
+          "wofuer": "günstiger Einstieg",
+          "preis_ca_eur": null
+        },
+        {
+          "produkt": "Yamaha DTX (TCS-Pads)",
+          "wofuer": "eigene Lösung mit Silikon-Fellen",
+          "preis_ca_eur": null
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Roland: Innovation of V-Drums – Interface",
+          "url": "https://www.roland.com/global/promos/innovation_of_v-drums/interface/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Wikipedia: Roland V-Drums",
+          "url": "https://en.wikipedia.com/wiki/V-Drums",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "belegt",
+      "sicherheit_hinweis": "Roland-Angaben teils Werbetexte.",
+      "neu_pruefen": "2027-12"
+    }
+  ]
+}

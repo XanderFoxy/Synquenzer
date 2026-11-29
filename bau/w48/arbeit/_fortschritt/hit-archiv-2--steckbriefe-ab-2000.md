@@ -14,3 +14,7 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 - Netz: de/en Wikipedia action=raw geht (200)
 ## Nächster Schritt
 - s2_titel.py (de/en-Artikel je Interpret, Caches disko_de/disko_de2/de_art/en_art aus charts-2000er-2020er.json-bau)
+- hole.py: Suche (rest.php) nur 2 Versuche (429-Drosselung), s2_titel.py läuft -> titel.json (Log s2.log), fortsetzbar (fertig-Flag)
+- s3_fakten.py geschrieben (Charttabelle + Infobox Chartplatzierungen mit Einstiegsdatum, Personendaten, Infobox Band, en-Infobox, Kontext Castingshow/ESC/YouTube/TikTok, Liedartikel-Einstiege) -> fakten.json
+## Nächster Schritt
+- nach s2: titel_hand.json für Lücken, dann s3, dann s4_baue.py (eigene Fassung nach Vorlage steckbriefe-bau/s4_baue.py)

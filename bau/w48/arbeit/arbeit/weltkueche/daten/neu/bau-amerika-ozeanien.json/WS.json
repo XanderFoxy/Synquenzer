@@ -1,0 +1,45 @@
+{
+"land": "Samoa", "iso2": "WS",
+"referenz": {
+ "name_des_gerichts": "Palusami (Kokoscreme in Taroblättern)",
+ "schon_vorhanden": true,
+ "warum": "Samoa hat kein amtliches Nationalgericht. Palusami (luʻau) gehört laut englischer Wikipedia zum Sonntags-Umu, um den sich die Großfamilie versammelt, und ist das bekannteste samoanische Gericht. Ehrlich zum Streit: Im modernen Alltag sind Gerichte mit Dosen-Corned-Beef (pisupo) und Sapasui mindestens so verbreitet (jetzt ergänzt).",
+ "q": ["Culture of Samoa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Culture_of_Samoa", "Palusami – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Palusami"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Sapasui (samoanisches Chop Suey mit Glasnudeln)",
+ "original": "Sapasui",
+ "kurz": "Glasnudeln mit Hähnchen oder Corned Beef, Sojasoße, Ingwer und Knoblauch, dazu Reis – ein Gericht chinesischen Ursprungs, das auf keinem samoanischen Fest fehlt.",
+ "herkunft": "Der Name ist die samoanische Form von „chop suey“. Chinesische Vertragsarbeiter kamen in der deutschen Kolonialzeit ab 1903 auf die Plantagen Samoas und brachten Nudelgerichte mit. Laut englischer Wikipedia wird das beliebte Dosen-Corned-Beef (pisupo) unter anderem mit Gemüse und Nudeln zu Sapasui verarbeitet. Heute gehört Sapasui zu Hochzeiten, Geburtstagen, Kirchenfesten und Beerdigungen – auch bei Samoanern in Neuseeland und Australien.",
+ "urrezept": "Glasnudeln (Mungbohnennudeln) werden eingeweicht und mit angebratenem Fleisch, Zwiebel, Knoblauch, Ingwer und Sojasoße geschmort, bis sie die Soße aufgesogen haben.",
+ "heute": "In großen Schalen bei Festen, mit Reis und oft neben Palusami, Taro und gegrilltem Fleisch.",
+ "echt_tipps": ["Glasnudeln nur einweichen, nicht kochen, und mit der Schere kürzen", "Ingwer und Knoblauch großzügig", "Die Nudeln müssen die ganze Soße aufnehmen – lieber etwas Brühe nachgießen", "Mit Reis servieren, wie in Samoa üblich"],
+ "bv": [],
+ "z": ["250|g|Glasnudeln (Mungbohnennudeln)", "600|g|Hähnchenschenkel ohne Knochen, in Streifen (oder 1 Dose Corned Beef)", "2|EL|Öl", "1|Stk|Zwiebel, in Streifen", "4|Zehen|Knoblauch", "1|Stk|Stück Ingwer (4 cm), gerieben", "100|ml|Sojasoße", "400|ml|Hühnerbrühe", "2|Stk|Möhren, in Stiften", "0.25|Stk|Weißkohl, in Streifen", "3|Stk|Frühlingszwiebeln"],
+ "portionen": 6,
+ "schritte": ["Glasnudeln 20 Minuten in warmem Wasser einweichen, abgießen und mit der Schere in kürzere Stücke schneiden.", "Hähnchen im Öl anbraten, Zwiebel, Knoblauch und Ingwer zugeben und 3 Minuten mitbraten.", "Sojasoße und Brühe angießen und aufkochen.", "Möhren und Kohl zugeben und 3 Minuten köcheln.", "Nudeln unterheben und unter Wenden 5–8 Minuten garen, bis sie die Soße fast ganz aufgesogen haben.", "Mit Frühlingszwiebeln bestreuen und mit Reis servieren."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Culture of Samoa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Culture_of_Samoa", "Chop suey – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chop_suey"],
+ "wb": false, "wbg": "Chop Suey ist weltbekannt, die samoanische Fassung außerhalb des Pazifiks kaum."
+},
+{
+ "name": "Koko alaisa (Kakao-Reis-Pudding)",
+ "original": "Koko alaisa",
+ "kurz": "Reis, in einer Mischung aus samoanischem Kakao, Kokosmilch und Zucker gekocht, bis er schokoladig und cremig ist – ein warmes Frühstück und Sonntagsdessert aus Samoa.",
+ "herkunft": "Kakao ist in Samoa nicht heimisch: Deutsche Kolonisten führten ihn 1883 aus Ceylon ein, um ihn für den Export anzubauen. Die Samoaner nahmen ihn rasch in ihre eigene Küche auf; laut englischer Wikipedia wird der meiste Kakao Samoas im Land selbst verbraucht, als Getränk (koko Samoa) oder als Reispudding koko alaisa – das unterscheidet Samoa von den anderen Ländern Ozeaniens. Für Koko Samoa werden die Bohnen geröstet und grob zu einer festen Masse gemahlen.",
+ "urrezept": "Geriebener Kakao (koko Samoa) wird in Wasser aufgekocht, Reis darin gegart und mit Zucker und Kokosmilch zu einem cremigen Pudding gekocht.",
+ "heute": "Zum Frühstück oder nach dem Sonntags-Umu, warm aus der Schale; oft mit etwas zusätzlicher Kokoscreme obenauf.",
+ "echt_tipps": ["Echte Kakaomasse (100 % Kakao) statt Kakaopulver gibt den typischen herb-rauchigen Geschmack", "Kurzkornreis wird cremiger", "Langsam köcheln und oft rühren", "Zucker nach Geschmack – samoanisch ist er recht süß"],
+ "bv": [],
+ "z": ["200|g|Rundkornreis", "1|l|Wasser", "60|g|Kakaomasse (100 % Kakao), gerieben, oder 4 EL Kakaopulver", "100|g|Zucker", "400|ml|Kokosmilch", "1|Prise|Salz", "1|Stk|Orangenschale (Streifen, nach Belieben)"],
+ "portionen": 4,
+ "schritte": ["Wasser mit dem Kakao und der Orangenschale aufkochen und 5 Minuten köcheln.", "Reis und Salz zugeben und bei kleiner Hitze 20 Minuten unter häufigem Rühren garen.", "Zucker und Kokosmilch einrühren und weitere 10 Minuten köcheln, bis der Reis weich und der Pudding cremig ist.", "Orangenschale entfernen und warm servieren."],
+ "zeit_min": 45, "schwierigkeit": "leicht",
+ "q": ["Koko Samoa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Koko_Samoa", "Culture of Samoa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Culture_of_Samoa"],
+ "wb": false, "wbg": "Außerhalb Samoas und seiner Gemeinden unbekannt."
+}
+]
+}

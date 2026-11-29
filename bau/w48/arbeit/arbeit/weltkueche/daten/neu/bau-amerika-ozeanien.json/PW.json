@@ -1,29 +1,59 @@
 {
-"land": "Palau", "iso2": "PW",
-"referenz": {
- "name_des_gerichts": "Demok (Taroblätter-Kokos-Suppe mit Krabben)",
- "schon_vorhanden": true,
- "warum": "Palau hat kein amtliches Nationalgericht; palauische Quellen nennen Demok die Nationalsuppe, und der Bundesstaat Ngaraard widmet ihr ein eigenes Fest. Taro (mesei) gilt als Grundlage jeder palauischen Mahlzeit.",
- "q": ["Demok Festival – Island Times (Palau)|https://islandtimes.org/demok-festival-brews-bigger-legacy-in-ngaraard/", "Palau – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Palau"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Tama (süße Teigbällchen)",
- "original": "Tama",
- "kurz": "Kleine, goldbraun frittierte, süße Teigbällchen mit Vanille, oft mit Banane – ein Gebäck, das laut Wikipedia in Palau entwickelt wurde und zu Festen und zum Kaffee gehört.",
- "herkunft": "Laut englischer Wikipedia wurde die Süßspeise Tama in Palau entwickelt. Reise- und Kochseiten beschreiben sie als kleine frittierte Teigbällchen aus Mehl, Eiern, Milch, Zucker und Backpulver, mit Vanille oder Banane (tama tuu) gewürzt, und führen sie auf die japanische Zeit Palaus (1914–1944) zurück, in der Weizenmehl und Frittiergebäck auf die Inseln kamen; diese Herleitung ist nicht wissenschaftlich belegt. Palaus Küche ist bis heute stark von Japan, den USA und den Philippinen beeinflusst.",
- "urrezept": "Ein dicker Rührteig aus Mehl, Eiern, Milch, Zucker, Backpulver und Vanille wird löffelweise in heißem Öl zu Bällchen ausgebacken.",
- "heute": "Auf Märkten, bei Kirchenfesten und Familienfeiern, zum Kaffee oder Tee; die Bananenfassung ist besonders beliebt.",
- "echt_tipps": ["Teig dick halten, damit runde Bällchen entstehen", "Mit zwei Teelöffeln kleine Portionen abstechen", "Öl 170 °C – zu heiß, und sie bleiben innen roh", "Für Tama tuu eine sehr reife Banane in den Teig drücken"],
- "bv": [],
- "z": ["250|g|Weizenmehl", "2|TL|Backpulver", "80|g|Zucker", "1|Prise|Salz", "2|Stk|Eier", "150|ml|Milch", "1|TL|Vanilleextrakt", "1|Stk|sehr reife Banane, zerdrückt (nach Belieben)", "500|ml|Öl zum Ausbacken"],
- "portionen": 6,
- "schritte": ["Mehl, Backpulver, Zucker und Salz mischen.", "Eier, Milch, Vanille und nach Belieben die Banane verrühren und kurz unter das Mehl rühren, bis ein dicker Teig entsteht.", "Öl auf 170 °C erhitzen.", "Mit zwei Teelöffeln walnussgroße Portionen ins Öl geben und 3–4 Minuten rundum goldbraun ausbacken.", "Auf Küchenpapier abtropfen lassen und warm servieren."],
- "zeit_min": 30, "schwierigkeit": "leicht",
- "q": ["Palau – Wikipedia (englisch), Abschnitt Cuisine|https://en.wikipedia.org/wiki/Palau", "A Taste of Palau – Pristine Paradise Palau (Tourismusbehörde)|https://pristineparadisepalau.com/a-taste-of-palau/"],
- "wb": false, "wbg": "Außerhalb Palaus unbekannt."
-}
-]
+ "land": "Palau",
+ "iso2": "PW",
+ "referenz": {
+  "name_des_gerichts": "Demok (Taroblätter-Kokos-Suppe mit Krabben)",
+  "schon_vorhanden": true,
+  "warum": "Palau hat kein amtliches Nationalgericht; palauische Quellen nennen Demok die Nationalsuppe, und der Bundesstaat Ngaraard widmet ihr ein eigenes Fest. Taro (mesei) gilt als Grundlage jeder palauischen Mahlzeit.",
+  "q": [
+   "Demok Festival – Island Times (Palau)|https://islandtimes.org/demok-festival-brews-bigger-legacy-in-ngaraard/",
+   "Palau – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Palau"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Tama (süße Teigbällchen)",
+   "original": "Tama",
+   "kurz": "Kleine, goldbraun frittierte, süße Teigbällchen mit Vanille, oft mit Banane – ein Gebäck, das laut Wikipedia in Palau entwickelt wurde und zu Festen und zum Kaffee gehört.",
+   "herkunft": "Laut englischer Wikipedia wurde die Süßspeise Tama in Palau entwickelt. Reise- und Kochseiten beschreiben sie als kleine frittierte Teigbällchen aus Mehl, Eiern, Milch, Zucker und Backpulver, mit Vanille oder Banane (tama tuu) gewürzt, und führen sie auf die japanische Zeit Palaus (1914–1944) zurück, in der Weizenmehl und Frittiergebäck auf die Inseln kamen; diese Herleitung ist nicht wissenschaftlich belegt. Palaus Küche ist bis heute stark von Japan, den USA und den Philippinen beeinflusst.",
+   "urrezept": "Ein dicker Rührteig aus Mehl, Eiern, Milch, Zucker, Backpulver und Vanille wird löffelweise in heißem Öl zu Bällchen ausgebacken.",
+   "heute": "Auf Märkten, bei Kirchenfesten und Familienfeiern, zum Kaffee oder Tee; die Bananenfassung ist besonders beliebt.",
+   "echt_tipps": [
+    "Teig dick halten, damit runde Bällchen entstehen",
+    "Mit zwei Teelöffeln kleine Portionen abstechen",
+    "Öl 170 °C – zu heiß, und sie bleiben innen roh",
+    "Für Tama tuu eine sehr reife Banane in den Teig drücken"
+   ],
+   "bv": [],
+   "z": [
+    "250|g|Weizenmehl",
+    "2|TL|Backpulver",
+    "80|g|Zucker",
+    "1|Prise|Salz",
+    "2|Stk|Eier",
+    "150|ml|Milch",
+    "1|TL|Vanilleextrakt",
+    "1|Stk|sehr reife Banane, zerdrückt (nach Belieben)",
+    "500|ml|Öl zum Ausbacken"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Mehl, Backpulver, Zucker und Salz mischen.",
+    "Eier, Milch, Vanille und nach Belieben die Banane verrühren und kurz unter das Mehl rühren, bis ein dicker Teig entsteht.",
+    "Öl auf 170 °C erhitzen.",
+    "Mit zwei Teelöffeln walnussgroße Portionen ins Öl geben und 3–4 Minuten rundum goldbraun ausbacken.",
+    "Auf Küchenpapier abtropfen lassen und warm servieren."
+   ],
+   "zeit_min": 30,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Palau – Wikipedia (englisch), Abschnitt Cuisine|https://en.wikipedia.org/wiki/Palau",
+    "A Taste of Palau – Pristine Paradise Palau (Tourismusseite)|https://pristineparadisepalau.com/a-taste-of-palau/"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Palaus unbekannt."
+  }
+ ]
 }

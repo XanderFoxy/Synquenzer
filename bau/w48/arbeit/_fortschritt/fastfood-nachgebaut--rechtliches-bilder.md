@@ -19,3 +19,6 @@ Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Mot
 - enwiki-Dateisuche: nur 2 Anfragen ok (Burger), dann dauerhaft 429 -> Skript gestoppt. Ergebnisse in daten/_rahmen_roh/wp_suche.json.
 - Kandidaten per WebSearch (site commons): Homemade cheeseburger.jpg (Thogru CC BY 3.0), Homemade burgers.jpg (Yziyyan), Strawberry milkshake.jpg, Milkshake with metal mixing cup.jpg, Food photography.. milkshake.jpg, Egg breakfast sandwich.jpg (NCI PD), Fried egg on toasted muffin, Cromer.JPG, Hash Browns.jpg (Sumit Surai CC BY-SA 4.0), Homemade Fries (5331929811).jpg, Appleturnover.jpg (selbstgemacht, Musical Linguist), Chicken Nuggets.jpg
 - Naechst: 1 gebuendelte imageinfo-Pruefung (enwiki, bis 50 Titel), dann rahmen.json.
+## 06:58
+- imageinfo geprueft (1 Anfrage, ok): daten/_rahmen_roh/imageinfo.json (37 Titel, 6 fehlen). Skript skripte_rahmen/imageinfo_pruefen.py
+- Naechst: Vorschaubilder ansehen (upload.wikimedia.org) in eigenem Ordner bilder_vorschau/, dann rahmen.json bauen (Bau-Skript skripte_rahmen/rahmen_bauen.py).

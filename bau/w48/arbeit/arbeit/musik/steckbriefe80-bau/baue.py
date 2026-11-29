@@ -118,7 +118,7 @@ for a in acts:
         k['jahr_orig']=k['jahr']
         if k['quelle']!='daten' and not k.get('einstieg') and norm(k['titel']) in dj: k['jahr']=max(k['jahr'],dj[norm(k['titel'])]) if dj[norm(k['titel'])]-k['jahr']>1 else k['jahr']
     fnt=set(norm(k['titel']) for k in K if k.get('fn'))
-    KF=[k for k in K if norm(k['titel']) not in fnt or k['quelle']=='daten']
+    KF=[k for k in K if not k.get('fn')]
     if KF and len(KF)<len(K): K=KF   # Diskografie-Plätze mit Fußnote (oft spätere Wiederveröffentlichung) nicht als ersten Hit werten
     if name in ERSTER_FIX:
         f=norm(ERSTER_FIX[name]); KK=[k for k in K if norm(k['titel']).startswith(f)]
@@ -147,7 +147,7 @@ for a in acts:
         qs=sorted(set(k['quelle'] for k in gleich))
         eh={'titel':titel,'jahr':jahr,'jahr_art':jart,'datum_einstieg':ein,'hoechster_platz':pl}
         if ersch and ersch!=jahr: eh['erstmals_erschienen']=ersch
-        if any(k.get('fn') for k in de_k): eh['hinweis']='Platz in der Diskografie mit Fußnote – kann sich auf eine spätere Wiederveröffentlichung beziehen.'
+        if nt in fnt or any(k.get('fn') for k in de_k): eh['hinweis']='Platz in der Diskografie mit Fußnote – kann sich auf eine spätere Wiederveröffentlichung beziehen.'
         n1=next((k.get('nr1_ab') for k in dat if k.get('nr1_ab')),None)
         if n1: eh['erstmals_platz_1']=n1
         LAB={'de':'Wikipedia (de), Chartangaben','de_disko':'Wikipedia (de), Diskografie','en':'Wikipedia (en), Spalte GER','en_disko':'Wikipedia (en), Diskografie, Spalte GER','daten':'Hit-Archiv-Chartdaten'}
@@ -231,7 +231,7 @@ doc={'bereich':'Steckbriefe aller Interpreten, die in den Hit-Archiv-Chartdaten 
   'Abgrenzung: Ein Interpret steht hier, wenn sein frühester Titel in allen Chartdateien des Hit-Archivs (1960er bis 2020er) zwischen 1980 und 1999 liegt. Wer schon vorher in den Daten steht (z. B. ABBA, Bee Gees, Elton John), steht bei den Steckbriefen bis 1979.',
   'Duett-Credits zweier eigenständiger Künstler sind getrennt (z. B. „Paul McCartney & Stevie Wonder“), Gäste mit „feat.“, „with“ oder „vs.“ gehören zum Haupt-Act. „hits_im_archiv“ nennt die Titel und die Schreibweise in den Chartdateien.',
   '„schon_vor_1980_erfolgreich“ = true: Der Interpret hatte schon vor 1980 Erfolg (auch mit einer früheren Band oder im Ausland); dann ist der erste Hit im Archiv nicht der Karrierebeginn.',
-  'erster_hit_de: früheste Platzierung in den deutschen Single-Charts laut Wikipedia (Chart-Infobox oder Diskografie der deutschen Wikipedia, Spalte GER der englischen) bzw. laut Hit-Archiv-Daten. jahr_art sagt, was „jahr“ bedeutet: Charteinstieg (Datum bekannt), Erscheinungsjahr laut Diskografie oder Chartjahr im Hit-Archiv. datum_einstieg = Datum des Charteinstiegs, nur wenn die deutsche Wikipedia es angibt; sonst null. erstmals_platz_1 = erste Woche auf Platz 1 (nur bei Nummer-eins-Hits). unsicher = true: kein Chartbeleg gefunden, Titel nur aus den Archivdaten.',
+  'erster_hit_de: früheste Platzierung in den deutschen Single-Charts laut Wikipedia (Chart-Infobox oder Diskografie der deutschen Wikipedia, Spalte GER der englischen) bzw. laut Hit-Archiv-Daten. jahr_art sagt, was „jahr“ bedeutet: Charteinstieg (Datum bekannt), Erscheinungsjahr laut Diskografie oder Chartjahr im Hit-Archiv. datum_einstieg = Datum des Charteinstiegs, nur wenn die deutsche Wikipedia es angibt; sonst null. erstmals_platz_1 = erste Woche auf Platz 1 (nur bei Nummer-eins-Hits). unsicher = true: kein Chartbeleg gefunden, Titel nur aus den Archivdaten. hinweis: Die Diskografie markiert den Platz mit Fußnote (oft spätere Wiederveröffentlichung); solche Plätze zählen nur, wenn es keinen anderen Beleg gibt. erstmals_erschienen: Erscheinungsjahr, wenn die Chartplatzierung erst später kam.',
   'Herkunft, Aktivitätsbeginn und Stil stammen aus den Infoboxen der deutschen bzw. englischen Wikipedia. „vorher“ und „durchbruch“ sind eigene, kurze Texte nach den verlinkten Artikeln und allgemeinem Musikwissen.',
   'Videolinks: offizielle Videos nur, wenn ein Wikipedia-Liedartikel sie nennt; sonst YouTube-Suchlinks (die Videoplattform war von der Recherche-Umgebung aus nicht erreichbar).',
   'sicherheit: „geprüft“ = Herkunft und erster DE-Hit sind durch die abgerufenen Wikipedia-Seiten bzw. geprüfte Archivdaten belegt; „aus_wissen“ = mindestens eines davon nur aus allgemeinem Wissen oder nicht ermittelbar.'],

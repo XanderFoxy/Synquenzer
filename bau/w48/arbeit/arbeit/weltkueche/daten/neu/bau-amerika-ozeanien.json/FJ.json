@@ -1,47 +1,124 @@
 {
-"land": "Fidschi", "iso2": "FJ",
-"referenz": {
- "name_des_gerichts": "Kokoda (roher Fisch in Limette und Kokosmilch)",
- "schon_vorhanden": true,
- "warum": "Die englische Wikipedia nennt Kokoda als Nationalgericht Fidschis. Ehrlich zum Streit: Als Festessen ist das Lovo (Erdofen, jetzt ergänzt) ebenso prägend, und fast 40 Prozent der Bevölkerung haben indische Wurzeln – Curry mit Roti gehört zum Alltag (jetzt ergänzt).",
- "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Fijian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fijian_cuisine"]
-},
-"korrekturen": [
- {"gericht": "Kokoda (roher Fisch in Limette und Kokosmilch)", "feld": "herkunft", "alt": "In Fidschi heißt das Gericht Kokoda und wird oft als Nationalgericht bezeichnet; in dieser Sammlung steht diese ganze Gerichtsfamilie hier.", "neu": "In Fidschi heißt das Gericht Kokoda und wird oft als Nationalgericht bezeichnet; die tongaische Fassung ʻOta ʻika steht in der Sammlung bei Tonga, dessen Nationalgericht sie ist.", "grund": "Tonga bekommt ʻOta ʻika als eigenes Referenzgericht (englische Wikipedia: „This is the national dish of Tonga“); der Satz würde sonst falsch.", "quelle": "https://en.wikipedia.org/wiki/%27Ota_%27ika"}
-],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Lovo (Festessen aus dem Erdofen)",
- "original": "Lovo",
- "kurz": "Hähnchen, Fisch, Palusami und Wurzelknollen, in Blätter gewickelt und auf heißen Steinen unter Erde und Säcken stundenlang gegart – Fidschis Festessen für Hochzeiten, Kirchenfeste und Weihnachten. Hier mit einer Fassung für den Backofen.",
- "herkunft": "Lovo ist laut englischer Wikipedia das traditionelle fidschianische Erdofen-Festmahl, verwandt mit dem neuseeländischen Hāngī und dem Umu Polynesiens: Das Essen wird eingewickelt und mehrere Stunden auf heißen Steinen gegart, die mit Erde und Säcken bedeckt sind. Typisch für Fidschi sind Sojasoße, Knoblauch, Chili und Ingwer als Würze für das Fleisch. Weil das Vorbereiten viele Hände braucht, hat ein Lovo besondere soziale Bedeutung. Stärkebeilagen sind Yams, Maniok und Taro.",
- "urrezept": "Steine werden in einer Grube im Feuer erhitzt, Fleisch, Fisch, Knollen und in Taroblätter gewickelte Kokoscreme (palusami) werden in Bananenblätter gepackt, auf die Steine gelegt, mit Blättern, Säcken und Erde bedeckt und 2–3 Stunden gegart.",
- "heute": "Bei Festen und für Touristen in Hotels; in der Stadt nimmt man oft Alufolie statt Blätter, und zu Hause wird auch im Ofen gegart. Den rauchigen Erdofengeschmack erreicht der Backofen nicht.",
- "echt_tipps": ["Hähnchen über Nacht in Sojasoße, Knoblauch, Ingwer und Chili marinieren", "Alles fest in Bananenblätter und dann in Alufolie wickeln, damit es im eigenen Dampf gart", "Im Ofen eine Schale Wasser mitgaren, damit es feucht bleibt", "Taro und Maniok vorher schälen und in große Stücke schneiden"],
- "bv": [],
- "z": ["1.5|kg|Hähnchenteile", "4|EL|Sojasoße", "4|Zehen|Knoblauch, gepresst", "1|Stk|Stück Ingwer (4 cm), gerieben", "1|Stk|rote Chili, fein gehackt", "500|g|Taro", "500|g|Maniok", "400|g|Süßkartoffeln", "8|Blatt|Bananenblätter", "200|g|Taroblätter oder Blattspinat", "400|ml|Kokoscreme", "1|Stk|Zwiebel, fein gehackt", "1|TL|Salz"],
- "portionen": 6,
- "schritte": ["Hähnchen mit Sojasoße, Knoblauch, Ingwer und Chili mischen und mindestens 4 Stunden, besser über Nacht, marinieren.", "Taro, Maniok und Süßkartoffeln schälen und in große Stücke schneiden.", "Für Palusami-Päckchen je 3–4 Taro- oder Spinatblätter übereinanderlegen, 3 EL Kokoscreme mit Zwiebel und Salz daraufgeben und zu einem Päckchen falten; in ein Stück Bananenblatt und Folie wickeln.", "Hähnchen und Knollen getrennt in Bananenblätter und dann fest in Alufolie wickeln.", "Ofen auf 180 °C vorheizen, alle Päckchen auf ein Blech legen, eine Schale Wasser darunterstellen und 2 Stunden garen.", "Päckchen auf dem Tisch öffnen und alles zusammen servieren."],
- "zeit_min": 150, "schwierigkeit": "mittel",
- "q": ["Fijian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fijian_cuisine", "Earth oven – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Earth_oven"],
- "wb": false, "wbg": "Außerhalb Fidschis vor allem als Hotelattraktion für Touristen bekannt."
-},
-{
- "name": "Indo-fidschianisches Hühnercurry mit Roti",
- "original": "Fiji chicken curry with roti",
- "kurz": "Hähnchen in einer würzigen, eher trockenen Currysoße mit Kreuzkümmel, Bockshornklee und Curryblättern, dazu weiches Roti – das Alltagsessen vieler Familien in Fidschi, oft schon zum Frühstück.",
- "herkunft": "Von 1879 bis 1916 brachten die Briten rund 60.000 indische Vertragsarbeiter (girmitiya) auf die Zuckerrohrplantagen Fidschis. Ihre Nachkommen, die Indo-Fidschianer, prägen die Küche des Landes bis heute: Laut englischer Wikipedia gehören Roti und Curry in vielen Haushalten sogar zum Frühstück, und indo-fidschianische Familien essen traditionell Reis, Dal und Fleisch- oder Gemüsecurry. Typisch fidschianisch ist die Verbindung mit Kokosmilch und lokalen Zutaten.",
- "urrezept": "Ganze Gewürze werden in Öl angeröstet, Zwiebel, Knoblauch und Ingwer darin gebräunt, Currypulver (Masala) und Hähnchen zugegeben und mit wenig Wasser und Kartoffeln geschmort; dazu Roti aus Weizenmehl, auf der Tawa gebacken.",
- "heute": "Zu Hause, in Curry-Lokalen in Suva und Nadi und bei Festen wie Diwali; Fisch-, Ziegen- und Linsencurrys sind ebenso verbreitet.",
- "echt_tipps": ["Zuerst Senf- und Kreuzkümmelsaat, Bockshornkleesaat und Curryblätter in Öl knistern lassen", "Masala mit wenig Wasser rösten, bis es dunkel und duftend ist", "Fidschianisches Curry ist eher dick als suppig", "Roti dünn ausrollen und ohne Fett backen, dann mit Butter bestreichen"],
- "bv": [],
- "z": ["1.2|kg|Hähnchenteile mit Knochen", "3|EL|Öl", "1|TL|Senfsaat", "1|TL|Kreuzkümmelsaat", "0.5|TL|Bockshornkleesaat", "10|Blatt|Curryblätter", "2|Stk|Zwiebeln, gehackt", "4|Zehen|Knoblauch", "1|Stk|Stück Ingwer (3 cm)", "3|EL|Currypulver (Masala)", "2|Stk|Tomaten", "2|Stk|Kartoffeln, gewürfelt", "300|ml|Wasser", "1.5|TL|Salz", "400|g|Weizenmehl (Atta) für Roti", "250|ml|warmes Wasser für Roti", "30|g|Butter oder Ghee"],
- "portionen": 6,
- "schritte": ["Öl erhitzen, Senf-, Kreuzkümmel- und Bockshornkleesaat sowie Curryblätter darin knistern lassen.", "Zwiebeln goldbraun braten, Knoblauch und Ingwer zugeben, dann das Masala mit 3 EL Wasser 3 Minuten rösten.", "Hähnchen zugeben und rundum anbraten, Tomaten, Kartoffeln, Salz und Wasser zugeben und zugedeckt 35–40 Minuten schmoren, bis die Soße dick ist.", "Mehl mit Salz und warmem Wasser zu einem weichen Teig kneten, 20 Minuten ruhen lassen und in 8 Kugeln teilen.", "Kugeln dünn ausrollen und in einer heißen Pfanne ohne Fett von beiden Seiten backen, bis sie Blasen werfen; mit Butter bestreichen.", "Curry mit Roti servieren."],
- "zeit_min": 90, "schwierigkeit": "mittel",
- "q": ["Fijian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fijian_cuisine", "Indo-Fijians – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Indo-Fijians"],
- "wb": false, "wbg": "Curry ist weltbekannt, die fidschianische Form außerhalb des Pazifiks aber kaum."
-}
-]
+ "land": "Fidschi",
+ "iso2": "FJ",
+ "referenz": {
+  "name_des_gerichts": "Kokoda (roher Fisch in Limette und Kokosmilch)",
+  "schon_vorhanden": true,
+  "warum": "Die englische Wikipedia nennt Kokoda als Nationalgericht Fidschis. Ehrlich zum Streit: Als Festessen ist das Lovo (Erdofen, jetzt ergänzt) ebenso prägend, und rund ein Drittel der Bevölkerung hat indische Wurzeln – Curry mit Roti gehört zum Alltag (jetzt ergänzt).",
+  "q": [
+   "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish",
+   "Fijian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fijian_cuisine"
+  ]
+ },
+ "korrekturen": [
+  {
+   "gericht": "Kokoda (roher Fisch in Limette und Kokosmilch)",
+   "feld": "herkunft",
+   "alt": "In Fidschi heißt das Gericht Kokoda und wird oft als Nationalgericht bezeichnet; in dieser Sammlung steht diese ganze Gerichtsfamilie hier.",
+   "neu": "In Fidschi heißt das Gericht Kokoda und wird oft als Nationalgericht bezeichnet; die tongaische Fassung ʻOta ʻika steht in der Sammlung bei Tonga, dessen Nationalgericht sie ist.",
+   "grund": "Tonga bekommt ʻOta ʻika als eigenes Referenzgericht (englische Wikipedia: „This is the national dish of Tonga“); der Satz würde sonst falsch.",
+   "quelle": "https://en.wikipedia.org/wiki/%27Ota_%27ika"
+  }
+ ],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Lovo (Festessen aus dem Erdofen)",
+   "original": "Lovo",
+   "kurz": "Hähnchen, Fisch, Palusami und Wurzelknollen, in Blätter gewickelt und auf heißen Steinen unter Erde und Säcken stundenlang gegart – Fidschis Festessen für Hochzeiten, Kirchenfeste und Weihnachten. Hier mit einer Fassung für den Backofen.",
+   "herkunft": "Lovo ist laut englischer Wikipedia das traditionelle fidschianische Erdofen-Festmahl, verwandt mit dem neuseeländischen Hāngī und dem Umu Polynesiens: Das Essen wird eingewickelt und mehrere Stunden auf heißen Steinen gegart, die mit Erde und Säcken bedeckt sind. Typisch für Fidschi sind Sojasoße, Knoblauch, Chili und Ingwer als Würze für das Fleisch. Weil das Vorbereiten viele Hände braucht, hat ein Lovo besondere soziale Bedeutung. Stärkebeilagen sind Yams, Maniok und Taro.",
+   "urrezept": "Steine werden in einer Grube im Feuer erhitzt, Fleisch, Fisch, Knollen und in Taroblätter gewickelte Kokoscreme (palusami) werden in Bananenblätter gepackt, auf die Steine gelegt, mit Blättern, Säcken und Erde bedeckt und 2–3 Stunden gegart.",
+   "heute": "Bei Festen und für Touristen in Hotels; in der Stadt nimmt man oft Alufolie statt Blätter, und zu Hause wird auch im Ofen gegart. Den rauchigen Erdofengeschmack erreicht der Backofen nicht.",
+   "echt_tipps": [
+    "Hähnchen über Nacht in Sojasoße, Knoblauch, Ingwer und Chili marinieren",
+    "Alles fest in Bananenblätter und dann in Alufolie wickeln, damit es im eigenen Dampf gart",
+    "Im Ofen eine Schale Wasser mitgaren, damit es feucht bleibt",
+    "Taro und Maniok vorher schälen und in große Stücke schneiden"
+   ],
+   "bv": [],
+   "z": [
+    "1.5|kg|Hähnchenteile",
+    "4|EL|Sojasoße",
+    "4|Zehen|Knoblauch, gepresst",
+    "1|Stk|Stück Ingwer (4 cm), gerieben",
+    "1|Stk|rote Chili, fein gehackt",
+    "500|g|Taro",
+    "500|g|Maniok",
+    "400|g|Süßkartoffeln",
+    "8|Blatt|Bananenblätter",
+    "200|g|Taroblätter oder Blattspinat",
+    "400|ml|Kokoscreme",
+    "1|Stk|Zwiebel, fein gehackt",
+    "1|TL|Salz"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Hähnchen mit Sojasoße, Knoblauch, Ingwer und Chili mischen und mindestens 4 Stunden, besser über Nacht, marinieren.",
+    "Taro, Maniok und Süßkartoffeln schälen und in große Stücke schneiden.",
+    "Für Palusami-Päckchen je 3–4 Taro- oder Spinatblätter übereinanderlegen, 3 EL Kokoscreme mit Zwiebel und Salz daraufgeben und zu einem Päckchen falten; in ein Stück Bananenblatt und Folie wickeln.",
+    "Hähnchen und Knollen getrennt in Bananenblätter und dann fest in Alufolie wickeln.",
+    "Ofen auf 180 °C vorheizen, alle Päckchen auf ein Blech legen, eine Schale Wasser darunterstellen und 2 Stunden garen.",
+    "Päckchen auf dem Tisch öffnen und alles zusammen servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Fijian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "Earth oven – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Earth_oven"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Fidschis vor allem als Hotelattraktion für Touristen bekannt."
+  },
+  {
+   "name": "Indo-fidschianisches Hühnercurry mit Roti",
+   "original": "Fiji chicken curry with roti",
+   "kurz": "Hähnchen in einer würzigen, eher trockenen Currysoße mit Kreuzkümmel, Bockshornklee und Curryblättern, dazu weiches Roti – das Alltagsessen vieler Familien in Fidschi, oft schon zum Frühstück.",
+   "herkunft": "Von 1879 bis 1916 brachten die Briten rund 60.000 indische Vertragsarbeiter (girmitiya) auf die Zuckerrohrplantagen Fidschis. Ihre Nachkommen, die Indo-Fidschianer, prägen die Küche des Landes bis heute: Laut englischer Wikipedia gehören Roti und Curry in vielen Haushalten sogar zum Frühstück, und indo-fidschianische Familien essen traditionell Reis, Dal und Fleisch- oder Gemüsecurry. Typisch fidschianisch ist die Verbindung mit Kokosmilch und lokalen Zutaten.",
+   "urrezept": "Ganze Gewürze werden in Öl angeröstet, Zwiebel, Knoblauch und Ingwer darin gebräunt, Currypulver (Masala) und Hähnchen zugegeben und mit wenig Wasser und Kartoffeln geschmort; dazu Roti aus Weizenmehl, auf der Tawa gebacken.",
+   "heute": "Zu Hause, in Curry-Lokalen in Suva und Nadi und bei Festen wie Diwali; Fisch-, Ziegen- und Linsencurrys sind ebenso verbreitet.",
+   "echt_tipps": [
+    "Zuerst Senf- und Kreuzkümmelsaat, Bockshornkleesaat und Curryblätter in Öl knistern lassen",
+    "Masala mit wenig Wasser rösten, bis es dunkel und duftend ist",
+    "Fidschianisches Curry ist eher dick als suppig",
+    "Roti dünn ausrollen und ohne Fett backen, dann mit Butter bestreichen"
+   ],
+   "bv": [],
+   "z": [
+    "1.2|kg|Hähnchenteile mit Knochen",
+    "3|EL|Öl",
+    "1|TL|Senfsaat",
+    "1|TL|Kreuzkümmelsaat",
+    "0.5|TL|Bockshornkleesaat",
+    "10|Blatt|Curryblätter",
+    "2|Stk|Zwiebeln, gehackt",
+    "4|Zehen|Knoblauch",
+    "1|Stk|Stück Ingwer (3 cm)",
+    "3|EL|Currypulver (Masala)",
+    "2|Stk|Tomaten",
+    "2|Stk|Kartoffeln, gewürfelt",
+    "300|ml|Wasser",
+    "1.5|TL|Salz",
+    "400|g|Weizenmehl (Atta) für Roti",
+    "250|ml|warmes Wasser für Roti",
+    "30|g|Butter oder Ghee"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Öl erhitzen, Senf-, Kreuzkümmel- und Bockshornkleesaat sowie Curryblätter darin knistern lassen.",
+    "Zwiebeln goldbraun braten, Knoblauch und Ingwer zugeben, dann das Masala mit 3 EL Wasser 3 Minuten rösten.",
+    "Hähnchen zugeben und rundum anbraten, Tomaten, Kartoffeln, Salz und Wasser zugeben und zugedeckt 35–40 Minuten schmoren, bis die Soße dick ist.",
+    "Mehl mit Salz und warmem Wasser zu einem weichen Teig kneten, 20 Minuten ruhen lassen und in 8 Kugeln teilen.",
+    "Kugeln dünn ausrollen und in einer heißen Pfanne ohne Fett von beiden Seiten backen, bis sie Blasen werfen; mit Butter bestreichen.",
+    "Curry mit Roti servieren."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Fijian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fijian_cuisine",
+    "Indo-Fijians – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Indo-Fijians"
+   ],
+   "wb": false,
+   "wbg": "Curry ist weltbekannt, die fidschianische Form außerhalb des Pazifiks aber kaum."
+  }
+ ]
 }
