@@ -339,4 +339,4 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 @media (max-height:500px){:root{--kopf-h:48px;--leiste-h:50px}.leiste a{min-height:44px;flex-direction:row;gap:6px;font-size:13px}.buehne{min-height:150px}
   .kachel{min-height:112px}}
 
-.kachel::before{content:'';position:absolute;top:-14px;right:34px;width:9px;height:46px;border-radius:5px;background:currentColor;opacity:.12;transform:rotate(20deg);box-shadow:15px 6px 0 currentColor}
+.kachel::before{content:'';position:absolute;top:-14px;right:66px;width:9px;height:46px;border-radius:5px;background:currentColor;opacity:.12;transform:rotate(20deg);box-shadow:15px 6px 0 currentColor}

@@ -72,7 +72,7 @@ def baue(F, thema, alle_themen):
     start = {'id': thema, 'titel': norm['titel'], 'untertitel': norm['untertitel'], 'stand': norm['stand'], 'hinweis': norm['hinweis'],
              'anzahl': gesamt, 'bereiche': bereiche_meta, 'kacheln': kacheln, 'wusstest': norm['wusstest'], 'geschwister': geschwister,
              'kachelfarben': T['kachelfarben'], 'genrefarben': T.get('genrefarben'), 'genresymbole': T.get('genresymbole'),
-             'vorschlaege': T.get('vorschlaege', []), 'ueber': T.get('ueber', []), 'version': ''}
+             'vorschlaege': T.get('vorschlaege', []), 'anzahl_wort': T.get('anzahl_wort'), 'ueber': T.get('ueber', []), 'version': ''}
     # CSS
     vars_ = ''.join('--%s:%s;' % (k, v) for k, v in T['farben'].items())
     css = ':root{%scolor-scheme:%s}\n' % (vars_, T['color_scheme']) + open(os.path.join(F, 'kern', 'kern.css')).read() + '\n' + T.get('extra_css', '') + '\n'
@@ -80,6 +80,9 @@ def baue(F, thema, alle_themen):
     shutil.copy(os.path.join(F, 'kern', 'kern.js'), os.path.join(out, 'app.js'))
     shutil.copy(os.path.join(F, 'themen', thema + '-icon.svg'), os.path.join(out, 'icon.svg'))
     subprocess.run(['node', os.path.join(HIER, 'icons.js'), os.path.join(F, 'themen', thema + '-icon.svg'), out], check=True)
+    for n in (180, 192, 512):  # auf 256 Farben verkleinern (ImageMagick), Fehler egal
+        p = os.path.join(out, 'icon-%d.png' % n)
+        subprocess.run(['convert', p, '-strip', '-colors', '256', 'PNG8:' + p], check=False)
     manifest = {'name': T['name'], 'short_name': T['kurzname'], 'description': T['beschreibung'], 'lang': 'de', 'start_url': './', 'scope': './',
                 'display': 'standalone', 'background_color': T['hintergrund'], 'theme_color': T['theme_color'],
                 'icons': [{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png'},

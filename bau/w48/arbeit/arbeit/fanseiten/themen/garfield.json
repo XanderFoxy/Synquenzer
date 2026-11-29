@@ -19,7 +19,7 @@
   "schrift-titel": "ui-rounded,'SF Pro Rounded','Arial Rounded MT Bold',system-ui,sans-serif"
  },
  "kachelfarben": [["#F28C1B","#2E1A0E"],["#C8402A","#FFFFFF"],["#F6C445","#3A2314"],["#4E7A28","#FFFFFF"],["#8A5A33","#FFFFFF"],["#FFE2B0","#3A2314"],["#3A2314","#FFE2B0"]],
- "extra_css": ".kachel::before{content:'';position:absolute;top:-14px;right:34px;width:9px;height:46px;border-radius:5px;background:currentColor;opacity:.12;transform:rotate(20deg);box-shadow:15px 6px 0 currentColor}",
+ "extra_css": ".kachel::before{content:'';position:absolute;top:-14px;right:66px;width:9px;height:46px;border-radius:5px;background:currentColor;opacity:.12;transform:rotate(20deg);box-shadow:15px 6px 0 currentColor}",
  "vorschlaege": ["Lasagne", "Montag", "Odie", "Heft", "Ehapa", "Pixowl", "Kochbuch", "Halloween", "Nermal", "Lizenz"],
  "ueber": [
   "Ein Fan-Lexikon mit eigenen Texten. Jede Angabe hat Quellen zum Nachprüfen; was nicht sicher ist, steht als „Noch unsicher“ da.",

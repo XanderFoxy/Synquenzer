@@ -36,7 +36,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
         if (k.length) f(`${th} ${name} ${wo}: kleine Tippflächen ${k.slice(0, 5).join(' | ')} (${k.length})`);
       };
       await ueber('start'); await klein('start');
-      await page.screenshot({ path: `${BILD}/${th}-${name}-start.png` });
+      await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-start.png` });
       await page.click('[data-act="wk"]');
       const kacheln = await page.$$eval('.kachel', a => a.map(x => x.getAttribute('href')));
       if (kacheln.length < 2) f(`${th}: zu wenige Kacheln`);
@@ -48,7 +48,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
         await ueber(k);
         if (name === 'hoch' || i === 0) await klein(k);
         if (name === 'hoch' && (i < 3 || /spiele|serien|deutschland|sehen|quellen/.test(k))) {
-          await page.screenshot({ path: `${BILD}/${th}-${name}-${k.replace(/[#\/?=&]+/g, '_')}.png` });
+          await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-${k.replace(/[#\/?=&]+/g, '_')}.png` });
         }
       }
       if (th !== 'achtziger') {
@@ -61,7 +61,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
           if (sl < 50) f(`${th} ${name}: Jahrzehnt-Knopf scrollt nicht`);
         }
         await page.click('[data-act="zl"][data-r="1"]');
-        if (name !== 'quer') await page.screenshot({ path: `${BILD}/${th}-${name}-zeitleiste.png` });
+        if (name !== 'quer') await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-zeitleiste.png` });
       }
       const auf = await page.$('.mehr-knopf');
       if (auf) await auf.click();
@@ -77,12 +77,12 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
       await page.fill('#such-feld', SUCHE[th]);
       await page.waitForFunction(() => document.querySelectorAll('#such-liste a').length > 0, null, { timeout: 6000 }).catch(() => f(`${th} ${name}: Suche ohne Treffer`));
       const tz = await page.$eval('#such-info', e => e.textContent);
-      if (name === 'hoch') { console.log(`${th}: Suche "${SUCHE[th]}" -> ${tz}`); await page.screenshot({ path: `${BILD}/${th}-${name}-suche.png` }); }
+      if (name === 'hoch') { console.log(`${th}: Suche "${SUCHE[th]}" -> ${tz}`); await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-suche.png` }); }
       const first = await page.$('#such-liste a');
       if (first) {
         await first.click();
         await page.waitForSelector('.markiert', { timeout: 5000 }).catch(() => f(`${th} ${name}: Treffer nicht angesprungen`));
-        if (name === 'hoch') await page.screenshot({ path: `${BILD}/${th}-${name}-treffer.png` });
+        if (name === 'hoch') await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-treffer.png` });
       }
       if (th === 'achtziger') {
         await page.evaluate(() => { location.hash = '#/b/serien?v=gratis'; });
@@ -103,7 +103,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
         if (name === 'hoch') console.log(`achtziger: gratis=${sicht}, +Zeichentrick=${z2}, pumuckl=${z3}, hash=${await page.evaluate(() => location.hash)}`);
         await page.fill('[data-act="sfilter"]', '');
         await page.click('#a-alf .mehr-knopf');
-        if (name === 'hoch') { await page.$eval('#a-alf', e => e.scrollIntoView()); await page.screenshot({ path: `${BILD}/${th}-${name}-serie-offen.png` }); }
+        if (name === 'hoch') { await page.$eval('#a-alf', e => e.scrollIntoView()); await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-serie-offen.png` }); }
       }
       const links = await page.evaluate(() => Array.from(document.querySelectorAll('a[href]')).map(a => [a.getAttribute('href'), a.target]));
       for (const [hr, tg] of links) {

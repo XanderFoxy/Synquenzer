@@ -1,0 +1,126 @@
+{
+ "prinzipien": [
+  {"id": "p-ei-bindet", "regel": "Ei bindet", "kurz": "Eiweiß gerinnt beim Erhitzen und hält alles zusammen.", "warum": "Hitze entfaltet die Eiweiße, sie verknüpfen sich zu einem festen Netz – darum hält ein Pfannkuchen, eine Panade oder ein Kuchen seine Form.", "beispiele": ["Pfannkuchen", "Panade-Kleber", "French Toast", "Kuchen"], "kniff_ids": ["mg-grundteig", "mg-french-toast", "mg-knusper-nuggets", "mg-ohne-ei"]},
+  {"id": "p-eigelb-emulgiert", "regel": "Eigelb verbindet Öl und Wasser", "kurz": "Das Lecithin im Eigelb hält Öltröpfchen in Wasser fest.", "warum": "Lecithin-Moleküle haben eine wasserliebende und eine fettliebende Seite und legen sich um jedes Öltröpfchen. So entsteht eine stabile Emulsion statt zwei Schichten.", "beispiele": ["Mayonnaise", "Dressing mit Senf", "Hollandaise"], "kniff_ids": ["mg-mayo"]},
+  {"id": "p-saeure-frisch", "regel": "Säure macht frisch", "kurz": "Ein Spritzer Zitrone oder Essig hebt Fettes und Süßes auf.", "warum": "Säure balanciert Fett und Zucker aus und lässt Gerichte leichter schmecken. In Milch lässt sie das Eiweiß gerinnen – nützlich für Buttermilch-Ersatz und Frischkäse.", "beispiele": ["Burgersoße", "Limo", "Buttermilch-Ersatz", "Paneer"], "kniff_ids": ["mg-burgersosse", "mg-sirup-limo", "mg-buttermilch", "mg-paneer"]},
+  {"id": "p-natron-saeure", "regel": "Backpulver = Natron + Säure", "kurz": "Base trifft Säure, es entsteht Kohlendioxid, der Teig geht auf.", "warum": "Natron allein braucht eine saure Zutat im Teig (Buttermilch, Joghurt, Zitrone). Backpulver bringt die Säure schon mit, Stärke hält beides trocken.", "beispiele": ["Sodabrot", "Pfannkuchen", "Muffins"], "kniff_ids": ["mg-backpulver", "mg-soda-brot", "mg-buttermilch"]},
+  {"id": "p-staerke-dickt", "regel": "Stärke dickt an und macht knusprig", "kurz": "Beim Erhitzen in Flüssigkeit quillt Stärke und bindet; trocken gebraten wird sie zur Kruste.", "warum": "Stärkekörner nehmen in heißer Flüssigkeit Wasser auf und platzen – die Soße wird dick. An einer trockenen Oberfläche bräunt Stärke dagegen und wird knusprig.", "beispiele": ["Soße binden", "Hash Browns", "Ofen-Pommes", "Schokosoße"], "kniff_ids": ["mg-hash-browns", "mg-ofen-pommes", "mg-kakao-mix"]},
+  {"id": "p-zucker-karamell", "regel": "Zucker + Hitze = Karamell, + Fett und Milch = Soße", "kurz": "Weißer Zucker bräunt ab etwa 160 bis 170 °C; Sahne und Butter machen daraus Soße oder Toffee.", "warum": "Beim Erhitzen zerfällt Zucker in viele neue Aromastoffe. Mit Milch entsteht zusätzlich die Maillard-Reaktion zwischen Zucker und Eiweiß – das ergibt Milchkaramell.", "beispiele": ["Karamellsoße", "Milchkaramell", "Karamell-Popcorn"], "kniff_ids": ["mg-karamell", "mg-dulce-de-leche"]},
+  {"id": "p-wasser-raus", "regel": "Wasser raus = Geschmack und Haltbarkeit rein", "kurz": "Einkochen, Abtropfen und Trocknen konzentrieren.", "warum": "Weniger Wasser heißt: mehr Geschmack pro Löffel, festere Konsistenz und weniger Platz für Keime und Schimmel.", "beispiele": ["Kondensmilch", "Labneh", "Paniermehl"], "kniff_ids": ["mg-kondensmilch", "mg-labneh", "mg-paniermehl"]},
+  {"id": "p-trocken-knusprig", "regel": "Trocken ist knusprig", "kurz": "Solange Wasser da ist, bleibt es bei 100 °C – erst danach bräunt es.", "warum": "Verdampfendes Wasser kühlt die Oberfläche. Wer trocken tupft, auswringt, einlagig backt und nicht stapelt, bekommt eine Kruste statt Dampf.", "beispiele": ["Pommes", "Hash Browns", "Waffeln", "Nuggets"], "kniff_ids": ["mg-ofen-pommes", "mg-hash-browns", "mg-eierwaffeln", "mg-knusper-nuggets"]},
+  {"id": "p-fett-luft", "regel": "Fett hält Luft – bis es verklebt", "kurz": "Geschlagene Sahne fängt Luft; weiter geschlagen wird Butter daraus.", "warum": "Fettkügelchen legen sich um Luftbläschen und stabilisieren Schaum. Werden sie zu lange bewegt, verkleben sie zu einem Fettklumpen.", "beispiele": ["Schlagsahne", "Butter", "Eis ohne Maschine"], "kniff_ids": ["mg-butter-schuetteln", "mg-fior-di-latte"]},
+  {"id": "p-zucker-gefrierpunkt", "regel": "Zucker hält Eis weich", "kurz": "Gelöster Zucker senkt den Gefrierpunkt.", "warum": "Je mehr Zucker gelöst ist, desto mehr Wasser bleibt bei Gefrierfach-Temperatur flüssig. Das Eis bleibt löffelbar und bildet kleinere Kristalle.", "beispiele": ["Fior-di-Latte-Eis", "Frozen Yogurt", "Milchshake"], "kniff_ids": ["mg-fior-di-latte", "mg-frozen-yogurt", "mg-milchshake"]},
+  {"id": "p-dampf-deckel", "regel": "Deckel drauf – Dampf arbeitet mit", "kurz": "Ein Deckel hält Wärme und Dampf im Topf.", "warum": "Dampf trägt viel Wärme. Unter dem Deckel gart er Eier, schmilzt Käse auf Pfannenpizza und spart beim Kochen viel Energie.", "beispiele": ["Eier dämpfen", "Pfannenpizza", "Wasser aufkochen"], "kniff_ids": ["mg-topfdeckel", "mg-pfannenpizza", "mg-french-toast"]},
+  {"id": "p-balance", "regel": "Fett, Säure, Süße, Salz ausbalancieren", "kurz": "Schmeckt etwas flach, fehlt meist eins davon.", "warum": "Fett trägt Aroma, Säure macht frisch, Süße rundet ab, Salz verstärkt alles. Fast jede Soße und jedes Getränk lässt sich mit diesen vier Reglern einstellen.", "beispiele": ["Burgersoße", "Limo", "Kakao"], "kniff_ids": ["mg-burgersosse", "mg-sirup-limo", "mg-kakao-mix"]},
+  {"id": "p-heiss-loesen", "regel": "Heiß lösen, kalt genießen", "kurz": "Zucker und Kakao lösen sich warm viel besser.", "warum": "In warmem Wasser bewegen sich die Teilchen schneller, Zucker löst sich rasch. Einmal gelöst, bleibt er auch im kalten Getränk gelöst – darum Sirup statt Kristallzucker.", "beispiele": ["Zuckersirup", "Eistee", "Kakao-Paste"], "kniff_ids": ["mg-sirup-limo", "mg-kakao-mix"]},
+  {"id": "p-ruhe-teig", "regel": "Ruhe entspannt den Teig", "kurz": "Ein paar Minuten Pause machen Teig dehnbar.", "warum": "Beim Kneten spannt sich das Klebereiweiß im Mehl. In der Ruhezeit entspannt es sich, der Teig lässt sich dünn ausrollen und schnurrt nicht zurück.", "beispiele": ["Wraps", "Crêpes"], "kniff_ids": ["mg-tortilla", "mg-grundteig"]},
+  {"id": "p-salz-zieht", "regel": "Salz zieht Wasser", "kurz": "Salz holt Feuchtigkeit aus Lebensmitteln.", "warum": "Salz zieht über Osmose Wasser aus Zellen. Das hilft beim Abtropfen (Labneh); bei Pommes salzt man deshalb erst nach dem Backen, damit sie trocken bleiben.", "beispiele": ["Labneh", "Pommes nachsalzen", "Brühe zum Schluss salzen"], "kniff_ids": ["mg-labneh", "mg-ofen-pommes", "mg-restebruehe"]}
+ ],
+ "ersatz": [
+  {"id": "e-ei", "fehlt": "Ei", "kniff_id": "mg-ohne-ei", "ersatz": [
+   {"nimm": "Leinsamen-Gel", "menge": "1 EL gemahlene Leinsamen + 3 EL Wasser, 10 Min. quellen = 1 Ei", "gut_fuer": "Binden in Kuchen, Muffins, Bratlingen", "hinweis": "Leicht nussig, gut in Vollkorn und Herzhaftem."},
+   {"nimm": "Reife Banane", "menge": "eine halbe zerdrückte Banane = 1 Ei", "gut_fuer": "Süßes: Pfannkuchen, Muffins, Bananenbrot", "hinweis": "Man schmeckt die Banane."},
+   {"nimm": "Apfelmus", "menge": "3 bis 4 EL = 1 Ei", "gut_fuer": "Saftige Kuchen", "hinweis": "Etwas Backpulver extra, wird dichter."},
+   {"nimm": "Joghurt", "menge": "3 bis 4 EL = 1 Ei", "gut_fuer": "Rührkuchen, Muffins", "hinweis": "Macht saftig, bindet schwächer."},
+   {"nimm": "Kichererbsenwasser (Aquafaba)", "menge": "Richtwert etwa 3 EL pro Eiweiß, Angaben schwanken", "gut_fuer": "Eischnee, Baiser, Mayo ohne Ei", "hinweis": "Wird mit dem Rührgerät steif, von Hand sehr mühsam."},
+   {"nimm": "Mehl-Wasser-Brei", "menge": "2 EL Mehl + 3 EL Wasser oder Milch", "gut_fuer": "Panade-Kleber statt Ei", "hinweis": "Haftet etwas schwächer als Ei."}
+  ]},
+  {"id": "e-butter", "fehlt": "Butter", "kniff_id": null, "ersatz": [
+   {"nimm": "Neutrales Öl", "menge": "etwa 80 ml Öl statt 100 g Butter", "gut_fuer": "Rührkuchen, Muffins, Waffeln, Braten", "hinweis": "Butter enthält rund ein Fünftel Wasser, deshalb weniger Öl. Kein Buttergeschmack; für Mürbeteig ungeeignet."},
+   {"nimm": "Margarine", "menge": "1:1", "gut_fuer": "Backen und Braten", "hinweis": "Je nach Sorte unterschiedlicher Wasseranteil."},
+   {"nimm": "Butter aus Sahne schütteln", "menge": "250 ml Sahne ergeben etwa 80 g Butter", "gut_fuer": "Aufs Brot, zum Backen", "hinweis": "Lohnt sich nur, wenn Sahne da ist und Butter fehlt."},
+   {"nimm": "Frischkäse oder Quark", "menge": "nach Gefühl", "gut_fuer": "Als Brotaufstrich", "hinweis": "Nicht zum Braten."}
+  ]},
+  {"id": "e-sahne", "fehlt": "Sahne (zum Kochen)", "kniff_id": null, "ersatz": [
+   {"nimm": "Milch + Butter", "menge": "200 ml Milch + 1 bis 2 EL Butter, nach Wunsch 1 TL Stärke", "gut_fuer": "Soßen, Suppen, Gratin", "hinweis": "Lässt sich nicht steif schlagen."},
+   {"nimm": "Frischkäse + Milch", "menge": "2 EL Frischkäse mit etwas Milch glatt rühren", "gut_fuer": "Nudelsoße, Suppe", "hinweis": "Nicht stark kochen, sonst flockt es."},
+   {"nimm": "Schmand oder Crème fraîche", "menge": "mit etwas Wasser verdünnen", "gut_fuer": "Soßen", "hinweis": "Crème fraîche verträgt Kochen gut, Joghurt flockt."},
+   {"nimm": "Kokosmilch (Dose)", "menge": "1:1", "gut_fuer": "Curry, Suppen, Desserts", "hinweis": "Schmeckt nach Kokos; das feste Fett einer gekühlten Dose lässt sich aufschlagen."}
+  ]},
+  {"id": "e-backpulver", "fehlt": "Backpulver", "kniff_id": "mg-backpulver", "ersatz": [
+   {"nimm": "Natron + saure Zutat", "menge": "etwa 1 TL Natron (5 g) für 500 g Mehl + Buttermilch, Joghurt oder 1 bis 2 EL Zitronensaft", "gut_fuer": "Kuchen, Pfannkuchen, Sodabrot", "hinweis": "Teig sofort backen; ohne Säure schmeckt es seifig."},
+   {"nimm": "Vorratsmischung", "menge": "1 Teil Natron, 2 Teile Weinstein, 1 Teil Stärke; etwa 15 g für 500 g Mehl", "gut_fuer": "Alles, wofür man Backpulver nimmt", "hinweis": "Trocken lagern."},
+   {"nimm": "Eischnee + Sprudelwasser", "menge": "Eiweiß steif unterheben, einen Teil der Flüssigkeit durch Sprudel ersetzen", "gut_fuer": "Waffeln, Pfannkuchen", "hinweis": "Lockert schwächer, reicht nicht für schwere Rührkuchen."}
+  ]},
+  {"id": "e-hefe", "fehlt": "Hefe", "kniff_id": "mg-soda-brot", "ersatz": [
+   {"nimm": "Natron + Buttermilch (Sodabrot)", "menge": "500 g Mehl, 1 TL Natron, 1 TL Salz, etwa 400 ml Buttermilch", "gut_fuer": "Brot ohne Gehzeit", "hinweis": "Dichtere, kuchenartige Krume."},
+   {"nimm": "Joghurt- oder Quark-Teig mit Backpulver", "menge": "Mehl, Joghurt oder Quark, etwas Öl, Backpulver", "gut_fuer": "Pizza, Fladen, Brötchen", "hinweis": "Kein Hefe-Aroma, kein luftiger Rand."},
+   {"nimm": "Teig ganz ohne Trieb", "menge": "Mehl, Wasser, Öl, Salz", "gut_fuer": "Wraps, Fladen, dünne Pizza", "hinweis": "Bleibt flach – genau richtig für Wraps."}
+  ]},
+  {"id": "e-staerke", "fehlt": "Speisestärke", "kniff_id": null, "ersatz": [
+   {"nimm": "Mehl", "menge": "etwa die doppelte Menge", "gut_fuer": "Soßen binden", "hinweis": "Mit kaltem Wasser anrühren und 2 bis 3 Minuten mitkochen, sonst schmeckt es mehlig."},
+   {"nimm": "Mehlbutter", "menge": "gleiche Teile Butter und Mehl verkneten, flockenweise einrühren", "gut_fuer": "Soßen, Suppen", "hinweis": "Klumpt nicht, weil die Butter das Mehl trennt."},
+   {"nimm": "Rohe Kartoffel", "menge": "fein gerieben in die Suppe", "gut_fuer": "Suppen, Eintöpfe", "hinweis": "Einige Minuten mitkochen."},
+   {"nimm": "Zarte Haferflocken", "menge": "1 bis 2 EL", "gut_fuer": "Suppen, Bratlinge", "hinweis": "Macht leicht körnig."}
+  ]},
+  {"id": "e-bruehe", "fehlt": "Brühe", "kniff_id": "mg-restebruehe", "ersatz": [
+   {"nimm": "Restebrühe aus dem Tiefkühlfach", "menge": "1:1", "gut_fuer": "Suppen, Risotto, Soßen", "hinweis": "Erst am Ende salzen."},
+   {"nimm": "Wasser + Sojasauce + Tomatenmark", "menge": "500 ml Wasser, 1 bis 2 TL Sojasauce, 1 TL Tomatenmark, ein Stück Butter", "gut_fuer": "Soßen, Pfannengerichte", "hinweis": "Herzhaft, aber kein Ersatz für eine kräftige Suppe."},
+   {"nimm": "Kochwasser von Gemüse", "menge": "1:1", "gut_fuer": "Soßen, Suppen", "hinweis": "Salzen nach Geschmack."},
+   {"nimm": "Angeröstete Zwiebel + Kräuter + Salz", "menge": "Zwiebel kräftig anbraten, mit Wasser ablöschen", "gut_fuer": "Suppenbasis", "hinweis": "Das Rösten bringt den Geschmack."}
+  ]},
+  {"id": "e-buttermilch", "fehlt": "Buttermilch", "kniff_id": "mg-buttermilch", "ersatz": [
+   {"nimm": "Milch + Zitronensaft oder Essig", "menge": "250 ml Milch + 1 EL, 10 Min. stehen lassen", "gut_fuer": "Backen, Pfannkuchen, Sodabrot", "hinweis": "Sofort verwenden."},
+   {"nimm": "Joghurt + Wasser", "menge": "Joghurt mit etwas Wasser oder Milch glatt rühren", "gut_fuer": "Backen, Dressing", "hinweis": "Etwas dicker als Buttermilch."}
+  ]},
+  {"id": "e-puderzucker", "fehlt": "Puderzucker", "kniff_id": "mg-puderzucker", "ersatz": [
+   {"nimm": "Zucker, fein gemahlen", "menge": "1:1, für Vorrat etwa 3 % Stärke", "gut_fuer": "Bestäuben, Zuckerguss", "hinweis": "Kaffeemühle mahlt feiner als der Mixer."}
+  ]},
+  {"id": "e-paniermehl", "fehlt": "Paniermehl", "kniff_id": "mg-paniermehl", "ersatz": [
+   {"nimm": "Altes Brot, getrocknet und zerrollt", "menge": "1:1", "gut_fuer": "Panade, Bindung in Frikadellen", "hinweis": "Nur schimmelfreies Brot."},
+   {"nimm": "Cornflakes, Cracker oder Chips, zerdrückt", "menge": "1:1", "gut_fuer": "Knusper-Panade im Ofen", "hinweis": "Chips sind salzig – weniger nachsalzen."},
+   {"nimm": "Zarte Haferflocken oder gemahlene Nüsse", "menge": "1:1", "gut_fuer": "Panade, Bratlinge", "hinweis": "Nüsse bräunen schnell."}
+  ]},
+  {"id": "e-kondensmilch", "fehlt": "Gezuckerte Kondensmilch", "kniff_id": "mg-kondensmilch", "ersatz": [
+   {"nimm": "Milch + Zucker eingekocht", "menge": "Richtwert 500 ml Vollmilch + 150 g Zucker auf etwa die Hälfte einkochen", "gut_fuer": "Eis, Kaffee, Karamell", "hinweis": "Dauert 40 bis 60 Minuten, wird dünner als aus der Dose."}
+  ]},
+  {"id": "e-saure-sahne", "fehlt": "Schmand oder saure Sahne", "kniff_id": "mg-labneh", "ersatz": [
+   {"nimm": "Griechischer Joghurt oder abgetropfter Joghurt", "menge": "1:1", "gut_fuer": "Dips, kalte Soßen, Kuchen", "hinweis": "Joghurt flockt beim Kochen – erst zum Schluss unterrühren, nicht mehr kochen."}
+  ]},
+  {"id": "e-frischkaese", "fehlt": "Frischkäse", "kniff_id": "mg-labneh", "ersatz": [
+   {"nimm": "Labneh aus Joghurt", "menge": "500 g Joghurt ergeben etwa 200 g", "gut_fuer": "Aufstrich, Dip, Käsekuchen", "hinweis": "Braucht eine Nacht."},
+   {"nimm": "Magerquark + etwas Öl oder Sahne", "menge": "glatt rühren", "gut_fuer": "Aufstrich, Backen", "hinweis": "Etwas säuerlicher."}
+  ]},
+  {"id": "e-milch", "fehlt": "Milch (zum Backen)", "kniff_id": null, "ersatz": [
+   {"nimm": "Wasser + etwas Butter", "menge": "250 ml Wasser + 1 EL geschmolzene Butter", "gut_fuer": "Pfannkuchen, Waffeln, Kuchen", "hinweis": "Waffeln werden damit sogar knuspriger."},
+   {"nimm": "Pflanzendrink", "menge": "1:1", "gut_fuer": "Backen, Kakao", "hinweis": "Haferdrink ist leicht süßlich."},
+   {"nimm": "Sahne mit Wasser verdünnt", "menge": "1 Teil Sahne, 2 Teile Wasser", "gut_fuer": "Backen, Soßen", "hinweis": "Etwas reichhaltiger."}
+  ]},
+  {"id": "e-zitrone", "fehlt": "Zitronensaft", "kniff_id": null, "ersatz": [
+   {"nimm": "Essig", "menge": "etwa die Hälfte bis gleiche Menge, Apfelessig ist milder", "gut_fuer": "Dressing, Buttermilch-Ersatz, Paneer", "hinweis": "Keine Essigessenz."},
+   {"nimm": "Zitronensäure-Pulver", "menge": "eine Messerspitze in etwas Wasser", "gut_fuer": "Backen, Limo, Marmelade", "hinweis": "Ohne Zitronenaroma."}
+  ]},
+  {"id": "e-wein", "fehlt": "Wein zum Ablöschen", "kniff_id": null, "ersatz": [
+   {"nimm": "Brühe + ein Spritzer Essig", "menge": "1:1", "gut_fuer": "Soßen, Risotto", "hinweis": "Bringt die Säure, die der Wein sonst liefert."},
+   {"nimm": "Traubensaft + Essig", "menge": "etwas Saft, wenige Tropfen Essig", "gut_fuer": "Süßliche Soßen", "hinweis": "Sparsam, sonst zu süß."}
+  ]},
+  {"id": "e-honig", "fehlt": "Honig oder Sirup", "kniff_id": "mg-sirup-limo", "ersatz": [
+   {"nimm": "Zuckersirup 1:1", "menge": "1:1", "gut_fuer": "Getränke, Dressing, Müsli", "hinweis": "Ohne Honigaroma."}
+  ]}
+ ],
+ "werkzeug": [
+  {"id": "w-nudelholz", "fehlt": "Nudelholz", "nimm": "Glatte, saubere Glasflasche", "so_gehts": "Etikett ablösen, Flasche leicht bemehlen und rollen.", "achtung": "Keine Flaschen mit Rissen oder Kohlensäure-Druck.", "kniff_id": "mg-tortilla"},
+  {"id": "w-ausstecher", "fehlt": "Ausstecher", "nimm": "Trinkglas oder Tasse mit dünnem Rand", "so_gehts": "Rand in Mehl tauchen, kräftig aufdrücken, leicht drehen.", "achtung": "Dünnwandige Gläser können brechen – nicht mit Gewalt drücken.", "kniff_id": "mg-ohne-geraet"},
+  {"id": "w-shaker", "fehlt": "Shaker (Dressing, Getränke)", "nimm": "Schraubglas", "so_gehts": "Höchstens halb füllen, Deckel fest zu, 20 bis 30 Sekunden schütteln.", "achtung": "Keine heißen Flüssigkeiten schütteln.", "kniff_id": "mg-ohne-geraet"},
+  {"id": "w-milchaufschaeumer", "fehlt": "Milchaufschäumer", "nimm": "Schraubglas und Mikrowelle", "so_gehts": "Kalte Milch höchstens halb einfüllen, 30 bis 60 Sekunden schütteln, ohne Deckel 30 Sekunden erwärmen.", "achtung": "Erst schütteln, dann offen erwärmen.", "kniff_id": "mg-ohne-geraet"},
+  {"id": "w-schneebesen", "fehlt": "Schneebesen", "nimm": "Gabel", "so_gehts": "Teller oder Schüssel leicht schräg halten, mit der Gabel schnell im Kreis schlagen.", "achtung": "Für Eischnee viel Ausdauer nötig.", "kniff_id": "mg-eischnee-gabel"},
+  {"id": "w-handruehrer", "fehlt": "Handrührgerät für Sahne", "nimm": "Schraubglas", "so_gehts": "Kalte Sahne halb einfüllen, 2 bis 4 Minuten schütteln, bis sie nicht mehr schwappt.", "achtung": "Zu lange geschüttelt wird es Butter.", "kniff_id": "mg-butter-schuetteln"},
+  {"id": "w-tuetenclip", "fehlt": "Tütenclip", "nimm": "Wäscheklammer oder Falt-Trick", "so_gehts": "Tüte oben zweimal umfalten und mit der Klammer oder einem Gummiband sichern.", "achtung": null, "kniff_id": "mg-ohne-geraet"},
+  {"id": "w-spritzbeutel", "fehlt": "Spritzbeutel", "nimm": "Gefrierbeutel", "so_gehts": "Beutel in ein Glas stellen, füllen, Luft herausdrücken, eine Ecke knapp abschneiden.", "achtung": "Erst klein abschneiden, nachschneiden geht immer.", "kniff_id": "mg-ohne-geraet"},
+  {"id": "w-sieb-fein", "fehlt": "Feines Sieb oder Mulltuch", "nimm": "Kaffeefilter oder sauberes, dünnes Geschirrtuch", "so_gehts": "In ein normales Sieb legen und darüber abgießen oder abtropfen lassen.", "achtung": "Tuch vorher heiß ausspülen (Waschmittelreste).", "kniff_id": "mg-labneh"},
+  {"id": "w-eiertrenner", "fehlt": "Eiertrenner", "nimm": "Leere Plastikflasche", "so_gehts": "Ei auf einen Teller schlagen, Flasche drücken, aufs Eigelb setzen, loslassen.", "achtung": "Flasche muss sauber und trocken sein.", "kniff_id": "mg-eischnee-gabel"},
+  {"id": "w-waage", "fehlt": "Küchenwaage", "nimm": "Löffel und Tasse", "so_gehts": "Grobe Richtwerte, gestrichen: 1 EL Mehl etwa 10 g, 1 EL Zucker etwa 15 g, 1 EL Flüssigkeit 15 ml; eine normale Tasse fasst etwa 200 bis 250 ml.", "achtung": "Nur Richtwerte – beim Backen von Feingebäck lieber wiegen.", "kniff_id": null},
+  {"id": "w-messbecher", "fehlt": "Messbecher", "nimm": "Joghurt- oder Sahnebecher mit Füllangabe", "so_gehts": "Füllmenge steht auf dem Becher, zum Beispiel 200 g Sahne entsprechen etwa 200 ml.", "achtung": null, "kniff_id": null},
+  {"id": "w-moerser", "fehlt": "Mörser", "nimm": "Gefrierbeutel und Topfboden", "so_gehts": "Gewürze oder Nüsse in den Beutel, mit dem Boden eines schweren Topfes zerdrücken oder mit einer Flasche rollen.", "achtung": "Beutel kann bei harten Gewürzen reißen – doppelt nehmen.", "kniff_id": "mg-paniermehl"},
+  {"id": "w-zitruspresse", "fehlt": "Zitruspresse", "nimm": "Gabel", "so_gehts": "Zitrone halbieren, Gabel ins Fruchtfleisch stechen und drehen, dabei drücken.", "achtung": "Kerne mit den Fingern auffangen.", "kniff_id": "mg-sirup-limo"},
+  {"id": "w-knoblauchpresse", "fehlt": "Knoblauchpresse", "nimm": "Messer und etwas Salz", "so_gehts": "Zehe mit der flachen Klinge andrücken, mit einer Prise Salz fein hacken und mit der Klinge zu Mus streichen.", "achtung": "Klinge vom Körper weg führen.", "kniff_id": null},
+  {"id": "w-daempfeinsatz", "fehlt": "Dämpfeinsatz", "nimm": "Metallsieb im Topf", "so_gehts": "Wenig Wasser in den Topf, Sieb einhängen (darf das Wasser nicht berühren), Deckel drauf.", "achtung": "Kein Kunststoffsieb über kochendem Wasser.", "kniff_id": "mg-topfdeckel"},
+  {"id": "w-deckel", "fehlt": "Passender Deckel", "nimm": "Großer Teller oder Backblech", "so_gehts": "Auf Topf oder Pfanne legen, damit Wärme und Dampf bleiben.", "achtung": "Wird heiß – mit Topflappen abnehmen; Kunststoffteller nicht.", "kniff_id": "mg-topfdeckel"},
+  {"id": "w-kuehlakku", "fehlt": "Kühlakku", "nimm": "Nasser Schwamm im Gefrierbeutel, gefrorene Wasserflasche, Tiefkühlerbsen", "so_gehts": "Mindestens 12 Stunden einfrieren.", "achtung": "Nie direkt auf die Haut.", "kniff_id": "mg-kuehlakku"},
+  {"id": "w-waffeleisen", "fehlt": "Waffeleisen", "nimm": "Kontaktgrill oder Sandwichmaker", "so_gehts": "Einfetten, wenig Teig einfüllen, schließen.", "achtung": "Ergebnis flacher; Herstellerangaben zum Gerät beachten.", "kniff_id": "mg-eierwaffeln"},
+  {"id": "w-popcornmaschine", "fehlt": "Popcornmaschine", "nimm": "Großer Topf mit Deckel", "so_gehts": "Öl, drei Testkörner, dann eine Lage Mais, Deckel leicht schräg.", "achtung": "Heißes Öl – dabeibleiben.", "kniff_id": "mg-popcorn"},
+  {"id": "w-eismaschine", "fehlt": "Eismaschine", "nimm": "Kondensmilch-Sahne-Mischung oder gefrorene Früchte + Pürierstab", "so_gehts": "Siehe Fior-di-Latte-Eis und Frozen Yogurt.", "achtung": null, "kniff_id": "mg-fior-di-latte"},
+  {"id": "w-ofen", "fehlt": "Backofen", "nimm": "Pfanne mit Deckel oder Mikrowelle", "so_gehts": "Pizza und Fladen in der Pfanne mit Deckel, kleine Kuchen in der Tasse in der Mikrowelle.", "achtung": "Keine Metallränder in der Mikrowelle.", "kniff_id": "mg-pfannenpizza"},
+  {"id": "w-thermometer", "fehlt": "Fleischthermometer", "nimm": "Kein gleichwertiger Ersatz", "so_gehts": "Notlösung bei Geflügel: dickstes Stück aufschneiden – nichts mehr rosa, Saft klar.", "achtung": "Das BfR empfiehlt im Zweifel ein Thermometer; Geflügel muss innen mindestens 2 Minuten 70 °C erreichen.", "kniff_id": "mg-knusper-nuggets"}
+ ]
+}

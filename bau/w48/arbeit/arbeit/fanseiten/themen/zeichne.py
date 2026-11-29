@@ -31,7 +31,7 @@ def dampf(x, y, s):
         x + dx * s, y, 10 * s, -10 * s, -20 * s, -20 * s, 5 * s) for dx in (0, 26, 52))
 
 def streifen(farbe, op):
-    return ('<g fill="%s" opacity="%s"><rect x="-20" y="-30" width="34" height="110" rx="17" transform="rotate(-28)"/>'
+    return ('<g fill="%s" opacity="%s" transform="translate(24 30)"><rect x="-20" y="-30" width="34" height="110" rx="17" transform="rotate(-28)"/>'
             '<rect x="40" y="-40" width="26" height="90" rx="13" transform="rotate(-28)"/>'
             '<rect x="92" y="-46" width="20" height="64" rx="10" transform="rotate(-28)"/></g>') % (farbe, op)
 

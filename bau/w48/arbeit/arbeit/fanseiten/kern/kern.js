@@ -208,7 +208,7 @@
         });
         h = '<section class="block zl" id="a-' + b.id + '">' + titelHtml(b);
         if (dek.length > 2) h += '<div class="zl-dekaden" role="group" aria-label="Jahrzehnt wählen">' + dek.map(function (d, i) {
-          return '<button data-act="dekade" data-i="' + d[1] + '"' + (i ? '' : ' class="an"') + '>' + (d[0] < 2000 ? "'" + String(d[0]).slice(2) : d[0]) + 'er</button>';
+          return '<button data-act="dekade" data-i="' + d[1] + '"' + (i ? '' : ' class="an"') + '>' + (d[0] < 2000 ? String(d[0]).slice(2) : d[0]) + 'er</button>';
         }).join('') + '</div>';
         h += '<div class="zl-wrap"><div class="zl-spur" tabindex="0" aria-label="Zeitleiste, seitlich wischen">' +
           b.karten.map(function (c) { return karteHtml(c, { zl: true }); }).join('') + '</div></div>';
@@ -381,7 +381,7 @@
     var hero = document.getElementById('hero');
     var gs = (START.geschwister || []).filter(function (g) { return g.id !== ID; });
     var h = '<section class="buehne">' + (hero ? hero.innerHTML : '') + '<div class="buehne-text"><h1>' + esc(START.titel) + '</h1><p>' + esc(START.untertitel) + '</p>' +
-      '<div class="chips"><span class="chip">' + sym('uhr') + 'Stand ' + esc(START.stand) + '</span>' + (START.anzahl ? '<span class="chip">' + START.anzahl + ' Einträge</span>' : '') + '</div></div></section>';
+      '<div class="chips"><span class="chip">' + sym('uhr') + 'Stand ' + esc(START.stand) + '</span>' + (START.anzahl ? '<span class="chip">' + START.anzahl + ' ' + esc(START.anzahl_wort || 'Einträge') + '</span>' : '') + '</div></div></section>';
     h += '<section class="wk" id="wk" aria-live="polite">' + wkHtml() + '</section>';
     h += '<h2 class="abschnitt-titel">Entdecken</h2><nav class="kacheln" aria-label="Bereiche">' + START.kacheln.map(kachelHtml).join('') + '</nav>';
     if (gs.length) h += '<h2 class="abschnitt-titel">Weitere Fanseiten</h2><div class="geschwister">' + gs.map(function (g) {

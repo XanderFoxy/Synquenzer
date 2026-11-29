@@ -32,7 +32,8 @@ def boxes(wt, typ):
     for s,b in find_templates(wt, pat):
         h,n,p=split_params(b)
         if typ=='en':
-            out.append(dict(pos=s,name=plain(n.get('name','')),artist=plain(n.get('artist','')),album=plain(n.get('album','')),album_link=first_link(n.get('album','')),
+            yt=re.findall(r'YouTube\s*\|\s*(?:id\s*=\s*)?([A-Za-z0-9_-]{11})', n.get('misc',''))
+            out.append(dict(pos=s,yt_box=yt[0] if yt else None,name=plain(n.get('name','')),artist=plain(n.get('artist','')),album=plain(n.get('album','')),album_link=first_link(n.get('album','')),
                 released=plain(n.get('released','')),label=plain(n.get('label','')),typ=plain(n.get('type','')),bseite=plain(n.get('b-side',''))))
         else:
             out.append(dict(pos=s,name=plain(n.get('titel','') or n.get('name','')),artist=plain(n.get('interpret','') or n.get('künstler','')),album=plain(n.get('album','')),album_link=first_link(n.get('album','')),
@@ -91,7 +92,7 @@ def waehle(titel, interpret, de_link, en_hint):
         ids=yt_ids(en[k]['wikitext'],interpret)
         nb=len(boxes(en[k]['wikitext'],'en'))
         ok=[i for i in ids if i[1]] or ([i for i in ids if i[2]] if nb==1 else []) or (ids if nb==1 else [])
-        r['yt']=ok[0][0] if ok else None
+        r['yt']=b.get('yt_box') or (ok[0][0] if ok and nb==1 else None)
     elif vorl:
         k,b=vorl; r['en']=en[k]['titel']; r['en_url']=en[k]['url']; r['en_vorlage']=b
     return r
