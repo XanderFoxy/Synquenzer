@@ -17,3 +17,5 @@ Nächster Schritt: _horror/bau_horror.py schreiben (Kategorien als Python-Daten)
 - Bau in 2 Bausteinen: _horror/bau_teil1.py (Helfer + Kat. 1-6), _horror/bau_teil2.py (Kat. 7-11 + Datei schreiben)
 - ERLEDIGT: _horror/bau_teil1.py (Helfer + 6 Kategorien: klassiker, uebernatuerlich, psycho, neuere-meisterwerke, slasher, zombies) – läuft
 Nächster Schritt: _horror/bau_teil2.py (found-footage, komoedie, folk, body, serien + Datei schreiben + filme-doku-Hinweis ändern)
+- ERLEDIGT: daten/filme-horror.json geschrieben (11 Kategorien, 85 Alternativen) via python3 _horror/bau_teil2.py
+Nächster Schritt: Wikipedia-Links prüfen (_horror/wiki_urls.txt), dann filme-doku.json Hinweis ändern

@@ -1,0 +1,124 @@
+{
+  "grundlagen": [
+    {
+      "id": "gl-softeis-mix",
+      "titel": "Grundmix für Softeis (Basis für Becher, Tüte, Sundae)",
+      "warum": "Das Original ist ein Milcheis mit 3,5 % Fett aus einem fertigen Flüssig-Mix, der im Automaten gefroren und mit Luft aufgeschlagen wird. Zu Hause kommt man mit einem leicht fettigeren Mix (ca. 4,8 %) näher heran, weil Haushaltsmaschinen gröbere Eiskristalle bilden.",
+      "offizielle_bezuege": [
+        {"fakt": "Eisbasis für Becher mit Stückchen und Sundae: 'Milcheis 3,5 % Fett'", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Softeis aus '100 % Milch aus Bayern'", "land": "DE", "stand": "2026", "quelle": "q-de-sundae-karamell", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "USA: Milch, Zucker, Sahne, Maissirup, natürliches Aroma, Mono- und Diglyceride (Emulgator), Cellulosegummi, Guarkernmehl, Carrageen, Vitamin-A-Palmitat", "land": "USA", "stand": "nach 2017", "quelle": "q-us-softserve", "gewissheit": "von Presse zitierte offizielle US-Liste"},
+        {"fakt": "Ausgabe bei etwa −8 bis −4 °C (18–25 °F); aufgeschlagene Luft (Overrun) meist 35–45 %; Softeis selten über 6 % Fett", "land": "allgemein", "stand": "Herstellerangabe", "quelle": "q-taylor-overrun", "gewissheit": "Hersteller von Softeis-Automaten"},
+        {"fakt": "Die Maschine wird täglich auf 66 °C erhitzt (Pasteurisierung) und wieder gekühlt; das dauert etwa vier Stunden", "land": "allgemein", "stand": "2026", "quelle": "q-wiki-machine", "gewissheit": "Lexikon"}
+      ],
+      "ergibt": "ca. 775 g Mix = 4 Becher à ca. 150 g Softeis",
+      "zutaten": [
+        {"menge": 550, "einheit": "ml", "zutat": "Vollmilch 3,5 %", "hinweis": "frisch oder H-Milch"},
+        {"menge": 60, "einheit": "ml", "zutat": "Schlagsahne 30 %", "hinweis": ""},
+        {"menge": 40, "einheit": "g", "zutat": "Magermilchpulver", "hinweis": "gibt Körper und Cremigkeit wie im Profi-Mix"},
+        {"menge": 90, "einheit": "g", "zutat": "Zucker", "hinweis": ""},
+        {"menge": 30, "einheit": "g", "zutat": "Glukosesirup", "hinweis": "Backregal; hält das Eis weich und glatt"},
+        {"menge": 1, "einheit": "Prise", "zutat": "Salz", "hinweis": ""},
+        {"menge": 1, "einheit": "TL", "zutat": "Vanilleextrakt", "hinweis": "oder Mark einer halben Schote; das Original schmeckt nur mild nach Vanille"},
+        {"menge": 1, "einheit": "g", "zutat": "Johannisbrotkernmehl", "hinweis": "≈ 2 Messerspitzen; alternativ 0,5 g Johannisbrotkernmehl + 0,5 g Guarkernmehl"}
+      ],
+      "schritte": [
+        "Zucker, Milchpulver und Johannisbrotkernmehl trocken vermischen – so klumpt das Bindemittel nicht.",
+        "Milch und Sahne in einem Topf erwärmen, die Zuckermischung mit dem Schneebesen einrühren, Glukosesirup und Salz dazu.",
+        "Unter Rühren auf etwa 80 °C erhitzen (kurz vor dem Sieden, kleine Bläschen am Rand). Erst dabei quillt Johannisbrotkernmehl richtig.",
+        "Topf in kaltes Wasser stellen und schnell abkühlen, dann Vanille einrühren.",
+        "Zugedeckt mindestens 4 Stunden, besser über Nacht, im Kühlschrank reifen lassen – der Mix wird dabei sämiger und friert glatter.",
+        "In der Eismaschine 20–30 Minuten gefrieren, bis das Eis glänzt und weich-fest vom Rührer fällt, dann sofort servieren."
+      ],
+      "zeit_min": 300,
+      "zeit_aktiv_min": 20,
+      "kosten_ca_eur": 1.9,
+      "kosten_hinweis": "ganzer Mix; ≈ 0,50 € pro Becher",
+      "geraete": ["Topf", "Schneebesen", "Küchenthermometer (hilfreich)", "Eismaschine mit Kompressor oder vorgekühltem Behälter"],
+      "haltbarkeit": "Mix im Kühlschrank höchstens 2 Tage. Fertiges Softeis sofort essen; im Gefrierfach wird es hart und ist dann kein Softeis mehr."
+    },
+    {
+      "id": "gl-ohne-eismaschine",
+      "titel": "Softeis-Textur ohne Eismaschine – drei Wege",
+      "wege": [
+        {
+          "name": "Würfel-und-Mixer-Methode (am nächsten am Original)",
+          "schritte": [
+            "Den gekochten und abgekühlten Grundmix in Eiswürfelformen oder flach in eine Dose füllen und mindestens 6 Stunden gefrieren.",
+            "Die Würfel 5 Minuten antauen lassen, mit 2–3 EL kalter Milch in einen starken Mixer oder eine Küchenmaschine mit Messer geben.",
+            "Mit der Pulstaste zerkleinern und dann 30–60 Sekunden glatt rühren, bis eine weiche, glänzende Masse entsteht. Sofort essen."
+          ],
+          "hinweis": "Funktioniert wie die Eis-Prozessoren mit Gefrierbecher: Erst hart frieren, dann fein zerschlagen."
+        },
+        {
+          "name": "Eis-Prozessor mit Gefrierbecher",
+          "schritte": [
+            "Grundmix im Gerätebecher 24 Stunden gefrieren.",
+            "Mit dem Programm für leichtes Eis drehen, 1 EL Milch zugeben, erneut drehen.",
+            "Für Stückchen eine Mulde (ca. 4 cm) in die Mitte drücken, Stückchen hinein, Einrühr-Programm starten."
+          ],
+          "hinweis": "Methode der Nachbau-Rezeptseiten für solche Geräte (Quelle q-creami-mcflurry)."
+        },
+        {
+          "name": "Schnellweg mit gekauftem Eis",
+          "schritte": [
+            "Ein gutes Vanille-Milcheis (fest, nicht zu luftig) 10 Minuten bei Raumtemperatur antauen lassen.",
+            "In einer gekühlten Schüssel mit einem kräftigen Löffel oder dem Knethaken 30 Sekunden glatt rühren, bis es wie Softeis glänzt."
+          ],
+          "hinweis": "Billiges, sehr luftiges Eis wird dabei flüssig statt cremig."
+        }
+      ],
+      "ehrlich": "Der Automat schlägt beim Gefrieren gleichmäßig 35–45 % Luft ein und gibt bei etwa −6 °C aus. Ohne Maschine wird die Masse etwas dichter und schmilzt schneller. Geschmacklich kommt man sehr nah heran."
+    },
+    {
+      "id": "gl-shake-mix",
+      "titel": "Shake-Mix (europäische Bauart: eigener Mix, nicht Softeis + Milch)",
+      "warum": "In Deutschland und Österreich steht ein eigener 'Milch Shake Mix' mit 2,5 % Fett auf der Zutatenliste; der Geschmack kommt aus einem Sirup. Der Mix wird im Automaten halb gefroren und mit dem Sirup verwirbelt. In den USA wird dagegen Softeis mit Sirup und Sahnehaube gemischt.",
+      "offizielle_bezuege": [
+        {"fakt": "'Milch Shake Mix 2,5 % Fett' + 'Sirup Vanille' / 'Sirup Erdbeere'; im Auszug für Mix/Vanille: Vollmilch, Zucker, Süßmolkenpulver, Glukosesirup, Sahne, Emulgator, Stabilisatoren, Vanillearoma (Zuordnung im Auszug nicht ganz eindeutig)", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Milch Shake Mix (2,5 %): Milch, Molkenpulver, Zucker, Glucosesirup, Stabilisator", "land": "AT", "stand": "12/2025", "quelle": "q-at-pdf-2025-12", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Genannte Stabilisatoren: Guarkernmehl (E412), Carrageen (E407), Johannisbrotkernmehl (E410); alle drei Sorten auf demselben Mix", "land": "DE", "stand": "2026", "quelle": "q-meinespeisekarten-shake", "gewissheit": "Drittseite"},
+        {"fakt": "Ex-Mitarbeiter: Eis- und Shake-Maschinen laufen mit fertigem Mix aus Beuteln", "land": "USA", "stand": "unbekannt", "quelle": "q-dailydot-mix", "gewissheit": "Presse über Mitarbeiter-Beitrag"}
+      ],
+      "ergibt": "ca. 540 g = 2 Shakes à 0,3 l (durch eingemixte Luft)",
+      "zutaten": [
+        {"menge": 450, "einheit": "ml", "zutat": "Vollmilch 3,5 %", "hinweis": "ergibt knapp 3 % Fett – nah an den 2,5 % des Originals"},
+        {"menge": 30, "einheit": "g", "zutat": "Magermilchpulver", "hinweis": "ersetzt das Molkenpulver; gibt den 'dicken' Milchgeschmack"},
+        {"menge": 45, "einheit": "g", "zutat": "Zucker", "hinweis": ""},
+        {"menge": 15, "einheit": "g", "zutat": "Glukosesirup", "hinweis": ""},
+        {"menge": 1, "einheit": "Prise", "zutat": "Salz", "hinweis": ""},
+        {"menge": 0.4, "einheit": "g", "zutat": "Guarkernmehl", "hinweis": "≈ 1 Messerspitze; löst sich auch kalt. Mehr macht den Shake schleimig."}
+      ],
+      "schritte": [
+        "Zucker, Milchpulver und Guarkernmehl trocken mischen.",
+        "Mit der kalten Milch und dem Glukosesirup im Mixer 20 Sekunden mixen, bis alles gelöst ist, dann 30 Minuten kalt stellen.",
+        "Die Hälfte des Mixes in Eiswürfelformen mindestens 4 Stunden gefrieren, die andere Hälfte im Kühlschrank lassen."
+      ],
+      "zeit_min": 270,
+      "zeit_aktiv_min": 10,
+      "kosten_ca_eur": 0.95,
+      "kosten_hinweis": "Mix für 2 Shakes, ohne Sirup",
+      "geraete": ["Standmixer", "Eiswürfelformen"]
+    },
+    {
+      "id": "gl-bindemittel",
+      "titel": "Bindemittel richtig einsetzen",
+      "punkte": [
+        "Johannisbrotkernmehl (E410) bindet erst richtig, wenn es auf etwa 80 °C erhitzt wird – gut für gekochte Eis-Mixe.",
+        "Guarkernmehl (E412) und Xanthan bindet auch kalt – gut für Shakes und schnelle Mixe.",
+        "Faustregel (eigene, nicht offiziell): 1–2 g auf 1 Liter Flüssigkeit. Mehr macht die Masse zäh oder schleimig.",
+        "Immer erst mit Zucker trocken vermischen, sonst bilden sich Klümpchen.",
+        "Carrageen (E407) steht in Original-Listen, ist im Laden aber selten zu bekommen und für zu Hause nicht nötig."
+      ]
+    },
+    {
+      "id": "gl-kaelte",
+      "titel": "Kälte ist die halbe Miete",
+      "punkte": [
+        "Gläser, Becher und Mixbehälter 15 Minuten ins Gefrierfach stellen.",
+        "Stückchen (Kekse, Schokolinsen, Riegel) vorher einfrieren – dann schmelzen sie das Eis beim Einrühren nicht an.",
+        "Kurz mixen: Jede Sekunde im Mixer wärmt die Masse durch Reibung."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+"land": "Jamaika", "iso2": "JM",
+"referenz": {
+ "name_des_gerichts": "Ackee mit Salzfisch",
+ "schon_vorhanden": true,
+ "warum": "Ackee and Saltfish wird in der englischen Wikipedia und allgemein als Nationalgericht Jamaikas bezeichnet; die Akee ist zudem die Nationalfrucht. Ehrlich zum Streit: Im Ausland ist Jerk Chicken (vorhanden) bekannter.",
+ "q": ["Ackee and saltfish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ackee_and_saltfish", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Jerk Chicken (scharf gewürztes Grillhähnchen)", "grund": "Unter dem Namen in Nordamerika, Großbritannien und darüber hinaus verbreitet, auch in allgemeinen Restaurants, Grillketten und als Supermarkt-Marinade erhältlich."}
+],
+"neue_gerichte": [
+{
+ "name": "Curry Goat (Ziegencurry)",
+ "original": "Curry goat",
+ "kurz": "Ziegenfleisch mit Knochen, lange in einer jamaikanischen Currymischung mit Piment, Thymian und Scotch-Bonnet-Chili geschmort – mit Reis und Erbsen das Festessen bei Hochzeiten, Geburtstagen und Partys.",
+ "herkunft": "Curry kam mit indischen Vertragsarbeitern nach Jamaika, die ab 1845 nach dem Ende der Sklaverei auf die Plantagen geholt wurden. Aus ihrer Küche und den Gewürzen der Insel – Piment (allspice), Thymian, Scotch-Bonnet-Chili – entstand die jamaikanische Currymischung mit viel Kurkuma. Curry Goat ist heute ein Gericht für große Anlässe und wird in großen Töpfen gekocht; Ziegenfleisch ist in Jamaika verbreitet, in der Diaspora wird oft Lamm genommen.",
+ "urrezept": "Ziegenfleisch in Stücken mit Knochen wird mit Currypulver, Zwiebel, Knoblauch, Thymian, Piment und Chili mariniert, scharf angebraten und mit Wasser zugedeckt weich geschmort; Kartoffeln binden die Soße.",
+ "heute": "Mit Rice and Peas (Reis mit Kidneybohnen und Kokosmilch), weißem Reis oder Roti; in vielen Imbissen auch in Großbritannien und Kanada.",
+ "echt_tipps": ["Jamaikanisches Currypulver mit viel Kurkuma und Piment nehmen", "Das Curry erst im heißen Öl kurz rösten („burn the curry“), dann das Fleisch zugeben", "Fleisch über Nacht marinieren", "Scotch Bonnet ganz mitschmoren und vor dem Servieren herausnehmen, wenn es mild bleiben soll"],
+ "bv": [],
+ "z": ["1.2|kg|Ziegen- oder Lammfleisch mit Knochen, in Stücken", "4|EL|jamaikanisches Currypulver", "1|Stk|Zwiebel, gehackt", "4|Zehen|Knoblauch", "1|Stk|Stück Ingwer (3 cm), gerieben", "4|Zweige|Thymian", "1|TL|gemahlener Piment", "4|Stk|Frühlingszwiebeln", "1|Stk|Scotch-Bonnet-Chili", "2|TL|Salz", "3|EL|Öl", "800|ml|Wasser", "2|Stk|Kartoffeln, gewürfelt"],
+ "portionen": 6,
+ "schritte": ["Fleisch mit 2 EL Curry, Zwiebel, Knoblauch, Ingwer, Thymian, Piment, Frühlingszwiebeln und Salz mischen und über Nacht marinieren.", "Öl in einem schweren Topf erhitzen, restliches Currypulver darin 30 Sekunden rösten.", "Fleisch (ohne Kräuter) zugeben und kräftig anbraten.", "Kräuter, ganze Chili und Wasser zugeben, zugedeckt bei kleiner Hitze 1,5–2 Stunden schmoren, bis das Fleisch zart ist.", "Kartoffeln zugeben und 20 Minuten offen weiterköcheln, bis die Soße dick ist.", "Abschmecken und mit Reis servieren."],
+ "zeit_min": 180, "schwierigkeit": "mittel",
+ "q": ["Curry goat – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Curry_goat", "Jamaican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jamaican_cuisine"],
+ "wb": false, "wbg": "In Großbritannien und Kanada verbreitet, sonst vor allem in karibischen Lokalen."
+},
+{
+ "name": "Jamaican Patty (würzige Teigtasche mit Rindfleisch)",
+ "original": "Jamaican patty",
+ "kurz": "Eine halbmondförmige, goldgelbe Teigtasche mit Curry-Kurkuma-Teig und scharf gewürzter Hackfleischfüllung – Jamaikas schnelles Mittagessen, oft im Kokosbrot (coco bread).",
+ "herkunft": "Die Patty verbindet die britische Pastete (pasty) mit Gewürzen der jamaikanischen Küche: Kurkuma oder Curry färbt den Teig gelb, Scotch-Bonnet-Chili, Thymian und Piment würzen die Füllung. Sie entstand in der Kolonialzeit; wann genau, ist nicht belegt. Heute wird sie in Jamaika an jeder Ecke verkauft und ist mit der Auswanderung in Großbritannien und vor allem in Kanada und New York verbreitet.",
+ "urrezept": "Ein mürber Teig mit Kurkuma oder Currypulver wird ausgerollt, mit gewürztem Rinderhack gefüllt, zu Halbmonden gefaltet, mit der Gabel verschlossen und gebacken.",
+ "heute": "Neben Rind gibt es Huhn, Gemüse, Callaloo und Käse; als „patty and coco bread“ zwischen einem weichen Kokosbrötchen.",
+ "echt_tipps": ["Teig mit kaltem Fett und etwas Kurkuma, nur kurz kneten", "Füllung mit Semmelbröseln binden, damit sie saftig bleibt, aber nicht ausläuft", "Scotch Bonnet nach Geschmack – traditionell sind Patties scharf", "Ränder mit einer Gabel fest andrücken"],
+ "bv": [],
+ "z": ["400|g|Weizenmehl", "1|TL|Kurkuma", "1|TL|Currypulver", "1|TL|Salz", "200|g|kalte Butter oder Pflanzenfett", "120|ml|Eiswasser", "500|g|Rinderhackfleisch", "1|Stk|Zwiebel, fein gehackt", "2|Zehen|Knoblauch", "0.5|Stk|Scotch-Bonnet-Chili, fein gehackt", "2|Zweige|Thymian", "0.5|TL|gemahlener Piment", "1|TL|Paprikapulver", "60|g|Semmelbrösel", "200|ml|Wasser", "1|Stk|Ei zum Bestreichen"],
+ "portionen": 8,
+ "schritte": ["Mehl, Kurkuma, Curry und Salz mischen, Fett einreiben und mit Eiswasser zu einem Teig kneten. 30 Minuten kühlen.", "Zwiebel, Knoblauch und Chili anschwitzen, Hack krümelig braten, Gewürze und Thymianblätter zugeben.", "Wasser zugeben, 10 Minuten köcheln, Semmelbrösel einrühren, abschmecken und abkühlen lassen.", "Ofen auf 200 °C vorheizen. Teig 3 mm dünn ausrollen und Kreise von 15 cm ausschneiden.", "Je 2–3 EL Füllung auf eine Hälfte geben, zuklappen, Ränder mit der Gabel andrücken und mit Ei bestreichen.", "25 Minuten goldgelb backen."],
+ "zeit_min": 90, "schwierigkeit": "mittel",
+ "q": ["Jamaican patty – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jamaican_patty", "Jamaican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jamaican_cuisine"],
+ "wb": false, "wbg": "In Kanada, Großbritannien und den USA verbreitet, auf anderen Kontinenten kaum."
+},
+{
+ "name": "Rice and Peas (Reis mit Kidneybohnen und Kokosmilch)",
+ "original": "Rice and peas",
+ "kurz": "Reis, mit roten Kidneybohnen, Kokosmilch, Thymian, Frühlingszwiebel und Piment gegart – in Jamaika heißen die Bohnen „peas“, und ohne diese Beilage ist kein Sonntagsessen komplett.",
+ "herkunft": "Reis mit Bohnen ist in der ganzen Karibik verbreitet und geht auf westafrikanische Reis-Bohnen-Gerichte zurück. In Jamaika werden dafür meist rote Kidneybohnen genommen, die man dort „peas“ nennt, und der Reis wird in Kokosmilch gekocht. Typisch ist, eine ganze Scotch-Bonnet-Chili mitzukochen, ohne dass sie aufplatzt, damit der Reis duftet, aber mild bleibt.",
+ "urrezept": "Getrocknete Kidneybohnen werden weich gekocht; im Bohnenwasser mit Kokosmilch, Thymian, Frühlingszwiebel, Knoblauch und Piment wird dann der Reis gegart.",
+ "heute": "Zu Curry Goat, Jerk Chicken, Schmorhähnchen (brown stew chicken) und Oxtail; traditionell vor allem sonntags.",
+ "echt_tipps": ["Bohnen aus der Dose mit ihrem Sud gehen schnell, getrocknete schmecken besser", "Chili ganz lassen und nicht anstechen", "Ein paar ganze Pimentkörner mitgaren", "Nach dem Garen 10 Minuten zugedeckt ruhen lassen"],
+ "bv": [],
+ "z": ["400|g|Langkornreis, gewaschen", "400|g|gekochte rote Kidneybohnen mit etwas Sud", "400|ml|Kokosmilch", "300|ml|Wasser", "3|Zehen|Knoblauch, zerdrückt", "2|Stk|Frühlingszwiebeln, angedrückt", "3|Zweige|Thymian", "6|Stk|Pimentkörner", "1|Stk|Scotch-Bonnet-Chili, ganz", "1.5|TL|Salz"],
+ "portionen": 6,
+ "schritte": ["Kokosmilch, Wasser, Bohnen mit Sud, Knoblauch, Frühlingszwiebeln, Thymian, Piment und Salz aufkochen und 5 Minuten köcheln.", "Reis einrühren und die ganze Chili obenauf legen.", "Zugedeckt bei kleinster Hitze 20–25 Minuten garen, ohne umzurühren, bis die Flüssigkeit aufgenommen ist.", "Chili, Thymian und Frühlingszwiebeln entfernen, 10 Minuten ruhen lassen und auflockern."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Rice and peas – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Rice_and_peas", "Jamaican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jamaican_cuisine"],
+ "wb": false, "wbg": "Außerhalb karibischer Gemeinden und Lokale wenig verbreitet."
+}
+]
+}

@@ -225,14 +225,22 @@
   $('#weg-zu').addEventListener('click', () => { weg = []; wegMerken(); rueckEl.hidden = true; });
 
   // ------------------------------------------------------------ Kopf, Leiste
-  function kopfSetzen(titel, tab, unterseite, ortZeile) {
+  // ortZeile: zweite Zeile im Kopf (Pfadleiste) – in der Sure „Vers 12 von 286“ (Mushaf-Modus: Āya · Juzʾ · Ḥizb · Seite),
+  // Tipp öffnet „Springen zu“; im Dossier „Abschnitt 4 von 24 · Titel“, Tipp öffnet das Inhaltsverzeichnis (act 'inhalt').
+  function kopfSetzen(titel, tab, unterseite, ortZeile, ortAct) {
     const h1 = $('#seitentitel');
-    kopfOrtA = 0;
-    if (ortZeile) {   // Sure im Mushaf-/Arabisch-Modus: zweite Zeile mit Ort (Āya · Juzʾ · Ḥizb · Seite), Tipp öffnet „Springen zu“
-      h1.innerHTML = `<button type="button" class="kopf-ort-knopf" data-act="sprungblatt" aria-label="${T('Springen zu …', 'انتقل إلى …')}"><span class="kt">${esc(titel)}</span><small id="kopf-ort"></small></button>`;
+    kopfOrtA = 0; dosAkt = null;
+    kopf.classList.remove('mit-fortschritt');
+    if (ortZeile) {
+      const act = ortAct || 'sprungblatt';
+      h1.innerHTML = `<button type="button" class="kopf-ort-knopf" data-act="${act}" aria-label="${act === 'inhalt' ? 'Inhalt des Dossiers – wo bin ich?' : T('Springen zu …', 'انتقل إلى …')}"><span class="kt">${esc(titel)}</span><small id="kopf-ort"></small></button>`;
     } else h1.textContent = titel || '';
     kopf.classList.toggle('unterseite', !!unterseite);
     $('#zurueck').hidden = !unterseite;
+    // Kopf-Zurück sagt, wohin es geht (Bildschirmleser, Tooltip)
+    const ziel = stapel.length > 1 ? stapel[stapel.length - 2] : elternVon(location.hash);
+    const zn = ortName(ziel);
+    $('#zurueck').setAttribute('aria-label', T('Zurück', 'رجوع') + (zn && !einst.arUI ? ' zu ' + zn : ''));
     document.title = titel ? titel + ' – Koran im Faktencheck' : 'Koran im Faktencheck';
     $$('.leiste a').forEach((a) => a.classList.toggle('an', a.dataset.tab === tab));
     $('#knopf-suche').classList.toggle('an', tab === 'suche');

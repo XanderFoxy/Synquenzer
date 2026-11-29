@@ -31,3 +31,10 @@ Messskript schreiben + laufen lassen
   Augenweiß, Lippen, Zähne, Haare, Kleidung + Motiv/Himmel/Hintergrund/Objekte (helpx.adobe.com mask-with-ai).
   „Freaky Details“-Ablauf per Suche NICHT belegt → nur als Mathematik beschreiben (kantenerhaltende Basis/Detail-Zerlegung:
   Durand&Dorsey 2002, Farbman 2008, Paris 2011 Local Laplacian, Aubry 2014, He 2010 Guided Filter, Chen 2016 Bilateral Guided Upsampling).
+- [x] 12-MP-Lauf: portraet, ganzkoerper, gegenlicht fertig (je ~45 s) → plan10/mess-10.json; Bilder plan10/bilder/
+  Porträt 12 MP: Schärfe 1 Tipp Vorschau dY 0,19, fein ×1,04, Akutanz ×1,13; 1:1 fein ×1,03 lok8 ×1,21; USM Vorschau fein ×1,52 Haar ×1,67.
+  Kunst Plastisch: Form ×1,31, lok8 ×1,27, fein ×1,06 (12 MP!), Akutanz ×1,41, Trennung −6,0→−5,0, Haut-Chroma +7,9 %.
+  Belichtung: +1 Umk 8 ‰ Lz 0,80 · +2 Umk 77 ‰ p99 234 · +3 Form ×0,57 Umk 182 ‰ · +5 Form ×0,16 Umk 290 ‰; clip neu immer 0.
+  p99 klebt bei 234: Ursache gl.js FS_WAECHTER Farbraum-Teil zieht helle bunte Pixel zum dunkleren Grau-Anker (a0 = mix(L,0.5,0.6)) → Umkehr.
+- [x] NEBENBEFUND (wichtig): Auto-Ton auf Porträt: „Licht etwa 3800 K, ΔE 14“, Sicherheit 0,9 → Haut grau-weiß (231,184,154 → 232,233,233),
+  Hintergrund stark blau. Bild: plan10/bilder/portraet-autoton-x1.png. Skript plan10/autoton-check.js. 2× getippt: (227,248,248).
