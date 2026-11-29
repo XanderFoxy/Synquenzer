@@ -70,3 +70,10 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - 06:30 ALF-Kopf kompakt FERTIG (altes Kopfbild 200 px, Fernseher als Karte in „Folgen & Staffeln“, SW 1.0-544e42dc) → WARTET auf Ende von wf_2a20605a-b84, dann: rm -rf push/alf && tar aus arbeit/fanseiten/alf, commit, push, deploy-sicher.sh alf-lexikon <commit>, Xander kurz Bescheid.
 - 06:33 Skills fertig + an Xander geschickt (skills-export/*.zip). Er lädt sie im Web hoch (Customize → Skills → + → Create skill → Upload a skill). Danach in neuer Sitzung prüfen, ob sie geladen werden. Bei Regeländerungen: skills/ anpassen, neu zippen, erneut schicken.
 - 06:40 Logik-Fixes ALLE LIVE (46549ace; Gesang 0.2.2, Atem 0.2.5, Rom 2, Weltküche 6, Klavier, Ticke 0.3.1, Erfinder 2, MV 16, c2 0.7.0, Ton-Post, Mischpult 0.2.1). ALF-Kopf gepusht d3442893 (deploy-sicher läuft). ticke-w/werkzeug/sw-liste.mjs durch Fix ersetzt (alt in .sicherung/ticke-werkzeug).
+
+== 12:40 Check-in 82 (verspätet; Nutzungslimit 06:45–09:20, danach Sitzungsneustart) ==
+- Sicherung ok. Resume-Skripte für 12 abgebrochene Läufe neu gebaut (workflows/scripts/resume-<run>.js, ARGS eingebettet).
+- WELLE 1 läuft (resume): Koran 1.5 Prüfung wf_758f06c8-087, Elektronik wf_d9ba851d-a8a, Bildwerk 1.0 wf_393ba585-fd7, Autark wf_acfb99ee-152, Weltküche 7 wf_7e8e94a6-13e, Synquenzer 4.97–4.99 Prüfung wf_52454237-ee8, Hit-Archiv 2 wf_c7943a15-ff0, Bohlen/Alphaville wf_570d69b1-d9b.
+- WELLE 2 (danach starten, gleiche Methode): Fast-Food wf_bd4fd2e0-e78, Fotoschule wf_cf3b5231-413, Gral-Essenz wf_2dc4d3ee-adb, Cloud-Client wf_0e5e7350-896, Weltküche-Fotos wf_4a2d2472-5c0 (nach WK7).
+- Cloud-Backend LIVE (Edge Function speicher, Vault speicher_pepper – nie löschen). Client-Schritt fehlt noch.
+- Xander hat Skills über den Skill-Creator geladen → prüfen lassen: Customize → Skills, 4 Stück, eingeschaltet.

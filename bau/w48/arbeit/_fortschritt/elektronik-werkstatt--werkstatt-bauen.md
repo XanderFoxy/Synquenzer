@@ -20,3 +20,5 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Nächster: Baustein 4 app/uebungen.js
 - Baustein 4a FERTIG: app/uebungen.js (starte, missionen, si/de-Format; Engines karten sortieren paare rechnen platine messen chip baum fall netz loeten farbcode). Lädt ueb-labor.js / ueb-mm.js per import() nach.
 - Nächster: 4b app/ueb-mm.js (Multimeter), 4c app/ueb-labor.js (20 Presets)
+- (Neustart 12:39 UTC) Geprüft: ueb-mm.js und ueb-labor.js existieren, node --check OK, alle 20 Labor-Presets vorhanden -> 4b/4c FERTIG
+- Nächster: Baustein 5 sw.js + manifest + icons, dann 6 Test

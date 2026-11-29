@@ -14,3 +14,4 @@ Notizen laufend: $S/arbeit/autark/daten/_notizen-boxen.md
 - Preise DE + RTINGS-Vergleichswerte gesammelt. RECHERCHE FERTIG. Nächster: _bau_boxen.py schreiben -> boxen.json, prüfen
 - Baustein 1 geschrieben: arbeit/autark/daten/_boxen_geraete.py (Gruppe klein_usb, 7 Geräte). Nächster: Baustein 2 (_boxen_geraete2.py: Cubes, Akku-PA, Netz/Studio)
 - Baustein 2 geschrieben: arbeit/autark/daten/_boxen_geraete2.py (13 Geräte: Cubes, Akku-PA, Netz/Studio). Nächster: _bau_boxen.py (Einordnung + Ausgabe + Prüfung)
+- _bau_boxen.py geschrieben (Einordnung, Prüfung, Ausgabe). Nächster: ausführen, Fehler beheben, boxen.json prüfen

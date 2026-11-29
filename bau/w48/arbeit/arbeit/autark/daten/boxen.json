@@ -1,0 +1,1655 @@
+{
+ "stand": "2026-11-29",
+ "thema": "Tragbare Lautsprecher und Akku-Verstärker für Straßenmusik und kleine Auftritte",
+ "ehrlich": [
+  "Preise sind Richtwerte aus Händler- und Vergleichsseiten (Momentaufnahmen), keine Live-Preise.",
+  "Gebrauchtpreise ohne Beleg sind als Schätzung markiert (Faustregel 55–75 % vom Neupreis).",
+  "Datenblatt-dB (oft Spitze) und Messungen (RTINGS) sind verschiedene Verfahren – nur innerhalb einer Art vergleichen.",
+  "Amazon-Links sind Suchen ohne Partner-Kennung; die genaue Artikelnummer wurde nicht geprüft.",
+  "None/null heißt: nicht belegt – lieber leer als erfunden."
+ ],
+ "gruppen": [
+  {
+   "id": "klein_usb",
+   "titel": "Klein & per USB-C ladbar",
+   "text": "Unter 2,5 kg, laden an jeder Powerbank. Für Üben, Picknick, kleinen Kreis."
+  },
+  {
+   "id": "strasse_batterie",
+   "titel": "Straßenverstärker mit Batterien",
+   "text": "Mikrofon- und Instrumenteneingänge, Effekte; laufen mit AA-Zellen statt Netzteil."
+  },
+  {
+   "id": "akku_pa",
+   "titel": "Akku-PA für Platz und Straßenzug",
+   "text": "Eingebauter Akku, 100–120 dB Klasse, 6–10 kg."
+  },
+  {
+   "id": "netz_studio",
+   "titel": "Nur mit Netz / Studio",
+   "text": "Kein Akku – unterwegs nur mit Powerstation."
+  }
+ ],
+ "geraete": [
+  {
+   "id": "minirig4",
+   "gruppe": "klein_usb",
+   "name": "Minirig 4",
+   "typ_generisch": "Mini-Akkubox (Dose, 0,6 kg)",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, eingebaut",
+    "laufzeit_h": {
+     "leise": 100,
+     "mittel": 30,
+     "vollgas": 5
+    },
+    "hinweis": "Herstellerangaben je nach Lautstärke; Vollgas ca. 5 h"
+   },
+   "laden": {
+    "usb_c": true,
+    "netzteil_noetig": false,
+    "text": "USB-C; ca. 6 h normal, ca. 2 h an 20-W-USB-C-PD (Händlerangabe). Powerbank-Funktion (kann Handy laden)."
+   },
+   "bluetooth": "ja, 5.0 (AAC)",
+   "eingaenge": [
+    "2× 3,5-mm-Klinke (Ein-/Ausgang, zum Verketten mehrerer Boxen)"
+   ],
+   "frequenzgang_hz": {
+    "von": 60,
+    "bis": 18000,
+    "bedingung": "Herstellerangabe ohne Toleranz"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": 93.5,
+    "messart": "RTINGS-Labormessung „SPL @ Max Volume“ (gleiches Verfahren für alle RTINGS-Werte, untereinander vergleichbar, nicht mit Datenblatt-Werten)"
+   },
+   "leistung_w": {
+    "wert": 50,
+    "art": "RMS, Herstellerangabe"
+   },
+   "effekte_eingebaut": "keine",
+   "gewicht_kg": 0.563,
+   "preis_neu_ca_eur": [
+    170,
+    190
+   ],
+   "preis_hinweis": "UK 149–150 £ umgerechnet; deutscher Händlerpreis nicht belegt",
+   "autark": "Direkt aus jeder USB-C-Powerbank laden. Kein Netzteil nötig.",
+   "staerken": [
+    "sehr klein und leicht",
+    "lange Laufzeit bei mittlerer Lautstärke",
+    "mehrere Boxen per Kabel verkettbar",
+    "USB-C"
+   ],
+   "schwaechen": [
+    "Mono, ein 70-mm-Treiber",
+    "Bass endet bei ca. 60 Hz (Zusatz-Subwoofer möglich)",
+    "kein Mikrofon-/Instrumenteneingang",
+    "für Publikum nur auf wenige Meter"
+   ],
+   "quellen": [
+    "https://store.djtechtools.com/products/minirig-4-bluetooth-speaker",
+    "https://www.andertons.co.uk/minirig-4-bluetooth-speaker-in-black/",
+    "https://www.digitaldjtips.com/reviews/minirig-4-portable-speaker/",
+    "https://www.rtings.com/speaker/tools/compare/minirig-4-jbl-flip-6/59795/30417"
+   ],
+   "sicherheit": [
+    "Li-Ion: nicht in praller Sonne oder im heißen Auto lassen",
+    "Gehörschutz bei langem Spielen direkt neben der Box"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Minirig+4+Bluetooth+Lautsprecher",
+   "gebraucht_ca_eur": [
+    90,
+    140
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "minirig_sub4",
+   "gruppe": "klein_usb",
+   "name": "Minirig Subwoofer 4 (Zusatz)",
+   "typ_generisch": "Mini-Akku-Subwoofer (nur als Ergänzung)",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, eingebaut",
+    "laufzeit_h": {
+     "mittel": 40,
+     "vollgas": 6
+    },
+    "hinweis": "Händlerangaben"
+   },
+   "laden": {
+    "usb_c": null,
+    "netzteil_noetig": null,
+    "text": "Ladeweg im Beleg nicht genannt – vor Kauf prüfen"
+   },
+   "bluetooth": "Funk-Kopplung mit Minirig-Boxen (App)",
+   "eingaenge": [
+    "3,5-mm-Klinke"
+   ],
+   "frequenzgang_hz": {
+    "von": 38,
+    "bis": 150,
+    "bedingung": "Händlerangabe; nur Bassbereich"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": null,
+    "art": "nicht belegt"
+   },
+   "effekte_eingebaut": "Pegel/EQ/Kopplung per App",
+   "gewicht_kg": null,
+   "preis_neu_ca_eur": [
+    200,
+    230
+   ],
+   "preis_hinweis": "UK ca. 179 £ umgerechnet; nicht allein nutzbar",
+   "autark": "Wie Minirig 4 aus Akku; nur zusammen mit Minirig 4 oder Minirig Mini sinnvoll.",
+   "staerken": [
+    "ergänzt den fehlenden Tiefbass (38–150 Hz)"
+   ],
+   "schwaechen": [
+    "kein eigenständiger Lautsprecher",
+    "zusammen schon fast so teuer wie eine Akku-PA"
+   ],
+   "quellen": [
+    "https://store.djtechtools.com/products/minirig-subwoofer-4",
+    "https://www.andertons.co.uk/minirig-subwoofer-4-bluetooth-speaker-in-ultra-black/"
+   ],
+   "sicherheit": [
+    "Li-Ion: Hitze meiden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Minirig+Subwoofer+4",
+   "hinweis_modelle": "Ein größeres Vollbereichs-Modell als den Minirig 4 wurde nicht gefunden; es gibt kleiner den Minirig Mini und als Zusatz diesen Subwoofer.",
+   "gebraucht_ca_eur": [
+    110,
+    170
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "cube_street_mini",
+   "gruppe": "klein_usb",
+   "name": "Roland CUBE Street MINI",
+   "typ_generisch": "Kleiner Akku-Straßenverstärker mit Mikrofon- und Instrumenteneingang",
+   "akku": {
+    "vorhanden": true,
+    "art": "NiMH, eingebaut (laut Händler-Antwort nicht selbst tauschbar)",
+    "laufzeit_h": {
+     "dauer": 7
+    },
+    "hinweis": "Herstellerangabe, je nach Nutzung"
+   },
+   "laden": {
+    "usb_c": true,
+    "netzteil_noetig": false,
+    "text": "USB-C, 5 V mit mindestens 2 A, ca. 3 h. Kein Netzteil im Datenblatt. Ob es beim Laden spielt, steht dort nicht."
+   },
+   "bluetooth": "ja, 5.2 (nur Musik-Zuspielung)",
+   "eingaenge": [
+    "MIC: Kombibuchse XLR/6,3 mm (symmetrisch)",
+    "GUITAR/MIC/INST: 6,3 mm L(MONO) und R (Stereo-Line möglich)",
+    "Bluetooth"
+   ],
+   "ausgaenge": [
+    "Kopfhörer/Aufnahme 3,5 mm"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "im Datenblatt nicht angegeben"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 10,
+    "art": "5 W + 5 W"
+   },
+   "effekte_eingebaut": "Hall, Delay, Chorus; Mikrofon: Hall/Echo; Klangtypen FLAT/BRIGHT/INST/CLEAN/LEAD/MIC; Stimmgerät",
+   "gewicht_kg": 2.2,
+   "preis_neu_ca_eur": [
+    180,
+    210
+   ],
+   "preis_hinweis": "199 $ / 169 £ (TechRadar, UK-Händler); Euro-Preis nicht belegt",
+   "autark": "Ideal autark: an jede USB-Powerbank (5 V, 2 A) – kein Auslösekabel, keine PD-Stufe nötig.",
+   "staerken": [
+    "Mikrofon (XLR) + Instrument + Bluetooth in einer 2,2-kg-Box",
+    "lädt mit einfachem USB",
+    "Effekte eingebaut"
+   ],
+   "schwaechen": [
+    "nur 10 W – für Straßenzug zu leise",
+    "laut Video-Zusammenfassung Verzerrung ab ca. ¾ Lautstärke",
+    "kein 3,5-mm-Aux-Eingang"
+   ],
+   "quellen": [
+    "https://www.roland.com/global/products/cube_street_mini/specifications/",
+    "https://www.techradar.com/audio/wireless-bluetooth-speakers/rolands-new-bluetooth-speaker-is-designed-for-performers-and-instruments-as-much-as-music-listening-and-is-a-pretty-amazing-price-for-something-so-well-connected",
+    "https://www.guitarworld.com/gear/combo-amps/roland-cube-street-mini-portable-pa",
+    "https://www.bhphotovideo.com/c/product/1943031-REG/roland_cube_st_mi_cube_street_mini_amp.html"
+   ],
+   "sicherheit": [
+    "NiMH: unkritischer als Li-Ion, trotzdem nicht verdeckt laden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Roland+CUBE+Street+MINI",
+   "gebraucht_ca_eur": [
+    100,
+    160
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "soundcore_motion_x600",
+   "gruppe": "klein_usb",
+   "name": "Anker Soundcore Motion X600",
+   "typ_generisch": "Bluetooth-Box mit Klinkeneingang",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, eingebaut",
+    "laufzeit_h": {
+     "bei_25_prozent": 12
+    },
+    "hinweis": "kürzer mit LDAC/hoher Lautstärke"
+   },
+   "laden": {
+    "usb_c": true,
+    "netzteil_noetig": false,
+    "text": "USB-C"
+   },
+   "bluetooth": "ja, 5.3 (LDAC)",
+   "eingaenge": [
+    "3,5-mm-Klinke (hinter Klappe)"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht belegt"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 50,
+    "art": "Herstellerangabe, 5 Treiber"
+   },
+   "effekte_eingebaut": "keine (Klang per App)",
+   "gewicht_kg": [
+    1.9,
+    2.35
+   ],
+   "preis_neu_ca_eur": [
+    124,
+    199
+   ],
+   "preis_hinweis": "Start 199 €, Aktion 123,50 €",
+   "autark": "Direkt aus USB-C-Powerbank laden.",
+   "staerken": [
+    "günstig in Aktionen",
+    "Klinkeneingang",
+    "USB-C"
+   ],
+   "schwaechen": [
+    "Wohnzimmer-/Picknick-Box, kein Mikrofoneingang"
+   ],
+   "quellen": [
+    "https://soundguys.com/anker-soundcore-motion-x600-review-109590",
+    "https://www.pcworld.com/article/1969976/soundcore-motion-x600-bluetooth-speaker-review.html",
+    "https://hifi.de/angebot/mehr-geht-nicht-fuers-geld-jetzt-den-soundcore-motion-x600-am-prime-day-sichern-199704"
+   ],
+   "sicherheit": [
+    "Li-Ion: Hitze meiden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Soundcore+Motion+X600",
+   "gebraucht_ca_eur": [
+    70,
+    150
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "soundcore_boom2",
+   "gruppe": "klein_usb",
+   "name": "Anker Soundcore Boom 2",
+   "typ_generisch": "Outdoor-Bluetooth-Box",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, eingebaut",
+    "laufzeit_h": {
+     "max_angabe": 24
+    },
+    "hinweis": "je nach Lautstärke, Herstellerangabe"
+   },
+   "laden": {
+    "usb_c": true,
+    "netzteil_noetig": false,
+    "text": "USB-C, ca. 5,5 h an 15-W-Ladegerät (5 V/3 A)"
+   },
+   "bluetooth": "ja, 5.3",
+   "eingaenge": [
+    "3,5-mm-Klinke: UNKLAR – Hersteller-Geschäftskundenseite ja, Testbericht nein. Vor Kauf prüfen."
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht belegt"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": 90.9,
+    "messart": "RTINGS-Labormessung „SPL @ Max Volume“ (gleiches Verfahren für alle RTINGS-Werte, untereinander vergleichbar, nicht mit Datenblatt-Werten)"
+   },
+   "leistung_w": {
+    "wert": 80,
+    "art": "Herstellerangabe (50 W Bass + 2× 15 W)"
+   },
+   "effekte_eingebaut": "keine (Bass-Modus, App)",
+   "gewicht_kg": 1.66,
+   "preis_neu_ca_eur": null,
+   "preis_hinweis": "Euro-Preis nicht belegt; Hersteller verkauft auch generalüberholt",
+   "autark": "USB-C-Powerbank genügt.",
+   "staerken": [
+    "wasserdicht (IPX7)",
+    "leicht"
+   ],
+   "schwaechen": [
+    "Klinkeneingang nicht sicher",
+    "kein Mikrofoneingang"
+   ],
+   "quellen": [
+    "https://www.soundcore.com/eu/products/boom2-bluetooth-speaker-for-bass",
+    "https://www.trustedreviews.com/reviews/soundcore-boom-2",
+    "https://www.soundcore.com/eu/products/a3138011-f0",
+    "https://www.rtings.com/speaker/tools/compare/earfun-uboom-l-anker-soundcore-boom-2/34383/56336"
+   ],
+   "sicherheit": [
+    "Li-Ion: Hitze meiden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Soundcore+Boom+2",
+   "gebraucht_ca_eur": null,
+   "gebraucht_hinweis": "keine Daten – Kleinanzeigen/Reverb ansehen"
+  },
+  {
+   "id": "soundcore_motion_boom_plus",
+   "gruppe": "klein_usb",
+   "name": "Anker Soundcore Motion Boom Plus",
+   "typ_generisch": "Outdoor-Bluetooth-Box mit Griff",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion 13.400 mAh",
+    "laufzeit_h": {
+     "max_angabe": 20
+    },
+    "hinweis": "Herstellerangabe"
+   },
+   "laden": {
+    "usb_c": null,
+    "netzteil_noetig": null,
+    "text": "Ladeweg nicht belegt; Ladeausgang für Handy vorhanden"
+   },
+   "bluetooth": "ja, 5.3",
+   "eingaenge": [
+    "3,5-mm-Klinke"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht belegt"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 80,
+    "art": "Herstellerangabe"
+   },
+   "effekte_eingebaut": "keine",
+   "gewicht_kg": 2.4,
+   "preis_neu_ca_eur": null,
+   "preis_hinweis": "nicht belegt",
+   "autark": "Eingebauter Akku; Ladeweg vor Kauf prüfen.",
+   "staerken": [
+    "Klinke",
+    "IP67",
+    "lange Laufzeit"
+   ],
+   "schwaechen": [
+    "kein Mikrofoneingang",
+    "Gewichtsangaben uneinheitlich (ca. 2,4 kg)"
+   ],
+   "quellen": [
+    "https://www.anker.com/ca/products/motion-boom-plus",
+    "https://www.rtings.com/speaker/reviews/anker/soundcore-motion-boom-plus"
+   ],
+   "sicherheit": [
+    "Li-Ion: Hitze meiden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Soundcore+Motion+Boom+Plus",
+   "gebraucht_ca_eur": null,
+   "gebraucht_hinweis": "keine Daten – Kleinanzeigen/Reverb ansehen"
+  },
+  {
+   "id": "marshall_middleton2",
+   "gruppe": "klein_usb",
+   "name": "Marshall Middleton II",
+   "typ_generisch": "Design-Bluetooth-Box mit Klinke",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, tauschbar",
+    "laufzeit_h": {
+     "max_angabe": 30
+    },
+    "hinweis": "Hersteller 30+ h, Test 20 h"
+   },
+   "laden": {
+    "usb_c": true,
+    "netzteil_noetig": false,
+    "text": "USB-C, ca. 3 h; kann über USB-C auch andere Geräte laden"
+   },
+   "bluetooth": "ja, 5.3",
+   "eingaenge": [
+    "3,5-mm-Klinke"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht belegt"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": 86.9,
+    "messart": "RTINGS-Labormessung „SPL @ Max Volume“ (gleiches Verfahren für alle RTINGS-Werte, untereinander vergleichbar, nicht mit Datenblatt-Werten)"
+   },
+   "leistung_w": {
+    "wert": null,
+    "art": "nicht belegt"
+   },
+   "effekte_eingebaut": "keine",
+   "gewicht_kg": 1.8,
+   "preis_neu_ca_eur": [
+    215,
+    299
+   ],
+   "preis_hinweis": "UVP 299 €, Aktion knapp 215 €",
+   "autark": "USB-C-Powerbank genügt.",
+   "staerken": [
+    "IP67",
+    "Klinke",
+    "USB-C"
+   ],
+   "schwaechen": [
+    "leiseste Box im Vergleich (Messung)",
+    "teuer für die Lautstärke"
+   ],
+   "quellen": [
+    "https://www.marshall.com/product/middleton-ii",
+    "https://www.tomsguide.com/audio/bluetooth-speakers/marshall-middleton-ii-review",
+    "https://www.notebookcheck.net/Bass-heavy-sound-Marshall-Middleton-II-Bluetooth-speaker-reviewed.1058799.0.html",
+    "https://www.rtings.com/speaker/tools/compare/bose-soundlink-max-vs-marshall-middleton-ii/60118/106721",
+    "https://hifi.de/angebot/marshall-middleton-ii-hol-dir-den-lautsprecher-fuer-knapp-215-euro-263253"
+   ],
+   "sicherheit": [
+    "Li-Ion: Hitze meiden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Marshall+Middleton+II",
+   "gebraucht_ca_eur": [
+    120,
+    220
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "boss_cube_street2",
+   "gruppe": "strasse_batterie",
+   "name": "BOSS CUBE Street II",
+   "typ_generisch": "Batterie-Straßenverstärker, 2 Kanäle",
+   "akku": {
+    "vorhanden": "Batteriefach",
+    "art": "8 AA-Mignon (Alkali oder NiMH-Akkus); NiMH-AA lassen sich in jedem USB-AA-Ladegerät laden",
+    "laufzeit_h": {
+     "eco_5w_alkali": 11,
+     "eco_5w_nimh": 14,
+     "max_10w_alkali": 8,
+     "max_10w_nimh": 10
+    },
+    "hinweis": "NiMH-Werte mit 2.500-mAh-Zellen"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": false,
+    "text": "Netzteil 9 V/390 mA liegt bei, aber nicht nötig: läuft mit AA-Zellen"
+   },
+   "bluetooth": "nicht eingebaut (Händler-Bündel mit Zusatz-Adapter gefunden)",
+   "eingaenge": [
+    "MIC/INST",
+    "GUITAR/MIC",
+    "i-CUBE LINK/AUX 3,5 mm"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht angegeben"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 10,
+    "art": "5 W + 5 W; ECO 5 W"
+   },
+   "effekte_eingebaut": "Hall, Chorus, Delay, Verstärker-Klänge, Looper (45 s)",
+   "gewicht_kg": 4.4,
+   "preis_neu_ca_eur": [
+    285,
+    285
+   ],
+   "preis_hinweis": "Thomann Österreich, Momentaufnahme",
+   "autark": "Kein Netzteil nötig: 8 NiMH-AA + USB-AA-Ladegerät aus der Powerbank.",
+   "staerken": [
+    "Mikrofon + Gitarre + Zuspieler",
+    "Effekte und Looper",
+    "AA-Zellen überall nachkaufbar"
+   ],
+   "schwaechen": [
+    "10 W: eher Fußgängerzone im kleinen Kreis",
+    "kein USB-Laden des Geräts selbst"
+   ],
+   "quellen": [
+    "https://bananas.com/products/boss-cube-street-ii-red",
+    "https://www.proaudiostar.com/boss-cube-street-ii.html",
+    "https://fullcompass.com/prod/602158-boss-cube-st2-cube-street-ii-portable-guitar-amplifier",
+    "https://in.boss.info/products/cube_street_2/"
+   ],
+   "sicherheit": [
+    "Alkali- und NiMH-Zellen nicht mischen",
+    "volle Zellen bei langer Pause herausnehmen"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=BOSS+CUBE+Street+II",
+   "gebraucht_ca_eur": [
+    160,
+    210
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "roland_cube_street_ex",
+   "gruppe": "strasse_batterie",
+   "name": "Roland CUBE Street EX",
+   "typ_generisch": "Großer Batterie-Straßenverstärker, 4 Kanäle, Stereo",
+   "akku": {
+    "vorhanden": "Batteriefach",
+    "art": "8 AA-Mignon (Alkali oder NiMH-Akkus); NiMH-AA lassen sich in jedem USB-AA-Ladegerät laden; optional Akkupack BTY-NIMH/A",
+    "laufzeit_h": {
+     "max_50w_alkali": 4,
+     "max_50w_nimh": 5,
+     "max_50w_akkupack": 10,
+     "normal_25w_nimh": 10,
+     "eco_10w_nimh": 20,
+     "eco_10w_akkupack": 40
+    },
+    "hinweis": "Herstellerangaben, NiMH 2.450 mAh"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": false,
+    "text": "Netzteil 13 V liegt bei; läuft auch nur mit AA-Zellen"
+   },
+   "bluetooth": "nein (nur i-CUBE-Link-Kabel fürs Handy)",
+   "eingaenge": [
+    "MIC/INSTRUMENT: Kombi XLR/6,3 mm symmetrisch",
+    "MIC/GUITAR: Kombi XLR/6,3 mm",
+    "LINE IN Stereo 2× 6,3 mm",
+    "i-CUBE LINK 3,5 mm (4-polig)",
+    "AUX IN/STEREO LINK IN 6,3 mm"
+   ],
+   "ausgaenge": [
+    "LINE OUT L/R 6,3 mm",
+    "Kopfhörer"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht angegeben"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 50,
+    "art": "25 W + 25 W; Stufen 50/25/10 W"
+   },
+   "effekte_eingebaut": "COSM-Gitarrenklänge, Akustik-Simulator, Chorus/Delay, Hall, 3-Band-EQ, Stimmgerät",
+   "gewicht_kg": 7.4,
+   "preis_neu_ca_eur": [
+    511,
+    579
+   ],
+   "preis_hinweis": "ab 511 € (Preisvergleich), 579 € (Musikhaus, UVP 734 €)",
+   "gebraucht_ca_eur": [
+    350,
+    420
+   ],
+   "gebraucht_hinweis": "Händler-Gebrauchtpreis UK 349 £ (sehr gut, ohne Netzteil); US-Händler 330–450 $",
+   "autark": "Kein Netzteil nötig: 8 NiMH-AA (Ersatzsatz mitnehmen) oder Akkupack.",
+   "staerken": [
+    "Stereo-Line-Eingang – ideal hinter einem Mischpult",
+    "4 Kanäle, 2× XLR",
+    "für Straßenmusik gebaut",
+    "Zellen tauschbar"
+   ],
+   "schwaechen": [
+    "7,4 kg",
+    "kein Bluetooth",
+    "bei 50 W nur 4–5 h mit AA"
+   ],
+   "quellen": [
+    "https://www.roland.com/global/products/cube_street_ex/specifications/",
+    "https://www.musikhaus-korn.de/en/roland-cube-street-ex-amplifier/pd/60289",
+    "https://www.billiger.de/pricelist/484768093",
+    "https://fairdealmusic.co.uk/products/roland-cube-street-ex-battery-powered-stereo-amplifier-used",
+    "https://www.soundonsound.com/reviews/roland-cube-street-ex"
+   ],
+   "sicherheit": [
+    "Zellen nicht mischen",
+    "7,4 kg: Trolley/Tragegurt"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Roland+CUBE+Street+EX"
+  },
+  {
+   "id": "roland_mobile_cube",
+   "gruppe": "strasse_batterie",
+   "name": "Roland MOBILE CUBE",
+   "typ_generisch": "Kleiner Stereo-Batterieverstärker (älteres Modell)",
+   "akku": {
+    "vorhanden": "Batteriefach",
+    "art": "6 AA (9 V)",
+    "laufzeit_h": null,
+    "hinweis": "Laufzeit auf der Herstellerseite nicht genannt"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": false,
+    "text": "optional Netzteil der PSB-Reihe"
+   },
+   "bluetooth": "nein",
+   "eingaenge": [
+    "MIC 6,3 mm",
+    "Keyboard/Instrument/Gitarre L/MONO, R 6,3 mm",
+    "AUX 3,5 mm + Cinch"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht angegeben"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 5,
+    "art": "2,5 W + 2,5 W"
+   },
+   "effekte_eingebaut": "Hall/Delay, Chorus, Overdrive, Gesangsunterdrückung (Center Cancel) am AUX",
+   "gewicht_kg": 2.5,
+   "preis_neu_ca_eur": null,
+   "preis_hinweis": "älteres Modell; Verfügbarkeit neu vor Kauf prüfen, eher gebraucht",
+   "autark": "6 NiMH-AA.",
+   "staerken": [
+    "leicht, Stereo, Mikrofon + Instrument"
+   ],
+   "schwaechen": [
+    "nur 5 W",
+    "Mikrofon nur 6,3 mm (kein XLR)"
+   ],
+   "quellen": [
+    "https://www.roland.com/global/products/mobile_cube/specifications/"
+   ],
+   "sicherheit": [
+    "Zellen nicht mischen"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Roland+Mobile+Cube",
+   "gebraucht_ca_eur": null,
+   "gebraucht_hinweis": "keine Daten – Kleinanzeigen/Reverb ansehen"
+  },
+  {
+   "id": "roland_micro_cube_gx",
+   "gruppe": "strasse_batterie",
+   "name": "Roland MICRO CUBE GX",
+   "typ_generisch": "Mini-Gitarrenverstärker (eingestellt)",
+   "akku": {
+    "vorhanden": "Batteriefach",
+    "art": "6 AA",
+    "laufzeit_h": {
+     "alkali": 20,
+     "nimh": 25
+    },
+    "hinweis": "Herstellerangabe"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": false,
+    "text": "Netzteil optional"
+   },
+   "bluetooth": "nein",
+   "eingaenge": [
+    "Gitarre 6,3 mm",
+    "i-CUBE LINK/AUX 3,5 mm"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht angegeben"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 3,
+    "art": "Nennleistung"
+   },
+   "effekte_eingebaut": "8 Verstärkertypen (inkl. MIC), Chorus/Flanger/Phaser/Tremolo/Oktave, Delay/Hall",
+   "gewicht_kg": 2.7,
+   "preis_neu_ca_eur": null,
+   "preis_hinweis": "vom Hersteller als eingestellt geführt – nur gebraucht",
+   "autark": "6 NiMH-AA, sehr lange Laufzeit.",
+   "staerken": [
+    "sehr lange Batterielaufzeit",
+    "viele Gitarreneffekte"
+   ],
+   "schwaechen": [
+    "nur ein Instrumenteneingang, 3 W",
+    "kein Mischpult-/Gesangsverstärker"
+   ],
+   "quellen": [
+    "https://www.roland.com/global/products/micro_cube_gx/specifications/"
+   ],
+   "sicherheit": [
+    "Zellen nicht mischen"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Roland+Micro+Cube+GX",
+   "gebraucht_ca_eur": null,
+   "gebraucht_hinweis": "keine Daten – Kleinanzeigen/Reverb ansehen"
+  },
+  {
+   "id": "mackie_thump_go",
+   "gruppe": "akku_pa",
+   "name": "Mackie Thump GO",
+   "typ_generisch": "Akku-PA-Box 8 Zoll",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, wechselbar",
+    "laufzeit_h": {
+     "max_angabe": 12
+    },
+    "hinweis": "Herstellerangabe"
+   },
+   "laden": {
+    "usb_c": null,
+    "netzteil_noetig": true,
+    "text": "Laden am Stromnetz; USB-Laden nicht belegt"
+   },
+   "bluetooth": "ja, 5.0 (Klang über Bluetooth in Nutzerkritiken mäßig; Bluetooth-Signal nicht am XLR-Ausgang)",
+   "eingaenge": [
+    "2× Kombi XLR/6,3 mm (Mic/Line/Hi-Z)",
+    "Bluetooth"
+   ],
+   "ausgaenge": [
+    "XLR-Ausgang"
+   ],
+   "frequenzgang_hz": {
+    "von": 57,
+    "bis": 20000,
+    "bedingung": "−3 dB (−10 dB: 50 Hz)"
+   },
+   "max_spl_db": {
+    "datenblatt": 115,
+    "gemessen": null,
+    "messart": "Spitze (peak), Herstellerangabe"
+   },
+   "leistung_w": {
+    "wert": 200,
+    "art": "Klasse-D"
+   },
+   "effekte_eingebaut": "nicht belegt",
+   "gewicht_kg": [
+    8.0,
+    9.5
+   ],
+   "preis_neu_ca_eur": [
+    329,
+    384
+   ],
+   "preis_hinweis": "336 € (Alternate), 369 € (Musicstore), Preisvergleich ab 329 €",
+   "autark": "Akku tagsüber; Ersatzakku möglich. Laden zu Hause am Netz.",
+   "staerken": [
+    "günstigste laute Akku-PA",
+    "2 Kombieingänge",
+    "Wechselakku"
+   ],
+   "schwaechen": [
+    "Kunststoffgehäuse (Nutzerkritik)",
+    "8–9,5 kg"
+   ],
+   "quellen": [
+    "https://www.thomann.co.uk/mackie_thump_go.htm",
+    "https://www.sweetwater.com/store/detail/ThumpGo",
+    "https://homedjstudio.com/mackie-thump-go-review/",
+    "https://www.bonedo.de/artikel/mackie-thump-go-test/",
+    "https://www.alternate.de/MACKIE/Thump-GO-Lautsprecher/html/product/100211107"
+   ],
+   "sicherheit": [
+    "über 100 dB: Gehörschutz, Abstand zum Publikum",
+    "Box nicht auf wackelige Stative"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Mackie+Thump+GO",
+   "gebraucht_ca_eur": [
+    180,
+    290
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "jbl_eon_one_compact",
+   "gruppe": "akku_pa",
+   "name": "JBL EON ONE Compact",
+   "typ_generisch": "Akku-PA mit eingebautem 4-Kanal-Mischpult",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, werkzeuglos wechselbar",
+    "laufzeit_h": {
+     "max_angabe": 12
+    },
+    "hinweis": "Laden ca. 2,5 h, laden im Betrieb möglich"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": true,
+    "text": "Laden am Stromnetz; 2 USB-Ladebuchsen für Handy/Tablet"
+   },
+   "bluetooth": "ja",
+   "eingaenge": [
+    "2× Kombi XLR/6,3 mm mit Phantomspeisung",
+    "1× 6,3 mm Hi-Z (Gitarre)",
+    "1× 3,5 mm Aux",
+    "Bluetooth"
+   ],
+   "ausgaenge": [
+    "6,3 mm Durchschleif-Ausgang",
+    "3,5 mm Kopfhörer"
+   ],
+   "frequenzgang_hz": {
+    "von": 37.5,
+    "bis": 20000,
+    "bedingung": "±3 dB"
+   },
+   "max_spl_db": {
+    "datenblatt": 112,
+    "gemessen": null,
+    "messart": "Spitze (peak), Herstellerangabe"
+   },
+   "leistung_w": {
+    "wert": 120,
+    "art": "Dauer; 150 W Spitze"
+   },
+   "effekte_eingebaut": "Hall, Chorus, Delay, 4-Band-EQ je Kanal",
+   "gewicht_kg": 8.0,
+   "preis_neu_ca_eur": [
+    539,
+    555
+   ],
+   "preis_hinweis": "Thomann; B-Ware ab 479 €",
+   "autark": "Akku tagsüber, Handy über USB-Buchse der Box laden.",
+   "staerken": [
+    "ersetzt ein kleines Mischpult",
+    "Phantomspeisung",
+    "Wechselakku",
+    "tiefster Bass der Akku-Boxen (37,5 Hz)"
+   ],
+   "schwaechen": [
+    "8 kg",
+    "Laden nur am Netz"
+   ],
+   "quellen": [
+    "https://jblpro.com/en/products/eon-one-compact",
+    "https://www.thomann.de/be/jbl_eon_one_compact.htm",
+    "https://www.bonedo.de/artikel/jbl-eon-one-compact-test/3"
+   ],
+   "sicherheit": [
+    "über 100 dB: Gehörschutz",
+    "Li-Ion-Wechselakku trocken und kühl lagern"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=JBL+EON+ONE+Compact",
+   "gebraucht_ca_eur": [
+    300,
+    420
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "bose_s1_pro_plus",
+   "gruppe": "akku_pa",
+   "name": "Bose S1 Pro+",
+   "typ_generisch": "Akku-PA, mehrere Aufstellwinkel, Funkempfänger",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, wechselbar (Ersatzakku ca. 159 $)",
+    "laufzeit_h": {
+     "mittel": 11,
+     "vollgas": 5
+    },
+    "hinweis": "Laden ca. 5 h"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": true,
+    "text": "Netzkabel; USB-C nur für Updates und zum Laden der Funksender"
+   },
+   "bluetooth": "ja, 5.0",
+   "eingaenge": [
+    "Kanal 1+2: Kombi XLR/6,3 mm (Mic/Instrument)",
+    "Kanal 3: 6,3 mm Line + 3,5 mm Aux + Bluetooth",
+    "Funkempfänger für Stecksender (Zubehör)"
+   ],
+   "ausgaenge": [
+    "XLR Line Out"
+   ],
+   "frequenzgang_hz": {
+    "von": 62,
+    "bis": 17000,
+    "bedingung": "±3 dB"
+   },
+   "max_spl_db": {
+    "datenblatt": 109,
+    "gemessen": 105.3,
+    "messart": "Datenblatt: berechnet @ 1 m (Dauer 103 dB); gemessen: RTINGS-Labormessung „SPL @ Max Volume“ (gleiches Verfahren für alle RTINGS-Werte, untereinander vergleichbar, nicht mit Datenblatt-Werten)"
+   },
+   "leistung_w": {
+    "wert": null,
+    "art": "nicht belegt"
+   },
+   "effekte_eingebaut": "Hall, ToneMatch-Voreinstellungen (App)",
+   "gewicht_kg": 6.5,
+   "preis_neu_ca_eur": [
+    659,
+    699
+   ],
+   "preis_hinweis": "Preisvergleich ab 679 €; Sets 659–709 €",
+   "autark": "Akku 5–11 h; Laden zu Hause am Netz.",
+   "staerken": [
+    "laut für 6,5 kg (Messung 105 dB)",
+    "Funksender ohne Kabel",
+    "3 Kanäle"
+   ],
+   "schwaechen": [
+    "teuer",
+    "Bass ab ca. 62 Hz",
+    "Phantomspeisung nicht belegt"
+   ],
+   "quellen": [
+    "https://boseprofessional.com/en_us/products/portable/s1/s1_pro_system.html",
+    "https://www.bhphotovideo.com/c/product/1800822-REG/bose_s1_pro_wireless_pa.html",
+    "https://www.rtings.com/speaker/tools/compare/bose-s1-pro-plus-bose-s1-pro-system/40656/6982",
+    "https://preisvergleich.heise.de/bose-s1-pro-a2966632.html?va=b"
+   ],
+   "sicherheit": [
+    "über 100 dB: Gehörschutz"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Bose+S1+Pro%2B",
+   "gebraucht_ca_eur": [
+    360,
+    520
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "soundboks_go",
+   "gruppe": "akku_pa",
+   "name": "Soundboks Go",
+   "typ_generisch": "Akku-Partybox mit Wechselakku",
+   "akku": {
+    "vorhanden": true,
+    "art": "99 Wh LiFePO4, wechselbar",
+    "laufzeit_h": {
+     "leise": 40,
+     "vollgas": 10
+    },
+    "hinweis": "Herstellerangabe"
+   },
+   "laden": {
+    "usb_c": true,
+    "netzteil_noetig": null,
+    "text": "USB-C (Laden, auch im Betrieb; Ladeausgang). Netzteil teils nicht im Lieferumfang. Ladezeit 2–3,5 h je Quelle."
+   },
+   "bluetooth": "ja",
+   "eingaenge": [
+    "3,5-mm-Klinke",
+    "Bluetooth"
+   ],
+   "frequenzgang_hz": {
+    "von": null,
+    "bis": null,
+    "bedingung": "nicht belegt"
+   },
+   "max_spl_db": {
+    "datenblatt": 121,
+    "gemessen": 106.6,
+    "messart": "Datenblatt: Herstellerangabe (Support nennt 119 dB); gemessen: RTINGS-Labormessung „SPL @ Max Volume“ (gleiches Verfahren für alle RTINGS-Werte, untereinander vergleichbar, nicht mit Datenblatt-Werten)"
+   },
+   "leistung_w": {
+    "wert": null,
+    "art": "nicht belegt"
+   },
+   "effekte_eingebaut": "keine",
+   "gewicht_kg": 9.2,
+   "preis_neu_ca_eur": [
+    499,
+    699
+   ],
+   "preis_hinweis": "UVP 699 €, Bestpreis-Aktion 499 €; Nachfolger Soundboks Mix seit März 2026 – Go läuft aus",
+   "autark": "Am besten zu laden von allen Großen: USB-C – mit großer PD-Powerbank nachladbar (Leistung der Bank beachten).",
+   "staerken": [
+    "lauteste gemessene Box hier",
+    "LiFePO4 (robuste Zellchemie)",
+    "USB-C"
+   ],
+   "schwaechen": [
+    "KEIN Mikrofon-/Instrumenteneingang – nur mit Mischpult davor",
+    "9,2 kg"
+   ],
+   "quellen": [
+    "https://www.thomannmusic.com/soundboks_go.htm",
+    "https://soundboks.zendesk.com/hc/en-gb/articles/4848453124892-Acoustic-Soundboks-Go",
+    "https://comparisontabl.es/bluetooth-speakers/soundboks-go/",
+    "https://www.rtings.com/speaker/tools/compare/ultimate-ears-hyperboom-vs-soundboks-go/10002/32579",
+    "https://hifi.de/news/soundboks-mix-bald-im-handel-beliebter-festival-lautsprecher-wird-kompakter-265588",
+    "https://soundboks.com/products/soundboks-go-refurbished"
+   ],
+   "sicherheit": [
+    "über 100 dB: Gehörschutz",
+    "99 Wh: gerade noch unter typischer Flug-Grenze 100 Wh – Airline fragen"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Soundboks+Go",
+   "gebraucht_ca_eur": [
+    270,
+    520
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "ue_hyperboom",
+   "gruppe": "akku_pa",
+   "name": "Ultimate Ears HYPERBOOM",
+   "typ_generisch": "Große Bluetooth-Partybox mit Klinke",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion, eingebaut",
+    "laufzeit_h": {
+     "max_angabe": 24
+    },
+    "hinweis": "Laden ca. 2,6 h"
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": true,
+    "text": "Laden mit Netzteil; USB-Ladeausgang (ältere Version USB-A, Version 2024 USB-C)"
+   },
+   "bluetooth": "ja, 2 Quellen gleichzeitig",
+   "eingaenge": [
+    "3,5-mm-Klinke",
+    "optisch",
+    "2× Bluetooth"
+   ],
+   "frequenzgang_hz": {
+    "von": 45,
+    "bis": 20000,
+    "bedingung": "Herstellerangabe"
+   },
+   "max_spl_db": {
+    "datenblatt": 100,
+    "gemessen": 98.3,
+    "messart": "Datenblatt: 100 dBC; gemessen: RTINGS-Labormessung „SPL @ Max Volume“ (gleiches Verfahren für alle RTINGS-Werte, untereinander vergleichbar, nicht mit Datenblatt-Werten)"
+   },
+   "leistung_w": {
+    "wert": null,
+    "art": "nicht belegt"
+   },
+   "effekte_eingebaut": "keine",
+   "gewicht_kg": 5.9,
+   "preis_neu_ca_eur": [
+    349,
+    450
+   ],
+   "preis_hinweis": "Start 399 €, Neuauflage 449,99 €, Händler 349–397 €",
+   "autark": "24 h Akku; Laden zu Hause.",
+   "staerken": [
+    "lange Laufzeit",
+    "Klinke + optisch"
+   ],
+   "schwaechen": [
+    "kein Mikrofoneingang",
+    "bei offener Anschlussklappe nicht mehr spritzwassergeschützt"
+   ],
+   "quellen": [
+    "https://www.logitech.com/en-us/products/speakers/bluetooth-speakers/hyperboom.html",
+    "https://soundguys.com/ue-hyperboom-review-a-bigger-boom-29240",
+    "https://www.computerbase.de/2021-03/ultimate-ears-hyperboom-test/",
+    "https://www.ifun.de/lautsprecher-flaggschiff-hyperboom-von-ultimate-ears-aufgefrischt-192890/"
+   ],
+   "sicherheit": [
+    "Li-Ion: Hitze meiden"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Ultimate+Ears+HYPERBOOM",
+   "gebraucht_ca_eur": [
+    190,
+    340
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "marshall_bromley750",
+   "gruppe": "akku_pa",
+   "name": "Marshall Bromley 750",
+   "typ_generisch": "Große Akku-Partybox mit Mikrofon-/Instrumenteneingang",
+   "akku": {
+    "vorhanden": true,
+    "art": "Li-Ion",
+    "laufzeit_h": {
+     "max_angabe": 40
+    },
+    "hinweis": "Herstellerangabe"
+   },
+   "laden": {
+    "usb_c": null,
+    "netzteil_noetig": null,
+    "text": "Ladeweg nicht belegt"
+   },
+   "bluetooth": "ja",
+   "eingaenge": [
+    "Kombibuchsen für Mikrofon/Instrument",
+    "weitere Anschlüsse laut Tests (Details nicht belegt)"
+   ],
+   "frequenzgang_hz": {
+    "von": 20,
+    "bis": 20000,
+    "bedingung": "meist so angegeben, eine Quelle 30 Hz"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": [
+     442,
+     500
+    ],
+    "art": "Quellen uneinheitlich"
+   },
+   "effekte_eingebaut": "nicht belegt",
+   "gewicht_kg": 23.9,
+   "preis_neu_ca_eur": null,
+   "preis_hinweis": "Start 1.299 $ / 899 £; Euro nicht belegt; UK-Aktion 449 £",
+   "autark": "40 h Akku – aber 24 kg.",
+   "staerken": [
+    "Mikrofon/Instrument",
+    "sehr lange Laufzeit",
+    "IP54"
+   ],
+   "schwaechen": [
+    "24 kg – für Straßenmusik zu Fuß kaum tragbar"
+   ],
+   "quellen": [
+    "https://www.rollingstone.co.uk/music/marshall-bromley-750-review-57140/",
+    "https://www.tomsguide.com/audio/bluetooth-speakers/marshall-bromley-750-review",
+    "https://www.techradar.com/audio/wireless-bluetooth-speakers/marshall-bromley-750-review"
+   ],
+   "sicherheit": [
+    "24 kg: zu zweit tragen / Rollen nutzen",
+    "über 100 dB: Gehörschutz"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Marshall+Bromley+750",
+   "gebraucht_ca_eur": null,
+   "gebraucht_hinweis": "keine Daten – Kleinanzeigen/Reverb ansehen"
+  },
+  {
+   "id": "iloud_micro_monitor",
+   "gruppe": "netz_studio",
+   "name": "IK Multimedia iLoud Micro Monitor (Paar)",
+   "typ_generisch": "Mini-Studiomonitore (Paar)",
+   "akku": {
+    "vorhanden": false,
+    "art": "KEIN Akku (anders als das ältere Ur-iLoud)",
+    "laufzeit_h": null,
+    "hinweis": ""
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": true,
+    "text": "externes Netzteil im Paket"
+   },
+   "bluetooth": "ja",
+   "eingaenge": [
+    "3,5-mm-Klinke",
+    "Cinch"
+   ],
+   "frequenzgang_hz": {
+    "von": 55,
+    "bis": 20000,
+    "bedingung": "−3 dB (−10 dB: 45 Hz–22 kHz)"
+   },
+   "max_spl_db": {
+    "datenblatt": null,
+    "gemessen": null,
+    "messart": "nicht belegt"
+   },
+   "leistung_w": {
+    "wert": 50,
+    "art": "RMS gesamt (bi-amp)"
+   },
+   "effekte_eingebaut": "keine",
+   "gewicht_kg": 1.72,
+   "preis_neu_ca_eur": [
+    198,
+    324
+   ],
+   "preis_hinweis": "Aktion 198 € (weiß, bis 30.11.2026), sonst ca. 249–324 €",
+   "autark": "Nur über das Netzteil. Ohne Netz: Spannung, Strom und Polarität vom Original-Netzteil ablesen und ein passendes USB-C-PD-Auslösekabel wählen – sonst Powerstation mit Steckdose.",
+   "staerken": [
+    "Stereo, linear, guter Bass für die Größe",
+    "Bluetooth"
+   ],
+   "schwaechen": [
+    "kein Akku",
+    "für draußen nicht gebaut"
+   ],
+   "quellen": [
+    "https://www.musicradar.com/news/tech/first-look-ik-multimedia-iloud-micro-monitor-642680",
+    "https://www.fullcompass.com/prod/521899-ik-multimedia-iloud-micro-monitor-ultra-compact-high-quality-sold-in-pairs",
+    "https://www.ikmultimedia.com/products/iloudmm/index.php?p=specs",
+    "https://www.mydealz.de/deals/ik-multimedia-iloud-micro-aktive-zweiweg-monitore-limitierte-weisse-sonderserie-50w-rms-56-bit-dsp-tisch-o-monitorstanderaufstellung-2865449"
+   ],
+   "sicherheit": [
+    "Netzteil-Nachbau nur mit passender Spannung und Polarität"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=IK+Multimedia+iLoud+Micro+Monitor",
+   "gebraucht_ca_eur": [
+    110,
+    240
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "iloud_micro_monitor_pro",
+   "gruppe": "netz_studio",
+   "name": "IK Multimedia iLoud Micro Monitor Pro",
+   "typ_generisch": "Mini-Studiomonitor mit Einmess-Funktion",
+   "akku": {
+    "vorhanden": false,
+    "art": "KEIN Akku",
+    "laufzeit_h": null,
+    "hinweis": ""
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": true,
+    "text": "internes Netzteil: Netzkabel 230 V"
+   },
+   "bluetooth": "nein (laut Tests entfallen)",
+   "eingaenge": [
+    "Kombi XLR/6,3 mm",
+    "Cinch"
+   ],
+   "frequenzgang_hz": {
+    "von": 50,
+    "bis": 20000,
+    "bedingung": "±2 dB, Bass bis 42 Hz"
+   },
+   "max_spl_db": {
+    "datenblatt": 94,
+    "gemessen": null,
+    "messart": "Dauer 94 dB, Spitze 107,3 dB je Box, Freifeld 1 m, rosa Rauschen (Herstellerangabe; ein Test nennt 109 dB Spitze)"
+   },
+   "leistung_w": {
+    "wert": 50,
+    "art": "RMS Klasse-D je Box"
+   },
+   "effekte_eingebaut": "keine (Raumeinmessung)",
+   "gewicht_kg": 1.37,
+   "gewicht_hinweis": "je Box",
+   "preis_neu_ca_eur": [
+    489,
+    560
+   ],
+   "preis_hinweis": "Paar; einzeln ca. 280–339 €; B-Ware bei Thomann",
+   "autark": "Nur mit 230-V-Steckdose (Powerstation mit Wechselrichter). Eine USB-Powerbank reicht nicht.",
+   "staerken": [
+    "sehr genau, tiefster Bass hier unter den Mini-Boxen",
+    "XLR"
+   ],
+   "schwaechen": [
+    "kein Akku, kein Bluetooth",
+    "teuer für unterwegs"
+   ],
+   "quellen": [
+    "https://www.soundonsound.com/reviews/ik-multimedia-iloud-micro-monitor-pro",
+    "https://www.kvraudio.com/ik-multimedia-iloud-micro-pro-review",
+    "https://www.gearnews.com/?p=192989",
+    "https://www.thomann.co.uk/ik_multimedia_iloud_micro_monitor_pro.htm",
+    "https://www.musicstore.de/en_DE/EUR/IK-Multimedia-iLoud-Micro-Monitor-PRO-Pair-Bundle/art-PCM0018183-000"
+   ],
+   "sicherheit": [
+    "Wechselrichter-Strom: nur Powerstation mit sauberem Sinus"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=IK+Multimedia+iLoud+Micro+Monitor+Pro",
+   "gebraucht_ca_eur": [
+    270,
+    420
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  },
+  {
+   "id": "yamaha_stagepas_1k_mk2",
+   "gruppe": "netz_studio",
+   "name": "Yamaha STAGEPAS 1K mkII",
+   "typ_generisch": "Säulen-PA mit Subwoofer und Mischpult (nur Netz)",
+   "akku": {
+    "vorhanden": false,
+    "art": "KEIN Akku",
+    "laufzeit_h": null,
+    "hinweis": ""
+   },
+   "laden": {
+    "usb_c": false,
+    "netzteil_noetig": true,
+    "text": "230 V; Aufnahme 25 W Leerlauf, 91 W bei 1/8 Leistung"
+   },
+   "bluetooth": "ja (Händlerangabe)",
+   "eingaenge": [
+    "5 Kanäle: 3× mono + 1× stereo (Mischpult eingebaut)"
+   ],
+   "ausgaenge": [
+    "Link Out",
+    "Monitor Out"
+   ],
+   "frequenzgang_hz": {
+    "von": 37,
+    "bis": 20000,
+    "bedingung": "−10 dB"
+   },
+   "max_spl_db": {
+    "datenblatt": 125,
+    "gemessen": null,
+    "messart": "Herstellerangabe"
+   },
+   "leistung_w": {
+    "wert": 1100,
+    "art": "dynamisch (Sub 500 W + Säule 600 W)"
+   },
+   "effekte_eingebaut": "nicht belegt",
+   "gewicht_kg": 23.0,
+   "preis_neu_ca_eur": [
+    1090,
+    1120
+   ],
+   "preis_hinweis": "ca. 916–940 € netto beim Händler; Hersteller-Cashback bis 400 € (04.11.2026–13.01.2027)",
+   "autark": "Nur mit Powerstation (230 V). Rechnung: 1 kWh ÷ 91 W (1/8 Leistung) ≈ 11 h, mit Wechselrichter-Verlust eher 9 h; lauter = kürzer. Vorher testen.",
+   "staerken": [
+    "mit Abstand am lautesten (125 dB)",
+    "Bass bis 37 Hz",
+    "Mischpult eingebaut"
+   ],
+   "schwaechen": [
+    "kein Akku",
+    "23 kg",
+    "teuer"
+   ],
+   "quellen": [
+    "https://europe.yamaha.com/en/audio/portable-pa/products/portable-pa-systems/stagepas-1k-mkii/",
+    "https://uk.yamaha.com/en/business/audio/products/portable-pa-systems/stagepas-1k-mkii/specs.html",
+    "https://www.kirstein.de/en/Live-Studio/PA-Systems-Speaker/Column-Systems/Yamaha-Stagepas-1K-mkII.html",
+    "https://www.thomann.de/be/yamaha_stagepas_1k_mk2.htm"
+   ],
+   "sicherheit": [
+    "125 dB: Gehörschaden-Gefahr – nie direkt davor stehen",
+    "Säule sicher stecken, nicht im Wind kippen lassen"
+   ],
+   "amazon_suche": "https://www.amazon.de/s?k=Yamaha+STAGEPAS+1K+mkII",
+   "gebraucht_ca_eur": [
+    600,
+    840
+   ],
+   "gebraucht_hinweis": "Schätzung nach Faustregel (55–75 % vom Neupreis), keine Marktdaten"
+  }
+ ],
+ "einordnung": {
+  "lautstaerke_lesen": {
+   "titel": "So liest man die dB-Werte",
+   "punkte": [
+    "Nur Werte mit gleicher Messart vergleichen: Die RTINGS-Werte sind untereinander vergleichbar, Datenblatt-Spitzenwerte (peak) liegen meist deutlich höher als Dauerwerte.",
+    "+10 dB wirkt etwa doppelt so laut; +3 dB = doppelte Leistung (z. B. zwei gleiche Boxen).",
+    "Im Freien fällt der Pegel je Abstandsverdopplung um ca. 6 dB (Punktquelle): 94 dB in 1 m → ca. 80 dB in 5 m → ca. 74 dB in 10 m (reine Rechnung)."
+   ],
+   "rtings_rangliste": [
+    {
+     "id": "soundboks_go",
+     "db": 106.6
+    },
+    {
+     "id": "bose_s1_pro_plus",
+     "db": 105.3
+    },
+    {
+     "id": "ue_hyperboom",
+     "db": 98.3
+    },
+    {
+     "id": "minirig4",
+     "db": 93.5
+    },
+    {
+     "id": "soundcore_boom2",
+     "db": 90.9
+    },
+    {
+     "id": "marshall_middleton2",
+     "db": 86.9
+    }
+   ],
+   "quellen": [
+    "https://www.rtings.com/speaker/tests/sound/dynamics"
+   ]
+  },
+  "minirig_vs_iloud": {
+   "titel": "Mini-Rig-Box gegen Mini-Studiomonitore",
+   "klang": "Die Studiomonitore sind Stereo (2 Boxen) und auf neutralen Klang abgestimmt; die Mini-Rig-Box ist eine einzelne Mono-Box mit einem 70-mm-Treiber.",
+   "bass": "Monitore reichen tiefer: 55 Hz (−3 dB, Standard) bzw. 50 Hz ±2 dB bis 42 Hz (Pro). Mini Rig 4: ab 60 Hz; mehr Bass nur mit Zusatz-Subwoofer (38–150 Hz).",
+   "lautstaerke": "Ähnliche Klasse: Mini Rig 4 gemessen 93,5 dB (RTINGS), Monitor Pro 94 dB Dauer je Box laut Hersteller (anderes Verfahren). Ein Paar bringt rechnerisch ca. 3 dB mehr. Keine der beiden beschallt eine Straße.",
+   "unterwegs": "Hier gewinnt die Mini-Rig-Box klar: Akku, USB-C, 0,6 kg. Beide Monitor-Modelle haben KEINEN Akku (Standard: externes Netzteil, Pro: 230-V-Netzkabel und kein Bluetooth).",
+   "fazit": "Als Ersatz für die Monitore unterwegs taugt die Mini-Rig-Box zum Üben und für wenige Zuhörer. Zwei verkettete Boxen geben etwas mehr Pegel; für Tiefbass braucht es den Subwoofer – dann kostet es fast so viel wie eine Akku-PA."
+  },
+  "minirig_vs_cubes": {
+   "titel": "Mini-Rig-Box gegen die Straßenverstärker (Cubes)",
+   "eingaenge": "Mini Rig: nur 3,5-mm-Klinke. Cubes: Mikrofon (XLR bei EX und MINI), Instrument/Gitarre, Line – man braucht kein Mischpult.",
+   "effekte": "Mini Rig: keine. Cubes: Hall, Delay, Chorus, Verstärkerklänge; CUBE Street II zusätzlich Looper.",
+   "strom": "Mini Rig: Li-Ion per USB-C. CUBE Street MINI: eingebauter NiMH-Akku per USB-C (5 V, 2 A). CUBE Street II/EX, MOBILE CUBE, MICRO CUBE GX: AA-Zellen – NiMH-AA kann man mit einem USB-Ladegerät aus der Powerbank nachladen und einen Ersatzsatz mitnehmen.",
+   "welcher_mini_cube": "Mit „Mini-Cube“ ist wahrscheinlich der neue CUBE Street MINI gemeint (10 W, USB-C, XLR-Mic + Instrument + Bluetooth). Ältere kleine Modelle: MOBILE CUBE (5 W Stereo, AA) und MICRO CUBE GX (3-W-Gitarrenverstärker, eingestellt).",
+   "fazit": "Wer singt oder ein Instrument direkt anschließt, ist mit einem Cube besser bedient. Wer schon Mischpult und Effektgerät hat, braucht nur eine Box mit Line-Eingang – dann zählt Lautstärke pro Kilo."
+  },
+  "strassenzug": {
+   "titel": "Was reicht für einen kleinen Straßenzug?",
+   "reicht": [
+    "mackie_thump_go",
+    "jbl_eon_one_compact",
+    "bose_s1_pro_plus",
+    "soundboks_go",
+    "roland_cube_street_ex"
+   ],
+   "knapp": [
+    "ue_hyperboom",
+    "boss_cube_street2",
+    "cube_street_mini"
+   ],
+   "nicht": [
+    "minirig4",
+    "marshall_middleton2",
+    "soundcore_boom2",
+    "iloud_micro_monitor",
+    "iloud_micro_monitor_pro"
+   ],
+   "text": "Für Straße und Platz braucht es die 105–115-dB-Klasse (Akku-PA) oder den 50-W-CUBE Street EX. Mini-Boxen reichen für wenige Meter. Achtung: In vielen Städten sind Verstärker bei Straßenmusik ohnehin verboten (siehe Regeln).",
+   "hinweis": "Für den CUBE Street EX gibt es keinen dB-Wert im Datenblatt; Einstufung nach Leistung (50 W, 2× 8 Zoll) und Bauzweck."
+  },
+  "setup_effekt_mischpult_box": {
+   "titel": "Effektgerät → Mischpult → Box: was passt?",
+   "regel": "Die Box braucht einen Line-Eingang (6,3-mm-Klinke oder XLR). Effekte und Mikrofon macht dann das Mischpult.",
+   "empfehlungen": [
+    {
+     "rang": 1,
+     "id": "jbl_eon_one_compact",
+     "warum": "2 Kombi-Eingänge mit Phantomspeisung + Hi-Z + Aux, Effekte, 12 h Wechselakku, USB-Ladebuchsen; ersetzt notfalls das Mischpult."
+    },
+    {
+     "rang": 2,
+     "id": "mackie_thump_go",
+     "warum": "Am günstigsten laut (115 dB Spitze, ca. 330–380 €), 2 Kombi-Eingänge, Wechselakku."
+    },
+    {
+     "rang": 3,
+     "id": "roland_cube_street_ex",
+     "warum": "Stereo-Line-Eingang, 4 Kanäle, läuft mit AA-Zellen, für Straße gebaut; 7,4 kg."
+    },
+    {
+     "rang": 4,
+     "id": "bose_s1_pro_plus",
+     "warum": "Leicht für die Lautstärke (6,5 kg, gemessen 105 dB), Funksender; teurer."
+    },
+    {
+     "rang": "klein",
+     "id": "cube_street_mini",
+     "warum": "Budget/klein: lädt per USB, Line über 6,3 mm L/R – aber nur 10 W."
+    },
+    {
+     "rang": "klein",
+     "id": "minirig4",
+     "warum": "Kleinste Lösung: Mischpult-Kopfhörer-/Line-Ausgang per Kabel 6,3 mm → 3,5 mm; Pegel am Pult niedrig beginnen."
+    }
+   ],
+   "kabel": [
+    "Mischpult Main Out (6,3 mm oder XLR) → Box Line In: symmetrisches Kabel gleicher Stecker",
+    "zur Mini-Box: Kabel 6,3 mm Klinke → 3,5 mm Klinke (bzw. 2× 6,3 mm mono → 3,5 mm stereo)",
+    "Soundboks Go: nur 3,5 mm – dafür ebenfalls 6,3 → 3,5 mm"
+   ]
+  },
+  "warum_teuer": {
+   "titel": "Warum sind solche Boxen teuer?",
+   "hinweis": "Allgemeine Einordnung, keine Kostenaufstellung eines Herstellers.",
+   "punkte": [
+    "Akku: Zellen, Schutzelektronik und Transport-Prüfung kosten; Wechselakkus kommen extra (z. B. Ersatzakku ca. 159 $).",
+    "Treiber: Neodym-Magnete, Hochtöner mit Druckkammer bei PA-Boxen.",
+    "Klasse-D-Verstärker mit Klangprozessor und Begrenzer, damit nichts kaputt geht.",
+    "Robustes, wetterfestes Gehäuse (IP-Schutz), Griffe, Gitter.",
+    "Kleine Stückzahlen im Musikerbereich statt Millionen wie bei Wohnzimmer-Boxen; dazu Händlerspanne und Service."
+   ]
+  },
+  "wo_guenstig": {
+   "titel": "Wo man sie günstiger bekommt",
+   "punkte": [
+    {
+     "text": "B-Ware/Retouren der Musikhändler (z. B. Retoure „sehr gut“, B-Stock) – volle Garantie.",
+     "quellen": [
+      "https://www.kirstein.de/en/Bargains-Accessories-Guitar-Bass/Roland-Cube-Street-EX-Battery-Powered-Stereo-Amplifier-Return-Condition-Very-Good.html",
+      "https://www.thomann.co.uk/roland_cube_street_mini_b_stock.htm"
+     ]
+    },
+    {
+     "text": "Generalüberholt direkt vom Hersteller.",
+     "quellen": [
+      "https://soundboks.com/products/soundboks-go-refurbished",
+      "https://www.soundcore.com/eu/products/a3138011-f0"
+     ]
+    },
+    {
+     "text": "Auslaufmodell, wenn der Nachfolger kommt (Soundboks Go → Mix seit März 2026).",
+     "quellen": [
+      "https://hifi.de/news/soundboks-mix-bald-im-handel-beliebter-festival-lautsprecher-wird-kompakter-265588"
+     ]
+    },
+    {
+     "text": "Aktionen und Cashback: Black Friday (z. B. Monitore 198 € bis 30.11.2026), Hersteller-Cashback bis 13.01.2027, Prime Day.",
+     "quellen": [
+      "https://www.mydealz.de/deals/ik-multimedia-iloud-micro-aktive-zweiweg-monitore-limitierte-weisse-sonderserie-50w-rms-56-bit-dsp-tisch-o-monitorstanderaufstellung-2865449",
+      "https://www.thomann.de/be/yamaha_stagepas_1k_mk2.htm"
+     ]
+    },
+    {
+     "text": "Preisverlauf beobachten und Wecker stellen.",
+     "quellen": [
+      "https://geizhals.de",
+      "https://www.billiger.de",
+      "https://preisvergleich.heise.de"
+     ]
+    },
+    {
+     "text": "Gebraucht (Kleinanzeigen, Reverb): Akkuzustand und Ladegerät prüfen, vor Ort laut anspielen.",
+     "quellen": [
+      "https://reverb.com"
+     ]
+    }
+   ]
+  },
+  "strassenmusik_regeln": {
+   "titel": "Straßenmusik: vorher Regeln prüfen",
+   "text": "Jede Stadt regelt das selbst. Häufig: Genehmigung, feste Zeiten, Standortwechsel – und oft Verbot von Verstärkern und Lautsprechern.",
+   "beispiele": [
+    {
+     "ort": "München",
+     "regel": "Genehmigung für Fußgängerzone/Innenstadt, sichtbar tragen; Verstärker nicht genehmigungsfähig",
+     "quelle": "https://stadt.muenchen.de/service/info/1063644/"
+    },
+    {
+     "ort": "Berlin (Friedrichshain-Kreuzberg)",
+     "regel": "verstärkte Straßenmusik nicht genehmigungsfähig; abgestellte Verstärker gelten als Sondernutzung",
+     "quelle": "https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/umwelt-und-naturschutzamt/verwaltung/artikel.1532755.php"
+    },
+    {
+     "ort": "Nürnberg",
+     "regel": "Verstärker und verstärkte Instrumente nicht erlaubt",
+     "quelle": "https://www.nuernberg.de/imperia/md/liegenschaftsamt/dokumente/la_4/merkblattstrassenmusikdeutsch.pdf"
+    },
+    {
+     "ort": "Augsburg",
+     "regel": "Lautsprecher/Verstärker verboten, feste Spielzeiten",
+     "quelle": "https://Augsburg.de/fileadmin/user_upload/buergerservice_rathaus/buergerservice/bittedanke/181112_Strassenmusiker_screen.pdf"
+    },
+    {
+     "ort": "Konstanz",
+     "regel": "nach spätestens 1 Stunde mindestens 150 m weiterziehen",
+     "quelle": "https://konstanz.de/site/Konstanz/get/params_E466756442_Dattachment/137161/Flyer%20Stra%C3%9Fenmusik%20Deutsch.pdf"
+    }
+   ],
+   "tipp": "Beim Ordnungsamt der eigenen Stadt nachfragen; Ratgeber:",
+   "ratgeber": "https://www.bonedo.de/artikel/strassenmusik-was-muss-man-beachten/"
+  }
+ }
+}

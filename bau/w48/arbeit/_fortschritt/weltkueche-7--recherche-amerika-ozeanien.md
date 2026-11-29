@@ -21,3 +21,6 @@ zutaten als "menge|einheit|zutat", quellen als "titel|url", beruehmte_versionen 
 - _recherche-ao/bauen.py baut Ziel-JSON + prüft; _recherche-ao/holen.py holt Wiki-Text (wiki/)
 ## Nächster Schritt
 Wiki-Auszüge Pazifik/Karibik holen, dann Länder schreiben (Reihenfolge: US, MX, BR, PE, AR, CA, ... Pazifik).
+## Stand 12:40 (nach Neustart)
+- bauen.py läuft fehlerfrei: 49 Länder, 105 neue Gerichte, 5 Korrekturen, 7 weltberühmt neu. Ziel-JSON existiert.
+- Jetzt: URL-Prüfung (Skript _recherche-ao/urlpruef.py), Ergebnis in _recherche-ao/urls.txt

@@ -12,3 +12,6 @@ Arbeitsordner: scratchpad/arbeit/foto (App). Tests: scratchpad/bw-test/plan10 (+
 - Schärfe: Bildmaßstab-Bänder struktur/kontur in mehrband, Lupe 1:1 automatisch (gl.js rendereAusschnitt, app.js Lupe)
 ## Stand
 - nächster Schritt: A1 + grenze.js
+- [x] A1 Anker (gl.js FS_WAECHTER Zeile 109 + labor.js gamutOk Zeile 323): min(q.x, cbrt(g)) statt mix(q.x,0.5,0.6)
+- [x] grenze.js geschrieben (tonPruefung, bewerte, erlaubt, sucheStaerke, zwischen, zwischenSchritte, pruefArt, pruefungFuer, grenzText) – noch nicht node --check / nicht eingebunden
+- (12:40 Neustart nach Unterbrechung; weiter mit: node --check grenze.js, Einbau app.js)

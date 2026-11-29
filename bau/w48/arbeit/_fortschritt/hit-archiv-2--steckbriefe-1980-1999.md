@@ -30,3 +30,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - Genres kanonisiert, jahr1-Fix (1970s), Fallbacks unsicher. Nächster Schritt: Endprüfung (JSON, Felder, Stichproben), Bericht
 - ERGEBNIS: arbeit/musik/daten/kuenstler-1980-1999.json (baue.py), pruefe.py ok (1 Hinweis: Baddiel/Three Lions ohne DE-Beleg). Fußnoten-/Wiederveröffentlichungs-Hinweise ergänzt. FERTIG bis auf Bericht
 - Endstand: 387 Interpreten, 379 geprüft, 8 aus_wissen, 47 mit Einstiegsdatum, 88 schon vor 1980 erfolgreich, 74 offizielle Videolinks. Bericht übergeben.
+- Neustart-Lauf: Ergebnis erneut geprüft (JSON ok, pruefe.py 1 Hinweis), Bericht erneut übergeben.
