@@ -345,7 +345,7 @@
   function startChip(n) {
     // neu (28.11.2026): Most Wanted unter Alarm bzw. heutiges Advent-Türchen holen ihren Bereich einmal nach vorn
     if (n.neu) {
-      const mwSig = n.most ? [...n.most.reihen.flatMap(r => r.filme), ...n.most.serien.flatMap(x => x.staffeln)].filter(t => t.unterAlarm).map(t => `${t.id}@${t.preis}`).sort().join('|') : '';
+      const mwSig = n.most ? [...n.most.reihen.flatMap(r => r.filme), ...n.most.serien.flatMap(x => x.staffeln)].filter(alarmFehlt).map(t => `${t.id}@${t.preis}`).sort().join('|') : '';
       if (mwSig && mwSig !== lies(GESEHEN_MW, '')) { merk(GESEHEN_MW, mwSig); return 'most'; }
       const heute = tagKey(Date.now());
       if (n.advent && n.advent.tage[heute] && lies(GESEHEN_ADVENT, '') !== heute && sichtbar(n).some(([k]) => k === 'advent')) { merk(GESEHEN_ADVENT, heute); return 'advent'; }
@@ -404,8 +404,10 @@
     if (t.raum && !t.fehlt) marken.push(`<span class="fi-marke">Apple TV: ${esc(t.raum)}</span>`);
     // Most Wanted (28.11.2026): Status im Store und Alarm; Sammlung: „habe ich“ (mit Haken nebenan steht es am Haken)
     if (chip === 'most' && !t.fehlt && STATUS(t)) marken.push(`<span class="fi-marke fi-grau">${esc(STATUS(t))}</span>`);
-    if (t.unterAlarm && !t.fehlt) marken.push('<span class="fi-marke fi-warm">unter Alarm</span>');
-    if (!mitHaken && chip !== 'sammlung' && besitzt(t)) marken.push('<span class="fi-marke fi-grau">habe ich</span>');
+    const hab = chip !== 'sammlung' && besitzt(t);
+    if (t.unterAlarm && !t.fehlt && !hab) marken.push('<span class="fi-marke fi-warm">unter Alarm</span>');
+    if (hab && !mitHaken) marken.push('<span class="fi-marke fi-grau">habe ich</span>');
+    else if (hab && chip === 'most' && t.unterAlarm && !t.fehlt) marken.push('<span class="fi-marke fi-grau">hast du schon</span>');
     const preis = t.fehlt ? ''
       : t.preis != null ? `<span class="fi-preis">${esc(euro(t.preis))}</span>`
       : `<span class="fi-preis fi-ohnepreis">${t.leihe != null ? `nur leihen: ${esc(euro(t.leihe))}` : 'gerade nicht zu kaufen'}</span>`;
@@ -570,13 +572,37 @@
   // Import: das Skript im <head> von index.html nimmt das Fragment sofort aus der Adresse und legt die Titel hier ab. Nie im Repo,
   // nie an einen Server. Vergleich über den Titel (klein, ohne Satzzeichen/Artikel, römische Zahlen als Ziffer, Jahr in Klammern
   // als Jahr ±1) – ein Untertitel zählt nur, wenn auch das Jahr passt („Ghostbusters (1984)“ = „Ghostbusters – Die Geisterjäger“).
+  // Jahr laut Apple (Xander 29.11.2026): Apple nennt bei manchen Filmen das Jahr der Neuauflage/Restaurierung statt des Kinostarts
+  // (Kinostart 1994, Apple 1997; Kinostart 1988, Apple 2014). Ein Titel-Treffer zählt darum auch mit größerem
+  // Abstand – aber nur, wenn es kein anderer Film sein kann: der ganze Titel ist gleich (kein Untertitel-Treffer), Apples Jahr liegt
+  // NACH deinem (eine Neuauflage ist nie älter als der Film – das Original passt so nie auf dein Remake), im Titel steht kein Jahr
+  // („Titel (2019)“), deine Liste nennt den Titel nicht mit zwei Jahren, die Listen des Radars (Most Wanted, Reihen,
+  // Wunschliste) kennen ihn nur einmal (Original und Remake gleichen Namens stehen dort beide) und Katalog/Radar kennen nur
+  // EINEN Film dieses Namens (gleiche Apple-Nummer oder Jahre ±1 = derselbe Film). Kennt die Seite eine Apple-Nummer mit zwei
+  // Jahren (filme.json sagt per Wikidata 1994, der Katalog 1997), zählt jedes davon wie das eigene Jahr.
+  // Prüfung 29.11.2026: Katalog und Radar kennen nicht jeden Film (der Katalog hat nur, was bis 3,99 € kostet). Darum zusätzlich:
+  // nur Filme (keine Staffeln), nur dein Eintrag vor WEIT_VOR (bei neueren Filmen stimmt Apples Jahr in aller Regel ±1 – sonst
+  // schluckte ein kurzer Titel von 2014 jeden späteren gleichnamigen Film), nur wenn die Seite den Titel überhaupt kennt. Nimmst du einen
+  // solchen Treffer per Haken zurück, bleibt deine Zeile stehen; nur diese Apple-Nummer zählt nicht mehr (b.nicht, im Gerät).
+  const WEIT_VOR = 2006;
   const BESITZ = 'mein-vorteil-filme-besitz', BESITZ_NEU = 'mein-vorteil-filme-besitz-neu';
+  const ID_OK = /^[a-z]+:[\w.-]{1,40}$/i;
+  const HAB_IDS = 'mein-vorteil-filme-hab'; // Apple-Nummern der Filme, die du hast (nur dieses Gerät) – für die Start-Kachel der Seite
   const ROEM = { ii: '2', iii: '3', iv: '4', v: '5', vi: '6', vii: '7', viii: '8', ix: '9', x: '10' };
+  const TITEL_JAHR = /\((?:1[89]|20)\d\d\)/;
+  const NICHT_IM_STORE = /^(?:liste|wunsch):/; // Listen-Titel, die der Radar (noch) nicht im Store gefunden hat
+  const KEY_CACHE = new Map(); // besitzKey läuft für jede Karte und jeden Zähler – einmal je Titel rechnen
   function besitzKey(s) {
-    const w = String(s || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+    s = String(s || '');
+    const alt = KEY_CACHE.get(s);
+    if (alt !== undefined) return alt;
+    const w = s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
       .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\((?:1[89]|20)\d\d\)/g, ' ').replace(/&/g, ' und ')
       .replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean).map(x => ROEM[x] ?? x);
-    return (['der', 'die', 'das', 'the'].includes(w[0]) && w.length > 1 ? w.slice(1) : w).join(' ');
+    const k = (['der', 'die', 'das', 'the'].includes(w[0]) && w.length > 1 ? w.slice(1) : w).join(' ');
+    if (KEY_CACHE.size > 6000) KEY_CACHE.clear();
+    KEY_CACHE.set(s, k);
+    return k;
   }
   const hauptKey = s => besitzKey(String(s || '').split(/\s[–—-]\s|:\s/)[0]);
   /** Zeile („Jurassic Park (1993)“) -> { roh, k, h, j } */
@@ -586,38 +612,170 @@
     return r ? { roh: r, k: besitzKey(r), h: hauptKey(r), j: j ? Number(j[1]) : null } : null;
   }
   const besitzZeilen = text => String(text || '').split(/\r?\n|\||;/).map(x => x.trim()).filter(Boolean).slice(0, 3000);
+  /** Sammlung nach Titel-Schlüssel (schnell statt jede Karte gegen jede Zeile) + Titel, die du mit zwei Jahren eingetragen hast */
+  function besitzIndex(b) {
+    if (b.nachK) return b;
+    const nachK = new Map(), nachH = new Map(), jahre = new Map();
+    const dazu = (m, k, e) => { const a = m.get(k); if (a) a.push(e); else m.set(k, [e]); };
+    for (const e of b.liste || []) {
+      dazu(nachK, e.k, e); dazu(nachH, e.h, e);
+      if (e.j != null) dazu(jahre, e.k, e.j);
+    }
+    const doppelt = b.doppelt || new Set([...jahre].filter(([, js]) => js.some(j => js.some(x => Math.abs(x - j) > 1))).map(([k]) => k));
+    return Object.assign(b, { nachK, nachH, doppelt });
+  }
   function besitzLesen() {
     const d = lies(BESITZ, null);
     const roh = d && d.v === 1 && Array.isArray(d.roh) ? d.roh.filter(x => typeof x === 'string' && x.trim()).slice(0, 3000) : [];
-    return { roh, modus: d && d.modus === 'ausblenden' ? 'ausblenden' : 'markieren', liste: roh.map(besitzEintrag).filter(Boolean) };
+    // nicht: Apple-Nummern, die du per Haken zurückgenommen hast, obwohl nur „Jahr laut Apple“ sie deiner Zeile zuordnete
+    const nicht = new Set(d && d.v === 1 && Array.isArray(d.nicht) ? d.nicht.filter(x => typeof x === 'string' && ID_OK.test(x)).slice(-500) : []);
+    return besitzIndex({ roh, nicht, modus: d && d.modus === 'ausblenden' ? 'ausblenden' : 'markieren', liste: roh.map(besitzEintrag).filter(Boolean) });
   }
-  function besitzSchreiben(b) { merk(BESITZ, { v: 1, roh: b.roh, modus: b.modus }); S.b = besitzLesen(); }
-  function besitzDazu(zeilen) {
+  function besitzSchreiben(b) {
+    merk(BESITZ, { v: 1, roh: b.roh, modus: b.modus, ...(b.nicht && b.nicht.size ? { nicht: [...b.nicht].slice(-500) } : {}) });
+    S.b = besitzLesen(); habMerken();
+  }
+  function besitzDazu(zeilen, id) {
     const b = besitzLesen(), da = new Set(b.roh.map(x => x.toLowerCase()));
     let n = 0;
     for (const z of zeilen) { const r = String(z).trim().slice(0, 120); if (r && !da.has(r.toLowerCase())) { b.roh.push(r); da.add(r.toLowerCase()); n++; } }
+    if (id) b.nicht.delete(String(id));
     besitzSchreiben(b);
     return n;
   }
-  /** Hat Xander diesen Titel schon? (Film, Staffel; nicht Boxen) */
-  function besitzt(t, b = S.b) {
-    if (!b || !b.liste.length || !t || !t.titel || t.typ === 'box') return false;
-    const k = besitzKey(t.titel), h = hauptKey(t.titel);
-    const jahrOk = (e, streng) => (e.j == null || t.jahr == null ? !streng : Math.abs(e.j - t.jahr) <= 1);
-    return b.liste.some(e => (e.k === k && jahrOk(e, false)) || (e.k === h && h.length >= 4 && jahrOk(e, true)) || (e.h === k && e.h.length >= 4 && jahrOk(e, true)));
+  // --- Was Katalog und Radar kennen (für den Jahr-Abgleich oben): je Titel-Schlüssel die Filme im Store (Apple-Nummer, Jahr) und
+  // die Listen-Einträge des Radars, je Apple-Nummer alle bekannten Jahre. Neu gebaut, sobald sich Daten oder Katalog ändern.
+  const jahrVon = v => { const z = zahl(v); return z != null && z >= 1880 && z < 2100 ? Math.round(z) : null; };
+  function bekanntAus(titel, listen = []) {
+    const nachKey = new Map(), jahreId = new Map();
+    const dazu = (t, ausListe) => {
+      if (!t || typeof t.titel !== 'string' || t.typ === 'box') return;
+      const k = besitzKey(t.titel);
+      if (!k) return;
+      const id = String(t.id ?? ''), j = jahrVon(t.jahr), store = !!id && !NICHT_IM_STORE.test(id);
+      let x = nachKey.get(k);
+      if (!x) nachKey.set(k, x = { filme: [], listen: [] });
+      if (ausListe) x.listen.push({ id, j });
+      else if (store) x.filme.push({ id, j });
+      if (store && j != null) { const s = jahreId.get(id); if (s) s.add(j); else jahreId.set(id, new Set([j])); }
+    };
+    for (const t of titel) dazu(t, false);
+    for (const t of listen) dazu(t, true);
+    return { nachKey, jahreId };
   }
+  let BEK = null;
+  function bekannt() {
+    const kd = S.x && S.x.katalog && S.x.katalog.d ? S.x.katalog.d : null;
+    if (BEK && BEK.n === S.n && BEK.kd === kd) return BEK;
+    const titel = [], listen = [];
+    const n = S.n;
+    if (n) {
+      for (const arr of Object.values(n.gruppen)) titel.push(...arr);
+      listen.push(...(n.gruppen.wunsch || []));
+      if (n.most) for (const r of n.most.reihen) { titel.push(...r.filme); listen.push(...r.filme); }
+      if (n.most) for (const s of n.most.serien) titel.push(...s.staffeln);
+      for (const r of n.reihen) { titel.push(...r.filme); listen.push(...r.filme); }
+      if (n.advent) for (const arr of Object.values(n.advent.tage)) titel.push(...arr);
+    }
+    if (kd) {
+      titel.push(...(katalogArr('film') || []), ...(katalogArr('staffel') || []));
+      const bi = kd.boxInhalt && typeof kd.boxInhalt === 'object' ? kd.boxInhalt : {};
+      for (const arr of Object.values(bi)) for (const x of liste(arr)) if (x && typeof x.titel === 'string') titel.push({ id: x.id, titel: x.titel, jahr: x.jahr, typ: 'film' });
+    }
+    BEK = { n, kd, ...bekanntAus(titel, listen) };
+    return BEK;
+  }
+  /** Wie viele verschiedene Filme? Gleiche Apple-Nummer oder Jahr ±1 = derselbe; ohne Jahr (Tipp, Angebotsraum) nur, wenn sonst keiner */
+  function filmZahl(eintraege) {
+    let gruppen = [];
+    for (const e of eintraege) {
+      if (e.j == null && !e.id) continue;
+      const neu = { ids: new Set(e.id ? [e.id] : []), jahre: e.j != null ? [e.j] : [] };
+      gruppen = gruppen.filter(g => {
+        if (!((e.id && g.ids.has(e.id)) || (e.j != null && g.jahre.some(j => Math.abs(j - e.j) <= 1)))) return true;
+        g.ids.forEach(i => neu.ids.add(i)); neu.jahre.push(...g.jahre);
+        return false;
+      });
+      gruppen.push(neu);
+    }
+    return gruppen.filter(g => g.jahre.length).length || (gruppen.length ? 1 : 0);
+  }
+  /** alle Jahre eines Titels: sein eigenes und die, mit denen die Seite dieselbe Apple-Nummer sonst kennt */
+  function jahreVon(t, bek) {
+    const j0 = jahrVon(t.jahr), s = new Set(j0 != null ? [j0] : []);
+    const w = t.id != null && bek.jahreId.get(String(t.id));
+    if (w) w.forEach(j => s.add(j));
+    return [...s];
+  }
+  /** größerer Jahresabstand erlaubt? (Regeln oben bei BESITZ) */
+  function weitOk(t, e, b, bek, jahre) {
+    if (e.j == null || e.j >= WEIT_VOR || !jahre.length || (t.typ || 'film') !== 'film' || TITEL_JAHR.test(t.titel) || b.doppelt.has(e.k)) return false;
+    const id = String(t.id ?? '');
+    if (NICHT_IM_STORE.test(id) || (id && b.nicht && b.nicht.has(id))) return false;
+    if (!jahre.every(j => j > e.j)) return false;
+    const x = bek.nachKey.get(e.k);
+    if (!x) return false; // die Seite kennt keinen Film dieses Namens: ob es ein Remake ist, kann sie nicht sagen
+    if (filmZahl(x.listen) > 1) return false;
+    // Prüfung 29.11.2026: nennen Most Wanted, Reihen oder Wunschliste den Titel mit einem anderen Jahr (der Radar ordnet Listen-
+    // Titel nur mit Jahr ±1 zu, das Jahr dort ist also das gemeinte), ist es ein anderer Film als deiner – z. B. steht nur das
+    // Remake auf Most Wanted, du hast das Original: dann bleibt der Alarm, statt still „hast du schon“
+    if (x.listen.some(l => l.j != null && Math.abs(l.j - e.j) > 1)) return false;
+    return filmZahl([...x.filme, { id: t.id != null ? String(t.id) : '', j: jahrVon(t.jahr) }]) <= 1;
+  }
+  /** Welcher Eintrag deiner Sammlung passt zu diesem Titel? (Film, Staffel; nie Boxen) -> Eintrag | null */
+  function besitzTreffer(t, b = S.b, bek = bekannt(), weit = true) {
+    if (!b || !b.liste || !b.liste.length || !t || !t.titel || t.typ === 'box') return null;
+    besitzIndex(b);
+    const k = besitzKey(t.titel), h = hauptKey(t.titel);
+    const jahre = jahreVon(t, bek);
+    const jahrOk = (e, streng) => (e.j == null || !jahre.length ? !streng : jahre.some(j => Math.abs(e.j - j) <= 1));
+    for (const e of b.nachK.get(k) || []) if (jahrOk(e, false) || (weit && weitOk(t, e, b, bek, jahre))) return e;
+    // Untertitel nur mit passendem Jahr: „Ghostbusters (1984)“ = „Ghostbusters – Die Geisterjäger“ (1984)
+    if (h.length >= 4 && h !== k) for (const e of b.nachK.get(h) || []) if (jahrOk(e, true)) return e;
+    if (k.length >= 4) for (const e of b.nachH.get(k) || []) if (e.k !== k && jahrOk(e, true)) return e;
+    return null;
+  }
+  /** Hat Xander diesen Titel schon? */
+  const besitzt = (t, b, bek) => !!besitzTreffer(t, b, bek);
   const eintragText = t => `${t.titel}${t.jahr && !/\((?:1[89]|20)\d\d\)/.test(t.titel) ? ` (${t.jahr})` : ''}`;
   function besitzWeg(t) {
-    const b = besitzLesen();
-    b.roh = b.roh.filter(r => !besitzt(t, { liste: [besitzEintrag(r)].filter(Boolean) }));
+    const b = besitzLesen(), bek = bekannt();
+    const passt = (r, weit) => !!besitzTreffer(t, { liste: [besitzEintrag(r)].filter(Boolean), doppelt: b.doppelt, nicht: b.nicht }, bek, weit);
+    const vorher = b.roh.length;
+    b.roh = b.roh.filter(r => !passt(r, false));
+    // nur über „Jahr laut Apple“ zugeordnet (z. B. deine Zeile von 1947, Apple zeigt einen gleichnamigen Film von 1994): deine Zeile
+    // bleibt, nur diese Apple-Nummer zählt nicht mehr – sonst löschte der Haken still deinen echten Eintrag
+    const id = String(t.id ?? '');
+    if (b.roh.length === vorher && ID_OK.test(id) && !NICHT_IM_STORE.test(id) && b.roh.some(r => passt(r, true))) b.nicht.add(id);
     besitzSchreiben(b);
+  }
+  // Apple-Nummern der Titel, die du hast, für die Start-Kachel von index.html (dort kein Push-Treffer, den du schon hast) –
+  // nur in diesem Gerät, nie im Netz. Geschrieben nur, wenn sich etwas ändert; die Seite hört auf das Ereignis.
+  let habStand = null;
+  function habMerken() {
+    if (!S.n) return;
+    const kd = S.x.katalog && S.x.katalog.d;
+    if (habStand && habStand.n === S.n && habStand.b === S.b && habStand.kd === kd) return; // nichts geändert
+    habStand = { n: S.n, b: S.b, kd };
+    const ids = new Set();
+    const pruef = t => { if (t && t.id && !NICHT_IM_STORE.test(t.id) && besitzt(t)) ids.add(t.id); };
+    for (const arr of Object.values(S.n.gruppen)) arr.forEach(pruef);
+    if (S.n.most) { S.n.most.reihen.forEach(r => r.filme.forEach(pruef)); S.n.most.serien.forEach(s => s.staffeln.forEach(pruef)); }
+    S.n.reihen.forEach(r => r.filme.forEach(pruef));
+    if (S.n.advent) Object.values(S.n.advent.tage).forEach(arr => arr.forEach(pruef));
+    const neu = JSON.stringify({ v: 1, ids: [...ids].sort().slice(0, 3000) });
+    let alt = null;
+    try { alt = localStorage.getItem(HAB_IDS); } catch {}
+    if (alt === neu) return;
+    try { localStorage.setItem(HAB_IDS, neu); } catch { return; }
+    try { if (typeof window.dispatchEvent === 'function' && typeof Event === 'function') window.dispatchEvent(new Event('mein-vorteil-filme-hab')); } catch {}
   }
   const versteckt = (k, t) => S.b.modus === 'ausblenden' && !['wunsch', 'most', 'sammlung', 'advent', 'musik'].includes(k) && besitzt(t);
   const HAKEN_SVG = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path class="fi-hk" d="M6 10.4l2.7 2.7L14.2 7.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const ohneLi = html => html.replace(/^<li>/, '').replace(/<\/li>$/, ''); // karte() liefert <li>…</li>; neben dem Haken ohne
   const hakenHtml = t => {
     const an = besitzt(t);
-    return `<button type="button" class="fi-haken${an ? ' fi-an' : ''}" data-fi-haben="${esc(eintragText(t))}" data-fi-haben-titel="${esc(t.titel)}" aria-pressed="${an}" aria-label="${esc(t.titel)}: habe ich">${HAKEN_SVG}</button>`;
+    return `<button type="button" class="fi-haken${an ? ' fi-an' : ''}" data-fi-haben="${esc(eintragText(t))}" data-fi-haben-titel="${esc(t.titel)}" data-fi-haben-id="${esc(t.id || '')}" aria-pressed="${an}" aria-label="${esc(t.titel)}: habe ich">${HAKEN_SVG}</button>`;
   };
 
   // --- Zusatz-Dateien (Katalog, Musik): erst beim ersten Öffnen ihres Bereichs, letzter Stand im Gerät -------------------------
@@ -640,7 +798,7 @@
       x.d = d; x.holZeit = Date.now(); x.frisch = true; x.gestoert = false; x.nichtDa = false; x.cache = null;
       merk(EXTRA[art].speicher, { d, holZeit: x.holZeit });
     }).catch(e => { x.gestoert = true; x.nichtDa = !!(e && e.status === 404); x.frisch = true; })
-      .then(() => { x.laedt = false; if (S.n && (EXTRA[art].chips.includes(S.chip) || (art === 'katalog' && S.chip === 'boxen'))) neuZeichnenListe(); zaehlerNeu(); });
+      .then(() => { x.laedt = false; if (S.n && (EXTRA[art].chips.includes(S.chip) || (art === 'katalog' && S.chip === 'boxen'))) neuZeichnenListe(); zaehlerNeu(); if (art === 'katalog') { habMerken(); pruefNeu(); } });
   }
   const katalogArr = art => {
     const x = S.x.katalog;
@@ -684,22 +842,28 @@
 
   // --- Most Wanted ---------------------------------------------------------------------------------------------------------------
   const STATUS = t => (t.imStore === true || t.preis != null || t.leihe != null ? '' : t.imStore === false || t.fehlt ? 'nicht im Apple-Store' : 'wird gerade gesucht');
+  // Alarm nur für, was dir fehlt (Xander 29.11.2026): der Radar kennt deine Sammlung nicht und meldet auch Filme, die du hast –
+  // hier zählen sie nicht als Alarm, stehen hinten und tragen „hast du schon“
+  const alarmFehlt = t => t.unterAlarm && !t.fehlt && !besitzt(t);
+  const serieAlarm = s => (s.staffeln.length ? s.staffeln.some(alarmFehlt) : s.unterAlarm);
+  const serieHabAlarm = s => s.staffeln.some(t => t.unterAlarm && !t.fehlt && besitzt(t));
   function mostHtml() {
     const mw = S.n.most;
     if (!mw) return `<p class="fi-leer">${esc('Most Wanted kommt mit dem nächsten Lauf des Radars.')}</p>`;
     const filme = mw.reihen.flatMap(r => r.filme);
-    const unter = filme.filter(t => t.unterAlarm).length + mw.serien.filter(s => s.unterAlarm).length;
-    const kopf = `<p class="fi-mw-kopf">${unter ? `<b>${unter} unter deiner Alarm-Schwelle</b>` : 'Gerade nichts unter deiner Alarm-Schwelle'} · Alarm: Filme bis ${esc(euro(mw.alarm))}, Staffeln bis ${esc(euro(mw.staffelAlarm))}</p>`;
+    const unter = filme.filter(alarmFehlt).length + mw.serien.filter(serieAlarm).length;
+    const habAlarm = filme.filter(t => t.unterAlarm && !t.fehlt && besitzt(t)).length + mw.serien.filter(s => !serieAlarm(s) && serieHabAlarm(s)).length;
+    const kopf = `<p class="fi-mw-kopf">${unter ? `<b>${unter} unter deiner Alarm-Schwelle</b>` : 'Gerade nichts unter deiner Alarm-Schwelle'}${habAlarm ? ` · ${habAlarm} im Angebot hast du schon` : ''} · Alarm: Filme bis ${esc(euro(mw.alarm))}, Staffeln bis ${esc(euro(mw.staffelAlarm))}</p>`;
     const reihen = mw.reihen.map(r => {
       const im = r.filme.filter(t => !STATUS(t)).length, hab = r.filme.filter(t => besitzt(t)).length;
-      const reihe = zuerst(r.filme.map((t, i) => [t, i]).sort((a, b) => a[1] - b[1]).map(x => x[0]), t => t.unterAlarm);
+      const reihe = zuerst(r.filme.map((t, i) => [t, i]).sort((a, b) => a[1] - b[1]).map(x => x[0]), alarmFehlt);
       return `<h3 class="fi-gruppe">${esc(r.name)} <small>${im} von ${r.filme.length} im Store${hab ? ` · ${hab} hast du` : ''}</small></h3>`
         + `<ul class="fi-karten">${reihe.map(t => `<li class="fi-mwz">${ohneLi(karte(t, false, 'most', true))}${hakenHtml(t)}</li>`).join('')}</ul>`;
     }).join('');
     const serien = mw.serien.length ? `<h3 class="fi-gruppe">Serien <small>${mw.serien.filter(s => s.imStore).length} von ${mw.serien.length} im Store</small></h3>`
-      + `<ul class="fi-karten">${zuerst(mw.serien, s => s.unterAlarm).map(serieKarte).join('')}</ul>` : '';
+      + `<ul class="fi-karten">${zuerst(mw.serien, serieAlarm).map(serieKarte).join('')}</ul>` : '';
     return kopf + reihen + serien
-      + '<p class="fi-fuss">Im Store = im deutschen iTunes Store gefunden. „Nicht im Apple-Store“: alle Suchwege waren leer – der Radar sucht nach einer Woche erneut. Tiefst = niedrigster Preis, den der Radar selbst gesehen hat. Den Haken setzt du, wenn du den Film schon hast (bleibt nur auf diesem Gerät).</p>';
+      + '<p class="fi-fuss">Im Store = im deutschen iTunes Store gefunden. „Nicht im Apple-Store“: alle Suchwege waren leer – der Radar sucht nach einer Woche erneut. Tiefst = niedrigster Preis, den der Radar selbst gesehen hat. Den Haken setzt du, wenn du den Film schon hast (bleibt nur auf diesem Gerät): dann zählt er hier nicht als Alarm. Die Nachricht kommt trotzdem, weil der Radar deine Sammlung nicht kennt – tippst du sie an, steht hier „Hast du schon“.</p>';
   }
   function serieKarte(s) {
     const st = s.staffeln, mitPreis = st.filter(t => t.preis != null);
@@ -709,7 +873,8 @@
     const bild = (st.find(t => t.bild) || {}).bild;
     const marken = [];
     if (status) marken.push(`<span class="fi-marke fi-grau">${esc(status)}</span>`);
-    if (s.unterAlarm) marken.push('<span class="fi-marke fi-warm">unter Alarm</span>');
+    if (serieAlarm(s)) marken.push('<span class="fi-marke fi-warm">unter Alarm</span>');
+    else if (serieHabAlarm(s)) marken.push('<span class="fi-marke fi-grau">hast du schon</span>');
     const klein = [];
     if (ab) klein.push(esc(`${ab.komplett ? 'Komplett-Box' : ab.nr ? `Staffel ${ab.nr}` : 'eine Staffel'} für ${euro(ab.preis)}`));
     if (s.tiefst) klein.push(esc(`Tiefst ${euro(s.tiefst.p)}${s.tiefst.nr ? ` (Staffel ${s.tiefst.nr}` : ' ('}${s.tiefst.tag ? `${s.tiefst.nr ? ', ' : ''}${tagMonat(s.tiefst.tag)}` : ''})`.replace(' ()', '')));
@@ -719,7 +884,7 @@
     if (s.ausgeblendet) klein.push(esc(`${s.ausgeblendet} gleichnamige Staffel${s.ausgeblendet === 1 ? '' : 'n'} aus anderen Jahren ausgeblendet`));
     if (s.hinweis && !st.length) klein.push(esc(s.hinweis));
     const preis = ab ? `<span class="fi-preis">${st.length > 1 ? '<small class="fi-ab">ab </small>' : ''}${esc(euro(ab.preis))}</span>` : '';
-    const kopf = `<div class="fi-karte fi-quadrat${s.unterAlarm ? ' fi-deal' : ''}">${bild ? `<img class="fi-bild" src="${esc(bild)}" alt="" width="84" height="84" loading="lazy" decoding="async">` : `<span class="fi-bild fi-ohnebild" aria-hidden="true">${esc(initialen(s.titel))}</span>`}`
+    const kopf = `<div class="fi-karte fi-quadrat${serieAlarm(s) ? ' fi-deal' : ''}">${bild ? `<img class="fi-bild" src="${esc(bild)}" alt="" width="84" height="84" loading="lazy" decoding="async">` : `<span class="fi-bild fi-ohnebild" aria-hidden="true">${esc(initialen(s.titel))}</span>`}`
       + `<span class="fi-text"><span class="fi-titel">${esc(s.titel)}${jahre}</span>`
       + `<span class="fi-info">${esc(st.length ? `${st.length} ${st.length === 1 ? 'Staffel' : 'Staffeln'} im Store` : 'Serie')}</span>`
       + `<span class="fi-preiszeile">${preis}${marken.join('')}</span>${klein.length ? `<span class="fi-klein">${klein.join(' · ')}</span>` : ''}</span></div>`;
@@ -882,13 +1047,74 @@
       + `<details class="fi-tipps"><summary>Liste einfügen</summary><textarea class="fi-eingabe fi-feld" rows="5" data-fi-besitz-feld placeholder="Ein Film je Zeile, z. B.&#10;Jurassic Park (1993)&#10;Go Trabi Go"></textarea>`
       + '<button type="button" class="fi-chip fi-an" data-fi-besitz="uebernehmen">Übernehmen</button></details>'
       + liste0
-      + '<p class="fi-fuss">Die Liste bleibt nur auf diesem Gerät (nicht im Netz, nicht beim Radar). Per Link übernehmen: …/mein-vorteil/#besitz=Titel 1|Titel 2 (1993)|… – Titel mit | trennen, Jahr in Klammern hilft bei gleichen Namen. Was du hast, wird in den Listen markiert oder ausgeblendet; Most Wanted und Reihen zeigen, was noch fehlt.</p>';
+      + '<p class="fi-fuss">Die Liste bleibt nur auf diesem Gerät (nicht im Netz, nicht beim Radar). Per Link übernehmen: …/mein-vorteil/#besitz=Titel 1|Titel 2 (1993)|… – Titel mit | trennen, Jahr in Klammern hilft bei gleichen Namen. Was du hast, wird in den Listen markiert oder ausgeblendet; Most Wanted und Reihen zeigen, was noch fehlt. Apple nennt bei manchen älteren Filmen (vor 2006) das Jahr einer Neuauflage (z. B. 1997 statt 1994): kennt die Seite nur einen Film dieses Namens, zählt er trotzdem. Ehrlich: die Seite kennt nicht jeden Film im Store – steht bei einem gleichnamigen Remake fälschlich „habe ich“, such es oben unter „Hinzufügen“ und tipp den Haken an: deine Zeile bleibt, nur dieser Film zählt dann nicht.</p>';
+  }
+
+  // --- „Hast du ihn schon?“ (Most-Wanted-Push, Xander 29.11.2026) ------------------------------------------------------------------
+  // Der Push führt mit Apple-Nummer, Titel und Jahr hierher (index.html liest #film=…). Geprüft wird nur gegen die Sammlung auf
+  // diesem Gerät – der Radar kennt sie nicht, darum kommt die Nachricht auch für Filme, die du hast. Die Karte sagt es ehrlich.
+  const PRUEF_HAB_SVG = '<svg class="fi-pruef-sym" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="currentColor" opacity=".18"/><path d="M8.6 14.4l3.7 3.7 7.3-7.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const PRUEF_FEHLT_SVG = '<svg class="fi-pruef-sym" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="currentColor" opacity=".18"/><path d="M14 8.5v7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="14" cy="19.6" r="1.6" fill="currentColor"/></svg>';
+  function findeTitel(id) {
+    if (!id || !S.n) return null;
+    const n = S.n;
+    const quellen = [n.most ? n.most.reihen.flatMap(r => r.filme) : [], n.most ? n.most.serien.flatMap(x => x.staffeln) : [], ...Object.values(n.gruppen),
+      n.reihen.flatMap(r => r.filme), n.advent ? Object.values(n.advent.tage).flat() : [], katalogArr('film') || [], katalogArr('staffel') || []];
+    for (const arr of quellen) { const t = arr.find(x => x && x.id === id); if (t) return t; }
+    return null;
+  }
+  function pruefHtml() {
+    const p = S.pruefen;
+    if (!p) return '';
+    const zu = `<button type="button" class="fi-pruef-zu" data-fi-pruef="zu" aria-label="Hinweis schließen">${X_SVG}</button>`;
+    if (!S.n) return `<div class="fi-pruef" role="status"><div class="fi-pruef-text"><b class="fi-pruef-kopf">Prüfe deine Sammlung …</b></div></div>`;
+    const t = findeTitel(p.id) || (p.titel ? { id: p.id, typ: 'film', titel: p.titel, jahr: p.jahr, preis: null, link: null, unterAlarm: false, alarm: null } : null);
+    if (!t) return `<div class="fi-pruef" role="status">${PRUEF_FEHLT_SVG}<div class="fi-pruef-text"><b class="fi-pruef-kopf">Film nicht gefunden</b><span>Den Film aus der Nachricht findet die Seite in den aktuellen Daten nicht – das Angebot ist vielleicht vorbei.</span></div>${zu}</div>`;
+    const name = esc(`${t.titel}${t.jahr && !TITEL_JAHR.test(t.titel) ? ` (${t.jahr})` : ''}`);
+    const e = besitzTreffer(t);
+    const apple = sicher(t.link);
+    const preis = t.preis != null ? ` für ${esc(euro(t.preis))}` : '';
+    const habKnopf = `<button type="button" class="fi-pruef-knopf fi-zweit" data-fi-pruef="hab" aria-pressed="${!!e}">${e ? 'Habe ich doch nicht' : 'Habe ich schon'}</button>`;
+    if (e) {
+      const als = besitzKey(e.roh) === besitzKey(t.titel) && (e.j == null || e.j === t.jahr) ? '' : ` (eingetragen als „${esc(e.roh)}“)`;
+      return `<div class="fi-pruef fi-hab" role="status">${PRUEF_HAB_SVG}<div class="fi-pruef-text"><b class="fi-pruef-kopf">Hast du schon</b>`
+        + `<span><b>${name}</b> steht in deiner Sammlung${als}. Die Nachricht kam trotzdem, weil der Radar deine Sammlung nicht kennt – sie bleibt nur auf diesem Gerät.</span>`
+        + `<span class="fi-pruef-knoepfe">${apple ? `<a class="fi-pruef-knopf fi-zweit" href="${esc(apple)}" target="_blank" rel="noopener">Trotzdem bei Apple ansehen</a>` : ''}${habKnopf}</span></div>${zu}</div>`;
+    }
+    const leer = !S.b.roh.length;
+    return `<div class="fi-pruef fi-fehlt" role="status">${PRUEF_FEHLT_SVG}<div class="fi-pruef-text"><b class="fi-pruef-kopf">${leer ? 'Sammlung leer' : 'Fehlt dir noch'}</b>`
+      + `<span><b>${name}</b>${preis}${t.unterAlarm && t.alarm != null ? ` – unter deiner Alarm-Schwelle (${esc(euro(t.alarm))})` : ''}. `
+      + `${leer ? 'Auf diesem Gerät ist noch keine Sammlung eingetragen – ob du ihn hast, kann die Seite nicht wissen.' : 'In deiner Sammlung auf diesem Gerät steht er nicht.'}</span>`
+      + `<span class="fi-pruef-knoepfe">${apple ? `<a class="fi-pruef-knopf" href="${esc(apple)}" target="_blank" rel="noopener">Bei Apple öffnen</a>` : ''}${habKnopf}</span></div>${zu}</div>`;
+  }
+  function pruefNeu() { const box = S.el && S.el.querySelector('#fi-pruef'); if (box) box.innerHTML = pruefHtml(); }
+  /** aus index.html (#film=…): Film prüfen, Bereich Most Wanted zeigen */
+  function pruefe(p) {
+    const id = p && typeof p.id === 'string' ? p.id.trim().slice(0, 60) : '';
+    if (!/^[a-z]+:[\w.-]{1,40}$/i.test(id)) return;
+    const titel = typeof p.titel === 'string' ? p.titel.trim().slice(0, 120) : '';
+    S.pruefen = { id, titel, jahr: jahrVon(p.jahr) };
+    S.pruefZeigen = true;
+    if (!S.el) { S.chip = 'most'; return; } // start() zeichnet beides mit (ohne Most Wanted: der übliche Start-Bereich)
+    if (S.n && sichtbar(S.n).some(([k]) => k === 'most')) { if (S.chip !== 'most') waehle('most'); }
+    else S.chip = 'most'; // Daten kommen noch: zeichne() nimmt ihn, sobald es Most Wanted gibt
+    pruefNeu();
+    pruefInsBild();
+  }
+  // quer (428 px hoch) steht die Karte sonst halb unter dem Rand: einmal ganz ins Bild holen, sobald die Daten da sind
+  function pruefInsBild() {
+    if (!S.pruefZeigen || !S.n || !S.el) return;
+    S.pruefZeigen = false;
+    const box = S.el.querySelector('#fi-pruef .fi-pruef');
+    if (box && typeof box.scrollIntoView === 'function') box.scrollIntoView({ block: 'nearest' });
   }
 
   // --- Zeichnen -----------------------------------------------------------------------------------------------------------
   const S = { el: null, url: URL_STANDARD, d: null, n: null, roh: '', laedt: false, gestoert: false, nichtDa: false, chip: null, f: filterLesen(), suche: false, sucheText: '',
     // ab 28.11.2026: Zusatz-Dateien (x), Auswahl in Katalog/Musik (kg), „weitere zeigen“ (mehr), Advent-Tag, Sammlung (b)
-    x: {}, kg: lies(KG_SPEICHER, null) || {}, mehr: {}, adventTag: null, b: besitzLesen(), besitzSuche: '', besitzHinweis: '' };
+    x: {}, kg: lies(KG_SPEICHER, null) || {}, mehr: {}, adventTag: null, b: besitzLesen(), besitzSuche: '', besitzHinweis: '',
+    // ab 29.11.2026: Prüfung aus dem Most-Wanted-Push (#film=…): { id, titel, jahr }
+    pruefen: null };
 
   function standHtml() {
     const st = standText(S.n.aktualisiert);
@@ -964,7 +1190,7 @@
     const altF = el.querySelector('.fi-filter');
     const filterLinks = altF ? altF.scrollLeft : null;
     const unter = CHIPS.find(([k]) => k === S.chip)[2];
-    el.innerHTML = `<div class="fi">${standHtml()}`
+    el.innerHTML = `<div class="fi">${standHtml()}<div id="fi-pruef">${pruefHtml()}</div>`
       + `<div class="fi-chips" role="tablist" aria-label="Film-Bereiche">${sichtbar(S.n).map(chipHtml).join('')}</div>`
       + `<p class="fi-unter">${esc(unter)}</p>`
       + `<div id="fi-filterbox">${filterHtml(S.chip)}</div>`
@@ -974,6 +1200,8 @@
     if (links != null) leiste.scrollLeft = links; else zeigeChip(leiste, S.chip);
     const fl = el.querySelector('.fi-filter');
     if (fl && filterLinks != null) fl.scrollLeft = filterLinks;
+    habMerken();
+    pruefInsBild();
   }
   // Filter geändert: merken, Chips (Zahlen), Filter-Leiste und Liste neu – die Seite springt nicht
   function filterNeu(fokusSuche) {
@@ -1071,11 +1299,24 @@
     }
     const tuer = ev.target.closest('[data-fi-tuer]');
     if (tuer) { S.adventTag = tuer.dataset.fiTuer; neuZeichnenListe(); const t = S.el.querySelector(`[data-fi-tuer="${S.adventTag}"]`); if (t) t.focus(); return true; }
+    const pr = ev.target.closest('[data-fi-pruef]');
+    if (pr && S.pruefen) {
+      if (pr.dataset.fiPruef === 'zu') { S.pruefen = null; pruefNeu(); return true; }
+      const t = findeTitel(S.pruefen.id) || { id: S.pruefen.id, typ: 'film', titel: S.pruefen.titel, jahr: S.pruefen.jahr };
+      if (!t.titel) return true;
+      if (besitzt(t)) besitzWeg(t); else besitzDazu([eintragText(t)], t.id);
+      pruefNeu();
+      if (S.chip === 'sammlung' || S.chip === 'most') neuZeichnenListe();
+      zaehlerNeu();
+      const k = S.el.querySelector('[data-fi-pruef="hab"]');
+      if (k) k.focus();
+      return true;
+    }
     const hab = ev.target.closest('[data-fi-haben]');
     if (hab) {
       ev.preventDefault();
-      const t = { titel: hab.dataset.fiHabenTitel || hab.dataset.fiHaben, jahr: Number((/\((1[89]\d\d|20\d\d)\)\s*$/.exec(hab.dataset.fiHaben) || [])[1]) || null, typ: 'film' };
-      if (besitzt(t)) besitzWeg(t); else besitzDazu([hab.dataset.fiHaben]);
+      const t = { id: hab.dataset.fiHabenId || '', titel: hab.dataset.fiHabenTitel || hab.dataset.fiHaben, jahr: Number((/\((1[89]\d\d|20\d\d)\)\s*$/.exec(hab.dataset.fiHaben) || [])[1]) || null, typ: 'film' };
+      if (besitzt(t)) besitzWeg(t); else besitzDazu([hab.dataset.fiHaben], t.id);
       const an = besitzt(t);
       // nur diesen Haken umschalten (die Liste bleibt stehen); Zähler und Reihen-Zeile folgen
       for (const h of S.el.querySelectorAll('[data-fi-haben]')) if (h.dataset.fiHaben === hab.dataset.fiHaben) { h.classList.toggle('fi-an', an); h.setAttribute('aria-pressed', String(an)); }
@@ -1089,7 +1330,7 @@
       const bs = besitzLesen();
       if (was.startsWith('modus:')) { bs.modus = was.slice(6) === 'ausblenden' ? 'ausblenden' : 'markieren'; besitzSchreiben(bs); }
       else if (was.startsWith('weg:')) { const i = Number(was.slice(4)); if (Number.isInteger(i) && i >= 0 && i < bs.roh.length) { bs.roh.splice(i, 1); besitzSchreiben(bs); } }
-      else if (was === 'leeren') { if (typeof confirm === 'function' && !confirm('Ganze Sammlung auf diesem Gerät löschen?')) return true; bs.roh = []; besitzSchreiben(bs); }
+      else if (was === 'leeren') { if (typeof confirm === 'function' && !confirm('Ganze Sammlung auf diesem Gerät löschen?')) return true; bs.roh = []; bs.nicht = new Set(); besitzSchreiben(bs); }
       else if (was === 'uebernehmen') {
         const f = S.el.querySelector('[data-fi-besitz-feld]');
         const n = besitzDazu(besitzZeilen(f ? f.value : ''));
@@ -1323,14 +1564,41 @@ a.fi-karte:active { background: var(--flaeche); }
 .fi-feld { min-height: 110px; padding: 10px 14px; resize: vertical; margin: 4px 0 8px; line-height: 1.4; }
 .fi-weg { font-size: 14px; font-weight: 600; padding: 0 12px; white-space: normal; text-align: left; max-width: 100%; }
 .fi-treffer-liste { margin-top: 8px; }
+/* ab 29.11.2026: „Hast du ihn schon?“ aus dem Most-Wanted-Push */
+.fi-pruef {
+  position: relative; display: flex; gap: 12px; align-items: flex-start; margin: 10px 0 4px; padding: 14px 8px 14px 14px; border-radius: 18px;
+  background: var(--karte); border: 1px solid var(--linie);
+}
+.fi-pruef.fi-hab { background: var(--akzent-hell); border-color: var(--akzent); color: var(--akzent); }
+.fi-pruef.fi-fehlt { background: var(--warm-hell); border-color: var(--warm); color: var(--warm); }
+.fi-pruef-sym { flex: none; display: block; margin-top: 2px; }
+.fi-pruef-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; color: var(--text); font-size: 15px; line-height: 1.4; overflow-wrap: anywhere; }
+.fi-pruef-kopf { font-size: 19px; font-weight: 750; letter-spacing: -0.01em; }
+.fi-hab .fi-pruef-kopf { color: var(--akzent); }
+.fi-fehlt .fi-pruef-kopf { color: var(--warm); }
+.fi-pruef-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.fi-pruef-knopf {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 0;
+  background: var(--akzent); color: var(--akzent-text); font: inherit; font-size: 15px; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.fi-fehlt .fi-pruef-knopf { background: var(--warm); color: var(--karte); }
+.fi-pruef-knopf.fi-zweit { background: var(--karte); color: var(--text); border: 1px solid var(--linie); }
+.fi-pruef-knopf:active { transform: scale(.97); }
+.fi-pruef-zu {
+  flex: none; width: 44px; height: 44px; margin: -8px 0 0; border: 0; border-radius: 999px; background: none; color: var(--leise);
+  display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+}
+.fi-pruef-zu .fi-pf { width: 14px; height: 14px; }
 `;
 
   window.MeinVorteilFilme = {
-    start, lade,
+    start, lade, pruefe,
     get gestartet() { return !!S.el; },
     // für Tests (ohne Browser): reine Funktionen
     _intern: { normalisiere, altFormat, ohneDoppelTipp, titelNorm, serieVon, staffelNr, bildUrl, startChip, standText, karte, zeigeTiefst, tiefstTeile, sichtbar, CHIPS, CSS: () => CSS,
       filtere, sortiere, istBekannt, genreVon, jahrzehntVon, schauspielerListe, filterLesen, FILTER_SPEICHER,
-      besitzKey, besitzEintrag, besitzZeilen, besitzt, NEU_CHIPS, BESITZ },
+      besitzKey, besitzEintrag, besitzZeilen, besitzt, besitzTreffer, bekanntAus, filmZahl, NEU_CHIPS, BESITZ, HAB_IDS, pruefHtml,
+      besitzLesen, besitzWeg, besitzDazu, eintragText,
+      zustand: () => S },
   };
 })();

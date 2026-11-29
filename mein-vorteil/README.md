@@ -201,8 +201,8 @@ Die Daten kommen nur stündlich (Konzerte alle 3 h). Deshalb blendet die Seite s
   Ohne Netz bleibt er stehen (Stand-Zeile: „offline“). Ist nur eine Quelle gestört, steht „letzter Stand von
   17:35 Uhr – Quelle gerade gestört“ (auch oben im Reiter). Konzerte und Neuerscheinungen laden unabhängig.
 - `sw.js` (nur `/mein-vorteil/`): Seite erst aus dem Netz, nach 3 s oder ohne Netz die letzte Kopie; Daten von
-  `raw.githubusercontent.com` gehen nie durch den Worker. Cache-Stufe `mein-vorteil-14` (28.11.2026: Filme – Most Wanted, Advent,
-  Alle 3,99 €, Staffeln 4,99 €, Musik, Sammlung).
+  `raw.githubusercontent.com` gehen nie durch den Worker. Cache-Stufe `mein-vorteil-15` (29.11.2026: Filme – Jahr laut Apple,
+  Most-Wanted-Push „Hast du ihn schon?“; `-14`: Most Wanted, Advent, Alle 3,99 €, Staffeln 4,99 €, Musik, Sammlung).
 - „Quellen & Hinweise (Vorteile)“ (unter „Mehr“): je Bereich Zahl und Stand, darunter klein je Quelle die Regel aus
   `status.<bereich>.quellen` des Radars – „Schnittstelle“ (Programm-Schnittstelle trotz robots.txt, Xanders Entscheidung
   vom 16.11.2026, siehe `vorteile/README.md`) bzw. „gesperrt (Regeln)“ (robots.txt/Nutzungsbedingungen). Ältere Daten
@@ -299,6 +299,28 @@ Radars (`filme.json` kennt `mostWanted`); eine alte Datei zeigt alles wie vorher
   (eine Zeile je Film). Vergleich über den Titel (ohne Artikel/Satzzeichen, römische Zahlen = Ziffern), Jahr in Klammern ±1;
   ein Untertitel zählt nur mit passendem Jahr („Ghostbusters (1984)“ = „Ghostbusters – Die Geisterjäger“, nicht „Star Trek“ =
   „Star Trek: Nemesis“).
+- **Jahr laut Apple** (29.11.2026): Apple nennt bei manchen Filmen das Jahr einer Neuauflage/Restaurierung (Kinostart 1994,
+  Apple 1997; 1988 → 2014). Der ganze Titel zählt dann auch mit größerem Abstand, wenn es kein anderer Film sein kann: Apples
+  Jahr liegt nach deinem (nie umgekehrt – so passt ein Original nie auf dein Remake), kein Jahr im Titel, deine Liste nennt den
+  Titel nicht mit zwei Jahren, die Listen des Radars (Most Wanted, Reihen, Wunschliste) kennen ihn nur einmal und Katalog/Radar
+  nur einen Film dieses Namens (gleiche Apple-Nummer oder Jahr ±1 = derselbe). Kennt die Seite dieselbe Apple-Nummer mit einem
+  anderen Jahr (`filme.json` korrigiert per Wikidata, der Katalog nicht), zählt jedes davon. Untertitel bleiben streng.
+  Nach der Prüfung (29.11.2026) zusätzlich: nur Filme (keine Staffeln), nur Einträge vor 2006 (`WEIT_VOR`; bei neueren Filmen
+  stimmt Apples Jahr ±1 – sonst schluckte ein kurzer Titel jeden späteren gleichnamigen Film), nur wenn die Seite den Titel
+  überhaupt kennt, und nie, wenn Most Wanted, Reihen oder Wunschliste den Titel mit einem anderen Jahr nennen (der Radar ordnet
+  Listen-Titel nur mit Jahr ±1 zu – steht dort nur das Remake, bleibt dessen Alarm, statt still „hast du schon“). Ehrlich: Katalog
+  und Radar kennen nicht jeden Film; taucht nur ein gleichnamiges Remake im Store auf, kann die Seite es nicht vom eigenen Film
+  unterscheiden. Dann den Haken antippen: die Zeile bleibt, nur diese Apple-Nummer zählt nicht mehr (`nicht` in
+  `mein-vorteil-filme-besitz`, nur im Gerät); Haken wieder an hebt das auf.
+- **Most Wanted und deine Sammlung** (29.11.2026): was du hast, zählt nicht als Alarm (Kopf „2 unter deiner Alarm-Schwelle ·
+  1 im Angebot hast du schon“), steht hinten und trägt „hast du schon“ statt „unter Alarm“; holt den Bereich nicht nach vorn.
+  `filme.js` merkt sich die Apple-Nummern deiner Filme nur im Gerät (`mein-vorteil-filme-hab`, Ereignis
+  `mein-vorteil-filme-hab`) – die Start-Kachel „Filme“ zeigt keinen Push-Treffer zu einem Film, den du hast.
+- **Push-Link „Hast du ihn schon?“** (29.11.2026): Most-Wanted-Pushes öffnen `…/mein-vorteil/#film=<Apple-Nummer>&titel=…&jahr=…`
+  (nur öffentliche Angaben). `index.html` öffnet den Reiter Filme (Adresse danach `#filme`), `MeinVorteilFilme.pruefe()` zeigt
+  über den Chips eine Karte: „Hast du schon“ (welche Zeile deiner Sammlung passt, „Trotzdem bei Apple ansehen“, „Habe ich doch
+  nicht“) oder „Fehlt dir noch“ (Preis, Alarm, „Bei Apple öffnen“, „Habe ich schon“); leere Sammlung und unbekannter Film ehrlich.
+  Der Radar kennt die Sammlung nie – deshalb kommt die Nachricht trotzdem; nur die Seite prüft. Tests: `test/filme-besitz.test.mjs`.
 
 **Sammlung per Link:** `…/mein-vorteil/#besitz=Titel 1|Titel 2 (1993)|…` (Titel URL-kodiert, getrennt mit `|`, `;` oder
 Zeilenumbruch) – das Skript im `<head>` nimmt das Fragment sofort aus der Adresse (`history.replaceState`, danach `#filme`),

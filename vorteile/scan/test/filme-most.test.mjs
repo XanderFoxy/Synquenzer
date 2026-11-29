@@ -108,6 +108,10 @@ test('Most Wanted: im Store? Preis, Tiefst, Alarm; Staffeln der gemeinten Serie 
   const sofort = r1.eintraege.filter(e => e.sofort).map(e => e.grund);
   assert.ok(sofort.includes('Most Wanted zum Alarm-Preis'), sofort.join(', '));
   assert.ok(sofort.includes('Most Wanted: Staffel zum Alarm-Preis'));
+  // Prüf-Link im Push (29.11.2026): der Eintrag trägt Apple-Nummer, reinen Titel und Jahr – nie etwas aus der Sammlung
+  const mwE = r1.eintraege.find(e => e.grund === 'Most Wanted zum Alarm-Preis');
+  assert.deepEqual([mwE.extra.filmId, mwE.extra.filmTitel, mwE.extra.gruppe], ['itunes:1990100001', 'Testfilm Eins', 'most']);
+  assert.equal(r1.eintraege.find(e => e.grund === 'Most Wanted: Staffel zum Alarm-Preis').extra.filmTitel, 'Testserie Alt, Staffel 1');
   assert.ok(!r1.eintraege.some(e => /Testfilm Zwei/.test(e.titel)));
   // Most-Wanted-Film für 3,99 € steht auch unter „Für 3,99 €“ (vorn wie die Wunschliste)
   assert.equal(r1.datei.gruppen.fuer399[0]?.id, 'itunes:1990100001');

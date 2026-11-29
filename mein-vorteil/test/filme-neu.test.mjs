@@ -40,7 +40,9 @@ test('Sammlung: Titel-Vergleich (Jahr, Artikel, römische Zahlen, Untertitel nur
   const b = { liste: ['Jurassic Park (1993)', 'Ghostbusters (1984)', 'Star Trek', 'Go Trabi Go'].map(I.besitzEintrag) };
   const hat = (titel, jahr) => I.besitzt({ titel, jahr, typ: 'film' }, b);
   assert.ok(hat('Jurassic Park', 1993)); assert.ok(hat('Jurassic Park', 1994), '±1 Jahr');
-  assert.ok(!hat('Jurassic Park', 2001), 'anderes Jahr');
+  // anderes Jahr: nur, wenn die Seite keinen zweiten Film dieses Namens kennt (29.11.2026, Neuauflage) – hier kennt sie zwei
+  const zwei = I.bekanntAus([{ id: 'itunes:1', titel: 'Jurassic Park', jahr: 1993 }, { id: 'itunes:2', titel: 'Jurassic Park', jahr: 2001 }]);
+  assert.ok(!I.besitzt({ id: 'itunes:2', titel: 'Jurassic Park', jahr: 2001, typ: 'film' }, b, zwei), 'anderes Jahr, zweiter Film gleichen Namens');
   assert.ok(hat('Ghostbusters – Die Geisterjäger', 1984), 'Untertitel mit passendem Jahr');
   assert.ok(!hat('Ghostbusters – Legacy', 2021));
   assert.ok(hat('Star Trek', 2009)); assert.ok(!hat('Star Trek: Nemesis', 2002), 'Untertitel ohne Jahr in der Liste zählt nicht');
@@ -83,7 +85,7 @@ test('index.html: #besitz= wird im <head> übernommen (nur localStorage, Adresse
   assert.doesNotMatch(block.slice(0, block.indexOf('})();')), /fetch|XMLHttpRequest|sendBeacon|console\./, 'nie senden, nie loggen');
   assert.doesNotMatch(html, /filme\.json|filmkatalog\.json|musikstore\.json/, 'Daten-Adressen nur in filme.js');
   const sw = readFileSync(join(MV, 'sw.js'), 'utf8');
-  assert.match(sw, /const CACHE = 'mein-vorteil-14'/);
+  assert.match(sw, /const CACHE = 'mein-vorteil-15'/);
 });
 
 // --- Browser ----------------------------------------------------------------------------------------------------------------------

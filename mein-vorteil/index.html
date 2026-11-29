@@ -1766,8 +1766,12 @@ function gewinnspielEinfach(e) {
 const nachEnde = (a, b) => (zeit(a.bis) ?? Infinity) - (zeit(b.bis) ?? Infinity) || (zeit(b.datum) || 0) - (zeit(a.datum) || 0);
 const EINTRAEGE = new Map(); // id -> { e, bereich } (für das Bewerben-Blatt)
 
+// Filme, die du schon hast (Xander 29.11.2026): filme.js merkt sich deren Apple-Nummern nur auf diesem Gerät
+// („mein-vorteil-filme-hab“) – ein Push-Treffer dazu (z. B. Most-Wanted-Alarm) steht dann nicht auf der Start-Kachel
+function filmeHab() { const d = lies('mein-vorteil-filme-hab', null); return new Set(d && d.v === 1 && Array.isArray(d.ids) ? d.ids.filter(x => typeof x === 'string') : []); }
 function einteilen() {
   const d = S.vorteile?.d;
+  const hab = filmeHab();
   const r = { da: !!d, produkt: [], gewinnspiele: [], cashback: [], snacks: [], synths: [], filme: [], essen: [], mehr: {}, ausDaten: {} };
   for (const b of ASSISTENT) { r[b] = []; r[b + 'Fund'] = []; r.ausDaten[b] = Array.isArray(d?.kategorien?.[b]); }
   r.neben = []; r.nebenFund = []; // Bereich Nebenverdienst (Radar-Kategorie „auftraege“, ab 16.11.2026)
@@ -1780,7 +1784,7 @@ function einteilen() {
       const e = roh.kategorie ? roh : { ...roh, kategorie: k };
       if (NIE_ZEIGEN.has(e.kategorie)) continue;
       if (e.kategorie === 'essen') { if (!vorbei(e)) r.essen.push(e); continue; } // Reiter Essen → „Aktuell“
-      if (EIGENE_SEITE.has(e.kategorie)) { if (!vorbei(e) && !FILM_GERAET.test(String(e.titel || ''))) r.filme.push(e); continue; } // Filme: eigener Reiter, hier nur für Start + Zähler
+      if (EIGENE_SEITE.has(e.kategorie)) { if (!vorbei(e) && !FILM_GERAET.test(String(e.titel || '')) && !hab.has(e.extra?.filmId)) r.filme.push(e); continue; } // Filme: eigener Reiter, hier nur für Start + Zähler
       if (e.quelle === 'Schnäppchen-Wecker' || e.extra?.produkt) continue; // steht schon als Produkt-Karte da
       const pf = istPreisfehler(e);
       if (pf && e.kategorie !== 'reisen') continue; // Bereich Preisfehler (nur krasse)
@@ -3207,12 +3211,12 @@ const REITER_START = {}, REITER_NEU = {};
 function reiterNeu() { for (const [n, f] of Object.entries(REITER_NEU)) if ($('p-' + n)?.dataset.gestartet) try { f(); } catch (e) { console.warn(e); } }
 
 // --- Filme: alles in filme.js (Logik + CSS); Skript und Daten erst beim ersten Öffnen des Reiters ---------------------
-let filmeSkript = null;
+let filmeSkript = null, filmPruefen = null;
 function starteFilme() {
   if (filmeSkript) return;
   filmeSkript = document.createElement('script');
   filmeSkript.src = 'filme.js';
-  filmeSkript.onload = () => window.MeinVorteilFilme?.start($('i-filme'));
+  filmeSkript.onload = () => { if (filmPruefen) window.MeinVorteilFilme?.pruefe(filmPruefen); window.MeinVorteilFilme?.start($('i-filme')); filmPruefen = null; };
   filmeSkript.onerror = () => {
     filmeSkript.remove(); filmeSkript = null; // ↻ versucht es noch einmal
     $('i-filme').innerHTML = '<p class="leer">Filme gerade nicht erreichbar. Später noch einmal auf ↻ tippen.</p>';
@@ -3220,6 +3224,23 @@ function starteFilme() {
   document.head.appendChild(filmeSkript);
 }
 REITER_START.filme = starteFilme;
+// Most-Wanted-Push (Radar ab 29.11.2026): …/mein-vorteil/#film=<Apple-Nummer>&titel=…&jahr=… – die Seite prüft hier auf dem
+// Gerät, ob der Film schon in deiner Sammlung steht (der Radar kennt sie nicht). Nur öffentliche Angaben im Link.
+function filmAusHash() {
+  if (!/^#film=/i.test(location.hash)) return null;
+  let q;
+  try { q = new URLSearchParams(location.hash.slice(1)); } catch { return null; }
+  const id = String(q.get('film') || '').trim();
+  if (!/^[a-z]+:[\w.-]{1,40}$/i.test(id)) return null;
+  return { id, titel: String(q.get('titel') || '').slice(0, 120), jahr: Number(q.get('jahr')) || null };
+}
+function oeffneFilmPruefung(p) {
+  history.replaceState(null, '', location.pathname + location.search + '#filme');
+  if (window.MeinVorteilFilme?.gestartet) { zeigeReiter('filme'); MeinVorteilFilme.pruefe(p); return; }
+  filmPruefen = p;
+  zeigeReiter('filme');
+}
+addEventListener('mein-vorteil-filme-hab', () => { if (S.vorteile) zeichne(); }); // Sammlung geändert -> Start-Kachel ohne deine Filme
 REITER_NEU.filme = () => { if (window.MeinVorteilFilme?.gestartet) MeinVorteilFilme.lade(); else if (reiterOffen === 'filme') starteFilme(); };
 
 // --- Woche: alles in woche.js (Logik + CSS), Daten knaller.json vom Radar – beides erst beim ersten Öffnen ----------------
@@ -3322,6 +3343,8 @@ function springNachLaden() {
 addEventListener('touchstart', () => { if (wartetAufZiel) nutzerScrollt = true; }, { passive: true });
 addEventListener('wheel', () => { if (wartetAufZiel) nutzerScrollt = true; }, { passive: true });
 addEventListener('hashchange', () => {
+  const fp = filmAusHash();
+  if (fp) { oeffneFilmPruefung(fp); return; }
   const r = reiterAusHash();
   if (r) { zeigeReiter(r); return; }
   const z = zielAusHash();
@@ -3422,6 +3445,8 @@ if (!kryptoStand().some(x => x.pos)) $('krypto-form').open = true;
     zeigeBereich('krypto', { scroll: false });
     return;
   }
+  const fp = filmAusHash();
+  if (fp) { oeffneFilmPruefung(fp); return; }
   const r = reiterAusHash();
   if (r) { zeigeReiter(r); return; }
   const z = zielAusHash();

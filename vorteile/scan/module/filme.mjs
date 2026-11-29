@@ -2234,7 +2234,7 @@ export default async function filme(ctx) {
   // 6) Einträge für Seite und Push: nur echte Treffer
   const eintraege = [];
   const mitPreis = t => t && t.preis != null && t.link && !t._alt;
-  const neuerEintrag = (t, { grund, wert, sofort, gruppe, zusatz = [] }) => {
+  const neuerEintrag = (t, { grund, wert, sofort, gruppe, zusatz = [], extra = {} }) => {
     // „statt“ = der übliche Preis, sobald es einen gibt (nie ein Kurz-Hoch); sonst wie bisher der zuletzt andere Preis.
     // „Tiefst seit <Monat Jahr>“: der Radar kennt nur, was er selbst gesehen hat (Prüfer 15.11.)
     const ueblich = t.ueblich != null && t.preis != null;
@@ -2250,7 +2250,7 @@ export default async function filme(ctx) {
       titel: filmPushTitel(t),
       link: t.link, quelle: 'Apple TV', datum: jetzt, jetzt, art: 'deal', preise: p, zeile,
       soGehts: t.typ === 'staffel' ? SO_STAFFEL : t.typ === 'box' ? SO_BOX : SO_FILM, wert, sofort, grund,
-      extra: { filmId: t.id, typ: t.typ, bild: t.bild, jahr: t.jahr, tiefst: t.tiefst?.p ?? null, gruppe },
+      extra: { filmId: t.id, typ: t.typ, bild: t.bild, jahr: t.jahr, tiefst: t.tiefst?.p ?? null, gruppe, ...extra },
     }));
   };
   const gemeldet = new Set();
@@ -2264,12 +2264,12 @@ export default async function filme(ctx) {
   for (const r of mostWanted?.reihen || []) for (const t of r.filme) {
     if (!t.unterAlarm || !mitPreis(t) || gemeldet.has(t.id)) continue;
     gemeldet.add(t.id);
-    neuerEintrag(t, { grund: 'Most Wanted zum Alarm-Preis', wert: 93, sofort: true, gruppe: 'most', zusatz: [`Most Wanted: ${r.name}`] });
+    neuerEintrag(t, { grund: 'Most Wanted zum Alarm-Preis', wert: 93, sofort: true, gruppe: 'most', zusatz: [`Most Wanted: ${r.name}`], extra: { filmTitel: t.titel } });
   }
   for (const s of mostWanted?.serien || []) for (const t of s.staffeln) {
     if (!t.unterAlarm || !mitPreis(t) || gemeldet.has(t.id)) continue;
     gemeldet.add(t.id);
-    neuerEintrag(t, { grund: 'Most Wanted: Staffel zum Alarm-Preis', wert: 91, sofort: true, gruppe: 'most', zusatz: [`Most Wanted: ${s.titel}`] });
+    neuerEintrag(t, { grund: 'Most Wanted: Staffel zum Alarm-Preis', wert: 91, sofort: true, gruppe: 'most', zusatz: [`Most Wanted: ${s.titel}`], extra: { filmTitel: t.titel } });
   }
   for (const t of gruppen.serien) {
     if (t.wunsch !== true || !mitPreis(t) || gemeldet.has(t.id) || !t._gesenkt) continue; // Regel wie bisher: nur deine Serien

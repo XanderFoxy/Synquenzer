@@ -18,13 +18,33 @@ export function berlin(jetzt) {
 const titelKey = e => 't' + schluessel(e.titel.slice(0, 50));
 const schonGemeldet = (e, gemeldet) => gemeldet[e.id] || gemeldet[titelKey(e)];
 
+/**
+ * Most Wanted (Xander 29.11.2026: „Sofortalarm auch für Filme, die ich schon habe“). Der Radar kennt die Sammlung nicht und soll
+ * sie nie kennen – sie bleibt auf dem iPhone. Darum öffnet das Tippen auf einen Most-Wanted-Push die Seite mit Apple-Nummer, Titel
+ * und Jahr (…/mein-vorteil/#film=itunes:123&titel=…&jahr=…, nur öffentliche Angaben); die Seite prüft dort selbst gegen die
+ * Sammlung und sagt ehrlich „Hast du schon“ oder „Fehlt dir noch“ (mit Knopf zu Apple). Abschalten: config.json →
+ * ntfy.mostWantedPruefen: false (dann wie vorher direkt zu Apple). -> Link | null
+ */
+export function pruefLink(e, cfg) {
+  if (e?.kategorie !== 'filme' || e.extra?.gruppe !== 'most' || cfg?.ntfy?.mostWantedPruefen === false) return null;
+  const basis = typeof cfg.seite === 'string' ? cfg.seite.trim().replace(/#.*$/, '') : '';
+  const id = typeof e.extra.filmId === 'string' ? e.extra.filmId.trim() : '';
+  if (!/^https:\/\/[^\s"'<>]+$/.test(basis) || !/^[a-z]+:[\w.-]{1,40}$/i.test(id)) return null;
+  const titel = typeof e.extra.filmTitel === 'string' ? e.extra.filmTitel.trim().slice(0, 120) : '';
+  const jahr = Number.isInteger(e.extra.jahr) && e.extra.jahr > 1880 && e.extra.jahr < 2100 ? String(e.extra.jahr) : '';
+  return `${basis}#${new URLSearchParams({ film: id, ...(titel ? { titel } : {}), ...(jahr ? { jahr } : {}) })}`;
+}
+
 export function sofortNachricht(e, cfg) {
+  const pruef = pruefLink(e, cfg);
   return {
     topic: cfg.ntfy.topic,
     title: `${KATEGORIEN[e.kategorie] || 'Vorteil'}: ${e.titel}`.slice(0, 140),
-    message: [e.zeile, `So geht's: ${e.soGehts}`].filter(Boolean).join('\n'),
-    click: e.link, priority: 4, tags: ['sparkles'],
-    actions: [{ action: 'view', label: 'Öffnen', url: e.link, clear: true }, { action: 'view', label: 'Alle Vorteile', url: cfg.seite }],
+    message: [e.zeile, pruef ? 'Schon in deiner Sammlung? Tippen – Mein Vorteil prüft es auf deinem iPhone.' : '', `So geht's: ${e.soGehts}`].filter(Boolean).join('\n'),
+    click: pruef || e.link, priority: 4, tags: ['sparkles'],
+    actions: pruef
+      ? [{ action: 'view', label: 'In Mein Vorteil prüfen', url: pruef, clear: true }, { action: 'view', label: 'Bei Apple öffnen', url: e.link }]
+      : [{ action: 'view', label: 'Öffnen', url: e.link, clear: true }, { action: 'view', label: 'Alle Vorteile', url: cfg.seite }],
   };
 }
 

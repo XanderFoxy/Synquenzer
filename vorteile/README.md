@@ -52,6 +52,14 @@ Zwei Stufen:
   (Prämien: höchstens 1 pro Lauf). **Höchstens 3 pro Tag.**
 - **Zusammenfassung** – alles andere **einmal am Tag ab 18 Uhr**, als eine einzige Nachricht. Wenn nichts Neues da ist, kommt nichts.
 
+**Most Wanted „Hast du ihn schon?“** (29.11.2026): Der Radar kennt Xanders Film-Sammlung nicht und soll sie nie kennen (sie
+bleibt auf dem iPhone). Ein Most-Wanted-Sofortpush öffnet darum beim Tippen die Seite mit Apple-Nummer, Titel und Jahr
+(`…/mein-vorteil/#film=itunes:…&titel=…&jahr=…`, `benachrichtigen.mjs` → `pruefLink`, Titel aus `extra.filmTitel`); die Seite
+prüft dort gegen die Sammlung und sagt „Hast du schon“ oder „Fehlt dir noch“ (mit Knopf zu Apple). Zeile in der Nachricht:
+„Schon in deiner Sammlung? Tippen – Mein Vorteil prüft es auf deinem iPhone.“ Knöpfe (wo ntfy sie zeigt): „In Mein Vorteil
+prüfen“, „Bei Apple öffnen“. Abschalten: `ntfy.mostWantedPruefen: false` (dann wie vorher direkt zu Apple). Andere Pushes
+unverändert.
+
 Jede Sache wird nur einmal gemeldet. Beim allerersten Lauf kommt nur eine Nachricht „Vorteils-Radar ist aktiv“.
 Kommt ein neuer Bereich dazu (z. B. Prämien), wird beim ersten Lauf nichts nachgemeldet – die Einträge stehen nur auf der Seite.
 
@@ -79,7 +87,7 @@ Alles in normalen Textdateien – auf GitHub die Datei öffnen, auf den Stift ti
   - `module.praemien.programme` – gepflegte Liste seriöser Programme (Prämie als **Richtwert**, Aufwand, Haken, Link) –
     vor dem Abschluss immer die aktuellen Bedingungen auf der Seite prüfen,
   - `module.praemien.ausschluss` – was bei Prämien nie vorkommen darf; `sofortAbNetto` (25 €) und `gratisSofortAbWert` (10 €) für Pushes,
-  - `ntfy.maxSofortProTag` und `ntfy.digestStunde`,
+  - `ntfy.maxSofortProTag` und `ntfy.digestStunde`, `ntfy.mostWantedPruefen` (Most-Wanted-Push öffnet die Prüfung auf der Seite),
   - `module.<bereich>.aktiv: false` schaltet einen Bereich aus.
   `"a|b"` heißt in allen Wort-Listen: a oder b.
 
