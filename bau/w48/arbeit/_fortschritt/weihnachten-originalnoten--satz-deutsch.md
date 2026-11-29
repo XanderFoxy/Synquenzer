@@ -34,3 +34,7 @@ Nächster Schritt: music21-Prüflauf (venv-m21), Sichtprüfung, dann deutsch.jso
 ## Stand 5
 - music21-Prüflauf 0 Probleme (_bau/original-deutsch/m21-pruefung.json); Sichtprüfung mit Notensatz der Klavier-App (sicht/*.png, nur für mich): Stille Nacht orig, Ros orig, Kling std, Tannenbaum std ok
 Nächster Schritt: werkzeug/json_bauen.py -> daten/noten/original/deutsch.json
+## Stand 6 – FERTIG
+- deutsch.json geschrieben (8 Lieder, Felder id/titel/komponist/texter/jahr/original{datei,etikett,art,als_erstfassung_belegt,fassung,tonart,takt,takte,begleitung,quelle,was_anders_als_heute}/standard{...}/lizenz_hinweise/unsicher/weiterlesen/geprueft)
+- Alle Prüfungen grün: eigene Prüfung 0, einlesen.js 0, music21 0, xmllint ok; node --check der .mjs/.cjs ok
+- Offen für Hauptsitzung: Dateien in App/Service-Worker aufnehmen (sw.js nicht angefasst); Anzeige-Etikett original.etikett nutzen (ehrlich: 3 Lieder ohne belegte Erstfassung)

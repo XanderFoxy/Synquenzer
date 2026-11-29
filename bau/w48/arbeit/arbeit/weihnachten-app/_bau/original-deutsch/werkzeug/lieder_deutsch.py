@@ -157,11 +157,11 @@ ODF_ANDERS = ('Falks Urfassung (spätestens 1816) war ein „Allerdreifeiertagsl
 ODF_QUELLE = (WP + '„O du fröhliche“ (de.wikipedia.org, Abschnitt „Melodie“); Text der Urfassung nach dem dort wiedergegebenen Druck (Falk). '
               'Erstdruck des Textes laut Artikel im „Zweiten Bericht“ der „Gesellschaft der Freunde in der Noth“ (abgeschlossen 30. 1. 1817).')
 LIEDER.append(lied(
-    'o-du-froehliche-original', 'O du fröliche', 'Johannes Daniel Falks „Allerdreifeiertagslied“, 1. Strophe (Urfassung)',
+    'o-du-froehliche-original', 'O du fröhliche', 'Urfassung: Johannes Daniel Falks „Allerdreifeiertagslied“, 1. Strophe (im Druck „O du fröliche“)',
     'Melodie: „O sanctissima“ (Druck 1792)', 'Johannes Daniel Falk (1816)', '1816 (Text); Melodiedruck 1792',
     'Urfassung des Textes (1. Strophe, Schreibung des Drucks), Melodie mit Generalbass-artiger Basslinie',
     ODF_QUELLE,
-    'Rechte Hand Melodie, linke Hand eine einfache Basslinie (eigener Satz; der Druck von 1792 hatte laut Fachliteratur zwei Stimmen und Bass – diese lagen hier nicht vor).',
+    'Rechte Hand Melodie, linke Hand eine einfache Basslinie (eigener Satz; der Druck von 1792 hatte laut einer Repertoire-Notiz (London Gallery Quire) zwei Singstimmen und Bass – diese lagen hier nicht vor).',
     ODF_ANDERS,
     'Tonart und Taktart des Drucks von 1792 nicht geprüft (hier C-Dur, 2/2 wie im Wikipedia-Notenbeispiel). '
     'Verteilung von „dich“ auf zwei Töne in der letzten Zeile ist angenommen (dem Urtext fehlt das „o“). Tempoangabe redaktionell.',
@@ -245,7 +245,7 @@ LIEDER.append(lied(
     ROS_QUELLE,
     'Rechte Hand Sopran + Alt, linke Hand Tenor + Bass – alle vier Stimmen notengetreu nach dem Notenbeispiel; Wiederholung ausgeschrieben. Takt 3–4 und 8–9: Alt und Tenor singen kurz denselben Ton (c1 bzw. a) – am Klavier die Taste nur einmal anschlagen.',
     ROS_ANDERS,
-    'Alt Takt 4/9: deutsches Notenbeispiel „d c4 c“, englisches „d c2“ – hier die deutsche Lesart. Originalnotation (Schlüssel, Notenwerte, '
+    'Alt Takt 3 und 8: deutsches Notenbeispiel „d c4 c“, englisches „d c2“ – hier die deutsche Lesart. Originalnotation (Schlüssel, Notenwerte, '
     'Taktstriche) von 1609 nicht selbst eingesehen; modern übertragen wie im Notenbeispiel (4/4 mit Überbindungen). Tempoangabe redaktionell.',
     -1, (4, 4), 16, ('Ruhig fließend', 'half', False, 50, 100), [
         S(1, 1, ROS_S, rel="c''", sprache='nederlands',

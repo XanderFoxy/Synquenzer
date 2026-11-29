@@ -5,9 +5,14 @@ Je Angebot: produkt, hersteller, preis_ca_eur, preis_hinweis, warum, login_noeti
 Bausteine: .../arbeit/gral/daten/_sprachen-bausteine/ (notizen.md = Rechercheauszüge, kNN_<id>.py je Kategorie, bau.py)
 
 ## Stand
-- [x] Recherche Deutsch (Notizen in _sprachen-bausteine/notizen.md)
-- [x] Bausteine Deutsch k01–k10 fertig (inkl. apps-vergleich mit Tabelle „vergleich“)
-- [ ] Weitere Sprachen: englisch, italienisch, arabisch, spanisch (je 3)
-- [~] bau.py geschrieben (_sprachen-bausteine/bau.py), läuft fehlerfrei für k01–k03
+- [x] Recherche (Notizen: _sprachen-bausteine/notizen.md)
+- [x] Bausteine k01–k10 Deutsch (einstieg-a1, alltag-a2-b1, beruf, pruefung, hoeren, sprechen, grammatik, wortschatz, kinder, apps-vergleich mit Tabelle „vergleich“)
+- [x] Bausteine k11–k14 weitere Sprachen (englisch, italienisch, arabisch, spanisch; je Gral/Preis-Leistung/Geheimtipp)
+- [x] bau.py: Prüfung ok, 14 Kategorien, 86 Angebote, 111 KB -> daten/sprachen-gratis.json
+- [x] Trockenlauf durch bau_app.kategorie_von: alle 14 Kategorien ok, Vergleichstabelle wird erkannt
+## Offene Punkte für die Hauptsitzung
+- bau_app.py LABEL ergänzen: login_noetig, kostenlos_umfang, datenschutz_hinweis, zuletzt_geprueft, link (sonst „Login noetig“ etc.)
+- bau_app.py übernimmt bei Alternativen nur produkt/wofuer/hersteller/preis/links -> Gratis-Umfang der Alternativen wird nicht angezeigt
+- Bereich in index/bau_app eintragen (Datei daten/sprachen-gratis.json), Symbol wählen
 ## Nächster Schritt
-Nächster Schritt: k11 englisch, k12 italienisch, k13 arabisch, k14 spanisch; dann bau.py: Alternativen bekommen automatisch links (bau_app.py liest bei Alternativen nur produkt/wofuer/hersteller/preis/links)
+FERTIG – nur noch Bericht.

@@ -4,7 +4,7 @@ Teile: (1) Entscheidungsbäume (2) Typische Fehler 80er/90er (3) Ersatzteile/Nac
 
 ## Stand
 - [x] Ordner + Fortschrittsdatei angelegt (Start, keine Vorarbeit vorhanden)
-- [~] Quellen recherchieren: _quellen.md hat Löten, Elkos, Batterie, Leitgummi, CCFL, Floppy, EPROM, Repair-Cafe, Recht, Display, FPGA, Platinen, Potis. Fehlt: Flachband, ESD/Sicherheit, 3D-Druck, Werkzeugpreise, Laufwerk Riemen, Foren
+- [x] Quellen recherchiert -> daten/_quellen.md (WebFetch blockiert, nur WebSearch; reicht)
 - [ ] Teil 1 Bäume -> daten/_teil1.json
 - [ ] Teil 2 -> daten/_teil2.json
 - [ ] Teil 3 -> daten/_teil3.json
@@ -12,4 +12,5 @@ Teile: (1) Entscheidungsbäume (2) Typische Fehler 80er/90er (3) Ersatzteile/Nac
 - [ ] Zusammenführen + python3-Prüfung -> reparatur.json
 
 ## Nächster Schritt
-Quellen recherchieren.
+Noch 1 Suche (UrhG 53/69d, Entsorgung), dann Bausteine _quellen.json, _teil1.json ... per Python schreiben.
+Struktur: quellen{id:{titel,url}}, baeume[{id,titel,start,knoten{id:{pruefen,messwert,frage,antworten[{text,weiter}]}|{ergebnis,tun,verweis}}}], fehler[], ersatzteile{beschaffen[],nachbau[]}, werkzeug[], recht[]

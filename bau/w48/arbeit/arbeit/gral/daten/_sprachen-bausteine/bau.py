@@ -16,7 +16,12 @@ def lade():
     kats = []
     for p in sorted(glob.glob(os.path.join(HIER, 'k[0-9][0-9]_*.json'))):
         with open(p, encoding='utf-8') as f:
-            kats.append(json.load(f))
+            k = json.load(f)
+        # Die App liest bei Alternativen nur produkt/wofuer/hersteller/preis/links -> Link als klickbaren Eintrag mitgeben
+        for a in k.get('alternativen', []):
+            if a.get('link') and not a.get('links'):
+                a['links'] = [{'shop': 'Offizielle Seite' if 'youtube.com/results' not in a['link'] else 'YouTube-Suche', 'url': a['link']}]
+        kats.append(k)
     return kats
 
 def pruefe(kats):

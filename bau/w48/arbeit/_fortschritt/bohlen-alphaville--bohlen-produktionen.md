@@ -17,3 +17,8 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 - Discogs (api.discogs.com) und musicbrainz.org vom Netz gesperrt -> nur Wikipedia + Websuche. Im Bericht erwähnen.
 - Alphaville/Marian Gold: 0 Treffer "Bohlen" in de/en Alphaville, Marian Gold, Alphaville-Diskografie (roh/*); 0 Treffer Alphaville in Bohlen-Liste (1313 Zeilen) -> "nicht belegt"
 - Nächster Schritt: Alben über Wikipedia-Backlinks auf Dieter_Bohlen (Kategorie Album) finden -> teil-alben.json
+## Stand 4
+- roh/backlinks.json (618 Artikel verlinken Bohlen, 61 Alben), roh/alben-artikel.json (Wikitext der 61 Albumartikel)
+- werkzeug/parse_alben.py -> teil-alben.json (erste Fassung; Chartregex muss Jahrescharts überspringen, Feldnamen Künstler/Jahr ergänzen)
+- Idee: Mitautoren aus Titellisten der Albumartikel ziehen (z. B. Berg-Alben: Bohlen, Andrea Berg, Oliver Lukas)
+- Nächster Schritt: Backlinks mit blredirect=1 (Weiterleitungen), Albumparser v2, Mitautoren-Extraktor

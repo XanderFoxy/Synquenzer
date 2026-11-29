@@ -1,0 +1,328 @@
+[
+ {
+  "id": "stille-nacht",
+  "titel": "Stille Nacht, heilige Nacht",
+  "komponist": "Franz Xaver Gruber",
+  "texter": "Joseph Mohr",
+  "jahr": 1818,
+  "original": {
+   "datei": "daten/noten/original/stille-nacht-original.musicxml",
+   "etikett": "Originalmelodie (älteste erhaltene Handschrift, um 1820/25)",
+   "art": "originalmelodie",
+   "als_erstfassung_belegt": true,
+   "fassung": "Originalfassung, so weit überliefert: beide Singstimmen wie im Wikipedia-Notenbeispiel „Originalmelodie“",
+   "tonart": "D-Dur",
+   "takt": "6/8",
+   "takte": 12,
+   "begleitung": "Rechte Hand: beide Singstimmen notengetreu. Linke Hand: ersetzt die Gitarre im Gitarrenstil (Bass – Akkord – Akkord) mit den Harmonien D, A7, G – eigener Satz, die Gitarrenstimme des Autographs lag nicht vor.",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Stille Nacht, heilige Nacht“ (de.wikipedia.org, Abschnitt „Originalmelodie“; gleich im englischen Artikel „Silent Night“, Abschnitt „Original melody“). Laut Artikel ist Grubers Urschrift vom 24. 12. 1818 verschollen; das älteste erhaltene Autograph schrieb Joseph Mohr um 1820/25 (D-Dur, 6/8, 2 Stimmen, Gitarre; Salzburg Museum).",
+   "was_anders_als_heute": "Original: zwei Singstimmen und Gitarre, D-Dur, 6/8; Melodie verziert (Wechselnoten bei „Alles schläft“ und „einsam wacht“, Doppelschlag bei „Stille“, „traute“, „Knab’“), Pause nach jedem „Nacht“ statt langem Ton, die Steigerung „Schlafe in himmlischer Ruh“ liegt eine Terz tiefer (cis–cis–cis–e–d–cis statt e–e–g–e–cis). Text: „Nur das traute heilige Paar“, „Holder Knab’ im lockigten Haar“, „Schlafe“. Heute: eine Stimme, schlichterer Rhythmus, „hochheilige Paar“, „Holder Knabe im lockigen Haar“, „Schlaf“; Tonart in Liederbüchern meist C-, B- oder D-Dur."
+  },
+  "standard": {
+   "datei": "daten/noten/original/stille-nacht-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, D-Dur, 6/8",
+   "tonart": "D-Dur",
+   "takt": "6/8",
+   "takte": 12,
+   "begleitung": "Rechte Hand Melodie, linke Hand Bass + Akkord je halber Takt (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Silent Night“ (en.wikipedia.org), Notenbeispiel „Contemporary“ (dort in C notiert und nach D-Dur transponiert dargestellt); Text der 1. Strophe in heute üblicher Form."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Welche Handschrift das Wikipedia-Notenbeispiel genau wiedergibt, nennt der Artikel nicht. Gitarrenstimme nicht originalgetreu (eigener Satz). Bindebögen über den Doppelnoten ergänzt (im Notenbeispiel als Balken notiert). Tempoangabe redaktionell. Standardfassung: Tonart in Liederbüchern unterschiedlich (oft C- oder B-Dur); hier D-Dur wie das Original, damit man vergleichen kann. Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht",
+   "https://en.wikipedia.org/wiki/Silent_Night",
+   "https://www.stillenacht.at/en/text-and-music"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "o-tannenbaum",
+  "titel": "O Tannenbaum",
+  "komponist": "Volksweise",
+  "texter": "August Zarnack (1819), Ernst Anschütz (1824)",
+  "jahr": 1824,
+  "original": {
+   "datei": "daten/noten/original/o-tannenbaum-original.musicxml",
+   "etikett": "Text wie im Erstdruck 1824 – Melodie in überlieferter Form",
+   "art": "urtext_mit_ueberlieferter_melodie",
+   "als_erstfassung_belegt": false,
+   "fassung": "Text der 1. Strophe nach Anschütz’ Erstdruck 1824; Melodie in der überlieferten Form, schlichter Satz (Melodie mit gehaltenen Akkorden)",
+   "tonart": "G-Dur",
+   "takt": "3/4",
+   "takte": 13,
+   "begleitung": "Rechte Hand Melodie, linke Hand gehaltene Akkorde (eigener Satz; zum Erstdruck ist keine Begleitung überliefert, die hier vorlag).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „O Tannenbaum“ (de.wikipedia.org, Abschnitt „Melodie“; Text nach dem Erstdruck 1824 laut Artikel). Laut Artikel unterlegten Zarnack und Anschütz ihre Texte einer Volksweise aus dem Mildheimischen Liederbuch (1799, „Es lebe hoch der Zimmermannsgeselle“); später setzte sich die Melodie des Studentenlieds „Lauriger Horatius“ durch.",
+   "was_anders_als_heute": "Anschütz 1824 (Erstdruck): „Wie treu sind deine Blätter“ (aus Zarnacks Liebeslied 1819, Treue des Baums gegen Untreue der Geliebten); heute meist „Wie grün sind deine Blätter“ (im 20. Jh. durchgesetzt). Die Melodie ist eine ältere Volksweise."
+  },
+  "standard": {
+   "datei": "daten/noten/original/o-tannenbaum-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, G-Dur, 3/4",
+   "tonart": "G-Dur",
+   "takt": "3/4",
+   "takte": 13,
+   "begleitung": "Rechte Hand Melodie, linke Hand Walzer-Begleitung Bass – Akkord – Akkord (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „O Tannenbaum“ (de.wikipedia.org, Abschnitt „Melodie“; Text nach dem Erstdruck 1824 laut Artikel). Laut Artikel unterlegten Zarnack und Anschütz ihre Texte einer Volksweise aus dem Mildheimischen Liederbuch (1799, „Es lebe hoch der Zimmermannsgeselle“); später setzte sich die Melodie des Studentenlieds „Lauriger Horatius“ durch. Text der 1. Strophe in heute üblicher Form („grün“)."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Ob Anschütz 1824 genau diese Melodiefassung druckte, ist nicht geprüft: Wikipedia nennt die Volksweise von 1799 und sagt, später habe sich die „Lauriger Horatius“-Melodie durchgesetzt; das Notenbeispiel zeigt die heutige Melodie. Form A–B–A ausgeschrieben (statt Da capo). Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/O_Tannenbaum"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "o-du-froehliche",
+  "titel": "O du fröhliche",
+  "komponist": "Melodie „O sanctissima“ (Druck 1792)",
+  "texter": "Johannes Daniel Falk (Str. 1), Heinrich Holzschuher (Str. 2–3)",
+  "jahr": 1816,
+  "original": {
+   "datei": "daten/noten/original/o-du-froehliche-original.musicxml",
+   "etikett": "Urtext 1816 (Falk, „Allerdreifeiertagslied“) – Melodie in überlieferter Form",
+   "art": "urtext_mit_ueberlieferter_melodie",
+   "als_erstfassung_belegt": false,
+   "fassung": "Urfassung des Textes (1. Strophe, Schreibung des Drucks), Melodie mit Generalbass-artiger Basslinie",
+   "tonart": "C-Dur",
+   "takt": "2/2",
+   "takte": 16,
+   "begleitung": "Rechte Hand Melodie, linke Hand eine einfache Basslinie (eigener Satz; der Druck von 1792 hatte laut einer Repertoire-Notiz (London Gallery Quire) zwei Singstimmen und Bass – diese lagen hier nicht vor).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „O du fröhliche“ (de.wikipedia.org, Abschnitt „Melodie“); Text der Urfassung nach dem dort wiedergegebenen Druck (Falk). Erstdruck des Textes laut Artikel im „Zweiten Bericht“ der „Gesellschaft der Freunde in der Noth“ (abgeschlossen 30. 1. 1817).",
+   "was_anders_als_heute": "Falks Urfassung (spätestens 1816) war ein „Allerdreifeiertagslied“: je eine Strophe für Weihnachten, Ostern und Pfingsten. Strophe 1 im Druck: „O du fröliche …“ und am Schluss „Freue, freue dich, Christenheit!“ (ohne „o“). Heute: drei Weihnachtsstrophen (Strophen 2 und 3 von Heinrich Holzschuher, 1826), Schluss „Freue, freue dich, o Christenheit!“. Die Melodie ist das Marienlied „O sanctissima“, ältester bekannter Druck 1792 (London, „Sicilian mariner’s hymn“, zwei Stimmen mit Bass)."
+  },
+  "standard": {
+   "datei": "daten/noten/original/o-du-froehliche-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, C-Dur, 2/2",
+   "tonart": "C-Dur",
+   "takt": "2/2",
+   "takte": 16,
+   "begleitung": "Rechte Hand Melodie, linke Hand Akkorde in halben Noten (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „O du fröhliche“ (de.wikipedia.org, Abschnitt „Melodie“); Text der Urfassung nach dem dort wiedergegebenen Druck (Falk). Erstdruck des Textes laut Artikel im „Zweiten Bericht“ der „Gesellschaft der Freunde in der Noth“ (abgeschlossen 30. 1. 1817). Text der 1. Strophe in heutiger Form."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Tonart und Taktart des Drucks von 1792 nicht geprüft (hier C-Dur, 2/2 wie im Wikipedia-Notenbeispiel). Verteilung von „dich“ auf zwei Töne in der letzten Zeile ist angenommen (dem Urtext fehlt das „o“). Tempoangabe redaktionell. Standardfassung: Tonart in Gesangbüchern unterschiedlich; hier C-Dur wie im Wikipedia-Notenbeispiel. Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/O_du_fr%C3%B6hliche",
+   "https://en.wikipedia.org/wiki/O_sanctissima"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "leise-rieselt-der-schnee",
+  "titel": "Leise rieselt der Schnee",
+  "komponist": "Melodie überliefert (Eduard Ebel zugeschrieben, unbelegt)",
+  "texter": "Eduard Ebel",
+  "jahr": 1895,
+  "original": {
+   "datei": "daten/noten/original/leise-rieselt-der-schnee-original.musicxml",
+   "etikett": "Urtext 1895 (Ebel) – Melodie in überlieferter Form",
+   "art": "urtext_mit_ueberlieferter_melodie",
+   "als_erstfassung_belegt": false,
+   "fassung": "Urtext der 1. Strophe (Ebel 1895) mit der überlieferten Melodie, schlichter Satz",
+   "tonart": "G-Dur",
+   "takt": "6/8",
+   "takte": 8,
+   "begleitung": "Rechte Hand Melodie, linke Hand gehaltene Akkorde (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Leise rieselt der Schnee“ (de.wikipedia.org, Abschnitt „Melodie“; gleich im englischen Artikel). Text der Urfassung nach Ebels „Gesammelten Gedichten“ (1895), wie im Artikel wiedergegeben.",
+   "was_anders_als_heute": "Ebels „Weihnachtsgruß“ (Gesammelte Gedichte, 1895) hat „Still und starr liegt der See“ und „Freue Dich“; heute meist „still und starr ruht der See“. Ebels eigene Veröffentlichung enthält nur den Text, keine Noten."
+  },
+  "standard": {
+   "datei": "daten/noten/original/leise-rieselt-der-schnee-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, G-Dur, 6/8",
+   "tonart": "G-Dur",
+   "takt": "6/8",
+   "takte": 8,
+   "begleitung": "Rechte Hand Melodie, linke Hand Bass + Akkord je halber Takt (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Leise rieselt der Schnee“ (de.wikipedia.org, Abschnitt „Melodie“; gleich im englischen Artikel). Text der Urfassung nach Ebels „Gesammelten Gedichten“ (1895), wie im Artikel wiedergegeben. Text der 1. Strophe in heute üblicher Form („ruht der See“)."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Wer die Melodie schrieb und wann sie zuerst gedruckt wurde, ist unbelegt (Ebels Buch enthält nur den Text). Die Melodie ist daher die heute überlieferte, keine belegte Erstfassung. Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/Leise_rieselt_der_Schnee"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "es-ist-ein-ros-entsprungen",
+  "titel": "Es ist ein Ros entsprungen",
+  "komponist": "Satz: Michael Praetorius; Melodie: Speyer 1599",
+  "texter": "Speyerer Gebetbuch 1599 (Str. 1)",
+  "jahr": 1609,
+  "original": {
+   "datei": "daten/noten/original/es-ist-ein-ros-entsprungen-original.musicxml",
+   "etikett": "Originalsatz Praetorius 1609, vierstimmig (modern gesetzt)",
+   "art": "originalsatz",
+   "als_erstfassung_belegt": true,
+   "fassung": "Vierstimmiger Originalsatz von Praetorius in moderner Notation (Violin-/Bassschlüssel, Taktstriche, F-Dur)",
+   "tonart": "F-Dur",
+   "takt": "4/4",
+   "takte": 18,
+   "begleitung": "Rechte Hand Sopran + Alt, linke Hand Tenor + Bass – alle vier Stimmen notengetreu nach dem Notenbeispiel; Wiederholung ausgeschrieben. Takt 3–4 und 8–9: Alt und Tenor singen kurz denselben Ton (c1 bzw. a) – am Klavier die Taste nur einmal anschlagen.",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Es ist ein Ros entsprungen“ (de.wikipedia.org; vierstimmiger Satz von Michael Praetorius, gleich im englischen Artikel). Text 1609 nach der im Artikel wiedergegebenen wissenschaftlichen Transkription (Historisch-kritisches Liederlexikon), Schreibung modernisiert.",
+   "was_anders_als_heute": "Praetorius 1609 (Musae Sioniae VI, Nr. 53): vierstimmiger Chorsatz, ohne Taktstriche gedruckt; Text „als uns die Alten sungen, aus Jesse kam die Art“. Heute (Gesangbücher): „wie uns die Alten sungen, von Jesse kam die Art“; meist wird derselbe Praetorius-Satz gesungen. Die Melodie selbst ist älter (Speyerer Gebetbuch 1599)."
+  },
+  "standard": {
+   "datei": "daten/noten/original/es-ist-ein-ros-entsprungen-standard.musicxml",
+   "fassung": "Heute übliche Text- und Melodiefassung mit Praetorius’ Harmonien, leichter: ohne Tenor",
+   "tonart": "F-Dur",
+   "takt": "4/4",
+   "takte": 18,
+   "begleitung": "Rechte Hand Melodie + Alt, linke Hand Bass (Praetorius’ Stimmen, Tenor weggelassen – leichter spielbar).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Es ist ein Ros entsprungen“ (de.wikipedia.org; vierstimmiger Satz von Michael Praetorius, gleich im englischen Artikel). Text 1609 nach der im Artikel wiedergegebenen wissenschaftlichen Transkription (Historisch-kritisches Liederlexikon), Schreibung modernisiert. Text der 1. Strophe in heutiger Form."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Alt Takt 3 und 8: deutsches Notenbeispiel „d c4 c“, englisches „d c2“ – hier die deutsche Lesart. Originalnotation (Schlüssel, Notenwerte, Taktstriche) von 1609 nicht selbst eingesehen; modern übertragen wie im Notenbeispiel (4/4 mit Überbindungen). Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/Es_ist_ein_Ros_entsprungen",
+   "https://imslp.org/wiki/Es_ist_ein_Ros_entsprungen_(Praetorius,_Michael)"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "ihr-kinderlein-kommet",
+  "titel": "Ihr Kinderlein, kommet",
+  "komponist": "Johann Abraham Peter Schulz",
+  "texter": "Christoph von Schmid",
+  "jahr": 1794,
+  "original": {
+   "datei": "daten/noten/original/ihr-kinderlein-kommet-original.musicxml",
+   "etikett": "Erstfassung nicht verfügbar – überlieferte Melodie im schlichten Satz",
+   "art": "keine_erstfassung",
+   "als_erstfassung_belegt": false,
+   "fassung": "Älteste hier erreichbare Notenfassung (nicht die belegte Erstfassung), schlichter zweistimmiger Satz (Melodie + Bass)",
+   "tonart": "D-Dur",
+   "takt": "2/4",
+   "takte": 17,
+   "begleitung": "Rechte Hand Melodie, linke Hand einfache Basslinie in Vierteln (eigener Satz, im Stil der „Lieder im Volkston“ – keine Originalbegleitung).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Ihr Kinderlein, kommet“ (de.wikipedia.org, Abschnitt „Melodie und Liedtext“; gleich im englischen Artikel).",
+   "was_anders_als_heute": "Text: Christoph von Schmid, „Die Kinder bey der Krippe“ (um 1808/10, Erstdruck 1811), ursprünglich acht Strophen. Melodie: Johann Abraham Peter Schulz 1794 für Beckers Frühlingslied „Wie reizend, wie wonnig“. Friedrich Hermann Eickhoff legte 1829 Schmids Text auf diese Melodie und veränderte beim Druck 1832 die Schlusswendung; so steht sie im Evangelischen Gesangbuch (EG 43). Das Gotteslob (GL 248) nimmt die Fassung von 1794 mit dem unveränderten Schluss."
+  },
+  "standard": {
+   "datei": "daten/noten/original/ihr-kinderlein-kommet-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, D-Dur, 2/4",
+   "tonart": "D-Dur",
+   "takt": "2/4",
+   "takte": 17,
+   "begleitung": "Rechte Hand Melodie, linke Hand Bass + Akkord (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Ihr Kinderlein, kommet“ (de.wikipedia.org, Abschnitt „Melodie und Liedtext“; gleich im englischen Artikel)."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Die Schlusswendung von 1794 (GL 248) lag hier nicht vor; das Wikipedia-Notenbeispiel sagt nicht, ob es die Fassung 1794 oder 1832 zeigt. Diese Datei ist daher NICHT nachweislich die Erstfassung – Melodie wie im Notenbeispiel. Tempoangabe redaktionell. Standardfassung: Ob die Schlusswendung der EG- (1832) oder der GL-Fassung (1794) entspricht, nennt die Quelle nicht. Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/Ihr_Kinderlein,_kommet",
+   "https://imslp.org/wiki/Ihr_Kinderlein_kommet_(Schulz,_Johann_Abraham_Peter)"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "alle-jahre-wieder",
+  "titel": "Alle Jahre wieder",
+  "komponist": "Friedrich Silcher",
+  "texter": "Wilhelm Hey",
+  "jahr": 1842,
+  "original": {
+   "datei": "daten/noten/original/alle-jahre-wieder-original.musicxml",
+   "etikett": "Erstdruck 1842 nicht eingesehen – überlieferte Melodie im schlichten Satz",
+   "art": "keine_erstfassung",
+   "als_erstfassung_belegt": false,
+   "fassung": "Älteste hier erreichbare Notenfassung (nicht der eingesehene Erstdruck), schlichter zweistimmiger Satz (Melodie + Bass)",
+   "tonart": "D-Dur",
+   "takt": "4/4",
+   "takte": 8,
+   "begleitung": "Rechte Hand Melodie, linke Hand einfache Basslinie (eigener Satz, keine Originalbegleitung).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Alle Jahre wieder“ (de.wikipedia.org, Abschnitt „Text und Melodie“; gleich im englischen Artikel).",
+   "was_anders_als_heute": "Text: Wilhelm Hey 1837 („Noch funfzig Fabeln für Kinder“), Melodie: Friedrich Silcher 1842 (Zwölf Kinderlieder aus dem Anhange des Speckter’schen Fabelbuches). Die 1. Strophe lautet damals wie heute gleich. Es gibt weitere Melodien (Ernst Anschütz; Christian Heinrich Rinck 1827)."
+  },
+  "standard": {
+   "datei": "daten/noten/original/alle-jahre-wieder-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, D-Dur, 4/4",
+   "tonart": "D-Dur",
+   "takt": "4/4",
+   "takte": 8,
+   "begleitung": "Rechte Hand Melodie, linke Hand Bass + Akkord (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Alle Jahre wieder“ (de.wikipedia.org, Abschnitt „Text und Melodie“; gleich im englischen Artikel)."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Silchers Erstdruck 1842 (Tonart, Begleitung, Einzelheiten) lag hier nicht vor; Melodie wie im Wikipedia-Notenbeispiel. Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/Alle_Jahre_wieder",
+   "https://imslp.org/wiki/Alle_Jahre_wieder_(Silcher,_Friedrich)"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ },
+ {
+  "id": "kling-gloeckchen",
+  "titel": "Kling, Glöckchen, klingelingeling",
+  "komponist": "Volksweise (Komponist unbekannt)",
+  "texter": "Karl Enslin",
+  "jahr": 1854,
+  "original": {
+   "datei": "daten/noten/original/kling-gloeckchen-original.musicxml",
+   "etikett": "Erstfassung 1854 (andere Melodie) nicht verfügbar – überlieferte Melodie",
+   "art": "keine_erstfassung",
+   "als_erstfassung_belegt": false,
+   "fassung": "Heute überlieferte Melodie in schlichtem zweistimmigem Satz – NICHT die Erstfassung von 1854 (Melodie von Wilhelm Speyer, hier nicht vorhanden)",
+   "tonart": "F-Dur",
+   "takt": "2/4",
+   "takte": 16,
+   "begleitung": "Rechte Hand Melodie, linke Hand einfache Basslinie (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Kling, Glöckchen, klingelingeling“ (de.wikipedia.org, Abschnitt „Melodie“).",
+   "was_anders_als_heute": "Text: Karl Enslin, „Christkindchens Einlass“, Erstdruck 1854 (Benedikt Widmanns „Liederquelle“, Heft 2). Die Melodie dieser Erstausgabe schrieb Wilhelm Speyer – sie ist NICHT die heute gesungene. Die heutige Melodie ist anonym und ab 1862 belegt (Sammlung Heinrich Oberhoffer, „mit wenigen Abweichungen“); die Zuschreibung an Benedikt Widmann beruht offenbar auf einer Verwechslung."
+  },
+  "standard": {
+   "datei": "daten/noten/original/kling-gloeckchen-standard.musicxml",
+   "fassung": "Heute übliche Melodie- und Textfassung, F-Dur, 2/4",
+   "tonart": "F-Dur",
+   "takt": "2/4",
+   "takte": 16,
+   "begleitung": "Rechte Hand Melodie, linke Hand Bass + Akkord (eigener Satz).",
+   "quelle": "Wikipedia-Notenbeispiel (LilyPond) im Artikel „Kling, Glöckchen, klingelingeling“ (de.wikipedia.org, Abschnitt „Melodie“)."
+  },
+  "liedtext": "1. Strophe als Liedtext unter der Melodie (gemeinfrei, Autoren seit über 70 Jahren verstorben)",
+  "lizenz_hinweise": "Lied gemeinfrei. Notentext der Melodie(n) nach dem Wikipedia-Notenbeispiel (CC BY-SA 4.0, Wikipedia-Mitwirkende) – deshalb stehen beide Dateien unter CC BY-SA 4.0 (Namensnennung + Weitergabe unter gleichen Bedingungen); Klavierbegleitung eigener Satz der Weihnachts-App. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "unsicher": "Speyers Melodie von 1854 und die Fassung von 1862 lagen hier nicht vor; die Datei zeigt die heute überlieferte Melodie. Tempoangabe redaktionell.",
+  "weiterlesen": [
+   "https://de.wikipedia.org/wiki/Kling,_Gl%C3%B6ckchen,_klingelingeling"
+  ],
+  "geprueft": {
+   "eigene_pruefung": "Takte voll je Stimme, Takt-/Tonart, Bögen gepaart, Notenwerte passen – 0 Fehler",
+   "klavier_parser": "einlesen.js der Klavier-App – liest beide Dateien fehlerfrei",
+   "music21": "music21 10.5 – 0 Probleme"
+  }
+ }
+]

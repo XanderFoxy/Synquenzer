@@ -84,3 +84,16 @@
 - https://www.mikrocontroller.net/topic/250371  LCD-Ersatz über Typbezeichnung/Datenblatt
 - https://www.mikrocontroller.net/topic/526769  Folientastatur wiederbeleben
 - https://www.mikrocontroller.net/topic/351040  Hintergrundbeleuchtung: Spannung am Stecker messen, Gegentest
+## Sicherheit Netzteil
+- https://repairfaq.org/sam/safety.htm  Safety Guidelines (Netz-Elkos tödlich, Entladen über Widerstand 100-500 Ohm/V, Trenntrafo, Stelltrafo ist KEIN Trenntrafo)
+- https://repairfaq.org/sam/smpsfaq.htm  Schaltnetzteile
+## Klaviatur Anschlag
+- https://syntaur.com/blog/?m=202209  zwei Kontakte, Zeitdifferenz=Anschlag; Leiste tauschen -> wandert Fehler?
+- https://lnx.crumar.it/help/knowledgebase.php?article=37
+- https://www.matrixsynth.com/2011/10/roland-d-50-key-contact.html
+## Display Kontrast
+- https://midibox.org/dokuwiki/offline/troubleshooting_lcd_displays.html  Kontrastspannung oft 0..-5 V; Pinbelegung Datenblatt
+- https://falseelectronics.blogspot.com/2019/03/yamaha-qy20.html  Vee zu niedrig (-5 statt ~-10 V), Teile getauscht -> -9,2 V
+## Preise
+- https://www.vergleich.org/loetstation/  Einsteiger bis ca. 30 EUR
+## FEHLT Netz: WebFetch blockiert (ifixit.com, repairfaq.org nicht erreichbar) -> nur Suchergebnisse
