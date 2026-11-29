@@ -7,7 +7,7 @@ import { S, A, C, $, $$, esc, ico, blatt, sag, wach, waehle, ACC } from './ui.js
 
 const ZIEL = 'https://dbdnsryoivvezspgydpx.supabase.co/rest/v1/rpc/mischpult_einsenden';
 const SCHLUESSEL = 'sb_publishable_6utuy3es2447DjAQvxdrUQ_F-6fE5_M';   // öffentlicher Schlüssel: darf nur einsenden, nichts lesen
-const VERSION = '0.2.0';
+const VERSION = '0.2.1';
 export const SATZ_TEXT = 'Gesendet werden Messwerte (Lautstärke, Frequenzbänder, Zeitpunkte), die Dateinamen und der Name dieses Satzes – kein Ton. Lesen können sie nur Claude und wer die Datenbank verwaltet.';
 const SITZUNG = (() => { const b = new Uint8Array(12); crypto.getRandomValues(b); return 'm' + [...b].map((x) => x.toString(36).padStart(2, '0')).join('').slice(0, 20); })();
 // Steuer-, Format-, Privat- und unsichtbare Zeichen (Bidi, Tag-Zeichen, Variations-Wähler, Füllzeichen); Server prüft dieselben Bereiche
