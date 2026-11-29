@@ -27,4 +27,4 @@ Stand: Analyse läuft (Basis 0.2.0, neu wird 0.2.1)
 - Atem im Browser ok (Untertitel je Phase), Zeile-Mikro: nach Unterbrechung selbst neu verbunden (2. Strom live, 'du singst Ges3'), Pause-Fotos 428×926/926×428/760×1000 ohne Querscroll (fotos/l-pause-*.png). Alte Live-Anzeige wird bei Pause geleert. trainer.js importiert takt.js als Namensraum (robust bei altem Cache). .tr-start-box flex-wrap.
 - Regression fuehrung/mikro.cjs ok, keine Konsolenfehler.
 ## Nächster Schritt
-- Diff zur Sicherung zusammenstellen, Bericht (SubagentHandback)
+- FERTIG. Geänderte Dateien: js/app.js js/trainer.js js/ton.js js/takt.js js/bewertung.js js/vokalspiegel.js js/mitsingen.js stil.css. Neue Version 0.2.1 (nur Übersicht trägt Versionen; kein Service Worker). Nur noch Bericht abgeben.
