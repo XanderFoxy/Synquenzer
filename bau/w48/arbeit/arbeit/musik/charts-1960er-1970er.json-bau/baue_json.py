@@ -269,7 +269,7 @@ for l in L:
     e['auswahl'] = 'DE Nr. 1' if l['de_nr1'] else ('DE Jahres-Top-10' if l['de_jahr'] else ('US Jahres-Top-10' if l.get('us_jahr') else 'Ergänzung ' + l['ergaenzung']))
     out.append(e)
 out.sort(key=lambda e: (e['jahr'], e['chart'].get('erstmals_platz_1') or '9', e['chart'].get('jahresplatz') or 99))
-doc = dict(bereich='Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (Musikmarkt, ab Sept. 1977 Media Control), die übrigen Titel der deutschen Jahreshitparade (Top 10) und die Top 10 der US-Jahresliste (Billboard Hot 100) je Jahr – mit Schlager-Klassikern und Disco.',
+doc = dict(bereich='Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (Musikmarkt, ab Sept. 1977 Media Control), die übrigen Titel der deutschen Jahreshitparade (Top 10) und die Top 10 der US-Jahresliste (Billboard Hot 100) je Jahr – mit Schlager-Klassikern und Disco; dazu eine kleine Ergänzung bekannter Disco- und Schlager-Klassiker ohne Platz in diesen Listen.',
            stand='Nov 2026',
            hinweise=['Auswahl: Feld „auswahl“ sagt, warum ein Lied drin ist. „interpret“ ist die Fassung, die das Lied in der jeweiligen Liste bekannt gemacht hat; die Ur-Fassung steht bei Coverversionen unter „vorlage“.',
                      'Kauf-Links sind Suchlinks: Die Shop-Schnittstelle war in der Recherche gesperrt, darum ist nicht geprüft, ob die Originalausgabe digital erhältlich ist. Reihenfolge: Original-Single bzw. Original-Album, dann nächstes Original, Sammlungen nur als letzter Ausweg (art = compilation).',

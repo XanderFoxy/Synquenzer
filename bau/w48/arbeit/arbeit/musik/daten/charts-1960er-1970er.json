@@ -1,16 +1,18 @@
 {
- "bereich": "Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (Musikmarkt, ab Sept. 1977 Media Control), die übrigen Titel der deutschen Jahreshitparade (Top 10) und die Top 10 der US-Jahresliste (Billboard Hot 100) je Jahr – mit Schlager-Klassikern und Disco.",
+ "bereich": "Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (Musikmarkt, ab Sept. 1977 Media Control), die übrigen Titel der deutschen Jahreshitparade (Top 10) und die Top 10 der US-Jahresliste (Billboard Hot 100) je Jahr – mit Schlager-Klassikern und Disco; dazu eine kleine Ergänzung bekannter Disco- und Schlager-Klassiker ohne Platz in diesen Listen.",
  "stand": "Nov 2026",
  "hinweise": [
   "Auswahl: Feld „auswahl“ sagt, warum ein Lied drin ist. „interpret“ ist die Fassung, die das Lied in der jeweiligen Liste bekannt gemacht hat; die Ur-Fassung steht bei Coverversionen unter „vorlage“.",
   "Kauf-Links sind Suchlinks: Die Shop-Schnittstelle war in der Recherche gesperrt, darum ist nicht geprüft, ob die Originalausgabe digital erhältlich ist. Reihenfolge: Original-Single bzw. Original-Album, dann nächstes Original, Sammlungen nur als letzter Ausweg (art = compilation).",
   "sicherheit „geprüft“: Erscheinungsjahr/-art aus Wikipedia (Infobox des Lied- bzw. Albumartikels oder Diskografie). „aus_wissen“: kein passender Artikel – Jahr aus dem Chartjahr abgeleitet, Label meist offen.",
   "Chartwochen der 60er sind aus Monats-/Halbmonatslisten umgerechnet und daher Näherungswerte.",
-  "Keine Songtexte; Hintergrundtexte sind eigene Zusammenfassungen belegter Fakten."
+  "Keine Songtexte; Hintergrundtexte sind eigene Zusammenfassungen belegter Fakten.",
+  "Feld chart.wochen: siehe chart.wochen_bedeutung („Wochen auf Platz 1“ bei deutschen Nummer-eins-Hits, sonst Wochen in der Hitparade). Bei US-Nummer-eins-Hits steht die Zahl der Wochen an der Spitze zusätzlich in chart.wochen_platz_1 (aus den Wikipedia-Listen der Hot-100-Nummer-eins-Hits).",
+  "auswahl „Ergänzung Disco/Schlager“: bekannte Klassiker, die weder Nummer 1 noch in einer Jahres-Top-10 waren; Chartplatz laut Wikipedia-Artikel."
  ],
  "zahlen": {
-  "lieder": 476,
-  "geprueft": 464,
+  "lieder": 492,
+  "geprueft": 480,
   "aus_wissen": 12
  },
  "lieder": [
@@ -14039,6 +14041,55 @@
    "auswahl": "US Jahres-Top-10"
   },
   {
+   "id": "h1970-489",
+   "titel": "Wunder gibt es immer wieder",
+   "interpret": "Katja Ebstein",
+   "jahr": 1970,
+   "chart": {
+    "land": "DE",
+    "platz": 16,
+    "wochen": 5,
+    "liste": "Wikipedia-Artikel (Fließtext)",
+    "beleg": "de.wikipedia: „erreichte in Deutschland Rang 16 der Charts und war fünf Wochen platziert“",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Wunder gibt es immer wieder",
+    "jahr": 1970,
+    "label": "Liberty",
+    "datum": "1970-02"
+   },
+   "original_album": {
+    "titel": "Das ist Katja Ebstein",
+    "jahr": null
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Katja%20Ebstein%20Wunder%20gibt%20es%20immer%20wieder",
+     "hinweis": "Erstveröffentlichung als Single (1970). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Katja%20Ebstein%20Das%20ist%20Katja%20Ebstein",
+     "hinweis": "Ursprüngliches Album „Das ist Katja Ebstein“."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Katja%20Ebstein%20Wunder%20gibt%20es%20immer%20wieder",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 16 (5 Wochen in der Hitparade). Geschrieben von Christian Bruhn, Günter Loose.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Wunder_gibt_es_immer_wieder"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
+  },
+  {
    "id": "h1971-100",
    "titel": "My Sweet Lord",
    "interpret": "George Harrison",
@@ -16973,6 +17024,55 @@
    "auswahl": "US Jahres-Top-10"
   },
   {
+   "id": "h1972-486",
+   "titel": "Fiesta Mexicana",
+   "interpret": "Rex Gildo",
+   "jahr": 1972,
+   "chart": {
+    "land": "DE",
+    "platz": 5,
+    "wochen": 29,
+    "liste": "Wikipedia-Artikel (Fließtext)",
+    "beleg": "de.wikipedia: „erreichte in Deutschland Platz fünf der Charts (29 Chartwochen)“",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Fiesta Mexicana",
+    "jahr": 1972,
+    "label": null,
+    "datum": "1972-09"
+   },
+   "original_album": {
+    "titel": "Mein Autogramm",
+    "jahr": null
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Rex%20Gildo%20Fiesta%20Mexicana",
+     "hinweis": "Erstveröffentlichung als Single (1972). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Rex%20Gildo%20Mein%20Autogramm",
+     "hinweis": "Ursprüngliches Album „Mein Autogramm“."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Rex%20Gildo%20Fiesta%20Mexicana",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 5 (29 Wochen in der Hitparade). Geschrieben von Michael Holm, Ralph Siegel.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Fiesta_Mexicana"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
+  },
+  {
    "id": "h1973-122",
    "titel": "Block Buster!",
    "interpret": "The Sweet",
@@ -18313,6 +18413,56 @@
    ],
    "sicherheit": "geprüft",
    "auswahl": "US Jahres-Top-10"
+  },
+  {
+   "id": "h1973-485",
+   "titel": "Ein Festival der Liebe",
+   "interpret": "Jürgen Marcus",
+   "jahr": 1973,
+   "chart": {
+    "land": "DE",
+    "platz": 3,
+    "wochen": 20,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "erstveroeffentlichung": {
+    "art": "Album",
+    "titel": "Ein Festival der Liebe",
+    "jahr": 1973,
+    "label": "Telefunken",
+    "hinweis": "Das Album erschien vor der Single (1973-02)."
+   },
+   "original_album": {
+    "titel": "Ein Festival der Liebe",
+    "jahr": 1973,
+    "typ": "Studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=J%C3%BCrgen%20Marcus%20Ein%20Festival%20der%20Liebe",
+     "hinweis": "Erstveröffentlichung: Album „Ein Festival der Liebe“ (1973). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=J%C3%BCrgen%20Marcus%20Ein%20Festival%20der%20Liebe",
+     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=J%C3%BCrgen%20Marcus%20Ein%20Festival%20der%20Liebe",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 3 (20 Wochen in der Hitparade). Zuerst erschien es auf dem Album „Ein Festival der Liebe“ (1973). Geschrieben von Fred Jay, Jack White.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Ein_Festival_der_Liebe_(Lied)",
+    "https://de.wikipedia.org/wiki/Ein_Festival_der_Liebe_(Album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
   },
   {
    "id": "h1974-132",
@@ -21048,6 +21198,266 @@
    "auswahl": "US Jahres-Top-10"
   },
   {
+   "id": "h1975-478",
+   "titel": "Fly, Robin, Fly",
+   "interpret": "Silver Convention",
+   "jahr": 1975,
+   "chart": {
+    "land": "DE",
+    "platz": 3,
+    "wochen": 21,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 1
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Fly, Robin, Fly",
+    "jahr": 1975,
+    "label": "Jupiter, Midland International",
+    "datum": "1975-09-26",
+    "b_seite": "\"Tiger Baby\"|\"I Like It\"",
+    "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
+   },
+   "original_album": {
+    "titel": "Save Me",
+    "jahr": 1975,
+    "typ": "Studio album"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Silver%20Convention%20Fly%2C%20Robin%2C%20Fly",
+     "hinweis": "Erstveröffentlichung als Single (1975). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Silver%20Convention%20Save%20Me",
+     "hinweis": "Ursprüngliches Album „Save Me“ (1975)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=wC_kCnm3GYQ",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 3 (21 Wochen in der Hitparade). In den USA erreichte es Platz 1 der Hot 100. Geschrieben von Sylvester Levay, Stephan Prager.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Fly,_Robin,_Fly",
+    "https://en.wikipedia.org/wiki/Fly,_Robin,_Fly",
+    "https://en.wikipedia.org/wiki/Save_Me_(Silver_Convention_album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1975-479",
+   "titel": "That's the Way (I Like It)",
+   "interpret": "KC and the Sunshine Band",
+   "jahr": 1975,
+   "chart": {
+    "land": "DE",
+    "platz": 20,
+    "wochen": 19,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 1
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "That's the Way (I Like It)",
+    "jahr": 1975,
+    "label": "TK",
+    "datum": "1975-06-10",
+    "b_seite": "What Makes You Happy"
+   },
+   "original_album": {
+    "titel": "KC and the Sunshine Band",
+    "jahr": 1975,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=KC%20and%20the%20Sunshine%20Band%20That%27s%20the%20Way",
+     "hinweis": "Erstveröffentlichung als Single (1975). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=KC%20and%20the%20Sunshine%20Band%20KC%20and%20the%20Sunshine%20Band",
+     "hinweis": "Ursprüngliches Album „KC and the Sunshine Band“ (1975)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=yupPvZF6oBw",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 20 (19 Wochen in der Hitparade). In den USA erreichte es Platz 1 der Hot 100. Geschrieben von Harry Wayne Casey, Richard Finch.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/That%E2%80%99s_the_Way_(I_Like_It)",
+    "https://en.wikipedia.org/wiki/That%27s_the_Way_(I_Like_It)",
+    "https://en.wikipedia.org/wiki/KC_and_the_Sunshine_Band_(album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1975-480",
+   "titel": "Lady Marmalade",
+   "interpret": "Labelle",
+   "jahr": 1975,
+   "chart": {
+    "land": "DE",
+    "platz": 17,
+    "wochen": 26,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 1
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Album",
+    "titel": "Nightbirds",
+    "jahr": 1974,
+    "label": "Epic",
+    "hinweis": "Das Album erschien vor der Single (1974-11)."
+   },
+   "original_album": {
+    "titel": "Nightbirds",
+    "jahr": 1974,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Labelle%20Nightbirds",
+     "hinweis": "Erstveröffentlichung: Album „Nightbirds“ (1974). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Labelle%20Lady%20Marmalade",
+     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=Bief-0SlcdA",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 17 (26 Wochen in der Hitparade). In den USA erreichte es Platz 1 der Hot 100. Zuerst erschien es auf dem Album „Nightbirds“ (1974).",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Lady_Marmalade",
+    "https://en.wikipedia.org/wiki/Lady_Marmalade",
+    "https://en.wikipedia.org/wiki/Nightbirds"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1975-488",
+   "titel": "Er gehört zu mir",
+   "interpret": "Marianne Rosenberg",
+   "jahr": 1975,
+   "chart": {
+    "land": "DE",
+    "platz": 7,
+    "wochen": 20,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Er gehört zu mir",
+    "jahr": 1975,
+    "label": "Phonogram",
+    "datum": "1975-04-14"
+   },
+   "original_album": {
+    "titel": "Ich bin wie du",
+    "jahr": null
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Marianne%20Rosenberg%20Er%20geh%C3%B6rt%20zu%20mir",
+     "hinweis": "Erstveröffentlichung als Single (1975). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Marianne%20Rosenberg%20Ich%20bin%20wie%20du",
+     "hinweis": "Ursprüngliches Album „Ich bin wie du“."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Marianne%20Rosenberg%20Er%20geh%C3%B6rt%20zu%20mir",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 7 (20 Wochen in der Hitparade). Geschrieben von Joachim Heider, Gregor Rottschalk.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Er_geh%C3%B6rt_zu_mir"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
+  },
+  {
+   "id": "h1975-490",
+   "titel": "Ein Lied kann eine Brücke sein",
+   "interpret": "Joy Fleming",
+   "jahr": 1975,
+   "chart": {
+    "land": "DE",
+    "platz": 32,
+    "wochen": null,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Ein Lied kann eine Brücke sein",
+    "jahr": 1975,
+    "label": "Atlantic"
+   },
+   "original_album": null,
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Joy%20Fleming%20Ein%20Lied%20kann%20eine%20Br%C3%BCcke%20sein",
+     "hinweis": "Erschien als Single (1975); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Joy%20Fleming%20Ein%20Lied%20kann%20eine%20Br%C3%BCcke%20sein",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 32. Geschrieben von Michael Holm, Rainer Pietsch.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Ein_Lied_kann_eine_Br%C3%BCcke_sein",
+    "https://en.wikipedia.org/wiki/Ein_Lied_kann_eine_Br%C3%BCcke_sein"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
+  },
+  {
    "id": "h1976-153",
    "titel": "Moviestar",
    "interpret": "Harpo",
@@ -22545,6 +22955,161 @@
    "auswahl": "US Jahres-Top-10"
   },
   {
+   "id": "h1976-477",
+   "titel": "Love to Love You Baby",
+   "interpret": "Donna Summer",
+   "jahr": 1976,
+   "chart": {
+    "land": "US",
+    "platz": 2,
+    "wochen": null,
+    "liste": "Wikipedia-Artikel (Fließtext)",
+    "beleg": "en.wikipedia: zwei Wochen auf Platz 2 der Billboard Hot 100 (Februar 1976)"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Love to Love You Baby",
+    "jahr": 1975,
+    "label": "Oasis",
+    "datum": "1975-03-28",
+    "b_seite": "Need-a-Man Blues"
+   },
+   "original_album": {
+    "titel": "Love to Love You Baby",
+    "jahr": 1975,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Donna%20Summer%20Love%20to%20Love%20You%20Baby",
+     "hinweis": "Erstveröffentlichung als Single (1975). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Donna%20Summer%20Love%20to%20Love%20You%20Baby",
+     "hinweis": "Ursprüngliches Album „Love to Love You Baby“ (1975)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=3AWTr2vpszs",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in den USA bis Platz 2. Geschrieben von Giorgio Moroder, Pete Bellotte, Donna Summer.",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Love_to_Love_You_Baby_(song)",
+    "https://en.wikipedia.org/wiki/Love_to_Love_You_Baby_(album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1976-484",
+   "titel": "You Should Be Dancing",
+   "interpret": "Bee Gees",
+   "jahr": 1976,
+   "chart": {
+    "land": "DE",
+    "platz": 16,
+    "wochen": null,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 1
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "You Should Be Dancing",
+    "jahr": 1976,
+    "label": "RSO",
+    "datum": "1976-06-22",
+    "b_seite": "Subway"
+   },
+   "original_album": {
+    "titel": "Children of the World",
+    "jahr": 1976,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Bee%20Gees%20You%20Should%20Be%20Dancing",
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Bee%20Gees%20Children%20of%20the%20World",
+     "hinweis": "Ursprüngliches Album „Children of the World“ (1976)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=FgXTygS865M",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 16. In den USA erreichte es Platz 1 der Hot 100. Geschrieben von Barry Gibb, Robin Gibb, Maurice Gibb.",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/You_Should_Be_Dancing",
+    "https://en.wikipedia.org/wiki/Children_of_the_World"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1976-487",
+   "titel": "Aber bitte mit Sahne",
+   "interpret": "Udo Jürgens",
+   "jahr": 1976,
+   "chart": {
+    "land": "DE",
+    "platz": 5,
+    "wochen": 23,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Aber bitte mit Sahne",
+    "jahr": 1976,
+    "label": null,
+    "datum": "1976-06-21"
+   },
+   "original_album": {
+    "titel": "Meine Lieder 2",
+    "jahr": null
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Udo%20J%C3%BCrgens%20Aber%20bitte%20mit%20Sahne",
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Udo%20J%C3%BCrgens%20Meine%20Lieder%202",
+     "hinweis": "Ursprüngliches Album „Meine Lieder 2“."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Udo%20J%C3%BCrgens%20Aber%20bitte%20mit%20Sahne",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 5 (23 Wochen in der Hitparade). Geschrieben von Udo Jürgens, Eckart Hachfeld, Wolfgang Spahr.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Aber_bitte_mit_Sahne"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
+  },
+  {
    "id": "h1977-164",
    "titel": "Sunny",
    "interpret": "Boney M.",
@@ -23964,6 +24529,173 @@
    ],
    "sicherheit": "geprüft",
    "auswahl": "US Jahres-Top-10"
+  },
+  {
+   "id": "h1977-476",
+   "titel": "I Feel Love",
+   "interpret": "Donna Summer",
+   "jahr": 1977,
+   "chart": {
+    "land": "DE",
+    "platz": 3,
+    "wochen": 21,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 6
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "I Feel Love",
+    "jahr": 1977,
+    "label": "Casablanca",
+    "datum": "1977-05-13",
+    "b_seite": "Can't We Just Sit Down (And Talk It Over)"
+   },
+   "original_album": {
+    "titel": "I Remember Yesterday",
+    "jahr": 1977,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Donna%20Summer%20I%20Feel%20Love",
+     "hinweis": "Erstveröffentlichung als Single (1977). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Donna%20Summer%20I%20Remember%20Yesterday",
+     "hinweis": "Ursprüngliches Album „I Remember Yesterday“ (1977)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=yEbaeLv-aOo",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 3 (21 Wochen in der Hitparade). In den USA erreichte es Platz 6 der Hot 100. Geschrieben von Pete Bellotte, Giorgio Moroder, Donna Summer.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/I_Feel_Love_(Donna-Summer-Lied)",
+    "https://en.wikipedia.org/wiki/I_Feel_Love",
+    "https://en.wikipedia.org/wiki/I_Remember_Yesterday"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1977-481",
+   "titel": "Car Wash",
+   "interpret": "Rose Royce",
+   "jahr": 1977,
+   "chart": {
+    "land": "DE",
+    "platz": 15,
+    "wochen": null,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 1
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Car Wash",
+    "jahr": 1976,
+    "label": "MCA",
+    "datum": "1976-09",
+    "b_seite": "Water"
+   },
+   "original_album": {
+    "titel": "Car Wash",
+    "jahr": 1976,
+    "typ": "soundtrack"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Rose%20Royce%20Car%20Wash",
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Rose%20Royce%20Car%20Wash",
+     "hinweis": "Ursprüngliches Album „Car Wash“ (1976)."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Rose%20Royce%20Car%20Wash",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 15. In den USA erreichte es Platz 1 der Hot 100. Teil des Soundtracks „Car Wash“.",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Car_Wash_(song)",
+    "https://en.wikipedia.org/wiki/Car_Wash_(soundtrack)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
+  },
+  {
+   "id": "h1977-482",
+   "titel": "Disco Inferno",
+   "interpret": "The Trammps",
+   "jahr": 1977,
+   "chart": {
+    "land": "US",
+    "platz": 11,
+    "wochen": null,
+    "liste": "Wikipedia-Artikel (Fließtext)",
+    "beleg": "en.wikipedia: Erstveröffentlichung Platz 53, Wiederveröffentlichung 1978 Platz 11 der Billboard Hot 100",
+    "hinweis": "Platz 11 erreichte erst die Wiederveröffentlichung 1978 (nach dem Film „Saturday Night Fever“); die Erstveröffentlichung kam auf Platz 53."
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Disco Inferno",
+    "jahr": 1976,
+    "label": "Atlantic",
+    "datum": "1976-12-28",
+    "b_seite": "* \"You Touch My Hot Line\" (original) / \"That's Where the Happy People Go\" (reiss"
+   },
+   "original_album": {
+    "titel": "Disco Inferno",
+    "jahr": 1976,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=The%20Trammps%20Disco%20Inferno",
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=The%20Trammps%20Disco%20Inferno",
+     "hinweis": "Ursprüngliches Album „Disco Inferno“ (1976)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=MCxMBmKG-SE",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in den USA bis Platz 11. Geschrieben von Leroy Green, Ron \"Have Mercy\" Kersey.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Disco_Inferno_(The-Trammps-Lied)",
+    "https://en.wikipedia.org/wiki/Disco_Inferno",
+    "https://en.wikipedia.org/wiki/Disco_Inferno_(album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
   },
   {
    "id": "h1978-176",
@@ -25417,6 +26149,55 @@
    "auswahl": "US Jahres-Top-10"
   },
   {
+   "id": "h1978-491",
+   "titel": "Kreuzberger Nächte",
+   "interpret": "Gebrüder Blattschuss",
+   "jahr": 1978,
+   "chart": {
+    "land": "DE",
+    "platz": null,
+    "wochen": null,
+    "liste": "Wikipedia-Artikel (Fließtext)",
+    "beleg": "de.wikipedia nennt keinen Platz der offiziellen Charts, nur ZDF-Hitparade (Dezember 1978 Platz 1)",
+    "hinweis": "Offizieller Chartplatz im Wikipedia-Artikel nicht genannt; dort steht nur, es sei die am höchsten platzierte Single der Gruppe. In der ZDF-Hitparade stand das Lied im Dezember 1978 auf Platz 1."
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Kreuzberger Nächte",
+    "jahr": 1978,
+    "label": "Hansa Records",
+    "datum": "1978-03-24"
+   },
+   "original_album": {
+    "titel": "Bla-Bla-Blattschuss",
+    "jahr": null
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Gebr%C3%BCder%20Blattschuss%20Kreuzberger%20N%C3%A4chte",
+     "hinweis": "Erstveröffentlichung als Single (1978). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Gebr%C3%BCder%20Blattschuss%20Bla-Bla-Blattschuss",
+     "hinweis": "Ursprüngliches Album „Bla-Bla-Blattschuss“."
+    }
+   ],
+   "video": {
+    "suchlink": "https://www.youtube.com/results?search_query=Gebr%C3%BCder%20Blattschuss%20Kreuzberger%20N%C3%A4chte",
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+   },
+   "hintergrund": "Schlager-Klassiker, der in keiner der Listen oben steht; ein offizieller Chartplatz ist im Wikipedia-Artikel nicht genannt. Geschrieben von Beppo Pohlmann.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Kreuzberger_N%C3%A4chte"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Schlager"
+  },
+  {
    "id": "h1979-186",
    "titel": "Mary’s Boy Child / Oh My Lord",
    "interpret": "Boney M.",
@@ -26722,6 +27503,64 @@
    ],
    "sicherheit": "geprüft",
    "auswahl": "US Jahres-Top-10"
+  },
+  {
+   "id": "h1979-483",
+   "titel": "Boogie Wonderland",
+   "interpret": "Earth, Wind & Fire with The Emotions",
+   "jahr": 1979,
+   "chart": {
+    "land": "DE",
+    "platz": 25,
+    "wochen": 11,
+    "liste": "Offizielle deutsche Charts (Höchstplatz laut Wikipedia)",
+    "wochen_bedeutung": "Wochen in der Hitparade"
+   },
+   "weitere_charts": [
+    {
+     "land": "US",
+     "platz": 6
+    }
+   ],
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Boogie Wonderland",
+    "jahr": 1979,
+    "label": "ARC, Columbia",
+    "datum": "1979-03-20",
+    "b_seite": "Boogie Wonderland (Instrumental)"
+   },
+   "original_album": {
+    "titel": "I Am",
+    "jahr": 1979,
+    "typ": "studio"
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Earth%2C%20Wind%20%26%20Fire%20with%20The%20Emotions%20Boogie%20Wonderland",
+     "hinweis": "Erstveröffentlichung als Single (1979). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Earth%2C%20Wind%20%26%20Fire%20with%20The%20Emotions%20I%20Am",
+     "hinweis": "Ursprüngliches Album „I Am“ (1979)."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=god7hAPv8f0",
+    "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
+   },
+   "hintergrund": "Disco-Klassiker, der in keiner der Listen oben steht: in Deutschland bis Platz 25 (11 Wochen in der Hitparade). In den USA erreichte es Platz 6 der Hot 100. Geschrieben von Allee Willis, Jon Lind.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Boogie_Wonderland_(Lied)",
+    "https://en.wikipedia.org/wiki/Boogie_Wonderland",
+    "https://en.wikipedia.org/wiki/I_Am_(Earth,_Wind_%26_Fire_album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "Ergänzung Disco"
   }
  ]
 }
