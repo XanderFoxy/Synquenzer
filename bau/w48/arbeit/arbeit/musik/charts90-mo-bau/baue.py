@@ -259,6 +259,25 @@ for t, a, ch, y, ek in EXTRA:
     rec['id'] = f'h{y}-x{len(lieder):03d}'
     lieder.append(rec)
 
+# Eurodance-Ergänzungen aus der Parallel-Recherche (gleiche Methode, Wikipedia-Infoboxen) übernehmen
+if os.path.exists('kopie/fremd_charts-1990er.json'):
+    for f in json.load(open('kopie/fremd_charts-1990er.json'))['lieder']:
+        if f.get('kategorie') != 'eurodance_ergaenzung': continue
+        c = dict(land='DE', platz=f['chart'].get('platz'), wochen=f['chart'].get('wochen'), liste='Media Control (offizielle deutsche Single-Charts)',
+                 hinweis='Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.' + ('' if f['chart'].get('platz') else ' Höchstplatz nicht geprüft.'),
+                 wochen_bedeutung='wochen = Wochen in den Top 100 insgesamt')
+        k = []
+        for i, x in enumerate(f['kaufen']):
+            x = dict(x)
+            if i > 0 and x['art'] == 'original': x['art'] = 'naechstes_original'
+            k.append(x)
+        v = {kk: vv for kk, vv in f['video'].items() if vv}
+        oa = f.get('original_album')
+        rec = dict(id=f'h{f["jahr"]}-e{len(lieder):03d}', titel=f['titel'], interpret=f['interpret'], jahr=f['jahr'], chart=c,
+                   erstveroeffentlichung=f['erstveroeffentlichung'], original_album=({'titel': oa['titel'], 'jahr': oa.get('jahr')} if oa else None),
+                   kaufen=k, video=v, hintergrund=f['hintergrund'], quellen=f['quellen'], sicherheit=f['sicherheit'], auswahl='DE Ergänzung (Eurodance)')
+        if f.get('vorlage'): rec['vorlage'] = f['vorlage'] if isinstance(f['vorlage'], dict) else dict(hinweis=f['vorlage'])
+        lieder.append(rec)
 gepr = sum(1 for x in lieder if x['sicherheit'] == 'geprüft')
 out = dict(
     bereich='Chart-Hits 1990–1999: alle deutschen Nummer-eins-Singles (Media Control) und die Jahres-Top-20 Deutschland je Jahr, ergänzt um sehr bekannte Nummer-eins-Hits aus Großbritannien und den USA.',
@@ -270,11 +289,15 @@ out = dict(
         'Ist erstveroeffentlichung.art = „Album“, erschien das Album nachweislich vor der Single.',
         'sicherheit „geprüft“: Erscheinungsjahr/Label/Album aus der Infobox des Wikipedia-Artikels zur Hit-Fassung bzw. aus der Künstler-Diskografie. „aus_wissen“: nicht in einer gelesenen Quelle bestätigt.',
         'Jahres-Top-20: Plätze 1–10 aus den Wikipedia-Listen, Plätze 11–20 aus den offiziellen Jahrescharts (offiziellecharts.de, per Websuche gelesen) – dort kleine Unsicherheiten möglich (u. a. 1996 Platz 14, Reihenfolge 1999).',
-        'Video-Links stammen aus den Wikipedia-Artikeln; Hintergrundtexte sind eigene Zusammenfassungen, keine Songtexte.'],
+        'Video-Links stammen aus den Wikipedia-Artikeln (Infobox „External music video“) und wurden nicht abgerufen; Hintergrundtexte sind eigene Zusammenfassungen, keine Songtexte.',
+        'chart.platz bei Jahres-Top-20-Titeln: aus der deutschen Wikipedia (offizielle Charts als Beleg) oder, wo dort nichts steht, aus der Charttabelle der englischen Wikipedia (platz_quelle).',
+        'Sieben Eurodance-Ergänzungen (Scooter, Vengaboys, Corona, Real McCoy, 2 Unlimited) stammen aus einer parallelen Recherche nach derselben Methode.'],
     zahlen=dict(lieder=len(lieder), geprueft=gepr, aus_wissen=len(lieder) - gepr,
                 de_nr1=sum(1 for x in lieder if x['auswahl'].startswith('DE Nr. 1')), nur_top20=sum(1 for x in lieder if x['auswahl'] == 'DE Jahres-Top-20'),
-                uk_us=sum(1 for x in lieder if x['auswahl'].startswith('UK/US'))),
+                uk_us=sum(1 for x in lieder if x['auswahl'].startswith('UK/US')), eurodance=sum(1 for x in lieder if 'Eurodance' in x['auswahl'])),
     lieder=lieder)
 os.makedirs(os.path.dirname(ZIEL), exist_ok=True)
 json.dump(out, open('charts-1990er.mo.json', 'w'), ensure_ascii=False, indent=1)
+import sys
+if '--ziel' in sys.argv: json.dump(out, open(ZIEL, 'w'), ensure_ascii=False, indent=1); print('geschrieben', ZIEL)
 print(out['zahlen'])

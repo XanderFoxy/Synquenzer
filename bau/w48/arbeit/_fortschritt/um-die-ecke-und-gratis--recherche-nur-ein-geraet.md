@@ -5,6 +5,6 @@ Format: wie daten/kueche.json (bereich, stand, hinweis, felder, zaehlung, untert
 
 ## Stand
 - [x] Format gelesen
-- [ ] Quellen-Recherche (Zwischenstand: arbeit/umdieecke/bau-nur-ein-geraet/quellen.md)
+- [~] Quellen-Recherche läuft: Wasserkocher, Entkalken, Toaster quer, Papiertüte, Passivgaren, Couscous, Reis, Siedeverzug, Airfryer, Spülmaschine, Toaster erledigt (Zwischenstand: arbeit/umdieecke/bau-nur-ein-geraet/quellen.md)
 - [ ] JSON schreiben (Baustein: arbeit/umdieecke/bau-nur-ein-geraet/kniffe.py)
 - [ ] JSON prüfen

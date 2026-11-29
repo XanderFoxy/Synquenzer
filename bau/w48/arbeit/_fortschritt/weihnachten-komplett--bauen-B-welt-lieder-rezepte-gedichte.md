@@ -16,5 +16,6 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - Test: _bau/test-b.js (3 Geräte) + alter _bau/test.js muss grün bleiben
 ## Erledigt
 - [x] Code/Daten von A gesichtet
+- [x] _bau/lieder-bauen.js -> daten/lieder.json (107 KB, 80 Lieder, Marken-Prüfung grün; IDs von 8 Artikeln = Listen-IDs)
 ## Nächster Schritt
-- _bau/lieder-bauen.js
+- bereiche.js in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)

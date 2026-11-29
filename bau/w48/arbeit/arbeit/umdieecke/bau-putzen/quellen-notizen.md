@@ -25,3 +25,24 @@
   https://www.presseportal.de/download/document/664c7523270000fd2c3f330f-20240521-wss-vorsich-chlorreinigern.pdf
   https://verbraucherzentrale-berlin.de/node/30586
   https://gesund.bund.de/chemikalien-im-haushalt (auch nacheinander verwenden gefährlich -> lüften, gründlich spülen, warten)
+## Ceranfeld
+- Zucker/Kunststoff/Alu sofort (Platte aus, noch heiß) mit Glasschaber weg, sonst Schäden; Grobes zuerst Schaber (Bosch, Neff); ca. 45° (Händler-Guide); keine Scheuermilch (Kratzer); Rest erst nach Abkühlen
+  https://www.neff-home.com/de/service/hilfe-unterstuetzung/glaskeramik-kochfelder
+  https://www.bosch-home.com/de/service/hilfe-und-unterstuetzung/glaskeramik-kochfeld-kratzer-entfernen
+  https://www.t-online.de/heim-garten/wohnen/id_88697420/glaskeramik-kochfeld-diesen-putzfehler-sollten-sie-unbedingt-vermeiden-.html
+  https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/herdplatten-reinigen-2612564
+## Backofen Natron
+- Paste ca. 1:1 (Neff), Heizstäbe aussparen, 4–6 h bis über Nacht; sehr alte Krusten evtl. nicht ganz
+  https://www.neff-home.com/de/produktberatung/backofen-reinigen
+  https://www.hausjournal.net/backofen-reinigen-mit-natron
+  https://www.heidelberg24.de/ratgeber/backofen-lange-nicht-geputzt-mit-natron-wird-er-wieder-blitzsauber-hausmittel-zr-94446912.html
+  https://utopia.de/ratgeber/backofen-reinigen-hausmittel-besser-als-chemie/
+## Mikrowelle Dampf
+- Bosch DE rät von Zitrone ab (Grund im Snippet nicht sichtbar) -> Zitrone optional, Dampf macht die Arbeit; Hersteller-Anleitung zählt
+  https://www.bosch-home.com/de/service/hilfe-und-unterstuetzung/mikrowelle-reinigen-zitrone
+  https://www.oekotest.de/bauen-wohnen/Mikrowelle-reinigen-Kennen-Sie-den-Zitronentrick_13245_1.html
+  https://utopia.de/ratgeber/mikrowelle-reinigen-mit-hausmitteln-das-musst-du-beachten
+- Siedeverzug: Öko-Test (hohe, enge, glatte Gefäße, reines unbewegtes Wasser = Risiko); Glasstab nicht-metallisch (testundtipps nach Herstelleranleitungen); chemie.de Lexikon
+  https://www.oekotest.de/essen-trinken/Diese-8-Lebensmittel-gehoeren-nicht-in-die-Mikrowelle_12093_1.html
+  https://testundtipps.de/kueche-lifestyle/kuechengeraete/mikrowelle/mikrowelle-reinigen
+  https://www.chemie.de/lexikon/Siedeverzug.html

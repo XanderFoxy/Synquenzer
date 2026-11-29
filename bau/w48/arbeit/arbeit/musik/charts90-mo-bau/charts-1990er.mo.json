@@ -8,15 +8,18 @@
   "Ist erstveroeffentlichung.art = „Album“, erschien das Album nachweislich vor der Single.",
   "sicherheit „geprüft“: Erscheinungsjahr/Label/Album aus der Infobox des Wikipedia-Artikels zur Hit-Fassung bzw. aus der Künstler-Diskografie. „aus_wissen“: nicht in einer gelesenen Quelle bestätigt.",
   "Jahres-Top-20: Plätze 1–10 aus den Wikipedia-Listen, Plätze 11–20 aus den offiziellen Jahrescharts (offiziellecharts.de, per Websuche gelesen) – dort kleine Unsicherheiten möglich (u. a. 1996 Platz 14, Reihenfolge 1999).",
-  "Video-Links stammen aus den Wikipedia-Artikeln; Hintergrundtexte sind eigene Zusammenfassungen, keine Songtexte."
+  "Video-Links stammen aus den Wikipedia-Artikeln (Infobox „External music video“) und wurden nicht abgerufen; Hintergrundtexte sind eigene Zusammenfassungen, keine Songtexte.",
+  "chart.platz bei Jahres-Top-20-Titeln: aus der deutschen Wikipedia (offizielle Charts als Beleg) oder, wo dort nichts steht, aus der Charttabelle der englischen Wikipedia (platz_quelle).",
+  "Sieben Eurodance-Ergänzungen (Scooter, Vengaboys, Corona, Real McCoy, 2 Unlimited) stammen aus einer parallelen Recherche nach derselben Methode."
  ],
  "zahlen": {
-  "lieder": 246,
-  "geprueft": 240,
+  "lieder": 253,
+  "geprueft": 247,
   "aus_wissen": 6,
   "de_nr1": 93,
   "nur_top20": 108,
-  "uk_us": 45
+  "uk_us": 45,
+  "eurodance": 7
  },
  "lieder": [
   {
@@ -14089,6 +14092,370 @@
    ],
    "sicherheit": "geprüft",
    "auswahl": "UK/US Nr. 1 (Ergänzung)"
+  },
+  {
+   "id": "h1994-e246",
+   "titel": "Hyper Hyper",
+   "interpret": "Scooter",
+   "jahr": 1994,
+   "chart": {
+    "land": "DE",
+    "platz": 2,
+    "wochen": 23,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Hyper Hyper",
+    "jahr": 1994,
+    "datum": "1994-05-26",
+    "label": "Club Tools"
+   },
+   "original_album": {
+    "titel": "...and the Beat Goes On!",
+    "jahr": 1995
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Scooter%20Hyper%20Hyper",
+     "hinweis": "Erstveröffentlichung: Single 1994 bei Club Tools. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Scooter%20...and%20the%20Beat%20Goes%20On%21",
+     "hinweis": "Lied steht auf dem Album „...and the Beat Goes On!“ (1995) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=7Twnmhe948A",
+    "suchlink": "https://www.youtube.com/results?search_query=Scooter%20Hyper%20Hyper%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Die Debüt-Single von Scooter aus Hamburg: H. P. Baxxter ruft Namen von Techno-DJs ins Mikrofon – der Beginn einer der erfolgreichsten deutschen Dance-Bands.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hyper_Hyper",
+    "https://en.wikipedia.org/wiki/Hyper_Hyper",
+    "https://en.wikipedia.org/wiki/..._and_the_Beat_Goes_On!"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)"
+  },
+  {
+   "id": "h1998-e247",
+   "titel": "How Much Is the Fish?",
+   "interpret": "Scooter",
+   "jahr": 1998,
+   "chart": {
+    "land": "DE",
+    "platz": 3,
+    "wochen": 18,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "How Much Is the Fish?",
+    "jahr": 1998,
+    "datum": "1998-06-08",
+    "label": "Club Tools"
+   },
+   "original_album": {
+    "titel": "No Time to Chill",
+    "jahr": 1998
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Scooter%20How%20Much%20Is%20the%20Fish%3F",
+     "hinweis": "Erstveröffentlichung: Single 1998 bei Club Tools. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Scooter%20No%20Time%20to%20Chill",
+     "hinweis": "Lied steht auf dem Album „No Time to Chill“ (1998) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=tHOgkgnZAdc",
+    "suchlink": "https://www.youtube.com/results?search_query=Scooter%20How%20Much%20Is%20the%20Fish%3F%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Scooter mit einer Melodie, die an ein irisches Volkslied erinnert, und dem rätselhaften Titelsatz, den jeder mitrief.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/How_Much_Is_the_Fish%3F",
+    "https://en.wikipedia.org/wiki/How_Much_Is_the_Fish%3F",
+    "https://en.wikipedia.org/wiki/No_Time_to_Chill"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)"
+  },
+  {
+   "id": "h1999-e248",
+   "titel": "Boom, Boom, Boom, Boom!!",
+   "interpret": "Vengaboys",
+   "jahr": 1999,
+   "chart": {
+    "land": "DE",
+    "platz": 6,
+    "wochen": 19,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Boom, Boom, Boom, Boom!!",
+    "jahr": 1998,
+    "datum": "1998-10-16",
+    "label": "Breakin'"
+   },
+   "original_album": {
+    "titel": "The Party Album",
+    "jahr": 1999
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Vengaboys%20Boom%2C%20Boom%2C%20Boom%2C%20Boom%21%21",
+     "hinweis": "Erstveröffentlichung: Single 1998 bei Breakin'. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Vengaboys%20The%20Party%20Album",
+     "hinweis": "Lied steht auf dem Album „The Party Album“ (1999) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=llyiQ4I-mcQ",
+    "suchlink": "https://www.youtube.com/results?search_query=Vengaboys%20Boom%2C%20Boom%2C%20Boom%2C%20Boom%21%21%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Die niederländische Gruppe Vengaboys mit Party-Pop für den Sommer; in Großbritannien Platz 1.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Boom,_Boom,_Boom,_Boom!!",
+    "https://en.wikipedia.org/wiki/Boom,_Boom,_Boom,_Boom!!",
+    "https://en.wikipedia.org/wiki/The_Party_Album_(Vengaboys_album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)"
+  },
+  {
+   "id": "h1999-e249",
+   "titel": "We're Going to Ibiza!",
+   "interpret": "Vengaboys",
+   "jahr": 1999,
+   "chart": {
+    "land": "DE",
+    "platz": 9,
+    "wochen": null,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "We're Going to Ibiza!",
+    "jahr": 1999,
+    "datum": "1999-03",
+    "label": "Breakin'"
+   },
+   "original_album": {
+    "titel": "The Party Album",
+    "jahr": 1999
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Vengaboys%20We%27re%20Going%20to%20Ibiza%21",
+     "hinweis": "Erstveröffentlichung: Single 1999 bei Breakin'. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Vengaboys%20The%20Party%20Album",
+     "hinweis": "Lied steht auf dem Album „The Party Album“ (1999) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=MXXRHpVed3M",
+    "suchlink": "https://www.youtube.com/results?search_query=Vengaboys%20We%27re%20Going%20to%20Ibiza%21%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Vengaboys singen auf die Melodie von „Barbados“ (Typically Tropical, 1975) – Urlaubsstimmung pur, in Großbritannien Platz 1.",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/We%27re_Going_to_Ibiza",
+    "https://en.wikipedia.org/wiki/The_Party_Album_(Vengaboys_album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)",
+   "vorlage": {
+    "hinweis": "„Barbados“ – Typically Tropical (1975)"
+   }
+  },
+  {
+   "id": "h1994-e250",
+   "titel": "The Rhythm of the Night",
+   "interpret": "Corona",
+   "jahr": 1994,
+   "chart": {
+    "land": "DE",
+    "platz": 8,
+    "wochen": 25,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "The Rhythm of the Night",
+    "jahr": 1993,
+    "datum": "1993-11-05",
+    "label": "DWA"
+   },
+   "original_album": {
+    "titel": "The Rhythm of the Night",
+    "jahr": 1995
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Corona%20The%20Rhythm%20of%20the%20Night",
+     "hinweis": "Erstveröffentlichung: Single 1993 bei DWA. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Corona%20The%20Rhythm%20of%20the%20Night",
+     "hinweis": "Lied steht auf dem Album „The Rhythm of the Night“ (1995) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=OnT58cIJSpw",
+    "suchlink": "https://www.youtube.com/results?search_query=Corona%20The%20Rhythm%20of%20the%20Night%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Das italienische Projekt Corona mit der brasilianischen Sängerin Olga de Souza – ein Klassiker des Italo-Eurodance.",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/The_Rhythm_of_the_Night",
+    "https://en.wikipedia.org/wiki/The_Rhythm_of_the_Night",
+    "https://en.wikipedia.org/wiki/The_Rhythm_of_the_Night_(album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)"
+  },
+  {
+   "id": "h1994-e251",
+   "titel": "Another Night",
+   "interpret": "Real McCoy",
+   "jahr": 1994,
+   "chart": {
+    "land": "DE",
+    "platz": 18,
+    "wochen": null,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Another Night",
+    "jahr": 1993,
+    "datum": "1993-07-12",
+    "label": "Hansa"
+   },
+   "original_album": {
+    "titel": "Another Night",
+    "jahr": 1995
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=Real%20McCoy%20Another%20Night",
+     "hinweis": "Erstveröffentlichung: Single 1993 bei Hansa. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Real%20McCoy%20Another%20Night",
+     "hinweis": "Lied steht auf dem Album „Another Night“ (1995) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=Pav2f4b-1ZE",
+    "suchlink": "https://www.youtube.com/results?search_query=Real%20McCoy%20Another%20Night%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Real McCoy aus Berlin; in den USA einer der erfolgreichsten Eurodance-Hits überhaupt.",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Another_Night_(song)",
+    "https://en.wikipedia.org/wiki/Another_Night_(Real_McCoy_album)"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)"
+  },
+  {
+   "id": "h1991-e252",
+   "titel": "Get Ready for This",
+   "interpret": "2 Unlimited",
+   "jahr": 1991,
+   "chart": {
+    "land": "DE",
+    "platz": null,
+    "wochen": null,
+    "liste": "Media Control (offizielle deutsche Single-Charts)",
+    "hinweis": "Ergänzung: bekannter Eurodance-Hit, nicht unter den Jahres-Top-20. Höchstplatz nicht geprüft.",
+    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt"
+   },
+   "erstveroeffentlichung": {
+    "art": "Single",
+    "titel": "Get Ready for This",
+    "jahr": 1991,
+    "datum": "1991-09-23",
+    "label": "Byte"
+   },
+   "original_album": {
+    "titel": "Get Ready!",
+    "jahr": 1992
+   },
+   "kaufen": [
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "original",
+     "link": "https://music.apple.com/de/search?term=2%20Unlimited%20Get%20Ready%20for%20This",
+     "hinweis": "Erstveröffentlichung: Single 1991 bei Byte. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=2%20Unlimited%20Get%20Ready%21",
+     "hinweis": "Lied steht auf dem Album „Get Ready!“ (1992) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    }
+   ],
+   "video": {
+    "offiziell_url": "https://www.youtube.com/watch?v=iPOmFUid3vA",
+    "suchlink": "https://www.youtube.com/results?search_query=2%20Unlimited%20Get%20Ready%20for%20This%20official%20video",
+    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt)."
+   },
+   "hintergrund": "Das Instrumental von 2 Unlimited läuft bis heute in Sporthallen und Stadien.",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Get_Ready_for_This",
+    "https://en.wikipedia.org/wiki/Get_Ready!"
+   ],
+   "sicherheit": "geprüft",
+   "auswahl": "DE Ergänzung (Eurodance)"
   }
  ]
 }

@@ -29,3 +29,7 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - warten auf art/de1.json + art/en1.json; dann verknuepfe.py (Runde 2: Gegenartikel ueber langlinks), dann Intros je ~70 lesen und Texte titel|text schreiben
 - art/de1.json (227) + art/en1.json (135) fertig; verknuepfe.py -> lieder_verkn.json; Runde 2 laeuft: art/en2.json (en-Gegenartikel + Ratetitel), art/de2.json (Log art/hole2.log)
 - tabelle.py geschrieben (-> tabelle.json mit Infobox, Video-ID, Intros)
+- texte/hg_A.txt (2000-2008, 90) + texte/hg_B.txt (2009-2018) fertig; Schluessel = Titel, bei Doppeltitel Titel@Jahr (Señorita@2017 / Señorita@2019)
+- auswahl.py: US-Dublettenpruefung jetzt Titel+Interpret (neu: Mario Let Me Love You, Maroon 5 Sugar, Halsey Without Me, DaBaby Rockstar); verknuepfe.py danach neu laufen lassen + diese 4 en-Artikel holen
+## Nächster Schritt
+- Texte 2019-2026 DE (hg_C) und US/International 2000-2026 (hg_D, hg_E); Runde-2-Fetch abwarten

@@ -48,3 +48,7 @@
 - Tschick 2010: Dt. Jugendliteraturpreis 2011, Clemens-Brentano-Preis 2011; >2 Mio (Wikipedia, bis 2016) https://en.wikipedia.org/wiki/Why_We_Took_the_Car
 ## Auswahl festgelegt (Geheimtipps)
 klassik: Kleist Michael Kohlhaas | romantik: Chamisso Schlemihl | maerchen: Hauff | realismus: Raabe Stopfkuchen | buddenbrooks: Roth Radetzkymarsch | kafka: Walser Jakob von Gunten | weimar: Keun Kunstseidene Mädchen | sinnsuche(Steppenwolf): Rilke Briefe an einen jungen Dichter | krieg: Seghers Siebte Kreuz | nachkrieg: Koeppen Tauben im Gras | drama(Dreigroschenoper): Horváth Geschichten aus dem Wiener Wald | gegenwart(Vermessung): Sebald Austerlitz | welterfolge(Parfum): Baum Menschen im Hotel | krimi(Richter): Glauser Studer | humor(Max&Moritz): Tucholsky Gripsholm | kinder(Emil): Krüss Timm Thaler | jugend(Unendl.): Preußler Krabat | lyrik(Ewiger Brunnen): Kaléko Stenogrammheft
+- Parfum: >9 Jahre auf Spiegel-Bestsellerliste (nur Diplomarbeit Uni Wien https://services.phaidra.univie.ac.at/api/object/o:1253557/get) -> als "teilweise" markieren
+- Der Vorleser 1995 Diogenes: erstes deutsches Buch auf Platz 1 NYT-Liste, Oprah's Book Club 26.2.1999, 39 Sprachen https://www.oprah.com/oprahsbookclub/The-Reader-by-Bernhard-Schlink_1/1
+- Rilke Briefe an einen jungen Dichter: NICHT auf Gutenberg-DE gefunden -> keine URL
+- Kohlhaas: https://projekt-gutenberg.org/authors/heinrich-von-kleist/books/heinrich-von-kleist-michael-kohlhaas/

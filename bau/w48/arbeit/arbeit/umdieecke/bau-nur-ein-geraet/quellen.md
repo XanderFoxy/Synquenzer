@@ -27,3 +27,14 @@
 - Utopia Wasser in der Mikrowelle kochen: https://utopia.de/ratgeber/wasser-in-der-mikrowelle-kochen-warum-du-es-nicht-tun-solltest_915226/
 - Bosch Gebrauchsanleitung (Löffel ins Gefäß; Metall nicht an Garraumwand): https://media3.bosch-home.com/Documents/9001430325/de-DE/140965771.html
 - Apotheken Umschau FAQ Mikrowelle: https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/faq-zur-mikrowelle-1002279.html
+## Airfryer
+- Utopia Backpapier im Airfryer (Heizelement, Brand): https://utopia.de/ratgeber/backpapier-im-airfryer-das-kann-im-schlimmsten-fall-passieren_877213/
+- Netzwelt Backpapier Airfryer (Philips/Cosori-Hinweis): https://www.netzwelt.de/news/259784-backpapier-airfryer-beliebte-trick-gefaehrlich-hersteller-stattdessen-empfehlen.html
+- t-online Tabu im Airfryer (Popcorn: nicht alle heiß genug): https://www.t-online.de/leben/essen-und-trinken/id_100272672/tabu-diese-gerichte-duerfen-auf-keinen-fall-in-den-airfryer.html
+- Berliner Kurier Airfryer Tabu (Popcorn fliegt, Brandgefahr): https://www.berliner-kurier.de/verbraucher/airfryer-diese-lebensmittel-duerfen-nicht-in-die-heissluftfritteuse-li.2291518
+## Spülmaschine
+- Utopia Kochen im Geschirrspüler (VZ SH Gudrun Köster kritisch: Alu, Bratschläuche, Reiniger): https://utopia.de/ratgeber/kochen-geschirrspueler-spuelmaschine
+- Verbraucherzentrale Hygiene in der Küche (60 °C heiß halten): https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/hygiene-in-der-kueche-lebensmittel-sicher-zubereiten-8338
+## Toaster
+- De'Longhi FAQ Toaster reinigen (Stecker, abkühlen): https://www.delonghi.com/de-de/faqs/Wie-kann-ich-meinen-Toaster-reinigen/a/1645
+- Lidl Tipps Toaster reinigen (Krümel, Brand): https://www.lidl.de/c/tschuess-kruemel-tipps-zum-reinigen-des-toasters/s10005345

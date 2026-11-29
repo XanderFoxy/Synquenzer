@@ -5,3 +5,4 @@
 - WebFetch zu Fremdseiten blockiert (nur WebSearch nutzen).
 - Plan Unterthemen: app_web, guthaben, teilen, laufzeit, bibliothek, ermaessigung, preis, mythen, sicherheit (ca. 27 Kniffe, ids d01..)
 - 2. Recherche: Guthaben, Spotify, NSO, Netflix, Rundfunk gespeichert
+- 3. Recherche: D-Ticket-Sozial, Telekom-Sozialtarif, Onleihe gespeichert

@@ -18,18 +18,23 @@ for y in sorted(proJahr):
     for i,x in enumerate(L):
         x=dict(x); x['quelle_liste']='DE'; x['rang_im_jahr']=i+1; x['nr1_anzahl_jahr']=len(L)
         (basis if i<10 else weg).append(x)
-denorm={norm(x['titel']) for x in basis}
-nr1map={norm(x['titel']):x for x in nr1}
+def iw(s):
+    s=re.sub(r'^the ','',s.lower().replace('’',"'")); return s.split()[0] if s.split() else ''
+def gleich(t1,i1,t2,i2): return norm(t1)==norm(t2) and (iw(i1) in i2.lower() or iw(i2) in i1.lower())
+def de_treffer(k): return [x for x in basis if x.get('quelle_liste')=='DE' and gleich(k['titel'],k['interpret'],x['titel'],x['interpret'])]
+def nr1_treffer(k): 
+    m=[x for x in nr1 if gleich(k['titel'],k['interpret'],x['titel'],x['interpret'])]; return m[0] if m else None
 for y in range(2000,2027):
     kand=bb[str(y)] if y<2026 else [dict(platz=None,**k) for k in bb26 if k['neu_2026']]
     n=0
     for k in kand:
         t=norm(k['titel'])
-        if t in denorm: continue
-        if any(norm(b['titel'])==t and b.get('quelle_liste')=='US' for b in basis): continue
+        if de_treffer(k): continue
+        if any(b.get('quelle_liste')=='US' and gleich(b['titel'],b['interpret'],k['titel'],k['interpret']) for b in basis): continue
         basis.append(dict(titel=k['titel'],interpret=k['interpret'],en_link=k.get('en_link'),jahr=y,quelle_liste='US',
                           us_jahresplatz=k.get('platz'),us_wochen_nr1=k.get('wochen')))
-        if t in nr1map: basis[-1]['de_nr1_auch']=dict(erst_nr1=nr1map[t]['erst_nr1'],wochen_nr1=nr1map[t]['wochen_nr1'],de_link=nr1map[t]['de_link'],interpret=nr1map[t]['interpret'])
+        m=nr1_treffer(k)
+        if m: basis[-1]['de_nr1_auch']=dict(erst_nr1=m['erst_nr1'],wochen_nr1=m['wochen_nr1'],de_link=m['de_link'],interpret=m['interpret'])
         n+=1
         if n==5: break
 for i,b in enumerate(basis): b['nr']=i+1
