@@ -30,3 +30,4 @@ Start: 2026-11-29
 - fix2: Bildung 14 -> 16 € (penguin.de) in essenz-teil1.py; fix3_daten.py: Bereichsdaten Bildung 16 €, 1001 Nacht 22 € (Vorher-Kopien pruef-essenz/daten-vorher/)
 - Name/Nr.1-Prüfung (pruef-essenz/name_nr1.cjs): 25/25 Bereiche Nr.-1-Karte oben, 0x "Gral" im sichtbaren Text. Offener Punkt: Kelch-Symbol als Logo.
 - Neu gebaut 20261129-3f68b4f5; nächster Schritt: test.cjs erneut, dann Bericht
+- test.cjs nach letztem Bau: 586/586 OK (_test_lauf3.txt). FERTIG – nur noch Bericht.

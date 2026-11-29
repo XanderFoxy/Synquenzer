@@ -459,6 +459,9 @@ async function start() {
   zahlKnopf();
   zeigeBereich(ausLink ? 'setup' : Z.tab, { scroll: false });
   window.addEventListener('hashchange', () => { if (ausHash(true)) zeigeBereich('setup'); });
+  // Beim Verlassen sofort sichern (iPhone beendet Seiten oft ohne Vorwarnung)
+  window.addEventListener('pagehide', () => { clearTimeout(merkTimer); speicher.speichern(Z); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { clearTimeout(merkTimer); speicher.speichern(Z); } });
   swStart();
 }
 function zahlKnopf() { const z = $('#zahl'); if (!z) return; z.hidden = !Z.ids.length; z.textContent = Z.ids.length; }
