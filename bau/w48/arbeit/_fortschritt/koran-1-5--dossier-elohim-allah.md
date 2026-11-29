@@ -10,3 +10,4 @@ Naechster Schritt: JSON in Bausteinen schreiben: /tmp/claude-0/-home-user-Deutsc
 - [x] teil1.py/teil1.json (Abschnitte 1-6) fertig
 - [x] teil2.py/teil2.json (Abschnitte 7-12) fertig
 - [x] teil3.py/teil3.json (Abschnitte 13-18) fertig; naechster Schritt teil4.py (Tabellen, Thesen, Korrekturen, Zusammenbau)
+- [x] teil4.py -> elohim_allah.json zusammengebaut; naechster Schritt: Pruefung

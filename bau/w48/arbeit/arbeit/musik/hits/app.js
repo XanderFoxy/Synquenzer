@@ -304,9 +304,9 @@
       '<div class="weg-schritt">' + plakette(2) + '<span class="txt">z. B. das ursprüngliche Album des Interpreten</span></div>' +
       '<div class="weg-schritt">' + plakette(3) + '<span class="txt">nur als letzter Ausweg, deutlich markiert</span></div></div>';
   }
-  function offlineHtml(was) {
+  function offlineHtml(satz) {
     return '<div class="leer"><b>' + (navigator.onLine === false ? 'Gerade offline' : 'Laden fehlgeschlagen') + '</b>' +
-      esc(was) + ' ist auf diesem Gerät noch nicht gespeichert. Einmal mit Internet öffnen – danach geht es auch offline.' +
+      esc(satz) + ' auf diesem Gerät noch nicht gespeichert. Einmal mit Internet öffnen – danach geht es auch offline.' +
       '<br><button type="button" class="zweit-knopf" data-neu="1">Noch einmal versuchen</button></div>';
   }
   function ladeHtml() { return '<div class="lade" role="status"><svg class="platte" aria-hidden="true"><use href="#i-platte"/></svg><span class="vh">Lädt …</span></div>'; }
@@ -363,7 +363,7 @@
     start.hidden = true; erg.hidden = false; fl.hidden = false;
     if (!INDEX) {
       erg.innerHTML = ladeHtml();
-      ladeIndex().then(zeichneSuche).catch(function () { erg.innerHTML = offlineHtml('Der Suchindex'); });
+      ladeIndex().then(zeichneSuche).catch(function () { erg.innerHTML = offlineHtml('Die Suche ist'); });
       return;
     }
     var proJz = {}, alle = [];
@@ -435,7 +435,7 @@
       zeichneFilter(jz); zeichneListe(jz);
     }).catch(function () {
       var l = document.getElementById('liste');
-      if (l) l.innerHTML = offlineHtml(i.name);
+      if (l) l.innerHTML = offlineHtml(i.name + ' sind');
     });
   }
   function gefiltert(jz) {
@@ -645,7 +645,7 @@
       var r = IDX[id];
       if (!r) { sheetInhalt.innerHTML = '<div class="leer"><b>Lied nicht gefunden</b>Vielleicht ist der Link veraltet.</div>'; return; }
       return ladeJz(r.jz[0]).then(function (d) { fertig(d._id[id], r.jz[0]); });
-    }).catch(function () { sheetInhalt.innerHTML = offlineHtml('Dieses Lied'); });
+    }).catch(function () { sheetInhalt.innerHTML = offlineHtml('Dieses Lied ist'); });
   }
   function schliesseSheet() {
     if (!sheetAuf) return;
