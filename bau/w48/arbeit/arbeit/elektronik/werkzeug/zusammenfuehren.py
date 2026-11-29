@@ -165,6 +165,14 @@ def main():
     for nr, l in enumerate(lekt, 1):
         neu = {"id": l["id"], "nr": nr}
         neu.update({k: v for k, v in l.items() if k != "id"})
+        # richtige Antwort deterministisch auf Position 0..3 verteilen (sonst steht sie fast immer an Stelle 2)
+        import hashlib
+        for q in neu["quiz"]:
+            richtig = q["antworten"][q["richtig"]]
+            rest = [a for j, a in enumerate(q["antworten"]) if j != q["richtig"]]
+            ziel = hashlib.md5(q["frage"].encode("utf-8")).digest()[0] % len(q["antworten"])
+            q["antworten"] = rest[:ziel] + [richtig] + rest[ziel:]
+            q["richtig"] = ziel
         out.append(neu)
     fehler = pruefe(out)
     if URLS:

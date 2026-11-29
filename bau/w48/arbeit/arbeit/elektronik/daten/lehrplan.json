@@ -170,23 +170,23 @@
     {
      "frage": "Du hast ein Gerät gerade ausgesteckt. Ist das Netzteil jetzt ungefährlich?",
      "antworten": [
-      "Ja, sofort",
       "Nein, große Elkos können noch geladen sein",
+      "Ja, sofort",
       "Ja, wenn der Schalter auf Aus steht",
       "Nur bei Geräten mit Akku"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Elkos speichern Ladung. Im Netzteil können sie nach dem Ausstecken noch gefährlich geladen sein – deshalb bleibt der Bereich tabu."
     },
     {
      "frage": "Welche Bereiche fasst du in diesem Kurs nicht an?",
      "antworten": [
       "Tasten und Batteriefach",
-      "Netzteil und Inverter der Hintergrundbeleuchtung",
       "Schrauben am Gehäuse",
+      "Netzteil und Inverter der Hintergrundbeleuchtung",
       "Die Logik-Platine"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Im Netzteil liegt Netzspannung an, im Inverter entstehen mehrere hundert Volt. Beides gehört in die Fachwerkstatt."
     },
     {
@@ -243,34 +243,34 @@
     {
      "frage": "Was passiert, wenn der Stromkreis an einer Stelle unterbrochen ist?",
      "antworten": [
-      "Nur der Teil hinter der Lücke ist aus",
       "Es fließt überall kein Strom",
+      "Nur der Teil hinter der Lücke ist aus",
       "Der Strom wird stärker",
       "Die Batterie lädt sich auf"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "In einem einfachen Kreis gibt es nur einen Weg. Ist er unterbrochen, steht der Strom überall still."
     },
     {
      "frage": "Was ist mit Masse (GND) in einem Gerät gemeint?",
      "antworten": [
       "Das Gewicht des Geräts",
-      "Der gemeinsame Rückweg und Bezugspunkt der Schaltung",
       "Die Netzspannung",
+      "Der gemeinsame Rückweg und Bezugspunkt der Schaltung",
       "Ein besonders dickes Kabel"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Masse ist der gemeinsame Bezugspunkt. Spannungen in einem Gerät gibt man meist gegen Masse an."
     },
     {
      "frage": "Was macht ein Schalter im Stromkreis?",
      "antworten": [
+      "Er öffnet oder schließt den Kreis",
       "Er erzeugt Strom",
       "Er speichert Strom",
-      "Er öffnet oder schließt den Kreis",
       "Er wandelt Gleich- in Wechselstrom"
      ],
-     "richtig": 2,
+     "richtig": 0,
      "erklaerung": "Ein Schalter ist eine Lücke, die man öffnen und schließen kann."
     }
    ],
@@ -337,34 +337,34 @@
     {
      "frage": "In welcher Einheit wird Spannung angegeben?",
      "antworten": [
+      "Volt",
       "Ampere",
       "Ohm",
-      "Volt",
       "Watt"
      ],
-     "richtig": 2,
+     "richtig": 0,
      "erklaerung": "Spannung wird in Volt (V) angegeben, benannt nach Alessandro Volta."
     },
     {
      "frage": "Warum braucht man zum Spannungsmessen zwei Messspitzen?",
      "antworten": [
       "Damit es schneller geht",
-      "Weil Spannung immer zwischen zwei Punkten herrscht",
       "Weil eine Spitze nur für Wechselspannung ist",
-      "Man braucht nur eine"
+      "Man braucht nur eine",
+      "Weil Spannung immer zwischen zwei Punkten herrscht"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Spannung ist ein Unterschied zwischen zwei Punkten – deshalb misst man immer an zwei Stellen."
     },
     {
      "frage": "Welche Spannung liefert ein USB-Anschluss üblicherweise?",
      "antworten": [
-      "1,5 V",
       "5 V",
+      "1,5 V",
       "12 V",
       "230 V"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Standard-USB liefert 5 V. Schnellladegeräte können nach Absprache mit dem Gerät auch mehr liefern."
     }
    ],
@@ -418,22 +418,22 @@
      "frage": "Ist der Strom in einem einfachen Kreis vor der Lampe größer als dahinter?",
      "antworten": [
       "Ja, die Lampe verbraucht Strom",
-      "Nein, er ist überall gleich groß",
       "Nur bei Wechselstrom",
+      "Nein, er ist überall gleich groß",
       "Nur wenn die Lampe kaputt ist"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Der Strom wird nicht verbraucht. Die Lampe nimmt Energie auf, die Ladungsmenge pro Sekunde bleibt überall gleich."
     },
     {
      "frage": "Bei welchem Fehlerstrom schalten Fehlerstrom-Schutzschalter im Haushalt meist ab?",
      "antworten": [
       "3 A",
-      "300 mA",
       "30 mA",
+      "300 mA",
       "3 mA"
      ],
-     "richtig": 2,
+     "richtig": 1,
      "erklaerung": "Üblich sind 30 mA – weil schon solche kleinen Ströme durch den Körper gefährlich sein können."
     }
    ],
@@ -474,32 +474,32 @@
      "antworten": [
       "47 Ω",
       "470 Ω",
-      "4700 Ω",
-      "4,7 Millionen Ω"
+      "4,7 Millionen Ω",
+      "4700 Ω"
      ],
-     "richtig": 2,
+     "richtig": 3,
      "erklaerung": "Kilo heißt tausend: 4,7 × 1000 = 4700 Ω."
     },
     {
      "frage": "Welcher Draht hat mehr Widerstand?",
      "antworten": [
       "Kurz und dick",
-      "Lang und dünn",
       "Beide gleich",
+      "Lang und dünn",
       "Das hängt nur von der Farbe ab"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Länge erhöht den Widerstand, ein größerer Querschnitt senkt ihn."
     },
     {
      "frage": "Was passiert mit der Energie, die ein Widerstand bremst?",
      "antworten": [
       "Sie verschwindet",
-      "Sie wird zu Wärme",
       "Sie wird in der Batterie gespeichert",
-      "Sie wird zu Licht"
+      "Sie wird zu Licht",
+      "Sie wird zu Wärme"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Ein Widerstand wandelt elektrische Energie in Wärme um. Deshalb haben Widerstände eine maximale Belastbarkeit."
     }
    ],
@@ -575,22 +575,22 @@
      "frage": "Durch einen 1-kΩ-Widerstand fließen 5 mA. Welche Spannung liegt an ihm?",
      "antworten": [
       "0,5 V",
-      "5 V",
       "50 V",
+      "5 V",
       "200 V"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "U = R × I = 1000 Ω × 0,005 A = 5 V. Kurz: kΩ × mA ergibt direkt Volt."
     },
     {
      "frage": "Ein Bauteil soll an 5 V genau 20 mA ziehen. Welcher Widerstand passt?",
      "antworten": [
-      "100 Ω",
       "250 Ω",
+      "100 Ω",
       "1 kΩ",
       "4 Ω"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "R = U ÷ I = 5 ÷ 0,02 = 250 Ω."
     }
    ],
@@ -625,34 +625,34 @@
     {
      "frage": "Ein Gerät zieht an 12 V einen Strom von 2 A. Wie groß ist die Leistung?",
      "antworten": [
+      "24 W",
       "6 W",
       "14 W",
-      "24 W",
       "144 W"
      ],
-     "richtig": 2,
+     "richtig": 0,
      "erklaerung": "P = U × I = 12 V × 2 A = 24 W."
     },
     {
      "frage": "An einem 100-Ω-Widerstand liegen 10 V. Reicht ein Widerstand mit 0,25 W?",
      "antworten": [
       "Ja, locker",
-      "Nein, er müsste 1 W aushalten",
       "Ja, wenn er grün ist",
-      "Das kann man nicht rechnen"
+      "Das kann man nicht rechnen",
+      "Nein, er müsste 1 W aushalten"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "P = U² ÷ R = 100 ÷ 100 = 1 W. Ein 0,25-W-Widerstand würde überhitzen."
     },
     {
      "frage": "Was bedeutet eine braun verfärbte Stelle rund um einen Widerstand auf einer alten Platine?",
      "antworten": [
       "Gar nichts",
-      "Dort wurde es über lange Zeit heiß",
       "Die Platine ist neu",
+      "Dort wurde es über lange Zeit heiß",
       "Ein Fehler beim Drucken"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Verfärbungen deuten auf dauerhafte Wärme hin. Bauteil und Lötstellen dort genau prüfen."
     }
    ],
@@ -701,23 +701,23 @@
     {
      "frage": "Was ist in einer Reihenschaltung an allen Bauteilen gleich?",
      "antworten": [
-      "Die Spannung",
       "Der Strom",
+      "Die Spannung",
       "Die Leistung",
       "Die Farbe"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Es gibt nur einen Weg, also fließt überall derselbe Strom."
     },
     {
      "frage": "1 kΩ und 2 kΩ hängen in Reihe an 9 V. Welche Spannung liegt am 2-kΩ-Widerstand?",
      "antworten": [
       "3 V",
-      "4,5 V",
       "6 V",
+      "4,5 V",
       "9 V"
      ],
-     "richtig": 2,
+     "richtig": 1,
      "erklaerung": "Strom: 9 V ÷ 3 kΩ = 3 mA. Am 2-kΩ-Widerstand: 2 kΩ × 3 mA = 6 V."
     }
    ],
@@ -764,22 +764,22 @@
      "frage": "Was ist in einer Parallelschaltung an allen Zweigen gleich?",
      "antworten": [
       "Der Strom",
-      "Die Spannung",
       "Der Widerstand",
+      "Die Spannung",
       "Nichts"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Alle Zweige hängen an denselben zwei Punkten, also an derselben Spannung."
     },
     {
      "frage": "Du misst einen eingelöteten 10-kΩ-Widerstand und das Messgerät zeigt 6 kΩ. Was ist die wahrscheinlichste Erklärung?",
      "antworten": [
       "Der Widerstand ist sicher kaputt",
-      "Andere Bauteile liegen parallel und werden mitgemessen",
       "Das Messgerät ist falsch eingestellt",
-      "Widerstände werden mit der Zeit kleiner"
+      "Widerstände werden mit der Zeit kleiner",
+      "Andere Bauteile liegen parallel und werden mitgemessen"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Parallele Wege senken den gemessenen Wert. Für eine sichere Messung ein Bein auslöten."
     }
    ],
@@ -815,33 +815,33 @@
      "frage": "Zwei gleiche Widerstände liegen in Reihe an 9 V. Welche Spannung liegt in der Mitte?",
      "antworten": [
       "9 V",
-      "4,5 V",
       "3 V",
-      "0 V"
+      "0 V",
+      "4,5 V"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Bei gleichen Widerständen teilt sich die Spannung genau zur Hälfte."
     },
     {
      "frage": "Wofür wird ein Poti in einem Gerät häufig benutzt?",
      "antworten": [
       "Als Sicherung",
-      "Als Lautstärke- oder Kontrastregler",
       "Als Lautsprecher",
-      "Als Batterie"
+      "Als Batterie",
+      "Als Lautstärke- oder Kontrastregler"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Potis sind einstellbare Spannungsteiler, zum Beispiel für Lautstärke oder Displaykontrast."
     },
     {
      "frage": "Warum kann man an einem Spannungsteiler keinen starken Motor betreiben?",
      "antworten": [
-      "Weil die Spannung dann einbricht",
       "Weil Motoren Wechselstrom brauchen",
       "Weil das verboten ist",
+      "Weil die Spannung dann einbricht",
       "Das geht problemlos"
      ],
-     "richtig": 0,
+     "richtig": 2,
      "erklaerung": "Ein großer Strom durch den unteren Zweig verschiebt die Aufteilung. Für Leistung nimmt man Spannungsregler."
     }
    ],
@@ -884,12 +884,12 @@
     {
      "frage": "Eine Lötstelle hat einen feinen Riss rund um das Bein. Welcher Fehler ist das?",
      "antworten": [
-      "Kurzschluss",
       "Unterbrechung (oft als Wackelkontakt)",
+      "Kurzschluss",
       "Kein Fehler",
       "Überspannung"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Ein Riss trennt den Weg – je nach Wärme und Erschütterung mal mehr, mal weniger. Das ist ein klassischer Wackelkontakt."
     },
     {
@@ -906,12 +906,12 @@
     {
      "frage": "Womit findet man Unterbrechungen im stromlosen Gerät?",
      "antworten": [
-      "Mit der Durchgangsprüfung",
       "Mit dem Geruchstest",
       "Durch Schütteln",
+      "Mit der Durchgangsprüfung",
       "Mit einem Magneten"
      ],
-     "richtig": 0,
+     "richtig": 2,
      "erklaerung": "Die Durchgangsprüfung piept bei einer leitenden Verbindung und bleibt still, wenn der Weg unterbrochen ist."
     }
    ],
@@ -953,34 +953,34 @@
     {
      "frage": "Mit welcher Frequenz arbeitet das Stromnetz in Europa?",
      "antworten": [
-      "5 Hz",
       "50 Hz",
+      "5 Hz",
       "60 Hz",
       "230 Hz"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "In Europa sind es 50 Hz. In Nordamerika sind 60 Hz üblich."
     },
     {
      "frage": "Was liefert eine Batterie?",
      "antworten": [
-      "Wechselstrom",
       "Gleichstrom",
+      "Wechselstrom",
       "Beides abwechselnd",
       "Drehstrom"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Batterien liefern Gleichspannung mit festem Plus- und Minuspol."
     },
     {
      "frage": "Woran erkennst du am Multimeter die Stellung für Gleichspannung?",
      "antworten": [
       "V mit Wellenlinie",
-      "V mit gerader Linie",
       "Ω-Zeichen",
+      "V mit gerader Linie",
       "A mit Welle"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Gerade Linie steht für Gleichspannung, Wellenlinie für Wechselspannung."
     }
    ],
@@ -1113,33 +1113,33 @@
      "frage": "Braun – schwarz – rot – gold. Welcher Wert?",
      "antworten": [
       "102 Ω",
-      "1 kΩ ±5 %",
       "10 kΩ ±5 %",
-      "120 Ω"
+      "120 Ω",
+      "1 kΩ ±5 %"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "1 und 0, dazu zwei Nullen (rot): 1000 Ω = 1 kΩ. Gold bedeutet ±5 %."
     },
     {
      "frage": "Gelb – violett – orange – gold. Welcher Wert?",
      "antworten": [
       "4,7 kΩ",
-      "47 kΩ",
       "473 Ω",
-      "470 kΩ"
+      "470 kΩ",
+      "47 kΩ"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "4 und 7, dazu drei Nullen (orange): 47.000 Ω = 47 kΩ."
     },
     {
      "frage": "Rot – rot – schwarz – schwarz – braun (fünf Ringe). Welcher Wert?",
      "antworten": [
       "22 Ω",
-      "220 Ω ±1 %",
       "2,2 kΩ",
-      "2200 Ω ±2 %"
+      "2200 Ω ±2 %",
+      "220 Ω ±1 %"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Drei Ziffern 2, 2, 0, Multiplikator schwarz (×1): 220 Ω. Braun als letzter Ring bedeutet ±1 %."
     }
    ],
@@ -1211,33 +1211,33 @@
      "frage": "Was bedeutet der Aufdruck 103 auf einem SMD-Widerstand?",
      "antworten": [
       "103 Ω",
-      "1 kΩ",
       "10 kΩ",
+      "1 kΩ",
       "100 kΩ"
      ],
-     "richtig": 2,
+     "richtig": 1,
      "erklaerung": "10 und drei Nullen: 10.000 Ω = 10 kΩ."
     },
     {
      "frage": "Was bedeutet 4R7?",
      "antworten": [
       "47 Ω",
-      "4,7 Ω",
       "4,7 kΩ",
-      "Ein Relais"
+      "Ein Relais",
+      "4,7 Ω"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Das R steht an der Stelle des Kommas: 4,7 Ω."
     },
     {
      "frage": "Ein SMD-Kondensator hat keinen Aufdruck. Was tust du?",
      "antworten": [
       "Einen beliebigen gleich großen nehmen",
-      "Den Wert aus Schaltplan oder Bestückungsliste holen oder ausgelötet messen",
       "Den Wert an der Farbe ablesen",
+      "Den Wert aus Schaltplan oder Bestückungsliste holen oder ausgelötet messen",
       "Ihn weglassen"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Keramik-SMD-Kondensatoren sind meist unbeschriftet. Der Schaltplan oder eine Messung mit einem Kapazitätsmessgerät helfen."
     }
    ],
@@ -1284,11 +1284,11 @@
      "frage": "Ein Kondensator mit 16 V Spannungsfestigkeit soll ersetzt werden. Welcher Ersatz ist in Ordnung?",
      "antworten": [
       "Gleiche Kapazität, 10 V",
-      "Gleiche Kapazität, 25 V",
       "Halbe Kapazität, 16 V",
-      "Jeder beliebige"
+      "Jeder beliebige",
+      "Gleiche Kapazität, 25 V"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Die Spannungsfestigkeit darf gleich oder höher sein, nie niedriger."
     },
     {
@@ -1363,12 +1363,12 @@
     {
      "frage": "Ein Elko 470 µF / 16 V soll ersetzt werden. Welcher passt?",
      "antworten": [
-      "470 µF / 10 V",
       "470 µF / 25 V, gleiche Größe",
+      "470 µF / 10 V",
       "47 µF / 16 V",
       "4700 µF / 6,3 V"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Gleiche Kapazität und gleiche oder höhere Spannungsangabe. Passt er mechanisch, ist 25 V eine gute Wahl."
     }
    ],
@@ -1426,22 +1426,22 @@
      "frage": "Du prüfst eine Diode im Diodentest und siehst in beide Richtungen fast 0 V. Was bedeutet das?",
      "antworten": [
       "Sie ist in Ordnung",
-      "Sie hat einen Kurzschluss",
       "Sie ist unterbrochen",
-      "Sie ist eine LED"
+      "Sie ist eine LED",
+      "Sie hat einen Kurzschluss"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Eine gute Diode sperrt in eine Richtung. Leitet sie in beide Richtungen, ist sie durchgeschlagen."
     },
     {
      "frage": "Wozu sitzt eine Diode parallel zur Spule eines Relais?",
      "antworten": [
       "Zur Beleuchtung",
-      "Um die Spannungsspitze beim Abschalten abzufangen",
       "Um das Relais schneller zu machen",
+      "Um die Spannungsspitze beim Abschalten abzufangen",
       "Als Sicherung gegen Überstrom"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Eine Spule erzeugt beim Abschalten eine Spannungsspitze. Die Schutzdiode schließt sie kurz und schützt den Transistor davor."
     }
    ],
@@ -1485,11 +1485,11 @@
      "frage": "Welches Bein einer neuen LED ist die Anode (Plus)?",
      "antworten": [
       "Das kürzere",
-      "Das längere",
       "Beide",
-      "Das an der abgeflachten Seite"
+      "Das an der abgeflachten Seite",
+      "Das längere"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Das längere Bein ist Plus. Die abgeflachte Gehäuseseite markiert die Kathode."
     },
     {
@@ -1497,21 +1497,21 @@
      "antworten": [
       "30 Ω",
       "200 Ω",
-      "330 Ω",
-      "3,3 kΩ"
+      "3,3 kΩ",
+      "330 Ω"
      ],
-     "richtig": 2,
+     "richtig": 3,
      "erklaerung": "(5 − 2) ÷ 0,01 = 300 Ω. Der nächsthöhere Normwert ist 330 Ω."
     },
     {
      "frage": "Was passiert, wenn man eine LED ohne Vorwiderstand an 9 V hängt?",
      "antworten": [
-      "Sie leuchtet besonders schön",
       "Sie wird überlastet und geht kaputt",
+      "Sie leuchtet besonders schön",
       "Nichts",
       "Sie wird zur Z-Diode"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Nichts begrenzt den Strom, die LED überhitzt sofort."
     }
    ],
@@ -1558,22 +1558,22 @@
      "frage": "Woher weißt du, welches Bein eines Transistors welches ist?",
      "antworten": [
       "Immer B-C-E von links",
-      "Aus dem Datenblatt des genauen Typs",
       "Am Farbring",
-      "Das längste Bein ist die Basis"
+      "Das längste Bein ist die Basis",
+      "Aus dem Datenblatt des genauen Typs"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Die Anschlussfolge ist je nach Typ und Gehäuse verschieden."
     },
     {
      "frage": "Im Diodentest zeigt Kollektor–Emitter in beide Richtungen fast 0 V. Was ist los?",
      "antworten": [
       "Alles in Ordnung",
-      "Der Transistor ist durchgeschlagen",
       "Das Messgerät ist leer",
-      "Es ist ein MOSFET, das ist normal"
+      "Es ist ein MOSFET, das ist normal",
+      "Der Transistor ist durchgeschlagen"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Kollektor–Emitter sollte sperren. Leitet die Strecke in beide Richtungen, ist das Bauteil defekt."
     }
    ],
@@ -1613,33 +1613,33 @@
      "frage": "Ein Regler macht aus 12 V genau 5 V bei 0,5 A. Wie viel Wärme entsteht?",
      "antworten": [
       "2,5 W",
-      "3,5 W",
       "6 W",
-      "8,5 W"
+      "8,5 W",
+      "3,5 W"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "(12 − 5) × 0,5 = 3,5 W – ohne Kühlkörper wird der Regler dabei sehr heiß."
     },
     {
      "frage": "Was bedeutet die Zahl 05 bei einem Regler der Reihe 78xx?",
      "antworten": [
       "0,5 A",
-      "5 V Ausgangsspannung",
       "5 Beine",
-      "Baujahr 2005"
+      "Baujahr 2005",
+      "5 V Ausgangsspannung"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Bei Festspannungsreglern dieser Reihen nennen die letzten Ziffern die Ausgangsspannung."
     },
     {
      "frage": "Warum darf man einen 78xx-Regler nicht einfach gegen einen 79xx tauschen?",
      "antworten": [
       "Weil 79xx teurer ist",
-      "Weil 79xx negative Spannung liefert und eine andere Beinfolge hat",
       "Weil 79xx größer ist",
-      "Das ist problemlos möglich"
+      "Das ist problemlos möglich",
+      "Weil 79xx negative Spannung liefert und eine andere Beinfolge hat"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "79xx regelt negative Spannungen und hat eine andere Anschlussbelegung. Der Tausch würde Schaden anrichten."
     }
    ],
@@ -1681,23 +1681,23 @@
     {
      "frage": "Wie zählt man die Pins eines Chips weiter, wenn man von oben schaut?",
      "antworten": [
-      "Im Uhrzeigersinn",
       "Gegen den Uhrzeigersinn",
+      "Im Uhrzeigersinn",
       "Zickzack",
       "Von rechts nach links"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Von Pin 1 aus geht es gegen den Uhrzeigersinn weiter, also bei DIP eine Reihe hinunter und die andere hinauf."
     },
     {
      "frage": "Woran erkennst du Pin 1?",
      "antworten": [
       "Am längsten Bein",
-      "An Punkt, Kerbe oder abgeschrägter Kante",
       "An der Farbe",
+      "An Punkt, Kerbe oder abgeschrägter Kante",
       "Pin 1 ist immer rechts unten"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Hersteller markieren Pin 1 mit einem Punkt oder einer Kerbe an der Stirnseite."
     },
     {
@@ -1761,23 +1761,23 @@
     {
      "frage": "Ein digitales Gerät hat korrekte Spannungen, zeigt aber überhaupt keine Reaktion. Was kommt als Ursache in Frage?",
      "antworten": [
-      "Fehlender Takt, zum Beispiel ein defekter Quarz",
       "Zu viele Tasten",
+      "Fehlender Takt, zum Beispiel ein defekter Quarz",
       "Ein zu heller Raum",
       "Ein zu dickes Netzkabel"
      ],
-     "richtig": 0,
+     "richtig": 1,
      "erklaerung": "Ohne Takt arbeitet kein Prozessor. Der Quarz ist dann ein Kandidat."
     },
     {
      "frage": "Womit prüft man, ob ein Quarz schwingt?",
      "antworten": [
       "Mit dem Durchgangsprüfer",
-      "Mit einem Oszilloskop",
       "Mit einer Taschenlampe",
+      "Mit einem Oszilloskop",
       "Mit dem Widerstandsmessbereich"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Die Schwingung ist ein schnelles Signal. Das zeigt nur ein Oszilloskop oder ein Frequenzzähler."
     }
    ],
@@ -1817,33 +1817,33 @@
      "frage": "In welcher Einheit wird die Induktivität angegeben?",
      "antworten": [
       "Farad",
-      "Henry",
       "Hertz",
-      "Ohm"
+      "Ohm",
+      "Henry"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Induktivität wird in Henry angegeben, meist in µH oder mH."
     },
     {
      "frage": "Ein Bauteil mit Farbringen misst fast 0 Ω. Was könnte es sein?",
      "antworten": [
       "Ein hochohmiger Widerstand",
-      "Eine Spule",
       "Ein Kondensator",
-      "Eine Sicherung im ausgelösten Zustand"
+      "Eine Sicherung im ausgelösten Zustand",
+      "Eine Spule"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Bedrahtete Spulen sehen Widerständen ähnlich, haben aber meist nur einen sehr kleinen Widerstand."
     },
     {
      "frage": "Was passiert, wenn der Strom durch eine Spule abrupt abgeschaltet wird?",
      "antworten": [
-      "Gar nichts",
       "Es entsteht eine hohe Spannungsspitze",
+      "Gar nichts",
       "Die Spule kühlt sofort ab",
       "Sie wird zum Magneten für immer"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Das Magnetfeld bricht zusammen und erzeugt eine Spannungsspitze. Schutzdioden fangen sie ab."
     }
    ],
@@ -1883,22 +1883,22 @@
      "frage": "Ein Trafo hat primär 1000, sekundär 100 Windungen. Am Eingang liegen 120 V Wechselspannung. Was kommt ungefähr heraus?",
      "antworten": [
       "1200 V",
-      "120 V",
       "12 V",
+      "120 V",
       "1,2 V"
      ],
-     "richtig": 2,
+     "richtig": 1,
      "erklaerung": "Ein Zehntel der Windungen, also etwa ein Zehntel der Spannung: 12 V."
     },
     {
      "frage": "Was passiert, wenn man einen Trafo mit Gleichspannung betreibt?",
      "antworten": [
       "Er liefert Gleichspannung",
-      "Er überträgt nichts; die Wicklung kann überhitzen",
       "Er liefert doppelte Spannung",
+      "Er überträgt nichts; die Wicklung kann überhitzen",
       "Er wird zum Kondensator"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Ohne Wechsel kein wechselndes Magnetfeld, also keine Übertragung. Die Wicklung wirkt nur als Draht und kann überlasten."
     },
     {
@@ -1948,22 +1948,22 @@
      "frage": "Was bedeutet das T in T1A auf einer Feinsicherung?",
      "antworten": [
       "Temperatur",
-      "Träge",
       "Transformator",
-      "Test"
+      "Test",
+      "Träge"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "T steht für träge: Sie hält kurze Einschaltströme aus, bevor sie auslöst."
     },
     {
      "frage": "Die neue Sicherung brennt sofort wieder durch. Was tust du?",
      "antworten": [
       "Eine stärkere einsetzen",
-      "Überbrücken",
       "Aufhören und die eigentliche Ursache suchen lassen",
+      "Überbrücken",
       "Zwei Sicherungen parallel einsetzen"
      ],
-     "richtig": 2,
+     "richtig": 1,
      "erklaerung": "Dann gibt es einen echten Fehler, oft auf der Netzseite. Das gehört in die Fachwerkstatt."
     },
     {
@@ -2024,11 +2024,11 @@
      "frage": "Ein Verstärker knistert oder ein Kanal fällt manchmal aus. Was ist ein häufiger Verdächtiger?",
      "antworten": [
       "Das Netzkabel ist zu lang",
-      "Oxidierte Kontakte im Lautsprecher-Relais",
       "Der Quarz",
-      "Die Farbe des Gehäuses"
+      "Die Farbe des Gehäuses",
+      "Oxidierte Kontakte im Lautsprecher-Relais"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Oxidierte Relaiskontakte sind ein häufiger Alterungsfehler in Verstärkern."
     },
     {
@@ -2078,11 +2078,11 @@
      "frage": "Was ist der Unterschied zwischen Schalter und Taster?",
      "antworten": [
       "Keiner",
-      "Ein Taster springt zurück, ein Schalter bleibt in seiner Stellung",
       "Ein Taster ist immer größer",
-      "Ein Schalter funktioniert nur mit Wechselstrom"
+      "Ein Schalter funktioniert nur mit Wechselstrom",
+      "Ein Taster springt zurück, ein Schalter bleibt in seiner Stellung"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Ein Taster schließt nur, solange man drückt. Ein Schalter rastet ein."
     },
     {
@@ -2100,11 +2100,11 @@
      "frage": "Warum sollte man Kontaktspray an Potis sparsam einsetzen?",
      "antworten": [
       "Weil es teuer ist",
-      "Weil manche Sprays Kunststoffe angreifen und Schmierfett auswaschen",
       "Weil es den Wert verdoppelt",
-      "Weil es Strom erzeugt"
+      "Weil es Strom erzeugt",
+      "Weil manche Sprays Kunststoffe angreifen und Schmierfett auswaschen"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Zu viel oder das falsche Spray kann mehr schaden als nützen. Ein für Potis geeignetes Mittel wählen."
     }
    ],
@@ -2151,33 +2151,33 @@
      "frage": "Zwei Linien kreuzen sich im Plan ohne Punkt. Sind sie verbunden?",
      "antworten": [
       "Ja, immer",
-      "In den meisten Plänen nein",
       "Nur bei Masse",
+      "In den meisten Plänen nein",
       "Nur, wenn sie rot sind"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Eine Verbindung wird mit einem Punkt markiert. Kreuzungen ohne Punkt sind in den meisten Plänen keine Verbindung."
     },
     {
      "frage": "Was bedeutet das Kürzel C12?",
      "antworten": [
-      "Chip Nummer 12",
       "Kondensator Nummer 12",
+      "Chip Nummer 12",
       "12 Volt",
       "Steckverbinder 12"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "C steht für Kondensator (englisch capacitor), die Zahl nummeriert die Bauteile durch."
     },
     {
      "frage": "Zwei Leitungen tragen im Plan beide die Beschriftung +5V, aber keine Linie verbindet sie. Was gilt?",
      "antworten": [
       "Sie sind getrennt",
-      "Sie sind miteinander verbunden",
       "Eine davon ist falsch",
-      "Das ist nur ein Hinweis auf die Farbe"
+      "Das ist nur ein Hinweis auf die Farbe",
+      "Sie sind miteinander verbunden"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Gleiche Netznamen bedeuten eine Verbindung. So bleiben große Pläne übersichtlich."
     }
    ],
@@ -2220,23 +2220,23 @@
     {
      "frage": "Was zeigt ein Blockschaltbild?",
      "antworten": [
-      "Jeden einzelnen Widerstand",
       "Die großen Funktionsgruppen und wie sie zusammenhängen",
+      "Jeden einzelnen Widerstand",
       "Nur die Schrauben",
       "Die Preise der Teile"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Das Blockschaltbild ist die Übersichtskarte. Es hilft, das Symptom einer Gruppe zuzuordnen."
     },
     {
      "frage": "Wo findest du die Anschlussbelegung eines Chips?",
      "antworten": [
-      "Im Datenblatt",
       "Auf der Gehäuseunterseite des Geräts",
       "Im Farbcode",
-      "Auf der Verpackung des Geräts"
+      "Auf der Verpackung des Geräts",
+      "Im Datenblatt"
      ],
-     "richtig": 0,
+     "richtig": 3,
      "erklaerung": "Das Datenblatt des Bauteils enthält das Pinout."
     },
     {
@@ -2287,22 +2287,22 @@
      "frage": "In welche Buchse gehört die schwarze Messleitung?",
      "antworten": [
       "10 A",
-      "mA",
       "COM",
+      "mA",
       "VΩ"
      ],
-     "richtig": 2,
+     "richtig": 1,
      "erklaerung": "Schwarz steckt immer in COM, dem gemeinsamen Bezugsanschluss."
     },
     {
      "frage": "Was bedeutet OL in der Anzeige?",
      "antworten": [
-      "Alles in Ordnung",
       "Außerhalb des Messbereichs oder kein Durchgang",
+      "Alles in Ordnung",
       "Batterie leer",
       "Gerät überhitzt"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "OL steht für Overload (Überlauf): Der Wert ist zu groß für den Bereich – bei Widerstand und Durchgang heißt das meist, dass der Weg offen ist."
     },
     {
@@ -2356,33 +2356,33 @@
      "frage": "Wie schließt man das Messgerät zum Spannungsmessen an?",
      "antworten": [
       "In Reihe, Kreis auftrennen",
-      "Parallel an zwei Punkte",
       "Nur an einen Punkt",
-      "Über die 10-A-Buchse"
+      "Über die 10-A-Buchse",
+      "Parallel an zwei Punkte"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Spannung herrscht zwischen zwei Punkten – das Messgerät wird parallel angelegt."
     },
     {
      "frage": "Die Anzeige zeigt −8,9 V. Was bedeutet das?",
      "antworten": [
       "Die Batterie ist kaputt",
-      "Die Messspitzen sind vertauscht",
       "Es ist Wechselspannung",
+      "Die Messspitzen sind vertauscht",
       "Das Messgerät ist defekt"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Das Minus zeigt nur die umgekehrte Polung der Messspitzen an. Der Betrag ist 8,9 V."
     },
     {
      "frage": "Eine alte Batterie zeigt ohne Last 1,4 V, mit eingeschalteter Lampe nur noch 0,9 V. Was folgt daraus?",
      "antworten": [
-      "Die Batterie ist in Ordnung",
       "Die Batterie ist schwach und bricht unter Last ein",
+      "Die Batterie ist in Ordnung",
       "Die Lampe ist kaputt",
       "Das Messgerät ist falsch eingestellt"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Unter Last zeigt sich der wahre Zustand. Eine schwache Batterie bricht stark ein."
     }
    ],
@@ -2425,22 +2425,22 @@
      "frage": "Warum misst man Widerstände nur im stromlosen Gerät?",
      "antworten": [
       "Weil es schneller geht",
-      "Weil eine anliegende Spannung den Wert verfälscht und das Messgerät schaden kann",
       "Weil das Gerät sonst piept",
-      "Das ist egal"
+      "Das ist egal",
+      "Weil eine anliegende Spannung den Wert verfälscht und das Messgerät schaden kann"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Das Messgerät arbeitet mit eigenem Messstrom. Fremde Spannung verfälscht die Messung und kann das Gerät beschädigen."
     },
     {
      "frage": "Wofür ist die Durchgangsprüfung besonders gut?",
      "antworten": [
       "Um Batteriespannung zu messen",
-      "Um Kabelbrüche, Leiterbahnen und Sicherungen zu prüfen",
       "Um Kapazitäten zu messen",
-      "Um Frequenzen zu messen"
+      "Um Frequenzen zu messen",
+      "Um Kabelbrüche, Leiterbahnen und Sicherungen zu prüfen"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Piept es, ist die Verbindung da. Bleibt es still, ist der Weg unterbrochen."
     },
     {
@@ -2494,33 +2494,33 @@
      "frage": "Wie schließt man ein Messgerät zum Strommessen an?",
      "antworten": [
       "Parallel zur Batterie",
-      "In Reihe, in eine Lücke im Kreis",
       "Nur an Masse",
-      "Gar nicht, das geht nicht"
+      "Gar nicht, das geht nicht",
+      "In Reihe, in eine Lücke im Kreis"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Der ganze Strom muss durch das Messgerät fließen, deshalb kommt es in Reihe."
     },
     {
      "frage": "Was passiert, wenn das Messgerät im Strommodus direkt an eine Batterie gehalten wird?",
      "antworten": [
       "Es zeigt die Spannung",
-      "Es schließt die Batterie kurz, die Sicherung im Messgerät löst aus oder es wird beschädigt",
       "Nichts",
-      "Die Batterie lädt sich auf"
+      "Die Batterie lädt sich auf",
+      "Es schließt die Batterie kurz, die Sicherung im Messgerät löst aus oder es wird beschädigt"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Im Strommodus hat das Messgerät fast keinen Widerstand – parallel angelegt ist das ein Kurzschluss."
     },
     {
      "frage": "An einem 100-Ω-Widerstand im Kreis misst du 0,5 V. Wie groß ist der Strom?",
      "antworten": [
-      "0,5 mA",
       "5 mA",
+      "0,5 mA",
       "50 mA",
       "200 mA"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "I = U ÷ R = 0,5 ÷ 100 = 0,005 A = 5 mA – ganz ohne den Kreis aufzutrennen."
     }
    ],
@@ -2559,11 +2559,11 @@
      "frage": "Warum ist in einem Antistatik-Armband ein Widerstand von etwa einem Megaohm eingebaut?",
      "antworten": [
       "Damit es schneller entlädt",
-      "Damit sich Ladung sanft ableitet und die Verbindung für dich sicherer ist",
       "Als Schmuck",
-      "Damit es leuchtet"
+      "Damit es leuchtet",
+      "Damit sich Ladung sanft ableitet und die Verbindung für dich sicherer ist"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Der Widerstand lässt die Ladung langsam abfließen und begrenzt den Strom durch den Körper."
     },
     {
@@ -2571,21 +2571,21 @@
      "antworten": [
       "An den Chips",
       "An den Steckkontakten",
-      "An den Kanten",
-      "Egal"
+      "Egal",
+      "An den Kanten"
      ],
-     "richtig": 2,
+     "richtig": 3,
      "erklaerung": "An den Kanten berührst du keine empfindlichen Bauteile oder Leiterbahnen."
     },
     {
      "frage": "Ein Chip zeigt nach einer Entladung keinen sichtbaren Schaden. Ist er sicher heil?",
      "antworten": [
       "Ja",
-      "Nicht unbedingt – Schäden können sich später zeigen",
       "Nur wenn er warm ist",
+      "Nicht unbedingt – Schäden können sich später zeigen",
       "Ja, Chips sind unempfindlich"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "ESD-Schäden können verborgen sein und erst später zum Ausfall führen."
     }
    ],
@@ -2628,33 +2628,33 @@
      "frage": "Warum notiert man, wo lange und kurze Schrauben saßen?",
      "antworten": [
       "Aus Ordnungsliebe",
-      "Weil eine zu lange Schraube von innen Platinen oder Bauteile beschädigen kann",
       "Weil Schrauben sonst rosten",
+      "Weil eine zu lange Schraube von innen Platinen oder Bauteile beschädigen kann",
       "Das ist unnötig"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Lange Schrauben im falschen Loch können durchstechen und Schaden anrichten."
     },
     {
      "frage": "Wann macht man Fotos bei einer Reparatur?",
      "antworten": [
-      "Nur am Ende",
       "Vor jedem Schritt, besonders vor dem Lösen von Kabeln und Bauteilen",
+      "Nur am Ende",
       "Gar nicht",
       "Nur wenn etwas kaputt ist"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Fotos sind die beste Anleitung für den Zusammenbau."
     },
     {
      "frage": "Womit öffnet man verklipste Kunststoffgehäuse am schonendsten?",
      "antworten": [
       "Mit einem Küchenmesser",
-      "Mit Kunststoff-Hebelwerkzeugen",
       "Mit einem großen Schraubendreher",
-      "Mit Gewalt"
+      "Mit Gewalt",
+      "Mit Kunststoff-Hebelwerkzeugen"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Kunststoff-Hebel verkratzen weniger und brechen Clips seltener ab."
     }
    ],
@@ -2702,23 +2702,23 @@
     {
      "frage": "Wohin führt man das Lot beim Löten?",
      "antworten": [
-      "An die Lötspitze",
       "An die erhitzte Lötstelle aus Pad und Bein",
+      "An die Lötspitze",
       "Auf das Bauteil",
       "Neben die Platine"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Das Lot soll an der erhitzten Stelle schmelzen, damit es dort fließt und benetzt."
     },
     {
      "frage": "Eine Lötstelle sieht krisselig und matt aus und hat feine Risse. Was ist sie wahrscheinlich?",
      "antworten": [
       "Eine perfekte Lötstelle",
-      "Eine kalte Lötstelle",
       "Eine bleifreie Lötstelle, alles gut",
+      "Eine kalte Lötstelle",
       "Eine Lötbrücke"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Krisselig mit Rissen deutet auf eine kalte oder beim Erstarren bewegte Lötstelle hin. Nachlöten."
     },
     {
@@ -2776,11 +2776,11 @@
      "frage": "Warum gibt man vor dem Entlöten frisches Lot auf eine alte Lötstelle?",
      "antworten": [
       "Damit es besser aussieht",
-      "Weil sich frisches Lot mit dem alten mischt und die Stelle leichter schmilzt",
       "Damit das Bauteil fester sitzt",
-      "Das ist ein Fehler"
+      "Das ist ein Fehler",
+      "Weil sich frisches Lot mit dem alten mischt und die Stelle leichter schmilzt"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Frisches Lot mit Flussmittel verbessert den Wärmeübergang und macht altes Lot wieder fließfähig."
     },
     {
@@ -2798,11 +2798,11 @@
      "frage": "Was ist Entlötlitze?",
      "antworten": [
       "Ein Lötdraht mit Flussmittel",
-      "Ein Kupfergeflecht, das flüssiges Lot aufsaugt",
       "Ein Kabel für den Lötkolben",
+      "Ein Kupfergeflecht, das flüssiges Lot aufsaugt",
       "Ein Reinigungsschwamm"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Das feine Kupfergeflecht saugt flüssiges Lot durch Kapillarwirkung auf."
     }
    ],
@@ -2856,22 +2856,22 @@
      "frage": "Nach einem Stoß gegen das Gerät funktionieren einige Tasten nicht. Wonach suchst du auf der Platine?",
      "antworten": [
       "Nach zu hellen Farben",
-      "Nach Haarrissen in Leiterbahnen und gebrochenen Lötstellen",
       "Nach Staub",
+      "Nach Haarrissen in Leiterbahnen und gebrochenen Lötstellen",
       "Nach dem Typenschild"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Mechanische Schläge können Bahnen und Lötstellen reißen lassen."
     },
     {
      "frage": "Wie repariert man eine gerissene Leiterbahn?",
      "antworten": [
-      "Mit Klebeband",
       "Lack abschaben, verzinnen, mit dünnem Draht überbrücken",
+      "Mit Klebeband",
       "Mit Kontaktspray",
       "Mit Bleistift drüber malen"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Ein dünner, angelöteter Draht stellt die Verbindung dauerhaft wieder her."
     }
    ],
@@ -2943,12 +2943,12 @@
     {
      "frage": "Welche Angaben brauchst du für einen passenden Ersatz-Folienleiter?",
      "antworten": [
-      "Nur die Farbe",
       "Polzahl, Rastermaß, Länge und Lage der Kontakte",
+      "Nur die Farbe",
       "Nur die Länge",
       "Den Gerätenamen"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Nur wenn alle Werte stimmen, passt der Folienleiter mechanisch und elektrisch."
     }
    ],
@@ -2991,12 +2991,12 @@
     {
      "frage": "Wie löst du einen Stecker mit Rastnase?",
      "antworten": [
-      "Am Kabel ziehen",
       "Rastnase drücken und am Steckergehäuse ziehen",
+      "Am Kabel ziehen",
       "Mit dem Schraubendreher heraushebeln",
       "Abschneiden"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Rastnase lösen, dann am Gehäuse ziehen – so bleiben Drähte und Crimpkontakte heil."
     },
     {
@@ -3013,12 +3013,12 @@
     {
      "frage": "Eine Kopfhörerbuchse knackt beim Bewegen des Steckers. Was ist eine häufige Ursache?",
      "antworten": [
-      "Der Quarz",
       "Gerissene Lötstellen der Buchse",
+      "Der Quarz",
       "Die Farbe des Steckers",
       "Ein zu leises Lied"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Mechanisch belastete Buchsen reißen gern an den Lötstellen. Nachlöten hilft oft."
     }
    ],
@@ -3060,12 +3060,12 @@
     {
      "frage": "Ein Gerät braucht 9 V Gleichspannung, 500 mA, Mitte Plus. Welches Steckernetzteil passt?",
      "antworten": [
-      "9 V Wechselspannung, 1 A",
       "9 V Gleichspannung, 1 A, Mitte Plus",
+      "9 V Wechselspannung, 1 A",
       "12 V Gleichspannung, 500 mA, Mitte Plus",
       "9 V Gleichspannung, 300 mA, Mitte Minus"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Spannung, Art und Polarität müssen stimmen; der Strom darf größer sein – das Gerät nimmt sich nur, was es braucht."
     },
     {
@@ -3083,11 +3083,11 @@
      "frage": "Warum sind Geräte mit externem Steckernetzteil für Einsteiger angenehmer zu reparieren?",
      "antworten": [
       "Weil sie billiger sind",
-      "Weil im Gerät nur Kleinspannung anliegt",
       "Weil sie keine Elkos haben",
-      "Weil sie nie kaputtgehen"
+      "Weil sie nie kaputtgehen",
+      "Weil im Gerät nur Kleinspannung anliegt"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Die Netzspannung bleibt im Steckernetzteil. Im Gerät gibt es nur Kleinspannung."
     }
    ],
@@ -3165,22 +3165,22 @@
      "frage": "Warum tauscht man nur ein Teil auf einmal?",
      "antworten": [
       "Um Lot zu sparen",
-      "Damit man weiß, welche Änderung gewirkt hat",
       "Weil es so vorgeschrieben ist",
+      "Damit man weiß, welche Änderung gewirkt hat",
       "Das ist egal"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Nur mit einer Änderung zur Zeit lässt sich Ursache und Wirkung klar zuordnen."
     },
     {
      "frage": "Ein Stereogerät spielt links sauber, rechts verzerrt. Welcher Ansatz ist besonders hilfreich?",
      "antworten": [
-      "Alle Teile tauschen",
       "Gute und schlechte Seite vergleichen und Messwerte gegenüberstellen",
+      "Alle Teile tauschen",
       "Nur den Lautstärkeregler drehen",
       "Das Gerät schütteln"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Zwei gleich aufgebaute Kanäle sind eine eingebaute Vergleichsvorlage."
     }
    ],
@@ -3223,11 +3223,11 @@
      "frage": "Was ist ein klares äußeres Zeichen für einen defekten Elko?",
      "antworten": [
       "Glänzende Beine",
-      "Aufgewölbter Deckel oder Krusten",
       "Ein farbiger Streifen",
+      "Aufgewölbter Deckel oder Krusten",
       "Ein Aufdruck mit µF"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Wölbung und Krusten zeigen, dass Druck entstanden oder Elektrolyt ausgetreten ist."
     },
     {
@@ -3296,33 +3296,33 @@
      "frage": "Das Display ist dunkel, aber mit einer schräg gehaltenen Taschenlampe siehst du schwach die Anzeige. Was ist wahrscheinlich defekt?",
      "antworten": [
       "Der Prozessor",
-      "Die Hintergrundbeleuchtung",
       "Die Tasten",
+      "Die Hintergrundbeleuchtung",
       "Der Lautsprecher"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Das LCD zeigt noch etwas an, nur das Licht dahinter fehlt."
     },
     {
      "frage": "Das LCD-Glas ist gebrochen. Was hilft?",
      "antworten": [
-      "Mit Kleber reparieren",
       "Nur der Ersatz des Display-Moduls",
+      "Mit Kleber reparieren",
       "Kontrast höher drehen",
       "Kontaktspray"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Gebrochenes LCD-Glas lässt sich nicht reparieren. Gesucht wird ein passendes Ersatzmodul."
     },
     {
      "frage": "Am Display fehlen einzelne Zeilen, und es ändert sich, wenn man leicht auf den Rand drückt. Was ist eine typische Ursache?",
      "antworten": [
-      "Ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen",
       "Der Quarz",
       "Das Netzkabel",
+      "Ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen",
       "Zu wenig Speicher"
      ],
-     "richtig": 0,
+     "richtig": 2,
      "erklaerung": "Druckempfindliche Fehler deuten auf Kontaktprobleme an der Verbindung zum Display hin."
     }
    ],
@@ -3377,33 +3377,33 @@
      "frage": "Ein Original-Transistor ist nicht mehr lieferbar. Was muss ein Vergleichstyp erfüllen?",
      "antworten": [
       "Nur gleiche Farbe",
-      "Kennwerte gleich oder besser und passende Bauform und Anschlussbelegung",
       "Nur gleicher Preis",
-      "Er muss vom selben Jahr sein"
+      "Er muss vom selben Jahr sein",
+      "Kennwerte gleich oder besser und passende Bauform und Anschlussbelegung"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Elektrische Werte und Beinfolge müssen passen. Sonst funktioniert der Ersatz nicht oder geht kaputt."
     },
     {
      "frage": "Wo findet man am ehesten einen nicht mehr hergestellten Spezialchip eines Geräteherstellers?",
      "antworten": [
       "In jedem Baumarkt",
-      "In Spendergeräten desselben oder eines baugleichen Modells",
       "Im Supermarkt",
+      "In Spendergeräten desselben oder eines baugleichen Modells",
       "Man kann ihn aus Widerständen bauen"
      ],
-     "richtig": 1,
+     "richtig": 2,
      "erklaerung": "Spezialteile gibt es meist nur noch gebraucht aus Geräten derselben Baureihe."
     },
     {
      "frage": "Ein seltener Chip wird zu einem auffällig niedrigen Preis angeboten. Worauf solltest du achten?",
      "antworten": [
-      "Auf gar nichts",
       "Auf das Risiko gefälschter oder umgelabelter Teile",
+      "Auf gar nichts",
       "Nur auf die Lieferzeit",
       "Auf die Farbe der Verpackung"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Gefälschte Chips sind ein bekanntes Problem. Seriöse Händler und Prüfungen nach dem Einbau helfen."
     }
    ],
@@ -3449,34 +3449,34 @@
     {
      "frage": "Was ist bei einem nicht lieferbaren Teil meist der erste sinnvolle Schritt?",
      "antworten": [
-      "Sofort einen Mikrocontroller programmieren",
       "Nach einem Vergleichstyp suchen",
+      "Sofort einen Mikrocontroller programmieren",
       "Das Gerät wegwerfen",
       "Das Teil weglassen"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Ein Vergleichstyp, notfalls mit Adapter, ist fast immer der einfachste Weg."
     },
     {
      "frage": "Wie realistisch ist es, ein altes Display durch ein modernes mit Mikrocontroller-Übersetzer zu ersetzen?",
      "antworten": [
       "Ein Kinderspiel in fünf Minuten",
-      "Möglich, aber ohne fertiges Projekt ein aufwendiges Fortgeschrittenen-Projekt",
       "Grundsätzlich unmöglich",
-      "Nur mit Original-Software des Herstellers"
+      "Nur mit Original-Software des Herstellers",
+      "Möglich, aber ohne fertiges Projekt ein aufwendiges Fortgeschrittenen-Projekt"
      ],
-     "richtig": 1,
+     "richtig": 3,
      "erklaerung": "Man muss die Signale aufzeichnen, verstehen und nachprogrammieren. Das ist machbar, braucht aber Zeit, Messtechnik und Programmierkenntnisse."
     },
     {
      "frage": "Ein Kunststoff-Tastenhalter ist abgebrochen und nirgends erhältlich. Was bietet sich an?",
      "antworten": [
-      "Mit Lot reparieren",
       "Nachbau per 3D-Druck oder ein Teil aus einem Spendergerät",
+      "Mit Lot reparieren",
       "Kontaktspray",
       "Einen Elko einbauen"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Mechanische Kleinteile lassen sich gut nachdrucken oder aus Spendergeräten übernehmen."
     }
    ],
@@ -3526,12 +3526,12 @@
     {
      "frage": "Warum gehören Isolierfolien und Abschirmbleche beim Zusammenbau zurück an ihren Platz?",
      "antworten": [
-      "Nur aus optischen Gründen",
       "Weil sie oft Netz- und Kleinspannungsbereiche trennen und vor Störungen schützen",
+      "Nur aus optischen Gründen",
       "Damit das Gerät schwerer ist",
       "Sie sind überflüssig"
      ],
-     "richtig": 1,
+     "richtig": 0,
      "erklaerung": "Sie sind Teil der Sicherheit und der Funktion des Geräts."
     },
     {

@@ -10,4 +10,5 @@ Arbeitsordner: religion/v2/dossiers-1-5/ (Bausteine in _bau_ueb/, Web-Auszüge i
 - Bausteinskript: _bau_ueb/schwein_ergaenzung.py
 - [x] schwein-ergaenzung.json geschrieben (4 Abschnitte, 4 Thesen, 1 Tabelle, 2 Korrekturen), JSON ok. Maliki-Satz evtl. noch prüfen (najis-Seite)
 - [x] Teil B: ueb_teil1.py (29 Einträge: Flut, Siebenschläfer, Dhul-Qarnain, Gog/Magog, Tonvögel, Schwester Aarons, Haman, Talut, Kain/Abel, Abraham, Saba, 2:93, Brücke, Harut/Marut, Aschura, Freitag, Götter Noahs, Lat/Uzza/Manat, Allah-Hochgott, Hubal, Halbmond, Zeitgeist, Sternschnuppen, Mondspaltung, Elefant, Aton, Qumran, Birmingham, Urschrift)
-Nächster Schritt: ziele2.txt (adam_eva, elohim_allah, kaaba, entstehung, religionen_vergleich, wissenschaft, wissen_der_antike, struktur, halal_haram, vorgeschichte, schwein) lesen -> ueb_teil2.py; dann ueberschneidungen_bau.py (Quelle automatisch aus Zielabschnitt, Prüfung)
+- [x] ueb_teil2.py (22 Einträge Adam/Eva + Elohim/Allah)
+Nächster Schritt: ziele3.txt ( kaaba, entstehung, religionen_vergleich, wissenschaft, wissen_der_antike, struktur, halal_haram, vorgeschichte, schwein) lesen -> ueb_teil2.py; dann ueberschneidungen_bau.py (Quelle automatisch aus Zielabschnitt, Prüfung)
