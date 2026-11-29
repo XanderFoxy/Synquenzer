@@ -1,0 +1,111 @@
+{
+ "id": "bohlen",
+ "kurzname": "Bohlen-Archiv",
+ "name": "Dieter Bohlen – Fan-Archiv",
+ "beschreibung": "Dieter Bohlen, Modern Talking und Blue System: Leben, alle offiziellen Veröffentlichungen mit Autoren und Produzenten, über 1.000 Lieder für andere, Auftritte und Termine – mit Quellen.",
+ "theme_color": "#FBF2FF",
+ "hintergrund": "#FBF2FF",
+ "color_scheme": "light",
+ "anzahl_wort": "Einträge",
+ "farben": {
+  "grund": "#FBF2FF",
+  "flaeche": "#FFFFFF",
+  "flaeche2": "#F1E6FF",
+  "text": "#241042",
+  "text2": "#5F4A7C",
+  "rand": "rgba(80,30,130,.16)",
+  "link": "#B0106E",
+  "akzent": "#FF4FA3",
+  "akzent-text": "#2A0018",
+  "akzent-stark": "#C8106C",
+  "akzent-stark-text": "#FFFFFF",
+  "akzent2": "#00B8C6",
+  "akzent2-text": "#00262A",
+  "kopf-grund": "rgba(251,242,255,.88)",
+  "schatten": "0 1px 0 rgba(80,30,130,.06), 0 12px 26px -16px rgba(200,16,108,.42)",
+  "hero-grund": "linear-gradient(160deg,#FFD6E8 0%,#EBD9FF 52%,#C9F4EE 100%)",
+  "hero-text": "#241042",
+  "hero-schatten": "3px 3px 0 #FF4FA3, 6px 6px 0 #00C2D1",
+  "hero-chip": "rgba(255,255,255,.75)",
+  "wk-grund": "linear-gradient(135deg,#FFFFFF,#FFEAF5 60%,#E8FBF8)",
+  "wk-text": "#241042",
+  "wk-titel": "#C8106C",
+  "stern": "#FFB800",
+  "gruen": "#1D6B43",
+  "gruen-bg": "#DDF6E8",
+  "gelb": "#6E4A00",
+  "gelb-bg": "#FFF1C9",
+  "gelb-rand": "#D99A1E",
+  "rot": "#A80F3A",
+  "rot-bg": "#FFE0E8",
+  "grau-bg": "#EFE6F7",
+  "abo": "#1D5FA8",
+  "abo-bg": "#DDEBFA",
+  "frage-grund": "linear-gradient(135deg,#241042,#4B1F7A)",
+  "frage-text": "#FFF1F7",
+  "ausweis-grund": "linear-gradient(120deg,#FF8CC6,#C6B0FF 55%,#8FEDE3)",
+  "ausweis-text": "#241042",
+  "mark": "#FFE27A",
+  "karte-meer": "#DCEFFA",
+  "karte-land": "#FFFFFF",
+  "karte-kueste": "rgba(36,16,66,.38)",
+  "karte-grenze": "rgba(36,16,66,.22)",
+  "karte-punkt": "#E0127A",
+  "schrift": "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  "schrift-titel": "'Avenir Next Condensed','Futura','Trebuchet MS',system-ui,sans-serif"
+ },
+ "kachelfarben": [
+  [
+   "#FF4FA3",
+   "#2A0018"
+  ],
+  [
+   "#00C2D1",
+   "#00262A"
+  ],
+  [
+   "#B69CFF",
+   "#1E0B3D"
+  ],
+  [
+   "#FFD166",
+   "#2A1E00"
+  ],
+  [
+   "#7FE7DC",
+   "#00302A"
+  ],
+  [
+   "#FF8C61",
+   "#2A0E00"
+  ],
+  [
+   "#241042",
+   "#FFF1F7"
+  ],
+  [
+   "#FFB3D9",
+   "#3A0020"
+  ]
+ ],
+ "extra_css": "body{background-image:radial-gradient(circle at 1px 1px,rgba(36,16,66,.07) 1.2px,transparent 1.6px);background-size:22px 22px}.buehne{border:3px solid #241042;box-shadow:6px 6px 0 #241042}.buehne h1{font-weight:900;font-style:italic;letter-spacing:.5px;text-transform:uppercase}.kachel{border:2px solid #241042;box-shadow:4px 4px 0 #241042}.kachel:active{box-shadow:1px 1px 0 #241042;transform:translate(3px,3px)}.b-kopf{border:2px solid #241042;box-shadow:4px 4px 0 #241042}.abschnitt-titel,.block-titel{font-family:var(--schrift-titel);text-transform:uppercase;letter-spacing:.6px}.bohlen-szene .eq rect{transform-box:fill-box;transform-origin:50% 100%;animation:bh-eq 1.1s ease-in-out infinite alternate}.bohlen-szene .eq .eq1{animation-duration:.8s}.bohlen-szene .eq .eq2{animation-duration:1.4s;animation-delay:-.4s}@keyframes bh-eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}.bohlen-szene .kassette{animation:bh-wipp 3.2s ease-in-out infinite alternate}@keyframes bh-wipp{from{transform:translate(650px,112px) rotate(-9deg) scale(.52)}to{transform:translate(650px,106px) rotate(-5deg) scale(.52)}}.bohlen-szene .spule{transform-box:fill-box;transform-origin:center;animation:bh-dreh 2.4s linear infinite}@keyframes bh-dreh{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.bohlen-szene *{animation:none!important}}",
+ "vorschlaege": [
+  "Cheri Cheri Lady",
+  "Brother Louie",
+  "Sorry Little Sarah",
+  "Midnight Lady",
+  "Bonnie Tyler",
+  "Steve Benson",
+  "Wetten, dass..?",
+  "Moskau",
+  "Luis Rodríguez",
+  "Nr. 1"
+ ],
+ "ueber": [
+  "Ein Fan-Archiv mit eigenen Texten über Dieter Bohlen, Modern Talking und Blue System – kein offizielles Angebot. Jede Angabe hat Quellen zum Nachprüfen; Unsicheres ist markiert.",
+  "Nur Offizielles: Veröffentlichungen laut Wikipedia-Diskografien, keine Fan-Remixe, keine KI-Versionen, keine Bootlegs. Songtexte stehen nicht hier, sondern hinter dem Link zu einem lizenzierten Anbieter.",
+  "Die Knöpfe „Original kaufen & hören“, „Video“ und „Songtext“ sind Suchlinks – keine Partner- oder Werbelinks. „Offizielles Video“ steht nur, wenn Wikipedia das Musikvideo verlinkt.",
+  "Keine Fotos und keine Albumcover (geschützt). Bühne, Kassette und Karte sind selbst gezeichnet; die Karte beruht auf gemeinfreien Natural-Earth-Daten.",
+  "Offline: Nach dem ersten Besuch ist alles auch ohne Netz da. Gemerkte Einträge bleiben nur auf diesem Gerät."
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "alphaville",
+ "kurzname": "Alphaville-Archiv",
+ "name": "Alphaville & Marian Gold – Fan-Archiv",
+ "beschreibung": "Alphaville und Marian Gold: Entstehung, Mitglieder, alle offiziellen Veröffentlichungen mit Autoren und Produzenten, Remixe, Mitwirkungen, Konzerte und aktuelle Termine – mit Quellen.",
+ "theme_color": "#070B1E",
+ "hintergrund": "#070B1E",
+ "color_scheme": "dark",
+ "anzahl_wort": "Einträge",
+ "farben": {
+  "grund": "#070B1E",
+  "flaeche": "#111A3A",
+  "flaeche2": "#1A2550",
+  "text": "#EEF1FF",
+  "text2": "#AEB8DE",
+  "rand": "rgba(170,190,255,.16)",
+  "link": "#F5CB63",
+  "akzent": "#F2C14E",
+  "akzent-text": "#1A1300",
+  "akzent-stark": "#F5C451",
+  "akzent-stark-text": "#1A1300",
+  "akzent2": "#8FD3FF",
+  "akzent2-text": "#04121F",
+  "kopf-grund": "rgba(7,11,30,.86)",
+  "schatten": "0 0 0 1px rgba(143,211,255,.04), 0 14px 30px -18px rgba(0,0,0,.8)",
+  "hero-grund": "#03061A",
+  "hero-text": "#FFFFFF",
+  "hero-schatten": "0 0 18px rgba(242,193,78,.45), 0 2px 8px rgba(0,0,0,.8)",
+  "hero-chip": "rgba(7,11,30,.6)",
+  "wk-grund": "linear-gradient(135deg,#17245A,#0B1230)",
+  "wk-text": "#EEF1FF",
+  "wk-titel": "#F5CB63",
+  "stern": "#F5C451",
+  "gruen": "#8EE6B0",
+  "gruen-bg": "rgba(110,220,160,.14)",
+  "gelb": "#FFD98A",
+  "gelb-bg": "rgba(255,200,90,.14)",
+  "gelb-rand": "rgba(255,200,90,.6)",
+  "rot": "#FF9AA8",
+  "rot-bg": "rgba(255,110,130,.15)",
+  "grau-bg": "rgba(255,255,255,.08)",
+  "abo": "#9CCEFF",
+  "abo-bg": "rgba(120,180,255,.16)",
+  "frage-grund": "linear-gradient(135deg,#1E2C66,#3B2A6B)",
+  "frage-text": "#FFFFFF",
+  "ausweis-grund": "linear-gradient(120deg,#1B2A66,#34479C 60%,#5A4A9C)",
+  "ausweis-text": "#FFFFFF",
+  "mark": "rgba(242,193,78,.4)",
+  "karte-meer": "#060C26",
+  "karte-land": "#1A2552",
+  "karte-kueste": "rgba(170,190,255,.4)",
+  "karte-grenze": "rgba(170,190,255,.2)",
+  "karte-punkt": "#F5C451",
+  "schrift": "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  "schrift-titel": "'Avenir Next','Avenir','Futura',system-ui,sans-serif"
+ },
+ "kachelfarben": [
+  [
+   "#F2C14E",
+   "#1A1300"
+  ],
+  [
+   "#8FD3FF",
+   "#04121F"
+  ],
+  [
+   "#3B4FA8",
+   "#FFFFFF"
+  ],
+  [
+   "#6A4FB0",
+   "#FFFFFF"
+  ],
+  [
+   "#1F7A8C",
+   "#FFFFFF"
+  ],
+  [
+   "#C9D6FF",
+   "#0B1230"
+  ],
+  [
+   "#B5527A",
+   "#FFFFFF"
+  ],
+  [
+   "#2A3A7A",
+   "#F5CB63"
+  ]
+ ],
+ "extra_css": "body{background-image:radial-gradient(1.2px 1.2px at 12% 18%,rgba(255,255,255,.5),transparent 60%),radial-gradient(1px 1px at 72% 8%,rgba(255,255,255,.4),transparent 60%),radial-gradient(1.4px 1.4px at 40% 62%,rgba(255,255,255,.3),transparent 60%),radial-gradient(1px 1px at 88% 44%,rgba(255,255,255,.35),transparent 60%),radial-gradient(1px 1px at 24% 86%,rgba(255,255,255,.3),transparent 60%);background-size:360px 360px}.buehne{border-radius:26px;box-shadow:0 0 0 1px rgba(143,211,255,.12),0 18px 40px -20px rgba(242,193,78,.35)}.buehne h1{letter-spacing:3px;text-transform:uppercase;font-weight:800}.kachel{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 24px -10px var(--k-bg)}.abschnitt-titel,.block-titel{letter-spacing:.8px}.av-szene [class^=st]{animation:av-fun 3.4s ease-in-out infinite alternate}.av-szene .st1{animation-duration:2.3s}.av-szene .st2{animation-duration:4.6s;animation-delay:-1s}.av-szene .st3{animation:none}@keyframes av-fun{from{opacity:.25}to{opacity:1}}.av-szene .schnuppe{animation:av-schnuppe 7s ease-in infinite}@keyframes av-schnuppe{0%,70%{opacity:0;transform:translate(0,0)}75%{opacity:.9}88%{opacity:0;transform:translate(160px,50px)}100%{opacity:0;transform:translate(160px,50px)}}.av-szene .sb{animation:av-sb 5s ease-in-out infinite alternate}@keyframes av-sb{from{opacity:.25}to{opacity:.7}}@media (prefers-reduced-motion:reduce){.av-szene *{animation:none!important}}",
+ "vorschlaege": [
+  "Forever Young",
+  "Big in Japan",
+  "Sounds Like a Melody",
+  "Dance with Me",
+  "Marian Gold",
+  "Bernhard Lloyd",
+  "Salvation",
+  "Remix",
+  "Beirut",
+  "Prag"
+ ],
+ "ueber": [
+  "Ein Fan-Archiv mit eigenen Texten über Alphaville und Marian Gold – kein offizielles Angebot. Jede Angabe hat Quellen zum Nachprüfen; Unsicheres ist markiert.",
+  "Nur Offizielles: Veröffentlichungen und Remixe laut Wikipedia und Album-Credits, keine Fan-Remixe, keine KI-Versionen, keine Bootlegs. Songtexte stehen nicht hier, sondern hinter dem Link zu einem lizenzierten Anbieter.",
+  "Die Knöpfe „Original kaufen & hören“, „Video“ und „Songtext“ sind Suchlinks – keine Partner- oder Werbelinks. „Offizielles Video“ steht nur, wenn Wikipedia das Musikvideo verlinkt.",
+  "Keine Fotos und keine Albumcover (geschützt). Sternenhimmel, Stadt und Karte sind selbst gezeichnet; die Karte beruht auf gemeinfreien Natural-Earth-Daten.",
+  "Termine ändern sich: Vor dem Ticketkauf immer auf der offiziellen Seite der Band nachsehen. Gemerkte Einträge bleiben nur auf diesem Gerät."
+ ]
+}
