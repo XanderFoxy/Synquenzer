@@ -37,26 +37,36 @@ for art, t in d.items():
             for key in ('Writer', 'Text', 'Musik'):
                 if f.get(key): aut += names(clean(f[key]))
             add(clean(f['Titel']), art, interp, aut)
-    # 2) Wikitabellen
+    # 2) Wikitabellen – nur Spalten mit Autoren-Kopf (Autor/Text/Musik/Komponist/Writer), nie Produzent
     for tab in re.findall(r'\{\|(.*?)\n\|\}', t, flags=re.S):
+        heads = []
+        for line in tab.split('\n'):
+            line = line.strip()
+            if line.startswith('!'):
+                for h in line[1:].split('!!'):
+                    h = re.sub(r'^\s*(?:style|align|class|rowspan|colspan|width)[^|]*\|', '', h)
+                    heads.append(clean(h).lower())
+        if not heads: continue
+        aut_idx = [i for i, h in enumerate(heads) if re.search(r'autor|text|musik|kompon|writer|schreib', h) and not re.search(r'produ', h)]
+        tit_idx = next((i for i, h in enumerate(heads) if re.search(r'titel|title|lied|song', h)), None)
+        if not aut_idx or tit_idx is None: continue
         for row in re.split(r'\n\|-[^\n]*', tab):
             cells = []
             for line in row.split('\n'):
                 line = line.strip()
-                if not line.startswith('|') or line.startswith('|+'): continue
+                if not line.startswith('|') or line.startswith('|+') or line.startswith('|}'): continue
                 for c in line[1:].split('||'):
                     c = re.sub(r'^\s*(?:style|align|class|rowspan|colspan|algin)[^|]*\|', '', c)
                     cells.append(clean(c))
-            if len(cells) < 3: continue
-            bc = [c for c in cells if 'Bohlen' in c]
-            if not bc: continue
-            # Titel = erste Zelle, die keine Nummer/Länge/Autorzelle ist
-            tit = next((c for c in cells if c and 'Bohlen' not in c and not re.match(r'^[\d.:\s]+$', c)), None)
-            if not tit: continue
+            if len(cells) != len(heads):
+                raw = ' | '.join(l.strip()[1:] for l in row.split('\n') if l.strip().startswith('|') and not l.strip().startswith(('|+', '|}')))
+                segs = [x for x in re.split(r'\|\|?', raw) if not re.search(r'(style|align|class|colspan|rowspan)\s*=', x)]
+                cells = [clean(x) for x in segs]
+                if len(cells) != len(heads): cells = [clean(re.sub(r'^\s*(?:style|align|class|rowspan|colspan)[^|]*\|', '', l.strip()[1:])) for l in row.split('\n') if l.strip().startswith('|') and not l.strip().startswith(('|+', '|}'))]
+            if max(aut_idx + [tit_idx]) >= len(cells) or 'Bohlen' in cells[tit_idx]: continue
             aut = []
-            for c in bc: aut += names(c)
-            # weitere Autorzellen (ohne Bohlen) direkt neben Bohlen-Zelle werden nicht geraten
-            add(tit, art, interp, aut)
+            for i in aut_idx: aut += names(cells[i])
+            add(cells[tit_idx], art, interp, aut)
     # 3) Nummerierte Listen: # ''Titel'' (Autor, Autor) – 3:33
     for mm in re.finditer(r"^#\s*''(.+?)''\s*(?:–|-)?\s*\(([^)]*Bohlen[^)]*)\)", t, flags=re.M):
         add(clean(mm.group(1)), art, interp, names(clean(mm.group(2))))

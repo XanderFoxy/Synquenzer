@@ -155,7 +155,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Ladenpreise beider Bücher; Verlag und aktuelle Auflage von ‚Ich helf dir kochen‘; Erreichbarkeit der Wikisource-Seite"
+   "neu_pruefen": "Ladenpreise beider Bücher; Verlag und aktuelle Auflage von ‚Ich helf dir kochen‘; Erreichbarkeit der Wikisource-Seite",
+   "streitpunkt": "Das Schulkochbuch und ‚Ich helf dir kochen‘ konkurrieren als deutsches Grundkochbuch; ein klarer Sieger lässt sich nicht belegen."
   },
   {
    "id": "kochen-international",
@@ -789,7 +790,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Taschenbuchpreis Kast; deutsche Ausgabe van Tulleken"
+   "neu_pruefen": "Taschenbuchpreis Kast; deutsche Ausgabe van Tulleken",
+   "streitpunkt": "Ernährungsbücher sind umstritten: Kast ist Wissenschaftsjournalist, kein Ernährungswissenschaftler; Fachgesellschaften wie die DGE verweisen auf ihre eigenen Empfehlungen."
   },
   {
    "id": "fitness-krafttraining",
@@ -935,7 +937,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Deutsche Ausgabe von Starting Strength; Erstauflage Weineck; Preise"
+   "neu_pruefen": "Deutsche Ausgabe von Starting Strength; Erstauflage Weineck; Preise",
+   "streitpunkt": "Rippetoes Programm ist für Anfänger sehr verbreitet, aber auf die Langhantel zugeschnitten; andere Trainer empfehlen breitere Pläne (aus Wissen)."
   },
   {
    "id": "geld-finanzen",
@@ -945,9 +948,9 @@
     "art": "Standardwerk für Privatanleger in Deutschland",
     "produkt": "Souverän investieren mit Indexfonds und ETFs",
     "hersteller": "Gerd Kommer",
-    "jahr": "2002 (siebenmal neu aufgelegt, zuletzt 2025)",
+    "jahr": "2002 (7. Auflage 2025)",
     "sprache_original": "Deutsch",
-    "deutsche_ausgabe": "Campus Verlag, Frankfurt am Main (aktuelle Auflage 2025).",
+    "deutsche_ausgabe": "Campus Verlag, Frankfurt am Main; die 7. Auflage 2025 trägt den neuen Untertitel ‚Ein Investmentbuch für fortgeschrittene Privatanleger‘ (ISBN 978-3-593-52064-3). Für den Anfang gibt es vom selben Autor ‚Souverän investieren für Einsteiger‘.",
     "preis_ca_eur": 35,
     "preis_hinweis": "Schätzung, nicht geprüft; ältere Auflagen gebraucht günstiger, aber Steuer- und Produktteile veralten",
     "warum": "Kommer erklärt mit vielen Studien, warum breit gestreute, kostengünstige Indexfonds für die meisten Privatanleger besser abschneiden als Fondsmanager, Einzelaktien-Tipps oder teure Versicherungsprodukte. Er zeigt, wie man ein einfaches Weltportfolio baut, Risiko einschätzt und Fehler vermeidet. Das Buch ist anspruchsvoll, aber das gründlichste seiner Art auf Deutsch.",
@@ -1058,9 +1061,40 @@
      "wofuer": "warum Verhalten beim Geld wichtiger ist als Wissen – kurze Kapitel mit Geschichten"
     },
     {
-     "produkt": "Mit ETFs Ihren Lebensstandard und Ihre Vermögensziele sichern",
+     "produkt": "Souverän investieren vor und im Ruhestand. Mit ETFs Ihren Lebensstandard und Ihre Vermögensziele sichern",
      "hersteller": "Gerd Kommer (Campus 2020)",
-     "wofuer": "Kommers Buch speziell zur Altersvorsorge und Entnahme"
+     "wofuer": "Kommers Buch speziell zur Altersvorsorge und zur Entnahme im Ruhestand",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "geld-anlegen",
+      "kategorie_name": "Geld anlegen und sparen",
+      "platz": "geheimtipp"
+     }
+    },
+    {
+     "produkt": "Souverän investieren für Einsteiger. Wie Sie mit ETFs ein Vermögen bilden",
+     "hersteller": "Gerd Kommer",
+     "wofuer": "die kürzere Einsteigerfassung (3. Auflage 2024)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "geld-anlegen",
+      "kategorie_name": "Geld anlegen und sparen",
+      "platz": "geheimtipp"
+     }
+    },
+    {
+     "produkt": "Das Finanztip-Buch. Wie Sie mit wenig Aufwand viel Geld sparen",
+     "hersteller": "Hermann-Josef Tenhagen",
+     "wofuer": "Sparen im ganzen Haushalt: Verträge, Versicherungen, Konto, Altersvorsorge",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "geld-anlegen",
+      "kategorie_name": "Geld anlegen und sparen",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (Finanztip, Weber) bis Fortgeschritten (Kommer, Graham)",
@@ -1112,7 +1146,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Geheimtipp Weber (Jahr, Verlag, Lieferbarkeit); deutsche Graham-Ausgabe; Preise"
+   "neu_pruefen": "Geheimtipp Weber (Jahr, Verlag, Lieferbarkeit); deutsche Graham-Ausgabe; Preise",
+   "streitpunkt": "Kommer ist das gründlichste Werk, setzt aber Interesse an Zahlen voraus; für die meisten reicht das Finanztip-Buch (Gral im Bereich Sachbuch-Bestseller) oder die kostenlosen Finanztip-Ratgeber."
   },
   {
    "id": "gewohnheiten-selbstmanagement",
@@ -1150,7 +1185,7 @@
     "hersteller": "David Allen",
     "jahr": "2001 (überarbeitet 2015)",
     "sprache_original": "Englisch",
-    "deutsche_ausgabe": "deutsch als ‚Wie ich die Dinge geregelt kriege‘ (aus Wissen; Verlag nicht geprüft)",
+    "deutsche_ausgabe": "deutsch als ‚Wie ich die Dinge geregelt kriege. Selbstmanagement für den Alltag‘ (Piper 2007)",
     "preis_ca_eur": 13,
     "preis_hinweis": "Schätzung, nicht geprüft",
     "warum": "Allens Grundidee: Der Kopf ist zum Denken da, nicht zum Merken. Alles, was einen beschäftigt, wird erfasst, geklärt, geordnet und regelmäßig überprüft, bis nur noch der nächste konkrete Schritt übrig bleibt. Das System gilt als das einflussreichste Modell der persönlichen Arbeitsorganisation und funktioniert mit Papier wie mit jeder App.",
@@ -1300,7 +1335,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Deutsche Titel und Verlage (Clear, Allen, Burkeman); Erreichbarkeit des Archive-Links"
+   "neu_pruefen": "Deutsche Titel und Verlage (Clear, Allen, Burkeman); Erreichbarkeit des Archive-Links",
+   "streitpunkt": "Gewohnheitsratgeber stützen sich teils auf Studien, teils auf Anekdoten; welcher der beste ist, ist Geschmackssache (aus Wissen)."
   },
   {
    "id": "erste-hilfe",
@@ -1520,7 +1556,14 @@
     {
      "produkt": "Where There Is No Doctor",
      "hersteller": "David Werner (Hesperian)",
-     "wofuer": "medizinische Selbsthilfe, wenn kein Arzt erreichbar ist (kostenloses PDF; siehe Erste Hilfe)"
+     "wofuer": "medizinische Selbsthilfe, wenn kein Arzt erreichbar ist (kostenloses PDF; siehe Erste Hilfe)",
+     "siehe": {
+      "datei": "buecher-praxis.json",
+      "bereich": "Praxis",
+      "kategorie": "erste-hilfe",
+      "kategorie_name": "Erste Hilfe",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Alle (BBK) bis Outdoor-Begeisterte (Wiseman, Kochanski)",
@@ -1818,43 +1861,15 @@
    "name": "Erziehung und kindliche Entwicklung",
    "warum_wichtig": "Wer weiß, was ein Kind in welchem Alter kann und braucht, erwartet weniger Falsches und streitet seltener.",
    "gral": {
-    "art": "Standardwerk zur kindlichen Entwicklung",
-    "produkt": "Babyjahre – Entwicklung und Erziehung in den ersten vier Jahren",
-    "hersteller": "Remo H. Largo",
-    "jahr": "1993 (überarbeitete Neuausgabe 2017)",
-    "sprache_original": "Deutsch",
-    "deutsche_ausgabe": "zuerst Carlsen 1993; Neuausgabe Piper, München 2017 (ISBN 978-3-492-30684-3).",
-    "preis_ca_eur": 15,
-    "preis_hinweis": "Schätzung Taschenbuch, nicht geprüft",
-    "warum": "Der Zürcher Kinderarzt Largo hat jahrzehntelang die Entwicklung tausender Kinder wissenschaftlich begleitet. In ‚Babyjahre‘ zeigt er, wie unterschiedlich Kinder sich entwickeln – beim Schlafen, Essen, Sprechen, Laufen und Sauberwerden – und dass ‚normal‘ eine große Bandbreite hat. Das nimmt Eltern Druck und hilft, das eigene Kind zu verstehen statt es mit anderen zu vergleichen.",
-    "einzigartig": {
-     "was_nur_er_kann": "Entwicklungsforschung aus Langzeitstudien, übersetzt in gelassene Ratschläge für den Alltag.",
-     "gegenueber": "Juul schreibt über Beziehung und Haltung, Largo über Entwicklung und Biologie – beide ergänzen sich.",
-     "beleg": "Wikipedia ‚Remo H. Largo‘: ‚Babyjahre‘ (1993) und ‚Kinderjahre‘ (1999) wurden Longseller, in viele Sprachen übersetzt, über eine Million Exemplare verkauft."
-    },
-    "links": [
-     {
-      "shop": "Amazon.de (Suche)",
-      "url": "https://www.amazon.de/s?k=Babyjahre+Remo+Largo&i=stripbooks"
-     },
-     {
-      "shop": "booklooker (Suche, auch gebraucht)",
-      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Babyjahre"
-     }
-    ],
-    "bild": {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Remo_H._Largo.jpg",
-     "seite": "https://commons.wikimedia.org/wiki/File:Remo_H._Largo.jpg",
-     "urheber": "Urban Explorer Hamburg (www.sommer-in-hamburg.de)",
-     "lizenz": "CC BY-SA 2.0"
-    }
-   },
-   "preis_leistung": {
+    "art": "Grundlagenbuch zur Haltung in der Familie",
     "produkt": "Dein kompetentes Kind",
     "hersteller": "Jesper Juul",
+    "jahr": "1996 (dänisch), deutsch 1997",
+    "sprache_original": "Dänisch (Dit kompetente barn)",
+    "deutsche_ausgabe": "Rowohlt 1997; Neuübersetzung 2009, als rororo-Taschenbuch lieferbar.",
     "preis_ca_eur": 12,
     "preis_hinweis": "Schätzung Taschenbuch (Rowohlt), nicht geprüft; gebraucht sehr günstig",
-    "warum": "Der dänische Familientherapeut Juul vertritt die Idee der ‚Gleichwürdigkeit‘: Kinder sind von Anfang an soziale, kompetente Wesen, deren Gefühle und Grenzen ernst genommen werden sollen – ohne dass Eltern ihre Führung abgeben. Das Buch hat die Erziehungsdebatte im deutschsprachigen Raum stark geprägt und ist als Taschenbuch günstig.",
+    "warum": "Der dänische Familientherapeut Juul vertritt die Idee der ‚Gleichwürdigkeit‘: Kinder sind von Anfang an soziale, kompetente Wesen, deren Gefühle und Grenzen ernst genommen werden sollen – ohne dass Eltern ihre Führung abgeben. Das Buch hat die Erziehungsdebatte im deutschsprachigen Raum stark geprägt. Wer vor allem wissen will, was ein Kind in welchem Alter kann, greift zu Largos ‚Babyjahre‘ (Bereich Sachbuch-Bestseller).",
     "einzigartig": {
      "was_nur_er_kann": "Ein Perspektivwechsel weg von Gehorsam und Belohnung hin zu Beziehung auf Augenhöhe.",
      "gegenueber": "Ratgeber mit Belohnungs- und Strafsystemen setzen auf Verhalten, Juul auf Beziehung.",
@@ -1876,6 +1891,19 @@
      "urheber": "Lucarelli",
      "lizenz": "CC BY-SA 3.0"
     }
+   },
+   "preis_leistung": {
+    "produkt": "Dein kompetentes Kind – gebraucht oder aus der Bibliothek",
+    "hersteller": "Jesper Juul (rororo)",
+    "preis_ca_eur": 4,
+    "preis_hinweis": "gebraucht oft wenige Euro (Schätzung); in öffentlichen Bibliotheken und in der Onleihe häufig vorhanden (nicht einzeln geprüft)",
+    "warum": "Die Grundgedanken sind in allen Ausgaben gleich; ein gebrauchtes Taschenbuch oder die Bibliothek reichen völlig.",
+    "links": [
+     {
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Dein%20kompetentes%20Kind"
+     }
+    ]
    },
    "geheimtipp": {
     "produkt": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
@@ -1904,6 +1932,18 @@
    },
    "alternativen": [
     {
+     "produkt": "Babyjahre. Entwicklung und Erziehung in den ersten vier Jahren",
+     "hersteller": "Remo H. Largo",
+     "wofuer": "was Kinder in welchem Alter können – ausführlich im Bereich Sachbuch-Bestseller, Kinder verstehen",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "kinder-erziehung",
+      "kategorie_name": "Kinder verstehen – die ersten Jahre",
+      "platz": "gral"
+     }
+    },
+    {
      "produkt": "Kinderjahre",
      "hersteller": "Remo H. Largo (Piper 1999, Neuausgabe 2019)",
      "wofuer": "die Fortsetzung für das Schulalter"
@@ -1911,7 +1951,14 @@
     {
      "produkt": "Kinder verstehen. Born to be wild",
      "hersteller": "Herbert Renz-Polster (Kösel 2009)",
-     "wofuer": "kindliches Verhalten aus Sicht der Evolution, vom Kinderarzt erklärt"
+     "wofuer": "kindliches Verhalten aus Sicht der Evolution, vom Kinderarzt erklärt",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "kinder-erziehung",
+      "kategorie_name": "Kinder verstehen – die ersten Jahre",
+      "platz": "geheimtipp"
+     }
     },
     {
      "produkt": "The Common Sense Book of Baby and Child Care",
@@ -1956,7 +2003,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Deutscher Titel Faber/Mazlish; Preise"
+   "neu_pruefen": "Deutscher Titel Faber/Mazlish; Preise",
+   "streitpunkt": "Kein Konsens, welches Buch das Grundbuch ist: Largo (Entwicklung, Gral im Bereich Sachbuch-Bestseller) und Juul (Beziehung) werden im deutschen Sprachraum am häufigsten genannt."
   },
   {
    "id": "musiktheorie",
@@ -2413,7 +2461,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Deutsche CVT-Ausgabe (Jahr, Preis); Geheimtipp Husler/Rodd-Marling belegen; deutscher Volltext ‚Meine Gesangskunst‘"
+   "neu_pruefen": "Deutsche CVT-Ausgabe (Jahr, Preis); Geheimtipp Husler/Rodd-Marling belegen; deutscher Volltext ‚Meine Gesangskunst‘",
+   "streitpunkt": "Gesangspädagogik ist methodisch uneins: Complete Vocal Technique ist verbreitet, klassische Gesangsschulen arbeiten aber anders (aus Wissen)."
   },
   {
    "id": "musikproduktion-mischen-mastering",

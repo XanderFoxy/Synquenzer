@@ -93,12 +93,26 @@
     {
      "produkt": "Eine kurze Geschichte der Menschheit",
      "hersteller": "Yuval Noah Harari",
-     "wofuer": "der Weltbestseller mit großen Thesen von der Steinzeit bis heute (siehe Bereich Geist und Gesellschaft)"
+     "wofuer": "der Weltbestseller mit großen Thesen von der Steinzeit bis heute (siehe Bereich Geist und Gesellschaft)",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "geschichte-welt",
+      "kategorie_name": "Weltgeschichte",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Eine Geschichte der Welt in 100 Objekten",
      "hersteller": "Neil MacGregor",
-     "wofuer": "Weltgeschichte an Dingen aus dem British Museum, gut zum Blättern"
+     "wofuer": "Weltgeschichte an Dingen aus dem British Museum, gut zum Blättern",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "geschichte-welt",
+      "kategorie_name": "Weltgeschichte",
+      "platz": "geheimtipp"
+     }
     },
     {
      "produkt": "Arm und Reich. Die Schicksale menschlicher Gesellschaften",
@@ -135,7 +149,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktueller DuMont-Preis; Verlag und Lieferbarkeit von Brotton"
+   "neu_pruefen": "Aktueller DuMont-Preis; Verlag und Lieferbarkeit von Brotton",
+   "streitpunkt": "Gombrich ist knapp und klar, aber von 1935 (später überarbeitet) und europäisch geprägt; Harari (Gral im Bereich Geist und Gesellschaft) ist moderner, aber umstrittener."
   },
   {
    "id": "allgemeinbildung",
@@ -213,7 +228,14 @@
     {
      "produkt": "Eine kurze Geschichte von fast allem",
      "hersteller": "Bill Bryson",
-     "wofuer": "Naturwissenschaft als Abenteuergeschichte (siehe Bereich Naturwissenschaft)"
+     "wofuer": "Naturwissenschaft als Abenteuergeschichte (siehe Bereich Naturwissenschaft)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "medizin-koerper",
+      "kategorie_name": "Medizin & Körper",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Bücher. Alles, was man lesen muss",
@@ -223,7 +245,14 @@
     {
      "produkt": "Eine kurze Weltgeschichte für junge Leser",
      "hersteller": "Ernst H. Gombrich",
-     "wofuer": "wenn zuerst die Geschichte sitzen soll"
+     "wofuer": "wenn zuerst die Geschichte sitzen soll",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "weltgeschichte-kurz",
+      "kategorie_name": "Weltgeschichte – kurz und verständlich",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger und alle, die Lücken schließen wollen",
@@ -245,7 +274,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktuelle Taschenbuchausgabe und Preis; Lieferbarkeit Fischer"
+   "neu_pruefen": "Aktuelle Taschenbuchausgabe und Preis; Lieferbarkeit Fischer",
+   "streitpunkt": "Schwanitz’ Kanon ist umstritten, vor allem seine Aussage, Naturwissenschaften gehörten nicht zur Bildung; Ernst Peter Fischer antwortete darauf 2001 mit ‚Die andere Bildung‘."
   },
   {
    "id": "philosophie-einstieg",
@@ -336,17 +366,38 @@
     {
      "produkt": "Sofies Welt",
      "hersteller": "Jostein Gaarder",
-     "wofuer": "Philosophiegeschichte als Roman (Gral im Bereich Geist und Gesellschaft)"
+     "wofuer": "Philosophiegeschichte als Roman (Gral im Bereich Geist und Gesellschaft)",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "philosophie-einstieg",
+      "kategorie_name": "Philosophie – der Einstieg",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Die philosophische Hintertreppe",
      "hersteller": "Wilhelm Weischedel",
-     "wofuer": "34 große Denker von ihrer menschlichen Seite, Klassiker seit 1966"
+     "wofuer": "34 große Denker von ihrer menschlichen Seite, Klassiker seit 1966",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "philosophie-einstieg",
+      "kategorie_name": "Philosophie – der Einstieg",
+      "platz": "geheimtipp"
+     }
     },
     {
      "produkt": "Was bedeutet das alles?",
      "hersteller": "Thomas Nagel",
-     "wofuer": "die kürzeste gute Einführung, als Reclam-Heft"
+     "wofuer": "die kürzeste gute Einführung, als Reclam-Heft",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "philosophie-einstieg",
+      "kategorie_name": "Philosophie – der Einstieg",
+      "platz": "preis_leistung"
+     }
     }
    ],
    "fuer_wen": "Einsteiger",
@@ -378,7 +429,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Sandel: Verlag/Preis der deutschen Ausgabe; direkter Gutenberg-DE-Link zu Schopenhauer"
+   "neu_pruefen": "Sandel: Verlag/Preis der deutschen Ausgabe; direkter Gutenberg-DE-Link zu Schopenhauer",
+   "streitpunkt": "Prechts Buch ist der Verkaufserfolg, wird von Fachleuten aber als zu flott kritisiert; der Bereich Geist und Gesellschaft nennt ‚Sofies Welt‘ als Einstieg."
   },
   {
    "id": "koerper-gesundheit",
@@ -467,7 +519,14 @@
     {
      "produkt": "Eine kurze Geschichte des menschlichen Körpers",
      "hersteller": "Bill Bryson",
-     "wofuer": "der ganze Körper als Entdeckungsreise (Gral im Bereich Naturwissenschaft)"
+     "wofuer": "der ganze Körper als Entdeckungsreise (Gral im Bereich Naturwissenschaft)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "medizin-koerper",
+      "kategorie_name": "Medizin & Körper",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Wir riechen besser als wir denken",
@@ -583,7 +642,14 @@
     {
      "produkt": "Schnelles Denken, langsames Denken",
      "hersteller": "Daniel Kahneman",
-     "wofuer": "wie unser Urteilen funktioniert (Gral Psychologie im Bereich Geist und Gesellschaft)"
+     "wofuer": "wie unser Urteilen funktioniert (Gral Psychologie im Bereich Geist und Gesellschaft)",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "psychologie",
+      "kategorie_name": "Psychologie",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Die Kunst des klaren Denkens",
@@ -593,7 +659,14 @@
     {
      "produkt": "Anleitung zum Unglücklichsein",
      "hersteller": "Paul Watzlawick",
-     "wofuer": "Psychologie mit Humor (siehe Kommunikation)"
+     "wofuer": "Psychologie mit Humor (siehe Kommunikation)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "kommunikation",
+      "kategorie_name": "Kommunikation – einander besser verstehen",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger",
@@ -620,7 +693,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktuelle Preise Kailash und Reinhardt"
+   "neu_pruefen": "Aktuelle Preise Kailash und Reinhardt",
+   "streitpunkt": "Stahls Buch ist ein Verkaufserfolg der Ratgeberpsychologie; das Modell vom ‚Schattenkind‘ ist eine starke Vereinfachung, kein Befund der Forschung."
   },
   {
    "id": "lebenssinn-krise",
@@ -709,12 +783,26 @@
     {
      "produkt": "Von der Kürze des Lebens",
      "hersteller": "Seneca",
-     "wofuer": "antike Lebenskunst in 30 Seiten, gemeinfrei und als Reclam-Heft"
+     "wofuer": "antike Lebenskunst in 30 Seiten, gemeinfrei und als Reclam-Heft",
+     "siehe": {
+      "datei": "buecher-praxis.json",
+      "bereich": "Praxis",
+      "kategorie": "gewohnheiten-selbstmanagement",
+      "kategorie_name": "Gewohnheiten und Selbstmanagement",
+      "platz": "preis_leistung"
+     }
     },
     {
      "produkt": "Grundformen der Angst",
      "hersteller": "Fritz Riemann",
-     "wofuer": "wenn es eher um Persönlichkeit und Beziehungen geht"
+     "wofuer": "wenn es eher um Persönlichkeit und Beziehungen geht",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "psychologie-alltag",
+      "kategorie_name": "Psychologie im Alltag – sich selbst verstehen",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger, alle Altersgruppen ab etwa 16",
@@ -868,9 +956,9 @@
     "hersteller": "Remo H. Largo",
     "jahr": 1993,
     "sprache_original": "Deutsch",
-    "deutsche_ausgabe": "Erstausgabe Carlsen, Hamburg 1993; vollständig überarbeitete Neuausgabe bei Piper, München 2017 (Untertitel geändert).",
-    "preis_ca_eur": 26,
-    "preis_hinweis": "ca.; Schätzung, Ladenpreis nicht geprüft; ältere Ausgaben gebraucht deutlich günstiger",
+    "deutsche_ausgabe": "Erstausgabe Carlsen, Hamburg 1993 (Untertitel ‚Die frühkindliche Entwicklung aus biologischer Sicht‘); überarbeitete Neuausgabe mit neuem Untertitel als Piper-Taschenbuch, München 2017 (ISBN 978-3-492-30684-3).",
+    "preis_ca_eur": 17,
+    "preis_hinweis": "ca.; Piper-Taschenbuch, Schätzung, Ladenpreis nicht geprüft; ältere Ausgaben gebraucht deutlich günstiger",
     "warum": "Der Zürcher Kinderarzt leitete jahrzehntelang die Zürcher Longitudinalstudien, in denen Hunderte Kinder von Geburt an begleitet wurden. Sein Kernsatz: Jedes Kind entwickelt sich in seinem eigenen Tempo, und die Spannbreite des Normalen ist riesig. Das Buch erklärt Schlafen, Trinken, Sprechen, Bewegung und Sauberwerden mit Daten statt Ideologie.",
     "einzigartig": {
      "was_nur_er_kann": "Zeigt mit Kurven aus echten Langzeitdaten, wie verschieden gesunde Kinder sind – das beruhigt mehr als jede Regel.",
@@ -939,7 +1027,14 @@
     {
      "produkt": "Dein kompetentes Kind",
      "hersteller": "Jesper Juul",
-     "wofuer": "Beziehung statt Erziehung, aus der Familientherapie"
+     "wofuer": "Beziehung statt Erziehung, aus der Familientherapie",
+     "siehe": {
+      "datei": "buecher-praxis.json",
+      "bereich": "Praxis",
+      "kategorie": "erziehung",
+      "kategorie_name": "Erziehung und kindliche Entwicklung",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Informationen der Bundeszentrale für gesundheitliche Aufklärung (kindergesundheit-info.de)",
@@ -971,7 +1066,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preis der Piper-Neuausgabe; Adresse des BZgA-Elternportals nach der Umbenennung"
+   "neu_pruefen": "Preis der Piper-Neuausgabe; Adresse des BZgA-Elternportals nach der Umbenennung",
+   "streitpunkt": "Largo (Entwicklung) oder Juul (Beziehung, Gral im Bereich Praxis)? Beide werden im deutschen Sprachraum am häufigsten empfohlen."
   },
   {
    "id": "natur-wald",
@@ -1086,7 +1182,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Verlag/Übersetzung Haskell; Taschenbuchverlag Wohlleben"
+   "neu_pruefen": "Verlag/Übersetzung Haskell; Taschenbuchverlag Wohlleben",
+   "streitpunkt": "Wohlleben ist der Verkaufserfolg; Forst- und Pflanzenwissenschaftler kritisieren Vermenschlichung und die Vermischung von Fakten und Vermutungen."
   },
   {
    "id": "universum",
@@ -1171,7 +1268,14 @@
     {
      "produkt": "Eine kurze Geschichte der Zeit",
      "hersteller": "Stephen Hawking",
-     "wofuer": "der Weltbestseller über Raum, Zeit und Urknall (Gral Physik im Bereich Naturwissenschaft)"
+     "wofuer": "der Weltbestseller über Raum, Zeit und Urknall (Gral Physik im Bereich Naturwissenschaft)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "physik",
+      "kategorie_name": "Physik",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Licht im Dunkeln. Schwarze Löcher, das Universum und wir",
@@ -1307,7 +1411,14 @@
     {
      "produkt": "Der Mann, der seine Frau mit einem Hut verwechselte",
      "hersteller": "Oliver Sacks",
-     "wofuer": "Fallgeschichten, die zeigen, was passiert, wenn das Gehirn anders arbeitet (Gral im Bereich Naturwissenschaft)"
+     "wofuer": "Fallgeschichten, die zeigen, was passiert, wenn das Gehirn anders arbeitet (Gral im Bereich Naturwissenschaft)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "gehirn-denken",
+      "kategorie_name": "Gehirn & Denken",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Was ist der Mensch? Störungen des Gehirns und was sie über die menschliche Natur verraten",
@@ -1355,7 +1466,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Erstverlag 2006 (Siedler?), Verlag Breithaupt, aktuelle Preise"
+   "neu_pruefen": "Erstverlag 2006 (Siedler?), Verlag Breithaupt, aktuelle Preise",
+   "streitpunkt": "Kandel (Gedächtnisforschung) oder Sacks (Fallgeschichten, Gral im Bereich Naturwissenschaft)? Beide werden als bestes Buch zum Gehirn genannt."
   },
   {
    "id": "sprache-humor",
@@ -1450,7 +1562,14 @@
     {
      "produkt": "Duden – Sprachliche Zweifelsfälle (Band 9)",
      "hersteller": "Dudenredaktion",
-     "wofuer": "wenn man wirklich wissen will, was gilt (siehe Bereich Geist und Gesellschaft)"
+     "wofuer": "wenn man wirklich wissen will, was gilt (siehe Bereich Geist und Gesellschaft)",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "rechtschreibung",
+      "kategorie_name": "Rechtschreibung und Grammatik",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger, alle, die gern über Sprache schmunzeln",
@@ -1482,7 +1601,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Verlag/Übersetzer Guy Deutscher; eine gemeinfreie deutsche Twain-Übersetzung suchen"
+   "neu_pruefen": "Verlag/Übersetzer Guy Deutscher; eine gemeinfreie deutsche Twain-Übersetzung suchen",
+   "streitpunkt": "Sick ist der Verkaufserfolg; Sprachwissenschaftler kritisieren Sachfehler und einen belehrenden Ton, der Sprachwandel übergeht."
   },
   {
    "id": "reise-pilgern",
@@ -1838,7 +1958,14 @@
     {
      "produkt": "Haben oder Sein",
      "hersteller": "Erich Fromm",
-     "wofuer": "Konsumkritik, Generationenbuch der 1970er (siehe Sinn finden)"
+     "wofuer": "Konsumkritik, Generationenbuch der 1970er (siehe Sinn finden)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "lebenssinn-krise",
+      "kategorie_name": "Sinn finden – auch in schweren Zeiten",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Fortgeschritten (Beck, Reckwitz), Einsteiger (Frie)",
@@ -1959,12 +2086,26 @@
     {
      "produkt": "Bauchentscheidungen",
      "hersteller": "Gerd Gigerenzer",
-     "wofuer": "wann Intuition klüger ist als langes Rechnen (Wissenschaftsbuch 2007)"
+     "wofuer": "wann Intuition klüger ist als langes Rechnen (Wissenschaftsbuch 2007)",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "psychologie",
+      "kategorie_name": "Psychologie",
+      "platz": "geheimtipp"
+     }
     },
     {
      "produkt": "Schnelles Denken, langsames Denken",
      "hersteller": "Daniel Kahneman",
-     "wofuer": "die Psychologie unserer Denkfehler"
+     "wofuer": "die Psychologie unserer Denkfehler",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "psychologie",
+      "kategorie_name": "Psychologie",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger, Oberstufe, alle",
@@ -2000,8 +2141,9 @@
      "art": "bildlizenz"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "Taschenbuchausgabe Nguyen-Kim und Preis"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Taschenbuchausgabe Nguyen-Kim und Preis",
+   "streitpunkt": "Ein ausgezeichneter Verkaufserfolg; ob es das beste Buch zum wissenschaftlichen Denken ist, ist offen – ebenso genannt werden Roslings ‚Factfulness‘ oder Gigerenzers Bücher."
   },
   {
    "id": "zahlen-mathe",
@@ -2085,7 +2227,14 @@
     {
      "produkt": "Fermats letzter Satz",
      "hersteller": "Simon Singh",
-     "wofuer": "ein 350 Jahre altes Rätsel als Krimi (Gral Mathematik im Bereich Naturwissenschaft)"
+     "wofuer": "ein 350 Jahre altes Rätsel als Krimi (Gral Mathematik im Bereich Naturwissenschaft)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "mathematik",
+      "kategorie_name": "Mathematik",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Kleines Mathematikum. Die 101 wichtigsten Fragen und Antworten zur Mathematik",
@@ -2134,28 +2283,28 @@
    "name": "Geld anlegen und sparen",
    "warum_wichtig": "Kaum ein Buch spart so viel Geld wie ein gutes Finanzbuch: niedrige Kosten und breite Streuung machen über Jahrzehnte Zehntausende Euro Unterschied.",
    "gral": {
-    "art": "Standardwerk für Privatanleger",
-    "produkt": "Souverän investieren mit Indexfonds und ETFs. Wie Privatanleger das Spiel gegen die Finanzbranche gewinnen",
-    "hersteller": "Gerd Kommer",
-    "jahr": "2002 (7. Auflage 2025)",
+    "art": "Alltags-Standardwerk",
+    "produkt": "Das Finanztip-Buch. Wie Sie mit wenig Aufwand viel Geld sparen",
+    "hersteller": "Hermann-Josef Tenhagen",
+    "jahr": 2017,
     "sprache_original": "Deutsch",
-    "deutsche_ausgabe": "Campus, Frankfurt am Main; laufend aktualisiert, zuletzt 7. Auflage 2025.",
-    "preis_ca_eur": 30,
-    "preis_hinweis": "ca.; Schätzung, Ladenpreis nicht geprüft",
-    "warum": "Kommer erklärt mit Forschungsergebnissen, warum die meisten aktiv gemanagten Fonds nach Kosten schlechter abschneiden als ein breiter, billiger Indexfonds – und wie man daraus Schritt für Schritt ein eigenes Depot baut. Das Buch ist nüchtern, gründlich und frei von Reich-werden-schnell-Versprechen. Es wurde über 150.000 Mal verkauft und 2016 mit dem Deutschen Finanzbuchpreis ausgezeichnet.",
+    "deutsche_ausgabe": "Original deutsch; Berlin 2017, ISBN 978-3-430-20231-2 (neuere Auflagen nicht geprüft).",
+    "preis_ca_eur": 15,
+    "preis_hinweis": "Schätzung, Ladenpreis nicht geprüft; gebraucht und in Bibliotheken günstiger",
+    "warum": "Der Chefredakteur von Finanztip, vorher lange Chefredakteur der Zeitschrift Finanztest, zeigt, wo Haushalte am meisten Geld verlieren: zu teure Versicherungen, Strom- und Handyverträge, Kontogebühren und schlechte Altersvorsorge. Jedes Kapitel endet mit konkreten Handgriffen. Für die meisten Menschen bringt das mehr als jedes Börsenbuch, weil es erst einmal Geld zum Anlegen freimacht – und den ersten ETF-Sparplan gleich mit erklärt.",
     "einzigartig": {
-     "was_nur_er_kann": "Die gründlichste deutschsprachige Begründung für passives Investieren – mit Zahlen, Quellen und einer konkreten Bauanleitung fürs Depot.",
-     "gegenueber": "Viele Finanzbestseller verkaufen Motivation oder Einzelaktien-Tipps; Kommer ist trockener, aber belastbar. Hinweis: Der Autor gründete 2017 eine eigene Vermögensverwaltung – das Buch selbst ist eine Anleitung zum Selbermachen.",
-     "beleg": "Wikipedia ‚Gerd Kommer‘: Campus seit 2002, über 150.000 Exemplare, sieben Auflagen (zuletzt 2025), Deutscher Finanzbuchpreis 2016; Gründung der Gerd Kommer Invest GmbH 2017."
+     "was_nur_er_kann": "Deckt den ganzen Haushalt ab, nicht nur die Geldanlage – ein Sparbuch im wörtlichen Sinn.",
+     "gegenueber": "Kommer (Bereich Praxis, Geld und Finanzen) ist gründlicher bei der Geldanlage; Tenhagen ist breiter und einfacher.",
+     "beleg": "Wikipedia ‚Hermann-Josef Tenhagen‘: Buch Berlin 2017 (ISBN 978-3-430-20231-2); Chefredakteur Finanztest ab 1999, Finanztip seit 2014."
     },
     "links": [
      {
       "shop": "Amazon.de (Suche)",
-      "url": "https://www.amazon.de/s?k=Souver%C3%A4n+investieren+mit+Indexfonds+und+ETFs+Kommer&i=stripbooks"
+      "url": "https://www.amazon.de/s?k=Das+Finanztip-Buch+Tenhagen&i=stripbooks"
      },
      {
       "shop": "booklooker (Suche, auch gebraucht)",
-      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Souver%C3%A4n%20investieren%20mit%20Indexfonds%20und%20ETFs"
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das%20Finanztip-Buch"
      }
     ]
    },
@@ -2179,31 +2328,43 @@
     ]
    },
    "geheimtipp": {
-    "produkt": "Das Finanztip-Buch. Wie Sie mit wenig Aufwand viel Geld sparen",
-    "hersteller": "Hermann-Josef Tenhagen",
-    "jahr": 2017,
-    "deutsche_ausgabe": "Berlin 2017 (Verlag nicht geprüft)",
-    "preis_ca_eur": 15,
-    "preis_hinweis": "Schätzung; neuere Auflagen nicht geprüft",
-    "warum": "Der Chef von Finanztip (früher Chefredakteur der Zeitschrift Finanztest, aus Wissen) zeigt, wo Haushalte am meisten Geld verlieren: zu teure Versicherungen, Strom- und Handyverträge, Kontogebühren, schlechte Altersvorsorge. Jedes Kapitel endet mit konkreten Handgriffen. Weniger bekannt als die großen Börsenbücher, aber im Alltag oft wirksamer.",
+    "produkt": "Souverän investieren für Einsteiger. Wie Sie mit ETFs ein Vermögen bilden",
+    "hersteller": "Gerd Kommer",
+    "jahr": "3. Auflage 2024",
+    "deutsche_ausgabe": "Original deutsch; Campus Verlag, Frankfurt am Main, 3. Auflage 2024 (ISBN 978-3-593-51868-8).",
+    "preis_ca_eur": 20,
+    "preis_hinweis": "Schätzung, Ladenpreis nicht geprüft",
+    "warum": "Kommers großes Standardwerk richtet sich seit der 7. Auflage ausdrücklich an Fortgeschrittene. Für den Anfang hat er diese Einsteigerfassung geschrieben: dieselbe Grundidee – breit streuen, Kosten sparen, lange durchhalten – in einfacherer Form. Weniger bekannt als das dicke Hauptwerk, aber für den ersten Sparplan meist genau richtig. (Inhalt aus dem Titel und aus Wissen; Buch nicht eingesehen.)",
     "einzigartig": {
-     "was_nur_er_kann": "Ein Sparbuch im wörtlichen Sinn: deckt den ganzen Haushalt ab, nicht nur die Geldanlage.",
-     "gegenueber": "Kommer ist Spezialist für Geldanlage; Tenhagen sorgt dafür, dass überhaupt Geld zum Anlegen übrig bleibt.",
-     "beleg": "Wikipedia ‚Hermann-Josef Tenhagen‘: Buch von 2017; Chefredakteur und Geschäftsführer von Finanztip seit 2014."
+     "was_nur_er_kann": "Der kürzeste Weg zu Kommers gut belegtem Ansatz, ohne die Tiefe des Hauptwerks.",
+     "gegenueber": "Das Hauptwerk (Bereich Praxis) ist ausführlicher; das Finanztip-Buch ist breiter, aber weniger tief bei der Anlage.",
+     "beleg": "Wikipedia ‚Gerd Kommer‘ (Werkliste): 3. Auflage, Campus 2024, ISBN 978-3-593-51868-8."
     },
-    "worauf_die_leute_schwoeren": "Sinngemäß: Nach einem Nachmittag mit dem Buch hat man mehrere Verträge gekündigt. (sinngemäß aus Wissen)",
+    "worauf_die_leute_schwoeren": "Nicht ausgewertet – für diese Ausgabe wurden keine Leserstimmen geprüft.",
     "links": [
      {
       "shop": "Amazon.de (Suche)",
-      "url": "https://www.amazon.de/s?k=Das+Finanztip-Buch+Tenhagen&i=stripbooks"
+      "url": "https://www.amazon.de/s?k=Souver%C3%A4n+investieren+f%C3%BCr+Einsteiger+Kommer&i=stripbooks"
      },
      {
       "shop": "booklooker (Suche, auch gebraucht)",
-      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das%20Finanztip-Buch"
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Souver%C3%A4n%20investieren%20f%C3%BCr%20Einsteiger"
      }
     ]
    },
    "alternativen": [
+    {
+     "produkt": "Souverän investieren mit Indexfonds und ETFs",
+     "hersteller": "Gerd Kommer",
+     "wofuer": "das gründliche Standardwerk (7. Auflage 2025) – ausführlich im Bereich Praxis, Geld und Finanzen",
+     "siehe": {
+      "datei": "buecher-praxis.json",
+      "bereich": "Praxis",
+      "kategorie": "geld-finanzen",
+      "kategorie_name": "Geld und Finanzen – Grundlagen und Altersvorsorge",
+      "platz": "gral"
+     }
+    },
     {
      "produkt": "Madame Moneypenny. Wie Frauen ihre Finanzen selbst in die Hand nehmen können",
      "hersteller": "Natascha Wegelin",
@@ -2217,7 +2378,14 @@
     {
      "produkt": "Das Einmaleins der Skepsis",
      "hersteller": "Gerd Gigerenzer",
-     "wofuer": "Renditeversprechen und Risiko-Zahlen durchschauen"
+     "wofuer": "Renditeversprechen und Risiko-Zahlen durchschauen",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "wissenschaft-denken",
+      "kategorie_name": "Wissenschaft im Alltag – Fakten von Meinungen trennen",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (Tenhagen, Online-Ratgeber) bis Fortgeschritten (Kommer)",
@@ -2245,7 +2413,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preis 7. Auflage Kommer; Verlag und aktuelle Auflage des Finanztip-Buchs; Verbraucherzentrale-Link"
+   "neu_pruefen": "Preis und Inhalt der Kommer-Einsteigerausgabe; aktuelle Auflage des Finanztip-Buchs; Verbraucherzentrale-Link",
+   "streitpunkt": "Für die Geldanlage im engeren Sinn ist Kommer (Bereich Praxis) gründlicher; Tenhagen steht hier, weil er für die meisten Haushalte die größere Ersparnis bringt."
   },
   {
    "id": "tiere-verhalten",
@@ -2365,7 +2534,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Verlag Bugnyar; Erstverlag Lorenz 1949"
+   "neu_pruefen": "Verlag Bugnyar; Erstverlag Lorenz 1949",
+   "streitpunkt": "Lorenz ist der Klassiker, aber wissenschaftlich teils überholt und wegen seiner NS-Vergangenheit umstritten; viele empfehlen heute eher Frans de Waal."
   }
  ]
 }

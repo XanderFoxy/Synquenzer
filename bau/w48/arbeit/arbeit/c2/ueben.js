@@ -264,6 +264,7 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
         const auch = !erg.richtig && OFFEN.has(e.u.typ) ? '<button class="textknopf auch-richtig" data-auch>Meine Antwort ist auch richtig</button>' : '';
         fuss.innerHTML = `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Auswertung'}</button>${auch}`;
         const wk = fuss.querySelector('[data-weiter]'); wk.focus({ preventScroll: true }); neuGezeigt();   // Doppeltipp auf Prüfen springt nicht gleich weiter
+        zeigeRueck(karte.querySelector('.u-rueck .rueck'), wk);
         const stelle = i; uhr?.halt(); uhr = autoWeiter(wk, view.querySelector('.sitzung'), weiterZeit(erg.richtig, e.u.erklaerung), () => { if (stelle === i) weiter(); });
       },
     });
@@ -339,5 +340,18 @@ addEventListener('pointerdown', () => { druckZeit = performance.now(); }, true);
 addEventListener('click', (e) => { if (!geschuetztSeit || e.detail === 0) return; const t = performance.now(); if (druckZeit < geschuetztSeit || t - geschuetztSeit < 400) { e.preventDefault(); e.stopPropagation(); } }, true);
 addEventListener('fs-weg', () => { geschuetztSeit = 0; });   // neue Seite: Wächter aus
 export function neuGezeigt() { geschuetztSeit = performance.now(); }
+// 0.7.1: Rückmeldung (richtig/falsch + Erklärung) ins Bild holen, bevor es von selbst weitergeht. Quer liegt sie sonst unter
+// dem Rand, und die Uhr schaltete weiter, ohne dass man sie gesehen hat. Hochkant/aufgeklappt ist sie schon sichtbar: dann nichts.
+export function zeigeRueck(rueck, knopf) {
+  if (!rueck) return;
+  const nav = document.getElementById('nav'), fuss = knopf?.parentElement;
+  const klebt = fuss && getComputedStyle(fuss).position === 'sticky';
+  let grenze = Math.min(innerHeight, nav ? nav.getBoundingClientRect().top : innerHeight);
+  if (klebt) grenze = Math.min(grenze, fuss.getBoundingClientRect().top);
+  const r = rueck.getBoundingClientRect(), ziel = Math.max(r.bottom, knopf && !klebt ? knopf.getBoundingClientRect().bottom : 0);
+  if (r.bottom <= grenze - 4 && ziel <= grenze) return;
+  const dy = Math.min(ziel - grenze + 8, r.top - 8);
+  if (dy > 0) scrollBy({ top: dy, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
 // Kandidaten aus einer Grammatik-Datei
 export const kandidatenAus = (d, bereich = 'grammatik') => (d.uebungen || []).map((u) => ({ u, uid: `${bereich}/${d.id}/${u.id}`, pool: `${bereich}/${d.id}`, bereich, thema: `${bereich}/${d.id}`, typ: mischTyp(u) }));

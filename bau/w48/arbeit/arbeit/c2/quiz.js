@@ -4,7 +4,7 @@ import { esc, speicher, mische } from './speicher.js';
 import { SYM } from './symbole.js';
 import { lade, liste } from './daten.js';
 import { waehle, vermerke } from './wiederholung.js';
-import { kandidatenAus, autoWeiter, weiterZeit, neuGezeigt } from './ueben.js';
+import { kandidatenAus, autoWeiter, weiterZeit, neuGezeigt, zeigeRueck } from './ueben.js';
 import { wunschLink } from './wunsch-link.js';
 import { buche, bonus, einheit } from './konto.js';
 import { kopf } from './app.js';
@@ -99,7 +99,7 @@ function spiel(view, fragen) {
       <button class="knopf haupt breit" data-weiter>${i < fragen.length - 1 ? 'Nächste Frage' : 'Ergebnis'}</button>`;
     const wk = view.querySelector('[data-weiter]'), stelle = i;
     const weiter = () => { if (stelle !== i || vorbei) return; uhr?.halt(); uhr = null; i++; if (i < fragen.length) frage(); else ende(); };
-    wk.addEventListener('click', weiter);
+    wk.addEventListener('click', weiter); zeigeRueck(view.querySelector('.quiz-rueck .rueck'), wk);
     uhr?.halt(); uhr = autoWeiter(wk, view.querySelector('.quiz'), weiterZeit(ok, f.u.erklaerung), weiter);
   }
   function ende() {

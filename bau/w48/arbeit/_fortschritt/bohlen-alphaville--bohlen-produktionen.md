@@ -25,3 +25,7 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 ## Stand 5
 - roh/interpreten-artikel.json (54 Interpretenartikel), roh/interpreten-bohlen-zeilen.txt (Belegsätze für Alben: Al Martino The Voice to Your Heart 1993, Roy Black Rosenzeit 1991, Wildecker Kuschelzeit 1995, Semino Rossi Symphonie des Lebens 2013, Prince Damien Glücksmomente 2016, Tyler 3 Alben, Negroni Crazy 2012 ...)
 - Nächster Schritt: werkzeug/merge.py (Lieder aus Liste + Charts + Mitautoren aus Titellisten) und werkzeug/alben.py (handverlesene Albenliste)
+## Stand 6
+- werkzeug/mitautoren.py -> teil-mitautoren.json (144 Titel, 101 mit Mitautoren; nur Autorenspalten, nie Produzent)
+- Alben-Belege: Engelbert "Ich denk an Dich – Ein Abend voller Zärtlichkeit" 1989; Fantasy "Freudensprünge" 2016; C. C. Catch 4 Alben bis 1988/89 (en-WP "twelve singles and four albums"); Al Martino 1993 (en+de)
+- Nächster Schritt: Liedartikel (verlinkte Titel) auf Autorenfelder prüfen, dann merge.py

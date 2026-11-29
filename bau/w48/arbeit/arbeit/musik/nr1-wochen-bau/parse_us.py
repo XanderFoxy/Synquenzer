@@ -1,0 +1,41 @@
+import json, re, datetime, sys
+sys.path.insert(0, '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/nr1-wochen-bau')
+from wikitab import tabelle
+B = '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/nr1-wochen-bau/'
+E = json.load(open(B + 'roh/en.json', encoding='utf-8'))
+MON = {m: i for i, m in enumerate(['January','February','March','April','May','June','July','August','September','October','November','December'], 1)}
+def clean(s):
+    s = re.sub(r'<ref[^>]*/>', '', s); s = re.sub(r'<ref.*?</ref>', '', s, flags=re.S); s = re.sub(r'\{\{efn.*?\}\}', '', s, flags=re.S)
+    s = re.sub(r'\{\{sort\|[^|}]*\|([^}]*)\}\}', r'\1', s); s = re.sub(r'\{\{[^{}]*\}\}', '', s)
+    s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s); s = s.replace("''", '').replace('&nbsp;', ' ')
+    return re.sub(r'\s+', ' ', s).strip()
+def song(cell):
+    c = re.sub(r'<ref[^>]*/>', '', cell); c = re.sub(r'<ref.*?</ref>', '', c, flags=re.S)
+    teile = re.split(r'<br\s*/?>', c, maxsplit=1)
+    titel = clean(teile[0]).strip('"“” ')
+    titel = re.sub(r'"\s*/\s*"', ' / ', titel)
+    artist = clean(re.sub(r'</?small>', '', teile[1])) if len(teile) > 1 else ''
+    return titel, artist
+erg = {}
+for y in range(1950, 1960):
+    seiten = []
+    if y <= 1958: seiten.append(('alt', f'List of Billboard number-one singles of {y}'))
+    if y >= 1958: seiten.append(('hot', f'List of Billboard Hot 100 number ones of {y}'))
+    for art, t in seiten:
+        if t not in E or not E[t]['wikitext']: print('FEHLT', t); continue
+        w = E[t]['wikitext']; url = E[t]['url']
+        for m in re.finditer(r'\{\|\s*class="wikitable[^\n]*\n(.*?)\n\|\}', w, re.S):
+            kopf, daten = tabelle(m.group(0))
+            if not kopf or not any('Issue date' in k or 'Chart date' in k for k in kopf): continue
+            print(t, kopf, len(daten))
+            for z in daten:
+                dat = clean(z[0]); md = re.match(r'([A-Z][a-z]+)\s+(\d+)', dat)
+                if not md: print('DATUM?', t, z[0][:80]); continue
+                dt = datetime.date(y, MON[md.group(1)], int(md.group(2))).isoformat()
+                eintrag = erg.setdefault(dt, {})
+                for k, v in zip(kopf, z):
+                    if k in ('Issue date', 'Chart date', 'Ref.', 'Reference', 'Ref', 'Refs.') or 'Ref' in k: continue
+                    eintrag.setdefault('_url_' + art, url)
+                    eintrag[k] = v
+json.dump(erg, open(B + 'us_roh.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(erg))

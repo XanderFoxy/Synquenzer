@@ -292,7 +292,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "bei Bedarf (Klassiker)"
+   "neu_pruefen": "bei Bedarf (Klassiker)",
+   "streitpunkt": "Für die Romantik werden ebenso Eichendorffs ‚Aus dem Leben eines Taugenichts‘ oder Novalis’ ‚Heinrich von Ofterdingen‘ genannt. Der ‚Sandmann‘ steht hier, weil er kurz ist und bis heute nachwirkt (Freuds Aufsatz ‚Das Unheimliche‘, Film)."
   },
   {
    "id": "maerchen",
@@ -571,7 +572,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "bei Bedarf (Klassiker)"
+   "neu_pruefen": "bei Bedarf (Klassiker)",
+   "streitpunkt": "‚Effi Briest‘ konkurriert mit Fontanes ‚Der Stechlin‘, Kellers ‚Der grüne Heinrich‘ und Storms ‚Der Schimmelreiter‘; einen klaren Konsens gibt es nicht."
   },
   {
    "id": "moderne-familienroman",
@@ -940,7 +942,14 @@
      "produkt": "Menschen im Hotel",
      "hersteller": "Vicki Baum",
      "jahr": 1929,
-     "wofuer": "Hotelroman und Welterfolg (siehe ‚Welterfolge‘)"
+     "wofuer": "Hotelroman und Welterfolg (siehe ‚Welterfolge‘)",
+     "siehe": {
+      "datei": "buecher-deutsch.json",
+      "bereich": "Deutschsprachige Literatur",
+      "kategorie": "welterfolge-bestseller",
+      "kategorie_name": "Welterfolge: die meistverkauften deutschsprachigen Romane",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Fortgeschritten (die Montage braucht etwas Geduld)",
@@ -1106,7 +1115,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "bei Bedarf"
+   "neu_pruefen": "bei Bedarf",
+   "streitpunkt": "Bei Hesse ist offen, ob ‚Der Steppenwolf‘, ‚Siddhartha‘ oder ‚Das Glasperlenspiel‘ das Hauptwerk ist."
   },
   {
    "id": "krieg-diktatur-exil",
@@ -1232,8 +1242,9 @@
      "art": "verlag"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "bei Bedarf"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "bei Bedarf",
+   "streitpunkt": "Remarques Roman ist das weltweit bekannteste Buch zum Ersten Weltkrieg; für Diktatur und Exil werden ebenso Anna Seghers’ ‚Das siebte Kreuz‘ oder ‚Transit‘ genannt. Für die ganze Kategorie gibt es keinen einzelnen Konsens-Titel."
   },
   {
    "id": "nachkriegsliteratur",
@@ -1643,8 +1654,9 @@
      "art": "bestsellerliste"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "2027-10 (Deutscher Buchpreis und neue internationale Preise)"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-10 (Deutscher Buchpreis und neue internationale Preise)",
+   "streitpunkt": "Für die Gegenwart gibt es naturgemäß noch keinen gefestigten Kanon. ‚Die Vermessung der Welt‘ ist einer der erfolgreichsten deutschen Romane der letzten Jahrzehnte (aus Wissen); Kritiker nennen ebenso W. G. Sebald, Jenny Erpenbeck oder Wolfgang Herrndorf."
   },
   {
    "id": "welterfolge-bestseller",
@@ -1723,7 +1735,14 @@
      "produkt": "Im Westen nichts Neues",
      "hersteller": "Erich Maria Remarque",
      "jahr": 1929,
-     "wofuer": "wohl der meistverkaufte deutschsprachige Roman (Schätzungen 20–40 Mio.) – siehe ‚Krieg, Diktatur & Exil‘"
+     "wofuer": "wohl der meistverkaufte deutschsprachige Roman (Schätzungen 20–40 Mio.) – siehe ‚Krieg, Diktatur & Exil‘",
+     "siehe": {
+      "datei": "buecher-deutsch.json",
+      "bereich": "Deutschsprachige Literatur",
+      "kategorie": "krieg-diktatur-exil",
+      "kategorie_name": "Krieg, Diktatur & Exil",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Der Vorleser",
@@ -1735,7 +1754,14 @@
      "produkt": "Die unendliche Geschichte",
      "hersteller": "Michael Ende",
      "jahr": 1979,
-     "wofuer": "Fantasy-Welterfolg – siehe ‚Jugendbuch & Fantasy‘"
+     "wofuer": "Fantasy-Welterfolg – siehe ‚Jugendbuch & Fantasy‘",
+     "siehe": {
+      "datei": "buecher-deutsch.json",
+      "bereich": "Deutschsprachige Literatur",
+      "kategorie": "jugendbuch-fantasy",
+      "kategorie_name": "Jugendbuch & Fantasy",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Heidi",
@@ -1786,7 +1812,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "bei Bedarf (Verkaufszahlen sind Schätzungen; Verlagsangaben fehlen)"
+   "neu_pruefen": "bei Bedarf (Verkaufszahlen sind Schätzungen; Verlagsangaben fehlen)",
+   "streitpunkt": "Nach Verkauf und Übersetzungen liegen Süskinds ‚Parfum‘, Endes ‚Unendliche Geschichte‘ und Remarques ‚Im Westen nichts Neues‘ eng beieinander; die Zahlen schwanken je nach Quelle."
   },
   {
    "id": "krimi",
@@ -1933,8 +1960,9 @@
      "art": "volltext"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "bei Bedarf (jährlich: Glauser-Preisträger als Gegenwarts-Tipps)"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "bei Bedarf (jährlich: Glauser-Preisträger als Gegenwarts-Tipps)",
+   "streitpunkt": "Als deutschsprachiger Krimi-Klassiker werden ebenso Glausers ‚Wachtmeister Studer‘ oder Dürrenmatts ‚Das Versprechen‘ genannt; kein klarer Konsens."
   },
   {
    "id": "humor-satire",
@@ -2068,8 +2096,9 @@
      "art": "volltext"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "bei Bedarf"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "bei Bedarf",
+   "streitpunkt": "Humor ist Geschmackssache: Neben Busch werden Tucholsky, Loriot, Heinz Erhardt oder die ‚Känguru-Chroniken‘ genannt. Busch steht hier als ältester und bekanntester Klassiker."
   },
   {
    "id": "kinderbuch-klassiker",
@@ -2201,7 +2230,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "bei Bedarf"
+   "neu_pruefen": "bei Bedarf",
+   "streitpunkt": "‚Emil und die Detektive‘ konkurriert mit Endes ‚Jim Knopf‘, Preußlers ‚Räuber Hotzenplotz‘ und Kästners ‚Das doppelte Lottchen‘."
   },
   {
    "id": "jugendbuch-fantasy",
@@ -2486,7 +2516,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "bei Bedarf"
+   "neu_pruefen": "bei Bedarf",
+   "streitpunkt": "Ob ‚Der ewige Brunnen‘ oder ‚Der große Conrady‘ die maßgebliche Anthologie ist, ist Ansichtssache; beide werden als Hausbuch empfohlen."
   }
  ]
 }

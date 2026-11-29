@@ -107,7 +107,14 @@
     {
      "produkt": "Wer bin ich – und wenn ja, wie viele?",
      "hersteller": "Richard David Precht",
-     "wofuer": "Philosophie nach Themen, verknüpft mit Hirnforschung – populärer Einstieg"
+     "wofuer": "Philosophie nach Themen, verknüpft mit Hirnforschung – populärer Einstieg",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "philosophie-einstieg",
+      "kategorie_name": "Philosophie für Einsteiger",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (Sofies Welt ab etwa 14 Jahren)",
@@ -148,7 +155,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktuelle Taschenbuchausgabe und Preis von Sofies Welt; Preis Weischedel"
+   "neu_pruefen": "Aktuelle Taschenbuchausgabe und Preis von Sofies Welt; Preis Weischedel",
+   "streitpunkt": "Kein Konsens, welches Einstiegsbuch das beste ist: Hier steht ‚Sofies Welt‘, im Bereich Sachbuch-Bestseller Prechts ‚Wer bin ich‘. Fachleute empfehlen oft eher Nagels ‚Was bedeutet das alles?‘ oder Weischedels ‚Philosophische Hintertreppe‘."
   },
   {
    "id": "philosophie-grundwerke",
@@ -284,7 +292,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preis der Montaigne-Ausgaben; Gutenberg-Links einmal anklicken"
+   "neu_pruefen": "Preis der Montaigne-Ausgaben; Gutenberg-Links einmal anklicken",
+   "streitpunkt": "Welches Werk das Grundwerk der Philosophie ist, ist offen: Ebenso genannt werden Aristoteles, Descartes’ ‚Meditationen‘ oder Kants ‚Kritik der reinen Vernunft‘. Platon steht am Anfang der Tradition."
   },
   {
    "id": "psychologie",
@@ -333,32 +342,43 @@
     ]
    },
    "geheimtipp": {
-    "produkt": "Der Mann, der seine Frau mit einem Hut verwechselte",
-    "hersteller": "Oliver Sacks",
-    "jahr": 1985,
-    "sprache_original": "Englisch (The Man Who Mistook His Wife for a Hat)",
-    "deutsche_ausgabe": "rororo (übersetzt von Dirk van Gunsteren), Neuausgabe 2023",
+    "produkt": "Bauchentscheidungen. Die Intelligenz des Unbewussten und die Macht der Intuition",
+    "hersteller": "Gerd Gigerenzer",
+    "jahr": 2007,
+    "deutsche_ausgabe": "C. Bertelsmann, München 2007 (ISBN 978-3-570-00937-6); Neuausgabe bei Pantheon 2021. Englisch im selben Jahr als ‚Gut Feelings‘.",
     "preis_ca_eur": 14,
-    "preis_hinweis": "ca. 12–15 € (aus Wissen); gebraucht wenige Euro",
-    "warum": "Der Neurologe Oliver Sacks erzählt Fallgeschichten von Menschen, deren Gehirn anders arbeitet: ein Musiklehrer, der Gesichter und Dinge nicht mehr erkennt, Zwillinge, die mit riesigen Zahlen spielen, ein Mann ohne Kurzzeitgedächtnis. Daraus werden berührende Erzählungen über Wahrnehmung und Identität. Medizinisch genau, menschlich warm – und jede Geschichte in einer halben Stunde gelesen.",
+    "preis_hinweis": "Schätzung Taschenbuch, nicht geprüft; gebraucht sehr günstig",
+    "warum": "Der Psychologe Gerd Gigerenzer, emeritierter Direktor am Max-Planck-Institut für Bildungsforschung, zeigt, wann das Bauchgefühl klüger ist als langes Abwägen: Gute Intuition beruht auf einfachen Faustregeln, die oft erstaunlich gut funktionieren – besonders, wenn Erfahrung dahintersteht. 2007 wurde es von ‚bild der wissenschaft‘ als Wissenschaftsbuch des Jahres und von der ‚Handelszeitung‘ mit dem Wirtschaftsbuchpreis ausgezeichnet.",
     "einzigartig": {
-     "was_nur_er_kann": "Zeigt an echten Menschen, wie zerbrechlich und erstaunlich das ist, was wir ‚Ich‘ nennen.",
-     "gegenueber": "Kahneman erforscht, wie gesunde Köpfe sich irren; Sacks, was geschieht, wenn Teile des Gehirns ausfallen.",
-     "beleg": "rororo-Ausgaben laut Deutscher Nationalbibliothek/Händlern; Inhalt aus_wissen."
+     "was_nur_er_kann": "Zeigt die Intuition als Stärke und nicht nur als Fehlerquelle.",
+     "gegenueber": "Kahneman betont, wie oft das schnelle Denken irrt; Gigerenzer hält dagegen – zusammen gelesen ergibt das ein ausgewogenes Bild.",
+     "beleg": "Wikipedia ‚Gerd Gigerenzer‘: Bertelsmann 2007, Pantheon 2021; Wissenschaftsbuch 2007 (bild der wissenschaft), Wirtschaftsbuchpreis 2007 (Handelszeitung)."
     },
-    "worauf_die_leute_schwoeren": "Sinngemäß: Liest sich wie ein Erzählband, und man sieht danach das eigene Gehirn mit anderen Augen. (sinngemäß aus Wissen)",
+    "worauf_die_leute_schwoeren": "Nicht ausgewertet – für dieses Buch wurden keine Leserstimmen geprüft.",
     "links": [
      {
       "shop": "Amazon.de (Suche)",
-      "url": "https://www.amazon.de/s?k=Oliver+Sacks+Der+Mann+der+seine+Frau+mit+einem+Hut+verwechselte"
+      "url": "https://www.amazon.de/s?k=Bauchentscheidungen+Gigerenzer&i=stripbooks"
      },
      {
-      "shop": "Booklooker (gebraucht, Suche)",
-      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Der+Mann%2C+der+seine+Frau+mit+einem+Hut+verwechselte"
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Bauchentscheidungen"
      }
     ]
    },
    "alternativen": [
+    {
+     "produkt": "Der Mann, der seine Frau mit einem Hut verwechselte",
+     "hersteller": "Oliver Sacks",
+     "wofuer": "Fallgeschichten aus der Neurologie – ausführlich im Bereich Naturwissenschaft, Gehirn & Denken",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "gehirn-denken",
+      "kategorie_name": "Gehirn & Denken",
+      "platz": "gral"
+     }
+    },
     {
      "produkt": "Psychologie",
      "hersteller": "Richard J. Gerrig (begründet von Philip G. Zimbardo)",
@@ -367,12 +387,26 @@
     {
      "produkt": "Miteinander reden",
      "hersteller": "Friedemann Schulz von Thun",
-     "wofuer": "deutscher Klassiker der Kommunikationspsychologie (Vier-Seiten-Modell einer Nachricht)"
+     "wofuer": "deutscher Klassiker der Kommunikationspsychologie (Vier-Seiten-Modell einer Nachricht)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "kommunikation",
+      "kategorie_name": "Kommunikation – einander besser verstehen",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "… trotzdem Ja zum Leben sagen",
      "hersteller": "Viktor E. Frankl",
-     "wofuer": "Überleben im KZ und die Frage nach dem Sinn – Grundlage der Logotherapie"
+     "wofuer": "Überleben im KZ und die Frage nach dem Sinn – Grundlage der Logotherapie",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "lebenssinn-krise",
+      "kategorie_name": "Sinn finden – auch in schweren Zeiten",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Die Psychologie des Überzeugens",
@@ -410,10 +444,16 @@
      "titel": "Schweitzer: Gerrig, Psychologie (Pearson)",
      "url": "https://www.schweitzer-online.de/en/buch/Gerrig/Psychologie/9783868942132/B100868/",
      "art": "haendler"
+    },
+    {
+     "titel": "Wikipedia (de): Gerd Gigerenzer",
+     "url": "https://de.wikipedia.org/wiki/Gerd_Gigerenzer",
+     "art": "lexikon"
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktuelle Preise Kahneman-Taschenbuch und Sacks-Neuausgabe"
+   "neu_pruefen": "Aktuelle Preise Kahneman-Taschenbuch und Sacks-Neuausgabe",
+   "streitpunkt": "Kahnemans Buch ist der große Klassiker, einzelne Kapitel (Priming) sind nach der Replikationskrise aber umstritten. Gigerenzer (Geheimtipp) vertritt eine Gegenposition zur Rolle der Intuition."
   },
   {
    "id": "wirtschaft-einstieg",
@@ -673,7 +713,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktuelle dtv-Preise; Commons-Lizenz des Smith-Porträts"
+   "neu_pruefen": "Aktuelle dtv-Preise; Commons-Lizenz des Smith-Porträts",
+   "streitpunkt": "Je nach ökonomischer Schule gelten Smith, Marx (‚Das Kapital‘) oder Keynes (‚Allgemeine Theorie‘) als wichtigstes Werk; Smith steht hier als Gründungstext, auf den sich beide beziehen."
   },
   {
    "id": "geschichte-welt",
@@ -705,20 +746,15 @@
     ]
    },
    "preis_leistung": {
-    "produkt": "Eine kurze Weltgeschichte für junge Leser",
-    "hersteller": "Ernst H. Gombrich",
-    "jahr": 1935,
-    "preis_ca_eur": 12,
-    "preis_hinweis": "Taschenbuch ca. 10–14 € (aus Wissen); gebraucht wenige Euro",
-    "warum": "Der junge Wiener Kunsthistoriker schrieb sie 1935 in wenigen Wochen für Kinder – und gerade deshalb ist sie so klar und lebendig. In rund 40 kurzen Kapiteln geht es von der Steinzeit bis ins 20. Jahrhundert; übersetzt wurde das Buch in etwa 25 Sprachen. Ideal als erster Überblick für Jugendliche und Erwachsene, auch wenn der Blick eher europäisch ist.",
+    "produkt": "Eine kurze Geschichte der Menschheit – Taschenbuch gebraucht oder aus der Bibliothek",
+    "hersteller": "Yuval Noah Harari (Pantheon-Taschenbuch)",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "gebraucht oft ca. 4–8 € (Schätzung); in fast jeder Bibliothek, auch als E-Book in der Onleihe (nicht einzeln geprüft)",
+    "warum": "Weil das Buch millionenfach verkauft wurde, gibt es sehr viele gebrauchte Exemplare. Der Inhalt ist in allen Taschenbuchausgaben gleich.",
     "links": [
      {
-      "shop": "Amazon.de (Suche)",
-      "url": "https://www.amazon.de/s?k=Gombrich+Eine+kurze+Weltgeschichte+f%C3%BCr+junge+Leser"
-     },
-     {
-      "shop": "Booklooker (gebraucht, Suche)",
-      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine+kurze+Weltgeschichte+f%C3%BCr+junge+Leser"
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Eine+kurze+Geschichte+der+Menschheit"
      }
     ]
    },
@@ -749,6 +785,18 @@
     ]
    },
    "alternativen": [
+    {
+     "produkt": "Eine kurze Weltgeschichte für junge Leser",
+     "hersteller": "Ernst H. Gombrich",
+     "wofuer": "der klare Erstüberblick von 1935 – ausführlich im Bereich Sachbuch-Bestseller, Weltgeschichte kurz",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "weltgeschichte-kurz",
+      "kategorie_name": "Weltgeschichte – kurz und verständlich",
+      "platz": "gral"
+     }
+    },
     {
      "produkt": "Licht aus dem Osten. Eine neue Geschichte der Welt",
      "hersteller": "Peter Frankopan",
@@ -818,7 +866,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Taschenbuchpreise Harari und Gombrich"
+   "neu_pruefen": "Taschenbuchpreis Harari",
+   "streitpunkt": "Harari ist der Publikumserfolg, unter Fachhistorikern aber umstritten (Vereinfachungen, spekulative Thesen). Fachlich höher angesehen sind Osterhammel oder Hobsbawm, die aber nur einzelne Jahrhunderte behandeln."
   },
   {
    "id": "geschichte-deutschland",
@@ -872,35 +921,42 @@
     ]
    },
    "geheimtipp": {
-    "produkt": "Anmerkungen zu Hitler",
-    "hersteller": "Sebastian Haffner",
-    "jahr": 1978,
-    "deutsche_ausgabe": "Original deutsch; Kindler 1978, Taschenbuch bei Fischer",
+    "produkt": "Kleine deutsche Geschichte. Mit Bildern aus dem Deutschen Historischen Museum",
+    "hersteller": "Hagen Schulze",
+    "jahr": 1996,
+    "deutsche_ausgabe": "Original deutsch; C.H. Beck, München 1996; 9., erweiterte Auflage als dtv-Taschenbuch 2008 (ISBN 978-3-423-34360-2).",
     "preis_ca_eur": 12,
-    "preis_hinweis": "Fischer-Taschenbuch ca. 10–14 € (aus Wissen); gebraucht sehr günstig",
-    "warum": "Auf rund 200 Seiten ordnet der Journalist Sebastian Haffner (eigentlich Raimund Pretzel), der 1938 nach England emigriert war, Hitlers Leben, Erfolge, Irrtümer, Fehler und Verbrechen in wenigen knappen Kapiteln. Ohne Fachjargon und mit klarem Urteil erklärt er, wie es zu Hitler kommen konnte und warum er scheiterte. Ein schmales Buch, das viele dicke Biografien aufwiegt.",
+    "preis_hinweis": "Schätzung, Lieferbarkeit neu nicht geprüft; gebraucht meist wenige Euro",
+    "warum": "Der Berliner Historiker Hagen Schulze (1943–2014) erzählt die deutsche Geschichte knapp und gut lesbar in einem Band und verbindet den Text mit Bildern aus dem Deutschen Historischen Museum. Das Buch war in den Neunzigern ein Bestseller, ist heute aber deutlich weniger bekannt als Winkler oder Clark – ideal zum Blättern und für einen schnellen Gesamtüberblick.",
     "einzigartig": {
-     "was_nur_er_kann": "Verdichtet das Thema auf ein Wochenende Lektüre, ohne zu vereinfachen.",
-     "gegenueber": "Große Biografien (Kershaw, Longerich) bieten mehr Material; Haffner liefert die klare Deutung.",
-     "beleg": "Ausgaben laut Deutscher Digitaler Bibliothek und Wikipedia (Kindler 1978, Fischer-Taschenbuch); Pseudonym laut Wikipedia; Kapitelaufbau aus_wissen."
+     "was_nur_er_kann": "Ein schneller Gesamtüberblick, bei dem Bilder und Gegenstände die Epochen anschaulich machen.",
+     "gegenueber": "Winkler ist ausführlicher und deutet die Geschichte als ‚langen Weg nach Westen‘; Schulze bleibt kürzer und bildreicher.",
+     "beleg": "Wikipedia ‚Hagen Schulze‘: Beck 1996, dtv 2008 (9. Auflage); Bestseller mit 125.000 gebundenen Exemplaren laut Nachruf von Jens Bisky (Süddeutsche Zeitung, 9.9.2014)."
     },
-    "worauf_die_leute_schwoeren": "Sinngemäß: Das Buch, nach dem man endlich versteht, wie das alles passieren konnte – in einem Rutsch gelesen. (sinngemäß aus Wissen)",
+    "worauf_die_leute_schwoeren": "Nicht ausgewertet – für dieses Buch wurden keine Leserstimmen geprüft.",
     "links": [
      {
       "shop": "Amazon.de (Suche)",
-      "url": "https://www.amazon.de/s?k=Haffner+Anmerkungen+zu+Hitler"
+      "url": "https://www.amazon.de/s?k=Kleine+deutsche+Geschichte+Hagen+Schulze&i=stripbooks"
      },
      {
-      "shop": "Booklooker (gebraucht, Suche)",
-      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Anmerkungen+zu+Hitler"
+      "shop": "booklooker (Suche, auch gebraucht)",
+      "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Kleine%20deutsche%20Geschichte"
      }
     ]
    },
    "alternativen": [
     {
-     "produkt": "Kleine deutsche Geschichte",
-     "hersteller": "Hagen Schulze",
-     "wofuer": "kompakter Überblick mit Karten und Zeittafel (C.H. Beck 1996, dtv-Taschenbuch)"
+     "produkt": "Anmerkungen zu Hitler",
+     "hersteller": "Sebastian Haffner",
+     "wofuer": "Hitler und das NS-Regime auf rund 200 Seiten gedeutet – ausführlich im Bereich Sachbuch-Bestseller, Zeitgeschichte",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "zeitgeschichte-ns",
+      "kategorie_name": "Hitler und die NS-Zeit – verstehen, wie es geschah",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Deutschland. Erinnerungen einer Nation",
@@ -958,6 +1014,11 @@
      "titel": "bpb-Shop: MacGregor, Deutschland (Schriftenreihe)",
      "url": "https://www.bpb.de/shop/buecher/schriftenreihe/273794/deutschland/",
      "art": "verlag"
+    },
+    {
+     "titel": "Wikipedia (de): Hagen Schulze",
+     "url": "https://de.wikipedia.org/wiki/Hagen_Schulze",
+     "art": "lexikon"
     }
    ],
    "sicherheit": "teilweise",
@@ -1351,7 +1412,14 @@
     {
      "produkt": "Die Gesellschaft der Singularitäten",
      "hersteller": "Andreas Reckwitz",
-     "wofuer": "aktuelle Gegenwartsdiagnose: warum heute alle besonders sein wollen (Suhrkamp 2017)"
+     "wofuer": "aktuelle Gegenwartsdiagnose: warum heute alle besonders sein wollen (Suhrkamp 2017)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "gesellschaft",
+      "kategorie_name": "Gesellschaft verstehen – wie wir zusammenleben",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (Goffman) bis Fortgeschritten (Weber)",
@@ -1394,7 +1462,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Reclam-Preis Weber; SSOAR-PDF einmal öffnen"
+   "neu_pruefen": "Reclam-Preis Weber; SSOAR-PDF einmal öffnen",
+   "streitpunkt": "Weber oder Durkheim? Beide gelten als Gründerväter der Soziologie. Webers These vom Zusammenhang zwischen Protestantismus und Kapitalismus ist bis heute umstritten."
   },
   {
    "id": "religionen-vergleichend",
@@ -1538,7 +1607,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Verlag der deutschen Huston-Smith-Ausgabe 2004; Preis Insel-Taschenbuch James"
+   "neu_pruefen": "Verlag der deutschen Huston-Smith-Ausgabe 2004; Preis Insel-Taschenbuch James",
+   "streitpunkt": "Huston Smith ist international der Klassiker, auf Deutsch aber nur antiquarisch; im deutschen Sprachraum ist Küngs ‚Spurensuche‘ (Preis-Leistung) verbreiteter."
   },
   {
    "id": "rechtschreibung",
@@ -1632,7 +1702,14 @@
     {
      "produkt": "Der Dativ ist dem Genitiv sein Tod",
      "hersteller": "Bastian Sick",
-     "wofuer": "unterhaltsame Sprachglossen – von Sprachwissenschaftlern wegen zu strenger Urteile teils kritisiert"
+     "wofuer": "unterhaltsame Sprachglossen – von Sprachwissenschaftlern wegen zu strenger Urteile teils kritisiert",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "sprache-humor",
+      "kategorie_name": "Deutsche Sprache – mit Humor",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Alle, die schreiben – Schule, Beruf, Studium",
@@ -1898,7 +1975,14 @@
     {
      "produkt": "Miteinander reden",
      "hersteller": "Friedemann Schulz von Thun",
-     "wofuer": "warum Gespräche schiefgehen – Kommunikationspsychologie für den Alltag"
+     "wofuer": "warum Gespräche schiefgehen – Kommunikationspsychologie für den Alltag",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "kommunikation",
+      "kategorie_name": "Kommunikation – einander besser verstehen",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (Schopenhauer, Weston) bis Fortgeschritten (Aristoteles)",
@@ -2156,7 +2240,14 @@
     {
      "produkt": "Eine kurze Weltgeschichte für junge Leser",
      "hersteller": "Ernst H. Gombrich",
-     "wofuer": "derselbe Autor für den großen geschichtlichen Rahmen (siehe Weltgeschichte)"
+     "wofuer": "derselbe Autor für den großen geschichtlichen Rahmen (siehe Weltgeschichte)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "weltgeschichte-kurz",
+      "kategorie_name": "Weltgeschichte – kurz und verständlich",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger",

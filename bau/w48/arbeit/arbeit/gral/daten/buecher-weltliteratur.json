@@ -148,7 +148,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise der Taschenbuchausgaben"
+   "neu_pruefen": "Preise der Taschenbuchausgaben",
+   "streitpunkt": "Odyssee oder Ilias? Beide stehen auf fast allen Kanonlisten; die Ilias gilt manchen als das größere, die Odyssee als das zugänglichere Werk."
   },
   {
    "id": "mittelalter",
@@ -294,7 +295,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise Flasch-Taschenbuch, Reclam-Köhler und Isländersagas"
+   "neu_pruefen": "Preise Flasch-Taschenbuch, Reclam-Köhler und Isländersagas",
+   "streitpunkt": "Dante ist der unbestrittene Gipfel der italienischen Literatur; für das Mittelalter weltweit kämen ebenso Chaucer, die Isländersagas oder persische Epen in Frage."
   },
   {
    "id": "drama",
@@ -578,7 +580,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preis der Werle-Ausgabe, Lieferbarkeit des Museums der modernen Poesie"
+   "neu_pruefen": "Preis der Werle-Ausgabe, Lieferbarkeit des Museums der modernen Poesie",
+   "streitpunkt": "Bei Lyrik gibt es keinen weltweiten Konsens: Ebenso genannt werden Shakespeares Sonette, Li Bai, Rumi, Whitman oder Rilke. Baudelaire steht hier als Wegbereiter der modernen Dichtung."
   },
   {
    "id": "roman-anfaenge",
@@ -871,8 +874,9 @@
      "art": "rezension"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "Preis Middlemarch-Taschenbuch"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preis Middlemarch-Taschenbuch",
+   "streitpunkt": "Als größter Roman des 19. Jahrhunderts werden ebenso ‚Krieg und Frieden‘, ‚Middlemarch‘, ‚Stolz und Vorurteil‘ oder ‚Die Brüder Karamasow‘ genannt; einen klaren Sieger gibt es nicht. Flaubert steht hier für den Beginn des modernen Erzählens."
   },
   {
    "id": "russischer-roman",
@@ -905,14 +909,14 @@
    },
    "preis_leistung": {
     "produkt": "Anna Karenina in der Übersetzung von Hans Moser – kostenlos online",
-    "hersteller": "Tolstoi / Übersetzung Hans Moser (Reclam 1920)",
+    "hersteller": "Tolstoi / Übersetzung Hans Moser (1853–1918; zuerst um 1900 bei Reclam)",
     "preis_ca_eur": 0,
     "preis_hinweis": "kostenlos bei Projekt Gutenberg-DE und Project Gutenberg (2 Bände)",
     "warum": "Eine ältere, vollständige Übersetzung, gemeinfrei und gut lesbar. Wer 20 € sparen will und kein Problem mit etwas älterem Deutsch hat, bekommt den ganzen Roman gratis.",
     "einzigartig": {
      "was_nur_er_kann": "1.200 Seiten Weltliteratur zum Nulltarif.",
      "gegenueber": "Tietze ist sprachlich frischer und näher am russischen Original.",
-     "beleg": "Projekt Gutenberg-DE (Reclam 1920, Übersetzer Hans Moser); Project Gutenberg eBooks 44956 und 44957."
+     "beleg": "Projekt Gutenberg-DE (Textgrundlage Reclam-Ausgabe von 1920, Übersetzer Hans Moser); Project Gutenberg eBooks 44956 und 44957; Wikipedia ‚Anna Karenina‘ (Übersetzungsliste: Moser 1900, Reclam)."
     },
     "kostenlos_url": "https://projekt-gutenberg.org/authors/lew-tolstoi/books/anna-karenina-erster-band",
     "links": [
@@ -981,7 +985,7 @@
    "fuer_wen": "Einsteiger mit Ausdauer",
    "lesezeit_ca_h": 35,
    "gemeinfrei": true,
-   "gemeinfrei_hinweis": "Original und Moser-Übersetzung gemeinfrei; Tietze geschützt.",
+   "gemeinfrei_hinweis": "Original und Moser-Übersetzung gemeinfrei (Moser starb 1918); Tietze geschützt.",
    "kostenlos_lesen_url": "https://projekt-gutenberg.org/authors/lew-tolstoi/books/anna-karenina-erster-band",
    "worauf_achten": [
     "Russische Namen: Ausgaben mit Personenverzeichnis wählen (Vor- und Vatersnamen wechseln ständig)."
@@ -1024,8 +1028,9 @@
      "art": "rezension"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "Preis Oblomow-Taschenbuch"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Preis Oblomow-Taschenbuch",
+   "streitpunkt": "‚Anna Karenina‘, ‚Krieg und Frieden‘, ‚Die Brüder Karamasow‘ und ‚Schuld und Sühne‘ werden alle als der russische Roman schlechthin genannt; welcher es ist, bleibt Ansichtssache."
   },
   {
    "id": "moderne",
@@ -1118,7 +1123,14 @@
     {
      "produkt": "Der Process",
      "hersteller": "Franz Kafka",
-     "wofuer": "das Modell des modernen Albtraums (siehe auch deutsche Literatur)"
+     "wofuer": "das Modell des modernen Albtraums (siehe auch deutsche Literatur)",
+     "siehe": {
+      "datei": "buecher-deutsch.json",
+      "bereich": "Deutschsprachige Literatur",
+      "kategorie": "moderne-kafka",
+      "kategorie_name": "Moderne: Kafka und das Rätselhafte",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Der große Gatsby",
@@ -1171,7 +1183,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Aktueller Preis der Suhrkamp-Taschenbuchausgabe; Gutenberg-Link"
+   "neu_pruefen": "Aktueller Preis der Suhrkamp-Taschenbuchausgabe; Gutenberg-Link",
+   "streitpunkt": "‚Ulysses‘, Prousts ‚Suche nach der verlorenen Zeit‘ und Kafka gelten gleichrangig als Gipfel der Moderne. Ulysses führte 1998 die Liste der Modern Library an, die nur englischsprachige Romane umfasst."
   },
   {
    "id": "lateinamerika",
@@ -1324,7 +1337,7 @@
     "hersteller": "Cao Xueqin (Schluss vermutlich von Gao E)",
     "jahr": "Mitte 18. Jh., gedruckt 1791",
     "sprache_original": "Chinesisch",
-    "deutsche_ausgabe": "Vollständig: Rainer Schwarz und Martin Woesler, „Der Traum der Roten Kammer oder Die Geschichte vom Stein“ (Europäischer Universitätsverlag Bochum 2006, 3 Bände). Gekürzt, aber berühmt: Franz Kuhn (Insel, u. a. insel taschenbuch 1772).",
+    "deutsche_ausgabe": "Vollständig: „Der Traum der Roten Kammer oder Die Geschichte vom Stein“, Europäischer Universitätsverlag Bochum, 3 Bände (1. Auflage 2007–2009): Kapitel 1–80 übersetzt von Rainer Schwarz (2007), Kapitel 81–120 von Martin Woesler (ergänzt 2009). Die Woesler-Teile wurden von Fachleuten, auch von Schwarz selbst, wegen vieler Fehler scharf kritisiert. Gekürzt (auf etwa ein Drittel), aber berühmt: Franz Kuhn (1932; Insel, u. a. insel taschenbuch 1772).",
     "preis_ca_eur": 15,
     "preis_hinweis": "ca., gekürzte Kuhn-Fassung (oft gebraucht); die vollständige dreibändige Ausgabe ist deutlich teurer (Preis nicht geprüft)",
     "warum": "Aufstieg und Niedergang einer reichen Adelsfamilie in Peking, erzählt aus der Welt der Frauengemächer und Gärten – mit Hunderten von Figuren, Gedichten, Festen und einer tragischen Liebe zwischen dem jungen Baoyu und seiner Cousine Daiyu. Der Roman gilt als Höhepunkt des klassischen chinesischen Romans; um ihn ist in China sogar eine eigene Forschungsrichtung entstanden.",
@@ -1459,7 +1472,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Lieferbarkeit und Preise der deutschen Ausgaben"
+   "neu_pruefen": "Lieferbarkeit und Preise der deutschen Ausgaben",
+   "streitpunkt": "Von den vier klassischen Romanen Chinas gilt meist der ‚Traum der roten Kammer‘ als der bedeutendste; als leichterer Einstieg wird oft die ‚Reise nach dem Westen‘ empfohlen (aus Wissen)."
   },
   {
    "id": "japan",
@@ -1747,7 +1761,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Lieferbarkeit Simson-Ausgabe; deutsche Shakuntala-Ausgaben"
+   "neu_pruefen": "Lieferbarkeit Simson-Ausgabe; deutsche Shakuntala-Ausgaben",
+   "streitpunkt": "Mahabharata oder Ramayana? Beide Epen sind in Indien gleich bedeutsam; das Ramayana ist deutlich kürzer. Die Bhagavad Gita ist ein Teil des Mahabharata."
   },
   {
    "id": "afrika",
@@ -1894,7 +1909,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preis Fischer-Taschenbuch; Lieferbarkeit Mariama Bâ"
+   "neu_pruefen": "Preis Fischer-Taschenbuch; Lieferbarkeit Mariama Bâ",
+   "streitpunkt": "Ein Buch kann für einen ganzen Kontinent nur ein Einstieg sein; ebenso genannt werden Ngũgĩ wa Thiong’o, Wole Soyinka oder Chimamanda Ngozi Adichie."
   },
   {
    "id": "arabische-welt",
@@ -2043,7 +2059,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise dtv und Lenos"
+   "neu_pruefen": "Preise dtv und Lenos",
+   "streitpunkt": "‚Tausendundeine Nacht‘ ist im Westen berühmter als in der arabischen Literaturtradition selbst, wo die Sammlung lange eher als Volksliteratur galt (aus Wissen); dort stehen klassische Dichtung oder heute Nagib Machfus höher."
   },
   {
    "id": "dystopie-science-fiction",
@@ -2197,7 +2214,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise der Neuausgaben; Link Project Gutenberg Australia"
+   "neu_pruefen": "Preise der Neuausgaben; Link Project Gutenberg Australia",
+   "streitpunkt": "‚1984‘ oder Huxleys ‚Schöne neue Welt‘? Beide werden gleichrangig genannt; Samjatins ‚Wir‘ (Geheimtipp) gilt als Vorläufer beider."
   },
   {
    "id": "fantasy",
@@ -2254,7 +2272,7 @@
     "produkt": "Erdsee – Die erste Trilogie (beginnend mit „Ein Magier von Erdsee“, 1968)",
     "hersteller": "Ursula K. Le Guin",
     "jahr": "1968–1972",
-    "deutsche_ausgabe": "Neuübersetzung von Karen Nölle (Fischer Tor, Taschenbuch 2020, 592 Seiten, ISBN 978-3-596-70405-7); ältere Ausgaben als „Der Magier der Erdsee“",
+    "deutsche_ausgabe": "Neuübersetzung von Karen Nölle (Fischer Tor, Taschenbuch 2020, 587 Seiten laut DNB, ISBN 978-3-596-70405-7); ältere Ausgaben als „Der Magier der Erdsee“",
     "preis_ca_eur": 16,
     "preis_hinweis": "ca., Taschenbuch (nicht neu geprüft)",
     "warum": "Der junge Zauberer Ged entfesselt aus Hochmut einen Schatten, der ihn über die Inseln einer Meereswelt jagt – bis er begreift, was dieser Schatten ist. Le Guin erzählt knapp, poetisch und erwachsen, mit einer Magie, die auf dem wahren Namen der Dinge beruht. Unter Autorinnen und Autoren hoch verehrt, in Deutschland aber weit weniger bekannt als Tolkien.",
@@ -2289,7 +2307,14 @@
     {
      "produkt": "Die unendliche Geschichte",
      "hersteller": "Michael Ende",
-     "wofuer": "der deutsche Fantasy-Klassiker über die Macht des Lesens"
+     "wofuer": "der deutsche Fantasy-Klassiker über die Macht des Lesens",
+     "siehe": {
+      "datei": "buecher-deutsch.json",
+      "bereich": "Deutschsprachige Literatur",
+      "kategorie": "jugendbuch-fantasy",
+      "kategorie_name": "Jugendbuch & Fantasy",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Die Farben der Magie (Scheibenwelt)",
@@ -2452,7 +2477,14 @@
     {
      "produkt": "Emil und die Detektive",
      "hersteller": "Erich Kästner",
-     "wofuer": "Großstadtabenteuer (siehe auch deutsche Literatur)"
+     "wofuer": "Großstadtabenteuer (siehe auch deutsche Literatur)",
+     "siehe": {
+      "datei": "buecher-deutsch.json",
+      "bereich": "Deutschsprachige Literatur",
+      "kategorie": "kinderbuch-klassiker",
+      "kategorie_name": "Kinderbuch-Klassiker",
+      "platz": "gral"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (ab ca. 8 Jahren zum Vorlesen, für Erwachsene ebenso)",
@@ -2495,7 +2527,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Sprachenzahl (Quellen widersprüchlich); Preise; Le-Monde-Platzierung"
+   "neu_pruefen": "Sprachenzahl (Quellen widersprüchlich); Preise; Le-Monde-Platzierung",
+   "streitpunkt": "Als größter Kinderbuchklassiker werden ebenso ‚Alice im Wunderland‘ oder die Bücher Astrid Lindgrens genannt; ‚Der kleine Prinz‘ wird oft eher von Erwachsenen gelesen."
   }
  ]
 }

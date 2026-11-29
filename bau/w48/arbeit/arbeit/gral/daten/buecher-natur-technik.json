@@ -190,7 +190,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Ladenpreise Hawking-Taschenbuch und Gerthsen 26. Auflage; Lieferbarkeit QED"
+   "neu_pruefen": "Ladenpreise Hawking-Taschenbuch und Gerthsen 26. Auflage; Lieferbarkeit QED",
+   "streitpunkt": "Hawkings Buch gehört zu den meistverkauften Wissenschaftsbüchern (laut Wikipedia über neun Millionen Exemplare bis 2002), gilt aber zugleich als Beispiel für ein oft gekauftes und selten zu Ende gelesenes Buch (aus Wissen). Viele Physiker empfehlen eher Feynman."
   },
   {
    "id": "kosmos-astronomie",
@@ -297,7 +298,14 @@
     {
      "produkt": "Eine kurze Geschichte der Zeit",
      "hersteller": "Stephen Hawking",
-     "wofuer": "Schwarze Löcher und Urknall aus Sicht der Physik (siehe Physik)"
+     "wofuer": "Schwarze Löcher und Urknall aus Sicht der Physik (siehe Physik)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "physik",
+      "kategorie_name": "Physik",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Unser Kosmos: Andere Welten",
@@ -360,7 +368,7 @@
     "hersteller": "Primo Levi",
     "jahr": 1975,
     "sprache_original": "Italienisch (Il sistema periodico)",
-    "deutsche_ausgabe": "Übersetzt von Edith Plackmeyer (Hanser 1987); als dtv-Taschenbuch seit 1991 (272 Seiten).",
+    "deutsche_ausgabe": "Übersetzt von Edith Plackmeyer (zuerst Aufbau-Verlag, Berlin/Weimar 1979; Hanser 1987); als dtv-Taschenbuch seit 1991 (272 Seiten).",
     "preis_ca_eur": 13,
     "preis_hinweis": "ca., dtv-Taschenbuch; Preis nicht einzeln geprüft; gebraucht ab ca. 4 €",
     "warum": "Der Chemiker und Auschwitz-Überlebende Primo Levi erzählt sein Leben in 21 Kapiteln, jedes nach einem chemischen Element benannt. Daraus entsteht ein Buch über die Arbeit im Labor, über Freundschaft, Verfolgung und Überleben – und darüber, wie ein Chemiker die Welt sieht. Die Royal Institution kürte es 2006 zum ‚besten Wissenschaftsbuch aller Zeiten‘.",
@@ -508,7 +516,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise dtv-Taschenbuch und Mortimer 13. Auflage; deutscher Titel von Sam Kean"
+   "neu_pruefen": "Preise dtv-Taschenbuch und Mortimer 13. Auflage; deutscher Titel von Sam Kean",
+   "streitpunkt": "Levis Buch ist Literatur über das Leben eines Chemikers, kein Chemie-Lehrbuch; wer Chemie verstehen will, braucht zusätzlich ein erklärendes Sachbuch."
   },
   {
    "id": "biologie-evolution",
@@ -797,7 +806,14 @@
     {
      "produkt": "Darm mit Charme",
      "hersteller": "Giulia Enders",
-     "wofuer": "Verdauung locker erklärt, internationaler Bestseller aus Deutschland (aus Wissen)"
+     "wofuer": "Verdauung locker erklärt, internationaler Bestseller aus Deutschland (aus Wissen)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "koerper-gesundheit",
+      "kategorie_name": "Körper und Gesundheit",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Sobotta Atlas der Anatomie",
@@ -1288,7 +1304,14 @@
     {
      "produkt": "Längengrad",
      "hersteller": "Dava Sobel",
-     "wofuer": "die Geschichte einer Erfindung, die die Seefahrt veränderte (siehe Wissenschaftsgeschichte)"
+     "wofuer": "die Geschichte einer Erfindung, die die Seefahrt veränderte (siehe Wissenschaftsgeschichte)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "wissenschaftsgeschichte",
+      "kategorie_name": "Wissenschaftsgeschichte",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger und Familien (Macaulay) bis Ingenieure (Dubbel)",
@@ -1341,7 +1364,7 @@
     "hersteller": "Rachel Carson",
     "jahr": 1962,
     "sprache_original": "Englisch (Silent Spring)",
-    "deutsche_ausgabe": "Übersetzt von Margaret Auer; Biederstein 1963, dtv 1968; heute bei C.H. Beck (Paperback, mit Vorwort von Joachim Radkau bzw. in neuerer Ausgabe von Jill Lepore).",
+    "deutsche_ausgabe": "Übersetzt von Margaret Auer; deutsch zuerst 1963, bei Biederstein 1964, dtv-Taschenbuch 1968, ab 1976 bei C.H. Beck mit Vorwort von Theo Löbsack; Beck-Paperback in 6. Auflage 2022 mit Vorwort von Jill Lepore.",
     "preis_ca_eur": 16,
     "preis_hinweis": "Schätzung, Beck-Paperback; Preis nicht geprüft; gebraucht ab ca. 5 €",
     "warum": "Die Meeresbiologin Rachel Carson zeigte 1962, wie Pestizide wie DDT sich in der Nahrungskette anreichern und Vögel, Fische und am Ende Menschen gefährden. Das Buch löste einen Sturm aus, verkaufte sich bis zu Carsons Tod 1964 rund eine Million Mal und gilt als Initialzündung der modernen Umweltbewegung. Es ist bis heute ein Musterbeispiel dafür, wie ein Sachbuch Politik verändern kann.",
@@ -1513,7 +1536,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise Beck-Ausgaben; deutsche MacKay-Übersetzung (Titel, Link); Links ipcc.ch/de-ipcc.de einmal anklicken"
+   "neu_pruefen": "Preise Beck-Ausgaben; deutsche MacKay-Übersetzung (Titel, Link); Links ipcc.ch/de-ipcc.de einmal anklicken",
+   "streitpunkt": "Carson ist historisch das wirkungsvollste Umweltbuch, inhaltlich aber nicht zum heutigen Klimawandel – dafür sind die IPCC-Berichte und Rahmstorf/Schellnhuber da."
   },
   {
    "id": "wissenschaftsgeschichte",
@@ -1673,8 +1697,9 @@
      "art": "rezension"
     }
    ],
-   "sicherheit": "belegt",
-   "neu_pruefen": "Taschenbuchpreise Goldmann, Suhrkamp, Piper"
+   "sicherheit": "teilweise",
+   "neu_pruefen": "Taschenbuchpreise Goldmann, Suhrkamp, Piper",
+   "streitpunkt": "Bryson ist der Publikumsliebling und erzählt anekdotisch; Wissenschaftshistoriker verweisen eher auf Fachwerke wie Kuhn (Standardwerk). ‚Gral‘ ist hier das beste populäre Buch, nicht das Urteil der Fachleute."
   },
   {
    "id": "gehirn-denken",
@@ -1774,17 +1799,38 @@
     {
      "produkt": "Schnelles Denken, langsames Denken",
      "hersteller": "Daniel Kahneman",
-     "wofuer": "Denkfehler und Entscheidungen, vom Wirtschaftsnobelpreisträger 2002; einige zitierte Studien ließen sich später nicht bestätigen (aus Wissen)"
+     "wofuer": "Denkfehler und Entscheidungen, vom Wirtschaftsnobelpreisträger 2002; einige zitierte Studien ließen sich später nicht bestätigen (aus Wissen)",
+     "siehe": {
+      "datei": "buecher-geist-gesellschaft.json",
+      "bereich": "Geist und Gesellschaft",
+      "kategorie": "psychologie",
+      "kategorie_name": "Psychologie",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Auf der Suche nach dem Gedächtnis",
      "hersteller": "Eric Kandel",
-     "wofuer": "Autobiografie und Gedächtnisforschung eines Medizin-Nobelpreisträgers (aus Wissen)"
+     "wofuer": "Autobiografie und Gedächtnisforschung eines Medizin-Nobelpreisträgers (aus Wissen)",
+     "siehe": {
+      "datei": "buecher-sachbuch-bestseller.json",
+      "bereich": "Sachbuch-Bestseller",
+      "kategorie": "gehirn-gedaechtnis",
+      "kategorie_name": "Gehirn und Gedächtnis",
+      "platz": "gral"
+     }
     },
     {
      "produkt": "Onkel Wolfram",
      "hersteller": "Oliver Sacks",
-     "wofuer": "Sacks' Kindheitserinnerungen (siehe Chemie)"
+     "wofuer": "Sacks' Kindheitserinnerungen (siehe Chemie)",
+     "siehe": {
+      "datei": "buecher-natur-technik.json",
+      "bereich": "Naturwissenschaft und Technik",
+      "kategorie": "chemie",
+      "kategorie_name": "Chemie",
+      "platz": "geheimtipp"
+     }
     }
    ],
    "fuer_wen": "Einsteiger (Sacks, Ramachandran) bis Fortgeschritten (Bear u. a.)",
@@ -1835,7 +1881,8 @@
     }
    ],
    "sicherheit": "teilweise",
-   "neu_pruefen": "Preise rororo und Springer-Lehrbuch; Spiegelkasten-Angabe (aus Wissen)"
+   "neu_pruefen": "Preise rororo und Springer-Lehrbuch; Spiegelkasten-Angabe (aus Wissen)",
+   "streitpunkt": "Sacks (Fallgeschichten) oder Kandel (Gedächtnisforschung, Gral im Bereich Sachbuch-Bestseller)? Beide werden als bestes Buch zum Gehirn genannt."
   }
  ]
 }
