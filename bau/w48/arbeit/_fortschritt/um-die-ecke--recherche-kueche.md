@@ -7,6 +7,7 @@ Ziel: arbeit/umdieecke/daten/kueche.json (~38 Kniffe), Bausteine in arbeit/umdie
 - Plan der 38 Kniffe -> bau-kueche.json/plan.md
 ## Hinweis
 - commons.wikimedia.org per curl NICHT erreichbar; en/de.wikipedia.org API geht (User-Agent, 2–4 s Pause).
+## Teil 1 fertig: bau-kueche.json/teil1.json (k01–k10, kaffee/getraenke/eis), JSON ok
 ## Nächster Schritt
-- Rest-Quellen: BfR Kräutertee kochend, Mikrowelle Vitamine, Staling, Fettbrand, Aquafaba, Linse, Blei UBA, Eiskugelpreis
-- dann teil1.json … teil4.json schreiben, dann zusammenbauen.py -> daten/kueche.json
+- Rest-Quellen erledigt (BfR Tee, Mikrowelle, Staling, Fettbrand, Aquafaba, Linse, Eiskugel) -> quellen-notizen.md
+- teil2.json (bruehe,saucen,brot_pizza,suesses) schreiben, dann teil3, teil4, dann zusammenbauen.py -> daten/kueche.json
