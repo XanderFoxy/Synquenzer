@@ -59,10 +59,18 @@ def de_band(w):
     return {k: klar(f.get(k, '')) for k in f} if f else {}
 
 def en_artist(w):
-    v = finde_vorlage(w, ['Infobox musical artist', 'Infobox Musical artist', 'Infobox band', 'Infobox musician', 'Infobox person', 'Infobox Musical Artist'])
-    f = felder(v) if v else {}
-    out = {k: klar(f.get(k, '')) for k in f} if f else {}
-    if out: out['_vorlage'] = re.match(r'\{\{\s*([^|\n]+)', v).group(1).strip()
+    from auswerten_hilfe import alle_vorlagen as av
+    out = {}
+    namen = ['Infobox person', 'Infobox musical artist', 'Infobox Musical artist', 'Infobox band', 'Infobox musician', 'Infobox Musical Artist', 'Infobox comedian', 'Infobox actor']
+    vs = av(w[:60000], [re.escape(x) for x in namen])
+    for v in vs:
+        f = felder(v)
+        for k, val in f.items():
+            k2 = k.replace(' ', '_')
+            if k2 == 'yearsactive': k2 = 'years_active'
+            c = klar(val)
+            if c and not out.get(k2): out[k2] = c
+        if '_vorlage' not in out: out['_vorlage'] = re.match(r'\{\{\s*([^|\n]+)', v).group(1).strip()
     return out
 
 def kurzbeschr(w):

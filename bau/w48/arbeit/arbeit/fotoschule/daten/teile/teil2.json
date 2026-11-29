@@ -1,0 +1,287 @@
+[
+  {
+    "id": "drittelregel",
+    "kapitel": "bildaufbau",
+    "titel": "Drittelregel",
+    "ziel": "Das Hauptmotiv so platzieren, dass das Bild Spannung bekommt und nicht langweilig mittig wirkt.",
+    "erklaerung": "Teile das Bild gedanklich mit zwei waagerechten und zwei senkrechten Linien in neun Felder. Wichtige Dinge auf diese Linien oder ihre Schnittpunkte zu legen, wirkt oft lebendiger als die exakte Mitte. Der Horizont liegt dann auf dem oberen oder unteren Drittel – je nachdem, ob Himmel oder Boden spannender ist. Die Regel ist ein Startpunkt, den Profis bewusst auch brechen.",
+    "so_gehts": [
+      "Raster einschalten.",
+      "Das wichtigste Element (Auge, Person, Baum, Boot) auf einen der vier Schnittpunkte legen.",
+      "Den Horizont auf die obere oder untere Linie legen, nicht in die Mitte.",
+      "Dem Motiv in Blick- oder Bewegungsrichtung mehr Platz lassen.",
+      "Zum Vergleich dasselbe Motiv einmal mittig fotografieren und beide Bilder nebeneinander ansehen."
+    ],
+    "profi_trick": "Bei Porträts das vordere Auge auf das obere Drittel legen – egal, ob das Bild hoch oder quer ist. Das wirkt fast immer natürlich.",
+    "typischer_fehler": "Ein Motiv an den Rand schieben, ohne dass auf der anderen Seite etwas passiert. Dann wirkt das Bild leer statt spannend.",
+    "uebung": "Fotografiere zehn Motive deines Alltags (Tasse, Fahrrad, Baum, Person) je einmal mittig und einmal nach der Drittelregel. Markiere die Version, die dir besser gefällt, und überlege, warum.",
+    "interaktiv": {
+      "typ": "raster-spiel",
+      "beschreibung": "Ein gezeichnetes Motiv (zum Beispiel ein Leuchtturm am Meer) lässt sich per Ziehen über ein 3×3-Raster schieben. Rastet es auf einem Schnittpunkt ein, leuchtet der Punkt auf, und eine kurze Erklärung erscheint. Zusatzrunde: Horizont auf die richtige Linie ziehen."
+    },
+    "geraete_hinweise": {
+      "ios": "Raster unter Einstellungen > Kamera > Raster. Beim Zuschneiden in der Fotos-App erscheint ebenfalls ein Drittel-Raster, mit dem man nachträglich korrigieren kann.",
+      "android": "Rasterlinien in den Kamera-Einstellungen einschalten. Auch die Zuschneiden-Funktion der Galerie- oder Foto-App zeigt meist ein Drittel-Raster."
+    },
+    "quellen": [
+      { "titel": "Drittel-Regel (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Drittel-Regel" },
+      { "titel": "Rule of thirds (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Rule_of_thirds" }
+    ]
+  },
+  {
+    "id": "goldener-schnitt",
+    "kapitel": "bildaufbau",
+    "titel": "Goldener Schnitt",
+    "ziel": "Eine feinere Variante der Drittelregel kennen und gezielt einsetzen.",
+    "erklaerung": "Beim goldenen Schnitt wird eine Strecke so geteilt, dass sich der kleine Teil zum großen verhält wie der große zum Ganzen – etwa 38 zu 62. Die Linien liegen damit etwas näher an der Mitte als bei der Drittelregel. Viele empfinden das als harmonisch; dass es messbar schöner ist, ist allerdings umstritten. Im Alltag reicht die Drittelregel als Näherung. Der goldene Schnitt hilft, wenn ein Motiv mit Drittelregel schon zu weit am Rand wirkt.",
+    "so_gehts": [
+      "Mit Drittel-Raster fotografieren und das Motiv leicht zur Mitte hin von der Linie versetzen.",
+      "Oder später beim Zuschneiden eine Hilfslinie mit goldenem Schnitt nutzen, falls die Bearbeitungs-App sie anbietet.",
+      "Bei der goldenen Spirale das Hauptmotiv in die enge Windung legen und Linien im Bild dem Bogen folgen lassen."
+    ],
+    "profi_trick": "Nicht beim Fotografieren rechnen. Lieber großzügig fotografieren und beim Zuschneiden zwischen Drittel- und Goldener-Schnitt-Linien vergleichen – die Bildwirkung entscheidet.",
+    "typischer_fehler": "In jedes Bild eine Spirale hineininterpretieren. Wenn man sie suchen muss, trägt sie das Bild nicht.",
+    "uebung": "Nimm drei deiner Fotos und schneide jedes zweimal zu: einmal nach Drittelregel, einmal nach goldenem Schnitt. Frage jemanden, welche Version ruhiger wirkt.",
+    "interaktiv": {
+      "typ": "overlay-vergleich",
+      "beschreibung": "Ein gezeichnetes Bild mit umschaltbaren Hilfslinien: Mitte, Drittel, goldener Schnitt, goldene Spirale. Die Linien blenden weich über (Opacity). Der Nutzer verschiebt das Motiv und bekommt angezeigt, auf welchem System es gerade liegt."
+    },
+    "geraete_hinweise": {
+      "ios": "Die Kamera zeigt nur das Drittel-Raster. Für Linien im goldenen Schnitt braucht es eine Bearbeitungs-App mit entsprechender Zuschneide-Hilfe.",
+      "android": "Die meisten Kamera-Apps zeigen nur Drittel. Einige Hersteller und viele Bearbeitungs-Apps bieten beim Zuschneiden weitere Hilfslinien, darunter goldener Schnitt oder Spirale."
+    },
+    "quellen": [
+      { "titel": "Goldener Schnitt (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Goldener_Schnitt" },
+      { "titel": "Komposition (bildende Kunst) (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Bildkomposition" }
+    ]
+  },
+  {
+    "id": "horizont-gerade",
+    "kapitel": "bildaufbau",
+    "titel": "Horizont gerade, Linien senkrecht",
+    "ziel": "Bilder ohne schiefe Horizonte und ohne kippende Häuser.",
+    "erklaerung": "Ein schiefer Horizont ist der häufigste Grund, warum ein Foto unruhig wirkt – das Auge merkt schon ein Grad Abweichung. Bei Gebäuden kommt etwas anderes hinzu: Kippt man das Handy nach oben, laufen senkrechte Kanten zusammen, die Häuser scheinen nach hinten zu fallen. Das nennt man stürzende Linien. Beides lässt sich beim Fotografieren vermeiden oder später korrigieren.",
+    "so_gehts": [
+      "Wasserwaage und Raster einschalten.",
+      "Den Horizont exakt an einer waagerechten Rasterlinie ausrichten.",
+      "Bei Gebäuden das Handy senkrecht halten (nicht nach oben kippen) und lieber ein paar Schritte zurückgehen.",
+      "Passt das Haus dann nicht ganz drauf: Ultraweitwinkel nehmen und später unten zuschneiden.",
+      "Beim Bearbeiten mit Begradigen und Perspektive nachbessern."
+    ],
+    "profi_trick": "Am Meer hilft der Horizont, in der Stadt nicht: Dort richtet man nach senkrechten Kanten aus (Hausecke, Laterne) – die sind verlässlicher als eine schräge Straße.",
+    "typischer_fehler": "Eine leicht schiefe Aufnahme lassen, weil es „fast gerade“ ist. Gerade das Fast wirkt wie ein Versehen. Wenn schräg, dann deutlich und gewollt.",
+    "uebung": "Fotografiere ein hohes Gebäude dreimal: nach oben gekippt, gerade gehalten aus größerem Abstand, und nachträglich mit Perspektivkorrektur. Vergleiche, welches am professionellsten wirkt.",
+    "interaktiv": {
+      "typ": "fehlersuche",
+      "beschreibung": "Fünf gezeichnete Szenen, einige minimal schief (0,5 bis 3 Grad), einige mit stürzenden Linien. Der Nutzer tippt an, ob das Bild gerade ist; danach kann er es mit Dreh- und Perspektivregler begradigen und sieht die Gradzahl."
+    },
+    "geraete_hinweise": {
+      "ios": "Wasserwaage unter Einstellungen > Kamera. In der Fotos-App unter Bearbeiten > Zuschneiden gibt es Regler für Begradigen sowie senkrechte und waagerechte Perspektive; oft richtet ein Automatik-Knopf den Horizont selbst aus.",
+      "android": "Wasserwaage je nach Hersteller in den Kamera-Einstellungen. Die Foto- oder Galerie-App bietet beim Zuschneiden einen Drehregler; Perspektivkorrektur ist je nach App vorhanden."
+    },
+    "quellen": [
+      { "titel": "Stürzende Linien (Wikipedia)", "url": "https://de.wikipedia.org/wiki/St%C3%BCrzende_Linien" },
+      { "titel": "Horizon (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Horizon" }
+    ]
+  },
+  {
+    "id": "fuehrende-linien",
+    "kapitel": "bildaufbau",
+    "titel": "Führende Linien",
+    "ziel": "Den Blick des Betrachters gezielt durch das Bild zum Motiv lenken.",
+    "erklaerung": "Wege, Zäune, Geländer, Bahngleise, Flussufer oder Schatten sind Linien, denen das Auge automatisch folgt. Beginnen sie unten oder in einer Ecke und laufen zum Motiv, führt das Bild den Betrachter wie an der Hand. Linien, die in die Tiefe laufen, erzeugen außerdem räumliche Tiefe. Kurven und S-Formen wirken ruhig, gerade Diagonalen dynamisch.",
+    "so_gehts": [
+      "Nach Linien suchen, die zum Motiv zeigen: Weg, Mauer, Treppe, Steg.",
+      "Tief in die Knie gehen, damit die Linie groß im Vordergrund beginnt.",
+      "Die Linie in einer Ecke oder unten im Bild starten lassen.",
+      "Das Ziel der Linie (Person, Haus, Sonne) auf einen Drittel-Punkt legen.",
+      "Mit Ultraweitwinkel werden Linien länger und dramatischer."
+    ],
+    "profi_trick": "Linien müssen nicht echt sein: Auch eine Reihe Laternen, Fußspuren im Sand oder ein Lichtstreifen wirken als Linie, wenn sie hintereinander liegen.",
+    "typischer_fehler": "Linien, die aus dem Bild herausführen oder ins Leere laufen. Dann führen sie den Blick weg statt hin.",
+    "uebung": "Suche drei verschiedene Linien in deiner Umgebung (Weg, Geländer, Gleis oder Gehwegkante) und mache jeweils ein Foto, bei dem die Linie in einer Ecke beginnt und auf ein Motiv zuläuft.",
+    "interaktiv": {
+      "typ": "linien-zeichnen",
+      "beschreibung": "Gezeichnete Landschaft mit Weg, Zaun und Fluss. Der Nutzer zieht mit dem Finger die Linie nach, der sein Auge folgt; die App hebt danach die wirklichen Leitlinien hervor und zeigt, wo sie hinführen. Zweite Runde: Motiv so verschieben, dass es am Ende der Linie steht."
+    },
+    "geraete_hinweise": {
+      "ios": "Das Ultraweitwinkel (0,5×) verlängert Linien im Vordergrund stark. Für tiefe Perspektiven das Handy auf den Kopf drehen – dann sitzt die Linse näher am Boden.",
+      "android": "Ultraweitwinkel über das entsprechende Symbol oder 0,5× bzw. 0,6× wählen. Auch hier hilft es, das Handy umzudrehen, um die Linse näher an den Boden zu bringen."
+    },
+    "quellen": [
+      { "titel": "Leading lines (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Leading_lines" },
+      { "titel": "Fluchtpunkt (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Fluchtpunkt" }
+    ]
+  },
+  {
+    "id": "rahmen-im-bild",
+    "kapitel": "bildaufbau",
+    "titel": "Rahmen im Bild",
+    "ziel": "Das Motiv mit natürlichen Rahmen einfassen, damit es hervorsticht und das Bild Tiefe bekommt.",
+    "erklaerung": "Ein Torbogen, ein Fenster, Äste, ein Tunnelausgang oder zwei Menschen im Vordergrund können das eigentliche Motiv einrahmen. Der Rahmen lenkt den Blick nach innen und erzählt, wo man steht. Er muss nicht geschlossen sein – schon zwei Seiten reichen. Meist ist der Rahmen dunkler als das Motiv, dann wirkt es wie ein Lichtfenster.",
+    "so_gehts": [
+      "Motiv suchen und dann einen möglichen Rahmen davor finden: Tür, Fenster, Brücke, Blätter.",
+      "So weit zurück- oder vorgehen, bis der Rahmen das Motiv umschließt.",
+      "Auf das Motiv tippen, damit dieses scharf ist und nicht der Rahmen.",
+      "Belichtung auf das Motiv einstellen; ein dunklerer Rahmen ist gewollt."
+    ],
+    "profi_trick": "Halte unscharfe Blätter oder einen Glasrand direkt vor die Linse. Das ergibt einen weichen, farbigen Rahmen – ein günstiger Effekt, den viele Profis für Porträts nutzen.",
+    "typischer_fehler": "Den Rahmen scharf und hell fotografieren, das Motiv dagegen klein und dunkel. Dann wird der Rahmen zum Hauptmotiv.",
+    "uebung": "Fotografiere ein Motiv durch drei verschiedene Rahmen: durch ein Fenster, durch Äste und durch einen Torbogen oder Durchgang.",
+    "interaktiv": {
+      "typ": "ebenen-spiel",
+      "beschreibung": "Ein gezeichnetes Motiv und verschiedene Rahmen-Ebenen (Fenster, Bogen, Blätter) zum Durchtippen. Der Nutzer wählt den Rahmen, der das Motiv am besten einfasst; per Schieber lässt sich die Rahmen-Ebene abdunkeln oder weichzeichnen, um zu sehen, wann das Motiv am stärksten wirkt."
+    },
+    "geraete_hinweise": {
+      "ios": "Antippen und gedrückt halten sperrt Fokus und Belichtung auf das Motiv, damit die Kamera nicht auf den Rahmen springt.",
+      "android": "Fokus und Belichtung auf das Motiv antippen und – wenn möglich – sperren. Im Pro-Modus kann man manuell auf die Ferne fokussieren, damit nahe Rahmen weich werden."
+    },
+    "quellen": [
+      { "titel": "Composition (visual arts) (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)" },
+      { "titel": "Photographic composition (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Photographic_composition" }
+    ]
+  },
+  {
+    "id": "symmetrie",
+    "kapitel": "bildaufbau",
+    "titel": "Symmetrie und Spiegelungen",
+    "ziel": "Symmetrische Motive so fotografieren, dass sie ruhig, kraftvoll und exakt wirken.",
+    "erklaerung": "Symmetrie ist die große Ausnahme von der Drittelregel: Hier gehört das Motiv genau in die Mitte. Brücken, Kirchen, Treppenhäuser, Alleen und Spiegelungen auf Wasser wirken am stärksten, wenn beide Hälften gleich sind. Schon kleine Abweichungen fallen dann auf, darum braucht Symmetrie Genauigkeit.",
+    "so_gehts": [
+      "Exakt in die Mitte des Motivs stellen – Schritt für Schritt seitlich korrigieren.",
+      "Das Handy gerade halten; die Mittellinien des Rasters helfen.",
+      "Bei Spiegelungen die Kamera tief halten, nah an die Wasseroberfläche.",
+      "Bei Spiegelungen auf windstille Momente warten; die Wasserlinie kann dann in die Bildmitte.",
+      "Später beim Zuschneiden die Mitte genau prüfen."
+    ],
+    "profi_trick": "Ein kleiner Bruch macht Symmetrie lebendig: eine Person, ein Vogel oder ein rotes Fahrrad außerhalb der Achse fängt den Blick.",
+    "typischer_fehler": "Fast symmetrisch: einen halben Schritt neben der Mitte stehen. Das wirkt nicht gewollt, sondern ungenau.",
+    "uebung": "Finde drei symmetrische Motive (Tür, Fenster, Pfütze mit Spiegelung) und fotografiere jedes exakt mittig. Prüfe am Raster, ob links und rechts wirklich gleich sind.",
+    "interaktiv": {
+      "typ": "spiegel-spiel",
+      "beschreibung": "Gezeichnetes Bauwerk, dessen linke Hälfte gespiegelt über die rechte gelegt werden kann. Der Nutzer verschiebt den Standpunkt mit einem Regler, bis beide Hälften deckungsgleich sind; Abweichungen werden farbig markiert."
+    },
+    "geraete_hinweise": {
+      "ios": "Das Raster markiert mit den Drittellinien die Bildmitte nicht direkt; nutze die Kreuzung der Rasterfelder in der Mitte als Hilfe. Mit der Wasserwaage bleibt das Bild gerade.",
+      "android": "Manche Kamera-Apps bieten ein quadratisches Raster oder ein Fadenkreuz mit Mittellinie. Sonst das Drittel-Raster nutzen und auf das mittlere Feld achten."
+    },
+    "quellen": [
+      { "titel": "Komposition (bildende Kunst) (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Bildkomposition" },
+      { "titel": "Symmetry (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Symmetry" }
+    ]
+  },
+  {
+    "id": "vordergrund-tiefe",
+    "kapitel": "bildaufbau",
+    "titel": "Vordergrund und Tiefe",
+    "ziel": "Flache Fotos in räumliche Bilder verwandeln, in die man hineinschauen kann.",
+    "erklaerung": "Ein Foto ist flach – Tiefe entsteht nur durch Ebenen. Gibt es etwas Nahes (Steine, Blumen), etwas in der Mitte (Weg, See) und etwas Fernes (Berge, Skyline), fühlt sich das Bild dreidimensional an. Ohne Vordergrund wirken weite Landschaften oft leer. Das Weitwinkel des Handys verstärkt diesen Effekt, weil Nahes groß und Fernes klein wird.",
+    "so_gehts": [
+      "Vor dem Auslösen fragen: Was ist vorne, was in der Mitte, was hinten?",
+      "Einen interessanten Vordergrund suchen und in die Knie gehen, bis er im unteren Bilddrittel groß wird.",
+      "Ultraweitwinkel oder Hauptkamera nehmen und nah an den Vordergrund gehen.",
+      "Scharf auf einen Punkt etwa im ersten Drittel der Tiefe stellen.",
+      "Prüfen, ob der Vordergrund zum Motiv passt und nicht ablenkt."
+    ],
+    "profi_trick": "Handyhauptkameras haben eine große Schärfentiefe. Nutze das: Bei Landschaften wird von vorne bis hinten alles scharf, wenn du nicht zu nah (mindestens etwa eine Armlänge) an den Vordergrund gehst.",
+    "typischer_fehler": "Ein Gegenstand im Vordergrund, der nichts mit dem Bild zu tun hat, oder ein Vordergrund so nah, dass er unscharf und riesig das Motiv verdeckt.",
+    "uebung": "Fotografiere dieselbe Aussicht zweimal: einmal im Stehen ohne Vordergrund und einmal in der Hocke mit Steinen, Gras oder einem Geländer vorne. Welches Bild hat mehr Tiefe?",
+    "interaktiv": {
+      "typ": "ebenen-spiel",
+      "beschreibung": "Gezeichnete Landschaft aus drei Ebenen (vorne, Mitte, hinten). Der Nutzer schaltet Ebenen an und aus und verschiebt den Kamera-Standpunkt nach unten; durch Parallax-Bewegung (nur transform) sieht er sofort, wie Tiefe entsteht."
+    },
+    "geraete_hinweise": {
+      "ios": "Ultraweitwinkel mit 0,5× wählen. Neuere Modelle wechseln bei sehr nahen Motiven automatisch in einen Makro-Bereich; das lässt sich in den Kamera-Einstellungen steuern.",
+      "android": "Ultraweitwinkel wählen; viele Geräte haben einen eigenen Makro- oder Nahaufnahme-Modus. Bei sehr nahen Vordergründen auf die Fokus-Anzeige achten."
+    },
+    "quellen": [
+      { "titel": "Schärfentiefe (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Sch%C3%A4rfentiefe" },
+      { "titel": "Landschaftsfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Landschaftsfotografie" }
+    ]
+  },
+  {
+    "id": "negativraum",
+    "kapitel": "bildaufbau",
+    "titel": "Negativraum – Mut zur Leere",
+    "ziel": "Mit viel freier Fläche ein Motiv groß wirken lassen, obwohl es klein im Bild ist.",
+    "erklaerung": "Negativraum ist die ruhige Fläche um das Motiv: Himmel, Wasser, eine Wand, Nebel. Viel Leere lässt ein kleines Motiv besonders stark wirken und gibt dem Bild Ruhe. Wichtig ist, dass die Fläche wirklich ruhig ist – ohne störende Details – und dass das Motiv sich farblich oder in der Helligkeit klar abhebt.",
+    "so_gehts": [
+      "Eine große, ruhige Fläche suchen: Himmel, Wasser, Schnee, einfarbige Wand.",
+      "Das Motiv klein auf einen Drittel-Punkt setzen.",
+      "Den Rest des Bildes bewusst leer lassen.",
+      "Belichtung so einstellen, dass die Fläche nicht ausbrennt.",
+      "Platz in Blick- oder Bewegungsrichtung des Motivs lassen."
+    ],
+    "profi_trick": "Negativraum ist auch ein Werkzeug für Werbung und Social Media: Die freie Fläche lässt Platz für Text, darum lieben Gestalter solche Bilder.",
+    "typischer_fehler": "Leer mit langweilig verwechseln: Ein winziges Motiv ohne Kontrast zur Fläche verschwindet einfach.",
+    "uebung": "Fotografiere einen einzelnen Gegenstand (Vogel, Baum, Person, Laterne) vor einer großen ruhigen Fläche. Das Motiv darf höchstens ein Zehntel des Bildes einnehmen.",
+    "interaktiv": {
+      "typ": "skalier-spiel",
+      "beschreibung": "Gezeichnetes Motiv vor einer leeren Fläche. Mit einem Regler wird das Motiv kleiner, mit einem zweiten Regler kommen störende Details dazu. Der Nutzer sieht, wann das Bild stark und wann es leer oder unruhig wirkt; kurze Bewertung als Hinweis, nicht als Note."
+    },
+    "geraete_hinweise": {
+      "ios": "Antippen und gedrückt halten auf die große Fläche sperrt die Belichtung so, dass Himmel oder Wand nicht ausbrennen; danach das Motiv in den Ausschnitt nehmen.",
+      "android": "Belichtung über den Regler nach dem Antippen leicht absenken, wenn die Fläche hell ist. Viele Geräte haben eine Szenenerkennung, die Himmel stark verändert; bei Bedarf in den Einstellungen abschalten."
+    },
+    "quellen": [
+      { "titel": "Negative space (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Negative_space" }
+    ]
+  },
+  {
+    "id": "blickrichtung",
+    "kapitel": "bildaufbau",
+    "titel": "Blick- und Bewegungsrichtung",
+    "ziel": "Menschen, Tieren und Fahrzeugen Raum geben, damit das Bild natürlich wirkt.",
+    "erklaerung": "Wir folgen im Bild automatisch Blicken und Bewegungen. Schaut eine Person nach rechts, will das Auge wissen, was dort ist. Steht sie am rechten Rand und blickt hinaus, fühlt sich das eingeengt an. Darum lässt man vor dem Gesicht und vor einem fahrenden Rad mehr Platz als dahinter. Wer das bewusst umkehrt, erzeugt Spannung oder Unbehagen – das ist ein Stilmittel, kein Zufall.",
+    "so_gehts": [
+      "Erkennen, wohin das Motiv schaut oder sich bewegt.",
+      "Das Motiv auf die Seite setzen, von der es weg schaut – also mehr Raum davor.",
+      "Bei Bewegung das Motiv früh im Bild auf die Seite setzen, von der es kommt.",
+      "Bei Porträts von der Seite ebenfalls Platz vor der Nase lassen."
+    ],
+    "profi_trick": "Blicke sind auch Linien: Wenn zwei Menschen sich anschauen oder eine Person auf etwas zeigt, verbindet ihr Blick die Bildteile – so kann man zwei Motive in einem Bild verknüpfen.",
+    "typischer_fehler": "Eine Person am Bildrand, deren Nase fast die Kante berührt. Dann scheint sie gegen eine Wand zu laufen.",
+    "uebung": "Fotografiere eine Person im Profil zweimal: einmal mit Raum vor dem Gesicht, einmal mit Raum hinter dem Kopf. Zeige beide Bilder jemandem und frage, welches ruhiger wirkt.",
+    "interaktiv": {
+      "typ": "raster-spiel",
+      "beschreibung": "Gezeichnete Silhouetten (Läufer, Radfahrer, Kopf im Profil) lassen sich im Bild verschieben. Ein Pfeil zeigt die Blickrichtung; sobald genug Raum davor ist, wird der Pfeil grün. Anschließend Quiz mit Bildpaaren: Welches wirkt beengt?"
+    },
+    "geraete_hinweise": {
+      "ios": "Bei Bewegung das Serienbild nutzen (Auslöser nach links schieben oder Lautstärke lauter, falls in den Einstellungen aktiviert) und später das Bild mit der besten Position wählen.",
+      "android": "Serienbild meist durch Gedrückthalten oder Herunterziehen des Auslösers. Danach das Foto auswählen, in dem das Motiv am richtigen Ort steht."
+    },
+    "quellen": [
+      { "titel": "Komposition (bildende Kunst) (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Bildkomposition" },
+      { "titel": "Photographic composition (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Photographic_composition" }
+    ]
+  },
+  {
+    "id": "perspektive-wechseln",
+    "kapitel": "bildaufbau",
+    "titel": "Perspektive wechseln",
+    "ziel": "Aus Alltagsmotiven besondere Bilder machen, indem man nicht aus Augenhöhe im Stehen fotografiert.",
+    "erklaerung": "Die meisten Fotos entstehen aus 1,60 Metern Höhe im Stehen – genau so, wie jeder die Welt sieht. Darum wirken sie gewöhnlich. Wer in die Hocke geht, sich hinlegt, von oben fotografiert oder durch etwas hindurch schaut, zeigt eine neue Sicht. Von unten wirkt ein Motiv groß und mächtig, von oben klein und übersichtlich. Kinder und Tiere wirken auf ihrer eigenen Augenhöhe am natürlichsten.",
+    "so_gehts": [
+      "Vor dem ersten Foto um das Motiv herumgehen.",
+      "Mindestens drei Höhen ausprobieren: Bodennähe, Hüfthöhe, über Kopf.",
+      "Für Draufsichten genau senkrecht von oben fotografieren (Wasserwaage).",
+      "Für Bodennähe das Handy umdrehen, damit die Linse unten ist.",
+      "Erst danach entscheiden, welche Sicht die Geschichte am besten erzählt."
+    ],
+    "profi_trick": "Die Linse liegt oben am Handy. Drehst du es auf den Kopf, kommst du einige Zentimeter tiefer – bei Pfützen, Blumen und Spielzeug macht das einen großen Unterschied.",
+    "typischer_fehler": "Kinder, Haustiere und Essen von oben herab aus dem Stand fotografieren. Das wirkt distanziert und klein.",
+    "uebung": "Wähle ein einziges Motiv (Fahrrad, Blume, Tasse) und mache zehn Fotos aus zehn verschiedenen Perspektiven. Behalte nur das beste.",
+    "interaktiv": {
+      "typ": "perspektiv-regler",
+      "beschreibung": "Eine einfache gezeichnete Szene (Hund, Baum, Bank), die sich mit einem Höhenregler von Froschperspektive bis Vogelperspektive umschalten lässt (vorgezeichnete Ansichten, Übergang per Opacity). Kurze Notiz, wie das Motiv jeweils wirkt."
+    },
+    "geraete_hinweise": {
+      "ios": "Mit dem Selbstauslöser lassen sich Perspektiven direkt am Boden fotografieren, ohne dass du dich hinlegen musst. Der Bildschirm bleibt lesbar, wenn du ihn schräg kippst.",
+      "android": "Selbstauslöser, Sprachauslöser oder ein Bluetooth-Auslöser helfen bei Bodenperspektiven. Manche Geräte erlauben das Auslösen durch eine Handgeste."
+    },
+    "quellen": [
+      { "titel": "Perspektive (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Perspektive" },
+      { "titel": "Photographic composition (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Photographic_composition" }
+    ]
+  }
+]

@@ -44,6 +44,10 @@ LAND = {'United States': 'USA', 'U.S.': 'USA', 'US': 'USA', 'U.S': 'USA', 'USA':
         'Czechoslovak Republic': 'Tschechoslowakei', 'British Hong Kong': 'Hongkong', 'British India': 'Indien', 'Mandatory Palestine': 'Palästina (Mandatsgebiet)',
         'Kingdom of Romania': 'Rumänien', 'Romania': 'Rumänien', 'Bulgaria': 'Bulgarien', 'Kingdom of Bulgaria': 'Bulgarien', 'Belgian Congo': 'Belgisch-Kongo',
         'Dominion of Canada': 'Kanada', 'Territory of Hawaii': 'Hawaii', 'Free State of Prussia': 'Preußen', 'Danzig': 'Danzig', 'Free City of Danzig': 'Danzig',
+        'British occupation zone in Germany': 'Deutschland (britische Besatzungszone)', 'American occupation zone in Germany': 'Deutschland (amerikanische Besatzungszone)',
+        'Kingdom of Serbs, Croats and Slovenes': 'Jugoslawien', 'Kingdom of the Netherlands': 'Niederlande', 'Dutch East Indies': 'Niederländisch-Indien',
+        'Austria-Hungary': 'Österreich-Ungarn', 'German Empire': 'Deutsches Reich', 'Soviet Union': 'Sowjetunion', 'Russia': 'Russland',
+        'California': 'Kalifornien', 'U.S.A.': 'USA', 'United States of America': 'USA', 'Great Britain': 'Großbritannien',
         'Cuba': 'Kuba', 'Argentina': 'Argentinien', 'Puerto Rico': 'Puerto Rico', 'Israel': 'Israel', 'Turkey': 'Türkei', 'India': 'Indien'}
 
 GENRE = {'pop': 'Pop', 'rock': 'Rock', 'pop rock': 'Pop-Rock', 'soft rock': 'Soft Rock', 'hard rock': 'Hard Rock', 'glam rock': 'Glam Rock',
@@ -100,6 +104,13 @@ def land_de(s):
     for t in teile:
         if t and t not in out: out.append(t)
     return ', '.join(out)
+
+def land_schoen(h):
+    if not h: return h
+    h = h.replace('Vereinigte Staaten von Amerika', 'USA').replace('Vereinigte Staaten', 'USA')
+    h = re.sub(r'\b(England|Schottland|Wales|Nordirland), (Vereinigtes Königreich|Großbritannien|UK)\b', r'\1', h)
+    h = h.replace('Vereinigtes Königreich', 'Großbritannien')
+    return h
 
 def jahr(s):
     m = re.search(r'(1[89]\d\d|20[0-2]\d)', s or '')
@@ -175,9 +186,10 @@ for x in I:
     # Herkunft
     herkunft = None; hq = None
     def genauer(de_wert, en_wert):
-        # de bevorzugt; en nur, wenn es Stadt + Land nennt und de nur einen kurzen Ort ohne Komma
-        if de_wert and en_wert and ',' not in de_wert and ',' in en_wert and len(de_wert.split()) <= 3:
-            return land_de(en_wert), 'en'
+        # de bevorzugt; en nur, wenn es denselben Ort mit Region/Land nennt und de nur den Ort ohne Komma
+        if de_wert and en_wert and ',' not in de_wert and ',' in en_wert:
+            e0 = n(en_wert.split(',')[0]); d0 = n(de_wert)
+            if e0 and (e0 == d0 or e0 in d0 or d0 in e0): return land_de(en_wert), 'en'
         if de_wert: return de_wert, 'de'
         if en_wert: return land_de(en_wert), 'en'
         return None, None
@@ -187,7 +199,7 @@ for x in I:
     else:
         herkunft, hq = genauer(pd.get('geburtsort'), ei.get('birth_place'))
         if not herkunft: herkunft, hq = genauer(None, ei.get('origin'))
-    if herkunft: herkunft = re.sub(r'\s*\(heute[^)]*\)', lambda m: m.group(0), herkunft).strip(' ,')
+    if herkunft: herkunft = land_schoen(herkunft).strip(' ,')
     # aktiv seit
     kand = []
     if db.get('gründung'): kand.append((jahr(db['gründung']), 'de-Infobox (Gründung)'))
@@ -199,6 +211,10 @@ for x in I:
     ch = [c for c in f.get('de_charts', []) if c.get('pos_de')]
     for c in ch: c['cj'] = c.get('jahr_de') or c.get('jahr')
     ch = [c for c in ch if c['cj']]
+    SPAET = re.compile(r'(?i)chartrück|wiedereinstieg|wiederveröffentlich|neuauflage|erneut|erreichte erst|erst (19|20)\d\d|ab den (19|20)\d0ern|\b20\d\d\b')
+    WEIH = re.compile(r'(?i)christmas|weihnacht|xmas|santa|jingle|stille nacht|white christmas')
+    for c in ch: c['unsicher'] = bool((SPAET.search(c.get('anmerkung') or '') and not c.get('jahr_de')) or (WEIH.search(c['titel']) and not c.get('jahr_de')))
+    if any(not c['unsicher'] for c in ch): ch = [c for c in ch if not c['unsicher']]
     ch_sorted = sorted(ch, key=lambda c: c['cj'])  # stabil: Reihenfolge im Artikel bei gleichem Jahr
     erster = None
     if ch_sorted:

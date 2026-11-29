@@ -2,9 +2,13 @@
 Start: 2026-11-29
 ## Stand
 - [x] Vorbedingung: 1.4 Schritt 3 erledigt (FERTIG), push/koran status leer
-- [x] Sicherung: .sicherung/koran-vor-1.5/ und .sicherung/koran-dossiers-vor-1.5/
+- [x] Sicherung: .sicherung/koran-vor-1.5/ und .sicherung/koran-dossiers-vor-1.5/ ; dazu koran15/bau.vor-1.5.py, app.vor-1.5.js, stil.vor-1.5.css
 - Arbeitsordner für Patches/Logs: scratchpad/koran15/
 - [x] Aufgabe 1: koran15/schritt1_dossiers.py (idempotent) – adam_eva, elohim_allah kopiert; schwein.json +4 Abschnitte (20-23), +1 Tabelle, +2 Korrekturen, +4 Thesen. Verweise stichwortindex (1740) + ueberschneidungen (60): alle Ziele + Titel stimmen.
+- [x] Aufgabe 5: koran15/schritt5_xander.py – 22 Stellen in 11 Dossiers neutral formuliert, 0 „Xander“ außerhalb thesen_xander
+- [x] bau.py: koran15/patch_bau.py (+ kleiner Nachpatch: Thesen in suche-themen.json als Feld „these“ → Privatsphäre-Prüfung ok). FASSUNG 1.5.
+  Register-Quellen: religion/v2/register/{stichwortindex,ueberschneidungen}.json (Kopie aus dossiers-1-5)
+  Neue Ausgaben: daten/suche-themen.json (1.18 MB / 439 KB gz, Volltext Themen + Thesen + 264 Stichwörter), stichworte.json (19 KB gz), ueberschneidungen.json (15 KB gz); suche-de.json ohne Themen (1.45 MB)
+  themen/<key>.json haben neu 'dn' (Dossier-Kurzname -> key) für Links im Text. Bau ok (koran15/bau2.log), SW koran-1.5-…
 ## Nächster Schritt
-- Aufgabe 5: „Xander“ aus Fließtext der Dossiers (Skript koran15/schritt5_xander.py)
-- dann bau.py (stichworte, ueberschneidungen, suche-themen), dann app.js Navigation
+- app.js: Navigation (Pfadleiste, Inhalt-Blatt, Zurück-zu, Vers-Ankunft), Start-Karten, #/themen/index, #/themen/quer, Suche (suche-themen.json)

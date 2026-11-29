@@ -46,3 +46,11 @@
 - Rezeptseiten-Konsens: 2:1 Eis:Milch, festes vollfettes Eis (billiges luftiges wird dünn), kurz mixen, Küchenmaschine für dickere Textur.
 ## Cola
 - McDonald's US FAQ (mcdonalds.com/us/en-us/faq/why-does-coca-cola-taste-so-good-at-mcdonald-s.html, 04.03.2021): Wasser gefiltert, etwas breiterer Strohhalm, Richtlinien von Coca-Cola. Sekundär: Sirup vorgekühlt, Eis-Schmelze im Verhältnis eingerechnet, Sirup-Anlieferung anders als Plastikbeutel (Edelstahltanks NICHT bestätigt in Suche).
+## Weitere DE-Produktseiten (Titel)
+- McFlurry® Daim (product/mcflurry-original-daim-karamelsauce.html) -> Daim offiziell (mind. zeitweise)
+- McFlurry® Magnum® Billionaire (product/mcflurry-magnum-billionaire.html); McFlurry® Golden Caramel Crunch (product/mcflurry-golden-caramel-coconut-crunch.html)
+- Wahlzutat Granola Choc (4345), Wahlzutat Himbeer-Sauce (4380): "Bei McFlurry® und der Premium Waffel stehen 4 Toppings und 4 Saucen zur Auswahl."
+- McSundae® Original (mcsundae-original-ohne-wahlzutat-4603); hitschies-Desserts bis 16.07.2025
+- Softeis-Tüte DE: keine Produktseite gefunden; nur "Premium Waffel" erwähnt -> unsicher markieren
+- Muffins DE (Produktseiten): Apple Salted Caramel Muffin (4150, Salted-Caramel-Füllung + Apfelstücke, saisonal), Himbeer Cheesecake Muffin, Marmor Muffin, Pecannuss Caramel Muffin; AT/CH: Schoko Muffin, Heidelbeer Muffin
+- McFrappé Vanille DE (mcfrapp-vanille-regular-7521): "eisgekühlter Milchshake mit Kaffeegeschmack, mit Vanille und Sahnetopping"; Frappé-Pulver generisch: Zucker, Magermilchpulver, Glukosesirup, Kokosfett, Xanthan, Aroma (nicht McD)
