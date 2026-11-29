@@ -26,3 +26,6 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
   klingelt nach Rückkehr), Ton (AudioContext) nach Unterbrechung resume, Timer-Pille role=button, Hinweistext Timer angepasst.
   Neuer Test skripte/pruefung_logik.js: 21 ok. knoepfe.js (Weltküche-Fassung) lief: keine toten Knöpfe, 199 Links ok.
 - Nächster Schritt: Gegenprobe alte Fassung mit pruefung_logik.js, dann pruefung.js + pruefung_offline.js, knoepfe erneut.
+- Weltküche: Kochmodus-Sperre 300 ms; pruefung_offline.js Wartezeit 260→360 ms angepasst; offline 88 ok, pruefung 114 ok. Version weltkueche-6-3939d09a.
+- Rom: gleicher Filter (Orte/Karte) zeichnet nicht neu; rom-2-db9361a4; pruefung 185 ok.
+- Nächster Schritt: READMEs ergänzen, Schlussläufe (knoepfe beide, pruefung_logik), Rückgabe.

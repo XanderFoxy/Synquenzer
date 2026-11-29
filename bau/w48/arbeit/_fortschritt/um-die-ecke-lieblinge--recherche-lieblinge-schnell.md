@@ -15,6 +15,7 @@ Snack 34-35: kino-popcorn, cookies-gefrierfach
 - teil1.json fertig (7 Kniffe: 1-7)
 - teil2.json fertig (7 Kniffe: 8-14 pommes..wrap)
 - teil3.json fertig (7 Kniffe: 15-21 doener-sossen..pancakes)
+- teil4.json fertig (7 Kniffe: 22-28 instant..bubble-tea)
 ## Nächster Schritt
 - Restsuchen erledigt
 - dann Bausteine bau-lieblinge/teil1.py..teil5.py (je 7 Kniffe) -> teilN.json, dann zusammenfügen

@@ -6,9 +6,15 @@ def norm(t):
     t=re.sub(r'\(.*?\)','',t); t=re.sub(r'[^a-z0-9äöüß ]','',t); return re.sub(r'\s+',' ',t).strip()
 proJahr=collections.defaultdict(list)
 for x in nr1: proJahr[x['jahr']].append(x)
+TAUSCH={2001:[('Can’t Get You Out of My Head','Follow Me')],2003:[('White Flag','You Drive Me Crazy')],
+ 2006:[('SexyBack','I Still Burn')],2009:[('Paparazzi','Anything but Love')],2012:[('Skyfall','Don’t Think About Me')],
+ 2015:[('Lieblingsmensch','Reality')],2018:[('One Kiss','5 Songs in einer Nacht')],2023:[('Atemlos durch die Nacht','Summertime')]}
 basis=[]; weg=[]
 for y in sorted(proJahr):
     L=sorted(proJahr[y],key=lambda x:(-x['wochen_nr1'],0 if x['de_link'] else 1,x['erst_nr1']))
+    for rein,raus in TAUSCH.get(y,[]):
+        a=[x['titel'] for x in L].index(rein); b=[x['titel'] for x in L].index(raus); assert a>=10 and b<10,(rein,raus)
+        L[a],L[b]=L[b],L[a]; L[b]=dict(L[b],handtausch=True)
     for i,x in enumerate(L):
         x=dict(x); x['quelle_liste']='DE'; x['rang_im_jahr']=i+1; x['nr1_anzahl_jahr']=len(L)
         (basis if i<10 else weg).append(x)

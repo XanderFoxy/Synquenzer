@@ -26,6 +26,9 @@ Der Service Worker speichert die App-Schale beim Installieren und jede geöffnet
 3. `node skripte/pruefung.js` – Prüflauf hochkant/quer/aufgeklappt.
    `node skripte/pruefung_offline.js` – Gegenprüfung: Suche (Akzente, Umlaute, HTML), Filter + Suche,
    Kochmodus (Tasten, Wischen, Timer, Direktlink, bis zum Ende), Tippflächen ≥ 44 px, offline mit Service Worker.
+   `node skripte/pruefung_logik.js` – Unterbrechungen und Abläufe: Zurück-Weg, Scroll-Stelle, Doppeltipp im Kochmodus,
+   Bildschirm wach nach App-Wechsel, Timer im Hintergrund / nach Neuladen, Ton nach Anruf, Haken nach Neuladen.
+   `node skripte/knoepfe.js` – tippt jeden Knopf-Typ einmal an (CPU 4× gedrosselt): ohne Wirkung, > 50 ms, Links ins Leere.
 4. App-Symbol neu zeichnen: `node skripte/icons.js`
 
 ## Fassung 2 (Gegenprüfung)
@@ -33,3 +36,10 @@ Fakten berichtigt: Koshari ist seit 2025 UNESCO-Kulturerbe (stand als „vorgesc
 Michel Guérard (1976) zurück, Keller hat es für den Film angepasst; Koch der Chili-Krabbe heißt Hooi Kok Wai;
 Cajsa Wargs Kochbuch ist von 1755; beim Wiener Schnitzel die nicht nachprüfbare 1893-Lexikon-Angabe ersetzt.
 Tippflächen Sprungmarken und Wach-Anzeige 40 → 44 px, Lösch-Knopf der Suche mit größerer Tippfläche.
+
+## Fassung 6 (Logik-Prüfung)
+„Zurück“ führt dorthin, wo man herkam (z. B. zur Merkliste), nicht immer zum Start. Der Timer steht im Gerätespeicher:
+er zählt weiter, wenn das iPhone die Seite im Hintergrund wegwirft, und klingelt beim Zurückkommen; der Ton wird nach
+Anruf/App-Wechsel wieder eingeschaltet. Kochmodus: Doppeltipp auf Weiter überspringt keinen Schritt mehr; Bildschirm-wach
+wird nach der Rückkehr genau einmal neu angefordert. Abgehakte Zutaten bleiben gespeichert („Alle Haken entfernen“
+löscht beide). Ein schon gewählter Kontinent-Filter zeichnet die Liste nicht neu.

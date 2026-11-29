@@ -17,6 +17,18 @@ Nicht nötig: `daten/geschichte.json`, `daten/orte.json` (Rohdaten), `skripte/`,
 3. `node skripte/pruefung.js [leaflet-ordner]` – Prüflauf hochkant 428×926, quer 926×428, aufgeklappt 760×1000.
    Ohne Netz zu cdnjs den Ordner `package/dist` aus `npm pack leaflet@1.9.4` angeben, sonst wird nur die Ersatzliste geprüft.
 4. Icons neu zeichnen: `node skripte/icons.js`.
+5. `node skripte/knoepfe.js [leaflet-ordner]` – tippt jeden Knopf-/Link-Typ jeder Ansicht einmal an (hochkant, Touch,
+   CPU 4× gedrosselt): meldet Knöpfe ohne Wirkung, lange Aufgaben > 50 ms, Layout-Sprünge, Konsolenfehler und
+   interne Links ins Leere. Ergebnis in `_pruefung/knoepfe.json`.
 
 ## Gespeichert (nur im Browser, Schlüssel `roma-v1`)
 Quiz-Bestwerte, Zeitreise, Karteikarten („gewusst“), Merkliste, „gesehen“, Filter.
+Nur für die Sitzung (`sessionStorage`, Schlüssel `roma-laufend`): die laufende Quiz-Runde. Wirft das iPhone die Seite
+im Hintergrund weg (Mitteilung, App-Wechsel, Anruf), geht es danach bei derselben Frage mit demselben Stand weiter.
+
+## Fassung 2 (Automatisch weiter, Logik-Prüfung)
+Quiz: nach der Antwort läuft ein Countdown-Balken (richtig 1,2 s, falsch 2,5 s mit Erklärung), dann geht es von selbst
+weiter; Antippen hält an, der Weiter-Knopf bleibt; Doppeltipp zählt nichts doppelt; im Hintergrund hält der Countdown an.
+Zeitreise: nach dem Prüfen rutschen die Karten an ihren Platz, dann neue Runde (3 s / 6,5 s, Tippen hält an).
+Karteikarten: Gewusst/Nochmal zeigt sofort die nächste Karte, Doppeltipp zählt einmal. Schon gewählter Filter zeichnet
+die Liste nicht neu.
