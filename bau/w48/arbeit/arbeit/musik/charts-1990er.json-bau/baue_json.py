@@ -141,7 +141,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     q=list(dict.fromkeys([x for x in q if x]))
     sicher='geprüft' if (enb or deb) and erst and not M.get('aus_wissen') else 'aus_wissen'
     if M.get('geprueft'): sicher='geprüft'
-    hg=M.get('hintergrund') or NOT.get(b['titel']) or ''
+    hg=M.get('hintergrund') or NOT.get(b['titel']) or NOT.get(re.sub(r'\s*\((?:[^)]*(?:Remix|Mix)[^)]*)\)','',b['titel']).strip()) or ''
     if not hg: log.append(f'{nr} ohne hintergrund')
     item={'nr':int(nr),'titel':M.get('titel',b['titel']),'interpret':M.get('interpret',b['interpret']),'jahr':y,
           'kategorie':{'de':'nr1' if b.get('nr1_ab') else 'top20','eurodance':'eurodance_ergaenzung','uk_us':'uk_us_ergaenzung'}[gruppe],

@@ -23,3 +23,4 @@ Eigener Bauordner: scratchpad/arbeit/musik/charts90-mo-bau/
 - texte/hg_B.json: Hintergrund 94-201 fertig; art/en_raten.json fertig (131 Titel)
 - texte/hg_C.json: Hintergrund UK/US 45 fertig
 - 03:42 waehle.py (Artikel+Infobox je Lied, Fassung des Hit-Interpreten) -> wahl.json/wahl_kurz.txt; zweite Raterunde art/en_raten3.json, art/de_raten.json laeuft; kopie/ ergänzt um de_kand/en_kand + Zuordnungen der Parallel-Arbeit
+- overrides.py: V (Vorlagen/Cover), O (Erstveröff. von Hand), W (ohne Artikel)

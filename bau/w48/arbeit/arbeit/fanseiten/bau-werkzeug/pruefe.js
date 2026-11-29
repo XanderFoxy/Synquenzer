@@ -86,7 +86,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
       }
       if (th === 'achtziger') {
         await page.evaluate(() => { location.hash = '#/b/serien?v=gratis'; });
-        await page.waitForSelector('.serie');
+        await page.waitForSelector('.serie', { state: 'attached' });
         await page.waitForTimeout(100);
         const sicht = await page.$$eval('.serie:not([hidden])', x => x.length);
         const soll = await page.$eval('[data-k="v"][data-w="gratis"] i', e => +e.textContent);
