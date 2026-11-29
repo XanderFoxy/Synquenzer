@@ -1,10 +1,10 @@
 # Buchsuche: bebilderte Tipps-und-Tricks-Reihe – Ergebnis
 
-Stand: 29.11.2026. Grundlage sind die fünf Suchwege (foren, kataloge, verlage, ausland, bildstil), die Nachträge 1 bis 3 und die eigene Nachprüfung (siehe unten). Dubletten sind zusammengeführt: „So geht das!“ kam in 6 von 8 Suchwegen vor, „Show Me How to Survive“ und „So macht man das!“ gehören zur selben Reihe.
+Stand: 29.11.2026, ergänzt um Runde 4 (Vollständigkeitsprüfung). Grundlage sind die fünf Suchwege (foren, kataloge, verlage, ausland, bildstil), die Nachträge 1 bis 3 und die eigene Nachprüfung (siehe unten). Dubletten sind zusammengeführt: „So geht das!“ kam in 6 von 8 Suchwegen vor, „Show Me How to Survive“ und „So macht man das!“ gehören zur selben Reihe.
 
 ## Kurz
 
-Mit großem Abstand passt **„So geht das! – Das ultimative Anleitungsbuch“** (Moewig, 2008–2014). Das ist die deutsche Ausgabe der US-Reihe „Show Me How“. Neu belegt: Es gab auch eine **exklusive Sonderauflage für Tchibo** mit dem Titel **„So macht man das!“** (blaues Cover). Wer das Buch von Tchibo kennt, kennt also einen anderen Obertitel. Einziger echter Haken: Die Reihe beginnt erst 2008, passt also zur Jugend, nicht zur Kindheit in den 90ern. Alle anderen Kandidaten liegen bei höchstens 10 von 20 Punkten.
+Mit großem Abstand passt **„So geht das! – Das ultimative Anleitungsbuch“** (Moewig, 2008–2014). Das ist die deutsche Ausgabe der US-Reihe „Show Me How“. Neu belegt: Es gab auch eine **exklusive Sonderauflage für Tchibo** mit dem Titel **„So macht man das!“** (blaues Cover). Wer das Buch von Tchibo kennt, kennt also einen anderen Obertitel. Einziger echter Haken: Die Reihe beginnt erst 2008, passt also zur Jugend, nicht zur Kindheit in den 90ern. Alle anderen Kandidaten liegen bei höchstens 10 von 20 Punkten. Die Vollständigkeitsprüfung (Runde 4, unten) hat 13 weitere Suchwege abgearbeitet und nur einen neuen, schwachen Kandidaten gebracht: „Trick 17“ (ab 2015, 9 Punkte), mit dem Sammelband „1000 geniale Lifehacks“.
 
 ## Bewertung
 
@@ -29,20 +29,21 @@ Zehn Merkmale, je 0 bis 2 Punkte, höchstens 20 Punkte:
 | 1 | So geht das! / So macht man das! (Moewig, Tchibo) | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | **19** |
 | 2 | Supertricks für … (Stiftung Warentest) | 2 | 2 | 2 | 0? | 1 | 0 | 0? | 2 | 0 | 1 | **10** |
 | 3 | Usborne-Handbücher (nur englisch) | 1 | 2 | 2 | 0 | 1 | 2 | 0 | 2 | 0 | 0 | **10** |
-| 4 | 1000 Dinge selbst gebaut (Urania, DDR) | 0 | 0 | 0? | 0? | 1 | 1 | 0? | 2 | 1 | 2 | **7** |
-| 5 | Trickkiste: 1000 Langeweile-Killer-Tips | 0 | 0 | 2 | 0 | 0? | 0? | 0? | 1 | 2 | 1 | **6** |
-| 6 | Ich kann alles! Handbuch für Jungs / Mädchen | 1 | 0 | 2 | 0? | 0? | 0 | 0 | 2 | 1 | 0 | **6** |
-| 7 | Wie überlebe ich …? (Oomen) | 2 | 2 | 0? | 0? | 0? | 0 | 0 | 1 | 1 | 0 | **6** |
-| 8 | 1001 tolle Tips (Bastei-Lübbe) | 0 | 0 | 2 | 0? | 0? | 0? | 0? | 1 | 2 | 1 | **6** |
-| 9 | How To: Absolutely Everything (Chronicle, nur englisch) | 0 | 0 | 0? | 0 | 1 | 2 | 1 | 2 | 0 | 0 | **6** |
-| 10 | SOS – Wie macht man das? (Compact) | 0 | 0 | 2 | 0 | 0 | 0? | 0? | 2 | 1 | 0 | **5** |
-| 11 | Spaß mit Tricks und Tips (Tessloff) | 0 | 0 | 0? | 0? | 0? | 1 | 0? | 2 | 2 | 0 | **5** |
-| 12 | Das Wie-Buch / Was-Buch (Knesebeck) | 1 | 1 | 0? | 1 | 0? | 1 | 0? | 0 | 1 | 0 | **5** |
-| 13 | Tausend Tips und Tricks (Gondrom) | 0 | 0 | 0 | 0? | 0? | 0? | 0? | 2 | 2 | 1 | **5** |
-| 14 | Facts of Life (Lionni, nur englisch) | 0 | 0 | 0? | 0? | 0 | 2 | 2 | 0 | 0 | 0 | **4** |
-| 15 | Das 1000 Dinge-Suchspaßbuch | 0 | 0 | 0? | 0? | 0? | 2 | 0 | 0 | 0 | 1 | **3** |
-| 16 | 1000 tolle Tips für die Familie | 0 | 0 | 0? | 0 | 0? | 1 | 0? | 1 | 0? | 1 | **3** |
-| 17 | 1000 Haushaltstipps (Weltbild 2011) | 0 | 0 | 0? | 0? | 0? | 0? | 0? | 1 | 0 | 1 | **2** |
+| 4 | Trick 17 (frechverlag/TOPP, mit Sammelband „1000 geniale Lifehacks“) | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 2 | **9** |
+| 5 | 1000 Dinge selbst gebaut (Urania, DDR) | 0 | 0 | 0? | 0? | 1 | 1 | 0? | 2 | 1 | 2 | **7** |
+| 6 | Trickkiste: 1000 Langeweile-Killer-Tips | 0 | 0 | 2 | 0 | 0? | 0? | 0? | 1 | 2 | 1 | **6** |
+| 7 | Ich kann alles! Handbuch für Jungs / Mädchen | 1 | 0 | 2 | 0? | 0? | 0 | 0 | 2 | 1 | 0 | **6** |
+| 8 | Wie überlebe ich …? (Oomen) | 2 | 2 | 0? | 0? | 0? | 0 | 0 | 1 | 1 | 0 | **6** |
+| 9 | 1001 tolle Tips (Bastei-Lübbe) | 0 | 0 | 2 | 0? | 0? | 0? | 0? | 1 | 2 | 1 | **6** |
+| 10 | How To: Absolutely Everything (Chronicle, nur englisch) | 0 | 0 | 0? | 0 | 1 | 2 | 1 | 2 | 0 | 0 | **6** |
+| 11 | SOS – Wie macht man das? (Compact) | 0 | 0 | 2 | 0 | 0 | 0? | 0? | 2 | 1 | 0 | **5** |
+| 12 | Spaß mit Tricks und Tips (Tessloff) | 0 | 0 | 0? | 0? | 0? | 1 | 0? | 2 | 2 | 0 | **5** |
+| 13 | Das Wie-Buch / Was-Buch (Knesebeck) | 1 | 1 | 0? | 1 | 0? | 1 | 0? | 0 | 1 | 0 | **5** |
+| 14 | Tausend Tips und Tricks (Gondrom) | 0 | 0 | 0 | 0? | 0? | 0? | 0? | 2 | 2 | 1 | **5** |
+| 15 | Facts of Life (Lionni, nur englisch) | 0 | 0 | 0? | 0? | 0 | 2 | 2 | 0 | 0 | 0 | **4** |
+| 16 | Das 1000 Dinge-Suchspaßbuch | 0 | 0 | 0? | 0? | 0? | 2 | 0 | 0 | 0 | 1 | **3** |
+| 17 | 1000 tolle Tips für die Familie | 0 | 0 | 0? | 0 | 0? | 1 | 0? | 1 | 0? | 1 | **3** |
+| 18 | 1000 Haushaltstipps (Weltbild 2011) | 0 | 0 | 0? | 0? | 0? | 0? | 0? | 1 | 0 | 1 | **2** |
 
 Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick & Track; Worst-Case/Survival-Buch (Ullstein); SAS Survival Guide; Life Hacks (Keith Bradford); Unipart Das geheime Buch; Loewe Das Buch der 1000 Tricks und Rätsel.
 
@@ -123,7 +124,20 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Keine deutsche Ausgabe belegt, die Figuren sind Comicfiguren, die Bücher sind hochkant.
 - **Belege:** [Weltbild](https://www.weltbild.de/artikel/buch/handbooks-official-spys-handbook_19740028-1)
 
-### 4. 1000 Dinge selbst gebaut – 7 Punkte
+### 4. Trick 17 (neu in Runde 4) – 9 Punkte
+
+- **Reihe:** „Trick 17 – … geniale Lifehacks“, dazu die Kleinformate „Trick 17 kompakt“ und „Trick 17 Pockezz“
+- **Verlag:** frechverlag, Stuttgart (Marke TOPP)
+- **Jahre:** ab 2015 (Küche 10.08.2015; Alltagstipps 05.08.2019)
+- **Bände (Auswahl):** Küche (978-3-7724-7468-2, 16,2 × 21 cm), Alltagstipps (978-3-7724-7009-7, 416 S., 15,9 × 20,8 cm, Taschenbuch), Camping & Outdoor (mit Kapitel „Survival-Hacks“), Nachhaltig leben (2019), Schwangerschaft & Baby (2017, gebunden), Pockezz Auto, kompakt Fahrrad und E-Bike, kompakt Camperausbau
+- **Sammelband:** „Trick 17. 1000 geniale Lifehacks, die dir den Tag retten“ (2019, gebunden, laut eBay-Angebot 368 S.)
+- **Cover-Suchlink:** [Google-Bildersuche „Trick 17“ 1000 Lifehacks](https://www.google.com/search?tbm=isch&q=%22Trick+17%22+%221000+geniale+Lifehacks%22)
+- **Selbst angesehen:** Amazon-Seiten von Küche und Alltagstipps (Maße, Datum, Verlag) und beide Cover (`vp_dl/t17_alltag.jpg`: dunkelgrau mit Foto eines Eis; `vp_dl/t17_kueche.jpg`: Holz-Hintergrund mit Fotos).
+- **Was passt:** Derselbe Obertitel auf jedem Band, viele Lebensbereiche, Tipps und Tricks bis hin zu Survival-Hacks, und ein Sammelband mit genau „1000“ im Titel (also „1000“ und „Best of“ in einem).
+- **Was nicht passt:** Erst ab 2015. Fotos statt Piktogramm-Figuren, hochkant statt quadratisch, nicht orange. Der Sammelband ist gebunden.
+- **Belege:** [eBay 1000 geniale Lifehacks](https://www.ebay.de/p/14042124451), [lesejury Alltagstipps](https://www.lesejury.de/benjamin-behnke/buecher/trick-17-alltagstipps/9783772470097), [lesejury Küche](https://www.lesejury.de/kai-daniel-du/buecher/trick-17-kueche/9783772474682), [eBay Nachhaltig leben](https://www.ebay.de/p/14042134429), [eBay Schwangerschaft & Baby](https://www.ebay.de/p/241035898), amazon.de/dp/3772470092 und /3772474683
+
+### 5. 1000 Dinge selbst gebaut – 7 Punkte
 
 - **Verlag:** Urania, Leipzig (DDR)
 - **Jahre:** 11. Auflage 1984
@@ -133,7 +147,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Ein Einzelband, ein Heimwerkerbuch, aus der DDR und von 1984; die Bindung ist nicht belegt.
 - **Belege:** [DDB](https://www.deutsche-digitale-bibliothek.de/item/TP3WKUXJYIF7XU3SENZDR2IYYSEYYTN3?lang=en)
 
-### 5. Trickkiste: 1000 Langeweile-Killer-Tips – 6 Punkte
+### 6. Trickkiste: 1000 Langeweile-Killer-Tips – 6 Punkte
 
 - **Verlag:** Ravensburger Taschenbuch Bd. 1819, Lizenz von Loewe, Bindlach
 - **Jahre:** 1992
@@ -143,7 +157,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Ein Einzelband im kleinen Hochformat (18 cm, 251 S.) mit Beschäftigungsideen statt Notfällen. Dass es ein Bilderbuch ist, ist nicht belegt.
 - **Belege:** [DDB](https://www.deutsche-digitale-bibliothek.de/item/JOFLJLV6DSZOU7TKZHIGK65EVY6SC3Q7)
 
-### 6. Ich kann alles! Das Handbuch für Jungs / Das Handbuch für Mädchen – 6 Punkte
+### 7. Ich kann alles! Das Handbuch für Jungs / Das Handbuch für Mädchen – 6 Punkte
 
 - **Verlag:** Fischer Taschenbuch, Neuausgabe bei Anaconda. Original: Buster Books, „The Boys' Book“ und „The Girls' Book“.
 - **Jahre:** Deutsch 2007, Neuausgabe 2017
@@ -153,7 +167,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Nur zwei Bände, viel Text, einfache Zeichnungen statt Piktogrammen.
 - **Belege:** [lehmanns (Jungs)](https://www.lehmanns.ch/media/87224390), [lehmanns (Mädchen)](https://www.lehmanns.ch/media/87253055)
 
-### 7. Wie überlebe ich …? (Francine Oomen) – 6 Punkte
+### 8. Wie überlebe ich …? (Francine Oomen) – 6 Punkte
 
 - **Verlag:** Ravensburger
 - **Jahre:** Deutsch 2007–2013
@@ -161,7 +175,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Jugendromane mit Comiczeichnungen, kein Bilderbuch mit Anleitungen.
 - **Belege:** [dewiki](https://dewiki.de/Lexikon/Francine_Oomen)
 
-### 8. 1001 tolle Tips – 6 Punkte
+### 9. 1001 tolle Tips – 6 Punkte
 
 - **Verlag:** Bastei-Lübbe, Reihe Ratgeber (Bd. 66260)
 - **Jahre:** 1996
@@ -169,7 +183,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Ein Text-Ratgeber und ein Einzelband.
 - **Belege:** nur Suchtreffer (nachtrag-3.json)
 
-### 9. How To: Absolutely Everything You Need to Know, Fully Illustrated – 6 Punkte
+### 10. How To: Absolutely Everything You Need to Know, Fully Illustrated – 6 Punkte
 
 - **Verlag:** Chronicle Books, USA
 - **Jahre:** 2004
@@ -178,7 +192,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was nicht passt:** Nur englisch, ein Einzelband, Bilder im Retro-Stil.
 - **Belege:** [Powell's](https://www.powells.com/book/how-to-absolutely-everything-you-need-to-know-fully-illustrated-9780811840859)
 
-### 10. SOS – Wie macht man das? Was man wirklich können muss! – 5 Punkte
+### 11. SOS – Wie macht man das? Was man wirklich können muss! – 5 Punkte
 
 - **Verlag:** Compact Verlag (Logo „compact via“; ISBN-Präfix 3-8174). Die Vorrunde nannte hier Circon.
 - **Jahre:** 2010
@@ -188,7 +202,7 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Was passt:** Alltag und Notfälle, zum Beispiel Krawatte binden, Knöpfe annähen, Wolken lesen, stabile Seitenlage.
 - **Was nicht passt:** Ein Einzelband, hochkant, blau statt orange, keine Reihe.
 
-### 11 bis 17 (schwach)
+### 12 bis 18 (schwach)
 
 - **Spaß mit Tricks und Tips** (Freitag/Köthe, Nürnberg 1989, 111 S., illustriert, ISBN 3-7886-0750-5; Präfix 3-7886 = Tessloff): Nur ein Band. Format und Bildstil sind unbekannt. Beleg: [TMW-Katalog](https://webopac.technischesmuseum.at/Details/fullCatalogue/17601).
 - **Das Wie-Buch / Das Was-Buch** (Knesebeck 2007, 978-3-89660-436-1, 31 × 17 cm): Wissensfragen statt Tipps.
@@ -197,6 +211,28 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Das 1000 Dinge-Suchspaßbuch** (978-3-480-24172-9): ein Suchbuch für Kleinkinder.
 - **1000 tolle Tips für die Familie** (978-3-466-30387-8, 16 cm): ein kleiner Text-Ratgeber.
 - **1000 Haushaltstipps** (Weltbild 2011, 978-3-8289-4251-6): zu spät, nur Haushalt.
+
+## Vollständigkeitsprüfung (Runde 4, 29.11.2026)
+
+Ziel: Wege absuchen, die in den Runden 1 bis 3 fehlten. Ergebnis: Nichts verdrängt „So geht das!“. Neu bewertet ist nur „Trick 17“ (Platz 4).
+
+| Weg | Was gesucht | Ergebnis |
+|---|---|---|
+| 1 | „So geht das!“ als Sammel-, Doppel- oder Sonderband mit „1000 Dinge“ | nichts; nur der Grundband „500 Dinge“ (eBay, DDB) |
+| 2 | „Show Me How“-Sammelband mit 1000 Dingen oder „Best of“ (englisch) | nichts |
+| 3 | weitere Tchibo-Sonderauflagen („Exklusive Sonderauflage für Tchibo“) | nur ein Pixi-Buch (Carlsen 2015); kein weiterer Moewig-Titel |
+| 4 | Weltbild-, Club-Bertelsmann- und Lizenzausgaben von „Das ultimative Anleitungsbuch“ | nichts |
+| 5 | Nachbar-ISBNs 978-3-86803-453/454/456/457 bei Amazon | 454-7 = „Liebe & Lifestyle“ (schon bekannt); die anderen ohne Treffer |
+| 6 | Kiosk- und Supermarktverlage (Schwager & Steinlein, Xenos, Lingen, Trötsch, Compact, Garant, Tandem) mit Reihe „Tipps & Tricks“ | nichts; Einzeltreffer „Superstarke Tricks und Tips“ (ISBN 978-3-439-82136-1, Zaubertricks) |
+| 7 | Micky Maus/Ehapa: Tipps-&-Tricks-Buch oder Sonderheft | nur die Heftrubriken „Maus Tipps“ (bis 2017) und „W.T.T.“ (Witze, Tipps und Tricks); kein Buch |
+| 8 | Moewig-Ratgeber der 1990er | nur Einzelbände („Das Buch der 1000 Haushaltstips“ 1993, „1000 Haushaltstips für Leute mit wenig Zeit“ 1998, „Tricks und Tips für Werkstatt“ 1990) |
+| 9 | „1000 Ideen“, „1000 Sachen“, „1000 Dinge“ als Reihe | nichts Passendes |
+| 10 | Bildanleitungen „fast ohne Text“, Notfall, Reihe | nur wieder „So geht das!“ und Erste-Hilfe-Einzelbücher |
+| 11 | „Trick 17“-Reihe (frechverlag) | neu bewertet, 9 Punkte (siehe Platz 4) |
+| 12 | Englische Suchfragen in der Art von „tip of my tongue“ sowie MetaFilter und Quora | kein passender Thread; nur „Show-How Guides“ (Odd Dot, ab 2020, 48 S.) |
+| 13 | archive.org, Reddit über Pullpush und old.reddit, Google direkt | alle per Proxy gesperrt (403 bzw. keine Verbindung) |
+
+Weiter offen (nur von außen machbar): ein eigener Beitrag von Xander auf r/tipofmytongue oder gutefrage, eine Bildersuche mit einer Innenseite (Google Lens) sowie der DNB-Katalog.
 
 ## Wie ich nachgeprüft habe
 
@@ -224,4 +260,4 @@ Schon ausgeschlossen und nicht bewertet: Schlaue Tips und Tricks mit Tick, Trick
 - **Moewig-Ratgeber der 1990er** (Moewig war ein Kiosk-Verlag, zum Beispiel „Das Buch der 1000 Haushaltstips“, 1993): nicht systematisch durchgesehen.
 - **Bildersuche mit einer Innenseite** (Google Lens, TinEye) und Cover-Vergleich auf booklooker, ZVAB, eBay und Kleinanzeigen: Die Hosts waren nicht erreichbar.
 - **Kiosk-Sonderhefte der 90er**, etwa Sonderbände zu Bravo, Yps oder Micky Maus mit „Tipps & Tricks“, und Club-Ausgaben von Bertelsmann: bisher nicht gezielt gesucht.
-- **archive.org** (Volltext und Cover alter Kinder-Ratgeber): nicht versucht.
+- **archive.org** (Volltext und Cover alter Kinder-Ratgeber): In Runde 4 versucht, aber per Proxy gesperrt.

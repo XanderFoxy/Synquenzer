@@ -641,7 +641,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float hk = smoothstep(0.08, 0.24, span), bb = (bS + bD)*(1.0 - 0.75*hk), bk = clamp(l + bb, mn.x - 0.004, mn.y + 0.004) - l;
   //    kein Saum neben großen Flächen: die Bänder bleiben im Min/Max eines Fensters in Struktur-Größe (Hintergrund neben dem dunklen
   //    Hemd wird nicht heller als der Hintergrund selbst); in Gesicht und Texturen ist das Fenster weit genug für den Kontrast
-  { vec2 w = K(mmW, 2.0).rg, sp = vec2(w.y - w.x); float dw = 0.006 + 0.08*sp.x; bb = clamp(l + bb, w.x - dw, w.y + dw) - l; }
+  { vec2 w = K(mmW, 2.0).rg, sp = vec2(w.y - w.x); float dw = 0.008 + 0.1*sp.x; bb = clamp(l + bb, w.x - dw, w.y + dw) - l; }
   float e = eL + rr*mix(bb, bk, hk);
   // 4) sanfte S-Kurve (Tiefe, kein HDR-Look)
   float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kurve*st*sk*(1.0 - 0.5*Hs);
@@ -920,9 +920,9 @@ function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Ma
  * ziel = örtlicher Kontrast im Motiv gegenüber vorher (Einmessen beim Antippen)
  */
 export const LF_STILE = Object.freeze({
-  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, spreiz: 1.15, ziel: 1.35 },
-  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.15, kurve: 0.12, fuell: 0.55, spreiz: 1.4, ziel: 1.65 },
-  dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, spreiz: 1.5, ziel: 1.9 },
+  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, spreiz: 1.2, ziel: 1.35 },
+  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.15, kurve: 0.12, fuell: 0.55, spreiz: 1.55, ziel: 1.65 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.24, kurve: 0.22, fuell: 0.6, spreiz: 1.7, ziel: 1.9 },
 });
 const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
 const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;

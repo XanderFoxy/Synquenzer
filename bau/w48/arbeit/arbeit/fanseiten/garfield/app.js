@@ -122,14 +122,16 @@
     if (b) b.textContent = zustand === 'leer' || zustand === 'offline' ? 'Im Store suchen' : 'Im Store kaufen';
     if (s) s.textContent = text;
   }
+  // je Knopf genau eine laufende Suche (a._kauf); offline wird beim nächsten Aufklappen neu versucht
   function pruefe(a) {
-    if (a.dataset.kz && a.dataset.kz !== 'offline') return Promise.resolve();
+    if (a._kauf && a.dataset.kz !== 'offline') return a._kauf;
     if (typeof navigator !== 'undefined' && navigator.onLine === false) { zeige(a, 'offline', 'Offline – die Kaufseite lässt sich gerade nicht suchen.'); return Promise.resolve(); }
     zeige(a, 'sucht', 'Sucht die Kaufseite …');
-    return suche(daten(a)).then(function (erg) {
+    a._kauf = suche(daten(a)).then(function (erg) {
       if (erg.u) zeige(a, 'ok', erg.info ? 'Gefunden: ' + erg.info : 'Kaufseite gefunden', erg.u);
       else zeige(a, 'leer', 'Keine genaue Kaufseite gefunden – öffnet die Suche (kann in der Musik-App landen).');
     }, function () { zeige(a, 'offline', 'Kein Netz oder keine Antwort – öffnet die Suche.'); });
+    return a._kauf;
   }
   function vorbereiten(el) {
     Array.prototype.forEach.call((el || document).querySelectorAll('a[data-act="kauf"]'), function (a) { pruefe(a); });

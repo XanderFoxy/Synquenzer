@@ -114,11 +114,13 @@ function tonSvg(plan) {
 function stromPlan(gs, boxD) {
   const reihen = gs.map((g) => {
     const p = pol(g); const w = L.weg(g); const k = L.kabel(g, p, []);
-    const pz = p.wert === 'mitte_plus' ? '+' : p.wert === 'mitte_minus' ? '−' : '?';
+    // PRUEF-RUNDE: bis zur eigenen Messung gestrichelt und „messen“
+    const pz = !L.polBekannt(p) ? '?' : p.wert === 'mitte_plus' ? '+' : '−';
+    const mess = k.messen || k.pruefen;
     if (w.weg === 'usb5') return { g, ziel: 'pb', farbe: FARBE.usbc, text: 'USB 5 V' };
     if (w.weg === 'pd' && w.direkt) return { g, ziel: 'pb', farbe: FARBE.usbc, text: `USB-C ${L.fmt(w.v)} V` };
-    if (w.weg === 'pd') return { g, ziel: 'pb', farbe: FARBE.strom, text: k.messen ? `PD ${L.fmt(w.v)} V · erst messen` : `PD-Trigger ${L.fmt(w.v)} V Mitte ${pz}`, dash: k.messen ? '6 4' : null };
-    if (w.weg === 'stepup') return { g, ziel: 'pb', farbe: FARBE.step, text: k.messen ? `Step-up ${L.fmt(w.v)} V · messen` : `Step-up ${L.fmt(w.v)} V Mitte ${pz}`, dash: k.messen ? '6 4' : null };
+    if (w.weg === 'pd') return { g, ziel: 'pb', farbe: FARBE.strom, text: k.messen ? `PD ${L.fmt(w.v)} V · erst messen` : `PD ${L.fmt(w.v)} V Mitte ${pz}${k.pruefen ? ' · messen' : ''}`, dash: mess ? '6 4' : null };
+    if (w.weg === 'stepup') return { g, ziel: 'pb', farbe: FARBE.step, text: k.messen ? `Step-up ${L.fmt(w.v)} V · messen` : `Step-up ${L.fmt(w.v)} V Mitte ${pz}${k.pruefen ? ' · messen' : ''}`, dash: mess ? '6 4' : null };
     if (w.weg === 'ac' && g.batterie) return { g, ziel: 'bat', farbe: FARBE.gut, text: 'Batterien: ' + g.batterie };
     if (w.weg === 'unklar') return { g, ziel: 'pb', farbe: FARBE.strom, text: 'erst Typenschild lesen', dash: '6 4' };
     return { g, ziel: 'ac', farbe: FARBE.ac, text: 'Netzteil an 230 V', dash: '6 4' };

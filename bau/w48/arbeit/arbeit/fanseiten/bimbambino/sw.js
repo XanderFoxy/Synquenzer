@@ -1,8 +1,8 @@
 /* Fanseiten-Kern – Offline-Speicher. VERSION und DATEIEN setzt der Bau (bau-werkzeug/baue.py) bei jeder Fassung neu. */
 'use strict';
-var VERSION = '1.0-cccaa5de';
+var VERSION = '1.0-915d71f8';
 var PRAEFIX = 'fanseite-bimbambino-';
-var DATEIEN = ["./", "index.html", "stil.css?v=1.0-cccaa5de", "app.js?v=1.0-cccaa5de", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/alle.json", "daten/kurioses.json", "daten/macher.json", "daten/quellen.json", "daten/sendeplatz.json", "daten/serien.json", "daten/steckbrief.json", "daten/videos.json", "daten/weisstdu.json", "daten/zeitleiste.json", "schrift/fredoka.woff2"];
+var DATEIEN = ["./", "index.html", "stil.css?v=1.0-915d71f8", "app.js?v=1.0-915d71f8", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/alle.json", "daten/kurioses.json", "daten/macher.json", "daten/quellen.json", "daten/sendeplatz.json", "daten/serien.json", "daten/steckbrief.json", "daten/videos.json", "daten/weisstdu.json", "daten/zeitleiste.json", "schrift/fredoka.woff2"];
 var BILDER = PRAEFIX + 'fotos';
 var MAX_BILDER = 80;
 

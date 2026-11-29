@@ -149,7 +149,7 @@ async function geraetWaehlen(p, text, id) {
     await p2.click('#nav button[data-b="signal"]');
     await p2.waitForSelector('.signal-svg');
     const svgs = await p2.$$eval('.signal-svg', (s) => s.map((x) => x.getAttribute('aria-label')));
-    pruef(svgs.length === 2 && /Perform-VK/.test(svgs[0]) && /PD-Trigger 12 V Mitte −/.test(svgs[1]), 'Signalweg: Ton + Strom getrennt, Perform-VK mit PD 12 V Mitte −');
+    pruef(svgs.length === 2 && /Perform-VK/.test(svgs[0]) && /PD 12 V Mitte − · messen/.test(svgs[1]), 'Signalweg: Ton + Strom getrennt, Perform-VK mit PD 12 V Mitte −');
     const liste = await p2.$eval('#b-signal details', (e) => e.textContent);
     pruef(/Mikrofon → XLR → Perform-VK → XLR → RØDECaster Pro II/.test(liste), 'Mikrofon → XLR → Perform-VK → XLR → Mischpult');
     pruef(/RØDECaster Pro II → XLR \(Main Out → Line In\) → Mackie Thump GO/.test(liste), 'Mischpult → XLR → gewählte Box');

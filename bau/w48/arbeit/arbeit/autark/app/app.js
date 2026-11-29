@@ -3,7 +3,7 @@ import * as L from './logik.js';
 import { IC, geraetSym, polSymbol, messBild, LOGO } from './symbole.js';
 import * as speicher from './speicher.js';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 
 // ---------- Zustand ----------
 export const Z = { ids: [], gem: {}, box: null, tab: 'setup', w: {}, aus: {}, stunden: 3, handy: false, einkauf: '', eigen: {}, ruhig: false, haupt: null, bf: {}, vorher: null };
@@ -66,8 +66,10 @@ export function warnHtml(w) {
 const LEDKL = { sicher: '', gemessen: '', wahrscheinlich: 'gelb', unsicher: 'rot' };
 export function polMarke(g, p = pol(g)) {
   if (!p.hohl) return `<span class="marke blau">${esc(L.POL[p.wert] || '–')}</span>`;
+  // PRUEF-RUNDE: „nicht belegt“ zeigt nie einen nackten Wert, nur „Mitte + ?“
   const kl = p.wert == null ? 'rot' : (LEDKL[p.sicherheit] ?? 'gelb');
-  return `<span class="marke ${kl || 'gut'}"><span class="led ${kl}"></span>${esc(p.wert ? L.POL[p.wert] : 'unbekannt')}</span>`;
+  const txt = !p.wert ? 'unbekannt' : L.POL[p.wert] + (p.sicherheit === 'unsicher' ? ' ?' : '');
+  return `<span class="marke ${kl || 'gut'}"><span class="led ${kl}"></span>${esc(txt)}</span>`;
 }
 
 // ---------- Dialog ----------
@@ -179,7 +181,7 @@ function geraetKarte(g) {
         <p class="klein"><b>Beleg Polarität:</b> ${esc(g.polaritaet_beleg || '–')}</p>
         ${g.hinweis ? `<div class="warn info">${IC.info}<div>${esc(g.hinweis)}</div></div>` : ''}
         ${k.typen.length ? `<h4>Passender Kabeltyp</h4>${typChips(k.typen)}` : ''}
-        ${pr.passt.length ? `<h4>Geprüfte Produkte, die passen</h4>${pr.passt.map((x) => prodZeile(x.p, x.text, 'gut')).join('')}` : ''}
+        ${pr.passt.length ? `<h4>Geprüfte Produkte</h4><p class="klein leise">Gelb = passt nur mit Bedingung (meist: erst messen).</p>${pr.passt.map((x) => { const r = L.pruefe(x.p, g, p); return prodZeile(x.p, r.text, r.stufe === 'passt' ? 'gut' : r.stufe === 'nein' ? 'rot' : 'gelb'); }).join('')}` : ''}
         ${pr.nicht.length ? `<h4>Nicht nehmen</h4>${pr.nicht.map((x) => prodZeile(x.p, x.text, 'rot')).join('')}` : ''}
         <div class="foto-platz"></div>
         <h4>Quellen</h4>${quelleListe(g.quellen)}${g.hersteller_link ? `<p class="klein leise">Hersteller:</p>${linkHtml(g.hersteller_link)}` : ''}
@@ -214,6 +216,8 @@ function setupWarnungen(gs) {
   }
   const messen = hohl.filter((x) => x.p.wert == null || x.p.sicherheit === 'unsicher').map((x) => x.g.modell);
   if (messen.length) w.push({ stufe: 'rot', text: `Erst messen: ${messen.join(', ')}. Ohne Messung kein Kabel einstecken.` });
+  const haendler = hohl.filter((x) => x.p.wert != null && x.p.sicherheit === 'wahrscheinlich' && L.weg(x.g).weg !== 'usb5').map((x) => x.g.modell);
+  if (haendler.length) w.push({ stufe: 'gelb', text: `Polarität nur von Händlern belegt: ${haendler.join(', ')}. Vor dem ersten Einstecken am Gerät ablesen und das Kabel messen.` });
   const ac = gs.filter((g) => L.weg(g).weg === 'ac').map((g) => g.modell);
   if (ac.length) w.push({ stufe: 'gelb', text: `Nicht per USB: ${ac.join(', ')} – Batterien oder Powerstation mit 230 V.` });
   if (gs.length >= 2) w.push({ stufe: 'info', text: 'Mehrere Geräte an einer Powerbank: alles vor dem Auftritt einstecken, nichts umstecken. Brummt es, Geräte auf zwei Banken verteilen oder einen Ground-Loop-Isolator in die Audioleitung.' });
@@ -226,14 +230,14 @@ function zettel(gs) {
   let messen = false; let tips = 0;
   for (const g of gs) {
     const p = pol(g); const k = L.kabel(g, p, PROD.typen);
-    if (k.messen) messen = true;
+    if (k.messen || k.pruefen) messen = true;
     if (k.weg.weg === 'usb5') add('usb5-' + (g.stecker || ''), 'USB-Kabel passend zum Gerät', `Stecker: ${g.stecker || 'prüfen'}`, null);
     else if (k.weg.weg === 'pd' && k.weg.direkt) add(k.schluessel, `USB-C-Kabel 3 A (C auf C)`, `für ${fmtStufe(k.weg.v)} PD`, k.typen[0]);
     else if (k.weg.weg === 'pd' || k.weg.weg === 'stepup') { add(k.schluessel, k.titel, k.messen ? 'erst nach der Messung kaufen' : '', k.typen.length === 1 ? k.typen[0] : null); if (k.weg.weg === 'pd') tips++; }
     else if (k.weg.weg === 'ac') add('ac', 'Batterien oder Powerstation (230 V)', '', null);
     else add('unklar', 'Erst Typenschild ablesen', '', null);
   }
-  if (messen) add('mm', 'Multimeter (Gleichspannung)', 'für die Polaritäts-Prüfung', null);
+  if (messen) add('mm', 'Multimeter (Gleichspannung)', 'jedes neue Hohlstecker-Kabel vor dem Einstecken messen', null);
   const z = [...posten.values()];
   return `<ul class="zettel">${z.map((e) => `<li><span class="anz">${e.n}×</span><div class="n"><b>${esc(e.titel)}</b>${e.sub ? `<small>${esc(e.sub)}</small>` : ''}</div>
     ${e.typ ? `<button type="button" class="btn klein rand" data-aktion="suchbegriff" data-text="${esc(L.suchbegriff(e.typ))}" aria-label="Suchbegriff kopieren">${IC.kopie}</button>` : ''}</li>`).join('')}</ul>
@@ -282,7 +286,7 @@ export function zeigeSetup() {
     <div class="karte case" id="zettel" style="margin-top:12px"><h3>Einkaufszettel fürs Setup</h3><p class="klein leise">Gattungen statt Marken – „Suchbegriff“ kopiert den Text für jeden Shop.</p>${zettel(gs)}</div>
     ` : `<div class="karte leer"><span>${geraetSym('mischpult')}</span><p><b>Noch keine Geräte gewählt.</b></p><p class="leise klein">Suche oben nach deinem Mischpult, Synth oder Effektgerät.</p>
       <button type="button" class="btn" data-aktion="beispiel">${IC.plus}Beispiel-Setup ansehen</button></div>`}
-    <p class="klein leise">Polarität nie raten: „vom Hersteller belegt“ ist sicher, „nur Händlerangaben“ einmal messen, „nicht belegt“ immer messen. Alle Angaben ohne Gewähr – Stand der Daten ${esc(GER_STAND)}.</p>`;
+    <p class="klein leise">Polarität nie raten: „nicht belegt“ – ohne Messung nie einstecken. „Nur Händlerangaben“ – am Gerät ablesen und messen. „Vom Hersteller belegt“ – Symbol am Gerät einmal ansehen. Jedes neue Kabel vor dem ersten Einstecken messen. Alle Angaben ohne Gewähr – Stand der Daten ${esc(GER_STAND)}.</p>`;
   const s = $('#suche', el);
   s.addEventListener('input', () => { suchText = s.value; $('#treffer-platz', el).innerHTML = trefferHtml(); });
 }
@@ -301,9 +305,12 @@ function polCheck(id) {
     return;
   }
   const v = g.spannung_v != null ? L.fmt(g.spannung_v) : '?';
-  const bekannt = p.wert === 'mitte_plus' || p.wert === 'mitte_minus';
+  const bekannt = L.polBekannt(p);
   dialogAuf(`Polaritäts-Check: ${g.modell}`, `
-    <p>${bekannt ? `Dieses Gerät braucht <b>${esc(L.POL[p.wert])}</b> (${esc(L.SICHER[p.sicherheit] || '')}).` : '<b>Polarität nicht belegt.</b> Erst am Gerät oder Original-Netzteil ablesen – oder messen.'}</p>
+    <p>${!bekannt ? '<b>Polarität nicht belegt.</b> Erst am Gerät oder Original-Netzteil ablesen – oder messen.'
+      : p.sicherheit === 'gemessen' ? `Selbst gemessen: <b>${esc(L.POL[p.wert])}</b>.`
+      : p.sicherheit === 'sicher' ? `Laut Hersteller braucht dieses Gerät <b>${esc(L.POL[p.wert])}</b>. Symbol am Gerät trotzdem einmal ansehen.`
+      : `Laut Händlern (nicht vom Hersteller bestätigt) braucht dieses Gerät <b>${esc(L.POL[p.wert])}</b>. Vor dem ersten Einstecken am Gerät ablesen.`}</p>
     <h4>1 · Am Gerät: Symbol lesen</h4>
     ${polSymbol(bekannt ? p.wert : null)}
     <p class="klein leise">Neben der Buchse oder auf dem Original-Netzteil. Der Punkt in der Mitte zeigt zur Polarität der Mitte.</p>
