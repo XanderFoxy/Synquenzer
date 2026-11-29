@@ -510,11 +510,11 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
   // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
   //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel).
-  //    0.9.1: Die Kurve wirkt auf das LICHT (kantenerhaltende Basis der Licht-Karte, b2), nicht auf jedes Pixel: Haut-Struktur,
-  //    Haare und Rauschen behalten ihren örtlichen Kontrast (kein Aufrauen im Low-Key, kein Verflachen im High-Key).
+  //    0.9.1: Die Kurve liest die Helligkeit leicht geglättet (feinstes Band G1, ≈ 1 px): Bildrauschen wird im Low-Key nicht
+  //    aufgeraut, an Kanten entsteht kein Saum (eine breitere Basis gäbe dunkle Ränder an Gesicht/Schultern).
   // Akzente nur dort, wo sie deutlich dunkler als die hellen Motiv-Töne sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
   float akz = Ak*smoothstep(0.08, 0.22, kod1(anker.x) - l);
-  float xb = mitKarte == 1 ? log2(max(lin1(clamp(k.a, 0.0, 1.0)), 1e-7)/anker.x) : x;
+  float a1 = F(G1), xb = log2(max(lin1(clamp(a1, 0.0, 1.0)), 1e-7)/anker.x);
   if (modus == 1) x -= st*lk.x*sp(-xb)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
   if (modus == 2) x += st*lk.x*sp(-xb)*(1.0 - 0.8*akz);
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
@@ -528,7 +528,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 3) Formen modellieren (kantenerhaltende Bänder der Licht-Karte): Lichter der Formen heben, Schatten vertiefen
   if (mitKarte == 1) e += st*wO*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs))*(modus == 2 ? mix(0.6, 1.0, Mo) : 1.0);
   // 4) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
-  float a1 = F(G1), a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
+  float a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
   float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.65*smoothstep(0.2, 0.6, span));
   e += clamp(l + det, mn.x - dk, mn.y + dk) - l;

@@ -24,3 +24,4 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
   * Doppelungen neu<->neu: aelteste A1~rv A1; aelteste A16 (Tahrif) ~ rv A15–A17; aelteste A18 ~ rv A12/A18; rv A2/A3 ~ aelteste A2/A4–A7 + vorgeschichte -> kürzen mit Verweisen
   * OK geprüft: P52 "nearer to 200" (Rylands), Pali Nepal 8./9. Jh., Burma 5./6. Jh., Tabari/Ezra (Adang), Ibn Hazm Esra, al-Qasim ar-Rassi
 - wissen_der_antike A1–A7 gelesen: alles stimmig (MUL.APIN 686, Tagebücher 652, Pesachim 94b, Chagiga 12b, Almagest, Decharneux 2023, Tabatabaʾi/Mirsadri 2016)
+- wissen_der_antike A8–A21 gelesen: stimmig. Galen 'verboten' durch Wikipedia gedeckt. Prüfen: Doppelung A15 (40 Tage/Nidda) mit wissenschaft Embryo(2)
