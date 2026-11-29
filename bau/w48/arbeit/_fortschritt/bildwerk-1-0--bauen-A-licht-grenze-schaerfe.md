@@ -26,3 +26,5 @@ Tests: scratchpad/bw-test/a10/ (neu)
   nächster Schritt: 12-MP-Messung aller 4 Szenen (läuft im Hintergrund: bw-test/a10/mess-a-lf.json), parallel app.js (Grenze, Knopf, Lupe)
 - 14:35 LF 12 MP (mess-a-lf.json): plastisch lok32 Porträt 1,53 / Ganzkörper 1,43 / Landschaft 1,48 / Gegenlicht 1,09; Umkehr ≤ 2,9 ‰, Clip 0. Neu: Tonwert-Spreizung (Platz bis Weiß/Schwarz, punktweise), Aufhellen ohne Maske nur Gesicht (Wand hautfarben!), Haut −22…−35 %.
   Offen LF: Gegenlicht schwach (Himmel lässt keinen Platz), Ganzkörper aura +8 (breiter Spot). Jetzt: app.js.
+- 14:55 app.js gepatcht (bausteine/app-patch.py): Grenze (GZ, grenzeLauf, grenzBereichSuchen, setzeRegler-Anschlag), Knopf „Licht formen“ ganz oben im Auto-Modus (feld lform/kunst), Lupe (zeigeLupe), Vorschläge als Schalter, ladeBitmap verwirft Prüfung. grenze.js: pruefungFuer ignoriert reine Farb-/Effekt-Regler.
+  Offen: modi.js lichtformAuto + Schärfe-Lupe, regler.js h.grenze, labor.js Bildmaßstab-Bänder, CSS, sw.js, README, Tests.

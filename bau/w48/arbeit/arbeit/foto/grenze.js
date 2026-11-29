@@ -132,11 +132,16 @@ export function pruefArt(s) {
   if (['mehrband', 'schaerfe'].includes(s.art)) return 'clip';
   return null;   // Looks, Effekte, Hintergrund, Haarfarbe, Retusche: gewollte Gestaltung – bleiben in der Kette, werden aber nicht begrenzt
 }
+/** Regler-Werte, die Tonwerte bewegen (Farbe, Vignette, Korn, Schärfe usw. sind gewollte Gestaltung und lösen keine Prüfung aus). */
+export const TON_REGLER = Object.freeze(['belichtung', 'kontrast', 'lichter', 'tiefen', 'weiss', 'schwarz', 'kurve', 'klarheit', 'dunst']);
 /** Welche Prüfung braucht die Änderung von alt zu neu? → null | 'voll' | 'clip' */
 export function pruefungFuer(alt, neu) {
-  const m = new Map((alt || []).map((s) => [s.id, JSON.stringify(s)])); let art = null;
+  const m = new Map((alt || []).map((s) => [s.id, s])); let art = null;
   for (const s of neu || []) {
-    if (m.get(s.id) === JSON.stringify(s)) continue;
+    const a = m.get(s.id);
+    if (a && JSON.stringify(a) === JSON.stringify(s)) continue;
+    if (a && s.art === 'regler' && a.an === s.an && a.deckkraft === s.deckkraft && JSON.stringify(a.maske) === JSON.stringify(s.maske)
+      && TON_REGLER.every((k) => JSON.stringify(a.params?.[k]) === JSON.stringify(s.params?.[k]))) continue;   // nur Farbe/Effekte geändert
     const p = pruefArt(s); if (p === 'voll') return 'voll'; if (p === 'clip') art = 'clip';
   }
   return art;

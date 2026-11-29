@@ -494,7 +494,7 @@ export async function starte(wurzel, opts = {}) {
 
   // ---------- Öffnen ----------
   async function ladeBitmap(bitmap, doc, { neu = true } = {}) {
-    z.bitmap?.close?.(); z.bitmap = bitmap;
+    grenzeVerwerfen(); lupeZu(); z.bitmap?.close?.(); z.bitmap = bitmap;
     await pipeline.ladeQuelle(bitmap, { farbraum: doc.quelle.farbraum });
     z.doc = doc; z.ansicht = { zoom: 1, mitteX: 0.5, mitteY: 0.5 }; z.vergleich = 'nachher'; z.randVorschlag = null;
     if (neu) { vergangen.length = 0; zukunft.length = 0; letzterSchluessel = null; }

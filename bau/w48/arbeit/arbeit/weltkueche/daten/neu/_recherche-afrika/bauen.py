@@ -95,7 +95,9 @@ for iso in REIHENFOLGE:
             k2["quelle"] = " ".join(x.rpartition('|')[2] if isinstance(x, str) else x.get('url', '') for x in k2["quelle"])
         kor.append(k2)
     neue = [gericht(g, f'{iso}/{g.get("name","?")}') for g in d.get("neue_gerichte", [])]
-    if not ref["schon_vorhanden"] and not any(n["name"] == ref["name_des_gerichts"] for n in neue):
+    if r.get("verweis"):
+        ref["verweis"] = r["verweis"]
+    if not ref["schon_vorhanden"] and not ref.get("verweis") and not any(n["name"] == ref["name_des_gerichts"] for n in neue):
         fehler.append(f'{iso}: Referenz {ref["name_des_gerichts"]} weder vorhanden noch unter neuen Gerichten (Name exakt gleich)')
     laender.append({"land": d["land"], "iso2": iso, "referenz": ref, "korrekturen": kor,
                     "neue_gerichte": neue, "weltberuehmt_vorhandene": d.get("weltberuehmt_vorhandene", [])})

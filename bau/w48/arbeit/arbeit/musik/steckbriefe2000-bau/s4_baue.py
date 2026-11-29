@@ -39,6 +39,12 @@ H.GENRE.update({'trap': 'Trap', 'cloud rap': 'Cloud-Rap', 'emo rap': 'Emo-Rap', 
                 'garage rock revival': 'Garage-Rock-Revival', 'post-punk revival': 'Post-Punk-Revival', 'indie rock': 'Indie-Rock', 'dance-punk': 'Dance-Punk',
                 'gothic metal': 'Gothic Metal', 'love metal': 'Love Metal', 'thrash metal': 'Thrash Metal', 'neue deutsche härte': 'Neue Deutsche Härte'})
 
+H.LAND.update({'Guyana': 'Guyana', 'Saint Vincent and the Grenadines': 'St. Vincent und die Grenadinen', 'Iceland': 'Island', 'Colombia': 'Kolumbien', 'Romania': 'Rumänien',
+    'Lithuania': 'Litauen', 'Somalia': 'Somalia', 'Morocco': 'Marokko', 'Cuba': 'Kuba', 'Mexico': 'Mexiko', 'New Zealand': 'Neuseeland', 'Kosovo': 'Kosovo', 'Albania': 'Albanien',
+    'Russia': 'Russland', 'Ukraine': 'Ukraine', 'Turkey': 'Türkei', 'Iran': 'Iran', 'Bulgaria': 'Bulgarien', 'Moldova': 'Moldau', 'Portugal': 'Portugal', 'Croatia': 'Kroatien',
+    'Barbados': 'Barbados', 'South Africa': 'Südafrika', 'Ghana': 'Ghana', 'Samoa': 'Samoa', 'Kazakhstan': 'Kasachstan', 'Japan': 'Japan', 'United States': 'USA', 'U.S': 'USA'})
+H.US_STAAT.update({'North Carolina', 'Kentucky', 'Wisconsin', 'Arizona', 'Nevada', 'Colorado', 'Utah', 'North Dakota', 'Oregon', 'Louisiana', 'Kansas', 'Iowa', 'Nebraska',
+    'Arkansas', 'New Mexico', 'Hawaii', 'Alaska', 'Delaware', 'Idaho', 'Maine', 'Montana', 'New Hampshire', 'Rhode Island', 'South Dakota', 'Vermont', 'West Virginia', 'Wyoming', 'Washington, D.C.'})
 def wurl(lang, t): return f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(t.replace(' ', '_'), safe="()_,'!-.:&")
 def gleicher_titel(a, b):
     a, b = norm(titel_sauber(a)), norm(titel_sauber(b))
@@ -130,6 +136,7 @@ def erster_hit(x, f):
             if u and u not in urls: urls.append(u)
     return eh, urls
 
+OHNE_ORIGIN = {'Band Aid 30 Germany', 'French Affair', 'Huntr/x', 'Haiducii', 'Camila Cabello', 'The Avener'}
 LAENDER = ('Vereinigtes Königreich', 'Vereinigte Staaten', 'USA', 'Deutschland', 'Großbritannien', 'England', 'Schweden', 'Italien', 'Frankreich', 'Kanada',
            'Niederlande', 'Belgien', 'Österreich', 'Schweiz', 'Australien', 'Dänemark', 'Norwegen', 'Irland', 'Schottland', 'Spanien', 'Finnland', 'Polen')
 def herkunft(x, f):
@@ -143,6 +150,15 @@ def herkunft(x, f):
         hk = re.sub(r'\[.*?\]', '', hk); hk = re.sub(r'\((?:[^()]*(?:heute|damals|now|formerly|\d)[^()]*)\)', '', hk)
         hk = re.sub(r'\s+,', ',', re.sub(r'\s+', ' ', hk)).strip(' ,;/')
         hk = re.sub(r',\s*(England|Schottland|Wales), Großbritannien$', r', \1', hk)
+    if hk:
+        for m in re.findall(r'\(([^()]+)\)', hk):
+            if hk.replace('(' + m + ')', '').count(m) >= 1: hk = re.sub(r'\s*\(' + re.escape(m) + r'\)', '', hk)
+    # Solokuenstler: Ort, an dem die Karriere begann (en-Infobox "origin"), wenn er vom Geburtsort abweicht
+    o = e.get('origin')
+    if hk and o and not b.get('herkunft') and x['name'] not in OHNE_ORIGIN:
+        ho = herkunft_en(o)
+        if ho and ',' in ho and ho.split(',')[0].strip() not in hk:
+            hk = f"{hk} (Karrierestart: {ho})"
     return HERKUNFT_FIX.get(x['name'], hk or None)
 
 def aktiv(x, f):
@@ -153,15 +169,20 @@ GFIX = {'Independent': 'Indie', 'Christian': 'Christliche Popmusik', 'Folk-pop':
         'Psychedelic soul': 'Psychedelic Soul', 'Electro swing': 'Electro-Swing', 'Bubblegum': 'Bubblegum-Pop', 'Bubblegum pop': 'Bubblegum-Pop', 'German hip hop': 'Deutscher Hip-Hop',
         'Hip-pop': 'Hip-Pop', 'Pop-rap': 'Pop-Rap', 'Hardcore rap': 'Hardcore-Rap', 'Dirty rap': 'Dirty Rap', 'Electronic': 'Elektronische Musik', 'Hip hop': 'Hip-Hop',
         'Elektronische Popmusik': 'Elektropop', 'Electronica': 'Electronica', 'Pop rock': 'Pop-Rock', 'Folk rock': 'Folk-Rock', 'Soft rock': 'Soft Rock', 'Indie pop': 'Indie-Pop',
-        'Contemporary R&B': 'R&B', 'Deutschrap': 'Deutscher Hip-Hop', 'Rap': 'Rap', 'Popmusik': 'Pop', 'Electro-House': 'Electro House', 'Elektro': 'Electro'}
+        'Contemporary R&B': 'R&B', 'Deutschrap': 'Deutscher Hip-Hop', 'Rap': 'Rap', 'Popmusik': 'Pop', 'Electro-House': 'Electro House', 'Elektro': 'Electro',
+        'Electro hop': 'Electro-Hop', 'Sunshine pop': 'Sunshine Pop', 'Heavy metal music': 'Heavy Metal', 'Sea shanty': 'Shanty', 'Acoustic': 'Akustik', 'German rap': 'Deutscher Hip-Hop',
+        'Neo blues': 'Neo-Blues', 'Garage rock': 'Garage Rock', 'Chipmunk soul': 'Chipmunk Soul', 'Film score': 'Filmmusik', 'Hawaiian': 'Hawaiische Musik', 'Siren jam': 'Siren Jam',
+        'Brazilian bass': 'Brazilian Bass', 'Lithuania bass': None, 'Future rave': 'Future Rave', 'Progressive trance': 'Progressive Trance', 'Tech house': 'Tech House',
+        'Funk metal': 'Funk Metal', 'Chopper rap': 'Chopper-Rap', 'Conscious hip-hop': 'Conscious Hip-Hop', 'Alternative pop': 'Alternative Pop', 'Australian hip-hop': 'Australischer Hip-Hop',
+        'Spoken word': 'Spoken Word', 'Carnival': 'Karnevalsmusik', 'Kölsch': None, 'Jazz rap': 'Jazz-Rap', 'Rock en español': 'Rock en español', 'Comedy rap': 'Comedy-Rap'}
 def stil(x, f):
     if x['name'] in STIL_FIX: return STIL_FIX[x['name']]
     b = f.get('de_band') or {}; e = f.get('en_info') or {}
     sd = []
     for g in re.split(r'\s*\|\s*|,\s*|\s*/\s*|;\s*', b.get('genre') or ''):
-        g = g.strip(' .')
+        g = g.strip(' .*')
         if g and len(g) < 40: sd.append(H.GENRE.get(g.lower(), g[0].upper() + g[1:]))
-    ge = [g for g in re.split(r'\s*\|\s*|\s*/\s*|,\s*', e.get('genre') or '') if g.strip()]
+    ge = [g.strip(' .*') for g in re.split(r'\s*\|\s*|\s*/\s*|,\s*', e.get('genre') or '') if g.strip(' .*')]
     out = list(sd)
     for g in stil_en(ge) if ge else []:
         if len(out) >= 4: break
@@ -171,6 +192,7 @@ def stil(x, f):
     for g in out:
         c = canon(g)
         c = GFIX.get(c, c) if c else c
+        c = c.strip(' *') if c else c
         if c and c not in st and not re.search(r'(?i)list|discograph|^\W*$', c): st.append(c)
     return st[:4]
 

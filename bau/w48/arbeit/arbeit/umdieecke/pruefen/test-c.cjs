@@ -1,4 +1,4 @@
-// Prüflauf Schritt B: node bau-app/test-b.cjs  (eigener kleiner Server auf app/)
+// Prüflauf Schritt C (Buchlook): node pruefen/test-c.cjs  (eigener kleiner Server auf app/)
 const { chromium } = require('/opt/node-tools/node_modules/playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const APP = path.join(__dirname, '..', 'app'), BILD = path.join(__dirname, 'bilder');
@@ -14,7 +14,7 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
   const b = await chromium.launch();
   let alleOk = true;
   const sw = fs.readFileSync(path.join(APP, 'sw.js'), 'utf8');
-  if (!/VERSION = 'ude-3'/.test(sw)) { console.log('FEHL sw.js VERSION nicht ude-3'); alleOk = false; }
+  if (!/VERSION = 'ude-4'/.test(sw) || !/'schritt\.js'/.test(sw)) { console.log('FEHL sw.js VERSION nicht ude-4 oder schritt.js fehlt'); alleOk = false; }
   for (const vp of [{ width: 428, height: 926 }, { width: 926, height: 428 }, { width: 760, height: 1000 }]) {
     const ctx = await b.newContext({ viewport: { width: vp.width, height: vp.height }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
     await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: URL0.slice(0, -1) });
@@ -24,7 +24,7 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
     p.on('pageerror', e => fehler.push('pageerror: ' + e.message));
     p.on('requestfailed', r => fehler.push('request: ' + r.url()));
     p.on('response', r => { if (r.status() >= 400) fehler.push('HTTP ' + r.status() + ' ' + r.url()); });
-    const tag = 'c-' + vp.width + 'x' + vp.height;
+    const tag = 'd-' + vp.width + 'x' + vp.height;
     const breit = async (wo) => { const w = await p.evaluate(() => [document.documentElement.scrollWidth, innerWidth]); if (w[0] > w[1] + 1) throw new Error('waagrechter Überlauf ' + wo + ' ' + w); };
     const klein = async (sel) => {
       const k = await p.evaluate((s) => [...document.querySelectorAll(s)].filter(e => e.offsetParent !== null).map(e => { const r = e.getBoundingClientRect(); return [e.className + ':' + e.textContent.trim().slice(0, 18), Math.round(r.width), Math.round(r.height)]; }).filter(x => x[1] < 44 || x[2] < 44), sel);
@@ -45,7 +45,7 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
       const sp = await p.locator('.appfuss a.spende').getAttribute('href'); if (sp !== 'https://paypal.me/XanderFox') throw new Error('Spende ' + sp);
       if (!/Gib einen Kaffee aus/.test(await p.locator('.appfuss').textContent())) throw new Error('Spendentext');
       if (await p.locator('script[src*="paypal"]').count()) throw new Error('Bezahl-Skript eingebunden');
-      await breit('Start'); await klein('.heute, .wzsuche, .wzk, .quer, .spende'); await bild('1-start');
+      await breit('Start'); await klein('.heute, .wzsuche, .wzk, .quer, .spende, .messer a, .reiter a'); await bild('1-start');
     }, log);
     await schritt('Finder: „Draht biegen“ → Büroklammer (sofort beim Tippen)', async () => {
       await p.locator('.wzsuche').tap(); await p.waitForSelector('#ffq'); await p.waitForSelector('#fferg .paar');
@@ -104,6 +104,37 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
       await klein('#ut-buecher .buch-links a, #ut-buecher .buch-mehr summary'); await bild('6-buecher');
       await p.locator('.erz').first().scrollIntoViewIfNeeded(); await p.locator('.erz').first().tap(); await p.waitForSelector('.k-kopf h1');
       if (!/Die Idee/.test(await p.locator('.v-kniff h3').textContent())) throw new Error('Geschichten-Wörter');
+    }, log);
+    await schritt('Taschenmesser: 6 Werkzeuge in der Leiste, alle erreichbar, Heute = Kniff des Tages', async () => {
+      await p.goto(URL0); await p.waitForSelector('.heute strong');
+      const ziele = await p.$$eval('.messer a', l => l.map(a => a.getAttribute('href')));
+      if (ziele.join(' ') !== '#/finder #/rechner #/kombinator #/suche #/merk #/heute') throw new Error('Leiste ' + ziele.join(' '));
+      await klein('.messer a');
+      const imBild = await p.$$eval('.messer a', l => l.every(a => { const r = a.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight + 1 && r.left >= 0 && r.right <= innerWidth + 1; }));
+      if (!imBild) throw new Error('Werkzeug außerhalb des Bildschirms');
+      const heute = await p.locator('.heute strong').textContent();
+      await p.locator('.messer a[data-wz="heute"]').tap(); await p.waitForSelector('.k-kopf h1');
+      if ((await p.locator('.k-kopf h1').textContent()) !== heute) throw new Error('Heute ' + heute);
+      await p.locator('.messer a[data-wz="suche"]').tap(); await p.waitForSelector('#suchfeld');
+      if ((await p.locator('.messer a.an').getAttribute('data-wz')) !== 'suche') throw new Error('aktives Werkzeug');
+      await p.locator('.messer a[data-wz="merk"]').tap(); await p.waitForFunction(() => /Merkliste/.test(document.title));
+    }, log);
+    await schritt('Was ist da? (Kombinator als eigenes Werkzeug): Mehl + Ei + Milch → Pfannkuchen', async () => {
+      await p.locator('.messer a[data-wz="kombinator"]').tap(); await p.waitForSelector('#kbchips .chip');
+      for (const z of ['Mehl', 'Ei', 'Milch']) await p.locator('#kbchips [data-z="' + z + '"]').tap();
+      await p.waitForFunction(() => /Pfannkuchen/.test(document.getElementById('kbtreffer').textContent));
+      await breit('Kombinator'); await klein('#kbchips .chip, #kbtreffer a.zeile'); await bild('7-kombinator');
+      for (const z of ['Mehl', 'Ei', 'Milch']) await p.locator('#kbchips [data-z="' + z + '"]').tap();
+    }, log);
+    await schritt('Schrittbilder: jede Kniff-Karte hat Kopfbild + ein nummeriertes Bild je Schritt', async () => {
+      await p.goto(URL0 + '#/n/kueche/k01'); await p.waitForSelector('.k-kopf svg.kopfbild');
+      const r = await p.evaluate(() => [document.querySelectorAll('.schritte li').length, document.querySelectorAll('.schritte li svg.sb').length,
+        [...document.querySelectorAll('.schritte li svg.sb')].map(s => s.getAttribute('data-akt') + '/' + s.getAttribute('data-ger')).join(' ')]);
+      if (!r[0] || r[0] !== r[1]) throw new Error('Schritte/Bilder ' + r);
+      if (!/tasse/.test(r[2])) throw new Error('Gerät ' + r[2]);
+      const ffn = await p.evaluate(() => { const li = document.querySelector('.schritte li'); return getComputedStyle(li, '::before').width; });
+      if (parseFloat(ffn) < 44) throw new Error('Nummer zu klein ' + ffn);
+      await p.locator('.schritte').scrollIntoViewIfNeeded(); await bild('8-schritte');
     }, log);
     await schritt('Weihnachten verlinkt die Weihnachts-App', async () => {
       await p.goto(URL0 + '#/k/weihnachten'); await p.waitForSelector('.kapkopf');

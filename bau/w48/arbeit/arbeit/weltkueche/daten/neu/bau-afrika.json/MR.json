@@ -1,0 +1,30 @@
+{
+"land": "Mauretanien", "iso2": "MR",
+"referenz": {
+ "name_des_gerichts": "Thieboudienne (Fischreis)",
+ "schon_vorhanden": false,
+ "verweis": {"iso2": "SN", "gericht": "Senegalesischer Fischreis"},
+ "warum": "Laut Artikel ‚Mauritanian cuisine‘ gilt Thieboudienne (gesprochen etwa ‚tscheb-u-dschin‘), Fisch mit Reis in roter oder weißer Sauce, als Nationalgericht Mauretaniens. Streit: Das Gericht stammt aus Senegal und gilt dort ebenfalls als Nationalgericht. Damit dasselbe Rezept nicht doppelt steht, verweist Mauretanien auf den Eintrag bei Senegal (Ceebu jën). Méchoui (vorhanden) ist das große Festessen der nomadisch geprägten Kultur.",
+ "q": ["Mauritanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mauritanian_cuisine", "Thieboudienne – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Thieboudienne"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Süßer Hirsebrei mit Joghurt und Kokos",
+ "original": "Lakh",
+ "kurz": "Feine, gedämpfte Hirseperlen, mit Joghurt oder Dickmilch übergossen und mit geriebener Kokosnuss bestreut – ein süßes Gericht für Feste und den Abend.",
+ "herkunft": "Laut Wikipedia gehört Lakh zu den traditionellen Gerichten Mauretaniens: Quark oder Joghurt mit geriebener Kokosnuss über süßem Hirsebrei. Hirse wird in der Sahelzone seit Jahrtausenden angebaut, und Milchprodukte prägen die Küche der Viehzüchter. Ein sehr ähnliches Gericht kennt Senegal unter demselben Namen.",
+ "urrezept": "Hirsemehl wird mit Wasser zu kleinen Perlen gerollt, gedämpft und dann mit Wasser zu einem dicken, körnigen Brei gekocht. Darüber kommt gesüßter Joghurt oder Sauermilch, bestreut mit Kokos.",
+ "heute": "Zu Festtagen und im Ramadan; oft mit Vanille, Muskat oder Orangenblütenwasser im Joghurt.",
+ "echt_tipps": ["Fertige Hirseperlen (Couscous de mil, ‚araw‘) aus dem Afrika-Laden sparen viel Zeit", "Brei körnig, nicht glatt kochen", "Joghurt mit Zucker und Vanille glatt rühren", "Kalt oder lauwarm servieren"],
+ "bv": [],
+ "z": ["250|g|Hirseperlen (Couscous de mil) oder Hirsegrieß", "800|ml|Wasser", "1|Prise|Salz", "80|g|Zucker", "500|g|Naturjoghurt oder Dickmilch", "1|Pck|Vanillezucker", "1|Prise|Muskat", "60|g|Kokosraspel"],
+ "portionen": 4,
+ "schritte": ["Hirseperlen in einem Sieb kurz abspülen und abtropfen lassen.", "Wasser mit Salz aufkochen, Hirse einrühren und bei kleiner Hitze 15–20 Minuten unter häufigem Rühren zu einem dicken, körnigen Brei kochen.", "Mit 2 EL Zucker süßen und etwas abkühlen lassen.", "Joghurt mit restlichem Zucker, Vanillezucker und Muskat glatt rühren.", "Hirsebrei in Schalen verteilen, mit Joghurt übergießen und mit Kokosraspeln bestreuen."],
+ "zeit_min": 35, "schwierigkeit": "leicht",
+ "q": ["Mauritanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mauritanian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Westafrikas kaum bekannt."
+}
+]
+}

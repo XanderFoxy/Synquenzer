@@ -9,7 +9,7 @@ const U = 'http://127.0.0.1:' + srv.address().port + '/';
 const KAP = ['kueche','weihnachten','billiger','lieblinge','daheim','zweck','eingeraet','strom','experimente','digital','handy','cookies','not'];
 (async () => {
   const b = await chromium.launch(); let ok = true;
-  for (const vp of [{ width: 428, height: 926 }, { width: 926, height: 428 }]) {
+  for (const vp of [{ width: 428, height: 926 }, { width: 926, height: 428 }, { width: 760, height: 1000 }]) {
     const ctx = await b.newContext({ viewport: vp, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
     await ctx.route(/upload\.wikimedia\.org/, r => r.fulfill({ status: 200, contentType: 'image/png', body: fs.readFileSync(path.join(APP, 'icon-192.png')) }));
     const p = await ctx.newPage(), fehler = [];
@@ -23,6 +23,8 @@ const KAP = ['kueche','weihnachten','billiger','lieblinge','daheim','zweck','ein
         klein: [...c.querySelectorAll('a,button,summary')].filter(e => e.offsetParent !== null).map(e => { const q = e.getBoundingClientRect(); return [e.textContent.trim().slice(0,20), Math.round(q.width), Math.round(q.height)]; }).filter(x => x[2] < 44 && x[0]) }; });
       if (!r.t.includes(muss)) fehler.push(id + ': Text fehlt ' + muss);
       if (id.startsWith('fw') && r.sch) fehler.push(id + ': hat Schritte');
+      if (id.startsWith('fw') && !(await p.locator('.k-kopf .warnbild').count())) fehler.push(id + ': Warnschild fehlt');
+      if (!id.startsWith('fw') && (await p.locator('.schritte li').count()) !== (await p.locator('.schritte li svg.sb').count())) fehler.push(id + ': Schrittbilder fehlen');
       if (r.klein.length) fehler.push(id + ' klein: ' + JSON.stringify(r.klein.slice(0, 6)));
       if (id === 'fw06') await p.screenshot({ path: path.join(__dirname, 'bilder', 'fw06-' + vp.width + '.png') });
     }

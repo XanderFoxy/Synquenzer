@@ -7,3 +7,4 @@ Start 2026-11-29. Prüfordner: F/pruefung/fanseiten-pruefen/ (F = scratchpad/arb
 - Stichproben gegen roh-Wikitext + WebFetch (Discogs/offiziellecharts) prüfen, Ergebnisse in F/pruefung/fanseiten-pruefen/befunde.md
 - (2) charteintrag.py (Parser) + vergleich_prod.py -> 8 Jahresfehler, 1 unsicher (befunde.md)
 - (3) Bohlen Disko/Leben geprüft (befunde.md). Nächster: Alphaville-Stichproben 31-40, dann Termine
+- (4) Bohlen-Termine 2027 per Suche bestätigt (Berlin/Oberhausen/München/Hamburg/Magdeburg; Duisburg nur Presse = B)

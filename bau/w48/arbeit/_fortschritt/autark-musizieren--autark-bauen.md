@@ -11,5 +11,7 @@ Plan/Entscheidungen:
 - Link: #setup=id1,id2,...  optional :p / :m = selbst gemessen Mitte +/−; optional &box=boxid
 - Tabs ohne Hash, Tab im Speicher; SW-Konvention wie elektronik (V, PRUEF, KERN, REST via bau/sw-liste.mjs)
 - [x] speicher.js, symbole.js, index.html, app.css, app.js (Setup, Teilen, Polaritäts-Check, SW-Anmeldung) geschrieben, node --check ok
-Nächster Schritt: Schnelltest Setup im Browser (bau/test-kurz.cjs), dann einkauf.js, rechner.js, boxen.js, signal.js, wissen.js
+- [x] Schnelltest Setup ok (bau/test-kurz.cjs, Server: python3 -m http.server 8791 im app-Ordner), keine Konsolenfehler
+- [x] einkauf.js, rechner.js geschrieben (node --check ok)
+Nächster Schritt: boxen.js, signal.js, wissen.js, dann sw.js/manifest/icons, dann Volltest
 Entscheidung: Amazon-Suchlinks NICHT anzeigen (Regel: nur /dp/ASIN) – stattdessen Suchbegriff zum Kopieren.
