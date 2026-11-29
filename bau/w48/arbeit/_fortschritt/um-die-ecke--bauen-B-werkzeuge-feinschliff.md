@@ -19,3 +19,6 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/app/  (Bausteine: .../umdieecke/b
   Neu: Kniff des Tages, Werkzeugleiste, Finder #/finder (Stamm+Wortteil-Suche, Paare + Kniffe aus suche.json), Spar-Rechner #/rechner/<id>, Direktlinks #<id>/#kniff-<id> über daten/ix.json,
   Teilen (share -> clipboard -> execCommand -> Toast mit Link), Erzählkarten (k.ex), Bücher (d.vb), Querlinks weihnachts-app/heiliger-gral, Hochrechnen-Link auf Karten.
 - Nächster: Baustein 3 stil.css-Anhang (bau-app/stil-b.css -> anhängen), motive.js buch+rechner, index.html Fuß mit Spende, sw.js ude-2, dann test-b.cjs
+- 06:00 Baustein 3 FERTIG: bau-app/stil-b.css, bau-app/bau-b.py (baut ALLES aus bau-app/vorher/: app.js via patch-b-app.py, stil.css+stil-b.css, motive.js +buch/rechner, index.html +Fuß Spende, sw.js ude-2). node --check ok.
+  Neu bauen: python3 bau-app/werkzeuge.py (Daten) und python3 bau-app/bau-b.py (Code).
+- Nächster: bau-app/test-b.cjs schreiben + laufen lassen, Prüfbilder ansehen
