@@ -12,8 +12,8 @@ def jahr(s):
     m = re.search(r'\b(19[4-9]\d)\b', str(s or '')); return int(m.group(1)) if m else None
 def de_liste_url(y): return 'https://de.wikipedia.org/wiki/' + urllib.parse.quote(f'Liste_der_Nummer-eins-Hits_in_Deutschland_({y})')
 def bb_url(y): return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(f'Billboard_Year-End_Hot_100_singles_of_{y}')
-def am(term): return 'https://music.apple.com/de/search?term=' + urllib.parse.quote(term)
-def yt(term): return 'https://www.youtube.com/results?search_query=' + urllib.parse.quote(term)
+def am(term): return 'https://music.apple.com/de/search?term=' + urllib.parse.quote(re.sub(r'\s+', ' ', term).strip())
+def yt(term): return 'https://www.youtube.com/results?search_query=' + urllib.parse.quote(re.sub(r'\s+', ' ', term).strip())
 def sauber_interpret(i):
     return re.sub(r'\s+', ' ', i).strip()
 def such_interpret(i):

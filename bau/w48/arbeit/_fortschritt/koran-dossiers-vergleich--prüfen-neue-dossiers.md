@@ -37,3 +37,4 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
 - ERLEDIGT: patch.py gelaufen (Log: _pruef_neu/patch-log.txt), Backups in _pruef_neu/backup/, alle 4 JSON gültig, Format indent=1 wie dossiers/. Sicherung gelaufen.
 - NÄCHSTER: Verse-Check gegen basis/suren.json, Zählung Abschnitte/Quellen, Bericht.
 - A15 wissen_der_antike gestrafft (Doppelung wissenschaft). patch.py erneut gelaufen, check.py OK, Dumps erneuert. NÄCHSTER: Stichprobe Endtexte + Bericht
+- FERTIG: Bericht an Hauptsitzung übergeben. Alle 4 Dossiers bereit zum Einbau.
