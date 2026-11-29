@@ -20,3 +20,7 @@ Bausteine (Zwischenstände je Artikel): /…/scratchpad/arbeit/musik/weihnachten
 - noten_bau.py fertig; 6 MusicXML in arbeit/musik/noten/ (stille-nacht, stille-nacht-original [2 Stimmen, ohne Text], o-tannenbaum, leise-rieselt-der-schnee, o-du-froehliche, jingle-bells) – XML wohlgeformt. Vorlagen: LilyPond-Notenbeispiele aus Wikipedia (raw), Jingle Bells aus Wissen
 ## Nächster Schritt
 - Parser-Test mit klavier/app/js/einlesen.js; dann zusammenbau → daten/weihnachten-geschichte.json
+- Parser-Test (klavier/app/js/einlesen.js, node): alle 6 MusicXML OK (Takte/Tempo/Noten plausibel) – Testskript weihnachten-bausteine/parser_test.mjs
+- FERTIG: daten/weihnachten-geschichte.json (10 Artikel, python3 geprüft) via weihnachten-bausteine/zusammenbau.py
+## Nächster Schritt
+- nur noch Bericht an Hauptsitzung

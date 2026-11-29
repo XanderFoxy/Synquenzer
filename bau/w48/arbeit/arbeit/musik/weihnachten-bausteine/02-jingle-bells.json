@@ -1,42 +1,139 @@
 {
-  "id": "jingle-bells",
-  "titel": "Jingle Bells",
-  "kurz": "Ein Schlittenlied aus Boston von 1857 – ursprünglich gar kein Weihnachtslied.",
-  "text": [
-    {"abschnitt": "Wer es schrieb", "absatz": "Der Amerikaner James Lord Pierpont (gestorben 1893) veröffentlichte das Lied am 16. September 1857 beim Verlag Oliver Ditson in Boston unter dem Titel „The One Horse Open Sleigh“. 1859 kam es erneut heraus, nun als „Jingle Bells, or The One Horse Open Sleigh“."},
-    {"abschnitt": "Thanksgiving – stimmt das?", "absatz": "Oft liest man, Pierpont habe das Lied für eine Thanksgiving-Feier in der Sonntagsschule seines Vaters geschrieben. Dafür gibt es keinen Beleg; Fachleute halten es für eine Legende. Auch die Gedenktafel in Medford (Massachusetts), nach der es 1850 in der Simpson Tavern entstand, ist widerlegt: 1850 war Pierpont in Kalifornien. Belegt ist dagegen: Es war ein Winter- und Schlittenlied über eine flotte Schlittenfahrt mit einem Mädchen – von Weihnachten ist im Text keine Rede. Erst in den 1860er/1870er Jahren wurde es mit Weihnachten verbunden."},
-    {"abschnitt": "Die erste Aufführung", "absatz": "Die Theaterforscherin Kyna Hamill (Boston University) fand einen Theaterzettel: Am 15. September 1857 sang der Minstrel-Darsteller Johnny Pell das Lied in der Ordway Hall in Boston – in einer Minstrel-Show, also mit schwarz geschminktem Gesicht. Diese rassistische Unterhaltungsform war damals in den USA verbreitet; das gehört ehrlich zur Geschichte des Liedes. Savannah (Georgia), wohin Pierpont im Herbst 1857 zog, beansprucht das Lied ebenfalls für sich."},
-    {"abschnitt": "Die Melodie hat sich verändert", "absatz": "Die Strophen klingen heute fast wie 1857, der Refrain aber war damals deutlich anders und kunstvoller. Woher der heute bekannte, einfache Refrain stammt, ist unbekannt – er ist mindestens seit 1898 belegt."},
-    {"abschnitt": "Aufnahmen und Weltraum", "absatz": "Der Banjospieler Will Lyle nahm es am 30. Oktober 1889 auf einer Edison-Walze auf (kein Exemplar erhalten). Die älteste erhaltene Gesangsaufnahme stammt vom Edison Male Quartette (1898). 1943 wurde die Fassung von Bing Crosby und den Andrews Sisters ein Millionenerfolg. Am 16. Dezember 1965 spielten die Gemini-6-Astronauten Wally Schirra (Mundharmonika) und Tom Stafford (Schellen) es aus der Erdumlaufbahn – eines der ersten Lieder im Weltraum."}
-  ],
-  "zeitleiste": [
-    {"jahr": "15.09.1857", "ereignis": "Früheste belegte Aufführung: Johnny Pell, Ordway Hall, Boston."},
-    {"jahr": "16.09.1857", "ereignis": "Erstdruck „The One Horse Open Sleigh“, Oliver Ditson & Co., Boston."},
-    {"jahr": "1859", "ereignis": "Neuauflage als „Jingle Bells, or The One Horse Open Sleigh“."},
-    {"jahr": "1860er/1870er", "ereignis": "Das Lied wird zum Weihnachtslied."},
-    {"jahr": "30.10.1889", "ereignis": "Erste bekannte Aufnahme (Will Lyle, Edison-Walze, verschollen)."},
-    {"jahr": "1898", "ereignis": "Älteste erhaltene Gesangsaufnahme (Edison Male Quartette); heutiger Refrain belegt."},
-    {"jahr": "1943", "ereignis": "Bing Crosby & The Andrews Sisters: Millionenseller."},
-    {"jahr": "16.12.1965", "ereignis": "Gemini 6 spielt „Jingle Bells“ im All."}
-  ],
-  "bilder": [
-    {"titel": "Titelblatt „The One Horse Open Sleigh“ (1857)", "datei_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/One_Horse_Open_Sleigh_title_page.jpg", "seite": "https://commons.wikimedia.org/wiki/File:One_Horse_Open_Sleigh_title_page.jpg", "urheber": "James Lord Pierpont / Oliver Ditson (1857)", "lizenz": "gemeinfrei (Public domain)"},
-    {"titel": "Originaler Refrain von 1857 in Noten", "datei_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/One_Horse_Open_Sleigh_chorus_notation.jpg", "seite": "https://commons.wikimedia.org/wiki/File:One_Horse_Open_Sleigh_chorus_notation.jpg", "urheber": "James Lord Pierpont (1857)", "lizenz": "gemeinfrei (Public domain)"},
-    {"titel": "Gedenktafel in Medford (Entstehungsort umstritten)", "datei_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jingle_Bells_19_High_St_Medford_MA-2010.jpg", "seite": "https://commons.wikimedia.org/wiki/File:Jingle_Bells_19_High_St_Medford_MA-2010.jpg", "urheber": "SteveStrummer", "lizenz": "gemeinfrei (Public domain)"},
-    {"titel": "Gemini-6-Astronauten Schirra und Stafford (1965)", "datei_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Schirra_and_Stafford_Suit-Up_-_GPN-2000-001478.jpg", "seite": "https://commons.wikimedia.org/wiki/File:Schirra_and_Stafford_Suit-Up_-_GPN-2000-001478.jpg", "urheber": "NASA", "lizenz": "gemeinfrei (Public domain)"}
-  ],
-  "noten_dateien": [
-    {"datei": "noten/jingle-bells.musicxml", "inhalt": "Refrain in der heute üblichen Fassung (belegt seit 1898), G-Dur 4/4, 16 Takte", "rechte": "gemeinfrei (Pierpont † 1893; Refrain-Fassung vor 1900), eigener Satz"}
-  ],
-  "rechte": "Melodie und Text gemeinfrei. Spätere Bearbeitungen und Aufnahmen sind eigenständig geschützt.",
-  "bekannte_aufnahme": {"interpret": "Bing Crosby & The Andrews Sisters", "jahr": 1943, "chart": {"land": "USA", "platz": 19, "wochen": null}, "hinweis": "Platz 19 laut Wikipedia; Wochenzahl nicht geprüft.", "sicherheit": "geprüft"},
-  "quellen": [
-    {"titel": "Wikipedia (en): Jingle Bells", "url": "https://en.wikipedia.org/wiki/Jingle_Bells"},
-    {"titel": "Kyna Hamill: „The Story I Must Tell“: Jingle Bells in the Minstrel Repertoire, Theatre Survey (Cambridge University Press)", "url": "https://www.cambridge.org/core/journals/theatre-survey/article/story-i-must-tell-jingle-bells-in-the-minstrel-repertoire/D42C78950A58BDB88290954F73B195B2"},
-    {"titel": "Boston University: „Jingle Bells“ History Takes Surprising Turn (2016)", "url": "https://www.bu.edu/today/2016/jingle-bells-history/"},
-    {"titel": "NPR: The Jingle Bells song has roots in minstrelsy (2016)", "url": "https://www.npr.org/2016/12/25/506898876/the-jingle-bells-song-has-roots-in-minstrelsy"},
-    {"titel": "Snopes: Jingle Bells – A Thanksgiving Carol?", "url": "https://www.snopes.com/fact-check/jingle-bells-thanksgiving-carol/"}
-  ],
-  "offen": ["Thanksgiving-Ursprung: unbelegt, als Legende markiert.", "Wochen in den Charts 1943 nicht geprüft."],
+ "id": "jingle-bells",
+ "titel": "Jingle Bells",
+ "kurz": "Ein Schlittenlied aus Boston von 1857 – ursprünglich gar kein Weihnachtslied.",
+ "text": [
+  {
+   "abschnitt": "Wer es schrieb",
+   "absatz": "Der Amerikaner James Lord Pierpont (gestorben 1893) veröffentlichte das Lied am 16. September 1857 beim Verlag Oliver Ditson in Boston unter dem Titel „The One Horse Open Sleigh“. 1859 kam es erneut heraus, nun als „Jingle Bells, or The One Horse Open Sleigh“."
+  },
+  {
+   "abschnitt": "Thanksgiving – stimmt das?",
+   "absatz": "Oft liest man, Pierpont habe das Lied für eine Thanksgiving-Feier in der Sonntagsschule seines Vaters geschrieben. Dafür gibt es keinen Beleg; Fachleute halten es für eine Legende. Auch die Gedenktafel in Medford (Massachusetts), nach der es 1850 in der Simpson Tavern entstand, ist widerlegt: 1850 war Pierpont in Kalifornien. Belegt ist dagegen: Es war ein Winter- und Schlittenlied über eine flotte Schlittenfahrt mit einem Mädchen – von Weihnachten ist im Text keine Rede. Erst in den 1860er/1870er Jahren wurde es mit Weihnachten verbunden."
+  },
+  {
+   "abschnitt": "Die erste Aufführung",
+   "absatz": "Die Theaterforscherin Kyna Hamill (Boston University) fand einen Theaterzettel: Am 15. September 1857 sang der Minstrel-Darsteller Johnny Pell das Lied in der Ordway Hall in Boston – in einer Minstrel-Show, also mit schwarz geschminktem Gesicht. Diese rassistische Unterhaltungsform war damals in den USA verbreitet; das gehört ehrlich zur Geschichte des Liedes. Savannah (Georgia), wohin Pierpont im Herbst 1857 zog, beansprucht das Lied ebenfalls für sich."
+  },
+  {
+   "abschnitt": "Die Melodie hat sich verändert",
+   "absatz": "Die Strophen klingen heute fast wie 1857, der Refrain aber war damals deutlich anders und kunstvoller. Woher der heute bekannte, einfache Refrain stammt, ist unbekannt – er ist mindestens seit 1898 belegt."
+  },
+  {
+   "abschnitt": "Aufnahmen und Weltraum",
+   "absatz": "Der Banjospieler Will Lyle nahm es am 30. Oktober 1889 auf einer Edison-Walze auf (kein Exemplar erhalten). Die älteste erhaltene Gesangsaufnahme stammt vom Edison Male Quartette (1898). 1943 wurde die Fassung von Bing Crosby und den Andrews Sisters ein Millionenerfolg. Am 16. Dezember 1965 spielten die Gemini-6-Astronauten Wally Schirra (Mundharmonika) und Tom Stafford (Schellen) es aus der Erdumlaufbahn – eines der ersten Lieder im Weltraum."
+  }
+ ],
+ "zeitleiste": [
+  {
+   "jahr": "15.09.1857",
+   "ereignis": "Früheste belegte Aufführung: Johnny Pell, Ordway Hall, Boston."
+  },
+  {
+   "jahr": "16.09.1857",
+   "ereignis": "Erstdruck „The One Horse Open Sleigh“, Oliver Ditson & Co., Boston."
+  },
+  {
+   "jahr": "1859",
+   "ereignis": "Neuauflage als „Jingle Bells, or The One Horse Open Sleigh“."
+  },
+  {
+   "jahr": "1860er/1870er",
+   "ereignis": "Das Lied wird zum Weihnachtslied."
+  },
+  {
+   "jahr": "30.10.1889",
+   "ereignis": "Erste bekannte Aufnahme (Will Lyle, Edison-Walze, verschollen)."
+  },
+  {
+   "jahr": "1898",
+   "ereignis": "Älteste erhaltene Gesangsaufnahme (Edison Male Quartette); heutiger Refrain belegt."
+  },
+  {
+   "jahr": "1943",
+   "ereignis": "Bing Crosby & The Andrews Sisters: Millionenseller."
+  },
+  {
+   "jahr": "16.12.1965",
+   "ereignis": "Gemini 6 spielt „Jingle Bells“ im All."
+  }
+ ],
+ "bilder": [
+  {
+   "titel": "Titelblatt „The One Horse Open Sleigh“ (1857)",
+   "datei_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/One_Horse_Open_Sleigh_title_page.jpg",
+   "seite": "https://commons.wikimedia.org/wiki/File:One_Horse_Open_Sleigh_title_page.jpg",
+   "urheber": "James Lord Pierpont / Oliver Ditson (1857)",
+   "lizenz": "gemeinfrei (Public domain)"
+  },
+  {
+   "titel": "Originaler Refrain von 1857 in Noten",
+   "datei_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/One_Horse_Open_Sleigh_chorus_notation.jpg",
+   "seite": "https://commons.wikimedia.org/wiki/File:One_Horse_Open_Sleigh_chorus_notation.jpg",
+   "urheber": "James Lord Pierpont (1857)",
+   "lizenz": "gemeinfrei (Public domain)"
+  },
+  {
+   "titel": "Gedenktafel in Medford (Entstehungsort umstritten)",
+   "datei_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jingle_Bells_19_High_St_Medford_MA-2010.jpg",
+   "seite": "https://commons.wikimedia.org/wiki/File:Jingle_Bells_19_High_St_Medford_MA-2010.jpg",
+   "urheber": "SteveStrummer",
+   "lizenz": "gemeinfrei (Public domain)"
+  },
+  {
+   "titel": "Gemini-6-Astronauten Schirra und Stafford (1965)",
+   "datei_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Schirra_and_Stafford_Suit-Up_-_GPN-2000-001478.jpg",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schirra_and_Stafford_Suit-Up_-_GPN-2000-001478.jpg",
+   "urheber": "NASA",
+   "lizenz": "gemeinfrei (Public domain)"
+  }
+ ],
+ "noten_dateien": [
+  {
+   "datei": "noten/jingle-bells.musicxml",
+   "inhalt": "Refrain in der heute üblichen Fassung (belegt seit 1898), G-Dur 4/4, 16 Takte, mit englischem Refraintext",
+   "rechte": "gemeinfrei (Pierpont † 1893; Refrain-Fassung vor 1900), eigener Satz",
+   "hinweis": "Aus dem Gedächtnis gesetzt – keine Notenvorlage abrufbar, nicht gegen einen Druck geprüft (aus_wissen)."
+  }
+ ],
+ "rechte": "Melodie und Text gemeinfrei. Spätere Bearbeitungen und Aufnahmen sind eigenständig geschützt.",
+ "bekannte_aufnahme": {
+  "interpret": "Bing Crosby & The Andrews Sisters",
+  "jahr": 1943,
+  "chart": {
+   "land": "USA",
+   "platz": 19,
+   "wochen": null
+  },
+  "hinweis": "Platz 19 laut Wikipedia; Wochenzahl nicht geprüft.",
   "sicherheit": "geprüft"
+ },
+ "quellen": [
+  {
+   "titel": "Wikipedia (en): Jingle Bells",
+   "url": "https://en.wikipedia.org/wiki/Jingle_Bells"
+  },
+  {
+   "titel": "Kyna Hamill: „The Story I Must Tell“: Jingle Bells in the Minstrel Repertoire, Theatre Survey (Cambridge University Press)",
+   "url": "https://www.cambridge.org/core/journals/theatre-survey/article/story-i-must-tell-jingle-bells-in-the-minstrel-repertoire/D42C78950A58BDB88290954F73B195B2"
+  },
+  {
+   "titel": "Boston University: „Jingle Bells“ History Takes Surprising Turn (2016)",
+   "url": "https://www.bu.edu/today/2016/jingle-bells-history/"
+  },
+  {
+   "titel": "NPR: The Jingle Bells song has roots in minstrelsy (2016)",
+   "url": "https://www.npr.org/2016/12/25/506898876/the-jingle-bells-song-has-roots-in-minstrelsy"
+  },
+  {
+   "titel": "Snopes: Jingle Bells – A Thanksgiving Carol?",
+   "url": "https://www.snopes.com/fact-check/jingle-bells-thanksgiving-carol/"
+  }
+ ],
+ "offen": [
+  "Thanksgiving-Ursprung: unbelegt, als Legende markiert.",
+  "Wochen in den Charts 1943 nicht geprüft.",
+  "Notendatei Jingle Bells aus Wissen gesetzt, nicht gegen gedruckte Vorlage geprüft."
+ ],
+ "sicherheit": "geprüft"
 }
