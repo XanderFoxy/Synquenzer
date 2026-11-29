@@ -8,25 +8,84 @@
     "beliebtheit_rang": 1,
     "was_es_ausmacht": "Laut Kette der meistverkaufte Burger in Deutschland. Ein dünnes, salziges Patty, eine geschmolzene Scheibe Schmelzkäse, dazu süßlicher Ketchup und milder Senf. Eine saure Gurkenscheibe und milde, eingeweichte Zwiebeln setzen Akzente. Das Brötchen ist klein, weich und warm. Der Reiz liegt im Gleichgewicht von süß, salzig und sauer und darin, dass alles kurz zusammen gedämpft wird.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Platz 1 der beliebtesten Burger in Deutschland (vor Chickenburger, Doppeldecker mit Spezialsauce, Double Cheeseburger, Hähnchen-Burger Classic).", "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"},
-      {"fakt": "Rindfleisch für die Burger stammt laut Kette zu 100 % aus Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"},
-      {"fakt": "Seit Juli 2023: fluffigere Brötchen, Zwiebeln kommen schon auf dem Grill auf das Patty, geänderte Zubereitung auch bei Hamburger und Cheeseburger.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"},
-      {"fakt": "Der Schmelzkäse (Cheddar-Art) kommt seit 1973 vom Allgäuer Hersteller Hochland.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-hochland.html"},
-      {"fakt": "Gewürzt wird das Patty nur mit Salz und Pfeffer, und zwar erst auf dem heißen Grill (Angabe der US-Seite).", "quelle": "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html"}
+      {
+        "fakt": "Platz 1 der beliebtesten Burger in Deutschland (vor Chickenburger, Doppeldecker mit Spezialsauce, Double Cheeseburger, Hähnchen-Burger Classic).",
+        "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+      },
+      {
+        "fakt": "Rindfleisch für die Burger stammt laut Kette zu 100 % aus Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+      },
+      {
+        "fakt": "Seit Juli 2023: fluffigere Brötchen, Zwiebeln kommen schon auf dem Grill auf das Patty, geänderte Zubereitung auch bei Hamburger und Cheeseburger.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"
+      },
+      {
+        "fakt": "Der Schmelzkäse (Cheddar-Art) kommt seit 1973 vom Allgäuer Hersteller Hochland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-hochland.html"
+      },
+      {
+        "fakt": "Gewürzt wird das Patty nur mit Salz und Pfeffer, und zwar erst auf dem heißen Grill (Angabe der US-Seite).",
+        "quelle": "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Rinderhackfleisch, ca. 20 % Fett", "menge": 180, "einheit": "g", "hinweis": "4 × 45 g"},
-        {"name": "Kleine, weiche Burgerbrötchen ohne Sesam", "menge": 180, "einheit": "g", "stueck": 4},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 70, "einheit": "g", "stueck": 4},
-        {"name": "Tomatenketchup", "menge": 28, "einheit": "g"},
-        {"name": "Milder gelber Senf", "menge": 8, "einheit": "g"},
-        {"name": "Gewürzgurke in dünnen Scheiben", "menge": 16, "einheit": "g", "hinweis": "4 Scheiben"},
-        {"name": "Getrocknete Zwiebelwürfel", "menge": 4, "einheit": "g"},
-        {"name": "Wasser zum Einweichen", "menge": 16, "einheit": "ml"},
-        {"name": "Feines Salz", "menge": 1, "einheit": "g"},
-        {"name": "Schwarzer Pfeffer, fein gemahlen", "menge": 0.3, "einheit": "g"}
+        {
+          "name": "Rinderhackfleisch, ca. 20 % Fett",
+          "menge": 180,
+          "einheit": "g",
+          "hinweis": "4 × 45 g"
+        },
+        {
+          "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+          "menge": 180,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 70,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Tomatenketchup",
+          "menge": 28,
+          "einheit": "g"
+        },
+        {
+          "name": "Milder gelber Senf",
+          "menge": 8,
+          "einheit": "g"
+        },
+        {
+          "name": "Gewürzgurke in dünnen Scheiben",
+          "menge": 16,
+          "einheit": "g",
+          "hinweis": "4 Scheiben"
+        },
+        {
+          "name": "Getrocknete Zwiebelwürfel",
+          "menge": 4,
+          "einheit": "g"
+        },
+        {
+          "name": "Wasser zum Einweichen",
+          "menge": 16,
+          "einheit": "ml"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein gemahlen",
+          "menge": 0.3,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Zwiebelwürfel mit dem Wasser mischen und 20–30 Minuten quellen lassen, dann abtropfen.",
@@ -39,22 +98,71 @@
       ],
       "zeit_min": 30,
       "kosten_ca_eur": 4.8,
-      "geraete": ["Gusseisenpfanne oder Grillplatte", "breiter, stabiler Pfannenwender", "Backpapier", "flacher Topfboden zum Pressen"]
+      "geraete": [
+        "Gusseisenpfanne oder Grillplatte",
+        "breiter, stabiler Pfannenwender",
+        "Backpapier",
+        "flacher Topfboden zum Pressen"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Eingeweichte Trockenzwiebeln statt frischer Zwiebeln: Das ist der Duft des Originals.", "konsens": "hoch", "gegenstimmen": "Manche nehmen sehr fein gehackte frische Zwiebel, die eine Stunde in Wasser lag. Das kommt nahe heran, ist aber schärfer."},
-      {"tipp": "Das Patty dünner und breiter drücken als das Brötchen, weil es beim Braten schrumpft.", "konsens": "hoch", "gegenstimmen": "Smash-Burger-Fans drücken eine Kugel erst in der Pfanne flach. Das gibt mehr Kruste, aber einen unregelmäßigen Rand. Das Original ist gleichmäßig rund."},
-      {"tipp": "Erst nach dem Auflegen in der Pfanne würzen, nicht ins Hack mischen. Salz im Hack macht das Fleisch fest und wurstartig.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Einwickeln und kurz ruhen lassen ist der am häufigsten vergessene Schritt. Erst dadurch wird das Brötchen weich und der Käse schmilzt.", "konsens": "hoch", "gegenstimmen": "Wer ein knuspriges Brötchen mag, lässt das bewusst weg. Dann schmeckt es aber weniger nach Original."},
-      {"tipp": "Einfacher Schmelzkäse aus Scheiben, kein echter Cheddar: Nur er schmilzt so glatt.", "konsens": "hoch", "gegenstimmen": "Gereifter Cheddar schmeckt kräftiger, wird aber fettig und körnig."}
+      {
+        "tipp": "Eingeweichte Trockenzwiebeln statt frischer Zwiebeln: Das ist der Duft des Originals.",
+        "konsens": "hoch",
+        "gegenstimmen": "Manche nehmen sehr fein gehackte frische Zwiebel, die eine Stunde in Wasser lag. Das kommt nahe heran, ist aber schärfer."
+      },
+      {
+        "tipp": "Das Patty dünner und breiter drücken als das Brötchen, weil es beim Braten schrumpft.",
+        "konsens": "hoch",
+        "gegenstimmen": "Smash-Burger-Fans drücken eine Kugel erst in der Pfanne flach. Das gibt mehr Kruste, aber einen unregelmäßigen Rand. Das Original ist gleichmäßig rund."
+      },
+      {
+        "tipp": "Erst nach dem Auflegen in der Pfanne würzen, nicht ins Hack mischen. Salz im Hack macht das Fleisch fest und wurstartig.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Einwickeln und kurz ruhen lassen ist der am häufigsten vergessene Schritt. Erst dadurch wird das Brötchen weich und der Käse schmilzt.",
+        "konsens": "hoch",
+        "gegenstimmen": "Wer ein knuspriges Brötchen mag, lässt das bewusst weg. Dann schmeckt es aber weniger nach Original."
+      },
+      {
+        "tipp": "Einfacher Schmelzkäse aus Scheiben, kein echter Cheddar: Nur er schmilzt so glatt.",
+        "konsens": "hoch",
+        "gegenstimmen": "Gereifter Cheddar schmeckt kräftiger, wird aber fettig und körnig."
+      }
     ],
     "quellen": [
-      {"titel": "Beliebteste Produkte (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html", "art": "offiziell"},
-      {"titel": "Unsere Besten jetzt noch besser (Pressemitteilung 2023)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html", "art": "offiziell"},
-      {"titel": "Käse von Hochland (Lieferantenporträt)", "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-hochland.html", "art": "offiziell"},
-      {"titel": "How do you make your beef patties? (US-FAQ)", "url": "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html", "art": "offiziell"},
-      {"titel": "Nachbau-Rezept Cheeseburger (forktospoon)", "url": "https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru", "art": "blog"},
-      {"titel": "Nachbau Hamburger (copykat)", "url": "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/", "art": "blog"}
+      {
+        "titel": "Beliebteste Produkte (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Unsere Besten jetzt noch besser (Pressemitteilung 2023)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Käse von Hochland (Lieferantenporträt)",
+        "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-hochland.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "How do you make your beef patties? (US-FAQ)",
+        "url": "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau-Rezept Cheeseburger (forktospoon)",
+        "url": "https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau Hamburger (copykat)",
+        "url": "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/",
+        "art": "blog"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Aufbau, Würzung und Änderungen von 2023 sind belegt. Die Reihenfolge beim Zusammenbauen und die Mengen sind eigene Annäherungen."
@@ -68,22 +176,70 @@
     "beliebtheit_rang": 6,
     "was_es_ausmacht": "Die schlichteste Form: dünnes Patty, Ketchup, Senf, Gurke, eingeweichte Zwiebeln, weiches Brötchen. Ohne Käse schmeckt man Gurke und Zwiebel deutlicher, und der Burger wirkt leichter und säuerlicher.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Rindfleisch für die Burger stammt immer aus Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"},
-      {"fakt": "Zubereitung seit 2023 geändert: fluffigeres Brötchen, Zwiebeln auf dem Patty am Grill.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"},
-      {"fakt": "Die kleinen Patties sind der 10:1-Typ: zehn Stück aus einem Pfund Fleisch, also roh etwa 45 g. Sie werden tiefgekühlt angeliefert.", "quelle": "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/"}
+      {
+        "fakt": "Rindfleisch für die Burger stammt immer aus Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+      },
+      {
+        "fakt": "Zubereitung seit 2023 geändert: fluffigeres Brötchen, Zwiebeln auf dem Patty am Grill.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"
+      },
+      {
+        "fakt": "Die kleinen Patties sind der 10:1-Typ: zehn Stück aus einem Pfund Fleisch, also roh etwa 45 g. Sie werden tiefgekühlt angeliefert.",
+        "quelle": "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Rinderhackfleisch, ca. 20 % Fett", "menge": 180, "einheit": "g", "hinweis": "4 × 45 g"},
-        {"name": "Kleine, weiche Burgerbrötchen ohne Sesam", "menge": 180, "einheit": "g", "stueck": 4},
-        {"name": "Tomatenketchup", "menge": 28, "einheit": "g"},
-        {"name": "Milder gelber Senf", "menge": 8, "einheit": "g"},
-        {"name": "Gewürzgurke in dünnen Scheiben", "menge": 16, "einheit": "g", "hinweis": "4 Scheiben"},
-        {"name": "Getrocknete Zwiebelwürfel", "menge": 4, "einheit": "g"},
-        {"name": "Wasser zum Einweichen", "menge": 16, "einheit": "ml"},
-        {"name": "Feines Salz", "menge": 1, "einheit": "g"},
-        {"name": "Schwarzer Pfeffer, fein gemahlen", "menge": 0.3, "einheit": "g"}
+        {
+          "name": "Rinderhackfleisch, ca. 20 % Fett",
+          "menge": 180,
+          "einheit": "g",
+          "hinweis": "4 × 45 g"
+        },
+        {
+          "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+          "menge": 180,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Tomatenketchup",
+          "menge": 28,
+          "einheit": "g"
+        },
+        {
+          "name": "Milder gelber Senf",
+          "menge": 8,
+          "einheit": "g"
+        },
+        {
+          "name": "Gewürzgurke in dünnen Scheiben",
+          "menge": 16,
+          "einheit": "g",
+          "hinweis": "4 Scheiben"
+        },
+        {
+          "name": "Getrocknete Zwiebelwürfel",
+          "menge": 4,
+          "einheit": "g"
+        },
+        {
+          "name": "Wasser zum Einweichen",
+          "menge": 16,
+          "einheit": "ml"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein gemahlen",
+          "menge": 0.3,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Zwiebelwürfel 20–30 Minuten im Wasser quellen lassen und abtropfen.",
@@ -95,18 +251,50 @@
       ],
       "zeit_min": 25,
       "kosten_ca_eur": 4.2,
-      "geraete": ["Gusseisenpfanne oder Grillplatte", "breiter Pfannenwender", "Backpapier"]
+      "geraete": [
+        "Gusseisenpfanne oder Grillplatte",
+        "breiter Pfannenwender",
+        "Backpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Ketchup und Senf in kleinen Tupfen statt flächig verteilen: So bleibt jeder Biss leicht anders, wie im Original.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Dünne, eher süßlich-saure Gurkenscheiben mit geriffeltem Rand kommen dem Original näher als kräftige Dill-Gurken.", "konsens": "mittel", "gegenstimmen": "Einige finden Dill-Gurken näher dran. Hier entscheidet der eigene Geschmack."},
-      {"tipp": "Sehr heiße, trockene Pfanne ohne Öl. Das Fett im Hack reicht, und so entsteht schnell eine Kruste, bevor das dünne Patty austrocknet.", "konsens": "hoch", "gegenstimmen": ""}
+      {
+        "tipp": "Ketchup und Senf in kleinen Tupfen statt flächig verteilen: So bleibt jeder Biss leicht anders, wie im Original.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Dünne, eher süßlich-saure Gurkenscheiben mit geriffeltem Rand kommen dem Original näher als kräftige Dill-Gurken.",
+        "konsens": "mittel",
+        "gegenstimmen": "Einige finden Dill-Gurken näher dran. Hier entscheidet der eigene Geschmack."
+      },
+      {
+        "tipp": "Sehr heiße, trockene Pfanne ohne Öl. Das Fett im Hack reicht, und so entsteht schnell eine Kruste, bevor das dünne Patty austrocknet.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Unsere Zutaten (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html", "art": "offiziell"},
-      {"titel": "Patties nicht frisch gebraten / 10:1 (Food Republic)", "url": "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/", "art": "presse"},
-      {"titel": "Nachbau Hamburger (copykat)", "url": "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/", "art": "blog"},
-      {"titel": "Nachbau Hamburger (Mashed)", "url": "https://www.mashed.com/377351/mcdonalds-hamburger-copycat-recipe", "art": "blog"}
+      {
+        "titel": "Unsere Zutaten (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Patties nicht frisch gebraten / 10:1 (Food Republic)",
+        "url": "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/",
+        "art": "presse"
+      },
+      {
+        "titel": "Nachbau Hamburger (copykat)",
+        "url": "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau Hamburger (Mashed)",
+        "url": "https://www.mashed.com/377351/mcdonalds-hamburger-copycat-recipe",
+        "art": "blog"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Fleischherkunft, Patty-Größe und die Änderungen von 2023 sind belegt. Die Mengen sind eigene Annäherungen."
@@ -120,21 +308,68 @@
     "beliebtheit_rang": 4,
     "was_es_ausmacht": "Zwei dünne Patties mit zwei Scheiben Käse, sonst wie der kleine Käse-Burger. Er schmeckt fleischiger und saftiger, weil der Käse zwischen den heißen Patties ganz schmilzt.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Laut Kette auf Platz 4 der beliebtesten Burger in Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"}
+      {
+        "fakt": "Laut Kette auf Platz 4 der beliebtesten Burger in Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Rinderhackfleisch, ca. 20 % Fett", "menge": 360, "einheit": "g", "hinweis": "8 × 45 g"},
-        {"name": "Kleine, weiche Burgerbrötchen ohne Sesam", "menge": 180, "einheit": "g", "stueck": 4},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 140, "einheit": "g", "stueck": 8},
-        {"name": "Tomatenketchup", "menge": 32, "einheit": "g"},
-        {"name": "Milder gelber Senf", "menge": 10, "einheit": "g"},
-        {"name": "Gewürzgurke in dünnen Scheiben", "menge": 24, "einheit": "g", "hinweis": "6–8 Scheiben"},
-        {"name": "Getrocknete Zwiebelwürfel", "menge": 4, "einheit": "g"},
-        {"name": "Wasser zum Einweichen", "menge": 16, "einheit": "ml"},
-        {"name": "Feines Salz", "menge": 2, "einheit": "g"},
-        {"name": "Schwarzer Pfeffer, fein gemahlen", "menge": 0.5, "einheit": "g"}
+        {
+          "name": "Rinderhackfleisch, ca. 20 % Fett",
+          "menge": 360,
+          "einheit": "g",
+          "hinweis": "8 × 45 g"
+        },
+        {
+          "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+          "menge": 180,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 140,
+          "einheit": "g",
+          "stueck": 8
+        },
+        {
+          "name": "Tomatenketchup",
+          "menge": 32,
+          "einheit": "g"
+        },
+        {
+          "name": "Milder gelber Senf",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "name": "Gewürzgurke in dünnen Scheiben",
+          "menge": 24,
+          "einheit": "g",
+          "hinweis": "6–8 Scheiben"
+        },
+        {
+          "name": "Getrocknete Zwiebelwürfel",
+          "menge": 4,
+          "einheit": "g"
+        },
+        {
+          "name": "Wasser zum Einweichen",
+          "menge": 16,
+          "einheit": "ml"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 2,
+          "einheit": "g"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein gemahlen",
+          "menge": 0.5,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Zwiebeln einweichen, acht Patties zu je 45 g dünn pressen und anfrieren (siehe Grundtechniken).",
@@ -145,16 +380,40 @@
       ],
       "zeit_min": 35,
       "kosten_ca_eur": 7.4,
-      "geraete": ["Große Gusseisenpfanne oder Grillplatte", "breiter Pfannenwender", "Backpapier"]
+      "geraete": [
+        "Große Gusseisenpfanne oder Grillplatte",
+        "breiter Pfannenwender",
+        "Backpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Käse zwischen die Patties, solange beide noch in der Pfanne liegen: Dann verbindet er sie wie Kleber.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Bei acht Patties in Runden braten und die Pfanne zwischendurch wieder richtig heiß werden lassen, sonst kocht das Fleisch im eigenen Saft.", "konsens": "hoch", "gegenstimmen": ""}
+      {
+        "tipp": "Käse zwischen die Patties, solange beide noch in der Pfanne liegen: Dann verbindet er sie wie Kleber.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Bei acht Patties in Runden braten und die Pfanne zwischendurch wieder richtig heiß werden lassen, sonst kocht das Fleisch im eigenen Saft.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Beliebteste Produkte (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html", "art": "offiziell"},
-      {"titel": "Nachbau Double Cheeseburger (forktospoon)", "url": "https://forktospoon.com/wprm_print/mcdonalds-double-cheeseburger-recipe", "art": "blog"},
-      {"titel": "Nachbau mit doppeltem Patty (Mashed)", "url": "https://mashed.com/398651/copycat-mcdonalds-mcdouble-recipe", "art": "blog"}
+      {
+        "titel": "Beliebteste Produkte (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau Double Cheeseburger (forktospoon)",
+        "url": "https://forktospoon.com/wprm_print/mcdonalds-double-cheeseburger-recipe",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau mit doppeltem Patty (Mashed)",
+        "url": "https://mashed.com/398651/copycat-mcdonalds-mcdouble-recipe",
+        "art": "blog"
+      }
     ],
     "sicherheit": "aus_wissen",
     "sicherheit_hinweis": "Die deutsche Produktseite mit dem genauen Aufbau wurde nicht gefunden. Zwei Patties und zwei Scheiben Käse entsprechen dem Namen und dem bekannten Aufbau, sind für Deutschland aber nicht einzeln belegt."
@@ -168,24 +427,86 @@
     "beliebtheit_rang": 3,
     "was_es_ausmacht": "Ein Sesambrötchen in drei Teilen mit einer Brotscheibe in der Mitte. Dazwischen zwei dünne Patties, viel cremig-süßsaure Spezialsauce, fein geschnittener Eisbergsalat, eine Scheibe Käse, Gurken und Zwiebeln. Typisch sind das Verhältnis von viel Brot und Sauce zu wenig Fleisch und der kühle Salat neben dem warmen Patty.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Laut Produktseite: knackiger Salat, zartschmelzender Käse, zwei Patties aus 100 % Rindfleisch aus Deutschland, die Spezialsauce und ein fluffiges Brötchen.", "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-2050.html"},
-      {"fakt": "Seit Juli 2023 bekommt er mehr Sauce, und die Zwiebeln kommen schon am Grill auf das Patty.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"},
-      {"fakt": "Ein Schweizer Zutaten-PDF nennt Sesam im Brötchen (1,4 %), daneben Weizenmehl, Wasser, Zucker, Hefe, Rapsöl und Weizengluten. Das gilt für die Schweiz und nicht sicher für Deutschland.", "quelle": "https://mcdonalds.com/content/dam/sites/ch/nfl/pdf/2024_06_04_Zutatenliste_und_Allergene_Internet_Big_Mac_Double_and_Bacon_Tenders_Sundae_Nutella.pdf"},
-      {"fakt": "Die Spezialsauce gibt es in Deutschland seit 1971.", "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-dip-25-ml-201141.html"}
+      {
+        "fakt": "Laut Produktseite: knackiger Salat, zartschmelzender Käse, zwei Patties aus 100 % Rindfleisch aus Deutschland, die Spezialsauce und ein fluffiges Brötchen.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-2050.html"
+      },
+      {
+        "fakt": "Seit Juli 2023 bekommt er mehr Sauce, und die Zwiebeln kommen schon am Grill auf das Patty.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"
+      },
+      {
+        "fakt": "Ein Schweizer Zutaten-PDF nennt Sesam im Brötchen (1,4 %), daneben Weizenmehl, Wasser, Zucker, Hefe, Rapsöl und Weizengluten. Das gilt für die Schweiz und nicht sicher für Deutschland.",
+        "quelle": "https://mcdonalds.com/content/dam/sites/ch/nfl/pdf/2024_06_04_Zutatenliste_und_Allergene_Internet_Big_Mac_Double_and_Bacon_Tenders_Sundae_Nutella.pdf"
+      },
+      {
+        "fakt": "Die Spezialsauce gibt es in Deutschland seit 1971.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-dip-25-ml-201141.html"
+      },
+      {
+        "fakt": "Laut Wikipedia: Sesambrötchen in drei Teilen, zwei Rindfleisch-Patties, eine Scheibe Käse, Eisbergsalat in Streifen, Gurken, fein gehackte Zwiebeln, Spezialsauce ähnlich Thousand Island. Erfunden 1967 von einem Franchisenehmer bei Pittsburgh, in den USA landesweit seit 1968.",
+        "quelle": "https://en.wikipedia.org/wiki/Big_Mac"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Rinderhackfleisch, ca. 20 % Fett", "menge": 180, "einheit": "g", "hinweis": "4 × 45 g"},
-        {"name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)", "menge": 225, "einheit": "g", "stueck": 3, "hinweis": "2 ganze + 1 für die beiden Mittelscheiben"},
-        {"name": "Spezialsauce (Rezept: spezialsauce)", "menge": 60, "einheit": "g", "verweis": "spezialsauce"},
-        {"name": "Eisbergsalat, sehr fein geschnitten (3 mm)", "menge": 40, "einheit": "g"},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 35, "einheit": "g", "stueck": 2},
-        {"name": "Gewürzgurke in dünnen Scheiben", "menge": 16, "einheit": "g", "hinweis": "4 Scheiben"},
-        {"name": "Getrocknete Zwiebelwürfel", "menge": 3, "einheit": "g"},
-        {"name": "Wasser zum Einweichen", "menge": 12, "einheit": "ml"},
-        {"name": "Feines Salz", "menge": 1, "einheit": "g"},
-        {"name": "Schwarzer Pfeffer, fein gemahlen", "menge": 0.3, "einheit": "g"}
+        {
+          "name": "Rinderhackfleisch, ca. 20 % Fett",
+          "menge": 180,
+          "einheit": "g",
+          "hinweis": "4 × 45 g"
+        },
+        {
+          "name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)",
+          "menge": 225,
+          "einheit": "g",
+          "stueck": 3,
+          "hinweis": "2 ganze + 1 für die beiden Mittelscheiben"
+        },
+        {
+          "name": "Spezialsauce (Rezept: spezialsauce)",
+          "menge": 60,
+          "einheit": "g",
+          "verweis": "spezialsauce"
+        },
+        {
+          "name": "Eisbergsalat, sehr fein geschnitten (3 mm)",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 35,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Gewürzgurke in dünnen Scheiben",
+          "menge": 16,
+          "einheit": "g",
+          "hinweis": "4 Scheiben"
+        },
+        {
+          "name": "Getrocknete Zwiebelwürfel",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "name": "Wasser zum Einweichen",
+          "menge": 12,
+          "einheit": "ml"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein gemahlen",
+          "menge": 0.3,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Spezialsauce möglichst am Vortag anrühren und kalt stellen. Zwiebeln einweichen, Salat fein schneiden und kalt stellen.",
@@ -198,19 +519,60 @@
       ],
       "zeit_min": 40,
       "kosten_ca_eur": 4.8,
-      "geraete": ["Gusseisenpfanne", "Brotmesser", "Backpapier"]
+      "geraete": [
+        "Gusseisenpfanne",
+        "Brotmesser",
+        "Backpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Die Mittelscheibe ist Pflicht. Sie saugt Sauce auf und gibt dem Burger seine Höhe und seinen weichen Biss. Sie lässt sich aus einem dritten Brötchen schneiden.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Salat sehr fein schneiden und eiskalt verwenden. Grob gezupfte Blätter rutschen und schmecken nach Salat statt nach Original.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Den Käse auf die untere Ebene legen und die Gurken auf die obere. So steht es in vielen Nachbauten, und so lässt es sich bei Bildern des Originals erkennen.", "konsens": "mittel", "gegenstimmen": "Manche legen den Käse oben hin, damit er schmilzt. Geschmacklich ist der Unterschied klein."},
-      {"tipp": "Die Sauce mindestens zwei Stunden, besser über Nacht ziehen lassen.", "konsens": "hoch", "gegenstimmen": ""}
+      {
+        "tipp": "Die Mittelscheibe ist Pflicht. Sie saugt Sauce auf und gibt dem Burger seine Höhe und seinen weichen Biss. Sie lässt sich aus einem dritten Brötchen schneiden.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Salat sehr fein schneiden und eiskalt verwenden. Grob gezupfte Blätter rutschen und schmecken nach Salat statt nach Original.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Den Käse auf die untere Ebene legen und die Gurken auf die obere. So steht es in vielen Nachbauten, und so lässt es sich bei Bildern des Originals erkennen.",
+        "konsens": "mittel",
+        "gegenstimmen": "Manche legen den Käse oben hin, damit er schmilzt. Geschmacklich ist der Unterschied klein."
+      },
+      {
+        "tipp": "Die Sauce mindestens zwei Stunden, besser über Nacht ziehen lassen.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Produktseite (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/big-mac-2050.html", "art": "offiziell"},
-      {"titel": "Unsere Besten jetzt noch besser (2023)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html", "art": "offiziell"},
-      {"titel": "Zutatenliste Schweiz (PDF)", "url": "https://mcdonalds.com/content/dam/sites/ch/nfl/pdf/2024_06_04_Zutatenliste_und_Allergene_Internet_Big_Mac_Double_and_Bacon_Tenders_Sundae_Nutella.pdf", "art": "offiziell"},
-      {"titel": "Nachbau (The Slow Roasted Italian)", "url": "https://theslowroasteditalian.com/?p=121146", "art": "blog"}
+      {
+        "titel": "Produktseite (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/big-mac-2050.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Unsere Besten jetzt noch besser (2023)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Zutatenliste Schweiz (PDF)",
+        "url": "https://mcdonalds.com/content/dam/sites/ch/nfl/pdf/2024_06_04_Zutatenliste_und_Allergene_Internet_Big_Mac_Double_and_Bacon_Tenders_Sundae_Nutella.pdf",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau (The Slow Roasted Italian)",
+        "url": "https://theslowroasteditalian.com/?p=121146",
+        "art": "blog"
+      },
+      {
+        "titel": "Big Mac (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "art": "lexikon"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Bestandteile laut deutscher Produktseite und Änderungen von 2023 sind belegt. Die genaue Schichtfolge stammt aus allgemeinem Wissen und Nachbauten."
@@ -224,23 +586,76 @@
     "beliebtheit_rang": 7,
     "was_es_ausmacht": "Ein dickeres, saftiges Patty von etwa einem Viertelpfund (roh gut 110 g) auf einem Sesambrötchen, mit zwei Scheiben Käse, Ketchup, Senf, Gurken und Zwiebeln. Er schmeckt mehr nach gebratenem Rindfleisch als die kleinen Burger, und der doppelte Käse macht ihn cremig.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Deutsche Produktseiten für die einfache und die doppelte Version sind vorhanden. Das Patty ist aus 100 % Rindfleisch aus Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html"},
-      {"fakt": "Die Kette beschreibt zwei Scheiben zartschmelzenden Käse.", "quelle": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html"},
-      {"fakt": "Österreichische Zutatenlisten nennen Zwiebel, Senf, Ketchup, Gewürzgurke und eine Salz-Pfeffer-Würzung. Das gilt für Österreich, nicht sicher für Deutschland.", "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"},
-      {"fakt": "Die US-Seite gibt für das Viertelpfund-Patty 4 Unzen (113 g) Rohgewicht an.", "quelle": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder.html"}
+      {
+        "fakt": "Deutsche Produktseiten für die einfache und die doppelte Version sind vorhanden. Das Patty ist aus 100 % Rindfleisch aus Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html"
+      },
+      {
+        "fakt": "Die Kette beschreibt zwei Scheiben zartschmelzenden Käse.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html"
+      },
+      {
+        "fakt": "Österreichische Zutatenlisten nennen Zwiebel, Senf, Ketchup, Gewürzgurke und eine Salz-Pfeffer-Würzung. Das gilt für Österreich, nicht sicher für Deutschland.",
+        "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"
+      },
+      {
+        "fakt": "Die US-Seite gibt für das Viertelpfund-Patty 4 Unzen (113 g) Rohgewicht an.",
+        "quelle": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder.html"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Rinderhackfleisch, ca. 20 % Fett", "menge": 230, "einheit": "g", "hinweis": "2 × 115 g"},
-        {"name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)", "menge": 150, "einheit": "g", "stueck": 2},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 70, "einheit": "g", "stueck": 4},
-        {"name": "Tomatenketchup", "menge": 20, "einheit": "g"},
-        {"name": "Milder gelber Senf", "menge": 8, "einheit": "g"},
-        {"name": "Gewürzgurke in dünnen Scheiben", "menge": 16, "einheit": "g", "hinweis": "4 Scheiben"},
-        {"name": "Weiße Zwiebel, sehr fein gewürfelt", "menge": 16, "einheit": "g", "hinweis": "oder 3 g Trockenzwiebeln eingeweicht"},
-        {"name": "Feines Salz", "menge": 1.5, "einheit": "g"},
-        {"name": "Schwarzer Pfeffer, fein gemahlen", "menge": 0.4, "einheit": "g"}
+        {
+          "name": "Rinderhackfleisch, ca. 20 % Fett",
+          "menge": 230,
+          "einheit": "g",
+          "hinweis": "2 × 115 g"
+        },
+        {
+          "name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)",
+          "menge": 150,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 70,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Tomatenketchup",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "name": "Milder gelber Senf",
+          "menge": 8,
+          "einheit": "g"
+        },
+        {
+          "name": "Gewürzgurke in dünnen Scheiben",
+          "menge": 16,
+          "einheit": "g",
+          "hinweis": "4 Scheiben"
+        },
+        {
+          "name": "Weiße Zwiebel, sehr fein gewürfelt",
+          "menge": 16,
+          "einheit": "g",
+          "hinweis": "oder 3 g Trockenzwiebeln eingeweicht"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 1.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein gemahlen",
+          "menge": 0.4,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Hack in zwei Portionen zu 115 g teilen, locker zu Kugeln formen und zwischen Backpapier auf 12 cm und etwa 8 mm Dicke drücken. In die Mitte eine flache Mulde drücken, damit das Patty sich nicht wölbt.",
@@ -251,20 +666,60 @@
       ],
       "zeit_min": 25,
       "kosten_ca_eur": 4.5,
-      "geraete": ["Gusseisenpfanne", "Pfannenwender", "Backpapier"]
+      "geraete": [
+        "Gusseisenpfanne",
+        "Pfannenwender",
+        "Backpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Eine Käsescheibe unter und eine über das Patty. So schmilzt der Käse von beiden Seiten in das Fleisch.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Mulde in die Mitte drücken, sonst wird das dickere Patty zur Kugel.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Für dieses Patty ruhig gutes, frisch gewolftes Rindfleisch nehmen: Wegen seiner Dicke schmeckt man das Fleisch hier stärker als bei den kleinen Burgern.", "konsens": "mittel", "gegenstimmen": "In den USA ist das Patty frisch, in Deutschland ist das nicht belegt."}
+      {
+        "tipp": "Eine Käsescheibe unter und eine über das Patty. So schmilzt der Käse von beiden Seiten in das Fleisch.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Mulde in die Mitte drücken, sonst wird das dickere Patty zur Kugel.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Für dieses Patty ruhig gutes, frisch gewolftes Rindfleisch nehmen: Wegen seiner Dicke schmeckt man das Fleisch hier stärker als bei den kleinen Burgern.",
+        "konsens": "mittel",
+        "gegenstimmen": "In den USA ist das Patty frisch, in Deutschland ist das nicht belegt."
+      }
     ],
     "quellen": [
-      {"titel": "Produktseite (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html", "art": "offiziell"},
-      {"titel": "Doppelte Version (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/double-hamburger-royal-kse-2575.html", "art": "offiziell"},
-      {"titel": "Standardprodukte Österreich 06/2025 (PDF)", "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf", "art": "offiziell"},
-      {"titel": "Quarter Pounder (Kette, USA)", "url": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder.html", "art": "offiziell"},
-      {"titel": "Nachbau Quarter Pounder with Cheese (Mashed)", "url": "https://www.mashed.com/365490/mcdonalds-quarter-pounder-with-cheese-copycat-recipe/", "art": "blog"},
-      {"titel": "Nachbau Quarter Pounder (copykat)", "url": "https://copykat.com/mcdonalds-quarter-pounder/", "art": "blog"}
+      {
+        "titel": "Produktseite (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Doppelte Version (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/double-hamburger-royal-kse-2575.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Standardprodukte Österreich 06/2025 (PDF)",
+        "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Quarter Pounder (Kette, USA)",
+        "url": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau Quarter Pounder with Cheese (Mashed)",
+        "url": "https://www.mashed.com/365490/mcdonalds-quarter-pounder-with-cheese-copycat-recipe/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau Quarter Pounder (copykat)",
+        "url": "https://copykat.com/mcdonalds-quarter-pounder/",
+        "art": "blog"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Zwei Käsescheiben und die Fleischherkunft sind für Deutschland belegt. Die Beläge sind nur für Österreich belegt, und das Gewicht von 113 g ist die US-Angabe."
@@ -278,29 +733,115 @@
     "beliebtheit_rang": 9,
     "was_es_ausmacht": "Ein großes Rindfleisch-Patty in einem großen Sesambrötchen mit rauchig-cremiger Sauce, mehreren Scheiben Käse, Bacon, Tomate, Salat und Zwiebeln. Er ist üppig und saftig, und die Sauce schmeckt deutlich nach Rauch.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Teil der Plattform für große Burger. Im August 2026 wurde er als bereits bestehendes Produkt neben neuen Bacon-Burgern genannt.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fuer-den-big-mcdonalds-hunger.html"},
-      {"fakt": "Alle Burger der Plattform verwenden laut Kette 100 % Rindfleisch aus Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/dein-hunger-brauchts-big.html"}
+      {
+        "fakt": "Teil der Plattform für große Burger. Im August 2026 wurde er als bereits bestehendes Produkt neben neuen Bacon-Burgern genannt.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fuer-den-big-mcdonalds-hunger.html"
+      },
+      {
+        "fakt": "Alle Burger der Plattform verwenden laut Kette 100 % Rindfleisch aus Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/dein-hunger-brauchts-big.html"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Rinderhackfleisch, ca. 20 % Fett", "menge": 300, "einheit": "g", "hinweis": "2 × 150 g"},
-        {"name": "Große Sesam-Burgerbrötchen (ca. 90 g)", "menge": 180, "einheit": "g", "stueck": 2},
-        {"name": "Schmelzkäse-Scheiben", "menge": 105, "einheit": "g", "stueck": 6},
-        {"name": "Frühstücksspeck (Bacon) in Scheiben", "menge": 60, "einheit": "g", "hinweis": "ca. 6 Scheiben"},
-        {"name": "Tomate in Scheiben", "menge": 60, "einheit": "g"},
-        {"name": "Eisbergsalat, in Streifen", "menge": 30, "einheit": "g"},
-        {"name": "Weiße Zwiebel, fein gewürfelt", "menge": 16, "einheit": "g"},
-        {"name": "Mayonnaise", "menge": 40, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Naturjoghurt", "menge": 10, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Milder gelber Senf", "menge": 3, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Zucker", "menge": 2, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Geräuchertes Paprikapulver", "menge": 1, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Zwiebelpulver", "menge": 0.5, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Knoblauchpulver", "menge": 0.3, "einheit": "g", "hinweis": "Rauchsauce"},
-        {"name": "Flüssiges Raucharoma (nach Wunsch)", "menge": 0.2, "einheit": "ml", "hinweis": "Rauchsauce, 2–3 Tropfen"},
-        {"name": "Feines Salz", "menge": 2, "einheit": "g"},
-        {"name": "Schwarzer Pfeffer, fein gemahlen", "menge": 0.5, "einheit": "g"}
+        {
+          "name": "Rinderhackfleisch, ca. 20 % Fett",
+          "menge": 300,
+          "einheit": "g",
+          "hinweis": "2 × 150 g"
+        },
+        {
+          "name": "Große Sesam-Burgerbrötchen (ca. 90 g)",
+          "menge": 180,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Schmelzkäse-Scheiben",
+          "menge": 105,
+          "einheit": "g",
+          "stueck": 6
+        },
+        {
+          "name": "Frühstücksspeck (Bacon) in Scheiben",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "ca. 6 Scheiben"
+        },
+        {
+          "name": "Tomate in Scheiben",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "name": "Eisbergsalat, in Streifen",
+          "menge": 30,
+          "einheit": "g"
+        },
+        {
+          "name": "Weiße Zwiebel, fein gewürfelt",
+          "menge": 16,
+          "einheit": "g"
+        },
+        {
+          "name": "Mayonnaise",
+          "menge": 40,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Naturjoghurt",
+          "menge": 10,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Milder gelber Senf",
+          "menge": 3,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Zucker",
+          "menge": 2,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Geräuchertes Paprikapulver",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Zwiebelpulver",
+          "menge": 0.5,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Knoblauchpulver",
+          "menge": 0.3,
+          "einheit": "g",
+          "hinweis": "Rauchsauce"
+        },
+        {
+          "name": "Flüssiges Raucharoma (nach Wunsch)",
+          "menge": 0.2,
+          "einheit": "ml",
+          "hinweis": "Rauchsauce, 2–3 Tropfen"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 2,
+          "einheit": "g"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein gemahlen",
+          "menge": 0.5,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Alle Saucenzutaten verrühren und mindestens 30 Minuten kalt stellen.",
@@ -311,15 +852,35 @@
       ],
       "zeit_min": 35,
       "kosten_ca_eur": 7.1,
-      "geraete": ["Große Pfanne mit Deckel", "Pfannenwender", "Küchenpapier"]
+      "geraete": [
+        "Große Pfanne mit Deckel",
+        "Pfannenwender",
+        "Küchenpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Den Rauchgeschmack über die Sauce holen, nicht über das Fleisch: Geräuchertes Paprikapulver ist der einfachste Weg.", "konsens": "mittel", "gegenstimmen": "Flüssiges Raucharoma wirkt schnell zu stark. Lieber tropfenweise arbeiten."},
-      {"tipp": "Patty im ausgelassenen Bacon-Fett braten, dann schmeckt der ganze Burger nach Bacon.", "konsens": "mittel", "gegenstimmen": ""}
+      {
+        "tipp": "Den Rauchgeschmack über die Sauce holen, nicht über das Fleisch: Geräuchertes Paprikapulver ist der einfachste Weg.",
+        "konsens": "mittel",
+        "gegenstimmen": "Flüssiges Raucharoma wirkt schnell zu stark. Lieber tropfenweise arbeiten."
+      },
+      {
+        "tipp": "Patty im ausgelassenen Bacon-Fett braten, dann schmeckt der ganze Burger nach Bacon.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Plattform für große Burger (Pressemitteilung 08/2026)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fuer-den-big-mcdonalds-hunger.html", "art": "offiziell"},
-      {"titel": "Neue Burger für den großen Hunger (Pressemitteilung)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/dein-hunger-brauchts-big.html", "art": "offiziell"}
+      {
+        "titel": "Plattform für große Burger (Pressemitteilung 08/2026)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fuer-den-big-mcdonalds-hunger.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Neue Burger für den großen Hunger (Pressemitteilung)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/dein-hunger-brauchts-big.html",
+        "art": "offiziell"
+      }
     ],
     "sicherheit": "aus_wissen",
     "sicherheit_hinweis": "Ob das Produkt dauerhaft angeboten wird, ist nicht sicher, die Plattform wechselt ihre Burger. Aufbau, Käsesorte, Patty-Gewicht und Saucenrezept wurden nicht offiziell bestätigt. Sie beruhen auf allgemeinem Wissen und sind eine eigene Annäherung."

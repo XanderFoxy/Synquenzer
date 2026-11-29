@@ -1,0 +1,211 @@
+{
+  "produkte": [
+    {
+      "id": "eisbecher-stueckchen",
+      "kategorie": "eis",
+      "generischer_name": "Softeis-Becher mit eingerührten Stückchen",
+      "vorbild": "McFlurry",
+      "vorbild_status": "Dauersortiment in DE (Sorten wechseln, manche nur in teilnehmenden Restaurants)",
+      "was_es_ausmacht": "Weiches, mild-vanilliges Milch-Softeis, in das grob gebrochene Kekse, Schokolinsen oder Riegelstücke nur kurz eingewirbelt werden – Stückchen bleiben knackig, das Eis bleibt fest genug, dass man den Becher kurz umdrehen könnte. Dazu wahlweise eine Sauce.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Eisbasis: Milcheis 3,5 % Fett (dieselbe Basis wie Sundae und Tüte)", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Basis heißt 'Softeis Original'; Toppings: Kakaokeks-Crunch und bunte Schokolinsen; Saucen: cremige Schoko-Sauce und flüssige Karamell-Sauce", "land": "DE", "stand": "2026", "quelle": "q-de-dessert", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Mix & Match: '4 köstliche Toppings und 3 leckere Saucen'; an anderer Stelle '4 Toppings und 4 Saucen' (auch für die Premium Waffel)", "land": "DE", "stand": "2026", "quelle": "q-de-mixmatch", "gewissheit": "offiziell, Suchauszug; Zahlen widersprechen sich je nach Seite"},
+        {"fakt": "Karamell-Sauce: Glukosesirup, gezuckerte Kondensmilch (Vollmilch, Zucker), Butter, Pektin, Salz, Stabilisator Natriumcitrat", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offiziell, Suchauszug (Text teils verstümmelt)"},
+        {"fakt": "Seit 2022 dauerhaft eine vegane Schoko-Softeisbasis", "land": "DE", "stand": "2022", "quelle": "q-de-vegan", "gewissheit": "offiziell (Presse); Status 2026 nicht neu geprüft"},
+        {"fakt": "Erfunden 1995 von einem Franchisenehmer in Bathurst (Kanada), erste Sorte mit Kakaokeksen; Stückchen werden mit einem Spezial-Löffel eingerührt, der auf einen Mixer gesteckt wird", "land": "CA/USA", "stand": "2026", "quelle": "q-wiki-mcflurry", "gewissheit": "Lexikon"}
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {"menge": 300, "einheit": "g", "zutat": "frisches Softeis aus dem Grundmix (gl-softeis-mix)", "hinweis": "oder 300 g angetautes Vanille-Milcheis (gl-ohne-eismaschine, Schnellweg)"},
+          {"menge": 40, "einheit": "g", "zutat": "Stückchen nach Sorte (siehe 'sorten')", "hinweis": "≈ 20 g pro Becher; vorher 15 Minuten einfrieren"},
+          {"menge": 40, "einheit": "g", "zutat": "Sauce nach Wahl (Karamell aus 'sundae-karamell' oder Schoko aus 'sundae-schoko')", "hinweis": "optional, zimmerwarm, nicht heiß"}
+        ],
+        "schritte": [
+          "Zwei Becher oder Gläser 15 Minuten ins Gefrierfach stellen, die Stückchen ebenfalls.",
+          "Kekse in einem Gefrierbeutel mit dem Nudelholz grob zerdrücken: Mischung aus Krümeln und erbsengroßen Stücken. Riegel in 5-mm-Würfel schneiden.",
+          "Je 150 g Softeis in einen Becher geben, Stückchen und einen Teil der Sauce obendrauf.",
+          "Mit einem langen, schmalen Löffel 3–4 Mal von unten nach oben durchziehen – nicht verrühren. Es sollen sichtbare Schlieren und ganze Stücke bleiben.",
+          "Rest der Stückchen darüberstreuen und sofort servieren."
+        ],
+        "zeit_min": 10,
+        "zeit_aktiv_min": 10,
+        "kosten_ca_eur": 1.6,
+        "kosten_hinweis": "2 Becher mit selbst gemachtem Softeis und Kakaokeksen; mit gekauftem Eis ähnlich",
+        "geraete": ["Eismaschine (oder Mixer/Küchenmaschine für die Variante ohne)", "Gefrierbeutel + Nudelholz", "langer Löffel", "optional Handrührgerät mit nur einem Rührbesen auf kleinster Stufe (5 Sekunden)"],
+        "variante_ohne_eismaschine": "Grundmix als Würfel gefrieren und im Mixer glatt rühren (gl-ohne-eismaschine), dann Stückchen mit dem Löffel unterziehen. Oder Schnellweg: gekauftes Milcheis 10 Minuten antauen, glatt rühren, Stückchen unterziehen."
+      },
+      "sorten": [
+        {"id": "s-kakaokeks", "generischer_name": "Kakaokeks-Crunch", "vorbild": "McFlurry Oreo", "einruehren": "2 gefüllte Kakaokekse pro Becher, grob gebrochen, Füllung mitverwenden", "sauce": "keine oder Schoko", "status_de": "Dauer-Topping laut offizieller Dessertseite", "quelle": "q-de-dessert"},
+        {"id": "s-schokolinsen", "generischer_name": "Bunte Schokolinsen", "vorbild": "McFlurry Smarties (auch mit Karamell-Sauce)", "einruehren": "20 g bunte Schokolinsen, die Hälfte grob gehackt", "sauce": "Karamell", "status_de": "Dauer-Topping laut offizieller Dessertseite", "quelle": "q-de-dessert"},
+        {"id": "s-grundbecher", "generischer_name": "Grundbecher nur mit Sauce", "vorbild": "McFlurry Original Mix & Match", "einruehren": "nur Sauce: Schoko, Karamell, Erdbeer, Himbeer oder Rote Grütze", "sauce": "nach Wahl", "status_de": "offiziell; nicht in allen Restaurants", "quelle": "q-de-mixmatch"},
+        {"id": "s-mandelkrokant", "generischer_name": "Karamell-Mandelkrokant", "vorbild": "McFlurry Daim", "einruehren": "20 g Mandelkrokant-Schokoriegel, fein gehackt (oder Mandelkrokant + Milchschokolade)", "sauce": "Karamell", "status_de": "offizielle Produktseite vorhanden; zeitweise/Aktion", "quelle": "q-mcdomenu"},
+        {"id": "s-keks-karamell", "generischer_name": "Keks-Karamell-Riegel", "vorbild": "McFlurry Twix-Karamell", "einruehren": "1 Keks-Karamell-Schokoriegel, gewürfelt", "sauce": "Karamell", "status_de": "offizielle Produktseite vorhanden; zeitweise", "quelle": "q-mcdomenu"},
+        {"id": "s-erdnuss-karamell", "generischer_name": "Erdnuss-Karamell-Riegel", "vorbild": "McFlurry Snickers-Karamell", "einruehren": "1 Erdnuss-Karamell-Riegel, gewürfelt", "sauce": "Karamell", "status_de": "offizielle Produktseite vorhanden; zeitweise", "quelle": "q-mcdomenu"},
+        {"id": "s-kokos-karamell", "generischer_name": "Goldener Kokos-Karamell-Knusper", "vorbild": "McFlurry Golden Caramel Crunch / Caramel Coconut Crunch", "einruehren": "15 g geröstete Kokoschips + 10 g Karamell-Knusperstücke (z. B. zerbröselte Karamellwaffel)", "sauce": "Karamell", "status_de": "Aktion 2026", "quelle": "q-zuckerwelt-2026"},
+        {"id": "s-schoko-brezel", "generischer_name": "Schoko-Brezel", "vorbild": "McFlurry Choc Pretzel", "einruehren": "15 g schokolierte Mini-Salzbrezeln, gebrochen", "sauce": "Schoko", "status_de": "Aktion (laut offizieller Dessertseite)", "quelle": "q-de-dessert"},
+        {"id": "s-eisriegel-karamell", "generischer_name": "Schoko-Karamell-Eisriegel-Stil", "vorbild": "McFlurry Magnum Billionaire", "einruehren": "gehackte dunkle Schokolade + Karamell-Kekswürfel", "sauce": "Karamell", "status_de": "Aktion; genaue Zutaten nicht geprüft", "quelle": "q-mcdomenu"},
+        {"id": "s-saure-zungen", "generischer_name": "Saure Fruchtgummi-Zungen", "vorbild": "McFlurry mit Sauren Drachenzungen", "einruehren": "20 g saure Fruchtgummistreifen, in 1-cm-Stücke geschnitten", "sauce": "keine", "status_de": "Aktion Mai bis 16.07.2025, nicht mehr im Angebot", "quelle": "q-de-hitschies"},
+        {"id": "s-vegan-schoko", "generischer_name": "Veganer Schoko-Becher mit Schoko-Fruchtgummi-Linsen", "vorbild": "veganer McFlurry (Schoko-Softeis + Schoko-Fruchtgummi)", "einruehren": "20 g vegane Schoko-Fruchtgummi-Linsen", "sauce": "keine", "status_de": "seit 2022 (Status 2026 nicht neu geprüft)", "quelle": "q-kaufda-vegan", "basis_hinweis": "Basis vegan: 500 ml Hafer- oder Sojadrink, 60 ml Kokosmilch, 25 g Kakao, 100 g Zucker, 30 g Glukosesirup, 1 g Johannisbrotkernmehl – wie gl-softeis-mix kochen und gefrieren"},
+        {"id": "s-weisse-waffel-erdbeer", "generischer_name": "Weiße Schoko-Waffel mit Erdbeersauce", "vorbild": "McFlurry KitKat White", "einruehren": "1 weiße Schoko-Knusperwaffel, gewürfelt", "sauce": "Erdbeer", "status_de": "nur auf Drittseite genannt, unbestätigt", "quelle": "q-mcdomenu"},
+        {"id": "s-granola-choc", "generischer_name": "Schoko-Granola", "vorbild": "Wahlzutat Granola Choc", "einruehren": "20 g Schoko-Knuspermüsli", "sauce": "nach Wahl", "status_de": "offizielle Wahlzutat-Seite vorhanden", "quelle": "q-de-himbeersauce"},
+        {"id": "s-int-karamellkeks", "generischer_name": "Karamellkeks (international)", "vorbild": "McFlurry Lotus Biscoff (CH, zeitweise)", "einruehren": "2 Karamellkekse, zerbröselt + 1 TL Karamellkeks-Creme", "sauce": "Karamell", "status_de": "nicht in DE bestätigt", "quelle": "q-wiki-mcflurry"},
+        {"id": "s-int-sirupwaffel", "generischer_name": "Sirupwaffel (international)", "vorbild": "McFlurry Stroopwafel (NL, CA)", "einruehren": "1 Sirupwaffel, gewürfelt", "sauce": "Karamell", "status_de": "nicht in DE", "quelle": "q-wiki-mcflurry"},
+        {"id": "s-int-schokolinsen-erdnuss", "generischer_name": "Schokolinsen mit Erdnuss (international)", "vorbild": "McFlurry M&M's (USA, CH)", "einruehren": "20 g Schokolinsen, halb gehackt", "sauce": "keine", "status_de": "nicht in DE", "quelle": "q-wiki-mcflurry"}
+      ],
+      "geheimtipps": [
+        {"tipp": "Softeis statt hartem Eis aus der Packung – hartes Eis lässt sich nicht einwirbeln, ohne die Stückchen zu zerdrücken.", "konsens": "stark", "gegenstimme": "Viele nehmen trotzdem gekauftes Eis und lassen es nur antauen; geschmacklich gut, Textur dichter.", "quellen": ["q-copykat-mcflurry", "q-tsr-mcflurry"]},
+        {"tipp": "Stückchen und Becher vorher einfrieren, nur kurz einziehen – das Original wird nur Sekunden gerührt.", "konsens": "stark", "gegenstimme": "Wer es 'Blizzard-artig' komplett durchgemischt mag, rührt länger – dann wird es weicher.", "quellen": ["q-wiki-mcflurry", "q-creami-mcflurry"]},
+        {"tipp": "Mit Eis-Prozessor: Mulde in die Mitte drücken, Stückchen hinein und Einrühr-Programm – kommt dem Original-Rührlöffel am nächsten.", "konsens": "mittel", "gegenstimme": "Ohne Gerät reicht ein Löffel; ein Gerät nur dafür lohnt sich kaum.", "quellen": ["q-creami-mcflurry"]},
+        {"tipp": "Die Kekscreme mit einrühren: Die Füllung der Kakaokekse macht den typischen hellen Grauschimmer.", "konsens": "mittel", "gegenstimme": "Manche kratzen die Füllung ab, damit es weniger süß wird.", "quellen": ["q-copykat-mcflurry"]},
+        {"tipp": "Forenwissen (über Presseberichte): Wenn der Automat 'kaputt' ist, läuft oft nur die stundenlange Heiz-Reinigung – zu Hause ist das der Grund, den Grundmix selbst zu machen.", "konsens": "mittel", "gegenstimme": "Ex-Mitarbeiter sagen auch: Die Maschinen sind eher schwer zu bedienen als wirklich defekt.", "quellen": ["q-wiki-machine", "q-fox-maschine"]}
+      ],
+      "quellen": ["q-de-pdf-2019", "q-de-dessert", "q-de-mixmatch", "q-de-vegan", "q-de-hitschies", "q-kaufda", "q-kaufda-vegan", "q-zuckerwelt-2026", "q-mcdomenu", "q-wiki-mcflurry", "q-wiki-machine", "q-copykat-mcflurry", "q-tsr-mcflurry", "q-creami-mcflurry", "q-fox-maschine"],
+      "sicherheit": [
+        "Allergene: Milch; je nach Stückchen Gluten (Kekse, Brezeln, Waffeln), Erdnüsse, Mandeln/Nüsse, Soja.",
+        "Selbst gemachten Mix immer erhitzen (80 °C) und schnell abkühlen; nicht länger als 2 Tage im Kühlschrank lagern.",
+        "Eismaschine und Rührer nach jedem Gebrauch gründlich heiß spülen und trocknen – Milchreste verderben schnell."
+      ]
+    },
+    {
+      "id": "softeis-tuete",
+      "kategorie": "eis",
+      "generischer_name": "Softeis in der Waffeltüte",
+      "vorbild": "Softeis-Tüte (in den USA 'Vanilla Cone'; in DE 'Premium Waffel' erwähnt)",
+      "vorbild_status": "In DE keine eigene Produktseite für eine einfache Tüte gefunden; die offizielle Seite erwähnt eine 'Premium Waffel' mit Toppings und Saucen. In anderen Ländern ist die Tüte Standard. Unsicher.",
+      "was_es_ausmacht": "Eine hohe, gleichmäßige Spirale aus Softeis mit kleiner Locke oben, in einer knusprigen, leicht süßen Waffeltüte. Das Eis ist so kalt und fest, dass die Spirale stehen bleibt.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Gleiches Softeis wie Becher und Sundae", "land": "allgemein", "stand": "2026", "quelle": "q-wiki-mcflurry", "gewissheit": "Lexikon"},
+        {"fakt": "'Bei McFlurry und der Premium Waffel stehen 4 Toppings und 4 Saucen zur Auswahl'", "land": "DE", "stand": "2026", "quelle": "q-de-himbeersauce", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Ausgabe bei etwa −8 bis −4 °C mit 35–45 % eingeschlagener Luft", "land": "allgemein", "stand": "Herstellerangabe", "quelle": "q-taylor-overrun", "gewissheit": "Hersteller"}
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {"menge": 1, "einheit": "Rezept", "zutat": "Softeis-Grundmix (gl-softeis-mix), frisch aus der Eismaschine", "hinweis": "ca. 600 g Eis"},
+          {"menge": 4, "einheit": "Stück", "zutat": "Waffeltüten (Hörnchen)", "hinweis": "für 'Premium': Waffeltüten mit Schokoladenrand"},
+          {"menge": 40, "einheit": "g", "zutat": "Sauce oder Streusel nach Wahl", "hinweis": "optional"}
+        ],
+        "schritte": [
+          "Einen großen Spritzbeutel mit großer Sterntülle (oder ohne Tülle, Spitze 2 cm abschneiden) 10 Minuten ins Gefrierfach legen.",
+          "Das Softeis direkt aus der Maschine in den Beutel füllen und 5 Minuten ins Gefrierfach legen, damit es standfest wird.",
+          "Tüte schräg halten, mit dem Beutel am Innenrand beginnen und in 3 kleiner werdenden Kreisen nach oben spritzen.",
+          "Zum Schluss den Beutel kurz anheben und mit einer schnellen Drehung abreißen – so entsteht die Locke.",
+          "Sofort servieren, nach Wunsch mit Sauce."
+        ],
+        "zeit_min": 10,
+        "zeit_aktiv_min": 10,
+        "kosten_ca_eur": 3.2,
+        "kosten_hinweis": "4 Tüten inkl. Grundmix (≈ 0,80 € pro Tüte)",
+        "geraete": ["Eismaschine", "Spritzbeutel", "große Sterntülle (optional)"],
+        "variante_ohne_eismaschine": "Grundmix als Würfel gefrieren, im Mixer glatt rühren (gl-ohne-eismaschine), in den gekühlten Spritzbeutel füllen und 10 Minuten anziehen lassen. Die Spirale wird etwas weniger hoch, hält aber."
+      },
+      "geheimtipps": [
+        {"tipp": "Die Spirale gelingt nur mit sehr kaltem, frischem Eis – lieber 5 Minuten im Beutel nachfrieren als sofort spritzen.", "konsens": "mittel", "gegenstimme": "Zu lange im Gefrierfach wird es zu hart zum Spritzen.", "quellen": ["q-taylor-hard-soft"]},
+        {"tipp": "Einen Klecks geschmolzene Schokolade in die Tütenspitze geben und fest werden lassen – dann tropft nichts unten heraus.", "konsens": "einzelstimme", "gegenstimme": "Verändert den Geschmack leicht; das Original hat das nicht.", "quellen": []}
+      ],
+      "quellen": ["q-wiki-mcflurry", "q-de-himbeersauce", "q-taylor-overrun", "q-taylor-hard-soft"],
+      "sicherheit": [
+        "Allergene: Milch, Gluten (Waffel), je nach Waffel Soja, Ei.",
+        "Mix erhitzen und schnell kühlen (siehe Grundmix)."
+      ]
+    },
+    {
+      "id": "sundae-karamell",
+      "kategorie": "eis",
+      "generischer_name": "Softeis-Becher mit Karamellsauce",
+      "vorbild": "McSundae Original mit Karamell-Sauce",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Weißes Softeis, über das eine glänzende, milchige Karamellsauce läuft – eher hell und mild wie Milchkaramell, nicht bitter wie dunkel gebrannter Zucker.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Karamell-Sauce: Glukosesirup, gezuckerte Kondensmilch (Vollmilch, Zucker), Butter, Pektin (Geliermittel), Salz, Stabilisator Natriumcitrat", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offiziell, Suchauszug (Text teils verstümmelt)"},
+        {"fakt": "Eis: 'Milcheis 3,5 % Fett'; Werbetext: '100 % Milch aus Bayern'", "land": "DE", "stand": "2019/2026", "quelle": "q-de-sundae-karamell", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Österreich: 'Milch Sundae Eiscreme (3,5 %)' + 'Topping Karamellsauce'", "land": "AT", "stand": "04/2025", "quelle": "q-at-pdf-2025-04", "gewissheit": "offiziell, Suchauszug"}
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {"menge": 600, "einheit": "g", "zutat": "Softeis aus dem Grundmix (gl-softeis-mix)", "hinweis": "150 g pro Becher"},
+          {"menge": 200, "einheit": "g", "zutat": "gezuckerte Kondensmilch", "hinweis": "für die Sauce"},
+          {"menge": 60, "einheit": "g", "zutat": "Glukosesirup", "hinweis": "für Glanz und Fließen"},
+          {"menge": 30, "einheit": "g", "zutat": "Butter", "hinweis": ""},
+          {"menge": 2, "einheit": "Prisen", "zutat": "Salz", "hinweis": ""},
+          {"menge": 3, "einheit": "EL", "zutat": "Milch", "hinweis": "zum Einstellen der Konsistenz"}
+        ],
+        "schritte": [
+          "Kondensmilch, Glukosesirup, Butter und Salz in einem kleinen Topf mit dickem Boden verrühren.",
+          "Bei mittlerer Hitze unter ständigem Rühren 8–10 Minuten köcheln, bis die Masse hellbraun wird und nach Karamell riecht. Am Boden nichts anbrennen lassen.",
+          "Vom Herd nehmen und die Milch löffelweise einrühren, bis die Sauce vom Löffel läuft wie flüssiger Honig.",
+          "Auf Zimmertemperatur abkühlen lassen – sie dickt dabei nach. Bei Bedarf noch einen Löffel Milch zugeben.",
+          "Softeis in gekühlte Becher geben, je 2 EL Sauce darüber laufen lassen."
+        ],
+        "zeit_min": 25,
+        "zeit_aktiv_min": 15,
+        "kosten_ca_eur": 3.4,
+        "kosten_hinweis": "4 Becher inkl. Grundmix; Sauce reicht für ca. 8 Becher",
+        "geraete": ["kleiner Topf mit dickem Boden", "Silikon-Teigschaber", "Eismaschine"],
+        "variante_ohne_eismaschine": "Softeis nach gl-ohne-eismaschine (Würfel + Mixer) oder angetautes Vanille-Milcheis glatt rühren."
+      },
+      "geheimtipps": [
+        {"tipp": "Karamell aus Kondensmilch statt aus gebranntem Zucker – genau so steht es in der Original-Zutatenliste, deshalb schmeckt die Sauce milchig-mild.", "konsens": "stark", "gegenstimme": "Wer es kräftiger mag, karamellisiert erst 50 g Zucker hell und löscht mit der Kondensmilch ab.", "quellen": ["q-de-pdf-2019"]},
+        {"tipp": "Eine Prise mehr Salz hebt den Karamellgeschmack, ohne dass es nach 'Salted Caramel' schmeckt.", "konsens": "mittel", "gegenstimme": "Das Original ist kaum salzig – also sparsam.", "quellen": []},
+        {"tipp": "Sauce nur zimmerwarm darübergeben, nicht heiß – sonst schmilzt das Softeis sofort zu Suppe.", "konsens": "stark", "gegenstimme": "Beim US-Schoko-Sundae ist die Sauce bewusst warm.", "quellen": ["q-eathealthy-fudge"]}
+      ],
+      "quellen": ["q-de-pdf-2019", "q-de-sundae-karamell", "q-at-pdf-2025-04", "q-eathealthy-fudge"],
+      "sicherheit": [
+        "Allergene: Milch.",
+        "Kochende Zuckermasse ist über 100 °C heiß und klebt auf der Haut – nicht probieren, bevor sie abgekühlt ist; Kinder fernhalten.",
+        "Sauce im Glas im Kühlschrank bis 1 Woche; vor Gebrauch kurz erwärmen und glatt rühren."
+      ]
+    },
+    {
+      "id": "sundae-schoko",
+      "kategorie": "eis",
+      "generischer_name": "Softeis-Becher mit Schokosauce",
+      "vorbild": "McSundae Original mit Schoko-Sauce (USA: Hot Fudge Sundae)",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Mildes Softeis mit dunkler, glänzender, dick fließender Schokosauce, die beim Kontakt mit dem kalten Eis leicht anzieht.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Werbetext: 'Milcheis mit Schokosauce'", "land": "DE", "stand": "2026", "quelle": "q-de-sundae-schoko", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Zutaten der deutschen Sundae-Schokosauce im Auszug unvollständig – nicht belegt", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offen"},
+        {"fakt": "Vergleich Österreich (Café-Schokosauce): gezuckerte Kondensmagermilch, Zucker, Stabilisator Natriumcitrat", "land": "AT", "stand": "03/2024", "quelle": "q-at-mccafe-2024", "gewissheit": "offiziell (AT), andere Sauce, nur Anhaltspunkt"}
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {"menge": 600, "einheit": "g", "zutat": "Softeis aus dem Grundmix (gl-softeis-mix)", "hinweis": "150 g pro Becher"},
+          {"menge": 150, "einheit": "g", "zutat": "gezuckerte Kondensmilch", "hinweis": "für die Sauce"},
+          {"menge": 50, "einheit": "g", "zutat": "Zartbitterschokolade (50–60 %)", "hinweis": "gehackt"},
+          {"menge": 15, "einheit": "g", "zutat": "Kakaopulver, entölt", "hinweis": "für die dunkle Farbe"},
+          {"menge": 30, "einheit": "g", "zutat": "Glukosesirup", "hinweis": "für Glanz"},
+          {"menge": 60, "einheit": "ml", "zutat": "Milch", "hinweis": ""},
+          {"menge": 1, "einheit": "Prise", "zutat": "Salz", "hinweis": ""}
+        ],
+        "schritte": [
+          "Milch, Kakao, Glukosesirup und Salz im kleinen Topf glatt rühren und unter Rühren aufkochen.",
+          "Hitze herunterschalten, Kondensmilch einrühren und 2–3 Minuten leise köcheln.",
+          "Vom Herd nehmen, Schokolade dazugeben und rühren, bis sie geschmolzen ist und die Sauce glänzt.",
+          "10–15 Minuten abkühlen lassen – erst dann hat sie die richtige dicke Konsistenz.",
+          "Softeis in gekühlte Becher geben, je 2 EL Sauce darüber."
+        ],
+        "zeit_min": 25,
+        "zeit_aktiv_min": 10,
+        "kosten_ca_eur": 3.6,
+        "kosten_hinweis": "4 Becher inkl. Grundmix",
+        "geraete": ["kleiner Topf", "Schneebesen", "Eismaschine"],
+        "variante_ohne_eismaschine": "Softeis nach gl-ohne-eismaschine oder angetautes Vanille-Milcheis."
+      },
+      "geheimtipps": [
+        {"tipp": "Gezuckerte Kondensmilch ist die Basis der meisten Nachbauten – sie macht die Sauce zäh-glänzend wie im Becher.", "konsens": "stark", "gegenstimme": "Testküchen bevorzugen Kakao + Schokolade + Sahne; schmeckt schokoladiger, aber weniger wie das Vorbild.", "quellen": ["q-eathealthy-fudge", "q-atk-fudge"]},
+        {"tipp": "Kein brauner Zucker – der schmeckt nach Melasse und macht die Sauce zu dunkel.", "konsens": "einzelstimme", "gegenstimme": "", "quellen": ["q-eathealthy-fudge"]},
+        {"tipp": "Für die US-Art (Hot Fudge) die Sauce warm servieren; für die deutsche Art zimmerwarm.", "konsens": "mittel", "gegenstimme": "", "quellen": ["q-eathealthy-fudge"]}
+      ],
+      "quellen": ["q-de-sundae-schoko", "q-de-pdf-2019", "q-at-mccafe-2024", "q-eathealthy-fudge", "q-atk-fudge"],
+      "sicherheit": [
+        "Allergene: Milch; Schokolade kann Soja und Spuren von Nüssen enthalten.",
+        "Heiße Sauce kann spritzen – beim Aufkochen rühren und Abstand halten."
+      ]
+    }
+  ]
+}

@@ -157,7 +157,7 @@
 "Blue Diamonds": {
 "fertig": true,
 "de": "Blue Diamonds",
-"en": "Gene Austin"
+"en": "The Blue Diamonds (duo)"
 },
 "Bob Moore": {
 "fertig": true,
@@ -181,7 +181,7 @@
 },
 "Bobby Vinton": {
 "fertig": true,
-"de": "Percy Faith",
+"de": "Bobby Vinton",
 "en": "Bobby Vinton"
 },
 "Boney M.": {
@@ -341,7 +341,7 @@
 },
 "Debby Boone": {
 "fertig": true,
-"de": "Kvitka Cisyk",
+"de": "Debby Boone",
 "en": "Debby Boone"
 },
 "Dee Clark": {
@@ -371,13 +371,13 @@
 },
 "Diana Ross": {
 "fertig": true,
-"de": "Tammi Terrell",
+"de": "Diana Ross",
 "en": "Diana Ross"
 },
 "Die Five Tops": {
 "fertig": true,
 "de": "Die Five Tops",
-"en": "The Four Seasons (band)"
+"en": null
 },
 "Don McLean": {
 "fertig": true,
@@ -507,7 +507,7 @@
 "Frijid Pink": {
 "fertig": true,
 "de": "Frijid Pink",
-"en": "the Animals"
+"en": "Frijid Pink"
 },
 "Gale Garnett": {
 "fertig": true,
@@ -602,7 +602,7 @@
 "Heintje": {
 "fertig": true,
 "de": "Heintje",
-"en": "Connie Francis"
+"en": "Heintje Simons"
 },
 "Herb Alpert": {
 "fertig": true,
@@ -622,7 +622,7 @@
 "Hot Butter": {
 "fertig": true,
 "de": "Hot Butter",
-"en": "Gershon Kingsley"
+"en": "Hot Butter"
 },
 "Howard Carpendale": {
 "fertig": true,
@@ -657,7 +657,7 @@
 "Jeanette": {
 "fertig": true,
 "de": "Jeanette (Sängerin)",
-"en": null
+"en": "Jeanette (Spanish singer)"
 },
 "Jim Croce": {
 "fertig": true,
@@ -717,7 +717,7 @@
 "Johnny Rivers": {
 "fertig": true,
 "de": "Johnny Rivers",
-"en": "Chuck Berry"
+"en": "Johnny Rivers"
 },
 "Joy Fleming": {
 "fertig": true,
@@ -816,7 +816,7 @@
 },
 "Love Unlimited Orchestra": {
 "fertig": true,
-"de": "Barry White",
+"de": null,
 "en": "The Love Unlimited Orchestra"
 },
 "Lulu": {
@@ -957,7 +957,7 @@
 "Nazareth": {
 "fertig": true,
 "de": "Nazareth (Band)",
-"en": "Joni Mitchell"
+"en": "Nazareth (band)"
 },
 "Neil Diamond": {
 "fertig": true,
@@ -1062,10 +1062,10 @@
 "Peter Alexander": {
 "fertig": true,
 "de": "Peter Alexander",
-"en": "Tom Jones (singer)"
+"en": "Peter Alexander (Austrian performer)"
 },
 "Peter Hinnen": {
-"fertig": true,
+"fertig": false,
 "de": "Peter Hinnen",
 "en": null
 },
@@ -1075,7 +1075,7 @@
 "en": "Peter Kraus"
 },
 "Peter Lauch": {
-"fertig": true,
+"fertig": false,
 "de": "Peter Lauch",
 "en": null
 },
@@ -1140,7 +1140,7 @@
 "en": "Redbone (band)"
 },
 "Renate und Werner Leismann": {
-"fertig": true,
+"fertig": false,
 "de": "Renate und Werner Leismann",
 "en": null
 },
@@ -1185,7 +1185,7 @@
 "en": "Rod Stewart"
 },
 "Ronny": {
-"fertig": true,
+"fertig": false,
 "de": "Ronny (Schlagersänger)",
 "en": null
 },
@@ -1235,7 +1235,7 @@
 "en": "Santa Esmeralda"
 },
 "Santabárbara": {
-"fertig": true,
+"fertig": false,
 "de": "Santabárbara",
 "en": null
 },
@@ -1250,7 +1250,7 @@
 "en": "Shelley Fabares"
 },
 "Shirley & Company": {
-"fertig": true,
+"fertig": false,
 "de": "Shirley Goodman",
 "en": "Shirley & Company"
 },
@@ -1295,7 +1295,7 @@
 "en": "Soulful Dynamics"
 },
 "Space": {
-"fertig": true,
+"fertig": false,
 "de": "Space (französische Band)",
 "en": null
 },
@@ -1310,7 +1310,7 @@
 "en": "Suzi Quatro"
 },
 "Sœur Sourire": {
-"fertig": true,
+"fertig": false,
 "de": "Sœur Sourire",
 "en": "The Singing Nun"
 },
@@ -1320,7 +1320,7 @@
 "en": "T. Rex (band)"
 },
 "Tahiti-Tamourés": {
-"fertig": true,
+"fertig": false,
 "de": "Tahiti-Tamourés",
 "en": null
 },
@@ -1340,7 +1340,7 @@
 "en": "The 5th Dimension"
 },
 "The Angels": {
-"fertig": true,
+"fertig": false,
 "de": null,
 "en": "The Angels (American group)"
 },
@@ -1430,7 +1430,7 @@
 "en": "The Jackson 5"
 },
 "The Jive Five": {
-"fertig": true,
+"fertig": false,
 "de": null,
 "en": "The Jive Five"
 },
@@ -1495,7 +1495,7 @@
 "en": "The Rubettes"
 },
 "The Sensations": {
-"fertig": true,
+"fertig": false,
 "de": null,
 "en": "The Sensations"
 },
@@ -1545,7 +1545,7 @@
 "en": "The Waikikis"
 },
 "Thelma Houston": {
-"fertig": true,
+"fertig": false,
 "de": "Harold Melvin and the Blue Notes",
 "en": "Thelma Houston"
 },
@@ -1600,7 +1600,7 @@
 "en": "Udo Jürgens"
 },
 "Vader Abraham": {
-"fertig": true,
+"fertig": false,
 "de": "Pierre Kartner",
 "en": "Pierre Kartner"
 },
@@ -1635,12 +1635,12 @@
 "en": "Wayne Newton"
 },
 "We Five": {
-"fertig": true,
+"fertig": false,
 "de": null,
 "en": "We Five"
 },
 "Whistling Jack Smith": {
-"fertig": true,
+"fertig": false,
 "de": "Whistling Jack Smith",
 "en": "John O'Neill (musician, born 1926)"
 },
@@ -1670,7 +1670,7 @@
 "en": "Wolfgang (band)"
 },
 "Wum": {
-"fertig": true,
+"fertig": false,
 "de": "Wum",
 "en": null
 },

@@ -4,7 +4,7 @@
 const topo = require('topojson-client');
 const fs = require('fs');
 const welt = require('world-atlas/countries-50m.json');
-const LON0 = -11, LON1 = 46, LAT0 = 64, LAT1 = 33, K = Math.cos(50 * Math.PI / 180), S = 17;
+const LON0 = -11, LON1 = 46, LAT0 = 64, LAT1 = 33, K = Math.cos(50 * Math.PI / 180), S = +(process.env.S || 17);
 const px = (lon, lat) => [(lon - LON0) * K * S, (LAT0 - lat) * S];
 const W = (LON1 - LON0) * K * S, H = (LAT0 - LAT1) * S;
 const RAND = 2; // Grad Rand, damit Küsten nicht am Bildrand abreißen
@@ -20,6 +20,17 @@ function dp(pts, tol) {
   return dp(pts.slice(0, idx + 1), tol).slice(0, -1).concat(dp(pts.slice(idx), tol));
 }
 function flaeche(pts) { let s = 0; for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; s += p[0] * q[1] - q[0] * p[1]; } return Math.abs(s / 2); }
+function kodiere(pts, zu) { // ganze Zahlen, relative Schritte, knappe Trennzeichen
+  const r = pts.map(p => [Math.round(p[0]), Math.round(p[1])]);
+  let d = 'M' + r[0][0] + ' ' + r[0][1], txt = '';
+  for (let i = 1; i < r.length; i++) {
+    const dx = r[i][0] - r[i - 1][0], dy = r[i][1] - r[i - 1][1];
+    if (!dx && !dy) continue;
+    const t = (dx < 0 || !txt ? '' : ' ') + dx + (dy < 0 ? '' : ' ') + dy;
+    txt += t;
+  }
+  return txt ? d + 'l' + txt + (zu ? 'z' : '') : '';
+}
 const TOL = +(process.env.TOL || 0.7), MINF = +(process.env.MINF || 3);
 function drin(lon, lat) { return lon > LON0 - RAND && lon < LON1 + RAND && lat < LAT0 + RAND && lat > LAT1 - RAND; }
 function linieZuPfad(ring, schliessen) {
@@ -36,8 +47,7 @@ function linieZuPfad(ring, schliessen) {
   flush();
   for (let t of aus) {
     t = dp(t, TOL);
-    d += 'M' + t.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
-    if (schliessen && aus.length === 1 && t.length > 2) d += 'Z';
+    d += kodiere(t, schliessen && aus.length === 1 && t.length > 2);
   }
   return d;
 }
@@ -60,7 +70,7 @@ for (const f of land.features) {
     if (flaeche(pts) < MINF) continue;
     let far = 0, fd = 0; pts.forEach((p, i) => { const d = Math.hypot(p[0] - pts[0][0], p[1] - pts[0][1]); if (d > fd) { fd = d; far = i; } });
     let ps = dp(pts.slice(0, far + 1), TOL).slice(0, -1).concat(dp(pts.slice(far).concat([pts[0]]), TOL).slice(0, -1));
-    if (ps.length > 2) dLand += 'M' + ps.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + 'Z';
+    if (ps.length > 2) dLand += kodiere(ps, true);
   }
 }
 const grenzen = topo.mesh(welt, welt.objects.countries, (a, b) => a !== b);

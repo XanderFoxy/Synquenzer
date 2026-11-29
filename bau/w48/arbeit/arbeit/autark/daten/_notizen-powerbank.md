@@ -52,3 +52,8 @@
 - RØDECaster Duo: USB-C PD 9V 3A (Datenblatt) https://edge.rode.com/pdf/products/1187/RODECaster_Duo_ds_V03.pdf
 - Gesangseffekt 12 V: TC-Helicon VoiceLive Play: Netzteil 12 V/0,4 A, „<14 W“ (Händlerangabe). PowerPlug 12 = 12V 1000mA, Polarität: Hülse PLUS, Spitze MINUS (!). sweetwater.com/store/detail/PowerPlug12d1
 - Synth 9 V: Korg minilogue xd: 8 W (offizielle Spezifikation), DC 9 V. https://www.korg.com/us/products/synthesizers/minilogue_xd/specifications.php
+- Roland JD-Xi: Stromaufnahme 1000 mA (Spannung nicht genannt) roland.com/global/products/jd-xi/specifications/
+## Preise/Tests
+- Anker Prime 26K 300W: 199,99 € (Anker DE); Tests: konstant ~140 W, nicht 300 W dauerhaft (techtest, smartzone). Lüfter: keine Angabe. https://www.anker.com/de/products/a110a-anker-prime-powerbank-26250mah-300w ; https://techtest.org/die-anker-prime-26k-300w-powerbank-im-test-der-neue-gold-standard/ ; https://www.pcwelt.de/article/3190213/anker-prime-powerbank-26250mah-300w-tiefstpreis-amazon.html
+- UGREEN 20000 130W: 59,99 € (UGREEN DE Angebot, UVP 79,99). techtest: ~16.400 mAh real im Mittel, Minimum 74 %. smartzone: Hitze -> Ladeabbruch bis abgekühlt. https://de.ugreen.com/products/ugreen-nexode-powerbank-130w-20000mah ; https://techtest.org/ugreen-nexode-130w-20000mah-powerbank-im-test-leistung-kapazitaet-und-ladezeit-im-ueberblick ; https://www.smartzone.de/ugreen-nexode-20000mah-powerbank-im-test-leistungsstark-mit-temperaturproblemen/
+- CUKTECH 20: 100–130 € (smartzone, undatiert). CUKTECH 15 Ultra ~60 € (smartzone Angebot), CUKTECH 15 SE PB200 <50 € (techtest).

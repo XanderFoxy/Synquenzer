@@ -8,42 +8,152 @@
     "beliebtheit_rang": 2,
     "was_es_ausmacht": "Laut Kette der zweitbeliebteste Burger in Deutschland. Ein kleines, paniertes Hähnchen-Patty mit knuspriger, feiner Hülle und weichem Inneren, dazu fruchtig-scharfe Sweet-Chili-Sauce, Salat und ein weiches Brötchen. Er ist günstig und leicht, und die Sauce gibt ihm eine süß-scharfe Note.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Laut Produktseite: saftiges, paniertes Hähnchenfleisch, fruchtige Sweet-Chili-Sauce, knackiger Salat, extra fluffiges Brötchen.", "quelle": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html"},
-      {"fakt": "Platz 2 der beliebtesten Burger in Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"},
-      {"fakt": "Österreichische Listen nennen ein Hähnchen-Patty in Tempura-Art, Salat und Sweet-Chili-Sauce. Das gilt für Österreich, nicht sicher für Deutschland.", "quelle": "https://www.mcdonalds.at/wp-content/uploads/2026/04/standardprodukte-ab-21042026.pdf"},
-      {"fakt": "Es gibt auch eine doppelte Version mit zwei Patties.", "quelle": "https://www.mcdonalds.com/de/de-de/product/doppel-chickenburger-200040.html"}
+      {
+        "fakt": "Laut Produktseite: saftiges, paniertes Hähnchenfleisch, fruchtige Sweet-Chili-Sauce, knackiger Salat, extra fluffiges Brötchen.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html"
+      },
+      {
+        "fakt": "Platz 2 der beliebtesten Burger in Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+      },
+      {
+        "fakt": "Österreichische Listen nennen ein Hähnchen-Patty in Tempura-Art, Salat und Sweet-Chili-Sauce. Das gilt für Österreich, nicht sicher für Deutschland.",
+        "quelle": "https://www.mcdonalds.at/wp-content/uploads/2026/04/standardprodukte-ab-21042026.pdf"
+      },
+      {
+        "fakt": "Es gibt auch eine doppelte Version mit zwei Patties.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/doppel-chickenburger-200040.html"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Hähnchenbrust ohne Haut", "menge": 160, "einheit": "g"},
-        {"name": "Hähnchenschenkel ohne Haut und Knochen", "menge": 100, "einheit": "g"},
-        {"name": "Feines Salz", "menge": 3, "einheit": "g"},
-        {"name": "Weißer Pfeffer", "menge": 0.5, "einheit": "g"},
-        {"name": "Zwiebelpulver", "menge": 1, "einheit": "g"},
-        {"name": "Knoblauchpulver", "menge": 0.5, "einheit": "g"},
-        {"name": "Weizenmehl", "menge": 40, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1, "hinweis": "Panade"},
-        {"name": "Feines Paniermehl", "menge": 60, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Edelsüßes Paprikapulver", "menge": 1, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Raps- oder Sonnenblumenöl zum Frittieren", "menge": 1500, "einheit": "ml"},
-        {"name": "Kleine, weiche Burgerbrötchen ohne Sesam", "menge": 180, "einheit": "g", "stueck": 4},
-        {"name": "Sweet-Chili-Sauce (fertig oder Unterrezept)", "menge": 60, "einheit": "g"},
-        {"name": "Eisbergsalat, in feinen Streifen", "menge": 40, "einheit": "g"}
+        {
+          "name": "Hähnchenbrust ohne Haut",
+          "menge": 160,
+          "einheit": "g"
+        },
+        {
+          "name": "Hähnchenschenkel ohne Haut und Knochen",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "name": "Weißer Pfeffer",
+          "menge": 0.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Zwiebelpulver",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Knoblauchpulver",
+          "menge": 0.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Weizenmehl",
+          "menge": 40,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1,
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Feines Paniermehl",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Edelsüßes Paprikapulver",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+          "menge": 1500,
+          "einheit": "ml"
+        },
+        {
+          "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+          "menge": 180,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Sweet-Chili-Sauce (fertig oder Unterrezept)",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "name": "Eisbergsalat, in feinen Streifen",
+          "menge": 40,
+          "einheit": "g"
+        }
       ],
       "unterrezepte": [
         {
           "name": "Sweet-Chili-Sauce (ergibt ca. 150 g)",
           "zutaten": [
-            {"name": "Zucker", "menge": 50, "einheit": "g"},
-            {"name": "Reis- oder Weißweinessig", "menge": 50, "einheit": "ml"},
-            {"name": "Wasser", "menge": 50, "einheit": "ml"},
-            {"name": "Rote Chilischote, fein gehackt", "menge": 4, "einheit": "g"},
-            {"name": "Chiliflocken", "menge": 1, "einheit": "g"},
-            {"name": "Knoblauch, fein gerieben", "menge": 4, "einheit": "g"},
-            {"name": "Salz", "menge": 1, "einheit": "g"},
-            {"name": "Speisestärke", "menge": 5, "einheit": "g"},
-            {"name": "Kaltes Wasser für die Stärke", "menge": 10, "einheit": "ml"}
+            {
+              "name": "Zucker",
+              "menge": 50,
+              "einheit": "g"
+            },
+            {
+              "name": "Reis- oder Weißweinessig",
+              "menge": 50,
+              "einheit": "ml"
+            },
+            {
+              "name": "Wasser",
+              "menge": 50,
+              "einheit": "ml"
+            },
+            {
+              "name": "Rote Chilischote, fein gehackt",
+              "menge": 4,
+              "einheit": "g"
+            },
+            {
+              "name": "Chiliflocken",
+              "menge": 1,
+              "einheit": "g"
+            },
+            {
+              "name": "Knoblauch, fein gerieben",
+              "menge": 4,
+              "einheit": "g"
+            },
+            {
+              "name": "Salz",
+              "menge": 1,
+              "einheit": "g"
+            },
+            {
+              "name": "Speisestärke",
+              "menge": 5,
+              "einheit": "g"
+            },
+            {
+              "name": "Kaltes Wasser für die Stärke",
+              "menge": 10,
+              "einheit": "ml"
+            }
           ],
           "schritte": [
             "Zucker, Essig, Wasser, Chili, Knoblauch und Salz aufkochen und 5 Minuten köcheln lassen.",
@@ -61,18 +171,51 @@
       ],
       "zeit_min": 60,
       "kosten_ca_eur": 6.2,
-      "geraete": ["Topf oder Fritteuse", "Frittierthermometer", "Mixer oder Fleischwolf", "Kuchengitter"]
+      "geraete": [
+        "Topf oder Fritteuse",
+        "Frittierthermometer",
+        "Mixer oder Fleischwolf",
+        "Kuchengitter"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Nur Brust wird trocken und bröselig. Etwas Schenkelfleisch macht das Patty saftig.", "konsens": "hoch", "gegenstimmen": "Für ein sehr helles, mageres Ergebnis nur Brust nehmen und 1 EL Eiswasser in die Masse geben."},
-      {"tipp": "Geformte Patties vor dem Panieren anfrieren, dann halten sie beim Frittieren die Form.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Paniermehl fein mahlen oder sieben: Die Hülle des Originals ist fein und gleichmäßig, nicht grob wie ein Schnitzel.", "konsens": "mittel", "gegenstimmen": "Die österreichische Angabe nennt Tempura. Wer es luftiger will, nimmt den Teig aus dem Nugget-Rezept."}
+      {
+        "tipp": "Nur Brust wird trocken und bröselig. Etwas Schenkelfleisch macht das Patty saftig.",
+        "konsens": "hoch",
+        "gegenstimmen": "Für ein sehr helles, mageres Ergebnis nur Brust nehmen und 1 EL Eiswasser in die Masse geben."
+      },
+      {
+        "tipp": "Geformte Patties vor dem Panieren anfrieren, dann halten sie beim Frittieren die Form.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Paniermehl fein mahlen oder sieben: Die Hülle des Originals ist fein und gleichmäßig, nicht grob wie ein Schnitzel.",
+        "konsens": "mittel",
+        "gegenstimmen": "Die österreichische Angabe nennt Tempura. Wer es luftiger will, nimmt den Teig aus dem Nugget-Rezept."
+      }
     ],
     "quellen": [
-      {"titel": "Produktseite (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html", "art": "offiziell"},
-      {"titel": "Standardprodukte Österreich 04/2026 (PDF)", "url": "https://www.mcdonalds.at/wp-content/uploads/2026/04/standardprodukte-ab-21042026.pdf", "art": "offiziell"},
-      {"titel": "Nachbau Hähnchen-Burger (eathealthy365)", "url": "https://eathealthy365.com/a-copycat-mcdonalds-mcchicken-recipe/", "art": "blog"},
-      {"titel": "Nachbau Hähnchen-Burger (feedgrump)", "url": "https://feedgrump.com/mcdonalds-mcchicken-recipe/", "art": "blog"}
+      {
+        "titel": "Produktseite (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Standardprodukte Österreich 04/2026 (PDF)",
+        "url": "https://www.mcdonalds.at/wp-content/uploads/2026/04/standardprodukte-ab-21042026.pdf",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau Hähnchen-Burger (eathealthy365)",
+        "url": "https://eathealthy365.com/a-copycat-mcdonalds-mcchicken-recipe/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau Hähnchen-Burger (feedgrump)",
+        "url": "https://feedgrump.com/mcdonalds-mcchicken-recipe/",
+        "art": "blog"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Der Aufbau mit Sweet-Chili-Sauce steht auf der deutschen Produktseite. Die Art der Panade und die Mengen sind eigene Annäherungen."
@@ -86,30 +229,117 @@
     "beliebtheit_rang": 5,
     "was_es_ausmacht": "Ein größeres, paniertes Hähnchen-Patty mit milder, mayonnaiseartiger Sauce und viel fein geschnittenem Eisbergsalat. Er schmeckt mild und cremig, das Patty ist knusprig und der Salat kühl. Seit Herbst 2026 hat er in Deutschland eine runde Form.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Seit 30.09.2026 rund statt länglich (Pressemitteilung zur Chicken-Plattform).", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/chicken-plattform-wird-weiter-ausgebaut.html"},
-      {"fakt": "Platz 5 der beliebtesten Burger in Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"},
-      {"fakt": "Österreichische Listen nennen ein Royal-Brötchen, ein Hähnchen-Patty, Salat und eine Sandwich-Sauce. Das gilt für Österreich, nicht sicher für Deutschland.", "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"}
+      {
+        "fakt": "Seit 30.09.2026 rund statt länglich (Pressemitteilung zur Chicken-Plattform).",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/chicken-plattform-wird-weiter-ausgebaut.html"
+      },
+      {
+        "fakt": "Platz 5 der beliebtesten Burger in Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+      },
+      {
+        "fakt": "Österreichische Listen nennen ein Royal-Brötchen, ein Hähnchen-Patty, Salat und eine Sandwich-Sauce. Das gilt für Österreich, nicht sicher für Deutschland.",
+        "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Hähnchenbrust ohne Haut", "menge": 140, "einheit": "g"},
-        {"name": "Hähnchenschenkel ohne Haut und Knochen", "menge": 80, "einheit": "g"},
-        {"name": "Feines Salz", "menge": 2.5, "einheit": "g"},
-        {"name": "Weißer Pfeffer", "menge": 0.4, "einheit": "g"},
-        {"name": "Zwiebelpulver", "menge": 1, "einheit": "g"},
-        {"name": "Knoblauchpulver", "menge": 0.5, "einheit": "g"},
-        {"name": "Weizenmehl", "menge": 30, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1, "hinweis": "Panade"},
-        {"name": "Milch", "menge": 15, "einheit": "ml", "hinweis": "Panade"},
-        {"name": "Feines Paniermehl", "menge": 50, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Edelsüßes Paprikapulver", "menge": 1, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Raps- oder Sonnenblumenöl zum Frittieren", "menge": 1500, "einheit": "ml"},
-        {"name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)", "menge": 150, "einheit": "g", "stueck": 2},
-        {"name": "Mayonnaise", "menge": 40, "einheit": "g", "hinweis": "Sauce"},
-        {"name": "Zitronensaft", "menge": 2, "einheit": "ml", "hinweis": "Sauce"},
-        {"name": "Zucker", "menge": 1, "einheit": "g", "hinweis": "Sauce"},
-        {"name": "Eisbergsalat, in feinen Streifen", "menge": 50, "einheit": "g"}
+        {
+          "name": "Hähnchenbrust ohne Haut",
+          "menge": 140,
+          "einheit": "g"
+        },
+        {
+          "name": "Hähnchenschenkel ohne Haut und Knochen",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 2.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Weißer Pfeffer",
+          "menge": 0.4,
+          "einheit": "g"
+        },
+        {
+          "name": "Zwiebelpulver",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Knoblauchpulver",
+          "menge": 0.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Weizenmehl",
+          "menge": 30,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1,
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Milch",
+          "menge": 15,
+          "einheit": "ml",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Feines Paniermehl",
+          "menge": 50,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Edelsüßes Paprikapulver",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+          "menge": 1500,
+          "einheit": "ml"
+        },
+        {
+          "name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)",
+          "menge": 150,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Mayonnaise",
+          "menge": 40,
+          "einheit": "g",
+          "hinweis": "Sauce"
+        },
+        {
+          "name": "Zitronensaft",
+          "menge": 2,
+          "einheit": "ml",
+          "hinweis": "Sauce"
+        },
+        {
+          "name": "Zucker",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Sauce"
+        },
+        {
+          "name": "Eisbergsalat, in feinen Streifen",
+          "menge": 50,
+          "einheit": "g"
+        }
       ],
       "schritte": [
         "Hähnchen würfeln, anfrieren und mit Salz und Gewürzen im Mixer grob pulsen.",
@@ -121,18 +351,51 @@
       ],
       "zeit_min": 60,
       "kosten_ca_eur": 4.8,
-      "geraete": ["Topf oder Fritteuse", "Frittierthermometer", "Mixer", "Kuchengitter"]
+      "geraete": [
+        "Topf oder Fritteuse",
+        "Frittierthermometer",
+        "Mixer",
+        "Kuchengitter"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Sauce und Salat auf den Deckel, Patty auf den Boden. So bleibt die Panade unten knusprig und wird nicht von der Sauce aufgeweicht.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Viel Salat in sehr feinen Streifen: Er macht den Burger frisch und ist ein großer Teil des Geschmacks.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Das Patty anfrieren, sonst läuft die weiche Masse in der Panade auseinander.", "konsens": "hoch", "gegenstimmen": ""}
+      {
+        "tipp": "Sauce und Salat auf den Deckel, Patty auf den Boden. So bleibt die Panade unten knusprig und wird nicht von der Sauce aufgeweicht.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Viel Salat in sehr feinen Streifen: Er macht den Burger frisch und ist ein großer Teil des Geschmacks.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Das Patty anfrieren, sonst läuft die weiche Masse in der Panade auseinander.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Chicken-Plattform wird ausgebaut (Pressemitteilung 09/2026)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/chicken-plattform-wird-weiter-ausgebaut.html", "art": "offiziell"},
-      {"titel": "Standardprodukte Österreich 06/2025 (PDF)", "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf", "art": "offiziell"},
-      {"titel": "Nachbau (thefoodxp)", "url": "https://thefoodxp.com/mcdonalds-mcchicken-copycat-recipe/", "art": "blog"},
-      {"titel": "Nachbau (basicswithbails)", "url": "https://basicswithbails.com/ingredients/chicken/homemade-healthy-copycat-mcchicken-recipe/", "art": "blog"}
+      {
+        "titel": "Chicken-Plattform wird ausgebaut (Pressemitteilung 09/2026)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/chicken-plattform-wird-weiter-ausgebaut.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Standardprodukte Österreich 06/2025 (PDF)",
+        "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau (thefoodxp)",
+        "url": "https://thefoodxp.com/mcdonalds-mcchicken-copycat-recipe/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau (basicswithbails)",
+        "url": "https://basicswithbails.com/ingredients/chicken/homemade-healthy-copycat-mcchicken-recipe/",
+        "art": "blog"
+      }
     ],
     "sicherheit": "aus_wissen",
     "sicherheit_hinweis": "Die neue runde Form ist belegt. Der Belag ist nur für Österreich belegt. Ob das Brötchen in Deutschland Sesam hat, ist nicht bestätigt."
@@ -146,27 +409,99 @@
     "beliebtheit_rang": 2,
     "was_es_ausmacht": "Kleine Stücke aus fein zerkleinertem Hähnchenbrustfleisch in einer dünnen, glatten, knusprigen Teighülle. Innen sind sie gleichmäßig zart und fast ohne Fasern, außen mild gewürzt. Gegessen werden sie mit einem Dip.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Laut deutscher Produktseite mit Hähnchenbrustfleisch zubereitet. Es gibt 4, 6, 9 oder 20 Stück.", "quelle": "https://www.mcdonalds.com/de/de-de/product/6-chicken-mcnuggets-200023.html"},
-      {"fakt": "Die niederländische Kette beschreibt den Ablauf so: Hähnchenbrustfilet wird in Formen gebracht, paniert und in einer Mischung aus Sonnenblumen- und Rapsöl frittiert. Das gilt für die Niederlande.", "quelle": "https://www.mcdonalds.com/nl/nl-nl/your-right-to-know/welke-ingredienten-zitten-er-in-de-kip-nuggets.html"},
-      {"fakt": "In Großbritannien laut Kette aus 100 % Hähnchenbrust.", "quelle": "https://www.mcdonalds.com/gb/en-gb/help/faq/what-are-the-ingredients-of-chicken-mcnuggets.html"}
+      {
+        "fakt": "Laut deutscher Produktseite mit Hähnchenbrustfleisch zubereitet. Es gibt 4, 6, 9 oder 20 Stück.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/6-chicken-mcnuggets-200023.html"
+      },
+      {
+        "fakt": "Die niederländische Kette beschreibt den Ablauf so: Hähnchenbrustfilet wird in Formen gebracht, paniert und in einer Mischung aus Sonnenblumen- und Rapsöl frittiert. Das gilt für die Niederlande.",
+        "quelle": "https://www.mcdonalds.com/nl/nl-nl/your-right-to-know/welke-ingredienten-zitten-er-in-de-kip-nuggets.html"
+      },
+      {
+        "fakt": "In Großbritannien laut Kette aus 100 % Hähnchenbrust.",
+        "quelle": "https://www.mcdonalds.com/gb/en-gb/help/faq/what-are-the-ingredients-of-chicken-mcnuggets.html"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Hähnchenbrust ohne Haut", "menge": 450, "einheit": "g", "hinweis": "ergibt ca. 26 Stück à 17 g"},
-        {"name": "Eiswasser", "menge": 25, "einheit": "ml"},
-        {"name": "Feines Salz", "menge": 5, "einheit": "g"},
-        {"name": "Weißer Pfeffer", "menge": 0.5, "einheit": "g"},
-        {"name": "Zwiebelpulver", "menge": 1, "einheit": "g"},
-        {"name": "Knoblauchpulver", "menge": 0.5, "einheit": "g"},
-        {"name": "Weizenmehl", "menge": 60, "einheit": "g", "hinweis": "Teig"},
-        {"name": "Speisestärke", "menge": 40, "einheit": "g", "hinweis": "Teig"},
-        {"name": "Backpulver", "menge": 4, "einheit": "g", "hinweis": "Teig"},
-        {"name": "Salz", "menge": 2, "einheit": "g", "hinweis": "Teig"},
-        {"name": "Edelsüßes Paprikapulver", "menge": 1, "einheit": "g", "hinweis": "Teig"},
-        {"name": "Eiskaltes Sprudelwasser", "menge": 130, "einheit": "ml", "hinweis": "Teig"},
-        {"name": "Speisestärke zum Bestäuben", "menge": 40, "einheit": "g"},
-        {"name": "Raps- oder Sonnenblumenöl zum Frittieren", "menge": 1500, "einheit": "ml"}
+        {
+          "name": "Hähnchenbrust ohne Haut",
+          "menge": 450,
+          "einheit": "g",
+          "hinweis": "ergibt ca. 26 Stück à 17 g"
+        },
+        {
+          "name": "Eiswasser",
+          "menge": 25,
+          "einheit": "ml"
+        },
+        {
+          "name": "Feines Salz",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "name": "Weißer Pfeffer",
+          "menge": 0.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Zwiebelpulver",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Knoblauchpulver",
+          "menge": 0.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Weizenmehl",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "Teig"
+        },
+        {
+          "name": "Speisestärke",
+          "menge": 40,
+          "einheit": "g",
+          "hinweis": "Teig"
+        },
+        {
+          "name": "Backpulver",
+          "menge": 4,
+          "einheit": "g",
+          "hinweis": "Teig"
+        },
+        {
+          "name": "Salz",
+          "menge": 2,
+          "einheit": "g",
+          "hinweis": "Teig"
+        },
+        {
+          "name": "Edelsüßes Paprikapulver",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Teig"
+        },
+        {
+          "name": "Eiskaltes Sprudelwasser",
+          "menge": 130,
+          "einheit": "ml",
+          "hinweis": "Teig"
+        },
+        {
+          "name": "Speisestärke zum Bestäuben",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+          "menge": 1500,
+          "einheit": "ml"
+        }
       ],
       "schritte": [
         "Hähnchen würfeln, 20 Minuten anfrieren, mit Eiswasser, Salz und Gewürzen im Mixer pulsen, bis eine feine, aber nicht ganz glatte Masse entsteht.",
@@ -178,23 +513,77 @@
       ],
       "zeit_min": 90,
       "kosten_ca_eur": 5.7,
-      "geraete": ["Mixer oder Küchenmaschine", "Topf oder Fritteuse", "Frittierthermometer", "Kuchengitter", "Backpapier"]
+      "geraete": [
+        "Mixer oder Küchenmaschine",
+        "Topf oder Fritteuse",
+        "Frittierthermometer",
+        "Kuchengitter",
+        "Backpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Fein zerkleinertes Fleisch gibt die typische, gleichmäßige Nugget-Textur. Gewürfelte Brust schmeckt eher wie ein Hähnchenstreifen.", "konsens": "umstritten", "gegenstimmen": "Einige Köche finden gewürfelte Brust besser, weil sie saftiger und weniger 'verarbeitet' wirkt. Dann ist es aber kein Nachbau mehr."},
-      {"tipp": "Erst Stärke, dann Teig: Die trockene Schicht lässt den Teig haften und gibt die glatte Hülle.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Eiskaltes Sprudelwasser im Teig macht die Hülle leicht und knusprig (Tempura-Art).", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Zweimal frittieren: einmal vor, einmal fertig. So entsteht die feste, knusprige Hülle, die lange knusprig bleibt.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Heißluftfritteuse ist kein Ersatz für diesen nassen Teig. Er tropft ab und wird nicht knusprig.", "konsens": "hoch", "gegenstimmen": "Für die Heißluftfritteuse lieber mit feinem Paniermehl statt Teig panieren."}
+      {
+        "tipp": "Fein zerkleinertes Fleisch gibt die typische, gleichmäßige Nugget-Textur. Gewürfelte Brust schmeckt eher wie ein Hähnchenstreifen.",
+        "konsens": "umstritten",
+        "gegenstimmen": "Einige Köche finden gewürfelte Brust besser, weil sie saftiger und weniger 'verarbeitet' wirkt. Dann ist es aber kein Nachbau mehr."
+      },
+      {
+        "tipp": "Erst Stärke, dann Teig: Die trockene Schicht lässt den Teig haften und gibt die glatte Hülle.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Eiskaltes Sprudelwasser im Teig macht die Hülle leicht und knusprig (Tempura-Art).",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Zweimal frittieren: einmal vor, einmal fertig. So entsteht die feste, knusprige Hülle, die lange knusprig bleibt.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Heißluftfritteuse ist kein Ersatz für diesen nassen Teig. Er tropft ab und wird nicht knusprig.",
+        "konsens": "hoch",
+        "gegenstimmen": "Für die Heißluftfritteuse lieber mit feinem Paniermehl statt Teig panieren."
+      }
     ],
     "quellen": [
-      {"titel": "6 Stück (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/6-chicken-mcnuggets-200023.html", "art": "offiziell"},
-      {"titel": "Zutaten der Nuggets (Kette, NL)", "url": "https://www.mcdonalds.com/nl/nl-nl/your-right-to-know/welke-ingredienten-zitten-er-in-de-kip-nuggets.html", "art": "offiziell"},
-      {"titel": "Zutaten FAQ (Kette, UK)", "url": "https://www.mcdonalds.com/gb/en-gb/help/faq/what-are-the-ingredients-of-chicken-mcnuggets.html", "art": "offiziell"},
-      {"titel": "Nachbau (The Takeout)", "url": "https://www.thetakeout.com/2214866/copycat-mcdonalds-mcnuggets-recipe/", "art": "blog"},
-      {"titel": "Nachbau (Mashed)", "url": "https://mashed.com/471575/copycat-mcdonalds-chicken-mcnuggets-recipe", "art": "blog"},
-      {"titel": "Hausgemachte Nuggets (Not Quite Nigella, 2026)", "url": "https://www.notquitenigella.com/2026/05/24/homemade-chicken-nuggets/", "art": "blog"},
-      {"titel": "Chicken McNuggets (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chicken_McNuggets", "art": "lexikon"}
+      {
+        "titel": "6 Stück (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/6-chicken-mcnuggets-200023.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Zutaten der Nuggets (Kette, NL)",
+        "url": "https://www.mcdonalds.com/nl/nl-nl/your-right-to-know/welke-ingredienten-zitten-er-in-de-kip-nuggets.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Zutaten FAQ (Kette, UK)",
+        "url": "https://www.mcdonalds.com/gb/en-gb/help/faq/what-are-the-ingredients-of-chicken-mcnuggets.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau (The Takeout)",
+        "url": "https://www.thetakeout.com/2214866/copycat-mcdonalds-mcnuggets-recipe/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau (Mashed)",
+        "url": "https://mashed.com/471575/copycat-mcdonalds-chicken-mcnuggets-recipe",
+        "art": "blog"
+      },
+      {
+        "titel": "Hausgemachte Nuggets (Not Quite Nigella, 2026)",
+        "url": "https://www.notquitenigella.com/2026/05/24/homemade-chicken-nuggets/",
+        "art": "blog"
+      },
+      {
+        "titel": "Chicken McNuggets (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Chicken_McNuggets",
+        "art": "lexikon"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Dass Hähnchenbrust verwendet wird, ist für Deutschland belegt. Der Ablauf (formen, panieren, Öl) ist nur für die Niederlande belegt. Die vier Formen und das Vorfrittieren in der Fabrik stammen aus allgemeinem Wissen."
@@ -208,37 +597,140 @@
     "beliebtheit_rang": 10,
     "was_es_ausmacht": "Eine warme Weizentortilla mit knusprigen Hähnchenstücken, Gurke, Eisbergsalat und Röstzwiebeln und einer cremigen, fruchtigen Sauce. Der Wrap wird kurz erhitzt, damit er weich bleibt und sich schließt. Die Sorten wechseln, aufgebaut sind sie immer gleich.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Seit April 2025 gibt es die Sorten Chicken Mango-Curry (knuspriges Hähnchen, Gurke, Eisbergsalat, Röstzwiebeln, Mango-Curry-Sauce), Chicken Honig-Senf und Mozzarella Balsamico.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcwrap-varianten.html"},
-      {"fakt": "2026 kam eine Sorte mit cremiger Chipotle-Sauce dazu, in einer weichen Weizentortilla.", "quelle": "https://www.mcdonalds.com/de/de-de/kampagnen/immergoldrichtig.html"},
-      {"fakt": "Seit Januar 2026 gibt es vegetarische Wraps mit Veggie-Patty (Honig-Senf, Mango-Curry).", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html"}
+      {
+        "fakt": "Seit April 2025 gibt es die Sorten Chicken Mango-Curry (knuspriges Hähnchen, Gurke, Eisbergsalat, Röstzwiebeln, Mango-Curry-Sauce), Chicken Honig-Senf und Mozzarella Balsamico.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcwrap-varianten.html"
+      },
+      {
+        "fakt": "2026 kam eine Sorte mit cremiger Chipotle-Sauce dazu, in einer weichen Weizentortilla.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/kampagnen/immergoldrichtig.html"
+      },
+      {
+        "fakt": "Seit Januar 2026 gibt es vegetarische Wraps mit Veggie-Patty (Honig-Senf, Mango-Curry).",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Weizentortillas, 25 cm", "menge": 130, "einheit": "g", "stueck": 2},
-        {"name": "Hähnchenbrust, in Streifen", "menge": 200, "einheit": "g"},
-        {"name": "Salz", "menge": 2, "einheit": "g"},
-        {"name": "Weißer Pfeffer", "menge": 0.3, "einheit": "g"},
-        {"name": "Weizenmehl", "menge": 30, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1, "hinweis": "Panade"},
-        {"name": "Feines Paniermehl", "menge": 50, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Raps- oder Sonnenblumenöl zum Frittieren", "menge": 1000, "einheit": "ml"},
-        {"name": "Salatgurke in feinen Stiften", "menge": 60, "einheit": "g"},
-        {"name": "Eisbergsalat, in Streifen", "menge": 50, "einheit": "g"},
-        {"name": "Röstzwiebeln", "menge": 10, "einheit": "g"},
-        {"name": "Mayonnaise", "menge": 40, "einheit": "g", "hinweis": "Mango-Curry-Sauce"},
-        {"name": "Naturjoghurt", "menge": 30, "einheit": "g", "hinweis": "Mango-Curry-Sauce"},
-        {"name": "Mangochutney", "menge": 30, "einheit": "g", "hinweis": "Mango-Curry-Sauce"},
-        {"name": "Mildes Currypulver", "menge": 3, "einheit": "g", "hinweis": "Mango-Curry-Sauce"},
-        {"name": "Limettensaft", "menge": 5, "einheit": "ml", "hinweis": "Mango-Curry-Sauce"}
+        {
+          "name": "Weizentortillas, 25 cm",
+          "menge": 130,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Hähnchenbrust, in Streifen",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "name": "Salz",
+          "menge": 2,
+          "einheit": "g"
+        },
+        {
+          "name": "Weißer Pfeffer",
+          "menge": 0.3,
+          "einheit": "g"
+        },
+        {
+          "name": "Weizenmehl",
+          "menge": 30,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1,
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Feines Paniermehl",
+          "menge": 50,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+          "menge": 1000,
+          "einheit": "ml"
+        },
+        {
+          "name": "Salatgurke in feinen Stiften",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "name": "Eisbergsalat, in Streifen",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "name": "Röstzwiebeln",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "name": "Mayonnaise",
+          "menge": 40,
+          "einheit": "g",
+          "hinweis": "Mango-Curry-Sauce"
+        },
+        {
+          "name": "Naturjoghurt",
+          "menge": 30,
+          "einheit": "g",
+          "hinweis": "Mango-Curry-Sauce"
+        },
+        {
+          "name": "Mangochutney",
+          "menge": 30,
+          "einheit": "g",
+          "hinweis": "Mango-Curry-Sauce"
+        },
+        {
+          "name": "Mildes Currypulver",
+          "menge": 3,
+          "einheit": "g",
+          "hinweis": "Mango-Curry-Sauce"
+        },
+        {
+          "name": "Limettensaft",
+          "menge": 5,
+          "einheit": "ml",
+          "hinweis": "Mango-Curry-Sauce"
+        }
       ],
       "varianten": [
-        {"name": "Honig-Senf", "ersetzt": "Mango-Curry-Sauce", "zutaten": [
-          {"name": "Mayonnaise", "menge": 40, "einheit": "g"},
-          {"name": "Mittelscharfer Senf", "menge": 20, "einheit": "g"},
-          {"name": "Honig", "menge": 20, "einheit": "g"},
-          {"name": "Zitronensaft", "menge": 3, "einheit": "ml"}
-        ]}
+        {
+          "name": "Honig-Senf",
+          "ersetzt": "Mango-Curry-Sauce",
+          "zutaten": [
+            {
+              "name": "Mayonnaise",
+              "menge": 40,
+              "einheit": "g"
+            },
+            {
+              "name": "Mittelscharfer Senf",
+              "menge": 20,
+              "einheit": "g"
+            },
+            {
+              "name": "Honig",
+              "menge": 20,
+              "einheit": "g"
+            },
+            {
+              "name": "Zitronensaft",
+              "menge": 3,
+              "einheit": "ml"
+            }
+          ]
+        }
       ],
       "schritte": [
         "Sauce verrühren und kalt stellen.",
@@ -250,17 +742,45 @@
       ],
       "zeit_min": 35,
       "kosten_ca_eur": 4.6,
-      "geraete": ["Pfanne", "Topf oder Fritteuse", "Frittierthermometer"]
+      "geraete": [
+        "Pfanne",
+        "Topf oder Fritteuse",
+        "Frittierthermometer"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Die Tortilla erst warm machen, sonst reißt sie beim Rollen.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Röstzwiebeln erst zuletzt einstreuen, dann bleiben sie knusprig.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Wer nicht frittieren will: Reste aus dem Nugget- oder Hähnchen-Burger-Rezept in Streifen schneiden.", "konsens": "mittel", "gegenstimmen": ""}
+      {
+        "tipp": "Die Tortilla erst warm machen, sonst reißt sie beim Rollen.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Röstzwiebeln erst zuletzt einstreuen, dann bleiben sie knusprig.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Wer nicht frittieren will: Reste aus dem Nugget- oder Hähnchen-Burger-Rezept in Streifen schneiden.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Die neuen Wrap-Sorten (Pressemitteilung 04/2025)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcwrap-varianten.html", "art": "offiziell"},
-      {"titel": "Kampagne Chicken 2026", "url": "https://www.mcdonalds.com/de/de-de/kampagnen/immergoldrichtig.html", "art": "offiziell"},
-      {"titel": "Veggie-Plattform (Pressemitteilung 01/2026)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html", "art": "offiziell"}
+      {
+        "titel": "Die neuen Wrap-Sorten (Pressemitteilung 04/2025)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcwrap-varianten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Kampagne Chicken 2026",
+        "url": "https://www.mcdonalds.com/de/de-de/kampagnen/immergoldrichtig.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Veggie-Plattform (Pressemitteilung 01/2026)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html",
+        "art": "offiziell"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Die Bestandteile der Sorte Mango-Curry sind laut Pressemitteilung belegt. Die Saucenrezepte sind eigene Annäherungen, weil keine Zutatenliste der Sauce gefunden wurde."
@@ -274,30 +794,124 @@
     "beliebtheit_rang": 8,
     "was_es_ausmacht": "Ein rechteckiges Stück Seelachs in feiner, knuspriger Panade auf einem sehr weichen, gedämpften Brötchen. Dazu eine säuerliche, stückige Sauce Tartare und etwas Schmelzkäse. Weich, mild und cremig, ohne Salat. Das Brötchen ist fast so weich wie ein Dampfbrötchen.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Laut Produktseite: Fischfilet, Käse (Cheddar-Art), cremige Sauce Tartare, extra fluffiges Brötchen.", "quelle": "https://www.mcdonalds.com/de/de-de/product/filet-o-fish-200021.html"},
-      {"fakt": "Der Fisch stammt seit Oktober 2011 zu 100 % aus MSC-zertifizierter Fischerei.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/zutaten.html"},
-      {"fakt": "Die Fisch-Patties kommen vom dänischen Lieferanten Espersen.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-espersen.html"},
-      {"fakt": "In der Schweiz: panierter Alaska-Seelachs, in Rapsöl frittiert. In Dänemark wird ein gedämpftes Brötchen genannt. Beides gilt nicht sicher für Deutschland.", "quelle": "https://www.mcdonalds.com/ch/de-ch/product/filet-o-fish.html"},
-      {"fakt": "In den USA und Kanada gibt es nur eine halbe Scheibe Käse. Die Kette begründet das mit dem Gleichgewicht zu Sauce und Panade.", "quelle": "https://www.thetakeout.com/2015814/mcdonalds-filet-o-fish-half-cheese-slice/"}
+      {
+        "fakt": "Laut Produktseite: Fischfilet, Käse (Cheddar-Art), cremige Sauce Tartare, extra fluffiges Brötchen.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/filet-o-fish-200021.html"
+      },
+      {
+        "fakt": "Der Fisch stammt seit Oktober 2011 zu 100 % aus MSC-zertifizierter Fischerei.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/zutaten.html"
+      },
+      {
+        "fakt": "Die Fisch-Patties kommen vom dänischen Lieferanten Espersen.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-espersen.html"
+      },
+      {
+        "fakt": "In der Schweiz: panierter Alaska-Seelachs, in Rapsöl frittiert. In Dänemark wird ein gedämpftes Brötchen genannt. Beides gilt nicht sicher für Deutschland.",
+        "quelle": "https://www.mcdonalds.com/ch/de-ch/product/filet-o-fish.html"
+      },
+      {
+        "fakt": "In den USA und Kanada gibt es nur eine halbe Scheibe Käse. Die Kette begründet das mit dem Gleichgewicht zu Sauce und Panade.",
+        "quelle": "https://www.thetakeout.com/2015814/mcdonalds-filet-o-fish-half-cheese-slice/"
+      },
+      {
+        "fakt": "Laut Wikipedia ist der Grundaufbau weltweit gleich geblieben: frittiertes, paniertes Fischfilet, gedämpftes Brötchen, Sauce Tartare, Schmelzkäse. Erfunden 1962, in den USA landesweit seit 1965.",
+        "quelle": "https://en.wikipedia.org/wiki/Filet-O-Fish"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Seelachsfilet (Alaska-Seelachs), tiefgekühlt, MSC", "menge": 220, "einheit": "g", "hinweis": "4 Stücke à 55 g"},
-        {"name": "Salz", "menge": 1.5, "einheit": "g"},
-        {"name": "Weizenmehl", "menge": 30, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1, "hinweis": "Panade"},
-        {"name": "Feines Paniermehl (fein gemahlen)", "menge": 60, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Raps- oder Sonnenblumenöl zum Frittieren", "menge": 1500, "einheit": "ml"},
-        {"name": "Kleine, sehr weiche Burgerbrötchen ohne Sesam", "menge": 180, "einheit": "g", "stueck": 4},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 35, "einheit": "g", "stueck": 2, "hinweis": "je Burger eine halbe Scheibe"},
-        {"name": "Mayonnaise", "menge": 60, "einheit": "g", "hinweis": "Sauce Tartare"},
-        {"name": "Gewürzgurke, sehr fein gehackt", "menge": 15, "einheit": "g", "hinweis": "Sauce Tartare"},
-        {"name": "Kapern, fein gehackt", "menge": 5, "einheit": "g", "hinweis": "Sauce Tartare"},
-        {"name": "Weiße Zwiebel, sehr fein gewürfelt", "menge": 5, "einheit": "g", "hinweis": "Sauce Tartare"},
-        {"name": "Zitronensaft", "menge": 3, "einheit": "ml", "hinweis": "Sauce Tartare"},
-        {"name": "Zucker", "menge": 1, "einheit": "g", "hinweis": "Sauce Tartare"},
-        {"name": "Petersilie oder Dill, gehackt", "menge": 1, "einheit": "g", "hinweis": "Sauce Tartare"}
+        {
+          "name": "Seelachsfilet (Alaska-Seelachs), tiefgekühlt, MSC",
+          "menge": 220,
+          "einheit": "g",
+          "hinweis": "4 Stücke à 55 g"
+        },
+        {
+          "name": "Salz",
+          "menge": 1.5,
+          "einheit": "g"
+        },
+        {
+          "name": "Weizenmehl",
+          "menge": 30,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1,
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Feines Paniermehl (fein gemahlen)",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+          "menge": 1500,
+          "einheit": "ml"
+        },
+        {
+          "name": "Kleine, sehr weiche Burgerbrötchen ohne Sesam",
+          "menge": 180,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 35,
+          "einheit": "g",
+          "stueck": 2,
+          "hinweis": "je Burger eine halbe Scheibe"
+        },
+        {
+          "name": "Mayonnaise",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "Sauce Tartare"
+        },
+        {
+          "name": "Gewürzgurke, sehr fein gehackt",
+          "menge": 15,
+          "einheit": "g",
+          "hinweis": "Sauce Tartare"
+        },
+        {
+          "name": "Kapern, fein gehackt",
+          "menge": 5,
+          "einheit": "g",
+          "hinweis": "Sauce Tartare"
+        },
+        {
+          "name": "Weiße Zwiebel, sehr fein gewürfelt",
+          "menge": 5,
+          "einheit": "g",
+          "hinweis": "Sauce Tartare"
+        },
+        {
+          "name": "Zitronensaft",
+          "menge": 3,
+          "einheit": "ml",
+          "hinweis": "Sauce Tartare"
+        },
+        {
+          "name": "Zucker",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Sauce Tartare"
+        },
+        {
+          "name": "Petersilie oder Dill, gehackt",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Sauce Tartare"
+        }
       ],
       "schritte": [
         "Sauce Tartare verrühren und kalt stellen.",
@@ -309,25 +923,74 @@
       ],
       "zeit_min": 35,
       "kosten_ca_eur": 5.6,
-      "geraete": ["Topf mit Siebeinsatz zum Dämpfen", "Topf oder Fritteuse", "Frittierthermometer", "großes Messer"]
+      "geraete": [
+        "Topf mit Siebeinsatz zum Dämpfen",
+        "Topf oder Fritteuse",
+        "Frittierthermometer",
+        "großes Messer"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Brötchen dämpfen statt rösten. Das macht den Unterschied: Es wird watteweich und klebt leicht an der Sauce.", "konsens": "hoch", "gegenstimmen": "Einige rösten die Schnittflächen ganz kurz an, damit die Sauce nicht durchweicht."},
-      {"tipp": "Den Fisch halb gefroren schneiden: So werden die Stücke gleichmäßig rechteckig wie im Original, das aus Fischblöcken geschnitten wird.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Nur eine halbe Scheibe Käse. Mehr überdeckt den milden Fisch.", "konsens": "mittel", "gegenstimmen": "Viele Fans bestellen absichtlich eine ganze Scheibe. In manchen Ländern gibt es gar keinen Käse."},
-      {"tipp": "Paniermehl fein mahlen, dann wird die Hülle dünn und gleichmäßig und nicht grob.", "konsens": "mittel", "gegenstimmen": ""}
+      {
+        "tipp": "Brötchen dämpfen statt rösten. Das macht den Unterschied: Es wird watteweich und klebt leicht an der Sauce.",
+        "konsens": "hoch",
+        "gegenstimmen": "Einige rösten die Schnittflächen ganz kurz an, damit die Sauce nicht durchweicht."
+      },
+      {
+        "tipp": "Den Fisch halb gefroren schneiden: So werden die Stücke gleichmäßig rechteckig wie im Original, das aus Fischblöcken geschnitten wird.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Nur eine halbe Scheibe Käse. Mehr überdeckt den milden Fisch.",
+        "konsens": "mittel",
+        "gegenstimmen": "Viele Fans bestellen absichtlich eine ganze Scheibe. In manchen Ländern gibt es gar keinen Käse."
+      },
+      {
+        "tipp": "Paniermehl fein mahlen, dann wird die Hülle dünn und gleichmäßig und nicht grob.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Produktseite (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/filet-o-fish-200021.html", "art": "offiziell"},
-      {"titel": "Herkunft der Rohwaren (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/zutaten.html", "art": "offiziell"},
-      {"titel": "Fisch von Espersen (Lieferantenporträt)", "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-espersen.html", "art": "offiziell"},
-      {"titel": "Produktseite Schweiz", "url": "https://www.mcdonalds.com/ch/de-ch/product/filet-o-fish.html", "art": "offiziell"},
-      {"titel": "Produktseite Dänemark", "url": "https://www.mcdonalds.com/dk/da-dk/product/filet-o-fish.html", "art": "offiziell"},
-      {"titel": "Warum nur eine halbe Scheibe Käse (The Takeout)", "url": "https://www.thetakeout.com/2015814/mcdonalds-filet-o-fish-half-cheese-slice/", "art": "presse"},
-      {"titel": "Filet-O-Fish (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Filet-O-Fish", "art": "lexikon"}
+      {
+        "titel": "Produktseite (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/filet-o-fish-200021.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Herkunft der Rohwaren (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/zutaten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Fisch von Espersen (Lieferantenporträt)",
+        "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-espersen.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Produktseite Schweiz",
+        "url": "https://www.mcdonalds.com/ch/de-ch/product/filet-o-fish.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Produktseite Dänemark",
+        "url": "https://www.mcdonalds.com/dk/da-dk/product/filet-o-fish.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Warum nur eine halbe Scheibe Käse (The Takeout)",
+        "url": "https://www.thetakeout.com/2015814/mcdonalds-filet-o-fish-half-cheese-slice/",
+        "art": "presse"
+      },
+      {
+        "titel": "Filet-O-Fish (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Filet-O-Fish",
+        "art": "lexikon"
+      }
     ],
     "sicherheit": "geprüft",
-    "sicherheit_hinweis": "Die Bestandteile und die MSC-Herkunft sind für Deutschland belegt. Wie viel Käse es in Deutschland gibt und ob das Brötchen gedämpft wird, ist nicht bestätigt. Beides stammt aus den USA bzw. Dänemark."
+    "sicherheit_hinweis": "Bestandteile und MSC-Herkunft sind für Deutschland belegt. Das gedämpfte Brötchen nennen Wikipedia (weltweiter Grundaufbau) und die dänische Seite. Die halbe Käsescheibe ist für die USA und Kanada belegt, für Deutschland nicht."
   },
   {
     "id": "veggie_burger",
@@ -338,30 +1001,121 @@
     "beliebtheit_rang": 11,
     "was_es_ausmacht": "Ein paniertes, vegetarisches Patty auf Milchbasis mit knuspriger Hülle in einem weichen Brötchen. Er gehört zur Veggie-Reihe, die es seit Januar 2026 dauerhaft gibt. Vegetarisch, aber nicht vegan.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Veggie-Reihe seit 07.01.2026 dauerhaft: zwei Veggie-Burger (einfach und mit Tomate und Salat), ein Salat mit Veggie-Patty-Streifen, zwei Veggie-Wraps. Dazu die pflanzlichen Nuggets, die aber nicht immer erhältlich sind.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html"},
-      {"fakt": "Keins der neuen Produkte ist vegan. Die Patties sind vegetarisch.", "quelle": "https://www.tageskarte.io/gastronomie/detail/angebotserweiterung-bei-mcdonalds-neues-vegetarisches-sortiment-gestartet.html"},
-      {"fakt": "Die fleischfreien Patties liefert seit Anfang 2025 die Molkereimarke Valess (FrieslandCampina).", "quelle": "https://lebensmittelpraxis.de/industrie-aktuell/48181-kooperation-valess-liefert-jetzt-fleischfreie-patties-fuer-mcdonalds-deutschland.html"},
-      {"fakt": "Der pflanzliche Burger mit Fleischersatz ist in Deutschland nicht mehr im Sortiment.", "quelle": "https://www.stuttgarter-zeitung.de/panorama/mcdonalds-streicht-veggie-burger-mcplant-mhsd-79226201.html"}
+      {
+        "fakt": "Veggie-Reihe seit 07.01.2026 dauerhaft: zwei Veggie-Burger (einfach und mit Tomate und Salat), ein Salat mit Veggie-Patty-Streifen, zwei Veggie-Wraps. Dazu die pflanzlichen Nuggets, die aber nicht immer erhältlich sind.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html"
+      },
+      {
+        "fakt": "Keins der neuen Produkte ist vegan. Die Patties sind vegetarisch.",
+        "quelle": "https://www.tageskarte.io/gastronomie/detail/angebotserweiterung-bei-mcdonalds-neues-vegetarisches-sortiment-gestartet.html"
+      },
+      {
+        "fakt": "Die fleischfreien Patties liefert seit Anfang 2025 die Molkereimarke Valess (FrieslandCampina).",
+        "quelle": "https://lebensmittelpraxis.de/industrie-aktuell/48181-kooperation-valess-liefert-jetzt-fleischfreie-patties-fuer-mcdonalds-deutschland.html"
+      },
+      {
+        "fakt": "Der pflanzliche Burger mit Fleischersatz ist in Deutschland nicht mehr im Sortiment.",
+        "quelle": "https://www.stuttgarter-zeitung.de/panorama/mcdonalds-streicht-veggie-burger-mcplant-mhsd-79226201.html"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "zutaten": [
-        {"name": "Magerquark, gut abgetropft", "menge": 250, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Zarte Haferflocken", "menge": 60, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Junger Gouda, fein gerieben", "menge": 60, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1, "hinweis": "Patty"},
-        {"name": "Salz", "menge": 3, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Zwiebelpulver", "menge": 1, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Edelsüßes Paprikapulver", "menge": 1, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Weißer Pfeffer", "menge": 0.3, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Weizenmehl", "menge": 30, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1, "hinweis": "Panade"},
-        {"name": "Feines Paniermehl", "menge": 70, "einheit": "g", "hinweis": "Panade"},
-        {"name": "Raps- oder Sonnenblumenöl zum Frittieren", "menge": 1500, "einheit": "ml"},
-        {"name": "Weiche Burgerbrötchen", "menge": 240, "einheit": "g", "stueck": 4},
-        {"name": "Mayonnaise", "menge": 40, "einheit": "g"},
-        {"name": "Eisbergsalat, in Streifen", "menge": 40, "einheit": "g"},
-        {"name": "Tomate in Scheiben", "menge": 80, "einheit": "g", "hinweis": "für die Version mit Tomate und Salat"}
+        {
+          "name": "Magerquark, gut abgetropft",
+          "menge": 250,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Zarte Haferflocken",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Junger Gouda, fein gerieben",
+          "menge": 60,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1,
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Salz",
+          "menge": 3,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Zwiebelpulver",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Edelsüßes Paprikapulver",
+          "menge": 1,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Weißer Pfeffer",
+          "menge": 0.3,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Weizenmehl",
+          "menge": 30,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1,
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Feines Paniermehl",
+          "menge": 70,
+          "einheit": "g",
+          "hinweis": "Panade"
+        },
+        {
+          "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+          "menge": 1500,
+          "einheit": "ml"
+        },
+        {
+          "name": "Weiche Burgerbrötchen",
+          "menge": 240,
+          "einheit": "g",
+          "stueck": 4
+        },
+        {
+          "name": "Mayonnaise",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "name": "Eisbergsalat, in Streifen",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "name": "Tomate in Scheiben",
+          "menge": 80,
+          "einheit": "g",
+          "hinweis": "für die Version mit Tomate und Salat"
+        }
       ],
       "schritte": [
         "Quark in einem Tuch fest ausdrücken. Mit Haferflocken, Gouda, Ei und Gewürzen verkneten und 20 Minuten quellen lassen.",
@@ -372,17 +1126,45 @@
       ],
       "zeit_min": 60,
       "kosten_ca_eur": 5.6,
-      "geraete": ["Sauberes Küchentuch", "Topf oder Fritteuse", "Frittierthermometer"]
+      "geraete": [
+        "Sauberes Küchentuch",
+        "Topf oder Fritteuse",
+        "Frittierthermometer"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Den Quark sehr trocken ausdrücken. Sonst wird das Patty weich und platzt beim Frittieren auf.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Zweimal panieren schützt die weiche Masse und gibt eine dicke, knusprige Hülle.", "konsens": "mittel", "gegenstimmen": ""}
+      {
+        "tipp": "Den Quark sehr trocken ausdrücken. Sonst wird das Patty weich und platzt beim Frittieren auf.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Zweimal panieren schützt die weiche Masse und gibt eine dicke, knusprige Hülle.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Veggie-Plattform (Pressemitteilung 01/2026)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html", "art": "offiziell"},
-      {"titel": "Neues vegetarisches Sortiment (tageskarte.io)", "url": "https://www.tageskarte.io/gastronomie/detail/angebotserweiterung-bei-mcdonalds-neues-vegetarisches-sortiment-gestartet.html", "art": "presse"},
-      {"titel": "Valess liefert fleischfreie Patties (Lebensmittel Praxis)", "url": "https://lebensmittelpraxis.de/industrie-aktuell/48181-kooperation-valess-liefert-jetzt-fleischfreie-patties-fuer-mcdonalds-deutschland.html", "art": "presse"},
-      {"titel": "Pflanzlicher Burger gestrichen (Stuttgarter Zeitung)", "url": "https://www.stuttgarter-zeitung.de/panorama/mcdonalds-streicht-veggie-burger-mcplant-mhsd-79226201.html", "art": "presse"}
+      {
+        "titel": "Veggie-Plattform (Pressemitteilung 01/2026)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Neues vegetarisches Sortiment (tageskarte.io)",
+        "url": "https://www.tageskarte.io/gastronomie/detail/angebotserweiterung-bei-mcdonalds-neues-vegetarisches-sortiment-gestartet.html",
+        "art": "presse"
+      },
+      {
+        "titel": "Valess liefert fleischfreie Patties (Lebensmittel Praxis)",
+        "url": "https://lebensmittelpraxis.de/industrie-aktuell/48181-kooperation-valess-liefert-jetzt-fleischfreie-patties-fuer-mcdonalds-deutschland.html",
+        "art": "presse"
+      },
+      {
+        "titel": "Pflanzlicher Burger gestrichen (Stuttgarter Zeitung)",
+        "url": "https://www.stuttgarter-zeitung.de/panorama/mcdonalds-streicht-veggie-burger-mcplant-mhsd-79226201.html",
+        "art": "presse"
+      }
     ],
     "sicherheit": "aus_wissen",
     "sicherheit_hinweis": "Belegt sind die Reihe, dass das Patty vegetarisch und nicht vegan ist, und der Lieferant. Belag und Sauce des Originals wurden nicht gefunden. Das Quark-Patty ist eine eigene Annäherung an ein Patty auf Milchbasis, kein Nachbau der Rezeptur."

@@ -38,3 +38,11 @@ Messskript schreiben + laufen lassen
   p99 klebt bei 234: Ursache gl.js FS_WAECHTER Farbraum-Teil zieht helle bunte Pixel zum dunkleren Grau-Anker (a0 = mix(L,0.5,0.6)) → Umkehr.
 - [x] NEBENBEFUND (wichtig): Auto-Ton auf Porträt: „Licht etwa 3800 K, ΔE 14“, Sicherheit 0,9 → Haut grau-weiß (231,184,154 → 232,233,233),
   Hintergrund stark blau. Bild: plan10/bilder/portraet-autoton-x1.png. Skript plan10/autoton-check.js. 2× getippt: (227,248,248).
+- [x] 12-MP-Lauf fertig, alle 4 Szenen (je 42–47 s), plan10/mess-10.json. Kernwerte (Vorschau 1284):
+  Kunst Plastisch: dY 9–15, Form ×1,22–1,48, Trennung Motiv−Umgebung Δ −6,3…+3,4 (Ref-Skizze +13…+31), fein ×0,98–1,06, Haar ×0,76–1,14, Akutanz ×1,16–1,50, Haut-Chroma +8…+17 %.
+  Licht „Automatisch“ (Plastik 50 %): dY 1,5–2,2 = unsichtbar.
+  Schärfe 1 Tipp: dY 0,15–0,59, fein ×0,98–1,04, Akutanz ×1,04–1,20; 1:1 fein ×0,99–1,03; USM-Vorschau fein ×1,31–1,53, Akutanz ×1,16–1,49.
+  Belichtung: kumulativ bestätigt (4 Szenen identisch); +1 EV Lichter-Zeichnung 0,42–0,80; +2 Umk 7–77 ‰; +5 Form ×0,15–0,49; clip neu immer 0; p99 klebt 233–252.
+  Vorschlag auto-ton 2×: Farbton +26/137/2/41°; Auto-Ton 1×: Haut −90 % (Porträt), −53 % (Ganzkörper).
+- [x] Face-Swap: personen.js/hoch.js = nur „Gesicht auffrischen“ mit Fotos DERSELBEN Person (SFace-Prüfung), kein Tausch fremder Gesichter (Regel).
+- [ ] PLAN-1-0.md schreiben (nächster Schritt)
