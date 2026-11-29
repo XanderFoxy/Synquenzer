@@ -1,0 +1,85 @@
+1 sicherheit-zuerst T1 platine: bedien=6 h=563 ueberlauf=0 klein=0
+2 stromkreis T1 labor: bedien=0 h=463 ueberlauf=0 klein=0
+3 spannung T1 sortieren: bedien=7 h=562 ueberlauf=0 klein=0
+3 spannung T2 karten: bedien=3 h=565 ueberlauf=0 klein=0
+4 strom T1 labor: bedien=1 h=561 ueberlauf=0 klein=0
+5 widerstand T1 labor: bedien=5 h=758 ueberlauf=0 klein=0
+6 ohmsches-gesetz T1 labor: bedien=6 h=825 ueberlauf=0 klein=0
+6 ohmsches-gesetz T2 rechnen: bedien=2 h=238 ueberlauf=0 klein=0
+7 leistung T1 labor: bedien=5 h=830 ueberlauf=0 klein=0
+8 reihenschaltung T1 labor: bedien=2 h=663 ueberlauf=0 klein=0
+9 parallelschaltung T1 labor: bedien=9 h=830 ueberlauf=0 klein=0
+10 spannungsteiler T1 labor: bedien=1 h=662 ueberlauf=0 klein=0
+10 spannungsteiler T2 rechnen: bedien=2 h=263 ueberlauf=0 klein=0
+11 kurzschluss-unterbrechung T1 messen: bedien=1 h=646 ueberlauf=0 klein=0
+12 gleich-wechselstrom T1 labor: bedien=3 h=697 ueberlauf=0 klein=0
+12 gleich-wechselstrom T2 karten: bedien=2 h=470 ueberlauf=0 klein=0
+13 widerstand-farbcode T1 farbcode: bedien=4 h=390 ueberlauf=0 klein=0
+14 smd-codes T1 karten: bedien=4 h=650 ueberlauf=0 klein=0
+15 kondensator T1 labor: bedien=4 h=737 ueberlauf=0 klein=0
+15 kondensator T2 karten: bedien=4 h=667 ueberlauf=0 klein=0
+16 elko-polung T1 labor: bedien=2 h=612 ueberlauf=0 klein=0
+16 elko-polung T2 karten: bedien=2 h=496 ueberlauf=0 klein=0
+17 diode T1 multimeter: bedien=12 h=1118 ueberlauf=0 klein=0
+18 led T1 labor: bedien=12 h=913 ueberlauf=0 klein=0
+19 transistor T1 labor: bedien=3 h=754 ueberlauf=0 klein=0
+19 transistor T2 karten: bedien=3 h=616 ueberlauf=0 klein=0
+20 spannungsregler T1 labor: bedien=2 h=696 ueberlauf=0 klein=0
+21 ic T1 chip: bedien=0 h=599 ueberlauf=0 klein=0
+21 ic T2 karten: bedien=2 h=470 ueberlauf=0 klein=0
+22 quarz T1 labor: bedien=1 h=569 ueberlauf=0 klein=0
+23 spule T1 labor: bedien=2 h=616 ueberlauf=0 klein=0
+24 trafo T1 labor: bedien=4 h=812 ueberlauf=0 klein=0
+25 sicherung T1 karten: bedien=3 h=590 ueberlauf=0 klein=0
+25 sicherung T2 karten: bedien=4 h=676 ueberlauf=0 klein=0
+26 relais T1 labor: bedien=1 h=616 ueberlauf=0 klein=0
+27 schalter-taster-poti T1 labor: bedien=2 h=550 ueberlauf=0 klein=0
+27 schalter-taster-poti T2 karten: bedien=3 h=398 ueberlauf=0 klein=0
+28 schaltplan-lesen T1 paare: bedien=16 h=740 ueberlauf=0 klein=0
+28 schaltplan-lesen T2 paare: bedien=12 h=592 ueberlauf=0 klein=0
+28 schaltplan-lesen T3 netz: bedien=0 h=549 ueberlauf=0 klein=0
+29 serviceunterlagen-datenblatt T1 karten: bedien=4 h=746 ueberlauf=0 klein=0
+29 serviceunterlagen-datenblatt T2 paare: bedien=8 h=436 ueberlauf=0 klein=0
+30 multimeter-kennenlernen T1 multimeter: bedien=11 h=1069 ueberlauf=0 klein=0
+31 spannung-messen T1 multimeter: bedien=12 h=1094 ueberlauf=0 klein=0
+32 widerstand-durchgang-diodentest T1 messen: bedien=1 h=620 ueberlauf=0 klein=0
+32 widerstand-durchgang-diodentest T2 karten: bedien=3 h=398 ueberlauf=0 klein=0
+33 strom-messen T1 multimeter: bedien=13 h=1200 ueberlauf=0 klein=0
+34 esd-schutz T1 platine: bedien=7 h=716 ueberlauf=0 klein=0
+35 arbeitsplatz-werkzeug T1 paare: bedien=10 h=518 ueberlauf=0 klein=0
+35 arbeitsplatz-werkzeug T2 sortieren: bedien=7 h=625 ueberlauf=0 klein=0
+36 loeten T1 loeten: bedien=6 h=506 ueberlauf=0 klein=0
+37 entloeten T1 sortieren: bedien=9 h=703 ueberlauf=0 klein=0
+37 entloeten T2 karten: bedien=3 h=398 ueberlauf=0 klein=0
+38 platinen-leiterbahnen T1 messen: bedien=3 h=682 ueberlauf=0 klein=0
+38 platinen-leiterbahnen T2 sortieren: bedien=7 h=604 ueberlauf=0 klein=0
+39 flachbandkabel-folienleiter T1 sortieren: bedien=7 h=650 ueberlauf=0 klein=0
+39 flachbandkabel-folienleiter T2 karten: bedien=3 h=590 ueberlauf=0 klein=0
+40 steckverbinder-kontakte T1 paare: bedien=10 h=492 ueberlauf=0 klein=0
+40 steckverbinder-kontakte T2 sortieren: bedien=5 h=488 ueberlauf=0 klein=0
+41 netzteile-verstehen T1 karten: bedien=2 h=470 ueberlauf=0 klein=0
+41 netzteile-verstehen T2 platine: bedien=5 h=563 ueberlauf=0 klein=0
+42 fehlersuche-systematisch T1 fall: bedien=7 h=781 ueberlauf=0 klein=0
+43 alterungsfehler T1 platine: bedien=8 h=690 ueberlauf=0 klein=0
+44 displays-verstehen T1 karten: bedien=3 h=590 ueberlauf=0 klein=0
+45 ersatzteile-finden T1 karten: bedien=4 h=462 ueberlauf=0 klein=0
+45 ersatzteile-finden T2 karten: bedien=3 h=427 ueberlauf=0 klein=0
+46 nachbauen-emulieren T1 baum: bedien=4 h=356 ueberlauf=0 klein=0
+47 reparatur-abschliessen T1 karten: bedien=3 h=616 ueberlauf=0 klein=0
+47 reparatur-abschliessen T2 labor: bedien=2 h=638 ueberlauf=0 klein=0
+
+FEHLER:
+[uebungen] console.warning: Service Worker registration blocked by Playwright
+[uebungen] stromkreis T1: keine Bedienelemente: Kreis schließen
+  
+   
+   +
+   4,5 V
+    
+    
+    
+    
+  
+      antippenantipp
+[uebungen] ic T1: keine Bedienelemente: Pin-ZählerFinde zuerst Pin 1 (Kerbe oder Punkt), dann den genannten Pin. Gezählt
+[uebungen] schaltplan-lesen T3: keine Bedienelemente: LeitungsjagdTippe alle Punkte an, die mit dem markierten Pin verbunden sind. Ach

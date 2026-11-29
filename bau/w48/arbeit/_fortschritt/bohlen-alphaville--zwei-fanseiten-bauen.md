@@ -25,6 +25,8 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
 - (10) bohlen gebaut (baue.py . bohlen): 7 Bereiche, 1696 Einträge, ~820 KB (gz Daten ~80 KB); Screens ok, Karte ok. Koordinaten 83/84 (nur Burbank fehlt).
 - (11) musik_hilfe.marken_raus (TikTok/YouTube/setlist.fm/… in Fließtexten umschreiben), in adapter_bohlen eingebaut, FEHLT 0
 - (12) adapter_alphaville.py fertig (war schon geschrieben), normalisiere: FEHLT 0 (Fix in normalisiere.py: Texte mit " maskiert vergleichen; adapter: doppelte Anmerkung 'Text: …' ausgelassen)
+- (13) alphaville gebaut (380 Einträge, 412 KB), Screens Start/Disko/Konzerte ok. Server: python3 -m http.server 8765 --bind 127.0.0.1 im Ordner F
+- (14) musik_hilfe.LESER/fuer_leser: Recherche-Umgebungs-Notizen ('aus dieser Umgebung nicht erreichbar', 'Schwester-Recherche', 'Suchindex') in Lesersprache; über MARKE auch in auslassen; beide FEHLT 0
 ## Nächster Schritt
-- alphaville bauen (baue.py . alphaville), ansehen
+- alphaville neu bauen, weitere Screens (Karte, offener Eintrag, quer, falt), dann pruefe.js erweitern + alle 6 bauen
 - danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder

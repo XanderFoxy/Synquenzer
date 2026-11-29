@@ -87,12 +87,40 @@ MARKEN = [(r'\bTikTok Billboard Top 50\b', 'Kurzvideo-Charts'), (r'\büber TikTo
           (r'\bDiscogs\b', 'Diskografie-Datenbank'), (r'\bMusicBrainz\b', 'Musikdatenbank'), (r'\bsetlist\.fm\b', 'Setlisten-Archiv'),
           (r'\bconcertarchives(\.org)?\b', 'Konzertarchiv'), (r'\beventim\b', 'Ticketportal'), (r'\(TIDAL\)', '(Musikdienst)'), (r'\bTIDAL\b', 'Musikdienst'),
           (r'im Online-Spiel „Dark Age of Camelot“', 'in einem Online-Spiel')]
+
+# Notizen über die Recherche-Umgebung („aus dieser Umgebung nicht erreichbar“, „Schwester-Recherche“ …) in Lesersprache (29.11.).
+# Inhaltlich bleibt es ehrlich: Was nicht direkt geprüft werden konnte, steht weiter da.
+LESER = [
+    (r'Nur Wikipedia \(de/en\) und eine Websuche waren erreichbar\. Offizielle Seite \(alphaville\.earth\), setlist\.fm, Discogs, MusicBrainz, Apple Music und YouTube ließen sich nicht direkt öffnen',
+     'Grundlage sind die deutsche und englische Wikipedia samt ihren Belegen und eine Websuche. Die offizielle Website, das Setlisten-Archiv, '
+     'Musikdatenbanken, der Musikdienst und die Videoplattform konnten nicht direkt geöffnet werden'),
+    (r'Widersprüche zwischen Quellen sind im Feld „hinweis“ vermerkt\.', 'Widersprüche zwischen Quellen stehen beim Eintrag unter „Hinweis“.'),
+    (r'Die offizielle Seite alphaville\.earth, setlist\.fm und Ticketseiten ließen sich aus dieser Umgebung nicht direkt öffnen\. Termine stammen aus dem Suchindex der offiziellen Startseite sowie aus',
+     'Die Termine stammen aus der Terminliste der offiziellen Website (gelesen über Suchergebnisse, die Seite selbst ließ sich nicht direkt öffnen) sowie aus'),
+    (r'Discogs-IDs stammen aus den Weblinks der de-Wikipedia; Discogs, offiziellecharts\.de, hitparade\.ch, YouTube und Apple waren in dieser Recherche-Umgebung nicht erreichbar\.',
+     'Die Links zur Diskografie-Datenbank stammen aus den Weblinks der deutschen Wikipedia; diese Seiten und die Chart-Archive wurden nicht direkt gegengeprüft.'),
+    (r'Discogs und MusicBrainz waren aus dieser Umgebung nicht erreichbar \(Netzwerksperre\); ein Abgleich mit Discogs-Credits steht noch aus\.',
+     'Ein Abgleich mit den Credits in Musikdatenbanken steht noch aus.'),
+    (r'setlist\.fm, concertarchives\.org, eventim, Fanseiten waren aus der Arbeitsumgebung nicht abrufbar; deren Angaben stammen aus Suchmaschinen-Auszügen und sind vor Veröffentlichung auf der Originalseite zu prüfen\.',
+     'Setlisten-Archiv, Konzertarchiv, Ticketportal und Fanseiten ließen sich nicht direkt öffnen; Angaben daraus stammen aus Suchergebnis-Auszügen – bitte auf der Originalseite nachsehen.'),
+    (r' \(über Suchmaschinen-Auszug gelesen\)', ' (gelesen über Suchergebnisse)'),
+    (r'1313 Zeilen, rund 1000 Werke; Schwester-Recherche recherche-bohlen/bohlen-produktionen\.json', 'rund 1000 Werke'),
+    (r' \(laut Schwester-Recherche\)', ''),
+]
+_LESER_RX = [(re.compile(a), b) for a, b in LESER]
+LESER_TEXT = re.compile('|'.join(a for a, _ in LESER))
+
+def fuer_leser(text):
+    for rx, neu in _LESER_RX:
+        text = rx.sub(neu, text)
+    return text
 import re as _re
 _MARKEN_RX = [(_re.compile(a), b) for a, b in MARKEN]
-MARKE = _re.compile('|'.join(a for a, _ in MARKEN))
+MARKE = _re.compile('|'.join(a for a, _ in MARKEN + LESER))  # auch Lesersprache-Umschreibungen (auslassen)
 _NICHT = {'t', 'i', 'u', 'id', 'q', 'svg', 'land', 'grenzen', 'orte', 'such', 's', 'v', 'z', 'f', 'lk', 'symbol', 'ziel', 'ausschnitte', 'vb'}
 
 def ohne_marken(text):
+    text = fuer_leser(text)
     for rx, neu in _MARKEN_RX:
         text = rx.sub(neu, text)
     return text

@@ -15,3 +15,4 @@ Arbeitsordner: scratchpad/arbeit/foto (App). Tests: scratchpad/bw-test/plan10 (+
 - [x] A1 Anker (gl.js FS_WAECHTER Zeile 109 + labor.js gamutOk Zeile 323): min(q.x, cbrt(g)) statt mix(q.x,0.5,0.6)
 - [x] grenze.js geschrieben (tonPruefung, bewerte, erlaubt, sucheStaerke, zwischen, zwischenSchritte, pruefArt, pruefungFuer, grenzText) – noch nicht node --check / nicht eingebunden
 - (12:40 Neustart nach Unterbrechung; weiter mit: node --check grenze.js, Einbau app.js)
+- 12:50 Code gelesen (app.js Auto-Modus Kunstwerk-Knopf, modi.js kunstFeld/licht/schaerfe, labor.js kunst-Shader/KUNST_STILE, regler.js zeile). Entscheidung neu: „Licht formen“ = EIGENE Schritt-Art (ART.LICHTFORM) mit eigenem Shader, neuer Knopf ganz oben im Auto-Modus; Kunstwerk bleibt unverändert (keine Regression).

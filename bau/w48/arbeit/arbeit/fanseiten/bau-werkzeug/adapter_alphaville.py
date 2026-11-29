@@ -3,7 +3,7 @@
 import re
 from fs_hilfe import Seite
 from musik_hilfe import (SUCH, SORTIERUNG, JAHRZEHNTE, CHARTS, datum, jahr_aus, jahrzehnt, chart_tags, charts_text, zeilen, posten, sortkey,
-                         MARKE, marken_raus)
+                         MARKE, marken_raus, fuer_leser)
 from musik_orte import orte_aus, karte_fuer
 
 BOHLEN_SEITE = 'https://bohlen-archiv.pages.dev/'
@@ -45,7 +45,7 @@ def baue(a, info):
             if not u or not u.startswith('http'):
                 continue
             if isinstance(q, dict) and u not in S.qmeta:
-                n = q.get('name') or ''
+                n = re.sub(r' \(über Suchindex\)| \(Startseite laut Suchindex\)|; Seite selbst hier nicht abrufbar| laut Suchindex', '', q.get('name') or '')
                 art = 'Fan-Archiv (nicht offiziell)' if 'Fan-Archiv' in n or 'michaelowencarroll' in u else 'Wikipedia' if 'wikipedia.org' in u else 'Veranstalter, Tickets & Presse'
                 S.quelle_meta(u, titel=n or None, art=art)
             out.append(u)
@@ -77,8 +77,8 @@ def baue(a, info):
            'Songtexte stehen hier nicht – der Knopf „Songtext“ führt zu einem Anbieter mit Lizenz der Musikverlage. Fotos gibt es keine, weil kein freies Bild '
            'geprüft werden konnte; Albumcover sind geschützt.', titel='Nur Offizielles', ton='hinweis')
     v = a['verbindung_dieter_bohlen']
-    gep = '; '.join(g['was'] for g in v['geprueft'])
-    B.text('%s Geprüft: %s. %s' % (v['aussage'], gep, v['verwechslungsgefahr'].replace(' (laut Schwester-Recherche)', '')),
+    gep = '; '.join(fuer_leser(g['was']) for g in v['geprueft'])
+    B.text('%s Geprüft: %s. %s' % (v['aussage'], gep, fuer_leser(v['verwechslungsgefahr'])),
            titel='Und Dieter Bohlen?', ton='frage', q=U([q for g in v['geprueft'] for q in g['quellen']]))
     _AUS.update({'/verbindung_dieter_bohlen/aussage', '/verbindung_dieter_bohlen/verwechslungsgefahr', '/verbindung_dieter_bohlen/ergebnis'})
     _AUS.update('/verbindung_dieter_bohlen/geprueft[%d]/was' % i for i in range(len(v['geprueft'])))
