@@ -24,3 +24,7 @@ Notizen-Bausteine: arbeit/fanseiten/recherche-garfield/*.md (je Thema)
 - teil-2.json fertig (figuren 19, comics inkl. Archiv-Links, deutschland)
 - teil-3.json fertig (tv_film 13, spiele 19 + Hinweis/Bestenliste, buecher 13)
 - teil-4.json fertig (theorien 19, kurioses 14, sammeln, zukunft 5). Nächster Schritt: bau-garfield-json.py (bilder, quellen, unsicher) + Prüfung
+## FERTIG (29.11.2026)
+- daten/garfield.json gebaut + geprüft (python3 json.load ok; ~105 KB; 31 Zeitleiste, 11 Macher, 19 Figuren, 13 TV/Film, 19 Spiele, 13 Bücher, 19 Theorien, 14 Kurioses, 16 Bilder, 101 Quellen, 15 Unsicher)
+- Neu bauen: python3 -I arbeit/fanseiten/recherche-garfield/bau-garfield-json.py (liest teil-1..4.json)
+- Nur noch: Bericht an Hauptsitzung
