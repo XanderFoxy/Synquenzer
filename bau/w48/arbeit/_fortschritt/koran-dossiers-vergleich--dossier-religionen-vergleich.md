@@ -9,5 +9,8 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - [x] Baustein A: arbeit_vergleich/block_a.py -> block_a.json (7 Abschnitte: einzige Schrift, aelteste Texte, Vorgeschichte, Zeitleiste Hss, Monotheismus, Schma/Trinitaet/Tauhid, 5:116 Maria)
 - [x] Baustein B: arbeit_vergleich/block_b.py -> block_b.json (7: Gottesbild ruht/schlaeft/Vater, 9:30 Esra, Prophetenbild isma, David/Natan 38:21-25, Siegel/Paraklet, Jesus 3 Sichten, Kreuzigung 4:157)
 - [x] Baustein C: arbeit_vergleich/block_c.py -> block_c.json (9: tahrif I, tahrif II, Bibel-Textforschung, Ueberbietung, Judenchristen, Zoroastrismus indirekt, Speisegebote, Gebote/Goldene Regel, Bilanz) -> 23 Abschnitte gesamt
+- [x] Baustein D: arbeit_vergleich/block_d.py -> block_d.json (8 Tabellen, 6 Thesen, 10 Korrekturen, kurz)
+- [x] build.py -> /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/religion/v2/dossiers-neu/religionen_vergleich.json (23 Abschnitte, 101808 Bytes, JSON + Versangaben gegen suren.json geprueft, 0 Fehler)
+- [x] Faktenkorrekturen nach Durchsicht (Lot/David/Salomo, Montanus, Bukhari 3358)
 ## Naechster Schritt
-block_d.py: Tabellen (Zeitleiste, neue Parallelen, Widersprueche, Gottesbild, Propheten, Speisen, Gebote, Verfaelschungsvorwurf), thesen_xander, korrekturen, kurz; dann build.py -> dossiers-neu/religionen_vergleich.json + Pruefung.
+FERTIG. Nur noch Bericht an Hauptsitzung.

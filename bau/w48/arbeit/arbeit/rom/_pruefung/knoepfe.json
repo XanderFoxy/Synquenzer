@@ -1,0 +1,347 @@
+{
+ "befunde": [
+  {
+   "r": "#/",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/",
+   "text": "ZeitstrahlVon der Sage bis 1929 – farbig",
+   "sig": "a||kachel||#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 111,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/",
+   "text": "SehenswürdigkeitenWas es ist, warum hin,",
+   "sig": "a||kachel||#/orte|",
+   "wirkung": true,
+   "maxLongtask": 97,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/",
+   "text": "KarteAlle Orte auf dem Stadtplan",
+   "sig": "a||kachel||#/karte|",
+   "wirkung": true,
+   "maxLongtask": 68,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 86,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 77,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/zeit",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/zeit",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 69,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/personen",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/personen",
+   "text": "Zeitstrahl",
+   "sig": "a||||#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 71,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/personen",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 55,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/personen",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 63,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/ereignis/die-iden-des-maerz",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/ereignis/die-iden-des-maerz",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 68,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/ereignis/die-iden-des-maerz",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 91,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/lernen",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/lernen",
+   "text": "Orte in Rom abhaken0 Orte als „gesehen“ ",
+   "sig": "a||spiel-karte||#/orte|",
+   "wirkung": true,
+   "maxLongtask": 78,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/lernen",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 56,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/lernen",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 75,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/quiz/1",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/quiz/1",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 69,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/quiz/1",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 74,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/zeitreise",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/zeitreise",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 106,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/zeitreise",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 130,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/karten/merk",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/karten/merk",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 84,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/karten/merk",
+   "text": "Orte",
+   "sig": "a|||data-tab=orte|#/orte|",
+   "wirkung": true,
+   "maxLongtask": 53,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/orte",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/orte",
+   "text": "Alle",
+   "sig": "button||chip|data-art=alle||button",
+   "wirkung": true,
+   "maxLongtask": 75,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/karte",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/karte",
+   "text": "Geschichte",
+   "sig": "a|||data-tab=geschichte|#/zeit|",
+   "wirkung": true,
+   "maxLongtask": 80,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/wege",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/weg/antikes-rom",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/erleben",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/tipps",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/praktisch",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  },
+  {
+   "r": "#/info",
+   "text": "Zum Inhalt",
+   "sig": "a||sprung||#ansicht|",
+   "wirkung": false,
+   "maxLongtask": 0,
+   "cls": 0,
+   "fehler": []
+  }
+ ],
+ "konsole": []
+}

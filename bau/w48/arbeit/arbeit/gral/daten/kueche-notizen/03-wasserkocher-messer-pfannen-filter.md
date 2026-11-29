@@ -6,3 +6,8 @@
 - StiWa Kochmesser-Test alt (2014, 21 Messer 17-20 cm; Santoku: Wüsthof Grand Prix II 60 €, Chroma Haiku 79 €).
 - Mac MTH-80: 2,5 mm (TGL gemessen 2,10), HRC 59-61 (Angaben schwanken), Grübchen, Bolster; NYT/Wirecutter best overall (laut prudentreviews); rostet bei Nachlässigkeit; Quellen techgearlab, macknife.com
 - Tojiro DP F-808 Gyuto 210: VG10-Kern, 3-lagig, 60 HRC, ~100 $; Konsens bester Wert; Fabrikschliff scharf.
+# Pfannen
+- StiWa testet keine PTFE-Pfannen mehr (PFAS). Keramikpfannen 1/2025: 13 Modelle, nur 2 gut: Rösle Silence Pro (2,3), Ballarini Ledro (2,4). Getestet u.a. Tefal Renewal, Berndes b.free, Lidl Ernesto, Fissler Ceratal Comfort, Woll eco logic. test.de news 6274298: teure Pfannen enttäuschen.
+- Ältere StiWa: WMF Comfort Ceradur Edelstahl 99 € Testsieger (alt, 19 Pfannen 17 gut).
+- Reddit-Aggregat (gummysearch): de Buyer Mineral B + Fissler Original-Profi als Top; Demeyere/All-Clad für Edelstahl; Lodge Gusseisen günstig. Mineral B 32 cm schwer wie Gusseisen.
+- Demeyere Proline 7 28 cm: 7-Schicht bis Rand 4,8 mm, Silvinox, TriplInduc; 185-259 € (Coolblue 212,90, UVP 259).
