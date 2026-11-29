@@ -23,3 +23,8 @@ Web-Recherche starten (Wikipedia de/en).
 - roh/en_seiten_mt_bs.json (54 en-Artikel MT/BS Singles+Alben), ld-teil-en-infobox.json (Autoren, Produzenten, Label, B-Seite)
 - roh/en_tracklistings.txt: Maxi-Formate mit Katalognummern (Hansa 6xx xxx, 74321 ...), Album-Tracklisten mit Autoren (Anders-Titel auf Alone/Dragon/America/Victory)
 - Nächster Schritt: restliche BS-Single-Artikel holen, dann JSON-Bau-Skript werkzeug/ld_bau.py
+
+## Update 3
+- roh/de_seiten_2.json (Sunday, Thomas Anders, Luis Rodriguez, Dieter Bohlen/Diskografie), roh/en_seiten_bs2.json (14 BS-Singles)
+- ld-teil-bohlen-solo-de.json: frühe Singles (Monza 1978, Steve Benson 1980/81, René d'Angelo 1980, Ryan Simmons 1984/85) mit Datum
+- Nächster Schritt: Pseudonyme aus de-liste.wiki (Schwester-Datei, nur lesen) belegen, dann werkzeug/ld_bau.py
