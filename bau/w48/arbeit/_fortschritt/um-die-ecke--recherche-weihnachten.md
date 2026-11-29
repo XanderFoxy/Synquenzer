@@ -22,3 +22,4 @@ WebSearch: BfR roher Teig, Alkohol-Rest beim Erhitzen, Adventskranz-Brände, §3
 - 29.11.: Recherche abgeschlossen (alle Belege in belege-weihnachten.md, inkl. Glühwein 4,60 €/Tasse, Nordmann 25–33 €/m, Ilex besonders geschützt, Wunderkerze 1100 °C, Wichern 1839). Commons-API nicht erreichbar → bild: null überall.
 - Nächst: Bausteine b1_plaetzchen.json … b8_kranz.json in bau-weihnachten.json/ schreiben (Inhalte gemäß Kniff-Liste oben), dann zusammenbauen mit bau.py.
 - b1_plaetzchen.json fertig (7 Kniffe, gültig). Nächst: b2_lebkuchenhaus, b3_getraenke
+- b2_lebkuchenhaus (1) + b3_getraenke (4) fertig, gültig. Nächst: b4_konfekt, b5_deko

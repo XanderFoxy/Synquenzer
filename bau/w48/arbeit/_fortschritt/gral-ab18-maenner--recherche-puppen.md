@@ -32,3 +32,4 @@ Notizen Runde 3:
 - Nicht verifiziert: Sino-doll, Game Lady -> nicht aufnehmen
 Kategorien-Plan (8): recht-grenze(pflicht), material-tpe-silikon, ganzkoerper-silikon, ganzkoerper-tpe, torso-leicht, ausstattung, pflege-lagerung, sicher-kaufen
 Nächster Schritt: Generator-Skript bau/puppen_json.py schreiben -> JSON
+- [x] bau-puppen/teil1.py (Kopf + K1-K4) fertig
