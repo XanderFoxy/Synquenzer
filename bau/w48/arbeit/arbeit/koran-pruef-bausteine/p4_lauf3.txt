@@ -1,2 +1,8 @@
 
 == A Render-Treue (50 Verse, Mushaf-Schrift)
+   ok: Mushaf-Text im DOM Zeichen für Zeichen = Tanzil (50/50)
+
+== B RTL-Layout 428×926
+   ok: Start Suren: nichts ragt aus dem Bild (scroll 0px)
+   ok: Start Suren: Kopf ohne Überlappung
+   ok: Start Suren: Tippflächen ≥ 44 px
