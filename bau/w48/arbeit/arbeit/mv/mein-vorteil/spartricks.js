@@ -267,7 +267,8 @@
     merk(CHIP_SPEICHER, k);
     neuListe();
     const leiste = S.el.querySelector('.sp-chips');
-    zeigeChip(leiste, k);
+    // erst im nächsten Bild nachrücken: das Lesen der Chip-Lage erzwang sonst mitten im Tipp das Neu-Setzen der ganzen Liste (4× gedrosselt 40–55 ms)
+    requestAnimationFrame(() => { if (leiste.isConnected) zeigeChip(leiste, k); });
     if (fokus) leiste.querySelector(`[data-sp-chip="${k}"]`).focus();
   }
   function stern(id) {

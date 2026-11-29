@@ -38,3 +38,14 @@ https://www.fullcompass.com/prod/174768-yamaha-wk480900-edmmug2bnf-lcd-display-f
 - Fehler: "replace battery"-Meldung + tote Tasten (Demo läuft) -> zuerst Batterien; Taster frieren nach 1 min ein + ausgelaufene Batterie gefunden (yamahamusicians p=31700?, p=11231/11234) – genaue Zuordnung unsicher
 - Adapter-Beispiele andere Geräte: Kurzweil K1000/K1200 Display Replacement PCB (pcbway) https://www.pcbway.com/project/shareproject/Kurzweil_K1000_K1200_Display_Replacement_PCB.html ; Roland FA-06 "translation board" Rat (electronics-lab?)
 - Generische 320x240 STN mit S1D13700/RA8835 haben eigenen Controller -> nicht direkt passend, wenn Original ohne Controller (Signale FLM/CL1/CL2) – für PSR-8000 unbelegt
+## Dienste / Gemeinschaften
+- Yamaha DE Service-Center-Suche (Filter Keyboards, ~118 Einträge): https://de.yamaha.com/de/support/service-centers ; Yamaha Music Europe GmbH, Rellingen
+- bonedo "Synthesizer-Reparatur vom Profi" (undatiert): https://www.bonedo.de/artikel/synthesizer-reparatur-vom-profi – nennt Synth Parts Wuppertal (v.a. Servicepartner Kawai/Yamaha), Audio Service Repair Berlin, Werkstatt Matlak Grassau (nur Komplett-Service), Service Center Siedler Neuss
+- Synth Parts Reverb-Shop: https://reverb.com/shop/synth-parts/about
+- sequencer.de Blog Synthesizer Service: https://www.sequencer.de/blog/synthesizer-service-reparatur-noetig-need-synthesizer-repair/2446
+- Forum electronicwerkstatt.de (PSR 60/70 Threads): https://forum.electronicwerkstatt.de/phpBB/topic155030_f23_bxtopic_timexDESC_by1_bz0_bs0.html
+- eBay.de: Nachbau-LCDs für viele PSR-Modelle (S500/S550/S650, A1000, S700, E463, 9000/1100/2100, Tyros 1, QY300) – NICHT für PSR-8000 gefunden
+- Fan-Site (yamahavintageflagshiparrangers): PSR-8000 = gleiches Außendesign, gleiche Farbgebung UND gleicher Bildschirm wie PSR-7000; Unterschiede Bedienfeld (mehr Tasten, Hochtöner), mehr Anschlüsse hinten; Klangkern SWP30 (64 Stimmen 1 Chip; PSR-7000 2 Chips); 12 MB Wave-ROM vs 8 MB; 214 Styles. PSR-7000 Seite: https://sites.google.com/view/yamahavintageflagshiparrangers/home/psr-7000 (1995)
+  -> PSR-7000 als möglicher Spender (unbestätigt, Fan-Quelle), WK480900 = PSR-7000-LCD -> Kandidat, NICHT bestätigt
+- Forum: PSR-8000 Hauptplatine + ROM-Platine stark korrodiert, bootet nicht (yamahamusicians p=11231 o.ä.)
+- Repair Cafés: https://www.reparatur-initiativen.de (anstiftung, ~1750 Cafés lt. VZ 2024), https://repaircafe.org/de ; VZ: https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/repaircafes-8208

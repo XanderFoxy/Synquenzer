@@ -1,0 +1,111 @@
+{
+"land": "Mexiko", "iso2": "MX",
+"referenz": {
+ "name_des_gerichts": "Tacos – in der Sammlung vertreten durch Tacos al pastor",
+ "schon_vorhanden": true,
+ "warum": "Mexiko hat kein gesetzlich festgelegtes Nationalgericht; die traditionelle mexikanische Küche als Ganzes steht seit 2010 auf der UNESCO-Liste des immateriellen Kulturerbes. Die englische Wikipedia nennt als Nationalgerichte Taco, Mole poblano und Chiles en nogada. Der Taco ist im In- und Ausland das bekannteste und alltäglichste mexikanische Gericht; Tacos al pastor sind die bekannteste Taco-Art und stehen bereits in der Sammlung. Ehrlich zum Streit: Als festliches „Nationalgericht“ wird oft der Mole poblano bezeichnet (vorhanden), als patriotisches Gericht in den Farben der Flagge gelten die Chiles en nogada (jetzt ergänzt).",
+ "q": ["National dish – Wikipedia (englisch), Abschnitt Mexico|https://en.wikipedia.org/wiki/National_dish", "Taco – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Taco", "Traditionelle mexikanische Küche – UNESCO|https://ich.unesco.org/en/RL/traditional-mexican-cuisine-ancestral-ongoing-community-culture-the-michoacan-paradigm-00400"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Tacos al pastor (Schweinefleisch vom Drehspieß)", "grund": "Tacos sind weltweit verbreitet, auch in Imbissketten und als Supermarkt-Sets; al pastor ist die bekannteste Taco-Füllung und steht auf Taco-Karten auf mehreren Kontinenten."}
+],
+"neue_gerichte": [
+{
+ "name": "Guacamole (Avocadocreme)",
+ "original": "Guacamole",
+ "kurz": "Grob zerdrückte Avocado mit Limette, Zwiebel, Chili und Koriander – frisch im Steinmörser gemacht, zu Tortillachips, Tacos und fast allem.",
+ "herkunft": "Der Name kommt aus dem Nahuatl, der Sprache der Azteken: āhuacamōlli heißt „Avocadosoße“, aus āhuacatl (Avocado) und mōlli (Soße). Avocados wurden in Mexiko schon Jahrtausende vor der Ankunft der Spanier gegessen, und eine Avocadosoße kannten bereits die Azteken. Zwiebel, Limette und Koriander kamen erst mit den Spaniern dazu. Mexiko ist heute mit großem Abstand der größte Avocado-Erzeuger der Welt, vor allem im Bundesstaat Michoacán.",
+ "urrezept": "Reife Avocados werden im molcajete, einem Mörser aus Lavastein, zerdrückt und mit Chili und Salz gewürzt; je nach Region kommen Tomate und Kräuter dazu.",
+ "heute": "Als Vorspeise mit Tortillachips, als Beilage zu Tacos und Gegrilltem; jede Familie hat ihre Fassung – mit oder ohne Tomate, fein oder stückig. Mit Limette und Folie direkt auf der Oberfläche bleibt sie länger grün.",
+ "echt_tipps": ["Zuerst Zwiebel, Chili, Koriander und Salz im Mörser zu einer Paste reiben, dann die Avocado nur grob einarbeiten", "Avocados müssen auf leichten Druck nachgeben, dürfen aber keine braunen Stellen haben", "Weiße Zwiebel statt roter, Serrano-Chili statt Jalapeño", "Erst kurz vor dem Servieren anrichten"],
+ "bv": [],
+ "z": ["3|Stk|reife Avocados (Sorte Hass)", "0.5|Stk|weiße Zwiebel, sehr fein gehackt", "1|Stk|Serrano-Chili, entkernt und fein gehackt", "1|Bund|Koriandergrün (eine Handvoll Blätter), gehackt", "1|Stk|Limette (Saft)", "1|TL|grobes Salz", "1|Stk|kleine Tomate, entkernt und gewürfelt (nach Belieben)"],
+ "portionen": 4,
+ "schritte": ["Zwiebel, Chili, die Hälfte des Korianders und das Salz im Mörser zu einer groben Paste reiben.", "Avocados halbieren, Kern entfernen, Fruchtfleisch herauslöffeln und dazugeben.", "Mit dem Stößel grob zerdrücken – es sollen Stücke bleiben.", "Limettensaft, restlichen Koriander und nach Belieben Tomate unterheben und abschmecken.", "Sofort mit Tortillachips oder warmen Maistortillas servieren."],
+ "zeit_min": 15, "schwierigkeit": "leicht",
+ "q": ["Guacamole – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Guacamole", "Guacamole – Wikipedia|https://de.wikipedia.org/wiki/Guacamole"],
+ "wb": true, "wbg": "Unter dem Namen weltweit bekannt, in Restaurants aller Art und fertig in Supermärkten auf allen Kontinenten erhältlich."
+},
+{
+ "name": "Chiles en nogada (gefüllte Chilis in Walnusssoße)",
+ "original": "Chiles en nogada",
+ "kurz": "Geröstete Poblano-Chilis mit einer Füllung aus Fleisch, Früchten und Mandeln, überzogen mit weißer Walnusssoße, Granatapfelkernen und Petersilie – grün, weiß und rot wie die mexikanische Flagge.",
+ "herkunft": "Die Chiles en nogada stammen aus Puebla und sind mit der Unabhängigkeit Mexikos verbunden. Der Überlieferung nach wurden sie 1821 zum ersten Mal für Agustín de Iturbide zubereitet, als er nach der Unterzeichnung des Vertrags von Córdoba in die Stadt kam; als Köchinnen werden die Klarissen oder die Augustinerinnen des Klosters Santa Mónica genannt. Belegt ist diese Geschichte nicht. Die Farben Grün (Chili, Petersilie), Weiß (Nogada) und Rot (Granatapfel) machen das Gericht zum patriotischen Festessen rund um den Unabhängigkeitstag am 16. September.",
+ "urrezept": "Poblano-Chilis werden geröstet, gehäutet und mit einem Picadillo aus Hackfleisch, Äpfeln, Birnen, Pfirsichen, Kochbanane, Mandeln, Rosinen und Gewürzen gefüllt. Darüber kommt eine Soße aus frischen, geschälten Walnüssen, Frischkäse und Milch, dazu Granatapfelkerne und Petersilie.",
+ "heute": "Gegessen wird das Gericht vor allem im August und September, wenn frische Walnüsse und Granatäpfel Saison haben, meist zimmerwarm. Viele Restaurants in Puebla bieten es nur in dieser Zeit an. Ob die Chilis paniert und frittiert werden (capeados) oder nicht, ist ein beliebter Streitpunkt.",
+ "echt_tipps": ["Frische Walnüsse nehmen und die bittere Haut abziehen – sonst wird die Soße grau und bitter", "Chilis über der offenen Flamme rösten, schwitzen lassen und vorsichtig häuten, ohne sie zu zerreißen", "Die Füllung soll süß-würzig sein; Obst nicht zu Brei kochen", "Zimmerwarm servieren, nicht heiß"],
+ "bv": ["Puebla|Die Stadt gilt als Heimat des Gerichts; in der Saison von August bis September bieten es dort zahlreiche Restaurants an."],
+ "z": ["6|Stk|große Poblano-Chilis", "500|g|gemischtes Hackfleisch (Schwein und Rind)", "1|Stk|Zwiebel", "2|Zehen|Knoblauch", "2|Stk|Tomaten", "1|Stk|Apfel", "1|Stk|Birne", "1|Stk|Pfirsich (oder 2 Hälften aus der Dose)", "1|Stk|reife Kochbanane", "40|g|Mandeln, gehackt", "40|g|Rosinen", "0.5|TL|Zimt", "1|TL|Salz", "2|EL|Öl", "150|g|frische Walnusskerne, gehäutet", "100|g|Ziegenfrischkäse oder mexikanischer Frischkäse (queso fresco)", "200|ml|Milch", "1|EL|Zucker", "1|EL|trockener Sherry (nach Belieben)", "1|Stk|Granatapfel (Kerne)", "1|Bund|glatte Petersilie"],
+ "portionen": 6,
+ "schritte": ["Walnüsse 1 Stunde in Milch einweichen, dann die dünne braune Haut abziehen.", "Chilis direkt über der Gasflamme oder unter dem Grill rundum schwärzen, 10 Minuten in einer verschlossenen Tüte schwitzen lassen, häuten, seitlich aufschlitzen und entkernen.", "Für die Füllung Zwiebel und Knoblauch in Öl anschwitzen, Hackfleisch krümelig braten. Gehackte Tomaten zugeben und 5 Minuten köcheln.", "Apfel, Birne, Pfirsich und Kochbanane klein würfeln und mit Mandeln, Rosinen, Zimt und Salz zugeben. 15 Minuten garen, bis das Obst weich, aber nicht zerfallen ist.", "Walnüsse mit Frischkäse, 200 ml Milch, Zucker und Sherry glatt pürieren; die Soße soll dickflüssig sein.", "Chilis mit der Füllung füllen, auf Teller legen und dick mit der Nogada überziehen.", "Mit Granatapfelkernen und Petersilienblättern bestreuen und zimmerwarm servieren."],
+ "zeit_min": 150, "schwierigkeit": "anspruchsvoll",
+ "q": ["Chiles en nogada – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chiles_en_nogada", "Chiles en nogada – Wikipedia (spanisch)|https://es.wikipedia.org/wiki/Chiles_en_nogada"],
+ "wb": false, "wbg": "In Mexiko berühmt, außerhalb aber fast nur in mexikanischen Restaurants und meist nur saisonal zu finden."
+},
+{
+ "name": "Pozole rojo (Maissuppe mit Schweinefleisch)",
+ "original": "Pozole rojo",
+ "kurz": "Eine kräftige rote Suppe aus großen, aufgeplatzten Maiskörnern und zartem Schweinefleisch, am Tisch mit Radieschen, Kohl, Zwiebel, Oregano und Limette vollendet – das Festessen zur Nacht der Unabhängigkeit.",
+ "herkunft": "Pozole (Nahuatl pozolli) ist ein vorspanisches Gericht: Mais galt den Azteken und anderen Völkern Mesoamerikas als heilige Pflanze, und die Suppe aus nixtamalisiertem Mais – in Kalklauge gekocht, bis die Körner aufplatzen – wurde zu besonderen Anlässen gegessen. Schweinefleisch kam mit den Spaniern dazu. Es gibt drei Hauptformen: weißen Pozole ohne Chili, roten mit getrockneten Chilis (vor allem aus Jalisco) und grünen mit Kürbiskernen und Tomatillos (Guerrero). Heute gehört Pozole zur „Noche mexicana“ am 15. September, dem Vorabend des Unabhängigkeitstags.",
+ "urrezept": "Nixtamalisierter Mais wird so lange mit Schweinefleisch gekocht, bis die Körner aufblühen; für die rote Fassung kommt eine Paste aus eingeweichten getrockneten Chilis dazu. Gewürzt wird am Tisch.",
+ "heute": "In Pozolerías und zu Hause bei Festen, Geburtstagen und am Nationalfeiertag, mit Tostadas und manchmal Sauerrahm. Statt Schwein nehmen manche Huhn.",
+ "echt_tipps": ["Fertig gegarten Pozole-Mais (maíz pozolero) aus der Dose oder dem Glas nehmen, wenn man keinen frischen Nixtamal bekommt", "Fleisch mit Knochen (Schulter und etwas Schweinskopf oder Haxe) gibt die beste Brühe", "Chilis nur kurz rösten, sonst werden sie bitter", "Die Beilagen sind kein Beiwerk: Jeder würzt seine Schale selbst"],
+ "bv": ["Jalisco|Bekannt für den roten Pozole mit Guajillo-Chilis.", "Guerrero|Bekannt für den grünen Pozole, der donnerstags gegessen wird."],
+ "z": ["1|kg|Schweineschulter, in großen Stücken", "500|g|Schweinshaxe oder Schweinerippen mit Knochen", "3|l|Wasser", "1|Stk|weiße Zwiebel, halbiert", "6|Zehen|Knoblauch", "1|EL|Salz", "800|g|vorgegarter Pozole-Mais (Abtropfgewicht)", "6|Stk|getrocknete Guajillo-Chilis", "2|Stk|getrocknete Ancho-Chilis", "1|TL|getrockneter mexikanischer Oregano plus mehr zum Servieren", "8|Stk|Radieschen, in Scheiben", "0.25|Stk|Weißkohl oder Eisbergsalat, fein geschnitten", "1|Stk|weiße Zwiebel, fein gehackt (zum Servieren)", "3|Stk|Limetten in Spalten", "8|Stk|Tostadas (knusprige Maistortillas)"],
+ "portionen": 8,
+ "schritte": ["Fleisch mit Wasser, halbierter Zwiebel, 4 Knoblauchzehen und Salz aufkochen, abschäumen und 1,5 Stunden sanft köcheln.", "Chilis entstielen, entkernen, in einer trockenen Pfanne kurz rösten und 20 Minuten in heißem Wasser einweichen.", "Chilis mit 2 Knoblauchzehen, Oregano und etwas Einweichwasser glatt pürieren und durch ein Sieb in den Topf streichen.", "Abgespülten Pozole-Mais zugeben und alles weitere 45 Minuten köcheln, bis das Fleisch zerfällt.", "Fleisch herausnehmen, von Knochen lösen, grob zupfen und zurückgeben. Mit Salz abschmecken.", "In tiefen Schalen servieren; Radieschen, Kohl, Zwiebel, Oregano, Limette und Tostadas getrennt dazustellen."],
+ "zeit_min": 180, "schwierigkeit": "mittel",
+ "q": ["Pozole – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Pozole", "Pozole – Wikipedia (spanisch)|https://es.wikipedia.org/wiki/Pozole"],
+ "wb": false, "wbg": "In Mexiko und bei Mexikanern in den USA sehr verbreitet, sonst fast nur in mexikanischen Lokalen."
+},
+{
+ "name": "Enchiladas verdes (Tortillas in grüner Tomatillo-Soße)",
+ "original": "Enchiladas verdes",
+ "kurz": "Maistortillas, kurz in grüne Tomatillo-Chili-Soße getaucht, mit Hühnerfleisch gerollt und mit Sahne, Frischkäse und Zwiebel bestreut. Außerhalb Mexikos kennt man Enchiladas meist als überbackenen Auflauf im Tex-Mex-Stil.",
+ "herkunft": "Tortillas in Chilisoße zu tauchen und zu rollen, war schon in vorspanischer Zeit üblich; das Nahuatl-Wort dafür war chīllapītzalli. Der spanische Name heißt „mit Chili gewürzt“. Enchiladas stehen schon im ersten mexikanischen Kochbuch, „El cocinero mexicano“ von 1831, und im Kochwörterbuch von Mariano Galván Rivera von 1845. Je nach Soße heißen sie rojas, verdes oder, mit Mole, enmoladas. Die überbackene, käsige Form mit Weizentortillas entwickelte sich in der Tex-Mex-Küche der USA.",
+ "urrezept": "Maistortillas werden kurz in heißem Fett weich gemacht, in eine Chilisoße getaucht, um eine Füllung gerollt oder gefaltet und mit Zwiebel und Käse bestreut.",
+ "heute": "Zum Frühstück, Mittag- oder Abendessen in Fondas und zu Hause; die grüne Fassung mit Tomatillos und Serrano-Chilis ist besonders in Zentralmexiko beliebt, oft mit Huhn und Crema.",
+ "echt_tipps": ["Tortillas vor dem Eintauchen kurz in Öl wenden, sonst reißen sie in der Soße", "Tomatillos kochen oder rösten – roh ist die Soße zu scharf-sauer", "Nicht lange überbacken: In Mexiko werden Enchiladas meist sofort serviert", "Mit Crema und zerbröseltem Frischkäse, nicht mit viel Schmelzkäse"],
+ "bv": [],
+ "z": ["600|g|Hähnchenbrust oder -schenkel ohne Haut", "1|Stk|Zwiebel, halbiert", "2|Zehen|Knoblauch", "750|g|Tomatillos (frisch, sonst aus der Dose)", "3|Stk|Serrano-Chilis", "1|Bund|Koriandergrün", "250|ml|Hühnerbrühe (vom Kochen)", "1|TL|Salz", "12|Stk|Maistortillas", "100|ml|Öl", "150|ml|Crema oder Schmand", "150|g|mexikanischer Frischkäse (queso fresco) oder milder Feta", "1|Stk|kleine weiße Zwiebel in feinen Ringen"],
+ "portionen": 4,
+ "schritte": ["Hähnchen mit halber Zwiebel, 1 Knoblauchzehe und Salz in Wasser 20 Minuten gar ziehen lassen, abkühlen und zupfen. Brühe aufheben.", "Tomatillos schälen, waschen und mit den Chilis 10 Minuten kochen, bis sie olivgrün sind.", "Tomatillos, Chilis, restliche Zwiebel und Knoblauch, Koriander und 250 ml Brühe glatt pürieren. In 1 EL Öl 10 Minuten einkochen und salzen.", "Tortillas einzeln wenige Sekunden in heißem Öl wenden, bis sie weich sind, und abtropfen lassen.", "Jede Tortilla in die heiße Soße tauchen, mit Huhn füllen, aufrollen und auf Teller legen.", "Mit restlicher Soße übergießen, mit Crema, Frischkäse und Zwiebelringen bestreuen und sofort servieren."],
+ "zeit_min": 60, "schwierigkeit": "mittel",
+ "q": ["Enchilada – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Enchilada", "Enchilada – Wikipedia|https://de.wikipedia.org/wiki/Enchilada"],
+ "wb": true, "wbg": "Unter dem Namen auf mehreren Kontinenten bekannt, in Tex-Mex-Ketten, Kantinen und als Supermarkt-Set verbreitet."
+},
+{
+ "name": "Cochinita pibil (Schweinefleisch in Achiote aus Yucatán)",
+ "original": "Cochinita pibil",
+ "kurz": "Schweinefleisch in leuchtend roter Achiote-Bitterorangen-Marinade, in Bananenblättern stundenlang gegart, bis es zerfällt – mit pinken Zwiebeln und Habanero, das Sonntagsessen der Halbinsel Yucatán.",
+ "herkunft": "Cochinita pibil ist ein Gericht der Maya-Küche der Halbinsel Yucatán. „Pibil“ kommt vom Maya-Wort pib, dem Erdofen, in dem das Fleisch in Bananenblättern über heißen Steinen vergraben und langsam gegart wird. „Cochinita“ bedeutet Ferkel: Ursprünglich wurde ein ganzes Spanferkel genommen, Schweine kamen aber erst mit den Spaniern. Typisch ist die Marinade aus Achiote (Annatto), der Saft der Bitterorange und Gewürze wie Kreuzkümmel, Oregano und Pfeffer.",
+ "urrezept": "Ein Ferkel oder Schweinefleisch wird mit Achiote-Paste und Bitterorangensaft mariniert, in Bananenblätter gewickelt und im Erdofen pib mehrere Stunden gegart.",
+ "heute": "In Mérida und ganz Yucatán vor allem sonntags zum Frühstück oder Mittag, in Tacos, Tortas (Brötchen) oder auf Tellern, immer mit sauer eingelegten roten Zwiebeln und Habanero-Salsa. Zu Hause wird meist im Ofen gegart.",
+ "echt_tipps": ["Bitterorange (naranja agria) ersetzen durch Orangensaft mit Limetten- und etwas Grapefruitsaft", "Fleisch über Nacht marinieren", "Bananenblätter kurz über der Flamme weich machen, damit sie nicht reißen", "Die eingelegten Zwiebeln mindestens 1 Stunde vorher machen"],
+ "bv": ["Mérida, Yucatán|Hauptstadt der Cochinita; viele Familienlokale verkaufen sie vor allem am Sonntagvormittag, bis sie aus ist."],
+ "z": ["1.5|kg|Schweineschulter ohne Knochen, in großen Würfeln", "100|g|Achiote-Paste (recado rojo)", "200|ml|Orangensaft, frisch gepresst", "4|EL|Limettensaft", "2|EL|Grapefruitsaft", "4|Zehen|Knoblauch", "1|TL|gemahlener Kreuzkümmel", "1|TL|getrockneter Oregano", "1|TL|schwarzer Pfeffer", "2|TL|Salz", "4|Blatt|Bananenblätter (Asialaden oder tiefgekühlt)", "2|Stk|rote Zwiebeln", "1|Stk|Habanero-Chili", "100|ml|Limettensaft für die Zwiebeln", "16|Stk|Maistortillas"],
+ "portionen": 6,
+ "schritte": ["Achiote-Paste mit Orangen-, Limetten- und Grapefruitsaft, Knoblauch, Kreuzkümmel, Oregano, Pfeffer und Salz glatt pürieren.", "Fleisch damit gut einreiben und zugedeckt über Nacht im Kühlschrank marinieren.", "Ofen auf 160 °C vorheizen. Einen Bräter mit überlappenden Bananenblättern auslegen, Fleisch mit Marinade hineingeben und die Blätter darüber zusammenschlagen. Deckel oder Alufolie auflegen.", "3,5–4 Stunden garen, bis das Fleisch zerfällt.", "Inzwischen Zwiebeln in feine Ringe schneiden, Habanero sehr fein hacken, mit Limettensaft und einer Prise Salz mischen und ziehen lassen.", "Fleisch im Saft mit zwei Gabeln zerzupfen und in warmen Tortillas mit den eingelegten Zwiebeln servieren."],
+ "zeit_min": 270, "schwierigkeit": "mittel",
+ "q": ["Cochinita pibil – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cochinita_pibil", "Cochinita pibil – Wikipedia (spanisch)|https://es.wikipedia.org/wiki/Cochinita_pibil"],
+ "wb": false, "wbg": "Außerhalb Mexikos vor allem in mexikanischen Restaurants zu finden."
+},
+{
+ "name": "Tamales verdes (gedämpfte Maistaschen mit Huhn)",
+ "original": "Tamales verdes de pollo",
+ "kurz": "Lockerer Maisteig mit Huhn in grüner Soße, in Maisblätter gewickelt und gedämpft – das uralte Essen Mesoamerikas, das man am 2. Februar für die ganze Runde bezahlt, wenn man im Dreikönigskuchen die Figur gefunden hat.",
+ "herkunft": "Tamales (Nahuatl tamalli) gehören zu den ältesten Gerichten Mesoamerikas: Schon die Maya, Azteken und ältere Kulturen nahmen die Maisteigpäckchen als tragbaren Proviant mit und reichten sie bei Ritualen und Festen. Schmalz, Schweine- und Hühnerfleisch kamen mit den Spaniern hinzu. Heute gibt es in Mexiko Hunderte regionaler Formen, in Maisblättern im Norden und Zentrum, in Bananenblättern im Süden. Ein bekannter Brauch: Wer am 6. Januar in der Rosca de Reyes die kleine Jesusfigur findet, lädt am 2. Februar (Candelaria) zu Tamales ein.",
+ "urrezept": "Nixtamalisierter Mais wird zu Teig gemahlen, mit Fett aufgeschlagen, auf Maisblätter gestrichen, mit Fleisch oder Bohnen in Chilisoße gefüllt, eingewickelt und gedämpft.",
+ "heute": "Zum Frühstück am Straßenstand, oft mit einem heißen Maisgetränk (atole) oder als „guajolota“ im Brötchen, und in großen Mengen zu Weihnachten und zur Candelaria. Beliebt sind auch rote Tamales mit Schweinefleisch und Tamales mit Chilistreifen und Käse (rajas con queso).",
+ "echt_tipps": ["Fett und Teig lange schlagen: Ein Teigklecks muss in kaltem Wasser schwimmen, dann wird der Tamal locker", "Maisblätter mindestens 30 Minuten in heißem Wasser einweichen", "Aufrecht in den Dämpfeinsatz stellen, offene Seite nach oben", "Garprobe: Der Teig löst sich sauber vom Blatt"],
+ "bv": [],
+ "z": ["24|Stk|getrocknete Maisblätter (Hojas para tamal)", "500|g|Masa harina (Instant-Maismehl für Tortillas oder Tamales)", "200|g|Schweineschmalz oder Pflanzenfett, zimmerwarm", "600|ml|warme Hühnerbrühe", "1|TL|Backpulver", "1.5|TL|Salz", "500|g|gegartes, gezupftes Hähnchenfleisch", "400|ml|grüne Tomatillo-Chili-Soße (wie bei den Enchiladas verdes)"],
+ "portionen": 6,
+ "schritte": ["Maisblätter in heißem Wasser 30 Minuten einweichen, dann abtropfen lassen.", "Masa harina mit 500 ml warmer Brühe zu einem weichen Teig verkneten und 10 Minuten quellen lassen.", "Schmalz mit Backpulver und Salz 3–4 Minuten schaumig schlagen. Teig nach und nach zugeben und weiterschlagen, bis ein Klecks in kaltem Wasser schwimmt; bei Bedarf restliche Brühe zugeben.", "Hähnchen mit der grünen Soße mischen.", "Auf die glatte Seite jedes Blatts 2 EL Teig dünn ausstreichen, 1 EL Füllung in die Mitte geben, die Seiten übereinanderschlagen und das spitze Ende nach unten falten.", "Tamales aufrecht in einen Dämpfeinsatz stellen, mit übrigen Blättern abdecken und zugedeckt 75–90 Minuten über kochendem Wasser dämpfen; Wasser nachfüllen.", "10 Minuten ruhen lassen und in den Blättern servieren (die Blätter isst man nicht)."],
+ "zeit_min": 150, "schwierigkeit": "mittel",
+ "q": ["Tamale – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tamale", "Tamal – Wikipedia|https://de.wikipedia.org/wiki/Tamal", "Candlemas – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Candlemas"],
+ "wb": false, "wbg": "In ganz Lateinamerika und im Süden der USA verbreitet, auf anderen Kontinenten aber kaum außerhalb lateinamerikanischer Lokale."
+}
+]
+}

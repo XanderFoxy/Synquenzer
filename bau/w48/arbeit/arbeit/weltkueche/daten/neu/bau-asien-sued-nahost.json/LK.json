@@ -1,0 +1,61 @@
+{
+"land": "Sri Lanka", "iso2": "LK",
+"referenz": {
+ "name_des_gerichts": "Reis und Curry",
+ "schon_vorhanden": true,
+ "warum": "Reis mit mehreren kleinen Currys, Dhal und Sambol ist die tägliche Hauptmahlzeit aller Bevölkerungsgruppen und wird in den Übersichten als Nationalgericht Sri Lankas genannt, gemeinsam mit Kottu. Kein echter Streit; Kottu ist das bekannteste Straßenessen und wird hier ergänzt.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Sri Lanka|https://en.wikipedia.org/wiki/National_dish", "Rice and curry (Sri Lanka) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Rice_and_curry_(Sri_Lanka)"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Kottu Roti (gehacktes Fladenbrot aus der Pfanne)",
+  "original": "Kottu roti (Singhalesisch) / Koththu roti (Tamil)",
+  "kurz": "Fladenbrot, auf der heißen Eisenplatte mit Curry, Ei, Gemüse und Chili klein gehackt – das klappernde Abendessen der Straßenküchen Sri Lankas.",
+  "herkunft": "„Kottu“ kommt vom tamilischen „koththu“, gehackt. Das Gericht entstand als billiges Straßenessen, meist wird es in die 1960er- oder 1970er-Jahre datiert; als Ursprung gelten die Städte Batticaloa und Trincomalee im Osten und die muslimische Gemeinschaft der Sri Lanka Moors, andere Darstellungen nennen Colombo. Zubereitet wird es mit zwei Metallklingen auf einer großen Eisenplatte, und das rhythmische Klappern ist abends in jeder Stadt zu hören. In Südindien gibt es mit Kothu Parotta eine Verwandte.",
+  "urrezept": "Dünnes Godamba-Roti wird in Streifen geschnitten und auf der heißen Platte mit Zwiebeln, Lauch, Karotten, Kohl, Chili, Ei und einem Fleisch- oder Gemüsecurry samt Soße mit zwei Klingen gehackt und vermengt.",
+  "heute": "Es gibt Kottu mit Huhn, Rind, Hammel, Meeresfrüchten, Käse oder vegetarisch; zu Hause wird es in der Pfanne mit einem Spatel gemacht.",
+  "echt_tipps": ["Am Vortag gebackenes oder gekauftes Paratha bzw. Roti nehmen, es wird beim Hacken nicht matschig", "Etwas Currysoße zugeben, damit alles saftig wird", "Das Ei direkt auf der heißen Fläche aufschlagen und unterhacken", "Mit einer extra Schale Currysoße servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["4|Stück|Roti oder Paratha (etwa 400 g), in 1-cm-Streifen", "300|g|gekochtes Hähnchencurry mit 150 ml Soße (oder Gemüsecurry)", "3|EL|Öl", "1|Stück|Zwiebel, fein geschnitten", "1|Stück|Lauchstange, in feinen Ringen", "1|Stück|Karotte, in feinen Stiften", "150|g|Weißkohl, fein geschnitten", "2|Stück|grüne Chilis, gehackt", "10|Stück|Curryblätter", "2|Zehen|Knoblauch, gehackt", "2|Stück|Eier", "1|TL|Chiliflocken", "1|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Öl in einer großen Pfanne oder auf einer Grillplatte stark erhitzen. Zwiebel, Knoblauch, Curryblätter und Chilis 2 Minuten braten.",
+   "Lauch, Karotte und Kohl zugeben und 3 Minuten unter Rühren braten.",
+   "Gemüse zur Seite schieben, Eier in die freie Fläche schlagen, kurz stocken lassen und mit dem Spatel zerhacken.",
+   "Curry ohne Knochen samt Soße, Chiliflocken und Salz zugeben und alles mischen.",
+   "Roti-Streifen zugeben und 4–5 Minuten mit zwei Spateln hacken und wenden, bis alles gut vermengt und heiß ist.",
+   "Sofort mit zusätzlicher Currysoße servieren."
+  ],
+  "zeit_min": 30, "schwierigkeit": "leicht",
+  "quellen": ["Kottu – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kottu", "Sri Lankan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Sri Lankas vor allem in Lokalen der Diaspora bekannt."
+ },
+ {
+  "name": "Hoppers mit Ei (knusprige Reismehl-Schälchen)",
+  "original": "Appa / Bittara appa (Singhalesisch), Appam (Tamil)",
+  "kurz": "Schalenförmige Pfannkuchen aus gegorenem Reismehl-Kokos-Teig, am Rand hauchdünn und knusprig, in der Mitte weich – mit einem Spiegelei darin und scharfem Zwiebelsambol. Englisch „Hoppers“, das Wort kommt vom tamilischen „Appam“.",
+  "herkunft": "Hoppers sind in Sri Lanka und im südindischen Kerala verbreitet; Singhalesen sagen „Appa“, Tamilen „Appam“, und das englische „Hoppers“ ist eine Verballhornung davon. Der Teig aus Reismehl und Kokosmilch gärt einige Stunden und wird in einer kleinen, tiefen Pfanne geschwenkt, sodass er am Rand dünn und knusprig wird. Gegessen werden Hoppers zum Frühstück oder Abendessen, besonders gern mit Ei (Bittara Appa) und Lunu Miris, einem scharfen Zwiebel-Chili-Sambol.",
+  "urrezept": "Reismehl wird mit Kokosmilch, etwas Zucker und Hefe oder Palmwein zu einem dünnen Teig verrührt und gegoren. Eine Kelle Teig kommt in die heiße, gefettete Pfanne, die geschwenkt wird, bis ein Schälchen entsteht; zugedeckt gart es kurz, auf Wunsch mit einem aufgeschlagenen Ei in der Mitte.",
+  "heute": "Es gibt Fertigmischungen und süße Varianten mit Palmzucker (Pani Appa); in Colombo sind Hoppers ein beliebtes Abendessen von Straßenständen.",
+  "echt_tipps": ["Eine kleine, tiefe Wok-Pfanne mit Deckel verwenden", "Den Teig dünnflüssig halten und die Pfanne sofort im Kreis schwenken", "Den Rand nicht wenden – er soll knusprig werden, die Mitte bleibt weich", "Mit Lunu Miris aus roter Zwiebel, Chili, Salz und Limette servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["250|g|Reismehl", "1|TL|Trockenhefe", "1|EL|Zucker", "150|ml|lauwarmes Wasser", "400|ml|Kokosmilch", "0.5|TL|Salz", "1|EL|Öl zum Einfetten", "6|Stück|Eier", "1|Stück|rote Zwiebel, fein gehackt (Sambol)", "2|TL|Chiliflocken (Sambol)", "1|Stück|Limette (Sambol)", "0.5|TL|Salz (Sambol)"],
+  "portionen": 4,
+  "schritte": [
+   "Hefe und Zucker im lauwarmen Wasser auflösen, mit dem Reismehl verrühren und abgedeckt 3–4 Stunden an einem warmen Ort gären lassen.",
+   "Kokosmilch und Salz einrühren, bis ein dünnflüssiger Teig entsteht; 30 Minuten ruhen lassen.",
+   "Für das Sambol Zwiebel, Chiliflocken, Salz und Limettensaft im Mörser oder mit den Fingern kräftig vermengen.",
+   "Eine kleine tiefe Pfanne erhitzen und dünn einfetten. Eine kleine Kelle Teig hineingeben und die Pfanne sofort schwenken, sodass der Teig die Wände dünn bedeckt.",
+   "Für Ei-Hoppers ein Ei in die Mitte schlagen. Zudecken und bei mittlerer Hitze 3–4 Minuten garen, bis der Rand goldbraun und knusprig ist.",
+   "Mit einem Spatel herauslösen und sofort mit Sambol servieren."
+  ],
+  "zeit_min": 300, "schwierigkeit": "mittel",
+  "quellen": ["Appam – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Appam", "Sri Lankan cuisine – Wikipedia (englisch), Abschnitt Hoppers|https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Sri Lanka, Südindien und bei Kennern bekannt, sonst kaum."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
