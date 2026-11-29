@@ -12,3 +12,4 @@
 - Nächster Schritt: Commons-Bilder kurz prüfen, dann teilA_1.json (notfall+eingesperrt), teilA_2.json (mangelkueche), teilA_3.json (frugal), teilB.json (vorbilder)
 - ERLEDIGT teilA_1.json (ne01-ne05: Apollo13, Apollo17, MacGyver, Colditz, Alcatraz). Commons gesperrt -> bild:null. Nächster: teilA_2.json (mangelkueche)
 - ERLEDIGT teilA_2.json (ne06-ne12: Muckefuck, Rübenzucker, Margarine, Steckrübenwinter, Adenauer-Sojawurst, Kochkiste, DDR-Kaffee-Mix). Nächster: teilA_3.json (frugal ne13-ne19: Jugaad, Tonkühlschrank[aus_wissen], Pot-in-pot, Lichtflasche, Papiermikroskop, Kuba-Autos, Kuba-Gärten/Räder)
+- ERLEDIGT teilA_3.json (ne13-ne19 frugal). Teil A = 19 Kniffe. Nächster: teilB_vorbilder.json aus daten/vorbild-buecher.json + buecher-*.json zusammenstellen

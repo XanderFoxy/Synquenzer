@@ -1,0 +1,119 @@
+{
+ "land": "Malta",
+ "iso2": "MT",
+ "referenz": {
+  "name_des_gerichts": "Maltesischer Kanincheneintopf (Stuffat tal-Fenek)",
+  "schon_vorhanden": true,
+  "warum": "Gilt allgemein als Nationalgericht Maltas; Kaninchen ist das beliebteste Fleisch der Inseln, und das gesellige Kaninchenessen „Fenkata“ ist eine feste Tradition. Daneben ist die Ftira (seit 2020 UNESCO-Kulturerbe) das stärkste Symbol der maltesischen Esskultur.",
+  "quelle": "https://en.wikipedia.org/wiki/Stuffat_tal-Fenek ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Gefülltes maltesisches Sauerteig-Fladenbrot",
+   "original": "Ftira (Mehrzahl: ftajjar)",
+   "kurz": "Ein flaches, ringförmiges Sauerteigbrot mit knuspriger Kruste, aufgeschnitten und gefüllt mit Tomate, Thunfisch, Kapern, Oliven, Zwiebel und Olivenöl – Maltas Mittagessen zum Mitnehmen.",
+   "herkunft": "Die Ftira ist ein flaches, gesäuertes Brot, das auf Malta nach Angaben einheimischer Fachleute seit dem 16. Jahrhundert gebacken wird. 2020 nahm die UNESCO „Il-Ftira, die Kochkunst und Kultur des flachen Sauerteigbrots in Malta“ als erstes maltesisches Element in die Liste des immateriellen Kulturerbes auf. Gegessen wird sie meist aufgeschnitten und gefüllt; auf Gozo gibt es die Ftira Għawdxija, die eher wie eine Pizza mit dünnen Kartoffelscheiben belegt oder wie eine Calzone zusammengeklappt wird.",
+   "urrezept": "Ein weicher Sauerteig aus Mehl, Wasser, Salz und Sauerteigansatz wird zu flachen Ringen geformt und im heißen Ofen gebacken. Das Brot wird halbiert, mit Olivenöl und Tomate eingerieben und mit Thunfisch, Kapern, Oliven, Zwiebel, Minze oder Basilikum gefüllt.",
+   "heute": "In Bäckereien und Snackbars überall auf Malta; die Füllung erinnert an Ħobż biż-żejt, das maltesische Brot mit Öl und Tomate. Wer keine maltesische Ftira bekommt, nimmt ein flaches, knuspriges Sauerteigbrot.",
+   "echt_tipps": [
+    "Ein knuspriges Sauerteigbrot mit weicher Krume",
+    "Brotinneres großzügig mit Olivenöl und reifer Tomate (oder Tomatenpaste, kunserva) einreiben",
+    "Kapern, Oliven und Thunfisch in Öl gehören dazu",
+    "Frische Minze oder Basilikum zum Schluss"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Gozo",
+     "was": "Ftira Għawdxija – offen gebacken mit dünnen Kartoffelscheiben, Zwiebeln, Sardellen oder Käse."
+    }
+   ],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "Weizenmehl Type 550"},
+    {"menge": 150, "einheit": "g", "zutat": "aktiver Weizensauerteig (oder 7 g Trockenhefe als Ersatz)"},
+    {"menge": 330, "einheit": "ml", "zutat": "lauwarmes Wasser"},
+    {"menge": 10, "einheit": "g", "zutat": "Salz"},
+    {"menge": 6, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 3, "einheit": "Stk", "zutat": "reife Tomaten"},
+    {"menge": 2, "einheit": "EL", "zutat": "Tomatenmark (nach Wunsch)"},
+    {"menge": 300, "einheit": "g", "zutat": "Thunfisch in Öl, abgetropft"},
+    {"menge": 2, "einheit": "EL", "zutat": "Kapern"},
+    {"menge": 16, "einheit": "Stk", "zutat": "schwarze Oliven, entsteint"},
+    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, in dünnen Ringen"},
+    {"menge": 1, "einheit": "Bund", "zutat": "Minze oder Basilikum"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Sauerteig, Wasser und Salz zu einem weichen Teig verkneten (10 Minuten), abgedeckt 4–5 Stunden gehen lassen, bis er sich deutlich vergrößert hat (mit Hefe etwa 1½ Stunden).",
+    "Teig in 4 Stücke teilen, rund formen und 30 Minuten entspannen lassen.",
+    "Jedes Stück zu einem flachen Fladen von 18–20 cm drücken und in der Mitte ein Loch von etwa 4 cm formen, sodass ein Ring entsteht. Auf bemehltem Backpapier nochmals 45 Minuten gehen lassen.",
+    "Backofen mit Blech oder Backstein auf 250 °C vorheizen. Die Ringe 15–18 Minuten backen, bis sie goldbraun sind und hohl klingen. Abkühlen lassen.",
+    "Jede Ftira waagerecht aufschneiden. Die Schnittflächen mit Olivenöl beträufeln, mit halbierten Tomaten kräftig einreiben (oder dünn mit Tomatenmark bestreichen) und leicht salzen.",
+    "Mit Thunfisch, Kapern, Oliven, Zwiebelringen und Minze oder Basilikum belegen, zuklappen und leicht andrücken. Sofort essen oder in Papier eingewickelt mitnehmen."
+   ],
+   "zeit_min": 420,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Il-Ftira, culinary art and culture of flattened sourdough bread in Malta – UNESCO", "url": "https://ich.unesco.org/en/RL/il-ftira-culinary-art-and-culture-flattened-sourdough-bread-in-malta-01580"},
+    {"titel": "Ftira – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Ftira"},
+    {"titel": "UNESCO-Anerkennung der Ftira – Pressemitteilung der Regierung Maltas (17.12.2020)", "url": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2020/December/17/pr202621en.aspx"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "UNESCO-Kulturerbe, aber außerhalb Maltas kaum verbreitet."
+  },
+  {
+   "name": "Maltesischer Makkaroni-Auflauf im Teigmantel",
+   "original": "Timpana",
+   "kurz": "Makkaroni in Tomaten-Hackfleisch-Soße, mit Ei und Käse gebunden und in einem knusprigen Teigmantel gebacken – Nudelauflauf und Pastete in einem.",
+   "herkunft": "Der Name kommt vermutlich vom italienischen „timballo“, einer in Teig gebackenen Nudelspeise – ein Zeichen der engen Verbindung Maltas zu Sizilien und Süditalien. Typisch maltesisch ist, dass vorgekochte Makkaroni mit einer Tomatensoße mit etwas Rinderhack (früher oft Corned Beef) und einer Mischung aus rohem Ei und geriebenem Käse gebunden und dann ganz in Mürbe- oder Blätterteig eingeschlagen gebacken werden. Ohne Teighülle heißt das Gericht Imqarrun il-forn.",
+   "urrezept": "Vorgegarte Makkaroni werden mit einer Tomatensoße mit wenig Hackfleisch, mit Eiern und geriebenem Käse vermischt, in eine mit Teig ausgelegte Form gefüllt, mit einem Teigdeckel verschlossen und gebacken; manchmal kommen hart gekochte Eier hinein.",
+   "heute": "Ein Familien- und Festtagsessen, besonders sonntags; in Bäckereien auch in Stücken zu kaufen.",
+   "echt_tipps": [
+    "Makkaroni nur halb gar kochen – sie garen im Ofen weiter",
+    "Ei-Käse-Mischung erst unter die etwas abgekühlte Soße rühren",
+    "Teigdeckel mit Ei bestreichen und einstechen",
+    "Vor dem Anschneiden 15 Minuten ruhen lassen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Imqarrun il-forn",
+     "was": "Die gleiche Füllung ohne Teighülle, als Auflauf überbacken."
+    }
+   ],
+   "zutaten": [
+    {"menge": 400, "einheit": "g", "zutat": "Makkaroni oder Penne"},
+    {"menge": 300, "einheit": "g", "zutat": "Rinderhack"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, fein gehackt"},
+    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch, gehackt"},
+    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 400, "einheit": "g", "zutat": "Tomatenpassata"},
+    {"menge": 2, "einheit": "EL", "zutat": "Tomatenmark"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Pfeffer"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Eier (2 für die Füllung, 1 zum Bestreichen)"},
+    {"menge": 80, "einheit": "g", "zutat": "Parmesan oder Pecorino, gerieben"},
+    {"menge": 500, "einheit": "g", "zutat": "Mürbeteig oder Blätterteig (fertig)"},
+    {"menge": 10, "einheit": "g", "zutat": "Butter für die Form"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Zwiebel und Knoblauch im Olivenöl weich dünsten, Hack zugeben und krümelig braten.",
+    "Passata, Tomatenmark, Salz und Pfeffer zugeben und 25 Minuten dick einkochen. Etwas abkühlen lassen.",
+    "Nudeln in Salzwasser nur halb gar kochen (etwa die Hälfte der Packungszeit) und abgießen.",
+    "2 Eier mit dem Käse verquirlen. Nudeln, Soße und Ei-Käse-Mischung gründlich vermengen.",
+    "Backofen auf 190 °C vorheizen. Eine gebutterte runde oder eckige Form (ca. 24 cm) mit zwei Dritteln des Teigs auslegen, sodass der Rand bedeckt ist.",
+    "Die Nudelmasse einfüllen und glatt streichen. Mit dem restlichen Teig abdecken, die Ränder fest zusammendrücken, mit verquirltem Ei bestreichen und mehrmals einstechen.",
+    "45–50 Minuten backen, bis der Teig tief goldbraun ist. 15 Minuten ruhen lassen und in Stücke schneiden."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Pastitsio – Abschnitt Malta (Timpana) – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Timpana"},
+    {"titel": "Maltese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Maltese_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein maltesisches Familiengericht, im Ausland kaum bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}
