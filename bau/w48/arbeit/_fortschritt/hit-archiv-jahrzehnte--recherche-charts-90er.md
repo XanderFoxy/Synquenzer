@@ -28,3 +28,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - resolve.py -> roh.json (215 Lieder inkl. 14 Ergänzungen 202-215 aus ergaenzungen.json); Alben-Liste alben_en.txt -> alben_en.json (holen)
 - alben_en.json: 156 en-Albumartikel geholt. Nächster Schritt: resolve.py Jahr-bewusste Infobox-Wahl, dann baue_json.py (Endformat) + manuell.json (Cover/Sonderfälle)
 - baue_json.py -> stufe1.json (215, Rohfassung). notizen_erg.json für 202-215. Nächster Schritt: Durchsicht + manuell.json
+- review.txt = Übersichtstabelle stufe1. Gefundene Baustellen: Label-Parsing ('|'), Platz>20 verwerfen + en {{single chart|Germany}} als Ersatz, Overrides für 5,65,73,125,140,121,191,201,78 + Cover 22,33,40,82,92,148,161,183 + aus_wissen-Fälle

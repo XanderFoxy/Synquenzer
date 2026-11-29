@@ -23,3 +23,12 @@ Notizen Runde 2 (Websuche):
 - Wikipedia Sex doll: Silikon/TPE ~ halbes Menschengewicht; Abyss seit 2009 Platin-Silikon; RealDoll PVC-Skelett mit Stahlgelenken
 - Zoll: Verbraucherzentrale – Drittland: EUSt 19 %, seit 1.7.2021 keine Freigrenze; über 150 € auch Zoll; Servicepauschale Post 6 €
 - Fake-Shops: malwaretips (de-mrlsexdoll.com, sale-doll.com), Trend Micro (rsgdolls.com)
+Notizen Runde 3:
+- Verbraucherzentrale NRW "Sex-Puppe stinkt": Weichmacher eher PVC als TPE, Geruch kein sicheres Schadstoffzeichen, REACH-Anfrage (45 Tage, SVHC >0,1 %), Lebensmittelüberwachung
+- Starpery "AI Doll" = 5 Berührungssensoren + Lautsprecher, keine echte KI (macmyths); Preis 1500 USD von 2024 nicht aktuell
+- RealDoll X/Harmony: Kopf früher ca. 7350–10000 USD + Körper, App-Abo; 2026 kein Preis auf Seite; RealDoll Logan (männlich) 16.11.2026
+- Pflege: Maisstärke/Renewal-Puder statt Talkum; dunkle Kleidung färbt ab (waschen bis klar, 24-h-Test); weißes Baumwolltuch; keine Plastiktüten; Fleckentferner-Creme; Tantaly-Reparaturset (Heizeisen, TPE-Kleber, Bleichcreme)
+- Fälschungen: VSDolls angeblich WM-Fotos mit entfernten Logos (ratingfacts); WM Anti-Fake-Code laut SexDollCenter (unbestätigt); Likeness-Fall Yael Cohen Aris (Irontech-Vorwurf 2021)
+- Nicht verifiziert: Sino-doll, Game Lady -> nicht aufnehmen
+Kategorien-Plan (8): recht-grenze(pflicht), material-tpe-silikon, ganzkoerper-silikon, ganzkoerper-tpe, torso-leicht, ausstattung, pflege-lagerung, sicher-kaufen
+Nächster Schritt: Generator-Skript bau/puppen_json.py schreiben -> JSON
