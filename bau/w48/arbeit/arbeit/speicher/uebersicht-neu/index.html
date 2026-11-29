@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#13111c" media="(prefers-color-scheme: dark)">
+<title>Alle Apps</title>
+<meta name="description" content="Alle Apps an einem Ort – antippen und los, mehr hinter dem i.">
+<meta name="apple-mobile-web-app-title" content="Alle Apps">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='13' height='13' rx='3' fill='%238b5cf6'/%3E%3Crect x='17' y='2' width='13' height='13' rx='3' fill='%2306b6d4'/%3E%3Crect x='2' y='17' width='13' height='13' rx='3' fill='%23f97316'/%3E%3Crect x='17' y='17' width='13' height='13' rx='3' fill='%2322c55e'/%3E%3C/svg%3E">
+<script>/* Thema vor dem ersten Bild setzen – kein Aufblitzen */ try { const t = localStorage.getItem('uebersicht.thema'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+<style>
+/* Übersicht – eine Datei, kein Framework. Farben als Tokens; dunkel über prefers-color-scheme oder den Knopf oben (data-theme). */
+:root {
+  --bg: #f6f4fb; --fl: #ffffff; --tx: #1d1a29; --tx2: #57526b; --rand: #e2ddef; --akz: #6a45dc; --akz-tx: #ffffff;
+  --neu: #0f7a43; --neu-bg: #dcf5e6; --alt-bg: #ecebf2; --schatten: 0 1px 2px rgb(30 20 60 / 8%), 0 6px 16px rgb(30 20 60 / 9%);
+  --bra-bg: #fff3d1; --bra-rand: #e9b942; --bra-tx: #4f3500; --bra-akz: #b77900;
+  --blatt: #ffffff; --kd: 0%;
+  /* helle Flächen je App: Farbton kommt aus --h */
+  --kbS: 90%; --kbL: 97%; --krS: 60%; --krL: 87%; --kiS: 68%; --kiL: 47%; --kvS: 75%; --kvL: 90%; --kvtS: 55%; --kvtL: 27%;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #13111c; --fl: #1d1a29; --tx: #f1eff8; --tx2: #b1abc6; --rand: #322c47; --akz: #a78bfa; --akz-tx: #160f2a;
+    --neu: #7ee2a8; --neu-bg: #173826; --alt-bg: #2a263a; --schatten: none;
+    --bra-bg: #30250c; --bra-rand: #75581a; --bra-tx: #ffdf9a; --bra-akz: #f5b83d;
+    --blatt: #1d1a29; --kd: 5%;
+    --kbS: 26%; --kbL: 14%; --krS: 32%; --krL: 27%; --kiS: 58%; --kiL: 52%; --kvS: 38%; --kvL: 25%; --kvtS: 85%; --kvtL: 86%;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #13111c; --fl: #1d1a29; --tx: #f1eff8; --tx2: #b1abc6; --rand: #322c47; --akz: #a78bfa; --akz-tx: #160f2a;
+  --neu: #7ee2a8; --neu-bg: #173826; --alt-bg: #2a263a; --schatten: none;
+  --bra-bg: #30250c; --bra-rand: #75581a; --bra-tx: #ffdf9a; --bra-akz: #f5b83d;
+  --blatt: #1d1a29; --kd: 5%;
+  --kbS: 26%; --kbL: 14%; --krS: 32%; --krL: 27%; --kiS: 58%; --kiL: 52%; --kvS: 38%; --kvL: 25%; --kvtS: 85%; --kvtL: 86%;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html:has(dialog[open]) { overflow: hidden; }
+body {
+  margin: 0; background: var(--bg); color: var(--tx);
+  font: 17px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  padding: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+.seite { max-width: 1120px; margin: 0 auto; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; touch-action: manipulation; }
+svg { flex: none; }
+.sym { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sym .voll { fill: currentColor; stroke: none; }
+
+/* Kopf: Titel, „Was ist neu“, Hell/Dunkel */
+.kopf { display: flex; align-items: center; gap: 8px; }
+h1 { flex: 1; min-width: 0; margin: 0; font-size: 30px; line-height: 1.1; letter-spacing: -.02em; font-weight: 800; }
+.pille { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px 0 10px; border-radius: 22px;
+  border: 1px solid var(--rand); background: var(--fl); font-size: 15px; font-weight: 700; white-space: nowrap; }
+.pille svg { width: 20px; height: 20px; color: var(--neu); }
+.pille b { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; display: inline-grid; place-items: center;
+  font-size: 13px; background: var(--neu-bg); color: var(--neu); font-variant-numeric: tabular-nums; }
+.rund { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--rand); background: var(--fl); }
+.rund svg { width: 22px; height: 22px; }
+.tipp { margin: 6px 2px 12px; font-size: 14px; line-height: 22px; color: var(--tx2); }
+.tipp .i-mini { display: inline-grid; place-items: center; width: 20px; height: 20px; margin: 0 1px; border-radius: 50%; background: var(--alt-bg); vertical-align: -5px; }
+.tipp .i-mini svg { width: 14px; height: 14px; stroke-width: 2.6; }
+
+/* Suche */
+.suche { position: relative; margin-bottom: 12px; }
+.suche input { width: 100%; min-height: 48px; padding: 0 16px 0 44px; border-radius: 14px; border: 1px solid var(--rand);
+  background: var(--fl); font-size: 17px; outline: none; -webkit-appearance: none; appearance: none; }
+.suche input:focus { border-color: var(--akz); box-shadow: 0 0 0 3px color-mix(in srgb, var(--akz) 25%, transparent); }
+.suche > svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: var(--tx2); pointer-events: none; }
+
+/* „Brauche ich von dir“ – eine gelbe Zeile, nur wenn etwas aussteht */
+.brauche { display: flex; align-items: center; gap: 10px; min-height: 52px; margin-bottom: 12px; padding: 6px 12px; border-radius: 16px;
+  background: var(--bra-bg); border: 1px solid var(--bra-rand); color: var(--bra-tx); text-decoration: none; transition: transform .12s ease; }
+.brauche:active { transform: scale(.98); }
+.brauche > svg { width: 24px; height: 24px; color: var(--bra-akz); }
+.brauche .b-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.brauche strong { font-size: 16px; line-height: 1.25; }
+.brauche small { font-size: 13px; line-height: 1.3; opacity: .85; }
+.brauche .zahl { flex: none; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 13px; display: grid; place-items: center;
+  font-size: 14px; font-weight: 800; background: var(--bra-akz); color: #fff; }
+:root[data-theme="dark"] .brauche .zahl { color: #241900; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brauche .zahl { color: #241900; } }
+.pf { flex: none; width: 18px; height: 18px; opacity: .6; }
+
+/* Gruppen-Chips: antippen filtert, nochmal antippen zeigt wieder alle */
+.gruppen { display: flex; gap: 8px; margin-bottom: 4px; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
+.gruppen::-webkit-scrollbar { display: none; }
+.chip { flex: 1 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 44px; padding: 0 12px; border-radius: 22px;
+  border: 1px solid var(--rand); background: var(--fl); font-size: 15px; font-weight: 700; transition: transform .12s ease; }
+.chip:active { transform: scale(.96); }
+.chip svg { display: none; width: 16px; height: 16px; stroke-width: 2.6; }
+.chip[aria-pressed="true"] { background: var(--tx); border-color: var(--tx); color: var(--bg); }
+.chip[aria-pressed="true"] svg { display: block; }
+
+/* Quer gehalten (wenig Höhe): Titel und Suche in einer Zeile, gelbe Zeile und Chips nebeneinander – mehr Platz für Kacheln */
+@media (max-height: 520px) and (min-width: 600px) {
+  header { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; align-items: center; margin-bottom: 10px; }
+  .kopf { grid-column: 1; grid-row: 1; }
+  .kopf h1 { font-size: 26px; margin-right: 6px; }
+  .tipp { display: none; }
+  .suche { grid-column: 2; grid-row: 1; margin: 0; }
+  .leiste { display: flex; align-items: center; gap: 10px; }
+  .leiste .brauche { flex: 1 1 260px; min-width: 0; margin: 0; }
+  .leiste .gruppen { flex: 0 1 auto; margin: 0; }
+  .leiste .chip { flex: 0 0 auto; }
+  .g-titel { margin-top: 10px; }
+}
+
+/* Kacheln wie auf dem Home-Bildschirm: die ganze Kachel öffnet die App, das i rechts oben zeigt mehr */
+.gruppe + .gruppe { margin-top: 6px; }
+.g-titel { margin: 14px 4px 8px; font-size: 13px; line-height: 1.2; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--tx2); }
+.gitter { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+@media (min-width: 700px) { .gitter { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 12px; } }
+.kachel { position: relative; aspect-ratio: 1; min-width: 0; border-radius: 22px; color: #fff; box-shadow: var(--schatten);
+  background: linear-gradient(165deg, hsl(var(--h) 86% calc(var(--l) + 9% - var(--kd))), hsl(calc(var(--h) - 8) 84% calc(var(--l) - var(--kd))) 70%);
+  transition: transform .12s ease; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.kachel:active { transform: scale(.95); }
+.k-link { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 12px 11px 11px 12px;
+  border-radius: inherit; color: inherit; text-decoration: none; -webkit-touch-callout: none; }
+.k-link:focus-visible { outline: 3px solid var(--akz); outline-offset: 3px; }
+.k-sym > svg { width: 34px; height: 34px; stroke: #fff; stroke-width: 2; }
+.k-sym > svg .voll { fill: #fff; }
+.k-fuss { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.k-name { font-size: 15px; line-height: 1.18; font-weight: 750; letter-spacing: -.005em; text-shadow: 0 1px 2px rgb(0 0 0 / 22%);
+  hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+/* eigene Seite: kleiner Pfeil an der Ecke des Symbols */
+.k-sym { position: relative; align-self: flex-start; width: 34px; height: 34px; }
+.k-ext { position: absolute; right: -9px; bottom: -5px; width: 19px; height: 19px; border-radius: 50%; display: grid; place-items: center;
+  background: #fff; color: hsl(var(--h) 75% 30%); box-shadow: 0 1px 3px rgb(0 0 0 / 25%); }
+.k-ext svg { width: 11px; height: 11px; stroke: currentColor; stroke-width: 3; }
+.k-plak { display: flex; gap: 3px; min-width: 0; height: 19px; }
+.plak { min-width: 0; padding: 0 6px; border-radius: 10px; font-size: 11.5px; line-height: 19px; font-weight: 750; font-variant-numeric: tabular-nums;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: rgb(0 0 0 / 20%); } /* dunkle Pille: weiße Schrift Kontrast ≥ 6 */
+.plak.neu { flex: none; background: #fff; color: hsl(var(--h) 75% 28%); }
+.k-plak:has(.neu) .plak[data-ver] { padding: 0 4px; font-size: 10.5px; letter-spacing: -0.15px; } /* Fassung + Neu passen nebeneinander */
+.k-plak:has(.neu) .plak.neu { padding: 0 5px; }
+.k-info { position: absolute; top: 0; right: 0; z-index: 1; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0 22px 0 18px;
+  background: transparent; display: grid; place-items: center; color: #fff; }
+.k-info span { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / 22%);
+  transition: transform .12s ease; }
+.k-info:active span { transform: scale(.88); }
+.k-info svg { width: 16px; height: 16px; stroke-width: 2.8; }
+.k-info:focus-visible { outline: none; }
+.k-info:focus-visible span { outline: 3px solid #fff; outline-offset: 1px; }
+
+/* Suche: Treffer in den Texten */
+.treffer { margin-top: 18px; }
+.treffer ul { list-style: none; margin: 0; padding: 0; border-radius: 16px; background: var(--fl); border: 1px solid var(--rand); overflow: hidden; }
+.treffer li + li { border-top: 1px solid var(--rand); }
+.treffer a { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 12px; text-decoration: none; }
+.treffer .t-tx { flex: 1; min-width: 0; font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
+.treffer .t-tx b { display: block; font-size: 13px; color: var(--tx2); }
+.leer { margin: 24px 4px; color: var(--tx2); }
+footer { margin-top: 28px; color: var(--tx2); font-size: 13px; text-align: center; }
+[hidden] { display: none !important; }
+
+/* Kleines Farbsymbol (Blatt, Listen) */
+.mini { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: #fff;
+  background: linear-gradient(165deg, hsl(var(--h) 86% calc(var(--l) + 9% - var(--kd))), hsl(calc(var(--h) - 8) 84% calc(var(--l) - var(--kd))) 70%); }
+.mini svg { width: 20px; height: 20px; stroke: #fff; }
+
+/* Blatt: von unten auf dem Handy, mittig auf breiten Bildschirmen */
+dialog.blatt { position: fixed; inset: 0; margin: auto 0 0; width: 100%; max-width: 100%; max-height: min(88dvh, calc(100dvh - 40px)); height: -webkit-fit-content; height: fit-content;
+  padding: 0; border: 0; border-radius: 24px 24px 0 0; background: var(--blatt); color: var(--tx); overflow: auto; overscroll-behavior: contain;
+  box-shadow: 0 -8px 40px rgb(0 0 0 / 22%); outline: none; }
+dialog.blatt::backdrop { background: rgb(12 8 28 / 46%); }
+dialog.blatt[open] { animation: blatt-rein .26s cubic-bezier(.2, .85, .25, 1); }
+dialog.blatt[open]::backdrop { animation: decke-rein .26s ease; }
+dialog.blatt.geht { animation: blatt-raus .17s ease-in forwards; }
+dialog.blatt.geht::backdrop { animation: decke-raus .17s ease-in forwards; }
+@keyframes blatt-rein { from { transform: translateY(48px); opacity: 0; } }
+@keyframes blatt-raus { to { transform: translateY(48px); opacity: 0; } }
+@keyframes decke-rein { from { opacity: 0; } }
+@keyframes decke-raus { to { opacity: 0; } }
+@media (min-width: 700px) {
+  dialog.blatt { margin: auto; width: min(620px, calc(100% - 48px)); max-height: calc(100dvh - 32px); border-radius: 24px; }
+  @keyframes blatt-rein { from { transform: translateY(18px) scale(.98); opacity: 0; } }
+  @keyframes blatt-raus { to { transform: translateY(18px) scale(.98); opacity: 0; } }
+}
+.b-kopf { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 12px; padding: 14px 10px 10px 18px;
+  background: var(--blatt); border-bottom: 1px solid transparent; }
+.b-kopf.schatten { border-bottom-color: var(--rand); }
+.b-kopf::before { content: ""; position: absolute; left: 50%; top: 6px; width: 38px; height: 5px; margin-left: -19px; border-radius: 3px; background: var(--rand); }
+@media (min-width: 700px) { .b-kopf::before { display: none; } }
+.b-kopf .mini { width: 48px; height: 48px; border-radius: 14px; }
+.b-kopf .mini svg { width: 28px; height: 28px; }
+.b-titel { flex: 1; min-width: 0; }
+.b-titel h2 { margin: 0; font-size: 21px; line-height: 1.2; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.b-plak { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 4px; }
+.zu { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--alt-bg); display: grid; place-items: center; }
+.zu svg { width: 20px; height: 20px; stroke-width: 2.4; }
+.b-inhalt { padding: 4px 18px max(22px, env(safe-area-inset-bottom)); }
+.ver { display: inline-block; padding: 1px 9px; border-radius: 10px; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums;
+  background: hsl(var(--h) var(--kvS) var(--kvL)); color: hsl(var(--h) var(--kvtS) var(--kvtL)); white-space: nowrap; }
+.ver.neu { background: var(--neu-bg); color: var(--neu); }
+.ver.alt { background: var(--alt-bg); color: var(--tx2); }
+.oeffnen { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; margin: 8px 0 0; padding: 0 18px; border-radius: 16px;
+  color: #fff; font-size: 17px; font-weight: 750; text-decoration: none; text-shadow: 0 1px 2px rgb(0 0 0 / 18%);
+  background: linear-gradient(165deg, hsl(var(--h) 86% calc(var(--l) + 6% - var(--kd))), hsl(calc(var(--h) - 8) 84% calc(var(--l) - var(--kd)))); transition: transform .12s ease; }
+.oeffnen:active { transform: scale(.98); }
+.oeffnen svg { width: 20px; height: 20px; stroke-width: 2.4; }
+.adr-zeile { display: flex; align-items: center; gap: 8px; margin-top: 8px; padding: 4px 4px 4px 14px; border-radius: 14px; background: var(--alt-bg); }
+.adr { flex: 1; min-width: 0; font-size: 15px; color: var(--tx2); overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+.kopie { flex: none; min-width: 104px; min-height: 44px; padding: 0 12px; border-radius: 11px; border: 1px solid var(--rand); background: var(--fl);
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-size: 15px; font-weight: 700; }
+.kopie svg { width: 17px; height: 17px; }
+.b-kurz { margin: 14px 0 0; font-size: 16px; color: var(--tx2); }
+.etikett { display: block; margin: 18px 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--tx2); }
+.punkte { margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.4; }
+.punkte li { margin: 4px 0; overflow-wrap: anywhere; }
+.punkte li::marker { color: hsl(var(--h) var(--kiS) var(--kiL)); }
+.punkte.leise { color: var(--tx2); font-size: 15px; }
+.bra { margin-top: 16px; padding: 4px 14px 10px; border-radius: 14px; background: var(--bra-bg); border: 1px solid var(--bra-rand); color: var(--bra-tx); scroll-margin: 90px 0 16px; }
+.bra .etikett { margin-top: 8px; color: inherit; }
+.bra .punkte li::marker { color: var(--bra-akz); }
+.wz-notiz { margin: 14px 0 0; padding: 10px 14px; border-radius: 14px; background: var(--alt-bg); font-size: 15px; }
+.wz-notiz b { display: block; }
+
+/* Strang Woche für Woche */
+.strang { list-style: none; margin: 8px 0 0; padding: 0; }
+.strang > li { position: relative; padding: 0 0 14px 24px; }
+.strang > li::before { content: ""; position: absolute; left: 6px; top: 10px; bottom: -4px; width: 2px; background: var(--rand); }
+.strang > li:last-child { padding-bottom: 0; }
+.strang > li:last-child::before { display: none; }
+.strang > li::after { content: ""; position: absolute; left: 1px; top: 5px; width: 12px; height: 12px; border-radius: 50%;
+  background: hsl(var(--h) var(--kiS) var(--kiL)); box-shadow: 0 0 0 3px var(--blatt); }
+.s-kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin-bottom: 2px; }
+.s-kopf b { font-size: 16px; }
+.s-kopf .datum { font-size: 14px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+.leer-text { margin: 8px 0 0; color: var(--tx2); font-size: 15px; }
+.blaettern { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 22px; }
+.blaettern button { min-height: 48px; padding: 0 10px; border-radius: 14px; border: 1px solid var(--rand); background: var(--fl); font-size: 15px; font-weight: 700;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.blaettern button:disabled { visibility: hidden; }
+.blaettern button:active, .wo:active { transform: scale(.97); }
+
+/* Blatt „Was ist neu“ */
+.wochen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 4px; }
+@media (min-width: 560px) { .wochen { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.wo { min-height: 56px; padding: 5px 4px; border-radius: 14px; border: 1px solid var(--rand); background: var(--fl);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; text-align: center; min-width: 0; transition: transform .12s ease; }
+.wo b { font-size: 14px; line-height: 1.2; font-weight: 750; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; }
+.wo small { font-size: 12.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+.wo[aria-pressed="true"] { background: var(--akz); border-color: var(--akz); color: var(--akz-tx); }
+.wo[aria-pressed="true"] small { color: inherit; opacity: .85; }
+.info { margin: 14px 2px 6px; font-size: 15px; color: var(--tx2); }
+.w-app { padding: 12px 0 10px; border-top: 1px solid var(--rand); }
+.w-app:first-of-type { border-top: 0; }
+.w-kopf { display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; }
+.w-kopf b { flex: 1; min-width: 0; font-size: 17px; overflow-wrap: anywhere; }
+.w-app .punkte { margin-top: 4px; }
+.w-app .etikett { margin-top: 10px; }
+.ohne { margin-top: 14px; }
+.ohne p { margin: 0 0 8px; font-size: 15px; color: var(--tx2); }
+.ohne div { display: flex; flex-wrap: wrap; gap: 8px; }
+.ohne a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 6px; border-radius: 22px; text-decoration: none;
+  font-size: 15px; font-weight: 650; background: var(--fl); border: 1px solid var(--rand); }
+.ohne .mini { width: 30px; height: 30px; border-radius: 50%; }
+.ohne .mini svg { width: 17px; height: 17px; }
+
+/* Blatt „Brauche ich von dir“ */
+.br-liste { list-style: none; margin: 0; padding: 0; }
+.br-liste li + li { border-top: 1px solid var(--rand); }
+.br-liste a { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 0; text-decoration: none; }
+.br-tx { flex: 1; min-width: 0; font-size: 16px; line-height: 1.35; overflow-wrap: anywhere; }
+.br-tx b { display: block; font-size: 13px; color: var(--tx2); }
+
+/* Wege im Synquenzer (im Blatt des Synquenzers, zugeklappt) */
+details.werk { margin-top: 18px; border-radius: 16px; border: 1px dashed var(--rand); padding: 0 14px; scroll-margin: 90px 0 16px; }
+details.werk > summary { list-style: none; cursor: pointer; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  font-size: 17px; font-weight: 750; }
+details.werk > summary::-webkit-details-marker { display: none; }
+details.werk > summary svg { width: 20px; height: 20px; color: var(--tx2); transition: transform .15s; }
+details.werk[open] > summary svg { transform: rotate(180deg); }
+details.werk .innen { padding-bottom: 14px; }
+.hinweis { margin: 0 0 10px; color: var(--tx2); font-size: 15px; }
+.wege { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.weg { padding: 14px; border-radius: 16px; background: var(--fl); border: 1px solid var(--rand); min-width: 0; }
+.weg h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.3; }
+.zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 8px; }
+.wann { flex: none; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: 8px;
+  background: var(--alt-bg); color: var(--tx2); }
+.wann.neu { background: var(--neu-bg); color: var(--neu); }
+.pfad { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; margin: 0; padding: 0; list-style: none; min-width: 0; }
+.pfad li { display: inline-flex; align-items: center; min-width: 0; }
+.pfad li + li::before { content: "›"; padding: 0 7px; color: var(--tx2); font-weight: 700; }
+.taste { display: inline-block; padding: 4px 10px; border-radius: 9px; font-size: 15px; font-weight: 650; line-height: 1.3;
+  background: var(--bg); border: 1px solid var(--rand); overflow-wrap: anywhere; }
+.zeile.neu .taste { border-color: color-mix(in srgb, var(--neu) 45%, var(--rand)); }
+.notiz { margin: 10px 0 0; font-size: 15px; color: var(--tx2); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, dialog.blatt[open], dialog.blatt[open]::backdrop { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+<div class="seite">
+<header>
+  <div class="kopf">
+    <h1>Alle Apps</h1>
+    <button id="neu-knopf" class="pille" type="button" aria-label="Was ist neu">
+      <svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path class="voll" d="M10 3.5l1.6 4.6 4.6 1.6-4.6 1.6L10 16l-1.6-4.7-4.6-1.6 4.6-1.6z"/><path class="voll" d="M18 13.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>
+      <span>Neu</span><b id="neu-zahl" hidden></b>
+    </button>
+    <button id="thema" class="rund" type="button" aria-label="Hell oder dunkel: Auto" title="Auto"></button>
+  </div>
+  <p class="tipp">Antippen öffnet · <span class="i-mini" aria-hidden="true"><svg class="sym" viewBox="0 0 24 24"><circle class="voll" cx="12" cy="6.5" r="1.7"/><path d="M12 11v7"/></svg></span> oder lange drücken zeigt mehr.</p>
+  <div class="suche">
+    <svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="suche" type="search" enterkeyhint="go" placeholder="App oder Thema suchen, z. B. Chor" aria-label="Apps und Neuigkeiten durchsuchen" autocomplete="off" spellcheck="false">
+  </div>
+</header>
+<div class="leiste">
+<a class="brauche" id="brauche" href="#brauche" hidden></a>
+<nav class="gruppen" id="gruppen" aria-label="Gruppen"></nav>
+</div>
+<main id="inhalt"></main>
+<p class="leer" id="leer" hidden>Nichts gefunden.</p>
+<footer id="fuss">Die Versionen liest die Seite beim Öffnen frisch aus den Apps.</footer>
+</div>
+<dialog class="blatt" id="blatt" aria-labelledby="blatt-titel" tabindex="-1">
+  <div class="b-kopf" id="blatt-kopf"></div>
+  <div class="b-inhalt" id="blatt-inhalt"></div>
+</dialog>
+<!-- Daten: Kopie von apps.json + verlauf.json. Nicht von Hand ändern – nach jeder Änderung an den beiden Dateien: python3 einbetten.py -->
+<script id="daten" type="application/json">{"apps":{"stand":"2026-11-29","haupt":[{"id":"synq","name":"Synquenzer","link":"https://synquenzer.pages.dev/","version":"4.98.0","kurz":"Die Musik-App: Clips, Szenen, Song, Gesang, Mischen und Video – bis 16 Spuren.","ausprobieren":["MS 2000: Reiter ORIGINAL – das Original-Bedienfeld als zusätzliche Ansicht.","Vocoder-Klänge ohne Mikrofon anspielen – sie klingen jetzt sofort.","Gesang-Clip mit Vorlauf-Fähnchen: oben ▶ – jede Runde beginnt beim Vorlauf.","MS 2000: Seite 05 Welle „Formant“ – auf der Anzeige hochziehen: a-e-i-o-u."],"in_arbeit":[],"brauche":["Fotos deiner Effekt-Listen in der DAW – damit ich die Synth-Klänge mit allen Effekten genau ausmessen kann.","Eine kleine DAW-Datei (.cbp) mit einer Automations-Kurve – damit ich Songs als DAW-Projekt speichern kann."]},{"id":"mischpult","name":"Mischpult","link":"https://mischpult.pages.dev/","version":"0.2","kurz":"Spuren mischen und mastern, fertige Datei auf Lautheit prüfen.","ausprobieren":["Messwerte an mich schicken – ohne Ton."],"in_arbeit":[],"brauche":[]},{"id":"wall","name":"The Wall – Ablage","link":"https://the-wall-song.pages.dev/","version":"v11","kurz":"Alles zum Song: Master, Projekte, Gesang, Noten, Video – mit der Gesang-Werkstatt.","ausprobieren":["Ganz oben: alle Fassungen v5 bis v11 nacheinander anhören.","Vergleich v10/v11 hören: offener, weniger Pumpen, Terzen nach Akkord.","Gesang-Werkstatt 2: Silben ziehen und hören, Änderungen senden."],"in_arbeit":["Master-Presets aus deinem Beispiel-Preset, sobald es da ist."],"brauche":["Ein Preset aus deinem Master-Effekt: Presets › Save › Share › an die Ton-Post."]},{"id":"songs","name":"Meine Songs","link":"https://claude.ai/artifact/SzZJqjqN6g6hRsbgGNLygn","version":"","kurz":"Alle Songs zum Mastern an einem Ort: was fertig ist, was noch fehlt, dein Lautheits-Ziel.","ausprobieren":["Song antippen: Stand je Schritt (Spuren, Gesang, Mix, Master, Streaming, Live).","„Brauche ich von dir“ oben zeigt, was du mir schicken sollst.","Neuen Song anlegen oder „Als Nächstes mastern“ antippen – ich lese das bei jeder Runde."],"in_arbeit":["The Wall v11 und der Instrumental-Master werden eingetragen, sobald sie fertig sind."],"brauche":["So schön ist die Weihnacht: Spuren trocken über die Ton-Post und die Cubasis-Datei (.cbp)."]},{"id":"mv","name":"Mein Vorteil","link":"https://mein-vorteil.pages.dev/","version":"Fassung 15","kurz":"Deals, Wochenangebote, Filme, Konzerte und Spartricks auf einer Seite – mit Push.","ausprobieren":["Produkte merken: deine Merkliste.","Angebote nach Tag sortiert.","Push genau am ersten Tag eines Angebots."],"in_arbeit":[],"brauche":[]},{"id":"atem","name":"Atem","link":"https://atem-app.pages.dev/","version":"0.2.4","kurz":"Ruhige Atemübungen und Meditationen mit Ansage – alles bleibt auf deinem Gerät.","ausprobieren":["Mehr › Klang & Vagus: Klang-Atem mit Kopfhörern starten.","Summ-Atmung: 3–4 Züge summen statt Luft anhalten – die App misst die Sekunden.","Übung unterbrechen: sie pausiert, „Weiter“ macht dort weiter."],"in_arbeit":[],"brauche":["Kurze Antwort: Soll das Einzählen 3-2-1 bleiben?"]},{"id":"foto","name":"Bildwerk","link":"https://bildwerk-app.pages.dev/","version":"0.9.1","kurz":"Fotos bearbeiten auf dem Gerät – auch mehrere auf einmal.","ausprobieren":["Foto öffnen und „Kunstwerk“ tippen – ein Tipp, nichts brennt aus.","Masken › Neue Maske › Himmel: nur den Himmel bearbeiten.","Schärfe auf einen Tipp, dann mit 1:1 prüfen."],"in_arbeit":[],"brauche":[]},{"id":"ticke","name":"Wie ich ticke","link":"https://wie-ich-ticke.pages.dev/","version":"0.3.0","kurz":"Dein Muster erkennen und in Verästelungen weiterlernen – ohne Bewertung, alles in der App.","ausprobieren":["Dein Muster als Baum – jeder Ast zum Lernen und Weiterspringen.","Antworten jederzeit ändern unter „Antworten ändern“."],"in_arbeit":[],"brauche":[]},{"id":"gesang","name":"Gesangstrainer","link":"https://gesangstrainer.pages.dev/","version":"0.2.1","kurz":"Deine Lieder sauber singen: Vokal-Übungen, Lernweg je Songteil, Warm-up und Stimmlage.","ausprobieren":["„Einsingen starten“: 7 Übungen mit Klick, Vorsingen und Prozent.","Übung kurz unterbrechen – sie geht an derselben Stelle weiter.","Lied üben › Refrain 1: deine eigene Stimme singt die Vokale vor."],"in_arbeit":[],"brauche":[]},{"id":"tiktok","name":"TikTok-Ideenbuch","link":"https://claude.ai/artifact/3NTW2KyXoKJxFLfRtNNmyN","version":"","kurz":"Unsinn-Fragen zum Vorlesen und alle Video-Ideen an einem Ort – eigene Seite.","ausprobieren":["Mischmaschine: neue Unsinn-Fragen mischen und groß zeigen.","Eigene Ideen speichern, Favoriten markieren, suchen."],"in_arbeit":["Neue Ideen aus dem Chat trage ich laufend ein."],"brauche":[]},{"id":"c2","name":"Feinschliff","link":"https://feinschliff-app.pages.dev/","version":"0.6.0","kurz":"Deutsch auf C2-Niveau in 10-Minuten-Runden: Hören, Lesen, Grammatik, Schreiben, Sprechen.","ausprobieren":["176 Übungen auf C1- und C2-Niveau.","Zwei neue Lesetexte.","Auswählen statt Eintippen."],"in_arbeit":["Die nächste Runde kommt, sobald neue Wünsche da sind."],"brauche":[]},{"id":"dmx","name":"Deutsch mit Xander","link":"https://deutsch-mit-xander.pages.dev/","version":"Fassung 888","kurz":"Deutsch lernen: Grammatik üben, Wörter lernen und Deutschland entdecken.","ausprobieren":["Übungen öffnen beim ersten Mal schneller."],"in_arbeit":[],"brauche":[]},{"id":"kb","name":"Kaninchenbau","link":"https://kaninchenbau.pages.dev/","version":"0.2.2","kurz":"Lernen, was dich interessiert – von Einsteiger bis Profi, mit echten Quellen.","ausprobieren":["Eine kurze Runde (5, 8 oder 12 Fragen) beantworten.","Falsch getippt? ↶ oder „Ändern“.","Prozent ansehen, dann „Defragmentieren“ in der Karte."],"in_arbeit":[],"brauche":[]},{"id":"scanner","name":"Klavier mit Noten-Scanner","link":"https://claude.ai/artifact/YMHsqGateP27i7bp55j29U","version":"","kurz":"Die Klavier-Lernhilfe mit eingebautem Scanner: Notenfoto → jede Zeile einzeln gelesen, Takte geprüft, unsichere markiert und korrigierbar.","ausprobieren":["„Noten aus Foto“ tippen, Notenblatt laden, „Noten erkennen“.","Markierte Takte antippen, Note ändern, „Stimmt so“, dann „Übernehmen“ und abspielen."],"in_arbeit":[],"brauche":[]},{"id":"erfinder","name":"Erfinder-Check","link":"https://erfinder-check.pages.dev/","version":"","kurz":"Wer war's wirklich? 139 Erfindungen: bekannt als – wirklich zuerst, mit Zeitleiste und Quellen.","ausprobieren":["„Glühbirne“ suchen und „Diskussions-Karte kopieren“ tippen.","Personen › „Vergessene Vorläufer“ ansehen."],"in_arbeit":[],"brauche":[]},{"id":"weltkueche","name":"Weltküche","link":"https://weltkueche.pages.dev/","version":"Fassung 5","kurz":"Von jedem Land das Nationalgericht: Herkunft, Ur-Rezept, heute – mit Portionsrechner und Kochmodus.","ausprobieren":["„Koshari“ suchen, Portionen mit + und − ändern, „Kochmodus starten“.","„Zufallsgericht“ tippen.","Oben „Unbedingt probieren“: Käsekuchen, Chili con Carne, Koshari."],"in_arbeit":[],"brauche":[]},{"id":"koran","name":"Koran im Faktencheck","link":"https://koran-faktencheck.pages.dev/","version":"1.4","kurz":"Der ganze Koran, alle 114 Suren: Arabisch, eigene deutsche Übersetzung, Einordnung zu jeder Stelle und 20 Themen kritisch geprüft.","ausprobieren":["Unter „Themen“ die vier neuen Dossiers öffnen – etwa „Was die Antike schon wusste“.","In der Suche „Göbekli Tepe“ oder „Gilgamesch“ eingeben: Treffer aus den Themen stehen oben.","Bedienung auf Arabisch umstellen und die Mushaf-Schrift einschalten.","„Netz“ an einem Vers: Chip antippen, hinspringen, mit „Zurück zu …“ heim."],"in_arbeit":[],"brauche":[]},{"id":"rom","name":"Rom","link":"https://rom-app.pages.dev/","version":"1","kurz":"Römische Geschichte spielerisch lernen und Rom entdecken: Zeitstrahl, Quiz, 67 Orte mit Karte, Spaziergänge, Geheimtipps.","ausprobieren":["Lernen › Zeitreise: Ereignisse in die richtige Reihenfolge ziehen.","Orte › Karte: Nadel antippen, dann „Ansehen“.","Erleben: Geheimtipps mit Warum."],"in_arbeit":[],"brauche":[]},{"id":"garfield","name":"Garfield – Fan-Lexikon","link":"https://garfield-lexikon.pages.dev/","version":"1.0","kurz":"Alles über den Kater: Entstehung, Macher, Figuren, Hefte in Deutschland, TV, Spiele, Easter Eggs und Sammeln.","ausprobieren":["Kachel antippen, zum Beispiel „Figuren“ oder „Kurioses“.","Suche oben: einen Vorschlag wie „Lasagne“ antippen.","Einträge merken und später unter „Gemerkt“ wiederfinden."],"in_arbeit":[],"brauche":[]},{"id":"alf","name":"ALF – Fan-Lexikon","link":"https://alf-lexikon.pages.dev/","version":"1.0","kurz":"Alles über ALF: Macher, Puppenspiel, Darsteller, deutsche Fassung, Folgen, Ableger, Easter Eggs und wo man die Serie heute sieht.","ausprobieren":["„Folgen & Staffeln“ öffnen und durchblättern.","„Heute sehen & kaufen“: wo es die Serie gibt.","Suche oben: zum Beispiel „Melmac“."],"in_arbeit":[],"brauche":[]},{"id":"achtziger","name":"Serien der 80er","link":"https://80er-serien.pages.dev/","version":"1.0","kurz":"68 Kult-Serien der 80er: worum es geht, warum sie Kult sind und wo man sie heute in Deutschland streamen oder kaufen kann.","ausprobieren":["Kachel „Gratis streamen“ oder ein Genre antippen.","Bei einer Serie „Verfügbarkeit prüfen“ antippen.","Gestrichelter Rand heißt: Angabe nicht sicher belegt."],"in_arbeit":[],"brauche":[]},{"id":"bimbambino","name":"Bim Bam Bino – Fanseite","link":"https://bim-bam-bino.pages.dev/","version":"1.0","kurz":"Das Kinderprogramm von Tele 5 und Kabel 1 (1988–1998): Macher, Sendeplatz, 27 Serien ausführlich, 188 Titel zum Durchsuchen und eine Erinnerungshilfe.","ausprobieren":["„Alle Serien“ öffnen und zwischen Tele 5 und Kabel 1 umschalten.","„Weißt du noch?“: das Schiff mit der Glaskuppel ansehen.","Suche oben: zum Beispiel „Bobobobs“."],"in_arbeit":[],"brauche":[]},{"id":"weihnachten","name":"Weihnachtszeit","link":"https://weihnachts-app.pages.dev/","version":"5","kurz":"Adventskranz, Adventskalender mit 24 Türchen, Weihnachten in aller Welt, Lieder, Rezepte und Gedichte.","ausprobieren":["Startseite: Der Kranz zeigt, wie viele Kerzen heute brennen.","Kalender: das heutige Türchen öffnen.","Lieder → Klaviernoten: „Stille Nacht“ abspielen, die gespielte Note leuchtet mit."],"in_arbeit":[],"brauche":[]},{"id":"gral","name":"Heiliger Gral","link":"https://heiliger-gral.pages.dev/","version":"1.0","kurz":"Je Bereich das eine beste Allround-Produkt, dazu Preis-Leistung, Geheimtipp und ehrliche Vergleiche – 21 Bereiche, rund 300 Kategorien.","ausprobieren":["Einen Bereich antippen und die oberste Karte lesen.","Suche: ein Produkt oder eine Kategorie eingeben.","Merkliste: eine Karte merken und wiederfinden."],"in_arbeit":["Startansicht mit Foto, günstigster Quelle und Spar-Umweg je Bereich"],"brauche":[]},{"id":"umdieecke","name":"Um die Ecke","link":"https://um-die-ecke.pages.dev/","version":"1.0","kurz":"410 Abkürzungen für den Alltag: dasselbe billiger, schneller oder mit dem, was schon da ist – mit Ersparnis, Grenzen und klaren Finger-weg-Warnungen.","ausprobieren":["„Ich brauche …“: zum Beispiel „Draht biegen“ eintippen.","Spar-Rechner: einen Kniff hochrechnen.","Suche mit Filter „Geht in 5 Minuten“."],"in_arbeit":[],"brauche":[]},{"id":"hits","name":"Hit-Archiv","link":"https://hit-archiv.pages.dev/","version":"1.0","kurz":"1625 Chart-Hits von 1960 bis heute – und der Weg zur Original-Single oder zum Original-Album statt zur Compilation.","ausprobieren":["Die 80er öffnen und bei einem Lied „Original kaufen“ antippen.","Suche: einen Interpreten eingeben.","Ein Lied auf „Will ich kaufen“ setzen."],"in_arbeit":["Nummer 1 jeder Woche, Jahrbuch je Jahr, Künstler-Steckbriefe und Stil-Stammbaum"],"brauche":[]}],"werkzeuge":[{"id":"tonpost","name":"Ton-Post","link":"https://ton-post.pages.dev/","wofuer":"Dateien sicher an mich schicken – gerade für das Master-Preset von The Wall."}]},"verlauf":{"stand":"2026-11-29","hinweis":"Je App und Woche (Montag bis Sonntag), neueste Woche zuerst. Version = Stand am Ende der Woche. Nur belegte Änderungen (Git-Verlauf und Änderungslisten).","apps":{"synq":{"name":"Synquenzer","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"4.98.0","neu":["MS 2000: Original-Bedienfeld als zusätzliche Ansicht (Reiter ORIGINAL)","MS 2000: Filter 2 und Verzerrer brauchen deutlich weniger Rechenzeit","Vocoder-Klänge klingen auch ohne Mikrofon","Ensemble-Klänge gleich laut","Kein Knacken mehr beim Umschalten","MS 2000: Verzerrer „Falter“ braucht nur noch etwa so viel Rechenzeit wie „hart“","Gesang-Fähnchen jetzt auch beim normalen ▶ in Matrix, Loop und Song: jede Runde ab Vorlauf","Magnet „Loop-Ende minus Vorlauf“ für das Ende-Fähnchen","MS 2000: Filter 2, Routing, Verzerrer, Hüllkurve 3, Formant (a-e-i-o-u), bis 8 Stimmen","Gesang-Fähnchen: Ende bis ans Wellenform-Ende, ▶ spielt den Bereich in Schleife mit Vorlauf","Gesang-Auftakt läuft im Loop mit, Fähnchen zum Verschieben","Retro-Klänge mit eigener Synth-Platte","Kompakt-Sammlung mit kleiner Platte und Programm-Knopf","Klangkorn-Seite, Arp-Gate bis 200 %, Drum-Einzelspur mit Locks, eigene Farben für Spur 9–16"]},{"von":"2026-11-16","bis":"2026-11-22","version":"4.82.0","neu":["Gesang startet auf der 1 – was du im Vorzähler singst, bleibt drin","Gesang quantisieren ohne Stottern, Bereinigen und Chor mit einem Tipp","DAW-Projekt öffnen: Spuren, Klänge und Drums kommen gleich mit","Bis 16 Spuren live","Chor als Einzelstücke für deine DAW"]},{"von":"2026-11-09","bis":"2026-11-15","version":"4.75.0","neu":["Gesang reinigen: Plopps, Klicks, Brummen und Atmer weg","Neue Spektral-Seite: Lied in Drums, Bass und Rest zerlegen, Noten finden","Gesang bearbeiten wie Noten – Silben sitzen auf dem Taktstrich","Audio und MIDI laden: Tempo, Takt und Songteile werden erkannt","Drum-Spur in Einzelspuren, Songteil transponieren"]},{"von":"2026-11-02","bis":"2026-11-08","version":"4.54.0","neu":["Begleiter: eine Band spielt live zu deinen Akkorden","JAM: FILL-Taste und Leiste mit Stottern, Filter und Blende","Remix: deine Noten in vielen Stilen, mit passendem Rhythmus und Klang","Mix und Master auf Knopfdruck","Video-Vorschau beim Komponieren, Video mit Ton auf dem Handy"]},{"von":"2026-10-26","bis":"2026-11-01","version":"4.41.0","neu":["Neuer Drum-Synth mit Editor, Programmen und Kits","Video aus dem Song – mit Ton, zeigt die echte App","Chor auf Knopfdruck, Songtext wird von selbst erkannt","Gesangsspur: einsingen, Takes, Overdub, säubern","Analog-Synth mit Arpeggiator, Vocoder und 128 Klängen"]},{"von":"2026-10-19","bis":"2026-10-25","version":"4.9.0","neu":["Neuer Analog-Synth mit eigenem Bedienfeld","Songteile an jeden Taktstrich ziehen","Eine Skala: schiefe Töne rücken in die Tonart","Singen wird zu Noten","8 Spuren und 8 Szenen, online speichern und zu zweit an Songs arbeiten"]},{"von":"2026-10-12","bis":"2026-10-18","version":"3.11.1","neu":["FM-Synth mit 6 Operatoren und eigenem FM-Feld","Drum-Synth mit 7 Kits und Song-Modus","Noten-Editor und Drum-Schrittraster","Rückgängig, und Projekte speichern sich selbst","Erste Fassung: Clip-Matrix, Transponieren mit der Tastatur"]}]},"wall":{"name":"The Wall – Ablage","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"v11","neu":["Alle Fassungen v5 bis v11 oben auf der Seite zum Durchhören","v11: Stimme offener, pumpt kaum noch, Terzen nach den Akkorden","„Open your eyes“ sauber herausgerechnet","Gesang-Werkstatt 2 mit v11"]},{"von":"2026-11-16","bis":"2026-11-22","version":"v10","neu":["Gesang-Werkstatt: Silben auf der Welle, v7 und v10 vergleichen, Stellen markieren","v10: Gesang gereinigt, Strophe 2 neu, Hall kleiner","DAW-Projekt v8 in einer Datei, Master-Varianten zum Durchschalten","DAW-Projekt v7 mit trockenen Spuren und Terzstimmen","Alles zum Laden: Master, Gesang, Einzelspuren, Noten, Notenvideo"]}]},"mischpult":{"name":"Mischpult","wochen":[{"von":"2026-11-16","bis":"2026-11-22","version":"0.2","neu":["Neue App: Spuren aus der DAW mischen und mastern – auf dem Gerät","Mischrezept zum Nachbauen in der DAW","Messwerte zum Auswerten schicken – ohne Ton","Kalibrier-Modus"]}]},"tonpost":{"name":"Ton-Post","wochen":[{"von":"2026-11-16","bis":"2026-11-22","version":"Stand 16.11.2026","neu":["Neue App: Spuren und Mixdown sicher hochladen","Privater Speicher – nach dem Abholen gelöscht"]}]},"mv":{"name":"Mein Vorteil","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"Fassung 15","neu":["Alle 3,99-€-Filme je Genre, Boxen, Most Wanted, Staffeln für 4,99 €, Adventskalender, Musik","Deine Sammlung: Filme, die du schon hast, werden erkannt – auch mit abweichendem Jahr","Radar zeigt Lücken in 53 Filmreihen"]},{"von":"2026-11-16","bis":"2026-11-22","version":"Fassung 13","neu":["Merkliste für Produkte – Erinnerung genau am ersten Angebotstag","Neuer Reiter Woche: die stärksten Prospekt-Angebote je Markt, mit Bild","Nur Märkte in deiner Nähe","Filme für 3,99 € mit Filtern: Genre, Jahrzehnt, Schauspieler","Neu: Ausflüge und Aktionen, Nebenverdienst, Lokale mit Öffnungszeiten"]},{"von":"2026-11-09","bis":"2026-11-15","version":"Fassung 3","neu":["Neuer Reiter Spartricks: 96 Tipps und ein Tipp des Tages","Neuer Reiter Essen: Aktionstage, Gratis-Essen, Abhol-Pizza, All-you-can-eat","Filme: für 3,99 €, Action und Thriller, Comedy – ohne Horror","Serien und Film-Boxen im Angebot","Deutschunterricht: Leute, die Hilfe mit Deutsch suchen"]},{"von":"2026-11-02","bis":"2026-11-08","version":"Fassung 2","neu":["Neu: Filme und Serien im Angebot","Remix-Wettbewerbe und Aufrufe für Auftritte","Stellen für Deutschunterricht","Konzerte mit nächstem Termin – nur echte Auftritte","Neues dunkles Aussehen mit Hilfe beim Bewerben"]},{"von":"2026-10-26","bis":"2026-11-01","version":"Fassung 1","neu":["Eine Seite für Angebote, Preisfehler, Vorteile und Konzerte","Jedes Angebot mit Preisvergleich: jetzt, regulär, üblich, Tiefstpreis","Preisfehler mit vorher und jetzt","Abgelaufenes verschwindet von selbst","Ehrliche Packungsgrößen und Preis pro Stück"]}]},"atem":{"name":"Atem","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"0.2.4","neu":["Summ-Atmung ohne Missverständnis: summen statt Luft anhalten","Bei einer Unterbrechung pausiert die Übung, „Weiter“ macht dort weiter","Klang & Vagus: Erklärseite mit Evidenz-Ampel, Klang-Atem, Beats, Summ-Atmung, Selbsthypnose"]},{"von":"2026-11-16","bis":"2026-11-22","version":"0.2.2","neu":["Gläserner Mensch mit leuchtender Lunge zeigt den Atem","Meditationen mit Stimme: Deutsch, Englisch, Arabisch, Italienisch","Leise Klang-Signale zum Mitzählen","Ziele, Fortschritt und Erinnerung","Übungen kurz, normal oder lang – auch mit eigener Musik"]},{"von":"2026-11-09","bis":"2026-11-15","version":"0.1.2","neu":["Neue App: Atemübungen mit Figur zum Mitmachen","Training mit Anzeige der Runde","Aussagen mit geprüften Studien belegt"]}]},"foto":{"name":"Bildwerk","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"0.9.1","neu":["Masken wie in Lightroom: Himmel, Motiv, Pinsel, Verlauf","Kunstwerk auf einen Tipp","Tonwert-Wächter: nichts brennt mehr aus","Schärfe auf einen Tipp","Gestaffelte Schärfe, Licht & Schatten, Bereiche per Tipp, Haarfarbe, Hintergrund-Fokus, neue Oberfläche"]},{"von":"2026-11-16","bis":"2026-11-22","version":"0.5.0","neu":["Große Fotos öffnen ohne Warten","Braucht weniger Speicher"]},{"von":"2026-11-09","bis":"2026-11-15","version":"0.4.0","neu":["Neue App: Fotos auf dem Gerät bearbeiten – Auto, Regler, Looks, Retusche, Zuschnitt","Mehrere Fotos auf einmal","Looks sauberer: kein Lichtrand, weniger Rauschen","Look „Intensiv“, Gesicht auffrischen auch bei mehreren Personen"]}]},"ticke":{"name":"Wie ich ticke","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"0.3.0","neu":["Dein Muster als Baum mit Verästelungen – jeder Ast mit Lerninhalt und Sprüngen zu verwandten Ästen","Alle Antworten jederzeit ändern – das Muster rechnet sofort neu","Keine Punkte, Prozente oder richtig/falsch mehr – Richtungen in Worten, beide Seiten gleichwertig","Alles Wissen in der App, keine Links nach draußen; neu: Denkweise-Fragen"]},{"von":"2026-11-16","bis":"2026-11-22","version":"0.2.1","neu":["Neues Spiel Entweder-oder – mit Kontroll- und Fangfragen","Profil zeigt auch seine Grenzen","Neue App: Fragebögen zu Persönlichkeit, Interessen und Tagesrhythmus","Text-Spiegel, „Was passt zu mir“ und Training"]}]},"c2":{"name":"Feinschliff","wochen":[{"von":"2026-11-16","bis":"2026-11-22","version":"0.6.0","neu":["176 Übungen jetzt auf C1/C2-Niveau, zwei neue Lesetexte","Keine Eintipp-Übungen mehr: nur Auswählen, Sortieren, Zuordnen","Wünsche und Fehler direkt aus der App schicken","Üben ohne Internet, Stand als Datei sichern","Neue App: Grammatik, Hören, Lesen, Wortschatz, Quiz und Prüfung"]}]},"kb":{"name":"Kaninchenbau","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"0.2.2","neu":["Nach einer Antwort geht es automatisch zur nächsten Frage","Antworten korrigieren: ↶ in der Runde und „Ändern“","Prozent je Bereich und gesamt","„Dein Bau“ als Startseite, Lernen eigener Reiter","Defragmentieren: Antworten ordnen, Karte, Kern"]},{"von":"2026-11-16","bis":"2026-11-22","version":"0.1.0","neu":["Neue App: zwei bunte Knöpfe finden heraus, was dich interessiert","12 Wissens-Äste, Stufen von Einsteiger bis Profi","Möhren als Belohnung","Baum mit Querverbindungen und echten Quellen"]}]},"dmx":{"name":"Deutsch mit Xander","wochen":[{"von":"2026-11-09","bis":"2026-11-15","version":"Fassung 888","neu":["Übungen öffnen beim ersten Mal schneller"]},{"von":"2026-11-02","bis":"2026-11-08","version":"Fassung 887","neu":["Livestream und Chat ohne Hänger, auch wenn viele schreiben","Klassenzimmer betreten geht flüssiger","Profilfotos laden nur einmal"]},{"von":"2026-10-26","bis":"2026-11-01","version":"Fassung 886","neu":["Seite startet schneller – zuerst aus dem Speicher","„Über mich“ und offene Räume sofort da","Wissen lädt im langsamen Netz viel schneller"]},{"von":"2026-10-19","bis":"2026-10-25","version":"Fassung 885","neu":["Wenn der Server bremst, bleibt die Seite ruhig und du bleibst angemeldet","Nach einer Sperre ist dein Profil schnell wieder da"]},{"von":"2026-10-12","bis":"2026-10-18","version":"Fassung 884","neu":["Ton im Chat kommt nach einem Verbindungsabbruch wieder","Diktat ist hörbar","Im Klassenzimmer sehen alle dasselbe"]},{"von":"2026-10-05","bis":"2026-10-11","version":"Fassung 883","neu":["Schönere Zoo-Tiere","Die große Glocke in der Stadt klingt klar und klingt aus","Aussprache-Prüfung bei z, s und sch genauer","Tafel: Ordner und Schieber für Bilder"]},{"von":"2026-09-28","bis":"2026-10-04","version":"Fassung 881","neu":["Erste Tier-Szene: Tiere der Savanne","Städte wieder mit ihren echten Spezialitäten","Ruhigerer Start, Übungen laden erst beim Öffnen"]}]},"songs":{"name":"Meine Songs","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"","neu":["Neue App: Meine Songs – alle Songs zum Mastern mit Stand und deinem Lautheits-Ziel"]}]},"gesang":{"name":"Gesangstrainer","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"0.2.1","neu":["Übung macht nach einer Unterbrechung an derselben Stelle weiter","Mikrofon verbindet sich nach einer Störung neu","Atemübung wertet nur das Ausatmen","Geführtes Einsingen mit Takt, Vorsingen → Nachsingen und Prozent-Rückmeldung","Neue App: Vokal-Übungen aus deinen Liedtexten, Lernweg je Songteil, Warm-up und Stimmlage – alles auf deinem Gerät"]}]},"scanner":{"name":"Noten-Scanner","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"","neu":["Scanner jetzt in der Klavier-App: Zeile für Zeile scharf gelesen, Takte geprüft, unsichere zweimal nachgelesen, Korrektur je Takt","Neue App: Notenfoto → MusicXML und MIDI"]}]},"erfinder":{"name":"Erfinder-Check","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"","neu":["Neue App: Wer war's wirklich? 139 Erfindungen mit Zeitleiste"]}]},"weltkueche":{"name":"Weltküche","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"Fassung 5","neu":["Mikronesien: Gerichte mit weiteren Quellen zum Nachprüfen","Alle 308 Gerichte mit Quellen geprüft: 93 Angaben berichtigt, 14 unbelegte gestrichen","Neue App: 194 Länder, 296 Nationalgerichte mit Ur-Rezept, Portionsrechner und Kochmodus"]}]},"koran":{"name":"Koran im Faktencheck","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.4","neu":["Vier neue Dossiers: älteste Schriften, Religionsvergleich, Vorgeschichte, Wissen der Antike – auch in der Suche","Arabische Fassung durchgesehen und geprüft","Netz: Arten der Verknüpfungen berichtigt","Arabische Ansicht mit Mushaf-Schrift umschaltbar: Āya, Juzʾ, Ḥizb, Seite und Sprungfeld","Farbige Randstreifen je Art der Anmerkung, mit Legende","Widerspruchs-Netz mit Sprung-Chips und Rückweg","Fokus auf den Koran: Thesen unter „Themen“ statt eigenem Reiter","Neue App: ganzer Koran mit eigener Übersetzung, Einordnung und 16 Themen"]}]},"rom":{"name":"Rom","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1","neu":["Neue App: Geschichte mit Zeitstrahl und Quiz, 67 Orte, 3 Spaziergänge, Geheimtipps"]}]},"garfield":{"name":"Garfield – Fan-Lexikon","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Neue Seite: Fan-Lexikon zu Garfield mit 14 Bereichen","Suche, Merken und Offline-Nutzung"]}]},"alf":{"name":"ALF – Fan-Lexikon","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Neue Seite: Fan-Lexikon zu ALF mit 14 Bereichen","Folgen, Darsteller und wo man die Serie heute sieht"]}]},"achtziger":{"name":"Serien der 80er","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Neue Seite: 68 Serien der 80er mit Filter nach Genre und Verfügbarkeit","Knopf „Verfügbarkeit prüfen“ je Serie"]}]},"weihnachten":{"name":"Weihnachtszeit","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"5","neu":["Neue App: Adventskranz brennt nach Datum, Adventskalender mit 24 Türchen","Bräuche aus 34 Ländern","Gedichte, Rezepte und Lied-Geschichten","Klaviernoten: 14 eigene Klaviersätze zum Abspielen, Originale offiziell verlinkt","Noten „Original und heute“ zum Mitlesen beim Abspielen"]}]},"bimbambino":{"name":"Bim Bam Bino – Fanseite","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Neue Seite: Bim Bam Bino mit 10 Bereichen","188 Serien-Titel mit Filter Tele 5 / Kabel 1","Erinnerungshilfe „Weißt du noch?“"]}]},"gral":{"name":"Heiliger Gral","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Erste Fassung: 21 Bereiche mit je dem besten Allround-Produkt","Preis-Leistung, Geheimtipp und ehrliche Vergleiche je Kategorie","Suche und Merkliste, läuft auch offline"]}]},"umdieecke":{"name":"Um die Ecke","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Erste Fassung: 410 Kniffe in 13 Kapiteln","Finder „Ich brauche …“ und Spar-Rechner","Gefährliches nur als „Finger weg – warum“"]}]},"hits":{"name":"Hit-Archiv","wochen":[{"von":"2026-11-23","bis":"2026-11-29","version":"1.0","neu":["Erste Fassung: 1625 Hits in sieben Jahrzehnten","Kauf-Stufen Original → nächstes Original → Compilation","Merkliste „Will ich kaufen“ und „Habe ich“"]}]}}}}</script>
+<script>
+/* =====================================================================================================
+   PFLEGE (ausführlich in PFLEGE.md):
+   - Version einer App: hier in APPS bei ver: '…' (wie bisher; die Seite liest sie beim Öffnen ohnehin frisch nach).
+   - gruppe: 'musik' | 'lernen' | 'alltag' | 'werkzeuge' – bestimmt Abschnitt und Chip. Ohne gruppe steht die App unter „Weitere“.
+   - chip: kurzer Name für die Kachel; ­ = weiches Trennzeichen für lange Wörter (unsichtbar, trennt nur bei Bedarf).
+   - Texte (kurz, ausprobieren, in_arbeit, brauche) in apps.json, Verlauf je Woche in verlauf.json,
+     danach python3 einbetten.py – das prüft die Daten und schreibt sie oben in <script id="daten">.
+   - quelle = Datei der App, aus der die Seite die Version frisch liest (url, muster mit einer Klammer, vor = Text davor;
+     kopf: true = nur die ersten 16 KB holen).
+   ===================================================================================================== */
+const APPS = [
+  { id: 'synq', adr: 'synquenzer.pages.dev', name: 'Synquenzer', ikon: 'tasten', farbe: 265, gruppe: 'musik', link: 'https://synquenzer.pages.dev/', ver: '4.98.0',
+    quelle: { url: '../version.json', muster: /"version"\s*:\s*"([^"]+)"/ } },
+  { id: 'mischpult', adr: 'mischpult.pages.dev', name: 'Mischpult', ikon: 'regler', farbe: 200, gruppe: 'musik', link: 'https://mischpult.pages.dev/', ver: '0.2',
+    quelle: { url: '../mischpult/index.html', muster: /id="version">Version ([\d.]+)/ } },
+  { id: 'wall', adr: 'the-wall-song.pages.dev', name: 'The Wall – Ablage', chip: 'The Wall', ikon: 'ordner', farbe: 330, gruppe: 'musik', link: 'https://the-wall-song.pages.dev/', ver: 'v11' },
+  { id: 'songs', adr: 'meine-songs.pages.dev', name: 'Meine Songs', ikon: 'noten', farbe: 28, gruppe: 'musik', extern: true,
+    link: 'https://claude.ai/artifact/SzZJqjqN6g6hRsbgGNLygn' },
+  { id: 'mv', adr: 'mein-vorteil.pages.dev', name: 'Mein Vorteil', ikon: 'preis', farbe: 140, gruppe: 'alltag', link: 'https://mein-vorteil.pages.dev/', ver: 'Fassung 15',
+    quelle: { url: '../mein-vorteil/sw.js', muster: /'mein-vorteil-(\d+)'/, vor: 'Fassung ' } },
+  { id: 'atem', adr: 'atem-app.pages.dev', name: 'Atem', ikon: 'wind', farbe: 188, gruppe: 'alltag', link: 'https://atem-app.pages.dev/', ver: '0.2.4',
+    quelle: { url: '../atem/app.js', muster: /VERSION\s*=\s*'([^']+)'/, kopf: true } },
+  { id: 'foto', adr: 'bildwerk-app.pages.dev', name: 'Bildwerk', ikon: 'kamera', farbe: 12, gruppe: 'werkzeuge', link: 'https://bildwerk-app.pages.dev/', ver: '0.9.1',
+    quelle: { url: '../foto/typen.js', muster: /VERSION\s*=\s*'([^']+)'/, kopf: true } },
+  { id: 'ticke', adr: 'wie-ich-ticke.pages.dev', name: 'Wie ich ticke', ikon: 'kompass', farbe: 245, gruppe: 'lernen', link: 'https://wie-ich-ticke.pages.dev/', ver: '0.3.0',
+    quelle: { url: '../ticke/kern.js', muster: /VERSION\s*=\s*'([^']+)'/, kopf: true } },
+  { id: 'gesang', adr: 'gesangstrainer.pages.dev', name: 'Gesangstrainer', chip: 'Gesangs­trainer', ikon: 'noten', farbe: 330, gruppe: 'musik', link: 'https://gesangstrainer.pages.dev/', ver: '0.2.1' },
+  { id: 'werkstatt3', adr: 'the-wall-song.pages.dev/werkstatt3', name: 'Gesang-Werkstatt 3', chip: 'Werkstatt 3', ikon: 'noten', farbe: 25, gruppe: 'musik', link: 'https://the-wall-song.pages.dev/werkstatt3/' },
+  { id: 'amt', adr: 'mein-amt.pages.dev', name: 'Mein Amt', ikon: 'ordner', farbe: 210, gruppe: 'alltag', link: 'https://mein-amt.pages.dev/' },
+  { id: 'tonpost', adr: 'ton-post.pages.dev', name: 'Ton-Post', ikon: 'sprech', farbe: 175, gruppe: 'werkzeuge', link: 'https://ton-post.pages.dev/' },
+  { id: 'klavier', adr: 'klavier-lernhilfe.pages.dev', name: 'Klavier-Lernhilfe', chip: 'Klavier', ikon: 'tasten', farbe: 280, gruppe: 'musik', link: 'https://klavier-lernhilfe.pages.dev/' },
+  { id: 'scanner', adr: 'noten-scanner.pages.dev', name: 'Klavier mit Noten-Scanner', chip: 'Noten-Scanner', ikon: 'kamera', farbe: 222, gruppe: 'musik', extern: true,
+    link: 'https://claude.ai/artifact/YMHsqGateP27i7bp55j29U' },
+  { id: 'erfinder', adr: 'erfinder-check.pages.dev', name: 'Erfinder-Check', ikon: 'idee', farbe: 38, gruppe: 'lernen', link: 'https://erfinder-check.pages.dev/' },
+  { id: 'weltkueche', adr: 'weltkueche.pages.dev', name: 'Weltküche', ikon: 'topf', farbe: 22, gruppe: 'alltag', link: 'https://weltkueche.pages.dev/', ver: 'Fassung 5' },
+  { id: 'umdieecke', adr: 'um-die-ecke.pages.dev', name: 'Um die Ecke – Handbuch der Abkürzungen', chip: 'Um die Ecke', ikon: 'idee', farbe: 172, gruppe: 'alltag', link: 'https://um-die-ecke.pages.dev/', ver: '1.0' },
+  { id: 'gral', adr: 'heiliger-gral.pages.dev', name: 'Heiliger Gral – das Beste je Bereich', chip: 'Heiliger Gral', ikon: 'kompass', farbe: 44, gruppe: 'alltag', link: 'https://heiliger-gral.pages.dev/', ver: '1.0' },
+  { id: 'koran', adr: 'koran-faktencheck.pages.dev', name: 'Koran im Faktencheck', chip: 'Koran-Check', ikon: 'buch', farbe: 160, gruppe: 'lernen', link: 'https://koran-faktencheck.pages.dev/', ver: '1.4' },
+  { id: 'rom', adr: 'rom-app.pages.dev', name: 'Rom', ikon: 'saeule', farbe: 18, gruppe: 'lernen', link: 'https://rom-app.pages.dev/' },
+  { id: 'tiktok', adr: 'tiktok-ideenbuch.pages.dev', name: 'TikTok-Ideenbuch', chip: 'TikTok-Ideen', ikon: 'idee', farbe: 300, gruppe: 'werkzeuge', extern: true,
+    link: 'https://claude.ai/artifact/3NTW2KyXoKJxFLfRtNNmyN' },
+  { id: 'c2', adr: 'feinschliff-app.pages.dev', name: 'Feinschliff', ikon: 'buch', farbe: 220, gruppe: 'lernen', link: 'https://feinschliff-app.pages.dev/', ver: '0.6.0',
+    quelle: { url: '../c2/sw.js', muster: /VERSION\s*=\s*'([^']+)'/ } },
+  { id: 'dmx', adr: 'deutsch-mit-xander.pages.dev', name: 'Deutsch mit Xander', ikon: 'sprech', farbe: 350, gruppe: 'lernen', extern: true, link: 'https://deutsch-mit-xander.pages.dev/', ver: 'Fassung 888',
+    quelle: { url: '/Deutsch-Mit-Xander/fassung.json', muster: /"fassung"\s*:\s*"([^"]+)"/, vor: 'Fassung ' } },
+  { id: 'kb', adr: 'kaninchenbau.pages.dev', name: 'Kaninchenbau', chip: 'Kaninchen­bau', ikon: 'hase', farbe: 150, gruppe: 'lernen', link: 'https://kaninchenbau.pages.dev/', ver: '0.2.2',
+    quelle: { url: '../kaninchenbau/app.js', muster: /VERSION\s*=\s*'([^']+)'/, kopf: true } },
+  { id: 'garfield', adr: 'garfield-lexikon.pages.dev', name: 'Garfield – Fan-Lexikon', chip: 'Garfield', ikon: 'buch', farbe: 32, gruppe: 'lernen', link: 'https://garfield-lexikon.pages.dev/', ver: '1.0' },
+  { id: 'alf', adr: 'alf-lexikon.pages.dev', name: 'ALF – Fan-Lexikon', chip: 'ALF', ikon: 'buch', farbe: 255, gruppe: 'lernen', link: 'https://alf-lexikon.pages.dev/', ver: '1.0' },
+  { id: 'achtziger', adr: '80er-serien.pages.dev', name: 'Serien der 80er', chip: '80er-Serien', ikon: 'buch', farbe: 310, gruppe: 'lernen', link: 'https://80er-serien.pages.dev/', ver: '1.0' },
+  { id: 'hits', adr: 'hit-archiv.pages.dev', name: 'Hit-Archiv – Originale finden', chip: 'Hit-Archiv', ikon: 'noten', farbe: 300, gruppe: 'musik', link: 'https://hit-archiv.pages.dev/', ver: '1.0' },
+  { id: 'bimbambino', adr: 'bim-bam-bino.pages.dev', name: 'Bim Bam Bino – Fanseite', chip: 'Bim Bam Bino', ikon: 'buch', farbe: 48, gruppe: 'lernen', link: 'https://bim-bam-bino.pages.dev/', ver: '1.0' },
+  { id: 'weihnachten', adr: 'weihnachts-app.pages.dev', name: 'Weihnachtszeit', chip: 'Weihnachten', ikon: 'idee', farbe: 0, gruppe: 'alltag', link: 'https://weihnachts-app.pages.dev/', ver: '5',
+    quelle: { url: '../weihnachten/sw.js', muster: /VERSION\s*=\s*'wz-([^']+)'/ } }
+];
+const WERKZEUG_FARBE = { tonpost: 25 };
+// Reihenfolge der Abschnitte und Chips
+const GRUPPEN = { musik: 'Musik', lernen: 'Lernen', alltag: 'Alltag', werkzeuge: 'Werkzeuge' };
+
+/* Wege im Synquenzer (geprüft in 4.81.0; „ab 4.83“ = neuer Weg mit dem Import-Blatt). Stehen im Blatt des Synquenzers.
+   WEGE_ZEIGEN = false blendet den Block aus. */
+const WEGE_ZEIGEN = true;
+const WEGE = [
+  { titel: 'DAW-Projekt öffnen (.cbp)',
+    bisher: ['≡ Menü', 'Projekt', 'Export', 'Audio/MIDI importieren', '.cbp wählen'],
+    neu: ['≡ Menü', 'Projekt', 'Import', 'DAW-Projekt öffnen (.cbp)'],
+    notiz: 'Die .cbp liegt in der Dateien-App im Ordner deiner DAW, im Ordner mit dem Projektnamen. Sie wird ein neues Projekt, dein offenes bleibt unter Projekte. Ab 4.83 geht auch die ZIP, die die DAW beim Teilen macht.' },
+  { titel: 'Synth-Klänge mit dem ganzen Projekt übernehmen',
+    bisher: ['DAW-Projekt öffnen (oben)', 'Klang', 'Klänge aus der DAW übernehmen', 'Passt – öffnen'],
+    notiz: 'Ist vorgewählt, wenn das Projekt Synth-Spuren aus der DAW hat: jede Spur bekommt Klang, Echo und EQ wie in der DAW.' },
+  { titel: 'Einen Synth-Klang aus der DAW auf eine Spur holen',
+    bisher: ['Synth-Spur wählen', 'KLANG', 'Klang-Namen oben antippen', 'Aus DAW-Datei', '.cbp wählen', 'Spur antippen'],
+    neu: ['≡ Menü', 'Projekt', 'Import', 'Klang aus DAW-Datei'],
+    notiz: 'Danach stellt „↳ EQ wie in der DAW“ den Spur-EQ ein. Eingebaute Klänge im selben Stil heißen „Retro-…“ (z. B. Retro-Lead Hell).' },
+  { titel: 'Gesang aus der DAW holen',
+    bisher: ['≡ Menü', 'Projekt', 'Export', 'Gesang aus deiner DAW holen'],
+    neu: ['≡ Menü', 'Projekt', 'Import', 'Gesang aus deiner DAW holen'],
+    notiz: 'Anleitung in 6 Schritten: Gesang trocken als WAV aus der DAW, hier als Gesang laden, Chor erzeugen, als Einzelstücke zurück.' },
+  { titel: 'Singen, Takes und Chor',
+    bisher: ['über der Tastatur', 'SINGEN'],
+    notiz: 'In jedem Gesang-Blatt steht oben dieselbe Leiste: Mikrofon · Takes · Chor – aufnehmen, auswählen, bearbeiten, Chor.' },
+  { titel: 'Video',
+    bisher: ['≡ Menü', 'Projekt', 'Video'],
+    notiz: '9:16 hochkant oder 16:9 quer, mit Ton. Nach „Video erstellen“ zeigt ▶ im Bild das Video vor dem Teilen.' },
+  { titel: 'Spektral',
+    bisher: ['≡ Menü', 'Analyse', 'Spektral …'],
+    notiz: 'Oder direkt aus einem Take: Takes-Blatt › Im Spektrum öffnen.' },
+  { titel: 'Mischen und Mastern',
+    bisher: ['≡ Menü', 'Mix', 'Mix & Master …'],
+    notiz: 'Quer gehalten auch oben über MIX. Schritte: 1 Messen · 2 Mischen · 3 Mastern.' },
+  { titel: 'Alles andere',
+    bisher: ['≡ Menü', 'Wo finde ich …?', 'Suchwort eintippen'],
+    notiz: 'Zum Beispiel „Chor“, „Video“ oder „DAW“ – der Treffer zeigt den Weg und „Zeig es mir“ führt hin.' }
+];
+
+const IKON = {
+  tasten: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v8.5M12 5v8.5M16 5v8.5"/>',
+  regler: '<path d="M6 4v16M12 4v16M18 4v16"/><rect class="voll" x="3.5" y="12.5" width="5" height="3.5" rx="1"/><rect class="voll" x="9.5" y="6.5" width="5" height="3.5" rx="1"/><rect class="voll" x="15.5" y="10" width="5" height="3.5" rx="1"/>',
+  ordner: '<path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5z"/><path d="M12 10.5v5.5M9.5 13.5 12 16l2.5-2.5"/>',
+  preis: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle class="voll" cx="7.5" cy="7.5" r="1.6"/>',
+  wind: '<path d="M3 9h10.5A3 3 0 1 0 10.5 6"/><path d="M3 14h14.5a3 3 0 1 1-3 3"/>',
+  kamera: '<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/>',
+  kompass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5z"/>',
+  buch: '<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7.5h6"/>',
+  sprech: '<path d="M4 5h16v11H9.5L4 20z"/><path d="M8 9h8M8 12.5h5"/>',
+  hase: '<path d="M9.5 8.7C7.4 6.6 6.3 2.5 8.1 2s3.1 3.3 3.4 6.1M14.5 8.7c2.1-2.1 3.2-6.2 1.4-6.7s-3.1 3.3-3.4 6.1"/><circle cx="12" cy="14.6" r="6.4"/><circle class="voll" cx="9.6" cy="13.9" r="1.15"/><circle class="voll" cx="14.4" cy="13.9" r="1.15"/><path d="M11 17.3h2"/>',
+  noten: '<path d="M9 17.5V5.5l11-2v12"/><circle class="voll" cx="6.5" cy="17.5" r="2.5"/><circle class="voll" cx="17.5" cy="15.5" r="2.5"/>',
+  topf: '<path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 10h20M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2"/>',
+  saeule: '<path d="M4 21h16M5 18h14M6 18V9M10 18V9M14 18V9M18 18V9M3 9h18L12 3z"/>',
+  idee: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>'
+};
+// Kleine Bedien-Symbole (gezeichnet, keine Schriftzeichen)
+const S = {
+  i: '<circle class="voll" cx="12" cy="6.5" r="1.7"/><path d="M12 11v7"/>',
+  zu: '<path d="M6 6l12 12M18 6 6 18"/>',
+  pfeil: '<path d="M9 5l7 7-7 7"/>',
+  ext: '<path d="M7 17 17 7M9 7h8v8"/>',
+  rein: '<path d="M5 12h13M13 6l6 6-6 6"/>',
+  kopie: '<rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/>',
+  haken: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  achtung: '<circle cx="12" cy="12" r="9"/><path d="M12 7.2v6"/><circle class="voll" cx="12" cy="16.7" r="1.3"/>',
+  runter: '<path d="M6 9l6 6 6-6"/>',
+  auto: '<circle cx="12" cy="12" r="8.5"/><path class="voll" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/>',
+  hell: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/>',
+  dunkel: '<path d="M20 14.6A8.5 8.5 0 1 1 9.4 4a7 7 0 0 0 10.6 10.6z"/>'
+};
+const svg = (d, k = '') => `<svg class="sym${k ? ' ' + k : ''}" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+
+const $ = (s, w = document) => w.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const norm = s => String(s).toLowerCase().replace(/­/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
+// Andere Schreibweisen, die die Suche auch findet (nur im Suchtext, nicht sichtbar): „QBasis“, „Q-Basis“, „Q Basis“ = DAW
+const SYNONYME = { daw: 'cubasis qbasis kubasis', cubasis: 'qbasis kubasis daw' };
+const suchText = s => { let t = norm(s); for (const w in SYNONYME) if (t.includes(w)) t += ' ' + SYNONYME[w]; return t; };
+const suchWorte = s => norm(s).replace(/\bq[\s\-‐-–]+(?=b|$)/g, 'q').trim().split(/\s+/).filter(Boolean);
+
+/* ---------- Farbe je App: so dunkel, dass weiße Schrift gut lesbar bleibt (Kontrast ≥ 4,5) ---------- */
+const HELL = {};
+function hellFuer(h) {
+  if (HELL[h] != null) return HELL[h];
+  const lum = (hue, s, l) => {
+    const k = n => (n + hue / 30) % 12, a = s * Math.min(l, 1 - l);
+    const f = n => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1));
+    const lin = c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4;
+    return .2126 * lin(f(0)) + .7152 * lin(f(8)) + .0722 * lin(f(4));
+  };
+  let l = 52;
+  // Der Name steht im unteren Teil – dort mischt sich der Verlauf etwa auf l + 3 %
+  while (l > 22 && 1.05 / (lum((h + 356) % 360, .85, (l + 3) / 100) + .05) < 4.5) l--;
+  return (HELL[h] = l);
+}
+const farbStil = a => `--h:${a.farbe};--l:${hellFuer(a.farbe)}%`;
+
+/* ---------- Daten zusammenführen ---------- */
+let DATEN = {};
+try { DATEN = JSON.parse($('#daten').textContent) || {}; } catch (e) { DATEN = {}; }
+const TEXTE = (DATEN.apps && DATEN.apps.haupt) || [];
+const VERLAUF = (DATEN.verlauf && DATEN.verlauf.apps) || {};
+const WZ = (DATEN.apps && DATEN.apps.werkzeuge) || [];
+const LISTE = APPS.map(a => {
+  const t = TEXTE.find(x => x.id === a.id) || {}, w = WZ.find(x => x.id === a.id) || {};
+  const r = { ...w, ...t, ...a, ver: a.ver || t.version || '' };
+  // Kurzlink (Cloudflare) statt GitHub-Pfad – zum Öffnen und Weitergeben (Xander 29.11.)
+  if (a.adr) r.link = 'https://' + a.adr.replace(/^https?:\/\//, '');
+  return r;
+}).concat(TEXTE.filter(t => !APPS.some(a => a.id === t.id)).map(t => ({ ikon: 'idee', farbe: 250, ...t, ver: t.version || '' })))
+  .concat(WZ.filter(w => !APPS.some(a => a.id === w.id) && !TEXTE.some(t => t.id === w.id))
+    .map(w => ({ ikon: 'sprech', gruppe: 'werkzeuge', farbe: WERKZEUG_FARBE[w.id] ?? 25, ...w })));
+const istWerkzeug = a => WZ.some(w => w.id === a.id);
+const gruppeVon = a => (a.gruppe in GRUPPEN ? a.gruppe : '');
+// Reihenfolge wie auf der Seite: erst nach Gruppe, darin wie in APPS
+const REIHE = [...Object.keys(GRUPPEN), ''].flatMap(g => LISTE.filter(a => gruppeVon(a) === g));
+const liste = (x, n) => (Array.isArray(x) ? x : []).slice(0, n);
+
+/* ---------- Wochen (Montag bis Sonntag). Namen rechnet die Seite aus dem heutigen Datum. ---------- */
+const TAG = 864e5;
+const tagNr = iso => { const [y, m, d] = String(iso).split('-').map(Number); return Date.UTC(y, m - 1, d) / TAG; };
+const isoVon = nr => new Date(nr * TAG).toISOString().slice(0, 10);
+const jetzt = new Date();
+const wtag = (jetzt.getDay() + 6) % 7; // 0 = Montag … 6 = Sonntag
+const montagHeute = Date.UTC(jetzt.getFullYear(), jetzt.getMonth(), jetzt.getDate()) / TAG - wtag;
+const tm = iso => { const [, m, d] = String(iso).split('-').map(Number); return [d, m]; };
+const spanne = (von, bis) => { const [d1, m1] = tm(von), [d2, m2] = tm(bis || isoVon(tagNr(von) + 6)); return m1 === m2 ? `${d1}.–${d2}.${m2}.` : `${d1}.${m1}.–${d2}.${m2}.`; };
+const relName = von => {
+  const i = Math.max(0, Math.round((montagHeute - tagNr(von)) / 7));
+  return i === 0 ? (wtag >= 5 ? 'Dieses Wochenende' : 'Diese Woche') : i === 1 ? 'Voriges' : i === 2 ? 'Vorvoriges' : `Vor ${i} Wochen`;
+};
+const EINZELN = 5; // so viele Wochen bekommen einen eigenen Knopf, alles davor steht unter „Älter“
+const sichtbar = new Set(LISTE.map(a => a.id));
+const alleVon = [...new Set(Object.entries(VERLAUF).filter(([id]) => sichtbar.has(id))
+  .flatMap(([, a]) => (a.wochen || []).map(w => w.von)))].sort().reverse();
+const WOCHEN = alleVon.slice(0, EINZELN).map(von => ({ key: von, von: [von], name: relName(von), datum: spanne(von) }));
+if (alleVon.length > EINZELN) {
+  const rest = alleVon.slice(EINZELN), [d, m] = tm(isoVon(tagNr(rest[0]) + 6));
+  WOCHEN.push({ key: 'aelter', von: rest, name: 'Älter', datum: `bis ${d}.${m}.` });
+}
+const eintraege = (id, w) => ((VERLAUF[id] && VERLAUF[id].wochen) || []).filter(x => w.von.includes(x.von));
+const ersteWoche = id => ((VERLAUF[id] && VERLAUF[id].wochen) || []).map(x => x.von).sort()[0] || null;
+// „Neu“-Plakette: App hat einen Eintrag in der laufenden Woche (Montag bis Sonntag)
+const DIESE = isoVon(montagHeute);
+const NEU = new Set(LISTE.filter(a => ((VERLAUF[a.id] && VERLAUF[a.id].wochen) || []).some(w => w.von === DIESE)).map(a => a.id));
+const offen = LISTE.flatMap(a => liste(a.brauche, 9).map(t => [a, t]));
+
+/* ---------- Bausteine ---------- */
+const FRISCH = {}; // frisch gelesene Versionen
+const verText = a => FRISCH[a.id] || a.ver;
+const punkte = (arr, klasse = '') => `<ul class="punkte${klasse ? ' ' + klasse : ''}">${arr.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`;
+const block = (titel, arr, klasse) => `<span class="etikett">${esc(titel)}</span>${punkte(arr, klasse)}`;
+const mini = a => `<span class="mini" style="${farbStil(a)}" aria-hidden="true"><svg viewBox="0 0 24 24" class="sym">${IKON[a.ikon] || IKON.idee}</svg></span>`;
+
+function kachel(a) {
+  const plak = (a.ver ? `<span class="plak" data-ver="${esc(a.id)}">${esc(verText(a))}</span>` : '') + (NEU.has(a.id) ? '<span class="plak neu">Neu</span>' : '');
+  return `<div class="kachel" style="${farbStil(a)}" data-id="${esc(a.id)}">
+    <a class="k-link" href="${esc(a.link)}"${a.extern ? ' rel="noopener"' : ''} aria-label="${esc(a.name)}${a.ver ? ', ' + esc(verText(a)) : ''}${NEU.has(a.id) ? ', neu diese Woche' : ''}${a.extern ? ', eigene Seite' : ''}">
+      <span class="k-sym" aria-hidden="true">${svg(IKON[a.ikon] || IKON.idee)}${a.extern ? `<span class="k-ext">${svg(S.ext)}</span>` : ''}</span>
+      <span class="k-fuss" aria-hidden="true"><span class="k-name">${esc(a.chip || a.name)}</span><span class="k-plak">${plak}</span></span>
+    </a>
+    <button class="k-info" type="button" data-info="${esc(a.id)}" aria-label="Mehr zu ${esc(a.name)}"><span>${svg(S.i)}</span></button>
+  </div>`;
+}
+
+/* ---------- Startseite: Gruppen-Chips und Kacheln ---------- */
+let gruppe = '';
+const eingabe = $('#suche');
+function zeichneChips() {
+  const da = Object.keys(GRUPPEN).filter(g => LISTE.some(a => gruppeVon(a) === g));
+  $('#gruppen').innerHTML = da.map(g => {
+    return `<button type="button" class="chip" data-gruppe="${g}" aria-pressed="${gruppe === g}">${svg(S.zu)}${esc(GRUPPEN[g])}</button>`;
+  }).join('');
+}
+function zeichne() {
+  const worte = suchWorte(eingabe.value), sucht = worte.length > 0;
+  let html = '';
+  if (sucht) html = zeichneSuche(worte);
+  else {
+    const welche = gruppe ? [gruppe] : [...Object.keys(GRUPPEN), ''];
+    html = welche.map(g => {
+      const apps = LISTE.filter(a => gruppeVon(a) === g);
+      return apps.length ? `<section class="gruppe" aria-label="${esc(g ? GRUPPEN[g] : 'Weitere')}"><h2 class="g-titel">${esc(g ? GRUPPEN[g] : 'Weitere')}</h2><div class="gitter">${apps.map(kachel).join('')}</div></section>` : '';
+    }).join('');
+  }
+  $('#inhalt').innerHTML = html;
+  $('#leer').hidden = !!html;
+  $('#gruppen').querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', !sucht && b.dataset.gruppe === gruppe));
+}
+
+/* ---------- Suche: Kacheln der passenden Apps, darunter die Treffer in den Texten ---------- */
+const INDEX = LISTE.map(a => {
+  const zeilen = [], dazu = (tag, t, ziel) => t && zeilen.push({ tag, t, ziel, s: suchText(a.name + ' ' + t) });
+  dazu('', a.kurz);
+  liste(a.ausprobieren, 99).forEach(t => dazu('Probier aus', t));
+  liste(a.in_arbeit, 99).forEach(t => dazu('In Arbeit', t));
+  liste(a.brauche, 99).forEach(t => dazu('Brauche ich', t));
+  dazu('Werkzeug', a.wofuer);
+  ((VERLAUF[a.id] && VERLAUF[a.id].wochen) || []).forEach(w => liste(w.neu, 99).forEach(t => dazu(spanne(w.von, w.bis), t)));
+  if (a.id === 'synq' && WEGE_ZEIGEN) WEGE.forEach(w => zeilen.push({ tag: 'Wo finde ich', t: `${w.titel}: ${(w.neu || w.bisher).join(' › ')}`, ziel: 'finden',
+    s: suchText([a.name, w.titel, w.notiz, w.bisher.join(' '), (w.neu || []).join(' ')].join(' ')) }));
+  return { a, name: suchText([a.name, a.chip || '', a.adr || '', GRUPPEN[gruppeVon(a)] || ''].join(' ')), zeilen };
+});
+let ersterTreffer = null;
+function zeichneSuche(worte) {
+  const passt = s => worte.every(w => s.includes(w));
+  const namen = [], texte = [];
+  for (const x of INDEX) {
+    if (passt(x.name)) namen.push(x);
+    else { const z = x.zeilen.filter(z => passt(z.s)); if (z.length) texte.push([x, z]); }
+  }
+  ersterTreffer = namen[0] ? namen[0].a : null;
+  const apps = namen.map(x => x.a).concat(texte.map(([x]) => x.a));
+  if (!apps.length) return '';
+  const zeilen = texte.flatMap(([x, z]) => z.slice(0, 4).map(y => [x.a, y]));
+  return `<div class="gitter" style="margin-top:8px">${apps.map(kachel).join('')}</div>`
+    + (zeilen.length ? `<section class="treffer"><h2 class="g-titel">In den Texten</h2><ul>${zeilen.map(([a, y]) =>
+      `<li><a href="#${y.ziel || 'app=' + esc(a.id)}">${mini(a)}<span class="t-tx"><b>${esc(a.chip || a.name)}${y.tag ? ' · ' + esc(y.tag) : ''}</b>${esc(y.t)}</span>${svg(S.pfeil, 'pf')}</a></li>`).join('')}</ul></section>` : '');
+}
+
+/* ---------- Blätter: App, Was ist neu, Brauche ich von dir ---------- */
+const dlg = $('#blatt'), bKopf = $('#blatt-kopf'), bInhalt = $('#blatt-inhalt');
+const zuKnopf = `<button type="button" class="zu" data-zu aria-label="Schließen">${svg(S.zu)}</button>`;
+
+function blattApp(a, wege) {
+  const wochen = (VERLAUF[a.id] && VERLAUF[a.id].wochen) || [];
+  const neu = NEU.has(a.id);
+  // Ist die App in dieser Woche neu dazugekommen, steht das oben (Punkt „Neue App: …“ aus verlauf.json)
+  const neuApp = neu ? wochen.filter(w => w.von === DIESE).flatMap(w => liste(w.neu, 9)).find(p => /^Neue App\b/.test(p)) : null;
+  const probier = liste(a.ausprobieren, 9), probierListe = neuApp && !probier.includes(neuApp) ? [neuApp, ...probier] : probier;
+  const i = REIHE.indexOf(a), vor = REIHE[i - 1], nach = REIHE[i + 1];
+  bKopf.innerHTML = `${mini(a)}<div class="b-titel"><h2 id="blatt-titel">${esc(a.name)}</h2><div class="b-plak">${a.ver ? `<span class="ver" data-ver="${esc(a.id)}">${esc(verText(a))}</span>` : ''}${neu ? '<span class="ver neu">Neu diese Woche</span>' : ''}${gruppeVon(a) ? `<span class="ver alt">${esc(GRUPPEN[gruppeVon(a)])}</span>` : ''}</div></div>${zuKnopf}`;
+  bInhalt.innerHTML = `
+    <a class="oeffnen" href="${esc(a.link)}"${a.extern ? ' rel="noopener"' : ''}>Öffnen${svg(a.extern ? S.ext : S.rein)}</a>
+    ${a.adr ? `<div class="adr-zeile"><span class="adr">${esc(a.adr)}</span><button type="button" class="kopie" data-kopie="https://${esc(a.adr)}">${svg(S.kopie)}<span>Kopieren</span></button></div>` : ''}
+    ${a.kurz ? `<p class="b-kurz">${esc(a.kurz)}</p>` : ''}
+    ${probierListe.length ? block(neu ? 'Neu – probier aus' : 'Probier aus', probierListe) : ''}
+    ${liste(a.in_arbeit, 9).length ? block('In Arbeit', liste(a.in_arbeit, 9), 'leise') : ''}
+    ${liste(a.brauche, 9).length ? `<div class="bra">${block('Brauche ich von dir', liste(a.brauche, 9))}</div>` : ''}
+    ${istWerkzeug(a) ? `<p class="wz-notiz"><b>Werkzeug – nur nötig, wenn ich darum bitte.</b>${esc(a.wofuer || '')}</p>` : ''}
+    ${a.id === 'synq' && WEGE_ZEIGEN ? wegeBlock(wege) : ''}
+    <span class="etikett">Woche für Woche</span>
+    ${wochen.length ? `<ol class="strang">${wochen.map(w => `<li>
+      <div class="s-kopf"><b>${esc(relName(w.von))}</b><span class="datum">${esc(spanne(w.von, w.bis))}</span>${w.version ? `<span class="ver">${esc(w.version)}</span>` : ''}</div>
+      ${punkte(liste(w.neu, 9))}</li>`).join('')}</ol>` : '<p class="leer-text">Für diese App gibt es noch keinen Verlauf.</p>'}
+    <div class="blaettern">
+      <button type="button" data-geh="${vor ? 'app=' + esc(vor.id) : ''}" data-ersetzen${vor ? '' : ' disabled'}>‹ ${esc(vor ? vor.chip || vor.name : '')}</button>
+      <button type="button" data-geh="${nach ? 'app=' + esc(nach.id) : ''}" data-ersetzen${nach ? '' : ' disabled'}>${esc(nach ? nach.chip || nach.name : '')} ›</button>
+    </div>`;
+  dlg.style.cssText = farbStil(a);
+}
+function wegeBlock(offenHalten) {
+  const pfad = s => `<ol class="pfad">${s.map(x => `<li><span class="taste">${esc(x)}</span></li>`).join('')}</ol>`;
+  return `<details class="werk" id="finden"${offenHalten ? ' open' : ''}><summary>Wo finde ich was im Synquenzer?${svg(S.runter)}</summary><div class="innen">
+    <p class="hinweis">Steht auch in der App unter ≡ Menü › Wo finde ich …? Grün „ab 4.83“: der Weg mit dem neuen Import-Knopf.</p><div class="wege">`
+    + WEGE.map(w => `<div class="weg"><h3>${esc(w.titel)}</h3>
+      <div class="zeile">${w.neu ? '<span class="wann">bisher</span>' : ''}${pfad(w.bisher)}</div>
+      ${w.neu ? `<div class="zeile neu"><span class="wann neu">ab 4.83</span>${pfad(w.neu)}</div>` : ''}
+      ${w.notiz ? `<p class="notiz">${esc(w.notiz)}</p>` : ''}</div>`).join('') + '</div></div></details>';
+}
+
+function blattWoche(key) {
+  const i = Math.max(0, WOCHEN.findIndex(x => x.key === key)), w = WOCHEN[i];
+  bKopf.innerHTML = `<div class="b-titel"><h2 id="blatt-titel">Was ist neu</h2></div>${zuKnopf}`;
+  dlg.style.cssText = '';
+  if (!w) { bInhalt.innerHTML = '<p class="leer-text">Noch kein Verlauf eingetragen.</p>'; return; }
+  const mit = [], ohne = [];
+  for (const a of REIHE) {
+    const e = eintraege(a.id, w), seit = ersteWoche(a.id);
+    if (e.length) mit.push([a, e]);
+    else if (seit ? seit < w.von[w.von.length - 1] : i === 0) ohne.push(a); // nur Apps, die es da schon gab
+  }
+  bInhalt.innerHTML = `<div class="wochen">${WOCHEN.map(x => `<button type="button" class="wo" data-geh="woche=${esc(x.key)}" data-ersetzen aria-pressed="${x.key === w.key}"><b>${esc(x.name)}</b><small>${esc(x.datum)}</small></button>`).join('')}</div>
+    <p class="info">${esc(w.name)} · ${esc(w.datum)} · ${mit.length ? `Neues in ${mit.length} ${mit.length === 1 ? 'App' : 'Apps'}` : 'nichts Neues'}</p>
+    ${mit.map(([a, e]) => `<article class="w-app" style="${farbStil(a)}">
+      <a class="w-kopf" href="#app=${esc(a.id)}">${mini(a)}<b>${esc(a.name)}</b>${e.length === 1 && e[0].version ? `<span class="ver${i === 0 ? '' : ' alt'}">${i === 0 ? '' : 'damals '}${esc(e[0].version)}</span>` : ''}${svg(S.pfeil, 'pf')}</a>
+      ${e.length === 1 ? punkte(liste(e[0].neu, 9)) : e.map(x => block(`${spanne(x.von, x.bis)}${x.version ? ' · ' + x.version : ''}`, liste(x.neu, 9))).join('')}
+    </article>`).join('')}
+    ${ohne.length ? `<div class="ohne"><p>In dieser Woche ohne Neues:</p><div>${ohne.map(a => `<a href="#app=${esc(a.id)}">${mini(a)}${esc(a.chip || a.name)}</a>`).join('')}</div></div>` : ''}`;
+}
+
+function blattBrauche() {
+  bKopf.innerHTML = `<div class="b-titel"><h2 id="blatt-titel">Brauche ich von dir</h2></div>${zuKnopf}`;
+  dlg.style.cssText = '';
+  bInhalt.innerHTML = `<ul class="br-liste">${offen.map(([a, t]) => `<li><a href="#app=${esc(a.id)}" data-spring=".bra">${mini(a)}<span class="br-tx"><b>${esc(a.chip || a.name)}</b>${esc(t)}</span>${svg(S.pfeil, 'pf')}</a></li>`).join('')}</ul>`;
+}
+
+/* ---------- Adresse (#…) ↔ Blatt. Zurück-Geste schließt das Blatt. ---------- */
+function ausHash() {
+  const h = decodeURIComponent(location.hash.slice(1)); let m;
+  if ((m = h.match(/^app=([\w-]+)$/)) && LISTE.some(a => a.id === m[1])) return { art: 'app', id: m[1] };
+  if (h === 'finden' && WEGE_ZEIGEN && LISTE.some(a => a.id === 'synq')) return { art: 'app', id: 'synq', wege: true };
+  if (h === 'neu' || h === 'woche') return { art: 'woche', key: WOCHEN[0] && WOCHEN[0].key };
+  if ((m = h.match(/^woche=([\w-]+)$/)) && WOCHEN.some(w => w.key === m[1])) return { art: 'woche', key: m[1] };
+  if (h === 'brauche' && offen.length) return { art: 'brauche' };
+  return null;
+}
+let gezeigt = '', springen = null, geoeffnetUm = 0, zuTimer = 0;
+function zeige() {
+  const z = ausHash(), k = z ? JSON.stringify(z) : '';
+  if (k === gezeigt && (!z || dlg.open)) return;
+  gezeigt = k;
+  if (!z) { schliesseSichtbar(); return; }
+  if (z.art === 'app') blattApp(LISTE.find(a => a.id === z.id), z.wege);
+  else if (z.art === 'woche') blattWoche(z.key);
+  else blattBrauche();
+  clearTimeout(zuTimer); dlg.classList.remove('geht');
+  if (!dlg.open) { dlg.showModal(); geoeffnetUm = performance.now(); }
+  const ziel = (springen && $(springen, dlg)) || (z.wege && $('#finden', dlg));
+  springen = null;
+  if (ziel) ziel.scrollIntoView({ block: 'start' }); else dlg.scrollTop = 0;
+  // Fokus auf das Blatt selbst, nicht auf den ersten Knopf (sonst springt die Tastatur-Markierung)
+  dlg.focus({ preventScroll: true });
+  bKopf.classList.toggle('schatten', dlg.scrollTop > 4);
+}
+function schliesseSichtbar() {
+  if (!dlg.open || dlg.classList.contains('geht')) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still) { dlg.close(); return; }
+  dlg.classList.add('geht');
+  zuTimer = setTimeout(() => { dlg.classList.remove('geht'); dlg.close(); }, 170);
+}
+// Neues Blatt: eigener Schritt im Verlauf (Zurück schließt es). ersetzen = im offenen Blatt blättern ohne neuen Schritt.
+function geh(h, ersetzen) {
+  if (location.hash.slice(1) === h) { zeige(); return; }
+  const tiefe = (history.state && history.state.blatt) || 0;
+  if (ersetzen && dlg.open) history.replaceState({ blatt: tiefe }, '', '#' + h);
+  else history.pushState({ blatt: tiefe + 1 }, '', '#' + h);
+  zeige();
+}
+function schliessen() {
+  const tiefe = (history.state && history.state.blatt) || 0;
+  if (tiefe > 0) history.go(-tiefe); // zurück bis vor das erste Blatt – popstate schließt
+  else { history.replaceState(null, '', location.pathname + location.search); zeige(); }
+}
+addEventListener('popstate', zeige);
+addEventListener('hashchange', zeige);
+dlg.addEventListener('cancel', e => { e.preventDefault(); schliessen(); });
+dlg.addEventListener('click', e => { if (e.target === dlg && performance.now() - geoeffnetUm > 350) schliessen(); });
+dlg.addEventListener('scroll', () => bKopf.classList.toggle('schatten', dlg.scrollTop > 4), { passive: true });
+
+/* ---------- Bedienung ---------- */
+let langOffen = false, druck = null;
+// Nach langem Drücken: Klick und Kontextmenü, die noch zu diesem Finger gehören, verschlucken – sonst trifft das Loslassen
+// das eben geöffnete Blatt (Öffnen-Knopf oder abgedunkelter Rand). Neues Aufsetzen oder eine Taste setzt das zurück.
+addEventListener('pointerdown', () => { langOffen = false; }, true);
+addEventListener('keydown', () => { langOffen = false; }, true);
+addEventListener('click', e => { if (langOffen) { langOffen = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+addEventListener('contextmenu', e => { if (langOffen) e.preventDefault(); }, true);
+// Manche Handy-Browser zeigen das Eindrücken (:active) nur, wenn es irgendwo einen touchstart-Empfänger gibt
+addEventListener('touchstart', () => {}, { passive: true });
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-zu]')) { schliessen(); return; }
+  const info = e.target.closest('[data-info]'); if (info) { geh('app=' + info.dataset.info); return; }
+  const chip = e.target.closest('.chip');
+  if (chip) { gruppe = gruppe === chip.dataset.gruppe ? '' : chip.dataset.gruppe; eingabe.value = ''; zeichne(); return; }
+  const kopie = e.target.closest('[data-kopie]'); if (kopie) { kopiere(kopie); return; }
+  const s = e.target.closest('[data-spring]'); if (s) springen = s.dataset.spring;
+  const l = e.target.closest('a[href^="#"]'); if (l) { e.preventDefault(); geh(l.getAttribute('href').slice(1)); return; }
+  const b = e.target.closest('button[data-geh]'); if (b && b.dataset.geh) geh(b.dataset.geh, b.hasAttribute('data-ersetzen'));
+});
+// Lange drücken auf eine Kachel = Info-Blatt (wie auf dem Home-Bildschirm)
+$('#inhalt').addEventListener('pointerdown', e => {
+  const k = e.target.closest('.k-link'); if (!k || e.button > 0) return;
+  const id = k.parentElement.dataset.id, x = e.clientX, y = e.clientY;
+  clearTimeout(druck && druck.t);
+  druck = { x, y, t: setTimeout(() => { druck = null; langOffen = true; geh('app=' + id); }, 480) };
+});
+const loslassen = () => { if (druck) { clearTimeout(druck.t); druck = null; } };
+addEventListener('pointermove', e => { if (druck && Math.hypot(e.clientX - druck.x, e.clientY - druck.y) > 10) loslassen(); }, { passive: true });
+['pointerup', 'pointercancel'].forEach(t => addEventListener(t, loslassen, { passive: true, capture: true }));
+addEventListener('scroll', loslassen, { passive: true, capture: true });
+$('#inhalt').addEventListener('contextmenu', e => {
+  const k = e.target.closest('.k-link'); if (!k) return;
+  e.preventDefault(); loslassen();
+  if (!dlg.open) { langOffen = true; geh('app=' + k.parentElement.dataset.id); }
+});
+eingabe.addEventListener('input', () => { gruppe = ''; zeichne(); });
+eingabe.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && eingabe.value) { eingabe.value = ''; zeichne(); }
+  if (e.key === 'Enter') { if (ersterTreffer) location.href = ersterTreffer.link; else eingabe.blur(); }
+});
+$('#neu-knopf').addEventListener('click', () => geh('neu'));
+
+async function kopiere(knopf) {
+  const text = knopf.dataset.kopie, tx = knopf.querySelector('span');
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+    try { const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0';
+      dlg.append(t); t.select(); ok = document.execCommand('copy'); t.remove(); } catch (e2) {}
+  }
+  if (!ok) { const sel = getSelection(), r = document.createRange(); r.selectNodeContents(knopf.previousElementSibling); sel.removeAllRanges(); sel.addRange(r); }
+  knopf.querySelector('svg').outerHTML = svg(ok ? S.haken : S.kopie);
+  tx.textContent = ok ? 'Kopiert' : 'Markiert';
+  clearTimeout(knopf._t); knopf._t = setTimeout(() => { if (knopf.isConnected) { knopf.querySelector('svg').outerHTML = svg(S.kopie); tx.textContent = 'Kopieren'; } }, 1600);
+}
+
+/* ---------- Einmal aufbauen: Brauche-Zeile, Neu-Zahl, Chips, Kacheln, Fuß ---------- */
+if (offen.length) {
+  const apps = [...new Set(offen.map(([a]) => a.chip || a.name))];
+  const b = $('#brauche');
+  b.innerHTML = `${svg(S.achtung)}<span class="b-text"><strong>Brauche ich von dir</strong><small>${esc(apps.join(' · ').replace(/­/g, ''))}</small></span><span class="zahl">${offen.length}</span>${svg(S.pfeil, 'pf')}`;
+  b.setAttribute('aria-label', `Brauche ich von dir: ${offen.length}`);
+  b.hidden = false;
+}
+if (NEU.size) { $('#neu-zahl').textContent = NEU.size; $('#neu-zahl').hidden = false; $('#neu-knopf').setAttribute('aria-label', `Was ist neu: ${NEU.size} Apps diese Woche`); }
+zeichneChips();
+zeichne();
+{
+  const stand = [DATEN.apps && DATEN.apps.stand, DATEN.verlauf && DATEN.verlauf.stand].filter(Boolean).sort().pop();
+  if (stand) { const [d, m] = tm(stand); $('#fuss').textContent = `Stand: ${d}.${m}.${stand.slice(0, 4)} · Die Versionen liest die Seite beim Öffnen frisch aus den Apps.`; }
+}
+zeige();
+
+// Hell / Dunkel: Auto → Hell → Dunkel (pro Gerät gemerkt)
+const THEMEN = ['auto', 'light', 'dark'], NAME = { auto: 'Auto', light: 'Hell', dark: 'Dunkel' }, TS = { auto: S.auto, light: S.hell, dark: S.dunkel };
+const FARBE_KOPF = { light: '#f6f4fb', dark: '#13111c' };
+const metas = [...document.querySelectorAll('meta[name="theme-color"]')], metaUrsprung = metas.map(m => m.content);
+let thema = 'auto';
+try { thema = localStorage.getItem('uebersicht.thema') || 'auto'; } catch (e) {}
+const setzeThema = t => {
+  thema = THEMEN.includes(t) ? t : 'auto';
+  if (thema === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', thema);
+  metas.forEach((m, i) => { m.content = thema === 'auto' ? metaUrsprung[i] : FARBE_KOPF[thema]; });
+  $('#thema').innerHTML = svg(TS[thema]);
+  $('#thema').title = NAME[thema];
+  $('#thema').setAttribute('aria-label', `Hell oder dunkel: ${NAME[thema]}`);
+};
+setzeThema(thema);
+$('#thema').addEventListener('click', () => { setzeThema(THEMEN[(THEMEN.indexOf(thema) + 1) % 3]); try { localStorage.setItem('uebersicht.thema', thema); } catch (e) {} });
+
+// Versionen frisch aus den Apps lesen – erst nach dem Zeichnen, klein (kopf: nur die ersten 16 KB), Fehler = bekannte Version bleibt
+async function liesVersion(a) {
+  const q = a.quelle;
+  if (!q) return;
+  try {
+    const r = await fetch(q.url, { cache: 'no-cache', headers: q.kopf ? { Range: 'bytes=0-16383' } : {} });
+    if (!r.ok) return;
+    const m = (await r.text()).match(q.muster);
+    if (!m) return;
+    FRISCH[a.id] = (q.vor || '') + m[1];
+    document.querySelectorAll(`[data-ver="${a.id}"]`).forEach(el => { el.textContent = FRISCH[a.id]; el.title = 'frisch gelesen'; el.dataset.frisch = '1'; });
+    document.querySelectorAll(`.kachel[data-id="${a.id}"] .k-link`).forEach(el => { el.setAttribute('aria-label', el.getAttribute('aria-label').replace(/^([^,]+), [^,]+/, `$1, ${FRISCH[a.id]}`)); });
+  } catch (e) { /* offline oder gesperrt: bekannte Version bleibt stehen */ }
+}
+const spaeter = window.requestIdleCallback || (f => setTimeout(f, 300));
+spaeter(() => LISTE.forEach(liesVersion), { timeout: 1500 });
+</script>
+</body>
+</html>

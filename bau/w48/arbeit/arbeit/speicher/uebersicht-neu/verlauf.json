@@ -1,0 +1,668 @@
+{
+  "stand": "2026-11-29",
+  "hinweis": "Je App und Woche (Montag bis Sonntag), neueste Woche zuerst. Version = Stand am Ende der Woche. Nur belegte Änderungen (Git-Verlauf und Änderungslisten).",
+  "apps": {
+    "synq": {
+      "name": "Synquenzer",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "4.98.0",
+          "neu": [
+            "MS 2000: Original-Bedienfeld als zusätzliche Ansicht (Reiter ORIGINAL)",
+            "MS 2000: Filter 2 und Verzerrer brauchen deutlich weniger Rechenzeit",
+            "Vocoder-Klänge klingen auch ohne Mikrofon",
+            "Ensemble-Klänge gleich laut",
+            "Kein Knacken mehr beim Umschalten",
+            "MS 2000: Verzerrer „Falter“ braucht nur noch etwa so viel Rechenzeit wie „hart“",
+            "Gesang-Fähnchen jetzt auch beim normalen ▶ in Matrix, Loop und Song: jede Runde ab Vorlauf",
+            "Magnet „Loop-Ende minus Vorlauf“ für das Ende-Fähnchen",
+            "MS 2000: Filter 2, Routing, Verzerrer, Hüllkurve 3, Formant (a-e-i-o-u), bis 8 Stimmen",
+            "Gesang-Fähnchen: Ende bis ans Wellenform-Ende, ▶ spielt den Bereich in Schleife mit Vorlauf",
+            "Gesang-Auftakt läuft im Loop mit, Fähnchen zum Verschieben",
+            "Retro-Klänge mit eigener Synth-Platte",
+            "Kompakt-Sammlung mit kleiner Platte und Programm-Knopf",
+            "Klangkorn-Seite, Arp-Gate bis 200 %, Drum-Einzelspur mit Locks, eigene Farben für Spur 9–16"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "4.82.0",
+          "neu": [
+            "Gesang startet auf der 1 – was du im Vorzähler singst, bleibt drin",
+            "Gesang quantisieren ohne Stottern, Bereinigen und Chor mit einem Tipp",
+            "DAW-Projekt öffnen: Spuren, Klänge und Drums kommen gleich mit",
+            "Bis 16 Spuren live",
+            "Chor als Einzelstücke für deine DAW"
+          ]
+        },
+        {
+          "von": "2026-11-09",
+          "bis": "2026-11-15",
+          "version": "4.75.0",
+          "neu": [
+            "Gesang reinigen: Plopps, Klicks, Brummen und Atmer weg",
+            "Neue Spektral-Seite: Lied in Drums, Bass und Rest zerlegen, Noten finden",
+            "Gesang bearbeiten wie Noten – Silben sitzen auf dem Taktstrich",
+            "Audio und MIDI laden: Tempo, Takt und Songteile werden erkannt",
+            "Drum-Spur in Einzelspuren, Songteil transponieren"
+          ]
+        },
+        {
+          "von": "2026-11-02",
+          "bis": "2026-11-08",
+          "version": "4.54.0",
+          "neu": [
+            "Begleiter: eine Band spielt live zu deinen Akkorden",
+            "JAM: FILL-Taste und Leiste mit Stottern, Filter und Blende",
+            "Remix: deine Noten in vielen Stilen, mit passendem Rhythmus und Klang",
+            "Mix und Master auf Knopfdruck",
+            "Video-Vorschau beim Komponieren, Video mit Ton auf dem Handy"
+          ]
+        },
+        {
+          "von": "2026-10-26",
+          "bis": "2026-11-01",
+          "version": "4.41.0",
+          "neu": [
+            "Neuer Drum-Synth mit Editor, Programmen und Kits",
+            "Video aus dem Song – mit Ton, zeigt die echte App",
+            "Chor auf Knopfdruck, Songtext wird von selbst erkannt",
+            "Gesangsspur: einsingen, Takes, Overdub, säubern",
+            "Analog-Synth mit Arpeggiator, Vocoder und 128 Klängen"
+          ]
+        },
+        {
+          "von": "2026-10-19",
+          "bis": "2026-10-25",
+          "version": "4.9.0",
+          "neu": [
+            "Neuer Analog-Synth mit eigenem Bedienfeld",
+            "Songteile an jeden Taktstrich ziehen",
+            "Eine Skala: schiefe Töne rücken in die Tonart",
+            "Singen wird zu Noten",
+            "8 Spuren und 8 Szenen, online speichern und zu zweit an Songs arbeiten"
+          ]
+        },
+        {
+          "von": "2026-10-12",
+          "bis": "2026-10-18",
+          "version": "3.11.1",
+          "neu": [
+            "FM-Synth mit 6 Operatoren und eigenem FM-Feld",
+            "Drum-Synth mit 7 Kits und Song-Modus",
+            "Noten-Editor und Drum-Schrittraster",
+            "Rückgängig, und Projekte speichern sich selbst",
+            "Erste Fassung: Clip-Matrix, Transponieren mit der Tastatur"
+          ]
+        }
+      ]
+    },
+    "wall": {
+      "name": "The Wall – Ablage",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "v11",
+          "neu": [
+            "Alle Fassungen v5 bis v11 oben auf der Seite zum Durchhören",
+            "v11: Stimme offener, pumpt kaum noch, Terzen nach den Akkorden",
+            "„Open your eyes“ sauber herausgerechnet",
+            "Gesang-Werkstatt 2 mit v11"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "v10",
+          "neu": [
+            "Gesang-Werkstatt: Silben auf der Welle, v7 und v10 vergleichen, Stellen markieren",
+            "v10: Gesang gereinigt, Strophe 2 neu, Hall kleiner",
+            "DAW-Projekt v8 in einer Datei, Master-Varianten zum Durchschalten",
+            "DAW-Projekt v7 mit trockenen Spuren und Terzstimmen",
+            "Alles zum Laden: Master, Gesang, Einzelspuren, Noten, Notenvideo"
+          ]
+        }
+      ]
+    },
+    "mischpult": {
+      "name": "Mischpult",
+      "wochen": [
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "0.2",
+          "neu": [
+            "Neue App: Spuren aus der DAW mischen und mastern – auf dem Gerät",
+            "Mischrezept zum Nachbauen in der DAW",
+            "Messwerte zum Auswerten schicken – ohne Ton",
+            "Kalibrier-Modus"
+          ]
+        }
+      ]
+    },
+    "tonpost": {
+      "name": "Ton-Post",
+      "wochen": [
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "Stand 16.11.2026",
+          "neu": [
+            "Neue App: Spuren und Mixdown sicher hochladen",
+            "Privater Speicher – nach dem Abholen gelöscht"
+          ]
+        }
+      ]
+    },
+    "mv": {
+      "name": "Mein Vorteil",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "Fassung 15",
+          "neu": [
+            "Alle 3,99-€-Filme je Genre, Boxen, Most Wanted, Staffeln für 4,99 €, Adventskalender, Musik",
+            "Deine Sammlung: Filme, die du schon hast, werden erkannt – auch mit abweichendem Jahr",
+            "Radar zeigt Lücken in 53 Filmreihen"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "Fassung 13",
+          "neu": [
+            "Merkliste für Produkte – Erinnerung genau am ersten Angebotstag",
+            "Neuer Reiter Woche: die stärksten Prospekt-Angebote je Markt, mit Bild",
+            "Nur Märkte in deiner Nähe",
+            "Filme für 3,99 € mit Filtern: Genre, Jahrzehnt, Schauspieler",
+            "Neu: Ausflüge und Aktionen, Nebenverdienst, Lokale mit Öffnungszeiten"
+          ]
+        },
+        {
+          "von": "2026-11-09",
+          "bis": "2026-11-15",
+          "version": "Fassung 3",
+          "neu": [
+            "Neuer Reiter Spartricks: 96 Tipps und ein Tipp des Tages",
+            "Neuer Reiter Essen: Aktionstage, Gratis-Essen, Abhol-Pizza, All-you-can-eat",
+            "Filme: für 3,99 €, Action und Thriller, Comedy – ohne Horror",
+            "Serien und Film-Boxen im Angebot",
+            "Deutschunterricht: Leute, die Hilfe mit Deutsch suchen"
+          ]
+        },
+        {
+          "von": "2026-11-02",
+          "bis": "2026-11-08",
+          "version": "Fassung 2",
+          "neu": [
+            "Neu: Filme und Serien im Angebot",
+            "Remix-Wettbewerbe und Aufrufe für Auftritte",
+            "Stellen für Deutschunterricht",
+            "Konzerte mit nächstem Termin – nur echte Auftritte",
+            "Neues dunkles Aussehen mit Hilfe beim Bewerben"
+          ]
+        },
+        {
+          "von": "2026-10-26",
+          "bis": "2026-11-01",
+          "version": "Fassung 1",
+          "neu": [
+            "Eine Seite für Angebote, Preisfehler, Vorteile und Konzerte",
+            "Jedes Angebot mit Preisvergleich: jetzt, regulär, üblich, Tiefstpreis",
+            "Preisfehler mit vorher und jetzt",
+            "Abgelaufenes verschwindet von selbst",
+            "Ehrliche Packungsgrößen und Preis pro Stück"
+          ]
+        }
+      ]
+    },
+    "atem": {
+      "name": "Atem",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.2.4",
+          "neu": [
+            "Summ-Atmung ohne Missverständnis: summen statt Luft anhalten",
+            "Bei einer Unterbrechung pausiert die Übung, „Weiter“ macht dort weiter",
+            "Klang & Vagus: Erklärseite mit Evidenz-Ampel, Klang-Atem, Beats, Summ-Atmung, Selbsthypnose"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "0.2.2",
+          "neu": [
+            "Gläserner Mensch mit leuchtender Lunge zeigt den Atem",
+            "Meditationen mit Stimme: Deutsch, Englisch, Arabisch, Italienisch",
+            "Leise Klang-Signale zum Mitzählen",
+            "Ziele, Fortschritt und Erinnerung",
+            "Übungen kurz, normal oder lang – auch mit eigener Musik"
+          ]
+        },
+        {
+          "von": "2026-11-09",
+          "bis": "2026-11-15",
+          "version": "0.1.2",
+          "neu": [
+            "Neue App: Atemübungen mit Figur zum Mitmachen",
+            "Training mit Anzeige der Runde",
+            "Aussagen mit geprüften Studien belegt"
+          ]
+        }
+      ]
+    },
+    "foto": {
+      "name": "Bildwerk",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.9.1",
+          "neu": [
+            "Masken wie in Lightroom: Himmel, Motiv, Pinsel, Verlauf",
+            "Kunstwerk auf einen Tipp",
+            "Tonwert-Wächter: nichts brennt mehr aus",
+            "Schärfe auf einen Tipp",
+            "Gestaffelte Schärfe, Licht & Schatten, Bereiche per Tipp, Haarfarbe, Hintergrund-Fokus, neue Oberfläche"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "0.5.0",
+          "neu": [
+            "Große Fotos öffnen ohne Warten",
+            "Braucht weniger Speicher"
+          ]
+        },
+        {
+          "von": "2026-11-09",
+          "bis": "2026-11-15",
+          "version": "0.4.0",
+          "neu": [
+            "Neue App: Fotos auf dem Gerät bearbeiten – Auto, Regler, Looks, Retusche, Zuschnitt",
+            "Mehrere Fotos auf einmal",
+            "Looks sauberer: kein Lichtrand, weniger Rauschen",
+            "Look „Intensiv“, Gesicht auffrischen auch bei mehreren Personen"
+          ]
+        }
+      ]
+    },
+    "ticke": {
+      "name": "Wie ich ticke",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.3.0",
+          "neu": [
+            "Dein Muster als Baum mit Verästelungen – jeder Ast mit Lerninhalt und Sprüngen zu verwandten Ästen",
+            "Alle Antworten jederzeit ändern – das Muster rechnet sofort neu",
+            "Keine Punkte, Prozente oder richtig/falsch mehr – Richtungen in Worten, beide Seiten gleichwertig",
+            "Alles Wissen in der App, keine Links nach draußen; neu: Denkweise-Fragen"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "0.2.1",
+          "neu": [
+            "Neues Spiel Entweder-oder – mit Kontroll- und Fangfragen",
+            "Profil zeigt auch seine Grenzen",
+            "Neue App: Fragebögen zu Persönlichkeit, Interessen und Tagesrhythmus",
+            "Text-Spiegel, „Was passt zu mir“ und Training"
+          ]
+        }
+      ]
+    },
+    "c2": {
+      "name": "Feinschliff",
+      "wochen": [
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "0.6.0",
+          "neu": [
+            "176 Übungen jetzt auf C1/C2-Niveau, zwei neue Lesetexte",
+            "Keine Eintipp-Übungen mehr: nur Auswählen, Sortieren, Zuordnen",
+            "Wünsche und Fehler direkt aus der App schicken",
+            "Üben ohne Internet, Stand als Datei sichern",
+            "Neue App: Grammatik, Hören, Lesen, Wortschatz, Quiz und Prüfung"
+          ]
+        }
+      ]
+    },
+    "kb": {
+      "name": "Kaninchenbau",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.2.2",
+          "neu": [
+            "Nach einer Antwort geht es automatisch zur nächsten Frage",
+            "Antworten korrigieren: ↶ in der Runde und „Ändern“",
+            "Prozent je Bereich und gesamt",
+            "„Dein Bau“ als Startseite, Lernen eigener Reiter",
+            "Defragmentieren: Antworten ordnen, Karte, Kern"
+          ]
+        },
+        {
+          "von": "2026-11-16",
+          "bis": "2026-11-22",
+          "version": "0.1.0",
+          "neu": [
+            "Neue App: zwei bunte Knöpfe finden heraus, was dich interessiert",
+            "12 Wissens-Äste, Stufen von Einsteiger bis Profi",
+            "Möhren als Belohnung",
+            "Baum mit Querverbindungen und echten Quellen"
+          ]
+        }
+      ]
+    },
+    "dmx": {
+      "name": "Deutsch mit Xander",
+      "wochen": [
+        {
+          "von": "2026-11-09",
+          "bis": "2026-11-15",
+          "version": "Fassung 888",
+          "neu": [
+            "Übungen öffnen beim ersten Mal schneller"
+          ]
+        },
+        {
+          "von": "2026-11-02",
+          "bis": "2026-11-08",
+          "version": "Fassung 887",
+          "neu": [
+            "Livestream und Chat ohne Hänger, auch wenn viele schreiben",
+            "Klassenzimmer betreten geht flüssiger",
+            "Profilfotos laden nur einmal"
+          ]
+        },
+        {
+          "von": "2026-10-26",
+          "bis": "2026-11-01",
+          "version": "Fassung 886",
+          "neu": [
+            "Seite startet schneller – zuerst aus dem Speicher",
+            "„Über mich“ und offene Räume sofort da",
+            "Wissen lädt im langsamen Netz viel schneller"
+          ]
+        },
+        {
+          "von": "2026-10-19",
+          "bis": "2026-10-25",
+          "version": "Fassung 885",
+          "neu": [
+            "Wenn der Server bremst, bleibt die Seite ruhig und du bleibst angemeldet",
+            "Nach einer Sperre ist dein Profil schnell wieder da"
+          ]
+        },
+        {
+          "von": "2026-10-12",
+          "bis": "2026-10-18",
+          "version": "Fassung 884",
+          "neu": [
+            "Ton im Chat kommt nach einem Verbindungsabbruch wieder",
+            "Diktat ist hörbar",
+            "Im Klassenzimmer sehen alle dasselbe"
+          ]
+        },
+        {
+          "von": "2026-10-05",
+          "bis": "2026-10-11",
+          "version": "Fassung 883",
+          "neu": [
+            "Schönere Zoo-Tiere",
+            "Die große Glocke in der Stadt klingt klar und klingt aus",
+            "Aussprache-Prüfung bei z, s und sch genauer",
+            "Tafel: Ordner und Schieber für Bilder"
+          ]
+        },
+        {
+          "von": "2026-09-28",
+          "bis": "2026-10-04",
+          "version": "Fassung 881",
+          "neu": [
+            "Erste Tier-Szene: Tiere der Savanne",
+            "Städte wieder mit ihren echten Spezialitäten",
+            "Ruhigerer Start, Übungen laden erst beim Öffnen"
+          ]
+        }
+      ]
+    },
+    "songs": {
+      "name": "Meine Songs",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "",
+          "neu": [
+            "Neue App: Meine Songs – alle Songs zum Mastern mit Stand und deinem Lautheits-Ziel"
+          ]
+        }
+      ]
+    },
+    "gesang": {
+      "name": "Gesangstrainer",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.2.1",
+          "neu": [
+            "Übung macht nach einer Unterbrechung an derselben Stelle weiter",
+            "Mikrofon verbindet sich nach einer Störung neu",
+            "Atemübung wertet nur das Ausatmen",
+            "Geführtes Einsingen mit Takt, Vorsingen → Nachsingen und Prozent-Rückmeldung",
+            "Neue App: Vokal-Übungen aus deinen Liedtexten, Lernweg je Songteil, Warm-up und Stimmlage – alles auf deinem Gerät"
+          ]
+        }
+      ]
+    },
+    "scanner": {
+      "name": "Noten-Scanner",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "",
+          "neu": [
+            "Scanner jetzt in der Klavier-App: Zeile für Zeile scharf gelesen, Takte geprüft, unsichere zweimal nachgelesen, Korrektur je Takt",
+            "Neue App: Notenfoto → MusicXML und MIDI"
+          ]
+        }
+      ]
+    },
+    "erfinder": {
+      "name": "Erfinder-Check",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "",
+          "neu": [
+            "Neue App: Wer war's wirklich? 139 Erfindungen mit Zeitleiste"
+          ]
+        }
+      ]
+    },
+    "weltkueche": {
+      "name": "Weltküche",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "Fassung 5",
+          "neu": [
+            "Mikronesien: Gerichte mit weiteren Quellen zum Nachprüfen",
+            "Alle 308 Gerichte mit Quellen geprüft: 93 Angaben berichtigt, 14 unbelegte gestrichen",
+            "Neue App: 194 Länder, 296 Nationalgerichte mit Ur-Rezept, Portionsrechner und Kochmodus"
+          ]
+        }
+      ]
+    },
+    "koran": {
+      "name": "Koran im Faktencheck",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.4",
+          "neu": [
+            "Vier neue Dossiers: älteste Schriften, Religionsvergleich, Vorgeschichte, Wissen der Antike – auch in der Suche",
+            "Arabische Fassung durchgesehen und geprüft",
+            "Netz: Arten der Verknüpfungen berichtigt",
+            "Arabische Ansicht mit Mushaf-Schrift umschaltbar: Āya, Juzʾ, Ḥizb, Seite und Sprungfeld",
+            "Farbige Randstreifen je Art der Anmerkung, mit Legende",
+            "Widerspruchs-Netz mit Sprung-Chips und Rückweg",
+            "Fokus auf den Koran: Thesen unter „Themen“ statt eigenem Reiter",
+            "Neue App: ganzer Koran mit eigener Übersetzung, Einordnung und 16 Themen"
+          ]
+        }
+      ]
+    },
+    "rom": {
+      "name": "Rom",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1",
+          "neu": [
+            "Neue App: Geschichte mit Zeitstrahl und Quiz, 67 Orte, 3 Spaziergänge, Geheimtipps"
+          ]
+        }
+      ]
+    },
+    "garfield": {
+      "name": "Garfield – Fan-Lexikon",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Neue Seite: Fan-Lexikon zu Garfield mit 14 Bereichen",
+            "Suche, Merken und Offline-Nutzung"
+          ]
+        }
+      ]
+    },
+    "alf": {
+      "name": "ALF – Fan-Lexikon",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Neue Seite: Fan-Lexikon zu ALF mit 14 Bereichen",
+            "Folgen, Darsteller und wo man die Serie heute sieht"
+          ]
+        }
+      ]
+    },
+    "achtziger": {
+      "name": "Serien der 80er",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Neue Seite: 68 Serien der 80er mit Filter nach Genre und Verfügbarkeit",
+            "Knopf „Verfügbarkeit prüfen“ je Serie"
+          ]
+        }
+      ]
+    },
+    "weihnachten": {
+      "name": "Weihnachtszeit",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "5",
+          "neu": [
+            "Neue App: Adventskranz brennt nach Datum, Adventskalender mit 24 Türchen",
+            "Bräuche aus 34 Ländern",
+            "Gedichte, Rezepte und Lied-Geschichten",
+            "Klaviernoten: 14 eigene Klaviersätze zum Abspielen, Originale offiziell verlinkt",
+            "Noten „Original und heute“ zum Mitlesen beim Abspielen"
+          ]
+        }
+      ]
+    },
+    "bimbambino": {
+      "name": "Bim Bam Bino – Fanseite",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Neue Seite: Bim Bam Bino mit 10 Bereichen",
+            "188 Serien-Titel mit Filter Tele 5 / Kabel 1",
+            "Erinnerungshilfe „Weißt du noch?“"
+          ]
+        }
+      ]
+    },
+    "gral": {
+      "name": "Heiliger Gral",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Erste Fassung: 21 Bereiche mit je dem besten Allround-Produkt",
+            "Preis-Leistung, Geheimtipp und ehrliche Vergleiche je Kategorie",
+            "Suche und Merkliste, läuft auch offline"
+          ]
+        }
+      ]
+    },
+    "umdieecke": {
+      "name": "Um die Ecke",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Erste Fassung: 410 Kniffe in 13 Kapiteln",
+            "Finder „Ich brauche …“ und Spar-Rechner",
+            "Gefährliches nur als „Finger weg – warum“"
+          ]
+        }
+      ]
+    },
+    "hits": {
+      "name": "Hit-Archiv",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0",
+          "neu": [
+            "Erste Fassung: 1625 Hits in sieben Jahrzehnten",
+            "Kauf-Stufen Original → nächstes Original → Compilation",
+            "Merkliste „Will ich kaufen“ und „Habe ich“"
+          ]
+        }
+      ]
+    }
+  }
+}

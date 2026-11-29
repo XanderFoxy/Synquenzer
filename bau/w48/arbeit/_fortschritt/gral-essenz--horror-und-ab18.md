@@ -25,3 +25,8 @@ Nächster Schritt TEIL B: ab18-*.json lesen; (1) laut-Presse-Markierung, (2) Bil
 - TEIL B Analyse: ab18-Dateien haben KEINE bild-Felder und keine Produkt-Links (nur kaufen/quellen je Kategorie). Keine Porno-Domains in Links. Kandidaten für "laut Presse": _horror/ab18_kandidaten.txt
   Plan: (1) Inline "laut Presse (Quelle)" + quellen.art setzen; (2) je Gerät Link {"shop":"Foto beim Hersteller (offizielle Produktseite)"} – URLs per WebSearch belegen; Puppen: bewusst KEIN Hersteller-Link (Seiten ungeprüft, 184l-Risiko) + Hinweis; (3) Freihand-Kategorie umbauen; (4) Video-Sync-Formulierungen neutral.
   Baustein: _horror/ab18_hersteller_links.json (gefundene URLs), _horror/ab18_patch.py
+- (2) Netz: Herstellerseiten gesperrt (ENOTFOUND hotoctopuss.com), WebSearch indexiert Herstellerseiten nicht. NICHT weiter probieren.
+  Entscheidung: Hersteller-Knopf nur mit belegter Domain: Lelo Hugo 2 -> sites.google.com/lelo.com/leloassets/for-men/hugo-2 (Produktseite);
+  Startseiten (aus Daten belegt): arcwave.com, we-vibe.com, satisfyer.com (erotik-ab18), lovense.com, kiiroo.com, www.electrastim.com (Trustpilot-Domains), thehandy.com (Notiz) + ElectraStim-Katalog-PDF.
+  Rest: kein Knopf, offener Punkt. Puppen: bewusst keine Hersteller-Links.
+Nächster Schritt: (3) Preise Halterungen per WebSearch (Fleshlight Shower Mount, Flight Adapter, Quickshot Adapter, Lovense Grip-Kit, Zero Mount, Liberator Whammy)
