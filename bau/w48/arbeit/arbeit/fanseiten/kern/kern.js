@@ -46,6 +46,7 @@
     x: '<path d="M6 6l12 12M18 6L6 18"/>',
     warnung: '<path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.1"/>'
   };
+  if (START.symbole) Object.keys(START.symbole).forEach(function (k) { SYM[k] = START.symbole[k]; }); // eigene Symbole des Themas
   function sym(n, cls) { return '<svg class="sym' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (SYM[n] || SYM.stern) + '</svg>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function $(s, e) { return (e || document).querySelector(s); }
@@ -143,7 +144,7 @@
     var lang = (c.text || '').length > (opt.zl ? 330 : 260);
     var f = !opt.filter ? '' : c.f || (opt.filter === 'plakette' && c.plakette ? c.plakette.t : opt.filter === 'chips' && c.chips && c.chips[0] ? c.chips[0].t : '');
     var h = '<article class="karte" id="a-' + esc(c.id) + '"' + (f ? ' data-f="' + esc(f) + '"' : '') + '>';
-    h += bilderHtml(c.bilder);
+    h += c.bilder && c.bilder.length ? bilderHtml(c.bilder) : c.ersatz ? ersatzHtml(c.ersatz) : '';
     h += '<div class="karte-kopf"><div>' + (c.jahr ? '<span class="zl-jahr">' + esc(c.jahr) + '</span>' : '') +
       (titel ? '<h3>' + esc(titel) + '</h3>' : '') + (c.unter ? '<p class="unter">' + esc(c.unter) + '</p>' : '') + '</div>' + merkKnopf(c.id, merkT) + '</div>';
     var chips = (c.plakette ? plakette(c.plakette) : '') + (c.chips || []).map(function (x) { return x.ton ? plakette(x) : '<span class="chip">' + esc(x.t) + '</span>'; }).join('');
@@ -157,6 +158,11 @@
     if (c.links) h += linksHtml(c.links);
     h += quellenHtml(c.q);
     return h + '</article>';
+  }
+  function ersatzHtml(e) {
+    return '<div class="ersatz-bild" aria-hidden="true"><svg viewBox="0 0 120 90"><rect x="6" y="6" width="108" height="78" rx="18" class="eb-rahmen"/>' +
+      '<rect x="16" y="14" width="88" height="62" rx="12" class="eb-schirm"/><circle cx="60" cy="38" r="13" class="eb-figur"/>' +
+      '<path d="M34 76c2-14 12-21 26-21s24 7 26 21z" class="eb-figur"/></svg><b>' + esc(e.k || '') + '</b>' + (e.t ? '<small>' + esc(e.t) + '</small>' : '') + '</div>';
   }
   function linksHtml(links) {
     return '<div class="links">' + links.map(function (l) {
@@ -418,8 +424,13 @@
     var w = START.wusstest; if (!w || !w.length) return '';
     var i; do { i = Math.floor(Math.random() * w.length); } while (w.length > 1 && i === wkLetzt);
     wkLetzt = i;
-    var z = w[i].ziel.split('/');
-    return '<div class="wk-kopf">' + sym('birne') + 'Wusstest du?</div><p class="wk-text">' + esc(w[i].text) + '</p><div class="wk-knoepfe">' +
+    var x = w[i], z = x.ziel.split('/');
+    // Überschrift + vollständiger Text + Quelle (jede Karte hat seit 29.11. einen Titel; Ersatz: Bereich)
+    var q = (x.q || []).map(function (s) { return '<a href="' + esc(s.u) + '" target="_blank" rel="noopener noreferrer">' + esc(s.t) + '</a>'; }).join(' · ');
+    return '<div class="wk-kopf">' + sym('birne') + '<span>Wusstest du?</span>' + (x.bereich ? '<span class="wk-bereich">' + esc(x.bereich) + '</span>' : '') + '</div>' +
+      '<h3 class="wk-titel">' + (x.jahr ? '<span class="wk-jahr">' + esc(x.jahr) + '</span>' : '') + esc(x.titel || x.bereich || '') + '</h3>' +
+      '<p class="wk-text">' + esc(x.text) + '</p>' +
+      (q ? '<p class="wk-quelle">' + sym('kette') + '<span>Quelle: ' + q + '</span></p>' : '') + '<div class="wk-knoepfe">' +
       '<a class="knopf voll" href="#/b/' + esc(z[0]) + '/' + esc(z[1]) + '">Mehr dazu' + sym('weiter') + '</a>' +
       '<button class="knopf" data-act="wk">' + sym('mischen') + 'Noch eins</button></div>';
   }

@@ -35,3 +35,8 @@ Nächster Schritt: Recherche-JSON daten-roh/noten-gemeinfrei.json (>=20 Lieder, 
 - Commons-Lizenzen ueber de.wikipedia-API geholt -> _bau/klavier/roh-wiki/_commons_meta.json (Werkzeug commons_meta.py; en-API 429 -> de-API nehmen)
 - Fakten-Korrekturen fuer lieder_klavier.py offen: Kling Gloeckchen Text Enslin 1854, Melodie Urheber unbekannt (nicht Widmann); Ihr Kinderlein Text um 1808/10
 Nächster Schritt: WebSearch IMSLP/Mutopia-URLs bestaetigen, dann JSON schreiben
+## Stand 7
+- 14 Klavierdateien gebaut + Parsertest OK (neu: stille-nacht-original-klavier = Grubers Originalmelodie zweistimmig, D-Dur; RH 2 Stimmen)
+- Fakten korrigiert (Kling: Enslin 1854/Melodie unbekannt; Kinderlein: Text um 1808/10)
+- Bestaetigte URLs (WebSearch): IMSLP Nutcracker suite/ballet, Judas Maccabaeus HWV 63 (+ Datei Tochter Zion Ed.Kleemeyer), Festgesang WoO 9, Mozart K.265, Joy to the World (Mason), Kirkpatrick-Kategorie, Silcher "Alle Jahre wieder", Silcher Kinderlieder, Pierpont-Kategorie, Schulz-Kategorie; Mutopia: GruberFX-Liste, stille-orig (.ly/.pdf), First Noel id=1243, Es ist ein Ros id=1175, Adeste id=367; CPDL Category:Christmas
+Nächster Schritt: werkzeug/json_bauen.py -> daten-roh/noten-gemeinfrei.json
