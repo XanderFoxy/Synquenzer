@@ -123,7 +123,7 @@ K.append({
         "produkt": "Cubasis 3",
         "preis_ca_eur": 50,
         "preis_hinweis": "Einmalkauf ca. 50 €, regelmäßig 50 % im Angebot; Gratisversion Cubasis LE – Stand Nov 2026",
-        "warum": "Für einen einmaligen Preis eine echte Desktop-artige DAW: unbegrenzte Audio- und MIDI-Spuren, Mischpult mit Kanalzug und Sidechain, Audio-Time-Stretching, AUv3-Host – und es läuft auch auf dem iPhone und auf älteren iPads, auf denen Logic nicht startet.",
+        "warum": "Für einen einmaligen Preis gibt es eine echte Desktop-artige DAW: unbegrenzte Audio- und MIDI-Spuren, Mischpult mit Kanalzug und Sidechain, Audio-Time-Stretching und AUv3-Host. Sie läuft auch auf dem iPhone und auf älteren iPads, auf denen Logic nicht startet.",
         "einzigartig": {
             "was_nur_er_kann": "Vollwertige Mehrspur-DAW als Einmalkauf auf iPhone und iPad zugleich, mit Projektübergabe an Cubase am Rechner.",
             "gegenueber": "Logic für iPad gibt es nur im Abo und nur fürs iPad; NanoStudio 2 hat keine Audiospuren; GarageBand ist auf wenige Spuren-Funktionen beschränkt.",

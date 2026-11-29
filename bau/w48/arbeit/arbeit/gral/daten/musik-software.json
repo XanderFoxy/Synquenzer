@@ -1,0 +1,1432 @@
+{
+  "bereich": "Musik-Software",
+  "stand": "Nov 2026",
+  "hinweis": "Preise ca., Stand Nov 2026, ohne Gewähr; Links ohne Affiliate. iOS-Apps werden über den App Store verkauft, nicht über Amazon.",
+  "kategorien": [
+    {
+      "id": "daw-desktop",
+      "name": "DAW am Rechner (Mac/Windows)",
+      "warum_wichtig": "Die DAW ist das Herzstück: In ihr wird aufgenommen, arrangiert, gemischt – ein Wechsel später kostet Monate an Gewöhnung.",
+      "gral": {
+        "produkt": "Ableton Live 12 Suite (mit Gratis-Upgrade auf Live 13)",
+        "hersteller": "Ableton",
+        "preis_ca_eur": 599,
+        "preis_hinweis": "ca. 599 €, bis zum Erscheinen von Live 13 (Anfang 2027) 20 % günstiger (ca. 479 €), Upgrade auf Live 13 Suite inklusive – Stand Nov 2026",
+        "warum": "Live ist der Standard für elektronische Musik und Live-Auftritte: Die Session-Ansicht startet Clips frei und taktgenau, die Arrangement-Ansicht ist eine klassische Zeitleiste. Suite enthält alle Instrumente und Effekte, große Sound-Bibliothek, Stem-Trennung (seit 12.3) und Max for Live. Wer Live 12 jetzt kauft, bekommt Live 13 (Step-Sequencer, ARA 2, Drum Synth, Melodyne essential in Suite) gratis.",
+        "einzigartig": {
+          "was_nur_er_kann": "Max for Live ist fest eingebaut: eine komplette grafische Programmierumgebung, mit der man eigene Instrumente, Effekte und Sequencer direkt in der DAW baut oder aus tausenden Community-Geräten lädt.",
+          "gegenueber": "Logic, Cubase, FL Studio und Reaper haben keine eingebaute Patch-Programmierumgebung; Bitwigs The Grid ist ein Modularsystem, aber keine allgemeine Programmiersprache mit vergleichbar großer Geräte-Bibliothek.",
+          "beleg": "Ableton-Herstellerseite (Max for Live); Live-13-Ankündigung 10.11.2026 (DJ Mag, Beatportal)"
+        },
+        "links": [
+          {
+            "shop": "Ableton (Hersteller)",
+            "url": "https://www.ableton.com/de/live/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Ableton+Live+12+Suite"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Logic Pro (Mac, aktuell Version 13)",
+        "preis_ca_eur": 230,
+        "preis_hinweis": "einmalig ca. 230 € im Mac App Store (USA 199,99 $), alle Updates bisher kostenlos; alternativ im Abo Apple Creator Studio – Stand Nov 2026",
+        "warum": "Für einen Einmalpreis gibt es eine komplette Profi-DAW mit riesiger Instrumenten- und Loop-Bibliothek, Session Players (Drummer, Bass, Keyboard, Synth) und Stem Splitter. Seit Logic 13 (05.11.2026) zerlegt der Stem Splitter sogar das Schlagzeug in Kick, Snare, Hi-Hat, Toms, Becken und Rest. Käufer von 2013 haben bis heute nichts nachbezahlt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Trennt einen fertigen Mix lokal auf dem Mac in Stems und das Schlagzeug weiter in sechs Einzelteile – im normalen Kaufpreis, ohne Cloud.",
+          "gegenueber": "Ableton 12 Suite, Cubase Pro und FL Studio trennen nur in grobe Stems (Gesang, Drums, Bass, Rest); im MusicRadar-Vergleich von 11 Trenn-Werkzeugen lag Logic vorn.",
+          "beleg": "Production Expert zu Logic Pro 13; MusicRadar-Test 'I tested 11 of the best stem separation tools'"
+        },
+        "links": [
+          {
+            "shop": "Apple (Hersteller)",
+            "url": "https://www.apple.com/de/logic-pro/"
+          },
+          {
+            "shop": "Mac App Store",
+            "url": "https://apps.apple.com/de/app/logic-pro/id634148309"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Logic+Pro+Mac"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "REAPER 7",
+        "preis_ca_eur": 55,
+        "preis_hinweis": "60 $ (privat oder unter 20.000 $ Jahresumsatz), 225 $ gewerblich – gleiche Software; Lizenz gilt bis Version 8.99; 60 Tage voll testen – Stand Nov 2026",
+        "warum": "Für ein Zehntel des Preises der großen DAWs bekommt man eine Aufnahme- und Misch-Umgebung auf Profi-Niveau: freies Routing, sehr geringer CPU-Verbrauch, stabile Updates im Wochentakt. Läuft auf Windows, Mac und Linux. Schwäche: kaum eigene Instrumente, Oberfläche erst nüchtern.",
+        "einzigartig": {
+          "was_nur_er_kann": "Jede Spur ist zugleich Audio-, MIDI- und Bus-Spur mit bis zu 128 Kanälen, fast jede Funktion lässt sich per Skript (Lua, EEL, Python) oder eigener Aktionsfolge umbauen, und die ganze DAW passt als kleiner Download portabel auf einen USB-Stick.",
+          "gegenueber": "Ableton, Logic, Cubase und FL Studio haben feste Spurtypen, mehrere Gigabyte Installation und keine portable Version.",
+          "beleg": "reaper.fm (Lizenz, Funktionen); Produce Like A Pro 'Best Value DAW'"
+        },
+        "worauf_die_leute_schwoeren": "In Foren gilt Reaper als 'bestgehütetes Geheimnis': wer vor allem aufnimmt und mischt (Bands, Metal, Podcasts), braucht nichts Teureres; die Community-Skripte (ReaPack, SWS) machen es zu dem, was man will.",
+        "links": [
+          {
+            "shop": "Cockos (Hersteller)",
+            "url": "https://www.reaper.fm/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Reaper+DAW"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Bitwig Studio 6",
+          "wofuer": "Sounddesign und Modulation: jeder Parameter lässt sich von beliebig vielen Modulatoren steuern; läuft nativ auf Linux",
+          "preis_ca_eur": 399
+        },
+        {
+          "produkt": "FL Studio 2026 Producer Edition",
+          "wofuer": "Beats/Hip-Hop mit dem schnellsten Pattern- und Piano-Roll-Workflow; lebenslang kostenlose Updates",
+          "preis_ca_eur": 199
+        },
+        {
+          "produkt": "Cubase Pro 16",
+          "wofuer": "Komponisten, Filmmusik, MIDI-Arbeit, VariAudio und neue Instrument Stacks",
+          "preis_ca_eur": 599
+        },
+        {
+          "produkt": "Cubase Elements 16",
+          "wofuer": "günstiger Einstieg in die Cubase-Welt (begrenzte Spurzahl)",
+          "preis_ca_eur": 100
+        }
+      ],
+      "worauf_achten": [
+        "Betriebssystem: Logic nur Mac, Bitwig/Reaper auch Linux",
+        "Arbeitsweise: Clips live starten (Ableton/Bitwig) oder klassisch linear (Cubase/Logic/Reaper)",
+        "Mitgelieferte Instrumente und Sounds – sonst kommen schnell Hunderte Euro für Plugins dazu",
+        "Update-Politik: lebenslang gratis (FL Studio, bisher Logic) oder Bezahl-Upgrades (Ableton, Cubase, Bitwig)",
+        "Testversion nutzen: alle großen DAWs lassen sich 30–90 Tage kostenlos ausprobieren"
+      ],
+      "vermeiden": [
+        "Die 'Intro'-/'Essentials'-Stufe kaufen und nach drei Monaten an Spurgrenzen stoßen – Upgrade kostet dann mehr als gleich Standard",
+        "Ableton Live 12 jetzt noch zum vollen Preis kaufen: bis Live 13 erscheint, gibt es 20 % Rabatt und das Upgrade gratis",
+        "DAW nach YouTube-Hype wechseln: Foren-Konsens 'die beste DAW ist die, die du beherrschst'"
+      ],
+      "quellen": [
+        {
+          "titel": "Ableton announces Live 13 (DJ Mag, 10.11.2026)",
+          "url": "https://djmag.com/tech/ableton-announces-live-13-featuring-new-step-sequencer-updated-racks-and-ara-2-support",
+          "art": "presse"
+        },
+        {
+          "titel": "Ableton Announces Live 13 with Step Sequencer, Drum Synth & ARA 2 (Beatportal)",
+          "url": "https://www.beatportal.com/articles/1721100-ableton-announces-live-13-with-step-sequencer-drum-synth-and-ara-2",
+          "art": "presse"
+        },
+        {
+          "titel": "Logic Pro 13 splits drum stems into kit pieces (Production Expert)",
+          "url": "https://www.production-expert.com/production-expert-1/logic-pro-13-splits-drum-stems-into-kit-pieces-and-rebuilds-the-browser",
+          "art": "presse"
+        },
+        {
+          "titel": "I tested 11 of the best stem separation tools (MusicRadar)",
+          "url": "https://www.musicradar.com/music-tech/i-tested-11-of-the-best-stem-separation-tools-and-you-might-already-have-the-winner-in-your-daw",
+          "art": "test"
+        },
+        {
+          "titel": "Cockos Reaper DAW Review – The Best Value DAW? (Produce Like A Pro)",
+          "url": "https://producelikeapro.com/blog/cockos-reaper-daw-review/",
+          "art": "test"
+        },
+        {
+          "titel": "Why Reaper is still my go-to DAW (SoundGuys)",
+          "url": "https://soundguys.com/why-reaper-is-still-my-go-to-daw-after-many-years-119778",
+          "art": "presse"
+        },
+        {
+          "titel": "REAPER – Kauf und Lizenz (Hersteller)",
+          "url": "https://www.reaper.fm/purchase.php",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-02 (Ableton Live 13 erscheint, Preise der Live-13-Stufen prüfen)"
+    },
+    {
+      "id": "daw-mobil",
+      "name": "DAW auf iPad und iPhone",
+      "warum_wichtig": "Unterwegs Ideen festhalten und ganze Songs bauen – entscheidend ist, ob Projekte später am Rechner weiterleben.",
+      "gral": {
+        "produkt": "Logic Pro für iPad",
+        "hersteller": "Apple",
+        "preis_ca_eur": 129,
+        "preis_hinweis": "nur im Abo Apple Creator Studio: ca. 12,99 €/Monat oder 129 €/Jahr (Familie bis 6 Personen, Studenten günstiger); braucht ein neueres iPad mit aktuellem iPadOS – Stand Nov 2026",
+        "warum": "Die vollständigste DAW auf dem Tablet: Spuren mit Touch-Mixer, die Logic-Instrumente (Alchemy, Sampler, Drum Machine Designer), Session Players und Stem Splitter. Projekte lassen sich am Mac in Logic Pro weiterbearbeiten. Nachteil: kein Einmalkauf.",
+        "einzigartig": {
+          "was_nur_er_kann": "Stem-Trennung und mitspielende KI-Session-Musiker (Drummer, Bass, Keyboard) direkt auf dem iPad, mit Projekten, die 1:1 in Logic am Mac aufgehen.",
+          "gegenueber": "Cubasis 3, BeatMaker 3, Koala und GarageBand haben weder Stem Splitter noch Session Players in dieser Form.",
+          "beleg": "Apple Newsroom 05/2025 (Logic Pro für Mac und iPad); Apple-Produktseite"
+        },
+        "links": [
+          {
+            "shop": "Apple (Hersteller)",
+            "url": "https://www.apple.com/de/logic-pro-for-ipad/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Logic+Pro+iPad"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "GarageBand (iPhone/iPad)",
+        "preis_ca_eur": 0,
+        "warum": "Kostenlos auf jedem Apple-Gerät und erstaunlich vollständig: Live Loops, Drummer, Touch-Instrumente, Sampler, Gitarrenverstärker und AUv3-Plugins. Für Skizzen und erste Songs reicht es lange.",
+        "einzigartig": {
+          "was_nur_er_kann": "Kostet nichts und die Projekte öffnen sich direkt in Logic Pro – der einzige Gratis-Weg von der Handy-Skizze in eine Profi-DAW.",
+          "gegenueber": "Cubasis LE und BandLab sind ebenfalls gratis, aber ohne nahtlosen Weg zu einer großen Desktop-DAW mit gleichen Instrumenten.",
+          "beleg": "Apple-Produktseite GarageBand"
+        },
+        "links": [
+          {
+            "shop": "Apple (Hersteller)",
+            "url": "https://www.apple.com/de/ios/garageband/"
+          },
+          {
+            "shop": "App Store",
+            "url": "https://apps.apple.com/de/app/garageband/id408709785"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Cubasis 3",
+        "preis_ca_eur": 50,
+        "preis_hinweis": "Einmalkauf ca. 50 €, regelmäßig 50 % im Angebot; Gratisversion Cubasis LE – Stand Nov 2026",
+        "warum": "Für einen einmaligen Preis gibt es eine echte Desktop-artige DAW: unbegrenzte Audio- und MIDI-Spuren, Mischpult mit Kanalzug und Sidechain, Audio-Time-Stretching und AUv3-Host. Sie läuft auch auf dem iPhone und auf älteren iPads, auf denen Logic nicht startet.",
+        "einzigartig": {
+          "was_nur_er_kann": "Vollwertige Mehrspur-DAW als Einmalkauf auf iPhone und iPad zugleich, mit Projektübergabe an Cubase am Rechner.",
+          "gegenueber": "Logic für iPad gibt es nur im Abo und nur fürs iPad; NanoStudio 2 hat keine Audiospuren; GarageBand ist auf wenige Spuren-Funktionen beschränkt.",
+          "beleg": "Steinberg-Produktseite Cubasis; Forum-Konsens (Loopy-Pro-Forum)"
+        },
+        "worauf_die_leute_schwoeren": "Wer kein Abo will, nimmt Cubasis: 'der beste Einmalkauf unter den iPad-DAWs', vor allem im Rabatt.",
+        "links": [
+          {
+            "shop": "Steinberg (Hersteller)",
+            "url": "https://www.steinberg.net/de/cubasis/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Cubasis+3"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Loopy Pro",
+          "wofuer": "Live-Looping und AUv3-Host für Auftritte – keine klassische DAW",
+          "preis_ca_eur": 30
+        },
+        {
+          "produkt": "NanoStudio 2",
+          "wofuer": "MIDI-lastige Produktionen mit eigenen Synths, sehr effizient",
+          "preis_ca_eur": 18
+        },
+        {
+          "produkt": "BandLab",
+          "wofuer": "kostenlos, Zusammenarbeit über die Cloud, auch Android",
+          "preis_ca_eur": 0
+        }
+      ],
+      "worauf_achten": [
+        "Abo oder Einmalkauf – Logic für iPad gibt es nur im Abo",
+        "Geräte-Voraussetzungen: Logic braucht ein neueres iPad",
+        "Läuft die App auch auf dem iPhone?",
+        "Export: Stems, MIDI und Projektübergabe an die Desktop-DAW",
+        "AUv3-Unterstützung für Synth-Apps"
+      ],
+      "vermeiden": [
+        "Logic für iPad auf einem alten iPad einplanen – es startet dort nicht",
+        "Ein Jahresabo abschließen, nur um GarageBand-Niveau zu nutzen",
+        "Wichtige Projekte nur lokal auf dem iPad lassen – regelmäßig exportieren"
+      ],
+      "quellen": [
+        {
+          "titel": "Logic Pro amplifies beat making on Mac and iPad (Apple Newsroom, 05/2025)",
+          "url": "https://www.apple.com/newsroom/2025/05/logic-pro-amplifies-beat-making-on-mac-and-ipad-with-advanced-new-capabilities/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Logic Pro für iPad (Apple)",
+          "url": "https://www.apple.com/de/logic-pro-for-ipad/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Cubasis (Steinberg)",
+          "url": "https://www.steinberg.net/de/cubasis/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Koala Sampler vs BeatMaker 3 – which one is the best (Loopy-Pro-Forum)",
+          "url": "https://forum.loopypro.com/discussion/45300/koala-sampler-vs-beatmaker-3-which-one-is-the-best",
+          "art": "reddit"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-06 (WWDC: neue Logic-/GarageBand-Versionen)"
+    },
+    {
+      "id": "beat-sampler-mobil",
+      "name": "Beat- und Sampler-Apps (iPad/iPhone)",
+      "warum_wichtig": "Für Beats aus Geräuschen, Platten und Stimmen ist ein schneller Sampler wichtiger als eine volle DAW.",
+      "gral": {
+        "produkt": "Koala Sampler",
+        "hersteller": "Elf Audio (Marek Bereza)",
+        "preis_ca_eur": 6,
+        "preis_hinweis": "ca. 6 € Grundpreis; Erweiterungen Samurai, Mixer und AUv3 zusammen ca. 17 € – Stand Nov 2026",
+        "warum": "Der schnellste Weg vom Geräusch zum Beat: antippen, aufnehmen, schneiden, auf 16 Pads spielen, Pattern bauen. Effekte werden live gespielt wie bei einer Roland SP-404, das Ergebnis lässt sich sofort neu sampeln. Läuft auf iPhone, iPad und Android.",
+        "einzigartig": {
+          "was_nur_er_kann": "Effekt-Pads werden wie Instrumente live in die Aufnahme gespielt und das Ergebnis per Resample-Taste in Sekunden zu einem neuen Sample – samplen vom Mikrofon oder aus anderen Apps ohne Menüs.",
+          "gegenueber": "BeatMaker 3 kann mehr, braucht für dasselbe aber viele Schritte; GarageBand hat keinen solchen Pad-Sampler-Ablauf.",
+          "beleg": "Loopy-Pro-Forum 'Koala Sampler vs BeatMaker 3': 'in Koala macht man in einer Minute, was in BeatMaker länger dauert'"
+        },
+        "links": [
+          {
+            "shop": "Koala Sampler (Hersteller)",
+            "url": "https://www.koalasampler.com/"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "BeatMaker 3",
+        "preis_ca_eur": 27,
+        "warum": "Für ähnlich viel Geld wie ein voll ausgebauter Koala bekommt man eine MPC-artige Produktionsumgebung mit der tiefsten Sampler-Engine auf iOS: Keygroups, Slicing, Mixer, Automation, AUv3-Host. Ein Kauf, keine Zusatzkäufe.",
+        "einzigartig": {
+          "was_nur_er_kann": "Die detaillierteste Sample-Bearbeitung auf iOS mit Banks, Keygroups und Modulation in einer MPC-ähnlichen Oberfläche.",
+          "gegenueber": "Koala ist schneller, aber flacher; GarageBands Sampler ist sehr einfach.",
+          "beleg": "Loopy-Pro-Forum: 'als reine Sampler-Engine ist BeatMakers weit tiefer und auf iOS fast konkurrenzlos'"
+        },
+        "links": [
+          {
+            "shop": "Intua (Hersteller)",
+            "url": "https://intua.net/"
+          },
+          {
+            "shop": "App Store",
+            "url": "https://apps.apple.com/de/app/beatmaker-3/id1060317024"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Drambo",
+        "preis_ca_eur": 25,
+        "warum": "Ein modulares Groovebox-System für den Preis eines Abendessens: Aus Modulen baut man eigene Drum-Maschinen, Synths, Sequencer und Effekte. Bietet Parameter-Locks pro Schritt wie bei Elektron-Geräten und läuft auch als AUv3 in anderen Apps.",
+        "einzigartig": {
+          "was_nur_er_kann": "Freies Zusammenstecken von Klangerzeugern, Sequencern und Modulatoren zu eigenen Instrumenten, mit Schritt-Automation pro Parameter (Elektron-Workflow) – als App.",
+          "gegenueber": "Koala und BeatMaker 3 haben eine feste Struktur; GarageBand und Cubasis kennen keine Parameter-Locks.",
+          "beleg": "Beepstreet-Herstellerseite; Foren-Beschreibung als 'Octatrack fürs iPad'"
+        },
+        "worauf_die_leute_schwoeren": "Gilt in iOS-Musikforen als die App, die ein teures Elektron-Gerät am ehesten ersetzt – mit steiler Lernkurve, aber ohne Grenzen.",
+        "links": [
+          {
+            "shop": "Beepstreet (Hersteller)",
+            "url": "https://beepstreet.com/"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Loopy Pro",
+          "wofuer": "Live-Looping mit Gesang und Instrumenten",
+          "preis_ca_eur": 30
+        }
+      ],
+      "worauf_achten": [
+        "Wie schnell kommt man vom Aufnehmen zum spielbaren Pad?",
+        "Undo/Redo im Sequencer",
+        "Export als Einzelspuren (Stems) oder MIDI",
+        "AUv3: lässt sich die App in andere Apps einbinden?",
+        "Pflege: wann kam das letzte Update?"
+      ],
+      "vermeiden": [
+        "Koala: Sequencer ohne Undo – vor großen Änderungen Pattern kopieren",
+        "BeatMaker 3: seltene Updates, Nutzer berichten teils von Abstürzen – vor wichtigen Projekten sichern",
+        "Alle Koala-Erweiterungen sofort kaufen – erst die Grund-App testen"
+      ],
+      "quellen": [
+        {
+          "titel": "Koala Sampler vs BeatMaker 3 – which one is the best (Loopy-Pro-Forum)",
+          "url": "https://forum.loopypro.com/discussion/45300/koala-sampler-vs-beatmaker-3-which-one-is-the-best",
+          "art": "reddit"
+        },
+        {
+          "titel": "BeatMaker 3 vs Koala Sampler (Audiobus-Forum)",
+          "url": "https://forum.audiob.us/discussion/43554/beatmaker-3-vs-koala-sampler-the-ios-sampler-on-2021",
+          "art": "reddit"
+        },
+        {
+          "titel": "BeatMaker 3 im App Store",
+          "url": "https://apps.apple.com/gb/app/beatmaker-3/id1060317024",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-03 (BeatMaker-Pflege, Koala-Updates)"
+    },
+    {
+      "id": "mastering",
+      "name": "Mastering-Software",
+      "warum_wichtig": "Mastering macht den fertigen Mix laut, ausgewogen und auf allen Lautsprechern stimmig – hier entscheidet sich, ob ein Song neben Profi-Produktionen besteht.",
+      "gral": {
+        "produkt": "iZotope Ozone 12 Advanced",
+        "hersteller": "iZotope (Native Instruments)",
+        "preis_ca_eur": 499,
+        "preis_hinweis": "Liste ca. 499–549 €; Standard ca. 219 €, Elements ca. 55 €; oft deutlich reduziert – Stand Nov 2026",
+        "warum": "Die komplette Mastering-Kette in einem Plugin: Master Assistant als Startpunkt, EQ, Dynamik, Stereobild, Maximizer mit neuem IRC-5-Algorithmus. Neu in Version 12 (Sep 2025): Stem EQ, Bass Control und Unlimiter. Bonedo 4,5/5, MusicRadar lobt das Gesamtpaket.",
+        "einzigartig": {
+          "was_nur_er_kann": "Stem EQ: Im fertigen Stereomix lassen sich Gesang, Bass, Schlagzeug und Rest in Echtzeit getrennt entzerren; der Unlimiter gibt zu stark limitierten Mixen ihre Spitzen zurück.",
+          "gegenueber": "FabFilter Pro-L 2, Newfangled Elevate und IK T-RackS bearbeiten nur den Gesamtmix; Stem EQ und Unlimiter gibt es nur in Ozone Advanced, nicht in Standard/Elements.",
+          "beleg": "Sound On Sound: Ozone 12 Advanced (Stem EQ bis zu vier Stems in Echtzeit); Bonedo-Test"
+        },
+        "links": [
+          {
+            "shop": "iZotope (Hersteller)",
+            "url": "https://www.izotope.com/en/products/ozone.html"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=iZotope+Ozone+12"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "FabFilter Pro-L 2",
+        "preis_ca_eur": 170,
+        "warum": "Der Limiter, auf den sich Mix- und Mastering-Leute einigen: acht Limiter-Charaktere, bis 32-faches Oversampling, True-Peak-Begrenzung und eine Lautheitsmessung nach EBU R128 im selben Fenster. Bei Dubspot höher bewertet als Ozone 12 Advanced – zu einem Drittel des Preises.",
+        "einzigartig": {
+          "was_nur_er_kann": "Verbindet acht umschaltbare Limiter-Algorithmen, eine Audition-Taste (nur das Weggenommene hören) und eine vollständige LUFS-/True-Peak-Anzeige in einem schlanken Einzel-Plugin.",
+          "gegenueber": "Ozones Maximizer gibt es nur im großen Paket; viele günstige Limiter (Gratis-Limiter, DAW-Limiter) bieten weder Stilwahl noch eingebaute Lautheitsmessung.",
+          "beleg": "Sound On Sound: FabFilter Pro-L 2; Dubspot-Vergleich Ozone 12 Advanced vs Pro-L 2"
+        },
+        "links": [
+          {
+            "shop": "FabFilter (Hersteller)",
+            "url": "https://www.fabfilter.com/products/pro-l-2-limiter-plug-in"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=FabFilter+Pro-L+2"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Newfangled Audio Elevate (Bundle mit EQuivocate)",
+        "preis_ca_eur": 185,
+        "preis_hinweis": "Liste ca. 199 $, bei Händlern oft für einen Bruchteil im Angebot – Stand Nov 2026",
+        "warum": "Ein Limiter, der den Klang nach dem menschlichen Gehör in bis zu 26 Bänder teilt und jedes Band einzeln und adaptiv regelt. So wird es laut, ohne dass Bass und Gesang sich gegenseitig 'wegpumpen'. Dazu ein Transienten-Shaper und Clipper im selben Plugin.",
+        "einzigartig": {
+          "was_nur_er_kann": "Adaptive Begrenzung in bis zu 26 gehörgerechten Bändern (MEL-Skala) in einem einzigen Limiter.",
+          "gegenueber": "Pro-L 2 und Ozones Maximizer arbeiten als Breitband-Limiter; Mehrband-Kompressoren sind getrennte Geräte und haben meist nur 3–6 Bänder.",
+          "beleg": "Mix-Magazin-Test, Sonicscoop, MusicRadar, Sound On Sound"
+        },
+        "worauf_die_leute_schwoeren": "Gilt in Fachforen als 'robustester Mehrband-Limiter' und Mastering-Insidertipp, besonders für dichte, laute Genres.",
+        "links": [
+          {
+            "shop": "Newfangled Audio (Hersteller)",
+            "url": "https://www.newfangledaudio.com/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Newfangled+Audio+Elevate"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "iZotope Ozone 12 Elements",
+          "wofuer": "Einstieg mit Master Assistant und Maximizer",
+          "preis_ca_eur": 55
+        },
+        {
+          "produkt": "Youlean Loudness Meter 2",
+          "wofuer": "kostenlose LUFS-Messung für Streaming-Lautheit",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "LANDR / Online-Mastering",
+          "wofuer": "Automatik-Mastering ohne eigene Plugins, im Abo",
+          "preis_ca_eur": 10
+        }
+      ],
+      "worauf_achten": [
+        "True-Peak-Begrenzung (Pflicht für Streaming)",
+        "Lautheitsanzeige in LUFS",
+        "Ganze Kette (Ozone) oder einzelner Limiter – was fehlt in der eigenen DAW?",
+        "CPU-Last bei hoher Oversampling-Stufe",
+        "Testversion mit eigenem Mix vergleichen, nicht mit Presets"
+      ],
+      "vermeiden": [
+        "Ozone Standard kaufen, wenn man Stem EQ will – das gibt es nur in Advanced",
+        "Auf Werte wie −6 LUFS 'hochdrücken': Streaming-Dienste regeln ohnehin herunter",
+        "Assistenten-Ergebnis ungeprüft übernehmen"
+      ],
+      "quellen": [
+        {
+          "titel": "iZotope Ozone 12 Advanced (Sound On Sound)",
+          "url": "https://www.soundonsound.com/reviews/izotope-ozone-12-advanced",
+          "art": "test"
+        },
+        {
+          "titel": "iZotope Ozone 12 Advanced review (MusicRadar)",
+          "url": "https://www.musicradar.com/music-tech/fx/izotope-ozone-12-advanced-review",
+          "art": "test"
+        },
+        {
+          "titel": "Ozone 12 Advanced vs Pro-L 2 (Dubspot)",
+          "url": "https://blog.dubspot.com/plugins/compare/ozone-12-advanced-vs-pro-l-2",
+          "art": "test"
+        },
+        {
+          "titel": "FabFilter Pro-L 2 (Sound On Sound)",
+          "url": "https://www.soundonsound.com/reviews/fabfilter-pro-l-2",
+          "art": "test"
+        },
+        {
+          "titel": "Ozone vs FabFilter for mastering (KVR-Forum)",
+          "url": "https://www.kvraudio.com/forum/viewtopic.php?p=8926559",
+          "art": "reddit"
+        },
+        {
+          "titel": "Review: Newfangled Audio Elevate (Mix)",
+          "url": "https://www.mixonline.com/recording/review-newfangled-audio-elevate-mastering-limiter",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "2027-09 (Ozone 13 im üblichen Jahresrhythmus erwartet)"
+    },
+    {
+      "id": "mixing-eq",
+      "name": "Equalizer für Mix und Mastering",
+      "warum_wichtig": "Der EQ ist das meistbenutzte Plugin im Mix – ein guter spart Zeit bei jeder einzelnen Spur.",
+      "gral": {
+        "produkt": "FabFilter Pro-Q 4",
+        "hersteller": "FabFilter",
+        "preis_ca_eur": 169,
+        "warum": "Seit Jahren der Standard-EQ in Studios: bis zu 24 Bänder, jedes Band dynamisch schaltbar, Linear-Phase, Mitte/Seite, Spektrum-Anzeige. Neu in Version 4 (Dez 2024): Spectral Dynamics, EQ Sketch (Kurve einfach malen), Character-Modi mit leichter Sättigung, Dolby Atmos bis 9.1.6. Thomann-Kunden 4,9/5.",
+        "einzigartig": {
+          "was_nur_er_kann": "Instance List: alle Pro-Q-4-Instanzen im ganzen Projekt in einem Fenster sehen und bearbeiten, mit Anzeige, wo sich Spuren im Frequenzbereich überlagern.",
+          "gegenueber": "Kirchhoff-EQ, TDR Nova, Waves- und DAW-EQs zeigen nur die eigene Spur; keiner bietet eine projektweite Übersicht aller Instanzen.",
+          "beleg": "FabFilter-Ankündigung Pro-Q 4; Sound On Sound und Tape Op (Kollisionsanzeige)"
+        },
+        "links": [
+          {
+            "shop": "FabFilter (Hersteller)",
+            "url": "https://www.fabfilter.com/products/pro-q-4-equalizer-plug-in"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=FabFilter+Pro-Q+4"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "TDR Nova (Tokyo Dawn Labs)",
+        "preis_ca_eur": 0,
+        "warum": "Kostenloser paralleler dynamischer EQ mit vier Bändern, Hoch-/Tiefpass und Breitband-Kompressor. Für zischende Gesangsspuren oder dröhnende Bässe reicht er, wofür andere 100 € verlangen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Vollwertiger dynamischer EQ mit Sidechain, komplett gratis und ohne Registrierungszwang.",
+          "gegenueber": "Pro-Q 4, Kirchhoff-EQ und Waves F6 sind kostenpflichtig; DAW-eigene EQs sind meist nicht dynamisch.",
+          "beleg": "Tokyo-Dawn-Herstellerseite"
+        },
+        "links": [
+          {
+            "shop": "Tokyo Dawn Labs (Hersteller)",
+            "url": "https://www.tokyodawn.net/tdr-nova/"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Kirchhoff-EQ (Three-Body Technology)",
+        "preis_ca_eur": 140,
+        "preis_hinweis": "Liste ca. 149 $, im Angebot oft um 60 $ – Stand Nov 2026",
+        "warum": "Folgt dem Pro-Q-Bedienkonzept, bietet aber 32 Bänder, 11 Filtertypen, dynamische Bänder und 30 nachgebildete Vintage-EQ-Kurven. Im Angebot kostet er oft nur ein Drittel von Pro-Q 4.",
+        "einzigartig": {
+          "was_nur_er_kann": "Vereint einen chirurgischen 32-Band-EQ mit 30 modellierten Kennlinien klassischer Hardware-EQs in einem Plugin.",
+          "gegenueber": "Pro-Q 4 hat 24 Bänder und nur allgemeine Character-Modi, keine nachgebildeten Hardware-EQs; TDR Nova hat vier Bänder.",
+          "beleg": "Gearnews-Test (32 Bänder, 30 Vintage-Modelle); KVR-Forum 'legit FabFilter alternative'"
+        },
+        "worauf_die_leute_schwoeren": "In KVR- und Cakewalk-Foren: 'ehrliche Pro-Q-Alternative', manche finden ihn klanglich sogar besser – vor allem im Sonderangebot ein No-Brainer.",
+        "links": [
+          {
+            "shop": "Plugin Alliance (Vertrieb)",
+            "url": "https://www.plugin-alliance.com/en/products/tbt_kirchhoff-eq.html"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Kirchhoff+EQ"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Logic/Cubase/Ableton-eigene EQs",
+          "wofuer": "schon vorhanden, für die meisten Spuren ausreichend",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "Sonible smart:EQ 4",
+          "wofuer": "KI-Vorschläge für schnelle Korrekturen",
+          "preis_ca_eur": 129
+        }
+      ],
+      "worauf_achten": [
+        "Dynamische Bänder (gegen Zischen, Dröhnen)",
+        "Spektrum-Anzeige und Vergleich mit anderen Spuren",
+        "Linear-Phase-Modus fürs Mastering",
+        "Mitte/Seite-Bearbeitung",
+        "CPU-Bedarf bei vielen Instanzen"
+      ],
+      "vermeiden": [
+        "Pro-Q 3 noch neu kaufen – Pro-Q 4 kostet gleich viel und kann mehr",
+        "Nach Augen statt nach Gehör entzerren",
+        "Mehrere teure EQs kaufen, die alle dasselbe tun"
+      ],
+      "quellen": [
+        {
+          "titel": "FabFilter releases Pro-Q 4 (Hersteller)",
+          "url": "https://www.fabfilter.com/news/1733994000/fabfilter-releases-pro-q-4-equalizer-plug-in",
+          "art": "hersteller"
+        },
+        {
+          "titel": "FabFilter Pro-Q 4 (Sound On Sound)",
+          "url": "https://www.soundonsound.com/reviews/fabfilter-pro-q-4",
+          "art": "test"
+        },
+        {
+          "titel": "FabFilter Pro-Q 4 Plug-In (Tape Op)",
+          "url": "https://tapeop.com/reviews/gear/166/fabfilter-pro-q-4-plug-in",
+          "art": "test"
+        },
+        {
+          "titel": "Three-Body Technology Kirchhoff-EQ (Gearnews)",
+          "url": "https://www.gearnews.com/three-body-technology-kirchhoff-eq-surgical-uber-eq-for-mixing-and-mastering",
+          "art": "test"
+        },
+        {
+          "titel": "Kirchhoff-EQ – legit FabFilter alternative (KVR-Forum)",
+          "url": "https://www.kvraudio.com/forum/viewtopic.php?p=8449840",
+          "art": "reddit"
+        }
+      ],
+      "sicherheit": "belegt",
+      "neu_pruefen": "2027-12 (FabFilter-Updates)"
+    },
+    {
+      "id": "synth-plugin",
+      "name": "Software-Synthesizer (Plugin)",
+      "warum_wichtig": "Ein vielseitiger Synth liefert Bässe, Flächen und Leads für fast jedes Genre – und ersetzt oft fünf einzelne Instrumente.",
+      "gral": {
+        "produkt": "Xfer Serum 2",
+        "hersteller": "Xfer Records",
+        "preis_ca_eur": 235,
+        "preis_hinweis": "ca. 249 $, für Besitzer von Serum 1 kostenlos; Mietkauf über Splice ca. 9,99 $/Monat – Stand Nov 2026",
+        "warum": "Der meistgenutzte Synth der elektronischen Musik, seit März 2025 in Version 2: drei Oszillatoren, jeder umschaltbar zwischen Wavetable, Multisample, Sample, Granular und Spectral, dazu Arpeggiator und Clip-Sequencer. Bonedo 5/5, MusicRadar 'klügste Investition'. Nachteil: hohe CPU-Last bei vielen Stimmen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Jeder Oszillator wechselt frei zwischen fünf Synthese-Arten inklusive Spectral-Resynthese – mit der größten Preset- und Tutorial-Szene, die es für einen Synth gibt.",
+          "gegenueber": "Vital hat kein Granular und kein Multisample; Pigments hat keine Spectral-Resynthese dieser Art; bei keinem anderen Synth gibt es so viele fertige Sound-Packs.",
+          "beleg": "Dubspot-Vergleich Serum 2 vs Vital; Xfer-Herstellerseite"
+        },
+        "links": [
+          {
+            "shop": "Xfer Records (Hersteller)",
+            "url": "https://xferrecords.com/products/serum-2"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Xfer+Serum"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Vital",
+        "preis_ca_eur": 0,
+        "preis_hinweis": "Basic gratis (voller Synth), Bezahlstufen nur für mehr Presets/Wavetables – Stand Nov 2026",
+        "warum": "Die kostenlose Version ist der vollständige Wavetable-Synth, kein Demo: drei Oszillatoren, Spektral-Verformung, sichtbare Modulation per Drag & Drop. Man zahlt nur für Zusatz-Sounds. Läuft auch auf Linux.",
+        "einzigartig": {
+          "was_nur_er_kann": "Text zu Wavetable: man tippt ein Wort, Vital spricht es per Sprachsynthese und macht daraus eine spielbare Wellenform – im Gratis-Synth.",
+          "gegenueber": "Serum 2 und Pigments kosten 200 €+ und laufen nicht nativ auf Linux; Surge XT ist frei, hat aber keine Text-zu-Wavetable-Funktion.",
+          "beleg": "vital.audio; Dubspot-Vergleich; KVR-Forum 'Is Serum worth it when you get Vital for free?'"
+        },
+        "links": [
+          {
+            "shop": "Vital Audio (Hersteller)",
+            "url": "https://vital.audio/"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Arturia Pigments 7",
+        "preis_ca_eur": 199,
+        "preis_hinweis": "ca. 199 €, häufig für ca. 99 € im Angebot; Updates bisher kostenlos – Stand Nov 2026",
+        "warum": "Für weniger Geld als Serum 2 deckt Pigments mehr Synthese-Arten ab: zwei Engines, jede frei wählbar aus Wavetable, Analog, Granular, Sample, Harmonic (additiv) und Modal (physikalisch), plus Vocoder. Version 7 (Dez 2025) brachte eine reaktive Spielseite und neue Filter. MusicRadar: Vielseitigkeit über jedem anderen Synth.",
+        "einzigartig": {
+          "was_nur_er_kann": "Sechs Synthese-Arten, inklusive Modal-Synthese (Physical Modelling) und echter Analog-Engine, frei kombinierbar in zwei Engines.",
+          "gegenueber": "Serum 2 und Vital haben keine Modal-/Physical-Modelling-Engine und keine eigene Analog-Engine.",
+          "beleg": "Arturia-Herstellerseite; MusicRadar-Test Pigments"
+        },
+        "worauf_die_leute_schwoeren": "In Foren gilt Pigments als 'der Synth, der alles kann' – wer nicht nur EDM-Bässe will, bekommt im Rabatt mehr als bei Serum.",
+        "links": [
+          {
+            "shop": "Arturia (Hersteller)",
+            "url": "https://www.arturia.com/products/software-instruments/pigments/overview"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Arturia+Pigments"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Surge XT",
+          "wofuer": "Open Source (GPL3), komplett frei, sehr tief",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "u-he Diva",
+          "wofuer": "Analog-Klassiker-Klang auf höchstem Niveau",
+          "preis_ca_eur": 165
+        }
+      ],
+      "worauf_achten": [
+        "Welche Synthese-Arten braucht man wirklich (Wavetable, Analog, Granular)?",
+        "Preset-Auswahl und Szene (Tutorials, Packs)",
+        "CPU-Last",
+        "Update-Politik: Serum-1-Käufer bekamen Version 2 gratis",
+        "Erst Vital oder Surge XT testen – oft reicht das"
+      ],
+      "vermeiden": [
+        "Serum 2 auf schwachen Laptops mit vielen Stimmen – CPU-Last beachten",
+        "Pigments zum Listenpreis kaufen – es ist fast immer irgendwo im Angebot",
+        "Fünf Wavetable-Synths sammeln, die alle dasselbe können"
+      ],
+      "quellen": [
+        {
+          "titel": "Serum 2 vs Vital (Dubspot)",
+          "url": "https://blog.dubspot.com/plugins/compare/serum-2-vs-vital",
+          "art": "test"
+        },
+        {
+          "titel": "Is Serum worth cashing out for, when you get Vital for free? (KVR-Forum)",
+          "url": "https://www.kvraudio.com/forum/viewtopic.php?p=8378516",
+          "art": "reddit"
+        },
+        {
+          "titel": "Serum Alternatives – the best free and paid EDM VSTs (Gearnews)",
+          "url": "https://gearnews.com/serum-alternatives-the-best-free-and-paid-edm-vsts/",
+          "art": "presse"
+        },
+        {
+          "titel": "Serum 2 (Xfer Records)",
+          "url": "https://xferrecords.com/products/serum-2",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Pigments (Arturia)",
+          "url": "https://www.arturia.com/products/software-instruments/pigments/overview",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2026-12 (Pigments 8 im Jahresrhythmus möglich)"
+    },
+    {
+      "id": "synth-ios",
+      "name": "Synthesizer-Apps für iPad/iPhone",
+      "warum_wichtig": "Gute Synth-Apps kosten einen Bruchteil von Hardware und laufen als AUv3 direkt in GarageBand, Logic, Cubasis oder Koala.",
+      "gral": {
+        "produkt": "Moog Animoog Z",
+        "hersteller": "Moog Music",
+        "preis_ca_eur": 15,
+        "preis_hinweis": "ca. 10–20 € je nach Freischaltung (App Store) – Stand Nov 2026, Preis vor Kauf prüfen",
+        "warum": "Der Synth, der zeigt, was ein Touchscreen kann: Klänge wandern durch eine Landschaft aus Klangfarben, gesteuert per Finger, MPE-Controller oder Modulation. Mit Moog-Filter, Hüllkurven, Delay und Arpeggiator; läuft als AUv3 und auf dem Mac.",
+        "einzigartig": {
+          "was_nur_er_kann": "Anisotrope Synthese: Man zeichnet einen Pfad (Orbit) durch eine zweidimensionale Karte aus Klangfarben, und der Ton bewegt sich lebendig darauf.",
+          "gegenueber": "Minimoog Model D, AudioKit Synth One und Waldorf Nave arbeiten mit klassischen Oszillatoren bzw. Wavetables ohne solchen Klangraum-Pfad.",
+          "beleg": "Moog-Herstellerseite"
+        },
+        "links": [
+          {
+            "shop": "Moog Music (Hersteller)",
+            "url": "https://www.moogmusic.com/"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Moog Minimoog Model D (App)",
+        "preis_ca_eur": 15,
+        "warum": "Für den Preis von zwei Kaffee die Moog-eigene Nachbildung des berühmtesten Synths: drei Oszillatoren, Moog-Kaskadenfilter, dazu Arpeggiator, Looper und Effekte, die das Original nicht hat. Läuft als AUv3.",
+        "einzigartig": {
+          "was_nur_er_kann": "Vom Hersteller des Originals selbst modellierte Model-D-Schaltung, ergänzt um Arpeggiator und Looper.",
+          "gegenueber": "Andere Minimoog-artige Apps sind Nachbauten fremder Hersteller ohne die Original-Schaltungsdaten.",
+          "beleg": "Moog-Herstellerseite (aus Wissen)"
+        },
+        "links": [
+          {
+            "shop": "Moog Music (Hersteller)",
+            "url": "https://www.moogmusic.com/"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "AudioKit Synth One",
+        "preis_ca_eur": 0,
+        "warum": "Ein vollwertiger polyphoner Synth komplett kostenlos – ohne Werbung, ohne In-App-Käufe, quelloffen. Mit mehreren Oszillatoren, Filtern, Arpeggiator und Sequencer, vielen Presets von Sounddesignern und MIDI-Learn.",
+        "einzigartig": {
+          "was_nur_er_kann": "Der einzige wirklich tiefe iOS-Synth, der dauerhaft gratis und ohne jeden Zusatzkauf ist (Open Source).",
+          "gegenueber": "Animoog Z, Model D, Nave und Drambo kosten Geld oder haben In-App-Käufe.",
+          "beleg": "AudioKit-Herstellerseite"
+        },
+        "worauf_die_leute_schwoeren": "In iOS-Musikforen die Standard-Empfehlung für Einsteiger: 'erst Synth One, dann weiß man, was man kaufen will'.",
+        "links": [
+          {
+            "shop": "AudioKit (Hersteller)",
+            "url": "https://audiokitpro.com/synth/"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Drambo",
+          "wofuer": "modulare Groovebox mit eingebauten Synth-Modulen",
+          "preis_ca_eur": 25
+        },
+        {
+          "produkt": "Waldorf Nave",
+          "wofuer": "Wavetable-Synth von Waldorf, auch Wavetables aus Sprache",
+          "preis_ca_eur": 20
+        },
+        {
+          "produkt": "Korg Gadget 3",
+          "wofuer": "viele Mini-Synths und Drum-Maschinen in einer Produktions-App",
+          "preis_ca_eur": 40
+        }
+      ],
+      "worauf_achten": [
+        "AUv3-Unterstützung (mehrere Instanzen in der DAW)",
+        "MPE-Unterstützung, falls man einen Ausdrucks-Controller hat",
+        "Preset-Auswahl",
+        "Pflege durch den Hersteller (iPadOS-Updates)",
+        "In-App-Käufe vorher ansehen"
+      ],
+      "vermeiden": [
+        "Apps ohne Updates seit Jahren – sie brechen bei neuen iPadOS-Versionen",
+        "Zehn ähnliche Analog-Apps kaufen statt eine richtig zu lernen"
+      ],
+      "quellen": [
+        {
+          "titel": "Moog Music (Hersteller)",
+          "url": "https://www.moogmusic.com/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "AudioKit Synth One (Hersteller)",
+          "url": "https://audiokitpro.com/synth/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Loopy-Pro-Forum (iOS-Musik-Community)",
+          "url": "https://forum.loopypro.com/",
+          "art": "reddit"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "neu_pruefen": "2027-06 (Preise und Pflege nach iPadOS 27 prüfen)"
+    },
+    {
+      "id": "stem-trennung",
+      "name": "Stem-Trennung (Gesang, Drums, Bass aus fertigen Songs)",
+      "warum_wichtig": "Mit Stems kann man Remixe bauen, Playbacks ohne Gesang erzeugen, Instrumente heraushören und alte Aufnahmen retten.",
+      "gral": {
+        "produkt": "Steinberg SpectraLayers Pro (aktuelle Version)",
+        "hersteller": "Steinberg",
+        "preis_ca_eur": 299,
+        "preis_hinweis": "ca. 299 € (Pro), günstigere Elements-Stufe – Stand Nov 2026, Version vor Kauf prüfen",
+        "warum": "Trennt nicht nur Gesang, Drums, Bass und Rest, sondern auch Klavier, Gitarre, Schlagzeug-Einzelteile, Nachhall und Rauschen – und erlaubt danach, im Spektrogramm einzelne Störgeräusche wegzumalen. Im MusicRadar-Vergleich von 11 Werkzeugen auf Platz 2; in Gearspace-Threads 'das beste, das ich benutzt habe'.",
+        "einzigartig": {
+          "was_nur_er_kann": "Spektrale Bearbeitung mit Ebenen wie in einem Bildprogramm: Klänge im Spektrogramm markieren, ausschneiden, auf eigene Ebenen legen und dort weiterbearbeiten.",
+          "gegenueber": "UVR5, LALAL.AI und die Stem-Funktionen in Logic/Ableton liefern fertige Stems, aber keine spektrale Nachbearbeitung mit Ebenen.",
+          "beleg": "MusicRadar-Test 11 Stem-Tools; Gearspace 'Best stem separator 2025'"
+        },
+        "links": [
+          {
+            "shop": "Steinberg (Hersteller)",
+            "url": "https://www.steinberg.net/de/spectralayers/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Steinberg+SpectraLayers+Pro"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Ultimate Vocal Remover 5 (UVR5) mit Roformer-Modellen",
+        "preis_ca_eur": 0,
+        "warum": "Kostenlos, quelloffen und lokal: Man wählt aus vielen KI-Modellen (Demucs, MDX, BS-Roformer, Mel-Roformer); die Roformer-Modelle führen seit 2025 die Bestenlisten an. Kein Upload, keine Minutenlimits. Oberfläche etwas technisch.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ensemble-Modus: kombiniert mehrere KI-Modelle zu einem saubereren Ergebnis – und man kann immer das neueste Spitzenmodell nachladen.",
+          "gegenueber": "Logic, Ableton und Cubase nutzen je ein festes Modell; LALAL.AI und Moises sind Cloud-Dienste mit Abo und Minutenkontingent.",
+          "beleg": "Gearspace: 'UVR is still the GOAT, especially with the Roformer models'; KVR-Forum 'Is UVR5 the best stem separator?'"
+        },
+        "links": [
+          {
+            "shop": "UVR (Projektseite)",
+            "url": "https://ultimatevocalremover.com/"
+          },
+          {
+            "shop": "GitHub (Download)",
+            "url": "https://github.com/Anjok07/ultimatevocalremovergui"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Logic Pro Stem Splitter (in Logic Pro 13 enthalten)",
+        "preis_ca_eur": 230,
+        "preis_hinweis": "kein Extra-Preis: Teil von Logic Pro (ca. 230 € einmalig), braucht einen Mac mit Apple-Chip – Stand Nov 2026",
+        "warum": "Wer einen Apple-Silicon-Mac mit Logic hat, besitzt den Sieger des MusicRadar-Vergleichs schon. Seit Logic 13 trennt er zusätzlich das Schlagzeug in Kick, Snare, Hi-Hat, Toms, Becken und Rest – ideal, um Grooves nachzubauen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Schlagzeug aus einem fertigen Mix in sechs einzelne Kit-Spuren zerlegen, direkt in der DAW und offline.",
+          "gegenueber": "Ableton 12 Suite, Cubase Pro und FL Studio trennen Drums nicht in Einzelteile; UVR braucht dafür Spezialmodelle und Zusatzschritte.",
+          "beleg": "Production Expert zu Logic Pro 13; MusicRadar-Test"
+        },
+        "worauf_die_leute_schwoeren": "'Du hast den Gewinner vielleicht schon in deiner DAW' – Mac-Nutzer brauchen meist kein Extra-Werkzeug.",
+        "links": [
+          {
+            "shop": "Apple (Hersteller)",
+            "url": "https://www.apple.com/de/logic-pro/"
+          },
+          {
+            "shop": "Mac App Store",
+            "url": "https://apps.apple.com/de/app/logic-pro/id634148309"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "RipX DAW",
+          "wofuer": "nach der Trennung einzelne Noten im Stem verändern",
+          "preis_ca_eur": 100
+        },
+        {
+          "produkt": "iZotope RX 11",
+          "wofuer": "Restauration und Dialog-Reparatur, Music Rebalance",
+          "preis_ca_eur": 400
+        },
+        {
+          "produkt": "LALAL.AI",
+          "wofuer": "Browser-Dienst ohne Installation, gute Gesangstrennung",
+          "preis_ca_eur": 15
+        }
+      ],
+      "worauf_achten": [
+        "Lokal oder Cloud (Datenschutz, Minutenkontingente)",
+        "Wie viele Stem-Arten (nur 4 oder auch Klavier, Gitarre, Drum-Teile)?",
+        "Artefakte bei Gesang (Zischen, 'Unterwasser'-Klang)",
+        "Nachbearbeitung möglich?",
+        "Geschwindigkeit auf dem eigenen Rechner (GPU)"
+      ],
+      "vermeiden": [
+        "Abos von Web-Diensten, wenn UVR5 lokal gleich gut oder besser trennt",
+        "Getrennte Stems ohne Rechte veröffentlichen – Urheberrecht gilt weiter",
+        "Alte Spleeter-basierte Tools: deutlich schlechter als Roformer-Modelle"
+      ],
+      "quellen": [
+        {
+          "titel": "I tested 11 of the best stem separation tools (MusicRadar)",
+          "url": "https://www.musicradar.com/music-tech/i-tested-11-of-the-best-stem-separation-tools-and-you-might-already-have-the-winner-in-your-daw",
+          "art": "test"
+        },
+        {
+          "titel": "Best stem separator 2025 (Gearspace)",
+          "url": "https://gearspace.com/threads/best-stem-separator-2025.1443674/post-17685912",
+          "art": "reddit"
+        },
+        {
+          "titel": "Is UVR5 the best stem separator? (KVR-Forum)",
+          "url": "https://www.kvraudio.com/forum/viewtopic.php?p=8906542",
+          "art": "reddit"
+        },
+        {
+          "titel": "Logic Pro 13 splits drum stems into kit pieces (Production Expert)",
+          "url": "https://www.production-expert.com/production-expert-1/logic-pro-13-splits-drum-stems-into-kit-pieces-and-rebuilds-the-browser",
+          "art": "presse"
+        },
+        {
+          "titel": "We tested 5 of the best stem separation tools – the best one was free (MusicRadar)",
+          "url": "https://www.musicradar.com/news/5-best-stem-separation-software",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-03 (neue KI-Modelle erscheinen im Monatstakt)"
+    },
+    {
+      "id": "gesang-pitch",
+      "name": "Gesangs-Tools: Tonhöhenkorrektur",
+      "warum_wichtig": "Ein guter Take mit drei schiefen Tönen muss nicht neu gesungen werden – und der typische Auto-Tune-Effekt ist ein eigener Stil.",
+      "gral": {
+        "produkt": "Celemony Melodyne 5 editor",
+        "hersteller": "Celemony",
+        "preis_ca_eur": 499,
+        "preis_hinweis": "editor ca. 499 €, studio ca. 849 € (mehrere Spuren gleichzeitig), assistant ca. 241 €, essential ca. 99 € – Stand Nov 2026",
+        "warum": "Der Maßstab für unhörbare Korrektur: Gesang erscheint als Notenblöcke, Tonhöhe, Drift, Vibrato, Timing, Lautstärke und Formanten lassen sich pro Ton einstellen. Über ARA arbeitet es direkt in Logic, Cubase, Studio One, Reaper und ab Live 13 auch in Ableton. Alle Stufen nutzen dieselben Algorithmen.",
+        "einzigartig": {
+          "was_nur_er_kann": "DNA (Direct Note Access): einzelne Töne innerhalb eines Akkords – etwa in einer Gitarren- oder Klavieraufnahme – verschieben, verlängern oder umstimmen.",
+          "gegenueber": "Auto-Tune Pro 11, Waves Tune, Logic Flex Pitch und Cubase VariAudio arbeiten nur einstimmig; nur RipX versucht Ähnliches, aber als eigene DAW.",
+          "beleg": "Celemony-Herstellerseite; Sound On Sound 'Auto-Tune vs Melodyne'"
+        },
+        "links": [
+          {
+            "shop": "Celemony (Hersteller)",
+            "url": "https://www.celemony.com/de/melodyne"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Melodyne+5+editor"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Celemony Melodyne 5 assistant",
+        "preis_ca_eur": 241,
+        "warum": "Gesang ist fast immer einstimmig – und dafür hat assistant alle Werkzeuge von editor (Formant, Drift, Vibrato, Lautstärke, Timing) zur Hälfte des Preises. Wer Ableton Live 13 Suite kauft, bekommt Melodyne essential bereits dazu und kann günstig aufsteigen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Volle Melodyne-Detailbearbeitung pro Ton für einstimmiges Material zum halben editor-Preis.",
+          "gegenueber": "Melodyne essential hat nur das Hauptwerkzeug; Auto-Tune Pro 11 kostet ähnlich viel, ist aber vor allem für Echtzeit gedacht.",
+          "beleg": "Celemony-Editionsvergleich; MusicRadar-Test Melodyne 5.1"
+        },
+        "links": [
+          {
+            "shop": "Celemony (Hersteller)",
+            "url": "https://www.celemony.com/de/melodyne/what-is-melodyne"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Melodyne+5+assistant"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Waves Tune Real-Time",
+        "preis_ca_eur": 35,
+        "preis_hinweis": "Waves-Plugins sind fast dauerhaft reduziert, typischerweise 30–40 € – Stand Nov 2026, aus Wissen",
+        "warum": "Echtzeit-Tonhöhenkorrektur mit sehr geringer Latenz, die man schon beim Einsingen auf dem Kopfhörer hat – vom natürlichen Glätten bis zum harten Robotereffekt. Kostet im Angebot einen Bruchteil von Auto-Tune Pro.",
+        "einzigartig": {
+          "was_nur_er_kann": "Der harte 'Auto-Tune-Sound' live beim Aufnehmen, mit Formant-Korrektur und Tonleiter-Vorgabe, für den Preis eines Abendessens.",
+          "gegenueber": "Melodyne arbeitet nicht in Echtzeit; Auto-Tune Pro 11 leistet dasselbe, kostet aber rund das Sechsfache.",
+          "beleg": "Waves-Herstellerseite (aus Wissen)"
+        },
+        "worauf_die_leute_schwoeren": "In Produzenten-Foren die übliche Budget-Antwort auf 'Auto-Tune ist zu teuer': für Trap/Pop-Effekt reicht es.",
+        "links": [
+          {
+            "shop": "Waves (Hersteller)",
+            "url": "https://www.waves.com/plugins/waves-tune-real-time"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Waves+Tune+Real-Time"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Antares Auto-Tune Pro 11",
+          "wofuer": "der Original-Effekt, Harmony Player für Chorstimmen",
+          "preis_ca_eur": 215
+        },
+        {
+          "produkt": "Logic Flex Pitch / Cubase VariAudio",
+          "wofuer": "schon in der DAW enthalten, für einfache Korrekturen",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "Auburn Sounds Graillon 3",
+          "wofuer": "gratis Grundversion für Pitch-Effekte",
+          "preis_ca_eur": 0
+        }
+      ],
+      "worauf_achten": [
+        "Nachträglich (Melodyne) oder Echtzeit (Auto-Tune, Waves Tune)",
+        "ARA-Unterstützung in der eigenen DAW",
+        "Einstimmig reicht für Gesang – mehrstimmig nur für Instrumente nötig",
+        "Formant-Korrektur gegen 'Mickymaus'-Klang",
+        "Was in der DAW schon enthalten ist (Flex Pitch, VariAudio, Melodyne essential in Live 13 Suite)"
+      ],
+      "vermeiden": [
+        "Melodyne studio kaufen, wenn man nicht mehrere Spuren gleichzeitig bearbeiten muss",
+        "Gesang 'totkorrigieren': jede Note auf 100 % klingt künstlich",
+        "Melodyne essential für Profi-Gesang – zu wenig Werkzeuge"
+      ],
+      "quellen": [
+        {
+          "titel": "Auto-Tune vs Melodyne (Sound On Sound)",
+          "url": "https://www.soundonsound.com/reviews/auto-tune-vs-melodyne",
+          "art": "test"
+        },
+        {
+          "titel": "Celemony Melodyne 5.1 review (MusicRadar)",
+          "url": "https://www.musicradar.com/reviews/celemony-melodyne-51",
+          "art": "test"
+        },
+        {
+          "titel": "Antares Auto-Tune Pro 11 review (MusicRadar)",
+          "url": "https://musicradar.com/reviews/antares-auto-tune-pro-11-review",
+          "art": "test"
+        },
+        {
+          "titel": "Antares Auto-Tune Pro 11 (Sound On Sound)",
+          "url": "https://www.soundonsound.com/reviews/antares-auto-tune-pro-11",
+          "art": "test"
+        },
+        {
+          "titel": "Melodyne (Celemony)",
+          "url": "https://www.celemony.com/de/melodyne",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-06 (Melodyne 6 ist seit Jahren erwartet)"
+    },
+    {
+      "id": "notensatz",
+      "name": "Notensatz (Noten schreiben und drucken)",
+      "warum_wichtig": "Wer für Band, Chor, Orchester oder Schüler Noten schreibt, braucht sauberen Stich, schnelle Eingabe und gute Wiedergabe.",
+      "gral": {
+        "produkt": "Steinberg Dorico Pro 6",
+        "hersteller": "Steinberg",
+        "preis_ca_eur": 579,
+        "warum": "Gilt als das Programm mit dem schönsten automatischen Notenbild: Abstände, Bögen, Stimmen und Seitenumbrüche stimmen meist ohne Nacharbeit. Version 6 (2025) brachte ein Korrekturlese-Panel, das Fehler auflistet, und Cutaway-Partituren. Sound On Sound nennt es ein ausgefeiltes Update; Scoring Notes hebt das Korrekturlesen hervor.",
+        "einzigartig": {
+          "was_nur_er_kann": "Automatisches Verdichten (Condensing): In der Dirigentenpartitur fasst Dorico Stimmen wie Flöte 1 und 2 selbstständig auf ein System zusammen und trennt sie wieder, wenn die Musik es verlangt.",
+          "gegenueber": "Sibelius und MuseScore können das nicht automatisch; Finale wird seit August 2024 nicht mehr weiterentwickelt.",
+          "beleg": "Sound On Sound: Steinberg Dorico 6; Scoring Notes 'Dorico 6 review: Proof positive'"
+        },
+        "links": [
+          {
+            "shop": "Steinberg (Hersteller)",
+            "url": "https://www.steinberg.net/de/dorico/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Dorico+Pro+6"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "MuseScore Studio 4",
+        "preis_ca_eur": 0,
+        "warum": "Kostenlos und quelloffen, mit überraschend gutem Notenbild und – das ist der Clou – realistischer Wiedergabe über die kostenlosen Muse Sounds (Orchester, Klavier, Chor). Für Schule, Band und Hobby reicht es fast immer.",
+        "einzigartig": {
+          "was_nur_er_kann": "Hochwertige Orchester-Samples (Muse Sounds) gratis zur Wiedergabe direkt aus der Partitur – in einer komplett kostenlosen Software.",
+          "gegenueber": "Dorico SE ist gratis, aber auf 8 Spieler begrenzt; Sibelius First gibt es nur im Abo; beide klingen ohne Zusatz-Samples deutlich einfacher.",
+          "beleg": "MuseScore-Herstellerseite (aus Wissen)"
+        },
+        "links": [
+          {
+            "shop": "MuseScore (Hersteller)",
+            "url": "https://musescore.org/de"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Steinberg Dorico Elements 6",
+        "preis_ca_eur": 99,
+        "warum": "Dieselbe Notensatz-Technik wie Dorico Pro für ein Sechstel des Preises, für kleinere Besetzungen (laut Steinberg bis 24 Spieler) – das reicht für Band, Chor und kleines Ensemble. Sound On Sound: deckt die meisten Bedürfnisse von Schülern und Hobby-Musikern ab. Später günstiger Aufstieg auf Pro möglich.",
+        "einzigartig": {
+          "was_nur_er_kann": "Profi-Stichqualität von Dorico für unter 100 €, als Einmalkauf.",
+          "gegenueber": "Sibelius-Stufen gibt es nur im Abo; MuseScore ist gratis, braucht für Profi-Layouts aber mehr Handarbeit.",
+          "beleg": "Sound On Sound: Steinberg Dorico 6 (Elements ca. 99 $)"
+        },
+        "worauf_die_leute_schwoeren": "Unter Notensatz-Leuten der Rat für Umsteiger von Finale: 'Elements kaufen, und wenn man an Grenzen kommt, auf Pro upgraden'.",
+        "links": [
+          {
+            "shop": "Steinberg (Hersteller)",
+            "url": "https://www.steinberg.net/de/dorico/"
+          },
+          {
+            "shop": "Amazon.de (Suche)",
+            "url": "https://www.amazon.de/s?k=Dorico+Elements+6"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Avid Sibelius Ultimate",
+          "wofuer": "Branchenstandard in Verlagen und Schulen, im Abo",
+          "preis_ca_eur": 200
+        },
+        {
+          "produkt": "Dorico SE 6",
+          "wofuer": "gratis bis 8 Spieler",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "Dorico für iPad",
+          "wofuer": "Noten auf dem Tablet, Grundfunktionen gratis",
+          "preis_ca_eur": 0
+        }
+      ],
+      "worauf_achten": [
+        "Größe der Besetzung (Spieler-Limits der günstigen Stufen)",
+        "Eingabe: Tastatur, MIDI-Keyboard oder Stift",
+        "Wiedergabe-Klänge",
+        "Austausch per MusicXML mit anderen Programmen",
+        "Einmalkauf oder Abo"
+      ],
+      "vermeiden": [
+        "Finale neu kaufen oder darauf setzen: MakeMusic hat die Entwicklung im August 2024 eingestellt",
+        "Pro kaufen für Klavier-Leadsheets – Elements oder MuseScore reichen",
+        "Alte Projekte nur im Finale-Format lassen – rechtzeitig als MusicXML exportieren"
+      ],
+      "quellen": [
+        {
+          "titel": "Steinberg Dorico 6 (Sound On Sound)",
+          "url": "https://www.soundonsound.com/reviews/steinberg-dorico-6",
+          "art": "test"
+        },
+        {
+          "titel": "Dorico 6 review: Proof positive (Scoring Notes)",
+          "url": "https://www.scoringnotes.com/reviews/dorico-6/",
+          "art": "test"
+        },
+        {
+          "titel": "Steinberg releases Dorico 6 (KVR Audio)",
+          "url": "https://www.kvraudio.com/news/steinberg-releases-dorico-6-music-notation-software-63691",
+          "art": "presse"
+        },
+        {
+          "titel": "Dorico (Steinberg)",
+          "url": "https://www.steinberg.net/de/dorico/",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-05 (Dorico 7 im Zwei-Jahres-Rhythmus möglich)"
+    },
+    {
+      "id": "lern-apps-instrument",
+      "name": "Lern-Apps für Instrumente (Gitarre, Klavier, Gesang)",
+      "warum_wichtig": "Eine gute App hört zu, korrigiert sofort und hält dran – eine schlechte bringt nur Tasten-Nachdrücken bei.",
+      "gral": {
+        "produkt": "Yousician",
+        "hersteller": "Yousician Ltd.",
+        "preis_ca_eur": 140,
+        "preis_hinweis": "Jahresabo je nach Paket ca. 100–180 €, Monatsabo deutlich teurer – Stand Nov 2026, aus Wissen",
+        "warum": "Eine App für Gitarre, Klavier, Bass, Ukulele und Gesang, die über das Handy-Mikrofon hört, ob man richtig spielt. Lernpfade, Songs und Übungen sind spielerisch aufgebaut. Im deutschen Vergleich von trusted.de Testsieger (Note 1,3) vor Simply Piano und Flowkey (je 1,5).",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein Abo für fünf Instrumente inklusive Gesang, mit Echtzeit-Erkennung auch akustischer Instrumente über das Mikrofon.",
+          "gegenueber": "Flowkey und Skoove sind nur Klavier; Simply hat getrennte Apps; JustinGuitar hat keine Echtzeit-Bewertung.",
+          "beleg": "trusted.de-Vergleich Klavier-Apps (Yousician 1,3)"
+        },
+        "links": [
+          {
+            "shop": "Yousician (Hersteller)",
+            "url": "https://yousician.com/"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "JustinGuitar",
+        "preis_ca_eur": 0,
+        "warum": "Ein kompletter, sauber aufgebauter Gitarrenkurs von einem erfahrenen Lehrer, über 1.000 Lektionen kostenlos auf der Website und YouTube; die App ergänzt Übungen und Song-Begleitung. Lehrt Technik in der richtigen Reihenfolge statt nur Songs.",
+        "einzigartig": {
+          "was_nur_er_kann": "Vollständiger Lehrplan vom ersten Akkord bis Blues und Jazz, kostenlos und ohne Abo-Zwang.",
+          "gegenueber": "Yousician, Fender Play und Simply Guitar verlangen für den Hauptinhalt ein Abo.",
+          "beleg": "JustinGuitar-Website (aus Wissen); Reddit r/guitar FAQ empfiehlt ihn als Standard"
+        },
+        "links": [
+          {
+            "shop": "JustinGuitar (Hersteller)",
+            "url": "https://www.justinguitar.com/"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Piano Marvel",
+        "preis_ca_eur": 120,
+        "preis_hinweis": "Grundstufe gratis, Premium ca. 130 $/Jahr oder ca. 15–18 $/Monat – Stand Nov 2026",
+        "warum": "Für ähnlich viel Geld wie Simply Piano oder Flowkey lernt man hier wirklich Notenlesen: Methodenkurse, große Notenbibliothek und ein standardisierter Blattspiel-Test, der den Fortschritt misst. Am besten mit MIDI-Keyboard, Mikrofon-Modus auf iOS wird besser.",
+        "einzigartig": {
+          "was_nur_er_kann": "SASR (Standard Assessment of Sight Reading): ein normierter Blattspiel-Test, der die Lesefähigkeit in Punkten misst und über die Zeit verfolgt.",
+          "gegenueber": "Simply Piano, Flowkey, Skoove und Yousician haben keinen standardisierten Blattspiel-Test.",
+          "beleg": "Piano-Marvel-Reviews (Pianist's Compass, Top Ten Reviews); App-Store-Preise"
+        },
+        "worauf_die_leute_schwoeren": "Bei Klavierlehrern und in Piano-Foren die App, die 'echtes Notenlesen statt Leuchttasten nachdrücken' beibringt.",
+        "links": [
+          {
+            "shop": "Piano Marvel (Hersteller)",
+            "url": "https://pianomarvel.com/"
+          },
+          {
+            "shop": "App Store",
+            "url": "https://apps.apple.com/de/app/piano-marvel-lessons-music/id1016751878"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Flowkey",
+          "wofuer": "Lieblingssongs am Klavier mit echtem Handvideo, ohne Spielchen",
+          "preis_ca_eur": 120
+        },
+        {
+          "produkt": "Simply Piano",
+          "wofuer": "schneller, spielerischer Einstieg für Kinder und Anfänger",
+          "preis_ca_eur": 120
+        },
+        {
+          "produkt": "Skoove",
+          "wofuer": "Klavier mit Notenlesen von Anfang an, KI-Rückmeldung",
+          "preis_ca_eur": 120
+        },
+        {
+          "produkt": "Melodics",
+          "wofuer": "Fingerdrumming, Pads und E-Drums mit genauer Timing-Bewertung",
+          "preis_ca_eur": 100
+        }
+      ],
+      "worauf_achten": [
+        "Erkennung per Mikrofon oder MIDI (MIDI ist genauer)",
+        "Lernt man Notenlesen oder nur Nachspielen?",
+        "Kostenlose Testphase und Kündigung",
+        "Jahresabo statt Monatsabo (oft weniger als die Hälfte)",
+        "Ersetzt keinen Lehrer für Haltung und Technik"
+      ],
+      "vermeiden": [
+        "Monatsabo laufen lassen, obwohl man nicht übt",
+        "Nur Gamification-Apps: Fortschritt stockt oft nach dem Anfang",
+        "Mehrere Klavier-Apps gleichzeitig abonnieren"
+      ],
+      "quellen": [
+        {
+          "titel": "Die besten Klavier-lernen-Apps (trusted.de)",
+          "url": "https://trusted.de/beste-klavier-lernen-apps",
+          "art": "test"
+        },
+        {
+          "titel": "Best piano learning apps (American Songwriter)",
+          "url": "https://americansongwriter.com/best-piano-learning-apps/",
+          "art": "test"
+        },
+        {
+          "titel": "Piano Marvel review: Best lesson platform so far (Pianist's Compass)",
+          "url": "https://pianistscompass.com/?p=15455",
+          "art": "test"
+        },
+        {
+          "titel": "Piano Marvel review (Top Ten Reviews)",
+          "url": "https://www.toptenreviews.com/piano-marvel-review",
+          "art": "test"
+        }
+      ],
+      "sicherheit": "teilweise",
+      "neu_pruefen": "2027-03 (Abo-Preise ändern sich häufig)"
+    },
+    {
+      "id": "gehoer-theorie",
+      "name": "Gehörbildung und Musiktheorie",
+      "warum_wichtig": "Wer Intervalle, Akkorde und Stufen hört, spielt Songs schneller nach, improvisiert besser und mischt genauer.",
+      "gral": {
+        "produkt": "EarMaster 7",
+        "hersteller": "EarMaster ApS",
+        "preis_ca_eur": 60,
+        "preis_hinweis": "Desktop-Lizenz bzw. App-Freischaltung/Abo – Modell je Plattform verschieden, ca. 5 €/Monat bis ca. 60 € – Stand Nov 2026, aus Wissen",
+        "warum": "Das umfangreichste Gehörbildungsprogramm: Intervalle, Akkorde, Tonleitern, Akkordfolgen, Rhythmus, Blattsingen und ein Jazz-Kurs, für Anfänger bis Musikstudium. Wird in Foren und an Musikschulen am häufigsten genannt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Bewertet Nachsingen über das Mikrofon und Rhythmus-Klopfen – man antwortet mit der Stimme statt nur per Knopf.",
+          "gegenueber": "Functional Ear Trainer und Tenuto lassen nur per Antippen antworten.",
+          "beleg": "EarMaster-Forum 'Is EarMaster really the best ear training app?' (häufigste Empfehlung); Herstellerseite"
+        },
+        "links": [
+          {
+            "shop": "EarMaster (Hersteller)",
+            "url": "https://www.earmaster.com/de/"
+          }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Functional Ear Trainer",
+        "preis_ca_eur": 0,
+        "warum": "Gratis-App nach der Methode von Alain Benbassat: Erst erklingt eine Kadenz, dann ein Ton, und man bestimmt dessen Stufe in der Tonart. So lernt man, wie Töne sich in einem Song 'anfühlen' – genau das braucht man zum Heraushören.",
+        "einzigartig": {
+          "was_nur_er_kann": "Trainiert konsequent funktionales Hören (Tonstufen im Tonart-Zusammenhang) statt isolierter Intervalle.",
+          "gegenueber": "Die meisten Apps (auch Tenuto) trainieren Intervalle losgelöst vom Tonart-Zusammenhang.",
+          "beleg": "Herstellerseite (aus Wissen); Ear-Training-Übersichten"
+        },
+        "links": [
+          {
+            "shop": "Functional Ear Trainer (Hersteller)",
+            "url": "https://www.miles.be/"
+          }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Tenuto (musictheory.net)",
+        "preis_ca_eur": 4,
+        "warum": "Für einmal ca. 4 € die beliebten Übungen von musictheory.net offline auf iPhone und iPad: Noten lesen, Tonleitern, Akkorde, Intervalle, Gehör, Griffbrett und Klaviatur – alle frei einstellbar. Die Website mit Lektionen ist gratis.",
+        "einzigartig": {
+          "was_nur_er_kann": "Über 20 frei konfigurierbare Theorie- und Gehörübungen für einen Einmalpreis von wenigen Euro, ohne Abo.",
+          "gegenueber": "EarMaster und Yousician kosten im Jahr ein Vielfaches; Functional Ear Trainer deckt keine Theorie ab.",
+          "beleg": "musictheory.net (aus Wissen)"
+        },
+        "worauf_die_leute_schwoeren": "In Theorie-Foren der Standardlink für Einsteiger: 'musictheory.net für die Lektionen, Tenuto zum Üben unterwegs'.",
+        "links": [
+          {
+            "shop": "musictheory.net (Hersteller)",
+            "url": "https://www.musictheory.net/products/tenuto"
+          }
+        ]
+      },
+      "alternativen": [
+        {
+          "produkt": "Teoria.com",
+          "wofuer": "kostenlose Website mit Theorie und Gehörübungen",
+          "preis_ca_eur": 0
+        },
+        {
+          "produkt": "SoundGym",
+          "wofuer": "Gehörtraining für Tontechnik (Frequenzen, Kompression)",
+          "preis_ca_eur": 80
+        }
+      ],
+      "worauf_achten": [
+        "Funktionales Hören (Stufen) statt nur Intervalle",
+        "Antworten per Stimme oder Instrument möglich?",
+        "Anpassbarer Schwierigkeitsgrad",
+        "Täglich 10 Minuten üben – Erinnerungen und Statistik helfen",
+        "Einmalkauf oder Abo"
+      ],
+      "vermeiden": [
+        "Nur Intervalle mit Merksongs üben – hilft beim Heraushören von Melodien kaum",
+        "Teure Abos, bevor man die Gratis-Apps ausgeschöpft hat"
+      ],
+      "quellen": [
+        {
+          "titel": "Is EarMaster really the best ear training app out there? (EarMaster-Forum)",
+          "url": "https://www.earmaster.com/forum/viewtopic.php?p=38483",
+          "art": "reddit"
+        },
+        {
+          "titel": "Functional Ear Trainer (Hersteller)",
+          "url": "https://www.miles.be/",
+          "art": "hersteller"
+        },
+        {
+          "titel": "Tenuto (musictheory.net)",
+          "url": "https://www.musictheory.net/products/tenuto",
+          "art": "hersteller"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "neu_pruefen": "2027-06"
+    }
+  ]
+}

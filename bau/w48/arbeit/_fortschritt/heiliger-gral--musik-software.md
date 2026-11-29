@@ -2,7 +2,7 @@
 Ziel: arbeit/gral/daten/musik-software.json (>=8 Kategorien)
 ## Stand
 - [x] Recherche begonnen (29.11.2026)
-- [ ] Fortsetzung 2: offen Stems-Stand, Pro-Q 4, Notensatz Dorico 6, Lern-Apps, BeatMaker/Koala, dann JSON schreiben
+- [x] Fortsetzung 2 erledigt
 ## Geplante Kategorien
 1 DAW Desktop, 2 DAW iPad/iPhone, 3 Mastering, 4 Synth-Plugins Desktop, 5 Synth-Apps iOS, 6 Stem-Trennung, 7 Gesangs-Tools (Pitch), 8 Notensatz, 9 Lern-Apps Musik, (10 Beat-/Sampler-Apps mobil)
 ## Notizen
@@ -38,3 +38,4 @@ Ziel: arbeit/gral/daten/musik-software.json (>=8 Kategorien)
 - Kategorien-Entscheidung (12): daw-desktop(Gral Ableton Suite / PL Logic / GT Reaper), daw-mobil(Logic iPad / GarageBand / Cubasis), beat-sampler-mobil(Koala / BeatMaker 3 / Drambo), mastering(Ozone 12 Adv / Pro-L 2 / Elevate?), mixing-eq(Pro-Q 4 / TDR Nova / Kirchhoff), synth-plugin(Serum 2 / Vital / Pigments 7), synth-ios(Animoog Z / Synth One / Nave?), stems(SpectraLayers / UVR5 / Logic Stem Splitter), pitch(Melodyne editor / assistant / Waves Tune RT), notensatz(Dorico Pro 6 / MuseScore / Dorico Elements), lern-instrument(Yousician / JustinGuitar / Piano Marvel?), gehoer(EarMaster / FET / Tenuto)
 - NAECHSTER SCHRITT: JSON schreiben
 - [x] Teil 1 geschrieben: werkzeug/musik_teil1.py (6 Kategorien). Weiter: musik_teil2.py (Synth iOS, Stems, Pitch, Notensatz, Lern-Apps, Gehoer) + bau
+- [x] FERTIG 29.11.: daten/musik-software.json (12 Kategorien, geprueft mit werkzeug/musik_bau.py). Quellcode: werkzeug/musik_teil1.py, musik_teil2.py

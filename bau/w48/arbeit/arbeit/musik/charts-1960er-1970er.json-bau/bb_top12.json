@@ -433,7 +433,7 @@
    "pos": 12,
    "titel": "Puff, the Magic Dragon",
    "titel_link": "Puff, the Magic Dragon",
-   "interpret": "rowspan=\"2\"| Peter, Paul and Mary",
+   "interpret": "Peter, Paul and Mary",
    "interpret_links": [
     "Peter, Paul and Mary"
    ]
@@ -444,10 +444,20 @@
    "pos": 1,
    "titel": "I Want to Hold Your Hand",
    "titel_link": "I Want to Hold Your Hand",
-   "interpret": "rowspan=\"2\"| The Beatles",
+   "interpret": "The Beatles",
    "interpret_links": [
     "The Beatles"
    ]
+  },
+  {
+   "pos": 2,
+   "titel": "She Loves You",
+   "titel_link": "She Loves You",
+   "interpret": "The Beatles",
+   "interpret_links": [
+    "The Beatles"
+   ],
+   "hinweis": "Interpretenzelle per rowspan, von Hand ergänzt"
   },
   {
    "pos": 3,
@@ -1314,9 +1324,9 @@
  "1972": [
   {
    "pos": 1,
-   "titel": "data-sort-value=\"&quot;First Time\"| \"The First Time Ever I Saw Your Face",
+   "titel": "The First Time Ever I Saw Your Face",
    "titel_link": "The First Time Ever I Saw Your Face",
-   "interpret": "data-sort-value=\"Flack\"| Roberta Flack",
+   "interpret": "Roberta Flack",
    "interpret_links": [
     "Roberta Flack"
    ]
@@ -1325,7 +1335,7 @@
    "pos": 2,
    "titel": "Alone Again (Naturally)",
    "titel_link": "Alone Again (Naturally)",
-   "interpret": "data-sort-value=\"Osullivan\"| Gilbert O'Sullivan",
+   "interpret": "Gilbert O'Sullivan",
    "interpret_links": [
     "Gilbert O'Sullivan"
    ]
@@ -1334,7 +1344,7 @@
    "pos": 3,
    "titel": "American Pie",
    "titel_link": "American Pie (song)",
-   "interpret": "data-sort-value=\"McLean\"| Don McLean",
+   "interpret": "Don McLean",
    "interpret_links": [
     "Don McLean"
    ]
@@ -1343,16 +1353,16 @@
    "pos": 4,
    "titel": "Without You",
    "titel_link": "Without You (Badfinger song)",
-   "interpret": "data-sort-value=\"Nilsson\"| Harry Nilsson",
+   "interpret": "Harry Nilsson",
    "interpret_links": [
     "Harry Nilsson"
    ]
   },
   {
    "pos": 5,
-   "titel": "data-sort-value=\"&quot;Candy Man\"| \"The Candy Man",
+   "titel": "The Candy Man",
    "titel_link": "The Candy Man",
-   "interpret": "data-sort-value=\"Davis, Sammy\"| Sammy Davis Jr.",
+   "interpret": "Sammy Davis Jr.",
    "interpret_links": [
     "Sammy Davis Jr."
    ]
@@ -1361,7 +1371,7 @@
    "pos": 6,
    "titel": "I Gotcha",
    "titel_link": "I Gotcha (Joe Tex song)",
-   "interpret": "data-sort-value=\"Tex\"| Joe Tex",
+   "interpret": "Joe Tex",
    "interpret_links": [
     "Joe Tex"
    ]
@@ -1370,16 +1380,16 @@
    "pos": 7,
    "titel": "Lean on Me",
    "titel_link": "Lean on Me (song)",
-   "interpret": "data-sort-value=\"Withers\"| Bill Withers",
+   "interpret": "Bill Withers",
    "interpret_links": [
     "Bill Withers"
    ]
   },
   {
    "pos": 8,
-   "titel": "data-sort-value=\"&quot;Baby Dont\"| \"Baby, Don't Get Hooked on Me",
+   "titel": "Baby, Don't Get Hooked on Me",
    "titel_link": "Baby, Don't Get Hooked on Me",
-   "interpret": "data-sort-value=\"Davis, Mac\"| Mac Davis",
+   "interpret": "Mac Davis",
    "interpret_links": [
     "Mac Davis"
    ]
@@ -1397,7 +1407,7 @@
    "pos": 10,
    "titel": "Daddy Don't You Walk So Fast",
    "titel_link": "Daddy Don't You Walk So Fast",
-   "interpret": "data-sort-value=\"Newton\"| Wayne Newton",
+   "interpret": "Wayne Newton",
    "interpret_links": [
     "Wayne Newton"
    ]
@@ -1406,7 +1416,7 @@
    "pos": 11,
    "titel": "Let's Stay Together",
    "titel_link": "Let's Stay Together (Al Green song)",
-   "interpret": "data-sort-value=\"Green\"| Al Green",
+   "interpret": "Al Green",
    "interpret_links": [
     "Al Green"
    ]
