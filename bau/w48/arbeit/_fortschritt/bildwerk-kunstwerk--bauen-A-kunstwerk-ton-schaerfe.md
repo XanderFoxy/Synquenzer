@@ -30,3 +30,8 @@ Nächster Schritt: Abnahme-Messung bw-test/kunst/kunst-abnahme.js, dann UI (modi
       (3) Einmessen läuft immer an die Grenze (Mini-Maß 8er-Blöcke zu klein).
       LÖSUNG (in Arbeit): Licht nur über breite Spot-Karte (Alpha-Kanal, σ≈16 %), Low/High-Key als punktweise Kurve im Log-Raum
       (Anker = helle Motiv-Töne), Abwedeln nur obere Mitten, Volumen = Kontrast um Motiv-Mittel (punktweise), Mini-Maß 16er-Blöcke, Ziele neu
+- [x] Umbau Kunst-Shader fertig (keine Aura mehr; Low/High-Key punktweise Kurven, Anker = Gesichts-Töne eHell/eMo, Akzente = dunkel
+      relativ zu eHell in Augen/Lippen-Flecken). Abnahme-Lauf 4 (kunst-abnahme.json): 0 neue Clip-Pixel, Farbton ≤0,44°, keine Lücken,
+      lok. Kontrast Motiv Porträt: natürl. ×1,41 / plast. ×1,56 / dram. ×1,69 / Low ×1,10 / High ×1,0; Landschaft ×1,33/1,42/1,48;
+      Einmessen 0,55–0,9 s (Software-GL), kal 0,74–2,2. Bilder angesehen: plausibel.
+Nächster Schritt: UI (modi.js kunstBlock + Licht-Chip, Auto-Kachel app.js, Schärfe-Tipp + „1:1 prüfen“, app.zeigeEinsZuEins)
