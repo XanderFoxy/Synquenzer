@@ -9,6 +9,9 @@ Liest alle Quelldaten frisch ein und erzeugt die App-Daten in ../daten/:
   kategorien.json       für jede Kategorie alle Notiz-Verweise (Filter quer durch den Koran)
   suche-de.json         kompakter deutscher Text für die Volltextsuche (wird erst bei der Suche geladen)
   thesen.json           Thesen Xander aus den Dossiers + Bewertungen an einzelnen Versen
+  u/001.json … 114.json Mushaf-Text (Tanzil Uthmani 1.1, unverändert) – aus religion/v2/arabisch/app (bau_arabisch.py)
+  ar-meta.json          Juzʾ, Ḥizb/Rubʿ, Seiten (Medina-Mushaf), Sajda, arabische Surennamen, Zähl-/Lizenzhinweise
+  dazu im App-Ordner:   orient.js, schrift/amiri-quran-arabic.woff2 + OFL.txt, lizenz-tanzil.txt (alle erst bei Bedarf geladen)
 
 Danach: Prüfungen (6236 Verse mit ar+de, alle Notiz-Verweise gültig, JSON gültig),
 Privatsphäre-Prüfung über alle Ausgabedaten und Eintrag von Fassung + Prüfsummen in ../sw.js.
@@ -30,7 +33,7 @@ import unicodedata
 from collections import Counter, OrderedDict, defaultdict
 from pathlib import Path
 
-FASSUNG = '1.1'          # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
+FASSUNG = '1.2'          # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
 STAND = '2026-11-29'
 
 HIER = Path(__file__).resolve().parent
@@ -487,12 +490,15 @@ def main():
 
     # --- Ausgabe vorbereiten
     if AUS.exists():
-        for sub in ('s', 'themen'):
+        for sub in ('s', 'themen', 'u'):
             if (AUS / sub).exists():
                 shutil.rmtree(AUS / sub)
         for f in AUS.glob('*.json'):
             f.unlink()
     AUS.mkdir(parents=True, exist_ok=True)
+
+    # --- Arabische Leser (Fassung 1.2): Mushaf-Text, Orientierung, Schrift – unverändert übernehmen
+    AR = arabisch_kopieren(Q, vz)
 
     # --- Suren-Dateien
     index_suren = []
@@ -536,6 +542,9 @@ def main():
         index_suren.append({
             'nr': nr, 'name': obj['name'], 'de': obj['de'], 'ar': obj['ar'], 'ort': ort_txt, 'o': o, 'v': vz[nr],
             'z': len(drin), 'k': {k: kz[k] for k in KATEGORIEN if kz.get(k)}, 'kurz': kurz,
+            **({'arn': AR['suren'][nr - 1][0]} if AR else {}),
+            # Ort umstritten: Forschung (App) und Medina-Mushaf/Tanzil sagen Verschiedenes (heute nur Sure 55)
+            **({'ou': AR['suren'][nr - 1][3]} if AR and AR['suren'][nr - 1][3] != o else {}),
         })
 
     # --- Themen
@@ -1101,7 +1110,7 @@ def privat_pruefen(Q):
         shingles |= {' '.join(w[i:i + 9]) for i in range(len(w) - 8)}
     hinweise = []
     app_dateien = [APP / d[2:] for d in SCHALE if d.startswith('./') and len(d) > 2 and not d.startswith('./daten/')]
-    app_dateien += [APP / 'sw.js']
+    app_dateien += [APP / 'sw.js', APP / 'orient.js']
     for p in sorted(AUS.rglob('*.json')) + [p for p in app_dateien if p.exists()]:
         txt = p.read_text(encoding='utf-8')
         low = txt.lower()
@@ -1157,6 +1166,48 @@ def privat_pruefen(Q):
               + ', '.join(f'„{k}“ {v}×' for k, v in allg.items() if v))
 
 
+# ---------------------------------------------------------------- Arabische Leser (Fassung 1.2)
+# Fertige Daten aus religion/v2/arabisch/app (gebaut und geprüft von bau_arabisch.py, siehe PLAN-ARABISCH.md).
+# Der Mushaf-Text wird Byte für Byte kopiert (Tanzil-Lizenz: nur unverändert weitergeben).
+AR_EXTRA = ['./orient.js', './schrift/amiri-quran-arabic.woff2', './schrift/OFL.txt', './lizenz-tanzil.txt']
+
+
+def arabisch_kopieren(Q, vz):
+    qa = Q / 'arabisch' / 'app'
+    if not (qa / 'meta.json').exists():
+        warn('arabisch/app fehlt – Mushaf-Schrift und arabische Orientierung nicht eingebaut')
+        return None
+    meta = lies(qa / 'meta.json')
+    (AUS / 'u').mkdir(parents=True, exist_ok=True)
+    gz = 0
+    for nr in range(1, 115):
+        q = qa / 'u' / f'{nr:03d}.json'
+        d = lies(q)
+        if d.get('s') != nr or len(d.get('v', [])) != vz[nr]:
+            fehler(f'arabisch u/{nr:03d}.json: {len(d.get("v", []))} Verse statt {vz[nr]}')
+        if 'Tanzil' not in d.get('q', '') or 'tanzil.net' not in d.get('q', ''):
+            fehler(f'arabisch u/{nr:03d}.json: Tanzil-Hinweis (q) fehlt')
+        shutil.copyfile(q, AUS / 'u' / f'{nr:03d}.json')
+    shutil.copyfile(qa / 'meta.json', AUS / 'ar-meta.json')
+    shutil.copyfile(qa / 'orient.js', APP / 'orient.js')
+    shutil.copyfile(qa / 'lizenz-tanzil.txt', APP / 'lizenz-tanzil.txt')
+    (APP / 'schrift').mkdir(exist_ok=True)
+    for f in ('amiri-quran-arabic.woff2', 'OFL.txt'):
+        shutil.copyfile(qa / 'schrift' / f, APP / 'schrift' / f)
+    if len(meta.get('suren', [])) != 114 or [x[2] for x in meta['suren']] != [vz[n] for n in range(1, 115)]:
+        fehler('ar-meta.json: Verszahlen passen nicht zur App')
+    for k, n in (('juz', 30), ('viertel', 240), ('seite', 604)):
+        if len(meta.get(k, [])) != n:
+            fehler(f'ar-meta.json: {k} hat {len(meta.get(k, []))} statt {n} Einträge')
+    import gzip
+    gz = sum(len(gzip.compress((AUS / 'u' / f'{n:03d}.json').read_bytes())) for n in range(1, 115))
+    print(f'Arabisch: 114 Mushaf-Suren (gz {gz / 1e3:.0f} kB gesamt), ar-meta.json, orient.js, Schrift '
+          f'{(APP / "schrift" / "amiri-quran-arabic.woff2").stat().st_size / 1e3:.1f} kB – alles erst bei Bedarf geladen')
+    if not meta.get('text', {}).get('pausenzeichen'):
+        print('  Hinweis: Mushaf-Text noch ohne Pausenzeichen (Tanzil-Fassung mit Pausenzeichen siehe PLAN-ARABISCH.md)')
+    return meta
+
+
 # ---------------------------------------------------------------- Service Worker
 # PNG-Symbole braucht nur „Zum Home-Bildschirm“ – nicht offline, darum nicht in der Schale (schnellere Einrichtung).
 SCHALE = ['./', './index.html', './stil.css', './app.js', './manifest.webmanifest', './icon.svg', './daten/index.json']
@@ -1180,6 +1231,9 @@ def sw_eintragen():
             warn(f'App-Datei fehlt: {d}')
     daten = {('./daten/' + str(p.relative_to(AUS)).replace(os.sep, '/')): summe(p)
              for p in sorted(AUS.rglob('*.json')) if p.name != 'index.json' or p.parent != AUS}
+    for d in AR_EXTRA:                      # erst bei Bedarf geladen, offline nach dem ersten Öffnen
+        if (APP / d[2:]).exists():
+            daten[d] = summe(APP / d[2:])
     alles = hashlib.sha256(json.dumps([pruef, daten], sort_keys=True).encode()).hexdigest()[:8]
     version = f'koran-{FASSUNG}-{alles}'
     t = sw.read_text(encoding='utf-8')

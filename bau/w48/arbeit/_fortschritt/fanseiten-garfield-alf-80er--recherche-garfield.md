@@ -15,3 +15,4 @@ Notizen-Bausteine: arbeit/fanseiten/recherche-garfield/*.md (je Thema)
 - 05-figuren-medien.md gespeichert (Figuren mit Debüts, Stimmen, Webkultur, Serie 2026, Film-Fortsetzung, Escape from Monday)
 - 06-theorien-kurioses.md gespeichert
 - 07-buecher-merch.md gespeichert
+- 08-tv-film.md gespeichert

@@ -15,3 +15,10 @@ Arbeitsordner: arbeit/koran/ (Stand 1.1). Daten/Plan: religion/v2/arabisch/ (PLA
     Standard unverändert. Ortszeile als 2. Zeile im Kopftitel (Sure), Tipp -> Sprung-Blatt (deute). Randmarken im
     Vers-Artikel (nicht als eigene Kinder von #verse, weil weiter() children.length zählt). Start-Reiter Suren/Juz/Hizb/Seiten
     nur wenn uth||arUI. Suche versteht deute() auch im Standard. #2:255 Kurzlink. Über: Abschnitt Arabisch + Lizenzen.
+
+## Baustein 1 fertig: bau.py + sw.js
+- Patch-Skript: arbeit/koran-ar-bausteine/patch_bau.py (idempotent). bau.py läuft: OK, Privatsphäre ✓, SW koran-1.2-b30066ea
+  (7 App-Dateien Schale, 253 Datendateien lazy inkl. u/*, ar-meta.json, orient.js, schrift/*, lizenz-tanzil.txt)
+- sw.js: fetch-Bedingung `if (DATEN[rel])` (lazy auch außerhalb daten/)
+- index.json: arn (Tanzil-Name) je Sure, ou:'md' nur Sure 55
+## Nächster Schritt: Baustein 2 = CSS (stil.css) für Mushaf/RTL/Marken/Reiter/Sprungblatt/Sprachpille
