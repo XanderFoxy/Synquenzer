@@ -10,4 +10,5 @@ Start: 2026-11-29
 - Plan geändert: Jenseits-Abschnitt mit Dschahiliya-Weltbild zusammenlegen
 - [ ] Bausteine teil1..teil4 als JSON in religion/v2/_bau_vorgeschichte/
 - [ ] Zusammenbau -> dossiers-neu/vorgeschichte_weltbilder.json
-Nächster Schritt: teil1.json (Abschnitte 1–6) schreiben
+- [x] teil1.json (Abschnitte 1–6) fertig, JSON ok
+Nächster Schritt: teil2.json (7 Eridu/Uruk, 8 Henotheismus, 9 Götterbilder, 10 Jenseits+Dschahiliya-Zweifel? -> nein: 10 Achsenzeit, 11 Klassiker, 12 Ibn Khaldun)
