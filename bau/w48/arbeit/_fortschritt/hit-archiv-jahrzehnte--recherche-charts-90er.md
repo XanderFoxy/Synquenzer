@@ -24,3 +24,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - wtparse.py: Hilfsfunktionen (find_templates, split_params, plain, first_link, year, norm)
 - de_titel_je_lied.json, en_titel_je_lied.json erzeugt; en-Kandidaten kand_en.json -> en_kand.json (läuft)
 - notizen/notizen_a.json (93 Nr.-1-Lieder) + notizen/notizen_b.json (108 Top-20-Lieder): hintergrund-Texte, Schlüssel = Titel wie in lieder_basis.json
+- Ergänzungen (7 Eurodance + 7 UK/US) erg_en.txt/erg_de.txt -> in en_kand.json/de_kand.json geholt; manuelle Treffer 2. Runde (kand2_*.txt)

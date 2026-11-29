@@ -30,3 +30,6 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - texte_B.txt fertig (57-112)
 - en_art.json fertig (358), tabelle.json gebaut (257 Lieder inkl. 39 Ergänzungen; 26 ohne de/en-Artikel)
 - texte_C.txt (113-170), texte_D.txt (171-218) fertig; Alben-Abruf en_alben.txt -> en_alben.json läuft
+- texte_E.txt (219-257) fertig -> alle 257 Datensätze in texte_A..E.txt
+- alben_info.json (Albumjahre aus en-Albumartikeln), Abgleich gemacht: 89 François=1989, 113 D.I.S.C.O.=1980, 139 Trio: Da Da Da nicht auf Original-LP 1981 -> album null
+- Nächster Schritt: baue_json.py schreiben (Overrides: Labels 1,2,5,15,24,30,48,57,85,96,98,99,104,105,109,110,112; en-Ausschluss 13) -> daten/charts-1980er.json, mit python3 prüfen

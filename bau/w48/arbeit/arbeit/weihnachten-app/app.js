@@ -125,7 +125,7 @@
       var x = cx + rx * rr * Math.cos(th);
       var y = cy + ry * rr * Math.sin(th) - (1 - u * u) * 15;
       var aus = Math.atan2(ry * Math.sin(th), rx * Math.cos(th)) * 180 / Math.PI;
-      var rot = aus + (R() - 0.5) * 120;
+      var rot = u < -0.55 ? aus + 180 + (R() - 0.5) * 90 : aus + (R() - 0.5) * 120;
       var tiefe = (Math.sin(th) + 1) / 2;
       var s = (0.6 + R() * 0.45) * (0.82 + 0.2 * tiefe);
       var hell = Math.floor(R() * 3) + (u < 0.2 ? 1 : 0) + (tiefe > 0.5 ? 1 : 0) + (i % 9 === 0 ? 1 : 0);
@@ -190,7 +190,8 @@
     teile.sort(function (a, b) { return a.y - b.y; });
     var defs = '<defs>' +
       '<g id="zw"><path d="' + zweigPfad() + '" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></g>' +
-      '<radialGradient id="schatten"><stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>' +
+      '<radialGradient id="schatten"><stop offset="0" stop-color="#000" stop-opacity=".12"/><stop offset=".5" stop-color="#000" stop-opacity=".22"/><stop offset=".72" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>' +
+      '<radialGradient id="tisch" cy=".4"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".16"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>' +
       '<radialGradient id="beere" cx=".35" cy=".35"><stop offset="0" stop-color="#ff7a6a"/><stop offset=".5" stop-color="#c0141f"/><stop offset="1" stop-color="#5a0610"/></radialGradient>' +
       '<radialGradient id="kugel" cx=".35" cy=".35"><stop offset="0" stop-color="#fff6d2"/><stop offset=".45" stop-color="#e6be6c"/><stop offset="1" stop-color="#7a4c16"/></radialGradient>' +
       '<linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8333a"/><stop offset=".55" stop-color="#9e1f27"/><stop offset="1" stop-color="#5e0d16"/></linearGradient>' +
@@ -207,7 +208,7 @@
     var stern = '<g class="weihnachtsstern" transform="translate(300 52)"><circle class="stern-schein" r="58" fill="url(#sternSchein)"/>' +
       '<path d="M0 -30L6.5 -9L28 -9L10.5 4L17 25L0 12L-17 25L-10.5 4L-28 -9L-6.5 -9Z" fill="url(#sternG)" stroke="#fff3c4" stroke-width="1"/>' +
       '<path d="M0 -46V-34M0 30V44M-44 0H-32M32 0H44" stroke="#ffe7a0" stroke-width="1.6" stroke-linecap="round" opacity=".7"/></g>';
-    var grund = '<ellipse cx="300" cy="356" rx="290" ry="104" fill="url(#schatten)"/>' +
+    var grund = '<ellipse cx="300" cy="356" rx="290" ry="104" fill="url(#schatten)"/>' + (L.kerzen ? '<ellipse cx="300" cy="318" rx="150" ry="50" fill="url(#tisch)"/>' : '') +
       '<path fill-rule="evenodd" fill="#08261b" d="M' + (cx - 252) + ' ' + cy + 'a252 108 0 1 0 504 0a252 108 0 1 0 -504 0ZM' + (cx - 148) + ' ' + (cy - 8) + 'a148 48 0 1 0 296 0a148 48 0 1 0 -296 0Z"/>';
     return '<svg viewBox="0 0 600 470" role="img" aria-label="Adventskranz mit ' + L.kerzen + ' brennenden Kerzen" class="' + (L.modus === 'weihnachten' ? 'weihnachten' : '') + '">' + defs + stern + grund +
       teile.map(function (t) { return t.s; }).join('') + '<g pointer-events="none">' + licht + '</g></svg>';
@@ -624,6 +625,9 @@
       (a.offen && a.offen.length ? '<div class="box-mythos"><strong>Noch nicht ganz geklärt</strong><ul style="margin:4px 0 0">' + liste(a.offen, function (o) { return '<li>' + esc(o) + '</li>'; }) + '</ul></div>' : '') +
       quellenHtml(a.quellen) + '</article>';
     $$('[data-noten]', ziel).forEach(function (k) { k.addEventListener('click', function () { spieleMelodie(k); }); });
+    $$('.bilder img', ziel).forEach(function (im) {
+      im.addEventListener('error', function () { var a = im.parentNode, d = document.createElement('div'); d.className = 'bild-fehlt'; d.textContent = 'Bild nur mit Internet'; a.parentNode.replaceChild(d, a); });
+    });
   }
 
   // Spieluhr: liest die MusicXML-Melodie und spielt sie mit Web Audio (erst beim Antippen geladen)

@@ -153,10 +153,10 @@ body.pausiert .flocke, body.pausiert .flamme, body.pausiert .schein { animation-
 .kal-gitter { --sp: 4; display: grid; grid-template-columns: repeat(var(--sp), 1fr); grid-auto-rows: var(--zeile, 86px); gap: 8px; }
 .tuer { position: relative; perspective: 700px; border-radius: 12px; cursor: pointer; min-width: 44px; min-height: 44px; -webkit-user-select: none; user-select: none; }
 .tuer-innen, .tuer-fluegel { position: absolute; inset: 0; border-radius: 12px; }
-.tuer-innen { display: grid; place-items: center; align-content: center; gap: 4px; padding: 8px 8px 8px 24%; text-align: center; overflow: hidden;
+.tuer-innen { display: grid; place-items: center; align-content: center; gap: 4px; padding: 6px 5px 6px 27%; text-align: center; overflow: hidden;
   background: radial-gradient(circle at 60% 40%, #fff1c4 0, #f2c46a 35%, #a8621f 100%); color: #3b1d06; box-shadow: inset 0 0 18px rgba(80, 30, 0, .55); }
 .tuer-innen svg { width: 30px; height: 30px; }
-.tuer-innen .ti-titel { font-size: 12px; line-height: 1.2; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tuer-innen .ti-titel { font-size: 11.5px; line-height: 1.2; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: anywhere; max-width: 100%; }
 .tuer-innen .ti-tag { font-family: var(--zier); font-weight: 700; font-size: 13px; opacity: .75; }
 .tuer-fluegel { transform-origin: 0 50%; transition: transform .95s cubic-bezier(.32,.05,.2,1); backface-visibility: hidden; -webkit-backface-visibility: hidden;
   display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(247, 226, 166, .45);
@@ -262,6 +262,7 @@ a.karte:active { transform: scale(.985); }
 .bilder img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; background: rgba(255,255,255,.05); }
 .bilder figcaption { font-size: 12px; color: var(--text-leise); margin-top: 4px; }
 .melodie { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.bild-fehlt { aspect-ratio: 4/3; border-radius: 12px; display: grid; place-items: center; font-size: 12.5px; color: var(--text-leise); background: rgba(255,255,255,.05); border: 1px dashed var(--karte-rand); }
 
 /* ---------- Tab-Leiste ---------- */
 .tabs { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(6, 1fr);
@@ -292,7 +293,10 @@ a.karte:active { transform: scale(.985); }
 }
 @media (orientation: landscape) and (max-height: 560px) {
   :root { --tab-h: 52px; }
-  .tabs a { min-height: 46px; grid-auto-flow: column; gap: 6px; font-size: 12.5px; }
+  .tabs a { min-height: 46px; display: flex; justify-content: center; align-items: center; gap: 7px; font-size: 12.5px; }
+  .tabs a.aktiv::after { bottom: 1px; left: calc(50% - 2.5px); }
+  .kranz-info .karte-knopf { min-height: 52px; }
+  .kranz-info { padding-bottom: 6px; }
   .tabs svg { width: 24px; height: 24px; }
   .kranz-buehne { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 18px; min-height: calc(100dvh - var(--tab-h) - var(--sa-u) - 40px); }
   .kranz-bild { max-width: none; max-height: calc(100dvh - var(--tab-h) - var(--sa-u) - 30px); width: auto; height: calc(100dvh - var(--tab-h) - var(--sa-u) - 40px); }

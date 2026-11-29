@@ -27,7 +27,9 @@ function pruef(bed, text) { (bed ? ok : fehler).push(text); if (!bed) console.lo
     const log = [];
     page.on('console', (m) => { if (m.type() === 'error') log.push(m.text()); });
     page.on('pageerror', (e) => log.push('pageerror: ' + e.message));
-    page.on('response', (r) => { if (r.status() >= 400 && !/lieder\.json/.test(r.url())) log.push('HTTP ' + r.status() + ' ' + r.url()); });
+    page.on('response', (r) => { if (r.status() >= 400) log.push('HTTP ' + r.status() + ' ' + r.url()); });
+    // Fremde Bilder (Wikimedia) sind in der Prüfumgebung gesperrt: durch ein Mini-Bild ersetzen
+    await page.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="4" height="3"/>' }));
     await page.clock.setFixedTime(new Date(iso));
     return { ctx, page, log };
   }
@@ -136,6 +138,21 @@ function pruef(bed, text) { (bed ? ok : fehler).push(text); if (!bed) console.lo
     await s2.page.goto(BASIS + '#welt/ursprung/adventskranz'); await s2.page.waitForSelector('#v-welt .detail h2');
     pruef(!s2.log.length && !log.length, 'keine Konsolenfehler (29.11./02.12.) ' + s2.log.concat(log).join(' | '));
     await s2.ctx.close();
+  }
+  // 4) Offline: Service Worker installiert, dann ohne Netz neu laden
+  {
+    const ctx = await browser.newContext({ viewport: VPS[0], deviceScaleFactor: 1 });
+    const page = await ctx.newPage(); const log = [];
+    page.on('pageerror', (e) => log.push(e.message));
+    await page.goto(BASIS);
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.reload(); await page.waitForSelector('#kranz svg');
+    const kontrolliert = await page.evaluate(() => !!navigator.serviceWorker.controller);
+    await ctx.setOffline(true);
+    await page.reload(); await page.waitForSelector('#kranz svg', { timeout: 5000 });
+    await page.tap('.tabs a[data-tab="kalender"]'); await page.waitForSelector('.tuer', { timeout: 5000 });
+    pruef(kontrolliert && !log.length, 'Offline: Start + Kalender laden ohne Netz (SW aktiv: ' + kontrolliert + ')');
+    await ctx.close();
   }
   await browser.close(); server.close();
   console.log('\nOK ' + ok.length + ' · FEHLER ' + fehler.length);

@@ -19,3 +19,4 @@ Eigener Bauordner: scratchpad/arbeit/musik/charts90-mo-bau/
 - WICHTIG Cover-Falle: bei vielen Liedern ist der verlinkte Artikel der des Originals (Without You, Killing Me Softly, Candle in the Wind, I Will Always Love You, Go West, Soleado, Hijo de la luna, Mambo No. 5, Nothing Compares 2 U, Tom's Diner, I Swear, Macarena, Con te partirò, Bailando, Flugzeuge im Bauch, Das Boot, Love Is All Around, Stand by Me, Please Don't Go, Can't Help Falling in Love, Knockin' on Heaven's Door, Living Next Door to Alice, Over the Rainbow) -> eigene Korrekturen in korrekturen.py
 ## Nächster Schritt
 - korrekturen.py (Cover/Sonderfälle von Hand), dann Abgleich mit Fremd-Ergebnis bzw. eigener Bau
+- texte/hg_A.json: Hintergrund 1-93 fertig
