@@ -14,3 +14,6 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
 ## Fortsetzung (Agent 2, Logik-Prüfung Rom + Weltküche)
 - Sicherungen: .sicherung/rom-vor-logik/rom.tar, .sicherung/weltkueche-vor-logik/weltkueche.tar (Stand vor Logik-Prüfung; Rom enthält schon Auto-Weiter-Bausteine)
 - Nächster Schritt: Rom FASSUNG hochzählen, bau_app.py, pruefung.js; Playwright-Test Auto-Weiter (Quiz/Zeitreise/Karten)
+- ERLEDIGT Punkt 5 Rom: FASSUNG=2, Version rom-2-7caa56d2 (ändert sich mit jedem Bau). pruefung.js erweitert (Auto-Weiter 4/4, Tippen hält an, Doppeltipp, Zeitreise neue Runde von selbst, Karten-Doppeltipp). Prüflauf: Alles ok, 182 ok, 2 min.
+  Karten: Sperre nach frischer Karte nur nach Gewusst/Nochmal (300 ms), nicht beim Öffnen (war toter erster Tipp).
+- Nächster Schritt: Rom Logik 1–4 (Knöpfe abtasten, Unterbrechung, Longtasks), dann Weltküche.

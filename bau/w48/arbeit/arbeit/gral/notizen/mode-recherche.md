@@ -57,3 +57,26 @@
 - Sacai x Levi's reversibel 938 $ Haven; Stone Island 30/30 Multi
   https://havenshop.com/products/sacai-x-levisdenimxmatelassetwill-reversible-black-x-blue-ss25
   https://www.firmamentberlin.com/stone-island/23683/30/30-multi-jacket.html
+## Uhren < 300
+- MoonSwatch Bioceramic: Mission to Mercury 285 $ (swatch.com US); nur in Swatch-Läden; 1969 Gold-Edition 600 € (über Budget)
+  https://www.swatch.com/en-us/mission-to-mercury-so33a100/SO33A100.html
+  https://watchesbysjx.com/2026/07/swatch-moonswatch-mission-to-the-moon-1969.html
+- Casio G-Shock GA-2100 "CasiOak" 99-110 $, 51 g, Ablesbarkeit schwarz schwächer; GA-B2100 solar/BT 150 $
+  https://wornandwound.com/review/review-g-shock-ga-2100-4a/
+  https://timeandtidewatches.com/?p=65672
+- Ziiiro Celeste: keine Zeiger, Ringe/Scheiben, ~200 $ (Kritik: Band nicht verstellbar, wirkt teils billig)
+  https://wristwatchreview.com/review-ziiiro-celeste
+  https://www.designboom.com/design/ziiiro-celeste-watch/
+- Swatch Sistem51 Automatik ~150 $
+## Avantgarde-Uhren
+- M.A.D.1 (MB&F-Ableger): Start < 2.000 CHF, RED 2.900 CHF, Time to Love 3.200 CHF, Los/Freunde, gebraucht ~4.850 $
+  https://www.fratellowatches.com/what-is-the-m-a-d-edition-mad1-project-and-what-does-it-mean-for-fans-of-mbf/
+  https://europeanwatch.com/blog/m-a-d-edition-mad-1-mbandf-review
+- MB&F HM10 Bulldog 120.000 $ / 122.000 £; HMX 2015 30.000 $
+  https://monochrome-watches.com/mbandf-hm10-bulldog-live-pics-price-introducing/
+- Xeric Halograph/Trappist: reviews.io 4,5 (~1.900 Bew.), Mystery-Box 180-300 $, Ablesbarkeit schwierig
+  https://www.reviews.io/company-reviews/store/xeric/M3
+- Mr Jones Watches London (Crispin Jones): Last Laugh 295 £; Kernpreis ~200 £; The Accurate ~595 $
+  https://mrjoneswatches.com/products/the-last-laugh
+  https://www.europastar.com/the-watch-files/watchmaking-in-the-uk/1004094009-the-secret-rise-of-london-cult-brand-mr-jones.html
+  https://timeandtidewatches.com/?p=92064

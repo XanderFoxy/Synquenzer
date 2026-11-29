@@ -18,9 +18,18 @@ NETZ_G = re.compile(r'^(?:Andere|Manche|Viele (?:Muslime|Gelehrte|Ausleger|Theol
                     r'\b(?:lehnen|lehnt)\b[^.;]{0,80}\bab\b|\bbestreit|\bwidersprechen\b|\bentgegnen|\bhalten dagegen|'
                     r'\b(?:lesen|deuten|verstehen)\b[^.;]{0,40}\banders\b|\bnicht aufgehoben\b|\bkein Widerspruch\b')
 NETZ_REF = re.compile(r'(?<![\w:/.#])(\d{1,3}):(\d{1,3})(?:\s?[-–]\s?(\d{1,3}))?(?![\d:])')
-NETZ_BIBEL = re.compile(r'(?:Gen|Ex|Lev|Num|Dtn|Jos|Ri|Rut|Sam|Kön|Chr|Esr|Neh|Est|Ijob|Hiob|Ps|Spr|Koh|Hld|Jes|Jer|Klgl|Ez|'
-                        r'Dan|Hos|Joel|Am|Obd|Jona|Mi|Nah|Hab|Zef|Hag|Sach|Mal|Mt|Mk|Lk|Joh|Apg|Röm|Kor|Gal|Eph|Phil|Kol|'
-                        r'Thess|Tim|Tit|Phlm|Hebr|Jak|Petr|Jud|Offb|Mose|Makk|Tob|Sir|Weish|Bar|Genesis|Exodus)\.?\s*$')
+# Bibel, Apokryphen, Mischna/Talmud: „Genesis 2:7“, „1. Kor 15:22“, „Sanhedrin 4:5“ sind keine Koranstellen
+NETZ_BIBEL = re.compile(
+    r'(?<![\wÄÖÜäöüß])(?:Gen|Genesis|Ex|Exodus|Lev|Levitikus|Num|Numeri|Dtn|Deuteronomium|Jos|Josua|Ri|Richter|Rut|Ruth|'
+    r'Sam|Samuel|Kön|Könige|Chr|Chronik|Esr|Esra|Neh|Nehemia|Est|Ester|Esther|Ijob|Hiob|Ps|Psalm|Psalmen|Spr|Sprüche|'
+    r'Koh|Kohelet|Prediger|Hld|Hoheslied|Jes|Jesaja|Jer|Jeremia|Klgl|Klagelieder|Ez|Ezechiel|Hesekiel|Dan|Daniel|Hos|'
+    r'Hosea|Joel|Am|Amos|Obd|Obadja|Jona|Mi|Micha|Nah|Nahum|Hab|Habakuk|Zef|Zefanja|Hag|Haggai|Sach|Sacharja|Mal|'
+    r'Maleachi|Mt|Matthäus|Mk|Markus|Lk|Lukas|Joh|Johannes|Apg|Apostelgeschichte|Röm|Römer|Kor|Korinther|Gal|Galater|'
+    r'Eph|Epheser|Phil|Philipper|Kol|Kolosser|Thess|Thessalonicher|Tim|Timotheus|Tit|Titus|Phlm|Philemon|Hebr|Hebräer|'
+    r'Jak|Jakobus|Petr|Petrus|Jud|Judas|Offb|Offenbarung|Mose|Makk|Makkabäer|Tob|Tobit|Jdt|Judit|Sir|Sirach|Weish|'
+    r'Weisheit|Bar|Baruch|Henoch|Jubiläen|Sanhedrin|Avot|Abot|Berachot|Brachot|Schabbat|Shabbat|Joma|Yoma|Pesachim|'
+    r'Megilla|Sota|Gittin|Ketubbot|Kidduschin|Baba|Bava|Mischna|Tosefta|Midrasch|Rabba|Pirke|Pirqe)\.?\s*$')
+NETZ_KETTE = re.compile(r'^\s*(?:[,;]|und|sowie|f\.|ff\.|bzw\.)?\s*$')
 NETZ_RANG = {'a': 0, 'w': 1, 'g': 2, 'b': 3}
 NETZ_Z = Counter()
 
@@ -85,10 +94,13 @@ def netz_saetze(t):
 
 
 def netz_refs(satz, vz):
-    out = []
+    out, bibel_ende = [], -1
     for m in NETZ_REF.finditer(satz):
-        if NETZ_BIBEL.search(satz[max(0, m.start() - 14):m.start()]):
+        if NETZ_BIBEL.search(satz[max(0, m.start() - 24):m.start()]) or (
+                bibel_ende >= 0 and NETZ_KETTE.match(satz[bibel_ende:m.start()])):
+            bibel_ende = m.end()          # „Genesis 2:7; 3:19“ – die zweite Angabe gehört auch zur Bibel
             continue
+        bibel_ende = -1
         su, a = int(m[1]), int(m[2])
         b = int(m[3]) if m[3] else a
         if su in vz and 1 <= a <= vz[su]:
@@ -155,8 +167,9 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
                         continue
                     gesehen.add(ref_text(z))
                     for teil in e['teile']:
-                        kante((teil[0], teil[1], teil[1]), z, qi, art, netz_auszug(satz))
-                        kante((z[0], z[1], z[1]), teil, qi, art, netz_auszug(satz))
+                        x = netz_auszug(satz) if art != 'b' else ''
+                        kante((teil[0], teil[1], teil[1]), z, qi, art, x)
+                        kante((z[0], z[1], z[1]), teil, qi, art, x)
                     NETZ_Z[art] += 1
         for q in e['qv']:
             if q in gesehen:

@@ -1,0 +1,46 @@
+/* M3 textspiegel – nur Klassen mit Präfix ts-, nur Tokens aus stil.css des Kerns, Maße in rem.
+   textarea.… statt .… : sonst gewinnt textarea.feld (min-height 9rem) aus dem Kern.
+   0.3: keine Messbalken mehr (Waage, Skala, Tabelle entfallen) – Richtungen nur als zwei gleichwertige Pole in Worten. */
+.ts-schritt{margin:0 0 .1rem}
+textarea.ts-feld{min-height:13rem;font-size:1.06rem;line-height:1.55}
+.ts-zaehler{display:flex;align-items:center;gap:.75rem;margin:.35rem 0 .1rem}
+.ts-zaehler>#ts-balken{flex:1}
+.ts-zaehler>#ts-zahl{font-size:.88rem;color:var(--leise);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ts-details{margin:.5rem 0}
+.ts-details>summary{min-height:2.75rem;display:flex;align-items:center;cursor:pointer;color:var(--akzent);font-weight:600;list-style:none}
+.ts-details>summary::-webkit-details-marker{display:none}
+.ts-details>summary::before{content:"+";display:inline-block;width:1.2rem;font-size:1.15rem}
+.ts-details[open]>summary::before{content:"–"}
+/* Richtung: zwei Pole, dazwischen eine ruhige Linie – keine Zahl, keine Position */
+.ts-richtung{display:flex;align-items:center;gap:.5rem;margin:.55rem 0 .2rem}
+.ts-pol{flex:0 1 auto;max-width:44%;padding:.3rem .65rem;border-radius:1.2rem;border:1px solid var(--rand);color:var(--leise);font-size:.9rem;line-height:1.3;text-align:center;overflow-wrap:anywhere}
+.ts-pol.an{color:var(--text);font-weight:650;border-color:var(--akzent)}
+.ts-richtung[data-deutlich=klar] .ts-pol.an{background:var(--akzent-weich)}
+.ts-linie{flex:1 1 1.5rem;min-width:1rem;height:2px;border-radius:1px;background:var(--rand)}
+.ts-wort{margin:.1rem 0 .4rem;color:var(--leise)}
+.ts-beleg{margin:.35rem 0}
+.ts-astlink{display:inline-flex;align-items:center;min-height:2.75rem}
+/* Tiefer lesen */
+.ts-tief>summary{gap:.5rem}
+.ts-tief h4{margin:1rem 0 .3rem}
+.ts-stelle{margin:.4rem 0 .6rem;padding:.55rem .8rem;border-left:3px solid var(--rand);border-radius:0 var(--rund-k) var(--rund-k) 0;background:var(--fl2)}
+.ts-stelle p{margin:0;overflow-wrap:anywhere}
+.ts-stelle footer{margin-top:.25rem}
+.ts-stelle mark{background:var(--akzent-weich);color:var(--text);border-radius:.25rem;padding:0 .15em;font-weight:600}
+.ts-woerter{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}
+.ts-woerter>span{padding:.25rem .7rem;border-radius:1.1rem;border:1px solid var(--rand);background:var(--fl);font-size:.92rem}
+.ts-jetext{padding-left:1.1rem}
+.ts-jetext li{margin:.5rem 0}
+/* Frühere Fassungen */
+.ts-fassungen ul{list-style:none;padding:0;margin:.4rem 0}
+.ts-fassungen li{display:flex;gap:.75rem;align-items:center;justify-content:space-between;padding:.5rem 0;border-top:1px solid var(--rand)}
+.ts-fassungen li>span{flex:1;min-width:0;overflow-wrap:anywhere}
+.ts-fassungen .knopf{flex:none;min-height:2.75rem}
+.ts-vgl{border-top:1px solid var(--rand);padding-top:.6rem;margin-top:.8rem}
+.ts-vgl:first-of-type{border-top:0;margin-top:.2rem}
+.ts-vgl h4{margin-top:.2rem}
+.ts-blind{display:flex;flex-direction:column;gap:.7rem;margin:1rem 0}
+.ts-blind-karte{display:block;width:100%;text-align:left;min-height:3rem;padding:.85rem 1rem;border-radius:var(--rund);border:1px solid var(--rand);background:var(--fl);color:var(--text);cursor:pointer;box-shadow:var(--schatten);font:inherit}
+.ts-blind-karte ul{margin:.35rem 0 0}
+.ts-blind-karte li{margin:.15rem 0}
+.ts-antwort:empty{display:none}

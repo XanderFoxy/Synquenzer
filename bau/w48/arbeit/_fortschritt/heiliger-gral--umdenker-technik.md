@@ -19,3 +19,18 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - Nest: 2011, Fadell/Rogers, Google 3,2 Mrd$ Jan 2014 (techcrunch 2014/01/13)
 - Oura: ITC Okt 2025 Importverbot Ultrahuman, RingConn Lizenz (ouraring.com/blog/de/oura-itc-case, androidcentral)
 - Fairphone 6: iFixit 10/10 (ifixit.com/News/111613), 599 € (heise -10478361), Snapdragon 7s Gen 3, nur T5 Torx
+- Oura: 11 Mrd$ Bewertung Okt 2025, 900 Mio$ Serie E, 5,5 Mio Ringe, >1 Mrd$ Umsatz 2025 (techcrunch 2025/10/14, fortune 2025/09/23); Ring 4 Okt 2024; Ring 5 (40% kleiner?) pruefen
+- Framework 12: Start 549$, 2026 Intel Core Series 3 (engadget 2271233), teardown leichter als 13 (notebookcheck 1039899)
+- Tesla: Autosteer-Rueckruf 23V838 Dez 2023 per OTA, 2 Mio Autos (tesla.com support)
+- tado X: FAZ Kaufkompass 12/2025 Sieger (enpal, unsicher); test.de Thermostate 2023 Homematic IP Evo 1,7
+- Oura Ring 5: 28.05.2026, ab 399$ (+50), 40% kleiner, Abo 5,99$/Monat (techcrunch 2026/05/28, 9to5google), Galaxy Ring 399$
+- Tesla OTA: Jan 2014 NEMA-14-50-Adapter-Rueckruf 14V006, 29.222 Model S, Software 5.8.4 drosselt Laden (techcrunch 2014/01/14), 2. NHTSA-Rueckruf
+- Apple Watch Hypertonie: FDA 11.09.2025, Series 9+/Ultra 2+, watchOS 26, ~1 Mio Unentdeckte im 1. Jahr (9to5mac 2025/09/11)
+- Insta360 X5: 22.04.2025, 549,99$/519,99£; Bundle inkl. 114cm unsichtbarer Selfie-Stick (techradar x5 review, tomsguide); X6? pruefen
+- DJI: FCC Covered List 22.12.2025 neue auslaend. Drohnenmodelle ohne Zulassung, Bestand erlaubt (dronelife 2025/12/22, petapixel 2025/12/23)
+- Theragun: Wersland Unfall 2007, Prototyp 2008 aus Stichsaege, G1 2016 (entrepreneur 338368, therabody founders-note)
+- Airfryer: Fred van der Weij, Philips Rapid Air (Seestern) - Jahr 2010 pruefen
+- Thermomix TM7: 14.02.2025, 1549 €, 10"-Display, Cookidoo 60 €/Jahr (mobiflip, vorwerk.com presse der-neue-thermomix-tm7); TM6 1499
+- Mavic Pro: 27.09.2016, kleiner als Brotlaib (fortune 2016/10/11), gizmodo "changed the game" 1789011075; GoPro Karma kurz davor (Rueckruf)
+- Airfryer: van der Weij Erfindung 2005/06, Philips IFA Berlin 2010 (wikipedia Fred_van_der_Weij, historycooperative); Philips Hausgeraete 2021 an Hillhouse verkauft (Versuni); test.de 2026: 18 von 42 gut, Philips 5000 Steam NA547/07 bestes 1-Korb-Modell (test.de news 6335940)
+- AirTag 2: 26.01.2026, UWB Gen 2, 50% weiter Precision Finding, 29$/99$ 4er (macrumors 2026/01/26); Find My offline Netz WWDC 2019

@@ -45,3 +45,11 @@ if '-v' in sys.argv:
         print('==', f'{su}:{a}')
         for (zr, qi), (art, satz) in list(ks.items())[:6]:
             print('  ', art, zr, satz[:160])
+if '-t' in sys.argv:
+    import random
+    random.seed(7)
+    for art in 'awg':
+        alle = [(k, zr, qi, s) for k, ks in kanten.items() for (zr, qi), (a2, s) in ks.items() if a2 == art]
+        print('#####', art, len(alle))
+        for k, zr, qi, s in random.sample(alle, 7):
+            print(f'  {k[0]}:{k[1]} -> {zr}: {s[:200]}')

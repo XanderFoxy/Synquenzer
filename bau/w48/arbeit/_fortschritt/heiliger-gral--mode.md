@@ -4,8 +4,8 @@ Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Sci-Fi/Avantgarde-Lederjacken
 - [x] Kunstleder/vegan
 - [x] Wendejacken
-- [ ] Uhren < 300 €
-- [ ] Avantgarde-Uhren
+- [x] Uhren < 300 €
+- [x] Avantgarde-Uhren
 - [ ] Sneaker/Stiefel extravagant
 - [ ] Gothic/Dark-Fashion-Labels
 - [ ] Schmuck/Accessoires
