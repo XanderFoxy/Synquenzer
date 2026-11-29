@@ -20,5 +20,6 @@ Stand: Analyse läuft (Basis 0.2.0, neu wird 0.2.1)
   Änderungen: mikroLebt()/mikroAbbauen(), Track ended/mute + Null-Daten-Wächter (1,5 s) → stoere(), ctx statechange interrupted/suspended, unterbrechen()/zeigePause()/Von-vorn-Knopf, Pause in localStorage gt.trainerPause (30 Min.), pagehide.
 - Analyse trainer.js, bewertung.js(Atem), app.js Einheit/Übung/Liedzeile, mitsingen.js teilweise
 - B app.js Einheit FERTIG + getestet (werkzeug/logik/neuladen.cjs): Schritt 4 Durchgang 2 → pagehide+Neuladen → Schritt 4/7, Fortsetzen bei Durchgang 2, Chip 72 % bleibt, Meldung. Stand gt.einheitStand (3 h, selber Tag), gelöscht bei Abschluss/Neu beginnen.
+- C gebaut: ton.js mikrofon neuVerbinden() (Spur ended/muted/Nullen → neu holen, visibilitychange, pointerdown weckt ctx); vokalspiegel.js Analyser an Ausgang (Safari!), Puffer wiederverwenden, Neu-Verbinden; mitsingen.js Pause bei hidden/pagehide + resume aus interrupted; app.js audio() weckt jeden Nicht-running-Zustand, Zeile: Vorspielen stoppt bei hidden, Stimmlage-Countdown + Warm-up-Uhr warten bei hidden, 'Zeit um – noch einmal' startet neu.
 ## Nächster Schritt
-- C mitsingen/ton.js (seiteZeile, Stimme), D Atem, E Knopf-Durchlauf + Long Tasks
+- C testen (Zeile-Mikro Unterbrechung), D Atem, E Knopf-Durchlauf + Long Tasks

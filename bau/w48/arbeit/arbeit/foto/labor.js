@@ -508,12 +508,14 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
   // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
   //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel). Punktweise, monoton.
-  if (modus == 1) x -= st*lk.x*sp(-x)*(1.0 - 0.6*Ak)*(1.0 - 0.25*Hs);
-  if (modus == 2) x += st*lk.x*sp(-x)*(1.0 - 0.75*Ak);
+  // Akzente nur dort, wo sie dunkler als ihre Umgebung sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
+  float akz = Ak*smoothstep(0.015, 0.07, k.b - l);
+  if (modus == 1) x -= st*lk.x*sp(-x)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
+  if (modus == 2) x += st*lk.x*sp(-x)*(1.0 - 0.8*akz);
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
   float e0 = kod1(anker.x*exp2(x));
   float auf = smoothstep(0.22, 0.5, e0)*(1.0 - smoothstep(0.62, 0.88, e0));
-  float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.5*Ak) : 0.0);
+  float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.5*akz) : 0.0);
   float e = kod1(anker.x*exp2(x + evx));
   // 2) Volumen: Kontrast um die Motiv-Mitte (punktweise, nur im Motiv) – Lichtseite heller, Schattenseite tiefer
   float wMi = 0.3 + 0.7*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0));
@@ -735,7 +737,7 @@ export const KUNST_STILE = Object.freeze({
   plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0 },
   dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0 },
   lowkey: { titel: 'Low-Key', ev: [0.30, 0.35, 0.40], form: 1.6, mitte: 1.0, vol: 0.35, fein: 0.9, farbe: 0.5, kurve: 0.12, ziel: 1.18, modus: 1, zielUmgebung: 0.16 },
-  highkey: { titel: 'High-Key', ev: [0.0, 0.0, 0.0], form: 0.9, mitte: 0.7, vol: 0.15, fein: 0.9, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.84, zielMotiv: 0.8 },
+  highkey: { titel: 'High-Key', ev: [0.0, 0.0, 0.0], form: 1.0, mitte: 0.8, vol: 0.15, fein: 1.4, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.82, zielMotiv: 0.76 },
 });
 const KUNST_FEIN = [0.45, 0.55, 0.35];   // feine Bänder fein/haare/textur bei Stil-Wert 1 (wie Mehrband-Regler 45/55/35)
 const KU = (s) => ({ ...STANDARD.kunst, ...(s.params || {}) });
@@ -752,7 +754,7 @@ export function kunstWerte(p) {
   }
   if (stil.modus === 2) {   // High-Key: Motiv-Lichter auf ≈ Zone VII (nie weiß), dann Tiefen so weit anheben, dass die Umgebung auf zielUmgebung kommt
     const evM = klemme(Math.log2(linear(stil.zielMotiv) / Ya), 0, 1.4) * f('licht'), xT = Math.log2(linear(stil.zielUmgebung) / Ya) - evM;
-    lk = [klemme((xT - xbg) / Math.max(weichMax(-xbg), 0.2), 0.15, 0.9) * f('umgebung'), evM, 0];
+    lk = [klemme((xT - xbg) / Math.max(weichMax(-xbg), 0.2), 0.15, 0.7) * f('umgebung'), evM, 0];
   }
   return { stil, st, modus: stil.modus, lk, anker: [Ya, eMo], ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
     kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kVol: stil.vol * kal * f('form'), kurve: stil.kurve };
