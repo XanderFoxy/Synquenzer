@@ -257,7 +257,7 @@ function teilHaut(c, p) {
     const imKoerper = (j) => { const x = j % b, y = (j / b) | 0; return y > oben && y < unten && Math.abs(x - fcx) < 4.5 * fh; };
     const vorher = drin; drin = Uint8Array.from(vorher); sp = 0; const sicher = T * 0.5;
     for (let i = 0; i < n; i++) if (!drin[i] && L[i] > 0.08 && md(i) < sicher && imKoerper(i)) start(i);
-    wachse(imKoerper, 0.7);   // strenger als am Gesicht: Holz/Sand im Schatten neben dem Arm hat fast dieselben Farbverhältnisse
+    wachse(imKoerper);
     // Stücke zählen: zu groß (mehr als 5 Gesichter) oder lang am Bildrand → weg
     const lab2 = new Int32Array(n), st = new Int32Array(n); let nr2 = 0;
     for (let i0 = 0; i0 < n; i0++) { if (!drin[i0] || vorher[i0] || lab2[i0]) continue; nr2++; let s = 0, a = 0, rand = 0; st[s++] = i0; lab2[i0] = nr2; const liste = [];

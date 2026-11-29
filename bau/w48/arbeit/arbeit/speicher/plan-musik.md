@@ -109,7 +109,7 @@ Ansichts-Merker, Modell-Caches, gerenderter Film `vid5`.
 2. **Nicht angemeldet = nichts in der Cloud.** Wer heute ohne Konto arbeitet, verliert beim Umzug alles, was nicht als
    Datei gesichert ist. Projekte eines anderen Kontos auf dem Gerät werden absichtlich nicht hochgeladen (`foreign`).
 3. **Takes sind nur lokal** und groß (5,8 MB/min). Gehören nicht in eine Tabelle, sondern in einen Datei-Speicher
-   (Supabase Storage: frei 1 GB gesamt – reicht für wenige Stunden Aufnahme; sonst Cloudflare R2). Upload muss
+   (Supabase Storage: frei ca. 1 GB gesamt, bitte prüfen – reicht für wenige Stunden Aufnahme; sonst Cloudflare R2). Upload muss
    stückweise, wiederaufnehmbar und nur im WLAN/auf Wunsch laufen; nie während der Aufnahme (Ton-Aussetzer).
 4. Sehr häufiges Schreiben ist schon gelöst (Entprellen + Outbox + Rückoff 2/5/15/60 s).
 5. Mehrere Tabs/Geräte: schon gelöst über `p_base`-Version → Antwort `conflict` → Nutzer wählt.
@@ -270,7 +270,7 @@ gleicher Datei-Baustein wie Synquenzer/Gesangstrainer). CORS-Freigabe der Ton-Po
    `app_stand(owner, app, schluessel, wert jsonb, mt, geraet)` mit Zeilenschutz (nur Besitzer); (b) große Dateien
    (Takes, eigene Lieder-Audios, Werkstatt-Versionen) → Datei-Speicher (Supabase Storage, privater Bucket je
    Nutzer, signierte Uploads wie bei der Ton-Post – der Weg existiert schon: `ton-ticket` mit 16-MiB-Teilen).
-   **Platz ehrlich prüfen**: Der kostenlose Supabase-Tarif hat 1 GB Datei-Speicher und 500 MB Datenbank; die
+   **Platz ehrlich prüfen**: Der kostenlose Supabase-Tarif hat (Stand meines Wissens, vor der Entscheidung im Dashboard prüfen) 1 GB Datei-Speicher und 500 MB Datenbank; die
    Werkstatt-3-Versionen allein können das sprengen. Für Audio größer planen (Pro-Tarif oder Cloudflare R2) –
    Entscheidung für Xander.
 2. **Anmeldung**: Der Synquenzer hat schon Konto + E-Mail/Passwort (Supabase Auth). Alle Apps sollten dasselbe Konto
