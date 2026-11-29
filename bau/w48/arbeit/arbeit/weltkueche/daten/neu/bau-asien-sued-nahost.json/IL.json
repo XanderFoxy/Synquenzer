@@ -1,0 +1,83 @@
+{
+"land": "Israel", "iso2": "IL",
+"referenz": {
+ "name_des_gerichts": "Falafel",
+ "schon_vorhanden": true,
+ "warum": "Falafel im Pita wird in den Übersichten an erster Stelle für Israel genannt und gilt im Ausland als das israelische Straßenessen schlechthin. Ehrlich zum Streit: Falafel stammt aus der arabischen Küche, vermutlich aus Ägypten, und Libanesen, Palästinenser und Ägypter kritisieren die Zuschreibung an Israel als Aneignung. Andere Quellen nennen den israelischen Salat oder Meorav Yerushalmi als Nationalgericht; beide werden hier ergänzt.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Israel|https://en.wikipedia.org/wiki/National_dish", "Falafel – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Falafel"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Israelischer Salat (fein gewürfeltes Gemüse)",
+  "original": "Salat katzutz (סלט קצוץ), auch Salat aravi",
+  "kurz": "Tomaten, Gurken, Zwiebeln und Paprika, so fein gewürfelt wie möglich, mit Zitrone und Olivenöl – der Salat, der in Israel zu fast jeder Mahlzeit gehört. Der Name „Israelischer Salat“ ist vor allem im Ausland üblich; in Israel heißt er „gehackter Salat“ oder „arabischer Salat“.",
+  "herkunft": "Der Salat ist eine Form des in der ganzen östlichen Mittelmeerregion verbreiteten gehackten Gemüsesalats. Jüdische Einwanderer übernahmen ihn im späten 19. Jahrhundert aus der örtlichen arabischen Küche, und in den Kibbuzim, wo frisches Gemüse direkt vom Feld kam, wurde er zum festen Bestandteil jeder Mahlzeit, auch des Frühstücks. Er wird manchmal als das bekannteste Nationalgericht Israels bezeichnet. Innerhalb Israels nennt man ihn meist schlicht „Salat katzutz“ (gehackter Salat) oder „Salat aravi“ (arabischer Salat).",
+  "urrezept": "Feste Tomaten, kleine Gurken und Zwiebeln, oft auch Paprika und Petersilie, werden in sehr kleine Würfel geschnitten und mit Zitronensaft, Olivenöl und Salz angemacht.",
+  "heute": "Zum Frühstück oft mit Za’atar oder Joghurt; in Falafel- und Schawarma-Pitas als Füllung.",
+  "echt_tipps": ["So fein wie möglich würfeln – je kleiner, desto besser", "Kleine, feste Gurken mit Schale verwenden", "Erst kurz vor dem Servieren salzen und anmachen, sonst zieht er Wasser", "Mit gutem Olivenöl und frischem Zitronensaft"],
+  "beruehmte_versionen": [],
+  "zutaten": ["4|Stück|feste Tomaten", "3|Stück|kleine Gurken", "1|Stück|rote Paprika", "1|Stück|kleine rote Zwiebel", "1|Bund|glatte Petersilie, fein gehackt", "3|EL|Olivenöl", "2|EL|Zitronensaft", "1|TL|Salz", "0.5|TL|schwarzer Pfeffer"],
+  "portionen": 4,
+  "schritte": [
+   "Tomaten, Gurken, Paprika und Zwiebel in sehr kleine, gleichmäßige Würfel von etwa 5 mm schneiden.",
+   "Gemüse mit der Petersilie in einer Schüssel mischen.",
+   "Kurz vor dem Servieren mit Olivenöl, Zitronensaft, Salz und Pfeffer anmachen.",
+   "Sofort servieren, zum Beispiel zu Hummus, Falafel oder Eiern."
+  ],
+  "zeit_min": 15, "schwierigkeit": "leicht",
+  "quellen": ["Israeli salad – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Israeli_salad", "Israeli cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Israeli_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Gehackter Gemüsesalat ist weit verbreitet, unter dem Namen „Israelischer Salat“ aber vor allem in Israel und in jüdischen Gemeinden bekannt."
+ },
+ {
+  "name": "Meorav Yerushalmi (Jerusalemer Gemischtes vom Grill)",
+  "original": "Me’orav Yerushalmi (מעורב ירושלמי)",
+  "kurz": "Hühnerherzen, Milz, Leber und Hähnchenfleisch mit Zwiebeln und Gewürzen auf der heißen Platte gebraten und in Pita gefüllt – die Spezialität vom Markt Mahane Yehuda in Jerusalem.",
+  "herkunft": "Meorav Yerushalmi heißt „Jerusalemer Gemischtes“ und gilt als Spezialität Jerusalems. Erfunden worden sein soll es auf dem Markt Mahane Yehuda; mehrere Lokale dort beanspruchen, die Erfinder zu sein. Manche bezeichnen es sogar als Nationalgericht Israels. Gewürzt wird mit Zwiebeln, Knoblauch, Kreuzkümmel, Kurkuma, Koriander und schwarzem Pfeffer; serviert wird es in Pita oder auf dem Teller mit Salaten und Tahina.",
+  "urrezept": "Hühnerherzen, Milz und Leber sowie Stücke von Hähnchen- oder Putenfleisch werden auf einer heißen Grillplatte mit Zwiebeln in Olivenöl gebraten und mit Kreuzkümmel, Kurkuma, Koriander, Knoblauch und Pfeffer gewürzt.",
+  "heute": "Viele Lokale bieten es auch nur mit Hähnchenfleisch an; auf Hochzeiten wird es fein gehackt in Filoteig gerollt und frittiert.",
+  "echt_tipps": ["Die Platte oder Pfanne sehr heiß – das Fleisch soll braten, nicht kochen", "Innereien vorher sauber putzen und trocken tupfen", "Zwiebeln kräftig mitbräunen", "In Pita mit Tahina, Amba und Salat servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|Hähnchenschenkel, in Streifen", "200|g|Hühnerherzen, halbiert", "200|g|Hühnerleber, geputzt und in Stücken", "4|EL|Olivenöl", "2|Stück|Zwiebeln, in Streifen", "3|Zehen|Knoblauch, gehackt", "1.5|TL|Kreuzkümmel", "1|TL|Kurkuma", "1|TL|Koriander, gemahlen", "1|TL|schwarzer Pfeffer", "1|TL|Salz", "4|Stück|Pitabrote", "4|EL|Tahina-Soße"],
+  "portionen": 4,
+  "schritte": [
+   "Hähnchen, Herzen und Leber mit den Gewürzen, Salz und 1 EL Öl mischen.",
+   "Restliches Öl in einer großen Pfanne oder auf der Grillplatte stark erhitzen und die Zwiebeln 5 Minuten bräunen.",
+   "Herzen und Hähnchen zugeben und 5 Minuten unter Wenden scharf braten.",
+   "Leber und Knoblauch zugeben und 3–4 Minuten weiterbraten, bis alles gar ist, die Leber innen aber noch saftig.",
+   "In warme Pita füllen und mit Tahina und Salat servieren."
+  ],
+  "zeit_min": 25, "schwierigkeit": "leicht",
+  "quellen": ["Jerusalem mixed grill – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jerusalem_mixed_grill", "Israeli cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Israeli_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Israels kaum bekannt."
+ },
+ {
+  "name": "Hamin (Schabbat-Eintopf mit Eiern über Nacht)",
+  "original": "Ḥamin (חמין); aschkenasisch Tscholent",
+  "kurz": "Rindfleisch, Kartoffeln, Bohnen, Weizen oder Graupen und ganze Eier, die über Nacht bei schwacher Hitze garen – das warme Schabbat-Mittagessen, ohne dass am Schabbat gekocht werden muss.",
+  "herkunft": "Weil am Schabbat nicht gekocht werden darf, entstanden in jüdischen Gemeinden Eintöpfe, die vor Beginn des Schabbat am Freitag aufgesetzt werden und über Nacht bei schwacher Hitze bis zum Mittagessen am Samstag garen. Hamin („das Warme“) stammt aus der Küche sephardischer Juden in Spanien; daraus entwickelte sich bei aschkenasischen Juden in Frankreich und Deutschland der seit dem 12. Jahrhundert belegte Tscholent. In Israel kommen beide Traditionen zusammen. Typisch sind die braunen, über Nacht gegarten Eier (Haminados).",
+  "urrezept": "Rindfleisch, Kartoffeln, getrocknete Bohnen, Kichererbsen, Graupen oder Weizen und rohe Eier in der Schale werden mit Zwiebeln, Paprika und Gewürzen in einen Topf geschichtet, mit Wasser bedeckt und vor Schabbatbeginn auf eine Wärmeplatte oder in einen schwachen Ofen gestellt, wo sie 12 bis 18 Stunden garen.",
+  "heute": "Viele nutzen einen Schongarer. Sephardische Familien würzen mit Kurkuma, Kreuzkümmel und Zimt, aschkenasische eher mit Paprika und Zwiebeln.",
+  "echt_tipps": ["Bohnen über Nacht einweichen", "Eier in der Schale mitgaren – sie werden cremig und braun", "Ein paar Zwiebelschalen geben Farbe", "Sehr niedrige Hitze (etwa 100 °C) und Geduld"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Rinderbrust oder -schulter, in großen Stücken", "200|g|getrocknete weiße Bohnen, eingeweicht", "100|g|getrocknete Kichererbsen, eingeweicht", "100|g|Weizenkörner oder Perlgraupen", "6|Stück|festkochende Kartoffeln, geschält", "6|Stück|Eier, roh in der Schale, gewaschen", "2|Stück|Zwiebeln, geviertelt (Schalen aufheben)", "4|Zehen|Knoblauch", "2|TL|Paprikapulver", "1|TL|Kurkuma", "1|TL|Kreuzkümmel", "1|EL|Honig oder brauner Zucker", "3|EL|Öl", "3|TL|Salz", "2|l|Wasser"],
+  "portionen": 6,
+  "schritte": [
+   "Öl in einem großen, ofenfesten Topf erhitzen, Fleisch rundum anbraten und herausnehmen. Zwiebeln kurz anbraten.",
+   "Bohnen, Kichererbsen und Weizen auf den Boden geben, Fleisch, Kartoffeln, Knoblauch und einige Zwiebelschalen darauflegen und die Eier dazwischen stecken.",
+   "Gewürze, Honig und Salz in heißem Wasser verrühren und so viel darübergießen, dass alles bedeckt ist.",
+   "Aufkochen, dann fest zugedeckt im Ofen bei 100 °C über Nacht (12–16 Stunden) garen; zu Beginn nach 2 Stunden prüfen, ob genug Wasser da ist.",
+   "Eier schälen und mit Fleisch, Kartoffeln und Bohnen servieren."
+  ],
+  "zeit_min": 900, "schwierigkeit": "leicht",
+  "quellen": ["Cholent – Wikipedia (englisch), mit Hamin|https://en.wikipedia.org/wiki/Cholent", "Israeli cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Israeli_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In jüdischen Gemeinden weltweit bekannt, darüber hinaus kaum."
+ }
+],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Falafel", "grund": "In Imbissen und Supermärkten auf allen Kontinenten verbreitet und unter seinem Namen allgemein bekannt."}
+]
+}

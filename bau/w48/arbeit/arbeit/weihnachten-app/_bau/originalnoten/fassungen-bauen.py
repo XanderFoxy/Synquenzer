@@ -39,8 +39,25 @@ def rel(datei):
     return datei[len('daten/'):] if datei and datei.startswith('daten/') else datei
 
 
+# Interne Arbeits-Wörter („aus dieser Umgebung“) in nutzerfreundliche, weiter ehrliche Sätze übersetzen
+ERSETZEN = [
+    ('und der Scan-Server war aus dieser Umgebung nicht erreichbar', 'und der Scan ließ sich beim Erstellen der App nicht Note für Note auswerten'),
+    ('Scan-Server hier nicht erreichbar.', 'Der Scan ließ sich beim Erstellen der App nicht Note für Note auswerten.'),
+    ('die Bildserver waren aus dieser Umgebung nicht erreichbar.', 'sie ließen sich beim Erstellen der App nicht Note für Note auswerten.'),
+    ('aus dem Gedächtnis gesetzt (keine Notenvorlage abrufbar)', 'ohne gedruckte Notenvorlage gesetzt (nicht gegen einen Druck geprüft)'),
+    ('Älteste hier erreichbare Notenfassung', 'Älteste für die App verfügbare Notenfassung'),
+]
+
+
+def text(v):
+    if isinstance(v, str):
+        for alt, neu in ERSETZEN:
+            v = v.replace(alt, neu)
+    return v
+
+
 def sauber(d):
-    return {k: v for k, v in d.items() if v not in (None, '', [], {})}
+    return {k: text(v) for k, v in d.items() if v not in (None, '', [], {})}
 
 
 aus = []

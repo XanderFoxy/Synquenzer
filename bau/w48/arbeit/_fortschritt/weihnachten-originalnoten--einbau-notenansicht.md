@@ -23,3 +23,5 @@ Start: 2026-11-29 05:54 UTC. Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [06:50] Test _bau/originalnoten/test-blatt.js: OK in 428x926/926x428/760x1000 (15 Karten, SN Original+Heute spielen, Antippen, Zoom, Hand, Jingle-Original ohne Noten, alle 25 Dateien gesetzt 55–270 ms, White Christmas ohne Noten mit Kauf-Knopf+Tonart, keine Tippflächen <44, kein Querscrollen, 0 Konsolenfehler). Ergebnis: _bau/originalnoten/test-ergebnis.txt, Bilder _bau/originalnoten/bilder/
   Fixes: Rot-Markierung je Hand (gehalten bis neue Note), Antippen = nächste Zeile, Zoomstufen 0.55–1.25 (Start 0.75 hochkant / 0.95 breit).
 - Nächster: Prüfbilder ansehen, Feinschliff, SW-Test kurz
+- [07:00] Feinschliff: Fassungs-Info kompakt (Details aufklappbar), Noten früher im Bild; interne Wörter („aus dieser Umgebung“, „aus dem Gedächtnis“) in fassungen-bauen.py nutzerfreundlich ersetzt; SW-Kurztest _bau/originalnoten/test-sw.js OK (wz-5, 25 Originaldateien + Fassungen + OSMD im Speicher).
+- Nächster: Schlussprüfung (test-blatt.js), Bericht
