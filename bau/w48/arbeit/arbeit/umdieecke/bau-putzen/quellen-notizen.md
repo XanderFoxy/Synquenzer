@@ -111,3 +111,27 @@
   https://utopia.de/ratgeber/kuehlschrank-abtauen-so-geht-es-schnell-und-sicher_94742/
   https://www.vattenfall.de/infowelt-energie/energiesparend-gefrierfach-abtauen
   https://www.infranken.de/ratgeber/haushalt-alltag/gefrierfach-vereist-so-tauen-sie-schnell-und-richtig-ab-art-6406865
+## Schimmel / Fugen
+- UBA: Desinfektionsmittel unnötig, Gesundheitsrisiko; kleine Flächen selbst: 70 % Ethanol als Zusatzschritt (UBA 2011), 80 % bei feuchten Flächen (UBA 2002); München-Flyer: auch Isopropanol, Brennspiritus riecht
+  https://www.umweltbundesamt.de/schimmelbekaempfung
+  https://www.umweltbundesamt.de/presse/pressemitteilungen/schimmelbefall-in-der-wohnung
+  https://stadt.muenchen.de/dam/jcr:d1c61a59-c09c-443b-a6af-da43d57b3327/flyer_schimmel.pdf
+- Fliesenfugen: Natronpaste (2–3 EL + Wasser) + alte Zahnbürste; Silikon mit eingewachsenem Schimmel: meist nur erneuern
+  https://www.oekotest.de/bauen-wohnen/Fugen-reinigen-Diese-Hausmittel-helfen-gegen-Schimmel_12032_1.html
+  https://www.stuttgarter-zeitung.de/wissen/fugen-reinigen-natron-mhsd-79224353.html
+  https://www.stuttgarter-zeitung.de/wissen/schimmel-aus-fugen-entfernen-mhsd-79016812.html
+## Abfluss
+- Rohrreiniger: NaOH und/oder Hypochlorit, ätzend; nicht vorbeugend; Wirkung oft fraglich (dpa); Saugglocke erste Wahl, Überlauf mit Lappen abdichten
+  https://www.oekotest.de/bauen-wohnen/Abfluss-reinigen-So-loesen-Sie-mit-Hausmitteln-Verstopfungen-_600956_1.html
+  https://www.stuttgarter-zeitung.de/wissen/siphon-reinigen-mhsd-78889554.html
+  https://www.tcs.ch/de/produkte/pannenhilfe-reiseschutz/pannenhilfe-unfall/abfluss-entstopfen.php
+  https://www.t-online.de/heim-garten/haushaltstipps/id_54760482/abfluss-reinigen-was-tun-wenn-der-abfluss-verstopft-ist-.html
+  https://www.adac.de/rund-ums-haus/wohnen/haushalt/abfluss-verstopft/
+- Natron+Essig: neutralisieren sich (ZDF, Chemikerin) -> als Allzweckreiniger wirkungslos; im Abfluss CO2 kann lockern (mechanisch), bei Haaren wenig; nicht abdecken (Überdruck, t-online)
+  https://www.zdfheute.de/ratgeber/natron-putzen-sodbrennen-unkraut-grundstoff-100.html
+  https://www.t-online.de/heim-garten/haushaltstipps/id_100189250/sind-essig-und-backpulver-im-abfluss-gefaehrlich-tipps.html
+## Grill
+- Drahtbürsten-Borsten lösen sich -> verschluckt, Notoperationen; AJR-Studie 6 Fälle; US-Bericht >130 Notaufnahmen/Jahr; Alternativen: Schwamm, Zeitungspapier, Ausbrennen
+  https://www.spektrum.de/kolumne/stahldraht-grillbuersten-die-unterschaetzte-gefahr-beim-bbq/2331691
+  https://pubmed.ncbi.nlm.nih.gov/22451548/
+  https://www.aarp.org/health/conditions-treatments/info-2024/are-wire-grill-brushes-dangerous.html

@@ -509,11 +509,14 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec4 k = mitKarte == 1 ? F4(karte) : vec4(0.0, 0.0, l, l);
   float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
   // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
-  //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel). Punktweise, monoton.
+  //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel).
+  //    0.9.1: Die Kurve wirkt auf das LICHT (kantenerhaltende Basis der Licht-Karte, b2), nicht auf jedes Pixel: Haut-Struktur,
+  //    Haare und Rauschen behalten ihren örtlichen Kontrast (kein Aufrauen im Low-Key, kein Verflachen im High-Key).
   // Akzente nur dort, wo sie deutlich dunkler als die hellen Motiv-Töne sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
   float akz = Ak*smoothstep(0.08, 0.22, kod1(anker.x) - l);
-  if (modus == 1) x -= st*lk.x*sp(-x)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
-  if (modus == 2) x += st*lk.x*sp(-x)*(1.0 - 0.8*akz);
+  float xb = mitKarte == 1 ? log2(max(lin1(clamp(k.a, 0.0, 1.0)), 1e-7)/anker.x) : x;
+  if (modus == 1) x -= st*lk.x*sp(-xb)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
+  if (modus == 2) x += st*lk.x*sp(-xb)*(1.0 - 0.8*akz);
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
   float e0 = kod1(anker.x*exp2(x));
   float auf = smoothstep(0.22, 0.5, e0)*(1.0 - smoothstep(0.62, 0.88, e0));

@@ -12,3 +12,4 @@
 - 7. Recherche: Familienfreigabe, YouTube Familie, faire Verträge gespeichert
 - 8. Recherche: Preisalarm, Gratis-Streaming, Abo-Hopping gespeichert
 - 9. Recherche: M365, Supercell-Webshop, Rücklastschrift gespeichert. Noch offen: Mobilfunk-Discounter, Studentenrabatt, Kultur-/Sozialpass, Office gratis, Google Play Guthaben
+- 10. Recherche: Discounter, Sozialpass, Studierende gespeichert. Nächstes: App-Store-Provision 15/30 stabil belegen, Office gratis; dann Bausteine teil1..teil3.json schreiben

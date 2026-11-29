@@ -17,5 +17,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 ## Erledigt
 - [x] Code/Daten von A gesichtet
 - [x] _bau/lieder-bauen.js -> daten/lieder.json (107 KB, 80 Lieder, Marken-Prüfung grün; IDs von 8 Artikeln = Listen-IDs)
+- [x] _bau/b-teile/01-kopf.js (Helfer, 40 SVG-Symbole b-*, 34 gezeichnete Fahnen)
+- [x] _bau/b-teile/02-welt.js (Länder-Kacheln+Filter+Suche, Land-Detail mit Gruß groß+Vorlesen, Zeitleiste UR{}, Was-dazugehört-Kacheln)
 ## Nächster Schritt
-- bereiche.js in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
+- 03-lieder.js, dann 04-06; bereiche.js in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
