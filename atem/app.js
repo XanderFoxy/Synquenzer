@@ -8,7 +8,7 @@ import { ton } from './ton.js';   // statisch: der Ton entsteht im Tipp auf Star
 import * as LAY from './layout.js';   // 020-layout: Navigation, Heute, Fortschritt, Mehr, Hinweise
 let ZM = null; const zmLade = () => import('./signale.js').then((m) => { ZM = m; if (ton.zaehltoene) ton.zaehltoene(); return m; }, () => null);   // 020-klang: Zähltöne erst bei Bedarf
 
-export const VERSION = '0.2.4';   // 024: Logik-Prüfung (Summ-Atmung: Summen statt Halten, Unterbrechung = Pause + Weiter; Klang-Atem-Start ohne Rechenlast)
+export const VERSION = '0.2.5';   // 025: Gegenprüfung (Summ-Atmung: Pause beim Raum-Messen, hängender Ton-Kontext; Doppeltipp-Schutz Hypnose; kein Doppeltipp-Zoom) · 024: Logik-Prüfung (Summ-Atmung: Summen statt Halten, Unterbrechung = Pause + Weiter; Klang-Atem-Start ohne Rechenlast)
 const TEST = /[?&]test=1/.test(location.search);
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

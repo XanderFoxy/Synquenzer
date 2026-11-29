@@ -89,7 +89,7 @@ function starte(c, min) {
   document.body.appendChild(v); document.body.classList.add('in-sitzung'); if (c.tippSperre) c.tippSperre();
   const $ = (s) => v.querySelector(s), wort = $('#su-wort'), zahl = $('#su-zahl'), pegelEl = $('#su-pegel'), pegelBox = $('.su-pegel'), meldung = $('#su-meldung'), kern = $('.su-kern'), hof = $('.su-hof'), blatt = $('.kl-sp-blatt');
   // Zustände: start (Mikrofon kommt) → kalib (Raum messen) → ein (Einatmen, Mikrofon wertet nicht) → warten (Summen erwartet) ⇄ summt → … → ende; pause (Unterbrechung), fehler
-  let strom = null, quelle = null, an = null, raf = 0, zustand = 'start', phaseAb = 0, wartenAb = 0, startT = 0, pausiertAb = 0, wake = null, kalib = [], summen = [], ende = false, lZahl = '', lMeld = '', fehlZuege = 0, nullSeit = 0, neuHolen = false, laut = 0;
+  let strom = null, quelle = null, an = null, raf = 0, zustand = 'start', phaseAb = 0, wartenAb = 0, startT = 0, pausiertAb = 0, wake = null, kalib = [], summen = [], ende = false, lZahl = '', lMeld = '', fehlZuege = 0, nullSeit = 0, neuHolen = false, laut = 0, geeicht = false, stehtSeit = 0;
   const erk = erzeugeErkenner(), dauer = min * 60 * 1000, frei = new Float32Array(2048), spek = new Float32Array(1024);
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const messend = () => zustand === 'kalib' || zustand === 'ein' || zustand === 'warten' || zustand === 'summt';
@@ -120,7 +120,7 @@ function starte(c, min) {
   function pause(warum) {
     if (ende || !messend()) return;
     if (zustand === 'summt') { const d = erk.abbrechen(); if (d >= 1000) { summen.push({ d: d / 1000 }); balken(); } } else erk.abbrechen();
-    zustand = 'pause'; pausiertAb = performance.now(); cancelAnimationFrame(raf); raf = 0; lasseWake(); nullSeit = 0;
+    zustand = 'pause'; pausiertAb = performance.now(); cancelAnimationFrame(raf); raf = 0; lasseWake(); nullSeit = 0; stehtSeit = 0;
     if (warum === 'mikro' || warum === 'stumm') neuHolen = true;
     v.classList.remove('summt'); kern.style.transform = 'scale(0.6)'; hof.style.opacity = '0.3'; pegelEl.style.transform = 'scaleX(0)'; melde('');
     const text = warum === 'hidden' ? 'Die App war kurz im Hintergrund oder der Bildschirm aus.' : warum === 'stumm' ? 'Vom Mikrofon kommt gerade kein Ton mehr an (das Gerät hat es belegt, z. B. durch einen Anruf oder eine Mitteilung).' : 'Das Gerät hat Mikrofon oder Ton kurz angehalten (z. B. Anruf, Mitteilung, Sprachassistent).';
@@ -155,13 +155,13 @@ function starte(c, min) {
   }
   function weiter() {   // im Tipp: Ton/Mikrofon zurückholen, dann der nächste Atemzug (Zeit, Züge und Raum-Messung bleiben)
     if (zustand !== 'pause') return;
-    blatt.hidden = true; startT += performance.now() - pausiertAb;
+    blatt.hidden = true; if (c.tippSperre) c.tippSperre(); if (startT) startT += performance.now() - pausiertAb;   // Prüfung: Pause beim Raum-Messen (startT 0) machte sonst die Restzeit kaputt → sofort „Fertig“
     const spur = strom && strom.getAudioTracks()[0], spurTot = !spur || spur.readyState === 'ended' || spur.muted || neuHolen;
-    if (ctx.state === 'closed' || ctx.state === 'interrupted') neuerKontext(); else if (ctx.state !== 'running') try { ctx.resume(); } catch {}
+    if (ctx.state !== 'running') neuerKontext();   // Prüfung: nach Anruf/Sperre kommt resume() auf iOS oft nicht an (WebKit 281566) – dann zählte die App Stille; im Tipp ein neuer Kontext
     neuHolen = false; erk.abbrechen(); kalib = [];
     const los = (k) => { zustand = k; phaseAb = performance.now(); if (!raf) raf = requestAnimationFrame(bild); };
-    if (spurTot) { spurAus(); zustand = 'start'; wort.textContent = 'Mikrofon …'; zahl.textContent = ''; lZahl = ''; holeMikro(() => los('kalib')); }   // neues Mikrofon: Raum kurz neu messen
-    else { if (quelle && quelle.context !== ctx) verbinde(strom); holeWake(); los('ein'); }
+    if (spurTot) { spurAus(); geeicht = false; zustand = 'start'; wort.textContent = 'Mikrofon …'; zahl.textContent = ''; lZahl = ''; holeMikro(() => los('kalib')); }   // neues Mikrofon: Raum kurz neu messen
+    else { if (quelle && quelle.context !== ctx) verbinde(strom); holeWake(); los(geeicht ? 'ein' : 'kalib'); }   // beim Raum-Messen unterbrochen: neu messen
   }
   function messe() {   // Pegel (dBFS) und Anteil tiefer Töne (80–600 Hz an 80–4000 Hz)
     an.getFloatTimeDomainData(frei); let q = 0; for (let k = 0; k < frei.length; k++) q += frei[k] * frei[k];
@@ -182,8 +182,10 @@ function starte(c, min) {
     if (zustand === 'kalib') {
       if (ctx.state !== 'running') { setz('Antippen', ''); melde('Tippe einmal auf den Bildschirm, damit die App zuhören kann.'); phaseAb = t; kalib = []; raf = requestAnimationFrame(bild); return; }
       kalib.push(m.db); setz('Raum messen', String(Math.max(1, Math.ceil((2000 - (t - phaseAb)) / 1000)))); melde('Normal atmen, nur nicht sprechen oder summen.');
-      if (t - phaseAb >= 2000) { const b = median(kalib); erk.setzeBoden(b); melde(b > -38 ? 'Ziemlich laut hier – die Erkennung kann sich irren.' : ''); zustand = 'ein'; phaseAb = t; if (!startT) startT = t; }
+      if (t - phaseAb >= 2000) { const b = median(kalib); erk.setzeBoden(b); geeicht = true; melde(b > -38 ? 'Ziemlich laut hier – die Erkennung kann sich irren.' : ''); zustand = 'ein'; phaseAb = t; if (!startT) startT = t; }
     } else {
+      // Wächter: läuft der Ton-Kontext 1,5 s nicht (Gerät hat ihn angehalten, ohne es zu melden), anhalten statt Stille zu zählen
+      if (ctx.state !== 'running') { if (!stehtSeit) stehtSeit = t; else if (t - stehtSeit > 1500) { pause('ton'); return; } } else stehtSeit = 0;
       const rest = dauer - (t - startT); $('#su-rest').textContent = mmss(Math.max(0, rest / 1000));
       if (zustand === 'ein') {   // Einatmen ist still: das Mikrofon meldet hier nichts (beginnt das Summen schon, zählt es mit)
         const p = Math.min(1, (t - phaseAb) / 4000), s = 0.6 + (ruhig ? 0.15 : 0.4) * p;
@@ -216,7 +218,7 @@ function starte(c, min) {
     }
     raf = requestAnimationFrame(bild);
   }
-  v.addEventListener('click', (ev) => { if (ctx.state !== 'running' && ctx.state !== 'closed' && zustand !== 'pause') try { ctx.resume(); } catch {}   // jeder Tipp weckt den Kontext (iOS)
+  v.addEventListener('click', (ev) => { if (ctx.state !== 'running' && ctx.state !== 'closed' && zustand !== 'pause') { if (zustand === 'kalib' && strom) { neuerKontext(); verbinde(strom); } else try { ctx.resume(); } catch {} }   // jeder Tipp weckt den Kontext (iOS); „Antippen“ beim Raum-Messen: neuer Kontext (resume() kommt auf iOS nicht immer an)
     const b = ev.target.closest('[data-k]'); if (!b) return; const k = b.dataset.k;
     if (k === 'fertig') zu(); else if (k === 'weiter') weiter(); else if (k === 'auswerten') schluss('gestoppt');
     else if (k === 'zu' || k === 'ende') { if (ende || zustand === 'fehler' || (zustand === 'start' && !startT)) zu(); else schluss('gestoppt'); } });
