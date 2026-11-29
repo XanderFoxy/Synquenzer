@@ -20,3 +20,7 @@ Start: 2026-11-29
 - FEHLER: iPhone: seit 9.9.2026 Apple iPhone 17 256 GB 1.099 €, iPhone 16 128 GB 999 € (netzwelt 258428) -> Spar-Umweg veraltet
 - FEHLER: Tausendundeine Nacht Ott dtv TB "Wie alles begann" 22,00 € (nicht 16)
 - unsicher: 1%-Methode 12 € (eBay neu 15 €), Bildung 14 € (penguin 16?) -> bleiben als ca., schon markiert
+## Zwischenstand 3: Fixes angewendet (Skript pruef-essenz/fix1.py; Vorher-Kopien in pruef-essenz/*.vorher.*)
+- technik Quelle -> t3n; AirPods Tiefstpreis 177,64; iPhone Spar-Umweg neu (1.099/919/999); 1001 Nacht 22 €; Sapiens-Foto entfernt
+- _essenz.json neu erzeugt (essenz-zusammen.py)
+## Nächster Schritt: Horror 10 Stichproben, dann Ab-18, Affiliate, Name, UI-Test
