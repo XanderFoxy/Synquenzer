@@ -251,6 +251,11 @@
         xx = t.x1;
       });
       z.x1 = xx;
+      // Spalten für Cursor und Antippen
+      z.takte.forEach(function (t) {
+        if (!t.spalten.length) spaltenAus.push({ t: t.start, x: (t.x0 + t.x1) / 2, zeile: zi });
+        t.spalten.forEach(function (sp) { sp.i = spaltenAus.length; spaltenAus.push({ t: t.start + sp.start, x: sp.kx, zeile: zi }); });
+      });
       // senkrechte Ausdehnung je System (relativ zur Oberkante)
       var aus = { 1: [0, 32], 2: [0, 32] };
       z.takte.forEach(function (t) {
@@ -342,8 +347,6 @@
         });
         t.ev.forEach(function (e) {
           var o = OB[e.sys], kx = e.kx;
-          var idx = spaltenAus.length; // wird unten je Spalte gesetzt
-          void idx;
           if (e.pause) {
             var dy = e.rang > 0 ? -8 : e.rang < 0 ? 8 : 0;
             svg += pauseGlyph(e.ganzTakt ? 'whole' : e.typ, kx, o + dy);
@@ -387,11 +390,6 @@
           if (sp.text) svg += '<text class="nb-silbe" x="' + n3(sp.kx) + '" y="' + n3(textY) + '">' + esc(sp.text) + '</text>';
           sp.textY = textY; sp.zeile = zi;
         });
-      });
-      // Spalten für Cursor und Antippen
-      z.takte.forEach(function (t) {
-        if (!t.spalten.length) spaltenAus.push({ t: t.start, x: (t.x0 + t.x1) / 2, zeile: zi });
-        t.spalten.forEach(function (sp) { sp.i = spaltenAus.length; spaltenAus.push({ t: t.start + sp.start, x: sp.kx, zeile: zi }); });
       });
       y = ende + 14;
     });
