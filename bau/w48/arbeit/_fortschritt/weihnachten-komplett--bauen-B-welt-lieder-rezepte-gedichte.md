@@ -26,5 +26,6 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] bereiche.css geschrieben; sw.js wz-2 mit KERN + REST (alle Dateien)
 - [x] alter Test _bau/test.js nach Umbau: OK 89 FEHLER 0 (_bau/test-ergebnis.txt)
 - [x] _bau/test-b.js geschrieben (19 KB, noch nicht gelaufen/geprüft)
+- [x] test-b 428: OK 55 FEHLER 0 (Fixes: .segmente a min-height 44 in style.css; Vorlesen lange Strophen in 4-Zeilen-Häppchen; Test-Korrekturen Jh.-Sortierung, Vorlesen ohne Sprachmodul = Hinweis)
 ## Nächster Schritt
-- _bau/test-b.js laufen lassen, Fehler beheben in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
+- Prüfbilder _bau/bilder-b/428x926-*.png ansehen, dann test-b alle 3 Geräte + alter test.js in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)

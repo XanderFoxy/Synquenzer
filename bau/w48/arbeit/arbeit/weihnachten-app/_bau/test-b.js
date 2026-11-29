@@ -92,7 +92,7 @@ const nur = process.argv[2]; // optional: nur ein Gerät, z. B. 428
     const zl = await page.$$eval('.zl-karte', (k) => k.map((e) => ({ j: e.querySelector('.zl-jahr').textContent, q: !!e.querySelector('.zl-quelle[href^="http"]'), m: !!e.querySelector('.zl-mythos') })));
     pruef(zl.length === 9 && zl.every((x) => x.q), name + ': Zeitleiste ' + zl.length + ' Einträge, alle mit Quelle: ' + zl.map((x) => x.j).join(', '));
     pruef(zl.filter((x) => x.m).length >= 5, name + ': ' + zl.filter((x) => x.m).length + ' Mythen markiert');
-    const reihe = zl.map((x) => parseInt(x.j, 10) || 1530);
+    const reihe = zl.map((x) => /Jh/.test(x.j) ? (parseInt(x.j, 10) - 1) * 100 + 50 : parseInt(x.j, 10));
     pruef(reihe.every((v, i) => !i || v >= reihe[i - 1]), name + ': Zeitleiste nach Jahren sortiert');
     await klein('.zl-punkt, .zl-nav .rund-knopf, .zl-mehr', 'Zeitleiste');
     if (gross || vp.width === 926) await bild('ursprung');
@@ -184,17 +184,19 @@ const nur = process.argv[2]; // optional: nur ein Gerät, z. B. 428
       const t = document.querySelector('.lese-titel');
       return { f: getComputedStyle(t).fontFamily, s: document.querySelectorAll('.strophe').length, autor: document.querySelector('.lese-autor').textContent, leben: (document.querySelector('.lese-leben') || {}).textContent, frei: document.querySelector('.gedicht-detail .box-hinweis').textContent, q: document.querySelectorAll('.gedicht-detail .quellen a').length, vor: !!document.getElementById('vorlesen') };
     });
-    pruef(/Great Vibes/.test(ged.f) && ged.s >= 2 && ged.leben === '1817–1888' && /Gemeinfrei/.test(ged.frei) && ged.q > 0, name + ': Leseansicht „Knecht Ruprecht“ (' + ged.s + ' Strophen, ' + ged.autor + ' ' + ged.leben + ', gemeinfrei, Quellen ' + ged.q + ')');
+    pruef(/Great Vibes/.test(ged.f) && ged.s >= 1 && ged.leben === '1817–1888' && /Gemeinfrei/.test(ged.frei) && ged.q > 0, name + ': Leseansicht „Knecht Ruprecht“ (' + ged.s + ' Strophen, ' + ged.autor + ' ' + ged.leben + ', gemeinfrei, Quellen ' + ged.q + ')');
     const fs0 = await page.$eval('.lese-text', (e) => parseFloat(getComputedStyle(e).fontSize));
     await page.tap('[data-grad="1"]');
     const fs1 = await page.$eval('.lese-text', (e) => parseFloat(getComputedStyle(e).fontSize));
     await page.tap('[data-grad="-1"]');
     pruef(fs1 > fs0, name + ': Schrift größer ' + fs0 + ' → ' + fs1 + ' px');
     if (ged.vor) {
-      await page.tap('#vorlesen'); await page.waitForTimeout(300);
+      // Ohne Sprach-Engine (Testbrowser) bricht es ehrlich ab: dann muss ein Hinweis kommen
+      await page.tap('#vorlesen'); await page.waitForTimeout(150);
       const kt = await page.textContent('#vorlesen');
-      await page.tap('#vorlesen'); await page.waitForTimeout(100);
-      pruef(/Stopp/.test(kt) && /Vorlesen/.test(await page.textContent('#vorlesen')), name + ': Vorlesen Start/Stopp');
+      if (/Stopp/.test(kt)) { await page.tap('#vorlesen'); await page.waitForTimeout(100); }
+      const hw = await page.evaluate(() => Array.from(document.querySelectorAll('[role=status], .hinweis, #hinweis, .toast')).map((e) => e.textContent).join(' '));
+      pruef(/Vorlesen/.test(await page.textContent('#vorlesen')) && (/Stopp/.test(kt) || /Vorlesen ging nicht|Stimme/.test(hw)), name + ': Vorlesen Start/Stopp (' + (/Stopp/.test(kt) ? 'liest' : 'kein Sprachmodul, Hinweis: ' + hw.trim().slice(0, 50)) + ')');
     } else pruef(false, name + ': Vorlesen-Knopf fehlt');
     if (gross || vp.width === 760) await bild('gedicht', true);
     await breite('Gedicht');

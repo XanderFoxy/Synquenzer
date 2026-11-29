@@ -246,7 +246,7 @@ export function zeichneUebung(u, el, { modus = 'ueben', onFertig = () => {}, onA
  * eintraege: [{ u, uid, pool, bereich, thema }]; modus 'ueben' | 'pruefung'
  */
 export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraege, modus = 'ueben', zurueck = '#/heute', nochmal = null, onEnde = null }) {
-  const ergebnisse = new Array(eintraege.length).fill(null); let i = 0, ctrl = null, gebucht = false;
+  const ergebnisse = new Array(eintraege.length).fill(null); let i = 0, ctrl = null, gebucht = false, uhr = null;
   view.innerHTML = `<section class="sitzung" data-bereich="${esc(bereich)}" data-modus="${modus}">
     <header class="s-kopf"><a class="rund" href="${esc(zurueck)}" aria-label="Beenden">${SYM.kreuz}</a>
       <div class="s-fort"><div class="balken"><i></i></div><span class="s-zahl"></span></div>
@@ -262,7 +262,9 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
       onFertig: (erg) => {
         ergebnisse[i] = { erg, antwort: ctrl.antwort() };
         const auch = !erg.richtig && OFFEN.has(e.u.typ) ? '<button class="textknopf auch-richtig" data-auch>Meine Antwort ist auch richtig</button>' : '';
-        fuss.innerHTML = `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Auswertung'}</button>${auch}`; fuss.querySelector('button').focus({ preventScroll: true });
+        fuss.innerHTML = `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Auswertung'}</button>${auch}`;
+        const wk = fuss.querySelector('[data-weiter]'); wk.focus({ preventScroll: true });
+        const stelle = i; uhr?.halt(); uhr = autoWeiter(wk, view.querySelector('.sitzung'), weiterZeit(erg.richtig, e.u.erklaerung), () => { if (stelle === i) weiter(); });
       },
     });
     karte.dataset.uid = e.uid;
@@ -276,10 +278,14 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
       ev.target.closest('[data-auch]').remove(); return;
     }
     if (!ev.target.closest('[data-weiter]')) return;
+    weiter();
+  });
+  function weiter() {   // ein Weg für Knopf und Uhr: zählt jede Antwort genau einmal
+    uhr?.halt(); uhr = null;
     if (modus === 'pruefung') ergebnisse[i] = { antwort: ctrl.antwort() };
     else if (ergebnisse[i] && !ergebnisse[i].gebucht) { buchen(i, ergebnisse[i].erg); ergebnisse[i].gebucht = true; }
     i++; if (i < eintraege.length) zeige(); else ende();
-  });
+  }
   function ende() {
     if (modus === 'pruefung') eintraege.forEach((e, k) => { const r = ergebnisse[k] || { antwort: null }; r.erg = auswerten(e.u, r.antwort); ergebnisse[k] = r; buchen(k, r.erg); });
     const bearbeitet = ergebnisse.filter(Boolean); const richtig = bearbeitet.filter((r) => r.erg.richtig).length;
@@ -300,6 +306,30 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
   }
   if (!eintraege.length) { karte.innerHTML = '<p>Hier gibt es gerade nichts zu üben.</p>'; fuss.innerHTML = `<a class="knopf breit" href="${esc(zurueck)}">Zurück</a>`; return; }
   zeige();
+}
+// 0.7.0: Nach einer Antwort von selbst weiter – richtig nach ~1,2 s, daneben nach ~2,5 s (mit Erklärung etwas länger).
+// Ein Balken im Weiter-Knopf zeigt die Zeit (nur transform). Tippen irgendwo in der Übung hält an, der Knopf bleibt.
+// App-Wechsel, Mitteilung, Sperre oder Seitenwechsel halten ebenfalls an – zurück geht es mit dem Knopf an derselben Stelle.
+export function weiterZeit(richtig, erkl = '') { if (richtig) return 1200; const n = String(erkl || '').length; return Math.min(6000, 2500 + Math.max(0, n - 60) * 25); }
+export function autoWeiter(knopf, bereich, ms, los) {
+  let aus = false, t = 0;
+  const balken = document.createElement('i'); balken.className = 'weiter-uhr'; balken.setAttribute('aria-hidden', 'true');
+  knopf.classList.add('mit-uhr'); knopf.append(balken);
+  const halt = () => {
+    if (aus) return; aus = true; clearTimeout(t);
+    balken.remove(); knopf.classList.remove('mit-uhr'); knopf.classList.add('angehalten');
+    bereich.removeEventListener('pointerdown', tipp, true); removeEventListener('fs-weg', halt);
+    document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', halt); removeEventListener('blur', halt);
+  };
+  const tipp = (e) => { if (!knopf.contains(e.target)) halt(); };
+  const sicht = () => { if (document.visibilityState === 'hidden') halt(); };
+  bereich.addEventListener('pointerdown', tipp, true); addEventListener('fs-weg', halt);
+  document.addEventListener('visibilitychange', sicht); addEventListener('pagehide', halt); addEventListener('blur', halt);
+  if (document.visibilityState === 'hidden') { halt(); return { halt }; }
+  balken.style.transform = 'scaleX(1)';
+  requestAnimationFrame(() => requestAnimationFrame(() => { if (aus) return; balken.style.transition = `transform ${ms}ms linear`; balken.style.transform = 'scaleX(0)'; }));
+  t = setTimeout(() => { if (aus || !knopf.isConnected) return; halt(); los(); }, ms);
+  return { halt };
 }
 // Kandidaten aus einer Grammatik-Datei
 export const kandidatenAus = (d, bereich = 'grammatik') => (d.uebungen || []).map((u) => ({ u, uid: `${bereich}/${d.id}/${u.id}`, pool: `${bereich}/${d.id}`, bereich, thema: `${bereich}/${d.id}`, typ: mischTyp(u) }));

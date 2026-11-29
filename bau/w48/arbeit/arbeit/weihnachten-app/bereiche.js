@@ -908,10 +908,16 @@
     knopf.innerHTML = ico('i-halt') + '<span>Stopp</span>';
     if (!stimme && (speechSynthesis.getVoices() || []).length) hinweis('Keine ' + (g.sprache === 'de' ? 'deutsche' : 'passende') + ' Stimme auf diesem Gerät gefunden – es liest die Standardstimme.', 4200);
     var titel = new SpeechSynthesisUtterance(titelTeile(g.titel)[0] + '. Von ' + g.autor.replace(/\s*\(.*$/, '') + '.');
-    var alle = [titel].concat(teile.map(function (s) { return new SpeechSynthesisUtterance(s.textContent); }));
+    // Lange Strophen in Häppchen zu 4 Zeilen (manche Sprachausgaben brechen lange Texte sonst ab)
+    var alle = [titel], zuStrophe = [-1];
+    teile.forEach(function (s, n) {
+      var z = (s.innerText || s.textContent).split(/\n+/).filter(function (x) { return x.trim(); });
+      if (!z.length) z = [s.textContent];
+      for (var i = 0; i < z.length; i += 4) { alle.push(new SpeechSynthesisUtterance(z.slice(i, i + 4).join('\n'))); zuStrophe.push(n); }
+    });
     alle.forEach(function (u, j) {
       u.lang = lang; if (stimme) u.voice = stimme; u.rate = 0.9; u.pitch = 1;
-      u.onstart = function () { if (vorleser !== v) return; teile.forEach(function (s, n) { s.classList.toggle('liest', n === j - 1); }); var s = teile[j - 1]; if (s && s.getBoundingClientRect().top > window.innerHeight * 0.7) s.scrollIntoView({ block: 'center', behavior: ruhig() ? 'auto' : 'smooth' }); };
+      u.onstart = function () { if (vorleser !== v) return; var n0 = zuStrophe[j]; teile.forEach(function (s, n) { s.classList.toggle('liest', n === n0); }); var s = teile[n0]; if (s && s.getBoundingClientRect().top > window.innerHeight * 0.7) s.scrollIntoView({ block: 'center', behavior: ruhig() ? 'auto' : 'smooth' }); };
       u.onerror = function (e) { if (vorleser === v && e.error !== 'interrupted' && e.error !== 'canceled') { vorleserStopp(); hinweis('Vorlesen ging nicht – vielleicht ist die Sprachausgabe am Gerät aus.'); } };
       if (j === alle.length - 1) u.onend = function () { if (vorleser === v) vorleserStopp(); };
       speechSynthesis.speak(u);

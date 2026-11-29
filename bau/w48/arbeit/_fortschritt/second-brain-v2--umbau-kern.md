@@ -6,5 +6,10 @@ README.md, AGENTS.md, CLAUDE.md, index.md, ueber-mich.md, log.md, 00-inbox/neuig
 99-system/vorlagen/{notiz,moc,app,projekt,thema,quelle}.md
 ## Erledigt
 - Plan gelesen, Teil bestimmt
+- Quellen gelesen: README, FUER-KI, INHALT, kompetenz-landkarte, FRAGEN-AN-XANDER, offene-fragen, neuigkeiten, ziele, wie-man-ihm-hilft
 ## Nächster Schritt
-- Quellen lesen: README, FUER-KI, INHALT, kompetenz-landkarte, FRAGEN-AN-XANDER, offene-fragen, neuigkeiten
+- Werkzeug $S/sb2-kern-werkzeug/umbau.py (Links umschreiben, Frontmatter) -> Landkarte, Fragen (Teilung), offene-fragen, neuigkeiten
+- danach von Hand: CLAUDE.md, AGENTS.md, README.md, ueber-mich.md, index.md, log.md, vorlagen
+## Entscheidungen
+- Regel 9 Einstufungsfragen: Gesundheit/Psyche/Geld jetzt erlaubt (behutsam); Krypto-Beträge, Nummern, Adresse, Namen bleiben tabu
+- Vorlagen: Frontmatter type: vorlage, eigentliche Vorlage im Codeblock

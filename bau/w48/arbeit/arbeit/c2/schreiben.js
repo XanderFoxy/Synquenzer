@@ -80,19 +80,29 @@ export async function seite(view, id, art = 'schreiben', opt = {}) {
 }
 function aufnahme(view) {
   const k = view.querySelector('[data-rec]'), st = view.querySelector('[data-rec-status]'), lst = view.querySelector('[data-rec-liste]');
-  let rec = null, stuecke = [], strom = null, t0 = 0;
+  let rec = null, stuecke = [], strom = null, t0 = 0, unterbrochen = false;
   if (!window.MediaRecorder || !navigator.mediaDevices?.getUserMedia) { k.disabled = true; st.textContent = 'Aufnahme wird von diesem Browser nicht unterstützt.'; return; }
-  addEventListener('fs-weg', () => { try { if (rec?.state === 'recording') rec.stop(); strom?.getTracks().forEach((t) => t.stop()); } catch { /* egal */ } }, { once: true });   // Mikrofon aus beim Verlassen
+  // Unterbrechung (App-Wechsel, Sperre, Anruf, Mikrofon weg): Aufnahme sauber beenden – das Bisherige bleibt zum Anhören
+  const unterbrich = () => { if (rec?.state !== 'recording') return; unterbrochen = true; try { rec.stop(); } catch { /* egal */ } };
+  const sicht = () => { if (document.visibilityState === 'hidden') unterbrich(); };
+  document.addEventListener('visibilitychange', sicht); addEventListener('pagehide', unterbrich);
+  addEventListener('fs-weg', () => { document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', unterbrich); try { if (rec?.state === 'recording') rec.stop(); strom?.getTracks().forEach((t) => t.stop()); } catch { /* egal */ } }, { once: true });   // Mikrofon aus beim Verlassen
   k.addEventListener('click', async () => {
     if (rec && rec.state === 'recording') { rec.stop(); return; }
     try { strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = 'Kein Zugriff auf das Mikrofon. Erlaube es in den Einstellungen.'; return; }
-    stuecke = []; rec = new MediaRecorder(strom); t0 = Date.now();
-    rec.ondataavailable = (e) => { if (e.data.size) stuecke.push(e.data); };
-    rec.onstop = () => {
-      strom.getTracks().forEach((t) => t.stop());
-      const url = URL.createObjectURL(new Blob(stuecke, { type: rec.mimeType || 'audio/mp4' })); const s = Math.round((Date.now() - t0) / 1000);
-      lst.insertAdjacentHTML('afterbegin', `<div class="aufn"><audio controls src="${url}"></audio><span class="leise">${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} Min.</span></div>`);
-      k.innerHTML = `${SYM.aufnahme} Neue Aufnahme`; k.classList.remove('nimmt'); st.textContent = 'Hör dich an: Was klingt schon sicher, wo stockst du?';
+    stuecke = []; unterbrochen = false; const r = new MediaRecorder(strom), str = strom; rec = r; t0 = Date.now();
+    for (const t of str.getAudioTracks()) { t.addEventListener('ended', unterbrich); t.addEventListener('mute', unterbrich); }
+    r.ondataavailable = (e) => { if (e.data.size) stuecke.push(e.data); };
+    r.onerror = () => { unterbrochen = true; try { if (r.state !== 'inactive') r.stop(); } catch { /* egal */ } };
+    r.onstop = () => {
+      str.getTracks().forEach((t) => t.stop());
+      const s = Math.round((Date.now() - t0) / 1000);
+      if (stuecke.length) {
+        const url = URL.createObjectURL(new Blob(stuecke, { type: r.mimeType || 'audio/mp4' }));
+        lst.insertAdjacentHTML('afterbegin', `<div class="aufn"><audio controls src="${url}"></audio><span class="leise">${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} Min.</span></div>`);
+      }
+      k.innerHTML = `${SYM.aufnahme} Neue Aufnahme`; k.classList.remove('nimmt');
+      st.textContent = unterbrochen ? (stuecke.length ? 'Aufnahme unterbrochen – das Bisherige ist gespeichert. Tippe für eine neue Aufnahme.' : 'Aufnahme unterbrochen. Tippe für eine neue Aufnahme.') : 'Hör dich an: Was klingt schon sicher, wo stockst du?';
     };
     rec.start(); k.innerHTML = `${SYM.stopp} Aufnahme beenden`; k.classList.add('nimmt'); st.textContent = 'Aufnahme läuft …';
   });

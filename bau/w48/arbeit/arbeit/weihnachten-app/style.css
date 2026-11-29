@@ -227,7 +227,7 @@ body.pausiert .flocke, body.pausiert .fl-teil { animation-play-state: paused; }
 .chip { flex: none; min-height: 40px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--karte-rand); background: rgba(255,255,255,.04); color: var(--text); cursor: pointer; font-weight: 600; font-size: 14.5px; }
 .chip[aria-pressed="true"] { background: linear-gradient(145deg, var(--gold-hell), var(--gold-tief)); color: #351a05; border-color: transparent; }
 .segmente { display: inline-flex; gap: 4px; padding: 4px; margin-top: 8px; border-radius: 999px; background: rgba(6, 13, 34, .7); border: 1px solid var(--karte-rand); max-width: 100%; overflow-x: auto; }
-.segmente a { flex: none; min-height: 40px; display: grid; place-items: center; padding: 6px 14px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; font-size: 14.5px; }
+.segmente a { flex: none; min-height: 44px; display: grid; place-items: center; padding: 6px 14px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; font-size: 14.5px; }
 .segmente a.aktiv { background: linear-gradient(145deg, var(--gold-hell), var(--gold-tief)); color: #351a05; }
 .raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
 .karte { display: block; position: relative; padding: 16px; border-radius: 18px; text-decoration: none; color: var(--text); background: var(--karte); border: 1px solid var(--karte-rand);
