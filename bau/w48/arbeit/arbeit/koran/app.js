@@ -733,22 +733,24 @@
     if (!el) return;
     let y = el.getBoundingClientRect().top + window.scrollY - versOffset();
     const vor = kontext && a > 1 && window.innerHeight > 560 ? el.previousElementSibling : null;
-    if (vor) y -= Math.min(vor.offsetHeight * 0.45, window.innerHeight * 0.2);
+    if (vor) { y -= Math.min(vor.offsetHeight * 0.45, window.innerHeight * 0.2); kontextBis = Date.now() + 700; }
     window.scrollTo(0, Math.max(0, y));
     if (blitz) { el.classList.remove('ziel'); void el.offsetWidth; el.classList.add('ziel'); }
     Sp.set('zuletzt', { s: SD.nr, a });
     kopfOrtA = 0; kopfOrt(a);
   }
   // Ortszeile beim Scrollen nachführen (gedrosselt, nur im Mushaf-/Arabisch-Modus)
+  // nach einer Ankunft mit Zusammenhang (Vorvers sichtbar) nennt der Kopf den Zielvers, nicht den angeschnittenen Vorvers
+  let kontextBis = 0;
   let ortT = 0;
   window.addEventListener('scroll', () => {
-    if (ortT || ansicht.typ !== 'sure' || !SD) return;
+    if (ortT || ansicht.typ !== 'sure' || !SD || Date.now() < kontextBis) return;
     ortT = setTimeout(() => { ortT = 0; if (ansicht.typ === 'sure') kopfOrt(obersterVers()); }, 140);
   }, { passive: true });
   // Leseposition merken (für „Weiterlesen“)
   let merkT = 0;
   window.addEventListener('scroll', () => {
-    if (ansicht.typ !== 'sure' || !SD) return;
+    if (ansicht.typ !== 'sure' || !SD || Date.now() < kontextBis) return;
     clearTimeout(merkT);
     merkT = setTimeout(() => {
       const el = document.elementFromPoint(Math.min(window.innerWidth - 30, window.innerWidth / 2), versOffset() + 20);

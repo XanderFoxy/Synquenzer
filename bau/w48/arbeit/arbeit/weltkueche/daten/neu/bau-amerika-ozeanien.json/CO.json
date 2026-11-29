@@ -1,61 +1,150 @@
 {
-"land": "Kolumbien", "iso2": "CO",
-"referenz": {
- "name_des_gerichts": "Bandeja paisa (Platte aus der Region Antioquia)",
- "schon_vorhanden": true,
- "warum": "Kolumbien hat kein amtliches Nationalgericht; die englische Wikipedia nennt Ajiaco und Bandeja paisa. Die Bandeja paisa ist im In- und Ausland das bekannteste kolumbianische Gericht, und 2005 wollte die Regierung sie zum Nationalgericht machen. Ehrlich zum Streit: Der Vorschlag war umstritten, weil sie vor allem für Antioquia steht; der Ajiaco (vorhanden) gilt als das Gericht Bogotás, und im Alltag sind Arepas im ganzen Land die wichtigste Speise.",
- "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Bandeja paisa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bandeja_paisa"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Empanadas colombianas (frittierte Maisteigtaschen)",
- "original": "Empanadas colombianas",
- "kurz": "Knusprig frittierte, goldgelbe Teigtaschen aus Maisteig, gefüllt mit Kartoffel und Rindfleisch und mit scharfer Ají-Soße gegessen – Kolumbiens Lieblingsimbiss an jeder Ecke.",
- "herkunft": "Teigtaschen kamen mit den Spaniern nach Amerika. In Kolumbien werden Empanadas anders als in Argentinien oder Chile meist aus Maisteig gemacht und frittiert; die Füllung aus Kartoffeln und Fleisch mit Hogao, der kolumbianischen Tomaten-Zwiebel-Soße, ist typisch für die Andenregion. Dazu gehört fast immer Ají, eine frische Chilisoße mit Koriander und Essig. Ein Entstehungsdatum ist nicht bekannt.",
- "urrezept": "Ein Teig aus vorgegartem gelbem Maismehl, Wasser und Salz wird dünn ausgedrückt, mit Kartoffel-Fleisch-Füllung belegt, zu Halbmonden geschlossen und in heißem Öl ausgebacken.",
- "heute": "Als Imbiss an Straßenständen, in Bäckereien und auf Festen; mit Limette und Ají, gern zum Kaffee oder zu einem Erfrischungsgetränk.",
- "echt_tipps": ["Vorgegartes gelbes Maismehl (harina precocida) nehmen; etwas Kurkuma oder Achiote gibt die Farbe", "Teig zwischen zwei Lagen Folie ausdrücken, dann lässt er sich gut falten", "Füllung abkühlen lassen", "Ají aus Chili, Koriander, Frühlingszwiebel, Essig und Wasser frisch anrühren"],
- "bv": [],
- "z": ["300|g|vorgegartes gelbes Maismehl", "450|ml|warmes Wasser", "1|TL|Salz", "0.5|TL|Kurkuma oder Achiote", "400|g|festkochende Kartoffeln", "250|g|Rinderhackfleisch", "2|Stk|Tomaten", "4|Stk|Frühlingszwiebeln", "2|Zehen|Knoblauch", "1|TL|Kreuzkümmel", "2|EL|Öl", "1|l|Öl zum Frittieren", "1|Stk|grüne Chili", "1|Bund|Koriander", "4|EL|Weißweinessig", "4|EL|Wasser für die Soße"],
- "portionen": 6,
- "schritte": ["Kartoffeln schälen, kochen und grob zerdrücken.", "Für das Hogao Frühlingszwiebeln, Tomaten und Knoblauch fein würfeln und in 2 EL Öl 10 Minuten schmoren. Hackfleisch und Kreuzkümmel zugeben und krümelig braten, mit den Kartoffeln mischen, salzen und abkühlen lassen.", "Maismehl, Salz und Kurkuma mit warmem Wasser zu einem weichen Teig kneten; 10 Minuten ruhen lassen.", "Walnussgroße Teigkugeln zwischen Folie zu dünnen Kreisen drücken, 1 EL Füllung daraufgeben, mithilfe der Folie zu Halbmonden falten und die Ränder mit einer Schale rund abstechen.", "In 180 °C heißem Öl portionsweise 3–4 Minuten goldgelb und knusprig frittieren.", "Für das Ají Chili, Koriander, Essig, Wasser und Salz fein hacken oder kurz mixen und zu den Empanadas reichen."],
- "zeit_min": 90, "schwierigkeit": "mittel",
- "q": ["Empanada – Wikipedia (englisch), Abschnitt Colombia|https://en.wikipedia.org/wiki/Empanada", "Colombian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colombian_cuisine"],
- "wb": false, "wbg": "Empanadas sind bekannt, die kolumbianische Form wird außerhalb aber vor allem in kolumbianischen Lokalen angeboten."
-},
-{
- "name": "Arepa de huevo (frittierte Maisfladen mit Ei)",
- "original": "Arepa de huevo",
- "kurz": "Ein Maisfladen wird frittiert, bis er sich aufbläht, dann aufgeschnitten, mit einem rohen Ei gefüllt und noch einmal ausgebacken – das Straßenfrühstück der kolumbianischen Karibikküste.",
- "herkunft": "Arepas aus Mais sind in Kolumbien und Venezuela seit vorspanischer Zeit Grundnahrung; jede Region Kolumbiens hat ihre Form. Die Arepa de huevo stammt von der Karibikküste, besonders aus dem Departamento Atlántico und Städten wie Luruaco und Cartagena, wo sie an Straßenständen in großen Töpfen mit Öl ausgebacken wird. In der Küstenküche spiegeln sich afrikanische Einflüsse, etwa das Ausbacken in Fett. In Luruaco findet ein eigenes Arepa-de-huevo-Fest statt.",
- "urrezept": "Ein Fladen aus gekochtem, gemahlenem Mais wird frittiert, seitlich aufgeschnitten, mit einem rohen Ei, manchmal auch Hackfleisch, gefüllt, verschlossen und erneut frittiert.",
- "heute": "Zum Frühstück und als Imbiss an Strand- und Straßenständen der Küste, oft mit Hackfleisch zusätzlich zum Ei und mit scharfer Soße.",
- "echt_tipps": ["Teig etwas fester als für normale Arepas, dünn formen (5 mm)", "Fladen zuerst bei 160 °C ausbacken, bis er sich aufbläht", "Ei vorher in eine Tasse schlagen und vorsichtig durch den Schlitz gießen", "Schlitz mit etwas Teig verschließen und bei 180 °C fertig backen"],
- "bv": ["Luruaco (Atlántico)|Ort an der Karibikküste, der für seine Arepas de huevo bekannt ist."],
- "z": ["300|g|vorgegartes weißes oder gelbes Maismehl", "400|ml|warmes Wasser", "1|TL|Salz", "1|TL|Zucker", "6|Stk|Eier", "1|l|Öl zum Frittieren", "1|Prise|Salz für die Eier"],
- "portionen": 6,
- "schritte": ["Maismehl, Salz und Zucker mit warmem Wasser zu einem glatten, festen Teig kneten und 10 Minuten ruhen lassen.", "Teig in 6 Kugeln teilen, auf Folie zu Fladen von 12 cm und 5 mm Dicke drücken.", "Öl auf 160 °C erhitzen und die Fladen einzeln ausbacken, bis sie sich aufblähen und leicht fest werden (2–3 Minuten). Herausnehmen.", "Mit einem spitzen Messer seitlich eine Tasche einschneiden, ein Ei hineingleiten lassen, leicht salzen und die Öffnung mit etwas Teig verschließen.", "Öl auf 180 °C erhitzen und die gefüllten Arepas 3–4 Minuten goldbraun ausbacken, bis das Ei gestockt ist.", "Abtropfen lassen und sofort heiß essen."],
- "zeit_min": 45, "schwierigkeit": "mittel",
- "q": ["Arepa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Arepa", "Colombian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colombian_cuisine"],
- "wb": false, "wbg": "Außerhalb Kolumbiens kaum bekannt."
-},
-{
- "name": "Changua (Milch-Ei-Suppe zum Frühstück)",
- "original": "Changua",
- "kurz": "Eine einfache, heiße Suppe aus Milch und Wasser mit pochiertem Ei, Frühlingszwiebel, Koriander und eingeweichtem Brot – das traditionelle Frühstück der kalten Hochebene um Bogotá.",
- "herkunft": "Changua stammt aus dem Hochland von Cundinamarca und Boyacá rund um Bogotá, wo es auf 2.600 Metern morgens kalt ist. Das Gericht gilt als Erbe der bäuerlichen Küche der Region; der Name wird oft auf die Sprache der Muisca zurückgeführt, die vor den Spaniern die Hochebene bewohnten – sicher belegt ist diese Herleitung nicht. Milch und Eier kamen erst mit den Europäern.",
- "urrezept": "Wasser und Milch werden mit Salz und Frühlingszwiebel aufgekocht, Eier darin pochiert; serviert wird mit gehacktem Koriander und hartem, eingeweichtem Brot (calado).",
- "heute": "Zum Frühstück in Bogotá und auf dem Land, mit Arepa, Käse und Kaffee oder heißer Schokolade; manche essen es auch abends gegen den Kater.",
- "echt_tipps": ["Halb Milch, halb Wasser – dann wird es nicht zu schwer", "Eier einzeln in die siedende, nicht sprudelnde Flüssigkeit gleiten lassen", "Altbackenes Brot oder Zwieback in die Schale legen und mit der Suppe übergießen", "Viel frischen Koriander"],
- "bv": [],
- "z": ["500|ml|Milch", "500|ml|Wasser", "1|TL|Salz", "3|Stk|Frühlingszwiebeln, fein geschnitten", "4|Stk|Eier", "1|Bund|Koriander, gehackt", "4|Scheiben|altbackenes Brot oder Zwieback"],
- "portionen": 4,
- "schritte": ["Milch, Wasser, Salz und die Hälfte der Frühlingszwiebeln aufkochen und 5 Minuten köcheln.", "Hitze reduzieren, bis die Flüssigkeit nur noch siedet.", "Eier einzeln in eine Tasse schlagen und vorsichtig hineingleiten lassen; 3–4 Minuten pochieren.", "Brot in Schalen legen.", "Je ein Ei mit Suppe darüber geben, mit restlicher Frühlingszwiebel und Koriander bestreuen und heiß servieren."],
- "zeit_min": 15, "schwierigkeit": "leicht",
- "q": ["Changua – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Changua", "Colombian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colombian_cuisine"],
- "wb": false, "wbg": "Außerhalb Kolumbiens kaum bekannt."
-}
-]
+ "land": "Kolumbien",
+ "iso2": "CO",
+ "referenz": {
+  "name_des_gerichts": "Bandeja paisa (Platte aus der Region Antioquia)",
+  "schon_vorhanden": true,
+  "warum": "Kolumbien hat kein amtliches Nationalgericht; die englische Wikipedia nennt Ajiaco und Bandeja paisa. Die Bandeja paisa ist im In- und Ausland das bekannteste kolumbianische Gericht, und 2005 wollte die Regierung sie zum Nationalgericht machen. Ehrlich zum Streit: Der Vorschlag war umstritten, weil sie vor allem für Antioquia steht; der Ajiaco (vorhanden) gilt als das Gericht Bogotás, und im Alltag sind Arepas im ganzen Land die wichtigste Speise.",
+  "q": [
+   "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish",
+   "Bandeja paisa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bandeja_paisa"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Empanadas colombianas (frittierte Maisteigtaschen)",
+   "original": "Empanadas colombianas",
+   "kurz": "Knusprig frittierte, goldgelbe Teigtaschen aus Maisteig, gefüllt mit Kartoffel und Rindfleisch und mit scharfer Ají-Soße gegessen – Kolumbiens Lieblingsimbiss an jeder Ecke.",
+   "herkunft": "Teigtaschen kamen mit den Spaniern nach Amerika. In Kolumbien werden Empanadas anders als in Argentinien oder Chile meist aus Maisteig gemacht und frittiert; die Füllung aus Kartoffeln und Fleisch mit Hogao, der kolumbianischen Tomaten-Zwiebel-Soße, ist typisch für die Andenregion. Dazu gehört fast immer Ají, eine frische Chilisoße mit Koriander und Essig. Ein Entstehungsdatum ist nicht bekannt.",
+   "urrezept": "Ein Teig aus vorgegartem gelbem Maismehl, Wasser und Salz wird dünn ausgedrückt, mit Kartoffel-Fleisch-Füllung belegt, zu Halbmonden geschlossen und in heißem Öl ausgebacken.",
+   "heute": "Als Imbiss an Straßenständen, in Bäckereien und auf Festen; mit Limette und Ají, gern zum Kaffee oder zu einem Erfrischungsgetränk.",
+   "echt_tipps": [
+    "Vorgegartes gelbes Maismehl (harina precocida) nehmen; etwas Kurkuma oder Achiote gibt die Farbe",
+    "Teig zwischen zwei Lagen Folie ausdrücken, dann lässt er sich gut falten",
+    "Füllung abkühlen lassen",
+    "Ají aus Chili, Koriander, Frühlingszwiebel, Essig und Wasser frisch anrühren"
+   ],
+   "bv": [],
+   "z": [
+    "300|g|vorgegartes gelbes Maismehl",
+    "450|ml|warmes Wasser",
+    "1|TL|Salz",
+    "0.5|TL|Kurkuma oder Achiote",
+    "400|g|festkochende Kartoffeln",
+    "250|g|Rinderhackfleisch",
+    "2|Stk|Tomaten",
+    "4|Stk|Frühlingszwiebeln",
+    "2|Zehen|Knoblauch",
+    "1|TL|Kreuzkümmel",
+    "2|EL|Öl",
+    "1|l|Öl zum Frittieren",
+    "1|Stk|grüne Chili",
+    "1|Bund|Koriander",
+    "4|EL|Weißweinessig",
+    "4|EL|Wasser für die Soße"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Kartoffeln schälen, kochen und grob zerdrücken.",
+    "Für das Hogao Frühlingszwiebeln, Tomaten und Knoblauch fein würfeln und in 2 EL Öl 10 Minuten schmoren. Hackfleisch und Kreuzkümmel zugeben und krümelig braten, mit den Kartoffeln mischen, salzen und abkühlen lassen.",
+    "Maismehl, Salz und Kurkuma mit warmem Wasser zu einem weichen Teig kneten; 10 Minuten ruhen lassen.",
+    "Walnussgroße Teigkugeln zwischen Folie zu dünnen Kreisen drücken, 1 EL Füllung daraufgeben, mithilfe der Folie zu Halbmonden falten und die Ränder mit einer Schale rund abstechen.",
+    "In 180 °C heißem Öl portionsweise 3–4 Minuten goldgelb und knusprig frittieren.",
+    "Für das Ají Chili, Koriander, Essig, Wasser und Salz fein hacken oder kurz mixen und zu den Empanadas reichen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Empanada – Wikipedia (englisch), Abschnitt Colombia|https://en.wikipedia.org/wiki/Empanada",
+    "Colombian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Empanadas sind bekannt, die kolumbianische Form wird außerhalb aber vor allem in kolumbianischen Lokalen angeboten."
+  },
+  {
+   "name": "Arepa de huevo (frittierte Maisfladen mit Ei)",
+   "original": "Arepa de huevo",
+   "kurz": "Ein Maisfladen wird frittiert, bis er sich aufbläht, dann aufgeschnitten, mit einem rohen Ei gefüllt und noch einmal ausgebacken – das Straßenfrühstück der kolumbianischen Karibikküste.",
+   "herkunft": "Arepas aus Mais sind in Kolumbien und Venezuela seit vorspanischer Zeit Grundnahrung; jede Region Kolumbiens hat ihre Form. Die Arepa de huevo stammt von der Karibikküste, besonders aus dem Departamento Atlántico und Städten wie Luruaco und Cartagena, wo sie an Straßenständen in großen Töpfen mit Öl ausgebacken wird. In der Küstenküche spiegeln sich afrikanische Einflüsse, etwa das Ausbacken in Fett.",
+   "urrezept": "Ein Fladen aus gekochtem, gemahlenem Mais wird frittiert, seitlich aufgeschnitten, mit einem rohen Ei, manchmal auch Hackfleisch, gefüllt, verschlossen und erneut frittiert.",
+   "heute": "Zum Frühstück und als Imbiss an Strand- und Straßenständen der Küste, oft mit Hackfleisch zusätzlich zum Ei und mit scharfer Soße.",
+   "echt_tipps": [
+    "Teig etwas fester als für normale Arepas, dünn formen (5 mm)",
+    "Fladen zuerst bei 160 °C ausbacken, bis er sich aufbläht",
+    "Ei vorher in eine Tasse schlagen und vorsichtig durch den Schlitz gießen",
+    "Schlitz mit etwas Teig verschließen und bei 180 °C fertig backen"
+   ],
+   "bv": [
+    "Luruaco (Atlántico)|Ort an der Karibikküste, der für seine Arepas de huevo bekannt ist."
+   ],
+   "z": [
+    "300|g|vorgegartes weißes oder gelbes Maismehl",
+    "400|ml|warmes Wasser",
+    "1|TL|Salz",
+    "1|TL|Zucker",
+    "6|Stk|Eier",
+    "1|l|Öl zum Frittieren",
+    "1|Prise|Salz für die Eier"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Maismehl, Salz und Zucker mit warmem Wasser zu einem glatten, festen Teig kneten und 10 Minuten ruhen lassen.",
+    "Teig in 6 Kugeln teilen, auf Folie zu Fladen von 12 cm und 5 mm Dicke drücken.",
+    "Öl auf 160 °C erhitzen und die Fladen einzeln ausbacken, bis sie sich aufblähen und leicht fest werden (2–3 Minuten). Herausnehmen.",
+    "Mit einem spitzen Messer seitlich eine Tasche einschneiden, ein Ei hineingleiten lassen, leicht salzen und die Öffnung mit etwas Teig verschließen.",
+    "Öl auf 180 °C erhitzen und die gefüllten Arepas 3–4 Minuten goldbraun ausbacken, bis das Ei gestockt ist.",
+    "Abtropfen lassen und sofort heiß essen."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Arepa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Arepa",
+    "Colombian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Kolumbiens kaum bekannt."
+  },
+  {
+   "name": "Changua (Milch-Ei-Suppe zum Frühstück)",
+   "original": "Changua",
+   "kurz": "Eine einfache, heiße Suppe aus Milch und Wasser mit pochiertem Ei, Frühlingszwiebel, Koriander und eingeweichtem Brot – das traditionelle Frühstück der kalten Hochebene um Bogotá.",
+   "herkunft": "Changua ist laut englischer Wikipedia eine typische Frühstückssuppe der zentralen Anden Kolumbiens, besonders in Boyacá, Cundinamarca und Santander und in der Hauptstadt Bogotá, wo es auf über 2.500 Metern morgens kalt ist. Serviert wird sie in einer Schale mit krausem Koriander und einem Stück hartem Brot (calado), das in der Suppe weich wird. Milch und Eier kamen mit den Europäern ins Land; woher der Name stammt, ist nicht sicher geklärt.",
+   "urrezept": "Wasser und Milch werden mit Salz und Frühlingszwiebel aufgekocht, Eier darin pochiert; serviert wird mit gehacktem Koriander und hartem, eingeweichtem Brot (calado).",
+   "heute": "Zum Frühstück in Bogotá und auf dem Land, mit Arepa, Käse und Kaffee oder heißer Schokolade; manche essen es auch abends gegen den Kater.",
+   "echt_tipps": [
+    "Halb Milch, halb Wasser – dann wird es nicht zu schwer",
+    "Eier einzeln in die siedende, nicht sprudelnde Flüssigkeit gleiten lassen",
+    "Altbackenes Brot oder Zwieback in die Schale legen und mit der Suppe übergießen",
+    "Viel frischen Koriander"
+   ],
+   "bv": [],
+   "z": [
+    "500|ml|Milch",
+    "500|ml|Wasser",
+    "1|TL|Salz",
+    "3|Stk|Frühlingszwiebeln, fein geschnitten",
+    "4|Stk|Eier",
+    "1|Bund|Koriander, gehackt",
+    "4|Scheiben|altbackenes Brot oder Zwieback"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Milch, Wasser, Salz und die Hälfte der Frühlingszwiebeln aufkochen und 5 Minuten köcheln.",
+    "Hitze reduzieren, bis die Flüssigkeit nur noch siedet.",
+    "Eier einzeln in eine Tasse schlagen und vorsichtig hineingleiten lassen; 3–4 Minuten pochieren.",
+    "Brot in Schalen legen.",
+    "Je ein Ei mit Suppe darüber geben, mit restlicher Frühlingszwiebel und Koriander bestreuen und heiß servieren."
+   ],
+   "zeit_min": 15,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Changua – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Changua",
+    "Colombian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colombian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Kolumbiens kaum bekannt."
+  }
+ ]
 }

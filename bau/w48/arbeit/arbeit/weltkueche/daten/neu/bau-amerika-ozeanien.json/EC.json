@@ -1,61 +1,160 @@
 {
-"land": "Ecuador", "iso2": "EC",
-"referenz": {
- "name_des_gerichts": "Encebollado (Thunfischsuppe mit Zwiebeln)",
- "schon_vorhanden": true,
- "warum": "Ecuador hat kein amtliches Nationalgericht; die englische Wikipedia nennt Encebollado, Guatitas und Fanesca. Der Encebollado wird im ganzen Land gegessen und gilt besonders an der Küste als Nationalgericht. Ehrlich zum Streit: Die Küche ist zwischen Küste (Meeresfrüchte, Kochbanane) und Hochland (Kartoffel, Schwein) geteilt; fürs Hochland stehen jetzt Locro de papa und Llapingachos in der Sammlung.",
- "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Locro de papa (Kartoffel-Käse-Suppe mit Avocado)",
- "original": "Locro de papa",
- "kurz": "Eine sämige Kartoffelsuppe, mit Achiote leicht orange gefärbt, mit schmelzendem Frischkäse und Avocadoscheiben – das wärmende Mittagessen der ecuadorianischen Anden.",
- "herkunft": "Locro ist ein Eintopf der Andenküche, dessen Name aus dem Quechua kommt. Kartoffeln stammen aus den Anden und werden dort seit Jahrtausenden angebaut. In Ecuador ist der Locro vor allem eine Kartoffelsuppe aus dem Hochland um Quito: Ein Teil der Kartoffeln zerkocht und bindet die Suppe, zum Schluss kommen Milch und Käse dazu. Die argentinische Fassung mit Mais und Fleisch (in der Sammlung bei Argentinien) ist ein ganz anderes Gericht.",
- "urrezept": "Kartoffeln werden mit Zwiebel, Knoblauch, Kreuzkümmel und Achiote gekocht, bis ein Teil zerfällt; dann kommen Milch und frischer Käse hinzu, serviert mit Avocado.",
- "heute": "Als Vorsuppe oder Hauptgericht in Familien und Lokalen im Hochland, mit Avocado, Ají und manchmal geröstetem Mais (tostado).",
- "echt_tipps": ["Zwei Sorten mischen: mehlige Kartoffeln zum Binden, festkochende für Stücke", "Achiote in Öl ziehen lassen – das gibt die Farbe", "Käse erst am Schluss einrühren und nicht mehr kochen", "Avocado erst beim Servieren aufschneiden"],
- "bv": [],
- "z": ["1|kg|Kartoffeln (halb mehlig, halb festkochend)", "2|EL|Öl", "1|TL|Achiote-Pulver oder Paprikapulver", "1|Stk|Zwiebel", "2|Zehen|Knoblauch", "1|TL|gemahlener Kreuzkümmel", "1.2|l|Wasser oder Gemüsebrühe", "250|ml|Milch", "200|g|frischer weißer Käse (queso fresco) oder milder Feta", "1.5|TL|Salz", "2|Stk|Avocados", "0.5|Bund|Koriander"],
- "portionen": 6,
- "schritte": ["Achiote im Öl erwärmen, Zwiebel und Knoblauch darin weich dünsten, Kreuzkümmel zugeben.", "Kartoffeln schälen, würfeln, zugeben und kurz mitrösten.", "Wasser angießen und 25–30 Minuten köcheln, bis die mehligen Kartoffeln zerfallen; einen Teil mit dem Löffel zerdrücken.", "Milch zugeben und erwärmen, nicht kochen lassen.", "Den Käse würfeln und einrühren, salzen.", "Mit Avocadoscheiben und Koriander servieren."],
- "zeit_min": 50, "schwierigkeit": "leicht",
- "q": ["Locro – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Locro", "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"],
- "wb": false, "wbg": "Außerhalb der Andenländer kaum bekannt."
-},
-{
- "name": "Llapingachos (Kartoffelpuffer mit Käse und Erdnusssoße)",
- "original": "Llapingachos",
- "kurz": "Goldbraune, mit Käse gefüllte Kartoffelküchlein, mit Achiote gefärbt und mit Erdnusssoße, Spiegelei, Chorizo, Avocado und Salat serviert – ein Teller aus der Stadt Ambato im Hochland.",
- "herkunft": "Llapingachos stammen laut englischer Wikipedia aus Ambato in der Sierra Ecuadors. Sie bestehen aus gestampften, mit Zwiebel, Kreuzkümmel und Achiote gewürzten Kartoffeln, die mit Frischkäse gefüllt und auf einer heißen Platte knusprig gebraten werden. Typisch ist die Soße aus Erdnüssen (salsa de maní). Manchmal werden sie aus Maniok statt Kartoffeln gemacht.",
- "urrezept": "Gekochte Kartoffeln werden gestampft, mit Zwiebel, Achiote und Salz gewürzt, um Käse geformt und auf der Platte gebraten; dazu Erdnusssoße.",
- "heute": "Auf Märkten und in Lokalen im Hochland, oft mit gebratenem Schweinefleisch (fritada), Wurst, Ei, Avocado und Tomaten-Zwiebel-Salat.",
- "echt_tipps": ["Mehlige Kartoffeln nehmen und noch warm stampfen", "Teig vor dem Formen kühlen, dann zerfällt er nicht", "Bei mittlerer Hitze langsam braten, damit sie außen knusprig werden", "Erdnusssoße mit Milch und Zwiebel cremig rühren"],
- "bv": ["Ambato (Tungurahua)|Stadt im Hochland, aus der die Llapingachos stammen."],
- "z": ["1|kg|mehligkochende Kartoffeln", "2|EL|Butter", "1|TL|Achiote-Pulver oder Paprikapulver", "1|Stk|Zwiebel, sehr fein gehackt", "1|TL|gemahlener Kreuzkümmel", "1|TL|Salz", "150|g|frischer Käse (queso fresco oder Mozzarella), zerbröselt", "3|EL|Öl zum Braten", "100|g|ungesalzene geröstete Erdnüsse oder Erdnussmus", "200|ml|Milch", "0.5|Stk|Zwiebel für die Soße", "4|Stk|Eier", "1|Stk|Avocado"],
- "portionen": 4,
- "schritte": ["Kartoffeln schälen, kochen und noch warm stampfen.", "Butter mit Achiote erhitzen, Zwiebel darin weich dünsten, mit Kreuzkümmel und Salz zu den Kartoffeln geben und verkneten. 30 Minuten kühlen.", "Aus dem Teig 8 Kugeln formen, eine Mulde drücken, Käse hineingeben, verschließen und zu dicken Talern flach drücken.", "In einer Pfanne mit wenig Öl bei mittlerer Hitze je Seite 4–5 Minuten goldbraun braten.", "Für die Soße die halbe Zwiebel fein hacken und andünsten, Erdnüsse (gemahlen) und Milch zugeben und 5 Minuten zu einer cremigen Soße köcheln; salzen.", "Llapingachos mit Erdnusssoße, Spiegelei und Avocado servieren."],
- "zeit_min": 70, "schwierigkeit": "mittel",
- "q": ["Llapingacho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Llapingacho", "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"],
- "wb": false, "wbg": "Außerhalb Ecuadors kaum bekannt."
-},
-{
- "name": "Ceviche de camarón ecuatoriano (Garnelen-Ceviche mit Tomatensoße)",
- "original": "Ceviche de camarón",
- "kurz": "Gekochte Garnelen in einer kalten, suppigen Marinade aus Limette, Orange und Tomate mit roten Zwiebeln und Koriander, dazu Kochbananenchips und gerösteter Mais – Ecuadors Ceviche ist anders als das peruanische.",
- "herkunft": "Ceviche wird an der ganzen Pazifikküste Südamerikas gegessen, und Ecuador hat eine eigene, deutlich andere Tradition als Peru: Meist werden die Meeresfrüchte, vor allem Garnelen, kurz gekocht statt roh mariniert, und die Marinade ist mit Tomate, Orangen- und Limettensaft fast eine kalte Suppe. Ecuador ist einer der größten Garnelenexporteure der Welt, an der Küste um Guayaquil und Manabí sind Cevicherías allgegenwärtig. Das peruanische Ceviche steht in der Sammlung bei Peru.",
- "urrezept": "Garnelen werden kurz gekocht, abgekühlt und in einer Mischung aus Limettensaft, Orangensaft, Tomatensoße oder pürierter Tomate, roten Zwiebeln, Paprika und Koriander mariniert; der Garsud kommt mit in die Marinade.",
- "heute": "Als Mittagessen oder Katerkur in Cevicherías, mit Chifles (Kochbananenchips), Canguil (Popcorn) oder Tostado (geröstetem Mais).",
- "echt_tipps": ["Garnelen nur 1–2 Minuten kochen und sofort in Eiswasser abschrecken", "Etwas Garsud in die Marinade geben – das macht den Geschmack", "Rote Zwiebeln in Salzwasser spülen, dann sind sie milder", "Mit Popcorn oder Kochbananenchips servieren, wie in Ecuador üblich"],
- "bv": [],
- "z": ["600|g|rohe Garnelen, geschält", "1|l|Wasser", "1|TL|Salz", "1|Stk|rote Zwiebel, in feinen Streifen", "1|Stk|Tomate, fein gewürfelt", "200|ml|Tomatenpüree oder passierte Tomaten", "6|Stk|Limetten (Saft)", "2|Stk|Orangen (Saft)", "1|Stk|grüne Paprika, fein gewürfelt", "1|Bund|Koriander", "1|EL|Ketchup (nach Belieben)", "1|Stk|Chili (nach Belieben)", "100|g|Kochbananenchips", "50|g|Popcorn oder gerösteter Mais"],
- "portionen": 4,
- "schritte": ["Wasser mit Salz aufkochen, Garnelen 1–2 Minuten garen, herausnehmen und in Eiswasser abschrecken. 200 ml Garsud abkühlen lassen.", "Zwiebelstreifen mit Salz und etwas Limettensaft mischen und 10 Minuten ziehen lassen, dann kurz abspülen.", "Limetten- und Orangensaft, Tomatenpüree, Ketchup und Garsud verrühren und salzen.", "Garnelen, Zwiebel, Tomate, Paprika, gehackten Koriander und nach Belieben Chili zugeben.", "Mindestens 30 Minuten kühlen.", "In Schalen mit viel Marinade servieren, dazu Kochbananenchips und Popcorn."],
- "zeit_min": 50, "schwierigkeit": "leicht",
- "q": ["Ceviche – Wikipedia (englisch), Abschnitt Ecuador|https://en.wikipedia.org/wiki/Ceviche", "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"],
- "wb": false, "wbg": "Ceviche ist weltbekannt, die ecuadorianische Form mit gekochten Garnelen und Tomate außerhalb aber kaum."
-}
-]
+ "land": "Ecuador",
+ "iso2": "EC",
+ "referenz": {
+  "name_des_gerichts": "Encebollado (Thunfischsuppe mit Zwiebeln)",
+  "schon_vorhanden": true,
+  "warum": "Ecuador hat kein amtliches Nationalgericht; die englische Wikipedia nennt Encebollado, Guatitas und Fanesca. Laut einer Studie von 2023 sind Encebollado, Ceviche und Hornado die meistgegessenen Gerichte des Landes – der Encebollado liegt vorn und gilt besonders an der Küste als Nationalgericht. Ehrlich zum Streit: Die Küche ist zwischen Küste (Meeresfrüchte, Kochbanane) und Hochland (Kartoffel, Schwein) geteilt; fürs Hochland stehen jetzt Locro de papa und Llapingachos in der Sammlung, für die Küste das ecuadorianische Ceviche.",
+  "q": [
+   "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish",
+   "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Locro de papa (Kartoffel-Käse-Suppe mit Avocado)",
+   "original": "Locro de papa",
+   "kurz": "Eine sämige Kartoffelsuppe, mit Achiote leicht orange gefärbt, mit schmelzendem Frischkäse und Avocadoscheiben – das wärmende Mittagessen der ecuadorianischen Anden.",
+   "herkunft": "Locro ist ein Eintopf der Andenküche, dessen Name aus dem Quechua kommt. Kartoffeln stammen aus den Anden und werden dort seit Jahrtausenden angebaut. In Ecuador ist der Locro vor allem eine Kartoffelsuppe aus dem Hochland um Quito: Ein Teil der Kartoffeln zerkocht und bindet die Suppe, zum Schluss kommen Milch und Käse dazu. Die argentinische Fassung mit Mais und Fleisch (in der Sammlung bei Argentinien) ist ein ganz anderes Gericht.",
+   "urrezept": "Kartoffeln werden mit Zwiebel, Knoblauch, Kreuzkümmel und Achiote gekocht, bis ein Teil zerfällt; dann kommen Milch und frischer Käse hinzu, serviert mit Avocado.",
+   "heute": "Als Vorsuppe oder Hauptgericht in Familien und Lokalen im Hochland, mit Avocado, Ají und manchmal geröstetem Mais (tostado).",
+   "echt_tipps": [
+    "Zwei Sorten mischen: mehlige Kartoffeln zum Binden, festkochende für Stücke",
+    "Achiote in Öl ziehen lassen – das gibt die Farbe",
+    "Käse erst am Schluss einrühren und nicht mehr kochen",
+    "Avocado erst beim Servieren aufschneiden"
+   ],
+   "bv": [],
+   "z": [
+    "1|kg|Kartoffeln (halb mehlig, halb festkochend)",
+    "2|EL|Öl",
+    "1|TL|Achiote-Pulver oder Paprikapulver",
+    "1|Stk|Zwiebel",
+    "2|Zehen|Knoblauch",
+    "1|TL|gemahlener Kreuzkümmel",
+    "1.2|l|Wasser oder Gemüsebrühe",
+    "250|ml|Milch",
+    "200|g|frischer weißer Käse (queso fresco) oder milder Feta",
+    "1.5|TL|Salz",
+    "2|Stk|Avocados",
+    "0.5|Bund|Koriander"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Achiote im Öl erwärmen, Zwiebel und Knoblauch darin weich dünsten, Kreuzkümmel zugeben.",
+    "Kartoffeln schälen, würfeln, zugeben und kurz mitrösten.",
+    "Wasser angießen und 25–30 Minuten köcheln, bis die mehligen Kartoffeln zerfallen; einen Teil mit dem Löffel zerdrücken.",
+    "Milch zugeben und erwärmen, nicht kochen lassen.",
+    "Den Käse würfeln und einrühren, salzen.",
+    "Mit Avocadoscheiben und Koriander servieren."
+   ],
+   "zeit_min": 50,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Locro – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Locro",
+    "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb der Andenländer kaum bekannt."
+  },
+  {
+   "name": "Llapingachos (Kartoffelpuffer mit Käse und Erdnusssoße)",
+   "original": "Llapingachos",
+   "kurz": "Goldbraune, mit Käse gefüllte Kartoffelküchlein, mit Achiote gefärbt und mit Erdnusssoße, Spiegelei, Chorizo, Avocado und Salat serviert – ein Teller aus der Stadt Ambato im Hochland.",
+   "herkunft": "Llapingachos stammen laut englischer Wikipedia aus Ambato in der Sierra Ecuadors. Sie bestehen aus gestampften, mit Zwiebel, Kreuzkümmel und Achiote gewürzten Kartoffeln, die mit Frischkäse gefüllt und auf einer heißen Platte knusprig gebraten werden. Typisch ist die Soße aus Erdnüssen (salsa de maní). Manchmal werden sie aus Maniok statt Kartoffeln gemacht.",
+   "urrezept": "Gekochte Kartoffeln werden gestampft, mit Zwiebel, Achiote und Salz gewürzt, um Käse geformt und auf der Platte gebraten; dazu Erdnusssoße.",
+   "heute": "Auf Märkten und in Lokalen im Hochland, oft mit gebratenem Schweinefleisch (fritada), Wurst, Ei, Avocado und Tomaten-Zwiebel-Salat.",
+   "echt_tipps": [
+    "Mehlige Kartoffeln nehmen und noch warm stampfen",
+    "Teig vor dem Formen kühlen, dann zerfällt er nicht",
+    "Bei mittlerer Hitze langsam braten, damit sie außen knusprig werden",
+    "Erdnusssoße mit Milch und Zwiebel cremig rühren"
+   ],
+   "bv": [
+    "Ambato (Tungurahua)|Stadt im Hochland, aus der die Llapingachos stammen."
+   ],
+   "z": [
+    "1|kg|mehligkochende Kartoffeln",
+    "2|EL|Butter",
+    "1|TL|Achiote-Pulver oder Paprikapulver",
+    "1|Stk|Zwiebel, sehr fein gehackt",
+    "1|TL|gemahlener Kreuzkümmel",
+    "1|TL|Salz",
+    "150|g|frischer Käse (queso fresco oder Mozzarella), zerbröselt",
+    "3|EL|Öl zum Braten",
+    "100|g|ungesalzene geröstete Erdnüsse oder Erdnussmus",
+    "200|ml|Milch",
+    "0.5|Stk|Zwiebel für die Soße",
+    "4|Stk|Eier",
+    "1|Stk|Avocado"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Kartoffeln schälen, kochen und noch warm stampfen.",
+    "Butter mit Achiote erhitzen, Zwiebel darin weich dünsten, mit Kreuzkümmel und Salz zu den Kartoffeln geben und verkneten. 30 Minuten kühlen.",
+    "Aus dem Teig 8 Kugeln formen, eine Mulde drücken, Käse hineingeben, verschließen und zu dicken Talern flach drücken.",
+    "In einer Pfanne mit wenig Öl bei mittlerer Hitze je Seite 4–5 Minuten goldbraun braten.",
+    "Für die Soße die halbe Zwiebel fein hacken und andünsten, Erdnüsse (gemahlen) und Milch zugeben und 5 Minuten zu einer cremigen Soße köcheln; salzen.",
+    "Llapingachos mit Erdnusssoße, Spiegelei und Avocado servieren."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Llapingacho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Llapingacho",
+    "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Ecuadors kaum bekannt."
+  },
+  {
+   "name": "Ceviche de camarón ecuatoriano (Garnelen-Ceviche mit Tomatensoße)",
+   "original": "Ceviche de camarón",
+   "kurz": "Gekochte Garnelen in einer kalten, suppigen Marinade aus Limette, Orange und Tomate mit roten Zwiebeln und Koriander, dazu Kochbananenchips und gerösteter Mais – Ecuadors Ceviche ist anders als das peruanische.",
+   "herkunft": "Ceviche wird an der ganzen Pazifikküste Südamerikas gegessen, und Ecuador hat eine eigene, deutlich andere Tradition als Peru: Meist werden die Meeresfrüchte, vor allem Garnelen, kurz gekocht statt roh mariniert, und die Marinade ist mit Tomate, Orangen- und Limettensaft fast eine kalte Suppe. Ecuador ist einer der größten Garnelenexporteure der Welt, an der Küste um Guayaquil und Manabí sind Cevicherías allgegenwärtig. Das peruanische Ceviche steht in der Sammlung bei Peru.",
+   "urrezept": "Garnelen werden kurz gekocht, abgekühlt und in einer Mischung aus Limettensaft, Orangensaft, Tomatensoße oder pürierter Tomate, roten Zwiebeln, Paprika und Koriander mariniert; der Garsud kommt mit in die Marinade.",
+   "heute": "Als Mittagessen oder Katerkur in Cevicherías, mit Chifles (Kochbananenchips), Canguil (Popcorn) oder Tostado (geröstetem Mais).",
+   "echt_tipps": [
+    "Garnelen nur 1–2 Minuten kochen und sofort in Eiswasser abschrecken",
+    "Etwas Garsud in die Marinade geben – das macht den Geschmack",
+    "Rote Zwiebeln in Salzwasser spülen, dann sind sie milder",
+    "Mit Popcorn oder Kochbananenchips servieren, wie in Ecuador üblich"
+   ],
+   "bv": [],
+   "z": [
+    "600|g|rohe Garnelen, geschält",
+    "1|l|Wasser",
+    "1|TL|Salz",
+    "1|Stk|rote Zwiebel, in feinen Streifen",
+    "1|Stk|Tomate, fein gewürfelt",
+    "200|ml|Tomatenpüree oder passierte Tomaten",
+    "6|Stk|Limetten (Saft)",
+    "2|Stk|Orangen (Saft)",
+    "1|Stk|grüne Paprika, fein gewürfelt",
+    "1|Bund|Koriander",
+    "1|EL|Ketchup (nach Belieben)",
+    "1|Stk|Chili (nach Belieben)",
+    "100|g|Kochbananenchips",
+    "50|g|Popcorn oder gerösteter Mais"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Wasser mit Salz aufkochen, Garnelen 1–2 Minuten garen, herausnehmen und in Eiswasser abschrecken. 200 ml Garsud abkühlen lassen.",
+    "Zwiebelstreifen mit Salz und etwas Limettensaft mischen und 10 Minuten ziehen lassen, dann kurz abspülen.",
+    "Limetten- und Orangensaft, Tomatenpüree, Ketchup und Garsud verrühren und salzen.",
+    "Garnelen, Zwiebel, Tomate, Paprika, gehackten Koriander und nach Belieben Chili zugeben.",
+    "Mindestens 30 Minuten kühlen.",
+    "In Schalen mit viel Marinade servieren, dazu Kochbananenchips und Popcorn."
+   ],
+   "zeit_min": 50,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Ceviche – Wikipedia (englisch), Abschnitt Ecuador|https://en.wikipedia.org/wiki/Ceviche",
+    "Ecuadorian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ecuadorian_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Ceviche ist weltbekannt, die ecuadorianische Form mit gekochten Garnelen und Tomate außerhalb aber kaum."
+  }
+ ]
 }

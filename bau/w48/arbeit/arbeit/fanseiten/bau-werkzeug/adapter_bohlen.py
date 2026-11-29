@@ -378,9 +378,6 @@ def baue(r, info):
             P.append(posten(id='%s%d' % (pre, i + 1), t=x['anlass'], i=k, j=j, z=sortkey(x.get('datum'), j) if j else '9999', a=art,
                             ot=x.get('stadt') or x.get('land'), o=o, f=['a:' + fa_] + fk + jahrzehnt(j) + ['b:' + x['beleg']], d=d,
                             p=beleg(x['beleg']), lk='v' if such else None, s=re.sub(r'\s+', ' ', such) if such else None, l=links, q=Q(S, x.get('quelle'))))
-            for kk in ('kuenstler', 'art', 'ort', 'stadt', 'land', 'datum_text', 'titel'):
-                if x.get(kk):
-                    _AUS.add('/auftritte/%s[%d]/%s' % (teil, i, kk)) if kk in ('art',) else None
     B.block('katalog', titel='Chronik der Auftritte', intro='Fernsehen, Konzerte und Tourneen von Modern Talking, Blue System und Dieter Bohlen. '
             'Mit „Karte“ siehst du, wo – Punkt antippen zeigt die Auftritte dort.', platzhalter='Ort, Sendung oder Jahr suchen', wort='Auftritte', wort1='Auftritt',
             gruppen=[{'k': 'a', 't': 'Art', 'w': [['tv', 'Fernsehen'], ['live', 'Konzerte & Touren'], ['absage', 'Absagen']]},
@@ -432,12 +429,12 @@ def baue(r, info):
         ('Erst Steve Benson, dann Modern Talking', 'Bevor Modern Talking startete, sang Bohlen 1980/81 unter dem Namen Steve Benson eigene Singles – keine kam in die Top 100.', zl_ziel('Erste Solo-Single als Steve Benson')),
         ('Ein Instrumental als frühes Erfolgserlebnis', 'Ricky King spielte 1981 Bohlens „Halé, Hey Louise“ als Instrumental ein – Platz 14 in Deutschland.', zl_ziel('Ricky King veröffentlicht')),
         ('Die Melodie der Sportschau', 'Bohlen komponierte 1987 die Titelmelodie der ARD-Sportschau.', zl_ziel('Komponiert die Titelmelodie')),
-        ('Ein Tatort mit Blue-System-Lied', '„Silent Water“ von Blue System war 1988 der Titelsong des Tatort „Moltke“ – mit Gastauftritt der Band.', zl_ziel('„Silent Water“')),
+        ('Ein Tatort mit Blue-System-Lied', 'Blue Systems „Silent Water“ war 1988 der Titelsong des Tatort „Moltke“.', zl_ziel('„Silent Water“')),
         ('Grand Prix für zwei Länder', '1989 gewannen Bohlens Lieder die Vorentscheidungen in Deutschland („Flieger“) und Österreich („Nur ein Lied“).', zl_ziel('Soundtrack „Rivalen der Rennbahn“')),
         ('Bonnie Tyler unter falschem Namen', 'Für Bonnie Tylers Alben 1991–1993 stand Bohlen teils als „Howard Houston“ und „Jennifer Blake“ in den Credits.', zl_ziel('Alben mit Bonnie Tyler')),
         ('Ein Nummer-eins-Hit für Chris Norman', '„Midnight Lady“ schrieb Bohlen 1986 für Chris Norman – für den Tatort „Der Tausch“. Das Lied kam auf Platz 1.', zl_ziel('Schreibt „Midnight Lady“')),
         ('Comeback 1998', 'Elf Jahre nach der Trennung kam Modern Talking 1998 zurück: „You’re My Heart, You’re My Soul ’98“ erreichte Platz 2, das Album „Back for Good“ Platz 1.', zl_ziel('Comeback von Modern Talking')),
-        ('Zurück auf der Bühne nach 16 Jahren', 'Im August 2019 stand Bohlen in der Zitadelle Spandau wieder auf der Bühne – zum ersten Mal solo mit den Liedern seiner Bands.', p_ziel('auftritte', 'Bühnen-Comeback nach 16 Jahren, erstes Solokonzert mit den Liedern des Duos') if any(x['anlass'].startswith('Bühnen-Comeback') and x['anlass'] == 'Bühnen-Comeback nach 16 Jahren, erstes Solokonzert mit den Liedern des Duos' for x in au['konzerte_und_tourneen']) else zl_ziel('Album „Dieter feat. Bohlen')),
+        ('Zurück auf der Bühne nach 16 Jahren', 'Am 31. August 2019 stand Bohlen in der Zitadelle Spandau wieder auf der Bühne – 16 Jahre nach dem letzten Modern-Talking-Konzert.', None),
         ('Die Trennung auf offener Bühne', 'Beim Tourauftakt in Rostock am 7. Juni 2003 verkündete Bohlen vor 25.000 Zuschauern das Ende von Modern Talking.', None),
         ('Wettpate auf Mallorca', '„Wetten, dass..?“ kam 2007 aus Palma – Bohlen war Wettpate und sang mit Mark Medlock „You Can Get It“.', None),
         ('Die hohen Stimmen im Refrain', 'Die typischen hohen Refrains von Modern Talking sangen Studiosänger mit – u. a. Rolf Köhler, Michael Scholz und Detlef Wiedeke.', 'steckbrief/' + karten_id(S, 'steckbrief', 'Modern Talking')),
@@ -449,6 +446,10 @@ def baue(r, info):
                     ziel = 'auftritte/' + e['id']
                 if titel.startswith('Wettpate') and e.get('z') == '2007-06-23' and 'Musikauftritt' in e['t']:
                     ziel = 'auftritte/' + e['id']
+                if titel.startswith('Zurück auf der Bühne') and e.get('z') == '2019-08-31':
+                    ziel = 'auftritte/' + e['id']
+        if ziel is None:
+            raise SystemExit('Wusstest-du ohne Ziel: ' + titel)
         S.wusst(text, ziel, titel=titel, eigen=True)
     return S
 
