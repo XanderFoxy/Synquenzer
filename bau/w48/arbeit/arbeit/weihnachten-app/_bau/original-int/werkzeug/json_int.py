@@ -57,7 +57,7 @@ LIEDER = [
             quelle='Festgesang: Wikipedia (de) „Festgesang zum Gutenbergfest“, (en) „Festgesang“; Cummings: https://imslp.org/wiki/Hark!_The_Herald_Angels_Sing_(Cummings,_William_Hayman)',
             was_anders_als_heute='Die Musik stammt aus dem 2. Lied („Vaterland, in deinen Gauen“, Text Adolf Eduard Proelss) von Mendelssohns „Festgesang zum Gutenbergfest“ (Leipzig 1840) – '
                                  'für Männerchor mit zwei Blechbläser-Orchestern und Pauken, zur 400-Jahr-Feier des Buchdrucks. 1855 legte W. H. Cummings Wesleys Text darunter. '
-                                 'Wesley selbst hatte sich eine andere, langsamere Melodie vorgestellt. In Großbritannien wird heute meist David Willcocks’ Satz (1961) gesungen: '
+                                 'Wesley selbst hatte die Melodie seines Osterlieds „Christ the Lord Is Risen Today“ vorgesehen. In Großbritannien wird heute meist David Willcocks’ Satz (1961) gesungen: '
                                  'Strophe 1–2 mit Cummings’ Harmonisierung, Strophe 3 mit Oberstimme (Descant) und eigenem Orgelsatz.'),
         standard=dict(
             datei=D + 'hark-the-herald-angels-sing-standard.musicxml', etikett='Heute übliche Fassung – vierstimmiger Satz',
@@ -77,10 +77,10 @@ LIEDER = [
             was_anders_als_heute='Masons allererste Fassung erschien 1836 („Occasional Psalm and Hymn Tunes“, andere Harmonisierung, hier nicht zugänglich); 1839 kommt der heutigen Form schon sehr nahe, '
                                  'heute wird meist Masons Ausgabe von 1848 („The National Psalmist“) gesungen. Im Satz von 1839 wird „King“ einen ganzen Takt länger gehalten (20 statt 19 Takte); '
                                  'bei „And heav’n and nature sing“ schweigt der Tenor, der Bass hält einen Orgelpunkt auf D, dann setzen Tenor und Bass mit dem Echo ein. '
-                                 'Die Zuschreibung „From Handel“ gilt heute als nicht haltbar (nur zufällige Anklänge an den „Messiah“).'),
+                                 'Mason schrieb „From Handel“; Händel-Forscher halten die Anklänge an den „Messiah“ heute für zufällig.'),
         standard=dict(
             datei=D + 'joy-to-the-world-standard.musicxml', etikett='Heute übliche Fassung – leichter Klaviersatz',
-            tonart='D-Dur', takt='2/4', takte=19, begleitung='Eigener leichter Satz: rechte Hand Melodie, linke Hand Grundton + Akkord (Harmonien nach Masons Satz)',
+            tonart='D-Dur', takt='2/4', takte=19, begleitung='Eigener leichter Satz: rechte Hand Melodie, linke Hand Grundton + Akkord (Harmonien an Masons Satz angelehnt)',
             quelle='Melodie = Masons Sopran mit der heute üblichen kürzeren Note auf „King“ (wie in der Mutopia-Abschrift „Antioch (hymntune)“, nach cyberhymnal.org).'),
         lizenz_hinweise='Musik und Text gemeinfrei (Mason † 1872, Watts † 1748). Original-Datei nach Wikipedia-Notensatz: ' + CC + ' Standard-Datei: eigener Satz, frei verwendbar.',
         unsicher='Kein Liedtext unterlegt (Silbenverteilung im Schlussteil in den Vorlagen widersprüchlich). Original nicht am Faksimile 1839 geprüft. '
@@ -126,7 +126,7 @@ LIEDER = [
             datei=None, art='nicht_gesetzt', etikett='Erste Drucke (1823 / 1833) – Noten hier nicht gesetzt',
             grund='Die ersten Drucke (1823; Sandys 1833) und Stainers Satz (1871) waren nur als Scan zugänglich; Scan-Server hier nicht erreichbar.',
             quelle='Stainer 1871: https://imslp.org/wiki/The_First_Nowell_(Stainer,_John) ; Wikipedia (en) „The First Noel“ (Abbildung aus „Carols, New and Old“)',
-            was_anders_als_heute='Herkunft Cornwall; heutige Form zuerst gedruckt 1823 (Davies Gilbert) und 1833 (William Sandys); laut Anne Gilchrist (1915) vorher nicht aufgezeichnet – '
+            was_anders_als_heute='Herkunft Cornwall; heutige Form zuerst gedruckt 1823 und 1833 (Sammlungen von Davies Gilbert und William Sandys – die Angaben dazu sind uneinheitlich); laut Anne Gilchrist (1915) vorher nicht aufgezeichnet – '
                                  'sie vermutete, die Melodie sei ursprünglich eine Oberstimme zu einem anderen Lied gewesen. '
                                  'Heute wird meist John Stainers vierstimmiger Satz aus „Carols, New and Old“ (1871) gesungen. Der Liedtext schwankt zwischen den Liederbüchern.'),
         standard=dict(

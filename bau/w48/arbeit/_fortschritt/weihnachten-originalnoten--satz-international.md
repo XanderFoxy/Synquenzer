@@ -33,3 +33,8 @@ Naechster Schritt: lieder_int.py + bauen_int.py schreiben, bauen
 - 9 Dateien in daten/noten/original/: joy-to-the-world-original, tochter-zion-original, tochter-zion-standard, hark-the-herald-angels-sing-standard (SATB, satz.py); joy-/jingle-bells-/deck-the-halls-/we-wish-you-a-merry-christmas-/the-first-noel-standard (Melodie+LH, klavier_bau)
 - Daten: _bau/original-int/werkzeug/lieder_int.py, Bau: bauen_int.py, Bericht: _bau/original-int/bau-bericht.json
 Naechster Schritt: pruefen.py (Taktfuellung/Ties/Tonart) + Node-Parsertest + Sichtpruefung
+## Stand 7
+- Balken (balken.py) eingefuegt, pruefen.py: 9/9 OK, parser_test.mjs (einlesen.js): 9/9 OK, OSMD-Bilder _bau/original-int/pruef/bilder/*.png ohne Konsolenfehler
+- Joy: Wikipedia: erste Fassung 1836 (andere Harmonisierung), 1839 nah an heute, heute meist 1848 -> Titel/Etikett korrigiert
+- international.json geschrieben (werkzeug/json_int.py): 8 Lieder, 9 Dateien; ohne Original: jingle, o-holy-night, hark, deck, we-wish, first-noel; o-holy-night auch ohne Standard
+Naechster Schritt: Endpruefung, Bericht

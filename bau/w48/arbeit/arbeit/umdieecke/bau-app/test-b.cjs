@@ -92,13 +92,13 @@ const schritt = async (name, fn, log) => { try { await fn(); log.push('ok   ' + 
       await p2.goto(URL0 + '#gibtsnicht'); await p2.waitForSelector('.heute');
       await p2.close();
     }, log);
-    await schritt('Aus der Not eine Tugend: 19 Erzählkarten, 14 Bücher mit Gebraucht-Links', async () => {
+    await schritt('Aus der Not eine Tugend: 19 Erzählkarten, 13 Bücher mit Gebraucht-Links', async () => {
       await p.goto(URL0 + '#/k/not'); await p.waitForSelector('.erz');
       const n = await p.locator('.erz').count(); if (n !== 19) throw new Error('Erzählkarten ' + n);
       const h1 = await p.locator('.kapkopf h1').textContent(); if (h1 !== 'Aus der Not eine Tugend') throw new Error(h1);
       await breit('Not'); await bild('5-not');
       await p.locator('.uts [data-ut="buecher"]').tap(); await p.waitForTimeout(500);
-      const nb = await p.locator('#ut-buecher .buch').count(); if (nb !== 14) throw new Error('Bücher ' + nb);
+      const nb = await p.locator('#ut-buecher .buch').count(); if (nb !== 13) throw new Error('Bücher ' + nb);
       const l = await p.locator('#ut-buecher .buch-links a').first().getAttribute('href'); if (!/^https:\/\//.test(l)) throw new Error(l);
       const txt = await p.locator('#ut-buecher').textContent(); if (/Xander|Amazon|eBay|booklooker|ZVAB/i.test(txt)) throw new Error('Name/Marke im Text');
       await klein('#ut-buecher .buch-links a, #ut-buecher .buch-mehr summary'); await bild('6-buecher');

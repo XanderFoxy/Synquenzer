@@ -65,7 +65,8 @@ for y in range(1980,2000):
     assert f['Position']=='1'
     t=clean(f['Single']); it=clean(f['InterpretS'])
     dg=[x for x in en[str(y)]['wochen'] if x.get('dagger')]
-    ok_en=bool(dg) and (norm(dg[0]['titel'])[:8]==norm(t)[:8] or norm(t)[:8] in norm(dg[0]['titel']))
+    a_,b_=norm(dg[0]['titel']) if dg else '',norm(t)
+    ok_en=bool(dg) and (a_[:8]==b_[:8] or a_ in b_ or b_ in a_)
     ws=[x for x in wochen if x['woche_ab'][:4]==str(y)]
     nk=norm(t)
     war_nr1=any(norm(x['titel'])[:8]==nk[:8] for x in wochen)
