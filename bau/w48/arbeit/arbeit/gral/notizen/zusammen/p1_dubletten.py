@@ -189,7 +189,7 @@ def anwenden(D):
             "beleg": "Wikipedia ‚Hagen Schulze‘: Beck 1996, dtv 2008 (9. Auflage); Bestseller mit 125.000 gebundenen Exemplaren laut Nachruf von Jens Bisky (Süddeutsche Zeitung, 9.9.2014)."
         },
         "worauf_die_leute_schwoeren": "Nicht ausgewertet – für dieses Buch wurden keine Leserstimmen geprüft.",
-        "links": such("Hagen Schulze Kleine deutsche Geschichte", ""),
+        "links": such("Kleine deutsche Geschichte", "Hagen Schulze"),
     }
     alt_add(k, "Anmerkungen zu Hitler", "Sebastian Haffner",
             "Hitler und das NS-Regime auf rund 200 Seiten gedeutet – ausführlich im Bereich Sachbuch-Bestseller, Zeitgeschichte", vorne=True)
@@ -215,7 +215,7 @@ def anwenden(D):
             "beleg": "Wikipedia ‚Gerd Gigerenzer‘: Bertelsmann 2007, Pantheon 2021; Wissenschaftsbuch 2007 (bild der wissenschaft), Wirtschaftsbuchpreis 2007 (Handelszeitung)."
         },
         "worauf_die_leute_schwoeren": "Nicht ausgewertet – für dieses Buch wurden keine Leserstimmen geprüft.",
-        "links": such("Gigerenzer Bauchentscheidungen", ""),
+        "links": such("Bauchentscheidungen", "Gigerenzer"),
     }
     alt_add(k, "Der Mann, der seine Frau mit einem Hut verwechselte", "Oliver Sacks",
             "Fallgeschichten aus der Neurologie – ausführlich im Bereich Naturwissenschaft, Gehirn & Denken", vorne=True)
