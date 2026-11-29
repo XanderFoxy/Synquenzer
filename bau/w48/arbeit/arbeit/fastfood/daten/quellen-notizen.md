@@ -37,3 +37,12 @@
 - DE Pressemitteilung 2026 (mcdonalds.com/content/dam/sites/de/nfl/newsroom/pdf/2026/Pressemitteilung_McDonalds_Deutschland_McCafe_Drinks.pdf; food-service.de/…66787; hogapage.de): seit 29.04.2026 acht neue Drinks in 4 Kategorien Energizer (Red-Bull-Basis: Waldmeister, Blueberry mit getr. Heidelbeeren), Refresher (Strawberry Melon, Tropic Pineapple mit Bobas), Fizzer (Sprite-Basis, z. B. Pink Dragonfruit & Sprite; Zero-Varianten), Coffee Specials; DE erster Markt weltweit. Herbst-Meldung 08.10.2026 (Newsroom "mcdonalds-deutschland-startet-mit-neuen-mccafe-drinks-in-den-herbst"): Ginger Lemon Refresher, Red Bull Dragonberry Energizer, Berry Blue & Sprite Zero Fizzer; Frühjahrsdrinks bleiben.
 - McCafé DE Kaffee: Lieferant Segafredo (mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/lieferanten/portraet-segafredo.html), Rainforest-Alliance-Siegel; UK: 100 % Arabica RA-Farmen; CH: Café crème 100 % Arabica, Espresso 70/30 Arabica/Robusta (nicht DE).
 - McCafé DE Karte (Drittseiten): Cappuccino, Latte Macchiato, Flat White, Iced Latte, Matcha Latte, Iced Matcha, Cappuccino Caramel Frappé; McFrappé Vanille (Produktseite mcfrapp-vanille-regular-7521)
+## Reddit
+- reddit.com ist für das Suchwerkzeug gesperrt (API 400). Konsens daher nur über Sekundärberichte (Daily Dot, Fox News, Mashed etc.) + Rezeptseiten + Top Secret Recipes (Todd Wilbur). In JSON ehrlich markieren.
+## Shakes
+- Daily Dot (dailydot.com/news/mcdonalds-expired-milkshake): Ex-Mitarbeiter: Eis- und Shake-Maschinen laufen mit fertigem Mix (Beutel). Milkshake-Artikel (Wikipedia-Spiegel): Großketten nutzen fertige Mischungen in Automaten, anders als Ketten, die Softeis+Sirup+Milch mixen.
+- Fox News (former-mcdonalds-employee-mcflurry-machine-not-broken): Mix in 5-Pfund-Beuteln, Maschine eher schwer zu bedienen als kaputt.
+- Todd Wilbur TSR "McDonald's Shakes" (topsecretrecipes.com/mcdonalds-shakes-copycat-recipe.html): Vanilleeis + fettarme Milch, Schoko mit Kakaogetränkepulver, Zucker; Buch "Even More Top Secret Recipes". Nicht abschreiben, nur Prinzip.
+- Rezeptseiten-Konsens: 2:1 Eis:Milch, festes vollfettes Eis (billiges luftiges wird dünn), kurz mixen, Küchenmaschine für dickere Textur.
+## Cola
+- McDonald's US FAQ (mcdonalds.com/us/en-us/faq/why-does-coca-cola-taste-so-good-at-mcdonald-s.html, 04.03.2021): Wasser gefiltert, etwas breiterer Strohhalm, Richtlinien von Coca-Cola. Sekundär: Sirup vorgekühlt, Eis-Schmelze im Verhältnis eingerechnet, Sirup-Anlieferung anders als Plastikbeutel (Edelstahltanks NICHT bestätigt in Suche).

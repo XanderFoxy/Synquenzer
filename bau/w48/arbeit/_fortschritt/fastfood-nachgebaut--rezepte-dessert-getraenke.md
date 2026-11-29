@@ -8,3 +8,7 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 ## Nächster Schritt
 - Recherche offizielle Zutaten (Softeis-Mix, Shakes, Apfeltasche, Sundae-Saucen)
 - [x] Grundfakten Softeis/Maschine/McFlurry/Apfeltasche/Sundae gesammelt (quellen-notizen.md)
+- [x] Offizielle Zutaten (DE 2019, AT 2025 via Suchauszug), McFlurry-Sorten, Getränke 2026, Cola-FAQ, Shake-Konsens gesammelt
+- Hinweis: reddit.com für Suche gesperrt -> Sekundärquellen
+## Nächster Schritt
+- Restrecherche: Muffins DE, Softeis-Tüte DE, McFrappé, Sundae-Sauce-Nachbau, Apfeltasche-Nachbau, Softeis-Temperatur; dann JSON schreiben (Bausteine je Produkt in daten/bausteine/)

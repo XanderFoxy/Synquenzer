@@ -10,6 +10,10 @@ Liest alle Quelldaten frisch ein und erzeugt die App-Daten in ../daten/:
   suche-de.json         kompakter deutscher Text für die Volltextsuche (wird erst bei der Suche geladen) –
                         Verse, Notiz-Anfänge und ab 1.4 Themen (Titel/Kurztext, Abschnittstitel und -anfänge)
   thesen.json           Thesen Xander aus den Dossiers + Bewertungen an einzelnen Versen
+  suche-themen.json     ab 1.5: Volltext aller Themen (Abschnitte, Tabellen, Korrekturen, Thesen, Diskussion) + Stichwörter –
+                        erst bei der Suche geladen, parallel zu suche-de.json (die Themen stehen nicht mehr dort)
+  stichworte.json       ab 1.5: Themen-Index A–Z (aus religion/v2/register/stichwortindex.json) – erst beim Öffnen geladen
+  ueberschneidungen.json ab 1.5: Überschneidungen und Entdeckungen mit Urteil und Sprungziel (register/ueberschneidungen.json)
   u/001.json … 114.json Mushaf-Text (Tanzil Uthmani 1.1, unverändert) – aus religion/v2/arabisch/app (bau_arabisch.py)
   ar-meta.json          Juzʾ, Ḥizb/Rubʿ, Seiten (Medina-Mushaf), Sajda, arabische Surennamen, Zähl-/Lizenzhinweise
   netz/001.json … 114   Widerspruchs-Netz je Sure (ab 1.3): Aufhebung, Widerspruch, Gegenstimme, Bezug, Themen-Gruppen –
@@ -39,7 +43,7 @@ import unicodedata
 from collections import Counter, OrderedDict, defaultdict
 from pathlib import Path
 
-FASSUNG = '1.4'        # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
+FASSUNG = '1.5'        # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
 STAND = '2026-11-29'
 # 1.3.1: Lizenzhinweis auch in jeder Suren-Datei mit dem einfachen arabischen Text (Tanzil quran-simple) – die
 # Tanzil-Bedingungen verlangen ihn in allen Dateien, die einen wesentlichen Teil des Textes enthalten (u/*.json hat ihn schon).
@@ -596,19 +600,13 @@ def main():
         'liste': kat_liste,
     })
 
-    # --- Suche (ab 1.4 auch die Themen: Titel und Kurztext jedes Themas, Titel und Anfang jedes Abschnitts)
-    such_themen, such_tt = [], {}
-    for key, obj in themen_obj.items():
-        such_tt[key] = re.split(r'[–:]', obj['titel'])[0].strip()
-        such_themen.append([key, -1, obj['titel'], kurztext(obj.get('kurz', ''), 260)])
-        for i, a in enumerate(obj['abschnitte']):
-            such_themen.append([key, i, a['titel'], kurztext(a['text'], 200)])
+    # --- Suche: Verse + Notizen in suche-de.json; Themen ab 1.5 im Volltext in suche-themen.json (parallel geladen)
     schreib(AUS / 'suche-de.json', {
         'v': [[v[1] for v in sure_verse[int(x['nr'])]] for x in suren],
         'n': [[e['id'], e['ref'], e['titel'], kurztext(e['text'], 260), e.get('l', '')] for e in notizen],
-        't': such_themen, 'tt': such_tt,
         'l': vers_leit,
     })
+    register_bauen(Q, themen_obj)
 
     # --- Thesen
     thesen = {'dossier': [], 'vers': thesen_vers, 'alt': []}
@@ -679,6 +677,85 @@ def main():
     print('\nOK – alle Prüfungen bestanden.')
     if PRIVAT_HART and '--streng' in sys.argv:
         sys.exit(3)
+
+
+# ---------------------------------------------------------------- Register (1.5): Volltext-Suche Themen, Index A–Z, Überschneidungen
+def kurztitel(t):
+    return re.split(r'[–:]', t)[0].strip()
+
+
+def sortier_wort(w):
+    w = re.sub(r'^[„"\'‚]+', '', w)
+    w = re.sub(r'^(al|as|an|ar|at|ad)-', '', w)
+    return norm(w)
+
+
+def register_bauen(Q, themen_obj):
+    reg = Q / 'register'
+    tt = {k: kurztitel(o['titel']) for k, o in themen_obj.items()}
+    # 1. Volltext der Themen: [key, anker, titel, text] – anker '' = ganzes Thema, abN, tabN, sek-…
+    th = []
+    for key, o in themen_obj.items():
+        th.append([key, '', o['titel'], o.get('kurz', '')])
+        for i, a in enumerate(o['abschnitte']):
+            teile = [a['text'], a.get('frage', ''), a.get('einwand', ''), a.get('antwort', '')]
+            th.append([key, f'ab{i}', a['titel'], ' '.join(x for x in teile if x)])
+        for i, tb in enumerate(o['tabellen']):
+            th.append([key, f'tab{i}', tb['titel'] or 'Tabelle', ' · '.join(' | '.join(z) for z in tb['zeilen'])])
+        if o['korrekturen']:
+            th.append([key, 'sek-korrekturen', 'Korrekturen: Das stimmt so nicht',
+                       ' '.join((k['behauptung'] + ' – ' + k['richtig']).strip(' –') for k in o['korrekturen'])])
+        if o.get('diskussion'):
+            th.append([key, 'sek-diskussion', 'Für Diskussionen: Einwand und Antwort',
+                       ' '.join(' '.join([d['titel'], d.get('frage', ''), d['einwand'], d['antwort']]) for d in o['diskussion'])])
+        if o['thesen']:
+            th.append([key, 'sek-thesen', 'Geprüfte Thesen',
+                       ' '.join((x['these'] + ' ' + x.get('bewertung', '')).strip() for x in o['thesen'])])
+    # 2. Stichwörter (Index A–Z): Ziele prüfen, Titel immer frisch aus dem Dossier
+    sw = []
+    p = reg / 'stichwortindex.json'
+    if p.exists():
+        roh = lies(p)
+        for wort, ziele in roh.items():
+            zs = []
+            for z in liste(ziele):
+                k, i = z.get('dossier'), z.get('abschnitt')
+                if k not in themen_obj or not isinstance(i, int) or not (0 <= i < len(themen_obj[k]['abschnitte'])):
+                    fehler(f'Stichwort „{wort}“: Ziel {k}/{i} fehlt')
+                    continue
+                if [k, i] not in zs:
+                    zs.append([k, i])
+            if zs:
+                sw.append([s(wort), zs])
+        sw.sort(key=lambda x: sortier_wort(x[0]))
+    else:
+        warn('register/stichwortindex.json fehlt – kein Index A–Z')
+    schreib(AUS / 'suche-themen.json', {'t': th, 'tt': tt, 'sw': sw})
+    ab = {k: [a['titel'] for a in o['abschnitte']] for k, o in themen_obj.items() if o['art'] == 'dossier'}
+    schreib(AUS / 'stichworte.json', {'w': sw, 'ab': ab, 'tt': tt})
+    # 3. Überschneidungen und Entdeckungen
+    p = reg / 'ueberschneidungen.json'
+    ue = []
+    if p.exists():
+        for e in liste(lies(p).get('eintraege')):
+            z = e.get('ziel') or {}
+            k, i = z.get('dossier'), z.get('abschnitt')
+            if k not in themen_obj or not isinstance(i, int) or not (0 <= i < len(themen_obj[k]['abschnitte'])):
+                fehler(f'Überschneidung {e.get("id")}: Ziel {k}/{i} fehlt')
+                continue
+            urteil = s(e.get('urteil')).lower()
+            if urteil not in ('belegt', 'umstritten', 'widerlegt', 'offen'):
+                fehler(f'Überschneidung {e.get("id")}: Urteil „{urteil}“ unbekannt')
+                continue
+            ue.append({'id': s(e.get('id')), 'titel': s(e.get('titel')), 'satz': s(e.get('satz')), 'urteil': urteil,
+                       'd': k, 'i': i, 'at': themen_obj[k]['abschnitte'][i]['titel'], 'dt': tt[k],
+                       'sw': [s(x) for x in liste(e.get('stichworte'))],
+                       'q': s(e.get('quelle')), **({'u': s(e['quelle_url'])} if s(e.get('quelle_url')) else {})})
+    else:
+        warn('register/ueberschneidungen.json fehlt')
+    schreib(AUS / 'ueberschneidungen.json', {'e': ue})
+    print(f'Register: {len(th)} Themen-Suchteile, {len(sw)} Stichwörter ({sum(len(z) for _, z in sw)} Ziele), '
+          f'{len(ue)} Überschneidungen')
 
 
 # ---------------------------------------------------------------- Thesen-Kasten in den Notizen
@@ -969,6 +1046,19 @@ def korrektur_alt(t):
     return {'behauptung': '', 'richtig': t}
 
 
+# Kurznamen, mit denen Dossiers einander im Text nennen („siehe Dossier „Kaaba““) -> Schlüssel (1.5: werden in der App Links)
+DOSSIER_NAMEN = {
+    'Adam und Eva': 'adam_eva', 'Astrologie': 'astrologie', 'El, Elohim, Allah': 'elohim_allah', 'Entstehung': 'entstehung',
+    'Frauen': 'frauen_trauma', 'Gewalt': 'gewalt', 'Halal und haram': 'halal_haram', 'Kaaba': 'kaaba',
+    'Kaaba und Mekka': 'kaaba', 'Legenden': 'legenden', 'Psychologie': 'psychologie',
+    'Religion vor den Religionen': 'vorgeschichte_weltbilder', 'Religionsvergleich': 'religionen_vergleich',
+    'Schwein': 'schwein', 'Struktur': 'struktur', 'Überlieferung': 'ueberlieferung', 'Vorläufer': 'vorlaeufer',
+    'Wissen der Antike': 'wissen_der_antike', 'Wissenschaftswunder': 'wissenschaft', 'Wunder': 'wunder',
+    'Älteste Schriften': 'aelteste_schriften',
+}
+DOSSIER_NAME_RX = re.compile(r'Dossiers? „([^“]{2,40})“')
+
+
 def themen_bauen(Q, vz):
     liste_out, objs = [], OrderedDict()
     for f in sorted((Q / 'dossiers').glob('*.json')):
@@ -1065,6 +1155,19 @@ def themen_bauen(Q, vz):
                                       'abschnitt': s(t.get('titel'))})
         if obj['abschnitte']:
             objs[key] = obj
+
+    # Dossier-Verweise im Text: Name -> Schlüssel (nur die, die in diesem Thema vorkommen und die es gibt)
+    for key, obj in objs.items():
+        dn = {}
+        for _, txt in strings({k: v for k, v in obj.items() if k not in ('key', 'art')}):
+            for m in DOSSIER_NAME_RX.finditer(txt):
+                ziel = DOSSIER_NAMEN.get(m[1])
+                if ziel in objs and ziel != key:
+                    dn[m[1]] = ziel
+                elif m[1] not in DOSSIER_NAMEN:
+                    warn(f'{key}: Dossier-Verweis „{m[1]}“ unbekannt (kein Link)')
+        if dn:
+            obj['dn'] = dn
 
     for key, obj in objs.items():
         liste_out.append({

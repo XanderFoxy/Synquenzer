@@ -12,3 +12,6 @@ Nächster Schritt: TEIL A filme-horror.json bauen (Baustein-Skript in scratchpad
 Nächster Schritt: _horror/wiki_holen.py -> wiki.json (de-Titel, FSK, Länge, Regie, Jahr aus de-Infobox)
 - ERLEDIGT: _horror/wiki.json (de-Titel, FSK, Länge, Regie, Jahr aus de-Wikipedia-Infobox) – nicht erneut holen (Rate-Limit!)
 Nächster Schritt: _horror/bau_horror.py schreiben (Kategorien als Python-Daten) -> daten/filme-horror.json
+- Fakten geprüft (Wikipedia-Auszüge _horror/ext1.txt, ext2.txt): Sinners 16 Nominierungen/4 Oscars (98.), Weapons: Oscar Amy Madigan, Substance Cannes-Drehbuch, Rammbock 2010 Marvin Kren, Hagazussa 2017 Feigelfeld.
+- Entscheidungen: Braindead NICHT empfehlen (laut Wiki § 131 beschlagnahmt) -> in "vermeiden". Night of the Living Dead: US-gemeinfrei, DE unklar (Abkommen 1892) -> als günstige Blu-ray. Nosferatu 1922 gemeinfrei (EU) -> PL kostenlos.
+- Bau in 2 Bausteinen: _horror/bau_teil1.py (Helfer + Kat. 1-6), _horror/bau_teil2.py (Kat. 7-11 + Datei schreiben)
