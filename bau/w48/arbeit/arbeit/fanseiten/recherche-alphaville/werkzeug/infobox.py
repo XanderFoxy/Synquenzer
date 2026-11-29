@@ -20,10 +20,12 @@ def tracks(t):
     for blk in re.findall(r'\{\{\s*Track ?list(?:ing)?(.*?)\n\}\}', t, re.S|re.I):
         hd = re.search(r'\|\s*headline\s*=\s*(.*)', blk)
         rows = {}
-        for m in re.finditer(r'\|\s*(title|writer|note|length|extra)(\d+)\s*=\s*([^\n|]*(?:\[\[[^\]]*\]\][^\n|]*)*)', blk):
+        for m in re.finditer(r'\|\s*(title|writer|music|lyrics|note|length|extra)(\d+)\s*=\s*([^\n|]*(?:\[\[[^\]]*\]\][^\n|]*)*)', blk):
             rows.setdefault(int(m.group(2)), {})[m.group(1)] = m.group(3).strip()
         aw = re.search(r'\|\s*all_writing\s*=\s*(.*)', blk)
-        res.append({'headline': hd.group(1).strip() if hd else '', 'all_writing': aw.group(1).strip() if aw else '', 'rows': [rows[k] for k in sorted(rows)]})
+        al = re.search(r'\|\s*all_lyrics\s*=\s*(.*)', blk)
+        am = re.search(r'\|\s*all_music\s*=\s*(.*)', blk)
+        res.append({'headline': hd.group(1).strip() if hd and not hd.group(1).strip().startswith('|') else '', 'all_writing': aw.group(1).strip() if aw else '', 'all_lyrics': al.group(1).strip() if al else '', 'all_music': am.group(1).strip() if am else '', 'rows': [rows[k] for k in sorted(rows)]})
     return res
 if __name__ == '__main__':
     out = {}

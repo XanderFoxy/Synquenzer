@@ -7,3 +7,6 @@ Erkenntnisse:
   Produkt: produkt,hersteller("Regie: ..."),jahr,laenge,preis_ca_eur,preis_hinweis,warum,einzigartig{was_nur_er_kann,gegenueber,beleg},horrorfrei,inhalt_hinweis,wo_sehen_de,links[{shop,url}],fsk,worauf_die_leute_schwoeren
 - Ab18: Build verwirft Bilder in ab18 ohnehin (if not ab18). Links mit "Hersteller" im shop-Titel werden zuerst als Knopf gezeigt.
 Nächster Schritt: TEIL A filme-horror.json bauen (Baustein-Skript in scratchpad/arbeit/gral/_bau_horror.py)
+- Titelliste (11 Kategorien inkl. Zombies) gespeichert: scratchpad/arbeit/gral/_horror/titel.py
+- Wikipedia-API geht mit User-Agent (curl -A "Mozilla/5.0 (compatible; GralDatenCheck/1.0)"); rottentomatoes/letterboxd vom Proxy gesperrt.
+Nächster Schritt: _horror/wiki_holen.py -> wiki.json (de-Titel, FSK, Länge, Regie, Jahr aus de-Infobox)
