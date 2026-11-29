@@ -17,3 +17,5 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/  Ausgabe: app/
 - Nächster: Icons PNG (180/192/512) per Playwright aus icon.svg; Testlauf bau-app/test.cjs
 - 05:40 Icons PNG erzeugt (bau-app/icons.cjs). bau-app/test.cjs: 3 Viewports x 14 Schritte ALLES OK (keine Konsolenfehler, Espresso->k01)
 - Nächster: Prüfbilder ansehen (bau-app/bilder/), Optik nachbessern, dann Bericht
+- 05:50 Motiv-Zuordnung verbessert (Ibuprofen=Pille, Silber, Kolben, Eis), Startbild ohne Laterne, Kopfzeile kürzt sauber. Test erneut ALLES OK.
+- FERTIG bis auf Bericht. Bitte prüfen: Foto-Thumbnails echt (Test nutzt Ersatzbild), Kniff des Kapitels für Handy/Strom/Gerät (berechnet).

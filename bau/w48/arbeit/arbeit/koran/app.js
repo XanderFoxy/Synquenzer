@@ -1136,7 +1136,8 @@
     const vn = [];
     d.v.forEach((arr, i) => arr.forEach((t, j) => vn.push([i + 1, j + 1, norm(t), t])));
     const nn = d.n.map((x) => [x, norm(x[2] + ' ' + x[3])]);
-    SUCHE = { vn, nn, l: d.l || {} };
+    const tn = (d.t || []).map((x) => [x, norm(x[2] + ' ' + x[3])]);
+    SUCHE = { vn, nn, tn, tt: d.tt || {}, l: d.l || {} };
     return SUCHE;
   }
   async function zeigeSuche(t, q) {
@@ -1186,7 +1187,7 @@
         <p class="such-info">البحث بالكلمات يعمل حاليًا في الترجمة الألمانية والتعليقات فقط، وليس في النص العربي.</p></div>`
         : `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
         ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
-        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
+        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und Themen-Abschnitte und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
       return;
     }
     let dr = direktRef(q);
@@ -1222,8 +1223,12 @@
     try { S = await ladeSuche(); } catch (e) { box.insertAdjacentHTML('beforeend', '<div class="hinweis fehler">Der Suchindex ließ sich nicht laden (offline?).</div>'); return; }
     if (suchText !== q || !$('#such-erg')) return;
     const nT = S.nn.filter(([, h]) => terme.every((w) => h.includes(w)));
+    const tT = S.tn.filter(([, h]) => terme.every((w) => h.includes(w)));
     const vT = [];
     for (const v of S.vn) if (terme.every((w) => v[2].includes(w))) vT.push(v);
+    if (tT.length) {
+      html += `<h2 class="abschnitt-titel">Themen (${tT.length})</h2><ul class="eintraege">${tT.slice(0, 20).map(([x]) => `<li><a class="eintrag such-thema" href="#/t/${esc(x[0])}${x[1] >= 0 ? '/ab' + x[1] : ''}"><span class="ref">Thema</span><span class="mitte"><b>${markiere(x[2], rx)}</b><small>${x[1] >= 0 ? esc(S.tt[x[0]] || '') + ' · ' : ''}${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`).join('')}</ul>${tT.length > 20 ? `<p class="such-info">… und ${tT.length - 20} weitere – Suche genauer eingrenzen.</p>` : ''}`;
+    }
     if (nT.length || vT.length) html += `<p class="such-legende">${legendeKnopf('Rahmen und Zeichen = vorherrschende Art · Legende', 'lg-rahmen')}</p>`;
     if (nT.length) {
       html += `<h2 class="abschnitt-titel">Notizen (${nT.length})</h2><ul class="eintraege">${nT.slice(0, 40).map(([x]) => { const [s, a] = refTeile(x[1]); return `<li><a class="eintrag${x[4] ? ' l-' + x[4] : ''}" href="#/s/${s}/${a}/${esc(x[0])}"><span class="ref">${esc(refHuebsch(x[1]))}</span><span class="mitte">${x[4] ? `<span class="leit-zeile">${leitMarke(x[4], 'notiz')}</span>` : ''}<b>${markiere(x[2], rx)}</b><small>${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`; }).join('')}</ul>${nT.length > 40 ? `<p class="such-info">… und ${nT.length - 40} weitere – Suche genauer eingrenzen.</p>` : ''}`;
@@ -1232,7 +1237,7 @@
       html += `<h2 class="abschnitt-titel">Verse (${vT.length})</h2><ul class="eintraege">${vT.slice(0, suchMehr).map((v) => { const l = S.l[`${v[0]}:${v[1]}`] || ''; return `<li><a class="eintrag${l ? ' l-' + l : ''}" href="#/s/${v[0]}/${v[1]}"><span class="ref">${v[0]}:${v[1]}</span><span class="mitte">${l ? `<span class="leit-zeile">${leitMarke(l, 'vers')}</span>` : ''}<small style="color:var(--ink);font-size:14.5px">${markiere(auszug(v[3], rx, 220), rx)}</small></span></a></li>`; }).join('')}</ul>
         ${vT.length > suchMehr ? `<p style="text-align:center"><button type="button" class="knopf" data-act="mehr">Weitere ${Math.min(100, vT.length - suchMehr)} Verse zeigen</button></p>` : ''}`;
     }
-    if (!dr && !sTreffer.length && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
+    if (!dr && !sTreffer.length && !tT.length && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
     box.innerHTML = html;
   }
 

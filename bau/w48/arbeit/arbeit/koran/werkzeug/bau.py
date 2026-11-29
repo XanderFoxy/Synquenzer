@@ -4,10 +4,11 @@
 Liest alle Quelldaten frisch ein und erzeugt die App-Daten in ../daten/:
   index.json            Surenliste (Ort, Verse, Notizen je Kategorie, Kurz-Einleitung) + App-Einleitung
   s/001.json … 114.json je Sure: Verse [ar, de, en], Notizen, Sureneinleitung, Anker
-  themen.json           Liste der Themen (14 Dossiers + Sammlungen aus der ersten Recherche)
+  themen.json           Liste der Themen (alle Dossiers aus religion/v2/dossiers + Sammlungen aus der ersten Recherche)
   themen/<key>.json     ein Thema mit Abschnitten, Tabellen, Korrekturen, Thesen
   kategorien.json       für jede Kategorie alle Notiz-Verweise (Filter quer durch den Koran)
-  suche-de.json         kompakter deutscher Text für die Volltextsuche (wird erst bei der Suche geladen)
+  suche-de.json         kompakter deutscher Text für die Volltextsuche (wird erst bei der Suche geladen) –
+                        Verse, Notiz-Anfänge und ab 1.4 Themen (Titel/Kurztext, Abschnittstitel und -anfänge)
   thesen.json           Thesen Xander aus den Dossiers + Bewertungen an einzelnen Versen
   u/001.json … 114.json Mushaf-Text (Tanzil Uthmani 1.1, unverändert) – aus religion/v2/arabisch/app (bau_arabisch.py)
   ar-meta.json          Juzʾ, Ḥizb/Rubʿ, Seiten (Medina-Mushaf), Sajda, arabische Surennamen, Zähl-/Lizenzhinweise
@@ -595,10 +596,17 @@ def main():
         'liste': kat_liste,
     })
 
-    # --- Suche
+    # --- Suche (ab 1.4 auch die Themen: Titel und Kurztext jedes Themas, Titel und Anfang jedes Abschnitts)
+    such_themen, such_tt = [], {}
+    for key, obj in themen_obj.items():
+        such_tt[key] = re.split(r'[–:]', obj['titel'])[0].strip()
+        such_themen.append([key, -1, obj['titel'], kurztext(obj.get('kurz', ''), 260)])
+        for i, a in enumerate(obj['abschnitte']):
+            such_themen.append([key, i, a['titel'], kurztext(a['text'], 200)])
     schreib(AUS / 'suche-de.json', {
         'v': [[v[1] for v in sure_verse[int(x['nr'])]] for x in suren],
         'n': [[e['id'], e['ref'], e['titel'], kurztext(e['text'], 260), e.get('l', '')] for e in notizen],
+        't': such_themen, 'tt': such_tt,
         'l': vers_leit,
     })
 

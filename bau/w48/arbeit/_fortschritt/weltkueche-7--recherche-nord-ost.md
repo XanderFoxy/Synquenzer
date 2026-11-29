@@ -8,3 +8,4 @@ Schritt 2 (laeufig): restliche Fakten pruefen, dann je Land Bausteine in daten/n
 Schritt 3: Bausteine DK, NO fertig (bau-nord-ost.json/DK.txt, NO.txt -> .json via bau.py). Naechste: SE FI IS EE LV LT ...
 Bausteine fertig: DK NO SE FI IS EE. Naechste: LV LT PL CZ
 Bausteine fertig bis PL
+Bausteine fertig bis CZ

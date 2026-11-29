@@ -1,0 +1,558 @@
+{
+ "land": "Tschechien",
+ "iso2": "CZ",
+ "referenz": {
+  "name_des_gerichts": "Schweinebraten mit Knödeln und Kraut",
+  "schon_vorhanden": true,
+  "warum": "Ein amtliches Nationalgericht gibt es nicht. Vepřo knedlo zelo (Schweinebraten, Knödel, Kraut) wird im In- und Ausland am häufigsten als das typische tschechische Gericht genannt; gleichauf liegt die Svíčková, das Festtagsessen vieler Familien. Hinweis zum Trdelník: Der in Prag überall als ‚alte tschechische Tradition‘ verkaufte Baumstriezel ist keine böhmische Spezialität – er stammt aus der ungarisch-siebenbürgischen und slowakischen Tradition (geschützt ist der ‚Skalický trdelník‘ aus der Slowakei) und wird in Prag erst seit den 2000er-Jahren in großem Stil für Touristen verkauft. Er steht deshalb bei der Slowakei.",
+  "quelle": "https://en.wikipedia.org/wiki/Czech_cuisine ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Trdelník ; https://english.radio.cz/node/8772809"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Szegediner Gulasch mit böhmischen Knödeln",
+   "original": "Segedínský guláš",
+   "kurz": "Schweinefleisch und Sauerkraut mit Paprika und Sahne geschmort, dazu Scheiben vom böhmischen Hefeknödel. Trotz des Namens hat es mit der Stadt Szeged nichts zu tun – in Ungarn heißt das Gericht ‚Székelykáposzta‘.",
+   "herkunft": "In Tschechien und Österreich heißt das Gericht nach der ungarischen Stadt Szeged, doch dieser Bezug ist ein Missverständnis: Der ungarische Name ‚Székelykáposzta‘ (Székely-Kraut) wird meist auf den Schriftsteller und Archivar József Székely im 19. Jahrhundert zurückgeführt, der der Legende nach in einem Budapester Lokal spätabends Sauerkraut und Schweinepörkölt zusammen bestellte. Ob das Gericht in Budapest oder in Wien entstand, ist umstritten. In Tschechien ist es ein Klassiker der Gasthäuser und Kantinen und wird dort fast immer mit houskové knedlíky gegessen.",
+   "urrezept": "Schweineschulter wird mit Zwiebeln, Schmalz, edelsüßem Paprika und Kümmel angeschmort, dann mit gewaschenem Sauerkraut weich geschmort und zum Schluss mit Sauerrahm oder Sahne und etwas Mehl gebunden.",
+   "heute": "Tschechische Gasthäuser servieren ihn mit vier bis sechs Scheiben Semmelknödel, manchmal auch mit Kartoffelknödeln. In Österreich heißt er ‚Szegediner Krautfleisch‘.",
+   "echt_tipps": [
+    "Das Sauerkraut kurz abspülen, wenn es sehr sauer ist",
+    "Paprika nur kurz im Fett anschwitzen, nicht verbrennen lassen",
+    "Kümmel gehört in die tschechische Version",
+    "Mit Sauerrahm und etwas Mehl binden, damit die Soße an den Knödeln haftet"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "József Székely",
+     "was": "Ungarischer Schriftsteller und Archivar im 19. Jahrhundert, auf den der ungarische Name meist zurückgeführt wird (Legende)."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Schweineschulter, in 3 cm großen Würfeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Schweineschmalz"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "edelsüßes Paprikapulver"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Kümmel"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Brühe"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Sauerkraut"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Sauerrahm"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "böhmische Semmelknödel (houskové knedlíky)"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Zwiebeln fein würfeln und im Schmalz goldgelb braten.",
+    "Das Fleisch zugeben und rundum anbraten, dann den Topf kurz vom Herd nehmen und den Paprika einrühren.",
+    "Kümmel, Salz und die Hälfte der Brühe zugeben und zugedeckt 45 Minuten schmoren.",
+    "Das Sauerkraut und die restliche Brühe unterrühren und weitere 45 Minuten schmoren, bis Fleisch und Kraut weich sind.",
+    "Sauerrahm mit dem Mehl glatt rühren, unterrühren und 5 Minuten köcheln lassen; mit Salz und Pfeffer abschmecken.",
+    "Mit Knödelscheiben servieren."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Székelykáposzta",
+     "url": "https://en.wikipedia.org/wiki/Székelykáposzta"
+    },
+    {
+     "titel": "Wikipedia (de): Szegediner Gulasch",
+     "url": "https://de.wikipedia.org/wiki/Szegediner_Gulasch"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Mitteleuropa sehr bekannt, darüber hinaus kaum."
+  },
+  {
+   "name": "Böhmische Knödel (Hefe-Semmelknödel)",
+   "original": "Houskové knedlíky",
+   "kurz": "Lockere Knödel aus Hefeteig mit Semmelwürfeln, als lange Rolle gekocht und mit einem Faden in Scheiben geschnitten – die Beilage zu Svíčková, Gulasch und Braten. Im Deutschen oft ‚böhmische Knödel‘ oder ‚Hefeknödel‘ genannt; nicht zu verwechseln mit süßen Germknödeln.",
+   "herkunft": "Knödel (knedlíky) sind die wichtigste Beilage der böhmischen Küche, und der Semmelknödel aus Hefeteig ist ihr Aushängeschild. Anders als der bayerische Semmelknödel wird er nicht aus eingeweichten Brötchen, sondern aus einem gegangenen Hefeteig mit eingearbeiteten Semmelwürfeln gemacht, zu Laiben geformt und gekocht. Daneben gibt es Kartoffelknödel (bramborové knedlíky) und Speckknödel.",
+   "urrezept": "Ein Hefeteig aus Mehl, Milch, Ei, Hefe und Salz wird mit gewürfelten, altbackenen Semmeln verknetet, zu Rollen geformt, nach dem Gehen in Salzwasser gekocht oder gedämpft und in Scheiben geschnitten.",
+   "heute": "In Tschechien kauft man sie auch fertig gekocht im Supermarkt. Übrige Knödel werden am nächsten Tag mit Ei angebraten.",
+   "echt_tipps": [
+    "Grießiges Mehl (hrubá mouka) oder Weizenmehl mit etwas Grieß verwenden",
+    "Die Semmelwürfel vorher leicht anrösten, dann bleiben sie fest",
+    "Nach dem Kochen sofort mit einer Gabel einstechen, damit der Dampf entweicht",
+    "Mit einem Faden oder Zwirn schneiden, nicht mit dem Messer drücken"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl (griffig)"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "frische Hefe"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "lauwarme Milch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "altbackene Semmeln (ca. 150 g)"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "zutat": "Butter"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Die Hefe mit Zucker in der lauwarmen Milch auflösen.",
+    "Mit Mehl, Ei und Salz zu einem glatten, eher festen Teig kneten.",
+    "Die Semmeln würfeln, in der Butter leicht anrösten, abkühlen lassen und unter den Teig kneten.",
+    "Zugedeckt 45 Minuten gehen lassen, dann zu zwei Rollen von etwa 25 cm formen und weitere 15 Minuten ruhen lassen.",
+    "In einem großen Topf mit siedendem Salzwasser zugedeckt 20 Minuten garen, nach der Hälfte der Zeit wenden.",
+    "Herausnehmen, sofort mehrmals mit einer Gabel einstechen und mit einem Faden in 1,5 cm dicke Scheiben schneiden."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Knedlík",
+     "url": "https://en.wikipedia.org/wiki/Knedlík"
+    },
+    {
+     "titel": "Wikipedia (en): Czech cuisine",
+     "url": "https://en.wikipedia.org/wiki/Czech_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Vor allem in Tschechien, der Slowakei und im Nachbarraum bekannt."
+  },
+  {
+   "name": "Entenbraten mit Rotkraut und Knödeln",
+   "original": "Pečená kachna se zelím a knedlíkem",
+   "kurz": "Knusprige Ente mit Kümmel, süßsaures Rot- oder Weißkraut und Knödel – das klassische tschechische Festtags- und Sonntagsessen.",
+   "herkunft": "Gänse- und Entenbraten mit Kraut und Knödeln gehören in Böhmen und Mähren zu den traditionellen Festessen, besonders zum Martinstag am 11. November (svatomartinská husa, die Martinsgans) und an Sonn- und Feiertagen. Das Gericht folgt demselben Dreiklang wie Vepřo knedlo zelo: Braten, Kraut, Knödel.",
+   "urrezept": "Eine ganze Ente wird mit Salz und Kümmel eingerieben, auf Zwiebeln und etwas Wasser im Ofen langsam gebraten und mehrfach begossen, bis die Haut knusprig ist. Dazu gibt es geschmortes Kraut und Semmel- oder Kartoffelknödel.",
+   "heute": "Rotkraut (červené zelí) wird mit Zwiebel, Zucker, Essig und Kümmel süßsauer geschmort; viele mögen auch Weißkraut. Als Knödel sind Semmel-, Kartoffel- oder Speckknödel üblich.",
+   "echt_tipps": [
+    "Die Ente innen und außen kräftig mit Salz und Kümmel einreiben",
+    "Langsam bei mäßiger Hitze braten und regelmäßig mit dem eigenen Fett begießen",
+    "Am Ende die Hitze erhöhen, damit die Haut knusprig wird",
+    "Das Kraut mit etwas Entenfett verfeinern"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Svatomartinská husa",
+     "was": "Die Martinsgans am 11. November – dasselbe Gericht mit Gans."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ente (ca. 2,2 kg)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Kümmel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Rotkohl (ca. 1 kg)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel (für das Kraut)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Rotweinessig"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Kümmel (für das Kraut)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Entenfett oder Schmalz"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "böhmische Semmelknödel oder Kartoffelknödel"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Ofen auf 170 °C vorheizen. Die Ente waschen, trocken tupfen und innen und außen mit Salz und Kümmel einreiben.",
+    "Zwiebeln in Spalten in einen Bräter legen, die Ente mit der Brust nach unten daraufsetzen und das Wasser angießen.",
+    "Etwa 1 Stunde braten, dann wenden und weitere 1 ½ Stunden braten; alle 20 Minuten mit dem Bratensaft begießen.",
+    "Für das Kraut den Rotkohl fein schneiden, die Zwiebel würfeln und in Fett andünsten, Kohl, Zucker, Essig, Kümmel und einen Schuss Wasser zugeben und zugedeckt 1 Stunde schmoren.",
+    "Zum Schluss die Ofentemperatur auf 220 °C erhöhen und die Ente 10–15 Minuten knusprig braten.",
+    "Ente zerteilen und mit Kraut, Knödeln und dem entfetteten Bratensaft servieren."
+   ],
+   "zeit_min": 180,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Czech cuisine",
+     "url": "https://en.wikipedia.org/wiki/Czech_cuisine"
+    },
+    {
+     "titel": "Wikipedia (cs): Svatomartinská husa",
+     "url": "https://cs.wikipedia.org/wiki/Svatomartinská_husa"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein regionaler Festbraten Mitteleuropas."
+  },
+  {
+   "name": "Gebackener Käse",
+   "original": "Smažený sýr",
+   "kurz": "Eine dicke Scheibe Edamer, paniert und goldbraun ausgebacken, mit Remoulade (tatarská omáčka) und Pommes oder Kartoffeln – Tschechiens beliebtestes Imbiss- und Kneipenessen.",
+   "herkunft": "Panierter, frittierter Käse ist in Tschechien eines der beliebtesten Gerichte überhaupt und steht in fast jedem Gasthaus, jeder Kantine und an vielen Imbissständen auf der Karte. Er gilt als typisches Beispiel für die tschechische Kneipen- und Imbisskultur; wann genau er aufkam, ist nicht sicher belegt.",
+   "urrezept": "Eine etwa 1,5 cm dicke Scheibe Edamer (oder Hermelín, ein Camembert-ähnlicher Käse) wird doppelt in Mehl, Ei und Semmelbröseln paniert und in heißem Fett ausgebacken.",
+   "heute": "Dazu gibt es tatarská omáčka (eine Art Remoulade), Pommes frites oder Salzkartoffeln, oft auch als Brötchen (smažák v housce) am Imbiss.",
+   "echt_tipps": [
+    "Doppelt panieren, damit kein Käse ausläuft",
+    "Den Käse vorher gut kühlen",
+    "Fett heiß genug (170–175 °C) und kurz ausbacken",
+    "Mit tatarská omáčka servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "Scheiben",
+     "zutat": "Edamer (je ca. 1,5 cm dick, ca. 100 g)"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 120,
+     "einheit": "g",
+     "zutat": "Semmelbrösel"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Öl zum Ausbacken"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Remoulade (tatarská omáčka)"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Kartoffeln oder Pommes frites"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Den Käse gut gekühlt aus dem Kühlschrank nehmen.",
+    "Erst in Mehl, dann in verquirltem Ei und in Semmelbröseln wenden.",
+    "Noch einmal durch Ei und Semmelbrösel ziehen und gut andrücken.",
+    "Öl in einem Topf oder einer tiefen Pfanne auf 170–175 °C erhitzen.",
+    "Den Käse je Seite etwa 1–2 Minuten goldbraun ausbacken, bis er innen weich ist, und auf Küchenpapier abtropfen lassen.",
+    "Sofort mit Remoulade und Kartoffeln oder Pommes servieren."
+   ],
+   "zeit_min": 25,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Smažený sýr",
+     "url": "https://en.wikipedia.org/wiki/Smažený_sýr"
+    },
+    {
+     "titel": "Wikipedia (en): Czech cuisine",
+     "url": "https://en.wikipedia.org/wiki/Czech_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Tschechiens und der Slowakei kaum verbreitet."
+  },
+  {
+   "name": "Böhmische Knoblauchsuppe",
+   "original": "Česnečka",
+   "kurz": "Kräftige Brühe mit viel Knoblauch, Kartoffeln, Kümmel und Majoran, über geröstetes Brot und Käse gegossen – gilt in Tschechien als Mittel gegen den Kater.",
+   "herkunft": "Česnečka ist eine einfache Bauern- und Gasthaussuppe, die in Böhmen und Mähren aus wenigen Zutaten gekocht wurde. Weil sie wärmt und kräftig ist, empfiehlt man sie in Tschechien gern am Morgen nach einer langen Nacht. Sie steht in vielen Gasthäusern als Tagessuppe auf der Karte.",
+   "urrezept": "Kartoffelwürfel werden in Brühe mit Kümmel und Majoran gekocht, zum Schluss kommt reichlich zerdrückter roher Knoblauch hinein. Die Suppe wird über geröstete Brotwürfel und geriebenen Käse gegossen.",
+   "heute": "Manche geben ein verquirltes Ei in die heiße Suppe, andere servieren sie im ausgehöhlten Brot.",
+   "echt_tipps": [
+    "Den Knoblauch roh und erst ganz zum Schluss zugeben",
+    "Kümmel und Majoran nicht vergessen",
+    "Brotwürfel in Schmalz oder Butter knusprig rösten",
+    "Geriebenen Käse in den Teller geben und die heiße Suppe darübergießen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1.2,
+     "einheit": "l",
+     "zutat": "Fleisch- oder Gemüsebrühe"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Kümmel"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrockneter Majoran"
+    },
+    {
+     "menge": 8,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Schmalz oder Butter"
+    },
+    {
+     "menge": 4,
+     "einheit": "Scheiben",
+     "zutat": "Mischbrot"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Edamer oder anderer Schnittkäse, gerieben"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Kartoffeln schälen, würfeln und mit Kümmel in der Brühe 15 Minuten weich kochen.",
+    "Das Brot würfeln und im Schmalz knusprig rösten.",
+    "Knoblauch schälen und mit dem Salz zu einer Paste zerdrücken.",
+    "Den Topf vom Herd nehmen, Majoran zwischen den Fingern zerreiben und mit dem Knoblauch einrühren; 2 Minuten ziehen lassen.",
+    "Käse und Brotwürfel in die Teller geben und die heiße Suppe darübergießen."
+   ],
+   "zeit_min": 30,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Garlic soup",
+     "url": "https://en.wikipedia.org/wiki/Garlic_soup"
+    },
+    {
+     "titel": "Wikipedia (en): Czech cuisine",
+     "url": "https://en.wikipedia.org/wiki/Czech_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein tschechisches Gasthausgericht, im Ausland wenig bekannt."
+  },
+  {
+   "name": "Böhmische Obstknödel aus Hefeteig",
+   "original": "Kynuté ovocné knedlíky",
+   "kurz": "Flaumige Hefeknödel, gefüllt mit Zwetschgen, Aprikosen oder Erdbeeren, bestreut mit Quark und Zucker und übergossen mit brauner Butter – als Hauptgericht gegessen.",
+   "herkunft": "Süße Knödel sind in Böhmen ein vollwertiges Mittagessen, besonders im Sommer, wenn das Obst reif ist. Es gibt sie aus Hefeteig (kynuté), aus Quarkteig (tvarohové) und aus Kartoffelteig (bramborové); je nach Familie und Region wird anders gefüllt. Typisch tschechisch ist die Kombination aus geriebenem Quark, Zucker und zerlassener Butter darüber.",
+   "urrezept": "Kleine Stücke Hefeteig werden um eine ganze Frucht geschlossen, kurz gegangen in Salzwasser gekocht oder über Dampf gegart und heiß mit Quark, Zucker und Butter serviert.",
+   "heute": "Beliebt mit Zwetschgen oder Aprikosen, im Frühsommer mit Erdbeeren; statt Quark nimmt man manchmal Mohn mit Zucker oder Lebkuchenbrösel.",
+   "echt_tipps": [
+    "Den Teig nicht zu weich machen, sonst reißen die Knödel",
+    "Die Knödel nur leise sieden lassen",
+    "Nach dem Kochen sofort mit einer Gabel anstechen, damit sie nicht zusammenfallen",
+    "Trockener, krümeliger Quark (tvaroh) zum Darüberreiben ist echt"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "zutat": "frische Hefe"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "lauwarme Milch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "weiche Butter (Teig)"
+    },
+    {
+     "menge": 16,
+     "einheit": "Stück",
+     "zutat": "Zwetschgen oder Aprikosen"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "trockener Quark (Schichtkäse oder tvaroh)"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Puderzucker"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Butter (zum Übergießen)"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Hefe in der Milch mit dem Zucker auflösen, mit Mehl, Ei, Salz und Butter zu einem glatten Teig kneten und 45 Minuten gehen lassen.",
+    "Das Obst waschen, trocknen und entsteinen, ohne es ganz zu halbieren.",
+    "Den Teig in 16 Stücke teilen, jedes flach drücken, eine Frucht darauflegen und den Teig rundherum verschließen.",
+    "Die Knödel 15 Minuten ruhen lassen, dann in siedendem Salzwasser zugedeckt etwa 6 Minuten garen, wenden und weitere 3 Minuten ziehen lassen.",
+    "Herausnehmen und sofort mit einer Gabel anstechen.",
+    "Mit geriebenem Quark und Puderzucker bestreuen und mit gebräunter Butter übergießen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Knedlík",
+     "url": "https://en.wikipedia.org/wiki/Knedlík"
+    },
+    {
+     "titel": "Wikipedia (cs): Ovocné knedlíky",
+     "url": "https://cs.wikipedia.org/wiki/Ovocné_knedlíky"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Im Raum Böhmen, Österreich und Bayern bekannt, sonst kaum."
+  }
+ ]
+}
