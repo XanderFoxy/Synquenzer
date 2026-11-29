@@ -1,0 +1,59 @@
+{
+"land": "Jordanien", "iso2": "JO",
+"referenz": {
+ "name_des_gerichts": "Mansaf (Lamm in Joghurtsoße)",
+ "schon_vorhanden": true,
+ "warum": "Mansaf ist das unbestrittene Nationalgericht Jordaniens und seit 2022 als „Al-Mansaf in Jordanien, ein Festmahl“ im UNESCO-Verzeichnis des immateriellen Kulturerbes. Kein ernsthafter Streit innerhalb des Landes; auch in Palästina und Teilen Syriens und Saudi-Arabiens wird es gegessen.",
+ "quelle": ["UNESCO: Al-Mansaf in Jordan, a festive banquet|https://ich.unesco.org/en/RL/al-mansaf-in-jordan-a-festive-banquet-and-its-social-and-cultural-meanings-01849", "Jordanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jordanian_cuisine"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Zarb (Beduinen-Grill aus der Erdgrube)",
+  "original": "Zarb (زرب)",
+  "kurz": "Lamm, Huhn und Gemüse auf mehreren Etagen in einer heißen Erdgrube gegart, rauchig und butterzart – das Festmahl der Beduinen in Wadi Rum und Petra. Hier mit einer ehrlichen Backofen-Fassung.",
+  "herkunft": "Zarb ist der Beduinen-Grill Jordaniens und besonders in den Gegenden um Petra und das Wüstental Wadi Rum verbreitet, wo er heute auch Gästen und Reisenden serviert wird. Fleisch – meist Lamm und Huhn – und Gemüse wie Zucchini, Auberginen, Karotten und Kartoffeln werden auf einem Gestell in eine mit Glut gefüllte Erdgrube gesenkt, die mit Erde oder Sand verschlossen wird. Nach etwa zwei Stunden wird das Gestell feierlich ausgegraben. Verwandt sind das irakische Quzi und das omanische Shuwa.",
+  "urrezept": "Gewürztes Fleisch und grob geschnittenes Gemüse werden auf ein mehrstöckiges Metallgestell gelegt, in eine mit glühender Holzkohle ausgelegte Grube (auch Taboon genannt) gesenkt, abgedeckt, mit Sand verschlossen und langsam gegart. Serviert wird mit Reis und Salaten.",
+  "heute": "Ohne Erdgrube gelingt Zarb nur annähernd: im geschlossenen Bräter bei mittlerer Hitze im Ofen, mit etwas geräuchertem Paprika für den Rauchgeschmack. Das echte Raucharoma der Grube lässt sich zu Hause nicht vollständig nachmachen.",
+  "echt_tipps": ["Fleisch über Nacht mit Gewürzen, Zwiebeln und Olivenöl marinieren", "Gemüse in großen Stücken unter das Fleisch legen, es fängt den Saft auf", "Dicht verschlossen garen, damit Dampf und Hitze bleiben", "Für einen Hauch Rauch etwas geräuchertes Paprikapulver – ehrlich gesagt nur ein Ersatz"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.2|kg|Lammschulter oder -keule mit Knochen, in großen Stücken", "1|kg|Hähnchenschenkel", "4|EL|Olivenöl", "2|TL|Baharat", "1|TL|Kurkuma", "1|TL|geräuchertes Paprikapulver", "6|Zehen|Knoblauch, gepresst", "2|Stück|Zwiebeln, in Spalten", "4|Stück|Kartoffeln, halbiert", "3|Stück|Karotten, längs halbiert", "2|Stück|Zucchini, in großen Stücken", "1|Stück|Aubergine, in großen Stücken", "3|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Lamm und Hähnchen mit Öl, Baharat, Kurkuma, Paprika, Knoblauch und 2 TL Salz einreiben und mindestens 4 Stunden, besser über Nacht, kühl marinieren.",
+   "Backofen auf 170 °C vorheizen. Gemüse und Zwiebeln mit restlichem Salz in einen großen Bräter legen.",
+   "Lamm auf das Gemüse setzen, Bräter dicht mit Deckel oder Alufolie verschließen und 2 Stunden garen.",
+   "Hähnchen zugeben, wieder verschließen und 50 Minuten weitergaren.",
+   "Deckel abnehmen und alles bei 220 °C 15 Minuten bräunen.",
+   "Mit Reis, Joghurt und Salat servieren."
+  ],
+  "zeit_min": 210, "schwierigkeit": "mittel",
+  "quellen": ["Jordanian cuisine – Wikipedia (englisch), Abschnitt Zarb|https://en.wikipedia.org/wiki/Jordanian_cuisine", "Quzi – Wikipedia (englisch), Abschnitt Variations|https://en.wikipedia.org/wiki/Quzi"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Jordaniens vor allem Reisenden bekannt."
+ },
+ {
+  "name": "Galayet Bandora (geschmorte Tomaten mit Chili)",
+  "original": "Qalāyet banadūra (قلاية بندورة)",
+  "kurz": "Tomaten, Zwiebeln und scharfe grüne Chilis in viel Olivenöl geschmort und mit warmem Fladenbrot aufgetunkt – Jordaniens einfachstes Lieblingsgericht, oft mit Pinienkernen.",
+  "herkunft": "Galayet Bandora bedeutet „Tomatenpfanne“. Das Gericht ist in der ganzen Levante bekannt, besonders aber in Jordanien und Palästina, weil es schnell geht, wenig kostet und gesund ist. Traditionell wird es zur Olivenernte gekocht und heute gern beim Zelten und auf Ausflügen; König Abdullah II. nannte es 2019 in einem viel zitierten Interview sein Lieblingsgericht. In Restaurants kommen geröstete Pinienkerne darüber; es gibt Varianten mit Hackfleisch, Lamm oder Spiegeleiern.",
+  "urrezept": "Zwiebeln und grüne Chilis werden in Olivenöl glasig gebraten, dann kommen gewürfelte Tomaten und Salz dazu, und alles schmort, bis eine dicke, aber nicht trockene Masse entsteht. Gegessen wird mit Fladenbrot direkt aus der Pfanne.",
+  "heute": "Häufig mit Knoblauch oder Hackfleisch; als Frühstück oft mit Spiegeleiern.",
+  "echt_tipps": ["Reife, aromatische Tomaten – sie sind der Hauptdarsteller", "Mit Olivenöl nicht sparen", "Nicht zu trocken einkochen, das Brot soll noch Soße aufnehmen", "Geröstete Pinienkerne zum Schluss darüberstreuen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|reife Tomaten, gewürfelt", "80|ml|Olivenöl", "1|Stück|Zwiebel, fein gewürfelt", "2|Stück|grüne Chilis (z. B. Jalapeño), gehackt", "2|Zehen|Knoblauch, gehackt (nach Wunsch)", "1|TL|Salz", "2|EL|Pinienkerne", "4|Stück|Fladenbrote"],
+  "portionen": 4,
+  "schritte": [
+   "Olivenöl in einer großen Pfanne erhitzen, Zwiebel und Chilis 5 Minuten glasig braten, Knoblauch kurz mitbraten.",
+   "Tomaten und Salz zugeben und bei mittlerer Hitze 15–20 Minuten schmoren, bis eine dicke, saftige Masse entsteht.",
+   "Pinienkerne in einer trockenen Pfanne goldbraun rösten.",
+   "Galayet mit Pinienkernen bestreuen und mit warmem Fladenbrot direkt aus der Pfanne essen."
+  ],
+  "zeit_min": 30, "schwierigkeit": "leicht",
+  "quellen": ["Qalayet bandora – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Qalayet_bandora", "Jordanian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jordanian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der Levante kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

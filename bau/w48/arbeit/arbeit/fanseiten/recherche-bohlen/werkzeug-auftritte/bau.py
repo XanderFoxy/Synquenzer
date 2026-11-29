@@ -18,6 +18,7 @@ Q_EN_DB = wp('en', 'Dieter Bohlen')
 Q_EN_BS = wp('en', 'Blue System')
 Q_EN_MT = wp('en', 'Modern Talking')
 Q_THOMMY = wp('de', 'Thommys Pop Show', 'Peters Pop Show')
+Q_F1 = wp('de', 'Formel Eins (Fernsehsendung)')
 SL_BS = 'https://www.setlist.fm/setlists/blue-system-43d6df3b.html'
 SL_MT = 'https://www.setlist.fm/setlists/modern-talking-4bd6ffb2.html'
 SL_DB = 'https://www.setlist.fm/setlists/wd-3bd6d090.html'
@@ -47,7 +48,8 @@ for r in json.load(open(os.path.join(R, 'hitparade_treffer.json'), encoding='utf
 
 for r in json.load(open(os.path.join(R, 'wettendass_treffer.json'), encoding='utf-8')):
     m = re.match(r'(Modern Talking|Blue System|Dieter Bohlen)(.*)', r['eintrag'])
-    kue = m.group(1); rest = m.group(2).strip()
+    if m: kue = m.group(1); rest = m.group(2).strip()
+    else: kue = 'Dieter Bohlen'; rest = r['eintrag']  # z. B. „Mark Medlock mit Dieter Bohlen …“
     rolle = r['rolle']
     if r['folge'] == '129': rolle = 'Künstler'  # Tabellenzeile mit Zusatzspalte, Auftritt laut Liste
     stadt = r['ort'].split('||')[0].strip()
@@ -70,9 +72,9 @@ for r in json.load(open(os.path.join(R, 'wettendass_treffer.json'), encoding='ut
 tv += [
     e('1985-01-02', 'Modern Talking', 'TV', 'Tele-Illustrierte (ZDF) – frühe TV-Auftritte mit You’re My Heart, You’re My Soul', quelle='https://www.discogs.com/release/6153478-Modern-Talking-30', beleg='C', titel='You’re My Heart, You’re My Soul', hinweis='Datum nur aus einer Discogs-Inhaltsliste (DVD-Veröffentlichung) und einem Fanforum'),
     e('1985-01-04', 'Modern Talking', 'TV', 'WWF-Club (WDR)', quelle='https://www.discogs.com/release/6153478-Modern-Talking-30', beleg='C', titel='You’re My Heart, You’re My Soul'),
-    e('1985-01-21', 'Modern Talking', 'TV', 'Formel Eins (ARD) – erster Auftritt dort, Moderation Ingolf Lück', ort='Formel Eins', stadt='München', quelle=['https://schmusa.de/modern-talking-debuet-in-der-formel-1-21-01-1985/', 'https://www.youtube.com/watch?v=dRZRHt4Muak'], beleg='B', titel='You’re My Heart, You’re My Soul', hinweis='Studio-Stadt München nach allgemeiner Kenntnis der Sendung, im Beleg nicht genannt'),
+    e('1985-01-21', 'Modern Talking', 'TV', 'Formel Eins (ARD) – erster Auftritt dort, Moderation Ingolf Lück', ort='Bavaria-Film, Studiohalle 10', stadt='Geiselgasteig (bei München)', quelle=['https://schmusa.de/modern-talking-debuet-in-der-formel-1-21-01-1985/', 'https://www.youtube.com/watch?v=dRZRHt4Muak', Q_F1], beleg='B', titel='You’re My Heart, You’re My Soul', hinweis='Aufzeichnungsort der Sendung laut de.wikipedia „Formel Eins“'),
     e(None, 'Modern Talking, Blue System', 'TV', 'Peters Pop Show (ZDF, jährlich vor Weihnachten in der Westfalenhalle aufgezeichnet, bis 1993)', ort='Westfalenhalle', stadt='Dortmund', quelle=Q_THOMMY, beleg='A', datum_text='1980er/1990er, genaue Jahre im Beleg nicht genannt', hinweis='Wikipedia nennt beide als Gäste der Sendung, ohne Jahr. Für Blue System gibt es ein Video „Peters Pop-Show Ende 1991“ (TIDAL) und einen Eintrag Westfalenhalle 16.11.1991 bei concertarchives – ob identisch, ist nicht bestätigt.'),
-    e('1988-04-07', 'Blue System', 'TV', 'Formel Eins', ort='Formel Eins', stadt='München', quelle=SL_BS, beleg='C', hinweis='nur setlist.fm-Auszug'),
+    e('1988-04-07', 'Blue System', 'TV', 'Formel Eins', ort='Bavaria-Film, Studiohalle 10', stadt='Geiselgasteig (bei München)', quelle=[SL_BS, Q_F1], beleg='C', hinweis='Datum nur aus setlist.fm-Auszug'),
     e('1990-02-21', 'Blue System', 'TV', 'Ihr Einsatz, bitte', stadt='Berlin', quelle=SL_BS, beleg='C'),
     e('1990-08-25', 'Blue System', 'TV', 'Start ins Glück', stadt='Berlin', quelle=SL_BS, beleg='C'),
     e(None, 'Blue System', 'TV', 'Elf 99 (DFF-Jugendsendung)', quelle=SL_BS, beleg='D', datum_text='1990/1991 – setlist.fm-Auszüge nennen 25.08.1990, 14.11.1990 und 22.05.1991, Ort teils „Leipzig“', hinweis='widersprüchlich, vor Nutzung auf setlist.fm prüfen'),

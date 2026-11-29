@@ -17,7 +17,7 @@ ZIEL = os.path.join(BASIS, 'amerika-ozeanien.json')
 REIHENFOLGE = ["AG","BS","BB","BZ","CR","DM","DO","SV","GD","GT","HT","HN","JM","CA","CU","MX","NI","PA","KN","LC","VC","TT","US",
                "AR","BO","BR","CL","CO","EC","GY","PY","PE","SR","UY","VE",
                "AU","NZ","FJ","KI","MH","FM","NR","PW","PG","SB","WS","TO","TV","VU"]
-EINHEITEN = {"g","kg","ml","l","EL","TL","Stk","Zehen","Bund","Prise","Blatt","Scheiben","Zweige","Dose","Stange","Handvoll","Pck"}
+EINHEITEN = {"Zehe","g","kg","ml","l","EL","TL","Stk","Zehen","Bund","Prise","Blatt","Scheiben","Zweige","Dose","Stange","Handvoll","Pck"}
 SCHWIER = {"leicht","mittel","anspruchsvoll"}
 MASSSTAB = ("weltberuehmt = true nur, wenn das Gericht unter seinem Namen (oder direkter Übersetzung) auf mehreren Kontinenten "
             "bekannt und außerhalb des Herkunftslandes verbreitet erhältlich ist (Restaurants, Bäckereien, Supermärkte), "
