@@ -8,3 +8,7 @@
 - [ ] (6) Zip
 ## Notizen
 - Start: Fortschrittsdatei angelegt, v2 hat 81 Dateien.
+- Plan + 3 Umbau-Fortschritte gelesen. FEHLT in v2 laut Plan: 10-projekte/{_moc,the-wall-fertig,weihnachtssong,apps-logik-pruefen,alltag-ordnen,zweites-gehirn-v2}.md,
+  20-bereiche/entwicklung/{_moc,ziele,potenzial}.md, 99-system/{pflege,widersprueche,datenschutz-pruefung}.md, 90-archiv/sb1/wissen-verweis.md
+  (40-quellen und 90-archiv/sb1-Fortschritt: laut Auftrag ausgenommen)
+- Werkzeuge: $S/sb2-pruef-werkzeug/

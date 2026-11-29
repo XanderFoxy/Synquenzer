@@ -28,3 +28,13 @@
 - Beard SPQR: S. Fischer 2016, Übers. Ulrike Bischoff, 656 S., 28 €; Fischer TB 2018 ISBN 9783596031344; Fischer Forum 2023 ISBN 9783596709724; Perlentaucher https://www.perlentaucher.de/buch/mary-beard/spqr.html (Welt eher ernüchtert)
 - Mommsen Römische Geschichte: Nobelpreis Literatur 1902 "greatest living master of the art of historical writing, with special reference to his monumental work, A history of Rome" https://www.nobelprize.org/prizes/literature/1902/summary/ ; frei: https://projekt-gutenberg.org/authors/theodor-mommsen/books/roemische-geschichte-erstes-buch ; gutenberg.org Buch 1 https://www.gutenberg.org/ebooks/3060 (dt.)
 - Weeber Alltag im Alten Rom. Ein Lexikon: Artemis (1995, 447 S.), Artemis & Winkler 2000; Rezension: "Standardwerk der Reihe"; Landleben-Band WBG 2012
+- Machiavelli: frei bei gutenberg.org #39816 "Macchiavellis Buch vom Fürsten" (Übers. A. W. Rehberg) https://www.gutenberg.org/ebooks/39816 ; Reclam nicht belegt
+- Tocqueville Über die Demokratie in Amerika: Reclam UB 8077 Auswahl (Hg. J. P. Mayer) https://www.reclam.de/data/media/978-3-15-008077-1.pdf ; Reclam 978-3-15-014189-2 (Vorwort Burckhardt); Vollausgabe Übers. Hans Zbinden (Manesse? nicht belegt)
+- Levitsky/Ziblatt Wie Demokratien sterben: DVA 29.05.2018, Übers. Klaus-Dieter Schmidt, NDR Kultur Sachbuchpreis https://www.penguin.de/buecher/steven-levitsky-wie-demokratien-sterben/ebook/9783641222918
+- Weber PE: frei: SSOAR Volltext GARS Bd.1 (1920) CC0 https://www.ssoar.info/ssoar/handle/document/59864 ; archive.org https://archive.org/details/gesammelteaufstz00webe_0 ; Reclam Hg. Andrea Maurer ISBN 9783150194478; Auszug germanhistorydocs
+- Goffman Wir alle spielen Theater: Piper (Serie Piper 3891), Übers. Peter Weber-Schäfer, Vorwort Dahrendorf, ISBN 978-3-492-23891-5 (2019, 272 S.), ca. 12-14 €
+- Glasenapp Die fünf Weltreligionen: urspr. Die fünf großen Religionen (Diederichs 1951-52), Diederichs Gelbe Reihe 2005, Heyne TB 21319, 11. Aufl.
+- Huston Smith Religions of Man 1958 -> The World's Religions 1991, >2 Mio verkauft, Standard-Collegelehrbuch; dt. "Die sieben großen Religionen der Welt. Eine Wahrheit, viele Wege" (2004, Verlag unklar) https://en.wikipedia.org/wiki/The_World%27s_Religions
+- W. James Vielfalt religiöser Erfahrung: Herms-Übers. Walter 1979; Insel TB 2014 (586 S., Essay Sloterdijk), engl. frei Gutenberg #621 (prüfen)
+- Küng Spurensuche: Piper 1999, 314 S., ISBN 9783492041034, 7-teilige TV-Serie SWR/SF DRS 1999/2000; Herder Werke Bd. 14 2018 https://perlentaucher.de/buch/hans-kueng/spurensuche.html
+- Duden 1, 29. Aufl. 20.08.2024, 1328 S., 35 €, ~151.000 Stichwörter, 3000 neu https://cdn.duden.de/public_files/2024-08/Pressemappe_D1_29_Aufl_digital.pdf
