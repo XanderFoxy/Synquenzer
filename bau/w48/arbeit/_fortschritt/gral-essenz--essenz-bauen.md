@@ -19,3 +19,5 @@ Start: 2026-11-29
 - Nächster Schritt: Prüfbilder ansehen (pruefbilder/gral-428x926-*.png), Feinschliff, Testlauf 2.
 - [x] Prüfbilder angesehen (pruefbilder/kurz/*.png, Skript werkzeug-app/bilder.cjs): Bestenliste, Essenz, Nr. 1, Bücher-Essenz, Kostenlos lesen sehen gut aus. Feinschliff: Bild-Fehler -> Knopf „Foto beim Hersteller“, gold nur für Hersteller/offizielle Seite, Untertitel „Für die meisten das Richtige“, Autor/Jahr kürzer.
 - Nächster Schritt: Testlauf 2 (gesamt), dann Bericht.
+- [x] Testlauf 2: ALLES GRÜN (586 Prüfungen, _test_lauf2.txt), Version 20261129-809830ff. Startdaten: index.json 26 KB (gzip 10 KB), app.js gzip 18 KB, stil.css gzip 7,5 KB. Ab-18-Ausgabe: laut-Presse 55x, 30 Hersteller-Knöpfe, freihand-halterung da, keine Bilder.
+- Nächster Schritt: nur noch Bericht.

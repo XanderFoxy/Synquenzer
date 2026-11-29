@@ -954,3 +954,6 @@ body.mit-weg { padding-bottom: calc(var(--leiste-h) + var(--sicher-u) + 16px + 6
 /* 1.5 Prüfung: Vers-Chips im Dossier bleiben optisch 34 px, die Tippfläche wächst unsichtbar auf 44 px */
 .block .verse-chips a { position: relative; }
 .block .verse-chips a::after { content: ''; position: absolute; left: -3px; right: -3px; top: -5px; bottom: -5px; }
+/* 1.5 Prüfung: Weg-Leiste „Zurück zu …“ bleibt erreichbar, wenn der Sprung (aus Filter, Suche, Thesen) in einem offenen Blatt landet */
+body.mit-weg .rueck { z-index: 42; }
+body.mit-weg .blatt-inhalt { padding-bottom: calc(var(--leiste-h) + var(--sicher-u) + 76px); }

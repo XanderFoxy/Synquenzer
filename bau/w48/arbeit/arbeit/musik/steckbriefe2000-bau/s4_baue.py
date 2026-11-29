@@ -59,7 +59,11 @@ def kandidaten(x, f):
             if not c.get('pos_de') or not c.get('titel'): continue
             q = 'de_disko' if 'Diskografie' in (c.get('url') or '') else 'de'
             anm = c.get('anmerkung') or ''
-            j = c.get('jahr_de') or c.get('jahr'); chartjahr = bool(c.get('jahr_de') or c.get('einstieg')); sortdatum = c.get('einstieg') or c.get('erstveroeff')
+            ev = c.get('erstveroeff')
+            if not ev:
+                m0 = re.search(r'Erstveröffentlichung:?\s*([^/;]+)', anm)
+                ev = de_charts.ev_datum(m0.group(1).strip()) if m0 else None
+            j = c.get('jahr_de') or c.get('jahr'); chartjahr = bool(c.get('jahr_de') or c.get('einstieg')); sortdatum = c.get('einstieg') or ev
             m = re.search(r'Charteinstieg (?:in )?(?:DE|Deutschland)[^:/;\d]*?(\d{4})', anm)
             m2 = re.search(r'Charteinstieg:\s*([^/;]+)', anm)
             if c.get('einstieg'): j = int(c['einstieg'][:4])
