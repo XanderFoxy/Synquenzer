@@ -136,3 +136,9 @@
 - Betrug/Mythos: https://www.mimikama.org/allgemein/eine-reise-in-die-welt-der-freien-energie-wie-spart-man-jhrlich-mehr-als-38741-eur-an-seiner-stromrechnung/
 ## Auto
 - ADAC: Radio/Licht/Lüftung nicht lange ohne Motor; Zigarettenanzünder nicht für hohe Ströme. https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-leer/
+## Reparaturbonus Nachprüfung 29.11.2026 (WebSearch)
+- Berlin: Stand 8.9.2026 laut techzeitgeist: IBB + Senat melden "neue Anträge nicht möglich"; Barzahlung ausgeschlossen (Berliner Kurier). https://www.techzeitgeist.de/berliner-reparaturbonus-reparatur-ohne-zuschuss/
+- DHZ-Übersicht "Bundesweiter Reparaturbonus gescheitert: Das tut sich in den Ländern": https://www.deutsche-handwerks-zeitung.de/bundesweiter-reparaturbonus-gescheitert-das-tut-sich-in-den-laendern-378638/
+- Bayern: kein Landesprogramm; Kommunen (Aschaffenburg, Fürth, Starnberg) fördern (20 % bzw. bis 50 €) – laut DHZ/Handwerksblatt. https://www.handwerksblatt.de/themen-specials/reparieren-statt-wegwerfen/gruene-beantragen-reparaturbonus-fuer-bayern
+- test.de Übersicht Zuschüsse: https://www.test.de/Elektrogeraete-Wo-es-Zuschuesse-fuer-Reparaturen-gibt-6215041-0/
+- AT Geräte-Retter-Prämie Neustart Jänner 2026: https://www.wko.at/ktn/handel/elektro-einrichtungsfachhandel/geraete-retter-praemie-startet-im-jaenner-2026-neu-durch

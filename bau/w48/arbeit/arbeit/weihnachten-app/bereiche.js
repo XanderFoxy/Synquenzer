@@ -448,7 +448,7 @@
       (a.noten && a.noten.length ? '<span>' + ico('i-spielen') + 'Melodie · Noten</span>' : '') + '</span></span></a>';
   }
 
-  // ---------- Kaufknöpfe in Xanders Reihenfolge ----------
+  // ---------- Kaufknöpfe: Original zuerst, dann Compilation ----------
   function kaufKnoepfe(g) {
     if (!g || !g.kaufen || !g.kaufen.length) return '';
     return '<section class="karte kauf-karte"><div class="abschnitt-titel" style="margin-top:0">Original-Aufnahme</div>' +
