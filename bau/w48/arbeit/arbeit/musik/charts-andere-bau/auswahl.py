@@ -1,0 +1,35 @@
+import json,re,collections
+nr1=[x for x in json.load(open('nr1_alle.json')) if x['jahr']>=2000]
+bb=json.load(open('bb_top15.json')); bb26=json.load(open('bb_2026.json'))
+def norm(t): 
+    t=t.lower().replace('’',"'").replace('‘',"'")
+    t=re.sub(r'\(.*?\)','',t); t=re.sub(r'[^a-z0-9äöüß ]','',t); return re.sub(r'\s+',' ',t).strip()
+proJahr=collections.defaultdict(list)
+for x in nr1: proJahr[x['jahr']].append(x)
+basis=[]; weg=[]
+for y in sorted(proJahr):
+    L=sorted(proJahr[y],key=lambda x:(-x['wochen_nr1'],0 if x['de_link'] else 1,x['erst_nr1']))
+    for i,x in enumerate(L):
+        x=dict(x); x['quelle_liste']='DE'; x['rang_im_jahr']=i+1; x['nr1_anzahl_jahr']=len(L)
+        (basis if i<10 else weg).append(x)
+denorm={norm(x['titel']) for x in basis}
+nr1map={norm(x['titel']):x for x in nr1}
+for y in range(2000,2027):
+    kand=bb[str(y)] if y<2026 else [dict(platz=None,**k) for k in bb26 if k['neu_2026']]
+    n=0
+    for k in kand:
+        t=norm(k['titel'])
+        if t in denorm: continue
+        if any(norm(b['titel'])==t and b.get('quelle_liste')=='US' for b in basis): continue
+        basis.append(dict(titel=k['titel'],interpret=k['interpret'],en_link=k.get('en_link'),jahr=y,quelle_liste='US',
+                          us_jahresplatz=k.get('platz'),us_wochen_nr1=k.get('wochen')))
+        if t in nr1map: basis[-1]['de_nr1_auch']=dict(erst_nr1=nr1map[t]['erst_nr1'],wochen_nr1=nr1map[t]['wochen_nr1'],de_link=nr1map[t]['de_link'],interpret=nr1map[t]['interpret'])
+        n+=1
+        if n==5: break
+for i,b in enumerate(basis): b['nr']=i+1
+json.dump(basis,open('lieder_basis.json','w'),ensure_ascii=False,indent=0)
+json.dump(weg,open('nr1_nicht_gewaehlt.json','w'),ensure_ascii=False,indent=0)
+print(len(basis), collections.Counter(b['quelle_liste'] for b in basis), 'weg',len(weg))
+for b in basis:
+    if b['quelle_liste']=='DE': print(b['nr'],b['jahr'],b['titel'],'|',b['interpret'],b['wochen_nr1'],b['de_link'])
+    else: print(b['nr'],b['jahr'],'US',b['us_jahresplatz'],b['titel'],'|',b['interpret'])

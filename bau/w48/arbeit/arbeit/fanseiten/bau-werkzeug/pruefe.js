@@ -128,8 +128,9 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
   if (!off) f('offline: Bereich lädt nicht');
   await page.reload().catch(() => {});
   await page.waitForTimeout(500);
-  const off2 = await page.$$eval('.kachel', x => x.length).catch(() => 0);
-  console.log('offline neu geladen, Kacheln:', off2);
+  await page.waitForFunction(() => !document.getElementById('laedt'), null, { timeout: 5000 }).catch(() => {});
+  const off2 = await page.$$eval('main .karte', x => x.length).catch(() => 0);
+  console.log('offline neu geladen, Karten:', off2);
   if (!off2) f('offline: Seite lädt nach Neuladen nicht');
   await browser.close();
   console.log(fehler.length ? `\n${fehler.length} FEHLER` : '\nALLES OK');

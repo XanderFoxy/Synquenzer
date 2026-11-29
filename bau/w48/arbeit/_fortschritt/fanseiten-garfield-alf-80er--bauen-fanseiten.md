@@ -20,3 +20,5 @@ Datenstruktur analysieren
 - [x] kern/kern.css, kern/kern.js, kern/sw-vorlage.js; themen/*.json + themen/zeichne.py (-> *-buehne.svg, *-icon.svg); bau-werkzeug/icons.js, baue.py
 - [x] Erster Bau ok: python3 -I bau-werkzeug/baue.py <F>  -> garfield/ alf/ achtziger/
 - nächster: Playwright-Prüfung (bau-werkzeug/pruefe.js), Feinschliff
+- [x] bau-werkzeug/pruefe.js läuft (Server: python3 -m http.server 8765 im Fanseiten-Ordner; node pruefe.js http://127.0.0.1:8765/ prueffotos). Stand 03:50: ALLES OK (alle 3 Themen, 3 Formate, Offline ok)
+- nächster: Prüfbilder ansehen, Optik-Feinschliff, PNG-Icons verkleinern

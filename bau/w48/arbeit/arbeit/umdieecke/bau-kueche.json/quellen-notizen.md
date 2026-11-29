@@ -58,3 +58,6 @@
 - Fettbrand (de.wikipedia): Wasser -> Fettexplosion; Deckel auflegen; Brandklasse F; normale Löschdecken oft ungeeignet https://de.wikipedia.org/wiki/Fettbrand
 - Aquafaba (en.wikipedia): Kochwasser von Kichererbsen, ersetzt Eiklar (Schaum) https://en.wikipedia.org/wiki/Aquafaba
 - Linse (de.wikipedia): 25–30 % Eiweiß i. Tr., klein -> kurze Koch-/Einweichzeit; gespalten/geschält https://de.wikipedia.org/wiki/Linse_(Botanik)
+- Strompreis: BDEW Ø Haushalt 2026 bisher 37,0 ct/kWh https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/ ; Neukunden ~32–33 ct (StromAuskunft, Finanztip)
+- Haferflocken (de.wikipedia): geschält, gedämpft, getrocknet, gewalzt; ~10 g/100 g lösliche Ballaststoffe, Glucane https://de.wikipedia.org/wiki/Haferflocken
+- Airfryer Rechnung: Backkartoffeln 1,08 kWh x 0,37 = 0,40 € vs 0,39 kWh x 0,37 = 0,14 €
