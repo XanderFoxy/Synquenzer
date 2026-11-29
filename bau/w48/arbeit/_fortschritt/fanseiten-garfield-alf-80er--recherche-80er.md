@@ -27,3 +27,5 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 - k1.json fertig (7: ALF, Schrecklich nette Familie, Boss, Full House, Cosby, Golden Girls, Wunderbare Jahre). Summe 24.
 - Weiter: k2 (Familienbande, Unser lautes Heim, Cheers, Grieche, Roseanne, Parker Lewis) + sf (TNG, V, Galactica 1980, Unglaubliche Geschichten, Quantum Leap, Twin Peaks) – Streaming-Suchen stehen noch aus.
 - k2.json (6) + sf.json (6) fertig. Summe 36. Weiter: Zeichentrick z1/z2 (19) – Wiki-Texte liegen in wiki/, nur Streaming-Suchen fehlen. Danach DE-Serien de.json (14), dann bau.py (Zusammenführen + Prüfen).
+- z1.json fertig (10: He-Man, She-Ra, Saber Rider, Captain Future, Es war einmal, Gummibären, DuckTales, Schlümpfe, ThunderCats, Chip&Chap). Summe 46.
+- Weiter: z2 (BraveStarr, Transformers, Real Ghostbusters, Turtles, Inspector Gadget, Fraggles, Kwak, Nils, Garfield) – Suchen; dann de.json.
