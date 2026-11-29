@@ -198,7 +198,8 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
         const namen = await caches.keys();
         return { aktiv: !!r.active, namen, u: keys.filter((k) => /daten\/u\//.test(k)).length, orient: keys.some((k) => /orient\.js\?h=/.test(k)), schrift: keys.some((k) => /woff2\?h=/.test(k)) };
       });
-      pruef(sw.aktiv && sw.namen.some((n) => /^koran-1\.2-/.test(n)), `Service Worker 1.2 aktiv (${sw.namen.join(', ')})`);
+      const fassung = await page.evaluate(async () => (await (await fetch('daten/index.json')).json()).fassung);
+      pruef(sw.aktiv && sw.namen.some((n) => n.startsWith(`koran-${fassung}-`)), `Service Worker ${fassung} aktiv (${sw.namen.join(', ')})`);
       pruef(sw.u > 0 && sw.u < 114, `Mushaf-Suren nur nach Bedarf im Cache (${sw.u})`);
       pruef(sw.orient && sw.schrift, 'orient.js und Mushaf-Schrift nach erster Nutzung offline gespeichert');
 
