@@ -31,3 +31,4 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 - Weiter: z2 (BraveStarr, Transformers, Real Ghostbusters, Turtles, Inspector Gadget, Fraggles, Kwak, Nils, Garfield) – Suchen; dann de.json.
 - z2.json fertig (9). Summe 55. Weiter: de.json (14 deutsche Serien; Wiki-Texte liegen schon in wiki/), danach bau.py.
 - de.json fertig (13; Das Boot gestrichen). Summe 68. Weiter: bau.py schreiben (Teile -> achtziger.json, Prüfungen: Pflichtfelder, doppelte ids, URLs, Markennamen-Hinweis), dann Bericht.
+- FERTIG: achtziger.json gebaut (68 Serien, 0 Fehler, alle 68 Wikipedia-Links per API geprüft: wikicheck.py). Nur noch Bericht an Hauptsitzung.
