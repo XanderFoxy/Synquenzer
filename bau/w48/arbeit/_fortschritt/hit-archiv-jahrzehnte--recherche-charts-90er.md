@@ -16,3 +16,6 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - jahr_11_20.txt: 1997, 1998 drin
 - jahr_11_20.txt: 1999 drin -> KOMPLETT 1990-1999 (1999 Reihenfolge weniger sicher)
 - baue_basis.py -> lieder_basis.json (201 Lieder nach Kelly-Fix)
+- de_art.json: 117 bekannte de-Artikel geholt (batch_hole.py, mit en-langlinks). de-Infobox Song: Veröffentlichung, Album; {{Charts|DEU-S|Platz|Wochen}} = DE-Höchstplatz+Wochen
+- such_de.json: Suche fehlender de-Artikel läuft (finde_artikel.py, Log such_de.log)
+- Nächster Schritt: fehlende de-Artikel holen (de_art2.json), dann en-Artikel (en_art.json) für Label/Release; parse_art.py schreiben

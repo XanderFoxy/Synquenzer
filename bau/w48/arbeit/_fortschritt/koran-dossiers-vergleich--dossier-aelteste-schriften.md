@@ -20,3 +20,5 @@ siehe arbeit_aelteste/plan.md
 - Nächster: teil_d.py (Tabellen, Thesen, Korrekturen), bau.py
 - teil_d.py + bau.py geschrieben; JSON erzeugt: religion/v2/dossiers-neu/aelteste_schriften.json
 - Nächster: Prüfung (JSON-Schema wie andere Dossiers, Verse gültig, Wikipedia-URLs per curl, Fakten-Gegenlese)
+- Prüfung 1: Verse alle gültig; 2 tote Wikipedia-Links ersetzt; quran.com-Bereichslinks auf Einzelverse umgestellt. JSON neu gebaut.
+- Nächster: inhaltliche Gegenlese (Doppelungen zu entstehung/vorlaeufer/struktur, heikle Formulierungen), dann Bericht
