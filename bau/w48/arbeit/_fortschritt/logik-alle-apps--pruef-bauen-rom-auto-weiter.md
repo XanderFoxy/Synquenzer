@@ -5,3 +5,6 @@ Sicherungen vor Gegenprüfung: .sicherung/rom-vor-gegenpruefung/rom.tar, .sicher
 Achtung: in weltkueche/daten/neu und _bau_sued_gb_wiki arbeitet parallel ein Recherche-Agent – dort nichts anfassen.
 ## Nächster Schritt
 Rom app.js Quiz/Zeitreise/Karten lesen, Fehlerfälle nachspielen.
+- ERLEDIGT Rom Gegenprobe (gegen-rw/rom_gegen.js): Quiz ok (Doppeltipp, Weiter-Doppeltipp, hidden, Reload Antwort/Frage, Longtasks 4x keine).
+  BEFUND+BEHOBEN Rom app.js: (a) Zeitreise-Runde ging bei Seiten-Wegwurf verloren -> jetzt in sessionStorage roma-laufend {art:'zr'}; (b) Ziehen ohne pointerup (Unterbrechung) ließ Karte hängen -> visibilitychange/lostpointercapture legt ab.
+- Nächster Schritt: Rom bauen (FASSUNG bleibt 2? nein -> 3), pruefung.js; dann Weltküche.
