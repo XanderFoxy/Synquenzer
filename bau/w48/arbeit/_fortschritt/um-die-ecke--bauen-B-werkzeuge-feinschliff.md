@@ -22,3 +22,4 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/app/  (Bausteine: .../umdieecke/b
 - 06:00 Baustein 3 FERTIG: bau-app/stil-b.css, bau-app/bau-b.py (baut ALLES aus bau-app/vorher/: app.js via patch-b-app.py, stil.css+stil-b.css, motive.js +buch/rechner, index.html +Fuß Spende, sw.js ude-2). node --check ok.
   Neu bauen: python3 bau-app/werkzeuge.py (Daten) und python3 bau-app/bau-b.py (Code).
 - Nächster: bau-app/test-b.cjs schreiben + laufen lassen, Prüfbilder ansehen
+- 06:10 test-b.cjs: 3 Größen x 7 Schritte ALLES OK (Finder Draht biegen->Büroklammer, Rechner 819/983/227/324/180 €, Teilen+Kopieren, #k01/#kniff-z15, 19 Erzählkarten, 14 Bücher). Nächster: A-Test erneut, Prüfbilder ansehen

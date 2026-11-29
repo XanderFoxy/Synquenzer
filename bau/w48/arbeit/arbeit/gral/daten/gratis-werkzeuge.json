@@ -2268,6 +2268,345 @@
    ],
    "sicherheit": "teilweise",
    "neu_pruefen": "2027-01 (Modelle bei Duck.ai und ChatGPT wechseln alle paar Monate)"
+  },
+  {
+   "id": "pdf-bearbeiten",
+   "name": "PDF bearbeiten (zusammenfügen, verkleinern, unterschreiben, umwandeln)",
+   "warum_wichtig": "Bewerbungsunterlagen zu einer Datei machen, ein zu großes PDF für die Mail verkleinern, ein Formular ausfüllen und unterschreiben, Seiten drehen oder löschen: PDF-Aufgaben kommen ständig. Dafür braucht niemand ein Abo.",
+   "gral": {
+    "produkt": "PDF24 Tools",
+    "hersteller": "Geek Software GmbH (Berlin)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "komplett gratis, werbefinanziert, Stand Nov 2026",
+    "warum": "Über 30 PDF-Werkzeuge in einer deutschen Seite: zusammenfügen, teilen, komprimieren, drehen, Seiten sortieren, unterschreiben, schwärzen, Text erkennen (OCR), in Word/Bild umwandeln und zurück. Ohne Konto und ohne die üblichen „2 Dateien pro Tag“-Grenzen der Konkurrenz. Hochgeladene Dateien werden laut Anbieter innerhalb einer Stunde automatisch gelöscht.",
+    "einzigartig": {
+     "was_nur_er_kann": "Der ganze PDF-Werkzeugkasten ohne Konto und ohne Tages- oder Dateigrenzen – von einem deutschen Anbieter, dazu eine Offline-Fassung für Windows.",
+     "gegenueber": "Smallpdf und iLovePDF begrenzen Gratis-Nutzer (Anzahl bzw. Dateigröße) und drängen zum Konto.",
+     "beleg": "PDF24-FAQ und Nutzungsbedingungen (gratis, Löschung nach 1 Stunde, verschlüsselte Übertragung); Born City zu PDF24 Creator (offline)."
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "ja",
+    "datenschutz_hinweis": "Dateien werden auf PDF24-Server geladen und laut Anbieter nach 1 Stunde gelöscht. Für Steuerbescheide, Ausweise, Arztbriefe lieber die Offline-Fassung (PDF24 Creator) oder BentoPDF nutzen.",
+    "plattform": "Browser (alle Geräte), Windows-Programm",
+    "link": "https://tools.pdf24.org/de/",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://tools.pdf24.org/de/"
+     },
+     {
+      "shop": "FAQ",
+      "url": "https://tools.pdf24.org/en/faq"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "iLovePDF",
+    "hersteller": "iLovePDF (Spanien)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Grenzen, Stand Nov 2026; Premium im Abo",
+    "warum": "Sehr übersichtlich, mit guten Apps für iPhone und Android und Verbindung zu Google Drive und Dropbox. Ohne Konto nutzbar; mit kostenlosem Konto lassen sich Ergebnisse speichern und mehr Aufgaben erledigen. Gratis-Dateien bis 100 MB.",
+    "einzigartig": {
+     "was_nur_er_kann": "Gleiche Werkzeuge auf Handy, Desktop und Browser mit Cloud-Anbindung – am Handy bequemer als PDF24.",
+     "gegenueber": "PDF24 hat keine eigene Handy-App; Smallpdf begrenzt gratis stärker (aus_wissen).",
+     "beleg": "Born City (Gratis-Grenze 100 MB); Rest aus_wissen."
+    },
+    "login_noetig": "optional",
+    "kostenlos_umfang": "Grundwerkzeuge gratis, Dateien bis 100 MB, Zahl der Aufgaben begrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "nein (Premium-Hinweise)",
+    "datenschutz_hinweis": "EU-Anbieter; Dateien werden nach der Verarbeitung gelöscht (laut Anbieter, aus_wissen).",
+    "plattform": "Browser, App (iPhone/Android), Windows, Mac",
+    "link": "https://www.ilovepdf.com/de",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://www.ilovepdf.com/de"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "BentoPDF",
+    "hersteller": "BentoPDF (Open Source, AGPL-3.0)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis, Open Source, Stand Nov 2026",
+    "warum": "Über 100 PDF-Werkzeuge, die komplett im Browser rechnen – die Datei wird nie hochgeladen. Sieht aus wie ein normaler Online-Dienst, verhält sich aber wie ein Programm auf dem eigenen Gerät. Damit kann man auch Steuerunterlagen oder Arztbriefe bedenkenlos zusammenfügen oder verkleinern.",
+    "einzigartig": {
+     "was_nur_er_kann": "Online-Komfort ohne Upload: alle Schritte laufen per WebAssembly im eigenen Browser.",
+     "gegenueber": "PDF24, iLovePDF, Smallpdf und Adobe verarbeiten Dateien auf ihren Servern.",
+     "beleg": "It's FOSS (lokale Verarbeitung im Browser), heise zu BentoPDF 1.0, GitHub-README (100+ Werkzeuge, AGPL)."
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Dateien bleiben im Browser. Sehr große PDFs können den Browser bremsen.",
+    "plattform": "Browser (am besten PC/Tablet)",
+    "link": "https://bentopdf.com",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://bentopdf.com"
+     },
+     {
+      "shop": "Quellcode",
+      "url": "https://github.com/alam00000/bentopdf"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "PDF24 Creator",
+     "wofuer": "die Offline-Fassung für Windows: alles ohne Upload",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt",
+     "wasserzeichen": "nein",
+     "werbung": "nein (aus_wissen)",
+     "datenschutz_hinweis": "offline.",
+     "plattform": "Windows",
+     "link": "https://www.pdf24.org/de/",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "belegt"
+    },
+    {
+     "produkt": "Eingebaut: iPhone-Dateien-App und Mac-Vorschau",
+     "wofuer": "unterschreiben, markieren, Seiten zusammenfügen, Dokumente scannen – ohne App",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "auf dem Gerät.",
+     "plattform": "iPhone, iPad, Mac",
+     "link": "https://support.apple.com/de-de/guide/preview/welcome/mac",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "Stirling PDF",
+     "wofuer": "für Vereine/Firmen: PDF-Werkzeugkasten auf dem eigenen Server (Docker)",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt (Open Source; Enterprise-Fassung kostet)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "läuft auf eigener Hardware.",
+     "plattform": "eigener Server/PC",
+     "link": "https://github.com/Stirling-Tools/Stirling-PDF",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "belegt"
+    }
+   ],
+   "worauf_achten": [
+    "Vertrauliches (Steuer, Gesundheit, Ausweis) nur mit Werkzeugen bearbeiten, die lokal rechnen: BentoPDF, PDF24 Creator, iPhone/Mac eingebaut.",
+    "Schwärzen richtig machen: echte Schwärzungs-Funktion nutzen, nicht nur schwarze Kästen drüberlegen – sonst bleibt der Text kopierbar.",
+    "Verkleinern: Stufe „mittel“ reicht für Mails meist; „stark“ macht Scans unleserlich."
+   ],
+   "vermeiden": [
+    "Adobe-Acrobat- oder PDF-Editor-Probeabos, die sich nach 7 Tagen in Jahresabos verwandeln.",
+    "Unbekannte „PDF Converter“-Seiten aus Suchanzeigen – teils mit Schadsoftware oder Abo-Fallen."
+   ],
+   "quellen": [
+    {
+     "titel": "PDF24 Tools – FAQ",
+     "url": "https://tools.pdf24.org/en/faq",
+     "art": "hersteller"
+    },
+    {
+     "titel": "PDF24 – Nutzungsbedingungen",
+     "url": "https://www.pdf24.org/de/terms",
+     "art": "hersteller"
+    },
+    {
+     "titel": "PDF24 Creator: kostenlos PDFs bearbeiten und offline halten (Born City)",
+     "url": "https://borncity.com/news/pdf24-creator-kostenlos-pdfs-bearbeiten-und-vertrauliche-dateien-offline-halten/",
+     "art": "presse"
+    },
+    {
+     "titel": "iLovePDF begrenzt Dateien auf 100 MB (Born City)",
+     "url": "https://borncity.com/news/ilovepdf-das-kostenlose-online-tool-begrenzt-dateien-auf-100-megabyte/",
+     "art": "presse"
+    },
+    {
+     "titel": "BentoPDF handles PDFs locally (It's FOSS)",
+     "url": "https://itsfoss.com/bentopdf/",
+     "art": "test"
+    },
+    {
+     "titel": "BentoPDF 1.0.0 veröffentlicht (heise)",
+     "url": "https://heise.de/-10793260",
+     "art": "presse"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06"
+  },
+  {
+   "id": "praesentation",
+   "name": "Präsentation erstellen",
+   "warum_wichtig": "Referat, Vereinsversammlung, Kundentermin, Familienfeier-Diashow: Folien braucht fast jeder irgendwann. Gratis gibt es hervorragende Programme – und KI-Helfer, die aus Stichpunkten in einer Minute einen ersten Entwurf machen.",
+   "gral": {
+    "produkt": "Google Präsentationen",
+    "hersteller": "Google",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Google-Konto, Stand Nov 2026",
+    "warum": "Unbegrenzt viele Präsentationen, im Browser und als App, gemeinsames Bearbeiten in Echtzeit (ideal für Gruppenreferate), Vorlagen, Export als PowerPoint oder PDF, Präsentieren direkt vom Handy. Läuft auf jedem Gerät, wer ein Android-Handy oder Gmail hat, hat schon ein Konto.",
+    "einzigartig": {
+     "was_nur_er_kann": "Mehrere Leute arbeiten gleichzeitig an denselben Folien, unbegrenzt und gratis, auf jedem Gerät.",
+     "gegenueber": "PowerPoint im Browser braucht ein Microsoft-Konto und hat gratis weniger Funktionen; Keynote nur auf Apple-Geräten voll.",
+     "beleg": "Gamma-Ratgeber „Which AI presentation tools have free versions“ (Google Slides: unbegrenzt, ohne KI-Erzeugung); Funktionsumfang aus_wissen."
+    },
+    "login_noetig": "ja",
+    "kostenlos_umfang": "unbegrenzt (Speicher teilt sich die 15 GB des Google-Kontos)",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Folien liegen in Google Drive. Freigabe-Links sorgfältig setzen („Nur eingeladene Personen“).",
+    "plattform": "Browser, App (iPhone/Android)",
+    "link": "https://slides.google.com",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://slides.google.com"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Canva (Free) – Präsentationen",
+    "hersteller": "Canva (Australien)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Konto, Stand Nov 2026; Pro ca. 12–18 $/Monat je nach Quelle",
+    "warum": "Tausende schön gestaltete Vorlagen, Fotos, Symbole und Animationen per Ziehen und Ablegen – die Folien sehen sofort professionell aus. Im Gratis-Tarif dazu KI-Funktionen mit rund 20 Nutzungen im Monat. Export als PDF, PowerPoint oder Video.",
+    "einzigartig": {
+     "was_nur_er_kann": "Designer-Vorlagen und Bildmaterial in riesiger Menge, gratis und ohne Gestaltungskenntnisse.",
+     "gegenueber": "Google Präsentationen sieht ohne Mühe eher schlicht aus; Gamma erzeugt schneller, aber mit Wasserzeichen.",
+     "beleg": "Gamma-Ratgeber (Canva Free: 20 KI-Nutzungen im Monat); Pro-Preis je Quelle verschieden (stylefactory, Okt-2026-Test)."
+    },
+    "login_noetig": "ja",
+    "kostenlos_umfang": "Editor und viele Vorlagen unbegrenzt; KI-Funktionen ca. 20-mal im Monat; Pro-Elemente (Kronen-Symbol) nur mit Abo",
+    "wasserzeichen": "nur auf Pro-Elementen",
+    "werbung": "nein (Pro-Hinweise)",
+    "datenschutz_hinweis": "Inhalte liegen in der Canva-Cloud.",
+    "plattform": "Browser, App (iPhone/Android, Windows, Mac)",
+    "link": "https://www.canva.com/de_de/praesentationen/",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://www.canva.com/de_de/praesentationen/"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Gamma (Free)",
+    "hersteller": "Gamma (USA)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Konto, Stand Nov 2026; Plus ca. 12 $/Monat",
+    "warum": "Stichpunkte oder einen Text einfügen – Gamma baut daraus in etwa einer Minute ein komplettes Folien-Deck mit Layout, Bildern und Gliederung. Perfekt für den ersten Entwurf, den man dann anpasst. Ehrlich: Die 400 Credits gibt es einmalig zum Start, nicht jeden Monat; Gratis-Decks tragen „Made with Gamma“ und sind auf 10 Folien pro Erzeugung begrenzt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ganzes Präsentations-Layout aus einem Text in einer Minute – statt Folie für Folie.",
+     "gegenueber": "Google Präsentationen und Canva helfen bei einzelnen Folien, bauen aber selten ein ganzes Deck aus Text.",
+     "beleg": "Krea-Blog und eesel (2026): 400 einmalige Credits, „Made with Gamma“-Wasserzeichen, 10 Karten je Erzeugung; PowerPoint-Export gratis widersprüchlich."
+    },
+    "login_noetig": "ja",
+    "kostenlos_umfang": "400 Credits einmalig beim Start, bis 10 Folien je Erzeugung",
+    "wasserzeichen": "ja („Made with Gamma“)",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Texte gehen an Gamma und KI-Partner (USA) – keine vertraulichen Firmenzahlen.",
+    "plattform": "Browser",
+    "link": "https://gamma.app",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://gamma.app"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "LibreOffice Impress",
+     "wofuer": "PowerPoint-Ersatz zum Installieren, offline, ohne Konto",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt (Open Source)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "offline.",
+     "plattform": "Windows, Mac, Linux",
+     "link": "https://de.libreoffice.org",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "Keynote",
+     "wofuer": "Apple: sehr schöne Übergänge, gratis auf iPhone, iPad, Mac",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "lokal, optional iCloud.",
+     "plattform": "iPhone, iPad, Mac (Browser über iCloud)",
+     "link": "https://www.apple.com/de/keynote/",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "PowerPoint für das Web",
+     "wofuer": "das Original im Browser, mit Microsoft-Konto gratis",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "Grundfunktionen gratis, Copilot-KI nur im Abo (aus_wissen)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "OneDrive-Speicher.",
+     "plattform": "Browser, App",
+     "link": "https://www.microsoft.com/de-de/microsoft-365/powerpoint",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    }
+   ],
+   "worauf_achten": [
+    "Wenig Text, große Bilder: lieber 6 Wörter pro Folie als 6 Zeilen.",
+    "Bilder mit Rechten: Vorlagen-Bilder aus Canva/Google sind meist frei nutzbar, Bilder aus der Google-Suche nicht.",
+    "Für Abgaben als PDF exportieren – dann sieht es überall gleich aus."
+   ],
+   "vermeiden": [
+    "KI-Folien ungeprüft halten: Gamma & Co. erfinden manchmal Zahlen.",
+    "Präsentations-Apps mit Abo-Pflicht nach dem ersten Export."
+   ],
+   "quellen": [
+    {
+     "titel": "Which AI presentation tools have free versions (Gamma-Ratgeber)",
+     "url": "https://gamma.app/explore/content/guides/which-ai-presentation-tools-have-free-versions",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Is Gamma AI free? Pricing and alternatives in 2026 (Krea)",
+     "url": "https://www.krea.ai/blog/is-gamma-ai-free-pricing-and-alternatives-in-2026",
+     "art": "test"
+    },
+    {
+     "titel": "Gamma pricing in 2026 (eesel)",
+     "url": "https://www.eesel.ai/en/blog/gamma-pricing",
+     "art": "test"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-06"
   }
  ]
 }

@@ -4,7 +4,7 @@ Teile: (1) Entscheidungsbäume (2) Typische Fehler 80er/90er (3) Ersatzteile/Nac
 
 ## Stand
 - [x] Ordner + Fortschrittsdatei angelegt (Start, keine Vorarbeit vorhanden)
-- [ ] Quellen recherchieren (Zwischenergebnis: daten/_quellen.md)
+- [~] Quellen recherchieren: _quellen.md hat Löten, Elkos, Batterie, Leitgummi, CCFL, Floppy, EPROM, Repair-Cafe, Recht, Display, FPGA, Platinen, Potis. Fehlt: Flachband, ESD/Sicherheit, 3D-Druck, Werkzeugpreise, Laufwerk Riemen, Foren
 - [ ] Teil 1 Bäume -> daten/_teil1.json
 - [ ] Teil 2 -> daten/_teil2.json
 - [ ] Teil 3 -> daten/_teil3.json
