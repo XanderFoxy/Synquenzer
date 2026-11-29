@@ -578,10 +578,18 @@ SYMBOLE = [
     (r'mode', 'buegel'), (r'buech|buch', 'buch'), (r'film|serie|doku', 'film'), (r'instrument|besonder', 'stern'),
     (r'spar', 'muenze'), (r'technik', 'stecker'),
 ]
-REIHENFOLGE = ['technik', 'musik-hardware', 'musik-software', 'foto-video', 'vr-ar', 'apps', 'kueche', 'alltag-werkzeug',
-               'gesundheit', 'ernaehrung-fitness', 'genuss', 'mode-individuell', 'besondere-instrumente', 'filme-doku',
-               'buecher-deutsch', 'buecher-weltliteratur', 'buecher-natur-technik', 'umdenker-technik', 'umdenker-musik',
-               'spartipps']
+# Gruppen auf der Startseite – Reihenfolge nach allgemeinem Nutzen (Alltag zuerst, Spezielles später)
+GRUPPEN = [
+    ('Technik und Medien', ['technik', 'foto-video', 'vr-ar', 'apps']),
+    ('Kostenlos', ['gratis-werkzeuge', 'sprachen-gratis']),
+    ('Zuhause und Alltag', ['kueche', 'alltag-werkzeug', 'spartipps', 'mode-individuell']),
+    ('Gesundheit und Genuss', ['gesundheit', 'ernaehrung-fitness', 'genuss']),
+    ('Filme und Bücher', ['filme-doku', 'buecher-weltliteratur', 'buecher-deutsch', 'buecher-sachbuch-bestseller',
+                          'buecher-natur-technik', 'buecher-geist-gesellschaft', 'buecher-praxis']),
+    ('Musik', ['musik-hardware', 'musik-software', 'besondere-instrumente']),
+    ('Umdenker', ['umdenker-technik', 'umdenker-musik']),
+]
+REIHENFOLGE = [i for _, ids in GRUPPEN for i in ids]
 EINZIG_LABEL = [
     (r'buech|buch', 'Das hat nur dieses Buch'), (r'film|serie|doku', 'Das hat nur dieser Titel'),
     (r'^apps|musik-soft', 'Das kann nur dieses Programm'),
@@ -655,6 +663,124 @@ def vr_frage_von(v):
     return x
 
 
+def essenz_von(e, b):
+    """Startkarte eines Bereichs aus daten/_essenz.json – defensiv, nur geprüfte Felder."""
+    if not isinstance(e, dict):
+        return None
+    p = e.get('produkt') if isinstance(e.get('produkt'), dict) else {}
+    name = s(p.get('name'), 300)
+    if not name:
+        return None
+    x = {'produkt': name}
+    h = s(p.get('hersteller'), 200)
+    if h:
+        x['hersteller'] = h
+    kid = slug(p.get('kategorie_id')) if s(p.get('kategorie_id')) else ''
+    kat = next((k for k in b['kategorien'] if k['id'] == kid), None)
+    if kat:
+        x['k'] = kid
+        x['kn'] = kat['name']
+    elif s(p.get('kategorie')):
+        x['kn'] = s(p.get('kategorie'), 200)
+    w = s(p.get('begruendung'), 900)
+    if w:
+        x['warum'] = w
+    if kat:
+        n = norm_such(name)
+        pl = next((q for q in kat['plaketten'] if norm_such(q['produkt'])[:14] == n[:14]), None)
+        if pl:
+            if 'preis' in pl:
+                x['preis'] = pl['preis']
+            if pl.get('preis_hinweis'):
+                x['preis_hinweis'] = pl['preis_hinweis']
+            if pl.get('links'):
+                x['links'] = pl['links'][:4]
+    f = e.get('foto')
+    if isinstance(f, dict):
+        u = url_ok(f.get('url'))
+        lizenz = s(f.get('lizenz'), 120)
+        if u and lizenz and urlsplit(u).netloc.lower() in FREIE_BILDHOSTS:
+            bild = {'u': u, 'lizenz': lizenz, 'urheber': s(f.get('urheber'), 200) or 'unbekannt',
+                    'seite': url_ok(f.get('quelle_seite')), 'lizenz_u': url_ok(f.get('lizenz_url')), 'zeigt': s(f.get('zeigt'), 300)}
+            x['bild'] = {k: v for k, v in bild.items() if v}
+    fl = url_ok(e.get('hersteller_foto_link'))
+    if fl:
+        x['foto_link'] = fl
+    g = e.get('guenstigste_quelle')
+    if isinstance(g, dict) and s(g.get('wo')):
+        q = {'wo': s(g.get('wo'), 300), 'stand': s(g.get('stand'), 300), 'u': url_ok(g.get('link'))}
+        z = zahl(g.get('preis_ca_eur'))
+        if z is not None and z >= 0:
+            q['preis'] = z
+        x['quelle'] = {k: v for k, v in q.items() if v not in ('', None)}
+    su = e.get('spar_umweg')
+    if isinstance(su, dict) and s(su.get('text')):
+        q = {'text': s(su.get('text'), 1200), 'ersparnis': s(su.get('ersparnis'), 300), 'u': url_ok(su.get('quelle')),
+             'belegt': s(su.get('belegt'), 300)}
+        x['spar'] = {k: v for k, v in q.items() if v}
+    wd = s(e.get('wie_es_dazu_kam'), 2500)
+    if wd:
+        x['herkunft'] = wd
+    ak = []
+    for a in e.get('aehnliche_konzepte') if isinstance(e.get('aehnliche_konzepte'), list) else []:
+        if isinstance(a, dict) and s(a.get('name')):
+            ak.append([s(a.get('name'), 200), s(a.get('satz'), 400)])
+    if ak:
+        x['aehnlich'] = ak[:10]
+    return x
+
+
+def essenz_kurz(x):
+    """Kurzform für die Bestenliste auf der Startseite (klein halten, steht in index.json)."""
+    k = {'p': x['produkt']}
+    if x.get('k'):
+        k['k'] = x['k']
+    if x.get('warum'):
+        w = x['warum']
+        k['w'] = w if len(w) <= 200 else w[:197].rsplit(' ', 1)[0] + ' …'
+    if 'preis' in x:
+        k['pr'] = x['preis']
+    sp = (x.get('spar') or {}).get('ersparnis', '')
+    if sp:
+        sp = re.split(r';\s*', sp, 1)[0]
+        k['sp'] = sp if len(sp) <= 90 else sp[:87].rsplit(' ', 1)[0] + ' …'
+    return k
+
+
+def buecher_von(d, bereiche):
+    """buecher-index.json: Start-Auswahl (Bücher-Essenz) und gemeinfreie Werke zum Kostenlos-Lesen."""
+    def ziel(datei, kat):
+        bid = slug(os.path.splitext(s(datei, 120))[0]) if s(datei) else ''
+        b = bereiche.get(bid)
+        if not b or b['ab18']:
+            return '', '', ''
+        kid = slug(kat) if s(kat) else ''
+        k = next((x for x in b['kategorien'] if x['id'] == kid), None)
+        return (bid, kid, k['name']) if k else (bid, '', '')
+    auswahl = []
+    for e in d.get('start_auswahl') if isinstance(d.get('start_auswahl'), list) else []:
+        if not isinstance(e, dict) or not s(e.get('titel')):
+            continue
+        bid, kid, kn = ziel(e.get('datei'), e.get('kategorie'))
+        x = {'r': zahl(e.get('rang')) or len(auswahl) + 1, 't': s(e.get('titel'), 200), 'a': s(e.get('autor'), 160),
+             'j': s(e.get('jahr'), 80), 'w': s(e.get('warum_kurz'), 300), 'b': bid, 'k': kid,
+             'u': url_ok(e.get('kostenlos_url')) if e.get('gemeinfrei') is True else ''}
+        auswahl.append({k: v for k, v in x.items() if v not in ('', None)})
+    auswahl.sort(key=lambda x: x['r'])
+    frei = []
+    for e in d.get('gemeinfrei_kostenlos') if isinstance(d.get('gemeinfrei_kostenlos'), list) else []:
+        if not isinstance(e, dict) or not s(e.get('titel')):
+            continue
+        u = url_ok(e.get('url'))
+        if not u:
+            continue
+        bid, kid, kn = ziel(e.get('datei'), e.get('kategorie'))
+        x = {'t': s(e.get('titel'), 200), 'a': s(e.get('autor'), 160), 's': s(e.get('sprache'), 40), 'u': u,
+             'h': s(e.get('hinweis'), 400), 'b': bid, 'k': kid, 'kn': kn, 'g': 1 if e.get('link_geprueft') is True else 0}
+        frei.append({k: v for k, v in x.items() if v not in ('', None)})
+    return auswahl[:20], frei
+
+
 def norm_such(t):
     t = t.lower().replace('ä', 'ae').replace('ö', 'oe').replace('ü', 'ue').replace('ß', 'ss')
     t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode()
@@ -681,6 +807,7 @@ def main():
     except Exception:
         verlauf = {}
     bereiche = {}
+    sonder = {}  # Dateien ohne Kategorien, die eigens gelesen werden
     for pfad in sorted(glob.glob(os.path.join(QUELLE, '*.json'))):
         name = os.path.basename(pfad)
         try:
@@ -688,6 +815,9 @@ def main():
                 d = json.load(fh)
         except Exception as e:
             warn(f'{name}: nicht lesbar ({e.__class__.__name__}) – übersprungen')
+            continue
+        if name in ('_essenz.json', 'buecher-index.json'):
+            sonder[name] = d if isinstance(d, dict) else {}
             continue
         if not isinstance(d, dict) or not isinstance(d.get('kategorien'), list):
             warn(f'{name}: keine Liste „kategorien“ – übersprungen')
@@ -737,6 +867,11 @@ def main():
             for k in kats:
                 if k['id'] not in alt_ids:
                     vorhanden['kategorien'].append(k)
+            neue_hinweise = [h for h in b['hinweise'] if h not in vorhanden['hinweise']]
+            if neue_hinweise:
+                vor = {k['name'].split(': ', 1)[0] for k in kats if ': ' in k['name']}
+                titel_h = f'Hinweise zu {vor.pop()}' if len(vor) == 1 and all(': ' in k['name'] for k in kats) else 'Weitere Hinweise'
+                vorhanden['extras'] = (vorhanden['extras'] + [{'titel': titel_h, 'punkte': neue_hinweise}])[:12]
             warn(f'{name}: mit gleichnamigem Bereich {vorhanden["id"]} zusammengeführt')
             continue
         bereiche[bid] = b
@@ -748,6 +883,24 @@ def main():
         vorne = b['id'].split('-')[0]
         nachbarn = [i for i, x in enumerate(REIHENFOLGE) if x.split('-')[0] == vorne]
         return ((max(nachbarn) + 0.5) if nachbarn else 100, b['name'].lower())
+
+    # Essenz je Bereich (nur sichtbare Bereiche; Ab 18 hat bewusst keine)
+    ess = sonder.get('_essenz.json', {})
+    for e in ess.get('bereiche') if isinstance(ess.get('bereiche'), list) else []:
+        bid = slug(e.get('bereich_id')) if isinstance(e, dict) and s(e.get('bereich_id')) else ''
+        b = bereiche.get(bid)
+        if not b or b['ab18']:
+            warn(f'_essenz.json: Bereich {bid or "?"} unbekannt – übersprungen')
+            continue
+        x = essenz_von(e, b)
+        if x:
+            b['essenz'] = x
+        else:
+            warn(f'_essenz.json: {bid} ohne Produkt – übersprungen')
+    ohne = [b['id'] for b in bereiche.values() if not b['ab18'] and not b.get('essenz')]
+    if ohne:
+        warn('ohne Essenz-Karte: ' + ', '.join(ohne))
+    buch_auswahl, buch_frei = buecher_von(sonder.get('buecher-index.json', {}), bereiche)
 
     sichtbar = sorted([b for b in bereiche.values() if not b['ab18']], key=ordnung)
     versteckt = sorted([b for b in bereiche.values() if b['ab18']], key=lambda b: b['name'].lower())
@@ -763,7 +916,9 @@ def main():
 
     def bereich_datei(b, ordner):
         nonlocal vr_frage
-        aus = {k: b[k] for k in ('id', 'name', 'titel', 'unter', 'stand', 'art', 'symbol', 'einzig', 'hinweise', 'beschreibung', 'extras', 'kategorien') if b.get(k) not in (None, '', [])}
+        aus = {k: b[k] for k in ('id', 'name', 'titel', 'unter', 'stand', 'art', 'symbol', 'einzig', 'hinweise', 'beschreibung', 'extras', 'essenz', 'kategorien') if b.get(k) not in (None, '', [])}
+        if b['id'].startswith('buecher-') and buch_frei:
+            aus['frei'] = True
         if b['ab18']:
             aus['ab18'] = True
         if b.get('vr_frage'):
@@ -778,9 +933,12 @@ def main():
         return [p.get('preis') for p in k['plaketten'][:3]]
 
     def eintrag(b, h, groesse):
-        return {'id': b['id'], 'name': b['name'], 'titel': b['titel'], 'unter': b['unter'], 'stand': b['stand'],
-                'symbol': b['symbol'], 'anzahl': len(b['kategorien']), 'geprueft': b['geprueft'],
-                'datei': f'daten/{"a" if b["ab18"] else "b"}/{b["id"]}.json?v={h}', 'kb': round(groesse / 1024)}
+        x = {'id': b['id'], 'name': b['name'], 'titel': b['titel'], 'unter': b['unter'], 'stand': b['stand'],
+             'symbol': b['symbol'], 'anzahl': len(b['kategorien']), 'geprueft': b['geprueft'],
+             'datei': f'daten/{"a" if b["ab18"] else "b"}/{b["id"]}.json?v={h}', 'kb': round(groesse / 1024)}
+        if b.get('essenz'):
+            x['e'] = essenz_kurz(b['essenz'])
+        return x
 
     index_bereiche = []
     suche = []
@@ -819,8 +977,25 @@ def main():
     such_text = json_kompakt({'v': 1, 'e': suche})
     such_h = hashlib.sha1(such_text.encode()).hexdigest()[:10]
     schreibe(os.path.join(AUS, 'suche.json'), such_text)
-    index = {'v': 1, 'gebaut': HEUTE, 'stand': ', '.join(stand), 'bereiche': index_bereiche, 'neu': neu_liste,
+    frei_text = json_kompakt({'v': 1, 'e': buch_frei})
+    frei_h = hashlib.sha1(frei_text.encode()).hexdigest()[:10]
+    schreibe(os.path.join(AUS, 'buecher-frei.json'), frei_text)
+    sicht_ids = {b['id'] for b in sichtbar}
+    gruppen = []
+    for titel_g, ids in GRUPPEN:
+        da = [i for i in ids if i in sicht_ids]
+        if da:
+            gruppen.append({'t': titel_g, 'ids': da})
+    rest = [b['id'] for b in sichtbar if b['id'] not in REIHENFOLGE]
+    if rest:
+        gruppen.append({'t': 'Weitere Bereiche', 'ids': rest})
+    index = {'v': 2, 'gebaut': HEUTE, 'stand': ', '.join(stand), 'bereiche': index_bereiche, 'gruppen': gruppen, 'neu': neu_liste,
              'suche': f'daten/suche.json?v={such_h}', 'kategorien': sum(b['anzahl'] for b in index_bereiche)}
+    if buch_auswahl:
+        index['buecher'] = buch_auswahl
+    if buch_frei:
+        index['frei'] = f'daten/buecher-frei.json?v={frei_h}'
+        index['frei_n'] = len(buch_frei)
     if vr_frage:
         index['vr_frage'] = vr_frage
     index_text = json_kompakt(index)
@@ -838,6 +1013,7 @@ def main():
     hs.update(index_text.encode())
     hs.update(ab_text.encode())
     hs.update(such_text.encode())
+    hs.update(frei_text.encode())
     for p in sorted(glob.glob(os.path.join(AUS, '[ab]', '*.json'))):
         hs.update(open(p, 'rb').read())
     ver = HEUTE.replace('-', '') + '-' + hs.hexdigest()[:8]
@@ -858,7 +1034,9 @@ def main():
     print(f'Version {ver}')
     print(f'Bereiche sichtbar: {len(sichtbar)} ({sum(len(b["kategorien"]) for b in sichtbar)} Kategorien), '
           f'Ab 18: {len(versteckt)} ({sum(len(b["kategorien"]) for b in versteckt)} Kategorien)')
-    print(f'index.json {len(index_text.encode()) // 1024} KB, suche.json {len(such_text.encode()) // 1024} KB')
+    print(f'index.json {len(index_text.encode()) // 1024} KB, suche.json {len(such_text.encode()) // 1024} KB, '
+          f'buecher-frei.json {len(frei_text.encode()) // 1024} KB ({len(buch_frei)} Werke), Bücher-Essenz {len(buch_auswahl)} Werke, '
+          f'Essenz-Karten {sum(1 for b in sichtbar if b.get("essenz"))}/{len(sichtbar)}')
     for b in index_bereiche + ab18_bereiche:
         print(f'  {b["id"]:28} {b["anzahl"]:3} Kat. {b["kb"]:4} KB')
     if warnungen:

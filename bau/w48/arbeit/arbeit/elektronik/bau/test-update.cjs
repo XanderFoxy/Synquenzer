@@ -26,7 +26,7 @@ const KOPIE = path.join(__dirname, 'pruef', '_update-kopie');
     await p.waitForTimeout(3000);
     out.push('Zustand: ' + await p.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return JSON.stringify({ inst: r.installing?.state, wait: r.waiting?.state, akt: r.active?.state, caches: await caches.keys() }); }));
     console.log(out.join('\n'));
-    await p.waitForSelector('#update.an', { timeout: 10000 });
+    try { await p.waitForSelector('#update.an', { timeout: 10000 }); } catch (e) { out.push('KEIN BANNER: ' + await p.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return JSON.stringify({ inst: r.installing?.state, wait: r.waiting?.state, st: window._st }); })); throw e; }
     out.push('Neue Fassung: Banner erscheint');
     const vorher = await p.evaluate(() => performance.timeOrigin);
     await Promise.all([p.waitForEvent('load', { timeout: 10000 }), p.click('#update-jetzt')]);

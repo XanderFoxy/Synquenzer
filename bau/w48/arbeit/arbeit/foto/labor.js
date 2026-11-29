@@ -335,6 +335,7 @@ float B(sampler2D k, float s, float l){ vec2 ab = K(k, s).rg; return ab.x*l + ab
 float A(sampler2D k, float s){ return 1.0 - 0.85*smoothstep(0.55, 0.95, K(k, s).r); }
 // 1.0 Halo-Bremse aus dem Koeffizienten ā eines geführten Filters: Varianz im Fenster v = eps·ā/(1−ā); starke Kanten (Streuung
 // ≳ 16–32 Stufen im Fenster) → Band leiser. Gesichtszüge und Texturen liegen darunter und bleiben voll.
+float ws(float d, float sr){ float t = d/sr; return exp(-0.5*t*t); }
 float vBremse(float a, float eps){ float v = eps*clamp(a, 0.0, 0.999)/max(1.0 - a, 1e-3); return 1.0 - 0.85*smoothstep(0.004, 0.016, v); }
 // Ansicht „wo wirkt es“: Bild grau gedämpft, Farbe f (kodiert) mit Gewicht w
 vec3 ansicht(vec3 c, float w, vec3 f){ float g = 0.1 + 0.5*kod1(dot(c, LW)); return lin(mix(vec3(g), f, clamp(w, 0.0, 1.0)*0.88)); }
@@ -595,7 +596,9 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 2) Formen und Struktur aus den kantenerhaltenden Basen: Lichtseite heller, Schattenseite tiefer (Haut: weich, aber geformt)
   float wM = mix(0.6, 1.0, clamp(Mo, 0.0, 1.0));
   float dF = (b2 - b3)*br, dS = (b1 - b2)*br*a1;
-  float bS = st*wM*(gD.z*dF*(1.0 - 0.2*Hs) + gD.y*dS*(1.0 - 0.35*Hs));
+  //    Kantenstopp im Tonwert (wie lokale Laplace-Filter): kleine Ausschläge (Formen, Züge) werden verstärkt, große (harte Kanten,
+  //    an denen die Basis über die Kante greift) kaum – so entsteht örtlicher Kontrast ohne hellen/dunklen Saum
+  float bS = st*wM*(gD.z*dF*ws(dF, 0.06)*(1.0 - 0.25*Hs) + gD.y*dS*ws(dS, 0.045)*(1.0 - 0.6*Hs));
   // 3) feine Details (unter 0,35 % der kurzen Seite): entkernt unter der Rauschschwelle, Überschwinger auf das örtliche Min/Max
   float dD = kern(l - b1, tau.x)*(1.0 + 0.6*Ak)*(1.0 - 0.8*Hs);
   float dk = 0.002 + 0.08*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));

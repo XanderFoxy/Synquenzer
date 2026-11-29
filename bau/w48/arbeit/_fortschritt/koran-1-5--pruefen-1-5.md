@@ -17,3 +17,5 @@ Arbeitsordner Prüfung: scratchpad/koran15/pruef/
 - [x] Teil 2: Überschneidungen 60/60 Ziele inhaltlich richtig (koran15/pruef/ueb_pruef.py, Log ueb_pruef.log); 5 Sätze berichtigt (eva-chawwa, dtn-32-8, elohim-einzahl-verb, koran-wir, schwein-sarazenen)
   Stichwortindex: 20 falsche Ziele entfernt (Namenskollisionen: David Clines/Hume…, Samuel Noah Kramer, Nuh Ha Mim Keller, Nūḥ ibn Abī Maryam, Muqatil ibn Sulaiman, Alexander Heidel, al-Hira, Hunderte; Wortmitte: diagnostiziert/agnostisch, Dschalalain, unverfälscht) – koran15/pruef/index_kollision.py + index_fix.py (Liste index_weg.json); auf register/ + dossiers-1-5/
 - Nächster Schritt: bau.py neu (arbeit/koran/werkzeug/bau.py), Tests, dann Teil 3 Bedienung
+- [x] Bau 6 (koran15/pruef/bau6.log): SW koran-1.5-3edeba08, alle Prüfungen ok; node --check alle JS ok; test.cjs/test-nav.cjs ok (Logs koran15/pruef/t-*.log)
+- Nächster Schritt: Teil 3 eigene Bedienungsprüfung nach navigation-plan.md (pruef/bedienung.cjs), Ladezeit Start

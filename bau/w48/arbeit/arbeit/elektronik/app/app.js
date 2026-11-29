@@ -479,8 +479,15 @@ async function init() {
     let gewollt = false, neu = false;
     navigator.serviceWorker.register('sw.js').then((reg) => {
       const zeig = (w) => { if (!w) return; $('#update').classList.add('an'); $('#update-jetzt').onclick = () => { gewollt = true; w.postMessage('jetzt'); }; };
-      if (reg.waiting && navigator.serviceWorker.controller) zeig(reg.waiting);
-      reg.addEventListener('updatefound', () => { const w = reg.installing; w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) zeig(w); }); });
+      const beobachte = (w) => {
+        if (!w) return;
+        const pruef = () => { if (w.state === 'installed' && navigator.serviceWorker.controller) zeig(w); };
+        pruef(); w.addEventListener('statechange', pruef);
+      };
+      beobachte(reg.waiting); beobachte(reg.installing);
+      reg.addEventListener('updatefound', () => beobachte(reg.installing));
+      // App bleibt auf dem Handy oft lange offen: beim Zurückkehren nach neuer Fassung sehen
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
     }).catch(() => { /* ohne Offline-Modus */ });
     // Nur nach „Jetzt laden“ neu laden – nicht beim allerersten Einrichten (dort übernimmt der Worker still).
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (!gewollt || neu) return; neu = true; location.reload(); });

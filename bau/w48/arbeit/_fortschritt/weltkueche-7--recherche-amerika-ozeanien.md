@@ -24,3 +24,4 @@ Wiki-Auszüge Pazifik/Karibik holen, dann Länder schreiben (Reihenfolge: US, MX
 ## Stand 12:40 (nach Neustart)
 - bauen.py läuft fehlerfrei: 49 Länder, 105 neue Gerichte, 5 Korrekturen, 7 weltberühmt neu. Ziel-JSON existiert.
 - Jetzt: URL-Prüfung (Skript _recherche-ao/urlpruef.py), Ergebnis in _recherche-ao/urls.txt
+- 12:55 URL-Prüfung: urlpruef.py (+ urlpruef2.py Nachprüfung, 429-Drosselung durch Wikipedia). Stand in _recherche-ao/urls.txt. de: Apple_Pie + Milanesa FEHLEN (ersetzen). Nicht-Wiki-Hosts + es/pt per Proxy gesperrt (nicht prüfbar).
