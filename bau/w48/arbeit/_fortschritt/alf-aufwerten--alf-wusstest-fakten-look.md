@@ -5,7 +5,7 @@ Start: 2026-11-29
       Melmac-Karte (alf theorien-5 "Warum explodierte Melmac?") Text beginnt mit "Laut englischer Wikipedia..." -> ohne Titel kontextlos.
 - Netz: nur WebFetch/WebSearch brauchbar (curl wikipedia 429, commons/upload gesperrt). WebFetch en.wikipedia ALF ok.
 - [ ] 2 Generator: Titelpflicht für Wusstest-du (Plan: fs_hilfe.wusstest_aufbereiten(norm) in baue.py nach normalisiere; kern.js zeigt Bereich-Chip, h3 Titel, Text, Quelle-Link)
-- [ ] 3 ALF-Fakten prüfen (30 Aussagen) -> Datei notizen-alf/pruefung-2911.md
+- [x] 3 ALF-Fakten geprüft -> notizen-alf/pruefung-2911.md (30: 25 ok, 4 berichtigt, 1 unsicher). Korrekturen in daten/alf.json noch einspielen (Skript notizen-alf/korrektur-2911.py)
 - [ ] 4 ALF-Look (SVG-Bühne, Kachelsymbole, Bild-ansehen-Knopf, Commons-Fotos)
 - [ ] 5 Neubau aller Ordner, node --check, Playwright 3 Formate
-Nächster Schritt: 3 Faktenprüfung (lokale Wikipedia-Texte in notizen-alf/*.txt greppen)
+Nächster Schritt: korrektur-2911.py schreiben (Daten + Titel für Zeitleiste/Kurioses), dann Generator
