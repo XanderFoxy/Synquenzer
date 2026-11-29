@@ -212,7 +212,7 @@ else if(/^n\d$/.test(id)){cls+=' oky onum';html='<span class="lg">'+id.slice(1)+
 else if(id==='tim'){cls+=' oky otim';html='<span class="lg">TIMBRE</span><b class="kb"><i class="led"></i><i class="led l2"></i><em class="sl"></em></b>';}
 else{cls+=' oky';html=oKeyEl(OLAB[id]||id,id==='arp'?'tl':'');if(id==='arp')html=html.replace('<em class="sl"></em>','<i class="led t"></i><em class="sl"></em>');}
 const node=el('div',cls,html);node.dataset.k=id;
-Object.assign(node.style,{left:Math.round(x*s)+'px',top:Math.round(y*s)+'px',width:Math.round(w*s)+'px',height:Math.round(h*s)+'px'});
+{const l=Math.round(x*s),t=Math.round(y*s);Object.assign(node.style,{left:l+'px',top:t+'px',width:(Math.round((x+w)*s)-l)+'px',height:(Math.round((y+h)*s)-t)+'px'});}
 body.appendChild(node);ui.n[id]=node;
 if(cls.includes('okn'))oKnobWire(node,id);
 else if(cls.includes('orot'))oRotWire(node,id);

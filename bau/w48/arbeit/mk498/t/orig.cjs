@@ -51,9 +51,9 @@ if(mode==='L1'){const s=X.orig.s;const bad=[];for(const k in ZT){const z=Z[k];if
 ok(!bad.length,'M-SKIZZE L1: alle 15 Zonen IoU ≥ 0,7'+(bad.length?' – '+bad.join(','):' (je 1,00)'));}
 const ord=[];const lt=(a,b_)=>{if(Z[a]&&Z[b_]&&!(cx(a)<cx(b_)))ord.push(a+'<'+b_);},ab=(a,b_)=>{if(Z[a]&&Z[b_]&&!(cy(a)<cy(b_)))ord.push(a+' über '+b_);};
 for(const[a,c]of[['Z1','Z2'],['Z2','Z4'],['Z4','Z5'],['Z5','Z6'],['Z6','Z7'],['Z11','Z12'],['HL','Z1'],['Z12','HR']])lt(a,c);
-for(const[a,c]of[['Z1','Z3'],['Z7','Z8'],['Z4','Z9'],['Z12','Z13']])ab(a,c);
+if(mode==='LH'){for(const[a,c]of[['Z1','Z3'],['Z4','Z9'],['Z12','Z13']])ab(a,c);for(const[a,c]of[['Z7','Z8'],['Z3','Z10'],['Z10','Z9']])lt(a,c);}
+else{for(const[a,c]of[['Z1','Z3'],['Z7','Z8'],['Z4','Z9'],['Z12','Z13']])ab(a,c);if(Z.Z10&&Z.Z3&&!(Z.Z10.y>=Z.Z3.y+Z.Z3.h-1))ord.push('Z10 nicht unten');}
 if(Z.Z12&&Z.Z13&&Z.Z13.y-(Z.Z12.y+Z.Z12.h)>4.5)ord.push('Z13 nicht direkt unter Z12');
-if(Z.Z10&&Z.Z3&&!(Z.Z10.y>=Z.Z3.y+Z.Z3.h-1))ord.push('Z10 nicht unten');
 if(Z.RAD&&Z.Z1&&mode==='L1'&&h<w&&!(Z.RAD.y>Z.Z10.y))ord.push('Räder nicht unter dem Körper');
 ok(!ord.length,(hv?hv+': ':'')+'Reihenfolge wie die Skizze ('+X.zones.map(z=>z.id).join(' ')+')'+(ord.length?' – '+ord.join(', '):''));
 if(mode!=='PH'&&mode!=='LH'||hv==='B'){const m=await E();const mr=[];for(const k of[1,2]){if(m['m'+k]&&m['w'+k]&&Math.abs((m['m'+k].y+m['m'+k].h/2)-(m['w'+k].y+m['w'+k].h/2))>4.5)mr.push('m'+k);}ok(!mr.length,'Matrix-Zeilen auf Höhe ihres Drehschalters'+(mr.length?' – '+mr:''));}
@@ -90,7 +90,7 @@ X=await I();ok(X.sel.wahl===1&&X.sel.pos===8,'WAHL 1 ziehen 46 px: Stellung 6 �
 await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:6}));
 // SHIFT Ebene 2 / 3
 await need('shift');await tap('shift');X=await I();m=await E();
-ok(X.shift===2&&m.shift.led==='on'&&/^EB2 FILTER/.test(X.orig.mx[0]?X.orig.mx[0][0]:X.orig.mx[2][0])&&X.orig.keys[0]==='fvel','SHIFT: Ebene 2, LED an, Matrix "'+(X.orig.mx[0]||X.orig.mx[2])[0]+'", Regler 1 = ANSCHLAG');
+ok(X.shift===2&&m.shift.led==='on'&&/^(WAHL 1 · )?EB2 FILTER/.test(X.orig.mx[0]?X.orig.mx[0][0]:X.orig.mx[2][0])&&X.orig.keys[0]==='fvel','SHIFT: Ebene 2, LED an, Matrix "'+(X.orig.mx[0]||X.orig.mx[2])[0]+'", Regler 1 = ANSCHLAG');
 await need('k3');const f20=await pv('t.0.f2.cut');await drag('k3',-60);const f21=await pv('t.0.f2.cut');ok(f21!==f20,'Ebene 2 Regler 3 F2-CUTOFF '+f20+' → '+f21+' (t.0.f2.cut)');await undo();
 await need('shift');await tap('shift');X=await I();m=await E();ok(X.shift===3&&/bl/.test(m.shift.led)&&X.orig.keys.slice(0,3).join()==='f2K,f2V,f2H','SHIFT zweimal: Ebene 3 (F2-KEYTR. · F2-ANSCHL. · F2-HK), LED blinkt');
 await need('k1');const k0=await pv('t.0.f2.kbd');await drag('k1',-50);const k1v=await pv('t.0.f2.kbd');ok(k1v!==k0,'Ebene 3 Regler 1 F2-KEYTR. '+k0+' → '+k1v);await undo();
