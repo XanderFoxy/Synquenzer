@@ -62,8 +62,8 @@ K.append({
   {"produkt": "Der Dativ ist dem Genitiv sein Tod", "hersteller": "Bastian Sick", "wofuer": "unterhaltsame Sprachglossen – von Sprachwissenschaftlern wegen zu strenger Urteile teils kritisiert"}
  ],
  "fuer_wen": "Alle, die schreiben – Schule, Beruf, Studium",
- "lesezeit_ca_h": 0,
- "lesezeit_hinweis": "Nachschlagewerk – nicht zum Durchlesen",
+ "lesezeit_ca_h": 2,
+ "lesezeit_hinweis": "Nachschlagewerk – die Zeit gilt für das Querlesen des Regelteils",
  "gemeinfrei": False,
  "worauf_achten": [
   "Auf die Auflage achten: Seit Juli 2024 gilt das überarbeitete Regelwerk; Ausgaben vor der 29. Auflage kennen die Änderungen nicht.",
@@ -241,7 +241,7 @@ K.append({
   "deutsche_ausgabe": "Erstausgabe in der Anderen Bibliothek (Eichborn) 1992, viele Auflagen; Neuausgabe bei C.H. Beck (2021, rund 400 Seiten)",
   "preis_ca_eur": 25,
   "preis_hinweis": "ca. 20–28 € (aus Wissen; Eichborn-Ausgabe 2007 kostete 24,95 €)",
-  "warum": "Der Berliner Rechtsprofessor Uwe Wesel erklärt in kurzen Kapiteln, wie das deutsche Recht funktioniert – Verfassung, Strafrecht, Familie, Erbe, Miete, Arbeit und Gerichte. Er schreibt ohne Juristendeutsch, mit Fällen und einer Prise Ironie, und erklärt auch, warum Gesetze so sind, wie sie sind. Seit über drei Jahrzehnten ist es das bekannteste Rechtsbuch für Nichtjuristen.",
+  "warum": "Der Berliner Rechtsprofessor Uwe Wesel erklärt in kurzen Kapiteln, wie das deutsche Recht funktioniert – Verfassung, Strafrecht, Familie, Erbe, Miete, Arbeit und Gerichte. Er schreibt ohne Juristendeutsch, mit Fällen und einer Prise Ironie, und erklärt auch, warum Gesetze so sind, wie sie sind. Seit über drei Jahrzehnten ist es der Klassiker unter den Rechtsbüchern für Nichtjuristen.",
   "einzigartig": {
    "was_nur_er_kann": "Gibt den Überblick über das ganze Rechtssystem in Alltagssprache – vom Grundgesetz bis zur Scheidung in einem Band.",
    "gegenueber": "Ratgeber (Verbraucherzentrale, Stiftung Warentest) helfen bei einem konkreten Problem; Gesetzestexte sind genau, aber schwer lesbar. Wesel verbindet beides zum Verständnis.",
@@ -416,7 +416,7 @@ K.append({
    "beleg": "National Book Critics Circle Award 2007 (Kritik) und Pulitzer-Finalist 2008 laut Macmillan/Powell’s und Encyclopedia.com; deutsche Ausgabe laut Perlentaucher und jpc."
   },
   "worauf_die_leute_schwoeren": "Sinngemäß: Mit dem Buch und den Hörbeispielen nebenher hört man plötzlich Musik, die man vorher für Lärm hielt. (sinngemäß aus Wissen)",
-  "links": [amazon("Alex Ross The Rest Is Noise Piper"), booklooker("The Rest Is Noise"), frei("Hörbeispiele zum Buch (englisch, kostenlos)", "https://www.therestisnoise.com/audio/")]
+  "links": [amazon("Alex Ross The Rest Is Noise Piper"), booklooker("The Rest Is Noise"), frei("Hörbeispiele zum Buch (englisch, kostenlos)", "https://www.therestisnoise.com/audio")]
  },
  "alternativen": [
   {"produkt": "A History of Western Music", "hersteller": "J. Peter Burkholder, Donald J. Grout, Claude V. Palisca", "wofuer": "das international meistgenutzte Lehrbuch der westlichen Musikgeschichte (Norton, englisch, seit 1960)"},
