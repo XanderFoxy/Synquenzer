@@ -125,13 +125,14 @@ export function maskenUI(ctx) {
   function status(t) {
     if (t) { ui.status('Masken', t); return; }
     const s = aktiv();
-    if (werkzeug) ui.status(werkzeug.ziel ? `${titelVon(aktiv())} · ${MODUS[werkzeug.modus].titel}` : 'Neue Maske', WZ_ID[werkzeug.id].titel + (WZ_ID[werkzeug.id].zug ? ' – im Bild ziehen' : WZ_ID[werkzeug.id].tippen ? ' – ins Bild tippen' : ''));
+    if (werkzeug?.waehlen) ui.status(titelVon(aktiv()), MODUS[werkzeug.modus].titel + ' – Werkzeug wählen');
+    else if (werkzeug) ui.status(werkzeug.ziel ? `${titelVon(aktiv())} · ${MODUS[werkzeug.modus].titel}` : 'Neue Maske', WZ_ID[werkzeug.id].titel + (WZ_ID[werkzeug.id].zug ? ' – im Bild ziehen' : WZ_ID[werkzeug.id].tippen ? ' – ins Bild tippen' : ''));
     else if (s) ui.status('Du bearbeitest', titelVon(s));
     else ui.status('Masken', 'Werkzeug wählen');
   }
   const zeigen = { an: false };
   function overlay() { const s = aktiv(); const an = !!s && (zeigen.an || !!blitz || laeuft > 0 && MERK.sicht === 'auswahl'); app.zeigeMaske(an ? (s.maske.rasterId || s.maske.id) : null); }
-  function maskeRegistrieren() { ui.maske(aktiv() ? (an) => { zeigen.an = an; overlay(); } : null, 'Maske'); }
+  function maskeRegistrieren() { ui.maske(aktiv() ? (an) => { zeigen.an = an; if (!an && blitz) { clearTimeout(blitz); blitz = 0; } overlay(); } : null, 'Maske'); }
   function blitze(ms = 1400) { clearTimeout(blitz); blitz = setTimeout(() => { blitz = 0; overlay(); }, ms); overlay(); }
   function blitzAus() { if (!blitz) return; clearTimeout(blitz); blitz = 0; overlay(); }
 
@@ -357,7 +358,7 @@ export function maskenUI(ctx) {
   /** Zeichnen aktivieren je nach Werkzeug / gewähltem Teil. */
   function flaecheEinrichten() {
     pinselH?.zerstoere(); pinselH = null; zugH?.(); zugH = null; app.tippModus = false;
-    const t = teilAktiv(), art = werkzeug ? WZ_ID[werkzeug.id].zug : t?.quelle === 'pinsel' ? 'pinsel' : t?.quelle === 'verlauf' ? (t.params?.art === 'radial' ? 'radial' : 'linear') : null;
+    const t = teilAktiv(), art = werkzeug ? WZ_ID[werkzeug.id]?.zug : t?.quelle === 'pinsel' ? 'pinsel' : t?.quelle === 'verlauf' ? (t.params?.art === 'radial' ? 'radial' : 'linear') : null;
     if (!art || !doc()) return;
     if (art === 'pinsel') {
       pinselH = pinselFlaeche(app, {
@@ -426,6 +427,7 @@ export function maskenUI(ctx) {
     return `<h3 class="mk-kopf">Automatisch</h3><div class="mk-kacheln">${gruppe(true)}</div><h3 class="mk-kopf">Von Hand</h3><div class="mk-kacheln">${gruppe(false)}</div>`;
   }
   function baue() {
+    if (werkzeug?.waehlen) { leiste(); maskeRegistrieren(); waehler(); return; }
     regH = null; teilH = null; rg.textContent = ''; ui.wertAus?.(); leiste(); maskeRegistrieren(); status(); flaecheEinrichten(); overlay();
     const s = aktiv(), box = (cls, html = '') => { const el = document.createElement('div'); if (cls) el.className = cls; el.innerHTML = html; rg.appendChild(el); return el; };
     // a) Werkzeug läuft (wartet auf Tippen/Ziehen/Malen)
@@ -556,7 +558,7 @@ export function maskenUI(ctx) {
     regH = null; teilH = null; rg.textContent = ''; flaecheEinrichten();
     const m = MODUS[werkzeug.modus], k = document.createElement('div');
     k.innerHTML = `<div class="mo-reihe">${knopf(`${ICON.zurueck}<span>Zurück</span>`, 'data-a="abbrechen"', 'chip leise')}<span class="mk-was">${m.icon}<b>${esc(m.titel)}</b></span></div>${kacheln(werkzeug.modus)}`;
-    rg.appendChild(k); status(`${titelVon(aktiv())} · ${m.titel}`);
+    rg.appendChild(k); status();
   }
   wz.addEventListener('click', klick); rg.addEventListener('click', klick);
   aus.push(() => { wz.removeEventListener('click', klick); rg.removeEventListener('click', klick); });

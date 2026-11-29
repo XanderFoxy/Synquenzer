@@ -22,3 +22,6 @@ siehe arbeit_aelteste/plan.md
 - Nächster: Prüfung (JSON-Schema wie andere Dossiers, Verse gültig, Wikipedia-URLs per curl, Fakten-Gegenlese)
 - Prüfung 1: Verse alle gültig; 2 tote Wikipedia-Links ersetzt; quran.com-Bereichslinks auf Einzelverse umgestellt. JSON neu gebaut.
 - Nächster: inhaltliche Gegenlese (Doppelungen zu entstehung/vorlaeufer/struktur, heikle Formulierungen), dann Bericht
+- FERTIG (2026-11-29): aelteste_schriften.json gebaut und geprüft (JSON ok, 19 Abschnitte, 7 Tabellen, 4 Thesen, 8 Korrekturen, ~74 KB, alle Verse gültig, Wikipedia-Links 200).
+- Offene Punkte: Nicht-Wikipedia-Links (quran.com, sefaria, codexsinaiticus.org, corpuscoranicum.de) aus Sandbox nicht prüfbar. Bukhari-Glosse zu tahrif bewusst weggelassen (nicht verifiziert).
+- Neu bauen: python3 religion/v2/arbeit_aelteste/bau.py religion/v2

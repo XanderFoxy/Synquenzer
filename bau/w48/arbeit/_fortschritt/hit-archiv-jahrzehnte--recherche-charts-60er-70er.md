@@ -9,3 +9,10 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 
 ## Nächster Schritt
 - Listen holen -> listen/de_nr1_JAHR.json, listen/bb_JAHR.json
+- listen/de_listen.json (20 DE-Listen), listen/bb_listen.json (20 Billboard Year-End) geholt
+- parse_de.py -> nr1_de.json (195 Nr.-1-Lieder 1960-79) + jahr_de.json (Jahreshitparade Top 10 je Jahr)
+- parse_bb.py -> bb_top12.json (US Year-End Plätze 1-12; 1964 Platz 2 She Loves You von Hand)
+- baue_basis.py -> lieder_basis.json: 476 Lieder (195 DE-Nr.1, ~100 nur DE-Jahres-Top-10, ~181 nur US-Jahres-Top-10)
+- Entscheidung: getrennte Sprachfassungen (Mendocino Holm/Sir Douglas, Delilah Alexander/Jones) bleiben getrennte Einträge mit Querverweis
+## Nächster Schritt
+- batch_hole.py de listen/de_art_titel.txt art/de.json ; en listen/en_art_titel.txt art/en.json ; dann fehlende per Suche

@@ -3,7 +3,7 @@ import json, re, unicodedata
 def norm(s):
     s = s.replace('’', "'").replace('`', "'")
     s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
-    s = re.sub(r'\(.*?\)', '', s); s = s.replace('&', 'and'); s = re.sub(r"'", '', s)
+    s = re.sub(r'\(.*?\)', '', s); s = s.replace('&', 'and'); s = re.sub(r"'", '', s); s = re.sub(r'\bnothin\b', 'nothing', s)
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 def ikey(i):
     i = norm(i.split(' / ')[0]); i = re.sub(r'^the ', '', i); return i.split(' ')[0] if i else ''
@@ -49,6 +49,7 @@ for y, liste in bb.items():
         if lieder[n]['us_jahr'] is None: lieder[n]['us_jahr'] = dict(jahr=int(y), platz=e['pos'])
         lieder[n]['en_link'] = e['titel_link']
 for i, l in enumerate(lieder): l['nr'] = i
+if __name__ != '__main__': raise SystemExit
 json.dump(lieder, open('lieder_basis.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
 print(len(lieder), Counter(l['quelle_liste'] for l in lieder))
