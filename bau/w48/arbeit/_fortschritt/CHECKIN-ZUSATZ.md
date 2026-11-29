@@ -37,3 +37,6 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - Fanseiten alf/achtziger/bimbambino neu (Überschriften, ALF geprüft) f7f6759d. garfield/ NOCH NICHT – wartet auf wf_d172986f-070, danach garfield/ kopieren (rm -rf + tar) und pushen.
 - Bücher Runde 2 fertig: Worst-Case/„Survival-Buch“ (Ullstein) Rang 1; Frage an Xander gestellt. Um-die-Ecke: not-und-vorbilder.json mit teilB_bau.py nach neuer vorbild-buecher.json neu bauen (Tick Trick Track raus, kein „Xander“).
 - ACHTUNG push/koran/ ist schmutzig (Koran-1.4-Lauf arbeitet dort) – nie mit add -A über alles committen; pull mit --autostash.
+- 05:40: Gral LIVE (heiliger-gral canonical success). Fanseiten alle 4 LIVE (f7f6759d + garfield 928c3662). Xander informiert (Links + Bücherfrage).
+- Hit-Archiv-Bau läuft: wf_8f4cc425-ed7 (hits-bauen, hits-pruefen) → danach arbeit/musik/hits/ nach push/hits/, Projekt hit-archiv direkt (destination_dir hits, path_includes ["hits/*"], IDs als Strings), Übersicht (gruppe musik).
+- Um die Ecke (wf_355ddb35-9ac) nach Ende: not-und-vorbilder.json mit bau-not-und-vorbilder.json/teilB_bau.py nach neuer daten/vorbild-buecher.json neu bauen (Worst-Case Rang 1, Tick Trick Track ausgeschlossen, kein „Xander“), App neu bauen, grep Xander = 0, dann veröffentlichen (um-die-ecke → umdieecke/).

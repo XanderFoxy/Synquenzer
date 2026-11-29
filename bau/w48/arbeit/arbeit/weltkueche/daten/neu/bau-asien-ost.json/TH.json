@@ -1,0 +1,286 @@
+{
+ "land": "Thailand", "iso2": "TH",
+ "referenz": {
+  "name_des_gerichts": "Tom Yum Kung",
+  "schon_vorhanden": true,
+  "warum": "Thailand hat Tom Yum Kung selbst bei der UNESCO als prägendes Kulturerbe seiner Küche angemeldet; Ende 2024 wurde die Suppe in die Liste des immateriellen Kulturerbes der Menschheit aufgenommen. Sie vereint die Kräuter, die die thailändische Küche ausmachen. Ehrlich zum Streit: Pad Thai wurde in den 1940er-Jahren von der Regierung ausdrücklich als Nationalgericht gefördert und ist im Ausland das meistbestellte thailändische Gericht; in Übersichten werden außerdem Phat Kaphrao und Som Tam als Nationalgerichte genannt.",
+  "quelle": [
+   {"titel": "UNESCO: Tom Yum Kung", "url": "https://ich.unesco.org/en/RL/tom-yum-kung-01879"},
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt Thailand", "url": "https://en.wikipedia.org/wiki/National_dish"},
+   {"titel": "Pad thai – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pad_thai"}
+  ]
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Som Tam (grüner Papayasalat)",
+   "original": "Som tam",
+   "kurz": "Knackige Streifen grüner Papaya, im Mörser mit Chili, Knoblauch, Limette, Fischsauce und Palmzucker zerstoßen, mit Tomaten, Bohnen und Erdnüssen – scharf, sauer, süß und salzig in einem Bissen.",
+   "herkunft": "„Som“ heißt sauer, „tam“ stampfen. Der Salat stammt aus dem Nordosten Thailands (Isan) und aus Laos; die Papaya selbst kam erst mit spanischen und portugiesischen Seefahrern aus Amerika nach Südostasien. Mit Arbeitern aus dem Isan verbreitete sich Som Tam im 20. Jahrhundert in Bangkok und im ganzen Land. Dabei entstand die mildere, süßere „Som tam Thai“ mit Erdnüssen und getrockneten Garnelen, während die ursprüngliche Isan-Fassung mit fermentierter Fischsoße (Pla ra) und gesalzenen Krabben deutlich kräftiger ist.",
+   "urrezept": "Grüne, unreife Papaya wird in feine Streifen geschnitten und in einem hohen Ton- oder Holzmörser mit Knoblauch und Vogelaugenchilis leicht zerstoßen. Dazu kommen Palmzucker, Fischsauce, Limettensaft, Schlangenbohnen, Tomaten, getrocknete Garnelen und geröstete Erdnüsse. Gegessen wird Som Tam mit Klebreis und gegrilltem Huhn (Gai yang).",
+   "heute": "Es gibt viele Varianten, etwa mit Gurke, grüner Mango, Reisnudeln oder Krebsen. Fast jeder Straßenstand bietet die Wahl zwischen der thailändischen und der Isan-Fassung. Die Schärfe bestimmt man durch die Zahl der Chilis.",
+   "echt_tipps": [
+    "Grüne, ganz feste Papaya – reife ist zu weich",
+    "Im Mörser nur andrücken, nicht zu Brei stampfen",
+    "Palmzucker, Fischsauce und Limette nach Geschmack ausbalancieren",
+    "Sofort essen, bevor die Papaya Wasser zieht"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 400, "einheit": "g", "zutat": "grüne Papaya, geschält, in feinen Streifen"},
+    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch"},
+    {"menge": 3, "einheit": "Stück", "zutat": "Vogelaugenchilis (nach Geschmack)"},
+    {"menge": 2, "einheit": "EL", "zutat": "Palmzucker, gehackt"},
+    {"menge": 3, "einheit": "EL", "zutat": "Fischsauce"},
+    {"menge": 3, "einheit": "EL", "zutat": "Limettensaft"},
+    {"menge": 4, "einheit": "Stück", "zutat": "Schlangenbohnen oder grüne Bohnen, in 3 cm langen Stücken"},
+    {"menge": 8, "einheit": "Stück", "zutat": "Kirschtomaten, halbiert"},
+    {"menge": 2, "einheit": "EL", "zutat": "getrocknete Garnelen"},
+    {"menge": 3, "einheit": "EL", "zutat": "geröstete Erdnüsse"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Knoblauch und Chilis im Mörser grob zerstoßen.",
+    "Palmzucker zugeben und mit dem Stößel auflösen, dann Fischsauce und Limettensaft einrühren.",
+    "Bohnen und getrocknete Garnelen zugeben und kurz andrücken.",
+    "Papayastreifen und Tomaten zugeben. Mit dem Stößel leicht klopfen und gleichzeitig mit einem Löffel wenden, bis alles mit dem Dressing überzogen ist.",
+    "Abschmecken, Erdnüsse unterheben und sofort servieren, am besten mit Klebreis."
+   ],
+   "zeit_min": 20,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Green papaya salad", "url": "https://en.wikipedia.org/wiki/Green_papaya_salad"},
+    {"titel": "Wikipedia (de): Som Tam", "url": "https://de.wikipedia.org/wiki/Som_Tam"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Auf den Karten thailändischer Restaurants weltweit, aber weniger allgemein bekannt als Pad Thai oder grünes Curry."
+  },
+  {
+   "name": "Grünes Curry mit Huhn",
+   "original": "Kaeng khiao wan kai",
+   "kurz": "Ein duftendes, cremiges Kokos-Curry mit frischer grüner Chilipaste, Hähnchen, Thai-Auberginen und Thai-Basilikum – scharf und zugleich sanft. International „Thai Green Curry“.",
+   "herkunft": "Das grüne Curry ist jünger, als viele denken: Es entstand vermutlich in der Regierungszeit von König Rama VI. oder Rama VII. zwischen etwa 1908 und 1926 in Zentralthailand. „Khiao wan“ heißt „süßes Grün“; gemeint ist der helle, liebliche Grünton, nicht ein süßer Geschmack. Die grüne Farbe kommt von frischen grünen Chilis in der Paste. Mit dem Tourismus und thailändischen Restaurants wurde es zu einem der bekanntesten Currys der Welt.",
+   "urrezept": "Die Paste wird im Mörser aus grünen Chilis, Zitronengras, Galgant, Schalotten, Knoblauch, Korianderwurzel, Kaffirlimettenschale, Kreuzkümmel, Koriandersamen und Garnelenpaste gestoßen. Sie wird in dicker Kokoscreme geröstet, bis das Fett austritt; dann kommen Hähnchen, Kokosmilch, Thai-Auberginen, Fischsauce und Palmzucker dazu. Zum Schluss werden Thai-Basilikum, Kaffirlimettenblätter und rote Chili untergehoben.",
+   "heute": "Grünes Curry gibt es mit Rind, Fischbällchen, Garnelen oder Tofu. Außerhalb Thailands wird oft fertige Paste verwendet und Gemüse wie Zucchini oder Paprika ergänzt. In Thailand isst man es mit Reis oder mit frischen Reisnudeln (Khanom chin).",
+   "echt_tipps": [
+    "Paste in eingedickter Kokoscreme rösten, bis sich das Öl absetzt",
+    "Thai-Auberginen (rund und grün) und Erbsenauberginen, wenn erhältlich",
+    "Thai-Basilikum und zerrupfte Kaffirlimettenblätter erst am Schluss",
+    "Mit Fischsauce und wenig Palmzucker abschmecken – es soll salzig-scharf sein, nicht süß"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 400, "einheit": "ml", "zutat": "Kokosmilch (davon die dicke Creme oben abschöpfen)"},
+    {"menge": 4, "einheit": "EL", "zutat": "grüne Currypaste (selbst gemacht oder fertig)"},
+    {"menge": 500, "einheit": "g", "zutat": "Hähnchenschenkel ohne Knochen, in Streifen"},
+    {"menge": 200, "einheit": "ml", "zutat": "Hühnerbrühe"},
+    {"menge": 4, "einheit": "Stück", "zutat": "Thai-Auberginen, geviertelt (oder 1 kleine Aubergine)"},
+    {"menge": 50, "einheit": "g", "zutat": "Erbsenauberginen (nach Wunsch)"},
+    {"menge": 2, "einheit": "EL", "zutat": "Fischsauce"},
+    {"menge": 1, "einheit": "TL", "zutat": "Palmzucker"},
+    {"menge": 4, "einheit": "Blatt", "zutat": "Kaffirlimettenblätter"},
+    {"menge": 1, "einheit": "Bund", "zutat": "Thai-Basilikum"},
+    {"menge": 1, "einheit": "Stück", "zutat": "rote Chilischote, in Streifen"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Etwa 6 EL der dicken Kokoscreme in einem Wok erhitzen und unter Rühren einkochen, bis sich das Fett absetzt.",
+    "Currypaste zugeben und 2–3 Minuten rösten, bis sie stark duftet.",
+    "Hähnchen zugeben und 2 Minuten in der Paste wenden.",
+    "Restliche Kokosmilch, Brühe, Auberginen und Kaffirlimettenblätter zugeben und 10 Minuten leise köcheln, bis Fleisch und Auberginen gar sind.",
+    "Mit Fischsauce und Palmzucker abschmecken. Thai-Basilikum und Chili unterheben und mit Jasminreis servieren."
+   ],
+   "zeit_min": 35,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Green curry", "url": "https://en.wikipedia.org/wiki/Green_curry"},
+    {"titel": "Wikipedia (en): Thai curry", "url": "https://en.wikipedia.org/wiki/Thai_curry"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "In thailändischen Restaurants auf allen Kontinenten Standard und als Fertigpaste in Supermärkten vieler Länder erhältlich."
+  },
+  {
+   "name": "Massaman-Curry mit Huhn",
+   "original": "Kaeng matsaman kai",
+   "kurz": "Ein mildes, tiefbraunes Curry mit Kardamom, Zimt und Nelken, Kokosmilch, Kartoffeln und Erdnüssen – die thailändische Küche mit einem Hauch Persien.",
+   "herkunft": "Massaman-Curry zeigt den Einfluss muslimischer Händler, vor allem aus Persien, die seit dem 17. Jahrhundert am Hof von Ayutthaya verkehrten; der Name wird meist auf das alte Wort „Mussulman“ für Muslim zurückgeführt. Getrocknete Gewürze wie Kardamom, Zimt, Nelken und Muskat unterscheiden es von anderen Thai-Currys. Ein Gedicht, das Prinz Itsarasunthon, dem späteren König Rama II., zugeschrieben wird, preist das Massaman schon um 1800. 2011 stand es an der Spitze einer viel beachteten Liste der köstlichsten Gerichte der Welt eines großen US-Nachrichtenportals.",
+   "urrezept": "Die Paste wird aus getrockneten Chilis, Schalotten, Knoblauch, Zitronengras, Galgant und gerösteten Gewürzen wie Kreuzkümmel, Koriander, Kardamom, Nelken und Zimt gestoßen. Traditionell wird Rind, Huhn oder in muslimischen Gegenden Ziege verwendet; es schmort in Kokosmilch mit Kartoffeln, Zwiebeln und gerösteten Erdnüssen. Abgeschmeckt wird mit Tamarinde, Palmzucker und Fischsauce.",
+   "heute": "Massaman ist im Süden Thailands, wo viele Muslime leben, besonders verbreitet; dort gibt es Fassungen mit Ziege oder Lamm. Im Ausland ist es eines der beliebtesten Thai-Currys, weil es mild und würzig ist.",
+   "echt_tipps": [
+    "Kardamom, Zimt und Sternanis ganz mitschmoren",
+    "Kartoffeln und Erdnüsse gehören hinein",
+    "Langsam schmoren – bei Rind 2 Stunden, bei Huhn 40 Minuten",
+    "Mit Tamarinde und Palmzucker auf süß-sauer-salzig abschmecken"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 800, "einheit": "ml", "zutat": "Kokosmilch"},
+    {"menge": 4, "einheit": "EL", "zutat": "Massaman-Currypaste"},
+    {"menge": 800, "einheit": "g", "zutat": "Hähnchenschenkel mit Knochen (oder 600 g ohne)"},
+    {"menge": 400, "einheit": "g", "zutat": "festkochende Kartoffeln, in großen Stücken"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Zwiebel, in Spalten"},
+    {"menge": 5, "einheit": "Stück", "zutat": "Kardamomkapseln"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Zimtstange"},
+    {"menge": 2, "einheit": "Stück", "zutat": "Sternanis"},
+    {"menge": 3, "einheit": "Blatt", "zutat": "Lorbeer"},
+    {"menge": 60, "einheit": "g", "zutat": "geröstete Erdnüsse"},
+    {"menge": 2, "einheit": "EL", "zutat": "Tamarindenpaste"},
+    {"menge": 2, "einheit": "EL", "zutat": "Palmzucker"},
+    {"menge": 2, "einheit": "EL", "zutat": "Fischsauce"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die dicke Creme von 400 ml Kokosmilch in einem Topf einkochen, bis sich das Fett absetzt. Paste zugeben und 3 Minuten rösten.",
+    "Hähnchen zugeben und in der Paste wenden.",
+    "Restliche Kokosmilch, Kardamom, Zimt, Sternanis und Lorbeer zugeben, aufkochen und zugedeckt 20 Minuten schmoren.",
+    "Kartoffeln, Zwiebel und Erdnüsse zugeben und weitere 20 Minuten köcheln, bis die Kartoffeln weich sind.",
+    "Mit Tamarinde, Palmzucker und Fischsauce abschmecken und mit Jasminreis servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Massaman curry", "url": "https://en.wikipedia.org/wiki/Massaman_curry"},
+    {"titel": "Wikipedia (de): Massaman-Curry", "url": "https://de.wikipedia.org/wiki/Massaman-Curry"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Steht in thailändischen Restaurants weltweit auf der Karte und wurde 2011 durch eine international beachtete Liste der besten Gerichte der Welt zusätzlich bekannt."
+  },
+  {
+   "name": "Phat Kaphrao (Hackfleisch mit Thai-Basilikum)",
+   "original": "Phat kaphrao mu sap khai dao",
+   "kurz": "Schweine- oder Hähnchenhack, im Wok mit Knoblauch, viel Chili und Heiligem Basilikum gebraten, auf Reis mit knusprigem Spiegelei – Thailands schnelles Lieblingsessen. Im Englischen „Pad Kra Pao“.",
+   "herkunft": "Kaphrao ist das thailändische Wort für Heiliges Basilikum, das schärfer und pfeffriger schmeckt als Thai-Basilikum. Das Gericht gehört zu den „Ahan tam sang“, den Gerichten, die Garküchen auf Bestellung in wenigen Minuten im Wok braten. Wann es aufkam, ist nicht belegt; heute gilt es als eines der meistgegessenen Alltagsgerichte Thailands und wird in Übersichten auch als Nationalgericht genannt. Viele Thailänder bestellen es, wenn sie nicht wissen, was sie essen sollen.",
+   "urrezept": "Knoblauch und Vogelaugenchilis werden im Mörser grob zerstoßen und in heißem Öl angebraten, dann kommt gehacktes Fleisch dazu, gewürzt mit Austernsauce, Sojasauce, Fischsauce und etwas Zucker. Zum Schluss wird eine große Handvoll Heiliges Basilikum untergehoben. Serviert wird auf Jasminreis mit einem in reichlich Öl knusprig gebratenen Spiegelei (Khai dao).",
+   "heute": "Es gibt Phat Kaphrao mit Rind, Garnelen, Tintenfisch oder knusprigem Schweinebauch. Außerhalb Thailands wird oft Thai-Basilikum statt Heiligem Basilikum verwendet, was süßer schmeckt. In Thailand ist manchmal Streit, ob Gemüse wie Bohnen oder Zwiebeln hineingehören.",
+   "echt_tipps": [
+    "Heiliges Basilikum (Kaphrao), nicht Thai-Basilikum – im Asia-Laden erhältlich",
+    "Knoblauch und Chili im Mörser zerstoßen statt hacken",
+    "Fleisch von Hand grob hacken statt fertiges Hack",
+    "Spiegelei in viel heißem Öl braten, bis der Rand knusprig ist und das Eigelb flüssig bleibt"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "Schweine- oder Hähnchenfleisch, grob gehackt"},
+    {"menge": 6, "einheit": "Zehen", "zutat": "Knoblauch"},
+    {"menge": 6, "einheit": "Stück", "zutat": "Vogelaugenchilis (nach Geschmack)"},
+    {"menge": 2, "einheit": "EL", "zutat": "Austernsauce"},
+    {"menge": 1, "einheit": "EL", "zutat": "helle Sojasauce"},
+    {"menge": 1, "einheit": "TL", "zutat": "dunkle Sojasauce"},
+    {"menge": 1, "einheit": "EL", "zutat": "Fischsauce"},
+    {"menge": 1, "einheit": "TL", "zutat": "Zucker"},
+    {"menge": 3, "einheit": "EL", "zutat": "Wasser"},
+    {"menge": 2, "einheit": "Bund", "zutat": "Heiliges Basilikum (ca. 50 g Blätter)"},
+    {"menge": 4, "einheit": "Stück", "zutat": "Eier"},
+    {"menge": 100, "einheit": "ml", "zutat": "Öl (davon 2 EL zum Braten des Fleischs)"},
+    {"menge": 400, "einheit": "g", "zutat": "Jasminreis (roh), gekocht"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Knoblauch und Chilis im Mörser grob zerstoßen. Austernsauce, Sojasaucen, Fischsauce, Zucker und Wasser verrühren.",
+    "Restliches Öl in einer kleinen Pfanne stark erhitzen und die Eier nacheinander darin braten, dabei heißes Öl über das Eiweiß löffeln, bis der Rand knusprig ist. Warm halten.",
+    "2 EL Öl im Wok stark erhitzen, die Knoblauch-Chili-Mischung 20 Sekunden braten.",
+    "Fleisch zugeben und 3–4 Minuten krümelig braten.",
+    "Sauce zugeben und 1 Minute weiterbraten, bis sie fast eingekocht ist.",
+    "Herd ausschalten, Basilikum unterheben, bis es zusammenfällt. Auf Reis mit je einem Spiegelei servieren."
+   ],
+   "zeit_min": 20,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Phat kaphrao", "url": "https://en.wikipedia.org/wiki/Phat_kaphrao"},
+    {"titel": "Wikipedia (en): National dish", "url": "https://en.wikipedia.org/wiki/National_dish"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Thailand allgegenwärtig, im Ausland zwar auf vielen Karten, aber weniger bekannt als Pad Thai oder grünes Curry."
+  },
+  {
+   "name": "Tom Kha Kai (Kokos-Hühnersuppe mit Galgant)",
+   "original": "Tom kha kai",
+   "kurz": "Eine sanfte, cremige Kokossuppe mit Hähnchen, Pilzen und viel Galgant, Zitronengras und Limettenblättern – säuerlich, duftend und weniger scharf als Tom Yum.",
+   "herkunft": "„Kha“ ist das thailändische Wort für Galgant, das hier den Ton angibt; „tom“ heißt kochen und „kai“ Huhn. Die Suppe gehört zur Küche Zentralthailands und ist eng mit Tom Yum verwandt, wird aber mit Kokosmilch gekocht. Eine ähnliche Suppe gibt es in Laos. Wann sie entstand, ist nicht belegt. Im Ausland gehört sie zu den bekanntesten thailändischen Suppen.",
+   "urrezept": "Kokosmilch wird mit Hühnerbrühe, Scheiben von Galgant, Zitronengras und Kaffirlimettenblättern aufgekocht. Darin garen Hähnchenstücke und Strohpilze oder Austernpilze. Abgeschmeckt wird mit Fischsauce, Limettensaft und etwas Palmzucker, für Schärfe sorgen zerdrückte Chilis oder etwas geröstete Chilipaste. Die Kräuter werden nicht gegessen.",
+   "heute": "Es gibt die Suppe auch mit Garnelen, Fisch oder Tofu und Pilzen. In Restaurants im Ausland wird sie oft dicker und süßer gekocht als in Thailand.",
+   "echt_tipps": [
+    "Viel frischer Galgant – kein Ingwer als Ersatz",
+    "Kokosmilch nur leise sieden lassen, damit sie nicht ausflockt",
+    "Limettensaft erst ganz am Ende und vom Herd genommen zugeben",
+    "Mit frischem Koriander servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 400, "einheit": "ml", "zutat": "Kokosmilch"},
+    {"menge": 400, "einheit": "ml", "zutat": "Hühnerbrühe"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Galgant (ca. 6 cm), in Scheiben"},
+    {"menge": 2, "einheit": "Stück", "zutat": "Zitronengrasstangen, schräg in Stücke geschnitten und angedrückt"},
+    {"menge": 5, "einheit": "Blatt", "zutat": "Kaffirlimettenblätter, zerrupft"},
+    {"menge": 400, "einheit": "g", "zutat": "Hähnchenbrust oder -schenkel, in Streifen"},
+    {"menge": 200, "einheit": "g", "zutat": "Austern- oder Strohpilze"},
+    {"menge": 3, "einheit": "EL", "zutat": "Fischsauce"},
+    {"menge": 3, "einheit": "EL", "zutat": "Limettensaft"},
+    {"menge": 1, "einheit": "TL", "zutat": "Palmzucker"},
+    {"menge": 3, "einheit": "Stück", "zutat": "Vogelaugenchilis, angedrückt"},
+    {"menge": 1, "einheit": "Bund", "zutat": "Koriander"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Kokosmilch und Brühe mit Galgant, Zitronengras und Limettenblättern langsam aufkochen und 5 Minuten leise sieden lassen.",
+    "Hähnchen zugeben und 5 Minuten garen.",
+    "Pilze zugeben und weitere 3 Minuten ziehen lassen.",
+    "Mit Fischsauce und Palmzucker würzen, Chilis zugeben.",
+    "Vom Herd nehmen, Limettensaft einrühren und abschmecken. Mit Koriander bestreut servieren."
+   ],
+   "zeit_min": 25,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Tom kha kai", "url": "https://en.wikipedia.org/wiki/Tom_kha_kai"},
+    {"titel": "Wikipedia (de): Tom Kha Gai", "url": "https://de.wikipedia.org/wiki/Tom_Kha_Gai"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Gehört in thailändischen Restaurants weltweit zum festen Angebot und ist als Fertigsuppe im Handel vieler Länder."
+  },
+  {
+   "name": "Mango mit Klebreis",
+   "original": "Khao niao mamuang",
+   "kurz": "Süßer, mit Kokosmilch getränkter Klebreis, eine Prise Salz und dazu reife, duftende Mango – Thailands berühmteste Nachspeise, vor allem in der Mangozeit im Frühjahr.",
+   "herkunft": "Klebreis ist im Norden und Nordosten Thailands Grundnahrungsmittel, und mit Kokosmilch gesüßter Klebreis wird seit Langem zu Früchten gegessen. Mango mit Klebreis gehört besonders zur heißen Jahreszeit von März bis Mai, wenn die Mangos reif sind, und zum Neujahrsfest Songkran im April. 2022 aß eine thailändische Rapperin bei einem Auftritt auf einem großen US-Musikfestival auf der Bühne Mango mit Klebreis, wonach die Nachfrage in Thailand stark anstieg. Ähnliche Nachspeisen gibt es in Laos, Kambodscha und Vietnam.",
+   "urrezept": "Klebreis wird über Nacht eingeweicht und im Bambuskorb gedämpft. Noch heiß wird er mit einer Mischung aus Kokosmilch, Zucker und Salz übergossen und ruht, bis er die Flüssigkeit aufgesogen hat. Serviert wird er mit Scheiben reifer, süßer Mango (am liebsten der Sorte Nam Dok Mai), etwas gesalzener Kokoscreme und gerösteten Mungbohnen oder Sesam.",
+   "heute": "Heute wird der Reis manchmal mit Schmetterlingserbsenblüten blau oder mit Pandan grün gefärbt. Mango mit Klebreis gibt es auch als Eis, Kuchen oder Getränk, und in thailändischen Restaurants im Ausland ist es die bekannteste Nachspeise.",
+   "echt_tipps": [
+    "Echter Klebreis (Klebreis/Sticky Rice) – normaler Reis funktioniert nicht",
+    "Reis dämpfen, nicht kochen, und noch heiß mit der Kokosmilch übergießen",
+    "Eine kräftige Prise Salz in der Kokosmilch bringt die Süße zur Geltung",
+    "Nur vollreife, aromatische Mangos verwenden"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 300, "einheit": "g", "zutat": "Klebreis"},
+    {"menge": 400, "einheit": "ml", "zutat": "Kokosmilch"},
+    {"menge": 80, "einheit": "g", "zutat": "Zucker"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "TL", "zutat": "Reis- oder Speisestärke"},
+    {"menge": 2, "einheit": "Stück", "zutat": "reife Mangos"},
+    {"menge": 1, "einheit": "EL", "zutat": "geröstete gelbe Mungbohnen oder Sesam"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Klebreis mehrmals waschen und mindestens 4 Stunden oder über Nacht in Wasser einweichen.",
+    "Abgießen und in einem mit Tuch ausgelegten Dampfkorb 25 Minuten dämpfen, bis er glasig und weich ist.",
+    "Inzwischen 300 ml Kokosmilch mit Zucker und ¾ TL Salz erwärmen, bis sich alles löst – nicht kochen.",
+    "Heißen Reis in eine Schüssel geben, die Kokosmischung darübergießen, umrühren und zugedeckt 30 Minuten ziehen lassen.",
+    "Restliche Kokosmilch mit dem restlichen Salz und der Stärke unter Rühren kurz aufkochen, bis sie leicht dicklich ist.",
+    "Mangos schälen und in Scheiben schneiden. Reis mit Mango anrichten, mit der salzigen Kokoscreme beträufeln und mit Mungbohnen oder Sesam bestreuen."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Mango sticky rice", "url": "https://en.wikipedia.org/wiki/Mango_sticky_rice"},
+    {"titel": "Wikipedia (en): Thai cuisine", "url": "https://en.wikipedia.org/wiki/Thai_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Die bekannteste thailändische Nachspeise, außerhalb thailändischer Lokale aber nicht allgemein verbreitet."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Tom Yum Goong (scharf-saure Garnelensuppe)", "grund": "In thailändischen Restaurants weltweit Standard, als Geschmacksrichtung für Fertigprodukte verbreitet und seit 2024 UNESCO-Kulturerbe."},
+  {"gericht": "Pad Thai (gebratene Reisnudeln)", "grund": "Das international meistbekannte thailändische Gericht, in Restaurants, Imbissen und als Fertigprodukt auf allen Kontinenten."}
+ ]
+}

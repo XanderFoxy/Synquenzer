@@ -1,0 +1,301 @@
+{
+ "land": "Slowenien",
+ "iso2": "SI",
+ "referenz": {
+  "name_des_gerichts": "Krainer Wurst",
+  "schon_vorhanden": true,
+  "warum": "Slowenien hat kein amtliches Nationalgericht. Die Krainer Wurst (Kranjska klobasa) ist im In- und Ausland das bekannteste slowenische Erzeugnis und seit 2015 in der EU als geschützte geografische Angabe eingetragen. Ehrlich: Als Festgebäck mit größtem Symbolwert gilt die Potica (EU-geschützt seit 2021), und die Wikipedia-Liste nennt außerdem Cremeschnitte, Buchweizen-Gerichte, Štruklji und Idrijski žlikrofi – drei davon sind hier ergänzt.",
+  "quelle": "https://en.wikipedia.org/wiki/Carniolan_sausage ; https://en.wikipedia.org/wiki/National_dish ; https://www.gov.si/en/news/2021-04-22-european-commission-protects-slovenska-potica/"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Krainer Wurst",
+   "feld": "dublette",
+   "alt": "Steht in europa_nord_ost.json und europa_west_sued.json je einmal",
+   "neu": "Nur einen Eintrag behalten (Texte zusammenführen)",
+   "grund": "Doppelter Eintrag desselben Gerichts im selben Land.",
+   "quelle": "Datenabgleich europa_nord_ost.json / europa_west_sued.json"
+  },
+  {
+   "gericht": "Potica (Nussrolle)",
+   "feld": "dublette",
+   "alt": "‚Potica (Nussrolle)‘ (europa_nord_ost.json) und ‚Potica‘ (europa_west_sued.json)",
+   "neu": "Nur einen Eintrag behalten (Texte zusammenführen)",
+   "grund": "Doppelter Eintrag desselben Gerichts im selben Land.",
+   "quelle": "Datenabgleich europa_nord_ost.json / europa_west_sued.json"
+  }
+ ],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Buchweizensterz",
+   "original": "Ajdovi žganci",
+   "kurz": "Buchweizenmehl, in Wasser gegart und mit der Gabel zu lockeren Krümeln gerissen, übergossen mit Schmalz und Grieben – das alte Bauernfrühstück Sloweniens.",
+   "herkunft": "Žganci sind ein Sterz aus Mehl, das in Wasser gegart und dann zu Krümeln zerteilt wird; die bekannteste Form ist aus Buchweizen. Sie waren über Jahrhunderte das Grundnahrungsmittel der Bauern, besonders in Oberkrain und der Steiermark, und wurden morgens zu Sauermilch oder Kaffee gegessen. Sie werden häufig als altes slowenisches Nationalgericht bezeichnet.",
+   "urrezept": "Buchweizenmehl wird als Klumpen in gesalzenes kochendes Wasser gegeben, mit einem Kochlöffelstiel durchstochen und gegart, dann wird das Wasser teilweise abgegossen und alles mit der Gabel zerrissen; zum Schluss Schmalz mit Grieben darüber.",
+   "heute": "Als Beilage zu Gulasch, Krautgerichten oder Pilzsoße oder klassisch mit Grieben (ocvirki) und Sauermilch; es gibt sie auch aus Mais (koruzni žganci).",
+   "echt_tipps": [
+    "Das Mehl als einen Klumpen ins Wasser geben und nicht umrühren",
+    "Mit dem Stiel des Kochlöffels Löcher hineinstechen, damit es gleichmäßig gart",
+    "Einen Teil des Kochwassers abgießen und aufheben, um die Masse bei Bedarf geschmeidiger zu machen",
+    "Mit Grieben und Schmalz übergießen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Buchweizenmehl"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Schweineschmalz"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Schweinegrieben (ocvirki)"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Sauermilch oder Joghurt (dazu)"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Das Wasser mit dem Salz in einem großen Topf aufkochen.",
+    "Das Buchweizenmehl auf einmal als Haufen hineingeben, nicht rühren.",
+    "Mit dem Stiel des Kochlöffels einige Löcher in die Mitte stechen und bei schwacher Hitze 20–25 Minuten zugedeckt köcheln lassen.",
+    "Etwa die Hälfte des Wassers abgießen und aufbewahren.",
+    "Die Masse mit einer Gabel kräftig zu kleinen Krümeln zerreißen; ist sie zu trocken, etwas Kochwasser zugeben und kurz ziehen lassen.",
+    "Schmalz mit den Grieben erhitzen, über die Žganci gießen und mit Sauermilch servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Žganci",
+     "url": "https://en.wikipedia.org/wiki/Žganci"
+    },
+    {
+     "titel": "Wikipedia (en): Slovenian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Slovenian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Sloweniens kaum bekannt."
+  },
+  {
+   "name": "Idrijaer Teigtaschen",
+   "original": "Idrijski žlikrofi",
+   "kurz": "Winzige, hütchenförmige Teigtaschen mit Kartoffel-Speck-Füllung und Majoran aus der Bergbaustadt Idrija, klassisch mit Lammragout (bakalca).",
+   "herkunft": "Žlikrofi stammen aus Idrija, der alten Quecksilber-Bergbaustadt im Westen Sloweniens, wo sie nachweislich seit dem 19. Jahrhundert gemacht werden. Typisch ist die kleine Form mit einer ‚Mütze‘, die durch das Zusammendrücken mit dem Finger entsteht. 2010 wurden sie als erstes slowenisches Gericht in der EU als garantiert traditionelle Spezialität (g.t.S.) eingetragen.",
+   "urrezept": "Ein dünn ausgerollter Nudelteig wird mit kleinen Häufchen einer Füllung aus Kartoffeln, Speck, Zwiebel, Majoran und Schnittlauch belegt, eingeschlagen, ausgestochen und mit dem Finger zu Hütchen geformt; dann in Salzwasser gekocht.",
+   "heute": "Serviert mit bakalca (Lamm- oder Hammelragout), mit Grieben oder als Beilage zu Fleisch.",
+   "echt_tipps": [
+    "Die Füllung sehr fein und kräftig mit Majoran würzen",
+    "Nur haselnussgroße Häufchen – Žlikrofi sind klein",
+    "Mit dem Finger eine Delle eindrücken, so entsteht die typische Hütchenform",
+    "Nur kurz kochen, bis sie aufschwimmen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Idrija",
+     "was": "Bergbaustadt, aus der die Žlikrofi stammen (EU-g.t.S. 2010)."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 50,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Räucherspeck"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrockneter Majoran"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Schnittlauch"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Butter"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Eier, Wasser und Salz zu einem glatten Nudelteig kneten und 30 Minuten ruhen lassen.",
+    "Kartoffeln kochen und stampfen; Speck und Zwiebel fein würfeln, anbraten und mit Majoran, Schnittlauch, Pfeffer und Salz unter die Kartoffeln mischen.",
+    "Den Teig sehr dünn ausrollen und in 6 cm breite Streifen schneiden.",
+    "Haselnussgroße Häufchen Füllung im Abstand von 3 cm auf den Streifen setzen, den Teig darüberklappen, zwischen den Häufchen andrücken und halbmondförmig ausstechen.",
+    "Jede Tasche mit dem Finger in der Mitte eindrücken, sodass ein Hütchen entsteht.",
+    "In Salzwasser 3–4 Minuten kochen, bis sie aufschwimmen, und mit Butter, Grieben oder Lammragout servieren."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Idrijski žlikrofi",
+     "url": "https://en.wikipedia.org/wiki/Idrijski_žlikrofi"
+    },
+    {
+     "titel": "Republik Slowenien: Geschützte Agrarerzeugnisse und Lebensmittel (2021)",
+     "url": "https://www.gov.si/assets/ministrstva/MKGP/PODROCJA/HRANA/SHEME-KAKOVOSTI/PUBLIKACIJA/Protected_Slovenian_Agricultural_Products_and_Foodstuffs_2021.pdf"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Eine regionale Spezialität, im Ausland kaum bekannt."
+  },
+  {
+   "name": "Übermurische Schichttorte",
+   "original": "Prekmurska gibanica",
+   "kurz": "Hohe Schichttorte aus Strudelteig mit vier Füllungen – Mohn, Quark, Walnuss und Apfel –, mehrfach wiederholt und mit Sahne übergossen.",
+   "herkunft": "Die Gibanica stammt aus Prekmurje (Übermurgebiet) im Nordosten Sloweniens an der Grenze zu Ungarn und Österreich und war ursprünglich ein Festgebäck zu Hochzeiten und Feiertagen. Typisch ist die feste Reihenfolge der Schichten: Mohn, Quark, Walnüsse, Äpfel – je zweimal wiederholt zwischen dünnen Teigblättern. Seit 2010 ist sie in der EU als garantiert traditionelle Spezialität (g.t.S.) geschützt.",
+   "urrezept": "Auf einen Mürbeteigboden werden abwechselnd Strudelblätter und die vier Füllungen geschichtet, jede Lage wird mit Sahne und Butter beträufelt, dann wird die Torte langsam im Ofen gebacken.",
+   "heute": "In Bäckereien und Gasthäusern im ganzen Land, stückweise warm oder kalt serviert.",
+   "echt_tipps": [
+    "Die Reihenfolge einhalten: Mohn, Quark, Nuss, Apfel – zweimal",
+    "Jede Lage mit Sahne beträufeln, damit die Torte saftig wird",
+    "Langsam bei mäßiger Hitze backen",
+    "Vor dem Anschneiden gut auskühlen lassen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Mürbeteig (für den Boden)"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Strudelteigblätter (Filo)"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "gemahlener Mohn"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Quark"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "gemahlene Walnüsse"
+    },
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "säuerliche Äpfel, gerieben"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Zimt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Vanilleschote"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "zerlassene Butter"
+    }
+   ],
+   "portionen": 16,
+   "schritte": [
+    "Ofen auf 180 °C vorheizen. Eine eckige Form (ca. 25 × 30 cm) mit dem Mürbeteig auslegen.",
+    "Füllungen vorbereiten: Mohn mit 80 g Zucker; Quark mit Eiern, 80 g Zucker und Vanille; Walnüsse mit 50 g Zucker; geriebene Äpfel mit restlichem Zucker und Zimt.",
+    "Ein Strudelblatt auf den Boden legen, mit Butter und Sahne beträufeln und die Mohnfüllung darauf verteilen.",
+    "Wieder ein Strudelblatt, Butter und Sahne, dann Quark; danach Walnüsse, dann Äpfel – jeweils durch ein Teigblatt getrennt.",
+    "Die vier Schichten in derselben Reihenfolge wiederholen und mit einem Teigblatt abschließen.",
+    "Die restliche Sahne und Butter darübergießen und etwa 1 ½ Stunden backen; vollständig abkühlen lassen."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Prekmurska gibanica",
+     "url": "https://en.wikipedia.org/wiki/Prekmurska_gibanica"
+    },
+    {
+     "titel": "Republik Slowenien: Geschützte Agrarerzeugnisse und Lebensmittel (2021)",
+     "url": "https://www.gov.si/assets/ministrstva/MKGP/PODROCJA/HRANA/SHEME-KAKOVOSTI/PUBLIKACIJA/Protected_Slovenian_Agricultural_Products_and_Foodstuffs_2021.pdf"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Sloweniens kaum bekannt."
+  }
+ ]
+}

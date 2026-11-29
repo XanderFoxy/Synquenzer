@@ -36,3 +36,18 @@
 - 2,29 €/UE Eigenbeitrag, allgemeiner IK 1.603 € gesamt (service.bremen.de); Befreiung auf Antrag bei Bürgergeld/ALG/Sozialhilfe; seit 01.08.2026 Prioritäten geändert, freiwillige Zulassungen ausgesetzt (dresden.de) -> nur als Hinweis
 ## Kinder
 - ANTON: komplett gratis, ohne Werbung, auch DaZ A1/A2 (App Store id1180554775); MITsprache Sprachförderspiel gratis, ohne In-App, ohne Tracking (apps.apple.com/de/app/id1640440214); Oriolus DaZ; Klett Zebra/Niko/Piri gratis Download, Schuljahr per In-App; Studycat In-App
+## Goethe "Deutsch für dich": Community ABGESCHALTET, Anmeldung nicht mehr möglich; Übungen A1–C2 weiter gratis (goethe.de/dfd)
+## ANTON: alle Inhalte gratis, ohne Werbung, DaZ A1/A2; ANTON Plus optional (Offline, Avatar, Spiele) ca. 9,99 €/Jahr (App Store DE, Zuordnung unsicher)
+## Bibliothek eLearning: Tübingen eAusleihe -> LinguaTV + IWDL (dvv-Deutschkurs); Ludwigsburg LinguaTV 17 Kurse A1–C1, 6 Monate Ausleihe, Sprechtreff Deutsch; Köln: Rosetta Stone mit Bibliothekskarte, 30 Sprachen (stadt-koeln.de/artikel/74267); Köln "sprachraum" Gesprächskreis gratis ohne Anmeldung, ab B1; Geflüchtete teils kostenloser Ausweis (Tübingen)
+## Anki: Desktop gratis, AnkiDroid gratis, AnkiWeb gratis; AnkiMobile iPhone einmalig ca. 25–30 € (App Store id373493387); Warnung vor Nachahmer-Apps
+## Sprechen: Sprachcafés vhs (Berlin Mitte Mi 13–15 ohne Anmeldung), Dresden Liste ehrenamtl. Sprachtreffs (Juli 2025 PDF), Little World (Uni Potsdam PDF, Ehrenamt-Videochat)
+## Little World: gratis Vermittlung Lernende (mittleres Niveau) <-> muttersprachl. Ehrenamtliche, online/Telefon/persönlich, Fragebogen ~6 Min, 30 Min/Woche (home.little-world.com/en)
+## deutsch.info: EU-Projekt, gratis, A1–B1 (+Teil B2), 13 Sprachen, Fokus Migranten (up2europe) – Login unklar
+## ÖIF Sprachportal (sprachportal.at): Live-Onlinekurse Mo–Fr täglich A1, A2, B1 (+B2 laut Flyer 2023), kostenlos OHNE Anmeldung (integrationsfonds.at/ukraine/online-deutschkurse); Übungen, Vokabeltrainer A1, 360°-Bilder; Österreich-Bezug (Wortschatz/Landeskunde)
+## YouTube: Learn German with Anja (Anfänger), Deutsch mit Marija (Prüfung), Deutsch für Euch (Grammatik A1–B2) (lingoda 2026)
+## Goethe Vokabeltrainer App: A1–B1, Basisversion gratis, Erweiterung Abo (1/3/12 Monate) (goethe.de/prj/dvt/de/index.html, apps.apple.com/app/id556856424)
+## DW Learn German App: Einstufungstest, laut Store alle GER-Stufen, Alpha bis Prüfungstraining; Lingoda 2026: stärkste komplett kostenlose App
+## DW "Deutsch im Job – Profis gesucht": B1, Gastro, Maschinenbau, Gebäudereinigung, Pflege, Handel; learngerman.dw.com/de/deutsch-im-job-profis-gesucht/c-39902336 (IHK München Liste Aug 2024 gratis)
+## Goethe "Arbeit & Beruf" Übungen gratis (goethe.de/de/spr/ueb/aub.html)
+## nachrichtenleicht (Deutschlandfunk): Einfache Sprache, täglicher Podcast Mo–Fr ~5 Min (ersetzt Wochen-Podcast), Artikel nachrichtenleicht.de (berlin.de politikportal); tagesschau in Einfacher Sprache seit Juni 2024 Mo–Fr, auch Audio-Podcast (tagesschau.de/einfache-sprache)
+## Duolingo: Deutsch-Kurs Inhalte bis B2 (Duolingo Score 129) seit April 2026 (blog.duolingo.com/courses-teach-advanced-content, techcrunch 22.04.2026); Kritik: Kursabschluss ≠ B2-Fähigkeit

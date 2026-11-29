@@ -23,7 +23,7 @@ KAPITEL = [
     ('digital',     'sparen-digital.json',         'Digital günstiger',       'Abos, Münzen, Tarife – derselbe Dienst für weniger.',   '#557424', '#fff', 'muenze'),
     ('handy',       'handy-privat.json',           'Handy: günstig & privat', 'Weniger zahlen, weniger preisgeben.',                   '#454c9a', '#fff', 'schloss'),
     ('cookies',     'cookies-kleingedrucktes.json','Cookies & Kleingedrucktes','Nicht in die Falle tappen.',                           '#b33d70', '#fff', 'lupe'),
-    ('not',         'not-und-vorbilder.json',      'Aus der Not',             'Wahre Geschichten genialer Improvisation.',             '#33585d', '#fff', 'kompass'),
+    ('not',         'not-und-vorbilder.json',      'Aus der Not eine Tugend', 'Wahre Geschichten genialer Improvisation – und die Bücher, die es vorgemacht haben.', '#33585d', '#fff', 'kompass'),
 ]
 
 # Feste Wahl „Kniff des Kapitels“ aus den Rechercheberichten; sonst wird berechnet
@@ -341,3 +341,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    # Schritt B: Werkzeuge (Finder, Spar-Rechner), Kniff des Tages, Link-Verzeichnis, Vorbild-Bücher
+    import runpy
+    runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'werkzeuge.py'), run_name='__main__')

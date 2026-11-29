@@ -13,3 +13,5 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
 - [05:55] FERTIG Baustein 2: _bau/noten/teile/1-kopf.js + 2-satz.js (lesen(xml), setzen(st, breite) → {svg, spalten, zeilen, takte}); Prüfbilder _bau/noten/probe/s1-s3.png sehen gut aus
   (Testseite _bau/noten/probe/satz.html, Server: python3 -m http.server 8937 im App-Ordner; Port 8765 gehört einer anderen Sitzung!).
 - Nächster: 3-spieler.js (Web Audio, Lookahead), 4-ansicht.js (Liste/Detail), noten.css, Einbau in 03-lieder.js + index.html Segment
+- [06:05] FERTIG Baustein 3: _bau/noten/teile/3-spieler.js (audioBereit, ton, spielNoten, neuerSpieler(st,{zeit,ende}) mit spielen/stopp/tempo/hand/position).
+- Nächster: 4-ansicht.js (zeige(ziel, rest, H): Liste frei/original, Detail frei mit Notenblatt+Leiste, Detail original), 5-ende.js (window.WZN)

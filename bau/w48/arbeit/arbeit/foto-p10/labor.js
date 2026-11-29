@@ -505,6 +505,8 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; Lb = m4.a; }
   else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Lb = 1.0 - smoothstep(0.0, 1.2, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
   if (mitHaut == 1) Hs = max(Hs, M(haut));
+  // 0.9.1: Haut-Schutz nur auf hautfarbenen Pixeln – die weiche Haut-Karte reichte über die Kante hinaus, im Low-Key blieb so ein heller Saum um Gesicht/Schultern
+  { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
   if (zeige == 1){ aus = vec4(ansicht(c, max(Mo, 0.5*Lb), vec3(0.96, 0.68, 0.22)), 1.0); return; }
   float wO = mix(0.45, 1.0, clamp(Mo, 0.0, 1.0));
   vec4 k = mitKarte == 1 ? F4(karte) : vec4(0.0, 0.0, l, l);

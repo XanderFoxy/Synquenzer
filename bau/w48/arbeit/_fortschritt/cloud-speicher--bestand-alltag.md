@@ -14,3 +14,7 @@ Notizen je App -> arbeit/speicher/alltag-notizen/NN-app.md
 - Nächster: Atem (speicher.js)
 - [x] Atem -> alltag-notizen/03-atem.md (atem.v1.* + IDB atem.v1.musik bis 13 MB Audio)
 - Nächster: Mein Amt (push/amt/index.html)
+- [x] Mein Amt -> alltag-notizen/04-amt.md (nur jc-* Haken; Belege = Repo-Dateien)
+- Nächster: Ton-Post (arbeit/ton-post vs git show HEAD:ton-post/)
+- [x] Ton-Post -> alltag-notizen/05-ton-post.md (ton-post-code Geheimnis, ton-post-stand-1 Upload-Fortsetzung; Audio schon in Supabase)
+- Nächster: Bildwerk (push/foto)
