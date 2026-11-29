@@ -1,0 +1,30 @@
+{
+ "id": "garfield",
+ "kurzname": "Garfield",
+ "name": "Garfield – Fan-Lexikon",
+ "beschreibung": "Alles über den Kater: Entstehung, Macher, Figuren, Hefte in Deutschland, Spiele, Easter Eggs, Sammeln.",
+ "theme_color": "#F28C1B",
+ "hintergrund": "#FFF4E0",
+ "color_scheme": "light",
+ "farben": {
+  "grund": "#FFF4E0", "flaeche": "#FFFFFF", "flaeche2": "#FFEACB", "text": "#3A2314", "text2": "#7B5B40", "rand": "rgba(120,70,20,.16)", "link": "#A8460A",
+  "akzent": "#F28C1B", "akzent-text": "#2E1A0E", "akzent-stark": "#B4500C", "akzent-stark-text": "#FFFFFF", "akzent2": "#C8402A", "akzent2-text": "#FFFFFF",
+  "kopf-grund": "rgba(255,244,224,.88)", "schatten": "0 1px 0 rgba(120,60,10,.06), 0 10px 24px -16px rgba(120,60,10,.45)",
+  "hero-grund": "linear-gradient(160deg,#FFC25C 0%,#F28C1B 58%,#E0702A 100%)", "hero-text": "#2E1A0E", "hero-schatten": "0 2px 0 rgba(255,255,255,.35)", "hero-chip": "rgba(255,255,255,.6)",
+  "wk-grund": "#FFFFFF", "wk-text": "#3A2314", "wk-titel": "#C8402A", "stern": "#E39B00",
+  "gruen": "#2F6E1C", "gruen-bg": "#E3F3D6", "gelb": "#7A5000", "gelb-bg": "#FFF0C2", "gelb-rand": "#E0A82E", "rot": "#A8231B", "rot-bg": "#FBE0DA", "grau-bg": "#F2E7D8",
+  "abo": "#1D5FA8", "abo-bg": "#DDEBFA", "frage-grund": "#3A2314", "frage-text": "#FFF4E0",
+  "ausweis-grund": "linear-gradient(120deg,#F28C1B,#F6B13D)", "ausweis-text": "#2E1A0E", "mark": "#FFD86B",
+  "schrift": "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  "schrift-titel": "ui-rounded,'SF Pro Rounded','Arial Rounded MT Bold',system-ui,sans-serif"
+ },
+ "kachelfarben": [["#F28C1B","#2E1A0E"],["#C8402A","#FFFFFF"],["#F6C445","#3A2314"],["#4E7A28","#FFFFFF"],["#8A5A33","#FFFFFF"],["#FFE2B0","#3A2314"],["#3A2314","#FFE2B0"]],
+ "extra_css": ".kachel::before{content:'';position:absolute;top:-14px;right:66px;width:9px;height:46px;border-radius:5px;background:currentColor;opacity:.12;transform:rotate(20deg);box-shadow:15px 6px 0 currentColor}",
+ "vorschlaege": ["Lasagne", "Montag", "Odie", "Heft", "Ehapa", "Pixowl", "Kochbuch", "Halloween", "Nermal", "Lizenz"],
+ "ueber": [
+  "Ein Fan-Lexikon mit eigenen Texten. Jede Angabe hat Quellen zum Nachprüfen; was nicht sicher ist, steht als „Noch unsicher“ da.",
+  "Fotos: nur frei lizenzierte Bilder von Menschen und Orten aus Wikimedia Commons, jeweils mit Urheber und Lizenz. Zeichnungen des Katers sind geschützt und deshalb hier nicht abgebildet – dafür führen Links zu den offiziellen Archiven. Die Symbole sind selbst gezeichnet.",
+  "Offline: Texte sind nach dem ersten Besuch auch ohne Netz da. Fotos kommen von Wikimedia Commons und sind offline nur da, wenn sie schon einmal geladen wurden.",
+  "Gemerkte Einträge bleiben nur auf diesem Gerät."
+ ]
+}

@@ -54,3 +54,14 @@
 - Softeis-Tüte DE: keine Produktseite gefunden; nur "Premium Waffel" erwähnt -> unsicher markieren
 - Muffins DE (Produktseiten): Apple Salted Caramel Muffin (4150, Salted-Caramel-Füllung + Apfelstücke, saisonal), Himbeer Cheesecake Muffin, Marmor Muffin, Pecannuss Caramel Muffin; AT/CH: Schoko Muffin, Heidelbeer Muffin
 - McFrappé Vanille DE (mcfrapp-vanille-regular-7521): "eisgekühlter Milchshake mit Kaffeegeschmack, mit Vanille und Sahnetopping"; Frappé-Pulver generisch: Zucker, Magermilchpulver, Glukosesirup, Kokosfett, Xanthan, Aroma (nicht McD)
+## Apfeltasche Zutaten OFFIZIELL DE (Produktseite heie-apfeltasche-200056, Suchauszug)
+- "Trinkwasser, 23 % Äpfel, WEIZENMEHL, pflanzliche Öle (Palm, Raps), Zucker, modifizierte Maisstärke, Dextrose, Salz, Gewürze (gemahlener Zimt, gemahlene Muskatnuss), Zitronensaftkonzentrat, karamellisierter Zuckersirup, Cassia-Extrakt."
+- PDF 2019: 22 % Äpfel, Verdickungsmittel E1422, E1412; ohne Milch/Ei (nicht offiziell als vegan beworben)
+- das-ist-drin.de: 264 kcal (Drittseite); Backefix + Sally's Blog Nachbau-Rezepte
+## Sundae-Sauce Nachbau
+- eathealthy365 (Blog): Hot Fudge mit gezuckerter Kondensmilch, keine Kondensmilch ungezuckert?, brauner Zucker zu melassig, dickt beim Abkühlen 10–15 min nach; ATK hot fudge: Kakao + Halbbitter-Schoko. Kein McD-Rezept verifiziert.
+- DE "Neuheiten/beliebteste Produkte" (mcdonalds.com/de/de-de/produkte/neuheiten.html): Getränke-Rangliste Coca-Cola (inkl. Zero Sugar), Fanta Orange, Lipton Iced Tea, Sprite, Pink Dragonfruit & Sprite
+- Fizzer: "Cherry Kiss & Sprite" (Sauerkirschgeschmack), "Pink Dragonfruit & Sprite" (hogapage/Newsroom "die-neuen-mccafe-drinks")
+- Herbst 2026 (Newsroom PDF "von cold bis cozy"): Winter Spiced Latte, Matcha Blueberry, Cozy Pink, Popcorn Latte; teils Iced, teils Red Bull Zero
+- Mezzo Mix / Schorle: nicht bestätigt (Adelholzener Apfelschorle 0,5 l hat eigene DE-Produktseite 7344)
+- Softeis-Fakten (Taylor Company, taylor-company.com/what-is-soft-serve-overrun-and-why-does-it-matter/ + hard-ice-cream-vs-soft-serve): Ausgabe ca. 18–25 °F (≈ −8 bis −4 °C), Aufschlag (Overrun) meist 35–45 %, Softeis selten > 6 % Fett
