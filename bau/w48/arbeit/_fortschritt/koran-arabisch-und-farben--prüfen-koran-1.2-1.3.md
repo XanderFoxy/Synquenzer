@@ -14,3 +14,13 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
   Alias „تبارك“ (67), „ن“ (68). (صفحة ٢٩٣ -> 17:105 ist RICHTIG, Seite beginnt dort.)
 - Entscheidung: orient.js wird von bau.py aus religion/... kopiert -> Fix als App-Fassung werkzeug/orient.js, bau.py nimmt diese bevorzugt.
 ## Nächster Schritt: weitere Prüfungen sammeln (Lizenz in Über, RTL-Layout, Netz, Leistung), dann Fixes bündeln
+## (3) Netz – Prüfung + Fix FERTIG (bau.py gepatcht, läuft OK)
+- p3_netz.py: jede Verknüpfung gegen Quelltext (Notiz text/psy/vgl/wiss/frage/qv/th, Dossier text+verse): 0 erfundene Ziele/Quellen.
+- Aber Arten falsch (Handdurchsicht aller 96 w-/68 a-Sätze, Listen netz_w_liste.txt / netz_ag_liste.txt): ~16 w + ~14 a falsch, z. B.
+  29:39↔40:24 „Widerspruch“ (beide sagen dasselbe), 17:15↔17:31, 7:157↔29:48, 2:75↔4:157 (Bibel vs Koran), 12:4↔12:100 „Aufhebung“
+  („hebt sie auf den Thron“), 2:106↔16:101 (Lehre), „ohne Widerspruch“, „umgekehrt“, Zitate „viel Widerspruch“.
+- Fix: patch_netz_131.py + 131b + 131c (Sicherung alt: koran-pruef-bausteine/sicherung-1.3/). Neu: Aufhebung nur bei ausdrücklicher
+  Aussage, Zitate zählen nicht, Bibel-vs-Koran = Bezug, „siehe/wie in“ = Verweis, Paar nur wenn Lücke ein Gegeneinander zeigt
+  (Aufzählung -> Beziehung zum Vers der Notiz, unklar -> Bezug), Mehrteil-Notiz ohne Satz = Bezug, Auszug zeigt Zielstelle.
+  Ergebnis: 6575 Verknüpfungen (a124 w308 g90 b6053); Diff netz_diff_131.txt durchgesehen, alle neuen Arten richtig. p3 = 0 echte Befunde.
+## Nächster Schritt: orient.js-Fix als werkzeug/orient.js (Juzʾ-Namen, Ordnungszahlen, تبارك/ن), bau.py nimmt App-Fassung
