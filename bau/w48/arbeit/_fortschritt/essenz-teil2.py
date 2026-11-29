@@ -75,7 +75,7 @@ E2 = {
   'spar_umweg': {'text': 'Das Bundle nutzen: Jedem Launchkey MK4 liegt Ableton Live 12 Lite bei (bis 8 Spuren), dazu Software-Synths und Plugins. Damit spart man eine Einsteiger-DAW, und von Lite aus bietet Ableton verbilligte Upgrades auf die größeren Versionen an.',
       'ersparnis': 'nicht exakt beziffert – Live Lite wird nicht einzeln verkauft; die kleinste Kaufversion Live Intro kostet ca. 79 € (aus Wissen)',
       'quelle': 'https://novationmusic.com/articles/watch-what-software-is-included-with-the-new-launchkey/', 'belegt': 'teilweise – Bundle laut Novation; Euro-Wert aus Wissen'},
-  'wie_es_dazu_kam': 'Seit dem MIDI-Standard von 1983 können Tastaturen Geräte und Computer steuern, ohne selbst Klänge zu erzeugen. Die britische Firma Novation baute ab den 1990ern Synthesizer und brachte 2012 die Launchkey-Reihe als Keyboard eng verzahnt mit Ableton Live (aus Wissen). Die vierte Generation (2024) kann auch ohne Rechner Hardware-Synths steuern und hilft Anfängern mit Akkorden und Tonleitern.',
+  'wie_es_dazu_kam': 'Seit dem MIDI-Standard von 1983 können Tastaturen Geräte und Computer steuern, ohne selbst Klänge zu erzeugen. Die britische Firma Novation baute ab den 1990ern Synthesizer und brachte später die Launchkey-Reihe als Keyboard heraus, das eng mit Ableton Live verzahnt ist. Die vierte Generation (2024) kann auch ohne Rechner Hardware-Synths steuern und hilft Anfängern mit Akkorden und Tonleitern.',
   'aehnliche_konzepte': [
       {'name': 'Pad-Controller für Beats', 'satz': 'Statt Klaviertasten ein Raster aus Gummipads – ideal für Schlagzeug und Clips.'},
       {'name': 'Mini-Keyboard mit 25 Tasten', 'satz': 'Passt in den Rucksack, reicht aber nur für Melodien mit einer Hand.'},
@@ -111,7 +111,7 @@ E2 = {
   'wie_es_dazu_kam': 'Im Sommer 2022 testete Deutschland drei Monate lang das 9-Euro-Ticket für den Nahverkehr im ganzen Land – als Entlastung bei hohen Energiepreisen. Der Erfolg führte zum Deutschlandticket, das am 1. Mai 2023 für 49 € startete. Der Preis stieg 2025 auf 58 € und 2026 auf 63 €; ab 2027 wird er nach einem Kostenindex berechnet.',
   'aehnliche_konzepte': [
       {'name': 'Klimaticket Österreich', 'satz': 'Ein Jahresticket für alle öffentlichen Verkehrsmittel in Österreich, inklusive Fernzügen.'},
-      {'name': 'Generalabonnement Schweiz', 'satz': 'Das Netzabo für fast alle Züge, Busse und Schiffe der Schweiz – das Vorbild aller Flatrate-Tickets.'},
+      {'name': 'Generalabonnement Schweiz', 'satz': 'Das Netzabo für fast alle Züge, Busse und Schiffe der Schweiz – eines der ältesten Flatrate-Tickets der Welt.'},
       {'name': 'BahnCard 25', 'satz': '25 % auf Fernverkehrstickets – die Ergänzung für längere Strecken.'},
       {'name': 'Kostenloser Nahverkehr in Luxemburg', 'satz': 'Seit 2020 fahren Busse und Bahnen im ganzen Land gratis.'},
       {'name': 'Semesterticket', 'satz': 'Für Studierende über den Semesterbeitrag – deutlich günstiger als das reguläre Abo.'},

@@ -17,3 +17,5 @@ Start: 2026-11-29
 - Nächster Schritt: Bau-Skript _fortschritt/essenz-teil1.py (Bereiche 1-13) und essenz-teil2.py (14-25), dann essenz-zusammen.py -> daten/_essenz.json
 - [x] Baustein essenz-teil1.py fertig (13 Bereiche: alltag-werkzeug .. genuss), lauffähig geprüft
 - Nächster Schritt: essenz-teil2.py (gesundheit, gratis-werkzeuge, kueche, mode-individuell, musik-hardware, musik-software, spartipps, sprachen-gratis, technik, umdenker-musik, umdenker-technik, vr-ar)
+- [x] Baustein essenz-teil2.py fertig (12 Bereiche), lauffähig
+- Nächster Schritt: essenz-zusammen.py -> arbeit/gral/daten/_essenz.json, JSON prüfen, bau_app.py-Verträglichkeit prüfen (kein "kategorien")
