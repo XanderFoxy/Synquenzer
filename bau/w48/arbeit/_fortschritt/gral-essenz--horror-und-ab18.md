@@ -38,3 +38,5 @@ Nächster Schritt: _horror/ab18_patch_links.py (Hersteller-Knöpfe) + Puppen-Suc
 - ERLEDIGT (3): _horror/ab18_patch_freihand.py (Kategorie freihand-halterung ersetzt freihaendig-halterungen, Position 7)
 - ERLEDIGT (2): _horror/ab18_patch_links.py (Hersteller-Knöpfe + Puppen-Such/Kategorie-Links entfernt). Reihenfolge: presse -> freihand -> links (alle idempotent)
 Nächster Schritt: Prüfen (JSON, grep Freihändig-Verweise, Probebau in _horror/testbau), Bericht
+- ERLEDIGT: Probebau (Kopie) ok: filme-doku 27 Kat., ab18-maenner 10 Kat. mit freihand-halterung, Hersteller-Knöpfe sichtbar. testbau gelöscht.
+- ALLES FERTIG. Nur noch Bericht.

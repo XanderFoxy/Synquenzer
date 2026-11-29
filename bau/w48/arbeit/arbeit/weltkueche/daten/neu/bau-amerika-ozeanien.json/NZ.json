@@ -1,0 +1,63 @@
+{
+"land": "Neuseeland", "iso2": "NZ",
+"referenz": {
+ "name_des_gerichts": "Pavlova (Baisertorte mit Sahne und Früchten)",
+ "schon_vorhanden": true,
+ "warum": "Neuseeland hat kein amtliches Nationalgericht; die englische Wikipedia nennt Meat Pie, Bacon-and-Egg-Pie, Lamm und Pavlova. Die Pavlova ist das Gericht, mit dem Neuseeland im In- und Ausland am stärksten verbunden wird, und das früheste bekannte Rezept unter diesem Namen stammt aus Neuseeland (1929). Ehrlich zum Streit: Australien beansprucht sie ebenso; als eigenständig neuseeländisch gilt vor allem das Hāngī der Māori (vorhanden).",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Pavlova (dessert) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Pavlova_(dessert)"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Pavlova (Baisertorte mit Sahne und Früchten)", "grund": "Unter dem Namen in Großbritannien, Australien, Nordamerika und darüber hinaus bekannt; Baiserböden und fertige Pavlovas gibt es in Supermärkten mehrerer Kontinente."}
+],
+"neue_gerichte": [
+{
+ "name": "Bacon-and-Egg-Pie (Speck-Eier-Pastete)",
+ "original": "Bacon and egg pie",
+ "kurz": "Eine Pastete aus Blätterteig, in die ganze Eier auf Speck geschlagen werden – kalt oder warm das Picknick- und Strandessen der neuseeländischen Familien.",
+ "herkunft": "Die Verbindung von Speck und Ei gibt es in vielen Ländern; als Pastete ist sie laut englischer Wikipedia besonders im Vereinigten Königreich, in Neuseeland, Kanada und Australien verbreitet, und die Liste der Nationalgerichte nennt sie für Neuseeland. Typisch neuseeländisch ist, die Eier ganz aufzuschlagen, damit man beim Anschneiden die Dotter sieht. Wann sie zum Klassiker wurde, ist nicht belegt.",
+ "urrezept": "Eine Form wird mit Teig ausgelegt, mit Speck belegt, ganze Eier werden darauf geschlagen, mit einem Teigdeckel verschlossen und gebacken.",
+ "heute": "Zum Picknick, am Strand, bei Spendenbasaren und als Mittagessen, oft mit Erbsen, Tomate oder Zwiebel und mit Tomatensoße.",
+ "echt_tipps": ["Fertigen Blätterteig nehmen, wie es auch in Neuseeland üblich ist", "Dotter nicht verrühren – nur das Eiweiß leicht anstechen", "Etwas Milch und Pfeffer zwischen die Eier geben", "Vor dem Anschneiden 20 Minuten abkühlen lassen"],
+ "bv": [],
+ "z": ["2|Stk|Rollen Blätterteig (je 275 g)", "250|g|Frühstücksspeck, in Streifen", "1|Stk|kleine Zwiebel, fein gehackt", "100|g|Erbsen (tiefgekühlt)", "8|Stk|Eier", "60|ml|Milch", "1|Prise|Salz", "1|TL|schwarzer Pfeffer", "1|Stk|Eigelb zum Bestreichen"],
+ "portionen": 6,
+ "schritte": ["Ofen auf 200 °C vorheizen. Eine Form (23 cm) mit einer Teigplatte auslegen.", "Speck und Zwiebel kurz anbraten und auf dem Teig verteilen, Erbsen darüberstreuen.", "Eier vorsichtig darauf aufschlagen, Eiweiß leicht anstechen, Milch dazwischen gießen und mit Salz und Pfeffer würzen.", "Mit der zweiten Teigplatte bedecken, Ränder andrücken, mit Eigelb bestreichen und einige Dampflöcher einstechen.", "35–40 Minuten goldbraun backen.", "20 Minuten abkühlen lassen und warm oder kalt in Stücken servieren."],
+ "zeit_min": 60, "schwierigkeit": "leicht",
+ "q": ["Bacon and egg pie – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bacon_and_egg_pie", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"],
+ "wb": false, "wbg": "Außerhalb des Commonwealth kaum bekannt."
+},
+{
+ "name": "Colonial Goose (gefüllte Lammkeule, „Kolonial-Gans“)",
+ "original": "Colonial goose",
+ "kurz": "Eine entbeinte Lammkeule mit Füllung aus Aprikosen, Honig, Brot und Kräutern, in Rotwein mariniert und gebraten, bis sie aussieht wie eine Gans – ein Pioniergericht Neuseelands.",
+ "herkunft": "Die ersten Siedler in Neuseeland hatten viele Schafe, aber kaum Gänse. Um Festessen wie in der alten Heimat zu kochen, füllten sie laut englischer Wikipedia eine entbeinte Lammkeule und gaben ihr durch eine Rotweinmarinade die Farbe einer gebratenen Gans. Das Gericht war in Neuseeland bis ins letzte Viertel des 20. Jahrhunderts beliebt und wird heute als Klassiker bei Mittwinterfesten um den 21. Juni wieder angeboten.",
+ "urrezept": "Eine Lammkeule wird entbeint, mit getrockneten Aprikosen, Honig, Semmelbröseln, Zwiebel, Petersilie und Thymian oder Salbei gefüllt, zusammengebunden, in Rotwein mariniert und gebraten.",
+ "heute": "Selten im Alltag, aber zu Mittwinterfesten und in Restaurants mit neuseeländischer Traditionsküche; dazu Ofengemüse und Soße.",
+ "echt_tipps": ["Keule beim Metzger entbeinen lassen", "Füllung nicht zu fest einpacken, sie quillt", "Über Nacht in der Rotweinmarinade wenden", "Mit Küchengarn zu einer runden, gansähnlichen Form binden"],
+ "bv": [],
+ "z": ["2|kg|Lammkeule, entbeint", "100|g|getrocknete Aprikosen, gehackt", "2|EL|Honig", "100|g|Semmelbrösel oder Weißbrot vom Vortag", "1|Stk|Zwiebel, fein gehackt", "30|g|Butter", "0.5|Bund|Petersilie", "4|Zweige|Thymian", "1|Stk|Ei", "1|TL|Salz", "400|ml|Rotwein", "2|EL|Öl", "1|Stk|Küchengarn"],
+ "portionen": 6,
+ "schritte": ["Zwiebel in Butter weich dünsten, mit Aprikosen, Honig, Bröseln, gehackter Petersilie, Thymianblättern, Ei und Salz zu einer Füllung mischen.", "Lammkeule flach ausbreiten, Füllung darauf verteilen, aufrollen und mit Küchengarn fest binden.", "Keule im Rotwein über Nacht marinieren und mehrmals wenden.", "Ofen auf 180 °C vorheizen. Keule trocken tupfen, im Öl rundum anbraten und mit etwas Marinade in den Bräter legen.", "Etwa 90 Minuten braten, dabei mit Marinade begießen, bis die Kerntemperatur 62 °C erreicht.", "15 Minuten ruhen lassen, Garn entfernen, in Scheiben schneiden und mit dem eingekochten Bratensaft servieren."],
+ "zeit_min": 150, "schwierigkeit": "anspruchsvoll",
+ "q": ["Colonial goose – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Colonial_goose", "New Zealand cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/New_Zealand_cuisine"],
+ "wb": false, "wbg": "Außerhalb Neuseelands kaum bekannt."
+},
+{
+ "name": "Hokey Pokey (Vanilleeis mit Honigwaben-Karamell)",
+ "original": "Hokey pokey ice cream",
+ "kurz": "Vanilleeis mit knusprigen Stückchen aus luftigem Karamell (Honeycomb) – nach Vanille die beliebteste Eissorte Neuseelands und ein Stück „Kiwiana“.",
+ "herkunft": "„Hokey pokey“ heißt in Neuseeland seit dem späten 19. Jahrhundert das luftige, mit Natron aufgeschäumte Karamell, das anderswo honeycomb toffee genannt wird. Laut englischer Wikipedia ist Hokey-Pokey-Eis nach Vanille die zweitbeliebteste Eissorte Neuseelands und ein häufig genanntes Beispiel für Kiwiana, die typischen Alltagssymbole des Landes. Bis etwa 1980 enthielt es feste Karamellstücke, dann wechselte ein großer Hersteller zu kleinen Honeycomb-Kugeln.",
+ "urrezept": "Zucker und Goldsirup werden zu Karamell gekocht, mit Natron aufgeschäumt, abgekühlt, zerbrochen und unter Vanilleeis gemischt.",
+ "heute": "In jedem Supermarkt und an Eisständen, im Hörnchen oder aus der Familienpackung; das Karamell gibt es auch als Süßigkeit.",
+ "echt_tipps": ["Für das Karamell einen großen Topf nehmen – es schäumt stark auf", "Natron erst einrühren, wenn das Karamell goldbraun ist, und nur kurz", "Ohne Eismaschine: steif geschlagene Sahne mit gezuckerter Kondensmilch mischen", "Karamell erst kurz vor dem Einfrieren unterheben, sonst wird es weich"],
+ "bv": [],
+ "z": ["5|EL|Zucker", "2|EL|Goldsirup (golden syrup)", "1|TL|Natron", "500|ml|Schlagsahne", "397|g|gezuckerte Kondensmilch (1 Dose)", "2|TL|Vanilleextrakt"],
+ "portionen": 8,
+ "schritte": ["Zucker und Goldsirup in einem großen Topf bei mittlerer Hitze unter Rühren schmelzen und 2–3 Minuten köcheln, bis das Karamell goldbraun ist.", "Vom Herd nehmen, Natron schnell einrühren – die Masse schäumt stark auf – und sofort auf ein gefettetes Backpapier gießen. Abkühlen lassen.", "Sahne steif schlagen, Kondensmilch und Vanille unterheben.", "Karamell in kleine Stücke brechen und drei Viertel davon unter die Creme heben.", "In eine Dose füllen, restliches Karamell darüberstreuen und mindestens 6 Stunden gefrieren."],
+ "zeit_min": 30, "schwierigkeit": "leicht",
+ "q": ["Hokey pokey (ice cream) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hokey_pokey_(ice_cream)"],
+ "wb": false, "wbg": "Außerhalb Neuseelands und Australiens kaum bekannt."
+}
+]
+}

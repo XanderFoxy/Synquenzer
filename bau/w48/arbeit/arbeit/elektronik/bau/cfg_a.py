@@ -62,7 +62,7 @@ CFG_A = {
   {"e": "messen", "titel": "Lampen-Detektiv", "variante": "lampe",
    "aufgabe": "Die Lampe leuchtet nicht. Tippe zwei Messpunkte an, um den Widerstand dazwischen zu messen. Finde den Fehler mit möglichst wenigen Messungen.",
    "legende": "Drähte, Leiterbahn, Sicherung und Schalter (an): fast 0 Ω. Die Lampe: etwa 12 Ω. OL heißt: keine Verbindung.",
-   "punkte": ["Batterie +", "Sicherung", "Leiterbahn", "Schalter", "Lampe", "Batterie −"],
+   "punkte": ["A Batterie +", "B", "C", "D", "E", "F Batterie −"],
    "segmente": [
      {"name": "Zuleitungsdraht", "ohm": 0.1, "fehler": {"art": "offen", "text": "Kabelbruch im Zuleitungsdraht: innen gerissen, außen heil."}},
      {"name": "Sicherung", "ohm": 0.1, "fehler": {"art": "offen", "text": "Durchgebrannte Sicherung: Der feine Draht ist geschmolzen."}},

@@ -54,7 +54,7 @@ NEU = {
             'preis_eur': 185,
             'preis_hinweis': 'Klemme im Lieferumfang des Solace Pro (Gerät ca. 185 € bei aio.lv; laut Händlerangaben um 180° verstellbar). '
                              'Das Lovense Pro Grip Kit ist als Zubehör bei Galaxus gelistet, Preis nicht ermittelt.',
-            'fuer_wen': 'Wer ohnehin einen motorisierten Stroker möchte: Die Halterung ist schon dabei, und der Motor stammt aus einem '
+            'fuer_wen': 'Preis = ganzes Gerät, die Klemme liegt bei. Wer ohnehin einen motorisierten Stroker möchte: Die Halterung ist schon dabei, und der Motor stammt aus einem '
                         'fertigen, für diesen Zweck gebauten Gerät – siehe Automatische Stroker.',
         },
     ],

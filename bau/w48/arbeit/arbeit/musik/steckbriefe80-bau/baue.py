@@ -112,7 +112,8 @@ for a in acts:
     # Charttabelle/GER-Jahr = oft Erscheinungsjahr: bei gleichem Titel das Chartjahr aus den Archivdaten nehmen
     dj={norm(h['titel']):h['jahr'] for h in hs if h['land']=='DE'}
     for k in K:
-        if k['quelle']!='daten' and not k.get('einstieg') and norm(k['titel']) in dj: k['jahr']=dj[norm(k['titel'])]
+        k['jahr_orig']=k['jahr']
+        if k['quelle']!='daten' and not k.get('einstieg') and norm(k['titel']) in dj: k['jahr']=max(k['jahr'],dj[norm(k['titel'])]) if dj[norm(k['titel'])]-k['jahr']>1 else k['jahr']
     if name in ERSTER_FIX:
         f=norm(ERSTER_FIX[name]); KK=[k for k in K if norm(k['titel']).startswith(f)]
         if KK: K=KK
@@ -128,10 +129,12 @@ for a in acts:
         ein=next((k['einstieg'] for k in gleich if k.get('einstieg')),None)
         pl=(de_k[0]['platz'] if de_k else best['platz'])
         titel=(dat[0]['titel'] if dat else (de_k[0]['titel'] if de_k else best['titel']))
-        jahr=min(k['jahr'] for k in gleich)
-        if ein: jahr=int(ein[:4])
+        tab=[k for k in gleich if k['quelle']!='daten']
+        if ein: jahr=int(ein[:4]); jart='Charteinstieg'
+        elif tab: jahr=min(k['jahr_orig'] for k in tab); jart='Erscheinungsjahr laut Diskografie'
+        else: jahr=min(k['jahr'] for k in gleich); jart='Chartjahr im Hit-Archiv'
         qs=sorted(set(k['quelle'] for k in gleich))
-        eh={'titel':titel,'jahr':jahr,'datum_einstieg':ein,'hoechster_platz':pl}
+        eh={'titel':titel,'jahr':jahr,'jahr_art':jart,'datum_einstieg':ein,'hoechster_platz':pl}
         n1=next((k.get('nr1_ab') for k in dat if k.get('nr1_ab')),None)
         if n1: eh['erstmals_platz_1']=n1
         eh['beleg']={'de':'Wikipedia (de), Chartangaben','de_disko':'Wikipedia (de), Diskografie','en':'Wikipedia (en), Chartspalte GER','en_disko':'Wikipedia (en), Diskografie, Spalte GER','daten':'Hit-Archiv-Chartdaten'}[best['quelle'] if best['quelle']!='daten' or not de_k else de_k[0]['quelle']]
@@ -139,7 +142,7 @@ for a in acts:
     else:
         dde=[h for h in hs if h['land']=='DE']
         if dde:
-            eh={'titel':dde[0]['titel'],'jahr':dde[0]['jahr'],'datum_einstieg':None,'hoechster_platz':None,'beleg':'Hit-Archiv-Chartdaten (Höchstplatz nicht geprüft)','unsicher':True}
+            eh={'titel':dde[0]['titel'],'jahr':dde[0]['jahr'],'jahr_art':'Chartjahr im Hit-Archiv','datum_einstieg':None,'hoechster_platz':None,'beleg':'Hit-Archiv-Chartdaten (Höchstplatz nicht geprüft)','unsicher':True}
         stat['ohne_hit']+=1
     # Herkunft / aktiv seit / Stil
     dib={}
@@ -150,6 +153,8 @@ for a in acts:
     gort=klar(felder(pd).get('geburtsort','')) if pd else ''
     herkunft=dib.get('herkunft') or (gort if gort else None) or herkunft_en(e.get('origin'))
     he=herkunft_en(e.get('origin'))
+    LAENDER=('Vereinigtes Königreich','Vereinigte Staaten','USA','Deutschland','Großbritannien','England','Schweden','Italien','Frankreich','Kanada','Niederlande','Belgien','Österreich','Schweiz','Australien','Dänemark','Norwegen','Irland','Schottland')
+    if herkunft in LAENDER and he and he not in LAENDER and ',' not in he: he=f"{he}, {herkunft}"
     if herkunft and ',' not in herkunft and he and ',' in he and herkunft in ('Vereinigtes Königreich','Vereinigte Staaten','USA','Deutschland','Großbritannien','England','Schweden','Italien','Frankreich','Kanada','Niederlande','Belgien','Österreich','Schweiz','Australien','Dänemark','Norwegen','Irland','Schottland'): herkunft=he
     if herkunft: herkunft=herkunft.replace('Vereinigte Staaten','USA').replace('Vereinigtes Königreich','Großbritannien').replace('Vereinigte Staaten von Amerika','USA')
     herkunft=HERKUNFT_FIX.get(name,herkunft)

@@ -2,7 +2,7 @@
   "bereich": "Männer-Geräte: alle Arten von Masturbatoren (nur für Erwachsene)",
   "ab18": true,
   "stand": "Nov 2026",
-  "hinweis": "Sachliche Übersicht für Erwachsene im Stil eines Testmagazins. Keine Bilder, keine expliziten Inhalte, keine Affiliate-Links. Preise sind ca.-Werte aus Händler- und Preisvergleichsangaben (Stand der Fundstelle, Nov 2026 nicht live geprüft). Wo „grob“ steht, ist der Preis nicht sicher belegt. Lautstärke-Angaben in dB sind fast immer Herstellerangaben, ein unabhängiger Lautstärketest für Männer-Geräte wurde nicht gefunden. „Laut Presse“ heißt: Der Test- oder Erfahrungswert stammt aus einem Pressebericht, einer Review- oder Vergleichsseite (z. B. Testix UK, T3, MEL Magazine, Journal du Geek) und wurde hier nicht selbst gemessen. Die Quelle steht dahinter in Klammern und mit Link in den Quellen der Kategorie. Werte der Stiftung Warentest stammen aus deren Pressemitteilung und Presseberichten zum Test, weil test.de in der Recherche nicht geöffnet werden konnte.",
+  "hinweis": "Sachliche Übersicht für Erwachsene im Stil eines Testmagazins. Keine expliziten Inhalte, keine Affiliate-Links. Preise sind ca.-Werte aus Händler- und Preisvergleichsangaben (Stand der Fundstelle, Nov 2026 nicht live geprüft). Wo „grob“ steht, ist der Preis nicht sicher belegt. Lautstärke-Angaben in dB sind fast immer Herstellerangaben, ein unabhängiger Lautstärketest für Männer-Geräte wurde nicht gefunden. „Laut Presse“ heißt: Der Test- oder Erfahrungswert stammt aus einem Pressebericht, einer Review- oder Vergleichsseite (z. B. Testix UK, T3, MEL Magazine, Journal du Geek) und wurde hier nicht selbst gemessen. Die Quelle steht dahinter in Klammern und mit Link in den Quellen der Kategorie. Werte der Stiftung Warentest stammen aus deren Pressemitteilung und Presseberichten zum Test, weil test.de in der Recherche nicht geöffnet werden konnte. Bilder: keine in der App. Wo die offizielle Herstellerseite belegt ist, führt der Knopf „Foto beim Hersteller“ dorthin (Produktseite bei LELO Hugo 2, sonst die Startseite des Herstellers). Für die übrigen Geräte war die Herstellerseite in der Recherche nicht erreichbar und wird nicht geraten; Produktfotos zeigen die Händler- und Preisvergleichslinks.",
   "methodik": "WebSearch-Recherche Nov 2026: Stiftung Warentest test 11/2025 (Sextoys) und belgischer Partnertest Test-Achats, VKI, Fachpresse (T3, Journal du Geek, MEL Magazine, Greatist, VICE, Men's Health UK, Engadget), Vergleichsseiten (Testix UK, Dapper & Groomed, Innerbody; teils werbefinanziert), Händlerseiten (Shop Apotheke, dm, Galaxus, Geizhals, aio.lv), Herstellerangaben. Shop-Seiten und test.de konnten nicht direkt geöffnet werden, alle Werte stammen aus Suchergebnissen. Reviews mit Leihgeräten oder Werbung sind als solche markiert.",
   "siehe_auch": "erotik-ab18.json, Kategorie „masturbatoren-maenner“ (Gral Tenga Flip Zero, Preis-Leistung Durex play Slide & Ride, Geheimtipp Arcwave Voy). Diese Datei vertieft das nach Gerätearten und verweist dort, wo dieselben Produkte vorkommen.",
   "warentest_kurz": {
@@ -100,7 +100,13 @@
         {
           "produkt": "Satisfyer Masturbator Egg (3er-Pack)",
           "preis_eur": null,
-          "fuer_wen": "Günstige Alternative der Drogerie-Marke. Kein unabhängiger Test gefunden."
+          "fuer_wen": "Günstige Alternative der Drogerie-Marke. Kein unabhängiger Test gefunden.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://www.satisfyer.com/"
+            }
+          ]
         }
       ],
       "worauf_achten": [
@@ -166,7 +172,13 @@
         "hersteller": "Arcwave (WOW Tech, Berlin)",
         "preis_eur": 85,
         "warum": "Innenteil aus Silikon statt porösem TPE, Enge stufenlos einstellbar, kein Akku. Details in erotik-ab18.json.",
-        "quelle_konsens": "Laut Presse (T3-Review) und Community überzeugen Silikon und Anpassbarkeit."
+        "quelle_konsens": "Laut Presse (T3-Review) und Community überzeugen Silikon und Anpassbarkeit.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://www.arcwave.com/"
+          }
+        ]
       },
       "leiseste": {
         "produkt": "alle",
@@ -182,12 +194,24 @@
           "produkt": "Arcwave Pow (manuell mit Saugventil)",
           "preis_eur": null,
           "preis_hinweis": "in den USA ca. 69–79 $, bei manchen Händlern ausgelaufen",
-          "fuer_wen": "Silikon, Innenteil herausnehmbar, Saugstärke per Ventil. Laut Presse (T3, Lifehacker Australien) ist die Saugwirkung aber eher schwach."
+          "fuer_wen": "Silikon, Innenteil herausnehmbar, Saugstärke per Ventil. Laut Presse (T3, Lifehacker Australien) ist die Saugwirkung aber eher schwach.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://www.arcwave.com/"
+            }
+          ]
         },
         {
           "produkt": "Satisfyer Men 2.0 (ohne Vibration, mit Druckregler)",
           "preis_eur": null,
-          "fuer_wen": "Günstige Drogerie-Option, bei der sich die Enge per Ventil einstellen lässt (laut Presse: MEL Magazine)."
+          "fuer_wen": "Günstige Drogerie-Option, bei der sich die Enge per Ventil einstellen lässt (laut Presse: MEL Magazine).",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://www.satisfyer.com/"
+            }
+          ]
         }
       ],
       "worauf_achten": [
@@ -262,7 +286,13 @@
         "preis_eur": 22,
         "preis_hinweis": "dm 21,95 € (Battery Series, zuletzt nicht lieferbar), sonst ca. 55–80 €",
         "warum": "Wärme und Vibration zum Drogerie-Preis. Die breite Öffnung erlaubt laut Händlerbeschreibung auch die Nutzung ohne volle Erektion.",
-        "einzigartig": "Wärmefunktion in dieser Preisklasse."
+        "einzigartig": "Wärmefunktion in dieser Preisklasse.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://www.satisfyer.com/"
+          }
+        ]
       },
       "geheimtipp": {
         "produkt": "Lelo F1S V3 (auch XL)",
@@ -285,7 +315,13 @@
         {
           "produkt": "Lovense Max 2",
           "preis_eur": 110,
-          "fuer_wen": "Vibration plus Luft-Kontraktion, siehe Kategorie Luftdruck."
+          "fuer_wen": "Vibration plus Luft-Kontraktion, siehe Kategorie Luftdruck.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://lovense.com/"
+            }
+          ]
         }
       ],
       "worauf_achten": [
@@ -359,7 +395,13 @@
         "preis_eur": 50,
         "preis_hinweis": "ca. 48 € (Men Vibration), Shop Apotheke 59,56 € (Vibration+)",
         "warum": "Flexible Flügel legen sich um den Penis, Silikon, wasserdicht (IPX7), magnetisches Laden. Laut Händler auch für das Spiel ohne Erektion geeignet. Etwa halb so teuer wie das Original.",
-        "einzigartig": "Günstigste Marken-Option dieser Bauart."
+        "einzigartig": "Günstigste Marken-Option dieser Bauart.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://www.satisfyer.com/"
+          }
+        ]
       },
       "geheimtipp": {
         "produkt": "Hot Octopuss Pulse Solo Essential",
@@ -382,7 +424,13 @@
         {
           "produkt": "Satisfyer Men Wand",
           "preis_eur": null,
-          "fuer_wen": "Stab mit Rillen und flexiblen Flügeln, IPX7, Silikon. Kein Experten-Review gefunden."
+          "fuer_wen": "Stab mit Rillen und flexiblen Flügeln, IPX7, Silikon. Kein Experten-Review gefunden.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://www.satisfyer.com/"
+            }
+          ]
         },
         {
           "produkt": "Lelo Tor 3 (Vibrations-Penisring)",
@@ -559,7 +607,13 @@
         "preis_eur": 183,
         "preis_hinweis": "ca. 182–185 € (Galaxus, aio.lv), Liste UK 338 £, oft stark reduziert",
         "warum": "Laut Presse- und Blog-Reviews (Dapper & Groomed, Langzeittest mit Leihgerät; T3) der beste Hub-Stroker: kräftiger, realistischer Hub bis 65 mm und bis 300 Hübe pro Minute. Tasten am Gerät, also auch ohne App bedienbar. Mit Klemme freihändig.",
-        "einzigartig": "Echter Längshub mit Klemme zum freihändigen Einsatz, zu einem Preis unter vielen Konkurrenten."
+        "einzigartig": "Echter Längshub mit Klemme zum freihändigen Einsatz, zu einem Preis unter vielen Konkurrenten.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://lovense.com/"
+          }
+        ]
       },
       "preis_leistung": {
         "produkt": "The Handy 2 (Grundversion)",
@@ -567,7 +621,13 @@
         "preis_eur": null,
         "preis_hinweis": "Start Jan. 2026 zu 299 $, Händler teils 239 $, Euro-Preis nicht belegt",
         "warum": "Ein Antrieb, der jede eigene Standard-Hülle hält. Wer schon Sleeves hat, kauft nur die Maschine. Viele Programme und Video-Synchronisation, das Vorgängermodell wurde über 200.000 Mal verkauft (Herstellerangabe).",
-        "einzigartig": "Universal: keine teuren Spezial-Sleeves nötig."
+        "einzigartig": "Universal: keine teuren Spezial-Sleeves nötig.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://thehandy.com/"
+          }
+        ]
       },
       "geheimtipp": {
         "produkt": "Orctan (Rollen-Masturbator, oft auch „Orktan“ geschrieben)",
@@ -586,13 +646,25 @@
           "produkt": "Kiiroo Keon",
           "preis_eur": null,
           "preis_hinweis": "ca. 250 $ bzw. 185 £, Sleeve extra",
-          "fuer_wen": "Wechsel-Sleeves und sehr kräftig, aber sperrig und laut (Kiiroo: 60–80 dB). Kundenberichte (Trustpilot) nennen defekte Geräte."
+          "fuer_wen": "Wechsel-Sleeves und sehr kräftig, aber sperrig und laut (Kiiroo: 60–80 dB). Kundenberichte (Trustpilot) nennen defekte Geräte.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://kiiroo.com/"
+            }
+          ]
         },
         {
           "produkt": "The Handy 2 Pro",
           "preis_eur": 429,
           "preis_hinweis": "laut Presse (Journal du Geek), US 499 $",
-          "fuer_wen": "Wie Handy 2, aber 5 statt 1 Stunde Akku, Turbo-Modus und Powerbank-Funktion."
+          "fuer_wen": "Wie Handy 2, aber 5 statt 1 Stunde Akku, Turbo-Modus und Powerbank-Funktion.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://thehandy.com/"
+            }
+          ]
         },
         {
           "produkt": "Autoblow AI Ultra",
@@ -686,7 +758,13 @@
         "preis_eur": 190,
         "preis_hinweis": "ca. 187–190 € (Geizhals), siehe erotik-ab18.json",
         "warum": "Das bekannteste Luftdruck-Gerät für Männer: Druckwellen („Pleatwave“) zielen auf die empfindlichste Stelle statt auf den ganzen Schaft. Mit Red Dot Award ausgezeichnet, Silikon, freihändig nutzbar.",
-        "einzigartig": "Gezielte Luftdruckwelle statt Hub oder Vibration, vom Prinzip her wie die Druckwellen-Toys für Frauen."
+        "einzigartig": "Gezielte Luftdruckwelle statt Hub oder Vibration, vom Prinzip her wie die Druckwellen-Toys für Frauen.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://www.arcwave.com/"
+          }
+        ]
       },
       "preis_leistung": {
         "produkt": "Lovense Max 2",
@@ -694,7 +772,13 @@
         "preis_eur": 110,
         "preis_hinweis": "Geizhals ab ca. 110 € (bis 137 €)",
         "warum": "Vakuum-Kontraktion und 7 Vibrationsstufen, Innenteil austauschbar. Laut Presse (Vergleichsseite Testix UK, 2026) Platz 1 der vibrierenden Masturbatoren.",
-        "einzigartig": "Rhythmisches Zusammenziehen per Luft zum Mittelklasse-Preis."
+        "einzigartig": "Rhythmisches Zusammenziehen per Luft zum Mittelklasse-Preis.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://lovense.com/"
+          }
+        ]
       },
       "geheimtipp": {
         "produkt": "Kein belastbarer Geheimtipp",
@@ -709,7 +793,13 @@
         {
           "produkt": "Arcwave Ion 2",
           "preis_eur": null,
-          "fuer_wen": "Fast baugleich mit dem Ion. Laut Presse (Journal du Geek) laut, Öffnung 3 cm, festes Silikon, passt nicht jedem."
+          "fuer_wen": "Fast baugleich mit dem Ion. Laut Presse (Journal du Geek) laut, Öffnung 3 cm, festes Silikon, passt nicht jedem.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://www.arcwave.com/"
+            }
+          ]
         },
         {
           "produkt": "Autoblow VacuGlide",
@@ -783,30 +873,34 @@
       "beleg": "geprüft"
     },
     {
-      "id": "freihaendig-halterungen",
-      "name": "Freihändig: Halterungen und Ständer",
-      "erklaerung": "Halterungen machen aus einer Hand-Hülle ein freihändiges Gerät, etwa per Saugnapf an der Duschwand, als Klemme oder als motorisierter Halter. Sie sind günstig und machen vorhandene Sleeves vielseitiger.",
+      "id": "freihand-halterung",
+      "name": "Freihand-Halterung: Halterungen und Ständer für Masturbatoren",
+      "erklaerung": "Eine Halterung hält eine Hand-Hülle fest – an der Duschwand, auf dem Bett oder am Tisch –, damit beide Hände frei bleiben. Das ist bequem und für Menschen mit eingeschränkter Hand- oder Armfunktion oft die einzige Möglichkeit; die Technologie-Datenbank DokkX der Stadt Aarhus (Dänemark) führt den Fleshlight Shower Mount als Hilfsmittel (laut Suchergebnis). Käufliche Halterungen ohne Motor genügen fast immer. Vom Eigenbau mit Motoren wird ausdrücklich abgeraten (Verletzungs- und Stromgefahr).",
       "gral": {
         "produkt": "Fleshlight Shower Mount",
         "hersteller": "Fleshlight (USA)",
         "preis_eur": 30,
-        "preis_hinweis": "ca. 29,50–30 € (aio.lv, Kaufland), Flight-Adapter ca. 17 € extra",
-        "warum": "Die Halterung mit den meisten Tests: Bei Testix 8,7 von 10, der Saugnapf hielt 42 Minuten auf Glas. Passend für die klassischen Fleshlight-Gehäuse, mit Adaptern auch für weitere Modelle.",
-        "einzigartig": "Saugnapf mit Drehgelenk für glatte Wände wie Glas, Fliesen ohne Fugen oder Spiegel."
+        "preis_hinweis": "ca. 29,49–34,95 € (aio.lv 29,49 €, eBay.de 34,95 €; Fundstellen Nov 2026, nicht live geprüft). Flight-Adapter extra.",
+        "warum": "Saugnapf-Halterung mit Drehgelenk für die klassischen Fleshlight-Gehäuse. Hält auf glatten, nicht porösen Flächen wie Glas, fugenlosen Fliesen oder Spiegeln, der Winkel ist einstellbar. Laut Presse (Vergleichsseite Testix UK) das beste Freihand-Zubehör mit 8,7 von 10 Punkten; der Saugnapf hielt dort 42 Minuten auf Glas.",
+        "einzigartig": "Die verbreitetste und am häufigsten getestete Halterung – günstig, ohne Strom und lautlos.",
+        "quelle": "Preis: aio.lv und eBay.de (Suchergebnisse); Test: Testix UK (laut Presse); Passform: Händlerangaben (Galaxus)."
       },
       "preis_leistung": {
-        "produkt": "Klemme bzw. Grip-Kit der Lovense Solace Pro",
-        "hersteller": "Lovense",
-        "preis_eur": null,
-        "warum": "Wer einen Solace Pro hat, bekommt die Klemme gleich dazu, das Grip-Kit gibt es als Zubehör. Für alle anderen ist The Handy 2 die Universal-Lösung (siehe automatische Stroker).",
-        "einzigartig": "Keine Extra-Halterung nötig."
+        "produkt": "Fleshlight Flight Adapter (für den Shower Mount)",
+        "hersteller": "Fleshlight (USA)",
+        "preis_eur": 17,
+        "preis_hinweis": "ca. 17 € (16,95 € bei einem eBay.de-Angebot laut Suchergebnis, Datum unklar)",
+        "warum": "Der Shower Mount passt laut Händlern nicht zu den schlankeren Flight-Modellen. Der Adapter für rund 17 € macht ihn passend – günstiger als eine zweite Halterung.",
+        "einzigartig": "Kleines Zwischenstück statt neuer Halterung.",
+        "quelle": "Preis: eBay.de (Suchergebnis); Passform: Händlerangaben."
       },
       "geheimtipp": {
-        "produkt": "Kissen-Methode (kostenlos)",
-        "hersteller": "–",
-        "preis_eur": 0,
-        "warum": "Eine Hand-Hülle zwischen zwei festen Kissen oder unter einem Kissen fixieren. Das kostet nichts, ist lautlos und funktioniert mit jedem Sleeve.",
-        "quelle_konsens": "Verbreiteter Community-Tipp, kein Test (aus Wissen)."
+        "produkt": "Liberator Fleshlight Mount „On a Mission“ (Schaumstoff-Keil)",
+        "hersteller": "Liberator (USA)",
+        "preis_eur": 200,
+        "preis_hinweis": "grob ca. 200 € (198,17 € bei varle.lt, Litauen); bei Galaxus Deutschland gelistet, Preis dort nicht ermittelt",
+        "warum": "Ein fester Schaumstoff-Keil mit Aussparung, der eine Fleshlight-Hülle im Bett im passenden Winkel hält – ohne Saugnapf, ohne Wand, ohne Strom. Deutlich teurer als der Shower Mount, dafür bequem im Liegen und auch bei eingeschränkter Beweglichkeit nutzbar. Kaum bekannt; ein unabhängiger Test wurde nicht gefunden.",
+        "quelle_konsens": "Händlerbeschreibungen (Galaxus, varle.lt). Kein unabhängiger Test."
       },
       "leiseste": {
         "produkt": "alle Halterungen ohne Motor",
@@ -814,24 +908,36 @@
       },
       "weitere": [
         {
-          "produkt": "Zero Perfect Stroke Mount",
-          "preis_eur": null,
-          "fuer_wen": "Halter mit Saugnapf für vibrierende Masturbatoren. Kein unabhängiger Test gefunden."
-        },
-        {
-          "produkt": "Fleshlight Quickshot Shower Mount Adapter",
-          "preis_eur": null,
-          "fuer_wen": "Adapter für die kleinen Quickshot-Modelle (Shop Apotheke)."
+          "produkt": "Tischklemme eines automatischen Strokers (z. B. Lovense Solace Pro)",
+          "preis_eur": 185,
+          "preis_hinweis": "Klemme im Lieferumfang des Solace Pro (Gerät ca. 185 € bei aio.lv; laut Händlerangaben um 180° verstellbar). Das Lovense Pro Grip Kit ist als Zubehör bei Galaxus gelistet, Preis nicht ermittelt.",
+          "fuer_wen": "Preis = ganzes Gerät, die Klemme liegt bei. Wer ohnehin einen motorisierten Stroker möchte: Die Halterung ist schon dabei, und der Motor stammt aus einem fertigen, für diesen Zweck gebauten Gerät – siehe Automatische Stroker.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://lovense.com/"
+            }
+          ]
         }
       ],
       "worauf_achten": [
-        "Kompatibilität: Der Shower Mount passt laut Händlern nicht zu Flight, Blade, Sword und Sex in a Can, Sleeves über 6 cm Breite sitzen nicht sicher.",
-        "Saugnäpfe halten nur auf glatten, nicht porösen Flächen.",
-        "Höhe und Winkel einstellbar?"
+        "Passform: Der Shower Mount passt laut Händlern nicht zu Flight, Blade, Sword und Sex in a Can. Für Flight gibt es den Adapter, für die kleinen Quickshot-Modelle einen eigenen Adapter (bei Shop Apotheke gelistet, bei der Recherche nicht lieferbar, kein Preis).",
+        "Saugnäpfe halten nur auf glatten, nicht porösen Flächen; vor jeder Nutzung fest andrücken.",
+        "Kostenlos ausprobieren: eine Hülle zwischen zwei festen Kissen einklemmen – verbreiteter Tipp ohne Test, lautlos und ohne Risiko.",
+        "Höhe und Winkel: lieber verstellbar als fest."
+      ],
+      "regeln": [
+        "Vom Eigenbau mit Motoren wird ausdrücklich abgeraten: Selbstgebaute motorisierte Halter oder Umbauten anderer Motoren haben keine Kraftbegrenzung und keinen sicheren Not-Aus. Es drohen Quetschungen sowie Reib- und Brandwunden an empfindlicher Haut; mit Netzteil oder Netzstrom in Dusche oder Bett kommen Stromschlag- und Brandgefahr dazu. Deshalb gibt es hier keine Bauanleitung. Wer eine Maschine möchte, nimmt ein fertiges, dafür gebautes Gerät (siehe Automatische Stroker)."
       ],
       "sicherheit": [
+        "Kein Eigenbau mit Motoren (Verletzungs- und Stromgefahr) – nur fertige, dafür gebaute Halterungen oder Geräte.",
         "Saugnapf vor Gebrauch fest andrücken und prüfen, in der Dusche rutschfest stehen.",
-        "Nicht das volle Körpergewicht auf eine Halterung legen."
+        "Nicht das volle Körpergewicht auf eine Halterung legen.",
+        "Nach Gebrauch die Hülle herausnehmen, reinigen und Hülle und Halterung vollständig trocknen lassen."
+      ],
+      "vermeiden": [
+        "Selbst gebaute motorisierte Halter und Motor-Umbauten (Verletzungs-, Stromschlag- und Brandgefahr).",
+        "Billige Saugnapf-Halter ohne Hersteller- und Materialangabe vom Marktplatz."
       ],
       "kaufen": [
         {
@@ -839,28 +945,67 @@
           "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=fleshlight+shower+mount"
         },
         {
-          "was": "Shop Apotheke: Fleshlight Quickshot Shower Mount Adapter",
-          "link": "https://www.shop-apotheke.com/beauty/upmPEEPF2/fleshlight-quickshot-shower-mount-adapter.htm"
+          "was": "eBay.de-Suche: Fleshlight Flight Adapter",
+          "link": "https://www.ebay.de/sch/i.html?_nkw=fleshlight+flight+adapter"
+        },
+        {
+          "was": "Galaxus Deutschland: Liberator Fleshlight Mount On a Mission",
+          "link": "https://www.galaxus.de/en/s17/product/liberator-fleshlight-mount-on-a-mission-sex-furniture-6322409"
         }
       ],
       "quellen": [
         {
-          "titel": "Testix UK: Best sex toy accessories",
+          "titel": "Testix UK: Best sex toy accessories (Shower Mount 8,7/10, Saugnapf 42 Min.)",
           "url": "https://testix.co.uk/test/best-sex-toy-accessories",
           "art": "presse"
         },
         {
-          "titel": "aio.lv: Fleshlight Shower Mount (Preis)",
+          "titel": "aio.lv: Fleshlight Shower Mount (29,49 €)",
           "url": "https://aio.lv/en/product--fleshlight-05791060000--3636963",
           "art": "haendler"
         },
         {
-          "titel": "Galaxus: Zero Perfect Stroke Mount",
-          "url": "https://www.galaxus.de/en/s17/product/zero-perfect-stroke-mount-masturbators-37071288",
+          "titel": "Galaxus: Fleshlight Shower Mount (Passform laut Händler)",
+          "url": "https://www.galaxus.ch/en/s17/product/fleshlight-shower-mount-masturbators-10301656",
           "art": "haendler"
+        },
+        {
+          "titel": "Erotic Trade Only: Fleshlight Shower Mount wieder lieferbar",
+          "url": "https://www.erotictradeonly.com/shower-power-fleshlight-shower-mount-back-in-stock/",
+          "art": "presse"
+        },
+        {
+          "titel": "Galaxus Deutschland: Liberator Fleshlight Mount On a Mission",
+          "url": "https://www.galaxus.de/en/s17/product/liberator-fleshlight-mount-on-a-mission-sex-furniture-6322409",
+          "art": "haendler"
+        },
+        {
+          "titel": "varle.lt: Liberator Mission Fleshlight-Halterung (198,17 €)",
+          "url": "https://www.varle.lt/erotiniai-suvenyrai-zaidimai/liberator-mission-fleshlight-kalnas-misijoje--33537176.html",
+          "art": "haendler"
+        },
+        {
+          "titel": "Shop Apotheke: Fleshlight Quickshot Shower Mount Adapter",
+          "url": "https://www.shop-apotheke.com/beauty/upmPEEPF2/fleshlight-quickshot-shower-mount-adapter.htm",
+          "art": "haendler"
+        },
+        {
+          "titel": "aio.lv: Lovense Solace Pro (Preis)",
+          "url": "https://aio.lv/en/product--lovense-54063740000--11551571.md",
+          "art": "haendler"
+        },
+        {
+          "titel": "Galaxus: Lovense Pro Grip Kit (Zubehör)",
+          "url": "https://www.galaxus.fr/en/s17/product/lovense-pro-grip-kit-sex-toy-accessories-67459594",
+          "art": "haendler"
+        },
+        {
+          "titel": "Aarhus Kommune, DokkX: Fleshlight Shower Mount (Hilfsmittel-Technologie)",
+          "url": "https://dokkx.aarhus.dk/teknologierne/alle-teknologier/produkter-dokkx/fleshlight-shower-mount",
+          "art": "nachschlagewerk"
         }
       ],
-      "beleg": "geprüft"
+      "beleg": "teilweise – Preise aus Suchergebnissen (Nov 2026), Shops nicht direkt geöffnet"
     },
     {
       "id": "prostata",
@@ -872,7 +1017,13 @@
         "preis_eur": 149,
         "preis_hinweis": "Shop Apotheke 148,99 €, aio.lv 151,49 €",
         "warum": "Zwei Motoren (einer für die Prostata, einer für den Damm), 16 Modi, wasserdicht, laut Lelo unter 60 dB. Laut Presse (Men's Health UK) das beste Premium-Gerät.",
-        "einzigartig": "Zwei getrennte Motoren innen und außen, dazu leise für ein Gerät mit Motor."
+        "einzigartig": "Zwei getrennte Motoren innen und außen, dazu leise für ein Gerät mit Motor.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Produktseite)",
+            "url": "https://sites.google.com/lelo.com/leloassets/for-men/hugo-2"
+          }
+        ]
       },
       "preis_leistung": {
         "produkt": "Aneros Helix Syn Trident",
@@ -888,7 +1039,13 @@
         "preis_eur": 147,
         "preis_hinweis": "ca. 147 € (ceneje.si), in UK zeitweise 59,99 £ (laut Presse: Testix UK)",
         "warum": "Laut Presse (Vergleichsseite Testix UK, März 2026) auf Platz 1. Die Form lässt sich anpassen, das Gerät ist zuverlässig und gut einstellbar. Die App-Einrichtung ist fummelig, es gibt keine Rotation.",
-        "quelle_konsens": "Laut Presse (Testix UK 2026). Aneros gilt in Foren seit Jahren als Kult-Marke für freihändige Prostata-Massage."
+        "quelle_konsens": "Laut Presse (Testix UK 2026). Aneros gilt in Foren seit Jahren als Kult-Marke für freihändige Prostata-Massage.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+            "url": "https://www.we-vibe.com/"
+          }
+        ]
       },
       "leiseste": {
         "produkt": "Aneros (ohne Motor), mit Motor: Lelo Hugo 2",
@@ -899,7 +1056,13 @@
           "produkt": "Lovense Edge 2",
           "preis_eur": 124,
           "preis_hinweis": "Geizhals ab ca. 124 €",
-          "fuer_wen": "Laut Presse (Vergleichsseite Innerbody, Jan. 2025) auf Platz 1, verstellbarer Hals, App. Bei Lovense möglichst ohne App nutzen."
+          "fuer_wen": "Laut Presse (Vergleichsseite Innerbody, Jan. 2025) auf Platz 1, verstellbarer Hals, App. Bei Lovense möglichst ohne App nutzen.",
+          "links": [
+            {
+              "shop": "Foto beim Hersteller (offizielle Seite, Produkt dort wählen)",
+              "url": "https://lovense.com/"
+            }
+          ]
         },
         {
           "produkt": "Lelo Billy 2",
@@ -999,7 +1162,13 @@
         "hersteller": "Lelo",
         "preis_eur": 149,
         "warum": "Unter 60 dB laut Hersteller, trotz zwei Motoren.",
-        "quelle_konsens": "Herstellerangabe, von mehreren Händlern übernommen."
+        "quelle_konsens": "Herstellerangabe, von mehreren Händlern übernommen.",
+        "links": [
+          {
+            "shop": "Foto beim Hersteller (offizielle Produktseite)",
+            "url": "https://sites.google.com/lelo.com/leloassets/for-men/hugo-2"
+          }
+        ]
       },
       "leiseste": {
         "produkt": "Rangliste (Herstellerangaben, ohne Gewähr)",
