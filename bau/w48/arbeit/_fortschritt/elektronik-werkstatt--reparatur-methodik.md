@@ -8,10 +8,10 @@ Teile: (1) Entscheidungsbäume (2) Typische Fehler 80er/90er (3) Ersatzteile/Nac
 - [x] Baustein b0: daten/_bau/b0_quellen.py -> daten/_quellen.json (80 Quellen)
 - [x] Teil 1: daten/_bau/b1_baeume.py -> daten/_teil1_baeume.json (7 Bäume)
 - [x] Teil 2: daten/_bau/b2_fehler.py -> daten/_teil2_fehler.json (11 Fehlerbilder)
-- [ ] Teil 3 -> daten/_teil3.json
+- [x] Teil 3: daten/_bau/b3_ersatz.py -> daten/_teil3_ersatz.json
 - [ ] Teil 4+5 -> daten/_teil45.json
 - [ ] Zusammenführen + python3-Prüfung -> reparatur.json
 
 ## Nächster Schritt
-Teil 3 Ersatzteile: daten/_bau/b3_ersatz.py (ids: repair-cafe, display-nachruestung muessen vorkommen).
+Teil 4+5: daten/_bau/b4_werkzeug_recht.py (Preise als Schaetzung markieren), dann b9_zusammen.py.
 Danach b3_ersatz.py, b4_werkzeug_recht.py, b9_zusammen.py (Pruefung Verweise+Quellen-ids).
