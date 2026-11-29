@@ -1,7 +1,7 @@
 /* Weihnachtszeit – App-Logik (ohne Framework, ohne Build) */
 (function () {
   'use strict';
-  var VERSION = '3';
+  var VERSION = '4';
 
   // ---------- Kleine Helfer ----------
   var $ = function (s, w) { return (w || document).querySelector(s); };

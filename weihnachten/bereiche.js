@@ -417,11 +417,48 @@
   }
   function notenName(datei) { return String(datei).split('/').pop(); }
 
+  // ---------- Klaviernoten: eigener Teil (noten.js + noten.css), lädt erst beim Öffnen ----------
+  // Lied-ID → „Route|Art“ (s = Notenblatt zum Spielen, f = nur freie Erstdrucke, o = Original, geschützt); gebaut von _bau/noten/daten-bauen.py
+  var KLAVIER = {"stille-nacht":"frei/stille-nacht|s","jingle-bells":"frei/jingle-bells|s","o-tannenbaum":"frei/o-tannenbaum|s","leise-rieselt-der-schnee":"frei/leise-rieselt-der-schnee|s","o-du-froehliche":"frei/o-du-froehliche|s","white-christmas":"original/white-christmas|o","rudolph":"original/rudolph-the-red-nosed-reindeer|o","christmas-time-is-here":"original/christmas-time-is-here|o","last-christmas":"original/last-christmas|o","all-i-want-for-christmas-is-you":"original/all-i-want-for-christmas-is-you|o","santa-claus-is-comin-to-town":"original/santa-claus-is-comin-to-town|o","winter-wonderland":"original/winter-wonderland|o","ill-be-home-for-christmas":"original/ill-be-home-for-christmas|o","have-yourself-a-merry-little-christmas":"original/have-yourself-a-merry-little-christmas|o","let-it-snow":"original/let-it-snow|o","the-christmas-song":"original/the-christmas-song|o","rudolph-the-red-nosed-reindeer":"original/rudolph-the-red-nosed-reindeer|o","frosty-the-snowman":"original/frosty-the-snowman|o","silver-bells":"original/silver-bells|o","its-beginning-to-look-a-lot-like-christmas":"original/its-beginning-to-look-a-lot-like-christmas|o","blue-christmas":"original/blue-christmas|o","jingle-bell-rock":"original/jingle-bell-rock|o","rockin-around-the-christmas-tree":"original/rockin-around-the-christmas-tree|o","its-the-most-wonderful-time-of-the-year":"original/its-the-most-wonderful-time-of-the-year|o","sleigh-ride":"original/sleigh-ride|o","feliz-navidad":"original/feliz-navidad|o","happy-xmas-war-is-over":"original/happy-xmas-war-is-over|o","wonderful-christmastime":"original/wonderful-christmastime|o","do-they-know-its-christmas":"original/do-they-know-its-christmas|o","driving-home-for-christmas":"original/driving-home-for-christmas|o","vom-himmel-hoch":"frei/vom-himmel-hoch|f","es-ist-ein-ros-entsprungen":"frei/es-ist-ein-ros-entsprungen|f","macht-hoch-die-tuer":"frei/macht-hoch-die-tuer|f","ihr-kinderlein-kommet":"frei/ihr-kinderlein-kommet|s","tochter-zion":"frei/tochter-zion|f","morgen-kommt-der-weihnachtsmann":"frei/morgen-kommt-der-weihnachtsmann|s","alle-jahre-wieder":"frei/alle-jahre-wieder|s","lasst-uns-froh-und-munter-sein":"frei/lasst-uns-froh-und-munter-sein|s","kling-gloeckchen":"frei/kling-gloeckchen|s","suesser-die-glocken":"frei/suesser-die-glocken-nie-klingen|f","in-der-weihnachtsbaeckerei":"original/in-der-weihnachtsbaeckerei|o","hark-the-herald-angels-sing":"frei/hark-the-herald-angels-sing|s","o-come-all-ye-faithful":"frei/o-come-all-ye-faithful|s","o-holy-night":"frei/o-holy-night|f","deck-the-halls":"frei/deck-the-halls|f","carol-of-the-bells":"original/carol-of-the-bells|o","we-wish-you-a-merry-christmas":"frei/we-wish-you-a-merry-christmas|f"};
+  var KLAVIER_ZURUECK = {};
+  Object.keys(KLAVIER).forEach(function (k) { var r = KLAVIER[k].split('|')[0]; if (!(r in KLAVIER_ZURUECK)) KLAVIER_ZURUECK[r] = k; });
+  var notenVersprechen = null;
+  function notenLaden() {
+    if (window.WZN) return Promise.resolve(window.WZN);
+    if (!notenVersprechen) {
+      notenVersprechen = new Promise(function (ok, nein) {
+        var offen = 2, css = document.createElement('link'), js = document.createElement('script');
+        function eins() { if (--offen === 0) { if (window.WZN) ok(window.WZN); else { notenVersprechen = null; nein(new Error('noten')); } } }
+        css.rel = 'stylesheet'; css.href = 'noten.css?v=' + W.version; css.onload = eins; css.onerror = eins;
+        js.src = 'noten.js?v=' + W.version; js.async = true; js.onload = eins;
+        js.onerror = function () { notenVersprechen = null; if (js.parentNode) js.parentNode.removeChild(js); nein(new Error('noten.js')); };
+        document.head.appendChild(css); document.head.appendChild(js);
+      });
+    }
+    return notenVersprechen;
+  }
+  var NOTEN_HILFEN = { zurueck: zurueck, suchFeld: suchFeld, chipReihe: chipReihe, norm: norm, mitLaden: mitLaden, nachbarn: nachbarn, FARBEN: FARBEN,
+    liedFuer: function (route) { return KLAVIER_ZURUECK[route] || null; } };
+  function klaviernoten(ziel, rest) {
+    if (window.WZN) return window.WZN.zeige(ziel, rest, NOTEN_HILFEN);
+    var hash = location.hash;
+    ziel.innerHTML = '<div class="laden">Einen Moment …</div>';
+    notenLaden().then(function (N) { if (location.hash === hash) N.zeige(ziel, rest, NOTEN_HILFEN); })
+      .catch(function () { W.ladeFehler(ziel, function () { klaviernoten(ziel, rest); }); });
+  }
+  function klavierKnopf(id) {
+    var v = KLAVIER[id];
+    if (!v) return '';
+    var t = v.split('|'), text = { s: 'Notenblatt zum Mitspielen und Anhören', f: 'Freie Original-Erstdrucke als Link', o: 'Original-Noten und berühmte Arrangements' }[t[1]] || '';
+    return '<a class="karte-knopf breit klavier-knopf" href="#lieder/noten/' + esc(t[0]) + '"><span class="kk-symbol">' + ico('i-lied') + '</span><span class="kk-text"><strong>Klaviernoten</strong><span>' + text + '</span></span>' + ico('i-pfeil', 'kk-pfeil') + '</a>';
+  }
+
   function zeigeLieder(rest) {
     var ziel = $('#lieder-inhalt');
     stoppeMelodie();
-    var seg = rest[0] === 'alle' ? 'alle' : 'geschichten';
+    var seg = rest[0] === 'alle' ? 'alle' : rest[0] === 'noten' ? 'noten' : 'geschichten';
     $$('#v-lieder .segmente a').forEach(function (a) { var an = a.dataset.seg === seg; a.classList.toggle('aktiv', an); a.setAttribute('aria-selected', an); });
+    if (seg === 'noten') { var nsub = $('#lieder-sub'); if (nsub) nsub.textContent = 'Klaviernoten: frei zum Spielen und die Originale'; return klaviernoten(ziel, rest.slice(1)); }
     mitLaden(ziel, ['lieder-artikel', '?lieder'], function (artikel, roh) {
       var alle = grosseListe(roh);
       var sub = $('#lieder-sub'); if (sub) sub.textContent = artikel.length + ' Lied-Geschichten' + (alle.length ? ' · ' + alle.length + ' Lieder mit Original-Aufnahme' : '');
@@ -437,7 +474,8 @@
       }
       ziel.innerHTML = '<div class="raster lied-raster">' + liste(artikel, liedKarte) + '</div>' +
         (alle.length ? '<a class="karte-knopf breit" href="#lieder/alle"><span class="kk-symbol">' + ico('b-liste') + '</span><span class="kk-text"><strong>Alle ' + alle.length + ' Lieder</strong><span>mit Interpret, Jahr und Original zum Kaufen</span></span>' + ico('i-pfeil', 'kk-pfeil') + '</a>'
-          : '<p class="hinweis-klein">Die große Liederliste wird gerade zusammengestellt.</p>');
+          : '<p class="hinweis-klein">Die große Liederliste wird gerade zusammengestellt.</p>') +
+        '<a class="karte-knopf breit" href="#lieder/noten"><span class="kk-symbol">' + ico('i-lied') + '</span><span class="kk-text"><strong>Klaviernoten</strong><span>Freie Lieder zum Mitspielen · Originale der Klassiker</span></span>' + ico('i-pfeil', 'kk-pfeil') + '</a>';
     });
   }
   function liedKarte(a, i) {
@@ -483,7 +521,7 @@
     ziel.innerHTML = '<article class="detail lied-detail">' +
       '<div class="detail-kopf">' + zurueck('#lieder', 'Alle Lied-Geschichten') + '<div><span class="marke">Lied-Geschichte' + (liedJahr(a) ? ' · ' + liedJahr(a) : '') + '</span><h2>' + esc(a.titel) + '</h2></div></div>' +
       '<div class="held" style="--k:' + FARBEN[(idx || 0) % FARBEN.length] + '"><span class="held-symbol">' + ico(LIED_ICO[a.id] || 'i-lied') + '</span><p class="held-text">' + esc(a.kurz) + '</p></div>' +
-      noten + kaufKnoepfe(g) +
+      noten + klavierKnopf(a.id) + kaufKnoepfe(g) +
       (a.zeitleiste && a.zeitleiste.length ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Zeitleiste</div><ol class="lied-zeit">' + liste(a.zeitleiste, function (z) { return '<li><span class="jahr">' + esc(z.jahr) + '</span><span>' + esc(z.ereignis) + '</span></li>'; }) + '</ol></section>' : '') +
       (a.text && a.text.length ? '<section class="aufklapp-gruppe"><div class="abschnitt-titel">Die Geschichte</div>' + liste(a.text, function (t) {
         return '<details class="aufklapp"' + (i++ === 0 ? ' open' : '') + '><summary><span>' + esc(t.abschnitt) + '</span>' + ico('i-pfeil', 'auf-pfeil') + '</summary><p>' + esc(t.absatz) + '</p></details>';
@@ -515,7 +553,7 @@
       '<div class="held lied-kopf-karte" style="--k:' + (g.gruppe === 'deutsch' ? '#c99a3e' : '#3d63b8') + '"><span class="held-jahr-rund">' + esc(g.jahr || '?') + '</span><div><p class="held-wer">' + esc(wer) + '</p>' +
       '<span class="zeile-klein"><span class="pille ' + (g.gruppe === 'deutsch' ? 'umstritten' : 'legende') + '">' + (g.gruppe === 'deutsch' ? 'deutsch' : 'international') + '</span>' +
       (g.geprueft ? '<span class="pille belegt">geprüft</span>' : '<span class="pille alkohol">aus dem Gedächtnis – nicht belegt</span>') + '</span></div></div>' +
-      kaufKnoepfe(g) + fakten(g) +
+      kaufKnoepfe(g) + fakten(g) + klavierKnopf(g.id) +
       (g.entstehung ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Entstehung</div><p style="margin:0">' + esc(g.entstehung) + '</p></section>' : '') +
       (g.hintergrund ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Hintergrund</div><p style="margin:0">' + esc(g.hintergrund) + '</p></section>' : '') +
       (g.fassungen && g.fassungen.length ? spaetere(g) : '') +
@@ -1032,6 +1070,6 @@
   // ---------- Übergabe an app.js ----------
   window.WZB = {
     welt: zeigeWelt, lieder: zeigeLieder, rezepte: zeigeRezepte, gedichte: zeigeGedichte, suche: zeigeSuche,
-    stoppe: function () { stoppeMelodie(); vorleserStopp(); schrittEnde(); try { if ('speechSynthesis' in window && speechSynthesis.speaking) speechSynthesis.cancel(); } catch (e) { /* egal */ } }
+    stoppe: function () { if (window.WZN) window.WZN.stoppe(); stoppeMelodie(); vorleserStopp(); schrittEnde(); try { if ('speechSynthesis' in window && speechSynthesis.speaking) speechSynthesis.cancel(); } catch (e) { /* egal */ } }
   };
 })();

@@ -1,20 +1,26 @@
 /* Service Worker – Weihnachtszeit. Bei jeder neuen Fassung VERSION hochzählen (und ?v= in index.html sowie VERSION in app.js). */
 'use strict';
-var VERSION = 'wz-3';
+var VERSION = 'wz-4';
 // Muss da sein, sonst startet die App offline nicht
 var KERN = [
-  './', 'index.html', 'style.css?v=3', 'app.js?v=3', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
+  './', 'index.html', 'style.css?v=4', 'app.js?v=4', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
   'fonts/cinzel-latin.woff2', 'fonts/greatvibes-latin.woff2', 'fonts/nunitosans-latin.woff2',
   'daten/kalender.json'
 ];
 // Alles Übrige: wird nach dem ersten Start im Hintergrund geholt, damit später alles offline geht.
 // Fehlt eine Datei, bricht das die Installation nicht ab.
 var REST = [
-  'bereiche.js?v=3', 'bereiche.css?v=3', 'icon-192.png', 'icon-512.png',
+  'bereiche.js?v=4', 'bereiche.css?v=4', 'noten.js?v=4', 'noten.css?v=4', 'icon-192.png', 'icon-512.png',
   'fonts/nunitosans-latin-ext.woff2', 'fonts/nunitosans-italic-latin.woff2',
   'daten/welt.json', 'daten/lieder-artikel.json', 'daten/lieder.json', 'daten/rezepte.json', 'daten/gedichte.json',
   'daten/noten/stille-nacht.musicxml', 'daten/noten/stille-nacht-original.musicxml', 'daten/noten/jingle-bells.musicxml',
-  'daten/noten/o-tannenbaum.musicxml', 'daten/noten/leise-rieselt-der-schnee.musicxml', 'daten/noten/o-du-froehliche.musicxml'
+  'daten/noten/o-tannenbaum.musicxml', 'daten/noten/leise-rieselt-der-schnee.musicxml', 'daten/noten/o-du-froehliche.musicxml',
+  'daten/noten-frei.json', 'daten/noten-original.json',
+  'daten/noten/alle-jahre-wieder-klavier.musicxml', 'daten/noten/hark-the-herald-angels-sing-klavier.musicxml', 'daten/noten/ihr-kinderlein-kommet-klavier.musicxml',
+  'daten/noten/jingle-bells-klavier.musicxml', 'daten/noten/joy-to-the-world-klavier.musicxml', 'daten/noten/kling-gloeckchen-klavier.musicxml',
+  'daten/noten/lasst-uns-froh-und-munter-sein-klavier.musicxml', 'daten/noten/leise-rieselt-der-schnee-klavier.musicxml', 'daten/noten/morgen-kommt-der-weihnachtsmann-klavier.musicxml',
+  'daten/noten/o-come-all-ye-faithful-klavier.musicxml', 'daten/noten/o-du-froehliche-klavier.musicxml', 'daten/noten/o-tannenbaum-klavier.musicxml',
+  'daten/noten/stille-nacht-klavier.musicxml', 'daten/noten/stille-nacht-original-klavier.musicxml'
 ];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) {
