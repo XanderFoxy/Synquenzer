@@ -16,3 +16,6 @@ Start: 29.11. (kein früherer Stand)
   ENTSCHEIDUNG: Pepper als Vault-Secret "speicher_pepper" (in der DB erzeugt, nie im Klartext gesehen), Funktion liest NUR daraus (nie zwei Quellen -> sonst Codes ungültig).
 - Bucket ton-eingang belegt schon 537 MB von 1 GB -> globale Grenze Dateien 900 MB (wie Ton-Post), DB-Grenze 400 MB.
 - Dateien: backend/001_speicher.sql (Migration), backend/speicher/index.ts (Funktion), backend/test.sh (Test)
+## Stand 3
+- Geschrieben: backend/001_speicher.sql, backend/speicher/index.ts (Syntax ok per esbuild+node --check), _check/codetest.mjs (Prüfzeichen: 20000 Codes, 0 Fehler bei Tippfehler/Dreher).
+- Nächster Schritt: Migration anwenden, Vault-Pepper anlegen, Funktion deployen, test.sh.
