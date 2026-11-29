@@ -34,7 +34,7 @@ def gleich(t1, a1, t2, a2):
         return False
     if not t1 or not t2:
         return False
-    if t1[:14] == t2[:14]:
+    if t1[:24] == t2[:24]:
         return True
     kurz, lang = sorted([t1, t2], key=len)
     return len(kurz) >= 6 and lang.startswith(kurz)

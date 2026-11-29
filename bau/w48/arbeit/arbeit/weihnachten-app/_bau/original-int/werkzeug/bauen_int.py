@@ -73,3 +73,11 @@ if nur and os.path.exists(bp):
     alt = json.load(open(bp))
 alt.update(bericht)
 json.dump(alt, open(bp, 'w'), ensure_ascii=False, indent=1)
+
+# Balken fuer Achtel/Sechzehntel (Lesbarkeit)
+from balken import balken_setzen  # noqa: E402
+for _id, _b in bericht.items():
+    _t = open(_b['datei'], encoding='utf-8').read()
+    if '<beam ' not in _t:
+        open(_b['datei'], 'w', encoding='utf-8').write(balken_setzen(_t))
+print('Balken gesetzt:', len(bericht))

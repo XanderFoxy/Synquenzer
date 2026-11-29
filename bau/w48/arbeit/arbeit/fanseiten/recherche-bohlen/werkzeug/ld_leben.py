@@ -34,8 +34,8 @@ LEBEN = {
     "quelle": [W_DE, W_EN]
   },
   "ausbildung": [
-    {"zeit": "bis ca. 1973", "text": "Abitur am Wirtschaftsgymnasium der Berufsbildenden Schulen Oldenburg-Haarentor", "quelle": [W_DE, WELT_2008]},
-    {"zeit": "ab ca. 1973", "text": "Studium der Betriebswirtschaftslehre an der Georg-August-Universität Göttingen (auf Wunsch der Eltern)", "quelle": [W_DE, WELT_2008]},
+    {"zeit": "Schulzeit in Oldenburg", "text": "Abitur am Wirtschaftsgymnasium der Berufsbildenden Schulen Oldenburg-Haarentor", "quelle": [W_DE, WELT_2008]},
+    {"zeit": "1970er (bis 1978)", "text": "Studium der Betriebswirtschaftslehre an der Georg-August-Universität Göttingen (auf Wunsch der Eltern)", "quelle": [W_DE, WELT_2008]},
     {"zeit": "1978", "text": "Abschluss als Diplom-Kaufmann", "quelle": [W_DE]}
   ],
   "zeitleiste": [
@@ -94,7 +94,7 @@ LEBEN = {
     {"name": "Blue Obsession Musikverlag", "zeit": "seit 1991", "rolle": "eigener Musikverlag; Vertrieb zuerst über Warner/Chappell, ab 2004 über BMG Music Publishing", "quelle": [W_DE]}
   ],
   "tv_juror_kurz": {
-    "text": "Seit 2002 Juror bei „Deutschland sucht den Superstar“ (Pause nach der 18. Staffel 2021, Rückkehr 2023) und von 2007 bis 2020 sowie 2024/2025 bei „Das Supertalent“. Er schrieb und produzierte viele Siegertitel (z. B. „Take Me Tonight“ 2003, „Call My Name“ 2011).",
+    "text": "Seit 2002 Juror bei „Deutschland sucht den Superstar“ (Pause nach der 18. Staffel 2021, Rückkehr 2023) und in den Staffeln 1–14 (2007–2020) sowie 16–17 (2024/2025) bei „Das Supertalent“. Er schrieb und produzierte viele Siegertitel (z. B. „Take Me Tonight“ 2003, „Call My Name“ 2011).",
     "quelle": [W_DE]
   },
   "buecher_kurz": [

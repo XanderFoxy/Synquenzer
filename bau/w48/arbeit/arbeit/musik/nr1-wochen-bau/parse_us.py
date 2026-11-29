@@ -26,16 +26,20 @@ for y in range(1950, 1960):
         w = E[t]['wikitext']; url = E[t]['url']
         for m in re.finditer(r'\{\|\s*class="wikitable[^\n]*\n(.*?)\n\|\}', w, re.S):
             kopf, daten = tabelle(m.group(0))
-            if not kopf or not any('Issue date' in k or 'Chart date' in k for k in kopf): continue
+            if not kopf: continue
+            kopf = [clean(re.sub(r'\{\{[Ee]fn.*', '', k)) for k in kopf]
+            if not any('Issue date' in k or 'Chart date' in k for k in kopf): continue
+            di = [i for i, k in enumerate(kopf) if 'Issue date' in k or 'Chart date' in k][0]
             print(t, kopf, len(daten))
             for z in daten:
-                dat = clean(z[0]); md = re.match(r'([A-Z][a-z]+)\s+(\d+)', dat)
+                if len(z) <= di: print('KURZ', t, z); continue
+                dat = clean(re.sub(r'\{\{dts\|([^}]*)\}\}', lambda m: m.group(1).replace('|', ' '), z[di])); md = re.search(r'([A-Z][a-z]+)\s+(\d+)', dat)
                 if not md: print('DATUM?', t, z[0][:80]); continue
                 dt = datetime.date(y, MON[md.group(1)], int(md.group(2))).isoformat()
                 eintrag = erg.setdefault(dt, {})
                 for k, v in zip(kopf, z):
-                    if k in ('Issue date', 'Chart date', 'Ref.', 'Reference', 'Ref', 'Refs.') or 'Ref' in k: continue
+                    if 'Issue date' in k or 'Chart date' in k or 'Ref' in k or k.startswith('No'): continue
                     eintrag.setdefault('_url_' + art, url)
-                    eintrag[k] = v
+                    eintrag[(art + ':' + k) if art == 'hot' or k in ('Song', 'Title', 'Artist(s)') else k] = v
 json.dump(erg, open(B + 'us_roh.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(erg))

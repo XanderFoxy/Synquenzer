@@ -34,3 +34,5 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - Originale gesichert: notizen/zusammen/original/
 - Patch-Skripte: notizen/zusammen/p1_dubletten.py, p2_korrekturen.py, p3_streitpunkte.py, p4_verweise.py, lauf.py (alle idempotent, arbeiten auf daten/buecher-*.json)
 - ERLEDIGT: p1_dubletten.py (5 Kollisionen), p2_korrekturen.py (Anna K., Roter Kammer, Carson, Levi, GTD, Erdsee) geschrieben. Nächster: p3_streitpunkte.py, p4_verweise.py, lauf.py, dann index.
+- ERLEDIGT (Lauf ok): python3 notizen/zusammen/lauf.py -> daten/buecher-*.json neu geschrieben. Log: notizen/zusammen/lauf-log.txt. 52 streitpunkte (8x belegt->teilweise), 49 siehe-Verweise, 0 Hauptplatz-Doppelungen.
+- Nächster Schritt: Prüfskript (pruef.py) + Index-Bau (index_bau.py -> daten/buecher-index.json)

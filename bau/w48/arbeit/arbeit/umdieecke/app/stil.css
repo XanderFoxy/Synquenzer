@@ -460,3 +460,7 @@ main{padding-bottom:24px}
   .wzleiste{grid-template-columns:1fr 1fr;align-items:stretch}
   .wzsuche{min-height:72px;border-radius:18px}
 }
+
+/* Prüfrunde: Quellen-Links mit 44-px-Tippfläche */
+.quellen li{margin:0}
+.quellen a{display:inline-flex;align-items:center;min-height:44px}

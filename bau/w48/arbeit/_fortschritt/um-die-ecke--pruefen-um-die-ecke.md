@@ -11,3 +11,4 @@ Start 2026-11-29. Prüfskripte/Notizen: arbeit/umdieecke/pruefen/
 - Nächster Schritt: Patch-Skript pruefen/fix.py (Quelle daten/*.json UND app/daten/*.json)
 - ERLEDIGT (a)+(b): pruefen/fix.py gelaufen (idempotent, Sicherung in pruefen/vorher/). Geändert: app/daten/k-experimente, k-cookies, k-handy, suche.json; daten/experimente, cookies-kleingedrucktes, handy-privat, putzen-physik.json. fw01/02/05/06/07 entschärft, ex18 750 g Zucker, h13/h26 sh, Cashback-Markennamen raus. Keine Affiliate-Links gefunden.
 - Nächster Schritt: (c) sw.js hochzählen, Playwright-Test test-b.cjs, Tippflächen/Emoji; (d) VEROEFFENTLICHEN.txt
+- stil.css: .quellen a min-height 44px angehängt; sw.js ude-3; pruefen/test-c.cjs ALLES OK; pruefen/test-extra.cjs (Kapitel, fw-Karten, Tippflächen)

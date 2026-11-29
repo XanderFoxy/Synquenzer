@@ -300,9 +300,9 @@
   }
   function weg() {
     return '<div class="weg" aria-label="Reihenfolge beim Kaufen">' +
-      '<div class="weg-schritt">' + plakette(1) + '<b>Original</b><span>Single oder Album, auf dem der Hit zuerst erschien</span></div>' +
-      '<div class="weg-schritt">' + plakette(2) + '<b>Nächstes Original</b><span>z. B. das ursprüngliche Album des Interpreten</span></div>' +
-      '<div class="weg-schritt">' + plakette(3) + '<b>Compilation</b><span>nur als letzter Ausweg</span></div></div>';
+      '<div class="weg-schritt">' + plakette(1) + '<span class="txt">Single oder Album, auf dem der Hit zuerst erschien</span></div>' +
+      '<div class="weg-schritt">' + plakette(2) + '<span class="txt">z. B. das ursprüngliche Album des Interpreten</span></div>' +
+      '<div class="weg-schritt">' + plakette(3) + '<span class="txt">nur als letzter Ausweg, deutlich markiert</span></div></div>';
   }
   function offlineHtml(was) {
     return '<div class="leer"><b>' + (navigator.onLine === false ? 'Gerade offline' : 'Laden fehlgeschlagen') + '</b>' +
@@ -332,11 +332,11 @@
     JZ.forEach(function (jz) {
       var i = INFO[jz];
       var m = META && META.jahrzehnte[jz];
-      h += '<a class="kachel' + (i.gross ? ' gross' : '') + '" data-jz="' + jz + '" href="#/jz/' + jz + '">' + MOTIV[jz] +
-        '<span class="jz kopf-schrift">' + i.k + '</span><span class="unter">' + i.von + '<br>' + esc(i.zeile) + '</span>' +
-        '<span class="zahl-l"><i>' + (m ? m.n + ' Lieder' : 'Lieder') + '</i>' + (i.gross ? '<em>mit Jahres-Top 20</em>' : '') + '</span></a>';
+      h += '<a class="kachel' + (i.gross ? ' gross' : '') + '" data-jz="' + jz + '" href="#/jz/' + jz + '" aria-label="' + esc(i.name + ', ' + i.von + (m ? ', ' + m.n + ' Lieder' : '')) + '">' + MOTIV[jz] +
+        '<span class="von">' + i.von + '</span><span class="unten"><span class="jz kopf-schrift">' + i.k + '</span><span class="unter">' + esc(i.zeile) + '</span>' +
+        '<span class="zahl-l"><i>' + (m ? m.n + ' Lieder' : 'Lieder') + '</i>' + (i.gross ? '<em>mit Jahres-Top 20</em>' : '') + '</span></span></a>';
     });
-    h += '<a class="kachel merk-kachel" href="#/merk"><span class="jz kopf-schrift">Merkliste</span><span class="merk-zahlen"></span></a>';
+    h += '<a class="kachel merk-kachel" href="#/merk"><span class="merk-symbol">' + icon('korb') + '</span><span class="unten"><span class="jz kopf-schrift">Merkliste</span><span class="merk-zahlen"></span></span></a>';
     h += '</div><div class="fuss">Stand ' + esc(META ? META.stand : 'Nov 2026') + (n ? ' · ' + n + ' Lieder' : '') +
       ' aus den deutschen Charts, ergänzt um große Hits aus Großbritannien und den USA. Die Kauf-Knöpfe öffnen eine Suche im Musik-Shop – ob die Original-Ausgabe digital angeboten wird, ist nicht geprüft.' +
       '<br><button type="button" data-geh="#/info">So funktioniert es</button></div></section>';

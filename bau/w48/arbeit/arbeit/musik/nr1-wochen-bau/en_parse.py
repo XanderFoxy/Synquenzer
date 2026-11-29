@@ -19,7 +19,7 @@ def split0(s,sep):
 def cell(c):
     p=split0(c,'|')
     attrs='';txt=c
-    if len(p)>1 and ('=' in p[0] or p[0].strip()=='' ) and '[[' not in p[0] and '"' not in p[0].replace('="','').replace('" ','') :
+    if len(p)>1 and re.fullmatch(r'\s*(\w+\s*=\s*("[^"]*"|[^\s"]+)\s*)*',p[0]):
         attrs=p[0];txt='|'.join(p[1:])
     m=re.search(r'rowspan\s*=\s*"?(\d+)',attrs); rs=int(m.group(1)) if m else 1
     return rs,txt.strip(),attrs
@@ -51,18 +51,26 @@ for y in range(1980,2000):
                 if cells and line and not line.startswith('|'): cells[-1]+=' '+line
                 continue
             cells+=split0(line[1:],'||')
-        cur=[None]*ncol; ci=0
-        for col in range(ncol):
+        cur=[None]*ncol; ci=0; nr=False
+        if any('No release' in c for c in cells): nr=True
+        col=0
+        while col<ncol:
             if occ[col]>0:
-                cur[col]=val[col]; occ[col]-=1; continue
+                cur[col]=val[col]; occ[col]-=1; col+=1; continue
             if ci<len(cells):
                 rs,txt,at=cell(cells[ci]); ci+=1
-                cur[col]=(txt,at); val[col]=(txt,at); occ[col]=rs-1
+                m2=re.search(r'colspan\s*=\s*"?(\d+)',cells[ci-1]); cs=int(m2.group(1)) if m2 else 1
+                for k in range(cs):
+                    if col<ncol: cur[col]=(txt,at); val[col]=(txt,at); occ[col]=rs-1; col+=1
+                continue
+            col+=1
         if cur[0] is None: continue
         d,_,_=clean(cur[0][0])
         m=re.match(r'(\d+)\s+(\w+)',d)
         if not m: print('??',y,d); continue
         dt=datetime.date(y,MON[m.group(2)],int(m.group(1)))
+        if nr:
+            wochen.append(dict(woche_ab=dt.isoformat(),keine_ausgabe=True,notiz=clean(cells[1] if len(cells)>1 else '')[0])); continue
         if cur[1] is None or cur[2] is None:
             print("LEER",y,dt,repr(r[:300])); continue
         song,_,dag=clean(cur[1][0]); art,_,_=clean(cur[2][0])
@@ -74,5 +82,5 @@ for y in range(1980,2000):
         wochen.append(dict(woche_ab=dt.isoformat(),titel=song,interpret=art,dagger=dag or ('FFFF99' in (cur[1][1] or '')),oc=ocl,
                            ))
     res[y]=dict(kopf=hcells,wochen=wochen)
-    print(y,ncol,len(wochen),wochen[0]['woche_ab'],wochen[-1]['woche_ab'],sum(1 for x in wochen if x['oc']))
+    print(y,ncol,len(wochen),wochen[0]['woche_ab'],wochen[-1]['woche_ab'],sum(1 for x in wochen if x.get('oc')),sum(1 for x in wochen if x.get('keine_ausgabe')))
 json.dump(res,open(B+'en_wochen.json','w'),ensure_ascii=False,indent=1)
