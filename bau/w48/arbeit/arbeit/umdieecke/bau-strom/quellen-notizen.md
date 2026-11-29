@@ -73,3 +73,51 @@
 - 20-W-Panel im Test nur ~5,4 W Spitze, 2,1 W bei Dunst (smartzone); Wolken/Fensterscheibe stark negativ; Ladeabbrüche bei Powerbank (macwelt).
   https://www.smartzone.de/kroak-sp-01-20w-solarpanel-test/
   https://www.macwelt.de/article/988397/solarladegeraete-strom-aus-der-sonne-aufs-iphone.html
+
+## USB-C 5,1 kΩ
+- Billige Geräte ohne CC-Pulldowns laden nur mit A-auf-C-Kabel (Legacy-Kabel hat 56-kΩ-Pullup im Stecker). https://plugable.com/blogs/news/understanding-usb-c-charging-issues
+  https://hackaday.com/2023/02/07/all-about-usb-c-manufacturer-sins
+  https://www.pcwelt.de/article/2370892/usb-c-laedt-nicht-probieren-sie-diese-tricks.html
+
+## Ökodesign Handy/Tablet (VO 2023/1670, Label 2023/1669) ab 20.6.2025
+- Ersatzteile 7 J. nach Verkaufsende, Akku 80 % nach 800 Zyklen, 5 J. Updates (ab Ende Inverkehrbringen), Label mit Reparierbarkeitsklasse A–E, Akku-Zyklen, Sturz-Klasse, IP.
+  https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en
+  https://www.vzhh.de/themen/bauen-immobilien-energie/energiesparen-im-haushalt/neues-energielabel-fuer-smartphones-tablets-das-bedeuten-die-zeichen
+  https://www.handwerksblatt.de/themen-specials/reparieren-statt-wegwerfen/handys-werden-besser-reparierbar
+
+## Batterie-VO 2023/1542 Art. 11
+- ab 18.2.2027: Gerätebatterien vom Endnutzer leicht entnehm-/austauschbar (Ausnahmen z. B. Wasserdichtigkeit; Handys/Tablets mit Ökodesign-Akku-Ausdauer können ausgenommen sein -> unsicher markieren).
+  https://chambers.com/articles/austauschpflicht-für-batterien-2
+
+## Repair-Café
+- ca. 1.750 auf reparatur-initiativen.de (Verbraucherzentrale); nicht jedes in beiden Portalen (repaircafe.org). BMUKN-Förderung bis 3.000 € für Initiativen.
+  https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/repaircafes-reparieren-statt-wegwerfen-8208
+  https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/nachhaltigkeit/lohnt-es-sich-elektrogeraete-zu-reparieren-8197
+
+## Li-Akku Entsorgung
+- Nicht Hausmüll/Gelbe Tonne; Pole abkleben; aufgebläht: nicht benutzen, nicht laden/drücken/stechen, auf nicht brennbarer Unterlage, Wertstoffhof vorher fragen; Rauch/Zischen -> Abstand, 112.
+  https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/lithium-batterien-lithium-ionen-akkus
+  https://www.nabu.de/aktiv-werden/tipps-und-anleitungen/muelltrennung/batterien-richtig-entsorgen
+  https://www.bde.de/presse/faq-lithium-ionen-akkus/
+
+## Aggregat CO
+- Nie in Garage/Keller/Werkstatt, auch nicht bei offenem Tor; CO geruchlos.
+  https://www.land-oberoesterreich.gv.at/Mediendateien/Formulare/Dokumente_BH_KI/CO-Gefahr.pdf
+  https://www.bonn.de/kohlenmonoxid
+  https://prod.brandwacht.bayern.de/mam/archiv/beitraege_pdf/bw_artikel_64_tueckisches_gift.pdf
+
+## Common Charger
+- RL 2022/2380: Handys etc. seit 28.12.2024, Laptops seit 28.4.2026 USB-C-Ladebuchse, Kauf ohne Netzteil möglich (Entbündelung), Verpackung nennt Mindest-/Maximalleistung (Watt) + ob USB PD. 
+  https://www.pcwelt.de/article/3112708/neue-regel-ab-april-warum-laptops-ploetzlich-ohne-netzteil-verkauft-werden.html
+  https://www.mobiflip.de/ab-heute-gilt-es-neue-usb-c-pflicht-betrifft-jetzt-auch-laptops/
+  https://utopia.de/news/weniger-elektroschrott-usb-c-wird-jetzt-pflicht-fuer-laptops_766828/
+
+## Powerstation Laufzeit
+- Laufzeit h = Wh × Wirkungsgrad / W; 230-V-Ausgang ~0,8–0,9; DC weniger Verlust; Standby mehrere W.
+  https://www.smartzone.de/brutto-vs-netto-tatsaechlich-nutzbare-kapazitaet-von-powerstations/
+  https://www.nextpit.de/ratgeber/powerstation-ladezyklen-kapazitaet-haltbarkeit-erklaert
+
+## Akku-Mythen
+- Memory-Effekt nur NiCd; Li-Ion: Tiefentladung + Dauer-100 % schaden; 20–80 % ideal; Lagerung 40–50 % (UBA via ZDF).
+  https://www.zdfheute.de/ratgeber/akku-richtig-laden-schonen-handy-lithium-ionen-akku-tipps-100.html
+  https://www.giga.de/news/akku-mythos-im-check-gibt-es-den-memory-effekt-bei-handys-noch/

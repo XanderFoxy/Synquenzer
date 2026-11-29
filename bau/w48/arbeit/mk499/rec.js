@@ -25,7 +25,7 @@ const on=fl+Math.max(12,.35*(pk-fl)),off=on-4,gap=Math.round(.12*sr/hop),T=[];le
 let skip=E[0]>on||E[1]>on;
 for(let i=0;i<E.length;i++){if(st<0){if(E[i]>on){st=i;low=0;}continue;}
 if(E[i]<off){if(++low>=gap){const e=i-low+1;if(skip)skip=false;else if((e-st)*hop>=.25*sr)T.push([st*hop,Math.min(x.length,(e+1)*hop)]);st=-1;low=0;}}else low=0;}
-if(st>=0&&(E.length-st)*hop>=.25*sr)T.push([st*hop,x.length,1]);
+if(st>=0&&!skip&&(E.length-st)*hop>=.25*sr)T.push([st*hop,x.length,1]);
 return{T,fl,pk};
 }
 function nacI(x,a,M,L){let s=0,e0=0,e1=0;for(let n=a,m=a+L,z=a+M;n<z;n++,m++){const u=x[n],v=x[m];s+=u*v;e0+=u*u;e1+=v*v;}return s/Math.sqrt(e0*e1+1e-30);}
@@ -369,7 +369,7 @@ function block(m){
 if(!m||!m.a)return;const a=m.a,b=m.b||m.a;let pa=0,pb=0,ea=0,eb=0;
 for(let i=0;i<a.length;i++){const x=a[i],y=b[i];ea+=x*x;eb+=y*y;if(x>pa)pa=x;else if(-x>pa)pa=-x;if(y>pb)pb=y;else if(-y>pb)pb=-y;}
 const L=Q.lv,useB=eb>ea,pk=db20(useB?pb:pa),rms=db20(Math.sqrt((useB?eb:ea)/a.length));
-L.pk=pk;L.rms=rms;L.hold=Math.max(pk,L.hold-.4);
+L.pk=pk;L.rms=rms;L.hold=Math.max(pk,L.hold-.4);if(!(pk<=L.max))L.max=pk;
 if(ea>1e-9||eb>1e-9)Q.ch=useB?2:1;
 const r=Q.rec;if(!r)return;
 r.A.push(a);r.B.push(b);r.n+=a.length;r.ea+=ea;r.eb+=eb;
@@ -501,7 +501,7 @@ return{txt:full,bytes:bytes.length,sum:sum.hex};
 function info(){
 const st={};for(const k in Q.steps){const s=Q.steps[k];st[k]={st:s.st,why:s.why.slice(),src:s.src,r:s.res&&s.res.r,ch:s.ch,on:s.on};}
 return{open:Q.open,tab:Q.tab,step:Q.k,steps:st,done:Object.values(Q.steps).filter(s=>s.st!=='err').length,gum:Q.gum,mic:!!Q.mic,how:Q.mic&&Q.mic.how,dev:Q.dev,settings:Q.set,warn:Q.warn,ch:Q.ch,
-rec:Q.rec?{k:Q.rec.k,tones:Q.rec.T,sec:AU.ctx?Q.rec.n/AU.ctx.sampleRate:0}:null,ana:Q.ana,last:Q.last,cut:Q.cut,level:{pk:Q.lv.pk,rms:Q.lv.rms},persist:Q.persist,
+rec:Q.rec?{k:Q.rec.k,tones:Q.rec.T,sec:AU.ctx?Q.rec.n/AU.ctx.sampleRate:0}:null,ana:Q.ana,last:Q.last,cut:Q.cut,level:{pk:Q.lv.pk,rms:Q.lv.rms,max:Q.lv.max},persist:Q.persist,
 outCut:!!Q.outOff,files:Q.files.map(f=>({name:f.name,m:f.m,done:!!f.done,err:!!f.err,msg:f.msg||''})),lastFiles:Q.lastFiles||null,pack:Q.pack||null,
 own:MKOWN.info(),tabs:[...Q.tabs.keys()].sort((a,b)=>a-b),micAvail:micAvail(),db:MKOWN.DBN};
 }

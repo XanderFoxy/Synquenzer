@@ -10,8 +10,8 @@
  ],
  "zahlen": {
   "lieder": 476,
-  "geprueft": 388,
-  "aus_wissen": 88
+  "geprueft": 460,
+  "aus_wissen": 16
  },
  "lieder": [
   {
@@ -110,7 +110,7 @@
     "titel": "Banjo Boy",
     "jahr": 1960,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -128,9 +128,10 @@
    "hintergrund": "Ab März 1960 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze. Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch Honey Twins.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29",
+    "https://de.wikipedia.org/wiki/Jan_%26_Kjeld",
     "https://de.wikipedia.org/wiki/Banjo_Boy"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -289,7 +290,7 @@
     "titel": "Itsy Bitsy Teenie Weenie Honolulu-Strand-Bikini",
     "jahr": 1960,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -306,9 +307,10 @@
    },
    "hintergrund": "Ab September 1960 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze. Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch Brian Hyland.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29",
+    "https://de.wikipedia.org/wiki/Caterina_Valente/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -476,19 +478,20 @@
    "jahr": 1960,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 1,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 3,
     "jahr": 1960,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "9 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Unter fremden Sternen (fährt ein weißes Schiff nach Hongkong)",
-    "jahr": 1960,
+    "jahr": 1959,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1959-10",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -496,19 +499,20 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Freddy%20Quinn%20Unter%20fremden%20Sternen",
-     "hinweis": "Erschien als Single (1960); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1959); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Freddy%20Quinn%20Unter%20fremden%20Sternen",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 3 der deutschen Jahreshitparade 1960.",
+   "hintergrund": "Platz 3 der deutschen Jahreshitparade 1960, Höchstplatz 1.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29",
+    "https://de.wikipedia.org/wiki/Freddy_Quinn/Diskografie",
     "https://de.wikipedia.org/wiki/Unter_fremden_Sternen_(f%C3%A4hrt_ein_wei%C3%9Fes_Schiff_nach_Hongkong)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -824,19 +828,20 @@
    "jahr": 1960,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1960,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "8 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Melodie der Nacht",
     "jahr": 1960,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1960-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -851,11 +856,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Freddy%20Quinn%20Melodie%20der%20Nacht",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1960.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1960, Höchstplatz 4.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29",
+    "https://de.wikipedia.org/wiki/Freddy_Quinn/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -908,19 +914,19 @@
    "jahr": 1960,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 9,
     "jahr": 1960,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "9 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Kein Land kann schöner sein",
     "jahr": 1960,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -935,11 +941,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Ren%C3%A9%20Carol%20Kein%20Land%20kann%20sch%C3%B6ner%20sein",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 9 der deutschen Jahreshitparade 1960.",
+   "hintergrund": "Platz 9 der deutschen Jahreshitparade 1960, Höchstplatz 3.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29",
+    "https://de.wikipedia.org/wiki/Ren%C3%A9_Carol/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -998,19 +1005,19 @@
    "jahr": 1960,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 10,
     "jahr": 1960,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Kalkutta liegt am Ganges",
     "jahr": 1960,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -1025,12 +1032,13 @@
     "suchlink": "https://www.youtube.com/results?search_query=Vico%20Torriani%20Kalkutta%20liegt%20am%20Ganges",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1960.",
+   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1960, Höchstplatz 2.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281960%29",
+    "https://de.wikipedia.org/wiki/Vico_Torriani",
     "https://de.wikipedia.org/wiki/Tivoli-Melodie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -1124,7 +1132,7 @@
     "titel": "Ramona",
     "jahr": 1960,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -1142,6 +1150,7 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Gene Austin („Ramona“); bekannt gemacht hat es hier Blue Diamonds. Ab Februar 1961 Nummer 1 in Deutschland, insgesamt etwa 13 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281961%29",
+    "https://de.wikipedia.org/wiki/Blue_Diamonds",
     "https://de.wikipedia.org/wiki/Ramona_(Lied)",
     "https://en.wikipedia.org/wiki/Ramona_(1928_song)"
    ],
@@ -1245,15 +1254,24 @@
     "titel": "Wheels",
     "jahr": 1961,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Orange Blossom Special and Wheels",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Billy%20Vaughn%20%26%20Orchestra%20Wheels",
-     "hinweis": "Erschien als Single (1961); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1961). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Billy%20Vaughn%20%26%20Orchestra%20Orange%20Blossom%20Special%20and%20Wheels",
+     "hinweis": "Ursprüngliches Album „Orange Blossom Special and Wheels“."
     }
    ],
    "video": {
@@ -1263,10 +1281,11 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von The String-A-Longs („Wheels“, 1960); bekannt gemacht hat es hier Billy Vaughn & Orchestra. Ab Juni 1961 Nummer 1 in Deutschland, insgesamt etwa 13 Wochen an der Spitze. Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch The String-A-Longs // Trio Kolenka.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281961%29",
+    "https://de.wikipedia.org/wiki/Billy_Vaughn",
     "https://de.wikipedia.org/wiki/Wheels_(Lied)",
     "https://en.wikipedia.org/wiki/Wheels_(String-A-Longs_song)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -1295,7 +1314,8 @@
     "titel": "La Paloma",
     "jahr": 1961,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1961-06",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -1313,10 +1333,11 @@
    "hintergrund": "Ab September 1961 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281961%29",
+    "https://de.wikipedia.org/wiki/Freddy_Quinn/Diskografie",
     "https://de.wikipedia.org/wiki/La_Paloma",
     "https://en.wikipedia.org/wiki/La_Paloma"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -1337,15 +1358,25 @@
     "titel": "Der Mann im Mond",
     "jahr": 1961,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1961-07",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Seine großen Erfolge",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Gus%20Backus%20Der%20Mann%20im%20Mond",
-     "hinweis": "Erschien als Single (1961); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1961). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Gus%20Backus%20Seine%20gro%C3%9Fen%20Erfolge",
+     "hinweis": "Ursprüngliches Album „Seine großen Erfolge“."
     }
    ],
    "video": {
@@ -1355,9 +1386,10 @@
    "hintergrund": "Ab Oktober 1961 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281961%29",
+    "https://de.wikipedia.org/wiki/Gus_Backus/Diskografie",
     "https://de.wikipedia.org/wiki/Der_Mann_im_Mond_(Gus-Backus-Lied)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -2141,7 +2173,7 @@
     "titel": "Tanze mit mir in den Morgen",
     "jahr": 1962,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -2159,9 +2191,10 @@
    "hintergrund": "Ab Januar 1962 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29",
+    "https://de.wikipedia.org/wiki/Gerhard_Wendland_(Schlagers%C3%A4nger)",
     "https://de.wikipedia.org/wiki/Tanze_mit_mir_in_den_Morgen_(Lied)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -2349,7 +2382,7 @@
     "titel": "Ich schau den weißen Wolken nach / Einmal weht der Südwind wieder",
     "jahr": 1962,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -2367,9 +2400,10 @@
    "hintergrund": "Ab Juli 1962 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29",
+    "https://de.wikipedia.org/wiki/Nana_Mouskouri/Diskografie",
     "https://de.wikipedia.org/wiki/Ich_schau_den_wei%C3%9Fen_Wolken_nach"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -2450,15 +2484,24 @@
     "titel": "Monsieur",
     "jahr": 1962,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Petula",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Petula%20Clark%20Monsieur",
-     "hinweis": "Erschien als Single (1962); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1962). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Petula%20Clark%20Petula",
+     "hinweis": "Ursprüngliches Album „Petula“."
     }
    ],
    "video": {
@@ -2468,9 +2511,10 @@
    "hintergrund": "Ab Dezember 1962 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29",
+    "https://de.wikipedia.org/wiki/Petula_Clark/Diskografie",
     "https://de.wikipedia.org/wiki/Monsieur_(Lied)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -2683,19 +2727,19 @@
    "jahr": 1962,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 1,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 5,
     "jahr": 1962,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Einmal weht der Südwind wieder",
     "jahr": 1962,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -2710,11 +2754,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Nana%20Mouskouri%20Einmal%20weht%20der%20S%C3%BCdwind%20wieder",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 5 der deutschen Jahreshitparade 1962.",
+   "hintergrund": "Platz 5 der deutschen Jahreshitparade 1962, Höchstplatz 1.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29",
+    "https://de.wikipedia.org/wiki/Nana_Mouskouri/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -2767,19 +2812,20 @@
    "jahr": 1962,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 5,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 6,
     "jahr": 1962,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Schwarze Rose, Rosemarie",
-    "jahr": 1962,
+    "jahr": 1961,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1961-11",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -2787,18 +2833,19 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Peter%20Kraus%20Schwarze%20Rose%2C%20Rosemarie",
-     "hinweis": "Erschien als Single (1962); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1961); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Peter%20Kraus%20Schwarze%20Rose%2C%20Rosemarie",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 6 der deutschen Jahreshitparade 1962.",
+   "hintergrund": "Platz 6 der deutschen Jahreshitparade 1962, Höchstplatz 5.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29",
+    "https://de.wikipedia.org/wiki/Peter_Kraus/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -2955,19 +3002,20 @@
    "jahr": 1962,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 5,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1962,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "5 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Alo Ahe",
     "jahr": 1962,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1962-02",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -2982,11 +3030,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Freddy%20Alo%20Ahe",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1962.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1962, Höchstplatz 5.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281962%29",
+    "https://de.wikipedia.org/wiki/Freddy_Quinn/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -3223,9 +3272,10 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Junge, komm bald wieder",
-    "jahr": 1963,
+    "jahr": 1962,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1962-11",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -3233,7 +3283,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Freddy%20Quinn%20Junge%2C%20komm%20bald%20wieder",
-     "hinweis": "Erschien als Single (1963); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1962); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -3243,9 +3293,10 @@
    "hintergrund": "Ab Januar 1963 Nummer 1 in Deutschland, insgesamt etwa 13 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29",
+    "https://de.wikipedia.org/wiki/Freddy_Quinn/Diskografie",
     "https://de.wikipedia.org/wiki/Junge,_komm_bald_wieder"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -3323,7 +3374,7 @@
     "titel": "Wini-Wini",
     "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -3341,9 +3392,10 @@
    "hintergrund": "Ab Mai 1963 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29",
+    "https://de.wikipedia.org/wiki/Tahiti-Tamour%C3%A9s",
     "https://de.wikipedia.org/wiki/Wini-Wini"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -3380,7 +3432,7 @@
     "titel": "Schuld war nur der Bossa Nova",
     "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -3398,10 +3450,11 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Eydie Gormé („Blame it on the Bossa Nova“, 1963); bekannt gemacht hat es hier Manuela. Ab Juni 1963 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze. Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch Eydie Gormé.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29",
+    "https://de.wikipedia.org/wiki/Manuela_(S%C3%A4ngerin)",
     "https://de.wikipedia.org/wiki/Blame_It_on_the_Bossa_Nova",
     "https://en.wikipedia.org/wiki/Blame_It_on_the_Bossa_Nova"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -4017,19 +4070,19 @@
    "jahr": 1963,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 6,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1963,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "7 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Wenn erst der Abend kommt",
     "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -4044,11 +4097,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Peter%20Alexander%20Wenn%20erst%20der%20Abend%20kommt",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1963.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1963, Höchstplatz 6.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29",
+    "https://de.wikipedia.org/wiki/Peter_Alexander/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -4170,19 +4224,19 @@
    "jahr": 1963,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 10,
     "jahr": 1963,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Siebentausend Rinder",
     "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -4197,11 +4251,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Peter%20Hinnen%20Siebentausend%20Rinder",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1963.",
+   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1963, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281963%29",
+    "https://de.wikipedia.org/wiki/Peter_Hinnen"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -4296,9 +4351,9 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Das kannst du mir nicht verbieten",
-    "jahr": 1964,
+    "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -4306,7 +4361,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Bernd%20Spier%20Das%20kannst%20du%20mir%20nicht%20verbieten",
-     "hinweis": "Erschien als Single (1964); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1963); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -4316,10 +4371,11 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Kenny Lynch („You Can Never Stop Me Loving You“, 1963); bekannt gemacht hat es hier Bernd Spier. Ab Februar 1964 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze. Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch Johnny Tillotson.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29",
+    "https://de.wikipedia.org/wiki/Bernd_Spier",
     "https://de.wikipedia.org/wiki/You_Can_Never_Stop_Me_Loving_You",
     "https://en.wikipedia.org/wiki/You_Can_Never_Stop_Me_Loving_You"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -4410,9 +4466,10 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Oh, My Darling Caroline",
-    "jahr": 1964,
+    "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1963-12",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -4420,7 +4477,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Ronny%20Oh%2C%20My%20Darling%20Caroline",
-     "hinweis": "Erschien als Single (1964); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1963); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -4429,9 +4486,10 @@
    },
    "hintergrund": "Ab Mai 1964 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29",
+    "https://de.wikipedia.org/wiki/Ronny_(Schlagers%C3%A4nger)/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -4712,7 +4770,8 @@
    },
    "original_album": {
     "titel": "Freddy und das Lied der Prärie",
-    "jahr": null
+    "jahr": 1964,
+    "typ": "Soundtrack"
    },
    "kaufen": [
     {
@@ -4725,17 +4784,18 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Freddy%20Freddy%20und%20das%20Lied%20der%20Pr%C3%A4rie",
-     "hinweis": "Ursprüngliches Album „Freddy und das Lied der Prärie“."
+     "hinweis": "Ursprüngliches Album „Freddy und das Lied der Prärie“ (1964)."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Freddy%20Gib%20mir%20dein%20Wort",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 5 der deutschen Jahreshitparade 1964, Höchstplatz 5. Geschrieben von Lotar Olias, Walter Rothenburg.",
+   "hintergrund": "Platz 5 der deutschen Jahreshitparade 1964, Höchstplatz 5. Teil des Soundtracks „Freddy und das Lied der Prärie“. Geschrieben von Lotar Olias, Walter Rothenburg.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29",
-    "https://de.wikipedia.org/wiki/Gib_mir_dein_Wort"
+    "https://de.wikipedia.org/wiki/Gib_mir_dein_Wort",
+    "https://de.wikipedia.org/wiki/Freddy_und_das_Lied_der_Pr%C3%A4rie_(Soundtrack)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
@@ -4925,7 +4985,7 @@
     "titel": "Wenn die Cowboys träumen",
     "jahr": 1964,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -4942,9 +5002,10 @@
    },
    "hintergrund": "Platz 7 der deutschen Jahreshitparade 1964.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29",
+    "https://de.wikipedia.org/wiki/Marika_Kilius"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -5210,38 +5271,48 @@
    "jahr": 1964,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 10,
     "jahr": 1964,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "A-me-ri-ca",
-    "jahr": 1964,
+    "jahr": 1963,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Trini Lopez at PJ’s",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Trini%20Lopez%20A-me-ri-ca",
-     "hinweis": "Erschien als Single (1964); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1963). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Trini%20Lopez%20Trini%20Lopez%20at%20PJ%E2%80%99s",
+     "hinweis": "Ursprüngliches Album „Trini Lopez at PJ’s“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Trini%20Lopez%20A-me-ri-ca",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1964.",
+   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1964, Höchstplatz 3.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281964%29",
+    "https://de.wikipedia.org/wiki/Trini_Lopez"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -5421,9 +5492,10 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Das ist die Frage aller Fragen (Spanish Harlem)",
-    "jahr": 1965,
+    "jahr": 1964,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1964-11",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -5431,7 +5503,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Cliff%20Richard%20Das%20ist%20die%20Frage%20aller%20Fragen",
-     "hinweis": "Erschien als Single (1965); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1964); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -5440,9 +5512,10 @@
    },
    "hintergrund": "Ab Februar 1965 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29",
+    "https://de.wikipedia.org/wiki/Cliff_Richard/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -5779,7 +5852,7 @@
     "titel": "Das war mein schönster Tanz",
     "jahr": 1965,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -5797,9 +5870,10 @@
    "hintergrund": "Platz 3 der deutschen Jahreshitparade 1965.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29",
+    "https://de.wikipedia.org/wiki/Bernd_Spier",
     "https://de.wikipedia.org/wiki/Das_war_mein_sch%C3%B6nster_Tanz"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -5940,22 +6014,19 @@
     "label": "Capitol, Electrola",
     "b_seite": "\"Oh Blacky Joe\""
    },
-   "original_album": {
-    "titel": "Made in Germany",
-    "jahr": null
-   },
+   "original_album": null,
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Wanda%20Jackson%20Santo%20Domingo",
-     "hinweis": "Erstveröffentlichung als Single (1965). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1965); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
-     "art": "naechstes_original",
+     "art": "compilation",
      "link": "https://music.apple.com/de/search?term=Wanda%20Jackson%20Made%20in%20Germany",
-     "hinweis": "Ursprüngliches Album „Made in Germany“."
+     "hinweis": "„Made in Germany“ ist eine Sammlung – nur als letzter Ausweg."
     }
    ],
    "video": {
@@ -6186,38 +6257,49 @@
    "jahr": 1965,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1965,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "7 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Du bist nicht allein",
     "jahr": 1965,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1965-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Roy Black",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20Du%20bist%20nicht%20allein",
-     "hinweis": "Erschien als Single (1965); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1965). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Roy%20Black",
+     "hinweis": "Ursprüngliches Album „Roy Black“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Du%20bist%20nicht%20allein",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1965.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1965, Höchstplatz 4.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -6281,38 +6363,48 @@
    "jahr": 1965,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 9,
     "jahr": 1965,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "24 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Don’t Ha Ha",
     "jahr": 1965,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Don’t Ha Ha",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Casey%20Jones%20%26%20the%20Governors%20Don%E2%80%99t%20Ha%20Ha",
-     "hinweis": "Erschien als Single (1965); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1965). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Casey%20Jones%20%26%20the%20Governors%20Don%E2%80%99t%20Ha%20Ha",
+     "hinweis": "Ursprüngliches Album „Don’t Ha Ha“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Casey%20Jones%20%26%20the%20Governors%20Don%E2%80%99t%20Ha%20Ha",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 9 der deutschen Jahreshitparade 1965.",
+   "hintergrund": "Platz 9 der deutschen Jahreshitparade 1965, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281965%29",
+    "https://de.wikipedia.org/wiki/Casey_Jones_%26_the_Governors"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -6509,8 +6601,9 @@
     "b_seite": "*\"I'm Free\" (US) / \"The Singer Not the Song\" (UK)"
    },
    "original_album": {
-    "titel": "December's Children (And Everybody's)",
-    "jahr": null
+    "titel": "December's Children / (And Everybody's)",
+    "jahr": 1965,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -6522,8 +6615,8 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=The%20Rolling%20Stones%20December%27s%20Children%20%28And%20Everybody%27s%29",
-     "hinweis": "Ursprüngliches Album „December's Children (And Everybody's)“."
+     "link": "https://music.apple.com/de/search?term=The%20Rolling%20Stones%20December%27s%20Children%20/%20%28And%20Everybody%27s%29",
+     "hinweis": "Ursprüngliches Album „December's Children / (And Everybody's)“ (1965)."
     }
    ],
    "video": {
@@ -6533,7 +6626,8 @@
    "hintergrund": "Ab Januar 1966 Nummer 1 in Deutschland, insgesamt etwa 2 Wochen an der Spitze. Geschrieben von Jagger–Richards.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29",
-    "https://en.wikipedia.org/wiki/Get_Off_of_My_Cloud"
+    "https://en.wikipedia.org/wiki/Get_Off_of_My_Cloud",
+    "https://en.wikipedia.org/wiki/December%27s_Children_(And_Everybody%27s)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -6804,7 +6898,8 @@
     "titel": "Hundert Mann und ein Befehl",
     "jahr": 1966,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1966-03",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -6822,10 +6917,11 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Barry Sadler („The Ballad of the Green Berets“, 1966); bekannt gemacht hat es hier Freddy Quinn. Ab Juni 1966 Nummer 1 in Deutschland, insgesamt etwa 2 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29",
+    "https://de.wikipedia.org/wiki/Freddy_Quinn/Diskografie",
     "https://de.wikipedia.org/wiki/The_Ballad_of_the_Green_Berets",
     "https://en.wikipedia.org/wiki/The_Ballad_of_the_Green_Berets"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -7099,7 +7195,8 @@
    },
    "original_album": {
     "titel": "If Music Be the Food of Love... Prepare for Indigestion",
-    "jahr": null
+    "jahr": 1966,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -7112,7 +7209,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Dave%20Dee%2C%20Dozy%2C%20Beaky%2C%20Mick%20%26%20Tich%20If%20Music%20Be%20the%20Food%20of%20Love...%20Prepare%20for%20Indigestion",
-     "hinweis": "Ursprüngliches Album „If Music Be the Food of Love... Prepare for Indigestion“."
+     "hinweis": "Ursprüngliches Album „If Music Be the Food of Love... Prepare for Indigestion“ (1966)."
     }
    ],
    "video": {
@@ -7122,7 +7219,8 @@
    "hintergrund": "Ab November 1966 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze. Geschrieben von * Ken Howard, Alan Blaikley.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29",
-    "https://en.wikipedia.org/wiki/Bend_It!"
+    "https://en.wikipedia.org/wiki/Bend_It!",
+    "https://en.wikipedia.org/wiki/If_Music_Be_the_Food_of_Love..._Prepare_for_Indigestion"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -7482,8 +7580,7 @@
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 6,
-    "jahr": 1966,
-    "dauer": "4 Monate"
+    "jahr": 1966
    },
    "weitere_charts": [
     {
@@ -7649,38 +7746,49 @@
    "jahr": 1966,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1966,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "4½ Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Leg Dein Herz in meine Hände",
     "jahr": 1966,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1966-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Roy Black",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20Leg%20Dein%20Herz%20in%20meine%20H%C3%A4nde",
-     "hinweis": "Erschien als Single (1966); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1966). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Roy%20Black",
+     "hinweis": "Ursprüngliches Album „Roy Black“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Leg%20Dein%20Herz%20in%20meine%20H%C3%A4nde",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1966.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1966, Höchstplatz 3.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -7813,11 +7921,13 @@
     "titel": "Dandy",
     "jahr": 1966,
     "label": "Pye",
-    "b_seite": "Party Line"
+    "b_seite": "Party Line",
+    "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
    "original_album": {
     "titel": "Face to Face",
-    "jahr": null
+    "jahr": 1966,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -7830,7 +7940,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=The%20Kinks%20Face%20to%20Face",
-     "hinweis": "Ursprüngliches Album „Face to Face“."
+     "hinweis": "Ursprüngliches Album „Face to Face“ (1966)."
     }
    ],
    "video": {
@@ -7840,7 +7950,8 @@
    "hintergrund": "Ab Januar 1967 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze. Geschrieben von Ray Davies.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29",
-    "https://en.wikipedia.org/wiki/Dandy_(song)"
+    "https://en.wikipedia.org/wiki/Dandy_(song)",
+    "https://en.wikipedia.org/wiki/Face_to_Face_(The_Kinks_album)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -8010,8 +8121,9 @@
     "datum": "1967-01-13"
    },
    "original_album": {
-    "titel": "Between the Buttons (US release)",
-    "jahr": null
+    "titel": "Between the Buttons",
+    "jahr": 1967,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -8023,8 +8135,8 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=The%20Rolling%20Stones%20Between%20the%20Buttons%20%28US%20release%29",
-     "hinweis": "Ursprüngliches Album „Between the Buttons (US release)“."
+     "link": "https://music.apple.com/de/search?term=The%20Rolling%20Stones%20Between%20the%20Buttons",
+     "hinweis": "Ursprüngliches Album „Between the Buttons“ (1967)."
     }
    ],
    "video": {
@@ -8034,7 +8146,8 @@
    "hintergrund": "Ab April 1967 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze. Geschrieben von Jagger, Richards.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29",
-    "https://en.wikipedia.org/wiki/Let%27s_Spend_the_Night_Together"
+    "https://en.wikipedia.org/wiki/Let%27s_Spend_the_Night_Together",
+    "https://en.wikipedia.org/wiki/Between_the_Buttons"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -8611,38 +8724,49 @@
    "jahr": 1967,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 3,
     "jahr": 1967,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6½ Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Frag’ nur dein Herz",
-    "jahr": 1967,
+    "jahr": 1966,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1966-07",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Roy Black",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20Frag%E2%80%99%20nur%20dein%20Herz",
-     "hinweis": "Erschien als Single (1967); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1966). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Roy%20Black",
+     "hinweis": "Ursprüngliches Album „Roy Black“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Frag%E2%80%99%20nur%20dein%20Herz",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 3 der deutschen Jahreshitparade 1967.",
+   "hintergrund": "Platz 3 der deutschen Jahreshitparade 1967, Höchstplatz 4.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -8706,19 +8830,20 @@
    "jahr": 1967,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 4,
     "jahr": 1967,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "7½ Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Meine Liebe zu Dir",
     "jahr": 1967,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1967-05",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -8733,11 +8858,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Meine%20Liebe%20zu%20Dir",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1967.",
+   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1967, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -8801,19 +8927,20 @@
    "jahr": 1967,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 5,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 6,
     "jahr": 1967,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6½ Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Lass die Sonne wieder scheinen",
     "jahr": 1967,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1967-02",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -8828,11 +8955,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Ronny%20Lass%20die%20Sonne%20wieder%20scheinen",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 6 der deutschen Jahreshitparade 1967.",
+   "hintergrund": "Platz 6 der deutschen Jahreshitparade 1967, Höchstplatz 5.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281967%29",
+    "https://de.wikipedia.org/wiki/Ronny_(Schlagers%C3%A4nger)/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -9245,9 +9373,9 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Der letzte Walzer",
-    "jahr": 1968,
+    "jahr": 1967,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -9255,7 +9383,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Peter%20Alexander%20Der%20letzte%20Walzer",
-     "hinweis": "Erschien als Single (1968); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1967); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -9264,9 +9392,10 @@
    },
    "hintergrund": "Ab Januar 1968 Nummer 1 in Deutschland, insgesamt etwa 2 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Peter_Alexander/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -9867,7 +9996,8 @@
     "titel": "Heidschi Bumbeidschi",
     "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1968-09",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -9885,9 +10015,10 @@
    "hintergrund": "Ab November 1968 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Heintje/Diskografie",
     "https://de.wikipedia.org/wiki/Heidschi_Bumbeidschi"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -9957,12 +10088,12 @@
    "jahr": 1968,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 1,
     "jahr": 1968,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "12½ Monate"
    },
    "vorlage": {
     "titel": "Mama",
@@ -9972,30 +10103,41 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Mama",
-    "jahr": 1968,
+    "jahr": 1967,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1967-10",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Heintje",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Heintje%20Mama",
-     "hinweis": "Erschien als Single (1968); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1967). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Heintje%20Heintje",
+     "hinweis": "Ursprüngliches Album „Heintje“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Heintje%20Mama",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Connie Francis („Mama“, 1960); bekannt gemacht hat es hier Heintje. Platz 1 der deutschen Jahreshitparade 1968.",
+   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Connie Francis („Mama“, 1960); bekannt gemacht hat es hier Heintje. Platz 1 der deutschen Jahreshitparade 1968, Höchstplatz 2.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Heintje/Diskografie",
     "https://de.wikipedia.org/wiki/Mamma_(Lied)",
     "https://en.wikipedia.org/wiki/Mamma_(song)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -10005,40 +10147,51 @@
    "jahr": 1968,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 1,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 2,
     "jahr": 1968,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "9 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Du sollst nicht weinen",
     "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1968-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Heintje",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Heintje%20Du%20sollst%20nicht%20weinen",
-     "hinweis": "Erschien als Single (1968); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1968). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Heintje%20Heintje",
+     "hinweis": "Ursprüngliches Album „Heintje“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Heintje%20Du%20sollst%20nicht%20weinen",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 2 der deutschen Jahreshitparade 1968.",
+   "hintergrund": "Platz 2 der deutschen Jahreshitparade 1968, Höchstplatz 1.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Heintje/Diskografie",
     "https://de.wikipedia.org/wiki/La_Golondrina",
     "https://en.wikipedia.org/wiki/La_golondrina"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -10216,12 +10369,12 @@
    "jahr": 1968,
    "chart": {
     "land": "DE",
-    "platz": 1,
+    "platz": 3,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 5,
     "jahr": 1968,
-    "dauer": "7 Monate"
+    "dauer": "5 Monate"
    },
    "weitere_charts": [
     {
@@ -10239,7 +10392,7 @@
     "titel": "Delilah",
     "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -10254,13 +10407,14 @@
     "suchlink": "https://www.youtube.com/results?search_query=Peter%20Alexander%20Delilah",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Tom Jones („Delilah“, 1968); bekannt gemacht hat es hier Peter Alexander. Platz 5 der deutschen Jahreshitparade 1968, Höchstplatz 1.",
+   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Tom Jones („Delilah“, 1968); bekannt gemacht hat es hier Peter Alexander. Platz 5 der deutschen Jahreshitparade 1968, Höchstplatz 3.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Peter_Alexander/Diskografie",
     "https://de.wikipedia.org/wiki/Delilah_(Lied)",
     "https://en.wikipedia.org/wiki/Delilah_(Tom_Jones_song)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -10383,7 +10537,7 @@
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 7,
     "jahr": 1968,
-    "dauer": "5,5 Monate"
+    "dauer": "5½ Monate"
    },
    "vorlage": {
     "titel": "Cotton Fields",
@@ -10395,15 +10549,25 @@
     "titel": "Cotton Fields",
     "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "datum": "1968-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Mein Lied für dich",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Udo%20J%C3%BCrgens%20Cotton%20Fields",
-     "hinweis": "Erschien als Single (1968); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1968). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Udo%20J%C3%BCrgens%20Mein%20Lied%20f%C3%BCr%20dich",
+     "hinweis": "Ursprüngliches Album „Mein Lied für dich“."
     }
    ],
    "video": {
@@ -10413,6 +10577,7 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Lead Belly („Cotton Fields“, 1947); bekannt gemacht hat es hier Udo Jürgens. Platz 7 der deutschen Jahreshitparade 1968, Höchstplatz 5.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Udo_J%C3%BCrgens/Diskografie",
     "https://de.wikipedia.org/wiki/Cotton_Fields",
     "https://en.wikipedia.org/wiki/Cotton_Fields"
    ],
@@ -10479,19 +10644,20 @@
    "jahr": 1968,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1968,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "4½ Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Bleib bei mir",
     "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1968-01",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -10506,11 +10672,12 @@
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Bleib%20bei%20mir",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1968.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1968, Höchstplatz 3.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281968%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -10873,7 +11040,7 @@
     "titel": "Liebesleid",
     "jahr": 1969,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -10890,9 +11057,10 @@
    },
    "hintergrund": "Ab April 1969 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
+    "https://de.wikipedia.org/wiki/Peter_Alexander/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -10913,15 +11081,25 @@
     "titel": "Ich sing ein Lied für Dich",
     "jahr": 1969,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1969-03",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Ich sing’ ein Lied für Dich",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Heintje%20Ich%20sing%20ein%20Lied%20f%C3%BCr%20Dich",
-     "hinweis": "Erschien als Single (1969); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1969). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Heintje%20Ich%20sing%E2%80%99%20ein%20Lied%20f%C3%BCr%20Dich",
+     "hinweis": "Ursprüngliches Album „Ich sing’ ein Lied für Dich“."
     }
    ],
    "video": {
@@ -10930,9 +11108,10 @@
    },
    "hintergrund": "Ab Mai 1969 Nummer 1 in Deutschland, insgesamt etwa 4 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
+    "https://de.wikipedia.org/wiki/Heintje/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -11021,15 +11200,25 @@
     "titel": "Das Mädchen Carina",
     "jahr": 1969,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1969-05",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Ich denk’ an Dich",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20Das%20M%C3%A4dchen%20Carina",
-     "hinweis": "Erschien als Single (1969); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1969). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Ich%20denk%E2%80%99%20an%20Dich",
+     "hinweis": "Ursprüngliches Album „Ich denk’ an Dich“."
     }
    ],
    "video": {
@@ -11038,9 +11227,10 @@
    },
    "hintergrund": "Ab Juni 1969 Nummer 1 in Deutschland, insgesamt etwa 2 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -11640,19 +11830,20 @@
    "jahr": 1969,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 4,
     "jahr": 1969,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "24 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Es geht eine Träne auf Reisen",
-    "jahr": 1969,
+    "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1968-09",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -11660,18 +11851,19 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Adamo%20Es%20geht%20eine%20Tr%C3%A4ne%20auf%20Reisen",
-     "hinweis": "Erschien als Single (1969); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1968); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Adamo%20Es%20geht%20eine%20Tr%C3%A4ne%20auf%20Reisen",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1969.",
+   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1969, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
+    "https://de.wikipedia.org/wiki/Salvatore_Adamo"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -11840,38 +12032,49 @@
    "jahr": 1969,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 7,
     "jahr": 1969,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "6 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Ich denk’ an Dich",
-    "jahr": 1969,
+    "jahr": 1968,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1968-09",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Ich denk’ an Dich",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20Ich%20denk%E2%80%99%20an%20Dich",
-     "hinweis": "Erschien als Single (1969); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1968). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Ich%20denk%E2%80%99%20an%20Dich",
+     "hinweis": "Ursprüngliches Album „Ich denk’ an Dich“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Ich%20denk%E2%80%99%20an%20Dich",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1969.",
+   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1969, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -12086,11 +12289,12 @@
    "jahr": 1969,
    "chart": {
     "land": "DE",
-    "platz": 2,
-    "wochen": 27,
+    "platz": 3,
+    "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 10,
-    "jahr": 1969
+    "jahr": 1969,
+    "dauer": "8½ Monate"
    },
    "weitere_charts": [
     {
@@ -12108,24 +12312,35 @@
     "titel": "Mendocino",
     "jahr": 1969,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "datum": "1969-06",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Auf der Straße nach Mendocino",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Michael%20Holm%20Mendocino",
-     "hinweis": "Erschien als Single (1969); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1969). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Michael%20Holm%20Auf%20der%20Stra%C3%9Fe%20nach%20Mendocino",
+     "hinweis": "Ursprüngliches Album „Auf der Straße nach Mendocino“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Michael%20Holm%20Mendocino",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Sir Douglas Quintet („Set Adrift on Memory Bliss“, 1968); bekannt gemacht hat es hier Michael Holm. Platz 10 der deutschen Jahreshitparade 1969, Höchstplatz 2.",
+   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Sir Douglas Quintet („Set Adrift on Memory Bliss“, 1968); bekannt gemacht hat es hier Michael Holm. Platz 10 der deutschen Jahreshitparade 1969, Höchstplatz 3.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
+    "https://de.wikipedia.org/wiki/Michael_Holm/Diskografie",
     "https://de.wikipedia.org/wiki/Mendocino_(Lied)"
    ],
    "sicherheit": "geprüft",
@@ -12215,28 +12430,39 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Dein schönstes Geschenk",
-    "jahr": 1970,
+    "jahr": 1969,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1969-11",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Concerto d’amour",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20Dein%20sch%C3%B6nstes%20Geschenk",
-     "hinweis": "Erschien als Single (1970); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1969). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Concerto%20d%E2%80%99amour",
+     "hinweis": "Ursprüngliches Album „Concerto d’amour“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20Dein%20sch%C3%B6nstes%20Geschenk",
-    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+    "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
    "hintergrund": "Ab Januar 1970 Nummer 1 in Deutschland, insgesamt etwa 8 Wochen an der Spitze.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281970%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281970%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -13638,38 +13864,40 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Single",
-    "titel": "Hey Tonight",
-    "jahr": 1971,
+    "art": "Album",
+    "titel": "Pendulum",
+    "jahr": 1970,
     "label": "Fantasy",
-    "datum": "1971-01"
+    "hinweis": "Das Album erschien vor der Single (1971-01)."
    },
    "original_album": {
     "titel": "Pendulum",
-    "jahr": null
+    "jahr": 1970,
+    "typ": "studio"
    },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Creedence%20Clearwater%20Revival%20Hey%20Tonight",
-     "hinweis": "Erstveröffentlichung als Single (1971). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=Creedence%20Clearwater%20Revival%20Pendulum",
+     "hinweis": "Erstveröffentlichung: Album „Pendulum“ (1970). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=Creedence%20Clearwater%20Revival%20Pendulum",
-     "hinweis": "Ursprüngliches Album „Pendulum“."
+     "link": "https://music.apple.com/de/search?term=Creedence%20Clearwater%20Revival%20Hey%20Tonight",
+     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Creedence%20Clearwater%20Revival%20Hey%20Tonight",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Ab April 1971 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von John Fogerty.",
+   "hintergrund": "Ab April 1971 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Zuerst erschien es auf dem Album „Pendulum“ (1970). Geschrieben von John Fogerty.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29",
-    "https://en.wikipedia.org/wiki/Hey_Tonight"
+    "https://en.wikipedia.org/wiki/Hey_Tonight",
+    "https://en.wikipedia.org/wiki/Pendulum_(Creedence_Clearwater_Revival_album)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -13764,7 +13992,8 @@
    },
    "original_album": {
     "titel": "Funny How Sweet Co-Co Can Be",
-    "jahr": null
+    "jahr": 1971,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -13777,7 +14006,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=The%20Sweet%20Funny%20How%20Sweet%20Co-Co%20Can%20Be",
-     "hinweis": "Ursprüngliches Album „Funny How Sweet Co-Co Can Be“."
+     "hinweis": "Ursprüngliches Album „Funny How Sweet Co-Co Can Be“ (1971)."
     }
    ],
    "video": {
@@ -13787,7 +14016,8 @@
    "hintergrund": "Ab August 1971 Nummer 1 in Deutschland, insgesamt 7 Wochen an der Spitze. Geschrieben von Nicky Chinn|Mike Chapman.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29",
-    "https://en.wikipedia.org/wiki/Co-Co_(Sweet_song)"
+    "https://en.wikipedia.org/wiki/Co-Co_(Sweet_song)",
+    "https://en.wikipedia.org/wiki/Funny_How_Sweet_Co-Co_Can_Be"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -13957,10 +14187,11 @@
    "chart": {
     "land": "DE",
     "platz": 2,
-    "wochen": 29,
+    "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 2,
-    "jahr": 1971
+    "jahr": 1971,
+    "dauer": "29 Wochen"
    },
    "weitere_charts": [
     {
@@ -14130,38 +14361,49 @@
    "jahr": 1971,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 4,
     "jahr": 1971,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "31 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Für dich allein (Du kannst nicht alles haben)",
-    "jahr": 1971,
+    "jahr": 1970,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1970-10",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Wo bist Du?",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Roy%20Black%20F%C3%BCr%20dich%20allein",
-     "hinweis": "Erschien als Single (1971); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1970). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Roy%20Black%20Wo%20bist%20Du%3F",
+     "hinweis": "Ursprüngliches Album „Wo bist Du?“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Roy%20Black%20F%C3%BCr%20dich%20allein",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1971.",
+   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1971, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29",
+    "https://de.wikipedia.org/wiki/Roy_Black/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -14228,7 +14470,8 @@
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 5,
-    "jahr": 1971
+    "jahr": 1971,
+    "dauer": "27 Wochen"
    },
    "weitere_charts": [
     {
@@ -14246,7 +14489,8 @@
    },
    "original_album": {
     "titel": "Stones",
-    "jahr": null
+    "jahr": 1971,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -14259,7 +14503,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Neil%20Diamond%20Stones",
-     "hinweis": "Ursprüngliches Album „Stones“."
+     "hinweis": "Ursprüngliches Album „Stones“ (1971)."
     }
    ],
    "video": {
@@ -14269,7 +14513,8 @@
    "hintergrund": "Platz 5 der deutschen Jahreshitparade 1971, Höchstplatz 3. Geschrieben von Neil Diamond.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29",
-    "https://en.wikipedia.org/wiki/I_Am..._I_Said"
+    "https://en.wikipedia.org/wiki/I_Am..._I_Said",
+    "https://en.wikipedia.org/wiki/Stones_(Neil_Diamond_album)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
@@ -14631,38 +14876,48 @@
    "jahr": 1971,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 10,
     "jahr": 1971,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "7 Monate"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Hier ist ein Mensch",
-    "jahr": 1971,
+    "jahr": 1970,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Mein Geschenk für dich",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Peter%20Alexander%20Hier%20ist%20ein%20Mensch",
-     "hinweis": "Erschien als Single (1971); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1970). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Peter%20Alexander%20Mein%20Geschenk%20f%C3%BCr%20dich",
+     "hinweis": "Ursprüngliches Album „Mein Geschenk für dich“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Peter%20Alexander%20Hier%20ist%20ein%20Mensch",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1971.",
+   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1971, Höchstplatz 2.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281971%29",
+    "https://de.wikipedia.org/wiki/Peter_Alexander/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -14788,7 +15043,7 @@
     "titel": "Du lebst in deiner Welt (Highlights of My Dreams)",
     "jahr": 1972,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -14805,9 +15060,10 @@
    },
    "hintergrund": "Ab Januar 1972 Nummer 1 in Deutschland, insgesamt 4 Wochen an der Spitze. Geschrieben von Peter Thomas (Musik), Cordula Thomas (Text).",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/Daisy_Door"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -14891,17 +15147,27 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Komm gib mir deine Hand",
-    "jahr": 1972,
+    "jahr": 1971,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1971-11",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Schöne Maid",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Tony%20Marshall%20Komm%20gib%20mir%20deine%20Hand",
-     "hinweis": "Erschien als Single (1972); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1971). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Tony%20Marshall%20Sch%C3%B6ne%20Maid",
+     "hinweis": "Ursprüngliches Album „Schöne Maid“."
     }
    ],
    "video": {
@@ -14910,9 +15176,10 @@
    },
    "hintergrund": "Ab März 1972 Nummer 1 in Deutschland, insgesamt 2 Wochen an der Spitze. Geschrieben von Jack White.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/Tony_Marshall/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -14932,15 +15199,25 @@
     "titel": "How Do You Do?",
     "jahr": 1972,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1972-01",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Meet the Windows (Complete Works)",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Windows%20How%20Do%20You%20Do%3F",
-     "hinweis": "Erschien als Single (1972); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1972). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Windows%20Meet%20the%20Windows%20%28Complete%20Works%29",
+     "hinweis": "Ursprüngliches Album „Meet the Windows (Complete Works)“."
     }
    ],
    "video": {
@@ -14949,9 +15226,10 @@
    },
    "hintergrund": "Ab März 1972 Nummer 1 in Deutschland, insgesamt 8 Wochen an der Spitze. Geschrieben von Hans Christiaan Willem van Hemert, Henricus Matheus van Hoof.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/Windows_(Gesangsduo)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -14976,15 +15254,25 @@
     "titel": "Am Tag, als Conny Kramer starb",
     "jahr": 1972,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1972-01",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "In tiefer Trauer (Juliane Werding)",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Juliane%20Werding%20Am%20Tag%2C%20als%20Conny%20Kramer%20starb",
-     "hinweis": "Erschien als Single (1972); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1972). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Juliane%20Werding%20In%20tiefer%20Trauer%20%28Juliane%20Werding%29",
+     "hinweis": "Ursprüngliches Album „In tiefer Trauer (Juliane Werding)“."
     }
    ],
    "video": {
@@ -14994,10 +15282,11 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von The Band („The Night They Drove Old Dixie Down“, 1969); bekannt gemacht hat es hier Juliane Werding. Ab Mai 1972 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/Juliane_Werding/Diskografie",
     "https://de.wikipedia.org/wiki/The_Night_They_Drove_Old_Dixie_Down",
     "https://en.wikipedia.org/wiki/The_Night_They_Drove_Old_Dixie_Down"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -15129,7 +15418,8 @@
     "titel": "Michaela",
     "jahr": 1972,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1972-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -15146,9 +15436,10 @@
    },
    "hintergrund": "Ab Juli 1972 Nummer 1 in Deutschland, insgesamt 2 Wochen an der Spitze. Geschrieben von Robert Puschmann, Jean Frankfurter, Werner Krisch.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/Bata_Illic"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -15173,7 +15464,8 @@
    },
    "original_album": {
     "titel": "The Slider",
-    "jahr": null
+    "jahr": 1972,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -15186,7 +15478,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=T.%20Rex%20The%20Slider",
-     "hinweis": "Ursprüngliches Album „The Slider“."
+     "hinweis": "Ursprüngliches Album „The Slider“ (1972)."
     }
    ],
    "video": {
@@ -15196,7 +15488,8 @@
    "hintergrund": "Ab Juli 1972 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Marc Bolan.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
-    "https://en.wikipedia.org/wiki/Metal_Guru"
+    "https://en.wikipedia.org/wiki/Metal_Guru",
+    "https://en.wikipedia.org/wiki/The_Slider"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -15226,15 +15519,25 @@
     "titel": "Hello-A",
     "jahr": 1972,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1972-05",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Hello / Hello and Thank You (NL)",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Mouth%20%26%20MacNeal%20Hello-A",
-     "hinweis": "Erschien als Single (1972); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1972). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Mouth%20%26%20MacNeal%20Hello%20/%20Hello%20and%20Thank%20You%20%28NL%29",
+     "hinweis": "Ursprüngliches Album „Hello / Hello and Thank You (NL)“."
     }
    ],
    "video": {
@@ -15243,9 +15546,10 @@
    },
    "hintergrund": "Ab August 1972 Nummer 1 in Deutschland, insgesamt 8 Wochen an der Spitze. Geschrieben von Hans Christiaan Willem van Hemert.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/Mouth_%26_MacNeal"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -15948,38 +16252,49 @@
    "jahr": 1972,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
     "jahr": 1972,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "32 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Let’s Dance",
     "jahr": 1972,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1972-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Signed By The Cats",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=The%20Cats%20Let%E2%80%99s%20Dance",
-     "hinweis": "Erschien als Single (1972); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1972). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=The%20Cats%20Signed%20By%20The%20Cats",
+     "hinweis": "Ursprüngliches Album „Signed By The Cats“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=The%20Cats%20Let%E2%80%99s%20Dance",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1972. Geschrieben von Piet J. A. Veerman.",
+   "hintergrund": "Platz 8 der deutschen Jahreshitparade 1972, Höchstplatz 3. Geschrieben von Piet J. A. Veerman.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281972%29",
+    "https://de.wikipedia.org/wiki/The_Cats"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -16047,7 +16362,8 @@
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 9,
-    "jahr": 1972
+    "jahr": 1972,
+    "dauer": "24 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
@@ -16321,15 +16637,25 @@
     "titel": "Mama Loo",
     "jahr": 1973,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1973-02",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Mama Loo",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=The%20Les%20Humphries%20Singers%20Mama%20Loo",
-     "hinweis": "Erschien als Single (1973); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1973). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=The%20Les%20Humphries%20Singers%20Mama%20Loo",
+     "hinweis": "Ursprüngliches Album „Mama Loo“."
     }
    ],
    "video": {
@@ -16338,9 +16664,10 @@
    },
    "hintergrund": "Ab März 1973 Nummer 1 in Deutschland, insgesamt 3 Wochen an der Spitze. Geschrieben von John Leslie Humphreys.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29",
+    "https://de.wikipedia.org/wiki/The_Les_Humphries_Singers/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -16430,7 +16757,8 @@
    },
    "original_album": {
     "titel": "I'm a Writer, Not a Fighter",
-    "jahr": null
+    "jahr": 1973,
+    "typ": "Studio"
    },
    "kaufen": [
     {
@@ -16443,7 +16771,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Gilbert%20O%E2%80%99Sullivan%20I%27m%20a%20Writer%2C%20Not%20a%20Fighter",
-     "hinweis": "Ursprüngliches Album „I'm a Writer, Not a Fighter“."
+     "hinweis": "Ursprüngliches Album „I'm a Writer, Not a Fighter“ (1973)."
     }
    ],
    "video": {
@@ -16453,7 +16781,8 @@
    "hintergrund": "Ab Mai 1973 Nummer 1 in Deutschland, insgesamt 10 Wochen an der Spitze. Geschrieben von Gilbert O'Sullivan.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29",
-    "https://en.wikipedia.org/wiki/Get_Down_(Gilbert_O%27Sullivan_song)"
+    "https://en.wikipedia.org/wiki/Get_Down_(Gilbert_O%27Sullivan_song)",
+    "https://en.wikipedia.org/wiki/I%27m_a_Writer,_Not_a_Fighter"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -16475,7 +16804,8 @@
     "titel": "Hell Raiser",
     "jahr": 1973,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1973-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -16492,9 +16822,10 @@
    },
    "hintergrund": "Ab Juli 1973 Nummer 1 in Deutschland, insgesamt 2 Wochen an der Spitze. Geschrieben von Nicholas Barry Chinn, Michael Donald Chapman.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29",
+    "https://de.wikipedia.org/wiki/The_Sweet/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -16747,7 +17078,8 @@
    },
    "original_album": {
     "titel": "Of a Simple Man",
-    "jahr": null
+    "jahr": 1972,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -16760,7 +17092,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Lobo%20Of%20a%20Simple%20Man",
-     "hinweis": "Ursprüngliches Album „Of a Simple Man“."
+     "hinweis": "Ursprüngliches Album „Of a Simple Man“ (1972)."
     }
    ],
    "video": {
@@ -16770,7 +17102,8 @@
    "hintergrund": "Ab November 1973 Nummer 1 in Deutschland, insgesamt 13 Wochen an der Spitze. Geschrieben von Roland Kent LaVoie (Lobo).",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29",
-    "https://en.wikipedia.org/wiki/I%27d_Love_You_to_Want_Me"
+    "https://en.wikipedia.org/wiki/I%27d_Love_You_to_Want_Me",
+    "https://en.wikipedia.org/wiki/Of_a_Simple_Man"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -17002,38 +17335,49 @@
    "jahr": 1973,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 4,
     "jahr": 1973,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "31 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Flying Through the Air",
     "jahr": 1973,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1973-01",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Più forte, ragazzi!",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Guido%20%26%20Maurizio%20De%20Angelis%20Flying%20Through%20the%20Air",
-     "hinweis": "Erschien als Single (1973); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1973). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Guido%20%26%20Maurizio%20De%20Angelis%20Pi%C3%B9%20forte%2C%20ragazzi%21",
+     "hinweis": "Ursprüngliches Album „Più forte, ragazzi!“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Guido%20%26%20Maurizio%20De%20Angelis%20Flying%20Through%20the%20Air",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1973.",
+   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1973, Höchstplatz 4.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281973%29",
+    "https://de.wikipedia.org/wiki/Oliver_Onions"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -17538,17 +17882,27 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "La Paloma ade",
-    "jahr": 1974,
+    "jahr": 1973,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1973-09",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "La Paloma adé",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Mireille%20Mathieu%20La%20Paloma%20ade",
-     "hinweis": "Erschien als Single (1974); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1973). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Mireille%20Mathieu%20La%20Paloma%20ad%C3%A9",
+     "hinweis": "Ursprüngliches Album „La Paloma adé“."
     }
    ],
    "video": {
@@ -17558,10 +17912,11 @@
    "hintergrund": "Ab Januar 1974 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Original: Sebastián de Yradier; deutscher Text: Georg Buschor.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
+    "https://de.wikipedia.org/wiki/Mireille_Mathieu",
     "https://de.wikipedia.org/wiki/La_Paloma",
     "https://en.wikipedia.org/wiki/La_Paloma"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -17630,7 +17985,7 @@
     "titel": "Dan the Banjo Man",
     "jahr": 1974,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -17647,9 +18002,10 @@
    },
    "hintergrund": "Ab April 1974 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Philip Cordell.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
+    "https://de.wikipedia.org/wiki/Phil_Cordell"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -17682,7 +18038,8 @@
    },
    "original_album": {
     "titel": "Loud 'n' Proud",
-    "jahr": null
+    "jahr": 1973,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -17695,7 +18052,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Nazareth%20Loud%20%27n%27%20Proud",
-     "hinweis": "Ursprüngliches Album „Loud 'n' Proud“."
+     "hinweis": "Ursprüngliches Album „Loud 'n' Proud“ (1973)."
     }
    ],
    "video": {
@@ -17705,7 +18062,8 @@
    "hintergrund": "Ab April 1974 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Joni Mitchell.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
-    "https://en.wikipedia.org/wiki/This_Flight_Tonight"
+    "https://en.wikipedia.org/wiki/This_Flight_Tonight",
+    "https://en.wikipedia.org/wiki/Loud_%27n%27_Proud"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -17938,7 +18296,8 @@
     "titel": "Theo, wir fahr’n nach Lodz",
     "jahr": 1974,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1974-05",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -17956,9 +18315,10 @@
    "hintergrund": "Ab Juli 1974 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Artur Marcell Werau; Originaltext: Fritz Löhner-Beda; neuer Text: Leandros Papathanasiou, Klaus Munro.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
+    "https://de.wikipedia.org/wiki/Vicky_Leandros/Diskografie",
     "https://de.wikipedia.org/wiki/Theo,_wir_fahr%E2%80%99n_nach_Lodz"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -18099,15 +18459,25 @@
     "titel": "Tränen lügen nicht",
     "jahr": 1974,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "datum": "1974-09",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Tränen lügen nicht – Lieder zum Träumen",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Michael%20Holm%20Tr%C3%A4nen%20l%C3%BCgen%20nicht",
-     "hinweis": "Erschien als Single (1974); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1974). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Michael%20Holm%20Tr%C3%A4nen%20l%C3%BCgen%20nicht%20%E2%80%93%20Lieder%20zum%20Tr%C3%A4umen",
+     "hinweis": "Ursprüngliches Album „Tränen lügen nicht – Lieder zum Träumen“."
     }
    ],
    "video": {
@@ -18117,6 +18487,7 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Daniel Sentacruz Ensemble („Soleado“, 1974); bekannt gemacht hat es hier Michael Holm. Ab Dezember 1974 Nummer 1 in Deutschland, insgesamt 5 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
+    "https://de.wikipedia.org/wiki/Michael_Holm/Diskografie",
     "https://de.wikipedia.org/wiki/Soleado",
     "https://en.wikipedia.org/wiki/Soleado"
    ],
@@ -18397,38 +18768,48 @@
    "jahr": 1974,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 7,
     "jahr": 1974,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "28 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Juanita",
-    "jahr": 1974,
+    "jahr": 1973,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Nick Mackenzie",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Nick%20MacKenzie%20Juanita",
-     "hinweis": "Erschien als Single (1974); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1973). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Nick%20MacKenzie%20Nick%20Mackenzie",
+     "hinweis": "Ursprüngliches Album „Nick Mackenzie“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Nick%20MacKenzie%20Juanita",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1974. Geschrieben von Jack Willem de Nijs; Originaltext: Bertus Arie van Rheenen (Musik), John Möring (Text).",
+   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1974, Höchstplatz 4. Geschrieben von Jack Willem de Nijs; Originaltext: Bertus Arie van Rheenen (Musik), John Möring (Text).",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
+    "https://de.wikipedia.org/wiki/Nick_MacKenzie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -18677,7 +19058,7 @@
     "titel": "Charly",
     "jahr": 1974,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -18694,9 +19075,10 @@
    },
    "hintergrund": "Platz 10 der deutschen Jahreshitparade 1974. Geschrieben von Enrique Milián Balague, Rafael Antonio Gil Domínguez.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281974%29",
+    "https://de.wikipedia.org/wiki/Santab%C3%A1rbara"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -19192,11 +19574,13 @@
     "titel": "Lady Bump",
     "jahr": 1975,
     "label": "Jupiter (Germany), Atco (USA), EMI (UK), Columbia (Canada)",
-    "b_seite": "\"The Lady Bumps On\" (instrumental)"
+    "b_seite": "\"The Lady Bumps On\" (instrumental)",
+    "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
    "original_album": {
     "titel": "Lady Bump",
-    "jahr": null
+    "jahr": 1975,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -19209,7 +19593,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Penny%20McLean%20Lady%20Bump",
-     "hinweis": "Ursprüngliches Album „Lady Bump“."
+     "hinweis": "Ursprüngliches Album „Lady Bump“ (1975)."
     }
    ],
    "video": {
@@ -19219,7 +19603,8 @@
    "hintergrund": "Ab November 1975 Nummer 1 in Deutschland, insgesamt 8 Wochen an der Spitze. Geschrieben von Levay, Prager.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
-    "https://en.wikipedia.org/wiki/Lady_Bump"
+    "https://en.wikipedia.org/wiki/Lady_Bump",
+    "https://en.wikipedia.org/wiki/Lady_Bump_(album)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -19296,15 +19681,25 @@
     "titel": "Dolannes-Melodie",
     "jahr": 1975,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1975-09",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Dolannes Melodie",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Jean-Claude%20Borelly%20Dolannes-Melodie",
-     "hinweis": "Erschien als Single (1975); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1975). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Jean-Claude%20Borelly%20Dolannes%20Melodie",
+     "hinweis": "Ursprüngliches Album „Dolannes Melodie“."
     }
    ],
    "video": {
@@ -19313,9 +19708,10 @@
    },
    "hintergrund": "Ab Dezember 1975 Nummer 1 in Deutschland, insgesamt 4 Wochen an der Spitze. Geschrieben von Paul Marie André de Senneville.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
+    "https://de.wikipedia.org/wiki/Jean-Claude_Borelly"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -19511,11 +19907,13 @@
     "titel": "Only You Can",
     "jahr": 1975,
     "label": "GTO Records",
-    "b_seite": "Out Of My Body"
+    "b_seite": "Out Of My Body",
+    "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
    "original_album": {
     "titel": "Fox",
-    "jahr": null
+    "jahr": 1975,
+    "typ": "Studio"
    },
    "kaufen": [
     {
@@ -19528,7 +19926,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Fox%20Fox",
-     "hinweis": "Ursprüngliches Album „Fox“."
+     "hinweis": "Ursprüngliches Album „Fox“ (1975)."
     }
    ],
    "video": {
@@ -19538,7 +19936,8 @@
    "hintergrund": "Platz 4 der deutschen Jahreshitparade 1975. Geschrieben von Kenny Young.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
-    "https://en.wikipedia.org/wiki/Only_You_Can"
+    "https://en.wikipedia.org/wiki/Only_You_Can",
+    "https://en.wikipedia.org/wiki/Fox_(album)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
@@ -19658,10 +20057,11 @@
    "chart": {
     "land": "DE",
     "platz": 3,
-    "wochen": 30,
+    "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 6,
-    "jahr": 1975
+    "jahr": 1975,
+    "dauer": "30 Wochen"
    },
    "vorlage": {
     "titel": "Lu Le La",
@@ -19673,15 +20073,25 @@
     "titel": "Deine Spuren im Sand",
     "jahr": 1975,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "datum": "1975-02",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "… und ich warte auf ein Zeichen",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Howard%20Carpendale%20Deine%20Spuren%20im%20Sand",
-     "hinweis": "Erschien als Single (1975); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1975). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Howard%20Carpendale%20%E2%80%A6%20und%20ich%20warte%20auf%20ein%20Zeichen",
+     "hinweis": "Ursprüngliches Album „… und ich warte auf ein Zeichen“."
     }
    ],
    "video": {
@@ -19691,6 +20101,7 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Neil Lancaster („Lu Le La“, 1975); bekannt gemacht hat es hier Howard Carpendale. Platz 6 der deutschen Jahreshitparade 1975, Höchstplatz 3.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
+    "https://de.wikipedia.org/wiki/Howard_Carpendale/Diskografie",
     "https://de.wikipedia.org/wiki/Lu_Le_La"
    ],
    "sicherheit": "geprüft",
@@ -19815,7 +20226,8 @@
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 8,
-    "jahr": 1975
+    "jahr": 1975,
+    "dauer": "28 Wochen"
    },
    "weitere_charts": [
     {
@@ -19828,11 +20240,13 @@
     "titel": "Longfellow Serenade",
     "jahr": 1974,
     "label": "Columbia",
-    "b_seite": "Rosemary's Wine"
+    "b_seite": "Rosemary's Wine",
+    "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
    "original_album": {
     "titel": "Serenade",
-    "jahr": null
+    "jahr": 1974,
+    "typ": "Album"
    },
    "kaufen": [
     {
@@ -19845,7 +20259,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Neil%20Diamond%20Serenade",
-     "hinweis": "Ursprüngliches Album „Serenade“."
+     "hinweis": "Ursprüngliches Album „Serenade“ (1974)."
     }
    ],
    "video": {
@@ -19855,7 +20269,8 @@
    "hintergrund": "Platz 8 der deutschen Jahreshitparade 1975, Höchstplatz 2. Geschrieben von Neil Diamond.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
-    "https://en.wikipedia.org/wiki/Longfellow_Serenade"
+    "https://en.wikipedia.org/wiki/Longfellow_Serenade",
+    "https://en.wikipedia.org/wiki/Serenade_(Neil_Diamond_album)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
@@ -19919,38 +20334,48 @@
    "jahr": 1975,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 9,
     "jahr": 1975,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "28 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Es war einmal ein Jäger",
-    "jahr": 1975,
+    "jahr": 1974,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Wilde Rosen und andere Träume",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Katja%20Ebstein%20Es%20war%20einmal%20ein%20J%C3%A4ger",
-     "hinweis": "Erschien als Single (1975); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1974). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Katja%20Ebstein%20Wilde%20Rosen%20und%20andere%20Tr%C3%A4ume",
+     "hinweis": "Ursprüngliches Album „Wilde Rosen und andere Träume“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Katja%20Ebstein%20Es%20war%20einmal%20ein%20J%C3%A4ger",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 9 der deutschen Jahreshitparade 1975. Geschrieben von Hans Christian Bruhn (Musik), Georg Buschor (Text).",
+   "hintergrund": "Platz 9 der deutschen Jahreshitparade 1975, Höchstplatz 4. Geschrieben von Hans Christian Bruhn (Musik), Georg Buschor (Text).",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
+    "https://de.wikipedia.org/wiki/Katja_Ebstein"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -20023,7 +20448,8 @@
    },
    "original_album": {
     "titel": "Die Nacht und der Wein",
-    "jahr": null
+    "jahr": 1976,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -20036,7 +20462,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Demis%20Roussos%20Die%20Nacht%20und%20der%20Wein",
-     "hinweis": "Ursprüngliches Album „Die Nacht und der Wein“."
+     "hinweis": "Ursprüngliches Album „Die Nacht und der Wein“ (1976)."
     }
    ],
    "video": {
@@ -20046,7 +20472,8 @@
    "hintergrund": "Platz 10 der deutschen Jahreshitparade 1975. Geschrieben von Klaus Munro, Ralf Arnie, Leo Leandros.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281975%29",
-    "https://en.wikipedia.org/wiki/Sch%C3%B6n_wie_Mona_Lisa_(Wenn_ich_ein_Maler_w%C3%A4r%27)"
+    "https://en.wikipedia.org/wiki/Sch%C3%B6n_wie_Mona_Lisa_(Wenn_ich_ein_Maler_w%C3%A4r%27)",
+    "https://en.wikipedia.org/wiki/Die_Nacht_und_der_Wein"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
@@ -20297,15 +20724,25 @@
     "titel": "Rocky",
     "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1976-02",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Rocky",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Frank%20Farian%20Rocky",
-     "hinweis": "Erschien als Single (1976); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Frank%20Farian%20Rocky",
+     "hinweis": "Ursprüngliches Album „Rocky“."
     }
    ],
    "video": {
@@ -20315,10 +20752,11 @@
    "hintergrund": "Ab April 1976 Nummer 1 in Deutschland, insgesamt 4 Wochen an der Spitze. Geschrieben von Original: Ronald Johnson; deutscher Text: Hans-Ulrich Weigel.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29",
+    "https://de.wikipedia.org/wiki/Frank_Farian/Diskografie",
     "https://de.wikipedia.org/wiki/Rocky",
     "https://en.wikipedia.org/wiki/Rocky"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -20481,17 +20919,27 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Ein Bett im Kornfeld",
-    "jahr": 1995,
+    "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "datum": "1976-04",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Ein neuer Anfang",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=J%C3%BCrgen%20Drews%20Ein%20Bett%20im%20Kornfeld",
-     "hinweis": "Erschien als Single (1995); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=J%C3%BCrgen%20Drews%20Ein%20neuer%20Anfang",
+     "hinweis": "Ursprüngliches Album „Ein neuer Anfang“."
     }
    ],
    "video": {
@@ -20501,6 +20949,7 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Gene Cotton („Let Your Love Flow“, 1975); bekannt gemacht hat es hier Jürgen Drews. Ab August 1976 Nummer 1 in Deutschland, insgesamt 6 Wochen an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29",
+    "https://de.wikipedia.org/wiki/J%C3%BCrgen_Drews/Diskografie",
     "https://de.wikipedia.org/wiki/Let_Your_Love_Flow",
     "https://en.wikipedia.org/wiki/Let_Your_Love_Flow"
    ],
@@ -20748,10 +21197,11 @@
    "chart": {
     "land": "DE",
     "platz": 2,
-    "wochen": 33,
+    "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 1,
-    "jahr": 1976
+    "jahr": 1976,
+    "dauer": "33 Wochen"
    },
    "vorlage": {
     "titel": "In ’t kleine café aan de haven",
@@ -20763,15 +21213,24 @@
     "titel": "Die kleine Kneipe",
     "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Schlager-Rendezvous mit Peter Alexander (1976)",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Peter%20Alexander%20Die%20kleine%20Kneipe",
-     "hinweis": "Erschien als Single (1976); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Peter%20Alexander%20Schlager-Rendezvous%20mit%20Peter%20Alexander%20%281976%29",
+     "hinweis": "Ursprüngliches Album „Schlager-Rendezvous mit Peter Alexander (1976)“."
     }
    ],
    "video": {
@@ -20781,6 +21240,7 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Vader Abraham („In ’t kleine café aan de haven“, 1975); bekannt gemacht hat es hier Peter Alexander. Platz 1 der deutschen Jahreshitparade 1976, Höchstplatz 2.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29",
+    "https://de.wikipedia.org/wiki/Peter_Alexander/Diskografie",
     "https://de.wikipedia.org/wiki/In_%E2%80%99t_kleine_caf%C3%A9_aan_de_haven",
     "https://en.wikipedia.org/wiki/Pierre_Kartner"
    ],
@@ -21128,7 +21588,8 @@
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 6,
-    "jahr": 1976
+    "jahr": 1976,
+    "dauer": "26 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
@@ -21220,38 +21681,49 @@
    "jahr": 1976,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 7,
     "jahr": 1976,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "27 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Girls, Girls, Girls",
     "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1976-03",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Trouble",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Sailor%20Girls%2C%20Girls%2C%20Girls",
-     "hinweis": "Erschien als Single (1976); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Sailor%20Trouble",
+     "hinweis": "Ursprüngliches Album „Trouble“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Sailor%20Girls%2C%20Girls%2C%20Girls",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1976. Geschrieben von Georg Johan Tjegodiev Sakonski Kajanus.",
+   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1976, Höchstplatz 2. Geschrieben von Georg Johan Tjegodiev Sakonski Kajanus.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29",
+    "https://de.wikipedia.org/wiki/Sailor_(Band)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -21419,38 +21891,49 @@
    "jahr": 1976,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 6,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt)",
     "jahresplatz": 10,
     "jahr": 1976,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "24 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Georgie",
     "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1976-02",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "First of All",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Pussycat%20Georgie",
-     "hinweis": "Erschien als Single (1976); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Pussycat%20First%20of%20All",
+     "hinweis": "Ursprüngliches Album „First of All“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Pussycat%20Georgie",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1976. Geschrieben von Werner A. Theunissen.",
+   "hintergrund": "Platz 10 der deutschen Jahreshitparade 1976, Höchstplatz 6. Geschrieben von Werner A. Theunissen.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281976%29",
+    "https://de.wikipedia.org/wiki/Pussycat"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -21757,9 +22240,9 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Porque te vas",
-    "jahr": 1977,
+    "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -21767,7 +22250,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Jeanette%20Porque%20te%20vas",
-     "hinweis": "Erschien als Single (1977); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1976); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -21780,7 +22263,7 @@
     "https://de.wikipedia.org/wiki/Jeanette_(S%C3%A4ngerin)",
     "https://en.wikipedia.org/wiki/Jeanette_(Spanish_singer)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -21808,15 +22291,25 @@
     "titel": "Orzowei",
     "jahr": 1977,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1977-01",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Orzowei",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Oliver%20Onions%20Orzowei",
-     "hinweis": "Erschien als Single (1977); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1977). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Oliver%20Onions%20Orzowei",
+     "hinweis": "Ursprüngliches Album „Orzowei“."
     }
    ],
    "video": {
@@ -21826,10 +22319,11 @@
    "hintergrund": "Ab Mai 1977 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Guido De Angelis, Maurizio De Angelis (Musik), Cesare De Natale, Susan Duncan Smith (Text).",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281977%29",
+    "https://de.wikipedia.org/wiki/Oliver_Onions",
     "https://de.wikipedia.org/wiki/Orzowei",
     "https://en.wikipedia.org/wiki/Orzowei"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -21983,7 +22477,7 @@
     "titel": "Magic Fly",
     "jahr": 1977,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie. Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -22000,9 +22494,10 @@
    },
    "hintergrund": "Ab August 1977 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Didier Marouani.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281977%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281977%29",
+    "https://de.wikipedia.org/wiki/Space_(franz%C3%B6sische_Band)"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -22455,38 +22950,49 @@
    "jahr": 1977,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt, ab Sept. 1977 Media Control)",
     "jahresplatz": 5,
     "jahr": 1977,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "28 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Oh, Susi (Der zensierte Song)",
-    "jahr": 1977,
+    "jahr": 1976,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1976-12",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
-   "original_album": null,
+   "original_album": {
+    "titel": "Zander’s Zorn",
+    "jahr": null
+   },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Frank%20Zander%20Oh%2C%20Susi",
-     "hinweis": "Erschien als Single (1977); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1976). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
+     "link": "https://music.apple.com/de/search?term=Frank%20Zander%20Zander%E2%80%99s%20Zorn",
+     "hinweis": "Ursprüngliches Album „Zander’s Zorn“."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Frank%20Zander%20Oh%2C%20Susi",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 5 der deutschen Jahreshitparade 1977. Geschrieben von Frank Kurt Zander, Renate Meisel.",
+   "hintergrund": "Platz 5 der deutschen Jahreshitparade 1977, Höchstplatz 2. Geschrieben von Frank Kurt Zander, Renate Meisel.",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281977%29"
+    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281977%29",
+    "https://de.wikipedia.org/wiki/Frank_Zander/Diskografie"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -23260,7 +23766,8 @@
    },
    "original_album": {
     "titel": "The Montreux Album",
-    "jahr": null
+    "jahr": 1978,
+    "typ": "studio"
    },
    "kaufen": [
     {
@@ -23273,7 +23780,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Smokie%20The%20Montreux%20Album",
-     "hinweis": "Ursprüngliches Album „The Montreux Album“."
+     "hinweis": "Ursprüngliches Album „The Montreux Album“ (1978)."
     }
    ],
    "video": {
@@ -23283,7 +23790,8 @@
    "hintergrund": "Ab Oktober 1978 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze. Geschrieben von Chris Norman, Pete Spencer.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281978%29",
-    "https://en.wikipedia.org/wiki/Mexican_Girl"
+    "https://en.wikipedia.org/wiki/Mexican_Girl",
+    "https://en.wikipedia.org/wiki/The_Montreux_Album"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -23366,7 +23874,8 @@
    },
    "original_album": {
     "titel": "With Luv'",
-    "jahr": null
+    "jahr": 1978,
+    "typ": "Album"
    },
    "kaufen": [
     {
@@ -23379,7 +23888,7 @@
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Luv%E2%80%99%20With%20Luv%27",
-     "hinweis": "Ursprüngliches Album „With Luv'“."
+     "hinweis": "Ursprüngliches Album „With Luv'“ (1978)."
     }
    ],
    "video": {
@@ -23389,7 +23898,8 @@
    "hintergrund": "Ab November 1978 Nummer 1 in Deutschland, insgesamt 4 Wochen an der Spitze. Geschrieben von Hans van Hemert and Piet Souer (as Janschen & Janschens).",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281978%29",
-    "https://en.wikipedia.org/wiki/You%27re_the_Greatest_Lover"
+    "https://en.wikipedia.org/wiki/You%27re_the_Greatest_Lover",
+    "https://en.wikipedia.org/wiki/With_Luv%27"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -23823,12 +24333,12 @@
    "jahr": 1978,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt, ab Sept. 1977 Media Control)",
     "jahresplatz": 7,
     "jahr": 1978,
-    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
+    "dauer": "24 Wochen"
    },
    "weitere_charts": [
     {
@@ -23868,7 +24378,7 @@
     "offiziell_url": "https://www.youtube.com/watch?v=SkypZuY6ZvA",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1978. Zuerst erschien es auf dem Album „Saturday Night Fever: The Original Movie Soundtrack“ (1977). Geschrieben von Barry Gibb, Robin Gibb, Maurice Gibb.",
+   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1978, Höchstplatz 2. Zuerst erschien es auf dem Album „Saturday Night Fever: The Original Movie Soundtrack“ (1977). Geschrieben von Barry Gibb, Robin Gibb, Maurice Gibb.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281978%29",
     "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1978",
@@ -24162,11 +24672,12 @@
    "jahr": 1978,
    "chart": {
     "land": "DE",
-    "platz": 7,
-    "wochen": 31,
+    "platz": null,
+    "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt, ab Sept. 1977 Media Control)",
     "jahresplatz": 10,
-    "jahr": 1978
+    "jahr": 1978,
+    "hinweis": "Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade."
    },
    "weitere_charts": [
     {
@@ -24209,7 +24720,7 @@
     "suchlink": "https://www.youtube.com/results?search_query=Eruption%20Precious%20Wilson%20I%20Can%E2%80%99t%20Stand%20the%20Rain",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Ann Peebles („I Can’t Stand the Rain“, 1973); bekannt gemacht hat es hier Eruption feat. Precious Wilson. Platz 10 der deutschen Jahreshitparade 1978, Höchstplatz 7.",
+   "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Ann Peebles („I Can’t Stand the Rain“, 1973); bekannt gemacht hat es hier Eruption feat. Precious Wilson. Platz 10 der deutschen Jahreshitparade 1978.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281978%29",
     "https://de.wikipedia.org/wiki/I_Can%E2%80%99t_Stand_the_Rain",
@@ -24291,9 +24802,10 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Mary’s Boy Child / Oh My Lord",
-    "jahr": 1979,
+    "jahr": 1978,
     "label": null,
-    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
+    "datum": "1978-11",
+    "hinweis": "Erscheinungsdatum aus der Wikipedia-Diskografie (Erstveröffentlichung laut Anmerkung). Label dort nicht angegeben."
    },
    "original_album": null,
    "kaufen": [
@@ -24301,7 +24813,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Boney%20M.%20Mary%E2%80%99s%20Boy%20Child%20/%20Oh%20My%20Lord",
-     "hinweis": "Erschien als Single (1979); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1978); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -24311,10 +24823,11 @@
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Harry Belafonte („Mary's Boy Child“, 1956); bekannt gemacht hat es hier Boney M.. Ab Januar 1979 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281979%29",
+    "https://de.wikipedia.org/wiki/Boney_M./Diskografie",
     "https://de.wikipedia.org/wiki/Mary%E2%80%99s_Boy_Child",
     "https://en.wikipedia.org/wiki/Mary%27s_Boy_Child"
    ],
-   "sicherheit": "aus_wissen",
+   "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -25441,7 +25954,8 @@
     "wochen": null,
     "liste": "Jahreshitparade (Musikmarkt, ab Sept. 1977 Media Control)",
     "jahresplatz": 10,
-    "jahr": 1979
+    "jahr": 1979,
+    "dauer": "26 Wochen"
    },
    "erstveroeffentlichung": {
     "art": "Single",

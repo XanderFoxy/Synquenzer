@@ -9,3 +9,5 @@
 - Nächster Schritt: 1:1-Ausschnitte ansehen (ausschnitt.js), Ursachen der Umkehr finden
 - [x] Sicherung 0.9.0 → scratchpad/.sicherung/foto-vor-pruef10/; Arbeitskopie für Fixes: scratchpad/arbeit/foto-p10 (Harness: BW_WURZEL=…, BW_AUS=…)
 - Befund Low-Key: Kurve punktweise → Rauschen/Haut-Textur ×1,23, Haare ×0,33 (zerdrückt); High-Key Haut-Textur ×0,65. Plan: Key-Kurve aus kantenerhaltender Basis (karte.a = b2) als Licht-Gewinn → Textur bleibt
+- [x] Lauf 1 (Ausgangslage 0.9.0) fertig: pruef-abnahme.json, lauf1.log, bilder/. Clipping nie höher (nur Rundung 1→1 Stufe in Nacht). BEFUND: Gegenlicht/Schnee: Kunstwerk DUNKELT das Motiv ab (50→30) – Ursache motivKarte: eHell/eMo aus Gesichts-Ellipse inkl. Himmel (kleines Gesicht) → Anker falsch, Volumen drückt Gesicht runter. Schärfe: sichtbarer heller Saum an harten Kanten (Gegenlicht). Landschaft Kunst Umkehr 25‰ (prüfen)
+- Fix in foto-p10: Key-Kurve liest G1 (feinstes Band) statt Pixel → Low-Key Haut-Rauschen ×1,23→×0,90

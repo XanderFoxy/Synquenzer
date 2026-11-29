@@ -296,6 +296,13 @@ a.karte:active { transform: scale(.985); }
 .vorschau { position: fixed; z-index: 25; top: calc(var(--sa-o) + 6px); right: max(10px, var(--sa-r)); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
   background: rgba(200, 57, 58, .92); color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
 
+/* ---------- Kopf mit Suchknopf (Schritt B; Rest der Bereiche in bereiche.css) ---------- */
+.kopf.mit-suche { position: relative; padding-left: 52px; padding-right: 52px; }
+.such-knopf { position: absolute; right: 0; top: 8px; text-decoration: none; }
+.such-knopf svg { width: 21px; height: 21px; }
+.seg-zahl { font-size: 12px; opacity: .75; margin-left: 2px; }
+.seg-zahl:empty { display: none; }
+
 /* ---------- Breite und Quer ---------- */
 @media (min-width: 700px) {
   .kal-gitter { --sp: 6; grid-auto-rows: var(--zeile, 112px); gap: 10px; }
@@ -306,6 +313,7 @@ a.karte:active { transform: scale(.985); }
 }
 @media (orientation: landscape) and (max-height: 560px) {
   :root { --tab-h: 52px; }
+  .such-knopf { top: 0; }
   .tabs a { min-height: 46px; display: flex; justify-content: center; align-items: center; gap: 7px; font-size: 12.5px; }
   .tabs a.aktiv::after { bottom: 1px; left: calc(50% - 2.5px); }
   .kranz-info .karte-knopf { min-height: 52px; }

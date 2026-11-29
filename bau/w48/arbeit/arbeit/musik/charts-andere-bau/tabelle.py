@@ -12,7 +12,16 @@ b=json.load(open('lieder_verkn.json'))
 hand=json.load(open('hand_artikel.json')) if os.path.exists('hand_artikel.json') else {}
 def us_peak(w):
     m=re.findall(r'\{\{\s*single ?chart\s*\|\s*Billboardhot100\s*\|\s*(\d+)',w or '',re.I)
-    return int(m[0]) if m else None
+    if m: return int(m[0])
+    i=re.search(r'==\s*(?:Weekly )?charts?\s*==|===\s*Weekly charts\s*===',w or '',re.I)
+    if not i: return None
+    s=w[i.end():i.end()+15000]
+    for row in s.split('|-'):
+        r=re.sub(r'<ref[^>]*/>','',row); r=re.sub(r'<ref.*?</ref>','',r,flags=re.S)
+        if re.search(r"US.{0,40}Billboard\]?\]?'*\s*Hot 100|Billboard Hot 100",r) and not re.search(r'year|Bubbling|Airplay|Digital|Pop|R&B|Adult|Rock|Dance|Rap|Country|Hot 100 Recurrent',r,re.I):
+            n=re.findall(r'(?:\|\||\n\|)\s*(?:style="[^"]*"\s*\|\s*|align="?\w+"?\s*\|\s*)?(\d{1,3})\s*(?=\n|\|\||$)',r)
+            if n: return int(n[0])
+    return None
 tab=[]
 for x in b:
     da=DE.get(x['_de']) if x['_de'] else None; ea=EN.get(x['_en']) if x['_en'] else None

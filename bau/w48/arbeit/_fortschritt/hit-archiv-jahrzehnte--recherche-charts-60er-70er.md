@@ -28,3 +28,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - baue_json: Autor-Satz + Soundtrack-Satz im Hintergrund; auswerten: writer/genre aus en-Infobox; kandidaten_waehlen.py geschrieben (wartet auf art/en4.json, de4.json)
 - en4 fertig: kandidaten_waehlen -> 44 en-Treffer (such/treffer.json); de4 + disko laufen
 - de4 fertig; kandidaten_waehlen erneut; baue_json: min(en,de)-Datum, Konflikt Jahr>Chartjahr -> aus_wissen mit Hinweis, Infobox ohne Interpret nur bei passendem Jahr, Album-first auch bei type ''
+- disko (196 Seiten) + alb_en2/alb_de2 fertig; disko.py -> disko.json; baue_json neu

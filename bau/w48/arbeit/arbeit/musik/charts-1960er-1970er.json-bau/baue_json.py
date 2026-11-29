@@ -115,7 +115,8 @@ for l in L:
         if dk.get('monat'): ev['datum'] = f'{dk["jahr"]}-{dk["monat"]:02d}'
         ev['hinweis'] = 'Erscheinungsdatum aus der Wikipedia-Diskografie' + (' (Erstveröffentlichung laut Anmerkung).' if dk.get('erst_text') else '.') + ('' if ev['label'] else ' Label dort nicht angegeben.')
         if dk.get('url'): quellen.append(dk['url'])
-        if dk.get('album') and not alb: alb = dict(titel=dk['album'], jahr=dk.get('album_jahr'), datum=None, typ='', label='', url=None)
+        if dk.get('album') and not alb and not ist_compilation('', dk['album']) and not re.search(r'(?i)version 20|singles album|biggest hits|featuring', dk['album']):
+            alb = dict(titel=dk['album'], jahr=dk.get('album_jahr'), datum=None, typ='', label='', url=None)
     else:
         cj = (f.get('de_box') or {}).get('cover_jahr')
         ev = dict(art='Single', titel=titel, jahr=cj or l['jahr_chart'], label=None)

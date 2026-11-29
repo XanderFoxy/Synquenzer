@@ -157,3 +157,50 @@
    ok: Über: nichts ragt aus dem Bild (scroll 0px)
    ok: Über: Kopf ohne Überlappung
    FEHLER: Über: Tippflächen ≥ 44 px (1: a. 117×19)
+   ok: Netz-Blatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Netz-Blatt: Kopf ohne Überlappung
+   FEHLER: Netz-Blatt: Tippflächen ≥ 44 px (22: button.chip 53×40, button.legende-knopf 60×36, button.nz-link 480×32, button.nz-link 477×32, button.nz-link 403×32, button.nz-link 263×32)
+   ok: Legende: nichts ragt aus dem Bild (scroll 0px)
+   ok: Legende: Kopf ohne Überlappung
+   FEHLER: Legende: Tippflächen ≥ 44 px (14: a. 336×32)
+
+== E Netz 428×926 deutsch
+   ok: Sprung 1: 2:62 → 2:111-113 landet oben (6px), Leiste „Zurück zu 2:62“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Sprung 2: 2:111 → 2:62 landet oben (6px), Leiste „Zurück zu 2:111“
+   ok: Rückweg-Leiste nennt 2:111
+   ok: Sprung 3: 2:62 → 2:111-113 landet oben (6px), Leiste „Zurück zu 2:62“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Zurück → 2:62 (6px), Leiste danach „Zurück zu 2:111“
+   ok: Zurück → 2:111 (6px), Leiste danach „Zurück zu 2:62“
+   ok: Zurück → 2:62 (6px), Leiste danach „“
+   ok: am Anfang des Wegs: Rückweg-Leiste verschwindet
+   ok: Browser-Zurück → 2:111
+   ok: keine Krümel bei 2 Stationen (erwartet ab 2 früheren)
+   ok: Netz-Ziele: 12/12 Chips führen an die richtige Stelle
+
+== E Netz 926×428 arabisch
+   ok: Sprung 1: 2:62 → 2:111-113 landet oben (6px), Leiste „رجوع إلى ٢:٦٢“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Sprung 2: 2:111 → 2:62 landet oben (6px), Leiste „رجوع إلى ٢:١١١“
+   ok: Rückweg-Leiste nennt 2:111
+   ok: Sprung 3: 2:62 → 2:111-113 landet oben (6px), Leiste „رجوع إلى ٢:٦٢“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Zurück → 2:62 (6px), Leiste danach „رجوع إلى ٢:١١١“
+   ok: Zurück → 2:111 (6px), Leiste danach „رجوع إلى ٢:٦٢“
+   ok: Zurück → 2:62 (6px), Leiste danach „“
+   ok: am Anfang des Wegs: Rückweg-Leiste verschwindet
+   ok: Browser-Zurück → 2:111
+   ok: keine Krümel bei 2 Stationen (erwartet ab 2 früheren)
+
+== F Leistung
+   Start lädt: daten/index.json 48.3K, stil.css 64.3K, app.js 130.6K
+   ok: Startseite mit Surenliste bei ≈Fast-3G nach 1681 ms (ohne gzip vom Testserver, 243 KB)
+   ok: Start lädt keine Suren, kein Netz, keinen Suchindex, nichts Arabisches
+   ok: Sure 2 bis 2:255 sichtbar nach 257 ms (lokal)
+   ok: offline: Startseite kommt aus dem Service Worker
+   ok: offline: schon geöffnete Sure 2 lesbar
+   ok: offline: ungeöffnete Sure 77 sagt ehrlich Bescheid („Keine Verbindung. Dieser Teil wurde noch nicht geöffnet und ist darum nicht offline gespei“)
+   ok: keine Konsolenfehler: Failed to load resource: the server responded with a status of 503 ()
+
+10 Befund(e)

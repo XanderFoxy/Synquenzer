@@ -823,7 +823,7 @@ export function motivKarte(bild, opts = {}) {
     salC[i] = Math.pow(klemme(sal[i] / p95), 0.9) * (0.35 + 0.65 * C);
   }
   // Gesichter (+ Körper darunter) und Akzente (Augen, Brauen, Lippen)
-  const gs = opts.gesichter || [], F = new Float32Array(n), FG = new Float32Array(n), AK = new Float32Array(n);
+  const gs = opts.gesichter || [], F = new Float32Array(n), FG = new Float32Array(n), FK = new Uint8Array(n), AK = new Float32Array(n);
   const blob = (cx, cy, r, w) => { const R = r * b; if (R < 0.5) return; for (let y = Math.max(0, Math.floor(cy * h - 2 * R)); y <= Math.min(h - 1, Math.ceil(cy * h + 2 * R)); y++) for (let x = Math.max(0, Math.floor(cx * b - 2 * R)); x <= Math.min(b - 1, Math.ceil(cx * b + 2 * R)); x++) {
     const dd = Math.hypot(x + 0.5 - cx * b, y + 0.5 - cy * h) / R, i = y * b + x, v = w * (1 - glatt(0.6, 1.6, dd)); if (v > AK[i]) AK[i] = v; } };
   for (const g of gs) {
@@ -831,6 +831,7 @@ export function motivKarte(bild, opts = {}) {
     for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
       const u = (x + 0.5) / b, v = (y + 0.5) / h, i = y * b + x;
       const dd = Math.hypot((u - cx) / (0.62 * bx.b), (v - cy) / (0.72 * bx.h)); let w = 1 - glatt(0.85, 1.45, dd); if (w > FG[i]) FG[i] = w;
+      if (dd < 0.62 && v > cy - 0.22 * bx.h) FK[i] = 1;   // 0.9.1: Gesichts-Kern (Wangen, Nase, Mund) – ohne Himmel/Wand um kleine Gesichter, ohne Stirn/Pony
       if (v > cy) { const t = klemme((v - bx.y - bx.h) / (1.5 * bx.h)), hb = bx.b * (0.85 + 1.5 * t), unten = 1 - glatt(cy + 4.5 * bx.h, cy + 6.5 * bx.h, v);
         w = Math.max(w, 0.78 * (1 - glatt(0.75, 1.25, Math.abs(u - cx) / hb)) * unten * glatt(cy, cy + 0.6 * bx.h, v)); }
       if (w > F[i]) F[i] = w;
@@ -852,17 +853,20 @@ export function motivKarte(bild, opts = {}) {
   // breiter Licht-Spot (Alpha): kein Umriss der Person, nur ein weicher Lichtkegel → keine Aura
   const Lb = gaussF(M, b, h, 0.16 * kurz); let lbMax = 1e-6; for (let i = 0; i < n; i++) if (Lb[i] > lbMax) lbMax = Lb[i];
   const akW = gaussF(AK, b, h, 0.6), d = new Uint8Array(n * 4), hell = [];
-  let sM = 0, sEM = 0, sU = 0, sEU = 0;
+  let sM = 0, sEM = 0, sU = 0, sEU = 0, sWA = 0;
   for (let i = 0; i < n; i++) {
     const m = klemme(Mw[i] * 1.15), x = i % b, y = (i / b) | 0;
     const hs = hautM ? lies(hautM, x, y) : HT[i] * (P ? Math.max(0.15, lies(P, x, y)) : gs.length ? Math.max(0.15, F[i]) : 0.6);
     d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = Math.round(klemme(Lb[i] / lbMax) * 255);
     // Anker: mit Gesicht die Gesichtstöne (sonst zieht Kleidung den Mittelwert), sonst das Motiv
-    const wa = gs.length ? (FG[i] > 0.6 ? 1 : 0) : m; sM += wa; sEM += wa * E[i]; sU += 1 - m; sEU += (1 - m) * E[i]; if (wa > 0.5) hell.push(E[i]);
+    const wa = gs.length ? (FG[i] > 0.6 ? 1 : 0) : m; sM += wa; sU += 1 - m; sEU += (1 - m) * E[i];
+    if (!gs.length) { sEM += wa * E[i]; sWA += wa; if (wa > 0.5) hell.push(E[i]); } else if (FK[i]) { sEM += E[i]; sWA += 1; hell.push(E[i]); }
   }
-  if (hell.length < 30) { hell.length = 0; for (let i = 0; i < n; i++) hell.push(E[i]); }
+  // Gesicht zu klein für den Kern (< 12 Pixel der Karte): wie bisher die ganze Gesichts-Ellipse
+  if (gs.length && hell.length < 12) { hell.length = 0; sEM = 0; sWA = 0; for (let i = 0; i < n; i++) if (FG[i] > 0.6) { sEM += E[i]; sWA += 1; hell.push(E[i]); } }
+  if (hell.length < 12) { hell.length = 0; for (let i = 0; i < n; i++) hell.push(E[i]); }
   hell.sort((a, c) => a - c);
-  const mess = { eMo: +(sEM / Math.max(sM, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
+  const mess = { eMo: +(sEM / Math.max(sWA, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
   return { b, h, daten: d, mess };
 }
 /** Örtlicher Kontrast (Mittel der Luma-Streuung in 8×8-Blöcken, gewichtet mit gew 0…1 je Pixel) eines RGBA8-Bildes. */

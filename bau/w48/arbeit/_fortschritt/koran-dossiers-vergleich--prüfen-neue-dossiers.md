@@ -32,3 +32,5 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
   * OK: Muna 67.800 (Nature Jan 2026, mehrere Medien), Mtoto 78.000, Peoples/Duda/Marlowe 2016, Sima 430.000, Eridu 18 Schichten
 - vorgeschichte A8–A14 gelesen: stimmig
 - vorgeschichte A15–A23 gelesen. Korrektur A17: Jabal Usays nicht christlich; al-ʾilāh nur für Zabad belegt -> umformulieren
+- ALLE 4 Dossiers gelesen. Weitere Korrektur vorgeschichte: Tabelle "al-ʾilāh christlich | Zabad, Jabal Usays, Harran" -> nur Zabad.
+- NÄCHSTER SCHRITT: Patch-Skript _pruef_neu/patch.py schreiben (Ersetzungen mit assert genau 1 Treffer), Backup dossiers-neu -> _pruef_neu/backup/, dann JSON-Check, Spaltenzahl-Check, Verse-Check.

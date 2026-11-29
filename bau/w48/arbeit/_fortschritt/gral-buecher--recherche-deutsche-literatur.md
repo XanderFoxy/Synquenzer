@@ -5,3 +5,4 @@
 - Recherche-Notizen: arbeit/gral/notizen/buecher-deutsch-recherche.md
 Nächster Schritt: Bau-Bausteine schreiben: arbeit/gral/notizen/bd_teil1.py (Kat 1-6), bd_teil2.py (7-12), bd_teil3.py (13-18), bd_bau.py (Zusammenbau + Prüfung)
 - [x] Recherche abgeschlossen (Notizen siehe buecher-deutsch-recherche.md)
+- [x] Baustein bd_teil1.py (Kat 1-6) fertig + importiert
