@@ -54,7 +54,7 @@ ok(polPasst === 0, 'keine unbelegte Polarität als passend (' + polPasst + ')');
 const ma = byId['korg-microarranger']; const pm = L.polaritaet(ma, 'p');
 const pr = (asin) => L.pruefe(P.produkte.find((p) => p.asin === asin), ma, pm).stufe;
 ok(pr('B0F7M4BCVW') === 'passt' && pr('B0GRPKZG9T') === 'nein' && pr('B0C58PXB4H') === 'bedingt', 'Messung microARRANGER: ' + [pr('B0F7M4BCVW'), pr('B0GRPKZG9T'), pr('B0C58PXB4H')]);
-ok(!/messen/.test(L.kabel(ma, pm, P.typen).titel) && /gemessen/.test(L.kabel(ma, pm, P.typen).titel), 'gemessen im Kabeltitel');
+ok(!/vorher messen|erst messen/.test(L.kabel(ma, pm, P.typen).titel) && /\(gemessen\)/.test(L.kabel(ma, pm, P.typen).titel), 'gemessen im Kabeltitel: ' + L.kabel(ma, pm, P.typen).titel);
 // USB-Bus-Gerät mit Hohlbuchse (KeyStep 37) läuft über USB 5 V, nicht über 12-V-PD
 ok(L.weg(byId['arturia-keystep-37']).weg === 'usb5', 'KeyStep 37 über USB 5 V');
 // Anker 25K: 12 V vorsichtig mit 1,5 A -> EssenceFM (2 A) nicht an USB-C

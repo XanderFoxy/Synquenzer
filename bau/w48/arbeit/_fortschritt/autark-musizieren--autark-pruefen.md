@@ -13,3 +13,6 @@ Netz: Herstellerseiten (anker.com, service.anker.com, ugreen.com) gesperrt -> nu
 - [x] ERLEDIGT: _bau_powerbanks.py A1695 12V->1,5A konservativ + USB-A 5/9/12 V + ehrlich-Texte; neu gebaut (daten/powerbanks.json + app/daten via bau/daten.py). Sicherung alt: _fortschritt/powerbanks.vor-pruefen.json, _bau_powerbanks.vor-pruefen.py
 - Sicherung App vor Änderungen: _fortschritt/autark-pruefen-sicherung/app-vorher
 - NÄCHSTER: logik.js (pruefe/kabel/warnungen/portKann KFZ), app.js (Produkte-LED, Fußtext, setupWarnungen, zettel Multimeter, polCheck-Text), signal.js (gestrichelt bis gemessen)
+- [x] ERLEDIGT logik.js: bau/patch-pruefen-logik.py + patch-pruefen-logik2.py (idempotent) + Nachbesserung polFrei-Zweig: polFrei/MESS_HINWEIS/polBekannt; pruefe nie "passt" ohne eigene Messung + Hersteller-Kabelpolarität; Messung widerspricht -> "nein"; Adapter "Sitz prüfen"; kabel()-Titel "– vorher messen"; unsicher nie als bekannt; weg(): Hohlbuchse+USB-Bus = usb5 (KeyStep/MicroFreak/Bass Station/G1 Four waren fälschlich 12-V-PD-direkt); Kfz-Kabel "Polarität erst messen"; Warnung info bei Hersteller-belegt.
+- [x] bau/test-logik.mjs um Sicherheits-Sweep erweitert: alles OK.
+- NÄCHSTER: app.js (Produkte-LED in Gerätekarte, polMarke "?", Fußtext, setupWarnungen wahrsch., zettel Multimeter, polCheck-Text), signal.js gestrichelt; sw.js Version; Playwright.

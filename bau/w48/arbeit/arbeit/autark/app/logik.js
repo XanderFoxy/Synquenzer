@@ -198,9 +198,15 @@ export function pruefe(p, g, pol) {
     if (polAbh && pol.sicherheit === 'gemessen' && PM(o0.polaritaet) && o0.polaritaet !== pol.wert) {
       return { stufe: 'nein', text: `falsche Polarität laut deiner Messung (Gerät ${POL[pol.wert]}, Kabel ${POL[o0.polaritaet]}) – Schaden möglich`, quelle: 'geprüft + Messung' };
     }
-    let stufe = /messen|nur wenn|prüfen|kaum Reserve|knapp/i.test(zu.bedingung) ? 'bedingt' : 'passt';
+    let stufe = /messen|nur wenn|prüfen|kaum Reserve|knapp|an der Grenze/i.test(zu.bedingung) ? 'bedingt' : 'passt';
     let text = zu.bedingung;
     if (polAbh && !polFrei(pol, o0)) { stufe = 'bedingt'; if (!/messen/i.test(text)) text += ' · ' + MESS_HINWEIS; }
+    else if (polAbh) {
+      // Gerät selbst gemessen, Kabel-Polarität vom Hersteller: Polaritäts-Bedingungen sind erfüllt, Rest bleibt
+      const rest = text.replace(/nur wenn[^;·]*?(Mitte|innen|Messung)[^;·]*/gi, '').replace(/Polarität vorher messen|erst messen[^;·]*/gi, '');
+      stufe = /nur wenn|prüfen|kaum Reserve|knapp|an der Grenze/i.test(rest) ? 'bedingt' : 'passt';
+      text += ' · passt zu deiner Messung';
+    }
     if (p.art === 'adapter' && !/Sitz/.test(text)) { stufe = 'bedingt'; text += ' · Sitz an der Buchse prüfen'; }
     return { stufe, text, quelle: 'geprüft' };
   }
