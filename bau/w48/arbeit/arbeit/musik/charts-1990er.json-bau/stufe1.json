@@ -73,9 +73,20 @@
    "nr1_ab": "1990-02-12",
    "jahrescharts": []
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Pump ab das Bier",
+   "jahr": 1990,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Werner%20Wichtig%20Pump%20ab%20das%20Bier",
+    "hinweis": "Erstveröffentlichung: Single 1990. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -92,7 +103,9 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1990)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "vorlage": "„Pump Up the Jam“ – Technotronic (1989)",
+  "hinweis": "Keine eigene Wikipedia-Seite gefunden; Label und genaues Datum nicht belegt."
  },
  {
   "nr": 3,
@@ -151,7 +164,8 @@
    "https://en.wikipedia.org/wiki/Nothing_Compares_2_U",
    "https://en.wikipedia.org/wiki/I_Do_Not_Want_What_I_Haven%27t_Got"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "The Family (1985), geschrieben von Prince"
  },
  {
   "nr": 4,
@@ -230,27 +244,39 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Album",
-   "titel": "Solitude Standing",
-   "jahr": 1987,
-   "datum": "1987-04",
+   "art": "Single",
+   "titel": "Tom’s Diner (DNA-Remix)",
+   "jahr": 1990,
+   "datum": "1990-07-16",
    "label": "A&M"
   },
   "original_album": {
-   "titel": "Solitude Standing",
-   "jahr": 1987,
-   "typ": "studio"
+   "titel": "Tom’s Album",
+   "jahr": 1991,
+   "typ": "compilation"
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=DNA%20Solitude%20Standing",
-    "hinweis": "Lied steht auf dem Album „Solitude Standing“ (1987) – hier erschien das Lied zuerst."
+    "link": "https://music.apple.com/de/search?term=DNA%20Tom%E2%80%99s%20Diner",
+    "hinweis": "Erstveröffentlichung: Single 1990 bei A&M. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Suzanne%20Vega%20Solitude%20Standing",
+    "hinweis": "Urfassung ohne Beat: Suzanne Vega a cappella auf dem Album „Solitude Standing“ (1987, A&M) – klingt anders als der Hit."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "compilation",
+    "link": "https://music.apple.com/de/search?term=DNA%20Tom%E2%80%99s%20Album",
+    "hinweis": "„Tom’s Album“ (1991) ist eine Sammlung verschiedener Fassungen des Liedes, auch der DNA-Fassung – nur nehmen, wenn die Single fehlt."
    }
   ],
   "video": {
-   "offiziell_url": "https://www.youtube.com/watch?v=mto47BMT3yA",
+   "offiziell_url": "https://www.youtube.com/watch?v=j4jtIDaeaWI",
    "suchlink": "https://www.youtube.com/results?search_query=DNA%20Tom%E2%80%99s%20Diner%20official%20video",
    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); nicht von hier aus abspielbar geprüft."
   },
@@ -258,10 +284,10 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1990)",
    "https://de.wikipedia.org/wiki/Tom%E2%80%99s_Diner",
-   "https://en.wikipedia.org/wiki/Tom%27s_Diner",
-   "https://en.wikipedia.org/wiki/Solitude_Standing"
+   "https://en.wikipedia.org/wiki/Tom%27s_Diner"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Suzanne Vega, a cappella (1987)"
  },
  {
   "nr": 6,
@@ -402,9 +428,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Beinhart",
+   "jahr": 1990,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Torfrock%20Beinhart",
+    "hinweis": "Erstveröffentlichung: Single 1990. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -421,7 +458,8 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1991)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Lied zum Film „Werner – Beinhart!“ (1990). Die Wikipedia-Seite zum Lied fehlt; Label und Album nicht belegt."
  },
  {
   "nr": 9,
@@ -621,10 +659,7 @@
    "datum": "1991",
    "label": "WEA"
   },
-  "original_album": {
-   "titel": "–",
-   "jahr": null
-  },
+  "original_album": null,
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
@@ -634,9 +669,9 @@
    },
    {
     "shop": "iTunes/Apple Music",
-    "art": "original",
-    "link": "https://music.apple.com/de/search?term=Kate%20Yanai%20%E2%80%93",
-    "hinweis": "Lied steht auf dem Album „–“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Kate%20Yanai%20Bacardi%20Feeling%20%28Summer%20Dreamin%E2%80%99%29",
+    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
    }
   ],
   "video": {
@@ -1181,14 +1216,29 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "I Will Always Love You",
+   "jahr": 1992,
+   "label": "Arista"
+  },
+  "original_album": {
+   "titel": "The Bodyguard: Original Soundtrack Album",
+   "jahr": 1992,
+   "typ": "soundtrack"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Whitney%20Houston%20I%20Will%20Always%20Love%20You",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Single 1992 (Arista) zum Film „Bodyguard“. Genaues Single-Datum nicht belegt."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Whitney%20Houston%20The%20Bodyguard%3A%20Original%20Soundtrack%20Album",
+    "hinweis": "Lied steht auf dem Album „The Bodyguard: Original Soundtrack Album“ (1992) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -1199,9 +1249,11 @@
   "hintergrund": "Dolly Parton schrieb und sang das Lied 1974. Whitney Houstons Fassung aus dem Film „Bodyguard“ wurde zu einer der meistverkauften Singles überhaupt.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1993)",
-   "https://de.wikipedia.org/wiki/I_Will_Always_Love_You"
+   "https://de.wikipedia.org/wiki/I_Will_Always_Love_You",
+   "https://en.wikipedia.org/wiki/The_Bodyguard_(soundtrack)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "Dolly Parton (1974)"
  },
  {
   "nr": 23,
@@ -1227,7 +1279,7 @@
    "titel": "All That She Wants",
    "jahr": 1992,
    "datum": "1992-08-31",
-   "label": "Mega|London|Arista"
+   "label": "Mega"
   },
   "original_album": {
    "titel": "Happy Nation",
@@ -1239,7 +1291,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Ace%20of%20Base%20All%20That%20She%20Wants",
-    "hinweis": "Erstveröffentlichung: Single 1992 bei Mega|London|Arista. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Erstveröffentlichung: Single 1992 bei Mega. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -1491,7 +1543,8 @@
    "https://en.wikipedia.org/wiki/Go_West_(song)",
    "https://en.wikipedia.org/wiki/Very_(Pet_Shop_Boys_album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Village People (1979)"
  },
  {
   "nr": 28,
@@ -1810,14 +1863,24 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Album",
+   "titel": "Music Box",
+   "jahr": 1993,
+   "datum": "1993-08-31",
+   "label": "Columbia"
+  },
+  "original_album": {
+   "titel": "Music Box",
+   "jahr": 1993,
+   "typ": "studio"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
-    "link": "https://music.apple.com/de/search?term=Mariah%20Carey%20Without%20You",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Mariah%20Carey%20Music%20Box",
+    "hinweis": "Lied steht auf dem Album „Music Box“ (1993) – hier erschien das Lied zuerst."
    }
   ],
   "video": {
@@ -1828,9 +1891,11 @@
   "hintergrund": "Das Lied stammt von der Band Badfinger (1970), Harry Nilsson machte es 1972 berühmt. Mariah Careys Fassung war 1994 die meistverkaufte Single in Deutschland.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1994)",
-   "https://de.wikipedia.org/wiki/Without_You_(Badfinger-Lied)"
+   "https://de.wikipedia.org/wiki/Without_You_(Badfinger-Lied)",
+   "https://en.wikipedia.org/wiki/Music_Box_(album)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "Badfinger (1970), bekannt geworden durch Harry Nilsson (1971)"
  },
  {
   "nr": 34,
@@ -1916,7 +1981,7 @@
    "titel": "God Shuffled His Feet",
    "jahr": 1993,
    "datum": "1993-10-26",
-   "label": "BMG|Arista"
+   "label": "BMG"
   },
   "original_album": {
    "titel": "God Shuffled His Feet",
@@ -1970,7 +2035,7 @@
    "titel": "All-4-One",
    "jahr": 1994,
    "datum": "1994-04-12",
-   "label": "Atlantic|WEA"
+   "label": "Atlantic"
   },
   "original_album": {
    "titel": "All-4-One",
@@ -1997,7 +2062,8 @@
    "https://en.wikipedia.org/wiki/I_Swear_(John_Michael_Montgomery_song)",
    "https://en.wikipedia.org/wiki/All-4-One_(All-4-One_album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "John Michael Montgomery (1993, Country)"
  },
  {
   "nr": 37,
@@ -2179,7 +2245,8 @@
    "https://en.wikipedia.org/wiki/Cotton_Eye_Joe_(Rednex_song)",
    "https://en.wikipedia.org/wiki/Sex_%26_Violins"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "traditionelles amerikanisches Volkslied"
  },
  {
   "nr": 40,
@@ -2200,9 +2267,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Tears Don’t Lie",
+   "jahr": 1994,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Mark%20%E2%80%99Oh%20Tears%20Don%E2%80%99t%20Lie",
+    "hinweis": "Single Ende 1994. Label und Album im Netz hier nicht belegt – im Shop die Single von Mark ’Oh wählen."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -2220,7 +2298,8 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1995)",
    "https://de.wikipedia.org/wiki/Soleado"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "„Soleado“ (Daniel Sentacruz Ensemble, 1974); deutsch „Tränen lügen nicht“ von Michael Holm (1974)"
  },
  {
   "nr": 41,
@@ -2699,7 +2778,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Technohead%20I%20Wanna%20Be%20a%20Hippy",
-    "hinweis": "Erstveröffentlichung: Single 1995 bei Mokum. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Erstveröffentlichung: Single 1995 (Mokum). In Deutschland lief vor allem der Remix von Flamman & Abraxas – im Shop auf den Zusatz „Flamman & Abraxas Radio Mix“ achten."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -2867,7 +2946,7 @@
    "titel": "HIStory: Past, Present and Future, Book I",
    "jahr": 1995,
    "datum": "1995-06-20",
-   "label": "MJJ|Epic"
+   "label": "MJJ"
   },
   "original_album": {
    "titel": "HIStory: Past, Present and Future, Book I",
@@ -2921,7 +3000,7 @@
    "titel": "Amplified Heart",
    "jahr": 1994,
    "datum": "1994-06-13",
-   "label": "Blanco y Negro|Atlantic"
+   "label": "Blanco y Negro"
   },
   "original_album": {
    "titel": "Amplified Heart",
@@ -2934,10 +3013,16 @@
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Everything%20but%20the%20Girl%20Amplified%20Heart",
     "hinweis": "Lied steht auf dem Album „Amplified Heart“ (1994) – hier erschien das Lied zuerst."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Everything%20but%20the%20Girl%20Missing%20Todd%20Terry%20Remix",
+    "hinweis": "Die Hit-Fassung ist der Todd-Terry-Remix (1995) – als Single/Remix-Single suchen, wenn es genau diese Version sein soll."
    }
   ],
   "video": {
-   "offiziell_url": "https://www.youtube.com/watch?v=YLLLJjYNyzM",
+   "offiziell_url": "https://www.youtube.com/watch?v=IAkY5m00rpY",
    "suchlink": "https://www.youtube.com/results?search_query=Everything%20but%20the%20Girl%20Missing%20official%20video",
    "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); nicht von hier aus abspielbar geprüft."
   },
@@ -3146,7 +3231,7 @@
    "titel": "HIStory: Past, Present and Future, Book I",
    "jahr": 1995,
    "datum": "1995-06-20",
-   "label": "MJJ|Epic"
+   "label": "MJJ"
   },
   "original_album": {
    "titel": "HIStory: Past, Present and Future, Book I",
@@ -3195,36 +3280,46 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Album",
-   "titel": "A mí me gusta",
-   "jahr": 1993,
-   "datum": "1993-12-13",
-   "label": "Serdisco"
+   "art": "Single",
+   "titel": "Macarena",
+   "jahr": 1995,
+   "datum": "1995",
+   "label": "Lime Inc."
   },
   "original_album": {
-   "titel": "A mí me gusta",
-   "jahr": 1993,
-   "typ": "studio"
+   "titel": "Viva EvitaMacarena: The Hit Album",
+   "jahr": null
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Los%20del%20R%C3%ADo%20A%20m%C3%AD%20me%20gusta",
-    "hinweis": "Lied steht auf dem Album „A mí me gusta“ (1993) – hier erschien das Lied zuerst."
+    "link": "https://music.apple.com/de/search?term=Los%20del%20R%C3%ADo%20Macarena",
+    "hinweis": "Erstveröffentlichung: Single 1995 bei Lime Inc.. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Los%20del%20R%C3%ADo%20Viva%20EvitaMacarena%3A%20The%20Hit%20Album",
+    "hinweis": "Lied steht auf dem Album „Viva EvitaMacarena: The Hit Album“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Los%20del%20Rio%20Macarena%20Bayside%20Boys%20Remix",
+    "hinweis": "Die Hit-Fassung ist der Bayside Boys Remix (1995) mit englischem Text – das Album von 1993 hat die spanische Urfassung."
    }
   ],
   "video": {
-   "offiziell_url": "https://www.youtube.com/watch?v=Z7EsuR5I8SE",
+   "offiziell_url": null,
    "suchlink": "https://www.youtube.com/results?search_query=Los%20del%20R%C3%ADo%20Macarena%20official%20video",
-   "hinweis": "Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); nicht von hier aus abspielbar geprüft."
+   "hinweis": "Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen."
   },
   "hintergrund": "Das spanische Duo Los del Río veröffentlichte das Lied 1993; erst der Remix der Bayside Boys mit englischem Text wurde ein weltweiter Tanzhit.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1996)",
    "https://de.wikipedia.org/wiki/Macarena_(Lied)",
-   "https://en.wikipedia.org/wiki/Macarena",
-   "https://en.wikipedia.org/wiki/A_m%C3%AD_me_gusta"
+   "https://en.wikipedia.org/wiki/Macarena"
   ],
   "sicherheit": "geprüft"
  },
@@ -3252,7 +3347,7 @@
    "titel": "The Score",
    "jahr": 1996,
    "datum": "1996-02-13",
-   "label": "Ruffhouse|Columbia"
+   "label": "Ruffhouse"
   },
   "original_album": {
    "titel": "The Score",
@@ -3279,7 +3374,8 @@
    "https://en.wikipedia.org/wiki/Killing_Me_Softly_with_His_Song",
    "https://en.wikipedia.org/wiki/The_Score_(album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Lori Lieberman (1972), bekannt geworden durch Roberta Flack (1973)"
  },
  {
   "nr": 60,
@@ -3300,14 +3396,30 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "I Can’t Help Myself (I Love You, I Want You)",
+   "jahr": 1996,
+   "datum": "1996-07-14",
+   "label": "Kel-Life"
+  },
+  "original_album": {
+   "titel": "Almost Heaven",
+   "jahr": 1996,
+   "typ": "studio"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=The%20Kelly%20Family%20I%20Can%E2%80%99t%20Help%20Myself%20%28I%20Love%20You%2C%20I%20Want%20You%29",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Erstveröffentlichung: Single 1996 bei Kel-Life. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=The%20Kelly%20Family%20Almost%20Heaven",
+    "hinweis": "Lied steht auf dem Album „Almost Heaven“ (1996) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -3317,9 +3429,10 @@
   },
   "hintergrund": "Die Kelly Family war Mitte der 90er die erfolgreichste Familienband in Deutschland.",
   "quellen": [
-   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1996)"
+   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1996)",
+   "https://de.wikipedia.org/wiki/Almost_Heaven_(Album)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft"
  },
  {
   "nr": 61,
@@ -3563,9 +3676,9 @@
    "label": "East West"
   },
   "original_album": {
-   "titel": "Romanza",
+   "titel": "Timeless",
    "jahr": 1997,
-   "typ": "compilation"
+   "typ": "studio"
   },
   "kaufen": [
    {
@@ -3577,8 +3690,8 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "compilation",
-    "link": "https://music.apple.com/de/search?term=Sarah%20Brightman%20Romanza",
-    "hinweis": "Lied steht auf dem Album „Romanza“ (1997) – das ist eine Zusammenstellung, daher nur, wenn die Single fehlt."
+    "link": "https://music.apple.com/de/search?term=Sarah%20Brightman%20Timeless",
+    "hinweis": "Das Duett steht auf Sarah Brightmans Album „Timeless“ (1997, in den USA „Time to Say Goodbye“). Bocellis „Romanza“ ist eine Zusammenstellung."
    }
   ],
   "video": {
@@ -3592,9 +3705,11 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1997)",
    "https://de.wikipedia.org/wiki/Con_te_partir%C3%B2",
    "https://en.wikipedia.org/wiki/Con_te_partir%C3%B2",
-   "https://en.wikipedia.org/wiki/Romanza"
+   "https://en.wikipedia.org/wiki/Romanza",
+   "https://en.wikipedia.org/wiki/Timeless_(Sarah_Brightman_album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Andrea Bocelli solo: „Con te partirò“ (1995, Album „Bocelli“)"
  },
  {
   "nr": 66,
@@ -3790,9 +3905,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Sonic Empire",
+   "jahr": 1997,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Members%20of%20Mayday%20Sonic%20Empire",
+    "hinweis": "Erstveröffentlichung: Single 1997. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -3809,7 +3935,8 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1997)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Hymne zur Rave-Veranstaltung Mayday 1997; Label und Album nicht belegt."
  },
  {
   "nr": 70,
@@ -4009,22 +4136,31 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Album",
-   "titel": "Goodbye Yellow Brick Road",
-   "jahr": 1973,
-   "datum": "1973-10-05",
-   "label": "Rocket"
+   "art": "Single",
+   "titel": "Something About the Way You Look Tonight / Candle in the Wind 1997",
+   "jahr": 1997,
+   "datum": "1997-09-13",
+   "label": "Rocket / A&M"
   },
-  "original_album": {
-   "titel": "Goodbye Yellow Brick Road",
-   "jahr": 1973
-  },
+  "original_album": null,
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Elton%20John%20Goodbye%20Yellow%20Brick%20Road",
-    "hinweis": "Lied steht auf dem Album „Goodbye Yellow Brick Road“ (1973) – hier erschien das Lied zuerst."
+    "link": "https://music.apple.com/de/search?term=Elton%20John%20Something%20About%20the%20Way%20You%20Look%20Tonight%20/%20Candle%20in%20the%20Wind%20%E2%80%9997",
+    "hinweis": "Erstveröffentlichung: Single 1997 bei Rocket / A&M. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Elton%20John%20Something%20About%20the%20Way%20You%20Look%20Tonight%20/%20Candle%20in%20the%20Wind%20%E2%80%9997",
+    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Elton%20John%20The%20Big%20Picture",
+    "hinweis": "„Something About the Way You Look Tonight“ steht auch auf dem Album „The Big Picture“ (1997). „Candle in the Wind 1997“ gab es nur auf dieser Single."
    }
   ],
   "video": {
@@ -4036,9 +4172,11 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1997)",
    "https://de.wikipedia.org/wiki/Candle_in_the_Wind",
-   "https://en.wikipedia.org/wiki/Candle_in_the_Wind_1997"
+   "https://en.wikipedia.org/wiki/Candle_in_the_Wind_1997",
+   "https://en.wikipedia.org/wiki/The_Big_Picture_(Elton_John_album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "„Candle in the Wind“ – Elton John (1973, Album „Goodbye Yellow Brick Road“), andere Aufnahme und anderer Text"
  },
  {
   "nr": 74,
@@ -4129,6 +4267,12 @@
    },
    {
     "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Run-D.M.C.%20Run-D.M.C.%20album",
+    "hinweis": "Urfassung von Run-D.M.C. (Single 1983, Album „Run-D.M.C.“ 1984) – ohne den Remix von Jason Nevins."
+   },
+   {
+    "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
     "link": "https://music.apple.com/de/search?term=Run-D.M.C.%20It%E2%80%99s%20Like%20That",
     "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
@@ -4144,9 +4288,11 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1997)",
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1998)",
    "https://de.wikipedia.org/wiki/It%E2%80%99s_Like_That_(Run-D.M.C.-Lied)",
-   "https://en.wikipedia.org/wiki/It%27s_Like_That_(Run-D.M.C._song)"
+   "https://en.wikipedia.org/wiki/It%27s_Like_That_(Run-D.M.C._song)",
+   "https://en.wikipedia.org/wiki/Run-D.M.C._(album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Run-D.M.C. (1983)"
  },
  {
   "nr": 76,
@@ -4274,29 +4420,29 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "La copa de la vida / The Cup of Life",
+   "art": "Album",
+   "titel": "Vuelve",
    "jahr": 1998,
-   "datum": "1998-03-09",
-   "label": "Columbia"
+   "datum": "1998-02-17",
+   "label": null
   },
   "original_album": {
-   "titel": "Music of the World Cup: Allez! Ola! Olé!",
+   "titel": "Vuelve",
    "jahr": 1998,
-   "typ": "compilation"
+   "typ": "studio"
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "original",
+    "art": "naechstes_original",
     "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20La%20copa%20de%20la%20vida%20/%20The%20Cup%20of%20Life",
-    "hinweis": "Erstveröffentlichung: Single 1998 bei Columbia. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
    },
    {
     "shop": "iTunes/Apple Music",
     "art": "compilation",
-    "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20Music%20of%20the%20World%20Cup%3A%20Allez%21%20Ola%21%20Ol%C3%A9%21",
-    "hinweis": "Lied steht auf dem Album „Music of the World Cup: Allez! Ola! Olé!“ (1998) – das ist eine Zusammenstellung, daher nur, wenn die Single fehlt."
+    "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20Vuelve",
+    "hinweis": "„Vuelve“ (Februar 1998) enthält die spanische Fassung. Die englische Wikipedia nennt die Single (März 1998) zuerst – die Reihenfolge ist dort nicht eindeutig."
    }
   ],
   "video": {
@@ -4310,7 +4456,8 @@
    "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
    "https://de.wikipedia.org/wiki/The_Cup_of_Life",
    "https://en.wikipedia.org/wiki/The_Cup_of_Life",
-   "https://en.wikipedia.org/wiki/Music_of_the_World_Cup:_Allez!_Ola!_Ole!"
+   "https://en.wikipedia.org/wiki/Music_of_the_World_Cup:_Allez!_Ola!_Ole!",
+   "https://en.wikipedia.org/wiki/Vuelve_(album)"
   ],
   "sicherheit": "geprüft"
  },
@@ -4431,7 +4578,8 @@
    "https://en.wikipedia.org/wiki/Bailando_(Paradisio_song)",
    "https://en.wikipedia.org/wiki/Lunita"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Paradisio (1996)"
  },
  {
   "nr": 81,
@@ -4457,7 +4605,7 @@
    "titel": "Armageddon: The Album",
    "jahr": 1998,
    "datum": "1998-06-23",
-   "label": "|Columbia|Hollywood|Sony Music Soundtrax"
+   "label": "Columbia"
   },
   "original_album": {
    "titel": "Armageddon: The Album",
@@ -4506,9 +4654,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Flugzeuge im Bauch",
+   "jahr": 1998,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Oli.P%20Flugzeuge%20im%20Bauch",
+    "hinweis": "Single 1998. Label und Album von Oli.P hier nicht belegt – im Shop die Single wählen."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -4521,12 +4680,13 @@
    "suchlink": "https://www.youtube.com/results?search_query=Oli.P%20Flugzeuge%20im%20Bauch%20official%20video",
    "hinweis": "Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen."
   },
-  "hintergrund": "Oli.P, bekannt aus der Serie „Gute Zeiten, schlechte Zeiten“, sang eine Pop-Fassung des Herbert-Grönemeyer-Liedes von 1982.",
+  "hintergrund": "Oli.P, bekannt aus der Serie „Gute Zeiten, schlechte Zeiten“, sang eine Pop-Fassung des Herbert-Grönemeyer-Liedes vom Album „4630 Bochum“ (1984).",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1998)",
    "https://de.wikipedia.org/wiki/Flugzeuge_im_Bauch"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "Herbert Grönemeyer (1984, Album „4630 Bochum“)"
  },
  {
   "nr": 83,
@@ -4651,7 +4811,8 @@
    "https://en.wikipedia.org/wiki/Hijo_de_la_Luna",
    "https://en.wikipedia.org/wiki/Lunita"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Mecano (1986)"
  },
  {
   "nr": 85,
@@ -4913,7 +5074,7 @@
    "titel": "Mambo No. 5 (A Little Bit Of …)",
    "jahr": 1999,
    "datum": "1999-04-19",
-   "label": "Ariola|RCA"
+   "label": "Ariola"
   },
   "original_album": {
    "titel": "A Little Bit of Mambo",
@@ -4925,7 +5086,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Lou%20Bega%20Mambo%20No.%205%20%28A%20Little%20Bit%20Of%20%E2%80%A6%29",
-    "hinweis": "Erstveröffentlichung: Single 1999 bei Ariola|RCA. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Erstveröffentlichung: Single 1999 bei Ariola. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -4946,7 +5107,8 @@
    "https://en.wikipedia.org/wiki/Mambo_No._5",
    "https://en.wikipedia.org/wiki/A_Little_Bit_of_Mambo"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Pérez Prado, Instrumental (1949)"
  },
  {
   "nr": 90,
@@ -5086,14 +5248,30 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "So bist du (und wenn du gehst …)",
+   "jahr": 1999,
+   "datum": "1999-10-04",
+   "label": null
+  },
+  "original_album": {
+   "titel": "O.Ton",
+   "jahr": 1999,
+   "typ": "studio"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Oli.P%20So%20bist%20du%20%28und%20wenn%20du%20gehst%20%E2%80%A6%29",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Erstveröffentlichung: Single 1999. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Oli.P%20O.Ton",
+    "hinweis": "Lied steht auf dem Album „O.Ton“ (1999) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -5106,7 +5284,8 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1999)",
    "https://de.wikipedia.org/wiki/So_bist_du"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "Peter Maffay (1979)"
  },
  {
   "nr": 93,
@@ -5370,7 +5549,8 @@
    "https://en.wikipedia.org/wiki/Kingston_Town_(song)",
    "https://en.wikipedia.org/wiki/Labour_of_Love_II"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Lord Creator (1970)"
  },
  {
   "nr": 98,
@@ -5726,12 +5906,12 @@
   "erstveroeffentlichung": {
    "art": "Single",
    "titel": "It Must Have Been Love",
-   "jahr": 1987,
-   "datum": "1987-12-02",
+   "jahr": 1990,
+   "datum": "1990-03-19",
    "label": "EMI"
   },
   "original_album": {
-   "titel": "Pretty Woman Soundtrack",
+   "titel": "Pretty Woman: Original Motion Picture Soundtrack",
    "jahr": null
   },
   "kaufen": [
@@ -5739,13 +5919,13 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Roxette%20It%20Must%20Have%20Been%20Love",
-    "hinweis": "Erstveröffentlichung: Single 1987 bei EMI. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Erstfassung schon 1987 (EMI) als Weihnachtssingle. Der Hit von 1990 ist die leicht geänderte Fassung aus dem Film „Pretty Woman“ – die steht auf dem Soundtrack."
    },
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Roxette%20Pretty%20Woman%20Soundtrack",
-    "hinweis": "Lied steht auf dem Album „Pretty Woman Soundtrack“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "link": "https://music.apple.com/de/search?term=Roxette%20Pretty%20Woman%3A%20Original%20Motion%20Picture%20Soundtrack",
+    "hinweis": "Lied steht auf dem Album „Pretty Woman: Original Motion Picture Soundtrack“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -5837,7 +6017,7 @@
    "titel": "Please Hammer Don't Hurt 'Em",
    "jahr": 1990,
    "datum": "1990-02-12",
-   "label": "Capitol|EMI"
+   "label": "Capitol"
   },
   "original_album": {
    "titel": "Please Hammer Don't Hurt 'Em",
@@ -5883,14 +6063,30 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Album",
+   "titel": "Reim",
+   "jahr": 1990,
+   "datum": "1990-06-15",
+   "label": "Polydor"
+  },
+  "original_album": {
+   "titel": "Reim",
+   "jahr": 1990,
+   "typ": "studio"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
-    "link": "https://music.apple.com/de/search?term=Matthias%20Reim%20Ich%20hab%27%20getr%C3%A4umt%20von%20dir",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Matthias%20Reim%20Reim",
+    "hinweis": "Lied steht auf dem Album „Reim“ (1990) – hier erschien das Lied zuerst."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Matthias%20Reim%20Ich%20hab%20getr%C3%A4umt%20von%20dir",
+    "hinweis": "Single vom 13. August 1990 (Polydor)."
    }
   ],
   "video": {
@@ -5900,9 +6096,10 @@
   },
   "hintergrund": "Die zweite Single von Matthias Reim nach „Verdammt, ich lieb’ Dich“.",
   "quellen": [
-   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990"
+   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990",
+   "https://de.wikipedia.org/wiki/Reim_(Album)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft"
  },
  {
   "nr": 108,
@@ -5978,9 +6175,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "We Love to Love",
+   "jahr": 1990,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=P.M.%20Sampson%20We%20Love%20to%20Love",
+    "hinweis": "Erstveröffentlichung: Single 1990. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -5997,7 +6205,8 @@
   "quellen": [
    "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Keine Wikipedia-Seite gefunden; Angaben nicht belegt."
  },
  {
   "nr": 110,
@@ -6064,7 +6273,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6110,7 +6319,8 @@
    "https://en.wikipedia.org/wiki/The_Shoop_Shoop_Song_(It%27s_in_His_Kiss)",
    "https://en.wikipedia.org/wiki/Mermaids_(soundtrack)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "„It’s in His Kiss“ – Betty Everett (1964)"
  },
  {
   "nr": 112,
@@ -6120,7 +6330,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6161,7 +6371,8 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1991)",
    "https://en.wikipedia.org/wiki/Senza_una_donna"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Zucchero solo (1987)"
  },
  {
   "nr": 113,
@@ -6180,9 +6391,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Ich bin der Martin, ne",
+   "jahr": null,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Diether%20Krebs%20Ich%20bin%20der%20Martin%2C%20ne",
+    "hinweis": "Erstveröffentlichung: Single . Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -6199,7 +6421,8 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1991)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Keine Wikipedia-Seite gefunden; Erscheinungsjahr (um 1990/91) und Label nicht belegt."
  },
  {
   "nr": 114,
@@ -6209,7 +6432,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6322,7 +6545,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6378,7 +6601,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6434,7 +6657,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 4,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6490,7 +6713,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 6,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6549,14 +6772,29 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Sailing on the Seven Seas",
+   "jahr": 1991,
+   "label": "Virgin"
+  },
+  "original_album": {
+   "titel": "Sugar Tax",
+   "jahr": 1991,
+   "typ": "studio"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=OMD%20%28Orchestral%20Manoeuvres%20in%20the%20Dark%29%20Sailing%20on%20the%20Seven%20Seas",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Single 1991 (Virgin); genaues Datum nicht belegt."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=OMD%20%28Orchestral%20Manoeuvres%20in%20the%20Dark%29%20Sugar%20Tax",
+    "hinweis": "Lied steht auf dem Album „Sugar Tax“ (1991) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -6566,9 +6804,10 @@
   },
   "hintergrund": "OMD (Orchestral Manoeuvres in the Dark) meldeten sich mit diesem Synthpop-Lied zurück.",
   "quellen": [
-   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1991"
+   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1991",
+   "https://en.wikipedia.org/wiki/Sugar_Tax_(album)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft"
  },
  {
   "nr": 121,
@@ -6578,7 +6817,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6596,7 +6835,7 @@
   },
   "original_album": {
    "titel": "The White Room",
-   "jahr": 1989,
+   "jahr": 1991,
    "typ": "studio"
   },
   "kaufen": [
@@ -6604,13 +6843,13 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=The%20KLF%203%20A.M.%20Eternal",
-    "hinweis": "Erstveröffentlichung: Single 1989 bei KLF Communications. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Erstfassung 1989 („Pure Trance“, KLF Communications). Der Hit von 1991 ist die neue Fassung „Live at the S.S.L.“ (Single 7. Januar 1991) – darauf im Shop achten."
    },
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=The%20KLF%20The%20White%20Room",
-    "hinweis": "Lied steht auf dem Album „The White Room“ (1989) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "hinweis": "Lied steht auf dem Album „The White Room“ (1991) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -6634,7 +6873,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6643,9 +6882,21 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "EP",
+   "titel": "Abba-esque",
+   "jahr": 1992,
+   "datum": "1992-06-01",
+   "label": "Mute"
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Erasure%20ABBA-esque",
+    "hinweis": "EP mit vier ABBA-Liedern (1992, Mute) – im Shop die EP „Abba-esque“ kaufen."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -6660,9 +6911,10 @@
   },
   "hintergrund": "Eine EP, auf der Erasure vier ABBA-Lieder neu aufnahmen.",
   "quellen": [
-   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1992)"
+   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1992)",
+   "https://en.wikipedia.org/wiki/Abba-esque"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft"
  },
  {
   "nr": 123,
@@ -6672,7 +6924,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6714,9 +6966,11 @@
   "hintergrund": "Das italienische Projekt Double You mit einer Dance-Fassung des Lieds von KC and the Sunshine Band (1979).",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1992)",
+   "https://de.wikipedia.org/wiki/Please_Don%E2%80%99t_Go",
    "https://en.wikipedia.org/wiki/Please_Don%27t_Go_(KC_and_the_Sunshine_Band_song)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "KC and the Sunshine Band (1979)"
  },
  {
   "nr": 124,
@@ -6726,7 +6980,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6769,6 +7023,7 @@
   "hintergrund": "Right Said Fred, bekannt durch „I’m Too Sexy“, mit Jocelyn Brown als Gastsängerin.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1992)",
+   "https://de.wikipedia.org/wiki/Don%E2%80%99t_Talk_Just_Kiss",
    "https://en.wikipedia.org/wiki/Don%27t_Talk_Just_Kiss",
    "https://en.wikipedia.org/wiki/Up_(Right_Said_Fred_album)"
   ],
@@ -6782,7 +7037,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 5,
    "wochen": null,
    "jahrescharts": [
     {
@@ -6792,29 +7047,23 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "Knockin’ on Heaven’s Door",
+   "art": "Album",
+   "titel": "Days of Thunder (Soundtrack)",
    "jahr": 1990,
    "datum": "1990-06-26",
    "label": "Geffen"
   },
   "original_album": {
-   "titel": "Days of Thunder",
-   "jahr": 1990,
-   "typ": "soundtrack"
+   "titel": "Use Your Illusion II",
+   "jahr": 1991,
+   "typ": "studio"
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Guns%20N%E2%80%99%20Roses%20Knockin%E2%80%99%20on%20Heaven%E2%80%99s%20Door",
-    "hinweis": "Erstveröffentlichung: Single 1990 bei Geffen. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
-   },
-   {
-    "shop": "iTunes/Apple Music",
-    "art": "original",
-    "link": "https://music.apple.com/de/search?term=Guns%20N%E2%80%99%20Roses%20Days%20of%20Thunder",
-    "hinweis": "Lied erschien auf dem Soundtrack „Days of Thunder“ (1990) – originale Quelle zum Film."
+    "link": "https://music.apple.com/de/search?term=Guns%20N%E2%80%99%20Roses%20Use%20Your%20Illusion%20II",
+    "hinweis": "Reguläres Bandalbum mit dem Lied: „Use Your Illusion II“ (1991); die Single erschien 1992. Ob die Soundtrack-Aufnahme von 1990 dieselbe ist, ist hier nicht geprüft."
    }
   ],
   "video": {
@@ -6825,10 +7074,12 @@
   "hintergrund": "Bob Dylan schrieb das Lied 1973 für den Western „Pat Garrett jagt Billy the Kid“; Guns N’ Roses machten daraus eine Rock-Fassung.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1992)",
+   "https://de.wikipedia.org/wiki/Knockin%E2%80%99_on_Heaven%E2%80%99s_Door_(Lied)",
    "https://en.wikipedia.org/wiki/Knockin%27_on_Heaven%27s_Door",
-   "https://en.wikipedia.org/wiki/Days_of_Thunder_(soundtrack)"
+   "https://en.wikipedia.org/wiki/Use_Your_Illusion_II"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Bob Dylan (1973)"
  },
  {
   "nr": 126,
@@ -6949,8 +7200,8 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": 81,
-   "wochen": 1,
+   "platz": null,
+   "wochen": null,
    "jahrescharts": [
     {
      "jahr": 1992,
@@ -7113,7 +7364,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 4,
    "wochen": null,
    "jahrescharts": [
     {
@@ -7340,7 +7591,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 5,
    "wochen": null,
    "jahrescharts": [
     {
@@ -7556,7 +7807,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -7599,10 +7850,12 @@
   "hintergrund": "Ein Elvis-Presley-Lied von 1961, das UB40 als Reggae-Fassung für den Film „Sliver“ aufnahmen.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1993)",
+   "https://de.wikipedia.org/wiki/Can%E2%80%99t_Help_Falling_in_Love",
    "https://en.wikipedia.org/wiki/Can%27t_Help_Falling_in_Love",
    "https://en.wikipedia.org/wiki/Sliver_(soundtrack)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "„Can’t Help Falling in Love“ – Elvis Presley (1961)"
  },
  {
   "nr": 140,
@@ -7622,22 +7875,34 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Album",
-   "titel": "Remixes",
+   "art": "Single",
+   "titel": "Living on My Own",
    "jahr": 1985,
-   "datum": "1985-04-29",
-   "label": "Parlophone"
+   "label": "Columbia"
   },
   "original_album": {
-   "titel": "Remixes",
-   "jahr": 1985
+   "titel": "Mr. Bad Guy",
+   "jahr": 1985,
+   "typ": "studio"
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Freddie%20Mercury%20Remixes",
-    "hinweis": "Lied steht auf dem Album „Remixes“ (1985) – hier erschien das Lied zuerst."
+    "link": "https://music.apple.com/de/search?term=Freddie%20Mercury%20Living%20on%20My%20Own",
+    "hinweis": "Erstveröffentlichung: Single 1985 bei Columbia. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Freddie%20Mercury%20Mr.%20Bad%20Guy",
+    "hinweis": "Lied steht auf dem Album „Mr. Bad Guy“ (1985) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Freddie%20Mercury%20Living%20on%20My%20Own%20No%20More%20Brothers",
+    "hinweis": "Der Hit von 1993 ist der Remix der belgischen Produzenten No More Brothers (Single 1993, Parlophone)."
    }
   ],
   "video": {
@@ -7649,7 +7914,8 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1993)",
    "https://de.wikipedia.org/wiki/Living_on_My_Own",
-   "https://en.wikipedia.org/wiki/Living_on_My_Own"
+   "https://en.wikipedia.org/wiki/Living_on_My_Own",
+   "https://en.wikipedia.org/wiki/Mr._Bad_Guy"
   ],
   "sicherheit": "geprüft"
  },
@@ -7775,7 +8041,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 4,
    "wochen": null,
    "jahrescharts": [
     {
@@ -7829,7 +8095,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -7936,7 +8202,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 5,
    "wochen": null,
    "jahrescharts": [
     {
@@ -7992,7 +8258,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 6,
    "wochen": null,
    "jahrescharts": [
     {
@@ -8046,7 +8312,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -8055,9 +8321,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Somewhere over the Rainbow",
+   "jahr": 1994,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Marusha%20Somewhere%20over%20the%20Rainbow",
+    "hinweis": "Single 1994. Label und Album hier nicht belegt – im Shop die Single von Marusha wählen."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -8072,9 +8349,12 @@
   },
   "hintergrund": "Die Berliner DJ Marusha machte aus dem Filmlied aus „Der Zauberer von Oz“ (1939) einen Techno-Hit.",
   "quellen": [
-   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1994)"
+   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1994)",
+   "https://de.wikipedia.org/wiki/Over_the_Rainbow",
+   "https://en.wikipedia.org/wiki/Over_the_Rainbow"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "Judy Garland, Film „Der Zauberer von Oz“ (1939)"
  },
  {
   "nr": 149,
@@ -8084,7 +8364,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -8126,9 +8406,11 @@
   "hintergrund": "Ein Lied der Troggs (1967), das Wet Wet Wet für den Film „Vier Hochzeiten und ein Todesfall“ neu aufnahmen.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1994)",
+   "https://de.wikipedia.org/wiki/Love_Is_All_Around",
    "https://en.wikipedia.org/wiki/Love_Is_All_Around"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "The Troggs (1967)"
  },
  {
   "nr": 150,
@@ -8361,14 +8643,28 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Happy People",
+   "jahr": 1994,
+   "label": null
+  },
+  "original_album": {
+   "titel": "Life in the Streets",
+   "jahr": 1994
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Prince%20Ital%20Joe%20Happy%20People",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Erstveröffentlichung: Single 1994. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Prince%20Ital%20Joe%20Life%20in%20the%20Streets",
+    "hinweis": "Lied steht auf dem Album „Life in the Streets“ (1994) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -8380,7 +8676,8 @@
   "quellen": [
    "https://www.offiziellecharts.de/charts/single-jahr/for-date-1994"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Album aus Wissen (dasselbe Album wie „United“); nicht einzeln belegt."
  },
  {
   "nr": 155,
@@ -8559,7 +8856,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -8602,10 +8899,12 @@
   "hintergrund": "Die niederländische Gruppe Gompie hängte an „Living Next Door to Alice“ (Smokie, 1976) einen Zwischenruf an, der in Kneipen gerufen wurde.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1995)",
+   "https://de.wikipedia.org/wiki/Living_Next_Door_to_Alice",
    "https://en.wikipedia.org/wiki/Living_Next_Door_to_Alice",
    "https://en.wikipedia.org/wiki/Gompie"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "„Living Next Door to Alice“ – Smokie (1976)"
  },
  {
   "nr": 159,
@@ -8615,7 +8914,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -8731,9 +9030,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Computerliebe",
+   "jahr": 1995,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Das%20Modul%20Computerliebe",
+    "hinweis": "Single 1995. Label und Album hier nicht belegt."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -8748,9 +9058,11 @@
   },
   "hintergrund": "Das deutsche Techno-Projekt Das Modul nahm „Computerliebe (Die Module spielen verrückt)“ der Neue-Deutsche-Welle-Band Paso Doble (1984) neu auf.",
   "quellen": [
-   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1995"
+   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1995",
+   "https://de.wikipedia.org/wiki/Computerliebe_(Die_Module_spielen_verr%C3%BCckt)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "„Computerliebe (Die Module spielen verrückt)“ – Paso Doble (1984)"
  },
  {
   "nr": 162,
@@ -8820,26 +9132,36 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Album",
+   "titel": "Adiemus: Songs of Sanctuary",
+   "jahr": 1995,
+   "label": null
+  },
+  "original_album": {
+   "titel": "Adiemus: Songs of Sanctuary",
+   "jahr": 1995,
+   "typ": "studio"
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
-    "link": "https://music.apple.com/de/search?term=Adiemus%20Adiemus",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Karl%20Jenkins%20Adiemus%20Adiemus%3A%20Songs%20of%20Sanctuary",
+    "hinweis": "Lied steht auf dem Album „Adiemus: Songs of Sanctuary“ (1995) – hier erschien das Lied zuerst."
    }
   ],
   "video": {
    "offiziell_url": null,
-   "suchlink": "https://www.youtube.com/results?search_query=Adiemus%20Adiemus%20official%20video",
+   "suchlink": "https://www.youtube.com/results?search_query=Karl%20Jenkins%20Adiemus%20Adiemus%20official%20video",
    "hinweis": "Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen."
   },
   "hintergrund": "Karl Jenkins komponierte die Musik mit einer erfundenen Lautsprache, damit die Stimme wie ein Instrument klingt.",
   "quellen": [
-   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1995"
+   "https://www.offiziellecharts.de/charts/single-jahr/for-date-1995",
+   "https://en.wikipedia.org/wiki/Adiemus:_Songs_of_Sanctuary"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft"
  },
  {
   "nr": 164,
@@ -8963,7 +9285,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -9006,6 +9328,7 @@
   "hintergrund": "No Mercy, drei Sänger aus den USA, produziert von Frank Farian – Latin-Gitarre trifft Dance-Beat.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1996)",
+   "https://de.wikipedia.org/wiki/Where_Do_You_Go",
    "https://en.wikipedia.org/wiki/Where_Do_You_Go_(La_Bouche_song)",
    "https://en.wikipedia.org/wiki/My_Promise"
   ],
@@ -9130,7 +9453,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -9420,10 +9743,7 @@
    "datum": "1996-11-11",
    "label": null
   },
-  "original_album": {
-   "titel": "–",
-   "jahr": null
-  },
+  "original_album": null,
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
@@ -9433,9 +9753,9 @@
    },
    {
     "shop": "iTunes/Apple Music",
-    "art": "original",
-    "link": "https://music.apple.com/de/search?term=Wolfgang%20Petry%20%E2%80%93",
-    "hinweis": "Lied steht auf dem Album „–“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Wolfgang%20Petry%20Die%20l%C3%A4ngste%20Single%20der%20Welt",
+    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
    }
   ],
   "video": {
@@ -9560,7 +9880,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -9574,7 +9894,7 @@
    "titel": "A Medio Vivir",
    "jahr": 1995,
    "datum": "1995-09-12",
-   "label": "Sony Discos|Columbia"
+   "label": "Sony Discos"
   },
   "original_album": {
    "titel": "A Medio Vivir",
@@ -9587,6 +9907,12 @@
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20A%20Medio%20Vivir",
     "hinweis": "Lied steht auf dem Album „A Medio Vivir“ (1995) – hier erschien das Lied zuerst."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20Mar%C3%ADa%20Pablo%20Flores%20Spanglish",
+    "hinweis": "In Europa lief der „Pablo Flores Spanglish Remix“ (Dezember 1995) – als Single suchen."
    }
   ],
   "video": {
@@ -9610,7 +9936,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 4,
    "wochen": null,
    "jahrescharts": [
     {
@@ -9666,7 +9992,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 5,
    "wochen": null,
    "jahrescharts": [
     {
@@ -9680,7 +10006,7 @@
    "titel": "My Promise",
    "jahr": 1996,
    "datum": "1996-10-21",
-   "label": "|MCI|BMG|Arista"
+   "label": "MCI"
   },
   "original_album": {
    "titel": "My Promise",
@@ -9706,7 +10032,8 @@
    "https://en.wikipedia.org/wiki/When_I_Die_(The_Real_Milli_Vanilli_song)",
    "https://en.wikipedia.org/wiki/My_Promise"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "The Real Milli Vanilli (1991)"
  },
  {
   "nr": 180,
@@ -9725,14 +10052,28 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
-  "original_album": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Rescue Me",
+   "jahr": 1997,
+   "label": null
+  },
+  "original_album": {
+   "titel": "Read My Sign",
+   "jahr": null
+  },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Bell%20Book%20Rescue%20Me",
-    "hinweis": "Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Erstveröffentlichung: Single 1997. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Bell%20Book%20Read%20My%20Sign",
+    "hinweis": "Lied steht auf dem Album „Read My Sign“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -9744,7 +10085,8 @@
   "quellen": [
    "https://www.offiziellecharts.de/charts/single-jahr/for-date-1997"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Keine Wikipedia-Seite gefunden; Album aus Wissen, nicht belegt."
  },
  {
   "nr": 181,
@@ -9856,7 +10198,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -9865,9 +10207,21 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Stand by Me",
+   "jahr": 1998,
+   "datum": "1998-03",
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=4%20the%20Cause%20Stand%20by%20Me",
+    "hinweis": "Debüt-Single März 1998. Label und Album hier nicht belegt."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -9882,9 +10236,11 @@
   },
   "hintergrund": "4 the Cause, eine Gruppe aus Chicago, mit einer Fassung des Ben-E.-King-Klassikers (1961).",
   "quellen": [
-   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1998)"
+   "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1998)",
+   "https://de.wikipedia.org/wiki/Stand_by_Me_(Lied)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "Ben E. King (1961)"
  },
  {
   "nr": 184,
@@ -9948,7 +10304,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -10012,7 +10368,7 @@
    "titel": "Frozen",
    "jahr": 1998,
    "datum": "1998-01-23",
-   "label": "Maverick|Warner Bros."
+   "label": "Maverick"
   },
   "original_album": {
    "titel": "Ray of Light",
@@ -10024,7 +10380,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Madonna%20Frozen",
-    "hinweis": "Erstveröffentlichung: Single 1998 bei Maverick|Warner Bros.. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+    "hinweis": "Erstveröffentlichung: Single 1998 bei Maverick. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -10271,8 +10627,8 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": 30,
-   "wochen": 21,
+   "platz": null,
+   "wochen": null,
    "jahrescharts": [
     {
      "jahr": 1998,
@@ -10296,7 +10652,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Eros%20Ramazzotti%20Eros",
-    "hinweis": "Lied steht auf dem Album „Eros“ (1997) – hier erschien das Lied zuerst."
+    "hinweis": "Das Duett erschien zuerst auf Ramazzottis Best-of „Eros“ (1997) – hier ist die Zusammenstellung die originale Quelle."
    }
   ],
   "video": {
@@ -10310,7 +10666,8 @@
    "https://de.wikipedia.org/wiki/Cose_della_vita",
    "https://en.wikipedia.org/wiki/Cose_della_vita"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Eros Ramazzotti solo (1993)"
  },
  {
   "nr": 192,
@@ -10437,9 +10794,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Sie sieht mich nicht",
+   "jahr": 1999,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Xavier%20Naidoo%20Sie%20sieht%20mich%20nicht",
+    "hinweis": "Erstveröffentlichung: Single 1999. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -10456,7 +10824,8 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1999)"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "hinweis": "Lied zum Film „Asterix & Obelix gegen Caesar“ (1999); Label und Album nicht belegt."
  },
  {
   "nr": 195,
@@ -10498,6 +10867,12 @@
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Wamdue%20Project%20Program%20Yourself",
     "hinweis": "Lied steht auf dem Album „Program Yourself“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "naechstes_original",
+    "link": "https://music.apple.com/de/search?term=Wamdue%20Project%20King%20of%20My%20Castle%20Roy%20Malone",
+    "hinweis": "Der Hit von 1999 ist der Remix von Roy Malone („King Mix“); das Original ist von 1997."
    }
   ],
   "video": {
@@ -10521,7 +10896,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 3,
    "wochen": null,
    "jahrescharts": [
     {
@@ -10752,9 +11127,20 @@
     }
    ]
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Ö la Palöma",
+   "jahr": 1999,
+   "label": null
+  },
   "original_album": null,
   "kaufen": [
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=%C3%96%20la%20Pal%C3%B6ma%20Boys%20%C3%96%20la%20Pal%C3%B6ma",
+    "hinweis": "Erstveröffentlichung: Single 1999. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
+   },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
@@ -10771,7 +11157,9 @@
   "quellen": [
    "https://www.offiziellecharts.de/charts/single-jahr/for-date-1999"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "aus_wissen",
+  "vorlage": "„La Paloma“ (Sebastián Iradier, 19. Jahrhundert)",
+  "hinweis": "Keine Wikipedia-Seite gefunden; Angaben nicht belegt."
  },
  {
   "nr": 201,
@@ -10781,7 +11169,7 @@
   "kategorie": "top20",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 2,
    "wochen": null,
    "jahrescharts": [
     {
@@ -10811,9 +11199,9 @@
    },
    {
     "shop": "iTunes/Apple Music",
-    "art": "compilation",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=2Pac%20Greatest%20Hits",
-    "hinweis": "Lied steht auf dem Album „Greatest Hits“ (1998) – das ist eine Zusammenstellung, daher nur, wenn die Single fehlt."
+    "hinweis": "„Changes“ erschien zuerst auf 2Pacs „Greatest Hits“ (1998) – hier ist das Best-of die originale Quelle."
    }
   ],
   "video": {
@@ -10990,7 +11378,7 @@
   "kategorie": "eurodance_ergaenzung",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 9,
    "wochen": null,
    "jahrescharts": []
   },
@@ -11030,7 +11418,8 @@
    "https://en.wikipedia.org/wiki/We%27re_Going_to_Ibiza",
    "https://en.wikipedia.org/wiki/The_Party_Album_(Vengaboys_album)"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "„Barbados“ – Typically Tropical (1975)"
  },
  {
   "nr": 206,
@@ -11091,7 +11480,7 @@
   "kategorie": "eurodance_ergaenzung",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 18,
    "wochen": null,
    "jahrescharts": []
   },
@@ -11388,7 +11777,7 @@
    "land": "US",
    "platz": 1,
    "wochen": null,
-   "de_platz": null,
+   "de_platz": 6,
    "de_wochen": null
   },
   "erstveroeffentlichung": {

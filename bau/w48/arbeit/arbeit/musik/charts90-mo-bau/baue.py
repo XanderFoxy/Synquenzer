@@ -121,7 +121,9 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
             elif 'soundtrack' in ainfo['typ']: album['art'] = 'Soundtrack'
             # erschien das Album sicher vor der Single? -> Album ist die Erstveröffentlichung
             if album and frueher(aj, d_single):
-                erst = dict(art='Album', titel=alb_name, jahr=aj[0], label=label_kurz(ainfo['label']) or label, datum=dstr(aj) if aj[1] else None,
+                eigen = album['titel'] == alb_name
+                if not eigen: album['jahr'] = aj[0]
+                erst = dict(art='Album', titel=album['titel'], jahr=aj[0], label=(label_kurz(ainfo['label']) if eigen else None) or label, datum=dstr(aj) if aj[1] else None,
                             hinweis=f'Die Single „{re.sub(r" [(][^)]*(?:Remix|Mix)[^)]*[)]", "", titel)}“ folgte {d_single[0] if d_single else "später"}.')
     if album and not album.get('jahr'):
         for k, v in OV.AJ.items():
