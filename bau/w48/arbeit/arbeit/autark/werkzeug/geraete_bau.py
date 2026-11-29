@@ -15,6 +15,11 @@ LINK_ERSATZ = {
     "yamaha-psr-8000": "https://usa.yamaha.com/support/manuals/index.html",
 }
 
+# Bilder, die zwar frei sind, aber das Gerät nicht allein zeigen -> weglassen
+BILD_WEG = {"arturia-keystep-37": "Sammelfoto mit mehreren anderen Geräten"}
+# Bilder, die nur ein Modell einer Reihe zeigen
+BILD_ZEIGT = {"korg-volca": "zeigt volca fm2", "yamaha-reface-cs-yc-cp": "zeigt reface CP und YC"}
+
 # Bilder (nur frei lizenziert, vorher über en.wikipedia.org/w/api.php geprüft)
 bilder = {}
 pfad = os.path.join(DATEN, "roh", "bilder.json")
@@ -56,10 +61,13 @@ for g in geraete:
         if x not in q: q.append(x)
     g["quellen"] = q
     b = bilder.get(gid)
+    if gid in BILD_WEG:
+        b = None
     if b and b.get("vorschau_url") and b.get("lizenz"):
         g["bild"] = {"datei": b["datei"], "vorschau_url": b["vorschau_url"].split("?utm_")[0],
                      "seite": b.get("beschreibung_url"), "urheber": b.get("urheber"),
                      "lizenz": b["lizenz"], "lizenz_url": b.get("lizenz_url"),
+                     "zeigt": BILD_ZEIGT.get(gid),
                      "geprueft": "en.wikipedia.org/w/api.php (imageinfo, extmetadata), 29.11.2026"}
     else:
         g["bild"] = None

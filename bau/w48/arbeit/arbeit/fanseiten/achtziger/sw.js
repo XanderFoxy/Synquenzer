@@ -1,8 +1,8 @@
 /* Fanseiten-Kern – Offline-Speicher. VERSION und DATEIEN setzt der Bau (bau-werkzeug/baue.py) bei jeder Fassung neu. */
 'use strict';
-var VERSION = '1.0-82b1b20d';
+var VERSION = '1.0-bb2a0fac';
 var PRAEFIX = 'fanseite-achtziger-';
-var DATEIEN = ["./", "index.html", "stil.css?v=1.0-82b1b20d", "app.js?v=1.0-82b1b20d", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/quellen.json", "daten/serien.json"];
+var DATEIEN = ["./", "index.html", "stil.css?v=1.0-bb2a0fac", "app.js?v=1.0-bb2a0fac", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/quellen.json", "daten/serien.json"];
 var BILDER = PRAEFIX + 'fotos';
 var MAX_BILDER = 80;
 

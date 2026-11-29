@@ -668,6 +668,19 @@ export function erstellePipeline(canvas, opts = {}) {
       if (o.roh) return { b, h, daten: px };
       return createImageBitmap(new ImageData(px, b, h));
     },
+    /**
+     * 1.0: Ausschnitt in 1:1 (1 Quellpixel = 1 Pixel, ohne Drehung/Zuschnitt) um mitte (Quelle normiert), Kantenlänge kante px.
+     * o.vorher: ohne Schritte. → { b, h, daten: Uint8ClampedArray RGBA } (für die Lupe und zum Messen)
+     */
+    async rendereAusschnitt(zustand, mitte, kante = 192, o = {}) {
+      brauchtQuelle();
+      const k = Math.max(8, Math.min(Math.round(kante), q.b, q.h)), x0 = Math.max(0, Math.min(q.b - k, Math.round(mitte.x * q.b - k / 2))), y0 = Math.max(0, Math.min(q.h - k, Math.round(mitte.y * q.h - k / 2)));
+      const r = rendereRegion(zustand.doc, { x: x0, y: y0, b: k, h: k }, 1, { qualitaet: 'voll', mitSchritten: !o.vorher, analyse: zustand.doc.analyse, gesichter: zustand.doc.gesichter });
+      const ziel = temp('rgba8', k, k);
+      ausgabe(ziel, { zielZuAusgabe: new Float32Array([1, 0, 0, 0, 1, 0, 0, 0, 1]), ausgabeZuQuelle: new Float32Array([k / q.b, 0, 0, 0, k / q.h, 0, x0 / q.b, y0 / q.h, 1]), nach: r, flipY: false, kodiere: 1, zielH: k });
+      const px = await leseAsync(ziel, 0, 0, k, k, 'u8'); alleFrei(); poolKappen();
+      return { b: k, h: k, daten: px, x0, y0 };
+    },
     rendereLupe(zustand, mitte, zoom = 1) {
       brauchtQuelle();
       const gm = geometrieMatrix(zustand.doc.geometrie, q.b, q.h); const inv = invers3(gm.matrix);

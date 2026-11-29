@@ -77,3 +77,5 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - WELLE 2 (danach starten, gleiche Methode): Fast-Food wf_bd4fd2e0-e78, Fotoschule wf_cf3b5231-413, Gral-Essenz wf_2dc4d3ee-adb, Cloud-Client wf_0e5e7350-896, Weltküche-Fotos wf_4a2d2472-5c0 (nach WK7).
 - Cloud-Backend LIVE (Edge Function speicher, Vault speicher_pepper – nie löschen). Client-Schritt fehlt noch.
 - Xander hat Skills über den Skill-Creator geladen → prüfen lassen: Customize → Skills, 4 Stück, eingeschaltet.
+- 12:48 Xander: „Heiliger Gral“ heißt jetzt „Nur das Beste“ (gewählt per Frage). Gral-Essenz läuft (resume wf_2dc4d3ee-adb, Bau-Prompt um Umbenennung + starke Hervorhebung der Nr. 1 ergänzt). Beim Veröffentlichen: neues Cloudflare-Projekt nur-das-beste (destination_dir gral, path_includes gral/*), Übersicht-Eintrag umbenennen (id gral, adr nur-das-beste.pages.dev), altes Projekt heiliger-gral weiter laufen lassen (zeigt dieselbe App).
+- Um die Ecke im Buch-Look: wf_115ebbb7-418 (Vergleich der Buch-Kandidaten mit Cover-Links → Xander zum Vergleich schicken; Umgestaltung Piktogramm-/Survival-Buch-Stil + Werkzeugleiste, ude-4).

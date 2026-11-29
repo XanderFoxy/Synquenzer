@@ -49,7 +49,7 @@ const nurBilder = process.argv[2] || '';
         await p.click(`.quiz-opt button[data-k="${q.richtig}"]`); await p.click('#qw');
       }
       const erg = await p.$eval('.ergebnis h2', (e) => e.textContent);
-      await p.reload(); await p.waitForSelector('.pfad');
+      await p.evaluate(() => { location.hash = '#/'; }); await p.reload(); await p.waitForSelector('.pfad');
       const offen2 = await p.locator('.pfad li').nth(1).getAttribute('class');
       const abz = await p.locator('.abz-reihe button').first().innerHTML();
       bericht.push(`Von null: gesperrt=${zu}, Toast="${toast}", Quiz="${erg}", nach Neuladen Lektion 2: ${offen2}, Abzeichen Sicherheit an=${!/opacity="?\.?3/.test(abz)}`);
