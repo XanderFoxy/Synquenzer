@@ -60,7 +60,7 @@ def formate(txt):
         l = line.strip()
         if not l: continue
         if l.startswith(('*', ';')) and not l.startswith('*:'):
-            name = clean(re.sub(r"^[*;]\s*", '', l)).strip()
+            name = clean(re.sub(r"^[*;]\s*", '', l)).strip(" '")
             kat = None
             km = re.search(r'((?:Hansa|BMG)\s*)?\b((?:74321|82876)\s?\d{5}(?:\s\d|-\d)|\d{3}\s\d{3}(?:\s\d(?!\d))?)(?!\d)', name)
             if km: kat = ((km.group(1) or '').strip() + ' ' + km.group(2)).strip()
@@ -134,8 +134,8 @@ BS_EN = {
 # Produzenten je Blue-System-Album laut en-Wikipedia-Infobox (Fallback, wenn der Single-Artikel fehlt)
 BS_ALBUM_EN = {'Walking on a Rainbow': 'Walking on a Rainbow', 'Body Heat': 'Body Heat (Blue System album)', 'Twilight': 'Twilight (Blue System album)',
   'Obsession': 'Obsession (Blue System album)', 'Seeds of Heaven': 'Seeds of Heaven', 'Déjà vu': 'Déjà Vu (Blue System album)', 'Hello America': 'Hello America (album)',
-  'Backstreet Dreams': 'Backstreet Dreams', '21st Century': '21st Century (Blue System album)', 'X-Ten': 'X-Ten', 'Forever Blue': 'Forever Blue (album)',
-  'Body to Body': 'Body to Body (album)', 'Here I Am': 'Here I Am (Blue System album)'}
+  'Backstreet Dreams': 'Backstreet Dreams (album)', '21st Century': '21st Century (Blue System album)', 'X-Ten': 'X-Ten', 'Forever Blue': 'Forever Blue (Blue System album)',
+  'Body to Body': 'Body to Body (Blue System album)', 'Here I Am': 'Here I Am (Blue System album)'}
 MT_ALBUM_EN = {'The 1st Album': 'The 1st Album (Modern Talking album)', 'Let’s Talk About Love': "Let's Talk About Love (Modern Talking album)", 'Ready for Romance': 'Ready for Romance',
   'In the Middle of Nowhere': 'In the Middle of Nowhere', 'Romantic Warriors': 'Romantic Warriors', 'In the Garden of Venus': 'In the Garden of Venus', 'Back for Good': 'Back for Good (album)',
   'Alone': 'Alone (Modern Talking album)', '2000: Year of the Dragon': 'Year of the Dragon (Modern Talking album)', 'America': 'America (Modern Talking album)',
@@ -180,7 +180,9 @@ def single(e, kuenstler, art, en_map, bs=False):
     else:
         rec['youtube'] = {'offiziell_url': None, 'suchlink': yts(kuenstler, titel)}
     if not rec['label']:
-        rec['label'] = 'Hansa (BMG Ariola)' ; rec['label_hinweis'] = 'Label laut Album-Eintrag der de-Wikipedia-Diskografie'
+        alb_label = {a['titel']: a['label'] for a in (BS if bs else MT)['Studioalben']}
+        rec['label'] = alb_label.get(rec['album'] or '') or alb_label.get('2000: ' + (rec['album'] or '')) or 'Hansa Records'
+        rec['label_hinweis'] = 'Label des zugehörigen Albums laut de-Wikipedia-Diskografie'
     if not rec['autoren']:
         rec['autoren'] = ['Dieter Bohlen']; rec['autoren_hinweis'] = 'laut en-Wikipedia-Albumartikel („All tracks written by Dieter Bohlen“) bzw. de-Wikipedia-Autorenliste'
     if not rec['produzenten']:
@@ -240,7 +242,10 @@ def titelliste(txt):
             f = felder[n]
             if 'title' not in f: continue
             t = {'nr': n, 'titel': clean(f['title'])}
-            if f.get('note'): t['hinweis'] = clean(re.sub(r'\{\{[^}]*\}\}', '', f['note'])).strip('() ')
+            if f.get('note'):
+                h = clean(re.sub(r'\{\{[^}]*\}\}', '', f['note'])).strip('() ')
+                h = h.replace('lyrics:', 'Text:').replace('featuring', 'mit').replace(') (', '; ')
+                t['hinweis'] = h
             for k, lab in (('writer', 'autor'), ('lyrics', 'text'), ('music', 'musik')):
                 if f.get(k): t[lab] = clean(f[k])
             tracks.append(t)
@@ -251,17 +256,45 @@ def titelliste(txt):
             seen.add(t['nr']); uniq.append(t)
         return uniq
     # nummerierte Liste
-    for m in re.finditer(r'^#\s*"?(.*?)"?\s*[–-]\s*\d+:\d+', s, re.M):
-        tracks.append({'nr': len(tracks)+1, 'titel': clean(m.group(1)).strip('"')})
+    def zerlege(nr, roh):
+        roh = clean(roh).replace('"', '').strip()
+        mm = re.match(r'^(.*?)\s*\(([^()]*)\)\s*$', roh)
+        if mm and re.search(r'version|mix|feat|bonus', mm.group(2), re.I):
+            return {'nr': nr, 'titel': mm.group(1).strip(), 'hinweis': mm.group(2).replace('feat.', 'mit').strip()}
+        return {'nr': nr, 'titel': roh}
+    for m in re.finditer(r'^#\s*(.*?)\s*[–-]\s*\d+:\d+', s, re.M):
+        tracks.append(zerlege(len(tracks)+1, m.group(1)))
     if tracks: return tracks
-    for m in re.finditer(r'\|\s*(\d+)\.\s*\|\|\s*"?(.*?)"?\s*\|\|', s):
-        tracks.append({'nr': int(m.group(1)), 'titel': clean(m.group(2)).strip('"')})
+    for m in re.finditer(r'\|\s*(\d+)\.\s*\|\|\s*(.*?)\s*\|\|', s):
+        tracks.append(zerlege(int(m.group(1)), m.group(2)))
     return tracks
 
 def autoren_hinweis(txt):
     s = strip_refs(txt)
-    m = re.search(r'\|\s*all_writing\s*=\s*([^\n]*)', s) or re.search(r'\|\s*all_lyrics\s*=\s*([^\n]*)', s) or re.search(r'(All (?:songs|tracks)[^\n.]*(?:\.|$))', s)
-    return clean(m.group(1)) if m else None
+    m = re.search(r'\|\s*all_writing\s*=\s*([^\n]*)', s) or re.search(r'\|\s*all_lyrics\s*=\s*([^\n]*)', s) or re.search(r'(All (?:songs|tracks)[^\n]*)', s)
+    if not m: return None
+    h = clean(m.group(1))
+    h = re.sub(r'^All songs written and arranged by Dieter Bohlen\.?', 'Alle Titel geschrieben und arrangiert von Dieter Bohlen', h)
+    h = re.sub(r'^All tracks (?:are )?(?:written )?by Dieter Bohlen\.?', 'Alle Titel von Dieter Bohlen', h)
+    h = h.replace('Credits are adapted from the album\'s liner notes.', '(laut Albumhülle)')
+    h = h.replace(', except where noted', ' (Ausnahmen beim jeweiligen Titel vermerkt)')
+    h = re.sub(r', except "([^"]+)" by (.+)$', r'; Ausnahme: „\1“ von \2', h)
+    h = h.replace('. All tracks are produced by Bohlen (Ausnahmen beim jeweiligen Titel vermerkt)', '; alle Titel produziert von Bohlen (Ausnahmen vermerkt)')
+    h = h.replace('. All tracks are produced by Bohlen', '; alle Titel produziert von Bohlen')
+    return h.strip()
+
+def credits_produzenten(txt):
+    s = strip_refs(txt); out = []
+    m = re.search(r'==+\s*(Personnel|Credits)\s*==+(.*?)(?=\n==[^=]|\Z)', s, re.S)
+    if not m: return []
+    for l in m.group(2).split('\n'):
+        c = clean(l).strip('* ')
+        mm = re.match(r'(.+?)\s*[–-]\s*(.*)$', c)
+        if mm and re.search(r'produc', mm.group(2), re.I):
+            name = mm.group(1).strip()
+            if re.search(r'co-produc', mm.group(2), re.I): name += ' (Ko-Produzent)'
+            out.append(name)
+    return out
 
 def album(e, kuenstler, art, alb_map, quelle):
     titel = e['titel'].split(' / ')[0]
@@ -273,7 +306,7 @@ def album(e, kuenstler, art, alb_map, quelle):
     txt = EN.get(a) if a else None
     if txt:
         ib = infobox(txt)
-        rec['produzenten'] = namen(ib.get('producer')) or None
+        rec['produzenten'] = namen(ib.get('producer')) or credits_produzenten(txt) or None
         h = autoren_hinweis(txt)
         rec['autoren'] = h or None
         rec['titelliste'] = titelliste(txt)

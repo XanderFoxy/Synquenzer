@@ -41,3 +41,4 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - ERLEDIGT: index_bau.py -> daten/buecher-index.json (33 KB; 6 Bereiche, 12 start_auswahl, 45 gemeinfrei_kostenlos). pruef.py: 0 Fehler. Darwin: Carus-PDF als sicher gemeinfreier Zweitlink.
 - Reihenfolge zum Neubau: python3 notizen/zusammen/lauf.py && python3 notizen/zusammen/index_bau.py && python3 notizen/zusammen/pruef.py
 - Rest: Endkontrolle der geänderten Kategorien, Bericht.
+## FERTIG (Schritt 4 erledigt). Zahlen: 102 Kategorien, 329 Hauptplätze, 377 Alternativen (49 Verweise), ~630 verschiedene Titel. Bericht an Aufrufer abgegeben.
