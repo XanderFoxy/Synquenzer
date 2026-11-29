@@ -10,3 +10,10 @@ Arbeitsordner: scratchpad/arbeit/fanseiten/
 5. baue.py reihe + bimbambino; Neubau aller 4; node --check; Playwright 3 Formate.
 ## Nächster Schritt
 Schritt 1 (kern erweitern).
+## Stand 2 (Schritt 1+2 erledigt)
+- Sicherungen der Originale: scratchpad/arbeit/fanseiten-sicherung/*.vorher
+- kern.js gepatcht via fanseiten-sicherung/patch_kern_js.py (details, knopf, #-Links intern, Blöcke liste/programm/motiv, Suche, Filter)
+- kern.css: Stile Liste/Programm/Motiv angehängt
+- normalisiere.py + baue.py gepatcht via fanseiten-sicherung/patch_bau.py (auslassen-Hook, Thema-dateien, vorladen, reihe+bimbambino)
+- Schrift: themen/bimbambino-fredoka.woff2 (29,7 KB, OFL) + themen/bimbambino-OFL.txt
+- Nächster Schritt: adapter_bimbambino.py schreiben

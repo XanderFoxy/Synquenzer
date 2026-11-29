@@ -79,6 +79,11 @@ def baue(F, thema, alle_themen):
     css = ':root{%scolor-scheme:%s}\n' % (vars_, T['color_scheme']) + open(os.path.join(F, 'kern', 'kern.css')).read() + '\n' + T.get('extra_css', '') + '\n'
     open(os.path.join(out, 'stil.css'), 'w').write(css)
     shutil.copy(os.path.join(F, 'kern', 'kern.js'), os.path.join(out, 'app.js'))
+    extra = []  # eigene Dateien des Themas (z. B. freie Schrift + Lizenz)
+    for ziel, quelle in sorted(T.get('dateien', {}).items()):
+        os.makedirs(os.path.dirname(os.path.join(out, ziel)) or out, exist_ok=True)
+        shutil.copy(os.path.join(F, 'themen', quelle), os.path.join(out, ziel))
+        extra.append(ziel)
     shutil.copy(os.path.join(F, 'themen', thema + '-icon.svg'), os.path.join(out, 'icon.svg'))
     subprocess.run(['node', os.path.join(HIER, 'icons.js'), os.path.join(F, 'themen', thema + '-icon.svg'), out], check=True)
     for n in (180, 192, 512):  # auf 256 Farben verkleinern (ImageMagick), Fehler egal
@@ -103,7 +108,7 @@ def baue(F, thema, alle_themen):
                 '<meta name="color-scheme" content="%s">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n'
                 '<meta name="apple-mobile-web-app-title" content="%s">\n<meta name="apple-mobile-web-app-status-bar-style" content="%s">\n'
                 '<link rel="manifest" href="manifest.webmanifest">\n<link rel="icon" href="icon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="icon-180.png">\n'
-                '%s<link rel="stylesheet" href="stil.css?v=%s">\n</head>\n<body>\n'
+                '%s%s<link rel="stylesheet" href="stil.css?v=%s">\n</head>\n<body>\n'
                 '<header class="kopf"><button class="knopf-rund" id="zurueck" hidden aria-label="Zurück">%s</button>'
                 '<div class="kopf-titel" id="kopf-titel">%s</div></header>\n'
                 '<main id="ansicht" tabindex="-1"><noscript><p>Diese Fanseite braucht JavaScript.</p></noscript></main>\n'
@@ -112,7 +117,8 @@ def baue(F, thema, alle_themen):
                 '<div class="toast" id="toast" role="status"></div>\n<template id="hero">%s</template>\n'
                 '<script type="application/json" id="start">%s</script>\n<script src="app.js?v=%s" defer></script>\n</body>\n</html>\n') % (
             html.escape(T['name']), html.escape(T['beschreibung']), T['theme_color'], T['color_scheme'], html.escape(T['kurzname']), sb,
-            '<link rel="preconnect" href="https://upload.wikimedia.org">\n' if hat_bilder else '', version,
+            '<link rel="preconnect" href="https://upload.wikimedia.org">\n' if hat_bilder else '',
+            ''.join('<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>\n' % html.escape(v) for v in T.get('vorladen', [])), version,
             S('<path d="M15 5l-7 7 7 7"/>'), html.escape(norm['titel']),
             S('<path d="M3 11l9-7 9 7"/><path d="M5 9.8V20h14V9.8"/><path d="M10 20v-5h4v5"/>'),
             S('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>'),
@@ -120,13 +126,13 @@ def baue(F, thema, alle_themen):
             hero, sj, version)
     # Version = Prüfsumme über alle Inhalte (ändert sich bei jeder Änderung)
     h = hashlib.sha256()
-    for p in sorted(dateien) + ['stil.css', 'app.js', 'manifest.webmanifest', 'icon.svg']:
+    for p in sorted(dateien) + ['stil.css', 'app.js', 'manifest.webmanifest', 'icon.svg'] + extra:
         h.update(open(os.path.join(out, p), 'rb').read())
     h.update(seite('x').encode())
     version = '%s-%s' % (KERN_VERSION, h.hexdigest()[:8])
     open(os.path.join(out, 'index.html'), 'w').write(seite(version))
     alle = ['./', 'index.html', 'stil.css?v=' + version, 'app.js?v=' + version, 'manifest.webmanifest', 'icon.svg',
-            'icon-180.png', 'icon-192.png', 'icon-512.png'] + sorted(dateien)
+            'icon-180.png', 'icon-192.png', 'icon-512.png'] + sorted(dateien) + [e for e in extra if not e.endswith('.txt')]
     if os.path.isdir(os.path.join(out, 'bilder')):
         alle += ['bilder/' + n for n in sorted(os.listdir(os.path.join(out, 'bilder')))]
     sw = open(os.path.join(F, 'kern', 'sw-vorlage.js')).read()
@@ -140,7 +146,7 @@ def baue(F, thema, alle_themen):
 if __name__ == '__main__':
     F = os.path.abspath(sys.argv[1])
     alle = sorted(f[:-5] for f in os.listdir(os.path.join(F, 'themen')) if f.endswith('.json'))
-    reihe = ['garfield', 'alf', 'achtziger']
+    reihe = ['garfield', 'alf', 'achtziger', 'bimbambino']
     alle = [t for t in reihe if t in alle] + [t for t in alle if t not in reihe]
     for t in (sys.argv[2:] or alle):
         baue(F, t, alle)

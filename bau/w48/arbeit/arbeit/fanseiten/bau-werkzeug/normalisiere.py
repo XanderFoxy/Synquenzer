@@ -11,11 +11,14 @@ def normalisiere(F, thema):
     info = json.load(open(os.path.join(F, 'bau-werkzeug', 'bilder-info.json')))
     mod = importlib.import_module('adapter_' + thema)
     S = mod.baue(roh, info)
+    auslassen = getattr(mod, 'auslassen', None)  # bewusst nicht gezeigte Bau-Notizen (z. B. interne Hinweise)
     norm = S.d
     alles = json.dumps(norm, ensure_ascii=False)
     fehlt = []
     for pfad, t in alle_texte(roh):
         if t.startswith('http') or pfad.startswith('/meta/') or pfad.endswith('/passt_zu') or len(t) < 3:
+            continue
+        if auslassen and auslassen(pfad, t):
             continue
         if re.search(r'/(id|datei|bereich)$', pfad) or (re.search(r'/quellen\[\d+\]$', pfad) and ' ' not in t):
             continue
