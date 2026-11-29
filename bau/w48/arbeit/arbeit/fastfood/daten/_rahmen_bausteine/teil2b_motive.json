@@ -2,7 +2,7 @@
  "kurz": "Pro Produkt eine eigene flache SVG-Zeichnung aus 14 Vorlagen (Burger als Querschnitt, Becher mit Löffel, Becher mit Strohhalm …). Klein (meist 2–5 kB), sofort da, gleicher Stil in der ganzen App.",
  "stil": [
   "Eigene Farbpalette mit natürlichen Lebensmittelfarben (Brötchen goldbraun, Salat grün, Käse orange-gelb); App-Flächen bewusst NICHT im Rot-Gelb einer Kette.",
-  "Keine Logos, keine bedruckten Becher/Schachteln, kein 'M'-Bogen, keine Maskottchen; Verpackung immer neutral.",
+  "Keine Logos, keine bedruckten Becher/Schachteln, keine Bildmarke oder Maskottchen der Kette; Verpackung immer neutral.",
   "Animation nur mit transform/opacity: Burger-Schichten fallen beim Öffnen nacheinander auf das Brötchen (translateY + opacity, ~40 ms versetzt); Becher füllen sich per scaleY.",
   "Bei prefers-reduced-motion keine Animation; Schichten als Liste daneben (barrierefrei, aria-label je Schicht)."
  ],

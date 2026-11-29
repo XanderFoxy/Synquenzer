@@ -30,3 +30,4 @@ Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Mot
 - 13:55 teil2b_motive.json fertig (45 Motive, 14 Vorlagen). Naechst: Teil 3 Lebensmittelsicherheit (URLs per WebSearch belegen)
 - 14:00 Teil 3 Quellen per WebSearch belegt (BfR 70C/2min, BfR Rohei, StMI Fettbrand, AGES/VZ 175C, BfR <180C, Eis: VZ Bayern via heidelberg24 + Herstelleranleitung). Naechst: teil3_sicherheit.py schreiben
 - 14:08 teil3_sicherheit.json fertig (6 Themen, 14 Quellen; Konflikt Pommes 180-185 C / Ofen 220 C notiert). Naechst: rahmen_bauen.py -> rahmen.json
+- 14:12 rahmen.json fertig (/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/fastfood/daten/rahmen.json, Skript skripte_rahmen/rahmen_bauen.py). Nur noch Bericht.

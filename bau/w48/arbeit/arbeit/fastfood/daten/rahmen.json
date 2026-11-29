@@ -1,0 +1,1335 @@
+{
+ "meta": {
+  "stand": "2026-11-29",
+  "art": "Rahmen-Recherche für die Nachbau-Rezeptseite (Recht, Bilder, Sicherheit)",
+  "hinweis": "Keine Rechtsberatung. Quellen meist über Suchauszüge, da Behörden-, Gesetzes- und Commons-Seiten aus dieser Sitzung gesperrt waren; 'status' je Quelle beachten."
+ },
+ "markenrecht": {
+  "kurz": "Kettenname und Produktnamen nur als Wort und nur beschreibend (\"Vorbild: …\"), so wenig wie nötig, nie als eigener Titel in Logo-Optik; keine Logos, Hausfarben, Maskottchen, Verpackungen oder Produktfotos der Kette; klarer Hinweis, dass keine Verbindung besteht und es Nachbauten sind.",
+  "konflikt_mit_app_regel": "Die Grundregel der Werkstatt sagt: keine Marken-/Produktnamen in der App-Oberfläche. Rechtlich wäre eine rein beschreibende Nennung als Vorbild meist zulässig (siehe unten), der Auftrag (eine Seite zu den Produkten einer bestimmten Kette) braucht sie aber auch zum Wiederfinden. Vorschlag zur Entscheidung durch die Hauptsitzung: Karten-Titel immer als eigener Gattungsname (z. B. \"Doppeldecker mit Spezialsauce\"), der Vorbild-Name nur klein in einer Zeile \"Vorbild:\" bzw. in der Suche/den Quellen. Alternativ ganz ohne Namen – dann ist die Seite schwerer zu finden.",
+  "regeln": [
+   {
+    "id": "m1",
+    "regel": "Eigener Gattungsname als Titel, Vorbild nur beschreibend in kleiner Zeile (\"Vorbild: …\", \"nach Art von …\"). Nicht \"Original-…\", nicht \"das echte Rezept\" – es sind Nachbauten.",
+    "warum": "Nominative/beschreibende Nutzung ist nur gedeckt, wenn sie zur Bezeichnung nötig ist und keine Nähe zur Marke vortäuscht."
+   },
+   {
+    "id": "m2",
+    "regel": "Nur so viel von der Marke wie nötig: Name als normaler Text in der Schrift der App. Kein Logo, keine Bildmarke, keine Hausschrift, kein Rot-Gelb-Farbschema der Kette, keine Maskottchen, keine Verpackungsmotive, keine Kettenwerbesprüche.",
+    "warum": "Zweite Stufe des New-Kids-Tests (\"only so much … as is reasonably necessary\"); in der EU Teil der \"anständigen Gepflogenheiten\"."
+   },
+   {
+    "id": "m3",
+    "regel": "Gut sichtbarer Hinweis (z. B. im Kopf oder Info-Blatt): \"Private Nachbau-Rezepte. Keine Verbindung zu den genannten Ketten oder Marken, nicht von ihnen geprüft oder unterstützt. Namen nur zur Beschreibung des Vorbilds; Marken gehören ihren Inhabern. Geschmack kann abweichen.\"",
+    "warum": "Dritte Stufe des New-Kids-Tests: nichts darf Sponsoring oder Billigung durch den Inhaber nahelegen."
+   },
+   {
+    "id": "m4",
+    "regel": "Keine Produktfotos der Kette, auch keine frei lizenzierten Commons-Fotos von Kettenprodukten oder -verpackungen (z. B. Commons-Kategorien zu einzelnen Kettenprodukten). Nur Fotos selbstgemachter oder kettenfremder Gerichte oder eigene Zeichnungen.",
+    "warum": "Fotos sind urheberrechtlich geschützt; auf Kettenfotos sind zudem Logos/Verpackungen (Markenschutz) zu sehen, und sie würden ein Originalprodukt vortäuschen."
+   },
+   {
+    "id": "m5",
+    "regel": "Keine Marke in Seitentitel-Logo, App-Symbol, Kurzlink oder Domain.",
+    "warum": "Das wäre markenmäßige Benutzung statt reiner Beschreibung."
+   },
+   {
+    "id": "m6",
+    "regel": "Herstellerangaben (Zutatenlisten, Allergen-PDFs, Pressemitteilungen) als Quelle verlinken und in eigenen Worten zusammenfassen, nicht abschreiben. Nachbau-Rezepte aus Blogs, Foren (z. B. Reddit) und Büchern: Idee/Verhältnisse mit Link nennen, Text und Fotos nie übernehmen.",
+    "warum": "Eine bloße Zutatenliste ist nach Auffassung des US Copyright Office nicht geschützt, die beschreibenden Texte und Fotos dazu können es sein."
+   },
+   {
+    "id": "m7",
+    "regel": "Seite werbefrei und nicht kommerziell halten (keine Banner, keine Partnerlinks zu Produkten).",
+    "warum": "Markenrecht greift nur bei Benutzung \"im geschäftlichen Verkehr\". Mit Werbung oder Verkauf wird die Seite eher geschäftlich – dann zählt nur noch die Schranke (§ 23 MarkenG / Art. 14 UMV)."
+   }
+  ],
+  "rechtslage": [
+   {
+    "raum": "Deutschland/EU",
+    "inhalt": "Ansprüche aus einer Marke setzen eine Benutzung im geschäftlichen Verkehr voraus (§ 14 Abs. 2 MarkenG; Art. 9 Abs. 2 UMV). Rein private Seiten fallen danach in der Regel nicht darunter. Auch im geschäftlichen Verkehr darf eine fremde Marke benutzt werden, um Waren oder Dienstleistungen als die des Inhabers zu bezeichnen oder auf sie Bezug zu nehmen (§ 23 MarkenG; Art. 14 Abs. 1 Buchst. c UMV in der Fassung 2017/1001), aber nur im Einklang mit den anständigen Gepflogenheiten in Gewerbe oder Handel (Abs. 2). Der EuGH (C-228/03 Gillette, 17.03.2005) versteht das als Pflicht, den berechtigten Interessen des Inhabers nicht in unlauterer Weise zuwiderzuhandeln – z. B. keinen Eindruck einer Handelsverbindung erwecken, Ruf nicht ausnutzen oder herabsetzen.",
+    "status": "Grundzüge über Suchauszüge und Fachseiten bestätigt; Gesetzeswortlaut (gesetze-im-internet.de, eur-lex) war aus dieser Sitzung nicht abrufbar. Die genaue Buchstaben-Zählung in Art. 14 UMV vor dem Einbau noch einmal nachsehen."
+   },
+   {
+    "raum": "USA (Vergleich)",
+    "inhalt": "\"Nominative fair use\" nach New Kids on the Block v. News America Publishing (9th Cir. 1992): (1) das Produkt ist ohne die Marke nicht ohne Weiteres zu bezeichnen, (2) es wird nur so viel der Marke benutzt wie nötig, (3) nichts deutet auf Sponsoring oder Billigung durch den Inhaber hin. Bestätigt u. a. in Playboy Enterprises v. Welles (9th Cir. 2002).",
+    "status": "über Wikipedia-Artikel und Urteilstext bei Justia (Suchauszug) bestätigt"
+   },
+   {
+    "raum": "Hinweis",
+    "inhalt": "Keine Rechtsberatung. Für eine private, werbefreie Rezeptseite ist das Risiko gering, wenn m1–m7 eingehalten werden."
+   }
+  ],
+  "quellen": [
+   {
+    "id": "r-wiki-nominative",
+    "titel": "Wikipedia (en) – Nominative use",
+    "url": "https://en.wikipedia.org/wiki/Nominative_use",
+    "status": "gelesen"
+   },
+   {
+    "id": "r-welles",
+    "titel": "Playboy Enterprises, Inc. v. Welles, 279 F.3d 796 (9th Cir. 2002) – Justia",
+    "url": "https://law.justia.com/cases/federal/appellate-courts/F3/279/796/506072",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "r-newkids",
+    "titel": "New Kids on the Block v. News America Publishing, Inc. (9th Cir. 1992) – Zusammenfassung The Fashion Law",
+    "url": "https://www.thefashionlaw.com/new-kids-on-the-block-v-new-america-publishing-inc/",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "r-umv14",
+    "titel": "Art. 14 VO (EU) 2017/1001 (Unionsmarkenverordnung) – Beschränkung der Wirkungen der Unionsmarke",
+    "url": "https://gesetze.legal/eu/vo_eu_2017_1001/14",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "r-markeng23",
+    "titel": "§ 23 MarkenG – Benutzung von Namen und beschreibenden Angaben; Ersatzteilgeschäft",
+    "url": "https://www.gesetze-im-internet.de/markeng/__23.html",
+    "status": "Suchauszug (Seite aus dieser Sitzung nicht erreichbar)"
+   },
+   {
+    "id": "r-markeng14",
+    "titel": "§ 14 MarkenG – Ausschließliches Recht des Inhabers einer Marke (\"im geschäftlichen Verkehr\")",
+    "url": "https://www.gesetze-im-internet.de/markeng/__14.html",
+    "status": "nicht direkt gelesen (Seite gesperrt); Inhalt über Fachseite r-plutte"
+   },
+   {
+    "id": "r-plutte",
+    "titel": "Plutte – Markenrecht: Handeln im geschäftlichen Verkehr",
+    "url": "https://www.ra-plutte.de/markenrecht-handlung-im-geschaeftlichen-verkehr/",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "r-gillette",
+    "titel": "EuGH, Urteil vom 17.03.2005, C-228/03 (Gillette/LA-Laboratories) – Leitsätze bei Haufe",
+    "url": "https://haufe.de/id/entscheidung/eugh-urteil-vom-17032005-c-22803-HI1516465.html",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "r-copyright-circ33",
+    "titel": "U.S. Copyright Office – Circular 33: Works Not Protected by Copyright (Rezepte als bloße Zutatenliste)",
+    "url": "https://www.copyright.gov/circs/circ33.pdf",
+    "status": "Suchauszug"
+   }
+  ]
+ },
+ "bilder": {
+  "empfehlung": "SVG zuerst, Fotos nur optional",
+  "svg": {
+   "kurz": "Pro Produkt eine eigene flache SVG-Zeichnung aus 14 Vorlagen (Burger als Querschnitt, Becher mit Löffel, Becher mit Strohhalm …). Klein (meist 2–5 kB), sofort da, gleicher Stil in der ganzen App.",
+   "stil": [
+    "Eigene Farbpalette mit natürlichen Lebensmittelfarben (Brötchen goldbraun, Salat grün, Käse orange-gelb); App-Flächen bewusst NICHT im Rot-Gelb einer Kette.",
+    "Keine Logos, keine bedruckten Becher/Schachteln, keine Bildmarke oder Maskottchen der Kette; Verpackung immer neutral.",
+    "Animation nur mit transform/opacity: Burger-Schichten fallen beim Öffnen nacheinander auf das Brötchen (translateY + opacity, ~40 ms versetzt); Becher füllen sich per scaleY.",
+    "Bei prefers-reduced-motion keine Animation; Schichten als Liste daneben (barrierefrei, aria-label je Schicht)."
+   ],
+   "vorlagen": {
+    "burger_querschnitt": "Seitenansicht, Schichten als runde Bänder von unten nach oben, beim Öffnen der Karte leicht auseinandergezogen (Explosionsansicht) mit dünnen Linien zu kurzen Beschriftungen; Sesam als kleine Ellipsen.",
+    "becher_loeffel": "Durchsichtiger Becher im Anschnitt: Eis-Lagen, Sauce oder Stückchen sichtbar, langer Löffel schräg darin.",
+    "becher_strohhalm": "Hoher Becher mit Deckel und Strohhalm, Inhalt halb durchsichtig (Farbe der Sorte), Eiswürfel als abgerundete Quadrate, kleine Bläschen.",
+    "glas_schichten": "Hohes Glas mit klar getrennten Schichten (Milch – Espresso – Schaum), Löffel daneben.",
+    "tasse_schaum": "Tasse von schräg oben, Schaumkrone mit einfacher Herz- oder Blattform, Untertasse.",
+    "schale_pommes": "Pommes stehend in einem neutralen Schälchen oder Körbchen mit Backpapier (keine Kettenverpackung), Salzkörner als Punkte.",
+    "dip_schaelchen": "Kleines rundes Schälchen von schräg oben, glänzende Sauce in der Sortenfarbe, ein eingetauchtes Stück (Nugget/Pommes) und 2–3 Zutaten-Symbole daneben.",
+    "teig_tasche": "Rechteckige Teigtasche, eine Hälfte aufgeschnitten mit sichtbarer Füllung, Zackenrand, Dampf-Linien.",
+    "wrap_rolle": "Wrap schräg halbiert, Querschnitt mit Füllungs-Kreisen (Hähnchenstreifen, Salat, Tomate, Sauce).",
+    "muffin_form": "Muffin im Papierförmchen, Kuppel mit Kruste/Stückchen; zweite Ansicht halbiert mit Kern.",
+    "waffel_tuete": "Waffeltüte mit Gittermuster, Softeis als hohe Spirale mit Spitze.",
+    "stapel_pfannkuchen": "Kleine Pfannkuchen-Stapel mit Butterwürfel und laufendem Sirup.",
+    "nugget_gruppe": "Vier Nuggets in typischen Formen (Glocke, Ball, Stiefel, Knochen) mit Panade-Punkten, Dip-Schälchen daneben.",
+    "roesti_taler": "Ovaler, goldener Rösti-Taler mit Raspel-Strichen, angebissene Ecke zeigt die Innenseite."
+   },
+   "motive": [
+    {
+     "id": "cheeseburger",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Brötchen unten – Patty – Käsescheibe – Senf/Ketchup-Tupfen – Gurkenscheiben – gehackte Zwiebeln – Brötchen oben (ohne Sesam)"
+    },
+    {
+     "id": "hamburger",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Brötchen unten – Patty – Senf/Ketchup – Gurke – Zwiebelwürfel – Brötchen oben"
+    },
+    {
+     "id": "doppel_cheeseburger",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Brötchen – Patty – Käse – Patty – Käse – Gurke/Zwiebeln/Sauce – Brötchen"
+    },
+    {
+     "id": "doppeldecker_spezialsauce",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Unterteil – Sauce – Salatstreifen – Käse – Patty – Mittelbrot – Sauce – Salat – Gurken – Zwiebeln – Patty – Sesam-Oberteil (drei Brotteile deutlich zeigen)"
+    },
+    {
+     "id": "viertelpfuender_kaese",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Sesam-Brötchen – dickes Patty – zwei Käsescheiben – Gurke – Zwiebelringe/-würfel – Ketchup/Senf – Oberteil"
+    },
+    {
+     "id": "big_tasty_bacon",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "großes Sesam-Brötchen – dickes Patty – Käse – Bacon-Wellen – Tomate – Salat – Zwiebeln – Rauchsauce-Tropfen"
+    },
+    {
+     "id": "chickenburger",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Brötchen – panierte Hähnchenscheibe (Panade-Punkte) – Salat – Sauce – Brötchen"
+    },
+    {
+     "id": "mcchicken_classic",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Sesam-Brötchen – längliches paniertes Hähnchen – Eisbergsalat – Mayonnaise-Welle – Oberteil"
+    },
+    {
+     "id": "fisch_burger",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "weiches, gedämpftes Brötchen ohne Sesam – halbe Käsescheibe – rechteckiges Fischfilet in Panade – Sauce Tartare mit Kräuterpunkten"
+    },
+    {
+     "id": "veggie_burger",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Brötchen – paniertes Gemüse-Patty (Erbsen/Mais-Punkte im Anschnitt) – Salat – Tomate – Sauce"
+    },
+    {
+     "id": "muffin_bacon_ei",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "flaches Muffin-Brötchen (Grieß-Punkte) – rundes Ei – Käse – Bacon – Oberteil; kleinere, flachere Form"
+    },
+    {
+     "id": "muffin_wurst_ei",
+     "vorlage": "burger_querschnitt",
+     "inhalt": "Muffin-Brötchen – Wurst-Patty – rundes Ei – Käse – Oberteil"
+    },
+    {
+     "id": "wrap_huhn",
+     "vorlage": "wrap_rolle",
+     "inhalt": "Hähnchenstreifen, Salat, Tomate, Käse, Sauce-Spirale (zwei Saucen-Farben als Umschalter)"
+    },
+    {
+     "id": "pommes",
+     "vorlage": "schale_pommes",
+     "inhalt": "dünne Stäbe, zwei Goldtöne; optional kleines Thermometer-Symbol 'zweimal frittieren'"
+    },
+    {
+     "id": "nuggets",
+     "vorlage": "nugget_gruppe",
+     "inhalt": "vier Formen, Dip-Schälchen in Sortenfarbe"
+    },
+    {
+     "id": "hash_brown",
+     "vorlage": "roesti_taler",
+     "inhalt": "ovaler Taler, Raspel-Struktur"
+    },
+    {
+     "id": "mini_pancakes",
+     "vorlage": "stapel_pfannkuchen",
+     "inhalt": "sechs kleine Pfannkuchen, zwei Stapel, Sirup"
+    },
+    {
+     "id": "spezialsauce",
+     "vorlage": "dip_schaelchen",
+     "inhalt": "rosa-orange, Gurkenwürfel-Punkte; daneben Gurke, Senf, Zwiebel"
+    },
+    {
+     "id": "suess_sauer",
+     "vorlage": "dip_schaelchen",
+     "inhalt": "orange-bernstein, durchscheinend; daneben Aprikose"
+    },
+    {
+     "id": "barbecue_sauce",
+     "vorlage": "dip_schaelchen",
+     "inhalt": "dunkelrotbraun; daneben Tomate und Rauchwolke"
+    },
+    {
+     "id": "sweet_chili_sauce",
+     "vorlage": "dip_schaelchen",
+     "inhalt": "durchsichtig rot mit Chili-Flocken; daneben Chilischote"
+    },
+    {
+     "id": "cocktail_dip",
+     "vorlage": "dip_schaelchen",
+     "inhalt": "hell-rosa, cremig; daneben Joghurtbecher und Tomate"
+    },
+    {
+     "id": "curry_sauce",
+     "vorlage": "dip_schaelchen",
+     "inhalt": "goldgelb; daneben Currypulver-Häufchen und Mango-Würfel"
+    },
+    {
+     "id": "eisbecher-stueckchen",
+     "vorlage": "becher_loeffel",
+     "inhalt": "weißes Softeis mit eingerührten Stückchen (Keks/Schoko), langer Löffel"
+    },
+    {
+     "id": "softeis-tuete",
+     "vorlage": "waffel_tuete",
+     "inhalt": "weiße Spirale, Waffelgitter"
+    },
+    {
+     "id": "sundae-karamell",
+     "vorlage": "becher_loeffel",
+     "inhalt": "Softeis mit Karamell-Strömen am Becherrand"
+    },
+    {
+     "id": "sundae-schoko",
+     "vorlage": "becher_loeffel",
+     "inhalt": "Softeis mit dunkler Schokosauce"
+    },
+    {
+     "id": "shake-vanille",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "cremeweiß, sehr dick (Strohhalm steht senkrecht)"
+    },
+    {
+     "id": "shake-erdbeer",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "zartrosa, Erdbeere als Symbol"
+    },
+    {
+     "id": "shake-schoko",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "hellbraun"
+    },
+    {
+     "id": "apfeltasche",
+     "vorlage": "teig_tasche",
+     "inhalt": "Blätterteig mit Apfelwürfeln und Zimt-Punkten; Hinweis-Symbol 'Füllung sehr heiß'"
+    },
+    {
+     "id": "muffin-schoko",
+     "vorlage": "muffin_form",
+     "inhalt": "dunkler Teig, Schokostücke"
+    },
+    {
+     "id": "muffin-heidelbeer",
+     "vorlage": "muffin_form",
+     "inhalt": "heller Teig, blaue Punkte, Zuckerkruste"
+    },
+    {
+     "id": "muffin-apfel-salzkaramell",
+     "vorlage": "muffin_form",
+     "inhalt": "Apfelwürfel; halbierte Ansicht mit Karamell-Kern"
+    },
+    {
+     "id": "kaffee-cappuccino",
+     "vorlage": "tasse_schaum",
+     "inhalt": "hohe, feste Schaumhaube"
+    },
+    {
+     "id": "kaffee-latte-macchiato",
+     "vorlage": "glas_schichten",
+     "inhalt": "drei Schichten Milch – Espresso – Schaum"
+    },
+    {
+     "id": "kaffee-flat-white",
+     "vorlage": "tasse_schaum",
+     "inhalt": "kleine Tasse, dünne glänzende Schaumschicht mit Herz"
+    },
+    {
+     "id": "kaffee-iced-latte",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "durchsichtiger Becher, Milch und Espresso als Wolken, Eiswürfel; Variante mit Softeis-Haube"
+    },
+    {
+     "id": "kaffee-frappe-vanille",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "hellbraun gemixt, Sahnehaube mit Sirup-Spirale, dicker Strohhalm"
+    },
+    {
+     "id": "kaffee-gewuerz-latte",
+     "vorlage": "tasse_schaum",
+     "inhalt": "Schaum mit Zimt-Stern, Zimtstange und Sternanis daneben"
+    },
+    {
+     "id": "limo-drachenfrucht",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "pink, Drachenfrucht-Scheibe (weiß mit schwarzen Punkten) und Zitrone"
+    },
+    {
+     "id": "limo-sauerkirsch",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "dunkelrot, zwei Kirschen"
+    },
+    {
+     "id": "energy-waldmeister",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "leuchtend grün, Waldmeister-Blätter-Quirl, Eis"
+    },
+    {
+     "id": "refresher-erdbeer-melone",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "hellrot, Melonenecke und Erdbeere"
+    },
+    {
+     "id": "cola-zapfhahn",
+     "vorlage": "becher_strohhalm",
+     "inhalt": "dunkelbraun mit vielen Bläschen und Eis, Frost am Becher; neutraler Becher ohne Aufdruck"
+    }
+   ]
+  },
+  "fotos_commons": {
+   "kurz": "Hauptbild jeder Karte: eigene SVG-Zeichnung (schnell, einheitlicher Look, keine Lizenzfragen). Fotos von Nachbauten nur als Zusatz ('Foto ansehen') mit Namensnennung – und nur die mit Eignung 'gut', nach Sichtprüfung.",
+   "pruefweg": "Geprüft über en.wikipedia.org/w/api.php (action=query, prop=imageinfo, iiprop=extmetadata; Commons-Dateien kommen über das gemeinsame Medienarchiv) – eine gebündelte Anfrage, Stand 29.11.2026. Kandidaten vorher per Websuche (site:commons.wikimedia.org).",
+   "einschraenkung": "Die Bilder selbst (upload.wikimedia.org, thumb.wikimedia.org) waren aus dieser Sitzung gesperrt: KEINE Sichtprüfung. Vor dem Einbau jedes Foto ansehen (kein Kettenlogo, keine Kettenverpackung, keine erkennbaren Personen) und Lizenz auf der Dateiseite nachlesen.",
+   "regeln_fotos": [
+    "Nur Fotos selbstgemachter oder kettenfremder Gerichte; nichts aus Commons-Kategorien zu Kettenprodukten.",
+    "Namensnennung direkt am Bild oder im Info-Blatt: Titel/Link zur Dateiseite, Urheber, Lizenz mit Link, Hinweis auf Änderungen (z. B. 'verkleinert, zugeschnitten') – nach dem TASL-Schema von Creative Commons.",
+    "CC BY-SA: veränderte Fassungen (Zuschnitt, Filter) unter derselben Lizenz weitergeben und das angeben. CC BY: nur Namensnennung. Gemeinfrei (Public domain/CC0): Nennung freiwillig, aber trotzdem angeben.",
+    "Für schnelle Ladezeit: nicht vom Commons-Server einbinden, sondern einmal verkleinert (z. B. 480 px breit, WebP/JPEG ~40–70 kB) mit der App ausliefern und erst beim Antippen laden (loading=lazy).",
+    "Nichts verwenden, wenn Urheber fehlt, die Quelle unklar ist oder Commons die Datei zur Löschung prüft."
+   ],
+   "namensnennung_muster": "Foto: {urheber}, {lizenz} ({lizenz_url}), via Wikimedia Commons – {seite}; verkleinert",
+   "fotos": [
+    {
+     "datei": "File:Homemade cheeseburger.jpg",
+     "passt_zu": [
+      "cheeseburger"
+     ],
+     "eignung": "gut",
+     "grund": "selbstgemacht (Kategorie Homemade hamburgers), Deutschland 2013",
+     "urheber": "Thogru",
+     "lizenz": "CC BY 3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_cheeseburger.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Homemade_cheeseburger.jpg",
+     "px": [
+      2152,
+      1614
+     ]
+    },
+    {
+     "datei": "File:Homemade hamburger 1.jpg",
+     "passt_zu": [
+      "hamburger",
+      "viertelpfuender_kaese"
+     ],
+     "eignung": "gut",
+     "grund": "selbstgemacht (Self-published, Homemade hamburgers)",
+     "urheber": "Neal Whitaker, aka Roboscreech at en.wikipedia",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_hamburger_1.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Homemade_hamburger_1.jpg",
+     "px": [
+      2272,
+      1704
+     ]
+    },
+    {
+     "datei": "File:Homemade Burger (9755972015).jpg",
+     "passt_zu": [
+      "doppel_cheeseburger",
+      "big_tasty_bacon"
+     ],
+     "eignung": "gut",
+     "grund": "Flickr, Titel 'Homemade', Kategorie Double cheese burgers; Lizenz von FlickreviewR geprüft",
+     "urheber": "ruocaled",
+     "lizenz": "CC BY 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_Burger_(9755972015).jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Homemade_Burger_%289755972015%29.jpg",
+     "px": [
+      4466,
+      2977
+     ]
+    },
+    {
+     "datei": "File:Homemade burgers.jpg",
+     "passt_zu": [
+      "doppeldecker_spezialsauce"
+     ],
+     "eignung": "mittel",
+     "grund": "selbstgemacht, aber strukturierte Lizenzdaten (SDC) fehlen; nur als Ersatz",
+     "urheber": "Yziyyan",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_burgers.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Homemade_burgers.jpg",
+     "px": [
+      1280,
+      720
+     ]
+    },
+    {
+     "datei": "File:Chicken Pocket Burger or Mini Burger (Homemade).jpg",
+     "passt_zu": [
+      "chickenburger",
+      "mcchicken_classic"
+     ],
+     "eignung": "gut",
+     "grund": "selbstgemacht, Wettbewerb Wiki Loves Bangla 2024",
+     "urheber": "Sadiikul",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Chicken_Pocket_Burger_or_Mini_Burger_(Homemade).jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Chicken_Pocket_Burger_or_Mini_Burger_%28Homemade%29.jpg",
+     "px": [
+      4096,
+      3072
+     ]
+    },
+    {
+     "datei": "File:Homemade veggie burger.jpg",
+     "passt_zu": [
+      "veggie_burger"
+     ],
+     "eignung": "unsicher",
+     "grund": "Quelle fehlt laut Kategorie ('Images without source'), Löschprüfung möglich, nur 536×382 px – lieber SVG",
+     "urheber": "User Rachel Cakes on en.wikipedia",
+     "lizenz": "Public domain",
+     "lizenz_url": null,
+     "namensnennung_noetig": false,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_veggie_burger.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Homemade_veggie_burger.jpg",
+     "px": [
+      536,
+      382
+     ]
+    },
+    {
+     "datei": "File:Liat Portal for Foodie Disorder - Homemade Mini Burger Patties Preparation.jpg",
+     "passt_zu": [],
+     "eignung": "nicht nehmen",
+     "grund": "Urheber-Angabe widersprüchlich (Hochlader ≠ genannte Fotografin), wirkt werblich",
+     "urheber": "HaJunkiyada",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Liat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
+     "px": [
+      3024,
+      4032
+     ]
+    },
+    {
+     "datei": "File:Homemade Fries (5331929811).jpg",
+     "passt_zu": [
+      "pommes"
+     ],
+     "eignung": "gut",
+     "grund": "selbstgemacht laut Beschreibung (Flickr, geprüft)",
+     "urheber": "Michael Ocampo from United States",
+     "lizenz": "CC BY 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_Fries_(5331929811).jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Homemade_Fries_%285331929811%29.jpg",
+     "px": [
+      3264,
+      2448
+     ]
+    },
+    {
+     "datei": "File:Homemade Fries (5697770990).jpg",
+     "passt_zu": [
+      "pommes"
+     ],
+     "eignung": "gut",
+     "grund": "Titel 'Homemade Fries' (Flickr, geprüft)",
+     "urheber": "Richard Elzey from Spring Hill, Florida, USA",
+     "lizenz": "CC BY 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Homemade_Fries_(5697770990).jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Homemade_Fries_%285697770990%29.jpg",
+     "px": [
+      4320,
+      3240
+     ]
+    },
+    {
+     "datei": "File:Fresh french fries.jpg",
+     "passt_zu": [],
+     "eignung": "nicht nehmen",
+     "grund": "Herkunft unklar (evtl. Imbiss/Kette)",
+     "urheber": "RAJIVVASUDEV",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Fresh_french_fries.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Fresh_french_fries.jpg",
+     "px": [
+      3000,
+      4000
+     ]
+    },
+    {
+     "datei": "File:Chicken Nuggets.jpg",
+     "passt_zu": [],
+     "eignung": "nicht nehmen",
+     "grund": "Herkunft unklar, könnte ein Kettenprodukt sein – SVG nehmen",
+     "urheber": "James Palinsad",
+     "lizenz": "CC BY-SA 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chicken_Nuggets.jpg",
+     "px": [
+      821,
+      585
+     ]
+    },
+    {
+     "datei": "File:Fish finger sandwich.jpg",
+     "passt_zu": [
+      "fisch_burger"
+     ],
+     "eignung": "gut",
+     "grund": "selbst fotografiert, kettenfremd",
+     "urheber": "Warden (talk)",
+     "lizenz": "CC-BY-SA-3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "namensnennung_noetig": true,
+     "seite": "https://en.wikipedia.org/wiki/File:Fish_finger_sandwich.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/en/9/95/Fish_finger_sandwich.jpg",
+     "px": [
+      3474,
+      2499
+     ]
+    },
+    {
+     "datei": "File:Salmon patty sandwich.jpg",
+     "passt_zu": [
+      "fisch_burger"
+     ],
+     "eignung": "gut",
+     "grund": "selbstgemacht (homemade tartar sauce), Flickr",
+     "urheber": "jeffreyw",
+     "lizenz": "CC BY 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Salmon_patty_sandwich.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Salmon_patty_sandwich.jpg",
+     "px": [
+      1280,
+      913
+     ]
+    },
+    {
+     "datei": "File:Knusperfilet Brötchen Remoulade Zwiebeln.JPG",
+     "passt_zu": [
+      "fisch_burger"
+     ],
+     "eignung": "mittel",
+     "grund": "kettenfremder Imbiss (Greetsiel), nicht selbstgemacht; Hände im Bild",
+     "urheber": "Benreis",
+     "lizenz": "CC BY 3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Knusperfilet_Br%C3%B6tchen_Remoulade_Zwiebeln.JPG",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Knusperfilet_Br%C3%B6tchen_Remoulade_Zwiebeln.JPG",
+     "px": [
+      4371,
+      3062
+     ]
+    },
+    {
+     "datei": "File:Egg breakfast sandwich.jpg",
+     "passt_zu": [
+      "muffin_bacon_ei",
+      "muffin_wurst_ei"
+     ],
+     "eignung": "gut",
+     "grund": "gemeinfrei (US-Behörde NCI, 1994), keine Kette genannt; Styroporschale im Bild",
+     "urheber": "Renee Comet (Photographer)",
+     "lizenz": "Public domain",
+     "lizenz_url": null,
+     "namensnennung_noetig": false,
+     "seite": "https://commons.wikimedia.org/wiki/File:Egg_breakfast_sandwich.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Egg_breakfast_sandwich.jpg",
+     "px": [
+      2700,
+      1800
+     ]
+    },
+    {
+     "datei": "File:English muffin.jpeg",
+     "passt_zu": [
+      "muffin_bacon_ei",
+      "muffin_wurst_ei"
+     ],
+     "eignung": "gut",
+     "grund": "selbst gebackene Muffin-Brötchen (Zubereitungsschritt)",
+     "urheber": "User:Tanzania",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:English_muffin.jpeg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/English_muffin.jpeg",
+     "px": [
+      2448,
+      2448
+     ]
+    },
+    {
+     "datei": "File:Hash Browns.jpg",
+     "passt_zu": [
+      "hash_brown"
+     ],
+     "eignung": "gut",
+     "grund": "Fotoreihe '100 Days 100 Dishes' des Urhebers",
+     "urheber": "Sumit Surai",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Hash_Browns.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hash_Browns.jpg",
+     "px": [
+      3424,
+      2664
+     ]
+    },
+    {
+     "datei": "File:Hash browns on white plate.jpg",
+     "passt_zu": [
+      "hash_brown"
+     ],
+     "eignung": "gut",
+     "grund": "selbst fotografiert",
+     "urheber": "Jason Zhang",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Hash_browns_on_white_plate.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hash_browns_on_white_plate.jpg",
+     "px": [
+      5026,
+      3456
+     ]
+    },
+    {
+     "datei": "File:HashBrown Ingredients.jpg",
+     "passt_zu": [
+      "hash_brown"
+     ],
+     "eignung": "gut",
+     "grund": "Zutatenbild – passt für den Schritt 'Das brauchst du'",
+     "urheber": "UmaDeshpande",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:HashBrown_Ingredients.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/HashBrown_Ingredients.jpg",
+     "px": [
+      2947,
+      2673
+     ]
+    },
+    {
+     "datei": "File:Strawberry milkshake.jpg",
+     "passt_zu": [
+      "shake-erdbeer"
+     ],
+     "eignung": "mittel",
+     "grund": "Herkunft (Lokal) unbekannt, kein Kettenbezug in Metadaten",
+     "urheber": "NickSS from London",
+     "lizenz": "CC BY 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Strawberry_milkshake.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Strawberry_milkshake.jpg",
+     "px": [
+      1995,
+      3056
+     ]
+    },
+    {
+     "datei": "File:Milkshake with metal mixing cup.jpg",
+     "passt_zu": [
+      "shake-vanille",
+      "shake-schoko"
+     ],
+     "eignung": "mittel",
+     "grund": "kettenfremdes Diner (Name nur in der Kategorie)",
+     "urheber": "Jeremy Keith from Brighton &amp; Hove, United Kingdom",
+     "lizenz": "CC BY 2.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Milkshake_with_metal_mixing_cup.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Milkshake_with_metal_mixing_cup.jpg",
+     "px": [
+      2272,
+      1704
+     ]
+    },
+    {
+     "datei": "File:Food photography.. milkshake.jpg",
+     "passt_zu": [],
+     "eignung": "nicht nehmen",
+     "grund": "Commons-Kategorie 'Low quality', 'Possibly out of scope'",
+     "urheber": "JAYASHREESATHIYAMOORTHY",
+     "lizenz": "CC0",
+     "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "namensnennung_noetig": false,
+     "seite": "https://commons.wikimedia.org/wiki/File:Food_photography.._milkshake.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Food_photography.._milkshake.jpg",
+     "px": [
+      3120,
+      4160
+     ]
+    },
+    {
+     "datei": "File:Milkshake.jpg",
+     "passt_zu": [],
+     "eignung": "nicht nehmen",
+     "grund": "kein maschinenlesbarer Urheber, 164×458 px, 'Images of low quality'",
+     "urheber": null,
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Milkshake.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Milkshake.jpg",
+     "px": [
+      164,
+      458
+     ]
+    },
+    {
+     "datei": "File:Vanilla ice cream cone.JPG",
+     "passt_zu": [
+      "softeis-tuete"
+     ],
+     "eignung": "mittel",
+     "grund": "Softeis, Herkunft unbekannt – vor Einbau Logo/Verpackung im Bild prüfen",
+     "urheber": "BrokenSphere",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Vanilla_ice_cream_cone.JPG",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Vanilla_ice_cream_cone.JPG",
+     "px": [
+      2272,
+      1704
+     ]
+    },
+    {
+     "datei": "File:VanillaIceCream.jpg",
+     "passt_zu": [
+      "softeis-tuete"
+     ],
+     "eignung": "mittel",
+     "grund": "Eis in Waffelbecher, Hand im Bild",
+     "urheber": "User:Nickcider13",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:VanillaIceCream.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/VanillaIceCream.jpg",
+     "px": [
+      1936,
+      2592
+     ]
+    },
+    {
+     "datei": "File:Ice cream sundae.jpg",
+     "passt_zu": [
+      "sundae-karamell",
+      "sundae-schoko"
+     ],
+     "eignung": "gut",
+     "grund": "gemeinfrei (US-Behörde NCI), Glas mit Kirsche – kettenfremd",
+     "urheber": "Renee Comet (Photographer)",
+     "lizenz": "Public domain",
+     "lizenz_url": null,
+     "namensnennung_noetig": false,
+     "seite": "https://commons.wikimedia.org/wiki/File:Ice_cream_sundae.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ice_cream_sundae.jpg",
+     "px": [
+      2700,
+      1800
+     ]
+    },
+    {
+     "datei": "File:Appleturnover.jpg",
+     "passt_zu": [
+      "apfeltasche"
+     ],
+     "eignung": "gut",
+     "grund": "selbst gebacken und fotografiert; nur 336×306 px (klein)",
+     "urheber": "This apple turnover was made and photographed by Musical Linguist on 2 December 2005.",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Appleturnover.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Appleturnover.jpg",
+     "px": [
+      336,
+      306
+     ]
+    },
+    {
+     "datei": "File:Pastry-Turnover-Apple.jpg",
+     "passt_zu": [
+      "apfeltasche"
+     ],
+     "eignung": "gut",
+     "grund": "gemeinfrei (Urheber gibt frei), kettenfremdes Diner, weißer Hintergrund",
+     "urheber": "Evan-Amos",
+     "lizenz": "Public domain",
+     "lizenz_url": null,
+     "namensnennung_noetig": false,
+     "seite": "https://commons.wikimedia.org/wiki/File:Pastry-Turnover-Apple.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pastry-Turnover-Apple.jpg",
+     "px": [
+      4710,
+      2490
+     ]
+    },
+    {
+     "datei": "File:Latte macchiato.jpg",
+     "passt_zu": [
+      "kaffee-latte-macchiato"
+     ],
+     "eignung": "gut",
+     "grund": "selbst fotografiert, Schichten gut sichtbar",
+     "urheber": "coffeefellow",
+     "lizenz": "CC BY-SA 2.5",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Latte_macchiato.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Latte_macchiato.jpg",
+     "px": [
+      797,
+      687
+     ]
+    },
+    {
+     "datei": "File:Iced latte.jpg",
+     "passt_zu": [
+      "kaffee-iced-latte"
+     ],
+     "eignung": "gut",
+     "grund": "selbst fotografiert",
+     "urheber": "Kritzolina",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Iced_latte.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Iced_latte.jpg",
+     "px": [
+      5472,
+      3648
+     ]
+    },
+    {
+     "datei": "File:Cappuccino at Sightglass Coffee.jpg",
+     "passt_zu": [],
+     "eignung": "nicht nehmen",
+     "grund": "Café-Name im Dateinamen, Kategorie 'Accuracy disputes' – SVG nehmen",
+     "urheber": "Jonathan McIntosh",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "namensnennung_noetig": true,
+     "seite": "https://commons.wikimedia.org/wiki/File:Cappuccino_at_Sightglass_Coffee.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Cappuccino_at_Sightglass_Coffee.jpg",
+     "px": [
+      4642,
+      3095
+     ]
+    }
+   ],
+   "nicht_gefunden": [
+    "File:Chocolate muffin.jpg",
+    "File:Blueberry muffin.jpg",
+    "File:Silver dollar pancakes.jpg",
+    "File:Thousand Island dressing.jpg",
+    "File:Homemade chicken nuggets.jpg",
+    "File:Fried egg on toasted muffin, Cromer.JPG"
+   ],
+   "ohne_passendes_foto": [
+    "nuggets",
+    "mini_pancakes",
+    "spezialsauce",
+    "suess_sauer",
+    "barbecue_sauce",
+    "sweet_chili_sauce",
+    "cocktail_dip",
+    "curry_sauce",
+    "wrap_huhn",
+    "eisbecher-stueckchen",
+    "muffin-schoko",
+    "muffin-heidelbeer",
+    "muffin-apfel-salzkaramell",
+    "kaffee-cappuccino",
+    "kaffee-flat-white",
+    "kaffee-frappe-vanille",
+    "kaffee-gewuerz-latte",
+    "limo-drachenfrucht",
+    "limo-sauerkirsch",
+    "energy-waldmeister",
+    "refresher-erdbeer-melone",
+    "cola-zapfhahn",
+    "veggie_burger"
+   ],
+   "quellen": [
+    {
+     "id": "b-cc-attribution",
+     "titel": "Creative Commons – Recommended practices for attribution (TASL)",
+     "url": "https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution",
+     "status": "aus Wissen, in dieser Sitzung nicht abgerufen"
+    },
+    {
+     "id": "b-commons-reuse",
+     "titel": "Wikimedia Commons – Reusing content outside Wikimedia",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+     "status": "aus Wissen, Seite aus dieser Sitzung gesperrt"
+    },
+    {
+     "id": "b-api",
+     "titel": "MediaWiki API: imageinfo / extmetadata",
+     "url": "https://www.mediawiki.org/wiki/API:Imageinfo",
+     "status": "benutzt"
+    }
+   ]
+  }
+ },
+ "sicherheit": {
+  "kurz": "Hack und Hähnchen im Kern 70 °C für 2 Minuten; kein rohes Ei in Saucen, Cremes und Eis; angetautes Eis nicht wieder einfrieren; Fettbrand nie mit Wasser löschen; Kartoffeln goldgelb bei höchstens 175 °C.",
+  "anzeige_vorschlag": "Pro Rezept nur die passenden 2–4 Regeln als kleine Hinweis-Kärtchen mit Symbol (Thermometer, Ei, Flamme, Schneeflocke) direkt beim betroffenen Schritt; die Quelle als Link im Info-Blatt. Keine Textwand.",
+  "themen": [
+   {
+    "id": "hack",
+    "titel": "Hackfleisch (Burger-Patties)",
+    "fuer": [
+     "cheeseburger",
+     "hamburger",
+     "doppel_cheeseburger",
+     "doppeldecker_spezialsauce",
+     "viertelpfuender_kaese",
+     "big_tasty_bacon",
+     "muffin_wurst_ei"
+    ],
+    "regeln": [
+     {
+      "regel": "Patties immer ganz durchgaren: im Kern mindestens 70 °C für mindestens 2 Minuten. Bei Unsicherheit mit dem Thermometer messen. Kein 'medium' bei Hackfleisch.",
+      "quellen": [
+       "s-bfr-faq-haushalt",
+       "s-bfr-gefluegel"
+      ]
+     },
+     {
+      "regel": "Sichtprobe: innen nicht mehr rot oder roh, austretender Saft klar.",
+      "quellen": [
+       "s-vz-hygiene"
+      ]
+     },
+     {
+      "regel": "Hack gut gekühlt (höchstens +2 °C) lagern; offenes Hack von der Theke am Kauftag verbrauchen; verpacktes Hack nach Verbrauchsdatum.",
+      "quellen": [
+       "s-bfr-faq-haushalt",
+       "s-vz-hygiene"
+      ]
+     },
+     {
+      "regel": "Rohes Hack (z. B. Teig abschmecken) nicht für Kleinkinder, Schwangere, Ältere und Menschen mit geschwächter Abwehr.",
+      "quellen": [
+       "s-bfr-hackepeter"
+      ]
+     },
+     {
+      "regel": "Nach dem Formen der Patties Hände, Brett und Messer reinigen, bevor Salat, Gurken und Brötchen drankommen.",
+      "quellen": [
+       "s-bfr-gefluegel",
+       "s-bfr-tipps"
+      ]
+     }
+    ],
+    "hinweis_quellenlage": "Das LGL Bayern nennt 70 °C für 10 Minuten, das BfR 70 °C für 2 Minuten. Die App nutzt die BfR-Angabe; wer länger gart, ist auf der sicheren Seite."
+   },
+   {
+    "id": "gefluegel",
+    "titel": "Hähnchen (Nuggets, Hähnchen-Burger, Wrap)",
+    "fuer": [
+     "nuggets",
+     "chickenburger",
+     "mcchicken_classic",
+     "wrap_huhn"
+    ],
+    "regeln": [
+     {
+      "regel": "Geflügelfleisch ist nie keimfrei. Im Kern mindestens 70 °C für mindestens 2 Minuten.",
+      "quellen": [
+       "s-bfr-gefluegel"
+      ]
+     },
+     {
+      "regel": "Eigenes Brett und Messer für rohes Fleisch, ein anderes für Gemüse und Salat; Hände, Geräte und Flächen nach Kontakt mit rohem Fleisch reinigen.",
+      "quellen": [
+       "s-bfr-gefluegel",
+       "s-bfr-tipps"
+      ]
+     },
+     {
+      "regel": "Rohes Fleisch im Kühlschrank ganz unten lagern, damit kein Fleischsaft auf andere Lebensmittel tropft.",
+      "quellen": [
+       "s-bfr-tipps"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rohei",
+    "titel": "Rohes Ei (Saucen, Desserts, Eis)",
+    "fuer": [
+     "spezialsauce",
+     "cocktail_dip",
+     "fisch_burger",
+     "eisbecher-stueckchen",
+     "softeis-tuete",
+     "sundae-karamell",
+     "sundae-schoko",
+     "shake-vanille",
+     "shake-erdbeer",
+     "shake-schoko",
+     "muffin_bacon_ei",
+     "muffin_wurst_ei"
+    ],
+    "regeln": [
+     {
+      "regel": "Für Speisen, die nicht mehr erhitzt werden (Mayonnaise, Saucen, Cremes, Eis), keine rohen Eier verwenden. Saucen auf Basis gekaufter Mayonnaise anrühren; Eis-Grundmasse ohne Ei oder mit erhitzter Ei-Milch-Masse.",
+      "quellen": [
+       "s-bfr-salmonellen",
+       "s-bfr-eier"
+      ],
+      "anmerkung": "Dass gekaufte Mayonnaise meist mit pasteurisiertem Ei hergestellt wird, ist allgemein üblich, hier aber nicht einzeln belegt – im Text vorsichtig formulieren ('in der Regel')."
+     },
+     {
+      "regel": "Eier und Speisen mit Ei bei höchstens 7 °C kühlen und Ei-Speisen bald essen.",
+      "quellen": [
+       "s-bfr-salmonellen",
+       "s-bfr-eier"
+      ]
+     },
+     {
+      "regel": "Einfrieren tötet Salmonellen nicht sicher ab – Rohei-Eis wird durch den Gefrierschrank nicht sicher.",
+      "quellen": [
+       "s-bfr-salmonellen"
+      ],
+      "anmerkung": "Aussage im Suchauszug gefunden, Fundstelle im PDF nicht wörtlich geprüft."
+     },
+     {
+      "regel": "Spiegel- und Rührei für die Frühstücks-Muffins durchgaren (Eigelb fest), besonders für Kleinkinder, Schwangere, Ältere.",
+      "quellen": [
+       "s-bfr-eier"
+      ],
+      "anmerkung": "Grundsatz 'gefährdete Gruppen meiden nicht durchgegarte Ei-Speisen' laut BfR; 'Eigelb fest' ist die praktische Umsetzung."
+     }
+    ]
+   },
+   {
+    "id": "eis",
+    "titel": "Speiseeis, Shakes, Softeis",
+    "fuer": [
+     "eisbecher-stueckchen",
+     "softeis-tuete",
+     "sundae-karamell",
+     "sundae-schoko",
+     "shake-vanille",
+     "shake-erdbeer",
+     "shake-schoko",
+     "kaffee-iced-latte",
+     "kaffee-frappe-vanille"
+    ],
+    "regeln": [
+     {
+      "regel": "Angetautes Eis nicht wieder einfrieren, sondern aufbrauchen oder wegwerfen.",
+      "quellen": [
+       "s-eis-vzbayern"
+      ]
+     },
+     {
+      "regel": "Eismaschine, Schüssel und Löffel vor und nach dem Gebrauch gründlich reinigen; zum Portionieren saubere Geräte.",
+      "quellen": [],
+      "anmerkung": "Aus Bedienungsanleitungen von Eismaschinen (Hersteller), nicht von einer Behörde – als allgemeine Regel ohne Quelle angeben."
+     },
+     {
+      "regel": "Selbstgemachtes Eis aus frischen Zutaten bei −18 °C nur kurz lagern (Hersteller-Anleitungen nennen etwa 1 Woche).",
+      "quellen": [],
+      "anmerkung": "nur Herstellerangabe – als 'Richtwert' kennzeichnen"
+     },
+     {
+      "regel": "Grundmasse mit Milchprodukten vor dem Gefrieren gut kühl halten und zügig verarbeiten.",
+      "quellen": [
+       "s-bfr-tipps"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "frittieren",
+    "titel": "Frittieren (Pommes, Nuggets, Apfeltasche, Rösti-Taler)",
+    "fuer": [
+     "pommes",
+     "nuggets",
+     "chickenburger",
+     "mcchicken_classic",
+     "fisch_burger",
+     "veggie_burger",
+     "hash_brown",
+     "apfeltasche",
+     "wrap_huhn"
+    ],
+    "regeln": [
+     {
+      "regel": "Brennendes Fett nie mit Wasser löschen – es kommt zur Fettexplosion. Herd aus, mit einem passenden, trockenen Deckel ersticken, Topf zu lassen, bis das Fett kalt ist. Geht das Feuer nicht aus: raus, Tür zu, 112 rufen.",
+      "quellen": [
+       "s-stmi-fett",
+       "s-ff-fettbrand"
+      ]
+     },
+     {
+      "regel": "Öl nie unbeaufsichtigt erhitzen, Temperatur mit Thermometer halten; überhitztes Öl kann sich selbst entzünden.",
+      "quellen": [
+       "s-ff-fettbrand"
+      ],
+      "anmerkung": "Selbstentzündung laut Feuerwehr-Merkblatt bei etwa 200–300 °C, je nach Öl; genaue Zahl in der App weglassen."
+     },
+     {
+      "regel": "Hoher Topf, nur teilweise mit Öl füllen, Frittiergut gut abtrocknen (Wasser lässt Öl spritzen), kleine Mengen nacheinander.",
+      "quellen": [],
+      "anmerkung": "allgemeine Küchenpraxis, nicht einzeln belegt"
+     },
+     {
+      "regel": "Kartoffelprodukte (Pommes, Rösti-Taler) 'vergolden statt verkohlen': goldgelb, nicht dunkelbraun. Frittieren bei 160–175 °C, 175 °C nicht überschreiten (BfR: unter 180 °C entsteht deutlich weniger Acrylamid).",
+      "quellen": [
+       "s-bfr-glycidamid",
+       "s-ages-acryl",
+       "s-vz-acryl"
+      ]
+     },
+     {
+      "regel": "Füllungen (Apfeltasche) werden viel heißer als der Teig wirkt – vor dem Reinbeißen einige Minuten abkühlen lassen, besonders bei Kindern.",
+      "quellen": [],
+      "anmerkung": "eigene Regel"
+     }
+    ],
+    "konflikt_mit_rezepten": "In fastfood_teil1.json stehen für Kartoffelprodukte höhere Temperaturen: Pommes 'Zweites Frittieren 180–185 °C', TK-Pommes '180 °C', Ofen-Pommes '220 °C'. Für Pommes/Rösti-Taler auf höchstens 175 °C senken (dafür ggf. etwas länger) bzw. den Hinweis 'goldgelb, nicht braun' dazuschreiben. Fleisch/Fisch in Panade bei 170–180 °C sind von der Acrylamid-Regel weniger betroffen."
+   },
+   {
+    "id": "allgemein",
+    "titel": "Für alle Rezepte",
+    "fuer": [
+     "alle"
+    ],
+    "regeln": [
+     {
+      "regel": "Vor dem Kochen und nach rohem Fleisch, Ei oder Geflügel Hände mit Seife waschen.",
+      "quellen": [
+       "s-bfr-tipps"
+      ]
+     },
+     {
+      "regel": "Reste schnell abkühlen und in den Kühlschrank; gegarte Hack-Gerichte nur kurz (etwa 1–2 Tage) aufheben und vor dem Essen durcherhitzen.",
+      "quellen": [
+       "s-bfr-faq-haushalt"
+      ],
+      "anmerkung": "'bis zu zwei Tage' kam im Suchauszug vor, Fundstelle nicht eindeutig – als Richtwert formulieren"
+     }
+    ]
+   }
+  ],
+  "quellen": [
+   {
+    "id": "s-bfr-tipps",
+    "titel": "BfR – Verbrauchertipps: Schutz vor Lebensmittelinfektionen im Privathaushalt (PDF)",
+    "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-bfr-faq-haushalt",
+    "titel": "BfR – Fragen und Antworten zum Schutz vor Lebensmittelinfektionen im Privathaushalt",
+    "url": "https://www.bfr.bund.de/de/fragen_und_antworten_zum_schutz_vor_lebensmittelinfektionen_im_privathaushalt-193687.html",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-bfr-gefluegel",
+    "titel": "BfR – Geflügelfleisch ist nie steril: Küchenhygiene schützt auch vor antibiotikaresistenten Keimen (PDF)",
+    "url": "https://bfr.bund.de/cm/343/gefluegelfleisch-ist-nie-steril-kuechenhygiene-schuetzt-auch-vor-antibiotikaresistenten-keimen.pdf",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-bfr-hackepeter",
+    "titel": "BfR – Presseinformation: Hackepeter und rohes Mett sind nichts für kleine Kinder",
+    "url": "https://www.bfr.bund.de/presseinformation/hackepeter-und-rohes-mett-sind-nichts-fuer-kleine-kinder/",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-bfr-salmonellen",
+    "titel": "BfR – Fragen und Antworten zum Schutz vor Infektionen mit Salmonellen (PDF)",
+    "url": "https://www.bfr.bund.de/cm/343/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen.pdf",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-bfr-eier",
+    "titel": "BfR – Presseinformation: Küchenhygiene bei Eiern nicht nur zu Ostern relevant",
+    "url": "https://www.bfr.bund.de/presseinformation/kuechenhygiene-bei-eiern-nicht-nur-zu-ostern-relevant/",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-bfr-glycidamid",
+    "titel": "BfR – Ausgewählte Fragen und Antworten zu Glycidamid in Lebensmitteln (PDF; 'vergolden statt verkohlen', unter 180 °C)",
+    "url": "https://www.bfr.bund.de/cm/343/ausgewaehlte_fragen_und_antworten_zu_glycidamid_in_lebensmitteln.pdf",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-ages-acryl",
+    "titel": "AGES (Österreich) – Acrylamid: Maßnahmen (160–175 °C, 175 °C nicht überschreiten)",
+    "url": "https://www.ages.at/themen/rueckstaende-kontaminanten/acrylamid/massnahmen/",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-vz-acryl",
+    "titel": "Verbraucherzentrale – Acrylamid: Problematischer Stoff in Lebensmitteln",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/acrylamid-problematischer-stoff-in-lebensmitteln-13879",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-vz-hygiene",
+    "titel": "Verbraucherzentrale NRW – Hygiene in der Küche: Lebensmittel sicher zubereiten",
+    "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/lebensmittelproduktion/hygiene-in-der-kueche-lebensmittel-sicher-zubereiten-8338",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-lgl-tipps",
+    "titel": "LGL Bayern – Verbrauchertipps Eier, Milch, Fleisch (nennt 70 °C für 10 Minuten)",
+    "url": "https://www.lgl.bayern.de/lebensmittel/hygiene/hygienischer_umgang/verbrauchertipps/et_eier_milch_fleisch.htm",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-stmi-fett",
+    "titel": "Bayerisches Innenministerium – Richtiger Umgang mit Fett und Öl (Merkblatt, PDF)",
+    "url": "https://www.innenministerium.bayern.de/assets/stmi/sus/feuerwehr/id2_11_03_03_richtiger_umgang_mit_fett_und_oel_20130301.pdf",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-ff-fettbrand",
+    "titel": "Freiwillige Feuerwehr Aufhausen – Merkblatt Fettbrand (PDF)",
+    "url": "https://aufhausen.feuerwehren.bayern/media/filer_public/01/af/01af2ef5-6958-4faa-926f-c2d8a23ff27e/fettbrand.pdf",
+    "status": "Suchauszug"
+   },
+   {
+    "id": "s-eis-vzbayern",
+    "titel": "heidelberg24 – Eis selbermachen: Rezepte, Tipps, Hygiene (gibt Rat der Verbraucherzentrale Bayern wieder)",
+    "url": "https://www.heidelberg24.de/verbraucher/eis-selbermachen-rezepte-tipps-hygiene-94353147.html",
+    "status": "Suchauszug, Zweitquelle"
+   }
+  ],
+  "hinweis": "Behördenseiten (bfr.bund.de u. a.) waren aus dieser Sitzung nicht direkt abrufbar; alle Aussagen stammen aus Suchauszügen der verlinkten Seiten. Vor Veröffentlichung Stichproben öffnen."
+ },
+ "offen": [
+  "Fotos vor Einbau ansehen (kein Kettenlogo/-verpackung) – Bildserver waren gesperrt.",
+  "Konflikt Grundregel 'keine Marken-/Produktnamen in der Oberfläche' vs. Vorbild-Zeile – Hauptsitzung entscheidet (Vorschlag in markenrecht.konflikt_mit_app_regel).",
+  "Kartoffel-Temperaturen in fastfood_teil1.json (180–185 °C, Ofen 220 °C) an Acrylamid-Regel anpassen (sicherheit.themen[frittieren].konflikt_mit_rezepten).",
+  "Gesetzeswortlaut § 23 MarkenG / Art. 14 UMV und BfR-PDFs stichprobenartig direkt öffnen."
+ ]
+}

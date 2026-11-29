@@ -13,3 +13,4 @@
 - [ ] test4991.cjs (N0 auto-Fähnchen nach Speichern/Öffnen, N1 Ende Takt hinter Wellenende, N2 Halten=Zählzeit + Vorlauf, N3 Editor-▶ 16 Schläge, N4 kein Leerlauf, N5 Klang bitgleich via klang-<wer>-*.json) – basis 428 touch gelaufen
 - [x] test494 neu 428 touch, 926 touch, 926 maus je 25/25; test4991 neu 428 touch 18/18 (N5 bitgleich gg. basis)
 - [x] rauch4991 (428x926, 926x428, 760x1000) alles OK; changes-4991.md Entwurf (TESTTABELLE noch füllen)
+- [x] Fix vtqEndB (Tempowechsel: Stück kürzer als Clip -> Taktstrich nach Stück+Nachlauf), adv1 K2 angepasst; neu.html md5 4e50fa03...; ALLE Tests neu laufen lassen (log2-*)
