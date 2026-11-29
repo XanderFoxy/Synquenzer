@@ -209,7 +209,9 @@
    "art": "Lied",
    "album": null,
    "typ": "Original",
-   "rolle": [],
+   "rolle": [
+    "nicht angegeben"
+   ],
    "mitautoren": null,
    "chart_de": null,
    "apple_music_suchlink": "https://music.apple.com/de/search?term=Tommy%20Gold%20Abschied%20ist%20ein%20scharfes%20Schwert",
@@ -219,7 +221,7 @@
     "https://de.wikipedia.org/wiki/Liste_der_Autorenbeteiligungen_und_Produktionen_von_Dieter_Bohlen"
    ],
    "sicherheit": "geprüft",
-   "hinweis": null
+   "hinweis": "Quelle führt den Titel ohne Rollenangabe (weder Autor noch Produzent markiert)"
   },
   {
    "interpret": "Elmar Gunsch",
@@ -6089,32 +6091,6 @@
    ],
    "sicherheit": "geprüft",
    "hinweis": "weitere Charts: AT 17; Pseudonym: Howard Houston (Autor), Howard Houston (Produzent)"
-  },
-  {
-   "interpret": "Blue System feat. Children United",
-   "titel": "For the Children",
-   "jahr": 1996,
-   "art": "Single",
-   "album": null,
-   "typ": "Original",
-   "rolle": [
-    "Autor",
-    "Produzent"
-   ],
-   "mitautoren": null,
-   "chart_de": {
-    "platz": 67,
-    "wochen": 3
-   },
-   "apple_music_suchlink": "https://music.apple.com/de/search?term=Blue%20System%20feat.%20Children%20United%20For%20the%20Children",
-   "youtube_suchlink": "https://www.youtube.com/results?search_query=Blue+System+feat.+Children+United+For+the+Children",
-   "songtext_link": "https://www.musixmatch.com/search?query=Blue%20System%20feat.%20Children%20United%20For%20the%20Children",
-   "quelle": [
-    "https://de.wikipedia.org/wiki/Liste_der_Autorenbeteiligungen_und_Produktionen_von_Dieter_Bohlen",
-    "https://de.wikipedia.org/wiki/Dieter_Bohlen/Diskografie"
-   ],
-   "sicherheit": "geprüft",
-   "hinweis": null
   },
   {
    "interpret": "Errol Brown",
@@ -22398,6 +22374,7 @@
   "Sunday": 4,
   "Hit the Floor": 2,
   "Ryan Simmons": 2,
+  "Blue System feat. Children United": 1,
   "Monza": 2,
   "Countdown G.T.O.": 3,
   "René D’Angelo": 1,

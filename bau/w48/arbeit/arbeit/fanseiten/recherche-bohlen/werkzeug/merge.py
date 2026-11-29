@@ -72,13 +72,14 @@ def suche(interp, titel):
 out = []; ausgeschlossen = {}
 for r in liste:
     ip = r['interpret']
-    if ip in EIGEN:
+    if ip in EIGEN or ip.startswith(('Modern Talking', 'Blue System')):
         ausgeschlossen[ip] = ausgeschlossen.get(ip, 0) + 1
         continue
     titel = r['titel']; nt = norm(titel)
     rolle = []
     if r['autor']: rolle.append('Autor')
     if r['produzent']: rolle.append('Produzent')
+    ohne_rolle = not rolle
     # Typ
     if r['pos'] > 1 and not r['produzent']:
         typ = 'Coverversion (Bohlen nur als Autor)'
@@ -138,6 +139,8 @@ for r in liste:
             weitere = {k: c[k] for k in ('pos_at', 'pos_ch', 'pos_uk') if k in c}
             if weitere: hinweis.append('weitere Charts: ' + ', '.join(f"{k[4:].upper()} {v}" for k, v in weitere.items()))
             break
+    if not rolle:
+        rolle = ['nicht angegeben']; hinweis.append('Quelle führt den Titel ohne Rollenangabe (weder Autor noch Produzent markiert)')
     apple, yt, lyr = suche(ip, titel)
     if ip in INSTRUMENTAL:
         lyr = None; hinweis.append('Instrumental – kein Songtext')

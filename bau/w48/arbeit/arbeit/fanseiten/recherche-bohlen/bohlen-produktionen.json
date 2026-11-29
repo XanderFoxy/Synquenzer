@@ -53,6 +53,7 @@
     "Sunday": 4,
     "Hit the Floor": 2,
     "Ryan Simmons": 2,
+    "Blue System feat. Children United": 1,
     "Monza": 2,
     "Countdown G.T.O.": 3,
     "René D’Angelo": 1,
@@ -73,17 +74,17 @@
    "David Bernhardt"
   ],
   "statistik": {
-   "lieder": 995,
+   "lieder": 994,
    "alben": 44,
-   "interpreten": 227,
-   "mit_chart_de": 121,
+   "interpreten": 226,
+   "mit_chart_de": 120,
    "nummer_eins_de": 20,
    "mit_mitautoren_angabe": 141,
    "coverversionen": 113,
    "nach_jahrzehnt": {
     "1970": 12,
     "1980": 245,
-    "1990": 155,
+    "1990": 154,
     "2000": 229,
     "2010": 338,
     "2020": 16
@@ -6081,7 +6082,9 @@
    "art": "Lied",
    "album": null,
    "typ": "Original",
-   "rolle": [],
+   "rolle": [
+    "nicht angegeben"
+   ],
    "mitautoren": null,
    "chart_de": null,
    "apple_music_suchlink": "https://music.apple.com/de/search?term=Tommy%20Gold%20Abschied%20ist%20ein%20scharfes%20Schwert",
@@ -6091,7 +6094,7 @@
     "https://de.wikipedia.org/wiki/Liste_der_Autorenbeteiligungen_und_Produktionen_von_Dieter_Bohlen"
    ],
    "sicherheit": "geprüft",
-   "hinweis": null
+   "hinweis": "Quelle führt den Titel ohne Rollenangabe (weder Autor noch Produzent markiert)"
   },
   {
    "id": "l0204",
@@ -10026,33 +10029,6 @@
   },
   {
    "id": "l0372",
-   "interpret": "Blue System feat. Children United",
-   "titel": "For the Children",
-   "jahr": 1996,
-   "art": "Single",
-   "album": null,
-   "typ": "Original",
-   "rolle": [
-    "Autor",
-    "Produzent"
-   ],
-   "mitautoren": null,
-   "chart_de": {
-    "platz": 67,
-    "wochen": 3
-   },
-   "apple_music_suchlink": "https://music.apple.com/de/search?term=Blue%20System%20feat.%20Children%20United%20For%20the%20Children",
-   "youtube_suchlink": "https://www.youtube.com/results?search_query=Blue+System+feat.+Children+United+For+the+Children",
-   "songtext_link": "https://www.musixmatch.com/search?query=Blue%20System%20feat.%20Children%20United%20For%20the%20Children",
-   "quelle": [
-    "https://de.wikipedia.org/wiki/Liste_der_Autorenbeteiligungen_und_Produktionen_von_Dieter_Bohlen",
-    "https://de.wikipedia.org/wiki/Dieter_Bohlen/Diskografie"
-   ],
-   "sicherheit": "geprüft",
-   "hinweis": null
-  },
-  {
-   "id": "l0373",
    "interpret": "Double Trouble",
    "titel": "Come on Pussies",
    "jahr": 1996,
@@ -10075,7 +10051,7 @@
    "hinweis": "Pseudonym: Dee Bass (Autor), Art of Music (Produzent)"
   },
   {
-   "id": "l0374",
+   "id": "l0373",
    "interpret": "Roger Whittaker & Anny Schilder",
    "titel": "A Perfect Day",
    "jahr": 1996,
@@ -10097,7 +10073,7 @@
    "hinweis": "Fassung von „Ein schöner Tag mit Dir“"
   },
   {
-   "id": "l0375",
+   "id": "l0374",
    "interpret": "Roger Whittaker mit Tochter Jessica",
    "titel": "A Perfect Day",
    "jahr": 1996,
@@ -10120,7 +10096,7 @@
    "hinweis": "Fassung von „Ein schöner Tag mit Dir“"
   },
   {
-   "id": "l0376",
+   "id": "l0375",
    "interpret": "Cool Cut",
    "titel": "Please Let Me Know",
    "jahr": 1997,
@@ -10143,7 +10119,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0377",
+   "id": "l0376",
    "interpret": "Touché",
    "titel": "Are You Ready",
    "jahr": 1997,
@@ -10166,7 +10142,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0378",
+   "id": "l0377",
    "interpret": "Touché",
    "titel": "Be My Baby",
    "jahr": 1997,
@@ -10189,7 +10165,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0379",
+   "id": "l0378",
    "interpret": "Touché",
    "titel": "Can’t Forget You",
    "jahr": 1997,
@@ -10212,7 +10188,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0380",
+   "id": "l0379",
    "interpret": "Touché",
    "titel": "Don’t Give It Up",
    "jahr": 1997,
@@ -10235,7 +10211,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0381",
+   "id": "l0380",
    "interpret": "Touché",
    "titel": "I Can’t Get No Sleep",
    "jahr": 1997,
@@ -10262,7 +10238,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0382",
+   "id": "l0381",
    "interpret": "Touché",
    "titel": "I Want You Back, I Want Your Heart",
    "jahr": 1997,
@@ -10289,7 +10265,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0383",
+   "id": "l0382",
    "interpret": "Touché",
    "titel": "I Want Your Body",
    "jahr": 1997,
@@ -10312,7 +10288,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0384",
+   "id": "l0383",
    "interpret": "Touché",
    "titel": "I Would Never Make You Cry",
    "jahr": 1997,
@@ -10334,7 +10310,7 @@
    "hinweis": "Pseudonym: Joseph Cooley"
   },
   {
-   "id": "l0385",
+   "id": "l0384",
    "interpret": "Touché",
    "titel": "I’ll Give You My Heart",
    "jahr": 1997,
@@ -10361,7 +10337,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0386",
+   "id": "l0385",
    "interpret": "Touché",
    "titel": "I’m So Lonely",
    "jahr": 1997,
@@ -10384,7 +10360,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0387",
+   "id": "l0386",
    "interpret": "Touché",
    "titel": "Just When I Needed You So",
    "jahr": 1997,
@@ -10406,7 +10382,7 @@
    "hinweis": "Pseudonym: Joseph Cooley"
   },
   {
-   "id": "l0388",
+   "id": "l0387",
    "interpret": "Touché",
    "titel": "Love Is…",
    "jahr": 1997,
@@ -10429,7 +10405,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0389",
+   "id": "l0388",
    "interpret": "Touché",
    "titel": "Music Is the Food of Love",
    "jahr": 1997,
@@ -10451,7 +10427,7 @@
    "hinweis": "Pseudonym: Joseph Cooley"
   },
   {
-   "id": "l0390",
+   "id": "l0389",
    "interpret": "Touché",
    "titel": "Promise to Believe",
    "jahr": 1997,
@@ -10474,7 +10450,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor), Joseph Cooley (Produzent)"
   },
   {
-   "id": "l0391",
+   "id": "l0390",
    "interpret": "C. C. Catch feat. Krayzee",
    "titel": "C.C. Catch Megamix ’98",
    "jahr": 1998,
@@ -10499,7 +10475,7 @@
    "hinweis": "Neuabmischung alter Bohlen-Titel"
   },
   {
-   "id": "l0392",
+   "id": "l0391",
    "interpret": "C. C. Catch feat. Krayzee",
    "titel": "I Can Lose My Heart Tonight",
    "jahr": 1998,
@@ -10524,7 +10500,7 @@
    "hinweis": null
   },
   {
-   "id": "l0393",
+   "id": "l0392",
    "interpret": "C. C. Catch feat. Krayzee",
    "titel": "Soul Survivor",
    "jahr": 1998,
@@ -10547,7 +10523,7 @@
    "hinweis": null
   },
   {
-   "id": "l0394",
+   "id": "l0393",
    "interpret": "Die Schlümpfe",
    "titel": "Sie ist unsere Lady",
    "jahr": 1998,
@@ -10569,7 +10545,7 @@
    "hinweis": "Fassung von „Cheri, Cheri Lady“"
   },
   {
-   "id": "l0395",
+   "id": "l0394",
    "interpret": "Die Schlümpfe",
    "titel": "Wir sind klein – Ihr seid groß!",
    "jahr": 1998,
@@ -10591,7 +10567,7 @@
    "hinweis": "Fassung von „You’re My Heart, You’re My Soul“"
   },
   {
-   "id": "l0396",
+   "id": "l0395",
    "interpret": "New Art People",
    "titel": "Give Peace a Chance",
    "jahr": 1998,
@@ -10613,7 +10589,7 @@
    "hinweis": null
   },
   {
-   "id": "l0397",
+   "id": "l0396",
    "interpret": "New Art People",
    "titel": "We Take a Chance",
    "jahr": 1998,
@@ -10635,7 +10611,7 @@
    "hinweis": null
   },
   {
-   "id": "l0398",
+   "id": "l0397",
    "interpret": "Touché",
    "titel": "Alone in My Bed",
    "jahr": 1998,
@@ -10658,7 +10634,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0399",
+   "id": "l0398",
    "interpret": "Touché",
    "titel": "And When I Die",
    "jahr": 1998,
@@ -10681,7 +10657,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0400",
+   "id": "l0399",
    "interpret": "Touché",
    "titel": "Heaven Tonight",
    "jahr": 1998,
@@ -10704,7 +10680,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0401",
+   "id": "l0400",
    "interpret": "Touché",
    "titel": "I Do Everything for You",
    "jahr": 1998,
@@ -10727,7 +10703,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0402",
+   "id": "l0401",
    "interpret": "Touché",
    "titel": "I Wanna Be Your Man",
    "jahr": 1998,
@@ -10750,7 +10726,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0403",
+   "id": "l0402",
    "interpret": "Touché",
    "titel": "It’s Okay",
    "jahr": 1998,
@@ -10773,7 +10749,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0404",
+   "id": "l0403",
    "interpret": "Touché",
    "titel": "Kids in America",
    "jahr": 1998,
@@ -10800,7 +10776,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0405",
+   "id": "l0404",
    "interpret": "Touché",
    "titel": "Step By Step",
    "jahr": 1998,
@@ -10823,7 +10799,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0406",
+   "id": "l0405",
    "interpret": "Touché",
    "titel": "There’s Nobody",
    "jahr": 1998,
@@ -10846,7 +10822,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0407",
+   "id": "l0406",
    "interpret": "Touché",
    "titel": "This Goodbye Is Not Forever",
    "jahr": 1998,
@@ -10873,7 +10849,7 @@
    "hinweis": "weitere Charts: AT 26, CH 21; Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0408",
+   "id": "l0407",
    "interpret": "Touché feat. Krayzee",
    "titel": "Y.M.C.A.",
    "jahr": 1998,
@@ -10899,7 +10875,7 @@
    "hinweis": "weitere Charts: AT 31, CH 23"
   },
   {
-   "id": "l0409",
+   "id": "l0408",
    "interpret": "C. C. Catch feat. Krayzee",
    "titel": "I Can Lose My Heart Tonight ’99",
    "jahr": 1999,
@@ -10924,7 +10900,7 @@
    "hinweis": null
   },
   {
-   "id": "l0410",
+   "id": "l0409",
    "interpret": "Die Schlümpfe",
    "titel": "Schlumpfensommerreise",
    "jahr": 1999,
@@ -10946,7 +10922,7 @@
    "hinweis": "Fassung von „Sexy Sexy Lover“"
   },
   {
-   "id": "l0411",
+   "id": "l0410",
    "interpret": "Die Schlümpfe",
    "titel": "Wir sind nie allein",
    "jahr": 1999,
@@ -10968,7 +10944,7 @@
    "hinweis": "Fassung von „You Are Not Alone“"
   },
   {
-   "id": "l0412",
+   "id": "l0411",
    "interpret": "Touché",
    "titel": "Dinner in Heaven",
    "jahr": 1999,
@@ -10991,7 +10967,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0413",
+   "id": "l0412",
    "interpret": "Mambo Kurt",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2000,
@@ -11013,7 +10989,7 @@
    "hinweis": null
   },
   {
-   "id": "l0414",
+   "id": "l0413",
    "interpret": "Modern Group",
    "titel": "You Can Win If You Want",
    "jahr": 2000,
@@ -11035,7 +11011,7 @@
    "hinweis": null
   },
   {
-   "id": "l0415",
+   "id": "l0414",
    "interpret": "Touché",
    "titel": "Be Good to Me",
    "jahr": 2000,
@@ -11058,7 +11034,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0416",
+   "id": "l0415",
    "interpret": "Touché",
    "titel": "Don’t Walk Away",
    "jahr": 2000,
@@ -11081,7 +11057,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0417",
+   "id": "l0416",
    "interpret": "Touché",
    "titel": "Heaven Is for Everyone",
    "jahr": 2000,
@@ -11104,7 +11080,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0418",
+   "id": "l0417",
    "interpret": "Touché",
    "titel": "How Will I Know",
    "jahr": 2000,
@@ -11127,7 +11103,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0419",
+   "id": "l0418",
    "interpret": "Touché",
    "titel": "I Miss You",
    "jahr": 2000,
@@ -11150,7 +11126,7 @@
    "hinweis": null
   },
   {
-   "id": "l0420",
+   "id": "l0419",
    "interpret": "Touché",
    "titel": "Love Is the Answer",
    "jahr": 2000,
@@ -11173,7 +11149,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0421",
+   "id": "l0420",
    "interpret": "Touché",
    "titel": "What Can I Say",
    "jahr": 2000,
@@ -11196,7 +11172,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0422",
+   "id": "l0421",
    "interpret": "Touché",
    "titel": "Whatever You’ll Be",
    "jahr": 2000,
@@ -11219,7 +11195,7 @@
    "hinweis": null
   },
   {
-   "id": "l0423",
+   "id": "l0422",
    "interpret": "Touché",
    "titel": "Where Did You Sleep?",
    "jahr": 2000,
@@ -11242,7 +11218,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0424",
+   "id": "l0423",
    "interpret": "Touché",
    "titel": "You’re All I Want",
    "jahr": 2000,
@@ -11265,7 +11241,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0425",
+   "id": "l0424",
    "interpret": "Al Bano Carrisi",
    "titel": "Lei",
    "jahr": 2001,
@@ -11287,7 +11263,7 @@
    "hinweis": "Fassung von „Jeder braucht ’nen kleinen Flugplatz“"
   },
   {
-   "id": "l0426",
+   "id": "l0425",
    "interpret": "Millane Fernandez",
    "titel": "Boom Boom",
    "jahr": 2001,
@@ -11314,7 +11290,7 @@
    "hinweis": "weitere Charts: AT 31, CH 86"
   },
   {
-   "id": "l0427",
+   "id": "l0426",
    "interpret": "Millane Fernandez",
    "titel": "I Miss You (Dam Dubi Dam)",
    "jahr": 2001,
@@ -11341,7 +11317,7 @@
    "hinweis": "weitere Charts: AT 43"
   },
   {
-   "id": "l0428",
+   "id": "l0427",
    "interpret": "Oliver Lukas",
    "titel": "So frech wie Du ist keine",
    "jahr": 2001,
@@ -11363,7 +11339,7 @@
    "hinweis": "Fassung von „No Face No Name No Number“"
   },
   {
-   "id": "l0429",
+   "id": "l0428",
    "interpret": "SCYCS",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2001,
@@ -11385,7 +11361,7 @@
    "hinweis": null
   },
   {
-   "id": "l0430",
+   "id": "l0429",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "We Have a Dream",
    "jahr": 2002,
@@ -11413,7 +11389,7 @@
    "hinweis": "weitere Charts: AT 2, CH 1"
   },
   {
-   "id": "l0431",
+   "id": "l0430",
    "interpret": "Isabel",
    "titel": "Like Snow in June (Da Di Da Du)",
    "jahr": 2002,
@@ -11440,7 +11416,7 @@
    "hinweis": null
   },
   {
-   "id": "l0432",
+   "id": "l0431",
    "interpret": "Isabel",
    "titel": "Will My Heart Survive",
    "jahr": 2002,
@@ -11467,7 +11443,7 @@
    "hinweis": null
   },
   {
-   "id": "l0433",
+   "id": "l0432",
    "interpret": "Alexander",
    "titel": "Another Day, Another Heart",
    "jahr": 2003,
@@ -11491,7 +11467,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0434",
+   "id": "l0433",
    "interpret": "Alexander",
    "titel": "Anything Is Possible",
    "jahr": 2003,
@@ -11515,7 +11491,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0435",
+   "id": "l0434",
    "interpret": "Alexander",
    "titel": "Anytime You Want Me",
    "jahr": 2003,
@@ -11539,7 +11515,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0436",
+   "id": "l0435",
    "interpret": "Alexander",
    "titel": "Breakin’ Up Is Hard to Do",
    "jahr": 2003,
@@ -11563,7 +11539,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0437",
+   "id": "l0436",
    "interpret": "Alexander",
    "titel": "Even When Your Love Is Gone",
    "jahr": 2003,
@@ -11587,7 +11563,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0438",
+   "id": "l0437",
    "interpret": "Alexander",
    "titel": "Free Like the Wind",
    "jahr": 2003,
@@ -11614,7 +11590,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“); weitere Charts: AT 2, CH 2"
   },
   {
-   "id": "l0439",
+   "id": "l0438",
    "interpret": "Alexander",
    "titel": "From the Heart of An Angel",
    "jahr": 2003,
@@ -11638,7 +11614,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0440",
+   "id": "l0439",
    "interpret": "Alexander",
    "titel": "I Believe",
    "jahr": 2003,
@@ -11662,7 +11638,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0441",
+   "id": "l0440",
    "interpret": "Alexander",
    "titel": "I Don’t Wanna Say That",
    "jahr": 2003,
@@ -11686,7 +11662,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0442",
+   "id": "l0441",
    "interpret": "Alexander",
    "titel": "I Need You",
    "jahr": 2003,
@@ -11710,7 +11686,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0443",
+   "id": "l0442",
    "interpret": "Alexander",
    "titel": "If I Can’t Have You Tonight",
    "jahr": 2003,
@@ -11734,7 +11710,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0444",
+   "id": "l0443",
    "interpret": "Alexander",
    "titel": "I’ll Love You 'Til the Day I Die",
    "jahr": 2003,
@@ -11757,7 +11733,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0445",
+   "id": "l0444",
    "interpret": "Alexander",
    "titel": "Just Tomorrow",
    "jahr": 2003,
@@ -11780,7 +11756,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0446",
+   "id": "l0445",
    "interpret": "Alexander",
    "titel": "Like a Hero",
    "jahr": 2003,
@@ -11803,7 +11779,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0447",
+   "id": "l0446",
    "interpret": "Alexander",
    "titel": "Maniac",
    "jahr": 2003,
@@ -11825,7 +11801,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0448",
+   "id": "l0447",
    "interpret": "Alexander",
    "titel": "Stay with Me",
    "jahr": 2003,
@@ -11853,7 +11829,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“); weitere Charts: AT 14, CH 28"
   },
   {
-   "id": "l0449",
+   "id": "l0448",
    "interpret": "Alexander",
    "titel": "Take Me Tonight",
    "jahr": 2003,
@@ -11882,7 +11858,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“); weitere Charts: AT 2, CH 1"
   },
   {
-   "id": "l0450",
+   "id": "l0449",
    "interpret": "Alexander",
    "titel": "We Had It All",
    "jahr": 2003,
@@ -11906,7 +11882,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0451",
+   "id": "l0450",
    "interpret": "Bolenski Beat",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2003,
@@ -11928,7 +11904,7 @@
    "hinweis": null
   },
   {
-   "id": "l0452",
+   "id": "l0451",
    "interpret": "Daniel K.",
    "titel": "Heartbeat",
    "jahr": 2003,
@@ -11955,7 +11931,7 @@
    "hinweis": "weitere Charts: AT 5, CH 11"
   },
   {
-   "id": "l0453",
+   "id": "l0452",
    "interpret": "Daniel K.",
    "titel": "Superman",
    "jahr": 2003,
@@ -11978,7 +11954,7 @@
    "hinweis": null
   },
   {
-   "id": "l0454",
+   "id": "l0453",
    "interpret": "Daniel K.",
    "titel": "You Drive Me Crazy",
    "jahr": 2003,
@@ -12005,7 +11981,7 @@
    "hinweis": "weitere Charts: AT 4, CH 10"
   },
   {
-   "id": "l0455",
+   "id": "l0454",
    "interpret": "Daniel Küblböck",
    "titel": "Call Me Mr. Lover",
    "jahr": 2003,
@@ -12028,7 +12004,7 @@
    "hinweis": null
   },
   {
-   "id": "l0456",
+   "id": "l0455",
    "interpret": "Daniel Küblböck",
    "titel": "Everytime You Go Away",
    "jahr": 2003,
@@ -12051,7 +12027,7 @@
    "hinweis": null
   },
   {
-   "id": "l0457",
+   "id": "l0456",
    "interpret": "Daniel Küblböck",
    "titel": "Heartbreaker",
    "jahr": 2003,
@@ -12074,7 +12050,7 @@
    "hinweis": null
   },
   {
-   "id": "l0458",
+   "id": "l0457",
    "interpret": "Daniel Küblböck",
    "titel": "I Don’t Wanna Live Another Life",
    "jahr": 2003,
@@ -12097,7 +12073,7 @@
    "hinweis": null
   },
   {
-   "id": "l0459",
+   "id": "l0458",
    "interpret": "Daniel Küblböck",
    "titel": "Life Is Too Short",
    "jahr": 2003,
@@ -12120,7 +12096,7 @@
    "hinweis": null
   },
   {
-   "id": "l0460",
+   "id": "l0459",
    "interpret": "Daniel Küblböck",
    "titel": "Little Satellite",
    "jahr": 2003,
@@ -12143,7 +12119,7 @@
    "hinweis": null
   },
   {
-   "id": "l0461",
+   "id": "l0460",
    "interpret": "Daniel Küblböck",
    "titel": "Love Is in the Air",
    "jahr": 2003,
@@ -12166,7 +12142,7 @@
    "hinweis": null
   },
   {
-   "id": "l0462",
+   "id": "l0461",
    "interpret": "Daniel Küblböck",
    "titel": "Love of My Life",
    "jahr": 2003,
@@ -12189,7 +12165,7 @@
    "hinweis": null
   },
   {
-   "id": "l0463",
+   "id": "l0462",
    "interpret": "Daniel Küblböck",
    "titel": "Pretty Woman",
    "jahr": 2003,
@@ -12211,7 +12187,7 @@
    "hinweis": null
   },
   {
-   "id": "l0464",
+   "id": "l0463",
    "interpret": "Daniel Küblböck",
    "titel": "Rock’n’Roll Hero",
    "jahr": 2003,
@@ -12234,7 +12210,7 @@
    "hinweis": null
   },
   {
-   "id": "l0465",
+   "id": "l0464",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "A Young Generation",
    "jahr": 2003,
@@ -12258,7 +12234,7 @@
    "hinweis": null
   },
   {
-   "id": "l0466",
+   "id": "l0465",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Believe in Miracles",
    "jahr": 2003,
@@ -12285,7 +12261,7 @@
    "hinweis": "weitere Charts: AT 25, CH 18"
   },
   {
-   "id": "l0467",
+   "id": "l0466",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Cry on My Shoulder",
    "jahr": 2003,
@@ -12309,7 +12285,7 @@
    "hinweis": null
   },
   {
-   "id": "l0468",
+   "id": "l0467",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Freedom",
    "jahr": 2003,
@@ -12333,7 +12309,7 @@
    "hinweis": null
   },
   {
-   "id": "l0469",
+   "id": "l0468",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "God Gave Love to You",
    "jahr": 2003,
@@ -12357,7 +12333,7 @@
    "hinweis": null
   },
   {
-   "id": "l0470",
+   "id": "l0469",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Here We Stand Again (Stay with Me Tonight)",
    "jahr": 2003,
@@ -12381,7 +12357,7 @@
    "hinweis": null
   },
   {
-   "id": "l0471",
+   "id": "l0470",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "How Can We Mend Your Lonely Heart",
    "jahr": 2003,
@@ -12405,7 +12381,7 @@
    "hinweis": null
   },
   {
-   "id": "l0472",
+   "id": "l0471",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "It’s All Over",
    "jahr": 2003,
@@ -12429,7 +12405,7 @@
    "hinweis": null
   },
   {
-   "id": "l0473",
+   "id": "l0472",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Today, Tonight, Tomorrow",
    "jahr": 2003,
@@ -12453,7 +12429,7 @@
    "hinweis": "Fassung von „No Face No Name No Number“"
   },
   {
-   "id": "l0474",
+   "id": "l0473",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Tonight",
    "jahr": 2003,
@@ -12477,7 +12453,7 @@
    "hinweis": null
   },
   {
-   "id": "l0475",
+   "id": "l0474",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "We Are No Heroes",
    "jahr": 2003,
@@ -12501,7 +12477,7 @@
    "hinweis": null
   },
   {
-   "id": "l0476",
+   "id": "l0475",
    "interpret": "Die Paldauer",
    "titel": "Die Liebe bleibt",
    "jahr": 2003,
@@ -12523,7 +12499,7 @@
    "hinweis": "Fassung von „Take Me Tonight“"
   },
   {
-   "id": "l0477",
+   "id": "l0476",
    "interpret": "Henk Damen",
    "titel": "Voor jou",
    "jahr": 2003,
@@ -12545,7 +12521,7 @@
    "hinweis": "Fassung von „Für dich“"
   },
   {
-   "id": "l0478",
+   "id": "l0477",
    "interpret": "Yvonne Catterfeld",
    "titel": "Für dich",
    "jahr": 2003,
@@ -12576,7 +12552,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0479",
+   "id": "l0478",
    "interpret": "Yvonne Catterfeld",
    "titel": "If You",
    "jahr": 2003,
@@ -12600,7 +12576,7 @@
    "hinweis": "Fassung von „Für dich“"
   },
   {
-   "id": "l0480",
+   "id": "l0479",
    "interpret": "Alexander",
    "titel": "Another Heart Is Broken",
    "jahr": 2004,
@@ -12623,7 +12599,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0481",
+   "id": "l0480",
    "interpret": "Alexander",
    "titel": "Behind the Sun",
    "jahr": 2004,
@@ -12650,7 +12626,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“); weitere Charts: AT 15, CH 18"
   },
   {
-   "id": "l0482",
+   "id": "l0481",
    "interpret": "Alexander",
    "titel": "Don’t Be Cool",
    "jahr": 2004,
@@ -12673,7 +12649,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0483",
+   "id": "l0482",
    "interpret": "Alexander",
    "titel": "If I Could Live Forever",
    "jahr": 2004,
@@ -12696,7 +12672,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0484",
+   "id": "l0483",
    "interpret": "Alexander",
    "titel": "Maybe",
    "jahr": 2004,
@@ -12719,7 +12695,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0485",
+   "id": "l0484",
    "interpret": "Alexander",
    "titel": "Why Does It Always Rain on Me",
    "jahr": 2004,
@@ -12742,7 +12718,7 @@
    "hinweis": "bekannt als Alexander Klaws (als „Alexander“)"
   },
   {
-   "id": "l0486",
+   "id": "l0485",
    "interpret": "Alexander Klaws",
    "titel": "Here I Am",
    "jahr": 2004,
@@ -12767,7 +12743,7 @@
    "hinweis": null
   },
   {
-   "id": "l0487",
+   "id": "l0486",
    "interpret": "Alexander Klaws",
    "titel": "Sunshine After the Rain",
    "jahr": 2004,
@@ -12792,7 +12768,7 @@
    "hinweis": "Bohlens genaue Rolle laut Chartübersicht nicht angegeben"
   },
   {
-   "id": "l0488",
+   "id": "l0487",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "A Moment Like Eternity",
    "jahr": 2004,
@@ -12815,7 +12791,7 @@
    "hinweis": null
   },
   {
-   "id": "l0489",
+   "id": "l0488",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Always and Ever",
    "jahr": 2004,
@@ -12838,7 +12814,7 @@
    "hinweis": null
   },
   {
-   "id": "l0490",
+   "id": "l0489",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Call Me",
    "jahr": 2004,
@@ -12861,7 +12837,7 @@
    "hinweis": null
   },
   {
-   "id": "l0491",
+   "id": "l0490",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Celebration",
    "jahr": 2004,
@@ -12884,7 +12860,7 @@
    "hinweis": null
   },
   {
-   "id": "l0492",
+   "id": "l0491",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Come Let’s Have a Party",
    "jahr": 2004,
@@ -12907,7 +12883,7 @@
    "hinweis": null
   },
   {
-   "id": "l0493",
+   "id": "l0492",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Don’t Call It Love",
    "jahr": 2004,
@@ -12930,7 +12906,7 @@
    "hinweis": null
   },
   {
-   "id": "l0494",
+   "id": "l0493",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "How Many Times We’ll Say Goodbye",
    "jahr": 2004,
@@ -12953,7 +12929,7 @@
    "hinweis": null
   },
   {
-   "id": "l0495",
+   "id": "l0494",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Magic of Music",
    "jahr": 2004,
@@ -12976,7 +12952,7 @@
    "hinweis": null
   },
   {
-   "id": "l0496",
+   "id": "l0495",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "We Wanna Share This Moment Together",
    "jahr": 2004,
@@ -12999,7 +12975,7 @@
    "hinweis": null
   },
   {
-   "id": "l0497",
+   "id": "l0496",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Wherever You’ll Go",
    "jahr": 2004,
@@ -13022,7 +12998,7 @@
    "hinweis": null
   },
   {
-   "id": "l0498",
+   "id": "l0497",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "You Will Be a Winner",
    "jahr": 2004,
@@ -13045,7 +13021,7 @@
    "hinweis": null
   },
   {
-   "id": "l0499",
+   "id": "l0498",
    "interpret": "Elli",
    "titel": "This Is My Life",
    "jahr": 2004,
@@ -13074,7 +13050,7 @@
    "hinweis": "bekannt als Elli Erl (als „Elli“); weitere Charts: AT 6, CH 11"
   },
   {
-   "id": "l0500",
+   "id": "l0499",
    "interpret": "Funker Vogt",
    "titel": "You Can Win If You Want",
    "jahr": 2004,
@@ -13096,7 +13072,7 @@
    "hinweis": null
   },
   {
-   "id": "l0501",
+   "id": "l0500",
    "interpret": "P.R. Kantate",
    "titel": "U Me Heart",
    "jahr": 2004,
@@ -13118,7 +13094,7 @@
    "hinweis": "Fassung von „You’re My Heart, You’re My Soul“"
   },
   {
-   "id": "l0502",
+   "id": "l0501",
    "interpret": "Patrick Dewayne",
    "titel": "Gemeinsam",
    "jahr": 2004,
@@ -13141,7 +13117,7 @@
    "hinweis": null
   },
   {
-   "id": "l0503",
+   "id": "l0502",
    "interpret": "Věra Špinarová",
    "titel": "Stůj",
    "jahr": 2004,
@@ -13163,7 +13139,7 @@
    "hinweis": "Fassung von „Stay“"
   },
   {
-   "id": "l0504",
+   "id": "l0503",
    "interpret": "Yvonne Catterfeld",
    "titel": "Du hast mein Herz gebrochen",
    "jahr": 2004,
@@ -13194,7 +13170,7 @@
    "hinweis": "weitere Charts: AT 4, CH 6"
   },
   {
-   "id": "l0505",
+   "id": "l0504",
    "interpret": "Yvonne Catterfeld",
    "titel": "Farben meiner Welt",
    "jahr": 2004,
@@ -13217,7 +13193,7 @@
    "hinweis": null
   },
   {
-   "id": "l0506",
+   "id": "l0505",
    "interpret": "Yvonne Catterfeld",
    "titel": "Fliegen ohne Flügel",
    "jahr": 2004,
@@ -13240,7 +13216,7 @@
    "hinweis": null
   },
   {
-   "id": "l0507",
+   "id": "l0506",
    "interpret": "Yvonne Catterfeld",
    "titel": "Für immer und ewig",
    "jahr": 2004,
@@ -13263,7 +13239,7 @@
    "hinweis": null
   },
   {
-   "id": "l0508",
+   "id": "l0507",
    "interpret": "Yvonne Catterfeld",
    "titel": "Wenn ich",
    "jahr": 2004,
@@ -13286,7 +13262,7 @@
    "hinweis": null
   },
   {
-   "id": "l0509",
+   "id": "l0508",
    "interpret": "C. C. Catch",
    "titel": "Anniversary Mega-Mix",
    "jahr": 2005,
@@ -13308,7 +13284,7 @@
    "hinweis": null
   },
   {
-   "id": "l0510",
+   "id": "l0509",
    "interpret": "Dorthe Kollo",
    "titel": "Der blev koldt i mit hjerte",
    "jahr": 2005,
@@ -13330,7 +13306,7 @@
    "hinweis": "Fassung von „Some Hearts Are Diamonds“"
   },
   {
-   "id": "l0511",
+   "id": "l0510",
    "interpret": "Dorthe Kollo",
    "titel": "For din skyld",
    "jahr": 2005,
@@ -13352,7 +13328,7 @@
    "hinweis": "Fassung von „Für dich“"
   },
   {
-   "id": "l0512",
+   "id": "l0511",
    "interpret": "The Nash",
    "titel": "Get It On",
    "jahr": 2005,
@@ -13374,7 +13350,7 @@
    "hinweis": null
   },
   {
-   "id": "l0513",
+   "id": "l0512",
    "interpret": "Banaroo",
    "titel": "Be My Boyfriend",
    "jahr": 2006,
@@ -13396,7 +13372,7 @@
    "hinweis": null
   },
   {
-   "id": "l0514",
+   "id": "l0513",
    "interpret": "BoA",
    "titel": "Soundscape",
    "jahr": 2006,
@@ -13418,7 +13394,7 @@
    "hinweis": null
   },
   {
-   "id": "l0515",
+   "id": "l0514",
    "interpret": "Dana Winner",
    "titel": "Dat God je liefde schonk",
    "jahr": 2006,
@@ -13440,7 +13416,7 @@
    "hinweis": "Fassung von „God Gave Love to You“"
   },
   {
-   "id": "l0516",
+   "id": "l0515",
    "interpret": "Indiggo",
    "titel": "Be My Boyfriend",
    "jahr": 2006,
@@ -13467,7 +13443,7 @@
    "hinweis": null
   },
   {
-   "id": "l0517",
+   "id": "l0516",
    "interpret": "Indiggo",
    "titel": "I’m Coming",
    "jahr": 2006,
@@ -13490,7 +13466,7 @@
    "hinweis": null
   },
   {
-   "id": "l0518",
+   "id": "l0517",
    "interpret": "Kurt Darren met Nicholis Louw",
    "titel": "Give Me Peace on Earth",
    "jahr": 2006,
@@ -13512,7 +13488,7 @@
    "hinweis": null
   },
   {
-   "id": "l0519",
+   "id": "l0518",
    "interpret": "Leningrad Cowboys",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2006,
@@ -13534,7 +13510,7 @@
    "hinweis": null
   },
   {
-   "id": "l0520",
+   "id": "l0519",
    "interpret": "Mini Stars",
    "titel": "Atlantis taucht unter - Atlantis Is Calling",
    "jahr": 2006,
@@ -13556,7 +13532,7 @@
    "hinweis": "Fassung von „Atlantis Is Calling (S. O. S. for Love)“"
   },
   {
-   "id": "l0521",
+   "id": "l0520",
    "interpret": "Nathalie Tineo",
    "titel": "Bitte, bitte bleib",
    "jahr": 2006,
@@ -13578,7 +13554,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0522",
+   "id": "l0521",
    "interpret": "Nathalie Tineo",
    "titel": "Die Zeit des Glücks",
    "jahr": 2006,
@@ -13600,7 +13576,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0523",
+   "id": "l0522",
    "interpret": "Nathalie Tineo",
    "titel": "Du bist das Meer",
    "jahr": 2006,
@@ -13622,7 +13598,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0524",
+   "id": "l0523",
    "interpret": "Nathalie Tineo",
    "titel": "Engel",
    "jahr": 2006,
@@ -13644,7 +13620,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0525",
+   "id": "l0524",
    "interpret": "Nathalie Tineo",
    "titel": "Ich kann nicht schlafen",
    "jahr": 2006,
@@ -13666,7 +13642,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0526",
+   "id": "l0525",
    "interpret": "Nathalie Tineo",
    "titel": "Ich liebe dich",
    "jahr": 2006,
@@ -13693,7 +13669,7 @@
    "hinweis": null
   },
   {
-   "id": "l0527",
+   "id": "l0526",
    "interpret": "Nathalie Tineo",
    "titel": "Im Schatten des Windes",
    "jahr": 2006,
@@ -13715,7 +13691,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0528",
+   "id": "l0527",
    "interpret": "Nathalie Tineo",
    "titel": "Immer nur dich",
    "jahr": 2006,
@@ -13737,7 +13713,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0529",
+   "id": "l0528",
    "interpret": "Nathalie Tineo",
    "titel": "Liebe bleibt nicht",
    "jahr": 2006,
@@ -13759,7 +13735,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0530",
+   "id": "l0529",
    "interpret": "Nathalie Tineo",
    "titel": "Nebelmond",
    "jahr": 2006,
@@ -13781,7 +13757,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0531",
+   "id": "l0530",
    "interpret": "Nathalie Tineo",
    "titel": "Ohne dich",
    "jahr": 2006,
@@ -13805,7 +13781,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0532",
+   "id": "l0531",
    "interpret": "Nathalie Tineo",
    "titel": "Sei so wie du bist",
    "jahr": 2006,
@@ -13831,7 +13807,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0533",
+   "id": "l0532",
    "interpret": "Nathalie Tineo",
    "titel": "Wie ein Blatt im Wind",
    "jahr": 2006,
@@ -13853,7 +13829,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0534",
+   "id": "l0533",
    "interpret": "Nathalie Tineo",
    "titel": "Wunderland",
    "jahr": 2006,
@@ -13876,7 +13852,7 @@
    "hinweis": null
   },
   {
-   "id": "l0535",
+   "id": "l0534",
    "interpret": "Thomas Anders",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2006,
@@ -13898,7 +13874,7 @@
    "hinweis": null
   },
   {
-   "id": "l0536",
+   "id": "l0535",
    "interpret": "Mark Medlock",
    "titel": "Everytime You Go Away",
    "jahr": 2007,
@@ -13921,7 +13897,7 @@
    "hinweis": null
   },
   {
-   "id": "l0537",
+   "id": "l0536",
    "interpret": "Mark Medlock",
    "titel": "I Miss You",
    "jahr": 2007,
@@ -13944,7 +13920,7 @@
    "hinweis": null
   },
   {
-   "id": "l0538",
+   "id": "l0537",
    "interpret": "Mark Medlock",
    "titel": "If You Just Call Me",
    "jahr": 2007,
@@ -13967,7 +13943,7 @@
    "hinweis": null
   },
   {
-   "id": "l0539",
+   "id": "l0538",
    "interpret": "Mark Medlock",
    "titel": "I’m Just a Dreamer",
    "jahr": 2007,
@@ -13990,7 +13966,7 @@
    "hinweis": null
   },
   {
-   "id": "l0540",
+   "id": "l0539",
    "interpret": "Mark Medlock",
    "titel": "Just Like Heaven",
    "jahr": 2007,
@@ -14013,7 +13989,7 @@
    "hinweis": null
   },
   {
-   "id": "l0541",
+   "id": "l0540",
    "interpret": "Mark Medlock",
    "titel": "Love Is a Game",
    "jahr": 2007,
@@ -14036,7 +14012,7 @@
    "hinweis": null
   },
   {
-   "id": "l0542",
+   "id": "l0541",
    "interpret": "Mark Medlock",
    "titel": "Mr. Lonely",
    "jahr": 2007,
@@ -14059,7 +14035,7 @@
    "hinweis": null
   },
   {
-   "id": "l0543",
+   "id": "l0542",
    "interpret": "Mark Medlock",
    "titel": "Now or Never",
    "jahr": 2007,
@@ -14088,7 +14064,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0544",
+   "id": "l0543",
    "interpret": "Mark Medlock",
    "titel": "Oh Sarah",
    "jahr": 2007,
@@ -14111,7 +14087,7 @@
    "hinweis": null
   },
   {
-   "id": "l0545",
+   "id": "l0544",
    "interpret": "Mark Medlock",
    "titel": "Only a Fool",
    "jahr": 2007,
@@ -14134,7 +14110,7 @@
    "hinweis": null
   },
   {
-   "id": "l0546",
+   "id": "l0545",
    "interpret": "Mark Medlock",
    "titel": "Relax Your Heart",
    "jahr": 2007,
@@ -14157,7 +14133,7 @@
    "hinweis": null
   },
   {
-   "id": "l0547",
+   "id": "l0546",
    "interpret": "Mark Medlock",
    "titel": "Sad Sad Story",
    "jahr": 2007,
@@ -14180,7 +14156,7 @@
    "hinweis": null
   },
   {
-   "id": "l0548",
+   "id": "l0547",
    "interpret": "Mark Medlock",
    "titel": "Seven Days",
    "jahr": 2007,
@@ -14203,7 +14179,7 @@
    "hinweis": null
   },
   {
-   "id": "l0549",
+   "id": "l0548",
    "interpret": "Mark Medlock",
    "titel": "Summer Groove Medley",
    "jahr": 2007,
@@ -14226,7 +14202,7 @@
    "hinweis": null
   },
   {
-   "id": "l0550",
+   "id": "l0549",
    "interpret": "Mark Medlock",
    "titel": "Why This Kiss",
    "jahr": 2007,
@@ -14249,7 +14225,7 @@
    "hinweis": null
   },
   {
-   "id": "l0551",
+   "id": "l0550",
    "interpret": "Mark Medlock",
    "titel": "You Are So Beautiful",
    "jahr": 2007,
@@ -14272,7 +14248,7 @@
    "hinweis": null
   },
   {
-   "id": "l0552",
+   "id": "l0551",
    "interpret": "Mark Medlock",
    "titel": "You Can Get It",
    "jahr": 2007,
@@ -14301,7 +14277,7 @@
    "hinweis": "weitere Charts: AT 3, CH 3"
   },
   {
-   "id": "l0553",
+   "id": "l0552",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Don’t Worry",
    "jahr": 2007,
@@ -14324,7 +14300,7 @@
    "hinweis": null
   },
   {
-   "id": "l0554",
+   "id": "l0553",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Feels Like the First Time",
    "jahr": 2007,
@@ -14347,7 +14323,7 @@
    "hinweis": null
   },
   {
-   "id": "l0555",
+   "id": "l0554",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Fly with Me",
    "jahr": 2007,
@@ -14370,7 +14346,7 @@
    "hinweis": null
   },
   {
-   "id": "l0556",
+   "id": "l0555",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Get Out of My Bed",
    "jahr": 2007,
@@ -14393,7 +14369,7 @@
    "hinweis": null
   },
   {
-   "id": "l0557",
+   "id": "l0556",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "I Can’t Forget This Night",
    "jahr": 2007,
@@ -14416,7 +14392,7 @@
    "hinweis": null
   },
   {
-   "id": "l0558",
+   "id": "l0557",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "I’m Still Here",
    "jahr": 2007,
@@ -14439,7 +14415,7 @@
    "hinweis": null
   },
   {
-   "id": "l0559",
+   "id": "l0558",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Love Is Beautiful",
    "jahr": 2007,
@@ -14462,7 +14438,7 @@
    "hinweis": null
   },
   {
-   "id": "l0560",
+   "id": "l0559",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Moment of My Life",
    "jahr": 2007,
@@ -14485,7 +14461,7 @@
    "hinweis": null
   },
   {
-   "id": "l0561",
+   "id": "l0560",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Only Forever",
    "jahr": 2007,
@@ -14508,7 +14484,7 @@
    "hinweis": null
   },
   {
-   "id": "l0562",
+   "id": "l0561",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Part Time Lover",
    "jahr": 2007,
@@ -14531,7 +14507,7 @@
    "hinweis": null
   },
   {
-   "id": "l0563",
+   "id": "l0562",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Sing Halleluja",
    "jahr": 2007,
@@ -14554,7 +14530,7 @@
    "hinweis": null
   },
   {
-   "id": "l0564",
+   "id": "l0563",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Unbelievable",
    "jahr": 2007,
@@ -14583,7 +14559,7 @@
    "hinweis": "weitere Charts: AT 19, CH 27"
   },
   {
-   "id": "l0565",
+   "id": "l0564",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "When You Close Your Eyes",
    "jahr": 2007,
@@ -14606,7 +14582,7 @@
    "hinweis": null
   },
   {
-   "id": "l0566",
+   "id": "l0565",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Will This Dream Survive",
    "jahr": 2007,
@@ -14629,7 +14605,7 @@
    "hinweis": null
   },
   {
-   "id": "l0567",
+   "id": "l0566",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "Wonderful Girl",
    "jahr": 2007,
@@ -14652,7 +14628,7 @@
    "hinweis": null
   },
   {
-   "id": "l0568",
+   "id": "l0567",
    "interpret": "Mark Medlock / Dieter Bohlen",
    "titel": "You Can Get It",
    "jahr": 2007,
@@ -14681,7 +14657,7 @@
    "hinweis": "weitere Charts: AT 3, CH 3"
   },
   {
-   "id": "l0569",
+   "id": "l0568",
    "interpret": "Ricardo Marinello",
    "titel": "Come Fly with Me (vola con me)",
    "jahr": 2007,
@@ -14703,7 +14679,7 @@
    "hinweis": "Pseudonym: Marcel Mardello, Fabricio Bastino"
   },
   {
-   "id": "l0570",
+   "id": "l0569",
    "interpret": "Ricardo Marinello",
    "titel": "Everytime I Touch You",
    "jahr": 2007,
@@ -14725,7 +14701,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0571",
+   "id": "l0570",
    "interpret": "Ricardo Marinello",
    "titel": "How Can I Live Without Your Love",
    "jahr": 2007,
@@ -14747,7 +14723,7 @@
    "hinweis": "Pseudonym: Fabricio Bastino"
   },
   {
-   "id": "l0572",
+   "id": "l0571",
    "interpret": "Ricardo Marinello",
    "titel": "I Can’t Forget the Moment",
    "jahr": 2007,
@@ -14769,7 +14745,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0573",
+   "id": "l0572",
    "interpret": "Ricardo Marinello",
    "titel": "It’s Christmas Time",
    "jahr": 2007,
@@ -14791,7 +14767,7 @@
    "hinweis": "Pseudonym: Marcel Mardello"
   },
   {
-   "id": "l0574",
+   "id": "l0573",
    "interpret": "Ricardo Marinello",
    "titel": "Somewhere in My Heart",
    "jahr": 2007,
@@ -14813,7 +14789,7 @@
    "hinweis": "Pseudonym: Fabricio Bastino"
   },
   {
-   "id": "l0575",
+   "id": "l0574",
    "interpret": "Soraya Arnelas",
    "titel": "Soul Survivor",
    "jahr": 2007,
@@ -14835,7 +14811,7 @@
    "hinweis": null
   },
   {
-   "id": "l0576",
+   "id": "l0575",
    "interpret": "Soraya Arnelas",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2007,
@@ -14857,7 +14833,7 @@
    "hinweis": null
   },
   {
-   "id": "l0577",
+   "id": "l0576",
    "interpret": "Zoe Straub",
    "titel": "Engel ohne Flügel",
    "jahr": 2007,
@@ -14879,7 +14855,7 @@
    "hinweis": "Fassung von „Now or Never“"
   },
   {
-   "id": "l0578",
+   "id": "l0577",
    "interpret": "beFour",
    "titel": "Crying Heart",
    "jahr": 2007,
@@ -14901,7 +14877,7 @@
    "hinweis": null
   },
   {
-   "id": "l0579",
+   "id": "l0578",
    "interpret": "Benjamin Herd, Collins Owusu & Jermaine Alford",
    "titel": "Wonderful",
    "jahr": 2008,
@@ -14924,7 +14900,7 @@
    "hinweis": "Pseudonym: Marcel Mardello (Autor)"
   },
   {
-   "id": "l0580",
+   "id": "l0579",
    "interpret": "DJ Ötzi",
    "titel": "Noch in 100.000 Jahren",
    "jahr": 2008,
@@ -14949,7 +14925,7 @@
    "hinweis": "deutsche Fassung von „In 100 Years …“ (Modern Talking) – aus Wissen, nicht geprüft"
   },
   {
-   "id": "l0581",
+   "id": "l0580",
    "interpret": "DJ Ötzi",
    "titel": "Noch in hunderttausend Jahren",
    "jahr": 2008,
@@ -14971,7 +14947,7 @@
    "hinweis": null
   },
   {
-   "id": "l0582",
+   "id": "l0581",
    "interpret": "Das Bo",
    "titel": "Dumm aber schlau",
    "jahr": 2008,
@@ -14997,7 +14973,7 @@
    "hinweis": "weitere Charts: AT 61"
   },
   {
-   "id": "l0583",
+   "id": "l0582",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "All for One",
    "jahr": 2008,
@@ -15020,7 +14996,7 @@
    "hinweis": "Pseudonym: Jennifer Blake (Autor)"
   },
   {
-   "id": "l0584",
+   "id": "l0583",
    "interpret": "Deutschland sucht den Superstar",
    "titel": "Fly Alone",
    "jahr": 2008,
@@ -15043,7 +15019,7 @@
    "hinweis": "Pseudonym: Jennifer Blake (Autor)"
   },
   {
-   "id": "l0585",
+   "id": "l0584",
    "interpret": "Linda Teodosiu & Monika Ivkic",
    "titel": "Don’t Give It Up",
    "jahr": 2008,
@@ -15066,7 +15042,7 @@
    "hinweis": "Pseudonym: Howard Houston (Autor)"
   },
   {
-   "id": "l0586",
+   "id": "l0585",
    "interpret": "Linda Teodosiu & Sahra Drone & Rania Zeriri",
    "titel": "You Better Stop",
    "jahr": 2008,
@@ -15089,7 +15065,7 @@
    "hinweis": "Pseudonym: Jennifer Blake (Autor)"
   },
   {
-   "id": "l0587",
+   "id": "l0586",
    "interpret": "Mark Medlock",
    "titel": "Can I Hold You",
    "jahr": 2008,
@@ -15112,7 +15088,7 @@
    "hinweis": null
   },
   {
-   "id": "l0588",
+   "id": "l0587",
    "interpret": "Mark Medlock",
    "titel": "Can’t Change Lovers",
    "jahr": 2008,
@@ -15135,7 +15111,7 @@
    "hinweis": null
   },
   {
-   "id": "l0589",
+   "id": "l0588",
    "interpret": "Mark Medlock",
    "titel": "Every Heart Is Beating",
    "jahr": 2008,
@@ -15158,7 +15134,7 @@
    "hinweis": null
   },
   {
-   "id": "l0590",
+   "id": "l0589",
    "interpret": "Mark Medlock",
    "titel": "Gimme a Chance",
    "jahr": 2008,
@@ -15181,7 +15157,7 @@
    "hinweis": null
   },
   {
-   "id": "l0591",
+   "id": "l0590",
    "interpret": "Mark Medlock",
    "titel": "Heaven Is for Everyone",
    "jahr": 2008,
@@ -15204,7 +15180,7 @@
    "hinweis": null
   },
   {
-   "id": "l0592",
+   "id": "l0591",
    "interpret": "Mark Medlock",
    "titel": "If I Can’t Have Your Love",
    "jahr": 2008,
@@ -15227,7 +15203,7 @@
    "hinweis": null
   },
   {
-   "id": "l0593",
+   "id": "l0592",
    "interpret": "Mark Medlock",
    "titel": "If I Could Fly",
    "jahr": 2008,
@@ -15250,7 +15226,7 @@
    "hinweis": null
   },
   {
-   "id": "l0594",
+   "id": "l0593",
    "interpret": "Mark Medlock",
    "titel": "If Your Heart Is Crying",
    "jahr": 2008,
@@ -15273,7 +15249,7 @@
    "hinweis": null
   },
   {
-   "id": "l0595",
+   "id": "l0594",
    "interpret": "Mark Medlock",
    "titel": "Never Let You Go",
    "jahr": 2008,
@@ -15296,7 +15272,7 @@
    "hinweis": null
   },
   {
-   "id": "l0596",
+   "id": "l0595",
    "interpret": "Mark Medlock",
    "titel": "Over You",
    "jahr": 2008,
@@ -15319,7 +15295,7 @@
    "hinweis": null
   },
   {
-   "id": "l0597",
+   "id": "l0596",
    "interpret": "Mark Medlock",
    "titel": "She Walks Like an Angel",
    "jahr": 2008,
@@ -15342,7 +15318,7 @@
    "hinweis": null
   },
   {
-   "id": "l0598",
+   "id": "l0597",
    "interpret": "Mark Medlock",
    "titel": "Stop It",
    "jahr": 2008,
@@ -15365,7 +15341,7 @@
    "hinweis": null
   },
   {
-   "id": "l0599",
+   "id": "l0598",
    "interpret": "Mark Medlock",
    "titel": "Summer Love",
    "jahr": 2008,
@@ -15394,7 +15370,7 @@
    "hinweis": "weitere Charts: AT 4, CH 14"
   },
   {
-   "id": "l0600",
+   "id": "l0599",
    "interpret": "Mark Medlock",
    "titel": "You Can Get Summer Love If You Try",
    "jahr": 2008,
@@ -15417,7 +15393,7 @@
    "hinweis": null
   },
   {
-   "id": "l0601",
+   "id": "l0600",
    "interpret": "Michael Hirte",
    "titel": "We Have a Dream",
    "jahr": 2008,
@@ -15439,7 +15415,7 @@
    "hinweis": null
   },
   {
-   "id": "l0602",
+   "id": "l0601",
    "interpret": "Monika Ivkic & Jermaine Alford",
    "titel": "I Can’t Believe",
    "jahr": 2008,
@@ -15462,7 +15438,7 @@
    "hinweis": "Pseudonym: Dee Bass (Autor)"
   },
   {
-   "id": "l0603",
+   "id": "l0602",
    "interpret": "Oliver Lukas",
    "titel": "Leb Dein’ Traum",
    "jahr": 2008,
@@ -15484,7 +15460,7 @@
    "hinweis": null
   },
   {
-   "id": "l0604",
+   "id": "l0603",
    "interpret": "Oliver Lukas",
    "titel": "Mondenschein in St. Juan",
    "jahr": 2008,
@@ -15506,7 +15482,7 @@
    "hinweis": null
   },
   {
-   "id": "l0605",
+   "id": "l0604",
    "interpret": "Oliver Lukas",
    "titel": "Noch in hunderttausend Jahren",
    "jahr": 2008,
@@ -15528,7 +15504,7 @@
    "hinweis": null
   },
   {
-   "id": "l0606",
+   "id": "l0605",
    "interpret": "Oliver Lukas",
    "titel": "Saint Tropez",
    "jahr": 2008,
@@ -15550,7 +15526,7 @@
    "hinweis": "Fassung von „Don’t Let It Get You Down“"
   },
   {
-   "id": "l0607",
+   "id": "l0606",
    "interpret": "Rania Zeriri & Linda Teodosiu",
    "titel": "Don’t Bring Me Down",
    "jahr": 2008,
@@ -15573,7 +15549,7 @@
    "hinweis": "Pseudonym: Dee Bass (Autor)"
   },
   {
-   "id": "l0608",
+   "id": "l0607",
    "interpret": "Sahra Drone & Monika Ivkic",
    "titel": "Behind the Rain",
    "jahr": 2008,
@@ -15596,7 +15572,7 @@
    "hinweis": "Pseudonym: Jennifer Blake (Autor)"
   },
   {
-   "id": "l0609",
+   "id": "l0608",
    "interpret": "Stella Salato & Fady Maalouf",
    "titel": "I Can’t Smile Without You",
    "jahr": 2008,
@@ -15619,7 +15595,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0610",
+   "id": "l0609",
    "interpret": "Stella Salato & Jermaine Alford",
    "titel": "Never Ever Let You Go",
    "jahr": 2008,
@@ -15642,7 +15618,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0611",
+   "id": "l0610",
    "interpret": "Talking System",
    "titel": "Six Years – Six Nights",
    "jahr": 2008,
@@ -15664,7 +15640,7 @@
    "hinweis": null
   },
   {
-   "id": "l0612",
+   "id": "l0611",
    "interpret": "Thomas Godoj & Benjamin Herd",
    "titel": "Alone Again",
    "jahr": 2008,
@@ -15687,7 +15663,7 @@
    "hinweis": "Pseudonym: Howard Houston (Autor)"
   },
   {
-   "id": "l0613",
+   "id": "l0612",
    "interpret": "Thomas Godoj & Collins Owusu",
    "titel": "No More Goodbyes",
    "jahr": 2008,
@@ -15710,7 +15686,7 @@
    "hinweis": "Pseudonym: Fabricio Bastino (Autor)"
   },
   {
-   "id": "l0614",
+   "id": "l0613",
    "interpret": "Thomas Godoj & Fady Maalouf",
    "titel": "Sad Eyes",
    "jahr": 2008,
@@ -15733,7 +15709,7 @@
    "hinweis": "Pseudonym: Joseph Cooley (Autor)"
   },
   {
-   "id": "l0615",
+   "id": "l0614",
    "interpret": "Christoff",
    "titel": "In 100 000 jaren",
    "jahr": 2009,
@@ -15755,7 +15731,7 @@
    "hinweis": "Fassung von „Noch in hunderttausend Jahren“"
   },
   {
-   "id": "l0616",
+   "id": "l0615",
    "interpret": "Daniel Schuhmacher",
    "titel": "Anything but Love",
    "jahr": 2009,
@@ -15783,7 +15759,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0617",
+   "id": "l0616",
    "interpret": "Daniel Schuhmacher",
    "titel": "Cause It’s Over",
    "jahr": 2009,
@@ -15805,7 +15781,7 @@
    "hinweis": null
   },
   {
-   "id": "l0618",
+   "id": "l0617",
    "interpret": "Daniel Schuhmacher",
    "titel": "Emily",
    "jahr": 2009,
@@ -15827,7 +15803,7 @@
    "hinweis": null
   },
   {
-   "id": "l0619",
+   "id": "l0618",
    "interpret": "Daniel Schuhmacher",
    "titel": "How Can I Be Sure",
    "jahr": 2009,
@@ -15849,7 +15825,7 @@
    "hinweis": null
   },
   {
-   "id": "l0620",
+   "id": "l0619",
    "interpret": "Daniel Schuhmacher",
    "titel": "I Love Your Smile",
    "jahr": 2009,
@@ -15871,7 +15847,7 @@
    "hinweis": null
   },
   {
-   "id": "l0621",
+   "id": "l0620",
    "interpret": "Daniel Schuhmacher",
    "titel": "It’s a Lonely Night",
    "jahr": 2009,
@@ -15893,7 +15869,7 @@
    "hinweis": null
   },
   {
-   "id": "l0622",
+   "id": "l0621",
    "interpret": "Daniel Schuhmacher",
    "titel": "Nothing’s Gonna Change It",
    "jahr": 2009,
@@ -15915,7 +15891,7 @@
    "hinweis": null
   },
   {
-   "id": "l0623",
+   "id": "l0622",
    "interpret": "Daniel Schuhmacher",
    "titel": "Please Stay Tonight",
    "jahr": 2009,
@@ -15937,7 +15913,7 @@
    "hinweis": null
   },
   {
-   "id": "l0624",
+   "id": "l0623",
    "interpret": "Daniel Schuhmacher",
    "titel": "Take Me to the Clouds",
    "jahr": 2009,
@@ -15959,7 +15935,7 @@
    "hinweis": null
   },
   {
-   "id": "l0625",
+   "id": "l0624",
    "interpret": "Daniel Schuhmacher",
    "titel": "Why",
    "jahr": 2009,
@@ -15981,7 +15957,7 @@
    "hinweis": null
   },
   {
-   "id": "l0626",
+   "id": "l0625",
    "interpret": "Daniel Schuhmacher with Sarah Kreuz",
    "titel": "Anything But Love",
    "jahr": 2009,
@@ -16007,7 +15983,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0627",
+   "id": "l0626",
    "interpret": "Mark Medlock",
    "titel": "Baby Blue",
    "jahr": 2009,
@@ -16036,7 +16012,7 @@
    "hinweis": "weitere Charts: AT 34"
   },
   {
-   "id": "l0628",
+   "id": "l0627",
    "interpret": "Mark Medlock",
    "titel": "Copacabana",
    "jahr": 2009,
@@ -16059,7 +16035,7 @@
    "hinweis": null
   },
   {
-   "id": "l0629",
+   "id": "l0628",
    "interpret": "Mark Medlock",
    "titel": "Forever",
    "jahr": 2009,
@@ -16082,7 +16058,7 @@
    "hinweis": null
   },
   {
-   "id": "l0630",
+   "id": "l0629",
    "interpret": "Mark Medlock",
    "titel": "Forgive Me",
    "jahr": 2009,
@@ -16105,7 +16081,7 @@
    "hinweis": null
   },
   {
-   "id": "l0631",
+   "id": "l0630",
    "interpret": "Mark Medlock",
    "titel": "Heart to Heart",
    "jahr": 2009,
@@ -16128,7 +16104,7 @@
    "hinweis": null
   },
   {
-   "id": "l0632",
+   "id": "l0631",
    "interpret": "Mark Medlock",
    "titel": "Last Summer",
    "jahr": 2009,
@@ -16151,7 +16127,7 @@
    "hinweis": null
   },
   {
-   "id": "l0633",
+   "id": "l0632",
    "interpret": "Mark Medlock",
    "titel": "Mamacita",
    "jahr": 2009,
@@ -16180,7 +16156,7 @@
    "hinweis": "weitere Charts: AT 4, CH 17"
   },
   {
-   "id": "l0634",
+   "id": "l0633",
    "interpret": "Mark Medlock",
    "titel": "Put a Smile on Your Face",
    "jahr": 2009,
@@ -16203,7 +16179,7 @@
    "hinweis": null
   },
   {
-   "id": "l0635",
+   "id": "l0634",
    "interpret": "Mark Medlock",
    "titel": "Que sera",
    "jahr": 2009,
@@ -16226,7 +16202,7 @@
    "hinweis": null
   },
   {
-   "id": "l0636",
+   "id": "l0635",
    "interpret": "Mark Medlock",
    "titel": "Reach for the Stars",
    "jahr": 2009,
@@ -16249,7 +16225,7 @@
    "hinweis": null
   },
   {
-   "id": "l0637",
+   "id": "l0636",
    "interpret": "Mark Medlock",
    "titel": "Second Chance",
    "jahr": 2009,
@@ -16272,7 +16248,7 @@
    "hinweis": null
   },
   {
-   "id": "l0638",
+   "id": "l0637",
    "interpret": "Mark Medlock",
    "titel": "Summer-Hit-Medley",
    "jahr": 2009,
@@ -16295,7 +16271,7 @@
    "hinweis": null
   },
   {
-   "id": "l0639",
+   "id": "l0638",
    "interpret": "Mark Medlock",
    "titel": "Why Can’t We Live Together",
    "jahr": 2009,
@@ -16318,7 +16294,7 @@
    "hinweis": null
   },
   {
-   "id": "l0640",
+   "id": "l0639",
    "interpret": "Mark Medlock",
    "titel": "Wild Wild World",
    "jahr": 2009,
@@ -16341,7 +16317,7 @@
    "hinweis": null
   },
   {
-   "id": "l0641",
+   "id": "l0640",
    "interpret": "Udo Wenders",
    "titel": "Hol mich zurück, I’m Sorry",
    "jahr": 2009,
@@ -16363,7 +16339,7 @@
    "hinweis": "Fassung von „Lisa Said…“"
   },
   {
-   "id": "l0642",
+   "id": "l0641",
    "interpret": "Andrea Berg",
    "titel": "Diese Träne",
    "jahr": 2010,
@@ -16390,7 +16366,7 @@
    "hinweis": null
   },
   {
-   "id": "l0643",
+   "id": "l0642",
    "interpret": "Andrea Berg",
    "titel": "Du kannst noch nicht mal richtig lügen",
    "jahr": 2010,
@@ -16421,7 +16397,7 @@
    "hinweis": "weitere Charts: AT 73"
   },
   {
-   "id": "l0644",
+   "id": "l0643",
    "interpret": "Andrea Berg",
    "titel": "Endlich Du",
    "jahr": 2010,
@@ -16447,7 +16423,7 @@
    "hinweis": null
   },
   {
-   "id": "l0645",
+   "id": "l0644",
    "interpret": "Andrea Berg",
    "titel": "Halt mein Herz in der Hand",
    "jahr": 2010,
@@ -16473,7 +16449,7 @@
    "hinweis": "Fassung von „I Can’t Smile Without You“"
   },
   {
-   "id": "l0646",
+   "id": "l0645",
    "interpret": "Andrea Berg",
    "titel": "Ich halt die Erde an",
    "jahr": 2010,
@@ -16495,7 +16471,7 @@
    "hinweis": null
   },
   {
-   "id": "l0647",
+   "id": "l0646",
    "interpret": "Andrea Berg",
    "titel": "Ich liebe dich",
    "jahr": 2010,
@@ -16519,7 +16495,7 @@
    "hinweis": null
   },
   {
-   "id": "l0648",
+   "id": "l0647",
    "interpret": "Andrea Berg",
    "titel": "Ich werde wieder tanzen geh’n",
    "jahr": 2010,
@@ -16545,7 +16521,7 @@
    "hinweis": null
   },
   {
-   "id": "l0649",
+   "id": "l0648",
    "interpret": "Andrea Berg",
    "titel": "Nein!",
    "jahr": 2010,
@@ -16571,7 +16547,7 @@
    "hinweis": null
   },
   {
-   "id": "l0650",
+   "id": "l0649",
    "interpret": "Andrea Berg",
    "titel": "Sag mir doch",
    "jahr": 2010,
@@ -16597,7 +16573,7 @@
    "hinweis": null
   },
   {
-   "id": "l0651",
+   "id": "l0650",
    "interpret": "Andrea Berg",
    "titel": "Schenk mir einen Stern",
    "jahr": 2010,
@@ -16623,7 +16599,7 @@
    "hinweis": null
   },
   {
-   "id": "l0652",
+   "id": "l0651",
    "interpret": "Andrea Berg",
    "titel": "Schwerelos",
    "jahr": 2010,
@@ -16649,7 +16625,7 @@
    "hinweis": null
   },
   {
-   "id": "l0653",
+   "id": "l0652",
    "interpret": "Andrea Berg",
    "titel": "Wer einmal lügt",
    "jahr": 2010,
@@ -16675,7 +16651,7 @@
    "hinweis": null
   },
   {
-   "id": "l0654",
+   "id": "l0653",
    "interpret": "Andrea Berg",
    "titel": "Zum Teufel mit der Einsamkeit",
    "jahr": 2010,
@@ -16701,7 +16677,7 @@
    "hinweis": null
   },
   {
-   "id": "l0655",
+   "id": "l0654",
    "interpret": "Dennie Christian",
    "titel": "Mamacita",
    "jahr": 2010,
@@ -16723,7 +16699,7 @@
    "hinweis": null
   },
   {
-   "id": "l0656",
+   "id": "l0655",
    "interpret": "Karlien van Jaarsveld",
    "titel": "Soos jy dit doen",
    "jahr": 2010,
@@ -16745,7 +16721,7 @@
    "hinweis": "Fassung von „Nothing’s Gonna Change It“"
   },
   {
-   "id": "l0657",
+   "id": "l0656",
    "interpret": "Mark Ashley",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2010,
@@ -16767,7 +16743,7 @@
    "hinweis": null
   },
   {
-   "id": "l0658",
+   "id": "l0657",
    "interpret": "Mark Medlock",
    "titel": "Back in My Arms",
    "jahr": 2010,
@@ -16790,7 +16766,7 @@
    "hinweis": null
   },
   {
-   "id": "l0659",
+   "id": "l0658",
    "interpret": "Mark Medlock",
    "titel": "Cry",
    "jahr": 2010,
@@ -16813,7 +16789,7 @@
    "hinweis": null
   },
   {
-   "id": "l0660",
+   "id": "l0659",
    "interpret": "Mark Medlock",
    "titel": "Hungry for Your Love",
    "jahr": 2010,
@@ -16836,7 +16812,7 @@
    "hinweis": null
   },
   {
-   "id": "l0661",
+   "id": "l0660",
    "interpret": "Mark Medlock",
    "titel": "If You Wanna Be Rich",
    "jahr": 2010,
@@ -16859,7 +16835,7 @@
    "hinweis": null
   },
   {
-   "id": "l0662",
+   "id": "l0661",
    "interpret": "Mark Medlock",
    "titel": "Jerome Jerome",
    "jahr": 2010,
@@ -16882,7 +16858,7 @@
    "hinweis": null
   },
   {
-   "id": "l0663",
+   "id": "l0662",
    "interpret": "Mark Medlock",
    "titel": "Maria Maria",
    "jahr": 2010,
@@ -16909,7 +16885,7 @@
    "hinweis": null
   },
   {
-   "id": "l0664",
+   "id": "l0663",
    "interpret": "Mark Medlock",
    "titel": "Mr. Love",
    "jahr": 2010,
@@ -16932,7 +16908,7 @@
    "hinweis": null
   },
   {
-   "id": "l0665",
+   "id": "l0664",
    "interpret": "Mark Medlock",
    "titel": "Not Over",
    "jahr": 2010,
@@ -16955,7 +16931,7 @@
    "hinweis": null
   },
   {
-   "id": "l0666",
+   "id": "l0665",
    "interpret": "Mark Medlock",
    "titel": "Real Love",
    "jahr": 2010,
@@ -16984,7 +16960,7 @@
    "hinweis": "weitere Charts: AT 13, CH 54"
   },
   {
-   "id": "l0667",
+   "id": "l0666",
    "interpret": "Mark Medlock",
    "titel": "Stay with You",
    "jahr": 2010,
@@ -17007,7 +16983,7 @@
    "hinweis": null
   },
   {
-   "id": "l0668",
+   "id": "l0667",
    "interpret": "Mark Medlock",
    "titel": "This Is Love",
    "jahr": 2010,
@@ -17030,7 +17006,7 @@
    "hinweis": null
   },
   {
-   "id": "l0669",
+   "id": "l0668",
    "interpret": "Mark Medlock",
    "titel": "Trouble",
    "jahr": 2010,
@@ -17053,7 +17029,7 @@
    "hinweis": null
   },
   {
-   "id": "l0670",
+   "id": "l0669",
    "interpret": "Mehrzad Marashi",
    "titel": "As Long As You Love Me",
    "jahr": 2010,
@@ -17076,7 +17052,7 @@
    "hinweis": null
   },
   {
-   "id": "l0671",
+   "id": "l0670",
    "interpret": "Mehrzad Marashi",
    "titel": "Don’t Believe",
    "jahr": 2010,
@@ -17105,7 +17081,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0672",
+   "id": "l0671",
    "interpret": "Mehrzad Marashi",
    "titel": "Everytime You Go Away",
    "jahr": 2010,
@@ -17128,7 +17104,7 @@
    "hinweis": null
   },
   {
-   "id": "l0673",
+   "id": "l0672",
    "interpret": "Mehrzad Marashi",
    "titel": "Here I Stand",
    "jahr": 2010,
@@ -17151,7 +17127,7 @@
    "hinweis": null
   },
   {
-   "id": "l0674",
+   "id": "l0673",
    "interpret": "Mehrzad Marashi",
    "titel": "I Love You",
    "jahr": 2010,
@@ -17174,7 +17150,7 @@
    "hinweis": "Fassung von „Ich liebe dich“"
   },
   {
-   "id": "l0675",
+   "id": "l0674",
    "interpret": "Mehrzad Marashi",
    "titel": "Please Don’t Go",
    "jahr": 2010,
@@ -17197,7 +17173,7 @@
    "hinweis": null
   },
   {
-   "id": "l0676",
+   "id": "l0675",
    "interpret": "Mehrzad Marashi",
    "titel": "Roodie Roodie",
    "jahr": 2010,
@@ -17220,7 +17196,7 @@
    "hinweis": null
   },
   {
-   "id": "l0677",
+   "id": "l0676",
    "interpret": "Mehrzad Marashi",
    "titel": "Saturday Night",
    "jahr": 2010,
@@ -17243,7 +17219,7 @@
    "hinweis": null
   },
   {
-   "id": "l0678",
+   "id": "l0677",
    "interpret": "Mehrzad Marashi",
    "titel": "You and I",
    "jahr": 2010,
@@ -17266,7 +17242,7 @@
    "hinweis": null
   },
   {
-   "id": "l0679",
+   "id": "l0678",
    "interpret": "Mehrzad Marashi",
    "titel": "You’re My Heart",
    "jahr": 2010,
@@ -17289,7 +17265,7 @@
    "hinweis": null
   },
   {
-   "id": "l0680",
+   "id": "l0679",
    "interpret": "Mehrzad Marashi",
    "titel": "You’re the One",
    "jahr": 2010,
@@ -17312,7 +17288,7 @@
    "hinweis": null
   },
   {
-   "id": "l0681",
+   "id": "l0680",
    "interpret": "Mehrzad Marashi / Mark Medlock",
    "titel": "Sweat (A La La La La Long)",
    "jahr": 2010,
@@ -17338,7 +17314,7 @@
    "hinweis": "weitere Charts: AT 7, CH 16"
   },
   {
-   "id": "l0682",
+   "id": "l0681",
    "interpret": "Nic",
    "titel": "Ich bin stark, nur mit dir",
    "jahr": 2010,
@@ -17360,7 +17336,7 @@
    "hinweis": "Fassung von „You’re My Heart, You’re My Soul“"
   },
   {
-   "id": "l0683",
+   "id": "l0682",
    "interpret": "Adoro",
    "titel": "Für dich",
    "jahr": 2011,
@@ -17382,7 +17358,7 @@
    "hinweis": null
   },
   {
-   "id": "l0684",
+   "id": "l0683",
    "interpret": "Andrea Berg",
    "titel": "Atemlos",
    "jahr": 2011,
@@ -17405,7 +17381,7 @@
    "hinweis": null
   },
   {
-   "id": "l0685",
+   "id": "l0684",
    "interpret": "Andrea Berg",
    "titel": "Brennendes Herz",
    "jahr": 2011,
@@ -17431,7 +17407,7 @@
    "hinweis": null
   },
   {
-   "id": "l0686",
+   "id": "l0685",
    "interpret": "Andrea Berg",
    "titel": "Das kann kein Zufall sein",
    "jahr": 2011,
@@ -17454,7 +17430,7 @@
    "hinweis": "Fassung von „Call My Name“"
   },
   {
-   "id": "l0687",
+   "id": "l0686",
    "interpret": "Andrea Berg",
    "titel": "Dein Engel",
    "jahr": 2011,
@@ -17480,7 +17456,7 @@
    "hinweis": null
   },
   {
-   "id": "l0688",
+   "id": "l0687",
    "interpret": "Andrea Berg",
    "titel": "Du bist gegangen",
    "jahr": 2011,
@@ -17506,7 +17482,7 @@
    "hinweis": null
   },
   {
-   "id": "l0689",
+   "id": "l0688",
    "interpret": "Andrea Berg",
    "titel": "Einmal Himmel und zurück",
    "jahr": 2011,
@@ -17533,7 +17509,7 @@
    "hinweis": null
   },
   {
-   "id": "l0690",
+   "id": "l0689",
    "interpret": "Andrea Berg",
    "titel": "Flieg mit mir fort",
    "jahr": 2011,
@@ -17560,7 +17536,7 @@
    "hinweis": null
   },
   {
-   "id": "l0691",
+   "id": "l0690",
    "interpret": "Andrea Berg",
    "titel": "Für immer und ewig",
    "jahr": 2011,
@@ -17583,7 +17559,7 @@
    "hinweis": null
   },
   {
-   "id": "l0692",
+   "id": "l0691",
    "interpret": "Andrea Berg",
    "titel": "Guten Abend, gut’ Nacht",
    "jahr": 2011,
@@ -17605,7 +17581,7 @@
    "hinweis": null
   },
   {
-   "id": "l0693",
+   "id": "l0692",
    "interpret": "Andrea Berg",
    "titel": "Herztattoo",
    "jahr": 2011,
@@ -17631,7 +17607,7 @@
    "hinweis": null
   },
   {
-   "id": "l0694",
+   "id": "l0693",
    "interpret": "Andrea Berg",
    "titel": "Ich hab Dich im Gefühl",
    "jahr": 2011,
@@ -17653,7 +17629,7 @@
    "hinweis": null
   },
   {
-   "id": "l0695",
+   "id": "l0694",
    "interpret": "Andrea Berg",
    "titel": "Ich lieb dich viel zu sehr",
    "jahr": 2011,
@@ -17676,7 +17652,7 @@
    "hinweis": null
   },
   {
-   "id": "l0696",
+   "id": "l0695",
    "interpret": "Andrea Berg",
    "titel": "Ich schieß dich auf den Mond",
    "jahr": 2011,
@@ -17702,7 +17678,7 @@
    "hinweis": null
   },
   {
-   "id": "l0697",
+   "id": "l0696",
    "interpret": "Andrea Berg",
    "titel": "Ist es zu spät",
    "jahr": 2011,
@@ -17728,7 +17704,7 @@
    "hinweis": null
   },
   {
-   "id": "l0698",
+   "id": "l0697",
    "interpret": "Andrea Berg",
    "titel": "La-Le-Lu",
    "jahr": 2011,
@@ -17750,7 +17726,7 @@
    "hinweis": null
   },
   {
-   "id": "l0699",
+   "id": "l0698",
    "interpret": "Andrea Berg",
    "titel": "Lebenslänglich",
    "jahr": 2011,
@@ -17776,7 +17752,7 @@
    "hinweis": null
   },
   {
-   "id": "l0700",
+   "id": "l0699",
    "interpret": "Andrea Berg",
    "titel": "Lieber Gott",
    "jahr": 2011,
@@ -17802,7 +17778,7 @@
    "hinweis": null
   },
   {
-   "id": "l0701",
+   "id": "l0700",
    "interpret": "Andrea Berg",
    "titel": "Mamatschi",
    "jahr": 2011,
@@ -17824,7 +17800,7 @@
    "hinweis": null
   },
   {
-   "id": "l0702",
+   "id": "l0701",
    "interpret": "Andrea Berg",
    "titel": "Piraten wie wir",
    "jahr": 2011,
@@ -17851,7 +17827,7 @@
    "hinweis": null
   },
   {
-   "id": "l0703",
+   "id": "l0702",
    "interpret": "Andrea Berg",
    "titel": "Seelenverwandt",
    "jahr": 2011,
@@ -17877,7 +17853,7 @@
    "hinweis": null
   },
   {
-   "id": "l0704",
+   "id": "l0703",
    "interpret": "Andrea Berg",
    "titel": "Still, still, still, weils Kindlein schlafen will",
    "jahr": 2011,
@@ -17899,7 +17875,7 @@
    "hinweis": null
   },
   {
-   "id": "l0705",
+   "id": "l0704",
    "interpret": "Andrea Berg",
    "titel": "Weißt du wie viel Sternlein stehen",
    "jahr": 2011,
@@ -17921,7 +17897,7 @@
    "hinweis": null
   },
   {
-   "id": "l0706",
+   "id": "l0705",
    "interpret": "Andrea Berg",
    "titel": "Wenn du da bist",
    "jahr": 2011,
@@ -17948,7 +17924,7 @@
    "hinweis": "Fassung von „It’s All Over“"
   },
   {
-   "id": "l0707",
+   "id": "l0706",
    "interpret": "Andrea Berg",
    "titel": "Über alle sieben Meere",
    "jahr": 2011,
@@ -17974,7 +17950,7 @@
    "hinweis": null
   },
   {
-   "id": "l0708",
+   "id": "l0707",
    "interpret": "Die Schlümpfe",
    "titel": "Schlumpfenstern (2011)",
    "jahr": 2011,
@@ -17996,7 +17972,7 @@
    "hinweis": "Fassung von „Call My Name“"
   },
   {
-   "id": "l0709",
+   "id": "l0708",
    "interpret": "Disco Fever",
    "titel": "You Can Win If You Want",
    "jahr": 2011,
@@ -18018,7 +17994,7 @@
    "hinweis": null
   },
   {
-   "id": "l0710",
+   "id": "l0709",
    "interpret": "Lindsay",
    "titel": "Ik schenk jou een ster",
    "jahr": 2011,
@@ -18040,7 +18016,7 @@
    "hinweis": "Fassung von „Schenk mir einen Stern“"
   },
   {
-   "id": "l0711",
+   "id": "l0710",
    "interpret": "Mark Ashley",
    "titel": "You Can Win If You Want",
    "jahr": 2011,
@@ -18062,7 +18038,7 @@
    "hinweis": null
   },
   {
-   "id": "l0712",
+   "id": "l0711",
    "interpret": "Michael Hirte",
    "titel": "Midnight Lady",
    "jahr": 2011,
@@ -18084,7 +18060,7 @@
    "hinweis": null
   },
   {
-   "id": "l0713",
+   "id": "l0712",
    "interpret": "Norman Langen",
    "titel": "Hör meinen Herzschlag",
    "jahr": 2011,
@@ -18106,7 +18082,7 @@
    "hinweis": "Fassung von „My Bed Is Too Big“"
   },
   {
-   "id": "l0714",
+   "id": "l0713",
    "interpret": "Pietro Lombardi",
    "titel": "Baby Feel My Body Rock",
    "jahr": 2011,
@@ -18129,7 +18105,7 @@
    "hinweis": null
   },
   {
-   "id": "l0715",
+   "id": "l0714",
    "interpret": "Pietro Lombardi",
    "titel": "Call My Name",
    "jahr": 2011,
@@ -18158,7 +18134,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0716",
+   "id": "l0715",
    "interpret": "Pietro Lombardi",
    "titel": "Can You Feel the Love Tonight",
    "jahr": 2011,
@@ -18180,7 +18156,7 @@
    "hinweis": null
   },
   {
-   "id": "l0717",
+   "id": "l0716",
    "interpret": "Pietro Lombardi",
    "titel": "Cannot Stand the Pain",
    "jahr": 2011,
@@ -18203,7 +18179,7 @@
    "hinweis": null
   },
   {
-   "id": "l0718",
+   "id": "l0717",
    "interpret": "Pietro Lombardi",
    "titel": "Come Back and Stay with Me",
    "jahr": 2011,
@@ -18226,7 +18202,7 @@
    "hinweis": null
   },
   {
-   "id": "l0719",
+   "id": "l0718",
    "interpret": "Pietro Lombardi",
    "titel": "Crazy Like Me",
    "jahr": 2011,
@@ -18249,7 +18225,7 @@
    "hinweis": null
   },
   {
-   "id": "l0720",
+   "id": "l0719",
    "interpret": "Pietro Lombardi",
    "titel": "Don’t Cry These Tears",
    "jahr": 2011,
@@ -18271,7 +18247,7 @@
    "hinweis": null
   },
   {
-   "id": "l0721",
+   "id": "l0720",
    "interpret": "Pietro Lombardi",
    "titel": "Don’t Worry, Be Happy",
    "jahr": 2011,
@@ -18293,7 +18269,7 @@
    "hinweis": null
   },
   {
-   "id": "l0722",
+   "id": "l0721",
    "interpret": "Pietro Lombardi",
    "titel": "Down",
    "jahr": 2011,
@@ -18316,7 +18292,7 @@
    "hinweis": "weitere Charts: AT 34, CH 43"
   },
   {
-   "id": "l0723",
+   "id": "l0722",
    "interpret": "Pietro Lombardi",
    "titel": "Goin’ to L.A.",
    "jahr": 2011,
@@ -18343,7 +18319,7 @@
    "hinweis": "weitere Charts: AT 55"
   },
   {
-   "id": "l0724",
+   "id": "l0723",
    "interpret": "Pietro Lombardi",
    "titel": "Hey Girl!",
    "jahr": 2011,
@@ -18366,7 +18342,7 @@
    "hinweis": null
   },
   {
-   "id": "l0725",
+   "id": "l0724",
    "interpret": "Pietro Lombardi",
    "titel": "Holiday",
    "jahr": 2011,
@@ -18389,7 +18365,7 @@
    "hinweis": null
   },
   {
-   "id": "l0726",
+   "id": "l0725",
    "interpret": "Pietro Lombardi",
    "titel": "I Promised My Heart to You",
    "jahr": 2011,
@@ -18412,7 +18388,7 @@
    "hinweis": null
   },
   {
-   "id": "l0727",
+   "id": "l0726",
    "interpret": "Pietro Lombardi",
    "titel": "I Was So Blind",
    "jahr": 2011,
@@ -18435,7 +18411,7 @@
    "hinweis": null
   },
   {
-   "id": "l0728",
+   "id": "l0727",
    "interpret": "Pietro Lombardi",
    "titel": "It Cuts Like a Knife",
    "jahr": 2011,
@@ -18458,7 +18434,7 @@
    "hinweis": null
   },
   {
-   "id": "l0729",
+   "id": "l0728",
    "interpret": "Pietro Lombardi",
    "titel": "It's Christmas Time",
    "jahr": 2011,
@@ -18482,7 +18458,7 @@
    "hinweis": "weitere Charts: AT 75; Fassung von „When Your Heart Is Missing a Beat“"
   },
   {
-   "id": "l0730",
+   "id": "l0729",
    "interpret": "Pietro Lombardi",
    "titel": "I’ll Never Give Up",
    "jahr": 2011,
@@ -18505,7 +18481,7 @@
    "hinweis": null
   },
   {
-   "id": "l0731",
+   "id": "l0730",
    "interpret": "Pietro Lombardi",
    "titel": "Mad World",
    "jahr": 2011,
@@ -18527,7 +18503,7 @@
    "hinweis": null
   },
   {
-   "id": "l0732",
+   "id": "l0731",
    "interpret": "Pietro Lombardi",
    "titel": "Que Sera, Sera",
    "jahr": 2011,
@@ -18550,7 +18526,7 @@
    "hinweis": "weitere Charts: AT 37, CH 49"
   },
   {
-   "id": "l0733",
+   "id": "l0732",
    "interpret": "Pietro Lombardi",
    "titel": "Tonight Could Be the Night",
    "jahr": 2011,
@@ -18573,7 +18549,7 @@
    "hinweis": null
   },
   {
-   "id": "l0734",
+   "id": "l0733",
    "interpret": "Pietro Lombardi",
    "titel": "Wenn das Liebe ist",
    "jahr": 2011,
@@ -18595,7 +18571,7 @@
    "hinweis": null
   },
   {
-   "id": "l0735",
+   "id": "l0734",
    "interpret": "Pietro Lombardi",
    "titel": "What About Us",
    "jahr": 2011,
@@ -18618,7 +18594,7 @@
    "hinweis": null
   },
   {
-   "id": "l0736",
+   "id": "l0735",
    "interpret": "Pietro Lombardi",
    "titel": "When Your Heart Is Missing a Beat",
    "jahr": 2011,
@@ -18641,7 +18617,7 @@
    "hinweis": null
   },
   {
-   "id": "l0737",
+   "id": "l0736",
    "interpret": "Pietro Lombardi & Sarah Engels",
    "titel": "It's Christmas Time",
    "jahr": 2011,
@@ -18665,7 +18641,7 @@
    "hinweis": "weitere Charts: AT 75; Fassung von „When Your Heart Is Missing a Beat“"
   },
   {
-   "id": "l0738",
+   "id": "l0737",
    "interpret": "Pietro Lombardi mit Sarah Engels",
    "titel": "I Need You",
    "jahr": 2011,
@@ -18688,7 +18664,7 @@
    "hinweis": null
   },
   {
-   "id": "l0739",
+   "id": "l0738",
    "interpret": "Sammy Baker",
    "titel": "Vliegen",
    "jahr": 2011,
@@ -18710,7 +18686,7 @@
    "hinweis": "Fassung von „Flieger“"
   },
   {
-   "id": "l0740",
+   "id": "l0739",
    "interpret": "Sarah Engels",
    "titel": "Call My Name",
    "jahr": 2011,
@@ -18738,7 +18714,7 @@
    "hinweis": "weitere Charts: AT 2, CH 2"
   },
   {
-   "id": "l0741",
+   "id": "l0740",
    "interpret": "Sarah Engels",
    "titel": "Can’t Stop",
    "jahr": 2011,
@@ -18762,7 +18738,7 @@
    "hinweis": null
   },
   {
-   "id": "l0742",
+   "id": "l0741",
    "interpret": "Sarah Engels",
    "titel": "Heartbeat",
    "jahr": 2011,
@@ -18786,7 +18762,7 @@
    "hinweis": "Fassung von „Will My Heart Survive“"
   },
   {
-   "id": "l0743",
+   "id": "l0742",
    "interpret": "Sarah Engels",
    "titel": "Hearts on Fire",
    "jahr": 2011,
@@ -18810,7 +18786,7 @@
    "hinweis": null
   },
   {
-   "id": "l0744",
+   "id": "l0743",
    "interpret": "Sarah Engels",
    "titel": "Hurt",
    "jahr": 2011,
@@ -18832,7 +18808,7 @@
    "hinweis": null
   },
   {
-   "id": "l0745",
+   "id": "l0744",
    "interpret": "Sarah Engels",
    "titel": "If…",
    "jahr": 2011,
@@ -18855,7 +18831,7 @@
    "hinweis": null
   },
   {
-   "id": "l0746",
+   "id": "l0745",
    "interpret": "Sarah Engels",
    "titel": "I’m So Excited",
    "jahr": 2011,
@@ -18877,7 +18853,7 @@
    "hinweis": null
   },
   {
-   "id": "l0747",
+   "id": "l0746",
    "interpret": "Sarah Engels",
    "titel": "Love of My Life",
    "jahr": 2011,
@@ -18901,7 +18877,7 @@
    "hinweis": null
   },
   {
-   "id": "l0748",
+   "id": "l0747",
    "interpret": "Sarah Engels",
    "titel": "One Day in Your Life",
    "jahr": 2011,
@@ -18923,7 +18899,7 @@
    "hinweis": null
   },
   {
-   "id": "l0749",
+   "id": "l0748",
    "interpret": "Sarah Engels",
    "titel": "Only for You",
    "jahr": 2011,
@@ -18951,7 +18927,7 @@
    "hinweis": "weitere Charts: AT 47"
   },
   {
-   "id": "l0750",
+   "id": "l0749",
    "interpret": "Sarah Engels",
    "titel": "Run",
    "jahr": 2011,
@@ -18973,7 +18949,7 @@
    "hinweis": null
   },
   {
-   "id": "l0751",
+   "id": "l0750",
    "interpret": "Sarah Engels",
    "titel": "Tonight",
    "jahr": 2011,
@@ -18997,7 +18973,7 @@
    "hinweis": null
   },
   {
-   "id": "l0752",
+   "id": "l0751",
    "interpret": "Sarah Engels & Pietro Lombardi",
    "titel": "I Miss You",
    "jahr": 2011,
@@ -19026,7 +19002,7 @@
    "hinweis": "weitere Charts: AT 6, CH 14"
   },
   {
-   "id": "l0753",
+   "id": "l0752",
    "interpret": "Christian Bakotessa",
    "titel": "How Can You Stop",
    "jahr": 2012,
@@ -19048,7 +19024,7 @@
    "hinweis": null
   },
   {
-   "id": "l0754",
+   "id": "l0753",
    "interpret": "Christian Bakotessa",
    "titel": "I Promised You",
    "jahr": 2012,
@@ -19070,7 +19046,7 @@
    "hinweis": null
   },
   {
-   "id": "l0755",
+   "id": "l0754",
    "interpret": "Christian Bakotessa",
    "titel": "I’m Over You",
    "jahr": 2012,
@@ -19092,7 +19068,7 @@
    "hinweis": null
   },
   {
-   "id": "l0756",
+   "id": "l0755",
    "interpret": "Christian Bakotessa",
    "titel": "Nobody Knows",
    "jahr": 2012,
@@ -19114,7 +19090,7 @@
    "hinweis": null
   },
   {
-   "id": "l0757",
+   "id": "l0756",
    "interpret": "Christian Bakotessa",
    "titel": "The Way",
    "jahr": 2012,
@@ -19136,7 +19112,7 @@
    "hinweis": null
   },
   {
-   "id": "l0758",
+   "id": "l0757",
    "interpret": "Christian Bakotessa",
    "titel": "This Girl Is Mine",
    "jahr": 2012,
@@ -19158,7 +19134,7 @@
    "hinweis": "Fassung von „Wenn ich“"
   },
   {
-   "id": "l0759",
+   "id": "l0758",
    "interpret": "Daniele Negroni",
    "titel": "Absolutely Right",
    "jahr": 2012,
@@ -19185,7 +19161,7 @@
    "hinweis": "weitere Charts: AT 18, CH 20"
   },
   {
-   "id": "l0760",
+   "id": "l0759",
    "interpret": "Daniele Negroni",
    "titel": "Cello",
    "jahr": 2012,
@@ -19208,7 +19184,7 @@
    "hinweis": "weitere Charts: AT 75"
   },
   {
-   "id": "l0761",
+   "id": "l0760",
    "interpret": "Daniele Negroni",
    "titel": "Don’t Leave Me",
    "jahr": 2012,
@@ -19231,7 +19207,7 @@
    "hinweis": null
   },
   {
-   "id": "l0762",
+   "id": "l0761",
    "interpret": "Daniele Negroni",
    "titel": "Don’t Think About Me",
    "jahr": 2012,
@@ -19258,7 +19234,7 @@
    "hinweis": "weitere Charts: AT 3, CH 2"
   },
   {
-   "id": "l0763",
+   "id": "l0762",
    "interpret": "Daniele Negroni",
    "titel": "Forgive Forget",
    "jahr": 2012,
@@ -19281,7 +19257,7 @@
    "hinweis": "weitere Charts: AT 64, CH 45"
   },
   {
-   "id": "l0764",
+   "id": "l0763",
    "interpret": "Daniele Negroni",
    "titel": "Goodnight Maria",
    "jahr": 2012,
@@ -19304,7 +19280,7 @@
    "hinweis": null
   },
   {
-   "id": "l0765",
+   "id": "l0764",
    "interpret": "Daniele Negroni",
    "titel": "I Like It Hot",
    "jahr": 2012,
@@ -19331,7 +19307,7 @@
    "hinweis": null
   },
   {
-   "id": "l0766",
+   "id": "l0765",
    "interpret": "Daniele Negroni",
    "titel": "If You’re Lonely",
    "jahr": 2012,
@@ -19354,7 +19330,7 @@
    "hinweis": null
   },
   {
-   "id": "l0767",
+   "id": "l0766",
    "interpret": "Daniele Negroni",
    "titel": "Knockin’ on Heaven's Door",
    "jahr": 2012,
@@ -19376,7 +19352,7 @@
    "hinweis": null
   },
   {
-   "id": "l0768",
+   "id": "l0767",
    "interpret": "Daniele Negroni",
    "titel": "Love Is Getting Stronger",
    "jahr": 2012,
@@ -19399,7 +19375,7 @@
    "hinweis": null
   },
   {
-   "id": "l0769",
+   "id": "l0768",
    "interpret": "Daniele Negroni",
    "titel": "Oh Jonny",
    "jahr": 2012,
@@ -19422,7 +19398,7 @@
    "hinweis": "weitere Charts: AT 68, CH 62"
   },
   {
-   "id": "l0770",
+   "id": "l0769",
    "interpret": "Daniele Negroni",
    "titel": "Sex on Fire",
    "jahr": 2012,
@@ -19444,7 +19420,7 @@
    "hinweis": null
   },
   {
-   "id": "l0771",
+   "id": "l0770",
    "interpret": "Daniele Negroni",
    "titel": "Terror in My Heart",
    "jahr": 2012,
@@ -19467,7 +19443,7 @@
    "hinweis": null
   },
   {
-   "id": "l0772",
+   "id": "l0771",
    "interpret": "Daniele Negroni",
    "titel": "Wild Wild Life",
    "jahr": 2012,
@@ -19490,7 +19466,7 @@
    "hinweis": null
   },
   {
-   "id": "l0773",
+   "id": "l0772",
    "interpret": "Leo Rojas",
    "titel": "Ave Maria",
    "jahr": 2012,
@@ -19512,7 +19488,7 @@
    "hinweis": null
   },
   {
-   "id": "l0774",
+   "id": "l0773",
    "interpret": "Lindsay",
    "titel": "Het kan geen toeval zijn",
    "jahr": 2012,
@@ -19534,7 +19510,7 @@
    "hinweis": "Fassung von „Call My Name“"
   },
   {
-   "id": "l0775",
+   "id": "l0774",
    "interpret": "Luca Hänni",
    "titel": "Allein allein",
    "jahr": 2012,
@@ -19557,7 +19533,7 @@
    "hinweis": "weitere Charts: CH 55"
   },
   {
-   "id": "l0776",
+   "id": "l0775",
    "interpret": "Luca Hänni",
    "titel": "Baby",
    "jahr": 2012,
@@ -19579,7 +19555,7 @@
    "hinweis": null
   },
   {
-   "id": "l0777",
+   "id": "l0776",
    "interpret": "Luca Hänni",
    "titel": "Do You Want to Know a Secret",
    "jahr": 2012,
@@ -19602,7 +19578,7 @@
    "hinweis": null
   },
   {
-   "id": "l0778",
+   "id": "l0777",
    "interpret": "Luca Hänni",
    "titel": "Don’t Think About Me",
    "jahr": 2012,
@@ -19631,7 +19607,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0779",
+   "id": "l0778",
    "interpret": "Luca Hänni",
    "titel": "Eiserner Steg",
    "jahr": 2012,
@@ -19653,7 +19629,7 @@
    "hinweis": null
   },
   {
-   "id": "l0780",
+   "id": "l0779",
    "interpret": "Luca Hänni",
    "titel": "I Believe",
    "jahr": 2012,
@@ -19676,7 +19652,7 @@
    "hinweis": null
   },
   {
-   "id": "l0781",
+   "id": "l0780",
    "interpret": "Luca Hänni",
    "titel": "I Will Die for You",
    "jahr": 2012,
@@ -19703,7 +19679,7 @@
    "hinweis": "weitere Charts: AT 46, CH 37"
   },
   {
-   "id": "l0782",
+   "id": "l0781",
    "interpret": "Luca Hänni",
    "titel": "I’ll Be There",
    "jahr": 2012,
@@ -19726,7 +19702,7 @@
    "hinweis": null
   },
   {
-   "id": "l0783",
+   "id": "l0782",
    "interpret": "Luca Hänni",
    "titel": "The A Team",
    "jahr": 2012,
@@ -19749,7 +19725,7 @@
    "hinweis": "weitere Charts: CH 44"
   },
   {
-   "id": "l0784",
+   "id": "l0783",
    "interpret": "Luca Hänni",
    "titel": "The Two of Us",
    "jahr": 2012,
@@ -19772,7 +19748,7 @@
    "hinweis": null
   },
   {
-   "id": "l0785",
+   "id": "l0784",
    "interpret": "Luca Hänni",
    "titel": "The Way You Look Tonight",
    "jahr": 2012,
@@ -19795,7 +19771,7 @@
    "hinweis": null
   },
   {
-   "id": "l0786",
+   "id": "l0785",
    "interpret": "Luca Hänni",
    "titel": "Use Somebody",
    "jahr": 2012,
@@ -19817,7 +19793,7 @@
    "hinweis": null
   },
   {
-   "id": "l0787",
+   "id": "l0786",
    "interpret": "Mark Ashley",
    "titel": "Just We Two (Mona Lisa)",
    "jahr": 2012,
@@ -19839,7 +19815,7 @@
    "hinweis": null
   },
   {
-   "id": "l0788",
+   "id": "l0787",
    "interpret": "Oliver Lukas",
    "titel": "Frag’ Maria",
    "jahr": 2012,
@@ -19861,7 +19837,7 @@
    "hinweis": "Fassung von „Lisa Said…“"
   },
   {
-   "id": "l0789",
+   "id": "l0788",
    "interpret": "Oliver Lukas",
    "titel": "Marleen",
    "jahr": 2012,
@@ -19883,7 +19859,7 @@
    "hinweis": null
   },
   {
-   "id": "l0790",
+   "id": "l0789",
    "interpret": "Andrea Berg",
    "titel": "Atlantis lebt",
    "jahr": 2013,
@@ -19910,7 +19886,7 @@
    "hinweis": null
   },
   {
-   "id": "l0791",
+   "id": "l0790",
    "interpret": "Andrea Berg",
    "titel": "Bin ich von allen guten Geistern verlassen",
    "jahr": 2013,
@@ -19933,7 +19909,7 @@
    "hinweis": null
   },
   {
-   "id": "l0792",
+   "id": "l0791",
    "interpret": "Andrea Berg",
    "titel": "Das Gefühl",
    "jahr": 2013,
@@ -19960,7 +19936,7 @@
    "hinweis": "weitere Charts: AT 56, CH 49"
   },
   {
-   "id": "l0793",
+   "id": "l0792",
    "interpret": "Andrea Berg",
    "titel": "Davon geht die Welt nicht unter",
    "jahr": 2013,
@@ -19983,7 +19959,7 @@
    "hinweis": null
   },
   {
-   "id": "l0794",
+   "id": "l0793",
    "interpret": "Andrea Berg",
    "titel": "Der letzte Tag im Paradies",
    "jahr": 2013,
@@ -20006,7 +19982,7 @@
    "hinweis": null
   },
   {
-   "id": "l0795",
+   "id": "l0794",
    "interpret": "Andrea Berg",
    "titel": "Fliegst du immer noch so hoch",
    "jahr": 2013,
@@ -20029,7 +20005,7 @@
    "hinweis": null
   },
   {
-   "id": "l0796",
+   "id": "l0795",
    "interpret": "Andrea Berg",
    "titel": "Ich will nicht länger davon träumen",
    "jahr": 2013,
@@ -20052,7 +20028,7 @@
    "hinweis": null
   },
   {
-   "id": "l0797",
+   "id": "l0796",
    "interpret": "Andrea Berg",
    "titel": "Lass mich einfach weiter träumen",
    "jahr": 2013,
@@ -20075,7 +20051,7 @@
    "hinweis": null
   },
   {
-   "id": "l0798",
+   "id": "l0797",
    "interpret": "Andrea Berg",
    "titel": "Liebe ist mehr",
    "jahr": 2013,
@@ -20098,7 +20074,7 @@
    "hinweis": null
   },
   {
-   "id": "l0799",
+   "id": "l0798",
    "interpret": "Andrea Berg",
    "titel": "Träumer wie wir",
    "jahr": 2013,
@@ -20121,7 +20097,7 @@
    "hinweis": null
   },
   {
-   "id": "l0800",
+   "id": "l0799",
    "interpret": "Andrea Berg",
    "titel": "Unser bester Moment",
    "jahr": 2013,
@@ -20144,7 +20120,7 @@
    "hinweis": null
   },
   {
-   "id": "l0801",
+   "id": "l0800",
    "interpret": "Andrea Berg",
    "titel": "Wir können nicht verlieren",
    "jahr": 2013,
@@ -20167,7 +20143,7 @@
    "hinweis": null
   },
   {
-   "id": "l0802",
+   "id": "l0801",
    "interpret": "Andrea Berg",
    "titel": "Wirst du mich lieben",
    "jahr": 2013,
@@ -20190,7 +20166,7 @@
    "hinweis": null
   },
   {
-   "id": "l0803",
+   "id": "l0802",
    "interpret": "Andrea Berg & DJ Ötzi",
    "titel": "Einmal Himmel und zurück",
    "jahr": 2013,
@@ -20217,7 +20193,7 @@
    "hinweis": null
   },
   {
-   "id": "l0804",
+   "id": "l0803",
    "interpret": "Beatrice Egli",
    "titel": "Bitte halt mich",
    "jahr": 2013,
@@ -20243,7 +20219,7 @@
    "hinweis": null
   },
   {
-   "id": "l0805",
+   "id": "l0804",
    "interpret": "Beatrice Egli",
    "titel": "Das mit Dir",
    "jahr": 2013,
@@ -20269,7 +20245,7 @@
    "hinweis": null
   },
   {
-   "id": "l0806",
+   "id": "l0805",
    "interpret": "Beatrice Egli",
    "titel": "Die ganz grosse Liebe",
    "jahr": 2013,
@@ -20295,7 +20271,7 @@
    "hinweis": null
   },
   {
-   "id": "l0807",
+   "id": "l0806",
    "interpret": "Beatrice Egli",
    "titel": "Diese Nacht hat 1000 Stunden",
    "jahr": 2013,
@@ -20321,7 +20297,7 @@
    "hinweis": null
   },
   {
-   "id": "l0808",
+   "id": "l0807",
    "interpret": "Beatrice Egli",
    "titel": "Du bist die Sonne",
    "jahr": 2013,
@@ -20347,7 +20323,7 @@
    "hinweis": null
   },
   {
-   "id": "l0809",
+   "id": "l0808",
    "interpret": "Beatrice Egli",
    "titel": "Flieg nicht so nah ans Licht",
    "jahr": 2013,
@@ -20373,7 +20349,7 @@
    "hinweis": null
   },
   {
-   "id": "l0810",
+   "id": "l0809",
    "interpret": "Beatrice Egli",
    "titel": "Grenzenlos",
    "jahr": 2013,
@@ -20399,7 +20375,7 @@
    "hinweis": null
   },
   {
-   "id": "l0811",
+   "id": "l0810",
    "interpret": "Beatrice Egli",
    "titel": "Herz an Herz",
    "jahr": 2013,
@@ -20425,7 +20401,7 @@
    "hinweis": null
   },
   {
-   "id": "l0812",
+   "id": "l0811",
    "interpret": "Beatrice Egli",
    "titel": "Himmelbett",
    "jahr": 2013,
@@ -20451,7 +20427,7 @@
    "hinweis": null
   },
   {
-   "id": "l0813",
+   "id": "l0812",
    "interpret": "Beatrice Egli",
    "titel": "Ich geb Dir mein Ehrenwort",
    "jahr": 2013,
@@ -20477,7 +20453,7 @@
    "hinweis": null
   },
   {
-   "id": "l0814",
+   "id": "l0813",
    "interpret": "Beatrice Egli",
    "titel": "Immer nur Du",
    "jahr": 2013,
@@ -20500,7 +20476,7 @@
    "hinweis": "Fassung von „Only for You“"
   },
   {
-   "id": "l0815",
+   "id": "l0814",
    "interpret": "Beatrice Egli",
    "titel": "Irgendwann",
    "jahr": 2013,
@@ -20530,7 +20506,7 @@
    "hinweis": "weitere Charts: AT 66, CH 44"
   },
   {
-   "id": "l0816",
+   "id": "l0815",
    "interpret": "Beatrice Egli",
    "titel": "Ist doch alles egal",
    "jahr": 2013,
@@ -20556,7 +20532,7 @@
    "hinweis": "Fassung von „Alles egal“"
   },
   {
-   "id": "l0817",
+   "id": "l0816",
    "interpret": "Beatrice Egli",
    "titel": "Ja, wenn Du denkst…",
    "jahr": 2013,
@@ -20582,7 +20558,7 @@
    "hinweis": null
   },
   {
-   "id": "l0818",
+   "id": "l0817",
    "interpret": "Beatrice Egli",
    "titel": "Jetzt und hier für immer",
    "jahr": 2013,
@@ -20608,7 +20584,7 @@
    "hinweis": null
   },
   {
-   "id": "l0819",
+   "id": "l0818",
    "interpret": "Beatrice Egli",
    "titel": "Lieben ohne Hassen",
    "jahr": 2013,
@@ -20631,7 +20607,7 @@
    "hinweis": null
   },
   {
-   "id": "l0820",
+   "id": "l0819",
    "interpret": "Beatrice Egli",
    "titel": "Mein Herz",
    "jahr": 2013,
@@ -20661,7 +20637,7 @@
    "hinweis": "weitere Charts: AT 1, CH 1"
   },
   {
-   "id": "l0821",
+   "id": "l0820",
    "interpret": "Beatrice Egli",
    "titel": "Mitten ins Herz",
    "jahr": 2013,
@@ -20687,7 +20663,7 @@
    "hinweis": null
   },
   {
-   "id": "l0822",
+   "id": "l0821",
    "interpret": "Beatrice Egli",
    "titel": "SOS",
    "jahr": 2013,
@@ -20710,7 +20686,7 @@
    "hinweis": null
   },
   {
-   "id": "l0823",
+   "id": "l0822",
    "interpret": "Beatrice Egli",
    "titel": "Sehnsucht",
    "jahr": 2013,
@@ -20733,7 +20709,7 @@
    "hinweis": null
   },
   {
-   "id": "l0824",
+   "id": "l0823",
    "interpret": "Beatrice Egli",
    "titel": "So wie ein Stern",
    "jahr": 2013,
@@ -20759,7 +20735,7 @@
    "hinweis": null
   },
   {
-   "id": "l0825",
+   "id": "l0824",
    "interpret": "Beatrice Egli",
    "titel": "Tausend Mal",
    "jahr": 2013,
@@ -20785,7 +20761,7 @@
    "hinweis": null
   },
   {
-   "id": "l0826",
+   "id": "l0825",
    "interpret": "Beatrice Egli",
    "titel": "Und dann kommst Du",
    "jahr": 2013,
@@ -20811,7 +20787,7 @@
    "hinweis": null
   },
   {
-   "id": "l0827",
+   "id": "l0826",
    "interpret": "Beatrice Egli",
    "titel": "Unzertrennlich",
    "jahr": 2013,
@@ -20837,7 +20813,7 @@
    "hinweis": null
   },
   {
-   "id": "l0828",
+   "id": "l0827",
    "interpret": "Beatrice Egli",
    "titel": "Verdammt ich will leben",
    "jahr": 2013,
@@ -20863,7 +20839,7 @@
    "hinweis": null
   },
   {
-   "id": "l0829",
+   "id": "l0828",
    "interpret": "Beatrice Egli",
    "titel": "Verlieben, verloren, gelacht und geweint",
    "jahr": 2013,
@@ -20889,7 +20865,7 @@
    "hinweis": null
   },
   {
-   "id": "l0830",
+   "id": "l0829",
    "interpret": "Beatrice Egli",
    "titel": "Verrückt nach Dir",
    "jahr": 2013,
@@ -20919,7 +20895,7 @@
    "hinweis": "weitere Charts: AT 55, CH 53"
   },
   {
-   "id": "l0831",
+   "id": "l0830",
    "interpret": "Beatrice Egli",
    "titel": "Zum Teufel mit Dir",
    "jahr": 2013,
@@ -20945,7 +20921,7 @@
    "hinweis": "Fassung von „I’ll Never Give Up“"
   },
   {
-   "id": "l0832",
+   "id": "l0831",
    "interpret": "Beatrice Egli",
    "titel": "Zweimal Wahnsinn und zurück",
    "jahr": 2013,
@@ -20971,7 +20947,7 @@
    "hinweis": null
   },
   {
-   "id": "l0833",
+   "id": "l0832",
    "interpret": "Diana Sorbello",
    "titel": "Heartbeat City",
    "jahr": 2013,
@@ -20993,7 +20969,7 @@
    "hinweis": null
   },
   {
-   "id": "l0834",
+   "id": "l0833",
    "interpret": "Die Schlümpfe",
    "titel": "Ein Schlumpfkonzert",
    "jahr": 2013,
@@ -21015,7 +20991,7 @@
    "hinweis": "Fassung von „Mein Herz“"
   },
   {
-   "id": "l0835",
+   "id": "l0834",
    "interpret": "Lisa Wohlgemuth",
    "titel": "Heartbreaker",
    "jahr": 2013,
@@ -21042,7 +21018,7 @@
    "hinweis": "weitere Charts: AT 8, CH 8"
   },
   {
-   "id": "l0836",
+   "id": "l0835",
    "interpret": "Matthias Reim",
    "titel": "Alles egal",
    "jahr": 2013,
@@ -21064,7 +21040,7 @@
    "hinweis": "Pseudonym: Joseph Cooley"
   },
   {
-   "id": "l0837",
+   "id": "l0836",
    "interpret": "Matthias Reim",
    "titel": "Einfach Du",
    "jahr": 2013,
@@ -21086,7 +21062,7 @@
    "hinweis": "Fassung von „Endlich Du“"
   },
   {
-   "id": "l0838",
+   "id": "l0837",
    "interpret": "Matthias Reim",
    "titel": "Verdammt für alle Zeit",
    "jahr": 2013,
@@ -21108,7 +21084,7 @@
    "hinweis": "Pseudonym: Joseph Cooley"
   },
   {
-   "id": "l0839",
+   "id": "l0838",
    "interpret": "Semino Rossi",
    "titel": "Abschied heißt…",
    "jahr": 2013,
@@ -21131,7 +21107,7 @@
    "hinweis": null
   },
   {
-   "id": "l0840",
+   "id": "l0839",
    "interpret": "Semino Rossi",
    "titel": "Adios amor adios",
    "jahr": 2013,
@@ -21153,7 +21129,7 @@
    "hinweis": null
   },
   {
-   "id": "l0841",
+   "id": "l0840",
    "interpret": "Semino Rossi",
    "titel": "Bella romantica",
    "jahr": 2013,
@@ -21176,7 +21152,7 @@
    "hinweis": null
   },
   {
-   "id": "l0842",
+   "id": "l0841",
    "interpret": "Semino Rossi",
    "titel": "Das muss Liebe sein",
    "jahr": 2013,
@@ -21199,7 +21175,7 @@
    "hinweis": null
   },
   {
-   "id": "l0843",
+   "id": "l0842",
    "interpret": "Semino Rossi",
    "titel": "Du bist meine Symphonie",
    "jahr": 2013,
@@ -21222,7 +21198,7 @@
    "hinweis": null
   },
   {
-   "id": "l0844",
+   "id": "l0843",
    "interpret": "Semino Rossi",
    "titel": "Du hast mir Lebewohl gesagt (amore mio)",
    "jahr": 2013,
@@ -21245,7 +21221,7 @@
    "hinweis": null
   },
   {
-   "id": "l0845",
+   "id": "l0844",
    "interpret": "Semino Rossi",
    "titel": "Für immer und einen Tag",
    "jahr": 2013,
@@ -21268,7 +21244,7 @@
    "hinweis": null
   },
   {
-   "id": "l0846",
+   "id": "l0845",
    "interpret": "Semino Rossi",
    "titel": "Ich danke Dir",
    "jahr": 2013,
@@ -21291,7 +21267,7 @@
    "hinweis": "Fassung von „Lieber Gott“"
   },
   {
-   "id": "l0847",
+   "id": "l0846",
    "interpret": "Semino Rossi",
    "titel": "Maria Dolores",
    "jahr": 2013,
@@ -21314,7 +21290,7 @@
    "hinweis": null
   },
   {
-   "id": "l0848",
+   "id": "l0847",
    "interpret": "Semino Rossi",
    "titel": "Meine kleine Rose",
    "jahr": 2013,
@@ -21337,7 +21313,7 @@
    "hinweis": null
   },
   {
-   "id": "l0849",
+   "id": "l0848",
    "interpret": "Semino Rossi",
    "titel": "Noch in 100 Jahren",
    "jahr": 2013,
@@ -21360,7 +21336,7 @@
    "hinweis": null
   },
   {
-   "id": "l0850",
+   "id": "l0849",
    "interpret": "Semino Rossi",
    "titel": "Santa Lucia",
    "jahr": 2013,
@@ -21383,7 +21359,7 @@
    "hinweis": null
   },
   {
-   "id": "l0851",
+   "id": "l0850",
    "interpret": "Semino Rossi",
    "titel": "So wie ich bin",
    "jahr": 2013,
@@ -21406,7 +21382,7 @@
    "hinweis": null
   },
   {
-   "id": "l0852",
+   "id": "l0851",
    "interpret": "Semino Rossi",
    "titel": "Tanz noch einmal mit mir",
    "jahr": 2013,
@@ -21429,7 +21405,7 @@
    "hinweis": null
   },
   {
-   "id": "l0853",
+   "id": "l0852",
    "interpret": "Christoff",
    "titel": "Jij bent alles wat ik wil",
    "jahr": 2014,
@@ -21451,7 +21427,7 @@
    "hinweis": "Fassung von „Du bist meine Symphonie“"
   },
   {
-   "id": "l0854",
+   "id": "l0853",
    "interpret": "Laura Lynn",
    "titel": "Dat gevoel",
    "jahr": 2014,
@@ -21473,7 +21449,7 @@
    "hinweis": "Fassung von „Das Gefühl“"
   },
   {
-   "id": "l0855",
+   "id": "l0854",
    "interpret": "Laura Lynn",
    "titel": "Ik wil je hier en nu voor altijd",
    "jahr": 2014,
@@ -21495,7 +21471,7 @@
    "hinweis": "Fassung von „Jetzt und hier für immer“"
   },
   {
-   "id": "l0856",
+   "id": "l0855",
    "interpret": "Lindsay",
    "titel": "Dag en nacht",
    "jahr": 2014,
@@ -21517,7 +21493,7 @@
    "hinweis": "Fassung von „Mein Herz“"
   },
   {
-   "id": "l0857",
+   "id": "l0856",
    "interpret": "Lindsay",
    "titel": "Ik wil zo graag weer bij jou zijn",
    "jahr": 2014,
@@ -21539,7 +21515,7 @@
    "hinweis": "Fassung von „Ich werde wieder tanzen geh’n“"
   },
   {
-   "id": "l0858",
+   "id": "l0857",
    "interpret": "Lindsay",
    "titel": "Over alle 7 zeeën",
    "jahr": 2014,
@@ -21561,7 +21537,7 @@
    "hinweis": "Fassung von „Über alle sieben Meere“"
   },
   {
-   "id": "l0859",
+   "id": "l0858",
    "interpret": "Andreas Bourani",
    "titel": "Für dich",
    "jahr": 2015,
@@ -21583,7 +21559,7 @@
    "hinweis": null
   },
   {
-   "id": "l0860",
+   "id": "l0859",
    "interpret": "Lian Ross feat. Big Daddi",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2015,
@@ -21605,7 +21581,7 @@
    "hinweis": "Pseudonym: Steve Benson"
   },
   {
-   "id": "l0861",
+   "id": "l0860",
    "interpret": "Severino",
    "titel": "Across the Ocean",
    "jahr": 2015,
@@ -21628,7 +21604,7 @@
    "hinweis": null
   },
   {
-   "id": "l0862",
+   "id": "l0861",
    "interpret": "Severino",
    "titel": "All for One",
    "jahr": 2015,
@@ -21651,7 +21627,7 @@
    "hinweis": null
   },
   {
-   "id": "l0863",
+   "id": "l0862",
    "interpret": "Severino",
    "titel": "Caruso",
    "jahr": 2015,
@@ -21673,7 +21649,7 @@
    "hinweis": null
   },
   {
-   "id": "l0864",
+   "id": "l0863",
    "interpret": "Severino",
    "titel": "Everytime You Touch Me",
    "jahr": 2015,
@@ -21696,7 +21672,7 @@
    "hinweis": null
   },
   {
-   "id": "l0865",
+   "id": "l0864",
    "interpret": "Severino",
    "titel": "Hero of My Heart",
    "jahr": 2015,
@@ -21723,7 +21699,7 @@
    "hinweis": "weitere Charts: AT 12, CH 19"
   },
   {
-   "id": "l0866",
+   "id": "l0865",
    "interpret": "Severino",
    "titel": "Jealousy",
    "jahr": 2015,
@@ -21746,7 +21722,7 @@
    "hinweis": null
   },
   {
-   "id": "l0867",
+   "id": "l0866",
    "interpret": "Severino",
    "titel": "Lonely Heart",
    "jahr": 2015,
@@ -21769,7 +21745,7 @@
    "hinweis": null
   },
   {
-   "id": "l0868",
+   "id": "l0867",
    "interpret": "Severino",
    "titel": "Love Me Like This",
    "jahr": 2015,
@@ -21792,7 +21768,7 @@
    "hinweis": null
   },
   {
-   "id": "l0869",
+   "id": "l0868",
    "interpret": "Severino",
    "titel": "Only for You",
    "jahr": 2015,
@@ -21815,7 +21791,7 @@
    "hinweis": null
   },
   {
-   "id": "l0870",
+   "id": "l0869",
    "interpret": "Severino",
    "titel": "Tell Me Why",
    "jahr": 2015,
@@ -21838,7 +21814,7 @@
    "hinweis": null
   },
   {
-   "id": "l0871",
+   "id": "l0870",
    "interpret": "Severino",
    "titel": "Unchained Melody",
    "jahr": 2015,
@@ -21860,7 +21836,7 @@
    "hinweis": null
   },
   {
-   "id": "l0872",
+   "id": "l0871",
    "interpret": "Severino",
    "titel": "Wild",
    "jahr": 2015,
@@ -21883,7 +21859,7 @@
    "hinweis": null
   },
   {
-   "id": "l0873",
+   "id": "l0872",
    "interpret": "Viviana Grisafi",
    "titel": "Hero of My Heart",
    "jahr": 2015,
@@ -21910,7 +21886,7 @@
    "hinweis": "weitere Charts: AT 29, CH 35"
   },
   {
-   "id": "l0874",
+   "id": "l0873",
    "interpret": "Wirtz",
    "titel": "Du hast mein Herz gebrochen",
    "jahr": 2015,
@@ -21936,7 +21912,7 @@
    "hinweis": "bekannt als Wirtz (Daniel Wirtz)"
   },
   {
-   "id": "l0875",
+   "id": "l0874",
    "interpret": "Andrea Berg",
    "titel": "Das hat die Welt noch nie gesehen",
    "jahr": 2016,
@@ -21959,7 +21935,7 @@
    "hinweis": null
   },
   {
-   "id": "l0876",
+   "id": "l0875",
    "interpret": "Andrea Berg",
    "titel": "Diese Nacht ist jede Sünde wert",
    "jahr": 2016,
@@ -21986,7 +21962,7 @@
    "hinweis": "weitere Charts: AT 37"
   },
   {
-   "id": "l0877",
+   "id": "l0876",
    "interpret": "Andrea Berg",
    "titel": "Du bist das Feuer",
    "jahr": 2016,
@@ -22008,7 +21984,7 @@
    "hinweis": null
   },
   {
-   "id": "l0878",
+   "id": "l0877",
    "interpret": "Andrea Berg",
    "titel": "Es muss ja nicht für immer sein",
    "jahr": 2016,
@@ -22031,7 +22007,7 @@
    "hinweis": null
   },
   {
-   "id": "l0879",
+   "id": "l0878",
    "interpret": "Andrea Berg",
    "titel": "Ich werde lächeln wenn du gehst",
    "jahr": 2016,
@@ -22055,7 +22031,7 @@
    "hinweis": "weitere Charts: AT 75"
   },
   {
-   "id": "l0880",
+   "id": "l0879",
    "interpret": "Andrea Berg",
    "titel": "Lass mich in Flammen stehen",
    "jahr": 2016,
@@ -22078,7 +22054,7 @@
    "hinweis": null
   },
   {
-   "id": "l0881",
+   "id": "l0880",
    "interpret": "Andrea Berg",
    "titel": "Lust auf pures Leben",
    "jahr": 2016,
@@ -22101,7 +22077,7 @@
    "hinweis": null
   },
   {
-   "id": "l0882",
+   "id": "l0881",
    "interpret": "Andrea Berg",
    "titel": "Märchenschloss",
    "jahr": 2016,
@@ -22124,7 +22100,7 @@
    "hinweis": null
   },
   {
-   "id": "l0883",
+   "id": "l0882",
    "interpret": "Andrea Berg",
    "titel": "Schlaflose Nächte",
    "jahr": 2016,
@@ -22147,7 +22123,7 @@
    "hinweis": null
   },
   {
-   "id": "l0884",
+   "id": "l0883",
    "interpret": "Andrea Berg",
    "titel": "Seelenbeben",
    "jahr": 2016,
@@ -22170,7 +22146,7 @@
    "hinweis": null
   },
   {
-   "id": "l0885",
+   "id": "l0884",
    "interpret": "Andrea Berg",
    "titel": "Wunderland",
    "jahr": 2016,
@@ -22193,7 +22169,7 @@
    "hinweis": null
   },
   {
-   "id": "l0886",
+   "id": "l0885",
    "interpret": "Die Grubertaler",
    "titel": "Wenn du mir in die Augen schaust",
    "jahr": 2016,
@@ -22215,7 +22191,7 @@
    "hinweis": null
   },
   {
-   "id": "l0887",
+   "id": "l0886",
    "interpret": "Fantasy",
    "titel": "Blinder Passagier",
    "jahr": 2016,
@@ -22237,7 +22213,7 @@
    "hinweis": null
   },
   {
-   "id": "l0888",
+   "id": "l0887",
    "interpret": "Fantasy",
    "titel": "Cap d’amour",
    "jahr": 2016,
@@ -22260,7 +22236,7 @@
    "hinweis": null
   },
   {
-   "id": "l0889",
+   "id": "l0888",
    "interpret": "Fantasy",
    "titel": "Du bist so schön",
    "jahr": 2016,
@@ -22283,7 +22259,7 @@
    "hinweis": null
   },
   {
-   "id": "l0890",
+   "id": "l0889",
    "interpret": "Fantasy",
    "titel": "Ein Hotel am Meer",
    "jahr": 2016,
@@ -22306,7 +22282,7 @@
    "hinweis": null
   },
   {
-   "id": "l0891",
+   "id": "l0890",
    "interpret": "Fantasy",
    "titel": "Eine Insel in den Wolken",
    "jahr": 2016,
@@ -22329,7 +22305,7 @@
    "hinweis": null
   },
   {
-   "id": "l0892",
+   "id": "l0891",
    "interpret": "Fantasy",
    "titel": "Einmal um die ganze Welt",
    "jahr": 2016,
@@ -22352,7 +22328,7 @@
    "hinweis": "Fassung von „Nein!“"
   },
   {
-   "id": "l0893",
+   "id": "l0892",
    "interpret": "Fantasy",
    "titel": "Halt mich fest in Deinen Armen",
    "jahr": 2016,
@@ -22375,7 +22351,7 @@
    "hinweis": null
   },
   {
-   "id": "l0894",
+   "id": "l0893",
    "interpret": "Fantasy",
    "titel": "Ich hab geträumt",
    "jahr": 2016,
@@ -22398,7 +22374,7 @@
    "hinweis": "Fassung von „We Have a Dream“"
   },
   {
-   "id": "l0895",
+   "id": "l0894",
    "interpret": "Fantasy",
    "titel": "Mein Schiff es fährt heut Richtung Süden",
    "jahr": 2016,
@@ -22421,7 +22397,7 @@
    "hinweis": null
   },
   {
-   "id": "l0896",
+   "id": "l0895",
    "interpret": "Fantasy",
    "titel": "So wie ein Vulkan",
    "jahr": 2016,
@@ -22444,7 +22420,7 @@
    "hinweis": null
   },
   {
-   "id": "l0897",
+   "id": "l0896",
    "interpret": "Fantasy",
    "titel": "Tausend kleine Seen",
    "jahr": 2016,
@@ -22467,7 +22443,7 @@
    "hinweis": null
   },
   {
-   "id": "l0898",
+   "id": "l0897",
    "interpret": "Fantasy",
    "titel": "Und wenn Du gehst",
    "jahr": 2016,
@@ -22490,7 +22466,7 @@
    "hinweis": null
   },
   {
-   "id": "l0899",
+   "id": "l0898",
    "interpret": "Fantasy",
    "titel": "Vielleicht im nächsten Leben",
    "jahr": 2016,
@@ -22513,7 +22489,7 @@
    "hinweis": null
   },
   {
-   "id": "l0900",
+   "id": "l0899",
    "interpret": "Fantasy",
    "titel": "Wenn du mir in die Augen schaust",
    "jahr": 2016,
@@ -22536,7 +22512,7 @@
    "hinweis": null
   },
   {
-   "id": "l0901",
+   "id": "l0900",
    "interpret": "Laura van den Elzen",
    "titel": "Glücksmoment",
    "jahr": 2016,
@@ -22563,7 +22539,7 @@
    "hinweis": "weitere Charts: AT 43"
   },
   {
-   "id": "l0902",
+   "id": "l0901",
    "interpret": "Prince Damien",
    "titel": "Bleib’ wie du bist",
    "jahr": 2016,
@@ -22586,7 +22562,7 @@
    "hinweis": null
   },
   {
-   "id": "l0903",
+   "id": "l0902",
    "interpret": "Prince Damien",
    "titel": "Einfach nur geil",
    "jahr": 2016,
@@ -22609,7 +22585,7 @@
    "hinweis": null
   },
   {
-   "id": "l0904",
+   "id": "l0903",
    "interpret": "Prince Damien",
    "titel": "Gib mir Dein Herz zurück",
    "jahr": 2016,
@@ -22632,7 +22608,7 @@
    "hinweis": null
   },
   {
-   "id": "l0905",
+   "id": "l0904",
    "interpret": "Prince Damien",
    "titel": "Glücksmoment",
    "jahr": 2016,
@@ -22661,7 +22637,7 @@
    "hinweis": "weitere Charts: AT 2, CH 7"
   },
   {
-   "id": "l0906",
+   "id": "l0905",
    "interpret": "Prince Damien",
    "titel": "Ich schenk Dir die Welt",
    "jahr": 2016,
@@ -22684,7 +22660,7 @@
    "hinweis": null
   },
   {
-   "id": "l0907",
+   "id": "l0906",
    "interpret": "Prince Damien",
    "titel": "Mich hält keiner auf",
    "jahr": 2016,
@@ -22707,7 +22683,7 @@
    "hinweis": null
   },
   {
-   "id": "l0908",
+   "id": "l0907",
    "interpret": "Prince Damien",
    "titel": "Mit Dir",
    "jahr": 2016,
@@ -22730,7 +22706,7 @@
    "hinweis": null
   },
   {
-   "id": "l0909",
+   "id": "l0908",
    "interpret": "Prince Damien",
    "titel": "Nur wir zwei",
    "jahr": 2016,
@@ -22753,7 +22729,7 @@
    "hinweis": null
   },
   {
-   "id": "l0910",
+   "id": "l0909",
    "interpret": "Prince Damien",
    "titel": "Süsses Ding",
    "jahr": 2016,
@@ -22776,7 +22752,7 @@
    "hinweis": null
   },
   {
-   "id": "l0911",
+   "id": "l0910",
    "interpret": "Prince Damien",
    "titel": "Wie geil ist das denn?",
    "jahr": 2016,
@@ -22799,7 +22775,7 @@
    "hinweis": null
   },
   {
-   "id": "l0912",
+   "id": "l0911",
    "interpret": "Prince Damien feat. Anita Wiegand, Laura van den Elzen, Thomas Katrozan, Mark Hoffmann & Igor Barbosa",
    "titel": "Wir heben ab",
    "jahr": 2016,
@@ -22822,7 +22798,7 @@
    "hinweis": null
   },
   {
-   "id": "l0913",
+   "id": "l0912",
    "interpret": "Prince Damien feat. Igor Barbosa",
    "titel": "Solang mein Herz noch an Dich denkt",
    "jahr": 2016,
@@ -22845,7 +22821,7 @@
    "hinweis": null
   },
   {
-   "id": "l0914",
+   "id": "l0913",
    "interpret": "Take II",
    "titel": "De wereld is van jou en mij",
    "jahr": 2016,
@@ -22867,7 +22843,7 @@
    "hinweis": "Fassung von „Ready for the Victory“"
   },
   {
-   "id": "l0915",
+   "id": "l0914",
    "interpret": "Thomas Anders",
    "titel": "Atlantis Is Calling (S. O. S. for Love)",
    "jahr": 2016,
@@ -22889,7 +22865,7 @@
    "hinweis": null
   },
   {
-   "id": "l0916",
+   "id": "l0915",
    "interpret": "Thomas Anders",
    "titel": "Brother Louie",
    "jahr": 2016,
@@ -22911,7 +22887,7 @@
    "hinweis": null
   },
   {
-   "id": "l0917",
+   "id": "l0916",
    "interpret": "Thomas Anders",
    "titel": "Cheri, Cheri Lady",
    "jahr": 2016,
@@ -22933,7 +22909,7 @@
    "hinweis": null
   },
   {
-   "id": "l0918",
+   "id": "l0917",
    "interpret": "Thomas Anders",
    "titel": "China in Her Eyes",
    "jahr": 2016,
@@ -22955,7 +22931,7 @@
    "hinweis": null
   },
   {
-   "id": "l0919",
+   "id": "l0918",
    "interpret": "Thomas Anders",
    "titel": "Geronimo’s Cadillac",
    "jahr": 2016,
@@ -22977,7 +22953,7 @@
    "hinweis": null
   },
   {
-   "id": "l0920",
+   "id": "l0919",
    "interpret": "Thomas Anders",
    "titel": "In 100 Years …",
    "jahr": 2016,
@@ -22999,7 +22975,7 @@
    "hinweis": null
   },
   {
-   "id": "l0921",
+   "id": "l0920",
    "interpret": "Thomas Anders",
    "titel": "Jet Airliner",
    "jahr": 2016,
@@ -23021,7 +22997,7 @@
    "hinweis": null
   },
   {
-   "id": "l0922",
+   "id": "l0921",
    "interpret": "Thomas Anders",
    "titel": "Juliet",
    "jahr": 2016,
@@ -23043,7 +23019,7 @@
    "hinweis": null
   },
   {
-   "id": "l0923",
+   "id": "l0922",
    "interpret": "Thomas Anders",
    "titel": "Sexy Sexy Lover",
    "jahr": 2016,
@@ -23065,7 +23041,7 @@
    "hinweis": null
   },
   {
-   "id": "l0924",
+   "id": "l0923",
    "interpret": "Thomas Anders",
    "titel": "Win the Race",
    "jahr": 2016,
@@ -23087,7 +23063,7 @@
    "hinweis": null
   },
   {
-   "id": "l0925",
+   "id": "l0924",
    "interpret": "Thomas Anders",
    "titel": "You Are Not Alone",
    "jahr": 2016,
@@ -23109,7 +23085,7 @@
    "hinweis": null
   },
   {
-   "id": "l0926",
+   "id": "l0925",
    "interpret": "Thomas Anders",
    "titel": "You Can Win If You Want",
    "jahr": 2016,
@@ -23131,7 +23107,7 @@
    "hinweis": null
   },
   {
-   "id": "l0927",
+   "id": "l0926",
    "interpret": "Thomas Katrozan",
    "titel": "Glücksmoment",
    "jahr": 2016,
@@ -23158,7 +23134,7 @@
    "hinweis": "weitere Charts: AT 73"
   },
   {
-   "id": "l0928",
+   "id": "l0927",
    "interpret": "Vanessa Mai",
    "titel": "Du und ich",
    "jahr": 2016,
@@ -23184,7 +23160,7 @@
    "hinweis": null
   },
   {
-   "id": "l0929",
+   "id": "l0928",
    "interpret": "Vanessa Mai",
    "titel": "Für dich",
    "jahr": 2016,
@@ -23211,7 +23187,7 @@
    "hinweis": null
   },
   {
-   "id": "l0930",
+   "id": "l0929",
    "interpret": "Vanessa Mai",
    "titel": "Herz an Herz",
    "jahr": 2016,
@@ -23237,7 +23213,7 @@
    "hinweis": null
   },
   {
-   "id": "l0931",
+   "id": "l0930",
    "interpret": "Vanessa Mai",
    "titel": "Ich hör auf mein Herz",
    "jahr": 2016,
@@ -23263,7 +23239,7 @@
    "hinweis": null
   },
   {
-   "id": "l0932",
+   "id": "l0931",
    "interpret": "Vanessa Mai",
    "titel": "Ich liebe dich",
    "jahr": 2016,
@@ -23287,7 +23263,7 @@
    "hinweis": null
   },
   {
-   "id": "l0933",
+   "id": "l0932",
    "interpret": "Vanessa Mai",
    "titel": "Ich sterb für dich",
    "jahr": 2016,
@@ -23317,7 +23293,7 @@
    "hinweis": "weitere Charts: AT 48, CH 77; Fassung von „And When I Die“"
   },
   {
-   "id": "l0934",
+   "id": "l0933",
    "interpret": "Vanessa Mai",
    "titel": "Kann’s nicht glauben",
    "jahr": 2016,
@@ -23343,7 +23319,7 @@
    "hinweis": null
   },
   {
-   "id": "l0935",
+   "id": "l0934",
    "interpret": "Vanessa Mai",
    "titel": "Meilenweit",
    "jahr": 2016,
@@ -23368,7 +23344,7 @@
    "hinweis": null
   },
   {
-   "id": "l0936",
+   "id": "l0935",
    "interpret": "Vanessa Mai",
    "titel": "Ohne dich",
    "jahr": 2016,
@@ -23392,7 +23368,7 @@
    "hinweis": null
   },
   {
-   "id": "l0937",
+   "id": "l0936",
    "interpret": "Vanessa Mai",
    "titel": "Phänomenal",
    "jahr": 2016,
@@ -23418,7 +23394,7 @@
    "hinweis": null
   },
   {
-   "id": "l0938",
+   "id": "l0937",
    "interpret": "Vanessa Mai",
    "titel": "Wie ein Blitz",
    "jahr": 2016,
@@ -23444,7 +23420,7 @@
    "hinweis": null
   },
   {
-   "id": "l0939",
+   "id": "l0938",
    "interpret": "Vanessa Mai",
    "titel": "Willst du oder nicht",
    "jahr": 2016,
@@ -23470,7 +23446,7 @@
    "hinweis": null
   },
   {
-   "id": "l0940",
+   "id": "l0939",
    "interpret": "Vanessa Mai",
    "titel": "Wir sind heut schwindelfrei",
    "jahr": 2016,
@@ -23496,7 +23472,7 @@
    "hinweis": null
   },
   {
-   "id": "l0941",
+   "id": "l0940",
    "interpret": "Vanessa Mai",
    "titel": "Wunder gibt’s nicht nur im Himmel",
    "jahr": 2016,
@@ -23522,7 +23498,7 @@
    "hinweis": null
   },
   {
-   "id": "l0942",
+   "id": "l0941",
    "interpret": "Alexander Klaws, Prince Damien / Pietro Lombardi, Juliette Schoppmann",
    "titel": "We Have a Dream",
    "jahr": 2017,
@@ -23544,7 +23520,7 @@
    "hinweis": null
   },
   {
-   "id": "l0943",
+   "id": "l0942",
    "interpret": "Andrea Berg",
    "titel": "Der ultimative Andrea Berg Hitmix",
    "jahr": 2017,
@@ -23566,7 +23542,7 @@
    "hinweis": null
   },
   {
-   "id": "l0944",
+   "id": "l0943",
    "interpret": "Dúlamán",
    "titel": "Amazing Grace",
    "jahr": 2017,
@@ -23588,7 +23564,7 @@
    "hinweis": null
   },
   {
-   "id": "l0945",
+   "id": "l0944",
    "interpret": "Dúlamán",
    "titel": "Auld Lang Syne",
    "jahr": 2017,
@@ -23610,7 +23586,7 @@
    "hinweis": null
   },
   {
-   "id": "l0946",
+   "id": "l0945",
    "interpret": "Dúlamán",
    "titel": "Brother Louie",
    "jahr": 2017,
@@ -23633,7 +23609,7 @@
    "hinweis": null
   },
   {
-   "id": "l0947",
+   "id": "l0946",
    "interpret": "Dúlamán",
    "titel": "Cheri, Cheri Lady",
    "jahr": 2017,
@@ -23656,7 +23632,7 @@
    "hinweis": null
   },
   {
-   "id": "l0948",
+   "id": "l0947",
    "interpret": "Dúlamán",
    "titel": "Danny Boy",
    "jahr": 2017,
@@ -23678,7 +23654,7 @@
    "hinweis": null
   },
   {
-   "id": "l0949",
+   "id": "l0948",
    "interpret": "Dúlamán",
    "titel": "Dúlamán",
    "jahr": 2017,
@@ -23700,7 +23676,7 @@
    "hinweis": null
   },
   {
-   "id": "l0950",
+   "id": "l0949",
    "interpret": "Dúlamán",
    "titel": "Greensleeves",
    "jahr": 2017,
@@ -23722,7 +23698,7 @@
    "hinweis": null
   },
   {
-   "id": "l0951",
+   "id": "l0950",
    "interpret": "Dúlamán",
    "titel": "Irish Rover",
    "jahr": 2017,
@@ -23744,7 +23720,7 @@
    "hinweis": null
   },
   {
-   "id": "l0952",
+   "id": "l0951",
    "interpret": "Dúlamán",
    "titel": "Mull of Kintyre",
    "jahr": 2017,
@@ -23766,7 +23742,7 @@
    "hinweis": null
   },
   {
-   "id": "l0953",
+   "id": "l0952",
    "interpret": "Dúlamán",
    "titel": "Scarborough Fair",
    "jahr": 2017,
@@ -23788,7 +23764,7 @@
    "hinweis": null
   },
   {
-   "id": "l0954",
+   "id": "l0953",
    "interpret": "Dúlamán",
    "titel": "The Last Rose of Summer",
    "jahr": 2017,
@@ -23810,7 +23786,7 @@
    "hinweis": null
   },
   {
-   "id": "l0955",
+   "id": "l0954",
    "interpret": "Dúlamán",
    "titel": "Whiskey in the Jar",
    "jahr": 2017,
@@ -23832,7 +23808,7 @@
    "hinweis": null
   },
   {
-   "id": "l0956",
+   "id": "l0955",
    "interpret": "Dúlamán",
    "titel": "Who’ll Come with Me",
    "jahr": 2017,
@@ -23854,7 +23830,7 @@
    "hinweis": null
   },
   {
-   "id": "l0957",
+   "id": "l0956",
    "interpret": "Dúlamán",
    "titel": "You Raise Me Up",
    "jahr": 2017,
@@ -23876,7 +23852,7 @@
    "hinweis": null
   },
   {
-   "id": "l0958",
+   "id": "l0957",
    "interpret": "Dúlamán",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2017,
@@ -23899,7 +23875,7 @@
    "hinweis": null
   },
   {
-   "id": "l0959",
+   "id": "l0958",
    "interpret": "Juliette Schoppmann",
    "titel": "Für dich",
    "jahr": 2017,
@@ -23921,7 +23897,7 @@
    "hinweis": null
   },
   {
-   "id": "l0960",
+   "id": "l0959",
    "interpret": "Kay One",
    "titel": "Louis Louis",
    "jahr": 2017,
@@ -23947,7 +23923,7 @@
    "hinweis": "weitere Charts: AT 16, CH 58; Fassung von „Brother Louie“"
   },
   {
-   "id": "l0961",
+   "id": "l0960",
    "interpret": "Lindsay",
    "titel": "Deze nacht kan echt geen zonde zijn",
    "jahr": 2017,
@@ -23969,7 +23945,7 @@
    "hinweis": "Fassung von „Diese Nacht ist jede Sünde wert“"
   },
   {
-   "id": "l0962",
+   "id": "l0961",
    "interpret": "Vanessa Mai",
    "titel": "Dieser eine Augenblick",
    "jahr": 2017,
@@ -23993,7 +23969,7 @@
    "hinweis": null
   },
   {
-   "id": "l0963",
+   "id": "l0962",
    "interpret": "Vanessa Mai",
    "titel": "Ich hätte niemals gedacht",
    "jahr": 2017,
@@ -24017,7 +23993,7 @@
    "hinweis": null
   },
   {
-   "id": "l0964",
+   "id": "l0963",
    "interpret": "Vanessa Mai",
    "titel": "Ich kann heut Nacht nicht schlafen",
    "jahr": 2017,
@@ -24043,7 +24019,7 @@
    "hinweis": null
   },
   {
-   "id": "l0965",
+   "id": "l0964",
    "interpret": "Vanessa Mai",
    "titel": "Ich vermiss dich so",
    "jahr": 2017,
@@ -24067,7 +24043,7 @@
    "hinweis": null
   },
   {
-   "id": "l0966",
+   "id": "l0965",
    "interpret": "Vanessa Mai",
    "titel": "Ja bei Nacht da leuchten all die Sterne",
    "jahr": 2017,
@@ -24091,7 +24067,7 @@
    "hinweis": null
   },
   {
-   "id": "l0967",
+   "id": "l0966",
    "interpret": "Vanessa Mai",
    "titel": "Liebe fragt nicht",
    "jahr": 2017,
@@ -24115,7 +24091,7 @@
    "hinweis": null
   },
   {
-   "id": "l0968",
+   "id": "l0967",
    "interpret": "Vanessa Mai",
    "titel": "Mit dem Herz durch die Wand",
    "jahr": 2017,
@@ -24139,7 +24115,7 @@
    "hinweis": null
   },
   {
-   "id": "l0969",
+   "id": "l0968",
    "interpret": "Vanessa Mai",
    "titel": "Nachts an meinem Fenster",
    "jahr": 2017,
@@ -24163,7 +24139,7 @@
    "hinweis": null
   },
   {
-   "id": "l0970",
+   "id": "l0969",
    "interpret": "Vanessa Mai",
    "titel": "Regenbogen",
    "jahr": 2017,
@@ -24188,7 +24164,7 @@
    "hinweis": null
   },
   {
-   "id": "l0971",
+   "id": "l0970",
    "interpret": "Vanessa Mai",
    "titel": "Unbekannter Engel",
    "jahr": 2017,
@@ -24212,7 +24188,7 @@
    "hinweis": null
   },
   {
-   "id": "l0972",
+   "id": "l0971",
    "interpret": "Vanessa Mai",
    "titel": "Und wenn ich träum",
    "jahr": 2017,
@@ -24237,7 +24213,7 @@
    "hinweis": null
   },
   {
-   "id": "l0973",
+   "id": "l0972",
    "interpret": "Vanessa Mai",
    "titel": "Unser Lied",
    "jahr": 2017,
@@ -24261,7 +24237,7 @@
    "hinweis": null
   },
   {
-   "id": "l0974",
+   "id": "l0973",
    "interpret": "Vanessa Mai",
    "titel": "Wolke",
    "jahr": 2017,
@@ -24285,7 +24261,7 @@
    "hinweis": null
   },
   {
-   "id": "l0975",
+   "id": "l0974",
    "interpret": "Willy Sommers",
    "titel": "Als je diep in mijn ogen kijkt",
    "jahr": 2017,
@@ -24307,7 +24283,7 @@
    "hinweis": "Fassung von „Wenn du mir in die Augen schaust“"
   },
   {
-   "id": "l0976",
+   "id": "l0975",
    "interpret": "Anna-Maria Zimmermann",
    "titel": "Scheiß egal",
    "jahr": 2018,
@@ -24330,7 +24306,7 @@
    "hinweis": null
   },
   {
-   "id": "l0977",
+   "id": "l0976",
    "interpret": "Marie Wegener",
    "titel": "Königlich",
    "jahr": 2018,
@@ -24361,7 +24337,7 @@
    "hinweis": "weitere Charts: AT 10, CH 11"
   },
   {
-   "id": "l0978",
+   "id": "l0977",
    "interpret": "Vanessa Mai",
    "titel": "Solange es dich gibt",
    "jahr": 2018,
@@ -24385,7 +24361,7 @@
    "hinweis": null
   },
   {
-   "id": "l0979",
+   "id": "l0978",
    "interpret": "Capital Bra",
    "titel": "Cherry Lady",
    "jahr": 2019,
@@ -24410,7 +24386,7 @@
    "hinweis": null
   },
   {
-   "id": "l0980",
+   "id": "l0979",
    "interpret": "Chiara D’Amico",
    "titel": "Eine Nacht",
    "jahr": 2020,
@@ -24437,7 +24413,7 @@
    "hinweis": "weitere Charts: CH 67"
   },
   {
-   "id": "l0981",
+   "id": "l0980",
    "interpret": "Joshua Tappe",
    "titel": "Eine Nacht",
    "jahr": 2020,
@@ -24460,7 +24436,7 @@
    "hinweis": null
   },
   {
-   "id": "l0982",
+   "id": "l0981",
    "interpret": "Marta Rosinski / Gabriel Winter",
    "titel": "You Can Win If You Want",
    "jahr": 2020,
@@ -24482,7 +24458,7 @@
    "hinweis": null
   },
   {
-   "id": "l0983",
+   "id": "l0982",
    "interpret": "Marta Rosinski / Gabriel Winter",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2020,
@@ -24504,7 +24480,7 @@
    "hinweis": null
   },
   {
-   "id": "l0984",
+   "id": "l0983",
    "interpret": "Paulina Wagner",
    "titel": "Eine Nacht",
    "jahr": 2020,
@@ -24527,7 +24503,7 @@
    "hinweis": null
   },
   {
-   "id": "l0985",
+   "id": "l0984",
    "interpret": "Ramon Roselly",
    "titel": "Eine Nacht",
    "jahr": 2020,
@@ -24556,7 +24532,7 @@
    "hinweis": "weitere Charts: AT 9, CH 5"
   },
   {
-   "id": "l0986",
+   "id": "l0985",
    "interpret": "Vize × Imanbek × Dieter Bohlen feat. Leony",
    "titel": "Brother Louie",
    "jahr": 2020,
@@ -24582,7 +24558,7 @@
    "hinweis": "weitere Charts: AT 58"
   },
   {
-   "id": "l0987",
+   "id": "l0986",
    "interpret": "Lian Ross",
    "titel": "You Can Win If You Want",
    "jahr": 2021,
@@ -24604,7 +24580,7 @@
    "hinweis": null
   },
   {
-   "id": "l0988",
+   "id": "l0987",
    "interpret": "Sao Band",
    "titel": "You Can Win If You Want",
    "jahr": 2021,
@@ -24626,7 +24602,7 @@
    "hinweis": null
   },
   {
-   "id": "l0989",
+   "id": "l0988",
    "interpret": "Anstandslos & Durchgeknallt x Tiscore x Dieter Bohlen",
    "titel": "You Can Win If You Want",
    "jahr": 2022,
@@ -24648,7 +24624,7 @@
    "hinweis": null
   },
   {
-   "id": "l0990",
+   "id": "l0989",
    "interpret": "FXBII / Dieter Bohlen",
    "titel": "Cheri, Cheri Lady",
    "jahr": 2022,
@@ -24671,7 +24647,7 @@
    "hinweis": null
   },
   {
-   "id": "l0991",
+   "id": "l0990",
    "interpret": "Radio Flatland",
    "titel": "You Can Win If You Want",
    "jahr": 2022,
@@ -24693,7 +24669,7 @@
    "hinweis": null
   },
   {
-   "id": "l0992",
+   "id": "l0991",
    "interpret": "Dieter Bohlen x Katja Krasavice x Pietro Lombardi",
    "titel": "You’re My Heart, You’re My Soul",
    "jahr": 2023,
@@ -24715,7 +24691,7 @@
    "hinweis": null
   },
   {
-   "id": "l0993",
+   "id": "l0992",
    "interpret": "Modern System",
    "titel": "You Can Win If You Want",
    "jahr": 2023,
@@ -24737,7 +24713,7 @@
    "hinweis": null
   },
   {
-   "id": "l0994",
+   "id": "l0993",
    "interpret": "Lorenz Büffel / Knossi",
    "titel": "Midnight Lady",
    "jahr": 2024,
@@ -24759,7 +24735,7 @@
    "hinweis": null
   },
   {
-   "id": "l0995",
+   "id": "l0994",
    "interpret": "Twenty4tim x Dieter Bohlen",
    "titel": "Cheri, Cheri Lady",
    "jahr": 2024,
