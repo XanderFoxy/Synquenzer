@@ -11,3 +11,9 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Liedliste als Bausteine schreiben (teil1.json, teil2.json ...)
 - Netz: nur *.wikipedia.org per curl erreichbar (iTunes-API, Discogs, MusicBrainz, IMSLP, YouTube gesperrt). WebSearch-Tool geht.
 - Wikipedia-Intros + Infobox gespeichert: weihnachten-bau/wiki_en/*.json (60 Artikel), wiki_de/*.json; Skript hole_wiki.py (mit Retry), Listen titel_en.txt / titel_de.txt
+- Übersichten: weihnachten-bau/uebersicht_en.txt, uebersicht_de.txt (Infobox+Intro je Lied) – Grundlage für "geprüft"
+- Volltexte laufen: weihnachten-bau/voll_en/*.txt, voll_de/*.txt (Skript hole_voll.py, überspringt Vorhandenes)
+- Entscheidung: interpret = wer das Lied zuerst zum Hit machte; spätere berühmte Fassungen in "weitere_bekannte_fassungen" + zweiter kaufen-Eintrag
+- Traditionelle/deutsche Volks-/Kirchenlieder: typ "traditionell", kein Original-Interpret, ehrlich so markiert
+## Nächster Schritt
+- Bausteine teil_*.py schreiben (Liste von dicts), danach bau.py -> weihnachten.json

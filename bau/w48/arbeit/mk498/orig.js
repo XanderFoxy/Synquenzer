@@ -415,10 +415,12 @@ lcdShow('TIMBRE',OG.sync?'beide: jeder Regler stellt T1 und T2 gleich (Anzeige z
 }
 function oSoloSet(t){OG.solo=t;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:t|0});}catch(e){logErr(e);}lcdShow('TIMBRE SOLO',t?'nur Timbre '+t+' klingt · TIMBRE = Solo aus':'aus · beide Timbres klingen');haptic('tick');renderSoon();}
 function oSoloOff(){if(!OG.solo)return;OG.solo=0;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:0});}catch(e){}}
-function oNavFit(box,tabs,nav){
+function oNavFit(box,tabs,nav,again){
 if(!box||!tabs||!nav)return;
-try{const br=box.getBoundingClientRect(),over=()=>[...tabs.querySelectorAll('.tab')].some(t=>t.scrollWidth>t.clientWidth+.5||t.getBoundingClientRect().right>br.right+.5);
-if(!over())return;for(const a of nav.querySelectorAll('.mkar'))a.style.display='none';if(over())nav.style.display='none';}catch(e){}
+const go=()=>{try{if(!box.isConnected)return;const br=box.getBoundingClientRect();if(!br.width){if(!again)requestAnimationFrame(()=>oNavFit(box,tabs,nav,1));return;}
+const over=()=>[...tabs.querySelectorAll('.tab')].some(t=>t.scrollWidth>t.clientWidth+.5||t.getBoundingClientRect().right>br.right+.5);
+if(!over())return;for(const a of nav.querySelectorAll('.mkar'))a.style.display='none';if(over())nav.style.display='none';}catch(e){}};
+if(again)go();else requestAnimationFrame(go);
 }
 function oRebuild(){if(P.pg&&P.pg.isConnected&&P.tab==='orig')build(P.pg,P.i);}
 // Anzeige

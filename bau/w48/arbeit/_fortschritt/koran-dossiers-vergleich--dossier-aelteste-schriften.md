@@ -9,3 +9,4 @@
 siehe arbeit_aelteste/plan.md
 ## Nächster Schritt
 - Recherche der Kernzahlen (Web), Notizen in arbeit_aelteste/belege.md
+- Recherche Teil 1 fertig (Sumer, Ägypten, Enheduanna, Gilgamesch, Atrahasis, Rigveda, Mitanni, Avesta, Ketef Hinom, Qumran, Jesaja, P52) -> arbeit_aelteste/belege.md
