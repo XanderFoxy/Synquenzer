@@ -25,7 +25,7 @@ PROJEKTE = {
   "quelle": [W_DE, W_LISTE]
 }
 
-def pseudonyme(zeilen_datei):
+def pseudonyme(zeilen_datei, liste_raw=''):
     zeilen = [z.rstrip('\n') for z in open(zeilen_datei, encoding='utf-8') if z.strip()]
     rows = []
     for z in zeilen:
@@ -61,7 +61,11 @@ def pseudonyme(zeilen_datei):
           "beispiele": beispiele[:8],
           "quelle": [W_LISTE] + b["extra_quelle"] if treffer else b["extra_quelle"],
         }
-        if not treffer:
+        n_int = len(re.findall(r"\[\[Dieter Bohlen\|" + re.escape(name).replace("’", "[’']") + r"\]\]", liste_raw, flags=re.I))
+        if n_int:
+            e["als_interpret_in_de_liste"] = n_int
+            if W_LISTE not in e["quelle"]: e["quelle"] = [W_LISTE] + e["quelle"]
+        if not treffer and not n_int:
             e["hinweis"] = "In der Autorenliste nicht als Pseudonym-Spalte geführt; Beleg über die angegebene Quelle."
         out.append(e)
     return out, PROJEKTE

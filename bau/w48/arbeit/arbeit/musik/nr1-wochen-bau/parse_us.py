@@ -6,11 +6,14 @@ E = json.load(open(B + 'roh/en.json', encoding='utf-8'))
 MON = {m: i for i, m in enumerate(['January','February','March','April','May','June','July','August','September','October','November','December'], 1)}
 def clean(s):
     s = re.sub(r'<ref[^>]*/>', '', s); s = re.sub(r'<ref.*?</ref>', '', s, flags=re.S); s = re.sub(r'\{\{efn.*?\}\}', '', s, flags=re.S)
-    s = re.sub(r'\{\{sort\|[^|}]*\|([^}]*)\}\}', r'\1', s); s = re.sub(r'\{\{[^{}]*\}\}', '', s)
+    s = re.sub(r'\{\{small\|([^{}]*)\}\}', r'\1', s)
+    s = re.sub(r'\{\{sortname\|([^|}]*)\|([^|}]*)(?:\|[^}]*)?\}\}', lambda m: (m.group(1) + ' ' + m.group(2)).strip(), s)
+    s = re.sub(r'\{\{sort\|[^|}]*\|((?:\[\[[^\]]*\]\]|[^}])*)\}\}', r'\1', s); s = re.sub(r'\{\{[^{}]*\}\}', '', s)
     s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s); s = s.replace("''", '').replace('&nbsp;', ' ')
     return re.sub(r'\s+', ' ', s).strip()
 def song(cell):
     c = re.sub(r'<ref[^>]*/>', '', cell); c = re.sub(r'<ref.*?</ref>', '', c, flags=re.S)
+    c = re.sub(r'\{\{small\|((?:\[\[[^\]]*\]\]|[^{}])*)\}\}', r'<small>\1</small>', c)
     teile = re.split(r'<br\s*/?>', c, maxsplit=1)
     titel = clean(teile[0]).strip('"“” ')
     titel = re.sub(r'"\s*/\s*"', ' / ', titel)

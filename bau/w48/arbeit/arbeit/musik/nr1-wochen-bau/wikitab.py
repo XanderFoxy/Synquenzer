@@ -25,6 +25,8 @@ def split_top(s, sep):
         i += 1
     teile.append(s[start:]); return teile
 def trenne_attr(t):
+    m0 = re.match(r'^\s*((?:(?:rowspan|colspan)\s*=\s*"?\d+"?\s*)+)(\{\{.*)$', t, re.S)
+    if m0: return (m0.group(1), m0.group(2))
     tiefe = 0; i = 0
     while i < len(t):
         if t.startswith('[[', i) or t.startswith('{{', i): tiefe += 1; i += 2; continue

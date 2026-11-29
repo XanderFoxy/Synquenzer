@@ -415,12 +415,13 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
   background: var(--bg); background-image: var(--muster); color: var(--ink);
   border-radius: 22px 22px 0 0; overflow: auto; overscroll-behavior: contain;
   padding: 8px var(--rand-x) calc(18px + var(--sb));
-  transform: translateY(104%); transition: transform .28s cubic-bezier(.2,.8,.2,1);
+  transform: translateY(104%); visibility: hidden;
+  transition: transform .28s cubic-bezier(.2,.8,.2,1), visibility 0s linear .3s;
   box-shadow: 0 -10px 40px rgba(0,0,0,.35);
 }
 .sheet.offen { pointer-events: auto; }
 .sheet.offen .sheet-hg { opacity: 1; }
-.sheet.offen .sheet-box { transform: none; }
+.sheet.offen .sheet-box { transform: none; visibility: visible; transition: transform .28s cubic-bezier(.2,.8,.2,1), visibility 0s; }
 .sheet-griff { width: 44px; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 30%, transparent); margin: 2px auto 8px; }
 .sheet-zu { position: sticky; top: 0; float: right; margin: -4px -4px 6px 8px; z-index: 2; }
 .sheet-inhalt { clear: both; }
