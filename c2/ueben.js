@@ -246,7 +246,7 @@ export function zeichneUebung(u, el, { modus = 'ueben', onFertig = () => {}, onA
  * eintraege: [{ u, uid, pool, bereich, thema }]; modus 'ueben' | 'pruefung'
  */
 export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraege, modus = 'ueben', zurueck = '#/heute', nochmal = null, onEnde = null }) {
-  const ergebnisse = new Array(eintraege.length).fill(null); let i = 0, ctrl = null, gebucht = false;
+  const ergebnisse = new Array(eintraege.length).fill(null); let i = 0, ctrl = null, gebucht = false, uhr = null;
   view.innerHTML = `<section class="sitzung" data-bereich="${esc(bereich)}" data-modus="${modus}">
     <header class="s-kopf"><a class="rund" href="${esc(zurueck)}" aria-label="Beenden">${SYM.kreuz}</a>
       <div class="s-fort"><div class="balken"><i></i></div><span class="s-zahl"></span></div>
@@ -262,12 +262,15 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
       onFertig: (erg) => {
         ergebnisse[i] = { erg, antwort: ctrl.antwort() };
         const auch = !erg.richtig && OFFEN.has(e.u.typ) ? '<button class="textknopf auch-richtig" data-auch>Meine Antwort ist auch richtig</button>' : '';
-        fuss.innerHTML = `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Auswertung'}</button>${auch}`; fuss.querySelector('button').focus({ preventScroll: true });
+        fuss.innerHTML = `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Auswertung'}</button>${auch}`;
+        const wk = fuss.querySelector('[data-weiter]'); wk.focus({ preventScroll: true }); neuGezeigt();   // Doppeltipp auf Prüfen springt nicht gleich weiter
+        zeigeRueck(karte.querySelector('.u-rueck .rueck'), wk);
+        const stelle = i; uhr?.halt(); uhr = autoWeiter(wk, view.querySelector('.sitzung'), weiterZeit(erg.richtig, e.u.erklaerung), () => { if (stelle === i) weiter(); });
       },
     });
     karte.dataset.uid = e.uid;
     fuss.innerHTML = modus === 'pruefung' ? `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Abgeben'}</button>` : '';
-    view.querySelector('.sitzung').scrollIntoView?.({ block: 'start' });
+    view.querySelector('.sitzung').scrollIntoView?.({ block: 'start' }); neuGezeigt();
   }
   fuss.addEventListener('click', (ev) => {
     if (ev.target.closest('[data-auch]') && ergebnisse[i]) {   // Selbsteinschätzung: nur bei offenen Antworten, die eine Lösungsliste nicht vorhersehen kann
@@ -276,10 +279,14 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
       ev.target.closest('[data-auch]').remove(); return;
     }
     if (!ev.target.closest('[data-weiter]')) return;
+    weiter();
+  });
+  function weiter() {   // ein Weg für Knopf und Uhr: zählt jede Antwort genau einmal
+    uhr?.halt(); uhr = null;
     if (modus === 'pruefung') ergebnisse[i] = { antwort: ctrl.antwort() };
     else if (ergebnisse[i] && !ergebnisse[i].gebucht) { buchen(i, ergebnisse[i].erg); ergebnisse[i].gebucht = true; }
     i++; if (i < eintraege.length) zeige(); else ende();
-  });
+  }
   function ende() {
     if (modus === 'pruefung') eintraege.forEach((e, k) => { const r = ergebnisse[k] || { antwort: null }; r.erg = auswerten(e.u, r.antwort); ergebnisse[k] = r; buchen(k, r.erg); });
     const bearbeitet = ergebnisse.filter(Boolean); const richtig = bearbeitet.filter((r) => r.erg.richtig).length;
@@ -295,11 +302,56 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
     karte.innerHTML = `<div class="ergebnis-kopf"><div class="ring" style="--w:${quote}">${quote} %</div><div><h3>${richtig} von ${eintraege.length} richtig</h3><p class="leise">+${richtig * 10} Punkte${modus === 'pruefung' ? ` · ${quote >= 60 ? 'Prüfungsziel (60 %) erreicht' : 'Ziel in der Prüfung: 60 %'}` : ''}</p></div></div>
       ${liste ? `<h4>${modus === 'pruefung' ? 'Korrektur' : 'Zum Nachlesen'}</h4><ul class="uebersicht">${liste}</ul>` : '<p class="lob">Alles richtig. Stark.</p>'}`;
     fuss.innerHTML = `${nochmal ? '<button class="knopf haupt breit" data-nochmal>Noch eine Runde</button>' : ''}<a class="knopf breit zweit" href="${esc(zurueck)}">Fertig</a>${wunschLink(zurueck === '#/heute' ? 'heute' : bereich)}`;
-    fuss.querySelector('[data-nochmal]')?.addEventListener('click', nochmal);
+    fuss.querySelector('[data-nochmal]')?.addEventListener('click', nochmal); neuGezeigt();
     onEnde?.(ergebnisse, eintraege);
   }
   if (!eintraege.length) { karte.innerHTML = '<p>Hier gibt es gerade nichts zu üben.</p>'; fuss.innerHTML = `<a class="knopf breit" href="${esc(zurueck)}">Zurück</a>`; return; }
   zeige();
+}
+// 0.7.0: Nach einer Antwort von selbst weiter – richtig nach ~1,2 s, daneben nach ~2,5 s (mit Erklärung etwas länger).
+// Ein Balken im Weiter-Knopf zeigt die Zeit (nur transform). Tippen irgendwo in der Übung hält an, der Knopf bleibt.
+// App-Wechsel, Mitteilung, Sperre oder Seitenwechsel halten ebenfalls an – zurück geht es mit dem Knopf an derselben Stelle.
+export function weiterZeit(richtig, erkl = '') { if (richtig) return 1200; const n = String(erkl || '').length; return Math.min(6000, 2500 + Math.max(0, n - 60) * 25); }
+export function autoWeiter(knopf, bereich, ms, los) {
+  let aus = false, t = 0;
+  const balken = document.createElement('i'); balken.className = 'weiter-uhr'; balken.setAttribute('aria-hidden', 'true');
+  knopf.classList.add('mit-uhr'); knopf.append(balken);
+  const halt = () => {
+    if (aus) return; aus = true; clearTimeout(t);
+    balken.remove(); knopf.classList.remove('mit-uhr'); knopf.classList.add('angehalten');
+    bereich.removeEventListener('pointerdown', tipp, true); removeEventListener('fs-weg', halt);
+    document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', halt); removeEventListener('blur', halt);
+  };
+  const tipp = () => halt();   // auch der Druck auf Weiter selbst: sonst könnte die Uhr zwischen Aufsetzen und Loslassen umschalten
+  const sicht = () => { if (document.visibilityState === 'hidden') halt(); };
+  bereich.addEventListener('pointerdown', tipp, true); addEventListener('fs-weg', halt);
+  document.addEventListener('visibilitychange', sicht); addEventListener('pagehide', halt); addEventListener('blur', halt);
+  if (document.visibilityState === 'hidden') { halt(); return { halt }; }
+  balken.style.transform = 'scaleX(1)';
+  requestAnimationFrame(() => requestAnimationFrame(() => { if (aus) return; balken.style.transition = `transform ${ms}ms linear`; balken.style.transform = 'scaleX(0)'; }));
+  t = setTimeout(() => { if (aus || !knopf.isConnected) return; halt(); los(); }, ms);
+  return { halt };
+}
+// 0.7.0: Schutz gegen Geistertipps. Nach dem Umschalten (Weiter, Uhr, Ergebnis) trifft ein Tipp, der noch vorher begann
+// (Finger lag schon auf Weiter) oder gleich danach kommt (Doppeltipp, < 400 ms), nichts Neues – weder die neue Aufgabe noch die
+// Leiste unten. Ein Wächter für die ganze Seite (einmal angemeldet). Tastatur und Programm-Klicks (detail 0) bleiben frei.
+let geschuetztSeit = 0, druckZeit = 0;
+addEventListener('pointerdown', () => { druckZeit = performance.now(); }, true);
+addEventListener('click', (e) => { if (!geschuetztSeit || e.detail === 0) return; const t = performance.now(); if (druckZeit < geschuetztSeit || t - geschuetztSeit < 400) { e.preventDefault(); e.stopPropagation(); } }, true);
+addEventListener('fs-weg', () => { geschuetztSeit = 0; });   // neue Seite: Wächter aus
+export function neuGezeigt() { geschuetztSeit = performance.now(); }
+// 0.7.0: Rückmeldung (richtig/falsch + Erklärung) ins Bild holen, bevor es von selbst weitergeht. Quer liegt sie sonst unter
+// dem Rand, und die Uhr schaltete weiter, ohne dass man sie gesehen hat. Hochkant/aufgeklappt ist sie schon sichtbar: dann nichts.
+export function zeigeRueck(rueck, knopf) {
+  if (!rueck) return;
+  const nav = document.getElementById('nav'), fuss = knopf?.parentElement;
+  const klebt = fuss && getComputedStyle(fuss).position === 'sticky';
+  let grenze = Math.min(innerHeight, nav ? nav.getBoundingClientRect().top : innerHeight);
+  if (klebt) grenze = Math.min(grenze, fuss.getBoundingClientRect().top);
+  const r = rueck.getBoundingClientRect(), ziel = Math.max(r.bottom, knopf && !klebt ? knopf.getBoundingClientRect().bottom : 0);
+  if (r.bottom <= grenze - 4 && ziel <= grenze) return;
+  const dy = Math.min(ziel - grenze + 8, r.top - 8);
+  if (dy > 0) scrollBy({ top: dy, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
 // Kandidaten aus einer Grammatik-Datei
 export const kandidatenAus = (d, bereich = 'grammatik') => (d.uebungen || []).map((u) => ({ u, uid: `${bereich}/${d.id}/${u.id}`, pool: `${bereich}/${d.id}`, bereich, thema: `${bereich}/${d.id}`, typ: mischTyp(u) }));

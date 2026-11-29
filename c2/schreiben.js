@@ -29,7 +29,7 @@ export async function seite(view, id, art = 'schreiben', opt = {}) {
       <div class="procontra"><div><h4>Pro</h4><ul>${(d.pro || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Contra</h4><ul>${(d.contra || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
       ${d.beispiele?.length ? `<h4>Beispiele</h4><ul>${d.beispiele.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</section>
     <section class="karte redemittel"><h3>Redemittel</h3><div class="segment klein" data-rm>${RM.filter(([k]) => rm[k]?.length).map(([k, n], i) => `<button data-r="${k}" aria-pressed="${i === 0}">${n}</button>`).join('')}</div>
-      <div class="rm-liste" data-rm-liste></div>${schreiben ? '<p class="leise">Tippen fügt das Redemittel in deinen Text ein.</p>' : ''}</section>
+      <div class="rm-liste" data-rm-liste></div><p class="leise">${schreiben ? 'Tippen fügt das Redemittel in deinen Text ein.' : 'Tippen schreibt das Redemittel in deine Notizen.'}</p></section>
     <section class="karte aufgabe"><span class="ueber">${schreiben ? 'Schreibaufgabe' : 'Sprechaufgabe'}</span><p class="aufgabe-text">${esc(schreiben ? d.schreibaufgabe : d.sprechaufgabe)}</p>
       <div class="timer"><div class="chips">${zeiten.map((z, i) => `<button class="chip-knopf" data-min="${z}" aria-pressed="${i === 0}">${z} Min.${!schreiben && opt.pruefung && i === 0 ? ' Vorbereitung' : ''}</button>`).join('')}</div><span class="uhr-chip gross" data-uhr>${SYM.uhr} ${zeiten[0]}:00</span><button class="knopf zweit" data-timer>Start</button></div>
       ${schreiben ? `<textarea class="feld text" rows="12" placeholder="Dein Text …" aria-label="Dein Text" spellcheck="false" autocorrect="off">${esc(entwurf)}</textarea><p class="leise" data-woerter>${zaehle(entwurf)} Wörter · Ziel ca. ${opt.pruefung ? 350 : '180–350'}</p>`
@@ -50,9 +50,10 @@ export async function seite(view, id, art = 'schreiben', opt = {}) {
   const sichern = () => { speicher.aendere('entwuerfe', {}, (x) => { x[key] = feld.value; }); const w = view.querySelector('[data-woerter]'); if (w) w.textContent = `${zaehle(feld.value)} Wörter · Ziel ca. ${opt.pruefung ? 350 : '180–350'}`; };
   feld.addEventListener('input', sichern);
   view.querySelector('[data-rm-liste]').addEventListener('click', (ev) => {
-    const b = ev.target.closest('.rm'); if (!b || !schreiben) return;
-    const t = b.dataset.text.replace(/\s*…\s*$/, ' '); const s = feld.selectionStart ?? feld.value.length;
-    feld.value = feld.value.slice(0, s) + t + feld.value.slice(feld.selectionEnd ?? s); feld.focus(); feld.selectionStart = feld.selectionEnd = s + t.length; sichern();
+    const b = ev.target.closest('.rm'); if (!b) return;   // Sprechen: in die Notizen (vorher tat der Knopf dort nichts), ohne Tastatur aufzuklappen
+    const t = b.dataset.text.replace(/\s*…\s*$/, ' '); const s = schreiben ? (feld.selectionStart ?? feld.value.length) : feld.value.length;
+    const vor = s && !/\s/.test(feld.value[s - 1]) ? (schreiben ? ' ' : '\n') : '';   // nicht „Satz.Ich …“
+    feld.value = feld.value.slice(0, s) + vor + t + feld.value.slice(schreiben ? (feld.selectionEnd ?? s) : s); if (schreiben) { feld.focus(); feld.selectionStart = feld.selectionEnd = s + vor.length + t.length; } sichern();
   });
   // Timer
   let min = zeiten[0], rest = min * 60, uhr = null; const chip = view.querySelector('[data-uhr]'), tk = view.querySelector('[data-timer]');
@@ -80,19 +81,31 @@ export async function seite(view, id, art = 'schreiben', opt = {}) {
 }
 function aufnahme(view) {
   const k = view.querySelector('[data-rec]'), st = view.querySelector('[data-rec-status]'), lst = view.querySelector('[data-rec-liste]');
-  let rec = null, stuecke = [], strom = null, t0 = 0;
+  let rec = null, stuecke = [], strom = null, t0 = 0, unterbrochen = false;
   if (!window.MediaRecorder || !navigator.mediaDevices?.getUserMedia) { k.disabled = true; st.textContent = 'Aufnahme wird von diesem Browser nicht unterstützt.'; return; }
-  addEventListener('fs-weg', () => { try { if (rec?.state === 'recording') rec.stop(); strom?.getTracks().forEach((t) => t.stop()); } catch { /* egal */ } }, { once: true });   // Mikrofon aus beim Verlassen
+  // Unterbrechung (App-Wechsel, Sperre, Anruf, Mikrofon weg): Aufnahme sauber beenden – das Bisherige bleibt zum Anhören
+  const unterbrich = () => { if (rec?.state !== 'recording') return; unterbrochen = true; try { rec.stop(); } catch { /* egal */ } };
+  const sicht = () => { if (document.visibilityState === 'hidden') unterbrich(); };
+  document.addEventListener('visibilitychange', sicht); addEventListener('pagehide', unterbrich);
+  addEventListener('fs-weg', () => { document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', unterbrich); try { if (rec?.state === 'recording') rec.stop(); strom?.getTracks().forEach((t) => t.stop()); } catch { /* egal */ } }, { once: true });   // Mikrofon aus beim Verlassen
   k.addEventListener('click', async () => {
-    if (rec && rec.state === 'recording') { rec.stop(); return; }
-    try { strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = 'Kein Zugriff auf das Mikrofon. Erlaube es in den Einstellungen.'; return; }
-    stuecke = []; rec = new MediaRecorder(strom); t0 = Date.now();
-    rec.ondataavailable = (e) => { if (e.data.size) stuecke.push(e.data); };
-    rec.onstop = () => {
-      strom.getTracks().forEach((t) => t.stop());
-      const url = URL.createObjectURL(new Blob(stuecke, { type: rec.mimeType || 'audio/mp4' })); const s = Math.round((Date.now() - t0) / 1000);
-      lst.insertAdjacentHTML('afterbegin', `<div class="aufn"><audio controls src="${url}"></audio><span class="leise">${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} Min.</span></div>`);
-      k.innerHTML = `${SYM.aufnahme} Neue Aufnahme`; k.classList.remove('nimmt'); st.textContent = 'Hör dich an: Was klingt schon sicher, wo stockst du?';
+    if (rec && rec.state === 'recording') { if (Date.now() - t0 < 700) return; rec.stop(); return; }   // Doppeltipp beim Start beendet nicht gleich wieder
+    if (k.dataset.holt) return; k.dataset.holt = '1';   // doppeltes Tippen startet nicht zwei Aufnahmen
+    try { strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = 'Kein Zugriff auf das Mikrofon. Erlaube es in den Einstellungen.'; return; } finally { delete k.dataset.holt; }
+    if (!k.isConnected) { strom.getTracks().forEach((t) => t.stop()); return; }   // inzwischen weggetippt: Mikrofon gleich wieder aus
+    stuecke = []; unterbrochen = false; const r = new MediaRecorder(strom), str = strom; rec = r; t0 = Date.now();
+    for (const t of str.getAudioTracks()) { t.addEventListener('ended', unterbrich); t.addEventListener('mute', unterbrich); }
+    r.ondataavailable = (e) => { if (e.data.size) stuecke.push(e.data); };
+    r.onerror = () => { unterbrochen = true; try { if (r.state !== 'inactive') r.stop(); } catch { /* egal */ } };
+    r.onstop = () => {
+      str.getTracks().forEach((t) => t.stop());
+      const s = Math.round((Date.now() - t0) / 1000);
+      if (stuecke.length) {
+        const url = URL.createObjectURL(new Blob(stuecke, { type: r.mimeType || 'audio/mp4' }));
+        lst.insertAdjacentHTML('afterbegin', `<div class="aufn"><audio controls src="${url}"></audio><span class="leise">${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} Min.</span></div>`);
+      }
+      k.innerHTML = `${SYM.aufnahme} Neue Aufnahme`; k.classList.remove('nimmt');
+      st.textContent = unterbrochen ? (stuecke.length ? 'Aufnahme unterbrochen – das Bisherige ist gespeichert. Tippe für eine neue Aufnahme.' : 'Aufnahme unterbrochen. Tippe für eine neue Aufnahme.') : 'Hör dich an: Was klingt schon sicher, wo stockst du?';
     };
     rec.start(); k.innerHTML = `${SYM.stopp} Aufnahme beenden`; k.classList.add('nimmt'); st.textContent = 'Aufnahme läuft …';
   });
