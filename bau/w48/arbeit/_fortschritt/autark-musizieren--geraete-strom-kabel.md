@@ -11,3 +11,4 @@ Nächster Schritt: produkte.json bauen (werkzeug/produkte_bau.py); Bilder laufen
 - 12:40 Neustart erkannt: Bilder-Lauf war abgebrochen -> neu gestartet (nohup, Cache wird genutzt; Backup roh/wiki_cache.bak.json). Teil1+2 laden zusammen: 79 Geräte (teil2 braucht G aus teil1 via exec). wissen_bau.py existiert (11 Einträge) -> noch ausführen.
 - Nächster Schritt: werkzeug/geraete_bau.py (T1+T2+bilder.json -> daten/geraete.json), wissen.json erzeugen, produkte.json prüfen, alles mit python3 validieren.
 - 12:50 produkte.json neu gebaut: Typen mit id + Typ „Step-up 5→12 V Mitte −“ ergänzt (14 Typen, 13 Produkte). wissen.json erstmals erzeugt (11 Einträge, wird noch ergänzt).
+- 12:58 werkzeug/geraete_bau.py geschrieben (prüft Felder, setzt Bilder aus roh/bilder.json ein) -> daten/geraete.json 79 Geräte, Bilder noch 0 (Lauf hängt in 429-Wartezeiten). OP-Z Quelle ergänzt.

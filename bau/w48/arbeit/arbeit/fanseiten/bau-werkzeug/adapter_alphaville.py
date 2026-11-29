@@ -46,7 +46,7 @@ def baue(a, info):
                 continue
             if isinstance(q, dict) and u not in S.qmeta:
                 n = re.sub(r' \(über Suchindex\)| \(Startseite laut Suchindex\)|; Seite selbst hier nicht abrufbar| laut Suchindex', '', q.get('name') or '')
-                art = 'Fan-Archiv (nicht offiziell)' if 'Fan-Archiv' in n or 'michaelowencarroll' in u else 'Wikipedia' if 'wikipedia.org' in u else 'Veranstalter, Tickets & Presse'
+                art = 'Offizielle Website' if 'alphaville.earth' in u or 'alphaville.info' in u else 'Fan-Archiv (nicht offiziell)' if 'Fan-Archiv' in n or 'michaelowencarroll' in u else 'Wikipedia' if 'wikipedia.org' in u else 'Veranstalter, Tickets & Presse'
                 S.quelle_meta(u, titel=n or None, art=art)
             out.append(u)
         return out
