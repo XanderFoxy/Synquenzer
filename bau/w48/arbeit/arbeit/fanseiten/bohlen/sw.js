@@ -1,8 +1,8 @@
 /* Fanseiten-Kern – Offline-Speicher. VERSION und DATEIEN setzt der Bau (bau-werkzeug/baue.py) bei jeder Fassung neu. */
 'use strict';
-var VERSION = '1.0-99fb0e73';
+var VERSION = '1.0-41fa25d5';
 var PRAEFIX = 'fanseite-bohlen-';
-var DATEIEN = ["./", "index.html", "stil.css?v=1.0-99fb0e73", "app.js?v=1.0-99fb0e73", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/auftritte.json", "daten/diskografie.json", "daten/namen.json", "daten/produktionen.json", "daten/quellen.json", "daten/steckbrief.json", "daten/zeitleiste.json"];
+var DATEIEN = ["./", "index.html", "stil.css?v=1.0-41fa25d5", "app.js?v=1.0-41fa25d5", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/auftritte.json", "daten/diskografie.json", "daten/namen.json", "daten/produktionen.json", "daten/quellen.json", "daten/steckbrief.json", "daten/zeitleiste.json"];
 var BILDER = PRAEFIX + 'fotos';
 var MAX_BILDER = 80;
 

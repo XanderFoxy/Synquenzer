@@ -27,3 +27,6 @@ Start: 2026-11-29
 ## Stand 3 (app.js-Hooks fertig, node --check ok)
 - app.js: leiste(titel, zurueck, klug) mit data-zurueck (Verlauf-Stapel VERLAUF/merkeWeg); entdecken() Kacheln auf Start (vor weg()); suchGruppen() Interpreten+Stile (register.json); mehrEntdecken() in detailsHtml; zeigeBasis: /jz/<jz>?jahr=, EXT_PFAD -> zeigeExt -> lädt entdecken.js (window.HA_EXT.zeige/gleicheBasis); window.HA = Helfer-API; Info: Abschnitt Entdecken + „Alles für offline speichern“
 - NÄCHSTER: entdecken.js in Teilen hits-bau/teile/e1..e9.js schreiben, dann cat -> hits/entdecken.js; Icons (kalender, buch, baum, person, zufall) in index.html; CSS; sw.js
+## Stand 4 (entdecken.js-Teile)
+- hits-bau/teile/: e1-basis.js (Helfer, Laden), e2-kalender.js (Kalender komplett), e3-jahrbuch.js (Übersicht + Jahr), e4-kuenstler.js (A–Z + Steckbrief) GESCHRIEBEN
+- OFFEN: e5-stile.js (Stammbaum-SVG + Stil-Seite mit Mini-Baum), e6-geschichte.js, e9-ende.js (zeige/gleicheBasis, window.HA_EXT, })();), dann: cat teile/e*.js > hits/entdecken.js; Icons kalender/buch/baum/person/zufall/ort in index.html; CSS; sw.js

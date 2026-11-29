@@ -62,6 +62,7 @@ const ANTWORT = {
   const a1 = anfragen[anfragen.length - 1];
   if (!/country=de/.test(a1) || !/media=music/.test(a1) || !/entity=song/.test(a1) || !/limit=10/.test(a1) || !/callback=fsKauf/.test(a1)) f('Anfrage-Parameter falsch: ' + a1);
   console.log('  Anfrage:', a1);
+  await li.locator('a.kauf').evaluate(a => a.scrollIntoView({ block: 'center' })); await page.waitForTimeout(300);
   await page.screenshot({ path: BILD + '/kauf-gefunden.png' });
   const bb = await li.locator('a.kauf').boundingBox();
   if (!bb || bb.height < 44) f('Kauf-Knopf zu klein ' + JSON.stringify(bb));
@@ -98,6 +99,7 @@ const ANTWORT = {
   s = await zustand(li);
   console.log('5 Ohne Treffer:', s.href, '|', s.t);
   if (!/^https:\/\/music\.apple\.com\/de\/search\?term=.*Cheri.*&app=itunes$/.test(s.href)) f('Suchlink falsch ' + s.href);
+  await li.locator('a.kauf').evaluate(a => a.scrollIntoView({ block: 'center' })); await page.waitForTimeout(300);
   await page.screenshot({ path: BILD + '/kauf-leer.png' });
 
   // 6) Offline -> Hinweis, Suchlink
@@ -120,6 +122,7 @@ const ANTWORT = {
   await warte(li, 'ok');
   const breit = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
   if (breit[0] > breit[1] + 1) f('quer zu breit ' + breit);
+  await li.locator('a.kauf').evaluate(a => a.scrollIntoView({ block: 'center' })); await page.waitForTimeout(300);
   await page.screenshot({ path: BILD + '/kauf-quer.png' });
 
   if (konsole.length) f('Konsole: ' + konsole.join(' | '));

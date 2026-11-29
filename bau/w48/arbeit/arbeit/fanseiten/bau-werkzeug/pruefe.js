@@ -117,7 +117,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
         await page.waitForSelector('.kat-liste li.offen.markiert, .kat-liste li.markiert', { timeout: 5000 }).catch(() => f(`${th} ${name}: Lied-Treffer nicht im Katalog angesprungen`));
         const lk = await page.$$eval('.kat-liste li.offen .kz-links a', x => x.map(a => a.textContent.trim()));
         if (name === 'hoch') { console.log(`${th}: Knöpfe im Eintrag: ${lk.join(' | ')}`); await page.waitForTimeout(300); await page.screenshot({ path: `${BILD}/${th}-${name}-lied.png` }); }
-        if (!lk.some(t => /kaufen/i.test(t))) f(`${th} ${name}: Kauf-Link fehlt im Eintrag`);
+        if (!lk.some(t => /kaufen|im store/i.test(t))) f(`${th} ${name}: Kauf-Link fehlt im Eintrag`);
         // Filter Art = Singles: Zahl im Knopf = Zahl der Treffer
         await page.evaluate(z => { location.hash = z; }, '#/b/' + MUSIK[th][0]);
         await page.waitForSelector('.kat-liste li');

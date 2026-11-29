@@ -66,7 +66,7 @@
 
   /* ---------- Bausteine ---------- */
   function seite(titel, zurueck, inhalt, klug) {
-    return H.leiste(esc(titel), zurueck, klug) + inhalt;
+    return H.leiste(esc(titel), zurueck, klug !== false) + inhalt;
   }
   function fehler(titel, zurueck, satz) {
     main.innerHTML = seite(titel, zurueck, '<div class="wrap">' + H.offlineHtml(satz) + '</div>');
