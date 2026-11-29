@@ -7,5 +7,9 @@
 US6 MX6 BR5 PE5 AR4 CA4 CU2 JM3 CO3 CL3 VE3 EC3 BO2 PY2 UY2 GY2 SR2 | AG1 BS1 BB2 BZ2 CR2 DM1 DO2 SV2 GD1 GT2 HT1 HN1 NI2(Gallo pinto nica) PA2 KN1 LC1 VC1 TT2 | AU3 NZ3 FJ2 KI1 MH1 FM1 NR1 PW1 PG2 SB1 WS2 TO2(ʻota ʻika) TV1 VU1
 ## Bausteinformat (bau-amerika-ozeanien.json/XX.json)
 zutaten als "menge|einheit|zutat", quellen als "titel|url", beruehmte_versionen als "wer|was"; bauen.py wandelt um.
+## Länder fertig (Bausteine)
+- US (7 neu, Fakten per Wiki geprüft)
+## Werkzeuge
+- _recherche-ao/bauen.py baut Ziel-JSON + prüft; _recherche-ao/holen.py holt Wiki-Text (wiki/)
 ## Nächster Schritt
 Wiki-Auszüge Pazifik/Karibik holen, dann Länder schreiben (Reihenfolge: US, MX, BR, PE, AR, CA, ... Pazifik).

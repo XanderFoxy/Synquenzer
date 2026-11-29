@@ -1,128 +1,352 @@
 {
-"land": "Vereinigte Staaten", "iso2": "US",
-"referenz": {
- "name_des_gerichts": "Hamburger",
- "schon_vorhanden": true,
- "warum": "Die USA haben kein offizielles Nationalgericht. Die englische Wikipedia nennt unter anderem Apple Pie, Hamburger/Cheeseburger, Hot Dog, Brathähnchen und den Truthahn. Der Hamburger ist davon das Gericht, das im In- und Ausland am stärksten für die amerikanische Küche steht und das US-Imbissketten in die ganze Welt getragen haben. Ehrlich zum Streit: Als Symbol des Landes gilt sprichwörtlich der Apple Pie („as American as apple pie“), als Festessen der Truthahn zu Thanksgiving; beide sind jetzt ergänzt.",
- "q": ["National dish – Wikipedia (englisch), Abschnitt United States|https://en.wikipedia.org/wiki/National_dish", "Hamburger – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hamburger"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [
- {"gericht": "Hamburger", "grund": "Auf allen Kontinenten in Imbissen, Restaurants und Supermärkten erhältlich, längst nicht nur in amerikanischen Lokalen."},
- {"gericht": "Chili con Carne (Texas-Chili)", "grund": "Unter diesem Namen weltweit bekannt, als Kantinen-, Party- und Fertiggericht auch in Europa und Asien verbreitet."}
-],
-"neue_gerichte": [
-{
- "name": "Apple Pie (gedeckter Apfelkuchen)",
- "original": "Apple pie",
- "kurz": "Saftige Zimtäpfel unter einem knusprigen, butterigen Teigdeckel – der Kuchen, der in den USA sprichwörtlich für das ganze Land steht („as American as apple pie“).",
- "herkunft": "Gedeckte Apfelkuchen sind in England seit dem Mittelalter belegt; ein Rezept steht schon in der Kochhandschrift „The Forme of Cury“ von etwa 1390. Äpfel sind in Nordamerika nicht heimisch, sie kamen mit europäischen Siedlern, und mit ihnen die Pie. Das erste in den USA gedruckte amerikanische Kochbuch, „American Cookery“ von Amelia Simmons (1796), enthält bereits Apple-Pie-Rezepte. Zum Symbol wurde der Kuchen im 20. Jahrhundert: Die Redewendung „as American as apple pie“ ist seit dem frühen 20. Jahrhundert belegt, und im Zweiten Weltkrieg sagten amerikanische Soldaten, sie kämpften „for mom and apple pie“.",
- "urrezept": "Mürbeteig aus Mehl, Butter oder Schmalz und Wasser; die Form wird ausgelegt, mit geschnittenen Äpfeln, Zucker und Gewürzen wie Zimt und Muskat gefüllt, mit einer zweiten Teigplatte gedeckt und gebacken.",
- "heute": "Klassisch zu Thanksgiving und zum 4. Juli, oft warm „à la mode“ mit Vanilleeis. Es gibt den Deckel als Gitter, als Streusel („Dutch apple pie“) oder ganz geschlossen; im Nordosten isst man ihn manchmal mit einer Scheibe Cheddar.",
- "echt_tipps": ["Teig mit eiskalter Butter und wenig Wasser, nur kurz kneten – dann wird er blättrig", "Säuerliche, feste Äpfel mischen, damit die Füllung nicht zu Mus zerfällt", "Deckel mehrmals einschneiden, damit der Dampf entweicht", "Vor dem Anschneiden mindestens zwei Stunden abkühlen lassen, sonst läuft der Saft aus"],
- "bv": [],
- "z": ["375|g|Weizenmehl", "1|TL|Salz", "250|g|kalte Butter, gewürfelt", "8|EL|Eiswasser", "1.2|kg|säuerliche Äpfel (z. B. Boskoop und Elstar gemischt)", "120|g|Zucker", "2|EL|Speisestärke", "2|TL|Zimt", "1|Prise|Muskatnuss", "1|EL|Zitronensaft", "1|Stk|Ei zum Bestreichen"],
- "portionen": 8,
- "schritte": ["Mehl und Salz mischen, die kalte Butter rasch einarbeiten, bis erbsengroße Stücke bleiben. Eiswasser löffelweise zugeben, bis der Teig gerade zusammenhält. Halbieren, flach drücken und 1 Stunde kühlen.", "Äpfel schälen, entkernen und in dünne Spalten schneiden. Mit Zucker, Stärke, Zimt, Muskat und Zitronensaft mischen.", "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Eine Teighälfte rund ausrollen und eine Pie-Form (24 cm) damit auslegen.", "Äpfel hoch aufschichten. Zweite Teighälfte ausrollen, darüberlegen, Ränder zusammendrücken und einschneiden. Mit verquirltem Ei bestreichen.", "20 Minuten backen, dann auf 180 °C herunterschalten und weitere 40–45 Minuten backen, bis der Saft in den Schlitzen dick blubbert.", "Mindestens 2 Stunden abkühlen lassen und lauwarm, gern mit Vanilleeis, servieren."],
- "zeit_min": 150, "schwierigkeit": "mittel",
- "q": ["Apple pie – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Apple_pie", "Apple Pie – Wikipedia|https://de.wikipedia.org/wiki/Apple_Pie", "American Cookery – Wikipedia (englisch)|https://en.wikipedia.org/wiki/American_Cookery"],
- "wb": true, "wbg": "Unter dem englischen Namen weltweit bekannt und in Cafés, Bäckereien und Imbissketten auf mehreren Kontinenten erhältlich."
-},
-{
- "name": "Hot Dog",
- "original": "Hot dog",
- "kurz": "Eine heiße Brühwurst im weichen, länglichen Brötchen mit Senf, Zwiebeln und Relish – das Essen der Baseballstadien und Straßenecken.",
- "herkunft": "Brühwürste wie Frankfurter und Wiener brachten deutsche und österreichische Einwanderer im 19. Jahrhundert in die USA. Wer die Wurst zuerst ins Brötchen legte, ist nicht sicher; oft genannt wird der aus Deutschland stammende Charles Feltman, der ab den 1860er-Jahren auf Coney Island in New York Würstchen im Brötchen verkauft haben soll. Auch die Herkunft des Namens „hot dog“ ist unklar: Die beliebte Geschichte von einem Zeichner, der 1901 im Stadion einen Dackel im Brötchen gemalt habe, ist durch keine gefundene Zeichnung belegt. Sicher ist, dass Coney Island, Baseballstadien und Straßenkarren den Hot Dog im 20. Jahrhundert zum amerikanischen Alltagsessen machten.",
- "urrezept": "Eine gebrühte Wurst aus feinem Brät (Rind, Schwein oder gemischt) wird in Wasser erhitzt oder gegrillt und in ein weiches, seitlich eingeschnittenes Brötchen gelegt; dazu Senf und gehackte Zwiebeln.",
- "heute": "Jede Stadt hat ihren Stil: New York mit Senf, Sauerkraut oder Zwiebeln in Tomatensoße, Chicago „durch den Garten gezogen“ mit Senf, grünem Relish, Zwiebeln, Tomate, Gurke, Peperoni und Selleriesalz, aber ohne Ketchup. Zum 4. Juli findet auf Coney Island ein berühmtes Wettessen statt.",
- "echt_tipps": ["Würstchen nur ziehen lassen, nicht kochen – sonst platzen sie", "Brötchen kurz dämpfen oder rösten, damit sie warm und weich sind", "Für den Chicago-Stil: Mohnbrötchen und Rindfleischwurst", "Senf vor Ketchup – Ketchup gilt in Chicago als Stilbruch"],
- "bv": ["Coney Island, New York|Strandviertel, in dem der Hot Dog groß wurde; hier findet jedes Jahr am 4. Juli das bekannteste Hot-Dog-Wettessen statt.", "Chicago|Eigener Stil mit sieben Belägen auf einem Mohnbrötchen, „dragged through the garden“ genannt."],
- "z": ["8|Stk|Brühwürstchen (Frankfurter oder Wiener, am besten aus Rindfleisch)", "8|Stk|weiche Hot-Dog-Brötchen", "1|Stk|weiße Zwiebel, fein gehackt", "4|EL|mittelscharfer gelber Senf", "6|EL|süßes Gurkenrelish", "200|g|Sauerkraut (für New-York-Stil)", "2|Stk|Tomaten in Spalten (für Chicago-Stil)", "1|Prise|Selleriesalz"],
- "portionen": 4,
- "schritte": ["Einen Topf Wasser aufkochen, vom Herd nehmen und die Würstchen darin 6–8 Minuten heiß ziehen lassen. Alternativ auf dem Grill rundum bräunen.", "Sauerkraut in einem kleinen Topf erwärmen.", "Brötchen seitlich einschneiden und über Dampf oder kurz im Ofen erwärmen.", "Würstchen hineinlegen, mit Senf bestreichen und nach Wunsch mit Zwiebeln und Sauerkraut (New York) oder Relish, Tomate und Selleriesalz (Chicago) belegen.", "Sofort aus der Hand essen."],
- "zeit_min": 20, "schwierigkeit": "leicht",
- "q": ["Hot dog – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hot_dog", "Hotdog – Wikipedia|https://de.wikipedia.org/wiki/Hotdog", "Chicago-style hot dog – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chicago-style_hot_dog"],
- "wb": true, "wbg": "Unter seinem Namen weltweit bekannt und an Imbissständen, in Stadien, Möbelhäusern und Supermärkten auf allen Kontinenten zu haben."
-},
-{
- "name": "Southern Fried Chicken (Brathähnchen aus den Südstaaten)",
- "original": "Southern fried chicken",
- "kurz": "Hähnchenteile in Buttermilch eingelegt, in gewürztem Mehl gewendet und goldbraun ausgebacken – außen krachend, innen saftig, die Sonntagsküche des amerikanischen Südens.",
- "herkunft": "In Fett ausgebackenes Huhn kannte man in Schottland ebenso wie in Westafrika. In den Südstaaten der USA verbanden sich beide Traditionen, vor allem in den Küchen, in denen versklavte afrikanische Köchinnen und Köche für die Plantagenhäuser kochten. Ein frühes gedrucktes Rezept steht in Mary Randolphs Kochbuch „The Virginia House-Wife“ von 1824. Nach dem Ende der Sklaverei verkauften afroamerikanische Frauen gebratenes Huhn an Bahnhöfen an Reisende. Im 20. Jahrhundert machten Imbissketten Fried Chicken weltweit bekannt.",
- "urrezept": "Hähnchenteile werden in Mehl gewendet, mit Salz und Pfeffer gewürzt und in einer schweren Pfanne in Schmalz ausgebacken; dazu eine Soße aus dem Bratfett.",
- "heute": "Klassisch mit Kartoffelpüree und Bratensoße, Coleslaw, Maisbrot oder Biscuits; in den Südstaaten auch mit Waffeln. Nashville ist für seine sehr scharfe Variante („Nashville hot chicken“) bekannt.",
- "echt_tipps": ["Mindestens 4 Stunden, besser über Nacht in gesalzener Buttermilch einlegen", "Mehl mit Paprika, Knoblauchpulver und Cayenne kräftig würzen", "Öl auf 165–175 °C halten – zu heiß wird es außen dunkel und innen roh", "Fertige Stücke auf einem Gitter abtropfen lassen, nicht auf Papier, damit die Kruste knusprig bleibt"],
- "bv": ["Nashville, Tennessee|Bekannt für „Hot Chicken“, mit einer scharfen Cayenne-Würzölschicht bestrichen."],
- "z": ["1.5|kg|Hähnchenteile mit Haut und Knochen (Schenkel, Unterschenkel, Brust halbiert)", "500|ml|Buttermilch", "2|TL|Salz für die Marinade", "1|TL|scharfe Chilisoße", "300|g|Weizenmehl", "2|TL|edelsüßes Paprikapulver", "1|TL|Knoblauchpulver", "1|TL|Zwiebelpulver", "0.5|TL|Cayennepfeffer", "1|TL|schwarzer Pfeffer, gemahlen", "1|TL|Salz für das Mehl", "1|l|Erdnuss- oder Sonnenblumenöl zum Ausbacken"],
- "portionen": 4,
- "schritte": ["Buttermilch mit Salz und Chilisoße verrühren, Hähnchenteile darin mindestens 4 Stunden oder über Nacht im Kühlschrank einlegen.", "Mehl mit allen Gewürzen in einer großen Schüssel mischen.", "Öl in einem schweren Topf oder einer tiefen Eisenpfanne auf 170 °C erhitzen (etwa 3 cm hoch).", "Hähnchenteile abtropfen lassen, kräftig im Mehl wenden, kurz in die Buttermilch tauchen und noch einmal im Mehl wenden. 10 Minuten ruhen lassen.", "In kleinen Portionen 12–15 Minuten ausbacken, dabei mehrmals wenden, bis die Kruste tief goldbraun ist und das Fleisch am Knochen 75 °C hat.", "Auf einem Gitter abtropfen lassen und heiß servieren."],
- "zeit_min": 75, "schwierigkeit": "mittel",
- "q": ["Fried chicken – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fried_chicken", "The Virginia House-Wife – Wikipedia (englisch)|https://en.wikipedia.org/wiki/The_Virginia_House-Wife"],
- "wb": true, "wbg": "Als „Fried Chicken“ weltweit bekannt, in Imbissen und Restaurants auf allen Kontinenten verbreitet, nicht nur in amerikanischen Lokalen."
-},
-{
- "name": "Texas-Brisket (geräucherte Rinderbrust)",
- "original": "Texas barbecue brisket",
- "kurz": "Rinderbrust, nur mit Salz und grobem Pfeffer eingerieben und viele Stunden über Eichenholz geräuchert, bis sie butterweich ist – das Herzstück des texanischen Barbecue.",
- "herkunft": "Das Barbecue in Zentraltexas geht auf Metzgereien deutscher und tschechischer Einwanderer im 19. Jahrhundert zurück, die nicht verkaufte Fleischstücke räucherten und auf Metzgerpapier anboten – ohne Teller und Gabel, mit Brot und Gurken. Die Rinderbrust, ein zähes und billiges Stück, wurde im 20. Jahrhundert zum Kennzeichen dieses Stils, weil sie durch langes Räuchern bei niedriger Temperatur zart wird. Die Kleinstadt Lockhart gilt als eine Hauptstadt des texanischen Barbecue. Daneben gibt es in den USA weitere große Barbecue-Traditionen, etwa in Kansas City, Memphis und den Carolinas mit Schweinefleisch.",
- "urrezept": "Eine ganze Rinderbrust wird mit grobem Salz und schwarzem Pfeffer eingerieben und in einer Räuchergrube oder einem Räucherofen bei niedriger Temperatur über Eichenholz 10 bis 14 Stunden gegart, dann in Scheiben geschnitten.",
- "heute": "Serviert wird nach Gewicht auf Metzgerpapier, mit Weißbrot, eingelegten Gurken, Zwiebeln und Bohnen. Bekannte Lokale haben so lange Schlangen, dass Gäste schon am frühen Morgen anstehen.",
- "echt_tipps": ["Nur Salz und grober Pfeffer im Verhältnis 1:1 – der Geschmack kommt vom Rauch", "Echter Rauchgeschmack braucht einen Räucherofen oder Kugelgrill; im Backofen wird es ein gutes Schmorfleisch, aber kein Barbecue", "Ab etwa 70 °C Kerntemperatur in Metzgerpapier wickeln, damit es nicht austrocknet", "Mindestens eine Stunde ruhen lassen und quer zur Faser schneiden"],
- "bv": ["Lockhart, Texas|Kleinstadt mit traditionsreichen Barbecue-Lokalen aus der Zeit der Fleischmärkte deutscher Einwanderer."],
- "z": ["4|kg|Rinderbrust am Stück mit Fettdeckel (Brisket, beim Metzger bestellen)", "4|EL|grobes Meersalz", "4|EL|grob geschroteter schwarzer Pfeffer", "2|kg|Eichen- oder Hickory-Holzstücke zum Räuchern", "1|Stk|Rolle ungebleichtes Metzgerpapier (ersatzweise Backpapier)", "8|Scheiben|Weißbrot zum Servieren", "1|Stk|Glas Gewürzgurken", "1|Stk|weiße Zwiebel in Ringen"],
- "portionen": 10,
- "schritte": ["Fettdeckel auf etwa 6 mm zurückschneiden. Salz und Pfeffer mischen und das Fleisch rundum dick einreiben.", "Räucherofen oder Kugelgrill für indirektes Garen auf 110–120 °C einregeln und Holzstücke nachlegen, sodass dünner, bläulicher Rauch entsteht.", "Brisket mit der Fettseite nach oben auflegen und 6–8 Stunden räuchern, bis die Kruste dunkel ist und der Kern etwa 70 °C hat.", "Fest in Metzgerpapier wickeln und weitergaren, bis der Kern 93–95 °C erreicht und sich ein Thermometer wie durch Butter hineinschieben lässt (insgesamt 10–14 Stunden).", "Eingewickelt 1–2 Stunden ruhen lassen.", "Quer zur Faser in bleistiftdicke Scheiben schneiden und mit Brot, Gurken und Zwiebeln servieren."],
- "zeit_min": 840, "schwierigkeit": "anspruchsvoll",
- "q": ["Barbecue in Texas – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Barbecue_in_Texas", "Brisket – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Brisket", "Barbecue in the United States – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Barbecue_in_the_United_States"],
- "wb": false, "wbg": "Amerikanisches Barbecue ist international bekannt, Brisket wird außerhalb der USA aber vor allem in spezialisierten Barbecue-Lokalen angeboten."
-},
-{
- "name": "Thanksgiving-Truthahn mit Füllung und Cranberrysoße",
- "original": "Thanksgiving turkey with stuffing and cranberry sauce",
- "kurz": "Ein goldbraun gebratener ganzer Truthahn mit Brotfüllung, Bratensoße und süß-säuerlicher Cranberrysoße – das Festessen, zu dem ganz Amerika im November nach Hause fährt.",
- "herkunft": "Der Truthahn ist in Nordamerika heimisch. Thanksgiving erinnert an ein Erntefest der Pilgerväter mit Wampanoag im Herbst 1621 in Plymouth; ob es dort Truthahn gab, ist nicht sicher, die Berichte sprechen von Wildgeflügel. Zum nationalen Feiertag wurde Thanksgiving 1863 durch Präsident Abraham Lincoln, nachdem die Herausgeberin Sarah Josepha Hale jahrelang dafür geworben hatte; seit 1941 liegt er gesetzlich am vierten Donnerstag im November. Im 19. Jahrhundert setzte sich der gebratene Truthahn mit Füllung, Cranberrys und Kürbiskuchen als typisches Menü durch.",
- "urrezept": "Ein ganzer Truthahn wird mit einer Füllung aus Brot, Zwiebeln, Sellerie und Kräutern wie Salbei gefüllt oder daneben gebacken, im Ofen unter häufigem Begießen gebraten und mit Soße aus dem Bratensaft, Preiselbeer- bzw. Cranberrysoße, Kartoffelpüree und Gemüse serviert.",
- "heute": "Viele Familien braten die Füllung heute getrennt („dressing“), damit der Vogel gleichmäßig gart. Dazu gehören Kartoffelpüree, Süßkartoffeln, grüne Bohnen und zum Nachtisch Kürbiskuchen.",
- "echt_tipps": ["Truthahn am Vortag mit Salz einreiben (Trockenpökeln) – das Fleisch bleibt saftiger", "Füllung separat backen, dann gart der Vogel schneller und sicherer", "Mit Thermometer garen: 74 °C in der dicksten Stelle der Keule", "30 Minuten ruhen lassen, bevor man tranchiert"],
- "bv": [],
- "z": ["5|kg|Truthahn, küchenfertig", "3|EL|grobes Salz", "100|g|weiche Butter", "1|Bund|Salbei", "2|Stk|Zwiebeln", "4|Stange|Staudensellerie", "500|g|Weißbrot vom Vortag, gewürfelt", "500|ml|Geflügelbrühe", "2|Stk|Eier", "1|TL|getrockneter Thymian", "300|g|Cranberrys (frisch oder tiefgekühlt)", "150|g|Zucker", "1|Stk|Orange (Saft und Schale)", "2|EL|Mehl für die Soße"],
- "portionen": 10,
- "schritte": ["Am Vortag den Truthahn innen und außen mit Salz einreiben und unbedeckt im Kühlschrank lagern.", "Cranberrys mit Zucker, Orangensaft und -schale 10 Minuten köcheln, bis sie platzen; abkühlen lassen.", "Ofen auf 165 °C vorheizen. Butter mit gehacktem Salbei verkneten und unter die Brusthaut schieben. Truthahn auf ein Gitter über einen Bräter setzen, 1 Zwiebel und Selleriereste in den Bräter geben.", "Etwa 3–3,5 Stunden braten, alle 45 Minuten mit Bratensaft begießen, bis die Keule innen 74 °C hat. Bei zu starker Bräunung mit Alufolie abdecken.", "Für die Füllung Zwiebel und Sellerie in Butter weich dünsten, mit Brotwürfeln, Thymian, Eiern und 300 ml Brühe mischen, in eine Form geben und die letzten 45 Minuten mitbacken.", "Truthahn ruhen lassen. Bratensaft entfetten, mit Mehl binden, mit restlicher Brühe aufgießen und 5 Minuten köcheln.", "Tranchieren und mit Füllung, Soße und Cranberrysoße servieren."],
- "zeit_min": 270, "schwierigkeit": "anspruchsvoll",
- "q": ["Thanksgiving (United States) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Thanksgiving_(United_States)", "Turkey as food – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Turkey_as_food", "Thanksgiving dinner – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Thanksgiving_dinner"],
- "wb": false, "wbg": "Als Festessen bekannt, wird außerhalb Nordamerikas aber kaum gekocht oder angeboten."
-},
-{
- "name": "Mac and Cheese (überbackene Makkaroni mit Käsesoße)",
- "original": "Macaroni and cheese",
- "kurz": "Makkaroni in einer cremigen Cheddar-Soße, mit knuspriger Kruste überbacken – das Wohlfühlessen der amerikanischen Familienküche.",
- "herkunft": "Nudeln mit Käse sind in Europa seit dem Mittelalter bekannt; ein Rezept für Makkaroni mit Käsesoße steht 1769 im englischen Kochbuch von Elizabeth Raffald. In den USA wurde das Gericht Anfang des 19. Jahrhunderts in wohlhabenden Haushalten bekannt; Thomas Jefferson ließ Nudeln aus Europa kommen, und sein versklavter, in Frankreich ausgebildeter Koch James Hemings soll das Gericht in Monticello zubereitet haben. Mary Randolphs „The Virginia House-Wife“ (1824) enthält ein Rezept. Im 20. Jahrhundert machten günstige Fertigpackungen Mac and Cheese zum Alltagsessen; in der Soul-Food-Küche der Südstaaten ist es bis heute eine Festtagsbeilage.",
- "urrezept": "Gekochte Makkaroni werden in eine Form geschichtet, mit Butter und geriebenem Käse belegt und im Ofen überbacken.",
- "heute": "Als Beilage zu Barbecue und Brathähnchen oder als Hauptgericht, entweder cremig aus dem Topf oder als überbackener Auflauf mit Bröselkruste; in vielen Lokalen mit Zugaben wie Speck oder Hummer.",
- "echt_tipps": ["Kräftigen, gereiften Cheddar nehmen und selbst reiben – fertig geriebener schmilzt schlechter", "Nudeln 2 Minuten kürzer kochen, sie garen im Ofen nach", "Etwas Senfpulver und eine Prise Cayenne heben den Käsegeschmack", "Soße nicht kochen lassen, sobald der Käse drin ist"],
- "bv": [],
- "z": ["400|g|Makkaroni (kurze Hörnchennudeln)", "60|g|Butter", "40|g|Mehl", "750|ml|Vollmilch", "300|g|kräftiger Cheddar, gerieben", "100|g|Gruyère oder Bergkäse, gerieben", "1|TL|Senfpulver", "1|Prise|Cayennepfeffer", "1|TL|Salz", "50|g|Semmelbrösel (Panko)", "20|g|Butter, geschmolzen"],
- "portionen": 6,
- "schritte": ["Ofen auf 190 °C vorheizen. Nudeln in Salzwasser 2 Minuten kürzer als angegeben kochen und abgießen.", "Butter schmelzen, Mehl einrühren und 1 Minute anschwitzen. Milch nach und nach einrühren und unter Rühren 5 Minuten köcheln, bis die Soße bindet.", "Topf vom Herd nehmen, drei Viertel des Käses, Senfpulver, Cayenne und Salz einrühren, bis alles glatt ist.", "Nudeln untermischen und in eine gebutterte Auflaufform füllen.", "Restlichen Käse, Brösel und geschmolzene Butter mischen und darüberstreuen.", "20–25 Minuten backen, bis die Oberfläche goldbraun ist und es am Rand blubbert. 5 Minuten ruhen lassen."],
- "zeit_min": 50, "schwierigkeit": "leicht",
- "q": ["Macaroni and cheese – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Macaroni_and_cheese", "James Hemings – Wikipedia (englisch)|https://en.wikipedia.org/wiki/James_Hemings"],
- "wb": true, "wbg": "Unter dem Namen „Mac and Cheese“ auf mehreren Kontinenten bekannt, in Restaurants, Kantinen und als Fertigprodukt in Supermärkten verbreitet."
-},
-{
- "name": "New York Cheesecake",
- "original": "New York–style cheesecake",
- "kurz": "Dichter, cremiger Käsekuchen aus Frischkäse auf einem Keksboden – schwerer und glatter als der deutsche Quarkkuchen. Im Deutschen meist einfach „New York Cheesecake“ genannt.",
- "herkunft": "Käsekuchen gab es schon in der Antike, und jüdische Einwanderer aus Mittel- und Osteuropa brachten ihre Quark- und Käsekuchen nach New York. Entscheidend für den New Yorker Stil wurde der Frischkäse (cream cheese), der 1872 im Bundesstaat New York erstmals hergestellt wurde. In den 1920er- und 1930er-Jahren machten Delis und Restaurants in Manhattan den Kuchen aus Frischkäse, Sahne und Eiern berühmt; mehrere Lokale beanspruchen die Erfindung, belegt ist keiner der Ansprüche. Als bekanntes Haus gilt Junior’s in Brooklyn, das seit 1950 Käsekuchen backt.",
- "urrezept": "Ein Boden aus zerbröselten Keksen und Butter wird mit einer Masse aus Frischkäse, Zucker, Eiern, Sahne oder Sauerrahm, Vanille und etwas Zitrone bedeckt und bei niedriger Temperatur langsam gebacken.",
- "heute": "Pur, mit Erdbeer- oder Kirschsoße oder einer Schicht Sauerrahm obendrauf; in Diners und Delis in der ganzen Stadt und als Tiefkühlkuchen weltweit.",
- "echt_tipps": ["Alle Zutaten zimmerwarm verwenden, sonst wird die Masse klumpig", "Nur langsam rühren, damit wenig Luft hineinkommt – sonst reißt die Oberfläche", "Im Wasserbad oder mit einer Schale Wasser im Ofen backen", "Im ausgeschalteten Ofen bei leicht geöffneter Tür abkühlen und dann über Nacht kühlen"],
- "bv": ["Junior’s, Brooklyn|Restaurant, das seit 1950 als eine der bekanntesten Adressen für New York Cheesecake gilt."],
- "z": ["200|g|Butterkekse oder Vollkornkekse", "90|g|Butter, geschmolzen", "900|g|Doppelrahmfrischkäse, zimmerwarm", "200|g|Zucker", "2|EL|Mehl", "4|Stk|Eier, zimmerwarm", "200|g|Sauerrahm", "1|TL|Vanilleextrakt", "1|EL|Zitronensaft", "1|TL|abgeriebene Zitronenschale"],
- "portionen": 12,
- "schritte": ["Ofen auf 175 °C vorheizen. Kekse fein zerbröseln, mit der Butter mischen und auf den Boden einer Springform (24 cm) drücken. 10 Minuten backen und abkühlen lassen. Ofen auf 150 °C herunterschalten.", "Frischkäse mit Zucker und Mehl langsam glatt rühren.", "Eier einzeln kurz unterrühren, dann Sauerrahm, Vanille, Zitronensaft und -schale.", "Masse auf den Boden gießen. Form außen mit Alufolie umwickeln und in eine Fettpfanne mit 2 cm heißem Wasser stellen.", "Etwa 70 Minuten backen, bis der Rand fest ist und die Mitte noch leicht wackelt.", "Ofen ausschalten, Tür einen Spalt öffnen und den Kuchen 1 Stunde darin abkühlen lassen. Dann mindestens 6 Stunden, besser über Nacht, kühlen."],
- "zeit_min": 120, "schwierigkeit": "mittel",
- "q": ["Cheesecake – Wikipedia (englisch), Abschnitt New York–style|https://en.wikipedia.org/wiki/Cheesecake", "Cream cheese – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cream_cheese", "Junior's – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Junior%27s"],
- "wb": true, "wbg": "Als „New York Cheesecake“ auf mehreren Kontinenten bekannt, in Cafés, Kettenrestaurants und als Tiefkühlkuchen in Supermärkten erhältlich."
-}
-]
+ "land": "Vereinigte Staaten",
+ "iso2": "US",
+ "referenz": {
+  "name_des_gerichts": "Hamburger",
+  "schon_vorhanden": true,
+  "warum": "Die USA haben kein offizielles Nationalgericht. Die englische Wikipedia nennt unter anderem Apple Pie, Hamburger/Cheeseburger, Hot Dog, Brathähnchen und den Truthahn. Der Hamburger ist davon das Gericht, das im In- und Ausland am stärksten für die amerikanische Küche steht und das US-Imbissketten in die ganze Welt getragen haben. Ehrlich zum Streit: Als Symbol des Landes gilt sprichwörtlich der Apple Pie („as American as apple pie“), als Festessen der Truthahn zu Thanksgiving; beide sind jetzt ergänzt.",
+  "q": [
+   "National dish – Wikipedia (englisch), Abschnitt United States|https://en.wikipedia.org/wiki/National_dish",
+   "Hamburger – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hamburger"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [
+  {
+   "gericht": "Hamburger",
+   "grund": "Auf allen Kontinenten in Imbissen, Restaurants und Supermärkten erhältlich, längst nicht nur in amerikanischen Lokalen."
+  },
+  {
+   "gericht": "Chili con Carne (Texas-Chili)",
+   "grund": "Unter diesem Namen weltweit bekannt, als Kantinen-, Party- und Fertiggericht auch in Europa und Asien verbreitet."
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Apple Pie (gedeckter Apfelkuchen)",
+   "original": "Apple pie",
+   "kurz": "Saftige Zimtäpfel unter einem knusprigen, butterigen Teigdeckel – der Kuchen, der in den USA sprichwörtlich für das ganze Land steht („as American as apple pie“).",
+   "herkunft": "Gedeckte Obstkuchen sind in England seit dem Mittelalter belegt; die Rezeptsammlung „The Forme of Cury“ aus dem 14. Jahrhundert beschreibt eine Teighülle mit Äpfeln, Feigen, Rosinen, Birnen und Gewürzen. Äpfel sind in Nordamerika nicht heimisch, sie kamen mit europäischen Siedlern, und mit ihnen die Pie. Das erste amerikanische Kochbuch, „American Cookery“ von Amelia Simmons (1796), enthält bereits zwei Apple-Pie-Rezepte. Zum Symbol wurde der Kuchen im 20. Jahrhundert: „As American as apple pie“ steht sprichwörtlich für alles typisch Amerikanische, und „Mom and apple pie“ wurde zur Kurzformel für das amerikanische Lebensgefühl.",
+   "urrezept": "Mürbeteig aus Mehl, Butter oder Schmalz und Wasser; die Form wird ausgelegt, mit geschnittenen Äpfeln, Zucker und Gewürzen wie Zimt und Muskat gefüllt, mit einer zweiten Teigplatte gedeckt und gebacken.",
+   "heute": "Klassisch zu Thanksgiving und zum 4. Juli, oft warm „à la mode“ mit Vanilleeis. Es gibt den Deckel als Gitter, als Streusel („Dutch apple pie“) oder ganz geschlossen; im Nordosten isst man ihn manchmal mit einer Scheibe Cheddar.",
+   "echt_tipps": [
+    "Teig mit eiskalter Butter und wenig Wasser, nur kurz kneten – dann wird er blättrig",
+    "Säuerliche, feste Äpfel mischen, damit die Füllung nicht zu Mus zerfällt",
+    "Deckel mehrmals einschneiden, damit der Dampf entweicht",
+    "Vor dem Anschneiden mindestens zwei Stunden abkühlen lassen, sonst läuft der Saft aus"
+   ],
+   "bv": [],
+   "z": [
+    "375|g|Weizenmehl",
+    "1|TL|Salz",
+    "250|g|kalte Butter, gewürfelt",
+    "8|EL|Eiswasser",
+    "1.2|kg|säuerliche Äpfel (z. B. Boskoop und Elstar gemischt)",
+    "120|g|Zucker",
+    "2|EL|Speisestärke",
+    "2|TL|Zimt",
+    "1|Prise|Muskatnuss",
+    "1|EL|Zitronensaft",
+    "1|Stk|Ei zum Bestreichen"
+   ],
+   "portionen": 8,
+   "schritte": [
+    "Mehl und Salz mischen, die kalte Butter rasch einarbeiten, bis erbsengroße Stücke bleiben. Eiswasser löffelweise zugeben, bis der Teig gerade zusammenhält. Halbieren, flach drücken und 1 Stunde kühlen.",
+    "Äpfel schälen, entkernen und in dünne Spalten schneiden. Mit Zucker, Stärke, Zimt, Muskat und Zitronensaft mischen.",
+    "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Eine Teighälfte rund ausrollen und eine Pie-Form (24 cm) damit auslegen.",
+    "Äpfel hoch aufschichten. Zweite Teighälfte ausrollen, darüberlegen, Ränder zusammendrücken und einschneiden. Mit verquirltem Ei bestreichen.",
+    "20 Minuten backen, dann auf 180 °C herunterschalten und weitere 40–45 Minuten backen, bis der Saft in den Schlitzen dick blubbert.",
+    "Mindestens 2 Stunden abkühlen lassen und lauwarm, gern mit Vanilleeis, servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Apple pie – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Apple_pie",
+    "Apple Pie – Wikipedia|https://de.wikipedia.org/wiki/Apple_Pie",
+    "American Cookery – Wikipedia (englisch)|https://en.wikipedia.org/wiki/American_Cookery"
+   ],
+   "wb": true,
+   "wbg": "Unter dem englischen Namen weltweit bekannt und in Cafés, Bäckereien und Imbissketten auf mehreren Kontinenten erhältlich."
+  },
+  {
+   "name": "Hot Dog",
+   "original": "Hot dog",
+   "kurz": "Eine heiße Brühwurst im weichen, länglichen Brötchen mit Senf, Zwiebeln und Relish – das Essen der Baseballstadien und Straßenecken.",
+   "herkunft": "Brühwürste wie Frankfurter und Wiener brachten deutsche und österreichische Einwanderer im 19. Jahrhundert in die USA. Wer die Wurst zuerst ins Brötchen legte, ist nicht sicher; genannt werden unter anderem der Pastetenverkäufer Charles Feltman auf Coney Island in New York und Stände auf der Weltausstellung 1893 in Chicago. Auch die Herkunft des Namens „hot dog“ ist unklar: Die beliebte Geschichte, ein Zeitungszeichner habe ihn um 1900 im Baseballstadion erfunden, gilt als widerlegt, weil der Ausdruck schon früher in Zeitungen auftaucht. Sicher ist, dass Coney Island, Baseballstadien und Straßenkarren den Hot Dog im 20. Jahrhundert zum amerikanischen Alltagsessen machten.",
+   "urrezept": "Eine gebrühte Wurst aus feinem Brät (Rind, Schwein oder gemischt) wird in Wasser erhitzt oder gegrillt und in ein weiches, seitlich eingeschnittenes Brötchen gelegt; dazu Senf und gehackte Zwiebeln.",
+   "heute": "Jede Stadt hat ihren Stil: New York mit Senf, Sauerkraut oder Zwiebeln in Tomatensoße, Chicago „durch den Garten gezogen“ mit Senf, grünem Relish, Zwiebeln, Tomate, Gurke, Peperoni und Selleriesalz, aber ohne Ketchup. Zum 4. Juli findet auf Coney Island ein berühmtes Wettessen statt.",
+   "echt_tipps": [
+    "Würstchen nur ziehen lassen, nicht kochen – sonst platzen sie",
+    "Brötchen kurz dämpfen oder rösten, damit sie warm und weich sind",
+    "Für den Chicago-Stil: Mohnbrötchen und Rindfleischwurst",
+    "Senf vor Ketchup – Ketchup gilt in Chicago als Stilbruch"
+   ],
+   "bv": [
+    "Coney Island, New York|Strandviertel, in dem der Hot Dog groß wurde; hier findet jedes Jahr am 4. Juli das bekannteste Hot-Dog-Wettessen statt.",
+    "Chicago|Eigener Stil mit sieben Belägen auf einem Mohnbrötchen, „dragged through the garden“ genannt."
+   ],
+   "z": [
+    "8|Stk|Brühwürstchen (Frankfurter oder Wiener, am besten aus Rindfleisch)",
+    "8|Stk|weiche Hot-Dog-Brötchen",
+    "1|Stk|weiße Zwiebel, fein gehackt",
+    "4|EL|mittelscharfer gelber Senf",
+    "6|EL|süßes Gurkenrelish",
+    "200|g|Sauerkraut (für New-York-Stil)",
+    "2|Stk|Tomaten in Spalten (für Chicago-Stil)",
+    "1|Prise|Selleriesalz"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Einen Topf Wasser aufkochen, vom Herd nehmen und die Würstchen darin 6–8 Minuten heiß ziehen lassen. Alternativ auf dem Grill rundum bräunen.",
+    "Sauerkraut in einem kleinen Topf erwärmen.",
+    "Brötchen seitlich einschneiden und über Dampf oder kurz im Ofen erwärmen.",
+    "Würstchen hineinlegen, mit Senf bestreichen und nach Wunsch mit Zwiebeln und Sauerkraut (New York) oder Relish, Tomate und Selleriesalz (Chicago) belegen.",
+    "Sofort aus der Hand essen."
+   ],
+   "zeit_min": 20,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Hot dog – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hot_dog",
+    "Hotdog – Wikipedia|https://de.wikipedia.org/wiki/Hotdog",
+    "Chicago-style hot dog – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chicago-style_hot_dog"
+   ],
+   "wb": true,
+   "wbg": "Unter seinem Namen weltweit bekannt und an Imbissständen, in Stadien, Möbelhäusern und Supermärkten auf allen Kontinenten zu haben."
+  },
+  {
+   "name": "Southern Fried Chicken (Brathähnchen aus den Südstaaten)",
+   "original": "Southern fried chicken",
+   "kurz": "Hähnchenteile in Buttermilch eingelegt, in gewürztem Mehl gewendet und goldbraun ausgebacken – außen krachend, innen saftig, die Sonntagsküche des amerikanischen Südens.",
+   "herkunft": "Das Brathähnchen der Südstaaten hat zwei Wurzeln: In Schottland wurde Huhn schon im 18. Jahrhundert in Fett ausgebacken – ein Rezept steht 1747 im Kochbuch von Hannah Glasse –, und in Westafrika wurde gewürztes Huhn in Palmöl frittiert. Im Süden der USA brachten versklavte Afrikanerinnen und Afrikaner ihre Würztechniken in die Küchen der Plantagenhäuser. Afroamerikanische Frauen, versklavte wie freie, wurden schon im 18. Jahrhundert als Geflügelverkäuferinnen bekannt und konnten sich damit ein eigenes Einkommen verschaffen. Im 20. Jahrhundert machten Imbissketten Fried Chicken weltweit bekannt.",
+   "urrezept": "Hähnchenteile werden in Mehl gewendet, mit Salz und Pfeffer gewürzt und in einer schweren Pfanne in Schmalz ausgebacken; dazu eine Soße aus dem Bratfett.",
+   "heute": "Klassisch mit Kartoffelpüree und Bratensoße, Coleslaw, Maisbrot oder Biscuits; in den Südstaaten auch mit Waffeln. Nashville ist für seine sehr scharfe Variante („Nashville hot chicken“) bekannt.",
+   "echt_tipps": [
+    "Mindestens 4 Stunden, besser über Nacht in gesalzener Buttermilch einlegen",
+    "Mehl mit Paprika, Knoblauchpulver und Cayenne kräftig würzen",
+    "Öl auf 165–175 °C halten – zu heiß wird es außen dunkel und innen roh",
+    "Fertige Stücke auf einem Gitter abtropfen lassen, nicht auf Papier, damit die Kruste knusprig bleibt"
+   ],
+   "bv": [
+    "Nashville, Tennessee|Bekannt für „Hot Chicken“, mit einer scharfen Cayenne-Würzölschicht bestrichen."
+   ],
+   "z": [
+    "1.5|kg|Hähnchenteile mit Haut und Knochen (Schenkel, Unterschenkel, Brust halbiert)",
+    "500|ml|Buttermilch",
+    "2|TL|Salz für die Marinade",
+    "1|TL|scharfe Chilisoße",
+    "300|g|Weizenmehl",
+    "2|TL|edelsüßes Paprikapulver",
+    "1|TL|Knoblauchpulver",
+    "1|TL|Zwiebelpulver",
+    "0.5|TL|Cayennepfeffer",
+    "1|TL|schwarzer Pfeffer, gemahlen",
+    "1|TL|Salz für das Mehl",
+    "1|l|Erdnuss- oder Sonnenblumenöl zum Ausbacken"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Buttermilch mit Salz und Chilisoße verrühren, Hähnchenteile darin mindestens 4 Stunden oder über Nacht im Kühlschrank einlegen.",
+    "Mehl mit allen Gewürzen in einer großen Schüssel mischen.",
+    "Öl in einem schweren Topf oder einer tiefen Eisenpfanne auf 170 °C erhitzen (etwa 3 cm hoch).",
+    "Hähnchenteile abtropfen lassen, kräftig im Mehl wenden, kurz in die Buttermilch tauchen und noch einmal im Mehl wenden. 10 Minuten ruhen lassen.",
+    "In kleinen Portionen 12–15 Minuten ausbacken, dabei mehrmals wenden, bis die Kruste tief goldbraun ist und das Fleisch am Knochen 75 °C hat.",
+    "Auf einem Gitter abtropfen lassen und heiß servieren."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Fried chicken – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fried_chicken",
+    "Soul food – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Soul_food"
+   ],
+   "wb": true,
+   "wbg": "Als „Fried Chicken“ weltweit bekannt, in Imbissen und Restaurants auf allen Kontinenten verbreitet, nicht nur in amerikanischen Lokalen."
+  },
+  {
+   "name": "Texas-Brisket (geräucherte Rinderbrust)",
+   "original": "Texas barbecue brisket",
+   "kurz": "Rinderbrust, nur mit Salz und grobem Pfeffer eingerieben und viele Stunden über Eichenholz geräuchert, bis sie butterweich ist – das Herzstück des texanischen Barbecue.",
+   "herkunft": "Das Barbecue in Zentraltexas geht auf Metzgereien deutscher und tschechischer Einwanderer im 19. Jahrhundert zurück, die nicht verkaufte Fleischstücke räucherten und auf Metzgerpapier anboten – ohne Teller und Gabel, mit Brot und Gurken. Die Rinderbrust, ein zähes und billiges Stück, wurde im 20. Jahrhundert zum Kennzeichen dieses Stils, weil sie durch langes Räuchern bei niedriger Temperatur zart wird. Die Kleinstadt Lockhart gilt als eine Hauptstadt des texanischen Barbecue. Daneben gibt es in den USA weitere große Barbecue-Traditionen, etwa in Kansas City, Memphis und den Carolinas mit Schweinefleisch.",
+   "urrezept": "Eine ganze Rinderbrust wird mit grobem Salz und schwarzem Pfeffer eingerieben und in einer Räuchergrube oder einem Räucherofen bei niedriger Temperatur über Eichenholz 10 bis 14 Stunden gegart, dann in Scheiben geschnitten.",
+   "heute": "Serviert wird nach Gewicht auf Metzgerpapier, mit Weißbrot, eingelegten Gurken, Zwiebeln und Bohnen. Bekannte Lokale haben so lange Schlangen, dass Gäste schon am frühen Morgen anstehen.",
+   "echt_tipps": [
+    "Nur Salz und grober Pfeffer im Verhältnis 1:1 – der Geschmack kommt vom Rauch",
+    "Echter Rauchgeschmack braucht einen Räucherofen oder Kugelgrill; im Backofen wird es ein gutes Schmorfleisch, aber kein Barbecue",
+    "Ab etwa 70 °C Kerntemperatur in Metzgerpapier wickeln, damit es nicht austrocknet",
+    "Mindestens eine Stunde ruhen lassen und quer zur Faser schneiden"
+   ],
+   "bv": [
+    "Lockhart, Texas|Kleinstadt mit traditionsreichen Barbecue-Lokalen aus der Zeit der Fleischmärkte deutscher Einwanderer."
+   ],
+   "z": [
+    "4|kg|Rinderbrust am Stück mit Fettdeckel (Brisket, beim Metzger bestellen)",
+    "4|EL|grobes Meersalz",
+    "4|EL|grob geschroteter schwarzer Pfeffer",
+    "2|kg|Eichen- oder Hickory-Holzstücke zum Räuchern",
+    "1|Stk|Rolle ungebleichtes Metzgerpapier (ersatzweise Backpapier)",
+    "8|Scheiben|Weißbrot zum Servieren",
+    "1|Stk|Glas Gewürzgurken",
+    "1|Stk|weiße Zwiebel in Ringen"
+   ],
+   "portionen": 10,
+   "schritte": [
+    "Fettdeckel auf etwa 6 mm zurückschneiden. Salz und Pfeffer mischen und das Fleisch rundum dick einreiben.",
+    "Räucherofen oder Kugelgrill für indirektes Garen auf 110–120 °C einregeln und Holzstücke nachlegen, sodass dünner, bläulicher Rauch entsteht.",
+    "Brisket mit der Fettseite nach oben auflegen und 6–8 Stunden räuchern, bis die Kruste dunkel ist und der Kern etwa 70 °C hat.",
+    "Fest in Metzgerpapier wickeln und weitergaren, bis der Kern 93–95 °C erreicht und sich ein Thermometer wie durch Butter hineinschieben lässt (insgesamt 10–14 Stunden).",
+    "Eingewickelt 1–2 Stunden ruhen lassen.",
+    "Quer zur Faser in bleistiftdicke Scheiben schneiden und mit Brot, Gurken und Zwiebeln servieren."
+   ],
+   "zeit_min": 840,
+   "schwierigkeit": "anspruchsvoll",
+   "q": [
+    "Barbecue in Texas – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Barbecue_in_Texas",
+    "Brisket – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Brisket",
+    "Barbecue in the United States – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Barbecue_in_the_United_States"
+   ],
+   "wb": false,
+   "wbg": "Amerikanisches Barbecue ist international bekannt, Brisket wird außerhalb der USA aber vor allem in spezialisierten Barbecue-Lokalen angeboten."
+  },
+  {
+   "name": "Thanksgiving-Truthahn mit Füllung und Cranberrysoße",
+   "original": "Thanksgiving turkey with stuffing and cranberry sauce",
+   "kurz": "Ein goldbraun gebratener ganzer Truthahn mit Brotfüllung, Bratensoße und süß-säuerlicher Cranberrysoße – das Festessen, zu dem ganz Amerika im November nach Hause fährt.",
+   "herkunft": "Der Truthahn ist in Nordamerika heimisch. Thanksgiving erinnert an ein Erntefest der Pilgerväter mit Wampanoag im Herbst 1621 in Plymouth; was dort gegessen wurde, ist nur lückenhaft überliefert, manche Historiker vermuten vor allem Wildgeflügel, Wild und Meeresfrüchte. Zum nationalen Feiertag wurde Thanksgiving 1863 durch Präsident Abraham Lincoln, nachdem die Herausgeberin Sarah Josepha Hale jahrzehntelang dafür geworben hatte; seit 1941 liegt er gesetzlich am vierten Donnerstag im November. Im 19. Jahrhundert setzte sich der gebratene Truthahn mit Füllung, Cranberrys und Kürbiskuchen als typisches Menü durch.",
+   "urrezept": "Ein ganzer Truthahn wird mit einer Füllung aus Brot, Zwiebeln, Sellerie und Kräutern wie Salbei gefüllt oder daneben gebacken, im Ofen unter häufigem Begießen gebraten und mit Soße aus dem Bratensaft, Preiselbeer- bzw. Cranberrysoße, Kartoffelpüree und Gemüse serviert.",
+   "heute": "Viele Familien braten die Füllung heute getrennt („dressing“), damit der Vogel gleichmäßig gart. Dazu gehören Kartoffelpüree, Süßkartoffeln, grüne Bohnen und zum Nachtisch Kürbiskuchen.",
+   "echt_tipps": [
+    "Truthahn am Vortag mit Salz einreiben (Trockenpökeln) – das Fleisch bleibt saftiger",
+    "Füllung separat backen, dann gart der Vogel schneller und sicherer",
+    "Mit Thermometer garen: 74 °C in der dicksten Stelle der Keule",
+    "30 Minuten ruhen lassen, bevor man tranchiert"
+   ],
+   "bv": [],
+   "z": [
+    "5|kg|Truthahn, küchenfertig",
+    "3|EL|grobes Salz",
+    "100|g|weiche Butter",
+    "1|Bund|Salbei",
+    "2|Stk|Zwiebeln",
+    "4|Stange|Staudensellerie",
+    "500|g|Weißbrot vom Vortag, gewürfelt",
+    "500|ml|Geflügelbrühe",
+    "2|Stk|Eier",
+    "1|TL|getrockneter Thymian",
+    "300|g|Cranberrys (frisch oder tiefgekühlt)",
+    "150|g|Zucker",
+    "1|Stk|Orange (Saft und Schale)",
+    "2|EL|Mehl für die Soße"
+   ],
+   "portionen": 10,
+   "schritte": [
+    "Am Vortag den Truthahn innen und außen mit Salz einreiben und unbedeckt im Kühlschrank lagern.",
+    "Cranberrys mit Zucker, Orangensaft und -schale 10 Minuten köcheln, bis sie platzen; abkühlen lassen.",
+    "Ofen auf 165 °C vorheizen. Butter mit gehacktem Salbei verkneten und unter die Brusthaut schieben. Truthahn auf ein Gitter über einen Bräter setzen, 1 Zwiebel und Selleriereste in den Bräter geben.",
+    "Etwa 3–3,5 Stunden braten, alle 45 Minuten mit Bratensaft begießen, bis die Keule innen 74 °C hat. Bei zu starker Bräunung mit Alufolie abdecken.",
+    "Für die Füllung Zwiebel und Sellerie in Butter weich dünsten, mit Brotwürfeln, Thymian, Eiern und 300 ml Brühe mischen, in eine Form geben und die letzten 45 Minuten mitbacken.",
+    "Truthahn ruhen lassen. Bratensaft entfetten, mit Mehl binden, mit restlicher Brühe aufgießen und 5 Minuten köcheln.",
+    "Tranchieren und mit Füllung, Soße und Cranberrysoße servieren."
+   ],
+   "zeit_min": 270,
+   "schwierigkeit": "anspruchsvoll",
+   "q": [
+    "Thanksgiving (United States) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Thanksgiving_(United_States)",
+    "Turkey as food – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Turkey_as_food",
+    "Thanksgiving dinner – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Thanksgiving_dinner"
+   ],
+   "wb": false,
+   "wbg": "Als Festessen bekannt, wird außerhalb Nordamerikas aber kaum gekocht oder angeboten."
+  },
+  {
+   "name": "Mac and Cheese (überbackene Makkaroni mit Käsesoße)",
+   "original": "Macaroni and cheese",
+   "kurz": "Makkaroni in einer cremigen Cheddar-Soße, mit knuspriger Kruste überbacken – das Wohlfühlessen der amerikanischen Familienküche.",
+   "herkunft": "Nudeln mit Käse sind in Europa seit dem Mittelalter bekannt; ein Rezept für Makkaroni mit Käsesoße steht 1769 im englischen Kochbuch von Elizabeth Raffald. In den USA wurde das Gericht Anfang des 19. Jahrhunderts in wohlhabenden Haushalten bekannt; Thomas Jefferson ließ Nudeln aus Europa kommen, und sein versklavter, in Frankreich ausgebildeter Koch James Hemings soll das Gericht in Monticello zubereitet haben. Mary Randolphs „The Virginia House-Wife“ (1824) enthält ein Rezept. Im 20. Jahrhundert machten günstige Fertigpackungen Mac and Cheese zum Alltagsessen; in der Soul-Food-Küche der Südstaaten ist es bis heute eine Festtagsbeilage.",
+   "urrezept": "Gekochte Makkaroni werden in eine Form geschichtet, mit Butter und geriebenem Käse belegt und im Ofen überbacken.",
+   "heute": "Als Beilage zu Barbecue und Brathähnchen oder als Hauptgericht, entweder cremig aus dem Topf oder als überbackener Auflauf mit Bröselkruste; in vielen Lokalen mit Zugaben wie Speck oder Hummer.",
+   "echt_tipps": [
+    "Kräftigen, gereiften Cheddar nehmen und selbst reiben – fertig geriebener schmilzt schlechter",
+    "Nudeln 2 Minuten kürzer kochen, sie garen im Ofen nach",
+    "Etwas Senfpulver und eine Prise Cayenne heben den Käsegeschmack",
+    "Soße nicht kochen lassen, sobald der Käse drin ist"
+   ],
+   "bv": [],
+   "z": [
+    "400|g|Makkaroni (kurze Hörnchennudeln)",
+    "60|g|Butter",
+    "40|g|Mehl",
+    "750|ml|Vollmilch",
+    "300|g|kräftiger Cheddar, gerieben",
+    "100|g|Gruyère oder Bergkäse, gerieben",
+    "1|TL|Senfpulver",
+    "1|Prise|Cayennepfeffer",
+    "1|TL|Salz",
+    "50|g|Semmelbrösel (Panko)",
+    "20|g|Butter, geschmolzen"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ofen auf 190 °C vorheizen. Nudeln in Salzwasser 2 Minuten kürzer als angegeben kochen und abgießen.",
+    "Butter schmelzen, Mehl einrühren und 1 Minute anschwitzen. Milch nach und nach einrühren und unter Rühren 5 Minuten köcheln, bis die Soße bindet.",
+    "Topf vom Herd nehmen, drei Viertel des Käses, Senfpulver, Cayenne und Salz einrühren, bis alles glatt ist.",
+    "Nudeln untermischen und in eine gebutterte Auflaufform füllen.",
+    "Restlichen Käse, Brösel und geschmolzene Butter mischen und darüberstreuen.",
+    "20–25 Minuten backen, bis die Oberfläche goldbraun ist und es am Rand blubbert. 5 Minuten ruhen lassen."
+   ],
+   "zeit_min": 50,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Macaroni and cheese – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Macaroni_and_cheese",
+    "James Hemings – Wikipedia (englisch)|https://en.wikipedia.org/wiki/James_Hemings"
+   ],
+   "wb": true,
+   "wbg": "Unter dem Namen „Mac and Cheese“ auf mehreren Kontinenten bekannt, in Restaurants, Kantinen und als Fertigprodukt in Supermärkten verbreitet."
+  },
+  {
+   "name": "New York Cheesecake",
+   "original": "New York–style cheesecake",
+   "kurz": "Dichter, cremiger Käsekuchen aus Frischkäse auf einem Keksboden – schwerer und glatter als der deutsche Quarkkuchen. Im Deutschen meist einfach „New York Cheesecake“ genannt.",
+   "herkunft": "Käsekuchen gab es schon in der Antike, und jüdische Einwanderer aus Mittel- und Osteuropa brachten ihre Quark- und Käsekuchen nach New York. Entscheidend für den New Yorker Stil wurde der Frischkäse (cream cheese), den William Lawrence 1872 in Chester im Bundesstaat New York entwickelte. Um 1929 war der Frischkäse-Käsekuchen in der jüdisch-amerikanischen Küche New Yorks angekommen; der Gastronom Arnold Reuben beanspruchte das Rezept für sich, belegt ist das nicht. Als bekanntes Haus gilt Junior’s in Brooklyn, das Harry Rosen 1950 gründete.",
+   "urrezept": "Ein Boden aus zerbröselten Keksen und Butter wird mit einer Masse aus Frischkäse, Zucker, Eiern, Sahne oder Sauerrahm, Vanille und etwas Zitrone bedeckt und bei niedriger Temperatur langsam gebacken.",
+   "heute": "Pur, mit Erdbeer- oder Kirschsoße oder einer Schicht Sauerrahm obendrauf; in Diners und Delis in der ganzen Stadt und als Tiefkühlkuchen weltweit.",
+   "echt_tipps": [
+    "Alle Zutaten zimmerwarm verwenden, sonst wird die Masse klumpig",
+    "Nur langsam rühren, damit wenig Luft hineinkommt – sonst reißt die Oberfläche",
+    "Im Wasserbad oder mit einer Schale Wasser im Ofen backen",
+    "Im ausgeschalteten Ofen bei leicht geöffneter Tür abkühlen und dann über Nacht kühlen"
+   ],
+   "bv": [
+    "Junior’s, Brooklyn|Restaurant, das seit 1950 als eine der bekanntesten Adressen für New York Cheesecake gilt."
+   ],
+   "z": [
+    "200|g|Butterkekse oder Vollkornkekse",
+    "90|g|Butter, geschmolzen",
+    "900|g|Doppelrahmfrischkäse, zimmerwarm",
+    "200|g|Zucker",
+    "2|EL|Mehl",
+    "4|Stk|Eier, zimmerwarm",
+    "200|g|Sauerrahm",
+    "1|TL|Vanilleextrakt",
+    "1|EL|Zitronensaft",
+    "1|TL|abgeriebene Zitronenschale"
+   ],
+   "portionen": 12,
+   "schritte": [
+    "Ofen auf 175 °C vorheizen. Kekse fein zerbröseln, mit der Butter mischen und auf den Boden einer Springform (24 cm) drücken. 10 Minuten backen und abkühlen lassen. Ofen auf 150 °C herunterschalten.",
+    "Frischkäse mit Zucker und Mehl langsam glatt rühren.",
+    "Eier einzeln kurz unterrühren, dann Sauerrahm, Vanille, Zitronensaft und -schale.",
+    "Masse auf den Boden gießen. Form außen mit Alufolie umwickeln und in eine Fettpfanne mit 2 cm heißem Wasser stellen.",
+    "Etwa 70 Minuten backen, bis der Rand fest ist und die Mitte noch leicht wackelt.",
+    "Ofen ausschalten, Tür einen Spalt öffnen und den Kuchen 1 Stunde darin abkühlen lassen. Dann mindestens 6 Stunden, besser über Nacht, kühlen."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Cheesecake – Wikipedia (englisch), Abschnitt New York–style|https://en.wikipedia.org/wiki/Cheesecake",
+    "Cream cheese – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cream_cheese",
+    "Junior's – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Junior%27s"
+   ],
+   "wb": true,
+   "wbg": "Als „New York Cheesecake“ auf mehreren Kontinenten bekannt, in Cafés, Kettenrestaurants und als Tiefkühlkuchen in Supermärkten erhältlich."
+  }
+ ]
 }

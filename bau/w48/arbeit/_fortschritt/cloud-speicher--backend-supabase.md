@@ -4,3 +4,10 @@ Start: 29.11. (kein früherer Stand)
 - (noch nichts)
 ## Nächster Schritt
 - get_project, list_tables, list_edge_functions lesen
+## Stand 1 (gelesen)
+- Projekt dbdnsryoivvezspgydpx = "synquenzer", ACTIVE_HEALTHY, eu-central-1. Bestehend: Funktionen ton-holen/ton-ticket/ton-fertig/krypto-wecker (nicht anfassen), Bucket ton-eingang (537 MB belegt von ~1 GB Free-Quote!), DB 17 MB.
+- Konvention: Schema "privat" (anon/authenticated ohne USAGE), Zugriff nur per SUPABASE_DB_URL (npm:postgres@3.4.4). Muster in ton-ticket/gemeinsam.ts.
+- Publishable key Name: "default" (sb_publishable_...), legacy "anon". Funktion wird verify_jwt=false (eigene Prüfung per Code).
+- Befund vorhanden (nicht von mir, NICHT ändern): Advisor meldet private.* Tabellen ohne RLS; authenticated hat USAGE auf Schema private.
+- Plan: Tabellen privat.speicher_code / speicher_stand (+eingang-Spalte für "seit") / speicher_datei (Reservierung) / speicher_drossel; Bucket "speicher" privat 50 MiB; Funktion "speicher".
+- Code: 30 Zeichen Crockford-Base32 (6x5), 28 zufällig = 140 Bit + 2 Prüfzeichen. Hash = HMAC-SHA256(SPEICHER_PEPPER, "speicher-v1:"+code).
