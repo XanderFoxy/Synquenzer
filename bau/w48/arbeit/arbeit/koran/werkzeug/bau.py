@@ -639,7 +639,10 @@ def main():
         'fassung': FASSUNG, 'stand': STAND,
         'zahlen': {'verse': sum(vz.values()), 'suren': len(suren), 'notizen': len(notizen),
                    'themen': len(themen_liste), 'thesen': len(thesen['dossier']),
-                   'thesen_vers': sum(len(g['eintraege']) for g in thesen_vers), 'thesen_alt': len(thesen['alt'])},
+                   'thesen_vers': sum(len(g['eintraege']) for g in thesen_vers), 'thesen_alt': len(thesen['alt']),
+                   # 1.5: Zahlen für die Start-Karten „Themen A–Z“ und „Überschneidungen“ (die Daten selbst erst bei Bedarf)
+                   'stichworte': len(lies(AUS / 'stichworte.json')['w']),
+                   'ueberschneidungen': len(lies(AUS / 'ueberschneidungen.json')['e'])},
         'status_z': dict(Counter(e['status'] for e in notizen)),
         'kat': [{'k': k, 'n': v[0], 't': v[1], 'z': len(kat_liste[k])} for k, v in KATEGORIEN.items()],
         'leit': [{'k': g, 'n': n, 'kat': ks, 'z': leit_basis[g]} for g, (n, ks) in LEIT.items()],

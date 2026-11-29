@@ -1860,6 +1860,7 @@
     const top = weg[weg.length - 1];
     const an = !!top && histPos === top.i + 1;
     rueckEl.hidden = !an;
+    document.body.classList.toggle('mit-weg', an);     // Platz unten, damit die Leiste nichts verdeckt
     if (!an) return;
     const frueher = weg.slice(0, -1).slice(-3);
     $('#rueck-knopf span').textContent = T('Zurück zu ', 'رجوع إلى ') + (/^\d+:\d+/.test(top.label) ? refZeigen(top.label) : top.label);
