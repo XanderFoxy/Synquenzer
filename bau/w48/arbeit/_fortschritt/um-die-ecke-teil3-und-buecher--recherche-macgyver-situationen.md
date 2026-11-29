@@ -19,3 +19,4 @@ Präfix der IDs: wt-
 - zusammen.py -> daten/was-tun-wenn.json (Meta, unterthemen, zaehlung, Prüfung)
 - [x] teil1.json gebaut (handy_strom + zuhause)
 - [x] teil2.json gebaut (kleidung_unterwegs + fahrrad)
+- [x] teil3.json + nummern.json gebaut (erste_hilfe + notruf + Nummernliste)

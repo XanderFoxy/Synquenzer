@@ -10,3 +10,6 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/  Ausgabe: app/
 ## Nächster Schritt
 - app/index.html, stil.css, app.js (Hash-Routen: #/, #/k/<kap>, #/n/<kap>/<id>, #/suche, #/merk), SVG-Motive, sw.js, manifest, Icons
 - dann bau-app/test.cjs (Playwright 428x926, 926x428, 760x1000)
+- 05:20 app/stil.css fertig (Papier-Look, Reiter, Karten, Balken, Finger-weg, Mythos-Stempel, quer/Falt-Medienregeln)
+- verschlanken.py: Shop-Suchlinks (ein Händler) -> Preisvergleich-Suche
+- Nächster: app/app.js (Motive, Router, Seiten), index.html
