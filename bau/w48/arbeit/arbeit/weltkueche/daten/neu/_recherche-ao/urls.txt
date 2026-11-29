@@ -35,16 +35,16 @@ OK	https://en.wikipedia.org/wiki/Brisket
 OK	https://en.wikipedia.org/wiki/Butter_tart
 OK	https://en.wikipedia.org/wiki/Cachapa
 OK	https://en.wikipedia.org/wiki/Canadian_cuisine
-ERR 429	https://en.wikipedia.org/wiki/Candlemas
-ERR 429	https://en.wikipedia.org/wiki/Cariman%C3%B1ola
-ERR 429	https://en.wikipedia.org/wiki/Causa_lime%C3%B1a
-ERR 429	https://en.wikipedia.org/wiki/Cazuela
-ERR 429	https://en.wikipedia.org/wiki/Ceviche
-ERR 429	https://en.wikipedia.org/wiki/Changua
-ERR 429	https://en.wikipedia.org/wiki/Char_siu
-ERR 429	https://en.wikipedia.org/wiki/Cheesecake
-ERR 429	https://en.wikipedia.org/wiki/Chicago-style_hot_dog
-ERR 429	https://en.wikipedia.org/wiki/Chifrijo
+OK	https://en.wikipedia.org/wiki/Candlemas
+FEHLT	https://en.wikipedia.org/wiki/Cariman%C3%B1ola
+OK	https://en.wikipedia.org/wiki/Causa_lime%C3%B1a
+OK	https://en.wikipedia.org/wiki/Cazuela
+OK	https://en.wikipedia.org/wiki/Ceviche
+OK	https://en.wikipedia.org/wiki/Changua
+OK	https://en.wikipedia.org/wiki/Char_siu
+OK	https://en.wikipedia.org/wiki/Cheesecake
+OK	https://en.wikipedia.org/wiki/Chicago-style_hot_dog
+FEHLT	https://en.wikipedia.org/wiki/Chifrijo
 OK	https://en.wikipedia.org/wiki/Chilean_cuisine
 OK	https://en.wikipedia.org/wiki/Chiles_en_nogada
 OK	https://en.wikipedia.org/wiki/Chimichurri
@@ -125,11 +125,11 @@ OK	https://en.wikipedia.org/wiki/Oil_down
 OK	https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo
 OK	https://en.wikipedia.org/wiki/Palau
 OK->Lūʻau (food)	https://en.wikipedia.org/wiki/Palusami
-ERR 429	https://en.wikipedia.org/wiki/Panamanian_cuisine
-ERR 429	https://en.wikipedia.org/wiki/Papa_a_la_huanca%C3%ADna
-ERR 429	https://en.wikipedia.org/wiki/Papua_New_Guinean_cuisine
-ERR 429	https://en.wikipedia.org/wiki/Paraguayan_cuisine
-ERR 429	https://en.wikipedia.org/wiki/Pavlova_(dessert)
+OK	https://en.wikipedia.org/wiki/Panamanian_cuisine
+OK	https://en.wikipedia.org/wiki/Papa_a_la_huanca%C3%ADna
+OK	https://en.wikipedia.org/wiki/Papua_New_Guinean_cuisine
+OK	https://en.wikipedia.org/wiki/Paraguayan_cuisine
+OK->Pavlova	https://en.wikipedia.org/wiki/Pavlova_(dessert)
 ERR 429	https://en.wikipedia.org/wiki/Peanut
 ERR 429	https://en.wikipedia.org/wiki/Pepi%C3%A1n
 ERR 429	https://en.wikipedia.org/wiki/Peruvian_cuisine
