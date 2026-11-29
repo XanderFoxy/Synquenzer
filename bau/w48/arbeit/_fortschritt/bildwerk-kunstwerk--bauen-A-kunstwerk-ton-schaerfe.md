@@ -18,3 +18,9 @@
 - [ ] Version 0.8.0, sw.js v11, README
 - [ ] Messung, Playwright
 Nächster Schritt: gl.js Wächter schreiben
+- [x] gl.js: FS_WAECHTER + Einbau in rendereRegion (ref nach Retusche), rendereMini(…, {roh})
+- [x] labor.js: toene()/gamutOk() im KOPF, grenzeAuf→toene, Shader 'kunst', rendereKunst, motivKarte, oertlicherKontrast, tonPruefung,
+      motivKarteFuer, kunstVorbereiten (Bisektion 512 px), detailPunkt, schaerfeEinTipp; mehrband: akzentRaster/hautAuto
+      (Bausteine auch in scratchpad/arbeit/kunst-block.js, kunst-app.js)
+- [x] typen.js 0.8.0, ART/STUFE KUNST 88, STANDARD.kunst; app.js LABOR_ARTEN + KUNST
+Nächster Schritt: Abnahme-Messung bw-test/kunst/kunst-abnahme.js, dann UI (modi.js kunstBlock, Auto-Kachel, Schärfe-Tipp, 1:1)

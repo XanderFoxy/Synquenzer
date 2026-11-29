@@ -259,8 +259,10 @@ export function spieler(wurzel, plan, opt = {}) {
   const rolle = h('div', { class: 'tr-rolle' }, cv, zahl, live, h('div', { class: 'tr-pegel', 'aria-hidden': 'true' }, pegelI));
   const chips = h('div', { class: 'tr-chips', 'aria-live': 'polite' });
   const startIc = h('span', { style: { display: 'contents' } }, ic('play'));
-  const startK = h('button', { class: 'rund-knopf tr-start', 'aria-label': 'Übung starten', onclick: () => (laeuft ? stopp(true) : start()) }, startIc);
+  // Stopp mitten in der Übung = Pause an dieser Stelle; der große Knopf setzt dort fort, „Von vorn“ beginnt neu.
+  const startK = h('button', { class: 'rund-knopf tr-start', 'aria-label': 'Übung starten', onclick: () => (laeuft ? unterbrechen('hand') : start(!!pause)) }, startIc);
   const startText = h('span', { class: 'tr-start-text' }, 'Start');
+  const vonVornK = h('button', { class: 'knopf klein tr-vonvorn', hidden: true, onclick: () => { pauseWeg(); start(false); } }, ic('schleife'), 'Von vorn');
   const bpmOut = h('output', { class: 'tr-bpm' }, '');
   const minus = h('button', { 'aria-label': 'Langsamer', onclick: () => setzeBpm(bpm - 4) }, '−');
   const plus = h('button', { 'aria-label': 'Schneller', onclick: () => setzeBpm(bpm + 4) }, '+');

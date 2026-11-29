@@ -146,7 +146,7 @@ export async function starte(wurzel, opts = {}) {
   function nachAenderung() { emit('zustand', app.zustand()); kopfAktualisieren(); plane(); sichereBald(); if (z.doc?.schritte.some((s) => s.maske)) bauFehlendeMasken(); laborBereit(); }
   // 0.6 Labor: Modul erst laden, wenn ein Dokument Labor-Schritte hat (oder die Oberfläche app.labor() ruft); danach
   // fehlende Raster (Bereichs-Grenzen, Hautschutz) im Hintergrund nachbauen.
-  const LABOR_ARTEN = new Set([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS]);
+  const LABOR_ARTEN = new Set([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST]);
   let laborP = null;
   function laborModul() {
     if (!laborP) laborP = lade('labor').then((L) => {
