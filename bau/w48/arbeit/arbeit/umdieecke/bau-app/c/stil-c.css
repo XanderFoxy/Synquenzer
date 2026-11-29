@@ -64,10 +64,10 @@ h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}
 .zeile,.kap,.quer{border:1.5px solid var(--tinte);border-radius:var(--rad)}
 
 /* Kniff des Kapitels: das Beste je Kapitel, mit Stern-Stempel */
-.top .band{border-bottom:2px solid var(--tinte);font-size:13px;text-transform:uppercase;letter-spacing:.6px;padding:7px 12px}
+.top .band{flex-wrap:wrap;row-gap:4px;border-bottom:2px solid var(--tinte);font-size:13px;text-transform:uppercase;letter-spacing:.6px;padding:7px 12px}
 .top .band i.nr{font-style:normal;font-family:var(--serif);font-weight:900;font-size:17px;background:var(--ct);color:var(--c);border-radius:3px;padding:1px 5px;letter-spacing:0}
 .top .band em{display:inline-flex;align-items:center;gap:4px;background:var(--karte);color:var(--tinte);border:2px solid var(--tinte);border-radius:999px;padding:1px 8px 1px 6px;
-  font-size:11px;letter-spacing:.5px;transform:rotate(-3deg);opacity:1}
+  font-size:11px;letter-spacing:.5px;transform:rotate(-3deg);opacity:1;white-space:nowrap}
 .top .band em svg{width:13px;height:13px;color:var(--orange)}
 .top h3{font-size:23px;line-height:1.1}
 .top .bild{width:80px;height:80px}
@@ -135,10 +135,11 @@ h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}
 .karte{box-shadow:5px 5px 0 var(--tinte);border-width:2.5px}
 .karte .band{border-bottom:2.5px solid var(--tinte);text-transform:uppercase;letter-spacing:.4px;font-size:13.5px}
 .karte .band .merk,.karte .band .teilen{border-width:2px}
-.k-kopf{grid-template-columns:1fr 132px;gap:12px;padding:16px 16px 8px}
-.k-kopf h1{font-size:clamp(27px,7vw,38px);line-height:1.02;text-transform:uppercase;font-weight:900}
+.k-kopf{grid-template-columns:minmax(0,1fr) 112px;gap:12px;padding:16px 16px 8px}
+.k-kopf > div{min-width:0}
+.k-kopf h1{font-size:clamp(25px,6.6vw,38px);line-height:1.02;text-transform:uppercase;font-weight:900;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}
 .k-kopf .ziel{color:var(--tinte2);font-size:16.5px}
-.k-kopf svg.kopfbild{width:132px;height:auto;align-self:start}
+.k-kopf svg.kopfbild{width:112px;height:auto;align-self:start}
 .k-marken{padding-top:6px}
 .stempel{border:3px solid var(--gefahr);color:var(--gefahr);font-family:var(--serif);font-weight:900;background:rgba(255,253,246,.85);top:auto;bottom:auto;right:12px;margin-top:-6px}
 .karte .stempel{top:62px}
@@ -166,7 +167,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}
 
 /* Schritte: große schwarze Nummern und je ein Schrittbild */
 .schritte{gap:12px;margin-top:12px}
-.schritte li{grid-template-columns:44px 104px 1fr;gap:10px;align-items:start}
+.schritte li{grid-template-columns:44px 104px minmax(0,1fr);gap:10px;align-items:start;align-content:start}
 .schritte li::before{width:44px;height:44px;border:0;background:var(--tinte);color:var(--signal);font-family:var(--serif);font-weight:900;font-size:24px;border-radius:50%}
 .schritte li svg.sb{width:104px}
 .schritte li > span{align-self:center;font-size:15.5px}
@@ -311,10 +312,11 @@ details.warum summary{font-family:var(--serif);font-weight:900;text-transform:up
 /* Quer auf dem Handy: Werkzeugleiste senkrecht am rechten Rand (Daumen) */
 @media (max-height:500px) and (orientation:landscape){
   :root{--gr:16px;--leiste:0px}
-  body{padding-bottom:0;padding-right:calc(70px + env(safe-area-inset-right))}
-  .messer{top:0;bottom:0;left:auto;right:0;width:calc(70px + env(safe-area-inset-right));flex-direction:column;justify-content:center;gap:2px;
+  body{padding-bottom:0;padding-right:calc(76px + env(safe-area-inset-right))}
+  .messer{top:0;bottom:0;left:auto;right:0;width:calc(76px + env(safe-area-inset-right));flex-direction:column;justify-content:center;gap:2px;
     padding:6px env(safe-area-inset-right) 6px 6px;border-top:0;border-left:3px solid var(--signal);transform:none;border-radius:0;max-width:none}
-  .messer a{flex:0 0 auto;min-height:50px;width:58px;max-width:none;font-size:10px}
+  .messer a{flex:0 0 auto;min-height:52px;width:66px;max-width:none;font-size:10.5px;gap:2px}
+  .messer a span{white-space:normal;line-height:1.05}
   .messer a svg{width:22px;height:22px}
   .toast{bottom:calc(14px + env(safe-area-inset-bottom))}
   .titelblatt h1{font-size:44px}

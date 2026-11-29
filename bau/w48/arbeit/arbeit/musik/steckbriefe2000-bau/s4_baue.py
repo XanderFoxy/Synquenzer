@@ -77,8 +77,11 @@ def kandidaten(x, f):
             elif m2 and de_charts.ev_datum(m2.group(1).strip()):
                 sortdatum = de_charts.ev_datum(m2.group(1).strip()); j = int(sortdatum[:4]); chartjahr = True
             if not j: j = archjahr(c['titel'])
+            namen = [x['name']] + x.get('auch_als', [])
+            if ' ' in x['name']: namen.append(x['name'][0] + '. ' + x['name'].split(' ', 1)[1])
+            gast = any(re.search(r'(?:feat\.?|featuring|with)\s+(?:[^/;]*?[,&]\s*)?' + re.escape(nm) + r'(?![\w])', anm) for nm in namen)
             K.append({'titel': titel_sauber(c['titel']), 'jahr': j, 'jahr_ersch': c.get('jahr'), 'platz': c['pos_de'], 'einstieg': c.get('einstieg'),
-                      'erstveroeff': sortdatum, 'quelle': q, 'url': c.get('url'), 'pos': i, 'chartjahr': chartjahr})
+                      'erstveroeff': sortdatum, 'quelle': q, 'url': c.get('url'), 'pos': i, 'chartjahr': chartjahr, 'gast': gast})
     ids = {l['id']: l for l in x['lieder']}
     for i, c in enumerate(f.get('de_lied', [])):
         if 'platz' not in c or not c.get('platz'): continue
@@ -109,6 +112,8 @@ def erster_hit(x, f):
         fx = ERSTER_FIX[x['name']]; KK = [k for k in K if gleicher_titel(k['titel'], fx)]
         if KK: K = KK
     if not K: return None, []
+    KG = [k for k in K if not k.get('gast')]
+    if KG: K = KG
     imarch = lambda k: 0 if any(gleicher_titel(k['titel'], a) for a in arch) else 1
     K.sort(key=lambda k: (k['jahr'], k.get('einstieg') or k.get('erstveroeff') or '9999', imarch(k), PRIO[k['quelle']], k.get('pos', 0)))
     best = K[0]

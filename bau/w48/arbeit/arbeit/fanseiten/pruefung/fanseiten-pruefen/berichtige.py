@@ -26,6 +26,7 @@ for l in d['lieder']:
              'eine Coverversion ist, ließ sich hier nicht mit Platten-Credits prüfen; Bohlen als Autor nur laut Wikipedia-Liste.')
         if s not in (l.get('hinweis') or ''):
             l['hinweis'] = '; '.join(t for t in [l.get('hinweis'), s] if t); l['sicherheit'] = 'unsicher'; n += 1
+        if l.get('typ') == 'Original': l['typ'] = 'unklar: laut Wikipedia-Liste Original, vielleicht Coverversion'; n += 1
 # 2) Hinweis „Wikipedia-Liste: N Titel JJJJ, davon …“ klarer: zählt alle Titel des Interpreten im Jahr, nicht nur dieses Album
 RX = re.compile(r'Wikipedia-Liste: (\d+) Titel (\d{4}), davon (\d+) mit Bohlen als Autor, (\d+) als Produzent')
 for a in d['alben']:

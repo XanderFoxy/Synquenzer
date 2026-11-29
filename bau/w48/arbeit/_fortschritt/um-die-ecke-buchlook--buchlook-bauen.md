@@ -11,4 +11,6 @@
 - [x] Bausteine geschrieben: bau-app/c/schritt.js, stil-c.css, index-c.html; bau-app/bau-c.py (app.js/motive.js/sw.js-Ersetzungen)
 - [x] Erster Bau gelaufen (python3 bau-app/bau-c.py), node --check ok
 - [x] Tests angepasst: pruefen/test-c.cjs (ude-4, +Taschenmesser, +Kombinator, +Schrittbilder; Bilder d-*.png), test-extra.cjs (+760x1000, +Warnschild, +Schrittbilder). test-c: ALLES OK (3 Formate)
-- [ ] Prüfbilder ansehen, Feinschliff
+- [x] Feinschliff 1: lange Titel (Kopfbild ragte raus), Querleiste 76px, Bildfolge align-content, Stempel nowrap
+- [x] Neu: pruefen/test-alle-karten.cjs (alle 410 Karten, 428 + 926): ALLES OK; test-extra.cjs ALLES OK
+- [ ] Restliche Prüfbilder ansehen, Schlussbericht
