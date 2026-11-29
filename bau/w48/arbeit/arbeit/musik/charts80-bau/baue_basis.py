@@ -1,6 +1,6 @@
 import json,re,unicodedata
 def norm(s):
-    s=unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()
+    s=s.replace('’','').replace("'",'').replace('Bonnie Bianco & Pierre Cosso','Pierre Cosso & Bonnie Bianco'); s=unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()
     s=re.sub(r'\(.*?\)','',s); s=s.replace('&','and'); s=re.sub(r'[^a-z0-9]+',' ',s).strip()
     return s
 def clean(s):

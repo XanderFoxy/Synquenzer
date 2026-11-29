@@ -60,7 +60,6 @@ Q = {
   "pod_reiss": {"titel": "ALFsplaining: Extrasplaining – Mike Reiss Interview (März 2025)", "url": "https://www.audible.com/es_US/podcast/Extrasplaining-Mike-Reiss-Interview/B0DZWKL9YS"},
   "jw_de": {"titel": "JustWatch Deutschland: ALF", "url": "https://www.justwatch.com/de/Serie/ALF"},
   "fs_news": {"titel": "fernsehserien.de: ALF – News (u. a. RTL+, März 2022)", "url": "https://www.fernsehserien.de/alf/news"},
-  "fs_alf": {"titel": "fernsehserien.de: ALF (Episodenführer, Sendetermine)", "url": "https://www.fernsehserien.de/alf"},
   "giga_stream": {"titel": "GIGA: ALF im Stream", "url": "https://www.giga.de/artikel/alf-im-stream--xgwf7fp55x"},
   "flix": {"titel": "FlixPatrol: ALF – Streaming", "url": "https://flixpatrol.com/title/alf/streaming/"},
 }

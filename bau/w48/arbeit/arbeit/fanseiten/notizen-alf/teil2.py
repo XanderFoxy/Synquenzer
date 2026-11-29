@@ -175,7 +175,7 @@ bilder_roh = [
   {"datei": "Martin_sheen.jpg", "motiv": "Martin Sheen, Hauptdarsteller in „Project: ALF“ (Foto 2007)", "bereich": "film_spinoffs", "urheber": "Damon D'Amato", "lizenz": "CC BY 2.0", "lizenz_url": "https://creativecommons.org/licenses/by/2.0/", "breite": 1939, "hoehe": 1187},
   {"datei": "Ed_mcmahon_1990.jpg", "motiv": "Ed McMahon, Sidekick in „ALF's Hit Talk Show“ (Foto 1990)", "bereich": "film_spinoffs", "urheber": "Alan Light", "lizenz": "CC BY 2.0", "lizenz_url": "https://creativecommons.org/licenses/by/2.0/", "breite": 307, "hoehe": 422},
   {"datei": "Moviepark-Tor.jpg", "motiv": "Eingangstor des Movie Park Germany in Bottrop (2005), wo ALF 1996–2004 in einer Fahrt auftrat", "bereich": "deutschland", "urheber": "Stefan Scheer", "lizenz": "CC BY-SA 3.0", "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/", "breite": 1926, "hoehe": 1445},
-  {"datei": "ALF_mit_schwimmbad.jpg", "motiv": "Der Moselort Alf mit Schwimmbad (2006) – berühmt für geklaute Ortsschilder", "bereich": "kurioses", "urheber": "Joerg Hammes (Fockel007, de.wikipedia)", "lizenz": "Gemeinfrei (Public domain)", "lizenz_url": "", "breite": 2272, "hoehe": 1704},
+  {"datei": "ALF_mit_schwimmbad.jpg", "motiv": "Der Moselort Alf mit Schwimmbad (2006) – berühmt für geklaute Ortsschilder", "bereich": "kurioses", "urheber": "Joerg Hammes (Fockel007, de.wikipedia)", "lizenz": "Gemeinfrei (Public domain)", "lizenz_url": "", "breite": 2272, "hoehe": 1704, "quellen": ["w_ort"]},
 ]
 
 bilder_hinweise = [
