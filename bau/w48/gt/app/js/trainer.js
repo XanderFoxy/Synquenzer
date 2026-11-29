@@ -17,6 +17,7 @@ const VFARBE = { a: '#ff7f4e', e: '#ffc23e', i: '#33cdd0', o: '#b56cff', u: '#5a
 const VKL = { a: 'v-a', e: 'v-e', i: 'v-i', o: 'v-o', u: 'v-u', 'ä': 'v-ae', 'ö': 'v-oe', 'ü': 'v-ue' };
 const vNorm = (v) => { const c = String(v || 'a').trim().toLowerCase()[0] || 'a'; return VKL[c] ? c : c === 'y' ? 'i' : 'a'; };
 const klemme = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const DUNKEL = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : { matches: false }; // einmal, nicht je Bild
 const nName = (m, ton = 'es-Moll') => midiName(Math.round(m), ton) || '–';
 
 function h(tag, attr, ...kinder) {
@@ -583,73 +584,92 @@ export function spieler(wurzel, plan, opt = {}) {
     }
     male(s);
   }
+  // Zeichnen: der ruhige Teil (Raster, Tonnamen, Zieltöne, Silben) liegt auf einer eigenen Ebene und wird nur neu gemalt,
+  // wenn sich etwas daran ändert (anderer Ton aktiv, Größe, Ergebnis). Je Bild kommen nur Cursor und Live-Linie dazu.
+  let cvW = 0, cvH = 0, schicht = null, schichtKey = '';
   function male(s0) {
     const s = s0 || stand();
-    const dpr = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth || 320, hh = cv.clientHeight || 190;
-    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hh * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hh * dpr); }
+    if (!cvW) { const cw = cv.clientWidth, ch = cv.clientHeight; if (cw && ch) { cvW = cw; cvH = ch; } }
+    const dpr = Math.min(2, window.devicePixelRatio || 1), w = cvW || 320, hh = cvH || 190;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hh * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hh * dpr); schichtKey = ''; }
     const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, hh);
     const A = aktiv, D = A ? A.D : plan.durchgaenge[pause ? pause.k : 0] || plan.durchgaenge[0];
     if (!D) return;
-    const dunkel = matchMedia('(prefers-color-scheme: dark)').matches;
+    const dunkel = DUNKEL.matches;
     const L = D.laenge, links = singt ? 40 : 10, rechts = 10, oben = 16, unten = 12;
     const x = (b) => links + (b / L) * (w - links - rechts);
-    // Schlag- und Taktlinien
-    for (let b = 0; b <= L; b++) {
-      g.fillStyle = b % 4 === 0 ? (dunkel ? 'rgba(255,255,255,.16)' : 'rgba(80,40,30,.18)') : (dunkel ? 'rgba(255,255,255,.06)' : 'rgba(80,40,30,.07)');
-      g.fillRect(Math.round(x(b)), oben - 6, 1, hh - oben - unten + 8);
-      if (b % 4 === 0 && b < L) { g.fillStyle = dunkel ? 'rgba(255,255,255,.45)' : 'rgba(80,40,30,.45)'; g.font = '600 10px system-ui, sans-serif'; g.textAlign = 'left'; g.fillText(String(b / 4 + 1), x(b) + 3, 10); }
-    }
-    if (!singt) { maleAblauf(g, D, x, w, hh, s, dunkel); return; }
-    const ms = D.noten.flatMap((n) => [n.midi, n.bis]).filter(isFinite);
-    if (!ms.length) return;
+    const raster = (gg) => { // Schlag- und Taktlinien
+      for (let b = 0; b <= L; b++) {
+        gg.fillStyle = b % 4 === 0 ? (dunkel ? 'rgba(255,255,255,.16)' : 'rgba(80,40,30,.18)') : (dunkel ? 'rgba(255,255,255,.06)' : 'rgba(80,40,30,.07)');
+        gg.fillRect(Math.round(x(b)), oben - 6, 1, hh - oben - unten + 8);
+        if (b % 4 === 0 && b < L) { gg.fillStyle = dunkel ? 'rgba(255,255,255,.45)' : 'rgba(80,40,30,.45)'; gg.font = '600 10px system-ui, sans-serif'; gg.textAlign = 'left'; gg.fillText(String(b / 4 + 1), x(b) + 3, 10); }
+      }
+    };
+    if (!singt) { raster(g); maleAblauf(g, D, x, w, hh, s, dunkel); return; }
+    if (!D.__ms) D.__ms = D.noten.flatMap((n) => [n.midi, n.bis]).filter(isFinite);
+    const ms = D.__ms;
+    if (!ms.length) { raster(g); return; }
     let lo = Math.min(...ms) - 2, hi = Math.max(...ms) + 2;
     if (hi - lo < 9) { const mm = (hi + lo) / 2; lo = mm - 4.5; hi = mm + 4.5; }
     const y = (m) => oben + ((hi - m) / (hi - lo)) * (hh - oben - unten);
-    // Tonlinien + Namen der Zieltöne
-    g.font = '600 10px system-ui, sans-serif'; g.textAlign = 'right';
-    const namen = new Set(ms.map(Math.round));
-    for (let m = Math.ceil(lo); m <= hi; m++) {
-      g.fillStyle = dunkel ? 'rgba(255,255,255,.04)' : 'rgba(80,40,30,.045)';
-      if ([1, 3, 6, 8, 10].includes(((m % 12) + 12) % 12)) g.fillRect(links, y(m) - (hh - oben - unten) / (hi - lo) / 2, w - links - rechts, (hh - oben - unten) / (hi - lo));
-      if (namen.has(m)) { g.fillStyle = dunkel ? 'rgba(255,255,255,.55)' : 'rgba(60,30,30,.6)'; g.fillText(nName(m, ton), links - 5, y(m) + 3.5); }
-    }
-    // Ziel-Töne
     const pos = s.phase === 'hoeren' || s.phase === 'singen' ? s.pos : -1;
     const erg = A && A.e && A.e.je ? A.e.je : null;
-    D.noten.forEach((n, i) => {
-      const f = VFARBE[vNorm(n.vokal)] || '#ff7f4e';
-      const an = pos >= n.b && pos < n.b + n.d;
-      g.globalAlpha = an ? 1 : 0.62;
-      g.strokeStyle = f; g.fillStyle = f; g.lineCap = 'round';
-      if (n.bis != null && isFinite(n.bis)) { g.lineWidth = an ? 13 : 10; g.beginPath(); g.moveTo(x(n.b) + 5, y(n.midi)); g.lineTo(x(n.b + n.d) - 5, y(n.bis)); g.stroke(); }
-      else { const hgt = an ? 14 : 11, x1 = x(n.b), bw = Math.max(6, x(n.b + n.d) - x1 - 2); g.beginPath(); if (g.roundRect) g.roundRect(x1, y(n.midi) - hgt / 2, bw, hgt, hgt / 2); else g.rect(x1, y(n.midi) - hgt / 2, bw, hgt); g.fill(); }
-      g.globalAlpha = 1;
-      if (erg && erg[i] && erg[i].stimme > 0.05) { // Ergebnis-Rahmen je Ton
-        const q = erg[i].treff, fr = q >= 0.7 ? '#3fcf7a' : q >= 0.4 ? '#ffb347' : '#ff6b81';
-        g.strokeStyle = fr; g.lineWidth = 2.5;
-        if (n.bis == null) { const x1 = x(n.b) - 2, bw = Math.max(8, x(n.b + n.d) - x(n.b) + 2); g.beginPath(); if (g.roundRect) g.roundRect(x1, y(n.midi) - 9, bw, 18, 9); else g.rect(x1, y(n.midi) - 9, bw, 18); g.stroke(); }
+    const anIdx = pos >= 0 ? D.noten.findIndex((n) => pos >= n.b && pos < n.b + n.d) : -1;
+    const key = `${plan.durchgaenge.indexOf(D)}|${cv.width}|${cv.height}|${dunkel}|${anIdx}|${erg ? 1 : 0}`;
+    if (key !== schichtKey) {
+      if (!schicht) schicht = document.createElement('canvas');
+      schicht.width = cv.width; schicht.height = cv.height;
+      const sg = schicht.getContext('2d'); sg.setTransform(dpr, 0, 0, dpr, 0, 0); sg.clearRect(0, 0, w, hh);
+      raster(sg);
+      // Tonlinien + Namen der Zieltöne
+      sg.font = '600 10px system-ui, sans-serif'; sg.textAlign = 'right';
+      const namen = new Set(ms.map(Math.round));
+      for (let m = Math.ceil(lo); m <= hi; m++) {
+        sg.fillStyle = dunkel ? 'rgba(255,255,255,.04)' : 'rgba(80,40,30,.045)';
+        if ([1, 3, 6, 8, 10].includes(((m % 12) + 12) % 12)) sg.fillRect(links, y(m) - (hh - oben - unten) / (hi - lo) / 2, w - links - rechts, (hh - oben - unten) / (hi - lo));
+        if (namen.has(m)) { sg.fillStyle = dunkel ? 'rgba(255,255,255,.55)' : 'rgba(60,30,30,.6)'; sg.fillText(nName(m, ton), links - 5, y(m) + 3.5); }
       }
-      // Silbe über dem Ton (nur wenn sie wechselt und Platz ist – „brr brr brr“ wäre nur Lärm)
-      const vorS = i ? D.noten[i - 1].silbe : null;
-      if ((n.silbe !== vorS || an) && (x(n.b + n.d) - x(n.b) > 16 || D.noten.length <= 12)) {
-        g.fillStyle = dunkel ? 'rgba(255,255,255,.8)' : 'rgba(43,29,36,.8)'; g.font = `${an ? 800 : 650} 11px system-ui, sans-serif`; g.textAlign = 'left';
-        g.fillText(SILBE_ANZ(n.silbe).slice(0, 8), x(n.b) + 1, y(n.midi) - 10);
-      }
-    });
+      // Ziel-Töne
+      D.noten.forEach((n, i) => {
+        const f = VFARBE[vNorm(n.vokal)] || '#ff7f4e';
+        const an = i === anIdx;
+        sg.globalAlpha = an ? 1 : 0.62;
+        sg.strokeStyle = f; sg.fillStyle = f; sg.lineCap = 'round';
+        if (n.bis != null && isFinite(n.bis)) { sg.lineWidth = an ? 13 : 10; sg.beginPath(); sg.moveTo(x(n.b) + 5, y(n.midi)); sg.lineTo(x(n.b + n.d) - 5, y(n.bis)); sg.stroke(); }
+        else { const hgt = an ? 14 : 11, x1 = x(n.b), bw = Math.max(6, x(n.b + n.d) - x1 - 2); sg.beginPath(); if (sg.roundRect) sg.roundRect(x1, y(n.midi) - hgt / 2, bw, hgt, hgt / 2); else sg.rect(x1, y(n.midi) - hgt / 2, bw, hgt); sg.fill(); }
+        sg.globalAlpha = 1;
+        if (erg && erg[i] && erg[i].stimme > 0.05) { // Ergebnis-Rahmen je Ton
+          const q = erg[i].treff, fr = q >= 0.7 ? '#3fcf7a' : q >= 0.4 ? '#ffb347' : '#ff6b81';
+          sg.strokeStyle = fr; sg.lineWidth = 2.5;
+          if (n.bis == null) { const x1 = x(n.b) - 2, bw = Math.max(8, x(n.b + n.d) - x(n.b) + 2); sg.beginPath(); if (sg.roundRect) sg.roundRect(x1, y(n.midi) - 9, bw, 18, 9); else sg.rect(x1, y(n.midi) - 9, bw, 18); sg.stroke(); }
+        }
+        // Silbe über dem Ton (nur wenn sie wechselt und Platz ist – „brr brr brr“ wäre nur Lärm)
+        const vorS = i ? D.noten[i - 1].silbe : null;
+        if ((n.silbe !== vorS || an) && (x(n.b + n.d) - x(n.b) > 16 || D.noten.length <= 12)) {
+          sg.fillStyle = dunkel ? 'rgba(255,255,255,.8)' : 'rgba(43,29,36,.8)'; sg.font = `${an ? 800 : 650} 11px system-ui, sans-serif`; sg.textAlign = 'left';
+          sg.fillText(SILBE_ANZ(n.silbe).slice(0, 8), x(n.b) + 1, y(n.midi) - 10);
+        }
+      });
+      schichtKey = key;
+    }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(schicht, 0, 0); g.setTransform(dpr, 0, 0, dpr, 0, 0);
     // Live-Tonhöhe (nur Nachsingen), auf die Oktave der Zieltöne gefaltet
     if (A && A.frames.length && (s.phase === 'singen' || s.phase === 'ende' || A.e !== null)) {
       g.lineWidth = 3; g.lineJoin = 'round'; g.lineCap = 'round';
-      let vor = null;
+      const N = D.noten, gruen = '#3fcf7a', gelb = dunkel ? '#ffd27a' : '#c9831a';
+      let vor = null, j = 0;
       for (const f of A.frames) {
         if (f.t < A.tS || f.m == null) { vor = null; continue; }
         const b = (f.t - A.tS) / A.sb; if (b > L) break;
-        const n = D.noten.find((q) => b >= q.b && b < q.b + q.d) || D.noten.reduce((best, q) => (Math.abs(q.b - b) < Math.abs(best.b - b) ? q : best), D.noten[0]);
+        while (j < N.length - 1 && b >= N[j].b + N[j].d) j++; // Rahmen kommen zeitlich geordnet: Zeiger statt Suche
+        let n = N[j];
+        if (!(b >= n.b && b < n.b + n.d) && j > 0 && Math.abs(N[j - 1].b - b) <= Math.abs(n.b - b)) n = N[j - 1];
         const z = n.bis != null ? n.midi + (n.bis - n.midi) * klemme((b - n.b) / n.d) : n.midi;
         let d = f.m - z; d -= 12 * Math.round(d / 12);
         const m = z + d;
         const px = x(b), py = y(klemme(m, lo - 1, hi + 1));
         if (vor && b - vor.b < 0.35) {
-          g.strokeStyle = Math.abs(d) <= 0.5 ? '#3fcf7a' : (dunkel ? '#ffd27a' : '#c9831a');
+          g.strokeStyle = Math.abs(d) <= 0.5 ? gruen : gelb;
           g.beginPath(); g.moveTo(vor.px, vor.py); g.lineTo(px, py); g.stroke();
         }
         vor = { b, px, py };
@@ -691,8 +711,10 @@ export function spieler(wurzel, plan, opt = {}) {
     if (pos >= 0) { g.fillStyle = '#ff4f8b'; g.fillRect(x(pos) - 1.25, 8, 2.5, hh - 16); }
   }
 
-  const beiGroesse = () => male();
+  const beiGroesse = () => { cvW = 0; male(); };
   window.addEventListener('resize', beiGroesse);
+  const ro = window.ResizeObserver ? new ResizeObserver(() => { cvW = 0; if (!aktiv) male(); }) : null;
+  if (ro) ro.observe(cv);
   // Seite weg (Mitteilung aufgezogen, App-Wechsel, Sperrbildschirm): pausieren statt abbrechen – der Stand bleibt.
   const sichtbar = () => { if (document.visibilityState === 'hidden') unterbrechen('weg'); };
   const seiteWeg = () => unterbrechen('weg');
@@ -712,6 +734,7 @@ export function spieler(wurzel, plan, opt = {}) {
     stopp() {
       laeuft = false; stopp(); if (SZ.stoerung === stoerHandler) SZ.stoerung = null;
       window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', sichtbar); window.removeEventListener('pagehide', seiteWeg);
+      if (ro) ro.disconnect();
     },
     get laeuft() { return laeuft; },
     get pausiert() { return !!pause; },

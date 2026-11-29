@@ -28,10 +28,77 @@
       try { localStorage.setItem('koran.' + k, JSON.stringify(v)); return true; } catch (e) { speicherOk = false; return false; }
     },
   };
-  const einst = Object.assign({ ar: true, en: false, no: true, gr: 1 }, Sp.get('einst', {}));
+  // uth = Mushaf-Schrift (Rasm ʿUthmānī), arUI = Bedienung auf Arabisch (RTL), mk = Juzʾ-/Ḥizb-/Seitenmarken im Text.
+  // Standard wie bisher: einfache Schrift, deutsche Bedienung.
+  const gespeichert = Sp.get('einst', {}) || {};
+  const einst = Object.assign({ ar: true, en: false, no: true, gr: 1, uth: false, arUI: false, mk: true }, gespeichert);
   let FAHNEN = Sp.get('fahnen', {});
   if (!FAHNEN || typeof FAHNEN !== 'object') FAHNEN = {};
   document.documentElement.style.setProperty('--gr', einst.gr);
+
+  // ------------------------------------------------------------ Arabische Leser (1.2)
+  const T = (de, ar) => (einst.arUI ? ar : de);                 // Bedienung: deutsch oder arabisch
+  const zl = (n) => (einst.arUI ? arabZahl(n) : String(n));      // Zahl in der Bedienung
+  const west = (t) => String(t).replace(/[٠-٩]/g, (c) => c.charCodeAt(0) - 0x660).replace(/[۰-۹]/g, (c) => c.charCodeAt(0) - 0x6F0);
+  const ortZeigen = () => einst.uth || einst.arUI;               // Ortszeile, Reiter Juzʾ/Ḥizb/Seite, Randmarken
+  const RTL = () => (einst.arUI ? ' dir="rtl" lang="ar"' : '');
+  const warte = (ms) => new Promise((r) => setTimeout(r, ms));
+  // orient.js + ar-meta.json (zusammen ≈ 13 KB gz) erst laden, wenn sie gebraucht werden
+  let ORT = null; let META = null; let ortP = null;
+  function ortBereit() {
+    if (ORT) return Promise.resolve(ORT);
+    if (!ortP) {
+      const skript = window.KoranOrt ? Promise.resolve() : new Promise((ok, f) => {
+        const s = document.createElement('script');
+        s.src = 'orient.js'; s.onload = () => ok(); s.onerror = () => { s.remove(); f(new Error('orient.js: HTTP')); };
+        document.head.appendChild(s);
+      });
+      ortP = Promise.all([skript, lade('ar-meta.json')]).then(([, m]) => { META = m; ORT = window.KoranOrt.init(m); return ORT; });
+      ortP.catch(() => { ortP = null; });
+    }
+    return ortP;
+  }
+  // Mushaf-Schrift: ohne geladene Schrift wird ۝ zum Kästchen – darum bis dahin der bisherige Kreis
+  let AMIRI = false;
+  function schriftLaden() {
+    if (AMIRI || !document.fonts || !document.fonts.load) return Promise.resolve(AMIRI);
+    return document.fonts.load('1em "Amiri Quran"', '۝١').then((l) => { AMIRI = l.length > 0 && l.every((f) => f.status === 'loaded'); return AMIRI; }, () => false);
+  }
+  const arName = (s) => (SUREN[s] && SUREN[s].arn) || (META && META.suren[s - 1][0]) || '';
+  const ortDe = (s) => (s.ou ? 'Mekka oder Medina – umstritten' : s.o === 'md' ? 'Medina' : 'Mekka');
+  const ortAr = (s) => (s.ou ? 'مكية أو مدنية (مختلف فيها)' : s.o === 'md' ? 'مدنية' : 'مكية');
+  const RUB_AR = ['', 'ربع', 'نصف', 'ثلاثة أرباع'];
+  const RUB_DE = ['', '¼', '½', '¾'];
+  const hizbText = (h, r) => T(`${r ? RUB_DE[r] + ' ' : ''}Ḥizb ${h}`, `${r ? RUB_AR[r] + ' ' : ''}الحزب ${arabZahl(h)}`);
+  const STERN = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13"/><rect x="5.5" y="5.5" width="13" height="13" transform="rotate(45 12 12)"/><circle cx="12" cy="12" r="2.4"/></svg>';
+  // Sieht die Eingabe nach einem Ort im Mushaf aus? (dann orient.js nachladen) – „٢:٢٥٥“, „البقرة ٢٥٥“, „Juz 30“, „Seite 42“, „Baqara 255“
+  const ORT_RX = /[؀-ۿ]|^\s*#|^\s*(?:juz|dschuz|teil|hizb|ḥizb|rub|viertel|seite|page|s\.)\b|^\s*\D{3,}\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?\s*$/i;
+  let deNamen = null;
+  function deuteZiel(q) {
+    if (!deNamen) { deNamen = {}; IDX.suren.forEach((s) => { deNamen[s.nr] = [s.de, s.de.replace(/^(Die|Der|Das)\s+/, ''), s.name]; }); }
+    const r = ORT.deute(q, deNamen);
+    if (r.fehler) return { fehler: fehlerText(r) };
+    const ort = ORT.lage(r.s, r.a);
+    const bei = T(`${r.s}:${r.a}`, `${arName(r.s)} ${arabZahl(r.a)}`);
+    const unter = T(`${SUREN[r.s].de} · Juzʾ ${ort.juz} · Seite ${ort.seite}`, `الجزء ${arabZahl(ort.juz)} · صفحة ${arabZahl(ort.seite)}`);
+    const titel = {
+      vers: T(`Sure ${r.s}, Vers ${r.a}${r.bis ? '–' + r.bis : ''}`, `${arName(r.s)} ${arabZahl(r.a)}${r.bis ? '–' + arabZahl(r.bis) : ''}`),
+      sure: T(`Sure ${r.s} · ${SUREN[r.s].de}`, `سورة ${arName(r.s)}`),
+      juz: T(`Juzʾ ${r.n} – beginnt bei ${bei}`, `الجزء ${arabZahl(r.n)} – يبدأ من ${bei}`),
+      hizb: T(`Ḥizb ${r.n} – beginnt bei ${bei}`, `الحزب ${arabZahl(r.n)} – يبدأ من ${bei}`),
+      viertel: T(`Rubʿ ${r.n} (${hizbText(((r.n - 1) >> 2) + 1, (r.n - 1) & 3)}) – beginnt bei ${bei}`, `${hizbText(((r.n - 1) >> 2) + 1, (r.n - 1) & 3)} – يبدأ من ${bei}`),
+      seite: T(`Seite ${r.n} (Medina-Mushaf) – beginnt bei ${bei}`, `صفحة ${arabZahl(r.n)} (مصحف المدينة) – تبدأ من ${bei}`),
+    }[r.art];
+    return { hash: `#/s/${r.s}/${r.a}`, titel, unter, s: r.s, a: r.a, ref: `${r.s}:${r.a}` };
+  }
+  function fehlerText(r) {
+    const ART = { juz: ['Juzʾ', 'الأجزاء'], hizb: ['Ḥizb', 'الأحزاب'], viertel: ['Rubʿ', 'الأرباع'], seite: ['Seiten', 'الصفحات'] };
+    if (r.fehler === 'vers') return T(`Sure ${r.s} hat ${r.max} Verse`, `سورة ${arName(r.s)} آياتها ${arabZahl(r.max)}`);
+    if (r.fehler === 'sure') return T('Suren gibt es von 1 bis 114', 'السور من ١ إلى ١١٤');
+    if (r.fehler === 'bereich') return T(`${ART[r.art][0]}: 1 bis ${r.max}`, `${ART[r.art][1]}: من ١ إلى ${arabZahl(r.max)}`);
+    if (r.fehler === 'leer') return '';
+    return T('Nicht erkannt – zum Beispiel 2:255, Baqara 255, Juzʾ 30 oder Seite 42', 'لم أفهم – مثال: ٢:٢٥٥ أو البقرة ٢٥٥ أو جزء عم أو صفحة ٤٢');
+  }
 
   // ------------------------------------------------------------ Daten
   const cache = new Map();
@@ -167,13 +234,55 @@
   }
 
   // ------------------------------------------------------------ Kopf, Leiste
-  function kopfSetzen(titel, tab, unterseite) {
-    $('#seitentitel').textContent = titel || '';
+  function kopfSetzen(titel, tab, unterseite, ortZeile) {
+    const h1 = $('#seitentitel');
+    kopfOrtA = 0;
+    if (ortZeile) {   // Sure im Mushaf-/Arabisch-Modus: zweite Zeile mit Ort (Āya · Juzʾ · Ḥizb · Seite), Tipp öffnet „Springen zu“
+      h1.innerHTML = `<button type="button" class="kopf-ort-knopf" data-act="sprungblatt" aria-label="${T('Springen zu …', 'انتقل إلى …')}"><span class="kt">${esc(titel)}</span><small id="kopf-ort"></small></button>`;
+    } else h1.textContent = titel || '';
     kopf.classList.toggle('unterseite', !!unterseite);
     $('#zurueck').hidden = !unterseite;
     document.title = titel ? titel + ' – Koran im Faktencheck' : 'Koran im Faktencheck';
     $$('.leiste a').forEach((a) => a.classList.toggle('an', a.dataset.tab === tab));
     $('#knopf-suche').classList.toggle('an', tab === 'suche');
+  }
+  // Ortszeile im Kopf: folgt dem obersten sichtbaren Vers
+  let kopfOrtA = 0;
+  function kopfOrt(a) {
+    const el = $('#kopf-ort');
+    if (!el || !ORT || !SD || !a || a === kopfOrtA) return;
+    const l = ORT.lage(SD.nr, a);
+    if (!l) return;
+    kopfOrtA = a;
+    el.textContent = T(`Vers ${a} · Juzʾ ${l.juz} · ${hizbText(l.hizb, l.rub)} · Seite ${l.seite}`,
+      `الآية ${arabZahl(a)} · الجزء ${arabZahl(l.juz)} · ${hizbText(l.hizb, l.rub)} · صفحة ${arabZahl(l.seite)}`);
+  }
+  function obersterVers() {
+    for (const dy of [20, 44, 70]) {
+      const el = document.elementFromPoint(Math.min(window.innerWidth - 30, window.innerWidth / 2), versOffset() + dy);
+      const v = el && el.closest && el.closest('.v');
+      if (v) return +v.dataset.a;
+    }
+    return 0;
+  }
+  // Bedienung umstellen: Kopf und Leiste sofort, Seiten beim Neuzeichnen
+  function uiSprache() {
+    const ar = einst.arUI;
+    document.documentElement.dataset.ui = ar ? 'ar' : 'de';
+    kopf.dir = ar ? 'rtl' : 'ltr';
+    $('#leiste').dir = ar ? 'rtl' : 'ltr';
+    $('#rueck').dir = ar ? 'rtl' : 'ltr';
+    const L = ar ? ['القراءة', 'المواضيع', 'التصفية', 'علاماتي'] : ['Lesen', 'Themen', 'Filter', 'Fähnchen'];
+    $$('.leiste a span').forEach((s, i) => { s.textContent = L[i]; s.lang = ar ? 'ar' : 'de'; });
+    const k = $('#knopf-sprache');
+    k.querySelector('span').textContent = ar ? 'Deutsch' : 'العربية';
+    k.querySelector('span').lang = ar ? 'de' : 'ar';
+    k.setAttribute('aria-label', ar ? 'Bedienung auf Deutsch' : 'Bedienung auf Arabisch – العربية');
+    k.setAttribute('aria-pressed', String(ar));
+    $('.marke-text small').textContent = ar ? 'النص · السياق · النقد' : 'Text · Kontext · Kritik';
+    $('#knopf-suche').setAttribute('aria-label', ar ? 'انتقال وبحث' : 'Suche');
+    $('#knopf-ueber').setAttribute('aria-label', ar ? 'عن التطبيق' : 'Über diese App');
+    $('#zurueck').setAttribute('aria-label', ar ? 'رجوع' : 'Zurück');
   }
   const scrollMerk = new Map();
   let aktuellerHash = '';

@@ -42,6 +42,19 @@ export function rauschDaten(n, f, zufall = Math.random) {
   return d;
 }
 
+// 0.2.4: Rauschpuffer einmal je Abtastrate erzeugen und wiederverwenden (ein AudioBuffer gehört keinem Kontext) – der Start-Tipp
+// rechnet so keine 600 000 Proben mehr (gemessen: Tipp auf „Starten“ 168 ms Long Task bei 4× Drosselung). vorbereiten() rechnet ihn in einer Ruhepause vor.
+// Immer 48 kHz: spielt ein Kontext mit anderer Rate, rechnet die Quelle selbst um (das Rauschen klingt gleich).
+const RAUSCH = new Map(), RATE = 48000;
+export function rauschPuffer(ctx) {
+  const sr = RATE; let b = RAUSCH.get(sr); if (b) return b;
+  const n = Math.round(sr * 6), f = Math.round(sr * 0.5);
+  try { b = new AudioBuffer({ numberOfChannels: 2, length: n, sampleRate: sr }); } catch { if (!ctx) return null; b = ctx.createBuffer(2, n, sr); }
+  b.getChannelData(0).set(rauschDaten(n, f)); b.getChannelData(1).set(rauschDaten(n, f));   // zwei Kanäle: etwas Raum
+  RAUSCH.set(sr, b); return b;
+}
+export function vorbereiten() { try { if (typeof AudioBuffer !== 'undefined') rauschPuffer(); } catch {} }
+
 export function erzeugeKlang(o = {}) {
   let ctx = null, master = null, atemG = null, rauschG = null, tonG = null, filter = null, beat = null, quellen = [], plan = null;
   let phasen = (o.rhythmus || RHYTHMEN.r6).phasen, wechsel = null, k = 0, naechstAb = 0, pegel = TIEF, abl = [], t0 = 0, laeuft = false;
@@ -116,9 +129,9 @@ export function erzeugeKlang(o = {}) {
       atemG = ctx.createGain(); atemG.gain.value = TIEF; atemG.connect(master);
       filter = ctx.createBiquadFilter(); filter.type = 'lowpass'; filter.Q.value = 0.4; filter.frequency.value = hzVon(TIEF);
       const m = mix(); rauschG = ctx.createGain(); rauschG.gain.value = m.r; tonG = ctx.createGain(); tonG.gain.value = m.t;
-      const sr = ctx.sampleRate, n = Math.round(sr * 6), buf = ctx.createBuffer(2, n, sr);
-      buf.getChannelData(0).set(rauschDaten(n, Math.round(sr * 0.5))); buf.getChannelData(1).set(rauschDaten(n, Math.round(sr * 0.5)));   // zwei Kanäle: etwas Raum
-      const q = ctx.createBufferSource(); q.buffer = buf; q.loop = true; q.connect(filter); filter.connect(rauschG); rauschG.connect(atemG);
+      const buf = o.kontext ? null : rauschPuffer(ctx), sr = ctx.sampleRate, n = Math.round(sr * 6), b2 = buf || ctx.createBuffer(2, n, sr);
+      if (!buf) { b2.getChannelData(0).set(rauschDaten(n, Math.round(sr * 0.5))); b2.getChannelData(1).set(rauschDaten(n, Math.round(sr * 0.5))); }   // Prüfung (OfflineAudioContext): je Start neu
+      const q = ctx.createBufferSource(); q.buffer = b2; q.loop = true; q.connect(filter); filter.connect(rauschG); rauschG.connect(atemG);
       const tf = ctx.createBiquadFilter(); tf.type = 'lowpass'; tf.frequency.value = 900; tf.connect(tonG); tonG.connect(atemG);
       for (const [hz, a] of [[110, 0.2], [164.8, 0.12], [220.6, 0.07]]) { const os = ctx.createOscillator(), g = ctx.createGain(); os.frequency.value = hz; g.gain.value = a; os.connect(g); g.connect(tf); os.start(); quellen.push(os); }   // leiser Grundton: Grundton, Quinte, Oktave (leicht verstimmt → schwebt)
       q.start(); quellen.push(q);
