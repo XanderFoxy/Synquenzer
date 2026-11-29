@@ -1,0 +1,9 @@
+# Fortschritt: fastfood-nachgebaut / rezepte-dessert-getraenke (Teil 2: Desserts, Eis, Getränke)
+Start: 29.11.2026
+Arbeitsordner: arbeit/fastfood/daten/
+Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md als Zwischenspeicher)
+
+## Erledigt
+- [ ] Ordner angelegt
+## Nächster Schritt
+- Recherche offizielle Zutaten (Softeis-Mix, Shakes, Apfeltasche, Sundae-Saucen)

@@ -292,7 +292,7 @@ def mischen(a, b):
         a['k'] += [k for k in b['k'] if k['s'] == 3 and k['u'] not in {x['u'] for x in a['k']}]
     # Eine Hit-Sammlung aus der Nebenquelle wird nie zum „Ursprünglichen Album“
     ohne_album = bool(b.get('alb') and re.search(r'(?i)\b(hits|best|greatest|collection|vol\.?|sammlung|anthology|essential|gold|singles)\b', b['alb']['t']))
-    schon = {k['u'] for k in a['k']}
+    schon = {k['u'] for k in a['k'] if k['s'] == 3}  # was die Hauptquelle als Sammlung führt, wird nicht Stufe 2
     if not any(k['s'] == 2 for k in a['k']) and not ohne_album:
         zwei = [k for k in b['k'] if k['s'] == 2 and k['u'] not in schon]
         a['k'] = [k for k in a['k'] if k['s'] == 1] + zwei + [k for k in a['k'] if k['s'] == 3]

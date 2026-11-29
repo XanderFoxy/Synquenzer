@@ -11,7 +11,7 @@ def c(datum, ort, anlass, *q, status='stattgefunden', hinweis=None, setlist_such
 c('1981-12', 'Münster (?)', 'Erster Auftritt der Nelson Community', WP_BAND_DE, hinweis='Ort nicht eindeutig belegt.')
 c('1982-12-31', 'Enger, Forum', 'Erstes Konzert (noch als „Forever Young“) – danach zehn Jahre kein Konzert', WP_BAND_DE, WP_BAND_EN, setlist_suche='Alphaville Enger')
 c('1984-02-01', 'ZDF „Flashlights“ (TV)', 'Erster Fernsehauftritt mit „Big in Japan“', WP_BAND_DE, web('YouTube (Alphaville official)', yt('HcsYb3OoM8c')), status='TV-Auftritt')
-c('1986', 'Burglengenfeld (Anti-WAAhnsinns-Festival)', 'Marian Gold tritt ohne Gage auf', WP_GOLD_DE, hinweis='Ort des Festivals laut Festival-Artikel; Gold-Auftritt laut de-Wikipedia.', setlist_suche='Anti-WAAhnsinns-Festival 1986')
+c('1986-07', 'Burglengenfeld (Bayern), 5. Anti-WAAhnsinns-Festival', 'Marian Gold tritt ohne Gage auf (Festival gegen die WAA Wackersdorf, rund 100.000 Besucher)', WP_GOLD_DE, wp('de', 'Anti-WAAhnsinns-Festival'), setlist_suche='Anti-WAAhnsinns-Festival 1986')
 c('1993 (Sommer)', 'Beirut, Libanon', 'Erstes Konzert seit 1982, auf Einladung der deutschen Botschaft', WP_BAND_DE)
 c('1995', 'Tournee „Peace on Earth“', 'Erste Tour der Bandgeschichte', WP_BAND_DE, setlist_suche='Alphaville 1995')
 c('1999-07-17', 'Salt Lake City, USA', 'Erste US-Konzerte; Mitschnitt „Little America“ (DVD 2001)', WP_BAND_DE, WP_BAND_EN)

@@ -15,3 +15,5 @@ Start: 2026-11-29
 - [x] Spar-Recherche fertig: _fortschritt/gral-essenz-spar-notizen.md (Ableton Edu = 50 %, D-Ticket Job 44,10 €, RC-505 Thomann 499/459, AirPods ~199, iPhone 17 919, Quest 3 599,99, Wave+ ab 127, Lavazza-Aktionen, CeraVe 14,39/16,85, Duck.ai Abo, 1Password, iPhone 16 849)
 - WICHTIG: _essenz.json darf KEINEN Schlüssel "kategorien" haben (bau_app.py würde es als Bereich lesen) -> Liste unter "bereiche".
 - Nächster Schritt: Bau-Skript _fortschritt/essenz-teil1.py (Bereiche 1-13) und essenz-teil2.py (14-25), dann essenz-zusammen.py -> daten/_essenz.json
+- [x] Baustein essenz-teil1.py fertig (13 Bereiche: alltag-werkzeug .. genuss), lauffähig geprüft
+- Nächster Schritt: essenz-teil2.py (gesundheit, gratis-werkzeuge, kueche, mode-individuell, musik-hardware, musik-software, spartipps, sprachen-gratis, technik, umdenker-musik, umdenker-technik, vr-ar)

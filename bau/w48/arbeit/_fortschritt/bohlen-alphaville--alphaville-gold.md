@@ -32,3 +32,8 @@ Nächster Schritt: Rohtexte lesen, fehlende Artikel holen (Singles, Alben, Gold-
 - [x] werkzeug/b2a_singles.py -> teil-singles.json (34 Singles/Promo/Remix-Singles, 8 mit belegtem Video)
 - [x] werkzeug/b2b_alben.py -> teil-alben.json (23 Alben/Boxen/Videos, 138 Titel mit Musik/Text-Autoren)
 - Nächster Schritt: b2c (Remixe + Gold solo), b3 Mitwirkungen, b4 Konzerte, b5 Bohlen, bau.py
+## Stand 6
+- [x] b2c_remixe_gold.py -> teil-remixe.json (29), teil-gold-solo.json (2 Alben, 6 Singles)
+- [x] b3_mitwirkungen.py -> teil-mitwirkungen.json (21)
+- [x] b4_konzerte.py -> teil-konzerte.json (33 Chronologie, 12 kommende Termine bis 20.08.2027)
+- Nächster Schritt: b5_bohlen.py + bau.py (Zusammenbau alphaville.json, python3-Prüfung)

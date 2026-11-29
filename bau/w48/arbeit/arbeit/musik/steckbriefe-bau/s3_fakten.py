@@ -30,24 +30,14 @@ def ohne_refs(s):
     return s
 
 def einleitung(w):
-    """erster Fließtext-Absatz (ohne Vorlagen am Anfang)"""
+    """erster Fließtext-Absatz: erste Zeile, die mit Text und fettem Namen beginnt"""
     w = ohne_refs(w)
-    i = 0
-    while True:
-        m = re.match(r'\s*(\{\{|\[\[(?:Datei|File|Bild|Image):)', w[i:])
-        if not m: break
-        j = i + m.end(1) - 2; tiefe = 0; k = j
-        auf, zu = ('{{', '}}') if m.group(1) == '{{' else ('[[', ']]')
-        while k < len(w):
-            if w.startswith(auf, k): tiefe += 1; k += 2; continue
-            if w.startswith(zu, k):
-                tiefe -= 1; k += 2
-                if tiefe == 0: break
-                continue
-            k += 1
-        i = k
-    rest = w[i:].lstrip()
+    w = re.sub(r'\{\{\s*efn[^{}]*\}\}', '', w, flags=re.I)
+    m = re.search(r"(?m)^(?![{|}!\[*#:=<])[^\n]{0,200}?'{3}", w)
+    if not m: return ''
+    rest = w[m.start():]
     absatz = re.split(r'\n\s*\n|\n==', rest, 1)[0]
+    absatz = re.sub(r'\[\[(?:Datei|File|Bild|Image):[^\n]*?\]\](?=\s|$)', '', absatz)
     return klar(absatz)[:1500]
 
 def personendaten(w):

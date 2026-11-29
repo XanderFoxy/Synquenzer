@@ -81,7 +81,7 @@ def genre_de(g):
 
 def liste(s):
     s = re.sub(r'\[\d+\]', '', s or '')
-    teile = re.split(r'\s*(?:/|,|;|·|•|\n| and | und )\s*', s)
+    teile = re.split(r'\s*(?:/|,|;|·|•|\||\n| and | und )\s*', s)
     return [t.strip() for t in teile if t.strip() and len(t.strip()) < 40]
 
 def land_de(s):
@@ -167,15 +167,18 @@ for x in I:
     ei = f.get('en_info') or {}; pd = f.get('de_person') or {}; db = f.get('de_band') or {}
     # Herkunft
     herkunft = None; hq = None
+    def genauer(de_wert, en_wert):
+        # de bevorzugt; en nur, wenn es Stadt + Land nennt und de nur einen kurzen Ort ohne Komma
+        if de_wert and en_wert and ',' not in de_wert and ',' in en_wert and len(de_wert.split()) <= 3:
+            return land_de(en_wert), 'en'
+        if de_wert: return de_wert, 'de'
+        if en_wert: return land_de(en_wert), 'en'
+        return None, None
     if art == 'Band' or art == 'Projekt':
-        herkunft = db.get('herkunft') or None
-        if herkunft: hq = 'de'
-        elif ei.get('origin'): herkunft, hq = land_de(ei['origin']), 'en'
-        elif pd.get('geburtsort'): herkunft, hq = pd['geburtsort'], 'de'
+        herkunft, hq = genauer(db.get('herkunft'), ei.get('origin'))
+        if not herkunft: herkunft, hq = genauer(pd.get('geburtsort'), ei.get('birth_place'))
     else:
-        if pd.get('geburtsort'): herkunft, hq = pd['geburtsort'], 'de'
-        elif ei.get('birth_place'): herkunft, hq = land_de(ei['birth_place']), 'en'
-        elif ei.get('origin'): herkunft, hq = land_de(ei['origin']), 'en'
+        herkunft, hq = genauer(pd.get('geburtsort'), ei.get('birth_place') or ei.get('origin'))
     if herkunft: herkunft = re.sub(r'\s*\(heute[^)]*\)', lambda m: m.group(0), herkunft).strip(' ,')
     # aktiv seit
     kand = []
