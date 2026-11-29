@@ -708,13 +708,15 @@ export async function starte(wurzel, opts = {}) {
         try {
           if (z.reglerGruppe === 'kurve') h = R.kurveUI(rg, { punkte: params.kurve, kanal: 'rgb', onAendern: (punkte, phase, kanal = 'rgb') => { setzeRegler('kurve.' + kanal, punkte, phase); statusWert('Kurve', `Kanal ${KT[kanal] || kanal} · ${punkte.length} Punkte`, phase); } });
           else if (z.reglerGruppe === 'hsl') h = R.hslUI(rg, { params: params.hsl, onAendern: (b, f, w, phase) => { setzeRegler(`hsl.${b}.${f}`, w, phase); statusWert('Farbtöne', `${b[0].toUpperCase() + b.slice(1)} · ${FT[f] || f} ${w > 0 ? '+' : ''}${w}`, phase); } });
-          else h = R.reglerUI(rg, { params, defs: R.REGLER.filter((d) => d.gruppe === z.reglerGruppe), onAendern: (rid, w, phase) => { setzeRegler(rid, w, phase); const d = R.REGLER.find((x) => x.id === rid); if (d) statusWert(gTitel, `${d.titel} ${R.reglerWert ? R.reglerWert(d, w) : w}`, phase); } });
+          else h = R.reglerUI(rg, { params, defs: R.REGLER.filter((d) => d.gruppe === z.reglerGruppe), onAendern: (rid, w, phase) => {
+            setzeRegler(rid, w, phase); const d = R.REGLER.find((x) => x.id === rid), ist = globalerRegler(z.doc)?.params?.[rid] ?? w, an = typeof w === 'number' && typeof ist === 'number' && Math.abs(ist - w) > 1e-6;   // 1.0: am Anschlag den echten Wert zeigen
+            if (d) statusWert(an ? 'Grenze erreicht' : gTitel, `${d.titel} ${R.reglerWert ? R.reglerWert(d, ist) : ist}`, phase); } });
         } catch (e) { platzhalter(rg, e); }
         if (h) { const ab = app.on('zustand', () => h.setze(globalerRegler(z.doc)?.params || neuerSchritt(ART.REGLER).params)); reiterAufraeumen.push(() => { ab(); h.zerstoere(); }); }
         // 1.0: erlaubter Bereich (Markierung) und Anschlag an der Reglerzeile
         if (h?.grenze) {
           reiterAufraeumen.push(app.on('grenzbereich', (b) => h.grenze(b.id, { lo: b.lo, hi: b.hi })));
-          reiterAufraeumen.push(app.on('grenze', (g) => { if (g.regler) { h.grenze(g.regler, { anschlag: true }); statusWert('Grenze erreicht', 'Tonwerte bleiben durchgezeichnet', 'zieh'); } }));
+          reiterAufraeumen.push(app.on('grenze', (g) => { if (g.regler) h.grenze(g.regler, { anschlag: true }); }));
         }
       } else if (id === 'looks') {
         const L = await lade('looks'); if (nr !== reiterNeu.nr) return;

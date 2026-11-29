@@ -24,3 +24,6 @@ Start: 2026-11-29
 ## Nächster Schritt
 - App: entdecken.js (lazy) + app.js-Hooks (Router, Start-Kacheln, Suche Interpreten/Stile, Liedkarte-Verweise), stil.css, sw.js hit-archiv-3
 - Stand 2b: nr1-Dateien zusätzlich ls={land:[[liste,von,bis]]}, qs={land:{jahr:quelle}}, Eintrag-Extra q nur bei Abweichung; Liedtabelle Feld 5 = [[kid,name]]
+## Stand 3 (app.js-Hooks fertig, node --check ok)
+- app.js: leiste(titel, zurueck, klug) mit data-zurueck (Verlauf-Stapel VERLAUF/merkeWeg); entdecken() Kacheln auf Start (vor weg()); suchGruppen() Interpreten+Stile (register.json); mehrEntdecken() in detailsHtml; zeigeBasis: /jz/<jz>?jahr=, EXT_PFAD -> zeigeExt -> lädt entdecken.js (window.HA_EXT.zeige/gleicheBasis); window.HA = Helfer-API; Info: Abschnitt Entdecken + „Alles für offline speichern“
+- NÄCHSTER: entdecken.js in Teilen hits-bau/teile/e1..e9.js schreiben, dann cat -> hits/entdecken.js; Icons (kalender, buch, baum, person, zufall) in index.html; CSS; sw.js

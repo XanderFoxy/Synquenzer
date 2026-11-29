@@ -669,19 +669,31 @@
       '<li>Die Links enthalten keine Partner- oder Provisions-Kennungen.</li></ul>' +
       '<h3>Was drin ist</h3><p>' + (m ? m.gesamt + ' Lieder, Stand ' + esc(m.stand) + '. ' : '') +
       'Alle deutschen Nummer-eins-Hits seit 1960, dazu die Jahres-Hitparaden (in den 80ern und 90ern die Jahres-Top 20, sonst die Top 10) und sehr bekannte Hits aus Großbritannien und den USA. Doppelte Einträge aus verschiedenen Listen sind zusammengeführt.</p>' +
-      '<h3>Offline</h3><p>Die App lädt ein Jahrzehnt erst, wenn du es öffnest, und hält es danach auch ohne Internet bereit.</p>' +
-      '<p><button type="button" class="zweit-knopf" data-allesoffline="1">Alle Jahrzehnte für offline speichern</button></p>' +
+      '<h3>Entdecken</h3><ul>' +
+      '<li><b>Nummer eins an deinem Tag</b> – Datum wählen und sehen, welches Lied in Deutschland vorn lag (seit März 1954; in den 50ern auch USA und Großbritannien). Vor 1971 gab es nur Monats- bzw. Halbmonatslisten – der Kalender zeigt dann die Liste, in die dein Tag fällt.</li>' +
+      '<li><b>Jahrbuch</b> – ein Kapitel je Jahr: neue Nummer-eins-Hits, Jahreshit, Interpreten mit ihrem ersten Hit.</li>' +
+      '<li><b>Künstler-Steckbriefe</b> – erster Hit, was vorher war, Stil und alle Lieder im Archiv.</li>' +
+      '<li><b>Stil-Stammbaum</b> – wie die Stile auseinander hervorgingen, mit Technik, Wegbereitern und typischen Hits.</li>' +
+      '<li>Nur die Nummer eins je Ausgabe – keine kompletten Wochenlisten (die gehören den Chart-Erstellern) und keine Songtexte. Der Link zum offiziellen Wochenarchiv folgt dem dort belegten Adressmuster (ab 1977) und wurde nicht live geprüft.</li></ul>' +
+      '<h3>Offline</h3><p>Die App lädt ein Jahrzehnt, ein Jahrbuch-Kapitel oder einen Steckbrief erst, wenn du es öffnest, und hält es danach auch ohne Internet bereit.</p>' +
+      '<p><button type="button" class="zweit-knopf" data-allesoffline="1">Alles für offline speichern</button></p>' +
       '<p class="hinweis-klein">Adresse: ' + esc(BASIS_URL) + '</p></div>';
     main.innerHTML = h;
     merkZaehler();
   }
   function allesOffline() {
     var fertig = 0;
-    toast('Speichere 0 von ' + JZ.length + ' …');
-    Promise.all(JZ.map(function (z) {
-      return ladeJz(z).then(function () { fertig++; toast('Speichere ' + fertig + ' von ' + JZ.length + ' …'); });
-    }).concat([ladeIndex()])).then(function () {
-      toast('Alle Jahrzehnte sind jetzt offline verfügbar.');
+    var teile = (META && META.extra && META.extra.kuenstler_teile) || 0;
+    var urls = ['daten/register.json', 'daten/jahre.json', 'daten/stile.json', 'daten/geschichte.json'];
+    for (var z = 1950; z <= 2020; z += 10) urls.push('daten/nr1-' + z + '.json');
+    for (var i = 0; i < teile; i++) urls.push('daten/kuenstler-' + i + '.json');
+    var gesamt = JZ.length + urls.length + 1;
+    toast('Speichere 0 von ' + gesamt + ' …');
+    function eins() { fertig++; toast('Speichere ' + fertig + ' von ' + gesamt + ' …'); }
+    Promise.all(JZ.map(function (z) { return ladeJz(z).then(eins); })
+      .concat(urls.map(function (u) { return json(u).then(eins); }))
+      .concat([ladeIndex(), ladeExt().then(eins)])).then(function () {
+      toast('Alles ist jetzt offline verfügbar.');
     }).catch(function () { toast('Nicht alles ließ sich laden – bitte mit Internet noch einmal versuchen.'); });
   }
 

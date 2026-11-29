@@ -1,109 +1,287 @@
 {
-"land": "Südafrika", "iso2": "ZA",
-"referenz": {
- "name_des_gerichts": "Gewürzter Hackfleischauflauf mit Eierguss",
- "schon_vorhanden": true,
- "warum": "Laut Artikel ‚South African cuisine‘ kommt Bobotie einem Nationalgericht am nächsten, weil es in keinem anderen Land verbreitet ist. Streit: Die Wikipedia-Liste der Nationalgerichte nennt daneben Mieliepap mit Braai sowie Boerewors mit Chakalaka – das gemeinsame Grillen (Braai) ist die verbreitetste Esskultur aller Bevölkerungsgruppen und kommt deshalb neu dazu.",
- "q": ["South African cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/South_African_cuisine", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Grillwurst mit Maisbrei und Gemüse-Relish",
- "original": "Boerewors, pap en chakalaka (Braai)",
- "kurz": "Eine dicke, mit Koriander gewürzte Bauernwurst, als Schnecke über Holzkohle gegrillt, dazu krümeliger Maisbrei (pap) und die scharfe Gemüsesoße Chakalaka – das Wochenend-Braai.",
- "herkunft": "Braai, das Grillen über offenem Feuer, ist laut Wikipedia eine der verbreitetsten Traditionen Südafrikas, an Wochenenden oft als ‚pap en vleis‘ (Maisbrei und Grillfleisch). Boerewors (‚Bauernwurst‘) besteht laut Gesetz zu mindestens 90 % aus Fleisch und Fett von Rind, Schwein, Lamm oder Ziege; typisch sind Koriander und Essig. Chakalaka soll in den Townships oder Goldminen um Johannesburg entstanden sein, als mosambikanische Bergleute Dosengemüse mit Chili zu einer scharfen Beilage für Pap kochten.",
- "urrezept": "Die Wurst wird als ganze Schnecke über mittlerer Glut gegrillt. Pap wird aus Maismehl und Wasser zu einem festen oder krümeligen Brei (krummelpap) gekocht. Chakalaka entsteht aus Zwiebeln, Paprika, Karotten, Tomaten, gebackenen Bohnen und Curry.",
- "heute": "Bei jedem Braai, im Garten, im Park oder an den ‚Shisa nyama‘ genannten Grillplätzen in den Townships; Chakalaka gibt es auch fertig in der Dose.",
- "echt_tipps": ["Wurst bei mittlerer, nicht zu heißer Glut grillen und nicht einstechen, sonst läuft der Saft heraus", "Für Krummelpap das Mehl nur wenig rühren, mit einer Gabel auflockern", "Chakalaka schmeckt am nächsten Tag noch besser", "Boerewors mit grob gemahlenem, geröstetem Koriander würzen, wenn man sie selbst macht"],
- "bv": [],
- "z": ["800|g|Boerewors (am Stück, als Schnecke)", "400|g|weißes Maismehl", "600|ml|Wasser (für Krummelpap)", "1|TL|Salz", "20|g|Butter", "2|EL|Öl", "1|Stk|Zwiebel", "2|Zehen|Knoblauch", "1|EL|frischer Ingwer", "1|EL|Currypulver", "1|Stk|grüne Paprika", "1|Stk|rote Paprika", "2|Stk|Karotten, grob geraspelt", "1|Stk|Chilischote", "1|Dose|gehackte Tomaten (400 g)", "1|Dose|gebackene Bohnen in Tomatensauce (400 g)"],
- "portionen": 4,
- "schritte": ["Für Chakalaka Zwiebel, Knoblauch und Ingwer im Öl weich dünsten, Curry 1 Minute mitrösten.", "Gewürfelte Paprika, geraspelte Karotten und gehackte Chili zugeben und 5 Minuten braten.", "Tomaten und Bohnen einrühren, salzen und 15 Minuten offen köcheln; abkühlen lassen oder warm servieren.", "Für Krummelpap Wasser mit Salz aufkochen, das Mehl auf einmal hineinschütten, nicht rühren, zudecken und 5 Minuten bei kleiner Hitze garen.", "Dann mit einer Gabel kräftig auflockern, bis Krümel entstehen, zudecken und weitere 20 Minuten bei kleinster Hitze dämpfen; Butter untergabeln.", "Boerewors über mittlerer Glut 15–20 Minuten grillen, dabei mit einer Grillzange wenden, ohne einzustechen. Mit Pap und Chakalaka servieren."],
- "zeit_min": 60, "schwierigkeit": "leicht",
- "q": ["South African cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/South_African_cuisine", "Boerewors – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Boerewors", "Chakalaka – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chakalaka"],
- "wb": false, "wbg": "Boerewors und Chakalaka sind im südlichen Afrika allgegenwärtig, anderswo fast nur in südafrikanischen Läden erhältlich."
-},
-{
- "name": "Luftgetrocknetes Gewürzfleisch",
- "original": "Biltong",
- "kurz": "Rindfleischstreifen, mit Essig, gerösteten Koriandersamen, Salz und Pfeffer gewürzt und mehrere Tage an der Luft getrocknet – Südafrikas Snack Nummer eins.",
- "herkunft": "Biltong entstand laut Wikipedia im südlichen Afrika, als Siedler im 17. Jahrhundert Fleisch ohne Kühlung haltbar machen mussten; der Name kommt vom afrikaansen ‚bil‘ (Hinterteil) und ‚tong‘ (Streifen). Die Technik verbanden die Siedler mit älteren Trocknungsmethoden der Einheimischen. Anders als Jerky wird Biltong nicht erhitzt, sondern nur luftgetrocknet; verwendet werden Rind oder Wild wie Kudu und Strauß.",
- "urrezept": "Streifen aus magerem Rindfleisch werden in Essig gewendet, mit grobem Salz, gerösteten, grob gemahlenen Koriandersamen und Pfeffer eingerieben und an einem luftigen, kühlen Ort mehrere Tage aufgehängt.",
- "heute": "In Metzgereien, Tankstellen und Supermärkten Südafrikas als Snack; inzwischen auch in Großbritannien, Australien, Neuseeland und den USA verbreitet.",
- "echt_tipps": ["Mageres Fleisch (Oberschale) in Faserrichtung in 2–3 cm dicke Streifen schneiden", "Koriandersamen in der Pfanne rösten und grob mörsern", "An einem kühlen, trockenen Ort mit Luftzug trocknen (z. B. mit Ventilator) – Hygiene beachten", "Nach Geschmack ‚wet‘ (innen noch rosa) oder ‚dry‘ (ganz durch) trocknen"],
- "bv": [],
- "z": ["1|kg|Rinderoberschale am Stück", "125|ml|Apfel- oder Rotweinessig", "3|EL|Koriandersamen", "2|EL|grobes Salz", "1|EL|schwarzer Pfeffer, grob", "1|TL|brauner Zucker", "0.5|TL|Natron (nach Belieben, gegen Schimmel)"],
- "portionen": 6,
- "schritte": ["Fleisch von Fett und Sehnen befreien und in Faserrichtung in 2–3 cm dicke, lange Streifen schneiden.", "Koriander in einer trockenen Pfanne rösten, bis er duftet, und mit Salz, Pfeffer und Zucker grob mörsern.", "Streifen kurz in Essig wenden, abtropfen lassen und rundum mit der Gewürzmischung einreiben; zugedeckt 12 Stunden im Kühlschrank ziehen lassen.", "Überschüssige Flüssigkeit abtupfen und die Streifen mit Fleischhaken oder Büroklammern so aufhängen, dass sie sich nicht berühren.", "An einem kühlen, trockenen, gut belüfteten Ort (unter 20 °C, z. B. in einer Biltong-Box mit Ventilator) 3–6 Tage trocknen, bis sie außen fest sind.", "In dünne Scheiben schneiden und als Snack servieren."],
- "zeit_min": 45, "schwierigkeit": "mittel",
- "q": ["Biltong – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Biltong", "South African cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/South_African_cuisine"],
- "wb": true, "wbg": "Unter seinem Namen auf mehreren Kontinenten bekannt und z. B. in Großbritannien, Australien, Neuseeland und Nordamerika im Handel (Supermärkte, Feinkost, Tankstellen) erhältlich – nicht nur in südafrikanischen Läden."
-},
-{
- "name": "Tomaten-Lamm-Schmortopf",
- "original": "Tamatiebredie (Tomato bredie)",
- "kurz": "Lammrippen oder Hammel, sehr lange mit Tomaten, Zwiebeln, Kartoffeln und Zimt, Kardamom, Ingwer, Nelken und Chili geschmort – ein Klassiker der Kap-Küche, mit Reis.",
- "herkunft": "Bredie ist laut Wikipedia das afrikaanse Wort für Schmortopf, stammt aber aus dem Malaiischen; die Kochweise brachten Menschen aus Südostasien mit, die im 17. und 18. Jahrhundert meist als Sklaven an das Kap verschleppt wurden. Ursprünglich bezeichnete ‚bredie‘ ein Blattgemüse, später wurde der Name auf Eintöpfe mit Hammelrippen und Gemüse übertragen. Neben Tomate gibt es Bredies mit Kürbis, grünen Bohnen oder Waterblommetjies (Kap-Wasserähre).",
- "urrezept": "Hammelrippen werden angebraten und mit Zwiebeln, Gewürzen und vielen Tomaten sehr langsam geschmort, bis das Fleisch vom Knochen fällt; Kartoffeln garen zum Schluss mit. Dazu gibt es Reis.",
- "heute": "Laut Wikipedia im ganzen Land bei Einheimischen wie bei Besuchern beliebt, besonders in der Kap-Küche.",
- "echt_tipps": ["Lamm mit Knochen (Nacken, Rippen, Schulter) nehmen", "Mindestens 2 Stunden ganz langsam schmoren", "Ein wenig Zucker gleicht die Säure der Tomaten aus", "Am nächsten Tag aufgewärmt schmeckt es noch besser"],
- "bv": [],
- "z": ["1.2|kg|Lammnacken oder Lammrippen mit Knochen", "1|TL|Salz", "3|EL|Öl", "2|Stk|Zwiebeln", "3|Zehen|Knoblauch", "1|EL|frischer Ingwer, gerieben", "1|Stange|Zimt", "4|Stk|Kardamomkapseln", "3|Stk|Gewürznelken", "1|Stk|Chilischote", "800|g|reife Tomaten oder 2 Dosen", "1|TL|Zucker", "200|ml|Wasser", "500|g|Kartoffeln", "300|g|Reis"],
- "portionen": 4,
- "schritte": ["Fleisch salzen und im Öl portionsweise rundum braun anbraten; herausnehmen.", "Zwiebeln im Bratfett 10 Minuten weich und goldgelb braten, Knoblauch, Ingwer, Zimt, Kardamom, Nelken und Chili 2 Minuten mitbraten.", "Fleisch zurückgeben, gehackte Tomaten, Zucker und Wasser zugeben, aufkochen und zugedeckt bei kleinster Hitze 1,5–2 Stunden schmoren.", "Kartoffeln schälen, vierteln, zugeben und weitere 30 Minuten garen, bis Fleisch und Kartoffeln sehr weich sind und die Sauce dick ist.", "Abschmecken und mit Reis servieren."],
- "zeit_min": 170, "schwierigkeit": "mittel",
- "q": ["Tomato bredie – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tomato_bredie"],
- "wb": false, "wbg": "Außerhalb Südafrikas kaum bekannt."
-},
-{
- "name": "Samp mit Zuckerbohnen",
- "original": "Umngqusho (isiXhosa)",
- "kurz": "Grob gebrochener, getrockneter Mais (Samp) und gesprenkelte Zuckerbohnen, stundenlang weich gekocht und mit Butter, Zwiebeln und Tomate verfeinert – ein Grundgericht der Xhosa.",
- "herkunft": "Umngqusho ist laut Wikipedia ein traditionelles Grundgericht der Xhosa aus Samp (geschältem, grob gebrochenem Mais) und Zuckerbohnen, das inzwischen viele andere Bevölkerungsgruppen Südafrikas übernommen haben; die Zulu nennen es Isitambu. Die Xhosa-Fassung mit Butter oder Fett soll das Lieblingsgericht Nelson Mandelas gewesen sein. Oft wird es mit robustem Freilandhuhn (umleqwa) gegessen.",
- "urrezept": "Samp und Bohnen werden über Nacht eingeweicht und dann mehrere Stunden gemeinsam weich gekocht; zum Schluss kommen Salz, Butter oder Fett und manchmal Zwiebeln, Tomaten und Kartoffeln dazu.",
- "heute": "Als Beilage zu Fleischschmortöpfen und Huhn; Samp-Bohnen-Mischungen gibt es fertig abgepackt.",
- "echt_tipps": ["Samp und Bohnen unbedingt über Nacht einweichen", "Langsam und lange kochen, Wasser nachgießen", "Zum Schluss großzügig Butter unterrühren", "Ersatz für Samp: grober Hominy-Mais; für Zuckerbohnen: Borlotti- oder Wachtelbohnen"],
- "bv": ["Nelson Mandela|Laut Wikipedia soll die Xhosa-Fassung mit Butter sein Lieblingsgericht gewesen sein."],
- "z": ["300|g|Samp (gebrochener, geschälter Mais)", "200|g|getrocknete Zuckerbohnen oder Borlottibohnen", "2|l|Wasser", "1|Stk|Zwiebel", "2|Stk|Tomaten", "2|EL|Öl", "1.5|TL|Salz", "50|g|Butter"],
- "portionen": 4,
- "schritte": ["Samp und Bohnen getrennt in reichlich Wasser über Nacht einweichen.", "Abgießen, zusammen mit 2 l frischem Wasser aufkochen und zugedeckt bei kleiner Hitze 2–3 Stunden weich kochen; bei Bedarf Wasser nachgießen und öfter umrühren.", "Zwiebel und Tomaten würfeln und im Öl 8 Minuten weich schmoren.", "Unter den Samp rühren, salzen und offen weitere 15 Minuten köcheln, bis die Masse sämig ist.", "Butter unterrühren und zu Fleisch oder Huhn servieren."],
- "zeit_min": 200, "schwierigkeit": "leicht",
- "q": ["Umngqusho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Umngqusho"],
- "wb": false, "wbg": "Außerhalb Südafrikas kaum bekannt."
-},
-{
- "name": "Aprikosen-Karamell-Pudding",
- "original": "Malvapoeding (Malva pudding)",
- "kurz": "Ein lockerer, mit Aprikosenmarmelade gebackener Schwammkuchen, der heiß mit einer Butter-Sahne-Sauce getränkt wird – warm mit Vanillesoße oder Eis.",
- "herkunft": "Malva pudding ist laut Wikipedia ein gebackener Pudding der südafrikanischen Küche mit Aprikosenmarmelade und schwammig-karamellisierter Textur; man nimmt an, dass er niederländischen bzw. kapholländischen Ursprungs ist. Kennzeichnend ist die Sahnesauce, die über den heißen Kuchen gegossen wird. Viele Restaurants bieten ihn an, und in Südafrika und Botswana gibt es ihn fertig im Supermarkt.",
- "urrezept": "Ein Rührteig aus Eiern, Zucker, Aprikosenmarmelade, Mehl, Natron, Essig, Butter und Milch wird gebacken. Sofort danach wird eine heiße Mischung aus Sahne, Butter, Zucker und Wasser darübergegossen, die der Kuchen aufsaugt.",
- "heute": "Als Nachtisch in Familien und Restaurants, mit Vanillesoße (custard) oder Eis.",
- "echt_tipps": ["Die Sauce muss heiß auf den heißen Kuchen", "Mit einem Holzstäbchen Löcher stechen, damit die Sauce einzieht", "Nicht zu lange backen – er soll saftig bleiben", "Warm servieren"],
- "bv": [],
- "z": ["2|Stk|Eier", "200|g|Zucker", "2|EL|Aprikosenmarmelade", "150|g|Weizenmehl", "1|TL|Natron", "1|Prise|Salz", "1|EL|Essig", "30|g|Butter, geschmolzen", "125|ml|Milch", "250|ml|Sahne (für die Sauce)", "100|g|Butter (für die Sauce)", "100|g|Zucker (für die Sauce)", "80|ml|heißes Wasser (für die Sauce)"],
- "portionen": 6,
- "schritte": ["Backofen auf 180 °C vorheizen und eine Auflaufform (ca. 20 × 25 cm) einfetten.", "Eier und Zucker 5 Minuten hell und schaumig schlagen, Marmelade unterrühren.", "Mehl, Natron und Salz mischen; Essig, geschmolzene Butter und Milch verrühren. Beides abwechselnd unter die Eiermasse heben.", "Teig in die Form geben und 35–40 Minuten backen, bis er tief goldbraun ist.", "Inzwischen Sahne, Butter, Zucker und Wasser erhitzen, bis Butter und Zucker gelöst sind.", "Den heißen Kuchen mehrmals einstechen und die heiße Sauce langsam darübergießen. Warm mit Vanillesoße oder Eis servieren."],
- "zeit_min": 60, "schwierigkeit": "leicht",
- "q": ["Malva pudding – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Malva_pudding"],
- "wb": false, "wbg": "In Südafrika und Botswana sehr verbreitet, anderswo kaum bekannt."
-},
-{
- "name": "Geflochtene Sirup-Krapfen",
- "original": "Koeksister (Afrikaans)",
- "kurz": "Zu Zöpfen geflochtener Teig, goldbraun frittiert und sofort in eiskalten, mit Zitrone und Ingwer gewürzten Sirup getaucht – außen knusprig, innen triefend süß.",
- "herkunft": "Koeksisters sind laut Wikipedia ein traditionelles Gebäck der Afrikaner; der Name geht auf das niederländische bzw. afrikaanse ‚koek‘ (Gebäck) zurück. Typisch ist der Wechsel von heiß zu kalt: Der frittierte Zopf kommt sofort in eiskalten Sirup und saugt ihn auf. Daneben gibt es die Kapmalaiische ‚koesister‘, ein gewürztes, in Kokos gewälztes Hefeteigbällchen. In Orania steht sogar ein Koeksister-Denkmal, das an das Backen für Spendensammlungen für Kirchen und Schulen erinnert.",
- "urrezept": "Ein Teig aus Mehl, Backpulver, Butter und Milch wird ausgerollt, in Streifen geschnitten, zu Zöpfen geflochten, ausgebacken und noch heiß in kalten Zuckersirup mit Zitrone, Ingwer und Zimt getaucht.",
- "heute": "Beim Kirchenbasar, zum Kaffee und auf Märkten; in Supermärkten gibt es sie fertig.",
- "echt_tipps": ["Sirup am Vortag kochen und im Kühlschrank, besser im Gefrierfach, eiskalt halten", "Zwei Schüsseln Sirup abwechselnd benutzen, damit er kalt bleibt", "Zöpfe an den Enden gut zusammendrücken", "Heiß aus dem Öl direkt in den kalten Sirup"],
- "bv": [],
- "z": ["600|g|Zucker (für den Sirup)", "300|ml|Wasser (für den Sirup)", "1|Stk|Zitrone (Saft und Schale)", "1|Stange|Zimt", "1|TL|Ingwerpulver", "250|g|Weizenmehl", "3|TL|Backpulver", "1|Prise|Salz", "30|g|kalte Butter", "150|ml|Milch", "1|l|Öl zum Ausbacken"],
- "portionen": 6,
- "schritte": ["Für den Sirup Zucker, Wasser, Zitronenschale, Zimt und Ingwer 5 Minuten kochen, Zitronensaft zugeben, abkühlen lassen und über Nacht sehr kalt stellen.", "Mehl, Backpulver und Salz mischen, Butter einreiben, Milch zugeben und zu einem glatten, weichen Teig kneten; 30 Minuten ruhen lassen.", "Teig 5 mm dick ausrollen, in Rechtecke von 4 × 8 cm schneiden und jedes zweimal längs einschneiden, sodass oben ein Steg bleibt; die drei Stränge flechten und die Enden andrücken.", "Öl auf 180 °C erhitzen und die Zöpfe portionsweise 2–3 Minuten goldbraun ausbacken.", "Heiß direkt in den eiskalten Sirup tauchen, 30 Sekunden ziehen lassen und auf einem Gitter abtropfen lassen."],
- "zeit_min": 75, "schwierigkeit": "mittel",
- "q": ["Koeksister – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Koeksister"],
- "wb": false, "wbg": "Außerhalb Südafrikas kaum bekannt."
-}
-]
+ "land": "Südafrika",
+ "iso2": "ZA",
+ "referenz": {
+  "name_des_gerichts": "Gewürzter Hackfleischauflauf mit Eierguss",
+  "schon_vorhanden": true,
+  "warum": "Laut Artikel ‚South African cuisine‘ kommt Bobotie einem Nationalgericht am nächsten, weil es in keinem anderen Land verbreitet ist. Streit: Die Wikipedia-Liste der Nationalgerichte nennt daneben Mieliepap mit Braai sowie Boerewors mit Chakalaka – das gemeinsame Grillen (Braai) ist die verbreitetste Esskultur aller Bevölkerungsgruppen und kommt deshalb neu dazu.",
+  "q": [
+   "South African cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/South_African_cuisine",
+   "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Grillwurst mit Maisbrei und Gemüse-Relish",
+   "original": "Boerewors, pap en chakalaka (Braai)",
+   "kurz": "Eine dicke, mit Koriander gewürzte Bauernwurst, als Schnecke über Holzkohle gegrillt, dazu krümeliger Maisbrei (pap) und die scharfe Gemüsesoße Chakalaka – das Wochenend-Braai.",
+   "herkunft": "Braai, das Grillen über offenem Feuer, ist laut Wikipedia eine der verbreitetsten Traditionen Südafrikas, an Wochenenden oft als ‚pap en vleis‘ (Maisbrei und Grillfleisch). Boerewors (‚Bauernwurst‘) besteht laut Gesetz zu mindestens 90 % aus Fleisch und Fett von Rind, Schwein, Lamm oder Ziege; typisch sind Koriander und Essig. Chakalaka soll in den Townships oder Goldminen um Johannesburg entstanden sein, als mosambikanische Bergleute Dosengemüse mit Chili zu einer scharfen Beilage für Pap kochten.",
+   "urrezept": "Die Wurst wird als ganze Schnecke über mittlerer Glut gegrillt. Pap wird aus Maismehl und Wasser zu einem festen oder krümeligen Brei (krummelpap) gekocht. Chakalaka entsteht aus Zwiebeln, Paprika, Karotten, Tomaten, gebackenen Bohnen und Curry.",
+   "heute": "Bei jedem Braai, im Garten, im Park oder an den ‚Shisa nyama‘ genannten Grillplätzen in den Townships; Chakalaka gibt es auch fertig in der Dose.",
+   "echt_tipps": [
+    "Wurst bei mittlerer, nicht zu heißer Glut grillen und nicht einstechen, sonst läuft der Saft heraus",
+    "Für Krummelpap das Mehl nur wenig rühren, mit einer Gabel auflockern",
+    "Chakalaka schmeckt am nächsten Tag noch besser",
+    "Boerewors mit grob gemahlenem, geröstetem Koriander würzen, wenn man sie selbst macht"
+   ],
+   "bv": [],
+   "z": [
+    "800|g|Boerewors (am Stück, als Schnecke)",
+    "400|g|weißes Maismehl",
+    "600|ml|Wasser (für Krummelpap)",
+    "1|TL|Salz",
+    "20|g|Butter",
+    "2|EL|Öl",
+    "1|Stk|Zwiebel",
+    "2|Zehen|Knoblauch",
+    "1|EL|frischer Ingwer",
+    "1|EL|Currypulver",
+    "1|Stk|grüne Paprika",
+    "1|Stk|rote Paprika",
+    "2|Stk|Karotten, grob geraspelt",
+    "1|Stk|Chilischote",
+    "1|Dose|gehackte Tomaten (400 g)",
+    "1|Dose|gebackene Bohnen in Tomatensauce (400 g)"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Für Chakalaka Zwiebel, Knoblauch und Ingwer im Öl weich dünsten, Curry 1 Minute mitrösten.",
+    "Gewürfelte Paprika, geraspelte Karotten und gehackte Chili zugeben und 5 Minuten braten.",
+    "Tomaten und Bohnen einrühren, salzen und 15 Minuten offen köcheln; abkühlen lassen oder warm servieren.",
+    "Für Krummelpap Wasser mit Salz aufkochen, das Mehl auf einmal hineinschütten, nicht rühren, zudecken und 5 Minuten bei kleiner Hitze garen.",
+    "Dann mit einer Gabel kräftig auflockern, bis Krümel entstehen, zudecken und weitere 20 Minuten bei kleinster Hitze dämpfen; Butter untergabeln.",
+    "Boerewors über mittlerer Glut 15–20 Minuten grillen, dabei mit einer Grillzange wenden, ohne einzustechen. Mit Pap und Chakalaka servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "leicht",
+   "q": [
+    "South African cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/South_African_cuisine",
+    "Boerewors – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Boerewors",
+    "Chakalaka – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chakalaka"
+   ],
+   "wb": false,
+   "wbg": "Boerewors und Chakalaka sind im südlichen Afrika allgegenwärtig, anderswo fast nur in südafrikanischen Läden erhältlich."
+  },
+  {
+   "name": "Biltong (luftgetrocknetes Gewürzfleisch)",
+   "original": "Biltong",
+   "kurz": "Rindfleischstreifen, mit Essig, gerösteten Koriandersamen, Salz und Pfeffer gewürzt und mehrere Tage an der Luft getrocknet – Südafrikas Snack Nummer eins.",
+   "herkunft": "Biltong entstand laut Wikipedia im südlichen Afrika, als Siedler im 17. Jahrhundert Fleisch ohne Kühlung haltbar machen mussten; der Name kommt vom afrikaansen ‚bil‘ (Hinterteil) und ‚tong‘ (Streifen). Die Technik verbanden die Siedler mit älteren Trocknungsmethoden der Einheimischen. Anders als Jerky wird Biltong nicht erhitzt, sondern nur luftgetrocknet; verwendet werden Rind oder Wild wie Kudu und Strauß.",
+   "urrezept": "Streifen aus magerem Rindfleisch werden in Essig gewendet, mit grobem Salz, gerösteten, grob gemahlenen Koriandersamen und Pfeffer eingerieben und an einem luftigen, kühlen Ort mehrere Tage aufgehängt.",
+   "heute": "In Metzgereien, Tankstellen und Supermärkten Südafrikas als Snack; inzwischen auch in Großbritannien, Australien, Neuseeland und den USA verbreitet.",
+   "echt_tipps": [
+    "Mageres Fleisch (Oberschale) in Faserrichtung in 2–3 cm dicke Streifen schneiden",
+    "Koriandersamen in der Pfanne rösten und grob mörsern",
+    "An einem kühlen, trockenen Ort mit Luftzug trocknen (z. B. mit Ventilator) – Hygiene beachten",
+    "Nach Geschmack ‚wet‘ (innen noch rosa) oder ‚dry‘ (ganz durch) trocknen"
+   ],
+   "bv": [],
+   "z": [
+    "1|kg|Rinderoberschale am Stück",
+    "125|ml|Apfel- oder Rotweinessig",
+    "3|EL|Koriandersamen",
+    "2|EL|grobes Salz",
+    "1|EL|schwarzer Pfeffer, grob",
+    "1|TL|brauner Zucker",
+    "0.5|TL|Natron (nach Belieben, gegen Schimmel)"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Fleisch von Fett und Sehnen befreien und in Faserrichtung in 2–3 cm dicke, lange Streifen schneiden.",
+    "Koriander in einer trockenen Pfanne rösten, bis er duftet, und mit Salz, Pfeffer und Zucker grob mörsern.",
+    "Streifen kurz in Essig wenden, abtropfen lassen und rundum mit der Gewürzmischung einreiben; zugedeckt 12 Stunden im Kühlschrank ziehen lassen.",
+    "Überschüssige Flüssigkeit abtupfen und die Streifen mit Fleischhaken oder Büroklammern so aufhängen, dass sie sich nicht berühren.",
+    "An einem kühlen, trockenen, gut belüfteten Ort (unter 20 °C, z. B. in einer Biltong-Box mit Ventilator) 3–6 Tage trocknen, bis sie außen fest sind.",
+    "In dünne Scheiben schneiden und als Snack servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Biltong – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Biltong",
+    "South African cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/South_African_cuisine"
+   ],
+   "wb": true,
+   "wbg": "Unter seinem Namen auf mehreren Kontinenten bekannt und z. B. in Großbritannien, Australien, Neuseeland und Nordamerika im Handel (Supermärkte, Feinkost, Tankstellen) erhältlich – nicht nur in südafrikanischen Läden."
+  },
+  {
+   "name": "Tomaten-Lamm-Schmortopf",
+   "original": "Tamatiebredie (Tomato bredie)",
+   "kurz": "Lammrippen oder Hammel, sehr lange mit Tomaten, Zwiebeln, Kartoffeln und Zimt, Kardamom, Ingwer, Nelken und Chili geschmort – ein Klassiker der Kap-Küche, mit Reis.",
+   "herkunft": "Bredie ist laut Wikipedia das afrikaanse Wort für Schmortopf, stammt aber aus dem Malaiischen; die Kochweise brachten Menschen aus Südostasien mit, die im 17. und 18. Jahrhundert meist als Sklaven an das Kap verschleppt wurden. Ursprünglich bezeichnete ‚bredie‘ ein Blattgemüse, später wurde der Name auf Eintöpfe mit Hammelrippen und Gemüse übertragen. Neben Tomate gibt es Bredies mit Kürbis, grünen Bohnen oder Waterblommetjies (Kap-Wasserähre).",
+   "urrezept": "Hammelrippen werden angebraten und mit Zwiebeln, Gewürzen und vielen Tomaten sehr langsam geschmort, bis das Fleisch vom Knochen fällt; Kartoffeln garen zum Schluss mit. Dazu gibt es Reis.",
+   "heute": "Laut Wikipedia im ganzen Land bei Einheimischen wie bei Besuchern beliebt, besonders in der Kap-Küche.",
+   "echt_tipps": [
+    "Lamm mit Knochen (Nacken, Rippen, Schulter) nehmen",
+    "Mindestens 2 Stunden ganz langsam schmoren",
+    "Ein wenig Zucker gleicht die Säure der Tomaten aus",
+    "Am nächsten Tag aufgewärmt schmeckt es noch besser"
+   ],
+   "bv": [],
+   "z": [
+    "1.2|kg|Lammnacken oder Lammrippen mit Knochen",
+    "1|TL|Salz",
+    "3|EL|Öl",
+    "2|Stk|Zwiebeln",
+    "3|Zehen|Knoblauch",
+    "1|EL|frischer Ingwer, gerieben",
+    "1|Stange|Zimt",
+    "4|Stk|Kardamomkapseln",
+    "3|Stk|Gewürznelken",
+    "1|Stk|Chilischote",
+    "800|g|reife Tomaten oder 2 Dosen",
+    "1|TL|Zucker",
+    "200|ml|Wasser",
+    "500|g|Kartoffeln",
+    "300|g|Reis"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Fleisch salzen und im Öl portionsweise rundum braun anbraten; herausnehmen.",
+    "Zwiebeln im Bratfett 10 Minuten weich und goldgelb braten, Knoblauch, Ingwer, Zimt, Kardamom, Nelken und Chili 2 Minuten mitbraten.",
+    "Fleisch zurückgeben, gehackte Tomaten, Zucker und Wasser zugeben, aufkochen und zugedeckt bei kleinster Hitze 1,5–2 Stunden schmoren.",
+    "Kartoffeln schälen, vierteln, zugeben und weitere 30 Minuten garen, bis Fleisch und Kartoffeln sehr weich sind und die Sauce dick ist.",
+    "Abschmecken und mit Reis servieren."
+   ],
+   "zeit_min": 170,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Tomato bredie – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tomato_bredie"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Südafrikas kaum bekannt."
+  },
+  {
+   "name": "Samp mit Zuckerbohnen",
+   "original": "Umngqusho (isiXhosa)",
+   "kurz": "Grob gebrochener, getrockneter Mais (Samp) und gesprenkelte Zuckerbohnen, stundenlang weich gekocht und mit Butter, Zwiebeln und Tomate verfeinert – ein Grundgericht der Xhosa.",
+   "herkunft": "Umngqusho ist laut Wikipedia ein traditionelles Grundgericht der Xhosa aus Samp (geschältem, grob gebrochenem Mais) und Zuckerbohnen, das inzwischen viele andere Bevölkerungsgruppen Südafrikas übernommen haben; die Zulu nennen es Isitambu. Die Xhosa-Fassung mit Butter oder Fett soll das Lieblingsgericht Nelson Mandelas gewesen sein. Oft wird es mit robustem Freilandhuhn (umleqwa) gegessen.",
+   "urrezept": "Samp und Bohnen werden über Nacht eingeweicht und dann mehrere Stunden gemeinsam weich gekocht; zum Schluss kommen Salz, Butter oder Fett und manchmal Zwiebeln, Tomaten und Kartoffeln dazu.",
+   "heute": "Als Beilage zu Fleischschmortöpfen und Huhn; Samp-Bohnen-Mischungen gibt es fertig abgepackt.",
+   "echt_tipps": [
+    "Samp und Bohnen unbedingt über Nacht einweichen",
+    "Langsam und lange kochen, Wasser nachgießen",
+    "Zum Schluss großzügig Butter unterrühren",
+    "Ersatz für Samp: grober Hominy-Mais; für Zuckerbohnen: Borlotti- oder Wachtelbohnen"
+   ],
+   "bv": [
+    "Nelson Mandela|Laut Wikipedia soll die Xhosa-Fassung mit Butter sein Lieblingsgericht gewesen sein."
+   ],
+   "z": [
+    "300|g|Samp (gebrochener, geschälter Mais)",
+    "200|g|getrocknete Zuckerbohnen oder Borlottibohnen",
+    "2|l|Wasser",
+    "1|Stk|Zwiebel",
+    "2|Stk|Tomaten",
+    "2|EL|Öl",
+    "1.5|TL|Salz",
+    "50|g|Butter"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Samp und Bohnen getrennt in reichlich Wasser über Nacht einweichen.",
+    "Abgießen, zusammen mit 2 l frischem Wasser aufkochen und zugedeckt bei kleiner Hitze 2–3 Stunden weich kochen; bei Bedarf Wasser nachgießen und öfter umrühren.",
+    "Zwiebel und Tomaten würfeln und im Öl 8 Minuten weich schmoren.",
+    "Unter den Samp rühren, salzen und offen weitere 15 Minuten köcheln, bis die Masse sämig ist.",
+    "Butter unterrühren und zu Fleisch oder Huhn servieren."
+   ],
+   "zeit_min": 200,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Umngqusho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Umngqusho"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Südafrikas kaum bekannt."
+  },
+  {
+   "name": "Aprikosen-Karamell-Pudding",
+   "original": "Malvapoeding (Malva pudding)",
+   "kurz": "Ein lockerer, mit Aprikosenmarmelade gebackener Schwammkuchen, der heiß mit einer Butter-Sahne-Sauce getränkt wird – warm mit Vanillesoße oder Eis.",
+   "herkunft": "Malva pudding ist laut Wikipedia ein gebackener Pudding der südafrikanischen Küche mit Aprikosenmarmelade und schwammig-karamellisierter Textur; man nimmt an, dass er niederländischen bzw. kapholländischen Ursprungs ist. Kennzeichnend ist die Sahnesauce, die über den heißen Kuchen gegossen wird. Viele Restaurants bieten ihn an, und in Südafrika und Botswana gibt es ihn fertig im Supermarkt.",
+   "urrezept": "Ein Rührteig aus Eiern, Zucker, Aprikosenmarmelade, Mehl, Natron, Essig, Butter und Milch wird gebacken. Sofort danach wird eine heiße Mischung aus Sahne, Butter, Zucker und Wasser darübergegossen, die der Kuchen aufsaugt.",
+   "heute": "Als Nachtisch in Familien und Restaurants, mit Vanillesoße (custard) oder Eis.",
+   "echt_tipps": [
+    "Die Sauce muss heiß auf den heißen Kuchen",
+    "Mit einem Holzstäbchen Löcher stechen, damit die Sauce einzieht",
+    "Nicht zu lange backen – er soll saftig bleiben",
+    "Warm servieren"
+   ],
+   "bv": [],
+   "z": [
+    "2|Stk|Eier",
+    "200|g|Zucker",
+    "2|EL|Aprikosenmarmelade",
+    "150|g|Weizenmehl",
+    "1|TL|Natron",
+    "1|Prise|Salz",
+    "1|EL|Essig",
+    "30|g|Butter, geschmolzen",
+    "125|ml|Milch",
+    "250|ml|Sahne (für die Sauce)",
+    "100|g|Butter (für die Sauce)",
+    "100|g|Zucker (für die Sauce)",
+    "80|ml|heißes Wasser (für die Sauce)"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Backofen auf 180 °C vorheizen und eine Auflaufform (ca. 20 × 25 cm) einfetten.",
+    "Eier und Zucker 5 Minuten hell und schaumig schlagen, Marmelade unterrühren.",
+    "Mehl, Natron und Salz mischen; Essig, geschmolzene Butter und Milch verrühren. Beides abwechselnd unter die Eiermasse heben.",
+    "Teig in die Form geben und 35–40 Minuten backen, bis er tief goldbraun ist.",
+    "Inzwischen Sahne, Butter, Zucker und Wasser erhitzen, bis Butter und Zucker gelöst sind.",
+    "Den heißen Kuchen mehrmals einstechen und die heiße Sauce langsam darübergießen. Warm mit Vanillesoße oder Eis servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Malva pudding – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Malva_pudding"
+   ],
+   "wb": false,
+   "wbg": "In Südafrika und Botswana sehr verbreitet, anderswo kaum bekannt."
+  },
+  {
+   "name": "Geflochtene Sirup-Krapfen",
+   "original": "Koeksister (Afrikaans)",
+   "kurz": "Zu Zöpfen geflochtener Teig, goldbraun frittiert und sofort in eiskalten, mit Zitrone und Ingwer gewürzten Sirup getaucht – außen knusprig, innen triefend süß.",
+   "herkunft": "Koeksisters sind laut Wikipedia ein traditionelles Gebäck der Afrikaner; der Name geht auf das niederländische bzw. afrikaanse ‚koek‘ (Gebäck) zurück. Typisch ist der Wechsel von heiß zu kalt: Der frittierte Zopf kommt sofort in eiskalten Sirup und saugt ihn auf. Daneben gibt es die Kapmalaiische ‚koesister‘, ein gewürztes, in Kokos gewälztes Hefeteigbällchen. In Orania steht sogar ein Koeksister-Denkmal, das an das Backen für Spendensammlungen für Kirchen und Schulen erinnert.",
+   "urrezept": "Ein Teig aus Mehl, Backpulver, Butter und Milch wird ausgerollt, in Streifen geschnitten, zu Zöpfen geflochten, ausgebacken und noch heiß in kalten Zuckersirup mit Zitrone, Ingwer und Zimt getaucht.",
+   "heute": "Beim Kirchenbasar, zum Kaffee und auf Märkten; in Supermärkten gibt es sie fertig.",
+   "echt_tipps": [
+    "Sirup am Vortag kochen und im Kühlschrank, besser im Gefrierfach, eiskalt halten",
+    "Zwei Schüsseln Sirup abwechselnd benutzen, damit er kalt bleibt",
+    "Zöpfe an den Enden gut zusammendrücken",
+    "Heiß aus dem Öl direkt in den kalten Sirup"
+   ],
+   "bv": [],
+   "z": [
+    "600|g|Zucker (für den Sirup)",
+    "300|ml|Wasser (für den Sirup)",
+    "1|Stk|Zitrone (Saft und Schale)",
+    "1|Stange|Zimt",
+    "1|TL|Ingwerpulver",
+    "250|g|Weizenmehl",
+    "3|TL|Backpulver",
+    "1|Prise|Salz",
+    "30|g|kalte Butter",
+    "150|ml|Milch",
+    "1|l|Öl zum Ausbacken"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Für den Sirup Zucker, Wasser, Zitronenschale, Zimt und Ingwer 5 Minuten kochen, Zitronensaft zugeben, abkühlen lassen und über Nacht sehr kalt stellen.",
+    "Mehl, Backpulver und Salz mischen, Butter einreiben, Milch zugeben und zu einem glatten, weichen Teig kneten; 30 Minuten ruhen lassen.",
+    "Teig 5 mm dick ausrollen, in Rechtecke von 4 × 8 cm schneiden und jedes zweimal längs einschneiden, sodass oben ein Steg bleibt; die drei Stränge flechten und die Enden andrücken.",
+    "Öl auf 180 °C erhitzen und die Zöpfe portionsweise 2–3 Minuten goldbraun ausbacken.",
+    "Heiß direkt in den eiskalten Sirup tauchen, 30 Sekunden ziehen lassen und auf einem Gitter abtropfen lassen."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Koeksister – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Koeksister"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Südafrikas kaum bekannt."
+  }
+ ]
 }
