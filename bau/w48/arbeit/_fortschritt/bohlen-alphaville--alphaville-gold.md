@@ -28,3 +28,7 @@ Nächster Schritt: Rohtexte lesen, fehlende Artikel holen (Singles, Alben, Gold-
 - [x] werkzeug/hilfe.py (Linkbauer apple/youtube/musixmatch/setlist, Quellen)
 - [x] Baustein 1 werkzeug/b1_entstehung.py -> teil-entstehung.json (39 Zeitleiste, 17 Mitglieder, Marian Gold)
 - Nächster Schritt: werkzeug/b2_diskografie.py (Singles von Hand, Alben + Titellisten aus roh/infobox.json, Gold solo)
+## Stand 5
+- [x] werkzeug/b2a_singles.py -> teil-singles.json (34 Singles/Promo/Remix-Singles, 8 mit belegtem Video)
+- [x] werkzeug/b2b_alben.py -> teil-alben.json (23 Alben/Boxen/Videos, 138 Titel mit Musik/Text-Autoren)
+- Nächster Schritt: b2c (Remixe + Gold solo), b3 Mitwirkungen, b4 Konzerte, b5 Bohlen, bau.py

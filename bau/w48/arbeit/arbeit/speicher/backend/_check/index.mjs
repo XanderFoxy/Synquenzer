@@ -129,7 +129,7 @@ function pruefzeichen(s) {
 }
 function normCode(x) {
   if (typeof x !== "string" || x.length > 80) return null;
-  const s = x.toUpperCase().replace(/[\s\-_.‐-―]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1").replace(/U/g, "V");
+  const s = x.toUpperCase().replace(/[\s\-_.\u2010-\u2015]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1").replace(/U/g, "V");
   if (!/^[0-9A-HJKMNP-TV-Z]{30}$/.test(s)) return null;
   return pruefzeichen(s.slice(0, 28)) === s.slice(28) ? s : null;
 }

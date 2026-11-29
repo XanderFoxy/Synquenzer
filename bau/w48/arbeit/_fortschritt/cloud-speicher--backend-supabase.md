@@ -19,3 +19,6 @@ Start: 29.11. (kein früherer Stand)
 ## Stand 3
 - Geschrieben: backend/001_speicher.sql, backend/speicher/index.ts (Syntax ok per esbuild+node --check), _check/codetest.mjs (Prüfzeichen: 20000 Codes, 0 Fehler bei Tippfehler/Dreher).
 - Nächster Schritt: Migration anwenden, Vault-Pepper anlegen, Funktion deployen, test.sh.
+## Stand 4
+- Migration speicher_cloud_v1 angewendet (4 Tabellen in privat + Bucket speicher). Vault-Secret speicher_pepper angelegt (64 Hex, in DB erzeugt, nie angezeigt).
+- Nächster Schritt: Funktion deployen (verify_jwt=false), dann test.sh.

@@ -2,6 +2,7 @@
 import json, os, re, sys
 B=os.path.dirname(os.path.abspath(__file__)); M=os.path.join(B,'..')
 sys.path.insert(0,os.path.join(M,'charts80-bau')); from infobox import finde_vorlage, felder, klar
+sys.path.insert(0,B); import ger
 en_t=json.load(open(os.path.join(B,'en_titel.json')))
 art=json.load(open(os.path.join(B,'en_art.json')))
 extra=json.load(open(os.path.join(B,'en_disko.json'))) if os.path.exists(os.path.join(B,'en_disko.json')) else {}
@@ -85,15 +86,24 @@ for act,t in en_t.items():
     a=art.get(t) or {}
     w=a.get('wikitext','')
     redir=re.match(r'#REDIRECT',w,re.I)
-    f=felder(finde_vorlage(w,['Infobox musical artist','Infobox Musical artist','Infobox musician','Infobox person','Infobox band']))
-    singles=ger_singles(w)
-    if act in extra: singles+=ger_singles(extra[act].get('wikitext',''))
+    f={}
+    for nm in ['Infobox person','Infobox musician','Infobox band','Infobox musical artist','Infobox Musical artist']:
+        v=finde_vorlage(w,[nm])
+        if v:
+            for k2,v2 in felder(v).items():
+                if v2 and not f.get(k2): f[k2]=v2
+        mm=re.search(r'\|\s*module\s*=\s*(\{\{.*)',v or '',re.S)
+        if mm:
+            for k2,v2 in felder(finde_vorlage(mm.group(1),['Infobox musical artist'])).items():
+                if v2 and not f.get(k2): f[k2]=v2
+    singles=ger.singles(w)
+    if act in extra: singles+=ger.singles(extra[act].get('wikitext',''))
     out[act]={'titel':a.get('titel'),'url':a.get('url'),'fehlt':a.get('fehlt',True) or not w,'de':a.get('ll'),
       'disambig':bool(re.search(r'\{\{\s*(disambiguation|dab|hndis|disambig)',w,re.I)),
       'origin':klar(f.get('origin','')) or klar(f.get('birth_place','')),'birth':klar(f.get('birth_date','')),
       'years':klar(f.get('years_active','')),'genre':genres(f.get('genre','')),'background':klar(f.get('background','')),
       'aka':klar(f.get('also_known_as','')),'label':klar(f.get('label','')),'website':klar(f.get('website','') or f.get('url','')),
-      'ger':sorted(set(singles)),'hat_disko_link':bool(re.search(r'\{\{\s*(main|further|see also)\s*\|[^}]*discography',w,re.I)),
+      'ger':singles,'disko_titel':(re.findall(r'\{\{\s*(?:main|further|see also)\s*\|\s*([^}|]*discography[^}|]*)',w,re.I) or [None])[0],'hat_disko_link':bool(re.search(r'\{\{\s*(main|further|see also)\s*\|[^}]*discography',w,re.I)),
       'intro':klar(re.split(r'\n==',re.sub(r'\{\{[^{}]*(?:\{\{[^{}]*\}\}[^{}]*)*\}\}','',w),1)[0])[:700]}
 json.dump(out,open(os.path.join(B,'en_info.json'),'w'),ensure_ascii=False,indent=1)
 print('Acts',len(out),'fehlt',sum(v['fehlt'] for v in out.values()),'disambig',[k for k,v in out.items() if v['disambig']])

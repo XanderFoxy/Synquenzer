@@ -73,4 +73,8 @@ def singles(w):
             titel=re.split(r'\s/\s',titel)[0].strip('"“”„ ')
             m=re.match(r'^\s*(?:DE)?\s*(\d{1,3})\b',tx[gi])
             if m and 0<int(m.group(1))<=100: res.append((jahr,titel,int(m.group(1))))
-    return sorted(set(res))
+    seen=set(); out=[]
+    for x in res:
+        if (x[0],x[1].lower()) in seen: continue
+        seen.add((x[0],x[1].lower())); out.append(x)
+    return sorted(out,key=lambda x:x[0])

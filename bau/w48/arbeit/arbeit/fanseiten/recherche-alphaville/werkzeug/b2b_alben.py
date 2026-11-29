@@ -3,24 +3,28 @@ import sys, os, re; sys.path.insert(0, os.path.dirname(__file__))
 from hilfe import *
 IB = lade('roh/infobox.json'); DE = lade('roh/de_seiten.json')
 KURZ = {'Gold': 'Marian Gold', 'Lloyd': 'Bernhard Lloyd', 'Echolette': 'Ricky Echolette', 'Lister': 'Martin Lister', 'Bloss': 'Rainer Bloss',
-        'Goodes': 'David Goodes', 'Kappel': 'Ingmar Kappel', 'Schwarz-Rusczczynski': 'Andreas Schwarz-Ruszczynski', 'Ternelli': 'Lorenzo Ternelli', 'Rick Echolette': 'Ricky Echolette'}
+        'Goodes': 'David Goodes', 'Kappel': 'Ingmar Kappel', 'Schwarz-Ruszczynski': 'Andreas Schwarz-Ruszczynski', 'Ternelli': 'Lorenzo Ternelli', 'Rick Echolette': 'Ricky Echolette'}
 def sauber(t):
     if not t: return ''
+    t = t.replace('Schwarz-Rusczczynski', 'Schwarz-Ruszczynski')
     t = re.sub(r'<ref[^>]*/>|<ref[^>]*>.*?</ref>', '', t, flags=re.S)
+    t = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', t)
     t = re.sub(r'\{\{\s*hlist\s*\|([^{}]*)\}\}', lambda m: ', '.join(x.strip() for x in m.group(1).split('|')), t)
-    t = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', t).replace("''", '').replace('[[', '').strip()
+    t = t.replace("''", '').replace('[[', '').strip()
     return t
 def namen(t):
     t = sauber(t)
     if not t: return ''
     teile = [KURZ.get(x.strip(), x.strip()) for x in re.split(r',| and | und ', t) if x.strip()]
     return ', '.join(dict.fromkeys(teile))
-def titelliste(key, std_musik='', std_text='', nur_erste=True):
+def titelliste(key, std_musik='', std_text='', nur_erste=True, bloecke=None, std_autoren=None):
     v = IB.get(key)
     if not v: return []
     out = []
-    for b in v['tracks'][:1 if nur_erste else None]:
+    for b in v['tracks'][:bloecke or (1 if nur_erste else None)]:
         aw = sauber(b.get('all_writing', '')); al = sauber(b.get('all_lyrics', ''))
+        if aw.startswith('|'): aw = ''
+        if std_autoren: aw = std_autoren
         for r in b['rows']:
             t = sauber(r.get('title', '')).split('|')[0].replace(']]', '').strip()
             if not t: continue
@@ -32,7 +36,12 @@ def titelliste(key, std_musik='', std_text='', nur_erste=True):
                 if mu or std_musik: e['musik'] = mu or std_musik
                 if ly or al or std_text: e['text'] = ly or (namen(al) if al else '') or std_text
                 if not (mu or std_musik or ly or al or std_text) and aw: e['autoren'] = aw
-            if r.get('note'): e['anmerkung'] = sauber(r['note'])
+            if r.get('note'):
+                n = sauber(r['note'])
+                n = re.sub(r'^Lyrics by (.*)$', lambda m: 'Text: ' + namen(m.group(1)), n)
+                n = n.replace('B-side to', 'B-Seite von').replace('B-side', 'B-Seite').replace('single version', 'Single-Fassung').replace('From the US single release', 'aus der US-Single').replace('From the promotional US single release', 'aus der US-Promo-Single').replace('from the US release', 'aus der US-Ausgabe')
+                e['anmerkung'] = n
+                if n.startswith('Text: '): e['text'] = n[6:]; e['musik'] = e.pop('autoren', aw)
             out.append(e)
     return out
 def eternally():
@@ -52,13 +61,13 @@ def alb(titel, art, datum, label, chart_de, produzenten, tracks=None, autoren=No
     e['quellen'] = q + list(extra_q)
     if hinweis: e['hinweis'] = hinweis
     A.append(e)
-FY_T = titelliste('en:Forever Young (Alphaville album)', 'Bernhard Lloyd, Frank Mertens', 'Marian Gold')
+FY_T = titelliste('en:Forever Young (Alphaville album)', 'Bernhard Lloyd, Frank Mertens', 'Marian Gold', bloecke=2)
 alb('Forever Young', 'Studioalbum', '1984-09-27', 'WEA', 3, 'Colin Pearson, Wolfgang Loos, Andreas Budde', FY_T, 'Texte: Marian Gold; Musik: Bernhard Lloyd, Frank Mertens (laut Album-Credits)', [('en', 'Forever Young (Alphaville album)'), ('de', 'Forever Young (Album)')],
     'DE 3× Gold; 2019 als Super-Deluxe-Ausgabe (35 Jahre) neu aufgelegt, dann DE Platz 8. Schlagzeug auf „The Jet Set“: Curt Cress.')
-AU_T = titelliste('en:Afternoons in Utopia')
+AU_T = titelliste('en:Afternoons in Utopia', std_autoren='Marian Gold, Bernhard Lloyd, Ricky Echolette')
 alb('Afternoons in Utopia', 'Studioalbum', '1986-06-05', 'WEA / Atlantic', 13, 'Peter Walsh (Hauptteil), Wolfgang Loos, Steve Thompson & Michael Barbiero', AU_T, 'Marian Gold, Bernhard Lloyd, Ricky Echolette (außer „Lady Bright“: Albert & The Heart of Gold)', [('en', 'Afternoons in Utopia')],
     '27 Gastmusiker; 2021 remastert (Lloyd, Stefan Betke) mit Bonus-CD.')
-BB_T = titelliste('en:The Breathtaking Blue')
+BB_T = titelliste('en:The Breathtaking Blue', std_autoren='Marian Gold, Bernhard Lloyd, Ricky Echolette')
 alb('The Breathtaking Blue', 'Studioalbum', '1989-04-04', 'WEA', 23, 'Klaus Schulze, Alphaville', BB_T, 'Marian Gold, Bernhard Lloyd, Ricky Echolette (außer „For a Million“: Text auch Janey Diamond)', [('en', 'The Breathtaking Blue')],
     'Als CD+G mit Texten und deutscher Übersetzung erschienen; Filmprojekt „Songlines“. 2021 remastert.')
 PR_T = titelliste('en:Prostitute (Alphaville album)')
@@ -87,7 +96,7 @@ alb('Forever Pop', 'Remixalbum', '2001-10-22', 'Warner', 59, 'verschiedene Remix
 alb('Little America – Live 1999 in Salt Lake City', 'Videoalbum (DVD)', '2001-09-28', 'Eigenverlag', None, 'Regie: Nikolaus (Nicholas) Buchholz', hinweis='Limitiert auf 2500 Stück; Konzert vom 17.07.1999.')
 alb('CrazyShow', 'Box (4 CDs)', '2003-01-29', 'Navigator Music / Alphaville', None, 'Alphaville', hinweis='Limitiert; mit Beilage „Elegy“ (700 Stück). Ohne Bernhard Lloyd.')
 alb('Forever Young & Other Hits', 'Kompilation', '2003-09-05', 'Flashback (WMG)', None, None)
-alb('So80s presents Alphaville', 'Remix-/Kompilationsalbum', '2014-10-10', 'Soundcolours (WMG)', 26, 'verschiedene', titelliste('en:So80s presents Alphaville', nur_erste=False), None, [('en', 'So80s presents Alphaville')],
+alb('So80s presents Alphaville', 'Remix-/Kompilationsalbum', '2014-10-10', 'Soundcolours (WMG)', 26, 'verschiedene', titelliste('en:So80s presents Alphaville', bloecke=2), None, [('en', 'So80s presents Alphaville')],
     'Original-12"-Mixe und B-Seiten (zusammengestellt mit Blank & Jones). Datum: de 10.10.2014, en 31.10.2014. Apple-ID laut en-Wikipedia: id921992859.',
     extra_q=[web('iTunes (laut en-Wikipedia-Beleg)', 'https://itunes.apple.com/de/album/so80s-presents-alphaville/id921992859')])
 alb('The Breathtaking Blue Songlines', 'Videoalbum', '1989-09', 'Warner Music Vision', None, 'neun Regisseure, u. a. Godfrey Reggio, Alex Proyas, Susanne Bier, Christoph & Wolfgang Lauenstein', wpt=[('en', 'Songlines (Alphaville video)')])
