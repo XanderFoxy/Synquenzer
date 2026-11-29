@@ -378,7 +378,8 @@ td { color: var(--text-2); min-width: 90px; }
 .spar-box { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 14px; border: 1px solid; min-width: 0; }
 .spar-box h3 { display: flex; align-items: center; gap: 8px; font: 700 .78rem/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 4px; }
 .spar-box h3 svg { width: 18px; height: 18px; }
-.spar-box p { font-size: .92rem; color: var(--text); margin: 0 0 4px; }
+.spar-box p { font-size: .92rem; color: var(--text); margin: 0 0 4px; overflow-wrap: anywhere; }
+.essenz p, .essenz dd, .frei-liste span { overflow-wrap: anywhere; }
 .spar-box p.klein { color: var(--text-3); font-size: .8rem; }
 .spar-box .knopf { align-self: flex-start; margin-top: auto; }
 .spar-box.quelle { border-color: rgba(195, 207, 223, .4); background: rgba(195, 207, 223, .06); }

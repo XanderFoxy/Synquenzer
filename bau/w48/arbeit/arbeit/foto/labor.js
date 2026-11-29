@@ -573,7 +573,7 @@ void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   aus = vec4(b2, b3, br, mo); }`,
   lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
 uniform int mitMk; uniform int mitHaut; uniform int mitLf; uniform int zeige;
-uniform float st; uniform float s1; uniform float eps1; uniform float praez; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv;
+uniform float st; uniform float s1; uniform float eps1; uniform float praez; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv; uniform vec3 spr;
 uniform vec4 reg; uniform float seiten;
 void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 g = reg.xy + uv*reg.zw, d = (g - 0.5)*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; float vr = smoothstep(0.45, 1.15, length(d)/1.41421);
@@ -596,7 +596,10 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   //    (und Augen/Lippen) aufgehellt und die Umgebung über den breiten Licht-Spot nachbelichtet – so entsteht kein Schein ums Motiv.
   float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*Hs + 0.8*Ak, 0.0, 1.0), mD = mL*mix(wHaut, 1.0, praez), mF = mL*mix(0.3 + 0.7*wHaut, 1.0, praez);
   float evx = st*(ev.x*mD*auf - ev.y*(1.0 - mB)*hiS - ev.z*vr*vr*(1.0 - 0.6*mB)*hiS + fuell*mF*(1.0 - smoothstep(0.30, 0.62, b3)));
-  float eL = kod1(lin1(l)*exp2(evx)), rr = clamp(eL/max(l, 0.02), 0.35, 1.6);
+  float eL = kod1(lin1(l)*exp2(evx));
+  //    Tonwerte spreizen (punktweise um die Bildmitte, im Motiv etwas mehr; nur so weit Platz ist – die Ränder hält toene())
+  { float k = eL > spr.x ? spr.y : spr.z; k = 1.0 + st*(k - 1.0)*(0.6 + 0.4*mB); eL = spr.x + (eL - spr.x)*k; }
+  float rr = clamp(eL/max(l, 0.02), 0.35, 1.6);
   // 2) Formen und Struktur aus den kantenerhaltenden Basen: Lichtseite heller, Schattenseite tiefer (Haut: weich, aber geformt)
   float wM = mix(0.6, 1.0, clamp(Mo, 0.0, 1.0));
   float dF = (b2 - b3)*br, dS = (b1 - b2)*br*a1;
@@ -876,12 +879,13 @@ function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Ma
  * Stile (eigene Startwerte, an gezeichneten Testbildern gemessen – an echten Fotos zu prüfen):
  * ev = [Motiv auf, Umgebung ab, Rand ab] in Blenden · gD = [feine Details, Struktur, Form] (Verstärkung der Bänder bei kal 1)
  * satt = Entsättigung (Haut × 1,5) · kurve = S-Kurve · fuell = Aufheller bei Gegenlicht (höchstens, Blenden)
+ * spreiz = Tonwerte um die Bildmitte spreizen, höchstens so weit, wie Platz bis Weiß/Schwarz ist (punktweise: kein Saum, keine Umkehr)
  * ziel = örtlicher Kontrast im Motiv gegenüber vorher (Einmessen beim Antippen)
  */
 export const LF_STILE = Object.freeze({
-  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, ziel: 1.35 },
-  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, ziel: 1.6 },
-  dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, ziel: 1.9 },
+  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, spreiz: 1.15, ziel: 1.35 },
+  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, spreiz: 1.32, ziel: 1.6 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, spreiz: 1.5, ziel: 1.9 },
 });
 const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
 const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;
@@ -893,8 +897,11 @@ export function lichtformWerte(p) {
   const stil = LF_STILE[p.stil] || LF_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5), kal = klemme(zahl(p.kal, 1), 0, 6), m = p.mess || {};
   const eh = klemme(zahl(m.eHell, 0.6), 0.03, 0.97), diff = klemme(zahl(m.eBg, 0.45), 0.03, 0.97) - eh, k = klemme((diff - 0.05) / 0.25, 0, 1);
   const fuell = klemme(Math.log2(linear(0.62) / linear(eh)), 0, 1) * k * k * (3 - 2 * k) * stil.fuell;
+  // Spreizung (oberhalb / unterhalb der Bildmitte pv) nur so weit, wie Platz bis 0,96 bzw. 0,035 ist (Quantile der Analyse)
+  const b = p.analyse || {}, pv = klemme(zahl(b.p50, 0.42), 0.2, 0.6), hoch = zahl(b.p995, 0.85), tief = zahl(b.p001, 0.08);
+  const kH = klemme((0.96 - pv) / Math.max(hoch - pv, 0.05), 1, stil.spreiz), kT = klemme((pv - 0.035) / Math.max(pv - tief, 0.05), 1, stil.spreiz);
   const t = p.test || {};   // nur Messskripte: Teile einzeln abschalten
-  return { stil, st, ev: t.ohneLicht ? [0, 0, 0] : stil.ev.slice(), gD: stil.gD.map((g, i) => (t.ohneBand || (t.nurBand != null && t.nurBand !== i) ? 0 : g * kal)), satt: stil.satt, kurve: t.ohneLicht ? 0 : stil.kurve, fuell: t.ohneLicht ? 0 : fuell };
+  return { stil, st, ev: t.ohneLicht ? [0, 0, 0] : stil.ev.slice(), gD: stil.gD.map((g, i) => (t.ohneBand || (t.nurBand != null && t.nurBand !== i) ? 0 : g * kal)), satt: stil.satt, kurve: t.ohneLicht ? 0 : stil.kurve, fuell: t.ohneLicht ? 0 : fuell, spr: t.ohneLicht ? [pv, 1, 1] : [pv, kH, kT] };
 }
 /** Geführter Filter einer Maske P mit der Helligkeit Lt als Führung (He et al.): Koeffizienten (ā, b̄) verkleinert. */
 function gfGefuehrt(g, Lt, P, rPx, eps) {
@@ -913,7 +920,7 @@ const lfKarte = (mkId) => (g, quelle) => {
   g.frei(Lt); g.frei(k2.tex); g.frei(k3.tex); if (kj) g.frei(kj.tex); return o;
 };
 function rendereLichtform(ctx, ein, s, maske) {
-  const p = LF(s), w = lichtformWerte(p), zeige = !!anzeigeFuer(ctx, s, 'karte');
+  const p = LF(s), w = lichtformWerte({ ...p, analyse: ctx.analyse?.belichtung }), zeige = !!anzeigeFuer(ctx, s, 'karte');
   if (w.st <= 0 && !zeige) return ein;
   const px = ctx.pxProQuelle || 1, ks = ctx.kurzeSeite, Lt = luma(ctx, ein);
   const k1 = gfKoeff(ctx, Lt, Math.max(1.5, RLF[0] * ks), LF_EPS[0]), mm = minmax(ctx, Lt, klemme(Math.round(Math.max(1, RLF[0] * ks * 0.5)), 1, 4));
@@ -923,7 +930,7 @@ function rendereLichtform(ctx, ein, s, maske) {
   const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
   const o = ctx.pass(prog(ctx, 'lichtform'), {
     mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], praez: p.mess?.person ? 1 : 0, ev: w.ev, gD: w.gD,
-    tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve,
+    tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve, spr: w.spr,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
   }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });
   for (const t of [Lt, k1.tex, mm]) ctx.frei(t);

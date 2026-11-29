@@ -9,5 +9,6 @@ Bauordner: arbeit/musik/_bau_stile/
 - 3. erledigt: basis.py, teil1.py (26 Stile: ragtime..folk_rock)
 - 4. erledigt: teil2.py (25 Stile: rocksteady..post_punk)
 - 5. erledigt: teil3.py (25 Stile: two_tone..trip_hop)
+- 6. erledigt: teil4.py (26 Stile: britpop..hyperpop) -> gesamt 101 Stile
 ## Nächster Schritt
-- teil4.py schreiben (britpop..hyperpop, 26 Stile), dann bau.py
+- bau.py schreiben + laufen lassen (Kanten, Chronologie, Chart-Abgleich), Quellen-URLs prüfen

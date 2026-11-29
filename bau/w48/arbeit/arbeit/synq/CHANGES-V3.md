@@ -94,6 +94,7 @@
 - **„≈“:** Das Zeichen steht weiter nur an Welle 60 (Lückenbericht Punkt 14, sichtbar anders, erst fragen).
 - **„beide“:** Ob das Original beim gleichzeitigen Bearbeiten den Betrag verschiebt oder den Wert gleichsetzt, zeigt der Geräte-Abgleich. Die Spezifikation verlangt den Betrag.
 - **Seite 25:** Dort sind die Tasten 1–8 Schritt-Tasten. Zu den Seiten 01–08 kommt man über die Tasten 9–16 oder ◀ ▶.
+- **ORIGINAL auf dem Falt-iPhone (760×1000):** Das Bedienfeld steht dort in der breiten Ein-Reihen-Form, rund 140 px hoch, mit viel leerem Platz darüber und darunter. Es funktioniert (Treffer ≥ 45 px). Größer oder zweireihig wäre sichtbar anders, deshalb erst fragen.
 
 ### Bitte prüfen
 

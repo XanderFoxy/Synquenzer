@@ -5,3 +5,4 @@ Start 2026-11-29. Prüfordner: F/pruefung/fanseiten-pruefen/ (F = scratchpad/arb
 - Netz: curl Wikipedia 429 (Rate-Limit), discogs/offiziellecharts per curl vom Proxy gesperrt -> WebFetch/WebSearch + roh-Cache (recherche-*/roh/*.wiki) nutzen
 ## Nächster Schritt
 - Stichproben gegen roh-Wikitext + WebFetch (Discogs/offiziellecharts) prüfen, Ergebnisse in F/pruefung/fanseiten-pruefen/befunde.md
+- (2) charteintrag.py (Parser) + vergleich_prod.py -> 8 Jahresfehler, 1 unsicher (befunde.md)
