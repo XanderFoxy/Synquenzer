@@ -1,9 +1,14 @@
 // Kurze Prüfung aller Fanseiten. Aufruf: node pruefe.js <basis-url> <bilderordner> [thema ...]
 const { chromium } = require('playwright');
 const BASIS = process.argv[2], BILD = process.argv[3];
-const THEMEN = process.argv.slice(4).length ? process.argv.slice(4) : ['garfield', 'alf', 'achtziger', 'bimbambino'];
+const THEMEN = process.argv.slice(4).length ? process.argv.slice(4) : ['garfield', 'alf', 'achtziger', 'bimbambino', 'bohlen', 'alphaville'];
 const FORMATE = [[428, 926, 'hoch'], [926, 428, 'quer'], [760, 1000, 'falt']];
-const SUCHE = { garfield: 'Lasagne', alf: 'Tommi Piper', achtziger: 'Knight Rider', bimbambino: 'Bobobobs' };
+const SUCHE = { garfield: 'Lasagne', alf: 'Tommi Piper', achtziger: 'Knight Rider', bimbambino: 'Bobobobs', bohlen: 'Cheri Cheri Lady', alphaville: 'Big in Japan' };
+// Musikseiten (29.11.): je 5 Stichproben-Lieder müssen über die große Suche gefunden werden (Titel im Treffer)
+const LIEDER = { bohlen: ['Cheri Cheri Lady', 'Brother Louie', 'Sorry Little Sarah', 'Midnight Lady', 'You Can Win If You Want'],
+  alphaville: ['Big in Japan', 'Forever Young', 'Sounds Like a Melody', 'Dance with Me', 'Jerusalem'] };
+const MUSIK = { bohlen: ['diskografie', 'auftritte'], alphaville: ['diskografie', 'konzerte'] };
+const fremd = [];  // gesperrte Fremdadressen (in der Prüfumgebung nicht erreichbar) – nur gezählt
 const fehler = [];
 function f(t) { fehler.push(t); console.log('FEHLER', t); }
 (async () => {
@@ -15,7 +20,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
       const konsole = [];
       page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) konsole.push(m.text()); });
       page.on('pageerror', e => konsole.push('pageerror ' + e.message));
-      page.on('requestfailed', r => { if (!/wikimedia\.org/.test(r.url())) konsole.push('requestfailed ' + r.url()); });
+      page.on('requestfailed', r => { if (/^https?:\/\/127\.0\.0\.1/.test(r.url())) konsole.push('requestfailed ' + r.url()); else fremd.push(r.url()); });
       page.on('response', r => { if (r.status() >= 400 && !/wikimedia\.org/.test(r.url())) konsole.push('HTTP ' + r.status() + ' ' + r.url()); });
       await page.goto(BASIS + th + '/', { waitUntil: 'networkidle' });
       const ueber = async (wo) => {
@@ -65,9 +70,17 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
       }
       const auf = await page.$('.mehr-knopf');
       if (auf) await auf.click();
+      let m;
+      if (MUSIK[th]) {
+        await page.evaluate(z => { location.hash = z; }, '#/b/' + MUSIK[th][0]);
+        await page.waitForSelector('.kat-liste li .kz');
+        await page.click('.kat-liste li:first-child .kz');
+        m = await page.$('.kat-liste li:first-child .merk');
+      } else {
       await page.evaluate(z => { location.hash = z; }, th === 'achtziger' || th === 'bimbambino' ? '#/b/serien' : th === 'alf' ? '#/b/besetzung' : '#/b/figuren');
       await page.waitForFunction(() => !document.getElementById('laedt') && document.querySelector('.merk'));
-      const m = await page.$('.raster .merk, .serien-raster .merk, .zl-spur .merk');
+      m = await page.$('.raster .merk, .serien-raster .merk, .zl-spur .merk');
+      }
       if (m) await m.click();
       await page.click('.leiste a[data-nav="merken"]');
       await page.waitForTimeout(200);
@@ -83,6 +96,44 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
         await first.click();
         await page.waitForSelector('.markiert', { timeout: 5000 }).catch(() => f(`${th} ${name}: Treffer nicht angesprungen`));
         if (name === 'hoch') await page.waitForTimeout(350); await page.screenshot({ path: `${BILD}/${th}-${name}-treffer.png` });
+      }
+      if (LIEDER[th]) {
+        await page.click('.leiste a[data-nav="suche"]');
+        const gef = [];
+        for (const lied of LIEDER[th]) {
+          await page.fill('#such-feld', lied);
+          const ok = await page.waitForFunction(l => {
+            const n = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+            return Array.from(document.querySelectorAll('#such-liste a b')).some(b => n(b.textContent).indexOf(n(l)) >= 0);
+          }, lied, { timeout: 6000 }).then(() => true).catch(() => false);
+          if (!ok) f(`${th} ${name}: Suche findet das Lied "${lied}" nicht`);
+          else gef.push(lied + ' (' + (await page.$eval('#such-info', e => e.textContent)) + ')');
+        }
+        if (name === 'hoch') console.log(`${th}: Lieder gefunden ${gef.length}/5: ${gef.join(', ')}`);
+        // Treffer -> Katalog-Eintrag aufgeklappt und markiert
+        await page.fill('#such-feld', LIEDER[th][1]);
+        await page.waitForSelector('#such-liste a');
+        await page.click('#such-liste a');
+        await page.waitForSelector('.kat-liste li.offen.markiert, .kat-liste li.markiert', { timeout: 5000 }).catch(() => f(`${th} ${name}: Lied-Treffer nicht im Katalog angesprungen`));
+        const lk = await page.$$eval('.kat-liste li.offen .kz-links a', x => x.map(a => a.textContent.trim()));
+        if (name === 'hoch') { console.log(`${th}: Knöpfe im Eintrag: ${lk.join(' | ')}`); await page.waitForTimeout(300); await page.screenshot({ path: `${BILD}/${th}-${name}-lied.png` }); }
+        if (!lk.some(t => /kaufen/i.test(t))) f(`${th} ${name}: Kauf-Link fehlt im Eintrag`);
+        // Filter Art = Singles: Zahl im Knopf = Zahl der Treffer
+        await page.evaluate(z => { location.hash = z; }, '#/b/' + MUSIK[th][0]);
+        await page.waitForSelector('.kat-liste li');
+        await page.click('[data-act="kf"][data-k="a"][data-w="single"]');
+        await page.waitForTimeout(150);
+        const soll = await page.$eval('[data-act="kf"][data-k="a"][data-w="single"] i', e => +e.textContent.replace(/\D/g, ''));
+        const ist = await page.$eval('[data-kzahl]', e => +e.textContent.replace(/\./g, '').match(/\d+/)[0]);
+        if (!soll || soll !== ist) f(`${th} ${name}: Filter Singles ${ist} statt ${soll}`);
+        // Karte der Auftritte
+        await page.evaluate(z => { location.hash = z; }, '#/b/' + MUSIK[th][1]);
+        await page.waitForSelector('[data-act="kansicht"][data-w="karte"]');
+        await page.click('[data-act="kansicht"][data-w="karte"]');
+        await page.waitForSelector('.kat-karte svg', { timeout: 4000 }).catch(() => f(`${th} ${name}: Karte erscheint nicht`));
+        await ueber('karte'); if (name === 'hoch') await klein('karte');
+        if (name !== 'quer') { await page.$eval('.kat-karte', e => e.scrollIntoView({ block: 'start' })); await page.waitForTimeout(300); await page.screenshot({ path: `${BILD}/${th}-${name}-karte.png` }); }
+        if (name === 'hoch') console.log(`${th}: Singles ${ist}, Karte ok`);
       }
       if (th === 'achtziger') {
         await page.evaluate(() => { location.hash = '#/b/serien?v=gratis'; });
@@ -177,5 +228,6 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
   console.log('offline neu geladen, Karten:', off2);
   if (!off2) f('offline: Seite lädt nach Neuladen nicht');
   await browser.close();
+  console.log('gesperrte Fremdadressen (nicht als Fehler gezählt):', [...new Set(fremd.map(u => u.split('/').slice(0, 3).join('/')))].join(', ') || 'keine');
   console.log(fehler.length ? `\n${fehler.length} FEHLER` : '\nALLES OK');
 })().catch(e => { console.error(e); process.exit(1); });

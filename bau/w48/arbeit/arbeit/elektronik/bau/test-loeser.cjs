@@ -5,6 +5,7 @@ const fs = require('fs'); const path = require('path');
 const klick = async (p, sel, opt = {}) => {
   const l = p.locator(sel).first();
   await l.waitFor({ state: 'visible', timeout: opt.timeout ?? 3000 });
+  await l.evaluate((e) => e.scrollIntoView({ block: 'center' }));
   try { await l.click({ timeout: 1500 }); } catch (e) { if (opt.streng) throw e; await l.dispatchEvent('click'); return 'dispatch'; }
   return 'ok';
 };
@@ -25,7 +26,7 @@ const LOESER = {
   async messen(p, t) {
     for (let r = 0; r < t.runden; r++) {
       // erst zwei echte Messungen, dann Fehler melden und Segmente durchgehen
-      await klick(p, '#ub g.tap[data-p="0"]'); await klick(p, `#ub g.tap[data-p="${t.punkte.length - 1}"]`);
+      await klick(p, '#ub g.tap[data-p]'); await p.locator('#ub g.tap[data-p]').last().dispatchEvent('click');
       await klick(p, '#ub [data-melden]');
       for (let j = 0; j < t.segmente.length; j++) {
         await klick(p, `#ub [data-seg="${j}"]`);
@@ -88,7 +89,7 @@ async function labor(p, t) {
     await setz('I', 1);
     const op = await p.$eval('#o-gl', (g) => +g.getAttribute('opacity'));
     await klick(p, '#ub [data-f="U"]'); await setz('R', 24); await setz('R', 48);
-    await klick(p, '#ub [data-f="I"]'); await setz('U', 6); await setz('I', 0.25);
+    await klick(p, '#ub [data-f="I"]'); await setz('U', 6); await klick(p, '#ub [data-f="U"]'); await setz('I', 0.25);
     return 'gezielt lampe=' + op.toFixed(2);
   }
   const regler = await p.$$('#ub input[type=range]:not([disabled])');

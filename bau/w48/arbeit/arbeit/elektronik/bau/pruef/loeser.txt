@@ -1,0 +1,12 @@
+OK   6 ohmsches-gesetz T1 labor:ohm gezielt lampe=1.00
+OK   6 ohmsches-gesetz T2 rechnen 
+OK   13 widerstand-farbcode T1 farbcode 
+OK   21 ic T1 chip 
+OK   21 ic T2 karten 
+FAIL 30 multimeter-kennenlernen T1 multimeter  locator.click: Timeout 1500ms exceeded.
+OK   38 platinen-leiterbahnen T1 messen 
+OK   38 platinen-leiterbahnen T2 sortieren 
+Gespeichert: 6 Lektionen mit Eintrag, Abzeichen: sicher,ring
+
+FEHLER:
+[loeser] console.warning: Service Worker registration blocked by Playwright

@@ -28,6 +28,8 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
 - (13) alphaville gebaut (380 Einträge, 412 KB), Screens Start/Disko/Konzerte ok. Server: python3 -m http.server 8765 --bind 127.0.0.1 im Ordner F
 - (14) musik_hilfe.LESER/fuer_leser: Recherche-Umgebungs-Notizen ('aus dieser Umgebung nicht erreichbar', 'Schwester-Recherche', 'Suchindex') in Lesersprache; über MARKE auch in auslassen; beide FEHLT 0
 - (15) Screens alphaville 428/926/760 ok (F/_schau.js = Prüfbilder mit JSON-Schritten). Fixes: songtext_link-Text (LESER), sortkey nur-Jahr -> 'JJJJ-99' (ans Jahresende), Quellenart 'Offizielle Website'. alphaville+bohlen neu gebaut.
+- (16) pruefe.js erweitert (THEMEN 6, LIEDER je 5, Merken im Katalog, Filter Singles, Karte, Fremdadressen nur gezählt), node --check ok
+- (17) KORREKTUR ALF: gültig ist die Ausgabe von themen/zeichne_alf.py (kompakte Bühne 10926 B + alf-motiv-fernseher.svg, Stand ALF-Bau 06:19). Früherer Hinweis 'alf-buehne zurückholen' war falsch -> zeichne_alf.py neu laufen lassen (erledigt), Hinweis in zeichne.py korrigiert.
 ## Nächster Schritt
-- pruefe.js erweitern (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
+- alle 6 bauen, Daten alter Seiten gegen alf/… vom 06:19-Stand vergleichen, pruefe.js laufen lassen; (pruefe.js erweitern erledigt) (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
 - danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder

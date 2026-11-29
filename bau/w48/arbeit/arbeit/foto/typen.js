@@ -23,7 +23,7 @@
  * @typedef {{setze(params:object):void,zerstoere():void}} UIHandle
  */
 
-export const VERSION = '0.9.1';
+export const VERSION = '1.0.0-a';
 export const ARBEITS_KANTE = 2048;   // lange Seite Arbeitsbild (Vorschau, Masken)
 export const ANALYSE_KANTE = 1024;   // lange Seite Analysebild
 export const KACHEL = 1024;          // Export-Kachel ohne Rand
@@ -40,6 +40,8 @@ export const STUFE = Object.freeze({
   HAARFARBE: 72, PLASTIK: 85, BEREICH: 92, FOKUS: 108,
   // 0.8 Kunstwerk (labor.js): nach Licht & Schatten, vor den lokalen Masken
   KUNST: 88,
+  // 1.0 Licht formen (labor.js): Licht und Kontur auf einen Tipp, direkt nach dem Kunstwerk, vor den lokalen Masken
+  LICHTFORM: 89,
 });
 
 /** Schritt-Arten. */
@@ -49,13 +51,14 @@ export const ART = Object.freeze({
   // 0.6 Labor (labor.js)
   MEHRBAND: 'mehrband', PLASTIK: 'plastik', BEREICH: 'bereich', HAARFARBE: 'haarfarbe', FOKUS: 'fokus',
   KUNST: 'kunst',   // 0.8
+  LICHTFORM: 'lichtform',   // 1.0
 });
 
 export const STUFE_VON_ART = Object.freeze({
   'auto-ton': STUFE.BELICHTUNG, regler: STUFE.TON, kurve: STUFE.KURVE, hsl: STUFE.HSL, look: STUFE.LOOK,
   lokal: STUFE.LOKAL, schaerfe: STUFE.DETAILS, rauschen: STUFE.DETAILS, effekte: STUFE.EFFEKTE,
   entfernen: STUFE.RETUSCHE, auffrischen: STUFE.RETUSCHE,
-  mehrband: STUFE.DETAILS, plastik: STUFE.PLASTIK, bereich: STUFE.BEREICH, haarfarbe: STUFE.HAARFARBE, fokus: STUFE.FOKUS, kunst: STUFE.KUNST,
+  mehrband: STUFE.DETAILS, plastik: STUFE.PLASTIK, bereich: STUFE.BEREICH, haarfarbe: STUFE.HAARFARBE, fokus: STUFE.FOKUS, kunst: STUFE.KUNST, lichtform: STUFE.LICHTFORM,
 });
 
 /** Klassen der Mehrklassen-Segmentierung. */
@@ -111,6 +114,7 @@ export const STANDARD = Object.freeze({
   haarfarbe: { farbe: '#8a4b2a', staerke: 80, helligkeit: 0, glanz: 60 },
   fokus: { unschaerfe: 50, abdunkeln: 15, entsaettigen: 15, kante: 40, lichter: 50 },
   kunst: { stil: 'plastisch', staerke: 100, fein: {}, karte: null, mess: null, kal: 1, kalLicht: 1 },
+  lichtform: { stil: 'plastisch', staerke: 100, karte: null, mess: null, kal: 1 },
 });
 
 let zaehler = 0;

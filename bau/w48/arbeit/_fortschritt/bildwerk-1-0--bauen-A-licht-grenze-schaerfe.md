@@ -16,3 +16,7 @@ Arbeitsordner: scratchpad/arbeit/foto (App). Tests: scratchpad/bw-test/plan10 (+
 - [x] grenze.js geschrieben (tonPruefung, bewerte, erlaubt, sucheStaerke, zwischen, zwischenSchritte, pruefArt, pruefungFuer, grenzText) – noch nicht node --check / nicht eingebunden
 - (12:40 Neustart nach Unterbrechung; weiter mit: node --check grenze.js, Einbau app.js)
 - 12:50 Code gelesen (app.js Auto-Modus Kunstwerk-Knopf, modi.js kunstFeld/licht/schaerfe, labor.js kunst-Shader/KUNST_STILE, regler.js zeile). Entscheidung neu: „Licht formen“ = EIGENE Schritt-Art (ART.LICHTFORM) mit eigenem Shader, neuer Knopf ganz oben im Auto-Modus; Kunstwerk bleibt unverändert (keine Regression).
+## Bauplan (13:00)
+1 typen.js (VERSION 1.0.0-a, ART.LICHTFORM 'lichtform', STUFE 89, STANDARD) · 2 labor.js (Shader lichtform + Karte labor-lf (geführte Basen 1,2 %/4 %, Motiv-Maske geführt verfeinert), LF_STILE natuerlich/plastisch/dramatisch, lichtformVorlaeufig/Vorbereiten mit Einmessen auf lok. Kontrast; Mehrband neue Bildmaßstab-Bänder struktur/kontur (BILD_BAENDER), schaerfeEinTipp kräftiger)
+3 grenze.js pruefArt + lichtform · 4 gl.js rendereAusschnitt (1:1-Pixel) · 5 app.js Grenze (Nachprüfung + Reglerbereich), Knopf „Licht formen“ ganz oben im Auto-Modus, Vorschläge als Schalter, Lupe · 6 modi.js lichtformFeld + Schärfe-Lupe · 7 index.html CSS · 8 sw.js v14 + grenze.js · 9 README
+Tests: scratchpad/bw-test/a10/ (neu)
