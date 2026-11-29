@@ -389,7 +389,7 @@ def wochen_bauen(Zu, kmap):
                 elif isinstance(g, list):
                     g = ', '.join('„%s“ (%s)' % (x.get('titel'), x.get('interpret')) if isinstance(x, dict) else str(x) for x in g)
                 h = ((h + ' ') if h else '') + 'Gleichstand auf Platz 1 mit ' + str(g) + '.'
-            out.append({'ab': w['woche_ab'], 'bis': bis, 'r': 'w', 't': w['titel'], 'a': w['interpret'],
+            out.append({'ab': w['woche_ab'], 'bis': bis, 'r': 'w', 't': re.sub(r'\s*[†‡]+$', '', w['titel']), 'a': w['interpret'],
                         'neu': w.get('erste_woche_auf_1'), 'h': h, 'liste': w.get('liste')})
         return out
     us = us_uk(a['us'])

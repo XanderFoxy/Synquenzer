@@ -15,3 +15,11 @@ Start: 2026-11-29
 - hits-bau/bau_extra.py: vorbereiten(alle) setzt d['ki'] (Künstler) + d['st'] (Stile) je Lied; schreiben(): daten/nr1-<jz>.json (Wochen+Jahrbuch je Jahrzehnt, 1950 = DE ab 1954 + US/UK), daten/register.json (Künstler+Stile für Suche/A-Z), daten/kuenstler-<n>.json (Teile), daten/stile.json, daten/geschichte.json
 - app.js: Routen #/kalender, #/jahrbuch, #/jahr/<j>, #/kuenstler, #/k/<id>, #/stile, #/stil/<id>, #/charts (Geschichte); Start: Block „Entdecken“; Suche + Interpreten/Stile; Liedkarte: Steckbrief- und Stil-Chips
 - Archivlink: quelle_woche wenn da, sonst ab 1977-01-03 for-date-<ms 0:00 Berlin> (zoneinfo im Bau)
+## Stand 2 (Daten-Bau fertig)
+- NEU hits-bau/bau_extra.py (von bau.py aufgerufen: vorbereiten() vor Jahrzehnt-Dateien, schreiben() am Ende). bau.py: 2 Einfügungen (import/vorbereiten, schreiben+meta.extra)
+- Ausgabe hits/daten: nr1-1950..2020.json (38–57 KB, gz ~16 KB; je Datei l=Liedtabelle [t,a,id,[stufe,url],video,[kid]], de/us/uk=[ab,liedIdx,flags,n,L,G,{b,r,h,ff,e}], lu=Lücken, ls=Listen, j=Jahrbuch je Jahr {jn,neu,n,g}); flags 1 neu 2 wieder 4 keine_neue_ausgabe 8 unsicher 16 Archivlink 32 Sommerzeit
+- jahre.json (4 KB), register.json (55 KB / 20 KB gz: k=[kid,name,j1,teil,art,nHits], s=[sid,name,jahr,alias]), kuenstler-0..19.json (je 57 KB), stile.json (152 KB / 56 KB gz), geschichte.json (4 KB)
+- Lieder: 1619 mit ki (Interpret-Verweis), 504 mit st (Stil); Nr.1 ab 1960 zu 100 % im Archiv zugeordnet
+- Stichproben (Python): 12.03.1960 Banjo Boy (Monatsliste), 01.01.1985 The Wild Boys (keine neue Ausgabe), 15.06.1998 Ein Schwein namens Männer, 01.11.2026 Housewife; Lücken 15.12.1960 / 02.01.1971 leer -> App zeigt Grund
+## Nächster Schritt
+- App: entdecken.js (lazy) + app.js-Hooks (Router, Start-Kacheln, Suche Interpreten/Stile, Liedkarte-Verweise), stil.css, sw.js hit-archiv-3
