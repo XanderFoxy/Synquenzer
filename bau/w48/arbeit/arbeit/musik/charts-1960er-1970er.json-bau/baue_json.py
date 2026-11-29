@@ -97,25 +97,29 @@ for l in L:
     typ = (en.get('type') or '').lower() if en else ''
     reihenfolge_unsicher = False
     geprueft = bool(s_datum or (alb and alb.get('jahr')))
-    if alb and alb.get('datum') and alb['datum'][0] > l['jahr_chart'] + 0 and not s_datum: pass
     if alb and alb.get('datum') and alb['datum'][0] <= l['jahr_chart'] and ((typ in ('song', '') and (not s_datum or tuple(x or 0 for x in alb['datum']) <= tuple(x or 0 for x in s_datum))) or (s_datum and tuple(x or 0 for x in alb['datum']) < tuple(x or 0 for x in s_datum) and (alb['datum'][1] and s_datum[1]))):
         ev = dict(art='Album', titel=alb['titel'], jahr=alb['jahr'], label=kurzlabel(alb['label']) or s_label)
         if typ == 'song' and not s_datum: ev['hinweis'] = 'Zuerst als Albumtitel erschienen; die Single kam später bzw. nur in einzelnen Ländern.'
         elif s_datum: ev['hinweis'] = f'Album vor der Single ({s_datum[0]}) erschienen.'
-    elif s_datum or (de and de.get('veröffentlichung')):
-        ev = dict(art='EP' if (en and 'ep' in (en.get('format') or '').lower().split()) else 'Single', titel=titel, jahr=s_datum[0] if s_datum else jahr(de.get('veröffentlichung')), label=s_label)
+    elif s_datum:
+        ev = dict(art='EP' if (en and 'ep' in (en.get('format') or '').lower().split()) else 'Single', titel=titel, jahr=s_datum[0], label=s_label)
         if s_datum and s_datum[1]: ev['datum'] = f'{s_datum[0]}-{s_datum[1]:02d}' + (f'-{s_datum[2]:02d}' if s_datum[2] else '')
         if en and en.get('b-side'): ev['b_seite'] = en['b-side'][:80]
         if alb and alb.get('datum') and s_datum and alb['datum'][0] == s_datum[0] and not (alb['datum'][1] and s_datum[1]):
             ev['hinweis'] = 'Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig.'; reihenfolge_unsicher = True
     elif k in DISK:
-        dk = DISK[k]; ev = dict(art='Single', titel=titel, jahr=dk.get('jahr'), label=dk.get('label')); geprueft = bool(dk.get('jahr'))
+        dk = DISK[k]; ev = dict(art='Single', titel=titel, jahr=dk.get('jahr'), label=dk.get('label') or s_label); geprueft = bool(dk.get('jahr'))
+        if dk.get('monat'): ev['datum'] = f'{dk["jahr"]}-{dk["monat"]:02d}'
+        ev['hinweis'] = 'Erscheinungsdatum aus der Wikipedia-Diskografie' + (' (Erstveröffentlichung laut Anmerkung).' if dk.get('erst_text') else '.') + ('' if ev['label'] else ' Label dort nicht angegeben.')
         if dk.get('url'): quellen.append(dk['url'])
         if dk.get('album') and not alb: alb = dict(titel=dk['album'], jahr=dk.get('album_jahr'), datum=None, typ='', label='', url=None)
     else:
         cj = (f.get('de_box') or {}).get('cover_jahr')
         ev = dict(art='Single', titel=titel, jahr=cj or l['jahr_chart'], label=None)
         ev['hinweis'] = 'Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels.' if cj else 'Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt.'
+        if konflikt and not cj:
+            ev['hinweis'] = f'Wikipedia nennt {konflikt} – das ist vermutlich eine spätere (z. B. US-)Ausgabe; weil das Lied {l["jahr_chart"]} schon in der deutschen Hitparade war, erschien es spätestens {l["jahr_chart"]}.'
+            ev['label'] = s_label
         geprueft = bool(cj)
     if h.get('erstveroeffentlichung'): ev = h['erstveroeffentlichung']; geprueft = h.get('geprueft', geprueft)
     original_album = dict(titel=alb['titel'], jahr=alb['jahr']) if alb and alb.get('titel') else None

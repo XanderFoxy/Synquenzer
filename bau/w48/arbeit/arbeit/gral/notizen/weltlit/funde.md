@@ -51,3 +51,6 @@
 - Gilgamesch: Stefan M. Maul, C.H. Beck 2005 (Aufl. bis 2020), neu aus Keilschrift, Einleitung+Kommentar; Schrott (Hanser 2001) von Maul kritisiert. https://heibib.ub.uni-heidelberg.de/search/Record/882764853 ; https://archiv.ub.uni-heidelberg.de/propylaeumdok/4987
 - Njáls saga: "Die Saga von Brennu-Njáll" in "Isländersagas" 4 Bde S. Fischer 2011 (Hg. Böldl/Vollmer/Zernack, 3350 S.); längste, höchstentwickelte Isländersaga, Gipfel der Sagatradition. https://www.perlentaucher.de/buch/islaendersagas-vier-baende.html ; https://en.wikipedia.org/wiki/Nj%C3%A1ls_saga
 - Mumins: Birgitta Kicherer Übers., Arena ("Komet im Mumintal" 2001 TB 187 S.; HC-Neuausgaben 2016/17). https://perlentaucher.de/buch/tove-jansson/komet-im-mumintal.html ; Andersen-Preis 1966 noch prüfen
+- Jansson: Hans-Christian-Andersen-Preis 1966 (Autorin), Carigiet Illustrator. https://en.wikipedia.org/wiki/Tove_Jansson
+- Le Monde 100 Bücher des Jahrhunderts (1999, Fnac+Le Monde, 17.000 Teilnehmer): Kleiner Prinz Platz 4 (aus Wissen, nicht belegt). https://en.wikipedia.org/wiki/Le_Monde%27s_100_Books_of_the_Century
+- BBC Big Read 2003: ~750.000 Teilnehmer; Herr der Ringe Platz 1 (174.000 Stimmen), vor Stolz und Vorurteil. https://www.aljazeera.com/news/2003/12/14/lord-of-the-rings-novel-tops-uk-poll ; https://en.wikipedia.org/wiki/The_Big_Read

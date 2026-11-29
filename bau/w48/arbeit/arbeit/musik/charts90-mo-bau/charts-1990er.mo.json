@@ -90,11 +90,11 @@
    "chart": {
     "land": "DE",
     "platz": 1,
-    "wochen": 15,
+    "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
-    "quelle": "https://www.offiziellecharts.de/titel-details-2087",
     "wochen_platz_1": 3,
     "erstmals_platz_1": "1990-02-12",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -126,8 +126,7 @@
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1990)",
     "https://de.wikipedia.org/wiki/Pump_Up_the_Jam",
-    "https://de.wikipedia.org/wiki/Werner_Wichtig",
-    "https://www.offiziellecharts.de/titel-details-2087"
+    "https://de.wikipedia.org/wiki/Werner_Wichtig"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1"
@@ -2395,9 +2394,9 @@
    "chart": {
     "land": "DE",
     "platz": 1,
-    "wochen": 29,
+    "wochen": 22,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
-    "quelle": "https://www.offiziellecharts.de/charts/titel-details-333",
+    "quelle": "https://www.offiziellecharts.de/charts/titel-details-2923",
     "wochen_platz_1": 3,
     "erstmals_platz_1": "1995-01-16",
     "jahrescharts": [
@@ -2449,7 +2448,7 @@
     "https://de.wikipedia.org/wiki/Soleado",
     "https://en.wikipedia.org/wiki/Tears_Don%27t_Lie",
     "https://en.wikipedia.org/wiki/Never_Stop_That_Feeling",
-    "https://www.offiziellecharts.de/charts/titel-details-333"
+    "https://www.offiziellecharts.de/charts/titel-details-2923"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Nr. 1 + Jahres-Top-20"
@@ -2711,11 +2710,12 @@
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
-    "art": "Single",
-    "titel": "Mief! (Nimm mich jetzt, auch wenn ich stinke!)",
+    "art": "Album",
+    "titel": "Lieder, die die Welt nicht braucht",
     "jahr": 1995,
     "label": "Ariola / Sing Sing Records",
-    "datum": "1995-04-03"
+    "datum": "1995-04-03",
+    "hinweis": "Die Single folgte 1995."
    },
    "original_album": {
     "titel": "Lieder, die die Welt nicht braucht",
@@ -2725,14 +2725,8 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Die%20Doofen%20Mief%21%20%28Nimm%20mich%20jetzt%2C%20auch%20wenn%20ich%20stinke%21%29",
-     "hinweis": "Original-Single (1995, Ariola / Sing Sing Records). Suchlink – im Shop die Ausgabe des Hit-Interpreten aus dem Erscheinungsjahr wählen (Single/Maxi), keine Sampler."
-    },
-    {
-     "shop": "iTunes/Apple Music",
-     "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Die%20Doofen%20Lieder%2C%20die%20die%20Welt%20nicht%20braucht",
-     "hinweis": "Ursprüngliches Album „Lieder, die die Welt nicht braucht“ (1995): nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Erschien zuerst auf dem Album „Lieder, die die Welt nicht braucht“ (1995). Suchlink – Originalalbum wählen, keine Sammlung."
     }
    ],
    "video": {
@@ -3796,22 +3790,22 @@
    },
    "erstveroeffentlichung": {
     "art": "Album",
-    "titel": "international",
+    "titel": "Backstreet Boys",
     "jahr": 1996,
     "label": "Jive",
     "datum": "1996-05-06",
     "hinweis": "Die Single „Quit Playing Games (with My Heart)“ folgte 1996."
    },
    "original_album": {
-    "titel": "international",
+    "titel": "Backstreet Boys",
     "jahr": 1996
    },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Backstreet%20Boys%20international",
-     "hinweis": "Erschien zuerst auf dem Album „international“ (1996). Suchlink – Originalalbum wählen, keine Sammlung."
+     "link": "https://music.apple.com/de/search?term=Backstreet%20Boys%20Backstreet%20Boys",
+     "hinweis": "Erschien zuerst auf dem Album „Backstreet Boys“ (1996). Suchlink – Originalalbum wählen, keine Sammlung."
     }
    ],
    "video": {
@@ -4679,23 +4673,29 @@
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "Vuelve",
+    "art": "Single",
+    "titel": "La copa de la vida / The Cup of Life",
     "jahr": 1998,
     "label": "Columbia",
-    "datum": "1998-02-12",
-    "hinweis": "Die Single „La copa de la vida / The Cup of Life“ folgte 1998."
+    "datum": "1998-03-09"
    },
    "original_album": {
     "titel": "Vuelve",
-    "jahr": 1998
+    "jahr": 1998,
+    "jahr_quelle": "aus_wissen"
    },
    "kaufen": [
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
+     "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20La%20copa%20de%20la%20vida%20/%20The%20Cup%20of%20Life",
+     "hinweis": "Original-Single (1998, Columbia). Suchlink – im Shop die Ausgabe des Hit-Interpreten aus dem Erscheinungsjahr wählen (Single/Maxi), keine Sampler."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Ricky%20Martin%20Vuelve",
-     "hinweis": "Erschien zuerst auf dem Album „Vuelve“ (1998). Suchlink – Originalalbum wählen, keine Sammlung."
+     "hinweis": "Ursprüngliches Album „Vuelve“ (1998): nächster Original-Weg, falls die Single digital fehlt."
     },
     {
      "shop": "iTunes/Apple Music",
@@ -5722,7 +5722,7 @@
    "jahr": 1990,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 69,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -5731,7 +5731,8 @@
       "platz": 5
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -6627,7 +6628,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -6636,7 +6637,8 @@
       "platz": 8
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -6692,7 +6694,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -6701,7 +6703,8 @@
       "platz": 9
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -6793,7 +6796,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -6802,7 +6805,8 @@
       "platz": 12
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -6911,7 +6915,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -6920,7 +6924,8 @@
       "platz": 14
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -6969,7 +6974,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -6978,7 +6983,8 @@
       "platz": 15
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7021,7 +7027,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7030,7 +7036,8 @@
       "platz": 16
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7084,7 +7091,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 6,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7093,7 +7100,8 @@
       "platz": 17
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7137,7 +7145,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 9,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7146,7 +7154,8 @@
       "platz": 18
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7195,7 +7204,7 @@
    "jahr": 1991,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7204,7 +7213,8 @@
       "platz": 20
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7305,7 +7315,7 @@
    "jahr": 1992,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7314,7 +7324,8 @@
       "platz": 7
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7369,7 +7380,7 @@
    "jahr": 1992,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7378,7 +7389,8 @@
       "platz": 8
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7771,7 +7783,7 @@
    "jahr": 1992,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -7780,7 +7792,8 @@
       "platz": 16
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7950,15 +7963,16 @@
    "chart": {
     "land": "DE",
     "platz": 3,
-    "wochen": 28,
+    "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
-    "quelle": "https://www.offiziellecharts.de/charts/titel-details-2412",
     "jahrescharts": [
      {
       "jahr": 1992,
       "platz": 19
      }
     ],
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -7996,8 +8010,7 @@
     "https://www.offiziellecharts.de/charts/single-jahr/for-date-1992",
     "https://de.wikipedia.org/wiki/Stay_(Shakespears-Sister-Lied)",
     "https://en.wikipedia.org/wiki/Stay_(Shakespears_Sister_song)",
-    "https://en.wikipedia.org/wiki/Hormonally_Yours",
-    "https://www.offiziellecharts.de/charts/titel-details-2412"
+    "https://en.wikipedia.org/wiki/Hormonally_Yours"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-20"
@@ -8204,7 +8217,7 @@
     "titel": "One Love",
     "jahr": 1992,
     "label": "Cheiron / BMG",
-    "datum": "1992-05-04",
+    "datum": "1992-11-23",
     "hinweis": "Die Single „Sing Hallelujah“ folgte 1993."
    },
    "original_album": {
@@ -8241,7 +8254,7 @@
    "jahr": 1993,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -8250,7 +8263,8 @@
       "platz": 9
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -8381,12 +8395,11 @@
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "The Album",
+    "art": "Single",
+    "titel": "Life",
     "jahr": 1993,
     "label": "Coconut",
-    "datum": "1993-05-01",
-    "hinweis": "Die Single „Life“ folgte 1993."
+    "datum": "1993-07-30"
    },
    "original_album": {
     "titel": "The Album",
@@ -8396,8 +8409,14 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
+     "link": "https://music.apple.com/de/search?term=Haddaway%20Life",
+     "hinweis": "Original-Single (1993, Coconut). Suchlink – im Shop die Ausgabe des Hit-Interpreten aus dem Erscheinungsjahr wählen (Single/Maxi), keine Sampler."
+    },
+    {
+     "shop": "iTunes/Apple Music",
+     "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Haddaway%20The%20Album",
-     "hinweis": "Erschien zuerst auf dem Album „The Album“ (1993). Suchlink – Originalalbum wählen, keine Sammlung."
+     "hinweis": "Ursprüngliches Album „The Album“ (1993): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {
@@ -8483,7 +8502,7 @@
    "jahr": 1993,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -8492,7 +8511,8 @@
       "platz": 14
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -8541,7 +8561,7 @@
    "jahr": 1993,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -8550,7 +8570,8 @@
       "platz": 15
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -8654,7 +8675,7 @@
    "jahr": 1993,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 5,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -8663,7 +8684,8 @@
       "platz": 19
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -8712,7 +8734,7 @@
    "jahr": 1993,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 6,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -8721,7 +8743,8 @@
       "platz": 20
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -8956,11 +8979,12 @@
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
-    "art": "Single",
-    "titel": "Everybody",
-    "jahr": 1994,
+    "art": "Album",
+    "titel": "Dance with Me",
+    "jahr": 1993,
     "label": "Fresh",
-    "datum": "1994-05"
+    "datum": "1993-09-27",
+    "hinweis": "Die Single folgte 1994."
    },
    "original_album": {
     "titel": "Dance with Me",
@@ -8970,14 +8994,8 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=DJ%20BoBo%20Everybody",
-     "hinweis": "Original-Single (1994, Fresh). Suchlink – im Shop die Ausgabe des Hit-Interpreten aus dem Erscheinungsjahr wählen (Single/Maxi), keine Sampler."
-    },
-    {
-     "shop": "iTunes/Apple Music",
-     "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=DJ%20BoBo%20Dance%20with%20Me",
-     "hinweis": "Ursprüngliches Album „Dance with Me“ (1993): nächster Original-Weg, falls die Single digital fehlt."
+     "hinweis": "Erschien zuerst auf dem Album „Dance with Me“ (1993). Suchlink – Originalalbum wählen, keine Sammlung."
     }
    ],
    "video": {
@@ -9113,7 +9131,7 @@
    "jahr": 1994,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -9122,7 +9140,8 @@
       "platz": 17
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -9291,7 +9310,7 @@
    "jahr": 1995,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -9300,7 +9319,8 @@
       "platz": 6
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -9348,7 +9368,7 @@
    "jahr": 1995,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -9357,7 +9377,8 @@
       "platz": 10
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -9412,7 +9433,7 @@
    "jahr": 1995,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -9421,7 +9442,8 @@
       "platz": 14
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -9990,7 +10012,7 @@
    "jahr": 1996,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -9999,7 +10021,8 @@
       "platz": 18
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -10067,7 +10090,7 @@
     "datum": "1995-09-11"
    },
    "original_album": {
-    "titel": "international",
+    "titel": "Backstreet Boys",
     "jahr": 1996
    },
    "kaufen": [
@@ -10080,8 +10103,8 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=Backstreet%20Boys%20international",
-     "hinweis": "Ursprüngliches Album „international“ (1996): nächster Original-Weg, falls die Single digital fehlt."
+     "link": "https://music.apple.com/de/search?term=Backstreet%20Boys%20Backstreet%20Boys",
+     "hinweis": "Ursprüngliches Album „Backstreet Boys“ (1996): nächster Original-Weg, falls die Single digital fehlt."
     }
    ],
    "video": {
@@ -10424,7 +10447,7 @@
    "jahr": 1997,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -10433,7 +10456,8 @@
       "platz": 17
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -10477,7 +10501,7 @@
    "jahr": 1997,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 4,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -10486,7 +10510,8 @@
       "platz": 18
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -10534,7 +10559,7 @@
    "jahr": 1997,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 5,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -10543,7 +10568,8 @@
       "platz": 19
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -10650,7 +10676,7 @@
    "chart": {
     "land": "DE",
     "platz": 2,
-    "wochen": 26,
+    "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
      {
@@ -10658,6 +10684,8 @@
       "platz": 4
      }
     ],
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -10868,7 +10896,7 @@
    "jahr": 1998,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -10877,7 +10905,8 @@
       "platz": 10
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -11117,7 +11146,7 @@
     "titel": "The Velvet Rope",
     "jahr": 1997,
     "label": "Virgin",
-    "datum": "1997-10-06",
+    "datum": "1997-10-07",
     "hinweis": "Die Single „Together Again“ folgte 1997."
    },
    "original_album": {
@@ -11170,7 +11199,7 @@
     "titel": "Spiceworld",
     "jahr": 1997,
     "label": "Virgin",
-    "datum": "1997-11-03",
+    "datum": "1997-11-01",
     "hinweis": "Die Single „Viva Forever“ folgte 1998."
    },
    "original_album": {
@@ -11503,7 +11532,7 @@
    "jahr": 1999,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 3,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -11512,7 +11541,8 @@
       "platz": 11
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -11618,15 +11648,16 @@
    "chart": {
     "land": "DE",
     "platz": 3,
-    "wochen": 31,
+    "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
-    "quelle": "https://www.offiziellecharts.de/charts/titel-details-3811",
     "jahrescharts": [
      {
       "jahr": 1999,
       "platz": 15
      }
     ],
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {
@@ -11662,8 +11693,7 @@
    "quellen": [
     "https://www.offiziellecharts.de/charts/single-jahr/for-date-1999",
     "https://de.wikipedia.org/wiki/Narcotic",
-    "https://en.wikipedia.org/wiki/Narcotic_(Liquido_song)",
-    "https://www.offiziellecharts.de/charts/titel-details-3811"
+    "https://en.wikipedia.org/wiki/Narcotic_(Liquido_song)"
    ],
    "sicherheit": "geprüft",
    "auswahl": "DE Jahres-Top-20"
@@ -11778,7 +11808,7 @@
    "jahr": 1999,
    "chart": {
     "land": "DE",
-    "platz": null,
+    "platz": 2,
     "wochen": null,
     "liste": "Media Control (offizielle deutsche Single-Charts)",
     "jahrescharts": [
@@ -11787,7 +11817,8 @@
       "platz": 20
      }
     ],
-    "hinweis": "Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade. Wochenzahl in den Charts nicht geprüft.",
+    "platz_quelle": "Charttabelle der englischen Wikipedia (Germany)",
+    "hinweis": "Wochenzahl in den Charts nicht geprüft.",
     "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt; wochen_platz_1 = Wochen auf Platz 1"
    },
    "erstveroeffentlichung": {

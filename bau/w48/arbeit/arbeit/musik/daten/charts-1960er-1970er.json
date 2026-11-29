@@ -10,8 +10,8 @@
  ],
  "zahlen": {
   "lieder": 476,
-  "geprueft": 390,
-  "aus_wissen": 86
+  "geprueft": 388,
+  "aus_wissen": 88
  },
  "lieder": [
   {
@@ -2193,6 +2193,7 @@
     "titel": "Mexico",
     "jahr": 1961,
     "label": "Monument",
+    "datum": "1961-07",
     "b_seite": "Hot Spot"
    },
    "original_album": {
@@ -3057,9 +3058,9 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Hawaii Tattoo",
-    "jahr": 1964,
+    "jahr": 1962,
     "label": "Kapp",
-    "b_seite": "Tahiti Tamoire"
+    "hinweis": "Wikipedia nennt 1964 – das ist vermutlich eine spätere (z. B. US-)Ausgabe; weil das Lied 1962 schon in der deutschen Hitparade war, erschien es spätestens 1962."
    },
    "original_album": {
     "titel": "Hawaii Tattoo",
@@ -3070,7 +3071,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=The%20Waikiki%E2%80%99s%20Hawaii%20Tattoo",
-     "hinweis": "Erstveröffentlichung als Single (1964). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1962). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
@@ -3089,7 +3090,7 @@
     "https://de.wikipedia.org/wiki/Hawaii_Tattoo",
     "https://en.wikipedia.org/wiki/Hawaii_Tattoo"
    ],
-   "sicherheit": "geprüft",
+   "sicherheit": "aus_wissen",
    "auswahl": "DE Jahres-Top-10"
   },
   {
@@ -3271,7 +3272,7 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Ich kauf’ mir lieber einen Tirolerhut",
-    "jahr": 1969,
+    "jahr": 1962,
     "label": null
    },
    "original_album": null,
@@ -3280,7 +3281,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Billy%20Mo%20Ich%20kauf%E2%80%99%20mir%20lieber%20einen%20Tirolerhut",
-     "hinweis": "Erschien als Single (1969); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1962); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
@@ -5329,7 +5330,7 @@
     "titel": "Oh, Pretty Woman",
     "jahr": 1964,
     "label": "Monument",
-    "datum": "1964-08",
+    "datum": "1964-08-08",
     "b_seite": "Yo te Amo María"
    },
    "original_album": {
@@ -5638,7 +5639,7 @@
     "titel": "(I Can't Get No) Satisfaction",
     "jahr": 1965,
     "label": "London (US), Decca (UK)",
-    "datum": "1965-06-04",
+    "datum": "1965-05",
     "b_seite": "* \"The Under Assistant West Coast Promotion Man\" (US) / \"The Spider and the Fly\""
    },
    "original_album": null,
@@ -5993,7 +5994,7 @@
     "titel": "You've Lost That Lovin' Feelin'",
     "jahr": 1964,
     "label": "Philles",
-    "datum": "1964-11",
+    "datum": "1964-11-21",
     "b_seite": "There's a Woman"
    },
    "original_album": {
@@ -6142,7 +6143,7 @@
     "titel": "Help!",
     "jahr": 1965,
     "label": "Parlophone (UK), Capitol (US)",
-    "datum": "1965-07-23",
+    "datum": "1965-07-19",
     "b_seite": "I'm Down"
    },
    "original_album": {
@@ -6617,7 +6618,8 @@
     "art": "Single",
     "titel": "Ganz in Weiß",
     "jahr": 1965,
-    "label": "Polydor"
+    "label": "Polydor",
+    "datum": "1965-09"
    },
    "original_album": {
     "titel": "Roy Black",
@@ -7039,7 +7041,7 @@
     "titel": "Yellow Submarine",
     "jahr": 1966,
     "label": "Parlophone (UK), Capitol (US)",
-    "datum": "1966-08-05"
+    "datum": "1966-07-28"
    },
    "original_album": {
     "titel": "Revolver",
@@ -7315,11 +7317,12 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "If You Can Believe Your Eyes and Ears",
+    "art": "Single",
+    "titel": "Monday, Monday",
     "jahr": 1966,
     "label": "Dunhill",
-    "hinweis": "Album vor der Single (1966) erschienen."
+    "datum": "1966-02-28",
+    "b_seite": "\"Got a Feelin"
    },
    "original_album": {
     "titel": "If You Can Believe Your Eyes and Ears",
@@ -7330,21 +7333,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=The%20Mamas%20and%20the%20Papas%20If%20You%20Can%20Believe%20Your%20Eyes%20and%20Ears",
-     "hinweis": "Erstveröffentlichung: Album „If You Can Believe Your Eyes and Ears“ (1966). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=The%20Mamas%20and%20the%20Papas%20Monday%2C%20Monday",
+     "hinweis": "Erstveröffentlichung als Single (1966). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=The%20Mamas%20and%20the%20Papas%20Monday%2C%20Monday",
-     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+     "link": "https://music.apple.com/de/search?term=The%20Mamas%20and%20the%20Papas%20If%20You%20Can%20Believe%20Your%20Eyes%20and%20Ears",
+     "hinweis": "Ursprüngliches Album „If You Can Believe Your Eyes and Ears“ (1966)."
     }
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=sWGh92O9kxU",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1966, Höchstplatz 2. Zuerst erschien es auf dem Album „If You Can Believe Your Eyes and Ears“ (1966). Geschrieben von John Phillips.",
+   "hintergrund": "Platz 4 der deutschen Jahreshitparade 1966, Höchstplatz 2. Geschrieben von John Phillips.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29",
     "https://de.wikipedia.org/wiki/Monday,_Monday",
@@ -7548,11 +7551,11 @@
     "dauer": "4 Monate"
    },
    "erstveroeffentlichung": {
-    "art": "Single",
-    "titel": "Michelle",
+    "art": "Album",
+    "titel": "Rubber Soul",
     "jahr": 1965,
-    "label": "Parlophone",
-    "datum": "1965-12-03"
+    "label": "Parlophone, Capitol",
+    "hinweis": "Album vor der Single (1965) erschienen."
    },
    "original_album": {
     "titel": "Rubber Soul",
@@ -7563,21 +7566,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Michelle",
-     "hinweis": "Erstveröffentlichung als Single (1965). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Rubber%20Soul",
+     "hinweis": "Erstveröffentlichung: Album „Rubber Soul“ (1965). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Rubber%20Soul",
-     "hinweis": "Ursprüngliches Album „Rubber Soul“ (1965)."
+     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Michelle",
+     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=The%20Beatles%20Michelle",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1966, Höchstplatz 6. Geschrieben von Lennon–McCartney.",
+   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1966, Höchstplatz 6. Zuerst erschien es auf dem Album „Rubber Soul“ (1965). Geschrieben von Lennon–McCartney.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281966%29",
     "https://de.wikipedia.org/wiki/Michelle_(The-Beatles-Lied)",
@@ -7758,7 +7761,7 @@
     "titel": "The Ballad of the Green Berets",
     "jahr": 1966,
     "label": "RCA Victor",
-    "datum": "1966-01",
+    "datum": "1966-01-19",
     "b_seite": "Letter from Vietnam"
    },
    "original_album": {
@@ -7874,7 +7877,7 @@
     "titel": "I’m a Believer",
     "jahr": 1966,
     "label": "Colgems",
-    "datum": "1966-11",
+    "datum": "1966-11-21",
     "b_seite": "(I'm Not Your) Steppin' Stone"
    },
    "original_album": {
@@ -8290,7 +8293,7 @@
     "titel": "All You Need Is Love",
     "jahr": 1967,
     "label": "Parlophone, Capitol",
-    "datum": "1967-07-07",
+    "datum": "1967-06-30",
     "b_seite": "Baby, You're a Rich Man"
    },
    "original_album": {
@@ -8350,7 +8353,7 @@
     "titel": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
     "jahr": 1967,
     "label": "Ode 103 (US), Columbia 2757 (UK & Canada)",
-    "datum": "1967-05-13",
+    "datum": "1967-05-04",
     "b_seite": "What's the Difference"
    },
    "original_album": {
@@ -8565,7 +8568,7 @@
     "titel": "The Letter",
     "jahr": 1967,
     "label": "Mala",
-    "datum": "1967-08",
+    "datum": "1967-07",
     "b_seite": "Happy Times"
    },
    "original_album": {
@@ -9574,7 +9577,7 @@
     "titel": "Delilah",
     "jahr": 1968,
     "label": "Decca (UK, Ireland), Parrot (North America)",
-    "datum": "1968-02",
+    "datum": "1968-02-23",
     "b_seite": "\"Smile\""
    },
    "original_album": {
@@ -9911,7 +9914,7 @@
     "titel": "Those Were the Days",
     "jahr": 1968,
     "label": "Apple",
-    "datum": "1968-08-30",
+    "datum": "1968-08-26",
     "b_seite": "Turn! Turn! Turn!"
    },
    "original_album": {
@@ -10332,7 +10335,7 @@
     "titel": "Sunshine of Your Love",
     "jahr": 1967,
     "label": "Reaction, Polydor (UK), Atco (US)",
-    "datum": "1967-11",
+    "datum": "1967-11-02",
     "b_seite": "SWLABR"
    },
    "original_album": {
@@ -11064,7 +11067,7 @@
     "titel": "The Israelites",
     "jahr": 1968,
     "label": "Pyramid - PYR 6058 (UK), Uni 55129 (USA)",
-    "datum": "1968-12",
+    "datum": "1968-10",
     "b_seite": "\"My Precious World (The Man)\" by Beverley's All Stars"
    },
    "original_album": {
@@ -11369,7 +11372,7 @@
     "titel": "Sugar, Sugar",
     "jahr": 1969,
     "label": "Calendar, Kirshner",
-    "datum": "1969-05-24",
+    "datum": "1969-05-19",
     "b_seite": "Melody Hill",
     "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
@@ -11427,11 +11430,11 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "Abbey Road",
+    "art": "Single",
+    "titel": "Come Together / Something",
     "jahr": 1969,
     "label": "Apple",
-    "hinweis": "Album vor der Single (1969) erschienen."
+    "datum": "1969-09-26"
    },
    "original_album": {
     "titel": "Abbey Road",
@@ -11442,21 +11445,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Abbey%20Road",
-     "hinweis": "Erstveröffentlichung: Album „Abbey Road“ (1969). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Come%20Together%20/%20Something",
+     "hinweis": "Erstveröffentlichung als Single (1969). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Come%20Together%20/%20Something",
-     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+     "link": "https://music.apple.com/de/search?term=The%20Beatles%20Abbey%20Road",
+     "hinweis": "Ursprüngliches Album „Abbey Road“ (1969)."
     }
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=45cYwDMibGo",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Ab Dezember 1969 Nummer 1 in Deutschland, insgesamt etwa 2 Wochen an der Spitze. Zuerst erschien es auf dem Album „Abbey Road“ (1969). Geschrieben von Lennon–McCartney.",
+   "hintergrund": "Ab Dezember 1969 Nummer 1 in Deutschland, insgesamt etwa 2 Wochen an der Spitze. Geschrieben von Lennon–McCartney.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281969%29",
     "https://de.wikipedia.org/wiki/Come_Together",
@@ -11695,7 +11698,7 @@
     "titel": "Honky Tonk Women",
     "jahr": 1969,
     "label": "Decca (UK), London (US)",
-    "datum": "1969-07",
+    "datum": "1969-07-04",
     "b_seite": "You Can't Always Get What You Want"
    },
    "original_album": null,
@@ -12256,11 +12259,12 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "Led Zeppelin II",
+    "art": "Single",
+    "titel": "Whole Lotta Love",
     "jahr": 1969,
     "label": "Atlantic",
-    "hinweis": "Album vor der Single (1969) erschienen."
+    "datum": "1969-10-22",
+    "b_seite": "Living Loving Maid (She's Just a Woman)"
    },
    "original_album": {
     "titel": "Led Zeppelin II",
@@ -12271,21 +12275,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Led%20Zeppelin%20Led%20Zeppelin%20II",
-     "hinweis": "Erstveröffentlichung: Album „Led Zeppelin II“ (1969). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=Led%20Zeppelin%20Whole%20Lotta%20Love",
+     "hinweis": "Erstveröffentlichung als Single (1969). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=Led%20Zeppelin%20Whole%20Lotta%20Love",
-     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+     "link": "https://music.apple.com/de/search?term=Led%20Zeppelin%20Led%20Zeppelin%20II",
+     "hinweis": "Ursprüngliches Album „Led Zeppelin II“ (1969)."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Led%20Zeppelin%20Whole%20Lotta%20Love",
     "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Ab März 1970 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze. Zuerst erschien es auf dem Album „Led Zeppelin II“ (1969). Geschrieben von *John Bonham, Willie Dixon, John Paul Jones, Jimmy Page, Robert Plant.",
+   "hintergrund": "Ab März 1970 Nummer 1 in Deutschland, insgesamt etwa 9 Wochen an der Spitze. Geschrieben von *John Bonham, Willie Dixon, John Paul Jones, Jimmy Page, Robert Plant.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281970%29",
     "https://de.wikipedia.org/wiki/Whole_Lotta_Love",
@@ -12630,7 +12634,7 @@
     "titel": "In the Summertime",
     "jahr": 1970,
     "label": "Dawn",
-    "datum": "1970-06",
+    "datum": "1970-05-22",
     "b_seite": "Mighty Man"
    },
    "original_album": {
@@ -12978,7 +12982,7 @@
     "titel": "Raindrops Keep Fallin' on My Head",
     "jahr": 1969,
     "label": "Scepter",
-    "datum": "1969-10",
+    "datum": "1969-10-14",
     "b_seite": "Never Had It So Good"
    },
    "original_album": {
@@ -13036,7 +13040,7 @@
     "titel": "War",
     "jahr": 1970,
     "label": "Gordy (Gordy 7101)",
-    "datum": "1970-06-10",
+    "datum": "1970-03-06",
     "b_seite": "He Who Picks a Rose"
    },
    "original_album": {
@@ -13214,11 +13218,12 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "Bridge over Troubled Water",
+    "art": "Single",
+    "titel": "Cecilia",
     "jahr": 1970,
     "label": "Columbia",
-    "hinweis": "Album vor der Single (1970) erschienen."
+    "datum": "1970-01-26",
+    "b_seite": "The Only Living Boy in New York"
    },
    "original_album": {
     "titel": "Bridge over Troubled Water",
@@ -13229,21 +13234,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Simon%20%26%20Garfunkel%20Bridge%20over%20Troubled%20Water",
-     "hinweis": "Erstveröffentlichung: Album „Bridge over Troubled Water“ (1970). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=Simon%20%26%20Garfunkel%20Cecilia",
+     "hinweis": "Erstveröffentlichung als Single (1970). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=Simon%20%26%20Garfunkel%20Cecilia",
-     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+     "link": "https://music.apple.com/de/search?term=Simon%20%26%20Garfunkel%20Bridge%20over%20Troubled%20Water",
+     "hinweis": "Ursprüngliches Album „Bridge over Troubled Water“ (1970)."
     }
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=e5uei2AFEaQ",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1970, Höchstplatz 2. Zuerst erschien es auf dem Album „Bridge over Troubled Water“ (1970). Geschrieben von Paul Simon.",
+   "hintergrund": "Platz 7 der deutschen Jahreshitparade 1970, Höchstplatz 2. Geschrieben von Paul Simon.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281970%29",
     "https://de.wikipedia.org/wiki/Cecilia_(Lied)",
@@ -14484,11 +14489,12 @@
     "jahr": 1971
    },
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "Poems, Prayers & Promises",
+    "art": "Single",
+    "titel": "Take Me Home, Country Roads",
     "jahr": 1971,
-    "label": "RCA Victor",
-    "hinweis": "Album vor der Single (1971) erschienen."
+    "label": "RCA",
+    "datum": "1971-03-26",
+    "b_seite": "Poems, Prayers and Promises"
    },
    "original_album": {
     "titel": "Poems, Prayers & Promises",
@@ -14499,21 +14505,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=John%20Denver%20Poems%2C%20Prayers%20%26%20Promises",
-     "hinweis": "Erstveröffentlichung: Album „Poems, Prayers & Promises“ (1971). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=John%20Denver%20Take%20Me%20Home%2C%20Country%20Roads",
+     "hinweis": "Erstveröffentlichung als Single (1971). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=John%20Denver%20Take%20Me%20Home%2C%20Country%20Roads",
-     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+     "link": "https://music.apple.com/de/search?term=John%20Denver%20Poems%2C%20Prayers%20%26%20Promises",
+     "hinweis": "Ursprüngliches Album „Poems, Prayers & Promises“ (1971)."
     }
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=1vrEljMfXYo",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Platz 8 der US-Jahresbestenliste 1971 (Höchstplatz 2 der Hot 100). Zuerst erschien es auf dem Album „Poems, Prayers & Promises“ (1971). Geschrieben von *Bill Danoff, Taffy Nivert, John Denver.",
+   "hintergrund": "Platz 8 der US-Jahresbestenliste 1971 (Höchstplatz 2 der Hot 100). Geschrieben von *Bill Danoff, Taffy Nivert, John Denver.",
    "quellen": [
     "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1971",
     "https://de.wikipedia.org/wiki/Take_Me_Home,_Country_Roads",
@@ -15634,7 +15640,7 @@
     "titel": "American Pie",
     "jahr": 1971,
     "label": "United Artists",
-    "datum": "1971-10",
+    "datum": "1971-10-24",
     "b_seite": "* \"Empty Chairs\" (promo) / \"American Pie part 2\" (first release)"
    },
    "original_album": {
@@ -15899,7 +15905,7 @@
     "titel": "Lean on Me",
     "jahr": 1972,
     "label": "Sussex",
-    "datum": "1972-04-21",
+    "datum": "1972-03",
     "b_seite": "Better Off Dead"
    },
    "original_album": {
@@ -16516,6 +16522,7 @@
     "titel": "Goodbye, My Love, Goodbye",
     "jahr": 1973,
     "label": "Philips",
+    "datum": "1973-02",
     "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
    "original_album": {
@@ -16580,6 +16587,7 @@
     "titel": "Can the Can",
     "jahr": 1973,
     "label": "RAK",
+    "datum": "1973-04-27",
     "b_seite": "Ain't Ya Something Honey"
    },
    "original_album": {
@@ -17976,7 +17984,7 @@
     "titel": "Rock Your Baby",
     "jahr": 1974,
     "label": "TK, Jay Boy (UK)",
-    "datum": "1974-05",
+    "datum": "1974-03",
     "b_seite": "Rock Your Baby (Part 2)"
    },
    "original_album": {
@@ -18033,7 +18041,7 @@
     "titel": "Kung Fu Fighting",
     "jahr": 1974,
     "label": "Pye (UK and Canada), 20th Century Fox (US), Astor (Australia)",
-    "datum": "1974-08",
+    "datum": "1974-06-28",
     "b_seite": "Gamblin' Man"
    },
    "original_album": {
@@ -19075,6 +19083,7 @@
     "titel": "Paloma Blanca",
     "jahr": 1975,
     "label": "Negram, Warner Bros.",
+    "datum": "1975-03",
     "b_seite": "Dreamboat"
    },
    "original_album": {
@@ -19387,7 +19396,7 @@
     "titel": "Rhinestone Cowboy",
     "jahr": 1975,
     "label": "Capitol",
-    "datum": "1975-05-26",
+    "datum": "1975-05-12",
     "b_seite": "Lovelight"
    },
    "original_album": {
@@ -19447,7 +19456,7 @@
     "titel": "Philadelphia Freedom",
     "jahr": 1975,
     "label": "MCA, DJM",
-    "datum": "1975-02-28",
+    "datum": "1975-02-24",
     "b_seite": "\"I Saw Her Standing There\" (live with John Lennon)"
    },
    "original_album": {
@@ -20341,7 +20350,7 @@
     "titel": "Fernando",
     "jahr": 1976,
     "label": "Polar",
-    "datum": "1976-03-12",
+    "datum": "1976-03-03",
     "b_seite": "Hey, Hey Helen"
    },
    "original_album": null,
@@ -20639,7 +20648,7 @@
     "titel": "Jeans On",
     "jahr": 1976,
     "label": "Chrysalis",
-    "datum": "1976-10",
+    "datum": "1976-06-28",
     "b_seite": "Sleepy Serena"
    },
    "original_album": {
@@ -20861,7 +20870,7 @@
     "titel": "Don't Go Breaking My Heart",
     "jahr": 1976,
     "label": "Rocket (UK), MCA (US)",
-    "datum": "1976-06-25",
+    "datum": "1976-06-21",
     "b_seite": "Snow Queen"
    },
    "original_album": null,
@@ -21852,7 +21861,7 @@
     "titel": "Ma Baker",
     "jahr": 1977,
     "label": "Hansa",
-    "datum": "1977-05",
+    "datum": "1977-05-02",
     "b_seite": "\"Still I'm Sad\""
    },
    "original_album": {
@@ -22667,7 +22676,7 @@
     "titel": "Lost in France",
     "jahr": 1976,
     "label": "RCA Victor",
-    "datum": "1976-09",
+    "datum": "1976-09-17",
     "b_seite": "Baby I Remember You"
    },
    "original_album": {
@@ -23412,11 +23421,12 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Album",
-    "titel": "Cruisin'",
+    "art": "Single",
+    "titel": "Y.M.C.A.",
     "jahr": 1978,
     "label": "Casablanca",
-    "hinweis": "Album vor der Single (1978) erschienen."
+    "datum": "1978-09-25",
+    "b_seite": "The Women"
    },
    "original_album": {
     "titel": "Cruisin'",
@@ -23427,21 +23437,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Village%20People%20Cruisin%27",
-     "hinweis": "Erstveröffentlichung: Album „Cruisin'“ (1978). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=Village%20People%20Y.M.C.A.",
+     "hinweis": "Erstveröffentlichung als Single (1978). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=Village%20People%20Y.M.C.A.",
-     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
+     "link": "https://music.apple.com/de/search?term=Village%20People%20Cruisin%27",
+     "hinweis": "Ursprüngliches Album „Cruisin'“ (1978)."
     }
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=CS9OO0S5w2k",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Ab Dezember 1978 Nummer 1 in Deutschland, insgesamt 11 Wochen an der Spitze. Zuerst erschien es auf dem Album „Cruisin'“ (1978). Geschrieben von * Jacques Morali, Victor Willis.",
+   "hintergrund": "Ab Dezember 1978 Nummer 1 in Deutschland, insgesamt 11 Wochen an der Spitze. Geschrieben von * Jacques Morali, Victor Willis.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281978%29",
     "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1979",
@@ -24050,8 +24060,9 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Hiroshima",
-    "jahr": 1971,
+    "jahr": 1970,
     "label": "Global, Atlantic",
+    "datum": "1970-09",
     "b_seite": "She Belongs to the Night"
    },
    "original_album": {
@@ -24063,7 +24074,7 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Wishful%20Thinking%20Hiroshima",
-     "hinweis": "Erstveröffentlichung als Single (1971). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung als Single (1970). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
@@ -24280,9 +24291,9 @@
    "erstveroeffentlichung": {
     "art": "Single",
     "titel": "Mary’s Boy Child / Oh My Lord",
-    "jahr": 1956,
+    "jahr": 1979,
     "label": null,
-    "datum": "1956-12"
+    "hinweis": "Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt."
    },
    "original_album": null,
    "kaufen": [
@@ -24290,12 +24301,12 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Boney%20M.%20Mary%E2%80%99s%20Boy%20Child%20/%20Oh%20My%20Lord",
-     "hinweis": "Erschien als Single (1956); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erschien als Single (1979); ein reguläres Album mit dem Lied ist nicht belegt. Digital oft nur auf späteren Sammlungen – dann ist das eine Compilation (Notlösung), möglichst eine Ausgabe des Interpreten selbst wählen. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Boney%20M.%20Mary%E2%80%99s%20Boy%20Child%20/%20Oh%20My%20Lord",
-    "hinweis": "Für die 60er gibt es selten offizielle Videos; oft Fernsehauftritte. Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
+    "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
    "hintergrund": "Coverversion: Das Lied stammt ursprünglich von Harry Belafonte („Mary's Boy Child“, 1956); bekannt gemacht hat es hier Boney M.. Ab Januar 1979 Nummer 1 in Deutschland, insgesamt 1 Woche an der Spitze.",
    "quellen": [
@@ -24303,7 +24314,7 @@
     "https://de.wikipedia.org/wiki/Mary%E2%80%99s_Boy_Child",
     "https://en.wikipedia.org/wiki/Mary%27s_Boy_Child"
    ],
-   "sicherheit": "geprüft",
+   "sicherheit": "aus_wissen",
    "auswahl": "DE Nr. 1"
   },
   {
@@ -24456,12 +24467,11 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Single",
+    "art": "Album",
     "titel": "Born to Be Alive",
     "jahr": 1978,
-    "label": "Aquarius (most European countries), Gem (UK), Philips (Japan), Columbia, CBS (elsewhere)",
-    "datum": "1978-11",
-    "b_seite": "\"I Give You Rendez-Vous\" (UK) / \"Born to Be Alive (Instrumental)\" (various Europ"
+    "label": "Aquarius Records (Fr), A-Tom-Mik (US), Columbia (US)",
+    "hinweis": "Album vor der Single (1978) erschienen."
    },
    "original_album": {
     "titel": "Born to Be Alive",
@@ -24473,20 +24483,20 @@
      "shop": "iTunes/Apple Music",
      "art": "original",
      "link": "https://music.apple.com/de/search?term=Patrick%20Hernandez%20Born%20to%20Be%20Alive",
-     "hinweis": "Erstveröffentlichung als Single (1978). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "hinweis": "Erstveröffentlichung: Album „Born to Be Alive“ (1978). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
      "link": "https://music.apple.com/de/search?term=Patrick%20Hernandez%20Born%20to%20Be%20Alive",
-     "hinweis": "Ursprüngliches Album „Born to Be Alive“ (1978)."
+     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
     }
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=9UaJAnnipkY",
     "hinweis": "Als offizielles Video/Promofilm im englischen Wikipedia-Artikel verlinkt."
    },
-   "hintergrund": "Ab Mai 1979 Nummer 1 in Deutschland, insgesamt 5 Wochen an der Spitze. Geschrieben von Patrick Hernandez.",
+   "hintergrund": "Ab Mai 1979 Nummer 1 in Deutschland, insgesamt 5 Wochen an der Spitze. Zuerst erschien es auf dem Album „Born to Be Alive“ (1978). Geschrieben von Patrick Hernandez.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281979%29",
     "https://de.wikipedia.org/wiki/Born_to_Be_Alive",
@@ -24582,12 +24592,11 @@
     }
    ],
    "erstveroeffentlichung": {
-    "art": "Single",
-    "titel": "So bist du",
+    "art": "Album",
+    "titel": "Steppenwolf",
     "jahr": 1979,
-    "label": null,
-    "datum": "1979-03",
-    "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
+    "label": "Telefunken",
+    "hinweis": "Album vor der Single (1979) erschienen."
    },
    "original_album": {
     "titel": "Steppenwolf",
@@ -24598,21 +24607,21 @@
     {
      "shop": "iTunes/Apple Music",
      "art": "original",
-     "link": "https://music.apple.com/de/search?term=Peter%20Maffay%20So%20bist%20du",
-     "hinweis": "Erstveröffentlichung als Single (1979). Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
+     "link": "https://music.apple.com/de/search?term=Peter%20Maffay%20Steppenwolf",
+     "hinweis": "Erstveröffentlichung: Album „Steppenwolf“ (1979). Im Suchergebnis dieses Album wählen, nicht „Best of“/„Greatest Hits“. Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt)."
     },
     {
      "shop": "iTunes/Apple Music",
      "art": "naechstes_original",
-     "link": "https://music.apple.com/de/search?term=Peter%20Maffay%20Steppenwolf",
-     "hinweis": "Ursprüngliches Album „Steppenwolf“ (1979)."
+     "link": "https://music.apple.com/de/search?term=Peter%20Maffay%20So%20bist%20du",
+     "hinweis": "Einzeltitel bzw. Single-Fassung, falls das Album nicht erhältlich ist."
     }
    ],
    "video": {
     "suchlink": "https://www.youtube.com/results?search_query=Peter%20Maffay%20So%20bist%20du",
     "hinweis": "Suchlink – Kanal des Künstlers oder der Plattenfirma bevorzugen."
    },
-   "hintergrund": "Ab Juli 1979 Nummer 1 in Deutschland, insgesamt 3 Wochen an der Spitze. Geschrieben von Peter Maffay, Bernd Meinunger.",
+   "hintergrund": "Ab Juli 1979 Nummer 1 in Deutschland, insgesamt 3 Wochen an der Spitze. Zuerst erschien es auf dem Album „Steppenwolf“ (1979). Geschrieben von Peter Maffay, Bernd Meinunger.",
    "quellen": [
     "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_%281979%29",
     "https://de.wikipedia.org/wiki/So_bist_du",
@@ -25150,7 +25159,7 @@
     "titel": "I Will Survive",
     "jahr": 1978,
     "label": "Polydor",
-    "datum": "1978-10-23"
+    "datum": "1978-08-30"
    },
    "original_album": {
     "titel": "Love Tracks",
@@ -25209,7 +25218,7 @@
     "titel": "Hot Stuff",
     "jahr": 1979,
     "label": "Casablanca",
-    "datum": "1979-04-13",
+    "datum": "1979-04-04",
     "b_seite": "Journey to the Centre of Your Heart"
    },
    "original_album": {
@@ -25323,6 +25332,7 @@
     "titel": "Moskau",
     "jahr": 1979,
     "label": "BMG",
+    "datum": "1979-06",
     "b_seite": "Rocking Son of Dschinghis Khan",
     "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },
@@ -25383,6 +25393,7 @@
     "titel": "Ring My Bell",
     "jahr": 1979,
     "label": "Juana (through TK)",
+    "datum": "1979-04-13",
     "b_seite": "\"If I Could Feel That Old Feeling Again\"",
     "hinweis": "Single und Album im selben Jahr – Reihenfolge laut Quellen nicht eindeutig."
    },

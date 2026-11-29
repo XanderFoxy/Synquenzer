@@ -1,7 +1,7 @@
 # Fortschritt: gral-buecher Recherche Weltliteratur
 - Ziel: arbeit/gral/daten/buecher-weltliteratur.json (nur diese Datei)
-- [x] Format musik-hardware.json/kueche.json angesehen: {bereich, stand, hinweise[], kategorien[{id,name,warum_wichtig,gral{produkt,hersteller,preis_ca_eur,preis_hinweis,warum,einzigartig{was_nur_er_kann,gegenueber,beleg},links}, preis_leistung, geheimtipp{..,worauf_die_leute_schwoeren}, alternativen, worauf_achten, vermeiden, quellen, sicherheit, neu_pruefen}]}
-- curl ins Netz gesperrt (403 Proxy) -> nur WebSearch/WebFetch
-- Notizen/Bausteine: arbeit/gral/notizen/weltlit/ (funde.md, bau_*.py)
-- Geplante 17 Kategorien: epos-antike(Homer Odyssee), mittelalter(Dante), drama(Hamlet), lyrik(Baudelaire), roman-anfaenge(Don Quijote), roman-19jh(Madame Bovary), russisch(Anna Karenina), moderne(Ulysses), lateinamerika(Hundert Jahre Einsamkeit), china(Traum der roten Kammer), japan(Genji), indien(Mahabharata), afrika(Achebe), arabisch(1001 Nacht), sf-dystopie(1984), fantasy(Herr der Ringe), kinderbuch(Kleiner Prinz)
-- Nächster Schritt: Recherche Belege (Kanonlisten, gemeinfreie URLs)
+- [x] Format angesehen (musik-hardware/kueche: bereich, stand, hinweise[], kategorien[...])
+- [x] Recherche fast fertig: alle Belege in arbeit/gral/notizen/weltlit/funde.md (Kanonlisten, Ausgaben, gemeinfreie URLs)
+- Netz: curl/WebFetch gesperrt -> nur WebSearch; Bilder (Commons) nicht prüfbar -> weglassen
+- 17 Kategorien: epos-antike(Odyssee/Gilgamesch), mittelalter(Dante/Njáls saga), drama(Hamlet/Calderón), lyrik(Baudelaire/Enzensberger Museum), roman-anfaenge(Don Quijote/Tristram Shandy), roman-19jh(Bovary/Middlemarch), russisch(Anna Karenina/Oblomow), moderne(Ulysses/Svevo), lateinamerika(HJE/Pedro Páramo), china(Rote Kammer/Lu Xun), japan(Genji/Kopfkissenbuch), indien(Mahabharata/Shakuntala), afrika(Achebe/Mariama Bâ), arabisch(1001 Nacht/Tayeb Salih), sf-dystopie(1984/Samjatin Wir), fantasy(HdR/Erdsee), kinderbuch(Kleiner Prinz/Mumins)
+- Nächster Schritt: Bau-Skript in Teilen schreiben: notizen/weltlit/bau_teil1.py (Kat 1-6), bau_teil2.py (7-12), bau_teil3.py (13-17), bau.py fügt zusammen -> daten/buecher-weltliteratur.json
