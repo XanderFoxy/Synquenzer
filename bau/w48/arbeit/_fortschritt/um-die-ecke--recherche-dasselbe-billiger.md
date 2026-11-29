@@ -7,3 +7,4 @@
 - Preis-Lücken recherchiert (quellen.md „Nachträge 2. Lauf“). Nächster Schritt: Bausteine b1_putzen.json ... b7_irrtuemer.json schreiben, dann bau-dasselbe-billiger.py.
 - b1_putzen.json fertig (db01–db07). zeit = aktive Arbeitszeit (Schätzung).
 - b2_bad_garten.json fertig (db08–db11).
+- b3_basteln.json fertig (db12–db16).

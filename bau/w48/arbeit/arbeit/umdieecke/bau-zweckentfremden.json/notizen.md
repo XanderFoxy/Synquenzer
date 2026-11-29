@@ -40,3 +40,7 @@
 - Tonkegel für Flaschen: 4er ca. 10-15 € (Hornbach 14,99; Relaxdays 9,99) https://www.hornbach.de/p/topfpflanzenbewaesserung-hydro-wine-4-stk-tonkegel-fuer-wein-pet-flaschen/12421685/
 - Tortenbodenschneider Draht: ca. 5-25 € (Kaufland 11,99-13,64) https://www.vergleich.org/tortenschneider/
 - AAA->AA-Adapter: ca. 2-16 € je nach Set
+- Silbertauchbad: 375 ml ~5,49 € (Rossmann), 150-200 ml 8-12 €; Putztuch 4-5 € https://www.vergleich.org/silberbad/
+- Schraubenausdreher-Set 5-tlg: ab ca. 10 € (Hornbach), Marken 20-35 €
+- Trocknerbälle 2er: 3,49 € (Rossmann Eigenmarke) bis ~9 € https://www.vergleich.org/trocknerbaelle/
+- Möbel-Reparaturset Wachs/Marker: ca. 10-30 € https://www.testberichte.de/testsieger/level3_farben_lacke_und_kleber_holz_wachs_220.html
