@@ -15,6 +15,7 @@ kd=json.load(open('kand_de.json')); ke=json.load(open('kand_en.json'))
 MAN_T=json.load(open('titel_manuell.json')) if os.path.exists('titel_manuell.json') else {}
 def artmatch(a_ours, a_box):
     a_ours=a_ours.replace('P!nk','Pink').replace('Ke$ha','Kesha'); a_box=(a_box or '').replace('P!nk','Pink')
+    a_ours=re.split(r'\s+(?:feat\.|featuring|ft\.|vs\.|with|x|presents)\s+',a_ours)[0]
     t=[x for x in W.norm(a_ours).split() if x not in ('the','feat','and','vs','with','und','x') and len(x)>1]
     b=W.norm(a_box)
     if not b: return False
@@ -68,7 +69,8 @@ def de_info(nr, l):
         n,named,pos=W.split_params(b)
         if not pos or pos[0].strip() not in ('DEU-S','DEU'): continue
         nums=[x for x in pos[1:] if re.match(r'^\d+$',x.strip())]
-        charts.append({'jahr':named.get('jahr'),'nums':[int(x) for x in nums],'ctx':W.plain(wt[max(0,s-1500):s])[-200:]})
+        hs=re.findall(r'\n=+\s*([^=\n]+?)\s*=+',wt[:s])
+        charts.append({'jahr':named.get('jahr'),'nums':[int(x) for x in nums],'ctx':W.plain(wt[max(0,s-1500):s])[-200:],'sec':' / '.join(hs[-2:])})
     r['charts']=charts
     m=re.search(r"^'''.*?(?:\n|$)",wt,re.M); r['einleitung']=W.plain(m.group(0))[:600] if m else ''
     return r

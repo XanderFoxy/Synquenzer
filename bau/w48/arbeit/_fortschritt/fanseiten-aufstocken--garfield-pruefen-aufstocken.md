@@ -18,3 +18,6 @@ Start 29.11. Arbeitsordner: scratchpad/arbeit/fanseiten (nur dort arbeiten).
 - 29.11. 90 gemeinfreie Strips gefunden (recherche-garfield/pruefung-2911/jon-strips.json). kern: Blocktyp 'streifen' (Blätterer, lädt nur 1 Bild), Fehler-Kette alt→alt2. fs_hilfe.commons_bild: src = API-Vorschau (thumb.wikimedia.org), alt = upload/thumb, alt2 = Original (≤1700px); gibt jetzt 5 Werte (alf/bimbambino-Adapter angepasst). bilder-info.json neu geholt.
 - adapter_garfield.py umgebaut (Bereich 'strips', Figuren-Filter/Links/Bild, Spiele nach Jahrzehnt + Neueste), baue.py: START.strip + preconnect thumb. Bau garfield OK: Fassung 1.0-d396b0b5, 15 Bereiche, 294 KB.
 - Nächster: Playwright-Prüfung, dann alle bauen
+- 29.11. Bugfix: Streifen-Daten hießen 'eintraege' → kollidierte mit Suchindex (Suche kaputt) → umbenannt in 'folge', Suchindex kennt strip/streifen. neu-test.js (recherche-garfield/pruefung-2911/) „alles gut“ (Start-Karte, Zufall, Blättern, Wunschtag, Filter, Suche Pooky/Kart 2/Stretch/Squeak, 3 Formate).
+- Spiele: „Sind alle dabei?“ + „Die neuesten Spiele“ jetzt ganz oben. ALF: LaMotta-Sterbedatum ergänzt (29.01.2014). Alle 4 Fanseiten neu gebaut, node --check ok.
+- Nächster: pruefe.js (alle Themen) laufen lassen, dann Bericht

@@ -48,6 +48,7 @@ TITEL_ERSATZ = [('Das MacGyver-Prinzip', 'Das Prinzip „aus dem, was da ist“'
 # Zeichnungen: Schlüsselwörter -> Motiv (Reihenfolge = Vorrang)
 MOTIVE = [
     ('pille', r'tablette|ibuprofen|paracetamol|medikament|generik|wirkstoff|apothek|schmerzmittel'), ('drucker', r'drucker|tinte|toner'),
+    ('silber', r'silber|alufolie|glanz'), ('kolben', r'experiment|chemie|zahnpasta|reaktion|vulkan'),
     ('stern', r'stern|plätzchen|platzchen|lebkuchen|advent'), ('kerze', r'kerze|kranz|lichterkette'),
     ('geschenk', r'geschenk|verpack|schleife'), ('baum', r'tanne|weihnachtsbaum|christbaum'),
     ('burger', r'burger|muffin'), ('waffel', r'waffel'), ('pommes', r'pommes|kartoffel|hash'),
@@ -57,11 +58,11 @@ MOTIVE = [
     ('glas', r'wasser|mineral|sprudel|flasche|shake|sirup|glas|mayo'), ('topf', r'topf|suppe|brühe|nudel|\breis\b|kochen'),
     ('pfanne', r'pfanne|pancake|pfannkuchen|toast|gyros'),
     ('tropfen', r'reinig|putz|spül|kalk|entkalk|seife|waschmittel|fleck'), ('schere', r'schere|messer|schneid|schärf'),
-    ('klammer', r'klammer|klemme|kabelhalter|büro'), ('silber', r'silber|alufolie|glanz'),
+    ('klammer', r'klammer|klemme|kabelhalter|büro'),
     ('kabel', r'kabel|usb|ladegerät|netzteil|stecker'), ('akku', r'akku|batterie|powerbank'),
     ('sonne', r'balkon|solar|sonne'), ('blitz', r'strom|watt|stromausfall|steckdose'),
     ('werkzeug', r'reparatur|reparier|schraub|kleber|kleben|flick'),
-    ('kolben', r'experiment|chemie|zahnpasta|reaktion|vulkan'), ('kristall', r'kristall|salz'),
+    ('kristall', r'kristall|salz'),
     ('magnet', r'magnet|kompass'), ('licht', r'licht|leucht|lampe|glüh'),
     ('handy', r'handy|sim|tarif|\bapp\b|apps|smartphone|nummer|anruf'), ('schloss', r'privat|daten|passwort|tracking|vpn|sperr'),
     ('muenze', r'abo|münze|guthaben|geld|preis|rabatt|gutschein|spiel'), ('lupe', r'cookie|kleingedruck|vertrag|kündig|kundig|banner'),

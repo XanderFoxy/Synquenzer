@@ -65,6 +65,9 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     platz=None; wochen=None
     if de:
         lines=[c for c in de['charts'] if len(c['nums'])>=2]
+        toks=[x for x in W.norm(haupt(b['interpret'])).split() if len(x)>2]
+        sm=[c for c in lines if toks and any(x in W.norm(c.get('sec','')) for x in toks)]
+        if sm: lines=sm+[c for c in lines if c not in sm]
         pick=None
         for c in lines:
             jy=W.year(c['jahr'] or '')
