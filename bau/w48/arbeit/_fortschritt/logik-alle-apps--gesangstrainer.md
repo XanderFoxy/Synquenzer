@@ -24,5 +24,7 @@ Stand: Analyse läuft (Basis 0.2.0, neu wird 0.2.1)
 - D Atem FERTIG: bewertung.js Ruhe-Boden aus Halten+Einzähler (nicht Einatmen), Halten-Luft nur Hinweis, ehrliche Texte; trainer.js Untertitel je Phase ('Stille ist hier richtig' / 'misst dein sss'), Pegel-Linie nur in Ausatem-Feldern, Titel 'Kein „sss“ gehört', Chip 'kein „sss“'. Test werkzeug/logik/atem-test.mjs: leises sss -52 dB alt ungültig → neu 100 %.
 - E Knöpfe: werkzeug/logik/knoepfe.cjs – 199 Knöpfe, 76 Links auf 15 Seiten: alle mit Wirkung (Auffällige geprüft = Testartefakte: Datei-Labels, confirm, Index-Verschiebung nach Nachladen).
 - E Ruckler (werkzeug/logik/ruckler.cjs, CPU 4×): vorher 9 Long Tasks (max 128 ms), Tipp-Antwort max 128 ms → nachher 3 Long Tasks (Seitenaufbau/Dekodieren), Tipp-Antwort max ~80–112 ms. Maßnahmen: trainer.js male() ruhige Ebene zwischengespeichert + Zeiger statt Suche + matchMedia einmal + Größe gemerkt (ResizeObserver) – male fiel von 172 ms aus dem Profil; takt.js Klicks vorgerechnet (1 Knoten statt 6); trainer.js dekodiere Mono-Abmischung im Audio-Faden.
+- Atem im Browser ok (Untertitel je Phase), Zeile-Mikro: nach Unterbrechung selbst neu verbunden (2. Strom live, 'du singst Ges3'), Pause-Fotos 428×926/926×428/760×1000 ohne Querscroll (fotos/l-pause-*.png). Alte Live-Anzeige wird bei Pause geleert. trainer.js importiert takt.js als Namensraum (robust bei altem Cache). .tr-start-box flex-wrap.
+- Regression fuehrung/mikro.cjs ok, keine Konsolenfehler.
 ## Nächster Schritt
-- Atem im Browser + Bildschirmfotos hochkant/quer/aufgeklappt (Pause-Zustand), Zeile-Mikro (ton.js) Unterbrechung, dann Bericht
+- Diff zur Sicherung zusammenstellen, Bericht (SubagentHandback)
