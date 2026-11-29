@@ -118,7 +118,7 @@ S('techno', 'Techno', 1985, 'Detroit (USA); ab 1990 vor allem Berlin und Frankfu
   [('Model 500', "No UFO's", 1985), ('Rhythim Is Rhythim', 'Strings of Life', 1987), ('Inner City', 'Big Fun', 1988)],
   [('Das Omen (Teil 1)', 'Mysterious Art', 1989), ('Das Boot', 'U 96', 1991), ('Somewhere over the Rainbow', 'Marusha', 1994), ('Hyper Hyper', 'Scooter', 1994),
    ("Tears Don't Lie", "Mark 'Oh", 1994), ('Sonic Empire', 'Members of Mayday', 1997), ('How Much Is the Fish?', 'Scooter', 1998), ('Nessaja', 'Scooter', 2002),
-   ('Vois sur ton chemin (Techno Mix)', 'Bennett', 2024)],
+   ],
   ['de:Techno', 'en:Techno']),
 
 S('gangsta_rap', 'Gangsta-Rap', 1986, 'Los Angeles (USA), auch Philadelphia', ['hip_hop', 'funk'],
@@ -198,7 +198,7 @@ S('deutschrap', 'Deutschrap', 1991, 'Deutschland (Heidelberg, Stuttgart, Hamburg
   [('Sie ist weg', 'Die Fantastischen Vier', 1995), ('Du liebst mich nicht', 'Sabrina Setlur', 1997), ('MfG', 'Die Fantastischen Vier', 1999),
    ('Lila Wolken', 'Marteria, Yasha & Miss Platnum', 2012), ('Whatever', 'Cro', 2013), ('Astronaut', 'Sido feat. Andreas Bourani', 2015),
    ('Was du Liebe nennst', 'Bausa', 2017), ('One Night Stand', 'Capital Bra', 2018), ('Roller', 'Apache 207', 2019), ('Vermissen', 'Juju feat. Henning May', 2019),
-   ('Sommergewitter', 'Pashanim', 2021), ('Wildberry Lillet', 'Nina Chuba', 2022), ('Friesenjung', 'Ski Aggu feat. Joost & Otto Waalkes', 2023)],
+   ('Sommergewitter', 'Pashanim', 2021), ('Wildberry Lillet', 'Nina Chuba', 2022)],
   ['de:Deutschsprachiger Hip-Hop', 'en:German hip-hop']),
 
 S('k_pop', 'K-Pop', 1992, 'Seoul, Südkorea', ['hip_hop', 'r_n_b', 'dance_pop', 'teen_pop'],

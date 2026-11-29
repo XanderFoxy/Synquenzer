@@ -206,4 +206,12 @@ S('hyperpop', 'Hyperpop', 2013, 'London (Großbritannien), später USA', ['elect
   [('360', 'Charli XCX', 2024)],
   ['de:Hyperpop', 'en:Hyperpop'],
   hinweis='Der Name setzte sich erst um 2019 über Streaming-Playlists durch.'),
+
+S('techno_rap', 'Techno-Rap und Techno-Remakes', 2022, 'Deutschland', ['techno', 'deutschrap', 'edm'],
+  'Bekannte Melodien – alte Hits, Filmlieder oder Schlager – werden auf schnelle, harte Techno-Beats gesetzt, oft mit Rap darüber. Über Kurzvideos verbreitet, landen solche Neufassungen auf Platz 1 der deutschen Charts.',
+  ['Musikproduktion am Laptop', 'harte, schnelle Techno-Bassdrum', 'beschleunigte Fassungen bekannter Lieder', 'Kurzvideo-Plattformen als Startrampe'],
+  [('Ski Aggu feat. Joost & Otto Waalkes', 'Friesenjung', 2023)],
+  [('Vois sur ton chemin (Techno Mix)', 'Bennett', 2023), ('Z0rnig (2024)', 'Ski Aggu', 2024)],
+  ['de:Ski Aggu', 'de:Vois sur ton chemin', 'de:Techno'],
+  hinweis='Ein junger Trend; ob er sich als eigener Stil hält, ist noch offen.'),
 ]

@@ -23,12 +23,12 @@
   "hinweis": "optional: Einordnung, weitere Wurzeln ohne eigenen Eintrag"
  },
  "zahlen": {
-  "stile": 101,
-  "kanten": 285,
-  "lieder": 870,
-  "davon_in_chart_dateien": 505,
+  "stile": 102,
+  "kanten": 288,
+  "lieder": 871,
+  "davon_in_chart_dateien": 506,
   "aeltester_stil": 1895,
-  "juengster_stil": 2013
+  "juengster_stil": 2022
  },
  "stile": [
   {
@@ -6828,21 +6828,13 @@
      "chart_jahr": 2002,
      "chart_land": "DE",
      "chart_datei": "charts-2000er-2020er.json"
-    },
-    {
-     "lied": "Vois sur ton chemin (Techno Mix)",
-     "interpret": "Bennett",
-     "jahr": 2023,
-     "chart_id": "h2024-467",
-     "chart_jahr": 2024,
-     "chart_land": "DE",
-     "chart_datei": "charts-2000er-2020er.json"
     }
    ],
    "weiterentwicklung": [
     "rave",
     "trance",
-    "electroclash"
+    "electroclash",
+    "techno_rap"
    ],
    "quellen": [
     {
@@ -8057,19 +8049,11 @@
      "chart_jahr": 2022,
      "chart_land": "DE",
      "chart_datei": "charts-2000er-2020er.json"
-    },
-    {
-     "lied": "Friesenjung",
-     "interpret": "Ski Aggu feat. Joost & Otto Waalkes",
-     "jahr": 2023,
-     "chart_id": "h2023-452",
-     "chart_jahr": 2023,
-     "chart_land": "DE",
-     "chart_datei": "charts-2000er-2020er.json"
     }
    ],
    "weiterentwicklung": [
-    "strassenrap"
+    "strassenrap",
+    "techno_rap"
    ],
    "quellen": [
     {
@@ -10065,7 +10049,8 @@
    ],
    "weiterentwicklung": [
     "hyperpop",
-    "tropical_house"
+    "tropical_house",
+    "techno_rap"
    ],
    "quellen": [
     {
@@ -10262,6 +10247,73 @@
      "url": "https://en.wikipedia.org/wiki/Tropical_house"
     }
    ]
+  },
+  {
+   "id": "techno_rap",
+   "name": "Techno-Rap und Techno-Remakes",
+   "entstanden": {
+    "jahr_von": 2022,
+    "ort": "Deutschland"
+   },
+   "wurzeln": [
+    "techno",
+    "deutschrap",
+    "edm"
+   ],
+   "was_neu_war": "Bekannte Melodien – alte Hits, Filmlieder oder Schlager – werden auf schnelle, harte Techno-Beats gesetzt, oft mit Rap darüber. Über Kurzvideos verbreitet, landen solche Neufassungen auf Platz 1 der deutschen Charts.",
+   "technik": [
+    "Musikproduktion am Laptop",
+    "harte, schnelle Techno-Bassdrum",
+    "beschleunigte Fassungen bekannter Lieder",
+    "Kurzvideo-Plattformen als Startrampe"
+   ],
+   "wegbereiter": [
+    {
+     "interpret": "Ski Aggu feat. Joost & Otto Waalkes",
+     "lied": "Friesenjung",
+     "jahr": 2023,
+     "chart_id": "h2023-452",
+     "chart_jahr": 2023,
+     "chart_land": "DE",
+     "chart_datei": "charts-2000er-2020er.json"
+    }
+   ],
+   "typische_hits": [
+    {
+     "lied": "Vois sur ton chemin (Techno Mix)",
+     "interpret": "Bennett",
+     "jahr": 2023,
+     "chart_id": "h2024-467",
+     "chart_jahr": 2024,
+     "chart_land": "DE",
+     "chart_datei": "charts-2000er-2020er.json"
+    },
+    {
+     "lied": "Z0rnig (2024)",
+     "interpret": "Ski Aggu",
+     "jahr": 2024,
+     "chart_id": "h2024-468",
+     "chart_jahr": 2024,
+     "chart_land": "DE",
+     "chart_datei": "charts-2000er-2020er.json"
+    }
+   ],
+   "weiterentwicklung": [],
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Ski Aggu",
+     "url": "https://de.wikipedia.org/wiki/Ski_Aggu"
+    },
+    {
+     "titel": "Wikipedia (de): Vois sur ton chemin",
+     "url": "https://de.wikipedia.org/wiki/Vois_sur_ton_chemin"
+    },
+    {
+     "titel": "Wikipedia (de): Techno",
+     "url": "https://de.wikipedia.org/wiki/Techno"
+    }
+   ],
+   "hinweis": "Ein junger Trend; ob er sich als eigener Stil hält, ist noch offen."
   }
  ]
 }
