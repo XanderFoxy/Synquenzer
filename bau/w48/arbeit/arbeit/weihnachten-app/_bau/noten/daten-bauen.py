@@ -6,7 +6,22 @@ import json, os, re
 HIER = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(os.path.dirname(HIER))
 def lies(p): return json.load(open(os.path.join(APP, p), encoding='utf-8'))
+# Interne Recherche-Notizen in Nutzer-Sprache bringen
+ERSETZEN = [
+    ('(siehe freie Noten der App)', '(siehe „Frei zum Spielen“)'),
+    ('Achtung, Sonderfall: In Deutschland seit 1.1.2015 frei – die App dürfte das Original also selbst setzen.', 'Sonderfall: In Deutschland seit 1.1.2015 frei, in den USA noch geschützt.'),
+    ('Die Melodie dürfte die App selbst frei setzen; Wilhouskys Text und Satz nicht.', 'Die ukrainische Melodie ist frei; Wilhouskys englischer Text und sein Satz sind geschützt.'),
+    (' in der Recherche nicht belegt', ' nicht belegt'), (' in der Recherche gefunden', ' gefunden'),
+]
+def saeubern(x):
+    if isinstance(x, str):
+        for a, b in ERSETZEN: x = x.replace(a, b)
+        return x
+    if isinstance(x, list): return [saeubern(y) for y in x]
+    if isinstance(x, dict): return {k: saeubern(v) for k, v in x.items()}
+    return x
 def schreib(p, d):
+    d = saeubern(d)
     with open(os.path.join(APP, p), 'w', encoding='utf-8') as f:
         json.dump(d, f, ensure_ascii=False, separators=(',', ':'))
     return os.path.getsize(os.path.join(APP, p))

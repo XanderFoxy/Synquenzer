@@ -51,3 +51,7 @@
 ## Goethe "Arbeit & Beruf" Übungen gratis (goethe.de/de/spr/ueb/aub.html)
 ## nachrichtenleicht (Deutschlandfunk): Einfache Sprache, täglicher Podcast Mo–Fr ~5 Min (ersetzt Wochen-Podcast), Artikel nachrichtenleicht.de (berlin.de politikportal); tagesschau in Einfacher Sprache seit Juni 2024 Mo–Fr, auch Audio-Podcast (tagesschau.de/einfache-sprache)
 ## Duolingo: Deutsch-Kurs Inhalte bis B2 (Duolingo Score 129) seit April 2026 (blog.duolingo.com/courses-teach-advanced-content, techcrunch 22.04.2026); Kritik: Kursabschluss ≠ B2-Fähigkeit
+## Super Easy German: A1–B1, langsamer, wöchentlich (Mittwoch), Untertitel DE+EN, gratis (easygerman.org, umich resources); Mitgliedschaft: strukturierter Lernpfad
+## grammis (IDS Mannheim): Grammatik-Informationssystem, LernGrammis frei verfügbar (grammis.ids-mannheim.de) – für Fortgeschrittene/Lehrkräfte
+## Deutsche Grammatik 2.0 (Mattmüller): Erklärungen online, Übungsbuch E-Book ~5,99 €, nur Teil der Übungen gratis
+## Language Reactor: Chrome-Erweiterung, gratis Doppel-Untertitel Netflix/YouTube; Pro ~5 $/Monat (Maschinenübersetzung, Wörter speichern); nur Desktop, kein iPhone
