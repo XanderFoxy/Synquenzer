@@ -10,7 +10,7 @@
 428x926 baum           "Display dunkel oder kaputt" ueberlauf=0 klein=0 inline-links=0
 428x926 fehler         "Kalte und gerissene Lötstellen" ueberlauf=0 klein=0 inline-links=0
 428x926 faelle         "Fallbeispiele" ueberlauf=0 klein=0 inline-links=0
-428x926 fall           "Arranger-Keyboard der 90er" ueberlauf=101 klein=0 inline-links=4
+428x926 fall           "Arranger-Keyboard der 90er" ueberlauf=0 klein=0 inline-links=4
 428x926 teile          "Ersatzteile & Werkzeug" ueberlauf=0 klein=0 inline-links=0
 428x926 sicher         "Sicher arbeiten" ueberlauf=0 klein=0 inline-links=0
 428x926 mehr           "Einstellungen" ueberlauf=0 klein=3 [{"t":"input:checkbox","txt":"","w":52,"h":32,"inline":false},{"t":"input:checkbox","txt":"","w":52,"h":32,"inline":false},{"t":"input:checkbox","txt":"","w":52,"h":32,"inline":false}] inline-links=0
@@ -46,7 +46,7 @@
 760x1000 teile          "Ersatzteile & Werkzeug" ueberlauf=0 klein=0 inline-links=0
 760x1000 sicher         "Sicher arbeiten" ueberlauf=0 klein=0 inline-links=0
 760x1000 mehr           "Einstellungen" ueberlauf=0 klein=3 [{"t":"input:checkbox","txt":"","w":52,"h":32,"inline":false},{"t":"input:checkbox","txt":"","w":52,"h":32,"inline":false},{"t":"input:checkbox","txt":"","w":52,"h":32,"inline":false}] inline-links=0
-Von null: gesperrt=46, Toast="Zuerst Lektion 1: Sicherheit.", Quiz="3 von 3 richtig", nach Neuladen Lektion 2: zu, Abzeichen Sicherheit an=true
+Von null: gesperrt=46, Toast="Zuerst Lektion 1: Sicherheit.", Quiz="3 von 3 richtig", nach Neuladen Lektion 2: offen aktuell, Abzeichen Sicherheit an=true
 Bewegung reduzieren: html.ruhig=true
 Baum geht-nicht-an: Tipp-Weg 5 Schritte bis "Steckverbindung war die Ursache", zurück -> "Stecker und Kabel"
 Baum display: Tipp-Weg 1 Schritte bis "Glas zerstört", zurück -> "Sichtprüfung"
@@ -56,6 +56,6 @@ Baum laufwerk: Tipp-Weg 1 Schritte bis "Diskette war das Problem", zurück -> "A
 Baum einstellungen: Tipp-Weg 2 Schritte bis "Pufferbatterie tauschen", zurück -> "Auslaufspuren"
 Baum wackelkontakt: Tipp-Weg 1 Schritte bis "Buchse oder Kabel", zurück -> "Auslöser finden"
 Assistent: 7 Bäume, 90 Knoten geöffnet, 52 Ergebnisse, längster Tipp-Weg 5
-Offline (Cache elektronik-werkstatt-ew-1.0.0 23): #/l/sicherheit-zuerst/ueben ok, #/hilfe/display ok, #/faelle ok, #/fall/arranger-display-bruch ok, #/teile ok, #/sicher ok, labor KAPUTT
+Offline (Cache elektronik-werkstatt-ew-1.0.0 23): #/l/sicherheit-zuerst/ueben ok, #/hilfe/display ok, #/faelle ok, #/fall/arranger-display-bruch ok, #/teile ok, #/sicher ok, labor ok
 
 FEHLER:

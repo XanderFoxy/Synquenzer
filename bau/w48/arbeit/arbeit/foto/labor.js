@@ -876,7 +876,8 @@ export function lichtformWerte(p) {
   const stil = LF_STILE[p.stil] || LF_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5), kal = klemme(zahl(p.kal, 1), 0, 3), m = p.mess || {};
   const eh = klemme(zahl(m.eHell, 0.6), 0.03, 0.97), diff = klemme(zahl(m.eBg, 0.45), 0.03, 0.97) - eh, k = klemme((diff - 0.05) / 0.25, 0, 1);
   const fuell = klemme(Math.log2(linear(0.62) / linear(eh)), 0, 1) * k * k * (3 - 2 * k) * stil.fuell;
-  return { stil, st, ev: stil.ev.slice(), gD: stil.gD.map((g) => g * kal), satt: stil.satt, kurve: stil.kurve, fuell };
+  const t = p.test || {};   // nur Messskripte: Teile einzeln abschalten
+  return { stil, st, ev: t.ohneLicht ? [0, 0, 0] : stil.ev.slice(), gD: stil.gD.map((g, i) => (t.ohneBand || (t.nurBand != null && t.nurBand !== i) ? 0 : g * kal)), satt: stil.satt, kurve: t.ohneLicht ? 0 : stil.kurve, fuell: t.ohneLicht ? 0 : fuell };
 }
 /** Geführter Filter einer Maske P mit der Helligkeit Lt als Führung (He et al.): Koeffizienten (ā, b̄) verkleinert. */
 function gfGefuehrt(g, Lt, P, rPx, eps) {

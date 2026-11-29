@@ -7,3 +7,7 @@ Start: 2026-11-29. Arbeitsordner: arbeit/umdieecke/buchlook/
 - Open-Library-API: ISBNs prüfen (Cover vorhanden?) -> buchlook/openlibrary-pruefung.json
 - Websuche Optik (Cover-Farben, Illustration Brenda Brown) -> buchlook/notizen-optik.md
 - dann vergleich.json, stil.md
+## Stand 2
+- Open Library gesperrt (Proxy) -> keine OL-Cover-Links, nur Suchlinks. Notiert.
+- Wikipedia-Rohtexte in buchlook/wiki/ ; Notizen in buchlook/notizen-optik.md
+- Nächster Schritt: 3-4 Websuchen (Innenseiten Worst-Case, Collins Gem Format, Life Hacks Cover), dann vergleich.json schreiben
