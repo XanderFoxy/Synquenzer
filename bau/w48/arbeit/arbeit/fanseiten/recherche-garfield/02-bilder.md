@@ -3,3 +3,11 @@
 - File:James_R._Davis.jpg | https://upload.wikimedia.org/wikipedia/commons/8/87/James_R._Davis.jpg | Ducky | CC BY 2.0 | 2010 (Jim Davis & David Choe)
 - File:Jim_davis_ball_state.jpg | https://upload.wikimedia.org/wikipedia/commons/1/15/Jim_davis_ball_state.jpg | Ball State University Jahrbuch 1967 | Public domain
 - File:Chris_Pratt_2018.jpg | https://upload.wikimedia.org/wikipedia/commons/9/99/Chris_Pratt_2018.jpg | Dick Thomas Johnson | CC BY 2.0 | 2018 Tokio
+- File:Lorenzo_and_Henrietta_Music_(cropped).jpg | https://upload.wikimedia.org/wikipedia/commons/d/d0/Lorenzo_and_Henrietta_Music_%28cropped%29.jpg | David Ouse (zenithcity.com) | Public domain | 1976 Lorenzo Music (Garfield-Stimme 1982-2001)
+- File:Bill_Murray_2014_Berlinale.jpg | https://upload.wikimedia.org/wikipedia/commons/4/44/Bill_Murray_2014_Berlinale.jpg | Siebbi | CC BY 3.0 | 2014
+- File:Hape_Kerkeling_2025.jpg | https://upload.wikimedia.org/wikipedia/commons/8/88/Hape_Kerkeling_2025.jpg | Amrei-Marie | CC BY-SA 4.0 | 2025
+- File:Thomas_Gottschalk.jpg | https://upload.wikimedia.org/wikipedia/commons/5/5b/Thomas_Gottschalk.jpg | Holger Weinandt | CC BY-SA 3.0 | 2005
+- File:Lamorne_Morris_by_Gage_Skidmore_(cropped).jpg | https://upload.wikimedia.org/wikipedia/commons/b/b1/Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg | Gage Skidmore | CC BY-SA 3.0 | 2022
+- File:Fairmount,_Indiana.jpg | https://upload.wikimedia.org/wikipedia/commons/3/3d/Fairmount%2C_Indiana.jpg | Chris Flook | CC BY-SA 4.0 | 2016
+- File:Frank_Welker_Headshot_2016.jpg | https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Welker_Headshot_2016.jpg | StartHereMarketing | CC BY-SA 4.0 | 2016 (Frank Welker: Garfield-Stimme ab 2008)
+- AUSGESCHLOSSEN: File:FirefighterGarfield.jpg (en-wiki, nicht frei: Derivat geschützter Statue, nur Fair Use). Statuen/Ballons = Derivate -> keine Commons-Bilder gefunden.
