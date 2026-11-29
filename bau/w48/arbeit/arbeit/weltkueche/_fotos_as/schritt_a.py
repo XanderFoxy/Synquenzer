@@ -5,7 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from api import api, STAT, W
 
 SPERRE = {'National dish', 'Nationalgericht', 'Lucien Olivier', 'Elena Molokhovets', 'Lucyna Ćwierczakiewiczowa',
-          'Crimean Karaites', 'Kvass'}
+          'Crimean Karaites', 'Kvass', 'Paradise Food Court', 'Vidyarthi Bhavan', 'Okryu-gwan', 'Ding Baozhen',
+          'Narrow-barred Spanish mackerel', 'Dungan people', 'Kampot pepper'}
 
 
 def aufloesen(lang, titel):

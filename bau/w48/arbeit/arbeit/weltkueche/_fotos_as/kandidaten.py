@@ -36,8 +36,16 @@ def stichwoerter(g):
     return out
 
 
+ALLG = {'Tsagaan Sar', 'Kimjang', 'Ilish', 'Dim sum', 'Korean barbecue', 'Thai curry', 'Sweet and sour', 'Pilaf',
+        'Chorba', 'Qutab', 'Boodog', 'Gundruk', 'Paneer', 'Chole bhature', 'Jjigae', 'Hot pot', 'Kimjang',
+        'Dosa (food)', 'Dosa', 'Manti (food)', 'Manti', 'Samsa (food)', 'Samsa', 'Dal', 'Dal (Gericht)', 'Laksa',
+        'Lumpia', 'Satay', 'Soto (food)', 'Beef noodle soup', 'Green papaya salad', 'Biryani', 'Appam', 'Adobo'}
+
+
 def generisch(titel):
-    t = falten(titel)
+    if titel in ALLG:
+        return True
+    t = falten(re.sub(r'\s*\((food|dish|gericht|speise)\)', '', titel, flags=re.I))
     return any(w in t for w in ('cuisine', 'kuche', 'cookery', 'food', 'gastronomy', 'list of', 'liste ', 'dish',
                                 'national', 'meze', 'sausages of', 'christmas', 'weihnacht', 'breakfast', 'fruhstuck'))
 

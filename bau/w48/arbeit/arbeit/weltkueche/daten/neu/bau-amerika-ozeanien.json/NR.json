@@ -1,0 +1,31 @@
+{
+"land": "Nauru", "iso2": "NR",
+"referenz": {
+ "name_des_gerichts": "Kokosfisch (Fisch mit Kokoskruste)",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt „coconut fish“ als Nationalgericht und beschreibt ihn als traditionelles Gericht aus rohem Fisch, oft Thun, in Kokosmilch. Der Eintrag ist vorhanden, zeigt aber eine gebratene Restaurantfassung – siehe Korrektur.",
+ "q": ["Nauruan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nauruan_cuisine", "ʻOta ʻika – Wikipedia (englisch), Abschnitt Names: Nauru = Coconut fish|https://en.wikipedia.org/wiki/%27Ota_%27ika"]
+},
+"korrekturen": [
+ {"gericht": "Kokosfisch (Fisch mit Kokoskruste)", "feld": "name / urrezept / zutaten / schritte", "alt": "Kokosfisch (Fisch mit Kokoskruste) – gebratener Fisch mit Kokospanade", "neu": "Kokosfisch (roher Fisch in Kokosmilch); Rezept: frischer Thun in Würfeln, kurz in Limettensaft mariniert, mit Kokosmilch, Zwiebel und Chili angemacht. Die gebratene Fassung höchstens als Variante unter „heute“ nennen.", "grund": "Laut englischer Wikipedia ist der traditionelle „coconut fish“ Naurus roher Fisch in Kokosmilch; die Seite zu ʻOta ʻika führt Naurus „Coconut fish“ ausdrücklich als Namen dieser Rohfisch-Familie. Der bisherige Eintrag räumt selbst ein, dass die Krustenfassung eher Restaurantküche ist und belastbare Quellen fehlen – so zeigt die App ein Gericht, das nicht das Nationalgericht ist.", "quelle": "https://en.wikipedia.org/wiki/Nauruan_cuisine"}
+],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Bananen-Kokos-Kuchen (Weihnachtskuchen)",
+ "original": "Banana and coconut Christmas cake",
+ "kurz": "Ein saftiger Rührkuchen aus reifen Bananen und Kokos – in Nauru, wo die meisten Menschen Christen sind, backt man ihn zu Weihnachten.",
+ "herkunft": "Die meisten Nauruer gehören der Nauru Congregational Church an. Laut englischer Wikipedia feiern sie Weihnachten mit Kuchen aus Bananen und Kokos; zu besonderen Anlässen gibt es außerdem Kokosmousse. Bananen und Kokospalmen wachsen auf der Insel, Mehl und Zucker werden wie die meisten Lebensmittel eingeführt, vor allem aus Australien. Ein festes Rezept ist nicht überliefert; die Fassung hier ist ein einfacher Hauskuchen nach dieser Beschreibung.",
+ "urrezept": "Zerdrückte reife Bananen, geriebene Kokosnuss oder Kokosraspeln, Mehl, Zucker, Eier und Fett werden zu einem Teig verrührt und gebacken.",
+ "heute": "Zu Weihnachten und Kirchenfesten; viele Familien backen ihn mit Kokosmilch statt Kuhmilch.",
+ "echt_tipps": ["Sehr reife Bananen mit braunen Flecken nehmen", "Kokosmilch statt Milch macht ihn saftiger", "Kokosraspeln kurz rösten für mehr Aroma", "Ein Teil der Raspeln oben aufstreuen"],
+ "bv": [],
+ "z": ["4|Stk|sehr reife Bananen", "120|g|weiche Butter oder Kokosöl", "150|g|Zucker", "2|Stk|Eier", "250|g|Weizenmehl", "2|TL|Backpulver", "1|Prise|Salz", "100|g|Kokosraspeln", "150|ml|Kokosmilch"],
+ "portionen": 12,
+ "schritte": ["Ofen auf 175 °C vorheizen, eine Kastenform fetten.", "Bananen zerdrücken. Butter und Zucker schaumig rühren, Eier einzeln unterrühren, dann die Bananen.", "Mehl, Backpulver, Salz und 80 g Kokosraspeln mischen und abwechselnd mit der Kokosmilch kurz unterrühren.", "Teig in die Form füllen und mit den restlichen Kokosraspeln bestreuen.", "50–55 Minuten backen, bis ein Holzstäbchen sauber herauskommt.", "In der Form abkühlen lassen und in Scheiben schneiden."],
+ "zeit_min": 75, "schwierigkeit": "leicht",
+ "q": ["Nauruan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Nauruan_cuisine"],
+ "wb": false, "wbg": "Nicht als eigenes Gericht über Nauru hinaus bekannt."
+}
+]
+}

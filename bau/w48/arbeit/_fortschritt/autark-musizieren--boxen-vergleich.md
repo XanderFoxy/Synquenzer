@@ -12,3 +12,4 @@ Notizen laufend: $S/arbeit/autark/daten/_notizen-boxen.md
 - Nächster: Preise DE, Gebrauchtpreise, CUBE Street II Laufzeit offiziell, Bose S1 Pro+ Eingänge, Straßenmusik-Regeln, dann JSON bauen (_bau_boxen.py)
 - NEU gefunden: Roland CUBE Street MINI (USB-C 5 V laden, 7 h, 10 W, XLR-Mic + Inst + BT) – in JSON aufnehmen (Mini-Cube-Kandidat Nr. 1)
 - Preise DE + RTINGS-Vergleichswerte gesammelt. RECHERCHE FERTIG. Nächster: _bau_boxen.py schreiben -> boxen.json, prüfen
+- Baustein 1 geschrieben: arbeit/autark/daten/_boxen_geraete.py (Gruppe klein_usb, 7 Geräte). Nächster: Baustein 2 (_boxen_geraete2.py: Cubes, Akku-PA, Netz/Studio)

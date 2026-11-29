@@ -87,7 +87,7 @@ def de_von(act):
         v=de_art.get(k)
         if v and v.get('wikitext') and not re.search(r'ist der Name folgender|\{\{\s*Begriffsklärung\s*\}\}',v['wikitext'][:4000]): return v
     return None
-out=[]; stat={'geprueft':0,'aus_wissen':0,'mit_datum':0,'ohne_hit':0,'vor80':0}
+out=[]; stat={'geprueft':0,'aus_wissen':0,'mit_datum':0,'ohne_chartbeleg':0,'vor80':0}
 for a in acts:
     name=a['name']; t=T[name]; e=en.get(name,{}); hs=hits.get(name,[])
     enw='' if e.get('fehlt') or e.get('disambig') else (en_art.get(en_t.get(name),{}) or {}).get('wikitext','')
@@ -143,7 +143,7 @@ for a in acts:
         dde=[h for h in hs if h['land']=='DE']
         if dde:
             eh={'titel':dde[0]['titel'],'jahr':dde[0]['jahr'],'jahr_art':'Chartjahr im Hit-Archiv','datum_einstieg':None,'hoechster_platz':None,'beleg':'Hit-Archiv-Chartdaten (Höchstplatz nicht geprüft)','unsicher':True}
-        stat['ohne_hit']+=1
+        stat['ohne_chartbeleg']+=1
     # Herkunft / aktiv seit / Stil
     dib={}
     for nm in ['Infobox Band','Infobox Musiker']:

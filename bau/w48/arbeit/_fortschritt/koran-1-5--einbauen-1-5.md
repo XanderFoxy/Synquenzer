@@ -18,5 +18,8 @@ Start: 2026-11-29
   [x] Suche mit suche-themen.json (gruppiert je Dossier, Stichwort-Boost, kurze Wörter = ganzes Wort), CSS (Anhang 1.5 in stil.css), bau.py index.zahlen stichworte/ueberschneidungen
   [x] Bau ok (koran15/bau3.log, SW koran-1.5-0fe3f333); test.cjs 111 ok, test-arabisch 150 ok, test-netz 90 ok (Logs koran15/test1.log, test-ar1.log, test-netz1.log)
   Zwischenstände: koran15/app.zwischen3.js, stil.zwischen1.css
+- [x] neuer Test werkzeug/test-nav.cjs (134 ok in 3 Formaten); Prüfbilder koran15/bilder (n*, m*) angesehen; Korrekturen: Kopf nennt Zielvers nach Kontext-Sprung (kontextBis), weg-zu/pfad ≥ 44 px, gelesen = Menge angesehener Abschnitte
+- [x] Endbau koran15/bau5.log: SW koran-1.5-c1917fe1, Privatsphäre ok; test 111 ok, test-arabisch 150 ok, test-netz 90 ok (final-*.log); test-nav läuft
 ## Nächster Schritt
-- neuer Test werkzeug/test-nav.cjs (Suche Schwein, Zurück-zu ±60 px, Pfadleiste, Browser-Zurück, Index, Überschneidungen, 3 Formate), Prüfbilder koran15/bilder
+- Bericht (alles fertig)
+## FERTIG (Bericht abgegeben)
