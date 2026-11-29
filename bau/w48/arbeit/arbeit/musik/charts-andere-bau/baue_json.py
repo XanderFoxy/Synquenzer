@@ -46,6 +46,11 @@ def album_jahr(r, lang_links):
         i = alb_info(a['wikitext'], lang)
         j, d = alle_daten(i.get('released'))
         if j: return j, a.get('url'), d
+        if lang == 'de' and a.get('ll'):
+            b = EN.get(a['ll'])
+            if b and b.get('wikitext'):
+                j, d = alle_daten(alb_info(b['wikitext'], 'en').get('released'))
+                if j: return j, b.get('url'), d
     return None, None, None
 def de_liste_url(j): return 'https://de.wikipedia.org/wiki/' + urllib.parse.quote(f'Liste der Nummer-eins-Hits in Deutschland ({j})'.replace(' ', '_'))
 def bb_url(j):
