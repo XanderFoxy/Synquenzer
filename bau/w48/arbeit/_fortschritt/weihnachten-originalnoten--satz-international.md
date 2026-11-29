@@ -23,3 +23,9 @@ Nächster Schritt: Quellen per WebFetch (Mutopia .ly, hymnary) testen
 - Liedtext nur wo Silbenverteilung sicher: tochter, hark, deck, wewish, jingle-Refrain. NICHT joy (Quelle widerspruechlich), first-noel.
 - Deck gegengeprueft mit Nottingham-ABC (roh/nottingham/..xmas.abc, "Nos Galan")
 Naechster Schritt: werkzeug/ly2.py (Parser) + satz.py (SATB-MusicXML)
+## Stand 5 (Werkzeuge)
+- _bau/original-int/werkzeug/: ly2.py (LilyPond-Leser, Akkorde, unfold nach relative-Aufloesung, \bezug-Reset), satz.py (SATB->Klavier MusicXML 4.0), quellen.py (Stimmen aus Wiki-Rohtext), probe.py, vergleich_hark.py
+- Hark: Sopran in en-wiki(IMSLP) und Mutopia identisch, Mittelstimmen weichen ab -> KEIN "Original" (Cummings 1856 unbelegt); Standard = en-wiki-SATB
+- Joy Mason: 20 Takte 2/4 geprueft (Tenor D3-D4, Bass Orgelpunkt D2 T.9-12)
+- Tochter Erstdruck: 16 Takte A+B geparst ok; Form A B A (A mit \bezug neu)
+Naechster Schritt: lieder_int.py + bauen_int.py schreiben, bauen
