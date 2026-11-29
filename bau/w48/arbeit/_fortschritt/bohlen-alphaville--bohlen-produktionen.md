@@ -36,3 +36,7 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 ## Stand 8
 - werkzeug/alben.py -> teil-alben-final.json (44 Alben/Soundtracks mit Belegen, DE-Albumcharts automatisch)
 - Nächster Schritt: Alphaville-Titel in der Liste suchen (Cover?), dann werkzeug/bau_json.py -> bohlen-produktionen.json, python3-Prüfung
+## Stand 9 – FERTIG
+- bohlen-produktionen.json geschrieben + mit python3 geprüft (994 Lieder, 44 Alben, 227 Interpreten, 120 mit DE-Chart, 20 Nr. 1; Alphaville/Marian Gold: nicht belegt)
+- Bausteine: werkzeug/parse_liste.py, parse_charts.py, parse_alben.py, mitautoren.py, merge.py, alben.py, bau_json.py; Neubau: merge.py . && alben.py . && bau_json.py .
+- Offen: Discogs/MusicBrainz-Abgleich (Netz gesperrt), Mitautoren nur bei ~140 Titeln, weitere Alben (Peter Alexander 1991, Errol Brown 1992, Severino 2015, Dúlamán 2017, Tommy Gold 1988, Küblböck 2003) ohne geprüften Albumtitel

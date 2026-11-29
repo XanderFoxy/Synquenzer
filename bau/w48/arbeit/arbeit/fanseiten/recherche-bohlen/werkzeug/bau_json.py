@@ -17,6 +17,15 @@ alben = sorted(A, key=lambda x: (x['jahr'], x['interpret']))
 for i, x in enumerate(alben, 1):
     x['id'] = 'a%03d' % i
 
+# Einzelbelege aus Interpretenartikeln (Wikipedia), die die Liste nicht trennt
+KORR = {('Thomas Forstner', 'Nur ein Lied / Song of Love'): dict(rolle=['Komponist', 'Produzent'], mitautoren=['Joachim Horn-Bernges (Text)'], q=WP + 'Thomas_Forstner'),
+        ('Thomas Forstner', 'Nur ein Lied'): dict(rolle=['Komponist', 'Produzent'], mitautoren=['Joachim Horn-Bernges (Text)'], q=WP + 'Thomas_Forstner')}
+for x in lieder:
+    k = KORR.get((x['interpret'], x['titel']))
+    if k:
+        x['rolle'] = k['rolle']; x['mitautoren'] = k['mitautoren']
+        if k['q'] not in x['quelle']: x['quelle'].append(k['q'])
+
 ordnung = ['id', 'interpret', 'titel', 'jahr', 'art', 'albumtyp', 'umfang', 'album', 'typ', 'rolle', 'mitautoren', 'chart_de',
            'apple_music_suchlink', 'youtube_suchlink', 'songtext_link', 'quelle', 'sicherheit', 'hinweis']
 def ordne(x): return {k: x[k] for k in ordnung if k in x}
@@ -31,7 +40,7 @@ doc = {
   'umfang': 'Alle Titel aus der Wikipedia-Liste der Autorenbeteiligungen und Produktionen (ohne Bohlens eigene Acts) plus Chart-Singles aus der Wikipedia-Diskografie, dazu handverlesene Alben/Soundtracks mit Beleg.',
   'felder': {
    'art': 'Single = in der Chartübersicht als Single geführt; Album; Lied = Quelle unterscheidet nicht zwischen Single und Albumtitel',
-   'typ': 'Original | Neufassung/Neuaufnahme (von Bohlen produziert) | Coverversion (Bohlen nur als Autor) | Fremdes Lied, von Bohlen produziert | Duett/Kollaboration mit Bohlen',
+   'typ': 'abgeleitet aus der Gruppierung der Wikipedia-Liste (erste Zeile je Lied = Erstveröffentlichung): Original | Neufassung/Neuaufnahme (von Bohlen produziert) | Coverversion (Bohlen nur als Autor) | Fremdes Lied, von Bohlen produziert | Duett/Kollaboration mit Bohlen',
    'rolle': 'Autor = Komponist und/oder Texter (die Wikipedia-Liste trennt das nicht); Komponist/Texter nur, wo ein Lied- oder Albumartikel es getrennt angibt; Produzent',
    'mitautoren': 'null = in den geprüften Quellen nicht angegeben (nicht: „keine“); [] = Quelle nennt Bohlen als alleinigen Autor',
    'chart_de': 'Platz/Wochen in den offiziellen deutschen Charts laut Wikipedia; null = dort kein Eintrag',

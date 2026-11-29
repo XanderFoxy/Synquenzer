@@ -10,8 +10,7 @@ Teile: (1) Entscheidungsbäume (2) Typische Fehler 80er/90er (3) Ersatzteile/Nac
 - [x] Teil 2: daten/_bau/b2_fehler.py -> daten/_teil2_fehler.json (11 Fehlerbilder)
 - [x] Teil 3: daten/_bau/b3_ersatz.py -> daten/_teil3_ersatz.json
 - [x] Teil 4+5 + Sicherheit: daten/_bau/b4_werkzeug_recht.py -> daten/_teil45.json
-- [ ] Zusammenführen + python3-Prüfung -> reparatur.json
+- [x] Zusammengeführt + geprüft: daten/_bau/b9_zusammen.py -> daten/reparatur.json (118 KB; 7 Bäume/90 Knoten, 11 Fehler, 6+4 Ersatz, 24 Werkzeuge, 10 Sicherheitsregeln, 5 Recht, 80 Quellen; Verweise, Erreichbarkeit, Quellen-ids, Marken, Emoji, json.tool OK)
 
 ## Nächster Schritt
-Zusammenfuehren: daten/_bau/b9_zusammen.py -> reparatur.json + Pruefung.
-Danach b3_ersatz.py, b4_werkzeug_recht.py, b9_zusammen.py (Pruefung Verweise+Quellen-ids).
+FERTIG. Nur noch Bericht an Hauptsitzung. Neu bauen: python3 -I daten/_bau/b0..b4, dann b9.
