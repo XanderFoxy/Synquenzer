@@ -165,7 +165,7 @@ function gesichtsMerkmale(c) {
  */
 function teilHaut(c, p) {
   const { b, h, n } = c, { L, qa, qb } = lab(c), tol = kl((p.toleranz ?? 50) / 100);
-  const mitModell = !!c.klassen, gs = c.gesichter || [], kurz = Math.min(b, h);
+  const mitModell = !!c.klassen, gs = c.gesichter || [], kurz = Math.min(b, h), U = mitModell ? unruhe(c) : null;
   let inst = null, sk = null, nr = 0;
   if (mitModell) { nr = waehlePerson(c, p.punkt); inst = personWeich(c, nr); sk = klassenWahrsch(c, HAUT); if (!nr) inst = null; }
   const kante0 = 0.035 + 0.06 * tol;               // Farb-Sprung zum Nachbarn (a/L, b/L), der das Wachsen stoppt
@@ -204,7 +204,7 @@ function teilHaut(c, p) {
   const grenze = (i) => T * (1 + 0.8 * (1 - glatt(0.08, 0.25, L[i])));
   const darf = new Float32Array(n);                 // Begrenzung auf die Person (etwas großzügig, Modellkante ist grob)
   let weit = null;                                  // 0.9.1: Randzone um die Person – Finger/Hände, die das Modell abgeschnitten hat (nur streng hautfarben)
-  if (mitModell) { const P = inst || klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * kurz))); for (let i = 0; i < n; i++) darf[i] = w[i]; weit = kasten(P, b, h, Math.max(3, Math.round(0.035 * kurz))); }
+  if (mitModell) { const P = inst || klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * kurz))); for (let i = 0; i < n; i++) darf[i] = w[i]; weit = kasten(P, b, h, Math.max(3, Math.round(0.025 * kurz))); }
   else darf.fill(1);
   // Haare (Modell) und Augen/Brauen/Lippen (Gesichtspunkte) gehören nicht dazu – dunkles Braun hat fast dieselben Farbverhältnisse wie Haut
   const haar = mitModell ? klassenWahrsch(c, [KLASSE.HAAR]) : null, merk = gesichtsMerkmale(c);
@@ -230,7 +230,7 @@ function teilHaut(c, p) {
         if (grenzeRegion && !grenzeRegion(j)) continue;
         const sprung = Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]);
         let art = 1;
-        if (darf[j] <= 0.12) { if (!weit || weit[j] < 0.03 || drin[i] === 0 || sprung > kante * 0.6 || md(j) > T * 0.6 || L[j] < 0.05) continue; art = 2; }
+        if (darf[j] <= 0.12) { if (!weit || weit[j] < 0.03 || sprung > kante * 0.5 || md(j) > T * 0.4 || L[j] < 0.55 * medL || U[j] > 0.02) continue; art = 2; }
         if (sprung > kante) continue;
         if (Math.min(L[i], L[j]) < 0.42 * Math.max(L[i], L[j])) continue;   // harter Helligkeits-Sprung in einem Pixel (Haaransatz), weicher Schatten geht durch
         if (md(j) > grenze(j) || sperre(j)) continue;
