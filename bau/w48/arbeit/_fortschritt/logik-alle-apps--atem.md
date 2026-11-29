@@ -23,3 +23,6 @@ Nächster Schritt: md-loeschen prüfen, hypnose Pause-Symbol + Meer-Störung, Ve
 - unterbrechung-test.js: 19/19 ok (Übung verdeckt→Pausiert→Weiter an Phasenanfang; Ton-Störung läuft weiter + Tipp holt Ton; Klang-Atem Störung→Weiter Zeit bleibt; Hypnose; Meditation).
 - VORSCHLAG (nicht gebaut, Bedienung): Meditation „Tippen irgendwo beendet die Übung“ → versehentlicher Tipp (z. B. beim Wegwischen einer Mitteilung) beendet alles; Vorschlag: Tippen hält an (Weiter/Beenden).
 Nächster Schritt: Version 0.2.4 / SCHALE v12, Prüfsummen, README, Gesamttest
+- 03:20 Version 0.2.4 (app.js VERSION, sw.js V + SCHALE atem-schale-v12), Prüfsummen neu (36 Dateien stimmen), README 0.2.4-Zeile. summ-mikro: Hinweiszeile 2 Zeilen reserviert, Pause-Text ohne „0 Züge“, Kreis zeigt „Pause“.
+- links-test.js: 162 innere Links ok, keine Fehler.
+Nächster Schritt: Schlusstests (summ-test hoch/quer, unterbrechung, Grundprüfung mit Service Worker), dann Bericht
