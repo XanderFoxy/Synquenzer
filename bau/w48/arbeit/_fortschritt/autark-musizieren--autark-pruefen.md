@@ -20,3 +20,6 @@ Netz: Herstellerseiten (anker.com, service.anker.com, ugreen.com) gesperrt -> nu
 - [x] VERSION 1.0.1, node bau/sw-liste.mjs -> am-1.0.1 PRUEF 347aff06742f341a (nach weiteren Änderungen erneut laufen lassen!)
 - [x] Tests: test-logik OK, test-voll ALLES OK (103 ok, 3 Viewports, offline), test-kurz OK, neu bau/test-pruefen.cjs ALLES OK (428x926, 926x428).
 - NÄCHSTER: Prüfbilder ansehen (bau/bilder/pruefen-*.png), dann Bericht.
+- [x] Nachbesserung: setupWarnungen ohne USB-5-V-Geräte, unbelegte mit „?“; sw-liste erneut -> am-1.0.1 PRUEF aee582325b305510
+- [x] Alle Tests erneut grün (logik, voll, kurz, pruefen), node --check alle JS ok, Server gestoppt.
+- FERTIG bis auf Bericht.
