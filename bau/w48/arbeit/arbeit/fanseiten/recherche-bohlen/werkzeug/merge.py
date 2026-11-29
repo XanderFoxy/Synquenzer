@@ -19,13 +19,18 @@ EIGEN = {'Modern Talking', 'Blue System', 'Dieter Bohlen', 'Steve Benson', 'Ryan
 INSTRUMENTAL = {'Ricky King'}
 
 def norm(s):
-    s = unicodedata.normalize('NFKD', (s or '').lower())
+    s = (s or '').lower().replace('’', "'").replace("you're", 'you are')
+    s = unicodedata.normalize('NFKD', s)
     s = ''.join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r'\(.*?\)', '', s).replace('&', 'and')
     return re.sub(r'[^a-z0-9]', '', s)
 
+ALIAS = {'Elli Erl': 'Elli', 'Alexander Klaws': 'Alexander', 'Lory Bianco': 'Bonnie Bianco', 'Daniel Wirtz': 'Wirtz',
+         'Dieter Bohlen feat. Dionne Warwick': 'Dionne Warwick', 'Dieter Bohlen & Mark Medlock': 'Mark Medlock',
+         'Vize, Dieter Bohlen & Imanbek feat. Leony': 'Vize'}
 def inorm(s):
-    s = norm(re.split(r'\s(?:/|&|x|feat\.?|und)\s', s or '')[0])
+    s = ALIAS.get(s or '', s or '')
+    s = norm(re.split(r'\s(?:/|&|x|×|feat\.?|und)\s', s)[0])
     return s
 
 def clean(s):
@@ -118,7 +123,9 @@ for r in liste:
                 quellen.append(WP + e['album'].replace(' ', '_'))
                 break
     # Charts
-    cands = cidx.get((nt, inorm(ip)), [])
+    cands = []
+    for teil in [titel] + titel.split(' / '):
+        cands += cidx.get((norm(teil), inorm(ip)), [])
     if not cands:
         cands = [c for c in cidx.get((nt, ''), []) if inorm(c['interpret'])[:5] == inorm(ip)[:5]]
     chart = None; art = 'Lied'
@@ -149,6 +156,26 @@ for c in charts:
     if id(c) in benutzt: continue
     if any(e in c['interpret'] for e in ('Modern Talking', 'Blue System')) or c['interpret'] in EIGEN: continue
     rest.append(c)
+ZUSATZ = {
+  ('Heartbreak Hotel', 'C. C. Catch'): (['Autor', 'Produzent'], 'Original', 'Album Welcome to the Heartbreak Hotel'),
+  ('C.C. Catch Megamix ’98', 'C. C. Catch feat. Krayzee'): (['Autor (der Originale)'], 'Remix/Megamix', 'Neuabmischung alter Bohlen-Titel'),
+  ('I Can Lose My Heart Tonight ’99', 'C. C. Catch feat. Krayzee'): (['Autor'], 'Neufassung/Remix', None),
+  ('Sunshine After the Rain', 'Alexander Klaws'): (['Produzent'], 'Fremdes Lied, von Bohlen produziert', 'Coverversion (Original: Elkie Brooks); Bohlens Rolle laut Chartübersicht, nicht einzeln geprüft'),
+  ('Here I Am', 'Alexander Klaws'): (['Autor oder Produzent (nicht unterschieden)'], 'Original', None),
+  ('Noch in 100.000 Jahren', 'DJ Ötzi'): (['Autor'], 'Coverversion (Bohlen nur als Autor)', 'deutsche Fassung von „In 100 Years …“ (Modern Talking) – aus Wissen, nicht geprüft'),
+  ('Cherry Lady', 'Capital Bra'): (['Autor (Vorlage)'], 'Neuinterpretation auf Basis von „Cheri, Cheri Lady“', None),
+}
+neu = []
+for c in rest:
+    rolle, typ, hw = ZUSATZ.get((c['titel'], c['interpret']), (['Autor oder Produzent (nicht unterschieden)'], 'unbekannt', None))
+    apple, yt, lyr = suche(c['interpret'], c['titel'])
+    chart = {'platz': int(c['pos_de']), 'wochen': int(c['wochen_de']) if (c.get('wochen_de') or '').isdigit() else None} if c.get('pos_de') else None
+    out.append(dict(interpret=c['interpret'], titel=c['titel'], jahr=c['jahr'], art='Single', album=None, typ=typ,
+                    rolle=rolle, mitautoren=None, chart_de=chart, apple_music_suchlink=apple, youtube_suchlink=yt, songtext_link=lyr,
+                    quelle=[Q_DISKO], sicherheit='geprüft' if (c['titel'], c['interpret']) not in (('Noch in 100.000 Jahren', 'DJ Ötzi'),) else 'aus_wissen',
+                    hinweis=hw))
+    neu.append(c['titel'])
+rest = [c for c in rest if c['titel'] not in neu]
 json.dump(dict(lieder=out, ausgeschlossen=ausgeschlossen, charts_ohne_listentreffer=rest),
           open(B + '/teil-lieder.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out), 'Lieder;', sum(1 for x in out if x['chart_de']), 'mit DE-Chart;',

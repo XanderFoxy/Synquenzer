@@ -369,10 +369,11 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec4 w = gP*sp*vec4(br, br, br, 1.0 - 0.7*smoothstep(0.2, 0.6, spG));               // Kanten-Band: harte Kanten sind schon scharf
   float e = l + w.x*cb.x + w.y*cb.y + w.z*cb.z;
   // Halo-Begrenzung: Überschwinger nur bis zu einem Anteil der örtlichen Spanne über das Min/Max (5×5) hinaus
-  if (mitMM == 1){ float dk = 0.0015 + ueber*spK*(1.0 - 0.65*smoothstep(0.2, 0.6, spK)); e = clamp(e, lk.x - dk, lk.y + dk); }
+  // 0.9.1: an harten Kanten (Arm vor Himmel) fast kein Überschwingen mehr – dort entstand ein heller/dunkler Saum
+  if (mitMM == 1){ float dk = 0.0015 + ueber*spK*(1.0 - 0.95*smoothstep(0.15, 0.45, spK)); e = clamp(e, lk.x - dk, lk.y + dk); }
   e -= gN.x*d1 + gN.y*d2 + gN.z*d3;                                                  // negative Regler: Band beruhigen
   float e1 = e; e += w.w*cb.w;
-  if (mitMM == 1){ float dg = 0.0015 + ueber*spG*(1.0 - 0.8*smoothstep(0.15, 0.5, spG)); e = clamp(e, min(e1, min(l, lg.x) - dg), max(e1, max(l, lg.y) + dg)); }
+  if (mitMM == 1){ float dg = 0.0015 + ueber*spG*(1.0 - 0.95*smoothstep(0.12, 0.4, spG)); e = clamp(e, min(e1, min(l, lg.x) - dg), max(e1, max(l, lg.y) + dg)); }
   e -= gN.w*d4;
   float c5 = 0.0;
   if (mit5 == 1){ float lc = clamp(e, 0.0, 1.0); c5 = F4(k5).r*(0.35 + 0.65*(1.0 - pow(abs(2.0*lc - 1.0), 2.0))); e += g5*c5*(g5 > 0.0 ? 1.0 - 0.4*hs : 1.0); }
@@ -504,20 +505,30 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; Lb = m4.a; }
   else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Lb = 1.0 - smoothstep(0.0, 1.2, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
   if (mitHaut == 1) Hs = max(Hs, M(haut));
+  // 0.9.1: Haut-Schutz nur auf hautfarbenen Pixeln – die weiche Haut-Karte reichte über die Kante hinaus, im Low-Key blieb so ein heller Saum um Gesicht/Schultern
+  { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
   if (zeige == 1){ aus = vec4(ansicht(c, max(Mo, 0.5*Lb), vec3(0.96, 0.68, 0.22)), 1.0); return; }
   float wO = mix(0.45, 1.0, clamp(Mo, 0.0, 1.0));
   vec4 k = mitKarte == 1 ? F4(karte) : vec4(0.0, 0.0, l, l);
   float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
   // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
-  //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel). Punktweise, monoton.
+  //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel).
+  //    0.9.1: Die Kurve liest die Helligkeit leicht geglättet (feinstes Band G1, ≈ 1 px): Bildrauschen wird im Low-Key nicht
+  //    aufgeraut, an Kanten entsteht kein Saum (eine breitere Basis gäbe dunkle Ränder an Gesicht/Schultern).
   // Akzente nur dort, wo sie deutlich dunkler als die hellen Motiv-Töne sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
   float akz = Ak*smoothstep(0.08, 0.22, kod1(anker.x) - l);
-  if (modus == 1) x -= st*lk.x*sp(-x)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
-  if (modus == 2) x += st*lk.x*sp(-x)*(1.0 - 0.8*akz);
+  //    In ruhigen Flächen (Unterschied G1/G2 nur Rauschen) liest sie das breitere Band G2: sonst verstärkt die steile Low-Key-Kurve das Korn.
+  float a1 = F(G1), a2 = F(G2), wfl = 1.0 - smoothstep(1.5*tau.y, 4.0*tau.y, abs(a1 - a2));
+  float xb = log2(max(lin1(clamp(mix(a1, a2, wfl), 0.0, 1.0)), 1e-7)/anker.x);
+  if (modus == 1) x -= st*lk.x*sp(-xb)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
+  // 0.9.1: High-Key hebt höchstens ≈ 2,5 Blenden – sehr dunkle Flächen (Low-Key-Foto, Nacht) zeigten sonst Streifen (8-Bit-Stufen) und Korn
+  if (modus == 2){ float hl = st*lk.x*sp(-xb)*(1.0 - 0.8*akz); x += 2.5*tanh(hl/2.5); }
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
   float e0 = kod1(anker.x*exp2(x));
   float auf = smoothstep(0.22, 0.5, e0)*(1.0 - smoothstep(0.62, 0.88, e0));
   float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.5*akz) : 0.0);
+  // 0.9.1 Aufhell-Licht (Gegenlicht): Tiefen/Mitten des Motivs auf, Umgebung nur wenig, Lichter/Himmel nie
+  if (modus == 0) evx += st*lk.z*mix(0.3, 1.0, clamp(Mo, 0.0, 1.0))*(1.0 - smoothstep(0.42, 0.72, e0));
   float e = kod1(anker.x*exp2(x + evx));
   // 2) Volumen: Kontrast um die Motiv-Mitte (punktweise, nur im Motiv) – Lichtseite heller, Schattenseite tiefer
   float wMi = 0.3 + 0.7*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0));
@@ -525,10 +536,13 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 3) Formen modellieren (kantenerhaltende Bänder der Licht-Karte): Lichter der Formen heben, Schatten vertiefen
   if (mitKarte == 1) e += st*wO*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs))*(modus == 2 ? mix(0.6, 1.0, Mo) : 1.0);
   // 4) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
-  float a1 = F(G1), a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
-  float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
-  vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.65*smoothstep(0.2, 0.6, span));
-  e += clamp(l + det, mn.x - dk, mn.y + dk) - l;
+  float a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
+  // 0.9.1: Haut stärker geschont (Poren/Korn) – der Pop auf der Haut kommt aus Licht, Form und Volumen, nicht aus Mikro-Textur
+  float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.8*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.9*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.9*Hs));
+  vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
+  // 0.9.1: Details (gemessen an der Ausgangshelligkeit) im Verhältnis der Tonänderung einsetzen – wo Low-Key stark abdunkelt, behielt
+  // das Korn sonst seine alte Stärke und wirkte im Dunkeln doppelt so grob; aufgehellte Tiefen (High-Key) verstärken das Rauschen nicht
+  e += clamp(e/max(l, 0.02), 0.2, 1.0)*(clamp(l + det, mn.x - dk, mn.y + dk) - l);
   // 5) sanfte S-Kurve um die Bildmitte (Tiefe ohne HDR-Look)
   float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - anker.z); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kKurve*st*sk*(1.0 - 0.6*Hs);
   // 6) Tonwert-Wächter: weiche Schulter/Fuß, nie neues Clipping
@@ -735,9 +749,9 @@ function randFokus(s, ks) { const p = FO(s); return Math.ceil(foRadius(p, ks) + 
  * modus 1 Low-Key (Umgebung → zielUmgebung, kodiert ≈ Zone I–II), 2 High-Key (Umgebung → Zone VII–VIII, Tiefen im Motiv auf).
  */
 export const KUNST_STILE = Object.freeze({
-  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.30, 0.25], form: 1.2, mitte: 0.8, vol: 0.25, fein: 0.75, farbe: 0.45, kurve: 0.10, ziel: 1.12, modus: 0 },
-  plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0 },
-  dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0 },
+  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.30, 0.25], form: 1.2, mitte: 0.8, vol: 0.25, fein: 0.75, farbe: 0.45, kurve: 0.10, ziel: 1.12, modus: 0, fuell: 0.5 },
+  plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0, fuell: 0.65 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0, fuell: 0.55 },
   lowkey: { titel: 'Low-Key', ev: [0.30, 0.35, 0.40], form: 1.6, mitte: 1.0, vol: 0.35, fein: 0.9, farbe: 0.5, kurve: 0.12, ziel: 1.18, modus: 1, zielUmgebung: 0.16 },
   highkey: { titel: 'High-Key', ev: [0.0, 0.0, 0.0], form: 1.0, mitte: 0.8, vol: 0.15, fein: 1.4, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.82, zielMotiv: 0.76 },
 });
@@ -757,6 +771,10 @@ export function kunstWerte(p) {
   if (stil.modus === 2) {   // High-Key: Motiv-Lichter auf ≈ Zone VII (nie weiß), dann Tiefen so weit anheben, dass die Umgebung auf zielUmgebung kommt
     const evM = klemme(Math.log2(linear(stil.zielMotiv) / Ya), 0, 1.4) * f('licht'), xT = Math.log2(linear(stil.zielUmgebung) / Ya) - evM;
     lk = [klemme((xT - xbg) / Math.max(weichMax(-xbg), 0.2), 0.15, 0.7) * f('umgebung'), evM, 0];
+  }
+  if (stil.modus === 0 && stil.fuell) {   // 0.9.1 Aufhell-Licht bei Gegenlicht: Motiv deutlich dunkler als die Umgebung → Motiv-Tiefen auf (wie ein Aufhell-Blitz, höchstens stil.fuell Blenden)
+    const eh = klemme(zahl(m.eHell, 0.6), 0.03, 0.97), diff = klemme(zahl(m.eBg, 0.45), 0.03, 0.97) - eh, k = klemme((diff - 0.05) / 0.25, 0, 1);
+    lk = [0, 0, klemme(Math.log2(linear(0.62) / linear(eh)), 0, 1) * k * k * (3 - 2 * k) * stil.fuell * f('licht')];
   }
   return { stil, st, modus: stil.modus, lk, anker: [Ya, eMo], ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
     kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kVol: stil.vol * kal * f('form'), kurve: stil.kurve };
@@ -820,7 +838,7 @@ export function motivKarte(bild, opts = {}) {
     salC[i] = Math.pow(klemme(sal[i] / p95), 0.9) * (0.35 + 0.65 * C);
   }
   // Gesichter (+ Körper darunter) und Akzente (Augen, Brauen, Lippen)
-  const gs = opts.gesichter || [], F = new Float32Array(n), FG = new Float32Array(n), AK = new Float32Array(n);
+  const gs = opts.gesichter || [], F = new Float32Array(n), FG = new Float32Array(n), FK = new Uint8Array(n), AK = new Float32Array(n);
   const blob = (cx, cy, r, w) => { const R = r * b; if (R < 0.5) return; for (let y = Math.max(0, Math.floor(cy * h - 2 * R)); y <= Math.min(h - 1, Math.ceil(cy * h + 2 * R)); y++) for (let x = Math.max(0, Math.floor(cx * b - 2 * R)); x <= Math.min(b - 1, Math.ceil(cx * b + 2 * R)); x++) {
     const dd = Math.hypot(x + 0.5 - cx * b, y + 0.5 - cy * h) / R, i = y * b + x, v = w * (1 - glatt(0.6, 1.6, dd)); if (v > AK[i]) AK[i] = v; } };
   for (const g of gs) {
@@ -828,6 +846,7 @@ export function motivKarte(bild, opts = {}) {
     for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
       const u = (x + 0.5) / b, v = (y + 0.5) / h, i = y * b + x;
       const dd = Math.hypot((u - cx) / (0.62 * bx.b), (v - cy) / (0.72 * bx.h)); let w = 1 - glatt(0.85, 1.45, dd); if (w > FG[i]) FG[i] = w;
+      if (dd < 0.62 && v > cy - 0.22 * bx.h) FK[i] = 1;   // 0.9.1: Gesichts-Kern (Wangen, Nase, Mund) – ohne Himmel/Wand um kleine Gesichter, ohne Stirn/Pony
       if (v > cy) { const t = klemme((v - bx.y - bx.h) / (1.5 * bx.h)), hb = bx.b * (0.85 + 1.5 * t), unten = 1 - glatt(cy + 4.5 * bx.h, cy + 6.5 * bx.h, v);
         w = Math.max(w, 0.78 * (1 - glatt(0.75, 1.25, Math.abs(u - cx) / hb)) * unten * glatt(cy, cy + 0.6 * bx.h, v)); }
       if (w > F[i]) F[i] = w;
@@ -849,17 +868,26 @@ export function motivKarte(bild, opts = {}) {
   // breiter Licht-Spot (Alpha): kein Umriss der Person, nur ein weicher Lichtkegel → keine Aura
   const Lb = gaussF(M, b, h, 0.16 * kurz); let lbMax = 1e-6; for (let i = 0; i < n; i++) if (Lb[i] > lbMax) lbMax = Lb[i];
   const akW = gaussF(AK, b, h, 0.6), d = new Uint8Array(n * 4), hell = [];
-  let sM = 0, sEM = 0, sU = 0, sEU = 0;
+  let sM = 0, sEM = 0, sU = 0, sEU = 0, sWA = 0;
   for (let i = 0; i < n; i++) {
     const m = klemme(Mw[i] * 1.15), x = i % b, y = (i / b) | 0;
     const hs = hautM ? lies(hautM, x, y) : HT[i] * (P ? Math.max(0.15, lies(P, x, y)) : gs.length ? Math.max(0.15, F[i]) : 0.6);
     d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = Math.round(klemme(Lb[i] / lbMax) * 255);
     // Anker: mit Gesicht die Gesichtstöne (sonst zieht Kleidung den Mittelwert), sonst das Motiv
-    const wa = gs.length ? (FG[i] > 0.6 ? 1 : 0) : m; sM += wa; sEM += wa * E[i]; sU += 1 - m; sEU += (1 - m) * E[i]; if (wa > 0.5) hell.push(E[i]);
+    const wa = gs.length ? (FG[i] > 0.6 ? 1 : 0) : m; sM += wa; sU += 1 - m; sEU += (1 - m) * E[i];
+    if (!gs.length) { sEM += wa * E[i]; sWA += wa; if (wa > 0.5) hell.push(E[i]); } else if (FK[i]) hell.push(E[i]);
   }
-  if (hell.length < 30) { hell.length = 0; for (let i = 0; i < n; i++) hell.push(E[i]); }
+  if (gs.length) {
+    // 0.9.1: helle Töne aus dem Gesichts-Kern (bei kleinem Gesicht im Gegenlicht lag sonst der Himmel darin); die Motiv-Mitte (eMo,
+    // Drehpunkt für „Volumen“) bleibt das Mittel der Gesichts-Ellipse, aber Töne heller als jede Gesichtsfarbe (Himmel, Wand) zählen
+    // nur bis knapp über den hellsten Gesichtston.
+    if (hell.length < 12) { hell.length = 0; for (let i = 0; i < n; i++) if (FG[i] > 0.6) hell.push(E[i]); }
+    const hs = Float32Array.from(hell).sort(), o = hs.length ? hs[Math.floor(hs.length * 0.95)] + 0.05 : 1;
+    for (let i = 0; i < n; i++) if (FG[i] > 0.6) { sEM += Math.min(E[i], o); sWA += 1; }
+  }
+  if (hell.length < 12) { hell.length = 0; for (let i = 0; i < n; i++) hell.push(E[i]); }
   hell.sort((a, c) => a - c);
-  const mess = { eMo: +(sEM / Math.max(sM, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
+  const mess = { eMo: +(sEM / Math.max(sWA, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
   return { b, h, daten: d, mess };
 }
 /** Örtlicher Kontrast (Mittel der Luma-Streuung in 8×8-Blöcken, gewichtet mit gew 0…1 je Pixel) eines RGBA8-Bildes. */
