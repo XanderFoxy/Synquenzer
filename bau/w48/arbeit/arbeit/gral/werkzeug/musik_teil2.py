@@ -218,7 +218,7 @@ K2.append({
         "produkt": "Steinberg Dorico Pro 6",
         "hersteller": "Steinberg",
         "preis_ca_eur": 579,
-        "warum": "Gilt als das Programm mit dem schönsten automatischen Notenbild: Abstände, Bögen, Stimmen und Seitenumbrüche stimmen meist ohne Nacharbeit. Version 6 (2025) brachte ein Korrekturlese-Panel, das Fehler auflistet, und Cutaway-Partituren. Sound On Sound: 'schliffiges Update'; Scoring Notes hebt Korrekturlesen hervor.",
+        "warum": "Gilt als das Programm mit dem schönsten automatischen Notenbild: Abstände, Bögen, Stimmen und Seitenumbrüche stimmen meist ohne Nacharbeit. Version 6 (2025) brachte ein Korrekturlese-Panel, das Fehler auflistet, und Cutaway-Partituren. Sound On Sound nennt es ein ausgefeiltes Update; Scoring Notes hebt das Korrekturlesen hervor.",
         "einzigartig": {
             "was_nur_er_kann": "Automatisches Verdichten (Condensing): In der Dirigentenpartitur fasst Dorico Stimmen wie Flöte 1 und 2 selbstständig auf ein System zusammen und trennt sie wieder, wenn die Musik es verlangt.",
             "gegenueber": "Sibelius und MuseScore können das nicht automatisch; Finale wird seit August 2024 nicht mehr weiterentwickelt.",
@@ -240,7 +240,7 @@ K2.append({
     "geheimtipp": {
         "produkt": "Steinberg Dorico Elements 6",
         "preis_ca_eur": 99,
-        "warum": "Dieselbe Notensatz-Technik wie Dorico Pro für ein Sechstel des Preises, für Besetzungen bis zu 24 Spielern – das reicht für Band, Chor und kleines Ensemble. Sound On Sound: deckt die meisten Bedürfnisse von Schülern und Hobby-Musikern ab. Später günstiger Aufstieg auf Pro möglich.",
+        "warum": "Dieselbe Notensatz-Technik wie Dorico Pro für ein Sechstel des Preises, für kleinere Besetzungen (laut Steinberg bis 24 Spieler) – das reicht für Band, Chor und kleines Ensemble. Sound On Sound: deckt die meisten Bedürfnisse von Schülern und Hobby-Musikern ab. Später günstiger Aufstieg auf Pro möglich.",
         "einzigartig": {
             "was_nur_er_kann": "Profi-Stichqualität von Dorico für unter 100 €, als Einmalkauf.",
             "gegenueber": "Sibelius-Stufen gibt es nur im Abo; MuseScore ist gratis, braucht für Profi-Layouts aber mehr Handarbeit.",
@@ -404,7 +404,7 @@ K2.append({
     ],
     "quellen": [
         q("Is EarMaster really the best ear training app out there? (EarMaster-Forum)", "https://www.earmaster.com/forum/viewtopic.php?p=38483", "reddit"),
-        q("Best ear training apps in 2026: an honest comparison", "https://fifths-marketing.pages.dev/blog/best-ear-training-apps/", "test"),
+        q("Functional Ear Trainer (Hersteller)", "https://www.miles.be/", "hersteller"),
         q("Tenuto (musictheory.net)", "https://www.musictheory.net/products/tenuto", "hersteller")
     ],
     "sicherheit": "aus_wissen",

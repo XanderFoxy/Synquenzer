@@ -21,3 +21,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Nachladen: titel_en2.txt (Alben Ella/Dean Martin/Sinatra/Elvis/Crosby/Cole, Carols, Do You Hear, Driving Home)
 - BAUSTEIN FERTIG: weihnachten-bau/common.py (Link-Helfer), teil_a.py (25 Klassiker 1934–1958, geprüft gegen Wikipedia)
 - Nächster: teil_b.py (1960er–heute), teil_c.py (deutsch + Carols), bau.py
+- BAUSTEIN FERTIG: teil_b.py (29 Pop/Klassiker 1960–2021)

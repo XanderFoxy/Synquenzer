@@ -98,7 +98,7 @@ for s in songs.values():
                     titel_alle=s['titel_alle'], autor=s['autor'], erst_nr1=erst, wochen_nr1=wochen, tage_nr1=tage, insges_text=ins, laeufe=l))
 res.sort(key=lambda x: x['erst_nr1'])
 # Läufe, die vor 1960 begannen (Marina) bleiben drin; Lieder mit Start ab 1980 raus
-res = [r for r in res if r['erst_nr1'] < '1980-01-01' and max(b for a, b in r['laeufe']) >= '1960-01-01']
+res = [r for r in res if r['interpret'] not in ('Soundtrack','Verschiedene Interpreten') and r['erst_nr1'] < '1980-01-01' and max(b for a, b in r['laeufe']) >= '1960-01-01']
 json.dump(res, open('nr1_de.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(jahrliste, open('jahr_de.json', 'w'), ensure_ascii=False, indent=1)
 for r in res: print(r['erst_nr1'], r['wochen_nr1'], r['titel'], '|', r['interpret'], '|', r['titel_link'], '|', r['weitere'])
