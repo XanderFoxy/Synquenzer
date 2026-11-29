@@ -64,8 +64,11 @@ EINORDNUNG = dict(
     strassenzug=dict(
         titel="Was reicht für einen kleinen Straßenzug?",
         reicht=["mackie_thump_go", "jbl_eon_one_compact", "bose_s1_pro_plus", "soundboks_go", "roland_cube_street_ex"],
-        knapp=["ue_hyperboom", "boss_cube_street2", "cube_street_mini"],
-        nicht=["minirig4", "marshall_middleton2", "soundcore_boom2", "iloud_micro_monitor", "iloud_micro_monitor_pro"],
+        reicht_aber=[dict(id="marshall_bromley750", warum="laut genug, aber 24 kg – nur mit Rollen/zu zweit"),
+                     dict(id="yamaha_stagepas_1k_mk2", warum="sehr laut, aber kein Akku – nur mit Powerstation (230 V)")],
+        knapp=["ue_hyperboom", "boss_cube_street2"],
+        nicht=["minirig4", "minirig_sub4", "cube_street_mini", "marshall_middleton2", "soundcore_boom2", "soundcore_motion_x600",
+               "soundcore_motion_boom_plus", "roland_mobile_cube", "roland_micro_cube_gx", "iloud_micro_monitor", "iloud_micro_monitor_pro"],
         text="Für Straße und Platz braucht es die 105–115-dB-Klasse (Akku-PA) oder den 50-W-CUBE Street EX. Mini-Boxen reichen für wenige Meter. Achtung: In vielen Städten sind Verstärker bei Straßenmusik ohnehin verboten (siehe Regeln).",
         hinweis="Für den CUBE Street EX gibt es keinen dB-Wert im Datenblatt; Einstufung nach Leistung (50 W, 2× 8 Zoll) und Bauzweck.",
     ),
@@ -150,11 +153,13 @@ def pruefe(d):
         if "xander" in json.dumps(g, ensure_ascii=False).lower():
             fehler.append(f"{g['id']}: Name in Daten")
     e = d["einordnung"]
-    for key in ("strassenzug",):
-        for liste in ("reicht", "knapp", "nicht"):
-            for i in e[key][liste]:
-                if i not in ids:
-                    fehler.append(f"einordnung {liste}: {i} unbekannt")
+    sz = e["strassenzug"]
+    eingeordnet = sz["reicht"] + sz["knapp"] + sz["nicht"] + [x["id"] for x in sz["reicht_aber"]]
+    for i in eingeordnet:
+        if i not in ids:
+            fehler.append(f"einordnung strassenzug: {i} unbekannt")
+    if sorted(eingeordnet) != sorted(ids):
+        fehler.append("strassenzug: nicht jedes Gerät genau einmal eingeordnet: " + ", ".join(sorted(set(ids) ^ set(eingeordnet))))
     for r in e["setup_effekt_mischpult_box"]["empfehlungen"]:
         if r["id"] not in ids:
             fehler.append("empfehlung unbekannt " + r["id"])
