@@ -15,6 +15,10 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
   Schema: block {typ:'katalog', titel, intro, platzhalter, wort, wort1, gruppen:[{k,t,w:[[wert,label]]}], sortierung:[[zeit|neu|chart|abc,label]], such:{k,v,t,kt,tt}, karte:{vb,land,grenzen,orte:{key:[x,y,label]},ausschnitte:[[key,label,vb]],hinweis,label_ab}, posten:[...]}
   posten: {id,t,i,j,z(sortierdatum),a,al,ot,o(ortkey),c(chart),f:['p:mt','a:single','j:1980'],d:[[k,v|liste]],x,p:{t,ton},lk:'kvt',v(offizielles video),s(suchtext),l:[[label,url]],q:[idx]}
 - (4) baue.py: KURZ + bohlen/alphaville, reihe, anzahl zählt posten; fs_hilfe.wusstest_aufbereiten kennt posten.
+- (5) Karte: F/bau-werkzeug/karte-europa.json (S=24, TOL=0.8; 21 KB Land + 6 KB Grenzen) aus scratchpad/arbeit/fanseiten-werkzeug-karte/karte.js
+- (6) Orte: F/bau-werkzeug/musik_orte.py (ORTE, orte_aus, karte_fuer), Koordinaten per F/bau-werkzeug/hole_orte.py -> orte-koordinaten.json
+  (Wikipedia-API 429 häufig; colimit=max nötig; holt nur Fehlende nach)
+- (7) F/bau-werkzeug/musik_hilfe.py (SUCH-Links, datum, Filter-Tags, Belegstufen) + musik_daten.py (daten/bohlen.json, daten/alphaville.json)
+- (8) adapter_bohlen.py fertig: normalisiere -> FEHLT 0 (7 Bereiche, 13 Wusstest-Karten). Staubelsbad bewusst nicht auf der Seite.
 ## Nächster Schritt
-- Kartengrundlage (Europa-SVG aus world-atlas) erzeugen: F/../fanseiten-werkzeug-karte/karte.js -> F/bau-werkzeug/karte-europa.json
-- Ortskoordinaten (Wikipedia-API mit UA, sonst Tabelle)
+- themen/bohlen.json + SVG (zeichne_musik.py), dann bauen + im Browser ansehen; danach adapter_alphaville.py

@@ -15,3 +15,4 @@ Werkzeug api.py (1 Anfrage/s, 429-Retry, Cache), Artikel-Titel je Gericht zuordn
 - [~] Schritt 3 läuft: Dateisuche (en-API ns6 + srinterwiki findet Commons-Dateien!) werkzeug/schritt3_suche.py -> fotos-an/suche.json
 - [x] Sichtung Artikelbilder 0-99 fertig -> fotos-an/urteile_vorlaeufig.md. Nächster: Suchergebnisse (suche.json) für offene/aehnlich prüfen
 - API-Suche zu langsam (429 ~1/min) -> abgebrochen; neu: werkzeug/schritt3b_suche.py über index.php Special:Search (ns6, enthält Commons, kein 429) -> fotos-an/suche2.json
+- [x] Suche fertig (suche2.json, suche3.json); neue Kandidaten in fotos-an/kandidaten_neu.txt; nächster: Metadaten holen (schritt2_info.py mit Dateinamen)
