@@ -35,7 +35,8 @@ async function warte(page, sel, ms) { await page.waitForSelector(sel, { timeout:
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, hasTouch: true });
     const page = await ctx.newPage();
     const fehler = [];
-    page.on('console', m => { if (m.type() === 'error') fehler.push('console: ' + m.text()); });
+    let offlinePhase = false; // beabsichtigte Netzfehler im Offline-Teil zählen nicht
+    page.on('console', m => { if (m.type() === 'error' && !(offlinePhase && /ERR_FAILED|ERR_INTERNET_DISCONNECTED/.test(m.text()))) fehler.push('console: ' + m.text()); });
     page.on('pageerror', e => fehler.push('pageerror: ' + e.message));
     const ok = (bed, text) => bericht.push(`${tag} ${bed ? 'OK ' : 'FEHLER'} ${text}`);
     async function pruefeSeite(name) {
@@ -196,6 +197,7 @@ async function warte(page, sel, ms) { await page.waitForSelector(sel, { timeout:
       await warte(page, '.kal-karte');
       await page.goto(BASIS + '#/jahr/1985'); await warte(page, '.jb-lauf');
       await ctx.setOffline(true);
+      offlinePhase = true;
       await page.reload();
       await warte(page, '.kal-karte, .jb-lauf', 8000).catch(() => {});
       ok(await page.locator('.jb-lauf').count() > 0, 'Offline: Jahr 1985 lädt aus dem Speicher');
@@ -209,6 +211,7 @@ async function warte(page, sel, ms) { await page.waitForSelector(sel, { timeout:
       await page.waitForTimeout(500);
       ok(await page.locator('.e-kachel').count() === 4, 'Offline: Startseite geht');
       await ctx.setOffline(false);
+      offlinePhase = false;
     }
     ok(!fehler.length, 'keine Konsolenfehler ' + fehler.slice(0, 5).join(' | '));
     await ctx.close();

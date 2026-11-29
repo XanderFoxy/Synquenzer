@@ -95,3 +95,10 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - Danach: microKORG-Panel (Synq), Welle 2 (Fast-Food, Fotoschule, Cloud-Client, WK-Fotos).
 - 13:35 Buchsuche fertig (wf_95a30dd9): So geht das! 19/20 + Tchibo-Ausgabe So macht man das! 2010. Cover-Bilder an Xander gesendet, Frage offen.
 - 13:50 Fanseiten (iTunes-Kauf, keine Querverweise) 1f66df9d + Autark 1.0.1 a05ca570 (neues CF-Projekt autark-musik, sparse-checkout autark ergänzt). deploy-sicher läuft. Staupitzbad: kein Beleg gefunden, nicht eingetragen.
+
+== 13:42 Check-in 83 ==
+- Sicherung ok. Kompass: keine neuen Antworten (29 Wissensantworten von 04:01 schon eingearbeitet; Zusatzfragen geld/gesundheit/nach unbeantwortet).
+- WELLE 2 gestartet (resume): Fast-Food wf_bd4fd2e0-e78, Fotoschule wf_cf3b5231-413, Cloud-Client wf_0e5e7350-896 (Übersicht-Arbeitskopie arbeit/speicher/uebersicht-neu → beim Veröffentlichen auf AKTUELLE push/uebersicht zusammenführen, nicht überschreiben!).
+- Noch laufend Welle 1: Bildwerk 1.0 wf_393ba585, WK7 wf_7e8e94a6, Hits2 wf_c7943a15, Synq 4.99.1 wf_3475a19a.
+- Danach: WK-Fotos (resume wf_4a2d2472-5c0) nach WK7; kaufen.js ins Hit-Archiv nach Hits2; microKORG-Panel nach 4.99.1.
+- Fast-Food/Fotoschule neue Apps → neue CF-Projekte (sparse-checkout add <ordner> nicht vergessen!).

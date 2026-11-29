@@ -1,0 +1,621 @@
+{
+ "kurz": "Hauptbild jeder Karte: eigene SVG-Zeichnung (schnell, einheitlicher Look, keine Lizenzfragen). Fotos von Nachbauten nur als Zusatz ('Foto ansehen') mit Namensnennung – und nur die mit Eignung 'gut', nach Sichtprüfung.",
+ "pruefweg": "Geprüft über en.wikipedia.org/w/api.php (action=query, prop=imageinfo, iiprop=extmetadata; Commons-Dateien kommen über das gemeinsame Medienarchiv) – eine gebündelte Anfrage, Stand 29.11.2026. Kandidaten vorher per Websuche (site:commons.wikimedia.org).",
+ "einschraenkung": "Die Bilder selbst (upload.wikimedia.org, thumb.wikimedia.org) waren aus dieser Sitzung gesperrt: KEINE Sichtprüfung. Vor dem Einbau jedes Foto ansehen (kein Kettenlogo, keine Kettenverpackung, keine erkennbaren Personen) und Lizenz auf der Dateiseite nachlesen.",
+ "regeln_fotos": [
+  "Nur Fotos selbstgemachter oder kettenfremder Gerichte; nichts aus Commons-Kategorien zu Kettenprodukten.",
+  "Namensnennung direkt am Bild oder im Info-Blatt: Titel/Link zur Dateiseite, Urheber, Lizenz mit Link, Hinweis auf Änderungen (z. B. 'verkleinert, zugeschnitten') – nach dem TASL-Schema von Creative Commons.",
+  "CC BY-SA: veränderte Fassungen (Zuschnitt, Filter) unter derselben Lizenz weitergeben und das angeben. CC BY: nur Namensnennung. Gemeinfrei (Public domain/CC0): Nennung freiwillig, aber trotzdem angeben.",
+  "Für schnelle Ladezeit: nicht vom Commons-Server einbinden, sondern einmal verkleinert (z. B. 480 px breit, WebP/JPEG ~40–70 kB) mit der App ausliefern und erst beim Antippen laden (loading=lazy).",
+  "Nichts verwenden, wenn Urheber fehlt, die Quelle unklar ist oder Commons die Datei zur Löschung prüft."
+ ],
+ "namensnennung_muster": "Foto: {urheber}, {lizenz} ({lizenz_url}), via Wikimedia Commons – {seite}; verkleinert",
+ "fotos": [
+  {
+   "datei": "File:Homemade cheeseburger.jpg",
+   "passt_zu": [
+    "cheeseburger"
+   ],
+   "eignung": "gut",
+   "grund": "selbstgemacht (Kategorie Homemade hamburgers), Deutschland 2013",
+   "urheber": "Thogru",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_cheeseburger.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Homemade_cheeseburger.jpg",
+   "px": [
+    2152,
+    1614
+   ]
+  },
+  {
+   "datei": "File:Homemade hamburger 1.jpg",
+   "passt_zu": [
+    "hamburger",
+    "viertelpfuender_kaese"
+   ],
+   "eignung": "gut",
+   "grund": "selbstgemacht (Self-published, Homemade hamburgers)",
+   "urheber": "Neal Whitaker, aka Roboscreech at en.wikipedia",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_hamburger_1.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Homemade_hamburger_1.jpg",
+   "px": [
+    2272,
+    1704
+   ]
+  },
+  {
+   "datei": "File:Homemade Burger (9755972015).jpg",
+   "passt_zu": [
+    "doppel_cheeseburger",
+    "big_tasty_bacon"
+   ],
+   "eignung": "gut",
+   "grund": "Flickr, Titel 'Homemade', Kategorie Double cheese burgers; Lizenz von FlickreviewR geprüft",
+   "urheber": "ruocaled",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_Burger_(9755972015).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Homemade_Burger_%289755972015%29.jpg",
+   "px": [
+    4466,
+    2977
+   ]
+  },
+  {
+   "datei": "File:Homemade burgers.jpg",
+   "passt_zu": [
+    "doppeldecker_spezialsauce"
+   ],
+   "eignung": "mittel",
+   "grund": "selbstgemacht, aber strukturierte Lizenzdaten (SDC) fehlen; nur als Ersatz",
+   "urheber": "Yziyyan",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_burgers.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Homemade_burgers.jpg",
+   "px": [
+    1280,
+    720
+   ]
+  },
+  {
+   "datei": "File:Chicken Pocket Burger or Mini Burger (Homemade).jpg",
+   "passt_zu": [
+    "chickenburger",
+    "mcchicken_classic"
+   ],
+   "eignung": "gut",
+   "grund": "selbstgemacht, Wettbewerb Wiki Loves Bangla 2024",
+   "urheber": "Sadiikul",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Chicken_Pocket_Burger_or_Mini_Burger_(Homemade).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Chicken_Pocket_Burger_or_Mini_Burger_%28Homemade%29.jpg",
+   "px": [
+    4096,
+    3072
+   ]
+  },
+  {
+   "datei": "File:Homemade veggie burger.jpg",
+   "passt_zu": [
+    "veggie_burger"
+   ],
+   "eignung": "unsicher",
+   "grund": "Quelle fehlt laut Kategorie ('Images without source'), Löschprüfung möglich, nur 536×382 px – lieber SVG",
+   "urheber": "User Rachel Cakes on en.wikipedia",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "namensnennung_noetig": false,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_veggie_burger.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Homemade_veggie_burger.jpg",
+   "px": [
+    536,
+    382
+   ]
+  },
+  {
+   "datei": "File:Liat Portal for Foodie Disorder - Homemade Mini Burger Patties Preparation.jpg",
+   "passt_zu": [],
+   "eignung": "nicht nehmen",
+   "grund": "Urheber-Angabe widersprüchlich (Hochlader ≠ genannte Fotografin), wirkt werblich",
+   "urheber": "HaJunkiyada",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Liat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
+   "px": [
+    3024,
+    4032
+   ]
+  },
+  {
+   "datei": "File:Homemade Fries (5331929811).jpg",
+   "passt_zu": [
+    "pommes"
+   ],
+   "eignung": "gut",
+   "grund": "selbstgemacht laut Beschreibung (Flickr, geprüft)",
+   "urheber": "Michael Ocampo from United States",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_Fries_(5331929811).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Homemade_Fries_%285331929811%29.jpg",
+   "px": [
+    3264,
+    2448
+   ]
+  },
+  {
+   "datei": "File:Homemade Fries (5697770990).jpg",
+   "passt_zu": [
+    "pommes"
+   ],
+   "eignung": "gut",
+   "grund": "Titel 'Homemade Fries' (Flickr, geprüft)",
+   "urheber": "Richard Elzey from Spring Hill, Florida, USA",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Homemade_Fries_(5697770990).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Homemade_Fries_%285697770990%29.jpg",
+   "px": [
+    4320,
+    3240
+   ]
+  },
+  {
+   "datei": "File:Fresh french fries.jpg",
+   "passt_zu": [],
+   "eignung": "nicht nehmen",
+   "grund": "Herkunft unklar (evtl. Imbiss/Kette)",
+   "urheber": "RAJIVVASUDEV",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Fresh_french_fries.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Fresh_french_fries.jpg",
+   "px": [
+    3000,
+    4000
+   ]
+  },
+  {
+   "datei": "File:Chicken Nuggets.jpg",
+   "passt_zu": [],
+   "eignung": "nicht nehmen",
+   "grund": "Herkunft unklar, könnte ein Kettenprodukt sein – SVG nehmen",
+   "urheber": "James Palinsad",
+   "lizenz": "CC BY-SA 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chicken_Nuggets.jpg",
+   "px": [
+    821,
+    585
+   ]
+  },
+  {
+   "datei": "File:Fish finger sandwich.jpg",
+   "passt_zu": [
+    "fisch_burger"
+   ],
+   "eignung": "gut",
+   "grund": "selbst fotografiert, kettenfremd",
+   "urheber": "Warden (talk)",
+   "lizenz": "CC-BY-SA-3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "namensnennung_noetig": true,
+   "seite": "https://en.wikipedia.org/wiki/File:Fish_finger_sandwich.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/en/9/95/Fish_finger_sandwich.jpg",
+   "px": [
+    3474,
+    2499
+   ]
+  },
+  {
+   "datei": "File:Salmon patty sandwich.jpg",
+   "passt_zu": [
+    "fisch_burger"
+   ],
+   "eignung": "gut",
+   "grund": "selbstgemacht (homemade tartar sauce), Flickr",
+   "urheber": "jeffreyw",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Salmon_patty_sandwich.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Salmon_patty_sandwich.jpg",
+   "px": [
+    1280,
+    913
+   ]
+  },
+  {
+   "datei": "File:Knusperfilet Brötchen Remoulade Zwiebeln.JPG",
+   "passt_zu": [
+    "fisch_burger"
+   ],
+   "eignung": "mittel",
+   "grund": "kettenfremder Imbiss (Greetsiel), nicht selbstgemacht; Hände im Bild",
+   "urheber": "Benreis",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Knusperfilet_Br%C3%B6tchen_Remoulade_Zwiebeln.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Knusperfilet_Br%C3%B6tchen_Remoulade_Zwiebeln.JPG",
+   "px": [
+    4371,
+    3062
+   ]
+  },
+  {
+   "datei": "File:Egg breakfast sandwich.jpg",
+   "passt_zu": [
+    "muffin_bacon_ei",
+    "muffin_wurst_ei"
+   ],
+   "eignung": "gut",
+   "grund": "gemeinfrei (US-Behörde NCI, 1994), keine Kette genannt; Styroporschale im Bild",
+   "urheber": "Renee Comet (Photographer)",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "namensnennung_noetig": false,
+   "seite": "https://commons.wikimedia.org/wiki/File:Egg_breakfast_sandwich.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Egg_breakfast_sandwich.jpg",
+   "px": [
+    2700,
+    1800
+   ]
+  },
+  {
+   "datei": "File:English muffin.jpeg",
+   "passt_zu": [
+    "muffin_bacon_ei",
+    "muffin_wurst_ei"
+   ],
+   "eignung": "gut",
+   "grund": "selbst gebackene Muffin-Brötchen (Zubereitungsschritt)",
+   "urheber": "User:Tanzania",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:English_muffin.jpeg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/English_muffin.jpeg",
+   "px": [
+    2448,
+    2448
+   ]
+  },
+  {
+   "datei": "File:Hash Browns.jpg",
+   "passt_zu": [
+    "hash_brown"
+   ],
+   "eignung": "gut",
+   "grund": "Fotoreihe '100 Days 100 Dishes' des Urhebers",
+   "urheber": "Sumit Surai",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Hash_Browns.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hash_Browns.jpg",
+   "px": [
+    3424,
+    2664
+   ]
+  },
+  {
+   "datei": "File:Hash browns on white plate.jpg",
+   "passt_zu": [
+    "hash_brown"
+   ],
+   "eignung": "gut",
+   "grund": "selbst fotografiert",
+   "urheber": "Jason Zhang",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Hash_browns_on_white_plate.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hash_browns_on_white_plate.jpg",
+   "px": [
+    5026,
+    3456
+   ]
+  },
+  {
+   "datei": "File:HashBrown Ingredients.jpg",
+   "passt_zu": [
+    "hash_brown"
+   ],
+   "eignung": "gut",
+   "grund": "Zutatenbild – passt für den Schritt 'Das brauchst du'",
+   "urheber": "UmaDeshpande",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:HashBrown_Ingredients.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/HashBrown_Ingredients.jpg",
+   "px": [
+    2947,
+    2673
+   ]
+  },
+  {
+   "datei": "File:Strawberry milkshake.jpg",
+   "passt_zu": [
+    "shake-erdbeer"
+   ],
+   "eignung": "mittel",
+   "grund": "Herkunft (Lokal) unbekannt, kein Kettenbezug in Metadaten",
+   "urheber": "NickSS from London",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Strawberry_milkshake.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Strawberry_milkshake.jpg",
+   "px": [
+    1995,
+    3056
+   ]
+  },
+  {
+   "datei": "File:Milkshake with metal mixing cup.jpg",
+   "passt_zu": [
+    "shake-vanille",
+    "shake-schoko"
+   ],
+   "eignung": "mittel",
+   "grund": "kettenfremdes Diner (Name nur in der Kategorie)",
+   "urheber": "Jeremy Keith from Brighton &amp; Hove, United Kingdom",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Milkshake_with_metal_mixing_cup.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Milkshake_with_metal_mixing_cup.jpg",
+   "px": [
+    2272,
+    1704
+   ]
+  },
+  {
+   "datei": "File:Food photography.. milkshake.jpg",
+   "passt_zu": [],
+   "eignung": "nicht nehmen",
+   "grund": "Commons-Kategorie 'Low quality', 'Possibly out of scope'",
+   "urheber": "JAYASHREESATHIYAMOORTHY",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "namensnennung_noetig": false,
+   "seite": "https://commons.wikimedia.org/wiki/File:Food_photography.._milkshake.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Food_photography.._milkshake.jpg",
+   "px": [
+    3120,
+    4160
+   ]
+  },
+  {
+   "datei": "File:Milkshake.jpg",
+   "passt_zu": [],
+   "eignung": "nicht nehmen",
+   "grund": "kein maschinenlesbarer Urheber, 164×458 px, 'Images of low quality'",
+   "urheber": null,
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Milkshake.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Milkshake.jpg",
+   "px": [
+    164,
+    458
+   ]
+  },
+  {
+   "datei": "File:Vanilla ice cream cone.JPG",
+   "passt_zu": [
+    "softeis-tuete"
+   ],
+   "eignung": "mittel",
+   "grund": "Softeis, Herkunft unbekannt – vor Einbau Logo/Verpackung im Bild prüfen",
+   "urheber": "BrokenSphere",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Vanilla_ice_cream_cone.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Vanilla_ice_cream_cone.JPG",
+   "px": [
+    2272,
+    1704
+   ]
+  },
+  {
+   "datei": "File:VanillaIceCream.jpg",
+   "passt_zu": [
+    "softeis-tuete"
+   ],
+   "eignung": "mittel",
+   "grund": "Eis in Waffelbecher, Hand im Bild",
+   "urheber": "User:Nickcider13",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:VanillaIceCream.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/VanillaIceCream.jpg",
+   "px": [
+    1936,
+    2592
+   ]
+  },
+  {
+   "datei": "File:Ice cream sundae.jpg",
+   "passt_zu": [
+    "sundae-karamell",
+    "sundae-schoko"
+   ],
+   "eignung": "gut",
+   "grund": "gemeinfrei (US-Behörde NCI), Glas mit Kirsche – kettenfremd",
+   "urheber": "Renee Comet (Photographer)",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "namensnennung_noetig": false,
+   "seite": "https://commons.wikimedia.org/wiki/File:Ice_cream_sundae.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ice_cream_sundae.jpg",
+   "px": [
+    2700,
+    1800
+   ]
+  },
+  {
+   "datei": "File:Appleturnover.jpg",
+   "passt_zu": [
+    "apfeltasche"
+   ],
+   "eignung": "gut",
+   "grund": "selbst gebacken und fotografiert; nur 336×306 px (klein)",
+   "urheber": "This apple turnover was made and photographed by Musical Linguist on 2 December 2005.",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Appleturnover.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Appleturnover.jpg",
+   "px": [
+    336,
+    306
+   ]
+  },
+  {
+   "datei": "File:Pastry-Turnover-Apple.jpg",
+   "passt_zu": [
+    "apfeltasche"
+   ],
+   "eignung": "gut",
+   "grund": "gemeinfrei (Urheber gibt frei), kettenfremdes Diner, weißer Hintergrund",
+   "urheber": "Evan-Amos",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "namensnennung_noetig": false,
+   "seite": "https://commons.wikimedia.org/wiki/File:Pastry-Turnover-Apple.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pastry-Turnover-Apple.jpg",
+   "px": [
+    4710,
+    2490
+   ]
+  },
+  {
+   "datei": "File:Latte macchiato.jpg",
+   "passt_zu": [
+    "kaffee-latte-macchiato"
+   ],
+   "eignung": "gut",
+   "grund": "selbst fotografiert, Schichten gut sichtbar",
+   "urheber": "coffeefellow",
+   "lizenz": "CC BY-SA 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Latte_macchiato.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Latte_macchiato.jpg",
+   "px": [
+    797,
+    687
+   ]
+  },
+  {
+   "datei": "File:Iced latte.jpg",
+   "passt_zu": [
+    "kaffee-iced-latte"
+   ],
+   "eignung": "gut",
+   "grund": "selbst fotografiert",
+   "urheber": "Kritzolina",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Iced_latte.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Iced_latte.jpg",
+   "px": [
+    5472,
+    3648
+   ]
+  },
+  {
+   "datei": "File:Cappuccino at Sightglass Coffee.jpg",
+   "passt_zu": [],
+   "eignung": "nicht nehmen",
+   "grund": "Café-Name im Dateinamen, Kategorie 'Accuracy disputes' – SVG nehmen",
+   "urheber": "Jonathan McIntosh",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "namensnennung_noetig": true,
+   "seite": "https://commons.wikimedia.org/wiki/File:Cappuccino_at_Sightglass_Coffee.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Cappuccino_at_Sightglass_Coffee.jpg",
+   "px": [
+    4642,
+    3095
+   ]
+  }
+ ],
+ "nicht_gefunden": [
+  "File:Chocolate muffin.jpg",
+  "File:Blueberry muffin.jpg",
+  "File:Silver dollar pancakes.jpg",
+  "File:Thousand Island dressing.jpg",
+  "File:Homemade chicken nuggets.jpg",
+  "File:Fried egg on toasted muffin, Cromer.JPG"
+ ],
+ "ohne_passendes_foto": [
+  "nuggets",
+  "mini_pancakes",
+  "spezialsauce",
+  "suess_sauer",
+  "barbecue_sauce",
+  "sweet_chili_sauce",
+  "cocktail_dip",
+  "curry_sauce",
+  "wrap_huhn",
+  "eisbecher-stueckchen",
+  "muffin-schoko",
+  "muffin-heidelbeer",
+  "muffin-apfel-salzkaramell",
+  "kaffee-cappuccino",
+  "kaffee-flat-white",
+  "kaffee-frappe-vanille",
+  "kaffee-gewuerz-latte",
+  "limo-drachenfrucht",
+  "limo-sauerkirsch",
+  "energy-waldmeister",
+  "refresher-erdbeer-melone",
+  "cola-zapfhahn",
+  "veggie_burger"
+ ],
+ "quellen": [
+  {
+   "id": "b-cc-attribution",
+   "titel": "Creative Commons – Recommended practices for attribution (TASL)",
+   "url": "https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution",
+   "status": "aus Wissen, in dieser Sitzung nicht abgerufen"
+  },
+  {
+   "id": "b-commons-reuse",
+   "titel": "Wikimedia Commons – Reusing content outside Wikimedia",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "status": "aus Wissen, Seite aus dieser Sitzung gesperrt"
+  },
+  {
+   "id": "b-api",
+   "titel": "MediaWiki API: imageinfo / extmetadata",
+   "url": "https://www.mediawiki.org/wiki/API:Imageinfo",
+   "status": "benutzt"
+  }
+ ]
+}

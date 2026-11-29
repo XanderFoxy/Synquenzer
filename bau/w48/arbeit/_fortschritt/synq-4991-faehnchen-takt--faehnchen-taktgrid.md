@@ -11,3 +11,5 @@
 - Server: s4991/srv (neu/basis), python http.server 8812; Tests in s4991/t (lib.cjs Port 8812); test494.cjs angepasst (Vorlauf 1 Takt -4, Ende 12, B-Magnet Schlag 4, C e=3s)
 - [x] test494 angepasst: neu 428 touch 25/25 OK
 - [ ] test4991.cjs (N0 auto-Fähnchen nach Speichern/Öffnen, N1 Ende Takt hinter Wellenende, N2 Halten=Zählzeit + Vorlauf, N3 Editor-▶ 16 Schläge, N4 kein Leerlauf, N5 Klang bitgleich via klang-<wer>-*.json) – basis 428 touch gelaufen
+- [x] test494 neu 428 touch, 926 touch, 926 maus je 25/25; test4991 neu 428 touch 18/18 (N5 bitgleich gg. basis)
+- [x] rauch4991 (428x926, 926x428, 760x1000) alles OK; changes-4991.md Entwurf (TESTTABELLE noch füllen)

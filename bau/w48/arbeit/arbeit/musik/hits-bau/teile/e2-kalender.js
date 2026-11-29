@@ -83,7 +83,7 @@
     var q = quelleVon(dat, land, x);
     h += '<div class="kal-fuss">' + notiz.map(function (n) { return '<p class="hinweis-klein">' + esc(n) + '</p>'; }).join('') +
       '<p class="hinweis-klein">' + (li ? esc(LISTE_NAME[li] || li) + '. ' : '') + (land === 'de' && !arch ? 'Für Listen vor 1977 ist kein Link zum offiziellen Archiv belegt.' : '') + '</p>' +
-      (q ? aussen(q, 'Quelle: Liste der Nummer-eins-Hits ' + x.ab.slice(0, 4) + ' ' + icon('pfeil'), 'quelle-link') : '') + '</div>';
+      (q ? aussen(q, 'Quelle: Nummer-eins-Liste ' + icon('pfeil'), 'quelle-link') : '') + '</div>';
     return h + '</article>';
   }
   function kalLeer(land, titel, satz, knopf) {
@@ -93,7 +93,7 @@
 
   function zeigeKalender(such) {
     var d = kalDatum(such) || KAL.d || heute();
-    main.innerHTML = seite('Nummer eins an deinem Tag', '#/', kalKopf(d) + '<section class="wrap kal-erg" id="kal-erg" aria-live="polite">' + H.ladeHtml() + '</section>', true);
+    main.innerHTML = seite('Nummer eins an deinem Tag', '#/', '<div class="wrap kal-seite">' + kalKopf(d) + '<section class="kal-erg" id="kal-erg" aria-live="polite">' + H.ladeHtml() + '</section></div>', true);
     kalZeichnen(d);
   }
   function kalDatum(such) {
@@ -105,7 +105,7 @@
     var max = heute();
     var jahre = '';
     for (var j = +max.slice(0, 4); j >= 1950; j--) jahre += '<option value="' + j + '"' + (j === +d.slice(0, 4) ? ' selected' : '') + '>' + j + '</option>';
-    return '<section class="wrap kal-kopf"><p class="kal-frage">Welcher Hit stand an diesem Tag auf Platz 1?</p>' +
+    return '<section class="kal-kopf"><p class="kal-frage">Welcher Hit stand an diesem Tag auf Platz 1?</p>' +
       '<div class="kal-wahl"><button type="button" class="rund" data-kal="zurueck" aria-label="Vorige Ausgabe">' + icon('zurueck') + '</button>' +
       '<label class="kal-feld"><span class="vh">Datum wählen</span>' + icon('kalender') + '<input id="kal-d" type="date" min="' + ERSTES + '" max="' + max + '" value="' + d + '"></label>' +
       '<button type="button" class="rund dreh" data-kal="weiter" aria-label="Nächste Ausgabe">' + icon('zurueck') + '</button></div>' +

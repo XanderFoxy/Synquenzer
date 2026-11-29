@@ -12,3 +12,5 @@ Start: 2026-11-29
 - [x] Erster Bau ok: 194 Länder, 788 Gerichte. ABER k-<kontinent>.json 100–770 KB -> Entscheidung: je Land eine Datei daten/app/l-<iso>.json (nächster Schritt), index 233 KB
 - [x] Baustein B2: bau_app.py schreibt jetzt daten/app/index.json (103 KB, gz 34; ohne Kurztexte außer 3 Highlights 'hl'), daten/app/kurz.json (141 KB, gz 50; lädt nach dem Start), daten/app/l-<iso>.json (4–38 KB; {land:{name,warum,quelle,verweis}, g:{id:voll}}). Index-Felder: r=Referenz, w=weltberühmt, Land v=Verweis-Ziel-ID. sw.js: SCHALE + kurz.json, istDaten = l-*.json, alte k-*.json werden beim Aktivieren aus dem Datenspeicher gelöscht. Version weltkueche-7-…; alle alten IDs stabil (geprüft).
 - Nächster Schritt: Baustein B3 app.js (Länderseite #/l/<iso>, Favoriten, weltberühmt-Filter+Plakette, ladeLand statt ladeKontinent, kurz.json lazy)
+- [x] warum-Texte bereinigt (ergaenzen.warum_text: Arbeitsnotizen „jetzt ergänzt/vorhanden/App sollte“ raus, Verweise als Lesetext). Prüfliste werkzeug-wk7/warum_nachher.txt
+- Nächster Schritt: Tests lesen (Kompatibilität), dann app.js/index.html/stil.css (B3–B5)

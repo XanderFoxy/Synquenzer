@@ -5,7 +5,7 @@
 // Strategie: Netz zuerst (2,5 s Zeitlimit), sonst aus dem Speicher – so kommt eine neue Fassung sofort an.
 // VERSION und SCHALE trägt skripte/bau_app.py ein (Fassung + Prüfsumme). Nicht von Hand ändern:
 // neue Fassung = FASSUNG in skripte/bau_app.py hochzählen und das Skript laufen lassen.
-const VERSION = 'weltkueche-7-c64f86ec';
+const VERSION = 'weltkueche-7-c4206765';
 const SCHALE = ['./', './index.html', './stil.css', './app.js', './manifest.webmanifest', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png', './daten/app/index.json', './daten/app/kurz.json'];
 const PREFIX = 'weltkueche-';
 const DATEN_SPEICHER = 'weltkueche-daten';

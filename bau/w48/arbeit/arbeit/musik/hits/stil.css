@@ -507,6 +507,7 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
 .kal-fuss { margin-top: 8px; }
 .kal-fuss p { margin: 6px 0 0; }
 .quelle-link { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-weight: 700; }
+.quellen a { min-width: 44px; }
 .kal-fuss .quelle-link { gap: 6px; font-size: 13px; color: var(--karte-mute); text-decoration: none; }
 .kal-fuss .quelle-link svg { font-size: 14px; }
 .leer-karte .k-titel { font-size: 22px; }
@@ -643,6 +644,11 @@ svg.mini-baum .mb-mitte-t { font: 800 16px var(--system); fill: #111; }
   .jz-hero p { padding-right: 0; }
   .jz-hero h2 { font-size: 64px; }
 }
+@media (min-width: 860px) {
+  .kal-seite { display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); gap: 0 20px; align-items: start; }
+  .kal-kopf { position: sticky; top: calc(64px + var(--st)); }
+  .kal-erg .kal-karte:first-child { margin-top: 14px; }
+}
 @media (min-width: 1060px) {
   .liste { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -658,6 +664,10 @@ svg.mini-baum .mb-mitte-t { font: 800 16px var(--system); fill: #111; }
   .jz-hero .bild { width: 150px; }
   .weg { grid-template-columns: repeat(3, 1fr); }
   .filter { top: calc(56px + var(--st)); }
+  .kal-frage { display: none; }
+  .kal-lang { margin: 8px 0; font-size: 19px; }
+  .jb-gross { font-size: 64px; }
+  .sb-name, .jb-hero h2 { font-size: 32px; }
 }
 
 /* ---- Bewegung reduzieren ---- */

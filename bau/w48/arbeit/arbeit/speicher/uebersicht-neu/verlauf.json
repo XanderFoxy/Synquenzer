@@ -8,22 +8,13 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "4.98.0",
+          "version": "4.99.0",
           "neu": [
-            "MS 2000: Original-Bedienfeld als zusätzliche Ansicht (Reiter ORIGINAL)",
-            "MS 2000: Filter 2 und Verzerrer brauchen deutlich weniger Rechenzeit",
-            "Vocoder-Klänge klingen auch ohne Mikrofon",
-            "Ensemble-Klänge gleich laut",
-            "Kein Knacken mehr beim Umschalten",
-            "MS 2000: Verzerrer „Falter“ braucht nur noch etwa so viel Rechenzeit wie „hart“",
-            "Gesang-Fähnchen jetzt auch beim normalen ▶ in Matrix, Loop und Song: jede Runde ab Vorlauf",
-            "Magnet „Loop-Ende minus Vorlauf“ für das Ende-Fähnchen",
-            "MS 2000: Filter 2, Routing, Verzerrer, Hüllkurve 3, Formant (a-e-i-o-u), bis 8 Stimmen",
-            "Gesang-Fähnchen: Ende bis ans Wellenform-Ende, ▶ spielt den Bereich in Schleife mit Vorlauf",
-            "Gesang-Auftakt läuft im Loop mit, Fähnchen zum Verschieben",
-            "Retro-Klänge mit eigener Synth-Platte",
-            "Kompakt-Sammlung mit kleiner Platte und Programm-Knopf",
-            "Klangkorn-Seite, Arp-Gate bis 200 %, Drum-Einzelspur mit Locks, eigene Farben für Spur 9–16"
+            "MS 2000: Original-Bedienfeld (Reiter ORIGINAL), Filter 2, Routing, Verzerrer, Hüllkurve 3, Formant und bis 8 Stimmen",
+            "MS 2000: Arp-Schritte an den Tasten 1–8 und TIMBRE-Umschalter; Filter 2 und Verzerrer brauchen deutlich weniger Rechenzeit",
+            "Eigene Wellen aufnehmen: das Gerät per Mikrofon oder Datei einmessen, klingt danach sofort",
+            "Gesang-Fähnchen: Vorlauf im Loop und bei ▶, Ende bis ans Wellenform-Ende, Magnet zum Loop-Ende",
+            "Vocoder auch ohne Mikrofon, Ensemble gleich laut, kein Knacken beim Umschalten; Retro- und Kompakt-Sammlung, Klangkorn-Seite"
           ]
         },
         {
@@ -132,6 +123,14 @@
       "name": "Mischpult",
       "wochen": [
         {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.2.1",
+          "neu": [
+            "Nach einem Anruf steht der Knopf auf „Abspielen“ und es geht an derselben Stelle weiter"
+          ]
+        },
+        {
           "von": "2026-11-16",
           "bis": "2026-11-22",
           "version": "0.2",
@@ -147,6 +146,14 @@
     "tonpost": {
       "name": "Ton-Post",
       "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "Stand 29.11.2026",
+          "neu": [
+            "Nach einem App-Wechsel geht das Hochladen sofort weiter"
+          ]
+        },
         {
           "von": "2026-11-16",
           "bis": "2026-11-22",
@@ -164,8 +171,10 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "Fassung 15",
+          "version": "Fassung 16",
           "neu": [
+            "Tippen auf Ausblenden, Filter oder „weitere“ reagiert sofort",
+            "Spartricks: Wechsel zwischen den Bereichen ohne Ruckeln",
             "Alle 3,99-€-Filme je Genre, Boxen, Most Wanted, Staffeln für 4,99 €, Adventskalender, Musik",
             "Deine Sammlung: Filme, die du schon hast, werden erkannt – auch mit abweichendem Jahr",
             "Radar zeigt Lücken in 53 Filmreihen"
@@ -227,8 +236,10 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "0.2.4",
+          "version": "0.2.5",
           "neu": [
+            "Summ-Atmung: Unterbrechung gleich beim Raum-Messen – danach geht es richtig weiter",
+            "Schnelles Tippen beendet die Selbsthypnose nicht mehr und zoomt die Seite nicht",
             "Summ-Atmung ohne Missverständnis: summen statt Luft anhalten",
             "Bei einer Unterbrechung pausiert die Übung, „Weiter“ macht dort weiter",
             "Klang & Vagus: Erklärseite mit Evidenz-Ampel, Klang-Atem, Beats, Summ-Atmung, Selbsthypnose"
@@ -301,8 +312,9 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "0.3.0",
+          "version": "0.3.1",
           "neu": [
+            "Offline-Speicher richtet sich wieder ein – die App startet ohne Netz",
             "Dein Muster als Baum mit Verästelungen – jeder Ast mit Lerninhalt und Sprüngen zu verwandten Ästen",
             "Alle Antworten jederzeit ändern – das Muster rechnet sofort neu",
             "Keine Punkte, Prozente oder richtig/falsch mehr – Richtungen in Worten, beide Seiten gleichwertig",
@@ -325,6 +337,17 @@
     "c2": {
       "name": "Feinschliff",
       "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "0.7.0",
+          "neu": [
+            "Nach einer Antwort geht es von selbst weiter – Antippen hält an",
+            "Quiz-Zeit bleibt bei einer Unterbrechung stehen und läuft danach weiter",
+            "Aufnahme beim Sprechen wird bei einer Unterbrechung sauber gespeichert",
+            "Redemittel beim Sprechen landen in den Notizen"
+          ]
+        },
         {
           "von": "2026-11-16",
           "bis": "2026-11-22",
@@ -459,10 +482,10 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "0.2.1",
+          "version": "0.2.2",
           "neu": [
-            "Übung macht nach einer Unterbrechung an derselben Stelle weiter",
-            "Mikrofon verbindet sich nach einer Störung neu",
+            "Bildschirm bleibt an, solange eine Übung oder das Mitsingen läuft",
+            "Nach einer Unterbrechung geht es an derselben Stelle weiter, das Mikrofon verbindet sich neu – auch beim Mitsingen",
             "Atemübung wertet nur das Ausatmen",
             "Geführtes Einsingen mit Takt, Vorsingen → Nachsingen und Prozent-Rückmeldung",
             "Neue App: Vokal-Übungen aus deinen Liedtexten, Lernweg je Songteil, Warm-up und Stimmlage – alles auf deinem Gerät"
@@ -492,6 +515,8 @@
           "bis": "2026-11-29",
           "version": "",
           "neu": [
+            "Personenliste öffnet schneller, nach „Zurück“ stehst du an derselben Stelle",
+            "Rollen lassen sich leichter antippen",
             "Neue App: Wer war's wirklich? 139 Erfindungen mit Zeitleiste"
           ]
         }
@@ -503,10 +528,12 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "Fassung 5",
+          "version": "Fassung 6",
           "neu": [
-            "Mikronesien: Gerichte mit weiteren Quellen zum Nachprüfen",
-            "Alle 308 Gerichte mit Quellen geprüft: 93 Angaben berichtigt, 14 unbelegte gestrichen",
+            "„Zurück“ führt dorthin, wo du herkamst – zum Beispiel zur Merkliste",
+            "Kochmodus-Timer läuft nach Neuladen weiter und klingelt beim Zurückkommen",
+            "Suchtreffer und Merkliste passen auf den Bildschirm",
+            "Alle 308 Gerichte mit Quellen geprüft: 93 Angaben berichtigt, 14 unbelegte gestrichen, Mikronesien ergänzt",
             "Neue App: 194 Länder, 296 Nationalgerichte mit Ur-Rezept, Portionsrechner und Kochmodus"
           ]
         }
@@ -518,16 +545,13 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "1.4",
+          "version": "1.5",
           "neu": [
+            "Neue Themen: Adam und Eva – ein Mensch oder die Menschheit? und El, Elohim, Allah – ein Gott oder viele?",
+            "Bessere Orientierung: Pfadleiste, Inhaltsverzeichnis je Thema, „Zurück zu …“ an dieselbe Stelle",
+            "Themen A–Z und Überschneidungen und Entdeckungen mit Urteil belegt/umstritten/widerlegt",
             "Vier neue Dossiers: älteste Schriften, Religionsvergleich, Vorgeschichte, Wissen der Antike – auch in der Suche",
-            "Arabische Fassung durchgesehen und geprüft",
-            "Netz: Arten der Verknüpfungen berichtigt",
-            "Arabische Ansicht mit Mushaf-Schrift umschaltbar: Āya, Juzʾ, Ḥizb, Seite und Sprungfeld",
-            "Farbige Randstreifen je Art der Anmerkung, mit Legende",
-            "Widerspruchs-Netz mit Sprung-Chips und Rückweg",
-            "Fokus auf den Koran: Thesen unter „Themen“ statt eigenem Reiter",
-            "Neue App: ganzer Koran mit eigener Übersetzung, Einordnung und 16 Themen"
+            "Arabische Fassung durchgesehen und geprüft"
           ]
         }
       ]
@@ -538,8 +562,11 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "1",
+          "version": "2",
           "neu": [
+            "Quiz geht nach einer Antwort von selbst weiter – Antippen hält an",
+            "Quiz und Zeitreise machen nach einer Unterbrechung an derselben Stelle weiter",
+            "Karteikarten reagieren gleich auf den ersten Tipp",
             "Neue App: Geschichte mit Zeitstrahl und Quiz, 67 Orte, 3 Spaziergänge, Geheimtipps"
           ]
         }
@@ -620,16 +647,18 @@
       ]
     },
     "gral": {
-      "name": "Heiliger Gral",
+      "name": "Nur das Beste",
       "wochen": [
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "1.0",
+          "version": "1.1",
           "neu": [
             "Erste Fassung: 21 Bereiche mit je dem besten Allround-Produkt",
             "Preis-Leistung, Geheimtipp und ehrliche Vergleiche je Kategorie",
-            "Suche und Merkliste, läuft auch offline"
+            "Suche und Merkliste, läuft auch offline",
+            "Neuer Name „Nur das Beste“, Nr. 1 je Kategorie groß hervorgehoben",
+            "Startseite als Bestenliste, Startkarte je Bereich mit günstigster Quelle und Spar-Umweg"
           ]
         }
       ]
@@ -640,11 +669,13 @@
         {
           "von": "2026-11-23",
           "bis": "2026-11-29",
-          "version": "1.0",
+          "version": "1.1",
           "neu": [
             "Erste Fassung: 410 Kniffe in 13 Kapiteln",
             "Finder „Ich brauche …“ und Spar-Rechner",
-            "Gefährliches nur als „Finger weg – warum“"
+            "Gefährliches nur als „Finger weg – warum“",
+            "Neuer Look wie die alten Trick-Bücher: Register-Reiter, Schrittbilder mit Figuren, Warnschilder",
+            "Werkzeugleiste wie ein Taschenmesser: Ich brauche, Rechner, Was ist da?, Suche, Merkliste, Heute"
           ]
         }
       ]
@@ -660,6 +691,75 @@
             "Erste Fassung: 1625 Hits in sieben Jahrzehnten",
             "Kauf-Stufen Original → nächstes Original → Compilation",
             "Merkliste „Will ich kaufen“ und „Habe ich“"
+          ]
+        }
+      ]
+    },
+    "klavier": {
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "",
+          "neu": [
+            "Abspielen hält bei einer Unterbrechung an der Stelle an und spielt dort weiter",
+            "Übungen gehen nach einer richtigen Antwort von selbst weiter – Antippen hält an"
+          ]
+        }
+      ]
+    },
+    "bohlen": {
+      "name": "Dieter Bohlen – Fanseite",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.1",
+          "neu": [
+            "Erste Fassung: Zeitleiste, Diskografie mit Filtern, Auftritte und Termine",
+            "Kauf-Knopf „Im Store kaufen“: sucht das genaue Lied und öffnet die iTunes-Store-Kaufseite"
+          ]
+        }
+      ]
+    },
+    "alphaville": {
+      "name": "Alphaville – Fanseite",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.1",
+          "neu": [
+            "Erste Fassung: Zeitleiste, Diskografie mit Filtern, Auftritte und Termine",
+            "Kauf-Knopf „Im Store kaufen“: sucht das genaue Lied und öffnet die iTunes-Store-Kaufseite"
+          ]
+        }
+      ]
+    },
+    "elektronik": {
+      "name": "Elektronik-Werkstatt",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0.1",
+          "neu": [
+            "Erste Fassung: 47 Lektionen, 69 Übungen, Reparatur-Assistent, 4 Fallbeispiele"
+          ]
+        }
+      ]
+    },
+    "autark": {
+      "name": "Autark musizieren",
+      "wochen": [
+        {
+          "von": "2026-11-23",
+          "bis": "2026-11-29",
+          "version": "1.0.1",
+          "neu": [
+            "Erste Fassung: Geräte mit Volt, Ampere, Polarität und passendem Kabel",
+            "Strom-Rechner für Powerbanks, Boxen-Vergleich, Signalweg",
+            "Sicherheitsregel: grün nur, wenn die Polarität gemessen und belegt ist"
           ]
         }
       ]

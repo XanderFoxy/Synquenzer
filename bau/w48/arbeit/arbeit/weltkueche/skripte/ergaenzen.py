@@ -139,6 +139,9 @@ WARUM_ERSETZEN = [
     (r'\bsteht als Referenz\b', 'steht hier als Gericht des Landes'), (r'\bals Referenz\b', 'als Gericht des Landes'),
     (r'\bdas Referenzgericht\b', 'das Gericht des Landes'),
     (r'\b[Ii]n (?:dieser|der) Sammlung ', 'hier '),
+    (r'\s*\(im Bestand(?: erwähnt)?\)', ''), (r', wie im Bestand', ''),
+    (r'darum ist das Gericht im Bestand mit Warnhinweis versehen', 'darum steht beim Rezept ein Warnhinweis'),
+    (r'\bein allgemein anerkanntes Referenzgericht\b', 'ein allgemein anerkanntes Gericht des Landes'),
 ]
 
 

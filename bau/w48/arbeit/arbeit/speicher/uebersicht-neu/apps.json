@@ -5,7 +5,7 @@
       "id": "synq",
       "name": "Synquenzer",
       "link": "https://synquenzer.pages.dev/",
-      "version": "4.98.0",
+      "version": "4.99.0",
       "kurz": "Die Musik-App: Clips, Szenen, Song, Gesang, Mischen und Video – bis 16 Spuren.",
       "ausprobieren": [
         "MS 2000: Reiter ORIGINAL – das Original-Bedienfeld als zusätzliche Ansicht.",
@@ -23,7 +23,7 @@
       "id": "mischpult",
       "name": "Mischpult",
       "link": "https://mischpult.pages.dev/",
-      "version": "0.2",
+      "version": "0.2.1",
       "kurz": "Spuren mischen und mastern, fertige Datei auf Lautheit prüfen.",
       "ausprobieren": [
         "Messwerte an mich schicken – ohne Ton."
@@ -71,7 +71,7 @@
       "id": "mv",
       "name": "Mein Vorteil",
       "link": "https://mein-vorteil.pages.dev/",
-      "version": "Fassung 15",
+      "version": "Fassung 16",
       "kurz": "Deals, Wochenangebote, Filme, Konzerte und Spartricks auf einer Seite – mit Push.",
       "ausprobieren": [
         "Produkte merken: deine Merkliste.",
@@ -85,7 +85,7 @@
       "id": "atem",
       "name": "Atem",
       "link": "https://atem-app.pages.dev/",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "kurz": "Ruhige Atemübungen und Meditationen mit Ansage – alles bleibt auf deinem Gerät.",
       "ausprobieren": [
         "Mehr › Klang & Vagus: Klang-Atem mit Kopfhörern starten.",
@@ -115,7 +115,7 @@
       "id": "ticke",
       "name": "Wie ich ticke",
       "link": "https://wie-ich-ticke.pages.dev/",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "kurz": "Dein Muster erkennen und in Verästelungen weiterlernen – ohne Bewertung, alles in der App.",
       "ausprobieren": [
         "Dein Muster als Baum – jeder Ast zum Lernen und Weiterspringen.",
@@ -128,7 +128,7 @@
       "id": "gesang",
       "name": "Gesangstrainer",
       "link": "https://gesangstrainer.pages.dev/",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "kurz": "Deine Lieder sauber singen: Vokal-Übungen, Lernweg je Songteil, Warm-up und Stimmlage.",
       "ausprobieren": [
         "„Einsingen starten“: 7 Übungen mit Klick, Vorsingen und Prozent.",
@@ -157,7 +157,7 @@
       "id": "c2",
       "name": "Feinschliff",
       "link": "https://feinschliff-app.pages.dev/",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "kurz": "Deutsch auf C2-Niveau in 10-Minuten-Runden: Hören, Lesen, Grammatik, Schreiben, Sprechen.",
       "ausprobieren": [
         "176 Übungen auf C1- und C2-Niveau.",
@@ -225,7 +225,7 @@
       "id": "weltkueche",
       "name": "Weltküche",
       "link": "https://weltkueche.pages.dev/",
-      "version": "Fassung 5",
+      "version": "Fassung 6",
       "kurz": "Von jedem Land das Nationalgericht: Herkunft, Ur-Rezept, heute – mit Portionsrechner und Kochmodus.",
       "ausprobieren": [
         "„Koshari“ suchen, Portionen mit + und − ändern, „Kochmodus starten“.",
@@ -239,13 +239,12 @@
       "id": "koran",
       "name": "Koran im Faktencheck",
       "link": "https://koran-faktencheck.pages.dev/",
-      "version": "1.4",
+      "version": "1.5",
       "kurz": "Der ganze Koran, alle 114 Suren: Arabisch, eigene deutsche Übersetzung, Einordnung zu jeder Stelle und 20 Themen kritisch geprüft.",
       "ausprobieren": [
-        "Unter „Themen“ die vier neuen Dossiers öffnen – etwa „Was die Antike schon wusste“.",
-        "In der Suche „Göbekli Tepe“ oder „Gilgamesch“ eingeben: Treffer aus den Themen stehen oben.",
-        "Bedienung auf Arabisch umstellen und die Mushaf-Schrift einschalten.",
-        "„Netz“ an einem Vers: Chip antippen, hinspringen, mit „Zurück zu …“ heim."
+        "Suche „Schwein“ → Thema öffnen: oben steht „Abschnitt x von 24“, ein Tipp zeigt das Inhaltsverzeichnis.",
+        "Start → „Themen A–Z“ und „Überschneidungen und Entdeckungen“.",
+        "Neue Themen: „Adam und Eva“ und „El, Elohim, Allah“."
       ],
       "in_arbeit": [],
       "brauche": []
@@ -254,7 +253,7 @@
       "id": "rom",
       "name": "Rom",
       "link": "https://rom-app.pages.dev/",
-      "version": "1",
+      "version": "2",
       "kurz": "Römische Geschichte spielerisch lernen und Rom entdecken: Zeitstrahl, Quiz, 67 Orte mit Karte, Spaziergänge, Geheimtipps.",
       "ausprobieren": [
         "Lernen › Zeitreise: Ereignisse in die richtige Reihenfolge ziehen.",
@@ -336,25 +335,23 @@
     },
     {
       "id": "gral",
-      "name": "Heiliger Gral",
-      "link": "https://heiliger-gral.pages.dev/",
-      "version": "1.0",
-      "kurz": "Je Bereich das eine beste Allround-Produkt, dazu Preis-Leistung, Geheimtipp und ehrliche Vergleiche – 21 Bereiche, rund 300 Kategorien.",
+      "name": "Nur das Beste",
+      "link": "https://nur-das-beste.pages.dev/",
+      "version": "1.1",
+      "kurz": "Je Bereich die Nr. 1 – das beste Allround-Produkt mit günstigster Quelle und Spar-Umweg –, dazu Preis-Tipp, Geheimtipp und ehrliche Vergleiche.",
       "ausprobieren": [
-        "Einen Bereich antippen und die oberste Karte lesen.",
-        "Suche: ein Produkt oder eine Kategorie eingeben.",
-        "Merkliste: eine Karte merken und wiederfinden."
+        "Startseite: die Bestenliste mit der Nr. 1 je Bereich.",
+        "Einen Bereich öffnen: oben die große Karte „Nr. 1 · Beste Wahl“.",
+        "„Kostenlos lesen“: 45 gemeinfreie Bücher."
       ],
-      "in_arbeit": [
-        "Startansicht mit Foto, günstigster Quelle und Spar-Umweg je Bereich"
-      ],
+      "in_arbeit": [],
       "brauche": []
     },
     {
       "id": "umdieecke",
       "name": "Um die Ecke",
       "link": "https://um-die-ecke.pages.dev/",
-      "version": "1.0",
+      "version": "1.1",
       "kurz": "410 Abkürzungen für den Alltag: dasselbe billiger, schneller oder mit dem, was schon da ist – mit Ersparnis, Grenzen und klaren Finger-weg-Warnungen.",
       "ausprobieren": [
         "„Ich brauche …“: zum Beispiel „Draht biegen“ eintippen.",
@@ -378,6 +375,61 @@
       "in_arbeit": [
         "Nummer 1 jeder Woche, Jahrbuch je Jahr, Künstler-Steckbriefe und Stil-Stammbaum"
       ],
+      "brauche": []
+    },
+    {
+      "id": "autark",
+      "name": "Autark musizieren",
+      "link": "https://autark-musik.pages.dev/",
+      "version": "1.0.1",
+      "kurz": "Strom und Sound ohne Steckdose: welches Kabel, welche Powerbank, welche Box zu deinen Geräten passt – mit Polaritäts-Check, Strom-Rechner und Signalweg.",
+      "ausprobieren": [
+        "„Beispiel-Setup ansehen“ antippen und die Kabel je Gerät ansehen.",
+        "Unter „Strom“ Geräte und Stunden wählen: reicht eine Powerbank?",
+        "Unter „Boxen“ nach Akku und Lautstärke filtern."
+      ],
+      "in_arbeit": [],
+      "brauche": []
+    },
+    {
+      "id": "bohlen",
+      "name": "Dieter Bohlen – Fanseite",
+      "link": "https://bohlen-archiv.pages.dev/",
+      "version": "1.1",
+      "kurz": "Leben, alle offiziellen Veröffentlichungen von Modern Talking und Blue System, fast 1000 Produktionen für andere, Auftritte und Termine.",
+      "ausprobieren": [
+        "Diskografie: „Cheri Cheri Lady“ suchen und die Knöpfe Kaufen, Video, Songtext antippen.",
+        "„Für andere“: wem er Hits geschrieben hat.",
+        "Auftritte als Karte."
+      ],
+      "in_arbeit": [],
+      "brauche": []
+    },
+    {
+      "id": "alphaville",
+      "name": "Alphaville – Fanseite",
+      "link": "https://alphaville-archiv.pages.dev/",
+      "version": "1.1",
+      "kurz": "Alphaville und Marian Gold: Entstehung, alle offiziellen Veröffentlichungen, Mitwirkungen, Konzerte und nächste Termine.",
+      "ausprobieren": [
+        "„Konzerte & Termine“ auf Karte umschalten.",
+        "Diskografie nach Jahrzehnt filtern."
+      ],
+      "in_arbeit": [],
+      "brauche": []
+    },
+    {
+      "id": "elektronik",
+      "name": "Elektronik-Werkstatt",
+      "link": "https://elektronik-werkstatt.pages.dev/",
+      "version": "1.0.1",
+      "kurz": "Elektronik spielerisch lernen und alte Geräte selbst reparieren: 47 Lektionen mit Übungen, Reparatur-Assistent, Fallbeispiele, klare Sicherheitsregeln.",
+      "ausprobieren": [
+        "Lektion 1 mit Quiz, danach ist Lektion 2 frei.",
+        "Übung Ohm-Regler oder Farbring-Knacker.",
+        "Reparieren: „Display dunkel oder kaputt“ durchgehen."
+      ],
+      "in_arbeit": [],
       "brauche": []
     }
   ],
