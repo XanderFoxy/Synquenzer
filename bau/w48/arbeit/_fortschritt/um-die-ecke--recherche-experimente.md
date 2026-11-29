@@ -10,5 +10,6 @@ Ziel: arbeit/umdieecke/daten/experimente.json ; Bausteine in arbeit/umdieecke/ba
 - e4_strom (ex13–16) fertig
 - e5_kristalle (ex17–19), e6_druck (ex20–22) fertig
 - e7_glanz (ex23–28) fertig
+- e8_finger_weg (fw01–07) fertig
 ## Nächster Schritt
 - Weitere Wiki-Auszüge (Trockeneis, Natriumhydroxid, Seifenblase gelesen?) dann Bausteine e1..e8 schreiben, dann bauen.py

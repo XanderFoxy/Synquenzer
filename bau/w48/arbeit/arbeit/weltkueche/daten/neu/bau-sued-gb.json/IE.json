@@ -1,0 +1,142 @@
+{
+ "land": "Irland",
+ "iso2": "IE",
+ "referenz": {
+  "name_des_gerichts": "Irish Stew (irischer Lammeintopf)",
+  "schon_vorhanden": true,
+  "warum": "Allgemein als Nationalgericht Irlands anerkannt und das bekannteste irische Gericht im Ausland. Ehrlich: Ebenso typisch sind das Sodabrot (in Listen irischer Nationalgerichte neben dem Stew genannt) sowie Speck mit Kohl; ein amtliches Nationalgericht gibt es nicht.",
+  "quelle": "https://en.wikipedia.org/wiki/Irish_stew ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Irisches Sodabrot",
+   "original": "Brown soda bread (wheaten bread; irisch: arán sóide)",
+   "kurz": "Ein schnelles Vollkornbrot ohne Hefe, nur mit Natron und Buttermilch gelockert, mit einem tiefen Kreuz in der Kruste – warm mit Butter das Brot zu jedem irischen Essen.",
+   "herkunft": "Der irische Weizen ist kleberarm und eignet sich schlecht für Hefebrot. Mit dem Natron (bread soda), das Anfang des 19. Jahrhunderts aufkam, ließ sich daraus trotzdem lockeres Brot backen; in Irland ist Sodabrot seit den 1830er-Jahren bekannt und war um 1860 das übliche Hausbrot im ganzen Land, gebacken im Topf über dem Torffeuer oder auf der Herdplatte. Das Kreuz, das man vor dem Backen einschneidet, soll nach altem Volksglauben die Feen herauslassen und als Segen dienen – praktisch sorgt es dafür, dass das Brot gleichmäßig durchbäckt. Im Norden heißt das Vollkornbrot „wheaten“, die flachen Viertel aus Weißmehl „soda farls“.",
+   "urrezept": "Grobes Vollkorn- und Weißmehl werden mit Salz und Natron gemischt und mit Buttermilch rasch zu einem weichen Teig verrührt, rund geformt, kreuzweise eingeschnitten und sofort gebacken.",
+   "heute": "Zum Frühstück, zu Suppe und Eintopf, mit Räucherlachs; viele Familien geben Haferflocken, Melasse oder Ei dazu. In Nordirland gehört der gebratene Soda-Farl zum Ulster Fry.",
+   "echt_tipps": [
+    "Buttermilch – ihre Säure lässt das Natron arbeiten",
+    "Teig nur kurz verrühren, nicht kneten",
+    "Sofort nach dem Mischen in den heißen Ofen",
+    "Tief kreuzweise einschneiden und zum Abkühlen in ein Tuch wickeln"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Nordirland", "was": "Soda farls – flache, in Viertel geschnittene Fladen aus Weißmehl, auf der Platte gebacken und im Ulster Fry gebraten."}
+   ],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "grobes Weizenvollkornmehl"},
+    {"menge": 200, "einheit": "g", "zutat": "Weizenmehl Type 405"},
+    {"menge": 30, "einheit": "g", "zutat": "kernige Haferflocken (nach Wunsch)"},
+    {"menge": 1, "einheit": "TL", "zutat": "Natron (Backsoda)"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 450, "einheit": "ml", "zutat": "Buttermilch"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zuckerrübensirup oder Melasse (nach Wunsch)"}
+   ],
+   "portionen": 8,
+   "schritte": [
+    "Backofen auf 220 °C Ober-/Unterhitze vorheizen und ein Blech mit Mehl bestäuben.",
+    "Beide Mehlsorten, Haferflocken, Natron (durch ein Sieb, damit keine Klümpchen bleiben) und Salz in einer großen Schüssel mischen.",
+    "Buttermilch (mit dem Sirup verrührt) auf einmal zugeben und mit einem Löffel oder der Hand rasch zu einem weichen, klebrigen Teig verbinden – nicht kneten.",
+    "Auf bemehlter Fläche zu einem runden Laib von etwa 5 cm Höhe formen und auf das Blech legen.",
+    "Mit einem bemehlten Messer ein tiefes Kreuz bis fast zum Boden einschneiden.",
+    "15 Minuten bei 220 °C backen, dann auf 200 °C herunterschalten und weitere 25–30 Minuten backen, bis das Brot beim Klopfen auf die Unterseite hohl klingt.",
+    "In ein sauberes Küchentuch gewickelt auf einem Gitter abkühlen lassen und am selben Tag mit Butter essen."
+   ],
+   "zeit_min": 55,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Irish soda bread – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Irish_soda_bread"},
+    {"titel": "Soda bread – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Soda_bread"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Bekannt vor allem in Irland, Großbritannien und bei irischen Gemeinden in Nordamerika (besonders um den St. Patrick's Day), nicht weltweit verbreitet."
+  },
+  {
+   "name": "Irische Kartoffelpfannkuchen",
+   "original": "Boxty (irisch: bacstaí)",
+   "kurz": "Pfannkuchen aus fein geriebenen rohen und gestampften gekochten Kartoffeln mit Mehl und Buttermilch, in Butter goldbraun gebraten – außen knusprig, innen zart.",
+   "herkunft": "Boxty ist ein traditioneller irischer Kartoffelpfannkuchen und vor allem mit den nördlichen Midlands, Nord-Connacht und dem Süden Ulsters verbunden, besonders mit den Grafschaften Leitrim, Mayo, Sligo, Fermanagh, Longford und Cavan. Typisch ist, dass fein geriebene rohe Kartoffel verwendet wird – das gibt die feine, glatte Konsistenz. Ein alter Reim sagt: „Boxty on the griddle, boxty in the pan, if you can't make boxty, you'll never get a man.“",
+   "urrezept": "Geriebene rohe Kartoffel wird ausgedrückt, mit gestampften gekochten Kartoffeln, Mehl, Salz und Buttermilch zu einem dicken Teig verrührt und auf der Herdplatte oder in der Pfanne gebacken.",
+   "heute": "Als Beilage zum Frühstück oder als Hauptgericht, gefüllt oder mit Lachs, Speck oder Pilzen; auch Restaurants in Dublin und außerhalb der Herkunftsgegend haben es inzwischen auf der Karte. Neben dem Pfannkuchen gibt es Boxty-Knödel und Boxty-Brot.",
+   "echt_tipps": [
+    "Rohe Kartoffeln fein reiben und kräftig ausdrücken",
+    "Halb rohe, halb gekochte Kartoffeln",
+    "Die abgesetzte Stärke aus dem Kartoffelwasser wieder unterrühren",
+    "In Butter bei mittlerer Hitze langsam braten"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "rohe mehligkochende Kartoffeln"},
+    {"menge": 250, "einheit": "g", "zutat": "gekochte Kartoffeln, gestampft"},
+    {"menge": 150, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 1, "einheit": "TL", "zutat": "Backpulver"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 200, "einheit": "ml", "zutat": "Buttermilch"},
+    {"menge": 40, "einheit": "g", "zutat": "Butter zum Braten"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die rohen Kartoffeln schälen und fein reiben. In einem sauberen Tuch über einer Schüssel kräftig ausdrücken; das Wasser 5 Minuten stehen lassen.",
+    "Das Wasser vorsichtig abgießen, die abgesetzte Stärke am Boden behalten.",
+    "Geriebene und gestampfte Kartoffeln mit der Stärke, Mehl, Backpulver und Salz mischen.",
+    "Die Buttermilch nach und nach einrühren, bis ein dicker, streichfähiger Teig entsteht.",
+    "Etwas Butter in einer schweren Pfanne bei mittlerer Hitze schmelzen. Je 2 EL Teig hineingeben und zu Pfannkuchen von 1 cm Dicke verstreichen.",
+    "4–5 Minuten je Seite goldbraun braten, bis sie innen durchgegart sind. Warm halten und mit der restlichen Butter weiterbraten. Warm servieren, z. B. mit Speck, Räucherlachs oder Spiegelei."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Boxty – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Boxty"},
+    {"titel": "Irish cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Irish_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein irisches Regionalgericht, außerhalb Irlands kaum bekannt."
+  },
+  {
+   "name": "Dubliner Wurst-Speck-Kartoffeltopf",
+   "original": "Dublin coddle (irisch: cadal)",
+   "kurz": "Schweinswürstchen, Speckscheiben, Kartoffeln und Zwiebeln, Schicht um Schicht im geschlossenen Topf sanft gegart – ein blasser, aber herzhafter Dubliner Klassiker.",
+   "herkunft": "Coddle wird besonders mit Dublin verbunden und war oft eine Art, Reste zu verwerten. Der Name kommt vom englischen „to coddle“, sanft unter dem Siedepunkt garen. Es soll ein Lieblingsessen der Schriftsteller Jonathan Swift und Seán O'Casey gewesen sein und kommt in mehreren Texten über Dublin vor, auch bei James Joyce. Weil es für Uneingeweihte wenig appetitlich aussieht, verteidigen Dubliner ihr Gericht gern – viele Liebhaber halten es sogar für Schummelei, die Würstchen vorher anzubraten.",
+   "urrezept": "Grob geschnittene Schweinswürstchen und Speckscheiben (rashers) werden mit Kartoffeln und Zwiebeln geschichtet und in der Brühe, die beim Kochen von Speck und Würsten entsteht, im fest verschlossenen Topf gegart; gewürzt nur mit Salz, Pfeffer und etwas Petersilie, früher manchmal mit Graupen.",
+   "heute": "Ein Winteressen, traditionell mit Sodabrot zum Auftunken; manche bräunen Würste und Speck doch vorher an.",
+   "echt_tipps": [
+    "Würstchen traditionell nicht anbraten",
+    "Ein Topf mit gut schließendem Deckel – oben dämpft, unten köchelt es",
+    "Nur Salz, Pfeffer und Petersilie",
+    "Mit Sodabrot servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 8, "einheit": "Stk", "zutat": "Schweinswürstchen (irische oder britische Art)"},
+    {"menge": 8, "einheit": "Scheiben", "zutat": "Back Bacon oder Frühstücksspeck"},
+    {"menge": 1, "einheit": "kg", "zutat": "mehligkochende Kartoffeln, in dicken Stücken"},
+    {"menge": 2, "einheit": "Stk", "zutat": "große Zwiebeln, in Scheiben"},
+    {"menge": 600, "einheit": "ml", "zutat": "Wasser oder milde Brühe"},
+    {"menge": 1, "einheit": "TL", "zutat": "schwarzer Pfeffer"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz (vorsichtig, der Speck ist salzig)"},
+    {"menge": 1, "einheit": "Bund", "zutat": "glatte Petersilie, gehackt"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Würstchen und Speck in große Stücke schneiden.",
+    "In einem schweren Topf mit Deckel (oder Bräter) eine Lage Zwiebeln, dann Kartoffeln, dann Wurst und Speck schichten; mit Pfeffer und Petersilie bestreuen. Wiederholen, mit Kartoffeln abschließen.",
+    "Wasser oder Brühe angießen, sodass die Zutaten etwa zu zwei Dritteln bedeckt sind.",
+    "Aufkochen lassen, dann Deckel fest schließen und bei sehr kleiner Hitze (oder im Ofen bei 150 °C) 1½–2 Stunden sanft garen.",
+    "Abschmecken, mit Petersilie bestreuen und in tiefen Tellern mit Sodabrot servieren."
+   ],
+   "zeit_min": 135,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Coddle – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Coddle"},
+    {"titel": "Irish cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Irish_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Typisch für Dublin, außerhalb Irlands kaum bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Irish Stew (irischer Lammeintopf)", "grund": "Unter seinem Namen weltweit bekannt und in Kochbüchern und Pubs vieler Länder verbreitet."}
+ ]
+}

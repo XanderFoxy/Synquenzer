@@ -1,0 +1,407 @@
+{
+ "land": "Frankreich",
+ "iso2": "FR",
+ "referenz": {
+  "name_des_gerichts": "Bœuf bourguignon",
+  "schon_vorhanden": false,
+  "warum": "Frankreich hat kein offizielles Nationalgericht. In der Umfrage „Les Français et la gastronomie“ von Ipsos bva (2026, 1000 Befragte) nannten 46 % den Bœuf bourguignon als das Gericht, das Frankreich in der Welt am besten vertritt – vor Cassoulet (27 %) und Blanquette de veau (23 %); schon 2025 lag er bei Ipsos mit 39 % vorn. Ehrlich zum Streit: Der vorhandene Pot-au-feu wird ebenfalls oft Nationalgericht genannt (etwa von National Geographic; der Koch Raymond Blanc nennt ihn das gefeiertste Gericht Frankreichs) – er ist das Symbol der Familienküche, der Bourguignon das Aushängeschild nach außen.",
+  "quelle": [
+   {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"},
+   {"titel": "Ipsos: Bœuf bourguignon, cassoulet et blanquette de veau – les 3 plats ambassadeurs de la France (2025)", "url": "https://www.ipsos.com/fr-fr/boeuf-bourguignon-cassoulet-et-blanquette-de-veau-les-3-plats-ambassadeurs-de-la-france"},
+   {"titel": "Pot-au-feu – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pot-au-feu"},
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt France", "url": "https://en.wikipedia.org/wiki/National_dish"}
+  ]
+ },
+ "korrekturen": [
+  {
+   "gericht": "Pot-au-feu",
+   "feld": "herkunft",
+   "alt": "In Frankreich wird er oft als Inbegriff der familiären Küche und als eine Art Nationalgericht bezeichnet …",
+   "neu": "In Frankreich wird er oft als Inbegriff der familiären Küche und als eine Art Nationalgericht bezeichnet; als Aushängeschild Frankreichs in der Welt nennen die Franzosen in Umfragen aber häufiger den Bœuf bourguignon.",
+   "grund": "Kein Fehler, aber der Satz würde sonst der neuen Referenz widersprechen.",
+   "quelle": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Burgunder Rindfleischtopf",
+   "original": "Bœuf bourguignon (bœuf à la bourguignonne)",
+   "kurz": "Rindfleisch, stundenlang in Rotwein geschmort, mit Speck, Perlzwiebeln und Champignons – für die Franzosen das Gericht, das ihr Land in der Welt am besten vertritt.",
+   "herkunft": "Unter diesem Namen ist das Gericht erst 1867 belegt, in Pierre Larousses großem Universallexikon; verwandte Rezepte „à la bourguignonne“ für Lamm und Kaninchen tauchen in den 1840er- bis 1860er-Jahren auf. Nach heutigem Wissensstand ist es wahrscheinlich kein altes Regionalrezept aus Burgund, sondern wurde erst im 20. Jahrhundert als burgundische Spezialität angesehen – der Name kommt vor allem vom Rotwein. Weltbekannt machte es das Kochbuch „Mastering the Art of French Cooking“ (1961) von Julia Child, Simone Beck und Louisette Bertholle. In Ipsos-Umfragen 2025 und 2026 nannten die Franzosen den Bourguignon als besten Botschafter ihrer Küche.",
+   "urrezept": "Würfel von Rindfleisch mit Speck angebraten, mit Mehl bestäubt, in Rotwein und Brühe mit Kräuterbündel, Knoblauch und Zwiebeln geschmort und mit glasierten Perlzwiebeln und Champignons vollendet.",
+   "heute": "Meist mit Burgunder oder einem anderen kräftigen Rotwein, über Nacht durchgezogen; dazu Salzkartoffeln, Kartoffelpüree oder Nudeln.",
+   "echt_tipps": [
+    "Fleisch gut trocken tupfen und in kleinen Portionen anbraten, damit es bräunt statt kocht",
+    "Einen Rotwein nehmen, den man auch trinken würde",
+    "Perlzwiebeln und Pilze getrennt anbraten und erst zum Schluss zugeben",
+    "Am Vortag kochen – aufgewärmt schmeckt er runder"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Julia Child, Simone Beck und Louisette Bertholle", "was": "Ihr Kochbuch von 1961 machte das Gericht in den USA und weltweit bekannt."}
+   ],
+   "zutaten": [
+    {"menge": 1.5, "einheit": "kg", "zutat": "Rinderschmorfleisch (Schulter oder Wade) in 5-cm-Würfeln"},
+    {"menge": 200, "einheit": "g", "zutat": "geräucherter Bauchspeck am Stück"},
+    {"menge": 2, "einheit": "EL", "zutat": "Öl"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Karotten"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Knoblauchzehen"},
+    {"menge": 2, "einheit": "EL", "zutat": "Weizenmehl"},
+    {"menge": 1, "einheit": "EL", "zutat": "Tomatenmark"},
+    {"menge": 750, "einheit": "ml", "zutat": "kräftiger Rotwein (z. B. Burgunder)"},
+    {"menge": 400, "einheit": "ml", "zutat": "Rinderbrühe"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"},
+    {"menge": 300, "einheit": "g", "zutat": "Perlzwiebeln oder Schalotten"},
+    {"menge": 300, "einheit": "g", "zutat": "Champignons"},
+    {"menge": 30, "einheit": "g", "zutat": "Butter"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ofen auf 160 °C vorheizen. Speck in Streifen schneiden und im Öl in einem Schmortopf knusprig auslassen, herausnehmen.",
+    "Fleisch trocken tupfen und portionsweise im Fett rundum kräftig braun anbraten, herausnehmen und salzen.",
+    "Gewürfelte Karotten und Zwiebel im Topf anrösten, Knoblauch und Tomatenmark kurz mitrösten. Fleisch und Speck zurückgeben, mit Mehl bestäuben und 2 Minuten rühren.",
+    "Wein und Brühe angießen, Kräuterbündel zugeben, aufkochen und zugedeckt im Ofen 2,5–3 Stunden schmoren, bis das Fleisch weich ist.",
+    "Kurz vor Ende Perlzwiebeln in der Hälfte der Butter goldbraun glasieren, Pilze in der restlichen Butter scharf anbraten.",
+    "Kräuterbündel entfernen, Soße nach Bedarf auf dem Herd sämig einkochen, Zwiebeln und Pilze unterheben, abschmecken und mit Kartoffeln servieren."
+   ],
+   "zeit_min": 210,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Beef bourguignon – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Beef_bourguignon"},
+    {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Weltweit eines der bekanntesten französischen Gerichte, auf mehreren Kontinenten auf Speisekarten und in Kochbüchern verbreitet."
+  },
+  {
+   "name": "Hähnchen in Rotwein",
+   "original": "Coq au vin",
+   "kurz": "Hähnchen langsam in Rotwein geschmort, mit Speck, Pilzen und kleinen Zwiebeln – Bistroküche, die nach Burgund schmeckt.",
+   "herkunft": "Legenden führen das Gericht bis ins alte Gallien und zu Julius Caesar zurück, schriftlich belegt ist es aber erst im frühen 20. Jahrhundert, etwa in einem französischen Kochbuch von 1906; ein ähnliches Gericht mit Weißwein steht schon in einem Kochbuch von 1864. Ursprünglich nahm man einen alten Hahn, dessen zähes Fleisch das lange Schmoren brauchte. Meist wird roter Burgunder verwendet; je nach Region gibt es Varianten wie Coq au vin jaune aus dem Jura, Coq au Riesling aus dem Elsass oder Coq au Champagne.",
+   "urrezept": "Ein alter Hahn in Stücken, mit Speck angebraten, mit Weinbrand flambiert und in Rotwein mit Zwiebeln, Knoblauch und Kräutern geschmort, die Soße mit dem Blut oder mit Mehl gebunden.",
+   "heute": "Mit Hähnchenschenkeln statt Hahn, oft über Nacht in Wein mariniert; dazu Salzkartoffeln, Nudeln oder Baguette.",
+   "echt_tipps": [
+    "Keulen und Schenkel nehmen – Brust wird beim Schmoren trocken",
+    "Das Fleisch über Nacht im Wein marinieren",
+    "Speck, Pilze und Zwiebeln getrennt bräunen, sie geben der Soße Tiefe",
+    "Die Soße zum Schluss kräftig einkochen, bis sie glänzt"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Elsass", "was": "Coq au Riesling mit Weißwein und Sahne."},
+    {"wer": "Jura", "was": "Coq au vin jaune mit dem gelben Jurawein und Morcheln."}
+   ],
+   "zutaten": [
+    {"menge": 1.6, "einheit": "kg", "zutat": "Hähnchenschenkel und -keulen"},
+    {"menge": 750, "einheit": "ml", "zutat": "kräftiger Rotwein"},
+    {"menge": 150, "einheit": "g", "zutat": "geräucherter Bauchspeck"},
+    {"menge": 1, "einheit": "EL", "zutat": "Öl"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Karotte"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Knoblauchzehen"},
+    {"menge": 2, "einheit": "EL", "zutat": "Weizenmehl"},
+    {"menge": 3, "einheit": "EL", "zutat": "Weinbrand (Cognac)"},
+    {"menge": 250, "einheit": "ml", "zutat": "Hühnerbrühe"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"},
+    {"menge": 250, "einheit": "g", "zutat": "Champignons"},
+    {"menge": 200, "einheit": "g", "zutat": "Perlzwiebeln"},
+    {"menge": 30, "einheit": "g", "zutat": "Butter"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Hähnchenteile mit grob geschnittener Karotte, Zwiebel, Knoblauch und Kräuterbündel in den Wein legen und zugedeckt über Nacht im Kühlschrank marinieren.",
+    "Fleisch herausnehmen und trocken tupfen, Marinade mit Gemüse aufheben. Speck in Streifen im Öl auslassen und herausnehmen.",
+    "Hähnchen im Speckfett rundum goldbraun anbraten, salzen, mit Mehl bestäuben und kurz wenden. Mit dem Weinbrand ablöschen (Vorsicht bei offener Flamme).",
+    "Marinade samt Gemüse und Kräutern, Brühe und Speck zugeben, aufkochen und zugedeckt bei kleiner Hitze 60–75 Minuten schmoren.",
+    "Inzwischen Perlzwiebeln und Pilze in Butter getrennt goldbraun braten.",
+    "Fleisch herausnehmen, Soße durch ein Sieb gießen und sämig einkochen. Fleisch, Zwiebeln und Pilze zurückgeben, kurz erhitzen, abschmecken und servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Coq au vin – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Coq_au_vin"},
+    {"titel": "Coq au vin – Wikipedia", "url": "https://de.wikipedia.org/wiki/Coq_au_vin"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Unter dem französischen Namen weltweit bekannt und auf mehreren Kontinenten auf Speisekarten zu finden."
+  },
+  {
+   "name": "Kalbsragout in weißer Soße",
+   "original": "Blanquette de veau",
+   "kurz": "Zartes Kalbfleisch, nicht angebraten, sondern sanft gegart, in einer hellen Sahnesoße mit Eigelb und Zitrone, dazu Reis – Frankreichs Familien-Sonntagsessen.",
+   "herkunft": "Der Name kommt von „blanc“ (weiß): Das Fleisch wird nicht angebraten, sondern mit Kräutern in Brühe gegart, und die Soße wird mit Sahne, Eigelb und Zitronensaft gebunden. Ältere englische und französische Kochbücher kennen die Technik schon im 18. Jahrhundert. In einer französischen Fernsehumfrage zu Lieblings-Fleischgerichten kam die Blanquette unter die ersten fünf; in der Ipsos-Umfrage 2026 nannten 23 % sie als eines der Gerichte, die Frankreich in der Welt am besten vertreten.",
+   "urrezept": "Kalbfleisch aus Schulter oder Brust in Wasser oder Fond mit Zwiebel, Möhre und Kräutern gegart, die Brühe mit heller Mehlschwitze gebunden und mit Eigelb, Sahne und Zitrone legiert; dazu Champignons und Perlzwiebeln.",
+   "heute": "Klassisch mit Reis, auch mit Salzkartoffeln oder Nudeln; in Bistros oft als Tagesgericht.",
+   "echt_tipps": [
+    "Fleisch erst blanchieren und abspülen – so bleibt die Soße schön hell",
+    "Nie anbraten, nur sanft köcheln lassen",
+    "Die Eigelb-Sahne-Bindung nicht mehr kochen lassen",
+    "Ein Spritzer Zitrone ganz zum Schluss macht die Soße frisch"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 1.2, "einheit": "kg", "zutat": "Kalbsschulter oder Kalbsbrust in großen Würfeln"},
+    {"menge": 1.5, "einheit": "l", "zutat": "Wasser oder heller Kalbsfond"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, mit 2 Nelken gespickt"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Karotten"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Lauchstange"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"},
+    {"menge": 250, "einheit": "g", "zutat": "kleine Champignons"},
+    {"menge": 150, "einheit": "g", "zutat": "Perlzwiebeln"},
+    {"menge": 40, "einheit": "g", "zutat": "Butter"},
+    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 200, "einheit": "ml", "zutat": "Crème fraîche oder Sahne"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Eigelb"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"},
+    {"menge": 300, "einheit": "g", "zutat": "Langkornreis zum Servieren"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Fleisch in kaltem Wasser aufkochen, 2 Minuten sprudeln lassen, abgießen und kalt abspülen.",
+    "Mit Wasser oder Fond, gespickter Zwiebel, Karotten, Lauch, Kräuterbündel und Salz wieder aufsetzen und bei kleiner Hitze 75–90 Minuten sanft köcheln, bis das Fleisch weich ist.",
+    "Pilze und Perlzwiebeln in einer Kelle Brühe 10 Minuten garen. Reis nach Packung kochen.",
+    "Fleisch herausnehmen, Brühe abseihen. Butter schmelzen, Mehl einrühren, mit etwa 700 ml Brühe aufgießen und 10 Minuten zu einer glatten Soße köcheln.",
+    "Crème fraîche mit Eigelb verquirlen, vom Herd genommen in die Soße rühren und nicht mehr kochen. Mit Zitrone, Salz und Pfeffer abschmecken.",
+    "Fleisch, Pilze und Zwiebeln in der Soße erwärmen und mit Reis servieren."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Blanquette de veau – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Blanquette_de_veau"},
+    {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Frankreich ein Liebling, im Ausland aber weit weniger bekannt als Bourguignon oder Coq au vin."
+  },
+  {
+   "name": "Cassoulet",
+   "original": "Cassoulet (de Castelnaudary, de Carcassonne, de Toulouse)",
+   "kurz": "Weiße Bohnen, stundenlang im Tontopf mit Ente, Wurst und Schweinefleisch geschmort, bis eine goldene Kruste entsteht – Südwestfrankreich in einem Topf.",
+   "herkunft": "Der Legende nach erfanden die Bewohner von Castelnaudary das Gericht 1355 während einer englischen Belagerung im Hundertjährigen Krieg – tatsächlich gab es diese Belagerung nicht. Benannt ist es nach dem Tontopf, der „cassole“. Man unterscheidet traditionell drei Städte: Castelnaudary (Schwein, manchmal eingelegte Gans), Carcassonne (mit Hammelkeule und in der Saison Rebhuhn) und Toulouse (mit Toulouser Wurst). Seit 1970 wacht die „Grande Confrérie du Cassoulet“ über die Tradition. In der Ipsos-Umfrage 2026 nannten 27 % den Cassoulet als Aushängeschild Frankreichs.",
+   "urrezept": "Getrocknete weiße Bohnen, mit Schwarte, Knoblauch und Kräutern vorgekocht, dann mit Schweinefleisch, Wurst und eingelegtem Geflügel im Tontopf im Ofen lange geschmort, wobei die Kruste mehrmals eingestoßen wird.",
+   "heute": "Mit Entenconfit und Toulouser Wurst, oft im Glas oder in der Dose zu kaufen; in Restaurants im Südwesten in der Cassole serviert.",
+   "echt_tipps": [
+    "Bohnen über Nacht einweichen und vorkochen, ohne sie weich zu kochen",
+    "Lange im Ofen garen, nicht auf dem Herd",
+    "Die Kruste während des Backens mehrmals einstoßen – die Tradition spricht von sieben Mal",
+    "Ein Tontopf hält die Wärme gleichmäßig"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Castelnaudary", "was": "Gilt als „Hauptstadt des Cassoulets“; Version mit Schwein und Confit."},
+    {"wer": "Toulouse", "was": "Version mit der groben Toulouser Wurst."}
+   ],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "getrocknete weiße Bohnen"},
+    {"menge": 150, "einheit": "g", "zutat": "Schweineschwarte oder Bauchspeck"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 4, "einheit": "Stk", "zutat": "Knoblauchzehen"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer)"},
+    {"menge": 4, "einheit": "Stk", "zutat": "eingelegte Entenkeulen (Confit)"},
+    {"menge": 400, "einheit": "g", "zutat": "Toulouser Wurst oder grobe Bratwurst"},
+    {"menge": 400, "einheit": "g", "zutat": "Schweineschulter in Würfeln"},
+    {"menge": 2, "einheit": "EL", "zutat": "Tomatenmark"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"},
+    {"menge": 3, "einheit": "EL", "zutat": "Semmelbrösel (nach Belieben)"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Bohnen über Nacht in reichlich kaltem Wasser einweichen.",
+    "Abgießen, mit Schwarte, halbierter Zwiebel, 2 Knoblauchzehen und Kräuterbündel in frischem Wasser aufsetzen und 60 Minuten köcheln, bis sie fast weich sind; erst am Ende salzen. Kochwasser aufheben.",
+    "Entenkeulen in einer Pfanne im eigenen Fett anbraten. Im Entenfett die Wurst und die Schweinewürfel bräunen, restlichen Knoblauch und Tomatenmark kurz mitrösten.",
+    "Ofen auf 160 °C vorheizen. In einem Tontopf Bohnen, Fleisch und Wurst schichten, mit Bohnenkochwasser knapp bedecken, pfeffern und nach Belieben mit Bröseln bestreuen.",
+    "3 Stunden im Ofen garen. Immer wenn sich eine Kruste gebildet hat, sie mit einem Löffel einstoßen und bei Bedarf etwas Kochwasser nachgießen.",
+    "Mit der letzten goldenen Kruste im Topf servieren."
+   ],
+   "zeit_min": 300,
+   "schwierigkeit": "schwer",
+   "quellen": [
+    {"titel": "Cassoulet – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cassoulet"},
+    {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Feinschmeckern weltweit ein Begriff, aber außerhalb Frankreichs wenig verbreitet."
+  },
+  {
+   "name": "Lothringer Speckkuchen",
+   "original": "Quiche lorraine",
+   "kurz": "Mürbeteig, gefüllt mit einem Guss aus Eiern und Sahne und knusprigem Speck – im Original ohne Käse. Aus Lothringen, heute in Bäckereien der ganzen Welt.",
+   "herkunft": "Die Quiche stammt aus Lothringen. Schon 1586 wurde bei einem Essen für Herzog Karl III. von Lothringen ein quicheähnliches Gericht serviert; sie geht wohl auf die „féouse“ zurück, die im 16. Jahrhundert in Nancy verbreitet war. Das Wort ist 1605 im Lothringischen und 1805 im Französischen belegt; ob es vom deutschen „Kuchen“ kommt, ist nicht sicher. Die traditionelle Lothringer Fassung enthält Speck, Eier und Sahne – Käse kam erst später dazu.",
+   "urrezept": "Mürbe- oder Brotteig in einer flachen Form, belegt mit Speckwürfeln, übergossen mit einem Guss aus Eiern und Sahne und im Ofen gestockt.",
+   "heute": "Oft mit geriebenem Käse und vielen Varianten (Lauch, Spinat, Lachs). Gegessen warm oder lauwarm mit grünem Salat.",
+   "echt_tipps": [
+    "Den Boden blind vorbacken, damit er nicht durchweicht",
+    "Speck kurz anbraten und gut abtropfen lassen",
+    "Für das Original keinen Käse nehmen",
+    "Herausnehmen, wenn die Mitte noch leicht wackelt – sie stockt nach"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 200, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 100, "einheit": "g", "zutat": "kalte Butter"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Ei für den Teig"},
+    {"menge": 2, "einheit": "EL", "zutat": "kaltes Wasser"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz für den Teig"},
+    {"menge": 200, "einheit": "g", "zutat": "geräucherter Speck in Würfeln (lardons)"},
+    {"menge": 4, "einheit": "Stk", "zutat": "Eier für den Guss"},
+    {"menge": 300, "einheit": "ml", "zutat": "Sahne oder Crème fraîche"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
+    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"},
+    {"menge": 0.5, "einheit": "TL", "zutat": "Salz für den Guss"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Mehl, Salz und kalte Butterstücke zwischen den Fingern zu Krümeln reiben, Ei und Wasser zugeben und rasch zu einem Teig verkneten. 30 Minuten kühlen.",
+    "Ofen auf 200 °C vorheizen. Teig ausrollen, eine Tarteform (26 cm) damit auslegen, mit der Gabel einstechen, mit Backpapier und getrockneten Hülsenfrüchten belegen und 15 Minuten blind backen. Papier und Hülsenfrüchte entfernen.",
+    "Speck in einer Pfanne ohne Fett 3–4 Minuten anbraten und auf Küchenpapier abtropfen lassen.",
+    "Eier mit Sahne, Salz, Pfeffer und Muskat verquirlen.",
+    "Speck auf dem Boden verteilen, Guss darübergießen und bei 180 °C 25–30 Minuten backen, bis er goldgelb und gerade gestockt ist. 10 Minuten ruhen lassen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Quiche – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Quiche"},
+    {"titel": "Quiche lorraine – Wikipedia", "url": "https://de.wikipedia.org/wiki/Quiche_lorraine"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Quiche ist weltweit bekannt und auf mehreren Kontinenten in Bäckereien, Cafés und im Tiefkühlregal zu finden."
+  },
+  {
+   "name": "Crêpes",
+   "original": "Crêpes (süß) / Galettes de sarrasin (herzhaft, aus Buchweizen)",
+   "kurz": "Hauchdünne Pfannkuchen – süß aus Weizenmehl mit Zucker, Butter oder Konfitüre, herzhaft als bretonische Buchweizen-Galette mit Schinken, Käse und Ei.",
+   "herkunft": "Crêpes werden in ganz Frankreich gegessen, Crêperien gibt es besonders viele in der Bretagne. Süße Crêpes macht man meist aus Weizenmehl, die herzhaften Galettes traditionell aus Buchweizenmehl. Am Fest Mariä Lichtmess („La Chandeleur“) am 2. Februar backt man in Frankreich traditionell Crêpes. Bekannt ist auch die Crêpe Suzette mit Orangenbutter und Likör, die am Tisch flambiert wird.",
+   "urrezept": "Flüssiger Teig aus Mehl, Milch, Eiern, einer Prise Salz und zerlassener Butter, dünn auf einer heißen Eisenplatte ausgestrichen und von beiden Seiten kurz gebacken.",
+   "heute": "Süß mit Zucker und Butter, Zitrone, Konfitüre oder Schokoladencreme; herzhaft als „galette complète“ mit Schinken, Käse und Spiegelei. Dazu in der Bretagne ein Glas Cidre.",
+   "echt_tipps": [
+    "Teig mindestens eine Stunde ruhen lassen, dann werden die Crêpes zarter",
+    "Der Teig muss so flüssig wie Sahne sein",
+    "Pfanne nur ganz dünn mit Butter auswischen und gut vorheizen",
+    "Den Teig mit einer Kreisbewegung der Pfanne ganz dünn verteilen"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Bretagne", "was": "Galette complète aus Buchweizen mit Schinken, Käse und Ei, dazu Cidre."},
+    {"wer": "Crêpe Suzette", "was": "Mit Orangenbutter und Orangenlikör, am Tisch flambiert."}
+   ],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "Weizenmehl (Type 405)"},
+    {"menge": 500, "einheit": "ml", "zutat": "Milch"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Eier"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zucker"},
+    {"menge": 40, "einheit": "g", "zutat": "geschmolzene Butter"},
+    {"menge": 20, "einheit": "g", "zutat": "Butter zum Ausbacken"},
+    {"menge": 4, "einheit": "EL", "zutat": "Zucker, Zitronensaft oder Konfitüre zum Füllen"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Salz und Zucker in eine Schüssel geben, Eier in die Mitte schlagen und nach und nach die Milch einrühren, bis ein glatter, flüssiger Teig entsteht.",
+    "Geschmolzene Butter unterrühren. Teig zugedeckt mindestens 1 Stunde ruhen lassen.",
+    "Eine flache Pfanne (24 cm) stark erhitzen und mit wenig Butter auswischen.",
+    "Eine kleine Kelle Teig hineingießen und durch Schwenken dünn verteilen. Nach etwa 1 Minute, wenn der Rand goldbraun ist, wenden und 30 Sekunden fertig backen.",
+    "Mit Zucker und Butter, Zitrone oder Konfitüre bestreichen, falten und warm servieren."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Crêpe – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cr%C3%AApe"},
+    {"titel": "Crêpe – Wikipedia", "url": "https://de.wikipedia.org/wiki/Cr%C3%AApe"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Unter dem französischen Namen weltweit bekannt; Crêperien und Crêpe-Stände gibt es auf allen Kontinenten."
+  },
+  {
+   "name": "Croissant",
+   "original": "Croissant (croissant au beurre)",
+   "kurz": "Ein Butterhörnchen aus geblättertem Hefeteig, außen splitternd knusprig, innen in feinen Schichten – das Frühstück Frankreichs, mit Wiener Wurzeln.",
+   "herkunft": "Vorläufer ist das österreichische Kipferl, das sich bis mindestens ins 13. Jahrhundert zurückverfolgen lässt. 1838 oder 1839 gründete der österreichische Offizier August Zang in der Pariser Rue de Richelieu eine „Boulangerie Viennoise“, die Wiener Gebäck in Paris beliebt machte. Das heutige Croissant aus geblättertem Hefeteig ist aber eine französische Entwicklung: Das früheste bekannte Rezept dafür stammt von 1905. Die beliebte Geschichte, das Hörnchen erinnere an den Sieg über die Osmanen vor Wien 1683, hat keine zeitgenössischen Belege.",
+   "urrezept": "Hefeteig aus Mehl, Milch, Zucker und Salz, mit einer Butterplatte mehrfach ausgerollt und gefaltet (touriert), in Dreiecke geschnitten, zu Hörnchen gerollt, gegangen und goldbraun gebacken.",
+   "heute": "In jeder französischen Bäckerei, gerade („au beurre“) oder gebogen; dazu Varianten wie Pain au chocolat. Weltweit auch als Tiefkühl- und Industrieware.",
+   "echt_tipps": [
+    "Teig und Butter müssen beim Tourieren gleich kühl und biegsam sein",
+    "Zwischen den Faltungen jeweils 30 Minuten kühlen",
+    "Beim Gehen nicht zu warm stellen (unter 26 °C), sonst läuft die Butter aus",
+    "Vor dem Backen dünn mit Ei bestreichen, nicht über die Schnittkanten"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "Weizenmehl Type 550"},
+    {"menge": 250, "einheit": "ml", "zutat": "kalte Milch"},
+    {"menge": 20, "einheit": "g", "zutat": "frische Hefe"},
+    {"menge": 60, "einheit": "g", "zutat": "Zucker"},
+    {"menge": 10, "einheit": "g", "zutat": "Salz"},
+    {"menge": 40, "einheit": "g", "zutat": "weiche Butter für den Teig"},
+    {"menge": 250, "einheit": "g", "zutat": "kalte Butter (82 % Fett) zum Tourieren"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Ei zum Bestreichen"}
+   ],
+   "portionen": 14,
+   "schritte": [
+    "Mehl, Milch, Hefe, Zucker, Salz und weiche Butter 5 Minuten zu einem glatten Teig kneten. Flach drücken, in Folie wickeln und mindestens 2 Stunden oder über Nacht kühlen.",
+    "Kalte Butter zwischen Backpapier zu einer Platte von etwa 18 × 18 cm klopfen und kühlen.",
+    "Teig zu einem Rechteck von 18 × 36 cm ausrollen, Butterplatte auf eine Hälfte legen, andere Hälfte darüberklappen und die Ränder verschließen.",
+    "Auf 20 × 60 cm ausrollen und wie einen Brief dreifach falten. 30 Minuten kühlen. Diesen Schritt noch zweimal wiederholen.",
+    "Teig auf etwa 4 mm Dicke ausrollen, in lange Dreiecke (ca. 9 cm breit) schneiden und von der breiten Seite her locker aufrollen.",
+    "Auf Bleche mit Backpapier setzen, mit Ei bestreichen und bei Raumtemperatur 2 Stunden gehen lassen, bis sie deutlich aufgegangen sind.",
+    "Ofen auf 200 °C vorheizen, noch einmal mit Ei bestreichen und 15–18 Minuten goldbraun backen."
+   ],
+   "zeit_min": 360,
+   "schwierigkeit": "schwer",
+   "quellen": [
+    {"titel": "Croissant – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Croissant"},
+    {"titel": "Croissant – Wikipedia", "url": "https://de.wikipedia.org/wiki/Croissant"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Weltweit eines der bekanntesten Gebäcke, in Bäckereien und Supermärkten auf allen Kontinenten."
+  },
+  {
+   "name": "Gebrannte Creme",
+   "original": "Crème brûlée",
+   "kurz": "Eine seidige Vanillecreme unter einer hauchdünnen, knackenden Karamellschicht, die man mit dem Löffel aufschlägt – international meist mit französischem Namen bestellt.",
+   "herkunft": "Das älteste bekannte Rezept einer „crème brûlée“ steht im Kochbuch von François Massialot aus dem Jahr 1691; der genaue Ursprung ist aber unklar und wird zwischen Frankreich, England und Katalonien diskutiert. Die englische Übersetzung von 1702 nannte sie „burnt cream“, das Trinity College in Cambridge führte sie 1879 als „Trinity Cream“, und die katalanische Crema catalana ist fast gleich. Weltweit populär wurde sie in den 1980er-Jahren, wahrscheinlich durch das New Yorker Restaurant Le Cirque.",
+   "urrezept": "Creme aus Eigelb, Sahne und Zucker, sanft gegart, mit Zucker bestreut und mit einem glühenden Eisen (Salamander) karamellisiert.",
+   "heute": "Im Wasserbad im Ofen gestockt, gekühlt und kurz vor dem Servieren mit dem Küchenbrenner abgeflämmt; auch mit Lavendel, Tonkabohne oder Espresso.",
+   "echt_tipps": [
+    "Im Wasserbad bei niedriger Temperatur backen, sonst wird die Creme grießig",
+    "Herausnehmen, wenn die Mitte noch leicht wackelt",
+    "Mehrere Stunden kalt stellen",
+    "Zucker dünn und gleichmäßig streuen und erst kurz vor dem Servieren abflämmen"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Katalonien", "was": "Crema catalana, mit Milch, Zitrone und Zimt, fast gleich aufgebaut."}
+   ],
+   "zutaten": [
+    {"menge": 500, "einheit": "ml", "zutat": "Sahne"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Vanilleschote"},
+    {"menge": 6, "einheit": "Stk", "zutat": "Eigelb"},
+    {"menge": 80, "einheit": "g", "zutat": "Zucker für die Creme"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
+    {"menge": 6, "einheit": "TL", "zutat": "brauner oder weißer Zucker zum Karamellisieren"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ofen auf 150 °C vorheizen. Sahne mit ausgekratztem Vanillemark und Schote aufkochen, vom Herd nehmen und 15 Minuten ziehen lassen.",
+    "Eigelb mit Zucker und Salz verrühren, ohne viel Luft unterzuschlagen. Die warme Sahne (ohne Schote) langsam unterrühren und durch ein feines Sieb gießen.",
+    "In sechs flache, ofenfeste Förmchen füllen und in eine tiefe Form stellen. So viel heißes Wasser angießen, dass die Förmchen zur Hälfte darin stehen.",
+    "30–40 Minuten backen, bis die Creme am Rand fest ist und in der Mitte noch leicht zittert.",
+    "Abkühlen lassen und mindestens 4 Stunden kühlen.",
+    "Vor dem Servieren je einen Teelöffel Zucker gleichmäßig aufstreuen und mit dem Küchenbrenner goldbraun karamellisieren. 1–2 Minuten fest werden lassen."
+   ],
+   "zeit_min": 300,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Crème brûlée – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"},
+    {"titel": "Crème brûlée – Wikipedia", "url": "https://de.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Weltweit eines der bekanntesten Desserts, auf Speisekarten auf allen Kontinenten unter dem französischen Namen."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Ratatouille", "grund": "Unter dem französischen Namen weltweit bekannt, durch einen erfolgreichen Animationsfilm (2007) zusätzlich verbreitet."}
+ ]
+}

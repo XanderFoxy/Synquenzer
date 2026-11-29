@@ -16,3 +16,5 @@
 - Teil B: Kandidaten aus daten/buecher-*.json in bau-not-und-vorbilder.json/kandidaten_auszug.txt gesammelt; schreibe teilB_vorbilder.json (14 Einträge + nicht_gefunden)
 - ERLEDIGT teilB_vorbilder.json (14 Vorbilder + 5 nicht gefunden) via teilB_bau.py. Nächster: zusammenführen -> daten/not-und-vorbilder.json + Prüfung
 - ERLEDIGT daten/not-und-vorbilder.json (19 Kniffe, 18 geprüft=95%, 14 Vorbilder). Nächster: Wikipedia-Links prüfen, dann Bericht
+- Wikipedia-Links geprüft (alle vorhanden). Endfassung neu gebaut: daten/not-und-vorbilder.json (python3 json.tool ok).
+- FERTIG. Offen: Mitticool-Geschichte (ne14) nur aus_wissen; Preise null (Websuche aufgebraucht); Commons gesperrt -> bild null.

@@ -7,7 +7,16 @@
   "warum": "Im In- und Ausland das Gericht, das man am stärksten mit Großbritannien verbindet; es war in beiden Weltkriegen eine der wenigen nicht rationierten Speisen. Ehrlich: Ein amtliches Nationalgericht gibt es nicht. Genannt werden auch der Sonntagsbraten, das Full English Breakfast und Chicken Tikka Masala, das Außenminister Robin Cook 2001 „ein wahres britisches Nationalgericht“ nannte. Schottland und Wales haben eigene Nationalgerichte (Haggis, Cawl) – beide stehen hier mit dabei.",
   "quelle": "https://en.wikipedia.org/wiki/Fish_and_chips ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Chicken_tikka_masala"
  },
- "korrekturen": [],
+ "korrekturen": [
+  {
+   "gericht": "Fish and Chips (Backfisch mit Pommes)",
+   "feld": "herkunft",
+   "alt": "Genannt werden Joseph Malin um 1860 im Londoner Stadtteil Bow und John Lees 1863 in Mossley in Lancashire.",
+   "neu": "Genannt werden der jüdische Einwanderer Joseph Malin, der in den 1860er-Jahren in London einen Laden eröffnete, und John Lees in Mossley in Lancashire (um 1863).",
+   "grund": "Die genaue Ortsangabe „Bow“ und das Jahr 1860 stehen nicht in der zitierten Quelle; Wikipedia nennt nur London in den 1860er-Jahren. Vorsichtiger formuliert, damit nichts Unbelegtes behauptet wird.",
+   "quelle": "https://en.wikipedia.org/wiki/Fish_and_chips"
+  }
+ ],
  "neue_gerichte": [
   {
    "name": "Englisches Frühstück",

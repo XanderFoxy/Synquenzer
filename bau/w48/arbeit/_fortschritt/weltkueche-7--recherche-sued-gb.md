@@ -24,10 +24,12 @@ Quellen gelesen: daten/europa_west_sued.json (IT, SM, MT, ES, PT, GR, CY), daten
 - MT fertig (2 neu: Ftira, Timpana; Referenz Stuffat)
 - SM fertig (2 neu: Nidi di rondine, Fagioli con le cotiche; Referenz Tre Monti; 1942/La Serenissima per Wiki bestätigt)
 - Werkzeug: scratchpad/wikihtml.sh URL regex N (HTML-Seiten von en/de-Wiki gehen, API ist gedrosselt)
-- GB fertig (6 neu: Full English, Shepherd's/Cottage pie, Haggis neeps tatties, Cawl, Cream tea/Scones, Chicken tikka masala; Referenz Fish and chips)
+- GB fertig (6 neu: Full English, Shepherd's/Cottage pie, Haggis neeps tatties, Cawl, Cream tea/Scones, Chicken tikka masala; Referenz Fish and chips; 1 Korrektur Fish&Chips-Herkunft Bow/1860)
+- IE fertig (3 neu: Soda bread, Boxty, Dublin coddle; Referenz Irish stew)
+- Alle 9 Bausteine fertig in daten/neu/bau-sued-gb.json/*.json
 
 ## Nächster Schritt
-IE; danach Zusammenführen sued-gb.json + python-Prüfung.
+Zusammenführen sued-gb.json + python-Prüfung.
 
 ## Zwischenstand 1 (Web-Prüfung)
 - Käsekuchen: en.wikipedia Basque cheesecake: Namen euskal gazta-tarta / tarta de queso vasca / tarta de queso de La Viña; intern. Basque (burnt) cheesecake, San Sebastián cheesecake; 1988 Santiago Rivera; "burnt" lokal selten; NYT: Trendvorschau 2021. Deutsch: meist "Baskischer Käsekuchen" / "San Sebastian Cheesecake" (lecker.de, berliner-kurier), "gebrannter" selten.

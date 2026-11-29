@@ -19,8 +19,16 @@
   ],
   "warum": "Lithiumhydroxid bindet Kohlendioxid chemisch – dafür ist die Form der Patrone egal. Wichtig ist nur, dass die Luft durch das Pulver strömt. Der Adapter tat nichts anderes, als den Luftstrom des Gebläses durch die ‚falsche‘ Patrone zu lenken. Prinzip: Trenne, was ein Teil TUT, von seiner Form. Und: Erst aufschreiben, was wirklich da ist, dann planen.",
   "heute": "Passt ein Teil nicht, frag: Welche Aufgabe hat es eigentlich? Oft reicht ein Übergangsstück aus Pappe und Klebeband, damit Luft, Wasser oder Licht dorthin kommt, wo es hin soll.",
-  "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Eine Geschichte, kein Einkauf."},
-  "zeit": {"ueblich_min": null, "kniff_min": 60, "hinweis": "Das Vorlesen der Bauanleitung über Funk dauerte etwa eine Stunde."},
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Eine Geschichte, kein Einkauf."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 60,
+   "hinweis": "Das Vorlesen der Bauanleitung über Funk dauerte etwa eine Stunde."
+  },
   "kaufen": [],
   "grenzen": "Es hat nur geklappt, weil Hunderte Fachleute am Boden mitdachten und genau wussten, was an Bord lag. Ohne dieses Wissen hilft auch Klebeband nicht.",
   "gefahr": "keine",
@@ -28,8 +36,14 @@
   "mythos": false,
   "bild": null,
   "quellen": [
-   {"titel": "Wikipedia (englisch): Apollo 13 – Abschnitt zum Kohlendioxid-Filter", "url": "https://en.wikipedia.org/wiki/Apollo_13"},
-   {"titel": "Wikipedia (deutsch): Apollo 13", "url": "https://de.wikipedia.org/wiki/Apollo_13"}
+   {
+    "titel": "Wikipedia (englisch): Apollo 13 – Abschnitt zum Kohlendioxid-Filter",
+    "url": "https://en.wikipedia.org/wiki/Apollo_13"
+   },
+   {
+    "titel": "Wikipedia (deutsch): Apollo 13",
+    "url": "https://de.wikipedia.org/wiki/Apollo_13"
+   }
   ],
   "beleg": "geprüft",
   "beste_wahl": true
@@ -53,8 +67,15 @@
   ],
   "warum": "Ein Kotflügel muss nur eine steife Fläche sein, die den Staub nach unten lenkt – genau das ist eine beschichtete Karte. Und: Klebeband haftet nicht auf Staub, Fett oder Nässe, weil der Kleber dann nur die Schmutzschicht festhält statt das Teil. Klemmen halten dagegen durch Druck, egal wie schmutzig die Fläche ist.",
   "heute": "Hält Kleben nicht (staubig, ölig, nass), lieber klemmen, binden oder schrauben – oder die Fläche erst gründlich säubern.",
-  "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Eine Geschichte, kein Einkauf."},
-  "zeit": {"ueblich_min": null, "kniff_min": null},
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Eine Geschichte, kein Einkauf."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
   "kaufen": [],
   "grenzen": "Die Lösung war nur für ein paar Ausfahrten gedacht. Vor dem Rückflug wurde sie wieder abgebaut, weil die Klemmen in der Fähre gebraucht wurden.",
   "gefahr": "keine",
@@ -62,7 +83,10 @@
   "mythos": false,
   "bild": null,
   "quellen": [
-   {"titel": "Wikipedia (englisch): Lunar Roving Vehicle – Abschnitt zu den Pannen", "url": "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"}
+   {
+    "titel": "Wikipedia (englisch): Lunar Roving Vehicle – Abschnitt zu den Pannen",
+    "url": "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"
+   }
   ],
   "beleg": "geprüft",
   "beste_wahl": false
@@ -85,8 +109,15 @@
   ],
   "warum": "Die Psychologie nennt die Bremse im Kopf „funktionale Gebundenheit“: Wir sehen Dinge nur in ihrer üblichen Aufgabe. Im berühmten Kerzenversuch von Karl Duncker (1945) sollten Leute eine Kerze an die Wand bringen – mit Kerze, Reißzwecken und Streichhölzern in Schachteln. Kaum jemand kam darauf, die leere Schachtel als Halter an die Wand zu pinnen. Wer Dinge nach ihren Eigenschaften (steif, hohl, leitet, saugt) betrachtet statt nach ihrem Namen, findet solche Lösungen viel öfter.",
   "heute": "Übung: Nimm einen Gegenstand und zähle fünf Eigenschaften auf, nicht seinen Zweck. Eine Schachtel ist: steif, hohl, leicht, beschreibbar, stapelbar.",
-  "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Kostet nichts außer Nachdenken."},
-  "zeit": {"ueblich_min": null, "kniff_min": null},
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Kostet nichts außer Nachdenken."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
   "kaufen": [],
   "grenzen": "Die Serie ist erfunden. Vieles, was dort in Sekunden klappt, würde in echt länger dauern, gar nicht funktionieren oder gefährlich sein.",
   "gefahr": "vorsicht",
@@ -94,9 +125,18 @@
   "mythos": false,
   "bild": null,
   "quellen": [
-   {"titel": "Wikipedia (englisch): MacGyver (1985 TV series) – „MacGyver“ und „MacGyverism“", "url": "https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)"},
-   {"titel": "Wikipedia (englisch): Functional fixedness – Kerzenversuch von Duncker", "url": "https://en.wikipedia.org/wiki/Functional_fixedness"},
-   {"titel": "Wikipedia (deutsch): Funktionale Gebundenheit", "url": "https://de.wikipedia.org/wiki/Funktionale_Gebundenheit"}
+   {
+    "titel": "Wikipedia (englisch): MacGyver (1985 TV series) – „MacGyver“ und „MacGyverism“",
+    "url": "https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)"
+   },
+   {
+    "titel": "Wikipedia (englisch): Functional fixedness – Kerzenversuch von Duncker",
+    "url": "https://en.wikipedia.org/wiki/Functional_fixedness"
+   },
+   {
+    "titel": "Wikipedia (deutsch): Karl Duncker – funktionale Gebundenheit",
+    "url": "https://de.wikipedia.org/wiki/Karl_Duncker_(Psychologe)"
+   }
   ],
   "beleg": "geprüft",
   "beste_wahl": false
@@ -122,8 +162,15 @@
   ],
   "warum": "Ein Segelflugzeug braucht keinen Motor, nur einen leichten Rahmen, Flügel mit dem richtigen Querschnitt (Profil) und Anfangsschwung. Dann trägt die Luft. Das Material ist zweitrangig, solange es leicht und steif genug ist. Stoff allein lässt Luft durch – ein stärkehaltiger Brei macht ihn dicht und straff, ähnlich wie früher Spannlack. Prinzip: Wer die Physik versteht, kann das Material frei wählen.",
   "heute": "Vor dem Basteln erst verstehen, WORAUF es ankommt (hier: Profil, Gewicht, Schwung) – dann darf das Material billig sein.",
-  "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Eine Geschichte, kein Einkauf."},
-  "zeit": {"ueblich_min": null, "kniff_min": null},
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Eine Geschichte, kein Einkauf."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
   "kaufen": [],
   "grenzen": "Das Original ist nie geflogen; ob die Flucht geklappt hätte, weiß niemand. Erst die Nachbauten zeigten, dass die Bauweise trägt.",
   "gefahr": "vorsicht",
@@ -131,8 +178,14 @@
   "mythos": false,
   "bild": null,
   "quellen": [
-   {"titel": "Wikipedia (englisch): Colditz Cock", "url": "https://en.wikipedia.org/wiki/Colditz_Cock"},
-   {"titel": "Wikipedia (deutsch): Schloss Colditz", "url": "https://de.wikipedia.org/wiki/Schloss_Colditz"}
+   {
+    "titel": "Wikipedia (englisch): Colditz Cock",
+    "url": "https://en.wikipedia.org/wiki/Colditz_Cock"
+   },
+   {
+    "titel": "Wikipedia (deutsch): Schloss Colditz",
+    "url": "https://de.wikipedia.org/wiki/Schloss_Colditz"
+   }
   ],
   "beleg": "geprüft",
   "beste_wahl": true
@@ -156,8 +209,16 @@
   ],
   "warum": "Ein Regenmantel ist gummierter, wasserdichter Stoff – im Grunde dasselbe Material wie ein Schlauchboot. Ein Akkordeon hat einen Blasebalg, also eine Luftpumpe. Wer Dinge nach ihrem Material und ihrer Mechanik betrachtet statt nach ihrem Namen, sieht plötzlich Ersatzteile überall.",
   "heute": "Bei jedem kaputten Ding fragen: Aus welchem Stoff ist das, und welche Mechanik steckt drin? Ein alter Regenmantel taugt als Plane, ein Blasebalg als Pumpe.",
-  "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Eine Geschichte, kein Einkauf."},
-  "zeit": {"ueblich_min": null, "kniff_min": null, "hinweis": "Die Vorbereitung dauerte etwa sechs Monate."},
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Eine Geschichte, kein Einkauf."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null,
+   "hinweis": "Die Vorbereitung dauerte etwa sechs Monate."
+  },
   "kaufen": [],
   "grenzen": "Kein Vorbild: Es war der Ausbruch verurteilter Straftäter, und er endete vermutlich tödlich. Erzählt wird er nur wegen des Erfindergeists. Was aus den drei Männern wurde, ist bis heute nicht geklärt.",
   "gefahr": "keine",
@@ -165,7 +226,10 @@
   "mythos": false,
   "bild": null,
   "quellen": [
-   {"titel": "Wikipedia (englisch): June 1962 Alcatraz escape attempt", "url": "https://en.wikipedia.org/wiki/June_1962_Alcatraz_escape_attempt"}
+   {
+    "titel": "Wikipedia (englisch): June 1962 Alcatraz escape attempt",
+    "url": "https://en.wikipedia.org/wiki/June_1962_Alcatraz_escape_attempt"
+   }
   ],
   "beleg": "geprüft",
   "beste_wahl": false
