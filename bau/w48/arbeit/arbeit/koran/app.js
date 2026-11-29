@@ -699,6 +699,32 @@
     box.innerHTML = verseHTML(1, Math.max(anzahl, a + 10, 30) > SD.n ? SD.n : Math.max(anzahl, a + 10, 30));
     if (a) springe(a, false);
   }
+  // Einstellung geändert: erst nachladen, was der neue Modus braucht (Mushaf-Text, Schrift, Orientierung), dann neu zeichnen
+  async function ansichtWechsel() {
+    if (ansicht.typ !== 'sure' || !SD) return;
+    const nr = SD.nr;
+    const u = await arabVorbereiten(nr);
+    if (ansicht.typ !== 'sure' || !SD || SD.nr !== nr) return;
+    if (u) SD.u = u; else if (einst.uth) toast(T('Mushaf-Text gerade nicht erreichbar – einfache Schrift', 'تعذّر تحميل الرسم العثماني – يظهر الخط الإملائي'));
+    neuZeichnenAmOrt();
+  }
+  // Bedienungssprache gewechselt: Kopf/Leiste sofort, die offene Seite an derselben Stelle neu aufbauen
+  async function spracheWechsel() {
+    uiSprache();
+    if (ansicht.typ === 'sure' && SD) {
+      const a = obersterVers() || ansicht.vers || 0;
+      await arabVorbereiten(SD.nr).then((u) => { if (u) SD.u = u; });
+      if (ansicht.typ !== 'sure' || !SD) return;
+      kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+      sureAufbauen(a);
+      if (a) springe(a, false); else { window.scrollTo(0, 0); kopfOrt(1); }
+      if (blattArt === 'einst') einstBlatt();
+      return;
+    }
+    const y = window.scrollY;
+    await route();
+    window.scrollTo(0, y);
+  }
 
   // ------------------------------------------------------------ Blatt (Notiz-Karte, Listen, Einstellungen)
   let blattArt = null;

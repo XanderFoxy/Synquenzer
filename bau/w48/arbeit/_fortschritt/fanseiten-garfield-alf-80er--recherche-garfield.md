@@ -21,3 +21,4 @@ Notizen-Bausteine: arbeit/fanseiten/recherche-garfield/*.md (je Thema)
 ## Nächster Schritt
 - JSON bauen: Teil-Dateien arbeit/fanseiten/recherche-garfield/teil-*.json, dann bau-garfield-json.py zusammenführen -> daten/garfield.json, mit python3 prüfen
 - teil-1.json fertig (meta, steckbrief, zeitleiste 31, macher 11, entstehung_strip)
+- teil-2.json fertig (figuren 19, comics inkl. Archiv-Links, deutschland)
