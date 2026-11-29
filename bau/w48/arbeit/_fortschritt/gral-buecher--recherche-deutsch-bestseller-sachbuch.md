@@ -12,3 +12,5 @@ Bausteine: arbeit/gral/daten/_sachbuch-bausteine/ (je Kategorie eine .py/.json, 
 - [x] Recherche: WebSearch-Budget war schon erschöpft -> Belege per WebFetch nur von *.wikipedia.org (andere Hosts blockiert). Alle Belege in arbeit/gral/daten/_sachbuch-bausteine/belege.md
 - Rom gestrichen (in buecher-geist-gesellschaft komplett), dafür tiere-verhalten (Lorenz). PL/GT gegenüber Nachbardateien variiert.
 - Nächster Schritt: Bilder (Datei-Seiten auf de.wikipedia prüfen), dann Bausteine k01..k19 schreiben (je Kategorie JSON in _sachbuch-bausteine/)
+- [x] Bilder geprüft (8 Stück, belege.md). [x] teil1.py fertig (6 Kategorien: weltgeschichte-kurz, allgemeinbildung, philosophie-einstieg, koerper-gesundheit, psychologie-alltag, lebenssinn-krise). Hilfe: _hilfe.py
+- Nächster Schritt: teil2.py (kommunikation, kinder-erziehung, natur-wald, universum, gehirn, sprache-humor), dann teil3.py (reise-pilgern, zeitgeschichte-ns, gesellschaft, wissenschaft-denken, zahlen-mathe, geld-anlegen, tiere-verhalten), dann bauen.py
