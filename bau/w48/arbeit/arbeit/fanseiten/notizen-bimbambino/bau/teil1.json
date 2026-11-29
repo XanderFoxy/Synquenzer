@@ -61,8 +61,8 @@
 
   "macher": {
     "sender_und_besitzer": {
-      "text": "Bim Bam Bino war eine Eigenproduktion rund um den Sender Tele 5 (München). Am alten Tele 5 waren die Tele München Gruppe von Herbert Kloiber (45 %), Silvio Berlusconi (45 %) und Wolfgang Fischer (10 %, später gehalten durch die CLT) beteiligt. Programmchef von musicbox und Tele 5 war Jochen Kröhne.",
-      "quelle": ["wp_tele5", "enwp_tele5"],
+      "text": "Die Sendung entstand beim Münchner Privatsender Tele 5; frühere Tele-5-Redakteure wechselten 1993 zum RTL-II-Block Vampy. Am alten Tele 5 waren die Tele München Gruppe von Herbert Kloiber (45 %), Silvio Berlusconi (45 %) und Wolfgang Fischer (10 %, später gehalten durch die CLT) beteiligt. Programmchef von musicbox und Tele 5 war Jochen Kröhne.",
+      "quelle": ["wp_tele5", "enwp_tele5", "wp_koenigin", "fs_special_tele5"],
       "offen": "Eine eigene Produktionsfirma der Sendung (Name, Studio-Ort) wurde in keiner zugänglichen Quelle gefunden – bitte nicht erfinden. Für die Kabel-1-Zeit ist München als Ort belegt (Alexa Hennig von Lange: 'bei Kabel 1 in München')."
     },
     "puppenspieler": [
@@ -73,7 +73,7 @@
     "moderation": [
       { "name": "Jürgen Blaschke", "zeit": "1988–1989", "sender": "Tele 5", "quelle": ["wp_blaschke"] },
       { "name": "Wolfgang Binder", "zeit": "späte 1980er", "sender": "Tele 5", "quelle": ["wp_binder", "wp_blaschke"] },
-      { "name": "Gundis Zámbó", "zeit": "bis 1992/93 (Beginn je nach Quelle 1988, 1989 oder 1990)", "sender": "Tele 5, Anfang 1993 noch im Kabelkanal", "quelle": ["wp_zambo", "imdb_bbb", "fs_bbb"], "vertrauen": "unsicher" },
+      { "name": "Gundis Zámbó", "zeit": "bis 1992/93 (Beginn je nach Quelle 1988, 1989 oder 1990)", "sender": "Tele 5; laut Fan-Quellen bis zur Ablösung durch Sonja Zietlow im Sommer 1993 auch noch im Kabelkanal", "quelle": ["wp_zambo", "imdb_bbb", "fs_bbb"], "vertrauen": "unsicher" },
       { "name": "Sonja Zietlow", "zeit": "ab Sommer 1993", "sender": "Kabelkanal", "hinweis": "eine ihrer ersten Fernseharbeiten", "quelle": ["wp_zietlow", "diwop", "df_forum"] },
       { "name": "Alexa Hennig von Lange", "zeit": "ab 1995", "sender": "Kabel 1 (München)", "quelle": ["wp_hennig"] }
     ],
@@ -82,7 +82,8 @@
       { "name": "Tante Menne", "rolle": "Basteln", "quelle": ["wp_bbb"] }
     ],
     "hoerspiele": {
-      "text": "Zwölf eigene Bino-Hörspielkassetten, Autor Klaus-P. Weigand; erschienen auf einem Kiosk-Label des Berliner Verlags, der auch Benjamin Blümchen herausbrachte.",
+      "text": "Zwölf eigene Bino-Hörspielkassetten, Autor Klaus-P. Weigand. Laut Hörspiel-Seiten erschienen sie beim Kassetten-Label KIOSK des Berliner Verlags Hör + Lies; Bino sprach Siegfried Böhmke, Lucy E. Richter.",
+      "vertrauen": "mittel",
       "titel": ["Die geniale Käseformel", "Bino Pirato", "Die verspielte Mitternacht", "Die Wüstenprinzessin", "Die Inselforscher", "Die Geister sind weg", "Abenteuer im Perlensee", "Verzauberte Bilder", "Detektivbüro Bino und Partner", "Detektivbüro Bino und Partner Teil 2", "Die Reise zum Sandmann", "Der Gouda auf dem Meeresboden"],
       "quelle": ["wp_bbb", "audiodramas", "hoerspielbaer"]
     },
