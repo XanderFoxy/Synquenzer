@@ -88,7 +88,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     if pq: chart['platz_quelle']=pq
     if b.get('nr1_ab'): chart.update({'wochen_platz_1':b['wochen_nr1'],'erstmals_platz_1':b['nr1_ab']})
     chart['jahrescharts']=[{'jahr':j['jahr'],'platz':j['platz']} for j in b.get('jahrescharts',[])]
-    chart['wochen_bedeutung']='wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1'
+    chart['wochen_bedeutung']='wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel oder Diskografie, siehe wochen_quelle); wochen_platz_1 = Wochen auf Platz 1'
     if M.get('chart'): chart.update(M['chart'])
     # ---- Veröffentlichung
     single_d=None; label=None; album=None; alb_link=None; alb_link_de=None
@@ -172,6 +172,9 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     ids=(en or {}).get('youtube') or []
     video={'offiziell_url':('https://www.youtube.com/watch?v='+ids[0]) if ids else None,'suchlink':yt(f"{ia} {tt} official video"),
            'hinweis':'Musikvideo laut englischem Wikipedia-Artikel (Infobox „External music video“); der Link wurde nicht abgerufen – ob der Kanal offiziell ist, im Zweifel prüfen.' if ids else 'Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen.'}
+    if rm:
+        video['suchlink']=yt(f"{ia} {tt} {rm.group(1)}")
+        if ids: video['hinweis']+=' Bei Remix-Hits kann das verlinkte Video zur Urfassung gehören.'
     if M.get('video'): video.update(M['video'])
     # ---- Quellen
     q=[]
