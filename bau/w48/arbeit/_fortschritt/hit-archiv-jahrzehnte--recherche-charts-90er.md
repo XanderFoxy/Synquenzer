@@ -1,0 +1,11 @@
+# Fortschritt: Recherche Charts 1990er (Original-Finder)
+Start: 29.11.2026
+Ziel: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/daten/charts-1990er.json
+Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/charts-1990er.json-bau/
+Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py, batch_hole.py, finde_artikel.py)
+
+## Erledigt
+- Ordner angelegt, Skripte kopiert
+
+## Nächster Schritt
+- listen/de_nr1_1990..1999.json von de.wikipedia holen

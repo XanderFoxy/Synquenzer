@@ -17,3 +17,8 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - jahr_11_20.txt komplett 1980-1989. 1989: Wikipedia-Top10 fehlte Swing the Mood (Jahr 7) -> korrigiert in baue_basis.py
 - nr1_alle.json (parse_nr1.py): 113 Nr.-1-Zeilen; lieder_basis.json (baue_basis.py): 218 Lieder (112 Nr.1 + 106 nur Top 20)
 - Nächster Schritt: batch-Abruf de-Artikel (Inhalt+langlinks en) -> de_art/, dann en-Artikel -> en_art/; Infobox parsen
+- de_art.json: 127 de-Artikel (Infobox Song: Veröffentlichung/Label/Album; Charts DEU-S Höchstplatz/Wochen), 118 mit en-Langlink
+- infobox.py: Parser en_info/de_info/de_charts
+- ergaenzung_uk_us.txt: 39 UK/US-Nr.-1 als Ergänzung (mit en-Titel)
+- Suche per API zu langsam (429) -> Titel raten im Batch: de_raten.txt -> de_raten.json (läuft)
+- Nächster Schritt: en-Artikel batch (en_art.json), dann tabelle bauen, Hintergrund-Texte in Bausteinen (texte_*.json)
