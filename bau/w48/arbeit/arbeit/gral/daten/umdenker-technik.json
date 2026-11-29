@@ -6,6 +6,11 @@
  "beschreibung": "Produkte, die ein bewährtes Konzept aus einer neuen Richtung bedienbar gemacht haben – und genau damit gegen die Konkurrenz gewannen (oder ehrlich: scheiterten). Musik-Umdenker wie der Kodamo EssenceFM stehen im Musikteil.",
  "felder_hinweis": "preis_ca_eur = heutiger Euro-Preis, null wenn nicht belegt (dann preis_hinweis lesen). ergebnis: erfolg | teilerfolg | misserfolg. erbe_kauf = konkrete Kauf-Empfehlung zum heutigen Erben.",
  "methodik": "WebSearch in Fachpresse, Wikipedia, Herstellerseiten, Behörden und Prüfinstituten (Stiftung Warentest, RTINGS, iFixit). Reddit nicht eigens ausgewertet. Keine Affiliate-Links. Eigene Formulierungen.",
+ "hinweise": [
+  "Ergebnis ehrlich bewertet: Erfinder gewinnt nicht immer (Roomba, GoPro, Instant Pot, Bird).",
+  "Euro-Preise nur, wo belegt; sonst null mit preis_hinweis.",
+  "Sicherheit: hoch = mehrere unabhängige Quellen; mittel = einzelne Angaben aus Vorwissen oder nur einer Quelle."
+ ],
  "kategorien": [
   {
    "id": "3d-ohne-brille",
@@ -53,13 +58,15 @@
      "produkt": "Leia Lume Pad 2",
      "hersteller": "Leia",
      "preis_ca_eur": null,
-     "warum": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme."
+     "warum": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme.",
+     "wofuer": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme."
     },
     {
      "produkt": "New Nintendo 3DS XL (gebraucht)",
      "hersteller": "Nintendo",
      "preis_ca_eur": null,
-     "warum": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“)."
+     "warum": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“).",
+     "wofuer": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“)."
     }
    ],
    "quellen": [
@@ -90,7 +97,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden."
+   "sicherheit_hinweis": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden.",
+   "neu_pruefen": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden."
   },
   {
    "id": "bewegungssteuerung",
@@ -134,13 +142,15 @@
      "produkt": "Nintendo Switch Sports / Ring Fit (Switch)",
      "hersteller": "Nintendo",
      "preis_ca_eur": null,
-     "warum": "Bewegungsspiele in der Tradition von Wii Sports."
+     "warum": "Bewegungsspiele in der Tradition von Wii Sports.",
+     "wofuer": "Bewegungsspiele in der Tradition von Wii Sports."
     },
     {
      "produkt": "Meta Quest 3S",
      "hersteller": "Meta",
      "preis_ca_eur": null,
-     "warum": "Bewegungssteuerung im Raum per VR – siehe Bereich VR."
+     "warum": "Bewegungssteuerung im Raum per VR – siehe Bereich VR.",
+     "wofuer": "Bewegungssteuerung im Raum per VR – siehe Bereich VR."
     }
    ],
    "quellen": [
@@ -166,7 +176,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen."
+   "sicherheit_hinweis": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen.",
+   "neu_pruefen": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen."
   },
   {
    "id": "multitouch-smartphone",
@@ -210,13 +221,15 @@
      "produkt": "Google Pixel / Samsung Galaxy S",
      "hersteller": "Google / Samsung",
      "preis_ca_eur": null,
-     "warum": "Android-Gegenstücke mit langen Update-Zusagen."
+     "warum": "Android-Gegenstücke mit langen Update-Zusagen.",
+     "wofuer": "Android-Gegenstücke mit langen Update-Zusagen."
     },
     {
      "produkt": "Fairphone 6",
      "hersteller": "Fairphone",
      "preis_ca_eur": 519,
-     "warum": "Reparierbare Alternative – siehe eigene Kategorie."
+     "warum": "Reparierbare Alternative – siehe eigene Kategorie.",
+     "wofuer": "Reparierbare Alternative – siehe eigene Kategorie."
     }
    ],
    "quellen": [
@@ -237,7 +250,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt."
+   "sicherheit_hinweis": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt.",
+   "neu_pruefen": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt."
   },
   {
    "id": "beutelloser-staubsauger",
@@ -281,7 +295,8 @@
      "produkt": "Shark Akku-Stielsauger",
      "hersteller": "Shark",
      "preis_ca_eur": null,
-     "warum": "Ähnliches Prinzip, meist günstiger."
+     "warum": "Ähnliches Prinzip, meist günstiger.",
+     "wofuer": "Ähnliches Prinzip, meist günstiger."
     }
    ],
    "quellen": [
@@ -312,7 +327,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Marktanteile stammen aus Dysons eigener Klageschrift."
+   "sicherheit_hinweis": "Marktanteile stammen aus Dysons eigener Klageschrift.",
+   "neu_pruefen": "Marktanteile stammen aus Dysons eigener Klageschrift."
   },
   {
    "id": "haarstyler-luft",
@@ -356,7 +372,8 @@
      "produkt": "Shark FlexStyle",
      "hersteller": "Shark",
      "preis_ca_eur": null,
-     "warum": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch."
+     "warum": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch.",
+     "wofuer": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch."
     }
    ],
    "quellen": [
@@ -377,7 +394,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden."
+   "sicherheit_hinweis": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden.",
+   "neu_pruefen": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden."
   },
   {
    "id": "saugroboter",
@@ -425,7 +443,8 @@
      "produkt": "Dreame / Ecovacs Saug-Wisch-Roboter",
      "hersteller": "Dreame / Ecovacs",
      "preis_ca_eur": null,
-     "warum": "Starke Mitbewerber mit Wischstation."
+     "warum": "Starke Mitbewerber mit Wischstation.",
+     "wofuer": "Starke Mitbewerber mit Wischstation."
     }
    ],
    "quellen": [
@@ -461,7 +480,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung."
+   "sicherheit_hinweis": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung.",
+   "neu_pruefen": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung."
   },
   {
    "id": "e-reader",
@@ -509,13 +529,15 @@
      "produkt": "Kobo Libra Colour",
      "hersteller": "Kobo/Rakuten",
      "preis_ca_eur": null,
-     "warum": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht."
+     "warum": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht.",
+     "wofuer": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht."
     },
     {
      "produkt": "Kindle Colorsoft (2026)",
      "hersteller": "Amazon",
      "preis_ca_eur": 299.99,
-     "warum": "Farbversion; Euro-Preis aus italienischer Quelle."
+     "warum": "Farbversion; Euro-Preis aus italienischer Quelle.",
+     "wofuer": "Farbversion; Euro-Preis aus italienischer Quelle."
     }
    ],
    "quellen": [
@@ -546,7 +568,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen."
+   "sicherheit_hinweis": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen.",
+   "neu_pruefen": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen."
   },
   {
    "id": "action-kamera",
@@ -594,13 +617,15 @@
      "produkt": "GoPro HERO13 Black",
      "hersteller": "GoPro",
      "preis_ca_eur": null,
-     "warum": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher."
+     "warum": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher.",
+     "wofuer": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher."
     },
     {
      "produkt": "Insta360 Ace Pro 2",
      "hersteller": "Insta360",
      "preis_ca_eur": null,
-     "warum": "Starke Low-Light-Leistung."
+     "warum": "Starke Low-Light-Leistung.",
+     "wofuer": "Starke Low-Light-Leistung."
     }
    ],
    "quellen": [
@@ -636,7 +661,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Q3-2026-Zahl nur aus einer Fachquelle."
+   "sicherheit_hinweis": "Q3-2026-Zahl nur aus einer Fachquelle.",
+   "neu_pruefen": "Q3-2026-Zahl nur aus einer Fachquelle."
   },
   {
    "id": "360-kamera",
@@ -680,7 +706,8 @@
      "produkt": "DJI Osmo 360 / Osmo 360 II",
      "hersteller": "DJI",
      "preis_ca_eur": null,
-     "warum": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £."
+     "warum": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £.",
+     "wofuer": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £."
     }
    ],
    "quellen": [
@@ -701,7 +728,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $."
+   "sicherheit_hinweis": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $.",
+   "neu_pruefen": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $."
   },
   {
    "id": "faltdrohne",
@@ -745,7 +773,8 @@
      "produkt": "DJI Mini 4K / Mini 4 Pro",
      "hersteller": "DJI",
      "preis_ca_eur": null,
-     "warum": "Günstigere Einstiegsmodelle."
+     "warum": "Günstigere Einstiegsmodelle.",
+     "wofuer": "Günstigere Einstiegsmodelle."
     }
    ],
    "quellen": [
@@ -776,7 +805,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten)."
+   "sicherheit_hinweis": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten).",
+   "neu_pruefen": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten)."
   },
   {
    "id": "multikocher",
@@ -820,7 +850,8 @@
      "produkt": "Ninja Foodi Multikocher",
      "hersteller": "SharkNinja",
      "preis_ca_eur": null,
-     "warum": "Druckkochen plus Heißluft-Deckel."
+     "warum": "Druckkochen plus Heißluft-Deckel.",
+     "wofuer": "Druckkochen plus Heißluft-Deckel."
     }
    ],
    "quellen": [
@@ -846,7 +877,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Aktuelle Euro-Preise nicht recherchiert."
+   "sicherheit_hinweis": "Aktuelle Euro-Preise nicht recherchiert.",
+   "neu_pruefen": "Aktuelle Euro-Preise nicht recherchiert."
   },
   {
    "id": "heissluftfritteuse",
@@ -894,13 +926,15 @@
      "produkt": "Cosori Turbo-Reihe",
      "hersteller": "Cosori",
      "preis_ca_eur": null,
-     "warum": "Bei Warentest und home&smart weit vorn."
+     "warum": "Bei Warentest und home&smart weit vorn.",
+     "wofuer": "Bei Warentest und home&smart weit vorn."
     },
     {
      "produkt": "Ninja Doppelkorb (Dual Zone)",
      "hersteller": "SharkNinja",
      "preis_ca_eur": null,
-     "warum": "Zwei Körbe für zwei Gerichte gleichzeitig."
+     "warum": "Zwei Körbe für zwei Gerichte gleichzeitig.",
+     "wofuer": "Zwei Körbe für zwei Gerichte gleichzeitig."
     }
    ],
    "quellen": [
@@ -921,7 +955,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle."
+   "sicherheit_hinweis": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle.",
+   "neu_pruefen": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle."
   },
   {
    "id": "kuechenmaschine-gefuehrt",
@@ -969,13 +1004,15 @@
      "produkt": "Vorwerk Thermomix TM7",
      "hersteller": "Vorwerk",
      "preis_ca_eur": 1549,
-     "warum": "Bestes Gesamtpaket, größtes Rezeptangebot."
+     "warum": "Bestes Gesamtpaket, größtes Rezeptangebot.",
+     "wofuer": "Bestes Gesamtpaket, größtes Rezeptangebot."
     },
     {
      "produkt": "Bosch Cookit",
      "hersteller": "Bosch",
      "preis_ca_eur": null,
-     "warum": "Bei Stiftung Warentest mit im Vergleich."
+     "warum": "Bei Stiftung Warentest mit im Vergleich.",
+     "wofuer": "Bei Stiftung Warentest mit im Vergleich."
     }
    ],
    "quellen": [
@@ -1006,7 +1043,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt."
+   "sicherheit_hinweis": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt.",
+   "neu_pruefen": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt."
   },
   {
    "id": "kaffeekapsel",
@@ -1050,13 +1088,15 @@
      "produkt": "Kaffeevollautomat",
      "hersteller": "diverse",
      "preis_ca_eur": null,
-     "warum": "Frische Bohnen, pro Tasse günstiger."
+     "warum": "Frische Bohnen, pro Tasse günstiger.",
+     "wofuer": "Frische Bohnen, pro Tasse günstiger."
     },
     {
      "produkt": "Siebträger-Einsteiger",
      "hersteller": "diverse",
      "preis_ca_eur": null,
-     "warum": "Für Leute, die das Handwerk lernen wollen."
+     "warum": "Für Leute, die das Handwerk lernen wollen.",
+     "wofuer": "Für Leute, die das Handwerk lernen wollen."
     }
    ],
    "quellen": [
@@ -1087,7 +1127,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de)."
+   "sicherheit_hinweis": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de).",
+   "neu_pruefen": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de)."
   },
   {
    "id": "lernendes-thermostat",
@@ -1131,13 +1172,15 @@
      "produkt": "Homematic IP Evo",
      "hersteller": "eQ-3",
      "preis_ca_eur": null,
-     "warum": "Warentest-Sieger 2023 (Note 1,7 laut Bericht)."
+     "warum": "Warentest-Sieger 2023 (Note 1,7 laut Bericht).",
+     "wofuer": "Warentest-Sieger 2023 (Note 1,7 laut Bericht)."
     },
     {
      "produkt": "AVM Fritz!DECT 302",
      "hersteller": "AVM",
      "preis_ca_eur": null,
-     "warum": "Ideal mit Fritzbox, kein Abo."
+     "warum": "Ideal mit Fritzbox, kein Abo.",
+     "wofuer": "Ideal mit Fritzbox, kein Abo."
     }
    ],
    "quellen": [
@@ -1168,7 +1211,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden."
+   "sicherheit_hinweis": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden.",
+   "neu_pruefen": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden."
   },
   {
    "id": "smart-ring",
@@ -1212,13 +1256,15 @@
      "produkt": "Samsung Galaxy Ring",
      "hersteller": "Samsung",
      "preis_ca_eur": null,
-     "warum": "Kein Abo; am besten mit Samsung-Handys."
+     "warum": "Kein Abo; am besten mit Samsung-Handys.",
+     "wofuer": "Kein Abo; am besten mit Samsung-Handys."
     },
     {
      "produkt": "RingConn Gen 2",
      "hersteller": "RingConn",
      "preis_ca_eur": null,
-     "warum": "Günstiger, inzwischen mit Oura-Lizenz."
+     "warum": "Günstiger, inzwischen mit Oura-Lizenz.",
+     "wofuer": "Günstiger, inzwischen mit Oura-Lizenz."
     }
    ],
    "quellen": [
@@ -1244,7 +1290,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden."
+   "sicherheit_hinweis": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden.",
+   "neu_pruefen": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden."
   },
   {
    "id": "uhr-als-notruf",
@@ -1288,13 +1335,15 @@
      "produkt": "Samsung Galaxy Watch",
      "hersteller": "Samsung",
      "preis_ca_eur": null,
-     "warum": "Sturzerkennung auch für Android."
+     "warum": "Sturzerkennung auch für Android.",
+     "wofuer": "Sturzerkennung auch für Android."
     },
     {
      "produkt": "Google Pixel Watch",
      "hersteller": "Google",
      "preis_ca_eur": null,
-     "warum": "Sturzerkennung, Android."
+     "warum": "Sturzerkennung, Android.",
+     "wofuer": "Sturzerkennung, Android."
     }
    ],
    "quellen": [
@@ -1315,7 +1364,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Lebensrettungs-Fälle anekdotisch."
+   "sicherheit_hinweis": "Lebensrettungs-Fälle anekdotisch.",
+   "neu_pruefen": "Lebensrettungs-Fälle anekdotisch."
   },
   {
    "id": "schluesselfinder-netz",
@@ -1359,13 +1409,15 @@
      "produkt": "Samsung Galaxy SmartTag2",
      "hersteller": "Samsung",
      "preis_ca_eur": null,
-     "warum": "Für Samsung-Handys."
+     "warum": "Für Samsung-Handys.",
+     "wofuer": "Für Samsung-Handys."
     },
     {
      "produkt": "Chipolo (Google-Netz)",
      "hersteller": "Chipolo",
      "preis_ca_eur": null,
-     "warum": "Für alle Android-Handys."
+     "warum": "Für alle Android-Handys.",
+     "wofuer": "Für alle Android-Handys."
     }
    ],
    "quellen": [
@@ -1391,7 +1443,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt."
+   "sicherheit_hinweis": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt.",
+   "neu_pruefen": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt."
   },
   {
    "id": "modularer-laptop",
@@ -1435,7 +1488,8 @@
      "produkt": "Lenovo ThinkPad T-Serie",
      "hersteller": "Lenovo",
      "preis_ca_eur": null,
-     "warum": "Klassisch gut reparierbar, viele Ersatzteile."
+     "warum": "Klassisch gut reparierbar, viele Ersatzteile.",
+     "wofuer": "Klassisch gut reparierbar, viele Ersatzteile."
     }
    ],
    "quellen": [
@@ -1461,7 +1515,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert."
+   "sicherheit_hinweis": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert.",
+   "neu_pruefen": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert."
   },
   {
    "id": "reparierbares-handy",
@@ -1505,13 +1560,15 @@
      "produkt": "Fairphone 6 mit /e/OS (Murena)",
      "hersteller": "Murena",
      "preis_ca_eur": 649,
-     "warum": "Google-freie Variante."
+     "warum": "Google-freie Variante.",
+     "wofuer": "Google-freie Variante."
     },
     {
      "produkt": "Samsung Galaxy / Google Pixel",
      "hersteller": "Samsung / Google",
      "preis_ca_eur": null,
-     "warum": "Ebenfalls 7 Jahre Updates, aber verklebt."
+     "warum": "Ebenfalls 7 Jahre Updates, aber verklebt.",
+     "wofuer": "Ebenfalls 7 Jahre Updates, aber verklebt."
     }
    ],
    "quellen": [
@@ -1537,7 +1594,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Shop-Preis kann sich geändert haben."
+   "sicherheit_hinweis": "Shop-Preis kann sich geändert haben.",
+   "neu_pruefen": "Shop-Preis kann sich geändert haben."
   },
   {
    "id": "auto-software-update",
@@ -1581,7 +1639,8 @@
      "produkt": "E-Autos mit umfassenden Funk-Updates",
      "hersteller": "diverse",
      "preis_ca_eur": null,
-     "warum": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden."
+     "warum": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden.",
+     "wofuer": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden."
     }
    ],
    "quellen": [
@@ -1602,7 +1661,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte."
+   "sicherheit_hinweis": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte.",
+   "neu_pruefen": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte."
   },
   {
    "id": "massagepistole",
@@ -1646,7 +1706,8 @@
      "produkt": "Hyperice Hypervolt 2",
      "hersteller": "Hyperice",
      "preis_ca_eur": null,
-     "warum": "Ähnliche Perkussion, rund halber Preis des Pro Plus."
+     "warum": "Ähnliche Perkussion, rund halber Preis des Pro Plus.",
+     "wofuer": "Ähnliche Perkussion, rund halber Preis des Pro Plus."
     }
    ],
    "quellen": [
@@ -1672,7 +1733,8 @@
     }
    ],
    "sicherheit": "mittel",
-   "sicherheit_hinweis": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden."
+   "sicherheit_hinweis": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden.",
+   "neu_pruefen": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden."
   },
   {
    "id": "e-scooter-sharing",
@@ -1720,7 +1782,8 @@
      "produkt": "Bike-Sharing / E-Bike-Sharing",
      "hersteller": "diverse",
      "preis_ca_eur": null,
-     "warum": "Sicherer, oft gleiche Apps."
+     "warum": "Sicherer, oft gleiche Apps.",
+     "wofuer": "Sicherer, oft gleiche Apps."
     }
    ],
    "quellen": [
@@ -1746,7 +1809,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Bird-Startjahr 2017 aus Vorwissen."
+   "sicherheit_hinweis": "Bird-Startjahr 2017 aus Vorwissen.",
+   "neu_pruefen": "Bird-Startjahr 2017 aus Vorwissen."
   },
   {
    "id": "musik-unterwegs",
@@ -1804,7 +1868,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate)."
+   "sicherheit_hinweis": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate).",
+   "neu_pruefen": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate)."
   },
   {
    "id": "hybrid-konsole",
@@ -1848,7 +1913,8 @@
      "produkt": "Steam Deck",
      "hersteller": "Valve",
      "preis_ca_eur": null,
-     "warum": "PC-Spiele als Handheld mit Dock."
+     "warum": "PC-Spiele als Handheld mit Dock.",
+     "wofuer": "PC-Spiele als Handheld mit Dock."
     }
    ],
    "quellen": [
@@ -1869,7 +1935,8 @@
     }
    ],
    "sicherheit": "hoch",
-   "sicherheit_hinweis": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt."
+   "sicherheit_hinweis": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt.",
+   "neu_pruefen": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt."
   }
  ]
 }

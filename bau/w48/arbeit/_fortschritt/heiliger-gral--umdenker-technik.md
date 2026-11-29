@@ -71,3 +71,6 @@ NAECHSTER SCHRITT: restl. Kurzchecks (Find My 2019, E-Scooter DE 2019, Galaxy Ri
 - Switch 2 DE: 469,99 € Start 05.06.2025, Erhoehung auf 499,99 € Sep 2026 (pcgames preiserhoehung 1552483, mobiflip 459679)
 - New 3DS Okt 2014 super-stable 3D Gesichtsverfolgung (nerd.nintendo.com/optics/2014/10/01/Super_stable_3D.html)
 - [x] Recherche fertig -> JSON schreiben (Skript $S/arbeit/gral/_bau_umdenker_technik.py)
+- [x] JSON geschrieben: arbeit/gral/daten/umdenker-technik.json (25 Kategorien, 103 Quellen)
+- [x] JSON mit python3 geprueft (Struktur, https-URLs, eindeutige ids); Kompat-Felder wofuer/neu_pruefen/hinweise wie Nachbardateien
+FERTIG

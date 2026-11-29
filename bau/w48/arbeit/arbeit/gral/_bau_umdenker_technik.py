@@ -8,12 +8,12 @@ def L(shop, url):
     return {"shop": shop, "url": url}
 
 def A(produkt, hersteller, preis, warum):
-    return {"produkt": produkt, "hersteller": hersteller, "preis_ca_eur": preis, "warum": warum}
+    return {"produkt": produkt, "hersteller": hersteller, "preis_ca_eur": preis, "warum": warum, "wofuer": warum}
 
 def K(id, name, warum_wichtig, gral, umdenken, alternativen, quellen, sicherheit, hinweis):
     return {"id": id, "name": name, "warum_wichtig": warum_wichtig, "gral": gral,
             "umdenken": umdenken, "alternativen": alternativen, "quellen": quellen,
-            "sicherheit": sicherheit, "sicherheit_hinweis": hinweis}
+            "sicherheit": sicherheit, "sicherheit_hinweis": hinweis, "neu_pruefen": hinweis}
 
 def G(produkt, hersteller, jahr, preis, preis_hinweis, erhaeltlich, warum, kann, gegen, beleg, links):
     return {"produkt": produkt, "hersteller": hersteller, "jahr": jahr, "preis_ca_eur": preis,
@@ -630,6 +630,7 @@ doc = {
  "beschreibung": "Produkte, die ein bewährtes Konzept aus einer neuen Richtung bedienbar gemacht haben – und genau damit gegen die Konkurrenz gewannen (oder ehrlich: scheiterten). Musik-Umdenker wie der Kodamo EssenceFM stehen im Musikteil.",
  "felder_hinweis": "preis_ca_eur = heutiger Euro-Preis, null wenn nicht belegt (dann preis_hinweis lesen). ergebnis: erfolg | teilerfolg | misserfolg. erbe_kauf = konkrete Kauf-Empfehlung zum heutigen Erben.",
  "methodik": "WebSearch in Fachpresse, Wikipedia, Herstellerseiten, Behörden und Prüfinstituten (Stiftung Warentest, RTINGS, iFixit). Reddit nicht eigens ausgewertet. Keine Affiliate-Links. Eigene Formulierungen.",
+ "hinweise": ["Ergebnis ehrlich bewertet: Erfinder gewinnt nicht immer (Roomba, GoPro, Instant Pot, Bird).", "Euro-Preise nur, wo belegt; sonst null mit preis_hinweis.", "Sicherheit: hoch = mehrere unabhängige Quellen; mittel = einzelne Angaben aus Vorwissen oder nur einer Quelle."],
  "kategorien": kat,
 }
 
