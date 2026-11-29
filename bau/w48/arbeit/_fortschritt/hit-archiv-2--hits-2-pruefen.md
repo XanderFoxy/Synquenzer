@@ -39,3 +39,7 @@ Arbeitsordner Prüfung: scratchpad/arbeit/musik/hits-pruef2/
 - bau_extra.py vorher_zeilen rendert frueher_in_charts („Schon vorher in den deutschen Charts: …“)
 - Sicherung vorher: scratchpad/.sicherung/hits-vor-pruef2/{hits,bau,daten}
 - NÄCHSTER: (3) 15 Stile prüfen
+## Stand 6 – (3) Stile FERTIG
+- 15 Stichproben (stil-stichproben.json, Seed 15) gegen en-Infobox (roh-s/) + de-Artikel: 11 ok
+- berichtigt in _bau_stile (teil1/2/4.py) + neu gebaut (bau.py -> daten/stile.json, reproduzierbar geprüft): Blues 1900->1890, Jazz 1910->1900, Electroclash 2000->1998, Ambient + Wurzel Dub (289 Kanten)
+- NÄCHSTER: (4) Chartgeschichte
