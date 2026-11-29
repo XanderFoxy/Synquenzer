@@ -33,3 +33,12 @@
 - Peter Bursch: "Peter Bursch's Gitarrenbuch" 1975 Bestseller; Okt. 1997 Auszeichnung für 1 Mio verkaufte Ex.; "Gitarrenlehrer der Nation" (de.wikipedia)
 - Ferdinand Beyer (1803–1863): Vorschule im Klavierspiel op. 101 (1851), "bis heute von Lehrern verwendet" (de.wikipedia) -> gemeinfrei
 - Kenny Werner, Effortless Mastery: >90.000 verkauft (Stand 2014), 20th anniversary ed. 2016 (en.wikipedia)
+## Foto / Design / Zeichnen
+- Andreas Feininger (1906–1999): Lehrbücher "zu Standardwerken", "Standardwerke an Fotografischen Hochschulen", >50 Bücher; "Andreas Feiningers Große Fotolehre" Neuaufl. Heyne 2001 ISBN 3-453-17975-7; "Feiningers Kompositionskurs der Fotografie" Econ 1974 (de.wikipedia)
+- Ansel Adams: Zonensystem (mit Fred Archer); Basic Photo Books 1948–50; The Negative (Little Brown 1981) (en.wikipedia)
+- Don Norman, The Design of Everyday Things: "best-selling", 1988 als The Psychology of Everyday Things, Neuausgabe 2013 (Signifier) (en.wikipedia)
+- Bringhurst, The Elements of Typographic Style: 1992 Hartley & Marks, v4.0 2012; Hermann Zapf: "Typographers' Bible"; Hoefler & Frere-Jones: "finest book ever written about typography" (en.wikipedia)
+- Josef Albers, Interaction of Color 1963 (Yale), "seminal work on color theory"; Erstausgabe 2000 Ex. mit 150 Siebdrucktafeln; heute auch als iPad-App (en.wikipedia)
+- Betty Edwards, Drawing on the Right Side of the Brain 1979, 4. Aufl.; "dominant book on its subject, standard text in many art schools", übersetzt u. a. ins Deutsche (en.wikipedia). dt. Titel "Garantiert zeichnen lernen" (Rowohlt) aus Wissen
+- Kimon Nicolaïdes (1891–1938): The Natural Way to Draw (1941), "widely used"; Kontur, Geste, Masse, Gedächtniszeichnen (en.wikipedia)
+- Andrew Loomis (1892–1959): Lehrbücher, Titan-Faksimiles 2011–2013 (en.wikipedia)

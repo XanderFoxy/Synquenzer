@@ -1,5 +1,5 @@
 # Gegenprüfung Gesangstrainer (Logik)
-Stand: Fixes eingebaut, Nachtest läuft
+Stand: FERTIG (nur Bericht)
 - Basis: gt/app (Bauer-Stand 0.2.1) ist neuer als push/gesangstrainer (8 Dateien geändert, s. Bauer-Bericht). Sicherung vor meinen Änderungen: .sicherung/gesangstrainer-vor-logik/app-nach-bauer-vor-pruefung.tar
 - Server: python3 -m http.server 8961 in gt/
 - Mein Test: gt/werkzeug/logik/gegen.cjs (Szenarien nurWeg,nurTon,stumm,luecke,vorbereiten,mehrfach,neuladen,atem)
@@ -21,5 +21,9 @@ Stand: Fixes eingebaut, Nachtest läuft
 - Nachtest 1 ok: gegen.cjs alle (nurWeg: 2. Strom, wach 1/0; luecke/neuladen: Kopfzeile Durchgang 2/3; vorbereiten: Pausen-Hinweis bleibt), unterbrechung/neuladen/atem-test/atem-zeile/knoepfe/fuehrung-mikro/ruckler ok, keine Konsolenfehler. Summary-Zeilen #uebungen 34/34 ok, Verlauf löschen ok (einzel-pruef.cjs).
 - B5 mitsingen: Ton „interrupted“ bei sichtbarer Seite → spielte nicht weiter, Knopf zeigte Pause → jetzt statechange → pause() + Meldung (msTon ok).
 - B6 trainer: statechange 'ton' entprellt (300 ms), damit kurzes Umschalten beim Mikro-Neuholen keine Pausen-Schleife auslöst.
+- Nachtest 2 ok: nurTon/stumm/nurWeg/atem/blip (kurzes Umschalten hält nicht an), unterbrechung.cjs, neuladen.cjs, keine Konsolenfehler.
+## Endstand
+- Geändert gesamt ggü. push: js/app.js js/trainer.js js/ton.js js/takt.js js/bewertung.js js/vokalspiegel.js js/mitsingen.js stil.css + NEU js/wach.js
+- Version 0.2.1 (nur Übersicht trägt Versionen, kein Service Worker)
 ## Nächster Schritt
-- gegen.cjs nurTon/stumm/nurWeg + unterbrechung.cjs nach B6; dann Bericht
+- Bericht abgeben
