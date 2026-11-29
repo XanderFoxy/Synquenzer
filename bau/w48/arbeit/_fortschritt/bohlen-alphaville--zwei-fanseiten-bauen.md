@@ -30,6 +30,8 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
 - (15) Screens alphaville 428/926/760 ok (F/_schau.js = Prüfbilder mit JSON-Schritten). Fixes: songtext_link-Text (LESER), sortkey nur-Jahr -> 'JJJJ-99' (ans Jahresende), Quellenart 'Offizielle Website'. alphaville+bohlen neu gebaut.
 - (16) pruefe.js erweitert (THEMEN 6, LIEDER je 5, Merken im Katalog, Filter Singles, Karte, Fremdadressen nur gezählt), node --check ok
 - (17) KORREKTUR ALF: gültig ist die Ausgabe von themen/zeichne_alf.py (kompakte Bühne 10926 B + alf-motiv-fernseher.svg, Stand ALF-Bau 06:19). Früherer Hinweis 'alf-buehne zurückholen' war falsch -> zeichne_alf.py neu laufen lassen (erledigt), Hinweis in zeichne.py korrigiert.
+- (18) Alle 6 gebaut; alte Seiten: daten + Bühne identisch zum Vorher-Stand (ALF = Stand 06:19, gesichert in F/_vorher-alf-0619), nur geschwister+version neu.
+- (19) pruefe.js Lauf 1: 6 Fehler = pageerror in Suche (los() nach Ansichtswechsel, #such-info null) -> kern.js abgesichert; bohlen+alphaville danach ALLES OK (5/5 Lieder je Seite)
 ## Nächster Schritt
-- alle 6 bauen, Daten alter Seiten gegen alf/… vom 06:19-Stand vergleichen, pruefe.js laufen lassen; (pruefe.js erweitern erledigt) (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
+- alle 6 neu bauen (kern geändert), voller pruefe.js-Lauf, Prüfbilder ansehen (prueffotos-alle), Bericht (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
 - danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder

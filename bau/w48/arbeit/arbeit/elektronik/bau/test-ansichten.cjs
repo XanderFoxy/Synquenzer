@@ -38,7 +38,7 @@ const nurBilder = process.argv[2] || '';
       const p = await ctx.newPage(); T.fehlerSammler(p, fehler, 'neu');
       await p.goto(T.BASE); await p.waitForSelector('.pfad');
       const zu = await p.locator('.pfad li.zu').count();
-      await p.locator('.pfad a[aria-disabled]').first().click(); await p.waitForTimeout(200);
+      await p.locator('.pfad a[aria-disabled]').first().click({ force: true }); await p.waitForTimeout(200);
       const toast = await p.$eval('#toast', (e) => e.textContent);
       await p.click('a.btn.breit'); await p.waitForSelector('.stepper');
       await p.click('.stepper [data-s="quiz"]'); await p.waitForSelector('.quiz-opt');

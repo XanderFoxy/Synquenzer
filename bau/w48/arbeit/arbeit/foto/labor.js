@@ -44,7 +44,7 @@
 import { STUFE, ART, STANDARD, neuerSchritt, neueId, BildwerkFehler, FEHLER, KLASSE, gesichtsKopie } from './typen.js';
 import { wbMatrix } from './regler.js';
 
-export const LABOR_ARTEN = Object.freeze([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST]);
+export const LABOR_ARTEN = Object.freeze([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST, ART.LICHTFORM]);
 
 // ================================================================ Definitionen
 /** Schärfe-Bänder. sigma = Gauß-Stufe in Quellpixeln (Band k = G(k−1) − G(k)); plastizitaet = Kanten-erhaltend (Karte). */
@@ -852,6 +852,63 @@ function rendereKunst(ctx, ein, s, maske) {
 }
 function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Math.ceil(3 * sigmaEff(px)[2].s) + 8 + 4; }
 
+// ---------------- 7) Licht formen (1.0)
+/**
+ * Stile (eigene Startwerte, an gezeichneten Testbildern gemessen – an echten Fotos zu prüfen):
+ * ev = [Motiv auf, Umgebung ab, Rand ab] in Blenden · gD = [feine Details, Struktur, Form] (Verstärkung der Bänder bei kal 1)
+ * satt = Entsättigung (Haut × 1,5) · kurve = S-Kurve · fuell = Aufheller bei Gegenlicht (höchstens, Blenden)
+ * ziel = örtlicher Kontrast im Motiv gegenüber vorher (Einmessen beim Antippen)
+ */
+export const LF_STILE = Object.freeze({
+  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, ziel: 1.35 },
+  plastisch: { titel: 'Plastisch', ev: [0.40, 0.75, 0.45], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, ziel: 1.6 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.50, 1.10, 0.65], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, ziel: 1.9 },
+});
+const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
+const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;   // Basen (Anteil kurze Seite): Details | Struktur | Form/Licht; Motiv-Maske geführt
+/** Shader-Werte eines Licht-formen-Schritts (rein, testbar). */
+export function lichtformWerte(p) {
+  const stil = LF_STILE[p.stil] || LF_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5), kal = klemme(zahl(p.kal, 1), 0, 3), m = p.mess || {};
+  const eh = klemme(zahl(m.eHell, 0.6), 0.03, 0.97), diff = klemme(zahl(m.eBg, 0.45), 0.03, 0.97) - eh, k = klemme((diff - 0.05) / 0.25, 0, 1);
+  const fuell = klemme(Math.log2(linear(0.62) / linear(eh)), 0, 1) * k * k * (3 - 2 * k) * stil.fuell;
+  return { stil, st, ev: stil.ev.slice(), gD: stil.gD.map((g) => g * kal), satt: stil.satt, kurve: stil.kurve, fuell };
+}
+/** Geführter Filter einer Maske P mit der Helligkeit Lt als Führung (He et al.): Koeffizienten (ā, b̄) verkleinert. */
+function gfGefuehrt(g, Lt, P, rPx, eps) {
+  let s = 1; while (s < 16 && rPx / (s * 2) >= 3) s *= 2;
+  let t = g.pass(prog(g, 'lfJ0'), {}, { ein: Lt, mk: P }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h)), b = Lt.b, h = Lt.h;
+  for (let k = 1; k < s; k *= 2) { b = Math.ceil(b / 2); h = Math.ceil(h / 2); const o = g.pass(prog(g, 'halb'), {}, { ein: t }, 'rgba16f', g.temp('rgba16f', b, h)); g.frei(t); t = o; }
+  const sig = (0.58 * rPx / s) / g.kurzeSeite, mb = g.unschaerfe(t, sig); g.frei(t);
+  const ab = g.pass(prog(g, 'lfJ2'), { eps }, { ein: mb }, 'rgba16f', g.temp('rgba16f', b, h)); g.frei(mb);
+  const abm = g.unschaerfe(ab, sig); g.frei(ab); return { tex: abm, s };
+}
+/** Karte „Licht formen“ (einmal je Bild und Motiv-Karte, Arbeitsbild): Basen 1,2 % / 4 %, Halo-Bremse, kantengeführte Motiv-Maske. */
+const lfKarte = (mkId) => (g, quelle) => {
+  const Lt = luma(g, quelle), ks = g.kurzeSeite, k2 = gfKoeff(g, Lt, RLF[1] * ks, 0.0012), k3 = gfKoeff(g, Lt, RLF[2] * ks, 0.0008);
+  const P = mkId ? g.raster(mkId) : null, kj = P && !ist1x1(P) ? gfGefuehrt(g, Lt, P, RLF_J * ks, 0.004) : null;
+  const o = g.pass(prog(g, 'lfKarte'), { s: [k2.s, k3.s, kj ? kj.s : 1], mitJ: kj ? 1 : 0 }, { ein: Lt, k2: k2.tex, k3: k3.tex, kj: kj ? kj.tex : Lt }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h));
+  g.frei(Lt); g.frei(k2.tex); g.frei(k3.tex); if (kj) g.frei(kj.tex); return o;
+};
+function rendereLichtform(ctx, ein, s, maske) {
+  const p = LF(s), w = lichtformWerte(p), zeige = !!anzeigeFuer(ctx, s, 'karte');
+  if (w.st <= 0 && !zeige) return ein;
+  const px = ctx.pxProQuelle || 1, ks = ctx.kurzeSeite, Lt = luma(ctx, ein);
+  const k1 = gfKoeff(ctx, Lt, Math.max(1.5, RLF[0] * ks), 0.0015), mm = minmax(ctx, Lt, klemme(Math.round(Math.max(1, RLF[0] * ks * 0.5)), 1, 4));
+  const mkT = p.karte ? ctx.raster(p.karte) : null, mk = ist1x1(mkT) ? null : mkT, ht = hautTex(ctx);
+  const lf = ctx.karte('labor-lf:' + (mk ? p.karte : '-'), lfKarte(mk ? p.karte : null));
+  const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
+  const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
+  const o = ctx.pass(prog(ctx, 'lichtform'), {
+    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, ev: w.ev, gD: w.gD,
+    tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve,
+    pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
+  }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });
+  for (const t of [Lt, k1.tex, mm]) ctx.frei(t);
+  if (zeige) ctx.anzeigeFertig = true;
+  return maskiere(ctx, ein, o, maske);
+}
+function randLichtform(s, ks) { return Math.ceil(3 * Math.max(1.5, RLF[0] * ks)) + 12; }
+
 /**
  * Motiv-Karte (CPU, klein): wo liegt das Bildwichtige? Gesichter (+ Körper darunter), Personenmaske (falls vorhanden),
  * sonst Auffälligkeit (Farb-/Helligkeitsabstand zum Bildmittel, frequenz-abgestimmt nach Achanta et al. 2009, plus örtlicher
@@ -968,6 +1025,7 @@ export const STUFEN = Object.freeze([
   modul('labor-bereich', STUFE.BEREICH, [ART.BEREICH], (s, probe) => Array.isArray(s.params?.ziel) && (beKorr(BE(s)) || zeigtProbe(probe, s)), rendereBereich, randBereich),
   modul('labor-haarfarbe', STUFE.HAARFARBE, [ART.HAARFARBE], (s, probe) => !!s.maske && (zahl(HF(s).staerke, 80) > 0 || zeigtProbe(probe, s)), rendereHaar, () => 0),
   modul('labor-kunst', STUFE.KUNST, [ART.KUNST], (s, probe) => zahl(KU(s).staerke, 100) > 0 || zeigtProbe(probe, s), rendereKunst, randKunst, ['haut', 'gesichter']),
+  modul('labor-lichtform', STUFE.LICHTFORM, [ART.LICHTFORM], (s, probe) => zahl(LF(s).staerke, 100) > 0 || zeigtProbe(probe, s), rendereLichtform, randLichtform, ['haut', 'gesichter']),
   modul('labor-fokus', STUFE.FOKUS, [ART.FOKUS], (s, probe) => { const p = FO(s); return !!s.maske && (zahl(p.unschaerfe) > 0 || zahl(p.abdunkeln) > 0 || zahl(p.entsaettigen) > 0 || zeigtProbe(probe, s)); }, rendereFokus, randFokus),
 ]);
 
@@ -1030,7 +1088,7 @@ export function sichereRaster(app) {
     if (!s.an) continue;
     if (s.art === ART.BEREICH && Array.isArray(s.params?.ziel) && s.params.modus !== 'ueberall') baueGate(app, s);
     // Raster aus IndexedDB zurückholen (nach Neustart): Hautmaske, Motiv-Karte (Kunstwerk, Akzente der Schärfe)
-    for (const hr of [s.art === ART.MEHRBAND ? s.params?.hautRaster : null, s.art === ART.MEHRBAND ? s.params?.akzentRaster : null, s.art === ART.KUNST ? s.params?.karte : null]) {
+    for (const hr of [s.art === ART.MEHRBAND ? s.params?.hautRaster : null, s.art === ART.MEHRBAND ? s.params?.akzentRaster : null, (s.art === ART.KUNST || s.art === ART.LICHTFORM) ? s.params?.karte : null]) {
       if (hr && !app.pipeline.hatRaster?.(hr)) app.raster.hole(hr).then((r) => { if (r && !app.pipeline.hatRaster(hr)) { app.pipeline.setzeRaster(hr, r); app.neuZeichnen?.(); } }).catch(() => {});
     }
   }
@@ -1146,6 +1204,37 @@ export async function kunstVorbereiten(app, opts = {}) {
   return { ...basis, kal: Math.round(best.kal * 1000) / 1000, kalLicht: Math.round(kalLicht * 1000) / 1000,
     pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), ms: Math.round(performance.now() - t0) } };
 }
+// ---- 1.0 Licht formen: ein Tipp (Motiv-Karte wie beim Kunstwerk, dann Einmessen auf den örtlichen Kontrast im Motiv)
+/** @returns {import('./typen.js').Schritt} */
+export function lichtformSchritt(params = {}) { return neuerSchritt(ART.LICHTFORM, params, { name: 'Licht formen' }); }
+/** Sofort sichtbarer Start (vor dem Einmessen). → params für lichtformSchritt */
+export async function lichtformVorlaeufig(app, opts = {}) {
+  const stilId = LF_STILE[opts.stil] ? opts.stil : 'plastisch', K = await motivKarteFuer(app);
+  return { stil: stilId, staerke: zahl(opts.staerke, 100), karte: K.id, mess: K.mess, kal: 1, pruefung: null };
+}
+/**
+ * Einmessen: Stärke der Bänder (kal) per Halbierung auf einem 512-px-Probebild so, dass der örtliche Kontrast im Motiv das Ziel
+ * des Stils erreicht (Plastisch ×1,6). Danach Prüfung neue Clip-Pixel ≤ 0,05 % und Farbton ≤ 1,5°, sonst zurück (2 Runden).
+ * Die harte Grenze über alle Schritte (grenze.js) prüft die App danach noch einmal. → params für lichtformSchritt
+ */
+export async function lichtformVorbereiten(app, opts = {}) {
+  const t0 = performance.now(), d = app.zustand().doc; if (!d) throw new BildwerkFehler(FEHLER.UNBEKANNT, 'Kein Bild');
+  const stilId = LF_STILE[opts.stil] ? opts.stil : 'plastisch', stil = LF_STILE[stilId], K = await motivKarteFuer(app);
+  const basis = { stil: stilId, staerke: zahl(opts.staerke, 100), karte: K.id, mess: K.mess };
+  const andere = d.schritte.filter((s) => s.art !== ART.LICHTFORM || s.maske), mini = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, 512, { roh: true });
+  const probe = (kal) => mini([...andere, lichtformSchritt({ ...basis, staerke: 100, kal })]);
+  const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h), lc0 = oertlicherKontrast(vorher, gew, 16);
+  let lo = 0.3, hi = 2.8, kal = 1, best = { kal: 1, q: 0, abw: Infinity, bild: null };
+  for (let i = 0; i < 4; i++) {
+    const bild = await probe(kal), q = oertlicherKontrast(bild, gew, 16) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
+    if (abw < best.abw) best = { kal, q, abw, bild };
+    if (q < stil.ziel) lo = kal; else hi = kal; kal = 0.5 * (lo + hi);
+  }
+  let pr = tonPruefung(vorher, best.bild);
+  for (let r = 0; r < 2 && (pr.clipNeu > 0.0005 || pr.farbton > 1.5); r++) { best.kal *= 0.8; best.bild = await probe(best.kal); pr = tonPruefung(vorher, best.bild); best.q = oertlicherKontrast(best.bild, gew, 16) / Math.max(lc0, 1e-3); }
+  return { ...basis, kal: Math.round(best.kal * 1000) / 1000,
+    pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), ms: Math.round(performance.now() - t0) } };
+}
 /** Punkt mit den meisten feinen Details im Motiv (Quelle normiert): Auge des größten Gesichts, sonst Mitte der Motiv-Karte. */
 export function detailPunkt(app) {
   const d = app.zustand().doc, g = (d?.gesichter || []).slice().sort((a, c) => c.box.b * c.box.h - a.box.b * a.box.h)[0];
@@ -1172,7 +1261,7 @@ export async function vorwaermen(app) {
   const id = '_labor-vw'; app.pipeline.setzeRaster(id, { b: 1, h: 1, daten: new Uint8Array([200]) });
   const ref = { id, rasterId: id, teile: [], weich: 0, verfeinern: false, umkehren: false };
   const schritte = [mehrbandSchritt({ fein: 10, haare: 10, textur: 10, kanten: 10, plastizitaet: 10 }), plastikSchritt({ staerke: 40 }),
-    bereichSchritt({ ziel: [0.5, 0, 0], punkt: { x: 0.5, y: 0.5 }, modus: 'ueberall', belichtung: 0.2, waerme: 10 }), haarfarbeSchritt(ref), fokusSchritt(ref, { unschaerfe: 40 }), kunstSchritt({ staerke: 60 })];
+    bereichSchritt({ ziel: [0.5, 0, 0], punkt: { x: 0.5, y: 0.5 }, modus: 'ueberall', belichtung: 0.2, waerme: 10 }), haarfarbeSchritt(ref), fokusSchritt(ref, { unschaerfe: 40 }), kunstSchritt({ staerke: 60 }), lichtformSchritt({ staerke: 60 })];
   try { const bm = await app.pipeline.rendereMini({ doc: { ...doc, schritte }, vergleich: 'nachher' }, 48); bm?.close?.(); } catch (e) { console.warn('Labor vorwärmen', e); }
   app.pipeline.entferneRaster(id);
 }

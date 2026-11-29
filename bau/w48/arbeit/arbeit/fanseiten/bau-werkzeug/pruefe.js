@@ -19,7 +19,7 @@ function f(t) { fehler.push(t); console.log('FEHLER', t); }
       const page = await ctx.newPage();
       const konsole = [];
       page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) konsole.push(m.text()); });
-      page.on('pageerror', e => konsole.push('pageerror ' + e.message));
+      page.on('pageerror', e => konsole.push('pageerror ' + e.message + ' @ ' + String(e.stack || '').split('\n').slice(1, 3).join(' ').trim()));
       page.on('requestfailed', r => { if (/^https?:\/\/127\.0\.0\.1/.test(r.url())) konsole.push('requestfailed ' + r.url()); else fremd.push(r.url()); });
       page.on('response', r => { if (r.status() >= 400 && !/wikimedia\.org/.test(r.url())) konsole.push('HTTP ' + r.status() + ' ' + r.url()); });
       await page.goto(BASIS + th + '/', { waitUntil: 'networkidle' });

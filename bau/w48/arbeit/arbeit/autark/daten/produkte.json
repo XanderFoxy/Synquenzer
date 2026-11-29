@@ -408,12 +408,19 @@
    "stueck": 1,
    "eingang": "230 V Steckdose",
    "ausgang": {
-    "spannung_v": "5/9/12/15/20",
+    "spannung_v": null,
     "strom_a": 3.0,
     "polaritaet": "usb",
     "polaritaet_sicherheit": "sicher",
     "stecker": "2x USB-C, 1x USB-A",
-    "laenge_m": null
+    "laenge_m": null,
+    "stufen_v": [
+     5,
+     9,
+     12,
+     15,
+     20
+    ]
    },
    "passt_zu": [
     {

@@ -210,6 +210,11 @@ import re as _re
 for _t in typen:
     _t.setdefault("id", _re.sub(r"-+", "-", _re.sub(r"[^a-z0-9]+", "-", _t["typ"].lower()
         .replace("→", "auf").replace("ä", "ae").replace("−", "minus").replace("+", "plus").replace(",", ""))).strip("-"))
+for _p in produkte:  # Mehrstufen-Ladegeräte: Stufen als Zahlenliste
+    _a = _p["ausgang"]
+    if isinstance(_a.get("spannung_v"), str):
+        _a["stufen_v"] = [int(x) if float(x).is_integer() else float(x) for x in _a["spannung_v"].split("/")]
+        _a["spannung_v"] = None
 out = {"stand": "2026-11-29",
        "hinweis": "Links ohne Partner-Parameter. Preise und Polaritäten der Händler vor dem Kauf auf der Seite prüfen. herkunft: einkaufskorb = vom Nutzer genannt, empfehlung = aus der Recherche, variante = gleiche Ware mit anderer Polarität.",
        "produkte": produkte, "typen": typen}

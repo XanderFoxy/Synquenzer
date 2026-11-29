@@ -863,7 +863,7 @@
       var v = feld.value;
       try { history.replaceState(null, '', '#/suche' + (v ? '?q=' + encodeURIComponent(v) : '')); } catch (e) { /* */ }
       var info = $('#such-info'), liste = $('#such-liste');
-      if (!index) return;
+      if (!index || !info || !liste || !feld.isConnected) return; // Ansicht schon gewechselt (z. B. Treffer angetippt, bevor die Suche fertig war)
       if (!v.trim()) {
         info.textContent = 'Zum Beispiel:';
         liste.innerHTML = '<li class="vorschlaege">' + (START.vorschlaege || []).map(function (x) { return '<button data-act="vorschlag">' + esc(x) + '</button>'; }).join('') + '</li>';
@@ -879,7 +879,7 @@
     feld.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(los, 110); });
     feld.addEventListener('keydown', function (e) { if (e.key === 'Enter') feld.blur(); });
     if (!q) setTimeout(function () { try { feld.focus({ preventScroll: true }); } catch (e) { /* */ } }, 60);
-    baueIndex().then(los).catch(function () { $('#such-info').textContent = 'Die Suche braucht beim ersten Mal eine Verbindung.'; });
+    baueIndex().then(los).catch(function () { var i = $('#such-info'); if (i) i.textContent = 'Die Suche braucht beim ersten Mal eine Verbindung.'; });
   }
 
   // ---------- Merken ----------
