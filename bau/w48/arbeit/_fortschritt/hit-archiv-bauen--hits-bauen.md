@@ -36,3 +36,8 @@ Stand: Start 29.11.2026
 - Fotos ansehen, Optik nachbessern
 ## Schritt 5 (Optik): Kachel-Aufbau (Jahre oben links, Motiv oben rechts, Text unten), Weg-Plaketten, Leeren-Knopf [hidden], Sheet visibility, Hero-Motiv kleiner
 - Sichtpruefung: hits-bau/fotos-jz.js <port> <w> <h> -> fotos/jz-<w>-*.png
+## Schritt 6 FERTIG: Test 3 Groessen 0 Fehler (inkl. kalter Direktlink, offline, Merkliste nach Neuladen, Tippflaechen >=44)
+- Nachbesserungen: nativer Such-x ausgeblendet, Offline-Text Grammatik, 20er-Motiv Wellen rechts
+- Groessen: app.js 52 KB, stil.css 31 KB, je Jahrzehnt ~55 KB gzip, suche.json 43 KB gzip
+- Offen: PNG-Icons nicht quantisiert (PIL kaputt), Schriften = iOS-Systemschriften (im Test Ersatzschrift)
+- Bericht an Hauptsitzung abgegeben. Nichts veroeffentlicht, kein git.

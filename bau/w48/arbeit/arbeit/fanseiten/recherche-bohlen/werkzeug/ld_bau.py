@@ -45,6 +45,7 @@ def infobox(txt):
         v = re.sub(r'\{\{(?:hlist|flatlist|plainlist|ubl|unbulleted list)\s*\|', '', v, flags=re.I)
         v = re.sub(r'\{\{start date\|(\d+)\|?(\d*)\|?(\d*)[^}]*\}\}', lambda x: '-'.join(p for p in x.groups() if p), v, flags=re.I)
         v = v.replace('}}', '').replace('{{', '')
+        v = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', v)
         parts = [clean(p).strip(' *;"') for p in re.split(r'\n\s*\*|\||<br\s*/?>|;', v)]
         parts = [p for p in parts if p and '=' not in p]
         if parts: info[key] = parts
@@ -61,7 +62,7 @@ def formate(txt):
         if l.startswith(('*', ';')) and not l.startswith('*:'):
             name = clean(re.sub(r"^[*;]\s*", '', l)).strip()
             kat = None
-            km = re.search(r'((?:Hansa|BMG)\s*)?((?:74321|82876)\s?\d{5}\s?\d|\d{3}\s?\d{3}(?:\s?\d)?)', name)
+            km = re.search(r'((?:Hansa|BMG)\s*)?\b((?:74321|82876)\s?\d{5}(?:\s\d|-\d)|\d{3}\s\d{3}(?:\s\d(?!\d))?)(?!\d)', name)
             if km: kat = ((km.group(1) or '').strip() + ' ' + km.group(2)).strip()
             cur = {'format': name, 'katalognummer': kat, 'titel': []}; out.append(cur)
         elif l.startswith('#') and not l.startswith('#:') and cur is not None:
@@ -165,10 +166,10 @@ def single(e, kuenstler, art, en_map, bs=False):
         ib = infobox(teil)
         rec['label'] = ' / '.join(namen(ib.get('label'))) or None
         w = namen(ib.get('writer'))
-        if w == ['Steve Benson']:
-            w = ['Dieter Bohlen (im Credit als Steve Benson)']
+        w = ['Dieter Bohlen (im Credit als Steve Benson)' if x == 'Steve Benson' else x for x in w]
+        if 'Dieter Bohlen' in w and 'Dieter Bohlen (im Credit als Steve Benson)' in w: w.remove('Dieter Bohlen')
         rec['autoren'] = w or None
-        rec['produzenten'] = namen(ib.get('producer')) or None
+        rec['produzenten'] = ['Dieter Bohlen (im Credit als Steve Benson)' if x == 'Steve Benson' else x for x in namen(ib.get('producer'))] or None
         if ib.get('B-side'): rec['b_seite'] = ib['B-side'][0]
         rec['formate_und_versionen'] = formate(teil)
         kats = [f['katalognummer'] for f in rec['formate_und_versionen'] if f['katalognummer']]
@@ -207,6 +208,7 @@ def promo_mt():
             e = {'titel': t, 'jahr': jahr, 'album': alb, 'anm': anm, 'pos_de': None, 'wo_de': None}
             r = single(e, 'Modern Talking', 'Promo-Single (regional)', MT_EN)
             r['land'] = land.group(1).strip() if land else None
+            if r.get('label_hinweis'): r['label_hinweis'] = 'Label des zugehörigen Albums; die regionale Ausgabe kann ein Lizenzlabel haben'
             out.append(r)
     return out
 
@@ -332,13 +334,14 @@ bs_alben = [album(e, 'Blue System', 'Studioalbum', BS_ALBUM_EN, W_BS_DISKO) for 
 bs_kompi = [kompi(e, 'Blue System', 'Kompilation', W_BS_DISKO) for e in tabelle('roh/de_Blue_System_Diskografie.wiki', '=== Kompilationen ===', 'Kompilation')]
 bs_video = [kompi(e, 'Blue System', 'Videoalbum', W_BS_DISKO) for e in tabelle('roh/de_Blue_System_Diskografie.wiki', '=== Videoalben ===', 'Videoalbum')]
 bs_box = [kompi(e, 'Blue System', 'Boxset/Sonderausgabe', W_BS_DISKO) for e in tabelle('roh/de_Blue_System_Diskografie.wiki', '== Sonderveröffentlichungen ==', 'Boxset')]
+bs_box += [kompi(e, 'Blue System', 'Kompilation (Reihe)', W_BS_DISKO) for e in tabelle('roh/de_Blue_System_Diskografie.wiki', '|+ Kompilationen', 'Kompilation')]
 
 # Abweichungen zwischen den Wikipedia-Diskografien (Band-Seite vs. Bohlen-Seite) markieren
-solo_idx = {(e['titel'], (e['album'] or '')): e for e in SOLO['Autorenbeteiligungen und Produktionen']}
+solo_idx = {(e['titel'], (e.get('label') or e.get('album') or '')): e for e in SOLO['Autorenbeteiligungen und Produktionen']}
 for lst, band in ((mt_singles, 'Modern Talking'), (bs_singles, 'Blue System')):
     for r in lst:
         for (t, interp), e in solo_idx.items():
-            if t.replace(' ', '') == r['titel'].replace(' ', '') and interp.startswith(band.split()[0]) or (t == r['titel'] and band in interp):
+            if t.replace(' ', '') == r['titel'].replace(' ', '') and interp.startswith(band):
                 ab = []
                 if pos(e['pos_de']) != r['chart_de']: ab.append(f"Chart DE dort {e['pos_de']}")
                 d2 = datum_de(e['anm'])
