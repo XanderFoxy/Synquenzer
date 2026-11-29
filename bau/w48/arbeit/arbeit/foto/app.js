@@ -4,7 +4,7 @@ import { VERSION, ANALYSE_KANTE, DB_NAME, DB_VERSION, ART, FEHLER, BildwerkFehle
 import { kanal } from './rpc.js';
 import { erstellePipeline } from './gl.js';
 import { setzeQuellen } from './modelle.js';
-import { geometrieMatrix, bildschirmZuQuelle, vorschlagAusRaendern, rahmen } from './zuschnitt.js';
+import { geometrieMatrix, bildschirmZuQuelle, vorschlagAusRaendern, rahmen, invers3, wende } from './zuschnitt.js';
 
 /** Größte Ausgabe, die Safari auf dem iPhone noch als Leinwand kodieren kann (≈ 4096²). */
 export const MAX_AUSGABE_PX = 16.7e6;
@@ -28,6 +28,7 @@ export const ICON = {
   vergleich: S('<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M12 3v18"/>'), rueck: S('<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>'),
   vor: S('<path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/>'), sichern: S('<path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/>'),
   auto: S('<path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/>'),
+  kunst: S('<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M6.5 16.5l4-4.5 3 3.2 2-1.9 2.5 3.2"/><path d="M16 7.2l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>'),
   regler: S('<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>'),
   looks: S('<circle cx="9" cy="9" r="5"/><circle cx="15" cy="15" r="5"/>'), auswahl: S('<path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="3"/>'),
   retusche: S('<path d="M4 20l9-9"/><path d="M14 4l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>'), zuschnitt: S('<path d="M7 3v14h14"/><path d="M3 7h14v14"/>'),
@@ -213,6 +214,15 @@ export async function starte(wurzel, opts = {}) {
     z.ansicht.mitteX = o.x - (p.x - c.cssB / 2) / (s * a.b); z.ansicht.mitteY = o.y - (p.y - c.cssH / 2) / (s * a.h);
     begrenzeAnsicht(); plane(); zuschnittUIHandle?.neuZeichnen?.();
   }
+  /** 0.8: 1:1-Ansicht (1 Bildpixel = 1 Gerätepixel) auf einen Quell-Punkt (normiert); null = ganzes Bild. → true, wenn 1:1 an. */
+  function zeigeEinsZuEins(p) {
+    if (!z.doc) return false;
+    if (!p) { z.ansicht = { zoom: 1, mitteX: 0.5, mitteY: 0.5 }; z.einsZuEins = null; plane(); return false; }
+    const d = renderDoc(), gm = geometrieMatrix(d.geometrie, d.quelle.b, d.quelle.h), a = wende(invers3(gm.matrix), p.x, p.y);
+    const zoom = Math.max(1.5, 1 / (fit() * cssGroesse().dpr));
+    z.ansicht = { zoom, mitteX: a[0], mitteY: a[1] }; begrenzeAnsicht(); z.einsZuEins = zoom; plane(); zuschnittUIHandle?.neuZeichnen?.(); return true;
+  }
+  const einsZuEinsAn = () => !!z.einsZuEins && Math.abs(z.ansicht.zoom - z.einsZuEins) < 0.01;
   const zeiger = new Map(); let geste = null, halteTimer = 0, letzterTipp = null;
   const lokal = (e) => { const r = flaeche.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
   flaeche.addEventListener('pointerdown', (e) => {
@@ -569,10 +579,24 @@ export async function starte(wurzel, opts = {}) {
       } else if (id === 'auto') {
         setzeStatus('Du bearbeitest', 'Auto – Vorschläge');
         const vs = vorschlaegeListe();
-        wz.innerHTML = kachel('Alles automatisch', 'data-auto', 'haupt') + vs.map((v, i) => kachel(v.titel, `data-vs="${i}" title="${esc(v.grund || '')}"`)).join('');
-        wz.onclick = (e) => { if (e.target.closest('[data-auto]')) autoAnwenden().catch(fehler); const v = e.target.closest('[data-vs]'); if (v) vorschlagAnwenden(vs[Number(v.dataset.vs)]).catch(fehler); };
-        reiterAufraeumen.push(() => { wz.onclick = null; });
+        // 0.8: „Kunstwerk“ zuerst – ein Tipp, danach Stil/Stärke darunter
+        wz.innerHTML = `<button class="kachel haupt kunst" data-kunst aria-pressed="${z.doc.schritte.some((s) => s.art === ART.KUNST && !s.maske)}">${ICON.kunst}<span>Kunstwerk</span></button>`
+          + kachel('Alles automatisch', 'data-auto', 'haupt') + vs.map((v, i) => kachel(v.titel, `data-vs="${i}" title="${esc(v.grund || '')}"`)).join('');
+        let kunstF = null;
+        const kunstFeld = async (sofort) => {
+          const [Mo, L] = await Promise.all([lade('modi'), laborModul()]); if (nr !== reiterNeu.nr) return;
+          kunstF?.zerstoere?.();
+          const wertAus = () => { clearTimeout(stZ.timer); stZ.temp = null; statusMalen(); };
+          kunstF = Mo.kunstAuto({ app, L, wz, rg, meldung, fehler, ui: { status: setzeStatus, wert: statusWert, wertAus, maske: setzeMaskenSchalter, maskeAn: () => maskeS.an, maskeAus } }, rg, sofort);
+          wz.querySelector('[data-kunst]')?.setAttribute('aria-pressed', 'true');
+        };
+        wz.onclick = (e) => {
+          if (e.target.closest('[data-kunst]')) { const da = z.doc?.schritte.some((s) => s.art === ART.KUNST && !s.maske); if (!da || !kunstF) kunstFeld(!da).catch(fehler); return; }
+          if (e.target.closest('[data-auto]')) autoAnwenden().catch(fehler); const v = e.target.closest('[data-vs]'); if (v) vorschlagAnwenden(vs[Number(v.dataset.vs)]).catch(fehler);
+        };
+        reiterAufraeumen.push(() => { wz.onclick = null; kunstF?.zerstoere?.(); kunstF = null; });
         rg.innerHTML = analyseText();
+        if (z.doc.schritte.some((s) => s.art === ART.KUNST && !s.maske)) kunstFeld(false).catch(fehler);
       } else if (id === 'regler') {
         const R = await lade('regler'); if (nr !== reiterNeu.nr) return;
         const gruppen = [['licht', 'Licht'], ['praesenz', 'Präsenz'], ['farbe', 'Farbe'], ['kurve', 'Kurve'], ['hsl', 'Farbtöne'], ['details', 'Details'], ['effekte', 'Effekte']];
@@ -888,6 +912,8 @@ export async function starte(wurzel, opts = {}) {
     setzeAnzeige(a) { z.anzeige = a || null; plane(); }, anzeige: () => z.anzeige,
     /** 0.7 Oberfläche: Statuszeile („Du bearbeitest: …“), Wert beim Ziehen, Masken-Schalter der Bildleiste, Einführung. */
     setzeStatus, statusWert, setzeMaskenSchalter, einfuehrung: () => einfuehrung(true),
+    /** 0.8: 1:1-Ansicht auf einen Quell-Punkt (normiert) bzw. null = ganzes Bild; einsZuEinsAn() = gerade 1:1. */
+    zeigeEinsZuEins, einsZuEinsAn,
   };
   /** Pinsel aktiv (ein Finger malt, kein Verschieben mit einem Finger, kein „Halten = Vorher“). Module setzen app.tippModus wie bisher. */
   Object.defineProperty(app, 'tippModus', { enumerable: true, get: () => tippModusWert, set: (v) => { tippModusWert = !!v; pinselHinweisZeigen(); } });

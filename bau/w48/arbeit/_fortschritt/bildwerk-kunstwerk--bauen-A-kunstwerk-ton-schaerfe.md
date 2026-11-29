@@ -35,3 +35,7 @@ Nächster Schritt: Abnahme-Messung bw-test/kunst/kunst-abnahme.js, dann UI (modi
       lok. Kontrast Motiv Porträt: natürl. ×1,41 / plast. ×1,56 / dram. ×1,69 / Low ×1,10 / High ×1,0; Landschaft ×1,33/1,42/1,48;
       Einmessen 0,55–0,9 s (Software-GL), kal 0,74–2,2. Bilder angesehen: plausibel.
 Nächster Schritt: UI (modi.js kunstBlock + Licht-Chip, Auto-Kachel app.js, Schärfe-Tipp + „1:1 prüfen“, app.zeigeEinsZuEins)
+- [x] UI: modi.js kunstFeld/kunstAuto/einsZuEinsKnopf, Licht-Chip „Kunstwerk“ zuerst (Tipp = anwenden), „Automatisch“ legt sofort an,
+      Auto-Schärfe = schaerfeEinTipp + „1:1 prüfen“; app.js Kachel „Kunstwerk“ zuerst im Auto-Modus + Feld, app.zeigeEinsZuEins/einsZuEinsAn;
+      index.html CSS .kachel.kunst
+Nächster Schritt: Playwright-Oberflächentest (428x926, 926x428, 760x1000), dann sw.js v11, README, Bericht
