@@ -9,8 +9,8 @@ B = {
    'quellen': [WP_BAND_DE, WP_BAND_EN, WP_DISKO_DE, WP_DISKO_EN, WP_GOLD_DE, WP_GOLD_EN]},
   {'was': 'Credits aller Studioalben und Singles (Autoren/Produzenten): Colin Pearson, Wolfgang Loos, Andreas Budde, Peter Walsh, Steve Thompson, Michael Barbiero, Klaus Schulze, Andy Richards, Jochen Schmalbach, Thorsten Brötzmann, Andreas Schwarz-Ruszczynski, Christian Lohr, Max Knoth', 'treffer_bohlen': 0,
    'quellen': [wp('en', 'Forever Young (Alphaville album)'), wp('en', 'Afternoons in Utopia'), wp('en', 'Salvation (Alphaville album)')]},
-  {'was': 'Gegenprobe: Wikipedia-Liste der von Dieter Bohlen geschriebenen/produzierten Lieder (über 1000 Werke, Schwester-Recherche recherche-bohlen/bohlen-produktionen.json)', 'treffer_alphaville': 0,
-   'quellen': [wp('de', 'Liste der von Dieter Bohlen geschriebenen oder produzierten Lieder', 'Wikipedia (de): Liste der Bohlen-Lieder (Titel laut Schwester-Recherche)')]},
+  {'was': 'Gegenprobe: Wikipedia-„Liste der Autorenbeteiligungen und Produktionen von Dieter Bohlen“ (1313 Zeilen, rund 1000 Werke; Schwester-Recherche recherche-bohlen/bohlen-produktionen.json)', 'treffer_alphaville': 0,
+   'quellen': [wp('de', 'Liste der Autorenbeteiligungen und Produktionen von Dieter Bohlen')]},
   {'was': 'Websuche „Dieter Bohlen Alphaville Marian Gold Zusammenarbeit“ (29.11.2026)', 'treffer_bohlen': 0, 'quellen': []}],
  'nur_beruehrungspunkte': [
   {'text': 'Gemeinsame Bühnen-Abende mit Thomas Anders (Sänger von Modern Talking, nicht Bohlen): „Star Night“ Stockholm am 05.02.2027 und „80s Super Show“ Hannover am 13.03.2027 – das ist nur ein gemeinsames Programm, keine Zusammenarbeit.',

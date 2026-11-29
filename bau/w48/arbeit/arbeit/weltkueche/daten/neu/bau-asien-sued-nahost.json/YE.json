@@ -1,0 +1,37 @@
+{
+"land": "Jemen", "iso2": "YE",
+"referenz": {
+ "name_des_gerichts": "Saltah (Eintopf mit Bockshornklee-Schaum)",
+ "schon_vorhanden": true,
+ "warum": "Saltah wird in den Übersichten als Nationalgericht des Jemen genannt und ist besonders in Sanaa und im Hochland das typische Mittagessen. Ehrlich zum Streit: Andere Quellen nennen Mandi aus dem Hadramaut als Nationalgericht; Mandi ist im Ausland, vor allem am Golf, sogar bekannter. Beide stehen bereits in der Sammlung.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Yemen: saltah|https://en.wikipedia.org/wiki/National_dish", "Yemeni cuisine – Wikipedia (englisch): Mandi als Nationalgericht genannt|https://en.wikipedia.org/wiki/Yemeni_cuisine"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Bint al-Sahn (Honigkuchen aus hauchdünnen Teigschichten)",
+  "original": "Bint aṣ-ṣaḥn (بنت الصحن), auch Sabayah",
+  "kurz": "Ein runder Kuchen aus vielen papierdünnen, mit Butterschmalz bestrichenen Teigschichten, warm mit Honig übergossen und mit Schwarzkümmel bestreut – oft „jemenitischer Honigkuchen“ genannt.",
+  "herkunft": "Bint al-Sahn, wörtlich „Tochter des Tellers“, gehört zu den beliebtesten Gerichten des Jemen und wird gern zu Tee mit Milch (Shai Haleeb) gereicht. Obwohl es oft als Honigkuchen übersetzt wird, ist es eher ein reiches, blättriges Gebäck aus Hefeteig mit Eiern und Butterschmalz (Samn). Weil die Schichten hauchdünn sein müssen, gilt es als schwierig und wird meist zu Hause gebacken, selten im Restaurant. Serviert wird es zu Festen, für Gäste und im Ramadan.",
+  "urrezept": "Ein Hefeteig aus Mehl, Eiern und etwas Samn wird in Kugeln geteilt, die hauchdünn ausgezogen, großzügig mit geschmolzenem Samn bestrichen und übereinandergeschichtet werden. Mit Schwarzkümmel bestreut wird der Kuchen goldbraun gebacken und noch heiß mit Honig übergossen.",
+  "heute": "Manche nehmen Butter statt Samn oder fertigen Filoteig als Abkürzung; mit Filoteig wird es aber trockener und weniger weich.",
+  "echt_tipps": ["Teigkugeln gut ruhen lassen, dann lassen sie sich hauchdünn ausziehen", "Jede Schicht großzügig mit Butterschmalz bestreichen", "Die oberen Schichten leicht verdreht auflegen, das gibt die typische Form", "Warm mit reichlich Honig servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Weizenmehl", "3|Stück|Eier", "7|g|Trockenhefe", "1|EL|Zucker", "1|TL|Salz", "150|ml|lauwarme Milch", "200|g|Butterschmalz (Samn) oder Ghee, geschmolzen", "1|EL|Schwarzkümmel (Nigella)", "1|Stück|Eigelb zum Bestreichen", "200|g|Honig"],
+  "portionen": 8,
+  "schritte": [
+   "Mehl, Hefe, Zucker und Salz mischen, Eier, Milch und 2 EL Butterschmalz zugeben und 10 Minuten zu einem weichen, glatten Teig kneten.",
+   "Teig in 12 Kugeln teilen, mit Butterschmalz bestreichen und abgedeckt 1 Stunde gehen lassen.",
+   "Eine Kugel auf gefetteter Fläche mit den Händen hauchdünn ausziehen, in eine gefettete runde Form (24 cm) legen und mit Butterschmalz bestreichen. Mit allen Kugeln so wiederholen; die oberen Lagen locker zusammenschieben.",
+   "Mit Eigelb bestreichen, mit Schwarzkümmel bestreuen und 30 Minuten gehen lassen.",
+   "Bei 180 °C 30–35 Minuten goldbraun backen.",
+   "Sofort mit warmem Honig übergießen und warm servieren."
+  ],
+  "zeit_min": 180, "schwierigkeit": "schwer",
+  "quellen": ["Bint al-sahn – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bint_al-sahn", "Yemeni cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Yemeni_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb des Jemen und der arabischen Halbinsel kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

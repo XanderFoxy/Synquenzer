@@ -37,6 +37,13 @@ LAND = {'United States': 'USA', 'U.S.': 'USA', 'US': 'USA', 'U.S': 'USA', 'USA':
         'Poland': 'Polen', 'Finland': 'Finnland', 'Portugal': 'Portugal', 'Trinidad and Tobago': 'Trinidad und Tobago', 'Serbia': 'Serbien',
         'Kingdom of Yugoslavia': 'Jugoslawien', 'Union of South Africa': 'Südafrika', 'British Jamaica': 'Jamaika', 'Colony of Jamaica': 'Jamaika',
         'Kingdom of Egypt': 'Ägypten', 'British Guiana': 'Britisch-Guayana', 'Guyana': 'Guyana', 'Montserrat': 'Montserrat', 'Grenada': 'Grenada',
+        'French Third Republic': 'Frankreich', 'Weimar Republic': 'Deutschland', 'Nazi Germany': 'Deutschland', 'Kingdom of Italy': 'Italien',
+        'Kingdom of Greece': 'Griechenland', 'Empire of Japan': 'Japan', 'Second Polish Republic': 'Polen', 'Federal Republic of Germany': 'Deutschland',
+        'Allied-occupied Germany': 'Deutschland', 'Irish Free State': 'Irland', 'Socialist Federal Republic of Yugoslavia': 'Jugoslawien',
+        'Francoist Spain': 'Spanien', 'Spanish State': 'Spanien', 'Second Spanish Republic': 'Spanien', 'Kingdom of Hungary': 'Ungarn',
+        'Czechoslovak Republic': 'Tschechoslowakei', 'British Hong Kong': 'Hongkong', 'British India': 'Indien', 'Mandatory Palestine': 'Palästina (Mandatsgebiet)',
+        'Kingdom of Romania': 'Rumänien', 'Romania': 'Rumänien', 'Bulgaria': 'Bulgarien', 'Kingdom of Bulgaria': 'Bulgarien', 'Belgian Congo': 'Belgisch-Kongo',
+        'Dominion of Canada': 'Kanada', 'Territory of Hawaii': 'Hawaii', 'Free State of Prussia': 'Preußen', 'Danzig': 'Danzig', 'Free City of Danzig': 'Danzig',
         'Cuba': 'Kuba', 'Argentina': 'Argentinien', 'Puerto Rico': 'Puerto Rico', 'Israel': 'Israel', 'Turkey': 'Türkei', 'India': 'Indien'}
 
 GENRE = {'pop': 'Pop', 'rock': 'Rock', 'pop rock': 'Pop-Rock', 'soft rock': 'Soft Rock', 'hard rock': 'Hard Rock', 'glam rock': 'Glam Rock',
@@ -178,7 +185,8 @@ for x in I:
         herkunft, hq = genauer(db.get('herkunft'), ei.get('origin'))
         if not herkunft: herkunft, hq = genauer(pd.get('geburtsort'), ei.get('birth_place'))
     else:
-        herkunft, hq = genauer(pd.get('geburtsort'), ei.get('birth_place') or ei.get('origin'))
+        herkunft, hq = genauer(pd.get('geburtsort'), ei.get('birth_place'))
+        if not herkunft: herkunft, hq = genauer(None, ei.get('origin'))
     if herkunft: herkunft = re.sub(r'\s*\(heute[^)]*\)', lambda m: m.group(0), herkunft).strip(' ,')
     # aktiv seit
     kand = []
@@ -224,9 +232,18 @@ for x in I:
     hits = [{k: v for k, v in hh.items() if v is not None} for hh in hits]
     erster_archiv = x['lieder'][0]
     # Stil
-    stil = []
+    stil = []; stil_q = None
     if db.get('genre'): stil = [genre_de(g) for g in liste(db['genre'])]
     if not stil and ei.get('genre'): stil = [genre_de(g) for g in liste(ei['genre'])]
+    if not stil:
+        kb = ' '.join([pd.get('kurzbeschreibung') or '', (f.get('de_lead') or '')[:400]])
+        for muster, g in [(r'Schlager', 'Schlager'), (r'Popsänger|Popmusiker|Popgruppe|Popband|Pop-', 'Pop'), (r'Rocksänger|Rockmusiker|Rockband|Rockgruppe', 'Rock'),
+                          (r'Jazz', 'Jazz'), (r'Country', 'Country'), (r'Chanson', 'Chanson'), (r'Soul', 'Soul'), (r'Liedermacher', 'Liedermacher'),
+                          (r'Volksmusik|volkstümlich', 'Volkstümliche Musik'), (r'Disco', 'Disco'), (r'Operette|Opernsänger', 'Operette/Oper'),
+                          (r'Gospel', 'Gospel'), (r'Blues', 'Blues'), (r'Beat', 'Beat'), (r'Folk', 'Folk'), (r'Trompeter', 'Instrumental (Trompete)'),
+                          (r'Orchesterleiter|Bandleader|Dirigent', 'Orchestermusik'), (r'Filmkomponist|Filmmusik', 'Filmmusik'), (r'Rock ’n’ Roll|Rock ’n’ Roll|Rock-’n’-Roll|Rock’n’Roll', 'Rock ’n’ Roll')]:
+            if re.search(muster, kb) and g not in stil: stil.append(g)
+        if stil: stil_q = 'de-Kurzbeschreibung/Einleitung'
     stil = [s for s in stil if s][:6]
     # vorher
     singles = [s for s in f.get('de_singles', []) if s.get('jahr')] + [{'jahr': c.get('jahr'), 'titel': c['titel']} for c in f.get('de_charts', []) if c.get('jahr')]
@@ -237,7 +254,11 @@ for x in I:
               'jahre_bis_erster_hit': (ersthit_j - aktiv_seit) if aktiv_seit and aktiv_seit <= ersthit_j else None,
               'fruehere_namen': f.get('frueher_namen') or [],
               'erste_veroeffentlichung': ({'titel': erste_v['titel'], 'jahr': erste_v['jahr'], 'beleg': 'de-Wiki-Diskografie (früheste aufgeführte Single)'} if erste_v else None)}
-    alias = [a for a in liste(ei.get('alias') or ei.get('also_known_as') or '') if a] + [a for a in liste(pd.get('alternativnamen') or '') if a]
+    def umdrehen(a):
+        m = re.match(r'^([^,()]+),\s*([^()]+?)\s*(\(.*\))?$', a.strip())
+        return (m.group(2) + ' ' + m.group(1) + (' ' + m.group(3) if m.group(3) else '')).strip() if m else a.strip()
+    alias = [a.strip() for a in re.split(r'\s+/\s+', ei.get('alias') or ei.get('also_known_as') or '') if a.strip()]
+    alias += [umdrehen(a) for a in re.split(r'\s*;\s*', pd.get('alternativnamen') or '') if a.strip()]
     if alias: vorher['andere_namen'] = alias[:5]
     # Durchbruch-Satz
     eu = ''

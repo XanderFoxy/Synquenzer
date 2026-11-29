@@ -11,6 +11,10 @@ I = json.load(open('interpreten.json'))
 T = json.load(open('titel.json'))
 DISKO = json.load(open(B + 'art/disko.json'))
 NUR_CACHE = '--cache' in sys.argv
+LIED_EN = {}
+for _f in ['en', 'en2', 'en3', 'en4', 'erg_en']:
+    try: LIED_EN.update(json.load(open(B + f'art/{_f}.json')))
+    except Exception: pass
 
 def n(s):
     s = (s or '').replace('’', "'").replace('&', ' and ')
@@ -102,15 +106,20 @@ def de_gruendung(lead):
     m = re.search(r'(\d{4}) (?:in [^ ]+ )?gegründete', lead) or re.search(r'gegründet (?:im Jahr |\w+ )?(\d{4})', lead)
     return int(m.group(1)) if m else None
 
+Q = r"(?:„([^“\n]{2,40})“|\"([^\"\n]{2,40})\"|''([^'\n]{2,40})'')"
 def frueher_name(texte):
     out = []
-    pats = [r"(?:originally|initially|formerly|first) (?:called|named|known as|performing as|billed as) (?:the )?[\"“']{0,2}([A-Z][^,.;\"”'()]{1,40})",
-            r"(?:zunächst|ursprünglich|anfangs|zuerst|früher) (?:unter dem Namen|als|namens) [„\"']{0,2}([A-ZÄÖÜ][^,.;\"“”'()]{1,40})"]
+    pats = [r"(?:originally|initially|formerly|first) (?:called|named|known as|performing as|billed as) " + Q,
+            r"(?:originally|initially|formerly|first) (?:called|named|known as|performing as|billed as) (?:the )?([A-Z][\w'&.\-]*(?:\s+(?:[A-Z&][\w'&.\-]*|and|of))*)",
+            r"(?:zunächst|ursprünglich|anfangs|zuerst|früher|vorher) (?:unter dem Namen|namens|als) " + Q,
+            r"(?:zunächst|ursprünglich|anfangs|zuerst|früher|vorher) unter dem Namen ([A-ZÄÖÜ][\w'&.\-]*(?:\s+(?:[A-ZÄÖÜ&][\w'&.\-]*|and|of|und))*)"]
     for t in texte:
         for p in pats:
             for m in re.finditer(p, t or ''):
-                s = m.group(1).strip().rstrip(' “”"\'')
-                if s and s not in out and len(out) < 4: out.append(s)
+                g = [x for x in m.groups() if x]
+                if not g: continue
+                s = klar(g[0]).strip(' “”"\',.')
+                if s and len(s) > 1 and s not in out and len(out) < 4: out.append(s)
     return out
 
 def textstellen(w, n_zeichen=60000):
@@ -141,8 +150,16 @@ for x in I:
         f['en_lead'] = einleitung(w)
         f['en_info'] = en_artist(w)
     texte = []
-    if en: texte.append(textstellen(en['wikitext'], 25000))
-    if de: texte.append(textstellen(de['wikitext'], 25000))
+    if en: texte.append(ohne_refs(en['wikitext'][:25000]))
+    if de: texte.append(ohne_refs(de['wikitext'][:25000]))
+    # deutsche Chartplätze aus en-Liedartikeln (Chart-Tabellen)
+    eld = []
+    for l in x['lieder']:
+        v = LIED_EN.get(l.get('en_t') or '')
+        if not v: continue
+        m = re.findall(r'(?i)\{\{\s*single ?chart\s*\|\s*(?:West )?Germany\d?\s*\|\s*(\d+)', v.get('wikitext') or '')
+        if m: eld.append({'id': l['id'], 'titel': l['titel'], 'jahr': l['jahr'], 'platz': min(int(z) for z in m), 'url': v.get('url')})
+    f['en_lied_de'] = eld
     f['frueher_namen'] = frueher_name(texte)
     res[name] = f
 json.dump(res, open('fakten.json', 'w'), ensure_ascii=False, indent=0)

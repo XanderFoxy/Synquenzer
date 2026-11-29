@@ -4,6 +4,6 @@ Arbeitsordner: arbeit/fastfood/daten/
 Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md als Zwischenspeicher)
 
 ## Erledigt
-- [ ] Ordner angelegt
+- [x] Ordner angelegt, quellen-notizen.md begonnen (Netz: nur WebSearch)
 ## Nächster Schritt
 - Recherche offizielle Zutaten (Softeis-Mix, Shakes, Apfeltasche, Sundae-Saucen)
