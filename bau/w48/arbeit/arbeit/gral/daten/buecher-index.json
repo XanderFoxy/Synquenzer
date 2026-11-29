@@ -1,0 +1,1128 @@
+{
+ "stand": "Nov 2026",
+ "hinweise": [
+  "Sechs Bereiche, zusammengeführt und geprüft: Jedes Buch hat nur einen Hauptplatz (Gral, Fach-Standardwerk, Preis-Leistung oder Geheimtipp). Steht es anderswo als Alternative, verweist das Feld ‚siehe‘ auf seinen Hauptplatz.",
+  "‚start_auswahl‘ ist die Essenz für ganz oben: zwölf Werke über alle Bereiche, abgewogen nach allgemeiner Bedeutung und Nutzen. Das ist eine begründete Auswahl, kein Konsens.",
+  "Wo es bei einer Kategorie keinen klaren Konsens gibt, steht sicherheit=‚teilweise‘ und ein kurzer ‚streitpunkt‘.",
+  "‚gemeinfrei_kostenlos‘ listet nur Werke, deren Text bzw. verlinkte Übersetzung gemeinfrei ist (Autor und Übersetzer mehr als 70 Jahre tot; Ausnahmen wie 1984 in den USA sind vermerkt). Die Bibliotheksseiten waren bei der Prüfung nicht direkt erreichbar; die Links stammen aus Suchergebnissen und Wikipedia und sollten beim Einbau einmal angetippt werden (link_geprueft: false).",
+  "Preise sind ca.-Angaben; null bedeutet: Preis nicht geprüft."
+ ],
+ "zahlen": {
+  "kategorien": 102,
+  "hauptplaetze": 329,
+  "alternativen": 377,
+  "verweise": 49,
+  "streitpunkte": 52
+ },
+ "bereiche": [
+  {
+   "datei": "buecher-weltliteratur.json",
+   "name": "Weltliteratur",
+   "titel_lang": "Bücher – Weltliteratur",
+   "kategorien_anzahl": 17,
+   "kategorien": [
+    {
+     "id": "epos-antike",
+     "name": "Epos der Antike"
+    },
+    {
+     "id": "mittelalter",
+     "name": "Mittelalter"
+    },
+    {
+     "id": "drama",
+     "name": "Drama"
+    },
+    {
+     "id": "lyrik",
+     "name": "Lyrik der Weltliteratur"
+    },
+    {
+     "id": "roman-anfaenge",
+     "name": "Der Roman der Neuzeit beginnt (17./18. Jahrhundert)"
+    },
+    {
+     "id": "roman-19jh",
+     "name": "Der große Roman des 19. Jahrhunderts (West- und Mitteleuropa, USA)"
+    },
+    {
+     "id": "russischer-roman",
+     "name": "Der russische Roman"
+    },
+    {
+     "id": "moderne",
+     "name": "Die Moderne (frühes 20. Jahrhundert)"
+    },
+    {
+     "id": "lateinamerika",
+     "name": "Lateinamerika"
+    },
+    {
+     "id": "china",
+     "name": "China"
+    },
+    {
+     "id": "japan",
+     "name": "Japan"
+    },
+    {
+     "id": "indien",
+     "name": "Indien"
+    },
+    {
+     "id": "afrika",
+     "name": "Afrika (Literatur südlich der Sahara)"
+    },
+    {
+     "id": "arabische-welt",
+     "name": "Arabische Welt"
+    },
+    {
+     "id": "dystopie-science-fiction",
+     "name": "Dystopie und Science-Fiction-Klassiker"
+    },
+    {
+     "id": "fantasy",
+     "name": "Fantasy-Klassiker"
+    },
+    {
+     "id": "kinderbuch-klassiker",
+     "name": "Kinderbuch-Klassiker der Welt"
+    }
+   ]
+  },
+  {
+   "datei": "buecher-deutsch.json",
+   "name": "Deutschsprachige Literatur",
+   "titel_lang": "Bücher – Deutschsprachige Literatur",
+   "kategorien_anzahl": 18,
+   "kategorien": [
+    {
+     "id": "klassik-goethezeit",
+     "name": "Klassik & Sturm und Drang"
+    },
+    {
+     "id": "romantik",
+     "name": "Romantik: das Unheimliche und die Sehnsucht"
+    },
+    {
+     "id": "maerchen",
+     "name": "Märchen"
+    },
+    {
+     "id": "realismus",
+     "name": "Realismus: der Gesellschaftsroman des 19. Jahrhunderts"
+    },
+    {
+     "id": "moderne-familienroman",
+     "name": "Klassische Moderne: der große Familien- und Zeitroman"
+    },
+    {
+     "id": "moderne-kafka",
+     "name": "Moderne: Kafka und das Rätselhafte"
+    },
+    {
+     "id": "weimarer-republik-grossstadt",
+     "name": "Weimarer Republik: Großstadt- und Zeitroman"
+    },
+    {
+     "id": "sinnsuche-selbstfindung",
+     "name": "Sinnsuche & Selbstfindung"
+    },
+    {
+     "id": "krieg-diktatur-exil",
+     "name": "Krieg, Diktatur & Exil"
+    },
+    {
+     "id": "nachkriegsliteratur",
+     "name": "Nachkriegsliteratur (1945–1989)"
+    },
+    {
+     "id": "theater-20-jahrhundert",
+     "name": "Theater des 20. Jahrhunderts"
+    },
+    {
+     "id": "gegenwart",
+     "name": "Gegenwart (seit 1990)"
+    },
+    {
+     "id": "welterfolge-bestseller",
+     "name": "Welterfolge: die meistverkauften deutschsprachigen Romane"
+    },
+    {
+     "id": "krimi",
+     "name": "Krimi"
+    },
+    {
+     "id": "humor-satire",
+     "name": "Humor & Satire"
+    },
+    {
+     "id": "kinderbuch-klassiker",
+     "name": "Kinderbuch-Klassiker"
+    },
+    {
+     "id": "jugendbuch-fantasy",
+     "name": "Jugendbuch & Fantasy"
+    },
+    {
+     "id": "lyrik",
+     "name": "Lyrik"
+    }
+   ]
+  },
+  {
+   "datei": "buecher-sachbuch-bestseller.json",
+   "name": "Sachbuch-Bestseller auf Deutsch",
+   "titel_lang": "Bücher – Sachbuch-Bestseller im deutschen Sprachraum: das beste Buch auf Deutsch zu häufigen Themen",
+   "kategorien_anzahl": 19,
+   "kategorien": [
+    {
+     "id": "weltgeschichte-kurz",
+     "name": "Weltgeschichte – kurz und verständlich"
+    },
+    {
+     "id": "allgemeinbildung",
+     "name": "Allgemeinbildung – der Kanon in einem Band"
+    },
+    {
+     "id": "philosophie-einstieg",
+     "name": "Philosophie für Einsteiger"
+    },
+    {
+     "id": "koerper-gesundheit",
+     "name": "Körper und Gesundheit"
+    },
+    {
+     "id": "psychologie-alltag",
+     "name": "Psychologie im Alltag – sich selbst verstehen"
+    },
+    {
+     "id": "lebenssinn-krise",
+     "name": "Sinn finden – auch in schweren Zeiten"
+    },
+    {
+     "id": "kommunikation",
+     "name": "Kommunikation – einander besser verstehen"
+    },
+    {
+     "id": "kinder-erziehung",
+     "name": "Kinder verstehen – die ersten Jahre"
+    },
+    {
+     "id": "natur-wald",
+     "name": "Natur und Wald"
+    },
+    {
+     "id": "universum",
+     "name": "Universum und Kosmos"
+    },
+    {
+     "id": "gehirn-gedaechtnis",
+     "name": "Gehirn und Gedächtnis"
+    },
+    {
+     "id": "sprache-humor",
+     "name": "Deutsche Sprache – mit Humor"
+    },
+    {
+     "id": "reise-pilgern",
+     "name": "Reisen, Wandern, Pilgern"
+    },
+    {
+     "id": "zeitgeschichte-ns",
+     "name": "Hitler und die NS-Zeit – verstehen, wie es geschah"
+    },
+    {
+     "id": "gesellschaft",
+     "name": "Gesellschaft verstehen – wie wir zusammenleben"
+    },
+    {
+     "id": "wissenschaft-denken",
+     "name": "Wissenschaft im Alltag – Fakten von Meinungen trennen"
+    },
+    {
+     "id": "zahlen-mathe",
+     "name": "Mathematik ohne Angst"
+    },
+    {
+     "id": "geld-anlegen",
+     "name": "Geld anlegen und sparen"
+    },
+    {
+     "id": "tiere-verhalten",
+     "name": "Tiere und ihr Verhalten"
+    }
+   ]
+  },
+  {
+   "datei": "buecher-geist-gesellschaft.json",
+   "name": "Geist und Gesellschaft",
+   "titel_lang": "Bücher – Standardwerke Geist und Gesellschaft",
+   "kategorien_anzahl": 17,
+   "kategorien": [
+    {
+     "id": "philosophie-einstieg",
+     "name": "Philosophie – der Einstieg"
+    },
+    {
+     "id": "philosophie-grundwerke",
+     "name": "Philosophie – die Grundwerke im Original"
+    },
+    {
+     "id": "psychologie",
+     "name": "Psychologie"
+    },
+    {
+     "id": "wirtschaft-einstieg",
+     "name": "Wirtschaft verstehen – der Einstieg"
+    },
+    {
+     "id": "wirtschaft-klassiker",
+     "name": "Wirtschaft – die großen Klassiker"
+    },
+    {
+     "id": "geschichte-welt",
+     "name": "Weltgeschichte"
+    },
+    {
+     "id": "geschichte-deutschland",
+     "name": "Deutsche Geschichte"
+    },
+    {
+     "id": "geschichte-antike-rom",
+     "name": "Antike und Rom"
+    },
+    {
+     "id": "politik-staat",
+     "name": "Politik und Staat"
+    },
+    {
+     "id": "soziologie",
+     "name": "Soziologie"
+    },
+    {
+     "id": "religionen-vergleichend",
+     "name": "Religionen im Vergleich"
+    },
+    {
+     "id": "rechtschreibung",
+     "name": "Rechtschreibung und Grammatik"
+    },
+    {
+     "id": "stil-schreiben",
+     "name": "Gut schreiben – Stil"
+    },
+    {
+     "id": "rhetorik-argumentieren",
+     "name": "Rhetorik und Argumentieren"
+    },
+    {
+     "id": "recht-fuer-laien",
+     "name": "Recht für Laien"
+    },
+    {
+     "id": "kunstgeschichte",
+     "name": "Kunstgeschichte"
+    },
+    {
+     "id": "musikgeschichte",
+     "name": "Musikgeschichte"
+    }
+   ]
+  },
+  {
+   "datei": "buecher-natur-technik.json",
+   "name": "Naturwissenschaft und Technik",
+   "titel_lang": "Bücher – Sachbuch & Lehrbuch: Naturwissenschaft und Technik",
+   "kategorien_anzahl": 11,
+   "kategorien": [
+    {
+     "id": "physik",
+     "name": "Physik"
+    },
+    {
+     "id": "kosmos-astronomie",
+     "name": "Kosmos & Astronomie"
+    },
+    {
+     "id": "chemie",
+     "name": "Chemie"
+    },
+    {
+     "id": "biologie-evolution",
+     "name": "Biologie & Evolution"
+    },
+    {
+     "id": "medizin-koerper",
+     "name": "Medizin & Körper"
+    },
+    {
+     "id": "mathematik",
+     "name": "Mathematik"
+    },
+    {
+     "id": "informatik-programmieren",
+     "name": "Informatik & Programmieren"
+    },
+    {
+     "id": "ingenieurwesen-erfindungen",
+     "name": "Ingenieurwesen & Erfindungen"
+    },
+    {
+     "id": "klima-umwelt",
+     "name": "Klima & Umwelt"
+    },
+    {
+     "id": "wissenschaftsgeschichte",
+     "name": "Wissenschaftsgeschichte"
+    },
+    {
+     "id": "gehirn-denken",
+     "name": "Gehirn & Denken"
+    }
+   ]
+  },
+  {
+   "datei": "buecher-praxis.json",
+   "name": "Praxis fürs Leben und Können",
+   "titel_lang": "Bücher – Praxis-Standardwerke fürs Leben und Können",
+   "kategorien_anzahl": 20,
+   "kategorien": [
+    {
+     "id": "kochen-grundkochbuch",
+     "name": "Kochen lernen – das deutsche Grundkochbuch"
+    },
+    {
+     "id": "kochen-international",
+     "name": "Kochen international – kochen können statt Rezepte abarbeiten"
+    },
+    {
+     "id": "kochwissenschaft",
+     "name": "Kochwissenschaft – warum Kochen funktioniert"
+    },
+    {
+     "id": "backen",
+     "name": "Backen – Brot und Kuchen"
+    },
+    {
+     "id": "ernaehrung",
+     "name": "Ernährung – was die Studien wirklich sagen"
+    },
+    {
+     "id": "fitness-krafttraining",
+     "name": "Fitness und Krafttraining"
+    },
+    {
+     "id": "geld-finanzen",
+     "name": "Geld und Finanzen – Grundlagen und Altersvorsorge"
+    },
+    {
+     "id": "gewohnheiten-selbstmanagement",
+     "name": "Gewohnheiten und Selbstmanagement"
+    },
+    {
+     "id": "erste-hilfe",
+     "name": "Erste Hilfe"
+    },
+    {
+     "id": "survival-notfallvorsorge",
+     "name": "Survival und Notfallvorsorge"
+    },
+    {
+     "id": "heimwerken-reparieren",
+     "name": "Heimwerken und Reparieren"
+    },
+    {
+     "id": "garten",
+     "name": "Garten – Gemüse, Kräuter, Obst ohne Gift"
+    },
+    {
+     "id": "erziehung",
+     "name": "Erziehung und kindliche Entwicklung"
+    },
+    {
+     "id": "musiktheorie",
+     "name": "Musiktheorie"
+    },
+    {
+     "id": "instrument-lernen",
+     "name": "Ein Instrument lernen (Gitarre, Klavier, Üben)"
+    },
+    {
+     "id": "gesang",
+     "name": "Singen lernen"
+    },
+    {
+     "id": "musikproduktion-mischen-mastering",
+     "name": "Musikproduktion, Mischen und Mastering"
+    },
+    {
+     "id": "fotografie",
+     "name": "Fotografie"
+    },
+    {
+     "id": "gestaltung-design",
+     "name": "Gestaltung und Design"
+    },
+    {
+     "id": "zeichnen",
+     "name": "Zeichnen lernen"
+    }
+   ]
+  }
+ ],
+ "start_auswahl": [
+  {
+   "rang": 1,
+   "titel": "Odyssee",
+   "autor": "Homer",
+   "jahr": "um 700 v. Chr. (mündlich gewachsen, später aufgeschrieben)",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "epos-antike",
+   "kategorie_name": "Epos der Antike",
+   "platz": "gral",
+   "warum_kurz": "Die Urform aller Reise- und Heimkehrgeschichten – seit fast 2.700 Jahren gelesen.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/homer/books/odyssee"
+  },
+  {
+   "rang": 2,
+   "titel": "Der Staat (Politeia)",
+   "autor": "Platon",
+   "jahr": "um 375 v. Chr. (ungefähre Datierung)",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "philosophie-grundwerke",
+   "kategorie_name": "Philosophie – die Grundwerke im Original",
+   "platz": "gral",
+   "warum_kurz": "Gerechtigkeit, Staat und Höhlengleichnis: der Anfangstext der westlichen Philosophie.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/platon/books/platon-aus-saemtliche-werke-band-2-politeia"
+  },
+  {
+   "rang": 3,
+   "titel": "Hamlet",
+   "autor": "William Shakespeare",
+   "jahr": "um 1600",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "drama",
+   "kategorie_name": "Drama",
+   "platz": "gral",
+   "warum_kurz": "Shakespeares bekanntestes Stück – ‚Sein oder Nichtsein‘ und die Frage, wann man handeln muss.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/william-shakespeare/books/hamlet-uebersetzt-von-august-wilhelm-von-schlegel"
+  },
+  {
+   "rang": 4,
+   "titel": "Don Quijote von der Mancha",
+   "autor": "Miguel de Cervantes",
+   "jahr": "1605 / 1615",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "roman-anfaenge",
+   "kategorie_name": "Der Roman der Neuzeit beginnt (17./18. Jahrhundert)",
+   "platz": "gral",
+   "warum_kurz": "2002 von 100 Schriftstellern aus 54 Ländern zum besten Werk der Weltliteratur gewählt (Bokklubben World Library).",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://www.gutenberg.org/ebooks/77337"
+  },
+  {
+   "rang": 5,
+   "titel": "Faust. Der Tragödie erster Teil",
+   "autor": "Johann Wolfgang von Goethe",
+   "jahr": 1808,
+   "datei": "buecher-deutsch.json",
+   "kategorie": "klassik-goethezeit",
+   "kategorie_name": "Klassik & Sturm und Drang",
+   "platz": "gral",
+   "warum_kurz": "Das Hauptwerk der deutschen Literatur: der Pakt mit dem Teufel und die Frage, was den Menschen antreibt.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/faust-eine-tragoedie/"
+  },
+  {
+   "rang": 6,
+   "titel": "Über die Entstehung der Arten",
+   "autor": "Charles Darwin",
+   "jahr": 1859,
+   "datei": "buecher-natur-technik.json",
+   "kategorie": "biologie-evolution",
+   "kategorie_name": "Biologie & Evolution",
+   "platz": "gral",
+   "warum_kurz": "Die Grundlage der gesamten modernen Biologie – und gut lesbar.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/"
+  },
+  {
+   "rang": 7,
+   "titel": "Tausendundeine Nacht",
+   "autor": "unbekannt (Sammlung, Kern aus persischen, indischen und arabischen Erzählungen)",
+   "jahr": "älteste vollständige Handschrift aus dem 14./15. Jh.; Erzählungen teils viel älter",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "arabische-welt",
+   "kategorie_name": "Arabische Welt",
+   "platz": "gral",
+   "warum_kurz": "Scheherazades Erzählkunst hat das Erzählen weltweit geprägt; Stoffe wie Aladdin kamen erst später dazu.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/gustav-weil/books/tausend-und-eine-nacht-erster-band"
+  },
+  {
+   "rang": 8,
+   "titel": "Der Proceß",
+   "autor": "Franz Kafka",
+   "jahr": 1925,
+   "datei": "buecher-deutsch.json",
+   "kategorie": "moderne-kafka",
+   "kategorie_name": "Moderne: Kafka und das Rätselhafte",
+   "platz": "gral",
+   "warum_kurz": "Ein Mann wird verhaftet und erfährt nie, warum – daher das Wort ‚kafkaesk‘.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://projekt-gutenberg.org/authors/franz-kafka/books/der-prozess/"
+  },
+  {
+   "rang": 9,
+   "titel": "1984 (Nineteen Eighty-Four)",
+   "autor": "George Orwell",
+   "jahr": "1949",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "dystopie-science-fiction",
+   "kategorie_name": "Dystopie und Science-Fiction-Klassiker",
+   "platz": "gral",
+   "warum_kurz": "Großer Bruder, Neusprech, Gedankenpolizei: Orwells Begriffe gehören zur Alltagssprache.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://gutenberg.net.au/ebooks01/0100021.txt"
+  },
+  {
+   "rang": 10,
+   "titel": "Der Wohlstand der Nationen",
+   "autor": "Adam Smith",
+   "jahr": 1776,
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "wirtschaft-klassiker",
+   "kategorie_name": "Wirtschaft – die großen Klassiker",
+   "platz": "gral",
+   "warum_kurz": "Das Gründungsdokument der Volkswirtschaftslehre – Arbeitsteilung, Märkte, ‚unsichtbare Hand‘.",
+   "gemeinfrei": true,
+   "kostenlos_url": "https://www.gutenberg.org/ebooks/3300"
+  },
+  {
+   "rang": 11,
+   "titel": "… trotzdem Ja zum Leben sagen. Ein Psychologe erlebt das Konzentrationslager",
+   "autor": "Viktor E. Frankl",
+   "jahr": 1946,
+   "datei": "buecher-sachbuch-bestseller.json",
+   "kategorie": "lebenssinn-krise",
+   "kategorie_name": "Sinn finden – auch in schweren Zeiten",
+   "platz": "gral",
+   "warum_kurz": "Ein Psychiater überlebt das Konzentrationslager und fragt, was dem Leben Sinn gibt – millionenfach gelesen.",
+   "gemeinfrei": false
+  },
+  {
+   "rang": 12,
+   "titel": "Souverän investieren mit Indexfonds und ETFs",
+   "autor": "Gerd Kommer",
+   "jahr": "2002 (7. Auflage 2025)",
+   "datei": "buecher-praxis.json",
+   "kategorie": "geld-finanzen",
+   "kategorie_name": "Geld und Finanzen – Grundlagen und Altersvorsorge",
+   "platz": "gral",
+   "warum_kurz": "Das gründlichste deutschsprachige Buch zur einfachen, günstigen Geldanlage; für den Anfang gibt es eine Einsteigerfassung.",
+   "gemeinfrei": false
+  }
+ ],
+ "gemeinfrei_kostenlos": [
+  {
+   "titel": "Odyssee",
+   "autor": "Homer",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/homer/books/odyssee",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "epos-antike",
+   "platz": "gral",
+   "hinweis": "Odyssee in der Übersetzung von Johann Heinrich Voß",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Die Göttliche Komödie (La Commedia)",
+   "autor": "Dante Alighieri",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/dante-alighieri/books/goettliche-komoedie",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "mittelalter",
+   "platz": "gral",
+   "hinweis": "Göttliche Komödie in der Übersetzung von Philalethes",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Hamlet",
+   "autor": "William Shakespeare",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/william-shakespeare/books/hamlet-uebersetzt-von-august-wilhelm-von-schlegel",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "drama",
+   "platz": "gral",
+   "hinweis": "Hamlet in Schlegels Übersetzung",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Das Leben ein Traum (La vida es sueño)",
+   "autor": "Pedro Calderón de la Barca",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/pedro-caldern-de-la-barca/books/pedro-caldern-de-la-barca-das-leben-ein-traum",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "drama",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Die Blumen des Bösen (Les Fleurs du Mal)",
+   "autor": "Charles Baudelaire",
+   "sprache": "Deutsch",
+   "url": "https://de.wikisource.org/wiki/Charles_Baudelaire",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "lyrik",
+   "platz": "gral",
+   "hinweis": "Stefan Georges Nachdichtung",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Don Quijote von der Mancha",
+   "autor": "Miguel de Cervantes",
+   "sprache": "Deutsch",
+   "url": "https://www.gutenberg.org/ebooks/77337",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "roman-anfaenge",
+   "platz": "gral",
+   "hinweis": "Don Quijote in Ludwig Tiecks Übersetzung",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Madame Bovary",
+   "autor": "Gustave Flaubert",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/gustave-flaubert/books/madame-bovary",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "roman-19jh",
+   "platz": "gral",
+   "hinweis": "Madame Bovary in der Übersetzung von Arthur Schurig",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Anna Karenina",
+   "autor": "Lew Tolstoi",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/lew-tolstoi/books/anna-karenina-erster-band",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "russischer-roman",
+   "platz": "gral",
+   "hinweis": "Anna Karenina in der Übersetzung von Hans Moser",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Ulysses",
+   "autor": "James Joyce",
+   "sprache": "Englisch",
+   "url": "https://www.gutenberg.org/ebooks/4300",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "moderne",
+   "platz": "gral",
+   "hinweis": "Ulysses im englischen Original Englisches Original; deutsche Übersetzungen sind geschützt.",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Die wahre Geschichte des Ah Q",
+   "autor": "Lu Xun",
+   "sprache": "Chinesisch (Original)",
+   "url": "https://www.gutenberg.org/ebooks/25332",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "china",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Mahabharata",
+   "autor": "traditionell Vyasa zugeschrieben (über Jahrhunderte gewachsen)",
+   "sprache": "Englisch",
+   "url": "https://sacred-texts.com/hin/maha/",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "indien",
+   "platz": "gral",
+   "hinweis": "Vollständige englische Übersetzung von K. M. Ganguli",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Shakuntala (Abhijñānaśākuntalam)",
+   "autor": "Kalidasa",
+   "sprache": "Englisch",
+   "url": "https://www.gutenberg.org/ebooks/16659",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "indien",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Tausendundeine Nacht",
+   "autor": "unbekannt (Sammlung, Kern aus persischen, indischen und arabischen Erzählungen)",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/gustav-weil/books/tausend-und-eine-nacht-erster-band",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "arabische-welt",
+   "platz": "gral",
+   "hinweis": "Tausend und eine Nacht in Gustav Weils Übersetzung",
+   "link_geprueft": false
+  },
+  {
+   "titel": "1984 (Nineteen Eighty-Four)",
+   "autor": "George Orwell",
+   "sprache": "Englisch",
+   "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+   "datei": "buecher-weltliteratur.json",
+   "kategorie": "dystopie-science-fiction",
+   "platz": "gral",
+   "hinweis": "Günstige Neuausgaben seit 2021 In der EU seit 2021 gemeinfrei, in den USA noch geschützt.",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Faust. Der Tragödie erster Teil",
+   "autor": "Johann Wolfgang von Goethe",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/faust-eine-tragoedie/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "klassik-goethezeit",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Michael Kohlhaas",
+   "autor": "Heinrich von Kleist",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/heinrich-von-kleist/books/heinrich-von-kleist-michael-kohlhaas/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "klassik-goethezeit",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Der Sandmann",
+   "autor": "E. T. A. Hoffmann",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/eta-hoffmann/books/eta-hoffmann-der-sandmann/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "romantik",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Peter Schlemihls wundersame Geschichte",
+   "autor": "Adelbert von Chamisso",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/adelbert-von-chamisso/books/chamisso-peter-schlemihls-wundersame-geschichte/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "romantik",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Kinder- und Hausmärchen",
+   "autor": "Jacob und Wilhelm Grimm",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/brueder-grimm/books/kinder-und-hausmaerchen/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "maerchen",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Märchen (u. a. ‚Das kalte Herz‘, ‚Kalif Storch‘, ‚Zwerg Nase‘)",
+   "autor": "Wilhelm Hauff",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/wilhelm-hauff/books/wilhelm-hauffs-maerchen/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "maerchen",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Effi Briest",
+   "autor": "Theodor Fontane",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/theodor-fontane/books/effi-briest-2/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "realismus",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Stopfkuchen. Eine See- und Mordgeschichte",
+   "autor": "Wilhelm Raabe",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/wilhelm-raabe/books/wilhelm-raabe-stopfkuchen/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "realismus",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Buddenbrooks. Verfall einer Familie",
+   "autor": "Thomas Mann",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/buddenbrooks/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "moderne-familienroman",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Radetzkymarsch",
+   "autor": "Joseph Roth",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/joseph-roth/books/radetzkymarsch/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "moderne-familienroman",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Der Proceß",
+   "autor": "Franz Kafka",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/franz-kafka/books/der-prozess/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "moderne-kafka",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Geschichten aus dem Wiener Wald",
+   "autor": "Ödön von Horváth",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/oedoen-von-horvth/books/geschichten-aus-dem-wiener-wald-volksstueck-in-drei-teilen/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "theater-20-jahrhundert",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Wachtmeister Studer",
+   "autor": "Friedrich Glauser",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/friedrich-glauser/books/wachtmeister-studer/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "krimi",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Max und Moritz. Eine Bubengeschichte in sieben Streichen",
+   "autor": "Wilhelm Busch",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/wilhelm-busch/books/wilhelm-busch-max-und-moritz/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "humor-satire",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Schloß Gripsholm. Eine Sommergeschichte",
+   "autor": "Kurt Tucholsky",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/kurt-tucholsky/books/schloss-gripsholm/",
+   "datei": "buecher-deutsch.json",
+   "kategorie": "humor-satire",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Aphorismen zur Lebensweisheit",
+   "autor": "Arthur Schopenhauer",
+   "sprache": "Deutsch",
+   "url": "https://books.google.de/books?id=9ps9AAAAYAAJ&pg=PR1",
+   "datei": "buecher-sachbuch-bestseller.json",
+   "kategorie": "philosophie-einstieg",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Die schreckliche deutsche Sprache (The Awful German Language)",
+   "autor": "Mark Twain",
+   "sprache": "Englisch",
+   "url": "https://en.wikisource.org/wiki/A_Tramp_Abroad/Appendix_D",
+   "datei": "buecher-sachbuch-bestseller.json",
+   "kategorie": "sprache-humor",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Italienische Reise",
+   "autor": "Johann Wolfgang von Goethe",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/johann-wolfgang-goethe-italienische-reise/",
+   "datei": "buecher-sachbuch-bestseller.json",
+   "kategorie": "reise-pilgern",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Der Staat (Politeia)",
+   "autor": "Platon",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/platon/books/platon-aus-saemtliche-werke-band-2-politeia",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "philosophie-grundwerke",
+   "platz": "gral",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Apologie des Sokrates",
+   "autor": "Platon (Übersetzung Friedrich Schleiermacher)",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/platon/books/apologie-des-sokrates",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "philosophie-grundwerke",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Der Wohlstand der Nationen",
+   "autor": "Adam Smith",
+   "sprache": "Englisch",
+   "url": "https://www.gutenberg.org/ebooks/3300",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "wirtschaft-klassiker",
+   "platz": "gral",
+   "hinweis": "The Wealth of Nations Englisches Original; die deutsche Recktenwald-Übersetzung ist geschützt.",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Römische Geschichte",
+   "autor": "Theodor Mommsen",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/theodor-mommsen/books/roemische-geschichte-erstes-buch",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "geschichte-antike-rom",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Der Fürst (Il Principe)",
+   "autor": "Niccolò Machiavelli",
+   "sprache": "Deutsch",
+   "url": "https://www.gutenberg.org/ebooks/39816",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "politik-staat",
+   "platz": "gral",
+   "hinweis": "Macchiavellis Buch vom Fürsten",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Die protestantische Ethik und der ‚Geist‘ des Kapitalismus",
+   "autor": "Max Weber",
+   "sprache": "Deutsch",
+   "url": "https://www.ssoar.info/ssoar/handle/document/59864",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "soziologie",
+   "platz": "gral",
+   "hinweis": "Gesammelte Aufsätze zur Religionssoziologie, Band 1 (1920)",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Die Kunst, Recht zu behalten",
+   "autor": "Arthur Schopenhauer",
+   "sprache": "Deutsch",
+   "url": "https://www.projekt-gutenberg.org/schopenh/eristik/index.html",
+   "datei": "buecher-geist-gesellschaft.json",
+   "kategorie": "rhetorik-argumentieren",
+   "platz": "preis_leistung",
+   "hinweis": "Alter Link der Gutenberg-DE-Seite; kann umgeleitet werden.",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Über die Entstehung der Arten",
+   "autor": "Charles Darwin",
+   "sprache": "Deutsch",
+   "url": "https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/",
+   "datei": "buecher-natur-technik.json",
+   "kategorie": "biologie-evolution",
+   "platz": "gral",
+   "hinweis": "Darwin",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Praktisches Kochbuch für die gewöhnliche und feinere Küche",
+   "autor": "Henriette Davidis",
+   "sprache": "Deutsch",
+   "url": "https://de.wikisource.org/wiki/Henriette_Davidis",
+   "datei": "buecher-praxis.json",
+   "kategorie": "kochen-grundkochbuch",
+   "platz": "geheimtipp",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Von der Kürze des Lebens (De brevitate vitae)",
+   "autor": "Seneca",
+   "sprache": "Deutsch",
+   "url": "https://archive.org/details/von-der-kuerze-des-lebens-seneca",
+   "datei": "buecher-praxis.json",
+   "kategorie": "gewohnheiten-selbstmanagement",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Vorschule im Klavierspiel op. 101",
+   "autor": "Ferdinand Beyer",
+   "sprache": "Noten",
+   "url": "https://imslp.org/wiki/Category:Beyer,_Ferdinand",
+   "datei": "buecher-praxis.json",
+   "kategorie": "instrument-lernen",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "Meine Gesangskunst (englisch: How to Sing)",
+   "autor": "Lilli Lehmann",
+   "sprache": "Englisch",
+   "url": "https://www.gutenberg.org/ebooks/19116",
+   "datei": "buecher-praxis.json",
+   "kategorie": "gesang",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  },
+  {
+   "titel": "The Elements of Drawing",
+   "autor": "John Ruskin",
+   "sprache": "Englisch",
+   "url": "https://www.gutenberg.org/ebooks/author/359",
+   "datei": "buecher-praxis.json",
+   "kategorie": "zeichnen",
+   "platz": "preis_leistung",
+   "hinweis": "",
+   "link_geprueft": false
+  }
+ ]
+}

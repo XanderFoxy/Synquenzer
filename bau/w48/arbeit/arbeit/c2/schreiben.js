@@ -88,7 +88,7 @@ function aufnahme(view) {
   document.addEventListener('visibilitychange', sicht); addEventListener('pagehide', unterbrich);
   addEventListener('fs-weg', () => { document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', unterbrich); try { if (rec?.state === 'recording') rec.stop(); strom?.getTracks().forEach((t) => t.stop()); } catch { /* egal */ } }, { once: true });   // Mikrofon aus beim Verlassen
   k.addEventListener('click', async () => {
-    if (rec && rec.state === 'recording') { rec.stop(); return; }
+    if (rec && rec.state === 'recording') { if (Date.now() - t0 < 700) return; rec.stop(); return; }   // Doppeltipp beim Start beendet nicht gleich wieder
     if (k.dataset.holt) return; k.dataset.holt = '1';   // doppeltes Tippen startet nicht zwei Aufnahmen
     try { strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = 'Kein Zugriff auf das Mikrofon. Erlaube es in den Einstellungen.'; return; } finally { delete k.dataset.holt; }
     if (!k.isConnected) { strom.getTracks().forEach((t) => t.stop()); return; }   // inzwischen weggetippt: Mikrofon gleich wieder aus

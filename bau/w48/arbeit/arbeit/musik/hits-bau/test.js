@@ -149,9 +149,16 @@ async function kleineZiele(page) {
     await page.waitForTimeout(400);
     ok(!(await page.locator('#sheet.offen').count()) && (await page.inputValue('#q')) === P[1990][1], 'Sheet schließt, Suche bleibt');
 
-    // Deep-Link
-    await page.goto(BASIS + '#/lied/' + P[1960][0]);
-    await page.waitForSelector('#sheet.offen .karte', { timeout: 5000 }).then(() => ok(true, 'Direktlink auf Lied'), () => ok(false, 'Direktlink auf Lied'));
+    // Deep-Link (frischer Aufruf in neuem Tab)
+    const p2 = await ctx.newPage();
+    p2.on('pageerror', e => fehler.push('pageerror: ' + e.message));
+    await p2.goto(BASIS + '#/lied/' + P[1960][0]);
+    await p2.waitForSelector('#sheet.offen .karte', { timeout: 5000 }).then(() => ok(true, 'Direktlink auf Lied (kalt)'), () => ok(false, 'Direktlink auf Lied (kalt)'));
+    await p2.waitForTimeout(350);
+    await p2.locator('.sheet-zu').click();
+    await p2.waitForSelector('#liste .karte', { timeout: 5000 }).then(() => ok(true, 'nach Schließen: Jahrzehnt des Lieds sichtbar'), () => ok(false, 'nach Schließen: Jahrzehnt'));
+    ok((await p2.evaluate(() => location.hash)) === '#/jz/1960', 'Adresse danach #/jz/1960');
+    await p2.close();
 
     // Info
     await page.goto(BASIS + '#/info');

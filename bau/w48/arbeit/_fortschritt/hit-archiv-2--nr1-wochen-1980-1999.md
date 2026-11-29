@@ -12,3 +12,4 @@ Bau-Ordner: arbeit/musik/nr1-wochen-bau/
 - en-Wochenlisten (List of number-one hits of YYYY (Germany)) nach nr1-wochen-bau/en_listen/ geholt; zeilen.json = 241 de-Zeilen (zeilen.py)
 - en_parse.py -> nr1-wochen-bau/en_wochen.json: alle Montage 1980-1999 aus en-Listen (Rowspan-Parser), "No release"-Wochen markiert (keine_ausgabe), 1992+ mit offiziellecharts-Wochenlink (oc)
 - Nächster Schritt: vergleich.py (de-Wochen aus Chartein/Chartaus je Montag vs en_wochen), Abweichungen listen
+- Abgleich de vs en: 1043 Montage 1980-01-07..1999-12-27, keine Lücken. Echte Abweichung nur 1984-02-20/27 (de-Liste: Jenseits bis 02-26, Only You 02-27; en+de-Artikel Relax '6 Wochen 24.2.-5.4.' + chartsurfer: Only You 02-20, Relax ab 02-27) -> en-Fassung nehmen, unsicher markieren. 1980-04-07/14 Peter Kent: Liste 1 Woche, Artikel 2 Wochen -> Hinweis. offiziellecharts.de nicht erreichbar (ENOTFOUND)

@@ -25,3 +25,4 @@
 - [07:20] labor.js: High-Key-Hub weich auf 2,5 EV begrenzt (tanh) → dunkle Szene ohne Streifen, Umkehr 52→16‰, Halo −16→−4; Haut-Schutz Details stärker (kaum Wirkung, bleibt). Masken-Nachlauf p10-masken.json: Hintergrund −2EV Saum 49–100 → 23–55, Person hervorheben Saum 4,5–6,9 → 1,8–3,3. Nächster Schritt: labor-test + oberflaeche + maskenui auf p10 (Endstand), dann nach foto/ übernehmen.
 - [07:30] labor-test p10: ALLES OK (38). alt-offline.js (neu): HSL rot/grün/blau ok, SW v13 Schale 22 Dateien, App startet offline (0.9.1). UI-Läufe ober-p10b/maskenui-p10b/maskenui-090b laufen (Vergleich lange Aufgaben).
 - [07:40] ÜBERNOMMEN nach arbeit/foto/: README.md labor.js masken.js sw.js typen.js (0.9.1). Sicherung 0.9.0: .sicherung/foto-vor-pruef10/. node --check alle ok.
+- [07:50] README 0.9.1 mit echten Messwerten. Offen: blondes Haar wird als Haut geschont (Schärfe ×0,98, wie 0.9.0). Nächster Schritt: Abschluss-Bilder für Bericht, Bericht.
