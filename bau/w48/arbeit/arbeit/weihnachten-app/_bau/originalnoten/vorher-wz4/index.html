@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070f26">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Weihnachtszeit">
+<meta name="description" content="Adventskranz, Adventskalender, Weihnachten in aller Welt, Lieder, Rezepte und Gedichte.">
+<title>Weihnachtszeit</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunitosans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/greatvibes-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<div class="himmel" aria-hidden="true"><div class="sterne"></div><div class="sterne s2"></div><div class="horizont"></div></div>
+<div class="schnee" id="schnee" aria-hidden="true"></div>
+
+<div class="vorschau" id="vorschau" hidden></div>
+
+<main id="buehne">
+  <!-- Kranz (Start) -->
+  <section class="ansicht" id="v-kranz" data-ansicht="kranz" aria-label="Adventskranz">
+    <div class="kranz-buehne">
+      <div class="kranz-bild" id="kranz" aria-label="Adventskranz"></div>
+      <div class="kranz-info">
+        <p class="datum-zeile" id="k-datum">&nbsp;</p>
+        <h1 class="schrift-zier" id="k-titel">Weihnachtszeit</h1>
+        <p class="status-zeile" id="k-status">&nbsp;</p>
+        <div class="countdown" id="k-countdown">
+          <div class="cd-zahl" id="k-zahl">–</div>
+          <div class="cd-text"><strong id="k-zahl-text">Tage bis Heiligabend</strong><span id="k-zahl-sub"></span></div>
+        </div>
+        <ol class="advente" id="k-advente" aria-label="Die vier Adventssonntage"></ol>
+        <button class="karte-knopf tuer-heute" id="k-heute" type="button">
+          <span class="kk-symbol"><svg><use href="#i-kalender"/></svg></span>
+          <span class="kk-text"><strong id="k-heute-titel">Heutiges Türchen</strong><span id="k-heute-sub">wird geladen …</span></span>
+          <svg class="kk-pfeil"><use href="#i-pfeil"/></svg>
+        </button>
+        <a class="karte-knopf" id="k-extra" href="#welt/ursprung/adventskranz" hidden>
+          <span class="kk-symbol"><svg><use href="#i-kranz"/></svg></span>
+          <span class="kk-text"><strong id="k-extra-titel">Zum 1. Advent</strong><span id="k-extra-sub">Wie der Adventskranz entstand</span></span>
+          <svg class="kk-pfeil"><use href="#i-pfeil"/></svg>
+        </a>
+      </div>
+    </div>
+    <footer class="fuss">
+      <p id="k-fuss">Kerzen und Türchen richten sich nach der deutschen Zeit.</p>
+    </footer>
+  </section>
+
+  <!-- Adventskalender -->
+  <section class="ansicht" id="v-kalender" data-ansicht="kalender" aria-label="Adventskalender" hidden>
+    <header class="kopf">
+      <h1 class="schrift-titel">Adventskalender</h1>
+      <p class="unterzeile" id="kal-sub">24 Türchen bis Heiligabend</p>
+    </header>
+    <div class="kal-rahmen">
+      <div class="kal-gitter" id="kal-gitter"></div>
+    </div>
+    <p class="hinweis-klein" id="kal-hinweis">Jedes Türchen öffnet sich an seinem Tag.</p>
+  </section>
+
+  <!-- Welt -->
+  <section class="ansicht" id="v-welt" data-ansicht="welt" aria-label="Weihnachten in aller Welt" hidden>
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
+      <h1 class="schrift-titel">Weihnachten in aller Welt</h1>
+      <div class="segmente" role="tablist">
+        <a href="#welt" data-seg="laender" role="tab">Länder</a>
+        <a href="#welt/ursprung" data-seg="ursprung" role="tab">Ursprung</a>
+        <a href="#welt/dazu" data-seg="dazu" role="tab">Was dazugehört</a>
+      </div>
+    </header>
+    <div class="inhalt" id="welt-inhalt"></div>
+  </section>
+
+  <!-- Lieder -->
+  <section class="ansicht" id="v-lieder" data-ansicht="lieder" aria-label="Lieder" hidden>
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
+      <h1 class="schrift-titel">Lieder</h1>
+      <p class="unterzeile" id="lieder-sub">Wie die bekanntesten Weihnachtslieder entstanden</p>
+      <div class="segmente" role="tablist">
+        <a href="#lieder" data-seg="geschichten" role="tab">Geschichten</a>
+        <a href="#lieder/alle" data-seg="alle" role="tab">Alle Lieder <span class="seg-zahl" id="lieder-zahl"></span></a>
+        <a href="#lieder/noten" data-seg="noten" role="tab">Klaviernoten</a>
+      </div>
+    </header>
+    <div class="inhalt" id="lieder-inhalt"></div>
+  </section>
+
+  <!-- Rezepte -->
+  <section class="ansicht" id="v-rezepte" data-ansicht="rezepte" aria-label="Rezepte" hidden>
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
+      <h1 class="schrift-titel">Rezepte</h1>
+      <p class="unterzeile">Plätzchen, Gebäck und Festessen</p>
+    </header>
+    <div class="inhalt" id="rezepte-inhalt"></div>
+  </section>
+
+  <!-- Gedichte -->
+  <section class="ansicht" id="v-gedichte" data-ansicht="gedichte" aria-label="Gedichte" hidden>
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
+      <h1 class="schrift-titel">Gedichte</h1>
+      <p class="unterzeile">Alte Weihnachtsgedichte zum Vorlesen</p>
+    </header>
+    <div class="inhalt" id="gedichte-inhalt"></div>
+  </section>
+  <!-- Suche über alles -->
+  <section class="ansicht" id="v-suche" data-ansicht="suche" aria-label="Suchen" hidden>
+    <header class="kopf">
+      <h1 class="schrift-titel">Suchen</h1>
+      <p class="unterzeile">Lieder, Länder, Rezepte, Gedichte und Bräuche</p>
+    </header>
+    <div class="inhalt" id="suche-inhalt"></div>
+  </section>
+</main>
+
+<!-- Türchen-Blatt -->
+<div class="blatt" id="blatt" hidden>
+  <div class="blatt-grund" data-zu></div>
+  <div class="blatt-karte" role="dialog" aria-modal="true" aria-labelledby="blatt-titel">
+    <button class="rund-knopf blatt-zu" type="button" data-zu aria-label="Schließen"><svg><use href="#i-zu"/></svg></button>
+    <div class="blatt-inhalt" id="blatt-inhalt"></div>
+  </div>
+</div>
+
+<div class="hinweis-toast" id="toast" role="status" aria-live="polite"></div>
+
+<nav class="tabs" aria-label="Bereiche">
+  <a href="#kranz" data-tab="kranz"><svg><use href="#i-kranz"/></svg><span>Kranz</span></a>
+  <a href="#kalender" data-tab="kalender"><svg><use href="#i-kalender"/></svg><span>Kalender</span></a>
+  <a href="#welt" data-tab="welt"><svg><use href="#i-welt"/></svg><span>Welt</span></a>
+  <a href="#lieder" data-tab="lieder"><svg><use href="#i-lied"/></svg><span>Lieder</span></a>
+  <a href="#rezepte" data-tab="rezepte"><svg><use href="#i-rezept"/></svg><span>Rezepte</span></a>
+  <a href="#gedichte" data-tab="gedichte"><svg><use href="#i-gedicht"/></svg><span>Gedichte</span></a>
+</nav>
+
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-kranz" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="22" rx="12" ry="5"/><path d="M7 22.5l-1.5 2M11 25.5l-.5 2M16 27l0 1.8M21 25.5l.5 2M25 22.5l1.5 2M9 19l-2-1.5M23 19l2-1.5"/><rect x="9.2" y="12" width="3.4" height="8" rx="1"/><rect x="19.4" y="10" width="3.4" height="9" rx="1"/></g><path d="M10.9 11c-1.6-1.6-.6-3.6 0-5 .7 1.4 1.6 3.4 0 5z" fill="currentColor"/><path d="M21.1 9c-1.6-1.6-.6-3.6 0-5 .7 1.4 1.6 3.4 0 5z" fill="currentColor"/></symbol>
+  <symbol id="i-kalender" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M4 12h24M10 3.5V8M22 3.5V8"/><rect x="8" y="15.5" width="5" height="4.5" rx=".8"/><rect x="19" y="21" width="5" height="4" rx=".8"/></g><path d="M18.5 15.5h5.5v4.5h-5.5z" fill="currentColor" opacity=".9"/><circle cx="10.5" cy="23.5" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-welt" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="16" cy="16" r="11.5"/><ellipse cx="16" cy="16" rx="5" ry="11.5"/><path d="M5 12.5h22M5 19.5h22"/></g><path d="M25.5 3.5l.8 1.9 2 .2-1.5 1.3.5 2-1.8-1.1-1.8 1.1.5-2-1.5-1.3 2-.2z" fill="currentColor"/></symbol>
+  <symbol id="i-lied" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 23V7.5l14-3V20"/><path d="M12 11.5l14-3"/></g><ellipse cx="8.6" cy="23.6" rx="3.8" ry="3" fill="currentColor" transform="rotate(-18 8.6 23.6)"/><ellipse cx="22.6" cy="20.4" rx="3.8" ry="3" fill="currentColor" transform="rotate(-18 22.6 20.4)"/></symbol>
+  <symbol id="i-rezept" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 3.5l3.4 7 7.6 1.1-5.5 5.4 1.3 7.6L16 21l-6.8 3.6 1.3-7.6L5 11.6l7.6-1.1z"/></g><circle cx="16" cy="14.8" r="1.3" fill="currentColor"/><circle cx="12.6" cy="15.6" r="1" fill="currentColor"/><circle cx="19.4" cy="15.6" r="1" fill="currentColor"/><path d="M8 28.5h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-gedicht" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M27 4C17 6 11 13 8.5 24.5"/><path d="M27 4c-1 7-5.5 12.5-13.5 14.5M27 4c-4 2.2-7 5.4-9 9.5"/><path d="M5 28.5c3-1.4 5.5-1.4 8 0s5 1.4 8 0"/></g></symbol>
+  <symbol id="i-pfeil" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-zurueck" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-zu" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-stern" viewBox="0 0 24 24"><path d="M12 1.5l2.6 6.6 7 .5-5.4 4.5 1.7 6.9L12 16.2 6.1 20l1.7-6.9L2.4 8.6l7-.5z" fill="currentColor"/></symbol>
+  <symbol id="i-flocke" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.6 10.4l3.4-.9-.9-3.4M20.4 13.6l-3.4.9.9 3.4M6.1 17.9l.9-3.4-3.4-.9M17.9 6.1l-.9 3.4 3.4.9"/></g></symbol>
+  <symbol id="i-buch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 5.5c3-1.2 6-1.2 9 .6 3-1.8 6-1.8 9-.6V19c-3-1.2-6-1.2-9 .6-3-1.8-6-1.8-9-.6z"/><path d="M12 6.1v13.5"/></g></symbol>
+  <symbol id="i-loeffel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16c0 4.4-3.6 8-8 8s-8-3.6-8-8z"/><path d="M8 8.5c0-1.5 1-1.5 1-3M12 8.5c0-1.5 1-1.5 1-3M16 8.5c0-1.5 1-1.5 1-3"/></g></symbol>
+  <symbol id="i-kerze" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="8.5" y="10" width="7" height="11.5" rx="1.2"/><path d="M12 10V8"/></g><path d="M12 7.2c-2-1.8-.7-4 0-5.7.8 1.7 2 3.9 0 5.7z" fill="currentColor"/></symbol>
+  <symbol id="i-schere" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="6.5" cy="17.5" r="3"/><circle cx="17.5" cy="17.5" r="3"/><path d="M8.6 15.4L19 3M15.4 15.4L5 3"/></g></symbol>
+  <symbol id="i-frage" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4.1 2.6c-.9.4-1.3 1.1-1.3 2v.6"/></g><circle cx="12" cy="17.4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g></symbol>
+  <symbol id="i-uhr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g></symbol>
+  <symbol id="i-spielen" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-suche" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="14" cy="14" r="8.5"/><path d="M20.5 20.5L27 27"/></g></symbol>
+  <symbol id="i-halt" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5" fill="currentColor"/></symbol>
+</svg>
+<script src="app.js?v=4" defer></script>
+</body>
+</html>

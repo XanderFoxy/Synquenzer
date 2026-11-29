@@ -18,3 +18,13 @@ Quellen: https://www.regioactive.de/alphaville/tour-termine-tickets ; https://ww
 ## 80s Super Show 2027 (Veranstalterseite 80s-supershow.com/events)
 - 13.02.2027 München Olympiahalle; 06.03.2027 Leipzig Quarterback Immobilien Arena; 13.03.2027 Hannover ZAG Arena (Line-up u. a. Alphaville, Thomas Anders, Sandra – hannover.de)
 - 30.01.2027 Prag O2 arena (80s Super Show, nur Ticketportal)
+## Weitere Termine (Suche)
+- 23.10.2026 Poznań; 28.11.2026 Lublin, Targi Lublin, 20:00 (Veranstalter AZ-ART; ebilet.pl) ; 19.02.2027 Opole (ebilet.pl) – „Forever Young“-Tour Polen
+  https://www.ebilet.pl/muzyka/pop/alphaville?city=Lublin ; https://www.ebilet.pl/en/artysta/alphaville
+- 16.01.2027 Ankara, Congresium, 19:00 (eventworld – Aggregator) https://www.eventworld.com/alphaville-ankara-tickets-16-01-2027/event/424740
+- 12./13.07.2026 Istanbul, Harbiye Açıkhava (vergangen) https://www.haberturk.com/kultur-sanat/forever-young-efsanesi-istanbul-da-yeniden-hayat-buluyor-alphaville-harbiye-acikhava-ya-geliyor-3895384
+- Stockholm: „Star Night“ Avicii Arena https://aviciiarena.se/en/events/music-show/star-night/ (Datum offen)
+- 10.12.2025 Łódź Atlas Arena (40 Jahre Forever Young) https://atlasarena.pl/en/alphaville-w-atlas-arenie-40-lecie-hitu-forever-young/
+- 29.11.2025 Warschau EXPO XXI (jambase)
+- setlist.fm Künstlerseite: https://www.setlist.fm/setlists/alphaville-53d6ffb1.html
+- jambase ZAG Arena 13.03.2027: https://www.jambase.com/show/alphaville-zag-arena-20270313
