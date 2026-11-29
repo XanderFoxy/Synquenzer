@@ -10,3 +10,6 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
   eigene SVG-Notendarstellung (2 Systeme, Balken, Bindebögen, Text) + Klavier-Player (Lookahead, Tempo, Hände, Antippen=ab Takt).
 - [05:40] FERTIG Baustein 1: _bau/noten/daten-bauen.py → daten/noten-frei.json (37 KB, 27 Lieder, 14 mit Datei), daten/noten-original.json (53 KB, 30 Lieder; Leise rieselt nur in frei), _bau/noten/verweise.json (47 Lied-IDs → Route).
 - Nächster: noten.js aus _bau/noten/teile/1-kopf.js, 2-satz.js (Parser+SVG), 3-spieler.js, 4-ansicht.js, 5-ende.js; bauen mit _bau/noten/bauen.sh
+- [05:55] FERTIG Baustein 2: _bau/noten/teile/1-kopf.js + 2-satz.js (lesen(xml), setzen(st, breite) → {svg, spalten, zeilen, takte}); Prüfbilder _bau/noten/probe/s1-s3.png sehen gut aus
+  (Testseite _bau/noten/probe/satz.html, Server: python3 -m http.server 8937 im App-Ordner; Port 8765 gehört einer anderen Sitzung!).
+- Nächster: 3-spieler.js (Web Audio, Lookahead), 4-ansicht.js (Liste/Detail), noten.css, Einbau in 03-lieder.js + index.html Segment

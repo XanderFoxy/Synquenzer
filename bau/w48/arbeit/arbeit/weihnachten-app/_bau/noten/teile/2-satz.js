@@ -225,7 +225,7 @@
       var t = st.takte[i];
       var verf = rechts - links - kopfB - (zeilen.length === 0 && !akt ? 24 : 0);
       if (!akt) { akt = { takte: [], summe: 0, verf: verf }; zeilen.push(akt); }
-      if (akt.takte.length && akt.summe + t.w > akt.verf) { akt = { takte: [], summe: 0, verf: rechts - links - kopfB }; zeilen.push(akt); }
+      if (akt.takte.length && akt.summe + t.w > akt.verf * 1.1) { akt = { takte: [], summe: 0, verf: rechts - links - kopfB }; zeilen.push(akt); }
       akt.takte.push(t); akt.summe += t.w;
     }
     // 5) Lage: x je Spalte, y je Zeile
