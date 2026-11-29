@@ -22,3 +22,5 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Nächster: 4b app/ueb-mm.js (Multimeter), 4c app/ueb-labor.js (20 Presets)
 - (Neustart 12:39 UTC) Geprüft: ueb-mm.js und ueb-labor.js existieren, node --check OK, alle 20 Labor-Presets vorhanden -> 4b/4c FERTIG
 - Nächster: Baustein 5 sw.js + manifest + icons, dann 6 Test
+- Baustein 5 FERTIG: app/icon.svg, icon-180/192/512/maskable-512.png (bau/icons.cjs), manifest.webmanifest, app/sw.js (V=ew-<VERSION aus app.js>, PRUEF sha256, KERN/REST; Update wartet auf postMessage 'jetzt'), bau/sw-liste.mjs (nach jeder Änderung laufen lassen!)
+- Nächster: Baustein 6 bau/test.cjs (Server python -m http.server im app-Ordner), Smoke-Test, dann Übungen einzeln

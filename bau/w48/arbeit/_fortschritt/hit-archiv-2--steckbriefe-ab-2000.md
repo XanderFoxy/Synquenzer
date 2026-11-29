@@ -18,3 +18,4 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 - s3_fakten.py geschrieben (Charttabelle + Infobox Chartplatzierungen mit Einstiegsdatum, Personendaten, Infobox Band, en-Infobox, Kontext Castingshow/ESC/YouTube/TikTok, Liedartikel-Einstiege) -> fakten.json
 ## Nächster Schritt
 - nach s2: titel_hand.json für Lücken, dann s3, dann s4_baue.py (eigene Fassung nach Vorlage steckbriefe-bau/s4_baue.py)
+- (Fortsetzung nach Neustart) s2 FERTIG: titel.json 411 (406 de, 377 en). liste.txt = Name|erster Archivtitel. Falsche en-Treffer erkannt (ATC, Christian, Kasimir1441, Spadafora/Dee/Octavian, T-Low) -> titel_hand.json
