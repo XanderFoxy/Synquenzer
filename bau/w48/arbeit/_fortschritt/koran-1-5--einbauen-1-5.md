@@ -15,6 +15,8 @@ Start: 2026-11-29
   [x] Dossier: gleiches Dossier ohne Neuaufbau, Hash zieht beim Lesen mit (replaceState), Fortschritt --fp, Inhalt-Blatt (Pfad, markiert, gelesen), Dossier-Namen als Links
   [x] Vers-Ankunft mit Kontext (Vorvers sichtbar, hochkant), Start: Karten Themen A–Z + Überschneidungen, Weiterlesen im Dossier, „Stellen nach Kategorie“
   [x] Weg-Pille für Sprünge aus thema/suche/thesen/filter/index/quer (WEG_VON); Seiten #/themen/index, #/themen/quer
-  [ ] Suche mit suche-themen.json (gruppiert, Wortregel kurz=ganzes Wort), CSS, bau.py index.zahlen stichworte/ueberschneidungen, Tests
+  [x] Suche mit suche-themen.json (gruppiert je Dossier, Stichwort-Boost, kurze Wörter = ganzes Wort), CSS (Anhang 1.5 in stil.css), bau.py index.zahlen stichworte/ueberschneidungen
+  [x] Bau ok (koran15/bau3.log, SW koran-1.5-0fe3f333); test.cjs 111 ok, test-arabisch 150 ok, test-netz 90 ok (Logs koran15/test1.log, test-ar1.log, test-netz1.log)
+  Zwischenstände: koran15/app.zwischen3.js, stil.zwischen1.css
 ## Nächster Schritt
-- Suche umbauen, dann CSS, dann Tests (koran15/test-15.cjs)
+- neuer Test werkzeug/test-nav.cjs (Suche Schwein, Zurück-zu ±60 px, Pfadleiste, Browser-Zurück, Index, Überschneidungen, 3 Formate), Prüfbilder koran15/bilder
