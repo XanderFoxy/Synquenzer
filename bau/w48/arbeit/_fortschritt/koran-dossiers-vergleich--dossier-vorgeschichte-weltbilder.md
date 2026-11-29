@@ -13,4 +13,5 @@ Start: 2026-11-29
 - [x] teil1.json (Abschnitte 1–6) fertig, JSON ok
 - [x] teil2.json (7 Eridu/Uruk, 8 Henotheismus, 9 Götterbilder, 10 Jenseits, 11 Achsenzeit, 12 Klassiker) fertig
 - [x] teil3.json (13 Ibn Khaldun, 14 Kognitiv, 15 Big Gods, 16 fitra, 17 Inschriften, 18 Dschahiliya) fertig
-Nächster Schritt: teil4.json (19 Schwein-Bogen, 20 Blutrache, 21 Sklaverei, 22 Frauen, 23 Körper/Himmel, 24 Bilanz), dann meta.json (kurz, thesen, tabellen, korrekturen)
+- [x] teil4.json (19 Schwein, 20 Blutrache, 21 Sklaverei, 22 Frauen, 23 Wissen, 24 Bilanz) fertig
+Nächster Schritt: meta.json (key, titel, kurz, thesen_xander, tabellen, korrekturen), dann bauen.py -> dossiers-neu/vorgeschichte_weltbilder.json

@@ -5,3 +5,6 @@
 - Modern Library 100 Best Novels (1998, engl. Romane 20. Jh.): 1 Ulysses, 2 Gatsby. https://en.wikipedia.org/wiki/Modern_Library_100_Best_Novels
 ## Gemeinfrei-URLs
 - Projekt Gutenberg-DE neues URL-Schema: https://projekt-gutenberg.org/authors/homer/books/odyssee (Voß-Übersetzung). Netz: projekt-gutenberg.org/gutenberg.org/zeno/commons per curl+WebFetch GESPERRT -> nur Suchergebnis-URLs.
+- Dante GK (Philalethes-Übers.): https://projekt-gutenberg.org/authors/dante-alighieri/books/goettliche-komoedie ; auch gutenberg.org/ebooks/8085 (deutsch)
+- Hamlet Schlegel: https://projekt-gutenberg.org/authors/william-shakespeare/books/hamlet-uebersetzt-von-august-wilhelm-von-schlegel ; engl. Original gutenberg.org/ebooks/1524
+- Don Quijote Tieck Bd.1 (Reclam 1893): https://www.gutenberg.org/ebooks/77337 ; span. Original PG #2000 (aus Wissen); Wikisource-DE Cervantes-Seite https://de.wikisource.org/wiki/Miguel_de_Cervantes (Tieck 1799 Unger Digitalisate)
