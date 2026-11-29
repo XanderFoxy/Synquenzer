@@ -56,7 +56,7 @@ ok(seen.size>=4&&[...seen].every(k=>k>=1&&k<=6)&&arL>=20,'laufender Schritt hell
 await p.screenshot({path:path.join(FOTO,'platte-'+w+'x'+h+'-arp.png')});
 await tapId('s9');await sleep(200);I=await info();ok(!/^25/.test(I.seite)&&await led('s2')!=='on pz','Taste 9 wechselt die Seite ('+I.seite+'), Tasten 1–8 wieder Seiten-LEDs');
 // ---------- ORIGINAL ----------
-await p.evaluate(()=>tabTo('orig'));await sleep(800);
+{const r=await p.evaluate(()=>{const e=document.querySelector('#synthSheet .tab[data-tab="orig"]');const q=e.getBoundingClientRect();return{x:q.left+q.width/2,y:q.top+q.height/2};});await T.tap(r.x,r.y);await sleep(900);}
 await p.evaluate(()=>MKUI.orig.set({wahl:2,pos:9}));await sleep(300);
 const O=()=>p.evaluate(()=>{const x=MKUI.panelInfo();const m={};for(const e of x.orig.els)m[e.id]=e;return{x,m,led:k=>null};});
 const oled=k=>p.evaluate(k=>{const n=MKUI.orig.OG.ui.n['n'+k];const L=n&&n.querySelector('.led');return L?L.className.replace('led','').trim():null;},k);

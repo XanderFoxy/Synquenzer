@@ -10,3 +10,4 @@ Präfix der IDs: wt-
 ## Nächster Schritt
 - Quellen per WebSearch sammeln -> Notizen in scratchpad/arbeit/umdieecke/bau-was-tun-wenn/quellen.md
 - Dann JSON in Bausteinen (teil1..teil4 .py/.json) bauen und zusammenfügen
+- [x] WebSearch-Budget war erschöpft (Limit 200/Runde), nur Wikipedia per WebFetch erreichbar; Notizen: scratchpad/arbeit/umdieecke/bau-was-tun-wenn/quellen.md
