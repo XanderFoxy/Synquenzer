@@ -22,3 +22,8 @@ Schritt 1 (kern erweitern).
 - zeichne.py um bimbambino() erweitert (Baustein fanseiten-sicherung/zeichne_bimbambino.py) -> themen/bimbambino-buehne.svg, -icon.svg, -motiv.svg
 - themen/bimbambino.json geschrieben (hell, Primärfarben, Fredoka selbst gehostet, Fernseher-Rahmen-CSS)
 - Nächster Schritt: bau-werkzeug/adapter_bimbambino.py
+## Stand 4
+- adapter_bimbambino.py fertig, normalisiere: FEHLT 0; Marken/Bau-Notizen umgeschrieben (T()-Funktion), Xander-Hinweis weggelassen
+- Bau bimbambino/: Fassung 1.0-a898bded, 10 Bereiche, 116 Einträge, 68 Quellen, 3 Fotos, 308 KB; node --check ok
+- pruefe.js erweitert (patch_pruefe.py): Liste Tele5/Kabel1-Filter, Listensuche Bobobobs, Serienfilter, Erinnerungs-Link
+- Nächster Schritt: Sichtprüfung (Screenshots) + pruefe.js laufen lassen, dann alle 4 neu bauen
