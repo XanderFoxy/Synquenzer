@@ -665,7 +665,7 @@
     return 'M' + x1 + ' ' + y1 + 'C' + (x1 + dx) + ' ' + y1 + ' ' + (x2 - dx) + ' ' + y2 + ' ' + x2 + ' ' + y2;
   }
   function baumSvg(D, L) {
-    var h = '<svg class="baum" width="' + L.W + '" height="' + L.H + '" viewBox="0 0 ' + L.W + ' ' + L.H + '" role="group" aria-label="Stammbaum der Stile, von links (alt) nach rechts (neu)">';
+    var h = '<svg class="baum" width="' + L.W + '" height="' + L.H + '" style="width:' + L.W + 'px;height:' + L.H + 'px" viewBox="0 0 ' + L.W + ' ' + L.H + '" role="group" aria-label="Stammbaum der Stile, von links (alt) nach rechts (neu)">';
     L.spuren.forEach(function (sp, i) {
       h += '<rect x="0" y="' + sp.top + '" width="' + L.W + '" height="' + sp.h + '" fill="' + sp.farbe + '" opacity="' + (i % 2 ? '.05' : '.09') + '"/>';
       for (var x = 8; x < L.W - 200; x += 760) h += '<text class="b-spur" x="' + x + '" y="' + (sp.top + 17) + '" fill="' + sp.farbe + '">' + esc(sp.name) + '</text>';
@@ -782,7 +782,7 @@
     var untenEnde = unten.length ? reihe(RU, untenStart, 'u') : untenStart + 30;
     var H2 = untenEnde + 6;
     var farbe = D._spur[s.sp].farbe;
-    h += '<svg class="mini-baum" width="' + breite + '" height="' + H2 + '" viewBox="0 0 ' + breite + ' ' + H2 + '" role="group" aria-label="Wurzeln und Weiterentwicklung von ' + esc(s.n) + '">';
+    h += '<svg class="mini-baum" width="' + breite + '" height="' + H2 + '" style="width:' + breite + 'px;height:' + H2 + 'px" viewBox="0 0 ' + breite + ' ' + H2 + '" role="group" aria-label="Wurzeln und Weiterentwicklung von ' + esc(s.n) + '">';
     h += '<text class="mb-titel" x="0" y="15">Wurzeln</text><text class="mb-titel" x="0" y="' + (mitteEnde + LUFT + 15) + '">Daraus entstand</text>';
     chips.forEach(function (c) {
       var cx = c.x + c.w / 2;

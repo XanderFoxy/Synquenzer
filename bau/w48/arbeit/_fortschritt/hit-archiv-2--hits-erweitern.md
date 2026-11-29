@@ -32,3 +32,6 @@ Start: 2026-11-29
 - OFFEN: e5-stile.js (Stammbaum-SVG + Stil-Seite mit Mini-Baum), e6-geschichte.js, e9-ende.js (zeige/gleicheBasis, window.HA_EXT, })();), dann: cat teile/e*.js > hits/entdecken.js; Icons kalender/buch/baum/person/zufall/ort in index.html; CSS; sw.js
 - Stand 4b: e5-stile.js, e6-geschichte.js, e9-ende.js geschrieben; hits/entdecken.js = cat teile/e1..e9 (node --check ok)
 - NÄCHSTER: Icons in index.html, CSS anhängen, sw.js hit-archiv-3, dann Playwright
+## Stand 5 (alles verbaut, vor Test)
+- index.html: Symbole i-kalender/buch/baum/person/zufall/ort + Beschreibung; stil.css: Block „Entdecken (Hit-Archiv 2)“ (+ @media 700px); sw.js VERSION hit-archiv-3, LISTE + entdecken.js/register/jahre, Cache-Regex für nr1-/kuenstler-/stile/geschichte
+- NÄCHSTER: Playwright-Test hits-bau/test2.js (Start, Kalender-Stichproben, Jahr, Steckbrief, Stammbaum, Suche, offline, 44px, Konsolenfehler) in 428x926/926x428/760x1000

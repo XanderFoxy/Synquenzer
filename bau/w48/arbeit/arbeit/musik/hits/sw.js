@@ -1,15 +1,15 @@
 /* Hit-Archiv – Service Worker.
  * Konvention: Bei JEDER Änderung an Dateien oder Daten VERSION hochzählen (hit-archiv-1, -2, …),
- * damit das Update auf dem iPhone ankommt. Jahrzehnt-Dateien werden erst beim ersten Öffnen geladen
- * und dann für offline behalten (Cache je Version).
+ * damit das Update auf dem iPhone ankommt. Jahrzehnt-, Wochen-, Steckbrief- und Stil-Dateien werden
+ * erst beim ersten Öffnen geladen und dann für offline behalten (Cache je Version).
  */
-var VERSION = 'hit-archiv-2';
+var VERSION = 'hit-archiv-3';
 var SCHALE = 'schale-' + VERSION;
 var DATEN = 'daten-' + VERSION;
 var LISTE = [
   './', 'index.html', 'stil.css', 'app.js', 'merk.js', 'manifest.webmanifest',
-  'icon.svg', 'icon-180.png',
-  'daten/meta.json', 'daten/suche.json'
+  'icon.svg', 'icon-180.png', 'entdecken.js',
+  'daten/meta.json', 'daten/suche.json', 'daten/register.json', 'daten/jahre.json'
 ];
 
 self.addEventListener('install', function (ev) {
@@ -58,8 +58,8 @@ self.addEventListener('fetch', function (ev) {
     return;
   }
 
-  // Jahrzehnt-Daten: einmal laden, dann aus dem Speicher (auch offline)
-  if (/\/daten\/\d{4}\.json$/.test(url.pathname)) {
+  // Jahrzehnt-, Wochen-, Steckbrief- und Stil-Daten: einmal laden, dann aus dem Speicher (auch offline)
+  if (/\/daten\/(\d{4}|nr1-\d{4}|kuenstler-\d+|stile|geschichte)\.json$/.test(url.pathname)) {
     ev.respondWith(
       caches.open(DATEN).then(function (c) {
         return c.match(req).then(function (r) { return r || ausNetz(req, DATEN); });
