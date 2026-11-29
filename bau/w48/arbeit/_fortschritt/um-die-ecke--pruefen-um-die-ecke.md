@@ -6,3 +6,6 @@ Start 2026-11-29. Prüfskripte/Notizen: arbeit/umdieecke/pruefen/
 - [ ] (d) VEROEFFENTLICHEN.txt
 - 410 Kniffe: 266 keine, 109 vorsicht, 35 finger_weg. finger_weg alle ohne Schritte (pruefen/p1.py). h13,h26 vorsicht ohne sh -> ergänzen.
 - Geplant entschärfen (u-Feld): fw01 (Rohre stopfen), fw02, fw05 (Rost+Alu), fw06, fw07 (Trockeneisbombe).
+- (a) vorsicht/finger_weg durchgesehen: ok bis auf fw01/02/05/06/07 u-Feld (zu genau), h13/h26 sh fehlt. AGB-Scan ok (d06 Widerruf legal, BGH 2016).
+- (b) 20 Stichproben (pruefen/stichproben-ids.txt): alle plausibel. Zusätzlich ex18 Kandis Zuckermenge (500 g/250 ml = knapp gesättigt) -> prüfen/korrigieren.
+- Nächster Schritt: Patch-Skript pruefen/fix.py (Quelle daten/*.json UND app/daten/*.json)

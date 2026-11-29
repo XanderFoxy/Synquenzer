@@ -33,7 +33,7 @@ Q = {
  "sos-pots": ("Sound On Sound: What product should I use to clean pots?", "https://www.soundonsound.com/sound-advice/q-what-product-should-use-clean-pots-my-gear", "Fachartikel", "en"),
  "had-flex": ("Hackaday: Repairing flex circuits by accident", "https://hackaday.com/2016/12/22/repairing-flex-circuits-by-accident", "Fallbeispiel", "en"),
  "had-ribbon": ("Hackaday: Ribbon cable repair", "https://hackaday.com/2024/05/21/ribbon-cable-repair-saves-touch-id", "Fallbeispiel", "en"),
- "softsolder-flex": ("Softsolder: Flex cable fix an einer Faltttastatur", "https://softsolder.com/2021/09/08/1-by-one-folding-bluetooth-keyboard-flex-cable-fix", "Fallbeispiel", "en"),
+ "softsolder-flex": ("Softsolder: Flex cable fix an einer Falttastatur", "https://softsolder.com/2021/09/08/1-by-one-folding-bluetooth-keyboard-flex-cable-fix", "Fallbeispiel", "en"),
  "ti-ccfl-led": ("TI/National Reference Design RD-169: CCFL-Hintergrundlicht durch LED ersetzen", "https://www.ti.com/lit/pdf/snvu115", "Herstellerdokument", "en"),
  "adi-dn1004": ("Analog Devices Design Note 1004: Backlighting, Leerlaufspannung bis 700 Veff", "https://www.analog.com/en/resources/design-notes/led-alternative-for-backlighting-handheld-displays.html", "Herstellerdokument", "en"),
  "mc-backlight": ("mikrocontroller.net Forum: LCD-Hintergrundbeleuchtung defekt", "https://www.mikrocontroller.net/topic/351040", "Forum", "de"),
@@ -81,7 +81,7 @@ Q = {
  "ym-manuals": ("Beispiel für eine Hersteller-Handbuchbibliothek (Bedienungsanleitungen zum Herunterladen)", "https://usa.yamaha.com/support/manuals/index.html", "Hersteller", "en"),
  "uba-batt": ("Umweltbundesamt: Batterien und Akkus richtig entsorgen", "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/batterien-akkus", "Behörde", "de"),
  "uba-elektro": ("Umweltbundesamt: Alte Elektrogeräte richtig entsorgen", "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen", "Behörde", "de"),
- "mc-forum": ("mikrocontroller.net: deutschsprachiges Elektronik-Forum", "https://www.mikrocontroller.net/forum/mikrocontroller-elektronik", "Forum", "de"),
+ "mc-forum": ("mikrocontroller.net: deutschsprachiges Elektronik-Forum", "https://www.mikrocontroller.net/", "Forum", "de"),
  "eev-repair": ("EEVblog Forum: Bereich Repair", "https://www.eevblog.com/forum/repair/", "Forum", "en"),
 }
 out = {k: {"titel": t, "url": u, "art": a, "sprache": s} for k, (t, u, a, s) in Q.items()}

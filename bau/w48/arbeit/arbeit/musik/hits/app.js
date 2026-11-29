@@ -368,7 +368,7 @@
     }
     var proJz = {}, alle = [];
     INDEX.forEach(function (x) {
-      for (var i = 0; i < toks.length; i++) { if (x.h.indexOf(' ' + toks[i]) < 0 && x.h.indexOf(toks[i]) < 0) return; }
+      for (var i = 0; i < toks.length; i++) { if (x.h.indexOf(toks[i]) < 0) return; }
       if (SUCH.land && x.ld.indexOf(SUCH.land) < 0) return;
       if (SUCH.orig && x.cov) return;
       x.jz.forEach(function (z) { proJz[z] = (proJz[z] || 0) + 1; });
@@ -745,7 +745,7 @@
       else if (f === 'sorig') SUCH.orig = !SUCH.orig;
       else if (f === 'sreset') { SUCH.jz = 0; SUCH.land = ''; SUCH.orig = false; }
       else if (f === 'smehr') { SUCH.max += 60; }
-      if (f.charAt(0) === 's' && f !== 'sland' || f === 'sland') { if (f !== 'smehr') SUCH.max = 60; zeichneSuche(); return; }
+      if (f.charAt(0) === 's') { if (f !== 'smehr') SUCH.max = 60; zeichneSuche(); return; }
       var jz = LISTE.jz, fl = FILTER[jz];
       if (!fl || !JZDATEN[jz]) return;
       if (f === 'jahr') fl.jahr = +v;
@@ -755,7 +755,8 @@
       zeichneFilter(jz); zeichneListe(jz);
       var fe = document.getElementById('filter');
       if (fe) {
-        var oben = fe.getBoundingClientRect().top + window.pageYOffset - 57;
+        var lei = document.querySelector('.leiste');
+        var oben = fe.getBoundingClientRect().top + window.pageYOffset - (lei ? lei.offsetHeight : 0);
         if (window.pageYOffset > oben) window.scrollTo(0, oben);
       }
     }

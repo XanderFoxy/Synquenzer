@@ -7,3 +7,4 @@
 - [ ] elohim_allah.json schreiben
 - [ ] JSON pruefen
 Naechster Schritt: JSON in Bausteinen schreiben: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/religion/v2/dossiers-1-5/_bau_elohim/teil_*.py -> elohim_allah.json
+- [x] teil1.py/teil1.json (Abschnitte 1-6) fertig

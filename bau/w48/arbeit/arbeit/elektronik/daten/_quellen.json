@@ -1,0 +1,482 @@
+{
+ "sam-tshoot": {
+  "titel": "Troubleshooting and Repair of Consumer Electronics Equipment (Sci.Electronics.Repair FAQ)",
+  "url": "https://repairfaq.org/sam/tshoot.htm",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "sam-safety": {
+  "titel": "Safety Guidelines for High Voltage and/or Line Powered Equipment",
+  "url": "https://repairfaq.org/sam/safety.htm",
+  "art": "Sicherheit",
+  "sprache": "en"
+ },
+ "sam-smps": {
+  "titel": "Notes on the Troubleshooting and Repair of Small Switchmode Power Supplies",
+  "url": "https://repairfaq.org/sam/smpsfaq.htm",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "sam-audio": {
+  "titel": "Notes on the Troubleshooting and Repair of Audio Equipment",
+  "url": "https://repairfaq.org/sam/audiofaq.htm",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "sam-briefs": {
+  "titel": "Sam's Repair Briefs (Fallbeispiele)",
+  "url": "https://www.repairfaq.org/sam/rball.htm",
+  "art": "Fallbeispiele",
+  "sprache": "en"
+ },
+ "ada-solder": {
+  "titel": "Adafruit Guide to Excellent Soldering: Common Problems",
+  "url": "https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "ada-toolkit": {
+  "titel": "Ladyada's Toolkit (Werkzeugliste)",
+  "url": "https://learn.adafruit.com/ladyadas-toolkit",
+  "art": "Werkzeug",
+  "sprache": "en"
+ },
+ "ifixit-solder": {
+  "titel": "Buyer's Guide: What Soldering Setup Do You Actually Need?",
+  "url": "https://www.ifixit.com/News/117404/buyers-guide-what-soldering-setup-do-you-actually-need",
+  "art": "Werkzeug",
+  "sprache": "en"
+ },
+ "we-sn008": {
+  "titel": "Würth Elektronik SN008: Expected lifetime of aluminum electrolytic capacitors",
+  "url": "https://www.we-online.com/components/media/o173043v410%20SN008a%20EN.pdf",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "rohm-elko": {
+  "titel": "ROHM TechWeb: Lebensdauer von Elektrolytkondensatoren (Arrhenius, 10-Grad-Regel)",
+  "url": "https://techweb.rohm.com/?p=3177",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "adi-elko": {
+  "titel": "Analog Devices: Ensure Long Lifetimes from Electrolytic Capacitors",
+  "url": "https://www.analog.com/en/technical-articles/ensure-long-lifetimes-from-electrolytic-capacitors-a-case-study-in-led-light-bulbs.html",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "wiki-esr": {
+  "titel": "Wikipedia: ESR meter",
+  "url": "https://en.wikipedia.org/wiki/ESR_meter",
+  "art": "Nachschlagewerk",
+  "sprache": "en"
+ },
+ "mc-esr": {
+  "titel": "mikrocontroller.net Forum: Kondensatoren prüfen – ESR?",
+  "url": "https://www.mikrocontroller.net/topic/319559",
+  "art": "Forum",
+  "sprache": "de"
+ },
+ "sos-batt": {
+  "titel": "Sound On Sound: Avoiding Equipment Battery Failure",
+  "url": "https://www.soundonsound.com/sound-advice/avoiding-equipment-battery-failure",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "attack-batt": {
+  "titel": "Attack Magazine: Changing the internal battery in vintage gear",
+  "url": "https://www.attackmagazine.com/technique/hardware-focus/changing-the-internal-battery-in-vintage-gear/",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "k2600-batt": {
+  "titel": "Bedienungsanleitung eines Workstation-Synthesizers: Battery Replacement (CR2032)",
+  "url": "https://www.manualslib.com/manual/288851/Kurzweil-K2600.html?page=76",
+  "art": "Handbuch",
+  "sprache": "en"
+ },
+ "eev-nicd": {
+  "titel": "EEVblog Forum: Corrosion removal – board with leaky NiCd battery",
+  "url": "https://www.eevblog.com/forum/repair/corrosion-removal-motherboard-with-leaky-nicd-battery",
+  "art": "Forum",
+  "sprache": "en"
+ },
+ "wiki-leak": {
+  "titel": "Wikipedia: Battery leakage",
+  "url": "https://en.wikipedia.org/wiki/Battery_leakage",
+  "art": "Nachschlagewerk",
+  "sprache": "en"
+ },
+ "sandman-rubber": {
+  "titel": "Sandman Knowledgebase: Rubber button repair",
+  "url": "https://www.sandman.com/rubberb.html",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "had-graphite": {
+  "titel": "Hackaday: Fix that old remote with graphite",
+  "url": "https://hackaday.com/2024/11/01/fix-that-old-remote-with-graphite",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "kit-keypad": {
+  "titel": "Produktblatt: Reparatursatz für Leitgummi-Tastenkontakte",
+  "url": "https://www.pemro.com/product/details/CHM-1191",
+  "art": "Produktinfo",
+  "sprache": "en"
+ },
+ "mc-folie": {
+  "titel": "mikrocontroller.net Forum: Folientastatur wiederbeleben",
+  "url": "https://www.mikrocontroller.net/topic/526769",
+  "art": "Forum",
+  "sprache": "de"
+ },
+ "syntaur-vel": {
+  "titel": "Syntaur Blog: Anschlagdynamik, zwei Kontakte je Taste, Kontaktleisten",
+  "url": "https://syntaur.com/blog/?m=202209",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "crumar-key": {
+  "titel": "Hersteller-Wissensdatenbank: One key is not working – strange velocity behaviour",
+  "url": "https://lnx.crumar.it/help/knowledgebase.php?article=37",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "d50-key": {
+  "titel": "MATRIXSYNTH: Reinigung der Tastenkontakte eines 80er-Synthesizers",
+  "url": "https://www.matrixsynth.com/2011/10/roland-d-50-key-contact.html",
+  "art": "Fallbeispiel",
+  "sprache": "en"
+ },
+ "mr-pots": {
+  "titel": "MusicRadar: How to fix crackly pots and faders",
+  "url": "https://www.musicradar.com/tuition/tech/how-to-fix-crackly-pots-and-faders-on-synths-and-mixers",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "had-pots": {
+  "titel": "Hackaday: Potentiometer cleaning showdown (Vergleich der Reinigungsmethoden)",
+  "url": "https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "sos-pots": {
+  "titel": "Sound On Sound: What product should I use to clean pots?",
+  "url": "https://www.soundonsound.com/sound-advice/q-what-product-should-use-clean-pots-my-gear",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "had-flex": {
+  "titel": "Hackaday: Repairing flex circuits by accident",
+  "url": "https://hackaday.com/2016/12/22/repairing-flex-circuits-by-accident",
+  "art": "Fallbeispiel",
+  "sprache": "en"
+ },
+ "had-ribbon": {
+  "titel": "Hackaday: Ribbon cable repair",
+  "url": "https://hackaday.com/2024/05/21/ribbon-cable-repair-saves-touch-id",
+  "art": "Fallbeispiel",
+  "sprache": "en"
+ },
+ "softsolder-flex": {
+  "titel": "Softsolder: Flex cable fix an einer Falttastatur",
+  "url": "https://softsolder.com/2021/09/08/1-by-one-folding-bluetooth-keyboard-flex-cable-fix",
+  "art": "Fallbeispiel",
+  "sprache": "en"
+ },
+ "ti-ccfl-led": {
+  "titel": "TI/National Reference Design RD-169: CCFL-Hintergrundlicht durch LED ersetzen",
+  "url": "https://www.ti.com/lit/pdf/snvu115",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "adi-dn1004": {
+  "titel": "Analog Devices Design Note 1004: Backlighting, Leerlaufspannung bis 700 Veff",
+  "url": "https://www.analog.com/en/resources/design-notes/led-alternative-for-backlighting-handheld-displays.html",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "mc-backlight": {
+  "titel": "mikrocontroller.net Forum: LCD-Hintergrundbeleuchtung defekt",
+  "url": "https://www.mikrocontroller.net/topic/351040",
+  "art": "Forum",
+  "sprache": "de"
+ },
+ "midibox-lcd": {
+  "titel": "MIDIbox Wiki: Troubleshooting LCD displays (Kontrastspannung)",
+  "url": "https://midibox.org/dokuwiki/offline/troubleshooting_lcd_displays.html",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "qy20-vee": {
+  "titel": "False Electronics Blog: Kontrastspannung eines Kleinsequenzers zu niedrig – repariert",
+  "url": "https://falseelectronics.blogspot.com/2019/03/yamaha-qy20.html",
+  "art": "Fallbeispiel",
+  "sprache": "en"
+ },
+ "eda-lcd": {
+  "titel": "EDAboard: Neues LCD mit gleichem Controller an altem Gerät – Spannungspegel",
+  "url": "https://www.edaboard.com/threads/matching-problem-in-a-new-lcd-t6963-an-old-lcd-sanyo-lc7981.251160/",
+  "art": "Forum",
+  "sprache": "en"
+ },
+ "focus-lcd": {
+  "titel": "Focus LCDs: Compatible Graphic Display Controllers – are firmware changes needed?",
+  "url": "https://focuslcds.com/journals/compatible-graphic-display-controllers-are-firmware-changes-still-needed/",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "cfz-lcd": {
+  "titel": "Crystalfontz Blog: Are these displays compatible?",
+  "url": "https://www.crystalfontz.com/blog/are-these-displays-compatible/",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "dm-lcd": {
+  "titel": "DisplayModule: Pin-kompatiblen Ersatz für ein abgekündigtes LCD finden",
+  "url": "https://www.displaymodule.com/blogs/knowledge/how-to-find-a-pin-compatible-replacement-for-a-discontinued-lcd-module",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "mc-lcd-ersatz": {
+  "titel": "mikrocontroller.net Forum: Das richtige LCD als Ersatzteil gesucht",
+  "url": "https://www.mikrocontroller.net/topic/250371",
+  "art": "Forum",
+  "sprache": "de"
+ },
+ "ff-github": {
+  "titel": "FlashFloppy: offene Firmware für USB-Floppy-Emulatoren",
+  "url": "https://github.com/keirf/FlashFloppy",
+  "art": "Projektseite",
+  "sprache": "en"
+ },
+ "ff-qd": {
+  "titel": "FlashFloppy Wiki: Quick Disk (2,8-Zoll-Laufwerke in 80er-Synthesizern)",
+  "url": "https://github.com/keirf/FlashFloppy/wiki/Quick-Disk",
+  "art": "Projektseite",
+  "sprache": "en"
+ },
+ "piscsi-sampler": {
+  "titel": "PiSCSI Wiki: SCSI-Emulation für Hardware-Sampler",
+  "url": "https://github.com/PiSCSI/piscsi/wiki/PiSCSI-for-Hardware-Samplers",
+  "art": "Projektseite",
+  "sprache": "en"
+ },
+ "ibm-fdd": {
+  "titel": "IBM Support: Troubleshooting diskette drive (FDD) issues",
+  "url": "https://www.ibm.com/support/pages/troubleshooting-diskette-drive-fdd-issues",
+  "art": "Herstellerdokument",
+  "sprache": "en"
+ },
+ "ch-fdd": {
+  "titel": "Computer Hope: How to troubleshoot floppy disk drive issues",
+  "url": "https://computerhope.com/issues/ch000277.htm",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "ym-fdd": {
+  "titel": "Musiker-Forum: Laufwerksriemen, Rollen und Führungen reinigen",
+  "url": "https://yamahamusicians.com/forum/viewtopic.php?p=14808",
+  "art": "Forum",
+  "sprache": "en"
+ },
+ "llama-eprom": {
+  "titel": "Backing Up Synth and Sampler EPROMs",
+  "url": "https://llamamusic.com/docs/synth_binaries/EPROM_how_to.html",
+  "art": "Anleitung",
+  "sprache": "en"
+ },
+ "llama-bin": {
+  "titel": "Synth & Sampler Firmware Archiv (Hinweise zur Datenhaltbarkeit von EPROMs)",
+  "url": "https://llamamusic.com/docs/synth_binaries/synth_binaries.html",
+  "art": "Archiv",
+  "sprache": "en"
+ },
+ "had-rom": {
+  "titel": "Hackaday: Dumping synth ROMs and avoiding bitrot",
+  "url": "https://hackaday.com/2017/06/21/dumping-synth-roms-and-avoiding-bitrot",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "minipro": {
+  "titel": "minipro: freie Software für Universal-Programmiergeräte (Handbuchseite)",
+  "url": "https://www.mankier.com/1/minipro",
+  "art": "Software",
+  "sprache": "en"
+ },
+ "redip-sid": {
+  "titel": "reDIP SID: offener, pinkompatibler FPGA-Ersatz für einen Soundchip",
+  "url": "https://github.com/daglem/reDIP-SID",
+  "art": "Projektseite",
+  "sprache": "en"
+ },
+ "fm-fpga": {
+  "titel": "Hackster: FM-Soundchip der 80er im FPGA nachgebaut",
+  "url": "https://www.hackster.io/news/jaroslav-sykora-builds-a-modern-equivalent-to-yamaha-s-classic-ym2151-synth-from-an-ice40-fpga-af4ea3706c80",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "midibox-fpgasid": {
+  "titel": "MIDIbox Forum: FPGA-Soundchip-Projekt (Einbau braucht Zusatzdrähte)",
+  "url": "https://forum.midibox.org/t/the-fpgasid-project/19784",
+  "art": "Forum",
+  "sprache": "en"
+ },
+ "kicad": {
+  "titel": "KiCad: freie Software für Schaltpläne und Platinen",
+  "url": "https://www.kicad.org",
+  "art": "Software",
+  "sprache": "en"
+ },
+ "kicad-re": {
+  "titel": "KiCad Forum: Reverse engineering eines Projekts aus Gerber-Dateien",
+  "url": "https://forum.kicad.info/t/reverse-engineering-kicad-project-from-gerber-files/30903/1",
+  "art": "Forum",
+  "sprache": "en"
+ },
+ "cadence-old": {
+  "titel": "Cadence Blog: Can you recreate design files from an old PCB?",
+  "url": "https://resources.pcb.cadence.com/blog/can-you-recreate-design-files-from-an-old-pcb",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "print-knob": {
+  "titel": "Printables: Drehknopf für Potentiometer (Harz- vs. Filamentdruck)",
+  "url": "https://www.printables.com/model/608618-rotary-electronic-control-potentiometer-knob",
+  "art": "Modell",
+  "sprache": "en"
+ },
+ "had-knobs": {
+  "titel": "Hackaday: Old knobs with a cast of thousands (Abformen mit Silikon und Harz)",
+  "url": "https://hackaday.com/2024/06/05/old-knobs-with-a-cast-of-thousands",
+  "art": "Fallbeispiel",
+  "sprache": "en"
+ },
+ "sonic-knobs": {
+  "titel": "Sonic State: Handgefertigte Knöpfe mit Metalleinsatz",
+  "url": "https://sonicstate.com/news/2026/11/18/knob-knobs-artisinal-knobs-for-your-gear/",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "fluke-cat": {
+  "titel": "Guide to digital multimeter safety (CAT-Kategorien)",
+  "url": "https://www.fluke.com/en-us/learn/blog/safety/multimeter-guide",
+  "art": "Sicherheit",
+  "sprache": "en"
+ },
+ "en-cat": {
+  "titel": "Electronics Notes: DMM CAT III / CAT IV safety ratings",
+  "url": "https://www.electronics-notes.com/articles/test-methods/meters/dmm-catIII-catIV-safety-ratings.php",
+  "art": "Sicherheit",
+  "sprache": "en"
+ },
+ "desco-esd": {
+  "titel": "ESD-Hersteller FAQ: Wozu der 1-Megaohm-Widerstand im Erdungsarmband?",
+  "url": "https://emit.descoindustries.com/QuestionsAndAnswers/ShowQuestion.aspx?i=125",
+  "art": "Sicherheit",
+  "sprache": "en"
+ },
+ "vgl-loet": {
+  "titel": "Vergleichsportal: Lötstationen – Preisklassen",
+  "url": "https://www.vergleich.org/loetstation/",
+  "art": "Preisübersicht",
+  "sprache": "de"
+ },
+ "syntaur-co": {
+  "titel": "Ersatzteilhändler für Keyboards und Synthesizer (USA): Firmenseite",
+  "url": "https://syntaur.com/company.html",
+  "art": "Händler",
+  "sprache": "en"
+ },
+ "ifixit-synth": {
+  "titel": "iFixit: Ersatzteile Synthesizer",
+  "url": "https://www.ifixit.com/Parts/Synthesizers",
+  "art": "Händler",
+  "sprache": "en"
+ },
+ "sos-restore": {
+  "titel": "Sound On Sound: Restoring analogue synthesizers",
+  "url": "https://www.soundonsound.com/techniques/restoring-analogue-synthesizers",
+  "art": "Fachartikel",
+  "sprache": "en"
+ },
+ "rep-ini": {
+  "titel": "Netzwerk Reparatur-Initiativen: Karte und Termine (Deutschland)",
+  "url": "https://www.reparatur-initiativen.de",
+  "art": "Verzeichnis",
+  "sprache": "de"
+ },
+ "rc-int": {
+  "titel": "Repair Café International: Repair-Cafés finden",
+  "url": "https://www.repaircafe.org/de/",
+  "art": "Verzeichnis",
+  "sprache": "de"
+ },
+ "vz-rc": {
+  "titel": "Verbraucherzentrale: Repair-Cafés – reparieren statt wegwerfen",
+  "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/repaircafes-reparieren-statt-wegwerfen-8208",
+  "art": "Verbraucherinfo",
+  "sprache": "de"
+ },
+ "eu-r2r": {
+  "titel": "EU-Kommission: Richtlinie (EU) 2024/1799 über die Reparatur von Waren",
+  "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en",
+  "art": "Recht",
+  "sprache": "en"
+ },
+ "ihk-r2r": {
+  "titel": "IHK Frankfurt: Recht auf Reparatur – neue Pflichten",
+  "url": "https://www.frankfurt-main.ihk.de/recht/uebersicht-alle-rechtsthemen/vertragsrecht-und-e-commerce-recht/uebersicht/recht-auf-reparatur-7110642",
+  "art": "Recht",
+  "sprache": "de"
+ },
+ "urhg-53": {
+  "titel": "§ 53 UrhG: Vervielfältigungen zum privaten und sonstigen eigenen Gebrauch",
+  "url": "https://www.gesetze-im-internet.de/urhg/__53.html",
+  "art": "Gesetz",
+  "sprache": "de"
+ },
+ "urhg-69d": {
+  "titel": "§ 69d UrhG: Ausnahmen von zustimmungsbedürftigen Handlungen (Sicherungskopie)",
+  "url": "https://www.gesetze-im-internet.de/urhg/__69d.html",
+  "art": "Gesetz",
+  "sprache": "de"
+ },
+ "rtc-manual": {
+  "titel": "Retro Tech Collection Wiki: Umgang mit Handbüchern und Urheberrecht",
+  "url": "https://wiki.retrotechcollection.com/RTC:MANUAL",
+  "art": "Nachschlagewerk",
+  "sprache": "en"
+ },
+ "ym-manuals": {
+  "titel": "Beispiel für eine Hersteller-Handbuchbibliothek (Bedienungsanleitungen zum Herunterladen)",
+  "url": "https://usa.yamaha.com/support/manuals/index.html",
+  "art": "Hersteller",
+  "sprache": "en"
+ },
+ "uba-batt": {
+  "titel": "Umweltbundesamt: Batterien und Akkus richtig entsorgen",
+  "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/batterien-akkus",
+  "art": "Behörde",
+  "sprache": "de"
+ },
+ "uba-elektro": {
+  "titel": "Umweltbundesamt: Alte Elektrogeräte richtig entsorgen",
+  "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen",
+  "art": "Behörde",
+  "sprache": "de"
+ },
+ "mc-forum": {
+  "titel": "mikrocontroller.net: deutschsprachiges Elektronik-Forum",
+  "url": "https://www.mikrocontroller.net/",
+  "art": "Forum",
+  "sprache": "de"
+ },
+ "eev-repair": {
+  "titel": "EEVblog Forum: Bereich Repair",
+  "url": "https://www.eevblog.com/forum/repair/",
+  "art": "Forum",
+  "sprache": "en"
+ }
+}

@@ -258,6 +258,8 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
 .ergebnis-zeile { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 0 4px; font-size: 13.5px; color: var(--mute); }
 .ergebnis-zeile button { background: none; border: 0; text-decoration: underline; min-height: 44px; padding: 0 4px; color: var(--ink); }
 
+#such-filter { top: var(--st); }
+
 /* ---- Liste & Karten ---- */
 .liste { display: grid; grid-template-columns: 1fr; gap: 14px; padding-top: 6px; }
 .jahr-trenner { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; margin: 14px 0 0; }
@@ -363,7 +365,7 @@ main { outline: none; padding-bottom: calc(28px + var(--sb)); }
 .leer b { display: block; color: var(--ink); font-size: 18px; margin-bottom: 6px; }
 .leer button { margin-top: 14px; }
 .lade { display: grid; place-items: center; padding: 60px 0; color: var(--mute); }
-.lade .platte { font-size: 54px; color: #111; animation: dreh 1.6s linear infinite; }
+.lade .platte { font-size: 54px; color: var(--ink); opacity: .85; animation: dreh 1.6s linear infinite; }
 @keyframes dreh { to { transform: rotate(360deg); } }
 
 /* ---- Suchtreffer ---- */

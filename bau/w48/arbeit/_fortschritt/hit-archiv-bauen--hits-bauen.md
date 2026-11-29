@@ -26,3 +26,7 @@ Stand: Start 29.11.2026
 - Sheet fuer Liedkarte aus Suche/Deep-Link (#/lied/<id>)
 ## Naechster Schritt
 - app.js (Router, Karten, Filter, Suche, Merkliste, Info, SW-Registrierung), dann sw.js, manifest, icons
+## Schritt 3 erledigt: app.js, sw.js (VERSION hit-archiv-1), manifest.webmanifest, icon.svg, icon-180/192/512.png
+- Icons: hits-bau/icon-voll.svg + hits-bau/icons.js (Playwright rendert PNGs), danach PIL-Quantisierung
+## Naechster Schritt
+- Playwright-Test hits-bau/test.js (428x926, 926x428, 760x1000), Fotos ansehen, Fehler beheben

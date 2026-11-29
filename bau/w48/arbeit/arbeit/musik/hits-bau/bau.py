@@ -350,8 +350,8 @@ def main():
     idx = []
     for key in reihen:
         d = alle[key]
-        jzs = sorted({jahrzehnt(j) // 10 % 100 if False else jahrzehnt(j) for j in d['jj']})
-        idx.append([d['id'], d['t'], d['a'], d['j'], jzs, ''.join(l[0] for l in d['ld']) if False else ','.join(d['ld']), d['bp'] or 0, d['cov']])
+        jzs = sorted({jahrzehnt(j) for j in d['jj']})
+        idx.append([d['id'], d['t'], d['a'], d['j'], jzs, ','.join(d['ld']), d['bp'] or 0, d['cov']])
     with open(os.path.join(ZIEL, 'suche.json'), 'w', encoding='utf-8') as fh:
         json.dump(idx, fh, ensure_ascii=False, separators=(',', ':'))
     meta['suche_bytes'] = os.path.getsize(os.path.join(ZIEL, 'suche.json'))

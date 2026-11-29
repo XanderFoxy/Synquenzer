@@ -33,3 +33,4 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 ## Plan geändert (Kommer): Option P = Kommer bleibt gral in PRAXIS/geld-finanzen; sachbuch/geld-anlegen gral := Tenhagen Finanztip-Buch (Berlin 2017, ISBN 978-3-430-20231-2, aus eigenem Geheimtipp hochgestuft); sachbuch geheimtipp := Kommer 'Souverän investieren für Einsteiger' (3. Aufl. Campus 2024, ISBN 978-3-593-51868-8). Keine Kette über Dateien.
 - Originale gesichert: notizen/zusammen/original/
 - Patch-Skripte: notizen/zusammen/p1_dubletten.py, p2_korrekturen.py, p3_streitpunkte.py, p4_verweise.py, lauf.py (alle idempotent, arbeiten auf daten/buecher-*.json)
+- ERLEDIGT: p1_dubletten.py (5 Kollisionen), p2_korrekturen.py (Anna K., Roter Kammer, Carson, Levi, GTD, Erdsee) geschrieben. Nächster: p3_streitpunkte.py, p4_verweise.py, lauf.py, dann index.

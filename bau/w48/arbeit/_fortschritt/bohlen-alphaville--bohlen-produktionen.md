@@ -22,3 +22,6 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 - werkzeug/parse_alben.py -> teil-alben.json (erste Fassung; Chartregex muss Jahrescharts überspringen, Feldnamen Künstler/Jahr ergänzen)
 - Idee: Mitautoren aus Titellisten der Albumartikel ziehen (z. B. Berg-Alben: Bohlen, Andrea Berg, Oliver Lukas)
 - Nächster Schritt: Backlinks mit blredirect=1 (Weiterleitungen), Albumparser v2, Mitautoren-Extraktor
+## Stand 5
+- roh/interpreten-artikel.json (54 Interpretenartikel), roh/interpreten-bohlen-zeilen.txt (Belegsätze für Alben: Al Martino The Voice to Your Heart 1993, Roy Black Rosenzeit 1991, Wildecker Kuschelzeit 1995, Semino Rossi Symphonie des Lebens 2013, Prince Damien Glücksmomente 2016, Tyler 3 Alben, Negroni Crazy 2012 ...)
+- Nächster Schritt: werkzeug/merge.py (Lieder aus Liste + Charts + Mitautoren aus Titellisten) und werkzeug/alben.py (handverlesene Albenliste)
