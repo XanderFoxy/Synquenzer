@@ -419,7 +419,7 @@ function oNavFit(box,tabs,nav,again){
 if(!box||!tabs||!nav)return;
 const go=()=>{try{if(!box.isConnected)return;const br=box.getBoundingClientRect();if(!br.width){if(!again)requestAnimationFrame(()=>oNavFit(box,tabs,nav,1));return;}
 const over=()=>[...tabs.querySelectorAll('.tab')].some(t=>t.scrollWidth>t.clientWidth+.5||t.getBoundingClientRect().right>br.right+.5);
-if(!over())return;for(const a of nav.querySelectorAll('.mkar'))a.style.display='none';if(over())nav.style.display='none';}catch(e){}};
+if(!over())return;for(const a of nav.querySelectorAll('.mkar'))a.style.display='none';if(!over())return;for(const t of tabs.querySelectorAll('.tab'))t.style.fontSize='10px';if(over())nav.style.display='none';}catch(e){}};
 if(again)go();else requestAnimationFrame(go);
 }
 function oRebuild(){if(P.pg&&P.pg.isConnected&&P.tab==='orig')build(P.pg,P.i);}

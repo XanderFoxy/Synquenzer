@@ -190,6 +190,11 @@ async function lauf(browser, name, vp) {
   await page.locator('#zr-pruefen').tap();
   await page.waitForSelector('.ergebnis');
   ok(await page.locator('.zr-karte small:not([hidden])').count() === 6, 'Zeitreise: Prüfen zeigt Jahre');
+  if (name === 'hochkant') {
+    // Nach dem Prüfen: Countdown, dann von selbst neue Runde (höchstens 6,5 s)
+    await page.waitForSelector('#zr-pruefen', { timeout: 8000 });
+    ok(await page.locator('.zr-karte small:not([hidden])').count() === 0, 'Zeitreise: neue Runde startet von selbst');
+  }
 
   // Karteikarten
   await geh('#/karten/merk');

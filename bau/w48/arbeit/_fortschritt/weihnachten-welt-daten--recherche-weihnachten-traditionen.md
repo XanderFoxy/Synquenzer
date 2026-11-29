@@ -13,5 +13,8 @@ Bausteine (Zwischenstände): /…/scratchpad/arbeit/musik/weihnachten-welt-baust
 - laender-3.json fertig (14: US CA MX VE CO BR AR ET EG PH JP KR IN AU) → zusammen 34 Länder
 - dazu.json fertig (21 Themen)
 
+- ZUSAMMENGEFÜHRT: arbeit/musik/daten/weihnachten-welt.json (9 Ursprünge, 34 Länder, 21 Was-dazugehört, 197 Quellen, Adventssonntage 2026–2028), python3-geprüft (Pflichtfelder, ISO eindeutig, 3–5 Sätze, keine Markennamen außer Feld nur_intern)
+- Skript: arbeit/musik/weihnachten-welt-bausteine/zusammenfuehren.py (Wikipedia-Weiterleitungen → kanonische URLs aus canon.tsv)
+
 ## Nächster Schritt
-- dazu.json (was_dazugehoert), dann Kanonische URLs prüfen (manche Christmas_in_X leiten auf Observance_of_Christmas_by_country um), Markennamen aus Texten (Coca-Cola → nur_intern), zusammenführen + python3-Prüfung
+- FERTIG. Nur noch Bericht an Hauptsitzung.

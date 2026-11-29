@@ -24,3 +24,7 @@ Ziel: arbeit/gral/daten/musik-software.json (>=8 Kategorien)
 - Pigments 6 (Jan 2025): 199 EUR (oft 99 im Angebot), 2 Engines je aus Wavetable/VA/Granular/Sample/Harmonic/Modal + Vocoder; MusicRadar "Vielseitigkeit über jedem anderen Synth"; evtl. Pigments 7 -> prüfen
 - Frei: Vital (Basic gratis, Pro ~80$) vs Surge XT (GPL3, kein Bezahl-Tier) – BPB 2026 Surge XT beste freie; Dubspot Okt 2026 Vital
 - Melodyne 5: essential 99 $, assistant ?, editor 499 $, studio 849 $ (Celemony-Shop); alle gleiche Algorithmen; Melodyne 6 unbekannt
+- Pigments 7 erschien 16.12.2025 (199 $, reaktive Play-Seite, neue Filter, Corroder FX), Gratis-Update; jährlicher Rhythmus -> Pigments 8 evtl. Dez 2026
+- Melodyne 5 assistant 249 $ (UVP 299), ~241 EUR Händler
+- iOS: Minimoog Model D ~14,99 $ (AUv3), Animoog Z gratis + Freischaltung (~9,99-19,99 $), Drambo 24,99 $ (Octatrack-artig, Wavetable-IAP), Synth One + Synth One J6 gratis (AudioKit), Battalion iOS Juni 2025, Nave 19,99 $
+- Cubasis 3: ~49,99 $ (oft 50% Rabatt), unbegrenzte Spuren, LE gratis; iPhone+iPad

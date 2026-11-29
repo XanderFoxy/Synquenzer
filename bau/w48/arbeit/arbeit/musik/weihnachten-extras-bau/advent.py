@@ -5,7 +5,7 @@ def add(tag,art,titel,inhalt,quelle=None,**k):
     d=dict(tag=tag,datum=str(dt.date(2026,12,tag)),art=art,titel=titel,inhalt=inhalt,quelle=quelle); d.update(k); T.append(d)
 
 add(1,"wissen","Wie der Adventskalender entstand",
- "Früher malten Familien 24 Kreidestriche an Wand oder Tür, und die Kinder durften jeden Tag einen wegwischen. Ein erster selbstgebastelter Kalender wird um 1851 vermutet. 1903 brachte der Münchner Verleger Gerhard Lang einen gedruckten Kalender heraus („Im Lande des Christkinds“) – Türchen zum Aufklappen setzten sich erst um 1950 richtig durch.",
+ "Früher malten Familien 24 Kreidestriche an Wand oder Tür, und die Kinder durften jeden Tag einen wegwischen. Ein erster selbstgebastelter Kalender wird um 1851 vermutet. 1903 brachte der Münchner Verleger Gerhard Lang einen gedruckten Kalender heraus („Im Lande des Christkinds“) Um 1950 hatten Kalender mit Türchen zum Aufklappen die älteren Abreißkalender weitgehend verdrängt.",
  WP+"Adventskalender")
 add(2,"gedicht","Die Tanne im Winterwald",
  "Rilke beschreibt eine Tanne, die schon ahnt, dass sie bald ein leuchtender Weihnachtsbaum wird. Acht Zeilen – perfekt zum Auswendiglernen bis Heiligabend.",
@@ -38,8 +38,8 @@ add(11,"gedicht","Ein Abendspaziergang durch die Stadt",
  "Eichendorff geht durch die festlich erleuchteten Gassen und dann hinaus ins verschneite Feld. Tipp: Das Gedicht laut lesen, während draußen die Lichter angehen.",
  None, verweis="g-eichendorff-weihnachten")
 add(12,"raetsel","Drei Winter-Rätsel",
- "1) Ich trage Nadeln, doch ich nähe nicht; im Dezember trag ich Kugeln und Licht. – 2) Ich komme ohne Schlüssel durchs Schlüsselloch, ich male Blumen an das Fenster und bin morgens wieder fort. – 3) Ich werde jeden Tag kleiner, wenn du mich feierst, und am Heiligen Abend bin ich ganz verschwunden.",
- None, loesung=["Der Tannenbaum","Der Frost (Eisblumen)","Die Zahl der Türchen bis Weihnachten"])
+ "1) Ich trage Nadeln, doch ich nähe nicht; im Dezember trag ich Kugeln und Licht. – 2) Ich male Blumen an dein Fenster und brauche keinen Pinsel; scheint die Sonne, sind sie fort. – 3) Ich habe 24 Türen, aber kein Haus. Jeden Tag geht eine auf – und hinter der letzten wartet Weihnachten.",
+ None, loesung=["Der Tannenbaum","Der Frost (Eisblumen)","Der Adventskalender"])
 add(13,"tradition","3. Advent: Luciafest",
  "Heute brennt die dritte Kerze, und in Schweden ist Luciatag. Ein Mädchen im weißen Kleid mit rotem Band und einem Kranz aus Kerzen im Haar führt einen Lichterzug an, alle singen „Sankta Lucia“. Nach dem alten julianischen Kalender war der 13. Dezember einmal die längste Nacht des Jahres – deshalb das viele Licht.",
  EN+"Saint_Lucy's_Day", advent_sonntag=3, lied_titel="Sankta Lucia")
