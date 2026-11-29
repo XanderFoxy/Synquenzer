@@ -1,6 +1,7 @@
 // Elektronik-Werkstatt – Multimeter-Simulator: Drehschalter, Buchsen, Messspitzen; realistische Anzeigen, OL und Warnungen.
 import { icon, ledG, batterieG, widerstandG, GLOW_DEF, lampeG } from './grafik.js';
-import { de, si } from './uebungen.js';
+import { de } from './uebungen.js';
+const f2 = (v) => Number(v).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 const POS = [
   { k: 'aus', l: 'AUS' }, { k: 'V=', l: 'V⎓' }, { k: 'V~', l: 'V∿' }, { k: 'Ω', l: 'Ω' }, { k: 'diode', l: '▷| ·))' }, { k: 'mA', l: 'mA' }, { k: 'A', l: '10A' }
@@ -16,7 +17,7 @@ function geraetSvg() {
   }).join('');
   const bu = BU.map((b) => `<g class="buchse ${b.k === 'COM' ? '' : 'tap'}" data-bu="${b.k}" ${b.k === 'COM' ? '' : 'tabindex="0" role="button"'} aria-label="Buchse ${b.l}"><circle cx="${b.x}" cy="292" r="22" fill="#0000"/><circle cx="${b.x}" cy="292" r="13" fill="#1b1b1b" stroke="#555" stroke-width="2"/><circle class="stecker" cx="${b.x}" cy="292" r="8" fill="${b.k === 'COM' ? '#111' : 'transparent'}" stroke="${b.k === 'COM' ? '#666' : 'none'}"/><text x="${b.x}" y="320" text-anchor="middle" class="t-xs" fill="#1d1d1d" font-weight="700">${b.l}</text></g>`).join('');
   return `<svg viewBox="0 0 220 330" class="mm"><rect x="4" y="4" width="212" height="322" rx="24" fill="#f2b632" stroke="#b07a10" stroke-width="3"/><rect x="14" y="14" width="192" height="302" rx="18" fill="#2b2f33"/>
-    <rect x="28" y="24" width="164" height="66" rx="6" fill="#b9cfa8"/><text class="anz" x="176" y="70" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="34" font-weight="700" fill="#1d2a1c"></text><text class="einh" x="178" y="84" text-anchor="end" class="t-xs" font-size="11" fill="#1d2a1c"></text><text class="modus" x="36" y="40" font-size="10" fill="#1d2a1c"></text>
+    <rect x="28" y="24" width="164" height="66" rx="6" fill="#b9cfa8"/><text class="anz" x="176" y="70" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="34" font-weight="700" fill="#1d2a1c"></text><text class="einh" x="178" y="84" text-anchor="end" font-size="11" fill="#1d2a1c"></text><text class="modus" x="36" y="40" font-size="10" fill="#1d2a1c"></text>
     <circle cx="${CX}" cy="${CY}" r="92" fill="#f2b632"/>${lab}<circle cx="${CX}" cy="${CY}" r="38" fill="#1b1b1b" stroke="#555" stroke-width="3"/>
     <g class="zeiger" style="transform-origin:${CX}px ${CY}px"><rect x="${CX - 5}" y="${CY - 36}" width="10" height="40" rx="4" fill="#d9d9d9"/></g>
     <rect x="14" y="262" width="192" height="60" fill="#f2b632"/>${bu}
@@ -91,14 +92,14 @@ export function multimeter(el, t, ctx) {
       const v = o.typ === 'batterie' ? (s.last ? o.last ?? o.leer : o.leer) : o.typ === 'punkte' ? o.punkte[s.punkt].v : 9.0;
       if (p === 'V=') {
         if (o.typ === 'batterie') s.gemessen.add(s.last ? 'last' : 'leer'); else if (o.typ === 'punkte') s.gemessen.add('p' + s.punkt);
-        return { anz: de(v, 2).replace(/^(\d)$/, '$1,00'), einh: 'V⎓', melde: o.typ === 'strom' ? 'Das ist die Batteriespannung, kein Strom. Strom misst man in der Lücke.' : 'Gemessen.', art: 'ok' };
+        return { anz: f2(v), einh: 'V⎓', melde: o.typ === 'strom' ? 'Das ist die Batteriespannung, kein Strom. Strom misst man in der Lücke.' : 'Gemessen.', art: 'ok' };
       }
       if (p === 'V~') return { anz: '0,02', einh: 'V∿', melde: 'Wechselspannungsbereich: Batterien liefern Gleichspannung. Stelle auf V mit gerader Linie.', art: 'warn' };
       if (p === 'Ω' || p === 'diode') return { anz: '- - - -', einh: p === 'Ω' ? 'Ω' : 'V', melde: 'Widerstand und Durchgang nie an einer Spannung messen: Die Anzeige stimmt nicht und das Messgerät wird belastet. Für Spannung: V.', art: 'warn' };
       return { anz: '0,00', einh: p, melde: 'Im Strombereich, aber die rote Leitung steckt in VΩ: kein Messweg. Und Achtung: Strom misst man nie direkt an einer Spannungsquelle.', art: 'warn' };
     }
     if (o.typ === 'widerstand') {
-      if (p === 'Ω') { if (s.rot !== 'VΩ') return { anz: 'OL', einh: 'Ω', melde: 'Für Widerstand gehört die rote Leitung in VΩ.', art: 'warn' }; s.gemessen.add('ok'); return { anz: si(o.ohm, '').trim(), einh: si(o.ohm, 'Ω').replace(/^[\d,]+\s/, ''), melde: 'Gemessen: Ringe gelb, violett, rot = 4,7 kΩ. Passt.', art: 'ok' }; }
+      if (p === 'Ω') { if (s.rot !== 'VΩ') return { anz: 'OL', einh: 'Ω', melde: 'Für Widerstand gehört die rote Leitung in VΩ.', art: 'warn' }; s.gemessen.add('ok'); return { anz: o.ohm >= 1000 ? f2(o.ohm / 1000) : f2(o.ohm), einh: o.ohm >= 1000 ? 'kΩ' : 'Ω', melde: 'Gemessen: Ringe gelb, violett, rot = 4,7 kΩ. Passt.', art: 'ok' }; }
       if (p === 'diode') return { anz: '2,1', einh: 'V', melde: 'Der Diodentest zeigt hier eine Spannung, aber keinen Widerstandswert. Stelle auf Ω.', art: 'warn' };
       return { anz: leerAnz[0], einh: leerAnz[1], melde: 'Ein ausgebauter Widerstand hat keine Spannung und keinen Strom. Für den Wert: Ω.', art: 'warn' };
     }
@@ -118,7 +119,7 @@ export function multimeter(el, t, ctx) {
     }
     if (o.typ === 'strom') {
       if (!s.offen) return { anz: leerAnz[0], einh: leerAnz[1], melde: 'Erst den Kreis auftrennen, dann das Messgerät in die Lücke setzen.', art: 'warn' };
-      if (stromPos && s.rot === (p === 'mA' ? 'mA' : 'A')) { s.gemessen.add('ok'); return p === 'mA' ? { anz: de(o.ma, 2), einh: 'mA', melde: 'Richtig: Der ganze Strom fließt durchs Messgerät. Die LED leuchtet.', art: 'ok' } : { anz: de(o.ma / 1000, 3), einh: 'A', melde: 'Stimmt, aber im 10-A-Bereich siehst du nur wenige Stellen. Für kleine Ströme: mA.', art: 'ok' }; }
+      if (stromPos && s.rot === (p === 'mA' ? 'mA' : 'A')) { s.gemessen.add('ok'); return p === 'mA' ? { anz: f2(o.ma), einh: 'mA', melde: 'Richtig: Der ganze Strom fließt durchs Messgerät. Die LED leuchtet.', art: 'ok' } : { anz: de(o.ma / 1000, 3), einh: 'A', melde: 'Stimmt, aber im 10-A-Bereich siehst du nur wenige Stellen. Für kleine Ströme: mA.', art: 'ok' }; }
       if (stromPos) return { anz: '0,00', einh: p, melde: `Rote Leitung in die ${p === 'mA' ? 'mA' : '10A'}-Buchse stecken.`, art: 'warn' };
       if (p === 'V=') return { anz: '8,9', einh: 'V⎓', melde: 'Im Spannungsbereich ist das Messgerät fast ein Isolator: Die LED geht aus. Für Strom: mA-Bereich und mA-Buchse.', art: 'warn' };
       return { anz: leerAnz[0], einh: leerAnz[1], melde: 'Falscher Bereich für Strom.', art: 'warn' };
@@ -179,9 +180,6 @@ export function multimeter(el, t, ctx) {
       zeichne();
     });
     O.querySelectorAll('[data-pk]').forEach((b) => b.onclick = () => { s.punkt = +b.dataset.pk; zeichne(); });
-    if (o.typ === 'strom' && s.sicherung === false && !O.querySelector('[data-sich]')) {
-      O.querySelector('.ak').insertAdjacentHTML('beforeend', `<button class="btn klein" data-sich>${icon('reparieren')} Sicherung tauschen</button>`);
-    }
     if (!s.sicherung && !O.querySelector('[data-sich]')) O.querySelector('.ak').insertAdjacentHTML('beforeend', `<button class="btn klein" data-sich>${icon('reparieren')} Sicherung tauschen</button>`);
     O.querySelector('[data-sich]')?.addEventListener('click', () => { s.sicherung = true; ctx.toast('Neue Sicherung eingesetzt (gleicher Wert!)'); zeichne(); });
     fertigPruefen();

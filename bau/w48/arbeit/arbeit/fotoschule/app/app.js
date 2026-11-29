@@ -167,7 +167,7 @@
       var tage = Math.floor((Date.now() - S.start()) / 864e5), heute = null;
       for (var i = 0; i < A.aufgaben.length; i++) { var c = A.aufgaben[(tage + i) % A.aufgaben.length]; if (!erl[c.id]) { heute = c; break; } }
       var gesamt = Object.keys(erl).filter(function (k) { return nach[k]; }).length;
-      var h = '<section class="buehne"><svg class="ring" viewBox="0 0 74 74" aria-hidden="true">' + ring(gesamt / A.aufgaben.length).replace(/^<svg[^>]*>|<\/svg>$/g, '') + '</svg>' +
+      var h = '<section class="buehne">' + ring(gesamt / A.aufgaben.length) +
         '<h1 class="mit-ring">Foto-Aufgaben</h1><p class="mit-ring">' + esc(A.meta.spielidee.split('.')[0]) + '. Jede klappt mit jedem Smartphone. ' + gesamt + ' von ' + A.aufgaben.length + ' erledigt.</p></section>';
       if (heute) h += '<h2 style="font-size:16px;margin:0 0 8px;color:var(--text2)">Heute dran</h2><div class="aufgaben" style="margin-bottom:18px">' + aufgabeKarte(heute, erl, titel, A, true) + '</div>';
       A.meta.stufen.forEach(function (s) {

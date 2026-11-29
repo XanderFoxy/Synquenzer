@@ -18,3 +18,5 @@ Werkzeug api.py (1 Anfrage/s, 429-Retry, Cache), Artikel-Titel je Gericht zuordn
 - [x] Suche fertig (suche2.json, suche3.json); neue Kandidaten in fotos-an/kandidaten_neu.txt; nächster: Metadaten holen (schritt2_info.py mit Dateinamen)
 - [x] Entscheidungen 0-99 fertig (urteile_vorlaeufig.md, Abschnitt "Nach Suche" überschreibt frühere). Kapana -> 'Roasting beef at Single Quoters in Windhoek "Kapana".jpg' genau; 69 -> Machboos (cropped).JPG aehnlich
 - NEU entdeckt: daten/neu/asien-sued-nahost.json fertig (06:23) mit 45 neuen Gerichten für Nahost-Länder -> ebenfalls bearbeiten (Index 100-144, fotos-an/gerichte_neu.json). daten/neu/bau-afrika.json/ (leer, läuft) am Ende nochmal prüfen.
+- [x] werkzeug/entscheidungen.py (0-99 endgültig) + werkzeug/bauen.py -> Zwischenstand arbeit/weltkueche/daten/fotos/afrika-nahost.json geschrieben (100: 77 genau, 11 aehnlich, 12 keins)
+- [~] werkzeug/neu_schritt.py läuft -> fotos-an/schritt1_neu.json, gerichte_neu.json (45 neue Nahost-Gerichte). Danach: Suchbegriffe englisch nachsuchen, Metadaten, entscheidungen_neu.py, bauen.py erneut
