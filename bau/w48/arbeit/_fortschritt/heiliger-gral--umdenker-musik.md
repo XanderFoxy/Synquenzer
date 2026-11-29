@@ -60,3 +60,4 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - Korg opsix: SoS Feb 2021, 799 $ Launch, Operator-Mixer, mk II ~686 $ (MusicTech: DX7 "programming nightmare")
 - [x] Recherche fertig (28 Kategorien geplant)
 - [x] Teil 1 (Kat. 1-10) geschrieben: arbeit/gral/notizen/umdenker_musik_teil1.py
+- [x] Teil 2 (Kat. 11-20) geschrieben: umdenker_musik_teil2.py; als naechstes Teil 3 (Atmos, Spleeter, djay, Kemper, Shazam, Spotify, Vocaloid, V-Drums) + bau.py
