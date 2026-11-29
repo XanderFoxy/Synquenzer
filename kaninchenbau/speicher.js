@@ -45,7 +45,7 @@ function normalLernen(z) {
     n.quiz = { ast: q.ast, stufe: q.stufe, ok: q.ok.map(Boolean).slice(0, 3), seiten: q.seiten.map((s) => (s ? 1 : 0)).slice(0, 3), offen: q.offen === 0 || q.offen === 1 ? q.offen : null };
   }
   const l = z.letztes;
-  if (l && istAst(l.ast) && [1, 2, 3].includes(l.stufe)) n.letztes = { ast: l.ast, stufe: l.stufe, richtig: l.richtig | 0, neu: !!l.neu, ersterMal: !!l.ersterMal, aufgenommen: !!l.aufgenommen };
+  if (l && istAst(l.ast) && [1, 2, 3].includes(l.stufe)) n.letztes = { ast: l.ast, stufe: l.stufe, richtig: l.richtig | 0, neu: !!l.neu, ersterMal: !!l.ersterMal, aufgenommen: !!l.aufgenommen, ...(Array.isArray(l.ok) && l.ok.length === 3 ? { ok: l.ok.map(Boolean) } : {}) };
   return n;
 }
 

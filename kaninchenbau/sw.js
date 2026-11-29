@@ -3,11 +3,11 @@
 // Beim Einrichten wird jede Datei gegen ihre Prüfsumme geprüft: liefert der Server (CDN-Cache) noch eine alte Datei,
 // scheitert die Einrichtung und die alte Fassung bleibt aktiv (nie halbe Fassungen). Die neue wird erst auf Knopfdruck
 // („Neue Fassung bereit – Jetzt laden“, Nachricht 'jetzt') aktiv oder wenn alle Fenster zu sind.
-const V = '0.2.1';
+const V = '0.2.2';
 const SCHALE = 'kaninchenbau-schale-' + V;
 // ERZEUGT von test/sw-liste.mjs – nicht von Hand ändern
 const DATEIEN = /*DATEIEN*/["./","./app.js","./auswertung.js","./icon-180.png","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./inhalt.js","./kern.js","./lernen.js","./manifest.webmanifest","./profil.js","./seiten.js","./speicher.js","./stil.css","./wesen.js"]/*ENDE*/;
-const PRUEF = /*PRUEF*/{"./":"0c85029ce766883f","./app.js":"6bd83ee449d0d32f","./auswertung.js":"e767b7f5c93f126b","./icon-180.png":"74a86ff5987d6cc3","./icon-192.png":"f8233ec3a01b66c3","./icon-512.png":"f54d77221ac64bb6","./icon.svg":"6b29919df397aa74","./index.html":"0c85029ce766883f","./inhalt.js":"568499fb6747bbc1","./kern.js":"9eb1008f09275a71","./lernen.js":"69e15365d36af12c","./manifest.webmanifest":"8cf24919f790a0a9","./profil.js":"d53b94d83855fc0f","./seiten.js":"8c2f7fa76f33ee26","./speicher.js":"8f6ff3115e230282","./stil.css":"1e04e58c013f8e1d","./wesen.js":"94cc232168162662"}/*ENDE*/;
+const PRUEF = /*PRUEF*/{"./":"0c85029ce766883f","./app.js":"c2a26daaddade56d","./auswertung.js":"e767b7f5c93f126b","./icon-180.png":"74a86ff5987d6cc3","./icon-192.png":"f8233ec3a01b66c3","./icon-512.png":"f54d77221ac64bb6","./icon.svg":"6b29919df397aa74","./index.html":"0c85029ce766883f","./inhalt.js":"568499fb6747bbc1","./kern.js":"756f670224fca304","./lernen.js":"2833537663ace105","./manifest.webmanifest":"8cf24919f790a0a9","./profil.js":"d53b94d83855fc0f","./seiten.js":"fb83a74496b2c483","./speicher.js":"23d537bc0116b0bc","./stil.css":"68fa180041a3d037","./wesen.js":"94cc232168162662"}/*ENDE*/;
 const neu = (d) => new Request(d, { cache: 'reload' });
 const summe = async (r) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await r.clone().arrayBuffer()))].slice(0, 8).map((b) => b.toString(16).padStart(2, '0')).join('');
 self.addEventListener('install', (e) => {

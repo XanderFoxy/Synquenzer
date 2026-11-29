@@ -3,7 +3,7 @@
 import { GEBIETE, AESTE, QUELLEN, BRUECKEN, STUFEN, TYP_NAME, SPRACHE, TYP_BRUECKE, gebietVon, brueckenVon } from './inhalt.js';
 import { naechste, auswerten, fortschritt } from './profil.js';
 import * as speicher from './speicher.js';
-import { K, SEITEN, TATEN, sichern, $, esc, IC, balken, meldung } from './kern.js';
+import { K, SEITEN, TATEN, sichern, $, esc, IC, balken, meldung, frisch, WEITER_MS, WEITER_RICHTIG, WEITER_DANEBEN } from './kern.js';
 
 const GEPRUEFT = '22.11.2026';
 const L = () => K.Z.lernen;
@@ -147,35 +147,34 @@ ${istMein(id) || !L().profil ? '' : `<button class="knopf haupt voll" type="butt
 <p class="fuss">Quellen geprüft am ${GEPRUEFT}. Bücher mit Verlag und ISBN findest du in jeder Bibliothek oder Buchhandlung.</p>` };
 }
 
-let frischRichtig = false;
+// 0.2.2: Nach dem Tipp zeigt die Stufe kurz richtig/falsch an den Knöpfen und schaltet dann von selbst zur nächsten Frage
+// (bei der letzten zum Ergebnis). „Gut zu wissen“ der vorigen Frage steht klein unter der nächsten, alle drei im Ergebnis.
+const richtigeSeiteVon = (q, i) => (q.seiten[i] === 0 ? 0 : 1);
+function rueckblick(F, ok, nr) {
+  return `<div class="vorher-rueck${ok ? '' : ' daneben'}"><p class="vr-kopf">${ok ? IC.haken : IC.x}<b>Frage ${nr}: ${ok ? 'richtig' : 'daneben'}</b>${ok ? '' : `<span> – richtig ist: <b>${esc(F.r)}</b></span>`}</p>
+<p class="vr-text"><b>Gut zu wissen:</b> ${esc(F.e)}</p></div>`;
+}
 function lernen(id, nText) {
   const a = AESTE[id], n = Number(nText);
   if (!a || ![1, 2, 3].includes(n)) return { umleiten: 'gaenge' };
   if (!frei(id, n)) return { umleiten: 'ast/' + id };
   if (!L().quiz || L().quiz.ast !== id || L().quiz.stufe !== n) { L().quiz = { ast: id, stufe: n, ok: [], seiten: [zufall(), zufall(), zufall()], offen: null }; sichern(); }
-  const q = L().quiz, offen = q.offen;
-  const i = offen === null ? q.ok.length : q.ok.length - 1;
+  const q = L().quiz;
+  if (q.offen !== null) { q.offen = null; sichern(); }  // Stand aus 0.2.1 (wartete auf „Weiter“): gleich die nächste Frage
+  const i = q.ok.length;
   if (i >= 3) { beenden(); return { umleiten: `ergebnis/${id}/${n}` }; }
-  const F = a.stufen[n - 1].fragen[i], seite = q.seiten[i];
+  const fragen = a.stufen[n - 1].fragen, F = fragen[i], seite = q.seiten[i];
   const opt = seite === 0 ? [F.r, F.x] : [F.x, F.r];
-  const richtigeSeite = seite === 0 ? 0 : 1;
   const g = gebietVon(id);
-  const knopf = (w) => {
-    let k = '';
-    if (offen !== null) k = w === offen ? ' gewaehlt' + (w === richtigeSeite ? ' stimmt' : '') : (w === richtigeSeite ? ' richtig-war' : ' weg');
-    return `<button class="wahl ${w ? 'rechts' : 'links'}${k}" type="button" data-tat="lern-antwort" data-wahl="${w}"${offen !== null ? ' disabled' : ''}>${esc(opt[w])}</button>`;
-  };
-  const ok = offen !== null && q.ok[i];
-  const rueck = offen === null ? '<p class="leise klein mitte">Tippe auf die Antwort, die du für richtig hältst.</p>'
-    : `<div class="rueck${ok ? '' : ' daneben'}" role="status"><p class="gross">${ok ? 'Richtig! +1 Möhre' : 'Knapp daneben'}</p>${ok ? '' : `<p>Richtig ist: <b>${esc(F.r)}</b></p>`}<p><b>Gut zu wissen:</b> ${esc(F.e)}</p></div>
-<button class="knopf haupt voll gross" type="button" data-tat="lern-weiter" id="weiter">${i < 2 ? 'Weiter' : 'Auswerten'}</button>`;
-  return { titel: `Stufe ${n} · ${a.kurz}`, bereich: 'gaenge', zurueck: 'ast/' + id, fokus: offen !== null ? '#weiter' : null, html: `
-<section class="spiel${offen === null ? ' rein' : ''} g-${g.id}" data-frage="${id}-${n}-${i}" data-offen="${offen === null ? '' : offen}">
-<div class="stand">${balken((i + (offen === null ? 0 : 1)) / 3, 'Fortschritt der Stufe')}<span class="zahl">Frage ${i + 1}/3</span></div>
+  const knopf = (w) => `<button class="wahl ${w ? 'rechts' : 'links'}" type="button" data-tat="lern-antwort" data-wahl="${w}">${esc(opt[w])}</button>`;
+  return { titel: `Stufe ${n} · ${a.kurz}`, bereich: 'gaenge', zurueck: 'ast/' + id, html: `
+<section class="spiel rein lern g-${g.id}" data-frage="${id}-${n}-${i}">
+<div class="stand">${balken(i / 3, 'Fortschritt der Stufe')}<span class="zahl">Frage ${i + 1}/3</span></div>
 <p class="frage-art">${esc(a.kurz)} · Stufe ${n} · ${esc(STUFEN[n - 1].name)}</p>
 <p class="frage" id="frage-text">${esc(F.f)}</p>
 <div class="paar" role="group" aria-labelledby="frage-text">${knopf(0)}<span class="oder" aria-hidden="true">oder</span>${knopf(1)}</div>
-${rueck}
+<p class="lern-hinweis leise klein mitte" id="lern-hinweis" role="status">${i ? '' : 'Tippe auf die Antwort, die du für richtig hältst.'}</p>
+${i ? rueckblick(fragen[i - 1], q.ok[i - 1], i) : ''}
 </section>` };
 }
 
@@ -188,7 +187,7 @@ function beenden() {
   (L().stufen[id] ||= {})[n] = { beste, versuche: (vorher?.versuche || 0) + 1, geschafft: beste >= 2 };
   let aufgenommen = false;
   if (L().profil && !istMein(id) && richtig >= 2) { L().profil.aeste.push(id); aufgenommen = true; }
-  L().letztes = { ast: id, stufe: n, richtig, neu: !vorher || richtig > vorher.beste, ersterMal, aufgenommen };
+  L().letztes = { ast: id, stufe: n, richtig, neu: !vorher || richtig > vorher.beste, ersterMal, aufgenommen, ok: ok.slice(0, 3) };
   L().quiz = null; sichern(); frischKonfetti = ersterMal;
 }
 
@@ -201,6 +200,8 @@ function ergebnis(id, nText) {
   const weiter = n < 3 && frei(id, n + 1) ? `<a class="knopf haupt gross" href="#lernen/${id}/${n + 1}">Weiter: Stufe ${n + 1} · ${esc(STUFEN[n].name)}</a>` : '';
   const tipp = brueckenVon(id).sort((p, q) => stand(p.zu) - stand(q.zu))[0];
   const q = QUELLEN[a.stufen[n - 1].q];
+  const loesungen = Array.isArray(l.ok) && l.ok.length === 3 ? `<div class="karte"><h3>Die drei Fragen</h3><ol class="loesungen">${a.stufen[n - 1].fragen.map((F, i) => `<li class="${l.ok[i] ? 'ok' : 'nein'}"><span class="lz" role="img" aria-label="${l.ok[i] ? 'richtig' : 'daneben'}">${l.ok[i] ? IC.haken : IC.x}</span>
+<span class="lt"><b>${esc(F.f)}</b><span>${esc(F.r)}</span><small>${esc(F.e)}</small></span></li>`).join('')}</ol></div>` : '';
   return { titel: 'Ergebnis', bereich: 'gaenge', zurueck: 'ast/' + id, konfetti: frischKonfetti && (frischKonfetti = false, true), html: `
 <section class="ende" data-ergebnis="${l.richtig}">
 <div class="sterne" role="img" aria-label="${l.richtig} von 3 richtig">${[1, 2, 3].map((i) => IC.stern(i <= l.richtig)).join('')}</div>
@@ -209,6 +210,7 @@ function ergebnis(id, nText) {
 <p class="gross-zahl">${IC.moehre}<span>${moehren()}</span></p><p class="leise klein">Möhren gesamt${l.neu && l.richtig ? ' · neuer Bestwert' : ''}</p>
 ${l.aufgenommen ? `<p><b>Neuer Gang in deinem Bau:</b> ${esc(a.titel)}</p>` : ''}
 <div class="reihe">${weiter}<a class="knopf ${ok ? 'zweit' : 'haupt'}" href="#lernen/${id}/${n}">Nochmal</a><a class="knopf zweit" href="#ast/${id}">Zum Gang</a></div>
+${loesungen}
 <div class="karte"><h3>Zum Vertiefen</h3><ul class="quellen">${quelleHtml(q)}</ul></div>
 ${tipp ? `<div class="karte weich"><h3>Kaninchenbau-Tipp</h3><p class="klein leise">Von hier führt ein Gang weiter:</p><ul class="bruecken">${brueckeHtml(tipp, id)}</ul></div>` : ''}
 </section>` };
@@ -293,28 +295,47 @@ function neuFragenKarte() {
 Object.assign(SEITEN, { gaenge, fragen: startfragen, profil: profilSeite, ast: astSeite, lernen, ergebnis, baum, quellen });
 Object.assign(TATEN, {
   'start-antwort'(b) {
-    if (K.sperre || !L().lauf) return; K.sperre = true;
+    if (K.sperre || frisch() || !L().lauf) return; K.sperre = true;
     const f = naechste(L().lauf.antw); if (!f) return K.zeige();
     L().lauf.antw[f.id] = Number(b.dataset.wahl); sichern();
     for (const w of document.querySelectorAll('.wahl')) { w.disabled = true; w.classList.add(w === b ? 'gewaehlt' : 'weg'); }
-    setTimeout(() => { if (!naechste(L().lauf.antw)) { abschliessen(); location.hash = '#profil'; } else K.zeige(); }, 260);
+    const nr = K.nr;
+    setTimeout(() => {
+      const fertig = L().lauf && !naechste(L().lauf.antw);
+      if (K.nr !== nr) { if (fertig) { abschliessen(); K.zeige(); } return; }   // inzwischen woanders hin getippt: speichern, offene Seite auffrischen
+      if (fertig) { abschliessen(); location.hash = '#profil'; } else K.zeige();
+    }, WEITER_MS);
   },
   'start-zurueck'() {
-    if (!L().lauf) return; const k = Object.keys(L().lauf.antw); if (!k.length) return;
+    if (K.sperre || frisch() || !L().lauf) return; const k = Object.keys(L().lauf.antw); if (!k.length) return;
     delete L().lauf.antw[k[k.length - 1]]; sichern(); K.zeige();
   },
   'lern-antwort'(b) {
-    if (K.sperre || !L().quiz || L().quiz.offen !== null) return; K.sperre = true;
-    const q = L().quiz, i = q.ok.length, w = Number(b.dataset.wahl);
-    const richtigeSeite = q.seiten[i] === 0 ? 0 : 1;
-    q.ok.push(w === richtigeSeite); q.offen = w; sichern();
-    frischRichtig = w === richtigeSeite; K.zeige();
-  },
-  'lern-weiter'() {
-    if (!L().quiz || L().quiz.offen === null) return;
-    L().quiz.offen = null;
-    if (L().quiz.ok.length >= 3) { const { ast, stufe } = L().quiz; beenden(); location.hash = `#ergebnis/${ast}/${stufe}`; return; }
-    sichern(); K.zeige();
+    const q = L().quiz;
+    if (K.sperre || frisch() || !q || q.offen !== null || q.ok.length >= 3) return;
+    const box = b.closest('.spiel'), i = q.ok.length;
+    if (!box || box.dataset.frage !== `${q.ast}-${q.stufe}-${i}`) return;
+    K.sperre = true;
+    const w = Number(b.dataset.wahl), richtig = richtigeSeiteVon(q, i), ok = w === richtig;
+    q.ok.push(ok); sichern();
+    // Sofort an den Knöpfen zeigen (ohne neu zu zeichnen), dann von selbst weiter
+    for (const x of box.querySelectorAll('.wahl')) {
+      x.disabled = true;
+      const r = Number(x.dataset.wahl) === richtig;
+      x.classList.add(x === b ? 'gewaehlt' : r ? 'richtig-war' : 'weg');
+      if (x === b) x.classList.add(ok ? 'stimmt' : 'daneben');
+      if (r) x.insertAdjacentHTML('beforeend', `<span class="marke-ok" aria-hidden="true">${IC.haken}</span>`);
+    }
+    if (ok) b.insertAdjacentHTML('beforeend', `<span class="plus" aria-hidden="true">+1 ${IC.moehre}</span>`);
+    const h = $('#lern-hinweis', box);
+    if (h) { h.className = 'lern-hinweis mitte ' + (ok ? 'jetzt-ok' : 'jetzt-daneben'); h.textContent = ok ? 'Richtig! +1 Möhre' : 'Daneben – richtig ist: ' + AESTE[q.ast].stufen[q.stufe - 1].fragen[i].r; }
+    box.querySelector('.vorher-rueck')?.classList.add('aus');
+    K.kopf?.('gaenge');
+    const nr = K.nr;
+    setTimeout(() => {
+      if (K.nr !== nr) { if (L().quiz === q && q.ok.length >= 3) { beenden(); K.zeige(); } return; }   // weggetippt: Ergebnis festhalten, offene Seite (z. B. Gang) auffrischen
+      K.zeige();                                    // nächste Frage – nach der dritten leitet lernen() zum Ergebnis
+    }, ok ? WEITER_RICHTIG : WEITER_DANEBEN);
   },
   aufnehmen(b) {
     const id = b.dataset.ast; if (!L().profil || istMein(id) || !AESTE[id]) return;
@@ -326,10 +347,6 @@ Object.assign(TATEN, {
 
 export { moehren, stand, meine, info };
 export const titelVon = (id) => AESTE[id]?.titel || id;
-// Nach dem Zeichnen: „+1 Möhre“ am gewählten Knopf
-export function nachZeigen(main) {
-  if (frischRichtig) { frischRichtig = false; const b = $('.wahl.gewaehlt', main); if (b) { const s = document.createElement('span'); s.className = 'plus'; s.innerHTML = `+1 ${IC.moehre}`; b.appendChild(s); } }
-}
 // Während einer Stufe zählen neue richtige Antworten sofort mit (über dem bisherigen Bestwert; der Bonus kommt am Ende)
 export function moehrenJetzt() {
   const q = L().quiz;

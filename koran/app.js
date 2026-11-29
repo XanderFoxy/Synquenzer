@@ -1,5 +1,7 @@
 /* Koran im Faktencheck – App (ohne Bibliotheken).
-   Start lädt nur daten/index.json; Suren, Themen, Filter, Thesen und Suchindex erst, wenn man sie öffnet. */
+   Start lädt nur daten/index.json; Suren, Themen, Filter, Thesen und Suchindex erst, wenn man sie öffnet.
+   Im Mittelpunkt steht der Koran: Geprüfte Thesen (gekennzeichnet „These Xander“) stehen am Ende einer Notiz in einem
+   kleinen Kasten und gesammelt unter Themen → „Fragen und Thesen im Faktencheck“ (#/themen/thesen). */
 'use strict';
 (() => {
   const APP_URL = 'https://xanderfoxy.github.io/Synquenzer/koran/';
@@ -144,7 +146,7 @@
   $('#zurueck').addEventListener('click', () => zurueck(elternVon(location.hash)));
   function elternVon(h) {
     if (/^#\/s\//.test(h)) return '#/';
-    if (/^#\/t\//.test(h)) return '#/themen';
+    if (/^#\/t\//.test(h) || /^#\/themen\//.test(h)) return '#/themen';
     if (/^#\/filter\//.test(h)) return '#/filter';
     return '#/';
   }
@@ -165,7 +167,6 @@
   }
 
   // ------------------------------------------------------------ Kopf, Leiste
-  const TOP = { lesen: 1, themen: 1, filter: 1, thesen: 1, fahnen: 1 };
   function kopfSetzen(titel, tab, unterseite) {
     $('#seitentitel').textContent = titel || '';
     kopf.classList.toggle('unterseite', !!unterseite);
@@ -208,10 +209,11 @@
     try {
       if (!a) await zeigeStart(t);
       else if (a === 's') await zeigeSure(t, +b, c ? parseInt(c, 10) : 0, d || '', ohneScroll);
+      else if (a === 'themen' && b === 'thesen') await zeigeThesen(t);
       else if (a === 'themen') await zeigeThemen(t);
       else if (a === 't') await zeigeThema(t, b, c);
       else if (a === 'filter') await zeigeFilter(t, b);
-      else if (a === 'thesen') await zeigeThesen(t);
+      else if (a === 'thesen') { geh('#/themen/thesen', { ersetzen: true }); return; }   // alte Direktlinks
       else if (a === 'suche') await zeigeSuche(t, teile.slice(1).join('/'));
       else if (a === 'fahnen') zeigeFahnen();
       else if (a === 'ueber') zeigeUeber();
@@ -494,6 +496,7 @@
     vgl: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/></svg>',
     frage: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1.1.9-1.1 1.6V14"/><path d="M12 17.2v.1"/></svg>',
     zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    these: '<svg viewBox="0 0 24 24"><path d="M12 4v15M8 19.5h8M4.5 7.5h15"/><path d="M4.5 7.5L2 13.5h5z M19.5 7.5L17 13.5h5z"/></svg>',
     kopie: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
   };
   function notizOeffnen(nid) {
@@ -518,6 +521,7 @@
       ${n.wiss ? `<section class="feld wiss"><h4>${IK.wiss}Wissenschaft</h4><div class="prosa">${absaetze(n.wiss)}</div></section>` : ''}
       ${n.vgl ? `<section class="feld vgl"><h4>${IK.vgl}Vergleich: Bibel, Talmud, vorislamisch</h4><div class="prosa">${absaetze(n.vgl)}</div></section>` : ''}
       ${n.frage ? `<section class="feld frage"><h4>${IK.frage}Zum Nachdenken</h4><div class="prosa"><p>${inline(n.frage)}</p></div></section>` : ''}
+      ${theseKasten(n.th)}
       ${(n.qv || []).length ? `<h2 class="abschnitt-titel">Querverweise</h2><div class="qv">${n.qv.map((q) => `<button type="button" class="chip" data-act="qv" data-ref="${esc(q)}">${esc(refHuebsch(q))}</button>`).join('')}</div>` : ''}
       ${(n.quellen || []).length ? `<h2 class="abschnitt-titel">Quellen</h2><ul class="quellen">${n.quellen.map((q) => `<li>${q.u ? `<a href="${esc(q.u)}" target="_blank" rel="noopener noreferrer">${esc(q.t)}</a>` : esc(q.t)}</li>`).join('')}</ul>` : ''}
       <div class="aktionen">
@@ -527,6 +531,22 @@
       ${andere.length ? `<div class="weitere"><h2 class="abschnitt-titel">Weitere Notizen zu ${s}:${a}</h2><ul class="liste-notizen">${andere.map((j) => notizZeile(SD.notizen[j], j)).join('')}</ul></div>` : ''}`;
     blattAuf(html, 'notiz');
     blattInhalt.dataset.id = nid;
+  }
+  // Geprüfte These(n) einer Notiz: klein, neutral, am Ende. Der Wortlaut bleibt unverändert; nur das vorangestellte
+  // „These Xander (…):“ wird als Kopfzeile gezeigt, weil die Kennzeichnung schon im Kasten-Titel steht.
+  const THESE_KOPF = /^These(?: von)? Xanders?\s*(\((?:[^()]|\([^()]*\))*\))?\s*:?\s*/;
+  function theseKasten(th) {
+    if (!th || !th.length) return '';
+    const eins = (x) => {
+      const m = THESE_KOPF.exec(x.t);
+      const label = m && m[1] ? m[1].slice(1, -1).trim() : '';
+      let rest = m ? x.t.slice(m[0].length) : x.t;
+      if (m) rest = rest.charAt(0).toUpperCase() + rest.slice(1);
+      return `<div class="th">${label ? `<div class="th-kopf">${esc(label)}</div>` : ''}<p>${inline(rest)}</p></div>`;
+    };
+    return `<section class="feld these" aria-label="${th.length > 1 ? 'Geprüfte Thesen' : 'Geprüfte These'}">
+      <h4>${IK.these}${th.length > 1 ? 'Geprüfte Thesen' : 'Geprüfte These'}<span class="these-marke">These Xander</span></h4>
+      ${th.map(eins).join('')}</section>`;
   }
   function notizZeile(n, j) {
     return `<li><button type="button" class="nc" data-act="notiz-wechsel" data-n="${j}" style="${n.kat && n.kat[0] ? `--kb:var(--k-${n.kat[0]})` : ''}">
@@ -544,6 +564,7 @@
     if (n.wiss) L.push('', 'Wissenschaft: ' + n.wiss);
     if (n.vgl) L.push('', 'Vergleich: ' + n.vgl);
     if (n.frage) L.push('', 'Frage: ' + n.frage);
+    (n.th || []).forEach((x) => L.push('', 'Geprüfte These: ' + x.t));
     if ((n.quellen || []).length) { L.push('', 'Quellen:'); n.quellen.forEach((q) => L.push('- ' + q.t + (q.u ? ' – ' + q.u : ''))); }
     L.push('', 'Koran im Faktencheck: ' + APP_URL + `#/s/${s}/${a}`);
     return L.join('\n');
@@ -628,10 +649,16 @@
     const karte = (x) => `<a class="thema-karte ${x.art}" href="#/t/${esc(x.key)}"><b>${esc(x.titel)}</b><p>${esc(x.kurz)}</p>
       <span class="mini"><span>${x.z.abschnitte} Abschnitte</span>${x.z.tabellen ? `<span>${x.z.tabellen} Tabellen</span>` : ''}${x.z.korrekturen ? `<span>${x.z.korrekturen} Korrekturen</span>` : ''}${x.z.thesen ? `<span>${x.z.thesen} Thesen</span>` : ''}</span></a>`;
     const dos = liste.filter((x) => x.art === 'dossier'); const sam = liste.filter((x) => x.art !== 'dossier');
+    const zt = IDX.zahlen || {};
     seite(`
       <div class="seiten-kopf"><h2>Themen</h2><p>${dos.length} Dossiers zu den großen Fragen – mit Tabellen, Korrekturen verbreiteter Irrtümer und geprüften Thesen. Versangaben sind antippbar.</p></div>
       <div class="thema-karten" style="margin-top:14px">${dos.map(karte).join('')}</div>
-      ${sam.length ? `<h2 class="abschnitt-titel">Aus der ersten Recherche</h2><div class="thema-karten">${sam.map(karte).join('')}</div>` : ''}`);
+      ${sam.length ? `<h2 class="abschnitt-titel">Aus der ersten Recherche</h2><div class="thema-karten">${sam.map(karte).join('')}</div>` : ''}
+      <h2 class="abschnitt-titel">Fragen und Thesen im Faktencheck</h2>
+      <div class="thema-karten"><a class="thema-karte thesen-karte" href="#/themen/thesen">
+        <span class="tk-kopf">${IK.these}<b>Alle geprüften Thesen</b></span>
+        <p>Thesen des Initiators („These Xander“) – nicht übernommen, sondern geprüft: mit Ampel und Begründung.</p>
+        <span class="mini"><span>${zt.thesen || 0} aus den Themen</span>${zt.thesen_vers ? `<span>${zt.thesen_vers} an Versen</span>` : ''}${zt.thesen_alt ? `<span>${zt.thesen_alt} aus der ersten Recherche</span>` : ''}</span></a></div>`);
   }
   async function zeigeThema(t, key, abschnitt) {
     kopfSetzen('Thema', 'themen', true);
@@ -659,11 +686,11 @@
     const kor = d.korrekturen.map((k) => `<div class="korrektur">
         ${k.behauptung ? `<div class="falsch"><span class="ikon">${X}</span><span>${inline(k.behauptung)}</span></div>` : ''}
         <div class="richtig"><span class="ikon">${H}</span><span><b>Richtig ist:</b>${inline(k.richtig)}</span></div></div>`).join('');
-    const th = d.thesen.map((x) => `<div class="these-karte ac-${ampelKl(x.status)}"><q>${esc(x.these)}</q>${ampelHTML(x.status)}${x.bewertung ? `<p>${inline(x.bewertung)}</p>` : '<p>Im Thema behandelt; ohne eigenes Kurzurteil.</p>'}</div>`).join('');
+    const th = d.thesen.map((x) => `<div class="these-karte klein ac-${ampelKl(x.status)}"><q>${esc(x.these)}</q>${ampelHTML(x.status)}${x.bewertung ? `<p>${inline(x.bewertung)}</p>` : '<p>Im Thema behandelt; ohne eigenes Kurzurteil.</p>'}</div>`).join('');
     const disk = (d.diskussion || []).map((x) => `<section class="block diskussion"><h3>${esc(x.titel)}</h3>
         ${x.frage ? `<p style="margin:0 0 6px;color:var(--ink2)"><b>Frage:</b> ${inline(x.frage)}</p>` : ''}
         <div class="einwand"><b>Einwand</b>${inline(x.einwand)}</div><div class="antwort"><b>Antwort</b>${inline(x.antwort)}</div>${quellen(x.quellen)}</section>`).join('');
-    const toc = [['abschnitte', 'Abschnitte', d.abschnitte.length], ['tabellen', 'Tabellen', d.tabellen.length], ['korrekturen', 'Korrekturen', d.korrekturen.length], ['thesen', 'Thesen Xander', d.thesen.length], ['diskussion', 'Für Diskussionen', (d.diskussion || []).length]]
+    const toc = [['abschnitte', 'Abschnitte', d.abschnitte.length], ['tabellen', 'Tabellen', d.tabellen.length], ['korrekturen', 'Korrekturen', d.korrekturen.length], ['diskussion', 'Für Diskussionen', (d.diskussion || []).length], ['thesen', 'Geprüfte Thesen', d.thesen.length]]
       .filter((x) => x[2]).map(([id, l, z]) => `<button type="button" class="chip" data-act="sprung" data-id="sek-${id}">${l} ${z}</button>`).join('');
     seite(`
       <header class="thema-kopf"><div class="art">${d.art === 'dossier' ? 'Dossier' : 'Aus der ersten Recherche'}</div><h2>${esc(d.titel)}</h2><p class="lead">${inline(d.kurz)}</p></header>
@@ -671,8 +698,8 @@
       <div id="sek-abschnitte">${abs}</div>
       ${tabs ? `<h2 class="abschnitt-titel" id="sek-tabellen">Tabellen</h2>${tabs}` : ''}
       ${kor ? `<h2 class="abschnitt-titel" id="sek-korrekturen">Korrekturen: Das stimmt so nicht – richtig ist …</h2>${kor}` : ''}
-      ${th ? `<h2 class="abschnitt-titel" id="sek-thesen">Thesen Xander – geprüft</h2>${th}` : ''}
       ${disk ? `<h2 class="abschnitt-titel" id="sek-diskussion">Für Diskussionen: Einwand und Antwort</h2>${disk}` : ''}
+      ${th ? `<h2 class="abschnitt-titel these-titel" id="sek-thesen">Geprüfte Thesen<span class="these-marke">These Xander</span></h2>${th}` : ''}
       <p style="margin-top:22px"><a class="knopf" href="#/themen">Alle Themen</a></p>`);
     if (abschnitt && document.getElementById(abschnitt)) setTimeout(() => sprungZu(abschnitt), 30);
   }
@@ -726,7 +753,7 @@
   // ------------------------------------------------------------ Thesen
   let thesenFilter = '';
   async function zeigeThesen(t) {
-    kopfSetzen('Thesen Xander', 'thesen', true);
+    kopfSetzen('Fragen und Thesen', 'themen', true);
     ansicht = { typ: 'thesen' };
     ladeAnzeige();
     const d = await lade('thesen.json');
@@ -754,8 +781,8 @@
     const teil3 = (!thesenFilter || thesenFilter === 'ohne') ? d.alt.map((x) => `<div class="these-karte ac-ohne"><q>${esc(x.these)}</q>
         <div class="fuss">${ampelHTML('ohne')}<a href="#/t/${esc(x.thema)}">${esc(x.thema_titel)}</a></div></div>`).join('') : '';
     seite(`
-      <div class="seiten-kopf"><h2>Thesen Xander – ehrlich geprüft</h2>
-        <p>Xander, der Initiator dieser App, hat eigene Thesen eingebracht. Sie werden hier nicht übernommen, sondern geprüft wie jede andere Behauptung: mit Ampel und Begründung – auch dort, wo sie nicht halten.</p></div>
+      <div class="seiten-kopf"><h2>Fragen und Thesen im Faktencheck</h2>
+        <p>Thesen, die beim Lesen aufkommen, geprüft wie jede andere Behauptung: mit Ampel und Begründung – auch dort, wo sie nicht halten. Sie stammen vom Initiator dieser App und sind darum als „These Xander“ gekennzeichnet.</p></div>
       ${vert(z, ges)}
       <div class="chips zeile" style="margin:8px 0 4px">
         <button type="button" class="chip ${thesenFilter ? '' : 'an'}" data-act="tfilter" data-s="">Alle</button>
@@ -863,7 +890,7 @@
         <li><b>Englisch:</b> Marmaduke Pickthall, „The Meaning of the Glorious Koran“ (1930), gemeinfrei – zum Vergleich.</li>
         <li><b>Notizen und Themen:</b> kritisch und ehrlich. Sie benennen Widersprüche, die Wirkung der Sprache, Wissenschaftsaussagen, Geschichte und Kontext, Parallelen in Bibel, Talmud und vorislamischen Quellen und das, was Hadith und Sira erzählen. Wo Gelehrte oder Gläubige eine Stelle anders lesen, steht die Gegenposition dabei.</li>
         <li><b>Kritik an Texten und Ideen – nicht an Muslimen als Menschen.</b></li>
-        <li><b>Thesen Xander:</b> Thesen des Initiators werden nicht übernommen, sondern geprüft – mit Ampel und Begründung.</li>
+        <li><b>Fragen und Thesen:</b> Thesen des Initiators dieser App (gekennzeichnet als „These Xander“) werden nicht übernommen, sondern geprüft – mit Ampel und Begründung. Sie stehen am Ende einer Notiz in einem eigenen kleinen Kasten und gesammelt unter <a href="#/themen/thesen">Themen → Fragen und Thesen</a>.</li>
       </ul>
       <h3>Wie sicher ist eine Notiz?</h3>
       ${Object.keys(STATUS).map((s) => `<p>${statusHTML(s)} ${esc(STATUS[s][1])}</p>`).join('')}
