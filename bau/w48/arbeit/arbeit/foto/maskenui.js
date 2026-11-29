@@ -199,7 +199,7 @@ export function maskenUI(ctx) {
     for (const t of ref.teile) if (t.rasterId && !t.aus) { const r = await app.raster.hole(t.rasterId); if (r) teilRaster[t.rasterId] = r; }
     let r = null;
     for (let versuch = 0; ; versuch++) {
-      try { r = await app.rechnen.rufe('masken-bauen', { schl, ref, b: q.arbeitB, h: q.arbeitH, teilRaster }); break; }
+      try { r = await app.rechnen.rufe('masken-bauen', { schl, ref, b: q.arbeitB, h: q.arbeitH, teilRaster, sichern: !!persist }); break; }
       catch (e) {
         if (versuch > 2) throw e;
         if (e.code === 'kontext') { K.schl = null; schl = await kontextSchl(); continue; }

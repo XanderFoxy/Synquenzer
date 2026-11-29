@@ -17,6 +17,8 @@ def normalisiere(F, thema):
     for pfad, t in alle_texte(roh):
         if t.startswith('http') or pfad.startswith('/meta/') or pfad.endswith('/passt_zu') or len(t) < 3:
             continue
+        if re.search(r'/(id|datei|bereich)$', pfad) or (re.search(r'/quellen\[\d+\]$', pfad) and ' ' not in t):
+            continue
         if re.match(r'^\d{4}-\d\d-\d\d$', t) and '%s.%s.%s' % (t[8:], t[5:7], t[:4]) in alles:
             continue
         if t not in alles:

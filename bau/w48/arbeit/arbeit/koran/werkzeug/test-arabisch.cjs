@@ -189,7 +189,7 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
       pruef(de.leiste === 'Lesen' && de.uth && /Juzʾ 15/.test(de.ort) && /S\. 29[45]/.test(de.ort), `zurück auf Deutsch, Mushaf bleibt: ${de.ort}`);
       await breiteOk('Sure 18 deutsch+Mushaf'); await foto('a9-sure18-de-mushaf');
 
-      // 10. Service Worker: Fassung 1.2, Mushaf-Dateien erst bei Bedarf im Daten-Cache
+      // 10. Service Worker: aktuelle Fassung (aus daten/index.json), Mushaf-Dateien erst bei Bedarf im Daten-Cache
       const sw = await page.evaluate(async () => {
         const r = await navigator.serviceWorker.ready;
         await new Promise((ok) => setTimeout(ok, 400));

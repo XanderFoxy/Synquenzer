@@ -15,3 +15,12 @@
 - Lovense Solace Pro: Galaxus IT 182,48 €; aio.lv 184,99 €; Launch UK £338 -53 %. Galaxus-ID 49167034. Grip-Kit Zubehör. Review dapperandgroomed (Langzeit).
 - Kiiroo Keon: ca. 250 $/185 £, Sleeve (Feel Stroker) extra. Kiiroo selbst (Trustpilot-Antwort): 60–80 dB typischer Betriebslärm! Defekt-Berichte. T3 Review https://t3.com/reviews/kiiroo-keon
 - Handy 2: nichts Belastbares gefunden.
+## Prostata
+- We-Vibe Vector+: Testix (UK, März 2026) Platz 1, 59,99 £, App-Setup fummelig, keine Rotation. https://testix.co.uk/test/best-prostate-massager
+- Lelo Hugo 2: Men's Health UK "best premium", 159 £; Lelo Billy 2 "best all-round". https://www.menshealth.co.uk/uk/sex/g41490959/best-prostate-massagers/
+- Lovense Edge 2: Innerbody Top (Jan 2025). https://www.innerbody.com/best-prostate-massager
+- Aneros Helix Syn Trident: unbetrieben, freihändig (Muskelkontraktion), Galaxus ~51,90 € (Helix Trident 10331955); Helix Syn V (vibrierend) ~74,90 €. Testix: "Best Non-Vibrating".
+## Wand
+- Magic Wand (Vibratex/Hitachi seit 1968) Klassiker, laut, stark. Europe Magic Wand mit Netzkabel eBay 99,95 €. Le Wand: Galaxus "unter 60 dB" (Herstellerangabe), Le Wand Pleasure Set enthält Aufsatz für Penis. My Magic Wand Large <70 dB.
+- Männer-Aufsätze: Lovehoney P-Spot Magic-Wand-Aufsatz (Marie Claire), Le Wand Pleasure Set, Drittanbieter "Vibra Cup" (keine Reviews).
+- Satisfyer Men Wand: Penis-Wand mit flexiblen Flügeln/Rillen, IPX7, Silikon, magnet. USB. Notino. Keine Expertenreviews.

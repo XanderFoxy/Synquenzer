@@ -347,7 +347,8 @@ export function rechneTeil(c, t, raster = null) {
 /**
  * Ganze Maske (MaskenRef v2) → MaskeU8 in (b,h). opts.teilRaster: { rasterId: MaskeU8 }.
  * Ablauf: Teile (an) kombinieren → Kante verfeinern → weich → umkehren → auf (b,h).
- * → { maske, teile: [{ i, info, neu?: MaskeU8 (Kontextgröße, frisch gerechneter Raster-Teil zum Sichern) }] }
+ * opts.sichern: teure Teile ohne Raster als Kopie zurückgeben (zum Sichern in IndexedDB).
+ * → { maske, teile: [{ i, info, neu?: MaskeU8 (Kontextgröße) }], anteil }
  */
 export function baueMaskeV2(ref, c, b, h, opts = {}) {
   let m = null; const teile = [];
@@ -358,7 +359,7 @@ export function baueMaskeV2(ref, c, b, h, opts = {}) {
     catch (e) { if (!opts.still) throw e; r = { maske: leer(c.b, c.h), info: { leer: true, fehlt: e.code || 'fehler' } }; }
     const aus = { i, info: r.info };
     // frisch gerechneter teurer Teil → Kopie zum Sichern (der Cache behält sein eigenes Feld; Worker überträgt Puffer)
-    if (r.neu && !t.rasterId && RASTER_TEILE.includes(t.quelle) && !r.info?.leer) aus.neu = { b: r.maske.b, h: r.maske.h, daten: Uint8Array.from(r.maske.daten) };
+    if (opts.sichern && !t.rasterId && RASTER_TEILE.includes(t.quelle) && !r.info?.leer) aus.neu = { b: r.maske.b, h: r.maske.h, daten: Uint8Array.from(r.maske.daten) };
     teile.push(aus);
     const tm = r.maske, mo = t.modus || 'plus';
     if (!m) m = mo === 'minus' ? kombiniere(leer(c.b, c.h, 255), tm, 'minus') : mo === 'schnitt' ? leer(c.b, c.h) : { b: tm.b, h: tm.h, daten: Uint8Array.from(tm.daten) };

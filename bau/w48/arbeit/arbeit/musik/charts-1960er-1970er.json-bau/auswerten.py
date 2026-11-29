@@ -25,7 +25,11 @@ def toks(s):
     s = unicodedata.normalize('NFKD', (s or '').lower()).encode('ascii', 'ignore').decode()
     return {t for t in re.split(r'[^a-z0-9]+', s) if len(t) >= 3 and t not in STOP}
 def passt(a, b):
+    na = re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', (a or '').lower()).encode('ascii', 'ignore').decode())
+    nb = re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', (b or '').lower()).encode('ascii', 'ignore').decode())
+    if na and na == nb: return True
     return bool(toks(a) & toks(b))
+LEAD = ''
 def alle_vorlagen(w, namen):
     out = []
     for m in re.finditer(r'\{\{\s*(?:' + '|'.join(namen) + r')\s*[|\n]', w or '', re.I):
@@ -58,7 +62,7 @@ def de_box(w):
     boxen = [felder(v) for v in alle_vorlagen(w, ['Infobox Song', 'Infobox Single'])]
     boxen = [b for b in boxen if b]
     if not boxen: return None
-    f = next((b for b in boxen if passt(klar(b.get('interpret', '')), INTERPRET)), None)
+    f = next((b for b in boxen if passt(klar(b.get('interpret', '')), INTERPRET) or (not klar(b.get('interpret', '')) and passt(LEAD, INTERPRET))), None)
     if f is None:
         b0 = boxen[0]
         r = {'passt': False, 'vorlage': {k: klar(b0.get(k, '')) for k in ['titel', 'interpret', 'veröffentlichung', 'album', 'label']}}
@@ -109,7 +113,7 @@ def de_label_text(w):
 alben = {'en': set(), 'de': set()}
 res = {}
 for l in L:
-    k = str(l['nr']); d = art(DE, l['de_t']); e = art(EN, l['en_t']); INTERPRET = l['interpret']
+    k = str(l['nr']); d = art(DE, l['de_t']); e = art(EN, l['en_t']); INTERPRET = l['interpret']; LEAD = (d['wikitext'][:700] if d else '')
     r = {'de_titel': d['titel'] if d else None, 'de_url': d['url'] if d else None, 'en_titel': e['titel'] if e else None, 'en_url': e['url'] if e else None}
     if e:
         b = en_box(e['wikitext']); r['en_box'] = b; r['video'] = video(e['wikitext']); r['en_charts'] = charts_en_art(e['wikitext'])

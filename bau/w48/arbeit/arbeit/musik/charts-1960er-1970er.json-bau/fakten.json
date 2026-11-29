@@ -106,14 +106,16 @@
   "en_titel": null,
   "en_url": null,
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Moonlight",
-    "interpret": "",
-    "veröffentlichung": "Mai 1960",
-    "album": "",
-    "label": "Polydor"
-   }
+   "titel": "Moonlight",
+   "interpret": "",
+   "veröffentlichung": "Mai 1960",
+   "label": "Polydor",
+   "album": "",
+   "autor": "",
+   "musik": "Werner Scharfenberger",
+   "text": "Fini Busch",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
@@ -132,14 +134,16 @@
   "en_titel": null,
   "en_url": null,
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Ein Schiff wird kommen",
-    "interpret": "",
-    "veröffentlichung": "September 1960",
-    "album": "",
-    "label": "Electrola"
-   }
+   "titel": "Ein Schiff wird kommen",
+   "interpret": "",
+   "veröffentlichung": "September 1960",
+   "label": "Electrola",
+   "album": "",
+   "autor": "",
+   "musik": "Manos Hadjidakis",
+   "text": "Fini Busch",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
@@ -149,8 +153,20 @@
  "7": {
   "de_titel": "Ramona (Lied)",
   "de_url": "https://de.wikipedia.org/wiki/Ramona_(Lied)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Ramona (1928 song)",
+  "en_url": "https://en.wikipedia.org/wiki/Ramona_(1928_song)",
+  "en_box": {
+   "passt": false,
+   "vorlage": {
+    "name": "Ramona",
+    "artist": "Gene Austin",
+    "released": "May 11, 1928",
+    "album": "",
+    "label": "Victor 21334"
+   }
+  },
+  "video": null,
+  "en_charts": {},
   "de_box": {
    "passt": false,
    "vorlage": {
@@ -166,7 +182,8 @@
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Ramona ist der Titel eines Walzerliedes, das die amerikanische Komponistin Mabel Wayne 1928 als Titellied für das gleichnamige Stummfilm-Melodram Ramona der Inspiration Pictures/United Artists schrieb. Der englische Text stammt von Louis Wolfe Gilbert. Die deutsche Fassung dichtet"
+  "de_lead": "Ramona ist der Titel eines Walzerliedes, das die amerikanische Komponistin Mabel Wayne 1928 als Titellied für das gleichnamige Stummfilm-Melodram Ramona der Inspiration Pictures/United Artists schrieb. Der englische Text stammt von Louis Wolfe Gilbert. Die deutsche Fassung dichtet",
+  "en_lead": "Ramona\" is a 1928 song with lyrics by L. Wolfe Gilbert and music by Mabel Wayne. Composed for the 1928 feature film Ramona, it was the first theme song written for the movies. The original lyrics and music of the song entered the public domain in the United States in 2024.Cite web|url=https://web.law.duke.edu/cspd/publicdomainday/2024/|title=Public Domain Day 2024 &#124; Duke Uni"
  },
  "8": {
   "de_titel": "Baby Sittin’ Boogie",
@@ -298,14 +315,16 @@
   "video": null,
   "en_charts": {},
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Mexico",
-    "interpret": "",
-    "veröffentlichung": "Juli 1961",
-    "album": "Bob Moore & His Orchestra Play Mexico (and Other Great Hits)",
-    "label": ""
-   }
+   "titel": "Mexico",
+   "interpret": "",
+   "veröffentlichung": "Juli 1961",
+   "label": "",
+   "album": "Bob Moore & His Orchestra Play Mexico (and Other Great Hits)",
+   "autor": "Boudleaux Bryant",
+   "musik": "",
+   "text": "",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
@@ -393,13 +412,42 @@
  "18": {
   "de_titel": "Speedy Gonzales (Lied)",
   "de_url": "https://de.wikipedia.org/wiki/Speedy_Gonzales_(Lied)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Speedy Gonzales (song)",
+  "en_url": "https://en.wikipedia.org/wiki/Speedy_Gonzales_(song)",
+  "en_box": {
+   "name": "Speedy Gonzales",
+   "type": "single",
+   "artist": "Pat Boone",
+   "album": "Pat Boone's Golden Hits Featuring Speedy Gonzales",
+   "from album": "",
+   "ep": "",
+   "released": "May 19, 1962",
+   "label": "Dot",
+   "b-side": "The Locket",
+   "format": "",
+   "a-side": "",
+   "album_link": "Pat Boone's Golden Hits Featuring Speedy Gonzales",
+   "misc_raw": "",
+   "passt": true,
+   "boxnr": 1,
+   "vorlage": {
+    "name": "Speedy Gonzales",
+    "artist": "David Dante",
+    "released": "April 1961",
+    "album": "",
+    "label": "RCA Victor"
+   }
+  },
+  "video": null,
+  "en_charts": {
+   "DE": 1
+  },
   "de_box": null,
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Speedy Gonzales, ursprünglich der Name einer Zeichentrick-Maus, ist auch der Titel eines englischsprachigen Popsongs, der Anfang der 1960er Jahre von dem Autorenteam Buddy Kaye, David Hill alias David Hess und Ethel Lee geschrieben wurde. In der Version mit Pat Boone kam der Song in die Billboard-Hot 100, Rex Gildo erreichte mit einer deutschsprachigen Version in Deutschland einen Nummer-eins-Erfolg. == Originalversion == Während in der Filmversion die mexikanische Maus Speedy Gonzales dauernd a"
+  "de_lead": "Speedy Gonzales, ursprünglich der Name einer Zeichentrick-Maus, ist auch der Titel eines englischsprachigen Popsongs, der Anfang der 1960er Jahre von dem Autorenteam Buddy Kaye, David Hill alias David Hess und Ethel Lee geschrieben wurde. In der Version mit Pat Boone kam der Song in die Billboard-Hot 100, Rex Gildo erreichte mit einer deutschsprachigen Version in Deutschland einen Nummer-eins-Erfolg. == Originalversion == Während in der Filmversion die mexikanische Maus Speedy Gonzales dauernd a",
+  "en_lead": "Speedy Gonzales\" is a 1961 song by David Hess (RCA 8056), who recorded it under the name David Dante, about Speedy Gonzales, \"the fastest mouse in all Mexico\". It was written by Buddy Kaye, Ethel Lee and Dante/Hess. The David Dante original version briefly entered the U.S. Music Vendor chart in April 1961. It also peaked at number 2 in the Philippines.<"
  },
  "19": {
   "de_titel": "Monsieur (Lied)",
@@ -448,14 +496,16 @@
   "video": null,
   "en_charts": {},
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Ich kauf’ mir lieber einen Tirolerhut",
-    "interpret": "",
-    "veröffentlichung": "1962",
-    "album": "",
-    "label": ""
-   }
+   "titel": "Ich kauf’ mir lieber einen Tirolerhut",
+   "interpret": "",
+   "veröffentlichung": "1962",
+   "label": "",
+   "album": "",
+   "autor": "",
+   "musik": "Charly Niessen, Franz Rüger",
+   "text": "Charly Niessen, Franz Rüger",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
@@ -1233,8 +1283,30 @@
  "48": {
   "de_titel": "Sloop John B",
   "de_url": "https://de.wikipedia.org/wiki/Sloop_John_B",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Sloop John B",
+  "en_url": "https://en.wikipedia.org/wiki/Sloop_John_B",
+  "en_box": {
+   "name": "Sloop John B",
+   "type": "single",
+   "artist": "the Beach Boys",
+   "album": "Pet Sounds",
+   "from album": "",
+   "ep": "",
+   "released": "March 21, 1966",
+   "label": "Capitol",
+   "b-side": "You're So Good to Me",
+   "format": "",
+   "a-side": "",
+   "album_link": "Pet Sounds",
+   "misc_raw": "{{External music video|{{YouTube|nSAoEf1Ib58|\"Sloop John B\"}}}}\n  {{Audio sample\n | type        = single\n | file        = Sloop John B.ogg\n}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "nSAoEf1Ib58",
+  "en_charts": {
+   "DE": 1,
+   "US": 3
+  },
   "de_box": {
    "titel": "Sloop John B",
    "interpret": "The Beach Boys",
@@ -1258,7 +1330,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "Sloop John B ist ein Popsong der Beach Boys aus dem Jahr 1966. Der Millionenseller geht auf einen karibischen Folksong von 1917 zurück. == Entstehungsgeschichte == Sowohl Text als auch Titel haben sich im Verlauf der Jahre mehrfach verändert. John B. Sails wird als Folksong in dem 1917 veröffentlichten Roman Pieces of Eight von Richard Le Gallienne zitiert. Die Zitatstelle lässt allerdings offen, ob der Song eigens für den Roman geschaffen wurde oder bereits vorher existiert hat. Letzteres ist a"
+  "de_lead": "Sloop John B ist ein Popsong der Beach Boys aus dem Jahr 1966. Der Millionenseller geht auf einen karibischen Folksong von 1917 zurück. == Entstehungsgeschichte == Sowohl Text als auch Titel haben sich im Verlauf der Jahre mehrfach verändert. John B. Sails wird als Folksong in dem 1917 veröffentlichten Roman Pieces of Eight von Richard Le Gallienne zitiert. Die Zitatstelle lässt allerdings offen, ob der Song eigens für den Roman geschaffen wurde oder bereits vorher existiert hat. Letzteres ist a",
+  "en_lead": "Sloop John B\" (Roud 15634, originally published as \"The John B. Sails\") is a Bahamian folk song from Nassau. A transcription was published in 1916 by Richard Le Gallienne, and Carl Sandburg included a version in his The American Songbag in 1927. There have been many recordings of the song since the early 1950s, with variant titles including \"I Want to Go Home\" and \"Wreck of the John B\". In 1966, American band the Beach Boys recorded a folk rock adaptation that was produced and arranged by Brian "
  },
  "49": {
   "de_titel": "Paperback Writer",
@@ -1521,8 +1594,27 @@
  "58": {
   "de_titel": "Puppet on a String",
   "de_url": "https://de.wikipedia.org/wiki/Puppet_on_a_String",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Puppet on a String (Sandie Shaw song)",
+  "en_url": "https://en.wikipedia.org/wiki/Puppet_on_a_String_(Sandie_Shaw_song)",
+  "en_box": {
+   "name": "Puppet on a String",
+   "type": "single",
+   "artist": "Sandie Shaw",
+   "album": "Puppet on a String",
+   "from album": "",
+   "ep": "",
+   "released": "7 March 1967",
+   "label": "Pye",
+   "b-side": "Tell the Boys",
+   "format": "",
+   "a-side": "",
+   "album_link": "Puppet on a String (album)",
+   "misc_raw": "{{External music video|header=Performance video|{{YouTube|Ga1kMdJCc_Q|\"Puppet on a String\"}} at ''[[Beat-Club]]''}} \n{{Infobox song contest entry | embed=yes\n| song         = {{flagicon|United Kingdom}} Puppet on a String\n| image        =\n| caption      =\n| year         = 1967\n| country      = United Kingdom\n| artist       = [[Sandie Shaw]]\n| as           =\n| with         =\n| language     = English\n| languages    =\n| composer     = {{hlist|[[Bill Martin (musician)|Bill Martin]]|[[Phil Coulter]]}}\n| lyricist     = {{hlist|Bill Martin|Phil Coulter}}\n| conductor    = [[Ken Woodman|Kenny Woodman]]\n| place        = 1st\n| points       = 47\n| lyrics       =\n| clip         =\n| prev         = A Man Without Love\n| prev_link    = A Man Without Love\n| next         = Congratulations\n| next_link    = Congratulations (Cliff Richard song)\n}}\n{{External music video|header=Official performance video|{{YouTube|Cc1nCOzwm6E|\"Puppet on a String\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "Ga1kMdJCc_Q",
+  "en_charts": {},
   "de_box": {
    "titel": "Puppet on a String",
    "interpret": "Sandie Shaw",
@@ -1542,7 +1634,8 @@
   },
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Puppet on a String ist der Titel des Gewinnerbeitrags zum Eurovision Song Contest 1967 in Wien. Komponiert wurde er von Bill Martin und Phil Coulter und interpretiert von der britischen Sängerin Sandie Shaw. Es war Shaws 13. Single. Am 27. April 1967 erreichte der Titel Platz 1 der britischen Single-Charts, wo er für drei Wochen blieb. In Deutschland war das Lied acht Wochen auf Platz 1 und 22 Wochen in den Top 10. In Österreich war er 12 Wochen auf Platz 1 und 16 Wochen in den Top 10. Damit ist"
+  "de_lead": "Puppet on a String ist der Titel des Gewinnerbeitrags zum Eurovision Song Contest 1967 in Wien. Komponiert wurde er von Bill Martin und Phil Coulter und interpretiert von der britischen Sängerin Sandie Shaw. Es war Shaws 13. Single. Am 27. April 1967 erreichte der Titel Platz 1 der britischen Single-Charts, wo er für drei Wochen blieb. In Deutschland war das Lied acht Wochen auf Platz 1 und 22 Wochen in den Top 10. In Österreich war er 12 Wochen auf Platz 1 und 16 Wochen in den Top 10. Damit ist",
+  "en_lead": "Puppet on a String\" is a song recorded by the English singer Sandie Shaw, written by Bill Martin and Phil Coulter. It in the Eurovision Song Contest 1967, held in Vienna, winning the contest, becoming the first of the United Kingdom's five Eurovision wins.cite book |last=Roberts |first=David |title=British Hit Singles & Albums |publisher=Guinness World"
  },
  "59": {
   "de_titel": "Ha! Ha! Said the Clown",
@@ -1699,8 +1792,30 @@
  "62": {
   "de_titel": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
   "de_url": "https://de.wikipedia.org/wiki/San_Francisco_(Be_Sure_to_Wear_Flowers_in_Your_Hair)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
+  "en_url": "https://en.wikipedia.org/wiki/San_Francisco_(Be_Sure_to_Wear_Flowers_in_Your_Hair)",
+  "en_box": {
+   "name": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
+   "type": "single",
+   "artist": "Scott McKenzie",
+   "album": "The Voice of Scott McKenzie",
+   "from album": "",
+   "ep": "",
+   "released": "1967-05-13",
+   "label": "*Ode 103 (US) / Columbia 2757 (UK & Canada)",
+   "b-side": "What's the Difference",
+   "format": "",
+   "a-side": "",
+   "album_link": null,
+   "misc_raw": "",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": null,
+  "en_charts": {
+   "DE": 1,
+   "US": 4
+  },
   "de_box": {
    "titel": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
    "interpret": "Scott McKenzie",
@@ -1724,7 +1839,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "San Francisco (Be Sure to Wear Flowers in Your Hair) ist ein Song aus dem Jahr 1967, der von Scott McKenzie gesungen zur Hymne der Hippie-Bewegung und zum Millionenseller wurde. Das Stück wurde von John Phillips geschrieben und erschien bei ODE Records. == Entstehungsgeschichte == Der Interpret Scott McKenzie hatte bereits in einigen Gruppen mitgewirkt, bevor er als Solist auftrat. 1964 gründete er mit John Phillips The Journeymen, eine Folk-Rock-Gruppe. In nur 20 Minuten verfasste Phillips den "
+  "de_lead": "San Francisco (Be Sure to Wear Flowers in Your Hair) ist ein Song aus dem Jahr 1967, der von Scott McKenzie gesungen zur Hymne der Hippie-Bewegung und zum Millionenseller wurde. Das Stück wurde von John Phillips geschrieben und erschien bei ODE Records. == Entstehungsgeschichte == Der Interpret Scott McKenzie hatte bereits in einigen Gruppen mitgewirkt, bevor er als Solist auftrat. 1964 gründete er mit John Phillips The Journeymen, eine Folk-Rock-Gruppe. In nur 20 Minuten verfasste Phillips den ",
+  "en_lead": "San Francisco (Be Sure to Wear Flowers in Your Hair)\" is an American pop song, written by John Phillips, and sung by Scott McKenzie. It was produced and released in May 1967 by Phillips and Lou Adler, who used it to promote their Monterey International Pop Music Festival held in June of that year.cite book|last=Davis|first=Clive|title=The S"
  },
  "63": {
   "de_titel": "Massachusetts (Lied)",
@@ -1849,8 +1965,31 @@
  "68": {
   "de_titel": "Mighty Quinn",
   "de_url": "https://de.wikipedia.org/wiki/Mighty_Quinn",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Quinn the Eskimo (Mighty Quinn)",
+  "en_url": "https://en.wikipedia.org/wiki/Quinn_the_Eskimo_(Mighty_Quinn)",
+  "en_box": {
+   "name": "Mighty Quinn",
+   "type": "single",
+   "artist": "Manfred Mann",
+   "album": "Mighty Garvey! (UK) / The Mighty Quinn (US)",
+   "from album": "",
+   "ep": "",
+   "released": "1968-01-8",
+   "label": "Fontana (UK) / Mercury (US)",
+   "b-side": "By Request – Edwin Garvey",
+   "format": "",
+   "a-side": "",
+   "album_link": "Mighty Garvey!",
+   "misc_raw": "{{External music video|header=Official video|{{YouTube|qzTJEX4_Ssc|\"Mighty Quinn (Quinn The Eskimo)\" from ''[[TopPop]]''}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "qzTJEX4_Ssc",
+  "en_charts": {
+   "DE": 1,
+   "US": 10,
+   "UK": 1
+  },
   "de_box": {
    "titel": "Mighty Quinn (Quinn the Eskimo)",
    "interpret": "Manfred Mann",
@@ -1874,7 +2013,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "Mighty Quinn ist ein Folk-Rock-Song von Bob Dylan aus dem Jahr 1967. Das Stück wurde in der 1968 von Manfred Mann veröffentlichten Version ein Nummer-eins-Hit und Millionenseller. == Entstehungsgeschichte == Bob Dylan nahm das Lied zwischen Juni und August 1967 während der Sessions auf, aus denen später das Album The Basement Tapes zusammengestellt wurde. Es entstand mit zwei Titelvarianten (auf Self Portrait wird es The Mighty Quinn (Quinn the Eskimo) genannt, auf bobdylan.com heißt es Quinn th"
+  "de_lead": "Mighty Quinn ist ein Folk-Rock-Song von Bob Dylan aus dem Jahr 1967. Das Stück wurde in der 1968 von Manfred Mann veröffentlichten Version ein Nummer-eins-Hit und Millionenseller. == Entstehungsgeschichte == Bob Dylan nahm das Lied zwischen Juni und August 1967 während der Sessions auf, aus denen später das Album The Basement Tapes zusammengestellt wurde. Es entstand mit zwei Titelvarianten (auf Self Portrait wird es The Mighty Quinn (Quinn the Eskimo) genannt, auf bobdylan.com heißt es Quinn th",
+  "en_lead": "Quinn the Eskimo (The Mighty Quinn)\" (or \"The Mighty Quinn (Quinn the Eskimo)\") is a folk-rock song written and first recorded by Bob Dylan in 1967 during The Basement Tapes sessions. The song's first release was in January 1968 as \"Mighty Quinn\" in a version by the British band Manfred Mann, which became a great success. It has been recorded by a number of performers, often under the \"Mighty Quinn\" title. The subject of the song is the arrival of Quinn (an Eskimo), who prefers a more relaxed li"
  },
  "69": {
   "de_titel": null,
@@ -2385,8 +2525,30 @@
  "84": {
   "de_titel": "The Ballad of John and Yoko",
   "de_url": "https://de.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "The Ballad of John and Yoko",
+  "en_url": "https://en.wikipedia.org/wiki/The_Ballad_of_John_and_Yoko",
+  "en_box": {
+   "name": "The Ballad of John and Yoko",
+   "type": "single",
+   "artist": "the Beatles",
+   "album": "",
+   "from album": "",
+   "ep": "",
+   "released": "1969-05-30",
+   "label": "Apple",
+   "b-side": "Old Brown Shoe",
+   "format": "",
+   "a-side": "",
+   "album_link": null,
+   "misc_raw": "{{External music video|header=Promotional film|{{YouTube|v-1OgNqBkVE|\"The Ballad of John and Yoko\"}}\n }}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "v-1OgNqBkVE",
+  "en_charts": {
+   "US": 8,
+   "UK": 1
+  },
   "de_box": {
    "titel": "The Ballad of John and Yoko",
    "interpret": "The Beatles",
@@ -2410,7 +2572,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "The Ballad of John and Yoko ( für „Die Ballade von John und Yoko“) ist ein Folk-Rock-Song der britischen Band The Beatles. Das Stück wurde hauptsächlich von John Lennon geschrieben, auch wenn es – wie zu Beatles-Zeiten üblich – dem Copyright Lennon/McCartney zugeordnet wurde. Der Song wurde im Mai 1969 zusammen mit der Harrison-Komposition Old Brown Shoe als Single veröffentlicht. == Entstehung == mini|[[John Lennon und Yoko Ono beim „Bed-In“ in Amsterdam, 1969]] John Lennon verarbeitete in dies"
+  "de_lead": "The Ballad of John and Yoko ( für „Die Ballade von John und Yoko“) ist ein Folk-Rock-Song der britischen Band The Beatles. Das Stück wurde hauptsächlich von John Lennon geschrieben, auch wenn es – wie zu Beatles-Zeiten üblich – dem Copyright Lennon/McCartney zugeordnet wurde. Der Song wurde im Mai 1969 zusammen mit der Harrison-Komposition Old Brown Shoe als Single veröffentlicht. == Entstehung == mini|[[John Lennon und Yoko Ono beim „Bed-In“ in Amsterdam, 1969]] John Lennon verarbeitete in dies",
+  "en_lead": "The Ballad of John and Yoko\" is a song by the English rock band the Beatles. It was released as a non-album single in May 1969. Written by John Lennon and credited to the Lennon–McCartney partnership, the song chronicled the events surrounding the wedding of Lennon and Yoko Ono in March 1969. The song was the Beatles' 17th UK number-one single and their last for 54 years until \"Now and Then\" in 2023. In the United States it was banned by some radio stations because of references in the lyrics to"
  },
  "85": {
   "de_titel": "Oh Happy Day",
@@ -2823,8 +2986,31 @@
  "95": {
   "de_titel": "Spirit in the Sky",
   "de_url": "https://de.wikipedia.org/wiki/Spirit_in_the_Sky",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Spirit in the Sky",
+  "en_url": "https://en.wikipedia.org/wiki/Spirit_in_the_Sky",
+  "en_box": {
+   "name": "Spirit in the Sky",
+   "type": "single",
+   "artist": "Norman Greenbaum",
+   "album": "Spirit in the Sky",
+   "from album": "",
+   "ep": "",
+   "released": "December 1969",
+   "label": "Reprise",
+   "b-side": "Milk Cow",
+   "format": "",
+   "a-side": "",
+   "album_link": "Spirit in the Sky (album)",
+   "misc_raw": "{{External music video|header=Official audio|{{YouTube|xi_3GtQN2IA|\"Spirit in the Sky\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "xi_3GtQN2IA",
+  "en_charts": {
+   "DE": 1,
+   "US": 3,
+   "UK": 1
+  },
   "de_box": {
    "titel": "Spirit in the Sky",
    "interpret": "Norman Greenbaum",
@@ -2848,7 +3034,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "Spirit in the Sky ( für Geist im Himmel) ist ein Lied des US-amerikanischen Musikers Norman Greenbaum, das 1969 erschien. Es erreichte im Frühjahr 1970 international hohe Chartpositionen und wurde ein weltweiter Hit. Das Album, auf dem das One-Hit-Wonder veröffentlicht wurde, trug denselben Namen. == Entstehung == Nachdem sich in der zweiten Hälfte der 1960er-Jahre das US-amerikanische Psychedelic-Quartett Dr. West's Medicine Show and Junk Band getrennt hatte, dessen Mitglied Greenbaum war, unte"
+  "de_lead": "Spirit in the Sky ( für Geist im Himmel) ist ein Lied des US-amerikanischen Musikers Norman Greenbaum, das 1969 erschien. Es erreichte im Frühjahr 1970 international hohe Chartpositionen und wurde ein weltweiter Hit. Das Album, auf dem das One-Hit-Wonder veröffentlicht wurde, trug denselben Namen. == Entstehung == Nachdem sich in der zweiten Hälfte der 1960er-Jahre das US-amerikanische Psychedelic-Quartett Dr. West's Medicine Show and Junk Band getrennt hatte, dessen Mitglied Greenbaum war, unte",
+  "en_lead": "Spirit in the Sky\" is a song written and recorded by the American singer-songwriter Norman Greenbaum, and released in December 1969 from his album Spirit in the Sky. The single became a Gold record in the United States, selling two million copies from 1969 to 1970. It reached No. 3 on the US Billboard Hot 100 where it lasted for 15 wee"
  },
  "96": {
   "de_titel": "El cóndor pasa",
@@ -3108,8 +3295,38 @@
  "101": {
   "de_titel": "(I Never Promised You A) Rose Garden",
   "de_url": "https://de.wikipedia.org/wiki/(I_Never_Promised_You_A)_Rose_Garden",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Rose Garden (song)",
+  "en_url": "https://en.wikipedia.org/wiki/Rose_Garden_(song)",
+  "en_box": {
+   "name": "Rose Garden",
+   "type": "single",
+   "artist": "Lynn Anderson",
+   "album": "Rose Garden",
+   "from album": "",
+   "ep": "",
+   "released": "1970-10",
+   "label": "Columbia",
+   "b-side": "\"Nothing Between Us\"",
+   "format": "",
+   "a-side": "",
+   "album_link": "Rose Garden (album)",
+   "misc_raw": "{{External music video|header=Official audio|{{YouTube|KXHsWBKKNbI|\"(I Never Promised You A) Rose Garden\"}}}}",
+   "passt": true,
+   "boxnr": 3,
+   "vorlage": {
+    "name": "(I Never Promised You a) Rose Garden",
+    "artist": "Billy Joe Royal",
+    "released": "1967-11",
+    "album": "Billy Joe Royal featuring Hush",
+    "label": "Columbia"
+   }
+  },
+  "video": "5CxOzew6GkI",
+  "en_charts": {
+   "DE": 1,
+   "US": 3,
+   "UK": 3
+  },
   "de_box": {
    "passt": false,
    "vorlage": {
@@ -3133,7 +3350,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "(I Never Promised You A) Rose Garden ( für „Ich habe dir nie einen Rosengarten versprochen“) ist ein Country-Song des US-amerikanischen Sängers Billy Joe Royal, der 1967 erschien. Geschrieben wurde er von Joe South, der das Stück im Folgejahr ebenfalls veröffentlichte. Die Version von Lynn Anderson mit dem Titel Rose Garden aus dem Jahr 1970 wurde ein weltweiter Charthit. == Entstehung und Veröffentlichung == Geschrieben und produziert wurde das Lied vom US-amerikanischen Sänger und Texter Joe S"
+  "de_lead": "(I Never Promised You A) Rose Garden ( für „Ich habe dir nie einen Rosengarten versprochen“) ist ein Country-Song des US-amerikanischen Sängers Billy Joe Royal, der 1967 erschien. Geschrieben wurde er von Joe South, der das Stück im Folgejahr ebenfalls veröffentlichte. Die Version von Lynn Anderson mit dem Titel Rose Garden aus dem Jahr 1970 wurde ein weltweiter Charthit. == Entstehung und Veröffentlichung == Geschrieben und produziert wurde das Lied vom US-amerikanischen Sänger und Texter Joe S",
+  "en_lead": "Rose Garden\" (sometimes titled \"(I Never Promised You A) Rose Garden\") is a song written in 1967 by American singer-songwriter Joe South. It was first recorded by Billy Joe Royal on his 1967 studio album Billy Joe Royal Featuring Hush. Versions by South himself and Dobie Gray appeared shortly after the original. Gray's version became a minor hit in North America in 1969. In 1970, Lynn Anderson recorded \"Rose Garden\" after hearing Joe South's version. However, Anderson's producer rejected the son"
  },
  "102": {
   "de_titel": null,
@@ -3341,13 +3559,43 @@
  "119": {
   "de_titel": "Popcorn (Instrumentalstück)",
   "de_url": "https://de.wikipedia.org/wiki/Popcorn_(Instrumentalst%C3%BCck)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Popcorn (instrumental)",
+  "en_url": "https://en.wikipedia.org/wiki/Popcorn_(instrumental)",
+  "en_box": {
+   "name": "Popcorn",
+   "type": "single",
+   "artist": "Hot Butter",
+   "album": "Popcorn",
+   "from album": "",
+   "ep": "",
+   "released": "July 1972 (U.S.)",
+   "label": "Interfusion (AUS)|Musicor (US and Canada)",
+   "b-side": "At the Movies",
+   "format": "",
+   "a-side": "",
+   "album_link": null,
+   "misc_raw": "{{Audio sample\n | type        = single\n | file        = Hot Butter - Popcorn.ogg\n | description =\n}}",
+   "passt": true,
+   "boxnr": 1,
+   "vorlage": {
+    "name": "Popcorn",
+    "artist": "Gershon Kingsley",
+    "released": "1969",
+    "album": "Music to Moog By",
+    "label": "Audio Fidelity"
+   }
+  },
+  "video": "jwI1j7sslYI",
+  "en_charts": {
+   "DE": 1,
+   "UK": 5
+  },
   "de_box": null,
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Popcorn ist ein Instrumentalstück aus der frühen Synthiepop-Ära. Der Name leitet sich vom kurzen Staccato-Klang ab, der für die Melodie benutzt wird. Komponiert wurde das Stück von Gershon Kingsley, der es erstmals 1969 für sein Album Music to Moog By aufnahm, damals noch Pop Corn geschrieben. „Moog“ bezieht sich auf den Moog-Synthesizer, der in den späten 1960er Jahren für den Durchbruch der elektronischen Musik bei Studioproduktionen sorgte. 1971 nahm der Keyboarder Stan Free unter dem Pseudon"
+  "de_lead": "Popcorn ist ein Instrumentalstück aus der frühen Synthiepop-Ära. Der Name leitet sich vom kurzen Staccato-Klang ab, der für die Melodie benutzt wird. Komponiert wurde das Stück von Gershon Kingsley, der es erstmals 1969 für sein Album Music to Moog By aufnahm, damals noch Pop Corn geschrieben. „Moog“ bezieht sich auf den Moog-Synthesizer, der in den späten 1960er Jahren für den Durchbruch der elektronischen Musik bei Studioproduktionen sorgte. 1971 nahm der Keyboarder Stan Free unter dem Pseudon",
+  "en_lead": "Popcorn\" (originally titled \"Pop Corn\") is an instrumental song composed by Gershon Kingsley in 1969 for the album Music to Moog By. It was performed on the Moog synthesizer and released on the Audio Fidelity label. The name is a combination of pop for pop music and corn for kitsch. The song became a worldwide hit in 1972, when it was covered by Hot Butter, an American pop band.cite book |last1=Pinch |first1=Trevor |last2=Trocco |first2=Frank |title=Analog Days: The Invention and Impact of the M"
  },
  "120": {
   "de_titel": "Wig-Wam Bam",
@@ -3516,8 +3764,30 @@
  "130": {
   "de_titel": "The Ballroom Blitz",
   "de_url": "https://de.wikipedia.org/wiki/The_Ballroom_Blitz",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "The Ballroom Blitz",
+  "en_url": "https://en.wikipedia.org/wiki/The_Ballroom_Blitz",
+  "en_box": {
+   "name": "The Ballroom Blitz",
+   "type": "single",
+   "artist": "The Sweet",
+   "album": "Desolation Boulevard (US version)",
+   "from album": "",
+   "ep": "",
+   "released": "14 September 1973",
+   "label": "RCA (UK) / Capitol (US)",
+   "b-side": "\"Rock and Roll Disgrace\" (RCA)|\"Restless\" (Capitol)",
+   "format": "",
+   "a-side": "",
+   "album_link": "Desolation Boulevard",
+   "misc_raw": "{{external music video|header=Promo video|{{YouTube|r8pYpii2Atg|\"The Ballroom Blitz\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "r8pYpii2Atg",
+  "en_charts": {
+   "DE": 1,
+   "US": 16
+  },
   "de_box": {
    "titel": "The Ballroom Blitz",
    "interpret": "The Sweet",
@@ -3541,7 +3811,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "The Ballroom Blitz ist ein Lied der britischen Glam-Rock-Band The Sweet, komponiert von Nicky Chinn und Mike Chapman. == Entstehung == Der Titel The Ballroom Blitz wurde durch einen Auftritt der Band am 27. Januar 1973 in der Grand Hall in Kilmarnock in Schottland inspiriert, wo sie mit Flaschenwürfen von der Bühne vertrieben wurden. The Ballroom Blitz wurde im ehemaligen Audio International Studio (gegründet von George Martin), 18 Rodmarton Street in London,cite web |ur"
+  "de_lead": "The Ballroom Blitz ist ein Lied der britischen Glam-Rock-Band The Sweet, komponiert von Nicky Chinn und Mike Chapman. == Entstehung == Der Titel The Ballroom Blitz wurde durch einen Auftritt der Band am 27. Januar 1973 in der Grand Hall in Kilmarnock in Schottland inspiriert, wo sie mit Flaschenwürfen von der Bühne vertrieben wurden. The Ballroom Blitz wurde im ehemaligen Audio International Studio (gegründet von George Martin), 18 Rodmarton Street in London,cite web |ur",
+  "en_lead": "The Ballroom Blitz\" is a song by British glam rock band The Sweet, written by Nicky Chinn and Mike Chapman. The song reached number one in Canada, number two in the UK Singles Chart and the Australian Chart, and number five on the US Billboard Hot 100. ==Background== \"The Ballroom Blitz\" was inspired by an incident on 27 January 1973 when the band were performing at the Grand Hall in Kilmarnock, Scotland, and were driven offstage by a bottling. ==History and description == The song was recorded "
  },
  "131": {
   "de_titel": null,
@@ -3673,8 +3944,29 @@
  "138": {
   "de_titel": "Sugar Baby Love",
   "de_url": "https://de.wikipedia.org/wiki/Sugar_Baby_Love",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Sugar Baby Love",
+  "en_url": "https://en.wikipedia.org/wiki/Sugar_Baby_Love",
+  "en_box": {
+   "name": "Sugar Baby Love",
+   "type": "single",
+   "artist": "The Rubettes",
+   "album": "Wear It's 'At",
+   "from album": "",
+   "ep": "",
+   "released": "January 1974",
+   "label": "Polydor",
+   "b-side": "You Could Have Told Me",
+   "format": "",
+   "a-side": "",
+   "album_link": "Wear It's 'At",
+   "misc_raw": "",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "nkhvksa-50w",
+  "en_charts": {
+   "DE": 1
+  },
   "de_box": {
    "titel": "Sugar Baby Love",
    "interpret": "The Rubettes",
@@ -3698,7 +3990,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "Sugar Baby Love, aufgenommen im Herbst 1973 und veröffentlicht im Januar 1974, ist ein Bubblegum-Popsong und die Debütsingle von The Rubettes. Geschrieben von Wayne Bickerton und Tony Waddington, produziert von Bickerton, erstellt von John Mackswith in den Lansdowne Recording Studios und mit dem Gesang von Paul Da Vinci, war Sugar Baby Love die einzige Nummer-eins-Single der Band in den britischen Singlecharts und hielt sich im Mai 1974 vier Wochen lang an der Spitze der Charts. == Entstehung de"
+  "de_lead": "Sugar Baby Love, aufgenommen im Herbst 1973 und veröffentlicht im Januar 1974, ist ein Bubblegum-Popsong und die Debütsingle von The Rubettes. Geschrieben von Wayne Bickerton und Tony Waddington, produziert von Bickerton, erstellt von John Mackswith in den Lansdowne Recording Studios und mit dem Gesang von Paul Da Vinci, war Sugar Baby Love die einzige Nummer-eins-Single der Band in den britischen Singlecharts und hielt sich im Mai 1974 vier Wochen lang an der Spitze der Charts. == Entstehung de",
+  "en_lead": "Sugar Baby Love\" is a bubblegum pop song by English musical group the Rubettes, released as their debut single. Written by Wayne Bickerton and Tony Waddington and produced by Bickerton, the song was recorded in late 1973 and released in January 1974. \"Sugar Baby Love\" was the band's only number one single on the UK Singles Chart, spending four weeks at the top of the chart in May 1974.<ref name="
  },
  "139": {
   "de_titel": "Theo, wir fahr’n nach Lodz",
@@ -3718,8 +4011,31 @@
  "140": {
   "de_titel": "Rock Your Baby",
   "de_url": "https://de.wikipedia.org/wiki/Rock_Your_Baby",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Rock Your Baby",
+  "en_url": "https://en.wikipedia.org/wiki/Rock_Your_Baby",
+  "en_box": {
+   "name": "Rock Your Baby",
+   "type": "single",
+   "artist": "George McCrae",
+   "album": "Rock Your Baby",
+   "from album": "",
+   "ep": "",
+   "released": "May 1974",
+   "label": "* TK / Jay Boy (UK)",
+   "b-side": "Rock Your Baby (Part 2)",
+   "format": "",
+   "a-side": "",
+   "album_link": null,
+   "misc_raw": "{{External music video|{{YouTube|gutE8I0Tk3E|\"Rock Your Baby\" (TopPop)}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "gutE8I0Tk3E",
+  "en_charts": {
+   "DE": 1,
+   "US": 38,
+   "UK": 8
+  },
   "de_box": {
    "titel": "Rock Your Baby",
    "interpret": "George McCrae",
@@ -3743,7 +4059,8 @@
    "jahr": "1974"
   },
   "de_label_text": null,
-  "de_lead": "Rock Your Baby ist ein Popsong von George McCrae aus dem Jahr 1974. Mit mehr als elf Millionen verkauften Exemplaren gehört der Disco-Titel zu den erfolgreichsten Singles. == Entstehung == Der Titel wurde von Harry Wayne Casey und Richard Finch geschrieben, die das Stück für ihre eigene Gruppe KC and the Sunshine Band vorsahen. Ursprünglich sollte Rock Your Baby eine Instrumentalnummer werden, doch dann entschieden sich Casey und Finch dafür, einen Text zu verfassen. Bei der Aufnahme des Songs m"
+  "de_lead": "Rock Your Baby ist ein Popsong von George McCrae aus dem Jahr 1974. Mit mehr als elf Millionen verkauften Exemplaren gehört der Disco-Titel zu den erfolgreichsten Singles. == Entstehung == Der Titel wurde von Harry Wayne Casey und Richard Finch geschrieben, die das Stück für ihre eigene Gruppe KC and the Sunshine Band vorsahen. Ursprünglich sollte Rock Your Baby eine Instrumentalnummer werden, doch dann entschieden sich Casey und Finch dafür, einen Text zu verfassen. Bei der Aufnahme des Songs m",
+  "en_lead": "Rock Your Baby\" is the debut single by American singer George McCrae. Written and produced by Harry Wayne Casey and Richard Finch of KC and the Sunshine Band, \"Rock Your Baby\" became an early landmark recording of disco. It was the only international hit for McCrae. The song spent two weeks at number one on the US [[Billboard Hot 100|Billboard"
  },
  "141": {
   "de_titel": "Kung Fu Fighting",
@@ -3802,8 +4119,20 @@
  "142": {
   "de_titel": "Soleado",
   "de_url": "https://de.wikipedia.org/wiki/Soleado",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Soleado",
+  "en_url": "https://en.wikipedia.org/wiki/Soleado",
+  "en_box": {
+   "passt": false,
+   "vorlage": {
+    "name": "Soleado",
+    "artist": "Daniel Sentacruz Ensemble",
+    "released": "1974",
+    "album": "Soleado",
+    "label": "La voce del padrone"
+   }
+  },
+  "video": null,
+  "en_charts": {},
   "de_box": {
    "passt": false,
    "vorlage": {
@@ -3823,7 +4152,8 @@
   },
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Soleado ist ein textloses Lied, das der Italiener Ciro Dammicco komponierte und unter seinem Pseudonym „Zacar“ veröffentlichte. Mit einem deutschen Text, gesungen von Michael Holm, wurde es 1974 unter dem Titel Tränen lügen nicht bekannt. Ebenso wurde die Melodie für das Weihnachtslied When a Child Is Born adaptiert. Das Lied basiert auf einer früheren Komposition Le rose blu, die Ciro Dammicco 1972 veröffentlicht hatte. 1974 wurde es vom Daniel Sentacruz Ensemble aufgenommen, dem Dammicco angeh"
+  "de_lead": "Soleado ist ein textloses Lied, das der Italiener Ciro Dammicco komponierte und unter seinem Pseudonym „Zacar“ veröffentlichte. Mit einem deutschen Text, gesungen von Michael Holm, wurde es 1974 unter dem Titel Tränen lügen nicht bekannt. Ebenso wurde die Melodie für das Weihnachtslied When a Child Is Born adaptiert. Das Lied basiert auf einer früheren Komposition Le rose blu, die Ciro Dammicco 1972 veröffentlicht hatte. 1974 wurde es vom Daniel Sentacruz Ensemble aufgenommen, dem Dammicco angeh",
+  "en_lead": "\"Soleado\" (Spanish: \"Sunny\") is a mainly instrumental piece of music composed by Ciro Dammicco under the alias \"Zacar\", based on his earlier composition \"Le rose blu\" (1972). The song was recorded in 1974 by Dammico's band, the Daniel Sentacruz Ensemble, and presented at that year's edition of Festivalbar. It became an instant hit, selling over five million copies in Europe. ==Cover versions== Following the success of Soleado, many artists went on to cover the song adding lyrics. In 1974 Spanish"
  },
  "143": {
   "de_titel": "You Ain’t Seen Nothing Yet",
@@ -4022,8 +4352,30 @@
  "149": {
   "de_titel": "SOS (ABBA-Lied)",
   "de_url": "https://de.wikipedia.org/wiki/SOS_(ABBA-Lied)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "SOS (ABBA song)",
+  "en_url": "https://en.wikipedia.org/wiki/SOS_(ABBA_song)",
+  "en_box": {
+   "name": "SOS",
+   "type": "single",
+   "artist": "ABBA",
+   "album": "ABBA",
+   "from album": "",
+   "ep": "",
+   "released": "1975-06-03",
+   "label": "Polar (Scandinavia)|Epic (UK)|Atlantic (N. America)",
+   "b-side": "Man in the Middle",
+   "format": "",
+   "a-side": "",
+   "album_link": "ABBA (album)",
+   "misc_raw": "{{External music video|{{YouTube|cvChjHcABPA|\"SOS\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "cvChjHcABPA",
+  "en_charts": {
+   "DE": 1,
+   "US": 15
+  },
   "de_box": {
    "titel": "SOS",
    "interpret": "ABBA",
@@ -4047,7 +4399,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "SOS ist ein Song der schwedischen Popgruppe ABBA aus dem Jahre 1975, der als „erster richtiger Popsong“ der Gruppe gilt. Die Musik stammt von Benny Andersson, Text und Titel von Stig Anderson und Björn Ulvaeus, die Soli wurden von Agnetha Fältskog übernommen. Im Juni 1975 wurde SOS als dritte Single aus dem Album ABBA ausgekoppelt, erreichte in sieben Ländern die Spitzenposition der Charts und wurde in zehn weiteren Ländern zum Top-Ten-Hit. == Entstehung == Die Aufnahmen für SOS waren unter den "
+  "de_lead": "SOS ist ein Song der schwedischen Popgruppe ABBA aus dem Jahre 1975, der als „erster richtiger Popsong“ der Gruppe gilt. Die Musik stammt von Benny Andersson, Text und Titel von Stig Anderson und Björn Ulvaeus, die Soli wurden von Agnetha Fältskog übernommen. Im Juni 1975 wurde SOS als dritte Single aus dem Album ABBA ausgekoppelt, erreichte in sieben Ländern die Spitzenposition der Charts und wurde in zehn weiteren Ländern zum Top-Ten-Hit. == Entstehung == Die Aufnahmen für SOS waren unter den ",
+  "en_lead": "SOS\" is a song by the Swedish pop music group ABBA, recorded for their eponymous third album ABBA (1975). The track features Agnetha Fältskog on lead vocals, and was written by Björn Ulvaeus, Benny Andersson, and Stig Anderson, and produced by Ulvaeus and Andersson. It was released on 3 June 1975 as the fifth single from the album via Polar Music. No singular B-side was issued, although \"Man in the Middle\" was used in most releases. Fältskog later recorded the song in Swedish for her 1975 solo a"
  },
  "150": {
   "de_titel": null,
@@ -4094,14 +4447,16 @@
    "DE": 1
   },
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Moviestar",
-    "interpret": "",
-    "veröffentlichung": "1975",
-    "album": "Moviestar",
-    "label": ""
-   }
+   "titel": "Moviestar",
+   "interpret": "",
+   "veröffentlichung": "1975",
+   "label": "",
+   "album": "Moviestar",
+   "autor": "Harpo",
+   "musik": "",
+   "text": "",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
@@ -4215,13 +4570,17 @@
  "156": {
   "de_titel": "Rocky",
   "de_url": "https://de.wikipedia.org/wiki/Rocky",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Rocky",
+  "en_url": "https://en.wikipedia.org/wiki/Rocky",
+  "en_box": null,
+  "video": null,
+  "en_charts": {},
   "de_box": null,
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Rocky (auch bekannt als Rocky – Die Chance seines Lebens) ist ein US-amerikanischer Boxerfilm des Regisseurs John G. Avildsen mit Sylvester Stallone um die Titelfigur des italo-amerikanischen Boxers Rocky Balboa. Der Film wurde 1976 überraschenderweise ein riesiger Kassenschlager und gewann im Folgejahr drei Oscars, darunter die höchste Auszeichnung als Bester Film. Er begründete eine Filmreihe mit bisher insgesamt neun Rocky-Filmen. Der zuvor selbst perspektivlose Stallone hatte neben der Haupt"
+  "de_lead": "Rocky (auch bekannt als Rocky – Die Chance seines Lebens) ist ein US-amerikanischer Boxerfilm des Regisseurs John G. Avildsen mit Sylvester Stallone um die Titelfigur des italo-amerikanischen Boxers Rocky Balboa. Der Film wurde 1976 überraschenderweise ein riesiger Kassenschlager und gewann im Folgejahr drei Oscars, darunter die höchste Auszeichnung als Bester Film. Er begründete eine Filmreihe mit bisher insgesamt neun Rocky-Filmen. Der zuvor selbst perspektivlose Stallone hatte neben der Haupt",
+  "en_lead": "Rocky is a 1976 American sports drama film directed by John G. Avildsen and written by and starring Sylvester Stallone. It is the first installment in the Rocky film series and also stars Talia Shire, Burt Young, Carl Weathers, and Burgess Meredith. In the film, Rocky Balboa (Stallone), a poor small-time club fighter and loanshark debt collector from Philadelphia, gets an unlikely once in a lifetime shot at the world heavyweight championship held by Apollo Creed (Weathers). Rocky entered develop"
  },
  "157": {
   "de_titel": "Fernando (Lied)",
@@ -4596,8 +4955,38 @@
  "164": {
   "de_titel": "Sunny (Lied)",
   "de_url": "https://de.wikipedia.org/wiki/Sunny_(Lied)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Sunny (Bobby Hebb song)",
+  "en_url": "https://en.wikipedia.org/wiki/Sunny_(Bobby_Hebb_song)",
+  "en_box": {
+   "name": "Sunny",
+   "type": "single",
+   "artist": "Boney M.",
+   "album": "Take the Heat off Me",
+   "from album": "",
+   "ep": "",
+   "released": "1976",
+   "label": "Hansa (FRG) / Atlantic (UK) / Atco (U.S.)",
+   "b-side": "\"New York City\"",
+   "format": "",
+   "a-side": "",
+   "album_link": "Take the Heat off Me",
+   "misc_raw": "{{External music video|header=Audio video|{{YouTube|ghGiv7YLC7Q|\"Boney M. - Sunny (Official Audio)\"}}}}",
+   "passt": true,
+   "boxnr": 3,
+   "vorlage": {
+    "name": "Sunny",
+    "artist": "Bobby Hebb",
+    "released": "June 1966",
+    "album": "Sunny",
+    "label": "Philips"
+   }
+  },
+  "video": "J-5xGXpNt74",
+  "en_charts": {
+   "DE": 1,
+   "US": 27,
+   "UK": 3
+  },
   "de_box": {
    "passt": false,
    "vorlage": {
@@ -4617,7 +5006,8 @@
   },
   "de_charts_us": null,
   "de_label_text": "Philips",
-  "de_lead": "Sunny ist ein von Bobby Hebb geschriebener und gesungener Soulsong, der im Oktober 1965 erstmals veröffentlicht und durch zahlreiche Coverversionen zum Evergreen wurde. Boney M. erreichte 1976 mit einer Disco-Version Platz eins der Hitparade in Deutschland und Österreich. == Entstehung == Robert „Bobby“ Hebb komponierte bereits seit 1958. Er schrieb Sunny 1963 in Erinnerung an seinen Bruder Hal, der im November desselben Jahres einen Tag nach der Ermordung John F. Kennedys durch eine Messerstech"
+  "de_lead": "Sunny ist ein von Bobby Hebb geschriebener und gesungener Soulsong, der im Oktober 1965 erstmals veröffentlicht und durch zahlreiche Coverversionen zum Evergreen wurde. Boney M. erreichte 1976 mit einer Disco-Version Platz eins der Hitparade in Deutschland und Österreich. == Entstehung == Robert „Bobby“ Hebb komponierte bereits seit 1958. Er schrieb Sunny 1963 in Erinnerung an seinen Bruder Hal, der im November desselben Jahres einen Tag nach der Ermordung John F. Kennedys durch eine Messerstech",
+  "en_lead": "Sunny\" is a soul jazz standard written by the American singer and songwriter Bobby Hebb in 1963. It is one of the most performed and recorded popular songs, with hundreds of versions released (BMI lists \"Sunny\" No. 25 in its \"Top 100 songs of the century\".) and its chord progression influencing later songs. == Background and composition == thumb|upright|Bobby Hebb, 1966 Hebb's parents, William and Ovalla Hebb, were both blind musicians. Hebb"
  },
  "165": {
   "de_titel": "Living Next Door to Alice",
@@ -5062,8 +5452,30 @@
  "179": {
   "de_titel": "Rivers of Babylon",
   "de_url": "https://de.wikipedia.org/wiki/Rivers_of_Babylon",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Rivers of Babylon",
+  "en_url": "https://en.wikipedia.org/wiki/Rivers_of_Babylon",
+  "en_box": {
+   "name": "Rivers of Babylon",
+   "type": "single",
+   "artist": "Boney M.",
+   "album": "Nightflight to Venus",
+   "from album": "",
+   "ep": "",
+   "released": "3 April 1978",
+   "label": "Hansa (FRG)|Sire (US)|Atlantic (UK/AUS)",
+   "b-side": "Brown Girl in the Ring",
+   "format": "",
+   "a-side": "",
+   "album_link": "Nightflight to Venus",
+   "misc_raw": "{{External music video|{{YouTube|Wt3-ASjBofE|\"Rivers of Babylon\" (''TopPop'', 1978)}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "Wt3-ASjBofE",
+  "en_charts": {
+   "DE": 1,
+   "UK": 1
+  },
   "de_box": {
    "passt": false,
    "vorlage": {
@@ -5087,7 +5499,8 @@
    "jahr": null
   },
   "de_label_text": null,
-  "de_lead": "Rivers of Babylon ist ein 1978 durch die deutsche Disco-Gruppe Boney M. bekanntgewordener Song. Das Original aus dem Jahr 1970 stammt von der Rocksteady-Gruppe The Melodians und beruht auf Texten des Alten Testaments. Das Stück gehörte lange Zeit zu den meistverkauften Produktionen der deutschen Musikindustrie. == Historischer Hintergrund == === Bibel === mini|An den Flüssen von Babylon, Gemälde von [[Gebhard Fugel, um 1920]] Das Lied basiert auf dem biblischen Psalm 137,1–4, einem Klagelied des"
+  "de_lead": "Rivers of Babylon ist ein 1978 durch die deutsche Disco-Gruppe Boney M. bekanntgewordener Song. Das Original aus dem Jahr 1970 stammt von der Rocksteady-Gruppe The Melodians und beruht auf Texten des Alten Testaments. Das Stück gehörte lange Zeit zu den meistverkauften Produktionen der deutschen Musikindustrie. == Historischer Hintergrund == === Bibel === mini|An den Flüssen von Babylon, Gemälde von [[Gebhard Fugel, um 1920]] Das Lied basiert auf dem biblischen Psalm 137,1–4, einem Klagelied des",
+  "en_lead": "Rivers of Babylon\" is a Rastafari song written and recorded by Brent Dowe and Trevor McNaughton of the Jamaican reggae group the Melodians in 1970. The lyrics are adapted from the texts of Psalms 19 and 137 in the Hebrew Bible. The Melodians' original version of the song appeared on the soundtrack album for the 1972 movie The Harder They Come, which made it internationally known. The song was popularized in Europe by the 1978 Boney M. cover version, which was awarded a platinum disc and is one o"
  },
  "180": {
   "de_titel": null,
@@ -5098,8 +5511,30 @@
  "181": {
   "de_titel": "Rasputin (Lied)",
   "de_url": "https://de.wikipedia.org/wiki/Rasputin_(Lied)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Rasputin (song)",
+  "en_url": "https://en.wikipedia.org/wiki/Rasputin_(song)",
+  "en_box": {
+   "name": "Rasputin",
+   "type": "single",
+   "artist": "Boney M.",
+   "album": "Nightflight to Venus",
+   "from album": "",
+   "ep": "",
+   "released": "28 August 1978",
+   "label": "*Hansa / Sire / Atlantic",
+   "b-side": "\"Never Change Lovers in the Middle of the Night\" (Europe, Australia, Mexico, Japan, Colombia, Canada, New Zealand) / \"Heart of Gold\" (Brazil) / \"Nightflight to Venus\" (Poland, Chile) / \"Painter Man\" (Europe, Turkey, Yugoslavia, Madagascar, Bolivia, India) / \"He Was a Steppenwolf\" (Rhodesia, U.S., South Africa)",
+   "format": "",
+   "a-side": "",
+   "album_link": "Nightflight to Venus",
+   "misc_raw": "{{External music video|header=Audio video|{{YouTube|5Z0dxsFmX7c|\"Rasputin\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "5Z0dxsFmX7c",
+  "en_charts": {
+   "DE": 1,
+   "UK": 11
+  },
   "de_box": {
    "titel": "Rasputin",
    "interpret": "Boney M.",
@@ -5119,7 +5554,8 @@
   },
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Rasputin ist ein Popsong der deutschen Discogruppe Boney M. aus dem Jahr 1978, in dem sie das Leben des russischen Wanderpredigers und Geistheilers Grigori Rasputin thematisierten. Er erschien als Single gemeinsam mit dem Titel Painter Man. Die Single wurde ein Nummer-eins-Hit in den deutschen und österreichischen Singlecharts und war international erfolgreich. == Hintergrund und Veröffentlichung == Das Lied wurde von Farian für sein Bandprojekt Boney M. aufgenommen und erschien im August 1978 a"
+  "de_lead": "Rasputin ist ein Popsong der deutschen Discogruppe Boney M. aus dem Jahr 1978, in dem sie das Leben des russischen Wanderpredigers und Geistheilers Grigori Rasputin thematisierten. Er erschien als Single gemeinsam mit dem Titel Painter Man. Die Single wurde ein Nummer-eins-Hit in den deutschen und österreichischen Singlecharts und war international erfolgreich. == Hintergrund und Veröffentlichung == Das Lied wurde von Farian für sein Bandprojekt Boney M. aufgenommen und erschien im August 1978 a",
+  "en_lead": "Rasputin\" is a song by German-based pop and Eurodisco group Boney M. It was released on 28 August 1978 as the second single from their third studio album Nightflight to Venus (1978). Written by the group's creator Frank Farian, along with George Reyam and Fred Jay, it is a song about Grigori Rasputin, a friend and advisor of Emperor Nicholas II and his family during the early 20th century. The song describes Rasputin as a playboy, mystical healer, and political manipulator. It is the band's sign"
  },
  "182": {
   "de_titel": null,
@@ -5210,16 +5646,16 @@
   "video": null,
   "en_charts": {},
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Mary’s Boy Child",
-    "interpret": "",
-    "veröffentlichung": "Dezember 1956",
-    "album": "",
-    "label": ""
-   },
-   "cover_jahr": 1978,
-   "cover_name": "Boney M."
+   "titel": "Mary’s Boy Child",
+   "interpret": "",
+   "veröffentlichung": "Dezember 1956",
+   "label": "",
+   "album": "",
+   "autor": "Jester Hairston",
+   "musik": "",
+   "text": "",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": {
    "platz": 50,
@@ -5385,17 +5821,41 @@
  "190": {
   "de_titel": "Pop Muzik",
   "de_url": "https://de.wikipedia.org/wiki/Pop_Muzik",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Pop Muzik",
+  "en_url": "https://en.wikipedia.org/wiki/Pop_Muzik",
+  "en_box": {
+   "name": "Pop Muzik",
+   "type": "single",
+   "artist": "M",
+   "album": "New York • London • Paris • Munich",
+   "from album": "",
+   "ep": "",
+   "released": "1979-3-16",
+   "label": "* MCA / EMI / Sire",
+   "b-side": "M Factor",
+   "format": "",
+   "a-side": "",
+   "album_link": "New York–London–Paris–Munich",
+   "misc_raw": "{{external music video|{{YouTube|gPoiv0sZ4s4|\"Pop Muzik\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "gPoiv0sZ4s4",
+  "en_charts": {
+   "DE": 1,
+   "UK": 2
+  },
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Pop Muzik",
-    "interpret": "M",
-    "veröffentlichung": "16. März 1979",
-    "album": "New York–London–Paris–Munich",
-    "label": "MCA"
-   }
+   "titel": "Pop Muzik",
+   "interpret": "M",
+   "veröffentlichung": "16. März 1979",
+   "label": "MCA",
+   "album": "New York–London–Paris–Munich",
+   "autor": "Robin Scott",
+   "musik": "",
+   "text": "",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": {
    "platz": 1,
@@ -5408,13 +5868,17 @@
    "jahr": "1979"
   },
   "de_label_text": null,
-  "de_lead": "Pop Muzik ist ein Lied von M aus dem Jahr 1979, das von Robin Scott geschrieben und produziert wurde. Es erschien auf dem Album New York–London–Paris–Munich. == Geschichte == Ursprünglich wurde das Lied im R&B-Funk-Stil konzipiert, bis ein Freund von Robin Scott ihm den Einsatz von Synthesizern vorschlug. Scott beschrieb in einem Interview die Entstehung von Pop Muzik: Zitat |Text=I was looking to make a fusion of various styles which somehow would summarise the last 25 years of pop music. It wa"
+  "de_lead": "Pop Muzik ist ein Lied von M aus dem Jahr 1979, das von Robin Scott geschrieben und produziert wurde. Es erschien auf dem Album New York–London–Paris–Munich. == Geschichte == Ursprünglich wurde das Lied im R&B-Funk-Stil konzipiert, bis ein Freund von Robin Scott ihm den Einsatz von Synthesizern vorschlug. Scott beschrieb in einem Interview die Entstehung von Pop Muzik: Zitat |Text=I was looking to make a fusion of various styles which somehow would summarise the last 25 years of pop music. It wa",
+  "en_lead": "Pop Muzik\" is a song by the English new wave and synth-pop music project M, from its debut studio album New York • London • Paris • Munich (1979). The song was accompanied by a well-received music video (directed by Brian Grant) showing lead vocalist Robin Scott as a disc jockey (DJ) behind an exaggerated turntable setup, at times flanked by two female models who sang and danced in a robotic manner. The video also featured Scott's then-partner Brigit Novik, who provided the backing vocals for th"
  },
  "191": {
   "de_titel": "So bist du",
   "de_url": "https://de.wikipedia.org/wiki/So_bist_du",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Steppenwolf (Peter Maffay album)",
+  "en_url": "https://en.wikipedia.org/wiki/Steppenwolf_(Peter_Maffay_album)",
+  "en_box": null,
+  "video": null,
+  "en_charts": {},
   "de_box": {
    "titel": "So bist du",
    "interpret": "Peter Maffay",
@@ -5434,7 +5898,8 @@
   },
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "So bist du ist ein Lied von Peter Maffay, das als Single aus dem Album Steppenwolf aus dem Jahr 1979 ausgekoppelt wurde. Es ist sein zweiter und bisher letzter Nummer-eins-Hit nach Du aus dem Jahr 1970. Zudem war es die meistverkaufte Single des Jahres 1979 in Deutschland. == Entstehung und Inhalt == Der Song wurde von Maffay geschrieben, der Text stammt von Bernd Meinunger. Produziert wurde er von Maffay gemeinsam mit Peter Wagner. Die Pop-/Schlager-Ballade ist mit Akustikgitarre, Bass, Schlagz"
+  "de_lead": "So bist du ist ein Lied von Peter Maffay, das als Single aus dem Album Steppenwolf aus dem Jahr 1979 ausgekoppelt wurde. Es ist sein zweiter und bisher letzter Nummer-eins-Hit nach Du aus dem Jahr 1970. Zudem war es die meistverkaufte Single des Jahres 1979 in Deutschland. == Entstehung und Inhalt == Der Song wurde von Maffay geschrieben, der Text stammt von Bernd Meinunger. Produziert wurde er von Maffay gemeinsam mit Peter Wagner. Die Pop-/Schlager-Ballade ist mit Akustikgitarre, Bass, Schlagz",
+  "en_lead": "Steppenwolf is an album of rock music produced and played by Peter Maffay, which was recorded in Germany and went on sale in 1979. It contains parts of his early work, and some of the music he recorded and played with peace activists / singers such as Donovan. The album topped the charts in Germany, staying there for 9 weeks and continued charting for over a year. The single, \"So bist du\", also hit No. 1, doing so for three weeks. == Track listing == Track listing | headline = Side one | title1 "
  },
  "192": {
   "de_titel": "El Lute (Lied)",
@@ -5536,22 +6001,44 @@
  "196": {
   "de_titel": "Seemann (deine Heimat ist das Meer)",
   "de_url": "https://de.wikipedia.org/wiki/Seemann_(deine_Heimat_ist_das_Meer)",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Seemann (Lolita song)",
+  "en_url": "https://en.wikipedia.org/wiki/Seemann_(Lolita_song)",
+  "en_box": {
+   "name": "Seemann (deine Heimat ist das Meer)",
+   "type": "single",
+   "artist": "Lolita",
+   "album": "",
+   "from album": "",
+   "ep": "",
+   "released": "February 1960",
+   "label": "Polydor",
+   "b-side": "\"La Luna (Quando La Luna)\"|(original A-side)",
+   "format": "",
+   "a-side": "",
+   "album_link": null,
+   "misc_raw": "",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": null,
+  "en_charts": {},
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "Seemann (deine Heimat ist das Meer)",
-    "interpret": "",
-    "veröffentlichung": "1960",
-    "album": "",
-    "label": "Polydor"
-   }
+   "titel": "Seemann (deine Heimat ist das Meer)",
+   "interpret": "",
+   "veröffentlichung": "1960",
+   "label": "Polydor",
+   "album": "",
+   "autor": "Fini Busch, / Werner Scharfenberger",
+   "musik": "",
+   "text": "",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": "Polydor",
-  "de_lead": "Seemann (deine Heimat ist das Meer) ist ein Schlager, der 1960 von Lolita veröffentlicht wurde und der auch international sehr erfolgreich war. == Entstehungsgeschichte == Der Wiener Musikproduzent Gerhard Mendelson suchte für den Titel La Luna (geschrieben von Ralph Maria Siegel) noch eine B-Seite. Schlagertexterin Fini Busch verfasste mit Komponist Werner Scharfenberger Seemann (deine Heimat ist das Meer), der nach Konsultationen mit Rundfunkstationen als A-Seite ausgewählt wurde. Das Lied han"
+  "de_lead": "Seemann (deine Heimat ist das Meer) ist ein Schlager, der 1960 von Lolita veröffentlicht wurde und der auch international sehr erfolgreich war. == Entstehungsgeschichte == Der Wiener Musikproduzent Gerhard Mendelson suchte für den Titel La Luna (geschrieben von Ralph Maria Siegel) noch eine B-Seite. Schlagertexterin Fini Busch verfasste mit Komponist Werner Scharfenberger Seemann (deine Heimat ist das Meer), der nach Konsultationen mit Rundfunkstationen als A-Seite ausgewählt wurde. Das Lied han",
+  "en_lead": "Seemann (Deine Heimat ist das Meer)\" (English translation \"Sailor (Your Home is the Sea)\") is a song originally written in German by Werner Scharfenberger (de) and lyricist Fini Busch (de). A 1959 German-language recording by Lolita became an international hit in 1960–61. The song was covered in a number of languages, most notably by Petula Clark who had her first #1 UK hit with the English-language rendering \"Sailor\". Clark was also afforded international success with both \"Sailor\" and the Fren"
  },
  "197": {
   "de_titel": "’O sole mio",
@@ -5581,16 +6068,16 @@
    "UK": 1
   },
   "de_box": {
-   "passt": false,
-   "vorlage": {
-    "titel": "’O sole mio",
-    "interpret": "",
-    "veröffentlichung": "April 1898",
-    "album": "",
-    "label": ""
-   },
-   "cover_jahr": 1960,
-   "cover_name": "Elvis Presley / (It’s Now or Never)"
+   "titel": "’O sole mio",
+   "interpret": "",
+   "veröffentlichung": "April 1898",
+   "label": "",
+   "album": "",
+   "autor": "",
+   "musik": "Eduardo Di Capua, / Alfredo Mazzucchi",
+   "text": "Giovanni Capurro",
+   "album_link": null,
+   "passt": true
   },
   "de_charts": null,
   "de_charts_us": null,
@@ -5715,13 +6202,26 @@
  "204": {
   "de_titel": "Save the Last Dance for Me",
   "de_url": "https://de.wikipedia.org/wiki/Save_the_Last_Dance_for_Me",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Save the Last Dance for Me",
+  "en_url": "https://en.wikipedia.org/wiki/Save_the_Last_Dance_for_Me",
+  "en_box": {
+   "passt": false,
+   "vorlage": {
+    "name": "Save the Last Dance for Me",
+    "artist": "The Drifters",
+    "released": "August 1960",
+    "album": "Save the Last Dance for Me",
+    "label": "Atlantic"
+   }
+  },
+  "video": "BmTmF6neTTg",
+  "en_charts": {},
   "de_box": null,
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Save the Last Dance for Me ist ein US-amerikanischer Popsong und Evergreen, der von Doc Pomus und Mort Shuman geschrieben wurde. Das Stück wurde 1960 mit den Drifters ein Nummer-eins-Hit in den Vereinigten Staaten. 1961 belegte Ivo Robić mit der Coverversion Mit 17 fängt das Leben erst an den zweiten Platz in Deutschland. == Entstehungsgeschichte == Doc Pomus fand beim Aufräumen eine alte Hochzeitskarte, die ihn an die Hochzeit mit seiner Frau und den Hochzeitstanz erinnerte. Er schrieb daraufhi"
+  "de_lead": "Save the Last Dance for Me ist ein US-amerikanischer Popsong und Evergreen, der von Doc Pomus und Mort Shuman geschrieben wurde. Das Stück wurde 1960 mit den Drifters ein Nummer-eins-Hit in den Vereinigten Staaten. 1961 belegte Ivo Robić mit der Coverversion Mit 17 fängt das Leben erst an den zweiten Platz in Deutschland. == Entstehungsgeschichte == Doc Pomus fand beim Aufräumen eine alte Hochzeitskarte, die ihn an die Hochzeit mit seiner Frau und den Hochzeitstanz erinnerte. Er schrieb daraufhi",
+  "en_lead": "Save the Last Dance for Me\" is a song written by Doc Pomus and Mort Shuman, first recorded in 1960 by American musical group the Drifters with Ben E. King on lead vocals. It has since been covered by several artists, including Tommy Leonetti, the DeFranco Family, Dolly Parton, Emmylou Harris, and Michael Bublé. ==Drifters' version== In a 1990 interview, songwriter Doc Pomus tells the story of the song being recorded by the Drifters and originally designated as the B-side of the record. He credit"
  },
  "205": {
   "de_titel": null,
@@ -5977,24 +6477,59 @@
  "223": {
   "de_titel": "Rag Doll",
   "de_url": "https://de.wikipedia.org/wiki/Rag_Doll",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Rag Doll (The Four Seasons song)",
+  "en_url": "https://en.wikipedia.org/wiki/Rag_Doll_(The_Four_Seasons_song)",
+  "en_box": {
+   "passt": false,
+   "vorlage": {
+    "name": "Rag Doll",
+    "artist": "the Four Seasons",
+    "released": "June 1964",
+    "album": "Rag Doll",
+    "label": "Philips Records"
+   }
+  },
+  "video": null,
+  "en_charts": {
+   "US": 24
+  },
   "de_box": null,
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Rag Doll (dt. Flickenpuppe) ist ein von Bob Crewe und Bob Gaudio geschriebenes Lied, das 1964 von The Four Seasons aufgenommen wurde. Das Lied war ein Nummer-eins-Hit in den Vereinigten Staaten und blieb zwei Wochen an der Spitze der Billboard Hot 100. Die deutsche Version stammt von den Five Tops, einer Formation um Günter Kallmann und Leo Leandros, die damit einen Top-10-Hit hatten. Weitere Coverversionen stammen von Brian Poole And The Tremeloes, Nighttrain, Steeleye Span und Del Shannon. Bob"
+  "de_lead": "Rag Doll (dt. Flickenpuppe) ist ein von Bob Crewe und Bob Gaudio geschriebenes Lied, das 1964 von The Four Seasons aufgenommen wurde. Das Lied war ein Nummer-eins-Hit in den Vereinigten Staaten und blieb zwei Wochen an der Spitze der Billboard Hot 100. Die deutsche Version stammt von den Five Tops, einer Formation um Günter Kallmann und Leo Leandros, die damit einen Top-10-Hit hatten. Weitere Coverversionen stammen von Brian Poole And The Tremeloes, Nighttrain, Steeleye Span und Del Shannon. Bob",
+  "en_lead": "Rag Doll\" is a popular song written by Bob Crewe and Bob Gaudio. It was recorded by the Four Seasons and released as a single in 1964. ==Background== According to songwriter Bob Gaudio, the recording was inspired by an occasion involving the homeless children who, at stop lights in the city, would run into the street and clean windshields for spare change. In the Hell's Kitchen, Manhattan neighborhood, a young girl with a dirty face and wearing ragged clothes approached Gaudio's automobile. When"
  },
  "224": {
   "de_titel": "Poupée de cire, poupée de son",
   "de_url": "https://de.wikipedia.org/wiki/Poup%C3%A9e_de_cire,_poup%C3%A9e_de_son",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Poupée de cire, poupée de son",
+  "en_url": "https://en.wikipedia.org/wiki/Poup%C3%A9e_de_cire,_poup%C3%A9e_de_son",
+  "en_box": {
+   "name": "Poupée de cire, poupée de son",
+   "type": "song",
+   "artist": "France Gall",
+   "album": "",
+   "from album": "",
+   "ep": "Poupée de cire, poupée de son",
+   "released": "March 1965",
+   "label": "Philips",
+   "b-side": "\"Dis à ton capitaine\" / \"Le cœur qui jazze\"",
+   "format": "",
+   "a-side": "\"Poupée de cire, poupée de son\" / \"Un prince charmant\"",
+   "album_link": null,
+   "misc_raw": "{{Infobox song contest entry | embed=yes\n| song           = {{flagicon|Luxembourg}} \"Poupée de cire, poupée de son\"\n| image          = [[File:1965 Eurovision Song Contest - France Gall.jpg|200px]]\n| caption        = \"Poupée de cire, poupée de son\" at Eurovision\n| year           = 1965\n| country        = Luxembourg\n| artist         = Isabelle Gall\n| as             = [[France Gall]]\n| with           =\n| language       = French\n| composer       = [[Serge Gainsbourg]]\n| lyricist       = [[Serge Gainsbourg]]\n| conductor      = [[Alain Goraguer]]\n| place          = 1st\n| points         = 32\n| prev           = Dès que le printemps revient\n| prev_link      = Dès que le printemps revient\n| next           = Ce soir je t'attendais\n| next_link      = Ce soir je t'attendais\n}}\n{{External music video|type=song|header=Official performance video|{{YouTube|PyFnDf8PvmU|\"Poupée de cire, poupée de son\"}}}}",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": "PyFnDf8PvmU",
+  "en_charts": {},
   "de_box": null,
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Poupée de cire, poupée de son () ist der Titel eines von Serge Gainsbourg komponierten und getexteten Lieds, mit dem die Französin France Gall für Luxemburg den Grand Prix Eurovision de la Chanson des Jahres 1965 (seit 2002: Eurovision Song Contest) gewann. In deutscher Sprache existiert eine Version mit verändertem Inhalt unter dem Titel Das war eine schöne Party. == Entstehungsgeschichte == mini|Serge Gainsbourg (1981) France Gall brachte ihre erste Schallplatte im September 1963 heraus. Ne so"
+  "de_lead": "Poupée de cire, poupée de son () ist der Titel eines von Serge Gainsbourg komponierten und getexteten Lieds, mit dem die Französin France Gall für Luxemburg den Grand Prix Eurovision de la Chanson des Jahres 1965 (seit 2002: Eurovision Song Contest) gewann. In deutscher Sprache existiert eine Version mit verändertem Inhalt unter dem Titel Das war eine schöne Party. == Entstehungsgeschichte == mini|Serge Gainsbourg (1981) France Gall brachte ihre erste Schallplatte im September 1963 heraus. Ne so",
+  "en_lead": "Poupée de cire, poupée de son\" (; English: \"Wax doll, rag doll\") is a song recorded by French singer France Gall with music composed and French lyrics written by Serge Gainsbourg. It in the Eurovision Song Contest 1965 held in Naples, winning the contest. The song was inspired by the 4th movement (Prestissimo in F minor) from Beethoven's Piano Sonata No. 1. It was one of fourteen songs that participated in the Eurovision fiftieth anniversary competition Congratulations: 50 Years of the Eurovisio"
  },
  "225": {
   "de_titel": null,
@@ -6420,8 +6955,27 @@
  "243": {
   "de_titel": "Sind Sie der Graf von Luxemburg?",
   "de_url": "https://de.wikipedia.org/wiki/Sind_Sie_der_Graf_von_Luxemburg%3F",
-  "en_titel": null,
-  "en_url": null,
+  "en_titel": "Sind Sie der Graf von Luxemburg",
+  "en_url": "https://en.wikipedia.org/wiki/Sind_Sie_der_Graf_von_Luxemburg",
+  "en_box": {
+   "name": "Sind Sie der Graf von Luxemburg",
+   "type": "single",
+   "artist": "Dorthe Kollo",
+   "album": "",
+   "from album": "",
+   "ep": "",
+   "released": "1968",
+   "label": "Philips",
+   "b-side": "Was ist bloß mit dem Torero los?",
+   "format": "",
+   "a-side": "Sind Sie der Graf von Luxemburg",
+   "album_link": null,
+   "misc_raw": "",
+   "passt": true,
+   "boxnr": 0
+  },
+  "video": null,
+  "en_charts": {},
   "de_box": {
    "titel": "Sind Sie der Graf von Luxemburg?",
    "interpret": "Dorthe",
@@ -6437,7 +6991,8 @@
   "de_charts": null,
   "de_charts_us": null,
   "de_label_text": null,
-  "de_lead": "Sind Sie der Graf von Luxemburg? ist ein Lied der aus Dänemark stammenden Sängerin Dorthe aus dem Jahr 1968. Es wurde von Fred Weyrich und Henry Mayer geschrieben, war der erste Top-10-Charterfolg der Künstlerin und blieb ihr größter Charterfolg. Es handelt von einer Frau, die den „Grafen von Luxemburg“ aus der gleichnamigen Operette von Franz Léhar sucht. == Hintergrund und Veröffentlichung == Die Musik und der Text zu Sind Sie der Graf von Luxemburg? stammen von Fred Weyrich und Henry Mayer. D"
+  "de_lead": "Sind Sie der Graf von Luxemburg? ist ein Lied der aus Dänemark stammenden Sängerin Dorthe aus dem Jahr 1968. Es wurde von Fred Weyrich und Henry Mayer geschrieben, war der erste Top-10-Charterfolg der Künstlerin und blieb ihr größter Charterfolg. Es handelt von einer Frau, die den „Grafen von Luxemburg“ aus der gleichnamigen Operette von Franz Léhar sucht. == Hintergrund und Veröffentlichung == Die Musik und der Text zu Sind Sie der Graf von Luxemburg? stammen von Fred Weyrich und Henry Mayer. D",
+  "en_lead": "Sind Sie der Graf von Luxemburg is a song written by Henry Mayer (music) and Fred Weyrich (lyrics), and recorded by Dorthe Kollo, releasing it as a single in 1968. With lyrics in Swedish by Stikkan Anderson, the song was also recorded by Ann-Louise Hanson, as Min greve av Luxemburg. scoring a Svensktoppen hit for 13 weeks between 14 July and 6 October 1968, including topping the char"
  },
  "244": {
   "de_titel": "Mendocino (Lied)",

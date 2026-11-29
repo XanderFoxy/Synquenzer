@@ -3,7 +3,7 @@ Ziel: arbeit/gral/daten/umdenker-musik.json (art:"umdenker", stand:"Nov 2026", m
 - [x] Start 29.11.2026, keine anderen Datendateien in arbeit/gral/daten -> Format aus Auftrag (+ Grundformat aus heiliger-gral-wf: preis_leistung/geheimtipp optional weglassen)
 - [x] Recherche (WebSearch)
 - [x] JSON schreiben
-- [ ] JSON pruefen
+- [x] JSON pruefen (python3 json.tool OK, 28 Kategorien, 113+ Quellen)
 ## Plan (22 Beispiele)
 EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE, Auto-Tune, TR-808, MPC60 Pads, Minimoog, Walkman, Bose QC, Sonos, Dirac Live, KI-Stems, (Fairlight/Sampler?), Tenori-on/Launchpad, Stylophone/Pocket Operator, Line 6 POD/Kemper Profiling, Moog/Eurorack?, Spotify Streaming?, Teenage Engineering Pocket Operator, Native Instruments Maschine, Chordbot/Orchid?, AirPods, Shazam
 ## Notizen
@@ -63,3 +63,4 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - [x] Teil 2 (Kat. 11-20) geschrieben: umdenker_musik_teil2.py; als naechstes Teil 3 (Atmos, Spleeter, djay, Kemper, Shazam, Spotify, Vocaloid, V-Drums) + bau.py
 - [x] JSON geschrieben + json.tool OK (28 Kat.); naechster Schritt: geratene URLs pruefen
 - [x] Format an umdenker-technik.json angeglichen (erhaeltlich, ergebnis, erbe_kauf, sicherheit_hinweis, Kopf-Felder); Links Kodamo/Crypton korrigiert
+- FERTIG 29.11.2026
