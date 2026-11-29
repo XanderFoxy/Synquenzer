@@ -9,3 +9,5 @@ Start 2026-11-29. Prüfskripte/Notizen: arbeit/umdieecke/pruefen/
 - (a) vorsicht/finger_weg durchgesehen: ok bis auf fw01/02/05/06/07 u-Feld (zu genau), h13/h26 sh fehlt. AGB-Scan ok (d06 Widerruf legal, BGH 2016).
 - (b) 20 Stichproben (pruefen/stichproben-ids.txt): alle plausibel. Zusätzlich ex18 Kandis Zuckermenge (500 g/250 ml = knapp gesättigt) -> prüfen/korrigieren.
 - Nächster Schritt: Patch-Skript pruefen/fix.py (Quelle daten/*.json UND app/daten/*.json)
+- ERLEDIGT (a)+(b): pruefen/fix.py gelaufen (idempotent, Sicherung in pruefen/vorher/). Geändert: app/daten/k-experimente, k-cookies, k-handy, suche.json; daten/experimente, cookies-kleingedrucktes, handy-privat, putzen-physik.json. fw01/02/05/06/07 entschärft, ex18 750 g Zucker, h13/h26 sh, Cashback-Markennamen raus. Keine Affiliate-Links gefunden.
+- Nächster Schritt: (c) sw.js hochzählen, Playwright-Test test-b.cjs, Tippflächen/Emoji; (d) VEROEFFENTLICHEN.txt

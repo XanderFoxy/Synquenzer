@@ -9,3 +9,4 @@ Bau-Ordner: arbeit/musik/nr1-wochen-bau/
 
 ## Nächster Schritt
 - parse.py: Zeilen parsen, Wochentage prüfen, Wochen 1980-1999 aufspannen, jahres_nr1 aus Jahreshitparade/vorhandenen Daten
+- en-Wochenlisten (List of number-one hits of YYYY (Germany)) nach nr1-wochen-bau/en_listen/ geholt; zeilen.json = 241 de-Zeilen (zeilen.py)
