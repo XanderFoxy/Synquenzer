@@ -75,7 +75,7 @@ for f in grund["faktoren"]:
     for b in f["beispiele"]:
         if b not in ids: fehler.append(f"grundprinzip {f['id']}: unbekanntes Beispiel {b}")
 gober = json.dumps({x: grund[x] for x in grund if x != "quellen"}, ensure_ascii=False)
-for marke in ("Henkel","Miele","Kärcher","Persil"):
+for marke in ("Henkel","Miele","Kärcher","Persil","Ceran"):
     if marke in gober: fehler.append(f"grundprinzip: Marke {marke}")
 # Querverweise prüfen
 D = os.path.join(os.path.dirname(B), "daten")

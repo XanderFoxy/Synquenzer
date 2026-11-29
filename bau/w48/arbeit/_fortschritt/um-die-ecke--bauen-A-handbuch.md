@@ -15,3 +15,5 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/  Ausgabe: app/
 - Nächster: app/app.js (Motive, Router, Seiten), index.html
 - 05:35 app/motive.js (40 eigene Strichmotive + Startbild Ecke), app/app.js (Router, Start/Kapitel/Kniff/Suche/Merkliste, Kombinator, Finder), index.html, manifest.webmanifest, icon.svg, sw.js (VERSION ude-1) geschrieben, node --check ok
 - Nächster: Icons PNG (180/192/512) per Playwright aus icon.svg; Testlauf bau-app/test.cjs
+- 05:40 Icons PNG erzeugt (bau-app/icons.cjs). bau-app/test.cjs: 3 Viewports x 14 Schritte ALLES OK (keine Konsolenfehler, Espresso->k01)
+- Nächster: Prüfbilder ansehen (bau-app/bilder/), Optik nachbessern, dann Bericht
