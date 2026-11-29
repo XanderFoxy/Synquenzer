@@ -18,3 +18,19 @@
 - Stuttgarter Zeitung (schwerste Folgen meist selbstgebastelte Böller): https://www.stuttgarter-zeitung.de/panorama/vorsicht-kracher-so-gross-ist-verletzungsgefahr-durch-boeller-78974386.html
 - ZDF Kugelbomben: https://www.zdfheute.de/politik/deutschland/kugelbombe-feuerwerk-silvester-gefahr-100.html
 - de.wikipedia Pyrotechnik: Kategorien F1–F4 (F1 ganzjährig, auch drinnen)
+- DOG PM Dez 2025: mind. 905 Augenverletzte Jahreswechsel 2024/25: https://dog.org/wp-content/uploads/sites/11/2025/12/DOG_PM_Feuerwerk_Dezember_2025_F.pdf
+- Stuttgarter Zeitung: mind. fünf Tote durch Böller Silvester 2024/25: https://www.stuttgarter-zeitung.de/panorama/silvester-bilanz-fuer-deutschland-mindestens-fuenf-menschen-sterben-durch-boeller-in-der-silvesternacht-79152141.html
+- ZDF Tote/Verletzte Silvesternacht: https://www.zdfheute.de/panorama/silvester-nacht-tote-verletzte-boeller-100.html
+## Reiniger mischen
+- Rossmann Ratgeber Chlorreiniger: https://www.rossmann.de/de/haushalt/ratgeber/alltagstipps/reinigen-mit-chlorreiniger
+- Spektrum Kolumne Tod durch Giftgas aus Putzmitteln: https://www.spektrum.de/kolumne/unwahrscheinlich-toedlich-tod-durch-giftgas-aus-putzmitteln/2215424
+- test.de WC-Reiniger: https://www.test.de/WC-Reiniger-im-Test-4673580-4676820/
+## Akkus öffnen
+- dieversicherer.de Akkubrände (nicht öffnen, giftig, Brand): https://www.dieversicherer.de/versicherer/wohnen/news/akkubraende-143978
+- Uni Kassel Brandschutz Li-Ionen: https://www.uni-kassel.de/hochschulverwaltung/themen/arbeitssicherheit-und-umweltschutz/brandschutz/lithium-ionen-akkus.html
+- de.wikipedia Thermisches Durchgehen: https://de.wikipedia.org/wiki/Thermisches_Durchgehen
+## Thermit: de.wikipedia Thermit (bis 2400 °C, Zündung braucht spezielle Anzündmittel) https://de.wikipedia.org/wiki/Thermit
+## Tauchsieder: de.wikipedia Tauchsieder (Elektroden-Tauchsieder direkt an Netzspannung, Schutzkäfig) https://de.wikipedia.org/wiki/Tauchsieder
+## Mentos: en.wikipedia Soda geyser: physikalisch, Keimbildung, Oberflächenrauheit, Diät-Limo besser, salz geht auch https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption
+## Zitronenbatterie: en.wikipedia Lemon battery: ~0,9 V, ~1 mA, mind. 2 Zellen für LED, Energie aus Zink nicht Zitrone https://en.wikipedia.org/wiki/Lemon_battery
+## Knicklicht: de.wikipedia Leuchtstab: Glasröhrchen mit H2O2, Phenol-Nebenprodukt, nicht auf Haut/Augen https://de.wikipedia.org/wiki/Leuchtstab ; en Glow stick: Temperaturabhängigkeit https://en.wikipedia.org/wiki/Glow_stick

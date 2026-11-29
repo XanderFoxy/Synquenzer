@@ -11,9 +11,6 @@ def L(*paare):
 def Q(*tripel):
     return [{"titel": t, "url": u, "art": a} for t, u, a in tripel]
 
-def amz(q):
-    return ("Amazon.de (Suche)", "https://www.amazon.de/s?k=" + q.replace(" ", "+"))
-
 K = []
 
 # 1 Geburtstag
@@ -281,24 +278,25 @@ K.append({
   "links": L(("Finanztip – Haftpflicht-Test", "https://www.finanztip.de/haftpflichtversicherung/haftpflicht-test/"))
  },
  "geheimtipp": {
-  "produkt": "Versicherungs-Ausmisten: Kleinpolicen kündigen", "preis_ca_eur": 0, "preis_hinweis": PH_W,
-  "warum": "Mehr als jeder Tarifwechsel bringt oft das Streichen von Policen, die selten zahlen: Handy-, Brillen-, Reisegepäck-, Restschuld- oder Elektronik-Zusatzversicherungen aus dem Laden. Die Faustregel der Verbraucherschützer: Versichern, was die Existenz bedroht (Haftpflicht, Berufsunfähigkeit, Krankenversicherung) – kleine Schäden selbst zahlen.",
-  "worauf_die_leute_schwoeren": "Sinngemäß in Spar-Foren: Einmal im Jahr alle Lastschriften durchgehen; Garantieverlängerungen an der Kasse immer ablehnen. (aus_wissen)",
+  "produkt": "Versicherungs-Check der Verbraucherzentrale: Kleinpolicen kündigen", "preis_ca_eur": 0, "preis_hinweis": PH,
+  "warum": "Mehr als jeder Tarifwechsel bringt oft das Streichen unnötiger Policen. Die Verbraucherzentrale nennt Glasbruch-, Reisegepäck-, Insassenunfall- und Geräteversicherungen (z. B. fürs Smartphone) sowie Sterbegeld- und private Arbeitslosenversicherungen als überflüssig oder zu teuer. Unverzichtbar sind dagegen Privathaftpflicht, Krankenversicherung und Berufsunfähigkeitsschutz. Ihr kostenloser Online-Check gibt eine erste Einschätzung; alle zwei bis drei Jahre wiederholen.",
+  "worauf_die_leute_schwoeren": "Sinngemäß in Spar-Foren: Einmal im Jahr alle Lastschriften durchgehen; Handy- und Garantieversicherungen an der Kasse ablehnen. (Foren-Konsens aus_wissen, Inhalt durch Verbraucherzentrale gedeckt)",
   "einzigartig": {
    "was_nur_er_kann": "Spart sofort und dauerhaft, ohne dass ein wichtiger Schutz fehlt.",
    "gegenueber": "Tarif-Vergleich: spart nur die Differenz innerhalb derselben (vielleicht unnötigen) Versicherung.",
-   "beleg": "aus_wissen (gängige Empfehlung von Verbraucherzentralen und Finanztip; nicht live geprüft)."
+   "beleg": "Verbraucherzentrale – „Welche Versicherung brauche ich?“ und „Check: Welche Versicherungen brauche ich?“."
   },
-  "links": L(("Verbraucherzentrale – Versicherungen", "https://www.verbraucherzentrale.de/geld-versicherungen"))
+  "links": L(("Verbraucherzentrale – Versicherungs-Check", "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/check-welche-versicherungen-brauche-ich-113573"))
  },
  "alternativen": [
   {"produkt": "Vergleichsportale (Check24, Verivox)", "wofuer": "schneller Preisüberblick – Leistungen selbst prüfen", "preis_ca_eur": 0},
   {"produkt": "Versicherungsberatung der Verbraucherzentrale", "wofuer": "unabhängige Beratung gegen kleine Gebühr", "preis_ca_eur": 0}
  ],
- "worauf_achten": ["Deckungssumme (mind. 10–15 Mio. € pauschal)", "Forderungsausfalldeckung", "Schlüsselverlust und Mietsachschäden", "Deliktunfähige Kinder mitversichert", "Jährlich kündbar, keine Mehrjahresbindung"],
+ "worauf_achten": ["Deckungssumme mind. 10 Mio. € für Personen-, Sach- und Vermögensschäden (Verbraucherzentrale)", "Forderungsausfalldeckung", "Schlüsselverlust und Mietsachschäden", "Deliktunfähige Kinder mitversichert", "Jährlich kündbar, keine Mehrjahresbindung"],
  "vermeiden": ["Alte Empfehlungen ohne Datum (z. B. Neodigital)", "Garantieverlängerung/Handyversicherung an der Kasse", "Doppelte Policen (z. B. Haftpflicht schon über Partner versichert)"],
  "quellen": Q(("test.de – Privathaftpflichtversicherung im Test 06/2026", "https://www.test.de/Privathaftpflichtversicherung-im-Test-062026-Alle-Testergebnisse-im-Ueberblick-5228350-0/", "test"),
               ("Finanztip – Haftpflicht-Test", "https://www.finanztip.de/haftpflichtversicherung/haftpflicht-test/", "test"),
+              ("Verbraucherzentrale – Welche Versicherung brauche ich?", "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/welche-versicherung-brauche-ich-12605", "presse"),
               ("Versicherungsbote – Privathaftpflicht: beste Produktqualität (Kundensicht)", "https://www.versicherungsbote.de/id/4949836/Privathaftpflicht-Die-beste-Produktqualitaet-aus-Kundensicht/", "presse")),
  "sicherheit": "teilweise",
  "neu_pruefen": "2027-06 (nächster Finanztest-Haftpflichttest)"
@@ -415,7 +413,7 @@ K.append({
    "gegenueber": "Monatskarten der Verbünde (nur regional, oft teurer), BahnCard (nur Rabatt, keine Flatrate).",
    "beleg": "bahn.de FAQ (63 € ab 01.01.2026); mobiflip/ADAC/Bayerisches Verkehrsministerium (66,80 € ab 01.01.2027)."
   },
-  "links": L(("bahn.de – Deutschland-Ticket", "https://www.bahn.de/angebot/regio/deutschland-ticket"))
+  "links": L(("bahn.de – Deutschland-Ticket", "https://www.bahn.de/angebot/regio/deutschland-ticket"), ("bahn.de – FAQ Deutschland-Ticket Kauf", "https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kauf"))
  },
  "preis_leistung": {
   "produkt": "BahnCard 25 (2. Klasse)", "preis_ca_eur": 63, "preis_hinweis": PH + " – 62,90 €/Jahr laut bahn.de",
@@ -468,7 +466,7 @@ K.append({
  "preis_leistung": {
   "produkt": "Bahn-Entschädigung im DB Navigator / bahn.de-Konto", "preis_ca_eur": 0, "preis_hinweis": PH,
   "warum": "Ab 60 Minuten Verspätung am Ziel gibt es 25 %, ab 120 Minuten 50 % des Fahrpreises – online in wenigen Minuten beantragt, wenn das Ticket digital gekauft wurde. Ausgezahlt wird ab über 4 €; bei Zeitkarten gibt es Pauschalen. Antrag innerhalb von drei Monaten stellen.",
-  "links": L(("bahn.de – Fahrgastrechte", "https://www.bahn.de/service/fahrgastrechte"))
+  "links": L(("bahn.de – Fahrgastrechte", "https://www.bahn.de/service/informationen-buchung/fahrgastrechte"), ("bahn.de – Wie beantrage ich Entschädigung?", "https://www.bahn.de/faq/wie-kann-ich-meine-entschaedigung-beantragen"))
  },
  "geheimtipp": {
   "produkt": "Online-Klageportal des Bundesjustizministeriums für Fluggastrechte", "preis_ca_eur": 0, "preis_hinweis": PH + " – Prüfung gratis; bei Klage Gerichtskostenvorschuss",
@@ -492,6 +490,7 @@ K.append({
               ("beck-aktuell – BMJ testet Online-Klagetool für Fluggastrechte", "https://www.beck-aktuell.de/daily/meldung/detail/bmj-test-online-klagetool-fluggastrechte", "presse"),
               ("haufe – BMJ startet Online-Tool für Fluggastrechte", "https://www.haufe.de/recht/bmj-startet-eigenes-online-tool-fuer-fluggastrechte_226_645916.html", "presse"),
               ("Verbraucherzentrale Niedersachsen – Rechte bei Zugausfällen", "https://www.verbraucherzentrale-niedersachsen.de/themen/freizeit-reise/bahnstreik-ihre-rechte-bei-zugausfaellen-verspaetungen", "presse"),
+              ("bahn.de – Fahrgastrechte", "https://www.bahn.de/service/informationen-buchung/fahrgastrechte", "hersteller"),
               ("Stiftung Warentest – Fahrgastrechte Bahn", "https://www.test.de/Zugverspaetung-Entschaedigung-online-beantragen-so-gehts-5385235-0/", "test")),
  "sicherheit": "belegt",
  "neu_pruefen": "2027-06 (EU-Reform der Fluggastrechte in Beratung; Status des Justizportals prüfen)"
