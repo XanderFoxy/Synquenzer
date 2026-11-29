@@ -236,7 +236,7 @@ eintrag("its-the-most-wonderful-time-of-the-year", "It's the Most Wonderful Time
 eintrag("santa-claus-is-comin-to-town", "Santa Claus Is Comin' to Town",
     "J. Fred Coots (1897–1985)", "Haven Gillespie (1888–1975)", 1934,
     "Leo Feist, Inc., New York (Copyright-Eintrag 23.10.1934, veröffentlicht 25.10.1934)",
-    schutz([1985, 1975], usa=2029, zusatz="USA: schon Ende 2029 frei, in Deutschland erst 2056 – hier ist die Reihenfolge umgekehrt."),
+    schutz([1985, 1975], usa=2029, zusatz="USA: frei ab 2030, Deutschland erst ab 2056 – hier ist es umgekehrt als sonst."),
     orig("Sheet Music 1934 (Gesang + Klavier); laut Wikipedia über 4 Millionen Mal verkauft. Heute viele lizenzierte Ausgaben.",
          None, None, None, S(mn("Santa Claus Is Comin to Town Coots"))),
     [arr("Klavier/Gesang/Gitarre (lizenzierte Ausgaben)", "mittel", S(hl("Santa Claus Is Comin to Town"))),
