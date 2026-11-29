@@ -1,0 +1,60 @@
+{
+"land": "Mongolei", "iso2": "MN",
+"referenz": {
+ "name_des_gerichts": "Buuz (gedämpfte Teigtaschen)",
+ "schon_vorhanden": true,
+ "warum": "Buuz werden in den Übersichten als Nationalgericht der Mongolei genannt und gehören untrennbar zum Neujahrsfest Tsagaan Sar. Kein ernsthafter Streit; Khorkhog und Boodog sind die großen Festbraten, Khuushuur das Essen zum Naadam-Fest.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Mongolia|https://en.wikipedia.org/wiki/National_dish", "Buuz – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Buuz"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Khuushuur (frittierte Fleischtaschen)",
+  "original": "Khuushuur (Хуушуур)",
+  "kurz": "Flache, halbmondförmige Teigtaschen mit Hammelhack und Zwiebeln, in der Pfanne knusprig gebraten – das Essen zum Sommerfest Naadam.",
+  "herkunft": "Khuushuur sind wie Buuz eine mongolische Abwandlung chinesischer Teigtaschen. Weil Weizen in der nomadischen Mongolei traditionell kaum angebaut wurde, kamen Teiggerichte erst unter chinesischem Einfluss in die Küche; der Name wird vom chinesischen Huǒshāo’er abgeleitet, einem gefüllten Fladen. Gefüllt werden sie mit gehacktem Hammel- oder Rindfleisch, Zwiebeln und Salz, manchmal mit Knoblauch und Pfeffer. Beim Naadam-Fest im Juli mit Ringen, Pferderennen und Bogenschießen verkaufen Stände Khuushuur in großen Mengen.",
+  "urrezept": "Ein einfacher Teig aus Mehl, Wasser und Salz wird zu Kreisen ausgerollt, mit gewürztem Hackfleisch und Zwiebel belegt, zu einem flachen Halbmond gefaltet, der Rand verdreht oder fest angedrückt und in heißem Hammelfett oder Öl gebraten.",
+  "heute": "Meist wird in Pflanzenöl gebraten; seltener gibt es Füllungen mit Kartoffeln, Karotten oder Kohl.",
+  "echt_tipps": ["Ein paar Esslöffel Wasser in die Fleischfüllung, dann wird sie saftig", "Die Taschen flach drücken, damit sie gleichmäßig garen", "In reichlich Fett bei mittlerer Hitze braten, damit das Fleisch durchgart", "Heiß mit eingelegtem Gemüse oder einem Salat servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|Weizenmehl", "220|ml|Wasser", "1|TL|Salz (Teig)", "500|g|Hammel- oder Rinderhack", "1|Stück|große Zwiebel, fein gehackt", "2|Zehen|Knoblauch, fein gehackt", "4|EL|Wasser (Füllung)", "1|TL|Salz (Füllung)", "0.5|TL|schwarzer Pfeffer", "150|ml|Öl zum Braten"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser und Salz zu einem glatten Teig kneten und 20 Minuten ruhen lassen.",
+   "Hackfleisch mit Zwiebel, Knoblauch, Wasser, Salz und Pfeffer gründlich verkneten.",
+   "Teig in 12 Kugeln teilen und jede zu einem Kreis von etwa 12 cm ausrollen.",
+   "Je 2 EL Füllung auf eine Hälfte geben, zuklappen, die Luft herausdrücken, den Rand fest andrücken und die Tasche flach drücken.",
+   "Öl in einer Pfanne erhitzen und die Taschen bei mittlerer Hitze 3–4 Minuten pro Seite goldbraun braten.",
+   "Auf Küchenpapier abtropfen lassen und heiß servieren."
+  ],
+  "zeit_min": 60, "schwierigkeit": "leicht",
+  "quellen": ["Khuushuur – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Khuushuur", "Mongolian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mongolian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der Mongolei kaum bekannt."
+ },
+ {
+  "name": "Tsuivan (gebratene Nudeln mit Fleisch und Gemüse)",
+  "original": "Tsuivan (Цуйван)",
+  "kurz": "Selbst gemachte Nudeln, über Fleisch und Gemüse gedämpft und dann zusammen gebraten – eines der beliebtesten Alltagsgerichte der Mongolei.",
+  "herkunft": "Tsuivan gehört zu den beliebtesten Gerichten der Mongolei. Der Name wird vom chinesischen Chǎobǐng abgeleitet, das „gebratener, in Streifen geschnittener Fladen“ bedeutet – und genau so entstehen die Nudeln: Ein Teigfladen wird kurz gegart, dann in Streifen geschnitten. Typisch ist, dass die Nudeln über dem Fleisch-Gemüse-Gemisch gedämpft und danach alles zusammen gebraten wird.",
+  "urrezept": "Ein fester Teig wird dünn ausgerollt, geölt, kurz gedämpft oder in der Pfanne gegart und in Streifen geschnitten. Hammel- oder Rindfleisch wird mit Zwiebeln, Karotten und Kohl angebraten, die Nudeln kommen obenauf, mit wenig Wasser zugedeckt gedämpft und schließlich untergemischt.",
+  "heute": "Viele nehmen gekaufte breite Nudeln. In Kantinen gibt es Tsuivan fast überall, oft mit Paprika und etwas Sojasoße.",
+  "echt_tipps": ["Fleisch mit etwas Fett nehmen, das gibt den Nudeln Geschmack", "Die Nudeln über dem Gemüse dämpfen, nicht im Wasser kochen", "Zum Schluss alles kräftig durchbraten, bis die Nudeln leicht anrösten", "Einfach würzen: Salz, Pfeffer, Knoblauch"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|Weizenmehl", "150|ml|Wasser", "1|TL|Salz (Teig)", "3|EL|Öl", "400|g|Hammel- oder Rindfleisch, in dünnen Streifen", "1|Stück|Zwiebel, in Streifen", "2|Stück|Karotten, in Stiften", "200|g|Weißkohl, in Streifen", "1|Stück|rote Paprika, in Streifen", "2|Zehen|Knoblauch, gehackt", "1|TL|Salz (Pfanne)", "0.5|TL|schwarzer Pfeffer", "150|ml|Wasser oder Brühe"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser und Salz zu einem festen Teig kneten, 20 Minuten ruhen lassen, dünn ausrollen und mit 1 EL Öl bestreichen.",
+   "Teigplatte in einer trockenen Pfanne auf jeder Seite 1 Minute anbacken, aufrollen und in 5 mm breite Streifen schneiden.",
+   "Restliches Öl in einer großen Pfanne erhitzen, Fleisch scharf anbraten, Zwiebel, Karotten, Kohl und Paprika 5 Minuten mitbraten, Knoblauch, Salz und Pfeffer zugeben.",
+   "Nudeln locker auf das Gemüse legen, Wasser angießen und zugedeckt 8–10 Minuten bei mittlerer Hitze dämpfen.",
+   "Deckel abnehmen, alles gut vermischen und noch 3 Minuten braten, bis die Flüssigkeit verdampft ist."
+  ],
+  "zeit_min": 55, "schwierigkeit": "leicht",
+  "quellen": ["Tsuivan – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tsuivan", "Mongolian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mongolian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der Mongolei kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

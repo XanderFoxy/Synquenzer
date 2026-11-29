@@ -29,7 +29,7 @@ export async function seite(view, id, art = 'schreiben', opt = {}) {
       <div class="procontra"><div><h4>Pro</h4><ul>${(d.pro || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Contra</h4><ul>${(d.contra || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
       ${d.beispiele?.length ? `<h4>Beispiele</h4><ul>${d.beispiele.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</section>
     <section class="karte redemittel"><h3>Redemittel</h3><div class="segment klein" data-rm>${RM.filter(([k]) => rm[k]?.length).map(([k, n], i) => `<button data-r="${k}" aria-pressed="${i === 0}">${n}</button>`).join('')}</div>
-      <div class="rm-liste" data-rm-liste></div>${schreiben ? '<p class="leise">Tippen fügt das Redemittel in deinen Text ein.</p>' : ''}</section>
+      <div class="rm-liste" data-rm-liste></div><p class="leise">${schreiben ? 'Tippen fügt das Redemittel in deinen Text ein.' : 'Tippen schreibt das Redemittel in deine Notizen.'}</p></section>
     <section class="karte aufgabe"><span class="ueber">${schreiben ? 'Schreibaufgabe' : 'Sprechaufgabe'}</span><p class="aufgabe-text">${esc(schreiben ? d.schreibaufgabe : d.sprechaufgabe)}</p>
       <div class="timer"><div class="chips">${zeiten.map((z, i) => `<button class="chip-knopf" data-min="${z}" aria-pressed="${i === 0}">${z} Min.${!schreiben && opt.pruefung && i === 0 ? ' Vorbereitung' : ''}</button>`).join('')}</div><span class="uhr-chip gross" data-uhr>${SYM.uhr} ${zeiten[0]}:00</span><button class="knopf zweit" data-timer>Start</button></div>
       ${schreiben ? `<textarea class="feld text" rows="12" placeholder="Dein Text …" aria-label="Dein Text" spellcheck="false" autocorrect="off">${esc(entwurf)}</textarea><p class="leise" data-woerter>${zaehle(entwurf)} Wörter · Ziel ca. ${opt.pruefung ? 350 : '180–350'}</p>`
@@ -50,9 +50,10 @@ export async function seite(view, id, art = 'schreiben', opt = {}) {
   const sichern = () => { speicher.aendere('entwuerfe', {}, (x) => { x[key] = feld.value; }); const w = view.querySelector('[data-woerter]'); if (w) w.textContent = `${zaehle(feld.value)} Wörter · Ziel ca. ${opt.pruefung ? 350 : '180–350'}`; };
   feld.addEventListener('input', sichern);
   view.querySelector('[data-rm-liste]').addEventListener('click', (ev) => {
-    const b = ev.target.closest('.rm'); if (!b || !schreiben) return;
-    const t = b.dataset.text.replace(/\s*…\s*$/, ' '); const s = feld.selectionStart ?? feld.value.length;
-    feld.value = feld.value.slice(0, s) + t + feld.value.slice(feld.selectionEnd ?? s); feld.focus(); feld.selectionStart = feld.selectionEnd = s + t.length; sichern();
+    const b = ev.target.closest('.rm'); if (!b) return;   // Sprechen: in die Notizen (vorher tat der Knopf dort nichts), ohne Tastatur aufzuklappen
+    const t = b.dataset.text.replace(/\s*…\s*$/, ' '); const s = schreiben ? (feld.selectionStart ?? feld.value.length) : feld.value.length;
+    const vor = s && !/\s/.test(feld.value[s - 1]) ? (schreiben ? ' ' : '\n') : '';   // nicht „Satz.Ich …“
+    feld.value = feld.value.slice(0, s) + vor + t + feld.value.slice(schreiben ? (feld.selectionEnd ?? s) : s); if (schreiben) { feld.focus(); feld.selectionStart = feld.selectionEnd = s + vor.length + t.length; } sichern();
   });
   // Timer
   let min = zeiten[0], rest = min * 60, uhr = null; const chip = view.querySelector('[data-uhr]'), tk = view.querySelector('[data-timer]');

@@ -8,7 +8,7 @@ def clean(s):
     s=re.sub(r'<ref[^>]*/>','',s); s=re.sub(r'<ref.*?</ref>','',s,flags=re.S)
     s=re.sub(r'\{\{[^{}]*\}\}','',s)
     s=re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]',r'\1',s); s=re.sub(r"''+","",s); s=re.sub(r'<br\s*/?>',' ',s)
-    s=s.replace('&nbsp;',' ').replace('&amp;','&')
+    s=re.sub(r'</?nowiki>','',s); s=s.replace('&nbsp;',' ').replace('&amp;','&')
     return re.sub(r'\s+',' ',s).strip()
 out=[]
 for y in range(2000,2027):

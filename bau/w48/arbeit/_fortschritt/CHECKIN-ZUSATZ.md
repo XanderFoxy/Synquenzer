@@ -49,3 +49,5 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - gral/daten hat jetzt sprachen-gratis.json + gratis-werkzeuge.json (wf_0848667e-07c fertig). Gral-Bücher (wf_68f0bdc3-d25) noch beim Zusammenführen → DANACH v3 „gral-essenz“ starten (Essenz-Startkarte mit Foto/günstigste Quelle/Spar-Umweg, „Wie es dazu kam“, „Ähnliche Konzepte“, Horror normales Genre, Ab-18 „laut Presse“, Bildregel, Freihand-Halterung) und Gral 1.1 veröffentlichen.
 - Um-die-Ecke-Daten nur-ein-geraet/putzen-physik/naehen in umdieecke/daten fertig; Prüfrunde wf_355ddb35-9ac läuft.
 - 05:58 Um die Ecke 1.0 gepusht a427168a, Projekt um-die-ecke (destination_dir umdieecke) angelegt, Deploy-Wiederholung läuft (bj1c0j7lv). Bücher neu gereiht (Survival-Buch 1, TTT raus; pruefen/buecher_rang.py). Übersicht-Eintrag. Gral-Bücher fertig → gral-essenz starten.
+- 06:03 Bildwerk 0.9.1 LIVE 10508b76 + Übersicht 492b4a16. Gral-Essenz läuft wf_2dc4d3ee-adb (Essenz-Startkarte, Bücher-Index, Gratis, Sprachen, Horror, Ab-18) → danach push/gral (rm+tar), Übersicht ver 1.1.
+- Um die Ecke: Deploy-Wiederholung bj1c0j7lv → canonical prüfen, dann Xander Link um-die-ecke.pages.dev.

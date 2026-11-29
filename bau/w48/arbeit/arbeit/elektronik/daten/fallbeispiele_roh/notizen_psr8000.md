@@ -1,0 +1,25 @@
+# Rohnotizen PSR-8000 (nur WebSearch, WebFetch blockiert)
+- Erscheinungsjahr 1997 (soundprogramming.net "Year Released: 1997"), 61 Tasten, 64-stimmig, 261 Original + 480 XG Voices, 13 Drum/SFX Kits (Handbuch via manualsonline)
+- Display: 320x240 Punkte, hinterleuchtetes LCD (Spec-Sheet); Handbuch: "240 x 320 dots", "large multi-function LCD display panel"
+- Teilenummer Display PSR-8000: NICHT gefunden. Verwandt: WQ352000 = LCD für PSR-9000/PSR-1100 (fullcompass), WK480900 EDMMUG2BNF LCD für B2000 (u.a. PSR-7000?) – unbestätigt
+- Tastenkontaktleiste VF83410R passt PSR-8000/PSR-5700/MO6 (fullcompass)
+- Service Manual PSR-8000: im Yamahamusicians-Forum als Anhang (nur Mitglieder); psrtutorial hat 7000/9000, nicht 8000
+- Forum-Rat: TEST-Modus starten, Kabel innen prüfen bei Displayausfall
+- PSR-2700: zwei defekte Kondensatoren hinten am LCD (Display-Platine) – anderes Modell
+- Teilenummer bei Yamaha mit Seriennummer erfragen (Forum-Anekdote)
+URLs:
+https://soundprogramming.net/keyboards/yamaha/yamaha-psr-8000/
+https://music.manualsonline.com/manuals/mfg/yamaha/psr8000.html?p=203
+https://www.fullcompass.com/prod/243721-yamaha-wq352000-replacement-lcd-screen-for-psr9000-and-psr1100
+https://fullcompass.com/prod/158761-yamaha-vf83410r-key-contact-strip-for-psr-8000-psr-5700-mo6
+https://forum.psrtutorial.com/index.php?msg=461780
+https://www.fullcompass.com/prod/174768-yamaha-wk480900-edmmug2bnf-lcd-display-for-b2000
+- Baujahr: soundprogramming 1997; polynominal 1997 ("upgrade to PSR-7000 that added sampling"); Google-Site "yamahavintageflagshiparrangers" Titel "PSR-8000 (1998)" -> Widerspruch, als "1997 (eine Quelle: 1998)" markieren
+- gleiches Gehäuse wie PSR-7000 (Google-Site), 214 Styles
+- PSR-9000 = letztes Portatone (Yamaha Innovation Road) https://www.yamaha.com/en/about/experience/innovation-road/collection/detail/2089
+- Diskette: 3,5" 2DD/2HD (Handbuch); Forum: "bog standard pc floppy drive"; Yamaha nutzte gleichen FDD-Controller in SY85, W7, EX5R, QY700, QS300, PSR7000, PSR8000 (yamahamusicians); Gotek SFR1M44-U100K im PSR-8000 genutzt (psrtutorial msg=524152), Emulator-Kits eBay für PSR8000/9000 (~120 EUR), Nalbantov N-Drive 1000; PSR-620: 24pol Flachband ohne Strom -> Pinbelegung prüfen; 34-pol vs 32-pol Hinweis
+- Thread "PSR8000 - Have I ruined the FDD management circuitry?" https://forum.psrtutorial.com/index.php?msg=334038
+- OS Update Thread https://forum.psrtutorial.com/index.php?msg=331881
+- PSR-7000 LCD-Thread: nach Display-Tausch zwei ausgelaufene Elkos entdeckt https://yamahamusicians.com/forum/threads/psr-7000-lcd-problem.8542/latest
+- midibox: LCD 240x64 für RS7000 https://forum.midibox.org/t/need-a-lcd-display-240x64-for-yamaha-rs-7000/19051
+- Google Site: https://sites.google.com/view/yamahavintageflagshiparrangers/home/psr-8000 ; polynominal: https://polynominal.com/yamaha-psr8000

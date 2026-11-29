@@ -81,7 +81,7 @@ for ab, bis, rh in ausgaben():
     eintrag['quelle'] = url_jahr(ab.year)
     h = hinweis_lauf.get((r['ein'], r['titel']))
     if h: eintrag['hinweis'] = h
-    if ov < (bis - ab).days + 1 and rh != 'monatlich' and len(kand) == 1: eintrag['hinweis_datum'] = f"Lauf in der Quelle {r['ein']}–{r['aus']} (Tippfehler/Teilzeitraum), der Ausgabe zugeordnet"
+    if ov < (bis - ab).days + 1 and rh != 'monatlich' and len(kand) == 1: eintrag['hinweis_datum'] = f"In der Quelle steht der Lauf als {r['ein']} bis {r['aus']}; der fehlende Tag zur Nachbar-Ausgabe ist offenbar ein Tippfehler, kein anderer Titel kommt infrage."
     de.append(eintrag)
 # ---------- US ----------
 U = json.load(open(B + 'us_roh.json', encoding='utf-8'))
@@ -107,14 +107,19 @@ for dt in sorted(U):
     vorher[tnorm(titel)] = artist
     eintrag = dict(woche_ab=dt, titel=titel, interpret=artist, erste_woche_auf_1=(None if dt == '1950-01-07' else gu.neu(titel, artist)), liste=liste, quelle=url)
     if dt == '1950-01-07': gu.neu(titel, artist); eintrag['hinweis'] = 'Erste Woche der Liste; ob das Lied schon 1949 auf Platz 1 stand, ist hier nicht erfasst.'
+    if d <= D(1958, 7, 28):
+        s_all = songs(e['Best Sellers in Stores'])
+        if len(s_all) > 1:
+            t2, a2 = s_all[1]
+            eintrag['geteilt_mit'] = dict(titel=t2, interpret=a2, erste_woche_auf_1=gu.neu(t2, a2))
     andere = {}
     for k in WEITERE:
         if k == 'Best Sellers in Stores' and liste.endswith('Best Sellers in Stores'): continue
         v = e.get(k)
         if not v or 'discontinued' in v or v.strip().startswith('<ref'): continue
-        t2, a2 = song(v)
-        if not t2: continue
-        andere[k] = t2 + (' – ' + a2 if a2 else '')
+        s_all = songs(v)
+        if not s_all or not s_all[0][0]: continue
+        andere[k] = ' | gleichauf mit: '.join(t2 + (' – ' + a2 if a2 else '') for t2, a2 in s_all)
     if andere: eintrag['weitere_listen'] = andere
     us.append(eintrag)
 # ---------- UK ----------

@@ -13,3 +13,9 @@ Nächster Schritt: Sicherungen + Diffs
 - c2 BEFUND 2 + BEHOBEN: quer 926x428 lag die Rückmeldung (richtig/falsch + Erklärung) unter dem Rand (0 % sichtbar), Uhr schaltete ungesehen weiter. zeigeRueck() scrollt sie ins Bild (nur wenn nötig; hochkant/aufgeklappt dy 0). Jetzt 100 % in allen 3 Größen, Weiter frei.
 - Version bleibt 0.7.0 (Bauer-Fassung unveröffentlicht), Kommentare 0.7.0.
 - Nächster Schritt: c2-bauer.cjs (Bauer-Test mit 450 ms Lesezeit), Aufnahme-Test, Knopf-Crawler, dann Mischpult.
+- c2 Bauer-Test (tests-gp/c2-bauer.cjs, 450 ms Lesezeit): alles grün, 10 Übungen = 10 Buchungen, Quiz-Zeit steht/läuft weiter, 0 Fehler.
+- c2 BEFUND 3 + BEHOBEN schreiben.js: Doppeltipp auf „Aufnahme starten" beendete die Aufnahme sofort wieder (0-s-Aufnahme; Bauer-Test hatte dadurch App-Wechsel MITTEN in der Aufnahme nie geprüft). Stopp erst ab 700 ms. tests-gp/c2rec2.cjs: Doppeltipp → läuft, App-Wechsel mitten drin → unterbrochen + gespeichert + Mikro aus, danach neue Aufnahme (Mikro neu) ok, abspielbar, Seitenwechsel → Mikro aus. 0 Fehler.
+- c2 BEFUND 4 + BEHOBEN schreiben.js: Redemittel-Knöpfe in „Sprechen" taten nichts (Handler brach bei !schreiben ab) → schreiben jetzt in die Notizen (ohne Tastatur), Hinweiszeile; Schreiben: Leerzeichen vor eingefügtem Satz („Satz. Ich“).
+- c2 Knopf-Crawler (tests-gp/c2-knoepfe-gp.json): 139 getippt; ohne Wirkung nur Stand sichern (Download, c2sichern ok) + die 3 Redemittel (jetzt behoben); kaputt nur Wünsche (Fremd-Anfrage im Crawler gesperrt).
+- MISCHPULT geprüft (tests-gp/mp-gp.cjs, 4×): Bauer-Fälle grün; System-Resume spielt nicht von selbst, Knopf bleibt Abspielen; A/B 6× schnell kein Fehlalarm; Prüfsummen sw.js 25/25 richtig; pro Tipp keine langen Aufgaben (mp-lt.cjs). Keine Änderung nötig.
+- Nächster Schritt: MV nachmessen (Server 8773 jetzt Wurzel arbeit/mv!), Spartricks-Filter 102 ms ansehen; dann Ton-Post, Amt.

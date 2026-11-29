@@ -22,3 +22,5 @@ Vorhanden (wiederverwendbar): ../charts-1960er-1970er.json-bau/listen/de_listen.
 - Nächster Schritt: baue_json.py (DE Ausgaben aus Läufen, US Hauptliste + weitere Listen, UK)
 - geschichte.json geschrieben (16 belegte Sätze; Listengröße: Automatenmarkt ~30, 1959 20–70, 1960 ~50, 1965 40, 1971 50, 1977 MC Top 50, 1980 Top 75, Aug. 1989 Top 100; Quelle u. a. de-Wiki Deutsche Singlecharts)
 - baue_json.py geschrieben + Probelauf -> daten/nr1-wochen-1950-1979.json: DE 740 Ausgaben (129 monatl., 144 halbmonatl., 467 wöchentl.), US 522 Wochen, UK 372 Wochen (4 geteilt). Offen: 1978 Wiki-Fehler (Konflikt 2./9.1.1978, Lücke 18.9.–8.10.1978) -> Korrektur über de_korrekturen.json nach en-Gegenprüfung
+- Gegenprüfung 1971–1979 mit en-Wiki (gegenpruef_en.py -> en_de_wochen.json, gegenpruef2.py): en 1971–75 mit Freitagsdaten (= Freitag vor dem Montag), danach Montag; 442 Wochen gleich, 19 nur Schreibweise (Block Buster!/Blockbuster, SOS/S.O.S., El Lute Doppel-A-Seite), 6 ohne en-Datum. en-Listen vor 1971 = interpolierte Wochenlisten (Ehnert) -> nicht vergleichbar.
+- 1978 bestätigt: You're the One That I Want 18.9.–8.10.1978 -> de_korrekturen.json

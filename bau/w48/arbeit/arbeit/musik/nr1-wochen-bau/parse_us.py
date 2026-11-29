@@ -11,14 +11,22 @@ def clean(s):
     s = re.sub(r'\{\{sort\|[^|}]*\|((?:\[\[[^\]]*\]\]|[^}])*)\}\}', r'\1', s); s = re.sub(r'\{\{[^{}]*\}\}', '', s)
     s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s); s = s.replace("''", '').replace('&nbsp;', ' ')
     return re.sub(r'\s+', ' ', s).strip()
-def song(cell):
-    c = re.sub(r'<ref[^>]*/>', '', cell); c = re.sub(r'<ref.*?</ref>', '', c, flags=re.S)
+def song_einzeln(c):
     c = re.sub(r'\{\{small\|((?:\[\[[^\]]*\]\]|[^{}])*)\}\}', r'<small>\1</small>', c)
     teile = re.split(r'<br\s*/?>', c, maxsplit=1)
-    titel = clean(teile[0]).strip('"“” ')
+    titel = clean(re.sub(r'</?(?:sup|sub|span)[^>]*>', '', teile[0])).strip('"“” ')
     titel = re.sub(r'"\s*/\s*"', ' / ', titel)
-    artist = clean(re.sub(r'</?small>', '', teile[1])) if len(teile) > 1 else ''
+    artist = clean(re.sub(r'</?(?:small|sup|sub|span)[^>]*>', '', teile[1])) if len(teile) > 1 else ''
+    if not artist:
+        m = re.match(r'^(.*?)\s*–\s*$', titel)
     return titel, artist
+def songs(cell):
+    # mehrere Titel in einer Zelle (Gleichstand) sind durch <hr> getrennt
+    c = re.sub(r'<ref[^>]*/>', '', cell); c = re.sub(r'<ref.*?</ref>', '', c, flags=re.S)
+    return [song_einzeln(x) for x in re.split(r'<hr\s*/?>', c) if x.strip()]
+def song(cell):
+    s = songs(cell)
+    return s[0] if s else ('', '')
 if __name__ == '__main__':
     erg = {}
     for y in range(1950, 1960):
