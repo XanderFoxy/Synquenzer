@@ -1,0 +1,11 @@
+# Fortschritt: Gral Bücher – Sachbuch-Bestseller deutsch
+Ziel: arbeit/gral/daten/buecher-sachbuch-bestseller.json (Format wie buecher-natur-technik.json: bereich, stand, hinweise, kategorien[...])
+Bausteine: arbeit/gral/daten/_sachbuch-bausteine/ (je Kategorie eine .py/.json, am Ende zusammenbauen)
+
+## Stand
+- [x] Format der Nachbardateien gelesen (Felder: gral, preis_leistung, geheimtipp, alternativen, fuer_wen, lesezeit_ca_h, gemeinfrei, kostenlos_lesen_url, worauf_achten, vermeiden, quellen, sicherheit, neu_pruefen; bild in gral)
+- Überschneidung vermeiden: schon vergeben in anderen Dateien: Sofies Welt, Kahneman, Harari, SPQR, Hawking, Sagan, Bryson, Sacks, Carson, Singh, Darwin
+- Plan Kategorien (≈18): weltgeschichte-kurz (Gombrich), allgemeinbildung (Schwanitz), philosophie-einstieg (Precht / PL Nagel Reclam / GT Weischedel), koerper-gesundheit (Enders), psychologie-alltag (Stahl / GT Riemann), lebenssinn (Frankl), kommunikation (Schulz von Thun / GT Watzlawick), kinder-erziehung (Largo), natur (Wohlleben / GT Wulf / Humboldt frei), universum (?), gehirn (?), sprache-humor (Sick / Twain frei / GT Deutscher), reise (Kerkeling / GT Büscher / Goethe Ital. Reise frei), zeitgeschichte-ns (Haffner / Klemperer LTI), gesellschaft (Beck Risikogesellschaft / Mau / Reckwitz), wissenschaft-denken (Nguyen-Kim / GT Gigerenzer), zahlen-mathe (Enzensberger), wirtschaft-geld (?), rom (SPQR? + Mommsen frei)
+- [ ] Recherche Belege (WebSearch)
+- [ ] Bausteine schreiben
+- [ ] Zusammenbau + python3-Prüfung
