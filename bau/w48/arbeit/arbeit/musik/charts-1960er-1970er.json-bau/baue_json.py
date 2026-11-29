@@ -13,10 +13,11 @@ def jahr(s):
 def de_liste_url(y): return 'https://de.wikipedia.org/wiki/' + urllib.parse.quote(f'Liste_der_Nummer-eins-Hits_in_Deutschland_({y})')
 def bb_url(y): return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(f'Billboard_Year-End_Hot_100_singles_of_{y}')
 UN1 = json.load(open('us_nr1.json')) if os.path.exists('us_nr1.json') else []
+USH = json.load(open('us_peak_hand.json')) if os.path.exists('us_peak_hand.json') else {}
 def nr1_url(y): return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(f'List_of_Billboard_Hot_100_number_ones_of_{y}')
 def _tn(s, kurz=False):
+    if kurz: s = re.split(r'\s*[\(–—-]\s*', s)[0]
     s = unicodedata.normalize('NFKD', s.replace('’', "'")).encode('ascii', 'ignore').decode().lower()
-    if kurz: s = re.split(r'\s*[\(–-]\s*', s)[0]
     return re.sub(r'[^a-z0-9]+', '', s)
 def _wn(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
@@ -95,6 +96,9 @@ for l in L:
         w1, j1 = us_nr1(l['titel'], l['interpret'], u['jahr'], True)
         if w1 and pl not in (None, 1): w1 = None  # Widerspruch zur Charttabelle -> nicht übernehmen
         if w1: pl = 1
+        uh = USH.get(f"h{l['jahr_chart']}-{l['nr']:03d}") if not pl else None
+        if uh:
+            pl = uh['platz']; wo = wo or uh.get('wochen')
         chart = dict(land='US', platz=pl, wochen=wo, liste='Billboard Hot 100 (Jahresliste)', jahresplatz=u['platz'], jahr=u['jahr'])
         if wo: chart['wochen_bedeutung'] = 'Wochen in den Hot 100'
         if w1: chart['wochen_platz_1'] = w1

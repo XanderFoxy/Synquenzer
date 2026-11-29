@@ -11,3 +11,5 @@ Start 29.11. – Fortschrittsdatei neu angelegt (gab es noch nicht).
 - [x] app.js, sw.js, manifest, icons (werkzeug-app/icons.cjs) fertig; bau_app.py gelaufen: 21 Bereiche/297 Kat. sichtbar, 4 Ab-18-Bereiche/32 Kat., keine Lesefehler
 - [ ] Playwright-Test (werkzeug-app/test.cjs) 428x926, 926x428, 760x1000
 - [x] Playwright 285 Prüfungen ok (3 Größen, offline, keine Konsolenfehler). Fix: .karten grid minmax(0,1fr) gegen Überbreite durch Tabellen
+- [x] FERTIG: Fassung 20261129-f516404b, node --check ok, Playwright 285/285 ok (428x926, 926x428, 760x1000, offline, Konsole leer)
+  Neu bauen nach Datenänderung: python3 arbeit/gral/bau_app.py ; Test: NODE_PATH=$(npm root -g) node arbeit/gral/werkzeug-app/test.cjs arbeit/gral/app arbeit/gral/pruefbilder

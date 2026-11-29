@@ -148,7 +148,10 @@ main { display: block; max-width: 1180px; margin: 0 auto; padding: 0 var(--rand)
   border: 1px solid var(--linie-stark); border-radius: var(--radius); padding: 16px;
   background: linear-gradient(160deg, rgba(212, 175, 55, .09), rgba(14, 24, 48, .92) 45%);
 }
-.vr-karte h2, .vr-karte h3 { color: var(--gold-hell); font-size: 1.3rem; margin-bottom: 8px; }
+.vr-karte h1, .vr-karte h2, .vr-karte h3 { color: var(--gold-hell); font-size: 1.3rem; margin-bottom: 8px; }
+.vr-karte h1 { font-size: clamp(1.5rem, 5vw, 2rem); }
+.abschnitt-kopf h1 { font-size: clamp(1.5rem, 5vw, 2rem); color: var(--gold-hell); }
+.bereich-beschreibung { color: var(--text-2); }
 .vr-karte .frage { font-style: italic; color: var(--text-2); }
 .vr-karte ul { margin: 8px 0 12px; }
 .neu-liste { list-style: none; margin: 0; padding: 6px 16px; }

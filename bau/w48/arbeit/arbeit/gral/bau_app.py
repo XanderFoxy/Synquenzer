@@ -44,7 +44,7 @@ def s(v, maxlen=4000):
     if isinstance(v, (int, float)):
         return str(v)
     if isinstance(v, str):
-        t = re.sub(r'\s+', ' ', v).strip()
+        t = re.sub(r'\s+', ' ', v).strip().replace('aus_wissen', 'aus Wissen')
         return t[:maxlen]
     return ''
 

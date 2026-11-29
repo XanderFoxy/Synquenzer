@@ -201,3 +201,13 @@
   https://utopia.de/ratgeber/wachsflecken-entfernen-so-wirst-du-kerzenwachs-wieder-los
   https://www.stuttgarter-zeitung.de/wissen/wachs-entfernen-tischdecke-mhsd-79223838.html
   https://www.oekotest.de/bauen-wohnen/Kerzenwachs-aus-Glaesern-entfernen-So-gehts-ohne-Schrubben_15002_1.html (Inhalt nicht gesehen)
+## Gebiss/Prothese Ultraschall (Nachtrag)
+- Ultraschall ergänzt Bürsten, ersetzt nicht; mit Prothesenreiniger-Lösung; Essig/Zitronensäure greifen Kunststoff an (Apotheken Umschau); Studien-/Wirkangaben oft von Anbietern; StiWa: Spezialmittel unnötig, Bürste+Seife
+  https://www.dr-gumpert.de/html/prothesenreinigungsgeraet_ultraschall.html
+  https://www.apotheken-umschau.de/gesund-bleiben/vorsorge/zahnprothese-reinigen-und-pflegen-828747.html
+  https://www.test.de/Gebissreinigung-Spezialmittel-unnoetg-18912-0/
+## Lautsprecher-Ton (Nachtrag)
+- Giga-Test: Wasser trat bei mehreren Handys aus dem Lautsprecher aus, nur Lautsprecherbereich; Futurezone: iFixit-Versuche -> oft nicht alles; heise Tipps; Port/SIM bleiben nass
+  https://www.heise.de/tipps-tricks/Wasser-aus-Smartphone-Lautsprechern-entfernen-7064996.html
+  https://www.giga.de/tech/funktioniert-wirklich-dieser-unglaubliche-iphone-trick-ist-kein-mythos-mehr--01J6BX2542887AMJF3PPN0DJJE
+  https://futurezone.at/digital-life/smartphone-nass-wasser-rettung-handy-lautsprecher-feucht-ton-video-youtube-reis/402941164

@@ -35,3 +35,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - baue_json.py: Autor-Satz eingedeutscht ("and"->"und", (music)->(Musik) usw., "*"-Listenzeichen weg); neu gebaut, 0 Fehler. Sicherung alter Ausgabe: bau/ausgabe_vorher.json
 - Lücke gefunden: 52 US-Einträge ohne Hot-100-Höchstplatz (Charttabelle im Artikel nicht parsbar). Plan: listen/us_nr1_titel.txt (Hot-100-Nr.-1-Listen 1960-79) -> art/us_nr1.json -> us_nr1.py ergänzt platz=1 + Wochen
 - Auch prüfen: A Fifth of Beethoven (Album falsch = SNF-Soundtrack), Satisfaction ohne Album (US: Out of Our Heads)
+- us_nr1.py -> us_nr1.json (492 Einträge, Wochensummen je Jahr = 52/53 ok); baue_json nutzt es (Titel+Jahr±1+Interpret-Wort), Feld chart.wochen_platz_1, chart.wochen_bedeutung, Quelle = en-Liste der Nr.-1-Hits
+- us_peak_hand.json: 19 US-Höchstplätze aus Artikel-Fließtext von Hand -> alle 182 US-Einträge haben jetzt platz
