@@ -11,3 +11,5 @@ Start: 2026-11-29
 - Buch-Look (MacGyver/Bücher) NICHT bauen: Nutzer will erst die Bücher verifizieren -> offener Punkt im Bericht.
 - [x] bau_app.py erweitert (Name, neutral() für „Gral“-Rollenwort, thumb.wikimedia.org, link/siehe/streitpunkt/sprache/niveau/fsk, Essenz -> b/<id>.json 'essenz' + index 'e', GRUPPEN, buecher-index -> index 'buecher' + daten/buecher-frei.json, Merge-Hinweise Horror als Extra). Bau läuft: 25 Bereiche/382 Kat., Ab18 4/32, index.json 27 KB, suche 118 KB, buecher-frei 12 KB, Essenz 25/25.
 - Nächster Schritt: app.js (Essenz-Karte, Bestenliste, Beste Wahl groß, Kostenlos lesen), stil.css, index.html/manifest Name, Test erweitern.
+- [x] app.js Teil 1 (arbeit/gral/_patch_app_1.py, Original vor Patch: arbeit/gral/_app_vor_patch.js): Name im Kopfkommentar, Index/Bereich-Prüfung (e, gruppen, buecher, frei), ROLLE gral='Beste Wahl' + ROLLE_UNTER, essenzHtml/essenzBildHtml, Plakette Nr. 1 (Klasse nr1), Alternativen siehe/fsk, Streitpunkt. node --check ok.
+- Nächster Schritt: _patch_app_2.py (Startseite Bestenliste+Gruppen+Bücher-Essenz, Bereichsseite Essenz zuerst + Chip Kostenlos lesen, Ansicht #/kostenlos-lesen, Router, Titel)

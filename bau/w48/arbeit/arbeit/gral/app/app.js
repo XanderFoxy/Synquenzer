@@ -1,4 +1,4 @@
-/* Heiliger Gral – das Beste in jeder Kategorie. Ohne Abhängigkeiten, ohne Tracking. */
+/* Nur das Beste – je Bereich die Beste Wahl, dazu Preis-Leistung und Geheimtipp. Ohne Abhängigkeiten, ohne Tracking. */
 'use strict';
 (() => {
   const D = document;
@@ -14,6 +14,8 @@
   const okUrl = (u) => (typeof u === 'string' && /^https?:\/\/[^\s"'<>\\]+$/i.test(u) ? u : '');
   const idOk = (v) => typeof v === 'string' && /^[a-z0-9-]{1,80}$/.test(v);
   const dateiOk = (v) => typeof v === 'string' && /^daten\/[ab]\/[a-z0-9-]+\.json(\?v=[\w-]+)?$/.test(v);
+  const freiOk = (v) => typeof v === 'string' && /^daten\/buecher-frei\.json(\?v=[\w-]+)?$/.test(v);
+  const ohneKlammer = (t) => txt(t).replace(/\s*\([^)]*\)\s*$/, '');
   const norm = (t) => txt(t).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const zahlOk = (n) => typeof n === 'number' && isFinite(n);
@@ -161,10 +163,23 @@
     const bereiche = arr(o.bereiche).filter((b) => obj(b) && idOk(b.id) && txt(b.name) && dateiOk(b.datei)).map((b) => ({
       id: b.id, name: txt(b.name), titel: txt(b.titel) || txt(b.name), unter: txt(b.unter), stand: txt(b.stand),
       symbol: txt(b.symbol) || 'kelch', anzahl: zahlOk(b.anzahl) ? b.anzahl : 0, geprueft: txt(b.geprueft), datei: b.datei,
+      e: obj(b.e) && txt(b.e.p) ? b.e : null,
     }));
     const zaehl = {};
     bereiche.forEach((b) => { zaehl[b.titel] = (zaehl[b.titel] || 0) + 1; });
-    bereiche.forEach((b) => { b.kurz = zaehl[b.titel] > 1 && b.unter ? b.titel + ' – ' + b.unter : b.titel; });
+    bereiche.forEach((b) => {
+      const doppelt = zaehl[b.titel] > 1 && b.unter;
+      b.kurz = doppelt ? b.titel + ' – ' + b.unter : b.titel;
+      b.anzeige = doppelt ? b.unter : b.titel;
+      b.ober = doppelt ? b.titel : '';
+    });
+    const ids = new Set(bereiche.map((b) => b.id));
+    const gruppen = arr(o.gruppen).filter((g) => obj(g) && txt(g.t)).map((g) => ({ t: txt(g.t), ids: arr(g.ids).filter((i) => ids.has(i)) }))
+      .filter((g) => g.ids.length);
+    const drin = new Set(gruppen.flatMap((g) => g.ids));
+    const rest = bereiche.filter((b) => !drin.has(b.id)).map((b) => b.id);
+    if (rest.length) gruppen.push({ t: gruppen.length ? 'Weitere Bereiche' : 'Bereiche', ids: rest });
+    const buecher = arr(o.buecher).filter((x) => obj(x) && txt(x.t)).slice(0, 20);
     const vr = obj(o.vr_frage);
     return {
       stand: txt(o.stand), gebaut: txt(o.gebaut), bereiche,
@@ -172,6 +187,7 @@
       suche: /^daten\/suche\.json(\?v=[\w-]+)?$/.test(txt(o.suche)) ? o.suche : 'daten/suche.json',
       vr: vr && txt(vr.frage) ? vr : null,
       kategorien: zahlOk(o.kategorien) ? o.kategorien : bereiche.reduce((s, b) => s + b.anzahl, 0),
+      gruppen, buecher, frei: freiOk(o.frei) ? o.frei : '', freiN: zahlOk(o.frei_n) ? o.frei_n : 0,
     };
   }
   function pruefeBereich(d, meta) {
@@ -181,6 +197,7 @@
       id: meta.id, name: meta.name, titel: meta.titel, unter: meta.unter, stand: txt(o.stand) || meta.stand, symbol: meta.symbol,
       einzig: txt(o.einzig) || 'Das kann nur er', art: txt(o.art), hinweise: arr(o.hinweise).map(txt).filter(Boolean),
       beschreibung: txt(o.beschreibung), extras: arr(o.extras).filter(obj), kategorien, vr: o.vr_frage === true,
+      essenz: obj(o.essenz) && txt(o.essenz.produkt) ? o.essenz : null, frei: o.frei === true,
     };
   }
   function bereichMeta(id, ab18) {
@@ -254,14 +271,19 @@
     const preis = euro(arr(e.pr)[0]);
     const href = (ab18 ? '#/ab18/b/' : '#/b/') + e.b + '/' + e.k;
     return `<li><a class="treffer" href="${href}">${symbol(e.sym)}<span><span class="treffer-name">${esc(e.n)}</span>` +
-      `<span class="treffer-unter">${esc(e.bn)}</span><span class="treffer-gral">Heiliger Gral: ${esc(e.g)}</span></span>` +
+      `<span class="treffer-unter">${esc(e.bn)}</span><span class="treffer-gral">Beste Wahl: ${esc(e.g)}</span></span>` +
       (preis ? `<span class="treffer-preis">${esc(preis)}</span>` : '') + '</a></li>';
   }
 
   // ---------- Bausteine ----------
   const ROLLE = {
-    gral: 'Heiliger Gral', pl: 'Preis-Leistung', gt: 'Geheimtipp', fach: 'Fach-Standardwerk', einsteiger: 'Einsteiger',
+    gral: 'Beste Wahl', pl: 'Preis-Leistung', gt: 'Geheimtipp', fach: 'Fach-Standardwerk', einsteiger: 'Einsteiger',
     profi: 'Profi', leise: 'Am leisesten', erbe: 'Heute kaufen', umdenker: 'Der Umdenker', pflicht: 'Pflicht', wissen: 'Wissen',
+  };
+  const ROLLE_UNTER = {
+    gral: 'Für die meisten die beste Wahl', umdenker: 'Hat das Denken verändert', pl: 'Das meiste fürs Geld',
+    gt: 'Weniger bekannt, aber stark', fach: 'Für Fachleute', einsteiger: 'Zum Einstieg', profi: 'Für Profis',
+    leise: 'Wenn es leise sein muss', erbe: 'Das Erbe heute', pflicht: 'Gehört dazu', wissen: 'Gut zu wissen',
   };
   const ROLLE_SYM = { gral: 'kelch', umdenker: 'kelch', pl: 'waage', gt: 'schluessel' };
   function linkKnopf(l, gold) {
@@ -274,7 +296,7 @@
   function knoepfe(links) {
     const l = arr(links).filter((x) => obj(x) && okUrl(x.u));
     if (!l.length) return '';
-    return '<div class="knoepfe">' + l.map((x, i) => linkKnopf(x, i === 0 && /hersteller/i.test(txt(x.t) + ' ' + txt(x.v)))).join('') + '</div>';
+    return '<div class="knoepfe">' + l.map((x, i) => linkKnopf(x, i === 0 && /hersteller|offizielle/i.test(txt(x.t) + ' ' + txt(x.v)))).join('') + '</div>';
   }
   function faktenHtml(f) {
     const l = arr(f).filter((p) => Array.isArray(p) && txt(p[0]) && txt(p[1]));
@@ -292,13 +314,74 @@
     const seite = okUrl(o.seite);
     const wer = txt(o.urheber);
     return `<figure class="bild"><img src="${esc(u)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` +
-      `<figcaption>Bild: ${esc(wer || 'unbekannt')} · ${esc(lizenz)}${seite ? ` · <a href="${esc(seite)}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ''}</figcaption></figure>`;
+      `<figcaption>Bild: ${esc(wer || 'Urheber unbekannt')} · ${esc(lizenz)}${seite ? ` · <a href="${esc(seite)}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ''}</figcaption></figure>`;
   }
-  function plaketteHtml(p, einzigLabel) {
+  function essenzBildHtml(e, symName) {
+    const b = obj(e.bild);
+    const u = b && okUrl(b.u);
+    const fl = okUrl(e.foto_link);
+    if (u && txt(b.lizenz)) {
+      const lu = okUrl(b.lizenz_u);
+      const seite = okUrl(b.seite);
+      const lizenz = lu ? `<a href="${esc(lu)}" target="_blank" rel="noopener noreferrer">${esc(b.lizenz)}</a>` : esc(b.lizenz);
+      return `<figure class="bild essenz-bild"><img src="${esc(u)}" alt="${esc(txt(b.zeigt) || e.produkt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">` +
+        `<figcaption><span class="urheber">Bild: ${esc(txt(b.urheber) || 'Urheber unbekannt')}</span> · <span class="lizenz">${lizenz}</span>` +
+        `${seite ? ` · <a href="${esc(seite)}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ''}` +
+        `${txt(b.zeigt) ? `<span class="zeigt">Zu sehen: ${esc(b.zeigt)}</span>` : ''}` +
+        `${fl ? `<a class="foto-link" href="${esc(fl)}" target="_blank" rel="noopener noreferrer nofollow">Fotos beim Hersteller${svg('extern')}</a>` : ''}</figcaption></figure>`;
+    }
+    return `<div class="essenz-ohne-bild"><span class="sym-rahmen sym gross">${svg(symName)}</span>` +
+      (fl ? `<a class="knopf" href="${esc(fl)}" target="_blank" rel="noopener noreferrer nofollow">Foto beim Hersteller${svg('extern')}</a>` :
+        '<span class="klein">Kein frei lizenziertes Foto vorhanden.</span>') + '</div>';
+  }
+  function essenzHtml(e, b, ab18) {
+    if (!obj(e) || !txt(e.produkt)) return '';
+    const preis = euro(e.preis);
+    const katLink = idOk(e.k) && b.kategorien.some((k) => k.id === e.k) ? `${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}/${e.k}` : '';
+    let h = `<section class="essenz" aria-labelledby="ess-titel"><div class="essenz-band"><span class="nr1-abzeichen">` +
+      `<span class="nr">Nr. 1</span>${svg('kelch')}Beste Wahl im Bereich</span></div>`;
+    h += `<div class="essenz-koerper">${essenzBildHtml(e, b.symbol)}<div class="essenz-text">`;
+    if (txt(e.kn)) h += `<p class="essenz-kat">${esc(e.kn)}</p>`;
+    h += `<h2 id="ess-titel">${esc(e.produkt)}</h2>`;
+    if (txt(e.hersteller)) h += `<p class="p-herst">${esc(e.hersteller)}</p>`;
+    if (preis) h += `<p class="essenz-preis">${esc(preis)}</p>`;
+    if (txt(e.warum)) h += `<p class="essenz-warum">${esc(e.warum)}</p>`;
+    const links = arr(e.links).filter((x) => obj(x) && okUrl(x.u));
+    h += '<div class="knoepfe">' + links.map((x, i) => linkKnopf(x, i === 0)).join('') +
+      (katLink ? `<a class="knopf" href="${katLink}">Vergleich in der Kategorie</a>` : '') + '</div>';
+    h += '</div></div>';
+    const q = obj(e.quelle);
+    const sp = obj(e.spar);
+    if (q || sp) {
+      h += '<div class="essenz-spar">';
+      if (q && txt(q.wo)) {
+        const qp = euro(q.preis);
+        h += `<div class="spar-box quelle"><h3>${svg('waage')}Günstigste Quelle</h3>${qp ? `<p class="spar-preis">${esc(qp)}</p>` : ''}` +
+          `<p>${esc(q.wo)}</p>${txt(q.stand) ? `<p class="klein">${esc(q.stand)}</p>` : ''}` +
+          (okUrl(q.u) ? `<a class="knopf" href="${esc(q.u)}" target="_blank" rel="noopener noreferrer nofollow">Preise ansehen${svg('extern')}</a>` : '') + '</div>';
+      }
+      if (sp && txt(sp.text)) {
+        h += `<div class="spar-box umweg"><h3>${svg('schluessel')}Spar-Umweg</h3>${txt(sp.ersparnis) ? `<p class="ersparnis">Ersparnis: ${esc(sp.ersparnis)}</p>` : ''}` +
+          `<p>${esc(sp.text)}</p>${txt(sp.belegt) ? `<p class="klein">Belegt: ${esc(sp.belegt)}</p>` : ''}` +
+          (okUrl(sp.u) ? `<a class="knopf" href="${esc(sp.u)}" target="_blank" rel="noopener noreferrer nofollow">Quelle${svg('extern')}</a>` : '') + '</div>';
+      }
+      h += '</div>';
+    }
+    let mehr = '';
+    if (txt(e.herkunft)) mehr += klapp('Wie es dazu kam', 0, `<p>${esc(e.herkunft)}</p>`);
+    const ak = arr(e.aehnlich).filter((p) => Array.isArray(p) && txt(p[0]));
+    if (ak.length) mehr += klapp('Ähnliche Konzepte', ak.length, '<dl class="paare">' + ak.map((p) => `<dt>${esc(p[0])}</dt><dd>${esc(txt(p[1]))}</dd>`).join('') + '</dl>');
+    if (mehr) h += `<div class="mehr">${mehr}</div>`;
+    return h + '</section>';
+  }
+  function plaketteHtml(p, einzigLabel, erste) {
     if (!obj(p) || !txt(p.produkt)) return '';
     const r = ROLLE[p.r] ? p.r : 'gral';
     const sym = ROLLE_SYM[r] ? svg(ROLLE_SYM[r]) : svg('stern');
-    let h = `<section class="plakette r-${r}"><div class="baender"><span class="band">${sym}${esc(ROLLE[r])}</span>` + '</div>';
+    const nr1 = erste && (r === 'gral' || r === 'umdenker');
+    let h = `<section class="plakette r-${r}${erste ? ' nr1' : ''}"><div class="baender">` +
+      (nr1 ? '<span class="nr">Nr. 1</span>' : '') + `<span class="band">${sym}${esc(ROLLE[r])}</span>` +
+      (ROLLE_UNTER[r] ? `<span class="band-unter">${esc(ROLLE_UNTER[r])}</span>` : '') + '</div>';
     h += `<h3 class="p-name">${esc(p.produkt)}</h3>`;
     if (txt(p.hersteller)) h += `<p class="p-herst">${esc(p.hersteller)}</p>`;
     const preis = euro(p.preis);
@@ -360,9 +443,12 @@
     if (!x.length) return '';
     return '<ul class="alt-liste">' + x.map((a) => {
       const preis = euro(a.preis);
-      const zus = [txt(a.hersteller), txt(a.jahr)].filter(Boolean).join(', ');
-      return `<li><span class="alt-name">${esc(a.produkt)}</span>${zus ? ` <span class="treffer-unter" style="display:inline">(${esc(zus)})</span>` : ''}` +
+      const zus = [txt(a.hersteller), txt(a.jahr), txt(a.fsk) ? 'FSK ' + txt(a.fsk).replace(/^FSK\s*/i, '') : ''].filter(Boolean).join(', ');
+      const si = obj(a.siehe);
+      const siMeta = si && idOk(si.b) && idOk(si.k) ? bereichMeta(si.b, false) : null;
+      return `<li><span class="alt-name">${esc(a.produkt)}</span>${zus ? ` <span class="alt-zus">(${esc(zus)})</span>` : ''}` +
         (preis ? `<span class="alt-preis">${esc(preis)}</span>` : '') + (txt(a.wofuer) ? `<span class="alt-wofuer">${esc(a.wofuer)}</span>` : '') +
+        (siMeta ? `<a class="alt-siehe" href="#/b/${si.b}/${si.k}">Hauptplatz: ${esc(txt(si.n) || 'Kategorie')} (${esc(siMeta.kurz)})</a>` : '') +
         (arr(a.links).length ? knoepfe(a.links) : '') + '</li>';
     }).join('') + '</ul>';
   }
@@ -372,7 +458,8 @@
     h += `<div class="karte-kopf"><div><h2>${esc(k.name)}</h2>${txt(k.warum) ? `<p class="warum">${esc(k.warum)}</p>` : ''}</div>` +
       `<button type="button" class="merk" data-aktion="merk" data-k="${esc(k.id)}" aria-pressed="${gemerkt}" aria-label="${gemerkt ? 'Von der Merkliste nehmen' : 'Auf die Merkliste'}: ${esc(k.name)}">${svg('merk', gemerkt ? ' fill="currentColor"' : '')}</button></div>`;
     h += faktenHtml(k.fakten);
-    h += '<div class="plaketten">' + arr(k.plaketten).map((p) => plaketteHtml(p, b.einzig)).join('') + '</div>';
+    const pl = arr(k.plaketten);
+    h += '<div class="plaketten">' + pl.map((p, i) => plaketteHtml(p, b.einzig, i === 0 && pl.length > 0)).join('') + '</div>';
     if (arr(k.links).length) h += knoepfe(k.links);
     const xw = obj(k.xw);
     if (xw && (arr(xw.produkte).length || txt(xw.vergleich))) {
@@ -385,6 +472,7 @@
     }
     if (txt(k.konsens)) h += `<p class="konsens">${esc(k.konsens)}</p>`;
     if (txt(k.reddit)) h += `<p class="reddit"><strong>Reddit-Konsens:</strong> ${esc(k.reddit)}</p>`;
+    if (txt(k.streit)) h += `<p class="streit"><strong>Streitpunkt:</strong> ${esc(k.streit)}</p>`;
     if (txt(k.verweis)) h += `<p class="verweis">${esc(k.verweis)}</p>`;
     const bilder = arr(k.bilder).map(bildHtml).filter(Boolean);
     let mehr = '';
