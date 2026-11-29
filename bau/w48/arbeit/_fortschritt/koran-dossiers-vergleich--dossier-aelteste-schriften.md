@@ -10,3 +10,5 @@ siehe arbeit_aelteste/plan.md
 ## Nächster Schritt
 - Recherche der Kernzahlen (Web), Notizen in arbeit_aelteste/belege.md
 - Recherche Teil 1 fertig (Sumer, Ägypten, Enheduanna, Gilgamesch, Atrahasis, Rigveda, Mitanni, Avesta, Ketef Hinom, Qumran, Jesaja, P52) -> arbeit_aelteste/belege.md
+- Recherche Teil 2 fertig (Gandhara, Pali, Ashoka, Gita, Guodian, Göbekli Tepe, Mescha, Sinaiticus, Kanon, Schrift, Qafzeh, 1 Thess, Pesachim 54a, Tahrif). Nicht bestätigt -> weglassen: Bukhari-Glosse zu tahrif.
+- Gliederung (19 Abschnitte, 7 Tabellen, 4 Thesen, 8 Korrekturen) steht im Kopf -> jetzt Bauskript in Teilen schreiben: arbeit_aelteste/teil_a.py, teil_b.py, teil_c.py, bau.py

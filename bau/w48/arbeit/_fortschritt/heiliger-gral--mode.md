@@ -6,7 +6,7 @@ Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Wendejacken
 - [x] Uhren < 300 €
 - [x] Avantgarde-Uhren
-- [ ] Sneaker/Stiefel extravagant
+- [x] Sneaker/Stiefel extravagant
 - [ ] Gothic/Dark-Fashion-Labels
 - [ ] Schmuck/Accessoires
 - [ ] Sonnenbrillen

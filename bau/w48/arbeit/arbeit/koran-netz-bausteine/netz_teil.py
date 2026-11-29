@@ -11,12 +11,17 @@ NETZ_A = re.compile(r'aufgehoben|aufheb|\bhebt\b[^.;]{0,60}\bauf\b|\bheben\b[^.;
                     r'naskh|nāsi[ḫch]|mansū[ḫch]', re.I)
 NETZ_W = re.compile(r'Spannung|Widerspruch|Widersprüch|widerspricht|widersprochen|widersprüchlich|Gegensatz|gegensätzlich|'
                     r'unvereinbar|\bsteh(?:t|en) gegen\b|im Konflikt|kollidier|passt nicht zu|passen nicht zusammen|'
-                    r'nicht vereinbar|beißt sich', re.I)
-NETZ_G = re.compile(r'^(?:Andere|Manche|Viele (?:Muslime|Gelehrte|Ausleger|Theologen)|Muslimische|Klassische Ausleger|'
-                    r'Apologet|Verteidiger|Für Gläubige|Gläubige|Aus muslimischer Sicht|Muslime|Moderne (?:Ausleger|Muslime|Gelehrte)|'
-                    r'Reformer|Gegenposition|Gegenstimme|Muslimische Gegenposition)\b|Gegenposition\s*:|Gegenstimme\s*:|'
-                    r'\b(?:lehnen|lehnt)\b[^.;]{0,80}\bab\b|\bbestreit|\bwidersprechen\b|\bentgegnen|\bhalten dagegen|'
-                    r'\b(?:lesen|deuten|verstehen)\b[^.;]{0,40}\banders\b|\bnicht aufgehoben\b|\bkein Widerspruch\b')
+                    r'nicht vereinbar|beißt sich|\bumgekehrt\b|\bhingegen\b|\bim Gegenteil\b|'
+                    r'^Andere (?:Verse|Stellen|Suren)\b[^.]*\b(?:aber|dagegen|anders)\b', re.I)
+# Gegenstimme: ausdrücklich so genannt, oder Gelehrte/Ausleger/Muslime widersprechen, lehnen ab, lesen anders
+NETZ_G = re.compile(r'Gegenposition|Gegenstimme|[Mm]uslimische Sicht|aus muslimischer Sicht|Apologet|Verteidiger des|'
+                    r'\bnicht aufgehoben\b|\bkeinen? Widerspruch\b|'
+                    r'\b(?:Gelehrte|Ausleger|Theologen|Muslime|Kommentatoren|Exegeten|Andere|andere|Manche|manche|Viele|viele)\b'
+                    r'(?! (?:Verse|Stellen|Suren|Völker|Propheten)\b)[^.;]{0,70}?\b(?:widersprechen|lehnen\b[^.;]{0,60}\bab\b|'
+                    r'bestreiten|halten dagegen|entgegnen|lesen\b[^.;]{0,40}\banders|deuten\b[^.;]{0,40}\banders|'
+                    r'verstehen\b[^.;]{0,40}\banders|sehen (?:darin )?keinen)')
+NETZ_AEHNLICH = re.compile(r'(?:ähnlich|ebenso|fast gleich|wortgleich|gleichlautend|fast wörtlich|vgl\.|parallel|auch in)'
+                           r'[^;]{0,24}$', re.I)
 NETZ_REF = re.compile(r'(?<![\w:/.#])(\d{1,3}):(\d{1,3})(?:\s?[-–]\s?(\d{1,3}))?(?![\d:])')
 # Bibel, Apokryphen, Mischna/Talmud: „Genesis 2:7“, „1. Kor 15:22“, „Sanhedrin 4:5“ sind keine Koranstellen
 NETZ_BIBEL = re.compile(
@@ -104,7 +109,7 @@ def netz_refs(satz, vz):
         su, a = int(m[1]), int(m[2])
         b = int(m[3]) if m[3] else a
         if su in vz and 1 <= a <= vz[su]:
-            out.append((su, a, max(a, min(b, vz[su]))))
+            out.append((su, a, max(a, min(b, vz[su])), m.start()))
     return out
 
 
@@ -113,13 +118,20 @@ def netz_auszug(satz, n=230):
     return satz if len(satz) <= n else satz[:n].rsplit(' ', 1)[0] + ' …'
 
 
-def netz_art(satz):
-    if NETZ_G.search(satz):
+def netz_art(satz, pos):
+    """Art einer Versangabe aus ihrem Satzteil (bis zum nächsten „;“), sonst aus dem ganzen Satz."""
+    a = satz.rfind(';', 0, pos) + 1
+    e = satz.find(';', pos)
+    teil = satz[a:e if e >= 0 else len(satz)]
+    if NETZ_G.search(teil):
         return 'g'
-    if NETZ_A.search(satz):
-        return 'a'
-    if NETZ_W.search(satz):
-        return 'w'
+    if NETZ_AEHNLICH.search(satz[max(a, pos - 30):pos]):
+        return 'b'
+    for t in ((teil, satz) if teil != satz else (teil,)):
+        if NETZ_A.search(t):
+            return 'a'
+        if NETZ_W.search(t):
+            return 'w'
     return 'b'
 
 
@@ -158,17 +170,15 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
         gesehen = set()
         for fld in ('text', 'psy', 'wiss', 'vgl', 'frage'):
             for satz in netz_saetze(e.get(fld, '')):
-                refs = netz_refs(satz, vz)
-                if not refs:
-                    continue
-                art = netz_art(satz)
-                for z in refs:
+                for z4 in netz_refs(satz, vz):
+                    z, art = z4[:3], netz_art(satz, z4[3])
                     if any(z[0] == su and a0 <= z[1] <= b0 for (su, a0, b0) in e['teile']):
                         continue
                     gesehen.add(ref_text(z))
+                    x = netz_auszug(satz) if art != 'b' else ''
                     for teil in e['teile']:
-                        x = netz_auszug(satz) if art != 'b' else ''
-                        kante((teil[0], teil[1], teil[1]), z, qi, art, x)
+                        if art != 'b':        # „Bezug“ vorwärts steht schon als Querverweis in der Notiz
+                            kante((teil[0], teil[1], teil[1]), z, qi, art, x)
                         kante((z[0], z[1], z[1]), teil, qi, art, x)
                     NETZ_Z[art] += 1
         for q in e['qv']:
@@ -176,7 +186,6 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
                 continue
             for z in refs_lesen(q, vz, e['id'] + ' Netz'):
                 for teil in e['teile']:
-                    kante((teil[0], teil[1], teil[1]), z, qi, 'b', '')
                     kante((z[0], z[1], z[1]), teil, qi, 'b', '')
                 NETZ_Z['qv'] += 1
         if len(e['teile']) > 1:          # eine Notiz über zwei getrennte Stellen: die beiden gehören zusammen
@@ -191,9 +200,13 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
         for i, ab in enumerate(obj['abschnitte']):
             for satz in netz_saetze(ab.get('text', '')):
                 refs = netz_refs(satz, vz)
-                art = netz_art(satz)
-                if len({(x[0], x[1]) for x in refs}) != 2 or art == 'b':
+                if len({(x[0], x[1]) for x in refs}) != 2:
                     continue
+                arten = {netz_art(satz, x[3]) for x in refs}
+                art = min(arten, key=lambda k: NETZ_RANG[k])
+                if art == 'b' or len(arten) > 1:
+                    continue
+                refs = [x[:3] for x in refs]
                 qi = quelle(('d', key, i), {'d': key, 'i': i, 't': ab['titel'], 'tt': obj['titel'], 'st': ab.get('status', '')})
                 x, y = refs[0], refs[1]
                 kante((x[0], x[1], x[1]), y, qi, art, netz_auszug(satz))

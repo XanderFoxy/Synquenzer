@@ -80,3 +80,23 @@
   https://mrjoneswatches.com/products/the-last-laugh
   https://www.europastar.com/the-watch-files/watchmaking-in-the-uk/1004094009-the-secret-rise-of-london-cult-brand-mr-jones.html
   https://timeandtidewatches.com/?p=92064
+## Schuhe/Sneaker
+- Rick Owens Geobasket ~1.050-1.300 € (Printemps 1.190 $), Hollywood Runway StockX Retail 1.475 $
+  https://us.printemps.com/shop/products/geobasket
+  https://stockx.com/rick-owens-hollywood-runway-geobasket-dust-milk
+- GROUNDS Jewelry (Japan): transparente Kugel-Sohle TPU, 47.300-57.200 Yen, H.Lorenzo 369-465 $, fällt 1 Gr. klein; Kollab Undercover, Bernhard Willhelm
+  https://grounds-fw.jp/en/products/jewelry-highcut-bwbm
+  https://highsnobiety.com/p/th-products-grounds
+  https://hlorenzo.com/collections/grounds-men
+- Maison Margiela Tabi Ankle Boots 1.190 € (Hersteller-Shop)
+  https://www.maisonmargiela.com/en-se/tabi-ankle-boots-8054326174077.html
+## Stiefel/Gothic
+- New Rock (Yecla, Spanien): prm.com 217-360 €
+  https://prm.com/eu/p/new-rock-leather-biker-boots-womens-black-color-m-wall083cct-s9-52155
+  https://www.apartstyle.com/post/shoe-brands-like-new-rock
+- Demonia ab ~90 $, Walmart 87-165 $; Reddit: Original gut verarbeitet, Fälschungen schlechter; Komfortklagen
+  https://lr.us.psf.lt/r/GothFashion/comments/10tdzzo/new_rockdemonia_etc_advice_thread (Redlib-Spiegel von reddit.com/r/GothFashion/comments/10tdzzo)
+  https://redlib.ssps.io/r/GothStyle/comments/1gv0vnz/chunky_platform_boots_that_arent_a_torture_to
+- Koi Footwear (UK, viel vegan): Bewertungen 4,6-4,8, Größe eher größer bestellen, 6 Monate Garantie
+  https://www.koifootwear.com/products/deathwatch-trident-platform-boots
+  https://www.koifootwear.com/pages/faq

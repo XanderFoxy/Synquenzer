@@ -34,3 +34,11 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - Mavic Pro: 27.09.2016, kleiner als Brotlaib (fortune 2016/10/11), gizmodo "changed the game" 1789011075; GoPro Karma kurz davor (Rueckruf)
 - Airfryer: van der Weij Erfindung 2005/06, Philips IFA Berlin 2010 (wikipedia Fred_van_der_Weij, historycooperative); Philips Hausgeraete 2021 an Hillhouse verkauft (Versuni); test.de 2026: 18 von 42 gut, Philips 5000 Steam NA547/07 bestes 1-Korb-Modell (test.de news 6335940)
 - AirTag 2: 26.01.2026, UWB Gen 2, 50% weiter Precision Finding, 29$/99$ 4er (macrumors 2026/01/26); Find My offline Netz WWDC 2019
+- E-Scooter: Bird Chapter 11 20.12.2023 (engadget, fortune 2023/12/21), SPAC 2021 2,3 Mrd$; Lime IPO 167 Mio$, ~1,66 Mrd$ Bewertung, Verlust 2025 59 Mio$ (morningstar, engadget 2168669) - Datum pruefen
+- iPhone: 09.01.2007 Macworld, kein Stift/keine Tastatur, Multitouch (macworld liveupdate 1054764, eweek)
+- Apple Watch Sturz: Series 4 2018, ~1 Min Wartezeit dann Notruf, ab 65 Standard an (9to5mac 2018/10/25), Faelle (9to5mac 2019/02/03, 2026/07/28)
+- Airwrap: alibaba-Seiten unbrauchbar -> andere Quelle suchen
+- Lime IPO 01.07.2026 Nasdaq LIME, 25$/Aktie, ~1,66-1,73 Mrd$ (techcrunch 2026/07/01), Umsatz 2025 886,7 Mio$, Verlust 59,3 Mio
+- GoPro + Starman Optical 01.09.2026, 285 Mio$ (1,14$/Aktie), Frist 31.03.2027 (techcrunch 2026/09/01, SEC 10-Q); GoPro Mission 1 Pro neue Reihe; Hero 13 Black weiter
+- DJI Osmo Action 6: 1/1,1" quadrat. Sensor, variable Blende, ~369-379$, nicht offiziell US (tomsguide 5 Sterne)
+- Airwrap: 10.10.2018 (dyson.com newsroom new-dyson-airwrap-multistyler), 100.000 Warteliste (huffpost), ~400 £/ 499-549$

@@ -23,3 +23,15 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - Stems KI: MAL (Get Back 2021), Now and Then 02.11.2023 (MusicRadar, NPR, TechCrunch)
 - OP-Z: kein Display, App, 569 EUR Launch; (MusicRadar, SoS, Engadget)
 - Kemper 2011 Profiling vs Line 6 POD 1998 Modeling (Thomann online expert, Guitar World MK2 review); Nachfolger Quad Cortex, Tonex
+- Grid: Monome 2006 (OSC, keine Beschriftung), Tenori-on 04.09.2007 Iwai 16x16, Launchpad Okt 2009 199 $ (Wikipedia Monome, CDM)
+- Fairlight CMI 1979, Page R ~1982 Series II (Wikipedia, RBMA, MusicRadar)
+- Serato Stems DJ Pro 3.0 (Okt 2022), djay/VirtualDJ 2020 zuerst (digitaldjtips, serato.com)
+- Shazam: Wang 2003 Paper Konstellationskarte, Gruendung 1999, Start 2002 (princeton pdf)
+- EssenceFM: Perfect Circuit "intuitive touchscreen"; Bonedo 4,5/5 (bonedo.de/?p=553430); Elektronauts Vergleich FS1R; kein SoS-Test gefunden
+- Melodyne DNA: Musikmesse Maerz 2008, editor 1.0 Nov 2009 (SoS review, MusicRadar, celemony.com)
+- Doepfer A-100 1995 (Wikipedia: 1996), offene Spezifikation, >15.000 Module 2022, hunderte Hersteller (TechCrunch)
+- Osmose: 1799 EUR, Expressive E + Haken EaganMatrix, CE 999 EUR (MusicRadar)
+- AirPods Pro 2 Hoergeraet: FDA 12.09.2024 erstes OTC-Hoergeraet-Software, 118 Probanden, gratis per iOS 18 (MacRumors, NPR, MedTech Dive)
+- iPod Okt 2001 Scrollrad mechanisch, 2002 Touch, 2004 Clickwheel (iPod mini) (Wikipedia click wheel, Macworld timeline)
+- Atmos: Brave Juni 2012 El Capitan, Objekte mit XYZ-Metadaten, bis 128 Spuren; DTS:X 2015 (Wikipedia)
+- Vocaloid 2004 MEIKO schwach; Miku 31.08.2007 Hit (Wikipedia Hatsune Miku, Yamaha Kenmochi-Seite, RBMA)
