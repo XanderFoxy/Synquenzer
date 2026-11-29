@@ -19,3 +19,5 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - [x] bausteine/00-meta-quellen.json (54 Quellen, EFSA/BfR-URLs geprüft)
 - [x] bausteine/01-grundlagen.json (Softeis-Mix, ohne Eismaschine, Shake-Mix, Bindemittel, Kälte)
 - Nächster: 10-eis.json
+- [x] bausteine/10-eis.json (Eisbecher+16 Sorten, Tüte, Sundae Karamell, Sundae Schoko) geprüft
+- Nächster: 20-shakes.json

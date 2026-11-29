@@ -1036,12 +1036,14 @@
     ladeAnzeige();
     const liste = await lade('themen.json');
     if (t !== token) return;
+    liste.forEach((x) => { KURZ_T[x.key] = x.titel.split(/[–:]/)[0].trim(); });
     const karte = (x) => `<a class="thema-karte ${x.art}" href="#/t/${esc(x.key)}"><b>${esc(x.titel)}</b><p>${esc(x.kurz)}</p>
       <span class="mini"><span>${x.z.abschnitte} Abschnitte</span>${x.z.tabellen ? `<span>${x.z.tabellen} Tabellen</span>` : ''}${x.z.korrekturen ? `<span>${x.z.korrekturen} Korrekturen</span>` : ''}${x.z.thesen ? `<span>${x.z.thesen} Thesen</span>` : ''}</span></a>`;
     const dos = liste.filter((x) => x.art === 'dossier'); const sam = liste.filter((x) => x.art !== 'dossier');
     const zt = IDX.zahlen || {};
     seite(`
       <div class="seiten-kopf"><h2>Themen</h2><p>${dos.length} Dossiers zu den großen Fragen – mit Tabellen, Korrekturen verbreiteter Irrtümer und geprüften Thesen. Versangaben sind antippbar.</p></div>
+      ${startWegeHTML()}
       <div class="thema-karten" style="margin-top:14px">${dos.map(karte).join('')}</div>
       ${sam.length ? `<h2 class="abschnitt-titel">Aus der ersten Recherche</h2><div class="thema-karten">${sam.map(karte).join('')}</div>` : ''}
       <h2 class="abschnitt-titel">Fragen und Thesen im Faktencheck</h2>
@@ -1050,53 +1052,138 @@
         <p>Thesen des Initiators („These Xander“) – nicht übernommen, sondern geprüft: mit Ampel und Begründung.</p>
         <span class="mini"><span>${zt.thesen || 0} aus den Themen</span>${zt.thesen_vers ? `<span>${zt.thesen_vers} an Versen</span>` : ''}${zt.thesen_alt ? `<span>${zt.thesen_alt} aus der ersten Recherche</span>` : ''}</span></a></div>`);
   }
+  // ---- Dossier: Kopf mit Pfadleiste („Abschnitt 4 von 24 · …“), Fortschrittslinie, Inhaltsverzeichnis als Blatt.
+  // Beim Lesen zieht der Link (#/t/schwein/ab3) still mit – Zurück, Neuladen und geteilte Links landen am selben Abschnitt.
+  let THEMA = null;
+  let dosAnker = [];
+  let dosAkt = null;
   async function zeigeThema(t, key, abschnitt) {
-    kopfSetzen('Thema', 'themen', true);
-    ansicht = { typ: 'thema', key };
+    // gleiches Dossier (Inhaltsverzeichnis, Zurück innerhalb): nicht neu aufbauen, nur an die Stelle
+    if (ansicht.typ === 'thema' && ansicht.key === key && THEMA && THEMA.key === key && $('#sek-abschnitte')) {
+      ansicht.anker = abschnitt || '';
+      return;
+    }
+    kopfSetzen(KURZ_T[key] || 'Thema', 'themen', true);
+    ansicht = { typ: 'thema', key, anker: abschnitt || '' };
     ladeAnzeige();
     const d = await lade('themen/' + encodeURIComponent(key) + '.json');
     if (t !== token) return;
-    kopfSetzen(d.titel.split(/[–:]/)[0].trim(), 'themen', true);
-    const verseChips = (vs) => vs.length ? `<div class="verse-chips">${vs.map((v) => `<a class="chip" href="#/s/${v.split(':')[0]}/${parseInt(v.split(':')[1], 10)}">${esc(refHuebsch(v))}</a>`).join('')}</div>` : '';
+    THEMA = d;
+    const kurz = d.titel.split(/[–:]/)[0].trim();
+    KURZ_T[key] = kurz;
+    kopfSetzen(kurz, 'themen', true, true, 'inhalt');
+    kopf.classList.add('mit-fortschritt');
+    const dn = d.dn || {};
+    // „Dossier „Kaaba““ im Text -> Link zum Dossier (nur Namen, die es gibt)
+    const dosLinks = (html) => html.replace(/(Dossiers? )„([^“<]{2,40})“/g, (m, vor, name) => dn[name] ? `${vor}<a class="tref" href="#/t/${esc(dn[name])}">„${name}“</a>` : m);
+    const verseChips = (vs) => vs.length ? `<div class="verse-chips">${vs.map((v) => { const s = +v.split(':')[0]; const S = SUREN[s]; return `<a class="chip" href="#/s/${s}/${parseInt(v.split(':')[1], 10)}"${S ? ` title="Sure ${s} · ${esc(S.de)}"` : ''}>${esc(refHuebsch(v))}</a>`; }).join('')}</div>` : '';
     const quellen = (qs) => qs && qs.length ? `<details class="q"><summary>Quellen (${qs.length})</summary><ul class="quellen">${qs.map((q) => `<li>${q.u ? `<a href="${esc(q.u)}" target="_blank" rel="noopener noreferrer">${esc(q.t)}</a>` : esc(q.t)}</li>`).join('')}</ul></details>` : '';
+    const n = d.abschnitte.length;
     const abs = d.abschnitte.map((a, i) => `<section class="block" id="ab${i}">
-        <h3>${esc(a.titel)}</h3>
+        <h3><span class="ab-nr" aria-label="Abschnitt ${i + 1} von ${n}">${i + 1}</span>${esc(a.titel)}</h3>
         <div class="meta">${statusHTML(a.status)}</div>
         ${verseChips(a.verse)}
-        <div class="prosa">${absaetze(a.text)}</div>
+        <div class="prosa">${dosLinks(absaetze(a.text))}</div>
         ${a.einwand ? `<div class="diskussion"><div class="einwand"><b>Einwand</b>${inline(a.einwand)}</div>${a.antwort ? `<div class="antwort"><b>Antwort</b>${inline(a.antwort)}</div>` : ''}</div>` : ''}
         ${a.frage ? `<section class="feld frage"><h4>${IK.frage}Zum Nachdenken</h4><div class="prosa"><p>${inline(a.frage)}</p></div></section>` : ''}
         ${quellen(a.quellen)}
       </section>`).join('');
     const tabs = d.tabellen.map((tb, i) => `<section class="block" id="tab${i}"><h3>${esc(tb.titel)}</h3><div class="tabelle-huelle"><table class="tab">
         <thead><tr>${tb.spalten.map((s) => `<th>${esc(s)}</th>`).join('')}</tr></thead>
-        <tbody>${tb.zeilen.map((z) => `<tr>${z.map((c, j) => `<td data-l="${esc(tb.spalten[j])}">${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('');
+        <tbody>${tb.zeilen.map((z) => `<tr>${z.map((c, j) => `<td data-l="${esc(tb.spalten[j])}">${dosLinks(inline(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('');
     const X = '<svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg>';
     const H = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
     const kor = d.korrekturen.map((k) => `<div class="korrektur">
         ${k.behauptung ? `<div class="falsch"><span class="ikon">${X}</span><span>${inline(k.behauptung)}</span></div>` : ''}
-        <div class="richtig"><span class="ikon">${H}</span><span><b>Richtig ist:</b>${inline(k.richtig)}</span></div></div>`).join('');
+        <div class="richtig"><span class="ikon">${H}</span><span><b>Richtig ist:</b>${dosLinks(inline(k.richtig))}</span></div></div>`).join('');
     const th = d.thesen.map((x) => `<div class="these-karte klein ac-${ampelKl(x.status)}"><q>${esc(x.these)}</q>${ampelHTML(x.status)}${x.bewertung ? `<p>${inline(x.bewertung)}</p>` : '<p>Im Thema behandelt; ohne eigenes Kurzurteil.</p>'}</div>`).join('');
     const disk = (d.diskussion || []).map((x) => `<section class="block diskussion"><h3>${esc(x.titel)}</h3>
         ${x.frage ? `<p style="margin:0 0 6px;color:var(--ink2)"><b>Frage:</b> ${inline(x.frage)}</p>` : ''}
         <div class="einwand"><b>Einwand</b>${inline(x.einwand)}</div><div class="antwort"><b>Antwort</b>${inline(x.antwort)}</div>${quellen(x.quellen)}</section>`).join('');
-    const toc = [['abschnitte', 'Abschnitte', d.abschnitte.length], ['tabellen', 'Tabellen', d.tabellen.length], ['korrekturen', 'Korrekturen', d.korrekturen.length], ['diskussion', 'Für Diskussionen', (d.diskussion || []).length], ['thesen', 'Geprüfte Thesen', d.thesen.length]]
+    const toc = `<button type="button" class="chip inhalt-chip" data-act="inhalt">${WEG_IK.inhalt}Inhalt ${n}</button>` + [['abschnitte', 'Abschnitte', n], ['tabellen', 'Tabellen', d.tabellen.length], ['korrekturen', 'Korrekturen', d.korrekturen.length], ['diskussion', 'Für Diskussionen', (d.diskussion || []).length], ['thesen', 'Geprüfte Thesen', d.thesen.length]]
       .filter((x) => x[2]).map(([id, l, z]) => `<button type="button" class="chip" data-act="sprung" data-id="sek-${id}">${l} ${z}</button>`).join('');
     seite(`
-      <header class="thema-kopf"><div class="art">${d.art === 'dossier' ? 'Dossier' : 'Aus der ersten Recherche'}</div><h2>${esc(d.titel)}</h2><p class="lead">${inline(d.kurz)}</p></header>
+      <header class="thema-kopf"><div class="art">${d.art === 'dossier' ? 'Dossier' : 'Aus der ersten Recherche'}</div><h2>${esc(d.titel)}</h2><p class="lead">${dosLinks(inline(d.kurz))}</p></header>
       <div class="chips zeile inhalt-chips">${toc}</div>
       <div id="sek-abschnitte">${abs}</div>
       ${tabs ? `<h2 class="abschnitt-titel" id="sek-tabellen">Tabellen</h2>${tabs}` : ''}
       ${kor ? `<h2 class="abschnitt-titel" id="sek-korrekturen">Korrekturen: Das stimmt so nicht – richtig ist …</h2>${kor}` : ''}
       ${disk ? `<h2 class="abschnitt-titel" id="sek-diskussion">Für Diskussionen: Einwand und Antwort</h2>${disk}` : ''}
       ${th ? `<h2 class="abschnitt-titel these-titel" id="sek-thesen">Geprüfte Thesen<span class="these-marke">These Xander</span></h2>${th}` : ''}
-      <p style="margin-top:22px"><a class="knopf" href="#/themen">Alle Themen</a></p>`);
-    if (abschnitt && document.getElementById(abschnitt)) setTimeout(() => sprungZu(abschnitt), 30);
+      <p class="thema-fuss"><button type="button" class="knopf" data-act="inhalt">${WEG_IK.inhalt}Inhalt</button><a class="knopf" href="#/themen">Alle Themen</a></p>`);
+    dossierAnkerSammeln();
+  }
+  function dossierAnkerSammeln() {
+    const d = THEMA; dosAnker = [];
+    if (!d) return;
+    const n = d.abschnitte.length;
+    d.abschnitte.forEach((a, i) => dosAnker.push({ id: 'ab' + i, i, ort: `Abschnitt ${i + 1} von ${n} · ${a.titel}`, kurz: `Abschn. ${i + 1}` }));
+    d.tabellen.forEach((tb, i) => dosAnker.push({ id: 'tab' + i, ort: `Tabelle ${i + 1} von ${d.tabellen.length} · ${tb.titel}`, kurz: `Tabelle ${i + 1}` }));
+    if (d.korrekturen.length) dosAnker.push({ id: 'sek-korrekturen', ort: `Korrekturen (${d.korrekturen.length})`, kurz: 'Korrekturen' });
+    if ((d.diskussion || []).length) dosAnker.push({ id: 'sek-diskussion', ort: 'Für Diskussionen: Einwand und Antwort', kurz: 'Diskussion' });
+    if (d.thesen.length) dosAnker.push({ id: 'sek-thesen', ort: `Geprüfte Thesen (${d.thesen.length})`, kurz: 'Thesen' });
+    dosAnker.forEach((x) => { x.el = document.getElementById(x.id); });
+    dosAnker = dosAnker.filter((x) => x.el);
+  }
+  function dosAktEintrag() { return dosAnker.find((x) => x.id === dosAkt) || null; }
+  // Wo bin ich im Dossier? Kopfzeile, Fortschritt, Link, „zuletzt gelesen“ – beim Scrollen gedrosselt
+  function dossierOrt() {
+    if (ansicht.typ !== 'thema' || !THEMA || !dosAnker.length) return;
+    const grenze = kopf.offsetHeight + 72;
+    let akt = null;
+    for (const x of dosAnker) { if (x.el.getBoundingClientRect().top <= grenze) akt = x; else break; }
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    kopf.style.setProperty('--fp', max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)).toFixed(3) : '0');
+    const id = akt ? akt.id : '';
+    const el = $('#kopf-ort');
+    if (id === dosAkt && el && el.textContent) return;
+    dosAkt = id;
+    if (el) el.textContent = akt ? akt.ort : `Überblick · ${THEMA.abschnitte.length} Abschnitte – hier tippen für den Inhalt`;
+    const h = `#/t/${THEMA.key}${id ? '/' + id : ''}`;
+    if (location.hash !== h && /^#\/t\//.test(location.hash)) {
+      try { history.replaceState(history.state, '', h); } catch (e) { /* egal */ }
+      stapel[stapel.length - 1] = h; stapelMerken(); aktuellerHash = h;
+    }
+    if (THEMA.art === 'dossier') {
+      if (akt && akt.i != null) {
+        const gel = Sp.get('gelesen', {}) || {};
+        if (!(gel[THEMA.key] >= akt.i)) { gel[THEMA.key] = akt.i; Sp.set('gelesen', gel); }
+      }
+      Sp.set('zuletzt-dossier', { key: THEMA.key, id, t: KURZ_T[THEMA.key] || '', o: akt ? akt.ort.split(' · ')[0] : 'Anfang' });
+    }
+  }
+  let dosT = 0;
+  window.addEventListener('scroll', () => {
+    if (dosT || ansicht.typ !== 'thema') return;
+    dosT = setTimeout(() => { dosT = 0; dossierOrt(); }, 90);
+  }, { passive: true });
+  // Inhaltsverzeichnis: alle Abschnitte, der aktuelle markiert und in der Mitte, gelesene mit Haken; oben der Pfad
+  function inhaltBlatt() {
+    const d = THEMA;
+    if (!d || ansicht.typ !== 'thema') return;
+    dossierOrt();
+    const gel = (Sp.get('gelesen', {}) || {})[d.key];
+    const akt = dosAktEintrag();
+    const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    const zeile = (x, nr, titel, extra) => `<li><a class="inhalt-zeile${x.id === dosAkt ? ' an' : ''}" href="#/t/${esc(d.key)}/${x.id}" data-act="inhalt-sprung" data-id="${x.id}"${x.id === dosAkt ? ' aria-current="location"' : ''}>
+        <span class="nr">${nr}</span><span class="mitte"><b>${esc(titel)}</b>${extra || ''}</span>${x.i != null && gel >= x.i && x.id !== dosAkt ? `<span class="gelesen" title="gelesen">${HAKEN}</span>` : ''}</a></li>`;
+    const abs = dosAnker.filter((x) => x.i != null).map((x) => { const a = d.abschnitte[x.i]; return zeile(x, x.i + 1, a.titel, `<small>${statusHTML(a.status)}${a.verse.length ? `<span>${a.verse.length} Verse</span>` : ''}</small>`); }).join('');
+    const rest = dosAnker.filter((x) => x.i == null).map((x) => zeile(x, x.id.startsWith('tab') ? 'T' + (+x.id.slice(3) + 1) : '·', x.ort.replace(/^Tabelle \d+ von \d+ · /, ''))).join('');
+    blattAuf(`
+      <div class="bk"><b style="font-size:17px" id="blatt-titel">Inhalt</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="Schließen">${IK.zu}</button></div>
+      <nav class="pfad" aria-label="Pfad"><a href="#/">Start</a><i aria-hidden="true">›</i><a href="#/themen">Themen</a><i aria-hidden="true">›</i><a href="#/t/${esc(d.key)}" data-act="inhalt-sprung" data-id="">${esc(KURZ_T[d.key] || d.titel)}</a></nav>
+      <p class="inhalt-wo"><b>Du bist hier:</b> ${esc(akt ? akt.ort : 'Anfang des Dossiers')}</p>
+      <ol class="inhalt-liste">${abs}</ol>
+      ${rest ? `<h2 class="abschnitt-titel">Tabellen, Korrekturen, Thesen</h2><ol class="inhalt-liste">${rest}</ol>` : ''}
+      <p class="such-info">Ein Tipp springt hin; „Zurück“ (oben links oder im Browser) bringt dich wieder an diese Stelle.</p>`, 'inhalt');
+    const an = blattInhalt.querySelector('.inhalt-zeile.an');
+    if (an) blattInhalt.scrollTop = Math.max(0, an.offsetTop - blattInhalt.clientHeight / 2 + an.offsetHeight / 2);
   }
   function sprungZu(id) {
     const el = document.getElementById(id);
     if (el) window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - kopf.offsetHeight - 10);
   }
+
 
   // ------------------------------------------------------------ Filter / Kategorien
   let filterStatus = '';

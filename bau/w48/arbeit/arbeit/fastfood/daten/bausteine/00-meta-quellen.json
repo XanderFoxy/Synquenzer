@@ -10,7 +10,8 @@
     "hinweis_quellenlage": "Die offiziellen Seiten der Kette (mcdonalds.com, mcdonalds.at) waren aus der Arbeitsumgebung nicht direkt abrufbar. Offizielle Angaben stammen deshalb aus Suchauszügen dieser Seiten und PDFs (in 'gewissheit' vermerkt). reddit.com ist für das Suchwerkzeug gesperrt: Forenwissen stammt aus Presseberichten über Foren- und Mitarbeiter-Beiträge, aus Nachbau-Rezeptseiten und aus der Seite Top Secret Recipes. Wo das gilt, steht es beim Tipp.",
     "hinweis_ehrlichkeit": "Ein Softeis-Automat friert, schlägt Luft ein und gibt sofort aus. Das schafft keine Haushaltsmaschine genau so. Die Rezepte kommen sehr nah heran, eine 1:1-Kopie ist zu Hause nicht möglich – das soll die App offen sagen.",
     "einheiten": "Mengen metrisch; 1 Messerspitze ≈ 0,3–0,5 g (eigene Faustregel); TL = 5 ml, EL = 15 ml.",
-    "kosten_hinweis": "kosten_ca_eur = eigene Schätzung nach üblichen Supermarktpreisen in Deutschland (Ende 2026), ohne Strom und Geräte; Vorräte (Pulver, Sirup) anteilig gerechnet."
+    "kosten_hinweis": "kosten_ca_eur = eigene Schätzung nach üblichen Supermarktpreisen in Deutschland (Ende 2026), ohne Strom und Geräte; Vorräte (Pulver, Sirup) anteilig gerechnet.",
+    "konsens_werte": "stark = viele Quellen einig; mittel = mehrere Quellen; einzelstimme = eine Quelle; eigener_tipp = eigene Küchenerfahrung/Überlegung ohne Quelle"
   },
   "quellen": [
     {
@@ -444,6 +445,94 @@
       "art": "Verbraucherschutz",
       "gelesen": "Suchauszug",
       "stand": "unbekannt"
+    },
+    {
+      "id": "q-de-daim",
+      "titel": "McDonald's Deutschland – Produktseite 'McFlurry Daim'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-original-daim-karamelsauce.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-de-twix",
+      "titel": "McDonald's Deutschland – Produktseite 'McFlurry Twix-Karamell'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-twix-karamell-201279.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-de-snickers",
+      "titel": "McDonald's Deutschland – Produktseite 'McFlurry Snickers-Karamell'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-snickers-karamell-201278.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-de-smarties",
+      "titel": "McDonald's Deutschland – Produktseite 'McFlurry Original Smarties Karamell-Sauce'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-schokolinsen-karamell-4252.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-de-golden",
+      "titel": "McDonald's Deutschland – Produktseite 'McFlurry Golden Caramel Crunch'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-golden-caramel-coconut-crunch.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-de-billionaire",
+      "titel": "McDonald's Deutschland – Produktseite 'McFlurry Magnum Billionaire'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/mcflurry-magnum-billionaire.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-de-granola",
+      "titel": "McDonald's Deutschland – Produktseite 'Wahlzutat Granola Choc'",
+      "url": "https://www.mcdonalds.com/de/de-de/product/wahlzutat-granola-choc-4345.html",
+      "art": "offiziell",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-ch-biscoff",
+      "titel": "McDonald's Schweiz – Produktseite 'McFlurry Lotus Biscoff' (Limited Time Only)",
+      "url": "https://www.mcdonalds.com/ch/de-ch/product/mcflurry-lotus-biscoff.html",
+      "art": "offiziell (Ausland)",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-ch-mms",
+      "titel": "McDonald's Schweiz – Produktseite 'McFlurry M&M's'",
+      "url": "https://www.mcdonalds.com/ch/de-ch/product/mcflurry-mms.html",
+      "art": "offiziell (Ausland)",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-nl-stroopwafel",
+      "titel": "McDonald's Niederlande – 'McFlurry Stroopwafel' (als 'uit het assortiment' markiert)",
+      "url": "https://www.mcdonalds.com/nl/nl-nl/product/mcflurry-stroopwafel.html",
+      "art": "offiziell (Ausland)",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
+    },
+    {
+      "id": "q-ca-stroopwafel",
+      "titel": "McDonald's Kanada – 'Stroopwafel McFlurry'",
+      "url": "https://www.mcdonalds.com/ca/en-ca/product/stroopwafel-mcflurry-regular-size.html",
+      "art": "offiziell (Ausland)",
+      "gelesen": "nur Titel (Suchtreffer)",
+      "stand": "2026"
     }
   ]
 }
