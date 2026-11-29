@@ -1,0 +1,31 @@
+// Probe: Netz kommt 1,5 s nach der Sure – rutscht der Zielvers weg? Dazu ein Dunkel-Foto.
+const { chromium } = require('playwright');
+const { spawn } = require('child_process');
+const path = require('path');
+const APP = path.resolve(__dirname, '..', 'koran');
+const B = path.resolve(__dirname, 'fotos');
+(async () => {
+  const s = spawn('python3', ['-m', 'http.server', '8772', '--bind', '127.0.0.1'], { cwd: APP, stdio: 'ignore' });
+  await new Promise((r) => setTimeout(r, 600));
+  const br = await chromium.launch();
+  const ctx = await br.newContext({ viewport: { width: 428, height: 926 }, deviceScaleFactor: 1, serviceWorkers: 'block', colorScheme: 'dark' });
+  const p = await ctx.newPage();
+  const fehler = [];
+  p.on('pageerror', (e) => fehler.push(e.message));
+  await p.route('**/daten/netz/*.json', async (r) => { await new Promise((ok) => setTimeout(ok, 1500)); r.continue(); });
+  await p.goto('http://127.0.0.1:8772/#/s/2/255');
+  await p.waitForSelector('#v255');
+  await new Promise((r) => setTimeout(r, 300));
+  const vor = await p.evaluate(() => [document.getElementById('v255').getBoundingClientRect().top, document.querySelectorAll('.netz-zeile').length]);
+  await p.waitForSelector('.netz-zeile', { timeout: 5000 });
+  await new Promise((r) => setTimeout(r, 300));
+  const nach = await p.evaluate(() => [document.getElementById('v255').getBoundingClientRect().top, document.querySelectorAll('.netz-zeile').length]);
+  console.log('vorher top/zeilen', vor, 'nachher', nach, 'verschoben um', Math.round(nach[0] - vor[0]), 'px');
+  await p.screenshot({ path: path.join(B, 'dunkel-v255.png') });
+  await p.goto('http://127.0.0.1:8772/');
+  await p.waitForSelector('.sure-zeile');
+  await new Promise((r) => setTimeout(r, 500));
+  await p.screenshot({ path: path.join(B, 'dunkel-start.png') });
+  console.log('Fehler:', fehler.length ? fehler : 'keine');
+  await br.close(); s.kill();
+})();

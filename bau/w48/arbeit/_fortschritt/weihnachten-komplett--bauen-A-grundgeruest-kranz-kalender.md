@@ -14,5 +14,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] style.css (Look, Kranz-Animationen, Türchen-3D, quer/breit, reduced-motion)
 - [x] app.js (Datum Berlin, Kranz-SVG prozedural, Kalender 3D-Türen, Router, Gerüste Welt/Lieder/Rezepte/Gedichte, Spieluhr MusicXML, ?datum=JJJJ-MM-TT Vorschau)
 - [x] sw.js (VERSION wz-1), manifest.webmanifest, icon.svg; node --check ok
+- [x] icon-180/192/512.png (_bau/icons.js)
+- [x] _bau/test.js Lauf 1: alle Prüfungen grün (Kerzen 13 Datumsfälle, 3 Geräte, Türchen 1 auf/2 zu, Bereiche) -> _bau/test-ergebnis.txt, Bilder _bau/bilder/
 ## Nächster Schritt
-- PNG-Icons (180/192/512) per Playwright, _bau/test.js schreiben + laufen lassen
+- Prüfbilder ansehen, Optik nachschärfen, SW-Offline kurz prüfen, Bericht
