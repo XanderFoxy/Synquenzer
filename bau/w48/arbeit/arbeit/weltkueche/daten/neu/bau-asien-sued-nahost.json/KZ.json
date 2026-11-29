@@ -1,0 +1,63 @@
+{
+"land": "Kasachstan", "iso2": "KZ",
+"referenz": {
+ "name_des_gerichts": "Beschbarmak (Fleisch mit Teigplatten)",
+ "schon_vorhanden": true,
+ "warum": "Beschbarmak wird in Übersichten für Kasachstan (und ebenso für Kirgisistan) als Nationalgericht genannt und ist das Gastmahl schlechthin. Ehrlich zum Streit: Kirgisistan, Baschkiren und Tataren beanspruchen das Gericht ebenfalls; die kasachische Art mit großen Teigplatten und Pferde- oder Hammelfleisch ist aber die bekannteste.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Kazakhstan|https://en.wikipedia.org/wiki/National_dish", "Beshbarmak – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Beshbarmak"]
+},
+"korrekturen": [
+ {"gericht": "Beschbarmak (Fleisch mit Teigplatten)", "feld": "kurz", "alt": "(kein Hinweis auf internationale Schreibweisen)", "neu": "Satz ergänzen: „International meist „Beshbarmak“ geschrieben, kasachisch „Besbarmaq“.“", "grund": "Namens-Beinote für die gängige internationale Schreibweise.", "quelle": "https://en.wikipedia.org/wiki/Beshbarmak"}
+],
+"neue_gerichte": [
+ {
+  "name": "Baursak (frittierte Teigstücke)",
+  "original": "Bauyrsaq (Бауырсақ)",
+  "kurz": "Kleine, goldbraun frittierte Hefeteigstücke, außen knusprig und innen weich – ohne sie ist in Kasachstan keine Festtafel vollständig.",
+  "herkunft": "Baursak (auch Boortsog) ist frittiertes Teiggebäck, das in ganz Zentralasien, bei den Tataren und in der Mongolei verbreitet ist. In Kasachstan gehört es zum Dastarkhan, der reich gedeckten Gästetafel, und wird zu Tee, Suppe und Fleisch gereicht. Zu Hochzeiten und Festen werden Baursaki in großen Mengen gebacken; ein verbreiteter Brauch ist, sie für Glück und Wohlstand über die Gäste oder die Tafel zu streuen.",
+  "urrezept": "Ein weicher Hefeteig aus Mehl, Milch oder Wasser, etwas Zucker, Salz und Fett wird gehen gelassen, dick ausgerollt, in Quadrate, Rauten oder Kreise geschnitten und in heißem Fett, traditionell Hammelfett, frittiert, bis die Stücke aufgehen.",
+  "heute": "Heute wird meist in Pflanzenöl frittiert. Es gibt Varianten mit Quark oder Kefir im Teig; süß werden sie mit Honig, Marmelade oder Puderzucker gegessen.",
+  "echt_tipps": ["Teig weich halten und gut gehen lassen, dann blähen sich die Stücke beim Frittieren auf", "Etwa 1 cm dick ausrollen", "Öl nicht zu heiß (rund 170 °C), damit sie innen durchbacken", "Frisch und warm zu schwarzem Tee mit Milch servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Weizenmehl", "250|ml|lauwarme Milch", "7|g|Trockenhefe", "1|EL|Zucker", "1|TL|Salz", "1|Stück|Ei", "30|g|weiche Butter", "1|l|Öl zum Frittieren"],
+  "portionen": 6,
+  "schritte": [
+   "Hefe und Zucker in der lauwarmen Milch auflösen und 10 Minuten stehen lassen.",
+   "Mehl und Salz mischen, Hefemilch, Ei und Butter zugeben und 8 Minuten zu einem weichen, glatten Teig kneten.",
+   "Abgedeckt an einem warmen Ort etwa 1 Stunde gehen lassen, bis sich der Teig verdoppelt hat.",
+   "Teig etwa 1 cm dick ausrollen und in Rauten oder Quadrate von 4–5 cm schneiden. 10 Minuten ruhen lassen.",
+   "Öl auf etwa 170 °C erhitzen und die Stücke portionsweise 2–3 Minuten frittieren, dabei wenden, bis sie aufgegangen und goldbraun sind.",
+   "Auf Küchenpapier abtropfen lassen und warm zu Tee, Suppe oder Fleisch servieren."
+  ],
+  "zeit_min": 100, "schwierigkeit": "leicht",
+  "quellen": ["Boortsog – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Boortsog", "Kazakh cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kazakh_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Zentralasien, Russland und der Mongolei verbreitet, sonst kaum bekannt."
+ },
+ {
+  "name": "Manty (große gedämpfte Teigtaschen)",
+  "original": "Mänti (Мәнті); russisch Manty",
+  "kurz": "Große Teigtaschen mit fein gehacktem Hammelfleisch, Zwiebeln und oft Kürbis, im mehrstöckigen Dämpfer gegart – mit saurer Sahne oder Essig serviert.",
+  "herkunft": "Manty gehören zu den Fleisch-Teigtaschen, die sich über die Seidenstraße zwischen China, Zentralasien und Anatolien verbreitet haben. In Kasachstan sind sie neben Beschbarmak und Plov eines der häufigsten Festtags- und Alltagsgerichte. Gegart werden sie in einem mehrstöckigen Dampfgarer mit gelochten Einsätzen; die Füllung besteht traditionell aus von Hand fein gehacktem Hammelfleisch mit Fettschwanzfett und viel Zwiebel. Verwandt sind die usbekischen Manti, die afghanischen Mantu und die türkischen Mantı.",
+  "urrezept": "Ein dünn ausgerollter Nudelteig wird in Quadrate geschnitten, mit gehacktem Hammelfleisch, Zwiebeln, Salz, Pfeffer und Kreuzkümmel gefüllt, an den Ecken zu Taschen verschlossen und etwa 40 Minuten gedämpft.",
+  "heute": "Oft wird Rind- oder gemischtes Hack genommen; beliebt ist eine Füllung mit Kürbisstücken. Dazu gibt es saure Sahne, Joghurt oder eine Chili-Essig-Soße.",
+  "echt_tipps": ["Fleisch mit dem Messer hacken statt wolfen – so bleibt die Füllung saftig", "Ebenso viel Zwiebel wie Fleisch", "Ein Stück Butter oder Fett in jede Tasche", "Dämpfeinsätze einölen und Abstand zwischen den Taschen lassen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|Weizenmehl", "200|ml|Wasser", "1|Stück|Ei", "1|TL|Salz (Teig)", "500|g|Hammel- oder Rindfleisch, fein gehackt", "400|g|Zwiebeln, fein gehackt", "150|g|Kürbis, klein gewürfelt (nach Wunsch)", "1|TL|Kreuzkümmel, gemahlen", "1|TL|schwarzer Pfeffer", "1.5|TL|Salz (Füllung)", "40|g|kalte Butter in kleinen Stücken", "200|g|saure Sahne zum Servieren"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser, Ei und Salz zu einem festen, glatten Teig kneten und 30 Minuten abgedeckt ruhen lassen.",
+   "Fleisch, Zwiebeln, Kürbis, Kreuzkümmel, Pfeffer und Salz gründlich vermengen.",
+   "Teig dünn ausrollen und in Quadrate von etwa 12 cm schneiden.",
+   "Je einen Esslöffel Füllung und ein Butterstückchen in die Mitte setzen, zwei gegenüberliegende Ecken über der Füllung zusammendrücken, dann die beiden anderen; die vier Seiten schließen und die benachbarten Ecken paarweise verbinden.",
+   "Dampfeinsätze einölen, Manty mit Abstand daraufsetzen und über kochendem Wasser zugedeckt 40 Minuten dämpfen.",
+   "Mit saurer Sahne oder Chili-Essig servieren."
+  ],
+  "zeit_min": 110, "schwierigkeit": "mittel",
+  "quellen": ["Manti (food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Manti_(food)", "Kazakh cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kazakh_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Zentralasien, Russland und der Türkei verbreitet, auf anderen Kontinenten kaum allgemein bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

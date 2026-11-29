@@ -41,3 +41,8 @@ Web-Recherche starten (Wikipedia de/en).
 - [ ] Baustein 2 werkzeug/ld_bau.py (MT/BS Diskografie + Zusammenbau) – als Nächstes
 - ld_bau.py läuft: erste JSON erzeugt (21+9 MT-Singles, 27 BS-Singles, 25 Alben, 261 Albumtitel); nun Qualitätsprüfung
 - Albenfix: BS-Albumartikel (Backstreet Dreams/Forever Blue/Body to Body) nachgeholt, 295 Albumtitel; Autoren-Hinweise eingedeutscht
+
+## FERTIG (Update 6)
+- bohlen-leben-diskografie.json (191 KB) gebaut mit `python3 -I werkzeug/ld_bau.py` aus recherche-bohlen/, JSON per python3 geprüft (gültig, 675 URLs, keine Wiki-Reste)
+- Zahlen: 39 Zeitleiste; MT 21 Singles + 9 Promo, 12 Studioalben, 8 Kompilationen, 4 Remixalben, 3 EPs, 3 Videoalben; BS 27 Singles, 13 Alben, 6 Kompi/Box/Video; 295 Albumtitel; 55 Formate/Maxis; 16 Singles mit Katalognummer; 35 mit offiziellem Video-Beleg; 12 Pseudonyme
+- Offen: Katalognummern/YouTube nur teilweise (Discogs/YouTube/Apple gesperrt)

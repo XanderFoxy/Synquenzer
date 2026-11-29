@@ -26,3 +26,4 @@
 - [07:30] labor-test p10: ALLES OK (38). alt-offline.js (neu): HSL rot/grün/blau ok, SW v13 Schale 22 Dateien, App startet offline (0.9.1). UI-Läufe ober-p10b/maskenui-p10b/maskenui-090b laufen (Vergleich lange Aufgaben).
 - [07:40] ÜBERNOMMEN nach arbeit/foto/: README.md labor.js masken.js sw.js typen.js (0.9.1). Sicherung 0.9.0: .sicherung/foto-vor-pruef10/. node --check alle ok.
 - [07:50] README 0.9.1 mit echten Messwerten. Offen: blondes Haar wird als Haut geschont (Schärfe ×0,98, wie 0.9.0). Nächster Schritt: Abschluss-Bilder für Bericht, Bericht.
+- [08:00] FERTIG. Endstand arbeit/foto/ = foto-p10 (0.9.1). Abschluss-Tests auf foto/: maskenui 93 OK (Haut Treffer 0,981), alt-offline ALLES OK; auf p10 (identisch): oberflaeche 72/72, labor 38 OK, Vollauf 165 Messungen ohne neues Clipping. Bericht übergeben.
