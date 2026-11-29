@@ -24,3 +24,8 @@
 - Magic Wand (Vibratex/Hitachi seit 1968) Klassiker, laut, stark. Europe Magic Wand mit Netzkabel eBay 99,95 €. Le Wand: Galaxus "unter 60 dB" (Herstellerangabe), Le Wand Pleasure Set enthält Aufsatz für Penis. My Magic Wand Large <70 dB.
 - Männer-Aufsätze: Lovehoney P-Spot Magic-Wand-Aufsatz (Marie Claire), Le Wand Pleasure Set, Drittanbieter "Vibra Cup" (keine Reviews).
 - Satisfyer Men Wand: Penis-Wand mit flexiblen Flügeln/Rillen, IPX7, Silikon, magnet. USB. Notino. Keine Expertenreviews.
+## Vibrierend / Sensor
+- Lelo F1S V3 (+ XL): Schall-/Saugpuls + Vibration (64 Hz Saug, 93 Hz Vibr.), max <75 dB (Herstellerangabe), App mit KI-Modus + Sensoren. Preis: aio.lv 209,99 €, Wasserman 217,86 €, JdG 249 €, UK 219 £. Galaxus-ID 43908939. Quellen: https://www.journaldugeek.com/test/test-du-lelo-f1s-v3-enfin-connecte-et-booste-a-lia/ , https://www.t3.com/news/lelos-new-male-sex-toy-is-more-interactive-and-ai-driven-than-ever-before
+## Saugen
+- Svakom Sam Neo 2 Pro: Saugen (kontrahierend)+Vibration+Wärme, App, 3h laden/1h Nutzung. shop-apotheke 84,18 €. Testix Saug-Masturbator 8,3/10 bestes App-Gerät. https://testix.co.uk/test/best-suction-masturbator ; https://www.shop-apotheke.com/arzneimittel/upmLGLEML/svakom-sam-neo-2-pro-masturbator.htm
+- Fleshlight Boost Bang: Testix "Preis-Leistung".
