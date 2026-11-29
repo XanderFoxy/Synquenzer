@@ -19,3 +19,5 @@ kranz_kerzen: k26 kranz-ohne-rohling, k27 wachsfleck-buegeleisen, k28 finger_weg
 WebSearch: BfR roher Teig, Alkohol-Rest beim Erhitzen, Adventskranz-Brände, §39 BNatSchG, Geschenkpapier-Entsorgung, Preise. Dann Bausteine schreiben.
 - Belege gesammelt in arbeit/umdieecke/belege-weihnachten.md (29.11.)
 - 29.11.: Preise+Belege Teil 2 in belege-weihnachten.md ergänzt (Butter 1,15 €, Kuvertüre 1,99 €, Strom 38 ct). Nächst: letzte Suchen (Crossies, Klopapierrolle, Lebkuchenhaus Butterkeks, Wachsbrand), dann Bausteine b1..b8 schreiben.
+- 29.11.: Recherche abgeschlossen (alle Belege in belege-weihnachten.md, inkl. Glühwein 4,60 €/Tasse, Nordmann 25–33 €/m, Ilex besonders geschützt, Wunderkerze 1100 °C, Wichern 1839). Commons-API nicht erreichbar → bild: null überall.
+- Nächst: Bausteine b1_plaetzchen.json … b8_kranz.json in bau-weihnachten.json/ schreiben (Inhalte gemäß Kniff-Liste oben), dann zusammenbauen mit bau.py.

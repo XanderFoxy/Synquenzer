@@ -1,0 +1,1 @@
+(11) Ergänzung 29.11.: Bücher-Bereich wf_68f0bdc3-d25 (gral/daten/buecher-*.json + buecher-index.json mit start_auswahl) in gral-essenz einbauen. Filme: Horror als normales Genre ergänzen (Neutral-Regel). Mode/Musik-Vorlage hatte 'Xanders Wahl'/'Xander mag kein Horror' – neutralisieren.
