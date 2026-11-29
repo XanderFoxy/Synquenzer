@@ -9,3 +9,4 @@
 - Nächster Schritt: quellen.py (Q + K-Hilfsfunktion), dann teil1.py (kleinteile+haushalt), teil2.py (mythen+reparieren), teil3.py (handy+basteln+finger_weg), finder.py, bau.py
 - quellen.py geschrieben (Q-Kürzel, K(), kauf())
 - teil1.py fertig (z01–z14: kleinteile z01–z07, haushalt z08–z14)
+- teil2.py fertig (z15–z26: alufolie_mythen z15–z19, reparieren z20–z26). Nächster: teil3.py (handy z27–z30, basteln z31–z36, finger_weg z37–z39), finder.py, bau.py

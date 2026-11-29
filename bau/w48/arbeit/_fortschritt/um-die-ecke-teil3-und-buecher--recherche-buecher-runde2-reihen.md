@@ -14,3 +14,4 @@
 - Naechster Schritt: JSON buecher-runde2.json schreiben + pruefen.
 - ERLEDIGT: daten/buecher-runde2.json geschrieben (Bauskript werkzeug/buecher_runde2.py), JSON geprueft. 4 Kandidaten: 1 Worst-Case/Survival-Buch, 2 Life Hacks, 3 Micky-Maus Schlaues Buch, 4 SAS Collins Gem. Tick-Trick-Track ausgeschlossen.
 - Raenge nach Gesamtpassung sortiert (1 Worst-Case 68, 2 Micky Maus 53, 3 SAS 50, 4 Life Hacks 47). FERTIG, nur Bericht.
+- Bericht abgegeben (Pruefung JSON ok, Sicherung gelaufen).
