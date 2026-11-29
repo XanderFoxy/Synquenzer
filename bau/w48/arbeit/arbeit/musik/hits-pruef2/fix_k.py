@@ -88,7 +88,10 @@ def main():
         g = x['gast'][0]
         c = credit(g['anm'])
         s = '„%s“ (%d, Platz %s)' % (g['t'].strip(), g['j'], g['p'])
-        if c: s += ' – als Gast: ' + c
+        if c:
+            if re.search(r'feat\.|intro\.|&', c) and not c.startswith('mit '): s += ' – als Gast: ' + c
+            elif c.startswith('mit '): s += ' – zusammen ' + c
+            else: s += ' – ' + c
         gast[x['name']] = s
     gast.update(EXTRA_FRUEHER)
     log = []

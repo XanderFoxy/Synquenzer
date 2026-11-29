@@ -233,6 +233,8 @@ def vorher_zeilen(art, a):
             z.append('Schon vor 1980 erfolgreich – der erste Hit im Archiv ist nicht der Karrierebeginn.')
         if a.get('schon_vor_2000_erfolgreich'):
             z.append('Schon vor 2000 erfolgreich – der erste Hit im Archiv ist nicht der Karrierebeginn.')
+    for x in v.get('frueher_in_charts') or []:
+        z.append('Schon vorher in den deutschen Charts: ' + x.rstrip('.') + '.')
     return [t(x) for x in z if x]
 
 

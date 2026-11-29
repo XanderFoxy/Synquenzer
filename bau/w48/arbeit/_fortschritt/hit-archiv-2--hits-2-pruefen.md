@@ -34,3 +34,8 @@ Arbeitsordner Prüfung: scratchpad/arbeit/musik/hits-pruef2/
 - zusätzlich: Elvis „It’s Now or Never“ hatte DE-Platz 2 (nicht 1); erster DE-Eintrag „Heartbreak Hotel“ 1956 Platz 10; erste DE-Nr.1 „In the Ghetto“ 1969
 - Fehlalarme: Brenda Lee, Gilbert O’Sullivan, BJH (FN: erst 1982), Roxette, Cure, Human League, Masquerade (Drafi), DSDS, Torrini/J.N.Howard (Alben), Baddiel
 - NÄCHSTER: fix_k.py schreiben/ausführen (MANUELL-Tabelle + Gast-Notizen frueher_in_charts) + vorher_zeilen in bau_extra.py rendert frueher_in_charts
+## Stand 5 – Steckbrief-Fixes ANGEWENDET
+- hits-pruef2/fix_k.py (idempotent) auf daten/kuenstler-*.json: 24 erster_hit_de berichtigt (Feld pruefung = „berichtigt 29.11.2026 (vorher …)“), 41 Notizen vorher.frueher_in_charts (Gast/anderer Name)
+- bau_extra.py vorher_zeilen rendert frueher_in_charts („Schon vorher in den deutschen Charts: …“)
+- Sicherung vorher: scratchpad/.sicherung/hits-vor-pruef2/{hits,bau,daten}
+- NÄCHSTER: (3) 15 Stile prüfen
