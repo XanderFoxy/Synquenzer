@@ -58,6 +58,18 @@ def slug(s, n=26):
     return s[:n].rstrip('-')
 
 
+def gericht_slug(g):
+    """Adress-Teil eines Gerichts aus dem Originalnamen. Steht der in einer Schrift ohne lateinische Buchstaben
+    (z. B. Äthiopisch „እንጀራ (Injera)“), wird die Umschrift in der Klammer genommen, sonst der deutsche Name –
+    vorher entstanden Adressen wie „et-“ oder „et--3“. Bestehende Adressen ändern sich dadurch nicht."""
+    s = slug(re.split(r'[(/]', g['original'])[0])
+    if not s:
+        m = re.search(r'\(([^)]*)\)', g['original'])
+        if m:
+            s = slug(re.split(r'[,;]', m.group(1))[0])
+    return s or slug(g['name'])
+
+
 def schluessel(g):
     """Vergleichsschlüssel für dasselbe Gericht in zwei Dateien: erstes Wort des Originalnamens."""
     o = re.split(r'[\s(/,]', falten(g['original']).strip())[0]
@@ -486,7 +498,7 @@ def main():
         for g in l['gerichte']:
             wo = f'{iso} {g.get("name")}'
             fehler += pruefe_gericht(g, wo)
-            basis = iso.lower() + '-' + slug(re.split(r'[(/]', g['original'])[0])
+            basis = iso.lower() + '-' + gericht_slug(g)
             gid, n = basis, 2
             while gid in ids:
                 gid, n = f'{basis}-{n}', n + 1

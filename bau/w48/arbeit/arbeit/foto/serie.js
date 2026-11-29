@@ -47,12 +47,12 @@ function exifZeit(u, t0, ende) {
   const ex = ifd(r32(zeiger.wert)), dt = text(ex.get(0x9003)); if (!dt) return null;
   const m = /^(\d{4}):(\d{2}):(\d{2}) (\d{2}):(\d{2}):(\d{2})/.exec(dt); if (!m) return null;
   const sub = text(ex.get(0x9291)), zone = text(ex.get(0x9011));
-  let ms = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]) + (sub && /^\d+$/.test(sub) ? Math.round(Number('0.' + sub) * 1000) : 0);
-  const z = zone && /^([+-])(\d{2}):(\d{2})$/.exec(zone); if (z) ms -= (z[1] === '-' ? -1 : 1) * ((+z[2]) * 60 + (+z[3])) * 60000;
-  return { ms, mitZone: !!z };
+  const naiv = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]) + (sub && /^\d+$/.test(sub) ? Math.round(Number('0.' + sub) * 1000) : 0);
+  const z = zone && /^([+-])(\d{2}):(\d{2})$/.exec(zone), ms = z ? naiv - (z[1] === '-' ? -1 : 1) * ((+z[2]) * 60 + (+z[3])) * 60000 : naiv;
+  return { ms, naiv, mitZone: !!z };
 }
 /** Zeitabstand in s, wenn beide Zeiten lesbar sind (sonst null). */
-export function zeitAbstand(a, b) { if (!a || !b) return null; if (a.mitZone !== b.mitZone) return Math.abs(a.ms - b.ms) / 1000; return Math.abs(a.ms - b.ms) / 1000; }
+export function zeitAbstand(a, b) { if (!a || !b) return null; return Math.abs(a.mitZone && b.mitZone ? a.ms - b.ms : a.naiv - b.naiv) / 1000; }   // ohne Zeitzone: Ortszeit vergleichen
 
 // ================================================================ Grau, Glätten, Abtasten
 /** RGBA (BildU8) → Helligkeit 0..1 mit langer Seite kante (Kastenmittel). → { b, h, d } */
@@ -237,7 +237,7 @@ export function augen(g, B, H) {
 }
 /**
  * Augen-Kontrast (ohne Modell): offene Augen haben helles Weiß und dunkle Iris dicht beieinander, geschlossene sind Haut mit
- * Wimpernlinie. Maß = Spanne (p95 − p5) der Helligkeit im Augenfenster. bild: RGBA, a: Augenpunkte in dessen Pixeln.
+ * Wimpernlinie. Maß = Quartilsabstand (p75 − p25) der Helligkeit im Augenfenster (geschätzt, kein Modell). bild: RGBA, a: Augenpunkte in dessen Pixeln.
  */
 export function augenKontrast(bild, a) {
   if (!a) return null; const d = Math.hypot(a[1][0] - a[0][0], a[1][1] - a[0][1]); if (d < 6) return null;
@@ -245,7 +245,7 @@ export function augenKontrast(bild, a) {
   for (const [cx, cy] of a) { const v = [];
     for (let y = Math.round(cy - ry); y <= Math.round(cy + ry); y++) for (let x = Math.round(cx - rx); x <= Math.round(cx + rx); x++) {
       if (x < 0 || y < 0 || x >= bild.b || y >= bild.h) continue; const i = (y * bild.b + x) * 4; v.push(0.2126 * bild.daten[i] + 0.7152 * bild.daten[i + 1] + 0.0722 * bild.daten[i + 2]); }
-    if (v.length < 6) return null; v.sort((p, q) => p - q); w.push(v[Math.floor(v.length * 0.95)] - v[Math.floor(v.length * 0.05)]); }
+    if (v.length < 6) return null; v.sort((p, q) => p - q); w.push(v[Math.floor(v.length * 0.75)] - v[Math.floor(v.length * 0.25)]); }   // Quartilsabstand: eine dünne Wimpernlinie zählt kaum
   return Math.min(w[0], w[1]);
 }
 /** Kopfdrehung (Gieren, grob) aus Gesichtspunkten: Nase zur Augenmitte relativ zum Augenabstand → Grad (nur Vergleich). */
@@ -355,7 +355,8 @@ export function tausch(d) {
   const f = formRadien(d.form, N), rMittel = f.r0.reduce((s, v) => s + v, 0) / N;
   // B4 Feinsuche: Ring um den Kern
   const LZ = lum8(Z); let S = d.spender;
-  const fs = d.suche === 0 ? { dx: 0, dy: 0, r: 0, r0: 0 } : feinsuche(LZ, lum8(S), b, h, f, d.suche ?? Math.max(4, 0.1 * rMittel));
+  const fF = d.suchForm ? formRadien(d.suchForm, N) : f, rSuch = fF.r0.reduce((q, v) => q + v, 0) / N;   // Feinsuche am ganzen Gesicht (mehr Umriss als nur die Augen)
+  const fs = d.suche === 0 ? { dx: 0, dy: 0, r: 0, r0: 0 } : feinsuche(LZ, lum8(S), b, h, fF, d.suche ?? Math.max(4, 0.1 * rSuch));
   S = verschiebeRGBA(S, fs.dx, fs.dy);
   const LS = lum8(S);
   // grober Licht-Unterschied (für die Naht-Kosten): Mittel im Ring
@@ -417,7 +418,7 @@ export function tausch(d) {
   for (let k = 0; k < N; k += 2) { const t = (2 * Math.PI * k) / N, c = Math.cos(t), s = Math.sin(t), R = RN[k];
     const p = (rr) => [Math.round(f.cx + c * rr), Math.round(f.cy + s * rr)], [xi, yi] = p(R - feder - 2), [xa, ya] = p(R + feder + 2);
     if (xi < 0 || yi < 0 || xa < 0 || ya < 0 || xi >= b || xa >= b || yi >= h || ya >= h) continue;
-    const ii = yi * b + xi, ia = ya * b + xa, lab = (arr, j) => oklab8(arr(j, 0), arr(j, 1), arr(j, 2));
+    const ii = yi * b + xi, ia = ya * b + xa, lab = (arr, j) => oklab8(Math.round(kl(arr(j, 0), 0, 255)), Math.round(kl(arr(j, 1), 0, 255)), Math.round(kl(arr(j, 2), 0, 255)));
     const E = (j, c2) => erg[j * 3 + c2], O = (j, c2) => Z.daten[j * 4 + c2];
     const e1 = lab(E, ii), e2 = lab(E, ia), o1 = lab(O, ii), o2 = lab(O, ia);
     dE += Math.hypot(e1[0] - e2[0], e1[1] - e2[1], e1[2] - e2[2]) * 100; dE0 += Math.hypot(o1[0] - o2[0], o1[1] - o2[1], o1[2] - o2[2]) * 100; m++;

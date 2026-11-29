@@ -5,7 +5,7 @@ import * as analyse from './analyse.js';
 import * as zuschnitt from './zuschnitt.js';
 // INTEGRATION (Ladezeit): Auswahl/Entfernen/Hoch erst beim ersten Auftrag laden (Start ohne ~150 KB Modul-Code)
 const maskenM = () => import('./masken.js'), kontextFehlt = () => Object.assign(new Error('Masken-Kontext fehlt'), { code: 'kontext' });
-const auswahlM = () => import('./auswahl.js'), entfernenM = () => import('./entfernen.js'), hochM = () => import('./hoch.js'), laborM = () => import('./labor.js');
+const serieM = () => import('./serie.js'), auswahlM = () => import('./auswahl.js'), entfernenM = () => import('./entfernen.js'), hochM = () => import('./hoch.js'), laborM = () => import('./labor.js');
 
 bediene(self, {
   async hallo() { return { version: VERSION, worker: 'rechnen' }; },
@@ -48,6 +48,9 @@ bediene(self, {
     const M = await maskenM(), A = await auswahlM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt();
     return A.verfeinereKante(A.skaliereMaske(maske, c.b, c.h), c.fuehrung, opts || {});
   },
+  // 1.0 Bestes Gesicht aus der Serie (serie.js): Serie prüfen (Graubilder 256 px), Tausch auf dem Gesichts-Ausschnitt (≤ 768 px)
+  async 'serie-pruefen'({ haupt, bilder, kaesten, zeitHaupt, zeiten }) { return (await serieM()).pruefeSerie(haupt, bilder, { kaesten, zeitHaupt, zeiten }); },
+  async 'serie-tausch'(d) { return (await serieM()).tausch(d); },
   async 'masken-was'({ schl, punkt }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); return M.wasIstHier(c, punkt); },
   async 'masken-referenz'({ schl, punkt }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); return M.referenz(c, punkt); },
 });

@@ -29,3 +29,8 @@ Arbeitsordner Prüfung: scratchpad/arbeit/musik/hits-pruef2/
 - nutzt Cache der Bauschritte (steckbriefe-bau/roh/de, steckbriefe2000-bau/roh/de, steckbriefe80-bau/de_art.json+de_disko.json) + roh-k
 - 152 auffällig; Sorten: (a) eigener früherer Hit übersehen (z. B. Christian Anders „Geh nicht vorbei“ 1969, Demis Roussos „We Shall Dance“ 1971, Redbone, Jackson 5, Barclay James Harvest, Lea, Matt Simons, Gerhard Wendland, Lale Andersen, Lolita, Dorthe, Freddy Breck, Ivo Robić, Jan & Kjeld, Joy Fleming, Jürgen Marcus, Bill Withers …), (b) früher als Gast/mit Band (Halsey, Sia, Katy Perry, Cardi B …), (c) Fehlalarme (Autor-/Produzent-Tabellen, Neuauflagen, Release-Jahr)
 - NÄCHSTER: Scan verfeinern (Autor/Produzent raus, Gast markieren, Neuauflage raus), dann Fix-Skript fix_k.py: (a) erster_hit_de ersetzen, (b) vorher-Zeile „Schon früher in den deutschen Charts“
+## Stand 4 – Vollscan v3 fertig (vollscan_k2.py, Parser-Fixes in pruef_k.py: Infobox nur Singles, refs raus, Datei-Links raus, FN-Fußnoten)
+- A-Liste (eigener früherer Hit) 32, davon ~24 echte Fehler; B-Liste (früher als Gast) 37 -> Notiz
+- zusätzlich: Elvis „It’s Now or Never“ hatte DE-Platz 2 (nicht 1); erster DE-Eintrag „Heartbreak Hotel“ 1956 Platz 10; erste DE-Nr.1 „In the Ghetto“ 1969
+- Fehlalarme: Brenda Lee, Gilbert O’Sullivan, BJH (FN: erst 1982), Roxette, Cure, Human League, Masquerade (Drafi), DSDS, Torrini/J.N.Howard (Alben), Baddiel
+- NÄCHSTER: fix_k.py schreiben/ausführen (MANUELL-Tabelle + Gast-Notizen frueher_in_charts) + vorher_zeilen in bau_extra.py rendert frueher_in_charts
