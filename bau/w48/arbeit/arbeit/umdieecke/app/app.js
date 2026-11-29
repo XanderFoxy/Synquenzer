@@ -412,7 +412,7 @@
   function kniffHTML(km, d, k) {
     var fw = k.gf === 'finger_weg', gemerkt = istGemerkt(k.id), s = spar(k), gs = !!k.ex;
     var h = '<article class="seite karte" style="' + stil(km) + '">';
-    h += '<div class="band"><a href="#/k/' + km.id + '" data-zurueck="1">' + pfeilL() + esc(km.t) + '</a>' +
+    h += '<div class="band"><a href="#/k/' + km.id + '" data-zurueck="1">' + pfeilL() + '<span class="bt">' + esc(km.t) + '</span></a>' +
       '<button type="button" class="teilen" data-teilen="' + esc(k.id) + '" aria-label="Diesen Kniff teilen">' + teilZeichen() + '</button>' +
       '<button type="button" class="merk" data-merk="' + esc(k.id) + '" aria-pressed="' + gemerkt + '">' + lesez(gemerkt) + '<span>' + (gemerkt ? 'Gemerkt' : 'Merken') + '</span></button></div>';
     if (k.my) h += '<div class="stempel" aria-hidden="true">Mythos</div>';

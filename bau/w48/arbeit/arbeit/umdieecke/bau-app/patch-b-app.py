@@ -213,6 +213,8 @@ ers("""        if (k.mh) h += '<p class="klein"><b>Zeit:</b> ' + esc(k.mh) + '</
 ers("""    h += '<section class="teil"><h2>Belege</h2><div class="beleg">' +""", """    h += '<div class="teilzeile"><span>Kennst du jemanden, der noch den langen Weg geht?</span><button type="button" class="knopf" data-teilen="' + esc(k.id) + '">' + teilZeichen() + 'Teilen</button></div>';
     h += '<section class="teil"><h2>Belege</h2><div class="beleg">' +""")
 
+ers("""data-zurueck="1">' + pfeilL() + esc(km.t) + '</a>'""", """data-zurueck="1">' + pfeilL() + '<span class="bt">' + esc(km.t) + '</span></a>'""")
+
 # 6) Suchzeile als eigene Funktion (für Suche und Finder)
 ers("""    var zeig = r.slice(0, S.zeig);
     t.innerHTML = '<div class="zeilen">' + zeig.map(function (o) {

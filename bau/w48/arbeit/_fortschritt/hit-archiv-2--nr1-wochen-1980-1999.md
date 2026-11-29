@@ -1,0 +1,11 @@
+# Fortschritt: Nr.-1-Wochen DE 1980-1999
+Start: 29.11.2026
+Ziel: arbeit/musik/daten/nr1-wochen-1980-1999.json
+Bau-Ordner: arbeit/musik/nr1-wochen-bau/
+
+## Erledigt
+- Vorhandene Wikitexte gefunden: arbeit/musik/charts80-bau/listen/de_nr1_1980..1989.json, arbeit/musik/charts-1990er.json-bau/listen/de_nr1_1990..1999.json (de.wikipedia, Nr.-1-Zeilen mit Chartein/Chartaus)
+- Netz: curl nur *.wikipedia.org (laut 80er-Notizen)
+
+## Nächster Schritt
+- parse.py: Zeilen parsen, Wochentage prüfen, Wochen 1980-1999 aufspannen, jahres_nr1 aus Jahreshitparade/vorhandenen Daten

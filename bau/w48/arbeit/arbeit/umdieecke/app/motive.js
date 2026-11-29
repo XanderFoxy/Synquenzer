@@ -57,7 +57,9 @@
     baum: F('M32 6l13 17h-7l11 15h-9l10 14H14l10-14h-9l11-15h-7z') + S('M32 5l14 18h-7l11 15h-9l10 14H13l10-14h-9l11-15h-7zM29 52v7h6v-7'),
     vorsicht: S('M32 8 58 54H6z') + S('M32 24v14') + K(32, 45, 1.5),
     hand: S('M20 34V16a3 3 0 0 1 6 0v14M26 28V12a3 3 0 0 1 6 0v16M32 28V14a3 3 0 0 1 6 0v16M38 30v-9a3 3 0 0 1 6 0v17c0 10-6 18-16 18-6 0-10-3-13-8l-6-10a3 3 0 0 1 5-3l6 7'),
-    pfeil: S('M8 44c10-24 28-30 46-28M44 8l10 8-8 10')
+    pfeil: S('M8 44c10-24 28-30 46-28M44 8l10 8-8 10'),
+    buch: F('M14 10h32a3 3 0 0 1 3 3v37H18a4 4 0 0 0-4 4z') + S('M14 54V14a4 4 0 0 1 4-4h31v40H18a4 4 0 0 0 0 8h31') + S('M24 20h17M24 27h12'),
+    rechner: F('M17 8h30v48H17z') + S('M19 7h26a3 3 0 0 1 3 3v44a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V10a3 3 0 0 1 3-3z') + S('M22 14h20v10H22z') + S('M23 33h3M31 33h3M39 33h2M23 41h3M31 41h3M39 41h2M23 49h3M31 49h3M39 49h2')
   };
   // Startbild: der lange übliche Weg um die Ecke (gestrichelt) und die Abkürzung (kräftig)
   var ECKE = '<svg class="ecke bild" viewBox="0 0 300 150" role="img" aria-label="Zeichnung: der lange Weg um die Hausecke und die Abkürzung quer hindurch">' +

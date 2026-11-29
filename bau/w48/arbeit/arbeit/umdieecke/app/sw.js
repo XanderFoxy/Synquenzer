@@ -1,6 +1,6 @@
 /* Um die Ecke – Service Worker. Bei jeder neuen Fassung VERSION hochzählen (ude-1, ude-2, …). */
 'use strict';
-var VERSION = 'ude-1';
+var VERSION = 'ude-2';
 var SCHALE = ['./', 'index.html', 'stil.css', 'motive.js', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'daten/start.json'];
 
 self.addEventListener('install', function (e) {
