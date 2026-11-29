@@ -50,3 +50,8 @@ Messskript schreiben + laufen lassen
 - [ ] Läuft: plan10/grenze-10.js (EV-Reihe ±0,25…3) gegen Original → grenze-10.json und gegen Kopie mit Anker-Fix
   (plan10/exp-anker/foto/gl.js: a0 = vec3(q.x,0,0) statt mix(q.x,0.5,0.6)) → grenze-10-anker.json. Logs grenze*.log
 - [ ] Danach PLAN-1-0.md in arbeit/foto/ schreiben (Gerüst wird parallel geschrieben)
+- [x] Grenz-Reihe fertig: plan10/grenze-10.json (heute), grenze-10-anker.json (Anker-Fix), Tabelle plan10/grenze-tabelle.md
+  Anker-Fix (a0 = gleiche Helligkeit) senkt Umkehr: Porträt +2 EV 77→1,6 ‰, +3 EV 182→4 ‰; Landschaft +2 67→0,15 ‰; Ganzkörper +1 Lichter-Zeichnung 0,42→1,08; p99 erreicht 246–253 statt grau bei 234.
+  Grenze (Lz≥0,75, Umkehr≤3‰, neu≥245 ≤1 %; ab: Tz≥0,6, neu≤10 ≤1 %): Porträt +0,5…0,75/−1,5; Ganzkörper +0,5…0,75/−1,5; Gegenlicht 0/−1,5; Landschaft +0,5/−1,5.
+- [x] Vorschau-Weichheit: plan10/verkleinern-10.js/.json: App-Vorschau Kanten 9–15 % weicher als Lanczos-3 aus 12 MP, 4–6 % weicher als Kasten aus 12 MP (liest Arbeitsbild 2048 → doppelt verkleinert).
+- [ ] PLAN-1-0.md schreiben (jetzt)

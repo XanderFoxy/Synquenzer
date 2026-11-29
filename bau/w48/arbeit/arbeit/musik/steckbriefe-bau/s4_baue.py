@@ -380,6 +380,8 @@ for x in I:
         'sicherheit': h.get('sicherheit', 'geprüft' if not luecken or set(luecken) <= {'stil'} else 'geprüft'),
         '_herkunft_quelle': hq, '_aktiv_quelle': aq, '_stil_quelle': stil_q or ('de-Infobox' if db.get('genre') else ('en-Infobox' if stil else None)), '_luecken': luecken,
     }
+    if h.get('hinweis'): eintrag['hinweis'] = h['hinweis']
+    if h.get('erster_hit_de'): eintrag['video'] = video_fuer(x, h['erster_hit_de']['titel'])
     if not eintrag['aktiv_seit']:
         eintrag['aktiv_spaetestens'] = (erster['jahr'] if erster else erster_archiv['jahr'])
     if h:
