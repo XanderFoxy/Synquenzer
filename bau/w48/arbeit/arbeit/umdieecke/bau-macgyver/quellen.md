@@ -50,3 +50,7 @@
 - Kondensmilch: wenig freies Wasser + viel Zucker -> Gefrierpunkt sinkt, kleine Kristalle; Schlagsahne liefert Luft; Kondensmilch ungezuckert (evaporiert) geht NICHT https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/ ; https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream
 ## TK-Beeren
 - BfR: TK-Beeren vor Verzehr gut durcherhitzen (Noroviren/Hep A), Presse: >90 °C 2 min; roh nicht für Smoothie/Eis https://www.bfr.bund.de/presseinformation/tiefkuehlbeeren-vor-dem-verzehr-besser-gut-durchkochen/ ; BfR Verbrauchertipps virale Infektionen https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-viralen-lebensmittelinfektionen.pdf
+## Schimmel Brot
+- VZ: geschimmeltes Brot komplett entsorgen; trockenes Brot ist kein Grund zum Wegwerfen https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/brot-und-broetchen-haltbarkeit-und-lagerung-58910
+## Natron statt Backpulver
+- ~5 g (1 TL) Natron für 500 g Mehl + saure Zutat (Buttermilch, Joghurt, Quark, Essig, Zitrone); zu viel -> bitter/seifig https://utopia.de/ratgeber/backpulver-ersatz-diese-7-zutaten-haben-den-gleichen-effekt/ ; https://www.rewe.de/lexikon/natron/ ; Kuechenfibel Natron-Ersatz https://www.kuechenfibel.de/?p=6378

@@ -25,3 +25,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - auswerten.py: Charts nur aus dem Abschnitt der passenden Fassung (mehrere Infoboxen), Bubbling-Under raus; baue_json: DE-Höchstplatz nur bei Übereinstimmung
 - art/alb_en.json (206), art/alb_de.json (53) geholt; alben.py -> alb_fakten.json; disko.py geschrieben (Charteintrag-Parser, Alben-Abschnitte übersprungen), Test mit Roy Black ok
 - Suche zu langsam (429) -> abgebrochen; stattdessen Titel-Kandidaten raten: listen/en4_titel.txt, de4_titel.txt -> art/en4.json, art/de4.json; such/kandidaten.json
+- baue_json: Autor-Satz + Soundtrack-Satz im Hintergrund; auswerten: writer/genre aus en-Infobox; kandidaten_waehlen.py geschrieben (wartet auf art/en4.json, de4.json)

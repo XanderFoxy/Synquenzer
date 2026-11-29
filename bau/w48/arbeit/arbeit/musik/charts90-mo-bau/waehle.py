@@ -16,11 +16,16 @@ def toks(s): return set(w for w in norm(s).split() if w not in STOP and len(w)>1
 def artist_ok(box_artist, interpret):
     a=toks(box_artist.replace('’',"'")); b=toks(interpret.replace('’',"'"))
     if not a or not b: return 0
+    ca=norm(box_artist).replace(' ',''); cb=norm(interpret).replace(' ','')
+    if ca and cb and (ca in cb or cb in ca): return 1
     return len(a&b)/min(len(a),len(b))
 def title_ok(name, titel):
     n=norm(name); t=norm(titel)
     if not n or not t: return 0
-    return 1 if (n==t or n in t or t in n) else (0.5 if n.split()[:2]==t.split()[:2] else 0)
+    if n==t: return 1
+    k,g=(n,t) if len(n)<=len(t) else (t,n)
+    if len(k)>=8 and (g.startswith(k) or k in g): return 0.7
+    return 0
 def boxes(wt, typ):
     out=[]
     pat = r'Infobox (?:song|single)' if typ=='en' else r'Infobox (?:Song|Single)'
@@ -54,8 +59,9 @@ def kandidaten(titel, interpret, ersten):
         if k in en and en[k].get('wikitext'): c.append(('en',k))
     for k,v in en.items():
         if (k,v) and ('en',k) not in c and v.get('wikitext') and not v.get('fehlt'):
-            if title_ok(v['titel'].split(' (')[0], titel) and k in RATEN: c.append(('en',k))
+            if title_ok(v['titel'].split(' (')[0], titel)>=0.7 and (k in RATEN or k in KAND): c.append(('en',k))
     return c
+KAND=set(json.load(open('kopie/en_kand.json')).keys()) if os.path.exists('kopie/en_kand.json') else set()
 RATEN=set(json.load(open('art/en_raten.json')).keys()) if os.path.exists('art/en_raten.json') else set()
 def waehle(titel, interpret, de_link, en_hint):
     r=dict(de=None,en=None,en_box=None,de_box=None,en_vorlage=None,yt=None,de_charts=[],de_url=None,en_url=None)

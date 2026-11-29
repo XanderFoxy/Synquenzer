@@ -18,3 +18,7 @@
 15. "Kinderwissen - Wie geht das?" Emilie Beaumont, ISBN 9783741511905 (exlibris) -> Reihe/Jahr pruefen.
 16. Galileo: Aldi "Wissensbuch Galileo" 2026 - zu spaet; "Das Buch der Experimente" Galileo 2016.
 17. Spiegelburg "50 Survival Tricks" 2019 (Wernsing/Bieber) - zu spaet.
+# Runde 4
+18. Buster Books "The Boys' Book - How to Be the Best at Everything" (Enright/Macdonald, Ill. Niki Catlow, UK 2006); dt. "Ich kann alles! Das Handbuch fuer Jungs", Fischer TB 2007 (Uebers. Peter Schwertner), Neuausgabe Anaconda 2017 ISBN 978-3-7306-0509-7 (lehmanns.ch/media/87224390); Maedchen-Band Juliana Foster (lehmanns.ch/media/87253055). Fischer-ISBN 2007 offen.
+19. Fleurus Verlag dt.: Reihe "Was Kinder erfahren und verstehen wollen" (Emilie Beaumont u.a.), z.B. "Pferde" 1998 ISBN 9783897170476, "Energie" 2002 ISBN 978-3-89717-156-5 (schweitzer-online).
+20. moses "Expedition Natur" ab mind. 2014 (Nachtwanderung, Oftring 2014; Taschenmesser-Schnitzbuch 2016) - zu spaet.

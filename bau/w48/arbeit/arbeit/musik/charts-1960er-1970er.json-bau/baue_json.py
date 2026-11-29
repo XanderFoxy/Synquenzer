@@ -156,6 +156,20 @@ for l in L:
         dpl = next((w['platz'] for w in weitere if w['land'] == 'DE' and w.get('platz')), None)
         if dpl: satz.append(f'In Deutschland erreichte es Platz {dpl}.')
     if ev['art'] == 'Album' and len(satz) < 3: satz.append(f'Zuerst erschien es auf dem Album „{ev["titel"]}“ ({ev["jahr"]}).')
+    elif original_album and 'soundtrack' in (original_album.get('typ') or '').lower() and len(satz) < 3:
+        satz.append(f'Teil des Soundtracks „{original_album["titel"]}“.')
+    # Autoren (aus Infobox bzw. Nummer-eins-Liste)
+    autor = ''
+    if en and en.get('writer'): autor = en['writer']
+    elif de and (de.get('autor') or de.get('musik')): autor = de.get('autor') or ' / '.join(x for x in [de.get('musik'), de.get('text')] if x)
+    elif l.get('autor'): autor = l['autor']
+    autor = re.sub(r'\s*/\s*', ', ', autor).strip(' ,')
+    m_mt = re.match(r'Musik:\s*(.+?);\s*(?:deutscher\s+)?Text:\s*(.+)$', autor)
+    if m_mt: autor = f'{m_mt.group(1)} (Musik), {m_mt.group(2)} (Text)'
+    autor = re.sub(r'^(Musik|Text):\s*', '', autor)
+    if autor.lower().startswith('traditional'): autor = ''
+    if autor and len(autor) < 110 and len(satz) < 3 and not vorl:
+        satz.append(f'Geschrieben von {autor}.')
     if h.get('hintergrund'): satz = [h['hintergrund']]
     hintergrund = ' '.join(satz[:3])
     # ---- Quellen

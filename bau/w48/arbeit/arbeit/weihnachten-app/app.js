@@ -201,19 +201,38 @@
       '<radialGradient id="sternSchein"><stop offset="0" stop-color="#fff2c0" stop-opacity=".8"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>' +
       '<linearGradient id="sternG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8dc"/><stop offset="1" stop-color="#d9a648"/></linearGradient>' +
       '</defs>';
-    var stern = '<g class="weihnachtsstern" transform="translate(300 52)"><circle class="stern-schein" r="58" fill="url(#sternSchein)"/>' +
+    var stern = '<g class="weihnachtsstern" transform="translate(300 52)"><circle r="58" fill="url(#sternSchein)"/>' +
       '<path d="M0 -30L6.5 -9L28 -9L10.5 4L17 25L0 12L-17 25L-10.5 4L-28 -9L-6.5 -9Z" fill="url(#sternG)" stroke="#fff3c4" stroke-width="1"/>' +
       '<path d="M0 -46V-34M0 30V44M-44 0H-32M32 0H44" stroke="#ffe7a0" stroke-width="1.6" stroke-linecap="round" opacity=".7"/></g>';
     var grund = '<ellipse cx="300" cy="356" rx="290" ry="104" fill="url(#schatten)"/>' + (L.kerzen ? '<ellipse cx="300" cy="318" rx="150" ry="50" fill="url(#tisch)"/>' : '') +
       '<path fill-rule="evenodd" fill="#08261b" d="M' + (cx - 252) + ' ' + cy + 'a252 108 0 1 0 504 0a252 108 0 1 0 -504 0ZM' + (cx - 148) + ' ' + (cy - 8) + 'a148 48 0 1 0 296 0a148 48 0 1 0 -296 0Z"/>';
     return '<svg viewBox="0 0 600 470" role="img" aria-label="Adventskranz mit ' + L.kerzen + ' brennenden Kerzen" class="' + (L.modus === 'weihnachten' ? 'weihnachten' : '') + '">' + defs + stern + grund +
-      teile.map(function (t) { return t.s; }).join('') + '<g pointer-events="none">' + licht + '</g></svg>';
+      teile.map(function (t) { return t.s; }).join('') + '<g pointer-events="none">' + licht + '</g></svg>' + flammenEbene(flammen);
+  }
+  // Prozent-Lage im 600×470-Bild
+  function lageProzent(x, y, b, h) { return 'left:' + (x / 6).toFixed(3) + '%;top:' + (y / 4.7).toFixed(3) + '%;width:' + (b / 6).toFixed(3) + '%;height:' + (h / 4.7).toFixed(3) + '%'; }
+  function flammenEbene(fl) {
+    var FLAMME = 'M0 -46C6 -30 10 -18 9 -9C8 -2 4 2 0 2C-4 2 -8 -2 -9 -9C-10 -18 -6 -30 0 -46Z';
+    var HEISS = 'M0 -62C9 -40 14 -24 12 -12C10 -3 5 3 0 3C-5 3 -10 -3 -12 -12C-14 -24 -9 -40 0 -62Z';
+    var KERN = 'M0 -21C3 -13 5 -7 4 -2.5C3 .8 1.5 2 0 2C-1.5 2 -3 .8 -4 -2.5C-5 -7 -3 -13 0 -21Z';
+    var FUNKEN = [[-3, -40, 2.2, -14], [2, -44, 1.8, 10], [0, -36, 1.6, -4], [4, -38, 2, 18]];
+    return '<div class="flammen" aria-hidden="true">' + fl.map(function (f) {
+      var s = f.s, x = f.x, y = f.y, svg = function (cls, d, fill) {
+        return '<svg class="fl-teil ' + cls + '" viewBox="-14 -64 28 68" style="' + lageProzent(x - 14 * s, y - 64 * s, 28 * s, 68 * s) + ';animation-delay:' + f.verz + '"><path d="' + d + '" fill="' + fill + '"/></svg>';
+      };
+      return '<div class="fl-k' + (f.an ? ' brennt' : '') + '" data-i="' + f.i + '">' +
+        '<i class="fl-teil fl-schein" style="' + lageProzent(x - 66 * s, y - 82 * s, 132 * s, 132 * s) + ';animation-delay:' + f.verz + '"></i>' +
+        svg('fl-heiss', HEISS, 'url(#flammeG)') + svg('fl-flamme', FLAMME, 'url(#flammeG)') + svg('fl-kern', KERN, 'url(#kernG)') +
+        FUNKEN.map(function (k) { return '<i class="fl-teil fl-funke" style="' + lageProzent(x + (k[0] - k[2]) * s, y + (k[1] - k[2]) * s, 2 * k[2] * s, 2 * k[2] * s) + ';--fx:' + k[3] + 'px"></i>'; }).join('') +
+        '</div>';
+    }).join('') + '</div>';
   }
   function kerzeAntippen(g, L) {
     var i = +g.getAttribute('data-i');
     if (g.classList.contains('brennt')) {
-      g.classList.remove('glimmt'); g.getBoundingClientRect(); g.classList.add('glimmt');
-      setTimeout(function () { g.classList.remove('glimmt'); }, 1400);
+      var f = document.querySelector('.fl-k[data-i="' + i + '"]');
+      [g, f].forEach(function (el) { if (!el) return; el.classList.remove('glimmt'); el.getBoundingClientRect(); el.classList.add('glimmt'); });
+      setTimeout(function () { g.classList.remove('glimmt'); if (f) f.classList.remove('glimmt'); }, 1400);
       return;
     }
     g.classList.remove('wackelt'); g.getBoundingClientRect(); g.classList.add('wackelt');
