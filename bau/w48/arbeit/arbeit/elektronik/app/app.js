@@ -35,7 +35,11 @@ function normal(z) {
   return n;
 }
 let tSp;
-function merken() { clearTimeout(tSp); tSp = setTimeout(() => Sp.speichern(Z), 120); }
+function merken() { clearTimeout(tSp); tSp = setTimeout(() => { tSp = 0; Sp.speichern(Z); }, 120); }
+// Beim Schließen oder Wechseln der App sofort sichern (sonst könnte der letzte Schritt fehlen)
+function sofortSichern() { if (tSp) { clearTimeout(tSp); tSp = 0; Sp.speichern(Z); } }
+addEventListener('pagehide', sofortSichern);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sofortSichern(); });
 const L = (id) => (Z.lek[id] ??= { u: [], q: 0, t: 0 });
 const geschafft = (id) => (Z.lek[id]?.q ?? 0) >= 2;
 const uFertig = (id, n) => { const u = Z.lek[id]?.u || []; return n > 0 && Array.from({ length: n }, (_, i) => !!u[i]).every(Boolean); };

@@ -91,6 +91,7 @@ const nurBilder = process.argv[2] || '';
     // 4) Offline: einmal laden (Service Worker), dann ohne Netz neu laden und Bereiche öffnen
     {
       const ctx = await b.newContext({ viewport: { width: 428, height: 926 } });
+      await ctx.addInitScript(([k, z]) => { try { if (!sessionStorage.getItem('init')) { localStorage.setItem(k, JSON.stringify(z)); sessionStorage.setItem('init', '1'); } } catch {} }, [T.KEY, T.ALLES]);
       const p = await ctx.newPage(); T.fehlerSammler(p, fehler, 'offline');
       await p.goto(T.BASE); await p.waitForSelector('.pfad');
       await p.evaluate(async () => { await navigator.serviceWorker.ready; });

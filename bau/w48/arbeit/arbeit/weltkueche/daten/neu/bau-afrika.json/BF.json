@@ -1,0 +1,45 @@
+{
+"land": "Burkina Faso", "iso2": "BF",
+"referenz": {
+ "name_des_gerichts": "Hirsebrei mit Okra-Sauce",
+ "schon_vorhanden": true,
+ "warum": "Laut Wikipedia (Burkinabe cuisine) ist Tô mit Sauce das Grundgericht der burkinischen Ernährung und wird auf dem Land fast täglich gegessen – es spiegelt das Land am besten. Streit: Die Wikipedia-Liste der Nationalgerichte nennt Riz gras, ein Festtags-Reisgericht, das aber auch in Benin, Togo, Guinea und der Elfenbeinküste gekocht wird; es kommt deshalb als zweites Gericht neu dazu.",
+ "q": ["Burkinabe cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Burkina_Faso", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Riz gras – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Riz_gras"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Fetter Reis mit Fleisch und Gemüse",
+ "original": "Riz gras (Riz au gras)",
+ "kurz": "Reis, in einer kräftigen Tomaten-Fleischbrühe gegart, obenauf Fleisch und große Stücke Aubergine, Karotte und Kohl – das Partyessen der Städte.",
+ "herkunft": "Riz gras, wörtlich ‚fetter Reis‘, wird in Burkina Faso, Benin, Togo, Guinea und der Elfenbeinküste gekocht und ist mit dem Jollof-Reis des englischsprachigen Westafrikas verwandt. Laut Wikipedia wird es in den Städten Burkinas gern bei Feiern serviert. Der Name kommt vom vielen Öl und Fleisch, die das Gericht reichhaltig machen.",
+ "urrezept": "Fleisch wird mit Zwiebeln und Tomaten in Öl angebraten und zu einer Sauce mit Brühe gekocht; Gemüse gart darin mit. Dann wird der Reis in der Brühe gegart, bis er die Flüssigkeit aufgenommen hat. Fleisch und Gemüse kommen beim Anrichten obenauf.",
+ "heute": "Bei Hochzeiten, Taufen und zum Tabaski-Fest in großen Töpfen; auf der Straße auch als einfache Portion mit wenig Fleisch.",
+ "echt_tipps": ["Tomatenmark im Öl richtig anrösten, bis es dunkelrot ist", "Gemüse in großen Stücken lassen und vor dem Reis herausnehmen", "Reis nur einmal umrühren, dann zugedeckt garen lassen", "Mit scharfer Chili-Sauce servieren"],
+ "bv": [],
+ "z": ["600|g|Rind- oder Hammelfleisch, in Stücken", "100|ml|Öl", "2|Stk|Zwiebeln", "3|Zehen|Knoblauch", "4|EL|Tomatenmark", "3|Stk|Tomaten", "1|Stk|Aubergine", "2|Stk|Karotten", "0.25|Stk|Weißkohl", "1|Stk|Paprikaschote", "400|g|Langkornreis", "800|ml|Wasser oder Brühe", "1.5|TL|Salz", "1|Stk|scharfe Chilischote"],
+ "portionen": 6,
+ "schritte": ["Fleisch salzen und im heißen Öl rundum braun anbraten.", "Gehackte Zwiebeln und Knoblauch zugeben, 5 Minuten braten, dann Tomatenmark einrühren und 3 Minuten anrösten.", "Gehackte Tomaten, Wasser und die ganze Chili zugeben, zudecken und 30 Minuten köcheln.", "Aubergine, Karotten, Kohl und Paprika in große Stücke schneiden, zugeben und 15 Minuten mitgaren; Gemüse und Fleisch herausnehmen und warm halten.", "Gewaschenen Reis in die Sauce geben – er sollte knapp bedeckt sein, sonst Wasser ergänzen –, salzen, einmal umrühren und zugedeckt bei kleiner Hitze 20 Minuten garen.", "Reis auf einer Platte anrichten, Fleisch und Gemüse obenauf legen."],
+ "zeit_min": 90, "schwierigkeit": "mittel",
+ "q": ["Riz gras – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Riz_gras", "Burkinabe cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Burkina_Faso"],
+ "wb": false, "wbg": "Außerhalb Westafrikas kaum bekannt."
+},
+{
+ "name": "Gegrilltes Landhuhn",
+ "original": "Poulet bicyclette",
+ "kurz": "Mageres, freilaufendes Landhuhn, mariniert und langsam über Holzkohle gegrillt – zäher als Masthuhn, dafür mit viel Geschmack.",
+ "herkunft": "Als ‚poulet bicyclette‘ (Fahrrad-Huhn) bezeichnet man in Burkina Faso und anderen frankophonen Ländern Westafrikas das freilaufende Landhuhn. Den Namen erklärt man meist damit, dass die Hühner lebend auf dem Fahrrad zum Markt gebracht werden, oder mit ihren kräftigen, sehnigen Beinen – gesichert ist keine der Erklärungen. Laut Wikipedia ist gegrilltes Poulet bicyclette in ganz Westafrika verbreitet; in Burkinas Städten bieten es fast alle Grillstände und Bars an.",
+ "urrezept": "Das Huhn wird aufgeschnitten, flach gedrückt, mit Zwiebeln, Knoblauch, Senf, Chili und Brühwürze mariniert und über Holzkohle gegrillt.",
+ "heute": "Abends an Straßengrills, mit Pommes, Attiéké oder Brot und einer scharfen Zwiebel-Senf-Sauce.",
+ "echt_tipps": ["Ein mageres Freilandhuhn nehmen, kein Masthähnchen", "Lange marinieren – am besten über Nacht", "Bei mäßiger Glut langsam grillen und öfter mit Marinade bestreichen", "Zwiebel-Senf-Sauce dazu"],
+ "bv": [],
+ "z": ["1|Stk|Freilandhuhn (ca. 1,3 kg)", "2|Stk|Zwiebeln", "4|Zehen|Knoblauch", "2|EL|Senf", "1|Stk|Zitrone", "1|Stk|scharfe Chilischote", "3|EL|Öl", "1|TL|Salz", "1|TL|schwarzer Pfeffer"],
+ "portionen": 4,
+ "schritte": ["Huhn am Rücken aufschneiden und flach drücken, mehrmals einschneiden.", "Eine Zwiebel, Knoblauch, Senf, Zitronensaft, Chili, Öl, Salz und Pfeffer pürieren und das Huhn damit rundum einreiben; zugedeckt mindestens 4 Stunden, besser über Nacht, kühl marinieren.", "Holzkohlegrill vorbereiten, bis die Glut mit weißer Asche bedeckt ist.", "Huhn mit der Hautseite nach oben auflegen und unter häufigem Wenden und Bestreichen 45–60 Minuten grillen, bis der Saft klar ist.", "Zweite Zwiebel in Ringe schneiden, in etwas Marinade und Öl kurz dünsten und als Sauce über das zerteilte Huhn geben."],
+ "zeit_min": 90, "schwierigkeit": "mittel",
+ "q": ["Burkinabe cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Burkina_Faso"],
+ "wb": false, "wbg": "Nur in Westafrika verbreitet."
+}
+]
+}

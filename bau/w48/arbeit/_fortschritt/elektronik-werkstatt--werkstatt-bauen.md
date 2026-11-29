@@ -30,3 +30,4 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - bau/test-loeser.cjs: löst ALLE 64 Übungsteile bis „Geschafft“ (Labor: kreis+ohm gezielt, Rest Regler/Knöpfe bewegt) -> alles OK
 - Fixes: CSS .ring traf auch Widerstands-Ringe (jetzt svg.ring); unsichtbares „Sicherung defekt“-Schild fing Tipps auf Ω ab (pointer-events none für .glow/.pk/.sich/text); Multimeter hochkant kleiner (31vh)
 - Nächster: Fallback-dispatch-Zähler im Löser, test-ansichten.cjs (3 Viewports, Bilder, Tippflächen), Assistent alle Bäume, offline
+- bau/test-ansichten.cjs (3 Viewports x 16 Seiten, Von-null-Quiz, Assistent 7 Bäume/90 Knoten, Offline). Fixes: .chip bricht um (Fall-Seite lief 101px über), Speichern sofort bei pagehide/visibilitychange, Löser ohne Notklicks

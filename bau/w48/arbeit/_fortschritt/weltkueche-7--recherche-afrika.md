@@ -9,6 +9,8 @@ Andere Quelldateien enthalten KEINES der 48 Länder (geprüft).
 - [x] Start 29.11., Ordner angelegt
 - [x] Wikipedia National dish + Landesküchen geholt (wiki/, Auszug in notizen.md)
 - [ ] Bausteine je Land schreiben (Liste unten abhaken)
+- Werkzeuge: _recherche-afrika/pruefe_titel.py (Existenz von Wiki-Artikeln, 50 je Anfrage; Wikipedia drosselt mit 429 -> holen.py NICHT mehr in Masse nutzen), _recherche-afrika/intro.py (Einleitungen, 20 je Anfrage -> intro/)
+- Geprüft MISSING (nicht als Quelle nehmen): pt:Mufete?, Misir_wat, Tibs(->Ethiopian cuisine), Gomen, Miyan_kuka, Urojo, Eru, Garba, Gateau_piment, Vindaye, Liboke, Shisa_nyama, Poulet_yassa, Mishkaki, Zanzibar_pizza, Gboma_dessi, Pondu, Zigini, Placali, Mbongo_tchobi, Pepesup, Skoudehkaris, Dholl_puri, Ibihaza, Boko_boko, Mukeke, Malakwang, Vitumbua; Redirects: Banku->Banku_(dish), Kelewele/Alloco->Fried_plantain, Thiakry->Chakery, Pilau->Pilaf, Bredie->Tomato_bredie, Maafe->Peanut_stew, Nsima/Nshima/Sadza->Ugali, Doro_wat->Wat_(food), Canjeero->Lahoh, Attiéké->Acheke, Braai->Regional_variations_of_barbecue, Tuwo->Tuwon_shinkafa
 - [ ] Zusammenbauen + python3 prüfen
 
 ## Plan (Größe: groß 6-10 gesamt, mittel 3-5, klein >=2)
@@ -17,4 +19,4 @@ mittel: GH(+Banku/Tilapia, Kelewele, Red red), SN(+Thiakry, Soupou kandja, Fatay
 klein: je +1..2, Referenz fehlt bei: BJ?, BF (Riz gras), TD (Boule), KE ok, LR (Dumboy), ML ok, NE (Dambou), RW (Isombe), ZM (Nshima mit Ifisashi vorhanden?), SS (Kisra), MR (Thieboudienne mauretanisch), GN (Poulet yassa->SN, Streit)
 
 ## Fertige Länder (Bausteine)
-(keine)
+AO GQ ET BJ BW BF BI CV

@@ -561,7 +561,9 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   lfJ2: KOPF + `uniform float eps; void main(){ vec4 m = E(); float v = max(m.b - m.r*m.r, 0.0), a = (m.a - m.r*m.g)/(v + eps); a = clamp(a, -40.0, 40.0); aus = vec4(a, m.g - a*m.r, 0.0, 1.0); }`,
   // r = Basis 1,2 % (Struktur/Form), g = Basis 4 % (Licht), b = Halo-Bremse, a = Motiv-Maske kantengeführt
   lfKarte: KOPF + `uniform sampler2D k2; uniform sampler2D k3; uniform sampler2D kj; uniform vec3 s; uniform int mitJ;
-void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2); float br = (1.0 - 0.6*smoothstep(0.7, 0.98, K(k2, s.x).r))*(1.0 - 0.5*smoothstep(0.7, 0.98, K(k3, s.y).r));
+void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
+  // Halo-Bremse: ā nahe 1 = harte Kante im Fenster (Gesichtszüge bleiben darunter) → Bänder dort leiser, kein Saum, kein Schein
+  float br = (1.0 - 0.85*smoothstep(0.72, 0.95, K(k2, s.x).r))*(1.0 - 0.85*smoothstep(0.72, 0.95, K(k3, s.y).r));
   vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
   aus = vec4(b2, b3, br, mo); }`,
   lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
@@ -577,7 +579,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0);
   { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);          // Haare, Stoff, Wimpern: kräftige feine Struktur = keine Haut
-  vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = mitLf == 1 ? clamp(mix(q4.a, Mo, 0.25), 0.0, 1.0) : Mo;
+  vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
   vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.7, 0.98, ab.x);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
@@ -587,11 +589,14 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 2) Formen und Struktur aus den kantenerhaltenden Basen: Lichtseite heller, Schattenseite tiefer (Haut: weich, aber geformt)
   float wM = mix(0.6, 1.0, clamp(Mo, 0.0, 1.0));
   float dF = (b2 - b3)*br, dS = (b1 - b2)*br*a1;
-  float e = eL + rr*st*wM*(gD.z*dF*(1.0 - 0.2*Hs) + gD.y*dS*(1.0 - 0.35*Hs));
+  float bS = st*wM*(gD.z*dF*(1.0 - 0.2*Hs) + gD.y*dS*(1.0 - 0.35*Hs));
   // 3) feine Details (unter 0,35 % der kurzen Seite): entkernt unter der Rauschschwelle, Überschwinger auf das örtliche Min/Max
   float dD = kern(l - b1, tau.x)*(1.0 + 0.6*Ak)*(1.0 - 0.8*Hs);
   float dk = 0.002 + 0.08*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
-  e += rr*(clamp(l + st*wM*gD.x*dD, mn.x - dk, mn.y + dk) - l);
+  float bD = clamp(l + st*wM*gD.x*dD, mn.x - dk, mn.y + dk) - l;
+  // an harten Kanten (große örtliche Spanne) bleibt die Summe der Bänder im örtlichen Min/Max → kein heller/dunkler Saum
+  float hk = smoothstep(0.10, 0.28, span), bb = bS + bD, bk = clamp(l + bb, mn.x - 0.004, mn.y + 0.004) - l;
+  float e = eL + rr*mix(bb, bk, hk);
   // 4) sanfte S-Kurve (Tiefe, kein HDR-Look)
   float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kurve*st*sk*(1.0 - 0.5*Hs);
   // 5) Tonwert-Wächter (weich, monoton), dann Farbe: Helligkeit skaliert RGB, entsättigt (Haut etwas mehr, Lichter neutraler)
@@ -884,7 +889,7 @@ function gfGefuehrt(g, Lt, P, rPx, eps) {
 }
 /** Karte „Licht formen“ (einmal je Bild und Motiv-Karte, Arbeitsbild): Basen 1,2 % / 4 %, Halo-Bremse, kantengeführte Motiv-Maske. */
 const lfKarte = (mkId) => (g, quelle) => {
-  const Lt = luma(g, quelle), ks = g.kurzeSeite, k2 = gfKoeff(g, Lt, RLF[1] * ks, 0.0012), k3 = gfKoeff(g, Lt, RLF[2] * ks, 0.0008);
+  const Lt = luma(g, quelle), ks = g.kurzeSeite, k2 = gfKoeff(g, Lt, RLF[1] * ks, 0.0012), k3 = gfKoeff(g, Lt, RLF[2] * ks, 0.0006);
   const P = mkId ? g.raster(mkId) : null, kj = P && !ist1x1(P) ? gfGefuehrt(g, Lt, P, RLF_J * ks, 0.004) : null;
   const o = g.pass(prog(g, 'lfKarte'), { s: [k2.s, k3.s, kj ? kj.s : 1], mitJ: kj ? 1 : 0 }, { ein: Lt, k2: k2.tex, k3: k3.tex, kj: kj ? kj.tex : Lt }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h));
   g.frei(Lt); g.frei(k2.tex); g.frei(k3.tex); if (kj) g.frei(kj.tex); return o;
@@ -1224,7 +1229,7 @@ export async function lichtformVorbereiten(app, opts = {}) {
   const andere = d.schritte.filter((s) => s.art !== ART.LICHTFORM || s.maske), mini = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, 512, { roh: true });
   const probe = (kal) => mini([...andere, lichtformSchritt({ ...basis, staerke: 100, kal })]);
   const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h), lc0 = oertlicherKontrast(vorher, gew, 16);
-  let lo = 0.3, hi = 2.8, kal = 1, best = { kal: 1, q: 0, abw: Infinity, bild: null };
+  let lo = 0.3, hi = 4, kal = 1.4, best = { kal: 1, q: 0, abw: Infinity, bild: null };
   for (let i = 0; i < 4; i++) {
     const bild = await probe(kal), q = oertlicherKontrast(bild, gew, 16) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
     if (abw < best.abw) best = { kal, q, abw, bild };

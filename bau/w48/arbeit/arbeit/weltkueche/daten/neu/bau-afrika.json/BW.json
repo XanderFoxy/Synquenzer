@@ -1,0 +1,45 @@
+{
+"land": "Botswana", "iso2": "BW",
+"referenz": {
+ "name_des_gerichts": "Zerstampftes Rindfleisch",
+ "schon_vorhanden": true,
+ "warum": "Seswaa steht in der Wikipedia-Liste der Nationalgerichte; der Artikel ‚Botswana cuisine‘ nennt es ein Gericht, das es nur in Botswana gibt, und der Artikel ‚Seswaa‘ beschreibt es als Festessen zu Hochzeiten, Beerdigungen und zum Unabhängigkeitstag.",
+ "q": ["Seswaa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Seswaa", "Botswana cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Botswana"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Sorghumbrei mit Kochmelone",
+ "original": "Bogobe jwa lerotse",
+ "kurz": "Sanft süßlicher Brei aus Sorghummehl, in dem eine weiche Kochmelone verkocht wird – ein Hochzeitsgericht der Batswana.",
+ "herkunft": "Sorghum und Mais sind die wichtigsten Getreide Botswanas. Laut Wikipedia wird zu Hochzeiten Sorghumbrei mit Melone gekocht; diese Mischung heißt Bogobe jwa lerotse. Lerotse (auch lekatane) ist eine im Land angebaute Kochmelone; das Fruchtfleisch wird oft mit Sauermilch vorbereitet und aufbewahrt.",
+ "urrezept": "Das Fruchtfleisch der Lerotse-Melone wird weich gekocht, dann wird Sorghummehl eingerührt und zu einem festen, glatten Brei gegart.",
+ "heute": "Bei Hochzeiten und Familienfesten neben Seswaa und Samp; in der Stadt auch mit Kürbis statt Melone.",
+ "echt_tipps": ["Ersatz für Lerotse: festfleischiger Kürbis (z. B. Butternut) oder eine wenig süße Melone", "Melone ganz weich kochen und zerdrücken, bevor das Mehl hineinkommt", "Wer es wie früher mag, rührt einen Löffel Sauermilch unter", "Zu Seswaa servieren"],
+ "bv": [],
+ "z": ["800|g|Kochmelone (lerotse) oder Butternut-Kürbis, geschält", "400|ml|Wasser", "200|g|Sorghummehl", "0.5|TL|Salz", "100|ml|Sauermilch oder Buttermilch (nach Belieben)"],
+ "portionen": 4,
+ "schritte": ["Melone oder Kürbis in Würfel schneiden und mit Wasser und Salz zugedeckt 15–20 Minuten weich kochen.", "Mit einem Holzlöffel im Topf grob zerdrücken.", "Sorghummehl nach und nach einstreuen und kräftig rühren, damit keine Klumpen entstehen.", "Zugedeckt bei kleiner Hitze 15 Minuten garen, dabei mehrmals umrühren, bis ein fester Brei entsteht.", "Nach Belieben Sauermilch unterrühren und warm zu Fleisch servieren."],
+ "zeit_min": 45, "schwierigkeit": "leicht",
+ "q": ["Botswana cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Botswana"],
+ "wb": false, "wbg": "Außerhalb Botswanas kaum bekannt."
+},
+{
+ "name": "Ausgebackene Hefeteigbällchen",
+ "original": "Magwinya",
+ "kurz": "Goldbraun frittierte Hefeteigbällchen, außen knusprig, innen fluffig – Botswanas Frühstück und Straßenimbiss, pur oder mit Fleischfüllung.",
+ "herkunft": "Magwinya gehören laut Wikipedia zu den typischen Speisen der Setswana-Küche. Weizenmehl ist in Botswana kein altes Grundnahrungsmittel, wird aber seit Langem eingeführt; daraus entstanden Backwaren, die heute fest zur Landesküche zählen. In Südafrika heißt dasselbe Gebäck Vetkoek.",
+ "urrezept": "Ein weicher Hefeteig aus Weizenmehl, Zucker, Salz und Wasser geht auf und wird in Portionen in heißem Öl ausgebacken.",
+ "heute": "Am Straßenstand zum Frühstück mit Tee, aufgeschnitten mit Hackfleisch, Polony-Wurst oder Marmelade.",
+ "echt_tipps": ["Teig richtig weich halten, das macht sie luftig", "Öl auf 170 °C – zu heiß, und sie bleiben innen roh", "Mit einem nassen Löffel abstechen", "Warm essen"],
+ "bv": [],
+ "z": ["500|g|Weizenmehl", "7|g|Trockenhefe", "2|EL|Zucker", "1|TL|Salz", "330|ml|lauwarmes Wasser", "1|l|Öl zum Ausbacken"],
+ "portionen": 6,
+ "schritte": ["Mehl, Hefe, Zucker und Salz mischen, das Wasser zugeben und 5 Minuten zu einem weichen, leicht klebrigen Teig verkneten.", "Zugedeckt an einem warmen Ort 1 Stunde gehen lassen, bis sich das Volumen verdoppelt hat.", "Öl in einem Topf auf 170 °C erhitzen.", "Mit einem geölten Löffel walnussgroße bis eigroße Stücke abstechen und portionsweise ins Öl gleiten lassen.", "Unter Wenden 5–6 Minuten goldbraun ausbacken, auf Küchenpapier abtropfen lassen und warm servieren."],
+ "zeit_min": 90, "schwierigkeit": "leicht",
+ "q": ["Botswana cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cuisine_of_Botswana", "Vetkoek – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Vetkoek"],
+ "wb": false, "wbg": "Nur im südlichen Afrika verbreitet."
+}
+]
+}
