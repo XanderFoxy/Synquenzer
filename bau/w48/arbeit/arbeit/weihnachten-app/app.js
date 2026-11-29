@@ -18,6 +18,7 @@
       var url = typeof x === 'string' ? x : (x.url || x.beleg);
       if (!url) return '';
       var titel = typeof x === 'string' ? '' : String(x.titel || x.name || '').replace(/^Wikipedia \((de|en)\):\s*/, '');
+      if (!titel) { var wm = /\/wiki\/([^?#]+)/.exec(url); if (wm) { try { titel = decodeURIComponent(wm[1]).replace(/_/g, ' ').replace(/#.*/, ''); } catch (e) { /* egal */ } } }
       return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('i-link') + '<span>' + esc(titel ? titel + ' · ' + host(url) : host(url)) + '</span></a>';
     }).join('') + '</div>';
   }

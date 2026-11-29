@@ -18,6 +18,11 @@
   }
   function liedJahr(a) { for (var i = 0; i < (a.zeitleiste || []).length; i++) { var j = jahrAus(a.zeitleiste[i].jahr); if (j) return j; } return null; }
   function istFrei(a) { return /gemeinfrei/.test(a.rechte || '') && !/^Geschützt/.test(a.rechte || ''); }
+  function notenSchutz(h) {
+    h = String(h || '').trim();
+    if (!h || /^Geschützt\.?$/.test(h)) return 'Noten und Text sind noch urheberrechtlich geschützt – deshalb gibt es hier keine Notendatei.';
+    return h.replace(/^Geschützt/, 'Noch urheberrechtlich geschützt');
+  }
   function notenName(datei) { return String(datei).split('/').pop(); }
 
   function zeigeLieder(rest) {
@@ -122,7 +127,7 @@
       (g.entstehung ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Entstehung</div><p style="margin:0">' + esc(g.entstehung) + '</p></section>' : '') +
       (g.hintergrund ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Hintergrund</div><p style="margin:0">' + esc(g.hintergrund) + '</p></section>' : '') +
       (g.fassungen && g.fassungen.length ? spaetere(g) : '') +
-      (g.noten ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Noten</div><p style="margin:0">' + (g.noten.frei ? '<span class="pille belegt">gemeinfrei</span> ' : '<span class="pille umstritten">geschützt</span> ') + esc(g.noten.hinweis || '') + '</p>' +
+      (g.noten ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Noten</div><p style="margin:0">' + (g.noten.frei ? '<span class="pille belegt">gemeinfrei</span> ' + esc(g.noten.hinweis || '') : esc(notenSchutz(g.noten.hinweis))) + '</p>' +
         (g.noten.links ? '<div class="mini-reihe">' + liste(g.noten.links, function (l) { return '<a class="mini-link" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + ico('i-link') + '<span>' + esc(l.titel) + '</span></a>'; }) + '</div>' : '') +
         (a && a.noten && a.noten.length ? '<div class="knopf-reihe"><a class="knopf leise" href="#lieder/' + esc(a.id) + '">' + ico('i-spielen') + '<span>Melodie anhören und Noten laden</span></a></div>' : '') + '</section>' : '') +
       (a && a.id !== g.id ? '<div class="knopf-reihe"><a class="knopf" href="#lieder/' + esc(a.id) + '">' + ico('i-buch') + '<span>Die ganze Geschichte lesen</span></a></div>' : '') +
