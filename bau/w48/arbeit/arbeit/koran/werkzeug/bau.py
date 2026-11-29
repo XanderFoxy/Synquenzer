@@ -1251,8 +1251,10 @@ def arabisch_kopieren(Q, vz):
 # 1.3.1-Netz: nur ausdrückliche Aussagen („X sei durch Y aufgehoben“, „Y hob X auf“, „Aufhebung (X durch Y)“). Die Lehre
 # selbst („Gott hebt Verse auf“, „Lehre von der Aufhebung“), Zitate („Was Wir an Versen aufheben …“) und „hebt sie auf den
 # Thron“ sind keine Aufhebung zwischen zwei Stellen.
-NETZ_A = re.compile(r'\baufgehoben\b|abrogiert|\bheb(?:t|e|en)\b[^.;]{0,60}\bauf(?=\s*[.,;:)–—]|\s*$)|'
-                    r'\bhob(?:en)?\b[^.;]{0,60}\bauf(?=\s*[.,;:)–—]|\s*$)|\baufhob(?:en)?\b|'
+NETZ_A = re.compile(r'\baufgehoben\b|abrogiert|'      # 1.3.1c-Netz
+                    r'\b(?:heb(?:t|e|en)|hob(?:en)?)\b(?=[^.;]{0,60}\d+:\d+)[^.;]{0,90}\bauf(?=\s*[.,;:)–—]|\s*$)|'
+                    r'\d+:\d+[^.;]{0,6}\b(?:hebt|hob)\b[^.;]{0,60}\bauf(?=\s*[.,;:)–—]|\s*$)|\baufhob(?:en)?\b|'
+                    r'\baufhebende[nrs]? Vers|\bAufhebung (?:in|durch) (?:\w+ )?\d+:\d+|'
                     r'Aufhebung[^.;]{0,14}\d+:\d+[^.;]{0,24}\bdurch\b|nāsi[ḫch]|mansū[ḫch]', re.I)
 NETZ_W = re.compile(r'Spannung|(?<!ohne )Widerspruch|Widersprüch|widerspricht(?![^.;]{0,30}\bnur,? wenn\b)|widersprochen|'
                     r'widersprüchlich|\bsteh(?:t|en)\b[^.;]{0,30}\bim Gegensatz\b|Gegensatz zu \d|'

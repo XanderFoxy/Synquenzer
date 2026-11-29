@@ -88,6 +88,7 @@
     if (max && t.length > max) {
       var erst = ranges.length ? Math.min.apply(null, ranges.map(function (r) { return r[0]; })) : 0;
       von = Math.max(0, erst - Math.round(max * 0.3));
+      if (von > 0) { var sp = t.indexOf(' ', von); if (sp > 0 && sp < erst) von = sp + 1; }
       bis = Math.min(t.length, von + max);
     }
     ranges.sort(function (a, b) { return a[0] - b[0]; });

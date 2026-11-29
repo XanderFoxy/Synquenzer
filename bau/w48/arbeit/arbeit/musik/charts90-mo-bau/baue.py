@@ -85,7 +85,7 @@ def de_chart_wahl(w, nr1):
         p1 = [x for x in pas if x['platz'] == '1'] or [x for x in c if x['platz'] == '1']
         return p1[0] if p1 else None
     if pas: return pas[0]
-    if w.get('de_box') and len(c) == 1: return c[0]
+    if w.get('de_box'): return c[0]
     return None
 
 def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
@@ -102,7 +102,7 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
     art = 'Single' if (not typ or 'single' in typ) else ('EP' if 'ep' == typ else 'Single')
     erst = dict(art=art, titel=titel, jahr=d_single[0] if d_single else None, label=label, datum=dstr(d_single) if d_single and d_single[1] else None)
     # Album
-    alb_name = erstes_album((eb or {}).get('album') or (db or {}).get('album'))
+    alb_name = (eb or {}).get('album_text') or erstes_album((eb or {}).get('album') or (db or {}).get('album'))
     alb_link = (eb or {}).get('album_link')
     ainfo = ALB.get(alb_link) if alb_link else None
     album = None; kompil = None
@@ -123,7 +123,7 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
             if album and frueher(aj, d_single):
                 eigen = album['titel'] == alb_name
                 if not eigen: album['jahr'] = aj[0]
-                erst = dict(art='Album', titel=album['titel'], jahr=aj[0], label=(label_kurz(ainfo['label']) if eigen else None) or label, datum=dstr(aj) if aj[1] else None,
+                erst = dict(art='Album', titel=album['titel'], jahr=aj[0], label=label or (label_kurz(ainfo['label']) if eigen else None), datum=dstr(aj) if aj[1] else None,
                             hinweis=f'Die Single „{re.sub(r" [(][^)]*(?:Remix|Mix)[^)]*[)]", "", titel)}“ folgte {d_single[0] if d_single else "später"}.')
     if album and not album.get('jahr'):
         for k, v in OV.AJ.items():

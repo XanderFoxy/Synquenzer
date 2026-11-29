@@ -1,0 +1,6 @@
+.mkarps .mkx.msqk .mkey{font-size:18px;top:14px}.mkarps .mkx.msqk .mled{top:5px;width:12px;height:6px;margin-left:-6px}
+.mkarps .mkx.mkb.on .mled{background:#ff5a1f;box-shadow:0 0 5px #ff5a1f}.mkarps .mkx.mkb.p1 .mled{background:#a8401c;animation:mkpbl1 1s steps(1) infinite}@keyframes mkpbl1{50%{opacity:.15}}
+.mkarps .mkx.mkb.run .mled{background:#fff0c4;box-shadow:0 0 7px #ffd27a;animation:none}.mkarps .mkx.mkb.run .mkey{box-shadow:inset 0 0 0 2px #ffd27a}.mkarps .mkx.mkb.dk{opacity:.4}
+.mko .led.bl1{animation:oblink 1s steps(1,end) infinite}.mko .led.run{background:#ffe9b0;box-shadow:0 0 calc(7px * var(--s)) rgba(255,214,120,.95);animation:none;opacity:1}
+.pop .mkrecb{width:100%;min-height:44px;margin:0 0 6px;justify-content:center}
+@media (prefers-reduced-motion:reduce){.mkarps .mkx.mkb.p1 .mled,.mko .led.bl1{animation:none;opacity:.6}}

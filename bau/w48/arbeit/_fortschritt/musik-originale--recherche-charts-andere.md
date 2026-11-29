@@ -27,3 +27,5 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - texte/entwurf_A_nr_alt.txt = Entwurf mit alter Nummerierung + einigen unsicheren Angaben -> NICHT verwenden, nur als Ideen
 ## Nächster Schritt
 - warten auf art/de1.json + art/en1.json; dann verknuepfe.py (Runde 2: Gegenartikel ueber langlinks), dann Intros je ~70 lesen und Texte titel|text schreiben
+- art/de1.json (227) + art/en1.json (135) fertig; verknuepfe.py -> lieder_verkn.json; Runde 2 laeuft: art/en2.json (en-Gegenartikel + Ratetitel), art/de2.json (Log art/hole2.log)
+- tabelle.py geschrieben (-> tabelle.json mit Infobox, Video-ID, Intros)

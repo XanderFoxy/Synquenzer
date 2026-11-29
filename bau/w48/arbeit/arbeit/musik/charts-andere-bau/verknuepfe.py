@@ -36,7 +36,7 @@ for x in b:
         if de_t not in DE: need_de.append(de_t)
     x['_de']=de_t if da or (de_t and de_t not in DE) else None; x['_anker']=anker; x['_en']=en_t if (ea or (en_t and en_t not in EN)) else None
     x['_de_lied']=bool(da and ist_lied(da,'de') and not anker); x['_en_lied']=bool(ea and ist_lied(ea,'en'))
-    if not x['_en_lied'] and not h.get('en'):
+    if not x['_en_lied'] and not h.get('en') and not en_t:
         ip=re.split(r' feat\.| featuring | & | and | x | vs\. |, ',x['interpret'])[0].strip()
         ip=re.sub(r'\s*\(.*?\)','',ip)
         tt=t.replace('’',"'").replace('…','...')

@@ -26,3 +26,11 @@
 - Max und Moritz: https://projekt-gutenberg.org/authors/wilhelm-busch/books/wilhelm-busch-max-und-moritz/
 - Buddenbrooks: https://projekt-gutenberg.org/authors/thomas-mann/books/buddenbrooks/ (Vorlage Fischer TB 1990; seit 2026 frei)
 - Schlemihl: https://projekt-gutenberg.org/authors/adelbert-von-chamisso/books/chamisso-peter-schlemihls-wundersame-geschichte/ (Erstausgabe Nürnberg 1814, hg. Fouqué)
+- Radetzkymarsch (1932): https://projekt-gutenberg.org/authors/joseph-roth/books/radetzkymarsch/ (Vorlage KiWi 1994)
+- Schloß Gripsholm (1931): https://projekt-gutenberg.org/authors/kurt-tucholsky/books/schloss-gripsholm/
+- Hauff Märchen: https://projekt-gutenberg.org/authors/wilhelm-hauff/books/wilhelm-hauffs-maerchen/ ; Märchenalmanach 1828 (Das kalte Herz) https://projekt-gutenberg.org/authors/wilhelm-hauff/books/maerchenalmanach-auf-das-jahr-1828/
+- Stopfkuchen (1891): https://projekt-gutenberg.org/authors/wilhelm-raabe/books/wilhelm-raabe-stopfkuchen/
+- Grass Nobel 1999: "whose frolicsome black fables portray the forgotten face of history"; Pressemitteilung dt.: Blechtrommel 1959 "als wäre der deutschen Literatur nach Jahrzehnten sprachlicher und moralischer Zerstörung ein neuer Anfang vergönnt" https://www.nobelprize.org/prizes/literature/1999/7856-gunter-grass-1999-3/ ; https://www.nobelprize.org/prizes/literature/1999/summary/
+- Lyrik: Der ewige Brunnen (C.H. Beck; Neuausgabe 2023 hg. Dirk von Petersdorff, 1167 S.; urspr. Ludwig Reiners 1955), "eine der meistverkauften Sammlungen deutscher Gedichte" https://www.perlentaucher.de/buch/dirk-von-petersdorff/der-ewige-brunnen.html ; Der neue Conrady (Artemis & Winkler 2000, 1307 S.)
+- Besuch der alten Dame: UA 29.1.1956 Schauspielhaus Zürich; 1957 Paris, 1958 New York; SRF: gehört zu häufigsten Titeln auf Spielplänen https://www.swissinfo.ch/ger/kultur/urauffuehrung-1956-duerrenmatts-alte-dame/4970546 ; https://www.srf.ch/kultur/buehne/eine-sanfte-hoelle-der-besuch-der-alten-dame-in-zuerich
+- Dreigroschenoper: UA 31.8.1928 Theater am Schiffbauerdamm, größter Theatererfolg der 20er (LeMO https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/bertolt-brecht-kurt-weill-die-dreigroschenoper.html); Vorlage Gay Beggar's Opera, Übers. Elisabeth Hauptmann

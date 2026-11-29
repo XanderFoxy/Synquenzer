@@ -113,7 +113,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     if M.get('compilation_ist_original'): kompil=False
     # ---- Kaufen
     ia=M.get('interpret_kauf') or haupt(b['interpret'])
-    tt=re.sub(r'\s*\((?:[^)]*(?:Remix|Mix|Version)[^)]*)\)','',b['titel']).strip()
+    tt=M.get('suchtitel') or re.sub(r'\s*\((?:[^)]*(?:Remix|Mix|Version)[^)]*)\)','',b['titel']).strip()
     kaufen=[]
     hs=M.get('hinweis_single')
     if erst and erst['art'] in ('Single','EP'):
@@ -124,9 +124,12 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
               (" – das ist eine Zusammenstellung, daher nur, wenn die Single fehlt." if kompil else (" – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single." if erst and erst['art']=='Single' else " – hier erschien das Lied zuerst.")))
         if sound and not kompil: hint=f"Lied erschien auf dem Soundtrack „{oa['titel']}“" + (f" ({oa['jahr']})" if oa.get('jahr') else '') + " – originale Quelle zum Film."
         kaufen.append({'shop':'iTunes/Apple Music','art':art,'link':am(f"{ia} {oa['titel']}"),'hinweis':M.get('hinweis_album') or hint})
-    if not kaufen or all(k['art']=='compilation' for k in kaufen) or not oa:
+    if erst and erst['art']=='Album' and single_d and not M.get('erstveroeffentlichung') and dkey(single_d)>dkey(album_d or single_d):
+        kaufen.append({'shop':'iTunes/Apple Music','art':'original','link':am(f'{ia} {tt}'),'hinweis':f"Single-Fassung ({single_d[0]}{(', '+label) if label else ''}) – erschien nach dem Album; gut, wenn das Album fehlt."})
+    extra=[dict({'shop':'iTunes/Apple Music'},**z) for z in M.get('kaufen_extra',[])]
+    if (not kaufen or all(k['art']=='compilation' for k in kaufen) or not oa) and not any(z['art']=='naechstes_original' for z in extra):
         kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':'Falls die Originalsingle digital fehlt: ein Album oder Best-of des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg.'})
-    for z in M.get('kaufen_extra',[]): kaufen.append(dict({'shop':'iTunes/Apple Music'},**z))
+    kaufen+=extra
     # erster Eintrag ist der Kauf-Tipp
     order={'original':0,'naechstes_original':1,'compilation':2}
     if erst and erst['art']=='Album':
@@ -136,7 +139,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     # ---- Video
     ids=(en or {}).get('youtube') or []
     video={'offiziell_url':('https://www.youtube.com/watch?v='+ids[0]) if ids else None,'suchlink':yt(f"{ia} {tt} official video"),
-           'hinweis':'Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); nicht von hier aus abspielbar geprüft.' if ids else 'Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen.'}
+           'hinweis':'Video-Link aus der Infobox der englischen Wikipedia (dort als Musikvideo verlinkt); der Link selbst konnte nicht geprüft werden (YouTube ist von hier aus gesperrt).' if ids else 'Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen.'}
     if M.get('video'): video.update(M['video'])
     # ---- Quellen
     q=[]

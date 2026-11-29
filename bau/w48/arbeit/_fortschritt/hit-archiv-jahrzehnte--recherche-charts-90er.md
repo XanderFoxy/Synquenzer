@@ -30,3 +30,5 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - baue_json.py -> stufe1.json (215, Rohfassung). notizen_erg.json für 202-215. Nächster Schritt: Durchsicht + manuell.json
 - review.txt = Übersichtstabelle stufe1. Gefundene Baustellen: Label-Parsing ('|'), Platz>20 verwerfen + en {{single chart|Germany}} als Ersatz, Overrides für 5,65,73,125,140,121,191,201,78 + Cover 22,33,40,82,92,148,161,183 + aus_wissen-Fälle
 - manuell.json (Overrides/Cover/Vorlagen, 60 Einträge) geschrieben; baue_json.py erweitert (Label, Platz>20, en-Peak, chart-Override, compilation_ist_original)
+- ENDFASSUNG geschrieben: arbeit/musik/daten/charts-1990er.json (endfassung.py aus stufe1.json). 215 Lieder (93 Nr.1, 108 Top20, 7 Eurodance, 7 UK/US), 206 geprüft, 9 aus_wissen, 156 mit Video-ID. Strukturprüfung ok.
+- Nächster Schritt: Stichproben-Durchsicht (Labels, Daten, Plätze), dann Bericht
