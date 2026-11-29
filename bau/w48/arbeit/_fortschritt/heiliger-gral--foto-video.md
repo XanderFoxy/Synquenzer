@@ -24,3 +24,11 @@
 - Z5 II ~1.600-1.700
 - Neu 2026: A7R VI, Canon R7 II (CP+), Z5II "C"; Fuji X-T6 Gerücht; Nikon Z9 II Gerücht
 - Gebraucht: Sony A7 III ~850-1300 $
+## Runde 3
+- Z5 II Body 1.449-1.499 €, gebraucht 1.389 €
+- R5 II UVP 4.799 €, Handel ~4.599 € (Eye Control AF, FW 1.3.0 Mai 2026)
+- RS 5: 569 € (3 kg, Teflon-Platten, Tracking-Modul in Combo); RS 4 Mini 389/479 € (2 kg, autom. Achsensperren, natives Hochformat)
+- Air 3S C1 724 g 1.099 €; Mavic 4 Pro C2 1063 g UVP 2.099 €, Handel ~1.750 €, 360°-Gimbal, 3 Kameras 28/70/168
+- Insta360 X6 699 € vs DJI Osmo 360 II 589 € (Herbst 2026); X6: 140 min Akku, 20 m wasserdicht; Osmo 360 II 105 GB intern, 8K60
+- Osmo Mobile 8: 159 € Start, ~132 €; 360°-Endlos-Schwenk + Apple DockKit; OM 8P mit Fernbedienung
+- Rode Wireless Pro: 32-bit float + Timecode; Go Gen 3: 32-bit float ohne Timecode

@@ -72,7 +72,7 @@ svg { display: block; }
 .flocke { position: absolute; top: -12px; left: 0; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.95) 0 35%, rgba(255,255,255,0) 70%);
   will-change: transform; animation: fallen linear infinite; }
 @keyframes fallen { from { transform: translate3d(0, -4vh, 0); } 50% { transform: translate3d(var(--dx, 20px), 50vh, 0); } to { transform: translate3d(0, 104vh, 0); } }
-body.pausiert .flocke, body.pausiert .flamme, body.pausiert .schein { animation-play-state: paused; }
+body.pausiert .flocke, body.pausiert .fl-teil { animation-play-state: paused; }
 
 /* ---------- Grundgerüst ---------- */
 #buehne { position: relative; z-index: 2; min-height: 100vh; padding: calc(var(--sa-o) + 10px) var(--rand-r) calc(var(--tab-h) + var(--sa-u) + 24px) var(--rand); max-width: 1100px; margin: 0 auto; }
@@ -89,7 +89,20 @@ body.pausiert .flocke, body.pausiert .flamme, body.pausiert .schein { animation-
 /* ---------- Kranz ---------- */
 .kranz-buehne { display: grid; gap: 4px; align-items: center; }
 .kranz-bild { width: 100%; max-width: 560px; margin: 0 auto; aspect-ratio: 600 / 470; position: relative; }
-.kranz-bild svg { width: 100%; height: 100%; overflow: visible; }
+.kranz-bild > svg { width: 100%; height: 100%; overflow: visible; }
+/* Flammen-Ebene: eigene kleine Schichten über dem ruhenden Kranz (nur transform/opacity) */
+.flammen, .fl-k { position: absolute; inset: 0; pointer-events: none; }
+.fl-teil { position: absolute; display: block; overflow: visible; will-change: transform, opacity; }
+.fl-k .fl-teil { transition: opacity .8s ease; }
+.fl-k:not(.brennt) .fl-teil { opacity: 0 !important; animation: none; }
+.fl-schein { border-radius: 50%; background: radial-gradient(closest-side, rgba(255,217,138,.7), rgba(255,179,71,.25) 35%, rgba(255,154,46,0)); animation: pulsieren 3.4s ease-in-out infinite; }
+.fl-flamme { transform-origin: 50% 97%; animation: flackern 2.8s ease-in-out infinite; }
+.fl-kern { transform-origin: 50% 97%; animation: flackern2 1.9s ease-in-out infinite; }
+.fl-heiss { opacity: 0; transform-origin: 50% 97%; }
+.fl-funke { opacity: 0; border-radius: 50%; background: #ffe7a0; box-shadow: 0 0 4px #ffcf7a; }
+.fl-k.glimmt .fl-heiss { animation: heiss 1.3s ease-out; }
+.fl-k.glimmt .fl-funke { animation: funke 1.3s ease-out; }
+.fl-k.glimmt .fl-funke:nth-of-type(3) { animation-delay: .08s; } .fl-k.glimmt .fl-funke:nth-of-type(4) { animation-delay: .18s; } .fl-k.glimmt .fl-funke:nth-of-type(5) { animation-delay: .26s; }
 .kranz-info { text-align: center; display: grid; gap: 12px; justify-items: center; }
 .datum-zeile { margin: 0; font-family: var(--zier); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
 #k-titel { margin: -6px 0 -4px; font-size: clamp(46px, 13vw, 72px); line-height: 1.05; color: var(--gold-hell);
@@ -299,7 +312,7 @@ a.karte:active { transform: scale(.985); }
   .kranz-info { padding-bottom: 6px; }
   .tabs svg { width: 24px; height: 24px; }
   .kranz-buehne { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 18px; min-height: calc(100dvh - var(--tab-h) - var(--sa-u) - 40px); }
-  .kranz-bild { max-width: none; max-height: calc(100dvh - var(--tab-h) - var(--sa-u) - 30px); width: auto; height: calc(100dvh - var(--tab-h) - var(--sa-u) - 40px); }
+  .kranz-bild { max-width: none; width: min(100%, calc((100vh - var(--tab-h) - var(--sa-u) - var(--sa-o) - 64px) * 1.2766)); height: auto; }
   .kranz-info { gap: 9px; }
   #k-titel { font-size: 52px; }
   .karte-knopf { min-height: 56px; padding: 8px 12px; }
@@ -314,7 +327,9 @@ a.karte:active { transform: scale(.985); }
 
 @media (prefers-reduced-motion: reduce) {
   .schnee { display: none; }
-  .flamme, .flamme-innen, .schein, .stern-schein { animation: none !important; }
+  .fl-schein, .fl-flamme, .fl-kern { animation: none !important; }
+  .fl-k.glimmt .fl-heiss { animation: none; opacity: .6; }
+  .fl-k.glimmt .fl-funke { animation: none; }
   .ansicht, .blatt-karte, .blatt-grund { animation: none !important; }
   .tuer-fluegel { transition-duration: .01s; }
   .kerze.glimmt .heiss { animation: none; opacity: .6; }

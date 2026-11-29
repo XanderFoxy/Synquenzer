@@ -47,3 +47,9 @@
 - Croffle: Herkunft umstritten (Irland/USA), in Seoul populär -> NICHT "aus Korea erfunden" behaupten https://en.wikipedia.org/wiki/Croffle ; https://www.mentalfloss.com/food/croffle-croissant-waffle-hybrid-food
 - Dosenteig-Donuts: Loch mit Flaschendeckel, Öl ~175 °C, 45–60 s/Seite nach Farbe, nicht überladen https://insanelygoodrecipes.com/canned-biscuit-donuts/
 - Preise: Brötchenteig Dose 1,69–2,29 € (Angebote 08/2026); Popcornmais 1 kg 2,38–6,58 € (500 g 1,89–1,99 €) https://www.monsterdealz.de/magazin/popcorn-selber-machen ; Pizzateig Kühlregal 400 g ~0,75–3,59 € (Bio 2,49–3,59); Tortillas 8 St. 1,19 € Discounter, Marke 6 St. ~4 €; Pizzateig-Test test.de https://www.test.de/Pizzateig-im-Test-Fertiger-Teig-ist-eine-gute-Alternative-5736128-0/
+## Burgersoße
+- Kettenkoch-Video 2012: Mayo, süßes Gurken-Relish, Weißweinessig, Zwiebelpulver, Knoblauchpulver, Paprika (kein Senf, kein Ketchup), keine Mengen https://csmonitor.com/The-Culture/Food/2012/0711/McDonald-s-secret-sauce-for-Big-Mac-revealed ; https://chatelaine.com/recipes/chatelainekitchen/how-to-make-a-mcdonalds-big-mac-with-special-sauce-the-secret-revealed/ (Prise Salz nötig) -> Quellentitel in App neutral halten!
+## Rohes Mehl/Teig
+- BfR: ungebackenen Teig nicht essen (STEC/EHEC über Mehl), Kinder/Immungeschwächte ganz verzichten https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue
+## Salz
+- DGE max 6 g/Tag (Salz aus Lebensmitteln + Zugabe) https://www.dge.de/fileadmin/dok/presse/meldungen/2011-2018/Speisesalz_FAQs.pdf ; WHO 5 g (VZ) https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/fragen-und-antworten-zu-salz-das-sollten-sie-wissen-11384
