@@ -53,3 +53,6 @@
 - BfR: ungebackenen Teig nicht essen (STEC/EHEC über Mehl), Kinder/Immungeschwächte ganz verzichten https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue
 ## Salz
 - DGE max 6 g/Tag (Salz aus Lebensmitteln + Zugabe) https://www.dge.de/fileadmin/dok/presse/meldungen/2011-2018/Speisesalz_FAQs.pdf ; WHO 5 g (VZ) https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/fragen-und-antworten-zu-salz-das-sollten-sie-wissen-11384
+## Popcorn Kleinkinder
+- Keine BfR-Warnung speziell Popcorn gefunden; US-Kinderärzte (AAP) zählen Popcorn zu Erstickungsrisiken unter 4 J. https://health.clevelandclinic.org/bad-child-swallows-popcorn-kernels ; BfR allgemein Aspiration <4 J. (Nüsse) https://www.bfr.bund.de/presseinformation/erstickungsgefahr-von-kleinkindern-durch-nuesse/
+- Kinopreise: cinestar.de im Netz gesperrt -> Kino-Popcorn ueblich_eur = null

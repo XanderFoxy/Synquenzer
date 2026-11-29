@@ -6,13 +6,13 @@ de=json.load(open('kopie/de_art.json')); en=json.load(open('kopie/en_art.json'))
 for f in sorted(glob.glob('art/de_*.json')): de.update(json.load(open(f)))
 for f in sorted(glob.glob('art/en_*.json')): en.update(json.load(open(f)))
 # Fremd-Zwischenstände (nur lesen), falls vorhanden
-for f in ['kopie/de_kand.json']:
+for f in ['kopie/de_kand.json']+sorted(glob.glob('art/de_*.json')):
     if os.path.exists(f): de.update(json.load(open(f)))
 for f in ['kopie/en_kand.json']:
     if os.path.exists(f): en.update(json.load(open(f)))
 EXTRA=[l.rstrip('\n').split('|') for l in open('ergaenzung_uk_us.txt',encoding='utf-8') if l.strip() and not l.startswith('#')]
 STOP={'the','feat','featuring','and','und','with','vs','a','de','la','los','del','mc','dr','mr'}
-def toks(s): return set(w for w in norm(s).split() if w not in STOP and len(w)>1)
+def toks(s): return set(w for w in norm((s or '').replace('(',' ').replace(')',' ')).split() if w not in STOP and len(w)>1)
 def artist_ok(box_artist, interpret):
     a=toks(box_artist.replace('’',"'")); b=toks(interpret.replace('’',"'"))
     if not a or not b: return 0
@@ -24,7 +24,7 @@ def title_ok(name, titel):
     if not n or not t: return 0
     if n==t: return 1
     k,g=(n,t) if len(n)<=len(t) else (t,n)
-    if len(k)>=8 and (g.startswith(k) or k in g): return 0.7
+    if len(k)>=8 and len(k)>=0.6*len(g) and (g.startswith(k) or k in g): return 0.7
     return 0
 def boxes(wt, typ):
     out=[]
@@ -92,9 +92,19 @@ def waehle(titel, interpret, de_link, en_hint):
     elif vorl:
         k,b=vorl; r['en']=en[k]['titel']; r['en_url']=en[k]['url']; r['en_vorlage']=b
     return r
+DEJ=json.load(open('kopie/de_titel_je_lied.json')) if os.path.exists('kopie/de_titel_je_lied.json') else {}
+DEK=json.load(open('kopie/de_kand_treffer.json')) if os.path.exists('kopie/de_kand_treffer.json') else {}
+ENK=json.load(open('kopie/en_kand_treffer.json')) if os.path.exists('kopie/en_kand_treffer.json') else {}
+ENJ=json.load(open('kopie/en_titel_je_lied.json')) if os.path.exists('kopie/en_titel_je_lied.json') else {}
+HINT={22:['I Will Always Love You (Whitney Houston recording)','I Will Always Love You (Whitney Houston song)'],73:['Candle in the Wind 1997'],65:['Con te partirò','Time to Say Goodbye'],75:["It's Like That (Run–D.M.C. song)","It's Like That (Run-D.M.C. song)"],
+      169:['Seven Days and One Week (song)','Seven Days and One Week'],122:['Abba-esque (EP)','Abba-esque','ABBA-esque'],127:['How Do You Do!'],168:['Captain Jack (Captain Jack song)','Captain Jack (song)'],188:['The Boy Is Mine (Brandy and Monica song)','The Boy Is Mine (song)']}
+DEHINT={105:'Herzilein (Lied)',107:'Ich hab’ geträumt von dir',8:'Beinhart (Lied)',113:'Ich bin der Martin, ne',194:'Sie sieht mich nicht',69:'Sonic Empire',75:'It’s Like That (Run-D.M.C.-Lied)',180:'Rescue Me (Bell-Book-&-Candle-Lied)'}
 out=[]
 for l in L:
-    w=waehle(l['titel'],l['interpret'],l['de_link'],None); w['nr']=l['nr']; out.append(w)
+    k=str(l['nr'])
+    dl=l['de_link'] or DEJ.get(k) or DEK.get(k) or DEHINT.get(l['nr'])
+    eh=HINT.get(l['nr'],[])+[x for x in [ENK.get(k),ENJ.get(k)] if x]
+    w=waehle(l['titel'],l['interpret'],dl,eh or None); w['nr']=l['nr']; out.append(w)
 for t,a,ch,y,ek in EXTRA:
     w=waehle(t,a,None,[ek]); w['nr']='X:'+t; out.append(w)
 json.dump(out,open('wahl.json','w'),ensure_ascii=False,indent=1)

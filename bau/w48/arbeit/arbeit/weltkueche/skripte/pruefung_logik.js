@@ -62,6 +62,7 @@ const verstecken = (page, weg) => page.evaluate((w) => {
     await page.goto(B);
     await page.evaluate(() => { localStorage.clear(); localStorage.setItem('wk.merkliste', JSON.stringify(['eg-kushari', 'jp-ramen'])); });
     await page.goto(B + '#/merkliste');
+    await page.reload();
     await page.waitForSelector('.merk-zeile');
     await tippe('.merk-zeile a');
     await page.waitForSelector('#g-spalten .block');
@@ -97,6 +98,8 @@ const verstecken = (page, weg) => page.evaluate((w) => {
     // 4) Zutaten-Haken bleiben nach Neuladen (iPhone wirft Seite weg)
     await page.goto(B + '#/g/eg-kushari');
     await page.waitForSelector('.zutat');
+    await page.evaluate(() => document.querySelector('.zutat').scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await page.waitForTimeout(200);
     await tippe('.zutat');
     await page.reload();
     await page.waitForSelector('.zutat');
