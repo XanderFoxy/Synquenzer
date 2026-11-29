@@ -15,3 +15,7 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/app/  (Bausteine: .../umdieecke/b
   app/daten/ix.json (id-Verzeichnis, nur für #kniff-id-Links), start.json += tag (89, [kap,id,t,ic,ea,eb,ma,mb,gf,be]) + rid; k-not.json += vb (14 Bücher, ohne Xander-Sätze, Shopnamen neutral) + vbn.
   start.json 21 KB (8,1 KB gz). Kapitel not heißt jetzt „Aus der Not eine Tugend“. Nur k-not/start/suche geändert (Schnappschuss alt: bau-app/vorher/).
 - Nächster: app.js-Erweiterungen (Baustein 2), dann stil.css (Baustein 3), index.html-Fuß, motive buch/rechner, sw ude-2, test-b.cjs
+- 05:50 Baustein 2 FERTIG: bau-app/patch-b-app.py (arbeitet vom Schnappschuss bau-app/vorher/app.js -> app/app.js, idempotent), node --check ok.
+  Neu: Kniff des Tages, Werkzeugleiste, Finder #/finder (Stamm+Wortteil-Suche, Paare + Kniffe aus suche.json), Spar-Rechner #/rechner/<id>, Direktlinks #<id>/#kniff-<id> über daten/ix.json,
+  Teilen (share -> clipboard -> execCommand -> Toast mit Link), Erzählkarten (k.ex), Bücher (d.vb), Querlinks weihnachts-app/heiliger-gral, Hochrechnen-Link auf Karten.
+- Nächster: Baustein 3 stil.css-Anhang (bau-app/stil-b.css -> anhängen), motive.js buch+rechner, index.html Fuß mit Spende, sw.js ude-2, dann test-b.cjs
