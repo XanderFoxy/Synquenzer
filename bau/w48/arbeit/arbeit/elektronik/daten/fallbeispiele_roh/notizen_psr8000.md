@@ -34,3 +34,7 @@ https://www.fullcompass.com/prod/174768-yamaha-wk480900-edmmug2bnf-lcd-display-f
 - PSR-9000/PSR-1100: WQ352000 Fullcompass $302.40; eBay Nachbau ~US$100 "PSR9000 PSR1100 (PSR2100)"
 - Innovation Road PSR-7000: https://www.yamaha.com/en/about/experience/innovation-road/collection/detail/2070
 - EDMMUG2BNF: kein Datenblatt gefunden
+- Speicherpufferung: 4x 1,5V Babyzellen C (LR14) im Bodenfach (Handbuch, manualsonline p=4 / libble p=0004); ohne Batterien Speicherverlust beim Ziehen des Netzsteckers; vor Tausch SAVE TO DISK. Forum-Mod: Service-Manual zeigt KEINE separate Puffer-Batterie auf Platine. https://yamahamusicians.com/forum/viewtopic.php?p=95054 , https://yamahamusicians.com/forum/threads/psr-8000.16592/latest
+- Fehler: "replace battery"-Meldung + tote Tasten (Demo läuft) -> zuerst Batterien; Taster frieren nach 1 min ein + ausgelaufene Batterie gefunden (yamahamusicians p=31700?, p=11231/11234) – genaue Zuordnung unsicher
+- Adapter-Beispiele andere Geräte: Kurzweil K1000/K1200 Display Replacement PCB (pcbway) https://www.pcbway.com/project/shareproject/Kurzweil_K1000_K1200_Display_Replacement_PCB.html ; Roland FA-06 "translation board" Rat (electronics-lab?)
+- Generische 320x240 STN mit S1D13700/RA8835 haben eigenen Controller -> nicht direkt passend, wenn Original ohne Controller (Signale FLM/CL1/CL2) – für PSR-8000 unbelegt

@@ -28,3 +28,5 @@ Vorhanden (wiederverwendbar): ../charts-1960er-1970er.json-bau/listen/de_listen.
 - pruefe.py geschrieben: 0 Fehler (DE lückenlos bis auf 2 dokumentierte Lücken, Wochen Mo–So, US/UK 7-Tage-Folge, keine Doppelten)
 - Stand: DE 743 Ausgaben (129 monatl./144 halbmonatl./470 wöchentl., 228 verschiedene Nr.1), US 522 Wochen (123 Nr.1), UK 372 Wochen (94 Nr.1)
 - Nächster Schritt: Stichproben DE vor 1971 (Mehrfach-Fassungen, Titel), Abschluss-Bericht
+- Hinweise ergänzt (Gegenprüfung, interpolierte Wochenlisten vor 1971), Lücken-Text präzisiert, JSON kompakt geschrieben; pruefe.py 0 Fehler
+## FERTIG (bis auf Bericht)
