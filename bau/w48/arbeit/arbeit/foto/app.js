@@ -17,7 +17,7 @@ export const MODI = Object.freeze([
   { id: 'licht', titel: 'Licht', lang: 'Licht und Schatten', labor: true }, { id: 'schaerfe', titel: 'Schärfe', lang: 'Schärfe in Stufen', labor: true },
   { id: 'bereiche', titel: 'Bereiche', lang: 'Bereiche', labor: true }, { id: 'haare', titel: 'Haare', lang: 'Haarfarbe', labor: true },
   { id: 'hintergrund', titel: 'Hintergrund', lang: 'Hintergrund', labor: true }, { id: 'regler', titel: 'Regler', lang: 'Regler' },
-  { id: 'auswahl', titel: 'Auswahl', lang: 'Auswahl' }, { id: 'retusche', titel: 'Retusche', lang: 'Retusche' }, { id: 'zuschnitt', titel: 'Zuschnitt', lang: 'Zuschnitt' },
+  { id: 'auswahl', titel: 'Masken', lang: 'Masken' }, { id: 'retusche', titel: 'Retusche', lang: 'Retusche' }, { id: 'zuschnitt', titel: 'Zuschnitt', lang: 'Zuschnitt' },
 ]);
 export const REITER = MODI;   // alter Name (Schnittstelle)
 /** Kurzer Hinweis je Modus, wenn die Werkzeugleiste sonst leer bliebe. */
@@ -505,6 +505,7 @@ export async function starte(wurzel, opts = {}) {
         const fuehrung = await pipeline.leseArbeitsbild({ kante: 1024 });
         const maske = await rechnen.rufe('maske-bauen', { ref: m, teile, b: q.arbeitB, h: q.arbeitH, fuehrung, gesichter: z.doc.gesichter || [] }, { transfer: [fuehrung.daten.buffer] });
         if (maske?.daten) { pipeline.setzeRaster(id, maske); plane(); }
+        maskenInArbeit.delete(id);   // 0.9: später wieder baubar (Masken-Fassungen werden freigegeben, Rückgängig baut neu)
       })().catch((e) => { console.warn('Maske', e); maskenInArbeit.delete(id); });
     }
   }
@@ -655,15 +656,12 @@ export async function starte(wurzel, opts = {}) {
           weg.onclick = () => aendere((d) => { d.schritte = d.schritte.filter((s) => s.id !== aktiv.id); return d; }, { name: 'Look entfernen' });
         } else { setzeStatus('Look', 'Look antippen'); rg.innerHTML = '<p class="leise platzhalter">Look antippen. Zweiter Tipp öffnet die Feinregler.</p>'; }
       } else if (id === 'auswahl') {
-        setzeStatus('Auswahl', 'Lokal anpassen');
-        const A = await lade('auswahl'); if (nr !== reiterNeu.nr) return;
+        // 0.9: Masken wie im Profi-Programm (maskenui.js): Liste, Teile Plus/Minus/Schnitt, Toleranz, eigene Regler je Maske
+        setzeStatus('Masken', 'Werkzeug wählen');
+        const Mk = await lade('maskenui'); if (nr !== reiterNeu.nr) return;
         try {
-          const h = A.auswahlUI(rg, { app, werkzeug: wz, onFertig: (ref) => {
-            aendere((d) => { d.schritte.push(neuerSchritt(ART.LOKAL, { regler: {} }, { maske: ref, name: 'Lokal' })); return d; }, { name: 'Auswahl' });
-            setzeStatus('Du bearbeitest', 'Lokal – nur in der Auswahl');
-            // Maske der fertigen Auswahl ein-/ausblenden (rote Überlagerung)
-            setzeMaskenSchalter((an) => { if (an) z.maskeZeigen = ref.rasterId; else if (z.maskeZeigen === ref.rasterId) z.maskeZeigen = null; plane(); });
-          } });
+          const wertAus = () => { clearTimeout(stZ.timer); stZ.temp = null; statusMalen(); };
+          const h = Mk.maskenUI({ app, wz, rg, meldung, fehler, ui: { status: setzeStatus, wert: statusWert, wertAus, maske: setzeMaskenSchalter, maskeAn: () => maskeS.an, maskeAus } });
           reiterAufraeumen.push(() => h?.zerstoere?.());
         } catch (e) { platzhalter(rg, e); }
       } else if (id === 'retusche') {
