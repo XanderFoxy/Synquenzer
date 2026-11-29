@@ -909,7 +909,7 @@ details.stichwort summary {
   padding: 12px 14px; border-radius: 12px;
 }
 details.stichwort summary::-webkit-details-marker { display: none; }
-details.stichwort summary b { font-weight: 650; font-size: 15.5px; }
+details.stichwort summary b { font-weight: 650; font-size: 15.5px; flex: 1; min-width: 0; }
 details.stichwort summary small { color: var(--ink3); font-size: 12.5px; white-space: nowrap; }
 details.stichwort summary::after { content: "›"; color: var(--ink3); font-size: 20px; line-height: 1; transition: transform .2s; }
 details.stichwort[open] summary::after { transform: rotate(90deg); }
@@ -947,4 +947,6 @@ details.such-mehr summary { cursor: pointer; min-height: 44px; display: flex; al
 body.mit-weg { padding-bottom: calc(var(--leiste-h) + var(--sicher-u) + 16px + 64px); }
 .rueck #rueck-knopf { min-width: 0; }
 .rueck .weg-zu { flex: none; min-width: 44px; }
+.weg-kruemel button { max-width: 96px; }
+.weg-kruemel button bdi { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
 .rueck #rueck-knopf span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }

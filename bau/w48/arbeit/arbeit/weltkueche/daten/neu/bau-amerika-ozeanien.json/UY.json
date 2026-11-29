@@ -1,0 +1,45 @@
+{
+"land": "Uruguay", "iso2": "UY",
+"referenz": {
+ "name_des_gerichts": "Chivito (Steak-Sandwich mit allem)",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt den Chivito als Nationalgericht Uruguays. Ehrlich zum Streit: Das Asado ist in Uruguay mindestens ebenso zentral und wird oft als eigentliches Nationalgericht bezeichnet; es steht in der Sammlung bei Argentinien, weil beide Länder es beanspruchen. Als Nationalgetränk gilt Mate, zu dem Tortas fritas gehören (jetzt ergänzt).",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Uruguayan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uruguayan_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Tortas fritas (frittierte Teigfladen für Regentage)",
+ "original": "Tortas fritas",
+ "kurz": "Runde, in Fett ausgebackene Teigfladen mit einem Loch in der Mitte, mit Zucker bestreut oder pur – in Uruguay isst man sie zum Mate, am liebsten an Regentagen.",
+ "herkunft": "Tortas fritas sind laut englischer Wikipedia die uruguayische Form der Sopaipilla, eines frittierten Teigs, den man in vielen Regionen mit spanischem Erbe kennt. In Uruguay gehören sie neben Bizcochos fest zum Mate, dem Nationalgetränk. Nach uruguayischer Überlieferung schmecken sie an Regentagen am besten; dann werden sie zu Hause gebacken und an Ständen verkauft.",
+ "urrezept": "Ein Teig aus Mehl, Salz, Rindertalg oder Schmalz und Wasser wird zu flachen Fladen geformt, in der Mitte mit einem kleinen Loch versehen und in heißem Fett ausgebacken.",
+ "heute": "Bei Regen in jeder Familie und an Straßenständen, pur, mit Zucker oder mit Dulce de leche; dazu Mate.",
+ "echt_tipps": ["Rindertalg oder Schmalz gibt den typischen Geschmack", "Teig weich, aber nicht klebrig, und 20 Minuten ruhen lassen", "Loch in der Mitte nicht vergessen – so backen sie gleichmäßig", "Noch warm in Zucker wenden"],
+ "bv": [],
+ "z": ["500|g|Weizenmehl", "1|TL|Salz", "1|TL|Backpulver", "60|g|Schmalz oder Rindertalg, geschmolzen", "250|ml|lauwarmes Wasser", "500|ml|Öl oder Schmalz zum Ausbacken", "4|EL|Zucker zum Bestreuen"],
+ "portionen": 6,
+ "schritte": ["Mehl, Salz und Backpulver mischen, geschmolzenes Fett und Wasser zugeben und zu einem weichen, glatten Teig kneten.", "Zugedeckt 20 Minuten ruhen lassen.", "Teig in 12 Stücke teilen, jedes zu einem Fladen von 12 cm und 5 mm Dicke ausrollen und in der Mitte ein kleines Loch hineinstechen.", "Fett auf 175 °C erhitzen und die Fladen je Seite 1–2 Minuten goldbraun ausbacken.", "Abtropfen lassen und warm mit Zucker bestreut zum Mate servieren."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Sopaipilla – Wikipedia (englisch), Abschnitt Uruguay|https://en.wikipedia.org/wiki/Sopaipilla", "Uruguayan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uruguayan_cuisine"],
+ "wb": false, "wbg": "Außerhalb des Río-de-la-Plata-Raums kaum bekannt."
+},
+{
+ "name": "Postre Chajá (Baiser-Biskuit-Torte mit Pfirsichen)",
+ "original": "Chajá",
+ "kurz": "Eine luftige Torte aus Biskuit, Sahne, Pfirsichen und zerbröseltem Baiser – benannt nach einem südamerikanischen Wasservogel und entstanden in der Stadt Paysandú.",
+ "herkunft": "Die Torte ist laut englischer Wikipedia ein bekanntes uruguayisches Dessert aus Biskuit, Baiser, Sahnecreme und Pfirsichen, das von einer bekannten Konditorei in der Stadt Paysandú am Uruguay-Fluss geschaffen wurde. Benannt ist sie nach dem Chajá, dem Halsband-Wehrvogel, dessen leichtes, flauschiges Gefieder an das Baiser erinnern soll. Sie zeigt den Einfluss französischer und deutscher Konditorei, die mit Einwanderern an den Río de la Plata kam.",
+ "urrezept": "Biskuitböden werden mit Sirup getränkt und mit Schlagsahne und Pfirsichstücken gefüllt; die ganze Torte wird mit Sahne bestrichen und dicht mit zerbröseltem, knusprigem Baiser bedeckt.",
+ "heute": "In Konditoreien in ganz Uruguay, als Geburtstagstorte und in kleinen Bechern als industrielle Fassung.",
+ "echt_tipps": ["Baiser am Vortag bei niedriger Temperatur ganz trocken backen", "Pfirsiche aus der Dose verwenden und den Sirup zum Tränken nehmen", "Erst kurz vor dem Servieren mit Baiser bedecken, damit es knusprig bleibt", "Sahne gut kühlen und steif schlagen"],
+ "bv": ["Paysandú|Stadt am Río Uruguay, in der die Torte von einer Konditorei erfunden wurde."],
+ "z": ["4|Stk|Eier für den Biskuit", "120|g|Zucker für den Biskuit", "120|g|Weizenmehl", "3|Stk|Eiweiß für das Baiser", "180|g|Zucker für das Baiser", "600|ml|Schlagsahne", "2|EL|Puderzucker", "1|TL|Vanilleextrakt", "1|Dose|Pfirsiche in Sirup (820 g)"],
+ "portionen": 10,
+ "schritte": ["Für das Baiser Eiweiß steif schlagen, Zucker einrieseln lassen und weiterschlagen, bis die Masse glänzt. Auf ein Blech streichen und bei 100 °C 2 Stunden trocknen; im Ofen abkühlen lassen.", "Für den Biskuit Eier mit Zucker 8 Minuten dick-schaumig schlagen, Mehl unterheben, in eine Springform (24 cm) füllen und bei 180 °C 25 Minuten backen. Abkühlen lassen und zweimal waagerecht durchschneiden.", "Sahne mit Puderzucker und Vanille steif schlagen. Pfirsiche abtropfen lassen (Sirup auffangen) und würfeln.", "Den ersten Boden mit Sirup tränken, mit Sahne, Pfirsichen und etwas zerbröseltem Baiser belegen; mit dem zweiten Boden wiederholen und mit dem dritten abdecken.", "Torte rundum mit Sahne einstreichen und kühlen.", "Kurz vor dem Servieren dicht mit grob zerbröseltem Baiser bedecken."],
+ "zeit_min": 180, "schwierigkeit": "mittel",
+ "q": ["Uruguayan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uruguayan_cuisine", "Southern screamer – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Southern_screamer"],
+ "wb": false, "wbg": "Außerhalb Uruguays kaum bekannt."
+}
+]
+}

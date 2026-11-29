@@ -21,6 +21,8 @@ NUR_DATEN={'Masquerade','Fred Sonnenschein und seine Freunde','Adiemus','Baddiel
 ERSTER_FIX={'Captain Hollywood Project':'More and More','Pras Michel':'Ghetto Supastar','Lauryn Hill':'Doo Wop','Frank Zappa':'Bobby Brown','Run-D.M.C.':'Walk This Way','Roxette':'The Look','Harold Faltermeyer':'Axel F'}
 HERKUNFT_FIX={'Band Aid':'London, England','Bruce & Bongo':'England (lebten in Deutschland)','Electronica’s':'Niederlande','Gottlieb Wendehals':'Hamburg, Deutschland','Off':'Frankfurt am Main, Deutschland','Okay':'Frankfurt am Main, Deutschland','Tauchen-Prokopetz (DÖF)':'Wien, Österreich','The Catch':'Großbritannien','USA for Africa':'Los Angeles, USA','Ö la Palöma Boys':'Hannover und Freiburg, Deutschland','Werner Wichtig':'Deutschland','Fred Sonnenschein und seine Freunde':'Berlin, Deutschland','Masquerade':'Berlin, Deutschland'}
 EN_DISKO_MAP=J('en_disko_map.json')
+HERKUNFT_FIX.update({'Blackstreet':'Virginia Beach, USA','Das Modul':'Deutschland','Round One':'Köln, Deutschland'})
+STIL_FIX={'Andy Borg':['Schlager'],'Band Aid':['Pop','Benefizlied'],'Bernie Paul':['Pop','Schlager'],'Bonnie Bianco':['Pop'],'Bruce & Bongo':['Pop','Spaßmusik'],'Christian Franke':['Schlager'],'Das Modul':['Eurodance'],'Diether Krebs':['Comedy'],'Electronica’s':['Instrumentalmusik','Stimmungsmusik'],'Fred Sonnenschein und seine Freunde':['Schlager','Stimmungsmusik'],'Gottlieb Wendehals':['Stimmungsmusik'],'Guillermo Marchena':['Pop'],'Hanne Haller':['Schlager'],'Joe Dolce Music Theatre':['Spaßmusik'],'Jürgen von der Lippe':['Schlager','Comedy'],'Kate Yanai':['Pop'],'Markus':['Neue Deutsche Welle'],'Mike Krüger':['Comedy','Schlager'],'Nino de Angelo':['Schlager','Pop'],'Off':['Electro','House'],'Okay':['Pop'],'Oli.P':['Pop'],'P.M. Sampson & Double Key':['Dance'],'Pia Zadora':['Pop'],'Pierre Cosso':['Pop'],'Roland Kaiser':['Schlager'],'Round One':['Disco'],'Stefan Raab':['Comedy','Pop'],'Stéphanie':['Pop'],'Tauchen-Prokopetz (DÖF)':['Neue Deutsche Welle','Parodie'],'The Catch':['Pop','Synthiepop'],'USA for Africa':['Pop','Benefizlied'],'Werner Wichtig':['Spaßmusik'],'Wolfgang Petry':['Schlager'],'Ö la Palöma Boys':['Spaßmusik']}
 DE_FIX={'Christian Franke':'Christian Franke (Schlagersänger)','Markus':'Markus Mörl','Off':'OFF (Band)','Das Modul':'Das Modul (Band)','Round One':'Round One'}
 # Wer vor 1980 schon (auch mit anderer Band oder im Ausland) Erfolg hatte
 VOR80={'Aerosmith','Al Bano & Romina Power','Ashford & Simpson','Barclay James Harvest','Bill Medley','Billy Joel','Billy Ocean','Bruce Springsteen','Captain Sensible','Cher','Chris Norman','Dire Straits','Dr. Hook','Dusty Springfield','Earth & Fire','Eddy Grant','Electric Light Orchestra','Foreigner','Frank Duval','Frank Zappa','Fred Sonnenschein und seine Freunde','Freddie Mercury','Garland Jeffreys','Gene Pitney','Gibson Brothers','Giorgio Moroder','Goombay Dance Band','Inner Circle','Jermaine Jackson','John Lennon','Kenny Loggins','Kim Carnes','Lionel Richie','Lipps, Inc.','Marianne Faithfull','Masquerade','Matchbox','Michael Jackson','Mike Krüger','Mike Oldfield','Olivia Newton-John','Ottawan','Paul McCartney','Peter Gabriel','Phil Collins','Pink Floyd','Queen','Robert Palmer','Robin Gibb','Roland Kaiser','Sam Cooke','Santana','Scorpions','Secret Service','Status Quo','Stevie Wonder','Styx','Sugarhill Gang','The Police','Tina Turner','Toto','Truck Stop','Wolfgang Petry','Bernie Paul','Hanne Haller','Jona Lewie','Ray Parker Jr.','Village People','Earth & Fire','Van Halen','Evelyn Thomas','Frank Duval','Jürgen von der Lippe','Joachim Witt','Herbert Grönemeyer','Spider Murphy Gang','Torfrock','Erste Allgemeine Verunsicherung','Vangelis','Meat Loaf','Pat Benatar','Shakin’ Stevens','Sting','Peabo Bryson','Ofra Haza','John Farnham','Jennifer Warnes','Diether Krebs','Gibson Brothers','Patti Smith','Saragossa Band','Bernie Paul','Dr. Hook'}
@@ -130,6 +132,9 @@ for a in acts:
         eh['beleg']={'de':'Wikipedia (de), Chartangaben','de_disko':'Wikipedia (de), Diskografie','en':'Wikipedia (en), Chartspalte GER','en_disko':'Wikipedia (en), Diskografie, Spalte GER','daten':'Hit-Archiv-Chartdaten'}[best['quelle'] if best['quelle']!='daten' or not de_k else de_k[0]['quelle']]
         if ein: stat['mit_datum']+=1
     else:
+        dde=[h for h in hs if h['land']=='DE']
+        if dde:
+            eh={'titel':dde[0]['titel'],'jahr':dde[0]['jahr'],'datum_einstieg':None,'hoechster_platz':None,'beleg':'Hit-Archiv-Chartdaten (Höchstplatz nicht geprüft)','unsicher':True}
         stat['ohne_hit']+=1
     # Herkunft / aktiv seit / Stil
     dib={}
@@ -139,10 +144,19 @@ for a in acts:
     pd=finde_vorlage(dew,['Personendaten']) if dew else None
     gort=klar(felder(pd).get('geburtsort','')) if pd else ''
     herkunft=dib.get('herkunft') or (gort if gort else None) or herkunft_en(e.get('origin'))
+    he=herkunft_en(e.get('origin'))
+    if herkunft and ',' not in herkunft and he and ',' in he and herkunft in ('Vereinigtes Königreich','Vereinigte Staaten','USA','Deutschland','Großbritannien','England','Schweden','Italien','Frankreich','Kanada','Niederlande','Belgien','Österreich','Schweiz','Australien','Dänemark','Norwegen','Irland','Schottland'): herkunft=he
+    if herkunft: herkunft=herkunft.replace('Vereinigte Staaten','USA').replace('Vereinigtes Königreich','Großbritannien').replace('Vereinigte Staaten von Amerika','USA')
     herkunft=HERKUNFT_FIX.get(name,herkunft)
     if herkunft: herkunft=re.sub(r'\s+',' ',herkunft).strip(' ,')
     aktiv=jahr1(e.get('years')) or jahr1(dib.get('aktive jahre')) or jahr1(dib.get('gründung'))
-    stil=stil_de(dib.get('genre')) or stil_en(e.get('genre',[]))
+    sd=stil_de(dib.get('genre')); se=stil_en(e.get('genre',[]))
+    stil=list(sd)
+    for g in se:
+        if len(stil)>=4: break
+        kg=re.sub(r'[^a-z]','',g.lower().replace('synthpop','synthiepop'))
+        if not any(re.sub(r'[^a-z]','',x.lower().replace('synthpop','synthiepop'))==kg for x in stil): stil.append(g)
+    if not stil: stil=STIL_FIX.get(name,[])
     aktiv_geschaetzt=False
     if not aktiv:
         js=[x for x in [jahr1(t['erste']), eh['jahr'] if eh else None, hs[0]['jahr'] if hs else None] if x]
