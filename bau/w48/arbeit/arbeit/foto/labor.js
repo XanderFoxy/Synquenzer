@@ -582,8 +582,11 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Lb = 1.0 - smoothstep(0.0, 1.2, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
   if (mitHaut == 1) Hs = max(Hs, M(haut));
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0);
+  // Hautschutz der Details aus der weichen Karte (räumlich glatt → keine Tonwert-Umkehr durch springende Verstärkung); Haare,
+  // Stoff, Wimpern (kräftige feine Struktur im 5×5-Fenster) sind keine Haut. Fürs Licht und die Farbe zählt die Hautfarbe je Pixel.
+  float HsG = Hs*(1.0 - 0.8*smoothstep(0.06, 0.16, span));
   { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
-  Hs *= 1.0 - smoothstep(0.06, 0.14, span);          // Haare, Stoff, Wimpern: kräftige feine Struktur = keine Haut
+  Hs *= 1.0 - smoothstep(0.06, 0.14, span);
   vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
   vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = vBremse(ab.x, eps1);
@@ -599,9 +602,9 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float dF = (b2 - b3)*br, dS = (b1 - b2)*br*a1;
   //    Kantenstopp im Tonwert (wie lokale Laplace-Filter): kleine Ausschläge (Formen, Züge) werden verstärkt, große (harte Kanten,
   //    an denen die Basis über die Kante greift) nur bis zu einer Obergrenze – örtlicher Kontrast ohne breiten Saum, monoton
-  float bS = st*wM*(gD.z*ws(dF, 0.045)*(1.0 - 0.25*Hs) + gD.y*ws(dS, 0.035)*(1.0 - 0.6*Hs));
+  float bS = st*wM*(gD.z*ws(dF, 0.045)*(1.0 - 0.25*HsG) + gD.y*ws(dS, 0.035)*(1.0 - 0.6*HsG));
   // 3) feine Details (unter 0,35 % der kurzen Seite): entkernt unter der Rauschschwelle, Überschwinger auf das örtliche Min/Max
-  float dD = kern(l - b1, tau.x)*(1.0 + 0.6*Ak)*(1.0 - 0.8*Hs);
+  float dD = kern(l - b1, tau.x)*(1.0 + 0.6*Ak)*(1.0 - 0.8*HsG);
   float dk = 0.002 + 0.08*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
   float bD = clamp(l + st*wM*gD.x*dD, mn.x - dk, mn.y + dk) - l;
   // an harten Kanten (große örtliche Spanne) bleibt die Summe der Bänder im örtlichen Min/Max → kein heller/dunkler Saum

@@ -19,4 +19,4 @@ mittel: GH(+Banku/Tilapia, Kelewele, Red red), SN(+Thiakry, Soupou kandja, Fatay
 klein: je +1..2, Referenz fehlt bei: BJ?, BF (Riz gras), TD (Boule), KE ok, LR (Dumboy), ML ok, NE (Dambou), RW (Isombe), ZM (Nshima mit Ifisashi vorhanden?), SS (Kisra), MR (Thieboudienne mauretanisch), GN (Poulet yassa->SN, Streit)
 
 ## Fertige Länder (Bausteine)
-AO GQ ET BJ BW BF BI CV
+AO GQ ET BJ BW BF BI CV CD CG GA DJ CI ER SZ  (CG=Muamba nsusu als eigene Fassung; BW Magwinya gestrichen wg. Doppelung mit Puff-puff)
