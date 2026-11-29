@@ -13,3 +13,6 @@
 - Bau: hilfe.py fertig; als nächstes teil1.py (physik, kosmos, chemie, biologie)
 - teil1.py fertig (physik, kosmos-astronomie, chemie, biologie-evolution). Nächster: teil2.py (medizin, mathe, informatik, technik)
 - teil2.py fertig (medizin-koerper, mathematik, informatik-programmieren, ingenieurwesen-erfindungen). Nächster: teil3.py (klima-umwelt, wissenschaftsgeschichte, gehirn-denken) + bau.py
+- teil3.py fertig (klima-umwelt, wissenschaftsgeschichte, gehirn-denken). Nächster: bau.py + JSON-Prüfung
+- bau.py fertig, JSON geschrieben (11 Kategorien) + geprüft. Nächster: Abschluss/Bericht
+- FERTIG 29.11.: daten/buecher-natur-technik.json (11 Kategorien, ~99 KB, JSON geprüft). Bausteine in arbeit/gral/notizen/natech/ (funde.md, hilfe.py, teil1-3.py, bau.py)

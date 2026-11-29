@@ -179,9 +179,10 @@ K.append(k(
     sicherheitshinweis="Wiederherstellungs-Codes nie als Foto in einer Cloud ohne Schutz ablegen und niemandem am Telefon nennen.",
     quellen=[
         dict(titel="Macwelt: Netzwerk nutzte Zwei-Faktor-Telefonnummern für Werbung", url="https://www.macwelt.de/article/973360/facebook-missbraucht-2fa-telefonnummer-fuer-werbung.html"),
-        dict(titel="Verbraucherzentrale: Zwei-Faktor-Authentisierung", url="https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/zweifaktorauthentisierung-mehr-sicherheit-geht-ganz-einfach-24089")
+        dict(titel="Verbraucherzentrale: Zwei-Faktor-Authentisierung – so schützen Sie Ihre Accounts", url="https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/zweifaktorauthentisierung-so-schuetzen-sie-ihre-accounts-85173"),
+        dict(titel="Stiftung Warentest: Authentifizierungs-Apps im Test", url="https://www.test.de/zwei-faktor-authentifizierungs-app-test-6160887-0/")
     ],
-    beleg_hinweis="Teil zu Ersatz-SIM-Betrug und Passkeys aus allgemeinem Wissen; die Verbraucherzentrale-Seite wurde nur über die Suche gefunden, nicht vollständig gelesen."
+    beleg_hinweis="Der Teil zu Ersatz-SIM-Betrug stammt aus allgemeinem Wissen. Laut Verbraucherzentrale sind SMS-Codes nicht mehr die sicherste Variante."
 ))
 
 K.append(k(
@@ -267,18 +268,19 @@ K.append(k(
         "Drittanbietersperre einrichten (siehe „Sperre gegen Abo-Fallen“).",
         "Bei Reisen außerhalb der EU mobile Daten ausschalten."
     ],
-    warum="Landgerichte haben 2013 Klauseln gekippt, nach denen Prepaid-Kunden ein Minus nachzahlen müssen, weil ein Minus dem Wesen von Prepaid widerspricht. Ein späteres Urteil des Bundesgerichtshofs lässt laut einem Kanzlei-Bericht aber Ausnahmen zu, wenn Leistungen technisch nicht sofort abgebucht werden können, etwa verspätet gemeldete Auslandsverbindungen. Verbraucherschützer warnen außerdem vor „unechten“ Prepaid-Tarifen, die nachträglich abrechnen.",
+    warum="Landgerichte haben 2013 Klauseln gekippt, nach denen Prepaid-Kunden ein Minus nachzahlen müssen, weil ein Minus dem Wesen von Prepaid widerspricht. Der Bundesgerichtshof hat 2014 (III ZR 33/14) aber entschieden, dass Kunden unter Umständen doch ins Minus rutschen und nachzahlen müssen – laut einem Kanzlei-Bericht vor allem, wenn Leistungen technisch nicht sofort vom Guthaben abgebucht werden können, etwa verspätet gemeldete Auslandsverbindungen. Verbraucherschützer warnen außerdem vor „unechten“ Prepaid-Tarifen, die nachträglich abrechnen.",
     was_stimmt="Falsch ist: „Mit Prepaid kann ich nie mehr zahlen als mein Guthaben.“ Richtig ist: Meist stimmt das, aber nicht immer – bei verzögert abgerechneten Leistungen oder Tarifen mit nachträglicher Abrechnung kann ein Minus entstehen.",
     kosten=dict(ueblich_eur=None, kniff_eur=None, hinweis="Kein fester Betrag; das Risiko betrifft vor allem Auslands- und Sonderdienste."),
     zeit=dict(ueblich_min=None, kniff_min=5),
     grenzen="Die Rechtslage ist nicht ganz einheitlich; im Streitfall die Verbraucherzentrale fragen.",
     gefahr="vorsicht",
     quellen=[
-        dict(titel="Verbraucherzentrale Rheinland-Pfalz: Prepaid und Minus-Salden", url="https://www.verbraucherzentrale-rlp.de/node/61463"),
+        dict(titel="Verbraucherzentrale Urteilsdatenbank: Prepaid-Kunden können unter Umständen ins Minus rutschen (BGH 2014)", url="https://www.verbraucherzentrale.de/urteilsdatenbank/digitale-welt/bei-prepaidmobilfunkvertraegen-koennen-kunden-unter-umstaenden-ins-minus-rutschen-und-zu-nachzahlungen-verpflichtet-sein-14041"),
+        dict(titel="teltarif: Landgericht – Minus auf Prepaid-Konto muss nicht bezahlt werden (2013)", url="https://www.teltarif.de/arch/2013/kw10/s50253.html"),
         dict(titel="netzwelt: Vorsicht vor unechten Prepaid-Tarifen", url="https://www.netzwelt.de/news/244518-vorsicht-unechten-prepaid-tarifen-so-verhindert-viel-zahlt.html"),
         dict(titel="Ferner Alsdorf: BGH – Prepaid-Verträge dürfen ins Minus rutschen", url="https://www.ferner-alsdorf.de/bgh-prepaid-vertraege-duerfen-ins-minus-rutschen/")
     ],
-    beleg_hinweis="Die BGH-Ausnahme stammt aus einem Kanzlei-Bericht, das Urteil selbst wurde nicht gelesen."
+    beleg_hinweis="Die Begründung des BGH-Urteils stammt aus einem Kanzlei-Bericht; das Urteil selbst wurde nicht gelesen."
 ))
 
 K.append(k(
