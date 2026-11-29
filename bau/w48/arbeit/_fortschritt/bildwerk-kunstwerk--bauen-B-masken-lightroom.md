@@ -23,8 +23,9 @@ Arbeitsordner: scratchpad/arbeit/foto/  · Tests: scratchpad/bw-test/masken/
 - [x] masken.js (rein) + Node-Test bw-test/masken/rein-test.mjs (+testbild.mjs, fehlerbild.mjs→fehler.png, png.mjs)
       Ergebnis: Haut mit (ungenauem) Modell Treffer 0,986 / Fehlgriff 0 (Modell allein 0,771), Himmel 0,998/0, Person 0,994/0,001;
       auswahl.js verfeinereKante: Führungs-Statistik-Cache (WeakMap) → 2. Aufruf 160 statt 400 ms
-- [ ] regler.js lokal (menge/temp/schärfe−), auswahl.js Delegation, wk-rechnen Aufträge
-- [ ] maskenui.js + app.js + CSS
+- [x] regler.js lokalParams (menge/temp/schärfe−), auswahl.js baueMaske v2→masken.baueAusRezept, wk-rechnen masken-kontext/-klassen/-bauen/-referenz/-verfeinern; modi.js export pinselFlaeche
+- [x] maskenui.js geschrieben (Warteschlange, Ziehen=1 Undo, teure Teile persistiert), app.js Reiter 'auswahl' → Titel Masken + maskenui; bauFehlendeMasken löscht maskenInArbeit nach Erfolg
+- [ ] CSS (index.html: .mk-kacheln/.mk-kachel/.mk-teil/.mk-modus/.mk-vorlagen/.mk-mini/.mk-was)
 - [ ] Version 0.9.0, sw.js v12, README
 - [ ] Playwright 428x926 / 926x428 / 760x1000 (Modell-Attrappe für klassen)
-Nächster Schritt: regler.js lokal (menge/temp/schärfe−), auswahl.js baueMaske v2-Delegation, wk-rechnen Aufträge
+Nächster Schritt: CSS, dann Playwright-Test bw-test/masken/masken-ui-test.js

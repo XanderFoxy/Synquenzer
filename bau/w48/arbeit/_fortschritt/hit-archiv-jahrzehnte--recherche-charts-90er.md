@@ -14,3 +14,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - jahr_11_20.txt: 1993, 1994 drin
 - jahr_11_20.txt: 1995, 1996 drin (1996 Pl.14 unsicher)
 - jahr_11_20.txt: 1997, 1998 drin
+- jahr_11_20.txt: 1999 drin -> KOMPLETT 1990-1999 (1999 Reihenfolge weniger sicher)

@@ -20,3 +20,7 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
   kategorien.json notiz[id][3]=Leit, suche-de.json n[i][4]=Leit + 'l' {ref:Leit}, netz_pruefen(). Thesen-Gruppen-Titel als 'label' (Privatsphäre-Prüfung).
 - Lauf: OK, Privatsphäre ✓, SW koran-1.3-1617c96f (vor App-Änderungen). Netz 114 Dateien 1,13 MB.
 - Nächster Schritt: app.js (Leit-Symbole, Legende-Blatt, Rahmen an Surenkacheln/Notiz-Chips/Suchtreffern, Netz-Zeile, Netz-Blatt, Weg-Leiste, Wischen) + stil.css
+- Plan app.js (Patch patch_app13.py auf app-1.2.js, neuer Block baustein-netz-leit.js vor „Klicks“):
+  Leit-Symbole LEIT_IK (w Blitz, s Kolben, p Kopf, h Sanduhr, g Schwert, e Hammer, l Sprechblase), leitMarke(), Legende-Blatt (data-act=legende),
+  Surenkachel Rand+Pille, .nc zweizeilig (Art-Zeile), Suchtreffer/Filter mit Rahmen, Netz je Sure lazy (netz/NNN.json) -> .netz-zeile + netzBlatt(a),
+  Weg: history.state.i Positionen, weg=[{i,label}] in sessionStorage, Leiste mit Krümeln + ×, Wischen (Rand im Browser frei lassen).
