@@ -89,7 +89,7 @@ function starte(c, min) {
   document.body.appendChild(v); document.body.classList.add('in-sitzung'); if (c.tippSperre) c.tippSperre();
   const $ = (s) => v.querySelector(s), wort = $('#su-wort'), zahl = $('#su-zahl'), pegelEl = $('#su-pegel'), pegelBox = $('.su-pegel'), meldung = $('#su-meldung'), kern = $('.su-kern'), hof = $('.su-hof'), blatt = $('.kl-sp-blatt');
   // Zustände: start (Mikrofon kommt) → kalib (Raum messen) → ein (Einatmen, Mikrofon wertet nicht) → warten (Summen erwartet) ⇄ summt → … → ende; pause (Unterbrechung), fehler
-  let strom = null, quelle = null, an = null, raf = 0, zustand = 'start', phaseAb = 0, wartenAb = 0, startT = 0, pausiertAb = 0, wake = null, kalib = [], summen = [], ende = false, lZahl = '', lMeld = '', fehlZuege = 0, nullSeit = 0, neuHolen = false;
+  let strom = null, quelle = null, an = null, raf = 0, zustand = 'start', phaseAb = 0, wartenAb = 0, startT = 0, pausiertAb = 0, wake = null, kalib = [], summen = [], ende = false, lZahl = '', lMeld = '', fehlZuege = 0, nullSeit = 0, neuHolen = false, laut = 0;
   const erk = erzeugeErkenner(), dauer = min * 60 * 1000, frei = new Float32Array(2048), spek = new Float32Array(1024);
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const messend = () => zustand === 'kalib' || zustand === 'ein' || zustand === 'warten' || zustand === 'summt';
@@ -188,16 +188,17 @@ function starte(c, min) {
         kern.style.transform = `scale(${s.toFixed(3)})`; hof.style.opacity = (0.3 + 0.6 * p).toFixed(2); setz('Einatmen', String(Math.max(1, Math.ceil((4000 - (t - phaseAb)) / 1000))));
         if (t - phaseAb > 1200 && lMeld && !/laut hier|neuer Atemzug|ohne Mikrofon/.test(lMeld)) melde('');
         if (r.neu && t - phaseAb > 1500) { zustand = 'summt'; wartenAb = t; v.classList.add('summt'); melde(''); }
-        else if (t - phaseAb >= 4000) { if (rest <= 0) return schluss('fertig'); zustand = 'warten'; phaseAb = wartenAb = t; v.classList.add('summt'); melde('Mund zu – beim Ausatmen „mmm“.'); }
+        else if (t - phaseAb >= 4000) { if (rest <= 0) return schluss('fertig'); zustand = 'warten'; phaseAb = wartenAb = t; laut = 0; v.classList.add('summt'); melde('Mund zu – beim Ausatmen „mmm“.'); }
       } else if (zustand === 'warten') {   // nach dem Einatmen wird gesummt (kein Halten): bleibt es still, gibt es einen Hinweis und dann den nächsten Atemzug
         const w = t - wartenAb, s = 1 - (ruhig ? 0.02 : 0.08) * Math.min(1, w / 1500) + (ruhig ? 0 : 0.05) * lvl;
+        laut = laut * 0.97 + (m.db > erk.boden() + 8 ? 0.03 : 0);   // geglättet: hört sie Geräusche, aber kein Summen?
         setz('Summen', 'mmm'); kern.style.transform = `scale(${s.toFixed(3)})`; hof.style.opacity = (0.5 + 0.4 * lvl).toFixed(2);
         if (r.an) { zustand = 'summt'; melde(''); fehlZuege = 0; }
         else if (rest <= 0) return schluss('fertig');
         else if (w > 10000) {   // ~10 s kein Summen: neu einatmen lassen statt still zu warten
           fehlZuege++; zustand = 'ein'; phaseAb = t; v.classList.remove('summt');
           melde(fehlZuege >= 2 ? 'Das Mikrofon erkennt dein Summen nicht. Du kannst auch ohne Mikrofon üben (Beenden, dann „Ohne Mikrofon üben“).' : 'Kein Summen erkannt – neuer Atemzug.');
-        } else if (w > 5000) melde(m.db > erk.boden() + 8 ? 'Ich höre etwas, aber kein tiefes Summen – Mund zu, „mmm“.' : 'Noch kein Summen erkannt – etwas lauter oder näher ans Gerät.');
+        } else if (w > 5000) melde(laut > 0.3 ? 'Ich höre etwas, aber kein tiefes Summen – Mund zu, „mmm“.' : 'Noch kein Summen erkannt – etwas lauter oder näher ans Gerät.');
       } else if (zustand === 'summt') {
         const sek = r.an ? r.laeuft_ms / 1000 : 0; setz('Summen', r.an ? String(Math.floor(sek)) : lZahl);
         kern.style.transform = `scale(${(1 - (ruhig ? 0.05 : 0.25) * Math.min(1, sek / 20) + (ruhig ? 0 : 0.05) * lvl).toFixed(3)})`; hof.style.opacity = (0.4 + 0.5 * lvl).toFixed(2);

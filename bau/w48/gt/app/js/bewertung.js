@@ -276,8 +276,13 @@ function tippVon(x) {
  */
 export function bewerteAtem(phasen, rahmen0, opt = {}) {
   const rahmen = (rahmen0 || []).filter((r) => r && isFinite(r.t)).sort((a, b) => a.t - b.t);
-  const ruhe = rahmen.filter((r) => phasen.some((p) => p.art !== 'aus' && r.t > p.t + 0.3 && r.t < p.t + p.dauer - 0.2));
-  const boden = ruhe.length > 5 ? median(ruhe.map((r) => r.p)) : (rahmen.length ? Math.min(...rahmen.map((r) => r.p)) + 6 : -70);
+  // Ruhe-Pegel des Raums: beim Halten und im Einzähler (t < 0). Das Einatmen zählt nicht – es rauscht hörbar und
+  // würde die Schwelle fürs „sss“ zu hoch legen. Unterer Teil der Werte, damit Klicks nicht mitzählen.
+  const inPhase = (r, art) => phasen.some((p) => p.art === art && r.t > p.t + 0.3 && r.t < p.t + p.dauer - 0.2);
+  const unteres = (v) => { const x = v.slice().sort((a, b) => a - b); return x[Math.floor(x.length * 0.4)]; };
+  let ruhe = rahmen.filter((r) => inPhase(r, 'halten') || (r.t < -0.2 && r.t > -8));
+  if (ruhe.length <= 5) ruhe = rahmen.filter((r) => phasen.some((p) => p.art !== 'aus' && r.t > p.t + 0.3 && r.t < p.t + p.dauer - 0.2));
+  const boden = ruhe.length > 5 ? unteres(ruhe.map((r) => r.p)) : (rahmen.length ? Math.min(...rahmen.map((r) => r.p)) + 6 : -70);
   const zisch = (r) => r.p > boden + 9 && r.p > -70 && (r.m == null || (r.z ?? 0) > 0.12);
   const dauerW = [], gleichW = [], beginnW = [], langen = [];
   for (const p of phasen.filter((q) => q.art === 'aus')) {
@@ -295,13 +300,20 @@ export function bewerteAtem(phasen, rahmen0, opt = {}) {
     gleichW.push(klemme(1 - (streuung(pegel) - 2.5) / 6.5));
     beginnW.push(klemme(1 - (Math.abs(start - p.t) - 0.12) / 0.5));
   }
+  // Halten: Stille ist hier richtig. Nur wenn deutlich Luft zu hören war, gibt es einen Hinweis (keine Strafe).
+  let haltenLeck = 0;
+  for (const p of phasen.filter((q) => q.art === 'halten')) {
+    const f = rahmen.filter((r) => r.t > p.t + 0.25 && r.t < p.t + p.dauer - 0.15);
+    if (f.length > 4) haltenLeck = Math.max(haltenLeck, f.filter(zisch).length / f.length);
+  }
   const d = mittel(dauerW), gl = mittel(gleichW), be = mittel(beginnW);
   const gueltig = langen.some((x) => x > 0.6);
   const gesamtWert = gueltig ? 0.5 * d + 0.3 * gl + 0.2 * be : 0;
   const ziel = phasen.filter((q) => q.art === 'aus').reduce((s, p) => s + p.dauer, 0) / Math.max(1, phasen.filter((q) => q.art === 'aus').length);
   const lang = langen.length ? Math.max(...langen) : 0;
   let tipp;
-  if (!gueltig) tipp = 'Ich habe kaum Zischen gehört – „sss“ etwas kräftiger und mit dem Mund zum Telefon (etwa 30 cm).';
+  if (!gueltig) tipp = 'Beim Ausatmen habe ich kaum ein „sss“ gehört – Einatmen und Halten sind still, das ist richtig. Gemessen wird nur das „sss“: etwas kräftiger und mit dem Mund zum Telefon (etwa 30 cm).';
+  else if (haltenLeck > 0.5) tipp = 'Beim Halten war Luft zu hören – die Luft locker halten, ohne zu pressen, und erst auf dem Klick mit „sss“ beginnen.';
   else if (d < 0.8) tipp = `Die Luft reichte ${komma(lang)} s von ${komma(ziel)} s – Flanken beim Ausatmen länger weit lassen und sparsamer beginnen.`;
   else if (gl < 0.7) tipp = 'Das Zischen schwankt in der Lautstärke – so gleichmäßig wie ein Reifen, der langsam Luft verliert.';
   else if (be < 0.7) tipp = 'Beginne das Zischen genau auf dem Klick – vorher in Ruhe einatmen.';
@@ -313,7 +325,7 @@ export function bewerteAtem(phasen, rahmen0, opt = {}) {
       { id: 'gleich', name: 'Gleichmäßig', wert: gueltig ? gl : 0, text: 'Wie ruhig die Lautstärke des Zischens bleibt' },
       { id: 'beginn', name: 'Beginn auf dem Klick', wert: gueltig ? be : 0, text: 'Wie pünktlich das Ausatmen beginnt' },
     ],
-    atem: { text: 'Atem gemessen am Zischen „sss“ (Dauer und Gleichmäßigkeit des Luftgeräuschs) – nicht an der Lunge selbst.' },
+    atem: { text: 'Gemessen wird nur das „sss“ beim Ausatmen (Dauer und Gleichmäßigkeit des Luftgeräuschs). Einatmen und Halten sind still – dort hört das Mikrofon nichts, und das ist richtig.' },
     tipp, je: [],
   };
 }
