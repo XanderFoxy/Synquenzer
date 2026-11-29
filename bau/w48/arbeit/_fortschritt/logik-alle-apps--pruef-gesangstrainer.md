@@ -1,5 +1,5 @@
 # Gegenprüfung Gesangstrainer (Logik)
-Stand: Tests laufen
+Stand: Fixes eingebaut, Nachtest läuft
 - Basis: gt/app (Bauer-Stand 0.2.1) ist neuer als push/gesangstrainer (8 Dateien geändert, s. Bauer-Bericht). Sicherung vor meinen Änderungen: .sicherung/gesangstrainer-vor-logik/app-nach-bauer-vor-pruefung.tar
 - Server: python3 -m http.server 8961 in gt/
 - Mein Test: gt/werkzeug/logik/gegen.cjs (Szenarien nurWeg,nurTon,stumm,luecke,vorbereiten,mehrfach,neuladen,atem)
@@ -11,5 +11,12 @@ Stand: Tests laufen
 - B2 luecke/neuladen: Kopfzeile zeigt in der Pause „Durchgang 1/3“ bzw. „3 Durchgänge“, Hinweis sagt Durchgang 2 → zeigePause setzt durchText.
 - B3 vorbereiten: Kopfhörer-Tipp überschreibt Pausen-Hinweis (nach await mikrofon) → weg()-Prüfung vor Hinweis.
 - mehrfach: ok (Puls-Animation nur Testartefakt, force-Tap). Long Tasks 4×: 150,103,52,69 – noch zuordnen.
+- ruckler.cjs (Bauer): 5 Long Tasks (max 106 ms bei Seitenwechsel/Dekodieren, 4×), Tipp-Antwort max 88 ms, CLS ~0 → ok.
+- B4 NEU: kein Wake Lock → iPhone sperrt nach 30 s ohne Berühren → Seite unsichtbar → Übung/Mitsingen/Warm-up-Uhr halten an (Xander: „Übungen halten an“).
+## Eingebaut (von mir)
+- js/wach.js NEU (Wake Lock, mehrere Nutzer, neu holen bei visible)
+- trainer.js: import wach; setzeStart→wach('trainer',an); zeigePause setzt durchText (B2); unterbrechen(≠hand)→mikroAbbauen() (B1); nach await mikrofon if(weg())return (B3)
+- mitsingen.js: import wach; spiele/pause/schliesse
+- app.js: wach dynamisch geladen; Zeile start/stopp/aufraeumen; Warm-up-Uhr start/pause/ende/zeigeSchritt/aufraeumen
 ## Nächster Schritt
-- ruckler.cjs laufen lassen, Long Tasks zuordnen; B1–B3 beheben; mitsingen/zeile/stimme/vokalspiegel Unterbrechung prüfen
+- gegen.cjs + unterbrechung.cjs + neuladen.cjs + knoepfe.cjs erneut; Wake-Lock-Test (navigator.wakeLock attrappe)
