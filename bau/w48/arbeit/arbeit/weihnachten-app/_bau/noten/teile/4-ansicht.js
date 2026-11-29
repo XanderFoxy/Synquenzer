@@ -36,9 +36,9 @@
       var an = t === teil;
       return '<a class="nt-teil' + (an ? ' aktiv' : '') + '" href="' + href + '" role="tab" aria-selected="' + an + '"><span class="nt-teil-sym">' + sym + '</span><span><strong>' + titel + '</strong><small>' + sub + '</small></span></a>';
     }
-    return '<div class="nt-kopf">' + KLAVIATUR + '<p>Freie Weihnachtslieder als eigener Klaviersatz zum Mitlesen und Anhören – und wo es die Originale der geschützten Klassiker gibt.</p></div>' +
+    return '<div class="nt-kopf">' + KLAVIATUR + '<p>Freie Weihnachtslieder sauber gesetzt – im Original und so, wie man sie heute spielt. Für geschützte Klassiker: welche Ausgabe genau das Original ist.</p></div>' +
       '<div class="nt-teile" role="tablist" aria-label="Klaviernoten">' +
-      link('frei', '#lieder/noten', 'Frei zum Spielen', 'gemeinfrei · Noten hier', ico('i-spielen')) +
+      link('frei', '#lieder/noten', 'Frei zum Spielen', 'Original · heute · leicht', ico('i-spielen')) +
       link('original', '#lieder/noten/original', 'Originale', 'geschützt · nur verlinkt', SCHLOSS) + '</div>';
   }
   function karteFrei(x, i) {
@@ -56,7 +56,7 @@
       '<span class="nt-symbol nt-jahr">' + esc(x.jahr || '?') + '</span><span class="nt-inhalt"><h3>' + esc(x.titel) + '</h3><p>' + esc(x.von || '') + '</p>' +
       '<span class="zeile-klein">' + stufePille(x.stufe) + schutzPille(x) + '</span></span>' + ico('i-pfeil', 'nt-pfeil') + '</a>';
   }
-  function uebersicht(ziel, teil, d) {
+  function uebersicht(ziel, teil, d, fass) {
     var frei = teil === 'frei', alle = (d.lieder || []).slice().sort(nachJahr);
     var zahl = { leicht: 0, mittel: 0, schwer: 0 };
     alle.forEach(function (x) { var f = filterStufe(x.stufe); if (f in zahl) zahl[f]++; });
@@ -73,12 +73,14 @@
         if (stufe !== 'alle' && filterStufe(x.stufe) !== stufe) return false;
         return !q || H.norm([x.titel, x.von, x.text, x.verlag].join(' ')).indexOf(q) >= 0;
       });
-      treffer.textContent = l.length === 1 ? '1 Lied' : l.length + ' Lieder';
-      if (!l.length) box.innerHTML = '<div class="leer">Kein Lied gefunden.</div>';
+      var fl = frei ? fassungenFiltern(fass, q, stufe) : [];
+      treffer.textContent = (l.length === 1 ? '1 Lied' : l.length + ' Lieder') + (fl.length ? ' · ' + fl.length + ' mit Original und heute' : '');
+      if (!l.length && !fl.length) box.innerHTML = '<div class="leer">Kein Lied gefunden.</div>';
       else if (frei) {
         var mit = l.filter(function (x) { return x.datei; }), ohne = l.filter(function (x) { return !x.datei; });
-        box.innerHTML = (mit.length ? '<div class="abschnitt-titel">Zum Mitspielen</div><div class="raster nt-raster">' + liste(mit, karteFrei) + '</div>' : '') +
-          (ohne.length ? '<div class="abschnitt-titel">Freie Erstdrucke als Link</div><div class="raster nt-raster">' + liste(ohne, function (x, i) { return karteFrei(x, i + mit.length); }) + '</div>' : '');
+        box.innerHTML = (fl.length ? '<div class="abschnitt-titel">Original und heute – sauberer Notensatz</div><p class="bl-abschnitt-text">Umschalten zwischen der ältesten belegten Fassung und der heute üblichen – mit Erklärung, was anders ist.</p><div class="raster nt-raster">' + liste(fl, karteFassung) + '</div>' : '') +
+          (mit.length ? '<div class="abschnitt-titel">Leichter Klaviersatz zum Mitspielen</div><div class="raster nt-raster">' + liste(mit, function (x, i) { return karteFrei(x, i + fl.length); }) + '</div>' : '') +
+          (ohne.length ? '<div class="abschnitt-titel">Freie Erstdrucke als Link</div><div class="raster nt-raster">' + liste(ohne, function (x, i) { return karteFrei(x, i + fl.length + mit.length); }) + '</div>' : '');
       } else box.innerHTML = '<div class="raster nt-raster">' + liste(l, karteOriginal) + '</div>';
       $$('[data-nst]', ziel).forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.nst === stufe); });
     }
@@ -113,8 +115,15 @@
       (x.extra ? '<a class="knopf leise" href="daten/' + esc(x.extra.datei) + '" download="' + esc(String(x.extra.datei).split('/').pop()) + '">' + ico('b-laden') + '<span>' + esc(x.extra.was.charAt(0).toUpperCase() + x.extra.was.slice(1)) + '</span></a>' : '') + '</div>' +
       '<p class="hinweis-links" id="nt-quelle"></p></section>';
   }
+  function blattVerweis(fass, id) {
+    var e = ((fass && fass.lieder) || []).filter(function (y) { return y.id === id.replace(/-original$/, ''); })[0];
+    if (!e) return '';
+    var w = /-original$/.test(id) && hatNoten(e, 'original') ? 'original' : '';
+    return '<a class="karte-knopf breit bl-verweis" href="' + fassungsHref(e, w) + '"><span class="kk-symbol">' + BLAETTER + '</span><span class="kk-text"><strong>' + esc(knopfName(e)) + ' und heute üblich</strong>' +
+      '<span>Sauberer Notensatz zum Umschalten – mit Erklärung, was anders ist</span></span>' + ico('i-pfeil', 'kk-pfeil') + '</a>';
+  }
   function detailFrei(ziel, id) {
-    H.mitLaden(ziel, ['noten-frei'], function (d) {
+    H.mitLaden(ziel, ['noten-frei', '?noten-fassungen'], function (d, fass) {
       var l = (d.lieder || []).slice().sort(nachJahr), x = l.filter(function (y) { return y.id === id; })[0];
       if (!x) { ziel.innerHTML = leer('Dieses Lied gibt es hier nicht.', '#lieder/noten'); return; }
       var gruppe = l.filter(function (y) { return !!y.datei === !!x.datei; }), lied = H.liedFuer('frei/' + x.id);
@@ -122,6 +131,7 @@
         '<div class="detail-kopf">' + H.zurueck('#lieder/noten', 'Alle freien Klaviernoten') + '<div><span class="marke">Frei zum Spielen' + (x.jahr ? ' · ' + esc(x.jahr) : '') + '</span><h2>' + esc(x.titel) + '</h2></div></div>' +
         '<div class="nt-info"><span class="pille belegt">gemeinfrei</span>' + stufePille(x.stufe) + '</div>' +
         '<p class="nt-von">' + esc(x.von || '') + (x.bezug ? '<small>Schwierigkeit bezogen auf: ' + esc(x.bezug) + '</small>' : '') + '</p>' +
+        blattVerweis(fass, x.id) +
         (x.datei ? spielerHtml(x) : '<div class="box-hinweis"><strong>Noch kein Klaviersatz</strong>Für dieses Lied gibt es in der App noch keine eigene Klavierfassung. Die freien Originaldrucke unten kann man ansehen und meist herunterladen.</div>') +
         (x.hinweis ? '<div class="box-mythos"><strong>Bitte beachten</strong>' + esc(x.hinweis) + '</div>' : '') +
         druckeHtml(x) +
@@ -266,14 +276,17 @@
     var o = x.original || {};
     var ausgabe = [o.titel, o.verlag].filter(Boolean).join(' · ');
     return '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Original-Noten</div>' + (o.was ? '<p style="margin:0">' + esc(o.was) + '</p>' : '') +
-      (ausgabe ? '<dl class="fakten"><div><dt>Offizielle Ausgabe</dt><dd>' + esc(ausgabe) + (o.nr ? '<small>' + esc(o.nr) + '</small>' : '') + '</dd></div></dl>' : '') +
+      '<dl class="fakten">' + (ausgabe ? '<div><dt>Offizielle Ausgabe</dt><dd>' + esc(ausgabe) + (o.nr ? '<small>' + esc(o.nr) + '</small>' : '') + '</dd></div>' : '') +
+      '<div><dt>Tonart</dt><dd>' + (x.tonart ? esc(x.tonart) : 'hier nicht geprüft – steht in der Ausgabe') + '</dd></div>' +
+      (x.stufe ? '<div><dt>Schwierigkeit</dt><dd>' + stufePille(x.stufe) + '</dd></div>' : '') + '</dl>' +
       (o.url ? '<div class="kauf-liste" style="margin-top:12px"><a class="kauf kauf-original" href="' + esc(o.url) + '" target="_blank" rel="noopener"><span class="kauf-rang">' + (x.schutz ? ico('b-korb') : ico('i-buch')) + '</span><span class="kauf-text"><strong>' +
         (x.schutz ? 'Original-Noten kaufen' : 'Original-Noten ansehen') + '</strong><small>' + (o.art === 'suchlink' ? 'Suche bei ' : '') + esc(W.host(o.url)) + '</small></span>' + ico('i-link', 'kauf-symbol') + '</a></div>' : '') + '</section>';
   }
   function arrHtml(x) {
     if (!x.arr || !x.arr.length) return '';
     return '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Berühmteste Arrangements</div><ul class="nt-arr">' + liste(x.arr, function (a) {
-      var inner = stufePille(a.stufe) + '<span class="nt-arr-text"><strong>' + esc(a.name) + '</strong>' + (a.url ? '<small>' + (a.art === 'suchlink' ? 'Suche bei ' : '') + esc(W.host(a.url)) + '</small>' : '') + '</span>';
+      var genau = /Note[- ]f(ü|u)r[- ]Note|Artist Transcriptions?/i.test(a.name || '');
+      var inner = stufePille(a.stufe) + '<span class="nt-arr-text">' + (genau ? '<span class="bl-genau">exakt wie die Aufnahme</span>' : '') + '<strong>' + esc(a.name) + '</strong>' + (a.url ? '<small>' + (a.art === 'suchlink' ? 'Suche bei ' : '') + esc(W.host(a.url)) + '</small>' : '') + '</span>';
       return '<li>' + (a.url ? '<a class="nt-arr-zeile" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + inner + ico('i-link', 'nt-link') + '</a>' : '<div class="nt-arr-zeile">' + inner + '</div>') + '</li>';
     }) + '</ul><p class="hinweis-links">Arrangements sind eigene Werke und ebenfalls geschützt – deshalb nur verlinkt. „Suche bei …“ öffnet die Suche des Händlers; dort die passende Ausgabe wählen.</p></section>';
   }
@@ -300,11 +313,13 @@
   // ---------- Einstieg ----------
   function zeige(ziel, rest, hilfen) {
     H = hilfen; stoppe();
+    if (rest[0] === 'blatt' && rest[1]) return detailBlatt(ziel, rest[1], rest[2]);
     var teil = rest[0] === 'original' ? 'original' : 'frei';
     if (rest[1]) return teil === 'original' ? detailOriginal(ziel, rest[1]) : detailFrei(ziel, rest[1]);
-    H.mitLaden(ziel, [teil === 'original' ? 'noten-original' : 'noten-frei'], function (d) { uebersicht(ziel, teil, d); });
+    if (teil === 'original') H.mitLaden(ziel, ['noten-original'], function (d) { uebersicht(ziel, teil, d); });
+    else H.mitLaden(ziel, ['noten-frei', '?noten-fassungen'], function (d, f) { uebersicht(ziel, teil, d, f); });
   }
   function stoppe() {
     if (aktuell && aktuell.sp) aktuell.sp.stopp();
-    aktuell = null;
+    aktuell = null; blattA = null;
   }

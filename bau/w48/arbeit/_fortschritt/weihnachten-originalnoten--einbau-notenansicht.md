@@ -15,3 +15,6 @@ Start: 2026-11-29 05:54 UTC. Arbeitsordner: scratchpad/arbeit/weihnachten-app/
   _bau/noten/daten-bauen.py um TONART (5 geschützte Lieder, nur aus Rohdaten) ergänzt -> daten/noten-original.json hat Feld „tonart“. noten-frei.json unverändert.
   OSMD-Probe: drawingParameters 'compact' am saubersten; Zoom ~0.75 hochkant. Probe: _bau/originalnoten/probe/osmd.html + probe.js (Server :8951)
 - Nächster: _bau/noten/teile/4-blatt.js (OSMD laden, Ansicht, Spieler-Kopplung), dann 4-ansicht.js-Anbindung, noten.css, sw.js wz-5
+- [06:25] FERTIG Baustein 2 (Ansicht): _bau/noten/teile/4-blatt.js (OSMD-Lader jsdelivr→unpkg mit SRI, detailBlatt, Umschalter, Tempo-Regler 40–120 %, Hände, Zoom, Cursor+rote Noten, Antippen=ab Takt, Fehlerfall offline).
+  4-ansicht.js angepasst (Route blatt, Abschnitt „Original und heute“ in Übersicht, Verweis im freien Lied, Tonart/Schwierigkeit/„exakt wie die Aufnahme“ bei geschützten). noten.js neu gebaut (bauen.sh).
+- Nächster: noten.css ergänzen, sw.js wz-5 (+CDN-Cache), app.js/index.html v5, Test

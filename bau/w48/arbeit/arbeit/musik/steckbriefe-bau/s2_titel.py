@@ -75,12 +75,13 @@ for x in I:
             gef = prueft(lang, k, x)
             if gef: break
         if not gef:
-            for q in [name + ' ' + x['lieder'][0]['titel']]:
-                for k in suche(lang, q)[:4]:
-                    if n(k) == n(x['lieder'][0]['titel']): continue
-                    gef = prueft(lang, k, x)
-                    if gef and passt(name, gef) or (gef and lang == 'de' and False): break
-                    gef = gef if gef and passt(name, gef) else None
+            for k in suche(lang, name + ' ' + x['lieder'][0]['titel'])[:4] + suche(lang, name)[:3]:
+                if n(k) == n(x['lieder'][0]['titel']): continue
+                g = prueft(lang, k, x)
+                if g:
+                    kopf = n((seite(lang, k) or {}).get('wikitext', '')[:2500])
+                    if passt(name, g) or n(name) in kopf:
+                        gef = g; break
         r[lang] = gef
     res[name] = r
     print(name, '|', r.get('de'), '|', r.get('en'), flush=True)
