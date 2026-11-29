@@ -22,3 +22,7 @@
 - Der Sandmann: https://projekt-gutenberg.org/authors/eta-hoffmann/books/eta-hoffmann-der-sandmann/
 - Wachtmeister Studer: https://projekt-gutenberg.org/authors/friedrich-glauser/books/wachtmeister-studer/
 - Meistgelesen-Liste: https://projekt-gutenberg.org/bibliothek/meistgelesen/
+- Grimm KHM: https://projekt-gutenberg.org/authors/brueder-grimm/books/kinder-und-hausmaerchen/ (vollst. Ausgabe Otto Hendel, 200 Märchen + Kinderlegenden; Top-100 Platz 8)
+- Max und Moritz: https://projekt-gutenberg.org/authors/wilhelm-busch/books/wilhelm-busch-max-und-moritz/
+- Buddenbrooks: https://projekt-gutenberg.org/authors/thomas-mann/books/buddenbrooks/ (Vorlage Fischer TB 1990; seit 2026 frei)
+- Schlemihl: https://projekt-gutenberg.org/authors/adelbert-von-chamisso/books/chamisso-peter-schlemihls-wundersame-geschichte/ (Erstausgabe Nürnberg 1814, hg. Fouqué)

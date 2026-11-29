@@ -1251,7 +1251,7 @@ def arabisch_kopieren(Q, vz):
 # 1.3.1-Netz: nur ausdrückliche Aussagen („X sei durch Y aufgehoben“, „Y hob X auf“, „Aufhebung (X durch Y)“). Die Lehre
 # selbst („Gott hebt Verse auf“, „Lehre von der Aufhebung“), Zitate („Was Wir an Versen aufheben …“) und „hebt sie auf den
 # Thron“ sind keine Aufhebung zwischen zwei Stellen.
-NETZ_A = re.compile(r'aufgehoben|abrogiert|\bheb(?:t|e|en)\b[^.;]{0,60}\bauf(?=\s*[.,;:)–—]|\s*$)|'
+NETZ_A = re.compile(r'\baufgehoben\b|abrogiert|\bheb(?:t|e|en)\b[^.;]{0,60}\bauf(?=\s*[.,;:)–—]|\s*$)|'
                     r'\bhob(?:en)?\b[^.;]{0,60}\bauf(?=\s*[.,;:)–—]|\s*$)|\baufhob(?:en)?\b|'
                     r'Aufhebung[^.;]{0,14}\d+:\d+[^.;]{0,24}\bdurch\b|nāsi[ḫch]|mansū[ḫch]', re.I)
 NETZ_W = re.compile(r'Spannung|(?<!ohne )Widerspruch|Widersprüch|widerspricht(?![^.;]{0,30}\bnur,? wenn\b)|widersprochen|'
@@ -1266,7 +1266,7 @@ NETZ_G = re.compile(r'Gegenposition|Gegenstimme|[Mm]uslimische Sicht|aus muslimi
                     r'(?! (?:Verse|Stellen|Suren|Völker|Propheten)\b)[^.;]{0,70}?\b(?:widersprechen|lehnen\b[^.;]{0,60}\bab\b|'
                     r'bestreiten|halten dagegen|entgegnen|lesen\b[^.;]{0,40}\banders|deuten\b[^.;]{0,40}\banders|'
                     r'verstehen\b[^.;]{0,40}\banders|sehen (?:darin )?keinen)')
-NETZ_AEHNLICH = re.compile(r'(?:ähnlich|ebenso|fast gleich|wortgleich|gleichlautend|fast wörtlich|vgl\.|parallel|auch in|\(wie|\bwie in)'
+NETZ_AEHNLICH = re.compile(r'(?:ähnlich|ebenso|fast gleich|wortgleich|gleichlautend|fast wörtlich|vgl\.|parallel|auch in|\(wie|\bwie in|\bsiehe(?: Notiz| auch)?)'
                            r'[^;]{0,24}$', re.I)
 NETZ_REF = re.compile(r'(?<![\w:/.#])(\d{1,3}):(\d{1,3})(?:\s?[-–]\s?(\d{1,3}))?(?![\d:])')
 # Bibel, Apokryphen, Mischna/Talmud: „Genesis 2:7“, „1. Kor 15:22“, „Sanhedrin 4:5“ sind keine Koranstellen
@@ -1396,6 +1396,9 @@ def netz_auszug(satz, n=230, ref=None):
     return ('… ' if a > 0 else '') + s
 
 
+NETZ_LISTE = re.compile(r'\s*[)“”]?\s*(?:[,;]|und|sowie|oder|bzw\.)\s*(?:(?:in|zu|auf|nach)\s+)?[(„]?\s*')
+NETZ_PAARWORT = re.compile(r'\bdurch\b|\bhabe\b|\bhätten?\b|\bhob\b|\baufgehoben\b|\baufhob|überholt|\bdagegen\b|\baber\b|'
+                           r'\bsondern\b|\bwährend\b|\bgegenüber\b|\bwiderspr')
 NETZ_ZITAT = re.compile(r'„[^“”„]*[“”]|‚[^‘’‚]*[‘’]|"[^"]*"')
 NETZ_BIBELWORT = re.compile(r'Bibel|\bTora\b|Evangeli|Talmud|Midrasch|Targum')
 
@@ -1486,16 +1489,21 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
                 # Nennt er genau zwei andere Stellen, gilt sie zwischen diesen beiden. Bei mehr bleibt es beim „Bezug“.
                 zum_anker = ((len(fremd) < len(refs) and any(im_anker(z) for z in refs)) or len(fremd) == 1
                              or NETZ_DEIXIS.match(satz) or NETZ_DEIXIS_MITTE.search(satz))
-                if not zum_anker and len(fremd) == 2:   # 1.3.1: „zu 17:15 und 17:31“ ist eine Aufzählung, kein Paar
+                paar_ok = True
+                if not zum_anker and len(fremd) == 2:   # 1.3.1b-Netz: wer mit wem? – nach der Lücke zwischen den Stellen
                     e0 = fremd[0][3] + len(netz_ref_text(satz, fremd[0][3]))
-                    if not (netz_satzanfang(satz, fremd[0][3]) and netz_satzanfang(satz, fremd[1][3], e0)):
-                        zum_anker = True
+                    luecke = satz[e0:fremd[1][3]]
+                    if NETZ_LISTE.fullmatch(luecke):
+                        zum_anker = True            # „zu 17:15 und 17:31“, „(9:5, 9:29)“: gleiche Rolle, Beziehung zum Vers der Notiz
+                    elif not (NETZ_PAARWORT.search(luecke) or (netz_satzanfang(satz, fremd[0][3])
+                                                                and netz_satzanfang(satz, fremd[1][3], e0))):
+                        paar_ok = False             # unklar: nur „Bezug“, nichts behaupten
                 for z4 in fremd:
                     z, art = z4[:3], netz_art(satz, z4[3])
                     gesehen.add(ref_text(z))
                     x = netz_auszug(satz, ref=netz_ref_text(satz, z4[3])) if art != 'b' else ''
                     if art != 'b' and not zum_anker:
-                        if len(fremd) == 2:
+                        if len(fremd) == 2 and paar_ok:
                             y = fremd[1] if z4 is fremd[0] else fremd[0]
                             kante((z[0], z[1], z[1]), y[:3], qi, art, x)
                         art = 'b'

@@ -14,7 +14,7 @@ const kw=clamp(Math.floor((Math.min(w,one?760:420)-(cols-1)*gap)/cols),44,90),kh
 const W_=cols*kw+(cols-1)*gap,H=top+rows*kh+(rows-1)*gap;
 const body=el('div','mkbody mkown mkarps');body.style.width=W_+'px';body.style.height=H+'px';
 const wrap=el('div','mkwrap');wrap.style.width=W_+'px';wrap.style.height=H+'px';wrap.appendChild(body);box.appendChild(wrap);
-const ui={body,wrap,own:true,arpst:true,keys:[],E:{}};
+const ui={body,wrap,arpst:true,keys:[],E:{}};
 const place=(node,x,y,ww,hh)=>{Object.assign(node.style,{left:x+'px',top:y+'px',width:ww+'px',height:hh+'px'});body.appendChild(node);ui.E[node.dataset.k]=[x,y,ww,hh];return node;};
 const key=(k,lab,x,y,ww,hh,led)=>{const b=place(mkEl(k,'mkb '+(k==='back'?'mback':'msqk'),(led?'<i class="mled"></i>':'')+'<span class="mkey">'+lab+'</span>'),x,y,ww,hh);b.setAttribute('role','button');b.tabIndex=0;guardTouch(b);return b;};
 ui.back=key('back',P.tab==='orig'?'◂ ZURÜCK':'◂ GERÄT',0,0,96,44);
