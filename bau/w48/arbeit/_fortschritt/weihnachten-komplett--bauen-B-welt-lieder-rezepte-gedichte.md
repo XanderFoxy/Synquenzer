@@ -1,7 +1,20 @@
 # Weihnachts-App Schritt B (Ursprung, Welt, Lieder, Rezepte, Gedichte, Suche)
 Arbeitsordner: scratchpad/arbeit/weihnachten-app/
-Start: 29.11. (UTC) – Schritt A gelesen
+## Befunde
+- Klavier-Lernhilfe (scratchpad/klavier/app/js/app.js): KEIN URL-Parameter zum Laden einer Datei (nur Datei-Auswahl, #stueck/<id> für eingebaute) -> nur Download-Knopf
+- arbeit/musik/daten/weihnachten.json EXISTIERT (80 Lieder, kaufen[] mit art original/naechstes_original/compilation) -> daten/lieder.json bauen
+## Plan
+- Code-Aufteilung: app.js bleibt (Kranz, Kalender, Router, Helfer); NEU bereiche.js + bereiche.css werden erst beim 1. Öffnen von Welt/Lieder/Rezepte/Gedichte/Suche nachgeladen (window.WZ = Helfer-API)
+- _bau/lieder-bauen.js: weihnachten.json -> daten/lieder.json (ohne Labels/Marken, Kaufknöpfe sortiert original>naechstes>compilation)
+- Ursprung: waagerechte Wisch-Zeitleiste (scroll-snap), Jahr-Punkte oben, Mythos-Banner, Quelle je Karte; Was dazugehört = Kacheln mit SVG-Symbolen
+- Länder: Kacheln mit SVG-Fahne (vereinfachte Streifen), Kontinent-Chips, Suche; Detail: Fahne groß, Gruß groß (lang-Attribut, Vorlesen in Landessprache), Rezept-Querverweis
+- Lieder: Segmente Geschichten | Alle Lieder (Filter Jahrzehnt/deutsch/international, Suche), Detail mit aufklappbaren Abschnitten, Zeitleiste, MusicXML-Download, Kaufknöpfe „Original kaufen“
+- Rezepte: Karten (Zeit, Schwierigkeit-Punkte, Herkunft), Portionen-Regler, Schritt-Modus mit Wake Lock (ehrlicher Hinweis)
+- Gedichte: Leseansicht (Great Vibes Titel, Ornament, Strophen), Schriftgröße, Vorlesen per speechSynthesis strophenweise
+- Suche #suche über alles
+- SW wz-2, ?v=2, alle Dateien in Liste (Rest ohne Abbruch)
+- Test: _bau/test-b.js (3 Geräte) + alter _bau/test.js muss grün bleiben
 ## Erledigt
-- [ ] Code von A sichten
+- [x] Code/Daten von A gesichtet
 ## Nächster Schritt
-- Code/Daten sichten, Plan schreiben
+- _bau/lieder-bauen.js
