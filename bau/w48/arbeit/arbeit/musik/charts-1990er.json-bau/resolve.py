@@ -11,7 +11,7 @@ de_t=json.load(open('de_titel_je_lied.json')); en_t=json.load(open('en_titel_je_
 en_t.update(json.load(open('en_kand_treffer.json')))
 en_t.update({'116':"Gypsy Woman (She's Homeless)",'185':'Immortality (Celine Dion song)','191':'Cose della vita','122':'Abba-esque','146':'Open Sesame (Leila K song)','112':'Senza una donna'})
 de_t.update({'191':'Cose della vita','197':'MfG – Mit freundlichen Grüßen','103':'In Private','157':'Have You Ever Really Loved a Woman?'})
-de_t.update({'8':'Beinhart (Lied)','54':'Spaceman (Lied)'}); en_t.update({'54':'Spaceman (Babylon Zoo song)'})
+de_t.update({'8':'Beinhart (Lied)','54':'Spaceman (Lied)'}); en_t.update({'54':'Spaceman (Babylon Zoo song)','73':'Candle in the Wind 1997'})
 for e in E:
     de_t[str(e['nr'])]=e['de']; en_t[str(e['nr'])]=e['en']
 def artmatch(a_ours, a_box):
@@ -20,6 +20,10 @@ def artmatch(a_ours, a_box):
     if not b: return False
     if W.norm(a_ours).replace(' ','')[:4] and W.norm(a_ours).replace(' ','')[:4] in b.replace(' ',''): return True
     return any(x in b.split() or (len(x)>3 and x in b) for x in t[:2])
+def chart_jahr(l):
+    if l.get('nr1_ab'): return int(l['nr1_ab'][:4])
+    if l.get('jahrescharts'): return l['jahrescharts'][0]['jahr']
+    return l.get('jahr')
 def de_info(nr, l):
     t=de_t.get(nr); p=DE.get(t) if t else None
     if not p or p.get('fehlt') or not p.get('wikitext'): return None
@@ -28,8 +32,12 @@ def de_info(nr, l):
     for s,b in W.find_templates(wt,'Infobox Song|Infobox Single'):
         n,named,pos=W.split_params(b); boxes.append(named)
     box=None
+    y=chart_jahr(l)
     for nb in boxes:
-        if artmatch(l['interpret'], nb.get('interpret','')): box=nb; break
+        if artmatch(l['interpret'], nb.get('interpret','')):
+            ry=W.year(W.plain(nb.get('veröffentlichung','')))
+            if box is None or (y and ry and ry>=y-3): box=nb
+            if y and ry and ry>=y-3: break
     if box:
         r['box']={k:W.plain(box.get(k,'')) for k in ('interpret','veröffentlichung','album','label','autor','musik','text')}
         r['box']['album_link']=W.first_link(box.get('album',''))
@@ -48,12 +56,20 @@ def en_info(nr, l):
     t=en_t.get(nr); p=EN.get(t) if t else None
     if not p or p.get('fehlt') or not p.get('wikitext'): return None
     wt=p['wikitext']; r={'titel':p['titel'],'url':p['url']}
-    best=None; others=[]
+    best=None; others=[]; cand=[]
+    y=chart_jahr(l)
     for s,b in W.find_templates(wt,'Infobox song|Infobox single'):
         n,named,pos=W.split_params(b)
         a=W.plain(named.get('artist',''))
         others.append(a)
-        if best is None and artmatch(l['interpret'], a): best=(s,named,b)
+        if artmatch(l['interpret'], a): cand.append((s,named,b))
+    for c in cand:
+        ry=W.year(W.plain(c[1].get('released','')))
+        if y and ry and ry>=y-3: best=c; break
+    if best is None and cand: best=cand[0]
+    if best is not None and y:
+        ry=W.year(W.plain(best[1].get('released','')))
+        r['jahr_abweichung']= (ry is not None and ry < y-3)
     if best:
         s,named,b=best
         r['box']={k:W.plain(named.get(k,'')) for k in ('type','artist','album','ep','released','label','b-side','writer','recorded')}

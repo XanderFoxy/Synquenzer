@@ -12,6 +12,7 @@ Snack 34-35: kino-popcorn, cookies-gefrierfach
 - Ordner bau-lieblinge angelegt
 - Recherche Runde 1 fertig -> bau-lieblinge/quellen-notizen.md (Waffeln, Smash, Pommes/Acrylamid, Geflügel, Wings, Bubble Tea BfR, Popcorn, Churros, Döner-Preis, Frappé, Milchschaum, Instantnudeln-Salz, Käsesoße, Mozzarella, Shake, Gerätepreise, Big Mac 5,99–8,39, Croffle, Dosen-Donuts, Popcornmais, Pizzateig)
 - Inhalte aller 35 Kniffe im Kopf entworfen (Top 3: bubble-waffle-eisen, smash-burger, kino-popcorn)
+- teil1.json fertig (7 Kniffe: 1-7)
 ## Nächster Schritt
-- 4 Restsuchen (Burgersoße Ketten-Koch-Video, DGE Salz-URL, BfR rohes Mehl, Popcorn Kleinkinder)
+- Restsuchen erledigt
 - dann Bausteine bau-lieblinge/teil1.py..teil5.py (je 7 Kniffe) -> teilN.json, dann zusammenfügen

@@ -333,14 +333,14 @@
   "nr": 7
  },
  {
-  "de": null,
+  "de": "Beinhart",
   "en": null,
   "en_box": null,
   "de_box": null,
   "en_vorlage": null,
   "yt": null,
   "de_charts": [],
-  "de_url": null,
+  "de_url": "https://de.wikipedia.org/wiki/Beinhart",
   "en_url": null,
   "nr": 8
  },
@@ -1082,21 +1082,21 @@
  },
  {
   "de": "I Will Always Love You",
-  "en": "I Will Always Love You",
-  "en_box": null,
-  "de_box": null,
-  "en_vorlage": {
-   "pos": 251,
+  "en": "I Will Always Love You (Whitney Houston recording)",
+  "en_box": {
+   "pos": 76,
    "name": "I Will Always Love You",
-   "artist": "Dolly Parton",
-   "album": "Jolene",
-   "album_link": "Jolene (album)",
-   "released": "March 1974",
-   "label": "RCA Victor",
+   "artist": "Whitney Houston",
+   "album": "The Bodyguard: Original Soundtrack Album",
+   "album_link": "The Bodyguard (soundtrack)",
+   "released": "1992-11-2",
+   "label": "Arista",
    "typ": "single",
-   "bseite": "\"Lonely Comin' Down\""
+   "bseite": "\"Jesus Loves Me\" / \"Do You Hear What I Hear?\""
   },
-  "yt": null,
+  "de_box": null,
+  "en_vorlage": null,
+  "yt": "I6UNMgQayhs",
   "de_charts": [
    {
     "platz": "1",
@@ -1116,7 +1116,7 @@
    }
   ],
   "de_url": "https://de.wikipedia.org/wiki/I_Will_Always_Love_You",
-  "en_url": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You",
+  "en_url": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You_(Whitney_Houston_recording)",
   "de_vorlage": {
    "pos": 0,
    "name": "I Will Always Love You",
@@ -2588,7 +2588,7 @@
   "nr": 53
  },
  {
-  "de": null,
+  "de": "Spaceman",
   "en": "Spaceman (Babylon Zoo song)",
   "en_box": {
    "pos": 121,
@@ -2605,7 +2605,7 @@
   "en_vorlage": null,
   "yt": null,
   "de_charts": [],
-  "de_url": null,
+  "de_url": "https://de.wikipedia.org/wiki/Spaceman",
   "en_url": "https://en.wikipedia.org/wiki/Spaceman_(Babylon_Zoo_song)",
   "nr": 54
  },
@@ -3426,17 +3426,17 @@
  },
  {
   "de": "Candle in the Wind",
-  "en": "Candle in the Wind",
+  "en": "Candle in the Wind 1997",
   "en_box": {
-   "pos": 228,
-   "name": "Candle in the Wind",
+   "pos": 262,
+   "name": "Candle in the Wind 1997",
    "artist": "Elton John",
-   "album": "Goodbye Yellow Brick Road",
-   "album_link": "Goodbye Yellow Brick Road",
-   "released": "1974-02-22",
-   "label": "MCA / DJM",
+   "album": "",
+   "album_link": null,
+   "released": "1997-09-13",
+   "label": "Rocket / A&M",
    "typ": "single",
-   "bseite": "Bennie and the Jets"
+   "bseite": "You Can Make History (Young Again)"
   },
   "de_box": {
    "pos": 0,
@@ -3449,7 +3449,7 @@
    "typ": ""
   },
   "en_vorlage": null,
-  "yt": "MYU3F8uUGiw",
+  "yt": "sxb0GeS4gL8",
   "de_charts": [
    {
     "platz": "55",
@@ -3485,7 +3485,7 @@
    }
   ],
   "de_url": "https://de.wikipedia.org/wiki/Candle_in_the_Wind",
-  "en_url": "https://en.wikipedia.org/wiki/Candle_in_the_Wind",
+  "en_url": "https://en.wikipedia.org/wiki/Candle_in_the_Wind_1997",
   "nr": 73
  },
  {
@@ -3545,15 +3545,51 @@
   "nr": 74
  },
  {
-  "de": null,
-  "en": null,
-  "en_box": null,
-  "de_box": null,
+  "de": "It’s Like That (Run-D.M.C.-Lied)",
+  "en": "It's Like That (Run-D.M.C. song)",
+  "en_box": {
+   "pos": 85,
+   "name": "It's Like That",
+   "artist": "Run-D.M.C.",
+   "album": "Run-D.M.C.",
+   "album_link": "Run-D.M.C. (album)",
+   "released": "August 10, 1983",
+   "label": "Profile",
+   "typ": "single",
+   "bseite": "Sucker M.C.'s"
+  },
+  "de_box": {
+   "pos": 0,
+   "name": "It’s Like That",
+   "artist": "Run-D.M.C.",
+   "album": "Run-D.M.C.",
+   "album_link": null,
+   "released": "12. März 1983",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "de_charts": [
+   {
+    "platz": "1",
+    "wochen": "27",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-3579",
+    "titel": "Run-D.M.C. vs. Jason Nevins – It’s Like That",
+    "passt": 1
+   },
+   {
+    "platz": "6",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Top 100 Single-Jahrescharts 1998",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/It%E2%80%99s_Like_That_(Run-D.M.C.-Lied)",
+  "en_url": "https://en.wikipedia.org/wiki/It%27s_Like_That_(Run-D.M.C._song)",
   "nr": 75
  },
  {
@@ -4332,15 +4368,58 @@
   "nr": 91
  },
  {
-  "de": null,
+  "de": "So bist du",
   "en": null,
   "en_box": null,
   "de_box": null,
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "1",
+    "wochen": "43",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-586",
+    "titel": "Peter Maffay – So bist du Chartplatzierung Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "1",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1979",
+    "titel": "Jahrescharts  in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "1",
+    "wochen": "18",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-4024",
+    "titel": "Oli P. – So bist du (und wenn du gehst …) Chartplatzierung Deutschland",
+    "passt": 1
+   },
+   {
+    "platz": "6",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1999",
+    "titel": "Jahrescharts  in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/So_bist_du",
   "en_url": null,
+  "de_vorlage": {
+   "pos": 0,
+   "name": "So bist du",
+   "artist": "Peter Maffay",
+   "album": "Steppenwolf",
+   "album_link": "Steppenwolf (Peter-Maffay-Album)",
+   "released": "März 1979",
+   "label": "",
+   "typ": ""
+  },
   "nr": 92
  },
  {
@@ -4692,7 +4771,7 @@
   "nr": 99
  },
  {
-  "de": null,
+  "de": "Black Velvet (Lied)",
   "en": "Black Velvet (song)",
   "en_box": {
    "pos": 129,
@@ -4705,11 +4784,37 @@
    "typ": "single",
    "bseite": "If You Want To"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Black Velvet",
+   "artist": "Alannah Myles",
+   "album": "Alannah Myles",
+   "album_link": null,
+   "released": "28. März 1989 (Album) / Juli 1989 (Single)",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "27",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2109",
+    "titel": "Alannah Myles – Black Velvet",
+    "passt": 1
+   },
+   {
+    "platz": "11",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990",
+    "titel": "Jahrescharts 1990 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Black_Velvet_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Black_Velvet_(song)",
   "nr": 100
  },
@@ -4736,7 +4841,7 @@
   "nr": 101
  },
  {
-  "de": null,
+  "de": "All Around the World",
   "en": "All Around the World (Lisa Stansfield song)",
   "en_box": {
    "pos": 85,
@@ -4749,11 +4854,37 @@
    "typ": "single",
    "bseite": "\"Wake Up Baby\" / \"The Way You Want It\""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "All Around the World",
+   "artist": "Lisa Stansfield",
+   "album": "Affection",
+   "album_link": "Affection",
+   "released": "16. Oktober 1989",
+   "label": "Arista Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "JVuuatjHGnY",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "28",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2048",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "13",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990",
+    "titel": "Jahrescharts 1990 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/All_Around_the_World",
   "en_url": "https://en.wikipedia.org/wiki/All_Around_the_World_(Lisa_Stansfield_song)",
   "nr": 102
  },
@@ -4780,7 +4911,7 @@
   "nr": 103
  },
  {
-  "de": null,
+  "de": "It Must Have Been Love",
   "en": "It Must Have Been Love",
   "en_box": {
    "pos": 143,
@@ -4793,28 +4924,80 @@
    "typ": "single",
    "bseite": "Turn to Me"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "It Must Have Been Love / (Christmas for the Broken Hearted)",
+   "artist": "Roxette",
+   "album": "Pretty Woman Soundtrack",
+   "album_link": "Pretty Woman",
+   "released": "23. November 1987 / 20. Mai 1990 (Wiederveröffentlichung)",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "36",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2131",
+    "titel": "Roxette – It Must have Been Love Chartplatzierung Deutschland",
+    "passt": 1
+   },
+   {
+    "platz": "15",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990",
+    "titel": "Jahrescharts 1990 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/It_Must_Have_Been_Love",
   "en_url": "https://en.wikipedia.org/wiki/It_Must_Have_Been_Love",
   "nr": 104
  },
  {
-  "de": null,
+  "de": "Herzilein",
   "en": null,
   "en_box": null,
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Herzilein",
+   "artist": "Wildecker Herzbuben",
+   "album": "Herzilein",
+   "album_link": null,
+   "released": "1990",
+   "label": "Hansa Musik Produktion",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "9",
+    "wochen": "41",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-16165",
+    "titel": "Die Wildecker Herzbuben – Herzilein",
+    "passt": 1
+   },
+   {
+    "platz": "16",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990",
+    "titel": "Top 100 Single-Jahrescharts: 1990",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Herzilein",
   "en_url": null,
   "nr": 105
  },
  {
-  "de": null,
+  "de": "U Can’t Touch This",
   "en": "U Can't Touch This",
   "en_box": {
    "pos": 293,
@@ -4827,11 +5010,37 @@
    "typ": "single",
    "bseite": "Dancin' Machine"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "U Can’t Touch This",
+   "artist": "MC Hammer",
+   "album": "Please Hammer, Don’t Hurt ’Em",
+   "album_link": "Please Hammer, Don’t Hurt ’Em",
+   "released": "13. Januar 1990",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "otCpCn0l4Wo",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "25",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "U+Can%27t+Touch+This&cat=s AT] [https://hitparade.ch/song/MC-Hammer/U-Can't-Touch-This-2141 CH] [https://www.billboard.com/artist/mc-hammer/chart-history/ US] [https://www.officialcharts.com/songs/mc-hammer-u-cant-touch-this/ UK]</ref>",
+    "passt": 1
+   },
+   {
+    "platz": "17",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/U_Can%E2%80%99t_Touch_This",
   "en_url": "https://en.wikipedia.org/wiki/U_Can%27t_Touch_This",
   "nr": 106
  },
@@ -4848,7 +5057,7 @@
   "nr": 107
  },
  {
-  "de": null,
+  "de": "Vogue (Lied)",
   "en": "Vogue (song)",
   "en_box": {
    "pos": 187,
@@ -4861,11 +5070,37 @@
    "typ": "single",
    "bseite": "Keep It Together"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Vogue",
+   "artist": "Madonna",
+   "album": "I’m Breathless",
+   "album_link": "I’m Breathless",
+   "released": "20. März 1990",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "GuJQSAiODqI",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "23",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2101",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "19",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1990",
+    "titel": "Jahrescharts 1990 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Vogue_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Vogue_(song)",
   "nr": 108
  },
@@ -5008,7 +5243,7 @@
   "nr": 114
  },
  {
-  "de": null,
+  "de": "Crazy (Seal-Lied)",
   "en": "Crazy (Seal song)",
   "en_box": {
    "pos": 112,
@@ -5021,11 +5256,37 @@
    "typ": "single",
    "bseite": "\"Sparkle\" / \"Krazy\""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Crazy",
+   "artist": "Seal",
+   "album": "Seal",
+   "album_link": null,
+   "released": "26. November 1990",
+   "label": "ZTT",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "25",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2229",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "13",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1991",
+    "titel": "Jahrescharts 1991 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Crazy_(Seal-Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Crazy_(Seal_song)",
   "nr": 115
  },
@@ -5120,9 +5381,7 @@
  {
   "de": null,
   "en": "Sailing on the Seven Seas",
-  "en_box": null,
-  "de_box": null,
-  "en_vorlage": {
+  "en_box": {
    "pos": 144,
    "name": "Sailing on the Seven Seas",
    "artist": "Orchestral Manoeuvres in the Dark",
@@ -5133,7 +5392,9 @@
    "typ": "single",
    "bseite": "\"Burning\" / \"Floating on the Seven Seas\" / \"Sugar Tax\" / \"Dancing on the Seven Seas\" / \"Big Town\""
   },
-  "yt": null,
+  "de_box": null,
+  "en_vorlage": null,
+  "yt": "lMST3H69-Os",
   "de_charts": [],
   "de_url": null,
   "en_url": "https://en.wikipedia.org/wiki/Sailing_on_the_Seven_Seas",
@@ -5365,19 +5626,55 @@
   "nr": 126
  },
  {
-  "de": null,
-  "en": null,
-  "en_box": null,
-  "de_box": null,
+  "de": "How Do You Do!",
+  "en": "How Do You Do!",
+  "en_box": {
+   "pos": 153,
+   "name": "How Do You Do!",
+   "artist": "Roxette",
+   "album": "Tourism",
+   "album_link": "Tourism (Roxette album)",
+   "released": "1992-7-3",
+   "label": "EMI",
+   "typ": "single",
+   "bseite": ""
+  },
+  "de_box": {
+   "pos": 108,
+   "name": "How Do You Do!",
+   "artist": "Roxette",
+   "album": "Tourism",
+   "album_link": "Tourism",
+   "released": "3. Juli 1992",
+   "label": "EMI Music",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "27",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/details/titel-details-2477",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "11",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1992",
+    "titel": "Jahrescharts 1992 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/How_Do_You_Do!",
+  "en_url": "https://en.wikipedia.org/wiki/How_Do_You_Do!",
   "nr": 127
  },
  {
-  "de": null,
+  "de": "Black or White",
   "en": "Black or White",
   "en_box": {
    "pos": 149,
@@ -5390,16 +5687,50 @@
    "typ": "single",
    "bseite": "Black or White (Instrumental)"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Black or White",
+   "artist": "Michael Jackson",
+   "album": "Dangerous",
+   "album_link": "Dangerous (Album)",
+   "released": "11. November 1991",
+   "label": "Epic Records, Sony Music",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "zb9UND65mto",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "34{{FN|a}}",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   },
+   {
+    "platz": "12",
+    "wochen": null,
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   },
+   {
+    "platz": "81",
+    "wochen": "1",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Black_or_White",
   "en_url": "https://en.wikipedia.org/wiki/Black_or_White",
   "nr": 128
  },
  {
-  "de": null,
+  "de": "November Rain",
   "en": "November Rain",
   "en_box": {
    "pos": 295,
@@ -5412,11 +5743,37 @@
    "typ": "single",
    "bseite": "\"Sweet Child o' Mine\" (LP version)"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "November Rain",
+   "artist": "Guns N’ Roses",
+   "album": "Use Your Illusion I",
+   "album_link": "Use Your Illusion",
+   "released": "17. September 1991 (Album) / 24. Februar 1992 (Single)",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "8SbUC-UaAxE",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "9",
+    "wochen": "51",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2424",
+    "titel": "Guns N’ Roses – November Rain Chartplatzierung Deutschland",
+    "passt": 1
+   },
+   {
+    "platz": "13",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1992",
+    "titel": "Jahrescharts 1992 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/November_Rain",
   "en_url": "https://en.wikipedia.org/wiki/November_Rain",
   "nr": 129
  },
@@ -5465,7 +5822,7 @@
   "nr": 131
  },
  {
-  "de": null,
+  "de": "Smells Like Teen Spirit",
   "en": "Smells Like Teen Spirit",
   "en_box": {
    "pos": 371,
@@ -5478,16 +5835,42 @@
    "typ": "single",
    "bseite": "\"Drain You\" (UK only) / \"Even in His Youth\" / \"Aneurysm\""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "album": "Nevermind",
+   "album_link": "Nevermind",
+   "released": "10. September 1991",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "hTWKbfoikeg",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "40",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2389",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "17",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1992",
+    "titel": "Jahrescharts 1992 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
   "en_url": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
   "nr": 132
  },
  {
-  "de": null,
+  "de": "Jump (Kris-Kross-Lied)",
   "en": "Jump (Kris Kross song)",
   "en_box": {
    "pos": 82,
@@ -5500,16 +5883,42 @@
    "typ": "single",
    "bseite": "Lil' Boys in Da Hood"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Jump",
+   "artist": "Kris Kross",
+   "album": "Totally Krossed Out",
+   "album_link": null,
+   "released": "6. Februar 1992",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "010KyIQjkTk",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "20",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2451",
+    "titel": "Kris Kross – Jump",
+    "passt": 1
+   },
+   {
+    "platz": "18",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1992",
+    "titel": "Top 100 Single-Jahrescharts 1992",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Jump_(Kris-Kross-Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Jump_(Kris_Kross_song)",
   "nr": 133
  },
  {
-  "de": null,
+  "de": "Stay (Shakespears-Sister-Lied)",
   "en": "Stay (Shakespears Sister song)",
   "en_box": {
    "pos": 133,
@@ -5522,11 +5931,37 @@
    "typ": "single",
    "bseite": "The Trouble with Andre"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Stay",
+   "artist": "Shakespears Sister",
+   "album": "Hormonally Yours",
+   "album_link": null,
+   "released": "13. Januar 1992",
+   "label": "London Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "YCYaALgW80c",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "28",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2412",
+    "titel": "Shakespears Sister – Stay",
+    "passt": 1
+   },
+   {
+    "platz": "19",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-2022",
+    "titel": "Top 100 Single-Jahrescharts: 2022",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Stay_(Shakespears-Sister-Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Stay_(Shakespears_Sister_song)",
   "nr": 134
  },
@@ -5818,7 +6253,7 @@
   "nr": 140
  },
  {
-  "de": null,
+  "de": "Life (Lied)",
   "en": "Life (Haddaway song)",
   "en_box": {
    "pos": 83,
@@ -5831,16 +6266,42 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Life",
+   "artist": "Haddaway",
+   "album": "The Album",
+   "album_link": null,
+   "released": "1. Mai 1993 (Album) / 30. Juli 1993 (Single)",
+   "label": "Coconut Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "xyaGQPjXGyE",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "25",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2653",
+    "titel": "Haddaway – Life",
+    "passt": 1
+   },
+   {
+    "platz": "11",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1993",
+    "titel": "Top 100 Single-Jahrescharts",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Life_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Life_(Haddaway_song)",
   "nr": 141
  },
  {
-  "de": null,
+  "de": "Wheel of Fortune (Lied)",
   "en": "Wheel of Fortune (Ace of Base song)",
   "en_box": {
    "pos": 82,
@@ -5853,11 +6314,37 @@
    "typ": "single",
    "bseite": "My Mind"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Wheel of Fortune",
+   "artist": "Ace of Base",
+   "album": "Happy Nation / The Sign",
+   "album_link": "Happy Nation",
+   "released": "1992",
+   "label": "Mega Records, Metronome Records (1993), Playground Music (2009)",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "qoybSNHMtMY",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "26",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2621",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "13",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1993",
+    "titel": "Jahrescharts 1993 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Wheel_of_Fortune_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(Ace_of_Base_song)",
   "nr": 142
  },
@@ -5906,7 +6393,7 @@
   "nr": 144
  },
  {
-  "de": null,
+  "de": "Runaway Train (Soul-Asylum-Lied)",
   "en": "Runaway Train (Soul Asylum song)",
   "en_box": {
    "pos": 123,
@@ -5919,11 +6406,37 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Runaway Train",
+   "artist": "Soul Asylum",
+   "album": "Grave Dancers Union",
+   "album_link": "Grave Dancers Union",
+   "released": "6. Oktober 1992 (Album) / 1. Juni 1993 (Single)",
+   "label": "Columbia Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "NRtvqT_wMeY",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "34",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2662",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "18",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1993",
+    "titel": "Jahrescharts 1993 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Runaway_Train_(Soul-Asylum-Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Runaway_Train_(Soul_Asylum_song)",
   "nr": 145
  },
@@ -6139,19 +6652,55 @@
   "nr": 151
  },
  {
-  "de": null,
-  "en": null,
-  "en_box": null,
-  "de_box": null,
+  "de": "Mädchen (Lied)",
+  "en": "Mädchen (song)",
+  "en_box": {
+   "pos": 184,
+   "name": "Mädchen",
+   "artist": "Lucilectric",
+   "album": "Mädchen",
+   "album_link": "Mädchen (album)",
+   "released": "1993",
+   "label": "Sing Sing / BMG Ariola",
+   "typ": "single",
+   "bseite": "Nur wer im heute lebt"
+  },
+  "de_box": {
+   "pos": 0,
+   "name": "Mädchen",
+   "artist": "Lucilectric",
+   "album": "Mädchen",
+   "album_link": "Mädchen (Album)",
+   "released": "1993",
+   "label": "Sing Sing Records",
+   "typ": ""
+  },
   "en_vorlage": null,
-  "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "yt": "lBr9DwULgnQ",
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "23",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2799",
+    "titel": "Lucilectric – Mädchen",
+    "passt": 1
+   },
+   {
+    "platz": "14",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1994",
+    "titel": "Top 100 Single-Jahrescharts: 1994",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/M%C3%A4dchen_(Lied)",
+  "en_url": "https://en.wikipedia.org/wiki/M%C3%A4dchen_(song)",
   "nr": 152
  },
  {
-  "de": null,
+  "de": "7 Seconds (Lied)",
   "en": "7 Seconds (song)",
   "en_box": {
    "pos": 129,
@@ -6164,11 +6713,37 @@
    "typ": "single",
    "bseite": "Mame Bamba"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "7 Seconds",
+   "artist": "Youssou N’Dour & Neneh Cherry",
+   "album": "The Guide (Wommat) • Man",
+   "album_link": null,
+   "released": "7. Juni 1994",
+   "label": "Columbia Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "wqCpjFMvz-k",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "34",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-2816",
+    "titel": "Youssou N’Dour & Neneh Cherry – 7 Seconds",
+    "passt": 1
+   },
+   {
+    "platz": "15",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1994",
+    "titel": "Top 100 Single-Jahrescharts: 1994",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/7_Seconds_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/7_Seconds_(song)",
   "nr": 153
  },
@@ -6195,7 +6770,7 @@
   "nr": 154
  },
  {
-  "de": null,
+  "de": "I Like to Move It",
   "en": "I Like to Move It",
   "en_box": {
    "pos": 85,
@@ -6208,11 +6783,37 @@
    "typ": "single",
    "bseite": "Toety"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "I Like to Move It",
+   "artist": "Reel 2 Real feat. The Mad Stuntman",
+   "album": "Move It!",
+   "album_link": null,
+   "released": "1993",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "vuo8kD5zF5I",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "21",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2789",
+    "titel": "Reel 2 Real – I Like to Move It",
+    "passt": 0.5
+   },
+   {
+    "platz": "19",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1994",
+    "titel": "Top 100 Single-Jahrescharts 1994",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/I_Like_to_Move_It",
   "en_url": "https://en.wikipedia.org/wiki/I_Like_to_Move_It",
   "nr": 155
  },
@@ -6374,7 +6975,7 @@
   "nr": 159
  },
  {
-  "de": null,
+  "de": "Old Pop in an Oak",
   "en": "Old Pop in an Oak",
   "en_box": {
    "pos": 80,
@@ -6387,28 +6988,99 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Old Pop in an Oak",
+   "artist": "Rednex",
+   "album": "Sex & Violins",
+   "album_link": "Sex & Violins",
+   "released": "17. November 1994",
+   "label": "Jive Records, Zomba",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "_YuJZzuHDf8",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "20",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-2922",
+    "titel": "Rednex – Old Pop in an Oak Chartplatzierung Deutschland",
+    "passt": 1
+   },
+   {
+    "platz": "16",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1995",
+    "titel": "Jahrescharts 1995 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Old_Pop_in_an_Oak",
   "en_url": "https://en.wikipedia.org/wiki/Old_Pop_in_an_Oak",
   "nr": 160
  },
  {
-  "de": null,
-  "en": null,
+  "de": "Computerliebe (Die Module spielen verrückt)",
+  "en": "Computerliebe (Die Module spielen verrückt)",
   "en_box": null,
   "de_box": null,
-  "en_vorlage": null,
+  "en_vorlage": {
+   "pos": 149,
+   "name": "Computerliebe (Die Module spielen verrückt)",
+   "artist": "Paso Doble",
+   "album": "Fantasie",
+   "album_link": null,
+   "released": "1984",
+   "label": "WEA",
+   "typ": "",
+   "bseite": ""
+  },
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "de_charts": [
+   {
+    "platz": "15",
+    "wochen": "17",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-7343",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "3",
+    "wochen": "23",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-3015",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "27",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1995",
+    "titel": "Jahrescharts 1995 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Computerliebe_(Die_Module_spielen_verr%C3%BCckt)",
+  "en_url": "https://en.wikipedia.org/wiki/Computerliebe_(Die_Module_spielen_verr%C3%BCckt)",
+  "de_vorlage": {
+   "pos": 94,
+   "name": "Computerliebe (Die Module spielen verrückt)",
+   "artist": "Paso Doble",
+   "album": "Fantasie",
+   "album_link": null,
+   "released": "1984",
+   "label": "WEA",
+   "typ": ""
+  },
   "nr": 161
  },
  {
-  "de": null,
+  "de": "Self Esteem (Lied)",
   "en": "Self Esteem (song)",
   "en_box": {
    "pos": 86,
@@ -6421,16 +7093,42 @@
    "typ": "single",
    "bseite": "\"Burn It Up\" / \"Jennifer Lost the War\""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Self Esteem",
+   "artist": "The Offspring",
+   "album": "Smash",
+   "album_link": "Smash (The-Offspring-Album)",
+   "released": "8. April 1994 (Album) / 22. Dezember 1994 (Single)",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "Abrn8aVQ76Q",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "28",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "Self+Esteem&cat=s AT] [https://www.officialcharts.com/songs/offspring-self-esteem/ UK]</ref>",
+    "passt": 1.0
+   },
+   {
+    "platz": "18",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Self_Esteem_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Self_Esteem_(song)",
   "nr": 162
  },
  {
-  "de": null,
+  "de": "Adiemus",
   "en": "Adiemus (song)",
   "en_box": {
    "pos": 83,
@@ -6447,7 +7145,7 @@
   "en_vorlage": null,
   "yt": "C_wZ9ZBeRAo",
   "de_charts": [],
-  "de_url": null,
+  "de_url": "https://de.wikipedia.org/wiki/Adiemus",
   "en_url": "https://en.wikipedia.org/wiki/Adiemus_(song)",
   "nr": 163
  },
@@ -6613,53 +7311,115 @@
   "nr": 166
  },
  {
-  "de": null,
+  "de": "Ich find’ dich scheiße",
   "en": null,
   "en_box": null,
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Ich find’ dich scheiße",
+   "artist": "Tic Tac Toe",
+   "album": "Tic Tac Toe",
+   "album_link": "Tic Tac Toe (Album)",
+   "released": "6. November 1995",
+   "label": "RCA Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "22",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-3147",
+    "titel": "Tic Tac Toe – Ich find’ dich scheiße",
+    "passt": 1
+   },
+   {
+    "platz": "15",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1996",
+    "titel": "Top 100 Single-Jahrescharts: 1996",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Ich_find%E2%80%99_dich_schei%C3%9Fe",
   "en_url": null,
   "nr": 167
  },
  {
-  "de": null,
-  "en": null,
-  "en_box": null,
-  "de_box": null,
+  "de": "Captain Jack (Lied)",
+  "en": "Captain Jack (Captain Jack song)",
+  "en_box": {
+   "pos": 82,
+   "name": "Captain Jack",
+   "artist": "Captain Jack",
+   "album": "The Mission",
+   "album_link": "The Mission (Captain Jack album)",
+   "released": "1995-7-27",
+   "label": "CDL – Cologne Dance Label",
+   "typ": "single",
+   "bseite": ""
+  },
+  "de_box": {
+   "pos": 0,
+   "name": "Captain Jack",
+   "artist": "Captain Jack",
+   "album": "The Mission",
+   "album_link": null,
+   "released": "27. Juli 1995",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
-  "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "yt": "0Bb_w7nOBwg",
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "23",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "Captain+Jack&cat=s AT] [https://hitparade.ch/song/Captain-Jack/Captain-Jack-3150 CH] [https://www.officialcharts.com/songs/captain-jack-captain-jack/ UK]</ref>",
+    "passt": 1
+   },
+   {
+    "platz": "17",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Captain_Jack_(Lied)",
+  "en_url": "https://en.wikipedia.org/wiki/Captain_Jack_(Captain_Jack_song)",
   "nr": 168
  },
  {
   "de": null,
-  "en": "One Week (song)",
+  "en": "Seven Days and One Week",
   "en_box": null,
   "de_box": null,
   "en_vorlage": {
-   "pos": 91,
-   "name": "One Week",
-   "artist": "Barenaked Ladies",
-   "album": "Stunt",
-   "album_link": "Stunt (album)",
-   "released": "1998-9-15",
-   "label": "Reprise",
+   "pos": 35,
+   "name": "Seven Days and One Week",
+   "artist": "B.B.E.",
+   "album": "Games",
+   "album_link": null,
+   "released": "9 July 1996",
+   "label": "Triangle",
    "typ": "single",
-   "bseite": "\"When You Dream\""
+   "bseite": "Hypnose"
   },
   "yt": null,
   "de_charts": [],
   "de_url": null,
-  "en_url": "https://en.wikipedia.org/wiki/One_Week_(song)",
+  "en_url": "https://en.wikipedia.org/wiki/Seven_Days_and_One_Week",
   "nr": 169
  },
  {
-  "de": null,
+  "de": "We’ve Got It Goin’ On",
   "en": "We've Got It Goin' On",
   "en_box": {
    "pos": 171,
@@ -6672,11 +7432,37 @@
    "typ": "single",
    "bseite": "\"Album Medley\" / \"Tell Me That I'm Dreaming\""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "We’ve Got It Goin’ On",
+   "artist": "Backstreet Boys",
+   "album": "Backstreet Boys",
+   "album_link": "Backstreet Boys (Album)",
+   "released": "11. September 1995",
+   "label": "Jive Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "kHBXPoJhnHQ",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "29",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-3144",
+    "titel": "Backstreet Boys – We’ve Got It Goin’ On",
+    "passt": 1
+   },
+   {
+    "platz": "20",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1996",
+    "titel": "Top 100 Single-Jahrescharts: 1996",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/We%E2%80%99ve_Got_It_Goin%E2%80%99_On",
   "en_url": "https://en.wikipedia.org/wiki/We%27ve_Got_It_Goin%27_On",
   "nr": 170
  },
@@ -6777,7 +7563,7 @@
   "nr": 172
  },
  {
-  "de": null,
+  "de": "Engel (Rammstein-Lied)",
   "en": "Engel (song)",
   "en_box": {
    "pos": 167,
@@ -6790,28 +7576,88 @@
    "typ": "single",
    "bseite": "\"Sehnsucht\"|\"Rammstein\"|\"Feuerräder\"|\"Wilder Wein\""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Engel",
+   "artist": "Rammstein",
+   "album": "Sehnsucht",
+   "album_link": "Sehnsucht (Album)",
+   "released": "28. März 1997",
+   "label": "Motor Music",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "x2rQzv8OWEY",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "25",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   },
+   {
+    "platz": "11",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1997",
+    "titel": "Top 100 Single-Jahrescharts 1997",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Engel_(Rammstein-Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Engel_(song)",
   "nr": 173
  },
  {
-  "de": null,
+  "de": "Die längste Single der Welt",
   "en": null,
   "en_box": null,
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Die längste Single der Welt",
+   "artist": "Wolfgang Petry",
+   "album": "–",
+   "album_link": null,
+   "released": "11. November 1996",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "7",
+    "wochen": "83",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-7088",
+    "titel": "Wolfgang Petry – Die längste Single der Welt",
+    "passt": 1
+   },
+   {
+    "platz": "12",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1997",
+    "titel": "Top 100 Single-Jahrescharts: 1997",
+    "passt": 0.0
+   },
+   {
+    "platz": "39",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Top 100 Single-Jahrescharts: 1998",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Die_l%C3%A4ngste_Single_der_Welt",
   "en_url": null,
   "nr": 174
  },
  {
-  "de": null,
+  "de": "Un-Break My Heart",
   "en": "Un-Break My Heart",
   "en_box": {
    "pos": 179,
@@ -6824,16 +7670,42 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Un-Break My Heart",
+   "artist": "Toni Braxton",
+   "album": "Secrets",
+   "album_link": null,
+   "released": "18. Juni 1996 (Album) / 7. Oktober 1996 (Single)",
+   "label": "LaFace Records, Arista Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "31",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-3350",
+    "titel": "Toni Braxton – Un-Break My Heart",
+    "passt": 1
+   },
+   {
+    "platz": "13",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1997",
+    "titel": "Top 100 Single-Jahrescharts: 1997",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Un-Break_My_Heart",
   "en_url": "https://en.wikipedia.org/wiki/Un-Break_My_Heart",
   "nr": 175
  },
  {
-  "de": null,
+  "de": "I Believe I Can Fly",
   "en": "I Believe I Can Fly",
   "en_box": {
    "pos": 46,
@@ -6846,11 +7718,37 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "I Believe I Can Fly",
+   "artist": "R. Kelly",
+   "album": "R. / Space-Jam (O.S.T.)",
+   "album_link": "R.",
+   "released": "26. November 1996",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "26",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "I+Believe+I+Can+Fly&cat=s AT] [https://hitparade.ch/song/R.-Kelly/I-Believe-I-Can-Fly-3396 CH] [https://www.billboard.com/artist/r-kelly/chart-history/ US] [https://www.officialcharts.com/songs/r-kelly-i-believe-i-can-fly/ UK]</ref>",
+    "passt": 1
+   },
+   {
+    "platz": "14",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/I_Believe_I_Can_Fly",
   "en_url": "https://en.wikipedia.org/wiki/I_Believe_I_Can_Fly",
   "nr": 176
  },
@@ -6921,14 +7819,48 @@
   "nr": 179
  },
  {
-  "de": null,
+  "de": "Rescue Me (Bell-Book-&-Candle-Lied)",
   "en": null,
   "en_box": null,
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Rescue Me",
+   "artist": "Bell Book & Candle",
+   "album": "Read My Sign",
+   "album_link": null,
+   "released": "9. Juni 1997",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "32",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-3547",
+    "titel": "Bell Book & Candle – Rescue Me",
+    "passt": 1
+   },
+   {
+    "platz": "20",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1997",
+    "titel": "Top 100 Single-Jahrescharts 1997",
+    "passt": 0.0
+   },
+   {
+    "platz": "64",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Top 100 Single-Jahrescharts 1998",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Rescue_Me_(Bell-Book-%26-Candle-Lied)",
   "en_url": null,
   "nr": 180
  },
@@ -7178,7 +8110,7 @@
   "nr": 185
  },
  {
-  "de": null,
+  "de": "Frozen (Lied)",
   "en": "Frozen (Madonna song)",
   "en_box": {
    "pos": 95,
@@ -7191,16 +8123,42 @@
    "typ": "single",
    "bseite": "Shanti / Ashtangi"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Frozen",
+   "artist": "Madonna",
+   "album": "Ray of Light",
+   "album_link": "Ray of Light",
+   "released": "16. Februar 1998",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "20",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   },
+   {
+    "platz": "12",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Frozen_(Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Frozen_(Madonna_song)",
   "nr": 186
  },
  {
-  "de": null,
+  "de": "Come with Me",
   "en": "Come with Me (Puff Daddy song)",
   "en_box": {
    "pos": 140,
@@ -7213,28 +8171,90 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Come with Me",
+   "artist": "Puff Daddy feat. Jimmy Page",
+   "album": "Godzilla: The Album",
+   "album_link": null,
+   "released": "19. Juni 1998",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "MvA26p6wMYc",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "25",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/titel-details-3711",
+    "titel": "Puff Daddy feat. Jimmy Page – Come with Me",
+    "passt": 1
+   },
+   {
+    "platz": "15",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Top 100 Single-Jahrescharts 1998",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Come_with_Me",
   "en_url": "https://en.wikipedia.org/wiki/Come_with_Me_(Puff_Daddy_song)",
   "nr": 187
  },
  {
-  "de": null,
-  "en": null,
-  "en_box": null,
-  "de_box": null,
+  "de": "The Boy Is Mine",
+  "en": "The Boy Is Mine (Brandy and Monica song)",
+  "en_box": {
+   "pos": 246,
+   "name": "The Boy Is Mine",
+   "artist": "Brandy and Monica",
+   "album": "Never Say Never The Boy Is Mine",
+   "album_link": "Never Say Never (Brandy album)",
+   "released": "1998-5-4",
+   "label": "Atlantic",
+   "typ": "single",
+   "bseite": ""
+  },
+  "de_box": {
+   "pos": 0,
+   "name": "The Boy Is Mine",
+   "artist": "Brandy & Monica",
+   "album": "Never Say Never • The Boy Is Mine",
+   "album_link": "Never Say Never (Brandy-Album)",
+   "released": "19. Mai 1998",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
-  "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "yt": "qSIOp_K5GMw",
+  "de_charts": [
+   {
+    "platz": "5",
+    "wochen": "23",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-3709",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "17",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Jahrescharts 1998 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/The_Boy_Is_Mine",
+  "en_url": "https://en.wikipedia.org/wiki/The_Boy_Is_Mine_(Brandy_and_Monica_song)",
   "nr": 188
  },
  {
-  "de": null,
+  "de": "Together Again (Janet-Jackson-Lied)",
   "en": "Together Again (Janet Jackson song)",
   "en_box": {
    "pos": 194,
@@ -7247,16 +8267,42 @@
    "typ": "single",
    "bseite": "\"Got 'til It's Gone\" (Ummah Jay Dee's Revenge mix)"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Together Again",
+   "artist": "Janet Jackson",
+   "album": "The Velvet Rope",
+   "album_link": "The Velvet Rope",
+   "released": "6. Oktober 1997 (Album) / 1. Dezember 1997 (Single)",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "24",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-3590",
+    "titel": "Janet Jackson – Together Again",
+    "passt": 1
+   },
+   {
+    "platz": "18",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Top 100 Single-Jahrescharts: 1998",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Together_Again_(Janet-Jackson-Lied)",
   "en_url": "https://en.wikipedia.org/wiki/Together_Again_(Janet_Jackson_song)",
   "nr": 189
  },
  {
-  "de": null,
+  "de": "Viva Forever",
   "en": "Viva Forever",
   "en_box": {
    "pos": 206,
@@ -7269,34 +8315,50 @@
    "typ": "single",
    "bseite": ""
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 29,
+   "name": "Viva Forever",
+   "artist": "Spice Girls",
+   "album": "Spiceworld",
+   "album_link": "Spiceworld (Album)",
+   "released": "3. November 1997 (Album) / 20. Juli 1998 (Single)",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "3wkuqRFXNvI",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "4",
+    "wochen": "22",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "",
+    "passt": null
+   },
+   {
+    "platz": "19",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-1998",
+    "titel": "Jahrescharts 1998 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Viva_Forever",
   "en_url": "https://en.wikipedia.org/wiki/Viva_Forever",
   "nr": 190
  },
  {
   "de": null,
-  "en": "Cose della vita",
-  "en_box": {
-   "pos": 84,
-   "name": "Cose della vita",
-   "artist": "Eros Ramazzotti",
-   "album": "Tutte storie",
-   "album_link": "Tutte storie",
-   "released": "4 April 1993",
-   "label": "",
-   "typ": "single",
-   "bseite": ""
-  },
+  "en": null,
+  "en_box": null,
   "de_box": null,
   "en_vorlage": null,
   "yt": null,
   "de_charts": [],
   "de_url": null,
-  "en_url": "https://en.wikipedia.org/wiki/Cose_della_vita",
+  "en_url": null,
   "nr": 191
  },
  {
@@ -7490,19 +8552,55 @@
   "nr": 197
  },
  {
-  "de": null,
-  "en": null,
-  "en_box": null,
-  "de_box": null,
+  "de": "Narcotic",
+  "en": "Narcotic (Liquido song)",
+  "en_box": {
+   "pos": 77,
+   "name": "Narcotic",
+   "artist": "Liquido",
+   "album": "Liquido",
+   "album_link": null,
+   "released": "1998-8-31",
+   "label": "Virgin",
+   "typ": "single",
+   "bseite": "Amie"
+  },
+  "de_box": {
+   "pos": 0,
+   "name": "Narcotic",
+   "artist": "Liquido",
+   "album": "Liquido",
+   "album_link": null,
+   "released": "1997 (Demo) / 31. August 1998 (Single)",
+   "label": "Virgin Records",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": null,
-  "de_charts": [],
-  "de_url": null,
-  "en_url": null,
+  "de_charts": [
+   {
+    "platz": "3",
+    "wochen": "31",
+    "jahrescharts": false,
+    "url": "https://www.offiziellecharts.de/charts/titel-details-3811",
+    "titel": "Chartplatzierung in Deutschland",
+    "passt": 0.0
+   },
+   {
+    "platz": "48",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": "https://www.offiziellecharts.de/charts/single-jahr/for-date-20199",
+    "titel": "Jahrescharts 2019 in Deutschland",
+    "passt": 0.0
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Narcotic",
+  "en_url": "https://en.wikipedia.org/wiki/Narcotic_(Liquido_song)",
   "nr": 198
  },
  {
-  "de": null,
+  "de": "Pretty Fly (for a White Guy)",
   "en": "Pretty Fly (For a White Guy)",
   "en_box": {
    "pos": 162,
@@ -7515,11 +8613,37 @@
    "typ": "single",
    "bseite": "\"No Brakes\" / \"All I Want\" (live)"
   },
-  "de_box": null,
+  "de_box": {
+   "pos": 0,
+   "name": "Pretty Fly (for a White Guy)",
+   "artist": "The Offspring",
+   "album": "Americana",
+   "album_link": "Americana (The-Offspring-Album)",
+   "released": "9. November 1998",
+   "label": "",
+   "typ": ""
+  },
   "en_vorlage": null,
   "yt": "QtTR-_Klcq8",
-  "de_charts": [],
-  "de_url": null,
+  "de_charts": [
+   {
+    "platz": "2",
+    "wochen": "20",
+    "jahrescharts": false,
+    "url": null,
+    "titel": "Pretty+Fly+%28For+A+White+Guy%29&cat=s AT] [https://hitparade.ch/song/The-Offspring/Pretty-Fly-(For-A-White-Guy)-3862 CH] [https://www.billboard.com/artist/the-offspring/chart-history/ US] [https://www.officialcharts.com/songs/offspring-pretty-fly-for-a-white-guy/ UK]</ref>",
+    "passt": 1
+   },
+   {
+    "platz": "18",
+    "wochen": null,
+    "jahrescharts": true,
+    "url": null,
+    "titel": "",
+    "passt": null
+   }
+  ],
+  "de_url": "https://de.wikipedia.org/wiki/Pretty_Fly_(for_a_White_Guy)",
   "en_url": "https://en.wikipedia.org/wiki/Pretty_Fly_(For_a_White_Guy)",
   "nr": 199
  },

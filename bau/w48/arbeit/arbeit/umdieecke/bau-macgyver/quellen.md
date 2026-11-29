@@ -54,3 +54,5 @@
 - VZ: geschimmeltes Brot komplett entsorgen; trockenes Brot ist kein Grund zum Wegwerfen https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/brot-und-broetchen-haltbarkeit-und-lagerung-58910
 ## Natron statt Backpulver
 - ~5 g (1 TL) Natron für 500 g Mehl + saure Zutat (Buttermilch, Joghurt, Quark, Essig, Zitrone); zu viel -> bitter/seifig https://utopia.de/ratgeber/backpulver-ersatz-diese-7-zutaten-haben-den-gleichen-effekt/ ; https://www.rewe.de/lexikon/natron/ ; Kuechenfibel Natron-Ersatz https://www.kuechenfibel.de/?p=6378
+## Tee/Eistee
+- BfR: Kräuter-/Früchtetee mit sprudelnd kochendem Wasser, mind. 5 min; danach abkühlen ok; Kaltaufguss riskant https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/ ; Öko-Test Cold Brew Tee https://www.oekotest.de/essen-trinken/Tee-Trend-Cold-Brew-Kraeutertee-nicht-mit-kaltem-Wasser-aufgiessen-_13031_1.html

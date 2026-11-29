@@ -1,0 +1,136 @@
+// Kurze Prüfung aller Fanseiten. Aufruf: node pruefe.js <basis-url> <bilderordner> [thema ...]
+const { chromium } = require('playwright');
+const BASIS = process.argv[2], BILD = process.argv[3];
+const THEMEN = process.argv.slice(4).length ? process.argv.slice(4) : ['garfield', 'alf', 'achtziger'];
+const FORMATE = [[428, 926, 'hoch'], [926, 428, 'quer'], [760, 1000, 'falt']];
+const SUCHE = { garfield: 'Lasagne', alf: 'Tommi Piper', achtziger: 'Knight Rider' };
+const fehler = [];
+function f(t) { fehler.push(t); console.log('FEHLER', t); }
+(async () => {
+  const browser = await chromium.launch();
+  for (const th of THEMEN) {
+    for (const [w, h, name] of FORMATE) {
+      const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, hasTouch: true, isMobile: name !== 'quer' });
+      const page = await ctx.newPage();
+      const konsole = [];
+      page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) konsole.push(m.text()); });
+      page.on('pageerror', e => konsole.push('pageerror ' + e.message));
+      page.on('requestfailed', r => { if (!/wikimedia\.org/.test(r.url())) konsole.push('requestfailed ' + r.url()); });
+      page.on('response', r => { if (r.status() >= 400 && !/wikimedia\.org/.test(r.url())) konsole.push('HTTP ' + r.status() + ' ' + r.url()); });
+      await page.goto(BASIS + th + '/', { waitUntil: 'networkidle' });
+      const ueber = async (wo) => {
+        const o = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
+        if (o[0] > o[1] + 1) f(`${th} ${name} ${wo}: waagrecht zu breit ${o[0]} > ${o[1]}`);
+      };
+      const klein = async (wo) => {
+        const k = await page.evaluate(() => {
+          const out = [];
+          document.querySelectorAll('a, button, summary, input').forEach(e => {
+            const r = e.getBoundingClientRect();
+            if (!r.width || !r.height) return;
+            if (e.closest('figcaption, details.quellen ul, .quellen-liste, .unsichtbar')) return;
+            if (r.height < 43.5 || r.width < 43.5) out.push((e.className || e.tagName) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height) + ' ' + (e.textContent || '').trim().slice(0, 20));
+          });
+          return out;
+        });
+        if (k.length) f(`${th} ${name} ${wo}: kleine Tippflächen ${k.slice(0, 5).join(' | ')} (${k.length})`);
+      };
+      await ueber('start'); await klein('start');
+      await page.screenshot({ path: `${BILD}/${th}-${name}-start.png` });
+      await page.click('[data-act="wk"]');
+      const kacheln = await page.$$eval('.kachel', a => a.map(x => x.getAttribute('href')));
+      if (kacheln.length < 2) f(`${th}: zu wenige Kacheln`);
+      for (const [i, k] of kacheln.entries()) {
+        await page.evaluate(hh => { location.hash = hh; }, k);
+        await page.waitForFunction(() => !document.getElementById('laedt'), null, { timeout: 5000 }).catch(() => f(`${th} ${name}: ${k} lädt nicht`));
+        const bl = await page.$$eval('main .block', x => x.length);
+        if (!bl) f(`${th} ${name}: ${k} leer`);
+        await ueber(k);
+        if (name === 'hoch' || i === 0) await klein(k);
+        if (name === 'hoch' && (i < 3 || /spiele|serien|deutschland|sehen|quellen/.test(k))) {
+          await page.screenshot({ path: `${BILD}/${th}-${name}-${k.replace(/[#\/?=&]+/g, '_')}.png` });
+        }
+      }
+      if (th !== 'achtziger') {
+        await page.evaluate(() => { location.hash = '#/b/zeitleiste'; });
+        await page.waitForSelector('.zl-spur .karte');
+        const dek = await page.$$('.zl-dekaden button');
+        if (dek.length > 2) {
+          await dek[2].click(); await page.waitForTimeout(700);
+          const sl = await page.$eval('.zl-spur', s => s.scrollLeft);
+          if (sl < 50) f(`${th} ${name}: Jahrzehnt-Knopf scrollt nicht`);
+        }
+        await page.click('[data-act="zl"][data-r="1"]');
+        if (name !== 'quer') await page.screenshot({ path: `${BILD}/${th}-${name}-zeitleiste.png` });
+      }
+      const auf = await page.$('.mehr-knopf');
+      if (auf) await auf.click();
+      await page.evaluate(z => { location.hash = z; }, th === 'achtziger' ? '#/b/serien' : th === 'alf' ? '#/b/besetzung' : '#/b/figuren');
+      await page.waitForFunction(() => !document.getElementById('laedt') && document.querySelector('.merk'));
+      const m = await page.$('.raster .merk, .serien-raster .merk, .zl-spur .merk');
+      if (m) await m.click();
+      await page.click('.leiste a[data-nav="merken"]');
+      await page.waitForTimeout(200);
+      const gm = await page.$$eval('.treffer li', x => x.length);
+      if (m && gm < 1) f(`${th} ${name}: Merken klappt nicht`);
+      await page.click('.leiste a[data-nav="suche"]');
+      await page.fill('#such-feld', SUCHE[th]);
+      await page.waitForFunction(() => document.querySelectorAll('#such-liste a').length > 0, null, { timeout: 6000 }).catch(() => f(`${th} ${name}: Suche ohne Treffer`));
+      const tz = await page.$eval('#such-info', e => e.textContent);
+      if (name === 'hoch') { console.log(`${th}: Suche "${SUCHE[th]}" -> ${tz}`); await page.screenshot({ path: `${BILD}/${th}-${name}-suche.png` }); }
+      const first = await page.$('#such-liste a');
+      if (first) {
+        await first.click();
+        await page.waitForSelector('.markiert', { timeout: 5000 }).catch(() => f(`${th} ${name}: Treffer nicht angesprungen`));
+        if (name === 'hoch') await page.screenshot({ path: `${BILD}/${th}-${name}-treffer.png` });
+      }
+      if (th === 'achtziger') {
+        await page.evaluate(() => { location.hash = '#/b/serien?v=gratis'; });
+        await page.waitForSelector('.serie');
+        await page.waitForTimeout(100);
+        const sicht = await page.$$eval('.serie:not([hidden])', x => x.length);
+        const soll = await page.$eval('[data-k="v"][data-w="gratis"] i', e => +e.textContent);
+        if (sicht !== soll) f(`achtziger ${name}: Filter gratis ${sicht} statt ${soll}`);
+        await page.click('[data-k="g"][data-w="Zeichentrick"]');
+        const z2 = await page.$$eval('.serie:not([hidden])', x => x.length);
+        await page.click('[data-k="v"][data-w="nicht"]');
+        const leer = await page.$eval('#s-leer', e => !e.hidden);
+        if (!leer) f('achtziger: Leer-Hinweis fehlt');
+        await page.click('[data-act="sreset"]');
+        await page.fill('[data-act="sfilter"]', 'pumuckl');
+        const z3 = await page.$$eval('.serie:not([hidden])', x => x.length);
+        if (z3 < 1) f('achtziger: lokale Suche findet Pumuckl nicht');
+        if (name === 'hoch') console.log(`achtziger: gratis=${sicht}, +Zeichentrick=${z2}, pumuckl=${z3}, hash=${await page.evaluate(() => location.hash)}`);
+        await page.fill('[data-act="sfilter"]', '');
+        await page.click('#a-alf .mehr-knopf');
+        if (name === 'hoch') { await page.$eval('#a-alf', e => e.scrollIntoView()); await page.screenshot({ path: `${BILD}/${th}-${name}-serie-offen.png` }); }
+      }
+      const links = await page.evaluate(() => Array.from(document.querySelectorAll('a[href]')).map(a => [a.getAttribute('href'), a.target]));
+      for (const [hr, tg] of links) {
+        if (/^https?:/.test(hr) && tg !== '_blank') f(`${th}: externer Link ohne neuen Tab ${hr}`);
+        if (/^http:/.test(hr)) f(`${th}: unsicherer Link ${hr}`);
+      }
+      if (konsole.length) f(`${th} ${name}: Konsole ${[...new Set(konsole)].slice(0, 6).join(' | ')}`);
+      await ctx.close();
+    }
+  }
+  const ctx = await browser.newContext({ viewport: { width: 428, height: 926 } });
+  const page = await ctx.newPage();
+  await page.goto(BASIS + 'garfield/', { waitUntil: 'networkidle' });
+  for (const t of THEMEN) { const r = await page.request.get(BASIS + t + '/icon-192.png'); if (!r.ok()) f('Icon fehlt ' + t); }
+  await page.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, null, { timeout: 8000 }).catch(() => f('Service Worker übernimmt nicht'));
+  await page.reload({ waitUntil: 'networkidle' });
+  await ctx.setOffline(true);
+  await page.evaluate(() => { location.hash = '#/b/spiele'; });
+  await page.waitForFunction(() => !document.getElementById('laedt'), null, { timeout: 5000 }).catch(() => {});
+  const off = await page.$$eval('main .karte', x => x.length);
+  console.log('offline Spiele-Karten:', off);
+  if (!off) f('offline: Bereich lädt nicht');
+  await page.reload().catch(() => {});
+  await page.waitForTimeout(500);
+  const off2 = await page.$$eval('.kachel', x => x.length).catch(() => 0);
+  console.log('offline neu geladen, Kacheln:', off2);
+  if (!off2) f('offline: Seite lädt nach Neuladen nicht');
+  await browser.close();
+  console.log(fehler.length ? `\n${fehler.length} FEHLER` : '\nALLES OK');
+})().catch(e => { console.error(e); process.exit(1); });

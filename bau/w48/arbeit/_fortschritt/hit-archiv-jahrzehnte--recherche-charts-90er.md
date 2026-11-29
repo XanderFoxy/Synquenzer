@@ -26,3 +26,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - notizen/notizen_a.json (93 Nr.-1-Lieder) + notizen/notizen_b.json (108 Top-20-Lieder): hintergrund-Texte, Schlüssel = Titel wie in lieder_basis.json
 - Ergänzungen (7 Eurodance + 7 UK/US) erg_en.txt/erg_de.txt -> in en_kand.json/de_kand.json geholt; manuelle Treffer 2. Runde (kand2_*.txt)
 - resolve.py -> roh.json (215 Lieder inkl. 14 Ergänzungen 202-215 aus ergaenzungen.json); Alben-Liste alben_en.txt -> alben_en.json (holen)
+- alben_en.json: 156 en-Albumartikel geholt. Nächster Schritt: resolve.py Jahr-bewusste Infobox-Wahl, dann baue_json.py (Endformat) + manuell.json (Cover/Sonderfälle)
