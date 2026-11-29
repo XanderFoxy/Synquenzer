@@ -8,3 +8,7 @@
 - Dante GK (Philalethes-Übers.): https://projekt-gutenberg.org/authors/dante-alighieri/books/goettliche-komoedie ; auch gutenberg.org/ebooks/8085 (deutsch)
 - Hamlet Schlegel: https://projekt-gutenberg.org/authors/william-shakespeare/books/hamlet-uebersetzt-von-august-wilhelm-von-schlegel ; engl. Original gutenberg.org/ebooks/1524
 - Don Quijote Tieck Bd.1 (Reclam 1893): https://www.gutenberg.org/ebooks/77337 ; span. Original PG #2000 (aus Wissen); Wikisource-DE Cervantes-Seite https://de.wikisource.org/wiki/Miguel_de_Cervantes (Tieck 1799 Unger Digitalisate)
+- Baudelaire: PG-DE hat nur Terese-Robinson-Übers. (1925, Status unklar) -> NICHT verlinken. George-Übers. (Bondi 1901; George †1933 = gemeinfrei) auf Wikisource: https://de.wikisource.org/wiki/Charles_Baudelaire
+- Anna Karenina: Hans Moser (Reclam 1920) https://projekt-gutenberg.org/authors/lew-tolstoi/books/anna-karenina-erster-band ; PG dt. Bd1 https://www.gutenberg.org/ebooks/44956 Bd2 44957
+- Madame Bovary: Arthur Schurig (Insel) https://projekt-gutenberg.org/authors/gustave-flaubert/books/madame-bovary ; PG 15711
+## Plan Geheimtipps: Gilgamesch, Njáls saga, Calderón Leben ein Traum, Enzensberger Museum d. mod. Poesie, Tristram Shandy, Middlemarch, Oblomow, Svevo Zeno, Pedro Páramo, Lu Xun Ah Q, Soseki Kokoro, Kalidasa Shakuntala, Mariama Bâ, Tayeb Salih, Samjatin Wir, Le Guin Erdsee, Jansson Mumins

@@ -1,6 +1,6 @@
 # Fortschritt: Gral Bücher – deutsche Literatur
-- [ ] Format musik-hardware.json ansehen
-- [ ] Recherche (WebSearch)
-- [ ] JSON schreiben: arbeit/gral/daten/buecher-deutsch.json
-- [ ] python3-Prüfung
-Nächster Schritt: Format ansehen
+- [x] Format musik-hardware.json angesehen: {bereich, stand, hinweise[], kategorien[{id,name,warum_wichtig,gral{produkt,hersteller,preis_ca_eur,preis_hinweis,warum,einzigartig{was_nur_er_kann,gegenueber,beleg},links[{shop,url}]},preis_leistung,geheimtipp{...,worauf_die_leute_schwoeren},alternativen[],worauf_achten,vermeiden,quellen[{titel,url,art}],sicherheit,neu_pruefen}]}
+- Netz: curl gesperrt (403), WebFetch kennt commons.wikimedia.org und projekt-gutenberg.org NICHT -> nur WebSearch. Bilder nur, wenn per Suche belegbar; sonst weglassen.
+- Plan 18 Kategorien: klassik(Faust I), romantik(Sandmann), maerchen(Grimm KHM), realismus(Effi Briest), moderne-gesellschaft(Buddenbrooks), moderne-kafka(Proceß), weimar-grossstadt(Berlin Alexanderplatz), sinnsuche(Hesse Siddhartha/Steppenwolf), krieg-exil(Im Westen nichts Neues), nachkrieg(Blechtrommel), drama-20jh(Brecht/Dürrenmatt), gegenwart(Vermessung der Welt), welterfolge(Das Parfum), krimi(Richter und sein Henker), humor(Max und Moritz), kinderbuch(Emil), jugendbuch-fantasy(Unendliche Geschichte), lyrik(Anthologie)
+- Recherche-Notizen: arbeit/gral/notizen/buecher-deutsch-recherche.md
+Nächster Schritt: WebSearch-Belege sammeln

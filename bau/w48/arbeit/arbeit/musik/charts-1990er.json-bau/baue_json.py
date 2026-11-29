@@ -29,7 +29,9 @@ def iso(t):
     return f"{t[0]}" + (f"-{t[1]:02d}" if t[1] else '') + (f"-{t[2]:02d}" if t[1] and t[2] else '')
 def first_label(s):
     s=W.plain(s or '')
-    return s.split(' / ')[0].split(',')[0].strip() if s else None
+    if not s: return None
+    parts=[p.strip() for p in re.split(r'\s*/\s*|\||,',s) if p.strip()]
+    return parts[0] if parts else None
 def album_info(link):
     p=ALB.get(link) if link else None
     if not p or p.get('fehlt') or not p.get('wikitext'): return None
@@ -62,12 +64,18 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     if b.get('nr1_ab'):
         if platz not in (None,1): log.append(f'{nr} Platzkonflikt {platz}'); platz,wochen=1,None
         platz=1
+    elif gruppe=='de' and platz and platz>20:
+        log.append(f'{nr} Platz {platz} verworfen'); platz,wochen=None,None
+    if platz is None and en and en.get('de_peak_en'):
+        pe=en['de_peak_en'][0]
+        if gruppe!='de' or pe<=20: platz=pe; log.append(f'{nr} Platz aus en {pe}')
     if gruppe=='uk_us':
         chart={'land':b['land'],'platz':1,'wochen':None,'de_platz':platz,'de_wochen':wochen}
     else:
         chart.update({'platz':platz,'wochen':wochen})
         if b.get('nr1_ab'): chart.update({'wochen_platz1':b['wochen_nr1'],'nr1_ab':b['nr1_ab']})
         chart['jahrescharts']=b.get('jahrescharts',[])
+    if M.get('chart'): chart.update(M['chart'])
     # ---- Veröffentlichung
     single_d=None; label=None; album=None; alb_link=None
     if enb:
@@ -84,6 +92,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     else: de_album_d=None
     ai=album_info(alb_link) if alb_link else None
     album_d=(ai['datum'] if ai else None) or de_album_d
+    if album and album.strip() in ('–','-','—'): album=None
     if album: album=re.sub(r'\s*/.*$','',album).strip() if not ai else ai['titel']
     typ=(ai or {}).get('typ','')
     kompil=any(x in typ for x in ('compilation','greatest','soundtrack compilation','remix','box')) 
@@ -101,6 +110,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     if 'original_album' in M: oa=M['original_album']
     if oa and oa.get('typ') and any(x in oa['typ'] for x in ('compilation','greatest','remix','box')): kompil=True
     elif oa: kompil=bool(M.get('album_ist_compilation',False)) or kompil
+    if M.get('compilation_ist_original'): kompil=False
     # ---- Kaufen
     ia=M.get('interpret_kauf') or haupt(b['interpret'])
     tt=re.sub(r'\s*\((?:[^)]*(?:Remix|Mix|Version)[^)]*)\)','',b['titel']).strip()

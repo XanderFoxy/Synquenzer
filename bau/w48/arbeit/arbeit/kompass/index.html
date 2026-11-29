@@ -1,0 +1,409 @@
+<title>Wissens-Kompass</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: eine ruhige Spalte – Kompass-Kopf mit Gesamtstand, Bereichs-Kacheln mit Fortschrittsring, die Fragekarte als eigene Ansicht */
+:root {
+  --bg: #edf2f2; --fl: #ffffff; --fl2: #e2eaeb; --tx: #13252a; --tx2: #4b6066; --rand: #cddadc;
+  --akz: #0d6f6b; --akz-tx: #ffffff; --gut: #1d7438; --gut-bg: #e0f1e5; --hin-bg: #f6eedf; --hin: #7a5200;
+  --b-s: 52%; --b-l: 38%; --b-l2: 93%;
+  --font-k: 'Bricolage Grotesque', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --font-t: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1518; --fl: #122126; --fl2: #182c32; --tx: #e4eeef; --tx2: #9bb0b5; --rand: #24404a;
+    --akz: #3cbdb4; --akz-tx: #05201e; --gut: #82d89e; --gut-bg: #143021; --hin-bg: #2e2513; --hin: #e8b866;
+    --b-s: 55%; --b-l: 66%; --b-l2: 18%; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1518; --fl: #122126; --fl2: #182c32; --tx: #e4eeef; --tx2: #9bb0b5; --rand: #24404a;
+  --akz: #3cbdb4; --akz-tx: #05201e; --gut: #82d89e; --gut-bg: #143021; --hin-bg: #2e2513; --hin: #e8b866;
+  --b-s: 55%; --b-l: 66%; --b-l2: 18%; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--tx); font-family: var(--font-t); font-size: 16px; line-height: 1.5; }
+.wrap { max-width: 660px; margin: 0 auto; padding-block: 18px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 22px; }
+h1, h2, h3 { font-family: var(--font-k); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: 30px; letter-spacing: -0.01em; }
+h2 { font-size: 22px; }
+p { margin: 0; }
+button { font: inherit; color: inherit; }
+button:focus-visible, textarea:focus-visible { outline: 3px solid var(--akz); outline-offset: 2px; }
+
+.kopf { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; }
+.kopf svg { width: 64px; height: 64px; }
+.kopf .unter { color: var(--tx2); font-size: 15px; margin-top: 4px; }
+.stand { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--fl); border: 1px solid var(--rand); border-radius: 16px; }
+.stand .balken { flex: 1; height: 8px; border-radius: 4px; background: var(--fl2); overflow: hidden; }
+.stand .balken i { display: block; height: 100%; width: 0; background: var(--akz); transform-origin: left; transition: width .4s ease; }
+.stand b { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.los { width: 100%; min-height: 52px; border: 0; border-radius: 14px; background: var(--akz); color: var(--akz-tx); font-weight: 600; font-size: 17px; cursor: pointer; }
+.los:active { transform: scale(.98); }
+.hinweis { font-size: 14px; color: var(--hin); background: var(--hin-bg); border-radius: 12px; padding: 10px 14px; }
+
+.kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.kachel { --c: hsl(var(--h) var(--b-s) var(--b-l)); display: grid; grid-template-columns: 1fr 40px; gap: 8px; align-items: center;
+  text-align: left; min-height: 76px; padding: 12px 12px 12px 14px; border-radius: 14px; cursor: pointer;
+  background: hsl(var(--h) 40% var(--b-l2)); border: 1px solid transparent; }
+.kachel:active { transform: scale(.98); }
+.kachel .n { font-weight: 600; font-size: 15px; line-height: 1.25; min-width: 0; overflow-wrap: anywhere; }
+.kachel .z { display: block; font-size: 13px; color: var(--tx2); font-weight: 400; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.kachel svg { width: 40px; height: 40px; }
+.kachel .ring-bg { stroke: var(--rand); }
+.kachel .ring { stroke: var(--c); transition: stroke-dashoffset .4s ease; }
+.kachel.fertig { border-color: var(--c); }
+
+.karte { background: var(--fl); border: 1px solid var(--rand); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 16px; }
+.leiste { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.marke { --c: hsl(var(--h) var(--b-s) var(--b-l)); font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--c); }
+.zurueck { min-height: 44px; padding: 0 12px; border: 1px solid var(--rand); background: transparent; border-radius: 12px; cursor: pointer; color: var(--tx2); }
+.frage { font-size: 20px; font-weight: 600; line-height: 1.35; font-family: var(--font-t); }
+.art { font-size: 13px; color: var(--tx2); }
+.optionen { display: flex; flex-direction: column; gap: 8px; }
+.opt { display: grid; grid-template-columns: 32px 1fr; gap: 10px; align-items: start; text-align: left; width: 100%; min-height: 52px;
+  padding: 12px 14px; border-radius: 14px; border: 1px solid var(--rand); background: var(--bg); cursor: pointer; }
+.opt .k { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--fl2); font-weight: 600; font-size: 14px; }
+.opt .t { min-width: 0; overflow-wrap: anywhere; }
+.opt:active:not([disabled]) { transform: scale(.99); }
+.opt[disabled] { cursor: default; }
+.opt.gewaehlt { border-color: var(--akz); border-width: 2px; padding: 11px 13px; }
+.opt.richtig { background: var(--gut-bg); border-color: var(--gut); }
+.opt.richtig .k { background: var(--gut); color: var(--fl); }
+.erkl { border-radius: 14px; padding: 14px 16px; background: var(--fl2); display: flex; flex-direction: column; gap: 6px; }
+.erkl b { font-weight: 600; }
+textarea { width: 100%; min-height: 120px; resize: vertical; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--rand);
+  background: var(--bg); color: var(--tx); font: inherit; }
+.knoepfe { display: flex; gap: 10px; flex-wrap: wrap; }
+.knoepfe button { flex: 1 1 140px; min-height: 48px; border-radius: 12px; cursor: pointer; font-weight: 600; }
+.weiter { border: 0; background: var(--akz); color: var(--akz-tx); }
+.skip { border: 1px solid var(--rand); background: transparent; color: var(--tx2); }
+.liste { display: flex; flex-direction: column; gap: 8px; }
+.zeile { display: grid; grid-template-columns: 26px 1fr; gap: 10px; text-align: left; width: 100%; min-height: 48px; padding: 10px 12px;
+  border: 1px solid var(--rand); border-radius: 12px; background: var(--fl); cursor: pointer; }
+.zeile .t { min-width: 0; overflow-wrap: anywhere; }
+.zeile svg { width: 22px; height: 22px; margin-top: 1px; }
+.fuss { font-size: 13px; color: var(--tx2); display: flex; flex-direction: column; gap: 10px; }
+.fuss button { align-self: flex-start; min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--rand); background: transparent; color: var(--tx); cursor: pointer; }
+.leer { color: var(--tx2); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="kopf">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="29" fill="none" stroke="var(--akz)" stroke-width="3"/>
+      <circle cx="32" cy="32" r="22" fill="none" stroke="var(--rand)" stroke-width="1.5" stroke-dasharray="2 4"/>
+      <path d="M32 10 L38 32 L32 54 L26 32 Z" fill="var(--fl2)" stroke="var(--tx2)" stroke-width="1.2"/>
+      <path d="M32 10 L38 32 L26 32 Z" fill="var(--akz)"/>
+      <circle cx="32" cy="32" r="3" fill="var(--tx)"/>
+    </svg>
+    <div>
+      <h1>Wissens-Kompass</h1>
+      <p class="unter">Beantworte, was du magst, in deinem Tempo. Jede Antwort hilft, Erklärungen genau auf deinen Stand zu bringen. Es gibt keine Noten.</p>
+    </div>
+  </header>
+
+  <section id="start" class="wrap-start" style="display:flex;flex-direction:column;gap:18px">
+    <div class="stand"><span class="balken"><i id="gesamtBalken"></i></span><b id="gesamtText">Fragen werden geladen …</b></div>
+    <button class="los" id="losKnopf" type="button" disabled>Nächste Frage</button>
+    <p class="hinweis" id="speicherHinweis" hidden></p>
+    <div>
+      <h2 style="margin-bottom:10px">Bereiche</h2>
+      <div class="kacheln" id="kacheln"><p class="leer">Die Bereiche erscheinen gleich.</p></div>
+    </div>
+  </section>
+
+  <section id="bereich" hidden>
+    <div class="karte">
+      <div class="leiste"><span class="marke" id="bereichMarke"></span><button class="zurueck" type="button" data-zurueck>Übersicht</button></div>
+      <h2 id="bereichName"></h2>
+      <div class="liste" id="bereichListe"></div>
+    </div>
+  </section>
+
+  <section id="fragekarte" hidden>
+    <div class="karte">
+      <div class="leiste"><span class="marke" id="frMarke"></span><button class="zurueck" type="button" data-zurueck>Übersicht</button></div>
+      <p class="art" id="frArt"></p>
+      <p class="frage" id="frText"></p>
+      <div class="optionen" id="frOptionen"></div>
+      <div id="frFrei" hidden>
+        <textarea id="frTextfeld" placeholder="Schreib einfach, wie es dir einfällt – auch Stichworte reichen."></textarea>
+      </div>
+      <div class="erkl" id="frErkl" hidden></div>
+      <div class="knoepfe">
+        <button class="skip" type="button" id="frSkip">Überspringen</button>
+        <button class="weiter" type="button" id="frWeiter">Nächste Frage</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="fuss">
+    <p id="fussText">Privat: Diese Seite ist nur für dich. Teile den Link nicht.</p>
+    <button type="button" id="kopieren" hidden>Antworten als Text kopieren</button>
+    <p id="kopiertText" hidden></p>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const S = { bereiche: [], fragen: new Map(), antworten: {}, db: null, lokal: false, aktiv: null, uebersprungen: new Set(), geladen: false };
+  const LOKAL_SCHLUESSEL = 'kompass-antworten';
+  const ART_TEXT = { wissen: 'Wissensfrage – wähle eine Antwort', selbst: 'Über dich – wähle, was am besten passt', offen: 'Offene Frage – antworte in eigenen Worten' };
+
+  function lokalLesen() { try { return JSON.parse(localStorage.getItem(LOKAL_SCHLUESSEL) || '{}') || {}; } catch (e) { return {}; } }
+  function lokalSchreiben() { try { localStorage.setItem(LOKAL_SCHLUESSEL, JSON.stringify(S.antworten)); } catch (e) {} }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function zeige(id) {
+    for (const s of ['start', 'bereich', 'fragekarte']) $('#' + s).hidden = s !== id;
+    window.scrollTo(0, 0);
+  }
+
+  function fragenListe() { const l = []; for (const b of S.bereiche) for (const f of b.fragen) l.push(f); return l; }
+  function beantwortet(f) { return Object.prototype.hasOwnProperty.call(S.antworten, f.id); }
+
+  function bereichAnlegen(b) {
+    const vorhanden = S.bereiche.find(x => x.id === b.id);
+    if (vorhanden) return vorhanden;
+    const neu = { id: String(b.id), name: String(b.name || b.id), h: Number(b.farbe_hue) || 190, fragen: [] };
+    S.bereiche.push(neu); return neu;
+  }
+  function frageAufnehmen(b, f) {
+    if (!f || !f.id || S.fragen.has(String(f.id))) return;
+    const fr = { id: String(f.id), bereich: b.id, art: ['wissen', 'selbst', 'offen'].includes(f.art) ? f.art : 'offen',
+      text: String(f.text || ''), optionen: Array.isArray(f.optionen) ? f.optionen.map(o => ({ k: String(o.k), text: String(o.text) })) : [],
+      richtig: f.richtig != null ? String(f.richtig) : null, erklaerung: f.erklaerung ? String(f.erklaerung) : '' };
+    if (fr.art !== 'offen' && !fr.optionen.length) fr.art = 'offen';
+    b.fragen.push(fr); S.fragen.set(fr.id, fr);
+  }
+
+  function ring(anteil) {
+    const u = 2 * Math.PI * 15;
+    return `<svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-bg" cx="20" cy="20" r="15" fill="none" stroke-width="4"/>` +
+      `<circle class="ring" cx="20" cy="20" r="15" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="${u.toFixed(2)}" stroke-dashoffset="${(u * (1 - anteil)).toFixed(2)}" transform="rotate(-90 20 20)"/></svg>`;
+  }
+
+  function renderStart() {
+    const alle = fragenListe(); const fertig = alle.filter(beantwortet).length;
+    $('#gesamtBalken').style.width = alle.length ? (100 * fertig / alle.length) + '%' : '0';
+    $('#gesamtText').textContent = S.geladen ? `${fertig} von ${alle.length} beantwortet` : 'Fragen werden geladen …';
+    const offen = alle.filter(f => !beantwortet(f));
+    const los = $('#losKnopf');
+    los.disabled = !offen.length;
+    los.textContent = !S.geladen ? 'Nächste Frage' : offen.length ? (fertig ? 'Weitermachen' : 'Erste Frage') : 'Alles beantwortet – danke';
+    const box = $('#kacheln'); box.textContent = '';
+    for (const b of S.bereiche) {
+      if (!b.fragen.length) continue;
+      const n = b.fragen.filter(beantwortet).length;
+      const k = el('button', 'kachel' + (n === b.fragen.length ? ' fertig' : ''));
+      k.type = 'button'; k.style.setProperty('--h', b.h);
+      const name = el('span', 'n', b.name); name.appendChild(el('span', 'z', `${n} von ${b.fragen.length}`));
+      k.appendChild(name);
+      k.insertAdjacentHTML('beforeend', ring(b.fragen.length ? n / b.fragen.length : 0));
+      k.setAttribute('aria-label', `${b.name}, ${n} von ${b.fragen.length} beantwortet`);
+      k.addEventListener('click', () => oeffneBereich(b));
+      box.appendChild(k);
+    }
+    $('#kopieren').hidden = !fertig;
+  }
+
+  const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="var(--gut)"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="var(--fl)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const KREIS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="var(--rand)" stroke-width="2"/></svg>';
+
+  function oeffneBereich(b) {
+    $('#bereichMarke').textContent = 'Bereich'; $('#bereichMarke').style.setProperty('--h', b.h);
+    $('#bereichName').textContent = b.name;
+    const l = $('#bereichListe'); l.textContent = '';
+    for (const f of b.fragen) {
+      const z = el('button', 'zeile'); z.type = 'button';
+      z.insertAdjacentHTML('afterbegin', beantwortet(f) ? HAKEN : KREIS);
+      z.appendChild(el('span', 't', f.text));
+      z.addEventListener('click', () => oeffneFrage(f));
+      l.appendChild(z);
+    }
+    zeige('bereich');
+  }
+
+  function naechsteOffene(nach) {
+    const alle = fragenListe();
+    let start = 0;
+    if (nach) { const i = alle.findIndex(f => f.id === nach.id); start = i + 1; }
+    for (let r = 0; r < 2; r++) {
+      for (let i = start; i < alle.length; i++) {
+        const f = alle[i];
+        if (!beantwortet(f) && (r === 1 || !S.uebersprungen.has(f.id))) return f;
+      }
+      start = 0;
+    }
+    return null;
+  }
+
+  function oeffneFrage(f) {
+    S.aktiv = f;
+    const b = S.bereiche.find(x => x.id === f.bereich);
+    $('#frMarke').textContent = b ? b.name : ''; $('#frMarke').style.setProperty('--h', b ? b.h : 190);
+    $('#frArt').textContent = ART_TEXT[f.art];
+    $('#frText').textContent = f.text;
+    const opt = $('#frOptionen'); opt.textContent = '';
+    const frei = $('#frFrei'); const erkl = $('#frErkl');
+    erkl.hidden = true; erkl.textContent = '';
+    const alt = S.antworten[f.id];
+    if (f.art === 'offen') {
+      frei.hidden = false; opt.hidden = true;
+      $('#frTextfeld').value = alt && alt.text ? alt.text : '';
+      $('#frWeiter').textContent = 'Speichern und weiter';
+    } else {
+      frei.hidden = true; opt.hidden = false;
+      $('#frWeiter').textContent = 'Nächste Frage';
+      for (const o of f.optionen) {
+        const k = el('button', 'opt'); k.type = 'button'; k.dataset.k = o.k;
+        k.appendChild(el('span', 'k', o.k === 'w' ? '?' : o.k)); k.appendChild(el('span', 't', o.text));
+        k.addEventListener('click', () => waehle(f, o.k));
+        opt.appendChild(k);
+      }
+      if (alt && alt.antwort) zeigeAuswertung(f, alt.antwort);
+    }
+    zeige('fragekarte');
+  }
+
+  function zeigeAuswertung(f, k) {
+    for (const b of document.querySelectorAll('#frOptionen .opt')) {
+      b.disabled = true;
+      b.classList.toggle('gewaehlt', b.dataset.k === k);
+      b.classList.toggle('richtig', f.art === 'wissen' && b.dataset.k === f.richtig);
+    }
+    const erkl = $('#frErkl'); erkl.textContent = '';
+    if (f.art === 'wissen') {
+      const r = f.optionen.find(o => o.k === f.richtig);
+      const kopf = k === f.richtig ? 'Stimmt.' : k === 'w' ? 'Kein Problem, so ist es:' : `Richtig ist ${f.richtig}) ${r ? r.text : ''}.`;
+      erkl.appendChild(el('b', '', kopf));
+      if (f.erklaerung) erkl.appendChild(el('p', '', f.erklaerung));
+    } else {
+      erkl.appendChild(el('b', '', 'Gespeichert.'));
+      erkl.appendChild(el('p', '', 'Du kannst die Antwort jederzeit ändern: Bereich öffnen und die Frage antippen.'));
+    }
+    erkl.hidden = false;
+    const neu = el('button', 'skip', 'Antwort ändern'); neu.type = 'button';
+    neu.style.cssText = 'min-height:44px;border-radius:12px;align-self:flex-start;padding:0 14px;cursor:pointer';
+    neu.addEventListener('click', () => { for (const b of document.querySelectorAll('#frOptionen .opt')) { b.disabled = false; b.classList.remove('gewaehlt', 'richtig'); } erkl.hidden = true; });
+    erkl.appendChild(neu);
+  }
+
+  let schreibKette = Promise.resolve();
+  function speichere(f, inhalt) {
+    const eintrag = Object.assign({ frage: f.id, bereich: f.bereich, art: f.art, frage_text: f.text, zeit: new Date().toISOString() }, inhalt);
+    S.antworten[f.id] = eintrag;
+    lokalSchreiben();
+    renderStart();
+    if (S.db) {
+      schreibKette = schreibKette.then(() => S.db.doc('antworten/' + f.id).set(eintrag)).catch(() => {
+        const h = $('#speicherHinweis'); h.hidden = false;
+        h.textContent = 'Eine Antwort konnte gerade nicht online gespeichert werden. Sie liegt auf diesem Gerät und wird beim nächsten Öffnen nachgetragen.';
+      });
+    }
+  }
+
+  function waehle(f, k) {
+    const o = f.optionen.find(x => x.k === k);
+    speichere(f, { antwort: k, antwort_text: o ? o.text : '' });
+    zeigeAuswertung(f, k);
+  }
+
+  $('#frWeiter').addEventListener('click', () => {
+    const f = S.aktiv; if (!f) return;
+    if (f.art === 'offen') {
+      const t = $('#frTextfeld').value.trim();
+      if (t && (!S.antworten[f.id] || S.antworten[f.id].text !== t)) speichere(f, { text: t });
+      if (!t) S.uebersprungen.add(f.id);
+    } else if (!beantwortet(f)) S.uebersprungen.add(f.id);
+    const n = naechsteOffene(f);
+    if (n) oeffneFrage(n); else { renderStart(); zeige('start'); }
+  });
+  $('#frSkip').addEventListener('click', () => {
+    const f = S.aktiv; if (!f) return; S.uebersprungen.add(f.id);
+    const n = naechsteOffene(f); if (n && n.id !== f.id) oeffneFrage(n); else { renderStart(); zeige('start'); }
+  });
+  $('#losKnopf').addEventListener('click', () => { const n = naechsteOffene(null); if (n) oeffneFrage(n); });
+  for (const z of document.querySelectorAll('[data-zurueck]')) z.addEventListener('click', () => { renderStart(); zeige('start'); });
+
+  $('#kopieren').addEventListener('click', async () => {
+    const zeilen = ['Meine Antworten im Wissens-Kompass:'];
+    for (const f of fragenListe()) {
+      const a = S.antworten[f.id]; if (!a) continue;
+      zeilen.push(`${f.id}: ${a.antwort ? a.antwort + ') ' + (a.antwort_text || '') : a.text || ''}`);
+    }
+    const text = zeilen.join('\n'); const info = $('#kopiertText');
+    try { await navigator.clipboard.writeText(text); info.textContent = 'Kopiert. Du kannst den Text in den Chat einfügen.'; }
+    catch (e) { info.textContent = text; info.style.whiteSpace = 'pre-wrap'; info.style.userSelect = 'all'; }
+    info.hidden = false;
+  });
+
+  async function fragenLaden() {
+    try {
+      const r = await fetch('fragen.json', { cache: 'no-store' });
+      const d = await r.json();
+      for (const b of (d.bereiche || [])) { const bb = bereichAnlegen(b); for (const f of (b.fragen || [])) frageAufnehmen(bb, f); }
+    } catch (e) {
+      $('#kacheln').textContent = '';
+      $('#kacheln').appendChild(el('p', 'leer', 'Die Fragen konnten nicht geladen werden. Bitte die Seite später noch einmal öffnen.'));
+    }
+    S.geladen = true; renderStart();
+  }
+
+  async function dbVerbinden() {
+    let db = null;
+    try { db = window.claude && window.claude.use ? await window.claude.use('db') : null; } catch (e) { db = null; }
+    if (!db) {
+      S.lokal = true;
+      const h = $('#speicherHinweis'); h.hidden = false;
+      h.textContent = 'Deine Antworten werden hier nur auf diesem Gerät gespeichert. Mit „Antworten als Text kopieren“ unten kannst du sie mir in den Chat schicken.';
+      return;
+    }
+    S.db = db;
+    let erstesMal = true;
+    const uhr = setTimeout(() => {
+      const h = $('#speicherHinweis'); h.hidden = false;
+      h.textContent = 'Deine gespeicherten Antworten sind gerade nicht erreichbar. Neue Antworten werden trotzdem gemerkt.';
+    }, 10000);
+    db.collection('zusatzfragen').onSnapshot((snap) => {
+      for (const d of snap.docs) {
+        const f = d.data(); if (!f) continue;
+        const b = bereichAnlegen({ id: f.bereich || 'nachgefragt', name: f.bereich_name || 'Nachgefragt', farbe_hue: f.farbe_hue || 28 });
+        frageAufnehmen(b, Object.assign({ id: d.id }, f));
+      }
+      renderStart();
+    }, () => {});
+    db.collection('antworten').onSnapshot(async (snap) => {
+      if (!snap.metadata.fromCache) { clearTimeout(uhr); if (!S.lokal) $('#speicherHinweis').hidden = true; }
+      const online = {};
+      for (const d of snap.docs) { const a = d.data(); if (a) online[d.id] = a; }
+      const lokal = lokalLesen();
+      S.antworten = Object.assign({}, lokal, online);
+      if (erstesMal && !snap.metadata.fromCache) {
+        erstesMal = false;
+        for (const id of Object.keys(lokal)) {
+          if (!online[id]) { try { await db.doc('antworten/' + id).set(lokal[id]); } catch (e) { break; } }
+        }
+      }
+      renderStart();
+    }, () => {
+      clearTimeout(uhr);
+      const h = $('#speicherHinweis'); h.hidden = false;
+      h.textContent = 'Online-Speicher nicht verfügbar. Deine Antworten bleiben auf diesem Gerät.';
+    });
+  }
+
+  S.antworten = lokalLesen();
+  renderStart();
+  fragenLaden();
+  dbVerbinden();
+})();
+</script>

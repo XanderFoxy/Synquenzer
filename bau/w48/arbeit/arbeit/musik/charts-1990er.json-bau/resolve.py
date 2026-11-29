@@ -65,7 +65,11 @@ def en_info(nr, l):
         if artmatch(l['interpret'], a): cand.append((s,named,b))
     for c in cand:
         ry=W.year(W.plain(c[1].get('released','')))
-        if y and ry and ry>=y-3: best=c; break
+        if y and ry and abs(ry-y)<=1: best=c; break
+    if best is None:
+        for c in cand:
+            ry=W.year(W.plain(c[1].get('released','')))
+            if y and ry and ry>=y-3: best=c; break
     if best is None and cand: best=cand[0]
     if best is not None and y:
         ry=W.year(W.plain(best[1].get('released','')))
@@ -79,6 +83,9 @@ def en_info(nr, l):
         r['youtube']=yt
     else:
         r['box_andere']=others
+    ger=[]
+    for m in re.finditer(r'\{\{\s*[Ss]ingle ?chart\s*\|\s*(?:Germany|Germany2)\s*\|\s*(\d+)',wt): ger.append(int(m.group(1)))
+    r['de_peak_en']=ger
     return r
 roh={}
 alle=[dict(l, gruppe='de') for l in L]+[dict(nr=e['nr'],titel=e['titel'],interpret=e['interpret'],gruppe=e['gruppe'],jahr=e['jahr'],land=e.get('land','DE'),nr1_ab=None,wochen_nr1=0,jahrescharts=[],de_link=e['de']) for e in E]

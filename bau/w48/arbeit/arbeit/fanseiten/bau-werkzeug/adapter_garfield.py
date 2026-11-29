@@ -139,11 +139,13 @@ def baue(roh, info):
         unter = ' · '.join(v for v in [x['jahr'], x['plattform'], x.get('entwickler')] if v)
         pl = spiel_plakette(x['status'])
         mehr = x['status'] if len(x['status']) > 30 else None
+        gruppe = pl['t']
+        if not mehr:
+            pl = {'t': x['status'], 'ton': pl['ton']}
         chips = []
         if 'Fattest' in x['titel']:
             chips.append({'t': 'das Urlaubs-Fressspiel', 'ton': 'akzent'})
-        karten.append(B.karte(x['titel'], x['warum_besonders'], unter=unter, plakette=pl, mehr=mehr, chips=chips,
-                              status=x['status'] if not mehr else None, q=qs(x)))
+        karten.append(B.karte(x['titel'], x['warum_besonders'], unter=unter, plakette=pl, mehr=mehr, chips=chips, f=gruppe, q=qs(x)))
     B.karten(karten, titel='Alle Spiele', filter='plakette')
     bl = g['spiele_bestenliste']
     B.block('punkte', titel='Die Fan-Lieblinge', punkte=bl['fuer_fans'], stil='rang')

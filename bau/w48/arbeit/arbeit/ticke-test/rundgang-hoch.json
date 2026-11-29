@@ -1,0 +1,900 @@
+{
+ "seiten": [
+  "start",
+  "einstellungen",
+  "muster",
+  "antworten",
+  "einstieg",
+  "spiel",
+  "einstellungen/hinweise",
+  "fragen",
+  "profil",
+  "training",
+  "text",
+  "einstellungen/quellen",
+  "muster/fragen",
+  "muster/ast/muster.neugier_denken",
+  "muster/ast/muster.ungewissheit",
+  "muster/ast/muster.lernen",
+  "muster/ast/muster.kontrolle",
+  "muster/ast/muster.gefuehle",
+  "muster/ast/muster.stress",
+  "muster/ast/muster.selbstmitgefuehl",
+  "muster/ast/muster.gewohnheiten",
+  "muster/ast/passt.selbst",
+  "muster/ast/bigfive.offenheit",
+  "muster/ast/bigfive.gewissenhaftigkeit",
+  "muster/ast/bigfive.extraversion",
+  "muster/ast/bigfive.vertraeglichkeit",
+  "muster/ast/bigfive.stabilitaet",
+  "muster/ast/interessen.ehrlichkeit",
+  "muster/ast/passt.arbeit_struktur",
+  "muster/ast/passt.arbeit_team",
+  "muster/ast/passt.arbeit_druck",
+  "muster/ast/passt.arbeit_neues",
+  "muster/ast/passt.arbeit_miteinander",
+  "muster/ast/passt.staerken",
+  "muster/ast/spiel.offenheit",
+  "muster/ast/spiel.gewissenhaftigkeit",
+  "muster/ast/spiel.extraversion",
+  "muster/ast/spiel.vertraeglichkeit",
+  "muster/ast/spiel.stabilitaet",
+  "muster/ast/muster.werte_wandel",
+  "muster/ast/muster.werte_ich_wir",
+  "muster/ast/muster.sinn",
+  "muster/ast/muster.entscheiden",
+  "muster/ast/muster.denkfallen",
+  "muster/ast/muster.grenzen"
+ ],
+ "tot": [],
+ "knoepfe": [
+  {
+   "seite": "start",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "muster",
+   "text": "Du – alle Hauptäste aufklappen",
+   "w": 54,
+   "h": 54,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstieg",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "spiel",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "antworten",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "start",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "",
+   "w": 54,
+   "h": 32,
+   "tag": "INPUT",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster",
+   "text": "Persönlichkeit: 17 noch offen. Aufklappen",
+   "w": 172,
+   "h": 53,
+   "tag": "g",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "spiel",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "einstieg",
+   "text": "unter 16",
+   "w": 95,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Nur offene",
+   "w": 115,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "start",
+   "text": "Idee – Herkunft und Quelle zeigen",
+   "w": 49,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Als Datei sichern",
+   "w": 355,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Anzeige, Download"
+  },
+  {
+   "seite": "muster",
+   "text": "Denkweise: 5 noch offen · 4 zum Entdecken. Zuklapp",
+   "w": 258,
+   "h": 53,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstieg",
+   "text": "16–17",
+   "w": 75,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Persönlichkeit (Big Five)0 beantwortet · 30 noch o",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #einstellungen"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Sicherung laden",
+   "w": 355,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Anzeige, Dateiwahl"
+  },
+  {
+   "seite": "muster",
+   "text": "Werte: 3 noch offen. Aufklappen",
+   "w": 138,
+   "h": 53,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstieg",
+   "text": "ab 18",
+   "w": 74,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "muster",
+   "text": "Entscheiden: 1 noch offen · 1 zum Entdecken. Aufkl",
+   "w": 252,
+   "h": 53,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Alles löschen",
+   "w": 355,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "einstieg",
+   "text": "sag ich lieber nicht",
+   "w": 183,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich habe eine lebhafte Fantasie.noch offenbeantwor",
+   "w": 353,
+   "h": 67,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Anderer Vorschlag",
+   "w": 353,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster",
+   "text": "Beziehungen: 2 noch offen · 4 zum Entdecken. Aufkl",
+   "w": 258,
+   "h": 53,
+   "tag": "g",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Normal",
+   "w": 92,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "einstieg",
+   "text": "Ja, auf diesem Gerät merken",
+   "w": 394,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #los, Gespeichert"
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "Idee – Herkunft und Quelle zeigen",
+   "w": 49,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Gemischt",
+   "w": 110,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster",
+   "text": "Interessen: 9 noch offen. Aufklappen",
+   "w": 142,
+   "h": 53,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Größer",
+   "w": 87,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstieg",
+   "text": "Nein, nur für jetzt",
+   "w": 394,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Adresse #los, Gespeichert"
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Fokus",
+   "w": 80,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich finde Kunst wichtig.noch offenbeantworten",
+   "w": 353,
+   "h": 67,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "muster",
+   "text": "Rhythmus: 2 noch offen. Aufklappen",
+   "w": 139,
+   "h": 53,
+   "tag": "g",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "einstellungen",
+   "text": "Sehr groß",
+   "w": 110,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "text",
+   "text": "Was der Spiegel kann – und was nicht",
+   "w": 333,
+   "h": 66,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 80,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Ziele",
+   "w": 92,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster",
+   "text": "Sprache: 8 noch offen. Aufklappen",
+   "w": 161,
+   "h": 64,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstellungen/quellen",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #einstellungen"
+  },
+  {
+   "seite": "einstellungen/hinweise",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 80,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Gewohnheiten",
+   "w": 187,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster",
+   "text": "Üben: 1 gewachsen · 9 zum Entdecken. Zuklappen",
+   "w": 319,
+   "h": 64,
+   "tag": "g",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich erlebe meine Gefühle sehr stark.noch offenbean",
+   "w": 331,
+   "h": 121,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "einstellungen/quellen",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 80,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "Dialog, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Lernen",
+   "w": 113,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "text",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 80,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "muster/fragen",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "muster/ast/muster.neugier_denken",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "einstellungen/quellen",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 111,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training",
+   "text": "Kopf & Gefühle",
+   "w": 194,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/fragen",
+   "text": "Idee – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "muster/ast/muster.ungewissheit",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "muster/ast/muster.neugier_denken",
+   "text": "Warum-Denken",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "einstellungen/quellen",
+   "text": "Idee – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 39,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich mag keine Veränderungen.noch offenbeantworten",
+   "w": 331,
+   "h": 121,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "training",
+   "text": "Gesundheit",
+   "w": 157,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.ungewissheit",
+   "text": "Bedürfnis nach Abschluss",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.neugier_denken",
+   "text": "Wie-Denken",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.lernen",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster, Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.kontrolle",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Mit anderen",
+   "w": 162,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.ungewissheit",
+   "text": "Mehrdeutigkeit in Kunst und Sprache",
+   "w": 338,
+   "h": 66,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.neugier_denken",
+   "text": "Staunen",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.lernen",
+   "text": "Gezieltes Üben",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.kontrolle",
+   "text": "Die stoische Unterscheidung",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "Wachsen",
+   "w": 135,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich gehe Gesprächen über philosophische Fragen aus",
+   "w": 331,
+   "h": 154,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "muster/ast/muster.ungewissheit",
+   "text": "Planen im Ungewissen",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.lernen",
+   "text": "Stärken kennen",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.gefuehle",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster, Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.kontrolle",
+   "text": "Selbstwirksamkeit",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "egal",
+   "w": 88,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.lernen",
+   "text": "Fehler und Lernen",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.stress",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster, Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.gefuehle",
+   "text": "Benennen hilft",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.kontrolle",
+   "text": "Gelassenheit",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "bis 2 Min.",
+   "w": 140,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich glaube, es gibt kein absolutes Richtig und Fal",
+   "w": 331,
+   "h": 154,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "muster/ast/muster.stress",
+   "text": "Die Bewertung macht den Unterschied",
+   "w": 338,
+   "h": 66,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.gefuehle",
+   "text": "Feine Unterschiede",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.selbstmitgefuehl",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster, Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "bis 5 Min.",
+   "w": 140,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.gewohnheiten",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "muster/ast/muster.stress",
+   "text": "Stress im Körper",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.gefuehle",
+   "text": "Wege, mit Gefühlen umzugehen",
+   "w": 338,
+   "h": 66,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.selbstmitgefuehl",
+   "text": "Freundlichkeit mit dir",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "training",
+   "text": "bis 10 Min.",
+   "w": 149,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Gespeichert"
+  },
+  {
+   "seite": "muster/ast/muster.gewohnheiten",
+   "text": "Auslöser",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.stress",
+   "text": "Zusammenrücken",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Ich erledige Aufgaben erfolgreich.noch offenbeantw",
+   "w": 331,
+   "h": 121,
+   "tag": "BUTTON",
+   "art": "NICHT TIPPBAR locator.tap: Timeout 2000ms exceeded."
+  },
+  {
+   "seite": "muster/ast/muster.selbstmitgefuehl",
+   "text": "Gemeinsames Menschsein",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/passt.selbst",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "muster/ast/muster.gewohnheiten",
+   "text": "Klein anfangen",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/bigfive.offenheit",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "muster/ast/muster.selbstmitgefuehl",
+   "text": "Achtsamkeit",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/bigfive.gewissenhaftigkeit",
+   "text": "Zurück",
+   "w": 61,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #muster"
+  },
+  {
+   "seite": "muster/ast/passt.selbst",
+   "text": "Der innere Kritiker",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "muster/ast/muster.gewohnheiten",
+   "text": "Umgebung",
+   "w": 338,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  }
+ ]
+}

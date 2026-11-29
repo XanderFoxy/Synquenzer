@@ -47,6 +47,7 @@ def frueher(a, b):
         if x != y: return x < y
     return False
 def label_kurz(s):
+    s = (s or '').split('(')[0] if re.search(r'\(\s*(?:19|20)\d\d', s or '') else s
     s = re.sub(r'\s*\((?:UK|US|U\.S\.|Europe|international|worldwide|Germany)[^)]*\)', '', s or '')
     s = s.replace('|', ' / ')
     parts = [p.strip() for p in re.split(r'\s*/\s*|\s*,\s*', s) if p.strip()]
@@ -107,15 +108,17 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
     album = None; kompil = None
     if alb_name and alb_name not in ('–', '-'):
         aj = datum(ainfo['released']) if ainfo else None
+        m = re.search(r'([^/]*?)\s*\(Album', (db or {}).get('released', ''))
+        if m and datum(m.group(1)) and datum(m.group(1))[1]: aj = datum(m.group(1))
         album = dict(titel=alb_name, jahr=aj[0] if aj else None)
         if ainfo:
             album['quelle'] = ainfo['url']
-            if 'compilation' in ainfo['typ'] or 'greatest' in ainfo['typ']: kompil = album; album = None
+            if 'compilation' in ainfo['typ'] or 'greatest' in ainfo['typ']: album['art'] = 'Sammlung des Künstlers'
             elif 'soundtrack' in ainfo['typ']: album['art'] = 'Soundtrack'
             # erschien das Album sicher vor der Single? -> Album ist die Erstveröffentlichung
             if album and frueher(aj, d_single):
                 erst = dict(art='Album', titel=alb_name, jahr=aj[0], label=label_kurz(ainfo['label']) or label, datum=dstr(aj) if aj[1] else None,
-                            hinweis=f'Die Single „{titel}“ folgte {d_single[0] if d_single else "später"}.')
+                            hinweis=f'Die Single „{re.sub(r" [(][^)]*(?:Remix|Mix)[^)]*[)]", "", titel)}“ folgte {d_single[0] if d_single else "später"}.')
     hinweis_album = None
     # Overrides
     o = OV.O.get(nr) or OV.W.get(nr) or {}
@@ -148,14 +151,19 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
                            hinweis=txt + '. Suchlink – im Shop die Ausgabe des Hit-Interpreten aus dem Erscheinungsjahr wählen (Single/Maxi), keine Sampler.'))
     if album and album.get('titel') and album['titel'] != erst.get('titel'):
         kaufen.append(dict(shop='iTunes/Apple Music', art='naechstes_original', link=suchlink(hi, album['titel']),
-                           hinweis=f'Ursprüngliches Album „{album["titel"]}“' + (f' ({album["jahr"]})' if album.get('jahr') else '') + (' – Soundtrack' if album.get('art') == 'Soundtrack' else '') + ': nächster Original-Weg, falls die Single digital fehlt.'))
+                           hinweis=(f'Hit-Sammlung des Künstlers „{album["titel"]}“' + (f' ({album["jahr"]})' if album.get('jahr') else '') + ', auf der das Lied zuerst auf Album erschien (kein Sampler fremder Interpreten): nächster Original-Weg, falls die Single digital fehlt.') if album.get('art') == 'Sammlung des Künstlers' else
+                                   (f'Ursprüngliches Album „{album["titel"]}“' + (f' ({album["jahr"]})' if album.get('jahr') else '') + (' – Soundtrack' if album.get('art') == 'Soundtrack' else '') + ': nächster Original-Weg, falls die Single digital fehlt.')))
     if kompil:
         kaufen.append(dict(shop='iTunes/Apple Music', art='compilation', link=suchlink(hi, kompil['titel']),
                            hinweis=f'Sammlung „{kompil["titel"]}“' + (f' ({kompil["jahr"]})' if kompil.get('jahr') else '') + ' – nur als letzter Ausweg (keine Originalveröffentlichung).'))
     if not album and not kompil:
         kaufen[0]['hinweis'] += ' Kein reguläres Studioalbum bekannt: Fehlt die Single digital, bleibt nur eine Sammlung – die dann als Notlösung ansehen.'
     if vor:
-        kaufen[0]['hinweis'] += f' Achtung: Es gibt eine ältere Urfassung von {vor["interpret"]}' + (f' ({vor["jahr"]})' if vor.get('jahr') else '') + ' – gemeint ist hier die Hit-Fassung.'
+        gleich = norm(vor['interpret']).replace(' ', '') in norm(interpret).replace(' ', '')
+        if gleich:
+            kaufen[0]['hinweis'] += ' ' + (vor.get('hinweis') or f'Die Hit-Fassung ist eine spätere Fassung; die Urfassung stammt von {vor.get("jahr")}.')
+        else:
+            kaufen[0]['hinweis'] += f' Achtung: Es gibt eine ältere Urfassung von {vor["interpret"]}' + (f' ({vor["jahr"]})' if vor.get('jahr') else '') + ' – gemeint ist hier die Hit-Fassung.'
     # Video
     if w.get('yt'):
         video = dict(offiziell_url=f'https://www.youtube.com/watch?v={w["yt"]}', suchlink=yt_such(hi, titel, 'official video'),

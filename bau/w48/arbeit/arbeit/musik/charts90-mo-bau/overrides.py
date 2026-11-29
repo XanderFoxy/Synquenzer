@@ -58,6 +58,8 @@ W = {
  113: dict(erst=dict(art='Single', titel='Ich bin der Martin, ne (Martin My Love)', jahr=1991, label=None), q='geprüft', chart=dict(platz=3, wochen=None), quelle='https://de.wikipedia.org/wiki/Diether_Krebs'),
  122: dict(erst=dict(art='EP', titel='Abba-esque', jahr=1992, label='Mute (Intercord)', datum='1992-06-01'), album=None, q='geprüft', chart=dict(platz=2, wochen=30), quelle='https://de.wikipedia.org/wiki/Erasure/Diskografie'),
  194: dict(erst=dict(art='Single', titel='Sie sieht mich nicht', jahr=1999, label=None), album=dict(titel='Asterix und Obelix gegen Caesar (O.S.T.)', jahr=1999), q='geprüft', chart=dict(platz=2, wochen=22), quelle='https://de.wikipedia.org/wiki/Xavier_Naidoo/Diskografie'),
+ 161: dict(erst=dict(art='Single', titel='Computerliebe', jahr=1995, label=None), q='geprüft', quelle='https://en.wikipedia.org/wiki/Computerliebe_(Die_Module_spielen_verr%C3%BCckt)'),
+ 191: dict(erst=dict(art='Single', titel='Cose della vita – Can’t Stop Thinking of You', jahr=1997, label=None), album=dict(titel='Eros', jahr=1997, art='Sammlung des Künstlers'), q='aus_wissen'),
  200: dict(erst=dict(art='Single', titel='Ö la Palöma', jahr=1999, label=None)),
  'X:Truly Madly Deeply': dict(erst=dict(art='Single', titel='Truly Madly Deeply', jahr=1997, label='Columbia'), album=dict(titel='Savage Garden', jahr=1997)),
 }
