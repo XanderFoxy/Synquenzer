@@ -20,3 +20,5 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
 - [06:35] FERTIG Baustein 5: noten.css; _bau/noten/einbau-lieder.py (+einbau-block.js) → 03-lieder.js/06-suche.js (Segment, notenLaden, KLAVIER-Verweise, Klavier-Knopf, Start-Karte), bereiche.js neu gebaut (99 KB);
   index.html Segment „Klaviernoten“ + ?v=4; app.js VERSION '4'; sw.js wz-4 mit noten.js/css, 2 JSON, 14 Klavier-Dateien; VEROEFFENTLICHEN.txt ergänzt. Sicherung wz-3: _bau/noten/vorher-wz3/
 - Nächster: Playwright-Lauf (_bau/noten/test-noten.js) 428x926, 926x428, 760x1000; Prüfbilder _bau/noten/bilder/
+- [06:45] Playwright _bau/noten/test-noten.js: alle 3 Größen OK (27 frei, 30 Originale, Abspielen läuft, Antippen springt, keine Tippflächen <44, kein Querscrollen, keine Konsolenfehler außer gesperrten Wikimedia-Bildern). Ergebnis _bau/noten/test-ergebnis.txt, Bilder _bau/noten/bilder/
+- Nächster: Prüfbilder ansehen, Feinschliff

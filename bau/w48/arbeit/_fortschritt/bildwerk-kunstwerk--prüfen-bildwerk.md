@@ -20,3 +20,4 @@
 - Nächster Schritt: Vollauf pruef-abnahme mit foto-p10 → p10-voll.json (Hintergrund), dann UI-/Labor-Tests, Version 0.9.1 (typen.js, sw.js), README.
 - [06:35] masken.js: Person/Hintergrund-Kante 3× am Bild ausgerichtet (kanteZweifach, gleiche Führungs-Statistik) → Übergang ±7 px → ±2 px (Führungsbild), Haare besser gedeckt (0,969→0,986), +~0,3–0,4 s. Sicherung vorher bausteine/masken-vor-kante.js. Version 0.9.1 (typen.js), sw.js SCHALE v13. Läufe im Hintergrund: lauf-p10.log/p10-voll.json (Vollauf, startete VOR Kanten-Fix → Hintergrund-Saum dort noch alt), ober-p10.log, maskenui-p10.log.
 - Nächster Schritt: Logs auswerten, README 0.9.1-Abschnitt, Kanten-Fix mit pruef-abnahme (nur Masken-Ops) nachmessen, dann nach foto/ übernehmen.
+- [06:50] speicher12.js (12 MP 4032×3024, Kunst+Schärfe+Himmel-Maske, Export voll): p10 → export 4032×3024 ok, Pool-Spitze 444 MB, nach Export 250 MB, JS-Heap 104 MB, keine Fehler (SwiftShader-Zeiten nicht aussagekräftig: Export 36 s).

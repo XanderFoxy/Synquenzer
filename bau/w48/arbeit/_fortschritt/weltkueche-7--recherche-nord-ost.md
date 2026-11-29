@@ -19,3 +19,4 @@ Bausteine fertig bis ME
 Bausteine fertig bis AL
 Bausteine fertig bis BG
 Bausteine fertig bis GE
+Bausteine fertig bis AZ; fehlt nur noch TR, dann URL-Pruefung und --final

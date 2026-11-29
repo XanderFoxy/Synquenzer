@@ -16,3 +16,10 @@ Nächster Schritt: Quellen per WebFetch (Mutopia .ly, hymnary) testen
 - Hark: SATB en-wiki (IMSLP PMLP576994) == Mutopia mendelssohn.ly (cyberhymnal) -> Cummings-Harmonisierung (en-wiki: Cummings' original harmonisation bis heute fuer Str.1-2)
 - Parser einlesen.js: ignoriert Wiederholungen + Liedtext -> Wiederholungen ausschreiben.
 - Offen: Jingle 1857 Refrain-Noten, O Holy Night Original-Tonart, Deck/WeWish/FirstNoel Originalnoten (keine Notenquelle erreichbar)
+## Stand 4 (Entscheidung, Ehrlichkeit)
+- Original-Dateien NUR wo Notenquelle belegt: joy (Mason 1839 SATB), tochter-zion (Erstdruck G-Dur SATB), hark (Cummings-Harmonisierung, 2 heutige Abschriften, nicht am Druck 1856 geprueft -> unsicher)
+- KEINE Original-Datei (Quelle nicht erreichbar, nicht erfinden): jingle-bells 1857, o-holy-night 1847 (Es-Dur laut IMSLP-Katalog), deck-the-halls 1862/1794, we-wish 1935 Warrell (1883-1939, "I wish you"), first-noel (Gilbert 1823/Sandys 1833)
+- Standard: hark/tochter = SATB-Satz; joy/jingle(Refrain)/deck/wewish/firstnoel = Melodie + eigene LH (klavier_bau.py der Nachbaraufgabe importiert); o-holy-night: keine Datei (Rhythmus aus dem Gedaechtnis nicht sicher)
+- Liedtext nur wo Silbenverteilung sicher: tochter, hark, deck, wewish, jingle-Refrain. NICHT joy (Quelle widerspruechlich), first-noel.
+- Deck gegengeprueft mit Nottingham-ABC (roh/nottingham/..xmas.abc, "Nos Galan")
+Naechster Schritt: werkzeug/ly2.py (Parser) + satz.py (SATB-MusicXML)
