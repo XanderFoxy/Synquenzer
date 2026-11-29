@@ -13,12 +13,21 @@ const roh = JSON.parse(fs.readFileSync(QUELLE, 'utf8'));
 
 const LABELS = ['RCA Victor', 'RCA', 'Decca', 'Columbia', 'Capitol', 'Motown', 'Tamla', 'Reprise', 'Mercury', 'Asylum', 'Atlantic', 'Chess', 'Bluebird',
   'Epic', 'CBS', 'EMI', 'Parlophone', 'Polydor', 'DJM', 'MCA', 'Geffen', 'Stiff', 'Magnet', 'Island', 'RBMG', 'Republic', 'Verve', 'A&M', 'Harvest', 'RAK',
-  'Phonogram', 'Warner Bros\\.', 'Warner', 'King', 'Philles Records', 'Philles', 'Eterna', 'Apple Records', '20th Century Fox', 'ZE'];
+  'Phonogram', 'Warner Bros\\.', 'Warner', 'Philles Records', 'Philles', 'Eterna', 'Apple Records', '20th Century Fox', 'ZE'];
 const L = '(?:' + LABELS.join('|') + ')';
 const ERSATZ = [
   [/A Christmas Gift for You from Philles Records/g, 'A Christmas Gift for You'],
   [/\(1963, später '… from Phil Spector'\)/g, '(1963)'],
   [/MGM-Musical/g, 'Film-Musical'],
+  [/die Decca-Aufnahme bzw\. das/g, 'die Single von 1944 bzw. das'],
+  [/Nur die Decca-Aufnahme vom/g, 'Nur die Aufnahme vom'],
+  [/ Die erweiterte Neuausgabe von 1999 heißt 'Rockin' Around the Christmas Tree: The Decca Christmas Recordings'\./g, ' Es gibt eine erweiterte Neuausgabe von 1999.'],
+  [/für das Weihnachtsalbum des Labels Philles geschrieben/g, "für das Weihnachtsalbum 'A Christmas Gift for You' geschrieben"],
+  [/auf Capitol-Weihnachtssammlungen/g, 'auf Weihnachtssammlungen'],
+  [/ \(RCA Victor Red Seal\)/g, ''],
+  [/, RCA Victor Red Seal\)/g, ')'],
+  [/dem ZE-Sampler/g, 'dem Label-Sampler'],
+  [/für den Weihnachts-Sampler des Labels ZE/g, 'für einen Weihnachts-Sampler ihres Plattenlabels'],
   [/Die Eterna-EP/g, 'Die EP'],
   [/Eterna-EP/g, 'EP'],
   [/ \(Decca 1945, heute auch als 'White Christmas' bei MCA\/Geffen\)/g, " (1945, heute auch als 'White Christmas' erhältlich)"],

@@ -16,7 +16,7 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
   const fehler = [];
   const neueSeite = async () => { const p = await ctx.newPage(); p.on('pageerror', (e) => fehler.push(p.url() + ' ' + e.message)); p.on('console', (m) => { if (m.type() === 'error') fehler.push(p.url() + ' ' + m.text()); }); return p; };
   const p = await neueSeite();
-  const lade = async (pg, route) => { await pg.goto('about:blank'); await pg.goto(BASIS + '?test=1#' + route); await pg.waitForTimeout(450); };
+  const lade = async (pg, route) => { await pg.goto('about:blank'); await pg.goto(BASIS + '?test=1#' + route); await pg.waitForTimeout(350); };
   const routeJetzt = (pg) => pg.evaluate(() => location.hash.replace(/^#/, '').split('?')[0]);
 
   // (1) Links
@@ -32,9 +32,12 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
     const links = await p.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map((a) => a.getAttribute('href').slice(1)).filter(Boolean));
     for (const l of links) { const k = l.split('?')[0]; if (!gesehen.has(k)) { gesehen.add(k); offen.push(l); } }
   }
-  // (2) Knöpfe
+  fs.writeFileSync(__dirname + `/rundgang-${FORM}-seiten.json`, JSON.stringify({ seiten, tot }, null, 1));
+  // (2) Knöpfe – 6 Seiten parallel
   const knoepfe = [];
-  for (const r of seiten) {
+  const warteschlange = [...seiten];
+  const arbeiter = async (p) => { while (warteschlange.length) { const r = warteschlange.shift(); await seiteKnoepfe(p, r); fs.writeFileSync(__dirname + `/rundgang-${FORM}.json`, JSON.stringify({ seiten, tot, knoepfe }, null, 1)); } };
+  const seiteKnoepfe = async (p, r) => {
     await lade(p, r);
     const n = await p.evaluate(({ SEL, s }) => { const f = new Function('return ' + s)(); return [...document.querySelectorAll(SEL)].filter(f).length; }, { SEL, s: sichtbar.toString() });
     for (let i = 0; i < n; i++) {
@@ -51,7 +54,7 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
       const fc = p.waitForEvent('filechooser', { timeout: 800 }).then(() => 'Dateiwahl').catch(() => '');
       let art = '';
       try { await p.locator('[data-rg]').tap({ timeout: 2000 }); } catch (e) { art = 'NICHT TIPPBAR ' + e.message.split('\n')[0].slice(0, 60); }
-      await p.waitForTimeout(450);
+      await p.waitForTimeout(400);
       const nach = await p.evaluate(() => ({ html: document.body.innerHTML, hash: location.hash, ls: JSON.stringify(localStorage), dlg: !!document.querySelector('dialog[open]') }));
       const z = (await Promise.all([dl, fc])).filter(Boolean);
       if (!art) {
@@ -65,7 +68,8 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
       }
       knoepfe.push({ seite: r, ...info, art });
     }
-  }
+  };
+  await Promise.all([p, ...(await Promise.all([1, 2, 3, 4, 5].map(() => neueSeite())))].map(arbeiter));
   const nichts = knoepfe.filter((k) => /NICHTS|NICHT TIPPBAR/.test(k.art));
   const klein = knoepfe.filter((k) => (k.w < 44 || k.h < 44) && k.tag !== 'SUMMARY');
   fs.writeFileSync(__dirname + `/rundgang-${FORM}.json`, JSON.stringify({ seiten, tot, knoepfe }, null, 1));

@@ -16,3 +16,7 @@ Status: gestartet 29.11.2026, Struktur von musik-hardware.json übernommen
 - WebSearch-Budget (200/Turn) AUFGEBRAUCHT nach Tablet. Laptop, E-Reader, Smart Home -> aus_wissen (+ umdenker-technik.json: Kindle Paperwhite 2026 209,99 €, Colorsoft 2026 299,99 €, neue Reihe 01.10.2026).
 - Plan Picks: Phone gral Pixel 10a / PL Pixel 9a / GT Poco F8 Pro; Powerbank Anker Prime 26K / Ugreen 25000 200W / Cuktech 20; Lader Anker Prime 160W / Ugreen Nexode 65W 3-Port / Ugreen Nexode 100W; Kabel Anker Prime 240W / Ugreen 240W / Ugreen 240W Display; TWS XM6 / EarFun AP4+ / Sennheiser MTW5; OverEar WH-1000XM6 / Space Q45 / Momentum 4; Tablet iPad Air M4 / iPad A16 / Xiaomi Pad 9; Laptop MacBook Air / MBA M2-M3 refurb / ThinkPad refurb; E-Reader Kobo Libra Colour / Kindle Einstieg / Tolino Shine 5; Smart Home HA Green / IKEA Dirigera / Shelly
 - Nächster Schritt: JSON schreiben mit python (bau_technik.py im scratchpad/arbeit/gral/)
+## FERTIG (29.11.2026)
+- arbeit/gral/daten/technik.json geschrieben (10 Kategorien, Generator arbeit/gral/bau_technik.py), JSON mit python3 geprüft (Pflichtfelder, 3-5 Kaufkriterien, Link-Format ohne Affiliate).
+- belegt: Phone, Powerbank, TWS, OverEar, Tablet; teilweise: Lader, Kabel, E-Reader; aus_wissen: Laptop, Smart Home.
+- Offen für nächste Runde: Laptop/E-Reader/Smart Home mit Websuche nachprüfen (Suchbudget war leer), Reddit-Threads direkt.

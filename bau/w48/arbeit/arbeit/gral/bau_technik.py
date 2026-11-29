@@ -22,8 +22,8 @@ K.append({
   "preis_hinweis": "ca., Stand Nov 2026: Google hat die UVP im Oktober 2026 wegen gestiegener Speicherpreise von 549 € auf 649 € (128 GB) erhöht; Amazon und MediaMarkt verkauften es zuletzt teils ab rund 400 €. Händlerpreis ist hier der entscheidende Wert.",
   "warum": "Sieben Jahre Android- und Sicherheits-Updates, 120-Hz-OLED, Pixel-Kamera mit sehr guter Bildverarbeitung und ein 5.100-mAh-Akku, der im Notebookcheck-WLAN-Test knapp 20 Stunden lief. Chip ist der Tensor G4 aus dem Vorgänger – nicht der schnellste, im Alltag aber flüssig.",
   "einzigartig": {
-   "was_nur_er_kann": "Notruf über Satellit (Satellite SOS) in einem Handy um 400–500 € – erstmals in der A-Serie – zusammen mit sieben Jahren Update-Zusage.",
-   "gegenueber": "Samsung Galaxy A57/A37, Nothing Phone (4a) und Poco-Modelle bieten keinen Satelliten-Notruf; Satelliten-SOS gab es sonst nur in teureren Pixel-Topmodellen und iPhones.",
+   "was_nur_er_kann": "Notruf über Satellit (Satellite SOS) in einem Android-Handy um 400–500 € – erstmals in der Pixel-A-Serie – zusammen mit sieben Jahren Update-Zusage.",
+   "gegenueber": "Galaxy A57/A37, Nothing Phone (4a) und Poco F8 Pro haben keinen Satelliten-Notruf (aus_wissen); vorher gab es ihn bei Google nur in den teureren Pixel-9-/10-Topmodellen. Bei Apple bieten ihn auch günstigere iPhones.",
    "beleg": "Google-Store-Vergleich Pixel 10a vs. 9a und Berichte zum Marktstart (Feb 2026): erstes A-Modell mit Satellite SOS über neues Modem; Google-Support: 7 Jahre Updates ab Pixel 8."
   },
   "links": [
@@ -267,7 +267,7 @@ K.append({
   "warum": "240 W (PD 3.1, E-Marker), geflochtener Mantel, laut Anker über 300.000 Biegungen und 100 kg Zuglast – rund zehnmal mehr als das ältere Anker 765 (35.000 Biegungen). 24 Monate Garantie, Kabelbinder dabei.",
   "einzigartig": {
    "was_nur_er_kann": "Vom Hersteller auf 300.000 Biegezyklen ausgelegt – das „Kabel fürs Leben“ für Laptop und Handy.",
-   "gegenueber": "Typische 240-W-Kabel um 10 € (Ugreen, INIU, LISEN) geben keine oder deutlich niedrigere Biegezahlen an; Anker 765: 35.000.",
+   "gegenueber": "Typische 240-W-Kabel um 10 € (Ugreen, INIU, LISEN) nennen meist keine oder niedrigere Biegezahlen (aus_wissen); Ankers eigenes älteres 765: 35.000.",
    "beleg": "Notebookcheck zur Vorstellung und Anker-Produktseite (Herstellerangaben, kein unabhängiger Knicktest gefunden)."
   },
   "links": [
@@ -344,7 +344,7 @@ K.append({
   "warum": "Bei RTINGS und SoundGuys (Nov 2026) die Nummer 1. Vier statt drei Mikrofone pro Ohrhörer, ANC laut Sony 25 % stärker als beim Vorgänger; heise: Top-ANC, 90 Punkte. Klanglich laut Tests nochmals verbessert, mit LDAC für hochauflösenden Funk.",
   "einzigartig": {
    "was_nur_er_kann": "Spitzen-Geräuschunterdrückung zusammen mit LDAC-Hi-Res-Bluetooth für Android-Handys in einem Paar.",
-   "gegenueber": "AirPods Pro 3 und Bose QuietComfort Ultra Earbuds (2. Gen.) unterstützen kein LDAC; Sennheiser MTW5 hat schwächeres ANC.",
+   "gegenueber": "AirPods Pro 3 (nur AAC) und Bose QuietComfort Ultra Earbuds (2. Gen., aptX) unterstützen kein LDAC.",
    "beleg": "RTINGS-Bestenliste, SoundGuys (03.11.2026), heise-Test, Computerbase-Test. LDAC-Vergleich: aus_wissen."
   },
   "links": [
