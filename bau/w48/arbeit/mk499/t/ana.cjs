@@ -33,7 +33,7 @@ const inf=await p.evaluate(()=>SYNQUENZER.mkRecInfo());
 ok(JSON.stringify(inf.own.list)===JSON.stringify(W.slice().sort((a,b)=>a-b)),'eigene Wellen aktiv: '+inf.own.list.join(','));
 for(const n of W)ok(Math.abs((inf.steps[n+2].r)-(rs[n]||1))<.01,'r W'+n+' = '+inf.steps[n+2].r+' (MK2 '+(rs[n]||1)+')');
 // Genauigkeit: korrigierte eigene Teiltöne gegen die bekannte Welle (Teiltöne 1–16 relativ, und absolut)
-const acc=await p.evaluate(W=>{const out=[];for(const n of W){const t=MKREC.R.tabs.get(n);for(let j=0;j<7;j++){const o=t.oct[j];if(!o)continue;const hh=MKTAB.harm(n,MKTAB.OCTF[j]),g=MKTAB.norm(n,MKTAB.OCTF[j]);
+const acc=await p.evaluate(W=>{const out=[];for(const n of W){const t=MKREC.Q.tabs.get(n);for(let j=0;j<7;j++){const o=t.oct[j];if(!o)continue;const hh=MKTAB.harm(n,MKTAB.OCTF[j]),g=MKTAB.norm(n,MKTAB.OCTF[j]);
 let mx=0,md=[];const K=Math.min(16*Math.round(t.r>1.2?t.r:1),o.A.length-1);const top=Math.max(...Array.from(hh.A).slice(1,K+1).map(v=>v*g));
 for(let k=1;k<=K;k++){const a=hh.A[k]*g;if(a<top*Math.pow(10,-40/20))continue;const d=Math.abs(20*Math.log10(o.A[k]/a));md.push(d);if(d>mx)mx=d;}
 md.sort((a,b)=>a-b);out.push({n,j,mx:+mx.toFixed(3),med:+(md[md.length>>1]||0).toFixed(3),cnt:md.length});}}return out;},W);
@@ -41,7 +41,7 @@ const worst=acc.reduce((a,b)=>b.mx>a.mx?b:a);const med=acc.map(x=>x.med).sort((a
 ok(worst.mx<=2&&med<=1,'Teiltöne 1–16 (≥ −40 dB): größte Abw. '+worst.mx+' dB (W'+worst.n+' '+['C1','C2','C3','C4','C5','C6','C7'][worst.j]+'), Median '+med+' dB');
 console.log('je Oktave max:',acc.map(x=>'W'+x.n+'/'+x.j+':'+x.mx).join(' '));
 // Bezug nach Korrektur: Säge = 1/n ± 0,5 dB (Teiltöne 1–20)
-const sw=await p.evaluate(()=>{const st=MKREC.R.steps[2],H=MKREC.R.H;let mx=0;for(const t of st.res.tones){for(let k=1;k<=Math.min(20,t.A.length-1);k++){const a=t.A[k]/Math.pow(10,H(k*t.ft)/20),d=Math.abs(20*Math.log10(a/(2/(Math.PI*k))));if(d>mx)mx=d;}}return mx;});
+const sw=await p.evaluate(()=>{const st=MKREC.Q.steps[2],H=MKREC.Q.H;let mx=0;for(const t of st.res.tones){for(let k=1;k<=Math.min(20,t.A.length-1);k++){const a=t.A[k]/Math.pow(10,H(k*t.ft)/20),d=Math.abs(20*Math.log10(a/(2/(Math.PI*k))));if(d>mx)mx=d;}}return mx;});
 ok(sw<=.5,'Bezug nach Korrektur: Säge = 2/(πn) ± '+sw.toFixed(3)+' dB (Teiltöne 1–20, alle Oktaven)');
 // Klang: Speicherwelle mit eigener Tabelle gegen Platzhalter (gleiche Teiltöne → fast gleicher Klang); Platzhalter-Schalter bitgleich
 const snd=await p.evaluate(async()=>{

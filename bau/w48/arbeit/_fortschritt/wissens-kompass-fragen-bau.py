@@ -25,7 +25,7 @@ B.append(("mastering", "Mastering", [
        "a", "Im Mix stimmst du die einzelnen Spuren aufeinander ab. Beim Mastering wird der fertige Mix für alle Abspielgeräte vorbereitet und auf eine übliche Lautheit gebracht.",
        {"a": "2", "c": "1", "b": "0–1", "w": "0–1"}, "1.1"),
     wi("2", "LUFS ist das Maß für die gefühlte Lautheit eines Songs. Welcher Song ist lauter: einer mit −8 LUFS oder einer mit −12 LUFS?",
-       [("a", "der mit −8 LUFS"), ("b", "der mit −12 LUFS"), ("c", "beide gleich laut")],
+       [("a", "Der mit −8 LUFS"), ("b", "Der mit −12 LUFS"), ("c", "Beide gleich laut")],
        "a", "LUFS-Werte sind bei Musik fast immer negativ: Je näher an null, desto lauter. −8 LUFS ist also rund 4 dB lauter als −12 LUFS.",
        {"a": "2", "b": "1", "c": "1", "w": "1"}, "1.2"),
     wi("3", "Was macht ein Limiter am Ende der Kette?",

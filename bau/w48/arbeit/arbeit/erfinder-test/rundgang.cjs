@@ -90,7 +90,7 @@ const ok = [], fail = []; const pruef = (b, t, x = '') => (b ? ok : fail).push(t
   const mess = {};
   const m = async (name, fn) => { await p.evaluate(() => { window.__lt.length = 0; }); await fn(); await p.waitForTimeout(700); mess[name] = await p.evaluate(() => [...window.__lt]); };
   await m('Ampel-Filter', () => p.locator('[data-ampel="mythos"]').tap());
-  await m('Akte öffnen', () => p.locator('.karte').first().tap());
+  await m('Akte öffnen', () => p.locator('#ansicht a[href^="#/akte/"]').first().tap());
   await m('Zurück', () => p.goBack());
   await m('Suche tippen (3 Zeichen, Volltext laden)', () => p.locator('#q').type('Dam', { delay: 80 }));
   await m('Personen', () => p.locator('.leiste-unten a[data-tab="personen"]').tap());
