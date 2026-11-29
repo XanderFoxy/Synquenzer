@@ -28,8 +28,11 @@ Quellen gelesen: daten/europa_west_sued.json (IT, SM, MT, ES, PT, GR, CY), daten
 - IE fertig (3 neu: Soda bread, Boxty, Dublin coddle; Referenz Irish stew)
 - Alle 9 Bausteine fertig in daten/neu/bau-sued-gb.json/*.json
 
+- Zusammengeführt: daten/neu/sued-gb.json (Skript daten/neu/bau-sued-gb.json/zusammen.py, prüft Schema/Einheiten/Dubletten/https); 33 neu, 4 Korrekturen, keine Fehler; alle en/de-Wiki-URLs HTTP 200
+- Faktenprüfung nachgeschärft: Tiramisù (1969/1972 Le Beccherie), Lasagne (1284, Liber de coquina), Nidi di rondine, Tikka-Masala-Suppengeschichte
+
 ## Nächster Schritt
-Zusammenführen sued-gb.json + python-Prüfung.
+FERTIG – nur noch Abschlussbericht.
 
 ## Zwischenstand 1 (Web-Prüfung)
 - Käsekuchen: en.wikipedia Basque cheesecake: Namen euskal gazta-tarta / tarta de queso vasca / tarta de queso de La Viña; intern. Basque (burnt) cheesecake, San Sebastián cheesecake; 1988 Santiago Rivera; "burnt" lokal selten; NYT: Trendvorschau 2021. Deutsch: meist "Baskischer Käsekuchen" / "San Sebastian Cheesecake" (lecker.de, berliner-kurier), "gebrannter" selten.

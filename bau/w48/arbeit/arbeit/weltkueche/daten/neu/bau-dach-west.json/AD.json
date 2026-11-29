@@ -1,0 +1,91 @@
+{
+ "land": "Andorra",
+ "iso2": "AD",
+ "referenz": {
+  "name_des_gerichts": "Escudella (Escudella i carn d'olla)",
+  "schon_vorhanden": false,
+  "warum": "Die Wikipedia-Liste der Nationalgerichte nennt für Andorra die Escudella i carn d'olla, und das andorranische Tourismusamt stellt die Escudella als allgegenwärtiges Gericht der Landesküche vor, besonders im Winter und an Feiertagen. Ehrlich zum Streit: Auch der vorhandene Trinxat wird oft Nationalgericht genannt; er ist typischer für die Bergküche der Pyrenäen, die Escudella ist das große Fest- und Wintergericht. Beide Gerichte teilt Andorra mit dem benachbarten Katalonien.",
+  "quelle": [
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt Andorra", "url": "https://en.wikipedia.org/wiki/National_dish"},
+   {"titel": "Andorran recipes – Visit Andorra", "url": "https://visitandorra.com/en/gastronomy/andorran-recipes/"},
+   {"titel": "Andorran gastronomy – Visit Andorra", "url": "https://visitandorra.com/en/eating/andorran-gastronomy/"}
+  ]
+ },
+ "korrekturen": [
+  {
+   "gericht": "Kohl-Kartoffel-Pfanne mit Speck (Trinxat amb rosta)",
+   "feld": "herkunft",
+   "alt": "In Andorra wird es oft als Nationalgericht bezeichnet, eine offizielle Festlegung gibt es aber nicht …",
+   "neu": "In Andorra wird es oft als Nationalgericht bezeichnet – ebenso häufig wie die Escudella; eine offizielle Festlegung gibt es nicht …",
+   "grund": "Die Escudella ist in Nachschlagewerken das meistgenannte Nationalgericht Andorras; der Satz sollte das nicht verschweigen.",
+   "quelle": "https://en.wikipedia.org/wiki/National_dish"
+  },
+  {
+   "gericht": "Kohl-Kartoffel-Pfanne mit Speck (Trinxat amb rosta)",
+   "feld": "name",
+   "alt": "Kohl-Kartoffel-Pfanne mit Speck",
+   "neu": "Trinxat (Kohl-Kartoffel-Pfanne mit Speck)",
+   "grund": "Auch im Deutschen wird das Gericht unter seinem katalanischen Namen gesucht; die Umschreibung allein ist schwer wiederzufinden.",
+   "quelle": "https://en.wikipedia.org/wiki/Trinxat"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Escudella",
+   "original": "Escudella i carn d'olla",
+   "kurz": "Ein großer Topf mit Fleisch, Wurst, einem riesigen Fleischkloß, Kichererbsen und Wintergemüse – erst die Brühe mit Nudeln, dann Fleisch und Gemüse. Das Fest- und Wintergericht Andorras.",
+   "herkunft": "Die Escudella ist ein Eintopf der katalanischen Küche, zu der auch die Küche Andorras gehört; schon im 14. Jahrhundert beschrieb der Schriftsteller Francesc Eiximenis sie als tägliches Essen der Katalanen. Gegessen wird sie in zwei Gängen: zuerst die Brühe mit Nudeln oder Reis, dann das Fleisch („carn d'olla“) mit dem Gemüse. Typisch ist die „pilota“, ein großer, mit Knoblauch und Petersilie gewürzter Fleischkloß. In Andorra ist die Escudella besonders im Winter und an Feiertagen verbreitet; zu Weihnachten gibt es sie mit großen, schneckenförmigen Nudeln (galets). Am 17. Januar, dem Fest des heiligen Antonius, wird in Andorra traditionell öffentlich Escudella ausgegeben – das ist ein gern genannter Brauch, die genaue Form unterscheidet sich je nach Gemeinde.",
+   "urrezept": "Schweine-, Rind- und Hühnerfleisch, Knochen, Blut- und Bratwurst (botifarra), Kichererbsen, Kohl, Kartoffeln und Wurzelgemüse stundenlang in Wasser gekocht; dazu eine große Pilota aus Hackfleisch, Brot, Ei, Knoblauch und Petersilie.",
+   "heute": "Als Escudella de pagès (Bauernart) mit Gemüse und Fleisch in einem Topf, zu Weihnachten als Sopa de galets. Viele Familien kochen einen großen Topf und essen zwei Tage davon.",
+   "echt_tipps": [
+    "Kichererbsen am Vorabend einweichen",
+    "Pilota fest formen und erst in der letzten Stunde in die Brühe legen",
+    "Würste nur ziehen lassen, damit sie nicht platzen",
+    "Brühe abseihen und die Nudeln getrennt darin garen, damit sie nicht zerkochen"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Sopa de galets (Weihnachten)", "was": "Festliche Escudella mit großen, schneckenförmigen Nudeln, mit Fleisch verschiedener Tiere und einer Pilota."}
+   ],
+   "zutaten": [
+    {"menge": 200, "einheit": "g", "zutat": "getrocknete Kichererbsen"},
+    {"menge": 500, "einheit": "g", "zutat": "Rinderbrust oder Beinscheibe"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Hähnchenschenkel"},
+    {"menge": 300, "einheit": "g", "zutat": "Schweinerippchen oder Schweineschulter"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Rinder- oder Schinkenknochen"},
+    {"menge": 3, "einheit": "l", "zutat": "Wasser"},
+    {"menge": 300, "einheit": "g", "zutat": "gemischtes Hackfleisch für die Pilota"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Ei"},
+    {"menge": 2, "einheit": "EL", "zutat": "Semmelbrösel"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Knoblauchzehen, fein gehackt"},
+    {"menge": 2, "einheit": "EL", "zutat": "gehackte Petersilie"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Botifarra oder grobe Bratwürste"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Karotten"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Lauchstange"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Stange Staudensellerie"},
+    {"menge": 400, "einheit": "g", "zutat": "Kartoffeln"},
+    {"menge": 0.5, "einheit": "Stk", "zutat": "Weißkohl oder Wirsing"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 150, "einheit": "g", "zutat": "große Muschelnudeln (galets) oder Reis"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Kichererbsen über Nacht einweichen und abgießen.",
+    "Rindfleisch, Hähnchen, Schweinefleisch und Knochen mit dem Wasser aufkochen, abschäumen, Kichererbsen zugeben und bei kleiner Hitze 90 Minuten köcheln.",
+    "Für die Pilota Hackfleisch, Ei, Brösel, Knoblauch, Petersilie und eine Prise Salz verkneten und zu einem großen, länglichen Kloß formen.",
+    "Pilota, Würste, Karotten, Lauch, Sellerie und das Salz in den Topf geben und 30 Minuten weiterkochen.",
+    "Kartoffeln in großen Stücken und Kohl in Spalten zugeben und weitere 25 Minuten garen.",
+    "Etwa 1,5 l Brühe abseihen und die Nudeln oder den Reis darin garen; als ersten Gang servieren.",
+    "Fleisch, Würste, Pilota in Scheiben, Kichererbsen und Gemüse auf einer Platte anrichten und als zweiten Gang servieren."
+   ],
+   "zeit_min": 180,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Escudella i carn d'olla – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Escudella_i_carn_d%27olla"},
+    {"titel": "Andorran recipes – Visit Andorra", "url": "https://visitandorra.com/en/gastronomy/andorran-recipes/"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Katalonien und Andorra ein Klassiker, international kaum verbreitet."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}

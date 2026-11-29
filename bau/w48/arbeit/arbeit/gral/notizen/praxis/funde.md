@@ -71,3 +71,10 @@
 - Gerd Kommer, Souverän investieren mit Indexfonds und ETFs (2002, Campus): >150.000 verkauft, 7 Neuauflagen (zuletzt 2025), Deutscher Finanzbuchpreis 2016 (de.wikipedia)
 - Housel, The Psychology of Money 2020, Harriman House (en.wikipedia)
 - Finanztip: gemeinnützige Finanztip Stiftung, Artikel kostenlos, Leitung Hermann-Josef Tenhagen seit 2014; Newsletter >1 Mio; 2026 Petition Altersvorsorgedepot (de.wikipedia)
+- Saidi Sulilatu (Finanztip-Chefredakteur), Finanzen ganz einfach, Droemer Knaur 3.11.2025, ISBN 978-3-426-56301-4 (aus URL), eine Woche später Platz 1 Spiegel-Bestseller Sachbuch (de.wikipedia Finanztip)
+- Seneca De brevitate vitae (um 49 n. Chr.): Reclam Lat./Dt. Marion Giebel; Übers. Otto Apelt, Meiner 1923 -> Internet Archive https://archive.org/details/von-der-kuerze-des-lebens-seneca (Link aus de.wikipedia; Apelt gest. 1932 -> gemeinfrei)
+- Atomic Habits (James Clear 2018): fast 20 Mio verkauft (Feb 2024), 260 Wochen NYT-Bestsellerliste; '1% besser jeden Tag' (en.wikipedia). dt. 'Die 1%-Methode' Goldmann aus Wissen
+- Duhigg, The Power of Habit (Random House 2012): Habit Loop Auslöser-Routine-Belohnung; NYT-Bestseller (en.wikipedia)
+- David Allen, Getting Things Done 2001, Neuausgabe 2015 (en.wikipedia)
+- Covey, 7 Habits 1989, >20 Mio bis 2012 (en.wikipedia)
+- Burkeman, Four Thousand Weeks 2021, NYT-Bestseller; ca. 4000 Wochen bei 80 Jahren (en.wikipedia)
