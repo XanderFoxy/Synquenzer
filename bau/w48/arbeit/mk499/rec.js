@@ -16,9 +16,10 @@ return{t:'Speicherwelle '+(k-2),l:['OSC1 WAVE: 6. Stellung (Speicherwellen)','OS
 }
 // ---------- Analyse (in Häppchen ≤ 8 ms) ----------
 function sliced(g,ctl){return new Promise((res,rej)=>{const go=()=>{const t0=performance.now();try{for(;;){if(ctl&&ctl.cancel){res(null);return;}const r=g.next();if(r.done){res(r.value);return;}if(performance.now()-t0>7)break;}}catch(e){rej(e);return;}setTimeout(go,0);};go();});}
+function*envG(x,hop,o){const n=Math.floor(x.length/hop),E=new Float32Array(n);for(let i=0;i<n;i++){let s=0;const a=i*hop,b=Math.min(x.length,a+2*hop);for(let j=a;j<b;j++){const v=x[j];s+=v*v;}E[i]=10*Math.log10(s/Math.max(1,b-a)+1e-14);if((i&4095)===4095)yield;}o.E=E;}
 function envOf(x,hop){const n=Math.floor(x.length/hop),E=new Float32Array(n);for(let i=0;i<n;i++){let s=0;const a=i*hop,b=Math.min(x.length,a+2*hop);for(let j=a;j<b;j++){const v=x[j];s+=v*v;}E[i]=10*Math.log10(s/Math.max(1,b-a)+1e-14);}return E;}
-function tonesOf(x,sr){
-const hop=Math.max(1,Math.round(sr*.004)),E=envOf(x,hop);if(E.length<20)return{T:[],fl:-140,pk:-140};
+function tonesOf(x,sr,E0){
+const hop=Math.max(1,Math.round(sr*.004)),E=E0||envOf(x,hop);if(E.length<20)return{T:[],fl:-140,pk:-140};
 const s=Float32Array.from(E).sort(),fl=s[Math.floor(s.length*.08)],pk=s[Math.min(s.length-1,Math.floor(s.length*.995))];
 if(pk-fl<18||pk<-75)return{T:[],fl,pk};
 const on=fl+Math.max(12,.35*(pk-fl)),off=on-4,gap=Math.round(.12*sr/hop),T=[];let st=-1,low=0;
@@ -100,9 +101,14 @@ return o;
 }
 // ---------- Dateien lesen (WAV, AIFF) ----------
 function ext80(v,o){const e=v.getUint16(o)&32767,s=v.getUint16(o)&32768?-1:1,hi=v.getUint32(o+2),lo=v.getUint32(o+6);if(!e&&!hi&&!lo)return 0;return s*(hi*4294967296+lo)*Math.pow(2,e-16383-63);}
-function pcm(v,off,len,ch,bits,fl,le,sr){
-const bps=bits>>3,fr=Math.floor(len/(ch*bps)),out=[];if(!fr||!ch||!bps)return{err:'leer'};
-for(let c=0;c<ch;c++)out.push(new Float32Array(fr));
+function*pcmG(v,off,len,ch,bits,fl,le,sr,o){const r=pcm(v,off,len,ch,bits,fl,le,sr,1);if(r.err){o.r=r;return;}const fr=r.fr;for(let i0=0;i0<fr;i0+=65536){pcmFill(v,r,i0,Math.min(fr,i0+65536));yield;}o.r={sr,ch:r.ch};}
+function pcmFill(v,r,i0,i1){const{off,ch,bps,bits,fl,le}=r.m,out=r.ch;for(let i=i0,p=off+i0*ch*bps;i<i1;i++)for(let c=0;c<ch;c++,p+=bps){let x;
+if(fl)x=bits===64?v.getFloat64(p,le):v.getFloat32(p,le);else if(bits===16)x=v.getInt16(p,le)/32768;
+else if(bits===24){const b0=v.getUint8(p),b1=v.getUint8(p+1),b2=v.getUint8(p+2);let u=le?b0|b1<<8|b2<<16:b2|b1<<8|b0<<16;if(u&8388608)u-=16777216;x=u/8388608;}
+else if(bits===32)x=v.getInt32(p,le)/2147483648;else x=le?(v.getUint8(p)-128)/128:v.getInt8(p)/128;out[c][i]=x;}}
+function pcm(v,off,len,ch,bits,fl,le,sr,lazy){
+const bps=bits>>3,fr=Math.floor(len/(ch*bps)),out=[];if(!fr||!ch||!bps)return{err:'leer'};if(!(bits===8||bits===16||bits===24||bits===32||fl&&bits===64))return{err:'fmt',why:bits+' Bit'};
+for(let c=0;c<ch;c++)out.push(new Float32Array(fr));if(lazy)return{fr,ch:out,m:{off,ch,bps,bits,fl,le}};
 for(let i=0,p=off;i<fr;i++)for(let c=0;c<ch;c++,p+=bps){let x;
 if(fl)x=bits===64?v.getFloat64(p,le):v.getFloat32(p,le);
 else if(bits===16)x=v.getInt16(p,le)/32768;
@@ -277,7 +283,7 @@ const colA=el('div',''),colB=el('div','');colA.append(cIn,cM);colB.append(cS);pr
 // Dateien
 const pd=el('section','mkr-p');pd.dataset.p='dat';
 const cD=el('div','mkr-c','<h4>Ersatzweg: Dateien</h4><p>WAV oder AIFF aus „Dateien“. Namen: <b>test</b>, <b>ref-saege</b>, <b>sw-01</b> … <b>sw-64</b> (oder je 8 Wellen <b>sw-01-08</b> … <b>sw-57-64</b> mit ≥ 3 s Stille dazwischen), <b>stille</b>. Zuerst die Testdatei prüfen.</p>');
-const rD=el('div','mkr-row'),bTest=el('button','mkr-btn','Testdatei prüfen'),bFiles=el('button','mkr-btn go','Dateien laden'),bAna=el('button','mkr-btn','Auswerten'),bStop=el('button','mkr-btn','Abbrechen');
+const rD=el('div','mkr-row'),bTest=el('button','mkr-btn mkr-test','Testdatei prüfen'),bFiles=el('button','mkr-btn go mkr-files','Dateien laden'),bAna=el('button','mkr-btn mkr-ana','Auswerten'),bStop=el('button','mkr-btn mkr-stop','Abbrechen');
 const inT=document.createElement('input'),inF=document.createElement('input');for(const i of[inT,inF]){i.type='file';i.hidden=true;i.className='mkr-in';}inF.multiple=true;inT.dataset.k='test';inF.dataset.k='files';
 on(bTest,'click',()=>{inT.value='';inT.click();});on(bFiles,'click',()=>{inF.value='';inF.click();});
 on(inT,'change',()=>filesIn(inT.files,true));on(inF,'change',()=>filesIn(inF.files,false));on(bAna,'click',()=>filesRun());on(bStop,'click',()=>{if(Q.busy)Q.busy.cancel=true;});

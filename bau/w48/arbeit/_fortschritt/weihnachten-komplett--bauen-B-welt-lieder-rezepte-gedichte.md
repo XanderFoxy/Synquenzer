@@ -21,5 +21,8 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] _bau/b-teile/02-welt.js (Länder-Kacheln+Filter+Suche, Land-Detail mit Gruß groß+Vorlesen, Zeitleiste UR{}, Was-dazugehört-Kacheln)
 - [x] 03-lieder.js (Geschichten-Karten, Alle Lieder mit Filtern, Kaufknöpfe, Download, Spieluhr), 04-rezepte.js (Regler, Schritt-Modus+WakeLock), 05-gedichte.js (Leseblatt, Vorleser strophenweise), 06-suche.js (Index über alles, window.WZB)
 - [x] _bau/bereiche-bauen.sh -> bereiche.js (node --check ok)
+- [x] _bau/patch3.py auf app.js angewandt (VERSION 2, Lader bereicheLaden/bereich(), window.WZ; app.js 64,7 -> 43 KB). Sicherung Stand A: _bau/vorher-A/
+- [x] index.html: Suchknöpfe, Lieder-Segmente, v-suche, i-suche, ?v=2; style.css: .kopf.mit-suche
+- [x] bereiche.css geschrieben; sw.js wz-2 mit KERN + REST (alle Dateien)
 ## Nächster Schritt
-- app.js umbauen (_bau/patch3.py: alte Bereichs-Funktionen raus, Lader + window.WZ rein), index.html (Suche, Segmente Lieder, v=2), bereiche.css, sw.js wz-2 in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
+- alter Test _bau/test.js laufen lassen, dann _bau/test-b.js schreiben + laufen in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)

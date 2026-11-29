@@ -391,6 +391,9 @@ h2 { font-size: 22px; }
 
 .legende { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
 .legende .chip { min-height: 40px; padding: 0 12px; font-size: 14px; }
+/* Tippfläche 44 px: unsichtbar 2 px über und unter den Chip (Zeilenabstand 6 px, nichts überlappt) */
+.legende .chip { position: relative; }
+.legende .chip::after { content: ""; position: absolute; left: 0; right: 0; top: -2px; bottom: -2px; }
 .legende .chip[aria-pressed="false"] { opacity: .45; }
 .marker { width: 16px; height: 16px; flex: none; background: var(--farbe); display: inline-block; }
 .marker.r-vorlaeufer { border-radius: 50%; background: transparent; border: 3px solid var(--farbe); }
@@ -466,6 +469,8 @@ h2 { font-size: 22px; }
 
 /* ---------- Personen ---------- */
 .personen-liste { list-style: none; margin: 0; padding: 0; }
+/* über 700 Einträge: was außerhalb des Bildschirms liegt, wird erst beim Hinscrollen gesetzt (schneller Aufbau) */
+.personen-liste li:not(.buchstabe) { content-visibility: auto; contain-intrinsic-size: auto 62px; }
 .personen-liste li.buchstabe { font: 700 14px/1 var(--f-schreib); color: var(--rot-text); padding: 18px 4px 6px; letter-spacing: .1em; position: sticky; top: calc(var(--kopf-h) + var(--sa-t)); background: var(--papier); z-index: 1; }
 .personen-liste a {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center;

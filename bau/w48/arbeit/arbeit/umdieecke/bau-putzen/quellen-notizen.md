@@ -195,3 +195,9 @@
   https://www.zdfheute.de/ratgeber/buegeln-ohne-buegeleisen-kleidung-faltenfrei-100.html
   https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/richtig-buegeln-2826964
   https://www.blick.ch/life/mode/buegeln-ohne-buegeleisen-tipps-fuer-faltenfreie-kleidung-id16063195.html
+## Wachs
+- Öko-Test: heiße und kalte Tipps; Tischdecke einige Stunden einfrieren, dann Küchen-/Löschpapier auf+unter den Fleck, Bügeleisen mittlere Hitze ohne Dampf; Teppich: Eiswürfelbeutel, Bügeleisen nicht zu lange; farbiges Wachs -> Restflecken
+  https://www.oekotest.de/bauen-wohnen/Wachsflecken-entfernen-Diese-heissen-und-kalten-Tipps-helfen-bei-Kerzenwachs_13405_1.html
+  https://utopia.de/ratgeber/wachsflecken-entfernen-so-wirst-du-kerzenwachs-wieder-los
+  https://www.stuttgarter-zeitung.de/wissen/wachs-entfernen-tischdecke-mhsd-79223838.html
+  https://www.oekotest.de/bauen-wohnen/Kerzenwachs-aus-Glaesern-entfernen-So-gehts-ohne-Schrubben_15002_1.html (Inhalt nicht gesehen)

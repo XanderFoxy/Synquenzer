@@ -9,3 +9,6 @@
 - US-Fakten: Complete WCS (Okt/Nov 2007) = Best-of, >100 Szenarien aus 11 Baenden, 512 S., HARDCOVER mit CD-ROM, ca. 18,5x15 cm (Quelle schweitzer-online, B&N). Ultimate WCS (2012, 9781452108285) gross 26x21 cm, Ill. Brenda Brown (Hardie Grant). Original-Cover gelb mit schwarz/rot, Warnschild mit Figur vor Krokodil (Museumsshop-Beschreibung).
 - ISBN-Pruefziffern alle OK (Python).
 - Naechster Schritt: Alternativen (Kiosk-Bookazines Survival/Tricks, Lifehacks-Buecher mit Piktogrammen, Collins Gem SAS), dann JSON schreiben.
+- Weitere Fakten: US-Original 0811825558: 176 S., 18 cm, Paperback (Bibliothekskatalog Centre County). Extreme Edition 2005 Paperback 978-0-8118-4538-0. Life Hacks (Keith Bradford) dt.: "Life Hacks: 1000 Tricks, die das Leben leichter machen", Rowohlt TB/rororo 24.11.2015, 208 S., 978-3-499-63104-7, Ill. Kathy Konkle; Folgeband Uni Hacks 2018.
+- Ohne Treffer: Kiosk-Bookazines Survival, MacGyver-Reihe dt., Boys' Book of Survival dt.
+- Naechster Schritt: JSON buecher-runde2.json schreiben + pruefen.

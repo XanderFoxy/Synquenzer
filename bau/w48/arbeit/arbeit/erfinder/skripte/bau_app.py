@@ -22,7 +22,7 @@ import re
 import sys
 import unicodedata
 
-FASSUNG = 1
+FASSUNG = 2
 STAND = '2026-11-28'
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

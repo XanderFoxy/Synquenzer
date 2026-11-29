@@ -5,6 +5,14 @@ FANSEITE = {'garfield-freunde': '../garfield/', 'alf': '../alf/'}
 GENRE_SYMBOL = {'Action': 'blitz', 'Drama': 'maske', 'Familie': 'haus', 'Komödie': 'lachen', 'Krimi': 'lupe',
                 'Science-Fiction': 'rakete', 'Zeichentrick': 'pinsel'}
 
+def pruef_link(u, titel):
+    # Direkte JustWatch-Seiten (/de/Serie/<name>) waren aus der Sandbox nicht prüfbar und Namen können sich ändern.
+    # Die Suchseite funktioniert immer und führt zum selben Eintrag.
+    import urllib.parse
+    if u.startswith('https://www.justwatch.com/de/Serie/'):
+        return 'https://www.justwatch.com/de/suche?q=' + urllib.parse.quote(titel.split(' – ')[0])
+    return u
+
 def dienst_art(d):
     s = d.lower()
     if s.startswith('kein'):
@@ -46,7 +54,7 @@ def baue(r, info):
         c = {'id': x['id'], 'titel': x['titel_de'], 'original': x['titel_original'] if x['titel_original'] != x['titel_de'] else None,
              'jahre': x['jahre'], 'land': x['land'], 'genre': x['genre'], 'text': x['kurz'], 'kult': x['warum_kult'],
              'de': x['deutsche_ausstrahlung'], 'stream': stream, 'kaufen': [{'art': k['art'], 'hinweis': k['hinweis']} for k in x['kaufen_de']],
-             'status': x['status'], 'status_warum': x['status_warum'], 'pruefen': x['quelle_verfuegbarkeit'],
+             'status': x['status'], 'status_warum': x['status_warum'], 'pruefen': pruef_link(x['quelle_verfuegbarkeit'], x['titel_de']),
              'q': S.q(x['quellen']), 'f': f, 'herkunft': 'de' if 'Deutschland' in x['land'] else 'int',
              'fanseite': FANSEITE.get(x['id'])}
         serien.append({k: v for k, v in c.items() if v not in (None, '', [])})

@@ -147,7 +147,7 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Alle Staffeln auf DVD; im Stream laut Anbieterseite komplett.",
-       "pruefen": "https://www.justwatch.com/de/Serie/The-A-Team",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Das%20A-Team",
        "q": [
         4,
         5,
@@ -185,7 +185,7 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Nicht alle Folgen hatten lange eine deutsche Fassung; einige Folgen der Staffeln 3–5 liefen erst 2021 im Bezahlfernsehen. Ob es eine deutsche Komplettbox gibt, ist unklar.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Ein-Colt-fuer-alle-Faelle",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Ein%20Colt%20f%C3%BCr%20alle%20F%C3%A4lle",
        "q": [
         7,
         8
@@ -222,7 +222,7 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Mit Gesamtbox plus Staffel-4-DVD ist alles auf Deutsch zu haben.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Airwolf",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Airwolf",
        "q": [
         9,
         10
@@ -262,7 +262,7 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Die ARD-Fassung war gekürzt (Vietnam-Bezüge entfernt); die Blu-ray-Box enthält alles.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Magnum",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Magnum",
        "q": [
         11,
         12
@@ -308,7 +308,7 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Nach langen Rechteverhandlungen kam die erste DVD erst 2005; inzwischen ist alles erschienen.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Miami-Vice",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Miami%20Vice",
        "q": [
         13,
         14
@@ -348,7 +348,7 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Deutsche DVDs haben sogar die Originalsongs, die auf US-DVDs teils ersetzt wurden. Eine Folge lief wegen ihres Nazi-Themas lange nicht und kam erst 2013 im Original mit Untertiteln.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Trio-mit-vier-Faeusten",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Trio%20mit%20vier%20F%C3%A4usten",
        "q": [
         15,
         16
@@ -388,7 +388,7 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Seit 2015 umstritten: Auf dem Autodach prangt die Flagge der Südstaaten-Konföderation; in den USA verschwanden Wiederholungen und lizenziertes Spielzeug mit der Flagge. Kein Abo-Stream in DE gefunden.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Ein-Duke-kommt-selten-allein",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Ein%20Duke%20kommt%20selten%20allein",
        "q": [
         17,
         18
@@ -421,6 +421,12 @@
          "stand": "einzelne Folgen gemeldet, unklar",
          "art": "gratis",
          "unsicher": true
+        },
+        {
+         "d": "Prime Video",
+         "stand": "laut Berichten zur Neuauflage (Aug. 2026) kommt auch die Originalserie dazu – ob schon abrufbar, unklar",
+         "art": "abo",
+         "unsicher": true
         }
        ],
        "kaufen": [
@@ -439,7 +445,8 @@
        "q": [
         19,
         20,
-        21
+        21,
+        22
        ],
        "f": [
         "stream",
@@ -473,10 +480,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Auf DVD komplett, aber nicht im deutschen Stream. Die Serie war jahrelang auf keinem Dienst zu finden; als Grund werden die Musikrechte genannt – Zusammenhang laut Medienberichten, nicht amtlich bestätigt.",
-       "pruefen": "https://www.justwatch.com/de/Serie/das-model-und-der-schnueffler",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Das%20Model%20und%20der%20Schn%C3%BCffler",
        "q": [
-        22,
-        23
+        23,
+        24
        ],
        "f": [
         "kauf",
@@ -512,8 +519,8 @@
        "status_warum": "Auf DVD vollständig; im Abo-Stream nicht sicher belegt.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Remington%20Steele",
        "q": [
-        24,
-        25
+        25,
+        26
        ],
        "f": [
         "kauf",
@@ -552,8 +559,8 @@
        "status_warum": "Auf DVD und im Gratis-Stream laut Anbieter vollständig.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Mord%20ist%20ihr%20Hobby",
        "q": [
-        26,
-        27
+        27,
+        28
        ],
        "f": [
         "stream",
@@ -597,8 +604,8 @@
        "status_warum": "Die ARD kürzte jede Folge um rund drei Minuten und ließ sieben frühe Folgen ganz aus; sie liefen erst 2011 im Bezahlfernsehen im Original mit Untertiteln.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Dallas",
        "q": [
-        28,
-        29
+        29,
+        30
        ],
        "f": [
         "stream",
@@ -638,10 +645,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "ZDF kürzte viele Folgen; auf DVD sind fehlende Stellen im Original mit Untertiteln. Spätere Staffeln auf Deutsch nicht sicher belegt. Nicht verwechseln mit der Neuauflage von 2017.",
-       "pruefen": "https://www.justwatch.com/de/Serie/der-denver-clan",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Der%20Denver-Clan",
        "q": [
-        30,
-        31
+        31,
+        32
        ],
        "f": [
         "stream",
@@ -675,10 +682,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Staffel 4–9 sind auf Deutsch nicht auf DVD erschienen (laut Händler- und Fanforen, nicht amtlich).",
-       "pruefen": "https://www.justwatch.com/de/Serie/falcon-crest",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Falcon%20Crest",
        "q": [
-        32,
-        33
+        33,
+        34
        ],
        "f": [
         "kauf",
@@ -717,10 +724,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Alle drei Teile auf DVD; Teil 1 und 2 wurden dafür auf Breitbild beschnitten.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Fackeln-im-Sturm",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Fackeln%20im%20Sturm",
        "q": [
-        34,
-        35
+        35,
+        36
        ],
        "f": [
         "kauf",
@@ -758,10 +765,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Die DVD verzögerte sich lange wegen eines Rechtestreits um die Titelmusik. Deutschland hat die bessere Fassung: In den USA erschien nur eine gekürzte DVD.",
-       "pruefen": "https://www.justwatch.com/de/Serie/ALF",
+       "pruefen": "https://www.justwatch.com/de/suche?q=ALF",
        "q": [
-        36,
-        37
+        37,
+        38
        ],
        "f": [
         "stream",
@@ -804,10 +811,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Musikrechte: Ab Staffel 3 wurde auf den DVDs das Titellied „Love and Marriage“ durch ein Instrumentalstück ersetzt.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Eine-schrecklich-nette-Familie",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Eine%20schrecklich%20nette%20Familie",
        "q": [
-        38,
-        39
+        39,
+        40
        ],
        "f": [
         "stream",
@@ -844,8 +851,8 @@
        "status_warum": "Nur einzelne Staffeln im Stream gemeldet; eine deutsche Komplettausgabe ist nicht belegt.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Wer%20ist%20hier%20der%20Boss",
        "q": [
-        40,
-        41
+        41,
+        42
        ],
        "f": [
         "stream",
@@ -890,8 +897,8 @@
        "status_warum": "Digital komplett zu kaufen; die Fortsetzung „Fuller House“ lief bei Netflix.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Full%20House",
        "q": [
-        42,
-        43
+        43,
+        44
        ],
        "f": [
         "stream",
@@ -924,10 +931,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Nach den Missbrauchsvorwürfen gegen den Hauptdarsteller nahmen US-Sender ab 2014 Wiederholungen aus dem Programm; in Deutschland bei keinem großen Dienst im Abo. DVDs sind erschienen, im Handel aber selten.",
-       "pruefen": "https://www.justwatch.com/de/Serie/The-Cosby-Show",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Die%20Bill%20Cosby%20Show",
        "q": [
-        44,
-        45
+        45,
+        46
        ],
        "f": [
         "kauf",
@@ -966,10 +973,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Die DVD-Reihe wurde dank einer Fan-Petition fortgesetzt; manche geschnittenen Szenen nur im Original.",
-       "pruefen": "https://www.justwatch.com/de/Serie/The-Golden-Girls",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Golden%20Girls",
        "q": [
-        46,
-        47
+        47,
+        48
        ],
        "f": [
         "stream",
@@ -1003,10 +1010,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Musikrechte: Die vielen Originalsongs machten DVD und Stream jahrelang unmöglich; die US-Komplettbox kam erst 2014. Nicht verwechseln mit der Neuauflage 2021.",
-       "pruefen": "https://www.justwatch.com/de/Serie/The-Wonder-Years",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Wunderbare%20Jahre",
        "q": [
-        48,
-        49
+        49,
+        50
        ],
        "f": [
         "stream",
@@ -1040,10 +1047,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Von sieben Staffeln sind nur zwei auf deutscher DVD erschienen.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Familienbande",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Familienbande",
        "q": [
-        50,
-        51
+        51,
+        52
        ],
        "f": [
         "kauf",
@@ -1080,8 +1087,8 @@
        "status_warum": "Nur zwei von sieben Staffeln auf deutscher DVD.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Unser%20lautes%20Heim",
        "q": [
-        52,
-        53
+        53,
+        54
        ],
        "f": [
         "stream",
@@ -1120,8 +1127,8 @@
        "status_warum": "Im Abo-Stream komplett gemeldet. Die ZDF-Fassung „Prost Helmut“ verlegte die Handlung frei nach Deutschland.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Cheers",
        "q": [
-        54,
-        55
+        55,
+        56
        ],
        "f": [
         "stream",
@@ -1156,8 +1163,8 @@
        "status_warum": "Musikrechte: Die US-DVD-Reihe stockte wegen hoher Lizenzkosten für Lieder, die die Hauptdarsteller in den Folgen singen.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Ein%20Grieche%20erobert%20Chicago",
        "q": [
-        56,
-        57
+        57,
+        58
        ],
        "f": [
         "kauf",
@@ -1190,10 +1197,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Nach einem rassistischen Tweet der Hauptdarstellerin 2018 wurde die Neuauflage abgesetzt; die zehnte Staffel lief in Deutschland nie. Die Originalserie ist nicht im Stream.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Roseanne",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Roseanne",
        "q": [
-        58,
-        59
+        59,
+        60
        ],
        "f": [
         "kauf",
@@ -1233,8 +1240,8 @@
        "status_warum": "Auf Disc vollständig, aber in keinem Stream.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Parker%20Lewis",
        "q": [
-        60,
-        61
+        61,
+        62
        ],
        "f": [
         "kauf",
@@ -1276,10 +1283,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Alles auf Disc und im Abo-Stream.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Raumschiff-Enterprise-Das-naechste-Jahrhundert",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Raumschiff%20Enterprise",
        "q": [
-        62,
-        63
+        63,
+        64
        ],
        "f": [
         "stream",
@@ -1313,10 +1320,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Mehrteiler und Serie zusammen auf DVD. Nicht verwechseln mit der Neuauflage von 2009.",
-       "pruefen": "https://www.justwatch.com/de/Serie/V-Die-ausserirdischen-Besucher-kommen",
+       "pruefen": "https://www.justwatch.com/de/suche?q=V",
        "q": [
-        64,
-        65
+        65,
+        66
        ],
        "f": [
         "kauf",
@@ -1348,10 +1355,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Nur zehn Folgen, alle auf DVD; nicht im Stream.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Galactica-1980",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Galactica%201980",
        "q": [
-        66,
-        67
+        67,
+        68
        ],
        "f": [
         "kauf",
@@ -1390,8 +1397,8 @@
        "status_warum": "Auf Disc vollständig, nicht im Stream.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Unglaubliche%20Geschichten",
        "q": [
-        68,
-        69
+        69,
+        70
        ],
        "f": [
         "kauf",
@@ -1426,8 +1433,8 @@
        "status_warum": "Musikrechte: Ab der zweiten Staffel wurden auf den DVDs viele Originalsongs durch Instrumentalmusik ersetzt.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Zur%C3%BCck%20in%20die%20Vergangenheit",
        "q": [
-        70,
-        71
+        71,
+        72
        ],
        "f": [
         "kauf",
@@ -1471,10 +1478,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Im Abo-Stream und auf Disc verfügbar.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Twin-Peaks",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Das%20Geheimnis%20von%20Twin%20Peaks",
        "q": [
-        72,
-        73
+        73,
+        74
        ],
        "f": [
         "stream",
@@ -1514,8 +1521,8 @@
        "status_warum": "Vollständig auf Disc und im Gratis-Stream. Nicht verwechseln mit den Neuauflagen bei Netflix und dem Kinofilm.",
        "pruefen": "https://www.justwatch.com/de/suche?q=He-Man",
        "q": [
-        74,
-        75
+        75,
+        76
        ],
        "f": [
         "stream",
@@ -1556,7 +1563,7 @@
        "status_warum": "Alle Folgen synchronisiert und auf Disc erschienen. Die Netflix-Neuauflage (2018) ist eine andere Serie.",
        "pruefen": "https://www.justwatch.com/de/suche?q=She-Ra",
        "q": [
-        76
+        77
        ],
        "f": [
         "kauf",
@@ -1593,10 +1600,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Auf Disc und im Abo-Stream.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Saber-Rider-und-die-Star-Sheriffs",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Saber%20Rider%20und%20die%20Starsheriffs",
        "q": [
-        77,
-        78
+        78,
+        79
        ],
        "f": [
         "stream",
@@ -1629,10 +1636,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Kein sicherer Stream; ein Hörspiel-Neustart nutzt die alten ZDF-Sprecher und Bruhn-Musik.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Captain-Future",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Captain%20Future",
        "q": [
-        79,
-        80
+        80,
+        81
        ],
        "f": [
         "kauf",
@@ -1675,10 +1682,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Vollständig auf Disc; im Abo-Stream gemeldet.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Es-war-einmal-der-Mensch",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Es%20war%20einmal%20%E2%80%A6%20der%20Mensch",
        "q": [
-        81,
-        82
+        82,
+        83
        ],
        "f": [
         "stream",
@@ -1713,8 +1720,8 @@
        "status_warum": "Im Abo-Stream vollständig gelistet.",
        "pruefen": "https://www.disneyplus.com/de-de/series/gummibarenbande/5fsfHK1wWJSE",
        "q": [
-        83,
-        84
+        84,
+        85
        ],
        "f": [
         "stream",
@@ -1749,8 +1756,8 @@
        "status_warum": "Im Abo-Stream gemeldet; die Sprecher wechselten zwischen Staffel 1 und den späteren Staffeln.",
        "pruefen": "https://www.justwatch.com/de/suche?q=DuckTales",
        "q": [
-        85,
-        86
+        86,
+        87
        ],
        "f": [
         "stream",
@@ -1788,10 +1795,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Einzelne Staffeln zum Kauf und gratis gemeldet; ob alle 9 Staffeln auf Deutsch zu haben sind, ist unklar.",
-       "pruefen": "https://www.justwatch.com/de/Serie/The-Smurfs",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Die%20Schl%C3%BCmpfe",
        "q": [
-        87,
-        88
+        88,
+        89
        ],
        "f": [
         "stream",
@@ -1827,7 +1834,7 @@
        "status_warum": "Erst 2021 auf deutscher DVD; Vollständigkeit der Box nicht geprüft, kein Stream belegt.",
        "pruefen": "https://www.justwatch.com/de/suche?q=ThunderCats",
        "q": [
-        89
+        90
        ],
        "f": [
         "kauf",
@@ -1863,7 +1870,7 @@
        "status_warum": "Im Stream komplett, auf deutscher DVD unvollständig. 2022 kam ein Spielfilm auf Disney+.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Chip%20und%20Chap",
        "q": [
-        90
+        91
        ],
        "f": [
         "stream",
@@ -1898,7 +1905,7 @@
        "status_warum": "Für Deutschland keine sichere Bezugsquelle belegt.",
        "pruefen": "https://www.justwatch.com/de/suche?q=BraveStarr",
        "q": [
-        91
+        92
        ],
        "f": [
         "kauf",
@@ -1934,8 +1941,8 @@
        "status_warum": "Schon im TV liefen nur Teile; eine vollständige deutsche Ausgabe gibt es laut Wikipedia nicht.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Transformers%201984",
        "q": [
-        92,
-        93
+        93,
+        94
        ],
        "f": [
         "kauf",
@@ -1970,8 +1977,8 @@
        "status_warum": "Auf DVD vollständig. Nicht verwechseln mit „Filmation's Ghostbusters“, die bei Bim Bam Bino lief.",
        "pruefen": "https://www.justwatch.com/de/suche?q=The%20Real%20Ghostbusters",
        "q": [
-        94,
-        95
+        95,
+        96
        ],
        "f": [
         "kauf",
@@ -2010,8 +2017,8 @@
        "status_warum": "Im Abo-Stream gemeldet; auf deutscher DVD nicht sicher komplett.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Teenage%20Mutant%20Hero%20Turtles",
        "q": [
-        96,
-        97
+        97,
+        98
        ],
        "f": [
         "stream",
@@ -2047,7 +2054,7 @@
        "status_warum": "Erste Staffel komplett auf DVD; Stream nicht belegt.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Inspector%20Gadget",
        "q": [
-        98
+        99
        ],
        "f": [
         "kauf",
@@ -2082,10 +2089,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Alle synchronisierten Folgen auf DVD; die übrigen Folgen gibt es nie auf Deutsch.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Die-Fraggles",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Die%20Fraggles",
        "q": [
-        99,
-        100
+        100,
+        101
        ],
        "f": [
         "stream",
@@ -2118,10 +2125,10 @@
        ],
        "status": "nur teilweise",
        "status_warum": "Nur verstreute DVD-Ausgaben, kein Stream.",
-       "pruefen": "https://www.justwatch.com/de/Serie/alfred-j-kwak",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Alfred%20J.%20Kwak",
        "q": [
-        101,
-        102
+        102,
+        103
        ],
        "f": [
         "kauf",
@@ -2157,8 +2164,8 @@
        "status_warum": "Auf DVD vollständig; kein Stream.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Nils%20Holgersson",
        "q": [
-        103,
-        104
+        104,
+        105
        ],
        "f": [
         "kauf",
@@ -2193,8 +2200,8 @@
        "status_warum": "In den USA alle Folgen auf DVD, in Deutschland nur die ersten 24.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Garfield%20und%20seine%20Freunde",
        "q": [
-        105,
-        106
+        106,
+        107
        ],
        "f": [
         "kauf",
@@ -2231,8 +2238,8 @@
        "status_warum": "Die zweite Staffel kam lange nicht auf DVD; erst die Restaurierung 2019 brachte alles. Die Fortsetzung „Neue Geschichten vom Pumuckl“ (2023) läuft bei RTL+.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Meister%20Eder%20und%20sein%20Pumuckl",
        "q": [
-        107,
-        108
+        108,
+        109
        ],
        "f": [
         "stream",
@@ -2272,8 +2279,8 @@
        "status_warum": "Alle Folgen und beide Specials auf DVD.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Die%20Schwarzwaldklinik",
        "q": [
-        109,
-        110
+        110,
+        111
        ],
        "f": [
         "stream",
@@ -2308,8 +2315,8 @@
        "status_warum": "Die frühen Folgen sind nicht dauerhaft abrufbar.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Das%20Traumschiff",
        "q": [
-        111,
-        112
+        112,
+        113
        ],
        "f": [
         "stream",
@@ -2349,10 +2356,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Nur im Abo-Stream komplett, nicht auf Disc.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Lindenstrasse",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Lindenstra%C3%9Fe",
        "q": [
-        113,
-        114
+        114,
+        115
        ],
        "f": [
         "stream",
@@ -2392,8 +2399,8 @@
        "status_warum": "Eine Szene wurde nach Kirchenprotesten 1986 herausgeschnitten.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Kir%20Royal",
        "q": [
-        115,
-        116
+        116,
+        117
        ],
        "f": [
         "stream",
@@ -2435,10 +2442,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Auf Disc und im Abo-Stream.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Monaco-Franze",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Monaco%20Franze",
        "q": [
-        117,
-        118
+        118,
+        119
        ],
        "f": [
         "stream",
@@ -2477,8 +2484,8 @@
        "status_warum": "Auf DVD vollständig; Mediathek nur zeitweise.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Diese%20Drombuschs",
        "q": [
-        119,
-        120
+        120,
+        121
        ],
        "f": [
         "stream",
@@ -2517,10 +2524,10 @@
        ],
        "status": "komplett erhältlich",
        "status_warum": "Auf DVD vollständig.",
-       "pruefen": "https://www.justwatch.com/de/Serie/Ich-heirate-eine-Familie",
+       "pruefen": "https://www.justwatch.com/de/suche?q=Ich%20heirate%20eine%20Familie",
        "q": [
-        121,
-        122
+        122,
+        123
        ],
        "f": [
         "stream",
@@ -2559,8 +2566,8 @@
        "status_warum": "Im Abo-Stream und auf DVD. Nicht verwechseln mit „Kanzlei Liebling Kreuzberg“ (2024).",
        "pruefen": "https://www.justwatch.com/de/suche?q=Liebling%20Kreuzberg",
        "q": [
-        123,
-        124
+        124,
+        125
        ],
        "f": [
         "stream",
@@ -2599,8 +2606,8 @@
        "status_warum": "Die alten Folgen sind im Gratis-Stream; das ZDF stellt die Serie 2027 endgültig ein.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Ein%20Fall%20f%C3%BCr%20zwei",
        "q": [
-        125,
-        126
+        126,
+        127
        ],
        "f": [
         "stream",
@@ -2640,8 +2647,8 @@
        "status_warum": "Auf Disc und im Abo-Stream.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Irgendwie%20und%20Sowieso",
        "q": [
-        127,
-        128
+        128,
+        129
        ],
        "f": [
         "stream",
@@ -2675,8 +2682,8 @@
        "status_warum": "Über 40 Jahre Folgen – nur eine Auswahl auf DVD, in der Mediathek wechselnd.",
        "pruefen": "https://www.justwatch.com/de/suche?q=L%C3%B6wenzahn",
        "q": [
-        129,
-        130
+        130,
+        131
        ],
        "f": [
         "stream",
@@ -2712,8 +2719,8 @@
        "status_warum": "Auf DVD vollständig und gratis in der Mediathek gemeldet.",
        "pruefen": "https://www.justwatch.com/de/suche?q=Das%20Erbe%20der%20Guldenburgs",
        "q": [
-        131,
-        132
+        132,
+        133
        ],
        "f": [
         "stream",
@@ -3137,6 +3144,11 @@
   {
    "t": "filmstarts.de",
    "u": "https://www.filmstarts.de/nachrichten/1000216487.html",
+   "art": ""
+  },
+  {
+   "t": "fernsehserien.de",
+   "u": "https://www.fernsehserien.de/news/baywatch-hier-wird-die-neuauflage-in-deutschland-zu-sehen-sein",
    "art": ""
   },
   {

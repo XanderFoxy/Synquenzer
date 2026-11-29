@@ -1,14 +1,26 @@
-/* Service Worker – Weihnachtszeit. Bei jeder neuen Fassung VERSION hochzählen (und ?v= in index.html). */
+/* Service Worker – Weihnachtszeit. Bei jeder neuen Fassung VERSION hochzählen (und ?v= in index.html sowie VERSION in app.js). */
 'use strict';
-var VERSION = 'wz-1';
+var VERSION = 'wz-2';
+// Muss da sein, sonst startet die App offline nicht
 var KERN = [
-  './', 'index.html', 'style.css?v=1', 'app.js?v=1', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
+  './', 'index.html', 'style.css?v=2', 'app.js?v=2', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
   'fonts/cinzel-latin.woff2', 'fonts/greatvibes-latin.woff2', 'fonts/nunitosans-latin.woff2',
   'daten/kalender.json'
 ];
+// Alles Übrige: wird nach dem ersten Start im Hintergrund geholt, damit später alles offline geht.
+// Fehlt eine Datei, bricht das die Installation nicht ab.
+var REST = [
+  'bereiche.js?v=2', 'bereiche.css?v=2', 'icon-192.png', 'icon-512.png',
+  'fonts/nunitosans-latin-ext.woff2', 'fonts/nunitosans-italic-latin.woff2',
+  'daten/welt.json', 'daten/lieder-artikel.json', 'daten/lieder.json', 'daten/rezepte.json', 'daten/gedichte.json',
+  'daten/noten/stille-nacht.musicxml', 'daten/noten/stille-nacht-original.musicxml', 'daten/noten/jingle-bells.musicxml',
+  'daten/noten/o-tannenbaum.musicxml', 'daten/noten/leise-rieselt-der-schnee.musicxml', 'daten/noten/o-du-froehliche.musicxml'
+];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) {
-    return c.addAll(KERN.map(function (u) { return new Request(u, { cache: 'reload' }); }));
+    return c.addAll(KERN.map(function (u) { return new Request(u, { cache: 'reload' }); })).then(function () {
+      return Promise.all(REST.map(function (u) { return c.add(new Request(u, { cache: 'reload' })).catch(function () { /* später beim Öffnen */ }); }));
+    });
   }).then(function () { return self.skipWaiting(); }));
 });
 self.addEventListener('activate', function (e) {
@@ -24,7 +36,7 @@ self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
-  if (url.origin !== self.location.origin) return; // Bilder von außen: normal laden
+  if (url.origin !== self.location.origin) return; // Bilder und Links nach außen: normal laden
   // Seite selbst: erst Netz (damit Updates sofort ankommen), offline aus dem Speicher
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(function (r) { return merken(new Request('index.html'), r); }).catch(function () {

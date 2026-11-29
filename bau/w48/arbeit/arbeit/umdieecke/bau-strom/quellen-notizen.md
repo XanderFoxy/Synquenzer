@@ -121,3 +121,18 @@
 - Memory-Effekt nur NiCd; Li-Ion: Tiefentladung + Dauer-100 % schaden; 20–80 % ideal; Lagerung 40–50 % (UBA via ZDF).
   https://www.zdfheute.de/ratgeber/akku-richtig-laden-schonen-handy-lithium-ionen-akku-tipps-100.html
   https://www.giga.de/news/akku-mythos-im-check-gibt-es-den-memory-effekt-bei-handys-noch/
+
+## Ersatzteile Haushalt (Ökodesign seit 1.3.2021)
+- Waschmaschine 10 J., Geschirrspüler 7/10 J., Kühlgeräte 7/10 J. (Dichtungen 10), Lieferung binnen 15 Arbeitstagen, ab Verkauf des letzten Geräts.
+  https://www.evz.de/einkaufen-internet/nachhaltig-einkaufen/ersatzteile-so-lange-muessen-sie-verfuegbar-sein.html
+  https://www.verbraucherzentrale.de/node/19974
+## iFixit / Akku
+- kostenlose Anleitungen; Ersatzakkus Shop; Werkstatt-Akkutausch "ab ca. 40 €" (expert-zoom, beruft sich auf VZ – nicht geprüft).
+  https://www.ifixit.com/de-de
+  https://expert-zoom.com/de/magazin/unterhaltungselektronik/smartphone-reparatur
+## Effektgeräte
+- 9 V meist Minus innen (center negative); Etiketten können falsch sein -> Multimeter. https://www.thomann.de/blog/ (blog), https://www.kirstein.de/MyVolts-Netzteil-9-Volt-fuer-Effektpedale.html
+## Freie Energie
+- Betrug/Mythos: https://www.mimikama.org/allgemein/eine-reise-in-die-welt-der-freien-energie-wie-spart-man-jhrlich-mehr-als-38741-eur-an-seiner-stromrechnung/
+## Auto
+- ADAC: Radio/Licht/Lüftung nicht lange ohne Motor; Zigarettenanzünder nicht für hohe Ströme. https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-leer/

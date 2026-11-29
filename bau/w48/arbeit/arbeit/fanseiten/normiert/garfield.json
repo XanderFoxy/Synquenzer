@@ -1618,13 +1618,13 @@
       {
        "id": "spiele-2",
        "titel": "Garfield (Atari 2600)",
-       "text": "Das erste Garfield-Spiel – wurde nie verkauft, weil Atari seine Heimkonsolen-Sparte verkaufte. Später tauchte ein Prototyp auf, laut Wikipedia mit Davis’ Segen veröffentlicht.",
+       "text": "Das erste Garfield-Spiel – stand schon im Atari-Katalog von 1984, kam aber nie in den Handel: Nach dem Verkauf der Heimcomputer- und Konsolensparte fand der neue Besitzer Jack Tramiel die Lizenzgebühren in der damaligen Videospielkrise zu teuer. Das ROM des Prototyps wurde später laut Wikipedia mit Davis’ Segen veröffentlicht.",
        "unter": "1984 · Atari 2600 · Atari",
        "plakette": {
-        "t": "nie erschienen",
+        "t": "nie erschienen (Prototyp)",
         "ton": "grau"
        },
-       "status": "nie erschienen (Prototyp)",
+       "f": "nie erschienen",
        "q": [
         8
        ]
@@ -1635,10 +1635,10 @@
        "text": "Man konnte eigene Garfield-Comics zusammenstellen und ausdrucken.",
        "unter": "1986 · Apple II, C64, PC · Ahead Designs",
        "plakette": {
-        "t": "nur noch gebraucht",
+        "t": "nur noch gebraucht/Archiv",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht/Archiv",
+       "f": "nur noch gebraucht",
        "q": [
         8
        ]
@@ -1649,10 +1649,10 @@
        "text": "Heimcomputer-Abenteuer: Garfield muss Arlene aus dem Tierheim befreien und läuft dafür durch Straßen, Gassen und Kanäle. Damals für große, schön animierte Figuren gelobt, aber eintönig.",
        "unter": "1987 · Amiga, Atari ST, C64, ZX Spectrum, CPC · The Edge",
        "plakette": {
-        "t": "nur noch gebraucht",
+        "t": "nur noch gebraucht/Archiv",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht/Archiv",
+       "f": "nur noch gebraucht",
        "q": [
         49
        ]
@@ -1663,10 +1663,10 @@
        "text": "Erschien nur in Japan, am 7. April 1989 – eine Rarität für Sammler.",
        "unter": "1989 · Famicom (Japan) · Mars Corp. / Towa Chiki",
        "plakette": {
-        "t": "nur noch gebraucht",
+        "t": "nur gebraucht (Import)",
         "ton": "gelb"
        },
-       "status": "nur gebraucht (Import)",
+       "f": "nur noch gebraucht",
        "q": [
         8
        ]
@@ -1677,10 +1677,10 @@
        "text": "Nachfolger von „Big Fat Hairy Deal“ mit Wintersport-Abschnitten.",
        "unter": "1989 · Amiga, Atari ST, C64, ZX Spectrum · Softek / The Edge",
        "plakette": {
-        "t": "nur noch gebraucht",
+        "t": "nur noch gebraucht/Archiv",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht/Archiv",
+       "f": "nur noch gebraucht",
        "q": [
         8
        ]
@@ -1694,7 +1694,7 @@
         "t": "nur noch gebraucht",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht",
+       "f": "nur noch gebraucht",
        "q": [
         50
        ]
@@ -1708,7 +1708,7 @@
         "t": "nur noch gebraucht",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht",
+       "f": "nur noch gebraucht",
        "q": [
         8
        ]
@@ -1722,7 +1722,7 @@
         "t": "nur noch gebraucht",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht",
+       "f": "nur noch gebraucht",
        "q": [
         8
        ]
@@ -1736,7 +1736,7 @@
         "t": "nur noch gebraucht",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht",
+       "f": "nur noch gebraucht",
        "q": [
         51
        ]
@@ -1750,7 +1750,7 @@
         "t": "nur noch gebraucht",
         "ton": "gelb"
        },
-       "status": "nur noch gebraucht",
+       "f": "nur noch gebraucht",
        "q": [
         52
        ]
@@ -1765,6 +1765,7 @@
         "ton": "gruen"
        },
        "mehr": "Nachfolger „Furious Racing“ ist erhältlich; ob die Fassung von 2013 noch verkauft wird, nicht geprüft",
+       "f": "erhältlich",
        "q": [
         19
        ]
@@ -1785,6 +1786,7 @@
          "ton": "akzent"
         }
        ],
+       "f": "keine Updates mehr",
        "q": [
         20,
         53,
@@ -1802,6 +1804,7 @@
         "ton": "rot"
        },
        "mehr": "Entfernt: Laut Hilfe-Center von Freeze Tag wurde die App aus den Stores genommen und kann nicht mehr geladen werden; wer sie hat, kann weiterspielen, aber es gibt keinen Support mehr. Einen Grund nennt der Entwickler nicht öffentlich.",
+       "f": "aus dem Store entfernt",
        "q": [
         56,
         57,
@@ -1817,7 +1820,7 @@
         "t": "unbekannt",
         "ton": "grau"
        },
-       "status": "unbekannt",
+       "f": "unbekannt",
        "q": [
         58
        ]
@@ -1832,6 +1835,7 @@
         "ton": "gruen"
        },
        "mehr": "erhältlich (Steam, Konsolen-Stores)",
+       "f": "erhältlich",
        "q": [
         8,
         59,
@@ -1847,7 +1851,7 @@
         "t": "erhältlich",
         "ton": "gruen"
        },
-       "status": "erhältlich",
+       "f": "erhältlich",
        "q": [
         8
        ]
@@ -1861,7 +1865,7 @@
         "t": "erhältlich",
         "ton": "gruen"
        },
-       "status": "erhältlich",
+       "f": "erhältlich",
        "q": [
         61
        ]
@@ -1870,12 +1874,12 @@
        "id": "spiele-19",
        "titel": "Garfield Kart 2 – All You Can Drift",
        "text": "Der dritte Kart-Teil (10. September 2025).",
-       "unter": "2025 · PC, Switch, PS5, Xbox Series · Microids (Verlag)",
+       "unter": "2025 · PC, Switch, PS5, Xbox Series · Eden Games (Verlag Microids)",
        "plakette": {
         "t": "erhältlich",
         "ton": "gruen"
        },
-       "status": "erhältlich",
+       "f": "erhältlich",
        "q": [
         8
        ]
@@ -1890,6 +1894,7 @@
         "ton": "gruen"
        },
        "mehr": "erhältlich seit 24. September 2026",
+       "f": "erhältlich",
        "q": [
         28
        ]
