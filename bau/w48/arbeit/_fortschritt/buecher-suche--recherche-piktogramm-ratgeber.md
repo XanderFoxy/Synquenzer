@@ -25,3 +25,12 @@
 - Moses Verlag 2013 "The Boys' Book" (Lecreux/Gallais) ISBN 9783897777279.
 - WebFetch: fast alle Hosts blockiert (DDB, duckipedia, lovelybooks). Nur WebSearch + curl wikipedia.
 - Naechster Schritt: Meyers Wie funktioniert das, Was ist was, Yps; dann JSON schreiben.
+
+## Funde (Stand 4)
+- Was ist was (Tessloff): 1961–63 zuerst als Monatshefte am KIOSK, 24 Hefte; danach Buchhandel, ~150 Baende (de.wiki Rohtext wp_buch/Was_ist_was.txt)
+- Yps (Gruner+Jahr, 1975–2000, Kiosk, Gimmicks: Survival-, Agenten-, Zaubertricks) wp_buch/Yps.txt
+- SAS Survival: Heyne 1987 "Das Survival Handbuch" ISBN 978-3-453-00547-1 (ramblingreaders.org/book/330148)
+- Die drei ??? verraten Tips und Tricks, Kosmos 1998, 136 S., ISBN 9783440075418 (DDB); aeltere Ausg. 1983 ISBN 3440051951 (ebay)
+- Das Buch der 1000 Tricks und Raetsel, ISBN 9783785527498, 349 S. (Loewe-Praefix 3-7855), Autor lt. ebay Nikolaus Lenz
+- Das Beste: "Man muss sich nur zu helfen wissen" 1998 ISBN 3870707445 (ebay 357291004073)
+- Naechster Schritt: JSON schreiben.

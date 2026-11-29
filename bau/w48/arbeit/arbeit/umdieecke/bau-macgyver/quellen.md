@@ -26,3 +26,9 @@
 - 500 g Joghurt + 1/2 TL Salz, Tuch im Sieb, Kühlschrank 12–24 h; ~200 g Ergebnis, ~5 Tage https://www.srf.ch/radio-srf-1/kochen/rezepte/labneh ; https://www.cooksillustrated.com/how_tos/14185-how-to-turn-yogurt-into-labneh
 ## Puderzucker
 - Kaffeemühle/Mixer/Pürierstab, Tuch abdecken; ~3 % Stärke für Vorrat https://www.lecker.de/wie-kann-man-puderzucker-selber-machen-72616.html ; https://utopia.de/ratgeber/puderzucker-selber-machen-einfache-anleitung-fuer-feinen-zucker/
+## Popcorn
+- bei 170 °C ~1/3 platzt, bei 180 °C fast alle; Wasser bleibt flüssig bis Schwelle, Hülle = Mini-Dampfdrucktopf; beschädigte Hülle -> Blindgänger https://wissenschaft.de/artikel/die-physik-des-popcorns ; Virot & Ponomarenko 2015 (J R Soc Interface) phys.org https://phys.org/news/2015-02-physics-food-secrets-popcorn.html ; Uni Wien Experiment https://chemiedidaktik.univie.ac.at/fileadmin/user_upload/i_chemiedidaktik/Experiment-des-Monats/EXPERIMENT_DES_MONATS__Jan23.pdf
+## Pommes
+- Wässern/Stärke abspülen, gut trocknen, festkochend; Acrylamid: Ofen max 200 °C (Umluft 180), nicht zu braun, Kartoffeln nicht im Kühlschrank https://www.oekotest.de/essen-trinken/knusprige-pommes-selber-machen-vier-entscheidende-tipps_12991_1.html ; Spektrum Pommeskruste https://www.spektrum.de/kolumne/eine-prise-chemie-die-wahre-funktion-der-pommeskruste/2304955 ; Bosch Stärke bestäuben https://www.bosch-home.com/de/bosch-erleben/magazin/lecker-kochen/pommes-knusprig-machen
+## Sodabrot
+- Natron als Trieb + Buttermilch (Säure), kompakte Krume https://en.wikipedia.org/wiki/Soda_bread ; Utopia https://utopia.de/ratgeber/sodabrot-irisches-rezept-ohne-hefe
