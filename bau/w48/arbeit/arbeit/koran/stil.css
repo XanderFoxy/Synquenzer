@@ -950,3 +950,7 @@ body.mit-weg { padding-bottom: calc(var(--leiste-h) + var(--sicher-u) + 16px + 6
 .weg-kruemel button { max-width: 96px; }
 .weg-kruemel button bdi { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
 .rueck #rueck-knopf span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* 1.5 Prüfung: Vers-Chips im Dossier bleiben optisch 34 px, die Tippfläche wächst unsichtbar auf 44 px */
+.block .verse-chips a { position: relative; }
+.block .verse-chips a::after { content: ''; position: absolute; left: -3px; right: -3px; top: -5px; bottom: -5px; }

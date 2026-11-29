@@ -301,8 +301,7 @@ ul.punkte li { margin: 3px 0; }
 .signal-svg text { font: 11px -apple-system, system-ui, sans-serif; fill: var(--text); }
 .signal-svg .kl { font-size: 10px; fill: var(--leise); }
 .signal-svg .kt { font: 600 10px -apple-system, system-ui, sans-serif; }
-.signal-svg .lauf { animation: lauf 2.4s linear infinite; }
-@keyframes lauf { from { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { transform: translateX(var(--weg, 120px)); opacity: 0; } }
+.signal-svg .puls { animation: blink 2.4s ease-in-out infinite; }
 .legende { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: .82rem; color: var(--leise); margin: 8px 0 0; }
 .legende i { display: inline-block; width: 22px; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
 @media (min-width: 900px) { .signal-paar { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } }

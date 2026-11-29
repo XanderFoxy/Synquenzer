@@ -1284,7 +1284,8 @@
   // Beide Dateien werden erst geladen, wenn man die Seite öffnet. Geöffnete Stichwörter und Filter bleiben erhalten,
   // damit „Zurück“ genau an dieselbe Stelle führt.
   const WEG_VON = {
-    thema: () => { const x = dosAktEintrag(); return (THEMA && KURZ_T[THEMA.key] || 'Thema') + (x ? ' · ' + x.kurz : ''); },
+    // Etikett nach dem Abschnitt, in dem der Link steht (nicht nach dem, der gerade oben am Kopf ist)
+    thema: (el) => { let x = null; for (let n = el; n && n !== main && !x; n = n.parentElement) if (n.id) x = dosAnker.find((d) => d.id === n.id) || null; x = x || dosAktEintrag(); return (THEMA && KURZ_T[THEMA.key] || 'Thema') + (x ? ' · ' + x.kurz : ''); },
     suche: () => `Suche „${String(suchText).trim().slice(0, 22)}“`,
     thesen: () => 'Thesen',
     filter: () => (ansicht.k && KAT[ansicht.k] ? 'Filter: ' + KAT[ansicht.k].n : 'Filter'),
@@ -1934,7 +1935,7 @@
       if (!imSelben && ziel !== location.hash) {
         e.preventDefault();
         if (ansicht.typ === 'thema') dossierOrt();
-        wegSprung(ziel, WEG_VON[ansicht.typ]());
+        wegSprung(ziel, WEG_VON[ansicht.typ](sprungLink));
         return;
       }
     }
