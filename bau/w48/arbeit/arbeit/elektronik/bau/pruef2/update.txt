@@ -1,0 +1,9 @@
+sw neu: const PRUEF = 'neu-123'
+update: ok found,installed
+Erststart: Worker übernimmt still, Banner sichtbar=false
+Zustand: {"wait":"installed","akt":"activated","caches":["elektronik-werkstatt-ew-1.0.1-06d80cf203807133","elektronik-werkstatt-ew-1.0.1-neu-123"]}
+Erststart: Worker übernimmt still, Banner sichtbar=false
+Zustand: {"wait":"installed","akt":"activated","caches":["elektronik-werkstatt-ew-1.0.1-06d80cf203807133","elektronik-werkstatt-ew-1.0.1-neu-123"]}
+Neue Fassung: Banner erscheint
+Nach „Jetzt laden“: neu geladen=true, Caches=elektronik-werkstatt-ew-1.0.1-neu-123
+FEHLER: keine

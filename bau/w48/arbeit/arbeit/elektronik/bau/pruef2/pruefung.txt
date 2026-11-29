@@ -1,0 +1,24 @@
+428x926 g4            inhalt=ok ueberlauf=0 klein=0
+428x926 netzgeraet    inhalt=ok ueberlauf=0 klein=0
+428x926 licht         inhalt=ok ueberlauf=0 klein=0
+428x926 fehler-licht  inhalt=ok ueberlauf=0 klein=0
+428x926 sicher        inhalt=ok ueberlauf=0 klein=0
+428x926 fall          inhalt=ok ueberlauf=0 klein=0
+926x428 g4            inhalt=ok ueberlauf=0 klein=0
+926x428 netzgeraet    inhalt=ok ueberlauf=0 klein=0
+926x428 licht         inhalt=ok ueberlauf=0 klein=0
+926x428 fehler-licht  inhalt=ok ueberlauf=0 klein=0
+926x428 sicher        inhalt=ok ueberlauf=0 klein=0
+926x428 fall          inhalt=ok ueberlauf=0 klein=0
+760x1000 g4            inhalt=ok ueberlauf=0 klein=0
+760x1000 netzgeraet    inhalt=ok ueberlauf=0 klein=0
+760x1000 licht         inhalt=ok ueberlauf=0 klein=0
+760x1000 fehler-licht  inhalt=ok ueberlauf=0 klein=0
+760x1000 sicher        inhalt=ok ueberlauf=0 klein=0
+760x1000 fall          inhalt=ok ueberlauf=0 klein=0
+Ohm U=24, R fest: U=24 R=24 I=1 -> U=R×I ok
+Ohm U fest, R=1 (I wäre 24 A): U=24 R=24 I=1 -> U=R×I ok
+Ohm U fest, I=0 (R wäre unendlich): U=24 R=24 I=1 -> U=R×I ok
+Ohm U fest, R=48: U=24 R=48 I=0.5 -> U=R×I ok
+
+FEHLER: keine

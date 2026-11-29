@@ -26,3 +26,4 @@ Start: 2026-11-29
 ## Nächster Schritt: Horror 10 Stichproben, dann Ab-18, Affiliate, Name, UI-Test
 - Horror 10 Stichproben (de.wikipedia API, pruef-essenz/horror_stichproben.txt): 10/10 Regie+FSK stimmen
 - Ab18 ok (0 Bilder, laut Presse 56x, keine Motor-Bauanleitung/explizit abgeraten, keine Porno-Links, Gate-Text ok, ab18 nicht in suche/index). Affiliate: 4978 Links, 0 verdächtig. Rest-Gral nur Zitate/Redewendungen + Kelch-Symbol (offen).
+- Neu gebaut (Version 20261129-8016cc82), test.cjs: 586 OK (Aufruf: NODE_PATH=$(npm root -g) node werkzeug-app/test.cjs app pruefbilder)

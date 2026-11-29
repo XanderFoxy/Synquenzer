@@ -34,3 +34,7 @@ Start: 2026-11-29. Arbeitsordner: arbeit/elektronik/. App-Daten werden mit `pyth
 - Tests: test-loeser 69/69 OK; test-ansichten: 3 Größen, 95 Knoten, 57 Ergebnisse, offline Cache ew-1.0.1 ok, keine Konsolenfehler; NEU bau/test-pruefung.cjs (Inhalte+Ohm) FEHLER keine.
 ## Nächster Schritt
 - letzter Testlauf (ansichten + pruefung + update), Bericht
+## ABGESCHLOSSEN (Stand 5)
+- Letzte Läufe: test-ansichten (3 Größen, 95 Knoten, offline ew-1.0.1-06d80cf203807133, keine Konsolenfehler), test-update (Banner + Neuladen ok), test-pruefung (keine Fehler), test-loeser 69/69.
+- CCFL-Spannung per Suche bestätigt (Zünd ~1 kV+, Brenn mehrere 100 V).
+- Bericht an Hauptsitzung übergeben. Nichts veröffentlicht, kein git.
