@@ -12,3 +12,5 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - jahr_11_20.txt: 1990 drin (WebSearch extended). nr1: parse_nr1.py -> nr1_alle.json (93 Zeilen)
 - jahr_11_20.txt: 1991, 1992 drin
 - jahr_11_20.txt: 1993, 1994 drin
+- jahr_11_20.txt: 1995, 1996 drin (1996 Pl.14 unsicher)
+- jahr_11_20.txt: 1997, 1998 drin

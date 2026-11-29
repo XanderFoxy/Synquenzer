@@ -26,7 +26,7 @@ K.append({
         "hersteller": "Ableton",
         "preis_ca_eur": 599,
         "preis_hinweis": "ca. 599 €, bis zum Erscheinen von Live 13 (Anfang 2027) 20 % günstiger (ca. 479 €), Upgrade auf Live 13 Suite inklusive – Stand Nov 2026",
-        "warum": "Live ist der Standard für elektronische Musik und Live-Auftritte: Die Session-Ansicht startet Clips frei und taktgenau, die Arrangement-Ansicht ist eine klassische Zeitleiste. Suite enthält 17 Instrumente, über 70 Effekte, Stem-Trennung (seit 12.3) und Max for Live. Wer Live 12 jetzt kauft, bekommt Live 13 (Step-Sequencer, ARA 2, Drum Synth, Melodyne essential in Suite) gratis.",
+        "warum": "Live ist der Standard für elektronische Musik und Live-Auftritte: Die Session-Ansicht startet Clips frei und taktgenau, die Arrangement-Ansicht ist eine klassische Zeitleiste. Suite enthält alle Instrumente und Effekte, große Sound-Bibliothek, Stem-Trennung (seit 12.3) und Max for Live. Wer Live 12 jetzt kauft, bekommt Live 13 (Step-Sequencer, ARA 2, Drum Synth, Melodyne essential in Suite) gratis.",
         "einzigartig": {
             "was_nur_er_kann": "Max for Live ist fest eingebaut: eine komplette grafische Programmierumgebung, mit der man eigene Instrumente, Effekte und Sequencer direkt in der DAW baut oder aus tausenden Community-Geräten lädt.",
             "gegenueber": "Logic, Cubase, FL Studio und Reaper haben keine eingebaute Patch-Programmierumgebung; Bitwigs The Grid ist ein Modularsystem, aber keine allgemeine Programmiersprache mit vergleichbar großer Geräte-Bibliothek.",
@@ -63,7 +63,7 @@ K.append({
         {"produkt": "Bitwig Studio 6", "wofuer": "Sounddesign und Modulation: jeder Parameter lässt sich von beliebig vielen Modulatoren steuern; läuft nativ auf Linux", "preis_ca_eur": 399},
         {"produkt": "FL Studio 2026 Producer Edition", "wofuer": "Beats/Hip-Hop mit dem schnellsten Pattern- und Piano-Roll-Workflow; lebenslang kostenlose Updates", "preis_ca_eur": 199},
         {"produkt": "Cubase Pro 16", "wofuer": "Komponisten, Filmmusik, MIDI-Arbeit, VariAudio und neue Instrument Stacks", "preis_ca_eur": 599},
-        {"produkt": "Cubase Elements 16", "wofuer": "Einstieg in die Cubase-Welt mit 48 Audiospuren", "preis_ca_eur": 100}
+        {"produkt": "Cubase Elements 16", "wofuer": "günstiger Einstieg in die Cubase-Welt (begrenzte Spurzahl)", "preis_ca_eur": 100}
     ],
     "worauf_achten": [
         "Betriebssystem: Logic nur Mac, Bitwig/Reaper auch Linux",
@@ -201,7 +201,6 @@ K.append({
         "links": [h("Beepstreet (Hersteller)", "https://beepstreet.com/")]
     },
     "alternativen": [
-        {"produkt": "Novation Groovebox / Launchpad-App", "wofuer": "kostenloser Einstieg mit Loops", "preis_ca_eur": 0},
         {"produkt": "Loopy Pro", "wofuer": "Live-Looping mit Gesang und Instrumenten", "preis_ca_eur": 30}
     ],
     "worauf_achten": [
@@ -409,8 +408,7 @@ K.append({
     },
     "alternativen": [
         {"produkt": "Surge XT", "wofuer": "Open Source (GPL3), komplett frei, sehr tief", "preis_ca_eur": 0},
-        {"produkt": "u-he Diva", "wofuer": "Analog-Klassiker-Klang auf höchstem Niveau", "preis_ca_eur": 165},
-        {"produkt": "Native Instruments Massive X", "wofuer": "moderne Bässe, in Komplete-Paketen enthalten", "preis_ca_eur": 149}
+        {"produkt": "u-he Diva", "wofuer": "Analog-Klassiker-Klang auf höchstem Niveau", "preis_ca_eur": 165}
     ],
     "worauf_achten": [
         "Welche Synthese-Arten braucht man wirklich (Wavetable, Analog, Granular)?",

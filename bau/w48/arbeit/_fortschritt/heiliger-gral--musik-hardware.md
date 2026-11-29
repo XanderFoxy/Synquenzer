@@ -1,15 +1,15 @@
 # Fortschritt: Heiliger Gral – Musik-Hardware
 Ziel: arbeit/gral/daten/musik-hardware.json (mind. 8 Kategorien)
 ## Stand
-- [ ] Recherche Grooveboxen (OP-Z/OP-XY vs Digitakt II, Polyend, Roland, Sonicware)
-- [ ] Synth Einsteiger/Fortgeschritten
-- [ ] MIDI-Controller
-- [ ] Audio-Interfaces
-- [ ] Studio-Kopfhörer
-- [ ] Mini-Monitore (iLoud Micro)
-- [ ] Tragbare Lautsprecher (Minirig)
-- [ ] Gesangsmikrofone
-- [ ] JSON schreiben + prüfen
+- [x] Recherche Grooveboxen (OP-Z/OP-XY vs Digitakt II, Polyend, Roland, Sonicware)
+- [x] Synth Einsteiger/Fortgeschritten
+- [x] MIDI-Controller
+- [x] Audio-Interfaces
+- [x] Studio-Kopfhörer
+- [x] Mini-Monitore (iLoud Micro)
+- [x] Tragbare Lautsprecher (Minirig)
+- [x] Gesangsmikrofone
+- [x] JSON schreiben + prüfen
 ## Notizen
 - 29.11.: reddit.com für WebSearch gesperrt (400), musicradar/magneticmag nicht fetchbar -> Reddit-Konsens aus Wissen, markieren.
 - Fakten: iLoud Micro Monitor 2 angekündigt Nov 2026, Vorbestellung, Versand Dez 2026, $/€349.99 Paar inkl. ARC-Messmikro, 3" Komposit-Tieftöner, 50 W RMS gesamt (4 Class-D), USB-C-Audio, ARC X, iLoud Control App, 98x182x140 mm (audioxpress, ikmultimedia.com/products/iloudmm2)
@@ -37,4 +37,4 @@ Ziel: arbeit/gral/daten/musik-hardware.json (mind. 8 Kategorien)
 - RØDE NT1 5th Gen: XLR + USB-C 32-bit float in einem, ~249 $ (musictech, windowscentral)
 - Plan: 10 Kategorien (taschenstudio, groovebox-sampler, synth-einsteiger, synth-fortgeschritten, midi-keyboards, audio-interfaces, studio-kopfhoerer, mini-monitore, tragbare-lautsprecher, gesangsmikrofone); Bilder weglassen
 - URLs: Proxy sperrt die meisten Herstellerseiten (000) -> nur per Suche belegte URLs + Hersteller-Startseiten + Amazon-Suchlinks. 200 ok: roland sp-404mk2, korg minilogue_xd, korg multipoly, rode.com/de-de/products/nt1-5th-generation
-- NÄCHSTER SCHRITT: gral-werkzeug/bau_musik.py schreiben -> JSON
+- ERLEDIGT: JSON geschrieben + geprüft (10 Kategorien) via gral-werkzeug/bau_musik.py

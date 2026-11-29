@@ -24,3 +24,6 @@ Status: Recherche weitgehend fertig -> JSON schreiben.
 - Durex Slide & Ride: dm 17,95 (vorher 24,95), Rossmann 29,99. Arcwave Voy ca. 75-99 (Geizhals), Silikon, TAS 8 Stufen, ohne Akku. Womanizer Premium 2 ab ca. 124 (billiger.de). Satisfyer Pro 2 ab ca. 30.
 - Fun Factory: Marke 2024 verkauft (Wikipedia) -> Herkunft pruefen.
 - [x] Recherche fertig. Naechster Schritt: Generator-Skript arbeit/gral/_gen_erotik.py -> erotik-ab18.json
+- [x] JSON geschrieben: arbeit/gral/daten/erotik-ab18.json (8 Kategorien, ab18:true), Generator arbeit/gral/_gen_erotik.py
+- [x] JSON mit python3 geprueft (Struktur, https, keine Affiliate-Parameter)
+Status: FERTIG (29.11.2026). Offen: Einzelnoten im Original test.de/oekotest.de gegenpruefen (Netz blockiert).

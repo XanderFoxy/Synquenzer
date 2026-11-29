@@ -44,5 +44,9 @@ bediene(self, {
     if (gesichter) M.kontext(schl, null, gesichter);
     return M.baueMaskeV2(ref, c, b, h, { teilRaster: teilRaster || {} });
   },
+  async 'masken-verfeinern'({ schl, maske, opts }) {
+    const M = await maskenM(), A = await auswahlM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt();
+    return A.verfeinereKante(A.skaliereMaske(maske, c.b, c.h), c.fuehrung, opts || {});
+  },
   async 'masken-referenz'({ schl, punkt }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); return M.referenz(c, punkt); },
 });

@@ -16,3 +16,5 @@ siehe arbeit_aelteste/plan.md
 - Nächster: teil_b.py (8 Rigveda, 9 Avesta, 10 Tanach, 11 Qumran, 12 NT, 13 Buddhismus, 14 Gita+Daodejing)
 - teil_b.py (Abschnitte 8–14) geschrieben, lauffähig (14 Abschnitte gesamt).
 - Nächster: teil_c.py (15 Koran, 16 Tahrif, 17 Himmlische Urschrift, 18 Letzte Offenbarung, 19 Bilanz + 7 Tabellen + Thesen + Korrekturen), dann bau.py, URL-Prüfung (nur wikipedia erreichbar)
+- teil_c.py (Abschnitte 15–19) geschrieben, lauffähig (19 Abschnitte).
+- Nächster: teil_d.py (Tabellen, Thesen, Korrekturen), bau.py

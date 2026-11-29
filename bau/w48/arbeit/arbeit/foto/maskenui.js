@@ -213,7 +213,7 @@ export function maskenUI(ctx) {
     return { ref: neu, teile: r.teile, anteil: r.anteil };
   }
   /** Warteschlange: Aufträge nacheinander; aufeinanderfolgende mit gleichem Schlüssel (Ziehen) werden zusammengelegt. */
-  const schlange = []; let arbeitet = false;
+  const schlange = [], gezogen = new Set(); let arbeitet = false;
   function auftrag(job) {
     const letzter = schlange[schlange.length - 1];
     if (letzter && job.schl && letzter.schl === job.schl) schlange[schlange.length - 1] = job; else schlange.push(job);
@@ -231,9 +231,11 @@ export function maskenUI(ctx) {
       const ref = structuredClone(s.maske); aendern(ref);
       const persist = !o.phase || o.phase === 'ende';
       const r = await rechne(ref, persist);
-      const alt = s.maske.rasterId;
+      const alt = s.maske.rasterId, zk = o.schl ? `maske:${schrittId}:${o.schl}` : null;
+      // Ziehen: der erste Zwischenstand legt den Rückgängig-Schritt an, das Ende (gesichert) ersetzt nur noch den Stand
+      const ohne = o.phase === 'ende' && zk && gezogen.has(zk); if (o.phase === 'ende') gezogen.delete(zk); else if (o.phase === 'zieh' && zk) gezogen.add(zk);
       app.aendere((d) => { const x = d.schritte.find((y) => y.id === schrittId); if (x) x.maske = r.ref; return d; },
-        o.phase === 'ende' ? { ohneVerlauf: true } : { name: o.name || 'Maske', zusammenfassen: o.schl ? `maske:${schrittId}:${o.schl}` : undefined });
+        ohne ? { ohneVerlauf: true } : { name: o.name || 'Maske', zusammenfassen: zk || undefined });
       aufraeumenRaster(alt);
       meldeInfo(r); o.danach?.(r); overlay();
       if (!o.phase) blitze();
@@ -371,11 +373,11 @@ export function maskenUI(ctx) {
     const neu = { punkte: st.punkte, radiusAnteil: st.radius, haerte: kl(MERK.pinsel.haerte / 100, 0, 0.95) };
     const s = aktiv();
     if (!s || (werkzeug && !werkzeug.ziel)) { werkzeug = null; neueMaske('pinsel', { striche: [neu] }); return; }
-    const radieren = MERK.pinsel.radieren;
+    const soll = MERK.pinsel.radieren ? 'minus' : (werkzeug?.modus || 'plus'), radieren = soll === 'minus';
     const teile = s.maske.teile; let i = MERK.teil;
-    const passt = (t) => t && t.quelle === 'pinsel' && (radieren ? t.modus === 'minus' : t.modus !== 'minus');
+    const passt = (t) => t && t.quelle === 'pinsel' && (t.modus || 'plus') === soll;
     if (!passt(teile[i])) i = teile.findIndex(passt);
-    if (i < 0) { const modus = radieren ? 'minus' : (werkzeug?.modus || 'plus'); werkzeug = null; teilDazu(s.id, 'pinsel', modus, { striche: [neu] }); return; }
+    if (i < 0) { teilDazu(s.id, 'pinsel', soll, { striche: [neu] }); return; }
     MERK.teil = i;
     aendereMaske(s.id, (r) => { r.teile[i].params = { ...r.teile[i].params, striche: [...(r.teile[i].params.striche || []), neu] }; }, { name: radieren ? 'Radieren' : 'Pinsel' });
   }
@@ -412,9 +414,9 @@ export function maskenUI(ctx) {
   const knopf = (html, attr = '', klasse = 'chip') => `<button type="button" class="${klasse}" ${attr}>${html}</button>`;
   function leiste() {
     const l = masken();
-    wz.innerHTML = l.map((s) => `<div class="mo-bereich" data-id="${s.id}" aria-current="${s.id === MERK.aktiv && !werkzeug?.neu}">
+    wz.innerHTML = l.map((s) => { const w0 = wzVon(s.maske.teile?.[0] || { quelle: 'objekt' }); return `<div class="mo-bereich" data-id="${s.id}" aria-current="${s.id === MERK.aktiv}">
         <button type="button" class="mo-auge" data-auge="${s.id}" aria-pressed="${s.an !== false}" aria-label="${esc(titelVon(s))} ${s.an !== false ? 'ausblenden' : 'einblenden'}">${s.an !== false ? ICON.auge : ICON.augeZu}</button>
-        <button type="button" class="mo-name" data-wahl="${s.id}">${wzVon(s.maske.teile?.[0] || { quelle: 'objekt' }).id && ICON[wzVon(s.maske.teile?.[0] || { quelle: 'objekt' }).id] ? `<span class="mk-mini">${ICON[wzVon(s.maske.teile[0]).id]}</span>` : ''}${esc(titelVon(s))}</button></div>`).join('')
+        <button type="button" class="mo-name" data-wahl="${s.id}">${ICON[w0.id] ? `<span class="mk-mini">${ICON[w0.id]}</span>` : ''}${esc(titelVon(s))}</button></div>`; }).join('')
       + knopf(`${ICON.neu}<span>Neue Maske</span>`, `data-a="neu" aria-pressed="${!aktiv()}"`, 'chip mk-neu');
     const cur = wz.querySelector('[aria-current="true"]') || (!aktiv() ? wz.querySelector('[data-a="neu"]') : null);
     if (cur) { const l2 = wz.getBoundingClientRect(), r = cur.getBoundingClientRect(); if (r.right > l2.right) wz.scrollLeft += r.right - l2.right + 8; else if (r.left < l2.left) wz.scrollLeft -= l2.left - r.left + 8; }
