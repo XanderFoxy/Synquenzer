@@ -44,8 +44,11 @@
     disc: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M16.8 7.2a6.5 6.5 0 0 1 1.6 2.6"/>',
     puzzle: '<path d="M5 8h3.2a2 2 0 1 1 3.6 0H15v3.2a2 2 0 1 1 0 3.6V18h-3.2a2 2 0 1 0-3.6 0H5v-3.2a2 2 0 1 0 0-3.6z"/>',
     x: '<path d="M6 6l12 12M18 6L6 18"/>',
+    zeitung: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2h-1"/><path d="M7 8.5h7M7 12h7M7 15.5h4"/>',
+    kalender: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2"/>',
     warnung: '<path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.1"/>'
   };
+  if (START.symbole) Object.keys(START.symbole).forEach(function (k) { SYM[k] = START.symbole[k]; }); // eigene Symbole des Themas
   function sym(n, cls) { return '<svg class="sym' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (SYM[n] || SYM.stern) + '</svg>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function $(s, e) { return (e || document).querySelector(s); }
@@ -115,13 +118,74 @@
     }).join('');
     return '<details class="quellen"><summary>' + sym('kette') + q.length + (q.length === 1 ? ' Quelle' : ' Quellen') + '</summary><ul>' + li + '</ul></details>';
   }
-  function bildHtml(id) {
-    var b = ctx.bilder[id]; if (!b) return '';
+  function bildHtml(id, b) {
+    b = b || ctx.bilder[id]; if (!b) return '';
     var lz = b.lizenz_url ? '<a href="' + esc(b.lizenz_url) + '" target="_blank" rel="noopener noreferrer">' + esc(b.lizenz) + '</a>' : esc(b.lizenz);
-    return '<figure class="bild"><img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') +
-      (b.w ? ' width="' + b.w + '" height="' + b.h + '"' : '') + ' alt="' + esc(b.titel) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
-      '<div class="ersatz">' + sym('foto') + '</div>' +
-      '<figcaption>' + esc(b.titel) + ' · Foto: ' + esc(b.urheber) + ' · ' + lz + ' · <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>';
+    var img = '<img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') + (b.alt2 ? ' data-alt2="' + esc(b.alt2) + '"' : '') +
+      (b.w ? ' width="' + b.w + '" height="' + b.h + '"' : '') + ' alt="' + esc(b.titel) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+    // Streifen (Comic-Strips): ganz zeigen statt beschneiden; Antippen öffnet die große Fassung
+    if (b.gross) img = '<a class="bild-gross" href="' + esc(b.gross) + '" target="_blank" rel="noopener noreferrer" aria-label="Groß ansehen: ' + esc(b.titel) + '">' + img + '</a>';
+    return '<figure class="bild' + (b.form ? ' ' + esc(b.form) : '') + '">' + img +
+      '<div class="ersatz">' + sym('foto') + '<span>Bild lädt gerade nicht – <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">auf Commons ansehen</a></span></div>' +
+      '<figcaption>' + esc(b.titel) + ' · ' + esc(b.wort || 'Foto') + ': ' + esc(b.urheber) + ' · ' + lz + ' · <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>';
+  }
+  // ---------- Strip-Kalender: öffnet den Strip eines Tages im offiziellen Archiv (nichts wird hier gezeigt oder gespeichert) ----------
+  function zwei(n) { return (n < 10 ? '0' : '') + n; }
+  function stripUrl(s, d) { return s.basis + d.getFullYear() + '/' + zwei(d.getMonth() + 1) + '/' + zwei(d.getDate()); }
+  function isoTag(d) { return d.getFullYear() + '-' + zwei(d.getMonth() + 1) + '-' + zwei(d.getDate()); }
+  function deTag(d) { return zwei(d.getDate()) + '.' + zwei(d.getMonth() + 1) + '.' + d.getFullYear(); }
+  // ---------- Streifen-Blätterer: gemeinfreie Strips von Commons, immer nur einer geladen ----------
+  var MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+  function streifenBild(b, i) {
+    var e = b.folge[i], name = (e[1] === 'G' ? 'Garfield' : 'Jon') + '_-_' + e[0] + '.png', pfad = e[2] + '/' + name;
+    var d = e[0].split('-');
+    return {
+      titel: (e[1] === 'G' ? '„Garfield“' : '„Jon“') + ' vom ' + (+d[2]) + '. ' + MONATE[+d[1] - 1] + ' ' + d[0],
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/' + pfad + '/960px-' + name,
+      alt_src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + pfad + '/960px-' + name,
+      alt2: 'https://upload.wikimedia.org/wikipedia/commons/' + pfad,
+      gross: 'https://upload.wikimedia.org/wikipedia/commons/' + pfad,
+      seite: 'https://commons.wikimedia.org/wiki/File:' + name, w: 960, h: Math.round(960 * e[4] / e[3])
+    };
+  }
+  function streifenHtml(b) {
+    var i = Math.max(0, Math.min(b.folge.length - 1, b.start || 0)), x = streifenBild(b, i);
+    return '<div class="streifen-karte" data-streifen="' + esc(b.id) + '" data-i="' + i + '">' +
+      '<figure class="bild streifen"><a class="bild-gross" href="' + esc(x.gross) + '" target="_blank" rel="noopener noreferrer" aria-label="Groß ansehen">' +
+      '<img src="' + esc(x.src) + '" data-alt="' + esc(x.alt_src) + '" data-alt2="' + esc(x.alt2) + '" width="' + x.w + '" height="' + x.h + '" alt="' + esc(x.titel) + '" decoding="async" referrerpolicy="no-referrer"></a>' +
+      '<div class="ersatz">' + sym('foto') + '<span>Bild lädt gerade nicht – <a href="' + esc(x.seite) + '" target="_blank" rel="noopener noreferrer">auf Commons ansehen</a></span></div>' +
+      '<figcaption><b data-st>' + esc(x.titel) + '</b> · ' + esc(b.quelle_text) + ' · <a data-sc href="' + esc(x.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>' +
+      '<div class="streifen-leiste"><button class="knopf-rund" data-act="streifen" data-r="-1" aria-label="Älterer Strip">' + sym('zurueck') + '</button>' +
+      '<span class="streifen-zahl" data-sz aria-live="polite">' + (i + 1) + ' von ' + b.folge.length + '</span>' +
+      '<button class="knopf" data-act="streifen" data-r="0">' + sym('mischen') + 'Zufall</button>' +
+      '<button class="knopf-rund" data-act="streifen" data-r="1" aria-label="Neuerer Strip">' + sym('weiter') + '</button></div></div>';
+  }
+  function streifenZeige(box, i) {
+    var b = ctx.bloecke && ctx.bloecke[box.dataset.streifen]; if (!b) return;
+    var n = b.folge.length; i = (i + n) % n;
+    var x = streifenBild(b, i), fig = $('figure', box), img = $('img', box);
+    box.dataset.i = i; fig.classList.remove('kaputt');
+    delete img.dataset.versucht; delete img.dataset.versucht2;
+    img.dataset.alt = x.alt_src; img.dataset.alt2 = x.alt2; img.alt = x.titel; img.height = x.h; img.src = x.src;
+    $('.bild-gross', box).href = x.gross; $('[data-sc]', box).href = x.seite; $('.ersatz a', box).href = x.seite;
+    $('[data-st]', box).textContent = x.titel; $('[data-sz]', box).textContent = (i + 1) + ' von ' + n;
+  }
+  function stripHtml(s, kompakt, id) {
+    var heute = new Date(), erst = new Date(s.start + 'T12:00:00');
+    var jahre = heute.getFullYear() - erst.getFullYear() - (heute.getMonth() < erst.getMonth() || (heute.getMonth() === erst.getMonth() && heute.getDate() < erst.getDate()) ? 1 : 0);
+    var h = '<div class="strip-karte" data-strip="' + esc(JSON.stringify({ basis: s.basis, start: s.start })) + '">' +
+      '<div class="strip-kopf">' + sym('zeitung') + '<div><small>' + esc(s.ueber || 'Strip des Tages') + '</small><b>' + esc(s.titel || 'Heute in der Zeitung') + '</b></div><span class="strip-datum">' + deTag(heute) + '</span></div>' +
+      (s.text ? '<p class="strip-text">' + esc(s.text) + '</p>' : '') +
+      '<div class="strip-knoepfe"><a class="knopf voll" href="' + esc(stripUrl(s, heute)) + '" target="_blank" rel="noopener noreferrer">' + sym('extern') + 'Strip von heute</a>' +
+      '<button class="knopf" data-act="zufallsstrip">' + sym('mischen') + 'Zufallsstrip</button>' +
+      '<a class="knopf" href="' + esc(stripUrl(s, erst)) + '" target="_blank" rel="noopener noreferrer">' + sym('stern') + 'Der allererste</a></div>';
+    if (!kompakt) h += '<div class="strip-wunsch"><label for="wt-' + esc(id) + '">' + sym('kalender') + 'Wunschtag, z. B. dein Geburtstag</label><div class="strip-wunsch-zeile">' +
+      '<input class="eingabe" type="date" id="wt-' + esc(id) + '" data-act="wunschtag" min="' + esc(s.start) + '" max="' + isoTag(heute) + '" value="' + isoTag(heute) + '">' +
+      '<a class="knopf" data-wunsch href="' + esc(stripUrl(s, heute)) + '" target="_blank" rel="noopener noreferrer">Öffnen' + sym('weiter') + '</a></div></div>';
+    h += '<p class="strip-zuletzt" data-zuletzt aria-live="polite" hidden></p>' +
+      '<p class="strip-fuss">' + sym('info') + esc(s.hinweis || '') + ' Seit dem ersten Strip sind ' + jahre + ' Jahre vergangen.</p>' +
+      (s.mehr ? '<a class="strip-mehr" href="' + esc(s.mehr.u) + '">' + esc(s.mehr.t) + sym('weiter') + '</a>' : '') + '</div>';
+    return h;
   }
   function bilderHtml(ids) {
     if (!ids || !ids.length) return '';
@@ -143,7 +207,7 @@
     var lang = (c.text || '').length > (opt.zl ? 330 : 260);
     var f = !opt.filter ? '' : c.f || (opt.filter === 'plakette' && c.plakette ? c.plakette.t : opt.filter === 'chips' && c.chips && c.chips[0] ? c.chips[0].t : '');
     var h = '<article class="karte" id="a-' + esc(c.id) + '"' + (f ? ' data-f="' + esc(f) + '"' : '') + '>';
-    h += bilderHtml(c.bilder);
+    h += c.bilder && c.bilder.length ? bilderHtml(c.bilder) : c.ersatz ? ersatzHtml(c.ersatz) : '';
     h += '<div class="karte-kopf"><div>' + (c.jahr ? '<span class="zl-jahr">' + esc(c.jahr) + '</span>' : '') +
       (titel ? '<h3>' + esc(titel) + '</h3>' : '') + (c.unter ? '<p class="unter">' + esc(c.unter) + '</p>' : '') + '</div>' + merkKnopf(c.id, merkT) + '</div>';
     var chips = (c.plakette ? plakette(c.plakette) : '') + (c.chips || []).map(function (x) { return x.ton ? plakette(x) : '<span class="chip">' + esc(x.t) + '</span>'; }).join('');
@@ -157,6 +221,11 @@
     if (c.links) h += linksHtml(c.links);
     h += quellenHtml(c.q);
     return h + '</article>';
+  }
+  function ersatzHtml(e) {
+    return '<div class="ersatz-bild" aria-hidden="true"><svg viewBox="0 0 120 90"><rect x="6" y="6" width="108" height="78" rx="18" class="eb-rahmen"/>' +
+      '<rect x="16" y="14" width="88" height="62" rx="12" class="eb-schirm"/><circle cx="60" cy="38" r="13" class="eb-figur"/>' +
+      '<path d="M34 76c2-14 12-21 26-21s24 7 26 21z" class="eb-figur"/></svg><b>' + esc(e.k || '') + '</b>' + (e.t ? '<small>' + esc(e.t) + '</small>' : '') + '</div>';
   }
   function linksHtml(links) {
     return '<div class="links">' + links.map(function (l) {
@@ -262,6 +331,11 @@
                 return '<li><span class="pg-uhr">' + esc(z.uhr) + '</span><span>' + esc(z.was) + (z.p ? ' ' + plakette(z.p, 'klein') : '') + '</span></li>';
               }).join('') + '</ul>' + (t.q && t.q.length ? '<div class="pg-q">' + quellenHtml(t.q) + '</div>' : '') + '</article>';
           }).join('') + '</div></section>';
+      case 'strip':
+        return '<section class="block" id="a-' + b.id + '">' + stripHtml(b, false, b.id) + quellenHtml(b.q) + '</section>';
+      case 'streifen':
+        ctx.bloecke = ctx.bloecke || {}; ctx.bloecke[b.id] = b;
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + (b.intro ? '<p class="unter" style="margin:-4px 0 10px">' + esc(b.intro) + '</p>' : '') + streifenHtml(b) + quellenHtml(b.q) + '</section>';
       case 'motiv':
         return '<section class="block motiv" id="a-' + b.id + '"><figure>' + b.svg + (b.text ? '<figcaption>' + esc(b.text) + '</figcaption>' : '') + '</figure></section>';
     }
@@ -418,8 +492,13 @@
     var w = START.wusstest; if (!w || !w.length) return '';
     var i; do { i = Math.floor(Math.random() * w.length); } while (w.length > 1 && i === wkLetzt);
     wkLetzt = i;
-    var z = w[i].ziel.split('/');
-    return '<div class="wk-kopf">' + sym('birne') + 'Wusstest du?</div><p class="wk-text">' + esc(w[i].text) + '</p><div class="wk-knoepfe">' +
+    var x = w[i], z = x.ziel.split('/');
+    // Überschrift + vollständiger Text + Quelle (jede Karte hat seit 29.11. einen Titel; Ersatz: Bereich)
+    var q = (x.q || []).map(function (s) { return '<a href="' + esc(s.u) + '" target="_blank" rel="noopener noreferrer">' + esc(s.t) + '</a>'; }).join(' · ');
+    return '<div class="wk-kopf">' + sym('birne') + '<span>Wusstest du?</span>' + (x.bereich ? '<span class="wk-bereich">' + esc(x.bereich) + '</span>' : '') + '</div>' +
+      '<h3 class="wk-titel">' + (x.jahr ? '<span class="wk-jahr">' + esc(x.jahr) + '</span>' : '') + esc(x.titel || x.bereich || '') + '</h3>' +
+      '<p class="wk-text">' + esc(x.text) + '</p>' +
+      (q ? '<p class="wk-quelle">' + sym('kette') + '<span>Quelle: ' + q + '</span></p>' : '') + '<div class="wk-knoepfe">' +
       '<a class="knopf voll" href="#/b/' + esc(z[0]) + '/' + esc(z[1]) + '">Mehr dazu' + sym('weiter') + '</a>' +
       '<button class="knopf" data-act="wk">' + sym('mischen') + 'Noch eins</button></div>';
   }
@@ -430,6 +509,7 @@
     var h = '<section class="buehne">' + (hero ? hero.innerHTML : '') + '<div class="buehne-text"><h1>' + esc(START.titel) + '</h1><p>' + esc(START.untertitel) + '</p>' +
       '<div class="chips"><span class="chip">' + sym('uhr') + 'Stand ' + esc(START.stand) + '</span>' + (START.anzahl ? '<span class="chip">' + START.anzahl + ' ' + esc(START.anzahl_wort || 'Einträge') + '</span>' : '') + '</div></div></section>';
     h += '<section class="wk" id="wk" aria-live="polite">' + wkHtml() + '</section>';
+    if (START.strip) h += '<section class="start-strip">' + (START.strip.bild ? bildHtml('', START.strip.bild) : '') + stripHtml(START.strip, true, 'start') + '</section>';
     h += '<h2 class="abschnitt-titel">Entdecken</h2><nav class="kacheln" aria-label="Bereiche">' + START.kacheln.map(kachelHtml).join('') + '</nav>';
     if (gs.length) h += '<h2 class="abschnitt-titel">Weitere Fanseiten</h2><div class="geschwister">' + gs.map(function (g) {
       return '<a class="gs" href="' + esc(g.url) + '"><img src="' + esc(g.icon) + '" alt="" width="44" height="44" loading="lazy">' + esc(g.titel) + '</a>';
@@ -537,6 +617,8 @@
             var lb = {}; (k.filter || []).forEach(function (f) { lb[f[0]] = f[2] || f[1]; });
             eintrag(L, b, e.id, e.t, [tt, e.n].concat(e.f.map(function (x) { return lb[x] || x; })).filter(Boolean).join(' · '));
           });
+          else if (k.typ === 'strip') eintrag(L, b, k.id, k.titel || 'Strip des Tages', [k.ueber, k.text, k.hinweis].filter(Boolean).join(' · '));
+          else if (k.typ === 'streifen') eintrag(L, b, k.id, k.titel, [k.intro, k.quelle_text].filter(Boolean).join(' · '));
           else if (k.tage) k.tage.forEach(function (t) { eintrag(L, b, t.id, t.titel, [t.text].concat(t.zeilen.map(function (z) { return z.uhr + ' ' + z.was; })).filter(Boolean).join(' · ')); });
           else if (k.serien) k.serien.forEach(function (s) {
             eintrag(L, b, s.id, s.titel, [s.original, s.jahre, s.genre, s.land, s.text, s.kult, s.de].concat(s.stream.map(function (x) { return x.d; }), s.kaufen.map(function (x) { return x.art; })).filter(Boolean).join(' · '));
@@ -680,12 +762,30 @@
       spur.scrollBy({ left: +b.dataset.r * w0, behavior: 'smooth' });
     } else if (act === 'vorschlag') {
       var feld = $('#such-feld'); feld.value = b.textContent; feld.dispatchEvent(new Event('input'));
+    } else if (act === 'streifen') {
+      var sbox = b.closest('[data-streifen]'), sb2 = ctx.bloecke && ctx.bloecke[sbox.dataset.streifen], r = +b.dataset.r, si = +sbox.dataset.i;
+      if (sb2) {
+        var ni = r ? si + r : Math.floor(Math.random() * sb2.folge.length);
+        if (!r && sb2.folge.length > 1 && ni === si) ni = (ni + 1) % sb2.folge.length;
+        streifenZeige(sbox, ni);
+      }
+    } else if (act === 'zufallsstrip') {
+      var sk = b.closest('[data-strip]'), sc = JSON.parse(sk.dataset.strip);
+      var t0 = new Date(sc.start + 'T12:00:00').getTime(), t1 = Date.now();
+      var tag = new Date(t0 + Math.floor(Math.random() * ((t1 - t0) / 864e5 + 1)) * 864e5);
+      var zl = $('[data-zuletzt]', sk), url = stripUrl(sc, tag);
+      zl.hidden = false; zl.innerHTML = 'Zufällig gezogen: <a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Strip vom ' + deTag(tag) + '</a>';
+      window.open(url, '_blank', 'noopener');
     } else if (act === 'neu') zeige();
   });
   document.addEventListener('input', function (e) {
     var t = e.target;
     if (t.dataset.act === 'sfilter') { sf.s = t.value; serienFiltern(false); }
     else if (t.dataset.act === 'lsuche') listeFiltern(t.closest('[data-liste]'));
+    else if (t.dataset.act === 'wunschtag') {
+      var wk2 = t.closest('[data-strip]'), wc = JSON.parse(wk2.dataset.strip), wd = new Date(t.value + 'T12:00:00');
+      if (!isNaN(wd) && t.value >= wc.start) $('[data-wunsch]', wk2).href = stripUrl(wc, wd);
+    }
     else if (t.dataset.act === 'qfilter') {
       var w = norm(t.value).split(/\s+/).filter(Boolean);
       $$('.quellen-liste li').forEach(function (li) { li.hidden = !w.every(function (x) { return li.dataset.s.indexOf(x) >= 0; }); });
@@ -697,6 +797,7 @@
     var img = e.target;
     if (!img || img.tagName !== 'IMG' || !img.closest('.bild')) return;
     if (img.dataset.alt && !img.dataset.versucht) { img.dataset.versucht = '1'; img.src = img.dataset.alt; return; }
+    if (img.dataset.alt2 && !img.dataset.versucht2) { img.dataset.versucht2 = '1'; img.src = img.dataset.alt2; return; }
     img.closest('.bild').classList.add('kaputt');
   }, true);
   zurueck.addEventListener('click', function () {
