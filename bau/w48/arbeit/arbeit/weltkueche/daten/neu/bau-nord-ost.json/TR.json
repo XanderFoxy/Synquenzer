@@ -1,0 +1,727 @@
+{
+ "land": "Türkei",
+ "iso2": "TR",
+ "referenz": {
+  "name_des_gerichts": "Döner Kebap",
+  "schon_vorhanden": false,
+  "warum": "Die Türkei hat kein amtliches Nationalgericht. Im In- und Ausland ist der Kebap – allen voran der Döner – das bekannteste türkische Gericht; die Wikipedia-Liste nennt Döner, Dürüm, Kebap, Kuru fasulye mit Pilav, Baklava, Simit und Kapuska. Ehrlich: Innerhalb der Türkei wird oft der Bohneneintopf Kuru fasulye mit Reis als ‚inoffizielles Nationalgericht‘ bezeichnet; er ist schon in der App. Und: Den Döner im Brot mit Salat und Soße, wie man ihn in Deutschland kennt, haben türkische Einwanderer Anfang der 1970er-Jahre in Berlin populär gemacht – das Fleisch vom senkrechten Drehspieß selbst stammt aus dem Osmanischen Reich.",
+  "quelle": "https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Doner_kebab ; https://www.berlin.de/tourismus/insidertipps/2036421-2339440-doener-kebab-ist-eine-berliner-erfindung.html"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [
+  {
+   "gericht": "Baklava",
+   "grund": "Weltweit in Konditoreien, Supermärkten und Restaurants unter diesem Namen erhältlich."
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Döner Kebap",
+   "original": "Döner kebap",
+   "kurz": "Dünne Scheiben von mariniertem Fleisch, am senkrechten Drehspieß gebraten und abgeschnitten – als Teller mit Reis, im Fladen (dürüm) oder als İskender mit Tomatensoße, Butter und Joghurt. Der Name heißt ‚sich drehender Kebap‘.",
+   "herkunft": "Das Braten von Fleisch am senkrecht stehenden, sich drehenden Spieß entwickelte sich im Osmanischen Reich des 19. Jahrhunderts; in Bursa führt die Familie İskenderoğlu das Gericht auf ihren Vorfahren İskender Efendi zurück, nach dem der İskender kebap benannt ist. In Istanbul wurde Döner spätestens in den 1960er-Jahren auch im Brot verkauft. Die heute weltweit verbreitete Form im Brot mit Salat und Soße machten türkische Einwanderer Anfang der 1970er-Jahre in West-Berlin populär; als Erfinder wird oft Kadir Nurman (1972) genannt, doch mehrere Personen erheben Anspruch, und belegt ist keiner davon.",
+   "urrezept": "Dünne Scheiben Lamm- oder Rindfleisch, mit Zwiebel, Joghurt, Gewürzen und Fett mariniert, werden auf einen senkrechten Spieß geschichtet, vor einer Glut- oder Gaswand gedreht und die gebräunte Außenschicht laufend abgeschnitten.",
+   "heute": "In der Türkei als Teller (porsiyon) mit Reis und Salat, im Fladen (dürüm) oder als İskender; außerhalb vor allem im Brot mit Salat und Soße. Zu Hause ohne Drehspieß hilft die hier beschriebene Pfannen-Methode – ehrlich gesagt nur eine Annäherung.",
+   "echt_tipps": [
+    "Fleisch sehr dünn schneiden (halb angefroren geht es leichter)",
+    "Marinade aus Joghurt, Zwiebelsaft, Paprika, Kreuzkümmel und Thymian über Nacht",
+    "Ohne Drehspieß: in einer sehr heißen Pfanne portionsweise scharf anbraten, damit es röstig wird statt zu kochen",
+    "Klassisch dazu: Pide, Tomaten, Zwiebeln mit Sumach, Peperoni"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "İskender Efendi, Bursa",
+     "was": "Namensgeber des İskender kebap (Döner auf Pide mit Tomatensoße, Butter und Joghurt)."
+    },
+    {
+     "wer": "Kadir Nurman, Berlin",
+     "was": "Wird oft als Erfinder des Döners im Brot (1972) genannt – umstritten."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Lammkeule oder Rinderhüfte (oder Hähnchenschenkel ohne Knochen)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Joghurt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel (gerieben, nur der Saft)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Tomatenmark"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "edelsüßes Paprikapulver"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Kreuzkümmel"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrockneter Thymian"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Pide- oder Fladenbrote"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Tomaten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "rote Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sumach"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Das Fleisch 30 Minuten anfrieren lassen und dann in hauchdünne Scheiben schneiden.",
+    "Joghurt, Zwiebelsaft, Öl, Tomatenmark und Gewürze verrühren, das Fleisch damit mischen und abgedeckt über Nacht kühlen.",
+    "Die rote Zwiebel in Ringe schneiden und mit Sumach mischen; Tomaten in Scheiben schneiden.",
+    "Eine schwere Pfanne stark erhitzen und das Fleisch in kleinen Portionen 2–3 Minuten scharf anbraten, bis die Ränder röstig sind.",
+    "Das Brot kurz erwärmen.",
+    "Fleisch mit Tomaten und Sumach-Zwiebeln im Brot oder auf dem Teller mit Reis servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Doner kebab",
+     "url": "https://en.wikipedia.org/wiki/Doner_kebab"
+    },
+    {
+     "titel": "Wikipedia (en): İskender kebap",
+     "url": "https://en.wikipedia.org/wiki/İskender_kebap"
+    },
+    {
+     "titel": "berlin.de: Döner Kebab ist eine Berliner Erfindung",
+     "url": "https://www.berlin.de/tourismus/insidertipps/2036421-2339440-doener-kebab-ist-eine-berliner-erfindung.html"
+    }
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Döner gibt es heute auf allen Kontinenten; in vielen Ländern ist er einer der häufigsten Imbisse."
+  },
+  {
+   "name": "Adana-Kebap",
+   "original": "Adana kebabı",
+   "kurz": "Von Hand gehacktes Lammfleisch mit Schwanzfett und roter Paprika, auf breite Spieße gedrückt und über Holzkohle gegrillt – scharf, saftig und aus der Stadt Adana.",
+   "herkunft": "Der Kebap ist nach der südtürkischen Stadt Adana benannt, wo Hackfleischspieße auf breiten Eisenklingen eine lange Tradition haben. Typisch ist, dass Lammfleisch und Schwanzfett traditionell mit einem großen Wiegemesser (zırh) von Hand gehackt werden. Eine mildere Schwester ist der Urfa kebabı aus Şanlıurfa, der ohne scharfe Paprika auskommt.",
+   "urrezept": "Lammfleisch aus Schulter oder Brust wird mit etwa einem Fünftel Schwanzfett und roter Paprika fein gehackt, mit Salz verknetet, auf breite Flachspieße gedrückt und über Holzkohle gegrillt.",
+   "heute": "Serviert auf Fladenbrot mit gegrillten Tomaten und Peperoni, Zwiebeln mit Sumach und Petersilie; dazu Ayran oder Şalgam (Rübensaft).",
+   "echt_tipps": [
+    "Fettes Lamm nehmen – ohne Fett fallen die Spieße auseinander",
+    "Die Masse lange kneten, bis sie klebt",
+    "Mit nassen Händen fest an breite Flachspieße drücken",
+    "Über Glut, nicht über Flammen grillen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Urfa kebabı",
+     "was": "Die mildere Variante ohne scharfe Paprika aus Şanlıurfa."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Lammhack aus Schulter oder Brust (mit ca. 20 % Fett)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Paprikapaste (biber salçası)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "scharfe Paprikaflocken (pul biber)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "rote Spitzpaprika, sehr fein gehackt"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Fladenbrote (lavaş)"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Tomaten"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "grüne Peperoni"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "rote Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sumach"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Petersilie"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Lammhack mit Paprikapaste, Paprikaflocken, gehackter Spitzpaprika und Salz 5 Minuten kräftig kneten und 1 Stunde kühlen.",
+    "Die Holzkohle durchglühen lassen.",
+    "Die Masse in 8 Portionen teilen und mit nassen Händen fest um breite Flachspieße drücken.",
+    "Die Spieße unter Wenden 8–10 Minuten über der Glut grillen; Tomaten und Peperoni mitgrillen.",
+    "Zwiebel in Ringe schneiden und mit Sumach und Petersilie mischen.",
+    "Die Spieße auf das Fladenbrot legen und mit Grillgemüse und Zwiebelsalat servieren."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Adana kebabı",
+     "url": "https://en.wikipedia.org/wiki/Adana_kebabı"
+    },
+    {
+     "titel": "Wikipedia (en): Turkish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Turkish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In türkischen Restaurants weltweit zu finden, außerhalb davon aber wenig bekannt."
+  },
+  {
+   "name": "Rote Linsensuppe",
+   "original": "Mercimek çorbası",
+   "kurz": "Samtige Suppe aus roten Linsen, Zwiebel und Möhre, mit Paprikabutter beträufelt und mit Zitrone serviert – die Suppe, mit der in der Türkei der Tag beginnt oder endet.",
+   "herkunft": "Linsen werden in Anatolien seit der Jungsteinzeit angebaut, und Linsensuppe ist eine der häufigsten Speisen der türkischen Küche. Die Mercimek çorbası steht in jeder lokanta (Garküche) auf der Karte, wird oft schon zum Frühstück gegessen und ist im Ramadan eine typische Suppe zum Fastenbrechen.",
+   "urrezept": "Rote Linsen werden mit Zwiebel, Möhre und etwas Kartoffel oder Reis in Wasser oder Brühe weich gekocht und püriert; darüber kommt Butter mit Paprika- oder Chiliflocken.",
+   "heute": "Serviert mit Zitronenspalten, Brot und manchmal getrockneter Minze.",
+   "echt_tipps": [
+    "Rote Linsen gut waschen",
+    "Eine Kartoffel macht die Suppe sämig",
+    "Fein pürieren",
+    "Butter mit pul biber (Paprikaflocken) kurz aufschäumen und darüberträufeln"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "rote Linsen"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Möhre"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Kartoffel"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Tomatenmark"
+    },
+    {
+     "menge": 1.2,
+     "einheit": "l",
+     "zutat": "Gemüse- oder Hühnerbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "gemahlener Kreuzkümmel"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Paprikaflocken (pul biber)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zitrone"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Zwiebel, Möhre und Kartoffel würfeln und im Olivenöl 5 Minuten andünsten.",
+    "Tomatenmark einrühren und kurz mitrösten.",
+    "Gewaschene Linsen und Brühe zugeben und 25 Minuten köcheln lassen, bis alles weich ist.",
+    "Fein pürieren und mit Salz und Kreuzkümmel abschmecken; bei Bedarf mit Wasser verdünnen.",
+    "Butter in einer kleinen Pfanne aufschäumen lassen und die Paprikaflocken kurz darin schwenken.",
+    "Die Suppe mit der Paprikabutter beträufeln und mit Zitronenspalten servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Lentil soup",
+     "url": "https://en.wikipedia.org/wiki/Lentil_soup"
+    },
+    {
+     "titel": "Wikipedia (en): Turkish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Turkish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Linsensuppe ist überall bekannt, die türkische Form als eigener Name aber vor allem in türkischen Lokalen."
+  },
+  {
+   "name": "Türkische Fleischfladen",
+   "original": "Lahmacun",
+   "kurz": "Hauchdünner Teigfladen mit einer Schicht aus Hackfleisch, Tomaten, Paprika und Kräutern, im heißen Ofen knusprig gebacken und mit Petersilie und Zitrone gerollt gegessen.",
+   "herkunft": "Der Name geht auf das Arabische ‚laḥm bi-ʿajīn‘ (Fleisch mit Teig) zurück. Lahmacun ist besonders in Südostanatolien zu Hause, etwa in Gaziantep und Şanlıurfa, und wird ebenso in Syrien, im Libanon und in Armenien (lahmajo) gegessen. In der Türkei ist es einer der beliebtesten Imbisse aus dem Steinofen.",
+   "urrezept": "Ein dünn ausgerollter Brotteig wird mit einer rohen Paste aus Hackfleisch, Zwiebel, Tomate, Paprika, Petersilie und Gewürzen bestrichen und im sehr heißen Steinofen nur wenige Minuten gebacken.",
+   "heute": "Mit Petersilie, Zwiebeln, Tomaten und einem Spritzer Zitrone belegt und aufgerollt; dazu Ayran.",
+   "echt_tipps": [
+    "Den Belag roh und sehr fein zerkleinert dünn aufstreichen",
+    "Teig so dünn wie möglich ausrollen",
+    "Ofen mit Blech oder Pizzastein maximal vorheizen",
+    "Nur wenige Minuten backen – der Rand soll knusprig, die Mitte noch biegsam sein"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 7,
+     "einheit": "g",
+     "zutat": "Trockenhefe"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "lauwarmes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Lamm- oder Rinderhack"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Tomaten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "rote Spitzpaprika"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Paprikapaste (biber salçası)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Petersilie"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Paprikaflocken (pul biber)"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "gemahlener Kreuzkümmel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zitrone"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Hefe, Wasser und Salz zu einem glatten Teig kneten und 1 Stunde gehen lassen.",
+    "Ofen mit Blech oder Pizzastein auf höchste Stufe (mindestens 250 °C) vorheizen.",
+    "Zwiebel, Tomaten, Spitzpaprika und die Hälfte der Petersilie im Mixer fein hacken und mit Hackfleisch, Paprikapaste, Paprikaflocken, Kreuzkümmel und Salz verkneten.",
+    "Den Teig in 8 Stücke teilen und jedes zu einem sehr dünnen Fladen ausrollen.",
+    "Den Belag dünn bis an den Rand verstreichen und die Fladen 5–7 Minuten backen.",
+    "Mit restlicher Petersilie und Zitronensaft belegen, aufrollen und sofort essen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Lahmajoun",
+     "url": "https://en.wikipedia.org/wiki/Lahmajoun"
+    },
+    {
+     "titel": "Wikipedia (en): Turkish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Turkish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Europa durch türkische Imbisse bekannt, aber nicht weltweit allgemein verbreitet."
+  },
+  {
+   "name": "Türkische Mini-Teigtaschen",
+   "original": "Mantı",
+   "kurz": "Winzige Teigtaschen mit Hackfleisch, übergossen mit Knoblauchjoghurt und Paprikabutter, bestreut mit Minze und Sumach – am berühmtesten aus Kayseri.",
+   "herkunft": "Gefüllte Teigtaschen kamen mit turksprachigen und mongolischen Völkern aus Zentralasien nach Anatolien; Verwandte sind die zentralasiatischen Manti und die chinesischen Mantou. Die Stadt Kayseri ist für besonders kleine Mantı bekannt: Nach einem verbreiteten Spruch zeigt eine gute Köchin ihr Können, wenn 40 Stück auf einen Löffel passen.",
+   "urrezept": "Ein Nudelteig wird hauchdünn ausgerollt, in kleine Quadrate geschnitten, mit einer Messerspitze Hackfleisch mit Zwiebel gefüllt, zu Säckchen verschlossen und gekocht oder erst gebacken und dann gekocht.",
+   "heute": "Serviert mit Knoblauchjoghurt, Butter mit Paprikaflocken, getrockneter Minze und Sumach; fertige getrocknete Mantı gibt es im Supermarkt.",
+   "echt_tipps": [
+    "Teig dünn ausrollen und in 2–3 cm kleine Quadrate schneiden",
+    "Nur eine erbsengroße Menge Füllung",
+    "Die vier Ecken oben zusammendrücken",
+    "Joghurt bei Raumtemperatur, Butter heiß darübergießen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Kayseri",
+     "was": "Zentralanatolische Stadt, berühmt für besonders kleine Mantı."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Lamm- oder Rinderhack"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel, fein gerieben"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Joghurt"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Paprikaflocken (pul biber)"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrocknete Minze"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Sumach"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mehl, Eier, Wasser und Salz zu einem festen Teig kneten und 30 Minuten ruhen lassen.",
+    "Hackfleisch mit geriebener Zwiebel, Pfeffer und etwas Salz verkneten.",
+    "Den Teig sehr dünn ausrollen und in 2–3 cm große Quadrate schneiden; auf jedes eine erbsengroße Menge Füllung setzen und die vier Ecken oben zusammendrücken.",
+    "Die Mantı in reichlich Salzwasser 8–10 Minuten kochen.",
+    "Joghurt mit zerdrücktem Knoblauch verrühren; Butter erhitzen und die Paprikaflocken kurz darin schwenken.",
+    "Mantı abgießen, mit Knoblauchjoghurt und Paprikabutter übergießen und mit Minze und Sumach bestreuen."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Manti (food)",
+     "url": "https://en.wikipedia.org/wiki/Manti_(food)"
+    },
+    {
+     "titel": "Wikipedia (en): Turkish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Turkish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb der Türkei und Zentralasiens wenig bekannt."
+  },
+  {
+   "name": "Gefüllte Aubergine ‚Der Imam fiel in Ohnmacht‘",
+   "original": "İmam bayıldı",
+   "kurz": "Ganze Auberginen, gefüllt mit in Olivenöl geschmorten Zwiebeln, Knoblauch und Tomaten, langsam gegart und kalt gegessen – ein Klassiker der türkischen Olivenölküche.",
+   "herkunft": "Der Name bedeutet ‚der Imam fiel in Ohnmacht‘. Dazu gibt es mehrere Geschichten: Der Imam sei vor Begeisterung über den Geschmack ohnmächtig geworden – oder vor Schreck darüber, wie viel teures Olivenöl seine Frau dafür verbraucht hatte. Belegt ist keine davon. Das Gericht gehört zu den zeytinyağlılar, den Gemüsegerichten in Olivenöl, die man lauwarm oder kalt isst.",
+   "urrezept": "Auberginen werden streifig geschält, in Öl angebraten, aufgeschnitten und mit einer Mischung aus geschmorten Zwiebeln, Knoblauch, Tomaten und Petersilie gefüllt, dann mit Wasser, Zucker und Olivenöl langsam gegart.",
+   "heute": "Als kalte Vorspeise (meze) oder leichtes Hauptgericht mit Brot. Die Variante mit Hackfleisch heißt karnıyarık.",
+   "echt_tipps": [
+    "Auberginen streifenweise schälen, damit sie die Form halten",
+    "Großzügig gutes Olivenöl verwenden",
+    "Zwiebeln langsam weich schmoren, nicht bräunen",
+    "Abkühlen lassen – das Gericht schmeckt kalt am besten"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "mittelgroße Auberginen"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 6,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Tomaten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Petersilie"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Auberginen streifenweise schälen, salzen und 20 Minuten ziehen lassen; trocken tupfen.",
+    "In der Hälfte des Olivenöls rundum anbraten, bis sie weich werden, und in eine Form legen.",
+    "Zwiebeln in feine Streifen schneiden und mit dem Knoblauch im restlichen Öl 15 Minuten weich schmoren.",
+    "Zwei Tomaten würfeln, mit Petersilie, Zucker und Salz unterrühren und 5 Minuten weiterschmoren.",
+    "Die Auberginen längs tief einschneiden, auseinanderdrücken, füllen und mit Tomatenscheiben belegen; das Wasser angießen.",
+    "Zugedeckt bei 170 °C 45 Minuten im Ofen garen und abkühlen lassen."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): İmam bayıldı",
+     "url": "https://en.wikipedia.org/wiki/İmam_bayıldı"
+    },
+    {
+     "titel": "Wikipedia (en): Turkish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Turkish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Bei Freunden der Mittelmeerküche bekannt, aber nicht allgemein weltweit verbreitet."
+  },
+  {
+   "name": "Türkisches Rührei mit Tomaten und Paprika",
+   "original": "Menemen",
+   "kurz": "Spitzpaprika und reife Tomaten in Butter geschmort, darin Eier locker gestockt – serviert in der kleinen Pfanne mit Brot. Ob Zwiebeln hineingehören, wird in der Türkei leidenschaftlich gestritten.",
+   "herkunft": "Menemen ist nach einer Stadt bei İzmir benannt und eines der beliebtesten türkischen Frühstücksgerichte. Es wird in einer kleinen Kupfer- oder Eisenpfanne (sahan) zubereitet und darin serviert. Die Frage, ob Zwiebeln dazugehören, ist zu einer landesweiten Streitfrage geworden, die immer wieder in Umfragen und Medien auftaucht.",
+   "urrezept": "Grüne Spitzpaprika werden in Butter oder Olivenöl weich geschmort, Tomaten zugegeben und eingekocht, dann werden Eier hineingeschlagen und nur leicht verrührt, bis sie cremig stocken.",
+   "heute": "Zum Frühstück mit frischem Brot, Oliven, Käse und Tee; Varianten mit Sucuk (Knoblauchwurst) oder Käse sind verbreitet.",
+   "echt_tipps": [
+    "Dünnwandige grüne Spitzpaprika verwenden",
+    "Die Tomaten einkochen lassen, bevor die Eier hineinkommen",
+    "Eier nur leicht verrühren, damit sie cremig bleiben",
+    "Direkt in der Pfanne servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "grüne Spitzpaprika"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "reife Tomaten"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Paprikaflocken (pul biber)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel (nach Wunsch)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Scheiben",
+     "zutat": "Weißbrot"
+    }
+   ],
+   "portionen": 2,
+   "schritte": [
+    "Spitzpaprika entkernen und in Ringe schneiden; nach Wunsch die Zwiebel fein würfeln.",
+    "Butter und Öl in einer Pfanne erhitzen und Paprika (und Zwiebel) 5 Minuten weich schmoren.",
+    "Tomaten schälen, fein würfeln, zugeben, salzen und 8–10 Minuten einkochen lassen.",
+    "Die Eier hineinschlagen und mit einem Holzlöffel nur leicht verrühren.",
+    "Bei schwacher Hitze stocken lassen, bis sie cremig sind.",
+    "Mit Paprikaflocken bestreuen und in der Pfanne mit Brot servieren."
+   ],
+   "zeit_min": 25,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Menemen (food)",
+     "url": "https://en.wikipedia.org/wiki/Menemen_(food)"
+    },
+    {
+     "titel": "Wikipedia (en): Turkish breakfast",
+     "url": "https://en.wikipedia.org/wiki/Turkish_breakfast"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Bekannt geworden durch türkische Frühstückslokale, aber nicht allgemein weltweit verbreitet."
+  }
+ ]
+}

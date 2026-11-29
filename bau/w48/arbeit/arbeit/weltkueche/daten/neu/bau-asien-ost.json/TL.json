@@ -1,0 +1,62 @@
+{
+ "land": "Osttimor", "iso2": "TL",
+ "referenz": {
+  "name_des_gerichts": "Batar Da'an",
+  "schon_vorhanden": true,
+  "warum": "Für Osttimor gibt es kein amtliches Nationalgericht, und die Übersicht der englischen Wikipedia zu Nationalgerichten führt das Land gar nicht. Batar Da'an, der Eintopf aus Mais, Mungbohnen und Kürbis, wird in der Beschreibung der Landesküche als beliebtes Gericht genannt und von Reise- und Kochseiten oft als Nationalgericht bezeichnet; es spiegelt die bäuerliche Maisküche des Berglands. Ehrlich: Die Quellenlage ist dünn, ein allgemein anerkanntes Referenzgericht gibt es nicht; an der Küste ist gegrillter Fisch wie Ikan Sabuko ebenso typisch.",
+  "quelle": [
+   {"titel": "East Timorese cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/East_Timorese_cuisine"},
+   {"titel": "National dish – Wikipedia (englisch) (ohne Eintrag für Osttimor)", "url": "https://en.wikipedia.org/wiki/National_dish"}
+  ]
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Ikan Sabuko (gegrillte Makrele mit Tamarinde)",
+   "original": "Ikan sabuko",
+   "kurz": "Makrelenstücke in einer säuerlichen Marinade aus Tamarinde, mit Chili und Basilikum über Glut gegrillt, dazu eine frische Tomaten-Minz-Sauce – die Küstenküche Osttimors in einem Gericht.",
+   "herkunft": "„Ikan“ heißt Fisch; mit „sabuko“ ist die Königsmakrele gemeint, die an den Küsten Osttimors gefangen wird. Das Gericht wird in Beschreibungen der Landesküche als typische Zubereitung genannt. Die Küche Osttimors verbindet Einflüsse der Nachbarinseln Indonesiens, die lange portugiesische Kolonialzeit und Zutaten des Handels wie Tamarinde. Über Alter und Ursprung des Gerichts gibt es keine gesicherten Angaben; die Rezepte unterscheiden sich von Familie zu Familie.",
+   "urrezept": "Stücke oder Scheiben der Makrele werden in Tamarindenmark mit Salz, Knoblauch und Chili mariniert und über Holzkohle gegrillt, zum Schluss kommen Basilikumblätter dazu. Serviert wird der Fisch mit Reis und Budu, einer frischen Sauce aus Tomaten, Minze, Limette und Zwiebel.",
+   "heute": "In Dili wird gegrillter Fisch am Strand und auf Märkten verkauft, oft auch Thunfisch statt Makrele. Manche Köche geben Calamansi oder Limette in die Marinade.",
+   "echt_tipps": [
+    "Frischer, fester Fisch: Königsmakrele, Makrele oder Thunfisch",
+    "Tamarindenmark mit warmem Wasser auflösen und durch ein Sieb streichen",
+    "Über Holzkohle grillen und erst zum Schluss das Basilikum dazu",
+    "Budu-Sauce frisch und kurz vor dem Essen anrühren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 800, "einheit": "g", "zutat": "Königsmakrele oder Makrele, in Scheiben oder als Filets"},
+    {"menge": 3, "einheit": "EL", "zutat": "Tamarindenmark (oder 2 EL Tamarindenpaste)"},
+    {"menge": 100, "einheit": "ml", "zutat": "warmes Wasser"},
+    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch, gepresst"},
+    {"menge": 2, "einheit": "Stück", "zutat": "rote Chilischoten, gehackt"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Bund", "zutat": "Basilikum"},
+    {"menge": 1, "einheit": "EL", "zutat": "Öl"},
+    {"menge": 3, "einheit": "Stück", "zutat": "Tomaten, fein gewürfelt (für Budu)"},
+    {"menge": 1, "einheit": "Stück", "zutat": "rote Zwiebel, fein gewürfelt (für Budu)"},
+    {"menge": 1, "einheit": "Bund", "zutat": "Minze, gehackt (für Budu)"},
+    {"menge": 2, "einheit": "Stück", "zutat": "Limetten, ausgepresst (für Budu)"},
+    {"menge": 300, "einheit": "g", "zutat": "Reis (roh), gekocht"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Tamarindenmark im warmen Wasser 10 Minuten einweichen, durchdrücken und durch ein Sieb streichen.",
+    "Tamarindensaft mit Knoblauch, Chili und Salz verrühren, den Fisch darin wenden und 30 Minuten kühl marinieren.",
+    "Für die Budu Tomaten, Zwiebel, Minze und Limettensaft mischen und leicht salzen.",
+    "Holzkohlegrill anheizen, Rost ölen. Fisch je Seite 4–5 Minuten grillen und dabei mit der restlichen Marinade bestreichen.",
+    "Basilikumblätter auf den heißen Fisch legen und mit Reis und Budu servieren."
+   ],
+   "zeit_min": 55,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): East Timorese cuisine", "url": "https://en.wikipedia.org/wiki/East_Timorese_cuisine"},
+    {"titel": "Wikipedia (en): King mackerel / Spanish mackerel", "url": "https://en.wikipedia.org/wiki/Narrow-barred_Spanish_mackerel"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Osttimors kaum bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}
