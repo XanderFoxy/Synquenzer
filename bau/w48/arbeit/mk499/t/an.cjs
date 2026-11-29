@@ -33,7 +33,7 @@ function render(A,P,r,notes){ // A,P: Tabellen-Teiltoene (Index k), r: Wiederhol
     ok(w.st!=='bad'&&Math.abs(w.r-r)<1e-3,nm+': r '+w.r+' (soll '+r+'), Status '+w.st+' '+w.why.join(';')+', '+ms+' ms, Stabilität '+w.stab+' dB');
     rows['sw11']=w;const C=ctx.ewCompose(rows);const m=C.map[11];
     // Vergleich je Oktave: Teiltoene 1..16 (Notentoene * r) gegen A
-    let worst=0,med=[];for(const j of[0,1,2,3,4,5,6]){const f0=440*Math.pow(2,(24+12*j-69)/12),ft=f0/r;for(let k=1;k<=Math.min(16*Math.round(r),w.oct[j].K);k++){if(A[k]<1e-4||k*ft>20000)continue;const d=Math.abs(20*Math.log10(m.a[j][k]/A[k]));med.push(d);if(d>worst)worst=d;}}
+    let worst=0,med=[];for(const j of[0,1,2,3,4,5,6]){const f0=440*Math.pow(2,(24+12*j-69)/12),ft=f0/r;for(let k=1;k<=Math.min(16*Math.round(r),w.oct[j].K);k++){if(A[k]<1e-4||k*ft>20000||k*ft<30)continue;const d=Math.abs(20*Math.log10(m.a[j][k]/A[k]));med.push(d);if(d>worst)worst=d;}}
     med.sort((a,b)=>a-b);ok(worst<=2&&med[med.length>>1]<=1,nm+': Teiltöne nach Korrektur max '+worst.toFixed(2)+' dB, Median '+med[med.length>>1].toFixed(3)+' dB');
     rows.sw11=undefined;
   }

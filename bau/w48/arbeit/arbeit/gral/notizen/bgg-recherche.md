@@ -42,3 +42,13 @@
 - Engel Deutsche Stilkunst (1911): Andere Bibliothek 2016, 2 Bde, 976 S., ISBN 9783847703792; Plagiatsvorwurf gegen Reiners Stilkunst (1943/44) – Diss. Heidi Reuschel, Bamberg 2014 "Tradition oder Plagiat?" https://fis.uni-bamberg.de/handle/uniba/21066 ; Perlentaucher https://perlentaucher.de/buch/eduard-engel/deutsche-stilkunst.html ; Engel gest. 1938 -> gemeinfrei
 - Duden 9 Sprachliche Zweifelsfälle: 9. Aufl. 2021 (Hg. Mathilde Hennig), 28-30 €, ISBN 978-3-411-04099-5
 - Amtliches Regelwerk 2024 kostenlos PDF: https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf (verbindlich seit 01.07.2024, ersetzt 2006)
+- Aristoteles Rhetorik: Reclam UB, Übers./Hg. Gernot Krapinger (Nr. 18006 2005, später 19397), ca. 7-8 €
+- Schopenhauer Kunst, Recht zu behalten (um 1830, 38 Kunstgriffe): frei https://www.projekt-gutenberg.org/schopenh/eristik/index.html ; engl. Gutenberg #10731 (Art of Controversy)
+- Harvard-Konzept: Campus 25. Aufl. 2015 ISBN 978-3-593-50267-0; 2018 DVA "erweitert und neu übersetzt"; "seit 35 J. weltweit Standardwerk Verhandeln" (Verlagstext)
+- Weston Rulebook -> dt. "Die Kunst des guten Arguments", Reclam 2020, Übers. Ute Kruse-Ebeling, nach 5. Aufl. 2017 https://www.reclam.de/data/media/978-3-15-011286-1.pdf
+- Wesel Fast alles, was Recht ist: 1992 Andere Bibliothek (Eichborn), 8. Aufl. 2007 Eichborn 430 S. 24,95 €; C.H. Beck 2014/2021 (404 S.); Rez. LTO + Augsburg 2023 https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/year/2023/docId/101080
+- Jhering Kampf ums Recht: Vortrag Wien 11.03.1872; frei https://projekt-gutenberg.org/authors/rudolf-von-ihering/books/der-kampf-ums-recht ; BSB-Digitalisat 1872
+- dtv-Atlas Musik (Ulrich Michels): einbändig HC 576 S., 250 Farbtafeln, ISBN 978-3-423-08599-1 (Bärenreiter/dtv); früher 2 Bde (1: bis Renaissance, 2: Barock bis Gegenwart); Michels *1938 https://www.dtv.de/foreign-rights/buch/dtv-atlas-musik-1-3022
+- Grout/Palisca/Burkholder History of Western Music (Norton, 1960; 8. Aufl. 2010...), "most widely used textbook of its kind" (Yale Music Library) https://musiclib-exhibits.library.yale.edu/exhibits/histories/grout_hwm.html
+- Alex Ross The Rest Is Noise: NBCC Award Criticism 2007, Pulitzer-Finalist 2008 General Nonfiction, Guardian First Book Award; dt. Piper 2009 Übers. Ingo Herzke 703 S., Piper TB 2013 ISBN 9783492301893; Perlentaucher https://www.perlentaucher.de/buch/alex-ross/the-rest-is-noise.html ; Hörbeispiele therestisnoise.com/audio
+- Griffiths Geschichte der Musik (Bärenreiter/Metzler 2008); Taruskin Oxford History (6 Bde)

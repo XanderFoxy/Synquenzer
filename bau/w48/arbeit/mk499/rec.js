@@ -70,7 +70,7 @@ o.drift=dl;
 for(let k=1;k<=K;k++){const[c,s]=rot(k,dl),r2=X2.re[k]*c-X2.im[k]*s,i2=X2.re[k]*s+X2.im[k]*c;
 const re=(X1.re[k]+r2)/2,im=(X1.im[k]+i2)/2;am[k]=Math.hypot(re,im);ph[k]=Math.atan2(im,re)+Math.PI/2;
 ed+=(X1.re[k]-r2)**2+(X1.im[k]-i2)**2;es+=X1.re[k]**2+X1.im[k]**2+r2*r2+i2*i2;}
-o.L=L;o.f0=r*sr/L;o.K=K;o.a_=am;o.p_=ph;o.stab=10*Math.log10(ed/Math.max(1e-30,es)+1e-12);
+o.L=L;o.f0=r*sr/L*(1-o.drift/(2*Math.PI*(a2-o.a)/L));o.cent=1200*Math.log2(o.f0/CF(o.j));o.K=K;o.a_=am;o.p_=ph;o.stab=10*Math.log10(ed/Math.max(1e-30,es)+1e-12);
 }
 const wrap=v=>{v=(v+Math.PI)%(2*Math.PI);if(v<0)v+=2*Math.PI;return v-Math.PI;};
 /* ganze Wellen-Aufnahme (7 Toene) -> Ergebnis-Zeile ohne Roh-Audio */
