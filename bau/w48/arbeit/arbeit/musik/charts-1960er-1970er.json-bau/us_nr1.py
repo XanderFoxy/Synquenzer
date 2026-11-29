@@ -13,9 +13,10 @@ for k, v in A.items():
     i = w.find('{| class="wikitable'); j = w.find('\n|}', i); tab = w[i:j]
     zeilen = tab.split('\n')
     for n, z in enumerate(zeilen):
-        m = re.match(r'\|\s*(?:align="?center"?\s*)?(?:rowspan="?(\d+)"?\s*)?(?:align="?center"?\s*)?\|\s*(".*)$', z)
+        m = re.match(r'\|(?:([^|"]*)\|)?\s*(".*)$', z)
         if not m or '[[' not in z and "''" not in z: continue
-        rs = int(m.group(1) or 1); titel = klar(m.group(2))
+        rsm = re.search(r'rowspan\s*=\s*"?(\d+)', m.group(1) or '')
+        rs = int(rsm.group(1)) if rsm else 1; titel = klar(m.group(2))
         if n + 1 < len(zeilen):
             a = re.sub(r'^\|\s*(?:[a-z]+="?[^|]*"?\s*)*\|', '', zeilen[n + 1]) if zeilen[n + 1].startswith('|') else ''
             interpret = klar(a)

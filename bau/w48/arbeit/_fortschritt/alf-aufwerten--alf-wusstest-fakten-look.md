@@ -4,8 +4,9 @@ Start: 2026-11-29
       achtziger 68 (Titel = Serienname als Präfix), bimbambino 18 (kurioses 11 ohne Titel). satz() schneidet bei "27. Juni", "James M.", "Bros." falsch ab.
       Melmac-Karte (alf theorien-5 "Warum explodierte Melmac?") Text beginnt mit "Laut englischer Wikipedia..." -> ohne Titel kontextlos.
 - Netz: nur WebFetch/WebSearch brauchbar (curl wikipedia 429, commons/upload gesperrt). WebFetch en.wikipedia ALF ok.
-- [ ] 2 Generator: Titelpflicht für Wusstest-du (Plan: fs_hilfe.wusstest_aufbereiten(norm) in baue.py nach normalisiere; kern.js zeigt Bereich-Chip, h3 Titel, Text, Quelle-Link)
+- [x] 2 Generator: fs_hilfe.py (saetze/kurz_text/satz neu, wusst(titel,eigen), wusstest_aufbereiten), baue.py ruft es auf + 'symbole' aus Thema in START; kern.js wkHtml (Bereich-Chip, h3-Titel, Jahr, Quelle-Link), SYM += START.symbole, Karte.ersatz -> ersatzHtml; kern.css .wk-titel/.wk-quelle/.ersatz-bild. node --check ok.
+- [x] daten/alf.json berichtigt per notizen-alf/korrektur-2911.py (Backup notizen-alf/alf-vor-2911.json); Titel für 26 Zeitleiste + 8 Kurioses
 - [x] 3 ALF-Fakten geprüft -> notizen-alf/pruefung-2911.md (30: 25 ok, 4 berichtigt, 1 unsicher). Korrekturen in daten/alf.json noch einspielen (Skript notizen-alf/korrektur-2911.py)
 - [ ] 4 ALF-Look (SVG-Bühne, Kachelsymbole, Bild-ansehen-Knopf, Commons-Fotos)
 - [ ] 5 Neubau aller Ordner, node --check, Playwright 3 Formate
-Nächster Schritt: korrektur-2911.py schreiben (Daten + Titel für Zeitleiste/Kurioses), dann Generator
+Nächster Schritt: adapter_alf.py (Titel, Links 'Bild ansehen', ersatz, motiv, Symbole), bimbambino-Kurioses-Titel, dann Look (themen/zeichne_alf.py)
