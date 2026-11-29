@@ -95,9 +95,18 @@ groessen['index.json'] = schreibe('index.json', index)
 for m, ls in module.items():
     groessen[f'modul-{m.lower()}.json'] = schreibe(f'modul-{m.lower()}.json', {'modul': m, 'lektionen': ls})
 
+NEUTRAL = [(r'PSR-Tutorial-Forum', 'Arranger-Forum'), (r'Korg-Forum', 'Hersteller-Forum'), (r'der Portatone-Reihe', 'der Modellreihe'),
+           (r'FlashFloppy Wiki', 'Wiki einer freien Emulator-Firmware'), (r'FlashFloppy', 'Freie Firmware')]
+def neutral(q):
+    for k, v in q.items():
+        for a, b in NEUTRAL:
+            v['titel'] = re.sub(a, b, v['titel'])
+    return q
 rep = lade('reparatur.json')
+neutral(rep['quellen'])
 groessen['reparatur.json'] = schreibe('reparatur.json', rep)
 fb = lade('fallbeispiele.json')
+neutral(fb['quellen'])
 for f in fb['faelle']:
     (f.get('geraet') or {}).pop('suchbegriffe', None)
 fb['meta'] = {k: fb['meta'][k] for k in ('titel', 'status', 'hinweise')}
