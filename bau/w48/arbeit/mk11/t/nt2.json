@@ -1,0 +1,107 @@
+{
+ "MK11-02": [
+  "OK 24LPF 32: -12.02 dB · 24LPF 64: -12.02 dB · 24LPF 96: -11.96 dB · 24LPF Steilheit 24.2 dB/Okt, Abstand zu Filter 1 max 0.00 dB · 12LPF 32: -6.05 dB · 12LPF 64: -6.01 dB · 12LPF 96: -5.94 dB · 12LPF Steilheit 12.0 dB/Okt, Abstand zu Filter 1 max 0.00 dB · 12BPF Steilheit 5.8/5.6 dB/Okt, Abstand zu Filter 1 max 0.00 dB · 12HPF 32: -6.21 dB · 12HPF 64: -6.03 dB · 12HPF 96: -5.95 dB · 12HPF Steilheit 11.5 dB/Okt, Abstand zu Filter 1 max 0.00 dB · Reso 127 Spitze 52.3 dB ueber Durchlass · Selbstoszillation 650 Hz (W-01 650), -20.5 dBFS, Anschwingen 110 ms, Spitze 0.095, NaN 0"
+ ],
+ "MK11-03": [
+  "OK seriell: bei 983 Hz -12.00 dB (Ziel -12, Pol 1004 Hz), bei 210 Hz -6.24 dB (Ziel -6, Pol 196 Hz), Durchlass 444 Hz -4.64 dB; Pol-Werte F1 -12.34 F2 -6.72"
+ ],
+ "MK11-04": [
+  "OK parallel(50) - Summe max |d| 1.49e-8; Balance 0 = nur F1 (|d| 0.0e+0), Balance 127 = nur F2 (Abstand zu F1 1.6 dB)"
+ ],
+ "MK11-05": [
+  "OK OSZ1 mit F2 zu: -0.00 dB; OSZ2 nur durch F2 (F1 zu): -0.06 dB; OSZ2 mit F2 zu: -69.9 dB"
+ ],
+ "MK11-06a": [
+  "OK aus: 3. Teilton -67.5 dB"
+ ],
+ "MK11-06b": [
+  "OK weich 64: 3. Teilton -9.6 dB"
+ ],
+ "MK11-06c": [
+  "OK hart 64: Plateau 0.1142 / erwartet 0.1128 (0.11 dB; Klemme am Eingang 1/g = 0.117, Ausgleich 0.725)"
+ ],
+ "falter": {
+  "grob": [
+   263,
+   329,
+   819,
+   1149,
+   1255
+  ],
+  "fein": [
+   "0:263",
+   "4:264",
+   "8:265",
+   "12:268",
+   "16:273",
+   "20:280",
+   "24:290",
+   "28:306",
+   "32:329",
+   "36:362",
+   "40:409",
+   "44:473",
+   "48:554",
+   "52:643",
+   "56:727",
+   "60:789",
+   "64:819",
+   "68:850",
+   "72:918",
+   "76:975",
+   "80:1023",
+   "84:1063",
+   "88:1097",
+   "92:1125",
+   "96:1149",
+   "100:1171",
+   "104:1189",
+   "108:1205",
+   "112:1218",
+   "116:1230",
+   "120:1240",
+   "124:1249",
+   "127:1255"
+  ],
+  "dips": []
+ },
+ "MK11-06e": [
+  "OK Pegel gegen aus (Typ/Staerke: dB) 1/0:-0.00 1/64:-0.00 1/127:-0.00 2/0:-0.00 2/64:-0.00 2/127:-0.00 3/0:-0.00 3/64:-0.00 3/127:-0.04"
+ ],
+ "MK11-06f": [
+  "OK Saege C5 gefaltete Energie: ohne -55.5 · hart 64/127 -51.6/-51.6 · Falter -50.3/-47.1 · weich -51.6/-51.6 dB"
+ ],
+ "MK11-07": [
+  "OK Patch MOD-RAD->CUTOFF 2 (i 63 = +127) = F2-CUTOFF 127: 5.8e-8; ->VERZERRER = STAERKE 127: 4.9e-8; Seq FILTER-2-CUTOFF +50 = statisch 90: 0.0e+0 (ohne Seq 1.25)"
+ ],
+ "MK11-08": [
+  "OK 22 Wechsel (ROUTING, F2-TYP, DRIVE-TYP; D5+G5 gegen Median, C3 gegen lautestes Fenster): M-KLICK schlechtester 5.2 dB (f2.type->4 48), M-EINBRUCH schlechtester -0.8 dB (fr->2 48)"
+ ],
+ "mk1108": [
+  "fr->2 74+79: -0.1 / -0.1",
+  "fr->3 74+79: -0.0 / -0.1",
+  "fr->0 74+79: -0.0 / -0.1",
+  "f2.type->4 74+79: -0.1 / -0.3",
+  "f2.type->3 74+79: 0.4 / -0.1",
+  "f2.type->0 74+79: -0.0 / -0.1",
+  "drv.typ->1 74+79: 0.8 / -0.1",
+  "drv.typ->2 74+79: 0.7 / -0.1",
+  "drv.typ->3 74+79: 0.9 / -0.0",
+  "drv.typ->0 74+79: -0.1 / 0.0",
+  "fr->2 74+79: 1.2 / -0.4",
+  "fr->2 48: -0.0 / -0.8",
+  "fr->3 48: -0.0 / -0.8",
+  "fr->0 48: 0.0 / -0.8",
+  "f2.type->4 48: 5.2 / -0.6",
+  "f2.type->3 48: 3.4 / -0.8",
+  "f2.type->0 48: 0.0 / -0.8",
+  "drv.typ->1 48: -0.0 / -0.1",
+  "drv.typ->2 48: -0.0 / -0.1",
+  "drv.typ->3 48: -0.1 / -0.1",
+  "drv.typ->0 48: -0.1 / -0.3",
+  "fr->2 48: 1.4 / -0.5"
+ ],
+ "SAUBER": [
+  "OK 48 Kombinationen (Reso 127, Drive 127): NaN 0, Denormale 0, Spitze 0.91 (nach 1,6 s Stille geprueft)"
+ ]
+}

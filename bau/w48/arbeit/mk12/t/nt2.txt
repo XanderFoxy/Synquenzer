@@ -1,0 +1,10 @@
+  ok   MK12-02 EG3 = EG1 (gleiche Werte) max |d| 0; Attack 152 ms (W-06 154, 1.4 %), Decay 587 ms (584, 0.5 %), Release 392 ms (409, 4.2 %; Mess-Raster 2,7 ms) · PATCH EG 3 → CUTOFF gleicht EG 1 → CUTOFF (|d| 0), wirkt (gegen ohne Patch |d| 0.208) · F2-HK EG 3 mit EG3 = EG1-Werten gleicht F2-HK EG 1 (|d| 0), EG 3 wirkt (|d| 0.166)
+  ok   MK12-04 Zug 0→127 in 1 s (C3): groesster F2-Schritt je 128er-Block 1.50 % (Grenze 5 %), M-KLICK (2-ms-HF-Energie gegen die ruhenden Nachbar-Vokale) 0.8 dB (≤ 6), F2 1090 → 870 Hz, NaN 0
+  ok   MK12-05 C6, Vokale a e i o u: gefaltete Energie -63.9 / -65.3 / -66.4 / -63.9 / -63.9 dB (Grenze −50)
+  ok   MK12-06 Vocoder (Halten, Traeger Formant e→i): Pegel -2.8 dBFS; Akkord C-E-G-H: 4/4 Tonhoehen erkannt (131 Hz: 8/10 Teiltoene ≥ 10 dB ueber Grund, 165 Hz: 10/10 Teiltoene ≥ 10 dB ueber Grund, 196 Hz: 7/10 Teiltoene ≥ 10 dB ueber Grund, 247 Hz: 9/10 Teiltoene ≥ 10 dB ueber Grund)
+  ok   FORMANT-SAUBER 15 Faelle (C1…C8, Vokale, STEUER 2 = 127 mit LFO 1 schnell, Reso 100): NaN 0, Denormale 0, Spitze 0.09
+  ok   FORMANT-WECHSEL Welle bei klingender Note (M-KLICK dB, D5+G5 gegen Median, C3 gegen lautestes Fenster wie MK11 / M-EINBRUCH dB): 0→8 74+79: 0.9 / -0.2 · 8→0 74+79: 0.3 / 0.1 · 4→8 74+79: 1.4 / -0.2 · 8→4 74+79: 3.7 / 0.1 · 0→8 48: -0.0 / -0.5 · 8→0 48: -0.0 / -0.9 · 4→8 48: 0.4 / -0.5 · 8→4 48: 0.8 / -0.7
+  ok   MK13-01 8 Tasten: 8 Stimmen, nach der 9.: 8 (gestohlen), M-KLICK beim Stehlen 5.0 dB · vmax 4: 4 Stimmen · vmax 4 → 8 bei 6 gehaltenen Tasten: danach 6 Stimmen, M-KLICK 4.2 dB, M-EINBRUCH -1.8 dB · vmax 8 → 4 bei 6 gehaltenen Tasten: danach 4 Stimmen, M-KLICK 3.9 dB, M-EINBRUCH -3.3 dB · Unison mit 8: 8 Stimmen, Verstimmung -20.0 -14.3 -8.6 -2.9 2.9 8.6 14.3 20.0 ct
+  ok   MK13-02 2+6 mit 8 Tasten: T1 2, T2 6 · 4+4 mit 8 Tasten: T1 4, T2 4 · 6+2 mit 8 Tasten: T1 6, T2 2 · T1 Mono, T2 Poly: T1 1, T2 7 (Mono ignoriert die Teilung) · T1 Unison, T2 Mono: T1 4 gestapelt, T2 1 · 4+4, T1 Unison: T1 4 gestapelt, T2 4
+  ok   MK13-04 Begrenzer Stufe 1 (mkLim 1), vmax 8, 8 Tasten: 4 Stimmen; Regel MK13-05 (mk8off): 4 Stimmen
+alle bestanden

@@ -1,0 +1,25 @@
+OK     Clip mit Vorlauf: Standard ist jetzt „↻ gefaltet“ (nicht gespeichert, nur Standard)  {"mode":"gefaltet","stored":null,"slot":-1,"lbl":"↻ gefaltet","rg":{"S":-1,"E":10.6,"pre":0.5,"sp":0.5,"sig":"-1|10.6|0.5|544aflkqlu|2|0"}}
+OK     Spur hatte keinen aktiven Clip (Ausgangslage)  -1
+OK     ▶ oben (touch) bei offenem Gesang-Editor spielt genau diesen Clip  {"slot":0}
+OK     A: Vorlauf vor dem Start (1 Schlag)  1
+OK     A: Runde 1 beginnt am Vorlauf-Fähnchen (Schlag −1, Aufnahme 1,5 s)  {"b":-1,"off":1.5,"e":10.61,"when":0.0919274376417234}
+OK     A: Runde 2 und 3 beginnen wieder am Vorlauf (Schlag 7 und 15 = Loop-Ende minus Vorlauf, Aufnahme 1,5 s)  [{"b":-1,"off":1.5,"e":10.61,"when":0.0919274376417234},{"b":7,"off":1.5,"e":18.61,"when":4.091927437641724},{"b":15,"off":1.5,"e":26.61,"when":8.091927437641724},{"b":23,"off":1.5,"e":34.61,"when":12.091927437641724}]
+OK     A: taktgleich – Abstand der Runden genau 8 Schläge (Clip-Länge)  [-1,7,15,23]
+OK     A: jede Runde klingt bis zum Ende-Fähnchen = Ende der Wellenform (Schlag 10,6 nach ihrer 1)  [[-1,10.61],[7,18.61]]
+OK     A: Marke nie außerhalb der Fähnchen (−1 … 10,6)  {"worst":0,"n":754,"ausserhalb":0,"halt":0,"spruenge":3,"maxB":6.971,"S":-1,"E":10.6}
+OK     A: Ton = Bild – Marke = Stelle der neuesten klingenden Runde (≤ 0,01 Schlag)  {"worst":0,"n":754,"ausserhalb":0,"halt":0,"spruenge":3,"maxB":6.971,"S":-1,"E":10.6}
+OK     A: Marke springt am Vorlauf der nächsten Runde zurück (≥ 2×)  {"worst":0,"n":754,"ausserhalb":0,"halt":0,"spruenge":3,"maxB":6.971,"S":-1,"E":10.6}
+OK     B: Hilfslinie „nächste Runde“ beim Ziehen sichtbar an Schlag 7, Text ganz im Bild  {"guide":{"hidden":false,"x":297.75,"txt":"↻ nächste Runde","th":false,"tl":303.75,"tr":393.171875,"ml":40,"mr":428},"x7":298.75586206896554}
+OK     B: Ende rastet an „Loop-Ende minus Vorlauf“ ein (Aufnahme 5,5 s)  {"vt":{"k":"544aflkqlu","e":5.5},"et":"Ende −1,80 s"}
+OK     B: Hilfslinie nach dem Loslassen weg
+OK     B: Runde endet genau dort, wo der Vorlauf der nächsten beginnt (lückenlos, ohne Überlappung)  [{"b":-1,"off":1.5,"e":7.01,"when":15.672517006802721},{"b":7,"off":1.5,"e":15.01,"when":19.67251700680272},{"b":15,"off":1.5,"e":23.01,"when":23.67251700680272}]
+OK     B: Marke im Bereich (−1 … 7) und = Klang  {"worst":0,"n":550,"ausserhalb":0,"halt":0,"spruenge":2,"maxB":6.989,"S":-1,"E":7}
+OK     C: Runde klingt −1 … 4, nächste ab 7 (Pause dazwischen)  [{"b":-1,"off":1.5,"e":4.01,"when":26.40013605442177},{"b":7,"off":1.5,"e":12.01,"when":30.40013605442177},{"b":15,"off":1.5,"e":20.01,"when":34.400136054421765}]
+OK     C: Marke hält in der Pause am Ende-Fähnchen (nie dahinter) und läuft dann ab dem Vorlauf weiter  {"worst":0,"n":550,"ausserhalb":0,"halt":180,"spruenge":2,"maxB":4,"S":-1,"E":4}
+OK     D: Vorlauf 2 Schläge: Start bei −2, nächste Runde bei 6 (ab Aufnahme 1,0 s)  {"lead":2,"rs":[{"b":-2,"off":1,"e":10.61,"when":37.142267573696145},{"b":6,"off":1,"e":18.61,"when":41.142267573696145},{"b":14,"off":1,"e":26.61,"when":45.142267573696145}]}
+OK     D: Marke im Bereich (−2 … 10,6) und = Klang  {"worst":0,"n":550,"ausserhalb":0,"halt":0,"spruenge":2,"maxB":5.971,"S":-2,"E":10.6}
+OK     E: „▸ einmal“ gewählt und gespeichert (auch wenn gefaltet Standard wäre)  {"mode":"einmal","stored":"einmal","clean":"einmal","saved":"p"}
+OK     E: einmal: Vorlauf nur beim Start (−2), danach ab der 1 (Schlag 8, Aufnahme 2,0 s), Runde endet am Loop-Ende wie bisher  [{"b":-2,"off":1,"e":8.01,"when":47.8524716553288},{"b":8,"off":2,"e":16.01,"when":52.8524716553288},{"b":16,"off":2,"e":24.01,"when":56.8524716553288}]
+OK     E: Marke im Bereich  {"worst":0,"n":550,"ausserhalb":0,"halt":0,"spruenge":2,"maxB":7.991,"S":-2,"E":10.6}
+OK     keine Konsolenfehler  []
+neu 428x926 touch: 24/24 OK

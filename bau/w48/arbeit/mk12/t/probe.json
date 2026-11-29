@@ -1,0 +1,78 @@
+{
+ "app": "4.96.0",
+ "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.8103.78 Safari/537.36",
+ "sr": 44100,
+ "baseLatency": 0.01,
+ "cases": [
+  {
+   "fall": "kern",
+   "voices": 4,
+   "load_med": 0.0659,
+   "load_max": 0.1628,
+   "load_per_engine": [
+    0.02,
+    0.015,
+    0.021,
+    0.017
+   ],
+   "frames_ok": true,
+   "quantum_max_ms": 12,
+   "fps_med": 59.9,
+   "reports": 10,
+   "longtasks": 0,
+   "north_load": 0
+  },
+  {
+   "fall": "f2",
+   "voices": 4,
+   "load_med": 0.1158,
+   "load_max": 0.1847,
+   "load_per_engine": [
+    0.031,
+    0.008,
+    0.013,
+    0.0499
+   ],
+   "frames_ok": true,
+   "quantum_max_ms": 5,
+   "fps_med": 59.9,
+   "reports": 10,
+   "longtasks": 0,
+   "north_load": 0
+  },
+  {
+   "fall": "v8",
+   "voices": 8,
+   "load_med": 0.1398,
+   "load_max": 0.2007,
+   "load_per_engine": [
+    0.0599,
+    0.0519,
+    0.0609,
+    0.028
+   ],
+   "frames_ok": true,
+   "quantum_max_ms": 4,
+   "fps_med": 59.9,
+   "reports": 10,
+   "longtasks": 0,
+   "regel_mk13_05": "aus: 8 Stimmen auf allen Spuren",
+   "north_load": 0
+  }
+ ],
+ "fall": "kern",
+ "voices": 4,
+ "load_med": 0.0659,
+ "load_per_engine": [
+  0.02,
+  0.015,
+  0.021,
+  0.017
+ ],
+ "load_max": 0.1628,
+ "frames_ok": true,
+ "quantum_max_ms": 12,
+ "fps_med": 59.9,
+ "longtasks": 0,
+ "net": 1
+}

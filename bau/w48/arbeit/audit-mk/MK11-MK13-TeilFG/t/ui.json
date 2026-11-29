@@ -1,0 +1,993 @@
+{
+ "375x667": {
+  "fmt": "375x667",
+  "items": {
+   "10F": {
+    "ok": true,
+    "l1": "10F EB2 EG 3    ",
+    "l2": "ATTACK       000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10G": {
+    "ok": true,
+    "l1": "10G EB2 EG 3    ",
+    "l2": "DECAY        064",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10H": {
+    "ok": true,
+    "l1": "10H EB2 EG 3    ",
+    "l2": "SUSTAIN      000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10I": {
+    "ok": true,
+    "l1": "10I EB2 EG 3    ",
+    "l2": "RELEASE      000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10J": {
+    "ok": true,
+    "l1": "10J EB2 EG 3    ",
+    "l2": "NEUSTART      an",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07D": {
+    "ok": true,
+    "l1": "07D EB2 MIXER   ",
+    "l2": "DRIVE-TYP    aus",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07E": {
+    "ok": true,
+    "l1": "07E EB2 MIXER   ",
+    "l2": "DRIVE        000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07F": {
+    "ok": true,
+    "l1": "07F EB2 MIXER   ",
+    "l2": "ROUTING  einzeln",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07G": {
+    "ok": true,
+    "l1": "07G EB2 MIXER   ",
+    "l2": "F-BALANCE    064",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08G": {
+    "ok": true,
+    "l1": "08G EB2 FILTER  ",
+    "l2": "F2-TYP       aus",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08H": {
+    "ok": true,
+    "l1": "08H EB2 FILTER  ",
+    "l2": "F2-CUTOFF    064",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08I": {
+    "ok": true,
+    "l1": "08I EB2 FILTER  ",
+    "l2": "F2-RESO.     000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08J": {
+    "ok": true,
+    "l1": "08J EB2 FILTER  ",
+    "l2": "F2-HK-INT      0",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08K": {
+    "ok": true,
+    "l1": "08K EB3 FILTER  ",
+    "l2": "F2-KEYTR.      0",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08L": {
+    "ok": true,
+    "l1": "08L EB3 FILTER  ",
+    "l2": "F2-ANSCHL.     0",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08M": {
+    "ok": true,
+    "l1": "08M EB3 FILTER  ",
+    "l2": "F2-HK        EG1",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "03E": {
+    "ok": true,
+    "l1": "03E EB2 VOICE   ",
+    "l2": "STIMMEN-ZAHL 4St",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "05A/05B Formant": {
+    "w": 8,
+    "l1": "05B OSC 1       ",
+    "l2": "STEUER 1     041",
+    "strip": "OSC 1 · STEUER 1 (VOKAL) 041OSC 1 · STEUER 1 (VOKAL) 041VOKAL e→i",
+    "ov": false
+   }
+  },
+  "notes": [],
+  "kopf": {
+   "vmax": 8,
+   "mkvb": {
+    "hid": false,
+    "txt": "8 St",
+    "disp": "none",
+    "w": 0,
+    "ov": false
+   },
+   "spiel": [
+    "---:Moog-Bass   ",
+    "EINZ. 8St  ♩=112"
+   ]
+  },
+  "treffer": {
+   "n": 55,
+   "min": "7.8",
+   "klein": [
+    "f.cut 8x36",
+    "f.res 28x36",
+    "f.eg 8x36",
+    "f.kbd 28x36",
+    "f.type 13x28",
+    "a.lvl 34x36",
+    "a.pan 28x36",
+    "a.gate 39x31"
+   ],
+   "ansicht": "ganz",
+   "haelfte": "rechts"
+  },
+  "mkPanel": {
+   "fmt": "375x667 hoch",
+   "zones": null,
+   "keys": [
+    "fmt",
+    "rahmen",
+    "z",
+    "zOv",
+    "zb",
+    "plateMs",
+    "ansicht",
+    "haelfte",
+    "halt",
+    "view",
+    "halte",
+    "modus",
+    "seite",
+    "cursor",
+    "timbre",
+    "fxSel",
+    "patchSel",
+    "seqSel",
+    "chSel",
+    "lauf",
+    "runN",
+    "lcd",
+    "hit",
+    "rec",
+    "sections",
+    "elements",
+    "steps",
+    "spiel"
+   ]
+  },
+  "kopfUeberlauf": [
+   "pn:Moog-Bass"
+  ],
+  "fehler": []
+ },
+ "320x568": {
+  "fmt": "320x568",
+  "items": {
+   "10F": {
+    "ok": true,
+    "l1": "10F EB2 EG 3    ",
+    "l2": "ATTACK       000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10G": {
+    "ok": true,
+    "l1": "10G EB2 EG 3    ",
+    "l2": "DECAY        064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10H": {
+    "ok": true,
+    "l1": "10H EB2 EG 3    ",
+    "l2": "SUSTAIN      000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10I": {
+    "ok": true,
+    "l1": "10I EB2 EG 3    ",
+    "l2": "RELEASE      000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10J": {
+    "ok": true,
+    "l1": "10J EB2 EG 3    ",
+    "l2": "NEUSTART      an",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07D": {
+    "ok": true,
+    "l1": "07D EB2 MIXER   ",
+    "l2": "DRIVE-TYP    aus",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07E": {
+    "ok": true,
+    "l1": "07E EB2 MIXER   ",
+    "l2": "DRIVE        000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07F": {
+    "ok": true,
+    "l1": "07F EB2 MIXER   ",
+    "l2": "ROUTING  einzeln",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07G": {
+    "ok": true,
+    "l1": "07G EB2 MIXER   ",
+    "l2": "F-BALANCE    064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08G": {
+    "ok": true,
+    "l1": "08G EB2 FILTER  ",
+    "l2": "F2-TYP       aus",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08H": {
+    "ok": true,
+    "l1": "08H EB2 FILTER  ",
+    "l2": "F2-CUTOFF    064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08I": {
+    "ok": true,
+    "l1": "08I EB2 FILTER  ",
+    "l2": "F2-RESO.     000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08J": {
+    "ok": true,
+    "l1": "08J EB2 FILTER  ",
+    "l2": "F2-HK-INT      0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08K": {
+    "ok": true,
+    "l1": "08K EB3 FILTER  ",
+    "l2": "F2-KEYTR.      0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08L": {
+    "ok": true,
+    "l1": "08L EB3 FILTER  ",
+    "l2": "F2-ANSCHL.     0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08M": {
+    "ok": true,
+    "l1": "08M EB3 FILTER  ",
+    "l2": "F2-HK        EG1",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "03E": {
+    "ok": true,
+    "l1": "03E EB2 VOICE   ",
+    "l2": "STIMMEN-ZAHL 4St",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "05A/05B Formant": {
+    "w": 8,
+    "l1": "05B OSC 1       ",
+    "l2": "STEUER 1     041",
+    "strip": "OSC 1 · STEUER 1 (VOKAL) 041VOKAL e→i",
+    "ov": false
+   }
+  },
+  "notes": [],
+  "kopf": {
+   "vmax": 8,
+   "mkvb": {
+    "hid": false,
+    "txt": "8 St",
+    "disp": "none",
+    "w": 0,
+    "ov": false
+   },
+   "spiel": [
+    "---:Moog-Bass   ",
+    "EINZ. 8St  ♩=112"
+   ]
+  },
+  "treffer": {
+   "n": 50,
+   "min": "15.9",
+   "klein": [
+    "f.res 25x32",
+    "f.kbd 25x32",
+    "a.lvl 30x32",
+    "a.pan 25x32",
+    "a.gate 34x27",
+    "a.dist 34x27",
+    "arp.tempo 25x32",
+    "arp.gate 30x32"
+   ],
+   "ansicht": "ganz",
+   "haelfte": "rechts"
+  },
+  "mkPanel": {
+   "fmt": "320x568 hoch",
+   "zones": null,
+   "keys": [
+    "fmt",
+    "rahmen",
+    "z",
+    "zOv",
+    "zb",
+    "plateMs",
+    "ansicht",
+    "haelfte",
+    "halt",
+    "view",
+    "halte",
+    "modus",
+    "seite",
+    "cursor",
+    "timbre",
+    "fxSel",
+    "patchSel",
+    "seqSel",
+    "chSel",
+    "lauf",
+    "runN",
+    "lcd",
+    "hit",
+    "rec",
+    "sections",
+    "elements",
+    "steps",
+    "spiel"
+   ]
+  },
+  "kopfUeberlauf": [
+   "pn:Moog-Bass"
+  ],
+  "fehler": []
+ },
+ "844x390": {
+  "fmt": "844x390",
+  "items": {
+   "10F": {
+    "ok": true,
+    "l1": "10F EB2 EG 3    ",
+    "l2": "ATTACK       000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10G": {
+    "ok": true,
+    "l1": "10G EB2 EG 3    ",
+    "l2": "DECAY        064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10H": {
+    "ok": true,
+    "l1": "10H EB2 EG 3    ",
+    "l2": "SUSTAIN      000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10I": {
+    "ok": true,
+    "l1": "10I EB2 EG 3    ",
+    "l2": "RELEASE      000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10J": {
+    "ok": true,
+    "l1": "10J EB2 EG 3    ",
+    "l2": "NEUSTART      an",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07D": {
+    "ok": true,
+    "l1": "07D EB2 MIXER   ",
+    "l2": "DRIVE-TYP    aus",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07E": {
+    "ok": true,
+    "l1": "07E EB2 MIXER   ",
+    "l2": "DRIVE        000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07F": {
+    "ok": true,
+    "l1": "07F EB2 MIXER   ",
+    "l2": "ROUTING  einzeln",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07G": {
+    "ok": true,
+    "l1": "07G EB2 MIXER   ",
+    "l2": "F-BALANCE    064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08G": {
+    "ok": true,
+    "l1": "08G EB2 FILTER  ",
+    "l2": "F2-TYP       aus",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08H": {
+    "ok": true,
+    "l1": "08H EB2 FILTER  ",
+    "l2": "F2-CUTOFF    064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08I": {
+    "ok": true,
+    "l1": "08I EB2 FILTER  ",
+    "l2": "F2-RESO.     000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08J": {
+    "ok": true,
+    "l1": "08J EB2 FILTER  ",
+    "l2": "F2-HK-INT      0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08K": {
+    "ok": true,
+    "l1": "08K EB3 FILTER  ",
+    "l2": "F2-KEYTR.      0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08L": {
+    "ok": true,
+    "l1": "08L EB3 FILTER  ",
+    "l2": "F2-ANSCHL.     0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08M": {
+    "ok": true,
+    "l1": "08M EB3 FILTER  ",
+    "l2": "F2-HK        EG1",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "03E": {
+    "ok": true,
+    "l1": "03E EB2 VOICE   ",
+    "l2": "STIMMEN-ZAHL 4St",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "05A/05B Formant": {
+    "w": 8,
+    "l1": "05B OSC 1       ",
+    "l2": "STEUER 1     041",
+    "strip": "OSC 1 · STEUER 1 (VOKAL) 041VOKAL e→i",
+    "ov": false
+   }
+  },
+  "notes": [],
+  "kopf": {
+   "vmax": 8,
+   "mkvb": {
+    "hid": false,
+    "txt": "8 St",
+    "disp": "inline-flex",
+    "w": 0,
+    "ov": false
+   },
+   "spiel": [
+    "---:Moog-Bass   ",
+    "EINZ. 8St  ♩=112"
+   ]
+  },
+  "treffer": {
+   "n": 86,
+   "min": "26.8",
+   "klein": [
+    "ain.1 40x47",
+    "ain.2 40x47",
+    "o1.wave 50x40",
+    "o1.c2 37x47",
+    "o2.wave 44x40",
+    "o2.mod 37x40",
+    "o2.semi 37x47",
+    "o2.tune 37x47"
+   ],
+   "ansicht": "ganz"
+  },
+  "mkPanel": {
+   "fmt": "844x390 quer",
+   "zones": null,
+   "keys": [
+    "fmt",
+    "rahmen",
+    "z",
+    "zOv",
+    "zb",
+    "plateMs",
+    "ansicht",
+    "haelfte",
+    "halt",
+    "view",
+    "halte",
+    "modus",
+    "seite",
+    "cursor",
+    "timbre",
+    "fxSel",
+    "patchSel",
+    "seqSel",
+    "chSel",
+    "lauf",
+    "runN",
+    "lcd",
+    "hit",
+    "rec",
+    "sections",
+    "elements",
+    "steps",
+    "spiel"
+   ]
+  },
+  "kopfUeberlauf": [],
+  "fehler": []
+ },
+ "667x375": {
+  "fmt": "667x375",
+  "items": {
+   "10F": {
+    "ok": true,
+    "l1": "10F EB2 EG 3    ",
+    "l2": "ATTACK       000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10G": {
+    "ok": true,
+    "l1": "10G EB2 EG 3    ",
+    "l2": "DECAY        064",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10H": {
+    "ok": true,
+    "l1": "10H EB2 EG 3    ",
+    "l2": "SUSTAIN      000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10I": {
+    "ok": true,
+    "l1": "10I EB2 EG 3    ",
+    "l2": "RELEASE      000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10J": {
+    "ok": true,
+    "l1": "10J EB2 EG 3    ",
+    "l2": "NEUSTART      an",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07D": {
+    "ok": true,
+    "l1": "07D EB2 MIXER   ",
+    "l2": "DRIVE-TYP    aus",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07E": {
+    "ok": true,
+    "l1": "07E EB2 MIXER   ",
+    "l2": "DRIVE        000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07F": {
+    "ok": true,
+    "l1": "07F EB2 MIXER   ",
+    "l2": "ROUTING  einzeln",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07G": {
+    "ok": true,
+    "l1": "07G EB2 MIXER   ",
+    "l2": "F-BALANCE    064",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08G": {
+    "ok": true,
+    "l1": "08G EB2 FILTER  ",
+    "l2": "F2-TYP       aus",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08H": {
+    "ok": true,
+    "l1": "08H EB2 FILTER  ",
+    "l2": "F2-CUTOFF    064",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08I": {
+    "ok": true,
+    "l1": "08I EB2 FILTER  ",
+    "l2": "F2-RESO.     000",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08J": {
+    "ok": true,
+    "l1": "08J EB2 FILTER  ",
+    "l2": "F2-HK-INT      0",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08K": {
+    "ok": true,
+    "l1": "08K EB3 FILTER  ",
+    "l2": "F2-KEYTR.      0",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08L": {
+    "ok": true,
+    "l1": "08L EB3 FILTER  ",
+    "l2": "F2-ANSCHL.     0",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08M": {
+    "ok": true,
+    "l1": "08M EB3 FILTER  ",
+    "l2": "F2-HK        EG1",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "03E": {
+    "ok": true,
+    "l1": "03E EB2 VOICE   ",
+    "l2": "STIMMEN-ZAHL 4St",
+    "strip": "MS 2000MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "05A/05B Formant": {
+    "w": 8,
+    "l1": "05B OSC 1       ",
+    "l2": "STEUER 1     041",
+    "strip": "OSC 1 · STEUER 1 (VOKAL) 041OSC 1 · STEUER 1 (VOKAL) 041VOKAL e→i",
+    "ov": false
+   }
+  },
+  "notes": [],
+  "kopf": {
+   "vmax": 8,
+   "mkvb": {
+    "hid": false,
+    "txt": "8 St",
+    "disp": "inline-flex",
+    "w": 0,
+    "ov": false
+   },
+   "spiel": [
+    "---:Moog-Bass   ",
+    "EINZ. 8St  ♩=112"
+   ]
+  },
+  "treffer": {
+   "n": 86,
+   "min": "25.7",
+   "klein": [
+    "ain.1 38x45",
+    "ain.2 38x45",
+    "o1.wave 48x38",
+    "o1.c1 42x45",
+    "o1.c2 35x45",
+    "o2.wave 42x38",
+    "o2.mod 35x38",
+    "o2.semi 35x45"
+   ],
+   "ansicht": "ganz"
+  },
+  "mkPanel": {
+   "fmt": "667x375 quer",
+   "zones": null,
+   "keys": [
+    "fmt",
+    "rahmen",
+    "z",
+    "zOv",
+    "zb",
+    "plateMs",
+    "ansicht",
+    "haelfte",
+    "halt",
+    "view",
+    "halte",
+    "modus",
+    "seite",
+    "cursor",
+    "timbre",
+    "fxSel",
+    "patchSel",
+    "seqSel",
+    "chSel",
+    "lauf",
+    "runN",
+    "lcd",
+    "hit",
+    "rec",
+    "sections",
+    "elements",
+    "steps",
+    "spiel"
+   ]
+  },
+  "kopfUeberlauf": [],
+  "fehler": []
+ },
+ "844x1180": {
+  "fmt": "844x1180",
+  "items": {
+   "10F": {
+    "ok": true,
+    "l1": "10F EB2 EG 3    ",
+    "l2": "ATTACK       000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10G": {
+    "ok": true,
+    "l1": "10G EB2 EG 3    ",
+    "l2": "DECAY        064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10H": {
+    "ok": true,
+    "l1": "10H EB2 EG 3    ",
+    "l2": "SUSTAIN      000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10I": {
+    "ok": true,
+    "l1": "10I EB2 EG 3    ",
+    "l2": "RELEASE      000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "10J": {
+    "ok": true,
+    "l1": "10J EB2 EG 3    ",
+    "l2": "NEUSTART      an",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07D": {
+    "ok": true,
+    "l1": "07D EB2 MIXER   ",
+    "l2": "DRIVE-TYP    aus",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07E": {
+    "ok": true,
+    "l1": "07E EB2 MIXER   ",
+    "l2": "DRIVE        000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07F": {
+    "ok": true,
+    "l1": "07F EB2 MIXER   ",
+    "l2": "ROUTING  einzeln",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "07G": {
+    "ok": true,
+    "l1": "07G EB2 MIXER   ",
+    "l2": "F-BALANCE    064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08G": {
+    "ok": true,
+    "l1": "08G EB2 FILTER  ",
+    "l2": "F2-TYP       aus",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08H": {
+    "ok": true,
+    "l1": "08H EB2 FILTER  ",
+    "l2": "F2-CUTOFF    064",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08I": {
+    "ok": true,
+    "l1": "08I EB2 FILTER  ",
+    "l2": "F2-RESO.     000",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08J": {
+    "ok": true,
+    "l1": "08J EB2 FILTER  ",
+    "l2": "F2-HK-INT      0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08K": {
+    "ok": true,
+    "l1": "08K EB3 FILTER  ",
+    "l2": "F2-KEYTR.      0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08L": {
+    "ok": true,
+    "l1": "08L EB3 FILTER  ",
+    "l2": "F2-ANSCHL.     0",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "08M": {
+    "ok": true,
+    "l1": "08M EB3 FILTER  ",
+    "l2": "F2-HK        EG1",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "03E": {
+    "ok": true,
+    "l1": "03E EB2 VOICE   ",
+    "l2": "STIMMEN-ZAHL 4St",
+    "strip": "MS 2000Taste: tippen schaltet",
+    "ov": false
+   },
+   "05A/05B Formant": {
+    "w": 8,
+    "l1": "05B OSC 1       ",
+    "l2": "STEUER 1     041",
+    "strip": "OSC 1 · STEUER 1 (VOKAL) 041VOKAL e→i",
+    "ov": false
+   }
+  },
+  "notes": [],
+  "kopf": {
+   "vmax": 8,
+   "mkvb": {
+    "hid": false,
+    "txt": "8 St",
+    "disp": "none",
+    "w": 0,
+    "ov": false
+   },
+   "spiel": [
+    "---:Moog-Bass   ",
+    "EINZ. 8St  ♩=112"
+   ]
+  },
+  "treffer": {
+   "n": 86,
+   "min": "33.0",
+   "klein": [
+    "arp.latch 37x50",
+    "arp.range 33x50",
+    "cur.r 33x45",
+    "no 37x50",
+    "pg.m 50x37",
+    "pg.p 45x37",
+    "write 66x37",
+    "edit 50x41"
+   ],
+   "ansicht": "ganz"
+  },
+  "mkPanel": {
+   "fmt": "844x1180 hoch",
+   "zones": null,
+   "keys": [
+    "fmt",
+    "rahmen",
+    "z",
+    "zOv",
+    "zb",
+    "plateMs",
+    "ansicht",
+    "haelfte",
+    "halt",
+    "view",
+    "halte",
+    "modus",
+    "seite",
+    "cursor",
+    "timbre",
+    "fxSel",
+    "patchSel",
+    "seqSel",
+    "chSel",
+    "lauf",
+    "runN",
+    "lcd",
+    "hit",
+    "rec",
+    "sections",
+    "elements",
+    "steps",
+    "spiel"
+   ]
+  },
+  "kopfUeberlauf": [],
+  "fehler": []
+ }
+}

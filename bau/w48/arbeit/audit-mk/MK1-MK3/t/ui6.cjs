@@ -1,0 +1,10 @@
+const {open,sleep,chromium}=require('./blib.cjs');
+(async()=>{const b=await chromium.launch();const {ctx,p,errs,T}=await open(b,'www',428,926);const L=s=>console.log(s);
+ const ti=await p.evaluate(()=>{const i=S.tracks.findIndex(t=>t.kind==='synth');selectTrack(i);setEngine(i,'mk');openEditor();return i;});
+ for(let k=0;k<40;k++){await sleep(250);if(await p.evaluate(()=>!!MKUI.panelInfo()))break;}await sleep(800);
+ L(await p.evaluate(i=>{SYNQUENZER.mkSet(i,'mode',1);return 'mode '+SYNQUENZER.mkGet(i).mode;},ti));await sleep(300);
+ L(await p.evaluate(i=>{const r=SYNQUENZER.mkSet(i,'t.1.f.cut',33);return 'ret '+r+' get '+SYNQUENZER.mkGet(i).t[1].f.cut+' direct '+sndOf(i).p.mk.t[1].f.cut;},ti));await sleep(300);
+ L(await p.evaluate(i=>'spaeter '+SYNQUENZER.mkGet(i).t[1].f.cut+' t0 '+SYNQUENZER.mkGet(i).t[0].f.cut,ti));
+ L(await p.evaluate(i=>{const r=SYNQUENZER.mkSet(i,'t.0.f.cut',40);return 't0 set ret '+r+' get t0 '+SYNQUENZER.mkGet(i).t[0].f.cut+' t1 '+SYNQUENZER.mkGet(i).t[1].f.cut;},ti));
+ L(await p.evaluate(()=>'pl1 '+JSON.stringify(UI.pl1&&{m:!!UI.pl1.mode})+' v6a '+!!(R.v6aCur&&R.v6aCur[R.selT])));
+ await b.close();})().catch(e=>{console.error('ABBRUCH',e);process.exit(1);});

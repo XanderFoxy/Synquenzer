@@ -1,0 +1,63 @@
+{
+ "r": {
+  "app": "4.95.0",
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.8103.78 Safari/537.36",
+  "sr": 44100,
+  "baseLatency": 0.01,
+  "cases": [
+   {
+    "fall": "kern",
+    "voices": 4,
+    "load_med": 0.0979,
+    "load_max": 0.1867,
+    "load_per_engine": [
+     0.027,
+     0.016,
+     0.021,
+     0.026
+    ],
+    "frames_ok": true,
+    "quantum_max_ms": 11,
+    "fps_med": 59.9,
+    "reports": 10,
+    "longtasks": 0,
+    "north_load": 0
+   },
+   {
+    "fall": "f2",
+    "voices": 4,
+    "load_med": 0.1548,
+    "load_max": 0.1877,
+    "load_per_engine": [
+     0.024,
+     0.0439,
+     0.0469,
+     0.036
+    ],
+    "frames_ok": true,
+    "quantum_max_ms": 5,
+    "fps_med": 59.9,
+    "reports": 10,
+    "longtasks": 0,
+    "north_load": 0
+   }
+  ],
+  "fall": "kern",
+  "voices": 4,
+  "load_med": 0.0979,
+  "load_per_engine": [
+   0.027,
+   0.016,
+   0.021,
+   0.026
+  ],
+  "load_max": 0.1867,
+  "frames_ok": true,
+  "quantum_max_ms": 11,
+  "fps_med": 59.9,
+  "longtasks": 0,
+  "net": 1
+ },
+ "txt": "✕Leistungs-Probe · MS 20004 unhörbare Klangerzeuger spielen je 4 Stimmen, 10 s. Gemessen wird, wie viel Rechenzeit sie brauchen. Kein Netz, kein Mikrofon.Probe startenFälle „Kern“ (Speicherwelle, Sinus×), „+FX“ (dazu MOD-FX, DELAY, EQ), „+Arp“ (Arpeggiator 1/24), „+Seq“ (dazu drei Sequenzen je Stimme), „Vocoder“, „+Filter 2/Drive“ (Filter 2 seriell bzw. parallel, Verzerrer weich bzw. hart), „Bedienfeld“ (bei offenem Bedienfeld: Regler, Zoom, alle Halte, Seiten) und „North“ (Drum-Synthese, 12 Kanäle, 16tel), je 10 sErgebnis kopierenAls DateiAbbrechen",
+ "errs": []
+}

@@ -1,0 +1,14 @@
+  ok   MK11-02 24LPF 32: -12.02 dB · 24LPF 64: -12.02 dB · 24LPF 96: -11.96 dB · 24LPF Steilheit 24.2 dB/Okt, Abstand zu Filter 1 max 0.00 dB · 12LPF 32: -6.05 dB · 12LPF 64: -6.01 dB · 12LPF 96: -5.94 dB · 12LPF Steilheit 12.0 dB/Okt, Abstand zu Filter 1 max 0.00 dB · 12BPF Steilheit 5.8/5.6 dB/Okt, Abstand zu Filter 1 max 0.00 dB · 12HPF 32: -6.21 dB · 12HPF 64: -6.03 dB · 12HPF 96: -5.95 dB · 12HPF Steilheit 11.5 dB/Okt, Abstand zu Filter 1 max 0.00 dB · Reso 127 Spitze 52.3 dB ueber Durchlass · Selbstoszillation 650 Hz (W-01 650), -20.5 dBFS, Anschwingen 110 ms, Spitze 0.095, NaN 0
+  ok   MK11-03 seriell: bei 983 Hz -12.00 dB (Ziel -12, Pol 1004 Hz), bei 210 Hz -6.24 dB (Ziel -6, Pol 196 Hz), Durchlass 444 Hz -4.64 dB; Pol-Werte F1 -12.34 F2 -6.72
+  ok   MK11-04 parallel(50) - Summe max |d| 1.49e-8; Balance 0 = nur F1 (|d| 0.0e+0), Balance 127 = nur F2 (Abstand zu F1 1.6 dB)
+  ok   MK11-05 OSZ1 mit F2 zu: -0.00 dB; OSZ2 nur durch F2 (F1 zu): -0.06 dB; OSZ2 mit F2 zu: -69.9 dB
+  ok   MK11-06a aus: 3. Teilton -67.5 dB
+  ok   MK11-06b weich 64: 3. Teilton -9.6 dB
+  ok   MK11-06c hart 64: Plateau 0.1142 / erwartet 0.1128 (0.11 dB; Klemme am Eingang 1/g = 0.117, Ausgleich 0.725)
+  ok   MK11-06d Falter M-SP grob (0/32/64/96/127) 263 < 329 < 819 < 1149 < 1255 Hz monoton; in 4er-Schritten monoton
+  ok   MK11-06e Pegel gegen aus (Typ/Staerke: dB) 1/0:-0.00 1/64:-0.00 1/127:-0.00 2/0:-0.00 2/64:-0.00 2/127:-0.00 3/0:-0.00 3/64:-0.00 3/127:-0.04
+  ok   MK11-06f Saege C5 gefaltete Energie: ohne -55.5 · hart 64/127 -51.6/-51.6 · Falter -50.3/-47.1 · weich -51.6/-51.6 dB
+  ok   MK11-07 Patch MOD-RAD->CUTOFF 2 (i 63 = +127) = F2-CUTOFF 127: 5.8e-8; ->VERZERRER = STAERKE 127: 4.9e-8; Seq FILTER-2-CUTOFF +50 = statisch 90: 0.0e+0 (ohne Seq 1.25)
+  ok   MK11-08 22 Wechsel (ROUTING, F2-TYP, DRIVE-TYP; D5+G5 gegen Median, C3 gegen lautestes Fenster): M-KLICK schlechtester 5.2 dB (f2.type->4 48), M-EINBRUCH schlechtester -0.8 dB (fr->2 48)
+  ok   SAUBER 48 Kombinationen (Reso 127, Drive 127): NaN 0, Denormale 0, Spitze 0.91 (nach 1,6 s Stille geprueft)
+ALLES OK

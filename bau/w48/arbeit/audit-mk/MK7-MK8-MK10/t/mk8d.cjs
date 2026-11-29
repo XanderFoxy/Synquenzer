@@ -1,0 +1,17 @@
+const {open,launch,sleep}=require('./lib.cjs');
+(async()=>{const b=await launch();
+const [w,h]=[926,428];
+const {p,errs,T}=await open(b,w,h);
+await p.evaluate(async()=>{const Q=SYNQUENZER;ensureAudio();Q.selectTrack(0);Q.setEngine(0,'mk');mkLoad();Q.openBrowser(0);});
+await sleep(900);
+const find=async re=>p.evaluate(src=>{const R=new RegExp(src,'i');const bt=[...document.querySelectorAll('.brcats button')].find(b=>R.test(b.textContent));if(!bt)return null;bt.scrollIntoView({block:'center'});return true;},re);
+await find('^Micro');await sleep(600);
+const g=await p.evaluate(()=>{const bt=[...document.querySelectorAll('.brcats button')].find(b=>/^Micro/.test(b.textContent));const r=bt.getBoundingClientRect();const el=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return [r.x+r.width/2,r.y+r.height/2,el&&el.textContent.trim().slice(0,20)];});
+console.log('micro at',JSON.stringify(g));
+await T.tap(g[0],g[1]);await sleep(800);
+const chips=await p.evaluate(()=>[...document.querySelectorAll('.brcats button')].map(b=>{const r=b.getBoundingClientRect();return b.textContent.trim().slice(0,14)+'('+Math.round(r.width)+'x'+Math.round(r.height)+')';}));
+console.log(chips.join(' '));
+const rows=await p.evaluate(()=>SYNQUENZER.browserRows().map(x=>x.name).slice(0,20));console.log(rows.join(','));
+await p.screenshot({path:'../shot-lib-micro-926x428.png'});
+console.log('errs',errs.slice(0,5));
+await b.close();})();

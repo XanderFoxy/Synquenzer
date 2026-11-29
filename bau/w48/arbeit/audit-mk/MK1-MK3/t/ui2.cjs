@@ -1,0 +1,10 @@
+const {open,sleep,chromium}=require('./blib.cjs');
+(async()=>{const b=await chromium.launch();const {ctx,p,errs,T}=await open(b,'www',926,428);
+ const ti=await p.evaluate(()=>{const i=S.tracks.findIndex(t=>t.kind==='synth');selectTrack(i);setEngine(i,'mk');openEditor();return i;});
+ for(let k=0;k<40;k++){await sleep(250);if(await p.evaluate(()=>!!MKUI.panelInfo()))break;}await sleep(1000);
+ const wh=await p.evaluate(()=>[...document.querySelectorAll('#kbArea .mkwheel')].map(e=>{const q=e.getBoundingClientRect();const cx=q.left+q.width/2,cy=q.top+q.height/2;const top=document.elementFromPoint(cx,cy);return{x:q.left,y:q.top,w:q.width,h:q.height,top:top?(top.className||top.tagName)+'':'-',inWheel:e.contains(top)};}));
+ console.log(JSON.stringify(wh));
+ const bw=wh[0],cx=bw.x+bw.w/2,cy=bw.y+bw.h/2;await T.down(cx,cy);for(let k=1;k<=10;k++){await T.move(cx,cy-k*6);await sleep(20);}await sleep(80);
+ console.log('bend waehrend Zug', await p.evaluate(i=>SYNQUENZER.mkWheel(i,'bend'),ti));await T.up();await sleep(300);
+ await p.mouse.move(cx,cy);await p.mouse.down();for(let k=1;k<=10;k++){await p.mouse.move(cx,cy-k*6);await sleep(20);}console.log('bend Maus-Zug',await p.evaluate(i=>SYNQUENZER.mkWheel(i,'bend'),ti));await p.mouse.up();
+ await p.screenshot({path:'ui2-926.png'});await b.close();})();

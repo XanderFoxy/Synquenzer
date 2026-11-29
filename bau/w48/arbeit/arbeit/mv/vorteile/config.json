@@ -1,0 +1,524 @@
+{
+  "_hinweis": "Einstellungen für den Vorteils-Radar. Wörter-Listen darfst du frei ändern; 'a|b' heißt: a oder b. Wunsch-Geräte stehen in wunschliste.json.",
+  "ort": "Döbeln",
+  "plz": "04720",
+  "kuenstler": { "name": "Xander Fox", "band": "One Day in Rome", "unterricht": "Deutsch mit Xander", "_hinweis": "Mit welchem Namen bewerben: Band-Slots (Stadtfest, Festival, Bandcontest, Club) als Band, Xander Fox als Kontakt; Solo/Open Stage und Remixe als Xander Fox; Unterricht als „Deutsch mit Xander“." },
+  "region": ["Döbeln", "Mittelsachsen", "Sachsen", "Leipzig", "Dresden", "Chemnitz", "Riesa", "Meißen", "Freiberg", "Mittweida", "Grimma", "Oschatz", "Waldheim", "Hartha", "Leisnig", "Roßwein", "Rochlitz", "Wurzen", "Torgau", "Borna", "Zwickau", "Halle"],
+  "seite": "https://xanderfoxy.github.io/Synquenzer/mein-vorteil/#vorteile",
+  "ntfy": {
+    "_hinweis": "Gleicher Kanal wie der Schnäppchen-Wecker. Das GitHub-Secret NTFY_TOPIC (falls gesetzt) gilt für alle drei Wecker.",
+    "server": "https://ntfy.sh",
+    "topic": "xander-schnaeppchen-b5cbf4442aaa9734f3",
+    "maxSofortProTag": 3,
+    "digestStunde": 18,
+    "digestMaxZeilen": 12,
+    "mostWantedPruefen": false,
+    "_mostWantedPruefen": "Most-Wanted-Push (29.11.2026): Tippen öffnet die Seite mit #film=<Apple-Nummer>&titel=…&jahr=…; die Seite prüft auf dem iPhone, ob der Film schon in der Sammlung steht (der Radar kennt sie nie). false = wie vorher direkt zu Apple (Standard, bis Xander zustimmt)."
+  },
+  "geschwister": {
+    "_hinweis": "Daten der Schwester-Wecker (werden nur gelesen).",
+    "schnaeppchen": "https://raw.githubusercontent.com/XanderFoxy/Synquenzer/schnaeppchen-daten/schnaeppchen/data/current.json",
+    "konzerte": "https://raw.githubusercontent.com/XanderFoxy/Synquenzer/konzerte-daten/konzerte/data/konzerte.json",
+    "releases": "https://raw.githubusercontent.com/XanderFoxy/Synquenzer/konzerte-daten/konzerte/data/releases.json"
+  },
+  "abruf": {
+    "userAgent": "MeinVorteil-Radar/1.0 (privates Spar- und Freizeit-Radar; wenige Abrufe mit Pausen und Cache)",
+    "_userAgent": "Eigener ehrlicher Name ohne Personennamen und ohne E-Mail (MV7, 16.11.2026). Der erste Teil (meinvorteil-radar) ist auch der Name, unter dem die robots.txt-Regeln gesucht werden.",
+    "timeoutMs": 20000,
+    "pauseMs": 2000,
+    "wiederhol429Ms": 20000,
+    "bremse429MaxMs": 15000,
+    "_429": "Runde 9 (17.11.2026): Antwortet ein Host mit HTTP 429 (zu viele Abrufe), bremst der Radar dort für den Rest des Laufs selbst – Abstand verdoppelt bis höchstens 15 s, die eine Wiederholung frühestens nach 20 s (vorher 3 s: Google News antwortete dann wieder 429).",
+    "pauseMsJeHost": { "itunes.apple.com": 3200, "www.kaufda.de": 2100, "hnrss.org": 3000 },
+    "_pauseMsJeHost": "Apple erlaubt etwa 20 Abrufe pro Minute -> 3,2 s Abstand. kaufDA: robots.txt crawl-delay 2 -> 2,1 s. Die Programm-Schnittstellen (scan/lib/schnittstellen.mjs) bringen ihre eigenen Abstände mit; der größere Wert gewinnt.",
+    "robotsPruefen": true,
+    "agbVerbot": [
+      {"host": "freelancer.com", "grund": "Nutzungsbedingungen von Freelancer.com verbieten Robots/Scraper und das Sammeln von Projekten – ausdrücklich auch über die API – ohne schriftliche Erlaubnis", "stand": "User Agreement vom 05.06.2025"},
+      {"host": "reddit.com", "grund": "robots.txt von Reddit verbietet allen Robotern alles („User-agent: *“ / „Disallow: /“), die Public Content Policy erlaubt automatischen Zugriff nur mit Vereinbarung; Läufe bekamen HTTP 429", "stand": "robots.txt und Public Content Policy, Stand 16.11.2026"}
+    ],
+    "robotsAusnahmen": ["ntfy.sh"],
+    "_regeln": "Regel-Wache (MV6, 16.11.2026, Xander-Regel „nur Quellen, deren AGB/robots.txt das erlauben; keine Sperren umgehen“): JEDER Abruf eines Moduls geht erst durch agbVerbot (Host verboten -> kein Abruf, auch nicht die robots.txt) und dann durch die robots.txt des Hosts (vor dem ersten Abruf je Host, höchstens 24 Stunden gemerkt in zustand.robots (RFC 9309), alle Regeln ohne Kürzung; Pfad verboten -> Quelle übersprungen, Hinweis im Status statt Störung; robots.txt nicht lesbar -> dieses Mal nicht gelesen). robotsAusnahmen nur für eigene Dienste: ntfy.sh = das eigene Push-Thema der Seite (Merkliste), keine fremden Inhalte. Programm-Schnittstellen (MV7, Xanders Entscheidung 16.11.2026): genau fünf API-Pfade (Overpass /api/interpreter, Google News /rss/search, iTunes Charts + /search, Wikidata /sparql, Remotive /api/remote-jobs) dürfen trotz robots-Sperre gelesen werden – die Liste steht absichtlich NUR im Code (scan/lib/schnittstellen.mjs), mit Abstand, Obergrenze je Lauf und Cache nach den Regeln des Dienstes; agbVerbot geht immer vor."
+  },
+  "module": {
+    "deals": {
+      "aktiv": true,
+      "intervallStunden": 1,
+      "maxPackungen": 10,
+      "_maxPackungen": "Nur bei echten Mehrkauf-Aktionen (3 für 2, 2 Tüten für 0,88 €): so viele Packungen höchstens als Vorrat. Ohne Aktion wird immer genau 1 Packung gerechnet.",
+      "amazon": { "prime": false, "kostenlosAb": 39, "kosten": 3.99, "_hinweis": "Wie schnaeppchen/config.json versand: ohne Prime kostet Versand unter 39 € bei Amazon 3,99 €." },
+      "minErsparnis": 0.3,
+      "sofortAbErsparnis": 0.6,
+      "feeds": [
+        { "name": "mydealz Lebensmittel", "url": "https://www.mydealz.de/rss/gruppe/lebensmittel", "maxAlterTage": 7 },
+        { "name": "mydealz Drogerie", "url": "https://www.mydealz.de/rss/gruppe/drogerie", "maxAlterTage": 7 },
+        { "name": "mydealz Preisfehler", "url": "https://www.mydealz.de/rss/gruppe/preisfehler", "maxAlterTage": 3, "preisfehler": true }
+      ],
+      "preisfehlerKrass": {
+        "_hinweis": "Nur krasse Preisfehler (Xander 07.11.2026). Regeln: scan/lib/krass.mjs (gleich wie schnaeppchen/config.json preisfehler.krass).",
+        "minProzent": 75,
+        "minErsparnisEuro": 20,
+        "absurdMaxEuro": 5,
+        "absurdMinVorher": 15,
+        "spielMaxEuro": 1.5,
+        "spielMinProzent": 98,
+        "spielMinErsparnisEuro": 40
+      },
+      "cashback": {
+        "_hinweis": "Geld-zurück- und Cashback-Aktionen für den Abschnitt Cashback (Xander 07.11.2026: Prämien & Freunde werben sind raus, Cashback bleibt). Bewertet mit den Regeln aus module.praemien (artWoerter, ausschluss, Haken), nur die Arten unten, ab minNetto € netto; Push nur in der Zusammenfassung.",
+        "arten": ["gzg", "cashback"],
+        "minNetto": 1,
+        "maxAlterTage": 14,
+        "gruppen": [{ "gruppe": "geld-zurueck", "name": "Geld zurück" }],
+        "_gruppen": "mydealz-Gruppen (Feed /rss/gruppe/<gruppe>, Gruppenseite mydealz.de/gruppe/<gruppe>) statt der abgeschalteten mydealz-Suche (HTTP 404 seit 31.10.2026). Optional \"stichwoerter\": nur Deals mit einem dieser Wörter."
+      },
+      "aktionWoerter": ["zum preis von", "gratis", "geschenkt", "1+1", "halben preis", "coupon", "cashback", "scondoo", "lidl plus", "kaufland card", "geld zurück|geld zurueck"]
+    },
+    "erleben": {
+      "aktiv": true,
+      "intervallStunden": 6,
+      "minTemperatur": 250,
+      "mydealz": [
+        { "gruppe": "kino", "name": "Kino" },
+        { "gruppe": "freizeitpark", "name": "Freizeitparks" },
+        { "gruppe": "wellness-massagen", "name": "Wellness & Thermen", "stichwoerter": ["Therme", "Thermen", "Erlebnisbad", "Spaßbad|Spassbad", "Schwimmbad", "Badewelt"] }
+      ],
+      "_mydealz": "mydealz-Gruppen statt der abgeschalteten mydealz-Suche (HTTP 404 seit 31.10.2026); stichwoerter = nur Deals mit einem dieser Wörter. Nicht „kultur-freizeit“: das ist nur eine Hub-Seite (mydealz.de/gruppe/hub/kultur-freizeit), ein Gruppen-Feed dafür ist nicht belegt.",
+      "news": ["Döbeln Stadtfest", "Döbeln Veranstaltung", "Mittelsachsen Fest", "Therme Sachsen Angebot"],
+      "gutWoerter": ["gratis", "kostenlos", "freier eintritt|eintritt frei", "2 für 1|2 fuer 1", "halber preis|halben preis", "50 %|50%", "kinotag", "rabatt", "gutschein"],
+      "bundesweitWoerter": ["kino", "cinemaxx", "cineplex", "uci", "cinestar", "kinotag", "kinogutschein"]
+    },
+    "reisen": {
+      "aktiv": true,
+      "intervallStunden": 2,
+      "minTemperatur": 400,
+      "feeds": [
+        { "name": "mydealz Reisen", "url": "https://www.mydealz.de/rss/gruppe/reisen", "maxAlterTage": 4 },
+        { "name": "Urlaubspiraten", "url": "https://www.urlaubspiraten.de/feed", "maxAlterTage": 4 },
+        { "name": "Urlaubsguru", "url": "https://www.urlaubsguru.de/feed/", "maxAlterTage": 4 },
+        { "name": "mydealz Bus & Bahn", "url": "https://www.mydealz.de/rss/gruppe/bus-bahn", "maxAlterTage": 7 }
+      ],
+      "abflug": ["Leipzig", "Dresden", "Berlin", "Halle", "LEJ", "DRS", "BER"],
+      "fremdAbflug": ["Frankfurt", "München", "Muenchen", "Hamburg", "Düsseldorf", "Duesseldorf", "Köln", "Koeln", "Stuttgart", "Hannover", "Nürnberg", "Nuernberg", "Wien", "Zürich", "Amsterdam", "Bremen", "Dortmund", "Weeze", "Memmingen", "Karlsruhe", "Paderborn", "Münster", "Basel", "Prag", "Kattowitz", "Breslau", "Posen"],
+      "bahnWoerter": ["deutsche bahn", "db ", "sparpreis", "bahncard", "flexpreis", "ice", "deutschlandticket", "flixtrain", "flixbus"],
+      "knallerWoerter": ["preisfehler", "error fare", "fehlerpreis", "knaller", "mega deal|mega-deal", "wahnsinn", "unschlagbar"],
+      "flugMaxEuro": 60
+    },
+    "musik": {
+      "aktiv": true,
+      "intervallStunden": 6,
+      "geraeteSuche": true,
+      "geraeteMydealz": ["alles", "trending"],
+      "_geraeteMydealz": "Wunsch-Geräte: neue (/rss/alles) und heiße (/rss/trending) mydealz-Deals, je Gerät nach seinem Suchwort gefiltert (die mydealz-Suche als RSS gibt es nicht mehr). Eine passende mydealz-Gruppe kann hier ergänzt werden.",
+      "_umgezogen": "Seit 08.11.2026: „Bands gesucht“ -> module.auftritte (Kategorie auftritte), Remix-Contests -> module.remix (Kategorie remix)."
+    },
+    "nebenverdienst": {
+      "aktiv": false,
+      "_aus": "Xander 16.11.2026: Gesuche ohne Arbeitsamt – die Jobbörse der Arbeitsagentur (ba) fragt der Radar nicht mehr ab. Ersatz: module.auftraege (Bereich „Nebenverdienst“ auf der Seite: Unterricht geben, KI & Apps, Bild & Video). Der Code bleibt (Tests), wieder an mit aktiv: true.",
+      "intervallStunden": 12,
+      "ba": {
+        "api": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs",
+        "ausweich": ["https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/app/jobs", "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs"],
+        "_api": "Echter Lauf 07.11.2026: /pc/v4/jobs -> HTTP 403 (alle Suchen). Laut bundesAPI läuft die Suche über /pc/v6/jobs; danach die Ausweich-Adressen (scan/lib/ba.mjs). Deutschunterricht steht seit 08.11.2026 in module.unterricht.",
+        "key": "jobboerse-jobsuche",
+        "tageZurueck": 14,
+        "suchen": [
+          { "was": "Übersetzer Arabisch", "arbeitszeit": "ho" },
+          { "was": "Übersetzer Englisch Deutsch", "arbeitszeit": "ho" },
+          { "was": "Bildbearbeitung", "arbeitszeit": "ho" },
+          { "was": "Videoschnitt", "arbeitszeit": "ho" },
+          { "was": "KI Trainer Deutsch", "arbeitszeit": "ho" }
+        ]
+      },
+      "feeds": [],
+      "remoteWoerter": ["homeoffice|home office|home-office", "remote", "online", "von zu hause|von zuhause", "freiberuflich|freelance|freie mitarbeit", "honorar", "minijob", "flexibel"],
+      "faehigkeitWoerter": ["deutsch", "daf|daz", "nachhilfe", "übersetz|uebersetz", "arabisch", "englisch", "bildbearbeitung|photoshop", "video|schnitt", "ki|ai|künstliche intelligenz|kuenstliche intelligenz", "lektorat|korrektur", "texter|texterin|texten|textkorrektur|textarbeit"],
+      "_faehigkeitWoerter": "„text“ allein traf „Textil“ (Junior Mediengestalter … Textil, echter Lauf 08.11.2026).",
+      "sprachWoerter": ["arabisch|arabic|englisch|english"],
+      "nichtWoerter": ["außendienst|aussendienst", "vertrieb", "callcenter|call center", "provision", "schicht", "führerschein|fuehrerschein", "lager", "fahrer", "pflege", "kommissionier", "vollzeit"]
+    },
+    "tests": {
+      "aktiv": true,
+      "intervallStunden": 6,
+      "feeds": [
+        { "name": "mydealz Freebies", "url": "https://www.mydealz.de/rss/gruppe/freebies", "maxAlterTage": 7 },
+        { "name": "mydealz Gewinnspiele", "url": "https://www.mydealz.de/rss/gruppe/gewinnspiele", "maxAlterTage": 14 }
+      ],
+      "news": ["\"Produkttester gesucht\"", "\"Tester gesucht\" Kopfhörer OR Technik OR Snacks", "Gewinnspiel Synthesizer", "Gewinnspiel Leipzig Tickets"],
+      "testWoerter": ["produkttest", "tester gesucht|testerin gesucht|testpersonen", "testen und behalten", "kostenlos testen", "gratis testen", "produktprobe|gratisprobe"],
+      "gewinnWoerter": ["gewinnspiel", "gewinnen", "verlosung", "verlost"],
+      "themaWoerter": ["synth", "synthesizer", "kopfhörer|kopfhoerer", "lautsprecher", "mikrofon", "audio", "musik", "technik", "laptop", "tablet", "ipad", "iphone", "kamera", "software", "chips", "snack", "schokolade", "süßigkeiten|suessigkeiten", "kaffee", "reise", "konzert", "tickets", "therme", "gutschein"],
+      "leichtWoerter": ["ohne anmeldung", "nur e-mail|nur email", "kurzes formular", "kommentar", "einfach teilnehmen", "regional", "leser"],
+      "fallenWoerter": ["gewinnspielservice|gewinnspiel-service|gewinnspieleintrag", "abo|abonnement", "kostenpflichtig", "kaufbeleg|kassenbon|kassenzettel|beim kauf|mit dem kauf|nach dem kauf|kauf eines|kauf von|mindestbestellwert|mindesteinkauf|aktionsprodukt|teilnahmegebühr|teilnahmegebuehr|einsatz von", "0900|0137", "sms", "lotto|lotterie|losnummer", "glücksrad|gluecksrad", "gewinnbenachrichtigung", "sie haben gewonnen", "versandkosten", "probanden|klinisch|medikament|studie", "umfrage gegen", "paysafe", "krypto"]
+    },
+    "praemien": {
+      "aktiv": false,
+      "_aktiv": "Aus seit 07.11.2026 (Xander: „Prämien & Freunde werben“ – Strom, Bank, Konto, Freunde werben – komplett raus). Die Regeln unten nutzt weiter das Modul deals für Geld-zurück/Cashback (deals.cashback).",
+      "intervallStunden": 3,
+      "_hinweis": "Prämien & Freunde werben. Netto = Prämie − Kosten (Gebühren × Laufzeit, Versand). Sortiert nach Netto pro Stunde Aufwand. Sofort-Push nur ab sofortAbNetto € netto oder Gratis-Produkt ohne Haken ab gratisSofortAbWert €, höchstens maxSofortProLauf pro Lauf.",
+      "feeds": [
+        { "name": "mydealz Freebies", "url": "https://www.mydealz.de/rss/gruppe/freebies", "maxAlterTage": 7 },
+        { "name": "mydealz Lebensmittel", "url": "https://www.mydealz.de/rss/gruppe/lebensmittel", "maxAlterTage": 14, "nurArten": ["gzg", "cashback"], "minNetto": 1, "_nurArten": "nur Geld-zurück- und Cashback-Aktionen (Seite: Abschnitt Cashback); ab 1 € netto, weil Geld-zurück für Snacks oft nur 1–3 € bringt" }
+      ],
+      "mydealz": [
+        { "gruppe": "vertraege-finanzen", "name": "Verträge & Finanzen" },
+        { "gruppe": "strom-gas", "name": "Strom & Gas" },
+        { "gruppe": "geld-zurueck", "name": "Geld zurück" },
+        { "gruppe": "payback", "name": "Payback" },
+        { "gruppe": "shoop", "name": "Shoop" }
+      ],
+      "maxAlterTage": 14,
+      "minTemperatur": 0,
+      "minNetto": 3,
+      "lohntAbNetto": 10,
+      "sofortAbNetto": 25,
+      "gratisSofortAbWert": 10,
+      "maxSofortProLauf": 1,
+      "bisZuFaktor": 0.5,
+      "haltenMonate": 6,
+      "gratisStandardWert": 3,
+      "aufwandMin": {
+        "konto": 45,
+        "energie": 20,
+        "handy": 30,
+        "freunde": 5,
+        "gzg": 10,
+        "cashback": 5,
+        "punkte": 3,
+        "app": 10,
+        "gratis": 5
+      },
+      "artWoerter": {
+        "freunde": ["freunde werben|freundschaftswerbung|freunde-werben|kunden werben kunden|kwk|werbeprämie|werbepraemie|empfehlungsprämie|empfehlungspraemie|weiterempfehlen"],
+        "gzg": ["geld zurück|geld-zurück|geld zurueck|gzg|gratis testen|kostenlos testen|100 % cashback|100% cashback"],
+        "punkte": ["payback|deutschlandcard|extrapunkte|extra-punkte|lidl plus|kaufland card|bahnbonus"],
+        "handy": ["handyvertrag|handytarif|mobilfunk|simkarte|sim-karte|rufnummernmitnahme|sim only"],
+        "energie": ["stromanbieter|gasanbieter|stromtarif|gastarif|strom|gas|wechselbonus|energieversorger|ökostrom|oekostrom"],
+        "konto": ["girokonto|kontowechsel|konto|tagesgeld|kreditkarte|neukundenprämie|neukundenpraemie|bank"],
+        "app": ["startguthaben|app-prämie|app-praemie|willkommensbonus|neuanmeldung|registrierung"],
+        "cashback": ["cashback|shoop|igraal|topcashback"],
+        "gratis": ["gratis|kostenlos|freebie|geschenkt|gratisprobe|produktprobe|umsonst"]
+      },
+      "ausschluss": {
+        "schneeball": ["schneeball|mlm|multi-level|network marketing|networkmarketing|strukturvertrieb|empfehlungsmarketing|passives einkommen|downline|vertriebspartner werden"],
+        "trading": ["krypto|crypto|bitcoin|btc|ethereum|coin|nft|trading|trader|cfd|forex|devisen|binance|bybit|bitpanda|etoro|plus500|libertex|kraken"],
+        "gluecksspiel": ["casino|wetten|sportwette|wettbonus|tipico|bwin|bet365|poker|slots|freispiele|lotto|lotterie|rubbellos|glücksspiel|gluecksspiel"],
+        "abofalle": ["abo|abos|abonnement|probeabo|testabo|probemonat|abofalle|danach kostenpflichtig|kostenpflichtig|verlängert sich|verlaengert sich|automatisch verlängert|automatisch verlaengert|sms|0900|0137|mehrwertnummer"],
+        "vorkasse": ["vorkasse|vorab überweisen|vorab ueberweisen|bearbeitungsgebühr|bearbeitungsgebuehr|gebühr vorab|gebuehr vorab|paysafe|western union"],
+        "fremdeDaten": ["daten deiner freunde|adresse deines freundes|adressen von freunden|adressen deiner freunde|kontakte hochladen|telefonbuch|freunde eintragen|daten des geworbenen"],
+        "umfrage": ["umfrage|umfragen|survey|meinungsportal|meinungsumfrage|paidmail|paid4|mails lesen|klickverdienst|werbung schauen"],
+        "kredit": ["ratenkredit|privatkredit|sofortkredit|kleinkredit|minikredit|darlehen|kredit ohne schufa|finanzierung|ratenkauf|buy now pay later"],
+        "gesundheit": ["probanden|klinisch|medikament|studie|plasmaspende|blutspende"]
+      },
+      "programme": [
+        { "id": "strom-wechsel", "name": "Strom/Gas: Anbieter wechseln mit Neukundenbonus", "art": "energie", "praemie": 80, "kosten": 0, "aufwandMin": 25, "richtwert": true, "einheit": "pro Wechsel", "link": "https://www.verivox.de/strom/", "haken": ["Bonus meist nur im 1. Jahr", "Laufzeit oft 12 Monate", "rechtzeitig kündigen (Erinnerung nach 11 Monaten)", "Gesamtpreis inkl. Bonus vergleichen, nicht nur den Bonus"] },
+        { "id": "kontowechsel", "name": "Girokonto mit Wechsel-/Neukundenprämie (Vergleich)", "art": "konto", "praemie": 75, "kosten": 0, "aufwandMin": 60, "richtwert": true, "einheit": "pro Konto", "link": "https://www.check24.de/girokonto/", "haken": ["Schufa-Abfrage", "Geldeingang/Kartenzahlungen nötig", "nur Neukunden", "nur kostenlose Konten nehmen (0 € Kontoführung)"] },
+        { "id": "freunde-werben-eigene", "name": "Freunde werben bei deinen eigenen Anbietern (Bank, Strom, Handy)", "art": "freunde", "praemie": 25, "kosten": 0, "aufwandMin": 5, "richtwert": true, "einheit": "pro Werbung", "link": "https://www.verbraucherzentrale.de/", "soGehts": "Im eigenen Kundenkonto nach „Freunde werben“ suchen, Link kopieren und nur an Leute schicken, die wirklich wechseln wollen. Nie Daten anderer selbst eintragen.", "haken": ["nur wenn der Freund wirklich wechseln will", "Prämie oft erst nach Wochen"] },
+        { "id": "payback-coupons", "name": "Payback-Coupons aktivieren (Extrapunkte beim normalen Einkauf)", "art": "punkte", "praemie": 15, "kosten": 0, "aufwandMin": 5, "richtwert": true, "einheit": "pro Jahr", "link": "https://www.payback.de/coupons", "haken": ["nur bei Einkäufen, die du sowieso machst"] },
+        { "id": "markt-apps", "name": "Lidl Plus / Kaufland Card: Coupons in der App", "art": "punkte", "praemie": 20, "kosten": 0, "aufwandMin": 5, "richtwert": true, "einheit": "pro Jahr", "link": "https://www.lidl.de/", "haken": ["nur bei Einkäufen, die du sowieso machst"] },
+        { "id": "cashback-lebensmittel", "name": "Cashback auf Lebensmittel (Scondoo/Marktguru): Kassenbon hochladen", "art": "cashback", "praemie": 15, "kosten": 0, "aufwandMin": 10, "richtwert": true, "einheit": "pro Jahr", "link": "https://www.scondoo.de/", "haken": ["Kassenbon fotografieren", "Auszahlung erst ab Mindestguthaben", "lohnt nur bei Produkten, die du sowieso kaufst"] },
+        { "id": "cashback-portal", "name": "Cashback-Portal (z. B. Shoop) vor Online-Einkäufen", "art": "cashback", "praemie": 20, "kosten": 0, "aufwandMin": 5, "richtwert": true, "einheit": "pro Jahr", "link": "https://www.shoop.de/", "haken": ["Cashback kommt erst nach Wochen", "Werbeblocker/Cookies können die Gutschrift verhindern", "lohnt nur, wenn du das sowieso kaufst"] }
+      ]
+    },
+    "remix": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Remix-Contests mit Stems (Xander 07./08.11.2026: „lieber 10 passende als 0“). Genre-Treffer (Synth-Pop, 80er, Italo, Euro-Disco, Elektro, Dark/New Wave, Pop) zählen extra; Contests ohne Genre-Wort bleiben drin, raus nur reine Hip-Hop-/Metal-/Schlager-/Trap-Contests (genreNoetig: true = nur passende). Nur laufende: Einsendeschluss in der Zukunft, ohne Einsendeschluss höchstens maxAlterTage alt. Quellen: Google News DE/EN, Audius-API, WordPress-Suchfeeds von Magazinen; dazu Fundorte (immer sichtbar). RemixComps (www.remixcomps.com/feed/) ist raus: im echten Lauf 07.11.2026 zweimal HTTP 526 (Cloudflare: ungültiges Zertifikat der Seite).",
+      "maxAlterTage": 30,
+      "sofortBisTage": 14,
+      "genreNoetig": false,
+      "suchen": ["Remix-Wettbewerb", "Remix Contest", "Remix Contest Stems", "Remix-Contest Synthpop OR Elektro OR 80er"],
+      "suchenEnglisch": ["remix contest", "remix competition", "remix contest stems", "remix contest deadline", "remix contest synth OR synthwave OR synthpop", "remix contest 80s OR italo OR darkwave OR \"new wave\""],
+      "wordpress": [
+        { "name": "Attack Magazine", "basis": "https://www.attackmagazine.com", "suchen": ["remix competition"] },
+        { "name": "Rekkerd", "basis": "https://rekkerd.org", "suchen": ["remix contest"] },
+        { "name": "Dancing Astronaut", "basis": "https://dancingastronaut.com", "suchen": ["remix competition"] }
+      ],
+      "_wordpress": "WordPress-Suche als RSS: <basis>/?s=<begriff>&feed=rss2 (Standard jeder WordPress-Seite). Weitere Magazine einfach ergänzen. EDM Identity ist raus: im echten Lauf 08.11.2026 HTTP 403 (Cloudflare-Abfrage „Just a moment…“). Attack Magazine/Rekkerd/Dancing Astronaut antworten 200, ihr jüngster Contest-Artikel war aber 165 Tage (Rekkerd) bzw. über 600 Tage alt – nichts Laufendes, deshalb dort zu Recht 0 Funde.",
+      "audius": { "url": "https://api.audius.co/v1/events/remix-contests?status=active&limit=50&app_name=vorteils-radar" },
+      "_audius": "Audius-API (ohne Schlüssel): laufende Remix-Contests der Plattform (status=active). Route und Antwortformat aus dem Quellcode AudiusProject/api (api/v1_events_remix_contests.go, swagger remix_contests_response; geprüft 08.11.2026) – echte Antwort im Roh-Lauf ansehen.",
+      "feeds": [],
+      "listen": [{ "name": "Beatportal", "url": "https://www.beatportal.com/communities/630379-remix-contests" }],
+      "_listen": "Contest-Listen ohne Datum (neueste zuerst): nur Karten über der neuesten, die Google News mit Datum kennt (scan/module/remix.mjs datiereListe).",
+      "contestWoerter": ["remix contest|remix-contest|remixcontest|remix competition|remix-competition|remix comp|remix-wettbewerb|remixwettbewerb|remix wettbewerb|remix challenge|remix-challenge|remixchallenge"],
+      "genreWoerter": ["synthpop|synth-pop|synth pop|synthie-pop|synthiepop", "synth|synthesizer", "synthwave|retrowave|outrun", "80s|80er|eighties|80's", "italo", "euro disco|eurodisco|euro-disco|disco", "electro|elektro|electronic|elektronisch|electronica", "darkwave|dark wave|dark-wave|coldwave|cold wave|post-punk|postpunk", "new wave|newwave|new-wave", "depeche mode|erasure|pet shop boys|a-ha|alphaville|ultravox|kraftwerk|new order|human league|soft cell|camouflage|wolfsheim|de/vision|and one|mesh|covenant|omd|orchestral manoeuvres|yazoo|tears for fears|eurythmics|gary numan|modern talking|sandra|kim wilde|the cure|duran duran|cerrone|giorgio moroder|moroder|jean-michel jarre", "pop|indie pop|electropop|electro-pop"],
+      "nichtWoerter": ["hip hop|hip-hop|hiphop", "rap|rapper|trap|drill|grime", "metal|metalcore|deathcore|death metal|black metal", "schlager", "country", "gospel", "k-pop|kpop"],
+      "fundorte": [
+        { "titel": "SKIO Music: laufende Remix-Contests mit Stems", "link": "https://skiomusic.com/contests", "ort": "online", "typ": "remix", "quelle": "SKIO Music", "zeile": "offizielle Stems, Gewinner-Remixe werden oft veröffentlicht", "soGehts": "Seite öffnen, Contest mit passendem Sound wählen, Stems laden, Remix hochladen (Titel: „Song (Xander Fox Remix)“)." },
+        { "titel": "Beatportal: Remix-Contests (Beatport/LabelRadar)", "link": "https://www.beatportal.com/communities/630379-remix-contests", "ort": "online", "typ": "remix", "quelle": "Beatportal", "zeile": "Contests großer Labels, meist Elektro/Pop" },
+        { "titel": "Beatport Greenroom: Remix-Contests auf LabelRadar", "link": "https://greenroom.beatport.com/labels/labelradar/remix", "ort": "online", "typ": "remix", "quelle": "Beatport Greenroom" },
+        { "titel": "delamar: Remix- und Band-Contests (deutsch)", "link": "https://www.delamar.de/contests/", "ort": "online", "typ": "remix", "quelle": "delamar", "zeile": "deutsche Übersicht, auch Song- und Band-Contests" },
+        { "titel": "Remix64: Remix-Compos zu C64-/Amiga-Klassikern (Retro-Synth)", "link": "https://remix64.com/news/", "ort": "online", "typ": "remix", "quelle": "Remix64", "zeile": "Retro-Synth, 80er-Sound – Compos z. B. zur BIT Live" }
+      ]
+    },
+    "auftritte": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Auftrittsmöglichkeiten (Xander 08.11.2026): Bands gesucht, Bandcontests, Open Stage/Open Mic, Stadtfest-/Festival-Bewerbungen – Sachsen zuerst, sonst deutschlandweit. Sortiert: nah + bald zuerst. Fundorte erscheinen IMMER (mit Ort, km, Bewerbungsweg, Saison). Name: Band-Slots als „One Day in Rome“, Solo/Open Stage als „Xander Fox“ (siehe kuenstler).",
+      "maxAlterTage": 60,
+      "sofortBisKm": 150,
+      "suchen": ["Bands gesucht", "Bands gesucht Sachsen", "Bandcontest Anmeldung", "Bandwettbewerb Bewerbung", "Nachwuchsbands gesucht", "Newcomer Bands Bewerbung Festival", "Open Stage Leipzig OR Dresden OR Chemnitz", "Open Mic Leipzig OR Dresden", "Musiker gesucht Stadtfest", "Künstler gesucht Stadtfest Sachsen", "Fête de la Musique Anmeldung Musiker", "Döbeln Bühne Künstler gesucht"],
+      "aufrufWoerter": ["gesucht", "=sucht|=suchen", "bewerben", "bewerbung", "open call", "ausschreibung", "mitmachen|teilnehmen|einsenden|einreichen", "auftrittsmöglichkeit|auftrittsmoeglichkeit", "open stage|open-stage|offene bühne|offene buehne|open mic|open-mic", "anmeldung|anmelden|anmeldeschluss|bewerbungsschluss"],
+      "_aufrufWoerter": "Nur Wörter, die zum Mitmachen aufrufen. „Bandcontest“, „Wettbewerb“, „Newcomer“ allein sind kein Aufruf: im echten Lauf 08.11.2026 waren das Nachberichte („16 Bands beim Bandwettbewerb … starten“, „Band-Contest: Rivers Collide beim METAL HAMMER PARADISE!“). „=sucht|=suchen“ nur als ganzes Wort (für „Feuerwehr sucht unbekannte Bands“), sonst zählten „gut besucht“, „Tausende besuchen …“ als Aufruf.",
+      "musikerWoerter": ["band", "bands", "musiker|musikerin|musikerinnen", "künstler|kuenstler|künstlerin|kuenstlerin", "act", "acts", "singer|songwriter|liedermacher", "nachwuchs", "dj", "djs"],
+      "genreWoerter": ["synth", "elektro", "electro", "electronic", "elektronisch", "wave", "pop", "indie", "singer-songwriter|solokünstler|solokuenstler", "alle genres|jedes genre|genreoffen"],
+      "nichtWoerter": ["coverband|cover-band|tribute", "blaskapelle", "schlager", "fastnacht|karneval|fasching", "fußball|fussball", "kirchenchor", "gestorben|trauer|erschossen", "verhaftet|polizei", "gewinnt den|hat gewonnen|haben gewonnen|siegerband|setzte sich durch|setzten sich durch|holt den titel|sind die gewinner|ist gewinner", "im finale|ins finale|das finale|finalisten|stehen fest|steht fest|sind dabei|diese bands|starten mit|treten an|rückblick|rueckblick", "comedy|stand-up|standup|poetry|lesung|literatur", "abgesagt"],
+      "seiten": [],
+      "_seiten": "Seiten mit eingebetteten Terminen (JSON-LD schema.org Event): { name, url, stadt }. Ohne JSON-LD liefert die Seite 0 Termine (kein Fehler). Die gigmit-Stadtseiten (gigmit.com/en/gigs/leipzig|dresden|chemnitz) sind raus: im echten Lauf 08.11.2026 sechsmal HTTP 404.",
+      "fundorte": [
+        { "titel": "Döbelner Kulturnacht: Künstler für Mai", "link": "https://kulturnacht-doebeln.de/", "ort": "Döbeln", "typ": "stadtfest", "quelle": "Stadt Döbeln", "saison": { "bewerbung": [1, 2, 3], "termin": "Mai" }, "zeile": "über 30 Künstler an rund 20 Orten in der Innenstadt", "soGehts": "Seite öffnen oder beim Sachgebiet Kultur der Stadt Döbeln (Obermarkt 1) anfragen: Name, Kontakt, 3 Sätze, Hörlink, Länge, Technik." },
+        { "titel": "Stadtfest Döbeln (Juni): offene Bühne für Nachwuchs", "link": "https://www.doebeln.de/tourismus-kultur-freizeit/veranstaltungen", "ort": "Döbeln", "typ": "stadtfest", "quelle": "Stadt Döbeln / Treibhaus e.V.", "saison": { "bewerbung": [2, 3, 4, 5], "termin": "Juni" }, "soGehts": "Bei der Stadt Döbeln bzw. beim Treibhaus e.V. nach der offenen Bühne fragen: Name, Kontakt, kurze Beschreibung, Länge des Auftritts, Technik." },
+        { "titel": "7:77 – Die Open Stage (Neues Schauspiel Leipzig)", "link": "https://www.openstage777.com/anmeldung", "ort": "Leipzig", "typ": "openstage", "quelle": "7:77 Open Stage", "bewerbung": { "art": "formular", "ziel": "https://www.openstage777.com/anmeldung" }, "zeile": "offene Bühne für alle Sparten, regelmäßig", "soGehts": "Anmeldeformular ausfüllen (Name, Act, Länge). Gut zum Testen neuer Songs vor Publikum." },
+        { "titel": "Wave-Gotik-Treffen Leipzig: Bandbewerbung per Mail", "link": "https://www.wave-gotik-treffen.de/", "ort": "Leipzig", "typ": "festival", "quelle": "Wave-Gotik-Treffen", "bewerbung": { "art": "mail", "ziel": "bewerbung@wave-gotik-treffen.de" }, "saison": { "bewerbung": [9, 10, 11, 12, 1, 2], "termin": "Pfingsten" }, "zeile": "Dark Wave/Synth – passt zu One Day in Rome", "soGehts": "Mail an die Bewerbungsadresse: Bandname, 3 Sätze, 2 Hörlinks, Pressefoto, Live-Video wenn da. Früh schicken – das Line-up füllt sich ab Winter." },
+        { "titel": "Fête de la Musique Leipzig (21. Juni): Musiker-Anmeldung", "link": "https://institutfrancais.de/leipzig", "ort": "Leipzig", "typ": "stadtfest", "quelle": "Institut français Leipzig", "saison": { "bewerbung": [1, 2, 3], "termin": "21. Juni" }, "zeile": "jede Band darf spielen – große Bühnen meist bis März", "soGehts": "Ab Jahresbeginn das Musiker-Formular des Institut français Leipzig ausfüllen (Bühne/Ort, Uhrzeit, Technik)." },
+        { "titel": "SPH Music Masters (Bandcontest): Anmeldung jederzeit", "link": "https://www.sph-music-masters.de", "ort": "deutschlandweit", "typ": "bandcontest", "quelle": "SPH Music Masters", "bewerbung": { "art": "formular", "ziel": "https://www.sph-music-masters.de" }, "zeile": "Vorrunde in der nächsten Stadt, Feedback von der Jury, ohne Altersgrenze", "soGehts": "Online anmelden (2 Minuten), Vorrunden-Termin in der Nähe wählen." },
+        { "titel": "gigmit: Gig-Angebote von Veranstaltern (Künstlerprofil)", "link": "https://www.gigmit.com/de", "ort": "deutschlandweit", "typ": "gig", "quelle": "gigmit", "linkPruefen": true, "zeile": "Veranstalter suchen Acts – kostenloses Künstlerprofil, dann nach Leipzig, Dresden, Chemnitz filtern", "soGehts": "Startseite öffnen, kostenloses Künstlerprofil anlegen (Hörlinks, Fotos, Technik), dann bei den Gig-Angeboten nach Stadt filtern und direkt bewerben." }
+      ],
+      "_fundorte": "linkPruefen: true = Adresse nicht durch einen echten Abruf belegt -> Zeile „Link prüfen“. gigmit: die tiefen Stadt-Links gaben 404 (Lauf 08.11.2026), deshalb nur noch die Startseite."
+    },
+    "unterricht": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Deutsch-Hilfe (Xander 14.11.2026): Leute im Internet, die Hilfe mit Deutsch suchen (Freelancer, Lemmy, Reddit …) – KEINE Stellen der Arbeitsagentur mehr („nicht so normale Stellen, die übers Arbeitsamt ausgeschrieben sind, sondern wirklich im Internet“). Dazu Remotive (online), Sprachpaten-Aufrufe und die festen Plattformen (italki, Preply, Lingoda, BAMF).",
+      "maxAlterTage": 30,
+      "_ba": "Jobbörse der Arbeitsagentur (Lehrkraft Integrationskurse usw.) seit 14.11.2026 raus aus diesem Bereich (Xander).",
+      "remotive": {
+        "intervallStunden": 6,
+        "urls": ["https://remotive.com/api/remote-jobs?search=german%20teacher&limit=50"],
+        "titelWoerter": ["teacher|tutor|lehrer|lehrerin|lehrkraft|trainer|trainerin|instructor|dozent|dozentin|coach|educator"]
+      },
+      "_remotive": "Remotive-API (offen, JSON): Remote-Stellen. Bitte höchstens ein paar Abrufe am Tag: eigener Abstand remotive.intervallStunden (6 h, dazwischen die gemerkten Treffer), auch wenn der Bereich alle 3 h läuft. Echter Lauf 08.11.2026: „german teacher“ und „german tutor“ gaben dieselben 216 KB (12 neueste Stellen aller Art, keine Lehrstelle – die freie API sucht nicht wirklich); deshalb nur noch ein Abruf, Filter streng (Titel Lehrer/Tutor + German/Deutsch).",
+      "gesuche": {
+        "_hinweis": "Gesuche aus dem Netz (Xander 14.11.2026): Leute, die auf Reddit, Freelancer & Co. Hilfe mit Deutsch suchen (Nachhilfe, Korrektur, Übersetzen, Konversation, Prüfung, Behördenbrief, Bewerbung) – keine Stellen der Arbeitsagentur. Gesuch = suchWoerter + deutschWoerter (außer Forum mit thema „deutsch“) + hilfeWoerter; Angebote von Lehrern selbst raus; höchstens maxAlterTage alt. Ausfälle (Reddit sperrt Rechenzentrums-IPs gern mit 403/429) sind nur Hinweise im Status. Fundorte (Upwork, Fiverr, Kleinanzeigen …) erscheinen IMMER.",
+        "aktiv": true,
+        "maxAlterTage": 21,
+        "maxEintraege": 20,
+        "reddit": [],
+        "_redditAus": "AUS seit 16.11.2026 (MV6, Regel-Verstoß): Reddits robots.txt verbietet allen Robotern alles (User-agent: * / Disallow: /), Läufe bekamen HTTP 429. Zusätzlich steht reddit.com in abruf.agbVerbot – auch ein Eintrag hier würde nie abgerufen. Die Reddit-Suche bleibt als Link unter „Hier selbst schauen“ (fundorte). Früher: { \"sub\": \"German+LearnGerman\", \"thema\": \"deutsch\" }, { \"sub\": \"forhire+slavelabour+germany+Austria+askswitzerland\" }.",
+        "_reddit": "Neueste Beiträge als Atom-Feed (/new/.rss, ohne Login), mehrere Subreddits mit „+“ in EINER Abfrage. Roh-Lauf 14.11.2026 aus GitHub: die Reddit-SUCHE (search.rss) gibt 403 „Verboten“/429, old.reddit.com nur eine Anmeldeseite, die Liste /r/German/new/.rss dagegen 200. Gesperrt = ein kurzer Hinweis, die Reddit-Suche unter „Hier selbst schauen“ steht immer da. Nicht im Standard: r/language_exchange (Tandem, unbezahlt) und r/translator (kostenlose Einzel-Übersetzungen).",
+        "freelancer": [],
+        "_freelancerAus": "AUS seit 16.11.2026 (MV6, Regel-Verstoß): die Nutzungsbedingungen von Freelancer.com verbieten das automatische Lesen ohne schriftliche Erlaubnis – auch über die API (wie bei auftraege). freelancer.com steht in abruf.agbVerbot; ein Eintrag hier würde nie abgerufen. Die Website-Suche bleibt als Link unter „Hier selbst schauen“. Früher: Fähigkeiten [518, 2108] und [2109, 48, 22].",
+        "_freelancer": "Öffentliche Projekt-API von Freelancer.com (JSON, ohne Schlüssel). Jedes Projekt ist ein Auftrag – „sucht“ muss nicht im Text stehen. Volltextsuche ist unscharf (Roh-Lauf 14.11.2026: 9 Suchen, 256 Projekte, 1 echtes Deutsch-Gesuch) -> Fähigkeits-Filter jobs[] (518 German Translator, 2108 German Tutoring; 2109 Language Tutoring, 48 Proofreading, 22 Translation nur mit „German/Deutsch“ im Text).",
+        "lemmy": [],
+        "_lemmy": "Lemmy-Such-API (Fediverse, JSON, ohne Konto) – Roh-Lauf 14.11.2026 (feddit.org, lemmy.world): nur Nachrichten/Blogs, kein einziges Gesuch -> aus. Eintrag z. B. { \"instanz\": \"feddit.org\", \"q\": \"Nachhilfe Deutsch\" }.",
+        "_gepruefteQuellen": "Roh-Lauf 14.11.2026 aus GitHub: Guru 403, PeoplePerHour 202 (Bot-Schutz, leer), Truelancer 429, Workana 403, ProZ 403, TranslatorsCafe nicht erreichbar, Mastodon-Hashtags ohne Gesuche, Kleinanzeigen verbietet Gesuche-Seiten in robots.txt -> nur als „Hier selbst schauen“.",
+        "suchWoerter": ["=suche|=suchen|=sucht|gesucht|brauche|=benötige|benötigen|wer kann|kann mir jemand|hilfe gesucht", "looking for|=need|=needs|=needed|=wanted|=seeking|=hiring|=task|=request|can someone|can anyone|anyone who can|recommend a tutor|recommendations for a tutor|=paid"],
+        "personWoerter": ["tutor|teacher|lehrer|lehrerin|lehrkraft|nachhilfe|privatstunde|privatunterricht|=lesson|=lessons|deutschkurs|sprachkurs|=course|prep course|=kurs", "proofread|proof read|korrekturles|korrektur|korrigier|correct my|check my|lektor", "übersetz|translat", "speaking partner|conversation partner|someone to|somebody to|jemanden der|jemand der|jemanden, der|jemand, der|hilfe beim|hilfe bei|hilfe mit"],
+        "_personWoerter": "Nur Foren (Reddit, Lemmy): der Titel muss suchen (suchWoerter) UND eine Person/Leistung nennen. Roh-Lauf 14.11.2026, r/German: sonst waren „Need help deciphering lyrics“, „Seeking grammaticality judgements“, „Night life in Interlaken“ … „Gesuche“.",
+        "deutschWoerter": ["deutsch|german|=daf|=daz|goethe|telc|testdaf|=dsh|=ösd"],
+        "hilfeWoerter": ["tutor|teacher|lehrer|lehrerin|lehrkraft|nachhilfe|unterricht|=lesson|=lessons|=classes|deutschkurs|privatstunde", "proofread|korrektur|korrigier|lektor|correct my|correcting|correction|=edit|editing|localization|localisation|lokalisierung", "übersetz|translat", "konversation|conversation|speaking partner|practice|=üben|sprechen", "prüfung|=exam|=exams|examen|goethe|telc|testdaf|=dsh|=ösd", "bewerbung|lebenslauf|anschreiben|cover letter|=cv|motivationsschreiben", "behörde|jobcenter|=brief|=letter|formular|=antrag"],
+        "angebotTitelWoerter": ["for hire|=offer|=offering|=biete|=bieten|=angebot|=tutoring available|=lessons available"],
+        "angebotWoerter": ["ich biete|biete nachhilfe|biete deutsch|i offer|my services|my rates|book a trial|book a free|looking for students|new students|suche schüler|neue schüler|i am a native german teacher|i'm a native german teacher|certified german teacher here"],
+        "vorOrtWoerter": ["in person|in-person|face to face|face-to-face|präsenzkurs|präsenzunterricht|=präsenz|vor ort|offline class|offline classes|=onsite|on-site"],
+        "vorOrtKm": 80,
+        "_vorOrt": "Nur Foren: Präsenz an fernem Ort raus (Xander unterrichtet online oder rund um Döbeln). Ort im Titel weiter als vorOrtKm ohne „online“, oder vorOrtWoerter ohne „online“ und ohne nahen Ort. Roh-Lauf 14.11.2026: „B2.1 exam prep course in Berlin … I would prefer in person classes“.",
+        "nichtWoerter": ["customer support|customer service|kundenservice|call center|callcenter", "=sales|vertrieb|telesales|cold call", "data entry|voice over|voiceover|=seo|marketing|moderator|chatter", "developer|entwickler|programmier|wordpress", "email template|e-mail template|follow-up system|lead generation|social media"],
+        "fundorte": [
+          { "titel": "Upwork: neue Aufträge „German tutor“", "link": "https://www.upwork.com/nx/search/jobs/?q=german%20tutor&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "fertige Suche, neueste zuerst (Upwork hat keinen Feed mehr)", "soGehts": "Suche öffnen, Auftrag wählen, mit kurzem Text bewerben (kostenloses Profil, Bewerbungen kosten „Connects“)." },
+          { "titel": "Upwork: Korrektur/Übersetzung Deutsch", "link": "https://www.upwork.com/nx/search/jobs/?q=german%20proofreading&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "fertige Suche: Korrekturlesen, Übersetzen", "soGehts": "Auftrag wählen, Probe-Absatz anbieten, Preis pro Wort oder pro Seite nennen." },
+          { "titel": "Freelancer.com: Aufträge „German“ (Website)", "link": "https://www.freelancer.com/jobs/?keyword=german", "ort": "online", "quelle": "Freelancer", "zeile": "alle offenen Aufträge – selbst schauen (der Radar liest Freelancer.com nicht: Nutzungsbedingungen)", "soGehts": "Auftrag öffnen, Gebot mit kurzem Text abgeben (kostenloses Konto).", "linkPruefen": true },
+          { "titel": "Fiverr: Angebot „Deutsch-Nachhilfe/Korrektur“ anlegen", "link": "https://www.fiverr.com/search/gigs?query=german%20tutor", "ort": "online", "quelle": "Fiverr", "zeile": "Käufer-Anfragen sind nicht öffentlich: Preise der anderen ansehen, eigenes Gig anlegen", "soGehts": "Auf Fiverr suchen Käufer selbst – eigenes Gig (z. B. „Deutsch-Konversation 30 Min.“) mit Preis anlegen." },
+          { "titel": "Kleinanzeigen: Gesuche „Deutsch Nachhilfe“", "link": "https://www.kleinanzeigen.de/s-anzeige:gesuche/deutsch-nachhilfe/k0", "ort": "online", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, deutschlandweit – Ort in der Suche auf Döbeln stellen", "soGehts": "Gesuch öffnen, über Kleinanzeigen-Nachricht melden (Vorlage unten).", "linkPruefen": true },
+          { "titel": "Reddit r/German: neueste Fragen nach Tutor/Korrektur", "link": "https://www.reddit.com/r/German/search/?q=tutor%20OR%20proofread&restrict_sr=1&sort=new", "ort": "online", "quelle": "Reddit", "zeile": "selbst schauen – der Radar liest Reddit nicht (robots.txt verbietet es)", "soGehts": "Beitrag öffnen, freundlich antworten: wer du bist, online per Video, Kennenlernstunde." }
+        ]
+      },
+      "suchen": ["Sprachpaten gesucht Döbeln OR Mittelsachsen OR Leipzig", "Deutschkurs Ehrenamtliche gesucht Sachsen"],
+      "faehigkeitWoerter": ["deutschlehr|deutschkurs|deutschunterricht|deutsch unterricht|deutsch als fremdsprache|deutsch als zweitsprache|deutschnachhilfe|nachhilfe deutsch|deutsch-nachhilfe|lehrkraft deutsch|lehrkraft für deutsch|dozent deutsch|dozentin deutsch|lehrer deutsch", "daf|daz", "integrationskurs|integrationskurse|berufssprachkurs|sprachkurs|sprachkurse|sprachlehr|sprachpate|sprachpaten|sprachcafe|sprachcafé", "german teacher|german tutor|teach german|german language"],
+      "gesuchtWoerter": ["gesucht|=sucht|=suchen|bewerben|bewerbung|verstärkung|verstaerkung|mitmachen|ehrenamtliche|freiwillige|lehrkräftemangel|lehrkraeftemangel|stellen"],
+      "remoteWoerter": ["homeoffice|home office|home-office", "remote", "online", "von zu hause|von zuhause", "videounterricht|per video|zoom"],
+      "_remoteWoerter": "Nur Wörter, die wirklich „von zu Hause“ heißen (Honorar/freiberuflich heißt nicht online).",
+      "nichtWoerter": ["außendienst|aussendienst", "vertrieb", "callcenter|call center|kundenservice|customer support|customer service", "provision", "fahrer", "lager", "pflege", "kommissionier", "verkäufer|verkaeufer|sales"],
+      "fundorte": [
+        { "titel": "italki: als Deutschlehrer (Community Tutor) bewerben", "link": "https://teach.italki.com", "ort": "online", "typ": "online", "quelle": "italki", "bewerbung": { "art": "formular", "ziel": "https://teach.italki.com" }, "zeile": "Community Tutor ohne Zertifikat möglich, Antwort in ca. 10 Werktagen", "soGehts": "Am Computer bewerben (nicht am Handy): Profil, Vorstellungsvideo, Ausweis. Preis selbst festlegen." },
+        { "titel": "Preply: Deutsch online unterrichten", "link": "https://preply.com/en/job/21798", "ort": "online", "typ": "online", "quelle": "Preply", "zeile": "keine formalen Voraussetzungen, Freischaltung in ca. 3 Werktagen", "soGehts": "Profil + Vorstellungsvideo hochladen, Kalender eintragen, Preis festlegen." },
+        { "titel": "Lingoda: Lehrkraft im Online-Team (freiberuflich)", "link": "https://www.lingoda.com/english/jobs", "ort": "online", "typ": "online", "quelle": "Lingoda", "zeile": "Gruppenkurse über Zoom, ca. 5–20 Std./Woche", "soGehts": "Online-Formular ausfüllen; Lebenslauf und Unterrichtserfahrung bereithalten." },
+        { "titel": "BAMF: Zulassung als Lehrkraft für Integrationskurse", "link": "https://www.bamf.de/Zulassung-ZQ-DaF-DaZ", "ort": "deutschlandweit", "typ": "integrationskurs", "quelle": "BAMF", "zeile": "Voraussetzung u. a. Deutsch C1 und DaF/DaZ-Qualifikation", "soGehts": "Antrag beim BAMF stellen, mit dem Bescheid bei Kursträgern in Döbeln/Leipzig bewerben (VHS, Bildungsträger)." }
+      ]
+    },
+    "filme": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Filme & Serien bei Apple TV: Wunschfilme, Angebote (3,99 €), neue Filme, 80er/Kult, Rick and Morty/Star Trek, Disney – mit Tiefstpreis. Die Listen stehen in filme.json. Seite: <data>/filme.json."
+    },
+    "filmkatalog": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Alle Filme für 3,99 € und alle Staffeln für 4,99 € je Genre (Xander 28.11.2026). Katalog aus allen Apple-Charts je Genre (dieselben Adressen wie „filme“, im Lauf gemerkt) + reihum frische Preise per iTunes-Lookup; jede gefundene Box kommt in die Box-Liste von „filme“. Grenzen und Budgets: scan/module/filmkatalog.mjs (KATALOG), hier änderbar. Seite: <data>/filmkatalog.json."
+    },
+    "musikstore": {
+      "aktiv": true,
+      "intervallStunden": 6,
+      "_hinweis": "Musik im iTunes Store (Xander 28.11.2026): Alben bis 4,99 € und Songs für 0,69 € deiner Künstler (Heavy Metal, Synthpop …), Liste in musik.json. Je Lauf einige Künstler reihum (Alben + bekannteste Songs per Lookup), Künstler-Nummer einmal per Suche. Seite: <data>/musikstore.json."
+    },
+    "auftraege": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Nebenverdienst (Xander 16.11.2026): Gesuche, bei denen Xander allein helfen und etwas verdienen kann – Unterricht geben (Klavier, Keyboard, Gitarre, Synthesizer/Synthese, Sounddesign, Musikproduktion; vor Ort um Döbeln oder online), KI & Apps (App, Website, Automatisierung, KI-Lösung für Private und Firmen) und Bild & Video (Bildbearbeitung, Videoschnitt, Musik für Videos). KEINE Stellen der Arbeitsagentur. Jede Quelle wird nur gelesen, wenn ihre robots.txt es erlaubt (scan/lib/robots.mjs); sonst und für Plattformen ohne offenen Zugang stehen fertige Suchen in suchLinks.",
+      "maxAlterTage": 21,
+      "maxEintraege": 19,
+      "_maxEintraege": "19 Gesuche + 21 fertige Suchen = 40 – der Radar behält je Bereich höchstens 40 Einträge (scan/main.mjs); bei 30 fielen im Lauf 43826682078 8 Suchen (Bild & Video, Fiverr, service.bund.de) weg.",
+      "mindestPasst": 45,
+      "vorOrtKm": 80,
+      "robotsPruefen": true,
+      "agbVerbot": [
+        {"host": "freelancer.com", "grund": "Nutzungsbedingungen von Freelancer.com verbieten Robots/Scraper und das Sammeln von Projekten – ausdrücklich auch über die API – ohne schriftliche Erlaubnis", "stand": "User Agreement vom 05.06.2025"}
+      ],
+      "_agbVerbot": "Prüfer 16.11.2026 (Befund 1): Xanders Regel „nur Quellen, deren Nutzungsbedingungen/robots.txt automatisches Lesen erlauben“. Eine robots.txt, die /api/ nicht sperrt, reicht nicht, wenn die AGB es verbieten. Quellen dieser Hosts werden NIE abgerufen (auch nicht die robots.txt) – dafür fertige Suchen in suchLinks. Nur eine Quelle mit \"erlaubnis\": true (offizielle Developer-App mit schriftlicher Erlaubnis) würde wieder gelesen.",
+      "pushMindestPasst": 70,
+      "pushNahKm": 60,
+      "pushMindestEuro": 100,
+      "pushMindestEuroStunde": 15,
+      "_push": "Push (sofort) nur für neue (höchstens 2 Tage alte), gut passende (passt ≥ pushMindestPasst), allein machbare Treffer ohne Warnung: vor Ort bis pushNahKm – oder online mit genannter Vergütung ab pushMindestEuro (Budget) bzw. pushMindestEuroStunde (Stundensatz), grob in Euro. Höchstens maxSofortProTag (3) Pushes am Tag für alle Bereiche zusammen.",
+      "quellen": [
+        {"art": "freelancer", "name": "Freelancer KI & Apps", "feld": "ki", "jobs": [44, 59, 1031, 1977, 2917, 3381, 17, "Artificial Intelligence", "AI Development", "Machine Learning (ML)", "ChatGPT", "iPhone", "Progressive Web Apps"], "limit": 100},
+        {"art": "freelancer", "name": "Freelancer Bild & Video", "feld": "bildvideo", "jobs": [688, 204, 999, 676, 1673, 52, 693, 28, "Music Production", "Sound Design", "Music"], "limit": 100},
+        {"art": "freelancer", "name": "Freelancer Unterricht", "feld": "unterricht", "jobs": [3501, 109, "Music Production", "Music", "Piano", "Guitar", "Sound Design", "Music Lessons"], "limit": 100},
+        {"art": "rss", "name": "Hacker News: Seeking freelancer", "url": "https://hnrss.org/whoishiring/freelance", "nurMit": ["seeking freelancer"], "feld": "ki"},
+        {"art": "rss", "name": "service.bund.de Ausschreibungen", "url": "https://www.service.bund.de/Content/Globals/Functions/RSSFeed/RSSGenerator_Ausschreibungen.xml", "ausschreibung": true}
+      ],
+      "_quellen": "freelancer: AUS seit der Prüfung 16.11.2026 – Nutzungsbedingungen verbieten es (agbVerbot); die drei Quellen bleiben nur stehen, damit sie mit \"erlaubnis\": true (registrierte App mit Erlaubnis) wieder liefen. Öffentliche Projekt-API (JSON, ohne Konto; Roh-Lauf 14.11.2026 aus GitHub: 200). jobs = Fähigkeits-IDs (aus echten Antworten: 44 Mobile App Development, 59 Android, 1031 Web Development, 1977 Automation, 2917 AI Chatbot, 3381 Workflow Automation, 17 Website Design, 688 Video Editing, 204 Photo Editing, 999 Image Processing, 676 Video Production, 1673 Video Post-editing, 52 Video Services, 693 Audio Production, 28 Audio Services, 3501 Tutoring, 109 Education & Tutoring) oder Namen (einmal im Monat über /projects/0.1/jobs/ aufgelöst). rss: hnrss.org = öffentlicher RSS-Dienst für Hacker News (Monats-Thread „Freelancer? Seeking freelancer?“, nur „SEEKING FREELANCER“); service.bund.de: Ausschreibungs-Feed, nur Orte bis vorOrtKm, nie „allein machbar“. Reddit NICHT automatisch: robots.txt verbietet alles (nur Such-Link).",
+      "unterrichtWoerter": ["unterricht|=lesson|=lessons|=lehrer|lehrerin|lehrkraft|teacher|=tutor|tutoring|=coach|coaching|mentor|=kurs|=course|teach me|beibringen|nachhilfe|privatstunde|einzelunterricht|instructor|=learn|=lernen|möchte lernen|want to learn|looking to learn"],
+      "lernWoerter": ["teach me|can teach me|want to learn|looking to learn|need a tutor|need a teacher|looking for a tutor|looking for a teacher|private lessons|music lessons|piano lessons|guitar lessons|keyboard lessons|synth lessons|möchte lernen|möchte gern lernen|lehrer gesucht|lehrerin gesucht|unterricht gesucht|suche lehrer|suche lehrerin|suche unterricht|suche nachhilfe|nachhilfe gesucht|wer bringt mir|wer kann mir"],
+      "unterrichtTags": ["music lessons|piano lessons|guitar lessons|=tutoring|education & tutoring"],
+      "_unterrichtTags": "Fähigkeiten der Plattform, die ausdrücklich Unterricht meinen; andere Fähigkeiten (z. B. „eLearning“, „Sound Design“) machen kein Unterrichts-Gesuch (echter Lauf 16.11.2026).",
+      "wenigEuro": 30,
+      "wenigEuroStunde": 10,
+      "_wenig": "Genannte Vergütung unter wenigEuro (Festpreis) bzw. wenigEuroStunde (pro Stunde): passt − 20 und Grund „kaum Geld“ (Xander will nebenbei etwas verdienen).",
+      "musikWoerter": ["klavier|=piano|keyboard|gitarre|guitar|=synth|synthesizer|synthese|sound design|sounddesign|musikproduktion|music production|produce music|ableton|fl studio|logic pro|cubase|bitwig|=mixing|mastering|music theory|musiktheorie|harmonielehre|songwriting|beatmaking|=daw|eurorack|modularsynth"],
+      "kiWoerter": ["=ki|=ai|künstliche intelligenz|artificial intelligence|chatgpt|=gpt|openai|=llm|chatbot|=bot|workflow automation|process automation|business automation|marketing automation|ai automation|automation workflow|automation tool|automate my|automate our|automate the|automatisierung|automatisieren|=n8n|zapier|make.com|machine learning", "=app|=apps|application|anwendung|website|webseite|homepage|web app|webapp|=pwa|android|=ios|iphone|flutter|react|javascript|typescript|=api|dashboard|=tool|plugin|python script|software"],
+      "bildvideoWoerter": ["video|videoschnitt|reels|tiktok|youtube|=shorts|premiere pro|davinci|capcut|final cut|after effects|motion graphics|animation|untertitel|subtitles", "=foto|=fotos|=photo|=photos|bildbearbeitung|photo editing|image editing|=image|=images|retusche|retouch|photoshop|thumbnail|lightroom|freistellen|background removal", "background music|hintergrundmusik|=jingle|soundtrack|sound effects|=sfx|podcast"],
+      "staerkeWoerter": {
+        "Musik/Synthese": ["synth|synthesizer|sound design|sounddesign|ableton|music production|musikproduktion|=mixing|mastering|klavier|=piano|keyboard|gitarre|guitar|=beat|=beats|=jingle|soundtrack|hintergrundmusik|background music"],
+        "Web-App": ["web app|webapp|=pwa|javascript|typescript|html|=css|react|=vue|svelte|landing page|website|webseite|homepage|dashboard|=app|=apps"],
+        "KI-Werkzeuge": ["=ki|=ai|chatgpt|=gpt|openai|=llm|chatbot|automation|automatisierung|=n8n|zapier|make.com|prompt|ai agent|ki-agent"],
+        "Bild": ["photoshop|bildbearbeitung|photo editing|image editing|retusche|retouch|thumbnail|freistellen|background removal"],
+        "Video": ["video editing|videoschnitt|reels|tiktok|youtube|=shorts|davinci|premiere pro|capcut|final cut|untertitel|subtitles"]
+      },
+      "deutschWoerter": ["deutsch|german|deutschland|germany"],
+      "schwachWoerter": ["blockchain|crypto|krypto|=nft|solidity|web3|smart contract", "=sap|salesforce|dynamics 365|oracle", "=.net|asp.net|=java|spring boot|objective-c", "unity|unreal|game engine|godot", "embedded|firmware|=plc|autocad|revit|solidworks|3d modeling|3d modelling|=3d", "trading bot|forex|=mt4|=mt5|metatrader"],
+      "grossWoerter": ["marketplace|platform like|plattform wie|clone of|=saas|full stack|full-stack|enterprise|long term|long-term|ongoing|full time|full-time|vollzeit|40 hours|team of|multiple developers|several developers|ios and android|android and ios|backend and frontend|frontend and backend|=erp|crm system"],
+      "kleinWoerter": ["small|quick|simple|kleine|kleines|=fix|bug fix|one video|1 video|=logo|thumbnail|30 sec|60 sec|short video|few photos|ein paar fotos|wenige fotos"],
+      "teamWoerter": ["agency only|agentur gesucht|team gesucht|need a team|development team|entwicklerteam|full-time employee|festanstellung|on-site in|vor ort in unserem büro"],
+      "nichtWoerter": ["data entry|virtual assistant|lead generation|cold call|=sales|vertrieb|telemarketing|backlink|=essay|homework|hausaufgabe|assignment|thesis|dissertation|exam help|=quiz|academic writing", "gambling|casino|=betting|adult content|adult website|adults only|onlyfans|=nsfw|=dating|=porn|buy followers|followers kaufen|likes kaufen", "translation|übersetzung|transcription|copywriting|article writing|content writing|blog writing|ghostwriting|proofreading", "seeking work", "in front of the camera|on camera|on-camera|=ugc|ugc creator|physically|geotagged|instagram manager|grow my followers|social media manager|photographer and videographer|videographer to document|you are required to", "legal opinion|legal analysis|legal research|legal memo|rechtsgutachten|rechtsberatung", "videographer to shoot|shoot a music video|shoot the music video|shoot an emotional|filming on location|shoot on location|camera operator|=on-set|dreh vor ort|vor ort drehen|vor ort filmen", "my profile|my bio|profile bio|profile description|rewrite my profile|optimize my profile|profile optimization|mein profil", "telugu language|lyrics in telugu|songs in telugu|lyric sheet in telugu|voiceover in telugu|voice over in telugu|telugu voiceover|native telugu|fluent in telugu|telugu speaker|telugu speaking|tamil language|lyrics in tamil|songs in tamil|lyric sheet in tamil|voiceover in tamil|voice over in tamil|tamil voiceover|native tamil|fluent in tamil|tamil speaker|tamil speaking|hindi language|lyrics in hindi|songs in hindi|lyric sheet in hindi|voiceover in hindi|voice over in hindi|hindi voiceover|native hindi|fluent in hindi|hindi speaker|hindi speaking|urdu language|lyrics in urdu|songs in urdu|lyric sheet in urdu|voiceover in urdu|voice over in urdu|urdu voiceover|native urdu|fluent in urdu|urdu speaker|urdu speaking|malayalam language|lyrics in malayalam|songs in malayalam|lyric sheet in malayalam|voiceover in malayalam|voice over in malayalam|malayalam voiceover|native malayalam|fluent in malayalam|malayalam speaker|malayalam speaking|kannada language|lyrics in kannada|songs in kannada|lyric sheet in kannada|voiceover in kannada|voice over in kannada|kannada voiceover|native kannada|fluent in kannada|kannada speaker|kannada speaking|bengali language|lyrics in bengali|songs in bengali|lyric sheet in bengali|voiceover in bengali|voice over in bengali|bengali voiceover|native bengali|fluent in bengali|bengali speaker|bengali speaking|punjabi language|lyrics in punjabi|songs in punjabi|lyric sheet in punjabi|voiceover in punjabi|voice over in punjabi|punjabi voiceover|native punjabi|fluent in punjabi|punjabi speaker|punjabi speaking|marathi language|lyrics in marathi|songs in marathi|lyric sheet in marathi|voiceover in marathi|voice over in marathi|marathi voiceover|native marathi|fluent in marathi|marathi speaker|marathi speaking|gujarati language|lyrics in gujarati|songs in gujarati|lyric sheet in gujarati|voiceover in gujarati|voice over in gujarati|gujarati voiceover|native gujarati|fluent in gujarati|gujarati speaker|gujarati speaking|tagalog language|lyrics in tagalog|songs in tagalog|lyric sheet in tagalog|voiceover in tagalog|voice over in tagalog|tagalog voiceover|native tagalog|fluent in tagalog|tagalog speaker|tagalog speaking|swahili language|lyrics in swahili|songs in swahili|lyric sheet in swahili|voiceover in swahili|voice over in swahili|swahili voiceover|native swahili|fluent in swahili|swahili speaker|swahili speaking|amharic language|lyrics in amharic|songs in amharic|lyric sheet in amharic|voiceover in amharic|voice over in amharic|amharic voiceover|native amharic|fluent in amharic|amharic speaker|amharic speaking|arabic language|lyrics in arabic|songs in arabic|lyric sheet in arabic|voiceover in arabic|voice over in arabic|arabic voiceover|native arabic|fluent in arabic|arabic speaker|arabic speaking|turkish language|lyrics in turkish|songs in turkish|lyric sheet in turkish|voiceover in turkish|voice over in turkish|turkish voiceover|native turkish|fluent in turkish|turkish speaker|turkish speaking|russian language|lyrics in russian|songs in russian|lyric sheet in russian|voiceover in russian|voice over in russian|russian voiceover|native russian|fluent in russian|russian speaker|russian speaking|spanish language|lyrics in spanish|songs in spanish|lyric sheet in spanish|voiceover in spanish|voice over in spanish|spanish voiceover|native spanish|fluent in spanish|spanish speaker|spanish speaking|portuguese language|lyrics in portuguese|songs in portuguese|lyric sheet in portuguese|voiceover in portuguese|voice over in portuguese|portuguese voiceover|native portuguese|fluent in portuguese|portuguese speaker|portuguese speaking|french language|lyrics in french|songs in french|lyric sheet in french|voiceover in french|voice over in french|french voiceover|native french|fluent in french|french speaker|french speaking|italian language|lyrics in italian|songs in italian|lyric sheet in italian|voiceover in italian|voice over in italian|italian voiceover|native italian|fluent in italian|italian speaker|italian speaking|polish language|lyrics in polish|songs in polish|lyric sheet in polish|voiceover in polish|voice over in polish|polish voiceover|native polish|fluent in polish|polish speaker|polish speaking|chinese language|lyrics in chinese|songs in chinese|lyric sheet in chinese|voiceover in chinese|voice over in chinese|chinese voiceover|native chinese|fluent in chinese|chinese speaker|chinese speaking|japanese language|lyrics in japanese|songs in japanese|lyric sheet in japanese|voiceover in japanese|voice over in japanese|japanese voiceover|native japanese|fluent in japanese|japanese speaker|japanese speaking|korean language|lyrics in korean|songs in korean|lyric sheet in korean|voiceover in korean|voice over in korean|korean voiceover|native korean|fluent in korean|korean speaker|korean speaking"],
+      "_nichtWoerter": "Übersetzen/Korrektur stehen im Bereich Deutschunterricht (unterricht.gesuche). „seeking work“ = jemand bietet sich selbst an (Hacker-News-Thread). Vor-Ort-Arbeit woanders (Kamera-Auftritt, „physically“, Fotograf und Videograf für ein Ereignis), Social-Media-Betreuung und Hausaufgaben („you are required to“) passen nicht (echter Lauf 16.11.2026). Prüfer 16.11.2026: Rechtsgutachten, Dreh vor Ort (Videograf), Profil-/Bio-Texte und Lieder/Texte/Sprachaufnahmen in Sprachen, die Xander nicht spricht („Telugu-language“, „lyrics in Hindi“, „native Spanish“ – das bloße Sprachwort reicht nicht: einen Hindi-Musikvideo-Schnitt kann er machen), ebenso. „automation“ allein zählt nicht als KI (Mix-Automation in Musik-Aufträgen) – nur „workflow automation“ u. ä.",
+      "betrugWoerter": ["vorkasse|vorab zahlen|vorab überweisen|upfront payment|pay upfront|pay a fee|registration fee|anmeldegebühr|schutzgebühr|bearbeitungsgebühr|training fee|for the training materials|pay for the training|pay for training|pay for the starter kit|starter kit fee|before we start you must pay|gebühr für die schulung|schulungsgebühr", "paketagent|paket-agent|pakete annehmen|pakete weiterleiten|reshipping|reshipper|package forwarding", "=scheck|=schecks|=cheque|=cheques|check payment|zahlung per scheck|mail you a check|send you a check|mail you a cheque|send you a cheque|deposit the check|deposit a check|cash the check|check to buy|cheque to buy|scheck einlösen|scheck einreichen", "western union|moneygram|gift card|geschenkkarte|gutscheinkarte|paysafecard|itunes card", "finanzagent|money mule|geld weiterleiten|bankkonto eröffnen|konto eröffnen|video-ident|videoident|postident|forward the money|forward the funds|receive funds|receive payments into your|receive money into your|zahlungen empfangen und weiterleiten|überweisungen weiterleiten", "app tester bezahlt|bewertungen schreiben|5 sterne bewertung|fake review"],
+      "warnWoerter": ["contact me on whatsapp|contact me on telegram|message me on telegram|whatsapp only|telegram only|text me on|nur per whatsapp|kontakt per whatsapp|schreib mir auf whatsapp|kontakt nur per|außerhalb der plattform|outside the platform|outside of the platform|off-platform|off platform", "contact me via whatsapp|contact me via telegram|contact me via signal|contact me via skype|contact me via discord|contact me via wechat|contact me via email|contact me via e-mail|contact me via gmail|contact me through whatsapp|contact me through telegram|contact me through signal|contact me through skype|contact me through discord|contact me through wechat|contact me through email|contact me through e-mail|contact me through gmail|contact me at whatsapp|contact me at telegram|contact me at signal|contact me at skype|contact me at discord|contact me at wechat|contact me at email|contact me at e-mail|contact me at gmail|message me on whatsapp|message me on telegram|message me on signal|message me on skype|message me on discord|message me on wechat|message me on email|message me on e-mail|message me on gmail|message me via whatsapp|message me via telegram|message me via signal|message me via skype|message me via discord|message me via wechat|message me via email|message me via e-mail|message me via gmail|reach me on whatsapp|reach me on telegram|reach me on signal|reach me on skype|reach me on discord|reach me on wechat|reach me on email|reach me on e-mail|reach me on gmail|reach me via whatsapp|reach me via telegram|reach me via signal|reach me via skype|reach me via discord|reach me via wechat|reach me via email|reach me via e-mail|reach me via gmail|reach out on whatsapp|reach out on telegram|reach out on signal|reach out on skype|reach out on discord|reach out on wechat|reach out on email|reach out on e-mail|reach out on gmail|reach out via whatsapp|reach out via telegram|reach out via signal|reach out via skype|reach out via discord|reach out via wechat|reach out via email|reach out via e-mail|reach out via gmail|text me via whatsapp|text me via telegram|text me via signal|text me via skype|text me via discord|text me via wechat|text me via email|text me via e-mail|text me via gmail|text me on whatsapp|text me on telegram|text me on signal|text me on skype|text me on discord|text me on wechat|text me on email|text me on e-mail|text me on gmail|dm me on whatsapp|dm me on telegram|dm me on signal|dm me on skype|dm me on discord|dm me on wechat|dm me on email|dm me on e-mail|dm me on gmail|ping me on whatsapp|ping me on telegram|ping me on signal|ping me on skype|ping me on discord|ping me on wechat|ping me on email|ping me on e-mail|ping me on gmail|write me on whatsapp|write me on telegram|write me on signal|write me on skype|write me on discord|write me on wechat|write me on email|write me on e-mail|write me on gmail|talk on whatsapp|talk on telegram|talk on signal|talk on skype|talk on discord|talk on wechat|talk on email|talk on e-mail|talk on gmail|chat on whatsapp|chat on telegram|chat on signal|chat on skype|chat on discord|chat on wechat|chat on email|chat on e-mail|chat on gmail|melde dich bei whatsapp|melde dich bei telegram|melde dich bei signal|melde dich bei skype|melde dich bei discord|melde dich bei wechat|melde dich bei email|melde dich bei e-mail|melde dich bei gmail|melde dich per whatsapp|melde dich per telegram|melde dich per signal|melde dich per skype|melde dich per discord|melde dich per wechat|melde dich per email|melde dich per e-mail|melde dich per gmail|melde dich über whatsapp|melde dich über telegram|melde dich über signal|melde dich über skype|melde dich über discord|melde dich über wechat|melde dich über email|melde dich über e-mail|melde dich über gmail|melde dich auf whatsapp|melde dich auf telegram|melde dich auf signal|melde dich auf skype|melde dich auf discord|melde dich auf wechat|melde dich auf email|melde dich auf e-mail|melde dich auf gmail|schreib mir bei whatsapp|schreib mir bei telegram|schreib mir bei signal|schreib mir bei skype|schreib mir bei discord|schreib mir bei wechat|schreib mir bei email|schreib mir bei e-mail|schreib mir bei gmail|schreib mir über whatsapp|schreib mir über telegram|schreib mir über signal|schreib mir über skype|schreib mir über discord|schreib mir über wechat|schreib mir über email|schreib mir über e-mail|schreib mir über gmail|schreib mir per whatsapp|schreib mir per telegram|schreib mir per signal|schreib mir per skype|schreib mir per discord|schreib mir per wechat|schreib mir per email|schreib mir per e-mail|schreib mir per gmail|schreib mir auf whatsapp|schreib mir auf telegram|schreib mir auf signal|schreib mir auf skype|schreib mir auf discord|schreib mir auf wechat|schreib mir auf email|schreib mir auf e-mail|schreib mir auf gmail|kontaktiere mich über whatsapp|kontaktiere mich über telegram|kontaktiere mich über signal|kontaktiere mich über skype|kontaktiere mich über discord|kontaktiere mich über wechat|kontaktiere mich über email|kontaktiere mich über e-mail|kontaktiere mich über gmail|kontaktiere mich per whatsapp|kontaktiere mich per telegram|kontaktiere mich per signal|kontaktiere mich per skype|kontaktiere mich per discord|kontaktiere mich per wechat|kontaktiere mich per email|kontaktiere mich per e-mail|kontaktiere mich per gmail|kontakt über whatsapp|kontakt über telegram|kontakt über signal|kontakt über skype|kontakt über discord|kontakt über wechat|kontakt über email|kontakt über e-mail|kontakt über gmail|erreichbar über whatsapp|erreichbar über telegram|erreichbar über signal|erreichbar über skype|erreichbar über discord|erreichbar über wechat|erreichbar über email|erreichbar über e-mail|erreichbar über gmail|erreichbar per whatsapp|erreichbar per telegram|erreichbar per signal|erreichbar per skype|erreichbar per discord|erreichbar per wechat|erreichbar per email|erreichbar per e-mail|erreichbar per gmail|add me on|whatsapp me|telegram me|my whatsapp|my telegram|whatsapp number|telegram handle|telegram username|meine whatsapp|mein telegram|gmail.com", "unpaid test|free test|free sample|kostenlose probe|probearbeit unbezahlt|unbezahlte probe"],
+      "_betrug": "betrugWoerter: Treffer fliegt raus (Vorkasse/Gebühr für Schulung oder Material, Paketagent, Scheck/„mail you a check“, Gutscheinkarten, Finanzagent/Geld annehmen und weiterleiten, gekaufte Bewertungen; Freelancer „requires_upfront_funding“). warnWoerter: Treffer bleibt, mit Warnung auf der Karte und ohne Push – auch jede Bitte, sich über WhatsApp/Telegram o. Ä. zu melden („contact me via“, „add me on“, „melde dich bei“ – nicht das bloße Wort, ein WhatsApp-Chatbot ist ein echter Auftrag; Prüfer 16.11.2026). Die Warnung nennt das gefundene Wort.",
+      "suchLinks": [
+        {"feld": "unterricht", "titel": "Kleinanzeigen: Gesuche „Klavierunterricht“ um Döbeln", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Klavierunterricht&categoryId=&locationStr=04720+D%C3%B6beln&locationId=&radius=50&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "Döbeln", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, 50 km um Döbeln, neueste zuerst", "soGehts": "Gesuch öffnen, über Kleinanzeigen antworten: wer du bist, wo (Döbeln oder online), Preis pro Stunde, kostenlose Probestunde."},
+        {"feld": "unterricht", "titel": "Kleinanzeigen: Gesuche „Gitarrenunterricht“ um Döbeln", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Gitarrenunterricht&categoryId=&locationStr=04720+D%C3%B6beln&locationId=&radius=50&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "Döbeln", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, 50 km um Döbeln", "soGehts": "Gesuch öffnen, kurz antworten: Stil (Pop, Rock, Akkorde), wo, Preis, Probestunde."},
+        {"feld": "unterricht", "titel": "Kleinanzeigen: Gesuche „Keyboard Unterricht“ um Döbeln", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Keyboard+Unterricht&categoryId=&locationStr=04720+D%C3%B6beln&locationId=&radius=50&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "Döbeln", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, 50 km um Döbeln", "soGehts": "Gesuch öffnen, kurz antworten: Keyboard/Klavier nach Gehör und Noten, wo, Preis."},
+        {"feld": "unterricht", "titel": "Kleinanzeigen: Gesuche „Musikunterricht“ um Döbeln", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Musikunterricht&categoryId=&locationStr=04720+D%C3%B6beln&locationId=&radius=50&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "Döbeln", "quelle": "Kleinanzeigen", "zeile": "alle Instrumente, 50 km um Döbeln", "soGehts": "Gesuch öffnen, antworten, was du anbietest (Klavier, Keyboard, Gitarre, Synthesizer, Musikproduktion)."},
+        {"feld": "unterricht", "titel": "Upwork: Aufträge „music production lessons“", "link": "https://www.upwork.com/nx/search/jobs/?q=music%20production%20lessons&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "online, neueste zuerst (Upwork hat keinen Feed mehr)", "soGehts": "Auftrag öffnen, mit kurzem Text bewerben (Profil kostenlos, Bewerbungen kosten „Connects“)."},
+        {"feld": "unterricht", "titel": "Freelancer: Aufträge „music lessons“", "link": "https://www.freelancer.com/search/projects?q=music%20lessons", "ort": "online", "quelle": "Freelancer", "zeile": "online: Klavier, Gitarre, Musikproduktion (Freelancer erlaubt kein automatisches Lesen)", "soGehts": "Auftrag öffnen, Gebot mit Probestunde und Preis pro Stunde abgeben (kostenloses Konto)."},
+        {"feld": "unterricht", "titel": "Upwork: Aufträge „synthesizer / sound design“", "link": "https://www.upwork.com/nx/search/jobs/?q=synthesizer%20sound%20design&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "online: Synthese, Sounddesign, Presets", "soGehts": "Auftrag öffnen, 1–2 Klangbeispiele verlinken, Preis nennen."},
+        {"feld": "unterricht", "titel": "Reddit r/synthesizers: Fragen nach Lehrer/Unterricht", "link": "https://www.reddit.com/r/synthesizers/search/?q=lessons%20OR%20teacher&restrict_sr=1&sort=new", "ort": "online", "quelle": "Reddit", "zeile": "Reddit verbietet automatisches Lesen (robots.txt) – hier selbst schauen", "soGehts": "Beitrag öffnen, freundlich antworten: Online-Stunde per Video, Kennenlernstunde."},
+        {"feld": "ki", "titel": "Kleinanzeigen: Gesuche „App programmieren“", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=App+programmieren&categoryId=&locationStr=&locationId=&radius=0&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "online", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, deutschlandweit (geht auch online)", "soGehts": "Gesuch öffnen, kurz antworten: was du baust (Web-App, läuft auf jedem Handy), bis wann, Festpreis."},
+        {"feld": "ki", "titel": "Kleinanzeigen: Gesuche „Webseite erstellen“ um Döbeln", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Webseite+erstellen&categoryId=&locationStr=04720+D%C3%B6beln&locationId=&radius=100&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "Döbeln", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, 100 km um Döbeln", "soGehts": "Gesuch öffnen, Beispiel-Seite verlinken, Festpreis und Dauer nennen."},
+        {"feld": "ki", "titel": "Kleinanzeigen: Gesuche „KI“ / „ChatGPT“", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=KI+ChatGPT&categoryId=&locationStr=&locationId=&radius=0&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "online", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, deutschlandweit", "soGehts": "Gesuch öffnen, kurz antworten: welche KI-Lösung du baust, Preis, Probe."},
+        {"feld": "ki", "titel": "Upwork: Aufträge „AI automation“", "link": "https://www.upwork.com/nx/search/jobs/?q=AI%20automation&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "online, neueste zuerst", "soGehts": "Auftrag öffnen, kurzer Plan in 3 Schritten, Festpreis."},
+        {"feld": "ki", "titel": "Freelancer: Aufträge „AI app“", "link": "https://www.freelancer.com/search/projects?q=AI%20app", "ort": "online", "quelle": "Freelancer", "zeile": "online: KI-Lösungen, Apps, Automatisierung (Freelancer erlaubt kein automatisches Lesen)", "soGehts": "Auftrag öffnen, Gebot: was du baust, bis wann, Festpreis (kostenloses Konto)."},
+        {"feld": "ki", "titel": "freelancermap: Projekte Leipzig/Dresden", "link": "https://www.freelancermap.de/projekte/berlin-dresden-leipzig", "ort": "Leipzig", "quelle": "freelancermap", "zeile": "IT-Projekte aus der Region (oft groß – „allein machbar“ selbst prüfen)", "soGehts": "Projekt öffnen, kurzes Profil und Tagessatz schicken."},
+        {"feld": "ki", "titel": "service.bund.de: öffentliche Ausschreibungen (App, Website, Video)", "link": "https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html", "ort": "deutschlandweit", "quelle": "service.bund.de", "zeile": "Suchwort + Ort Sachsen eingeben; kleine Aufträge von Gemeinden und Ämtern", "soGehts": "Ausschreibung öffnen, Frist und Unterlagen prüfen – formelles Angebot nötig."},
+        {"feld": "bildvideo", "titel": "Kleinanzeigen: Gesuche „Videobearbeitung“", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Videobearbeitung&categoryId=&locationStr=&locationId=&radius=0&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "online", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, deutschlandweit (geht online)", "soGehts": "Gesuch öffnen, 1–2 Beispielvideos verlinken, Pauschale nennen."},
+        {"feld": "bildvideo", "titel": "Kleinanzeigen: Gesuche „Bildbearbeitung“", "link": "https://www.kleinanzeigen.de/s-suchanfrage.html?keywords=Bildbearbeitung&categoryId=&locationStr=&locationId=&radius=0&sortingField=SORTING_DATE&adType=WANTED&posterType=&pageNum=1&action=find&maxPrice=&minPrice=", "ort": "online", "quelle": "Kleinanzeigen", "zeile": "nur Gesuche, deutschlandweit (geht online)", "soGehts": "Gesuch öffnen, vorher/nachher-Beispiel zeigen, Preis pro Bild."},
+        {"feld": "bildvideo", "titel": "Upwork: Aufträge „video editing German“", "link": "https://www.upwork.com/nx/search/jobs/?q=video%20editing%20german&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "online, deutschsprachige Videos", "soGehts": "Auftrag öffnen, Beispiel verlinken, Preis pro Video."},
+        {"feld": "bildvideo", "titel": "Upwork: Aufträge „background music for video“", "link": "https://www.upwork.com/nx/search/jobs/?q=background%20music%20for%20video&sort=recency", "ort": "online", "quelle": "Upwork", "zeile": "Musik für Videos, Spiele, Podcasts", "soGehts": "Auftrag öffnen, Hörprobe verlinken, Preis pro Minute Musik."},
+        {"feld": "bildvideo", "titel": "Freelancer: Aufträge „video editing“", "link": "https://www.freelancer.com/search/projects?q=video%20editing", "ort": "online", "quelle": "Freelancer", "zeile": "online: Videoschnitt, Bildbearbeitung, Musik für Videos (Freelancer erlaubt kein automatisches Lesen)", "soGehts": "Auftrag öffnen, Beispiel verlinken, Gebot mit Preis pro Video abgeben (kostenloses Konto)."},
+        {"feld": null, "titel": "Fiverr: eigenes Angebot anlegen (Käufer suchen selbst)", "link": "https://www.fiverr.com/start_selling", "ort": "online", "quelle": "Fiverr", "zeile": "Käufer-Anfragen sind nicht öffentlich – ein Angebot (z. B. „Synth-Sound für deinen Song“) wird gefunden", "soGehts": "Angebot mit festem Preis anlegen: Synth-Stunde online, KI-Bildbearbeitung, kurzes Video schneiden."}
+      ],
+      "_suchLinks": "Fertige Suchen ohne Abruf (erscheinen immer): Kleinanzeigen verbietet das Lesen der Gesuche in der robots.txt (Roh-Lauf 14.11.2026), Upwork hat keinen Feed mehr (seit 08/2024), Fiverr zeigt keine Käufer-Anfragen, Reddit verbietet in der robots.txt alles, Freelancer.com verbietet es in den Nutzungsbedingungen (agbVerbot). Kleinanzeigen-Links: Suchformular mit adType=WANTED (nur Gesuche), Ort 04720 Döbeln und Umkreis."
+    },
+    "knaller": {
+      "aktiv": true,
+      "intervallStunden": 6,
+      "_hinweis": "Wochen-Knaller (Xander 16.11.2026): je Markt die krassesten Prospekt-Angebote ab minProzent Rabatt (Staffel 20/30/40/50, Seite startet bei 30), mit Bild. Quelle: kaufDA, je Markt die Orts-Händlerseite ortsSeite (/<Ort>/<kaufdaOrt>/p-r<kaufdaId>) für orte der Reihe nach (Döbeln, dann Chemnitz, Leipzig), erst danach bundesweit /Geschaefte/<kaufda> (Hinweis „in Döbeln prüfen“). Nächste Filiale weiter als maxFilialeKm = „kein Markt in der Nähe“ (Hinweis, keine Störung). Ids aus kaufDA /Filialen/Doebeln (Roh-Lauf 43793492110). Pause 2,1 s. Prozent nur mit Vergleichspreis aus dem Prospekt (Streichpreis oder UVP, die Art steht dabei). ab-Preise als „bis zu“ (abPreise false = weglassen). Seite: <data>/knaller.json, Start-Kachel aus status.knaller.kurz. Döbeln = Aldi Nord; „Netto mit dem Scottie“ und ALDI SÜD stehen nicht in der Liste.",
+      "basis": "https://www.kaufda.de",
+      "geschaefte": "/Geschaefte/{slug}",
+      "ortsSeite": "/{ort}/{slug}/p-r{id}",
+      "orte": ["Döbeln", "Chemnitz", "Leipzig"],
+      "ort": "Döbeln",
+      "maxFilialeKm": 30,
+      "nahKm": 10,
+      "_nahKm": "Xander 16.11.2026 („nur Märkte, die wirklich in Döbeln sind“): maerkte.<id>.nah = nächste Filiale bis nahKm um Döbeln (kaufDA, sonst OpenStreetMap aus Modul filialen). nah false = Seite zeigt den Markt erst unter „weitere Märkte“, Start-Kachel zählt ihn nicht.",
+      "minProzent": 20,
+      "stufen": [20, 30, 40, 50],
+      "maxJeMarkt": 60,
+      "abPreise": true,
+      "_stichworte": "Vollständigkeit (Roh-Lauf 43818792502, 16.11.2026): die Döbelner Händlerseite zeigt nur 16 der Angebote (Aldi Nord 16 von 359). Darum je Lauf bis maxStichwortSeiten Begriffe als bundesweite Stichwortseite /Angebote/<Begriff> (die am längsten nicht gelesenen zuerst); ein Angebot zählt nur, wenn es aus demselben Prospekt wie für Döbeln stammt (Prospekt-id). Begriffe: Marken, die oft 30–50 % reduziert sind, und die Lieblingsprodukte aus schnaeppchen/watchlist.json. merkworte = dauerhafte Wünsche (immer gelesen, Erinnerung per Push am ersten Gültigkeitstag ab erinnerungStunde). merkThema = ntfy-Thema, über das die Seite die per Haken gemerkten Angebote meldet (öffentlich wie das Push-Thema, nur Angebots-ids/-titel). marktguru = Starttag je Angebot (PLZ 04720, z. B. „ab Donnerstag“), keine Preise.",
+      "stichworte": ["Crunchips", "Chipsfrisch", "Pringles", "Haribo", "Milka", "Ritter Sport", "Lindt", "Kinder", "Ferrero", "Merci", "Knoppers", "Choco Crossies", "Leckermäulchen", "Zetti", "Nimm 2", "Coca-Cola", "Pepsi", "Red Bull", "Monster Energy", "Becks", "Krombacher", "Radeberger", "Jacobs", "Tchibo", "Dallmayr", "Lavazza", "Nescafe", "Philadelphia", "Leerdammer", "Exquisa", "Müller", "Rügenwalder", "Wagner", "Iglo", "Ben Jerrys", "Magnum", "Persil", "Ariel", "Lenor", "Nivea"],
+      "maxStichwortSeiten": 20,
+      "merkworte": [],
+      "merkThema": "xander-schnaeppchen-b5cbf4442aaa9734f3-merken",
+      "erinnerungStunde": 7,
+      "erinnerungBisStunde": 12,
+      "_merkliste": "Merkliste mit Produkten (22.11.2026, Musiker: Benachrichtigung genau am Start-Tag morgens „Heute ab: …, bis …, Markt, Preis“ – nicht vorher, nicht jeden Tag): die Seite schickt neben den Haken auch gemerkte Produkte (worte: Produkt + Sorte, höchstens 12) an merkThema; der Radar liest sie wie merkworte immer als Stichwortseite, sucht sie in allen Angeboten der Döbelner Prospekte (auch ohne Rabatt) -> knaller.json merkTreffer (höchstens maxMerkTreffer). Push je Angebot einmal, nur zwischen erinnerungStunde und erinnerungBisStunde (Berlin), am Start-Tag; verpasst -> am nächsten Morgen, solange es gilt. Wort-Treffer, die vor dem Merken des Worts begannen (Uhrzeit), vergessene Produkte und Märkte ohne Filiale in der Nähe: kein Push. Treffer an Wortgrenzen („Eis“ = Stieleis/Eisriegel, nicht Rundreise/Gusseiserner).",
+      "maxMerkTreffer": 40,
+      "marktguru": { "aktiv": true, "start": "https://www.marktguru.de/", "api": "https://api.marktguru.de/api/v1/offers/search", "plz": "04720", "limit": 48 },
+      "maerkte": [
+        { "id": "aldi-nord", "name": "Aldi Nord", "kaufda": "Aldi-Nord", "kaufdaOrt": "ALDI-Nord", "kaufdaId": 43, "haendler": ["Aldi Nord"] },
+        { "id": "lidl", "name": "Lidl", "kaufda": "Lidl", "kaufdaId": 74, "haendler": ["Lidl"] },
+        { "id": "kaufland", "name": "Kaufland", "kaufda": "Kaufland", "kaufdaId": 2801, "haendler": ["Kaufland"] },
+        { "id": "netto", "name": "Netto", "kaufda": "Netto-Marken-Discount", "kaufdaId": 9, "haendler": ["Netto Marken-Discount", "Netto"] },
+        { "id": "penny", "name": "Penny", "kaufda": "Penny-Markt", "kaufdaId": 75, "haendler": ["Penny", "Penny-Markt"] },
+        { "id": "rewe", "name": "REWE", "kaufda": "REWE", "kaufdaId": 101, "haendler": ["REWE", "REWE Center", "REWE City"] },
+        { "id": "marktkauf", "name": "Marktkauf", "kaufda": "Marktkauf", "kaufdaId": 60, "haendler": ["Marktkauf"] },
+        { "id": "edeka", "name": "EDEKA", "kaufda": "Edeka", "kaufdaOrt": "EDEKA", "kaufdaId": 107, "haendler": ["EDEKA", "EDEKA Center", "E center"] }
+      ],
+      "_edeka": "EDEKA (MV6, 16.11.2026): kaufDA führt für Döbeln eine Orts-Händlerseite /Doebeln/EDEKA/p-r107 mit eigenem Döbelner Prospekt („Wir lieben Lebensmittel!“, 40 Seiten, 16.–21.11.2026) und der Filiale Rudolf-Breitscheid-Straße 2, 04720 Döbeln (Roh-Lauf 43793492110: /Filialen/Doebeln und /Doebeln) – gleiche Quelle und gleiche Regeln wie bei den anderen Märkten. Marktkauf bleibt ein eigener Markt (eigener Prospekt)."
+    },
+    "filialen": {
+      "aktiv": true,
+      "intervallStunden": 168,
+      "_hinweis": "Filial-Liste (Xander 16.11.2026: „anhand von GPS … nur die Märkte zeigen, die für diese Gegend in Frage kommen“): einmal pro Woche EINE Overpass-Abfrage (OpenStreetMap, ODbL) nach allen Filialen der Märkte aus module.knaller.maerkte in Sachsen, Thüringen, Sachsen-Anhalt und Brandenburg im Rahmen bbox -> <data>/filialen.json (je Markt [Breite, Länge, Adresse]; nächste Filiale je Markt von Döbeln). Die Seite lädt sie nur nach „Standort verwenden“ (Position bleibt auf dem Gerät) und zeigt dann nur Märkte mit Filiale bis umkreisKm (10 wie für Döbeln: mit 15 käme REWE Leisnig, 15 km, in Döbeln wieder dazu). „Netto“ ohne Zusatz (Scottie), ALDI SÜD und „to go“ zählen nicht.",
+      "overpass": "https://overpass-api.de/api/interpreter",
+      "overpassWeitere": ["https://overpass.private.coffee/api/interpreter"],
+      "nahKm": 10,
+      "umkreisKm": 10
+    },
+    "essen": {
+      "aktiv": true,
+      "intervallStunden": 3,
+      "_hinweis": "Essen (Xander 16.11.2026): Lokale um Döbeln. Liste mit Bewertungen/Quellen: vorteile/essen.json (handgepflegt). OpenStreetMap über Overpass (eine Abfrage, höchstens alle osmStunden) frischt Öffnungszeiten, Lage, neue/verschwundene Lokale und die nächste Filiale je Kette auf -> <data>/essen.json. Push nur für gemerkte Lokale an Tagen mit All-you-can-eat oder fester Tagesaktion, zwischen pushVon und pushBis Uhr: Stern auf der Seite (die Seite meldet die ids an das ntfy-Thema merkThema, öffentlich wie das Push-Thema; der Radar liest es bei jedem Lauf) und gemerkt (ids aus vorteile/essen.json oder mein-vorteil/essen.json, von Claude gepflegt).",
+      "overpass": "https://overpass-api.de/api/interpreter",
+      "osmStunden": 20,
+      "pushVon": 9,
+      "pushBis": 17,
+      "merkThema": "xander-schnaeppchen-b5cbf4442aaa9734f3-merken",
+      "gemerkt": []
+    },
+    "events": {
+      "aktiv": true,
+      "intervallStunden": 12,
+      "_hinweis": "Ausflüge & Aktionen (Xander 16.11.2026): Feste/Märkte im Umkreis (maxKm ab Döbeln, Luftlinie), Gratis-Tage, Mitmachen mit Belohnung, Produkttests (Musiktechnik). Feste Liste mit Quellen: vorteile/ausfluege.json; dazu Google-News-Suchen je Art (nachrichten). Seite: <data>/events.json (Reiter „Ausflüge“). Push nur: Gratis-Tag morgen bis pushKm, neuer seriöser Produkttest Musiktechnik.",
+      "maxKm": 60,
+      "pushKm": 60,
+      "tageZurueck": 30,
+      "maxTermine": 80,
+      "nachrichten": {
+        "fest": [
+          "Stadtfest Döbeln OR Leisnig OR Waldheim OR Hartha OR Roßwein",
+          "Stadtfest Mittweida OR Grimma OR Meißen OR Riesa OR Freiberg",
+          "Weihnachtsmarkt Döbeln OR Leisnig OR Waldheim OR Roßwein OR Hartha",
+          "\"Tag der offenen Tür\" Döbeln OR Mittweida OR Freiberg OR Leipzig OR Chemnitz",
+          "Museumsnacht OR \"lange Nacht\" Leipzig OR Dresden OR Chemnitz"
+        ],
+        "gratis": [
+          "\"Eintritt frei\" Döbeln OR Mittelsachsen",
+          "\"freier Eintritt\" Leipzig OR Chemnitz OR Dresden Museum",
+          "kostenlos Aktionstag Leipzig OR Chemnitz OR Dresden OR Döbeln"
+        ],
+        "mitmachen": [
+          "Probanden gesucht Leipzig OR Dresden OR Chemnitz Aufwandsentschädigung",
+          "Teilnehmer gesucht Studie Vergütung Leipzig OR Chemnitz OR Dresden",
+          "Mitmachaktion Döbeln OR Mittelsachsen Gutschein"
+        ],
+        "testen": [
+          "Betatester gesucht Synthesizer OR Plugin OR DAW",
+          "\"Beta-Programm\" Synthesizer OR Ableton OR Bitwig OR \"Native Instruments\"",
+          "\"Produkttester gesucht\" Kopfhörer OR Lautsprecher OR Technik",
+          "\"testen und behalten\" Technik OR Kopfhörer OR Audio"
+        ]
+      }
+    }
+  }
+}

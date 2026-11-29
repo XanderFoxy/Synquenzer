@@ -1,0 +1,10 @@
+const {open,sleep,chromium}=require('./blib.cjs');
+(async()=>{const b=await chromium.launch();const {ctx,p,errs,T}=await open(b,'www',428,926);const L=s=>console.log(s);
+ const ti=await p.evaluate(()=>{const i=S.tracks.findIndex(t=>t.kind==='synth');selectTrack(i);setEngine(i,'mk');openEditor();return i;});
+ for(let k=0;k<40;k++){await sleep(250);if(await p.evaluate(()=>!!MKUI.panelInfo()))break;}await sleep(800);
+ L(await p.evaluate(i=>{const r=[];r.push('typeof timSwap '+typeof MKUI.timSwap+', P.i '+MKUI.P.i+', t '+i);SYNQUENZER.mkSet(i,'mode',1);SYNQUENZER.mkSet(i,'t.1.f.cut',33);const g=SYNQUENZER.mkGet(i);r.push('nach mkSet: mode '+g.mode+' T2.cut '+g.t[1].f.cut+' UNDO '+UNDO.length);
+  MKUI.timSwap(i);const h=SYNQUENZER.mkGet(i);r.push('nach timSwap: T1.cut '+h.t[0].f.cut+' T2.cut '+h.t[1].f.cut+' UNDO '+UNDO.length);
+  undo();const u=SYNQUENZER.mkGet(i);r.push('nach undo: T1.cut '+u.t[0].f.cut+' T2.cut '+u.t[1].f.cut);
+  MKUI.press('tim');r.push('Timbre gewaehlt '+SYNQUENZER.mkPanel().timbre);MKUI.timInit(i);const q=SYNQUENZER.mkGet(i);r.push('timInit: T2 = INIT '+(JSON.stringify(q.t[1])===JSON.stringify(SQMK.init().t[0]))+', T1.cut '+q.t[0].f.cut);
+  return r.join('\n');},ti));
+ await b.close();})().catch(e=>{console.error('ABBRUCH',e);process.exit(1);});

@@ -1,0 +1,8 @@
+{
+ "abstand": "max |d| 3.49e-6, Abstand hoechstens -104.3 dB (27 Klaenge, DRIVE 0-127, Saege/Rechteck/Sinus + OSZ2)",
+ "hell": "Schwerpunkt in 1er-Schritten 0..127: alt monoton, neu monoton (263 -> 819 -> 1255 Hz), Abweichung neu/alt hoechstens 0.000 %; Pegel neu gegen aus hoechstens 0.04 dB",
+ "alias": "C5/32: -52.6 -> -52.6 · C5/64: -50.3 -> -50.3 · C5/96: -47.4 -> -47.4 · C5/127: -47.1 -> -47.1 · C6/32: -49.9 -> -49.9 · C6/64: -46.7 -> -46.7 · C6/96: -41.1 -> -41.1 · C6/127: -40.4 -> -40.4 dB (alt -> neu)",
+ "klick": "M-KLICK alt/neu (dB): DRIVE 0->127: 1.2/1.2, DRIVE 127->0: 0.5/0.5, DRIVE 40->100: 1.2/1.2, DRIVE 64->127: 1.1/1.1, TYP Falter->hart: 0.5/0.5, TYP hart->Falter: 0.1/0.1, TYP Falter->aus: 0.5/0.5; schlechtester alt 1.2, neu 1.2",
+ "mod": "Patch LFO1 -> VERZERRER, Seq -> DRIVE: max |d| / Abstand 7.9e-7 / -135.4 dB · 4.3e-6 / -111.2 dB",
+ "sauber": "36 Kombinationen (alle Pegel 127, Rauschen 127, Reso 127, alle Routings, DRIVE 0/64/127): NaN 0, Denormale 0, Spitze 0.45"
+}

@@ -1,0 +1,10 @@
+OK     L1 Song-Loop (Spur endet am Loop-Ende): jede Runde ab dem Vorlauf (−1, 7, 15, 23, 31)  [{"b":-1,"off":1.5,"e":10.61},{"b":7,"off":1.5,"e":16.1},{"b":15,"off":1.5,"e":26.61},{"b":15.99,"off":5.995,"e":18.61},{"b":23,"off":1.5,"e":32.1},{"b":31,"off":1.5,"e":42.61},{"b":31.99,"off":5.995,"e":34.61}]
+OK     L1: keine Runde ohne Vorlauf (Aufnahme 2,0 s an der 1)  [{"b":-1,"off":1.5,"e":10.61},{"b":7,"off":1.5,"e":16.1},{"b":15,"off":1.5,"e":26.61},{"b":15.99,"off":5.995,"e":18.61},{"b":23,"off":1.5,"e":32.1},{"b":31,"off":1.5,"e":42.61},{"b":31.99,"off":5.995,"e":34.61}]
+OK     L1: letzte Runde vor dem Rücksprung klingt bis zum Ende-Fähnchen (≈ 18,6)  [{"b":-1,"off":1.5,"e":10.61},{"b":7,"off":1.5,"e":16.1},{"b":15,"off":1.5,"e":26.61},{"b":15.99,"off":5.995,"e":18.61},{"b":23,"off":1.5,"e":32.1},{"b":31,"off":1.5,"e":42.61},{"b":31.99,"off":5.995,"e":34.61}]
+OK     L2 Song-Loop (Spur läuft über das Loop-Ende): jede Runde ab dem Vorlauf (−1, 7, 15, 23, 31), kein abgeschnittener Vorlauf  [{"b":-1,"off":1.5,"e":10.61},{"b":7,"off":1.5,"e":16.1},{"b":15,"off":1.5,"e":26.61},{"b":15.99,"off":5.995,"e":18.61},{"b":23,"off":1.5,"e":32.1},{"b":31,"off":1.5,"e":42.61},{"b":31.99,"off":5.995,"e":34.61}]
+OK     L2: keine Runde ohne Vorlauf  [{"b":-1,"off":1.5,"e":10.61},{"b":7,"off":1.5,"e":16.1},{"b":15,"off":1.5,"e":26.61},{"b":15.99,"off":5.995,"e":18.61},{"b":23,"off":1.5,"e":32.1},{"b":31,"off":1.5,"e":42.61},{"b":31.99,"off":5.995,"e":34.61}]
+OK     L3 ohne Loop: Runden −1 und 7 mit Vorlauf, keine weitere, Ende ≈ 18,6  [{"b":-1,"off":1.5,"e":10.61},{"b":7,"off":1.5,"e":16.1},{"b":15.99,"off":5.995,"e":18.61}]
+OK     S Start ab Takt 2: keine Quelle beginnt mitten im Vorlauf (nur Nachklang der Vorrunde oder ab der 1)  [{"b":-0.108,"off":5.946,"e":2.61},{"b":0,"off":2,"e":10.61}]
+OK     M Start hinter dem Loop: Runde ab Takt 4 klingt (ab 0)  [{"b":-0.108,"off":5.946,"e":2.61},{"b":0,"off":2,"e":8.1},{"b":7.99,"off":5.995,"e":10.61}]
+OK     keine Konsolenfehler  []
+adv2 neu: 9/9 OK

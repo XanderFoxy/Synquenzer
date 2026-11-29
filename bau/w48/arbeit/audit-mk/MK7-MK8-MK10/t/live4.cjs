@@ -1,0 +1,21 @@
+const {open,launch,sleep}=require('./lib.cjs');
+(async()=>{const b=await launch();const {p,errs}=await open(b,428,926);
+const r=await p.evaluate(async()=>{
+ const Q=SYNQUENZER,sl=ms=>new Promise(r=>setTimeout(r,ms));const out={};
+ ensureAudio();await sl(800);
+ const i=0,j=1;
+ Q.setEngine(i,'mk');await sl(800);Q.mkSet(i,'mode',3);await sl(300);
+ Q.setEngine(j,'va');Q.initSound(j);await sl(300);Q.mkIn(i,'e2',j,1);await sl(300);
+ const E=AU.synth[i];E.mkLed(true);
+ const A=AU.tracks[i],L=A.mkL;out.L={k:!!L.k,sameE:L.k&&L.k[0]===E,hasT:!!L.t,c:L.c.length,g:L.g&&L.g.gain.value,t:L.t&&L.t.map(g=>g.gain.value),ctx:AU.ctx.state};
+ const an=AU.ctx.createAnalyser();an.fftSize=2048;AU.tracks[j].duck.connect(an);
+ const an2=AU.ctx.createAnalyser();an2.fftSize=2048;L.g.connect(an2);
+ Q.selectTrack(j);await sl(100);Q.keyOn(57,.9,'src');await sl(600);
+ const buf=new Float32Array(2048);an.getFloatTimeDomainData(buf);let m=0;for(const x of buf)m=Math.max(m,Math.abs(x));out.duckPk=m;
+ an2.getFloatTimeDomainData(buf);m=0;for(const x of buf)m=Math.max(m,Math.abs(x));out.mergePk=m;
+ out.lv=E.mkLv&&E.mkLv.i;out.dead=E.dead;out.Esame=AU.synth[i]===E;
+ Q.selectTrack(i);await sl(100);Q.keyOn(60,.9,'car');await sl(1500);
+ out.lv2=AU.synth[i].mkLv&&AU.synth[i].mkLv.i;out.Esame2=AU.synth[i]===E;
+ out.hold=await Q.mkHold(i);
+ return out;});
+console.log(JSON.stringify(r));console.log('errs',errs.slice(0,8));await b.close();})();

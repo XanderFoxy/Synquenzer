@@ -1,0 +1,24 @@
+== vm base-4961 Lauf 1
+kern       med  159.4 min  124.0 ms/10s je Stimme 
+weich      med  172.4 min  133.8 ms/10s je Stimme  Aufschlag je Runde: Median 8.6 %, Minimum -35.9 %, Maximum 50.5 %
+hart       med  172.9 min  136.3 ms/10s je Stimme  Aufschlag je Runde: Median 7.4 %, Minimum -21.3 %, Maximum 97.9 %
+falter     med  236.6 min  179.2 ms/10s je Stimme  Aufschlag je Runde: Median 46.3 %, Minimum 0.7 %, Maximum 144.5 %
+falter127  med  232.9 min  181.6 ms/10s je Stimme  Aufschlag je Runde: Median 45.2 %, Minimum 3.3 %, Maximum 108.3 %
+== vm neu Lauf 1
+kern       med  163.6 min  129.2 ms/10s je Stimme 
+weich      med  179.0 min  134.6 ms/10s je Stimme  Aufschlag je Runde: Median 9.7 %, Minimum -37.4 %, Maximum 76.1 %
+hart       med  173.8 min  134.5 ms/10s je Stimme  Aufschlag je Runde: Median 4.8 %, Minimum -38.2 %, Maximum 98.0 %
+falter     med  179.6 min  143.6 ms/10s je Stimme  Aufschlag je Runde: Median 9.5 %, Minimum -20.4 %, Maximum 77.8 %
+falter127  med  180.9 min  138.0 ms/10s je Stimme  Aufschlag je Runde: Median 9.3 %, Minimum -21.6 %, Maximum 50.2 %
+== vm base-4961 Lauf 2
+kern       med  157.3 min  126.5 ms/10s je Stimme 
+weich      med  178.8 min  139.2 ms/10s je Stimme  Aufschlag je Runde: Median 9.2 %, Minimum -40.8 %, Maximum 52.8 %
+hart       med  181.9 min  138.9 ms/10s je Stimme  Aufschlag je Runde: Median 11.0 %, Minimum -45.2 %, Maximum 93.7 %
+falter     med  244.4 min  188.0 ms/10s je Stimme  Aufschlag je Runde: Median 54.1 %, Minimum -31.3 %, Maximum 145.0 %
+falter127  med  240.3 min  189.4 ms/10s je Stimme  Aufschlag je Runde: Median 48.3 %, Minimum -2.3 %, Maximum 108.5 %
+== vm neu Lauf 2
+kern       med  163.6 min  127.6 ms/10s je Stimme 
+weich      med  177.0 min  136.7 ms/10s je Stimme  Aufschlag je Runde: Median 8.4 %, Minimum -15.1 %, Maximum 33.6 %
+hart       med  176.9 min  139.0 ms/10s je Stimme  Aufschlag je Runde: Median 9.4 %, Minimum -21.0 %, Maximum 25.2 %
+falter     med  182.4 min  141.8 ms/10s je Stimme  Aufschlag je Runde: Median 12.2 %, Minimum -19.1 %, Maximum 49.9 %
+falter127  med  183.7 min  140.3 ms/10s je Stimme  Aufschlag je Runde: Median 13.4 %, Minimum -20.5 %, Maximum 51.2 %

@@ -1,0 +1,536 @@
+{
+  "bereich": "Kommunikation",
+  "stand": "2026-11-28",
+  "hinweis": "pruefung=websuche: Kernaussagen (Personen, Jahre, Patentnummern) wurden in diesem Lauf per Websuche gegengeprüft; einzelne Nebendetails stammen aus gesichertem Standardwissen. pruefung=fachwissen: Das Websuche-Kontingent war erschöpft; diese Einträge enthalten nur allgemein bekannte Standardfakten ohne Patentnummern und sollten vor der Veröffentlichung anhand der angegebenen Links kurz nachgeprüft werden. Patentnummern stehen nur dort, wo sie belegt sind.",
+  "eintraege": [
+    {
+      "id": "optischer_telegraf",
+      "name": "Optischer Telegraf (Flügeltelegraf)",
+      "bekannt_als": {
+        "person": "Claude Chappe",
+        "jahr": 1794,
+        "was": "Erstes funktionierendes Netz aus Signaltürmen, die mit beweglichen Holzarmen Nachrichten weitergaben"
+      },
+      "wirklich_zuerst": "Signale über weite Strecken gab es schon in der Antike mit Feuer und Rauch. Der englische Forscher Robert Hooke schlug 1684 ein System aus großen Zeichen auf Türmen vor, baute es aber nicht. Chappe und seine Brüder waren die Ersten, die ein solches Netz tatsächlich in Betrieb nahmen.",
+      "beteiligte": [
+        {"person": "Robert Hooke", "land": "England", "jahr": 1684, "rolle": "vorlaeufer", "beitrag": "Beschrieb in einem Vortrag vor der Royal Society, wie man mit großen Zeichen auf Türmen Nachrichten über weite Strecken schicken könnte."},
+        {"person": "Claude Chappe", "land": "Frankreich", "jahr": 1794, "rolle": "durchbruch", "beitrag": "Baute mit seinen Brüdern die erste Linie von Paris nach Lille. Jeder Turm beobachtete den nächsten mit dem Fernrohr und gab die Armstellung weiter."},
+        {"person": "Abraham Niclas Edelcrantz", "land": "Schweden", "jahr": 1794, "rolle": "parallel", "beitrag": "Entwickelte fast gleichzeitig einen eigenen Klappentelegrafen mit kleinen Klappen statt Armen."}
+      ],
+      "konzept_seit": "Antike (Feuer- und Rauchzeichen); technischer Vorschlag 1684",
+      "verbreitung": "Frankreich baute im Auftrag des Staates ein Netz über das ganze Land, vor allem für Regierung und Militär. Andere Länder folgten, etwa Preußen mit der Linie Berlin–Koblenz in den 1830er-Jahren. Ab Mitte des 19. Jahrhunderts löste der elektrische Telegraf die Türme ab, weil er auch nachts und bei Nebel funktionierte.",
+      "credits": "Hier stimmt die bekannte Geschichte weitgehend: Chappe hat das erste funktionierende Netz gebaut. Die Idee selbst war älter, und Edelcrantz in Schweden arbeitete parallel. Ein Patent spielte keine Rolle – es war ein Staatsprojekt.",
+      "ampel": "stimmt",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): Semaphore line", "url": "https://en.wikipedia.org/wiki/Semaphore_line"},
+        {"titel": "Wikipedia (en): Claude Chappe", "url": "https://en.wikipedia.org/wiki/Claude_Chappe"},
+        {"titel": "Wikipedia (de): Claude Chappe", "url": "https://de.wikipedia.org/wiki/Claude_Chappe"}
+      ]
+    },
+    {
+      "id": "elektrischer_telegraf",
+      "name": "Elektrischer Telegraf",
+      "bekannt_als": {
+        "person": "Samuel Morse",
+        "jahr": 1840,
+        "was": "Erfinder des elektrischen Telegrafen",
+        "patent": "US-Patent Nr. 1,647 (20. Juni 1840)"
+      },
+      "wirklich_zuerst": "Schon 1809 führte Samuel Thomas von Sömmerring in München einen elektrischen Telegrafen vor, bei dem Strom an Elektroden im Wasser Gasbläschen erzeugte. 1832 baute Paul Schilling in Sankt Petersburg einen Nadeltelegrafen, und 1833 verbanden Carl Friedrich Gauß und Wilhelm Weber in Göttingen zwei Gebäude mit einem elektromagnetischen Telegrafen. In England lief ab 1838 die erste kommerzielle Linie von Cooke und Wheatstone – Jahre bevor Morses erste Linie 1844 eröffnet wurde.",
+      "beteiligte": [
+        {"person": "Samuel Thomas von Sömmerring", "land": "Deutschland (Bayern)", "jahr": 1809, "rolle": "vorlaeufer", "beitrag": "Führte in München einen elektrochemischen Telegrafen mit vielen Drähten vor: Für jeden Buchstaben stiegen an einer eigenen Elektrode Bläschen auf. Für den Alltag war er zu umständlich."},
+        {"person": "Francis Ronalds", "land": "England", "jahr": 1816, "rolle": "vorlaeufer", "beitrag": "Baute in seinem Garten einen Telegrafen mit statischer Elektrizität und kilometerlangem Draht. Die britische Marineverwaltung sah keinen Bedarf und lehnte ihn ab."},
+        {"person": "Joseph Henry", "land": "USA", "jahr": 1831, "rolle": "vorlaeufer", "beitrag": "Baute starke Elektromagnete und zeigte, dass Strom über lange Drähte etwas auslösen kann. Morse baute auf diesem Wissen auf; Henry meldete kein Patent an."},
+        {"person": "Paul Schilling von Cannstatt", "land": "Russland (Deutsch-Balte)", "jahr": 1832, "rolle": "vorlaeufer", "beitrag": "Baute den ersten Nadeltelegrafen, bei dem Strom Magnetnadeln ausschlagen ließ, und führte ihn in Sankt Petersburg vor."},
+        {"person": "Carl Friedrich Gauß & Wilhelm Weber", "land": "Deutschland", "jahr": 1833, "rolle": "parallel", "beitrag": "Verbanden in Göttingen Physik-Institut und Sternwarte über mehr als einen Kilometer Draht und schickten Nachrichten mit einem Code aus Nadelausschlägen. Sie nutzten ihn für die Forschung, nicht als Geschäft."},
+        {"person": "William Fothergill Cooke & Charles Wheatstone", "land": "England", "jahr": 1837, "rolle": "patent", "beitrag": "Erhielten 1837 das britische Patent Nr. 7390 auf ihren Nadeltelegrafen. 1838 bauten sie an einer Eisenbahnstrecke von London aus die erste kommerzielle Telegrafenlinie der Welt."},
+        {"person": "Carl August von Steinheil", "land": "Deutschland (Bayern)", "jahr": 1838, "rolle": "verbesserer", "beitrag": "Entdeckte, dass man die Erde als Rückleitung nutzen kann – so brauchte man nur noch einen Draht statt zwei."},
+        {"person": "Samuel Morse & Alfred Vail", "land": "USA", "jahr": 1844, "rolle": "durchbruch", "beitrag": "Entwickelten ein einfaches System mit einer Leitung, einer Taste und einem Schreibgerät. 1844 ging die Linie Washington–Baltimore in Betrieb; ihr Verfahren wurde Weltstandard."}
+      ],
+      "konzept_seit": "1753 schlug ein anonymer Briefschreiber („C. M.“) in einer schottischen Zeitschrift vor, Nachrichten mit Elektrizität über Drähte zu schicken – ein Draht pro Buchstabe.",
+      "verbreitung": "Morses System setzte sich durch, weil es mit einer einzigen Leitung auskam, robust, billig und leicht zu bedienen war. Morse warb Geld vom US-Kongress für die erste Linie ein und verteidigte sein Patent hart vor Gericht. Die Nadeltelegrafen in Europa waren teurer, und auch dort übernahm man bald das Morse-Verfahren.",
+      "credits": "Morse hat den elektrischen Telegrafen nicht als Erster erfunden. Sein Verdienst ist ein besonders einfaches, praxistaugliches System, das er mit Alfred Vail und auf Grundlage von Joseph Henrys Wissen baute. Die Ehre der ersten Telegrafen gebührt Sömmerring, Schilling sowie Gauß und Weber, die der ersten kommerziellen Linie Cooke und Wheatstone.",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "VDE-Chronik: Telegrafie", "url": "https://www.vde.com/de/geschichte/chronik/telegrafie"},
+        {"titel": "Universität Göttingen: Der Telegraf von Gauß und Weber", "url": "https://www.uni-goettingen.de/en/32448.html"},
+        {"titel": "Science Museum Journal: A tale of two telegraphs (Cooke und Wheatstone)", "url": "https://journal.sciencemuseum.ac.uk/article/cooke-and-wheatstones"},
+        {"titel": "Morses Patent Nr. 1,647 (Scan, Joseph-Henry-Projekt Princeton)", "url": "https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2019/08/US1647-1.pdf"},
+        {"titel": "Wikipedia (en): Cooke and Wheatstone telegraph", "url": "https://en.wikipedia.org/wiki/Cooke_and_Wheatstone_telegraph"}
+      ]
+    },
+    {
+      "id": "morsecode",
+      "name": "Morsealphabet",
+      "bekannt_als": {
+        "person": "Samuel Morse",
+        "jahr": 1838,
+        "was": "Erfinder des Morsealphabets aus Punkten und Strichen",
+        "patent": "US-Patent Nr. 1,647 (20. Juni 1840)"
+      },
+      "wirklich_zuerst": "Morse wollte zuerst nur Zahlen senden, die man in einem Codebuch nachschlagen musste. Sein Mitarbeiter Alfred Vail erweiterte den Code nach verbreiteter Darstellung auf Buchstaben und Satzzeichen – wie groß Vails Anteil war, ist unter Historikern umstritten. Das Morsealphabet, das heute weltweit gilt, geht zum großen Teil auf den Hamburger Friedrich Clemens Gerke zurück, der den Code 1848 vereinfachte.",
+      "beteiligte": [
+        {"person": "Carl Friedrich Gauß & Wilhelm Weber", "land": "Deutschland", "jahr": 1833, "rolle": "vorlaeufer", "beitrag": "Übertrugen Buchstaben schon mit einem Code aus Nadelausschlägen nach links und rechts."},
+        {"person": "Samuel Morse", "land": "USA", "jahr": 1838, "rolle": "durchbruch", "beitrag": "Hatte die Idee, Nachrichten als kurze und lange Stromsignale zu senden, und führte das System 1838 vor."},
+        {"person": "Alfred Vail", "land": "USA", "jahr": 1838, "rolle": "parallel", "beitrag": "Baute die Geräte und arbeitete am Code mit; ihm wird oft die Erweiterung auf Buchstaben und Sonderzeichen zugeschrieben."},
+        {"person": "Friedrich Clemens Gerke", "land": "Deutschland", "jahr": 1848, "rolle": "verbesserer", "beitrag": "Vereinfachte den Code für die Linie Hamburg–Cuxhaven („Hamburger Alphabet“) und änderte elf Buchstaben. Der Deutsch-Österreichische Telegraphenverein übernahm ihn 1851."},
+        {"person": "Internationale Telegraphenunion", "land": "international (Konferenz in Paris)", "jahr": 1865, "rolle": "verbesserer", "beitrag": "Legte eine leicht veränderte Fassung von Gerkes Code als internationales Morsealphabet fest."}
+      ],
+      "konzept_seit": "Seit den ersten elektrischen Telegrafen der 1830er-Jahre wurden Codes für Buchstaben ausprobiert.",
+      "verbreitung": "Morses Name blieb am Code hängen, weil sein Telegrafensystem weltweit erfolgreich war. In Europa setzte sich Gerkes einfachere Fassung durch und wurde 1865 international festgelegt; das amerikanische Original nutzte man in Nordamerika noch lange. Später übernahm auch der Funk den Code, und 1906 wurde das Notsignal SOS international vereinbart.",
+      "credits": "Morse gebührt die Ehre für die Grundidee und das System, Vail für einen wichtigen, wohl unterschätzten Anteil. Das heutige internationale Morsealphabet ist aber vor allem Gerkes Fassung – streng genommen ein deutsch-amerikanisches Gemeinschaftswerk.",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "Wikipedia (en): Friedrich Clemens Gerke", "url": "https://en.wikipedia.org/wiki/Friedrich_Clemens_Gerke"},
+        {"titel": "Wikipedia (en): Morse code", "url": "https://en.wikipedia.org/wiki/Morse_code"},
+        {"titel": "Electronics Notes: Entwicklung des Morsecodes", "url": "https://www.electronics-notes.com/articles/history/morse-code-telegraph/morse-code-development-history.php"},
+        {"titel": "IEEE REACH: Morses Telegrafen-Patent und Morsecode", "url": "https://reach.ieee.org/primary-sources/samuel-morse-american-electro-magnet-telegraph-patent-and-morse-code/"}
+      ]
+    },
+    {
+      "id": "fax",
+      "name": "Fax (Bildtelegrafie)",
+      "bekannt_als": {
+        "person": "Alexander Bain",
+        "jahr": 1843,
+        "was": "Erstes Patent auf die elektrische Übertragung von Schrift und Bildern (Kopiertelegraf)"
+      },
+      "wirklich_zuerst": "Bain war tatsächlich der Erste mit einem Patent: 1843 beschrieb der schottische Uhrmacher, wie zwei gleich schwingende Pendel auf Sender- und Empfängerseite eine Vorlage Zeile für Zeile abtasten. Erstaunlich: Das Fax ist damit über 30 Jahre älter als das Telefon. Einen regulären Dienst gab es aber erst 1865 mit Giovanni Casellis Pantelegraf in Frankreich.",
+      "beteiligte": [
+        {"person": "Alexander Bain", "land": "Schottland", "jahr": 1843, "rolle": "patent", "beitrag": "Erhielt in Großbritannien ein Patent auf ein Gerät, das Schrift über eine Leitung kopieren sollte, gesteuert von zwei gleichlaufenden Pendeln."},
+        {"person": "Frederick Bakewell", "land": "England", "jahr": 1848, "rolle": "verbesserer", "beitrag": "Verbesserte das Verfahren mit sich drehenden Walzen und zeigte seinen Kopiertelegrafen 1851 auf der Weltausstellung in London."},
+        {"person": "Giovanni Caselli", "land": "Italien", "jahr": 1865, "rolle": "durchbruch", "beitrag": "Sein Pantelegraf übertrug Handschrift und Zeichnungen; ab 1865 lief damit ein regulärer Dienst zwischen Paris und Lyon."}
+      ],
+      "konzept_seit": "1843 (Bains Patent)",
+      "verbreitung": "Lange blieb die Bildübertragung teure Nischentechnik, im 20. Jahrhundert etwa für Pressefotos und Wetterkarten. Den Durchbruch im Büro brachte 1980 ein internationaler Standard, mit dem Geräte verschiedener Hersteller schnell über normale Telefonleitungen zusammenarbeiteten. In den 1980er-Jahren wurde das Fax dann in Firmen überall üblich.",
+      "credits": "Hier stimmt die Zuschreibung: Bain hatte das erste Patent, Bakewell und Caselli machten daraus funktionierende Technik. Überraschend ist nur, wie alt die Erfindung ist – viele halten das Fax für eine Erfindung des 20. Jahrhunderts.",
+      "ampel": "stimmt",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): Fax – Geschichte", "url": "https://en.wikipedia.org/wiki/Fax"},
+        {"titel": "Wikipedia (en): Alexander Bain (Erfinder)", "url": "https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)"},
+        {"titel": "Wikipedia (en): Pantelegraph", "url": "https://en.wikipedia.org/wiki/Pantelegraph"}
+      ]
+    },
+    {
+      "id": "telefon",
+      "name": "Telefon",
+      "bekannt_als": {
+        "person": "Alexander Graham Bell",
+        "jahr": 1876,
+        "was": "Erfinder des Telefons",
+        "patent": "US-Patent Nr. 174,465 (erteilt 7. März 1876)"
+      },
+      "wirklich_zuerst": "Der deutsche Lehrer Philipp Reis führte schon am 26. Oktober 1861 in Frankfurt ein Gerät vor, das er „Telephon“ nannte; es übertrug Töne und Musik, Sprache aber nur schlecht. Der Italiener Antonio Meucci experimentierte in New York mit einem „Telettrofono“ und reichte 1871 eine vorläufige Patentanmeldung (Caveat) ein, die er nach 1874 nicht mehr erneuerte. Am selben Tag wie Bells Patentantrag, dem 14. Februar 1876, reichte auch Elisha Gray eine Vorankündigung für ein Telefon ein.",
+      "beteiligte": [
+        {"person": "Philipp Reis", "land": "Deutschland", "jahr": 1861, "rolle": "vorlaeufer", "beitrag": "Baute einen Apparat aus Membran und Kontakt, der Töne elektrisch übertrug, und prägte das Wort „Telephon“. Er starb 1874, ohne dass ihm der Durchbruch gelang."},
+        {"person": "Antonio Meucci", "land": "Italien / USA", "jahr": 1871, "rolle": "vorlaeufer", "beitrag": "Reichte am 28. Dezember 1871 einen Caveat mit dem Titel „Sound Telegraph“ ein; für ein richtiges Patent fehlte ihm das Geld. Ob seine Unterlagen schon das entscheidende elektromagnetische Prinzip beschrieben, ist umstritten."},
+        {"person": "Elisha Gray", "land": "USA", "jahr": 1876, "rolle": "parallel", "beitrag": "Reichte am 14. Februar 1876 eine Vorankündigung für ein Telefon mit Flüssigkeits-Mikrofon ein – am selben Tag wie Bell."},
+        {"person": "Alexander Graham Bell", "land": "Schottland / USA", "jahr": 1876, "rolle": "patent", "beitrag": "Erhielt das Patent und übertrug am 10. März 1876 den ersten verständlichen Satz an seinen Assistenten Thomas Watson."},
+        {"person": "Thomas Edison & Emil Berliner", "land": "USA (Berliner stammte aus Hannover)", "jahr": 1877, "rolle": "verbesserer", "beitrag": "Entwickelten Mikrofone, die Sprache viel lauter und klarer machten. Erst damit wurde das Telefon über größere Entfernungen richtig brauchbar."}
+      ],
+      "konzept_seit": "1854 beschrieb der Franzose Charles Bourseul die Idee, Sprache elektrisch zu übertragen; 1861 baute Reis das erste Gerät.",
+      "verbreitung": "Bell hatte starke Geldgeber und Anwälte, die das Patent schnell einreichten und danach in Hunderten Gerichtsverfahren verteidigten. Aus seinem Patent entstand die größte Telefongesellschaft der USA. Reis und Meucci fehlten Geld und Unterstützung, und Grays Ansprüche setzten sich nicht durch.",
+      "credits": "Bell hat das erste wirtschaftlich erfolgreiche Telefon patentiert – das ist sein echter Verdienst. Reis baute aber 15 Jahre früher ein Gerät namens Telefon, und Meucci und Gray arbeiteten unabhängig an derselben Idee. 2002 würdigte das US-Repräsentantenhaus Meuccis Arbeit; der Vorwurf, Bell habe Grays Unterlagen eingesehen, ist bis heute umstritten und nicht bewiesen.",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "Deutsches Historisches Museum (LeMO): Oktober 1861 – Die Erfindung des Telefons", "url": "https://www.dhm.de/lemo/rueckblick/oktober-1861-die-erfindung-des-telefons.html"},
+        {"titel": "History of Information: Philipp Reis", "url": "https://www.historyofinformation.com/detail.php?id=799"},
+        {"titel": "Physics Today: Early telephone credit claims", "url": "https://physicstoday.aip.org/letters/early-telephone-credit-claims"},
+        {"titel": "Bells Patent US 174,465 (Patentdatenbank)", "url": "https://patents.google.com/patent/US174465A/en"},
+        {"titel": "Wikipedia (en): Invention of the telephone", "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone"}
+      ]
+    },
+    {
+      "id": "radio",
+      "name": "Funk / Radio (drahtlose Telegrafie)",
+      "bekannt_als": {
+        "person": "Guglielmo Marconi",
+        "jahr": 1896,
+        "was": "Erfinder des Radios",
+        "patent": "Britisches Patent Nr. 12039 (angemeldet 2. Juni 1896, angenommen 2. Juli 1897)"
+      },
+      "wirklich_zuerst": "Die Funkwellen selbst wies Heinrich Hertz 1886–1888 in Karlsruhe nach. Oliver Lodge zeigte 1894 in Oxford Signale mit Funkwellen, Alexander Popow stellte am 7. Mai 1895 in Sankt Petersburg einen Empfänger vor, und Jagadish Chandra Bose forschte in Kalkutta mit sehr kurzen Wellen. Marconi war nicht der Erste, aber der Erste, der aus diesen Bausteinen ein patentiertes, verkäufliches Nachrichtensystem machte.",
+      "beteiligte": [
+        {"person": "James Clerk Maxwell", "land": "Schottland", "jahr": 1865, "rolle": "vorlaeufer", "beitrag": "Sagte mit seinen Gleichungen voraus, dass es elektromagnetische Wellen geben muss."},
+        {"person": "Heinrich Hertz", "land": "Deutschland", "jahr": 1886, "rolle": "vorlaeufer", "beitrag": "Erzeugte und empfing 1886–1888 als Erster nachweislich Funkwellen und bestätigte damit Maxwells Theorie."},
+        {"person": "Édouard Branly", "land": "Frankreich", "jahr": 1890, "rolle": "vorlaeufer", "beitrag": "Entwickelte um 1890 ein Röhrchen mit Metallspänen (Fritter oder Kohärer), das auf elektrische Wellen reagiert – den ersten brauchbaren Empfangsdetektor."},
+        {"person": "Nikola Tesla", "land": "USA (geboren im heutigen Kroatien)", "jahr": 1893, "rolle": "parallel", "beitrag": "Beschrieb ab 1893 in Vorträgen drahtlose Übertragung mit abgestimmten Schwingkreisen und erhielt 1900 das US-Patent Nr. 645,576."},
+        {"person": "Oliver Lodge", "land": "England", "jahr": 1894, "rolle": "parallel", "beitrag": "Verbesserte den Fritter und schickte 1894 bei einer Tagung in Oxford Funksignale durch Wände – eine lesbare Nachricht war es nach Angaben des Science Museum noch nicht. Sein Patent zur Abstimmung (Nr. 609,154) wurde später vor Gericht bestätigt."},
+        {"person": "Alexander Popow", "land": "Russland", "jahr": 1895, "rolle": "parallel", "beitrag": "Stellte am 7. Mai 1895 einen Empfänger vor, der Gewitterblitze registrierte. Die oft erzählte Funknachricht „Heinrich Hertz“ von 1896 ist nicht zeitgenössisch belegt."},
+        {"person": "Jagadish Chandra Bose", "land": "Indien (damals Britisch-Indien)", "jahr": 1895, "rolle": "parallel", "beitrag": "Erzeugte in Kalkutta Wellen von nur wenigen Millimetern Länge und baute empfindliche Detektoren; er gilt als früher Pionier der Mikrowellentechnik."},
+        {"person": "Guglielmo Marconi", "land": "Italien", "jahr": 1896, "rolle": "durchbruch", "beitrag": "Kombinierte Fritter, hohe Antenne und Erdung zu einem System, ließ es 1896 in England patentieren und gründete 1897 eine Firma. Am 12. Dezember 1901 empfing er nach eigenen Angaben ein Signal über den Atlantik."},
+        {"person": "Ferdinand Braun", "land": "Deutschland", "jahr": 1898, "rolle": "verbesserer", "beitrag": "Verbesserte den Sender mit gekoppelten Schwingkreisen, sodass die Reichweite stieg; auch Marconi nutzte Brauns Technik. Beide erhielten 1909 gemeinsam den Physik-Nobelpreis."}
+      ],
+      "konzept_seit": "1865 (Maxwells Theorie); 1886–1888 erster Nachweis durch Hertz",
+      "verbreitung": "Marconi war vor allem ein geschickter Unternehmer: Er ließ früh patentieren, gründete 1897 eine eigene Firma und verkaufte Funk an Schiffe und Marinen, die kein Kabel nutzen konnten. Spektakuläre Vorführungen wie die Atlantik-Übertragung 1901 machten ihn weltberühmt. Forscher wie Hertz, Lodge, Popow und Bose veröffentlichten dagegen vor allem wissenschaftlich.",
+      "credits": "Fair ist: Marconi hat das Radio nicht allein erfunden, aber als Erster ein funktionierendes, geschäftlich erfolgreiches Funksystem gebaut. Viele Bausteine stammten von Maxwell, Hertz, Branly, Lodge, Tesla, Popow, Bose und Braun. Der oft gehörte Satz, das Oberste Gericht der USA habe 1943 Tesla zum Erfinder des Radios erklärt, stimmt so nicht: Das Gericht erklärte die meisten Ansprüche eines Marconi-Patents (Nr. 763,772) wegen früherer Arbeiten vor allem von Lodge und John Stone Stone für ungültig, entschied aber nicht, wer das Radio erfunden hat.",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "History of Science Museum Oxford: Marconis frühe Jahre und Patent", "url": "https://www.mhs.ox.ac.uk/marconi/collection/history.php"},
+        {"titel": "IEEE Spectrum: Wer erfand das Radio – Marconi oder Popow?", "url": "https://spectrum.ieee.org/who-invented-radio-guglielmo-marconi-or-aleksandr-popov"},
+        {"titel": "Urteil des US Supreme Court 1943 (320 U.S. 1)", "url": "https://www.law.cornell.edu/supremecourt/text/320/1"},
+        {"titel": "Early Radio History: Tesla und die Erfindung des Radios", "url": "https://earlyradiohistory.us/tesla.htm"},
+        {"titel": "Nobelpreis für Physik 1909 (Marconi und Braun)", "url": "https://www.nobelprize.org/prizes/physics/1909"},
+        {"titel": "Science Museum Group: Kohärer von 1894 (Lodge)", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co34936/two-iron-boring-coherers-branly-type-1894"}
+      ]
+    },
+    {
+      "id": "rundfunk",
+      "name": "Rundfunk (Sprache und Musik per Funk)",
+      "bekannt_als": {
+        "person": "Reginald Fessenden",
+        "jahr": 1906,
+        "was": "Erste Radiosendung mit Musik und Sprache an Heiligabend 1906"
+      },
+      "wirklich_zuerst": "Belegt ist, dass Fessenden schon am 23. Dezember 1900 auf Cobb Island (USA) als Erster Sprache per Funk übertrug – über etwa 1,6 km und kaum verständlich. Für die berühmte Weihnachtssendung 1906 gibt es keinen zeitgenössischen Beleg; Fessenden erwähnte sie erst 1932 in einem Brief. Deutlich besser belegt ist eine Vorführung mit Sprache und Musik am 21. Dezember 1906.",
+      "beteiligte": [
+        {"person": "Tivadar Puskás", "land": "Ungarn", "jahr": 1893, "rolle": "vorlaeufer", "beitrag": "Gründete in Budapest einen Dienst, der Nachrichten und Musik über Telefonleitungen an Abonnenten verteilte – Rundfunk per Draht."},
+        {"person": "Reginald Fessenden", "land": "Kanada", "jahr": 1900, "rolle": "durchbruch", "beitrag": "Übertrug als Erster Sprache mit Funkwellen, indem er die Stärke der Welle im Takt des Tons veränderte (Amplitudenmodulation, AM)."},
+        {"person": "Lee de Forest", "land": "USA", "jahr": 1906, "rolle": "verbesserer", "beitrag": "Erfand die Elektronenröhre „Audion“; Verstärkerröhren machten Sender und Empfänger später stark und billig genug für den Rundfunk."},
+        {"person": "Robert von Lieben", "land": "Österreich", "jahr": 1906, "rolle": "parallel", "beitrag": "Entwickelte zur selben Zeit in Wien eine eigene Verstärkerröhre."}
+      ],
+      "konzept_seit": "Musik und Nachrichten per Telefonleitung seit 1881/1893; Sprache per Funk seit 1900",
+      "verbreitung": "Regelmäßiger Rundfunk für alle begann erst um 1920, als Röhrentechnik günstige Sender und Empfänger ermöglichte: In den USA sendete 1920 ein Sender in Pittsburgh Wahlergebnisse, in Deutschland gab es am 22. Dezember 1920 ein Weihnachtskonzert aus Königs Wusterhausen. Der offizielle deutsche Unterhaltungsrundfunk startete am 29. Oktober 1923 aus dem Vox-Haus in Berlin, anfangs mit nur wenigen hundert angemeldeten Hörern.",
+      "credits": "Fessenden gebührt die Ehre, als Erster Sprache per Funk übertragen und die Technik dafür entwickelt zu haben. Die schöne Geschichte von der „ersten Radiosendung an Heiligabend 1906“ ist dagegen unsicher und unter Historikern umstritten. Den Rundfunk als Massenmedium haben viele gemeinsam geschaffen – mit Röhren von de Forest und Lieben und den ersten regelmäßigen Sendern ab 1920.",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "Britannica: Reginald Aubrey Fessenden", "url": "https://www.britannica.com/biography/Reginald-Aubrey-Fessenden"},
+        {"titel": "Radio World: Auf der Suche nach der Wahrheit über Fessenden", "url": "https://www.radioworld.com/columns-and-views/in-search-of-the-truth-about-fessenden"},
+        {"titel": "J. S. Belrose: Fessenden’s Christmas Eve Broadcast – Revisited", "url": "https://www.radiocom.net/Fessenden/BelroseXmas.htm"},
+        {"titel": "German History in Documents: Die erste deutsche Rundfunksendung (29. Oktober 1923)", "url": "https://germanhistorydocs.org/de/die-weimarer-republik-1918-1933/die-erste-deutsche-rundfunksendung-29-oktober-1923"},
+        {"titel": "Goethe-Institut: Anfänge des Radios – „Achtung, Achtung“", "url": "https://www.goethe.de/prj/zei/de/art/24929619.html"}
+      ]
+    },
+    {
+      "id": "fernsehen_mechanisch",
+      "name": "Fernsehen (mechanisch)",
+      "bekannt_als": {
+        "person": "John Logie Baird",
+        "jahr": 1926,
+        "was": "Erfinder des Fernsehens (erste öffentliche Vorführung bewegter Bilder mit Graustufen)"
+      },
+      "wirklich_zuerst": "Die Grundidee stammt vom Berliner Studenten Paul Nipkow: Er meldete am 6. Januar 1884 eine Lochscheibe an, die ein Bild Zeile für Zeile zerlegt (Patent erteilt 1885). Gebaut hat Nipkow das Gerät nie, und mit der Technik von 1884 hätte es wohl auch nicht funktioniert. Baird nutzte genau dieses Prinzip, als er im März 1925 Umrisse und am 26. Januar 1926 erstmals Gesichter mit Graustufen zeigte; Charles Francis Jenkins führte 1925 in den USA ähnliche Schattenbilder vor.",
+      "beteiligte": [
+        {"person": "Paul Nipkow", "land": "Deutschland", "jahr": 1884, "rolle": "patent", "beitrag": "Erhielt das Patent Nr. 30105 „Elektrisches Teleskop“ auf die später nach ihm benannte Nipkow-Scheibe. Die Anmeldegebühr bezahlte seine Freundin, weil er selbst kein Geld hatte."},
+        {"person": "Charles Francis Jenkins", "land": "USA", "jahr": 1925, "rolle": "parallel", "beitrag": "Zeigte 1925 in Washington bewegte Schattenbilder per Funk."},
+        {"person": "John Logie Baird", "land": "Schottland", "jahr": 1926, "rolle": "durchbruch", "beitrag": "Führte am 26. Januar 1926 in London Mitgliedern der Royal Institution bewegte Bilder mit Graustufen vor – die erste öffentliche Fernsehvorführung dieser Art."}
+      ],
+      "konzept_seit": "Ideen zum „elektrischen Sehen“ seit Ende der 1870er-Jahre, kurz nach dem Telefon; technisches Konzept 1884",
+      "verbreitung": "Mechanisches Fernsehen mit nur etwa 30 Bildzeilen wurde Ende der 1920er- und Anfang der 1930er-Jahre in mehreren Ländern versuchsweise ausgestrahlt, unter anderem mit Bairds System in Großbritannien. Die Bilder waren unscharf, und die Technik ließ sich kaum verbessern. Ab Mitte der 1930er-Jahre verdrängte das elektronische Fernsehen die Scheiben vollständig.",
+      "credits": "Baird verdient die Ehre für die erste überzeugende öffentliche Vorführung – er hat Fernsehen sichtbar gemacht. Das Prinzip der Bildzerlegung stammt aber von Nipkow, und Jenkins arbeitete parallel. Das heutige Fernsehen beruht nicht auf Bairds Scheiben, sondern auf elektronischer Technik (siehe „Elektronisches Fernsehen“).",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "Deutsches Patent- und Markenamt: Die Nipkow-Scheibe", "url": "https://www.dpma.de/entdecken/meilensteine/erfindungen-die-geschichten-schrieben/nipkow-scheibe"},
+        {"titel": "Universität Glasgow: Television turns 100", "url": "https://www.gla.ac.uk/explore/avenue/ourpast/glasgowsexporttotheworldtelevisionturns100/"},
+        {"titel": "IEEE Spectrum: Die erste Fernsehvorführung", "url": "https://spectrum.ieee.org/first-tv"},
+        {"titel": "National Geographic: Who really invented television?", "url": "https://www.nationalgeographic.com/history/article/invention-television-tv-baird"}
+      ]
+    },
+    {
+      "id": "fernsehen_elektronisch",
+      "name": "Elektronisches Fernsehen",
+      "bekannt_als": {
+        "person": "Philo Farnsworth",
+        "jahr": 1927,
+        "was": "Erfinder des elektronischen Fernsehens (erste vollelektronische Bildübertragung)",
+        "patent": "US-Patent Nr. 1,773,980 (angemeldet 7. Januar 1927, erteilt 26. August 1930)"
+      },
+      "wirklich_zuerst": "Die Bildröhre als Empfänger gab es seit 1897 (Ferdinand Braun), und Boris Rosing in Sankt Petersburg experimentierte ab 1907 damit als Bildempfänger. 1908 beschrieb der Brite Alan Archibald Campbell-Swinton in der Zeitschrift Nature, wie man auch die Kamera elektronisch bauen könnte. Farnsworth war am 7. September 1927 mit 21 Jahren tatsächlich der Erste, der ein Bild – eine einfache Linie – vollelektronisch übertrug.",
+      "beteiligte": [
+        {"person": "Ferdinand Braun", "land": "Deutschland", "jahr": 1897, "rolle": "vorlaeufer", "beitrag": "Entwickelte die Kathodenstrahlröhre („Braunsche Röhre“), aus der später der Röhrenbildschirm wurde."},
+        {"person": "Boris Rosing", "land": "Russland", "jahr": 1907, "rolle": "vorlaeufer", "beitrag": "Nutzte ab 1907 die Braunsche Röhre als Bildempfänger, kombiniert mit einem mechanischen Sender."},
+        {"person": "Alan Archibald Campbell-Swinton", "land": "Großbritannien", "jahr": 1908, "rolle": "vorlaeufer", "beitrag": "Schlug am 18. Juni 1908 in Nature vor, auf Sender- und Empfängerseite Elektronenstrahlen zu verwenden – das Konzept des vollelektronischen Fernsehens."},
+        {"person": "Wladimir Zworykin", "land": "Russland / USA", "jahr": 1923, "rolle": "parallel", "beitrag": "Reichte 1923 eine Patentanmeldung ein, die erst viel später und stark überarbeitet erteilt wurde. Sein Team entwickelte Anfang der 1930er-Jahre die Kameraröhre „Ikonoskop“."},
+        {"person": "Kálmán Tihanyi", "land": "Ungarn", "jahr": 1926, "rolle": "patent", "beitrag": "Meldete 1926 das „Radioskop“ an, eine Kamera mit Ladungsspeicherung, die viel lichtempfindlicher war. Ein US-Elektronikkonzern kaufte später seine Patente; die UNESCO nahm sein Patent 2001 ins Weltdokumentenerbe auf."},
+        {"person": "Philo Farnsworth", "land": "USA", "jahr": 1927, "rolle": "durchbruch", "beitrag": "Übertrug am 7. September 1927 in San Francisco mit seiner Bildzerleger-Röhre das erste vollelektronische Fernsehbild."},
+        {"person": "Manfred von Ardenne", "land": "Deutschland", "jahr": 1931, "rolle": "verbesserer", "beitrag": "Zeigte im August 1931 auf der Berliner Funkausstellung ein vollelektronisches Fernsehsystem mit verbesserter Braunscher Röhre."}
+      ],
+      "konzept_seit": "1908 (Campbell-Swintons Vorschlag); Bildröhre seit 1897",
+      "verbreitung": "Ein großer US-Elektronikkonzern setzte auf Zworykin und stritt mit Farnsworth um die Patente; das US-Patentamt sprach Farnsworth 1934/35 die Priorität zu, und 1939 zahlte der Konzern ihm erstmals Lizenzgebühren. Der Konzern hatte aber mehr Geld, Fabriken und Werbung und prägte so das Fernsehen in den USA. In Berlin begann 1935 einer der ersten regelmäßigen Fernsehdienste der Welt; zum Massenmedium wurde das Fernsehen nach dem Zweiten Weltkrieg.",
+      "credits": "Farnsworth verdient die Ehre für die erste vollelektronische Bildübertragung, und er gewann den Patentstreit. Das elektronische Fernsehen war aber Teamwork über Ländergrenzen: Braun lieferte die Röhre, Campbell-Swinton die Idee, Tihanyi die entscheidende Speicherkamera und Zworykins Team die marktreife Kamera. Einen einzigen „Erfinder des Fernsehens“ kann man fair nicht benennen.",
+      "ampel": "teils",
+      "pruefung": "websuche",
+      "quellen": [
+        {"titel": "History of Information: Farnsworth und das erste vollelektronische Fernsehen", "url": "https://www.historyofinformation.com/detail.php?id=597"},
+        {"titel": "Indiana History Blog: Philo T. Farnsworth und die Erfindung des Fernsehens", "url": "https://blog.history.in.gov/the-damned-thing-works-philo-t-farnsworth-the-invention-of-television/"},
+        {"titel": "Ungarisches Patentamt: Kálmán Tihanyi", "url": "https://hipo.gov.hu/en/node/17938"},
+        {"titel": "Britannica: Elektronische Fernsehsysteme", "url": "https://www.britannica.com/technology/television-technology/Electronic-systems"},
+        {"titel": "Wikipedia (en): Alan Archibald Campbell-Swinton", "url": "https://en.wikipedia.org/wiki/Alan_Archibald_Campbell-Swinton"},
+        {"titel": "Farnsworths Patent US 1,773,980 (Patentdatenbank)", "url": "https://patents.google.com/patent/US1773980A/en"}
+      ]
+    },
+    {
+      "id": "frequenzsprung",
+      "name": "Frequenzsprung-Funk",
+      "bekannt_als": {
+        "person": "Hedy Lamarr",
+        "jahr": 1942,
+        "was": "Erfinderin der Grundlage heutiger Funktechnik wie WLAN und kabelloser Kopfhörer",
+        "patent": "US-Patent Nr. 2,292,387 (11. August 1942)"
+      },
+      "wirklich_zuerst": "Die Schauspielerin Hedy Lamarr und der Komponist George Antheil erhielten 1942 gemeinsam ein Patent für ein „geheimes Nachrichtensystem“: Sender und Empfänger springen gleichzeitig zwischen 88 Frequenzen, damit der Gegner die Funksteuerung eines Torpedos nicht stören kann. Die Grundidee, die Frequenz zu wechseln, um Störungen zu entgehen, war in der Funktechnik schon vorher beschrieben worden. Eigenständig war ihr Vorschlag, beide Seiten wie bei einem selbstspielenden Klavier mit Lochstreifen gleichzeitig springen zu lassen.",
+      "beteiligte": [
+        {"person": "Hedy Lamarr", "land": "Österreich / USA", "jahr": 1942, "rolle": "patent", "beitrag": "Geboren in Wien als Hedwig Kiesler; hatte die Idee, Funksignale durch ständigen Frequenzwechsel störfest und schwer abhörbar zu machen."},
+        {"person": "George Antheil", "land": "USA", "jahr": 1942, "rolle": "patent", "beitrag": "Steuerte als Komponist die Idee bei, die Sprünge wie Klavier-Lochrollen zu synchronisieren – 88 Frequenzen wie 88 Klaviertasten."}
+      ],
+      "konzept_seit": "Frequenzwechsel gegen Störungen wurde schon vor 1942 diskutiert; das Lamarr-Antheil-Patent stammt von 1942.",
+      "verbreitung": "Die US-Marine setzte die Erfindung im Zweiten Weltkrieg nicht ein, und das Patent lief ab, ohne dass die beiden daran verdienten. Erst mit der Elektronik der Nachkriegszeit wurden Frequenzsprung- und verwandte Spreizband-Verfahren beim Militär und später in zivilen Funkstandards üblich. Öffentlich gewürdigt wurde Lamarrs Beitrag erst in den 1990er-Jahren.",
+      "credits": "Lamarr und Antheil sind echte Erfinder mit einem echten Patent – das wird oft unterschätzt, weil Lamarr vor allem als Filmstar bekannt war. Dass sie „das WLAN erfunden“ habe, ist aber übertrieben: Heutige Funknetze beruhen auf vielen späteren Entwicklungen, und GPS sowie die meisten WLAN-Arten nutzen gar keine Frequenzsprünge. Kurzstreckenfunk etwa für kabellose Kopfhörer arbeitet dagegen bis heute mit diesem Prinzip.",
+      "ampel": "teils",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Patent US 2,292,387 „Secret Communication System“ (Patentdatenbank)", "url": "https://patents.google.com/patent/US2292387A/en"},
+        {"titel": "Wikipedia (en): Hedy Lamarr", "url": "https://en.wikipedia.org/wiki/Hedy_Lamarr"},
+        {"titel": "Wikipedia (en): Frequency-hopping spread spectrum", "url": "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"}
+      ]
+    },
+    {
+      "id": "nachrichtensatellit",
+      "name": "Nachrichtensatellit",
+      "bekannt_als": {
+        "person": "Arthur C. Clarke",
+        "jahr": 1945,
+        "was": "Erfinder des Nachrichtensatelliten (Funkstationen auf einer Bahn, die mit der Erde mitläuft)"
+      },
+      "wirklich_zuerst": "Die Umlaufbahn, auf der ein Satellit scheinbar über einem Punkt der Erde stillsteht, berechnete schon 1928/29 der aus Pula stammende slowenische Ingenieur Herman Potočnik (Pseudonym Noordung) für eine Raumstation. Clarke beschrieb im Oktober 1945 in der Zeitschrift Wireless World als Erster ausführlich, wie drei solche Stationen Funk und Fernsehen über die ganze Erde verteilen könnten. Gebaut wurden Nachrichtensatelliten erst ab 1958 von Ingenieurteams in den USA.",
+      "beteiligte": [
+        {"person": "Herman Potočnik", "land": "Österreich-Ungarn (Slowene)", "jahr": 1928, "rolle": "vorlaeufer", "beitrag": "Beschrieb in seinem Buch über die Raumfahrt eine Raumstation auf der Bahn, die mit der Erdumdrehung mitläuft (geostationäre Bahn)."},
+        {"person": "Arthur C. Clarke", "land": "Großbritannien", "jahr": 1945, "rolle": "durchbruch", "beitrag": "Veröffentlichte den Aufsatz „Extra-Terrestrial Relays“ über ein weltweites Funknetz mit drei Satelliten. Ein Patent meldete er dafür nicht an."},
+        {"person": "John R. Pierce", "land": "USA", "jahr": 1955, "rolle": "parallel", "beitrag": "Rechnete 1955 unabhängig vor, wie Satelliten Telefongespräche über Ozeane weiterleiten könnten, und trieb später die ersten Satellitenversuche in den Bell-Laboren voran."},
+        {"person": "Harold Rosen", "land": "USA", "jahr": 1963, "rolle": "durchbruch", "beitrag": "Leitete die Entwicklung des ersten Satelliten, der 1963 auf einer erdsynchronen Bahn funktionierte."}
+      ],
+      "konzept_seit": "1928/29 (Potočnik), als Funknetz 1945 (Clarke)",
+      "verbreitung": "1958 sendete ein US-Satellit die erste aufgezeichnete Grußbotschaft aus dem All. 1962 übertrug ein Satellit erstmals live Fernsehbilder über den Atlantik, und 1964 kamen die Olympischen Spiele aus Tokio per Satellit in die USA. Ab 1965 gab es kommerzielle geostationäre Nachrichtensatelliten – angetrieben von Telefon- und Fernsehfirmen, die mit Übersee-Verbindungen Geld verdienen wollten.",
+      "credits": "Clarke verdient Ruhm dafür, die Idee des weltweiten Satellitenfunks klar und öffentlich beschrieben zu haben – die geostationäre Bahn wird ihm zu Ehren oft „Clarke-Bahn“ genannt. Die Bahn selbst hatte aber Potočnik schon berechnet, und die echten Satelliten bauten Ingenieure wie Pierce und Rosen. Fair ist: Clarke war der Visionär, nicht der Erbauer.",
+      "ampel": "teils",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): Communications satellite", "url": "https://en.wikipedia.org/wiki/Communications_satellite"},
+        {"titel": "Wikipedia (en): Herman Potočnik", "url": "https://en.wikipedia.org/wiki/Herman_Poto%C4%8Dnik"},
+        {"titel": "Wikipedia (en): Geostationary orbit", "url": "https://en.wikipedia.org/wiki/Geostationary_orbit"},
+        {"titel": "Wikipedia (en): Syncom", "url": "https://en.wikipedia.org/wiki/Syncom"}
+      ]
+    },
+    {
+      "id": "glasfaser",
+      "name": "Glasfaser-Kommunikation",
+      "bekannt_als": {
+        "person": "Charles Kao",
+        "jahr": 1966,
+        "was": "Vater der Glasfaser-Kommunikation"
+      },
+      "wirklich_zuerst": "Dass Licht in einem gebogenen Wasserstrahl mitgeführt wird, zeigte schon um 1842 der Genfer Physiker Daniel Colladon, und in den 1950er-Jahren nutzte man Glasfaserbündel, um Bilder zu übertragen. Für weite Strecken schluckte das Glas aber zu viel Licht. Kao rechnete 1966 mit George Hockham als Erster vor, dass sehr reines Glas Signale über viele Kilometer tragen kann – und behielt recht.",
+      "beteiligte": [
+        {"person": "Daniel Colladon", "land": "Schweiz", "jahr": 1842, "rolle": "vorlaeufer", "beitrag": "Leitete Licht in einem gebogenen Wasserstrahl – das Grundprinzip der Lichtleitung."},
+        {"person": "Harold Hopkins & Narinder Singh Kapany", "land": "Großbritannien / Indien", "jahr": 1954, "rolle": "vorlaeufer", "beitrag": "Beschrieben Bündel aus feinen Glasfasern, die Bilder übertragen können."},
+        {"person": "Theodore Maiman", "land": "USA", "jahr": 1960, "rolle": "vorlaeufer", "beitrag": "Baute den ersten Laser – eine starke, gebündelte Lichtquelle, wie sie die Nachrichtenübertragung später brauchte."},
+        {"person": "Charles Kao & George Hockham", "land": "Großbritannien (Kao geboren in Shanghai)", "jahr": 1966, "rolle": "durchbruch", "beitrag": "Zeigten, dass vor allem Verunreinigungen das Licht schlucken, und gaben an, wie rein das Glas sein muss."},
+        {"person": "Robert Maurer, Donald Keck & Peter Schultz", "land": "USA", "jahr": 1970, "rolle": "verbesserer", "beitrag": "Stellten bei einem US-Glashersteller die erste Faser her, die rein genug für Nachrichten über weite Strecken war."}
+      ],
+      "konzept_seit": "um 1842 (Lichtleitung im Wasserstrahl); als Nachrichtentechnik seit 1966",
+      "verbreitung": "Nach 1970 bauten Telefongesellschaften erste Versuchsstrecken, und 1988 ging das erste Glasfaserkabel durch den Atlantik in Betrieb. Glasfaser setzte sich durch, weil sie viel mehr Daten trägt als Kupfer, kaum gestört wird und leicht ist. Heute läuft fast der gesamte Internetverkehr zwischen Städten und Kontinenten über Glasfasern.",
+      "credits": "Kao erhielt 2009 dafür zu Recht den Physik-Nobelpreis: Er hat erkannt und vorgerechnet, dass Glasfaser-Kommunikation möglich ist. Die praktisch nutzbare Faser bauten aber andere, vor allem das Team um Maurer, Keck und Schultz. Die bekannte Zuschreibung stimmt also – solange man dieses Team nicht vergisst.",
+      "ampel": "stimmt",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Nobelpreis für Physik 2009", "url": "https://www.nobelprize.org/prizes/physics/2009/summary/"},
+        {"titel": "Wikipedia (en): Charles K. Kao", "url": "https://en.wikipedia.org/wiki/Charles_K._Kao"},
+        {"titel": "Wikipedia (en): Optical fiber – Geschichte", "url": "https://en.wikipedia.org/wiki/Optical_fiber"},
+        {"titel": "Wikipedia (en): Daniel Colladon", "url": "https://en.wikipedia.org/wiki/Daniel_Colladon"}
+      ]
+    },
+    {
+      "id": "internet",
+      "name": "Internet",
+      "bekannt_als": {
+        "person": "Tim Berners-Lee",
+        "jahr": 1989,
+        "was": "Erfinder des Internets"
+      },
+      "wirklich_zuerst": "Berners-Lee hat das World Wide Web erfunden, nicht das Internet – das Web ist nur ein Dienst, der über das Internet läuft. Das Internet entstand aus dem US-Forschungsnetz ARPANET, das am 29. Oktober 1969 die erste Nachricht zwischen zwei Universitätsrechnern verschickte („LO“ – dann stürzte das System ab). Die gemeinsame Sprache der Netze, TCP/IP, beschrieben Vint Cerf und Bob Kahn 1974; am 1. Januar 1983 stellte das ARPANET darauf um.",
+      "beteiligte": [
+        {"person": "J. C. R. Licklider", "land": "USA", "jahr": 1963, "rolle": "vorlaeufer", "beitrag": "Beschrieb Anfang der 1960er-Jahre die Vision eines weltweiten Computernetzes und förderte als Leiter bei der US-Forschungsbehörde ARPA die Forschung dazu."},
+        {"person": "Paul Baran", "land": "USA", "jahr": 1964, "rolle": "vorlaeufer", "beitrag": "Entwarf ein Netz ohne Zentrale, in dem Nachrichten in kleine Blöcke zerlegt auf verschiedenen Wegen reisen, damit es Ausfälle übersteht."},
+        {"person": "Donald Davies", "land": "Großbritannien", "jahr": 1965, "rolle": "parallel", "beitrag": "Kam unabhängig auf dieselbe Idee, prägte den Begriff „Paket“ und baute am National Physical Laboratory ein eigenes Netz."},
+        {"person": "Leonard Kleinrock", "land": "USA", "jahr": 1969, "rolle": "durchbruch", "beitrag": "Sein Labor an der Universität von Kalifornien in Los Angeles war der erste Knoten des ARPANET und schickte 1969 die erste Nachricht."},
+        {"person": "Louis Pouzin", "land": "Frankreich", "jahr": 1973, "rolle": "verbesserer", "beitrag": "Zeigte mit dem Netz CYCLADES, dass die Endgeräte und nicht das Netz für Zuverlässigkeit sorgen können – das floss in TCP/IP ein."},
+        {"person": "Vint Cerf & Bob Kahn", "land": "USA", "jahr": 1974, "rolle": "durchbruch", "beitrag": "Beschrieben die Regeln, mit denen unterschiedliche Netze zu einem „Netz der Netze“ verbunden werden. Dafür erhielten sie 2004 den Turing-Preis."}
+      ],
+      "konzept_seit": "Anfang der 1960er-Jahre (Licklider, Baran, Davies)",
+      "verbreitung": "Das Internet wurde zuerst mit Steuergeld für Forschung und Militär in den USA gebaut und breitete sich an Universitäten weltweit aus. Entscheidend war, dass TCP/IP offen und ohne Lizenzgebühren war – jeder durfte es nutzen. Anfang der 1990er-Jahre öffnete es sich für Firmen, und mit dem World Wide Web wurde es für alle nutzbar.",
+      "credits": "Das Internet hat nicht eine Person erfunden, sondern viele Forscher in den USA, Großbritannien und Frankreich. Als „Väter des Internets“ gelten meist Vint Cerf und Bob Kahn für TCP/IP, dazu Baran und Davies für die Paket-Idee. Berners-Lee gehört in die Geschichte des Webs, nicht in die des Internets selbst.",
+      "ampel": "mythos",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Internet Society: A Brief History of the Internet", "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"},
+        {"titel": "Wikipedia (en): ARPANET", "url": "https://en.wikipedia.org/wiki/ARPANET"},
+        {"titel": "Wikipedia (en): Packet switching", "url": "https://en.wikipedia.org/wiki/Packet_switching"},
+        {"titel": "Wikipedia (en): Internet protocol suite", "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"}
+      ]
+    },
+    {
+      "id": "www",
+      "name": "World Wide Web",
+      "bekannt_als": {
+        "person": "Tim Berners-Lee",
+        "jahr": 1989,
+        "was": "Erfinder des World Wide Web"
+      },
+      "wirklich_zuerst": "Die Idee verlinkter Texte ist älter: 1945 beschrieb Vannevar Bush eine Wissensmaschine namens „Memex“, Ted Nelson prägte 1965 das Wort „Hypertext“, und Douglas Engelbart führte 1968 anklickbare Verweise vor. Berners-Lee verband im März 1989 am Forschungszentrum CERN als Erster Hypertext mit dem Internet und baute bis Ende 1990 den ersten Webserver und Browser. Die Zuschreibung stimmt also.",
+      "beteiligte": [
+        {"person": "Vannevar Bush", "land": "USA", "jahr": 1945, "rolle": "vorlaeufer", "beitrag": "Beschrieb im Aufsatz „As We May Think“ eine Maschine, in der man Dokumente über Verknüpfungen verbindet."},
+        {"person": "Ted Nelson", "land": "USA", "jahr": 1965, "rolle": "vorlaeufer", "beitrag": "Prägte das Wort „Hypertext“ für Texte mit Verweisen auf andere Texte."},
+        {"person": "Douglas Engelbart", "land": "USA", "jahr": 1968, "rolle": "vorlaeufer", "beitrag": "Zeigte am 9. Dezember 1968 ein System mit Maus, Fenstern und anklickbaren Verweisen."},
+        {"person": "Tim Berners-Lee", "land": "Großbritannien", "jahr": 1989, "rolle": "durchbruch", "beitrag": "Schrieb den Vorschlag „Information Management: A Proposal“ und erfand Webadressen (URL), HTTP und HTML."},
+        {"person": "Robert Cailliau", "land": "Belgien", "jahr": 1990, "rolle": "verbesserer", "beitrag": "Überarbeitete 1990 mit Berners-Lee den Vorschlag und warb am CERN für das Projekt."}
+      ],
+      "konzept_seit": "1945 (Memex-Idee); Hypertext seit den 1960er-Jahren",
+      "verbreitung": "Am 30. April 1993 gab das CERN die Web-Software lizenzfrei für alle frei – ein wichtiger Grund, warum sich das Web gegen Konkurrenzsysteme durchsetzte, für die Gebühren verlangt wurden. Im selben Jahr machte ein Browser mit Bildern, entwickelt von Studenten in Illinois, das Web für normale Nutzer attraktiv. Danach wuchs es explosionsartig.",
+      "credits": "Berners-Lee gebührt die Ehre zu Recht; er erhielt dafür unter anderem den Turing-Preis (für 2016). Er baute aber auf Bush, Nelson und Engelbart auf, und Cailliau sowie das CERN halfen entscheidend. Besonders fair: Berners-Lee ließ das Web nicht patentieren, damit alle es frei nutzen können.",
+      "ampel": "stimmt",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "CERN: The birth of the Web", "url": "https://home.cern/science/computing/birth-web"},
+        {"titel": "W3C: Information Management – A Proposal (1989)", "url": "https://www.w3.org/History/1989/proposal.html"},
+        {"titel": "Wikipedia (en): As We May Think", "url": "https://en.wikipedia.org/wiki/As_We_May_Think"}
+      ]
+    },
+    {
+      "id": "email",
+      "name": "E-Mail",
+      "bekannt_als": {
+        "person": "Ray Tomlinson",
+        "jahr": 1971,
+        "was": "Erfinder der E-Mail und des @-Zeichens in Adressen"
+      },
+      "wirklich_zuerst": "Schon 1965 konnten Nutzer am MIT mit dem Befehl MAIL Nachrichten an andere Nutzer desselben Großrechners schicken – entwickelt von Tom Van Vleck und Noel Morris. Tomlinson schickte 1971 als Erster eine Nachricht von einem Computer zu einem anderen über das ARPANET und wählte das @-Zeichen, um Name und Rechner zu trennen.",
+      "beteiligte": [
+        {"person": "Tom Van Vleck & Noel Morris", "land": "USA", "jahr": 1965, "rolle": "vorlaeufer", "beitrag": "Programmierten den MAIL-Befehl für ein Mehrbenutzer-Rechnersystem am MIT – Post innerhalb eines Computers."},
+        {"person": "Ray Tomlinson", "land": "USA", "jahr": 1971, "rolle": "durchbruch", "beitrag": "Erweiterte ein Nachrichtenprogramm so, dass es Post über das Netz an andere Computer schickte, und führte die Adressform name@rechner ein."},
+        {"person": "Jon Postel", "land": "USA", "jahr": 1982, "rolle": "verbesserer", "beitrag": "Beschrieb das Protokoll SMTP, mit dem E-Mails bis heute zwischen Servern verschickt werden."}
+      ],
+      "konzept_seit": "1965 (Post innerhalb eines Großrechners)",
+      "verbreitung": "Schon in den 1970er-Jahren wurde E-Mail zur meistgenutzten Anwendung im ARPANET. Offene, kostenlose Standards sorgten dafür, dass sich verschiedene Systeme verstanden. In Deutschland kam die erste Internet-E-Mail am 3. August 1984 an der Universität Karlsruhe an; für alle wurde E-Mail in den 1990er-Jahren mit dem Internet-Boom und kostenlosen Webmail-Diensten üblich.",
+      "credits": "Tomlinson hat die E-Mail zwischen vernetzten Computern erfunden und das @ eingeführt – das ist seine echte Leistung. Elektronische Post innerhalb eines Rechners gab es aber schon vorher. Spätere Behauptungen, die E-Mail sei erst 1978 mit einem Programm namens „EMAIL“ erfunden worden, halten Fachhistoriker für widerlegt.",
+      "ampel": "teils",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Tom Van Vleck: The History of Electronic Mail", "url": "https://www.multicians.org/thvv/mail-history.html"},
+        {"titel": "Wikipedia (en): History of email", "url": "https://en.wikipedia.org/wiki/History_of_email"},
+        {"titel": "Wikipedia (de): E-Mail", "url": "https://de.wikipedia.org/wiki/E-Mail"}
+      ]
+    },
+    {
+      "id": "mobiltelefon",
+      "name": "Mobiltelefon (Handy)",
+      "bekannt_als": {
+        "person": "Martin Cooper",
+        "jahr": 1973,
+        "was": "Erfinder des Handys (erstes Gespräch mit einem tragbaren Mobiltelefon)"
+      },
+      "wirklich_zuerst": "Telefonieren unterwegs gab es schon vorher: In Deutschland konnte man ab 1926 im fahrenden Zug zwischen Berlin und Hamburg telefonieren, und in den USA gab es ab 1946 Autotelefone. Die Idee, das Land in viele kleine Funkzellen aufzuteilen, beschrieben Douglas Ring und W. Rae Young in den Bell-Laboren schon 1947. Cooper führte am 3. April 1973 in New York als Erster ein Gespräch mit einem Telefon, das man in der Hand tragen konnte – er rief ausgerechnet seinen Konkurrenten Joel Engel an.",
+      "beteiligte": [
+        {"person": "Douglas H. Ring & W. Rae Young", "land": "USA", "jahr": 1947, "rolle": "vorlaeufer", "beitrag": "Beschrieben in einer internen Notiz das Zellen-Prinzip: viele kleine Funkzellen, in denen dieselben Frequenzen mehrfach genutzt werden."},
+        {"person": "Richard Frenkiel & Joel Engel", "land": "USA", "jahr": 1971, "rolle": "parallel", "beitrag": "Entwickelten in den Bell-Laboren das technische Konzept eines Zellennetzes, das Gespräche beim Fahren von Zelle zu Zelle weitergibt."},
+        {"person": "Martin Cooper", "land": "USA", "jahr": 1973, "rolle": "durchbruch", "beitrag": "Leitete das Team eines US-Funkgeräteherstellers, das das erste tragbare Handy baute – gut ein Kilogramm schwer."}
+      ],
+      "konzept_seit": "Funktelefon unterwegs seit den 1920er-Jahren; Zellennetz-Idee seit 1947",
+      "verbreitung": "Das erste kommerzielle Zellennetz startete 1979 in Tokio, 1981 folgten die nordischen Länder und 1983 die USA, wo auch das erste Handy in den Handel kam – teuer und schwer. In Deutschland gab es ab 1958 Autotelefone im A-Netz; die Massenverbreitung kam mit dem digitalen Standard GSM ab 1992. Entscheidend waren Behörden, die Funkfrequenzen freigaben, gemeinsame Standards und der Preiswettbewerb der Netzbetreiber.",
+      "credits": "Cooper gebührt die Ehre für das erste tragbare Handy und das berühmte erste Gespräch. Das Zellennetz, ohne das kein Handy funktioniert, stammt aber von Forschern wie Ring, Young, Frenkiel und Engel. Mobiltelefonie ist daher eine Gemeinschaftserfindung, kein Ein-Mann-Werk.",
+      "ampel": "teils",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): Martin Cooper (Erfinder)", "url": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)"},
+        {"titel": "Wikipedia (en): History of mobile phones", "url": "https://en.wikipedia.org/wiki/History_of_mobile_phones"},
+        {"titel": "Wikipedia (de): A-Netz", "url": "https://de.wikipedia.org/wiki/A-Netz"}
+      ]
+    },
+    {
+      "id": "sms",
+      "name": "SMS (Kurznachricht)",
+      "bekannt_als": {
+        "person": "Friedhelm Hillebrand",
+        "jahr": 1985,
+        "was": "Vater der SMS und Erfinder der 160-Zeichen-Grenze"
+      },
+      "wirklich_zuerst": "Die SMS ist eine Gemeinschaftsarbeit europäischer Ingenieure für den neuen Mobilfunkstandard GSM. Der Deutsche Friedhelm Hillebrand und der Franzose Bernard Ghillebaert entwickelten ab 1984 das Konzept; Hillebrand tippte Sätze und Postkartentexte auf einer Schreibmaschine und kam so auf 160 Zeichen als ausreichende Länge. Der Finne Matti Makkonen hatte Textnachrichten im Mobilfunk schon 1984 vorgeschlagen und wird in vielen Ländern ebenfalls „Vater der SMS“ genannt.",
+      "beteiligte": [
+        {"person": "Matti Makkonen", "land": "Finnland", "jahr": 1984, "rolle": "vorlaeufer", "beitrag": "Schlug 1984 vor, Textnachrichten über das Mobilfunknetz zu verschicken."},
+        {"person": "Bernard Ghillebaert", "land": "Frankreich", "jahr": 1984, "rolle": "parallel", "beitrag": "Entwickelte mit Hillebrand die Idee, Nachrichten über den Steuerkanal des Netzes zu schicken, der sonst nur Verbindungsdaten trägt."},
+        {"person": "Friedhelm Hillebrand", "land": "Deutschland", "jahr": 1985, "rolle": "durchbruch", "beitrag": "Leitete die Arbeitsgruppe für Nicht-Sprachdienste im GSM-Standard und legte die Länge von 160 Zeichen fest."},
+        {"person": "Neil Papworth", "land": "Großbritannien", "jahr": 1992, "rolle": "verbesserer", "beitrag": "Schickte am 3. Dezember 1992 als junger Ingenieur die erste SMS – „Merry Christmas“ – von einem Computer auf ein Handy."}
+      ],
+      "konzept_seit": "1984 (Textnachrichten-Idee im GSM-Projekt)",
+      "verbreitung": "Die SMS galt anfangs eher als Nebenprodukt, etwa für Mitteilungen der Netzbetreiber an ihre Kunden. Erst als man Ende der 1990er-Jahre Nachrichten zwischen verschiedenen Netzen schicken konnte und Handys billiger wurden, explodierte die Nutzung. Weil GSM ein gemeinsamer Standard war, funktionierte die SMS auf allen GSM-Handys der Welt.",
+      "credits": "Die SMS hat keinen einzelnen Erfinder: Makkonen hatte früh die Idee, Hillebrand und Ghillebaert machten daraus einen Standard, und viele weitere Ingenieure arbeiteten mit. Hillebrand „Vater der SMS“ zu nennen, ist vertretbar, solange man das Team nicht vergisst.",
+      "ampel": "teils",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): SMS – Geschichte", "url": "https://en.wikipedia.org/wiki/SMS"},
+        {"titel": "Wikipedia (en): Friedhelm Hillebrand", "url": "https://en.wikipedia.org/wiki/Friedhelm_Hillebrand"},
+        {"titel": "Wikipedia (de): Short Message Service", "url": "https://de.wikipedia.org/wiki/Short_Message_Service"}
+      ]
+    },
+    {
+      "id": "gps",
+      "name": "GPS (Satellitennavigation)",
+      "bekannt_als": {
+        "person": "Bradford Parkinson",
+        "jahr": 1973,
+        "was": "Vater des GPS"
+      },
+      "wirklich_zuerst": "Kurz nach dem Start von Sputnik 1957 merkten William Guier und George Weiffenbach an der Johns-Hopkins-Universität, dass man aus der Frequenzverschiebung des Funksignals die Bahn des Satelliten berechnen kann – und umgekehrt den eigenen Standort. Daraus entstand das Navigationssystem Transit der US-Marine, das ab 1964 lief. Roger Easton brachte mit dem Programm Timation genaue Uhren in Satelliten; Parkinson führte 1973 diese Ansätze im GPS-Programm zusammen.",
+      "beteiligte": [
+        {"person": "William Guier & George Weiffenbach", "land": "USA", "jahr": 1957, "rolle": "vorlaeufer", "beitrag": "Bestimmten die Bahn von Sputnik aus dem Doppler-Effekt seines Funksignals – die Grundidee der Satellitennavigation."},
+        {"person": "Ivan Getting", "land": "USA", "jahr": 1960, "rolle": "parallel", "beitrag": "Förderte als Leiter einer Forschungsorganisation für die US-Luftwaffe die Studien zu einem satellitengestützten Ortungssystem."},
+        {"person": "Roger Easton", "land": "USA", "jahr": 1967, "rolle": "vorlaeufer", "beitrag": "Entwickelte im Forschungslabor der US-Marine das Programm Timation mit hochgenauen Zeitsignalen aus Satelliten – das Herzstück von GPS."},
+        {"person": "Bradford Parkinson", "land": "USA", "jahr": 1973, "rolle": "durchbruch", "beitrag": "Leitete als Oberst der US-Luftwaffe das gemeinsame Programm und legte 1973 mit seinem Team die Grundarchitektur von GPS fest."},
+        {"person": "Gladys West", "land": "USA", "jahr": 1978, "rolle": "verbesserer", "beitrag": "Berechnete als Mathematikerin der US-Marine genaue Modelle der Erdform, die für präzise Satellitenbahnen und damit für GPS wichtig wurden. Sie wird manchmal übertrieben „Erfinderin von GPS“ genannt."}
+      ],
+      "konzept_seit": "Funknavigation mit Bodensendern seit dem Zweiten Weltkrieg; Satellitennavigation seit 1957/58",
+      "verbreitung": "GPS wurde vom US-Militär mit Milliarden aus Steuergeld gebaut; der erste Satellit startete 1978, voll einsatzbereit war das System 1995. Nachdem 1983 ein vom Kurs abgekommenes koreanisches Passagierflugzeug abgeschossen worden war, kündigten die USA an, GPS auch für zivile Nutzer freizugeben. Seit dem 2. Mai 2000 haben alle die volle Genauigkeit; heute gibt es zusätzlich Systeme aus Europa, Russland und China.",
+      "credits": "Parkinson verdient den Titel „Vater des GPS“ als Leiter, der die Ideen zusammenführte. GPS ist aber Teamwork: Guier, Weiffenbach und das Transit-Team, Easton mit den Satellitenuhren, Getting und viele andere – auch Mathematikerinnen wie Gladys West, deren Beitrag lange übersehen wurde.",
+      "ampel": "teils",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): Global Positioning System – Geschichte", "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"},
+        {"titel": "Wikipedia (en): Transit (Satellitensystem)", "url": "https://en.wikipedia.org/wiki/Transit_(satellite)"},
+        {"titel": "Wikipedia (en): Gladys West", "url": "https://en.wikipedia.org/wiki/Gladys_West"},
+        {"titel": "Wikipedia (en): Bradford Parkinson", "url": "https://en.wikipedia.org/wiki/Bradford_Parkinson"}
+      ]
+    },
+    {
+      "id": "smartphone",
+      "name": "Smartphone",
+      "bekannt_als": {
+        "person": "Steve Jobs",
+        "jahr": 2007,
+        "was": "Erfinder des Smartphones"
+      },
+      "wirklich_zuerst": "Schon 1994 kam in den USA ein Mobiltelefon mit Touchscreen in den Handel, das E-Mails, Kalender, Adressbuch und eingebaute Programme hatte. Ab 1996 folgten aufklappbare Telefone mit kleiner Tastatur und Internetzugang. Jobs stellte 2007 also nicht das erste Smartphone vor, sondern eines, das mit großem Mehrfinger-Bildschirm und sehr einfacher Bedienung den Massenmarkt eroberte – er selbst sprach davon, das Telefon „neu zu erfinden“.",
+      "beteiligte": [
+        {"person": "Entwicklerteam eines US-Computerkonzerns", "land": "USA", "jahr": 1994, "rolle": "vorlaeufer", "beitrag": "Brachte das erste Telefon mit Touchscreen, E-Mail und eingebauten Programmen auf den Markt; es verkaufte sich nur in kleiner Stückzahl."},
+        {"person": "Wayne Westerman", "land": "USA", "jahr": 1999, "rolle": "vorlaeufer", "beitrag": "Erforschte an der Universität Delaware die Steuerung mit mehreren Fingern auf einer Fläche. Seine Firma wurde 2005 von dem Konzern übernommen, der 2007 das bekannte Smartphone vorstellte."},
+        {"person": "Steve Jobs", "land": "USA", "jahr": 2007, "rolle": "durchbruch", "beitrag": "Stellte am 9. Januar 2007 ein Telefon mit großem Mehrfinger-Touchscreen vor; ab 2008 konnten fremde Entwickler Apps dafür anbieten."}
+      ],
+      "konzept_seit": "1990er-Jahre (Verbindung von Telefon und Taschencomputer)",
+      "verbreitung": "Den Durchbruch brachten eine sehr einfache Fingerbedienung, ein vollwertiger Internet-Browser, schnelle Mobilfunknetze und ein Laden für Apps, an denen Tausende Entwickler mitverdienten. Große Werbekampagnen und schnell folgende Konkurrenzgeräte machten das Smartphone innerhalb weniger Jahre zum Alltagsgegenstand.",
+      "credits": "Jobs und sein Team haben das Smartphone nicht erfunden, aber so gut gemacht, dass es fast alle wollten – eine große Leistung in Design und Marketing. Die Idee und erste Geräte gab es mehr als zehn Jahre früher. Fair ist: Erfunden haben es viele, populär gemacht hat es vor allem dieses eine Gerät.",
+      "ampel": "mythos",
+      "pruefung": "fachwissen",
+      "quellen": [
+        {"titel": "Wikipedia (en): Smartphone – Geschichte", "url": "https://en.wikipedia.org/wiki/Smartphone"},
+        {"titel": "Wikipedia (de): Smartphone", "url": "https://de.wikipedia.org/wiki/Smartphone"},
+        {"titel": "Wikipedia (en): Erstes Touchscreen-Telefon von 1994", "url": "https://en.wikipedia.org/wiki/IBM_Simon"}
+      ]
+    }
+  ]
+}

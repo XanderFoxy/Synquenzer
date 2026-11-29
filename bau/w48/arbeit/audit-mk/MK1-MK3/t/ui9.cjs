@@ -1,0 +1,13 @@
+const {open,sleep,chromium}=require('./blib.cjs');
+(async()=>{const b=await chromium.launch({args:['--autoplay-policy=no-user-gesture-required']});const {ctx,p,errs,T}=await open(b,'www',428,926);const L=s=>console.log(s);
+ let net=0;p.on('request',r=>{if(!/127\.0\.0\.1/.test(r.url()))net++;});
+ await p.evaluate(()=>SYNQUENZER.newProject({init:true}));await sleep(1200);
+ const ti=await p.evaluate(()=>{const i=S.tracks.findIndex(t=>t.kind==='synth');selectTrack(i);setEngine(i,'mk');openEditor();return i;});
+ for(let k=0;k<40;k++){await sleep(250);if(await p.evaluate(()=>!!MKUI.panelInfo()))break;}await sleep(500);
+ await p.mouse.click(200,300);await sleep(300);
+ L('ctx '+await p.evaluate(()=>AU.ctx?AU.ctx.state:'kein'));
+ const n0=net;const res=await p.evaluate(async()=>{try{const r=await SYNQUENZER.perfProbe(['kern']);return r;}catch(e){return{err:String(e)};}});
+ const txt=JSON.stringify(res);L('Probe: '+txt.slice(0,1500));
+ const need=['app','ua','sr','baseLatency','load_med','load_per_engine','load_max','frames_ok','quantum_max_ms','fps_med','longtasks','voices','fall'];
+ const flat=JSON.stringify(res);L('fehlende Felder: '+need.filter(k=>!flat.includes('"'+k+'"')).join(',')+' · Netzaufrufe waehrend Probe '+(net-n0));
+ L('Konsolenfehler: '+(errs.length?errs.join(' | '):'keine'));await b.close();})().catch(e=>{console.error('ABBRUCH',e);process.exit(1);});
