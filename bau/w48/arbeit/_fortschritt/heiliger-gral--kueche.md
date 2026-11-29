@@ -20,3 +20,4 @@ Notizen: arbeit/gral/daten/kueche-notizen/*.md
 - [03:24] Pfannen recherchiert.
 - [03:25] Wasserfilter recherchiert. Nächster Schritt: JSON schreiben (10 Kategorien inkl. Multikocher).
 - [03:30] Recherche fertig. Schreibe JSON in 2 Teilen: arbeit/gral/daten/kueche-notizen/teil_a.py (Kat. 1-5) und teil_b.py (6-10), dann zusammenführen -> kueche.json
+- [03:32] teil_a.json fertig (Airfryer, Multikocher, Mixer, Shaker). Weiter: teil_b.py (Vollautomat, Siebträger, Wasserkocher, Messer, Pfannen, Wasserfilter).
