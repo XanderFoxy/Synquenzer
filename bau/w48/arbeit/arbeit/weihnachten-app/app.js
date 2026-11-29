@@ -173,7 +173,7 @@
       var h = hoehe0 - Math.min(34, gebrannt * 1.3);
       var verz = (-idx * 0.83).toFixed(2) + 's';
       var g = '<g class="kerze' + (an ? ' brennt' : '') + '" data-i="' + idx + '" transform="translate(' + x.toFixed(1) + ' ' + yb.toFixed(1) + ') scale(' + s.toFixed(3) + ')" role="button" tabindex="0" aria-label="Kerze ' + (idx + 1) + (an ? ', brennt' : ', noch aus') + '">' +
-        '<rect x="-40" y="' + (-h - 78) + '" width="80" height="' + (h + 92) + '" fill="transparent"/>' +
+        '<rect x="-48" y="' + (-h - 78) + '" width="96" height="' + (h + 92) + '" fill="transparent"/>' +
         '<rect x="-22" y="' + (-h) + '" width="44" height="' + (h + 6) + '" rx="3" fill="url(#wachs)"/>' +
         '<rect x="-22" y="' + (-h) + '" width="44" height="' + (h + 6) + '" rx="3" fill="url(#wachsLicht)"/>' +
         '<ellipse cy="' + (-h) + '" rx="22" ry="6" fill="#df5752"/>' +

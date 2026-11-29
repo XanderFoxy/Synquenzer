@@ -8,3 +8,4 @@
 - 2. Stand: Recherche abgeschlossen (inkl. finger_weg-Belege, Preise). Commons per curl nicht erreichbar -> bild überall null.
 - Nächster Schritt: quellen.py (Q + K-Hilfsfunktion), dann teil1.py (kleinteile+haushalt), teil2.py (mythen+reparieren), teil3.py (handy+basteln+finger_weg), finder.py, bau.py
 - quellen.py geschrieben (Q-Kürzel, K(), kauf())
+- teil1.py fertig (z01–z14: kleinteile z01–z07, haushalt z08–z14)

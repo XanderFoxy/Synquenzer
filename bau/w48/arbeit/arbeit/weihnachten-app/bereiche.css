@@ -114,7 +114,7 @@
 .zl-fuss { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 4px; }
 .zl-mehr { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-weight: 700; text-decoration: none; color: var(--gold-hell); }
 .zl-mehr svg { width: 16px; height: 16px; }
-.zl-quelle { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; font-size: 13px; color: var(--text-leise); text-decoration: none; }
+.zl-quelle { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 13px; color: var(--text-leise); text-decoration: none; }
 .zl-quelle svg { width: 14px; height: 14px; flex: none; }
 .zl-nav { display: flex; align-items: center; justify-content: center; gap: 18px; }
 .zl-zaehler { font-family: var(--zier); color: var(--gold); min-width: 64px; text-align: center; font-weight: 600; }
