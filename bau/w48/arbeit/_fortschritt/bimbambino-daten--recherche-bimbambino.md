@@ -6,3 +6,8 @@ Stand: Start (2026-11-29)
 - (noch nichts)
 ## Nächster Schritt
 - Websuche: Wikipedia de "Bim Bam Bino", fernsehserien.de
+## 02:50 Teilschritt 1
+- Wikipedia roh geholt nach .../arbeit/fanseiten/notizen-bimbambino/roh/ (Skripte hol.sh, wt.py; WP drosselt -> wenige Titel je Aufruf)
+- Notizen: .../arbeit/fanseiten/notizen-bimbambino/notizen.md
+- Glaskuppel-Spur: Die Bobobobs (Galeone unter Glaskuppel) – Belege sammeln
+- Nächster: fernsehserien.de BBB + Bobobobs + David; Sendetermine

@@ -1,6 +1,6 @@
 # Fortschritt: Recherche Weihnachten Gedichte/Rezepte/Advent
 Ziel: arbeit/musik/daten/weihnachten-extras.json
-Bausteine in scratchpad/_bausteine_wextras/ (gedichte.json, rezepte.json, advent.json) -> am Ende zusammenfuegen.
+Bausteine in scratchpad/arbeit/musik/weihnachten-extras-bau/ (gedichte.json, rezepte.json, advent.json) -> am Ende zusammenfuegen.
 
 ## Stand
 - [ ] Gedichte (mind. 15, gemeinfrei, Volltext mit Quelle)
