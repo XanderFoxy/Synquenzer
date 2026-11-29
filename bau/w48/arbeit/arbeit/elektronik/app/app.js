@@ -476,15 +476,14 @@ async function init() {
   window.addEventListener('hashchange', route);
   await route();
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    let gewollt = false, neu = false;
     navigator.serviceWorker.register('sw.js').then((reg) => {
-      const zeig = (w) => { if (!w) return; $('#update').classList.add('an'); $('#update-jetzt').onclick = () => w.postMessage('jetzt'); };
+      const zeig = (w) => { if (!w) return; $('#update').classList.add('an'); $('#update-jetzt').onclick = () => { gewollt = true; w.postMessage('jetzt'); }; };
       if (reg.waiting && navigator.serviceWorker.controller) zeig(reg.waiting);
       reg.addEventListener('updatefound', () => { const w = reg.installing; w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) zeig(w); }); });
     }).catch(() => { /* ohne Offline-Modus */ });
     // Nur nach „Jetzt laden“ neu laden – nicht beim allerersten Einrichten (dort übernimmt der Worker still).
-    const hatteSW = !!navigator.serviceWorker.controller;
-    let neu = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!hatteSW || neu) return; neu = true; location.reload(); });
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!gewollt || neu) return; neu = true; location.reload(); });
   }
 }
 init();

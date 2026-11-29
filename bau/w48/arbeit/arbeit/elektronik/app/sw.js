@@ -4,11 +4,11 @@
 'use strict';
 // >>> automatisch (bau/sw-liste.mjs)
 const V = 'ew-1.0.0';
-const PRUEF = '0093ae4073fd3009';
+const PRUEF = 'c9186cfaa7646430';
 const KERN = ["./","index.html","app.css","app.js","grafik.js","speicher.js","manifest.webmanifest","icon.svg","icon-180.png","daten/index.json"];
 const REST = ["daten/faelle.json","daten/modul-a.json","daten/modul-b.json","daten/modul-c.json","daten/modul-d.json","daten/modul-e.json","daten/reparatur.json","icon-192.png","icon-512.png","icon-maskable-512.png","ueb-labor.js","ueb-mm.js","uebungen.js"];
 // <<< automatisch
-const CACHE = 'elektronik-werkstatt-' + V;
+const CACHE = 'elektronik-werkstatt-' + V + '-' + PRUEF; // jede Fassung eigener Speicher: nie alte und neue Dateien gemischt
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) =>

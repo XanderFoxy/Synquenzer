@@ -21,6 +21,9 @@ const KOPIE = path.join(__dirname, 'pruef', '_update-kopie');
     // neue Fassung: sw.js ändern
     const sw = path.join(KOPIE, 'sw.js'); fs.writeFileSync(sw, fs.readFileSync(sw, 'utf8').replace(/const PRUEF = '[^']*'/, "const PRUEF = 'neu-123'"));
     await p.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); await r.update(); });
+    await p.waitForTimeout(3000);
+    out.push('Zustand: ' + await p.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return JSON.stringify({ inst: r.installing?.state, wait: r.waiting?.state, akt: r.active?.state, caches: await caches.keys() }); }));
+    console.log(out.join('\n'));
     await p.waitForSelector('#update.an', { timeout: 10000 });
     out.push('Neue Fassung: Banner erscheint');
     const vorher = await p.evaluate(() => performance.timeOrigin);

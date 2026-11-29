@@ -333,6 +333,9 @@ float weichesLicht(float b, float x){ x = clamp(x, -0.5, 0.5); return x <= 0.0 ?
 // geführter Filter: Basis aus Koeffizienten (ā, b̄) in verkleinerter Auflösung; Halo-Bremse: ā≈1 = harte Kante → Band aus
 float B(sampler2D k, float s, float l){ vec2 ab = K(k, s).rg; return ab.x*l + ab.y; }
 float A(sampler2D k, float s){ return 1.0 - 0.85*smoothstep(0.55, 0.95, K(k, s).r); }
+// 1.0 Halo-Bremse aus dem Koeffizienten ā eines geführten Filters: Varianz im Fenster v = eps·ā/(1−ā); starke Kanten (Streuung
+// ≳ 16–32 Stufen im Fenster) → Band leiser. Gesichtszüge und Texturen liegen darunter und bleiben voll.
+float vBremse(float a, float eps){ float v = eps*clamp(a, 0.0, 0.999)/max(1.0 - a, 1e-3); return 1.0 - 0.85*smoothstep(0.004, 0.016, v); }
 // Ansicht „wo wirkt es“: Bild grau gedämpft, Farbe f (kodiert) mit Gewicht w
 vec3 ansicht(vec3 c, float w, vec3 f){ float g = 0.1 + 0.5*kod1(dot(c, LW)); return lin(mix(vec3(g), f, clamp(w, 0.0, 1.0)*0.88)); }
 `;
@@ -560,15 +563,15 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   lfJ0: KOPF + `uniform sampler2D mk; void main(){ float I = E().r, p = M(mk); aus = vec4(I, p, I*I, I*p); }`,
   lfJ2: KOPF + `uniform float eps; void main(){ vec4 m = E(); float v = max(m.b - m.r*m.r, 0.0), a = (m.a - m.r*m.g)/(v + eps); a = clamp(a, -40.0, 40.0); aus = vec4(a, m.g - a*m.r, 0.0, 1.0); }`,
   // r = Basis 1,2 % (Struktur/Form), g = Basis 4 % (Licht), b = Halo-Bremse, a = Motiv-Maske kantengeführt
-  lfKarte: KOPF + `uniform sampler2D k2; uniform sampler2D k3; uniform sampler2D kj; uniform vec3 s; uniform int mitJ;
+  lfKarte: KOPF + `uniform sampler2D k2; uniform sampler2D k3; uniform sampler2D kj; uniform vec3 s; uniform int mitJ; uniform vec2 eps;
 void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   // Halo-Bremse: ā nahe 1 = harte Kante im Fenster (Gesichtszüge bleiben darunter) → Bänder dort leiser, kein Saum, kein Schein
-  float br = (1.0 - 0.8*smoothstep(0.6, 0.92, K(k2, s.x).r))*(1.0 - 0.8*smoothstep(0.6, 0.92, K(k3, s.y).r));
+  float br = vBremse(K(k2, s.x).r, eps.x)*vBremse(K(k3, s.y).r, eps.y);
   vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
   aus = vec4(b2, b3, br, mo); }`,
   lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
 uniform int mitMk; uniform int mitHaut; uniform int mitLf; uniform int zeige;
-uniform float st; uniform float s1; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv;
+uniform float st; uniform float s1; uniform float eps1; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv;
 uniform vec4 reg; uniform float seiten;
 void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 g = reg.xy + uv*reg.zw, d = (g - 0.5)*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; float vr = smoothstep(0.45, 1.15, length(d)/1.41421);
@@ -581,7 +584,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);          // Haare, Stoff, Wimpern: kräftige feine Struktur = keine Haut
   vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
-  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.6, 0.92, ab.x);
+  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = vBremse(ab.x, eps1);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
   float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
   float evx = st*(ev.x*mL*auf - ev.y*(1.0 - mL)*hiS - ev.z*vr*vr*(1.0 - 0.6*mL)*hiS + fuell*mL*(1.0 - smoothstep(0.30, 0.62, b3)));
@@ -895,7 +898,7 @@ function gfGefuehrt(g, Lt, P, rPx, eps) {
 const lfKarte = (mkId) => (g, quelle) => {
   const Lt = luma(g, quelle), ks = g.kurzeSeite, k2 = gfKoeff(g, Lt, RLF[1] * ks, LF_EPS[1]), k3 = gfKoeff(g, Lt, RLF[2] * ks, LF_EPS[2]);
   const P = mkId ? g.raster(mkId) : null, kj = P && !ist1x1(P) ? gfGefuehrt(g, Lt, P, RLF_J * ks, 0.004) : null;
-  const o = g.pass(prog(g, 'lfKarte'), { s: [k2.s, k3.s, kj ? kj.s : 1], mitJ: kj ? 1 : 0 }, { ein: Lt, k2: k2.tex, k3: k3.tex, kj: kj ? kj.tex : Lt }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h));
+  const o = g.pass(prog(g, 'lfKarte'), { s: [k2.s, k3.s, kj ? kj.s : 1], mitJ: kj ? 1 : 0, eps: [LF_EPS[1], LF_EPS[2]] }, { ein: Lt, k2: k2.tex, k3: k3.tex, kj: kj ? kj.tex : Lt }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h));
   g.frei(Lt); g.frei(k2.tex); g.frei(k3.tex); if (kj) g.frei(kj.tex); return o;
 };
 function rendereLichtform(ctx, ein, s, maske) {
@@ -908,7 +911,7 @@ function rendereLichtform(ctx, ein, s, maske) {
   const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
   const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
   const o = ctx.pass(prog(ctx, 'lichtform'), {
-    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, ev: w.ev, gD: w.gD,
+    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], ev: w.ev, gD: w.gD,
     tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
   }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });

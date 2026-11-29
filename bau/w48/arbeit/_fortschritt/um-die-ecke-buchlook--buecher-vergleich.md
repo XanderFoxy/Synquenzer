@@ -18,3 +18,6 @@ Start: 2026-11-29. Arbeitsordner: arbeit/umdieecke/buchlook/
 - Unipart: kein weiterer Beleg.
 - Nächster Schritt: vergleich.json per Skript bauen (buchlook/bau_vergleich.py), dann stil.md
 - vergleich.json gebaut (bau_vergleich.py), nächster Schritt stil.md
+## FERTIG
+- buchlook/vergleich.json (5 Kandidaten, ISBN-Prüfziffern ok, Cover nur als Suchlinks), buchlook/stil.md (Stil + App-Regeln + Namensvorschläge Best-of)
+- Bericht an Hauptsitzung übergeben.
