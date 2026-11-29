@@ -72,6 +72,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
         for c in lines:
             jy=W.year(c['jahr'] or '')
             if jy and abs(jy-y)<=1: pick=c; break
+        if not pick and sm and not W.year(sm[0]['jahr'] or ''): pick=sm[0]
         if not pick and deb and lines and not any(W.year(c['jahr'] or '') for c in lines): pick=lines[0]
         if pick: platz,wochen=pick['nums'][0],pick['nums'][1]
     if b.get('nr1_ab'):
@@ -128,7 +129,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     ia=M.get('interpret_kauf') or haupt(b['interpret'])
     tt=M.get('suchtitel') or re.sub(r'\s*\((?:[^)]*(?:Remix|Mix|Version|Edit)[^)]*)\)','',b['titel']).strip()
     kaufen=[]
-    if erst and erst['art'] in ('Single','EP'):
+    if erst and erst['art']=='Single':
         kaufen.append({'shop':'iTunes/Apple Music','art':'original','link':am(f'{ia} {tt}'),'hinweis':M.get('hinweis_single') or f"Original-Single ({erst.get('jahr') or '?'}{(', '+erst['label']) if erst.get('label') else ''}). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."})
     if oa and oa.get('titel'):
         art='compilation' if kompil else ('original' if erst and erst['art'] in ('Album','EP') else 'naechstes_original')
@@ -139,15 +140,23 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
         else: hint=f"Ursprüngliches Album „{oa['titel']}“{jt}: nächster Original-Weg, falls die Single digital fehlt."
         kaufen.append({'shop':'iTunes/Apple Music','art':art,'link':am(f"{ia} {oa['titel']}"),'hinweis':M.get('hinweis_album') or hint})
     if erst and erst['art'] in ('Album','EP') and M.get('single_spaeter'):
-        sp=M['single_spaeter']; kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':f"Single-Fassung ({sp['jahr']}) – erschien erst nach der {'EP' if erst['art']=='EP' else 'dem Album'}."})
+        sp=M['single_spaeter']; kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':f"Single-Fassung ({sp['jahr']}) – erschien erst nach {'der EP' if erst['art']=='EP' else 'dem Album'}."})
     elif erst and erst['art']=='Album' and single_d and not M.get('erstveroeffentlichung'):
         kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':f"Single-Fassung ({single_d[0]}{(', '+label) if label else ''}) – erschien nach dem Album."})
+    rm=re.search(r'\(([^)]*(?:Remix|Mix|Re-Edit|Edit|Rework)[^)]*)\)',b['titel'])
+    if rm and not (erst and rm.group(1) in (erst.get('titel') or '')):
+        kaufen.insert(0,{'shop':'iTunes/Apple Music','art':'original','link':am(f"{ia} {tt} {rm.group(1)}"),'hinweis':f"Hit-Fassung: „{b['titel']}“ – im Shop gezielt diese Fassung wählen; die Urfassung" + (f" ({erst['jahr']})" if erst and erst.get('jahr') else '') + " klingt anders."})
+        for k in kaufen[1:]:
+            if k['art']=='original' and 'Original-Single' in k['hinweis']: k['hinweis']=k['hinweis'].replace('Original-Single','Urfassung als Single',1)
+    elif rm and erst:
+        kaufen[0]['hinweis']=f"Hit-Fassung: „{b['titel']}“ ({erst.get('jahr')}) – im Shop gezielt diese Fassung wählen."
+        if not M.get('suchtitel'): kaufen[0]['link']=am(f"{ia} {tt} {rm.group(1)}")
     extra=[dict({'shop':'iTunes/Apple Music'},**z) for z in M.get('kaufen_extra',[])]
     if not kaufen or all(k['art']=='compilation' for k in kaufen):
         kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':'Suchlink zum Lied beim Hit-Interpreten: Single oder Studioalbum des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg.'})
     kaufen+=extra
     order={'original':0,'naechstes_original':1,'compilation':2}
-    kaufen.sort(key=lambda k:order[k['art']])
+    kaufen.sort(key=lambda k:(order[k['art']], 0 if k['hinweis'].startswith('Hit-Fassung') else 1))
     # ---- Video
     ids=(en or {}).get('youtube') or []
     video={'offiziell_url':('https://www.youtube.com/watch?v='+ids[0]) if ids else None,'suchlink':yt(f"{ia} {tt} official video"),

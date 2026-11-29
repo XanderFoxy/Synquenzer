@@ -8,3 +8,5 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
 - Plan: Segment „Klaviernoten“ unter Lieder (#lieder/noten, #lieder/noten/original, #lieder/noten/frei/<id>, #lieder/noten/original/<id>);
   eigene Dateien noten.js + noten.css (lazy aus bereiche.js), Daten daten/noten-frei.json + daten/noten-original.json (gebaut von _bau/noten-daten-bauen.py);
   eigene SVG-Notendarstellung (2 Systeme, Balken, Bindebögen, Text) + Klavier-Player (Lookahead, Tempo, Hände, Antippen=ab Takt).
+- [05:40] FERTIG Baustein 1: _bau/noten/daten-bauen.py → daten/noten-frei.json (37 KB, 27 Lieder, 14 mit Datei), daten/noten-original.json (53 KB, 30 Lieder; Leise rieselt nur in frei), _bau/noten/verweise.json (47 Lied-IDs → Route).
+- Nächster: noten.js aus _bau/noten/teile/1-kopf.js, 2-satz.js (Parser+SVG), 3-spieler.js, 4-ansicht.js, 5-ende.js; bauen mit _bau/noten/bauen.sh

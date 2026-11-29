@@ -2820,7 +2820,7 @@
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
     "link": "https://music.apple.com/de/search?term=B3%20I.O.I.O.",
-    "hinweis": "Single-Fassung (2002) – erschien erst nach der dem Album."
+    "hinweis": "Single-Fassung (2002) – erschien erst nach dem Album."
    }
   ],
   "video": {
@@ -4981,8 +4981,8 @@
   "kategorie": "jahres_top10",
   "chart": {
    "land": "DE",
-   "platz": null,
-   "wochen": null,
+   "platz": 2,
+   "wochen": 27,
    "liste": "GfK Entertainment / Media Control (offizielle deutsche Single-Charts)",
    "jahrescharts": [
     {
@@ -5025,6 +5025,7 @@
   "hintergrund": "Die in Italien lebende Rumänin Haiducii nahm das Lied von O-Zone fast gleichzeitig neu auf.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(2004)",
+   "https://de.wikipedia.org/wiki/Dragostea_din_tei",
    "https://en.wikipedia.org/wiki/Dragostea_din_tei"
   ],
   "sicherheit": "geprüft"
@@ -5972,28 +5973,28 @@
    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1"
   },
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "Die Eine 2005",
-   "jahr": 1998,
-   "label": "LaCosaMia",
-   "datum": "1998-04-03"
+   "art": "Album",
+   "titel": "Krieg und Frieden",
+   "jahr": 2005,
+   "label": null,
+   "datum": "2005-04-04"
   },
   "original_album": {
-   "titel": "Spiel des Lebens",
-   "jahr": null
+   "titel": "Krieg und Frieden",
+   "jahr": 2005
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Die%20Firma%20Die%20Eine%202005",
-    "hinweis": "Original-Single (1998, LaCosaMia). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "link": "https://music.apple.com/de/search?term=Die%20Firma%20Krieg%20und%20Frieden",
+    "hinweis": "Ursprüngliches Album „Krieg und Frieden“ (2005) – hier erschien das Lied zuerst."
    },
    {
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
-    "link": "https://music.apple.com/de/search?term=Die%20Firma%20Spiel%20des%20Lebens",
-    "hinweis": "Ursprüngliches Album „Spiel des Lebens“: nächster Original-Weg, falls die Single digital fehlt."
+    "link": "https://music.apple.com/de/search?term=Die%20Firma%20Die%20Eine%202005",
+    "hinweis": "Single-Fassung (2005) – erschien erst nach dem Album."
    }
   ],
   "video": {
@@ -6006,7 +6007,9 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(2005)",
    "https://de.wikipedia.org/wiki/Die_Eine"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Die Firma – „Die Eine“ (1998, Album „Spiel des Lebens“)",
+  "hinweis": "„Die Eine 2005“ ist eine neue Fassung mit neuem Text; sie erschien zuerst auf dem Album „Krieg und Frieden“, drei Monate später als Maxi-Single (Seven Days)."
  },
  {
   "id": "h2005-105",
@@ -8767,7 +8770,7 @@
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
     "link": "https://music.apple.com/de/search?term=Shaggy%20Feel%20the%20Rush%20%28Mascots%20Song%29",
-    "hinweis": "Single-Fassung (2008) – erschien erst nach der dem Album."
+    "hinweis": "Single-Fassung (2008) – erschien erst nach dem Album."
    }
   ],
   "video": {
@@ -9223,7 +9226,7 @@
     "shop": "iTunes/Apple Music",
     "art": "naechstes_original",
     "link": "https://music.apple.com/de/search?term=Ich%20%2B%20Ich%20So%20soll%20es%20bleiben",
-    "hinweis": "Single-Fassung (2008) – erschien erst nach der dem Album."
+    "hinweis": "Single-Fassung (2008) – erschien erst nach dem Album."
    }
   ],
   "video": {
@@ -12778,8 +12781,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Lykke%20Li%20I%20Follow%20Rivers%20The%20Magician%20Remix",
+    "hinweis": "Hit-Fassung: „I Follow Rivers (The Magician Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2011) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Lykke%20Li%20I%20Follow%20Rivers",
-    "hinweis": "Original-Single (2011, LL Recordings). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2011, LL Recordings). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -12838,8 +12847,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Asaf%20Avidan%20One%20Day%20/%20Reckoning%20Song%20Wankelmut%20Remix",
+    "hinweis": "Hit-Fassung: „One Day / Reckoning Song (Wankelmut Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2012) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Asaf%20Avidan%20One%20Day%20/%20Reckoning%20Song",
-    "hinweis": "Original-Single (2012, Fine). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2012, Fine). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -14328,8 +14343,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Mr.%20Probz%20Waves%20Robin%20Schulz%20Remix",
+    "hinweis": "Hit-Fassung: „Waves (Robin Schulz Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2013) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Mr.%20Probz%20Waves",
-    "hinweis": "Original-Single (2013, Left Lane). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2013, Left Lane). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -14626,8 +14647,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Lilly%20Wood%20Prayer%20in%20C%20Robin%20Schulz%20Remix",
+    "hinweis": "Hit-Fassung: „Prayer in C (Robin Schulz Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2014) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Lilly%20Wood%20Prayer%20in%20C",
-    "hinweis": "Original-Single (2014, TONSPIEL). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2014, TONSPIEL). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -15327,10 +15354,10 @@
   },
   "erstveroeffentlichung": {
    "art": "Single",
-   "titel": "Cheerleader",
-   "jahr": 2012,
-   "label": "Oufah",
-   "datum": "2012"
+   "titel": "Cheerleader (Felix Jaehn Remix)",
+   "jahr": 2014,
+   "label": null,
+   "datum": "2014-05-19"
   },
   "original_album": {
    "titel": "Me 4 U",
@@ -15341,8 +15368,8 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Omi%20Cheerleader",
-    "hinweis": "Original-Single (2012, Oufah). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "link": "https://music.apple.com/de/search?term=Omi%20Cheerleader%20Felix%20Jaehn%20Remix",
+    "hinweis": "Hit-Fassung: „Cheerleader (Felix Jaehn Remix)“ (2014) – im Shop gezielt diese Fassung wählen."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -15363,7 +15390,9 @@
    "https://en.wikipedia.org/wiki/Cheerleader_%28Omi_song%29",
    "https://en.wikipedia.org/wiki/Me_4_U"
   ],
-  "sicherheit": "geprüft"
+  "sicherheit": "geprüft",
+  "vorlage": "Omi – „Cheerleader“, Urfassung (Single 2012)",
+  "hinweis": "Die Urfassung erschien am 29. Juli 2012 als Single; der Hit war der Remix von Felix Jaehn (Single vom 19. Mai 2014, später bei Ultra Records)."
  },
  {
   "id": "h2015-267",
@@ -16157,8 +16186,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Matt%20Simons%20Catch%20%26%20Release%20Deepend%20Remix",
+    "hinweis": "Hit-Fassung: „Catch & Release (Deepend Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2015) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Matt%20Simons%20Catch%20%26%20Release",
-    "hinweis": "Original-Single (2015). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2015). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    }
   ],
   "video": {
@@ -16663,8 +16698,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Imany%20Don%E2%80%99t%20Be%20So%20Shy%20Filatov%20%26%20Karas%20Remix",
+    "hinweis": "Hit-Fassung: „Don’t Be So Shy (Filatov & Karas Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2015) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Imany%20Don%E2%80%99t%20Be%20So%20Shy",
-    "hinweis": "Original-Single (2015). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2015). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -17675,7 +17716,7 @@
   "kategorie": "jahres_top10",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 6,
    "wochen": null,
    "liste": "GfK Entertainment / Media Control (offizielle deutsche Single-Charts)",
    "jahrescharts": [
@@ -17684,7 +17725,8 @@
      "platz": 9
     }
    ],
-   "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1"
+   "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1",
+   "platz_quelle": "en.wikipedia (Charttabelle)"
   },
   "erstveroeffentlichung": {
    "art": "Single",
@@ -18371,8 +18413,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Namika%20Je%20ne%20parle%20pas%20fran%C3%A7ais%20Remix",
+    "hinweis": "Hit-Fassung: „Je ne parle pas français (Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2018) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Namika%20Je%20ne%20parle%20pas%20fran%C3%A7ais",
-    "hinweis": "Original-Single (2018, Jive Records). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2018, Jive Records). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -19130,7 +19178,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=El%20Profesor%20Bella%20Ciao%20Hugel",
-    "hinweis": "Original-Single (2018). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Hit-Fassung: „Bella Ciao (Hugel Remix)“ (2018) – im Shop gezielt diese Fassung wählen."
    }
   ],
   "video": {
@@ -22348,8 +22396,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Saint%20Jhn%20Roses%20Imanbek%20Remix",
+    "hinweis": "Hit-Fassung: „Roses (Imanbek Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2019) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Saint%20Jhn%20Roses",
-    "hinweis": "Original-Single (2019, Godd Complexx). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2019, Godd Complexx). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -22820,8 +22874,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Saweetie%20Best%20Friend%20Remix",
+    "hinweis": "Hit-Fassung: „Best Friend (Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2021) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Saweetie%20Best%20Friend",
-    "hinweis": "Original-Single (2021, Warner). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2021, Warner). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    }
   ],
   "video": {
@@ -23089,12 +23149,6 @@
    "label": "RCA Records"
   },
   "kaufen": [
-   {
-    "shop": "iTunes/Apple Music",
-    "art": "original",
-    "link": "https://music.apple.com/de/search?term=M%C3%A5neskin%20Beggin%E2%80%99",
-    "hinweis": "Original-Single (2017, RCA Records). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
-   },
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
@@ -24148,8 +24202,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Riton%20Friday%20Dopamine%20Re-Edit",
+    "hinweis": "Hit-Fassung: „Friday (Dopamine Re-Edit)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2021) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Riton%20Friday",
-    "hinweis": "Original-Single (2021, Ministry of Sound). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2021, Ministry of Sound). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    }
   ],
   "video": {
@@ -25266,8 +25326,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
+    "link": "https://music.apple.com/de/search?term=Elton%20John%20Cold%20Heart%20Pnau%20Remix",
+    "hinweis": "Hit-Fassung: „Cold Heart (Pnau Remix)“ – im Shop gezielt diese Fassung wählen; die Urfassung (2021) klingt anders."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Elton%20John%20Cold%20Heart",
-    "hinweis": "Original-Single (2021, EMI). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Urfassung als Single (2021, EMI). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -25975,14 +26041,20 @@
    ],
    "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1"
   },
-  "erstveroeffentlichung": null,
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Prada",
+   "jahr": 2023,
+   "label": null,
+   "datum": null
+  },
   "original_album": null,
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
-    "art": "naechstes_original",
+    "art": "original",
     "link": "https://music.apple.com/de/search?term=Cass%C3%B6%20Prada",
-    "hinweis": "Suchlink zum Lied beim Hit-Interpreten: Single oder Studioalbum des Interpreten selbst nehmen – Fremd-Sampler nur als letzter Ausweg."
+    "hinweis": "Original-Single (2023). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
    }
   ],
   "video": {
@@ -25996,7 +26068,9 @@
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(2024)",
    "https://de.wikipedia.org/wiki/Ferrari_Horses"
   ],
-  "sicherheit": "aus_wissen"
+  "sicherheit": "geprüft",
+  "vorlage": "D-Block Europe feat. Raye – „Ferrari Horses“ (2020)",
+  "hinweis": "„Prada“ ist Cassös Remix von „Ferrari Horses“; genaues Datum und Label hier nicht belegt."
  },
  {
   "id": "h2023-458",
@@ -26325,7 +26399,7 @@
   "kategorie": "jahres_top10",
   "chart": {
    "land": "DE",
-   "platz": null,
+   "platz": 9,
    "wochen": null,
    "liste": "GfK Entertainment / Media Control (offizielle deutsche Single-Charts)",
    "jahrescharts": [
@@ -26334,7 +26408,8 @@
      "platz": 10
     }
    ],
-   "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1"
+   "wochen_bedeutung": "wochen = Wochen in den Top 100 insgesamt (laut Wikipedia-Liedartikel); wochen_platz_1 = Wochen auf Platz 1",
+   "platz_quelle": "en.wikipedia (Charttabelle; dort 11 und später 9)"
   },
   "erstveroeffentlichung": {
    "art": "Single",
@@ -26510,7 +26585,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Bennett%20Vois%20sur%20ton%20chemin%20Techno%20Mix",
-    "hinweis": "Original-Single (2023). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."
+    "hinweis": "Hit-Fassung: „Vois sur ton chemin (Techno Mix)“ (2023) – im Shop gezielt diese Fassung wählen."
    }
   ],
   "video": {

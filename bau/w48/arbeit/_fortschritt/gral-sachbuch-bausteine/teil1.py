@@ -146,7 +146,7 @@ K.append({
   "deutsche_ausgabe": "Goldmann, München 2007; heute auch als Taschenbuch.",
   "preis_ca_eur": 13,
   "preis_hinweis": "ca., Taschenbuch; Schätzung; gebraucht sehr günstig",
-  "warum": "Precht ordnet die Philosophie nach Kants drei Fragen: Was kann ich wissen? Was soll ich tun? Was darf ich hoffen? Jedes Kapitel beginnt mit einer Geschichte oder einem Denker und verbindet sie mit Erkenntnissen aus Hirnforschung und Psychologie. Das Buch hat Hunderttausende zum ersten Mal zur Philosophie gebracht und ist in 32 Sprachen erschienen.",
+  "warum": "Precht ordnet die Philosophie nach Kants drei Fragen – was kann ich wissen, was soll ich tun, was darf ich hoffen. Jedes Kapitel beginnt mit einer Geschichte oder einem Denker und verbindet sie mit Erkenntnissen aus Hirnforschung und Psychologie. Das Buch hat Hunderttausende zum ersten Mal zur Philosophie gebracht und ist in 32 Sprachen erschienen.",
   "einzigartig": {
    "was_nur_er_kann": "Verknüpft klassische Philosophie mit Hirnforschung und Alltagsfragen in kurzen, abgeschlossenen Kapiteln – man kann überall einsteigen.",
    "gegenueber": "Kritiker in FAZ und Süddeutscher Zeitung fanden es zu flott und zu urteilsfreudig; wer die Denker selbst kennenlernen will, greift zu Weischedels ‚Philosophischer Hintertreppe‘ oder zu Nagels Reclam-Bändchen.",
