@@ -10,3 +10,4 @@ Bausteine fertig: DK NO SE FI IS EE. Naechste: LV LT PL CZ
 Bausteine fertig bis PL
 Bausteine fertig bis CZ
 Bausteine fertig bis SK
+Bausteine fertig bis HU
