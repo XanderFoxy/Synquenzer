@@ -74,12 +74,14 @@ async function pruefeFlaeche(page, wo) {
     });
     const namen = [...document.querySelectorAll('.k-name')].filter(n => n.scrollWidth > n.clientWidth + 1 || n.scrollHeight > n.clientHeight + 1).map(n => n.textContent);
     const plak = [...document.querySelectorAll('.plak')].filter(n => n.scrollWidth > n.clientWidth + 1).map(n => n.textContent);
-    return { klein, breit: document.documentElement.scrollWidth - innerWidth, namen, plak };
+    const gekuerzt = [...document.querySelectorAll('body *')].filter(el => { const s = getComputedStyle(el); return s.textOverflow === 'ellipsis' && s.visibility !== 'hidden' && el.getClientRects().length && el.scrollWidth > el.clientWidth + 1; }).map(el => el.textContent.trim());
+    return { klein, breit: document.documentElement.scrollWidth - innerWidth, namen, plak, gekuerzt };
   });
   ok(r.klein.length === 0, `${wo}: Tippflächen ≥ 44 px${r.klein.length ? ' – zu klein: ' + r.klein.join(' | ') : ''}`);
   ok(r.breit <= 0, `${wo}: kein seitliches Scrollen (${r.breit})`);
   ok(r.namen.length === 0, `${wo}: alle Namen passen in die Kachel${r.namen.length ? ' – ' + r.namen.join(', ') : ''}`);
   ok(r.plak.length === 0, `${wo}: Plaketten ungekürzt${r.plak.length ? ' – ' + r.plak.join(', ') : ''}`);
+  ok(r.gekuerzt.length === 0, `${wo}: kein Text mit … gekürzt${r.gekuerzt.length ? ' – ' + r.gekuerzt.join(' | ') : ''}`);
 }
 
 const ANSICHTEN = [
@@ -235,6 +237,47 @@ console.log('\nLange drücken (Maus) und alte Adressen');
     ok(await page.locator('dialog[open] ' + pruef).count() === 1, text);
     if (h === '#woche=2026-11-16') await page.screenshot({ path: path.join(FOTOS, '428-woche-voriges.png') });
   }
+  ok(konsole.length === 0, `Konsole ohne Fehler${konsole.length ? ': ' + konsole.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+console.log('\nLange drücken mit dem Finger, Wischen, Blättern-Knöpfe');
+for (const vp of [{ width: 428, height: 926 }, { width: 926, height: 428 }]) {
+  const { ctx, page, konsole } = await neueSeite(vp);
+  const cdp = await ctx.newCDPSession(page);
+  const finger = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y }] });
+  await page.goto(BASIS); await page.waitForTimeout(300);
+  // Loslassen nach dem langen Drücken darf nichts im eben geöffneten Blatt treffen (Öffnen-Knopf, abgedunkelter Rand)
+  for (const id of ['synq', 'mischpult', 'foto']) {
+    await page.locator(`.kachel[data-id="${id}"]`).scrollIntoViewIfNeeded();
+    const b = await page.locator(`.kachel[data-id="${id}"] .k-link`).boundingBox();
+    await finger('touchStart', b.x + b.width / 2 - 20, b.y + b.height / 2 + 20); await page.waitForTimeout(900);
+    await finger('touchEnd'); await page.waitForTimeout(600);
+    ok(page.url().includes('/alle/') && await page.evaluate(() => location.hash) === `#app=${id}` && await page.locator('dialog[open]').count() === 1,
+      `${vp.width}: ${id} lange drücken – Blatt bleibt offen, App nicht geöffnet`);
+    if (page.url().includes('/alle/') && await page.locator('dialog[open]').count()) { await page.locator('dialog [data-zu]').tap(); await page.waitForTimeout(400); }
+    else { await page.goto(BASIS); await page.waitForTimeout(300); }
+  }
+  // Wischen, das auf einer Kachel beginnt: scrollt, öffnet nichts
+  await page.evaluate(() => scrollTo(0, 0));
+  const w = await page.locator('.kachel[data-id="mischpult"] .k-link').boundingBox();
+  await finger('touchStart', w.x + w.width / 2, w.y + w.height / 2);
+  for (let i = 1; i <= 8; i++) { await finger('touchMove', w.x + w.width / 2, w.y + w.height / 2 - i * 25); await page.waitForTimeout(30); }
+  await page.waitForTimeout(600); await finger('touchEnd'); await page.waitForTimeout(400);
+  ok(page.url().includes('/alle/') && await page.locator('dialog[open]').count() === 0 && await page.evaluate(() => scrollY) > 0, `${vp.width}: Wischen auf einer Kachel scrollt und öffnet nichts`);
+  // danach öffnet ein kurzer Tipp die App ganz normal
+  await page.locator('.kachel[data-id="atem"]').scrollIntoViewIfNeeded();
+  await Promise.all([page.waitForURL('**/atem/', { timeout: 3000 }).catch(() => {}), page.locator('.kachel[data-id="atem"] .k-name').tap()]);
+  ok(page.url().endsWith('/atem/'), `${vp.width}: kurzer Tipp danach öffnet die App`);
+  await page.goBack(); await page.waitForTimeout(300);
+  // Blättern-Knöpfe in jedem App-Blatt: Namen ungekürzt
+  const ids = await page.evaluate(() => [...document.querySelectorAll('.kachel')].map(k => k.dataset.id));
+  const gekuerzt = [];
+  for (const id of ids) {
+    await page.evaluate(i => { location.hash = 'app=' + i; }, id); await page.waitForTimeout(60);
+    gekuerzt.push(...await page.evaluate(() => [...document.querySelectorAll('dialog[open] .blaettern button')].filter(b => getComputedStyle(b).visibility !== 'hidden' && b.scrollWidth > b.clientWidth + 1).map(b => b.textContent.trim())));
+  }
+  ok(gekuerzt.length === 0, `${vp.width}: Blättern-Knöpfe aller ${ids.length} Blätter ungekürzt${gekuerzt.length ? ' – ' + gekuerzt.join(' | ') : ''}`);
   ok(konsole.length === 0, `Konsole ohne Fehler${konsole.length ? ': ' + konsole.join(' | ') : ''}`);
   await ctx.close();
 }

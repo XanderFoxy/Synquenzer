@@ -297,14 +297,25 @@ float M(sampler2D t){ return clamp(texture(t, uv).r, 0.0, 1.0); }
 // verkleinerte Textur (Faktor s, aufgerundete Größen) an der Stelle dieses Pixels
 vec4 K(sampler2D t, float s){ return texture(t, gl_FragCoord.xy/(s*vec2(textureSize(t, 0)))); }
 float th(float x){ x = clamp(x, -9.0, 9.0); float e = exp(2.0*x); return (e - 1.0)/(e + 1.0); }
-// Tonwert e (kodiert) um d verschieben, weich begrenzt: nie über 0,995 / nie unter 15 % des Werts → kein neues Clipping
-float grenzeAuf(float e, float d){ if (d >= 0.0){ float h = max(0.995 - e, 0.0); return e + h*th(d/max(h, 1e-4)); } float h = max(e, 0.0)*0.85; return e - h*th(-d/max(h, 1e-4)); }
+// 0.8 Tonwert-Wächter (gleiche Kurve wie gl.js FS_WAECHTER): e (kodiert) relativ zum Ausgangswert l0 weich begrenzt.
+// Schulter: ab max(l0, 0,86) weich gegen max(0,985, l0); Fuß: unter min(l0, Boden + 0,10) weich gegen den Boden
+// min(l0, max(0,02, 20 % von l0)). Monoton (keine Tonwertumkehr), Steigung 1 im Normalbereich → kein Clipping, Zeichnung bleibt.
+float toene(float l0, float e){ l0 = max(l0, 0.0);
+  float hi = max(0.985, l0), a = min(max(l0, 0.86), hi - 1e-4); if (e > a){ float h = hi - a; e = a + h*th((e - a)/h); }
+  float lo = min(l0, max(0.02, 0.2*l0)), b = max(min(l0, lo + 0.10), lo + 1e-4); if (e < b){ float h = b - lo; e = b - h*th((b - e)/h); }
+  return e; }
+float grenzeAuf(float e, float d){ return toene(e, e + d); }
+const float KGR = 0.9661;   // Kanal-Grenze linear (≈ 0,985 kodiert = 251/255)
 vec3 mitLuma(vec3 c, float e2){ float Y = dot(c, LW), Y2 = lin1(e2); vec3 o = Y > 1e-6 ? c*(Y2/Y) : vec3(Y2);
-  float m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), 0.996);
+  float m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), KGR);
   if (m > gr && m > Y2) o = vec3(Y2) + (o - vec3(Y2))*clamp((gr - Y2)/(m - Y2), 0.0, 1.0);
   return max(o, 0.0); }
-vec3 schutz(vec3 o, vec3 c){ float Y = dot(o, LW), m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), 0.996);
+vec3 schutz(vec3 o, vec3 c){ float Y = dot(o, LW), m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), KGR);
   if (m > gr && m > Y) o = vec3(Y) + (o - vec3(Y))*clamp((gr - Y)/(m - Y), 0.0, 1.0); return max(o, 0.0); }
+// Farbe in den Farbraum holen: OKLab-Helligkeit und Farbton fest, nur die Buntheit per Bisektion zurück (Kanäle ≤ g)
+vec3 gamutOk(vec3 q, float g){ vec3 r = ausOk(q); if (max(r.r, max(r.g, r.b)) <= g && min(r.r, min(r.g, r.b)) >= -1e-4) return r; float lo = 0.0, hi = 1.0;
+  for (int i = 0; i < 8; i++){ float t = 0.5*(lo + hi); vec3 s = ausOk(vec3(q.x, q.yz*t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
+  return clamp(ausOk(vec3(q.x, q.yz*lo)), 0.0, g); }
 float hautTon(vec3 c){ vec3 o = zuOk(max(c, 0.0)); float C = length(o.yz), h = degrees(atan(o.z, o.y));
   return smoothstep(0.02, 0.045, C)*(1.0 - smoothstep(0.15, 0.21, C))*smoothstep(18.0, 35.0, h)*(1.0 - smoothstep(78.0, 95.0, h))*smoothstep(0.28, 0.42, o.x); }
 // weiches Entkernen: Ausschläge unter der Rauschschwelle t gehen gegen 0, große bleiben (stetig, steiles Knie, keine Stufe)
@@ -336,13 +347,14 @@ const FS = {
   // Karte (einmal je Bild): Plastizität = Differenz zweier kantenerhaltender Basen (geführte Filter), Halo-Bremse eingerechnet
   mb5: KOPF + `uniform sampler2D kA; uniform sampler2D kB; uniform vec2 s5;
 void main(){ float l = E().r; float bA = B(kA, s5.x, l), bB = B(kB, s5.y, bA); aus = vec4((bA - bB)*A(kA, s5.x)*A(kB, s5.y), bB, 0.0, 1.0); }`,
-  mehrband: KOPF + `uniform sampler2D Lt; uniform sampler2D G1; uniform sampler2D G2; uniform sampler2D G3; uniform sampler2D G4; uniform sampler2D mmK; uniform sampler2D mmG; uniform sampler2D k5; uniform sampler2D haut;
+  mehrband: KOPF + `uniform sampler2D Lt; uniform sampler2D G1; uniform sampler2D G2; uniform sampler2D G3; uniform sampler2D G4; uniform sampler2D mmK; uniform sampler2D mmG; uniform sampler2D k5; uniform sampler2D haut; uniform sampler2D ak; uniform int mitAk;
 uniform vec4 gP; uniform vec4 gN; uniform float g5; uniform vec4 tau; uniform float ueber; uniform int mitHaut; uniform int hautSchaetzen; uniform float hschutz; uniform int zeige; uniform int mit5; uniform int mitMM;
 void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float a1 = F(G1), a2 = F(G2), a3 = F(G3), a4 = F(G4);
   float d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3, d4 = a3 - a4;
   float hs = (mitHaut == 1 ? M(haut) : (hautSchaetzen == 1 ? 0.8*hautTon(c) : 0.0))*hschutz;
-  vec4 sp = vec4(1.0 - 0.45*hs, 1.0 - 0.85*hs, 1.0 - 0.85*hs, 1.0 - 0.3*hs);          // Haut: Poren/Textur geschont, Wimpern/Konturen weniger
+  vec4 km = mitAk == 1 ? texture(ak, uv) : vec4(0.0); hs = max(hs, km.b*hschutz);         // 0.8: Motiv-Karte (G Augen/Lippen/Brauen, B Haut)
+  vec4 sp = vec4((1.0 - 0.45*hs)*(1.0 + 0.9*km.g), (1.0 - 0.85*hs)*(1.0 + 0.6*km.g), 1.0 - 0.85*hs, 1.0 - 0.3*hs);          // Haut: Poren/Textur geschont, Wimpern/Konturen weniger
   vec2 lk = mitMM == 1 ? F4(mmK).rg : vec2(l), lg = mitMM == 1 ? F4(mmG).rg : vec2(l);
   float spK = max(lk.y - lk.x, 0.0), spG = max(lg.y - lg.x, 0.0);
   float br = 1.0 - 0.6*smoothstep(0.25, 0.6, spK);                                    // schon harte Kanten: weniger
@@ -522,12 +534,13 @@ function rendereMehrband(ctx, ein, s, maske) {
   const mmK = n ? minmax(ctx, Lt, klemme(Math.round(2 * px), 1, 4)) : null, mmG = n >= 4 ? minmax(ctx, G[1], klemme(Math.round(3 * px), 1, 8)) : mmK;
   const k5 = mit5 ? ctx.karte('labor-mb5', mbKarte) : null;
   const ht = hautTex(ctx, p.hautRaster), sig = rauschJetzt(ctx.analyse, px), rs = 0.5 + 3.5 * klemme(zahl(p.rauschSchwelle, 40) / 100);
+  const akT = p.akzentRaster ? ctx.raster(p.akzentRaster) : null, ak = ist1x1(akT) ? null : akT;
   const tau = RAUSCH_BAND.map((f) => Math.max(0.003, 2.2 * rs * sig * f));   // Schwelle ≈ 4× Rauschen IM Band (Std) bei Regler 40
   const gP = v.slice(0, 4).map((x, k) => (Math.max(x, 0) / 100) * G_MAX[k] * sg[k].a), gN = v.slice(0, 4).map((x) => Math.max(-x, 0) / 100);
   const o = ctx.pass(prog(ctx, 'mehrband'), {
     gP, gN, g5: (v[4] / 100) * G5_MAX, tau, ueber: 0.02 + 0.25 * (1 - klemme(zahl(p.halo, 60) / 100)), mitHaut: ht ? 1 : 0,
-    hautSchaetzen: !ht && (ctx.gesichter || []).length ? 1 : 0, hschutz: klemme(zahl(p.hautschutz, 60) / 100), zeige, mit5: k5 ? 1 : 0, mitMM: mmK ? 1 : 0,
-  }, { ein, Lt, G1: G[0], G2: G[1], G3: G[2], G4: G[3], mmK: mmK || Lt, mmG: mmG || Lt, k5: k5 || Lt, haut: ht || Lt });
+    hautSchaetzen: !ht && ((ctx.gesichter || []).length || p.hautAuto) ? 1 : 0, hschutz: klemme(zahl(p.hautschutz, 60) / 100), zeige, mit5: k5 ? 1 : 0, mitMM: mmK ? 1 : 0, mitAk: ak ? 1 : 0,
+  }, { ein, Lt, G1: G[0], G2: G[1], G3: G[2], G4: G[3], mmK: mmK || Lt, mmG: mmG || Lt, k5: k5 || Lt, haut: ht || Lt, ak: ak || Lt });
   for (const t of new Set([Lt, ...G, mmK, mmG])) if (t) ctx.frei(t);
   if (zeige) ctx.anzeigeFertig = true;
   return maskiere(ctx, ein, o, maske);

@@ -89,6 +89,29 @@ const FS_AUTOTON = `uniform sampler2D ein; uniform vec3 gain; uniform float g; u
 float bel(float x){ if (g >= 1.0){ float z = x*g; return z <= 0.8 ? z : 0.8 + 0.2*(1.0 - exp(-(z - 0.8)/0.2)); } float c = clamp(x, 0.0, 1.0); float c2 = c*c; return g*x + (1.0 - g)*c2*c2*c2; }
 void main(){ vec3 x = texture(ein, uv).rgb; vec3 y = vec3(bel(x.r*gain.r), bel(x.g*gain.g), bel(x.b*gain.b));
   vec3 e = clamp((zuSrgb(y) - s)/max(w - s, vec3(1e-4)), 0.0, 1.0); aus = vec4(zuLinear(pow(e, gam)), 1.0); }`;
+// 0.8 Tonwert-Wächter (nach allen Stufen, nur wenn etwas bearbeitet wurde): Helligkeit (kodiert) bekommt eine weiche,
+// monotone Schulter und einen weichen Fuß relativ zum Ausgangsbild (ref = Bild nach Retusche, vor WB). Nie heller als
+// 0,985 bzw. das Original, nie dunkler als 20 % des Ausgangswerts (mind. 0,02, außer das Original war dunkler) → kein neues
+// Clipping, keine Tonwertumkehr, Zeichnung bleibt. Farbe: RGB × Helligkeitsverhältnis (Farbton und C/L bleiben), Kanäle über
+// der Grenze: Buntheit in OKLab per Bisektion zurück (L und Farbton fest). Gleiche Kurve wie labor.js toene().
+const FS_WAECHTER = `uniform sampler2D ein; uniform sampler2D ref; uniform float grK; const vec3 LW = vec3(0.2126, 0.7152, 0.0722);
+float k1(float v){ v = max(v, 0.0); return v <= 0.0031308 ? 12.92*v : 1.055*pow(v, 1.0/2.4) - 0.055; }
+float l1(float v){ v = max(v, 0.0); return v <= 0.04045 ? v/12.92 : pow((v + 0.055)/1.055, 2.4); }
+float th(float x){ x = clamp(x, -9.0, 9.0); float e = exp(2.0*x); return (e - 1.0)/(e + 1.0); }
+float toene(float l0, float e){ l0 = max(l0, 0.0);
+  float hi = max(0.985, l0), a = min(max(l0, 0.86), hi - 1e-4); if (e > a){ float h = hi - a; e = a + h*th((e - a)/h); }
+  float lo = min(l0, max(0.02, 0.2*l0)), b = max(min(l0, lo + 0.10), lo + 1e-4); if (e < b){ float h = b - lo; e = b - h*th((b - e)/h); }
+  return e; }
+void main(){ ivec2 P = ivec2(gl_FragCoord.xy); vec4 p = texelFetch(ein, P, 0); vec3 c = max(p.rgb, 0.0), o = max(texelFetch(ref, P, 0).rgb, 0.0);
+  float Y = dot(c, LW), e = k1(Y), e2 = toene(k1(dot(o, LW)), e); vec3 r = c;
+  if (abs(e2 - e) > 1e-6){ float Y2 = l1(e2); r = Y > 1e-7 ? c*(Y2/Y) : vec3(Y2); }
+  float g = max(max(o.r, max(o.g, o.b)), grK), m = max(r.r, max(r.g, r.b));
+  if (m > g){ vec3 q = oklab(r); float lo = 0.0, hi = 1.0;
+    for (int i = 0; i < 8; i++){ float t = 0.5*(lo + hi); vec3 s = oklabZuRgb(vec3(q.x, q.yz*t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
+    r = clamp(oklabZuRgb(vec3(q.x, q.yz*lo)), 0.0, g); }
+  aus = vec4(r, p.a); }`;
+export const WAECHTER_GRENZE = 0.985;
+const WAECHTER_LIN = Math.pow((WAECHTER_GRENZE + 0.055) / 1.055, 2.4);   // Kanal-Grenze linear (≈ 251/255)
 function autoTonWerte(p = {}) {
   const st = p.staerke ?? 1, gw = p.wbGains || [1, 1, 1];
   return { gain: gw.map((v) => v ** st), g: 2 ** ((p.ev || 0) * st), s: (p.schwarz || [0, 0, 0]).map((v) => v * st), w: (p.weiss || [1, 1, 1]).map((v) => 1 + (v - 1) * st), gam: (p.gamma || [1, 1, 1]).map((v) => 1 + (v - 1) * st) };
@@ -413,18 +436,25 @@ export function erstellePipeline(canvas, opts = {}) {
       tex = einlesen(art, erw, zielB, zielH);
     }
     const start = tex; ctx.original = start;
+    let ref = null, nachRef = false;             // 0.8 Wächter: Bezug = Bild nach Retusche/Hochskalieren (vor Farbe/Licht)
     for (const { m, s } of paare) {
       const maske = s.maske ? (ctx.raster(s.maske.rasterId || s.maske.id)) : null;
       if (s.maske && !maske) continue;           // Maske noch nicht gebaut -> Schritt überspringen
+      if (!ref && m.stufe >= STUFE.WB) ref = tex;
       let aus;
       try { aus = m.rendere(ctx, tex, s, maske); } catch (e) { console.warn('Stufe', m.name, e); continue; }
       if (!aus || aus === tex) continue;
       const d = s.deckkraft ?? 1;
       if (d < 0.999 && !m.mischtSelbst) { const mix = temp(ARBEIT, zielB, zielH); zeichne(programm('_misch', FS_MISCH), { d, mitMaske: 0 }, { a: tex, b: aus, m: aus }, mix); if (aus !== start) frei(aus); aus = mix; }
-      if (tex !== start) frei(tex);
-      tex = aus;
+      if (tex !== start && tex !== ref) frei(tex);
+      tex = aus; if (ref) nachRef = true;
       if (ctx.anzeigeFertig) break;              // 0.6: Stufe zeigt eine Ansicht (Maske/Karte) – nichts mehr darüber rechnen
     }
+    if (ref && nachRef && !ctx.anzeigeFertig && tex !== ref) {
+      const w = temp(ARBEIT, zielB, zielH); zeichne(programm('_waechter', FS_WAECHTER), { grK: WAECHTER_LIN }, { ein: tex, ref }, w);
+      if (tex !== start) frei(tex); tex = w;
+    }
+    if (ref && ref !== start && ref !== tex) frei(ref);
     return { tex, start, erw, zielB, zielH, regN: [erw.x / q.b, erw.y / q.h, erw.b / q.b, erw.h / q.h] };
   }
   function einlesen(art, erw, zielB, zielH) {

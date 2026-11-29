@@ -13,3 +13,9 @@ Arbeitsordner: religion/v2/arabisch/ (quellen/, app/, werkzeug/, pruef/)
 ## Nächster Schritt
 - Quelle MIT Pausenzeichen suchen (khaledhosny/quran-data geprüft?), sonst ohne + ehrlich sagen
 - quran-data.xml auswerten (Juz, Hizb-Viertel, Seiten, Sajda)
+
+## Recherche Seitenzählung (Stand 02:25)
+- quran-data.xml: auch RASHADSAMIR20 identisch (nur CRLF) => 4 Spiegel gleich, sha256 8867c1d8...
+- Ägypten: Shamarly-Ausgabe (seit 1975) üblich 522 Seiten à 15 Zeilen (Sekundärquelle Blog no-stan.blogspot.com/2024/10/522.html); Medina 604. Keine freie Zuordnung gefunden -> nur Medina-Seiten, ehrlich sagen.
+- khaledhosny/quran-data: keine Lizenz, "nicht formell geprüft" -> NICHT verwenden.
+- tanzil.net per WebFetch nicht erreichbar.
