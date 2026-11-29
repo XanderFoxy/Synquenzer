@@ -12,3 +12,6 @@ Nächster Schritt: Bauer-Tests summ-test/unterbrechung erneut; dann Hypnose/Klan
 Nächster Schritt: Version 0.2.5 + Prüfsummen, README-Zeile, dann Hypnose/Übung/Meditation Gegentests
 - Befund: Selbsthypnose zeigeBlatt ohne tippSperre → 5× schnell auf Pause: 2. Tipp trifft „Beenden“, 3. „Fertig“ → Hypnose weg (nachgewiesen). FIX hypnose.js zeigeBlatt + weiter tippSperre; klang.js/summ-mikro.js weiter (Blatt schließen) ebenfalls tippSperre (wie sitzung.js). gegen-spieler.js 17/17 grün.
 Nächster Schritt: Version 0.2.5/v13 + Prüfsummen + README, dann alle Tests hoch/quer
+- 0.2.5 / atem-schale-v13 gesetzt (app.js, sw.js V+SCHALE), Prüfsummen neu (36 stimmen), README-Zeile 0.2.5.
+- SCHLUSSTESTS grün: grund-sw-test 3 Größen (v13, 0.2.5, keine Fehler, kein Quer-Scroll), links 162 ok, summ-test hoch+quer, unterbrechung hoch+quer, gegen-summ A–F hoch+quer, gegen-spieler 17/17 hoch+quer, knack-test.
+Nächster Schritt: Bericht abgeben
