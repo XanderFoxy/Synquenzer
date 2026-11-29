@@ -1,0 +1,61 @@
+{
+"land": "Kirgisistan", "iso2": "KG",
+"referenz": {
+ "name_des_gerichts": "Beschbarmak nach kirgisischer Art (Tuuralgan et)",
+ "schon_vorhanden": false,
+ "warum": "Für Kirgisistan wird in den Übersichten Beschbarmak als Nationalgericht genannt. In der Sammlung steht es bisher nur bei Kasachstan, darum fehlt bei Kirgisistan das Referenzgericht. Die kirgisische Art unterscheidet sich deutlich: Fleisch und Nudeln werden fein geschnitten (kirgisisch „tuuralgan et“, gehacktes Fleisch) und mit der Zwiebelbrühe Chyk vermengt, während in Kasachstan große Teigplatten und Fleischstücke üblich sind. Darum wird sie hier als eigenes Gericht ergänzt. Streit: Kasachen und Kirgisen sehen das Gericht jeweils als ihres.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Kyrgyzstan|https://en.wikipedia.org/wiki/National_dish", "Beshbarmak – Wikipedia (englisch), kirgisische Zubereitung|https://en.wikipedia.org/wiki/Beshbarmak"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Beschbarmak nach kirgisischer Art (fein geschnittenes Fleisch mit Nudeln)",
+  "original": "Beshbarmak / Tuuralgan et (Бешбармак / Туралган эт)",
+  "kurz": "Gekochtes Hammelfleisch und hausgemachte Nudeln, fein geschnitten und mit einer Zwiebelbrühe vermengt, von der großen Platte gegessen – Kirgisistans Gastmahl. International „Beshbarmak“, kirgisisch auch „Tuuralgan et“.",
+  "herkunft": "Beschbarmak heißt „fünf Finger“, weil man es traditionell mit der Hand isst; der Name wurde vermutlich erst später durch russische Beobachter verbreitet, kirgisisch heißt das Gericht auch „Tuuralgan et“. Es ist das Festessen der Nomaden für Gäste, Hochzeiten und Gedenkfeiern. Kennzeichen der kirgisischen Art, besonders im Norden und in der Region Naryn, ist das feine Schneiden von Fleisch und Teig mit einem scharfen Messer und die Zwiebelbrühe Chyk, die alles saftig hält. Die Brühe (Shorpo) wird danach in Schalen getrunken.",
+  "urrezept": "Hammelfleisch (oft auch Pferdefleisch) wird lange in Salzwasser gekocht, in feine Streifen geschnitten und mit dünnen, in der Brühe gegarten Teigstreifen sowie Zwiebeln, die in heißer Brühe mit Pfeffer gezogen haben, vermengt.",
+  "heute": "In Städten wird oft Rindfleisch verwendet und fertige Nudeln. Die Platte wird bei Festen weiterhin von den Gästen gemeinsam gegessen.",
+  "echt_tipps": ["Das Fleisch mit Knochen kochen, damit die Brühe kräftig wird", "Teig sehr dünn ausrollen, in der Brühe garen und dann in schmale Streifen schneiden", "Die Zwiebeln nicht braten, sondern in heißer Brühe mit Pfeffer ziehen lassen (Chyk)", "Die Brühe getrennt in Schalen dazu reichen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.2|kg|Hammel- oder Rindfleisch mit Knochen (Schulter, Rippe)", "3|l|Wasser", "2|TL|Salz", "300|g|Weizenmehl", "1|Stück|Ei", "100|ml|Wasser (Teig)", "3|Stück|Zwiebeln, in feine Halbringe", "1|TL|schwarzer Pfeffer, grob", "1|Bund|Petersilie oder Dill, gehackt"],
+  "portionen": 6,
+  "schritte": [
+   "Fleisch mit Wasser aufkochen, abschäumen, salzen und zugedeckt 2–2,5 Stunden leise köcheln, bis es sehr weich ist.",
+   "Mehl, Ei, 100 ml Wasser und eine Prise Salz zu einem festen Teig kneten, 30 Minuten ruhen lassen und hauchdünn ausrollen; in große Stücke schneiden.",
+   "Fleisch herausnehmen, vom Knochen lösen und in feine Streifen schneiden.",
+   "Zwiebeln in eine Schüssel geben, mit Pfeffer bestreuen und mit 300 ml heißer Brühe übergießen. 10 Minuten ziehen lassen.",
+   "Teigstücke portionsweise 3–4 Minuten in der kochenden Brühe garen, herausnehmen und in schmale Streifen schneiden.",
+   "Nudeln und Fleisch auf einer großen Platte vermengen, Zwiebelbrühe darübergeben, mit Kräutern bestreuen und die restliche Brühe in Schalen dazu reichen."
+  ],
+  "zeit_min": 190, "schwierigkeit": "mittel",
+  "quellen": ["Beshbarmak – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Beshbarmak", "Kyrgyz cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kyrgyz_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Zentralasien und Russland bekannt, sonst kaum."
+ },
+ {
+  "name": "Lagman (handgezogene Nudeln mit Fleisch und Gemüse)",
+  "original": "Lagman (Лагман)",
+  "kurz": "Lange, von Hand gezogene Nudeln mit einer Soße aus Rind- oder Hammelfleisch, Paprika, Tomaten und Knoblauch – das Lieblingsessen in den Basaren von Bischkek bis Osch.",
+  "herkunft": "Lagman kam mit den Uiguren und den chinesischsprachigen muslimischen Dunganen nach Zentralasien; der Name wird vom chinesischen „lamian“ (gezogene Nudeln) abgeleitet. In Kirgisistan, wo es große dunganische und uigurische Gemeinden gibt, ist Lagman heute eines der häufigsten Gerichte in Kantinen und Basaren. Es gibt ihn als Nudeln mit Soße darüber, gebraten (Gujro-Lagman) oder als Suppe.",
+  "urrezept": "Ein elastischer Teig aus Mehl, Wasser und Salz ruht lange, wird in Stränge gerollt, geölt und von Hand immer wieder zu langen Nudeln gezogen. Darüber kommt eine Soße aus angebratenem Fleisch, Zwiebeln, Paprika, Rettich, Tomaten und Knoblauch.",
+  "heute": "Zu Hause werden die Nudeln oft gekauft oder ausgerollt und geschnitten. Gewürzt wird am Tisch mit Essig und Chiliöl.",
+  "echt_tipps": ["Für handgezogene Nudeln den Teig mehrfach ruhen lassen und die Stränge gut ölen", "Fleisch in dünnen Streifen sehr heiß anbraten", "Gemüse knackig lassen", "Am Tisch mit Essig, Chiliöl und frischem Knoblauch nachwürzen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|Weizenmehl", "200|ml|Wasser", "1|TL|Salz (Teig)", "3|EL|Öl (Nudeln)", "400|g|Rind- oder Hammelfleisch, in Streifen", "3|EL|Öl (Soße)", "1|Stück|Zwiebel, in Streifen", "1|Stück|rote Paprika, in Streifen", "1|Stück|kleiner weißer Rettich oder 1 Karotte, in Stiften", "2|Stück|Tomaten, gewürfelt", "1|EL|Tomatenmark", "4|Zehen|Knoblauch, gehackt", "1|TL|Kreuzkümmel", "400|ml|Fleischbrühe", "1|TL|Salz (Soße)", "2|EL|Essig zum Servieren"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser und Salz 10 Minuten zu einem glatten, elastischen Teig kneten und 1 Stunde abgedeckt ruhen lassen.",
+   "Teig in 8 Stücke teilen, zu fingerdicken Strängen rollen, mit Öl bestreichen und weitere 30 Minuten ruhen lassen.",
+   "Für die Soße Fleisch in heißem Öl scharf anbraten, Zwiebel, Paprika und Rettich 3 Minuten mitbraten.",
+   "Tomaten, Tomatenmark, Knoblauch und Kreuzkümmel zugeben, mit Brühe ablöschen, salzen und 15 Minuten köcheln.",
+   "Die Stränge vorsichtig zu langen, dünnen Nudeln ziehen und in kochendem Salzwasser 2–3 Minuten garen; abgießen.",
+   "Nudeln in Schalen verteilen, Soße darübergeben und mit Essig und Chili servieren."
+  ],
+  "zeit_min": 120, "schwierigkeit": "mittel",
+  "quellen": ["Laghman (food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Laghman_(food)", "Kyrgyz cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kyrgyz_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Zentralasien, Russland und Nordwestchina verbreitet, auf anderen Kontinenten wenig bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
