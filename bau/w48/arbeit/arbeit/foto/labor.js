@@ -959,7 +959,7 @@ function rendereLichtform(ctx, ein, s, maske) {
   const o = ctx.pass(prog(ctx, 'lichtform'), {
     mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], praez: p.mess?.person ? 1 : 0, ev: w.ev,
     // feinste Stufe erst, wenn sie mindestens 2,5 Pixel breit ist (Probebilder/Miniaturen: sonst Pixel-Schärfung mit Tonwert-Umkehr)
-    gD: [w.gD[0] * klemme((RLF[0] * ks / 2.5) ** 2, 0, 1), w.gD[1], w.gD[2]],
+    gD: [w.gD[0] * klemme((RLF[0] * ks / 2.5) ** 2, 0, 1), w.gD[1] * klemme((RLF[1] * ks / 5) ** 2, 0, 1), w.gD[2]],
     tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve, spr: w.spr,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
   }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });

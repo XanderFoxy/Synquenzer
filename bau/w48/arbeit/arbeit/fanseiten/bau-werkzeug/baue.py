@@ -9,6 +9,8 @@ from normalisiere import normalisiere
 from fs_hilfe import wusstest_aufbereiten
 
 KERN_VERSION = '1.0'
+# Paare, die sich bewusst nicht gegenseitig verlinken (Wunsch 29.11.2026: Bohlen und Alphaville sind zwei eigenständige Seiten)
+KEINE_GESCHWISTER = {frozenset(('bohlen', 'alphaville'))}
 
 def walk_refs(x, qs, bs):
     if isinstance(x, dict):
@@ -71,6 +73,8 @@ def baue(F, thema, alle_themen):
                                        'anzahl': m['anzahl'] if m['id'] != 'quellen' else len(norm['quellen'])} for m in bereiche_meta]
     geschwister = []
     for t in alle_themen:
+        if frozenset((thema, t)) in KEINE_GESCHWISTER:
+            continue   # eigenständige Seiten ohne gegenseitigen Verweis
         tt = json.load(open(os.path.join(F, 'themen', t + '.json')))
         geschwister.append({'id': t, 'titel': tt['kurzname'], 'url': KURZ.get(t, '../%s/' % t), 'icon': KURZ.get(t, '../%s/' % t) + 'icon-192.png'})
     start = {'id': thema, 'titel': norm['titel'], 'untertitel': norm['untertitel'], 'stand': norm['stand'], 'hinweis': norm['hinweis'],

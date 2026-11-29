@@ -10,3 +10,7 @@
 - [3] Doebeln/Staupitzbad: 5 WebSearches (Blue System Doebeln, Staupitzbad Konzert, Doebelner Anzeiger etc.) -> KEIN Beleg.
   Nur belegt: Staupitzbad war Konzert- und Ballhaus (Ansichtskarten 1899/1943, museum-digital Sachsen). concertarchives listet kein Doebeln.
   Bisher kein Doebeln-Eintrag in Daten. -> NICHT eintragen. Hosts setlist.fm/concertarchives nicht direkt geprueft (WebFetch-Hosts gesperrt).
+- [4] Querverweise entfernt: adapter_alphaville.py (Und Dieter Bohlen?, Nur Beruehrungspunkte, Zur Bohlen-Fanseite; Pfad /verbindung_dieter_bohlen in _AUS_PRAEFIX),
+  adapter_bohlen.py (Und Alphaville?, Zur Alphaville-Fanseite; _AUS.add('/produktionen/alphaville_marian_gold')), baue.py KEINE_GESCHWISTER.
+  Hinweis: frueher wurde "Staubelsbad" gesucht (recherche-bohlen/bohlen-auftritte.json kandidaten_staubelsbad) - Daten NICHT angefasst.
+- Naechster Schritt: kern/kaufen.js schreiben + in baue.py/kern.js einbinden.
