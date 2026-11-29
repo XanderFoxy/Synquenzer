@@ -290,7 +290,8 @@ def mischen(a, b):
         a['v']['o'] = b['v']['o']
     if not any(k['s'] == 3 for k in a['k']):
         a['k'] += [k for k in b['k'] if k['s'] == 3 and k['u'] not in {x['u'] for x in a['k']}]
-    ohne_album = not a.get('alb') and any('ein reguläres Album mit dem Lied ist nicht belegt' in (k.get('h') or '') for k in a['k'])
+    # Eine Hit-Sammlung aus der Nebenquelle wird nie zum „Ursprünglichen Album“
+    ohne_album = bool(b.get('alb') and re.search(r'(?i)\b(hits|best|greatest|collection|vol\.?|sammlung|anthology|essential|gold|singles)\b', b['alb']['t']))
     schon = {k['u'] for k in a['k']}
     if not any(k['s'] == 2 for k in a['k']) and not ohne_album:
         zwei = [k for k in b['k'] if k['s'] == 2 and k['u'] not in schon]

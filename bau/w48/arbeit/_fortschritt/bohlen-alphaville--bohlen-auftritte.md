@@ -16,3 +16,5 @@ Ziel: $S/arbeit/fanseiten/recherche-bohlen/bohlen-auftritte.json
 - 7. Bohlen 2019/2023 in websuche-notizen.md. Nächster: MT TV 1985-87, Bohlen 2024/25 kurz, dann bau.py
 - 8. Recherche abgeschlossen; schreibe jetzt werkzeug-auftritte/bau.py (liest hitparade_treffer.json, wettendass_treffer.json, en_bfg_tour_alt.wiki) -> bohlen-auftritte.json
 - 9. bohlen-auftritte.json gebaut (51 TV, 77 Konzerte/Tourneen, 6 künftig, 47 BfG-Termine unbelegt). Nächster: Prüfung mit python3.
+- 10. Korrekturen: 2023 Regensburg/Rostock Tag offen (C), Dresden 5.5.; 2025 Tour 'Jetzt oder nie' + Zwickau 9.10.2025 ergänzt; Formel Eins = Geiselgasteig. JSON neu gebaut.
+- 11. FERTIG. Prüfung python3: JSON gültig, alle Pflichtfelder vorhanden, 135 Einträge, 7 Staubelsbad-Kandidaten. Datei: arbeit/fanseiten/recherche-bohlen/bohlen-auftritte.json; Baustein: werkzeug-auftritte/bau.py; Roh: auftritte-roh/.
