@@ -10,3 +10,5 @@ Start: 2026-11-29
   Kandidaten-Dateien: Leatherman Wave 060407 115706.jpg, Grimm 1812 cover, Sapiens png, William-Strang 1001, Garmin Forerunner 970.jpg, Canon EOS R50 (52694437103).jpg, Lavazza 0002782 m.jpg, Sukajan 02, D-Ticket VBN, Pixel 10a svg, AirPods Pro 3 with case, IPhone 1st Gen.svg, Meta Quest 3 display unit, 1Password screenshot
   Ohne Foto (null): RC-505, Launchkey, Ableton, Bryson, Atomic Habits, Schwanitz, Planet Erde II, CeraVe(Logo), Ninja, Duck.ai, vhs
 - Nächster Schritt: imageinfo+extmetadata (q3.json), dann Preise/Sparumwege per WebSearch
+- [x] Fotos geprüft (q3.json) -> Baustein _fortschritt/gral-essenz-fotos.json (13 Bereiche mit Foto, Rest null). Lavazza-Bild = alte Werbung -> null.
+- Nächster Schritt: Preise/Sparumwege (WebSearch) -> Baustein gral-essenz-spar.json

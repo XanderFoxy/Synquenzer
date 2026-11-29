@@ -17,3 +17,4 @@ Auftrag: lehrplan.json (>=30 Lektionen) in arbeit/elektronik/daten/. Kein git, n
 {id, nr, modul, titel, ziel, erklaerung, merksatz, interaktiv{typ,titel,ablauf,daten?}, quiz[3x{frage,antworten[4],richtig(0-basiert),erklaerung}], sicherheit(null|{stufe:hinweis|achtung|gefahr,text}), quellen[{titel,url}], dauer_min, stufe 1-3}
 Zusatz: Lektion 47 reparatur-abschliessen (Teil 5).
 Naechster Schritt: nur noch Bericht an Hauptsitzung (fertig).
+- richtige Antworten im Ergebnis deterministisch auf Positionen verteilt (zusammenfuehren.py)
