@@ -45,7 +45,7 @@ KNIFFE_1 = [
       grenzen="Auf dünnem, glattem Stoff sieht man die Punkte eher – dann eine feinere Nadel nehmen und noch weniger Fäden fassen. In dicker Jeans lässt sich kaum ein einzelner Faden fassen; dort fällt eine sichtbare Steppnaht ohnehin nicht auf. Hält weniger als eine Maschinennaht – an Säumen, die am Schuh reiben, gelegentlich nachnähen.",
       quellen=[Q_BLIND_HS, Q_BLIND_WIKI, Q_BLIND_SG, Q_UTOPIA_KUERZEN],
       beleg_hinweis="Abstände von 5–10 mm sind Richtwerte; die Quellen sprechen von kleinen, gleichmäßigen Stichen. Ein deutsches Nählexikon empfiehlt von Hand auch den Hexenstich für Blindsäume.",
-      beste_wahl=False, siehe=["nae07", "nae04"]),
+      beste_wahl=False, siehe=["nae07", "nae17"]),
 
     K("nae03", "unsichtbar", "Rückstich: von Hand fast so fest wie die Maschine",
       "Eine Naht von Hand so nähen, dass sie auch an belasteten Stellen hält.",
@@ -122,7 +122,7 @@ KNIFFE_1 = [
           "Für das Knie zusätzlich: Lochrand und Flickenrand mit kleinen Stichen festnähen."
       ],
       "Von innen liegt der Flicken geschützt, und das Knie reibt nur am Oberstoff. Der Schmelzkleber wird durch die Hitze flüssig, dringt in beide Stofflagen ein und verbindet sie beim Abkühlen. Beim Knien wird der Stoff stark gedehnt; die zusätzlichen Stiche halten die Ränder, an denen sich Kleber zuerst löst.",
-      kosten_hinweis="Bügelflicken sind ein Centartikel im Vergleich zu einer neuen Hose.",
+      kosten_hinweis="Ein Bügelflicken kostet wenig im Vergleich zu einer neuen Hose.",
       kniff_min=15,
       kaufen=[kauf("Bügelflicken (Jeans oder Baumwolle) in mehreren Farben", "Drogerie, Kurzwarenladen", "bügelflicken jeans")],
       grenzen="Viele Kleber vertragen keine Kochwäsche und keinen Trockner – Packung lesen. Nicht für Stoffe, die keine Hitze vertragen (viele Kunstfasern, Funktionskleidung). Die Stelle wird etwas steifer.",

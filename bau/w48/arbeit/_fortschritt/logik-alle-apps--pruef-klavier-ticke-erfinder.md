@@ -4,3 +4,9 @@ Start 29.11. (Prüfer). Bau-Bericht: _fortschritt/logik-alle-apps--klavier-ticke
 - [ ] Ticke gegenprüfen
 - [ ] Erfinder gegenprüfen
 Nächster Schritt: Stand der Ordner ansehen, Server/Tests finden
+- 05:20 KLAVIER geprüft: Bau-Tests ok (unterbrechung 22/22 ×3, übungen alle ok ×3). Eigener Test klavier/test/pruef/gegen.cjs (A interrupted, B Ton geschlossen, C Pause→Takt wählen, D 7× Tippen, E pagehide/pageshow, F Übung-Stand, G Tippen hält Countdown) → 2 Fehler gefunden + behoben:
+  P1 Ton 'closed' beim Spielen: lief als Geist weiter (Knopf „Anhalten“, kein Ton); jetzt Pause an der Stelle (js/app.js Hörer +'closed'; js/wiedergabe.js plane() plant nicht auf geschlossenem Ton).
+  P2 Pause, dann Takt wählen: alter Zeiger blieb stehen → pauseLoesen() blendet ihn aus (js/app.js).
+  gegen.cjs 19/19 hoch/quer/falt. Sicherung vor Prüfer-Änderungen: .sicherung/klavier-vor-pruef/
+  Hinweis: „Weiter ab Takt N“ ist nur aria-label; sichtbar sind Zeiger + Hinweis-Text. Bitte-prüfen entsprechend formulieren.
+Nächster Schritt: Klavier Rundgang/Export/Perf kurz gegenlaufen, dann Ticke (sw.js Prüfsummen nachrechnen)
