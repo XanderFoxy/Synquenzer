@@ -38,3 +38,7 @@
 - W. James Vielfalt religiöser Erfahrung: Herms-Übers. Walter 1979; Insel TB 2014 (586 S., Essay Sloterdijk), engl. frei Gutenberg #621 (prüfen)
 - Küng Spurensuche: Piper 1999, 314 S., ISBN 9783492041034, 7-teilige TV-Serie SWR/SF DRS 1999/2000; Herder Werke Bd. 14 2018 https://perlentaucher.de/buch/hans-kueng/spurensuche.html
 - Duden 1, 29. Aufl. 20.08.2024, 1328 S., 35 €, ~151.000 Stichwörter, 3000 neu https://cdn.duden.de/public_files/2024-08/Pressemappe_D1_29_Aufl_digital.pdf
+- Wolf Schneider Deutsch für Profis: 1984, Goldmann TB (PRH) ISBN 9783442161751 https://www.penguin.de/buecher/wolf-schneider-deutsch-fuer-profis/taschenbuch/9783442161751 ; Schneider leitete Henri-Nannen-Schule; Medienpreis für Sprachkultur (GfdS); Deutsch für Kenner (Piper 2005), Deutsch! (Rowohlt 2005)
+- Engel Deutsche Stilkunst (1911): Andere Bibliothek 2016, 2 Bde, 976 S., ISBN 9783847703792; Plagiatsvorwurf gegen Reiners Stilkunst (1943/44) – Diss. Heidi Reuschel, Bamberg 2014 "Tradition oder Plagiat?" https://fis.uni-bamberg.de/handle/uniba/21066 ; Perlentaucher https://perlentaucher.de/buch/eduard-engel/deutsche-stilkunst.html ; Engel gest. 1938 -> gemeinfrei
+- Duden 9 Sprachliche Zweifelsfälle: 9. Aufl. 2021 (Hg. Mathilde Hennig), 28-30 €, ISBN 978-3-411-04099-5
+- Amtliches Regelwerk 2024 kostenlos PDF: https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf (verbindlich seit 01.07.2024, ersetzt 2006)

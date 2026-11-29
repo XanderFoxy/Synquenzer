@@ -1,0 +1,178 @@
+Adiabatische Zustandsänderung
+Eine adiabatische oder adiabate Zustandsänderung (griechisch α a, deutsch ‚nicht‘ und διαβαίνειν diabaínein ‚hindurchgehen‘) ist ein thermodynamischer Vorgang, bei dem ein System von einem Zustand in einen anderen überführt wird, ohne Wärme mit seiner Umgebung auszutauschen. In diesem Sinne werden adiabat und „wärmedicht“ synonym verwendet. Die Eigenschaft eines solchen Systems, keine Wärme mit der Umgebung auszutauschen, wird Adiabasie genannt. Im Gegensatz dazu wird bei diabatischen und diathermen Prozessen Wärme mit der Umgebung ausgetauscht (siehe etwa: Isotherme Zustandsänderung).
+Adiabatische Zustandsänderungen, bei welchen vom Anfang bis zum Ende der Änderung zu jedem Zeitpunkt das System nahezu im thermodynamischen Gleichgewicht ist, werden quasistatisch genannt, ihr Verlauf lässt sich durch eine Kurve im Zustandsraum darstellen. Wird die quasistatische Zustandsänderung allein durch die Veränderung von äußeren Parametern des Systems verursacht, dann werden diese Kurven Adiabaten genannt. Äußere Parameter sind dabei Größen, die die äußeren Nebenbedingungen des thermodynamischen Systems beschreiben, wie etwa das Volumen des Systems oder die Komponenten der magnetischen Feldstärke eines äußeren Magnetfeldes.
+Gedankenexperimente mit adiabatischen Zustandsänderungen sind grundlegend für die Ermittlung der Postulate der Thermodynamik. Sie liefern den Zusammenhang zwischen der an einem System geleisteten Arbeit und der inneren Energie des Systems. Der in der Literatur der Thermodynamik oft genutzte Carnotsche Kreisprozess beinhaltet die adiabatische Kompression und Expansion des Arbeitsgases. Bei dem axiomatischen Aufbau der Thermodynamik sind adiabatische Zustandsänderungen von zentraler Bedeutung. Die Bedingungen für adiabatische Zustandsänderungen werden in der Praxis nie ganz erreicht. Jedoch liefert diese Idealisierung für viele reale Vorgänge brauchbare bis gute Beschreibungen: etwa für schnell ablaufende Vorgänge, bei denen die Zeit für einen Temperaturausgleich nicht ausreicht, oder für Änderungen von Systemen in besonders wärmeisolierenden Behältern.
+
+
+== Geschichte ==
+Der Begriff der adiabatischen Zustandsänderung entwickelte sich zusammen mit der Gas- und Wärmetheorie im 19. Jahrhundert.
+Die Berechnung der Schallgeschwindigkeit in Luft regte Pierre Simon Laplace und andere zu ersten Untersuchungen von adiabatischen Zustandsänderungen bei Gasen an. Im Jahre 1802 führte er eine zu klein berechnete Schallgeschwindigkeit darauf zurück, dass bei der schnellen Expansion und Kompression von Luft kein Temperaturausgleich stattfindet und das Gesetz von Boyle-Mariotte, pV=const, hier nicht zutrifft. Im Jahre 1802 publizierte Jean-Baptiste Biot und im Jahre 1808 Siméon Denis Poisson Berechnungen zu Temperaturänderungen bei der adiabatischen Kompression in Schallwellen.
+In dieser Zeit wurden auch erste ausführliche Messungen der spezifischen Wärmekapazitäten von Gasen ausgeführt. Charles-Bernard Desormes und Nicolas Clément-Désormes publizierten 1819 für Luft erste Messwerte des Verhältnisses der Wärmekapazität bei konstantem Druck zu der bei konstantem Volumen, cp/cv. Im Jahre 1823 berechnete Poisson mit diesem Wert und einer Theorie von Laplace die Schallgeschwindigkeit.
+Im Jahre 1823 argumentierte Poisson mittels adiabatischer Volumenänderungen für ein Verständnis von Wärme als einer Zustandsfunktion. 1824 benutzte Nicolas Léonard Sadi Carnot in seiner Arbeit Réflexions sur la puissance motrice du feu adiabatische Zustandsänderungen, um den Arbeitsstoff seiner idealen Wärmekraftmaschine zwischen den beiden Wärmereservoirs zu bewegen.
+Im Jahre 1850 publizierte James Prescott Joule seine Messungen bei adiabatischen Zustandsänderungen mit Reibungsarbeit zur Bestimmung des Wärmeäquivalents.
+Die Bezeichnung adiabatisch für Zustandsänderung ohne Wärmetransfer findet sich ab der zweiten Hälfte des 19. Jahrhunderts in der Literatur, so spricht William John Macquorn Rankine in der Arbeit On the theory of explosive gas engines 1866 von adiabatic curves.
+Der Mathematiker Constantin Carathéodory publizierte 1909 eine Arbeit über eine axiomatische Grundlegung der Thermodynamik. In dieser Arbeit haben adiabatische Zustandsänderungen in einfachen thermodynamischen Systemen eine zentrale Bedeutung. In einer Arbeit zum zweiten Hauptsatz der Thermodynamik und der Entropie von 1999 nutzten Lieb und Yngvason adiabatische Zustandsänderungen zur Definition der Relation der adiabatischen Erreichbarkeit im thermodynamischen Zustandsraum.
+
+
+== Beispiele ==
+Unter der in der Einleitung gegebenen Definition der adiabatischen Zustandsänderung fallen sehr viele Arten thermodynamischer Vorgänge, so auch solche, die nicht quasistatisch verlaufen. Beim Lesen verschiedener Lehrbücher kann ein anderer Eindruck entstehen, da dort oft adiabatische Zustandsänderungen nur im Zusammenhang mit quasistatischen Vorgängen an einfachen Systemen betrachtet werden.
+Nach Definition darf bei einer adiabatischen Zustandsänderung dem thermodynamischen System Energie nur mittels mechanischer, elektrischer oder magnetischer Arbeit zu- oder von ihm abgeführt werden, gegen Wärmeströme jeglicher Form muss das System isoliert sein; es darf im Idealfall keine Wärmeleitung, keine konvektive Wärmeübertragung und keine Wärmestrahlung zwischen dem System und der Außenwelt geben.
+In der Realität ist eine vollständige Wärmeisolation nicht erreichbar, aber reale Vorgänge können in guter Näherung adiabatisch ablaufen, wenn
+
+sie in einem gut isolierenden Behälter stattfinden, etwa in einem Dewargefäß oder einem adiabatischen Kalorimeter,
+die Zustandsänderung so schnell verläuft, dass in der kurzen Zeit wenig Wärme zu- oder abfließen kann (z. B. in einem Verbrennungsmotor, bei einer Luftpumpe oder bei der Schallausbreitung) oder
+das Volumen des Systems sehr groß ist, so dass Wärmeströme an seinem Rand praktisch keine Rolle spielen (z. B. bei thermisch aufsteigenden Luftpaketen).
+
+
+=== Kompression und Expansion von Gasen ===
+Die Kompression der Luft in einer Luftpumpe ist näherungsweise eine adiabatische Zustandsänderung. Die Arbeit, die an der Pumpe verrichtet wird, erhöht die innere Energie der Luft, und damit steigt auch die Temperatur der Luft. Bei schneller wiederholter Kompression, etwa beim Aufpumpen eines Fahrradreifens, ist die Temperaturerhöhung an der Pumpe gut fühlbar. Die zusätzliche innere Energie wird in der Umgangssprache auch Kompressionswärme oder Verdichtungswärme genannt.
+
+Bei einem pneumatischen Feuerzeug wird Luft schnell auf weniger als ein Zwanzigstel ihres ursprünglichen Volumens komprimiert. Die Luft wird dabei so heiß, dass der eingelagerte Zunder erglimmt und damit dann ein Feuer entfacht werden kann.
+Wird umgekehrt bei einer Ausdehnung eines Luftvolumens innere Energie in Volumenarbeit gewandelt, so fällt die Temperatur des expandierenden Gases. Bekannt ist die Abkühlung von Luftmassen beim thermischen Auftrieb oder beim Aufsteigen an Gebirgsrändern. Auch auf der Oberseite von Tragflächen von Verkehrsflugzeugen tritt eine adiabatische Expansion und damit eine Abkühlung der Luft auf, siehe Dynamischer Auftrieb. Die Abkühlung wird sichtbar, wenn die mit der Temperatur sinkende Sättigungskonzentration unter die vorhandene Luftfeuchtigkeit fällt und es zur Wolken- oder Nebelbildung kommt.
+
+Beim vorsichtigen Entkorken einer auf 6 °C gekühlten Sektflasche expandiert das über der Flüssigkeit im Flaschenhals bei 4,5 bar eingeschlossene Kohlendioxid adiabatisch auf den Umgebungsdruck von 1 bar. Dabei kühlt das Gas sich ab. Das dann bis zu −75 °C kalte Kohlendioxid vermischt sich mit der Umgebungsluft der Flaschenöffnung, dort fällt dann die Temperatur unter den Taupunkt und damit kondensiert das in der Luft vorhandene gasförmige Wasser (Feuchte) zu feinen Wassertröpfchen und sogar Eiskristallen, die aufgrund der Mie-Streuung des Lichts als kleine weißgraue Wolke sichtbar werden – siehe Bild. Wird eine zimmerwarme (20 °C) Sektflasche vorsichtig entkorkt, so beträgt der Gasdruck in der geschlossenen Flasche sogar um 7 bar und das Kohlendioxid kühlt sich adiabatisch auf fast −90 °C ab, was zur Bildung von Trockeneis-Partikeln im und über dem Flaschenhals führen kann, sichtbar durch die anfangs blaue Farbe aufgrund der Rayleigh-Streuung. Eine detaillierte thermodynamische Untersuchung des Entkorkens von Sektflaschen wurde von G. Liger-Belair und Mitarbeiter durchgeführt.
+Auch bei dem Gay-Lussac-Versuch handelt es sich um eine adiabatische Zustandsänderung. Bei der Expansion des Gases wird allerdings keine innere Energie in äußere Arbeit umgewandelt. Der Vorgang verläuft nicht quasistatisch, nur am Anfang und Ende ist das System in einem thermodynamischen Gleichgewicht. Ideale Gase ändern dabei ihre Temperatur nicht.
+
+
+=== Reibung ===
+Es ist eine adiabatische Zustandsänderung, wenn an einem thermisch isolierten System Reibungsarbeit geleistet wird und sich das System zu Beginn und am Ende des Arbeitsprozesses im thermodynamischen Gleichgewicht befindet.
+
+Die Versuchsdurchführung in dem klassischen Experiment zur Bestimmung des Wärmeäquivalents durch James Prescott Joule ist ein derartiger Prozess. Das System von Joule bestand aus einem Kupferbehälter mit Wasser und einem integrierten Rührwerk. Über das Rührwerk und einer Vorrichtung mit Gewichten wurde eine genau messbare mechanische Arbeit in innere Energie des Systems (vor allem Wasser) verwandelt. Joule hat die Temperatur vor und nach der Reibungsarbeit gemessen. In seinem Versuchsbericht von 1850 geht er auch auf seine Vorkehrungen zur thermischen Isolierung des Systems ein.
+An Stelle einer definierten Menge mechanischer Arbeit kann auch eine gemessene Menge elektrischer Arbeit ∫U(t)I(t)dt an einem System geleistet werden, um etwa die Wärmekapazität einer Substanz zu bestimmen. Das Rührwerk wird dabei durch eine elektrische Heizung ersetzt; das thermodynamische System besteht aus einem Behälter, der Substanz und der Heizung. Zur thermischen Isolation befindet sich das System am besten in einem Dewargefäß oder einem adiabatischen Kalorimeter. Wenn sich vor und nach dem Einbringen der elektrischen Energie das System im thermodynamischen Gleichgewicht befindet, handelt es sich um eine adiabatische Zustandsänderung.
+
+
+=== Elektrochemische Zelle ===
+Ein Akkumulator als thermodynamisches System kann Energie in Form von elektrischer Arbeit nach außen abgeben oder ihm kann Energie mittels elektrischer Arbeit von außen zugeführt werden, je nach Stromrichtung in den elektrischen Zuleitungen. Die Zuführung oder Entnahme elektrischer Energie führt zu einer Änderung der Stoffmengen an den Elektroden. Wenn dabei der Akkumulator durch ein adiabatisches Kalorimeter thermisch isoliert ist, handelt es sich um adiabatische Zustandsänderungen. Da bei dem Vorgang immer ohmsche Verluste auftreten, erwärmt sich das System mehr oder weniger stark. Schon wegen dieser ohmschen Verluste ist die Zustandsänderung nicht reversibel. Solche adiabatische Zustandsänderungen werden etwa bei Sicherheitsprüfungen von Batterien herbeigeführt und vermessen.
+
+
+=== Zusammenführung von Systemen ===
+In der Thermodynamik werden häufig adiabatische Zustandsänderungen betrachtet, bei welchen der Anfangszustand aus zwei Systemen besteht, die jeweils für sich im thermodynamischen Gleichgewicht sind. Die beiden Systeme werden als ein einziges zusammengesetztes System betrachtet. Die Zustandsänderung erfolgt, in dem die Systeme ohne Arbeitsaufwand miteinander verbunden werden und dann miteinander wechselwirken; etwa durch einen thermischen Kontakt oder durch Herausnahme einer Trennwand zwischen den Systemen – z. B. Öffnen eines Trennventils. Die dabei ablaufenden Vorgänge sind irreversibel und können sehr heftig verlaufen. Die Änderung ist abgeschlossen, wenn das gesamte System sich nach der Kopplung nicht mehr ändert, also zu einem neuen thermodynamischen Gleichgewicht gefunden hat.
+
+Damit die Zustandsänderung adiabatisch ist, muss das zusammengesetzte System von der Umgebung thermisch isoliert sein, hierfür eignen sich Dewargefäße oder adiabatische Kalorimeter.
+ Es folgen einige Beispiele für solche Zustandsänderungen:
+
+Lösungswärme-Bestimmung: Ein System bestehe aus einer bekannten Stoffmenge Wasser und das andere aus einer bekannten Stoffmenge Kochsalz. Beide Systeme haben Zimmertemperatur. Dann wird das Salz in das Wasser gegeben – Kopplung der Systeme. Es löst sich in dem Wasser auf, anschließend wird die Temperatur der Salzlösung gemessen.
+Neutralisationswärme-Bestimmung: Ein System sei eine Säure und das andere eine Lauge. Dann werden Säure und Lauge vorsichtig zusammengerührt und die Temperatur der Mischung verfolgt, bis sie sich nicht mehr ändert. Aus der Temperaturänderung und den Stoffmengen, kann die Neutralisationswärme bestimmt werden.
+Chemische Reaktion: Am Anfang sei ein System von zwei mol Wasserstoff und ein System mit ein mol Sauerstoff gegeben. Wird ein Trennventil zwischen den beiden Systemen geöffnet, entsteht eine Knallgasmischung, die schließlich zu Wasser reagiert. Im Endzustand besteht das System aus Wasser.
+Phasen im Gleichgewicht: Ein System sei Wasser in der flüssigen Phase, das Zweite Wasserdampf in einem Behälter. Nach einer Verbindung der beiden Systeme stellt sich ein Gleichgewicht, zwischen der flüssigen und der gasförmigen Phase ein.
+
+
+=== Wärmeausgleich zwischen zwei Systemen ===
+Seien A und B zwei einfache Systeme, bei Prozessbeginn getrennt und jeweils im thermischen Gleichgewicht. A habe eine höhere Temperatur als B.
+
+Irreversibler Wärmeausgleich: Werden die Systeme zusammengeschoben, so dass sie sich berühren, oder werden sie über einen Kupferdraht miteinander thermisch verbunden, fließt Wärme irreversibel vom System A zum System B, bis beide Systeme die gleiche Endtemperatur haben.
+Reversibler Wärmeausgleich: Wird die Wärmeenergie von dem wärmeren zu dem kälteren System durch eine ideale Wärmekraftmaschine – Carnot-Prozess – transportiert, nähern sich die Temperaturen der Systeme an. Dabei wird zusätzlich zu der Wärmeübertragung von dem Gesamtsystem eine Arbeit geleistet, ihm also Energie entzogen. Wird dieser Prozess solange wiederholt, bis die Temperaturen der beiden Systeme gleich sind, so ist die Endtemperatur niedriger als beim irreversiblen Wärmeaustausch, da die Energie des Gesamtsystems abgenommen hat, die Entropie aber gleich geblieben ist. Umgekehrt kann die Temperaturdifferenz zwischen den Systemen A und B auch wieder vergrößert werden, wenn unter Zuführung äußerer Arbeit die Maschine zwischen den Systemen als Wärmepumpe betrieben wird.
+
+
+== Theorie ==
+Eine adiabatische Zustandsänderung ist eine Änderung eines bis auf Arbeitsprozesse isolierten thermodynamischen Systems von einem Gleichgewichtszustand z1 zu einem Gleichgewichtszustand z2; an dem System kann von außen eine mechanische oder elektrische Arbeit W verrichtet werden oder es kann eine solche Arbeit leisten. Wird durch die Arbeit dem System Energie zugeführt, dann ist W>0; leistet das System Arbeit, dann ist W<0; wird keine Arbeit verrichtet, so ist W=0. Für den Aufbau der Thermodynamik ist es wichtig, dass diese Definition der adiabatische Zustandsänderung ohne den Begriff Wärme auskommt.
+
+
+=== Adiabatische Erreichbarkeit ===
+Ein Zustand z2 eines thermodynamischen Systems wird als von dem Zustand z1 adiabatisch erreichbar bezeichnet, wenn es eine adiabatische Zustandsänderung gibt, welche z1 als Anfangs- und z2 als Endzustand hat.
+Für ein thermodynamisches System gelten die beiden Postulate:
+
+Für je zwei Gleichgewichtszustände z1 und z2 gilt: z2 ist von z1 adiabatisch erreichbar oder z1 von z2.
+Gibt es zwei adiabatische Zustandsänderungen mit dem gleichen Anfangszustand z1 und dem gleichen Endzustand z2, dann ist die Arbeit W1 der einen Zustandsänderung gleich der Arbeit W2 der anderen.
+Für zwei Zustände z1 und z2 kann es sein, dass sowohl z2 von z1 mit einer Arbeit W1 adiabatisch erreichbar ist als auch z1 von z2 mit einer Arbeit W2 adiabatisch erreichbar ist, dann gilt W2=−W1.
+
+
+=== Definition der inneren Energie ===
+Aufgrund dieser Postulate ist es möglich, die innere Energie als Zustandsfunktion für ein thermodynamisches System einzuführen. Für einen beliebigen Gleichgewichtszustand z0 wird ein Wert U(z0) willkürlich festgesetzt. Die innere Energie für einen beliebigen Zustand z ergibt sich dann wie folgt:
+
+ist z von z0 durch eine adiabatische Zustandsänderung mit einer Arbeit W erreichbar, dann gilt U(z)=U(z0)+W.
+andernfalls muss z0 von z durch eine adiabatische Zustandsänderung mit einer Arbeit W erreichbar sein und es ist U(z)=U(z0)−W.
+
+
+=== Die Wärmemenge als physikalische Größe ===
+Die innere Energie ist nur bis auf eine Konstante festgelegt. Mit ihr wird für eine allgemeine Zustandsänderung eines thermisch nicht isolierten Systems von einem Anfangszustand za zu einem Endzustand zb und einer Arbeit W die dabei dem System zugeführte Wärme durch
+
+Q=U(zb)−U(za)−W
+definiert. Für eine adiabatische Zustandsänderung folgt Q=0.
+Adiabatische Zustandsänderungen werden nicht nur gebraucht, um – wie gerade gezeigt – die innere Energie und die Wärme als physikalische Größen zu definieren, sie können auch im Rahmen eines axiomatischen Aufbaus der Thermodynamik dazu dienen, die Temperatur und die Entropie einzuführen. Hier sind zwei Ansätze erwähnenswert:
+
+
+=== Axiomatische Modelle ===
+
+Der Mathematiker Constantin Carathéodory setzt in seiner Untersuchung über die Grundlagen der Thermodynamik die Aussage:
+
+als ein Axiom an den Anfang eines mathematischen Modells für thermodynamische Systeme. Dieses Axiom ist dem zweiten Hauptsatz der Thermodynamik äquivalent.
+Carathéodory führt in seiner Arbeit den Begriff des einfachen thermodynamischen Systems ein: Es ist ein System, bei dem jeder Gleichgewichtszustand allein durch die Angabe eines Wertes U für die innere Energie und eines Tupel äußerer Parameter V1,…,Vm für die äußeren Nebenbedingungen eindeutig festgelegt ist.
+Elliot H. Lieb und Jakob Yngvason entwickeln in einer neueren Arbeit zum zweiten Hauptsatz der Thermodynamik ein mathematisches Modell für thermodynamische Systeme ohne die bei Caratheodory gemachten impliziten Annahmen über analytische Eigenschaften der Zustandsfunktionen. Dieses Modell baut auf der durch die adiabatische Erreichbarkeit gegebene Quasiordnung im Zustandsraum auf; siehe hierzu auch die nebenstehende schematische Zeichnung. Eine Darstellung in Deutsch mit anschaulichen Anwendungsbeispielen findet sich in einem Lehrbuch von André Thess.
+Mit ergänzenden Axiomen zur Skalierung und Kopplung thermodynamischer Systeme definieren Lieb und Yngvason für Gleichgewichtszustände die Zustandsfunktion der Entropie und hierüber erst die Temperatur. Für die Entropie S(z) gilt die Monotonie: In einem einfachen thermodynamischen System ist ein Gleichgewichtszustand z2 von einem Zustand z1 adiabatisch erreichbar, genau dann wenn S(z2)≥S(z1).
+
+
+== Adiabaten ==
+Eine adiabatische Zustandsänderung wird quasistatisch genannt, wenn sich das System bei der Änderung zu jedem Zeitpunkt nahezu im thermodynamischen Gleichgewicht befindet. In diesem Fall beschreiben die bei der Änderung eingenommenen Gleichgewichtspunkte einen zusammenhängenden Weg im Zustandsraum Γ. Dieser Weg wird Adiabate genannt, wenn die quasistatische Zustandsänderung allein durch die Veränderung von äußeren Parametern des Systems mittels idealisierter äußerer Vorrichtungen gesteuert wird. Äußere Parameter sind dabei Größen, die die äußeren, idealisierten Nebenbedingungen des thermodynamischen Systems beschreiben; wie etwa das Volumen des Systems oder die Komponenten der magnetischen Feldstärke eines äußeren Magnetfeldes. Der Verlauf von Zustandsänderungen bei Prozessen mit Reibungsarbeit wird dagegen nicht als Adiabate bezeichnet.
+Können die äußeren Nebenbedingungen eines Systems durch n äußere Parameter α1,...,αn beschrieben werden, dann gibt es zu jedem äußeren Parameter αi eine Funktion βi(z), so dass bei einer adiabatischen Zustandsänderung längs einer Adiabaten die an dem System geleistete Arbeit W gleich dem Wegintegral über eine 1-Form ist.
+
+W=U(z2)−U(z1)=∫z1z2∑i=1nβi(z)dαi
+Einfache thermodynamischen Systeme sind solche Systeme, bei welchen die äußeren Parametern zusammen mit der inneren Energie U einen Gleichgewichtszustand eindeutig bestimmt; die Größen U,α1,...,αn bilden dann ein Koordinatensystem in Γ. Beispiele für nicht einfache thermodynamische Systeme sind das Gesamtsystem aus zwei voneinander isolierten, einfachen Systemen oder wegen der Hysterese ein System mit ferromagnetischem Material.
+Bei einfachen thermodynamischen Systemen sind die quasistatischen adiabatischen Zustandsänderungen immer reversibel. Damit sind die Adiabaten bei einfachen thermodynamischen Systemen auch zugleich Kurven konstanter Entropie; bei diesen Systemen sind die Adiabaten identisch mit den Isentropen. Wegen der großen praktischen Bedeutung dieser einfachen Systeme wird Adiabate und Isentrope in der Literatur oft synonym gebraucht. Dieses kann allerdings verwirren, da bei nicht einfachen thermodynamischen Systemen Adiabate und Isentrope verschieden sein können. Außerdem setzt die Einführung der Entropie in der Thermodynamik den Begriff der adiabatischen Zustandsänderung bereits voraus.
+
+
+=== Adiabaten des idealen Gases ===
+Die Gleichgewichtszustände des einfachen thermodynamischen Systems bestehend aus einer konstanten Stoffmenge n eines Gases in einem Behälter mit dem veränderbaren Volumen V bilden einen zweidimensionalen Zustandsraum Γ. Werden die Temperatur des Gases T und das Volumen V als Koordinaten für die Punkte in Γ gewählt, so ergibt sich für die durch eine Änderung des Volumens um dV an dem System geleistete Arbeit:
+
+δW=−p(T,V)dV=−nRTVdV
+Die letzte Gleichheit gilt nur für ein ideales Gas, bei ihm ist der Druck p(T,V) durch die Zustandsfunktion des idealen Gases p(T,V)=(nRT)/V gegeben, mit n als Stoffmenge und R der Gaskonstanten. Weiter ist bei einem idealen Gas die Änderung der inneren Energie U unabhängig vom Volumen V und proportional der Temperaturänderung.
+
+dU=ncvdT
+cv ist die konstante molare Wärmekapazität bei konstantem Volumen.
+Bei adiabatischen Prozessen gilt
+
+dU=δW und damit für das ideale Gas ncvdT+nRTVdV=0
+Diese Gleichung ist genau dann erfüllt, wenn
+TVRcv=konstant
+ist. Dies lässt sich durch Umformung und Integration der Gleichung herleiten:
+dTT+RcvdVV=0⇒ln⁡(T)+Rcvln⁡(V)=ln⁡(TVRcv)=const.
+Das bedeutet: ist das System am Anfang einer adiabatischen Zustandsänderung an dem Punkt (T1,V1) und am Ende sei das Volumen V2, dann errechnet sich die Endtemperatur T2 zu:
+
+T2=T1(V1V2)Rcv=T1(V1V2)γ−1
+
+In der letzten Gleichung wurde der Exponent R/cv durch den hier häufig gebrauchten Adiabatenexponenten γ=cp/cv mit cp=cv+R ausgedrückt, für Luft ist γ=1,4. Werden die Punkte in Γ durch die Koordinaten (p,V) oder (T,p) beschrieben, so lautet die Gleichung
+
+p2=p1(V1V2)γ bzw. T2=T1(p1p2)1−γγ
+Sie folgen aus der ersten Beziehung unter Ausnutzung der Zustandsgleichung für ideale Gase.
+Diese Gleichungen werden Adiabatengleichungen oder Poissongleichungen genannt. Jede ist jeweils eine Bedingungsgleichung für die Adiabate eines idealen Gases in dem (T,V)-, (p,V)- bzw. (T,p)-Diagramm.
+
+
+=== Numerische Beispiele für Luft ===
+Beim lokalen Druckwechsel im Zuge der Schallausbreitung in Luft, bei dem Aufstieg großer Luftmassen in der Atmosphäre, bei Wärmekraftmaschinen (siehe hierzu auch Verdichtungsverhältnis) oder bei einer Luftpumpe gibt es Expansionen oder Kompressionen von Luftmassen, die sich oft in guter Näherung als adiabatische Zustandsänderungen beschreiben lassen.
+Aus den Anfangswerten V1,p1,T1, dem Kompressionsverhältnis und dem Adiabatenexponenten γ=1,4 können die Endwerte p2,T2 bzw. V2,T2 für eine solche Zustandsänderung berechnet werden. Für einige Beispielwerte von V2/V1 finden sich nach der obigen Adiabatengleichung berechnete Werte in der folgenden Tabelle.
+
+Die ermittelte Temperaturveränderung der absoluten Temperatur T2−T1 (in Kelvin oder zugleich °Celsius) in der letzten Spalte gelten für eine Ausgangstemperatur T1=293,15K (= 20 °C) am Anfang des Vorgangs.
+Die hier berechneten Werte gelten für idealisierte Luft, also unter folgenden Annahmen:
+
+ideales Gas, also
+geringer Druck (<100 bar) (Fälle mit höherem Druck sind eingeklammert) und
+ausreichend hohe Temperatur (>200 K)
+eine temperaturunabhängige molare Wärmekapazität cv, tatsächlich nimmt diese bei Stickstoff und Sauerstoff langsam mit der Temperatur zu.
+zweiatomige Moleküle wie Stickstoff N2, Sauerstoff O2 (1- und 3-atomige Moleküle haben abweichende Adiabatenexponenten γ); nur bei Edelgasen ist der Adiabatenexponent konstant, bei mehratomigen Molekülen fällt er langsam mit zunehmender Temperatur.
+trockene Luft, also frei von Wasserdampf (enthält Luft Wasserdampf kann Kondensation auftreten, sowohl bei Druckerhöhung als auch durch Temperaturabsenkung unter den Taupunkt)
+Die Wände des Behälters bewegen sich mit Geschwindigkeiten, die kleiner als die mittlere thermische Geschwindigkeit der Moleküle sind. Als praktische Grenzgeschwindigkeit kann die Schallgeschwindigkeit angesehen werden, da diese von der Größenordnung der thermischen Geschwindigkeiten ist.
+
+
+== Mikroskopische Betrachtung ==
+Eine adiabatische Zustandsänderung lässt sich makroskopisch an einem Systems aus vielen Teilchen betrachten und beschreiben. Die Änderungen im mikroskopischen Bereich lassen sich an folgendem Beispiel eines Gases in einem adiabaten Zylinder nachvollziehen; ein ideales, stark verdünntes Gas bei Umgebungstemperatur wird mittels eines Kolben auf das halbe Volumen komprimiert. Daraus resultiert eine Temperaturerhöhung und eine Druckerhöhung, die sich so erklären lassen:
+
+Während der Kolben das Volumen komprimiert, bewegt er sich. Die Gasteilchen, die dann auf den Kolben prallen, erhalten beim Rückprall eine höhere Geschwindigkeit. Dieser Anteil der zugeführten Energie erhöht die Temperatur des Gases im Kolben. Die Bewegungsgeschwindigkeit des Kolbens ist bei einem wärmedichten Zylinder (bei einer adiabaten Kompression vorausgesetzt) für die Temperaturzunahme unerheblich. Bei langsamer Bewegung finden viele Teilchenstöße mit geringer Geschwindigkeitszunahme statt oder bei schneller Bewegung finden wenige Stöße mit großer Geschwindigkeitszunahme statt.
+Der Druck entsteht dadurch, dass die Gasteilchen (Atome bei Edelgasen, Moleküle bei anderen idealen Gasen) sich sehr schnell bewegen und regelmäßig mit der Wand des Zylinders oder dem Kolben zusammenstoßen und wieder abprallen. Halbiert man das Volumen, so halbiert sich die Strecke für die Gasteilchen zwischen den Zylinderwänden und dem Kolben. Da die gleiche Anzahl von Teilchen nun bei halbiertem Volumen doppelt so oft auf den Kolben prallen, erhöht sich schon allein daher der makroskopisch messbare Druck. Da die mittlere Geschwindigkeit zusätzlich nun noch größer ist, fällt die Druckerhöhung größer als bei einer isothermen Kompression aus. Weil die Gasteilchen auch untereinander zusammenstoßen und Impuls austauschen, zeigt sich die Druckerhöhung nicht nur am Kolben, sondern an der gesamten Innenwand des Zylinders.
+
+
+== Literatur ==
+Günther Ludwig: Einführung in die Grundlagen der theoretischen Physik. Band 4. Vieweg & Sohn, Braunschweig 1979, ISBN 3-528-09184-3, XIV Thermodynamik (Das Buch zeigt die grundlegende Bedeutung von adiabatischen Zustandsänderungen für die Thermodynamik. Beim Lesen ist zu beachten: Ludwig benutzt statt adiabatische Zustandsänderung den Begriff Arbeitsprozess – die Begriffe bezeichnen nicht genau das Gleiche – und für quasistatisch adiabatische Zustandsänderung längs einer Adiabaten den Begriff adiabatischer Prozess.). 
+André Thess: Das Entropieprinzip – Thermodynamik für Unzufriedene. Oldenbourg Wissenschaftsverlag, München 2014, ISBN 978-3-486-76045-3, Adiabatische Erreichbarkeit (erläutert im Kapitel 2 die Bedeutung und die Vielfalt von adiabatischen Zustandsänderungen). 
+
+
+== Weblinks ==
+
+Lern-Modul zu adiabatischen Prozessen in der Atmosphäre
+Rechenprogramm für reversible Zustandsänderungen des idealen Gases
+Video: Berechnung der adiabatische Expansion von Wasserdampf nach POISSON. Jakob Günter Lauth (SciFox) 2013, zur Verfügung gestellt von der Technischen Informationsbibliothek (TIB), doi:10.5446/15696.
+
+
+== Anmerkungen ==
+
+
+== Einzelnachweise ==
