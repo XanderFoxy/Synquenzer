@@ -1,0 +1,45 @@
+{
+"land": "Senegal", "iso2": "SN",
+"referenz": {
+ "name_des_gerichts": "Senegalesischer Fischreis",
+ "schon_vorhanden": true,
+ "warum": "Ceebu jën (Thieboudienne) gilt laut Wikipedia (Thieboudienne, Senegalese cuisine, Liste der Nationalgerichte) als Nationalgericht Senegals; 2021 nahm die UNESCO es in die Liste des immateriellen Kulturerbes auf. Mauretanien beansprucht es ebenfalls (Verweis dort).",
+ "q": ["Thieboudienne – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Thieboudienne", "Senegalese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Senegalese_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Gegrilltes Lamm mit Senfzwiebeln",
+ "original": "Dibi",
+ "kurz": "Lammstücke, nur mit Salz, Pfeffer und Chili gewürzt und über Holzkohle gegrillt, in Papier serviert mit rohen Zwiebeln, Senf und Baguette – Senegals Grillabend.",
+ "herkunft": "Dibi ist laut Wikipedia das senegalesische Grillfleisch, meist Lamm, seltener Huhn oder Rind. In Dakar und anderen Städten verkaufen eigene Grillstuben, die ‚dibiteries‘, das Fleisch nach Gewicht. In Gambia heißt dasselbe Straßengericht Afra.",
+ "urrezept": "Lammfleisch mit Knochen wird in Stücke gehackt, gesalzen und gepfeffert und über Holzkohle gegrillt; dazu gibt es in Senf geschwenkte rohe Zwiebeln, scharfes Chilipulver und Brot.",
+ "heute": "Abends, vor allem am Wochenende und rund um das Opferfest Tabaski; dazu oft ein Glas süßer grüner Tee (ataya).",
+ "echt_tipps": ["Lammkoteletts oder Schulter mit Knochen nehmen", "Nur kurz vor dem Grillen salzen", "Zwiebeln sehr dünn schneiden und mit Senf, Essig und einer Prise Salz anmachen", "In Papier gewickelt servieren, wie an der Dibiterie"],
+ "bv": [],
+ "z": ["1|kg|Lammkoteletts oder Lammschulter mit Knochen, in Stücken", "1|TL|Salz", "1|TL|schwarzer Pfeffer", "1|TL|Chilipulver", "2|EL|Öl", "3|Stk|Zwiebeln", "3|EL|scharfer Senf", "2|EL|Essig", "1|Stk|Baguette"],
+ "portionen": 4,
+ "schritte": ["Holzkohlegrill vorbereiten, bis die Glut gleichmäßig glüht.", "Fleisch mit Öl einreiben und mit Salz, Pfeffer und Chili würzen.", "Über der Glut unter häufigem Wenden 12–15 Minuten grillen, bis es außen gebräunt und innen gerade durch ist.", "Zwiebeln in sehr dünne Ringe schneiden und mit Senf, Essig und einer Prise Salz mischen.", "Fleisch in Papier anrichten, die Senfzwiebeln darübergeben und mit Baguette und extra Chili servieren."],
+ "zeit_min": 35, "schwierigkeit": "leicht",
+ "q": ["Senegalese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Senegalese_cuisine", "Gambian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Gambian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Senegals und Gambias kaum bekannt."
+},
+{
+ "name": "Hirsecouscous mit Fleisch-Gemüse-Sauce",
+ "original": "Ceere bassi salté (franz. thiéré bassi salté)",
+ "kurz": "Gedämpfter feiner Hirsecouscous, übergossen mit einem Schmortopf aus Lamm oder Rind, Tomate, Kohl, Karotten, Kürbis und Kartoffeln – ein traditionelles Familienessen.",
+ "herkunft": "Laut Wikipedia ist Bassi salté ein traditioneller senegalesischer Eintopf aus gewürztem Fleisch, Tomatenmark und Gemüse, der über Ceere (Chere) serviert wird – gedämpftem Hirsecouscous. Die Zubereitung des Hirsecouscous ist laut dem Artikel ‚Gambian cuisine‘ aufwendig und traditionell Arbeit der Serer-Frauen, die ihn oft fertig auf den Märkten Senegambias verkaufen.",
+ "urrezept": "Hirsemehl wird mit Wasser zu feinen Perlen gerollt und in einem Dampftopf gegart. Fleisch wird mit Zwiebeln und Tomatenmark angebraten und mit Gemüse in reichlich Brühe geschmort; die Sauce wird über den Couscous gegossen, Fleisch und Gemüse kommen obenauf.",
+ "heute": "Mit fertigem Hirsecouscous (Ceere) vom Markt oder aus dem Afrika-Laden; manche nehmen Weizencouscous.",
+ "echt_tipps": ["Fertigen Hirsecouscous (‚Thiéré‘) kaufen, das spart Stunden", "Couscous zweimal dämpfen und dazwischen mit Wasser und etwas Öl auflockern", "Sauce reichlich und dünn halten, sie soll in den Couscous einziehen", "Mit Chili und einem Spritzer Limette servieren"],
+ "bv": [],
+ "z": ["400|g|Hirsecouscous (Ceere/Thiéré) oder Weizencouscous", "250|ml|Wasser zum Befeuchten", "700|g|Lamm- oder Rindfleisch, in Stücken", "4|EL|Öl", "2|Stk|Zwiebeln", "3|Zehen|Knoblauch", "3|EL|Tomatenmark", "1.2|l|Wasser", "1|Stk|Brühwürfel", "0.25|Stk|Weißkohl", "2|Stk|Karotten", "300|g|Kürbis", "2|Stk|Kartoffeln", "1|Stk|scharfe Chilischote", "1|TL|Salz"],
+ "portionen": 6,
+ "schritte": ["Fleisch salzen und im Öl anbraten, gehackte Zwiebeln und Knoblauch zugeben und 5 Minuten braten.", "Tomatenmark einrühren und 3 Minuten anrösten, dann Wasser, Brühwürfel und Chili zugeben und 40 Minuten köcheln.", "Gemüse in große Stücke schneiden, zugeben und 25 Minuten garen.", "Couscous mit der Hälfte des Wassers und einer Prise Salz befeuchten, auflockern und im Dämpfeinsatz über der Sauce oder über Wasser 15 Minuten dämpfen.", "Couscous in eine Schüssel geben, mit restlichem Wasser beträufeln, auflockern und weitere 10 Minuten dämpfen.", "Couscous auf einer Platte anrichten, reichlich Sauce darübergießen und Fleisch und Gemüse obenauf legen."],
+ "zeit_min": 90, "schwierigkeit": "mittel",
+ "q": ["Senegalese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Senegalese_cuisine", "Gambian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Gambian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Senegambias kaum bekannt."
+}
+]
+}
