@@ -396,6 +396,12 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16l7-4 7 4V4z"/></svg>
         <span>${T(`<b>Weiterlesen: Sure ${zu.s}, Vers ${zu.a}</b><small>${esc(zuS.de)} · ${esc(zuS.name)}</small>`,
           `<b>تابع القراءة: ${esc(arName(zu.s))} ${arabZahl(zu.a)}</b><small lang="de">${esc(zuS.de)} · ${zu.s}:${zu.a}</small>`)}</span></a>` : '';
+    // zuletzt gelesenes Dossier (Abschnitt) – ein Tipp zurück an die Stelle
+    const zd = Sp.get('zuletzt-dossier', null);
+    const weiterD = zd && zd.key && zd.t && !einst.arUI ? `<a class="weiter-karte dossier" href="#/t/${esc(zd.key)}${zd.id ? '/' + esc(zd.id) : ''}">
+        ${WEG_IK.buch}<span><b>Weiterlesen im Dossier: ${esc(zd.t)}</b><small>${esc(zd.o || '')}</small></span></a>` : '';
+    // zwei Wege zu den Themen, die man sonst nicht findet (Daten erst beim Öffnen geladen)
+    const wege = startWegeHTML();
     const reiter = ortZeigen() ? `<div class="reiter" role="tablist"${RTL()}>${[['suren', 'Suren', 'السور'], ['juz', 'Juzʾ', 'الأجزاء'], ['hizb', 'Ḥizb', 'الأحزاب'], ['seite', 'Seiten', 'الصفحات']]
       .map(([r, de, ar]) => `<button type="button" role="tab" data-act="reiter" data-r="${r}" aria-selected="${startReiter === r}" class="${startReiter === r ? 'an' : ''}">${T(de, ar)}</button>`).join('')}</div>` : '';
     seite(`
@@ -411,10 +417,11 @@
         </div>
         <div class="held-knoepfe">
           <a class="knopf hell" href="#/s/1">${T('Mit Sure 1 beginnen', 'ابدأ بسورة الفاتحة')}</a>
-          ${T('<a class="knopf" href="#/filter">Stellen nach Thema</a>', '<button type="button" class="knopf" data-act="sprungblatt">انتقل إلى آية أو جزء أو صفحة</button>')}
+          ${T('<a class="knopf" href="#/filter">Stellen nach Kategorie</a>', '<button type="button" class="knopf" data-act="sprungblatt">انتقل إلى آية أو جزء أو صفحة</button>')}
         </div>
       </section>
-      ${weiter}
+      ${weiter}${weiterD}
+      ${wege}
       <a class="suchfeld-falsch" href="#/suche"${RTL()}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>${T('Suchen: Wort, Sure oder „4:34“', 'انتقال: ٢:٢٥٥ · البقرة ٢٥٥ · جزء عم · صفحة ٤٢')}</a>
       ${reiter}
       <div id="reiter-inhalt">${startReiter === 'suren' || !ortZeigen() ? surenListeHTML() : '<div class="lade"><div class="lade-zeile breit"></div><div class="lade-zeile"></div></div>'}</div>`);
@@ -422,6 +429,20 @@
     else ortAnwenden();
   }
   let startReiter = 'suren';
+  const WEG_IK = {
+    abc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18.5L7.5 5.5h1l4 13M5 14h6"/><path d="M14.5 6h6M14.5 10.5h6M14.5 15h4M14.5 19.5h6"/></svg>',
+    quer: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>',
+    buch: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10.5M9 8.5h6"/></svg>',
+    inhalt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/></svg>',
+  };
+  // Zwei Karten: Themen A–Z und Überschneidungen (Start und Themen-Seite) – Zahlen aus index.json, Daten erst beim Öffnen
+  function startWegeHTML() {
+    const z = (IDX && IDX.zahlen) || {};
+    return `<div class="wege"${einst.arUI ? ' lang="de" dir="ltr"' : ''}>
+      <a class="weg-karte" href="#/themen/index">${WEG_IK.abc}<span><b>Themen A–Z</b><small>${z.stichworte ? z.stichworte + ' Stichwörter, ' : ''}direkt zur Stelle</small></span></a>
+      <a class="weg-karte quer" href="#/themen/quer">${WEG_IK.quer}<span><b>Überschneidungen und Entdeckungen</b><small>${z.ueberschneidungen ? z.ueberschneidungen + ' Funde mit Urteil' : 'mit Urteil'}</small></span></a>
+    </div>`;
+  }
   function surenListeHTML() {
     return `<div class="ort-filter" role="group" aria-label="${T('Nach Ort filtern', 'تصفية حسب مكان النزول')}"${RTL()}>
         <button type="button" class="chip ${ortFilter === 'alle' ? 'an' : ''}" data-act="ort" data-o="alle">${T('Alle 114', 'الكل ١١٤')}</button>

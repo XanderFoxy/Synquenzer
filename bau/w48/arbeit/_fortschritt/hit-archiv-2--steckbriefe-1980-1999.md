@@ -23,3 +23,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - t04,t05 geschrieben (bis Act 229)
 - t06 geschrieben (bis Act 275)
 - t07 geschrieben (bis Act 321)
+- t08 geschrieben (alle 387 Texte da). Nächster Schritt: de-Artikel (de_art.json) + Disko (en_disko_roh.json) auswerten -> erster DE-Hit; baue.py

@@ -1,0 +1,273 @@
+[
+  {
+    "id": "genre-portraet",
+    "kapitel": "genres",
+    "titel": "Porträt",
+    "ziel": "Menschen natürlich, vorteilhaft und mit echtem Ausdruck fotografieren.",
+    "erklaerung": "Ein gutes Porträt lebt von drei Dingen: Licht, Abstand und Vertrauen. Weiches Licht von der Seite schmeichelt der Haut. Etwas Abstand mit der Tele-Stufe verhindert verzerrte Nasen. Und der Ausdruck entsteht im Gespräch, nicht durch „Bitte lächeln“. Die Augen sind der Mittelpunkt – sie müssen scharf sein.",
+    "so_gehts": [
+      "Weiches Licht suchen: Fensterlicht, Schatten am Haus oder bewölkter Himmel.",
+      "Tele-Stufe (etwa 2× bis 3×) wählen und ein, zwei Schritte zurückgehen.",
+      "Auf Augenhöhe oder leicht darüber fotografieren.",
+      "Auf das vordere Auge tippen und Belichtung auf das Gesicht einstellen.",
+      "Den Hintergrund aufräumen: kein Laternenpfahl, der aus dem Kopf wächst.",
+      "Reden, Fragen stellen, mehrere Bilder machen – das echte Lächeln kommt meist nach dem gestellten."
+    ],
+    "profi_trick": "Bitte die Person, das Kinn leicht nach vorne und minimal nach unten zu schieben und die Schultern etwas schräg zur Kamera zu drehen. Das strafft die Kieferlinie und wirkt sofort professioneller.",
+    "typischer_fehler": "Mit dem Weitwinkel aus kurzer Distanz von unten fotografieren. Nase und Kinn wirken dann groß, und man schaut der Person in die Nase.",
+    "uebung": "Mache zehn Porträts derselben Person in fünf Minuten an einem Fenster. Wechsle dabei nur zwei Dinge: Winkel zum Licht und Kopfhaltung. Wähle das stärkste Bild aus.",
+    "interaktiv": {
+      "typ": "checkliste-szene",
+      "beschreibung": "Gezeichnete Porträt-Szene mit fünf Stellschrauben als Schalter: Licht (hart/weich), Objektiv (Weitwinkel/Tele), Höhe (unten/Augenhöhe), Hintergrund (unruhig/ruhig), Haltung. Jede Änderung blendet die passende Ebene ein; ein kleiner Kreis füllt sich, wenn alle fünf stimmen."
+    },
+    "geraete_hinweise": {
+      "ios": "Porträtmodus mit 2× oder höher verwenden, wenn verfügbar. Die Frontkamera lässt sich unter Einstellungen > Kamera spiegeln, damit Selfies so aussehen wie im Spiegel.",
+      "android": "Porträt-Modus mit Tele-Stufe wählen, Beauty- oder Glättungsfilter ausschalten. Viele Geräte erlauben auch bei der Frontkamera einen Porträtmodus."
+    },
+    "quellen": [
+      { "titel": "Porträtfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Portr%C3%A4tfotografie" },
+      { "titel": "Rembrandt lighting (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting" }
+    ]
+  },
+  {
+    "id": "genre-gruppenfoto",
+    "kapitel": "genres",
+    "titel": "Gruppenfoto",
+    "ziel": "Gruppen so aufstellen und fotografieren, dass alle gut zu sehen sind und die Augen offen haben.",
+    "erklaerung": "Bei Gruppen ist die Organisation die halbe Miete. Alle brauchen gleiches Licht, alle Gesichter müssen sichtbar sein, und niemand sollte am Rand verzerrt werden. Köpfe auf unterschiedlichen Höhen wirken lebendiger als eine gerade Reihe. Und weil immer jemand blinzelt, macht man mehrere Bilder.",
+    "so_gehts": [
+      "Gleichmäßiges Licht suchen: Schatten eines Gebäudes oder bewölkter Himmel – keine Sonnenflecken auf einzelnen Gesichtern.",
+      "Große hinten, Kleine vorne; Köpfe versetzt, damit jedes Gesicht frei ist.",
+      "Alle eng zusammenrücken lassen – Lücken wirken auf Fotos größer als in echt.",
+      "Selbst etwas erhöht stehen (Stufe, Bank), damit hintere Reihen sichtbar sind.",
+      "Hauptkamera statt Ultraweitwinkel nutzen; am Rand werden Gesichter sonst gedehnt.",
+      "Mehrere Fotos bzw. eine kurze Serie machen."
+    ],
+    "profi_trick": "Gegen geschlossene Augen: Alle schließen die Augen und öffnen sie auf „drei“ – direkt danach auslösen. Und für ein lockeres Bild nach dem offiziellen Foto sofort weiter fotografieren, wenn alle lachen.",
+    "typischer_fehler": "Die Gruppe mit 0,5× fotografieren, damit alle drauf passen – die Menschen am Rand bekommen breite, gezogene Gesichter.",
+    "uebung": "Stelle eine Gruppe von mindestens vier Personen zweimal auf: einmal in einer geraden Reihe, einmal mit versetzten Köpfen und eng. Vergleiche beide Fotos.",
+    "interaktiv": {
+      "typ": "aufstell-spiel",
+      "beschreibung": "Gezeichnete Figuren unterschiedlicher Größe sollen per Ziehen aufgestellt werden. Die App markiert verdeckte Gesichter und Figuren im verzerrten Randbereich und zeigt, wann alle Köpfe frei und versetzt stehen."
+    },
+    "geraete_hinweise": {
+      "ios": "Selbstauslöser mit 10 Sekunden auswählen; das Gerät macht dabei eine kurze Serie, aus der sich das beste Bild wählen lässt. Neuere Modelle korrigieren Verzerrungen am Rand des Weitwinkels teilweise automatisch.",
+      "android": "Selbstauslöser in der Kameraleiste wählen; manche Geräte machen mehrere Bilder hintereinander. Eine Weitwinkel- oder Linsenkorrektur gibt es je nach Hersteller in den Einstellungen."
+    },
+    "quellen": [
+      { "titel": "Gruppenbild (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gruppenbild" },
+      { "titel": "Serienfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Serienbild" }
+    ]
+  },
+  {
+    "id": "genre-landschaft",
+    "kapitel": "genres",
+    "titel": "Landschaft",
+    "ziel": "Weite, Tiefe und Stimmung einer Landschaft in ein Bild bringen.",
+    "erklaerung": "Eine Landschaft, die vor Ort überwältigend wirkt, sieht im Handy oft klein und leer aus. Der Grund: Das Auge fehlt die Tiefe und der Ankerpunkt. Profis bauen Landschaften aus Ebenen (vorne, Mitte, hinten), wählen das Licht nach der Tageszeit und warten auf das richtige Wetter. Dramatischer Himmel, Nebel oder Licht nach dem Regen sind oft wertvoller als klares Mittagslicht.",
+    "so_gehts": [
+      "Zur goldenen Stunde oder bei interessantem Wetter fotografieren.",
+      "Einen Vordergrund suchen (Steine, Blumen, Weg) und in die Hocke gehen.",
+      "Den Horizont gerade und auf ein Drittel legen – je nachdem, ob Himmel oder Land spannender ist.",
+      "Belichtung so setzen, dass der Himmel Zeichnung behält.",
+      "Mit der Tele-Stufe Berge und Hügelketten verdichten, mit dem Weitwinkel Weite zeigen.",
+      "Ein Größenmaß einbauen: Mensch, Haus oder Baum zeigt, wie riesig alles ist."
+    ],
+    "profi_trick": "Tele für Landschaften: Mit 3× oder mehr rücken hintereinanderliegende Hügel scheinbar zusammen, Nebelschichten werden zu grafischen Streifen. Das wirkt viel ungewöhnlicher als die übliche Weitwinkel-Aufnahme.",
+    "typischer_fehler": "Nur Weite, kein Motiv: Ein grauer Himmel, ein Streifen Land und nichts, an dem das Auge hängen bleibt.",
+    "uebung": "Fotografiere eine Aussicht dreimal: Ultraweitwinkel mit Vordergrund, Hauptkamera mit Person als Größenmaß, Tele mit einem Ausschnitt aus der Ferne. Welches Bild erzählt am meisten?",
+    "interaktiv": {
+      "typ": "ebenen-spiel",
+      "beschreibung": "Gezeichnete Landschaft mit wählbaren Elementen: Vordergrund, Person als Größenmaß, Himmelsvarianten (blau, dramatisch, Nebel), Objektivwahl. Der Nutzer stellt ein Bild zusammen; ein Hinweis zeigt, welche Ebenen fehlen."
+    },
+    "geraete_hinweise": {
+      "ios": "Für sehr breite Ausblicke den Panorama-Modus nutzen und das Handy gleichmäßig auf der Pfeillinie schwenken. Für mehr Spielraum beim Bearbeiten auf Pro-Modellen RAW einschalten.",
+      "android": "Panorama-Modus über das Modus-Menü. Im Pro-Modus auf unendlich fokussieren und den Weißabgleich festlegen, damit Morgen- und Abendlicht nicht neutralisiert wird."
+    },
+    "quellen": [
+      { "titel": "Landschaftsfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Landschaftsfotografie" },
+      { "titel": "Goldene Stunde (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Goldene_Stunde" }
+    ]
+  },
+  {
+    "id": "genre-strasse",
+    "kapitel": "genres",
+    "titel": "Straßenfotografie",
+    "ziel": "Echte Momente im öffentlichen Raum einfangen – respektvoll und mit Sinn für Licht und Form.",
+    "erklaerung": "Straßenfotografie zeigt das Leben, wie es passiert: Menschen, Schatten, Spiegelungen, Zufälle. Das Handy ist dafür ideal, weil es unauffällig ist. Viele gute Straßenfotos entstehen nicht durch Hinterherlaufen, sondern durch Warten: Man sucht eine Bühne mit gutem Licht oder Hintergrund und wartet, bis jemand hineinläuft. Wichtig ist Respekt: In Deutschland und vielen anderen Ländern dürfen Bilder erkennbarer Personen meist nur mit Einwilligung veröffentlicht werden – es gibt Ausnahmen, im Zweifel fragt man.",
+    "so_gehts": [
+      "Eine Bühne finden: ein Lichtstreifen, eine farbige Wand, eine Treppe, ein Schatten.",
+      "Ausschnitt festlegen, Fokus und Belichtung sperren.",
+      "Warten, bis eine Person an die richtige Stelle tritt – dann auslösen oder Serienbild.",
+      "Auf Schatten, Spiegelungen in Fenstern und Pfützen achten.",
+      "Freundlich bleiben: Wer fragt oder ablehnt, bekommt das Bild gezeigt oder gelöscht.",
+      "Für einen klassischen Look in Schwarz-Weiß bearbeiten."
+    ],
+    "profi_trick": "Silhouetten und Rückenansichten erzählen oft genauso viel wie Gesichter – und lassen die Menschen anonym. Das ist ästhetisch stark und rechtlich wie menschlich unproblematischer.",
+    "typischer_fehler": "Menschen ohne Rücksicht direkt ins Gesicht fotografieren und das Foto ohne Einwilligung veröffentlichen. Das verletzt Persönlichkeitsrechte.",
+    "uebung": "Suche eine Stelle mit starkem Licht-Schatten-Kontrast. Warte 15 Minuten und fotografiere nur dann, wenn jemand in den Lichtstreifen tritt. Wähle die drei besten Bilder.",
+    "interaktiv": {
+      "typ": "timing-spiel",
+      "beschreibung": "Eine gezeichnete Straßenszene mit Lichtstreifen; Figuren laufen in Schleife hindurch (Animation nur mit transform). Der Nutzer tippt, wenn eine Figur genau im Licht steht. Zum Abschluss ein kurzes Fair-Play-Quiz: Was darf man veröffentlichen, wann fragt man?"
+    },
+    "geraete_hinweise": {
+      "ios": "Fokus und Belichtung durch langes Drücken auf die Bühne sperren. Die Kamera lässt sich schnell vom Sperrbildschirm aus öffnen (nach links wischen).",
+      "android": "Bei vielen Geräten öffnet zweimaliges Drücken der Ein-/Aus-Taste die Kamera sofort. Fokus und Belichtung vor dem Moment festlegen."
+    },
+    "quellen": [
+      { "titel": "Straßenfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenfotografie" },
+      { "titel": "Recht am eigenen Bild (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild" },
+      { "titel": "Panoramafreiheit (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Panoramafreiheit" }
+    ]
+  },
+  {
+    "id": "genre-essen",
+    "kapitel": "genres",
+    "titel": "Essen",
+    "ziel": "Gerichte so fotografieren, dass sie frisch, appetitlich und nach Restaurant aussehen.",
+    "erklaerung": "Essen sieht am besten in weichem Seitenlicht oder Gegenlicht vom Fenster aus: Oberflächen glänzen, Struktur wird sichtbar, Dampf leuchtet. Deckenlicht und Blitz machen Essen dagegen flach und gelblich. Der Blickwinkel hängt vom Gericht ab: Flaches (Pizza, Bowl) von oben, Hohes (Burger, Torte, Glas) von der Seite. Weniger Deko ist meist mehr.",
+    "so_gehts": [
+      "Den Teller ans Fenster stellen, Licht von der Seite oder schräg von hinten.",
+      "Deckenlampen ausschalten, keinen Blitz verwenden.",
+      "Den Blickwinkel wählen: flaches Gericht von oben, hohes Gericht auf Tischhöhe oder schräg.",
+      "Tellerränder abwischen, frische Kräuter oder ein paar Krümel gezielt platzieren.",
+      "Mit der 2×-Stufe arbeiten, um Verzerrung zu vermeiden.",
+      "Schnell sein: Frisches Essen glänzt, nach ein paar Minuten wird es matt."
+    ],
+    "profi_trick": "Gegenüber vom Fenster ein weißes Papier oder eine Serviette aufstellen. Es hellt die Vorderseite des Gerichts auf, während das Gegenlicht Glanz und Dampf zeigt.",
+    "typischer_fehler": "Von schräg oben im Stehen unter gelbem Deckenlicht fotografieren. Das Essen wirkt dann fettig, flach und orange.",
+    "uebung": "Fotografiere ein Gericht oder Getränk dreimal: von oben, schräg (etwa 45 Grad) und auf Tischhöhe. Bei welchem Winkel sieht es am leckersten aus?",
+    "interaktiv": {
+      "typ": "winkel-wahl",
+      "beschreibung": "Gezeichnete Gerichte (Pizza, Burger, Getränk, Suppe). Der Nutzer wählt für jedes Gericht den besten Blickwinkel und eine Lichtrichtung; die App zeigt die gezeichnete Ansicht und erklärt kurz, warum ein Winkel besser passt."
+    },
+    "geraete_hinweise": {
+      "ios": "Für Draufsichten die Wasserwaage nutzen: Die beiden Kreuze müssen sich decken. Der Fotostil kann helfen, Wärme und Kontrast vorab festzulegen.",
+      "android": "Viele Geräte haben einen Essen- oder Food-Modus, der Farben verstärkt – oft zu stark. Lieber normal fotografieren und dezent bearbeiten."
+    },
+    "quellen": [
+      { "titel": "Foodfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Foodfotografie" },
+      { "titel": "Stillleben (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Stillleben" }
+    ]
+  },
+  {
+    "id": "genre-produkt",
+    "kapitel": "genres",
+    "titel": "Produktfotos",
+    "ziel": "Gegenstände sauber, ehrlich und verkaufsstark fotografieren – zum Beispiel für Kleinanzeigen oder einen Shop.",
+    "erklaerung": "Bei Produkten zählt Klarheit: ruhiger Hintergrund, weiches Licht, keine Verzerrung und echte Farben. Ein Bogen weißes Papier, der von der Wand auf den Tisch geschwungen ist, ersetzt einen Studiohintergrund, weil keine Kante zu sehen ist. Glänzende Dinge spiegeln alles, was um sie herum ist – darum sind große, weiße Flächen ringsum wichtig. Und ehrlich sein: Mängel zeigen, statt sie zu verstecken, schafft Vertrauen.",
+    "so_gehts": [
+      "Das Produkt reinigen – Staub und Fingerabdrücke sieht man auf Fotos stark.",
+      "Weißen oder einfarbigen Karton als Hohlkehle aufstellen (von der Wand auf den Tisch gebogen).",
+      "Seitliches Fensterlicht nutzen, auf der anderen Seite mit weißem Papier aufhellen.",
+      "Handy aufstützen oder Stativ verwenden, Belichtung sperren, damit alle Bilder gleich hell sind.",
+      "2× oder Tele nutzen und etwas Abstand halten – das verhindert verzerrte Formen.",
+      "Mehrere Ansichten machen: vorne, schräg, Detail, Rückseite, eventuelle Mängel."
+    ],
+    "profi_trick": "Für glänzende Produkte zwei große weiße Kartons links und rechts aufstellen. Die Spiegelungen werden zu sauberen weißen Streifen, die die Form betonen.",
+    "typischer_fehler": "Das Produkt auf dem Wohnzimmerteppich mit Blitz fotografieren. Harte Reflexe, unruhiger Hintergrund und falsche Farben wirken billig.",
+    "uebung": "Baue aus einem großen weißen Papierbogen eine Hohlkehle am Fenster und fotografiere drei Gegenstände je von vorne, schräg und im Detail – alle mit gesperrter Belichtung.",
+    "interaktiv": {
+      "typ": "aufbau-baukasten",
+      "beschreibung": "Gezeichneter Tisch mit Fenster: Der Nutzer zieht Hintergrund (Teppich, Wand, Hohlkehle), Licht (Blitz, Fenster, Fenster plus Aufheller) und Objektiv (Weitwinkel, Tele) in die Szene. Ein gezeichnetes Produktfoto zeigt das jeweilige Ergebnis; eine kleine Liste hakt sich ab."
+    },
+    "geraete_hinweise": {
+      "ios": "Belichtung und Fokus durch langes Drücken sperren. Beim Bearbeiten in der Fotos-App lässt sich das Weiß des Hintergrunds mit Belichtung und Wärme sauber einstellen.",
+      "android": "Im Pro-Modus den Weißabgleich festlegen (etwa 5000 bis 5600 Kelvin bei Tageslicht), damit alle Fotos gleiche Farben haben. Belichtung sperren oder fest einstellen."
+    },
+    "quellen": [
+      { "titel": "Produktfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Produktfotografie" },
+      { "titel": "Diffusor (Fotografie) (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Diffusor_(Fotografie)" }
+    ]
+  },
+  {
+    "id": "genre-nacht",
+    "kapitel": "genres",
+    "titel": "Nachtfotografie",
+    "ziel": "Städte, Lichter und Nachtstimmung so fotografieren, dass sie nicht verrauscht, aber nach Nacht aussehen.",
+    "erklaerung": "Die Nacht ist voller Motive: leuchtende Fenster, nasse Straßen mit Spiegelungen, Lichtspuren von Autos, Leuchtreklamen. Die größte Herausforderung ist Ruhe – jede Bewegung des Handys verwischt. Dazu kommt, dass die Automatik die Nacht gern zum Tag macht. Ehrlich gesagt: Bei Sternenhimmeln stoßen Handysensoren schnell an Grenzen; mit Stativ und speziellen Modi gelingt einiges, an große Kameras reicht es selten heran.",
+    "so_gehts": [
+      "Zur blauen Stunde beginnen, wenn der Himmel noch Farbe hat.",
+      "Handy aufstützen oder aufs Stativ stellen, Selbstauslöser verwenden.",
+      "Nach Lichtquellen und Spiegelungen suchen: nasse Straßen, Wasser, Schaufenster.",
+      "Belichtung absenken, bis Lichter Zeichnung haben und die Szene nach Nacht aussieht.",
+      "Für Lichtspuren Bewegungsfotos oder einen Langzeitbelichtungs-Modus verwenden.",
+      "Keinen Blitz – er erreicht nur den Vordergrund und zerstört die Stimmung."
+    ],
+    "profi_trick": "Nach dem Regen fotografieren: Nasse Straßen verdoppeln jedes Licht und machen aus einer gewöhnlichen Kreuzung ein farbiges Bild.",
+    "typischer_fehler": "Lichter ausbrennen lassen: Laternen und Reklamen werden zu weißen Flecken ohne Farbe, weil die Belichtung auf das Dunkle eingestellt war.",
+    "uebung": "Fotografiere eine Straße nach Sonnenuntergang zweimal: einmal normal und einmal mit Lichtspuren durch eine Langzeitbelichtung. Halte dafür das Handy auf einer festen Unterlage.",
+    "interaktiv": {
+      "typ": "vorher-nachher",
+      "beschreibung": "Gezeichnete Nachtstraße mit Autos. Ein Schalter wechselt zwischen kurzer Belichtung (Autos scharf, Lichter als Punkte) und Langzeitbelichtung (Lichtspuren); ein Helligkeitsregler zeigt, ab wann die Lichter ausbrennen."
+    },
+    "geraete_hinweise": {
+      "ios": "Ein Bewegungsfoto (Live) aufnehmen und in der Fotos-App über das Live-Menü den Effekt Langzeitbelichtung wählen – so entstehen Lichtspuren und weiches Wasser ohne Zusatz-App.",
+      "android": "Je nach Gerät gibt es Nacht-, Langzeit- oder Lichtspur-Modi. Im Pro-Modus lässt sich eine lange Belichtungszeit direkt einstellen; dann ist ein Stativ Pflicht."
+    },
+    "quellen": [
+      { "titel": "Nachtfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Nachtfotografie" },
+      { "titel": "Langzeitbelichtung (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Langzeitbelichtung" },
+      { "titel": "Blaue Stunde (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Blaue_Stunde" }
+    ]
+  },
+  {
+    "id": "genre-bewegung",
+    "kapitel": "genres",
+    "titel": "Bewegung: einfrieren oder fließen lassen",
+    "ziel": "Bewegung bewusst darstellen – gestochen scharf eingefroren oder als weicher Fluss.",
+    "erklaerung": "Wie Bewegung im Foto aussieht, hängt von der Belichtungszeit ab. Kurze Zeiten frieren ein: Wassertropfen hängen in der Luft, ein Sprung steht still. Lange Zeiten lassen fließen: Wasser wird seidig, Menschenmengen werden zu Schleiern. Beim Mitziehen bewegt man das Handy mit dem Motiv – das Motiv bleibt scharf, der Hintergrund verwischt zu Streifen. Das Handy wählt die Zeit meist automatisch; über Licht, Modus und Pro-Einstellungen kannst du sie trotzdem steuern.",
+    "so_gehts": [
+      "Einfrieren: viel Licht (draußen, hell), Serienbild, Motiv vorher scharf stellen.",
+      "Fließen lassen: Handy fest aufstützen, Bewegungsfoto als Langzeitbelichtung oder im Pro-Modus eine lange Zeit wählen.",
+      "Mitziehen: vor dem Motiv stehen, es mit dem Handy flüssig verfolgen und mitten in der Bewegung auslösen – weiter schwenken.",
+      "Viele Versuche machen; besonders das Mitziehen gelingt nur in einem Teil der Bilder."
+    ],
+    "profi_trick": "Beim Mitziehen hilft eine Belichtungszeit um eine dreißigstel Sekunde (im Pro-Modus) und ein Motiv, das sich parallel zu dir bewegt – etwa ein Radfahrer auf einer Straße.",
+    "typischer_fehler": "Bei schwachem Licht drinnen spielende Kinder einfrieren wollen. Die Kamera wählt dann lange Zeiten, und alles verwischt. Lieber ans Fenster oder nach draußen.",
+    "uebung": "Fotografiere fließendes Wasser (Brunnen, Bach oder Wasserhahn) zweimal: einmal eingefroren bei viel Licht und einmal als weichen Fluss mit Langzeitbelichtung vom aufgestützten Handy.",
+    "interaktiv": {
+      "typ": "regler-sim",
+      "beschreibung": "Gezeichnete Szene mit Wasserfall und Radfahrer. Ein Regler für die Belichtungszeit wechselt zwischen eingefrorenen Tropfen, leichtem Verwischen und seidigem Wasser (vorbereitete Ebenen). Ein Schalter Mitziehen zeigt das Rad scharf mit Streifen-Hintergrund."
+    },
+    "geraete_hinweise": {
+      "ios": "Bewegungsfoto (Live) aufnehmen und als Langzeitbelichtung umwandeln. Für Einfrieren reicht meist viel Licht plus Serienbild; die Standard-Kamera hat keinen manuellen Belichtungszeit-Regler.",
+      "android": "Im Pro-Modus lässt sich die Belichtungszeit (oft mit S oder einem Uhr-Symbol) direkt wählen. Manche Geräte bieten Bewegungs- oder Action-Modi."
+    },
+    "quellen": [
+      { "titel": "Belichtungszeit (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Belichtungszeit" },
+      { "titel": "Bewegungsunschärfe (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Bewegungsunsch%C3%A4rfe" },
+      { "titel": "Panning (camera) (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Panning_(camera)" }
+    ]
+  },
+  {
+    "id": "genre-haustiere",
+    "kapitel": "genres",
+    "titel": "Haustiere",
+    "ziel": "Tiere mit Charakter fotografieren – scharf, auf Augenhöhe und ohne Stress.",
+    "erklaerung": "Tiere halten nicht still und verstehen keine Anweisungen. Darum braucht es Vorbereitung, Geduld und Tricks. Auf Augenhöhe wirkt ein Tier wie eine Persönlichkeit, von oben wie ein kleines Etwas. Die Augen müssen scharf sein. Gutes Licht ist besonders wichtig, weil schnelle Bewegungen sonst verwischen. Blitz erschreckt viele Tiere und erzeugt leuchtende Augen.",
+    "so_gehts": [
+      "Helles, weiches Licht wählen: am Fenster oder draußen im Schatten.",
+      "In die Hocke oder auf den Boden – auf Augenhöhe des Tieres.",
+      "Auf die Augen tippen, Serienbild verwenden.",
+      "Aufmerksamkeit holen: ein Geräusch, Leckerli oder Spielzeug direkt über der Linse.",
+      "Bei schwarzem Fell Belichtung leicht senken, bei weißem Fell leicht anheben – Zeichnung im Fell prüfen.",
+      "Kurze Sessions, danach eine Belohnung."
+    ],
+    "profi_trick": "Halte ein Leckerli oder Spielzeug direkt über die Kamera. Der Blick geht dann fast in die Linse, und die Ohren stellen sich auf – genau der aufmerksame Ausdruck, den man sucht.",
+    "typischer_fehler": "Das Tier von oben herab im dunklen Wohnzimmer fotografieren. Ergebnis: verwackelt, unscharfe Augen und ein Tier, das klein wirkt.",
+    "uebung": "Fotografiere ein Tier eine Woche lang jeden Tag fünf Minuten auf Augenhöhe am Fenster. Sammle am Ende die drei Bilder mit dem stärksten Ausdruck.",
+    "interaktiv": {
+      "typ": "timing-spiel",
+      "beschreibung": "Gezeichneter Hund oder Katze, die den Kopf hin und her bewegt (Animation nur mit transform). Der Nutzer wählt einen Lockreiz (Geräusch, Spielzeug, Leckerli) und tippt im Moment, in dem das Tier zur Kamera schaut. Auswertung: Wie oft war der Blick getroffen?"
+    },
+    "geraete_hinweise": {
+      "ios": "Der Porträtmodus erkennt auf neueren Modellen auch Katzen und Hunde. Für Bewegung lieber den normalen Fotomodus mit Serienbild verwenden.",
+      "android": "Viele Geräte erkennen Tiere und stellen automatisch auf die Augen scharf (Tier- oder Augen-Fokus in den Einstellungen). Ein Sportmodus oder Serienbild hilft bei schnellen Tieren."
+    },
+    "quellen": [
+      { "titel": "Tierfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Tierfotografie" },
+      { "titel": "Pet photography (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Pet_photography" }
+    ]
+  }
+]

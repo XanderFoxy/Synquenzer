@@ -46,3 +46,9 @@
 - Anker DE-Blog: Abschaltautomatik bei Kleinstlast, Kleinstrom-Modus. https://www.anker.com/de/blogs/powerbanks/powerbank-abschaltautomatik-umgehen
 - UGREEN DE: Leistung wird auf aktive Ausgänge verteilt. https://de.ugreen.com/blogs/power-bank/powerbank-faqs-ihr-vollstandiger-leitfaden-zur-fehlerbehebung
 => Regel: ALLE Geräte vor dem Auftritt einstecken, dann einschalten; während des Spielens nichts an-/abstecken; Handy nicht an dieselbe Bank.
+## Verbrauch Beispielgeräte
+- Mischpult 15V/2A-Beispiel = RØDECaster Pro II: braucht ≥30 W PD; akzeptiert 5V3A/9V3A/12V2.5A/15V2A/20V1.5A. RØDE: ~1 h je 10 Wh Powerbank-Kapazität (=> ~10 W Mittel). Datenblatt 30 W (15V2A).
+  https://help.rode.com/hc/en-us/articles/8776245073679 ; https://rode.com/user-guides/rodecaster-pro-ii/how-to-get-started-with-the-rodecaster-pro-ii ; Datenblatt https://edge.rode.com/pdf/page/2004/modules/5489/RODECaster Pro II_DataSheet_V06.pdf
+- RØDECaster Duo: USB-C PD 9V 3A (Datenblatt) https://edge.rode.com/pdf/products/1187/RODECaster_Duo_ds_V03.pdf
+- Gesangseffekt 12 V: TC-Helicon VoiceLive Play: Netzteil 12 V/0,4 A, „<14 W“ (Händlerangabe). PowerPlug 12 = 12V 1000mA, Polarität: Hülse PLUS, Spitze MINUS (!). sweetwater.com/store/detail/PowerPlug12d1
+- Synth 9 V: Korg minilogue xd: 8 W (offizielle Spezifikation), DC 9 V. https://www.korg.com/us/products/synthesizers/minilogue_xd/specifications.php

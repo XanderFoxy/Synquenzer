@@ -1,0 +1,55 @@
+// Kartengrundlage Europa (+ Nahost-Rand) aus Natural Earth 50m (gemeinfrei, über world-atlas@2.0.2).
+// Projektion: einfache Plattkarte mit Breitenkorrektur (cos 50°), Maßstab S Einheiten je Grad.
+// Ausgabe: JSON {vb, land, grenzen, proj:{lon0,lat0,S,k}} für den Katalog-Block „Karte“.
+const topo = require('topojson-client');
+const fs = require('fs');
+const welt = require('world-atlas/countries-50m.json');
+const LON0 = -11, LON1 = 46, LAT0 = 64, LAT1 = 33, K = Math.cos(50 * Math.PI / 180), S = 17;
+const px = (lon, lat) => [(lon - LON0) * K * S, (LAT0 - lat) * S];
+const W = (LON1 - LON0) * K * S, H = (LAT0 - LAT1) * S;
+const RAND = 2; // Grad Rand, damit Küsten nicht am Bildrand abreißen
+function drin(lon, lat) { return lon > LON0 - RAND && lon < LON1 + RAND && lat < LAT0 + RAND && lat > LAT1 - RAND; }
+function linieZuPfad(ring, schliessen) {
+  // nur Abschnitte im Ausschnitt; Punkte unter 0,8 Einheiten Abstand fallen weg
+  let d = '', teil = [], aus = [];
+  const flush = () => { if (teil.length > 1) aus.push(teil); teil = []; };
+  for (const [lon, lat] of ring) {
+    if (!drin(lon, lat)) { flush(); continue; }
+    const p = px(lon, lat);
+    const l = teil[teil.length - 1];
+    if (l && Math.hypot(p[0] - l[0], p[1] - l[1]) < 0.8) continue;
+    teil.push(p);
+  }
+  flush();
+  for (const t of aus) {
+    d += 'M' + t.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
+    if (schliessen && aus.length === 1 && t.length > 2) d += 'Z';
+  }
+  return d;
+}
+const land = topo.feature(welt, welt.objects.countries);
+let dLand = '';
+for (const f of land.features) {
+  const g = f.geometry; if (!g) continue;
+  const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+  for (const poly of polys) {
+    const ring = poly[0];
+    if (!ring.some(([lon, lat]) => drin(lon, lat))) continue;
+    // Flächen: Ringe ganz übernehmen, aber Punkte außerhalb auf den Rand klemmen (damit die Fläche geschlossen bleibt)
+    const pts = [];
+    for (const [lon, lat] of ring) {
+      const c = [Math.min(LON1 + RAND, Math.max(LON0 - RAND, lon)), Math.max(LAT1 - RAND, Math.min(LAT0 + RAND, lat))];
+      const p = px(c[0], c[1]); const l = pts[pts.length - 1];
+      if (l && Math.hypot(p[0] - l[0], p[1] - l[1]) < 0.9) continue;
+      pts.push(p);
+    }
+    if (pts.length > 2) dLand += 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + 'Z';
+  }
+}
+const grenzen = topo.mesh(welt, welt.objects.countries, (a, b) => a !== b);
+let dGrenze = '';
+for (const line of grenzen.coordinates) dGrenze += linieZuPfad(line, false);
+const out = { vb: '0 0 ' + W.toFixed(0) + ' ' + H.toFixed(0), land: dLand, grenzen: dGrenze, proj: { lon0: LON0, lat0: LAT0, S, k: K },
+  quelle: 'Natural Earth 1:50 Mio. (gemeinfrei), über world-atlas 2.0.2' };
+fs.writeFileSync(process.argv[2], JSON.stringify(out));
+console.log('Karte', out.vb, 'Land', dLand.length, 'Grenzen', dGrenze.length, 'Zeichen');

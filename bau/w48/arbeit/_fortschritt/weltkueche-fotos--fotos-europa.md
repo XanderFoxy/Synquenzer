@@ -12,3 +12,5 @@ Ziel: arbeit/weltkueche/daten/fotos/europa.json
 - liste.py -> gerichte.json bauen; holen.py mit Cache
 - [x] 06:18 Schritt A/B/C fertig: _fotos_eu/{gerichte.json, artikel.json, artikel_bilder.json, bildinfo.json (1659 Dateien mit Lizenz/Beschreibung/Kategorien)}; Skripte liste.py api.py schritt_a/b/c.py kandidaten.py; API-Antworten in cache/
 - Nächster Schritt: Kandidaten je Gericht zusammenfassen (uebersicht.py) und von Hand bewerten -> wahl.json
+- [x] 06:35 Bewertung läuft: _fotos_eu/wahl.tsv (id, Dateiname-Teil | SUCHE, passt|Suchbegriffe, Rückfall). Gerichte 0–101 bewertet. uebersicht.py VON BIS N zeigt Kandidaten.
+- Nächster Schritt: 102–238 bewerten, dann suche.py für SUCHE-Zeilen (de-API list=search srnamespace=6 findet Commons-Dateien), dann bauen.py -> daten/fotos/europa.json
