@@ -40,3 +40,7 @@ Nächster Schritt: WebSearch IMSLP/Mutopia-URLs bestaetigen, dann JSON schreiben
 - Fakten korrigiert (Kling: Enslin 1854/Melodie unbekannt; Kinderlein: Text um 1808/10)
 - Bestaetigte URLs (WebSearch): IMSLP Nutcracker suite/ballet, Judas Maccabaeus HWV 63 (+ Datei Tochter Zion Ed.Kleemeyer), Festgesang WoO 9, Mozart K.265, Joy to the World (Mason), Kirkpatrick-Kategorie, Silcher "Alle Jahre wieder", Silcher Kinderlieder, Pierpont-Kategorie, Schulz-Kategorie; Mutopia: GruberFX-Liste, stille-orig (.ly/.pdf), First Noel id=1243, Es ist ein Ros id=1175, Adeste id=367; CPDL Category:Christmas
 Nächster Schritt: werkzeug/json_bauen.py -> daten-roh/noten-gemeinfrei.json
+## Stand 8 – FERTIG
+- daten-roh/noten-gemeinfrei.json: 27 Lieder (Array), 14 mit eigener Datei, JSON geprueft (werkzeug/json_bauen.py)
+- 14 Dateien daten/noten/*-klavier.musicxml, XML wohlgeformt, Parsertest 0 Fehler
+- Offen (Hauptsitzung): Bereich "Klaviernoten" in der App einbauen; neue Dateien in sw.js REST + VEROEFFENTLICHEN.txt, VERSION hochzaehlen; sw.js NICHT angefasst

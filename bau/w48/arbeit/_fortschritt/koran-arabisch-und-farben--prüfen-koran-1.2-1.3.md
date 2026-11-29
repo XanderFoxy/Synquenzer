@@ -44,3 +44,7 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
 - ERLEDIGT: bau.py FASSUNG 1.3.1 + TANZIL_EINFACH als 'q' in s/*.json; bau.py lief OK -> SW koran-1.3.1-fd23c06f, Privatsphäre OK (3 alte Thesen-Hinweise, nicht über ihn).
 - Größen (p5_groessen.txt): Start 74 kB gz; s/002 138 kB gz, u/002 21, netz/002 32, Schrift 46 (alle 74 Zeichen abgedeckt, p6_glyphen.py), Suche 494 gz.
 ## Nächster Schritt: test.cjs, test-arabisch.cjs, test-netz.cjs, p4_browser.cjs laufen lassen, dann Bericht
+- Tests nach 1.3.1-Bau: test.cjs, test-arabisch.cjs (SW 1.3.1 aktiv), test-netz.cjs, p4 Lauf 4 (p4_lauf4.txt) alle „Alles ok“.
+- Neuer Befund aus Foto e1-weg 926x428: Hinweis (toast) fing 2,2 s lang Tipps ab (pointer-events auto ohne Knopf), Toast-Knopf 36 px.
+  Fix stil.css: nur Knopf fängt Tipps, Knopf ::after-Tipprand 44 px (Sicherung: koran-pruef-bausteine/stil-vor-toast.css).
+## Nächster Schritt: bau.py (zuletzt), p7_toast.cjs Kurzprüfung + test-arabisch, Bericht
