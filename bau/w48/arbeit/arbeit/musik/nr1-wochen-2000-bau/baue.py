@@ -38,15 +38,17 @@ def oc_ok(k,u):
     return abs((dt-D(k)).days)<=3
 # 4) Schon vor 2000 auf Platz 1 gewesene Lieder (frühere Dateien + de-Zeilen mit Beginn vor 2000)
 gesehen=set(); alt={}
-for fn in ('nr1-wochen-1950-1979.json','nr1-wochen-1980-1999.json'):
+def norm2(s):  # wie norm, aber Klammerzusätze (Version/Remix) bleiben erhalten
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower(); s=s.replace('&','and'); return re.sub(r'[^a-z0-9]','',s)
+for fn,feld in (('nr1-wochen-1950-1979.json','de'),('nr1-wochen-1980-1999.json','wochen')):
     try:
-        for w in json.load(open(M+'daten/'+fn))['wochen']:
-            key=norm(w['titel'])+'|'+norm(w['interpret'])[:5]; gesehen.add(key); alt.setdefault(key,w['woche_ab'])
+        for w in json.load(open(M+'daten/'+fn))[feld]:
+            key=norm2(w['titel'])+'|'+norm(w['interpret'])[:5]; gesehen.add(key); alt.setdefault(key,w['woche_ab'])
     except Exception as e: print('Hinweis: frühere Datei nicht lesbar',fn,e)
 for r in z:
     if D(r['ein'])<R[0]:
-        key=norm(r['titel'])+'|'+norm(r['interpret'])[:5]; gesehen.add(key); alt.setdefault(key,r['ein'])
-key_of=lambda t,i: norm(t)+'|'+norm(i)[:5]
+        key=norm2(r['titel'])+'|'+norm(r['interpret'])[:5]; gesehen.add(key); alt.setdefault(key,r['ein'])
+key_of=lambda t,i: norm2(t)+'|'+norm(i)[:5]
 wochen=[]; prev=None; oc_weg=[]
 for d in R:
     k=d.isoformat(); r=de[k]

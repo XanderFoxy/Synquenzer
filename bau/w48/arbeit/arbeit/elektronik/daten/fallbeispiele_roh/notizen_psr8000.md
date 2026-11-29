@@ -23,3 +23,14 @@ https://www.fullcompass.com/prod/174768-yamaha-wk480900-edmmug2bnf-lcd-display-f
 - PSR-7000 LCD-Thread: nach Display-Tausch zwei ausgelaufene Elkos entdeckt https://yamahamusicians.com/forum/threads/psr-7000-lcd-problem.8542/latest
 - midibox: LCD 240x64 für RS7000 https://forum.midibox.org/t/need-a-lcd-display-240x64-for-yamaha-rs-7000/19051
 - Google Site: https://sites.google.com/view/yamahavintageflagshiparrangers/home/psr-8000 ; polynominal: https://polynominal.com/yamaha-psr8000
+- PSR-8000: [LCD CONTRAST]-Regler; 10 LCD-Tasten (A-J, 5 je Seite) + 8 LCD-Drehregler unter Display (Handbuch manualsonline p=20)
+- Forum psrtutorial (2021): LCD leuchtet + flackert, aber kein Bild; "parts hard to find (especially lcd's)"; Rat: TEST-Modus (Service-Manual ab S. 38), Kabel/Steckverbindungen prüfen
+- HDD-Option: 2,5" IDE intern, >=815 MB, max 780 MB nutzbar; Sampling 1 MB RAM erweiterbar bis 33 MB (Handbuch-Auszüge)
+- Offizielle Anleitungen (PDF auf yamaha.com, Download-Host data.yamaha.com hier nicht erreichbar):
+  EN https://fr.yamaha.com/files/download/other_assets/2/317132/PSR8000E.pdf
+  "G" https://de.yamaha.com/files/download/other_assets/8/316308/PSR8000G.pdf (laut Suche evtl. englischer Inhalt -> unsicher)
+  Manual Library https://usa.yamaha.com/support/manuals/
+- PSR-7000: Year Released 1995 (soundprogramming), LCD 240x320 (audiofanzine), WK480900 "EDMMUG2BNF" LCD für B2000/02R96/PSR-7000, $266.34 Fullcompass, ohne Blenden. Für PSR-8000 NICHT bestätigt.
+- PSR-9000/PSR-1100: WQ352000 Fullcompass $302.40; eBay Nachbau ~US$100 "PSR9000 PSR1100 (PSR2100)"
+- Innovation Road PSR-7000: https://www.yamaha.com/en/about/experience/innovation-road/collection/detail/2070
+- EDMMUG2BNF: kein Datenblatt gefunden
