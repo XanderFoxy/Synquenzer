@@ -1,0 +1,47 @@
+{
+"land": "Angola", "iso2": "AO",
+"referenz": {
+ "name_des_gerichts": "Muamba-Hähnchen",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt Moamba de galinha (zusammen mit dem Brei Funge) als Nationalgericht Angolas; der Artikel ‚Moambe chicken‘ bestätigt das. Streit: Dasselbe Gericht gilt auch in beiden Kongo-Staaten und (als Poulet nyembwe) in Gabun als Nationalgericht.",
+ "q": ["Angolan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Angolan_cuisine", "Moambe chicken – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Moambe_chicken"]
+},
+"korrekturen": [
+ {"gericht": "Muamba-Hähnchen", "feld": "herkunft", "alt": "In dieser Sammlung steht es nur einmal, hier bei Angola.", "neu": "In dieser Sammlung steht es außerdem bei der DR Kongo (Poulet à la moambé) und bei Gabun (Poulet nyembwe), weil es dort jeweils als Nationalgericht gilt.", "grund": "Mit dieser Ergänzung bekommen DR Kongo und Gabun ihr Referenzgericht; der Satz wäre sonst falsch.", "quelle": "https://en.wikipedia.org/wiki/Moambe_chicken"}
+],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Mufete (Fisch mit Palmöl-Bohnen und Beilagen)",
+ "original": "Mufete",
+ "kurz": "Gegrillter Fisch mit in Palmöl gekochten Bohnen, Kochbanane, Süßkartoffel, Maniok, geröstetem Maniokmehl und einer Zwiebel-Essig-Sauce – das Wochenendessen Luandas.",
+ "herkunft": "Mufete gilt als typisches Gericht Luandas und wird vor allem am Wochenende gegessen, etwa auf der Ilha de Luanda, der Landzunge vor der Hauptstadt. Es ist eher eine Zusammenstellung als ein einzelnes Rezept: Fisch – oft Cacusso, ein Buntbarsch aus dem Kwanza-Fluss – kommt mit mehreren Beilagen auf den Teller. Die Wikipedia führt es unter den bekanntesten Gerichten der angolanischen Küche. Ein Entstehungsdatum ist nicht überliefert.",
+ "urrezept": "Ganzer Fisch wird gesalzen und über Holzkohle gegrillt. Dazu gibt es Bohnen, in rotem Palmöl mit Zwiebeln und Knoblauch gekocht (feijão de óleo de palma), gekochte Kochbananen, Süßkartoffeln und Maniok, geröstetes Maniokmehl (farofa oder gari) und eine rohe Sauce aus Zwiebeln, Tomaten, Essig und Chili.",
+ "heute": "Viele Lokale an der Küste servieren Mufete als großen Teller zum Teilen; statt Cacusso wird auch Dorade oder Tilapia gegrillt.",
+ "echt_tipps": ["Bohnen weich und sämig kochen, das Palmöl erst am Ende unterrühren", "Fisch im Ganzen grillen und vorher mit Salz, Knoblauch und Zitrone einreiben", "Die rohe Zwiebel-Essig-Sauce gehört dazu und wird über den Fisch gelöffelt", "Farofa direkt über die Bohnen streuen"],
+ "bv": ["Ilha de Luanda|Landzunge vor Luanda mit vielen Strandlokalen, in denen Mufete am Wochenende gegessen wird."],
+ "z": ["2|Stk|ganze Fische (Tilapia oder Dorade, je ca. 500 g)", "1|Stk|Zitrone", "3|Zehen|Knoblauch", "1|TL|Salz", "250|g|getrocknete Bohnen (z. B. Augenbohnen), über Nacht eingeweicht", "4|EL|rotes Palmöl", "1|Stk|Zwiebel (für die Bohnen)", "2|Stk|reife Kochbananen", "2|Stk|Süßkartoffeln", "400|g|Maniok", "100|g|Maniokmehl (Gari) oder Farofa", "2|Stk|Zwiebeln (für die Sauce)", "2|Stk|Tomaten", "4|EL|Essig", "1|Stk|Chilischote"],
+ "portionen": 4,
+ "schritte": ["Eingeweichte Bohnen in frischem Wasser etwa 60 Minuten weich kochen.", "Fische säubern, mehrmals einschneiden, mit Zitronensaft, zerdrücktem Knoblauch und Salz einreiben und 30 Minuten ziehen lassen.", "Kochbananen, Süßkartoffeln und Maniok schälen, in Stücke schneiden und in Salzwasser 20–25 Minuten garen.", "Für die Bohnen eine Zwiebel in Palmöl weich dünsten, die abgetropften Bohnen und etwas Kochwasser zugeben und 10 Minuten sämig einköcheln; salzen.", "Für die Sauce Zwiebeln und Tomaten fein würfeln, mit Essig, gehacktem Chili und einer Prise Salz mischen.", "Fische über Holzkohle oder im Backofengrill je Seite 8–10 Minuten grillen.", "Alles auf einer großen Platte anrichten, die Bohnen mit Gari bestreuen und die Sauce dazu reichen."],
+ "zeit_min": 110, "schwierigkeit": "mittel",
+ "q": ["Angolan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Angolan_cuisine", "Mufete – Wikipedia (portugiesisch)|https://pt.wikipedia.org/wiki/Mufete"],
+ "wb": false, "wbg": "Außerhalb Angolas und Portugals kaum bekannt."
+},
+{
+ "name": "Ziegeneintopf zum Unabhängigkeitstag",
+ "original": "Caldeirada de cabrito",
+ "kurz": "Kräftig geschmortes Ziegenfleisch mit Kartoffeln, Tomaten, Zwiebeln und Paprika in einer Weißwein-Lorbeer-Brühe – das traditionelle Essen am 11. November.",
+ "herkunft": "Caldeirada heißt im Portugiesischen ein Schmortopf, in den lagenweise Fleisch oder Fisch und Gemüse kommen. In Angola wird die Ziegen-Caldeirada traditionell am 11. November gekocht, dem Tag der Unabhängigkeit von Portugal (1975). Das Gericht zeigt die Mischung aus portugiesischer Kochweise und afrikanischen Zutaten wie Chili (gindungo).",
+ "urrezept": "Ziegenfleisch in Stücken wird mit Knoblauch, Weißwein, Lorbeer und Chili mariniert und dann im großen Topf mit Zwiebeln, Tomaten, Paprika und Kartoffeln lagenweise langsam geschmort. Gegessen wird mit weißem Reis.",
+ "heute": "Familien kochen am Unabhängigkeitstag große Töpfe für Verwandte und Nachbarn; manche nehmen Lamm, wenn keine Ziege zu bekommen ist.",
+ "echt_tipps": ["Fleisch über Nacht marinieren – Ziege wird dadurch zarter", "Schichten nicht umrühren, sondern den Topf nur schwenken", "Mit einem Löffel Gindungo (Chili in Öl) nachschärfen", "Weißer Reis als Beilage"],
+ "bv": [],
+ "z": ["1.2|kg|Ziegenfleisch mit Knochen, in Stücken", "6|Zehen|Knoblauch", "250|ml|trockener Weißwein", "3|Blatt|Lorbeer", "1|Stk|Chilischote", "1.5|TL|Salz", "4|EL|Olivenöl", "3|Stk|Zwiebeln", "4|Stk|Tomaten", "2|Stk|Paprikaschoten", "600|g|Kartoffeln", "300|ml|Wasser", "1|Bund|Petersilie"],
+ "portionen": 6,
+ "schritte": ["Fleisch mit zerdrücktem Knoblauch, Weißwein, Lorbeer, gehacktem Chili und Salz mischen und zugedeckt über Nacht im Kühlschrank marinieren.", "Zwiebeln, Tomaten und Paprika in Scheiben bzw. Streifen schneiden, Kartoffeln schälen und in dicke Scheiben schneiden.", "Öl in einen schweren Topf geben, das Fleisch abtropfen lassen und rundum anbraten.", "Zwiebeln, Tomaten und Paprika darauf schichten, Marinade und Wasser angießen, zudecken und 75 Minuten leise schmoren.", "Kartoffeln obenauf legen und weitere 30 Minuten garen, bis Fleisch und Kartoffeln weich sind; den Topf zwischendurch schwenken.", "Mit Petersilie bestreuen und mit Reis servieren."],
+ "zeit_min": 150, "schwierigkeit": "mittel",
+ "q": ["Angolan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Angolan_cuisine"],
+ "wb": false, "wbg": "Nur in Angola und in angolanischen Familien im Ausland verbreitet."
+}
+]
+}

@@ -291,14 +291,14 @@ function messen(el, t, ctx) {
 function chip(el, t, ctx) {
   let r = 0, schritt = 0, fehler = 0;
   const zeige = () => {
-    const R = t.runden[r], n = R.pins, half = n / 2, sp = R.form === 'soic' ? 36 : 38;
+    const R = t.runden[r], n = R.pins, half = n / 2, sp = Math.min(R.form === 'soic' ? 40 : 46, Math.floor(336 / half));
     const hgt = half * sp, bw = R.form === 'soic' ? 70 : 96, cx = 170, cy = 170, x0 = cx - bw / 2, y0 = cy - hgt / 2;
     let pins = '';
     for (let k = 0; k < n; k++) {
       const links = k < half, idx = links ? k : n - 1 - k;
       const y = y0 + sp / 2 + idx * sp;
       const x = links ? x0 - 18 : x0 + bw;
-      pins += `<g class="tap" data-pin="${k + 1}"><rect x="${links ? x - 22 : x - 4}" y="${y - sp / 2 + 1}" width="44" height="${sp - 2}" fill="transparent"/><rect x="${x}" y="${y - 6}" width="18" height="12" rx="2" fill="var(--sn)"/><text class="pnr t-xs" x="${links ? x - 6 : x + 24}" y="${y + 4}" text-anchor="${links ? 'end' : 'start'}" fill="var(--cu2)" opacity="0">${k + 1}</text></g>`;
+      pins += `<g class="tap" data-pin="${k + 1}"><rect x="${links ? x - 26 : x - 4}" y="${y - sp / 2}" width="48" height="${sp}" fill="transparent"/><rect x="${x}" y="${y - 6}" width="18" height="12" rx="2" fill="var(--sn)"/><text class="pnr t-xs" x="${links ? x - 6 : x + 24}" y="${y + 4}" text-anchor="${links ? 'end' : 'start'}" fill="var(--cu2)" opacity="0">${k + 1}</text></g>`;
     }
     const marke = R.form === 'soic' ? `<circle cx="${x0 + 14}" cy="${y0 + 14}" r="5" fill="#555"/>` : `<path d="M${cx - 12} ${y0} a12 12 0 0 0 24 0" fill="#333"/>`;
     el.innerHTML = `<p class="leise" style="margin:0">Chip ${r + 1} von ${t.runden.length}: ${R.form === 'soic' ? 'flaches Gehäuse' : 'Gehäuse mit zwei Reihen'}, ${n} Pins, gedreht</p>

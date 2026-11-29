@@ -25,7 +25,7 @@ def Z(g, b):  # passt_zu
 def N(g, grund):  # passt_nicht
     return {"geraet": g, "grund": grund}
 
-Q_AMZ = "amazon.de-Produktseite, abgerufen 28.11.2026 (kabel/produkte.md)"
+Q_AMZ = "amazon.de-Produktseite, abgerufen 28.11.2026"
 STEP12_MINUS_NEIN = "falsche Polarität (Gerät braucht Mitte +), Schaden möglich"
 
 produkte = [
@@ -107,7 +107,7 @@ produkte = [
    [N("tc-helicon-perform-vk", "braucht Mitte −"),
     N("korg-volca", "12 V statt 9 V")],
    "3,8 von 5 (4 Bewertungen); Rezension: Stecker passt nicht in Korg VT-20X",
-   "amazon.de-Produktseite, abgerufen 29.11.2026 (daten/roh/belege_suche.md)", "einkaufskorb",
+   "amazon.de-Produktseite, abgerufen 29.11.2026 (Auszug über Websuche)", "einkaufskorb",
    preis="nicht angezeigt", eingang="230 V Steckdose (100–240 V AC)",
    hinweis="Normales Steckernetzteil, nicht autark. Versand aus Frankreich. Nur Händlerangabe „+ in der Mitte“."),
  # ---------- Empfehlungen ----------
@@ -118,7 +118,7 @@ produkte = [
     Z("kodamo-essencefm", "mit 12-V-Trigger: 12 V / 3 A"), Z("yamaha-reface-dx", "mit 12-V-Trigger"),
     Z("tc-helicon-perform-vk", "mit myVolts PDT12N1"), Z("korg-microarranger", "mit passendem 12-V-Tip"),
     Z("roland-gaia-sh01", "mit 9-V-Tip"), Z("korg-microkorg-2002", "mit 9-V-Tip")],
-   [], "4,5 von 5 (6.656 Bewertungen)", "kabel/geraete_a.md", "empfehlung", preis="nicht angezeigt",
+   [], "4,5 von 5 (6.656 Bewertungen)", "amazon.de-Produktseite, abgerufen 28.11.2026", "empfehlung", preis="nicht angezeigt",
    eingang="230 V Steckdose",
    hinweis="Netzteil für zu Hause/Proberaum. Mehrport-Ladegeräte schalten beim Einstecken oft kurz ab (für dieses Modell nicht geprüft) – ein Gerät pro Port, nichts umstecken während des Spielens."),
  P("B0GRPKZG9T", "myVolts Step-Up USB-C to 12V DC Power Tip, centre negative (PDT12N1)",
@@ -128,7 +128,7 @@ produkte = [
     Z("tc-helicon-voicelive-play", "12 V Mitte −"),
     Z("korg-microarranger", "nur wenn das Gerät Mitte − zeigt")],
    [N("yamaha-reface-dx", "braucht Mitte +"), N("kodamo-essencefm", "braucht Mitte +")],
-   "Polarität ausdrücklich vom Hersteller angegeben", "kabel/geraete_b.md (Suchauszug)", "empfehlung",
+   "Polarität ausdrücklich vom Hersteller angegeben", "amazon.de-Angebot von myVolts (Auszug über Websuche, 28.11.2026)", "empfehlung",
    preis="ca. 18,99 € (Suchauszug)", eingang="USB-C PD 3.0 / QC 3.0 (12-V-Stufe nötig)",
    hinweis="Nur ein Aufsteck-Adapter: USB-C-Kabel (z. B. B09LCJPZ1P) extra."),
  P("B0F7M4BCVW", "myVolts Step-Up USB-C to 12V DC Power Tip, centre positive (PDT12P1)",
@@ -140,7 +140,7 @@ produkte = [
     Z("yamaha-psr-e373", "12 V Mitte +"), Z("behringer-model-d", "12 V Mitte +"),
     Z("elektron-digitakt-2", "federnder Stift passt auch 2,5 mm; Polarität vorher messen")],
    [N("tc-helicon-perform-vk", "braucht Mitte −")],
-   "Polarität ausdrücklich vom Hersteller angegeben", "kabel/geraete_b.md (Suchauszug)", "empfehlung",
+   "Polarität ausdrücklich vom Hersteller angegeben", "amazon.de-Angebot von myVolts (Auszug über Websuche, 28.11.2026)", "empfehlung",
    preis="18,99 € (Suchauszug)", eingang="USB-C PD 3.0 / QC 3.0 (12-V-Stufe nötig)",
    hinweis="Nur ein Aufsteck-Adapter: USB-C-Kabel extra."),
  P("B0F7M2WD6Z", "myVolts Step-Up USB-C to 9V DC Power Tip, centre negative (PDT09N1)",
@@ -152,7 +152,7 @@ produkte = [
     Z("line6-pocket-pod-express", "laut myVolts kompatibel"),
     Z("line6-hx-stomp", "nur mit Ladegerät 9 V / 3 A – an der Grenze (27 W)")],
    [N("korg-volca", "braucht Mitte + und 4,8 x 1,7 mm"), N("korg-minilogue", "braucht Mitte +")],
-   "Polarität ausdrücklich vom Hersteller angegeben", "kabel/geraete_c.md", "empfehlung",
+   "Polarität ausdrücklich vom Hersteller angegeben", "amazon.de-Angebot von myVolts (Auszug über Websuche, 28.11.2026)", "empfehlung",
    preis="nicht sichtbar", eingang="USB-C PD 3.0 / QC 3.0 (9 V hat fast jedes PD-Ladegerät)",
    hinweis="Nur ein Aufsteck-Adapter: USB-C-Kabel extra."),
  P("B0GX1BKMT5", "Asobilor USB zu 12V Step-Up Kabel, Innenpol positiv, 5,5x2,1 mm, 1,5 m, 800 mA",
@@ -161,7 +161,7 @@ produkte = [
    [Z("yamaha-reface-dx", "6 W ≈ 0,5 A – passt; USB-Port ≥ 2 A"), Z("yamaha-reface-cs-yc-cp", "wie reface DX"),
     Z("yamaha-psr-e373", "5 W – passt")],
    [N("kodamo-essencefm", "braucht 2 A"), N("arturia-minifreak", "braucht 1 A"), N("tc-helicon-perform-vk", "braucht Mitte −")],
-   "keine Angabe geprüft", "kabel/produkte.md (Variante)", "variante", preis="offen",
+   "keine Angabe geprüft", "amazon.de-Produktseite der Variante, abgerufen 28.11.2026", "variante", preis="offen",
    eingang="USB-A 5 V (braucht ca. 2 A)", hinweis="Plus-Variante des Kabels aus dem Einkaufskorb."),
  P("B0GX1BKMT6", "Asobilor USB zu 9V Step-Up Kabel, Innenpol positiv, 5,5x2,1 mm, 800 mA",
    "Asobilor", "step_up_usb_a",
@@ -169,7 +169,7 @@ produkte = [
    [Z("korg-minilogue", "nur mit Stecker-Adapter, falls Buchse 4,8 x 1,7 mm"),
     Z("korg-microkorg-2", "Polarität und Stecker vorher prüfen")],
    [N("korg-microkorg-2002", "braucht Mitte −"), N("roland-gaia-sh01", "braucht Mitte −"), N("boss-ds-1", "braucht Mitte −")],
-   "keine Angabe geprüft", "kabel/produkte.md (Variante)", "variante", preis="offen",
+   "keine Angabe geprüft", "amazon.de-Produktseite der Variante, abgerufen 28.11.2026", "variante", preis="offen",
    eingang="USB-A 5 V (braucht ca. 1,5 A)", hinweis="Plus-Variante des 9-V-Kabels aus dem Einkaufskorb."),
 ]
 

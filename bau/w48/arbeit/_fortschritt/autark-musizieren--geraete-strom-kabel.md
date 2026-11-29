@@ -12,3 +12,4 @@ Nächster Schritt: produkte.json bauen (werkzeug/produkte_bau.py); Bilder laufen
 - Nächster Schritt: werkzeug/geraete_bau.py (T1+T2+bilder.json -> daten/geraete.json), wissen.json erzeugen, produkte.json prüfen, alles mit python3 validieren.
 - 12:50 produkte.json neu gebaut: Typen mit id + Typ „Step-up 5→12 V Mitte −“ ergänzt (14 Typen, 13 Produkte). wissen.json erstmals erzeugt (11 Einträge, wird noch ergänzt).
 - 12:58 werkzeug/geraete_bau.py geschrieben (prüft Felder, setzt Bilder aus roh/bilder.json ein) -> daten/geraete.json 79 Geräte, Bilder noch 0 (Lauf hängt in 429-Wartezeiten). OP-Z Quelle ergänzt.
+- 13:05 Interne Dateiverweise in Quellen ersetzt (geraete/produkte), wissen.json 12 Einträge (neu: welcher_weg). Wartet nur noch auf Bilder.

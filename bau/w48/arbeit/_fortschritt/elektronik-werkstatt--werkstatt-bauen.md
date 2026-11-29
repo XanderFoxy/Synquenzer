@@ -24,3 +24,6 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Nächster: Baustein 5 sw.js + manifest + icons, dann 6 Test
 - Baustein 5 FERTIG: app/icon.svg, icon-180/192/512/maskable-512.png (bau/icons.cjs), manifest.webmanifest, app/sw.js (V=ew-<VERSION aus app.js>, PRUEF sha256, KERN/REST; Update wartet auf postMessage 'jetzt'), bau/sw-liste.mjs (nach jeder Änderung laufen lassen!)
 - Nächster: Baustein 6 bau/test.cjs (Server python -m http.server im app-Ordner), Smoke-Test, dann Übungen einzeln
+- Test-Bausteine: bau/test-gemein.cjs (Server, Fehler, Tippflächen), bau/test-alle-uebungen.cjs (alle 64 Übungsteile rendern: OK, keine Fehler; Prüfbericht bau/pruef/alle-uebungen.txt)
+- Fix: Chip-Pins Tippfläche größer (sp bis 42/46, volle Höhe)
+- Nächster: bau/test.cjs (Ansichten 3 Viewports, Lektion 1 + Quiz, Löser je Engine, Assistent alle Bäume, offline)

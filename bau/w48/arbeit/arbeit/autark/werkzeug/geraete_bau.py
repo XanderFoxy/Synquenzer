@@ -49,6 +49,12 @@ for g in geraete:
         g["hersteller_link"] = LINK_ERSATZ[gid]
     if g.get("hersteller_link") and not g["hersteller_link"].startswith("https://"):
         fehler.append(gid + " link")
+    q = []
+    for x in g["quellen"]:
+        if re.match(r"^(kabel|daten|roh)/", x):
+            x = "eigene Kabel-Prüfung (28.11.2026)"
+        if x not in q: q.append(x)
+    g["quellen"] = q
     b = bilder.get(gid)
     if b and b.get("vorschau_url") and b.get("lizenz"):
         g["bild"] = {"datei": b["datei"], "vorschau_url": b["vorschau_url"],

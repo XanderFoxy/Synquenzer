@@ -68,6 +68,8 @@ def posten(**kw):
 
 def sortkey(datum_text, jahr, nr=None):
     s = datum_text if datum_text and re.match(r'^\d{4}', str(datum_text)) else str(jahr or '')
+    if re.match(r'^\d{4}$', s):
+        s += '-99'      # nur Jahr bekannt -> ans Ende des Jahres (nicht vor die genau datierten)
     if nr is not None:
         s += '~%03d' % nr
     return s
@@ -106,6 +108,7 @@ LESER = [
     (r' \(über Suchmaschinen-Auszug gelesen\)', ' (gelesen über Suchergebnisse)'),
     (r'1313 Zeilen, rund 1000 Werke; Schwester-Recherche recherche-bohlen/bohlen-produktionen\.json', 'rund 1000 Werke'),
     (r' \(laut Schwester-Recherche\)', ''),
+    (r'„songtext_link“ führt zur Suche bei Musixmatch \(Anbieter mit Verlagslizenzen\)', 'Der Knopf „Songtext“ führt zur Suche bei einem Anbieter mit Lizenz der Musikverlage'),
 ]
 _LESER_RX = [(re.compile(a), b) for a, b in LESER]
 LESER_TEXT = re.compile('|'.join(a for a, _ in LESER))

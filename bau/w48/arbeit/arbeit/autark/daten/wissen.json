@@ -11,7 +11,7 @@
     "Ein Trigger-Kabel ist fest auf eine Spannung eingestellt. Kabel mit Display zum Umstellen sind riskant: ein Fehlgriff auf 15/20 V kann das Gerät zerstören.",
     "Es gibt sie als Kabel am Stück oder als Aufsteck-Tip; beim Tip braucht man zusätzlich ein USB-C-Kabel für 3 A."
    ],
-   "quelle": "kabel/ergebnis.md, Händlerangaben DSD TECH/QUARKZMAN/myVolts"
+   "quelle": "eigene Kabel-Prüfung (28.11.2026); Händlerangaben zu Trigger-Kabeln und -Tips"
   },
   {
    "id": "step_up",
@@ -24,7 +24,7 @@
     "Angebote mit „12 V 2 A aus USB-A“ sind physikalisch nicht machbar.",
     "Wandler können warm werden; ein sehr heißes Kabel ist überlastet."
    ],
-   "quelle": "kabel/produkte.md (Rechnung), Händlerangaben"
+   "quelle": "eigene Rechnung (Leistung = Spannung × Strom); Händlerangaben"
   },
   {
    "id": "ampere_reserve",
@@ -47,9 +47,10 @@
     "Multimeter auf „DC 20 V“ stellen, Kabel ans Ladegerät stecken, rote Spitze in das Loch des Steckers, schwarze außen an die Hülse.",
     "Zeigt es +9 V/+12 V: Mitte plus. Zeigt es −9 V/−12 V: Mitte minus.",
     "Effektpedale (Boss, Zoom, EHX, TC-Helicon) sind fast immer Mitte −, viele Synthesizer (Korg volca, Arturia, Yamaha reface) Mitte + – trotzdem jedes Mal prüfen.",
-    "Steht nirgends etwas: als „unsicher“ behandeln und messen."
+    "Steht nirgends etwas: als „unsicher“ behandeln und messen.",
+    "Bei Kabeln mit USB-C-Trigger zeigt das Multimeter erst etwas, wenn das Kabel an einem PD-Ladegerät steckt."
    ],
-   "quelle": "kabel/ergebnis.md"
+   "quelle": "eigene Kabel-Prüfung (28.11.2026); allgemeines Elektrowissen"
   },
   {
    "id": "stecker",
@@ -76,7 +77,7 @@
     "Die Ampere hinter der Stufe müssen zum Gerät passen (z. B. EssenceFM 12 V ≥ 2 A, RØDECaster 15 V ≥ 2 A).",
     "Bei Mehrport-Geräten gelten die Werte oft nur für einen Port allein."
    ],
-   "quelle": "kabel/ergebnis.md"
+   "quelle": "eigene Kabel-Prüfung (28.11.2026)"
   },
   {
    "id": "mehrport",
@@ -100,6 +101,7 @@
     "Hilft: jedes Gerät mit eigener Powerbank versorgen.",
     "Hilft: Ground-Loop-Isolator (Übertrager) in die Audioleitung, z. B. 3,5-mm-Klinke; oder DI-Box mit Ground-Lift.",
     "Hilft: Netzteile mit getrennten (isolierten) Ausgängen für Pedalboards.",
+    "Einfache Isolatoren können tiefe Bässe etwas leiser machen – kurz mit und ohne vergleichen.",
     "Erst ausprobieren: Brummt es nicht, braucht man nichts davon."
    ],
    "quelle": "allgemeines Elektrowissen; Thomann-Rezension (Brummen bei USB-Strom am Zoom)"
@@ -112,7 +114,7 @@
     "Wattstunden stehen auf dem Gehäuse (Wh). Fehlen sie: mAh × 3,6 V ÷ 1000 (z. B. 20.000 mAh ≈ 72 Wh).",
     "Der Faktor 0,8 berücksichtigt die Verluste beim Umwandeln.",
     "Beispiel: 72 Wh × 0,8 ÷ 12 W (Synth + Pedal + kleines Mischpult) ≈ 4,8 Stunden.",
-    "Im Flugzeug sind Powerbanks bis 100 Wh im Handgepäck üblich erlaubt – vorher bei der Airline nachsehen.",
+    "Im Flugzeug sind Powerbanks bis 100 Wh im Handgepäck üblich erlaubt, im aufgegebenen Koffer nicht – vorher bei der Airline nachsehen.",
     "Manche Powerbanks schalten bei sehr kleinem Strom ab (z. B. nur ein Pedal); dann hilft ein Modus für Kleingeräte, falls vorhanden."
    ],
    "quelle": "eigene Rechnung; allgemein bekannt"
@@ -127,6 +129,18 @@
     "Manche Geräte (z. B. GAIA 2) gehen nur an USB-C, nicht an USB-A."
    ],
    "quelle": "Herstellerangaben Roland/Yamaha"
+  },
+  {
+   "id": "welcher_weg",
+   "titel": "Welcher Weg passt zu meinem Gerät?",
+   "kurz": "In vier Schritten zur richtigen Stromversorgung unterwegs.",
+   "punkte": [
+    "1. Hat das Gerät eine USB-Buchse für Strom? Dann reicht ein USB-Kabel an Powerbank oder Ladegerät (auf die nötigen Ampere achten).",
+    "2. Hohlbuchse: Volt, Ampere und Polarität vom Typenschild oder Original-Netzteil ablesen – oder messen.",
+    "3. Kleiner Strom (9 V bis ca. 0,6 A, 12 V bis ca. 0,5 A): Ein Step-up-Kabel an USB-A genügt. Mehr Strom: PD-Trigger an einem USB-C-Ladegerät, das die Stufe hat.",
+    "4. Netzkabel (Netzteil im Gerät) oder ungewöhnliche Spannung (z. B. 5,7 V, 9,5 V, 13 V): Nicht per USB. Batterien, Original-Netzteil oder eine Powerstation mit Steckdose."
+   ],
+   "quelle": "eigene Zusammenfassung"
   },
   {
    "id": "sicherheit",

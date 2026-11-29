@@ -6,6 +6,7 @@ urls = open(os.path.join(H, 'urls-alle.txt')).read().split()
 UA = {'User-Agent': 'recipe-research-script/1.0'}
 out = []
 def get(u, timeout=30):
+    err = '429'
     for k in range(4):
         try:
             r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=timeout)
@@ -22,6 +23,8 @@ for u in urls:
     if m:
         t = urllib.parse.unquote(m.group(2)).split('#')[0].replace('_', ' ')
         wiki.setdefault(m.group(1), []).append((u, t))
+    elif '--nurwiki' in sys.argv:
+        continue
     else:
         st, body = get(u)
         out.append(f'{st}\t{u}')
