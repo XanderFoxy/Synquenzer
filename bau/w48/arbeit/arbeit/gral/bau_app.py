@@ -698,7 +698,12 @@ def main():
         bereiche[bid] = b
 
     def ordnung(b):
-        return (REIHENFOLGE.index(b['id']) if b['id'] in REIHENFOLGE else 100, b['name'].lower())
+        if b['id'] in REIHENFOLGE:
+            return (REIHENFOLGE.index(b['id']), b['name'].lower())
+        # Neue Dateien neben verwandte Bereiche stellen (gleicher Anfang, z. B. „buecher-“)
+        vorne = b['id'].split('-')[0]
+        nachbarn = [i for i, x in enumerate(REIHENFOLGE) if x.split('-')[0] == vorne]
+        return ((max(nachbarn) + 0.5) if nachbarn else 100, b['name'].lower())
 
     sichtbar = sorted([b for b in bereiche.values() if not b['ab18']], key=ordnung)
     versteckt = sorted([b for b in bereiche.values() if b['ab18']], key=lambda b: b['name'].lower())
