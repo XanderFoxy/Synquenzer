@@ -22,3 +22,6 @@ Start: 29.11. (kein früherer Stand)
 ## Stand 4
 - Migration speicher_cloud_v1 angewendet (4 Tabellen in privat + Bucket speicher). Vault-Secret speicher_pepper angelegt (64 Hex, in DB erzeugt, nie angezeigt).
 - Nächster Schritt: Funktion deployen (verify_jwt=false), dann test.sh.
+## Stand 5
+- index.ts: Regex-Zeile auf ‐-― (ASCII) umgestellt, Syntax ok. Deploy-Versuch 1: Supabase-MCP "Bad Gateway" (Funktion NICHT angekommen, 404). Erneut versuchen.
+- Inzwischen: backend/test.sh schreiben.
