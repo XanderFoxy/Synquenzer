@@ -464,3 +464,337 @@ main{padding-bottom:24px}
 /* Prüfrunde: Quellen-Links mit 44-px-Tippfläche */
 .quellen li{margin:0}
 .quellen a{display:inline-flex;align-items:center;min-height:44px}
+
+/* ===== Schritt C: Buchlook – wie ein selbst gemachtes Notfall-Handbuch (Hommage, eigene Gestaltung) =====
+   Gebrochenes Weiß, schwarze Tinte, Signalgelb und Orange; Rot nur für Gefahr, Grün nur für „richtig“. */
+:root{
+  --papier:#f6f1e4; --papier2:#f6f1e4; --karte:#fffdf6; --karte2:#f3ecda;
+  --tinte:#1a1a1a; --tinte2:#3b3831; --tinte3:#655f52; --linie:rgba(26,26,26,.22); --linie2:#1a1a1a;
+  --signal:#ffc400; --orange:#ff7a00; --gefahr:#d7261e; --gut:#1a7346;
+  --gelb:#ffc400; --gelbbg:#fff2c2; --rot:#d7261e; --rotbg:#fbe4e1; --gruen:#1a7346; --gruenbg:#dcefe3;
+  --serif:"HelveticaNeue-CondensedBlack","HelveticaNeue-CondensedBold","AvenirNextCondensed-Heavy","Arial Narrow","Roboto Condensed",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  --rad:6px; --hart:3px 3px 0 var(--tinte); --leiste:66px; --c:#1a1a1a; --ct:#ffc400;
+}
+body{background:var(--papier);background-image:none;padding-bottom:calc(var(--leiste) + env(safe-area-inset-bottom))}
+h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}
+::selection{background:var(--signal);color:var(--tinte)}
+
+/* Kopf: gelbes Umschlagband, schwarze Schrift */
+.kopf{background:var(--papier);-webkit-backdrop-filter:none;backdrop-filter:none;padding-top:0;border-bottom:3px solid var(--tinte)}
+.kopf-band{background:var(--signal);border-bottom:3px solid var(--tinte);padding-top:env(safe-area-inset-top)}
+.kopf-zeile{padding:4px var(--gr) 4px var(--gl)}
+.marke svg{width:38px;height:38px}
+.marke b{font-family:var(--serif);font-size:22px;text-transform:uppercase;letter-spacing:.3px;font-weight:900}
+.marke small{color:var(--tinte);font-weight:600;letter-spacing:.2px}
+
+/* Register-Reiter wie am Rand eines dicken Heftes */
+.reiter{gap:3px;padding-top:8px}
+.reiter a{border:2px solid var(--tinte);border-bottom:0;border-radius:9px 9px 0 0;opacity:1;font-weight:700;font-size:14px;gap:7px;
+  padding:6px 12px 8px 10px;box-shadow:none;transform:translateY(7px)}
+.reiter a i{font-style:normal;font-family:var(--serif);font-weight:900;font-size:17px;line-height:1;font-variant-numeric:tabular-nums;
+  background:var(--ct);color:var(--c);border-radius:4px;padding:2px 4px 1px;min-width:26px;text-align:center}
+.reiter a.an{transform:translateY(0)}
+.reiter a.start{background:var(--karte);border:2px solid var(--tinte);border-bottom:0;color:var(--tinte)}
+.reiter a.start svg{width:20px;height:20px}
+
+/* Zeichnungen: schwarze Linie, eine flache Signalfarbe */
+.bild .klecks{display:none}
+.bild .strich{stroke:var(--tinte);stroke-width:2.6}
+.bild .fuell{fill:var(--signal);opacity:1}
+.kapkopf .bild .strich{stroke:var(--ct)}
+.kapkopf .bild .fuell{fill:var(--ct);opacity:.25}
+
+/* Überschriften wie im Handbuch */
+.abschnitt{border-bottom:4px solid var(--tinte);margin:30px 0 14px;padding-bottom:4px}
+.abschnitt h2{font-size:27px;text-transform:uppercase;letter-spacing:.2px}
+.abschnitt h2::before{content:"";display:inline-block;width:14px;height:14px;background:var(--signal);border:2.5px solid var(--tinte);margin-right:9px;transform:rotate(45deg) translateY(-3px)}
+.abschnitt span{color:var(--tinte2);font-weight:600}
+
+/* Startseite: Titelblatt wie ein Buchumschlag */
+.titelblatt{margin-top:16px;padding:16px;background:var(--signal);border:3px solid var(--tinte);border-radius:var(--rad);box-shadow:5px 5px 0 var(--tinte);position:relative}
+.titelblatt h1{font-size:clamp(40px,12vw,64px);text-transform:uppercase;line-height:.95;letter-spacing:-.5px;font-weight:900}
+.titelblatt .unter{font-family:var(--sans);font-style:normal;font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:1.2px;color:var(--tinte);
+  display:inline-block;background:var(--tinte);color:var(--signal);padding:3px 8px;margin-top:8px;border-radius:3px}
+.zahlen{color:var(--tinte);font-weight:600}
+.zahlen span{background:var(--karte);border:2px solid var(--tinte);border-radius:4px;padding:1px 8px}
+.leit{color:var(--tinte);font-size:15.5px;font-weight:500}
+.titelblatt .ecke{background:var(--karte);border:2.5px solid var(--tinte);border-radius:var(--rad)}
+.ecke .klecks{display:none}
+.ecke .strich{stroke:var(--tinte)}
+.ecke .fuell{fill:var(--orange);opacity:1}
+.ecke .geher circle{fill:var(--tinte)}
+.ecke .geher path{fill:none;stroke:var(--tinte);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* Karten allgemein: dicke Linie, harter Schatten wie gedruckt */
+.top,.heute,.karte,.re-karte,.wzk,.erz,.buch,.kasten,.paar{border:2px solid var(--tinte);border-radius:var(--rad);box-shadow:var(--hart)}
+.zeile,.kap,.quer{border:1.5px solid var(--tinte);border-radius:var(--rad)}
+
+/* Kniff des Kapitels: das Beste je Kapitel, mit Stern-Stempel */
+.top .band{flex-wrap:wrap;row-gap:4px;border-bottom:2px solid var(--tinte);font-size:13px;text-transform:uppercase;letter-spacing:.6px;padding:7px 12px}
+.top .band i.nr{font-style:normal;font-family:var(--serif);font-weight:900;font-size:17px;background:var(--ct);color:var(--c);border-radius:3px;padding:1px 5px;letter-spacing:0}
+.top .band em{display:inline-flex;align-items:center;gap:4px;background:var(--karte);color:var(--tinte);border:2px solid var(--tinte);border-radius:999px;padding:1px 8px 1px 6px;
+  font-size:11px;letter-spacing:.5px;transform:rotate(-3deg);opacity:1;white-space:nowrap}
+.top .band em svg{width:13px;height:13px;color:var(--orange)}
+.top h3{font-size:23px;line-height:1.1}
+.top .bild{width:80px;height:80px}
+.top .inhalt{grid-template-columns:80px 1fr}
+
+/* Ersparnis und Marken */
+.spar{border:1.5px solid var(--tinte);border-radius:4px;background:var(--karte);color:var(--tinte)}
+.spar.geld{background:var(--signal);color:var(--tinte);border-color:var(--tinte)}
+.marke-g,.marke-w,.marke-v,.marke-f,.marke-m,.marke-e{border-radius:3px;font-size:12px;text-transform:uppercase;letter-spacing:.4px;padding:2px 7px}
+.marke-g{background:var(--gruenbg);color:var(--gut);border:1.5px solid var(--gut)}
+.marke-w{background:var(--karte2);color:var(--tinte2);border:1.5px dashed var(--tinte3)}
+.marke-v{background:var(--signal);color:var(--tinte);border:1.5px solid var(--tinte)}
+.marke-v::before{content:"";width:13px;height:12px;flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 24'%3E%3Cpath d='M13 2 24.5 22h-23z' fill='%23fff' stroke='%231a1a1a' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M13 9v6' stroke='%231a1a1a' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='13' cy='18.6' r='1.6' fill='%231a1a1a'/%3E%3C/svg%3E")}
+.marke-f{background:var(--gefahr);color:#fff;border:1.5px solid var(--gefahr)}
+.marke-f::before{content:"";width:12px;height:12px;flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9.5' fill='none' stroke='%23fff' stroke-width='3.4'/%3E%3Cpath d='M5.5 5.5l13 13' stroke='%23fff' stroke-width='3.4'/%3E%3C/svg%3E")}
+.marke-m{border:2px solid var(--gefahr);color:var(--gefahr);background:var(--karte)}
+.marke-e{background:var(--tinte);color:var(--signal)}
+
+/* Inhaltsverzeichnis */
+.kap{grid-template-columns:40px 44px 1fr auto;gap:10px;border-left:1.5px solid var(--tinte);padding:8px 12px 8px 8px;min-height:66px;background:var(--karte)}
+.kap i.nr{font-style:normal;font-family:var(--serif);font-weight:900;font-size:22px;display:grid;place-items:center;width:40px;height:40px;border-radius:4px;
+  background:var(--c);color:var(--ct);border:2px solid var(--tinte)}
+.kap svg{width:44px;height:44px}
+.kap b{font-size:18px;text-transform:uppercase;letter-spacing:.1px}
+.kap .anz{color:var(--tinte);filter:none;font-family:var(--serif);font-size:17px}
+
+/* Kapitel-Seite: Kapitel-Titelblatt */
+.kapkopf{border:3px solid var(--tinte);border-radius:var(--rad);box-shadow:5px 5px 0 var(--tinte);margin-top:18px}
+.kapkopf .kapnr{display:inline-block;font-family:var(--serif);font-weight:900;font-size:15px;text-transform:uppercase;letter-spacing:1px;
+  background:var(--ct);color:var(--c);padding:2px 8px;border-radius:3px;margin-bottom:6px}
+.kapkopf h1{text-transform:uppercase;line-height:1;font-weight:900;font-size:clamp(28px,8vw,40px)}
+.kapkopf p{opacity:1}
+.uts a,.chip{border:2px solid var(--tinte);border-radius:6px;font-weight:600}
+.uts a:active,.chip:active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--tinte);color:var(--signal);border-color:var(--tinte)}
+.ut h2,.kasten h2,.teil > h2{text-transform:uppercase;letter-spacing:.2px}
+.ut h2{font-size:23px;border-bottom:3px solid var(--tinte);padding-bottom:3px}
+
+/* Listenzeilen */
+.zeile{background:var(--karte)}
+.zeile b{font-weight:700}
+.zeile.bw{border:2px solid var(--tinte);background:var(--karte);box-shadow:inset 6px 0 0 var(--signal)}
+.zeile.bw .mini .e:first-child{background:var(--signal);border:1.5px solid var(--tinte);border-radius:3px;padding:0 5px;text-transform:uppercase;font-size:11.5px;letter-spacing:.3px}
+.zeile.fw{background:var(--karte);border-color:var(--gefahr);box-shadow:inset 6px 0 0 var(--gefahr)}
+.zeile.my{background:repeating-linear-gradient(-45deg,var(--karte),var(--karte) 10px,#f3ecda 10px,#f3ecda 20px)}
+
+/* Gefahrenbereich mit Warnband */
+.fwbereich{border:3px solid var(--tinte);border-radius:var(--rad);background:var(--karte);padding:0 14px 14px;position:relative;overflow:hidden}
+.fwbereich::before{content:"";display:block;height:14px;margin:0 -14px 4px;border-bottom:2px solid var(--tinte);
+  background:repeating-linear-gradient(-45deg,var(--signal) 0 12px,var(--tinte) 12px 24px)}
+.fwbereich h2{color:var(--gefahr);border-bottom:0}
+.fwbereich h2 svg{width:32px;height:32px}
+.fwbereich p{color:var(--tinte2)}
+
+/* Kästen, Denk-Schritte */
+.kasten{background:var(--karte)}
+.denk li{grid-template-columns:36px 1fr;gap:10px}
+.werkzeug .kasten.ut > h2{display:none}
+.werkzeug .kasten.ut{margin-top:4px}
+.denk li i{width:36px;height:36px;background:var(--tinte);color:var(--signal);font-family:var(--serif);font-weight:900;font-size:20px}
+
+/* Eingabefelder */
+.feld{border:2px solid var(--tinte);border-radius:6px;background-color:var(--karte)}
+.feld:focus,.ichfeld:focus-within{outline:3px solid var(--signal);outline-offset:1px}
+
+/* Kniff-Karte = eine Buchseite */
+.karte{box-shadow:5px 5px 0 var(--tinte);border-width:2.5px}
+.karte .band{border-bottom:2.5px solid var(--tinte);text-transform:uppercase;letter-spacing:.4px;font-size:13.5px}
+.karte .band .merk,.karte .band .teilen{border-width:2px}
+.k-kopf{grid-template-columns:minmax(0,1fr) 112px;gap:12px;padding:16px 16px 8px}
+.k-kopf > div{min-width:0}
+.k-kopf h1{font-size:clamp(25px,6.6vw,38px);line-height:1.02;text-transform:uppercase;font-weight:900;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}
+.k-kopf .ziel{color:var(--tinte2);font-size:16.5px}
+.k-kopf svg.kopfbild{width:112px;height:auto;align-self:start}
+.k-marken{padding-top:6px}
+.stempel{border:3px solid var(--gefahr);color:var(--gefahr);font-family:var(--serif);font-weight:900;background:rgba(255,253,246,.85);top:auto;bottom:auto;right:12px;margin-top:-6px}
+.karte .stempel{top:62px}
+
+/* Vorsicht: Warnschild und Warnband */
+.hinweisbalken{grid-template-columns:44px 1fr;gap:12px;border:2.5px solid var(--tinte);border-left-width:2.5px;border-radius:var(--rad);background:var(--gelbbg);
+  padding:20px 14px 12px;position:relative;overflow:hidden;box-shadow:var(--hart)}
+.hinweisbalken::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-bottom:2px solid var(--tinte);
+  background:repeating-linear-gradient(-45deg,var(--signal) 0 9px,var(--tinte) 9px 18px)}
+.hinweisbalken svg.schild{width:44px;height:40px}
+.hinweisbalken b{color:var(--tinte);text-transform:uppercase;letter-spacing:.3px;font-family:var(--serif);font-size:18px;font-weight:900}
+
+/* Vergleich: üblicher Weg gegen Abkürzung */
+.vergleich > div{border-radius:var(--rad)}
+.v-meist{border:2px dashed var(--tinte3);background:var(--karte2)}
+.v-kniff{background:var(--gelbbg);border:2.5px solid var(--tinte);box-shadow:var(--hart)}
+.vergleich h3{font-family:var(--serif);font-size:15px;font-weight:900;letter-spacing:.8px}
+.v-kniff h3 svg{color:var(--orange)}
+.zahlenblock{border:2px solid var(--tinte);border-radius:var(--rad);background:var(--karte)}
+.zahlenblock h3{font-family:var(--serif);font-weight:900;font-size:15px;color:var(--tinte)}
+.balken i{border-radius:2px}
+.balken i.vor{background:repeating-linear-gradient(-45deg,#b8b2a3,#b8b2a3 5px,#d6d0c1 5px,#d6d0c1 10px)}
+.balken i.nach{background:var(--signal);box-shadow:inset 0 0 0 2px var(--tinte)}
+.gross{font-family:var(--serif);font-weight:900}
+
+/* Schritte: große schwarze Nummern und je ein Schrittbild */
+.schritte{gap:12px;margin-top:12px}
+.schritte li{grid-template-columns:44px 104px minmax(0,1fr);gap:10px;align-items:start;align-content:start}
+.schritte li::before{width:44px;height:44px;border:0;background:var(--tinte);color:var(--signal);font-family:var(--serif);font-weight:900;font-size:24px;border-radius:50%}
+.schritte li svg.sb{width:104px}
+.schritte li > span{align-self:center;font-size:15.5px}
+.sb{display:block;height:auto;color:var(--tinte)}
+.sb .rahmen{fill:#fffdf6;stroke:var(--tinte);stroke-width:2.5}
+.sb .boden{stroke:var(--tinte);stroke-width:2;opacity:.28}
+.sb .fig{fill:none;stroke:var(--tinte);stroke-width:5.5;stroke-linecap:round;stroke-linejoin:round}
+.sb .kopf{fill:var(--tinte)}
+.sb .strich{fill:none;stroke:var(--tinte);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.sb .fuell{fill:var(--signal);opacity:1;stroke:none}
+.sb .strich2{fill:none;stroke:var(--tinte);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.sb .fuell2{fill:var(--signal)}
+.sb .papierf{fill:#fffdf6;stroke:var(--tinte);stroke-width:3;stroke-linejoin:round}
+.sb .akt{fill:none;stroke:var(--orange);stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.sb .aktf{fill:var(--orange)}
+.sb .lupe{fill:rgba(255,255,255,.62);stroke:var(--tinte);stroke-width:4}
+.sb .gutf{fill:var(--gut)}
+.sb .haken{fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.sb .verbot{fill:none;stroke:var(--gefahr);stroke-width:8}
+.teil > h2{font-size:22px}
+
+/* Aufklapper, Hinweise */
+details.warum{border:2px solid var(--tinte);border-radius:var(--rad);background:var(--karte)}
+details.warum summary{font-family:var(--serif);font-weight:900;text-transform:uppercase;font-size:17px;letter-spacing:.2px}
+.ehrlich{border-left:6px solid var(--tinte);background:var(--karte2);border-radius:3px}
+.ehrlich b{font-family:var(--serif);font-weight:900;text-transform:uppercase;font-size:16px;letter-spacing:.2px}
+.stimmt{border:2.5px solid var(--gut);border-radius:var(--rad);position:relative;padding-left:44px}
+.stimmt::before{content:"";position:absolute;left:10px;top:11px;width:24px;height:24px;border-radius:50%;
+  background:var(--gut) no-repeat center/15px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m4 12.5 5 5L20 6.5' fill='none' stroke='%23fff' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.irrtum{border:2.5px dashed var(--gefahr);border-radius:var(--rad);background:var(--karte)}
+
+/* Finger weg: Verbotsschild */
+.fw-karte{border:3px solid var(--gefahr);border-radius:var(--rad);box-shadow:4px 4px 0 var(--gefahr)}
+.fw-karte .fw-kopf{background:var(--gefahr);font-family:var(--serif);font-weight:900;text-transform:uppercase;letter-spacing:.4px;font-size:21px}
+.fw-karte .fw-kopf svg.schild{width:34px;height:34px}
+.fw-karte .alt{border-top:2.5px solid var(--gut)}
+.fw-karte .alt b{font-family:var(--serif);font-weight:900;text-transform:uppercase;font-size:17px}
+
+/* Knöpfe: Schwarz auf Gelb */
+.knopf{background:var(--signal);color:var(--tinte);border:2px solid var(--tinte);border-radius:6px;font-weight:800;box-shadow:2px 2px 0 var(--tinte)}
+.knopf:active{transform:translate(1px,1px)}
+.pv{border-radius:6px;background:var(--tinte);color:var(--signal)}
+.fussnote{border-top:3px solid var(--tinte)}
+.fussnote h2{text-transform:uppercase}
+.lade svg .klecks{display:none}
+
+/* Kniff des Tages: Notfallkarte */
+.heute{background:var(--karte);color:var(--tinte);box-shadow:5px 5px 0 var(--tinte);border-width:2.5px;padding:0 0 14px}
+.heute::after{display:none}
+.heute-band{background:var(--tinte);color:var(--signal);padding:8px 14px;font-size:13px}
+.heute-band em{color:var(--karte)}
+.heute-inhalt{margin:12px 14px;grid-template-columns:76px 1fr}
+.heute-inhalt svg.bild{width:76px;height:76px;background:var(--signal);border:2px solid var(--tinte);border-radius:6px;padding:4px}
+.heute-inhalt strong{font-size:clamp(24px,6.6vw,30px);text-transform:uppercase;line-height:1.02;font-weight:900}
+.heute-inhalt small{opacity:1;color:var(--tinte2);font-weight:600}
+.heute-fuss{padding:0 14px}
+.heute .spar{background:var(--karte);border-color:var(--tinte);color:var(--tinte)}
+.heute .spar.geld{background:var(--signal);color:var(--tinte);border-color:var(--tinte)}
+.heute-fuss i{background:var(--tinte);color:var(--signal);border-radius:6px;padding:0 12px;min-height:44px;text-transform:uppercase;font-size:14px;letter-spacing:.4px}
+
+/* Werkzeuge auf der Startseite */
+.wzsuche{border:2.5px solid var(--tinte);border-radius:8px;background:var(--karte);box-shadow:var(--hart);color:var(--tinte);font-weight:600}
+.wzsuche small{background:var(--signal);color:var(--tinte);border:1.5px solid var(--tinte);border-radius:3px;padding:1px 6px}
+.wzk{border-top:2px solid var(--tinte);background:var(--karte);box-shadow:inset 0 6px 0 var(--c),var(--hart);padding-top:14px}
+.wzk b{text-transform:uppercase;font-size:16px}
+.quer{background:var(--karte);border:2px dashed var(--tinte)}
+.quer b{text-transform:uppercase}
+
+/* Geschichten und Bücher */
+.erz{border-radius:var(--rad)}
+.erz::before{width:8px;border-radius:0;background:var(--c);border-right:2px solid var(--tinte)}
+.erz-kopf b{font-family:var(--serif);font-style:normal;font-weight:900;color:var(--tinte);background:var(--signal);padding:0 6px;border:2px solid var(--tinte);border-radius:3px;font-size:24px}
+.erz-titel{text-transform:uppercase;line-height:1.08;font-weight:900}
+.erz-idee{border-left:4px solid var(--tinte);border-radius:3px}
+.erz-fuss i{color:var(--tinte)}
+.buch{border-radius:var(--rad)}
+.buch h3{text-transform:uppercase}
+.buch-links .pv{background:var(--karte);color:var(--tinte);border:2px solid var(--tinte)}
+
+/* Kniff-Karte: Hochrechnen, Teilen */
+.hoch{background:var(--karte);color:var(--tinte);border:2px solid var(--tinte);border-radius:var(--rad);box-shadow:inset 6px 0 0 var(--signal)}
+.hoch b{text-transform:uppercase;font-family:var(--serif);font-weight:900;font-size:16px}
+.teilzeile{border:2px dashed var(--tinte);border-radius:var(--rad);background:var(--karte)}
+
+/* Werkzeug-Seiten */
+.wzkopf{border:3px solid var(--tinte);border-radius:var(--rad);box-shadow:5px 5px 0 var(--tinte)}
+.wzkopf h1{text-transform:uppercase;font-weight:900}
+.wzkopf p{opacity:1}
+.wzkopf svg.bild{background:var(--karte);border:2px solid var(--tinte);border-radius:6px}
+.ichfeld{border:2.5px solid var(--tinte);border-radius:8px;background:var(--karte);box-shadow:var(--hart)}
+.ichfeld span{font-family:var(--serif);font-weight:900;text-transform:uppercase}
+.paar{border-radius:var(--rad);animation:none}
+.paar-b b{color:var(--tinte);background:var(--gelbbg);box-shadow:inset 0 -6px 0 var(--signal)}
+.paar > svg.pr{color:var(--orange)}
+.wahl select{border:2.5px solid var(--tinte);border-radius:6px;background:var(--karte)}
+.re-karte{border-radius:var(--rad);box-shadow:5px 5px 0 var(--tinte)}
+.re-kopf h2{text-transform:uppercase}
+.re-wieoft{border-top:2px dashed var(--tinte)}
+.re-frage{font-family:var(--serif);font-weight:900;text-transform:uppercase}
+.stepper{border:2px solid var(--tinte);border-radius:8px}
+.stepper button{background:var(--tinte);color:var(--signal);border-radius:6px}
+.seg{border:2px solid var(--tinte);border-radius:6px}
+.seg button[aria-pressed="true"]{background:var(--tinte);color:var(--signal)}
+.re-ergebnis{background:var(--signal);color:var(--tinte);border:2.5px solid var(--tinte);border-radius:var(--rad)}
+.re-ergebnis strong{font-family:var(--serif);font-weight:900}
+.toast{border-radius:6px;border:2px solid var(--signal)}
+.spende{border:1.5px dashed var(--tinte3);border-radius:6px;background:transparent}
+
+/* ===== Taschenmesser: alle Werkzeuge in einer Leiste ===== */
+.messer{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;gap:2px;
+  padding:5px max(8px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
+  background:var(--tinte);border-top:3px solid var(--signal)}
+.messer a{position:relative;flex:1 1 0;max-width:104px;min-width:44px;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  border-radius:8px;color:var(--signal);text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.1px;line-height:1.1;text-align:center;
+  transition:transform .16s ease}
+.messer a svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;
+  transform-origin:50% 90%;transition:transform .18s ease}
+.messer a span{white-space:nowrap}
+.messer a:active{transform:scale(.94)}
+.messer a:active svg{transform:rotate(-14deg)}
+.messer a.an{background:var(--signal);color:var(--tinte)}
+.messer a.an svg{transform:translateY(-1px)}
+.messer .zahl{position:absolute;top:3px;right:calc(50% - 22px);min-width:18px;height:18px;border-radius:9px;background:var(--orange);color:var(--tinte);
+  font-size:11px;font-weight:800;display:grid;place-items:center;padding:0 4px;border:1.5px solid var(--tinte)}
+.messer .zahl[hidden]{display:none}
+.toast{bottom:calc(var(--leiste) + 14px + env(safe-area-inset-bottom))}
+.appfuss{padding-bottom:16px}
+.ut{scroll-margin-top:calc(132px + env(safe-area-inset-top))}
+
+/* Breite Bildschirme: Doppelseite, Schrittbilder als Bildfolge */
+@media (min-width:700px){
+  .titelblatt{grid-template-columns:1.1fr 1fr;padding:22px}
+  .k-kopf{grid-template-columns:1fr 210px}
+  .k-kopf svg.kopfbild{width:210px}
+  .schritte{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+  .schritte li{grid-template-columns:1fr;position:relative;gap:8px}
+  .schritte li::before{position:absolute;left:-8px;top:-8px;z-index:1}
+  .schritte li svg.sb{width:100%}
+  .schritte li > span{align-self:start;font-size:15px}
+  .messer{left:50%;right:auto;transform:translateX(-50%);width:min(640px,100%);border:3px solid var(--signal);border-bottom:0;border-radius:14px 14px 0 0}
+}
+/* Quer auf dem Handy: Werkzeugleiste senkrecht am rechten Rand (Daumen) */
+@media (max-height:500px) and (orientation:landscape){
+  :root{--gr:16px;--leiste:0px}
+  body{padding-bottom:0;padding-right:calc(76px + env(safe-area-inset-right))}
+  .messer{top:0;bottom:0;left:auto;right:0;width:calc(76px + env(safe-area-inset-right));flex-direction:column;justify-content:center;gap:2px;
+    padding:6px env(safe-area-inset-right) 6px 6px;border-top:0;border-left:3px solid var(--signal);transform:none;border-radius:0;max-width:none}
+  .messer a{flex:0 0 auto;min-height:52px;width:66px;max-width:none;font-size:10.5px;gap:2px}
+  .messer a span{white-space:normal;line-height:1.05}
+  .messer a svg{width:22px;height:22px}
+  .toast{bottom:calc(14px + env(safe-area-inset-bottom))}
+  .titelblatt h1{font-size:44px}
+  .ut{scroll-margin-top:128px}
+}
+/* Kleine Handys (unter 400 px): Beschriftungen der Leiste etwas enger, damit sie im Knopf bleiben */
+@media (max-width:400px){
+  .messer{padding-left:max(4px,env(safe-area-inset-left));padding-right:max(4px,env(safe-area-inset-right))}
+  .messer a{font-size:10px;letter-spacing:-.1px}
+}
+@media (prefers-reduced-motion:reduce){
+  .messer a,.messer a svg{transition:none}
+}
