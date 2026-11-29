@@ -8,5 +8,6 @@ Ziel: arbeit/umdieecke/daten/experimente.json ; Bausteine in arbeit/umdieecke/ba
 - e1_schaum.py/.json fertig (ex01–ex05), Helfer h.py
 - e2_farbe (ex06–08), e3_fluessig (ex09–12) fertig
 - e4_strom (ex13–16) fertig
+- e5_kristalle (ex17–19), e6_druck (ex20–22) fertig
 ## Nächster Schritt
 - Weitere Wiki-Auszüge (Trockeneis, Natriumhydroxid, Seifenblase gelesen?) dann Bausteine e1..e8 schreiben, dann bauen.py

@@ -8,3 +8,15 @@
 - Salt Fat Acid Heat (Samin Nosrat, 2017): NYT-Bestseller, James Beard Award 2018 Best General Cookbook; Netflix-Serie 2018 (en.wikipedia).
 - On Food and Cooking (Harold McGee): Scribner 1984, 2. Aufl. 2004 (896 S.); UK-Titel "McGee on Food and Cooking"; Alton Brown: "Rosetta stone of the culinary world" (en.wikipedia). Half der Molekularküche den Weg (de.wikipedia).
 - The Food Lab (J. Kenji López-Alt, 2015): ~300 Rezepte, NYT-Bestseller, James Beard Award 2016 General Cooking, IACP Cookbook of the Year 2016 (en.wikipedia).
+- Larousse Gastronomique: 1938 Éditions Larousse (Prosper Montagné; Vorworte Escoffier u. Gilbert); dt. "Der große Larousse Gastronomique", Christian Verlag München 2009, Team um Jürgen Dollase, 4000 Einträge, 1700 Fotos, 2500 Rezepte, ISBN 978-3-88472-900-7 (de.wikipedia).
+- Escoffier, Le Guide Culinaire 1903 (4. Aufl. 1921), "regarded as a classic and still in print"; >5000 Rezepte; engl. 1907 "A Guide to Modern Cookery" (en.wikipedia). Escoffier gest. 1935 -> gemeinfrei.
+- Mrs Beeton's Book of Household Management 1861; 60.000 im 1. Jahr, fast 2 Mio. bis 1868, noch im Druck (en.wikipedia). Beeton gest. 1865.
+- Mastering the Art of French Cooking (Beck/Bertholle/Child, Knopf 1961/1970) "standard guide for the culinary community" (en.wikipedia).
+- The Flavour Thesaurus (Niki Segnit 2010): 99 Aromen, 4851 Paarungen, in 14 Sprachen übersetzt; Jeremy Round Award 2011 (en.wikipedia). dt. Ausgabe nicht geprüft.
+- Modernist Cuisine (Myhrvold/Young/Bilet 2011): James Beard Cookbook of the Year 2012 (en.wikipedia).
+## Backen
+- Lutz Geißler: Plötzblog seit 2008; "Brotbackbuch Nr. 1: Grundlagen & Rezepte für ursprüngliches Brot" (Ulmer, 5. erw. Aufl. 2022, 297 S., ISBN 978-3-8186-1636-6) = mit >105.000 Ex. meistverkauftes Brotbackbuch im deutschsprachigen Raum; "Brot backen in Perfektion mit Hefe" >100.000; Bücher gesamt >350.000 (Stand 12/2020); "Brot in Not" Selbstverlag 2022, 80 S. (de.wikipedia Lutz_Geißler)
+- Peter Reinhart, The Bread Baker's Apprentice: 2002 James Beard Award (Book of the Year) + IACP Cookbook of the Year (en.wikipedia)
+- Jeffrey Hamelman, Bread: A Baker's Book of Techniques and Recipes (2004); Leiter King Arthur Bakery (en.wikipedia)
+- Ken Forkish, Flour Water Salt Yeast (Ten Speed 2012)
+- Rose Levy Beranbaum, The Cake Bible (1988); Reverse-Creaming-Methode

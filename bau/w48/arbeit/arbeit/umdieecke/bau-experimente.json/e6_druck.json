@@ -1,0 +1,150 @@
+{
+ "unterthema": {
+  "id": "druck",
+  "titel": "Luftdruck und Gas",
+  "beschreibung": "Fontänen, Kerzen und Wassergläser – und zwei Irrtümer, die in vielen Büchern stehen."
+ },
+ "kniffe": [
+  {
+   "id": "ex20",
+   "unterthema": "druck",
+   "titel": "Bonbon-Fontäne: Physik, keine Chemie",
+   "ziel": "Eine meterhohe Fontäne aus einer Limoflasche im Garten.",
+   "ueblicher_weg": "Ein Fontänen-Set mit Aufsatzrohr kaufen oder glauben, dafür brauche man Chemikalien.",
+   "kniff": "Eine Flasche Light-Cola und eine Rolle Minz-Kaudragees mit harter Zuckerhülle. Ein Papierröhrchen lässt alle Dragees auf einmal hineinfallen.",
+   "schritte": [
+    "Draußen eine 1,5- oder 2-Liter-Flasche Light-Cola auf ebenen Boden stellen und öffnen.",
+    "Aus Papier ein Röhrchen rollen, das genau auf den Flaschenhals passt, und fünf bis sechs Kaudragees hineinstapeln; unten eine Karte als Sperre darunterhalten.",
+    "Röhrchen auf die Öffnung setzen, Karte wegziehen – alle Dragees fallen gleichzeitig.",
+    "Sofort zwei, drei große Schritte zurück."
+   ],
+   "warum": "In der Limo ist viel Kohlenstoffdioxid gelöst, das hinaus will. Für jedes neue Bläschen braucht es aber einen Startpunkt. Die Oberfläche der Dragees ist voller winziger Unebenheiten – Millionen Startpunkte auf einmal. Das Gas schießt schlagartig heraus und reißt die Flüssigkeit mit. Zusatzstoffe in Light-Getränken gelten als Verstärker, weil sie den Schaum stabiler machen; Auch Körnchen von grobem Salz lösen Schaum aus, nur schwächer.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 2.5,
+    "hinweis": "Eine 1,5-Liter-Flasche Light-Cola und eine Rolle Kaudragees zusammen um 2–3 € (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt). Fontänen-Aufsätze haben wir nicht bepreist."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Light-Cola, 1,5 l",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Cola+light+1%2C5+l"
+    },
+    {
+     "was": "Minz-Kaudragees (Rolle)",
+     "wo": "Supermarkt",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Kaudragees+Mint+Rolle"
+    }
+   ],
+   "grenzen": "Die Fontäne dauert nur Sekunden, die Limo ist danach schal und klebt – nur auf Rasen oder Pflaster, das man abspritzen kann.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nicht über die Flasche beugen und nie auf Menschen oder Tiere richten. Nach dem Einwerfen keinen Deckel aufschrauben – die Flasche kann platzen oder der Deckel wegschießen.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Diet Coke and Mentos eruption",
+     "url": "https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true,
+   "mit_erwachsenen": true,
+   "was_stimmt": "Es ist keine chemische Reaktion und keine Explosion: Die Dragees verändern die Limo nicht, sie geben dem schon gelösten Gas nur Startplätze – Physiker nennen das Keimbildung. Darum klappt es mit jeder kohlensäurehaltigen Limo, mit Light-Getränken nur am stärksten.",
+   "beleg_hinweis": "Mechanismus aus der englischen Wikipedia (dort auch: Diät-Getränke wirken am stärksten, die Gründe sind nicht abschließend geklärt). Marken bewusst weggelassen."
+  },
+  {
+   "id": "ex21",
+   "unterthema": "druck",
+   "titel": "Mythos: Die Kerze verbraucht den Sauerstoff",
+   "ziel": "Verstehen, warum Wasser in ein Glas steigt, wenn eine Kerze darunter erlischt.",
+   "ueblicher_weg": "Die Erklärung aus vielen Kinderbüchern übernehmen: Die Flamme verbraucht den Sauerstoff, deshalb rückt Wasser nach.",
+   "kniff": "Selbst genau hinschauen: Das Wasser steigt erst, wenn die Flamme ausgeht – nicht, während sie brennt. Das zeigt, dass Abkühlen die Hauptrolle spielt.",
+   "schritte": [
+    "Einen Teller etwa einen Zentimeter hoch mit Wasser füllen und mit Lebensmittelfarbe färben.",
+    "Ein Teelicht in die Mitte stellen; ein Erwachsener zündet es an.",
+    "Ein großes Glas zügig über das Teelicht stülpen.",
+    "Genau beobachten: Am Anfang blubbern oft ein paar Luftblasen unter dem Rand heraus. Dann geht die Flamme aus – und erst jetzt steigt das Wasser im Glas."
+   ],
+   "warum": "Die Flamme erhitzt die Luft im Glas, warme Luft dehnt sich aus, und ein Teil entweicht als Blasen. Geht die Flamme aus, kühlt die Restluft ab und zieht sich zusammen. Der Druck im Glas fällt, und der äußere Luftdruck schiebt das Wasser hinein. Der Sauerstoff wird zwar verbraucht, doch dabei entstehen Kohlenstoffdioxid und Wasserdampf – der Gasraum schrumpft dadurch viel weniger, als die Schulbuch-Erklärung behauptet. Schon Lavoisier stellte fest, dass sich das Volumen durch den Sauerstoffverbrauch kaum ändert.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.1,
+    "hinweis": "Ein Teelicht (Richtwert aus allgemeinem Preiswissen, nicht eigens belegt)."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Wie groß der Anteil jedes Effekts genau ist, wird in der Fachliteratur noch diskutiert – einig ist man sich, dass das Abkühlen den größten Teil ausmacht.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Offene Flamme nur mit Erwachsenen, nicht in der Nähe von Vorhängen oder Papier. Das Glas wird warm; Teelicht und Glas erst anfassen, wenn alles abgekühlt ist.",
+   "mythos": true,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "ERIC: Vera u. a., Burning a Candle in a Vessel – a Simple Experiment with a Long History",
+     "url": "https://eric.ed.gov/?id=EJ934557"
+    },
+    {
+     "titel": "Universität Bremen, Chemiedidaktik: Kerzenflamme hebt Wasser (PDF)",
+     "url": "https://projekte.chemiedidaktik.uni-bremen.de/salis_zusatz/salis_pdf/kerzenflamme_hebt_wasser_50.pdf"
+    },
+    {
+     "titel": "TU Delft, Show the Physics: Why does the water rise?",
+     "url": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo27/demo27.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false,
+   "mit_erwachsenen": true,
+   "was_stimmt": "Das Wasser steigt vor allem, weil die zuvor erhitzte Luft wieder abkühlt. Der Sauerstoffverbrauch erklärt, warum die Flamme ausgeht – aber kaum, warum das Wasser steigt.",
+   "beleg_hinweis": "Kernaussage aus den Quellen-Zusammenfassungen (ERIC-Eintrag, TU Delft); die Volltexte der Fachartikel haben wir nicht gelesen."
+  },
+  {
+   "id": "ex22",
+   "unterthema": "druck",
+   "titel": "Wasserglas mit Postkarte umdrehen",
+   "ziel": "Ein volles Glas kopfüber halten, ohne dass Wasser herausläuft.",
+   "ueblicher_weg": "Kennt man als Zaubertrick und glaubt, es sei ein Kniff mit Kleber oder Spezialglas.",
+   "kniff": "Glas randvoll, eine Postkarte drauf, festhalten, über der Spüle umdrehen und die Hand wegnehmen: Die Karte bleibt kleben, das Wasser bleibt drin.",
+   "schritte": [
+    "Ein Glas mit glattem Rand randvoll mit Wasser füllen.",
+    "Eine Postkarte oder einen Bierdeckel aus Pappe flach auflegen und mit der flachen Hand andrücken.",
+    "Über der Spüle das Glas mitsamt Karte zügig umdrehen.",
+    "Die Hand langsam von der Karte nehmen: Sie bleibt hängen."
+   ],
+   "warum": "Die Luft drückt von allen Seiten, auch von unten – mit etwa einem Kilogramm pro Quadratzentimeter. Das Wasser im Glas wiegt viel weniger. Weil keine Luft ins Glas nachströmen kann, solange die Karte dicht anliegt, hält der Luftdruck von unten Karte und Wasser fest. Der dünne Wasserfilm am Rand dichtet die Karte dabei ab.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": 0.0,
+    "hinweis": "Glas und Postkarte sind im Haus."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Klappt am sichersten mit glattem Rand, fester Karte und randvollem Glas. Kommt Luft hinein oder neigt man das Glas stark, tropft es.",
+   "gefahr": "keine",
+   "sicherheitshinweis": "Immer über der Spüle oder draußen üben; kein dünnwandiges Glas über Fliesen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Luftdruck",
+     "url": "https://de.wikipedia.org/wiki/Luftdruck"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beste_wahl": false,
+   "mit_erwachsenen": false,
+   "beleg_hinweis": "Der Luftdruck (rund 10 Tonnen Luft je Quadratmeter) steht im Wikipedia-Artikel; der Versuch selbst ist Schulwissen."
+  }
+ ]
+}

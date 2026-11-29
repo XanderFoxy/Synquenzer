@@ -541,7 +541,8 @@ REIHENFOLGE = ['technik', 'musik-hardware', 'musik-software', 'foto-video', 'vr-
 EINZIG_LABEL = [
     (r'buech|buch', 'Das hat nur dieses Buch'), (r'film|serie|doku', 'Das hat nur dieser Titel'),
     (r'^apps|musik-soft', 'Das kann nur dieses Programm'),
-    (r'musik-hard|technik|foto|vr|werkzeug|kueche|instrument|umdenker', 'Das kann nur dieses Gerät'),
+    (r'umdenker', 'Das konnte nur er'), (r'spar', 'Das gibt es nur hier'),
+    (r'musik-hard|technik|foto|vr|werkzeug|kueche|instrument', 'Das kann nur dieses Gerät'),
 ]
 
 

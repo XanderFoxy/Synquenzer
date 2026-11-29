@@ -52,7 +52,7 @@ k.append(K("ex19", UT, "Alaun-Kristalle wie Edelsteine",
   "Den schönsten herausnehmen und mit einem dünnen Nylonfaden (Angelschnur) umknoten.",
   "Die Lösung vom Bodensatz abgießen, leicht erwärmen, bis sie wieder klar ist, und abkühlen lassen.",
   "Den Impfkristall am Faden hineinhängen, ohne Boden oder Wand zu berühren, mit Papier abdecken und nicht bewegen. Alle paar Tage die Lösung so erneuern – der Kristall wächst weiter."],
- "Die Löslichkeit von Alaun steigt stark mit der Temperatur. Kühlt eine heiß gesättigte Lösung ab, muss Alaun aus der Lösung heraus und lagert sich am liebsten an einem schon vorhandenen Kristall an. Gibt es nur einen Keim, wächst ein großer Einzelkristall in der typischen Achteck-Form (Oktaeder) statt vieler kleiner. Genau dieses Prinzip nutzen auch die meisten Kristallzucht-Sets.",
+ "Die Löslichkeit von Alaun steigt stark mit der Temperatur. Kühlt eine heiß gesättigte Lösung ab, muss Alaun aus der Lösung heraus und lagert sich am liebsten an einem schon vorhandenen Kristall an. Gibt es nur einen Keim, wächst ein großer Einzelkristall in der typischen Achteck-Form (Oktaeder) statt vieler kleiner. Viele Kristallzucht-Sets arbeiten nach demselben Prinzip.",
  (None, 8.26, "Kaliumalaun 250 g für 8,26 € bei einem Online-Händler (Nov 2026), reicht für mehrere Kristalle. Notfalls geht ein Deo-Kristall aus Alaun (100 g 7,49 € in der Versandapotheke), der erst zerkleinert werden muss. Kristallzucht-Sets haben wir nicht bepreist."),
  (None, 20),
  [kauf("Kaliumalaun (Pulver)", "Apotheke", "Kaliumalaun Pulver")],
@@ -64,5 +64,5 @@ k.append(K("ex19", UT, "Alaun-Kristalle wie Edelsteine",
   q("Soin et Nature: Kaliumalaun 250 g (Preis)", "https://www.soin-et-nature.com/de/18441-kaliumalaun-250g-cooper.html"),
   q("aponeo: Deo-Kristall aus Alaun, 100 g (Preis)", "https://www.aponeo.de/09198334-mineral-deo-original-deodorant-kristall.html")],
  beste=True, erwachsene=True,
- beleg_hinweis="„Die meisten Sets nutzen dasselbe Prinzip“ ist allgemeines Wissen; die Mengenangabe ist ein Richtwert."))
+ beleg_hinweis="„Viele Sets arbeiten nach demselben Prinzip“ ist allgemeines Wissen; die Mengenangabe ist ein Richtwert."))
 speichern("e5_kristalle", U, k)
