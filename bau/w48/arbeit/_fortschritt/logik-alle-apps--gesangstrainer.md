@@ -16,6 +16,8 @@ Stand: Analyse läuft (Basis 0.2.0, neu wird 0.2.1)
 - D Atem-Logik
 - E Playwright-Tests (Unterbrechung, Knöpfe, Long Tasks)
 ## Erledigt
+- A trainer.js FERTIG + getestet (werkzeug/logik/unterbrechung.cjs): vorher Neustart bei Durchgang 1 + 'kaum gehört' (0 Töne); jetzt 'Pausiert'→'Fortsetzen' bei Durchgang 2/3, Mikro neu geholt (1 neuer Strom), 40 Töne erkannt, keine Konsolenfehler.
+  Änderungen: mikroLebt()/mikroAbbauen(), Track ended/mute + Null-Daten-Wächter (1,5 s) → stoere(), ctx statechange interrupted/suspended, unterbrechen()/zeigePause()/Von-vorn-Knopf, Pause in localStorage gt.trainerPause (30 Min.), pagehide.
 - Analyse trainer.js, bewertung.js(Atem), app.js Einheit/Übung/Liedzeile, mitsingen.js teilweise
 ## Nächster Schritt
-- vokalspiegel.js + ton.js mikrofon lesen, dann A bauen
+- B app.js Einheit-Stand speichern (gt.einheitStand), dann C mitsingen/ton.js, D Atem, E Knopf-Durchlauf + Long Tasks
