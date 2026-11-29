@@ -32,3 +32,6 @@ Schritt 1 (kern erweitern).
 - ACHTUNG: Anderer Arbeitsschritt hat parallel baue.py (KURZ = pages.dev-Kurzlinks für Geschwister, inkl. bim-bam-bino.pages.dev) und adapter_achtziger.py geändert – nicht zurückdrehen.
 - LIESMICH ergänzt. Alle 4 neu gebaut: bimbambino 1.0-27c6de85 (307 KB). node --check alle ok.
 - Nächster Schritt: pruefe.js für alle 4 laufen lassen, Bericht.
+## FERTIG (Stand 6)
+- pruefe.js alle 4 Seiten x 3 Formate: nur noch Fehler = Geschwister-Icons von *.pages.dev nicht ladbar (Sandbox; KURZ-Links stammen aus parallelem Schritt). Sonst ok: keine JS-Fehler, kein Querscrollen, Tippflächen >=44, Suche Bobobobs 6 Treffer, Liste 188/Tele5 61/Kabel1 139, Serienfilter, Offline.
+- Bericht abgegeben.
