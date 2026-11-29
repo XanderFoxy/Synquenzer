@@ -5,4 +5,5 @@ Kapitel: 1 Grundlagen(1-5) 2 Bildaufbau(6-15) 3 Licht(16-22) 4 Kamera-Funktionen
 Erledigt: Quellen geprueft -> daten/urls_geprueft.txt (nur Wikipedia erreichbar; Hersteller-Seiten gesperrt, nur als ungeprueft markieren)
 Erledigt: teil1.json (L1-5 Grundlagen) OK
 Erledigt: teil2.json (L6-15 Bildaufbau) OK
-Naechster Schritt: teile/teil3.json (L16-22 Licht)
+Erledigt: teil3.json (L16-22 Licht) OK
+Naechster Schritt: teile/teil4.json (L23-27 Kamera-Funktionen: Portraetmodus, Nachtmodus, HDR, RAW, Serienbild)

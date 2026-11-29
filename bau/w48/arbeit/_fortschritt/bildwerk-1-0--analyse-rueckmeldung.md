@@ -17,3 +17,12 @@ Start: 2026-11-29
 - [ ] PLAN-1-0.md schreiben
 ## Nächster Schritt
 Messskript schreiben + laufen lassen
+## Update (Messung)
+- [x] Messskript: scratchpad/bw-test/plan10/mess-10.js (+ zeige.py zum Auflisten). Probe-Lauf klein (1200×1600) → plan10/mess-10-klein.json
+  Erste Befunde (klein): Wächter ist KUMULATIV (Regler +1,8 = 4× Maske +0,45: identische Werte), aber nur weich:
+  +3 EV: Clip neu 0, aber Umkehr 117 ‰, Form ×0,56, Lichter-Zeichnung 0,56, p99 nur 234 (grau-weiß); +5 EV: Form ×0,16, Umkehr 206 ‰.
+  Vorschlag „auto-ton“ 2×/3×/5× getippt: Farbton-Drift 26°/56°/76° (WB-Gewinne stapeln). Auto-Ton 1× auf Porträt: Haut-Chroma −90 % (prüfen!).
+  Kunst Plastisch: dY 11, Form ×1,30, lok8 ×1,33, Akutanz ×1,49, Haut-Chroma +8 % (satter statt entsättigt), Trennung Motiv/Umgebung −5,9 → −4,8 (kaum Licht-Lenkung).
+  Ref-Skizze D&B: Trennung → +20,7, lok32 ×1,58, Detail ×1,7, Haut −30 %.
+  Schärfe 1 Tipp (Vorschau): fein ×1,06–1,10, dY 0,5 → unsichtbar; USM in Vorschau-Pixeln: fein ×1,47–1,57.
+- [ ] 12-MP-Lauf läuft im Hintergrund → plan10/mess-10.json, lauf.log
