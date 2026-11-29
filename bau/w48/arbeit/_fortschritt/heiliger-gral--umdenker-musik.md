@@ -1,7 +1,7 @@
 # Fortschritt: Heiliger Gral – Umdenker Musik & Klang
 Ziel: arbeit/gral/daten/umdenker-musik.json (art:"umdenker", stand:"Nov 2026", mind. 20 Kategorien)
 - [x] Start 29.11.2026, keine anderen Datendateien in arbeit/gral/daten -> Format aus Auftrag (+ Grundformat aus heiliger-gral-wf: preis_leistung/geheimtipp optional weglassen)
-- [ ] Recherche (WebSearch)
+- [x] Recherche (WebSearch)
 - [ ] JSON schreiben
 - [ ] JSON pruefen
 ## Plan (22 Beispiele)
@@ -52,3 +52,10 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - djay Pro AI Neural Mix Juni 2020 (digitaldjtips, Engadget), Serato Stems 2022
 - miniDSP Flex mit Dirac ~925 $, DDRC-24 ~725 $ (parts-express); Dirac Live Lizenz 349/499 $
 - NAECHSTER SCHRITT: JSON schreiben (Python-Generator in arbeit/gral/notizen/umdenker_musik_bau.py)
+- AirPods Pro 3: 249 EUR UVP, Haendler ~185–197, Hoergeraetefunktion in DE (apple.com/de/airpods-pro/hearing-health, hifi.de)
+- Auto-Tune Pro 11: 459 $ Launch / 500 $ Liste, Unlimited 24,99 $/Monat (pro-tools-expert, antarestech blog)
+- Spotify DE Individual 12,99 EUR seit Aug 2025 (gamestar/iphone-ticker 2026)
+- Synthesizer V Studio 2 Pro 99 $ inkl. 1 Stimme (SoS-Test), VOCALOID7 129 $
+- Dirac gegr. 2001 Uppsala-Spinout (dealroom, silicon canals); Live-Startjahr unbelegt
+- Korg opsix: SoS Feb 2021, 799 $ Launch, Operator-Mixer, mk II ~686 $ (MusicTech: DX7 "programming nightmare")
+- [x] Recherche fertig (28 Kategorien geplant)

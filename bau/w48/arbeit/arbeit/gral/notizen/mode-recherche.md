@@ -121,3 +121,38 @@
 - Enfin Leve = Taobao, "tech look" (r/techwearclothing 2019); Black Tailor evtl. Dropshipping (Community-Tabelle)
   https://red.ks32.dev/r/techwearclothing/comments/dax58g/weekly_simple_question_thread_bst
   https://highsnobiety.com/p/techwear-diy
+## Schmuck
+- Chrome Hearts (Hollywood 1988, Richard Stark u.a.; Silber, Leder, Brillen) Wikipedia; Ringe 500-5.000+ $ (STRUGA-Angabe), 1stdibs Crosstail 700 $
+  https://en.wikipedia.org/wiki/Chrome_Hearts
+- The Great Frog (1972 Carnaby Street, Paterson Riley & Carol Lehtonen-Riley): Smallest Evil 280 $, Anatomical Skull M 645 $ (strugadesign, vorsichtig)
+  https://www.thegreatfroglondon.com/heritage/
+  https://www.selfridges.com/US/en/cat/the-great-frog-smallest-evil-sterling-silver-ring_R03811000/
+- Werkstatt:München (Klaus Lohmeyer, 1996, handgemacht, oxidiert, gehämmert): Ringe ~279-516 £, 315-927 $
+  https://ateliernewyork.com/products/werkstatt-munchen-flat-crossed-ring-m1726
+  https://www.homofaber.com/fr/artisans/werkstattmnchen-jewellery-making-germany
+## Sonnenbrillen
+- Jacques Marie Mage: 495-1.075 $, Kleinserien, reparierbar; Permanent Style 2026 kritisch
+  https://www.permanentstyle.com/2026/07/are-jacques-marie-mage-sunglasses-any-good.html
+  https://www.gearpatrol.com/style/a685718/black-optical-x-jacques-marie-mage
+- Gentle Monster ~260-430 $ (Quellen schwach), Fälschungen
+- Kuboraum Berlin 2012 (Livio Graziottin, Sergio Eusebi), Italien handgemacht, 272-1.200 €
+  https://www.sunglasscurator.com/products/kuboraum-mask-r4-bs-sunglasses
+  https://www.hlorenzo.com/collections/kuboraum
+## Hemden
+- Versace Barocco Seide: italist 1.265 € (FW24), Vestiaire 600-2.200 $
+  https://italist.com/en-ae/men/clothing/shirts/barocco-printed-button-shirt/14561005/14728696/versace
+- Sun Surf (Toyo Enterprise): Rayon-Repro 1930-50er, Ätzdruck, ~211-236 (Währung unklar)
+  https://redcastheritage.com/products/sun-surf-scenery-of-japan-hawaiian-shirt-brown
+  https://www.heddels.com/?p=157148
+- Wacko Maria (Tokio, Mori & Ishizuka): Hawaiihemden ~266-415 $, oft Sale
+  https://hypebeast.com/2016/6/wacko-maria-2016-aloha-shirts
+  https://bdgastore.com/collections/wacko-maria/products/tim-lehi-hawaiian-shirt-l-s-type-5
+## Bilder (frei, via Wikipedia-API geprüft)
+- MoonSwatch collection.jpg CC BY-SA 4.0 Bricetofly
+- "Sukajan"(Japanese souvenir jacket) - 01.jpg CC BY-SA 4.0 Quercus acuta
+- New Rock Boots.jpg CC BY-SA 4.0 Jarle Hammen Knudsen
+- Rick Owens Geobasket sneaker.jpg CC0 Reddeleon
+- Chrome Hearts Rings.jpg CC BY-SA 2.0 puamelia
+- Tabi shoes modern (margiela).png CC BY-SA 4.0 Hajinishere
+- MA-1 Jacket in petrol.jpg CC BY 2.5 Spuggie
+- 2008 Rick Owens woman's jacket ... 01.jpg CC0 RISD Museum

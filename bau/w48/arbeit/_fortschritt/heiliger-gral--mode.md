@@ -8,8 +8,9 @@ Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Avantgarde-Uhren
 - [x] Sneaker/Stiefel extravagant
 - [x] Gothic/Dark-Fashion-Labels + Techwear
-- [ ] Schmuck/Accessoires
-- [ ] Sonnenbrillen
-- [ ] Hemden/Shirts
+- [x] Schmuck/Accessoires
+- [x] Sonnenbrillen
+- [x] Hemden/Shirts
 - [ ] JSON schreiben + prüfen
 Notizen: Datenordner war leer (kein Vorbild-Format), Format laut Aufgabe.
+Nächster Schritt: JSON schreiben mit /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/gral/bau_mode.py
