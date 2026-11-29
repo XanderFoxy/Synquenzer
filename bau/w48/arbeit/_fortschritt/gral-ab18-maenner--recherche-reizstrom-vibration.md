@@ -37,3 +37,11 @@ erotik-ab18.json lesen
 - Ferticare 2.0 (Medizin-PVS): 70–110 Hz, 0,5–4,0 mm Amplitude, ca. 708 GBP / 803 USD. https://pisceshealth.com/ferticare-20 ; Studie https://link.springer.com/10.1038/s41393-020-0515-6 ; Viberect FDA K110566
 - Quiet: kaum dB-Messungen; Lelo F1S V3 <75 dB (Herst.)
 ## Nächster Schritt: Arcwave Pow, Leitgel, ElectraStim Preise, Sicherheits-Quellen (Herstellerhinweise), dann JSON schreiben
+## Notizen (Zwischenstand 5) (galaxus.de per WebFetch NICHT erreichbar; en.wikipedia + github gehen)
+- Wikipedia Erotic electrostimulation: häufigstes Problem Verbrennungen durch schlechten Elektrodenkontakt; Strom durch Brustkorb -> Herzrhythmus; Netzstrom-Basteleien = tödliche Unfälle (forensisch). https://en.wikipedia.org/wiki/Erotic_electrostimulation
+- Leitgel: ElectraStim Conductive Gel 60 ml https://www.galaxus.de/en/s17/product/electrastim-conductive-gel-60-ml-lubricants-10161543 (extern); E-Stim Systems ElectroGel (auch intern); kein Silikon-Gleitgel; Wikipedia Skin electrode gel
+- ElectraStim Flick Duo: aio.lv 192,99 € (Dez 2025), Finnland 254 €. Galaxus https://www.galaxus.nl/en/s6/product/electrastim-flick-duo-ems-tens-device-10161560
+- Arcwave Pow = ohne Vibration -> nicht aufnehmen
+- Wand-Aufsätze Mann: Doxy Masturbator Attachment (Superdrug, evtl. nicht mehr gelistet), Bodywand Stroker Attachment / Bodywand MensWand, "Hummingbird"-Aufsatz (Kopf 5–6 cm prüfen), Master Series Thunder Stroke
+- Satisfyer Men Vibration+: ca. 45–60 €, IPX7, App, Eichel; 15 J Garantie (id.nl) https://www.galaxus.de/en/s17/product/satisfyer-men-vibration-masturbators-23882465 ; https://www.shop-apotheke.at/arzneimittel/upmHT7MF9/satisfyer-men-vibration-mit-app.htm
+- Hot Octopuss: Solo Lux Galaxus https://www.galaxus.de/en/s17/product/hot-octopuss-pulse-solo-lux-masturbators-12412230 ; MediaMarkt CH 108,95 CHF; Saturn Essential https://www.saturn.de/de/product/_hot-octopuss-pulse-solo-essential-masturbator-masturbatoren-mit-vibration-131585990.html ; Pulse Duo Lux Galaxus https://galaxus.de/en/s17/product/hot-pulse-duo-lux-masturbators-13687612

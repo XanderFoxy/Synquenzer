@@ -106,7 +106,7 @@ def charts_en_art(w):
             if len(zellen) < 2: continue
             kopf = ' '.join(zellen[:-1]); letzte = re.sub(r'^[^|]*\|', '', zellen[-1]).strip() if '=' in zellen[-1].split('|')[0] else zellen[-1]
             if not re.fullmatch(r'\d{1,3}', letzte): continue
-            if land == 'US' and re.search(r'\bUS\b', kopf) and 'Hot 100' in kopf and not re.search(r'(?i)year|cash box|record world|adult|easy|r&b|soul|country|dance', kopf): out['US'] = int(letzte); break
+            if land == 'US' and re.search(r'\bUS\b', kopf) and 'Hot 100' in kopf and not re.search(r'(?i)year|cash box|record world|adult|easy|r&b|soul|country|dance|bubbling', kopf): out['US'] = int(letzte); break
             if land == 'DE' and re.search(r'(?i)west germany|^germany|\bgermany\b', kopf) and not re.search(r'(?i)year', kopf): out['DE'] = int(letzte); break
     return out
 def de_label_text(w):
@@ -122,7 +122,17 @@ for l in L:
     k = str(l['nr']); d = art(DE, l['de_t']); e = art(EN, l['en_t']); INTERPRET = l['interpret']; LEAD = (d['wikitext'][:700] if d else '')
     r = {'de_titel': d['titel'] if d else None, 'de_url': d['url'] if d else None, 'en_titel': e['titel'] if e else None, 'en_url': e['url'] if e else None}
     if e:
-        b = en_box(e['wikitext']); r['en_box'] = b; r['video'] = video(e['wikitext']); r['en_charts'] = charts_en_art(e['wikitext'])
+        b = en_box(e['wikitext']); r['en_box'] = b
+        ew = e['wikitext']; vs = alle_vorlagen(ew, ['Infobox song', 'Infobox single']); pos = [ew.find(v) for v in vs]
+        nr = b.get('boxnr', 0) if b and b.get('passt') else None
+        if nr is not None and len(pos) > 1:
+            teil = ew[pos[nr]: pos[nr + 1] if nr + 1 < len(pos) else len(ew)] if nr > 0 else ew[:pos[1]]
+        elif nr is None and len(pos) >= 1:
+            teil = ''  # Artikel beschreibt eine andere Fassung -> keine Chart-/Videowerte übernehmen
+        else:
+            teil = ew
+        r['video'] = video(teil); r['en_charts'] = charts_en_art(teil)
+        if l['quelle_liste'] == 'us_jahr' and r['en_charts'].get('US', 0) > 30: r['en_charts'].pop('US')
         if b and b.get('passt') and b.get('album_link'): alben['en'].add(b['album_link'])
     if d:
         b = de_box(d['wikitext']); r['de_box'] = b; r['de_charts'] = charts_de_art(d['wikitext']); r['de_charts_us'] = charts_de_art(d['wikitext'], 'USA-S')

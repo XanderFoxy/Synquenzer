@@ -44,3 +44,13 @@
 - Lelo F1S V3: <75 dB. Kiiroo Keon: 60–80 dB (Kiiroo). Autoblow AI Ultra ~62 dB. Autoblow VacuGlide 60 dB. Le Wand <60 dB. My Magic Wand <70 dB.
 - Tenga Flip Zero EV: kein dB; Rattern möglich (Kundenrev.). Arcwave Ion: kein dB, Ion 2 laut JdG "zu laut".
 - Leiseste insgesamt: unbetriebene (Tenga, Arcwave Voy, Aneros) = 0 dB Motor.
+## Halterungen
+- Fleshlight Shower Mount: Testix 8,7/10 bestes freihändig, Saugnapf hielt 42 min auf Glas; nicht kompatibel mit Flight/Blade/Sword/Sex in a Can (lt. Händler), nur glatte Flächen. aio.lv Listing. https://testix.co.uk/test/best-sex-toy-accessories
+- Zero Perfect Stroke Mount (Galaxus 37071288) ohne Reviews. Lovense Solace Pro Grip-Kit (Galaxus 67459594). Lovense Solace (Pro) mit Klemme/Halterung.
+- The Handy 2: Universal-Halter für eigene Hülle.
+## Wand-Aufsätze Männer
+- Le Wand Stroke (Silikon-Aufsatz Penis, 360°) Galaxus 35892367; Le Wand Loop (flex. Schlaufe) Galaxus 10915299; Easytoys Masturbator-Aufsatz (Galaxus 11960558/11960563); Master Series Thunder WrapStick. Glider nur für volle Le Wand-Größe -> Kopfgröße prüfen. MEL Magazine best penis vibrators: https://melmagazine.com/en-us/story/best-penis-vibrators ; https://hypebae.com/2023/5/best-sex-toys-wand-vibrator-le-wand-attachments-where-to-buy
+## Preise
+- Hot Octopuss Pulse Solo Lux: eBay.de 125,95 €, MediaMarkt CH 108,95 CHF; Essential bei Saturn.de gelistet.
+- We-Vibe Vector+: ceneje.si 146,90 €; Douglas.de führt "We-Vibe Vibrator Prostata Stimulator".
+- Tenga Spinner: shop-apotheke 25,03 € (Brick), eBay 27,46 € (Tetra); Saturn listet Spinner Shell/Brick/Beads.
