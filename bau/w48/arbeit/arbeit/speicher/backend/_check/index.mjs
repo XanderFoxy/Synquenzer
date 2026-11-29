@@ -1,6 +1,6 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import postgres from "npm:postgres@3.4.4";
-const VERSION = "1.0";
+const VERSION = "1.1";
 const BUCKET = "speicher";
 const OEFFENTLICH = "https://dbdnsryoivvezspgydpx.supabase.co";
 const MB = 1e3 * 1e3;
@@ -81,7 +81,6 @@ const enc = new TextEncoder();
 const hex = (b) => Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("");
 const iso = (d) => (d instanceof Date ? d : new Date(String(d))).toISOString();
 const kurz = (s) => s.length > 40 ? s.slice(0, 40) + "\u2026" : s;
-const ganz = (x, min, max) => typeof x === "number" && Number.isInteger(x) && x >= min && x <= max;
 const bereich = (a, b) => String.fromCharCode(a) + "-" + String.fromCharCode(b);
 const UNSICHTBAR = new RegExp("[" + [
   [0, 31],
@@ -537,10 +536,30 @@ async function codeLoeschen(sql, h, b) {
   return { ok: true, geloescht: true, dateien_geloescht: pfade.length };
 }
 async function body(req) {
-  const laenge = Number(req.headers.get("content-length") || 0);
-  if (laenge > GRENZE.anfrage) throw new Fehler(413, "anfrage_zu_gross", "Anfrage zu gro\xDF (h\xF6chstens 8 MB auf einmal).");
-  const buf = new Uint8Array(await req.arrayBuffer());
-  if (buf.byteLength > GRENZE.anfrage) throw new Fehler(413, "anfrage_zu_gross", "Anfrage zu gro\xDF (h\xF6chstens 8 MB auf einmal).");
+  const leser = req.body?.getReader();
+  if (!leser) throw new Fehler(400, "json", "Anfrage ist leer.");
+  const teile = [];
+  let n = 0;
+  for (; ; ) {
+    const { done, value } = await leser.read();
+    if (done) break;
+    n += value.byteLength;
+    if (n <= GRENZE.anfrage) teile.push(value);
+    else if (n > 64 * MB) {
+      try {
+        await leser.cancel();
+      } catch {
+      }
+      break;
+    }
+  }
+  if (n > GRENZE.anfrage) throw new Fehler(413, "anfrage_zu_gross", "Anfrage zu gro\xDF (h\xF6chstens 8 MB auf einmal).");
+  const buf = new Uint8Array(n);
+  let pos = 0;
+  for (const t of teile) {
+    buf.set(t, pos);
+    pos += t.byteLength;
+  }
   try {
     const o = JSON.parse(new TextDecoder().decode(buf));
     if (o && typeof o === "object" && !Array.isArray(o)) return o;

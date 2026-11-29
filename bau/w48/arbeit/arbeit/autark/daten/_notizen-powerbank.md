@@ -15,3 +15,10 @@
 ## UGREEN Nexode 20000 130W (25188?)
 - C1: 5V3A 9V3A 12V3A 15V3A 20V5A (100 W). C2: 5V3A 9V3A 10V2.25A 12V2.5A (30 W, KEIN 15 V). A: 5V3A 9V2A 12V1.5A 10V2.25A 22,5 W. Gesamt 130 W. 72 Wh, 476 g. Eingang 65 W.
   https://ugreen.com/products/ugreen-nexode-power-bank-20000mah-130w ; https://eu.ugreen.com/collections/power-bank/products/ugreen-nexode-power-bank-130w-20000mah
+## Anker Prime 26K 300W (A110A) – Ausgang belegt
+- USB-C (je): 5V3A / 9V3A / 12V3A / 15V3A / 20V5A / 28V5A (140 W). USB-A: 5V3A/9V2A/10V2.25A/12V1.5A (22,5 W; aus Bundle-Seite). 300 W gesamt. 99,75 Wh, 600 g. Eingang bis 250 W (2× C).
+  https://www.anker.com/uk/products/a110a-anker-prime-26k-300w-power-bank ; https://service.anker.com/product-description/a08J1000000YsC7IAK
+## Anker Prime 20K 220W (A110B) – FALLE
+- USB-C (je, lt. AU-Datenblatt A110G): 5V3A/9V3A/10V2.25A/15V3A/20V5A/28V5A (140 W) – KEIN 12 V an USB-C. USB-A 5V3A/9V2A/10V2.25A/12V1.5A. 220 W gesamt. ~72 Wh.
+  https://www.anker.com/au/products/a110b-anker-prime-20k-220w-power-bank ; https://service.anker.com/product-description/a08J1000000YsCCIA0
+## INIU: 20000 65W = BI-B62 / P62-E1; B63 = 25000 100W. PDO-Tabelle nicht belegt.
