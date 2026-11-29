@@ -78,3 +78,9 @@ Suche und Zufall). Gericht-Seite: Reiter beginnen mit der Länderseite; Abzeiche
 Symbole der neuen Gerichte von Hand nachgesehen (`SYMBOL_FEST.update` in `bau_app.py`).
 Prüfskripte angepasst (Länderseite, Daten je Land, Favoriten, weltberühmt, Beinoten-Suche, Zurück zur Länderseite an
 derselben Stelle).
+
+
+Prüfrunde Fassung 7 (30 Stichproben quer über alle Kontinente, `werkzeug-wk7/pruef7/`): Referenzgerichte, Originalnamen,
+„weltberühmt“ und Rezeptmengen plausibel. Behoben: Gerichte mit Originalnamen nur in äthiopischer Schrift bekamen leere
+Adressen („et-“, „et--3“, „er-“) – `bau_app.py` nimmt jetzt die Umschrift in der Klammer (`et-injera`, `et-yemisir-wat`,
+`er-hilbet` …; alle Adressen bis Fassung 6 unverändert). Tschad: Arbeitsnotiz „(siehe vorhanden)“ aus dem Text entfernt.

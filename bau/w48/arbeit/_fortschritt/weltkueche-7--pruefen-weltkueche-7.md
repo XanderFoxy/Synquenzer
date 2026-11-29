@@ -15,3 +15,6 @@ Start 2026-11-29. Schritt 1: Struktur sichten.
 - Nächster Schritt: Tests (node --check, pruefung.js, logik, offline, gegenprobe).
 - pruefung.js grün (lauf: werkzeug-wk7/pruef7/lauf-pruefung.txt)
 - logik 22 ok, offline 94 ok; gegenprobe 2 Läufe je 1 Ruckler 54 ms an wechselnder Stelle (Suche/Filter Alle) = Messrauschen, kein Code geändert
+- gegenprobe 3. Lauf: wieder 1 Ruckler 51 ms bei "Filter Alle" (Grenze 50, 194 Karten in einem innerHTML). Kein Code geändert -> als offener Punkt melden (Vorschlag: Liste in Stücken zeichnen).
+- README.md: Absatz "Prüfrunde Fassung 7" ergänzt. Veröffentlichungsliste unverändert.
+- FERTIG bis auf Bericht.
