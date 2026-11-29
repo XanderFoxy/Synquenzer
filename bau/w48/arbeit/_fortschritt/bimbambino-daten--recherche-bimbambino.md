@@ -24,3 +24,4 @@ Stand: Start (2026-11-29)
 - 03:50 Beginne JSON-Bau in Bausteinen: .../notizen-bimbambino/bau/teil1.json (meta,steckbrief,zeitleiste,macher,sendeplatz), teil2.json (serien), teil3.json (rest), zusammen.py
 - 04:00 teil1.json fertig + geprüft (.../notizen-bimbambino/bau/teil1.json). Nächster: teil2.json (serien)
 - 04:15 teil2a.json (8 Serien) fertig+geprüft. Nächster: teil2b.json (weitere Serien), teil3.json
+- 04:30 teil2b.json (19 Serien) fertig+geprüft. Nächster: teil3.json (weitere_serien, programmplan, erinnerung, stil, kurioses, bilder, videos, quellen)
