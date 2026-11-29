@@ -851,26 +851,75 @@
       <ul class="liste-notizen">${liste.map(([n, j]) => notizZeile(n, j)).join('') || '<li class="leer">Keine Notizen.</li>'}</ul>`, 'liste');
   }
   function einstBlatt() {
-    const sch = (k, titel, unter) => `<label class="zeile"><span>${titel}<small>${unter}</small></span><span class="schalter"><input type="checkbox" data-einst="${k}" ${einst[k] ? 'checked' : ''}><i></i></span></label>`;
+    const sch = (k, titel, unter, verborgen) => `<label class="zeile" data-zeile="${k}"${verborgen ? ' hidden' : ''}><span>${titel}<small>${unter}</small></span><span class="schalter"><input type="checkbox" data-einst="${k}" ${einst[k] ? 'checked' : ''}><i></i></span></label>`;
     blattAuf(`
-      <div class="bk"><b style="font-size:17px">Ansicht</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="Schließen">${IK.zu}</button></div>
-      <div class="einstellungen">
-        ${sch('ar', 'Arabischer Text', 'Tanzil, unverändert, von rechts nach links')}
-        ${sch('en', 'Englisch (Pickthall 1930)', 'gemeinfreie Übersetzung zum Vergleich')}
-        ${sch('no', 'Notizen an den Versen', 'farbige Punkte und Karten')}
-        <div class="zeile"><span>Schriftgröße</span><span class="groesse">
-          ${[[0.9, 'A−'], [1, 'A'], [1.15, 'A+'], [1.3, 'A++']].map(([g, l]) => `<button type="button" data-gr="${g}" class="${einst.gr === g ? 'an' : ''}" aria-label="Schriftgröße ${l}">${l}</button>`).join('')}
+      <div class="bk"${RTL()}><b style="font-size:17px">${T('Ansicht', 'إعدادات العرض')}</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
+      <div class="einstellungen"${RTL()}>
+        ${sch('ar', T('Arabischer Text', 'النص العربي'), T('Tanzil, unverändert, von rechts nach links', 'من مشروع تنزيل، دون أي تغيير'))}
+        ${sch('uth', T('Mushaf-Schrift (Rasm ʿUthmānī)', 'الرسم العثماني (خط المصحف)'), T('wie im gedruckten Koran, Versende-Zeichen ۝ mit arabischen Ziffern – noch ohne Pausenzeichen', 'كما في المصحف المطبوع، بعلامة نهاية الآية ۝ – بدون علامات الوقف حاليًا'))}
+        ${sch('mk', T('Juzʾ, Ḥizb und Seiten im Text', 'الأجزاء والأحزاب والصفحات في النص'), T('Seiten nach dem Medina-Mushaf (604)', 'أرقام الصفحات حسب مصحف المدينة (٦٠٤)'), !ortZeigen())}
+        ${sch('en', T('Englisch (Pickthall 1930)', 'الإنجليزية (بكثال ١٩٣٠)'), T('gemeinfreie Übersetzung zum Vergleich', 'ترجمة إنجليزية للمقارنة'))}
+        ${sch('no', T('Notizen an den Versen', 'التعليقات عند الآيات'), T('farbige Punkte und Karten', 'نقاط ملونة وبطاقات – بالألمانية'))}
+        ${sch('arUI', T('Bedienung auf Arabisch (العربية)', 'الواجهة بالعربية'), T('Navigation von rechts nach links; Übersetzung und Notizen bleiben deutsch', 'التنقل من اليمين إلى اليسار؛ الترجمة والتعليقات تبقى بالألمانية'))}
+        <div class="zeile"><span>${T('Schriftgröße', 'حجم الخط')}</span><span class="groesse" dir="ltr">
+          ${[[0.9, 'A−'], [1, 'A'], [1.15, 'A+'], [1.3, 'A++']].map(([g, l]) => `<button type="button" data-gr="${g}" class="${einst.gr === g ? 'an' : ''}" aria-label="${T('Schriftgröße', 'حجم الخط')} ${l}">${l}</button>`).join('')}
         </span></div>
       </div>
-      <p class="such-info">${speicherOk ? 'Einstellungen bleiben auf diesem Gerät gespeichert.' : 'Dieser Browser-Modus erlaubt kein Speichern – die Einstellungen gelten nur bis zum Schließen.'}</p>`, 'einst');
+      <p class="such-info"${RTL()}>${speicherOk ? T('Einstellungen bleiben auf diesem Gerät gespeichert.', 'تُحفظ الإعدادات على هذا الجهاز.') : T('Dieser Browser-Modus erlaubt kein Speichern – die Einstellungen gelten nur bis zum Schließen.', 'هذا الوضع في المتصفح لا يسمح بالحفظ – تبقى الإعدادات حتى الإغلاق فقط.')}</p>`, 'einst');
   }
   blattInhalt.addEventListener('change', (e) => {
     const k = e.target.dataset && e.target.dataset.einst;
     if (!k) return;
     einst[k] = e.target.checked;
     Sp.set('einst', einst);
-    neuZeichnenAmOrt();
+    if (k === 'arUI') { spracheWechsel(); return; }
+    const mk = $('[data-zeile="mk"]', blattInhalt);
+    if (mk) mk.hidden = !ortZeigen();
+    if (k === 'uth' || k === 'mk') {
+      ansichtWechsel().then(() => {
+        if (ansicht.typ !== 'sure' || !SD) return;
+        kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+        kopfOrt(obersterVers());
+      });
+    } else neuZeichnenAmOrt();
   });
+
+  // ------------------------------------------------------------ Springen zu (Sure:Āya, Name, Juzʾ, Ḥizb, Rubʿ, Seite)
+  async function sprungBlatt() {
+    const beispiele = einst.arUI ? ['٢:٢٥٥', 'البقرة ٢٥٥', 'يس', 'جزء عم', 'جزء تبارك', 'حزب ٦٠', 'صفحة ٤٢']
+      : ['2:255', 'Baqara 255', 'Die Kuh 255', 'Juzʾ 30', 'Ḥizb 5', 'Seite 42', 'البقرة ٢٥٥'];
+    blattAuf(`
+      <div class="bk"${RTL()}><b style="font-size:17px" id="blatt-titel">${T('Springen zu', 'انتقل إلى')}</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
+      <form class="sprung-form" id="sprung-form"${RTL()}>
+        <input id="sprung-ein" type="text" dir="auto" enterkeyhint="go" autocomplete="off" autocapitalize="off" spellcheck="false"
+          placeholder="${T('2:255 · Baqara 255 · Juzʾ 30 · Seite 42', '٢:٢٥٥ · البقرة ٢٥٥ · جزء عم · صفحة ٤٢')}" aria-label="${T('Ziel eingeben', 'اكتب الموضع')}">
+        <button type="submit" class="knopf haupt">${T('Los', 'انتقل')}</button></form>
+      <p class="sprung-vorschau" id="sprung-vorschau"${RTL()}></p>
+      <div class="chips" style="margin-bottom:6px"${RTL()}>${beispiele.map((b) => `<button type="button" class="chip" data-act="sprung-tipp" data-q="${esc(b)}">${esc(b)}</button>`).join('')}</div>
+      <div class="sprung-hinweise" id="sprung-hinweise"${RTL()}></div>`, 'sprung');
+    const ein = $('#sprung-ein');
+    try { ein.focus({ preventScroll: true }); } catch (e) { /* egal */ }
+    const vorschau = () => {
+      const el = $('#sprung-vorschau');
+      if (!el || !ORT) return null;
+      const q = ein.value.trim();
+      if (!q) { el.textContent = ''; el.className = 'sprung-vorschau'; return null; }
+      const z = deuteZiel(q);
+      el.className = 'sprung-vorschau' + (z.fehler ? ' fehler' : '');
+      el.innerHTML = z.fehler ? esc(z.fehler) : `${esc(z.titel)}<small>${esc(z.unter)}</small>`;
+      return z;
+    };
+    ein.addEventListener('input', vorschau);
+    $('#sprung-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const z = vorschau();
+      if (z && z.hash) { ein.blur(); blattZu(); ansicht.vers = 0; geh(z.hash); }
+    });
+    try { await ortBereit(); } catch (e) { $('#sprung-vorschau').textContent = T('Offline: die Übersicht wurde noch nicht geladen.', 'لا يوجد اتصال: لم يُحمَّل الفهرس بعد.'); return; }
+    const h = $('#sprung-hinweise');
+    if (h) h.innerHTML = `<p>${esc(T(META.zaehlung.de + ' Das ist auch der ägyptische Standard.', META.zaehlung.ar + ' وهو المعتمد في مصر.'))}</p><p>${esc(T(META.seiten.de, META.seiten.ar))}</p>`;
+    vorschau();
+  }
 
   // ------------------------------------------------------------ Fähnchen
   function fahneUmschalten(ref) {
@@ -883,29 +932,30 @@
     }
     const ok = Sp.set('fahnen', FAHNEN);
     $$(`#v${a} .fa`).forEach((b) => { if (SD && SD.nr === s) b.setAttribute('aria-pressed', String(!!FAHNEN[ref])); });
-    toast(FAHNEN[ref] ? (ok ? `Fähnchen an ${ref} gesetzt` : `Fähnchen an ${ref} – kann hier nicht dauerhaft gespeichert werden`) : `Fähnchen an ${ref} entfernt`);
+    const rz = T(ref, `${arabZahl(s)}:${arabZahl(a)}`);
+    toast(FAHNEN[ref] ? (ok ? T(`Fähnchen an ${ref} gesetzt`, `وُضعت علامة عند ${rz}`) : T(`Fähnchen an ${ref} – kann hier nicht dauerhaft gespeichert werden`, `علامة عند ${rz} – لا يمكن حفظها هنا بشكل دائم`)) : T(`Fähnchen an ${ref} entfernt`, `أُزيلت العلامة عند ${rz}`));
   }
   function zeigeFahnen() {
     ansicht = { typ: 'fahnen' };
-    kopfSetzen('Meine Fähnchen', 'fahnen', true);
+    kopfSetzen(T('Meine Fähnchen', 'علاماتي'), 'fahnen', true);
     const sort = Sp.get('fahnen-sort', 'koran');
     const refs = Object.keys(FAHNEN);
     refs.sort(sort === 'zeit' ? (x, y) => FAHNEN[y].t - FAHNEN[x].t : (x, y) => { const [a, b] = refTeile(x); const [c, d] = refTeile(y); return a - c || b - d; });
     const liste = refs.map((r) => {
       const [s, a] = refTeile(r); const S = SUREN[s];
-      return `<li style="display:flex;gap:6px;align-items:stretch"><a class="eintrag" href="#/s/${s}/${a}"><span class="ref">${esc(r)}</span>
-        <span class="mitte"><b>${esc(S ? S.de : '')}</b><small>${esc(FAHNEN[r].de || '')}</small></span></a>
-        <button type="button" class="ikon-knopf" style="height:auto;min-height:48px" data-act="fahne-weg" data-ref="${esc(r)}" aria-label="Fähnchen ${esc(r)} entfernen">${IK.zu}</button></li>`;
+      return `<li style="display:flex;gap:6px;align-items:stretch"><a class="eintrag" href="#/s/${s}/${a}"><span class="ref">${einst.arUI ? `${arabZahl(s)}:${arabZahl(a)}` : esc(r)}</span>
+        <span class="mitte"><b>${esc(S ? T(S.de, 'سورة ' + arName(s)) : '')}</b><small lang="de" dir="ltr">${esc(FAHNEN[r].de || '')}</small></span></a>
+        <button type="button" class="ikon-knopf" style="height:auto;min-height:48px" data-act="fahne-weg" data-ref="${esc(r)}" aria-label="${T(`Fähnchen ${esc(r)} entfernen`, `إزالة العلامة ${esc(r)}`)}">${IK.zu}</button></li>`;
     }).join('');
-    seite(`
-      <div class="seiten-kopf"><h2>Meine Fähnchen</h2><p>Verse, die du markiert hast – zum Wiederfinden und für Diskussionen.</p></div>
+    seite(`<div${RTL()}>
+      <div class="seiten-kopf"><h2>${T('Meine Fähnchen', 'علاماتي')}</h2><p>${T('Verse, die du markiert hast – zum Wiederfinden und für Diskussionen.', 'الآيات التي علّمتها – للرجوع إليها لاحقًا.')}</p></div>
       ${refs.length ? `<div class="chips" style="margin:12px 0">
-          <button type="button" class="chip ${sort === 'koran' ? 'an' : ''}" data-act="fsort" data-s="koran">Koran-Reihenfolge</button>
-          <button type="button" class="chip ${sort === 'zeit' ? 'an' : ''}" data-act="fsort" data-s="zeit">Zuletzt gesetzt</button>
-          <button type="button" class="chip" data-act="fkopie">Liste kopieren</button></div>
+          <button type="button" class="chip ${sort === 'koran' ? 'an' : ''}" data-act="fsort" data-s="koran">${T('Koran-Reihenfolge', 'ترتيب المصحف')}</button>
+          <button type="button" class="chip ${sort === 'zeit' ? 'an' : ''}" data-act="fsort" data-s="zeit">${T('Zuletzt gesetzt', 'الأحدث أولًا')}</button>
+          <button type="button" class="chip" data-act="fkopie">${T('Liste kopieren', 'نسخ القائمة')}</button></div>
         <ul class="eintraege">${liste}</ul>` : `<div class="leer">${FAHNE_SVG.replace('<svg', '<svg width="54" height="54"')}
-          <p><b>Noch keine Fähnchen.</b><br>Tippe beim Lesen auf das Fähnchen rechts neben der Versnummer.</p><a class="knopf haupt" href="#/s/1">Lesen beginnen</a></div>`}
-      <p class="such-info">${speicherOk ? 'Fähnchen liegen nur in diesem Browser auf diesem Gerät – ohne Konto, ohne Synchronisierung. Wer die Website-Daten löscht oder im privaten Modus surft, verliert sie.' : 'Achtung: Dieser Browser-Modus erlaubt kein dauerhaftes Speichern. Fähnchen verschwinden beim Schließen.'}</p>`);
+          <p>${T('<b>Noch keine Fähnchen.</b><br>Tippe beim Lesen auf das Fähnchen rechts neben der Versnummer.', '<b>لا توجد علامات بعد.</b><br>أثناء القراءة اضغط على العلامة بجانب رقم الآية.')}</p><a class="knopf haupt" href="#/s/1">${T('Lesen beginnen', 'ابدأ القراءة')}</a></div>`}
+      <p class="such-info">${speicherOk ? T('Fähnchen liegen nur in diesem Browser auf diesem Gerät – ohne Konto, ohne Synchronisierung. Wer die Website-Daten löscht oder im privaten Modus surft, verliert sie.', 'تُحفظ العلامات في هذا المتصفح على هذا الجهاز فقط – بلا حساب ولا مزامنة. تضيع عند حذف بيانات الموقع أو في التصفح الخاص.') : T('Achtung: Dieser Browser-Modus erlaubt kein dauerhaftes Speichern. Fähnchen verschwinden beim Schließen.', 'تنبيه: هذا الوضع في المتصفح لا يسمح بالحفظ الدائم. تختفي العلامات عند الإغلاق.')}</p></div>`);
   }
 
   // ------------------------------------------------------------ Themen
