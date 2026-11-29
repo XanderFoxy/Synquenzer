@@ -22,3 +22,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - Wikipedia-Suche (list=search) stark gedrosselt (429) -> abgebrochen nach 19 (such_de.json). Statt Suche: kandidaten.py (Titelvarianten) + batch_hole.py -> de_kand.json (läuft)
 - en_art.json: 112 en-Artikel (über de-langlinks). en-Infobox liefert label, released, album (+Link), {{YouTube|ID}} = offizielles Video
 - wtparse.py: Hilfsfunktionen (find_templates, split_params, plain, first_link, year, norm)
+- de_titel_je_lied.json, en_titel_je_lied.json erzeugt; en-Kandidaten kand_en.json -> en_kand.json (läuft)

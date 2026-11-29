@@ -5,3 +5,5 @@
 - Naechster Schritt: WebSearch-Runde 1 (Schlaues Buch, Worst-Case, Humboldt, Kiosk-Partworks)
 - Runde 1 erledigt (Schlaues Buch, Worst-Case, TTT Tips&Tricks). Hosts DDB, duckipedia, wuv.de nicht erreichbar; de/en.wikipedia per curl ok.
 - Naechster Schritt: Runde 2 (Usborne, Humboldt/Falken TB, Pixi-Wissen, Micky-Maus-Sammelreihe Details, Ankowitsch, 1000 Tricks Lenz, Yps)
+- Runde 2 teilweise: Micky-Maus-Sammelkarten Schlaues Buch 1994-2001 belegt (WP). Notizen Punkt 12.
+- Naechster: Ankowitsch, Unipart, Wie-geht-das/Was-ist-das Titel, Dangerous Book for Boys dt., Pixi-Wissen, dann JSON bauen.

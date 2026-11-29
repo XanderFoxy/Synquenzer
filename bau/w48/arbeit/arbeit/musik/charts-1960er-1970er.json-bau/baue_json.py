@@ -71,7 +71,8 @@ for l in L:
         chart = dict(land='US', platz=pl, wochen=wo, liste='Billboard Hot 100 (Jahresliste)', jahresplatz=u['platz'], jahr=u['jahr'])
         if not pl: chart['hinweis'] = 'Höchstplatz nicht belegt – sicher ist der Platz in der Billboard-Jahresliste.'
         quellen.append(bb_url(u['jahr']))
-        de_pl = (f.get('de_charts') or {}).get('platz') or (f.get('en_charts') or {}).get('DE')
+        p1 = (f.get('de_charts') or {}).get('platz') if de else None; p2 = (f.get('en_charts') or {}).get('DE')
+        de_pl = p1 if (p1 and (not p2 or p1 == p2)) else (p2 if (p2 and not p1) else None)
         if de_pl: weitere.append(dict(land='DE', platz=de_pl))
     if l['de_nr1'] and l['de_jahr']: weitere.append(dict(land='DE', liste='Jahreshitparade', jahr=l['de_jahr'][0]['jahr'], jahresplatz=l['de_jahr'][0]['platz']))
     if l['de_nr1'] or l['de_jahr']:
