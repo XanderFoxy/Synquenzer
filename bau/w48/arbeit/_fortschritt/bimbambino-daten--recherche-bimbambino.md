@@ -17,3 +17,4 @@ Stand: Start (2026-11-29)
 - Belegt DE-Erstausstr. Tele5: Saber Rider 20.07.1989, Willy Fog 1989, Ghostbusters(Filmation) 30.04.1989 im BBB, Teddy Ruxpin 1991, Königin 1000 J. 15.03.1991 (evtl. Sommer 1990), Kickers 05.05.1992, Grimms Märchen 22.03.1992, Lucy in Australien Juni 1991, Fantastic Max 1992, Bluffers ab 1989, Schlümpfe neue Synchro Tele5
 - en-WP Tele 5: BBB ~9 bis 18/19 Uhr am Ende; Crew machte danach "Vampy" (RTL II)
 - Nächster: weitere Serien, Raccoons en, Sendezeiten, Logo/Farben, Videos
+- 03:10 Notizen erweitert (WebSearch-Belege). Nächster: Vampy, Kabel1-Ära, Videos, Logo/Farben
