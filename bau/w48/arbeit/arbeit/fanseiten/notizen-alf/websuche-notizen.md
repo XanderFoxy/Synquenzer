@@ -18,3 +18,7 @@ Netz: WebFetch/curl nur Wikipedia (de/en API) erreichbar; tvline, justwatch, gig
 - Staffeln (en List of ALF episodes): S1 25 Folgen 22.09.1986–11.05.1987 Rang #28; S2 24, 21.09.1987–09.05.1988 #10; S3 24, 03.10.1988–08.05.1989 #13; S4 24, 18.09.1989–24.03.1990 #39 => 97 (3 Einstünder; Syndication 100; de.wiki zählt 102)
 - Brillstein: Manager von Jim Henson und Paul Fusco, produzierte ALF Animated; gest. 07.08.2008
 - upload.wikimedia.org per curl blockiert -> Bilder nur als URL in JSON
+- Benji Gregory: Rolling Stone https://www.rollingstone.com/tv-movies/tv-movie-news/benji-gregory-alf-star-dead-obituary-1235057536/ ; Fox (Todesursache, 13.09.2024) https://www.foxnews.com/entertainment/alf-child-star-benji-gregorys-cause-death-revealed
+- Max Wright: Rolling Stone https://www.rollingstone.com/tv/tv-news/max-wright-alf-star-actor-dead-at-75-852869/ ; Playbill https://video.playbill.com/article/max-wright-tony-nominee-and-dad-on-tvs-alf-dies-at-75 (Sterbeort widersprüchlich -> weglassen)
+- Puppenbauer: kein Beleg gefunden -> nicht nennen
+- Sneeze-Pitch: MeTV https://metv.com/stories/the-true-story-of-how-alf-sneezed-and-got-his-own-tv-show

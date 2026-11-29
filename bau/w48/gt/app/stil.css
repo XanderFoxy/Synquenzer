@@ -489,7 +489,7 @@ details.ueb .pfeil { transition: transform .2s ease; }
 .tr-chip.mittel b { color: var(--sanft); }
 .tr-chip.schwach b { color: #ff6b81; }
 .tr-steuer { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.tr-start-box { display: flex; align-items: center; gap: 12px; }
+.tr-start-box { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .tr-start-text { font-weight: 800; font-size: 19px; }
 .tr-tempo { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
 .tr-tempo.gesperrt { opacity: .6; }
