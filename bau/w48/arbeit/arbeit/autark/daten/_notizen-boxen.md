@@ -81,3 +81,16 @@ Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (
 - 3 W, 1x 12 cm; Gitarre 6,3 + i-CUBE Link/AUX 3,5; Effekte Chorus/Flanger/Phaser/Tremolo/Octave, Delay/Reverb/Spring; 8 Amp-Typen inkl. MIC
 - 6x AA oder Netzteil; ~20 h Alkali / ~25 h NiMH; 2,7 kg
 - https://www.roland.com/global/products/micro_cube_gx/specifications/
+## Soundboks Go
+- Max SPL 121 dB (Hersteller), 119 dB (Hersteller-Support), unabhängige Messung 106,6 dB (gadgetreview?) -> nennen als Spanne
+- Akku 99 Wh LiFePO4 wechselbar, bis 40 h leise / 10 h max; Laden über USB-C (Netzteil oft extra, +59 $), 2–3,5 h
+- Eingänge: 3,5 mm Aux, USB-C (laden/Ladeausgang); KEIN Mic/Gitarre (nur Gen.3/Soundboks 4 haben Pro-Panel XLR/TRS)
+- 9,2 kg; UVP ~699 $; refurbished direkt beim Hersteller
+- Quellen: https://www.thomannmusic.com/soundboks_go.htm , https://soundboks.zendesk.com/hc/en-gb/articles/4848453124892-Acoustic-Soundboks-Go , https://soundboks.com/products/soundboks-go-refurbished , https://www.rtings.com/speaker/reviews/soundboks/go , https://comparisontabl.es/bluetooth-speakers/soundboks-go/
+## UE Hyperboom
+- 45 Hz–20 kHz; Max SPL 100 dBC (Hersteller); Akku bis 24 h, Laden 2,6 h (Netzteil); 5,9 kg; 364x190 mm; 4 wählbare Eingänge (Aux/optisch noch belegen)
+- Quellen: https://www.logitech.com/en-us/products/speakers/bluetooth-speakers/hyperboom.html , https://www.whathifi.com/news/ultimate-ears-hyperboom-is-its-loudest-and-bassiest-bluetooth-speaker-yet
+## Marshall Bromley 750 (2025)
+- Partybox mit Mic/Instrument-Combo-Buchsen, Akku ~40 h, 23,9 kg, IP54; Start 1.299 $/899 £, Angebot UK 449 £ (Currys, Sale)
+- Frequenzgang 20 Hz–20 kHz (meist) / 30 Hz; Leistung 442–500 W uneinheitlich
+- Quellen: https://www.rollingstone.co.uk/music/marshall-bromley-750-review-57140/ , https://www.tomsguide.com/audio/bluetooth-speakers/marshall-bromley-750-review , https://www.techradar.com/audio/wireless-bluetooth-speakers/marshall-bromley-750-review , https://www.whathifi.com/speakers/wireless-speakers/with-a-40-hour-battery-and-dynamic-lighting-marshalls-jumbo-sized-speaker-is-here-to-get-the-party-started

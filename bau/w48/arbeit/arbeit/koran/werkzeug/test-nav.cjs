@@ -72,7 +72,10 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
         pruef(okD && (!ab || /^#\/t\/[a-z_]+\/ab\d+$/.test(r.a || '')), `Suche „${q}“ → ${r.d} → ${r.a} (${r.alle.join(', ')})`);
       }
       // „Hubal“ trifft die Hubal-Abschnitte (Kaaba, Mondgott-These, Elohim/Allah)
+      await page.fill('#such-ein', 'Tiergott');
+      await warte(500);
       await page.fill('#such-ein', 'Hubal');
+      await warte(700);
       await page.waitForFunction(() => document.getElementById('such-ein').value === 'Hubal' && document.querySelector('#such-erg .such-ab .such-thema b mark'), null, { timeout: 8000 }).catch(() => {});
       const hubal = await page.$$eval('#such-erg .such-ab .such-thema b', (bs) => bs.slice(0, 6).map((b) => b.textContent));
       pruef(hubal.some((t) => /Hubal/.test(t)), `Suche „Hubal“: Abschnitt mit Hubal im Titel oben (${hubal[0]})`);
@@ -109,7 +112,7 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
         const kh = document.getElementById('kopf').offsetHeight;
         const im = (e) => { const r = e.getBoundingClientRect(); return r.top > kh + 10 && r.bottom < innerHeight - 140; };
         let c = [...document.querySelectorAll('#sek-abschnitte .verse-chips a, #sek-abschnitte a.vref')].find(im);
-        if (!c) { c = document.querySelector('#ab11 .verse-chips a') || document.querySelector('#ab11 a.vref'); c.scrollIntoView({ block: 'center' }); }
+        if (!c) { c = document.querySelector('#ab10 ~ section .verse-chips a, #ab10 ~ section a.vref'); c.scrollIntoView({ block: 'center' }); }
         return c;
       });
       await warte(300);
@@ -142,7 +145,7 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
       const chip2 = await page.evaluateHandle(() => {
         const kh = document.getElementById('kopf').offsetHeight;
         return [...document.querySelectorAll('#sek-abschnitte .verse-chips a, #sek-abschnitte a.vref')].find((e) => { const r = e.getBoundingClientRect(); return r.top > kh + 10 && r.bottom < innerHeight - 140; })
-          || (() => { const c = document.querySelector('#ab12 .verse-chips a'); c.scrollIntoView({ block: 'center' }); return c; })();
+          || (() => { const c = document.querySelector('#ab12 ~ section .verse-chips a, #ab12 ~ section a.vref'); c.scrollIntoView({ block: 'center' }); return c; })();
       });
       await warte(300);
       const v2 = await y();

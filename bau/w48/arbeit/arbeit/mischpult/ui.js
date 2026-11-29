@@ -451,7 +451,7 @@ addEventListener('unhandledrejection', (e) => melde(e.reason?.message || e.reaso
 
 // ---------- Start, offline, Kern im Leerlauf vorladen ----------
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => { const v = $('#version'); if (v) v.textContent = 'Version 0.2 · offline bereit'; }).catch(() => { const v = $('#version'); if (v) v.textContent = 'Version 0.2'; });
+  navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => { const v = $('#version'); if (v) v.textContent = 'Version 0.2.1 · offline bereit'; }).catch(() => { const v = $('#version'); if (v) v.textContent = 'Version 0.2.1'; });
 }
 (window.requestIdleCallback || setTimeout)(() => { const l = document.createElement('link'); l.rel = 'modulepreload'; l.href = KERN; document.head.append(l); }, { timeout: 4000 });
 S.zeige = start; zeigeZuletzt();

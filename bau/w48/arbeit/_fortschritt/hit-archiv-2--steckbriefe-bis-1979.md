@@ -41,3 +41,7 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 ## Nächster Schritt
 - Stichproben (Beatles, Elvis, ABBA ...), dann s5_final.py -> daten/kuenstler-bis-1979.json, JSON prüfen, Bericht
 - patch17/18: Rock ’n’ Roll nicht mehr zerlegt, Städte/Regionen übersetzt, ESC-Hinweis in die Klammer hinter dem Titel, Doppel-Titel gekürzt, späte Neuaufnahmen (>5 J.) nicht als Top-10-Durchbruch
+- FERTIG: s5_final.py -> /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/musik/daten/kuenstler-bis-1979.json (337 Interpreten, JSON mit python3 geprüft, ids eindeutig, keine Wiki-Markup-Reste)
+- Reihenfolge zum Neubauen: s1_interpreten.py, s2_titel.py, s3_fakten.py, s4_baue.py, s5_final.py (s6_pruefe.py = Auffälligkeiten)
+## Offen
+- datum_einstieg überall null (offiziellecharts.de gesperrt); 1950er-Nr.-1-Interpreten ohne Archivtitel nicht enthalten

@@ -18,6 +18,9 @@ for f in sorted(glob.glob(os.path.join(B,'texte','t*.txt'))):
 nn=lambda s: None if s in ('-','',None) else s
 # Acts, deren Wikipedia-Seite eine Person/andere Gruppe beschreibt -> erster Hit nur aus eigenen Daten
 NUR_DATEN={'Masquerade','Fred Sonnenschein und seine Freunde','Adiemus','Baddiel, Skinner & The Lightning Seeds','Technohead','Wamdue Project','Joe Dolce Music Theatre'}
+ERSTER_FIX={'Captain Hollywood Project':'More and More','Pras Michel':'Ghetto Supastar','Lauryn Hill':'Doo Wop','Frank Zappa':'Bobby Brown','Run-D.M.C.':'Walk This Way','Roxette':'The Look','Harold Faltermeyer':'Axel F'}
+HERKUNFT_FIX={'Band Aid':'London, England','Bruce & Bongo':'England (lebten in Deutschland)','Electronica’s':'Niederlande','Gottlieb Wendehals':'Hamburg, Deutschland','Off':'Frankfurt am Main, Deutschland','Okay':'Frankfurt am Main, Deutschland','Tauchen-Prokopetz (DÖF)':'Wien, Österreich','The Catch':'Großbritannien','USA for Africa':'Los Angeles, USA','Ö la Palöma Boys':'Hannover und Freiburg, Deutschland','Werner Wichtig':'Deutschland','Fred Sonnenschein und seine Freunde':'Berlin, Deutschland','Masquerade':'Berlin, Deutschland'}
+EN_DISKO_MAP=J('en_disko_map.json')
 DE_FIX={'Christian Franke':'Christian Franke (Schlagersänger)','Markus':'Markus Mörl','Off':'OFF (Band)','Das Modul':'Das Modul (Band)','Round One':'Round One'}
 # Wer vor 1980 schon (auch mit anderer Band oder im Ausland) Erfolg hatte
 VOR80={'Aerosmith','Al Bano & Romina Power','Ashford & Simpson','Barclay James Harvest','Bill Medley','Billy Joel','Billy Ocean','Bruce Springsteen','Captain Sensible','Cher','Chris Norman','Dire Straits','Dr. Hook','Dusty Springfield','Earth & Fire','Eddy Grant','Electric Light Orchestra','Foreigner','Frank Duval','Frank Zappa','Fred Sonnenschein und seine Freunde','Freddie Mercury','Garland Jeffreys','Gene Pitney','Gibson Brothers','Giorgio Moroder','Goombay Dance Band','Inner Circle','Jermaine Jackson','John Lennon','Kenny Loggins','Kim Carnes','Lionel Richie','Lipps, Inc.','Marianne Faithfull','Masquerade','Matchbox','Michael Jackson','Mike Krüger','Mike Oldfield','Olivia Newton-John','Ottawan','Paul McCartney','Peter Gabriel','Phil Collins','Pink Floyd','Queen','Robert Palmer','Robin Gibb','Roland Kaiser','Sam Cooke','Santana','Scorpions','Secret Service','Status Quo','Stevie Wonder','Styx','Sugarhill Gang','The Police','Tina Turner','Toto','Truck Stop','Wolfgang Petry','Bernie Paul','Hanne Haller','Jona Lewie','Ray Parker Jr.','Village People','Earth & Fire','Van Halen','Evelyn Thomas','Frank Duval','Jürgen von der Lippe','Joachim Witt','Herbert Grönemeyer','Spider Murphy Gang','Torfrock','Erste Allgemeine Verunsicherung','Vangelis','Meat Loaf','Pat Benatar','Shakin’ Stevens','Sting','Peabo Bryson','Ofra Haza','John Farnham','Jennifer Warnes','Diether Krebs','Gibson Brothers','Patti Smith','Saragossa Band','Bernie Paul','Dr. Hook'}
@@ -28,6 +31,7 @@ def norm(s):
     return re.sub(r'[^a-z0-9]','',s)
 def titel_sauber(t):
     t=re.sub(r'["“”]\s*\(.*$','',t or ''); t=re.sub(r'\[[A-Za-z0-9]\]$','',t)
+    t=re.split(r'\s/\s',t)[0]
     return t.strip(' "“”„')
 LAND={'West Germany':'Deutschland','Germany':'Deutschland','East Germany':'DDR','England':'England','Scotland':'Schottland','Wales':'Wales','Northern Ireland':'Nordirland','Ireland':'Irland','United Kingdom':'Großbritannien','UK':'Großbritannien','U.S.':'USA','US':'USA','USA':'USA','United States':'USA','Canada':'Kanada','Sweden':'Schweden','Norway':'Norwegen','Denmark':'Dänemark','Netherlands':'Niederlande','Belgium':'Belgien','France':'Frankreich','Italy':'Italien','Spain':'Spanien','Austria':'Österreich','Switzerland':'Schweiz','Australia':'Australien','Jamaica':'Jamaika','Greece':'Griechenland','Israel':'Israel','Senegal':'Senegal','Cameroon':'Kamerun','Trinidad and Tobago':'Trinidad und Tobago','Puerto Rico':'Puerto Rico','South Korea':'Südkorea','Czechoslovakia':'Tschechoslowakei','Lebanon':'Libanon','Monaco':'Monaco','Guinea':'Guinea','French Guinea':'Guinea','Nigeria':'Nigeria','Finland':'Finnland','Poland':'Polen','Dominica':'Dominica','Martinique':'Martinique','Brazil':'Brasilien'}
 STADT={'Vienna':'Wien','Munich':'München','Cologne':'Köln','Hanover':'Hannover','Nuremberg':'Nürnberg','Gothenburg':'Göteborg','Copenhagen':'Kopenhagen','Rome':'Rom','Milan':'Mailand','Turin':'Turin','Antwerp':'Antwerpen','New York City':'New York','Brussels':'Brüssel','Zürich':'Zürich','Prague':'Prag','West Berlin':'West-Berlin','Frankfurt':'Frankfurt am Main','Frankfurt am Main':'Frankfurt am Main','Bern':'Bern','Lisbon':'Lissabon','Warsaw':'Warschau','Moscow':'Moskau','Athens':'Athen','Kingston':'Kingston','Dublin':'Dublin','Seoul':'Seoul','Oslo':'Oslo','Stockholm':'Stockholm','Hamburg':'Hamburg','Berlin':'Berlin','Paris':'Paris','London':'London'}
@@ -88,21 +92,27 @@ for a in acts:
     if e.get('disko_titel') and en_disko.get(e['disko_titel'].strip(),{}).get('wikitext'): edisk=en_disko[e['disko_titel'].strip()]
     # Kandidaten erster DE-Hit
     K=[]
+    extra=[en_disko[x] for x in EN_DISKO_MAP.get(name,[]) if en_disko.get(x,{}).get('wikitext')]
     if name not in NUR_DATEN:
         for w,q in [(dew,'de'),((ddisk or {}).get('wikitext',''),'de_disko')]:
-            for x in de_charts.alle(w): x['quelle']=q; K.append(x)
-        for w,q in [(enw,'en'),((edisk or {}).get('wikitext',''),'en_disko')]:
-            for (j,ti,p) in ger.singles(w): K.append({'titel':titel_sauber(ti),'jahr':j,'platz':p,'einstieg':None,'quelle':q})
+            for i,x in enumerate(de_charts.alle(w)): x['quelle']=q; x['pos']=i; x['titel']=titel_sauber(x['titel']); K.append(x)
+        for w,q in [(enw,'en'),((edisk or {}).get('wikitext',''),'en_disko')]+[(x['wikitext'],'en_disko') for x in extra]:
+            for i,(j,ti,p) in enumerate(ger.singles(w)): K.append({'titel':titel_sauber(ti),'jahr':j,'platz':p,'einstieg':None,'quelle':q,'pos':i})
     for h in hs:
         if h['land']=='DE' and h['platz']:
             K.append({'titel':h['titel'],'jahr':h['jahr'],'platz':h['platz'],'einstieg':None,'quelle':'daten','nr1_ab':h.get('nr1_ab')})
     K=[k for k in K if k.get('jahr') and k.get('titel') and norm(k['titel'])]
-    if name in NUR_DATEN:
-        pass
+    # Charttabelle/GER-Jahr = oft Erscheinungsjahr: bei gleichem Titel das Chartjahr aus den Archivdaten nehmen
+    dj={norm(h['titel']):h['jahr'] for h in hs if h['land']=='DE'}
+    for k in K:
+        if k['quelle']!='daten' and not k.get('einstieg') and norm(k['titel']) in dj: k['jahr']=dj[norm(k['titel'])]
+    if name in ERSTER_FIX:
+        f=norm(ERSTER_FIX[name]); KK=[k for k in K if norm(k['titel']).startswith(f)]
+        if KK: K=KK
     eh=None
     if K:
         prio={'de':0,'de_disko':0,'daten':1,'en':2,'en_disko':2}
-        K.sort(key=lambda k:(k['jahr'],k.get('einstieg') or '9999',prio[k['quelle']]))
+        K.sort(key=lambda k:(k['jahr'],k.get('einstieg') or '9999',prio[k['quelle']],k.get('pos',0)))
         best=K[0]; nt=norm(best['titel'])
         gleich=[k for k in K if norm(k['titel'])==nt or (len(nt)>5 and (nt in norm(k['titel']) or norm(k['titel']) in nt))]
         de_k=[k for k in gleich if k['quelle'] in ('de','de_disko')]
@@ -128,9 +138,14 @@ for a in acts:
     pd=finde_vorlage(dew,['Personendaten']) if dew else None
     gort=klar(felder(pd).get('geburtsort','')) if pd else ''
     herkunft=dib.get('herkunft') or (gort if gort else None) or herkunft_en(e.get('origin'))
+    herkunft=HERKUNFT_FIX.get(name,herkunft)
     if herkunft: herkunft=re.sub(r'\s+',' ',herkunft).strip(' ,')
     aktiv=jahr1(e.get('years')) or jahr1(dib.get('aktive jahre')) or jahr1(dib.get('gründung'))
     stil=stil_de(dib.get('genre')) or stil_en(e.get('genre',[]))
+    aktiv_geschaetzt=False
+    if not aktiv:
+        js=[x for x in [jahr1(t['erste']), eh['jahr'] if eh else None, hs[0]['jahr'] if hs else None] if x]
+        if js: aktiv=min(js); aktiv_geschaetzt=True
     # Video
     video={'offiziell_url':None,'suchlink':None}
     if eh:
@@ -146,6 +161,8 @@ for a in acts:
     if dv and dv.get('url'): Q.append(dv['url'])
     if ddisk and ddisk.get('url'): Q.append(ddisk['url'])
     if edisk and edisk.get('url'): Q.append(edisk['url'])
+    for x in extra:
+        if x.get('url') and eh and any(k['quelle']=='en_disko' for k in K[:1]): Q.append(x['url'])
     if not Q:
         for h in hs:
             for q in h['quellen'][:2]:
@@ -159,7 +176,7 @@ for a in acts:
     belegt=bool((enw or dew) and eh and eh['beleg']!='Hit-Archiv-Chartdaten') or bool(eh and any(h['sich']=='geprüft' for h in hs if norm(h['titel'])==norm(eh['titel'])) and (enw or dew))
     sich='geprüft' if belegt and herkunft else 'aus_wissen'
     stat['geprueft' if sich=='geprüft' else 'aus_wissen']+=1
-    out.append({'name':name,'art':t['art'],'herkunft':herkunft,'aktiv_seit':aktiv,'vorher':vorher,
+    out.append({'name':name,'art':t['art'],'herkunft':herkunft,'aktiv_seit':aktiv,**({'aktiv_seit_geschaetzt':True} if aktiv_geschaetzt else {}),'vorher':vorher,
         'erster_hit_de':eh,'durchbruch':t['durchbruch'],'stil':stil,'video':video,
         'schon_vor_1980_erfolgreich':vor80,
         'hits_im_archiv':[{'titel':h['titel'],'jahr':h['jahr'],'credit':h['credit']} for h in hs],

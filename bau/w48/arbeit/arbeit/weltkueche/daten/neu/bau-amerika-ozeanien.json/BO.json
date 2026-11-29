@@ -1,0 +1,45 @@
+{
+"land": "Bolivien", "iso2": "BO",
+"referenz": {
+ "name_des_gerichts": "Salteña (saftige Teigtasche)",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt die Salteña als Nationalgericht Boliviens; sie wird im ganzen Land am Vormittag gegessen. Ehrlich zum Streit: Bolivien hat starke Regionalküchen, etwa Cochabamba (Silpancho, vorhanden; Pique macho, jetzt ergänzt).",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Bolivian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bolivian_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Pique macho (scharfes Rindfleisch mit Würstchen auf Pommes)",
+ "original": "Pique macho (pique a lo macho)",
+ "kurz": "Ein großer Berg Pommes frites unter scharf geschmortem Rindfleisch, Würstchen, Zwiebeln, Paprika, Tomate, Ei und Locoto-Chili – zum Teilen gedacht, denn „macho“ ist, wer ihn allein schafft.",
+ "herkunft": "Pique macho stammt aus Cochabamba. Laut englischer Wikipedia hatten Mitte der 1970er-Jahre die Köche Honorato Quiñones Andia und seine Frau Evangelina Rojas Vargas, die aus Torotoro im Departamento Potosí stammten, in ihrem Lokal in Cochabamba die Idee, würziges Fleisch mit scharfer Soße auf Pommes zu servieren. Der Name wird mit der Schärfe und der riesigen Portion erklärt; die Geschichte, dass nur ein „Macho“ den Teller allein schafft, ist eine Stadtlegende.",
+ "urrezept": "Rindfleischstreifen und Würstchen werden mit Zwiebel, Paprika, Tomate und Locoto-Chili scharf angebraten und mit Bier oder Brühe geschmort, dann über Pommes frites gehäuft und mit hart gekochten Eiern belegt.",
+ "heute": "In Lokalen in Cochabamba und ganz Bolivien als Platte für zwei oder mehr, oft mit Senf, Mayonnaise und Ketchup; zum Bier.",
+ "echt_tipps": ["Locoto (Rocoto) gibt die typische fruchtige Schärfe – Kerne entfernen, wenn es milder sein soll", "Fleisch in kleinen Portionen sehr heiß anbraten", "Pommes frisch und knusprig – sie saugen die Soße auf", "Eier und Locoto-Streifen erst zum Schluss obenauf"],
+ "bv": ["Cochabamba|Stadt im Tal Boliviens, aus der das Gericht stammt."],
+ "z": ["600|g|Rinderhüfte, in Streifen", "4|Stk|Wiener Würstchen, in Scheiben", "2|Stk|Zwiebeln, in Spalten", "1|Stk|grüne Paprika, in Streifen", "2|Stk|Tomaten, in Spalten", "1|Stk|Locoto- oder Rocoto-Chili, in Streifen", "3|Zehen|Knoblauch", "1|TL|Kreuzkümmel", "1|TL|Paprikapulver", "2|EL|Sojasauce", "150|ml|helles Bier oder Brühe", "1|TL|Salz", "3|EL|Öl", "1|kg|Kartoffeln für Pommes", "3|Stk|Eier, hart gekocht"],
+ "portionen": 4,
+ "schritte": ["Kartoffeln in Stäbchen schneiden und zu knusprigen Pommes frittieren oder im Ofen backen.", "Fleisch mit Knoblauch, Kreuzkümmel, Paprika, Sojasauce und Salz mischen und in heißem Öl portionsweise scharf anbraten.", "Würstchen zugeben und kurz mitbraten.", "Zwiebeln, Paprika und die Hälfte des Chilis zugeben, mit Bier ablöschen und 5 Minuten schmoren.", "Tomatenspalten unterheben und nur erwärmen.", "Pommes auf einer großen Platte verteilen, Fleisch mit Soße darübergeben, mit Eierscheiben und restlichem Chili belegen und sofort servieren."],
+ "zeit_min": 50, "schwierigkeit": "leicht",
+ "q": ["Pique macho – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Pique_macho", "Bolivian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bolivian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Boliviens kaum bekannt."
+},
+{
+ "name": "Sopa de maní (Erdnusssuppe)",
+ "original": "Sopa de maní",
+ "kurz": "Eine cremige Suppe aus gemahlenen rohen Erdnüssen mit Rindfleisch, Gemüse und Makkaroni, obenauf knusprige Pommes und Petersilie – eine der beliebtesten Suppen Boliviens, vor allem in Cochabamba.",
+ "herkunft": "Erdnüsse stammen aus Südamerika und wurden im Gebiet des heutigen Bolivien und Paraguay schon in vorspanischer Zeit angebaut. Die Sopa de maní ist in Bolivien weit verbreitet und wird besonders mit Cochabamba verbunden. Typisch ist, dass die Erdnüsse roh gemahlen in die Brühe kommen und die Suppe binden; obenauf liegen Pommes frites. Ein Entstehungsdatum ist nicht bekannt.",
+ "urrezept": "Rohe, geschälte Erdnüsse werden mit Wasser fein gemahlen und in einer Fleischbrühe mit Gemüse, Kartoffeln und Nudeln oder Reis gekocht.",
+ "heute": "Als Vorsuppe zum Mittagessen in Familien und Lokalen; mit Llajua, der bolivianischen Tomaten-Chili-Soße.",
+ "echt_tipps": ["Rohe, ungesalzene Erdnüsse nehmen – geröstete schmecken anders", "Erdnüsse mit Wasser sehr fein mixen und durch ein Sieb gießen", "Unter Rühren kochen, die Suppe setzt leicht an", "Pommes erst beim Servieren obenauf"],
+ "bv": [],
+ "z": ["600|g|Rinderbeinscheibe oder Rippe mit Knochen", "2|l|Wasser", "150|g|rohe, geschälte Erdnüsse", "500|ml|Wasser für die Erdnüsse", "1|Stk|Zwiebel", "2|Stk|Möhren", "1|Stk|grüne Paprika", "150|g|Erbsen", "2|Stk|Kartoffeln, gewürfelt", "80|g|kurze Makkaroni", "1|TL|Kreuzkümmel", "1|TL|getrockneter Oregano", "2|TL|Salz", "300|g|Kartoffeln für Pommes", "0.5|Bund|Petersilie"],
+ "portionen": 6,
+ "schritte": ["Fleisch mit 2 l Wasser und Salz 1 Stunde köcheln, abschäumen.", "Erdnüsse mit 500 ml Wasser sehr fein mixen und durch ein Sieb in die Brühe gießen.", "Zwiebel, Möhren und Paprika würfeln und mit Kreuzkümmel und Oregano zugeben; 15 Minuten unter Rühren köcheln.", "Kartoffelwürfel, Erbsen und Makkaroni zugeben und 15 Minuten weiterköcheln, bis alles gar ist.", "Inzwischen dünne Pommes frittieren.", "Suppe in Teller füllen, mit Pommes und gehackter Petersilie bestreuen."],
+ "zeit_min": 100, "schwierigkeit": "leicht",
+ "q": ["Bolivian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bolivian_cuisine", "Peanut – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Peanut"],
+ "wb": false, "wbg": "Außerhalb Boliviens kaum bekannt."
+}
+]
+}
