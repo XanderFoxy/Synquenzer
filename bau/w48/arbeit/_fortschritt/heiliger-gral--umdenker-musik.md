@@ -15,3 +15,11 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - Auto-Tune: Hildebrand, Exxon-Seismik, Autokorrelation, Believe 19.10.1998 (NPR, RBMA, MusicRadar)
 - TR-808: ~12.000 St., 1980–82/83, gebraucht <100 $, Planet Rock (Wikipedia, Smithsonian, Roland)
 - MPC60: 1988, 4x4-Pads aus Linn MidiStudio, 5000 $, Swing; Grid-Standard (SoS, Wikipedia, MusicRadar)
+- Minimoog: 1970 (AES Okt 1970), vorverdrahtet statt Patchkabel, Hemsath/Scott/Hunt, bis 1981; Reissue 2016, 2022 (musictech, magneticmag)
+- Walkman TPS-L2: 1.7.1979, Pressman ohne Aufnahme, 2 Buchsen Hotline, Juli 3000 St., 1,5 Mio erstes Modell (mentalfloss, IEEE Spectrum, Wikipedia)
+- Bose: Flug 1978, Aviation Headset 1989, QC1 2000, QC15 2009 (bose pressroom, boseaviation, Wikipedia)
+- Sonos ZP100 Jan 2005 499 $, SonosNet Mesh, Handcontroller CR100, Gruendung Aug 2002 (soundandvision, smallnetbuilder, sonos how-it-started)
+- Dirac Live: Mixed-Phase, Impulsantwort statt nur Betrag (dirac.com, audioholics, mixonline)
+- Stems KI: MAL (Get Back 2021), Now and Then 02.11.2023 (MusicRadar, NPR, TechCrunch)
+- OP-Z: kein Display, App, 569 EUR Launch; (MusicRadar, SoS, Engadget)
+- Kemper 2011 Profiling vs Line 6 POD 1998 Modeling (Thomann online expert, Guitar World MK2 review); Nachfolger Quad Cortex, Tonex
