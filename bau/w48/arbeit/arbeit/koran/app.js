@@ -856,7 +856,7 @@
       <div class="bk"${RTL()}><b style="font-size:17px">${T('Ansicht', 'إعدادات العرض')}</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
       <div class="einstellungen"${RTL()}>
         ${sch('ar', T('Arabischer Text', 'النص العربي'), T('Tanzil, unverändert, von rechts nach links', 'من مشروع تنزيل، دون أي تغيير'))}
-        ${sch('uth', T('Mushaf-Schrift (Rasm ʿUthmānī)', 'الرسم العثماني (خط المصحف)'), T('wie im gedruckten Koran, Versende-Zeichen ۝ mit arabischen Ziffern – noch ohne Pausenzeichen', 'كما في المصحف المطبوع، بعلامة نهاية الآية ۝ – بدون علامات الوقف حاليًا'))}
+        ${sch('uth', T('Mushaf-Schrift (Rasm ʿUthmānī)', 'الرسم العثماني (خط المصحف)'), T('wie im gedruckten Koran: Versnummer im Ring, arabische Ziffern – noch ohne Pausenzeichen', 'كما في المصحف المطبوع، برقم الآية داخل الزخرفة – بدون علامات الوقف حاليًا'))}
         ${sch('mk', T('Juzʾ, Ḥizb und Seiten im Text', 'الأجزاء والأحزاب والصفحات في النص'), T('Seiten nach dem Medina-Mushaf (604)', 'أرقام الصفحات حسب مصحف المدينة (٦٠٤)'), !ortZeigen())}
         ${sch('en', T('Englisch (Pickthall 1930)', 'الإنجليزية (بكثال ١٩٣٠)'), T('gemeinfreie Übersetzung zum Vergleich', 'ترجمة إنجليزية للمقارنة'))}
         ${sch('no', T('Notizen an den Versen', 'التعليقات عند الآيات'), T('farbige Punkte und Karten', 'نقاط ملونة وبطاقات – بالألمانية'))}
@@ -1265,13 +1265,13 @@
       </ul>
       <h3 id="arabisch">Arabischer Text und Orientierung</h3>
       <ul>
-        <li><b>Zwei Schalter</b> (Ansicht einstellen): „Mushaf-Schrift“ zeigt den Text wie im gedruckten Koran mit Versende-Zeichen ۝ und arabischen Ziffern; „العربية“ (oben im Kopf) stellt die Bedienung auf Arabisch von rechts nach links um. Übersetzung, Notizen und Themen bleiben deutsch.</li>
+        <li><b>Zwei Schalter</b> (Ansicht einstellen): „Mushaf-Schrift“ zeigt den Text wie im gedruckten Koran mit dem runden Versende-Zeichen und arabischen Ziffern; „العربية“ (oben im Kopf) stellt die Bedienung auf Arabisch von rechts nach links um. Übersetzung, Notizen und Themen bleiben deutsch.</li>
         <li><b>Zählung:</b> kufisch, Lesart Ḥafṣ ʿan ʿĀṣim, 6236 Verse – wie die Kairoer Ausgabe von 1924 und der Medina-Mushaf. Das ist der ägyptische Standard. Ältere europäische Ausgaben nach Flügel (1834) zählen anders.</li>
         <li><b>Juzʾ (1–30), Ḥizb (1–60) und Viertel (Rubʿ):</b> Grenzen nach den Tanzil-Daten wie im Medina-Mushaf. In ägyptischen Drucken sind sie in der Regel gleich – einzeln geprüft ist das nicht.</li>
         <li><b>Seiten:</b> nur nach dem Medina-Mushaf (604 Seiten). Ägyptische Drucke wie der verbreitete Šamarlī-Druck sind anders umbrochen; dafür gibt es keine freie Zuordnung, darum zeigt die App keine ägyptischen Seitenzahlen.</li>
         <li><b>Springen:</b> Suche und Sprungfeld verstehen „2:255“, „٢:٢٥٥“, „البقرة ٢٥٥“, „جزء عم“, „Juzʾ 30“, „صفحة ٤٢“ und „Seite 42“. Kurzer Link zum Teilen: <a href="#2:255">…/koran/#2:255</a>.</li>
         <li><b>Mekka oder Medina:</b> Die App folgt der Forschung. Wo der Medina-Mushaf anders einordnet (Sure 55: dort medinensisch, in der Forschung meist mekkanisch), steht „umstritten“.</li>
-        <li><b>Noch offen:</b> Die Mushaf-Schrift hat noch keine Pausenzeichen (ۚ ۖ ۗ …); nur die Tanzil-Fassung ohne sie ließ sich unverändert übernehmen.</li>
+        <li><b>Noch offen:</b> Die Mushaf-Schrift hat noch keine Pausenzeichen (Waqf-Zeichen); nur die Tanzil-Fassung ohne sie ließ sich unverändert übernehmen.</li>
       </ul>
       <h3>Quellen und Lizenzen</h3>
       <p class="lizenz">Arabischer Text: Tanzil Quran Text, Copyright (C) 2007-2021 Tanzil Project, CC BY 3.0, <a href="https://tanzil.net" target="_blank" rel="noopener noreferrer">https://tanzil.net</a> – unverändert.</p>

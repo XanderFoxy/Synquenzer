@@ -10,6 +10,7 @@ Bausteine (Zwischenstände): /…/scratchpad/arbeit/musik/weihnachten-welt-baust
 
 - laender-1.json fertig (11: DE AT CH GB IE FR IT ES NL PT DK), laender-2.json fertig (9: SE NO FI IS PL CZ RU UA GR) – in arbeit/musik/weihnachten-welt-bausteine/
 - URL-Prüfung per curl (Wikipedia-Seiten 200) in urlcheck.txt/urls2.txt/urls3.txt; es.wikipedia, argentina.travel, evangelisch.de per Fetch nicht erreichbar
+- laender-3.json fertig (14: US CA MX VE CO BR AR ET EG PH JP KR IN AU) → zusammen 34 Länder
 
 ## Nächster Schritt
-- laender-3.json (US CA MX VE CO BR AR ET EG PH JP KR IN AU), dann dazu.json, dann zusammenführen + python3-Prüfung
+- dazu.json (was_dazugehoert), dann Kanonische URLs prüfen (manche Christmas_in_X leiten auf Observance_of_Christmas_by_country um), Markennamen aus Texten (Coca-Cola → nur_intern), zusammenführen + python3-Prüfung
