@@ -17,3 +17,8 @@ Nächster Schritt: LilyPond-relative-Leser + Klavier-Bauskript schreiben
 - Melodie-Quellen (LilyPond in Wikipedia) -> roh-wiki/_scores.txt, _scores2.txt
 - Auswahl 12 (+evtl. Jingle Bells): stille-nacht, o-tannenbaum, o-du-froehliche, leise-rieselt, alle-jahre-wieder, ihr-kinderlein-kommet, kling-gloeckchen, lasst-uns-froh, morgen-kommt-der-weihnachtsmann, joy-to-the-world, o-come-all-ye-faithful, hark-the-herald
 Nächster Schritt: werkzeug/ly_lesen.py (relative-Leser) + klavier_bau.py
+## Stand 3
+- werkzeug/ly_lesen.py fertig (relative-Leser, Transposition, Silben)
+- Fakt: Eduard Ebel 1839–1905 (de-wiki), NICHT †1929 -> Text gemeinfrei seit 1976; Melodie Urheber unbelegt. Originaltext: "still und starr liegt der See".
+- Entscheidungen: Lyrics je Note explizit mit "_" fuer Melisma; LH-Muster Grundton+Akkord, Stimmfuehrung automatisch (3 Toene, 7er ohne Quinte)
+Nächster Schritt: werkzeug/klavier_bau.py + lieder_klavier.py (Liederdaten) schreiben

@@ -1,0 +1,164 @@
+{
+ "land": "Belgien",
+ "iso2": "BE",
+ "referenz": {
+  "name_des_gerichts": "Muscheln mit Pommes frites (Moules-frites)",
+  "schon_vorhanden": true,
+  "warum": "Wikipedia nennt als belgisches Nationalgericht die Frites, besonders mit Muscheln oder Steak; Moules-frites gilt allgemein als das inoffizielle Nationalgericht und ist das bekannteste Gericht, das man in Belgien bestellt. Daneben werden Carbonade flamande (Stoofvlees), Waterzooi und Waffeln genannt. Ehrlich: Ob die Pommes frites in Belgien oder Frankreich erfunden wurden, ist nicht geklärt.",
+  "quelle": [
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt Belgium", "url": "https://en.wikipedia.org/wiki/National_dish"},
+   {"titel": "Moules-frites – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Moules-frites"}
+  ]
+ },
+ "korrekturen": [
+  {
+   "gericht": "Flämischer Bierschmortopf",
+   "feld": "kurz",
+   "alt": "Rindfleisch, stundenlang in dunklem Bier geschmort, bis es zerfällt – süß-säuerlich, tief und wärmend.",
+   "neu": "… wärmend. International meist unter dem französischen Namen Carbonade flamande bekannt.",
+   "grund": "Der deutsche Name ist eine Umschreibung; damit man das Gericht in Speisekarten und Kochbüchern wiederfindet, gehört der international übliche Name als Beinote in den Kurztext.",
+   "quelle": "https://en.wikipedia.org/wiki/Carbonade_flamande"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Lütticher Waffeln",
+   "original": "Gaufre de Liège / Luikse wafel",
+   "kurz": "Schwere, buttrige Hefewaffeln mit Hagelzucker, der im Eisen karamellisiert – außen knackig, innen weich, warm aus der Hand gegessen. Die luftigere Brüsseler Waffel ist im Ausland als „Belgian waffle“ bekannt.",
+   "herkunft": "Belgien kennt mehrere Waffelarten, vor allem die Lütticher und die Brüsseler Waffel. Die Lütticher stammt aus der Wallonie und wird aus einem schweren, briocheartigen Hefeteig mit Perlzucker gebacken; laut Belgiens Tourismusbehörde soll sie im 18. Jahrhundert der Koch des Fürstbischofs von Lüttich erfunden haben – belegt ist das nicht. Die leichtere, rechteckige Brüsseler Waffel aus flüssigem Teig wurde auf der Weltausstellung 1958 in Brüssel gezeigt und auf den Weltausstellungen 1962 in Seattle und 1964 in New York in den USA bekannt; dort taufte Maurice Vermersch sie „Bel-Gem Waffle“, weil viele Amerikaner Brüssel nicht als belgische Hauptstadt kannten.",
+   "urrezept": "Hefeteig aus Mehl, Milch, Eiern und viel Butter, mit grobem Perlzucker verknetet, in Portionen im gusseisernen Waffeleisen gebacken, bis der Zucker karamellisiert.",
+   "heute": "An Straßenständen in ganz Belgien, traditionell pur gegessen. Brüsseler Waffeln gibt es mit Puderzucker, Sahne, Erdbeeren oder Schokolade, vor allem in Cafés.",
+   "echt_tipps": [
+    "Perlzucker (Hagelzucker) erst nach dem Gehen unterkneten, damit er nicht schmilzt",
+    "Waffeleisen mit tiefen Mulden nehmen und bei mittlerer Hitze backen – der Zucker verbrennt sonst",
+    "Lütticher Waffeln pur essen; Toppings gehören zur Brüsseler Waffel",
+    "Eisen nach dem Backen sofort heiß auswischen, bevor der Karamell hart wird"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Brüsseler Waffel", "was": "Leichter, flüssiger Teig mit Eischnee, große rechteckige Waffel mit tiefen Fächern – das Vorbild der „Belgian waffle“ in den USA."}
+   ],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 150, "einheit": "ml", "zutat": "lauwarme Milch"},
+    {"menge": 20, "einheit": "g", "zutat": "frische Hefe (oder 7 g Trockenhefe)"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Eier"},
+    {"menge": 250, "einheit": "g", "zutat": "weiche Butter"},
+    {"menge": 30, "einheit": "g", "zutat": "Zucker"},
+    {"menge": 1, "einheit": "Pck", "zutat": "Vanillezucker"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
+    {"menge": 250, "einheit": "g", "zutat": "Perlzucker (Hagelzucker)"}
+   ],
+   "portionen": 14,
+   "schritte": [
+    "Hefe in der Milch auflösen. Mit Mehl, Eiern, Zucker, Vanillezucker und Salz 5 Minuten verkneten.",
+    "Butter in Stücken nach und nach einarbeiten und weitere 5–8 Minuten kneten, bis der Teig glänzt und sich vom Schüsselrand löst. Zugedeckt 60 Minuten gehen lassen.",
+    "Perlzucker kurz unterkneten. Teig in 14 Stücke von etwa 90 g teilen, zu Kugeln formen und 15 Minuten ruhen lassen.",
+    "Waffeleisen auf mittlere Hitze vorheizen. Je eine Kugel hineinlegen, Deckel schließen und 3–4 Minuten backen, bis die Waffel goldbraun und karamellisiert ist.",
+    "Auf einem Gitter kurz abkühlen lassen und warm essen."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Liège waffle – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_waffle"},
+    {"titel": "Belgian waffle – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Belgian_waffle"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Belgische Waffeln sind unter diesem Namen weltweit bekannt und auf mehreren Kontinenten in Cafés und an Ständen verbreitet."
+  },
+  {
+   "name": "Genter Waterzooi",
+   "original": "Gentse waterzooi (Kippenwaterzooi)",
+   "kurz": "Huhn und Gemüse in einer samtigen Brühe, mit Sahne und Eigelb gebunden – halb Suppe, halb Eintopf, aus Gent.",
+   "herkunft": "Waterzooi stammt aus Flandern und wird nach der Stadt Gent oft „Gentse waterzooi“ genannt. Ursprünglich wurde er meist mit Fisch aus Fluss oder Meer gekocht; heute ist die Variante mit Huhn (Kippenwaterzooi) verbreiteter – als häufigste Erklärung gilt, dass die Fische aus den verschmutzten Flüssen um Gent verschwanden. Der zweite Teil des Namens geht auf mittelniederländische Wörter für Sieden zurück. Alle Varianten haben eine mit Eigelb und Sahne gebundene Gemüsebrühe gemeinsam.",
+   "urrezept": "Süßwasserfisch mit Wurzelgemüse und Kräutern in Wasser gegart, die Brühe mit Eigelb und Sahne gebunden und mit Brot gegessen.",
+   "heute": "Meist mit Huhn, Lauch, Karotten, Sellerie und Kartoffeln; in Restaurants auch mit Fisch und Meeresfrüchten. Dazu Brot oder Salzkartoffeln.",
+   "echt_tipps": [
+    "Gemüse in feine Streifen schneiden, damit es weich, aber bissfest bleibt",
+    "Die Bindung aus Eigelb und Sahne nicht mehr kochen lassen, sonst gerinnt sie",
+    "Viel frische Petersilie zum Schluss",
+    "In tiefen Tellern als Hauptgericht servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 1, "einheit": "Stk", "zutat": "Suppenhuhn oder 1,2 kg Hähnchenschenkel und -brust"},
+    {"menge": 1.5, "einheit": "l", "zutat": "Wasser oder Hühnerbrühe"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Lauchstangen"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Karotten"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Stangen Staudensellerie"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 400, "einheit": "g", "zutat": "festkochende Kartoffeln"},
+    {"menge": 30, "einheit": "g", "zutat": "Butter"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Lorbeerblätter"},
+    {"menge": 3, "einheit": "Stk", "zutat": "Zweige Thymian"},
+    {"menge": 200, "einheit": "ml", "zutat": "Sahne"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Eigelb"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"},
+    {"menge": 3, "einheit": "EL", "zutat": "gehackte Petersilie"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Huhn mit Lorbeer, Thymian und Salz in Wasser oder Brühe aufkochen, abschäumen und bei kleiner Hitze 45–60 Minuten garen.",
+    "Huhn herausnehmen, Haut und Knochen entfernen, Fleisch in Stücke zupfen. Brühe durch ein Sieb gießen.",
+    "Lauch, Karotten, Sellerie und Zwiebel in feine Streifen schneiden und in der Butter 5 Minuten andünsten, ohne zu bräunen.",
+    "Mit der Brühe aufgießen, gewürfelte Kartoffeln zugeben und 15 Minuten köcheln, bis alles weich ist.",
+    "Sahne mit Eigelb verquirlen. Topf vom Herd nehmen, eine Kelle Brühe in die Sahne rühren, dann alles in den Topf geben und unter Rühren binden, nicht mehr kochen.",
+    "Hühnerfleisch darin erwärmen, mit Salz und Pfeffer abschmecken und mit viel Petersilie servieren."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Waterzooi – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Waterzooi"},
+    {"titel": "National dish – Wikipedia (englisch), Abschnitt Belgium", "url": "https://en.wikipedia.org/wiki/National_dish"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Belgischer Klassiker, international vor allem in belgischen Restaurants zu finden."
+  },
+  {
+   "name": "Chicorée mit Schinken überbacken",
+   "original": "Chicons au gratin / Witloof met ham en kaassaus",
+   "kurz": "Zarte Chicorée-Stauden in Kochschinken gewickelt und unter Käse-Béchamel goldbraun überbacken – Belgiens Wintergericht aus dem „weißen Gold“.",
+   "herkunft": "Chicorée (niederländisch witloof, in Wallonien chicon) wurde in den 1850er-Jahren in Belgien entwickelt und heißt dort „weißes Gold“. Wie, erzählen zwei Geschichten: Ein Bauer namens Jan Lammers habe nach dem Militärdienst gekeimte Zichorienwurzeln im Keller gefunden; nach einer anderen Version war es der Obergärtner des Brüsseler Botanischen Gartens – beide sind nicht sicher belegt. 2021 nahm Brüssel den Chicorée in sein Verzeichnis des immateriellen Kulturerbes auf. Der Gratin mit Schinken und Käsesoße ist das bekannteste Hausgericht damit.",
+   "urrezept": "Chicorée gedünstet, in Kochschinken gewickelt, mit Béchamel- oder Mornaysoße übergossen und mit Käse im Ofen überbacken.",
+   "heute": "Mit Kartoffelpüree oder Salzkartoffeln als Hauptgericht; im Winter in fast jeder belgischen Familie. Roh isst man Chicorée als Salat.",
+   "echt_tipps": [
+    "Den bitteren Strunk keilförmig herausschneiden",
+    "Chicorée nach dem Dünsten sehr gut ausdrücken, sonst wird die Soße wässrig",
+    "Eine Prise Zucker beim Dünsten mildert die Bitterkeit",
+    "Kräftigen Käse wie Gruyère oder alten Gouda nehmen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 8, "einheit": "Stk", "zutat": "Chicorée-Stauden"},
+    {"menge": 1, "einheit": "TL", "zutat": "Zucker"},
+    {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft"},
+    {"menge": 8, "einheit": "Stk", "zutat": "Scheiben Kochschinken"},
+    {"menge": 40, "einheit": "g", "zutat": "Butter"},
+    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 500, "einheit": "ml", "zutat": "Milch"},
+    {"menge": 150, "einheit": "g", "zutat": "geriebener Käse (Gruyère oder alter Gouda)"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Chicorée putzen und den bitteren Strunk keilförmig herausschneiden. Mit Zucker, Zitronensaft, einer Prise Salz und wenig Wasser zugedeckt 15 Minuten dünsten.",
+    "Gut abtropfen lassen, in einem Sieb ausdrücken und etwas abkühlen lassen. Ofen auf 200 °C vorheizen.",
+    "Für die Soße Butter schmelzen, Mehl einrühren und kurz anschwitzen. Milch nach und nach einrühren und 5 Minuten köcheln. Zwei Drittel des Käses unterrühren, mit Salz, Pfeffer und Muskat abschmecken.",
+    "Jede Staude in eine Scheibe Schinken wickeln und nebeneinander in eine gefettete Auflaufform legen.",
+    "Mit der Soße übergießen, restlichen Käse darüberstreuen und 20–25 Minuten goldbraun überbacken. Mit Kartoffelpüree servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Belgian endive – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Belgian_endive"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Chicorée ist weltweit bekannt, der Gratin als Gericht vor allem in Belgien, Nordfrankreich und den Niederlanden."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Muscheln mit Pommes frites (Moules-frites)", "grund": "Als Brasserie-Klassiker unter dem französischen Namen auf mehreren Kontinenten verbreitet; die Frites selbst sind weltweit bekannt."}
+ ]
+}
