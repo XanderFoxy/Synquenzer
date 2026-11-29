@@ -25,7 +25,9 @@ Arbeitsordner: scratchpad/arbeit/foto/  · Tests: scratchpad/bw-test/masken/
       auswahl.js verfeinereKante: Führungs-Statistik-Cache (WeakMap) → 2. Aufruf 160 statt 400 ms
 - [x] regler.js lokalParams (menge/temp/schärfe−), auswahl.js baueMaske v2→masken.baueAusRezept, wk-rechnen masken-kontext/-klassen/-bauen/-referenz/-verfeinern; modi.js export pinselFlaeche
 - [x] maskenui.js geschrieben (Warteschlange, Ziehen=1 Undo, teure Teile persistiert), app.js Reiter 'auswahl' → Titel Masken + maskenui; bauFehlendeMasken löscht maskenInArbeit nach Erfolg
-- [ ] CSS (index.html: .mk-kacheln/.mk-kachel/.mk-teil/.mk-modus/.mk-vorlagen/.mk-mini/.mk-was)
+- [x] CSS index.html (.mk-*)
+- [x] UI-Test bw-test/masken/masken-ui-test.js (+testbild-png.mjs → masken-test.png, masken-test-daten.json): 428x926 ALLES OK
+      (Haut per Tipp 0,83 s Software-GL, Treffer 0,981/Fehlgriff 0,0007; Himmel 0,998/0; Toleranz, Minus+Kreis, Schnitt, Umkehren, Undo-Neubau, Farbe, Pinsel)
 - [ ] Version 0.9.0, sw.js v12, README
 - [ ] Playwright 428x926 / 926x428 / 760x1000 (Modell-Attrappe für klassen)
-Nächster Schritt: CSS, dann Playwright-Test bw-test/masken/masken-ui-test.js
+Nächster Schritt: Bilder ansehen (bw-test/masken/ui09), quer + 760x1000, alte Proben (oberflaeche-test, labor-test, kunst-ui-test), dann Version/sw/README
