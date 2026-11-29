@@ -42,7 +42,7 @@ add(id="r-zimtsterne", name="Zimtsterne", land="Deutschland (Schwaben)", kategor
   "Die Sterne mit der Glasur bestreichen und etwa 30 Minuten antrocknen lassen.",
   "Bei 150 °C Ober-/Unterhitze 10–12 Minuten backen. Die Glasur soll weiß bleiben; innen bleiben die Sterne weich."],
  zeit_min=75, schwierigkeit="mittel",
- herkunft="Zimtsterne stammen aus Schwaben und gehören zu den bekanntesten deutschen Weihnachtsplätzchen. Nach den deutschen Leitsätzen für Feine Backwaren enthalten sie mindestens 25 % Mandeln und höchstens 10 % Mehl – unser Rezept kommt ganz ohne Mehl aus.",
+ herkunft="Zimtsterne stammen aus Schwaben und gehören zu den bekanntesten deutschen Weihnachtsplätzchen. Laut gängiger Definition enthalten sie mindestens 25 % Mandeln und höchstens 10 % Mehl – unser Rezept kommt ganz ohne Mehl aus.",
  quellen=[WP+"Zimtstern"])
 
 add(id="r-spekulatius", name="Spekulatius", land="Niederlande / Belgien / Rheinland", kategorie="plaetzchen",

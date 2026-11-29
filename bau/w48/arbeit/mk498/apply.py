@@ -37,6 +37,9 @@ rep("if(PL.ui){for(const id in PL.ui.knob)paintKnob(id);leds();paintOrig();wiaPa
 # 4 quer: Tastatur und Raeder unter dem Koerper frei
 rep("if(!(ED.tab==='spiel'&&q)){if(EL.app.classList.contains('mkqkb'))",
     "if(!((ED.tab==='spiel'||ED.tab==='orig')&&q)){if(EL.app.classList.contains('mkqkb'))")
+# 4b Reiter muessen passen: in ORIGINAL weicht bei Platzmangel die Karte der Platte (◀ Karte ▶)
+rep("if(!q){tabs.appendChild(nav);return false;}", "if(!q){tabs.appendChild(nav);oNavFit(tabs,tabs,nav);return false;}")
+rep("hd.classList.toggle('nar',sh.getBoundingClientRect().width<800);\nreturn true;", "hd.classList.toggle('nar',sh.getBoundingClientRect().width<800);oNavFit(hd,tabs,nav);\nreturn true;")
 # 5 Tempo-LED, Eingangs-LEDs, Raeder in der Anzeige
 rep("setLed('arp.led',led?'on':'');", "setLed('arp.led',led?'on':'');if(OG.ui)oTempo(led);")
 rep("function paintEin(m){\nif(P.xv&&P.xv.bands&&m&&m.b)bandsLive(m.b);",

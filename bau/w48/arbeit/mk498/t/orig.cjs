@@ -28,7 +28,7 @@ const popPick=async sel=>{for(let k=0;k<10;k++){const r=await box(sel);if(r){awa
 // Reiter ORIGINAL per Touch
 await tapSel('#synthSheet .sh-tabs .tab[data-tab="orig"]');await sleep(900);
 let X=await I();ok(X&&X.orig&&X.orig.mode,'Reiter ORIGINAL offen: '+(X&&X.fmt)+' · Skala '+(X&&X.orig&&X.orig.s.toFixed(3)));
-const tabs=await p.evaluate(()=>[...document.querySelectorAll('#synthSheet .sh-tabs .tab')].map(b=>({t:b.textContent,w:b.getBoundingClientRect().width,h:b.getBoundingClientRect().height,o:b.scrollWidth>b.clientWidth+.5})));
+const tabs=await p.evaluate(()=>[...document.querySelectorAll('#synthSheet .sh-tabs .tab')].map(b=>({t:b.textContent,w:b.getBoundingClientRect().width,h:b.getBoundingClientRect().height,o:b.scrollWidth>b.clientWidth+.5||b.getBoundingClientRect().right>window.innerWidth+.5})));
 ok(tabs.length===4&&tabs.every(t=>!t.o)&&tabs.every(t=>t.h>=44),'Reiter '+tabs.map(t=>t.t+' '+Math.round(t.w)+'×'+Math.round(t.h)+(t.o?' ÜBERLAUF':'')).join(' · '));
 const hdr=await p.evaluate(()=>{const o=[];for(const e of document.querySelectorAll('#synthSheet .mkqh > *, #synthSheet .sh-r1 > *, #synthSheet .sh-r2 > *')){const r=e.getBoundingClientRect();if(r.width>0&&e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).overflow!=='hidden')o.push(e.className+' '+e.scrollWidth+'>'+e.clientWidth);}return o;});
 ok(hdr.length===0,'Kopfzeile ohne Überlauf'+(hdr.length?': '+hdr.join(' | '):''));

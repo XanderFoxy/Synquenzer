@@ -415,6 +415,10 @@ lcdShow('TIMBRE',OG.sync?'beide: jeder Regler stellt T1 und T2 gleich (Anzeige z
 }
 function oSoloSet(t){OG.solo=t;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:t|0});}catch(e){logErr(e);}lcdShow('TIMBRE SOLO',t?'nur Timbre '+t+' klingt · TIMBRE = Solo aus':'aus · beide Timbres klingen');haptic('tick');renderSoon();}
 function oSoloOff(){if(!OG.solo)return;OG.solo=0;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:0});}catch(e){}}
+function oNavFit(box,tabs,nav){
+if(ED.tab!=='orig'||!box||!tabs||!nav)return;
+try{const br=box.getBoundingClientRect(),over=()=>[...tabs.querySelectorAll('.tab')].some(t=>t.scrollWidth>t.clientWidth+.5||t.getBoundingClientRect().right>br.right+.5);if(over())nav.style.display='none';}catch(e){}
+}
 function oRebuild(){if(P.pg&&P.pg.isConnected&&P.tab==='orig')build(P.pg,P.i);}
 // Anzeige
 function oDispTxt(t,ms){OG.disp=t;clearTimeout(OG.dispT);OG.dispT=setTimeout(()=>{OG.disp=null;renderSoon();},ms||1000);const n=OG.ui&&OG.ui.n.disp;if(n)segPaint(n,t);}
@@ -461,7 +465,7 @@ if(n.arp)oLed(n.arp,a.on?'on':'');
 const o=((S.tracks[P.i]&&S.tracks[P.i].kbOct)||4)-4;
 if(n.okd)oLed(n.okd,o<0?'on':'');if(n.oku)oLed(n.oku,o>0?'on':'');
 if(n.tim){const Ls=n.tim._ls||(n.tim._ls=n.tim.querySelectorAll('.led'));const t2=P.tim===2&&dualOn();
-oLedN(Ls[0],vc?(holdOn()?'gn':''):OG.solo===1?'on bl':OG.sync||!t2?'on':'');oLedN(Ls[1],vc?'':OG.solo===2?'on bl':OG.sync||t2?'on':'');}
+const sy=OG.sync&&dualOn();oLedN(Ls[0],vc?(holdOn()?'gn':''):OG.solo===1?'on bl':sy||!t2?'on':'');oLedN(Ls[1],vc?'':OG.solo===2?'on bl':sy||t2?'on':'');}
 for(let k=1;k<=8;k++){const b=n['n'+k];if(!b)continue;let st='';
 if(sm){st=k>a.last?'':(a.steps>>(k-1))&1?'on':'amb';}else if(!OG.shift&&oLit(k))st='on';
 oLed(b,st);

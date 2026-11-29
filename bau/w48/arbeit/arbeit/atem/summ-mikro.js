@@ -124,7 +124,9 @@ function starte(c, min) {
     if (warum === 'mikro' || warum === 'stumm') neuHolen = true;
     v.classList.remove('summt'); kern.style.transform = 'scale(0.6)'; hof.style.opacity = '0.3'; pegelEl.style.transform = 'scaleX(0)'; melde('');
     const text = warum === 'hidden' ? 'Die App war kurz im Hintergrund oder der Bildschirm aus.' : warum === 'stumm' ? 'Vom Mikrofon kommt gerade kein Ton mehr an (das Gerät hat es belegt, z. B. durch einen Anruf oder eine Mitteilung).' : 'Das Gerät hat Mikrofon oder Ton kurz angehalten (z. B. Anruf, Mitteilung, Sprachassistent).';
-    zeigeBlatt(`<h2>Angehalten</h2><p>${text} Deine ${summen.length} ${summen.length === 1 ? 'Zug bleibt' : 'Züge bleiben'} gezählt – „Weiter“ macht mit dem nächsten Atemzug weiter.</p><button class="knopf haupt voll" data-k="weiter">Weiter</button><button class="knopf voll" data-k="ende">Beenden und auswerten</button>`);
+    wort.textContent = 'Pause'; zahl.textContent = ''; lZahl = '';
+    const zuege = summen.length ? (summen.length === 1 ? 'Dein Zug bleibt' : 'Deine ' + summen.length + ' Züge bleiben') + ' gezählt – ' : '';
+    zeigeBlatt(`<h2>Angehalten</h2><p>${text} ${zuege}„Weiter“ macht mit dem nächsten Atemzug weiter.</p><button class="knopf haupt voll" data-k="weiter">Weiter</button><button class="knopf voll" data-k="ende">Beenden und auswerten</button>`);
   }
   function verbinde(s) {   // Mikrofon an den (ggf. neuen) Kontext hängen; Unterbrechungen der Spur halten an
     try { if (quelle) quelle.disconnect(); } catch {}
