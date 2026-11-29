@@ -14,5 +14,7 @@ Arbeitsordner: scratchpad/arbeit/fastfood/ (App in app/, Bauskripte in bau/)
   app/daten/index.json (klein, Suche) + k-<kat>.json (bei Bedarf) + grund.json + info.json.
 - FERTIG Baustein 1: bau/motive.py + bau/bau_daten.py -> app/daten/index.json (20 KB), k-*.json (8 Dateien, 9-50 KB), grund.json, info.json.
   45 Rezepte, 11 Grundrezepte/Techniken, Markenprüfung 0 Fehler (Mc-Muster case-sensitiv), Verweise als [[id]].
+- FERTIG Baustein 2: app/speicher.js (lesen/schreiben/entfernen/speicherGeht, Präfix 'nachgebaut.'), app/bilder.js (15 SVG-Vorlagen,
+  Burger-Schichten mit .lay/--i für Fall-Animation; Pommes im neutralen Körbchen, nicht rot). Prüfbild: arbeit/fastfood/_pruef/motive.png (bau/vorschau.mjs, bau/foto.cjs).
 ## Nächster Schritt
 - app/speicher.js, app/bilder.js (SVG-Vorlagen), app/app.js, app/stil.css, app/index.html, dann sw.js + manifest + icons (bau/sw_liste.py, bau/icons.js), dann Test bau/test.js

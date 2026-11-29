@@ -102,3 +102,7 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - Noch laufend Welle 1: Bildwerk 1.0 wf_393ba585, WK7 wf_7e8e94a6, Hits2 wf_c7943a15, Synq 4.99.1 wf_3475a19a.
 - Danach: WK-Fotos (resume wf_4a2d2472-5c0) nach WK7; kaufen.js ins Hit-Archiv nach Hits2; microKORG-Panel nach 4.99.1.
 - Fast-Food/Fotoschule neue Apps → neue CF-Projekte (sparse-checkout add <ordner> nicht vergessen!).
+- 13:50 Autark live (a05ca570 deploy success). Xander-Frage beantwortet: Dateien auf GitHub, Cloudflare holt + zeigt unter Kurzlink; neue Adresse = erste Kopie dauert ein paar Minuten.
+- Cloud-Client fertig (wf_0e5e7350, aus Cache): speicher.min.js, EINBAU.md, uebersicht-neu (veraltet). Offen: Free-Plan 1 GB Dateien (Ton-Post belegt 537 MB) → Xander entscheiden lassen, bevor Audio angeschlossen wird.
+- Cloud-Anschluss Welle 1 läuft wf_b9de3561-e0c: weihnachten, rom, atem, erfinder, koran, feinschliff(c2), fanseiten-kern (6 Seiten) + Übersicht uebersicht-neu2 mit sync-Markierung. Danach: alles zusammen veröffentlichen (Apps zuerst, dann Übersicht), Xander: Code in der Übersicht erzeugen und jede App einmal über die alte Adresse öffnen; ERST DANACH Kurzlinks auf direkte Auslieferung umstellen.
+- Weltküche/Mein Amt/Mein Vorteil/Kaninchenbau/Ticke/Mischpult/Klavier/Gesangstrainer/Wall/Bildwerk: Welle 2 des Anschlusses (WK nach WK7+Fotos; verschlüsselte erst mit Einwilligung).
