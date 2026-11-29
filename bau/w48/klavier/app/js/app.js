@@ -777,7 +777,7 @@ async function seiteStueck(id) {
   document.addEventListener('visibilitychange', beiSicht);
   addEventListener('pagehide', beiWeg);
   const tonWeg = beiTonZustand((zst) => {
-    if ((zst === 'interrupted' || zst === 'suspended') && sp.laeuft && unterbrechen() && document.visibilityState !== 'hidden') toast(pauseText());
+    if ((zst === 'interrupted' || zst === 'suspended' || zst === 'closed') && sp.laeuft && unterbrechen() && document.visibilityState !== 'hidden') toast(pauseText());
   });
   function gestoppt() {
     Z.klingt.clear(); markiere(svg, Z.klingt); tast.alleAus();

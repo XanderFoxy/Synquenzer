@@ -116,13 +116,38 @@
     }).join('');
     return '<details class="quellen"><summary>' + sym('kette') + q.length + (q.length === 1 ? ' Quelle' : ' Quellen') + '</summary><ul>' + li + '</ul></details>';
   }
-  function bildHtml(id) {
-    var b = ctx.bilder[id]; if (!b) return '';
+  function bildHtml(id, b) {
+    b = b || ctx.bilder[id]; if (!b) return '';
     var lz = b.lizenz_url ? '<a href="' + esc(b.lizenz_url) + '" target="_blank" rel="noopener noreferrer">' + esc(b.lizenz) + '</a>' : esc(b.lizenz);
-    return '<figure class="bild"><img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') +
-      (b.w ? ' width="' + b.w + '" height="' + b.h + '"' : '') + ' alt="' + esc(b.titel) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
-      '<div class="ersatz">' + sym('foto') + '</div>' +
-      '<figcaption>' + esc(b.titel) + ' · Foto: ' + esc(b.urheber) + ' · ' + lz + ' · <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>';
+    var img = '<img src="' + esc(b.src) + '"' + (b.alt_src ? ' data-alt="' + esc(b.alt_src) + '"' : '') +
+      (b.w ? ' width="' + b.w + '" height="' + b.h + '"' : '') + ' alt="' + esc(b.titel) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+    // Streifen (Comic-Strips): ganz zeigen statt beschneiden; Antippen öffnet die große Fassung
+    if (b.gross) img = '<a class="bild-gross" href="' + esc(b.gross) + '" target="_blank" rel="noopener noreferrer" aria-label="Groß ansehen: ' + esc(b.titel) + '">' + img + '</a>';
+    return '<figure class="bild' + (b.form ? ' ' + esc(b.form) : '') + '">' + img +
+      '<div class="ersatz">' + sym('foto') + '<span>Bild lädt gerade nicht – <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">auf Commons ansehen</a></span></div>' +
+      '<figcaption>' + esc(b.titel) + ' · ' + esc(b.wort || 'Foto') + ': ' + esc(b.urheber) + ' · ' + lz + ' · <a href="' + esc(b.seite) + '" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>';
+  }
+  // ---------- Strip-Kalender: öffnet den Strip eines Tages im offiziellen Archiv (nichts wird hier gezeigt oder gespeichert) ----------
+  function zwei(n) { return (n < 10 ? '0' : '') + n; }
+  function stripUrl(s, d) { return s.basis + d.getFullYear() + '/' + zwei(d.getMonth() + 1) + '/' + zwei(d.getDate()); }
+  function isoTag(d) { return d.getFullYear() + '-' + zwei(d.getMonth() + 1) + '-' + zwei(d.getDate()); }
+  function deTag(d) { return zwei(d.getDate()) + '.' + zwei(d.getMonth() + 1) + '.' + d.getFullYear(); }
+  function stripHtml(s, kompakt, id) {
+    var heute = new Date(), erst = new Date(s.start + 'T12:00:00');
+    var jahre = heute.getFullYear() - erst.getFullYear() - (heute.getMonth() < erst.getMonth() || (heute.getMonth() === erst.getMonth() && heute.getDate() < erst.getDate()) ? 1 : 0);
+    var h = '<div class="strip-karte" data-strip="' + esc(JSON.stringify({ basis: s.basis, start: s.start })) + '">' +
+      '<div class="strip-kopf">' + sym('zeitung') + '<div><small>' + esc(s.ueber || 'Strip des Tages') + '</small><b>' + esc(s.titel || 'Heute in der Zeitung') + '</b></div><span class="strip-datum">' + deTag(heute) + '</span></div>' +
+      (s.text ? '<p class="strip-text">' + esc(s.text) + '</p>' : '') +
+      '<div class="strip-knoepfe"><a class="knopf voll" href="' + esc(stripUrl(s, heute)) + '" target="_blank" rel="noopener noreferrer">' + sym('extern') + 'Strip von heute</a>' +
+      '<button class="knopf" data-act="zufallsstrip">' + sym('mischen') + 'Zufallsstrip</button>' +
+      '<a class="knopf" href="' + esc(stripUrl(s, erst)) + '" target="_blank" rel="noopener noreferrer">' + sym('stern') + 'Der allererste</a></div>';
+    if (!kompakt) h += '<div class="strip-wunsch"><label for="wt-' + esc(id) + '">' + sym('kalender') + 'Wunschtag, z. B. dein Geburtstag</label><div class="strip-wunsch-zeile">' +
+      '<input class="eingabe" type="date" id="wt-' + esc(id) + '" data-act="wunschtag" min="' + esc(s.start) + '" max="' + isoTag(heute) + '" value="' + isoTag(heute) + '">' +
+      '<a class="knopf" data-wunsch href="' + esc(stripUrl(s, heute)) + '" target="_blank" rel="noopener noreferrer">Öffnen' + sym('weiter') + '</a></div></div>';
+    h += '<p class="strip-zuletzt" data-zuletzt aria-live="polite" hidden></p>' +
+      '<p class="strip-fuss">' + sym('info') + esc(s.hinweis || '') + ' Seit dem ersten Strip sind ' + jahre + ' Jahre vergangen.</p>' +
+      (s.mehr ? '<a class="strip-mehr" href="' + esc(s.mehr.u) + '">' + esc(s.mehr.t) + sym('weiter') + '</a>' : '') + '</div>';
+    return h;
   }
   function bilderHtml(ids) {
     if (!ids || !ids.length) return '';
@@ -268,6 +293,8 @@
                 return '<li><span class="pg-uhr">' + esc(z.uhr) + '</span><span>' + esc(z.was) + (z.p ? ' ' + plakette(z.p, 'klein') : '') + '</span></li>';
               }).join('') + '</ul>' + (t.q && t.q.length ? '<div class="pg-q">' + quellenHtml(t.q) + '</div>' : '') + '</article>';
           }).join('') + '</div></section>';
+      case 'strip':
+        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + stripHtml(b, false, b.id) + '</section>';
       case 'motiv':
         return '<section class="block motiv" id="a-' + b.id + '"><figure>' + b.svg + (b.text ? '<figcaption>' + esc(b.text) + '</figcaption>' : '') + '</figure></section>';
     }
@@ -441,6 +468,7 @@
     var h = '<section class="buehne">' + (hero ? hero.innerHTML : '') + '<div class="buehne-text"><h1>' + esc(START.titel) + '</h1><p>' + esc(START.untertitel) + '</p>' +
       '<div class="chips"><span class="chip">' + sym('uhr') + 'Stand ' + esc(START.stand) + '</span>' + (START.anzahl ? '<span class="chip">' + START.anzahl + ' ' + esc(START.anzahl_wort || 'Einträge') + '</span>' : '') + '</div></div></section>';
     h += '<section class="wk" id="wk" aria-live="polite">' + wkHtml() + '</section>';
+    if (START.strip) h += '<section class="start-strip">' + (START.strip.bild ? bildHtml('', START.strip.bild) : '') + stripHtml(START.strip, true, 'start') + '</section>';
     h += '<h2 class="abschnitt-titel">Entdecken</h2><nav class="kacheln" aria-label="Bereiche">' + START.kacheln.map(kachelHtml).join('') + '</nav>';
     if (gs.length) h += '<h2 class="abschnitt-titel">Weitere Fanseiten</h2><div class="geschwister">' + gs.map(function (g) {
       return '<a class="gs" href="' + esc(g.url) + '"><img src="' + esc(g.icon) + '" alt="" width="44" height="44" loading="lazy">' + esc(g.titel) + '</a>';
@@ -691,6 +719,13 @@
       spur.scrollBy({ left: +b.dataset.r * w0, behavior: 'smooth' });
     } else if (act === 'vorschlag') {
       var feld = $('#such-feld'); feld.value = b.textContent; feld.dispatchEvent(new Event('input'));
+    } else if (act === 'zufallsstrip') {
+      var sk = b.closest('[data-strip]'), sc = JSON.parse(sk.dataset.strip);
+      var t0 = new Date(sc.start + 'T12:00:00').getTime(), t1 = Date.now();
+      var tag = new Date(t0 + Math.floor(Math.random() * ((t1 - t0) / 864e5 + 1)) * 864e5);
+      var zl = $('[data-zuletzt]', sk), url = stripUrl(sc, tag);
+      zl.hidden = false; zl.innerHTML = 'Zufällig gezogen: <a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Strip vom ' + deTag(tag) + '</a>';
+      window.open(url, '_blank', 'noopener');
     } else if (act === 'neu') zeige();
   });
   document.addEventListener('input', function (e) {

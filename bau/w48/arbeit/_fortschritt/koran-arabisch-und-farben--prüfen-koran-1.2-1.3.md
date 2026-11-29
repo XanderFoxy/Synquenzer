@@ -41,3 +41,6 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
 - Geprüft: sw.js-Prüfsummen == aktuelle app.js/stil.css/index.html/orient.js (bau.py lief nach letzten Fixes). Foto 926x428 arabisch: Schiene rechts ok.
 - Lizenz: u/*.json haben q-Hinweis, Über DE+AR nennen Tanzil+OFL, lizenz-tanzil.txt == Original. LÜCKE: s/*.json (einfacher Tanzil-Text) ohne Hinweis -> Fix: 'q' in bau.py (s-Dateien ändern sich in 1.3 ohnehin).
 ## Nächster Schritt: q-Fix s-Dateien, Privatsphäre religion/notiz, gz-Zahlen, FASSUNG 1.3.1, bau.py, Tests
+- ERLEDIGT: bau.py FASSUNG 1.3.1 + TANZIL_EINFACH als 'q' in s/*.json; bau.py lief OK -> SW koran-1.3.1-fd23c06f, Privatsphäre OK (3 alte Thesen-Hinweise, nicht über ihn).
+- Größen (p5_groessen.txt): Start 74 kB gz; s/002 138 kB gz, u/002 21, netz/002 32, Schrift 46 (alle 74 Zeichen abgedeckt, p6_glyphen.py), Suche 494 gz.
+## Nächster Schritt: test.cjs, test-arabisch.cjs, test-netz.cjs, p4_browser.cjs laufen lassen, dann Bericht

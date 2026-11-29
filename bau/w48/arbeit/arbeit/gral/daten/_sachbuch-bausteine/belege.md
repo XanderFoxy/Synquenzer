@@ -37,3 +37,9 @@
 - Kandel (de.wikipedia): In Search of Memory, Norton 2006; dt. Auf der Suche nach dem Gedächtnis. Die Entstehung einer neuen Wissenschaft des Geistes, Pantheon 4. Aufl. 2013 (ISBN 978-3-570-55039-7), Hainer Kober; Nobel 2000 mit Carlsson, Greengard; Bild Eric_Kandel_01.JPG
 - Tenhagen (de.wikipedia): Das Finanztip-Buch. Wie Sie mit wenig Aufwand viel Geld sparen, 2017 Berlin; Chefredakteur/GF Finanztip seit 10/2014
 - Frie (de.wikipedia): Ein Hof und elf Geschwister, 2023 C.H.Beck (ISBN 978-3-406-79717-0); Deutscher Sachbuchpreis 2023; Friedrich-Schiedel-Literaturpreis 2025
+## Bilder (Lizenz über de.wikipedia Datei-Seiten geprüft)
+- Eric_Kandel_01.JPG – Bengt Oberger (Boberger), CC BY-SA 4.0
+- 2021-09-16-Hape_Kerkeling_Deutscher_Fernsehpreis_2021_-2914.jpg – Superbass / Schlappal (Angabe uneinheitlich), CC BY-SA 4.0
+- Viktor_Frankl2.jpg – Prof. Dr. Franz Vesely, Foto 1965, CC BY-SA 3.0 DE
+- Hans_Magnus_Enzensberger_Tübingen_November_2013.JPG – Felix König, CC BY 3.0 / GFDL
+- ESA_astronaut_announcement_Class_of_2022_(52519935465)_(cropped).jpg (Hasinger) – Sebastiaan ter Burg, CC BY 2.0

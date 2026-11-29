@@ -207,7 +207,8 @@ export function spieler(stueck, { onNote, onZeit, onEnde } = {}) {
     const hoerbar = (n) => !nurHand || (nurHand === 'links' ? n.system === 'unten' : n.system === 'oben');
 
     function plane() {
-      if (lauf !== l) return;
+      // geschlossener Ton: nichts mehr planen (sonst baute ton() im Hintergrund einen neuen Kontext und die Meldung ginge verloren)
+      if (lauf !== l || c.state === 'closed') return;
       const horizont = zeitZuV(c.currentTime + 0.2);
       for (let schutz = 0; schutz < 2000; schutz++) {
         if (l.idx >= auswahl.length) {
