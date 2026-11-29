@@ -20,7 +20,7 @@ def gleich(a, b):
 def yt(q):
     return 'https://www.youtube.com/results?search_query=' + urllib.parse.quote(q)
 
-PROJEKT = {'M': 'Studioprojekt von Robin Scott', 'Wum': 'Zeichentrickfigur (Stimme: Loriot)', 'Hot Butter': 'Studioprojekt',
+PROJEKT = {'M': 'Studioprojekt von Robin Scott', 'Wum': 'Zeichentrickfigur von Loriot', 'Hot Butter': 'Studioprojekt',
            'Silver Convention': 'Studioprojekt (Produzenten Michael Kunze und Silvester Levay)', 'MFSB': 'Studio-Hausband in Philadelphia',
            'Love Unlimited Orchestra': 'Orchester-Projekt von Barry White', 'The Archies': 'Studioprojekt zur Zeichentrickserie',
            'Santa Esmeralda': 'Studioprojekt', 'Phil Cordell': None, 'Club Honolulu': None, 'Dan the Banjo Man': None,
@@ -288,6 +288,18 @@ for x in I:
                           (r'Orchesterleiter|Bandleader|Dirigent', 'Orchestermusik'), (r'Filmkomponist|Filmmusik', 'Filmmusik'), (r'Rock ’n’ Roll|Rock ’n’ Roll|Rock-’n’-Roll|Rock’n’Roll', 'Rock ’n’ Roll')]:
             if re.search(muster, kb) and g not in stil: stil.append(g)
         if stil: stil_q = 'de-Kurzbeschreibung/Einleitung'
+    if not stil:
+        el = ' '.join(re.split(r'(?<=[.!?])\s+', f.get('en_lead') or '')[:1]) + ' ' + (f.get('en_kurz') or '')
+        for muster, g in [(r'(?i)rock and roll|rock-and-roll|rock ?n ?roll', 'Rock ’n’ Roll'), (r'(?i)schlager', 'Schlager'), (r'(?i)chanson', 'Chanson'),
+                          (r'(?i)doo-wop', 'Doo-Wop'), (r'(?i)girl group', 'Girlgroup-Pop'), (r'(?i)\bfolk', 'Folk'), (r'(?i)country', 'Country'),
+                          (r'(?i)\bsoul\b', 'Soul'), (r'(?i)disco', 'Disco'), (r'(?i)\bjazz', 'Jazz'), (r'(?i)instrumental', 'Instrumental'),
+                          (r'(?i)orchestra leader|bandleader|conductor', 'Orchestermusik'), (r'(?i)\bpop\b', 'Pop'), (r'(?i)\brock\b', 'Rock')]:
+            if re.search(muster, el) and g not in stil: stil.append(g)
+        if stil: stil_q = 'en-Einleitung (erster Satz)'
+    if not stil and f.get('de_genre_zahl'):
+        z = sorted([(v, g) for g, v in f['de_genre_zahl'].items() if v >= 3], reverse=True)[:2]
+        stil = [g for v, g in z]
+        if stil: stil_q = 'Häufigkeit im de-Artikel (Näherung)'
     stil = [s for s in stil if s][:6]
     # vorher
     singles = [s for s in f.get('de_singles', []) if s.get('jahr')] + [{'jahr': c.get('jahr'), 'titel': c['titel']} for c in f.get('de_charts', []) if c.get('jahr')]
@@ -368,6 +380,13 @@ for x in I:
         'sicherheit': h.get('sicherheit', 'geprüft' if not luecken or set(luecken) <= {'stil'} else 'geprüft'),
         '_herkunft_quelle': hq, '_aktiv_quelle': aq, '_stil_quelle': stil_q or ('de-Infobox' if db.get('genre') else ('en-Infobox' if stil else None)), '_luecken': luecken,
     }
+    if not eintrag['aktiv_seit']:
+        eintrag['aktiv_spaetestens'] = (erster['jahr'] if erster else erster_archiv['jahr'])
+    if h:
+        eintrag['_hand'] = h.get('_beleg') or 'von Hand ergänzt'
+        if h.get('_aus_wissen'): eintrag['sicherheit'] = 'aus_wissen'
+    for k_ in list(eintrag['_luecken']):
+        if eintrag.get(k_): eintrag['_luecken'].remove(k_)
     if eintrag['art_genauer'] is None: eintrag.pop('art_genauer')
     if eintrag['auch_als'] is None: eintrag.pop('auch_als')
     if not eintrag['geboren']: eintrag.pop('geboren')

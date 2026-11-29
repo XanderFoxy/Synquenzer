@@ -187,6 +187,11 @@ for x in I:
         elif re.search(r'(Titellied|Titelsong|Filmmusik|Soundtrack|Titelmelodie|Titelmusik)[^.]{0,40}\bFilm', zwei): kx[l['id']] = 'film'
     f['lied_kontext'] = kx
     f['frueher_namen'] = frueher_name(texte)
+    if de:
+        voll = klar(ohne_refs(de['wikitext']))
+        f['de_genre_zahl'] = {g: len(re.findall(m, voll)) for g, m in [('Schlager', r'Schlager'), ('Rock ’n’ Roll', r'Rock ’n’ Roll|Rock ’n’ Roll|Rock-’n’-Roll|Rock’n’Roll|Rock and Roll'),
+            ('Chanson', r'Chanson'), ('Jazz', r'Jazz'), ('Country', r'Country'), ('Soul', r'\bSoul'), ('Disco', r'Disco'), ('Beat', r'\bBeat(?:musik|band|gruppe)?\b'),
+            ('Volkstümliche Musik', r'[Vv]olkstümlich|Volksmusik'), ('Operette', r'Operette'), ('Folk', r'\bFolk'), ('Pop', r'\bPop(?:musik|song|sänger|gruppe)?\b')]}
     res[name] = f
 json.dump(res, open('fakten.json', 'w'), ensure_ascii=False, indent=0)
 print(len(res), 'de', sum(1 for v in res.values() if v.get('de_titel')), 'en', sum(1 for v in res.values() if v.get('en_titel')),

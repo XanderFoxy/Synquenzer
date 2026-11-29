@@ -20,3 +20,7 @@
 - Circuit Tracks: Akku 2200 mAh ca. 4 h, Laden 5 V 1,5 A, Betrieb an USB 5 V 500 mA (Novation-Support)
 - Zoom G1 FOUR: 4xAA bis 18 h, AD-16 9 V 500 mA Mitte −, USB-Bus (zZounds). Thomann-Rezension: Brummen bei USB-Strom
 - EHX: 9,6 V DC 200 mA, 5,5x2,1 Mitte − (Händler)
+- Elektron PSU-3c: 12 V, 2 A (Thomann) bzw. 2,5 A (Perfect Circuit), 5,5/2,5 mm, Mitte + (Perfect Circuit) – für Digitakt, Digitone, Octatrack MKII (Thomann)
+- Behringer Model D: 12 V DC 1 A Mitte + 2,1 mm (Reverb-Händler, Original-Netzteil). Crave: myVolts Ripcord 12 V Mitte + als kompatibel (Thomann) -> wahrsch.
+- iLoud Micro Monitor: Netzteil an DC-Eingang, Spannung offiziell nicht gefunden (Forum: 24 V 2,5 A, unsicher)
+- Akai MPK mini mk3: USB-Bus, kein Netzteil nötig (Akai-FAQ)
