@@ -23,3 +23,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - alben.py (Album-Infoboxen -> alb_fakten.json, braucht art/alb_en.json/alb_de.json), auswerten_hilfe.py, baue_json.py (Endausgabe; optional hand.json = Handkorrekturen je nr, disko.json = Diskografie-Funde) geschrieben; Probelauf ok
 - art/en2.json (214) + art/de2.json (47) fertig. finde_artikel abgebrochen (429 -> falsche Leertreffer); neu: suche2.py (speichert Fehler nicht) -> such/treffer_roh.json
 - auswerten.py: Charts nur aus dem Abschnitt der passenden Fassung (mehrere Infoboxen), Bubbling-Under raus; baue_json: DE-Höchstplatz nur bei Übereinstimmung
+- art/alb_en.json (206), art/alb_de.json (53) geholt; alben.py -> alb_fakten.json; disko.py geschrieben (Charteintrag-Parser, Alben-Abschnitte übersprungen), Test mit Roy Black ok
+- Suche zu langsam (429) -> abgebrochen; stattdessen Titel-Kandidaten raten: listen/en4_titel.txt, de4_titel.txt -> art/en4.json, art/de4.json; such/kandidaten.json

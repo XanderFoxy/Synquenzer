@@ -69,10 +69,12 @@ ART = {'S': 'Single', 'A': 'Album', 'E': 'EP'}
 
 
 def such(term):
+    term = term.replace('’', "'").replace('…', ' ')
     return 'https://music.apple.com/de/search?term=' + urllib.parse.quote(term)
 
 
 def yt(term):
+    term = term.replace('’', "'").replace('…', ' ')
     return 'https://www.youtube.com/results?search_query=' + urllib.parse.quote_plus(term)
 
 
@@ -128,7 +130,7 @@ for r in tab:
         if aj is None:
             album['hinweis'] = 'Erscheinungsjahr des Albums nicht geprüft'
     # Kaufen
-    ip = r['interpret']
+    ip = {164: 'Raf'}.get(n, r['interpret'])
     ips = haupt(ip)
     kaufen = []
     if m['art'] == 'S':
@@ -145,6 +147,14 @@ for r in tab:
                            hinweis='Fehlt die Original-Single digital: das früheste reguläre Album oder die erste Best-of des Interpreten mit derselben Aufnahme nehmen.'))
         kaufen.append(dict(shop='iTunes/Apple Music', art='compilation', link=such(f"{haupt(r['titel'])} {ips}"),
                            hinweis='Nur als letzter Ausweg: Sampler oder Compilation. Dann auf die Original-Aufnahme achten (keine Neuaufnahme, kein Remix).'))
+    # doppelte Links zusammenfassen
+    ks = []
+    for k in kaufen:
+        if ks and ks[-1]['link'] == k['link'] and ks[-1]['art'] == k['art']:
+            ks[-1]['hinweis'] += ' ' + k['hinweis']
+        else:
+            ks.append(k)
+    kaufen = ks
     if m['kaufhinweis']:
         kaufen[0]['hinweis'] += ' ' + m['kaufhinweis']
     kaufen[0]['hinweis'] += ' Ob der Titel digital erhältlich ist, konnte von hier aus nicht geprüft werden (Shop nicht erreichbar) – deshalb Suchlinks.'

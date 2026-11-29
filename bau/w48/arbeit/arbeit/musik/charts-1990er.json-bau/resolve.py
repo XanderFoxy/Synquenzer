@@ -11,6 +11,7 @@ de_t=json.load(open('de_titel_je_lied.json')); en_t=json.load(open('en_titel_je_
 en_t.update(json.load(open('en_kand_treffer.json')))
 en_t.update({'116':"Gypsy Woman (She's Homeless)",'185':'Immortality (Celine Dion song)','191':'Cose della vita','122':'Abba-esque','146':'Open Sesame (Leila K song)','112':'Senza una donna'})
 de_t.update({'191':'Cose della vita','197':'MfG – Mit freundlichen Grüßen','103':'In Private','157':'Have You Ever Really Loved a Woman?'})
+de_t.update({'8':'Beinhart (Lied)','54':'Spaceman (Lied)'}); en_t.update({'54':'Spaceman (Babylon Zoo song)'})
 for e in E:
     de_t[str(e['nr'])]=e['de']; en_t[str(e['nr'])]=e['en']
 def artmatch(a_ours, a_box):

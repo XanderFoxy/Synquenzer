@@ -2,7 +2,7 @@ import json, os
 # verknuepfe.py: ordnet jedem Lied de_art/en_art zu (über Links, langlinks, Suchtreffer); schreibt Nachlade-Listen
 L = json.load(open('lieder_basis.json'))
 DE = json.load(open('art/de.json')); EN = json.load(open('art/en.json'))
-for f, ziel in [('art/de2.json', DE), ('art/en2.json', EN)]:
+for f, ziel in [('art/de2.json', DE), ('art/en2.json', EN), ('art/de3.json', DE), ('art/en3.json', EN), ('art/de4.json', DE), ('art/en4.json', EN)]:
     if os.path.exists(f): ziel.update(json.load(open(f)))
 SU = json.load(open('such/treffer.json')) if os.path.exists('such/treffer.json') else {}
 def strip_anchor(t): return t.split('#')[0] if t else t

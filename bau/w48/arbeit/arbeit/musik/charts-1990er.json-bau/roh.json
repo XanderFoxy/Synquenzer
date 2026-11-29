@@ -526,12 +526,7 @@
    "nr": 8,
    "gruppe": "de"
   },
-  "de": {
-   "titel": "Beinhart",
-   "url": "https://de.wikipedia.org/wiki/Beinhart",
-   "box_andere": [],
-   "charts": []
-  },
+  "de": null,
   "en": {
    "titel": "Beinhart",
    "url": "https://en.wikipedia.org/wiki/Beinhart",
@@ -3962,16 +3957,24 @@
    "nr": 54,
    "gruppe": "de"
   },
-  "de": {
-   "titel": "Spaceman",
-   "url": "https://de.wikipedia.org/wiki/Spaceman",
-   "box_andere": [],
-   "charts": []
-  },
+  "de": null,
   "en": {
-   "titel": "Spaceman",
-   "url": "https://en.wikipedia.org/wiki/Spaceman",
-   "box_andere": []
+   "titel": "Spaceman (Babylon Zoo song)",
+   "url": "https://en.wikipedia.org/wiki/Spaceman_(Babylon_Zoo_song)",
+   "box": {
+    "type": "single",
+    "artist": "Babylon Zoo",
+    "album": "The Boy with the X-Ray Eyes",
+    "ep": "",
+    "released": "1996-1-15",
+    "label": "EMI",
+    "b-side": "\"Spaceman (The 5th Dimension)\" / \"Metal Vision\" / \"Blue Nude\"",
+    "writer": "Jas Mann",
+    "recorded": "",
+    "album_link": "The Boy with the X-Ray Eyes",
+    "album_roh": "[[The Boy with the X-Ray Eyes]]"
+   },
+   "youtube": []
   }
  },
  "55": {

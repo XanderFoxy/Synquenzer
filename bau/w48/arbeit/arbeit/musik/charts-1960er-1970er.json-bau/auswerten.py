@@ -7,7 +7,7 @@ def lade(*fs):
     for f in fs:
         if os.path.exists(f): d.update(json.load(open(f)))
     return d
-DE = lade('art/de.json', 'art/de2.json', 'art/de3.json'); EN = lade('art/en.json', 'art/en2.json', 'art/en3.json')
+DE = lade('art/de.json', 'art/de2.json', 'art/de3.json', 'art/de4.json'); EN = lade('art/en.json', 'art/en2.json', 'art/en3.json', 'art/en4.json')
 ALB_EN = lade('art/alb_en.json'); ALB_DE = lade('art/alb_de.json')
 L = json.load(open('lieder_verkn.json'))
 def art(db, t):
