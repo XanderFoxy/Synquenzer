@@ -32,3 +32,6 @@ Stand: Start 29.11.
 ## Stand 5 (LI, LU fertig)
 - FERTIG: LI.json (Referenz Käsknöpfle, Streit Ribel; 1 neu Hafalaab; 1 Korrektur), LU.json (Referenz Judd; 3 neu Kniddelen, Gromperekichelcher, Bouneschlupp)
 - Nächster: BE (Waffeln, Waterzooi, Chicons au gratin), NL (Haring, Bitterballen, Stroopwafel), FR (8), MC (2), AD (2)
+## Stand 6 (BE, NL fertig)
+- FERTIG: BE.json (Referenz Moules-frites; 3 neu: Lütticher Waffeln, Waterzooi, Chicons au gratin; 1 Korrektur Beinote Carbonade), NL.json (Referenz Stamppot; 3 neu: Matjes/Hollandse Nieuwe, Bitterballen, Stroopwafels)
+- Nächster: FR (Bœuf bourguignon, Coq au vin, Blanquette, Cassoulet, Quiche lorraine, Crêpes, Croissant, Crème brûlée), dann MC, AD, Zusammenführen

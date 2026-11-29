@@ -146,7 +146,7 @@ K.append({
 
 K.append({
  "id": "ck06", "unterthema": "automatisch",
- "titel": "iPhone: Banner automatisch beantworten",
+ "titel": "Am Handy: Banner automatisch beantworten",
  "ziel": "Auf dem iPhone in Safari Cookie-Banner gar nicht mehr selbst wegtippen müssen.",
  "ueblicher_weg": "Auf jeder neuen Seite das Banner von Hand beantworten.",
  "kniff": "Eine kostenlose Safari-Erweiterung installieren, die Banner selbst ausfüllt – und zwar mit der sparsamsten Wahl. Ein seriöses Beispiel ist „Consent-O-Matic“ von der Universität Aarhus (Dänemark): Sie klickt auf bekannten Bannern „ablehnen“ bzw. schaltet die Kategorien ab.",
