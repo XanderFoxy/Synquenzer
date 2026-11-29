@@ -2,7 +2,7 @@
  "land": "Niederlande",
  "iso2": "NL",
  "referenz": {
-  "name_des_gerichts": "Stamppot (Boerenkoolstamppot mit Rookworst)",
+  "name_des_gerichts": "Grünkohl-Stampfkartoffeln mit Rauchwurst",
   "schon_vorhanden": true,
   "warum": "Wikipedia führt als niederländische Nationalgerichte den Stamppot und den eingelegten Hering mit Zwiebeln und Gurken. Stamppot ist das Gericht, das in fast jeder Familie gekocht wird und als typischste Hausmannskost gilt; Grünkohl mit Rauchwurst ist seine bekannteste Form. Ehrlich: Für Besucher ist der rohe Hering („Hollandse Nieuwe“) mindestens ebenso ein Symbol – er wird hier als zweites Gericht ergänzt.",
   "quelle": [
@@ -16,7 +16,16 @@
    }
   ]
  },
- "korrekturen": [],
+ "korrekturen": [
+  {
+   "gericht": "Grünkohl-Stampfkartoffeln mit Rauchwurst",
+   "feld": "name",
+   "alt": "Grünkohl-Stampfkartoffeln mit Rauchwurst",
+   "neu": "Stamppot mit Grünkohl und Rauchwurst",
+   "grund": "Das Gericht ist auch im Deutschen unter dem Wort „Stamppot“ bekannt; die reine Umschreibung ist schwer wiederzufinden. Es ist zugleich das Referenzgericht der Niederlande.",
+   "quelle": "https://en.wikipedia.org/wiki/Stamppot"
+  }
+ ],
  "neue_gerichte": [
   {
    "name": "Holländischer Matjeshering",

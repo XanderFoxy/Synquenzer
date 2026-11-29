@@ -2,7 +2,7 @@
  "land": "Luxemburg",
  "iso2": "LU",
  "referenz": {
-  "name_des_gerichts": "Judd mat Gaardebounen",
+  "name_des_gerichts": "Geräucherter Schweinehals mit Dicken Bohnen",
   "schon_vorhanden": true,
   "warum": "Judd mat Gaardebounen (geräucherter Schweinehals mit Dicken Bohnen) wird in Wikipedia und in Luxemburger Quellen übereinstimmend als das Nationalgericht genannt. Bouneschlupp und Kniddelen werden ebenfalls oft zu den Nationalgerichten gezählt, aber nie als das eine.",
   "quelle": [
@@ -20,7 +20,16 @@
    }
   ]
  },
- "korrekturen": [],
+ "korrekturen": [
+  {
+   "gericht": "Geräucherter Schweinehals mit Dicken Bohnen",
+   "feld": "name",
+   "alt": "Geräucherter Schweinehals mit Dicken Bohnen",
+   "neu": "Judd mat Gaardebounen (geräucherter Schweinehals mit Dicken Bohnen)",
+   "grund": "Das Nationalgericht wird auch im Deutschen unter seinem luxemburgischen Namen genannt und gesucht.",
+   "quelle": "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+  }
+ ],
  "neue_gerichte": [
   {
    "name": "Kniddelen",

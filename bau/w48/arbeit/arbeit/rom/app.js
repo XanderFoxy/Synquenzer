@@ -700,14 +700,18 @@
   async function vZeitreise() {
     const G = await ladeG();
     const pool = G.ereignisse.filter((e) => e.wichtig >= 2 && !e.ca && !/^Warum/.test(e.titel));
-    const runde = [];
-    for (const e of mischen(pool)) {
+    // Wurde die Seite mitten im Sortieren weggeworfen (Mitteilung, App-Wechsel, Anruf): dieselbe Runde in derselben Reihenfolge
+    const alt = lauf.lies();
+    const altIds = alt && alt.art === 'zr' && Date.now() - alt.t < 6 * 3600e3 && Array.isArray(alt.ids) && alt.ids.length === 6
+      && alt.ids.every((id) => G.ev[id]) ? alt.ids : null;
+    const runde = altIds ? altIds.map((id) => G.ev[id]) : [];
+    if (!altIds) for (const e of mischen(pool)) {
       if (runde.every((x) => Math.abs(x.jahr - e.jahr) >= 8)) runde.push(e);
       if (runde.length === 6) break;
     }
-    let reihe = mischen(runde);
+    let reihe = altIds ? runde.slice() : mischen(runde);
     const sortiert = runde.slice().sort((a, b) => a.jahr - b.jahr);
-    if (reihe.every((e, k) => e === sortiert[k])) reihe = reihe.reverse();
+    if (!altIds && reihe.every((e, k) => e === sortiert[k])) reihe = reihe.reverse();
     const html = `
       <p class="anleitung">${ic('sanduhr')}<span>Bring die Ereignisse in die richtige Reihenfolge: <b>das älteste nach oben</b>. Halte den Griff rechts fest und zieh.</span></p>
       <ol class="zr-liste" id="zrl">${reihe.map((e) => `<li class="zr-karte" data-id="${e.id}" tabindex="0" aria-label="${esc(e.titel)}. Mit Pfeiltasten verschieben.">
@@ -718,11 +722,16 @@
       tab: 'lernen', titel: 'Zeitreise', zurueck: '#/lernen', html,
       nach: (el, ctx) => {
         const l = $('#zrl');
-        const nummern = () => $$('.zr-karte', l).forEach((k, i) => { $('.zr-nr', k).textContent = ROEM_NR[i]; });
-        nummern();
-        ctx.aufraeumen.push(ziehbar(l, nummern));
         // Doppeltipp-Schutz: Prüfen erst kurz nach dem Aufbau, Anhalten erst kurz nach dem Prüfen
         let bereitAb = performance.now() + AUTO.sperre, geprueft = false, uhr = null;
+        const nummern = () => {
+          $$('.zr-karte', l).forEach((k, i) => { $('.zr-nr', k).textContent = ROEM_NR[i]; });
+          if (!geprueft) lauf.schreib({ art: 'zr', ids: $$('.zr-karte', l).map((k) => k.dataset.id), t: Date.now() });
+        };
+        nummern();
+        ctx.aufraeumen.push(ziehbar(l, nummern));
+        ctx.aufraeumen.push(() => lauf.schreib(null));   // in der App weggegangen / neue Runde: beim nächsten Mal neu mischen
+        if (altIds) meldung('Deine Runde geht weiter');
         l.addEventListener('keydown', (ev) => {
           const k = ev.target.closest('.zr-karte');
           if (!k || l.classList.contains('zr-fertig')) return;
@@ -753,6 +762,7 @@
         $('#zr-pruefen').addEventListener('click', () => {
           if (geprueft || performance.now() < bereitAb) return;
           geprueft = true;
+          lauf.schreib(null);
           bereitAb = performance.now() + AUTO.sperre;
           const karten = $$('.zr-karte', l);
           let ok = 0;
@@ -850,11 +860,15 @@
       l.classList.remove('ruht');
       nachAenderung();
     };
+    // Unterbrechung mitten im Ziehen (Anruf, App-Wechsel) ohne pointerup: Karte an der Stelle ablegen, nichts hängt
+    const weg = () => { if (document.hidden) los(); };
     l.addEventListener('pointerdown', runter);
     l.addEventListener('pointermove', bewegt);
     l.addEventListener('pointerup', los);
     l.addEventListener('pointercancel', los);
-    return () => { cancelAnimationFrame(rolle); zug = null; };
+    l.addEventListener('lostpointercapture', los);
+    document.addEventListener('visibilitychange', weg);
+    return () => { cancelAnimationFrame(rolle); zug = null; document.removeEventListener('visibilitychange', weg); };
   }
 
   async function vKarten(deck) {

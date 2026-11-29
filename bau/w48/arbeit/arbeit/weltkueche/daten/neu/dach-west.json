@@ -1,0 +1,4259 @@
+{
+ "region": "DACH und Westeuropa – Ergänzung (Referenzgerichte, neue Gerichte, Korrekturen)",
+ "stand": "2026-11-29",
+ "weltberuehmt_massstab": "weltberuehmt = true nur, wenn das Gericht unter seinem Namen (oder direkter Übersetzung) auf mehreren Kontinenten bekannt und außerhalb des Herkunftslandes verbreitet erhältlich ist (Restaurants, Bäckereien, Supermärkte), nicht nur in Lokalen mit Landesküche.",
+ "laender": [
+  {
+   "land": "Deutschland",
+   "iso2": "DE",
+   "referenz": {
+    "name_des_gerichts": "Bratwurst mit Sauerkraut",
+    "schon_vorhanden": false,
+    "warum": "Deutschland hat kein offizielles Nationalgericht, die Küche ist stark regional. Die englische Wikipedia nennt als Nationalgerichte Schweinshaxe, Bratwurst, Sauerbraten, Döner, Currywurst und Eisbein mit Sauerkraut. Von diesen ist die Bratwurst das einzige Gericht, das in allen Regionen alltäglich ist (Thüringer, Nürnberger, Fränkische und viele mehr, zwei davon mit EU-Herkunftsschutz) und das auch im Ausland unter seinem deutschen Namen bekannt ist. Ehrlich zum Streit: In Umfragen zum Lieblingsgericht (Ernährungsreport des Bundesernährungsministeriums, Forsa) liegen Fleischgerichte wie Braten, Schnitzel und Rouladen vorn, aber ohne klaren Sieger. Das Schnitzel ist in Deutschland sehr beliebt (meist vom Schwein, „Wiener Art“), gilt international aber als österreichisch; der Sauerbraten wird oft „Nationalgericht“ genannt, ist aber eher regionale Sonntagsküche.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Germany",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Bratwurst – Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Bratwurst"
+     },
+     {
+      "titel": "Deutsche Küche – Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Deutsche_K%C3%BCche"
+     },
+     {
+      "titel": "Ernährungsreport 2019 – Bundesministerium für Ernährung und Landwirtschaft (Forsa-Umfrage)",
+      "url": "https://www.bmel.de/SharedDocs/Downloads/DE/Broschueren/Ernaehrungsreport2019.pdf?__blob=publicationFile&v=4"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Currywurst (europa_nord_ost.json)",
+     "feld": "herkunft",
+     "alt": "… die am 4. September 1949 an ihrem Imbissstand in Berlin-Charlottenburg erstmals gebratene Wurst … verkaufte.",
+     "neu": "… die der Überlieferung nach am 4. September 1949 an ihrem Imbissstand in Berlin-Charlottenburg erstmals gebratene Wurst … verkaufte; das genaue Datum ist nicht dokumentiert.",
+     "grund": "Das Datum ist nur überliefert, nicht belegt; die Fassung in europa_west_sued.json sagt das bereits richtig. Beide Dateien sollten gleich lauten.",
+     "quelle": "https://www.dpma.de/entdecken/hintergrund/essen-trinken/spirit-of-currywurst"
+    },
+    {
+     "gericht": "Sauerbraten (beide Dateien)",
+     "feld": "kurz",
+     "alt": "(kein Hinweis auf den Rang)",
+     "neu": "Satz ergänzen: „Oft Nationalgericht genannt – im ganzen Land verbreiteter ist aber die Bratwurst.“",
+     "grund": "Damit die App den Sauerbraten nicht als das eine Referenzgericht Deutschlands hinstellt; als Referenz dient jetzt die Bratwurst (siehe referenz).",
+     "quelle": "https://en.wikipedia.org/wiki/National_dish"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Bratwurst mit Sauerkraut",
+     "original": "Bratwurst (Rostbratwurst) mit Sauerkraut",
+     "kurz": "Knusprig gebratene Wurst, mildes Sauerkraut, scharfer Senf und Püree oder ein Brötchen – das Gericht, das man in ganz Deutschland findet, vom Grillstand bis zum Wirtshaus. Im Englischen heißt sie einfach „bratwurst“.",
+     "herkunft": "Der Name setzt sich aus althochdeutsch „brāto“ (schieres Fleisch) und „Wurst“ zusammen – gemeint ist also eigentlich Fleischwurst, nicht Wurst zum Braten. Bratwürste aus rohem, gewürztem Brät kennt fast jede deutsche Region. Die älteste bekannte schriftliche Spur der Thüringer Rostbratwurst ist eine Klosterrechnung vom 20. Januar 1404 aus der Gegend von Arnstadt, in der ein Groschen für Därme „czu brotwurstin“ verbucht ist. Als älteste noch betriebene Wurstbraterei gilt die Historische Wurstkuchl in Regensburg, deren Geschichte ins 12. Jahrhundert zurückreichen soll. Thüringer Rostbratwurst (mindestens 15 cm, 100–150 g) und Nürnberger Rostbratwurst (7–9 cm, 20–25 g) sind als geschützte geografische Angaben der EU eingetragen.",
+     "urrezept": "Grob oder fein gewolftes Schweinefleisch, mit Salz, Pfeffer und regionalen Gewürzen wie Majoran, Kümmel oder Knoblauch gewürzt, in Naturdarm gefüllt und über Holzkohle oder in der Pfanne gebraten; dazu Brot, Senf und im Winter Sauerkraut.",
+     "heute": "Am Grill und am Imbiss im Brötchen mit Senf, im Wirtshaus mit Sauerkraut und Kartoffelpüree oder Kartoffelsalat. Im Handel gibt es neben Schwein auch Kalb-, Geflügel- und vegetarische Bratwürste.",
+     "echt_tipps": [
+      "Rohe Bratwürste bei mittlerer Hitze langsam rundum braten und nicht einstechen, sonst laufen sie trocken",
+      "Thüringer über Holzkohle grillen und im Brötchen mit Senf essen",
+      "Nürnberger: drei kleine Würste im Brötchen („Drei im Weggla“) oder ein halbes Dutzend auf Sauerkraut",
+      "Sauerkraut mit Schmalz, Zwiebel, Lorbeer und Wacholder sanft schmoren, nicht zu Brei kochen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Thüringen",
+       "was": "Thüringer Rostbratwurst, lang, kräftig mit Majoran gewürzt, über Holzkohle gegrillt (EU-geschützt)."
+      },
+      {
+       "wer": "Nürnberg",
+       "was": "Nürnberger Rostbratwurst, fingerklein, über Buchenholz gebraten, oft als „Drei im Weggla“ (EU-geschützt)."
+      },
+      {
+       "wer": "Historische Wurstkuchl, Regensburg",
+       "was": "Gilt als älteste Wurstbraterei der Welt; serviert kleine Bratwürste mit Sauerkraut und süßem Senf."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "rohe Bratwürste (je ca. 100 g, z. B. Thüringer oder Fränkische)"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Pflanzenöl"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Sauerkraut (frisch oder aus dem Beutel)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "säuerlicher Apfel"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Schweineschmalz oder Butterschmalz"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Gemüsebrühe oder trockener Weißwein"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblätter"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "Wacholderbeeren, angedrückt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss, frisch gerieben"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "mittelscharfer Senf zum Servieren"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Zwiebel würfeln, Apfel schälen und klein schneiden. Beides im Schmalz glasig dünsten.",
+      "Sauerkraut locker zupfen, dazugeben, mit Brühe oder Wein ablöschen, Lorbeer, Wacholder und Zucker zugeben und zugedeckt bei kleiner Hitze 40 Minuten schmoren.",
+      "Inzwischen die Kartoffeln schälen, in Salzwasser etwa 20 Minuten weich kochen, abgießen und kurz ausdampfen lassen.",
+      "Milch mit Butter erwärmen, Kartoffeln durch die Presse drücken oder stampfen, die Milch unterrühren und mit Salz und Muskat abschmecken.",
+      "Würste in einer Pfanne mit dem Öl bei mittlerer Hitze 12–15 Minuten rundum goldbraun braten, dabei öfter wenden.",
+      "Sauerkraut abschmecken, Lorbeer entfernen. Würste mit Kraut, Püree und Senf anrichten."
+     ],
+     "zeit_min": 60,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Bratwurst – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Bratwurst"
+      },
+      {
+       "titel": "Bratwurst – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Bratwurst"
+      },
+      {
+       "titel": "National dish – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/National_dish"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Unter dem deutschen Namen weltweit bekannt und auf mehreren Kontinenten im Handel und auf Speisekarten zu finden, nicht nur in deutschen Lokalen."
+    },
+    {
+     "name": "Jägerschnitzel",
+     "original": "Jägerschnitzel (Schnitzel mit Pilzrahmsoße)",
+     "kurz": "Ein goldbraun gebratenes Schweineschnitzel mit cremiger Pilzsoße – das Schnitzel ist in Deutschland meist vom Schwein und heißt paniert „Schnitzel Wiener Art“. Achtung: In Ostdeutschland meint Jägerschnitzel oft panierte Jagdwurst.",
+     "herkunft": "Das Schnitzel kam über die Wiener Küche nach Deutschland. Das echte Wiener Schnitzel ist aus Kalb; in Deutschland nimmt man meist Schwein, und das muss dann „Schnitzel Wiener Art“ heißen. Das Jägerschnitzel war ursprünglich ein unpaniertes Kalbsschnitzel mit Pilzsoße, angelehnt an die französische Sauce chasseur („Jägersoße“), die Auguste Escoffier um 1900 beschrieb; ein Kochbuch von 1905 nennt ein „Jäger-Schnitzl“ der Wiener Gaststättenküche. In Deutschland wird es heute oft paniert und vom Schwein serviert. In der DDR bezeichnete der Name dagegen eine panierte, gebratene Scheibe Jagdwurst mit Tomatensoße und Nudeln – in Ostdeutschland bis heute ein beliebtes Kantinenessen.",
+     "urrezept": "Dünn geklopftes Kalbsschnitzel naturell in Butter gebraten, mit einer Soße aus Zwiebeln, Pilzen und Kalbsfond, mit etwas Rahm verfeinert.",
+     "heute": "Meist Schweineschnitzel, paniert oder natur, mit Champignon-Rahmsoße; dazu Pommes frites, Bratkartoffeln oder Spätzle. Verwandte Klassiker sind Rahmschnitzel und das Schnitzel mit Paprikasoße.",
+     "echt_tipps": [
+      "Schnitzel zwischen Frischhaltefolie gleichmäßig dünn klopfen (etwa 5 mm)",
+      "Panade nur locker andrücken und in reichlich heißem Fett schwimmend braten",
+      "Pilze in kleinen Mengen scharf anbraten, damit sie bräunen statt Wasser zu ziehen",
+      "Soße getrennt reichen oder erst am Tisch angießen, damit die Panade knusprig bleibt"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "DDR und Ostdeutschland",
+       "was": "Panierte Jagdwurstscheibe mit Tomatensoße und Spirelli-Nudeln – ein eigenständiger Klassiker gleichen Namens."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Schweineschnitzel aus der Oberschale (je ca. 150 g)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Butterschmalz oder Pflanzenöl zum Braten"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "braune Champignons"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Rinder- oder Kalbsfond"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Speisestärke, in wenig Wasser angerührt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Schnitzel zwischen Folie dünn klopfen, salzen und pfeffern.",
+      "Für die Soße Zwiebel fein würfeln, Pilze in Scheiben schneiden. Pilze in Butter portionsweise kräftig anbraten, Zwiebel zugeben und glasig dünsten.",
+      "Mit Fond ablöschen, Sahne zugeben, 5 Minuten köcheln und mit der angerührten Stärke leicht binden. Mit Salz, Pfeffer und Petersilie abschmecken und warm halten.",
+      "Schnitzel nacheinander in Mehl, verquirltem Ei und Bröseln wenden, die Brösel nicht festdrücken.",
+      "Fett in einer großen Pfanne stark erhitzen und die Schnitzel darin je Seite 2–3 Minuten goldbraun braten, dabei die Pfanne leicht schwenken.",
+      "Auf Küchenpapier abtropfen lassen und mit der Pilzsoße und Pommes frites, Bratkartoffeln oder Spätzle servieren."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Jägerschnitzel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/J%C3%A4gerschnitzel"
+      },
+      {
+       "titel": "Schnitzel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Schnitzel"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Schnitzel als Idee kennt man weltweit, dann aber meist als österreichisches Wiener Schnitzel; das Jägerschnitzel ist vor allem im deutschsprachigen Raum verbreitet."
+    },
+    {
+     "name": "Schweinebraten mit Kruste und Knödeln",
+     "original": "Schweinsbraten / Krustenbraten mit Kartoffelknödeln",
+     "kurz": "Saftiger Braten mit krachender Kruste, dunkle Biersoße, dazu Kartoffelknödel und Krautsalat – der Klassiker jedes bayerischen Wirtshauses.",
+     "herkunft": "Der Schweinsbraten zählt zu den traditionellen Gerichten der bayerischen Küche und steht auf fast jeder Wirtshauskarte in Bayern. Typisch bayerisch ist die Soße aus Fleischbrühe und dunklem Bier; beim Krustenbraten bleibt die Schwarte dran und wird im Ofen knusprig. Gegessen wird er warm mit Semmel- oder Kartoffelknödeln und Krautsalat, kalt mit Meerrettich und Brot. Ein Entstehungsdatum gibt es nicht; Schweinefleisch ist bis heute das in Deutschland am meisten gegessene Fleisch.",
+     "urrezept": "Schulter oder Nacken vom Schwein mit Schwarte, mit Salz und Kümmel eingerieben, auf Zwiebeln und Wurzelgemüse im Ofen gebraten und immer wieder mit Bier und Bratensaft übergossen.",
+     "heute": "Meist aus der Schulter, oft im Bräter mit Wasser angegart und dann bei hoher Hitze mit Kruste fertig gebraten. Die Schweinshaxe ist eine verwandte Wirtshausspezialität.",
+     "echt_tipps": [
+      "Schwarte rautenförmig bis knapp ins Fett einschneiden, aber nicht ins Fleisch",
+      "Zuerst mit der Schwarte nach unten in etwas Wasser garen, das weicht sie auf",
+      "Zum Schluss bei starker Oberhitze aufpoppen lassen und dabei nicht mehr übergießen",
+      "Dunkles Bier für die Soße – kein Pils, das wird bitter"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Bayern",
+       "was": "Schweinsbraten mit Dunkelbiersoße, Kartoffel- oder Semmelknödel und warmem Krautsalat."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.5,
+       "einheit": "kg",
+       "zutat": "Schweineschulter mit Schwarte"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kümmel, ganz"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Karotte"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Knollensellerie"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "dunkles Bier"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Fleischbrühe"
+      },
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "mehligkochende Kartoffeln für die Knödel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz für die Knödel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Ofen auf 180 °C vorheizen. Schwarte mit einem scharfen Messer rautenförmig einschneiden. Fleisch rundum mit Salz, Kümmel und zerdrücktem Knoblauch einreiben.",
+      "Zwiebeln und Gemüse grob schneiden, in einen Bräter geben, den Braten mit der Schwarte nach unten daraufsetzen und 2 cm hoch Wasser angießen. 30 Minuten garen.",
+      "Braten wenden (Schwarte nach oben), Bier und Brühe angießen und weitere 90 Minuten braten, dabei das Fleisch (nicht die Schwarte) ab und zu begießen.",
+      "Für die Knödel zwei Drittel der Kartoffeln roh fein reiben, in einem Tuch kräftig auspressen; die abgesetzte Stärke aus dem Saft aufheben. Das übrige Drittel kochen, heiß durchpressen und mit den rohen Kartoffeln, der Stärke, Salz und Muskat zu einem Teig verkneten.",
+      "Mit nassen Händen 8–10 Knödel formen und in leicht siedendem Salzwasser 20–25 Minuten gar ziehen lassen; das Wasser darf nicht sprudeln.",
+      "Den Ofen auf 230 °C Grill bzw. Oberhitze stellen und den Braten 10–15 Minuten weitergaren, bis die Kruste Blasen wirft und knackt.",
+      "Bratensaft durch ein Sieb gießen, das Gemüse durchdrücken, kurz einkochen und abschmecken. Braten in Scheiben schneiden und mit Soße und Knödeln servieren."
+     ],
+     "zeit_min": 180,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Schweinebraten – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Schweinebraten"
+      },
+      {
+       "titel": "Deutsche Küche – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Deutsche_K%C3%BCche"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Bekannt in Deutschland, Österreich und bei Bayern-Reisenden, aber nicht weltweit verbreitet."
+    },
+    {
+     "name": "Rinderrouladen",
+     "original": "Rinderrouladen",
+     "kurz": "Dünne Rindfleischscheiben mit Senf, Speck, Zwiebel und Gewürzgurke gefüllt, eingerollt und lange geschmort – mit Rotkohl und Klößen das deutsche Sonntagsessen schlechthin.",
+     "herkunft": "Rouladen gehören zu den Standardgerichten der deutschen bürgerlichen Küche und werden in allen Regionen gekocht, besonders zu Sonn- und Feiertagen. Ein Entstehungsort oder -datum ist nicht belegt; gefüllte, gerollte Fleischscheiben kennt die europäische Küche seit Langem. In Umfragen zum Lieblingsgericht der Deutschen landen Rouladen regelmäßig weit vorn. Typisch sind Rotkohl und Kartoffelklöße oder Salzkartoffeln dazu.",
+     "urrezept": "Dünne Scheiben aus der Rinderkeule, mit Senf bestrichen, mit Speck, Zwiebeln und Gewürzgurke belegt, aufgerollt, gebunden, scharf angebraten und in Brühe oder Wein geschmort.",
+     "heute": "Meist aus der Oberschale vom Metzger fertig geschnitten; die Soße oft mit Rotwein. Regional mit Hackfleisch, Karotte oder ohne Gurke gefüllt.",
+     "echt_tipps": [
+      "Fleisch für Rouladen aus der Oberschale nehmen, etwa 0,5 cm dünn",
+      "Kräftig mit Senf bestreichen – er würzt von innen",
+      "Rundum dunkel anbraten, das Röstaroma macht die Soße",
+      "Mindestens 90 Minuten sanft schmoren, bis eine Gabel leicht hineingleitet"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Rinderrouladen aus der Oberschale (je ca. 180 g)"
+      },
+      {
+       "menge": 4,
+       "einheit": "TL",
+       "zutat": "mittelscharfer Senf"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Scheiben Frühstücksspeck"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Gewürzgurken"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Butterschmalz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Karotte"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "trockener Rotwein"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Rinderbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblatt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Speisestärke zum Binden"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Rouladen flach ausbreiten, leicht salzen und pfeffern und dünn mit Senf bestreichen.",
+      "Mit je zwei Speckscheiben, einigen Zwiebelstreifen (eine Zwiebel) und einem Gurkenviertel belegen. Seiten einschlagen, fest aufrollen und mit Küchengarn oder Rouladennadeln fixieren.",
+      "Rouladen im heißen Butterschmalz im Schmortopf rundum kräftig braun anbraten und herausnehmen.",
+      "Zweite Zwiebel und Karotte würfeln und im Bratfett anrösten, Tomatenmark kurz mitrösten, mit Rotwein ablöschen und etwas einkochen.",
+      "Brühe und Lorbeer zugeben, Rouladen hineinlegen und zugedeckt bei kleiner Hitze 90–120 Minuten schmoren, dabei einmal wenden.",
+      "Rouladen herausnehmen, Garn entfernen. Soße durch ein Sieb passieren, mit der angerührten Stärke binden und abschmecken. Mit Rotkohl und Klößen oder Kartoffeln servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Roulade – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Roulade"
+      },
+      {
+       "titel": "Deutsche Küche – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Deutsche_K%C3%BCche"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Typisch deutsche Hausmannskost, außerhalb Mitteleuropas wenig bekannt."
+    },
+    {
+     "name": "Käsespätzle",
+     "original": "Kässpätzle (schwäbisch) / Kasspatzen (Allgäu)",
+     "kurz": "Frische Eierteig-Spätzle, schichtweise mit würzigem Bergkäse geschmolzen und mit Röstzwiebeln gekrönt – die Seele der schwäbischen und Allgäuer Küche.",
+     "herkunft": "Spätzle sind kleine Teigwaren aus Mehl, Eiern, Wasser und Salz aus dem Südwesten. Schon 1725 erwähnt der württembergische Arzt Rosinus Lentilius „Knöpflein“ und „Spazen“; die frühesten bekannten Rezepte stehen ab 1783 im sogenannten Göppinger Kochbuch. Seit März 2012 sind „Schwäbische Spätzle“ und „Schwäbische Knöpfle“ als geschützte geografische Angabe der EU eingetragen. Mit Käse überbacken haben sie besondere Tradition in Schwaben, im Allgäu und in Vorarlberg, wo man Käsknöpfle sagt.",
+     "urrezept": "Zäher Teig aus Mehl, Eiern, Wasser und Salz, vom nassen Brett mit dem Messer ins kochende Wasser geschabt, abwechselnd mit geriebenem Bergkäse geschichtet und mit in Butter gebräunten Zwiebeln belegt.",
+     "heute": "Viele drücken den Teig mit Presse oder Hobel ins Wasser. Als Käse nimmt man Emmentaler, Bergkäse oder Allgäuer Sorten; dazu gibt es grünen Salat oder Kartoffelsalat.",
+     "echt_tipps": [
+      "Teig so lange schlagen, bis er Blasen wirft und zäh vom Löffel reißt",
+      "Klassisch vom Brett schaben; mit dem Hobel werden sie kürzer (Knöpfle)",
+      "Spätzle tropfnass mit dem Käse schichten, damit er schmilzt",
+      "Zwiebeln geduldig goldbraun braten – sie tragen den halben Geschmack"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Allgäu",
+       "was": "Kasspatzen mit mehreren kräftigen Allgäuer Käsesorten, in der Pfanne auf den Tisch."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Weizenmehl (Type 405 oder Spätzlemehl)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 120,
+       "einheit": "ml",
+       "zutat": "Wasser (oder Mineralwasser)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "würziger Bergkäse, gerieben"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Emmentaler, gerieben"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Schnittlauchröllchen"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Mehl, Eier, Salz und Wasser mit einem Kochlöffel 5 Minuten kräftig zu einem zähen, glatten Teig schlagen, bis er Blasen wirft. 15 Minuten ruhen lassen.",
+      "Zwiebeln in feine Ringe schneiden und in der Butter bei mittlerer Hitze 15 Minuten goldbraun braten.",
+      "Ofen auf 100 °C stellen und eine Auflaufform darin anwärmen. Beide Käse mischen.",
+      "In einem großen Topf Salzwasser aufkochen. Teig portionsweise vom nassen Brett schaben oder durch Presse oder Hobel ins Wasser drücken.",
+      "Sobald die Spätzle oben schwimmen, mit dem Schaumlöffel herausheben, tropfnass in die warme Form geben, mit Käse bestreuen und so weiter schichten.",
+      "Zum Schluss pfeffern, die Röstzwiebeln obenauf geben und mit Schnittlauch bestreuen. Sofort servieren."
+     ],
+     "zeit_min": 50,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Spätzle – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Sp%C3%A4tzle"
+      },
+      {
+       "titel": "Käsespätzle – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/K%C3%A4sesp%C3%A4tzle"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Im Alpenraum und in deutschsprachigen Ländern sehr beliebt, außerhalb davon vor allem in deutschen Restaurants zu finden."
+    },
+    {
+     "name": "Kartoffelsalat",
+     "original": "Kartoffelsalat (süddeutsch mit Brühe, norddeutsch mit Mayonnaise)",
+     "kurz": "Im Süden lauwarm mit Brühe, Essig und Öl, im Norden mit Mayonnaise – über die richtige Art streitet ganz Deutschland. Mit Würstchen das beliebteste Essen an Heiligabend.",
+     "herkunft": "Das älteste bekannte Kartoffelsalat-Rezept steht in einem Werk des österreichischen Abtes Caspar Plautz von 1621; in deutschen Kochbüchern finden sich ähnliche Rezepte um 1800. Heute ist der Salat eine der häufigsten Beilagen des Landes, mit klarer Grenze: Im Norden meist mit mayonnaisehaltigem Dressing, im Süden mit einem Sud aus Fleischbrühe, Essig, Öl und Senf. Würstchen mit Kartoffelsalat sind laut Umfragen das beliebteste Gericht an Heiligabend.",
+     "urrezept": "Gekochte, warm geschnittene Kartoffeln mit Zwiebeln, Essig, Öl, Salz und Pfeffer angemacht.",
+     "heute": "Süddeutsch mit heißer Brühe und Gurke oder Speck, norddeutsch mit Mayonnaise, Ei, Gewürzgurke und Apfel. Beliebt zu Würstchen, Schnitzel, Frikadellen und beim Grillen.",
+     "echt_tipps": [
+      "Festkochende Kartoffeln nehmen, sie zerfallen nicht",
+      "Kartoffeln noch warm schneiden und mit der heißen Brühe übergießen – so saugen sie den Geschmack auf",
+      "Mindestens eine Stunde durchziehen lassen und vor dem Servieren nachwürzen",
+      "Süddeutscher Salat darf leicht „schlotzig“ (sämig) sein, nicht trocken"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Schwaben und Bayern",
+       "was": "Lauwarmer Salat mit Brühe, Essig und Öl, oft mit Schnittlauch oder Speck."
+      },
+      {
+       "wer": "Norddeutschland",
+       "was": "Kalter Salat mit Mayonnaise, Ei, Gewürzgurke und manchmal Apfel."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "festkochende Kartoffeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Fleisch- oder Gemüsebrühe"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Weißweinessig"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "mittelscharfer Senf"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 5,
+       "einheit": "EL",
+       "zutat": "neutrales Pflanzenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Salatgurke (nach Belieben)"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Schnittlauchröllchen"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Kartoffeln mit Schale in Salzwasser 20–25 Minuten garen, bis sie gerade weich sind. Abgießen, ausdampfen lassen und noch warm pellen.",
+      "Zwiebel sehr fein würfeln und mit Brühe, Essig, Senf, Zucker, Salz und Pfeffer aufkochen.",
+      "Kartoffeln in dünne Scheiben schneiden, in eine Schüssel geben und mit dem heißen Sud übergießen. Vorsichtig mischen und 30 Minuten ziehen lassen.",
+      "Öl unterheben. Nach Belieben Gurke in hauchdünnen Scheiben salzen, 10 Minuten ziehen lassen, ausdrücken und unterheben.",
+      "Noch einmal abschmecken, mit Schnittlauch bestreuen und lauwarm servieren."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Kartoffelsalat – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Kartoffelsalat"
+      },
+      {
+       "titel": "YouGov: Die Lieblingsgerichte der Deutschen zu Weihnachten",
+       "url": "https://yougov.com/de-de/artikel/51178-die-lieblingsgerichte-und-lieblingslebensmittel-der-deutschen-zu-weihnachten"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Als „German potato salad“ in Nordamerika bekannt, aber nicht weltweit als eigenes Gericht verbreitet."
+    },
+    {
+     "name": "Laugenbrezel",
+     "original": "Brezel / Breze (bairisch) / Brezn",
+     "kurz": "Dunkelbraun glänzend, mit grobem Salz, außen knackig und innen weich – die Brezel ist das Wahrzeichen der süddeutschen Bäckereien. International als „pretzel“ bekannt.",
+     "herkunft": "Die Form ist sehr alt: Schon Buchmalereien aus Salzburg um 1050 bis 1090 zeigen brezelartiges Gebäck beim Abendmahl, und das Bäckerwappen am Speyerer Dom von 1111 trägt eine Brezel. Zwei bekannte Geschichten sind Legenden: dass ein Bäcker in Bad Urach 1477 die Brezel erfand, um seinen Kopf zu retten, und dass in München 1839 ein Bäcker versehentlich Lauge statt Zuckerwasser nahm. Die Bayerische Breze ist seit 2014 als geschützte geografische Angabe der EU eingetragen. Die schwäbische Brezel hat dünne Ärmchen und einen dicken, eingeschnittenen „Bauch“, die bayerische dickere Arme und einen wild aufgerissenen Bauch.",
+     "urrezept": "Hefeteig aus Weizenmehl, Wasser, Salz und wenig Fett, zu Strängen gerollt, geschlungen, kurz in Natronlauge getaucht, mit grobem Salz bestreut und heiß gebacken.",
+     "heute": "Zum Frühstück mit Butter, als Begleiter zu Weißwurst und Obatzda, im Biergarten als Riesenbrezel. Laugengebäck gibt es auch als Stange, Brötchen und Croissant.",
+     "echt_tipps": [
+      "Die echte Farbe kommt nur mit Lauge; Natron-Wasser ergibt eine hellere, mildere Variante",
+      "Beim Arbeiten mit Lauge Handschuhe und Schutzbrille tragen, kein Aluminiumblech verwenden",
+      "Geformte Brezeln unbedeckt im Kühlschrank anhauten lassen, dann lassen sie sich sicher tauchen",
+      "Den dicken Bauch vor dem Backen einschneiden, damit er schön aufreißt"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Schwaben",
+       "was": "Dünne, knusprige Ärmchen und ein dicker, eingeschnittener Bauch; etwas mehr Butter im Teig."
+      },
+      {
+       "wer": "Bayern",
+       "was": "Bayerische Breze mit dickeren Armen und wild aufgerissenem Bauch (EU-geschützt)."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Weizenmehl Type 550"
+      },
+      {
+       "menge": 280,
+       "einheit": "ml",
+       "zutat": "lauwarmes Wasser"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "frische Hefe (oder 7 g Trockenhefe)"
+      },
+      {
+       "menge": 10,
+       "einheit": "g",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "weiche Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "fertige 4-%-Brezellauge aus dem Handel (oder 1 l Wasser mit 4 EL Natron)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "grobes Brezelsalz"
+      }
+     ],
+     "portionen": 10,
+     "schritte": [
+      "Hefe im Wasser auflösen, mit Mehl, Salz und Butter 8–10 Minuten zu einem festen, glatten Teig kneten. Zugedeckt 45 Minuten gehen lassen.",
+      "Teig in 10 Stücke teilen, zu Strängen von etwa 50 cm rollen, die Enden dünn und die Mitte dick lassen.",
+      "Jeden Strang zu einem U legen, die Enden zweimal umeinanderschlingen und auf den dicken Bauch drücken.",
+      "Brezeln auf ein mit Backpapier belegtes Brett legen und unbedeckt 30 Minuten in den Kühlschrank stellen, bis sie eine Haut bekommen.",
+      "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Mit Handschuhen jede Brezel 5–10 Sekunden in die kalte Lauge tauchen (Natron-Variante: 30 Sekunden in das kochende Natron-Wasser) und auf ein mit Backpapier belegtes Stahlblech setzen.",
+      "Bauch mit einem scharfen Messer einschneiden, mit grobem Salz bestreuen und 15–18 Minuten dunkelbraun backen."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Brezel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Brezel"
+      },
+      {
+       "titel": "Pretzel – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Pretzel"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „pretzel“ weltweit bekannt und auf mehreren Kontinenten in Bäckereien, an Imbissständen und im Supermarkt zu haben."
+    },
+    {
+     "name": "Schwarzwälder Kirschtorte",
+     "original": "Schwarzwälder Kirschtorte",
+     "kurz": "Schokoladenbiskuit mit Kirschwasser getränkt, Sauerkirschen, viel Sahne und Schokoraspeln – Deutschlands berühmteste Torte, international „Black Forest cake“.",
+     "herkunft": "Wer die Torte erfunden hat, ist umstritten. Der Konditor Josef Keller behauptete 1975, er habe sie im Café Agner in Bad Godesberg erfunden, nach Angabe seines Sohnes 1915; der Tübinger Stadtarchivar nennt dagegen den Konditor Erwin Hildenbrand (1930). Die bisher älteste bekannte schriftliche Nennung des Namens ist eine Verordnung der Stadt Brandenburg an der Havel vom 17. Februar 1915. Nach den deutschen Leitsätzen für feine Backwaren muss eine Schwarzwälder Kirschtorte Kirschwasser enthalten, und zwar deutlich schmeckbar. Der Name bezieht sich auf das Kirschwasser aus dem Schwarzwald; ob die Torte selbst dort entstand, ist nicht belegt.",
+     "urrezept": "Schokoladen- oder Kakaobiskuit, mit Kirschwasser getränkt, gefüllt mit Sauerkirschen und geschlagener Sahne, außen mit Sahne eingestrichen und mit Schokoladenraspeln und Kirschen verziert.",
+     "heute": "Die Klassikerin jedes Konditorei-Tresens; im Ausland oft ohne Alkohol oder mit Kirschkompott. Es gibt sie als Dessert im Glas, als Roulade und als Eis.",
+     "echt_tipps": [
+      "Ohne deutlich schmeckbares Kirschwasser darf sie in Deutschland nicht so heißen",
+      "Biskuit am Vortag backen, dann lässt er sich sauber in drei Böden schneiden",
+      "Sahne sehr kalt und mit Sahnefestiger schlagen, damit die Torte stabil steht",
+      "Vor dem Anschneiden mindestens drei Stunden kühlen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 180,
+       "einheit": "g",
+       "zutat": "Zucker für den Biskuit"
+      },
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Speisestärke"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Kakaopulver, ungesüßt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 720,
+       "einheit": "ml",
+       "zutat": "Glas Sauerkirschen (ca. 350 g abgetropft)"
+      },
+      {
+       "menge": 25,
+       "einheit": "g",
+       "zutat": "Speisestärke für die Kirschen"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Zucker für die Kirschen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Zimt"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Kirschwasser"
+      },
+      {
+       "menge": 800,
+       "einheit": "ml",
+       "zutat": "Schlagsahne, gut gekühlt"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Puderzucker"
+      },
+      {
+       "menge": 2,
+       "einheit": "Pck",
+       "zutat": "Sahnefestiger"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Zartbitter-Schokoraspeln"
+      },
+      {
+       "menge": 12,
+       "einheit": "Stk",
+       "zutat": "Kirschen zum Verzieren"
+      }
+     ],
+     "portionen": 12,
+     "schritte": [
+      "Ofen auf 175 °C vorheizen, eine Springform (26 cm) am Boden mit Backpapier belegen. Eier mit Zucker 8–10 Minuten sehr schaumig schlagen.",
+      "Mehl, Stärke, Kakao und Backpulver darübersieben und vorsichtig unterheben. In die Form füllen und 30–35 Minuten backen. Auskühlen lassen, am besten über Nacht.",
+      "Kirschen abtropfen lassen und 250 ml Saft auffangen. Saft mit Zucker und Zimt aufkochen, mit der angerührten Stärke binden, Kirschen unterheben und abkühlen lassen.",
+      "Biskuit zweimal waagerecht durchschneiden. Den unteren Boden mit etwa einem Drittel des Kirschwassers tränken und die Kirschmasse daraufstreichen.",
+      "Sahne mit Puderzucker und Sahnefestiger steif schlagen. Eine Schicht Sahne auf die Kirschen streichen, zweiten Boden auflegen, tränken, wieder Sahne, dann den dritten Boden auflegen und tränken.",
+      "Torte rundum mit Sahne einstreichen, den Rand mit Schokoraspeln bedecken, zwölf Sahnetupfen aufspritzen, je eine Kirsche daraufsetzen und die Mitte mit Raspeln bestreuen. Mindestens 3 Stunden kühlen."
+     ],
+     "zeit_min": 240,
+     "schwierigkeit": "schwer",
+     "quellen": [
+      {
+       "titel": "Schwarzwälder Kirschtorte – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Schwarzw%C3%A4lder_Kirschtorte"
+      },
+      {
+       "titel": "Black Forest gateau – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Black_Forest_gateau"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „Black Forest cake/gateau“ weltweit eine der bekanntesten Torten, in Konditoreien auf allen Kontinenten verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Österreich",
+   "iso2": "AT",
+   "referenz": {
+    "name_des_gerichts": "Wiener Schnitzel",
+    "schon_vorhanden": true,
+    "warum": "Das Wiener Schnitzel gilt im In- und Ausland als das österreichische Nationalgericht; die englische Wikipedia führt es als einziges Nationalgericht Österreichs, und es steht im Register der Traditionellen Lebensmittel des österreichischen Landwirtschaftsministeriums. Den Namen „Wiener Schnitzel“ schützt das Österreichische Lebensmittelbuch für die Kalbfleisch-Variante. Kein ernsthafter Gegenkandidat; der Apfelstrudel wird manchmal ebenfalls „Nationalspeise“ genannt.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Austria",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Wiener Schnitzel – Traditionelle Lebensmittel, Bundesministerium (Österreich)",
+      "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/speisen/wiener_schnitzel.html"
+     },
+     {
+      "titel": "Wiener Schnitzel – Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Wiener_Schnitzel"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Sachertorte (europa_nord_ost.json)",
+     "feld": "herkunft",
+     "alt": "Der Streit endete 1963 mit einem Vergleich: Das Hotel nennt seine Torte ‚Original Sacher-Torte‘, Demel die seine ‚Eduard-Sacher-Torte‘.",
+     "neu": "Der Streit endete 1963 mit einer außergerichtlichen Einigung: Das Hotel nennt seine Torte ‚Original Sacher-Torte‘; Demel versah seine zunächst mit dem Siegel ‚Eduard-Sacher-Torte‘ und nennt sie heute ‚Demels Sachertorte‘.",
+     "grund": "Heutiger Name bei Demel fehlte; die Fassung in europa_west_sued.json nennt ihn bereits richtig.",
+     "quelle": "https://de.wikipedia.org/wiki/Sachertorte"
+    },
+    {
+     "gericht": "Sachertorte (europa_nord_ost.json)",
+     "feld": "herkunft",
+     "alt": "Die Torte geht auf Franz Sacher zurück, der sie 1832 als 16-jähriger Kochlehrling für Fürst Metternich gebacken haben soll …",
+     "neu": "… gebacken haben soll; diese Geschichte stützt sich auf eine spätere Aussage seines Sohnes, zeitgenössische Belege gibt es nicht.",
+     "grund": "Die Entstehung 1832 ist nur überliefert; europa_west_sued.json stellt das bereits korrekt dar – beide Dateien angleichen.",
+     "quelle": "https://en.wikipedia.org/wiki/Sachertorte"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Tafelspitz",
+     "original": "Tafelspitz (Wiener gesottenes Rindfleisch)",
+     "kurz": "Zartes Rindfleisch, sanft in Brühe gegart, dazu Apfelkren, Schnittlauchsauce und Röstkartoffeln – und die Suppe vorweg. Wiener Hofküche zum Nachkochen.",
+     "herkunft": "Tafelspitz ist sowohl ein Teilstück der Rinderkeule als auch das Gericht daraus: ein ganzes Stück Rindfleisch, in Wasser mit Suppengrün oder in Brühe gekocht und in Scheiben geschnitten. Gesottenes Rindfleisch vom Hinterschlegel gilt als Leibspeise Kaiser Franz Josephs I.; der Name wird damit erklärt, dass es bei Hof als letzter Fleischgang auf die Tafel kam – belegt ist diese Deutung nicht. Gesottenes Rindfleisch hat in Wien eine lange Tradition mit vielen Teilstücken wie Kavalierspitz oder Schulterscherzl; die österreichische Tageszeitung Kurier vergibt seit 1999 einen eigenen Tafelspitz-Preis an Restaurants.",
+     "urrezept": "Ein ganzes Stück Tafelspitz mit Knochen, Wurzelgemüse und einer angerösteten Zwiebel in Wasser stundenlang knapp unter dem Siedepunkt gegart; die Brühe als Suppe, das Fleisch mit Kren (Meerrettich) und Beilagen.",
+     "heute": "Oft im Kupfertopf mit der Suppe serviert: erst die Brühe mit Nudeln oder Frittaten, dann Fleisch mit Apfelkren, Schnittlauchsauce, Röstkartoffeln und Rahmspinat; gern mit Markknochen auf Schwarzbrot.",
+     "echt_tipps": [
+      "Fleisch in heißes, nicht kaltes Wasser legen, dann bleibt es saftiger",
+      "Nie sprudelnd kochen – nur leise ziehen lassen, sonst wird es faserig",
+      "Eine halbierte Zwiebel ohne Fett schwarz anrösten: Sie färbt die Suppe goldbraun",
+      "Gegen die Faser in fingerdicke Scheiben schneiden"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1.5,
+       "einheit": "kg",
+       "zutat": "Tafelspitz vom Rind (mit Fettdeckel)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Rindsknochen (Markknochen)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, ungeschält halbiert"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Petersilienwurzel"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Knollensellerie"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lauchstange"
+      },
+      {
+       "menge": 10,
+       "einheit": "Stk",
+       "zutat": "Pfefferkörner"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblätter"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "säuerliche Äpfel für den Apfelkren"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "frisch geriebener Kren (Meerrettich)"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Sauerrahm für die Schnittlauchsauce"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "hart gekochtes Ei"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Schnittlauch"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "festkochende Kartoffeln für Röstkartoffeln"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Butterschmalz"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Zwiebelhälften mit der Schnittfläche in einer trockenen Pfanne fast schwarz rösten. Knochen kurz kalt abspülen.",
+      "In einem großen Topf etwa 4 l Wasser aufkochen, Knochen und Fleisch einlegen, Hitze sofort reduzieren und den aufsteigenden Schaum abschöpfen.",
+      "Röstzwiebel, Pfeffer und Lorbeer zugeben und das Fleisch knapp unter dem Siedepunkt 2,5–3 Stunden ziehen lassen. In der letzten Stunde das grob geschnittene Gemüse und das Salz zugeben.",
+      "Für den Apfelkren Äpfel fein reiben, sofort mit Zitronensaft mischen und den Kren unterrühren. Für die Schnittlauchsauce das Eigelb zerdrücken, mit Sauerrahm glatt rühren, gehacktes Eiweiß und Schnittlauch unterheben, salzen.",
+      "Kartoffeln kochen, auskühlen lassen, in Scheiben schneiden und mit gehackter Zwiebel im Butterschmalz goldbraun rösten.",
+      "Suppe abseihen und abschmecken, als Vorspeise servieren. Das Fleisch gegen die Faser in Scheiben schneiden und mit etwas heißer Suppe, Apfelkren, Schnittlauchsauce und Röstkartoffeln anrichten."
+     ],
+     "zeit_min": 210,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Tafelspitz (Gericht) – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Tafelspitz_(Gericht)"
+      },
+      {
+       "titel": "Tafelspitz – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Tafelspitz"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Klassiker der Wiener Küche, international aber vor allem Wien-Reisenden bekannt."
+    },
+    {
+     "name": "Kaiserschmarrn",
+     "original": "Kaiserschmarrn",
+     "kurz": "Ein fluffiger Pfannkuchen, in der Pfanne in Stücke gerissen, karamellisiert und mit Staubzucker bestreut – dazu Zwetschkenröster. Österreichs liebste Süßspeise.",
+     "herkunft": "Der Name verweist auf Kaiser Franz Joseph I., doch wie die Speise zu ihm kam, erzählen nur Legenden: Mal soll ein Hofkonditor 1854 für Kaiserin Elisabeth eine leichte Mehlspeise erfunden haben, die dann der Kaiser aß; mal soll ein Senn („Kaser“) dem Kaiser nach einer Jagd einen „Kaserschmarrn“ serviert haben. Belegt ist keine dieser Geschichten. „Schmarrn“ bedeutet im Bairisch-Österreichischen etwas Zerrissenes und auch „Unsinn“. In der Zeit der Donaumonarchie verbreitete sich das Gericht im ganzen Habsburgerreich.",
+     "urrezept": "Dicker Eierteig aus Mehl, Milch, Eiern und Zucker, in Butter gebacken, mit zwei Gabeln zerrissen, mit Rosinen versetzt und mit Zucker bestreut; dazu Zwetschkenröster (Pflaumenkompott).",
+     "heute": "Traditionell mit Zwetschkenröster, heute oft auch mit Apfelmus oder Preiselbeeren; mit oder ohne Rosinen. Auf Almhütten wird er gern in der Pfanne serviert.",
+     "echt_tipps": [
+      "Eiweiß getrennt steif schlagen und unterheben, dann wird der Schmarrn luftig",
+      "Bei mittlerer Hitze backen und erst wenden, wenn die Unterseite goldbraun ist",
+      "Zum Schluss mit etwas Zucker und Butter in der Pfanne karamellisieren",
+      "Rosinen vorher in Rum oder Wasser einweichen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Eier, getrennt"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 130,
+       "einheit": "g",
+       "zutat": "glattes Weizenmehl"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Kristallzucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck",
+       "zutat": "Vanillezucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Rosinen"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Rum oder Wasser zum Einweichen"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zucker zum Karamellisieren"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Staubzucker (Puderzucker)"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Zwetschken (Pflaumen) für den Röster"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Zucker für den Röster"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zimtstange"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Für den Röster Zwetschken entsteinen und vierteln, mit Zucker, Zimt und einem Schuss Wasser 15 Minuten weich dünsten.",
+      "Rosinen einweichen. Eigelb mit Milch, Mehl, Vanillezucker und Salz glatt rühren.",
+      "Eiweiß mit dem Kristallzucker steif schlagen und locker unter den Teig heben.",
+      "Die Hälfte der Butter in einer großen Pfanne schmelzen, Teig etwa 2 cm hoch eingießen, Rosinen darüberstreuen und bei mittlerer Hitze 5 Minuten backen, bis die Unterseite goldbraun ist.",
+      "Teig vierteln, wenden und weitere 3–4 Minuten backen. Mit zwei Gabeln in mundgerechte Stücke reißen.",
+      "Restliche Butter und 2 EL Zucker zugeben und unter Schwenken kurz karamellisieren. Mit Staubzucker bestreuen und mit dem Zwetschkenröster servieren."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Kaiserschmarrn – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Kaiserschmarrn"
+      },
+      {
+       "titel": "Kaiserschmarrn – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Kaiserschmarrn"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Im Alpenraum allgegenwärtig, außerhalb Mitteleuropas aber wenig verbreitet."
+    },
+    {
+     "name": "Apfelstrudel",
+     "original": "Apfelstrudel (Wiener Apfelstrudel)",
+     "kurz": "Hauchdünn von Hand ausgezogener Teig um säuerliche Äpfel, Rosinen, Zimt und Butterbrösel – warm mit Schlagobers oder Vanillesoße. International „apple strudel“.",
+     "herkunft": "Der Strudel kam während der Habsburgermonarchie aus Ungarn nach Wien; den hauchdünn gezogenen Teig sollen die Ungarn zur Zeit der osmanischen Belagerungen im 16. und 17. Jahrhundert kennengelernt haben. Schriftlich erwähnt wird der Apfelstrudel erstmals 1696. Er steht im Register der Traditionellen Lebensmittel Österreichs (gemeinsam mit Milchrahm- und Topfenstrudel) und wird oft als österreichische Nationalspeise bezeichnet. Die Füllung aus säuerlichen Apfelscheiben, dunklen Rosinen und in Butter gerösteten Semmelbröseln mit Zimt und Zucker ist bis heute klassisch.",
+     "urrezept": "Strudelteig aus Mehl, Wasser, Öl und Salz, auf einem bemehlten Tuch über den Handrücken hauchdünn ausgezogen, mit Butter beträufelt, mit Apfelscheiben, Rosinen, Butterbröseln, Zucker und Zimt belegt, mithilfe des Tuchs eingerollt und gebacken.",
+     "heute": "In Konditoreien und Kaffeehäusern meist aus gezogenem Teig, zu Hause oft mit fertigem Strudel- oder Blätterteig. Warm mit Schlagobers, Vanillesoße oder Vanilleeis.",
+     "echt_tipps": [
+      "Teig gut kneten, mit Öl bestreichen und mindestens 30 Minuten warm ruhen lassen – dann lässt er sich ziehen",
+      "Über die Handrücken ausziehen, nicht mit den Fingerspitzen, sonst reißt er",
+      "Säuerliche, feste Äpfel nehmen, damit die Füllung nicht matschig wird",
+      "Dicke Teigränder abschneiden, bevor man rollt"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "glattes Weizenmehl (Type 480 oder 405)"
+      },
+      {
+       "menge": 125,
+       "einheit": "ml",
+       "zutat": "lauwarmes Wasser"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "neutrales Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "säuerliche Äpfel"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zimt"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "dunkle Rosinen"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 120,
+       "einheit": "g",
+       "zutat": "Butter (für Brösel und zum Bestreichen)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Staubzucker zum Bestreuen"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Mehl, Wasser, Öl und Salz 10 Minuten zu einem glatten, seidigen Teig kneten. Zur Kugel formen, mit Öl bestreichen und zugedeckt 30–60 Minuten bei Raumtemperatur ruhen lassen.",
+      "Äpfel schälen, entkernen, in dünne Scheiben schneiden und mit Zitronensaft, Zucker, Zimt und Rosinen mischen. Brösel in 40 g Butter goldbraun rösten. Restliche Butter schmelzen.",
+      "Ofen auf 190 °C Ober-/Unterhitze vorheizen. Ein großes Tuch mit Mehl bestäuben, Teig darauf ausrollen und dann mit bemehlten Handrücken vorsichtig zu einem papierdünnen Rechteck ausziehen. Dicke Ränder abschneiden.",
+      "Teig mit etwas flüssiger Butter beträufeln, auf zwei Dritteln die Brösel und darauf die Äpfel verteilen.",
+      "Seiten einschlagen und den Strudel mit Hilfe des Tuchs aufrollen. Mit der Naht nach unten auf ein Blech mit Backpapier legen und mit Butter bestreichen.",
+      "40–45 Minuten goldbraun backen, dabei zweimal mit Butter bestreichen. Etwas abkühlen lassen, mit Staubzucker bestreuen und lauwarm servieren."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "schwer",
+     "quellen": [
+      {
+       "titel": "Apfelstrudel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Apfelstrudel"
+      },
+      {
+       "titel": "Apple strudel – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Apple_strudel"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „apple strudel“ weltweit bekannt und auf mehreren Kontinenten in Cafés, Bäckereien und Tiefkühlregalen zu finden."
+    },
+    {
+     "name": "Wiener Saftgulasch",
+     "original": "Saftgulasch / Rindsgulasch (Wiener Art)",
+     "kurz": "Rindfleisch, das nur im eigenen Saft mit sehr viel Zwiebeln und Paprika schmort, bis die Soße dunkel und sämig ist – mit Semmel oder Knödel. Nicht zu verwechseln mit der ungarischen Gulaschsuppe.",
+     "herkunft": "Das Gericht stammt von ungarischen Hirtenspeisen ab. Was man außerhalb Ungarns „Gulasch“ nennt, heißt dort Pörkölt oder Paprikás; ungarisch gulyás ist eine Suppe. In Österreich ist es zuerst 1827 in Anna Dorns „Großem Wiener Kochbuch“ als „Ungarisches Kolaschfleisch“ belegt. Daraus entwickelte sich in Wien das Saftgulasch: Rindswadschinken wird ohne Mehl und mit sehr wenig Wasser geschmort, der Saft immer wieder eingekocht – so entsteht die dunkle, kräftige Soße. Mit Würstel, Spiegelei und Essiggurke heißt es Fiakergulasch, nach den Wiener Kutschern.",
+     "urrezept": "Wadschinken in großen Würfeln mit gleich viel Zwiebeln in Schmalz, edelsüßem Paprika, Kümmel, Majoran und etwas Essig langsam geschmort, nur mit wenig Wasser, bis die Zwiebeln ganz zerfallen.",
+     "heute": "Im Beisl mit Kaisersemmel oder Semmelknödel, als Fiakergulasch mit Frankfurter Würstel, Spiegelei und gefächerter Gurke. Aufgewärmt schmeckt es am zweiten Tag am besten.",
+     "echt_tipps": [
+      "Zwiebeln und Fleisch etwa im Verhältnis 1 : 1 – die Zwiebeln binden die Soße",
+      "Paprikapulver nie in heißem Fett anbrennen lassen, sonst wird es bitter",
+      "Kein Mehl: Die Soße wird nur durch Einkochen und die Zwiebeln sämig",
+      "Wadschinken (Rinderwade) nehmen – das Bindegewebe macht die Soße glänzend"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Fiakergulasch",
+       "was": "Wiener Variante mit gebratenem Frankfurter Würstel, Spiegelei und fächerförmig geschnittener Essiggurke."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Rindswadschinken (Rinderwade)"
+      },
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Schweineschmalz oder Öl"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "edelsüßes Paprikapulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "scharfes Paprikapulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Weißweinessig"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kümmel, gemahlen"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Majoran, getrocknet"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblatt"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 750,
+       "einheit": "ml",
+       "zutat": "Wasser (nach und nach)"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Fleisch in 4–5 cm große Würfel schneiden, Zwiebeln fein schneiden.",
+      "Zwiebeln im Schmalz bei mittlerer Hitze 20–25 Minuten goldbraun rösten.",
+      "Topf vom Herd nehmen, Tomatenmark und beide Paprikapulver einrühren und sofort mit Essig und etwa 150 ml Wasser ablöschen.",
+      "Fleisch, Salz, Kümmel, Majoran, gehackten Knoblauch und Lorbeer zugeben. Zugedeckt bei kleiner Hitze 2,5–3 Stunden schmoren.",
+      "Immer nur so viel Wasser nachgießen, dass nichts anbrennt; den Saft zwischendurch einkochen lassen, bis er dunkel glänzt.",
+      "Wenn das Fleisch weich ist und die Zwiebeln zerfallen sind, abschmecken und mit Semmel oder Knödel servieren."
+     ],
+     "zeit_min": 200,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Gulasch – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Gulasch"
+      },
+      {
+       "titel": "Goulash – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Goulash"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Gulasch ist weltweit bekannt, gilt aber als ungarisch; die Wiener Saftgulasch-Variante ist vor allem in Österreich verbreitet."
+    },
+    {
+     "name": "Tiroler Speckknödel",
+     "original": "Speckknödel (Tiroler Knödel)",
+     "kurz": "Brotknödel mit geräuchertem Speck und Kräutern, in kräftiger Rindsuppe oder mit Sauerkraut – Hüttenessen der Tiroler Berge.",
+     "herkunft": "Knödel aus altbackenem Brot sind im ganzen Alpenraum ein Resteessen der Bauernküche: Brot, Milch, Eier und was die Räucherkammer hergab. In Tirol und Südtirol ist der Speckknödel besonders verbreitet; als Tiroler Knödel bezeichnet man auch eine Variante mit magerem Geselchtem statt Speck. Man isst sie in Rindsuppe oder als Hauptgericht mit Sauerkraut, Krautsalat oder grünem Salat. Ein belegtes Entstehungsdatum gibt es nicht.",
+     "urrezept": "Würfel von altbackenem Weißbrot mit Milch und Eiern eingeweicht, mit gewürfeltem Speck, Zwiebel und Petersilie vermengt, mit etwas Mehl gebunden, zu Knödeln gedreht und in Salzwasser oder Suppe gekocht.",
+     "heute": "Als Suppeneinlage in klarer Rindsuppe oder „trocken“ mit Sauerkraut und zerlassener Butter; oft mit Schnittlauch bestreut. Es gibt auch Käse- und Spinatknödel.",
+     "echt_tipps": [
+      "Nur gut abgetrocknetes Knödelbrot verwenden, frisches wird matschig",
+      "Masse 15 Minuten ziehen lassen, bevor man formt",
+      "Mit nassen Händen fest drehen, damit die Knödel nicht zerfallen",
+      "Einen Probeknödel kochen; zerfällt er, etwas Mehl oder Brösel zugeben"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Knödelbrot (Würfel von altbackenen Semmeln)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Tiroler Speck oder Bauchspeck, fein gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie und Schnittlauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "kräftige Rindsuppe zum Servieren"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Zwiebel fein würfeln und mit dem Speck in Butter glasig anschwitzen, etwas abkühlen lassen.",
+      "Milch mit Eiern, Salz und Muskat verquirlen, über das Knödelbrot gießen, Speck, Zwiebel und Kräuter zugeben und alles locker vermengen. 15 Minuten ziehen lassen.",
+      "Mehl unterkneten. Mit nassen Händen 8 Knödel fest formen.",
+      "Knödel in leicht wallendem Salzwasser 15 Minuten gar ziehen lassen.",
+      "Rindsuppe erhitzen, je zwei Knödel in einen tiefen Teller geben, mit Suppe übergießen und mit Schnittlauch bestreuen – oder mit Sauerkraut servieren."
+     ],
+     "zeit_min": 45,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Speckknödel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Speckkn%C3%B6del"
+      },
+      {
+       "titel": "Knödel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Kn%C3%B6del"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Regionale Alpenküche (Tirol, Südtirol, Bayern), außerhalb kaum verbreitet."
+    },
+    {
+     "name": "Marillenknödel",
+     "original": "Marillenknödel",
+     "kurz": "Eine ganze Marille (Aprikose) in zartem Topfenteig, gekocht und in goldenen Butterbröseln gewälzt – Österreichs Sommer-Süßspeise.",
+     "herkunft": "Obstknödel sind in der österreichischen Mehlspeisküche seit Langem verbreitet; Marillenknödel besonders in den Marillengebieten wie der Wachau in Niederösterreich und dem Vinschgau in Südtirol. Als Teig dienen vor allem Topfenteig, Kartoffelteig oder Brandteig. Die gekochten Knödel werden in gebräunten Bröseln gewälzt und mit Staubzucker bestreut. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Ganze, entkernte Marillen, statt Kern mit einem Stück Würfelzucker gefüllt, in Kartoffel- oder Topfenteig gehüllt, in Salzwasser gekocht und in Butterbröseln gewälzt.",
+     "heute": "Meist mit Topfenteig, in der Marillenzeit im Juli in jedem Gasthaus der Wachau. Ähnlich gibt es Zwetschkenknödel im Spätsommer.",
+     "echt_tipps": [
+      "Reife, aber feste Marillen nehmen",
+      "Statt des Kerns ein Stück Würfelzucker hineinstecken",
+      "Teig gut um die Frucht schließen, damit kein Wasser eindringt",
+      "Nur leise sieden lassen – sprudelndes Wasser reißt die Knödel auf"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Wachau",
+       "was": "Marillenknödel aus der Wachauer Marille, dem bekanntesten Marillenanbaugebiet Österreichs."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Topfen (Quark, 20 % Fett), gut abgetropft"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "weiche Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "griffiges Weizenmehl"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Weizengrieß"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Marillen (Aprikosen)"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Würfelzucker"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Butter für die Brösel"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zucker für die Brösel"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Staubzucker zum Bestreuen"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Topfen, weiche Butter, Ei und Salz glatt rühren, Mehl und Grieß unterkneten. Teig zugedeckt 30 Minuten kühl ruhen lassen.",
+      "Marillen waschen, seitlich aufschneiden, den Kern entfernen und je ein Stück Würfelzucker hineinstecken.",
+      "Teig zu einer Rolle formen und in 8 Stücke teilen. Jedes Stück flach drücken, eine Marille daraufsetzen, rundum einschlagen und mit bemehlten Händen glatt rollen.",
+      "Knödel in leicht siedendem Salzwasser 12–15 Minuten ziehen lassen, bis sie oben schwimmen.",
+      "Inzwischen Brösel in Butter mit dem Zucker goldbraun rösten.",
+      "Knödel mit dem Schaumlöffel herausheben, in den Bröseln wälzen und mit Staubzucker bestreut servieren."
+     ],
+     "zeit_min": 60,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Marillenknödel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Marillenkn%C3%B6del"
+      },
+      {
+       "titel": "Knödel – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Kn%C3%B6del"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Typisch österreichisch und südtirolerisch, international kaum verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Wiener Schnitzel",
+     "grund": "Weltweit eine der bekanntesten Speisen Europas, auf allen Kontinenten auf Speisekarten zu finden."
+    },
+    {
+     "gericht": "Sachertorte",
+     "grund": "Weltweit bekannte Torte, wird aus Wien in viele Länder verschickt und vielfach nachgebacken."
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "iso2": "CH",
+   "referenz": {
+    "name_des_gerichts": "Käsefondue",
+    "schon_vorhanden": true,
+    "warum": "In einer Umfrage von 2015 (Com&Com, veröffentlicht bei Statista) nannten 67,5 % Fondue als Schweizer Nationalgericht, knapp vor Rösti (66,2 %) und Raclette (57,6 %), dann Zürcher Geschnetzeltes (39,5 %); Mehrfachnennungen waren möglich. Auch die offizielle Landesinformation des Außendepartements (aboutswitzerland) und Wikipedia führen Fondue, Raclette, Rösti und Birchermüesli als Nationalgerichte. Ehrlich: Fondue wurde erst durch die Werbung der Schweizerischen Käseunion ab den 1930er-Jahren landesweit zum Nationalgericht; Rösti ist praktisch gleichauf.",
+    "quelle": [
+     {
+      "titel": "Umfrage zum Schweizer Nationalgericht 2015 – Statista (Com&Com)",
+      "url": "https://de.statista.com/statistik/daten/studie/461825/umfrage/umfrage-zum-schweizer-nationalgericht"
+     },
+     {
+      "titel": "Switzerland's national dishes – aboutswitzerland (Eidgenössisches Departement für auswärtige Angelegenheiten)",
+      "url": "https://www.aboutswitzerland.eda.admin.ch/en/switzerlands-national-dishes"
+     },
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Switzerland",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Raclette",
+     "original": "Raclette (Raclette du Valais AOP)",
+     "kurz": "Ein halber Käselaib am Feuer, die geschmolzene Schicht wird direkt auf heiße Pellkartoffeln geschabt – dazu Essiggurken und Silberzwiebeln. Walliser Hüttenglück.",
+     "herkunft": "Raclette stammt aus dem Kanton Wallis. Klosterhandschriften von 1291 erwähnen einen „Bratchäs“ der Älpler in Obwalden und Nidwalden; die ältesten erhaltenen Walliser Dokumente über geschmolzenen Käse stammen von 1574. Der Name kommt vom frankoprovenzalischen „racler“ (schaben) und ist in französischen Quellen ab 1875 belegt; 1909 wurde Raclette an einer Gewerbeausstellung in Sitten als Walliser Nationalgericht vorgestellt. Der Rohmilchkäse Raclette du Valais ist als geschützte Ursprungsbezeichnung (AOP) eingetragen. Die Geräte mit kleinen Pfännchen gibt es erst seit den 1980er-Jahren.",
+     "urrezept": "Ein halber Laib Rohmilchkäse wird mit der Schnittfläche ans offene Feuer gestellt; die geschmolzene Schicht wird mit dem Messer auf den Teller geschabt und mit Pellkartoffeln, Roggenbrot, Essiggurken und Silberzwiebeln gegessen.",
+     "heute": "Zu Hause meist mit dem Pfännchen-Gerät am Tisch, im Wallis noch mit dem Halblaib-Ofen. Dazu Pellkartoffeln, Trockenfleisch, Essiggemüse und Pfeffer oder Paprika.",
+     "echt_tipps": [
+      "Festkochende, kleine Kartoffeln in der Schale kochen und warm halten",
+      "Echter Walliser Raclettekäse aus Rohmilch schmilzt cremiger als Industrieware",
+      "Käse nur so lange schmelzen, bis er Blasen wirft, nicht schwarz werden lassen",
+      "Frisch gemahlener Pfeffer obendrauf; dazu passt Walliser Weißwein oder Schwarztee"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Wallis",
+       "was": "Raclette vom Halblaib am Holzfeuer oder Raclette-Ofen, Portion für Portion abgestrichen."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Raclettekäse in Scheiben (oder ein Viertel- bis Halblaib)"
+      },
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "kleine festkochende Kartoffeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz für das Kochwasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Glas",
+       "zutat": "Essiggurken (Cornichons)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Glas",
+       "zutat": "Silberzwiebeln"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Trockenfleisch oder Rohschinken (nach Belieben)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer, frisch gemahlen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "edelsüßes Paprikapulver"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Kartoffeln waschen und in der Schale in Salzwasser 20–25 Minuten garen, dann in einem Korb mit Tuch warm halten.",
+      "Gurken, Silberzwiebeln und Trockenfleisch in Schälchen anrichten.",
+      "Raclette-Gerät vorheizen. Je eine Käsescheibe in ein Pfännchen legen und 3–4 Minuten schmelzen, bis sie blubbert.",
+      "Mit einem Holzschaber über die halbierten Kartoffeln streichen, pfeffern und mit Gurken und Zwiebeln essen. Nach und nach weitere Portionen schmelzen."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Raclette – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Raclette"
+      },
+      {
+       "titel": "Raclette – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Raclette"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Raclette-Geräte und Raclettekäse sind in vielen Ländern Europas, Nordamerikas und Asiens verbreitet; der Name ist international bekannt."
+    },
+    {
+     "name": "Zürcher Geschnetzeltes",
+     "original": "Zürcher Geschnetzeltes / Züri Gschnätzlets",
+     "kurz": "Feine Streifen Kalbfleisch in einer Rahmsoße mit Champignons und Weißwein, dazu goldene Rösti – das Sonntagsessen der Zürcher.",
+     "herkunft": "Ähnliche Kalbfleischgerichte waren im Alpenraum schon im 19. Jahrhundert verbreitet; unter dem Namen „Zürcher Geschnetzeltes“ ist das Gericht erstmals 1947 in einem Kochbuch erwähnt – dort mit Kalbfleisch, Weißwein, Rahm und Fleischsoße. Heute gehören meist Zwiebeln und Champignons dazu, manchmal auch Kalbsnieren. Typische Beilage ist die Rösti. In der Umfrage zum Schweizer Nationalgericht von 2015 kam es mit 39,5 % auf Platz vier.",
+     "urrezept": "Kalbfleisch in feinen Streifen kurz angebraten, mit Zwiebeln, Weißwein, Fleischsoße und Rahm zu einer sämigen Soße verkocht.",
+     "heute": "Mit Champignons, oft mit etwas Kalbsniere, dazu Rösti, seltener Nudeln, Reis oder Kartoffelstock.",
+     "echt_tipps": [
+      "Kalbfleisch in feine Streifen schneiden und in kleinen Portionen sehr heiß anbraten",
+      "Fleisch herausnehmen, bevor die Soße einkocht, und erst zum Schluss wieder hineingeben – nicht mehr kochen",
+      "Mit Weißwein ablöschen und den Rahm einkochen, statt mit Mehl zu binden",
+      "Ein Spritzer Zitrone und Petersilie zum Schluss machen die Soße frisch"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Kalbfleisch (Nuss oder Huft), in feinen Streifen"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Weizenmehl zum Bestäuben"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Bratbutter oder Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Champignons"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "trockener Weißwein"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Kalbsfond"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Vollrahm (Sahne)"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "weißer Pfeffer"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Fleisch leicht mit Mehl bestäuben. In zwei bis drei Portionen in sehr heißer Bratbutter je 1–2 Minuten anbraten, herausnehmen, salzen und warm stellen.",
+      "Zwiebel fein hacken, Pilze in Scheiben schneiden. Im selben Topf die Pilze kräftig anbraten, Zwiebel zugeben und glasig dünsten.",
+      "Mit Weißwein ablöschen und fast vollständig einkochen. Fond und Rahm zugeben und 5–8 Minuten sämig köcheln.",
+      "Mit Salz, Pfeffer und Zitronensaft abschmecken. Fleisch samt Saft zugeben, nur noch erwärmen, nicht mehr kochen.",
+      "Mit Petersilie bestreuen und mit Rösti servieren."
+     ],
+     "zeit_min": 35,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Zürcher Geschnetzeltes – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Z%C3%BCrcher_Geschnetzeltes"
+      },
+      {
+       "titel": "Umfrage zum Schweizer Nationalgericht 2015 – Statista",
+       "url": "https://de.statista.com/statistik/daten/studie/461825/umfrage/umfrage-zum-schweizer-nationalgericht"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In der Schweiz und im deutschsprachigen Raum ein Klassiker, international wenig verbreitet."
+    },
+    {
+     "name": "Birchermüesli",
+     "original": "Birchermüesli (ursprünglich „Apfeldiätspeise“, „d Spys“)",
+     "kurz": "Viel frisch geriebener Apfel, eingeweichte Haferflocken, Zitrone, Nüsse – erfunden von einem Zürcher Arzt und heute als „Müsli“ auf Frühstückstischen der ganzen Welt.",
+     "herkunft": "Der Aargauer Arzt und Ernährungsreformer Maximilian Oskar Bircher-Benner entwickelte die Speise vor 1900, angeregt durch die Kost von Sennen. 1897 stellte er seine „Rohe Apfelspeise“ einem Dresdner Sanatoriumsarzt vor; ab 1904 servierte er sie in seinem Sanatorium „Lebendige Kraft“ auf dem Zürichberg als leichtes Abendessen. Er nannte sie „Apfeldiätspeise“ oder einfach „d Spys“. Im Original überwog der Apfel bei Weitem: etwa zwei Äpfel auf einen Esslöffel eingeweichte Haferflocken, dazu gezuckerte Kondensmilch – frische Milch galt damals wegen Tuberkulose als riskant – Zitronensaft und geriebene Nüsse.",
+     "urrezept": "Pro Person ein gestrichener Esslöffel Haferflocken, 12 Stunden in etwa drei Esslöffeln Wasser eingeweicht, mit einem Esslöffel gezuckerter Kondensmilch und Zitronensaft vermischt, kurz vor dem Essen etwa zwei säuerliche Äpfel mit Schale hineingerieben, mit geriebenen Haselnüssen oder Mandeln bestreut.",
+     "heute": "Meist mit deutlich mehr Haferflocken, mit Joghurt oder Milch über Nacht eingeweicht und mit Beeren und anderem Obst; in der Schweiz in jeder Bäckerei und Molkerei fertig zu kaufen.",
+     "echt_tipps": [
+      "Apfel erst kurz vor dem Essen mit Schale reiben – er ist die Hauptzutat",
+      "Sofort mit Zitronensaft mischen, damit er nicht braun wird",
+      "Haferflocken über Nacht einweichen",
+      "Wer es original will: wenig Haferflocken, viel Apfel, Nüsse obenauf"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Bircher-Benner-Sanatorium „Lebendige Kraft“, Zürich",
+       "was": "Hier wurde die Speise ab 1904 als Abendessen der Kurgäste serviert."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "zarte Haferflocken"
+      },
+      {
+       "menge": 12,
+       "einheit": "EL",
+       "zutat": "Wasser zum Einweichen"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "gezuckerte Kondensmilch (oder 150 g Naturjoghurt mit 1 EL Honig)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "säuerliche Äpfel"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "gemahlene Haselnüsse oder Mandeln"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Beeren der Saison (nach Belieben)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Haferflocken mit dem Wasser mischen und zugedeckt über Nacht (etwa 12 Stunden) im Kühlschrank quellen lassen.",
+      "Kondensmilch (oder Joghurt mit Honig) und Zitronensaft unter die Haferflocken rühren.",
+      "Äpfel waschen, entkernen und mit Schale direkt in die Schüssel reiben; dabei immer wieder untermischen.",
+      "Auf Schalen verteilen, mit Nüssen und nach Belieben Beeren bestreuen und sofort essen."
+     ],
+     "zeit_min": 15,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Birchermüesli – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Bircherm%C3%BCesli"
+      },
+      {
+       "titel": "Muesli – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Muesli"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Als „Müsli/muesli“ weltweit verbreitet und in Supermärkten auf allen Kontinenten erhältlich."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Käsefondue",
+     "grund": "Weltweit bekannt; Fondue-Sets und Fertigfondue gibt es auf mehreren Kontinenten, und der Name steht international für die Schweizer Küche."
+    }
+   ]
+  },
+  {
+   "land": "Liechtenstein",
+   "iso2": "LI",
+   "referenz": {
+    "name_des_gerichts": "Käsknöpfle",
+    "schon_vorhanden": true,
+    "warum": "Käsknöpfle werden von Liechtenstein Tourismus und in der Wikipedia-Liste der Nationalgerichte als Nationalgericht geführt und sind das im In- und Ausland bekannteste Liechtensteiner Gericht. Ehrlich zum Streit: Eine Broschüre der Liechtensteiner Regierung (2025) nennt den „Tüergga-Rebel“ (Ribel) ausdrücklich die Nationalspeise – der Ribel ist das ältere Alltagsessen, Käsknöpfle sind heute beliebter und bekannter. Die App sollte beide als Nationalgerichte zeigen, Käsknöpfle zuerst.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Liechtenstein",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Käsknöpfle – Liechtenstein Tourismus",
+      "url": "https://tourismus.li/en/activities/gastronomy-wine/delights-from-liechtenstein/kaesknoepfle"
+     },
+     {
+      "titel": "Länderbroschüre der Regierung des Fürstentums Liechtenstein (2025)",
+      "url": "https://medienportal.regierung.li/files/attachments/20250225-broschuere-digitale-version-final-doppelseiten.pdf"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Käsknöpfle (Käsespätzle) (europa_nord_ost.json)",
+     "feld": "herkunft",
+     "alt": "Käsknöpfle gelten als Nationalgericht Liechtensteins.",
+     "neu": "Käsknöpfle gelten als Nationalgericht Liechtensteins; eine Broschüre der Regierung nennt allerdings den Ribel (Tüergga-Rebel) die Nationalspeise.",
+     "grund": "Widerspruch zwischen den beiden Dateien: europa_west_sued.json nennt beim Ribel die Regierungsbroschüre. Beide Angaben stimmen, sie müssen nur nebeneinander stehen.",
+     "quelle": "https://medienportal.regierung.li/files/attachments/20250225-broschuere-digitale-version-final-doppelseiten.pdf"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Hafalaab (Mais-Mehl-Klöße in Schinkenbrühe)",
+     "original": "Hafalaab / Hafaläb",
+     "kurz": "Handgroße Klöße aus Mais- und Weizenmehl, sanft in einer Brühe von Rauchschinken oder Speck gezogen – das sättigende Bauernessen aus dem Liechtensteiner Rheintal.",
+     "herkunft": "Hafalaab ist eine alte Liechtensteiner Spezialität aus der Zeit, als Mais (im Rheintal „Türggen“) und Geräuchertes die wichtigsten Vorräte der Bauernfamilien waren – ähnlich wie beim Ribel. Die Wikipedia beschreibt es als Suppe mit Schinken oder Speck und Maismehlklößen. Laut dem Rezept von Liechtenstein Tourismus werden die Teigstücke etwa 30 Minuten in Salzwasser oder Gerstensuppe gezogen, ohne zu kochen, und Reste lassen sich danach in Butter anbraten. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Teig aus Maisgrieß, Weizenmehl, Eiern, Milch oder Wasser und Salz, mit dem Löffel zu Laibchen geformt und in der Brühe von gekochtem Rauchfleisch oder Speck gegart; serviert mit dem Fleisch.",
+     "heute": "Selten geworden und vor allem in Familien und bei Traditionsanlässen gekocht; oft mit Rauchschinken in der Brühe oder in Scheiben in Butter gebraten als Beilage.",
+     "echt_tipps": [
+      "Klöße nur ziehen lassen – sprudelndes Wasser reißt sie auf",
+      "Mit nassem Löffel oder nassen Händen formen",
+      "Grober Maisgrieß (Ribelmais) gibt den typischen Biss",
+      "Übrige Klöße am nächsten Tag in Scheiben in Butter knusprig braten"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Rauchschinken oder geräucherter Bauchspeck am Stück"
+      },
+      {
+       "menge": 2,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblatt"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Maisgrieß (Ribelmais oder Polentagrieß)"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Schnittlauchröllchen"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Butter (zum Anbraten, nach Belieben)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Schinken oder Speck mit Zwiebel und Lorbeer im Wasser aufkochen und bei kleiner Hitze 60 Minuten köcheln lassen. Fleisch herausnehmen, Brühe abschmecken.",
+      "Milch erwärmen, Maisgrieß einrühren und 10 Minuten quellen lassen. Mehl, Eier und Salz unterarbeiten, bis ein fester, leicht klebriger Teig entsteht.",
+      "Mit einem nassen Esslöffel oder nassen Händen handtellergroße Laibchen formen.",
+      "Laibchen in die heiße, nicht mehr kochende Brühe legen und etwa 30 Minuten gar ziehen lassen.",
+      "Fleisch in Scheiben schneiden und mit den Klößen und etwas Brühe in tiefen Tellern servieren, mit Schnittlauch bestreuen. Reste später in Scheiben in Butter anbraten."
+     ],
+     "zeit_min": 110,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Hafalaab – Rezept, Liechtenstein Tourismus",
+       "url": "https://en.tourismus.li/rezepte/detail/hafalaab-7b108298-eaff-4e73-b568-ea49725079f9.html"
+      },
+      {
+       "titel": "Liechtenstein cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Lokale Spezialität, selbst in den Nachbarländern kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Luxemburg",
+   "iso2": "LU",
+   "referenz": {
+    "name_des_gerichts": "Geräucherter Schweinehals mit Dicken Bohnen",
+    "schon_vorhanden": true,
+    "warum": "Judd mat Gaardebounen (geräucherter Schweinehals mit Dicken Bohnen) wird in Wikipedia und in Luxemburger Quellen übereinstimmend als das Nationalgericht genannt. Bouneschlupp und Kniddelen werden ebenfalls oft zu den Nationalgerichten gezählt, aber nie als das eine.",
+    "quelle": [
+     {
+      "titel": "Luxembourg cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+     },
+     {
+      "titel": "Judd mat Gaardebounen – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+     },
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Luxembourg",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Geräucherter Schweinehals mit Dicken Bohnen",
+     "feld": "name",
+     "alt": "Geräucherter Schweinehals mit Dicken Bohnen",
+     "neu": "Judd mat Gaardebounen (geräucherter Schweinehals mit Dicken Bohnen)",
+     "grund": "Das Nationalgericht wird auch im Deutschen unter seinem luxemburgischen Namen genannt und gesucht.",
+     "quelle": "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Kniddelen",
+     "original": "Kniddelen (Luxemburger Mehlklöße)",
+     "kurz": "Weiche Mehlklöße, mit dem Löffel ins Wasser gestochen und mit knusprigem Speck und Rahm übergossen, dazu Apfelmus – Luxemburger Hausmannskost, die jeder kennt.",
+     "herkunft": "Kniddelen sind große, gekochte Mehlklöße, größer als Spätzle und eher wie Knödel. Sie gehören zu den traditionellen Gerichten, die das Luxemburger Regierungsportal als Klassiker der Landesküche vorstellt, und werden oft zu den Nationalgerichten gezählt. Klassisch isst man sie mit ausgelassenem Räucherspeck, oft mit einer Rahm- oder Specksoße und Apfelkompott. Eine Entstehungsgeschichte ist nicht belegt; es ist ein Arme-Leute-Essen aus Mehl, Eiern und Milch.",
+     "urrezept": "Teig aus Mehl, Eiern, Milch und Salz, mit einem Löffel in siedendes Salzwasser gestochen, abgetropft und mit in Butter ausgelassenen Speckwürfeln übergossen.",
+     "heute": "Mit Speck und Rahm, mit brauner Butter und Schnittlauch oder vegetarisch mit Käse; in vielen Luxemburger Gasthäusern als Tagesgericht, inzwischen auch fertig im Supermarkt.",
+     "echt_tipps": [
+      "Löffel vor jedem Kloß in heißes Wasser tauchen, dann gleitet der Teig ab",
+      "Teig schlagen, bis er glatt und zäh ist",
+      "Kniddelen ziehen lassen, bis sie oben schwimmen, dann noch zwei Minuten",
+      "Apfelmus dazu ist in Luxemburg Tradition"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 300,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "geräucherter Bauchspeck, gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Schnittlauchröllchen"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Apfelmus zum Servieren"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Mehl, Eier, Milch, Salz und Muskat zu einem glatten, zähen Teig schlagen und 15 Minuten ruhen lassen.",
+      "Einen großen Topf Salzwasser aufkochen und die Hitze reduzieren, bis es nur noch siedet.",
+      "Mit einem in heißes Wasser getauchten Esslöffel walnussgroße Klöße abstechen und ins Wasser gleiten lassen. Garen, bis sie oben schwimmen, dann noch 2 Minuten ziehen lassen und abtropfen.",
+      "Inzwischen Speck ohne Fett knusprig auslassen, Zwiebel fein gewürfelt und Butter zugeben und glasig dünsten. Sahne angießen und kurz einkochen.",
+      "Kniddelen in die Pfanne geben, durchschwenken, mit Schnittlauch bestreuen und mit Apfelmus servieren."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Kniddelen – Luxembourgish dumplings, luxembourg.public.lu (Regierungsportal)",
+       "url": "https://luxembourg.public.lu/en/society-and-culture/culinary-delights/kniddelen-luxembourgish-dumplings.html"
+      },
+      {
+       "titel": "I·ATE Food Term of the Week: Kniddelen – TermCoord (Europäisches Parlament)",
+       "url": "https://termcoord.eu/?p=40165"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Typisch luxemburgisch, außerhalb des Landes kaum bekannt."
+    },
+    {
+     "name": "Luxemburger Kartoffelpuffer",
+     "original": "Gromperekichelcher",
+     "kurz": "Knusprig frittierte Küchlein aus geriebenen Kartoffeln mit Zwiebel und Petersilie – Luxemburgs Lieblingssnack an Jahrmarkt- und Weihnachtsständen.",
+     "herkunft": "„Gromperen“ heißt auf Luxemburgisch Kartoffeln, „Kichelcher“ kleine Küchlein. Die Wikipedia beschreibt sie als Kartoffelpuffer mit Zwiebel und Petersilie, gewürzt und in Fett ausgebacken. Sie sind eng verwandt mit Reibekuchen und Kartoffelpuffern der Nachbarregionen; typisch luxemburgisch ist die Zubereitung mit Petersilie und das Ausbacken in reichlich Fett. Man kauft sie an Imbissständen auf Jahr- und Weihnachtsmärkten. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Roh geriebene Kartoffeln, gut ausgedrückt, mit gehackter Zwiebel, Petersilie, Ei, etwas Mehl, Salz und Pfeffer gemischt, als flache Küchlein in heißem Fett goldbraun gebacken.",
+     "heute": "An Ständen in Papiertüten, zu Hause mit Apfelmus oder grünem Salat; beliebt auch als Beilage.",
+     "echt_tipps": [
+      "Geriebene Kartoffeln in einem Tuch sehr kräftig auspressen",
+      "Die abgesetzte Kartoffelstärke aus dem Saft wieder unterrühren",
+      "Fett heiß genug (etwa 175 °C), sonst saugen sie sich voll",
+      "Klein und flach formen, damit sie innen durchgaren"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "glatte Petersilie"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Pflanzenöl zum Ausbacken"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Kartoffeln schälen und fein reiben, Zwiebeln ebenfalls reiben. In einem Küchentuch kräftig ausdrücken, den Saft auffangen.",
+      "Saft 5 Minuten stehen lassen, abgießen und die Stärke am Boden zur Kartoffelmasse geben.",
+      "Gehackte Petersilie, Eier, Mehl, Salz und Pfeffer unterrühren.",
+      "Öl in einer tiefen Pfanne etwa 2 cm hoch auf 175 °C erhitzen. Je einen Esslöffel Masse hineingeben, flach drücken und pro Seite 3 Minuten goldbraun backen.",
+      "Auf Küchenpapier abtropfen lassen und heiß, nach Belieben mit Apfelmus, servieren."
+     ],
+     "zeit_min": 45,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Luxembourg cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Kartoffelpuffer gibt es vielerorts, die Luxemburger Gromperekichelcher als eigenes Gericht kennt man aber fast nur in Luxemburg."
+    },
+    {
+     "name": "Luxemburger Bohnensuppe",
+     "original": "Bouneschlupp",
+     "kurz": "Grüne Bohnen, Kartoffeln und Speck zu einer sämigen Suppe gekocht, oft mit Mettwurst – an kühlen Tagen in fast jedem Luxemburger Haushalt.",
+     "herkunft": "Bouneschlupp ist eine Suppe aus grünen Bohnen und wird in der englischen Wikipedia ebenfalls als Luxemburger Nationalgericht bezeichnet – neben Judd mat Gaardebounen. Sie ist ein typisches Gericht der bäuerlichen Küche, in der Gartenbohnen, Kartoffeln und Geräuchertes zusammenkamen. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Grüne Bohnen in Stücken mit Kartoffeln, Zwiebeln und Speck in Brühe gekocht, mit etwas Mehlschwitze oder Sahne gebunden.",
+     "heute": "Oft mit Luxemburger Mettwurst (Mettwurscht) als Einlage und einem Schuss Sahne; dazu Brot.",
+     "echt_tipps": [
+      "Einen Teil der Kartoffeln zerdrücken, das bindet die Suppe",
+      "Bohnenkraut gehört zu Bohnen wie Lorbeer zur Brühe",
+      "Würste nur in der Suppe ziehen lassen, nicht kochen, sonst platzen sie",
+      "Am nächsten Tag aufgewärmt schmeckt sie noch besser"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "grüne Bohnen"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "mehligkochende Kartoffeln"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "geräucherter Bauchspeck"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lauchstange"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "Gemüse- oder Fleischbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Bohnenkraut, getrocknet"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Mettwürste (geräucherte Kochwürste)"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Speck würfeln und in einem großen Topf auslassen. Zwiebel und Lauch klein schneiden und darin glasig dünsten.",
+      "Kartoffeln schälen, würfeln und mit der Brühe zugeben, 10 Minuten kochen.",
+      "Bohnen putzen, in 2–3 cm lange Stücke schneiden und mit Bohnenkraut zugeben. Weitere 20 Minuten köcheln, bis alles weich ist.",
+      "Mit einem Stampfer einen Teil der Kartoffeln im Topf zerdrücken. Sahne einrühren und abschmecken.",
+      "Mettwürste in die heiße Suppe legen und 10 Minuten ziehen lassen. In Scheiben schneiden oder ganz servieren, dazu Brot."
+     ],
+     "zeit_min": 50,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Luxembourg cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Luxembourg_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Nur in Luxemburg und der Großregion verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Belgien",
+   "iso2": "BE",
+   "referenz": {
+    "name_des_gerichts": "Muscheln mit Pommes frites",
+    "schon_vorhanden": true,
+    "warum": "Wikipedia nennt als belgisches Nationalgericht die Frites, besonders mit Muscheln oder Steak; Moules-frites gilt allgemein als das inoffizielle Nationalgericht und ist das bekannteste Gericht, das man in Belgien bestellt. Daneben werden Carbonade flamande (Stoofvlees), Waterzooi und Waffeln genannt. Ehrlich: Ob die Pommes frites in Belgien oder Frankreich erfunden wurden, ist nicht geklärt.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Belgium",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Moules-frites – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Moules-frites"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Flämischer Bierschmortopf",
+     "feld": "kurz",
+     "alt": "Rindfleisch, stundenlang in dunklem Bier geschmort, bis es zerfällt – süß-säuerlich, tief und wärmend.",
+     "neu": "… wärmend. International meist unter dem französischen Namen Carbonade flamande bekannt.",
+     "grund": "Der deutsche Name ist eine Umschreibung; damit man das Gericht in Speisekarten und Kochbüchern wiederfindet, gehört der international übliche Name als Beinote in den Kurztext.",
+     "quelle": "https://en.wikipedia.org/wiki/Carbonade_flamande"
+    },
+    {
+     "gericht": "Muscheln mit Pommes frites",
+     "feld": "name",
+     "alt": "Muscheln mit Pommes frites",
+     "neu": "Moules-frites (Muscheln mit Pommes frites)",
+     "grund": "Im Deutschen wie international ist der französische Name „Moules-frites“ geläufig; als Referenzgericht Belgiens sollte er vorn stehen.",
+     "quelle": "https://en.wikipedia.org/wiki/Moules-frites"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Lütticher Waffeln",
+     "original": "Gaufre de Liège / Luikse wafel",
+     "kurz": "Schwere, buttrige Hefewaffeln mit Hagelzucker, der im Eisen karamellisiert – außen knackig, innen weich, warm aus der Hand gegessen. Die luftigere Brüsseler Waffel ist im Ausland als „Belgian waffle“ bekannt.",
+     "herkunft": "Belgien kennt mehrere Waffelarten, vor allem die Lütticher und die Brüsseler Waffel. Die Lütticher stammt aus der Wallonie und wird aus einem schweren, briocheartigen Hefeteig mit Perlzucker gebacken; laut Belgiens Tourismusbehörde soll sie im 18. Jahrhundert der Koch des Fürstbischofs von Lüttich erfunden haben – belegt ist das nicht. Die leichtere, rechteckige Brüsseler Waffel aus flüssigem Teig wurde auf der Weltausstellung 1958 in Brüssel gezeigt und auf den Weltausstellungen 1962 in Seattle und 1964 in New York in den USA bekannt; dort taufte Maurice Vermersch sie „Bel-Gem Waffle“, weil viele Amerikaner Brüssel nicht als belgische Hauptstadt kannten.",
+     "urrezept": "Hefeteig aus Mehl, Milch, Eiern und viel Butter, mit grobem Perlzucker verknetet, in Portionen im gusseisernen Waffeleisen gebacken, bis der Zucker karamellisiert.",
+     "heute": "An Straßenständen in ganz Belgien, traditionell pur gegessen. Brüsseler Waffeln gibt es mit Puderzucker, Sahne, Erdbeeren oder Schokolade, vor allem in Cafés.",
+     "echt_tipps": [
+      "Perlzucker (Hagelzucker) erst nach dem Gehen unterkneten, damit er nicht schmilzt",
+      "Waffeleisen mit tiefen Mulden nehmen und bei mittlerer Hitze backen – der Zucker verbrennt sonst",
+      "Lütticher Waffeln pur essen; Toppings gehören zur Brüsseler Waffel",
+      "Eisen nach dem Backen sofort heiß auswischen, bevor der Karamell hart wird"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Brüsseler Waffel",
+       "was": "Leichter, flüssiger Teig mit Eischnee, große rechteckige Waffel mit tiefen Fächern – das Vorbild der „Belgian waffle“ in den USA."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "lauwarme Milch"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "frische Hefe (oder 7 g Trockenhefe)"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "weiche Butter"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Pck",
+       "zutat": "Vanillezucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Perlzucker (Hagelzucker)"
+      }
+     ],
+     "portionen": 14,
+     "schritte": [
+      "Hefe in der Milch auflösen. Mit Mehl, Eiern, Zucker, Vanillezucker und Salz 5 Minuten verkneten.",
+      "Butter in Stücken nach und nach einarbeiten und weitere 5–8 Minuten kneten, bis der Teig glänzt und sich vom Schüsselrand löst. Zugedeckt 60 Minuten gehen lassen.",
+      "Perlzucker kurz unterkneten. Teig in 14 Stücke von etwa 90 g teilen, zu Kugeln formen und 15 Minuten ruhen lassen.",
+      "Waffeleisen auf mittlere Hitze vorheizen. Je eine Kugel hineinlegen, Deckel schließen und 3–4 Minuten backen, bis die Waffel goldbraun und karamellisiert ist.",
+      "Auf einem Gitter kurz abkühlen lassen und warm essen."
+     ],
+     "zeit_min": 110,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Liège waffle – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_waffle"
+      },
+      {
+       "titel": "Belgian waffle – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Belgian_waffle"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Belgische Waffeln sind unter diesem Namen weltweit bekannt und auf mehreren Kontinenten in Cafés und an Ständen verbreitet."
+    },
+    {
+     "name": "Genter Waterzooi",
+     "original": "Gentse waterzooi (Kippenwaterzooi)",
+     "kurz": "Huhn und Gemüse in einer samtigen Brühe, mit Sahne und Eigelb gebunden – halb Suppe, halb Eintopf, aus Gent.",
+     "herkunft": "Waterzooi stammt aus Flandern und wird nach der Stadt Gent oft „Gentse waterzooi“ genannt. Ursprünglich wurde er meist mit Fisch aus Fluss oder Meer gekocht; heute ist die Variante mit Huhn (Kippenwaterzooi) verbreiteter – als häufigste Erklärung gilt, dass die Fische aus den verschmutzten Flüssen um Gent verschwanden. Der zweite Teil des Namens geht auf mittelniederländische Wörter für Sieden zurück. Alle Varianten haben eine mit Eigelb und Sahne gebundene Gemüsebrühe gemeinsam.",
+     "urrezept": "Süßwasserfisch mit Wurzelgemüse und Kräutern in Wasser gegart, die Brühe mit Eigelb und Sahne gebunden und mit Brot gegessen.",
+     "heute": "Meist mit Huhn, Lauch, Karotten, Sellerie und Kartoffeln; in Restaurants auch mit Fisch und Meeresfrüchten. Dazu Brot oder Salzkartoffeln.",
+     "echt_tipps": [
+      "Gemüse in feine Streifen schneiden, damit es weich, aber bissfest bleibt",
+      "Die Bindung aus Eigelb und Sahne nicht mehr kochen lassen, sonst gerinnt sie",
+      "Viel frische Petersilie zum Schluss",
+      "In tiefen Tellern als Hauptgericht servieren"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Suppenhuhn oder 1,2 kg Hähnchenschenkel und -brust"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "Wasser oder Hühnerbrühe"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Lauchstangen"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Stangen Staudensellerie"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "festkochende Kartoffeln"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblätter"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Zweige Thymian"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eigelb"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "weißer Pfeffer"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Huhn mit Lorbeer, Thymian und Salz in Wasser oder Brühe aufkochen, abschäumen und bei kleiner Hitze 45–60 Minuten garen.",
+      "Huhn herausnehmen, Haut und Knochen entfernen, Fleisch in Stücke zupfen. Brühe durch ein Sieb gießen.",
+      "Lauch, Karotten, Sellerie und Zwiebel in feine Streifen schneiden und in der Butter 5 Minuten andünsten, ohne zu bräunen.",
+      "Mit der Brühe aufgießen, gewürfelte Kartoffeln zugeben und 15 Minuten köcheln, bis alles weich ist.",
+      "Sahne mit Eigelb verquirlen. Topf vom Herd nehmen, eine Kelle Brühe in die Sahne rühren, dann alles in den Topf geben und unter Rühren binden, nicht mehr kochen.",
+      "Hühnerfleisch darin erwärmen, mit Salz und Pfeffer abschmecken und mit viel Petersilie servieren."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Waterzooi – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Waterzooi"
+      },
+      {
+       "titel": "National dish – Wikipedia (englisch), Abschnitt Belgium",
+       "url": "https://en.wikipedia.org/wiki/National_dish"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Belgischer Klassiker, international vor allem in belgischen Restaurants zu finden."
+    },
+    {
+     "name": "Chicorée mit Schinken überbacken",
+     "original": "Chicons au gratin / Witloof met ham en kaassaus",
+     "kurz": "Zarte Chicorée-Stauden in Kochschinken gewickelt und unter Käse-Béchamel goldbraun überbacken – Belgiens Wintergericht aus dem „weißen Gold“.",
+     "herkunft": "Chicorée (niederländisch witloof, in Wallonien chicon) wurde in den 1850er-Jahren in Belgien entwickelt und heißt dort „weißes Gold“. Wie, erzählen zwei Geschichten: Ein Bauer namens Jan Lammers habe nach dem Militärdienst gekeimte Zichorienwurzeln im Keller gefunden; nach einer anderen Version war es der Obergärtner des Brüsseler Botanischen Gartens – beide sind nicht sicher belegt. 2021 nahm Brüssel den Chicorée in sein Verzeichnis des immateriellen Kulturerbes auf. Der Gratin mit Schinken und Käsesoße ist das bekannteste Hausgericht damit.",
+     "urrezept": "Chicorée gedünstet, in Kochschinken gewickelt, mit Béchamel- oder Mornaysoße übergossen und mit Käse im Ofen überbacken.",
+     "heute": "Mit Kartoffelpüree oder Salzkartoffeln als Hauptgericht; im Winter in fast jeder belgischen Familie. Roh isst man Chicorée als Salat.",
+     "echt_tipps": [
+      "Den bitteren Strunk keilförmig herausschneiden",
+      "Chicorée nach dem Dünsten sehr gut ausdrücken, sonst wird die Soße wässrig",
+      "Eine Prise Zucker beim Dünsten mildert die Bitterkeit",
+      "Kräftigen Käse wie Gruyère oder alten Gouda nehmen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Chicorée-Stauden"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Scheiben Kochschinken"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "geriebener Käse (Gruyère oder alter Gouda)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "weißer Pfeffer"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Chicorée putzen und den bitteren Strunk keilförmig herausschneiden. Mit Zucker, Zitronensaft, einer Prise Salz und wenig Wasser zugedeckt 15 Minuten dünsten.",
+      "Gut abtropfen lassen, in einem Sieb ausdrücken und etwas abkühlen lassen. Ofen auf 200 °C vorheizen.",
+      "Für die Soße Butter schmelzen, Mehl einrühren und kurz anschwitzen. Milch nach und nach einrühren und 5 Minuten köcheln. Zwei Drittel des Käses unterrühren, mit Salz, Pfeffer und Muskat abschmecken.",
+      "Jede Staude in eine Scheibe Schinken wickeln und nebeneinander in eine gefettete Auflaufform legen.",
+      "Mit der Soße übergießen, restlichen Käse darüberstreuen und 20–25 Minuten goldbraun überbacken. Mit Kartoffelpüree servieren."
+     ],
+     "zeit_min": 60,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Belgian endive – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Belgian_endive"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Chicorée ist weltweit bekannt, der Gratin als Gericht vor allem in Belgien, Nordfrankreich und den Niederlanden."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Muscheln mit Pommes frites (Moules-frites)",
+     "grund": "Als Brasserie-Klassiker unter dem französischen Namen auf mehreren Kontinenten verbreitet; die Frites selbst sind weltweit bekannt."
+    }
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "iso2": "NL",
+   "referenz": {
+    "name_des_gerichts": "Grünkohl-Stampfkartoffeln mit Rauchwurst",
+    "schon_vorhanden": true,
+    "warum": "Wikipedia führt als niederländische Nationalgerichte den Stamppot und den eingelegten Hering mit Zwiebeln und Gurken. Stamppot ist das Gericht, das in fast jeder Familie gekocht wird und als typischste Hausmannskost gilt; Grünkohl mit Rauchwurst ist seine bekannteste Form. Ehrlich: Für Besucher ist der rohe Hering („Hollandse Nieuwe“) mindestens ebenso ein Symbol – er wird hier als zweites Gericht ergänzt.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Netherlands",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Stamppot – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Stamppot"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Grünkohl-Stampfkartoffeln mit Rauchwurst",
+     "feld": "name",
+     "alt": "Grünkohl-Stampfkartoffeln mit Rauchwurst",
+     "neu": "Stamppot mit Grünkohl und Rauchwurst",
+     "grund": "Das Gericht ist auch im Deutschen unter dem Wort „Stamppot“ bekannt; die reine Umschreibung ist schwer wiederzufinden. Es ist zugleich das Referenzgericht der Niederlande.",
+     "quelle": "https://en.wikipedia.org/wiki/Stamppot"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Holländischer Matjeshering",
+     "original": "Hollandse Nieuwe (maatjesharing)",
+     "kurz": "Junger, mild gesalzener Hering, am Schwanz gepackt und von unten abgebissen, mit rohen Zwiebelwürfeln – oder als „broodje haring“ im Brötchen. Im Deutschen kennt man ihn als Matjes.",
+     "herkunft": "Die Zubereitung, bei der Kiemen und ein Teil der Innereien entfernt werden, die enzymreiche Bauchspeicheldrüse aber bleibt („Kehlen“, englisch gibbing), entwickelten die Niederländer im Mittelalter; so reift der leicht gesalzene Fisch und wird zart. Gefangen wird der Hering von Ende Mai bis Anfang Juli in der Nordsee, bevor er laicht und wenn er am fettesten ist; den ersten Hering der Saison nennt man „Hollandse Nieuwe“. Weil rohe Fische Fadenwürmer (Anisakis) enthalten können, muss er nach EU-Vorschrift mindestens 24 Stunden bei −20 °C gefroren werden – dadurch gibt es ihn heute das ganze Jahr.",
+     "urrezept": "Frisch gefangener junger Hering, an Bord gekehlt und in leichter Salzlake gereift, roh gegessen, nur mit Zwiebel.",
+     "heute": "An Fischständen (haringkar) pur mit Zwiebeln und Gurke oder im weichen Brötchen; in Restaurants auch auf Schwarzbrot. Der Saisonstart im Juni wird mit eigenen Festen gefeiert.",
+     "echt_tipps": [
+      "Nur ausgewiesenen Matjes oder Hollandse Nieuwe vom Fischhändler nehmen – er ist bereits vorschriftsmäßig gefroren",
+      "Am Schwanz hochhalten, Kopf in den Nacken und von unten abbeißen",
+      "Zwiebeln frisch und fein würfeln",
+      "Eiskalt essen und am Tag des Kaufs"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Broodje haring",
+       "was": "Hering mit Zwiebeln und Gurke im weichen weißen Brötchen – der Imbiss an jedem niederländischen Fischstand."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Matjesfilets (Hollandse Nieuwe), küchenfertig"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "weiße Zwiebel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Gewürzgurken"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "weiche Weizenbrötchen (für broodje haring, nach Belieben)"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Matjes gut gekühlt aus der Verpackung nehmen und mit Küchenpapier abtupfen; eventuelle Gräten am Schwanzende entfernen, den Schwanz dranlassen.",
+      "Zwiebel fein würfeln, Gurken in Scheiben schneiden.",
+      "Pur: Hering in Zwiebelwürfeln wenden, am Schwanz hochheben und von unten essen, Gurke dazu.",
+      "Als Brötchen: Hering in zwei bis drei Stücke schneiden, ins aufgeschnittene Brötchen legen und mit Zwiebeln und Gurke belegen."
+     ],
+     "zeit_min": 10,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Soused herring – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Soused_herring"
+      },
+      {
+       "titel": "National dish – Wikipedia (englisch), Abschnitt Netherlands",
+       "url": "https://en.wikipedia.org/wiki/National_dish"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Nordeuropa bekannt (Matjes), aber nicht weltweit verbreitet."
+    },
+    {
+     "name": "Bitterballen",
+     "original": "Bitterballen",
+     "kurz": "Knusprige, kleine Kugeln mit heißem, cremigem Rindfleischragout, dazu ein Schälchen Senf – der Klassiker zu Bier und Getränken in jeder niederländischen Kneipe.",
+     "herkunft": "Bitterballen sind kleine, runde Verwandte der Krokette: Ein sehr dicker Ragout aus Mehlschwitze, Rinderbrühe und Fleisch wird gekühlt, zu Kugeln gerollt, paniert und frittiert. Der Name kommt von den Kräuterschnäpsen („bitters“), zu denen sie traditionell gereicht werden; sie gehören zur „bittergarnituur“, der Auswahl herzhafter Häppchen zu Getränken in Kneipen und bei Empfängen. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Gekochtes, fein gezupftes Rindfleisch in einem steifen Ragout aus Butter, Mehl und Brühe, ausgekühlt, zu Kugeln geformt, in Ei und Paniermehl gewälzt und in heißem Fett ausgebacken.",
+     "heute": "Mit Zahnstochern und mittelscharfem Senf zum Bier; es gibt auch Varianten mit Kalb, Gouda oder vegetarisch.",
+     "echt_tipps": [
+      "Ragout so fest kochen, dass ein Löffel darin stehen bleibt, und mehrere Stunden kalt stellen",
+      "Zweimal panieren, dann platzen sie beim Frittieren nicht",
+      "Bei 180 °C nur wenige auf einmal ausbacken",
+      "Vorsicht beim ersten Biss – das Innere ist sehr heiß"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Rindfleisch zum Kochen (z. B. Beinscheibe oder Schulter)"
+      },
+      {
+       "menge": 700,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblatt"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 70,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Rinderbrühe (vom Kochen)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "feines Paniermehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Pflanzenöl zum Frittieren"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "mittelscharfer Senf"
+      }
+     ],
+     "portionen": 30,
+     "schritte": [
+      "Fleisch mit Zwiebel, Lorbeer und Salz im Wasser 2 Stunden weich köcheln. Herausnehmen, fein zupfen oder hacken; 400 ml Brühe abmessen.",
+      "Butter schmelzen, Mehl einrühren und 2 Minuten anschwitzen. Brühe unter Rühren zugießen und zu einem sehr dicken Ragout kochen.",
+      "Fleisch, Petersilie und Muskat unterrühren, abschmecken, flach in eine Form streichen und abgedeckt mindestens 3 Stunden kühlen.",
+      "Mit feuchten Händen walnussgroße Kugeln formen. Erst in Paniermehl, dann in verquirltem Ei und wieder in Paniermehl wälzen, noch einmal durch Ei und Paniermehl ziehen.",
+      "Öl auf 180 °C erhitzen und die Kugeln portionsweise 3–4 Minuten goldbraun frittieren. Auf Küchenpapier abtropfen und mit Senf servieren."
+     ],
+     "zeit_min": 300,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Bitterballen – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Bitterballen"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In den Niederlanden und Flandern allgegenwärtig, international wenig verbreitet."
+    },
+    {
+     "name": "Stroopwafels",
+     "original": "Stroopwafels (Goudse stroopwafels)",
+     "kurz": "Zwei hauchdünne, knusprige Waffeln mit zähem Karamellsirup dazwischen – am besten kurz auf eine heiße Tasse Kaffee gelegt, bis der Sirup weich wird. Aus Gouda. Auf Deutsch auch „Sirupwaffeln“ oder „Karamellwaffeln“.",
+     "herkunft": "Stroopwafels wurden zuerst in Gouda gebacken. Der Überlieferung nach süßten Bäcker im späten 18. oder frühen 19. Jahrhundert Teigreste und Krümel mit Sirup; eine Geschichte nennt den Bäcker Gerard Kamphuisen, was die Erfindung zwischen 1810 (Eröffnung seiner Bäckerei) und 1840 (ältestes bekanntes Rezept) legen würde. Ab etwa 1870 tauchten sie in anderen Städten auf, im 20. Jahrhundert begann die Fabrikherstellung; um 1960 gab es in Gouda 17 Stroopwafel-Fabriken.",
+     "urrezept": "Fester Hefeteig aus Mehl, Butter, braunem Zucker, Milch und Ei im heißen Waffeleisen dünn gebacken, noch heiß rund ausgestochen, waagerecht halbiert und mit warmem Sirup aus Sirup, braunem Zucker, Butter und Zimt zusammengeklebt.",
+     "heute": "Abgepackt in jedem Supermarkt, frisch gebacken auf Märkten; beliebt als Begleiter zu Kaffee und Tee, auch in Mini- und Riesenformat.",
+     "echt_tipps": [
+      "Ein Eisen für dünne Waffeln (Hörnchen- oder Pizzelle-Eisen) verwenden – ein normales Waffeleisen ist zu dick",
+      "Waffel sofort heiß rund ausstechen und waagerecht spalten, abgekühlt bricht sie",
+      "Sirup warm aufstreichen, er wird beim Abkühlen fest",
+      "Auf eine heiße Tasse legen, bis der Sirup weich wird"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Gouda",
+       "was": "Die Stadt, in der die Stroopwafel entstand; frisch gebacken auf dem Wochenmarkt."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 125,
+       "einheit": "g",
+       "zutat": "weiche Butter"
+      },
+      {
+       "menge": 75,
+       "einheit": "g",
+       "zutat": "brauner Zucker für den Teig"
+      },
+      {
+       "menge": 60,
+       "einheit": "ml",
+       "zutat": "lauwarme Milch"
+      },
+      {
+       "menge": 7,
+       "einheit": "g",
+       "zutat": "Trockenhefe"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zimt"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Zuckerrübensirup oder heller Karamellsirup"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "brauner Zucker für die Füllung"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Butter für die Füllung"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zimt für die Füllung"
+      }
+     ],
+     "portionen": 12,
+     "schritte": [
+      "Hefe in der Milch auflösen. Mit Mehl, Butter, Zucker, Ei und Zimt zu einem glatten, festen Teig kneten und 45 Minuten zugedeckt gehen lassen.",
+      "Für die Füllung Sirup, braunen Zucker, Butter und Zimt unter Rühren aufkochen und 2 Minuten köcheln; warm halten.",
+      "Teig in 12 Kugeln teilen. Ein Eisen für dünne Waffeln vorheizen, je eine Kugel hineinlegen und etwa 1 Minute goldbraun backen.",
+      "Heiß sofort mit einem Ausstecher (ca. 10 cm) rund ausstechen und mit einem scharfen, dünnen Messer waagerecht in zwei Scheiben spalten.",
+      "Eine Hälfte dünn mit warmem Sirup bestreichen, die andere daraufdrücken. Auf einem Gitter abkühlen lassen."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "schwer",
+     "quellen": [
+      {
+       "titel": "Stroopwafel – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Stroopwafel"
+      },
+      {
+       "titel": "Stroopwafel – Wikipedia (niederländisch)",
+       "url": "https://nl.wikipedia.org/wiki/Stroopwafel"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Abgepackte Stroopwafels sind unter diesem Namen auf mehreren Kontinenten im Supermarkt und in Cafés erhältlich."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Frankreich",
+   "iso2": "FR",
+   "referenz": {
+    "name_des_gerichts": "Bœuf bourguignon",
+    "schon_vorhanden": false,
+    "warum": "Frankreich hat kein offizielles Nationalgericht. In der Umfrage „Les Français et la gastronomie“ von Ipsos bva (2026, 1000 Befragte) nannten 46 % den Bœuf bourguignon als das Gericht, das Frankreich in der Welt am besten vertritt – vor Cassoulet (27 %) und Blanquette de veau (23 %); schon 2025 lag er bei Ipsos mit 39 % vorn. Ehrlich zum Streit: Der vorhandene Pot-au-feu wird ebenfalls oft Nationalgericht genannt (etwa von National Geographic; der Koch Raymond Blanc nennt ihn das gefeiertste Gericht Frankreichs) – er ist das Symbol der Familienküche, der Bourguignon das Aushängeschild nach außen.",
+    "quelle": [
+     {
+      "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+      "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+     },
+     {
+      "titel": "Ipsos: Bœuf bourguignon, cassoulet et blanquette de veau – les 3 plats ambassadeurs de la France (2025)",
+      "url": "https://www.ipsos.com/fr-fr/boeuf-bourguignon-cassoulet-et-blanquette-de-veau-les-3-plats-ambassadeurs-de-la-france"
+     },
+     {
+      "titel": "Pot-au-feu – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Pot-au-feu"
+     },
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt France",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Pot-au-feu",
+     "feld": "herkunft",
+     "alt": "In Frankreich wird er oft als Inbegriff der familiären Küche und als eine Art Nationalgericht bezeichnet …",
+     "neu": "In Frankreich wird er oft als Inbegriff der familiären Küche und als eine Art Nationalgericht bezeichnet; als Aushängeschild Frankreichs in der Welt nennen die Franzosen in Umfragen aber häufiger den Bœuf bourguignon.",
+     "grund": "Kein Fehler, aber der Satz würde sonst der neuen Referenz widersprechen.",
+     "quelle": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Bœuf bourguignon",
+     "original": "Bœuf bourguignon (bœuf à la bourguignonne)",
+     "kurz": "Rindfleisch, stundenlang in Rotwein geschmort, mit Speck, Perlzwiebeln und Champignons – für die Franzosen das Gericht, das ihr Land in der Welt am besten vertritt. Auf Deutsch auch „Rindfleisch nach Burgunder Art“.",
+     "herkunft": "Unter diesem Namen ist das Gericht erst 1867 belegt, in Pierre Larousses großem Universallexikon; verwandte Rezepte „à la bourguignonne“ für Lamm und Kaninchen tauchen in den 1840er- bis 1860er-Jahren auf. Nach heutigem Wissensstand ist es wahrscheinlich kein altes Regionalrezept aus Burgund, sondern wurde erst im 20. Jahrhundert als burgundische Spezialität angesehen – der Name kommt vor allem vom Rotwein. Weltbekannt machte es das Kochbuch „Mastering the Art of French Cooking“ (1961) von Julia Child, Simone Beck und Louisette Bertholle. In Ipsos-Umfragen 2025 und 2026 nannten die Franzosen den Bourguignon als besten Botschafter ihrer Küche.",
+     "urrezept": "Würfel von Rindfleisch mit Speck angebraten, mit Mehl bestäubt, in Rotwein und Brühe mit Kräuterbündel, Knoblauch und Zwiebeln geschmort und mit glasierten Perlzwiebeln und Champignons vollendet.",
+     "heute": "Meist mit Burgunder oder einem anderen kräftigen Rotwein, über Nacht durchgezogen; dazu Salzkartoffeln, Kartoffelpüree oder Nudeln.",
+     "echt_tipps": [
+      "Fleisch gut trocken tupfen und in kleinen Portionen anbraten, damit es bräunt statt kocht",
+      "Einen Rotwein nehmen, den man auch trinken würde",
+      "Perlzwiebeln und Pilze getrennt anbraten und erst zum Schluss zugeben",
+      "Am Vortag kochen – aufgewärmt schmeckt er runder"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Julia Child, Simone Beck und Louisette Bertholle",
+       "was": "Ihr Kochbuch von 1961 machte das Gericht in den USA und weltweit bekannt."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.5,
+       "einheit": "kg",
+       "zutat": "Rinderschmorfleisch (Schulter oder Wade) in 5-cm-Würfeln"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "geräucherter Bauchspeck am Stück"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 750,
+       "einheit": "ml",
+       "zutat": "kräftiger Rotwein (z. B. Burgunder)"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Rinderbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Perlzwiebeln oder Schalotten"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Champignons"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Ofen auf 160 °C vorheizen. Speck in Streifen schneiden und im Öl in einem Schmortopf knusprig auslassen, herausnehmen.",
+      "Fleisch trocken tupfen und portionsweise im Fett rundum kräftig braun anbraten, herausnehmen und salzen.",
+      "Gewürfelte Karotten und Zwiebel im Topf anrösten, Knoblauch und Tomatenmark kurz mitrösten. Fleisch und Speck zurückgeben, mit Mehl bestäuben und 2 Minuten rühren.",
+      "Wein und Brühe angießen, Kräuterbündel zugeben, aufkochen und zugedeckt im Ofen 2,5–3 Stunden schmoren, bis das Fleisch weich ist.",
+      "Kurz vor Ende Perlzwiebeln in der Hälfte der Butter goldbraun glasieren, Pilze in der restlichen Butter scharf anbraten.",
+      "Kräuterbündel entfernen, Soße nach Bedarf auf dem Herd sämig einkochen, Zwiebeln und Pilze unterheben, abschmecken und mit Kartoffeln servieren."
+     ],
+     "zeit_min": 210,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Beef bourguignon – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Beef_bourguignon"
+      },
+      {
+       "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+       "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Weltweit eines der bekanntesten französischen Gerichte, auf mehreren Kontinenten auf Speisekarten und in Kochbüchern verbreitet."
+    },
+    {
+     "name": "Coq au vin",
+     "original": "Coq au vin",
+     "kurz": "Hähnchen langsam in Rotwein geschmort, mit Speck, Pilzen und kleinen Zwiebeln – Bistroküche, die nach Burgund schmeckt. Wörtlich „Hahn in Wein“; im Deutschen ist der französische Name üblich.",
+     "herkunft": "Legenden führen das Gericht bis ins alte Gallien und zu Julius Caesar zurück, schriftlich belegt ist es aber erst im frühen 20. Jahrhundert, etwa in einem französischen Kochbuch von 1906; ein ähnliches Gericht mit Weißwein steht schon in einem Kochbuch von 1864. Ursprünglich nahm man einen alten Hahn, dessen zähes Fleisch das lange Schmoren brauchte. Meist wird roter Burgunder verwendet; je nach Region gibt es Varianten wie Coq au vin jaune aus dem Jura, Coq au Riesling aus dem Elsass oder Coq au Champagne.",
+     "urrezept": "Ein alter Hahn in Stücken, mit Speck angebraten, mit Weinbrand flambiert und in Rotwein mit Zwiebeln, Knoblauch und Kräutern geschmort, die Soße mit dem Blut oder mit Mehl gebunden.",
+     "heute": "Mit Hähnchenschenkeln statt Hahn, oft über Nacht in Wein mariniert; dazu Salzkartoffeln, Nudeln oder Baguette.",
+     "echt_tipps": [
+      "Keulen und Schenkel nehmen – Brust wird beim Schmoren trocken",
+      "Das Fleisch über Nacht im Wein marinieren",
+      "Speck, Pilze und Zwiebeln getrennt bräunen, sie geben der Soße Tiefe",
+      "Die Soße zum Schluss kräftig einkochen, bis sie glänzt"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Elsass",
+       "was": "Coq au Riesling mit Weißwein und Sahne."
+      },
+      {
+       "wer": "Jura",
+       "was": "Coq au vin jaune mit dem gelben Jurawein und Morcheln."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.6,
+       "einheit": "kg",
+       "zutat": "Hähnchenschenkel und -keulen"
+      },
+      {
+       "menge": 750,
+       "einheit": "ml",
+       "zutat": "kräftiger Rotwein"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "geräucherter Bauchspeck"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Karotte"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Weinbrand (Cognac)"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Hühnerbrühe"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Champignons"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Perlzwiebeln"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Hähnchenteile mit grob geschnittener Karotte, Zwiebel, Knoblauch und Kräuterbündel in den Wein legen und zugedeckt über Nacht im Kühlschrank marinieren.",
+      "Fleisch herausnehmen und trocken tupfen, Marinade mit Gemüse aufheben. Speck in Streifen im Öl auslassen und herausnehmen.",
+      "Hähnchen im Speckfett rundum goldbraun anbraten, salzen, mit Mehl bestäuben und kurz wenden. Mit dem Weinbrand ablöschen (Vorsicht bei offener Flamme).",
+      "Marinade samt Gemüse und Kräutern, Brühe und Speck zugeben, aufkochen und zugedeckt bei kleiner Hitze 60–75 Minuten schmoren.",
+      "Inzwischen Perlzwiebeln und Pilze in Butter getrennt goldbraun braten.",
+      "Fleisch herausnehmen, Soße durch ein Sieb gießen und sämig einkochen. Fleisch, Zwiebeln und Pilze zurückgeben, kurz erhitzen, abschmecken und servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Coq au vin – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Coq_au_vin"
+      },
+      {
+       "titel": "Coq au vin – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Coq_au_vin"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Unter dem französischen Namen weltweit bekannt und auf mehreren Kontinenten auf Speisekarten zu finden."
+    },
+    {
+     "name": "Blanquette de veau",
+     "original": "Blanquette de veau",
+     "kurz": "Zartes Kalbfleisch, nicht angebraten, sondern sanft gegart, in einer hellen Sahnesoße mit Eigelb und Zitrone, dazu Reis – Frankreichs Familien-Sonntagsessen. Auf Deutsch etwa „weißes Kalbsragout“.",
+     "herkunft": "Der Name kommt von „blanc“ (weiß): Das Fleisch wird nicht angebraten, sondern mit Kräutern in Brühe gegart, und die Soße wird mit Sahne, Eigelb und Zitronensaft gebunden. Ältere englische und französische Kochbücher kennen die Technik schon im 18. Jahrhundert. In einer französischen Fernsehumfrage zu Lieblings-Fleischgerichten kam die Blanquette unter die ersten fünf; in der Ipsos-Umfrage 2026 nannten 23 % sie als eines der Gerichte, die Frankreich in der Welt am besten vertreten.",
+     "urrezept": "Kalbfleisch aus Schulter oder Brust in Wasser oder Fond mit Zwiebel, Möhre und Kräutern gegart, die Brühe mit heller Mehlschwitze gebunden und mit Eigelb, Sahne und Zitrone legiert; dazu Champignons und Perlzwiebeln.",
+     "heute": "Klassisch mit Reis, auch mit Salzkartoffeln oder Nudeln; in Bistros oft als Tagesgericht.",
+     "echt_tipps": [
+      "Fleisch erst blanchieren und abspülen – so bleibt die Soße schön hell",
+      "Nie anbraten, nur sanft köcheln lassen",
+      "Die Eigelb-Sahne-Bindung nicht mehr kochen lassen",
+      "Ein Spritzer Zitrone ganz zum Schluss macht die Soße frisch"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "Kalbsschulter oder Kalbsbrust in großen Würfeln"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "Wasser oder heller Kalbsfond"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, mit 2 Nelken gespickt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lauchstange"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "kleine Champignons"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Perlzwiebeln"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Crème fraîche oder Sahne"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eigelb"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zitronensaft"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "weißer Pfeffer"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Langkornreis zum Servieren"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Fleisch in kaltem Wasser aufkochen, 2 Minuten sprudeln lassen, abgießen und kalt abspülen.",
+      "Mit Wasser oder Fond, gespickter Zwiebel, Karotten, Lauch, Kräuterbündel und Salz wieder aufsetzen und bei kleiner Hitze 75–90 Minuten sanft köcheln, bis das Fleisch weich ist.",
+      "Pilze und Perlzwiebeln in einer Kelle Brühe 10 Minuten garen. Reis nach Packung kochen.",
+      "Fleisch herausnehmen, Brühe abseihen. Butter schmelzen, Mehl einrühren, mit etwa 700 ml Brühe aufgießen und 10 Minuten zu einer glatten Soße köcheln.",
+      "Crème fraîche mit Eigelb verquirlen, vom Herd genommen in die Soße rühren und nicht mehr kochen. Mit Zitrone, Salz und Pfeffer abschmecken.",
+      "Fleisch, Pilze und Zwiebeln in der Soße erwärmen und mit Reis servieren."
+     ],
+     "zeit_min": 120,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Blanquette de veau – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Blanquette_de_veau"
+      },
+      {
+       "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+       "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Frankreich ein Liebling, im Ausland aber weit weniger bekannt als Bourguignon oder Coq au vin."
+    },
+    {
+     "name": "Cassoulet",
+     "original": "Cassoulet (de Castelnaudary, de Carcassonne, de Toulouse)",
+     "kurz": "Weiße Bohnen, stundenlang im Tontopf mit Ente, Wurst und Schweinefleisch geschmort, bis eine goldene Kruste entsteht – Südwestfrankreich in einem Topf.",
+     "herkunft": "Der Legende nach erfanden die Bewohner von Castelnaudary das Gericht 1355 während einer englischen Belagerung im Hundertjährigen Krieg – tatsächlich gab es diese Belagerung nicht. Benannt ist es nach dem Tontopf, der „cassole“. Man unterscheidet traditionell drei Städte: Castelnaudary (Schwein, manchmal eingelegte Gans), Carcassonne (mit Hammelkeule und in der Saison Rebhuhn) und Toulouse (mit Toulouser Wurst). Seit 1970 wacht die „Grande Confrérie du Cassoulet“ über die Tradition. In der Ipsos-Umfrage 2026 nannten 27 % den Cassoulet als Aushängeschild Frankreichs.",
+     "urrezept": "Getrocknete weiße Bohnen, mit Schwarte, Knoblauch und Kräutern vorgekocht, dann mit Schweinefleisch, Wurst und eingelegtem Geflügel im Tontopf im Ofen lange geschmort, wobei die Kruste mehrmals eingestoßen wird.",
+     "heute": "Mit Entenconfit und Toulouser Wurst, oft im Glas oder in der Dose zu kaufen; in Restaurants im Südwesten in der Cassole serviert.",
+     "echt_tipps": [
+      "Bohnen über Nacht einweichen und vorkochen, ohne sie weich zu kochen",
+      "Lange im Ofen garen, nicht auf dem Herd",
+      "Die Kruste während des Backens mehrmals einstoßen – die Tradition spricht von sieben Mal",
+      "Ein Tontopf hält die Wärme gleichmäßig"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Castelnaudary",
+       "was": "Gilt als „Hauptstadt des Cassoulets“; Version mit Schwein und Confit."
+      },
+      {
+       "wer": "Toulouse",
+       "was": "Version mit der groben Toulouser Wurst."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "getrocknete weiße Bohnen"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Schweineschwarte oder Bauchspeck"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kräuterbündel (Thymian, Lorbeer)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "eingelegte Entenkeulen (Confit)"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Toulouser Wurst oder grobe Bratwurst"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Schweineschulter in Würfeln"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Semmelbrösel (nach Belieben)"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Bohnen über Nacht in reichlich kaltem Wasser einweichen.",
+      "Abgießen, mit Schwarte, halbierter Zwiebel, 2 Knoblauchzehen und Kräuterbündel in frischem Wasser aufsetzen und 60 Minuten köcheln, bis sie fast weich sind; erst am Ende salzen. Kochwasser aufheben.",
+      "Entenkeulen in einer Pfanne im eigenen Fett anbraten. Im Entenfett die Wurst und die Schweinewürfel bräunen, restlichen Knoblauch und Tomatenmark kurz mitrösten.",
+      "Ofen auf 160 °C vorheizen. In einem Tontopf Bohnen, Fleisch und Wurst schichten, mit Bohnenkochwasser knapp bedecken, pfeffern und nach Belieben mit Bröseln bestreuen.",
+      "3 Stunden im Ofen garen. Immer wenn sich eine Kruste gebildet hat, sie mit einem Löffel einstoßen und bei Bedarf etwas Kochwasser nachgießen.",
+      "Mit der letzten goldenen Kruste im Topf servieren."
+     ],
+     "zeit_min": 300,
+     "schwierigkeit": "schwer",
+     "quellen": [
+      {
+       "titel": "Cassoulet – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cassoulet"
+      },
+      {
+       "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+       "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Feinschmeckern weltweit ein Begriff, aber außerhalb Frankreichs wenig verbreitet."
+    },
+    {
+     "name": "Quiche lorraine",
+     "original": "Quiche lorraine",
+     "kurz": "Mürbeteig, gefüllt mit einem Guss aus Eiern und Sahne und knusprigem Speck – im Original ohne Käse. Aus Lothringen, heute in Bäckereien der ganzen Welt. Auf Deutsch auch „Lothringer Speckkuchen“.",
+     "herkunft": "Die Quiche stammt aus Lothringen. Schon 1586 wurde bei einem Essen für Herzog Karl III. von Lothringen ein quicheähnliches Gericht serviert; sie geht wohl auf die „féouse“ zurück, die im 16. Jahrhundert in Nancy verbreitet war. Das Wort ist 1605 im Lothringischen und 1805 im Französischen belegt; ob es vom deutschen „Kuchen“ kommt, ist nicht sicher. Die traditionelle Lothringer Fassung enthält Speck, Eier und Sahne – Käse kam erst später dazu.",
+     "urrezept": "Mürbe- oder Brotteig in einer flachen Form, belegt mit Speckwürfeln, übergossen mit einem Guss aus Eiern und Sahne und im Ofen gestockt.",
+     "heute": "Oft mit geriebenem Käse und vielen Varianten (Lauch, Spinat, Lachs). Gegessen warm oder lauwarm mit grünem Salat.",
+     "echt_tipps": [
+      "Den Boden blind vorbacken, damit er nicht durchweicht",
+      "Speck kurz anbraten und gut abtropfen lassen",
+      "Für das Original keinen Käse nehmen",
+      "Herausnehmen, wenn die Mitte noch leicht wackelt – sie stockt nach"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "kalte Butter"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei für den Teig"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "kaltes Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz für den Teig"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "geräucherter Speck in Würfeln (lardons)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Eier für den Guss"
+      },
+      {
+       "menge": 300,
+       "einheit": "ml",
+       "zutat": "Sahne oder Crème fraîche"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Muskatnuss"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Salz für den Guss"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Mehl, Salz und kalte Butterstücke zwischen den Fingern zu Krümeln reiben, Ei und Wasser zugeben und rasch zu einem Teig verkneten. 30 Minuten kühlen.",
+      "Ofen auf 200 °C vorheizen. Teig ausrollen, eine Tarteform (26 cm) damit auslegen, mit der Gabel einstechen, mit Backpapier und getrockneten Hülsenfrüchten belegen und 15 Minuten blind backen. Papier und Hülsenfrüchte entfernen.",
+      "Speck in einer Pfanne ohne Fett 3–4 Minuten anbraten und auf Küchenpapier abtropfen lassen.",
+      "Eier mit Sahne, Salz, Pfeffer und Muskat verquirlen.",
+      "Speck auf dem Boden verteilen, Guss darübergießen und bei 180 °C 25–30 Minuten backen, bis er goldgelb und gerade gestockt ist. 10 Minuten ruhen lassen."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Quiche – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Quiche"
+      },
+      {
+       "titel": "Quiche – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Quiche"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Quiche ist weltweit bekannt und auf mehreren Kontinenten in Bäckereien, Cafés und im Tiefkühlregal zu finden."
+    },
+    {
+     "name": "Crêpes",
+     "original": "Crêpes (süß) / Galettes de sarrasin (herzhaft, aus Buchweizen)",
+     "kurz": "Hauchdünne Pfannkuchen – süß aus Weizenmehl mit Zucker, Butter oder Konfitüre, herzhaft als bretonische Buchweizen-Galette mit Schinken, Käse und Ei.",
+     "herkunft": "Crêpes werden in ganz Frankreich gegessen, Crêperien gibt es besonders viele in der Bretagne. Süße Crêpes macht man meist aus Weizenmehl, die herzhaften Galettes traditionell aus Buchweizenmehl. Am Fest Mariä Lichtmess („La Chandeleur“) am 2. Februar backt man in Frankreich traditionell Crêpes. Bekannt ist auch die Crêpe Suzette mit Orangenbutter und Likör, die am Tisch flambiert wird.",
+     "urrezept": "Flüssiger Teig aus Mehl, Milch, Eiern, einer Prise Salz und zerlassener Butter, dünn auf einer heißen Eisenplatte ausgestrichen und von beiden Seiten kurz gebacken.",
+     "heute": "Süß mit Zucker und Butter, Zitrone, Konfitüre oder Schokoladencreme; herzhaft als „galette complète“ mit Schinken, Käse und Spiegelei. Dazu in der Bretagne ein Glas Cidre.",
+     "echt_tipps": [
+      "Teig mindestens eine Stunde ruhen lassen, dann werden die Crêpes zarter",
+      "Der Teig muss so flüssig wie Sahne sein",
+      "Pfanne nur ganz dünn mit Butter auswischen und gut vorheizen",
+      "Den Teig mit einer Kreisbewegung der Pfanne ganz dünn verteilen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Bretagne",
+       "was": "Galette complète aus Buchweizen mit Schinken, Käse und Ei, dazu Cidre."
+      },
+      {
+       "wer": "Crêpe Suzette",
+       "was": "Mit Orangenbutter und Orangenlikör, am Tisch flambiert."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "Weizenmehl (Type 405)"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Milch"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "geschmolzene Butter"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "Butter zum Ausbacken"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Zucker, Zitronensaft oder Konfitüre zum Füllen"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Mehl, Salz und Zucker in eine Schüssel geben, Eier in die Mitte schlagen und nach und nach die Milch einrühren, bis ein glatter, flüssiger Teig entsteht.",
+      "Geschmolzene Butter unterrühren. Teig zugedeckt mindestens 1 Stunde ruhen lassen.",
+      "Eine flache Pfanne (24 cm) stark erhitzen und mit wenig Butter auswischen.",
+      "Eine kleine Kelle Teig hineingießen und durch Schwenken dünn verteilen. Nach etwa 1 Minute, wenn der Rand goldbraun ist, wenden und 30 Sekunden fertig backen.",
+      "Mit Zucker und Butter, Zitrone oder Konfitüre bestreichen, falten und warm servieren."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Crêpe – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cr%C3%AApe"
+      },
+      {
+       "titel": "Crêpe – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Cr%C3%AApe"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Unter dem französischen Namen weltweit bekannt; Crêperien und Crêpe-Stände gibt es auf allen Kontinenten."
+    },
+    {
+     "name": "Croissant",
+     "original": "Croissant (croissant au beurre)",
+     "kurz": "Ein Butterhörnchen aus geblättertem Hefeteig, außen splitternd knusprig, innen in feinen Schichten – das Frühstück Frankreichs, mit Wiener Wurzeln.",
+     "herkunft": "Vorläufer ist das österreichische Kipferl, das sich bis mindestens ins 13. Jahrhundert zurückverfolgen lässt. 1838 oder 1839 gründete der österreichische Offizier August Zang in der Pariser Rue de Richelieu eine „Boulangerie Viennoise“, die Wiener Gebäck in Paris beliebt machte. Das heutige Croissant aus geblättertem Hefeteig ist aber eine französische Entwicklung: Das früheste bekannte Rezept dafür stammt von 1905. Die beliebte Geschichte, das Hörnchen erinnere an den Sieg über die Osmanen vor Wien 1683, hat keine zeitgenössischen Belege.",
+     "urrezept": "Hefeteig aus Mehl, Milch, Zucker und Salz, mit einer Butterplatte mehrfach ausgerollt und gefaltet (touriert), in Dreiecke geschnitten, zu Hörnchen gerollt, gegangen und goldbraun gebacken.",
+     "heute": "In jeder französischen Bäckerei, gerade („au beurre“) oder gebogen; dazu Varianten wie Pain au chocolat. Weltweit auch als Tiefkühl- und Industrieware.",
+     "echt_tipps": [
+      "Teig und Butter müssen beim Tourieren gleich kühl und biegsam sein",
+      "Zwischen den Faltungen jeweils 30 Minuten kühlen",
+      "Beim Gehen nicht zu warm stellen (unter 26 °C), sonst läuft die Butter aus",
+      "Vor dem Backen dünn mit Ei bestreichen, nicht über die Schnittkanten"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Weizenmehl Type 550"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "kalte Milch"
+      },
+      {
+       "menge": 20,
+       "einheit": "g",
+       "zutat": "frische Hefe"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 10,
+       "einheit": "g",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "weiche Butter für den Teig"
+      },
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "kalte Butter (82 % Fett) zum Tourieren"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei zum Bestreichen"
+      }
+     ],
+     "portionen": 14,
+     "schritte": [
+      "Mehl, Milch, Hefe, Zucker, Salz und weiche Butter 5 Minuten zu einem glatten Teig kneten. Flach drücken, in Folie wickeln und mindestens 2 Stunden oder über Nacht kühlen.",
+      "Kalte Butter zwischen Backpapier zu einer Platte von etwa 18 × 18 cm klopfen und kühlen.",
+      "Teig zu einem Rechteck von 18 × 36 cm ausrollen, Butterplatte auf eine Hälfte legen, andere Hälfte darüberklappen und die Ränder verschließen.",
+      "Auf 20 × 60 cm ausrollen und wie einen Brief dreifach falten. 30 Minuten kühlen. Diesen Schritt noch zweimal wiederholen.",
+      "Teig auf etwa 4 mm Dicke ausrollen, in lange Dreiecke (ca. 9 cm breit) schneiden und von der breiten Seite her locker aufrollen.",
+      "Auf Bleche mit Backpapier setzen, mit Ei bestreichen und bei Raumtemperatur 2 Stunden gehen lassen, bis sie deutlich aufgegangen sind.",
+      "Ofen auf 200 °C vorheizen, noch einmal mit Ei bestreichen und 15–18 Minuten goldbraun backen."
+     ],
+     "zeit_min": 360,
+     "schwierigkeit": "schwer",
+     "quellen": [
+      {
+       "titel": "Croissant – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Croissant"
+      },
+      {
+       "titel": "Croissant – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Croissant"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Weltweit eines der bekanntesten Gebäcke, in Bäckereien und Supermärkten auf allen Kontinenten."
+    },
+    {
+     "name": "Crème brûlée",
+     "original": "Crème brûlée",
+     "kurz": "Eine seidige Vanillecreme unter einer hauchdünnen, knackenden Karamellschicht, die man mit dem Löffel aufschlägt – international meist mit französischem Namen bestellt. Wörtlich „gebrannte Creme“; auch im Deutschen meist mit dem französischen Namen.",
+     "herkunft": "Das älteste bekannte Rezept einer „crème brûlée“ steht im Kochbuch von François Massialot aus dem Jahr 1691; der genaue Ursprung ist aber unklar und wird zwischen Frankreich, England und Katalonien diskutiert. Die englische Übersetzung von 1702 nannte sie „burnt cream“, das Trinity College in Cambridge führte sie 1879 als „Trinity Cream“, und die katalanische Crema catalana ist fast gleich. Weltweit populär wurde sie in den 1980er-Jahren, wahrscheinlich durch das New Yorker Restaurant Le Cirque.",
+     "urrezept": "Creme aus Eigelb, Sahne und Zucker, sanft gegart, mit Zucker bestreut und mit einem glühenden Eisen (Salamander) karamellisiert.",
+     "heute": "Im Wasserbad im Ofen gestockt, gekühlt und kurz vor dem Servieren mit dem Küchenbrenner abgeflämmt; auch mit Lavendel, Tonkabohne oder Espresso.",
+     "echt_tipps": [
+      "Im Wasserbad bei niedriger Temperatur backen, sonst wird die Creme grießig",
+      "Herausnehmen, wenn die Mitte noch leicht wackelt",
+      "Mehrere Stunden kalt stellen",
+      "Zucker dünn und gleichmäßig streuen und erst kurz vor dem Servieren abflämmen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Katalonien",
+       "was": "Crema catalana, mit Milch, Zitrone und Zimt, fast gleich aufgebaut."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Sahne"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Vanilleschote"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "Eigelb"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Zucker für die Creme"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 6,
+       "einheit": "TL",
+       "zutat": "brauner oder weißer Zucker zum Karamellisieren"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Ofen auf 150 °C vorheizen. Sahne mit ausgekratztem Vanillemark und Schote aufkochen, vom Herd nehmen und 15 Minuten ziehen lassen.",
+      "Eigelb mit Zucker und Salz verrühren, ohne viel Luft unterzuschlagen. Die warme Sahne (ohne Schote) langsam unterrühren und durch ein feines Sieb gießen.",
+      "In sechs flache, ofenfeste Förmchen füllen und in eine tiefe Form stellen. So viel heißes Wasser angießen, dass die Förmchen zur Hälfte darin stehen.",
+      "30–40 Minuten backen, bis die Creme am Rand fest ist und in der Mitte noch leicht zittert.",
+      "Abkühlen lassen und mindestens 4 Stunden kühlen.",
+      "Vor dem Servieren je einen Teelöffel Zucker gleichmäßig aufstreuen und mit dem Küchenbrenner goldbraun karamellisieren. 1–2 Minuten fest werden lassen."
+     ],
+     "zeit_min": 300,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Crème brûlée – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+      },
+      {
+       "titel": "Crème brûlée – Wikipedia",
+       "url": "https://de.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+      }
+     ],
+     "weltberuehmt": true,
+     "weltberuehmt_grund": "Weltweit eines der bekanntesten Desserts, auf Speisekarten auf allen Kontinenten unter dem französischen Namen."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Ratatouille",
+     "grund": "Unter dem französischen Namen weltweit bekannt, durch einen erfolgreichen Animationsfilm (2007) zusätzlich verbreitet."
+    }
+   ]
+  },
+  {
+   "land": "Monaco",
+   "iso2": "MC",
+   "referenz": {
+    "name_des_gerichts": "Barbagiuan",
+    "schon_vorhanden": true,
+    "warum": "Barbagiuan (frittierte Teigtaschen mit Mangold und Ricotta) wird in Wikipedia als Nationalgericht Monacos geführt und besonders am Nationalfeiertag gegessen. Ehrlich: Die Wikipedia-Seite zur monegassischen Küche nennt auch die süße Fougasse „manchmal Nationalgericht“; Barbagiuan ist aber das am häufigsten genannte.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Monaco",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Monégasque cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Stockfisch-Schmortopf nach monegassischer Art",
+     "original": "Stocafi (monegassisch)",
+     "kurz": "Getrockneter Kabeljau, lange gewässert und in Tomaten, Weißwein und schwarzen Oliven geschmort – das traditionelle Freitagsessen der Monegassen.",
+     "herkunft": "Stockfisch – an der Luft getrockneter Kabeljau aus Nordeuropa – kam über den Seehandel an die ligurische Küste und wurde zu einem Fastenessen der Riviera. In Monaco gehört Stocafi zur Tradition: An jedem Freitag des Jahres ist er das klassische monegassische Mittagessen. Die Wikipedia beschreibt ihn als Schmortopf mit Weißwein, Cognac und Tomaten. Verwandt sind die Estocaficada aus Nizza und ligurische Stockfisch-Eintöpfe; der monegassische Stocafi gilt als schlichtere Tomatenvariante. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Mehrere Tage gewässerter Stockfisch, in Stücke gezupft und mit Zwiebeln, Knoblauch, Tomaten, Weißwein, einem Schuss Cognac, Kräutern und schwarzen Oliven langsam geschmort.",
+     "heute": "Meist mit fertig gewässertem Stockfisch vom Fischhändler, oft mit Kartoffeln im Topf; in der Familie und bei Traditionsvereinen gekocht.",
+     "echt_tipps": [
+      "Getrockneten Stockfisch 3–5 Tage wässern und das Wasser täglich wechseln – oder bereits gewässerten kaufen",
+      "Sehr langsam schmoren, damit der Fisch zart wird und nicht zerfasert",
+      "Kleine schwarze Oliven aus der Region (Niçoise-Oliven) nehmen",
+      "Am Vortag kochen – über Nacht verbinden sich die Aromen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "gewässerter Stockfisch (Gewicht nach dem Wässern)"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Cognac oder Weinbrand"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "trockener Weißwein"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "geschälte Tomaten (Dose oder frisch)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "kleine schwarze Oliven"
+      },
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "festkochende Kartoffeln (nach Belieben)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz, nur bei Bedarf"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Gewässerten Stockfisch 10 Minuten in Wasser köcheln, abgießen, Haut und Gräten entfernen und in grobe Stücke zupfen.",
+      "Zwiebeln in Streifen und Knoblauch in Scheiben im Olivenöl in einem Schmortopf weich dünsten.",
+      "Fisch zugeben, mit Cognac und Weißwein ablöschen und kurz einkochen.",
+      "Tomaten zerdrücken und mit dem Kräuterbündel zugeben. Zugedeckt bei kleiner Hitze 90 Minuten schmoren, dabei ab und zu umrühren.",
+      "Nach Belieben gewürfelte Kartoffeln und die Oliven zugeben und weitere 30 Minuten garen.",
+      "Pfeffern, erst dann probieren und nur bei Bedarf salzen. Warm servieren."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Monégasque cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine"
+      },
+      {
+       "titel": "Stockfish – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Stockfish"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Lokale Tradition Monacos und der Riviera."
+    },
+    {
+     "name": "Monegassische Fougasse",
+     "original": "Fougasse monégasque",
+     "kurz": "Ein flaches, süßes Gebäck mit Orangenblüte, Anis und Nüssen, oft mit bunten Anis-Dragées bestreut – zu Weihnachten und an Festtagen in Monaco. Nicht zu verwechseln mit der herzhaften provenzalischen Fougasse.",
+     "herkunft": "Anders als die herzhafte Fougasse der Provence ist die monegassische süß. Die Wikipedia beschreibt sie als süßes Gebäck oder Brot mit Orange, Nüssen, Rosinen, Anis, Apfel und Weinbrand und nennt sie „manchmal ein Nationalgericht“. Sie gehört zum Weihnachtsessen der monegassischen Familien und zu den Festtagen. Typisch ist ein mit Orangenblütenwasser parfümierter Hefeteig, der vor dem Backen mit Mandeln und Anis-Dragées belegt wird, oft in den Landesfarben Rot und Weiß. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Süßer Hefeteig mit Orangenblütenwasser und Olivenöl, flach ausgerollt, mit Mandeln, Pinienkernen und Anis belegt und goldbraun gebacken.",
+     "heute": "In Bäckereien Monacos vor allem zur Weihnachtszeit und zum Nationalfeiertag; mit rot-weißen Anis-Dragées.",
+     "echt_tipps": [
+      "Orangenblütenwasser sparsam dosieren – zu viel schmeckt seifig",
+      "Teig dünn ausrollen und mehrfach einschneiden, wie bei einer Fougasse",
+      "Dragées erst nach dem Backen aufdrücken, sonst schmelzen sie",
+      "Lauwarm oder am selben Tag essen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "lauwarmes Wasser"
+      },
+      {
+       "menge": 15,
+       "einheit": "g",
+       "zutat": "frische Hefe (oder 5 g Trockenhefe)"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 60,
+       "einheit": "ml",
+       "zutat": "mildes Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Orangenblütenwasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Anissamen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Mandeln, grob gehackt"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Pinienkerne"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Zucker zum Bestreuen"
+      },
+      {
+       "menge": 40,
+       "einheit": "g",
+       "zutat": "Anis-Dragées (rot und weiß)"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Hefe im Wasser auflösen. Mit Mehl, Zucker, Olivenöl, Orangenblütenwasser, Anis und Salz 8 Minuten zu einem weichen Teig kneten. Zugedeckt 1,5 Stunden gehen lassen.",
+      "Ofen auf 190 °C vorheizen. Teig auf Backpapier zu einem Oval von etwa 1 cm Dicke ausrollen und mit einem Messer einige Male schräg einschneiden, die Schnitte etwas auseinanderziehen.",
+      "Mit wenig Wasser bepinseln, Mandeln und Pinienkerne aufdrücken und mit Zucker bestreuen. 20 Minuten gehen lassen.",
+      "15–20 Minuten goldbraun backen.",
+      "Noch warm die Anis-Dragées leicht in die Oberfläche drücken. Abkühlen lassen und in Stücke brechen."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Monégasque cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Nur in Monaco und an der angrenzenden Riviera verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Andorra",
+   "iso2": "AD",
+   "referenz": {
+    "name_des_gerichts": "Escudella",
+    "schon_vorhanden": false,
+    "warum": "Die Wikipedia-Liste der Nationalgerichte nennt für Andorra die Escudella i carn d'olla, und das andorranische Tourismusamt stellt die Escudella als allgegenwärtiges Gericht der Landesküche vor, besonders im Winter und an Feiertagen. Ehrlich zum Streit: Auch der vorhandene Trinxat wird oft Nationalgericht genannt; er ist typischer für die Bergküche der Pyrenäen, die Escudella ist das große Fest- und Wintergericht. Beide Gerichte teilt Andorra mit dem benachbarten Katalonien.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch), Abschnitt Andorra",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Andorran recipes – Visit Andorra",
+      "url": "https://visitandorra.com/en/gastronomy/andorran-recipes/"
+     },
+     {
+      "titel": "Andorran gastronomy – Visit Andorra",
+      "url": "https://visitandorra.com/en/eating/andorran-gastronomy/"
+     }
+    ]
+   },
+   "korrekturen": [
+    {
+     "gericht": "Kohl-Kartoffel-Pfanne mit Speck (Trinxat amb rosta)",
+     "feld": "herkunft",
+     "alt": "In Andorra wird es oft als Nationalgericht bezeichnet, eine offizielle Festlegung gibt es aber nicht …",
+     "neu": "In Andorra wird es oft als Nationalgericht bezeichnet – ebenso häufig wie die Escudella; eine offizielle Festlegung gibt es nicht …",
+     "grund": "Die Escudella ist in Nachschlagewerken das meistgenannte Nationalgericht Andorras; der Satz sollte das nicht verschweigen.",
+     "quelle": "https://en.wikipedia.org/wiki/National_dish"
+    },
+    {
+     "gericht": "Kohl-Kartoffel-Pfanne mit Speck (Trinxat amb rosta)",
+     "feld": "name",
+     "alt": "Kohl-Kartoffel-Pfanne mit Speck",
+     "neu": "Trinxat (Kohl-Kartoffel-Pfanne mit Speck)",
+     "grund": "Auch im Deutschen wird das Gericht unter seinem katalanischen Namen gesucht; die Umschreibung allein ist schwer wiederzufinden.",
+     "quelle": "https://en.wikipedia.org/wiki/Trinxat"
+    }
+   ],
+   "neue_gerichte": [
+    {
+     "name": "Escudella",
+     "original": "Escudella i carn d'olla",
+     "kurz": "Ein großer Topf mit Fleisch, Wurst, einem riesigen Fleischkloß, Kichererbsen und Wintergemüse – erst die Brühe mit Nudeln, dann Fleisch und Gemüse. Das Fest- und Wintergericht Andorras.",
+     "herkunft": "Die Escudella ist ein Eintopf der katalanischen Küche, zu der auch die Küche Andorras gehört; schon im 14. Jahrhundert beschrieb der Schriftsteller Francesc Eiximenis sie als tägliches Essen der Katalanen. Gegessen wird sie in zwei Gängen: zuerst die Brühe mit Nudeln oder Reis, dann das Fleisch („carn d'olla“) mit dem Gemüse. Typisch ist die „pilota“, ein großer, mit Knoblauch und Petersilie gewürzter Fleischkloß. In Andorra ist die Escudella besonders im Winter und an Feiertagen verbreitet; zu Weihnachten gibt es sie mit großen, schneckenförmigen Nudeln (galets). Rund um den 17. Januar, das Fest des heiligen Antonius, verteilen mehrere andorranische Gemeinden öffentlich tausende Portionen „Escudella de Sant Antoni“, in Andorra la Vella auf der Plaça Guillemó.",
+     "urrezept": "Schweine-, Rind- und Hühnerfleisch, Knochen, Blut- und Bratwurst (botifarra), Kichererbsen, Kohl, Kartoffeln und Wurzelgemüse stundenlang in Wasser gekocht; dazu eine große Pilota aus Hackfleisch, Brot, Ei, Knoblauch und Petersilie.",
+     "heute": "Als Escudella de pagès (Bauernart) mit Gemüse und Fleisch in einem Topf, zu Weihnachten als Sopa de galets. Viele Familien kochen einen großen Topf und essen zwei Tage davon.",
+     "echt_tipps": [
+      "Kichererbsen am Vorabend einweichen",
+      "Pilota fest formen und erst in der letzten Stunde in die Brühe legen",
+      "Würste nur ziehen lassen, damit sie nicht platzen",
+      "Brühe abseihen und die Nudeln getrennt darin garen, damit sie nicht zerkochen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Sopa de galets (Weihnachten)",
+       "was": "Festliche Escudella mit großen, schneckenförmigen Nudeln, mit Fleisch verschiedener Tiere und einer Pilota."
+      },
+      {
+       "wer": "Escudella de Sant Antoni",
+       "was": "Öffentliche Escudella-Ausgabe der Gemeinden um den 17. Januar, z. B. auf der Plaça Guillemó in Andorra la Vella."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "getrocknete Kichererbsen"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Rinderbrust oder Beinscheibe"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Hähnchenschenkel"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Schweinerippchen oder Schweineschulter"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Rinder- oder Schinkenknochen"
+      },
+      {
+       "menge": 3,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "gemischtes Hackfleisch für die Pilota"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Knoblauchzehen, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "gehackte Petersilie"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Botifarra oder grobe Bratwürste"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Karotten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Lauchstange"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Stange Staudensellerie"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Kartoffeln"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Weißkohl oder Wirsing"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "große Muschelnudeln (galets) oder Reis"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Kichererbsen über Nacht einweichen und abgießen.",
+      "Rindfleisch, Hähnchen, Schweinefleisch und Knochen mit dem Wasser aufkochen, abschäumen, Kichererbsen zugeben und bei kleiner Hitze 90 Minuten köcheln.",
+      "Für die Pilota Hackfleisch, Ei, Brösel, Knoblauch, Petersilie und eine Prise Salz verkneten und zu einem großen, länglichen Kloß formen.",
+      "Pilota, Würste, Karotten, Lauch, Sellerie und das Salz in den Topf geben und 30 Minuten weiterkochen.",
+      "Kartoffeln in großen Stücken und Kohl in Spalten zugeben und weitere 25 Minuten garen.",
+      "Etwa 1,5 l Brühe abseihen und die Nudeln oder den Reis darin garen; als ersten Gang servieren.",
+      "Fleisch, Würste, Pilota in Scheiben, Kichererbsen und Gemüse auf einer Platte anrichten und als zweiten Gang servieren."
+     ],
+     "zeit_min": 180,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Escudella i carn d'olla – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Escudella_i_carn_d%27olla"
+      },
+      {
+       "titel": "Escudella (Catalan-style stew) – Visit Andorra",
+       "url": "https://visitandorra.com/en/gastronomy/andorran-recipes/escudella-catalan-style-stew/"
+      },
+      {
+       "titel": "Escudella popular de Sant Antoni – Tourismus Andorra la Vella",
+       "url": "https://www.turismeandorralavella.com/en/events/escudella-popular-de-sant-antoni"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Katalonien und Andorra ein Klassiker, international kaum verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  }
+ ]
+}

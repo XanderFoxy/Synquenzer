@@ -2,12 +2,18 @@
  "land": "Belgien",
  "iso2": "BE",
  "referenz": {
-  "name_des_gerichts": "Muscheln mit Pommes frites (Moules-frites)",
+  "name_des_gerichts": "Muscheln mit Pommes frites",
   "schon_vorhanden": true,
   "warum": "Wikipedia nennt als belgisches Nationalgericht die Frites, besonders mit Muscheln oder Steak; Moules-frites gilt allgemein als das inoffizielle Nationalgericht und ist das bekannteste Gericht, das man in Belgien bestellt. Daneben werden Carbonade flamande (Stoofvlees), Waterzooi und Waffeln genannt. Ehrlich: Ob die Pommes frites in Belgien oder Frankreich erfunden wurden, ist nicht geklärt.",
   "quelle": [
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt Belgium", "url": "https://en.wikipedia.org/wiki/National_dish"},
-   {"titel": "Moules-frites – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Moules-frites"}
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt Belgium",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   },
+   {
+    "titel": "Moules-frites – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Moules-frites"
+   }
   ]
  },
  "korrekturen": [
@@ -18,6 +24,14 @@
    "neu": "… wärmend. International meist unter dem französischen Namen Carbonade flamande bekannt.",
    "grund": "Der deutsche Name ist eine Umschreibung; damit man das Gericht in Speisekarten und Kochbüchern wiederfindet, gehört der international übliche Name als Beinote in den Kurztext.",
    "quelle": "https://en.wikipedia.org/wiki/Carbonade_flamande"
+  },
+  {
+   "gericht": "Muscheln mit Pommes frites",
+   "feld": "name",
+   "alt": "Muscheln mit Pommes frites",
+   "neu": "Moules-frites (Muscheln mit Pommes frites)",
+   "grund": "Im Deutschen wie international ist der französische Name „Moules-frites“ geläufig; als Referenzgericht Belgiens sollte er vorn stehen.",
+   "quelle": "https://en.wikipedia.org/wiki/Moules-frites"
   }
  ],
  "neue_gerichte": [
@@ -35,18 +49,57 @@
     "Eisen nach dem Backen sofort heiß auswischen, bevor der Karamell hart wird"
    ],
    "beruehmte_versionen": [
-    {"wer": "Brüsseler Waffel", "was": "Leichter, flüssiger Teig mit Eischnee, große rechteckige Waffel mit tiefen Fächern – das Vorbild der „Belgian waffle“ in den USA."}
+    {
+     "wer": "Brüsseler Waffel",
+     "was": "Leichter, flüssiger Teig mit Eischnee, große rechteckige Waffel mit tiefen Fächern – das Vorbild der „Belgian waffle“ in den USA."
+    }
    ],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 150, "einheit": "ml", "zutat": "lauwarme Milch"},
-    {"menge": 20, "einheit": "g", "zutat": "frische Hefe (oder 7 g Trockenhefe)"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Eier"},
-    {"menge": 250, "einheit": "g", "zutat": "weiche Butter"},
-    {"menge": 30, "einheit": "g", "zutat": "Zucker"},
-    {"menge": 1, "einheit": "Pck", "zutat": "Vanillezucker"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
-    {"menge": 250, "einheit": "g", "zutat": "Perlzucker (Hagelzucker)"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "lauwarme Milch"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "frische Hefe (oder 7 g Trockenhefe)"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "weiche Butter"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "Pck",
+     "zutat": "Vanillezucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Perlzucker (Hagelzucker)"
+    }
    ],
    "portionen": 14,
    "schritte": [
@@ -59,8 +112,14 @@
    "zeit_min": 110,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Liège waffle – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_waffle"},
-    {"titel": "Belgian waffle – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Belgian_waffle"}
+    {
+     "titel": "Liège waffle – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge_waffle"
+    },
+    {
+     "titel": "Belgian waffle – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Belgian_waffle"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Belgische Waffeln sind unter diesem Namen weltweit bekannt und auf mehreren Kontinenten in Cafés und an Ständen verbreitet."
@@ -80,21 +139,81 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 1, "einheit": "Stk", "zutat": "Suppenhuhn oder 1,2 kg Hähnchenschenkel und -brust"},
-    {"menge": 1.5, "einheit": "l", "zutat": "Wasser oder Hühnerbrühe"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Lauchstangen"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Karotten"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Stangen Staudensellerie"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 400, "einheit": "g", "zutat": "festkochende Kartoffeln"},
-    {"menge": 30, "einheit": "g", "zutat": "Butter"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Lorbeerblätter"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Zweige Thymian"},
-    {"menge": 200, "einheit": "ml", "zutat": "Sahne"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Eigelb"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"},
-    {"menge": 3, "einheit": "EL", "zutat": "gehackte Petersilie"}
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Suppenhuhn oder 1,2 kg Hähnchenschenkel und -brust"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "l",
+     "zutat": "Wasser oder Hühnerbrühe"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Lauchstangen"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Karotten"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Stangen Staudensellerie"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "festkochende Kartoffeln"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Lorbeerblätter"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Zweige Thymian"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Eigelb"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "weißer Pfeffer"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "gehackte Petersilie"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -108,8 +227,14 @@
    "zeit_min": 90,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Waterzooi – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Waterzooi"},
-    {"titel": "National dish – Wikipedia (englisch), Abschnitt Belgium", "url": "https://en.wikipedia.org/wiki/National_dish"}
+    {
+     "titel": "Waterzooi – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Waterzooi"
+    },
+    {
+     "titel": "National dish – Wikipedia (englisch), Abschnitt Belgium",
+     "url": "https://en.wikipedia.org/wiki/National_dish"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Belgischer Klassiker, international vor allem in belgischen Restaurants zu finden."
@@ -129,17 +254,61 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 8, "einheit": "Stk", "zutat": "Chicorée-Stauden"},
-    {"menge": 1, "einheit": "TL", "zutat": "Zucker"},
-    {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft"},
-    {"menge": 8, "einheit": "Stk", "zutat": "Scheiben Kochschinken"},
-    {"menge": 40, "einheit": "g", "zutat": "Butter"},
-    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 500, "einheit": "ml", "zutat": "Milch"},
-    {"menge": 150, "einheit": "g", "zutat": "geriebener Käse (Gruyère oder alter Gouda)"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"}
+    {
+     "menge": 8,
+     "einheit": "Stk",
+     "zutat": "Chicorée-Stauden"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zitronensaft"
+    },
+    {
+     "menge": 8,
+     "einheit": "Stk",
+     "zutat": "Scheiben Kochschinken"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "geriebener Käse (Gruyère oder alter Gouda)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "weißer Pfeffer"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -152,13 +321,19 @@
    "zeit_min": 60,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Belgian endive – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Belgian_endive"}
+    {
+     "titel": "Belgian endive – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Belgian_endive"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Chicorée ist weltweit bekannt, der Gratin als Gericht vor allem in Belgien, Nordfrankreich und den Niederlanden."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Muscheln mit Pommes frites (Moules-frites)", "grund": "Als Brasserie-Klassiker unter dem französischen Namen auf mehreren Kontinenten verbreitet; die Frites selbst sind weltweit bekannt."}
+  {
+   "gericht": "Muscheln mit Pommes frites (Moules-frites)",
+   "grund": "Als Brasserie-Klassiker unter dem französischen Namen auf mehreren Kontinenten verbreitet; die Frites selbst sind weltweit bekannt."
+  }
  ]
 }

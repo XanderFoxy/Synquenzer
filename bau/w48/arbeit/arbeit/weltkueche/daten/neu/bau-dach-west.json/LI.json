@@ -6,9 +6,18 @@
   "schon_vorhanden": true,
   "warum": "Käsknöpfle werden von Liechtenstein Tourismus und in der Wikipedia-Liste der Nationalgerichte als Nationalgericht geführt und sind das im In- und Ausland bekannteste Liechtensteiner Gericht. Ehrlich zum Streit: Eine Broschüre der Liechtensteiner Regierung (2025) nennt den „Tüergga-Rebel“ (Ribel) ausdrücklich die Nationalspeise – der Ribel ist das ältere Alltagsessen, Käsknöpfle sind heute beliebter und bekannter. Die App sollte beide als Nationalgerichte zeigen, Käsknöpfle zuerst.",
   "quelle": [
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt Liechtenstein", "url": "https://en.wikipedia.org/wiki/National_dish"},
-   {"titel": "Käsknöpfle – Liechtenstein Tourismus", "url": "https://tourismus.li/en/activities/gastronomy-wine/delights-from-liechtenstein/kaesknoepfle"},
-   {"titel": "Länderbroschüre der Regierung des Fürstentums Liechtenstein (2025)", "url": "https://medienportal.regierung.li/files/attachments/20250225-broschuere-digitale-version-final-doppelseiten.pdf"}
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt Liechtenstein",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   },
+   {
+    "titel": "Käsknöpfle – Liechtenstein Tourismus",
+    "url": "https://tourismus.li/en/activities/gastronomy-wine/delights-from-liechtenstein/kaesknoepfle"
+   },
+   {
+    "titel": "Länderbroschüre der Regierung des Fürstentums Liechtenstein (2025)",
+    "url": "https://medienportal.regierung.li/files/attachments/20250225-broschuere-digitale-version-final-doppelseiten.pdf"
+   }
   ]
  },
  "korrekturen": [
@@ -37,17 +46,61 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "Rauchschinken oder geräucherter Bauchspeck am Stück"},
-    {"menge": 2, "einheit": "l", "zutat": "Wasser"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Lorbeerblatt"},
-    {"menge": 200, "einheit": "g", "zutat": "Maisgrieß (Ribelmais oder Polentagrieß)"},
-    {"menge": 200, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Eier"},
-    {"menge": 250, "einheit": "ml", "zutat": "Milch"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 2, "einheit": "EL", "zutat": "Schnittlauchröllchen"},
-    {"menge": 30, "einheit": "g", "zutat": "Butter (zum Anbraten, nach Belieben)"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Rauchschinken oder geräucherter Bauchspeck am Stück"
+    },
+    {
+     "menge": 2,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Lorbeerblatt"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Maisgrieß (Ribelmais oder Polentagrieß)"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Schnittlauchröllchen"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter (zum Anbraten, nach Belieben)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -60,8 +113,14 @@
    "zeit_min": 110,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Hafalaab – Rezept, Liechtenstein Tourismus", "url": "https://en.tourismus.li/rezepte/detail/hafalaab-7b108298-eaff-4e73-b568-ea49725079f9.html"},
-    {"titel": "Liechtenstein cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine"}
+    {
+     "titel": "Hafalaab – Rezept, Liechtenstein Tourismus",
+     "url": "https://en.tourismus.li/rezepte/detail/hafalaab-7b108298-eaff-4e73-b568-ea49725079f9.html"
+    },
+    {
+     "titel": "Liechtenstein cuisine – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Lokale Spezialität, selbst in den Nachbarländern kaum bekannt."

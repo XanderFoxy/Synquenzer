@@ -48,3 +48,7 @@ Stand: Start 29.11.
 ## Stand 8 (MC, AD fertig – alle 10 Bausteine da)
 - FERTIG: MC.json (Referenz Barbagiuan; 2 neu Stocafi, Fougasse monégasque), AD.json (Referenz Escudella NEU; 1 neu Escudella; 2 Korrekturen Trinxat)
 - Nächster: zusammenführen -> daten/neu/dach-west.json, Schema-/Plausibilitätsprüfung, Bericht
+## Stand 9 (ZUSAMMENGEFÜHRT)
+- daten/neu/dach-west.json geschrieben + mit python3 geprüft: 10 Länder, 38 neue Gerichte, 12 Korrekturen (inkl. 3 Namens-Korrekturen NL/BE/LU)
+- referenz.name_des_gerichts = exakter Name in den Quelldaten bzw. neuen Gerichten
+- Nächster: nur noch Bericht an Hauptsitzung

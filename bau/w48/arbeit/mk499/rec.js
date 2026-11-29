@@ -444,11 +444,11 @@ U.play.textContent=st.n===7?PLAY:st.k==='pegel'?'danach Pegel und AMP LEVEL nich
 if(U.dots.childElementCount!==(st.n>1?st.n:0)){U.dots.innerHTML='';for(let i=0;i<(st.n>1?st.n:0);i++)U.dots.appendChild(el('i',''));}
 const can=micAvail()&&!Z.warn&&!Z.busy;
 U.rec.textContent=Z.rec?'■ Stopp':'● Aufnehmen';U.rec.classList.toggle('on',!!Z.rec);U.rec.disabled=!can;
-U.again.hidden=!Z.res||Z.busy||!!Z.rec;U.next.disabled=!!Z.rec||Z.busy;
+U.again.hidden=!Z.res||Z.busy||!!Z.rec;U.next.disabled=!!Z.rec||Z.busy;U.next.classList.toggle('go',!Z.rec&&okOf(st.k));
 const rs=Z.res||(!Z.rec&&Z.rows[st.k])||null;
 U.res.hidden=!rs;if(rs){if(rs.busy){U.res.dataset.c='busy';U.res.textContent='wird ausgewertet …';}
 else{U.res.dataset.c=rs.st==='bad'?'err':rs.st==='warn'?'warn':'ok';const ok=rs.st!=='bad';
-U.res.textContent=(ok?'✓ ':'✗ ')+(st.sec?'Grundrauschen '+dbs(rs.rms)+' dBFS':st.k==='pegel'?(ok?'Spitze '+dbs(rs.pk)+' dBFS':''):ok?'7 Töne · Wiederholung nach '+String(rs.r).replace('.',',')+(rs.r===1?' Periode':' Perioden')+' · Güte '+dbs(rs.stab)+' dB':'')+(rs.why&&rs.why.length?(ok?' · ':'')+rs.why.join(' · '):'')+(Z.res===rs&&!rs.busy&&rs.st!=='bad'?' · gespeichert':'');}}
+U.res.textContent=(ok?'✓ ':'✗ ')+(st.sec?'Grundrauschen '+dbs(rs.rms)+' dBFS':st.k==='pegel'?(ok?'Spitze '+dbs(rs.pk)+' dBFS':''):ok?'7 Töne · Wiederholung nach '+String(rs.r).replace('.',',')+(rs.r===1?' Periode':' Perioden')+' · Periode '+(rs.stab<=-50?'sehr stabil':rs.stab<=-30?'stabil':'schwankt')+' ('+dbs(rs.stab)+' dB)':'')+(rs.why&&rs.why.length?(ok?' · ':'')+rs.why.join(' · '):'')+(Z.res===rs&&!rs.busy&&rs.st!=='bad'?' · gespeichert':'');}}
 const nok=STEPS.filter(s=>okOf(s.k)).length;U.pr.firstChild.style.transform='scaleX('+nok/NS+')';
 if(!Z.rec)U.prt.textContent=nok+' von '+NS+' Schritten fertig'+(Z.rec?'':'');
 [...U.g.children].forEach((q,i)=>{const r=Z.rows[STEPS[i].k];q.className=(r?r.st==='bad'?'bad':r.st==='warn'?'warn':'ok':'')+(i===Z.cur?' cur':'');});
