@@ -27,3 +27,8 @@ Schritt 1 (kern erweitern).
 - Bau bimbambino/: Fassung 1.0-a898bded, 10 Bereiche, 116 Einträge, 68 Quellen, 3 Fotos, 308 KB; node --check ok
 - pruefe.js erweitert (patch_pruefe.py): Liste Tele5/Kabel1-Filter, Listensuche Bobobobs, Serienfilter, Erinnerungs-Link
 - Nächster Schritt: Sichtprüfung (Screenshots) + pruefe.js laufen lassen, dann alle 4 neu bauen
+## Stand 5
+- Sichtprüfung ok (Start, Sendeplan, Weißt du noch, Liste, Serien); Fixes: Kachel-Deko aus, Untertitel ohne Umbruch, Sender als Chip, http-Quelle über Internet-Archiv, Markenname-Karte nicht als Wusstest
+- ACHTUNG: Anderer Arbeitsschritt hat parallel baue.py (KURZ = pages.dev-Kurzlinks für Geschwister, inkl. bim-bam-bino.pages.dev) und adapter_achtziger.py geändert – nicht zurückdrehen.
+- LIESMICH ergänzt. Alle 4 neu gebaut: bimbambino 1.0-27c6de85 (307 KB). node --check alle ok.
+- Nächster Schritt: pruefe.js für alle 4 laufen lassen, Bericht.

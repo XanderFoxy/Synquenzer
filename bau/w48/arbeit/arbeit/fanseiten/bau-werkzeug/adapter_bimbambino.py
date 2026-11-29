@@ -308,7 +308,7 @@ def baue(r, info):
             if v:
                 links.append({'t': 'Folgen zum Vergleich (englisch/spanisch)', 'u': v[0]['url']})
         det = [{'k': 'Wie sicher?', 'v': x['vertrauen']}] if x.get('vertrauen') and x['vertrauen'] not in STUFE else None
-        karten.append(B.karte(x['frage'], x['antwort'], plakette=stufe(x.get('vertrauen')), details=det, knopf='Wie sicher?' if det else None,
+        karten.append(B.karte(x['frage'], x['antwort'], plakette=stufe(x.get('vertrauen')), details=det,
                               links=links or None, q=Q(x['quelle'])))
     B.karten(karten, intro='Fragen, die sich viele stellen – mit Antworten zum Nachprüfen.')
 

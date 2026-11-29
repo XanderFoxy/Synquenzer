@@ -9,10 +9,11 @@ await p.evaluate(()=>SYNQUENZER.newProject({init:true}));await sleep(1000);
 const ti=await p.evaluate(()=>{const i=S.tracks.findIndex(t=>t.kind==='synth');selectTrack(i);setEngine(i,'mk');openEditor();return i;});
 for(let k=0;k<40;k++){await sleep(250);if(await p.evaluate(()=>{const x=typeof MKUI!=='undefined'&&MKUI.panelInfo();return!!x&&!!x.elements.find(e=>e.id==='edit'&&e.px);}))break;}
 await sleep(700);
+await p.evaluate(()=>ensureAudio());for(let k=0;k<20;k++){await sleep(200);if(await p.evaluate(()=>{const E=AU.synth[R.selT];return!!(E&&E.node);}))break;}
 await p.evaluate(()=>{window.__msg=[];const E=AU.synth[R.selT];if(E&&E.node){const o=E.node.port.postMessage.bind(E.node.port);E.node.port.postMessage=(m,...a)=>{if(m&&m.mkSolo!=null)__msg.push(m.mkSolo);return o(m,...a);};}});
 const info=()=>p.evaluate(()=>MKUI.panelInfo());
 const vis=async id=>{const I=await info(),e=I.elements.find(x=>x.id===id),r=I.rahmen;if(!e||!e.px)return null;const cx=e.px.x+e.px.w/2,cy=e.px.y+e.px.h/2;return cx>r.x+2&&cx<r.x+r.w-2&&cy>r.y+2&&cy<r.y+r.h-2?{x:cx,y:cy,w:e.px.w,h:e.px.h}:null;};
-const find=async id=>{let c=await vis(id);for(let t=0;t<2&&!c;t++){const I=await info(),r=I.rahmen,d=t?1:-1;await T.down(r.x+r.w*.5,r.y+r.h*.5);for(let k=1;k<=8;k++){await T.move(r.x+r.w*.5+d*k*30,r.y+r.h*.5);await sleep(16);}await T.up();await sleep(500);c=await vis(id);}if(!c)throw new Error('nicht sichtbar: '+id);return c;};
+const find=async id=>{let c=await vis(id);if(!c){await p.evaluate(()=>{try{MKUI.toOverview();}catch(e){}});await sleep(500);c=await vis(id);}for(let t=0;t<2&&!c;t++){const I=await info(),r=I.rahmen,d=t?1:-1;await T.down(r.x+r.w*.5,r.y+r.h*.5);for(let k=1;k<=8;k++){await T.move(r.x+r.w*.5+d*k*30,r.y+r.h*.5);await sleep(16);}await T.up();await sleep(500);c=await vis(id);}if(!c)throw new Error('nicht sichtbar: '+id);return c;};
 const tapId=async id=>{const c=await find(id);await T.tap(c.x,c.y);await sleep(180);return c;};
 const G=q=>p.evaluate(([i,q])=>SQMK.mkPathGet(sndOf(i).p.mk,q),[ti,q]);
 const set=(q,v)=>p.evaluate(([i,q,v])=>{SYNQUENZER.mkSet(i,q,v);MKUI.renderSoon();},[ti,q,v]);

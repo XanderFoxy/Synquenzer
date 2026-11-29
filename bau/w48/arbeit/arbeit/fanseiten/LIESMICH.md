@@ -11,7 +11,15 @@ Eine gemeinsame Grundlage für Fan-Lexika (Garfield, ALF, Serien der 80er – un
 
 ## Bausteine (Blocktypen)
 text (ton: frage/hinweis/unsicher) · fakten (stil: ausweis/mag) · karten (filter: plakette/chips) · zeitleiste · schritte ·
-punkte (stil: haken/rang) · links · balken · tabelle · bilder · quellen · serien (80er-Filter)
+punkte (stil: haken/rang) · links · balken · tabelle · bilder · quellen · serien (80er-Filter) ·
+liste (viele kurze Einträge mit eigener Suche und Filtern, z. B. 188 Serientitel) · programm (Sendeplan-Raster: Zeitraum → Uhrzeit/Was) ·
+motiv (eigene SVG-Zeichnung mit Bildunterschrift). Karten können `details` (Liste k/v im Aufklapp-Teil) und `knopf` (Text des Aufklapp-Knopfs) haben;
+Links, die mit `#/` beginnen, bleiben in der Seite.
+
+## Thema: eigene Dateien
+`"dateien": {"schrift/x.woff2": "<thema>-x.woff2"}` kopiert Dateien aus `themen/` in den Ordner (z. B. freie Schrift + Lizenz),
+`"vorladen": ["schrift/x.woff2"]` lädt die Schrift früh vor. Adapter dürfen mit `auslassen(pfad, text)` bewusst Bau-Notizen
+(interne Hinweise, Markennamen) von der Prüfung „nichts ausgelassen“ ausnehmen – nur mit Begründung im Adapter.
 
 ## Prüfen
 `python3 -m http.server 8765` im Fanseiten-Ordner, dann `node bau-werkzeug/pruefe.js http://127.0.0.1:8765/ prueffotos`

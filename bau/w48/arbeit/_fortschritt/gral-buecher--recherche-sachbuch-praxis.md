@@ -3,3 +3,4 @@
 - Format = wie daten/buecher-natur-technik.json (bereich, stand, hinweise[], kategorien[] mit gral/preis_leistung/geheimtipp/alternativen/fuer_wen/lesezeit_ca_h/gemeinfrei/worauf_achten/vermeiden/quellen/sicherheit/neu_pruefen)
 - Arbeitsordner: scratchpad/arbeit/gral/notizen/praxis/ (funde.md = Belege, hilfe.py, teil1.py.., bau.py)
 - Schritt 1 erledigt: Format angesehen. Nächster: Recherche (WebSearch) -> funde.md
+- Hinweis: WebSearch-Budget der Runde war beim Start schon aufgebraucht -> nur vorhandene Funde im Scratchpad + wenige direkte Abrufe bekannter Seiten (WebFetch), sonst 'aus_wissen'
