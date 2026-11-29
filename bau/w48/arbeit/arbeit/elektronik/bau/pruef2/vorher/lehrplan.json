@@ -1,0 +1,3582 @@
+{
+ "titel": "Elektronik-Werkstatt",
+ "untertitel": "Schritt für Schritt vom ersten Stromkreis bis zur Reparatur alter Geräte",
+ "version": "1.0",
+ "stand": "2026-11-29",
+ "sprache": "de",
+ "zielgruppe": "Laien ohne Vorwissen, die alte Geräte (Unterhaltungselektronik, Musikinstrumente, Spielkonsolen, Haushaltskleingeräte) verstehen und Kleinspannungs-Fehler selbst beheben wollen.",
+ "aufbau": "47 Lektionen in 5 Modulen, aufeinander aufbauend. Jede Lektion: kurze Erklärung in eigenen Worten, Merksatz, eine Übung im Browser, 3 Quizfragen mit Erklärung, Sicherheitshinweis (falls nötig) und Quellen zum Weiterlesen.",
+ "module": [
+  {
+   "id": "A",
+   "titel": "Grundlagen der Elektrizität",
+   "kurz": "Strom, Spannung, Widerstand, Leistung, Schaltungen"
+  },
+  {
+   "id": "B",
+   "titel": "Bauteile erkennen",
+   "kurz": "Was steckt auf der Platine und wie liest man es"
+  },
+  {
+   "id": "C",
+   "titel": "Pläne lesen und messen",
+   "kurz": "Schaltplan, Datenblatt, Multimeter"
+  },
+  {
+   "id": "D",
+   "titel": "Werkstatt-Praxis",
+   "kurz": "ESD, Werkzeug, Löten, Platinen, Kabel, Netzteile"
+  },
+  {
+   "id": "E",
+   "titel": "Reparieren",
+   "kurz": "Fehlersuche, Alterung, Displays, Ersatzteile, Abschluss"
+  }
+ ],
+ "sicherheitsgrundsatz": [
+  "Gearbeitet wird nur an ausgesteckten Geräten bzw. ohne eingelegte Batterien.",
+  "Netzteil-Bereich, Netzanschluss und Wechselrichter für Hintergrundbeleuchtungen (Leuchtfolie, Kaltkathodenröhre) werden nicht geöffnet und nicht angefasst – dort können auch nach dem Ausstecken gefährliche Spannungen anliegen.",
+  "Elkos im Netzteil werden nicht selbst entladen oder kurzgeschlossen; Warten allein ist keine Garantie. Netzseitige Fehler gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+  "Spannung und Strom werden nur an Batterien und an Geräten mit externer Kleinspannungsversorgung gemessen.",
+  "Nach Eingriffen an netzbetriebenen Geräten: Sicherheitsprüfung durch eine Elektrofachkraft.",
+  "Die App beschreibt keine Arbeiten unter Netzspannung oder Hochspannung."
+ ],
+ "orientierung_an_profis": [
+  "Berufsausbildung (Elektroniker/in): erst Grundgrößen und Gesetze, dann Bauteile, dann Messtechnik, dann Praxis – Sicherheit von Anfang an. Diese Reihenfolge übernimmt der Lehrplan.",
+  "Reparatur-Treffs (Repair-Cafés): gemeinsam reparieren, Sicherheit vor Ehrgeiz, einfache Ursachen zuerst, Grenzen kennen und an Fachleute abgeben. Daraus stammen die Lektionen Fehlersuche, Alterungsfehler und Abschluss.",
+  "Reparaturanleitungen im Netz: Schritt für Schritt mit Bildern, Werkzeugliste, Schwierigkeitsgrad und Zeitangabe. Daraus stammen die Felder stufe und dauer_min sowie die Dokumentationsregel (Foto vor jedem Schritt)."
+ ],
+ "interaktiv_typen": {
+  "regler": "Schieberegler/Drehknöpfe verändern Werte, das Ergebnis reagiert live (Zahl, Helligkeit, Farbe, Kurve).",
+  "farbcode-spiel": "Farbringe lesen und selbst setzen, mit Zeit- und Serienwertung.",
+  "schaltplan-puzzle": "Bauteile und Drähte per Ziehen verbinden, Verbindungen nachverfolgen.",
+  "messgeraet-simulator": "Gezeichnetes Multimeter mit Drehschalter, Buchsen und Messspitzen; realistische Anzeigen und Warnungen bei falscher Bedienung.",
+  "loet-quiz": "Gezeichnete Lötstellen beurteilen, Timing-Spiel für den Lötablauf.",
+  "fehler-finden": "Szene oder Platine mit verstecktem Fehler; mit wenigen, logischen Schritten finden.",
+  "zuordnen": "Paare bilden oder Karten den richtigen Feldern zuordnen (Memory, Typenschild, Ersatzteil).",
+  "sortieren": "Karten in die richtige Reihenfolge bringen (Arbeitsschritte, Werte).",
+  "entscheidungsbaum": "Wischkarten mit Ja/Nein-Fragen, am Ende ein Weg mit Aufwandsanzeige."
+ },
+ "hinweise_fuer_den_bau": [
+  "Alle Grafiken (Bauteile, Platinen, Messgerät, Displays) als eigene SVG-Zeichnungen, keine Fotos fremder Quellen und keine Emoji.",
+  "Animationen nur über transform und opacity (z. B. Strompunkte, aufblähender Elko, umklappender Relais-Anker).",
+  "Keine Marken- oder Produktnamen in der Oberfläche; Bauteilreihen wie 78xx sind allgemeine Typbezeichnungen.",
+  "Lektionen nacheinander freischalten; Lektion 1 (Sicherheit) ist Pflicht und wird vor Modul D und E kurz wiederholt.",
+  "Quizfragen eignen sich für Wiederholung in Abständen; Antworten in der App mischen, richtig ist 0-basiert.",
+  "Daten erst laden, wenn ein Modul geöffnet wird (z. B. je Modul eine Datei), damit die App schnell startet.",
+  "Was im Browser nicht geht (echtes Messen, echtes Löten), offen sagen: Die Übungen sind Simulationen, sie ersetzen keine Praxis mit echtem Werkzeug."
+ ],
+ "schema_lektion": {
+  "id": "eindeutiger Kurzname (a-z, 0-9, Bindestrich)",
+  "nr": "laufende Nummer 1..n in Lernreihenfolge",
+  "modul": "A..E",
+  "titel": "kurzer Titel",
+  "ziel": "ein Satz: was man danach kann",
+  "erklaerung": "eigene, einfache Worte",
+  "merksatz": "ein Satz zum Merken",
+  "interaktiv": "{typ, titel, ablauf, daten?}",
+  "quiz": "genau 3 × {frage, antworten[4], richtig (0-basiert), erklaerung}",
+  "sicherheit": "null oder {stufe: hinweis|achtung|gefahr, text}",
+  "quellen": "[{titel, url}] – nur geprüfte, erreichbare Seiten",
+  "dauer_min": "geschätzte Minuten",
+  "stufe": "1 leicht, 2 mittel, 3 fortgeschritten"
+ },
+ "quellen_allgemein": [
+  {
+   "titel": "Wikipedia: Elektronik",
+   "url": "https://de.wikipedia.org/wiki/Elektronik",
+   "geprueft": true
+  },
+  {
+   "titel": "Wikipedia: Elektroniker (Ausbildungsberuf)",
+   "url": "https://de.wikipedia.org/wiki/Elektroniker",
+   "geprueft": true
+  },
+  {
+   "titel": "Wikipedia: Repair-Café",
+   "url": "https://de.wikipedia.org/wiki/Repair-Café",
+   "geprueft": true
+  },
+  {
+   "titel": "Wikipedia: Fünf Sicherheitsregeln",
+   "url": "https://de.wikipedia.org/wiki/Fünf_Sicherheitsregeln",
+   "geprueft": true
+  },
+  {
+   "titel": "Netzwerk Reparatur-Initiativen (Startseite)",
+   "url": "https://www.reparatur-initiativen.de/",
+   "geprueft": false
+  },
+  {
+   "titel": "Repair Café International (Startseite)",
+   "url": "https://www.repaircafe.org/",
+   "geprueft": false
+  },
+  {
+   "titel": "Freie Reparaturanleitungen (Startseite)",
+   "url": "https://www.ifixit.com/",
+   "geprueft": false
+  }
+ ],
+ "offene_punkte": [
+  "Aus der Recherche-Umgebung waren nur Wikipedia-Seiten erreichbar. Die drei Startseiten mit geprueft=false bitte vor Veröffentlichung einmal öffnen; tiefere Links zu Lernseiten anderer Anbieter wurden bewusst weggelassen.",
+  "Zahlenangaben sind typische Richtwerte (z. B. LED-Spannungen, Löttemperaturen); die App sollte jeweils auf das Datenblatt verweisen."
+ ],
+ "anzahl_lektionen": 47,
+ "dauer_gesamt_min": 305,
+ "lektionen": [
+  {
+   "id": "sicherheit-zuerst",
+   "nr": 1,
+   "modul": "A",
+   "titel": "Sicherheit zuerst",
+   "ziel": "Du weißt, welche Teile eines Geräts gefährlich sind und wie du sicher arbeitest.",
+   "erklaerung": "Elektronik selbst zu reparieren ist gut lernbar – wenn man weiß, wo die Gefahr sitzt. Am gefährlichsten ist die Netzspannung aus der Steckdose: 230 Volt Wechselspannung. Fließt Strom durch den Körper, kann schon ein kleiner Strom das Herz aus dem Takt bringen. Auch ein ausgestecktes Gerät ist nicht automatisch harmlos: Große Elektrolytkondensatoren (Elkos) im Netzteil können ihre Ladung noch lange halten. Und die Hintergrundbeleuchtung älterer Displays wird oft von einem kleinen Wandler (Inverter) mit mehreren hundert Volt versorgt. Darum gelten in diesem Kurs drei feste Regeln: Wir arbeiten nur an ausgesteckten Geräten. Den Netzteil-Bereich und den Inverter fassen wir nicht an und öffnen sie nicht. Spannung messen üben wir nur an Batterien und an Schaltungen mit Kleinspannung. Profis arbeiten nach festen Sicherheitsregeln (freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen und mehr) – dafür haben sie Ausbildung und passende Prüfgeräte. Alles, was die Netzseite betrifft, gehört deshalb in eine Fachwerkstatt.",
+   "merksatz": "Ausstecken ist Pflicht – Netzteil und Inverter bleiben tabu.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Gefahrenzonen-Karte",
+    "ablauf": "Eine gezeichnete Geräteplatine mit Zonen: Netzanschluss, Netzteil mit großem Elko, Inverter für das Hintergrundlicht, Logik-Teil, Tasten. Der Spieler tippt jede Zone an und entscheidet: sicher (grün) oder tabu (rot). Bei jeder Antwort erscheint kurz, warum. Ziel: alle roten Zonen finden, ohne eine grüne falsch einzustufen.",
+    "daten": {
+     "zonen": [
+      {
+       "name": "Netzkabel und Netzbuchse",
+       "tabu": true
+      },
+      {
+       "name": "Netzteil mit großem Elko",
+       "tabu": true
+      },
+      {
+       "name": "Inverter fürs Hintergrundlicht",
+       "tabu": true
+      },
+      {
+       "name": "Logik-Platine (Kleinspannung)",
+       "tabu": false
+      },
+      {
+       "name": "Tastenplatine",
+       "tabu": false
+      },
+      {
+       "name": "Batteriefach",
+       "tabu": false
+      }
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "Du hast ein Gerät gerade ausgesteckt. Ist das Netzteil jetzt ungefährlich?",
+     "antworten": [
+      "Nein, große Elkos können noch geladen sein",
+      "Ja, sofort",
+      "Ja, wenn der Schalter auf Aus steht",
+      "Nur bei Geräten mit Akku"
+     ],
+     "richtig": 0,
+     "erklaerung": "Elkos speichern Ladung. Im Netzteil können sie nach dem Ausstecken noch gefährlich geladen sein – deshalb bleibt der Bereich tabu."
+    },
+    {
+     "frage": "Welche Bereiche fasst du in diesem Kurs nicht an?",
+     "antworten": [
+      "Tasten und Batteriefach",
+      "Schrauben am Gehäuse",
+      "Netzteil und Inverter der Hintergrundbeleuchtung",
+      "Die Logik-Platine"
+     ],
+     "richtig": 2,
+     "erklaerung": "Im Netzteil liegt Netzspannung an, im Inverter entstehen mehrere hundert Volt. Beides gehört in die Fachwerkstatt."
+    },
+    {
+     "frage": "Wo übst du das Messen von Spannung am besten?",
+     "antworten": [
+      "An der Steckdose",
+      "Im laufenden Netzteil",
+      "An Batterien und Schaltungen mit Kleinspannung",
+      "Am Inverter"
+     ],
+     "richtig": 2,
+     "erklaerung": "Batterien und kleine Batterie-Schaltungen sind ideal zum Üben: Man lernt alles Wichtige ohne Lebensgefahr."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Netzspannung (230 V) und Hochspannung können tödlich sein. Nie an eingesteckten Netzgeräten arbeiten. Elkos im Netzteil nicht selbst entladen oder kurzschließen, Netzteil und Inverter nicht öffnen. Bei Fehlern auf der Netzseite: Fachwerkstatt oder Elektrofachkraft."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Fünf Sicherheitsregeln",
+     "url": "https://de.wikipedia.org/wiki/Fünf_Sicherheitsregeln"
+    },
+    {
+     "titel": "Wikipedia: Stromunfall",
+     "url": "https://de.wikipedia.org/wiki/Stromunfall"
+    },
+    {
+     "titel": "Wikipedia: Netzspannung",
+     "url": "https://de.wikipedia.org/wiki/Netzspannung"
+    },
+    {
+     "titel": "Wikipedia: Elektrofachkraft",
+     "url": "https://de.wikipedia.org/wiki/Elektrofachkraft"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "stromkreis",
+   "nr": 2,
+   "modul": "A",
+   "titel": "Der Stromkreis",
+   "ziel": "Du verstehst, dass Strom nur in einem geschlossenen Kreis fließt.",
+   "erklaerung": "Strom braucht einen Rundweg. Er startet an der Quelle (zum Beispiel einer Batterie), läuft durch eine Leitung zum Verbraucher (zum Beispiel einer Lampe) und kehrt durch eine zweite Leitung zur Quelle zurück. Ist der Weg irgendwo unterbrochen, fließt nirgends Strom – genau das macht ein Schalter: Er öffnet oder schließt den Kreis. Ein guter Vergleich ist ein Wasserkreislauf mit Pumpe: Die Pumpe ist die Batterie, die Rohre sind die Leitungen, ein Wasserrad ist die Lampe. In Geräten heißt der gemeinsame Rückweg meist Masse (englisch GND). Viele Teile hängen daran, deshalb misst man oft gegen Masse. Übrigens: Auf Plänen zeigt der Strompfeil von Plus nach Minus (technische Stromrichtung). Die Elektronen selbst wandern andersherum – für das Reparieren spielt das kaum eine Rolle.",
+   "merksatz": "Kein geschlossener Kreis, kein Strom.",
+   "interaktiv": {
+    "typ": "schaltplan-puzzle",
+    "titel": "Kreis schließen",
+    "ablauf": "Batterie, Schalter, Lampe und zwei lose Drahtenden liegen auf dem Bildschirm. Der Spieler zieht die Drähte an die richtigen Anschlüsse. Ist der Kreis geschlossen und der Schalter an, leuchtet die Lampe und kleine Punkte wandern als Strom durch den Draht. Zweite Stufe: einen Draht absichtlich lösen und sehen, dass alles stoppt."
+   },
+   "quiz": [
+    {
+     "frage": "Was passiert, wenn der Stromkreis an einer Stelle unterbrochen ist?",
+     "antworten": [
+      "Es fließt überall kein Strom",
+      "Nur der Teil hinter der Lücke ist aus",
+      "Der Strom wird stärker",
+      "Die Batterie lädt sich auf"
+     ],
+     "richtig": 0,
+     "erklaerung": "In einem einfachen Kreis gibt es nur einen Weg. Ist er unterbrochen, steht der Strom überall still."
+    },
+    {
+     "frage": "Was ist mit Masse (GND) in einem Gerät gemeint?",
+     "antworten": [
+      "Das Gewicht des Geräts",
+      "Die Netzspannung",
+      "Der gemeinsame Rückweg und Bezugspunkt der Schaltung",
+      "Ein besonders dickes Kabel"
+     ],
+     "richtig": 2,
+     "erklaerung": "Masse ist der gemeinsame Bezugspunkt. Spannungen in einem Gerät gibt man meist gegen Masse an."
+    },
+    {
+     "frage": "Was macht ein Schalter im Stromkreis?",
+     "antworten": [
+      "Er öffnet oder schließt den Kreis",
+      "Er erzeugt Strom",
+      "Er speichert Strom",
+      "Er wandelt Gleich- in Wechselstrom"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein Schalter ist eine Lücke, die man öffnen und schließen kann."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Stromkreis",
+     "url": "https://de.wikipedia.org/wiki/Stromkreis"
+    },
+    {
+     "titel": "Wikipedia: Masse (Elektronik)",
+     "url": "https://de.wikipedia.org/wiki/Masse_(Elektronik)"
+    },
+    {
+     "titel": "Wikipedia: Elektrische Stromrichtung",
+     "url": "https://de.wikipedia.org/wiki/Elektrische_Stromrichtung"
+    }
+   ],
+   "dauer_min": 4,
+   "stufe": 1
+  },
+  {
+   "id": "spannung",
+   "nr": 3,
+   "modul": "A",
+   "titel": "Spannung – der Druck",
+   "ziel": "Du weißt, was Spannung ist, in welcher Einheit man sie angibt und welche Werte typisch sind.",
+   "erklaerung": "Spannung ist der Antrieb für den Strom – im Wasserbild der Druck, den die Pumpe erzeugt. Sie wird in Volt (V) angegeben und herrscht immer zwischen zwei Punkten, zum Beispiel zwischen Plus und Minus einer Batterie. Darum misst man Spannung auch immer mit zwei Messspitzen an zwei Punkten. Typische Werte: Eine Mignon-Batterie hat etwa 1,5 V, ein Batterieblock 9 V, ein USB-Anschluss 5 V. In Geräten arbeiten digitale Chips oft mit 5 V oder 3,3 V, Verstärker auch mit höheren Werten. Die Steckdose liefert 230 V – das ist ein ganz anderer, lebensgefährlicher Bereich. Als Kleinspannung gelten bis 50 V Wechselspannung beziehungsweise 120 V Gleichspannung. Für unsere Übungen bleiben wir weit darunter, bei Batteriespannungen.",
+   "merksatz": "Spannung herrscht zwischen zwei Punkten – und wird in Volt gemessen.",
+   "interaktiv": {
+    "typ": "sortieren",
+    "titel": "Spannungs-Leiter",
+    "ablauf": "Karten mit Spannungsquellen (Mignon-Batterie, Knopfzelle, USB, 9-V-Block, Autobatterie, Steckdose) werden auf einer Leiter von klein nach groß sortiert. Danach färbt der Spieler jede Stufe: Übungsbereich, Vorsicht, tabu. Die Steckdose landet auf Rot – mit kurzer Erklärung.",
+    "daten": {
+     "karten": [
+      {
+       "name": "Knopfzelle (Lithium)",
+       "volt": 3
+      },
+      {
+       "name": "Mignon-Batterie",
+       "volt": 1.5
+      },
+      {
+       "name": "USB-Anschluss",
+       "volt": 5
+      },
+      {
+       "name": "Batterieblock",
+       "volt": 9
+      },
+      {
+       "name": "Autobatterie",
+       "volt": 12
+      },
+      {
+       "name": "Steckdose",
+       "volt": 230
+      }
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "In welcher Einheit wird Spannung angegeben?",
+     "antworten": [
+      "Volt",
+      "Ampere",
+      "Ohm",
+      "Watt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Spannung wird in Volt (V) angegeben, benannt nach Alessandro Volta."
+    },
+    {
+     "frage": "Warum braucht man zum Spannungsmessen zwei Messspitzen?",
+     "antworten": [
+      "Damit es schneller geht",
+      "Weil eine Spitze nur für Wechselspannung ist",
+      "Man braucht nur eine",
+      "Weil Spannung immer zwischen zwei Punkten herrscht"
+     ],
+     "richtig": 3,
+     "erklaerung": "Spannung ist ein Unterschied zwischen zwei Punkten – deshalb misst man immer an zwei Stellen."
+    },
+    {
+     "frage": "Welche Spannung liefert ein USB-Anschluss üblicherweise?",
+     "antworten": [
+      "5 V",
+      "1,5 V",
+      "12 V",
+      "230 V"
+     ],
+     "richtig": 0,
+     "erklaerung": "Standard-USB liefert 5 V. Schnellladegeräte können nach Absprache mit dem Gerät auch mehr liefern."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Die Steckdose (230 V) ist kein Übungsobjekt. Spannung messen nur an Batterien und Kleinspannung."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrische Spannung",
+     "url": "https://de.wikipedia.org/wiki/Elektrische_Spannung"
+    },
+    {
+     "titel": "Wikipedia: Kleinspannung",
+     "url": "https://de.wikipedia.org/wiki/Kleinspannung"
+    },
+    {
+     "titel": "Wikipedia: Batterie (Elektrotechnik)",
+     "url": "https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)"
+    }
+   ],
+   "dauer_min": 4,
+   "stufe": 1
+  },
+  {
+   "id": "strom",
+   "nr": 4,
+   "modul": "A",
+   "titel": "Strom – wie viel fließt",
+   "ziel": "Du weißt, was Stromstärke ist und warum schon kleine Ströme im Körper gefährlich sind.",
+   "erklaerung": "Strom ist die Menge an Ladung, die pro Sekunde durch eine Leitung fließt – im Wasserbild die Wassermenge pro Sekunde. Die Einheit ist Ampere (A), in der Elektronik oft Milliampere (mA): 1 A sind 1000 mA. Eine kleine Leuchtdiode braucht zum Beispiel etwa 5 bis 20 mA, ein Smartphone beim Laden um die 1 bis 2 A. Wichtig: In einem einfachen Kreis ist der Strom an jeder Stelle gleich groß – er wird nicht unterwegs verbraucht, sondern gibt nur Energie ab. Für Menschen entscheidet der Strom durch den Körper über die Gefahr. Schon wenige Dutzend Milliampere Wechselstrom können lebensgefährlich sein. Deshalb schalten Fehlerstrom-Schutzschalter im Haushalt meist schon bei 30 mA Fehlerstrom ab.",
+   "merksatz": "Spannung drückt, Strom fließt – gemessen in Ampere.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Strom sichtbar machen",
+    "ablauf": "Ein Kreis mit Batterie und Lampe. Ein Regler verändert die Spannung, die Lampe wird heller und die Strompunkte im Draht bewegen sich dichter. Eine Anzeige zeigt mA. Zweiter Teil: an drei Stellen im Kreis ein virtuelles Strommessgerät einsetzen – überall derselbe Wert."
+   },
+   "quiz": [
+    {
+     "frage": "Wie viele Milliampere sind 0,5 Ampere?",
+     "antworten": [
+      "5 mA",
+      "50 mA",
+      "500 mA",
+      "5000 mA"
+     ],
+     "richtig": 2,
+     "erklaerung": "1 A sind 1000 mA, also sind 0,5 A genau 500 mA."
+    },
+    {
+     "frage": "Ist der Strom in einem einfachen Kreis vor der Lampe größer als dahinter?",
+     "antworten": [
+      "Ja, die Lampe verbraucht Strom",
+      "Nur bei Wechselstrom",
+      "Nein, er ist überall gleich groß",
+      "Nur wenn die Lampe kaputt ist"
+     ],
+     "richtig": 2,
+     "erklaerung": "Der Strom wird nicht verbraucht. Die Lampe nimmt Energie auf, die Ladungsmenge pro Sekunde bleibt überall gleich."
+    },
+    {
+     "frage": "Bei welchem Fehlerstrom schalten Fehlerstrom-Schutzschalter im Haushalt meist ab?",
+     "antworten": [
+      "3 A",
+      "30 mA",
+      "300 mA",
+      "3 mA"
+     ],
+     "richtig": 1,
+     "erklaerung": "Üblich sind 30 mA – weil schon solche kleinen Ströme durch den Körper gefährlich sein können."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrische Stromstärke",
+     "url": "https://de.wikipedia.org/wiki/Elektrische_Stromstärke"
+    },
+    {
+     "titel": "Wikipedia: Fehlerstrom-Schutzschalter",
+     "url": "https://de.wikipedia.org/wiki/Fehlerstrom-Schutzschalter"
+    },
+    {
+     "titel": "Wikipedia: Stromunfall",
+     "url": "https://de.wikipedia.org/wiki/Stromunfall"
+    }
+   ],
+   "dauer_min": 4,
+   "stufe": 1
+  },
+  {
+   "id": "widerstand",
+   "nr": 5,
+   "modul": "A",
+   "titel": "Widerstand – die Engstelle",
+   "ziel": "Du verstehst, was elektrischer Widerstand bewirkt und in welcher Einheit man ihn angibt.",
+   "erklaerung": "Widerstand bremst den Strom – wie eine Engstelle im Wasserrohr. Er wird in Ohm (Ω) angegeben; große Werte schreibt man als Kiloohm (kΩ, tausend Ohm) oder Megaohm (MΩ, eine Million Ohm). Kupferdraht hat sehr wenig Widerstand, deshalb nimmt man ihn für Leitungen. Kunststoff, Glas oder Luft haben riesige Widerstände – sie isolieren. Dazwischen gibt es das Bauteil Widerstand: Es wird absichtlich eingebaut, um Ströme zu begrenzen oder Spannungen einzustellen. Was ein Widerstand an Energie bremst, wird zu Wärme. Ein langer, dünner Draht hat übrigens mehr Widerstand als ein kurzer, dicker – deshalb werden sehr dünne Kabel bei großen Strömen warm.",
+   "merksatz": "Widerstand bremst Strom und macht daraus Wärme.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Draht-Labor",
+    "ablauf": "Ein Draht mit drei Reglern: Länge, Dicke, Material (Kupfer, Eisen, Konstantan). Der Widerstandswert ändert sich live, eine Lampe im Kreis wird heller oder dunkler, der Draht färbt sich bei viel Strom warm (nur Farbe/Deckkraft animieren)."
+   },
+   "quiz": [
+    {
+     "frage": "Wie viel Ohm sind 4,7 kΩ?",
+     "antworten": [
+      "47 Ω",
+      "470 Ω",
+      "4,7 Millionen Ω",
+      "4700 Ω"
+     ],
+     "richtig": 3,
+     "erklaerung": "Kilo heißt tausend: 4,7 × 1000 = 4700 Ω."
+    },
+    {
+     "frage": "Welcher Draht hat mehr Widerstand?",
+     "antworten": [
+      "Kurz und dick",
+      "Beide gleich",
+      "Lang und dünn",
+      "Das hängt nur von der Farbe ab"
+     ],
+     "richtig": 2,
+     "erklaerung": "Länge erhöht den Widerstand, ein größerer Querschnitt senkt ihn."
+    },
+    {
+     "frage": "Was passiert mit der Energie, die ein Widerstand bremst?",
+     "antworten": [
+      "Sie verschwindet",
+      "Sie wird in der Batterie gespeichert",
+      "Sie wird zu Licht",
+      "Sie wird zu Wärme"
+     ],
+     "richtig": 3,
+     "erklaerung": "Ein Widerstand wandelt elektrische Energie in Wärme um. Deshalb haben Widerstände eine maximale Belastbarkeit."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrischer Widerstand",
+     "url": "https://de.wikipedia.org/wiki/Elektrischer_Widerstand"
+    },
+    {
+     "titel": "Wikipedia: Widerstand (Bauelement)",
+     "url": "https://de.wikipedia.org/wiki/Widerstand_(Bauelement)"
+    }
+   ],
+   "dauer_min": 4,
+   "stufe": 1
+  },
+  {
+   "id": "ohmsches-gesetz",
+   "nr": 6,
+   "modul": "A",
+   "titel": "Das Ohmsche Gesetz",
+   "ziel": "Du kannst Spannung, Strom oder Widerstand ausrechnen, wenn du zwei davon kennst.",
+   "erklaerung": "Spannung, Strom und Widerstand hängen fest zusammen: U = R × I. U ist die Spannung in Volt, R der Widerstand in Ohm, I der Strom in Ampere. Umgestellt gilt I = U ÷ R und R = U ÷ I. Eine Merkhilfe ist das Dreieck: U steht oben, R und I unten. Halte den gesuchten Wert zu – was übrig bleibt, ist die Rechnung. Beispiel: Eine 9-V-Batterie an einem Widerstand von 450 Ω ergibt I = 9 ÷ 450 = 0,02 A, also 20 mA. Beim Reparieren ist das Gesetz ein Werkzeug: Kennt man den Widerstand und misst die Spannung daran, weiß man den Strom – ganz ohne den Kreis aufzutrennen. Achtung bei Einheiten: Rechnet man mit kΩ und mA, kommt direkt Volt heraus (1 kΩ × 1 mA = 1 V).",
+   "merksatz": "U = R × I – zwei kennen, den dritten rechnen.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Ohm-Regler",
+    "ablauf": "Drei Regler für U, R und I. Der Spieler tippt auf ein Schloss, um einen Wert festzuhalten; verändert er einen zweiten, rechnet sich der dritte live mit. Darunter ein Dreieck, in dem der gesuchte Wert aufleuchtet. Danach fünf Rechenaufgaben mit Eingabefeld und Lösungsweg.",
+    "daten": {
+     "aufgaben": [
+      {
+       "gegeben": "U = 12 V, R = 4 Ω",
+       "gesucht": "I",
+       "loesung": "3 A"
+      },
+      {
+       "gegeben": "U = 5 V, I = 20 mA",
+       "gesucht": "R",
+       "loesung": "250 Ω"
+      },
+      {
+       "gegeben": "R = 1 kΩ, I = 10 mA",
+       "gesucht": "U",
+       "loesung": "10 V"
+      },
+      {
+       "gegeben": "U = 9 V, R = 450 Ω",
+       "gesucht": "I",
+       "loesung": "20 mA"
+      },
+      {
+       "gegeben": "U = 3,3 V, I = 1 mA",
+       "gesucht": "R",
+       "loesung": "3,3 kΩ"
+      }
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "12 V liegen an 4 Ω. Wie groß ist der Strom?",
+     "antworten": [
+      "48 A",
+      "3 A",
+      "0,33 A",
+      "16 A"
+     ],
+     "richtig": 1,
+     "erklaerung": "I = U ÷ R = 12 ÷ 4 = 3 A."
+    },
+    {
+     "frage": "Durch einen 1-kΩ-Widerstand fließen 5 mA. Welche Spannung liegt an ihm?",
+     "antworten": [
+      "0,5 V",
+      "50 V",
+      "5 V",
+      "200 V"
+     ],
+     "richtig": 2,
+     "erklaerung": "U = R × I = 1000 Ω × 0,005 A = 5 V. Kurz: kΩ × mA ergibt direkt Volt."
+    },
+    {
+     "frage": "Ein Bauteil soll an 5 V genau 20 mA ziehen. Welcher Widerstand passt?",
+     "antworten": [
+      "250 Ω",
+      "100 Ω",
+      "1 kΩ",
+      "4 Ω"
+     ],
+     "richtig": 0,
+     "erklaerung": "R = U ÷ I = 5 ÷ 0,02 = 250 Ω."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Ohmsches Gesetz",
+     "url": "https://de.wikipedia.org/wiki/Ohmsches_Gesetz"
+    },
+    {
+     "titel": "Wikipedia (engl.): Ohm's law",
+     "url": "https://en.wikipedia.org/wiki/Ohm%27s_law"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 1
+  },
+  {
+   "id": "leistung",
+   "nr": 7,
+   "modul": "A",
+   "titel": "Leistung und Wärme",
+   "ziel": "Du kannst ausrechnen, wie viel Leistung ein Bauteil umsetzt, und weißt, warum Bauteile eine Belastungsgrenze haben.",
+   "erklaerung": "Leistung sagt, wie viel Energie pro Sekunde umgesetzt wird. Einheit ist Watt (W). Die Grundformel lautet P = U × I. Mit dem Ohmschen Gesetz gibt es zwei weitere Formen: P = I² × R und P = U² ÷ R. Beispiel: Ein Gerät zieht an 12 V einen Strom von 2 A – das sind 24 W. In Widerständen, Reglern und Transistoren wird diese Leistung zu Wärme. Jedes Bauteil hält nur eine bestimmte Leistung aus. Kleine Widerstände sind oft für 0,25 W gebaut. Liegt an einem 100-Ω-Widerstand eine Spannung von 5 V, fließen 50 mA, und er setzt genau 0,25 W um – das ist schon die Grenze, ein Widerstand für 0,5 W wäre die bessere Wahl. Verfärbte Platinenstellen oder angekokelte Widerstände in alten Geräten zeigen, dass dort jahrelang zu viel Wärme war – ein guter Hinweis bei der Fehlersuche.",
+   "merksatz": "P = U × I – und jede Leistung wird irgendwo zu Wärme.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Hitze-Ampel",
+    "ablauf": "Ein Widerstand mit wählbarer Belastbarkeit (0,25 W, 0,5 W, 1 W) an einer einstellbaren Spannung. Der Spieler verändert Spannung und Widerstandswert; die berechnete Leistung erscheint, und der Widerstand färbt sich von normal über warm bis zu überlastet (nur Farbwechsel). Ziel: für drei Aufgaben die passende Belastbarkeit wählen."
+   },
+   "quiz": [
+    {
+     "frage": "Ein Gerät zieht an 12 V einen Strom von 2 A. Wie groß ist die Leistung?",
+     "antworten": [
+      "24 W",
+      "6 W",
+      "14 W",
+      "144 W"
+     ],
+     "richtig": 0,
+     "erklaerung": "P = U × I = 12 V × 2 A = 24 W."
+    },
+    {
+     "frage": "An einem 100-Ω-Widerstand liegen 10 V. Reicht ein Widerstand mit 0,25 W?",
+     "antworten": [
+      "Ja, locker",
+      "Ja, wenn er grün ist",
+      "Das kann man nicht rechnen",
+      "Nein, er müsste 1 W aushalten"
+     ],
+     "richtig": 3,
+     "erklaerung": "P = U² ÷ R = 100 ÷ 100 = 1 W. Ein 0,25-W-Widerstand würde überhitzen."
+    },
+    {
+     "frage": "Was bedeutet eine braun verfärbte Stelle rund um einen Widerstand auf einer alten Platine?",
+     "antworten": [
+      "Gar nichts",
+      "Die Platine ist neu",
+      "Dort wurde es über lange Zeit heiß",
+      "Ein Fehler beim Drucken"
+     ],
+     "richtig": 2,
+     "erklaerung": "Verfärbungen deuten auf dauerhafte Wärme hin. Bauteil und Lötstellen dort genau prüfen."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Überlastete Bauteile können sehr heiß werden. Nach dem Ausschalten erst abkühlen lassen, bevor du sie anfasst."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrische Leistung",
+     "url": "https://de.wikipedia.org/wiki/Elektrische_Leistung"
+    },
+    {
+     "titel": "Wikipedia: Stromwärmegesetz",
+     "url": "https://de.wikipedia.org/wiki/Stromwärmegesetz"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "reihenschaltung",
+   "nr": 8,
+   "modul": "A",
+   "titel": "Reihenschaltung",
+   "ziel": "Du erkennst eine Reihenschaltung und weißt, wie sich Spannung, Strom und Widerstand darin verhalten.",
+   "erklaerung": "In einer Reihenschaltung liegen Bauteile hintereinander wie Perlen auf einer Kette. Es gibt nur einen Weg, also fließt durch alle derselbe Strom. Die Widerstände zählen zusammen: Rgesamt = R1 + R2 + … Die Spannung der Quelle teilt sich auf die Bauteile auf – am größeren Widerstand liegt der größere Teil. Beispiel: 1 kΩ und 2 kΩ in Reihe an 9 V ergeben 3 kΩ. Es fließen 3 mA; am 1-kΩ-Widerstand liegen 3 V, am 2-kΩ-Widerstand 6 V. Zusammen wieder 9 V. Typisch für Reihenschaltungen: Fällt ein Teil aus und unterbricht, ist alles aus – wie bei manchen alten Lichterketten. Auch Batterien schaltet man oft in Reihe: Vier Mignonzellen hintereinander ergeben etwa 6 V.",
+   "merksatz": "Reihe: gleicher Strom, Spannungen und Widerstände addieren sich.",
+   "interaktiv": {
+    "typ": "schaltplan-puzzle",
+    "titel": "Perlenkette",
+    "ablauf": "Der Spieler setzt zwei bis drei Widerstände in eine Kette an einer Batterie. Neben jedem Widerstand erscheint die Teilspannung als Balken, oben der gemeinsame Strom. Antippen eines Widerstands entfernt ihn kurz – der ganze Kreis geht aus."
+   },
+   "quiz": [
+    {
+     "frage": "Wie groß ist der Gesamtwiderstand von 220 Ω und 330 Ω in Reihe?",
+     "antworten": [
+      "110 Ω",
+      "132 Ω",
+      "550 Ω",
+      "72.600 Ω"
+     ],
+     "richtig": 2,
+     "erklaerung": "In Reihe wird addiert: 220 + 330 = 550 Ω."
+    },
+    {
+     "frage": "Was ist in einer Reihenschaltung an allen Bauteilen gleich?",
+     "antworten": [
+      "Der Strom",
+      "Die Spannung",
+      "Die Leistung",
+      "Die Farbe"
+     ],
+     "richtig": 0,
+     "erklaerung": "Es gibt nur einen Weg, also fließt überall derselbe Strom."
+    },
+    {
+     "frage": "1 kΩ und 2 kΩ hängen in Reihe an 9 V. Welche Spannung liegt am 2-kΩ-Widerstand?",
+     "antworten": [
+      "3 V",
+      "6 V",
+      "4,5 V",
+      "9 V"
+     ],
+     "richtig": 1,
+     "erklaerung": "Strom: 9 V ÷ 3 kΩ = 3 mA. Am 2-kΩ-Widerstand: 2 kΩ × 3 mA = 6 V."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Reihenschaltung",
+     "url": "https://de.wikipedia.org/wiki/Reihenschaltung"
+    },
+    {
+     "titel": "Wikipedia: Kirchhoffsche Regeln",
+     "url": "https://de.wikipedia.org/wiki/Kirchhoffsche_Regeln"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "parallelschaltung",
+   "nr": 9,
+   "modul": "A",
+   "titel": "Parallelschaltung",
+   "ziel": "Du erkennst eine Parallelschaltung und kannst den Gesamtwiderstand abschätzen.",
+   "erklaerung": "In einer Parallelschaltung liegen Bauteile nebeneinander, wie Spuren einer Autobahn. Jedes bekommt dieselbe Spannung, und die Ströme addieren sich. Der Gesamtwiderstand wird dadurch kleiner als der kleinste Einzelwiderstand, denn der Strom hat mehr Wege. Formel: 1 ÷ Rgesamt = 1 ÷ R1 + 1 ÷ R2 + … Für zwei gleiche Widerstände gilt einfach: die Hälfte. Zwei mal 1 kΩ parallel ergeben 500 Ω. Steckdosen im Haushalt sind parallel geschaltet – deshalb geht die Lampe nicht aus, wenn man den Fernseher aussteckt. Für Reparaturen ist das wichtig: Misst man einen Widerstand, der noch in der Schaltung eingelötet ist, misst man oft andere Bauteile parallel mit. Das Ergebnis ist dann kleiner als der aufgedruckte Wert.",
+   "merksatz": "Parallel: gleiche Spannung, Ströme addieren sich, Gesamtwiderstand sinkt.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Autobahn-Spuren",
+    "ablauf": "Eine Batterie mit einer bis vier parallelen Spuren, in jeder ein Widerstand mit Regler. Strompunkte zeigen, wie sich der Strom aufteilt; oben stehen Gesamtstrom und Gesamtwiderstand. Bonus: ein Messgerät, das einen eingelöteten Widerstand misst und wegen der Parallelspuren zu wenig anzeigt."
+   },
+   "quiz": [
+    {
+     "frage": "Zwei Widerstände von je 1 kΩ sind parallel geschaltet. Gesamtwiderstand?",
+     "antworten": [
+      "2 kΩ",
+      "1 kΩ",
+      "500 Ω",
+      "250 Ω"
+     ],
+     "richtig": 2,
+     "erklaerung": "Zwei gleiche Widerstände parallel ergeben die Hälfte: 500 Ω."
+    },
+    {
+     "frage": "Was ist in einer Parallelschaltung an allen Zweigen gleich?",
+     "antworten": [
+      "Der Strom",
+      "Der Widerstand",
+      "Die Spannung",
+      "Nichts"
+     ],
+     "richtig": 2,
+     "erklaerung": "Alle Zweige hängen an denselben zwei Punkten, also an derselben Spannung."
+    },
+    {
+     "frage": "Du misst einen eingelöteten 10-kΩ-Widerstand und das Messgerät zeigt 6 kΩ. Was ist die wahrscheinlichste Erklärung?",
+     "antworten": [
+      "Der Widerstand ist sicher kaputt",
+      "Das Messgerät ist falsch eingestellt",
+      "Widerstände werden mit der Zeit kleiner",
+      "Andere Bauteile liegen parallel und werden mitgemessen"
+     ],
+     "richtig": 3,
+     "erklaerung": "Parallele Wege senken den gemessenen Wert. Für eine sichere Messung ein Bein auslöten."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Parallelschaltung",
+     "url": "https://de.wikipedia.org/wiki/Parallelschaltung"
+    },
+    {
+     "titel": "Wikipedia (engl.): Series and parallel circuits",
+     "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "spannungsteiler",
+   "nr": 10,
+   "modul": "A",
+   "titel": "Spannungsteiler und Poti",
+   "ziel": "Du verstehst, wie zwei Widerstände eine kleinere Spannung erzeugen und wie ein Poti das einstellbar macht.",
+   "erklaerung": "Zwei Widerstände in Reihe teilen eine Spannung auf. Greift man den Punkt zwischen ihnen ab, bekommt man einen Teil der Spannung: Uaus = Uein × R2 ÷ (R1 + R2). Zwei gleiche Widerstände an 9 V liefern in der Mitte also 4,5 V. Ein Potentiometer (Poti) ist ein Spannungsteiler zum Drehen: Eine Widerstandsbahn mit einem Schleifer, der darüber gleitet. Potis stecken in Lautstärkereglern, Schiebereglern und oft im Kontrastregler von Displays. Wird das Display plötzlich zu blass oder ganz dunkel, kann ein verstellter oder verschmutzter Kontrastregler die Ursache sein. Wichtig: Ein Spannungsteiler liefert nur ein Signal oder eine Steuerspannung. Hängt man einen kräftigen Verbraucher daran, bricht die Spannung ein.",
+   "merksatz": "Zwei Widerstände teilen die Spannung – das Poti macht es einstellbar.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Kontrast-Drehknopf",
+    "ablauf": "Ein Drehknopf (Poti) an einer Spannung; die Ausgangsspannung erscheint als Zahl und steuert live den Kontrast eines gezeichneten Displays (Deckkraft der Zeichen). Danach Rechenmodus: zwei Widerstände wählen und die Mittenspannung vorhersagen."
+   },
+   "quiz": [
+    {
+     "frage": "Zwei gleiche Widerstände liegen in Reihe an 9 V. Welche Spannung liegt in der Mitte?",
+     "antworten": [
+      "9 V",
+      "3 V",
+      "0 V",
+      "4,5 V"
+     ],
+     "richtig": 3,
+     "erklaerung": "Bei gleichen Widerständen teilt sich die Spannung genau zur Hälfte."
+    },
+    {
+     "frage": "Wofür wird ein Poti in einem Gerät häufig benutzt?",
+     "antworten": [
+      "Als Sicherung",
+      "Als Lautsprecher",
+      "Als Batterie",
+      "Als Lautstärke- oder Kontrastregler"
+     ],
+     "richtig": 3,
+     "erklaerung": "Potis sind einstellbare Spannungsteiler, zum Beispiel für Lautstärke oder Displaykontrast."
+    },
+    {
+     "frage": "Warum kann man an einem Spannungsteiler keinen starken Motor betreiben?",
+     "antworten": [
+      "Weil Motoren Wechselstrom brauchen",
+      "Weil das verboten ist",
+      "Weil die Spannung dann einbricht",
+      "Das geht problemlos"
+     ],
+     "richtig": 2,
+     "erklaerung": "Ein großer Strom durch den unteren Zweig verschiebt die Aufteilung. Für Leistung nimmt man Spannungsregler."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Spannungsteiler",
+     "url": "https://de.wikipedia.org/wiki/Spannungsteiler"
+    },
+    {
+     "titel": "Wikipedia: Potentiometer",
+     "url": "https://de.wikipedia.org/wiki/Potentiometer"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  },
+  {
+   "id": "kurzschluss-unterbrechung",
+   "nr": 11,
+   "modul": "A",
+   "titel": "Kurzschluss und Unterbrechung",
+   "ziel": "Du kennst die zwei Grundfehler jeder Schaltung und ihre typischen Ursachen.",
+   "erklaerung": "Sehr viele Defekte lassen sich auf zwei Grundfehler zurückführen. Eine Unterbrechung ist ein Weg, der getrennt ist: ein Kabelbruch, eine kalte Lötstelle, eine gerissene Leiterbahn, eine durchgebrannte Sicherung oder ein oxidierter Kontakt. Dann fließt dort kein Strom mehr – Teile des Geräts bleiben stumm. Ein Kurzschluss ist das Gegenteil: ein Weg fast ohne Widerstand, wo keiner sein soll. Zum Beispiel eine Lötbrücke zwischen zwei Beinchen, ein durchgeschlagenes Bauteil oder ein Metallspan auf der Platine. Dann fließt sehr viel Strom, es wird heiß, und eine Sicherung löst aus. Dazu kommt eine dritte, leisere Fehlerart: Bauteile, die mit dem Alter ihre Werte verändern, etwa ausgetrocknete Elkos. Mit dem Multimeter findet man Unterbrechungen und Kurzschlüsse im stromlosen Gerät über die Durchgangsprüfung.",
+   "merksatz": "Zu wenig Weg ist Unterbrechung, zu viel Weg ist Kurzschluss.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Lampen-Detektiv",
+    "ablauf": "Eine Schaltung mit Lampe, die nicht leuchtet. Der Spieler hat ein virtuelles Durchgangsmessgerät und tippt nacheinander auf Prüfpunkte. Mal ist es eine Unterbrechung (Kabelbruch, gerissene Leiterbahn), mal ein Kurzschluss (Lötbrücke). Punkte gibt es für möglichst wenige Messungen.",
+    "daten": {
+     "faelle": [
+      "Kabelbruch im Zuleitungsdraht",
+      "Lötbrücke zwischen zwei Pads",
+      "Durchgebrannte Sicherung",
+      "Gerissene Leiterbahn"
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "Eine Lötstelle hat einen feinen Riss rund um das Bein. Welcher Fehler ist das?",
+     "antworten": [
+      "Unterbrechung (oft als Wackelkontakt)",
+      "Kurzschluss",
+      "Kein Fehler",
+      "Überspannung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein Riss trennt den Weg – je nach Wärme und Erschütterung mal mehr, mal weniger. Das ist ein klassischer Wackelkontakt."
+    },
+    {
+     "frage": "Was passiert bei einem Kurzschluss typischerweise?",
+     "antworten": [
+      "Es fließt gar kein Strom",
+      "Es fließt sehr viel Strom, es wird heiß",
+      "Die Spannung steigt",
+      "Das Gerät wird schneller"
+     ],
+     "richtig": 1,
+     "erklaerung": "Ohne Widerstand bremst nichts den Strom. Deshalb gibt es Sicherungen."
+    },
+    {
+     "frage": "Womit findet man Unterbrechungen im stromlosen Gerät?",
+     "antworten": [
+      "Mit dem Geruchstest",
+      "Durch Schütteln",
+      "Mit der Durchgangsprüfung",
+      "Mit einem Magneten"
+     ],
+     "richtig": 2,
+     "erklaerung": "Die Durchgangsprüfung piept bei einer leitenden Verbindung und bleibt still, wenn der Weg unterbrochen ist."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Auch Akkus und Batterien nie kurzschließen. Besonders Lithium-Akkus können dabei sehr heiß werden und in Brand geraten."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Kurzschluss",
+     "url": "https://de.wikipedia.org/wiki/Kurzschluss"
+    },
+    {
+     "titel": "Wikipedia: Durchgangsprüfer",
+     "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"
+    },
+    {
+     "titel": "Wikipedia: Lithium-Ionen-Akkumulator",
+     "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "gleich-wechselstrom",
+   "nr": 12,
+   "modul": "A",
+   "titel": "Gleichstrom und Wechselstrom",
+   "ziel": "Du kannst Gleich- und Wechselstrom unterscheiden und weißt, wo im Gerät welcher vorkommt.",
+   "erklaerung": "Bei Gleichstrom (englisch DC) fließt der Strom immer in dieselbe Richtung. Batterien, Akkus und fast alle Schaltungen im Inneren von Geräten arbeiten damit. Bei Wechselstrom (englisch AC) ändert er ständig die Richtung. Aus der Steckdose kommt in Europa Wechselspannung mit 50 Hertz, also 50 vollen Schwingungen pro Sekunde. Die angegebenen 230 V sind ein Mittelwert (Effektivwert); die Spitzen der Welle erreichen etwa 325 V. Ein Netzteil hat die Aufgabe, aus dieser Wechselspannung eine saubere, kleine Gleichspannung zu machen. Auf dem Multimeter gibt es deshalb getrennte Stellungen: V mit gerader Linie für Gleichspannung und V mit Wellenlinie für Wechselspannung. Auch manche Steckernetzteile alter Geräte liefern Wechselspannung – das steht auf dem Typenschild und ist beim Ersatz wichtig.",
+   "merksatz": "DC fließt in eine Richtung, AC wechselt sie – im Gerät arbeitet fast alles mit DC.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Linie oder Welle",
+    "ablauf": "Ein gezeichneter Bildschirm wie bei einem Oszilloskop. Umschalter DC/AC: DC zeigt eine gerade Linie, AC eine Sinuswelle. Regler für die Frequenz. Daneben eine Lampe, deren Strompunkte bei AC hin und her pendeln. Zuordnungsrunde: Batterie, Steckdose, USB, Trafo-Ausgang – DC oder AC?"
+   },
+   "quiz": [
+    {
+     "frage": "Mit welcher Frequenz arbeitet das Stromnetz in Europa?",
+     "antworten": [
+      "50 Hz",
+      "5 Hz",
+      "60 Hz",
+      "230 Hz"
+     ],
+     "richtig": 0,
+     "erklaerung": "In Europa sind es 50 Hz. In Nordamerika sind 60 Hz üblich."
+    },
+    {
+     "frage": "Was liefert eine Batterie?",
+     "antworten": [
+      "Gleichstrom",
+      "Wechselstrom",
+      "Beides abwechselnd",
+      "Drehstrom"
+     ],
+     "richtig": 0,
+     "erklaerung": "Batterien liefern Gleichspannung mit festem Plus- und Minuspol."
+    },
+    {
+     "frage": "Woran erkennst du am Multimeter die Stellung für Gleichspannung?",
+     "antworten": [
+      "V mit Wellenlinie",
+      "Ω-Zeichen",
+      "V mit gerader Linie",
+      "A mit Welle"
+     ],
+     "richtig": 2,
+     "erklaerung": "Gerade Linie steht für Gleichspannung, Wellenlinie für Wechselspannung."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Netz-Wechselspannung wird in diesem Kurs nur erklärt, nicht gemessen. Messungen an der Steckdose und im Netzteil gehören zu Fachleuten mit geeigneten Messgeräten."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Gleichstrom",
+     "url": "https://de.wikipedia.org/wiki/Gleichstrom"
+    },
+    {
+     "titel": "Wikipedia: Wechselstrom",
+     "url": "https://de.wikipedia.org/wiki/Wechselstrom"
+    },
+    {
+     "titel": "Wikipedia: Effektivwert",
+     "url": "https://de.wikipedia.org/wiki/Effektivwert"
+    }
+   ],
+   "dauer_min": 5,
+   "stufe": 1
+  },
+  {
+   "id": "widerstand-farbcode",
+   "nr": 13,
+   "modul": "B",
+   "titel": "Widerstände und ihr Farbcode",
+   "ziel": "Du kannst den Wert eines bedrahteten Widerstands an seinen Farbringen ablesen.",
+   "erklaerung": "Bedrahtete Widerstände tragen farbige Ringe statt Zahlen. Jede Farbe steht für eine Ziffer: schwarz 0, braun 1, rot 2, orange 3, gelb 4, grün 5, blau 6, violett 7, grau 8, weiß 9. Bei vier Ringen gilt: erster und zweiter Ring sind Ziffern, der dritte ist der Multiplikator (die Anzahl Nullen), der vierte die Toleranz. Gelb-violett-rot-gold heißt also 4, 7 und zwei Nullen: 4700 Ω = 4,7 kΩ mit ±5 %. Bei fünf Ringen kommen drei Ziffern vor dem Multiplikator – das ist bei genaueren Widerständen üblich. Gold als Multiplikator heißt ×0,1, Silber ×0,01. Gelesen wird von der Seite, an der die Ringe dichter am Ende sitzen; der Toleranzring (oft gold oder silber) steht meist etwas abgesetzt. Die Werte folgen festen Reihen, zum Beispiel 10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82. Bei alten Geräten sind Farben oft verblasst oder durch Hitze verfärbt – braun, rot und orange sehen sich dann ähnlich. Im Zweifel ausgelötet nachmessen.",
+   "merksatz": "Ziffer, Ziffer, Nullen, Toleranz – und im Zweifel nachmessen.",
+   "interaktiv": {
+    "typ": "farbcode-spiel",
+    "titel": "Farbring-Knacker",
+    "ablauf": "Runde 1: Ein gezeichneter Widerstand mit Ringen erscheint, der Spieler wählt den Wert aus vier Möglichkeiten. Runde 2: Ein Wert ist vorgegeben, der Spieler färbt die Ringe selbst ein (Farbpalette antippen). Runde 3: verblasste Ringe aus einem alten Gerät, mit Tipp zum Nachmessen. Steigende Geschwindigkeit, Punkte für Serien.",
+    "daten": {
+     "farben": [
+      {
+       "farbe": "schwarz",
+       "ziffer": 0,
+       "multiplikator": 1,
+       "toleranz": null
+      },
+      {
+       "farbe": "braun",
+       "ziffer": 1,
+       "multiplikator": 10,
+       "toleranz": "±1 %"
+      },
+      {
+       "farbe": "rot",
+       "ziffer": 2,
+       "multiplikator": 100,
+       "toleranz": "±2 %"
+      },
+      {
+       "farbe": "orange",
+       "ziffer": 3,
+       "multiplikator": 1000,
+       "toleranz": null
+      },
+      {
+       "farbe": "gelb",
+       "ziffer": 4,
+       "multiplikator": 10000,
+       "toleranz": null
+      },
+      {
+       "farbe": "grün",
+       "ziffer": 5,
+       "multiplikator": 100000,
+       "toleranz": "±0,5 %"
+      },
+      {
+       "farbe": "blau",
+       "ziffer": 6,
+       "multiplikator": 1000000,
+       "toleranz": "±0,25 %"
+      },
+      {
+       "farbe": "violett",
+       "ziffer": 7,
+       "multiplikator": 10000000,
+       "toleranz": "±0,1 %"
+      },
+      {
+       "farbe": "grau",
+       "ziffer": 8,
+       "multiplikator": null,
+       "toleranz": null
+      },
+      {
+       "farbe": "weiß",
+       "ziffer": 9,
+       "multiplikator": null,
+       "toleranz": null
+      },
+      {
+       "farbe": "gold",
+       "ziffer": null,
+       "multiplikator": 0.1,
+       "toleranz": "±5 %"
+      },
+      {
+       "farbe": "silber",
+       "ziffer": null,
+       "multiplikator": 0.01,
+       "toleranz": "±10 %"
+      }
+     ],
+     "e12": [
+      10,
+      12,
+      15,
+      18,
+      22,
+      27,
+      33,
+      39,
+      47,
+      56,
+      68,
+      82
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "Braun – schwarz – rot – gold. Welcher Wert?",
+     "antworten": [
+      "102 Ω",
+      "10 kΩ ±5 %",
+      "120 Ω",
+      "1 kΩ ±5 %"
+     ],
+     "richtig": 3,
+     "erklaerung": "1 und 0, dazu zwei Nullen (rot): 1000 Ω = 1 kΩ. Gold bedeutet ±5 %."
+    },
+    {
+     "frage": "Gelb – violett – orange – gold. Welcher Wert?",
+     "antworten": [
+      "4,7 kΩ",
+      "473 Ω",
+      "470 kΩ",
+      "47 kΩ"
+     ],
+     "richtig": 3,
+     "erklaerung": "4 und 7, dazu drei Nullen (orange): 47.000 Ω = 47 kΩ."
+    },
+    {
+     "frage": "Rot – rot – schwarz – schwarz – braun (fünf Ringe). Welcher Wert?",
+     "antworten": [
+      "22 Ω",
+      "2,2 kΩ",
+      "2200 Ω ±2 %",
+      "220 Ω ±1 %"
+     ],
+     "richtig": 3,
+     "erklaerung": "Drei Ziffern 2, 2, 0, Multiplikator schwarz (×1): 220 Ω. Braun als letzter Ring bedeutet ±1 %."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Widerstand (Bauelement)",
+     "url": "https://de.wikipedia.org/wiki/Widerstand_(Bauelement)"
+    },
+    {
+     "titel": "Wikipedia: E-Reihe",
+     "url": "https://de.wikipedia.org/wiki/E-Reihe"
+    },
+    {
+     "titel": "Wikipedia (engl.): Electronic color code",
+     "url": "https://en.wikipedia.org/wiki/Electronic_color_code"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 1
+  },
+  {
+   "id": "smd-codes",
+   "nr": 14,
+   "modul": "B",
+   "titel": "SMD-Bauteile und ihre Codes",
+   "ziel": "Du kannst die Aufdrucke winziger SMD-Widerstände entschlüsseln und weißt, wann ein Code nicht reicht.",
+   "erklaerung": "SMD-Bauteile werden direkt auf die Oberfläche der Platine gelötet und sind oft nur wenige Millimeter groß. Bei Widerständen steht der Wert als Zahlencode darauf. Drei Ziffern: die ersten zwei sind Ziffern, die dritte die Anzahl Nullen – 472 bedeutet 47 und zwei Nullen, also 4,7 kΩ; 103 bedeutet 10 kΩ. Vier Ziffern funktionieren genauso mit drei Ziffern vorn: 1002 ist 100 mit zwei Nullen, also 10 kΩ. Ein R steht für das Komma: 4R7 heißt 4,7 Ω. Eine 0 oder 000 ist eine Brücke mit 0 Ω. Bei sehr genauen Widerständen gibt es außerdem einen Code aus zwei Ziffern und einem Buchstaben (EIA-96), etwa 01C für 10 kΩ – dafür nutzt man eine Tabelle. Keramik-Kondensatoren in SMD-Bauform tragen meist gar keinen Aufdruck. Und Transistoren oder Dioden haben nur kurze Kennungen aus zwei oder drei Zeichen, die je nach Hersteller etwas anderes bedeuten. Hier hilft der Schaltplan oder ein SMD-Code-Verzeichnis – raten führt schnell zum falschen Teil.",
+   "merksatz": "Zwei Ziffern plus Nullen, R ist das Komma – und unbeschriftete Teile nie raten.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Lupen-Spiel",
+    "ablauf": "Unter einer gezeichneten Lupe erscheinen winzige SMD-Bauteile mit Aufdruck. Der Spieler tippt den Wert ein oder wählt ihn. Fallen: ein unbeschrifteter Kondensator (richtige Antwort: nicht ablesbar, Schaltplan nutzen) und ein Transistor-Kurzcode (richtige Antwort: im Verzeichnis nachschlagen).",
+    "daten": {
+     "codes": [
+      {
+       "code": "472",
+       "wert": "4,7 kΩ"
+      },
+      {
+       "code": "103",
+       "wert": "10 kΩ"
+      },
+      {
+       "code": "221",
+       "wert": "220 Ω"
+      },
+      {
+       "code": "1002",
+       "wert": "10 kΩ"
+      },
+      {
+       "code": "4R7",
+       "wert": "4,7 Ω"
+      },
+      {
+       "code": "000",
+       "wert": "0 Ω (Brücke)"
+      },
+      {
+       "code": "01C",
+       "wert": "10 kΩ (EIA-96)"
+      }
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "Was bedeutet der Aufdruck 103 auf einem SMD-Widerstand?",
+     "antworten": [
+      "103 Ω",
+      "10 kΩ",
+      "1 kΩ",
+      "100 kΩ"
+     ],
+     "richtig": 1,
+     "erklaerung": "10 und drei Nullen: 10.000 Ω = 10 kΩ."
+    },
+    {
+     "frage": "Was bedeutet 4R7?",
+     "antworten": [
+      "47 Ω",
+      "4,7 kΩ",
+      "Ein Relais",
+      "4,7 Ω"
+     ],
+     "richtig": 3,
+     "erklaerung": "Das R steht an der Stelle des Kommas: 4,7 Ω."
+    },
+    {
+     "frage": "Ein SMD-Kondensator hat keinen Aufdruck. Was tust du?",
+     "antworten": [
+      "Einen beliebigen gleich großen nehmen",
+      "Den Wert an der Farbe ablesen",
+      "Den Wert aus Schaltplan oder Bestückungsliste holen oder ausgelötet messen",
+      "Ihn weglassen"
+     ],
+     "richtig": 2,
+     "erklaerung": "Keramik-SMD-Kondensatoren sind meist unbeschriftet. Der Schaltplan oder eine Messung mit einem Kapazitätsmessgerät helfen."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Surface-mounted device",
+     "url": "https://de.wikipedia.org/wiki/Surface-mounted_device"
+    },
+    {
+     "titel": "Wikipedia (engl.): Surface-mount technology",
+     "url": "https://en.wikipedia.org/wiki/Surface-mount_technology"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 2
+  },
+  {
+   "id": "kondensator",
+   "nr": 15,
+   "modul": "B",
+   "titel": "Kondensatoren",
+   "ziel": "Du weißt, was ein Kondensator tut, wie man seine Werte liest und wofür er in Geräten sitzt.",
+   "erklaerung": "Ein Kondensator speichert elektrische Ladung – wie ein kleiner Wassertank, der sich füllt und wieder leert. Seine Größe heißt Kapazität und wird in Farad angegeben. Ein Farad ist riesig, deshalb liest man meist Mikrofarad (µF), Nanofarad (nF) oder Pikofarad (pF). Kondensatoren lassen Gleichspannung nicht dauerhaft durch, schnelle Änderungen aber schon. Daraus ergeben sich ihre Aufgaben: Sie glätten Spannungen im Netzteil, puffern kurze Stromspitzen direkt an Chips (typisch sind 100 nF), trennen in Audioschaltungen den Gleichanteil vom Signal und bestimmen zusammen mit Widerständen Zeiten. Kleine Keramik-Kondensatoren tragen oft einen Zahlencode: 104 bedeutet 10 mit vier Nullen in pF, also 100 nF. Neben der Kapazität zählt die Spannungsfestigkeit: Ein Kondensator darf nie gegen einen mit niedrigerer Spannungsangabe ersetzt werden. Ein Kondensator mit Widerstand braucht Zeit zum Laden: Nach der Zeit R × C ist er zu etwa 63 % voll, nach dem Fünffachen fast ganz.",
+   "merksatz": "Kondensatoren speichern Ladung, glätten und puffern – Spannungsangabe nie unterschreiten.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Ladungs-Tank",
+    "ablauf": "Ein Tank (Kondensator) wird über ein Rohr (Widerstand) gefüllt. Regler für R und C. Beim Einschalten füllt sich der Tank in einer Kurve, die Zeitmarke R × C wird angezeigt. Dann Ausschalten: Der Tank leert sich. Zweiter Teil: Code-Leser für Keramik-Kondensatoren (104, 103, 222, 22)."
+   },
+   "quiz": [
+    {
+     "frage": "Was bedeutet der Aufdruck 104 auf einem kleinen Keramik-Kondensator?",
+     "antworten": [
+      "104 pF",
+      "10 nF",
+      "100 nF",
+      "1 µF"
+     ],
+     "richtig": 2,
+     "erklaerung": "10 mit vier Nullen = 100.000 pF = 100 nF."
+    },
+    {
+     "frage": "Ein Kondensator mit 16 V Spannungsfestigkeit soll ersetzt werden. Welcher Ersatz ist in Ordnung?",
+     "antworten": [
+      "Gleiche Kapazität, 10 V",
+      "Halbe Kapazität, 16 V",
+      "Jeder beliebige",
+      "Gleiche Kapazität, 25 V"
+     ],
+     "richtig": 3,
+     "erklaerung": "Die Spannungsfestigkeit darf gleich oder höher sein, nie niedriger."
+    },
+    {
+     "frage": "Wofür sitzen 100-nF-Kondensatoren oft direkt neben Chips?",
+     "antworten": [
+      "Als Schmuck",
+      "Um kurze Stromspitzen zu puffern und Störungen abzufangen",
+      "Als Sicherung",
+      "Um Wechselstrom zu erzeugen"
+     ],
+     "richtig": 1,
+     "erklaerung": "Diese Stützkondensatoren liefern Strom für schnelle Schaltvorgänge und halten die Versorgung ruhig."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Große Kondensatoren können nach dem Ausschalten noch geladen sein. In Netzteilen ist das lebensgefährlich – dort nicht anfassen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Kondensator (Elektrotechnik)",
+     "url": "https://de.wikipedia.org/wiki/Kondensator_(Elektrotechnik)"
+    },
+    {
+     "titel": "Wikipedia: Keramikkondensator",
+     "url": "https://de.wikipedia.org/wiki/Keramikkondensator"
+    },
+    {
+     "titel": "Wikipedia: Elektrische Kapazität",
+     "url": "https://de.wikipedia.org/wiki/Elektrische_Kapazität"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 1
+  },
+  {
+   "id": "elko-polung",
+   "nr": 16,
+   "modul": "B",
+   "titel": "Elkos und ihre Polung",
+   "ziel": "Du erkennst Plus und Minus an Elektrolytkondensatoren und weißt, worauf es beim Ersatz ankommt.",
+   "erklaerung": "Elektrolytkondensatoren (Elkos) haben auf kleinem Raum große Kapazitäten, sind aber gepolt: Sie müssen richtig herum eingebaut werden. Bei bedrahteten Aluminium-Elkos markiert ein Streifen mit Minuszeichen auf der Hülle den Minuspol; bei neuen Teilen ist außerdem das Minus-Bein kürzer. Bei SMD-Aluminium-Elkos zeigt eine farbige Fläche auf dem Deckel den Minuspol. Vorsicht bei Tantal-Elkos: Dort markiert der Streifen den Pluspol. Auf der Platine zeigt der Bestückungsdruck meist ein Pluszeichen oder eine Markierung – die Darstellung ist aber nicht einheitlich, deshalb vor dem Auslöten immer ein Foto machen. Falsch herum eingebaut wird ein Elko heiß, bläht sich auf und kann aufplatzen; die Kerben im Deckel sind eine Sollbruchstelle dafür. Beim Ersatz gilt: gleiche Kapazität, gleiche oder höhere Spannungsangabe, möglichst 105-°C-Typ und – in Schaltnetzteilen – ein Typ mit niedrigem Innenwiderstand (Low-ESR). Und der neue Elko muss natürlich in den Platz passen.",
+   "merksatz": "Elko-Streifen ist Minus – bei Tantal ist der Streifen Plus. Vorher Foto!",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Richtig herum?",
+    "ablauf": "Gezeichnete Elkos (bedrahtet, SMD-Aluminium, Tantal) sollen auf eine Platine mit Plus-Markierung gedreht und gesetzt werden. Drehen per Tippen, Einsetzen per Ziehen. Bei falscher Polung bläht sich der gezeichnete Elko auf (Skalierung) und die Erklärung erscheint. Danach Ersatzteil-Runde: Aus vier Elkos den passenden Ersatz wählen."
+   },
+   "quiz": [
+    {
+     "frage": "Ein bedrahteter Aluminium-Elko hat einen hellen Streifen mit Minuszeichen. Welches Bein ist das?",
+     "antworten": [
+      "Plus",
+      "Minus",
+      "Masse und Plus",
+      "Egal"
+     ],
+     "richtig": 1,
+     "erklaerung": "Der Streifen auf der Hülle markiert bei Aluminium-Elkos den Minuspol."
+    },
+    {
+     "frage": "Bei einem SMD-Tantal-Elko ist eine Seite mit Strich markiert. Was bedeutet das?",
+     "antworten": [
+      "Minus",
+      "Plus",
+      "Masse",
+      "Nichts"
+     ],
+     "richtig": 1,
+     "erklaerung": "Bei Tantal-Elkos ist der Strich der Pluspol – genau umgekehrt wie bei Aluminium-Elkos."
+    },
+    {
+     "frage": "Ein Elko 470 µF / 16 V soll ersetzt werden. Welcher passt?",
+     "antworten": [
+      "470 µF / 25 V, gleiche Größe",
+      "470 µF / 10 V",
+      "47 µF / 16 V",
+      "4700 µF / 6,3 V"
+     ],
+     "richtig": 0,
+     "erklaerung": "Gleiche Kapazität und gleiche oder höhere Spannungsangabe. Passt er mechanisch, ist 25 V eine gute Wahl."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Große Elkos im Netzteil können auch nach dem Ausstecken gefährlich geladen sein. Nie mit Werkzeug kurzschließen und nicht selbst entladen – Warten allein ist keine Garantie. Netzteil-Elkos gehören in die Fachwerkstatt."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrolytkondensator",
+     "url": "https://de.wikipedia.org/wiki/Elektrolytkondensator"
+    },
+    {
+     "titel": "Wikipedia: Aluminium-Elektrolytkondensator",
+     "url": "https://de.wikipedia.org/wiki/Aluminium-Elektrolytkondensator"
+    },
+    {
+     "titel": "Wikipedia: Tantal-Elektrolytkondensator",
+     "url": "https://de.wikipedia.org/wiki/Tantal-Elektrolytkondensator"
+    },
+    {
+     "titel": "Wikipedia (engl.): Equivalent series resistance",
+     "url": "https://en.wikipedia.org/wiki/Equivalent_series_resistance"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 2
+  },
+  {
+   "id": "diode",
+   "nr": 17,
+   "modul": "B",
+   "titel": "Dioden – die Einbahnstraße",
+   "ziel": "Du erkennst Dioden, ihre Einbaurichtung und typische Aufgaben in Geräten.",
+   "erklaerung": "Eine Diode lässt Strom nur in eine Richtung durch – wie ein Ventil. Die zwei Anschlüsse heißen Anode und Kathode; der Strom fließt von der Anode zur Kathode. Der Ring auf dem Gehäuse markiert die Kathode, im Schaltzeichen ist das der Strich vor der Pfeilspitze. In Durchlassrichtung verliert man an einer normalen Siliziumdiode etwa 0,6 bis 0,7 V, an einer Schottky-Diode weniger. Dioden sitzen in Netzteilen als Gleichrichter (sie machen aus Wechsel- eine pulsierende Gleichspannung), als Verpolschutz hinter der Strombuchse und als Schutzdiode parallel zu Relais-Spulen, damit beim Abschalten keine Spannungsspitze entsteht. Eine Sonderform ist die Z-Diode: Sie wird absichtlich in Sperrrichtung betrieben und hält eine feste Spannung. Mit der Diodentest-Stellung des Multimeters prüft man Dioden im stromlosen Zustand: In eine Richtung zeigt es etwa 0,5 bis 0,7 V, in die andere Richtung nichts (OL).",
+   "merksatz": "Ring ist Kathode – Strom fließt nur in Pfeilrichtung.",
+   "interaktiv": {
+    "typ": "messgeraet-simulator",
+    "titel": "Ventil-Test",
+    "ablauf": "Eine gezeichnete Diode und ein Multimeter in Diodentest-Stellung. Der Spieler setzt rote und schwarze Spitze an. Richtig herum: Anzeige um 0,6 V und ein Pfeil zeigt Durchfluss. Falsch herum: OL. Dann drei Dioden prüfen: eine gute, eine mit Kurzschluss (0 V in beide Richtungen), eine unterbrochene (OL in beide Richtungen) – Spieler entscheidet gut oder defekt."
+   },
+   "quiz": [
+    {
+     "frage": "Was markiert der Ring auf einer Diode?",
+     "antworten": [
+      "Die Anode",
+      "Die Kathode",
+      "Den Pluspol der Batterie",
+      "Die Spannung"
+     ],
+     "richtig": 1,
+     "erklaerung": "Der Ring sitzt auf der Seite der Kathode."
+    },
+    {
+     "frage": "Du prüfst eine Diode im Diodentest und siehst in beide Richtungen fast 0 V. Was bedeutet das?",
+     "antworten": [
+      "Sie ist in Ordnung",
+      "Sie ist unterbrochen",
+      "Sie ist eine LED",
+      "Sie hat einen Kurzschluss"
+     ],
+     "richtig": 3,
+     "erklaerung": "Eine gute Diode sperrt in eine Richtung. Leitet sie in beide Richtungen, ist sie durchgeschlagen."
+    },
+    {
+     "frage": "Wozu sitzt eine Diode parallel zur Spule eines Relais?",
+     "antworten": [
+      "Zur Beleuchtung",
+      "Um das Relais schneller zu machen",
+      "Um die Spannungsspitze beim Abschalten abzufangen",
+      "Als Sicherung gegen Überstrom"
+     ],
+     "richtig": 2,
+     "erklaerung": "Eine Spule erzeugt beim Abschalten eine Spannungsspitze. Die Schutzdiode schließt sie kurz und schützt den Transistor davor."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Diode",
+     "url": "https://de.wikipedia.org/wiki/Diode"
+    },
+    {
+     "titel": "Wikipedia: Z-Diode",
+     "url": "https://de.wikipedia.org/wiki/Z-Diode"
+    },
+    {
+     "titel": "Wikipedia: Gleichrichter",
+     "url": "https://de.wikipedia.org/wiki/Gleichrichter"
+    },
+    {
+     "titel": "Wikipedia: Schutzdiode",
+     "url": "https://de.wikipedia.org/wiki/Schutzdiode"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "led",
+   "nr": 18,
+   "modul": "B",
+   "titel": "Leuchtdioden (LEDs)",
+   "ziel": "Du kannst die Polung einer LED erkennen und ihren Vorwiderstand berechnen.",
+   "erklaerung": "Eine LED ist eine Diode, die leuchtet, wenn Strom in Durchlassrichtung fließt. Das längere Bein ist die Anode (Plus), das kürzere die Kathode (Minus); außerdem ist das Gehäuse an der Kathodenseite oft abgeflacht. Eine LED braucht fast immer einen Vorwiderstand, der den Strom begrenzt – ohne ihn wird sie zu heiß und stirbt in Sekunden. An der LED fällt eine feste Spannung ab, die von der Farbe abhängt: rot etwa 1,8 bis 2,2 V, blau und weiß etwa 2,8 bis 3,4 V (genaue Werte stehen im Datenblatt). Rechnung: R = (Versorgungsspannung − LED-Spannung) ÷ Strom. Bei 5 V, einer roten LED mit 2 V und 10 mA ergibt das 300 Ω; man nimmt den nächsthöheren Normwert, also 330 Ω. In älteren Geräten stecken LEDs als Anzeigelämpchen in Tastern oder als Hintergrundlicht. Mit dem Diodentest des Multimeters leuchten manche LEDs beim Prüfen schwach auf – ein praktischer Schnelltest.",
+   "merksatz": "Langes Bein ist Plus – und nie ohne Vorwiderstand.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "LED-Rechner",
+    "ablauf": "Spieler wählt Versorgungsspannung (3 V, 5 V, 9 V, 12 V), LED-Farbe und gewünschten Strom. Er schätzt den Vorwiderstand, die App rechnet nach und schlägt den nächsten Normwert vor. Eine gezeichnete LED leuchtet je nach Strom heller; bei zu kleinem Widerstand färbt sie sich warnend und die Erklärung erscheint."
+   },
+   "quiz": [
+    {
+     "frage": "Welches Bein einer neuen LED ist die Anode (Plus)?",
+     "antworten": [
+      "Das kürzere",
+      "Beide",
+      "Das an der abgeflachten Seite",
+      "Das längere"
+     ],
+     "richtig": 3,
+     "erklaerung": "Das längere Bein ist Plus. Die abgeflachte Gehäuseseite markiert die Kathode."
+    },
+    {
+     "frage": "5 V Versorgung, rote LED mit 2 V, 10 mA. Welcher Vorwiderstand?",
+     "antworten": [
+      "30 Ω",
+      "200 Ω",
+      "3,3 kΩ",
+      "330 Ω"
+     ],
+     "richtig": 3,
+     "erklaerung": "(5 − 2) ÷ 0,01 = 300 Ω. Der nächsthöhere Normwert ist 330 Ω."
+    },
+    {
+     "frage": "Was passiert, wenn man eine LED ohne Vorwiderstand an 9 V hängt?",
+     "antworten": [
+      "Sie wird überlastet und geht kaputt",
+      "Sie leuchtet besonders schön",
+      "Nichts",
+      "Sie wird zur Z-Diode"
+     ],
+     "richtig": 0,
+     "erklaerung": "Nichts begrenzt den Strom, die LED überhitzt sofort."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Leuchtdiode",
+     "url": "https://de.wikipedia.org/wiki/Leuchtdiode"
+    },
+    {
+     "titel": "Wikipedia: E-Reihe",
+     "url": "https://de.wikipedia.org/wiki/E-Reihe"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "transistor",
+   "nr": 19,
+   "modul": "B",
+   "titel": "Transistoren – Schalter und Verstärker",
+   "ziel": "Du weißt, was ein Transistor tut, wie seine Anschlüsse heißen und wie man ihn grob prüft.",
+   "erklaerung": "Ein Transistor ist ein elektronischer Schalter und Verstärker: Ein kleiner Steuerstrom oder eine kleine Steuerspannung lenkt einen großen Strom. Beim Bipolartransistor heißen die Anschlüsse Basis, Kollektor und Emitter; es gibt ihn als NPN- und als PNP-Typ. Ein kleiner Strom in die Basis lässt einen viel größeren Strom vom Kollektor zum Emitter fließen. Beim MOSFET heißen die Anschlüsse Gate, Drain und Source; hier steuert eine Spannung am Gate. Transistoren schalten Relais, Lampen und Motoren, verstärken Audiosignale und stecken zu Millionen in Chips. Die Reihenfolge der Beine ist nicht genormt – sie steht im Datenblatt des jeweiligen Typs. Ein Bipolartransistor verhält sich im Diodentest wie zwei Dioden: Basis–Emitter und Basis–Kollektor zeigen in eine Richtung etwa 0,6 bis 0,7 V, Kollektor–Emitter sperrt in beide Richtungen. Zeigt eine Strecke fast 0 V, ist der Transistor durchgeschlagen. MOSFETs sind empfindlich gegen statische Entladung.",
+   "merksatz": "Klein steuert groß – und die Beinfolge steht im Datenblatt.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Wasserhahn-Transistor",
+    "ablauf": "Ein Transistor als Wasserhahn: Ein kleiner Regler (Basisstrom) öffnet einen großen Wasserstrom (Kollektorstrom), der eine Lampe betreibt. Umschalten auf Schaltermodus: Taste drücken, Lampe an. Danach Prüf-Runde im Diodentest mit drei Transistoren (gut, durchgeschlagen, unterbrochen)."
+   },
+   "quiz": [
+    {
+     "frage": "Wie heißen die Anschlüsse eines Bipolartransistors?",
+     "antworten": [
+      "Gate, Drain, Source",
+      "Basis, Kollektor, Emitter",
+      "Anode, Kathode, Masse",
+      "Plus, Minus, Signal"
+     ],
+     "richtig": 1,
+     "erklaerung": "Basis, Kollektor, Emitter. Gate, Drain und Source gehören zum MOSFET."
+    },
+    {
+     "frage": "Woher weißt du, welches Bein eines Transistors welches ist?",
+     "antworten": [
+      "Immer B-C-E von links",
+      "Am Farbring",
+      "Das längste Bein ist die Basis",
+      "Aus dem Datenblatt des genauen Typs"
+     ],
+     "richtig": 3,
+     "erklaerung": "Die Anschlussfolge ist je nach Typ und Gehäuse verschieden."
+    },
+    {
+     "frage": "Im Diodentest zeigt Kollektor–Emitter in beide Richtungen fast 0 V. Was ist los?",
+     "antworten": [
+      "Alles in Ordnung",
+      "Das Messgerät ist leer",
+      "Es ist ein MOSFET, das ist normal",
+      "Der Transistor ist durchgeschlagen"
+     ],
+     "richtig": 3,
+     "erklaerung": "Kollektor–Emitter sollte sperren. Leitet die Strecke in beide Richtungen, ist das Bauteil defekt."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Transistor",
+     "url": "https://de.wikipedia.org/wiki/Transistor"
+    },
+    {
+     "titel": "Wikipedia: Bipolartransistor",
+     "url": "https://de.wikipedia.org/wiki/Bipolartransistor"
+    },
+    {
+     "titel": "Wikipedia: Metall-Oxid-Halbleiter-Feldeffekttransistor",
+     "url": "https://de.wikipedia.org/wiki/Metall-Oxid-Halbleiter-Feldeffekttransistor"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 2
+  },
+  {
+   "id": "spannungsregler",
+   "nr": 20,
+   "modul": "B",
+   "titel": "Spannungsregler",
+   "ziel": "Du erkennst Spannungsregler, verstehst ihre Aufgabe und kannst ihre Wärme abschätzen.",
+   "erklaerung": "Ein Spannungsregler macht aus einer schwankenden, höheren Spannung eine feste, kleinere – zum Beispiel genau 5 V für die Chips. Weit verbreitet sind Festspannungsregler mit drei Beinen: Eingang, Masse, Ausgang. Die Typen der Reihe 78xx liefern positive Spannungen (die letzten Ziffern nennen die Spannung, 05 steht für 5 V), die Reihe 79xx negative. Achtung: Die Beinfolge ist bei 78xx und 79xx verschieden – immer ins Datenblatt schauen. Ein solcher Linearregler braucht am Eingang einige Volt mehr als am Ausgang, bei klassischen Typen etwa 2 V; Typen mit geringer Differenz heißen LDO. Die überschüssige Spannung wird zu Wärme: P = (Ueingang − Uausgang) × Strom. Deshalb sitzen Regler oft auf einem Kühlkörper. Schaltregler arbeiten anders und werden kaum warm. Bei der Fehlersuche ist der Regler ein guter Startpunkt: Kommt am Ausgang nicht die richtige Spannung heraus, bekommt die ganze Schaltung danach keine passende Versorgung.",
+   "merksatz": "Regler halten die Spannung fest – den Rest machen sie zu Wärme.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Hitze-Rechner am Regler",
+    "ablauf": "Ein gezeichneter Regler mit Kühlkörper. Regler für Eingangsspannung und Laststrom, Ausgang fest auf 5 V. Angezeigt werden die Wärmeleistung und ein Thermometer-Balken. Fällt die Eingangsspannung zu nah an 5 V, sackt der Ausgang ab – mit Hinweis auf die nötige Spannungsdifferenz."
+   },
+   "quiz": [
+    {
+     "frage": "Ein Regler macht aus 12 V genau 5 V bei 0,5 A. Wie viel Wärme entsteht?",
+     "antworten": [
+      "2,5 W",
+      "6 W",
+      "8,5 W",
+      "3,5 W"
+     ],
+     "richtig": 3,
+     "erklaerung": "(12 − 5) × 0,5 = 3,5 W – ohne Kühlkörper wird der Regler dabei sehr heiß."
+    },
+    {
+     "frage": "Was bedeutet die Zahl 05 bei einem Regler der Reihe 78xx?",
+     "antworten": [
+      "0,5 A",
+      "5 Beine",
+      "Baujahr 2005",
+      "5 V Ausgangsspannung"
+     ],
+     "richtig": 3,
+     "erklaerung": "Bei Festspannungsreglern dieser Reihen nennen die letzten Ziffern die Ausgangsspannung."
+    },
+    {
+     "frage": "Warum darf man einen 78xx-Regler nicht einfach gegen einen 79xx tauschen?",
+     "antworten": [
+      "Weil 79xx teurer ist",
+      "Weil 79xx größer ist",
+      "Das ist problemlos möglich",
+      "Weil 79xx negative Spannung liefert und eine andere Beinfolge hat"
+     ],
+     "richtig": 3,
+     "erklaerung": "79xx regelt negative Spannungen und hat eine andere Anschlussbelegung. Der Tausch würde Schaden anrichten."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Regler-Spannungen nur in Geräten nachmessen, die von außen mit Kleinspannung versorgt werden (zum Beispiel über ein Steckernetzteil). In Geräten mit eingebautem Netzteil nicht unter Spannung messen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Spannungsregler",
+     "url": "https://de.wikipedia.org/wiki/Spannungsregler"
+    },
+    {
+     "titel": "Wikipedia (engl.): Linear regulator",
+     "url": "https://en.wikipedia.org/wiki/Linear_regulator"
+    },
+    {
+     "titel": "Wikipedia (engl.): Voltage regulator",
+     "url": "https://en.wikipedia.org/wiki/Voltage_regulator"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 2
+  },
+  {
+   "id": "ic",
+   "nr": 21,
+   "modul": "B",
+   "titel": "Integrierte Schaltungen (ICs)",
+   "ziel": "Du findest Pin 1 eines Chips, kennst die wichtigsten Gehäuseformen und weißt, was der Aufdruck verrät.",
+   "erklaerung": "Ein IC (integrierter Schaltkreis, umgangssprachlich Chip) enthält auf einem Stück Silizium viele Transistoren, Widerstände und mehr – von wenigen Dutzend bis zu Milliarden. In alten Geräten findet man oft Gehäuse mit zwei Beinreihen zum Durchstecken (DIP), später kleine SMD-Gehäuse mit Beinchen an zwei Seiten (SOIC) oder an allen vier Seiten (QFP). Pin 1 ist mit einem Punkt, einer Kerbe oder einer abgeschrägten Kante markiert. Von oben gesehen zählt man von Pin 1 aus gegen den Uhrzeigersinn weiter. Der Aufdruck nennt die Typbezeichnung, mit der man das Datenblatt findet; dazu kommt oft ein Datumscode, häufig im Format Jahr und Woche. Es gibt Standard-Chips (Logik, Verstärker, Speicher), die man heute noch bekommt oder ersetzen kann, und Spezialchips, die ein Hersteller nur für seine Geräte gebaut hat – die sind meist nur noch aus Spendergeräten erhältlich. Steckt ein Chip in einem Sockel, hilft manchmal schon vorsichtiges Herausnehmen und Wiedereinsetzen gegen oxidierte Kontakte.",
+   "merksatz": "Punkt oder Kerbe ist Pin 1 – von oben gegen den Uhrzeigersinn zählen.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Pin-Zähler",
+    "ablauf": "Gezeichnete Chips (DIP-8, DIP-16, SOIC-14, QFP-44) in verschiedenen Drehlagen. Aufgabe: Pin 1 finden, dann einen genannten Pin antippen (zum Beispiel Pin 9). Danach Aufdruck-Leser: Typbezeichnung und Datumscode auf einem fiktiven Chip markieren."
+   },
+   "quiz": [
+    {
+     "frage": "Wie zählt man die Pins eines Chips weiter, wenn man von oben schaut?",
+     "antworten": [
+      "Gegen den Uhrzeigersinn",
+      "Im Uhrzeigersinn",
+      "Zickzack",
+      "Von rechts nach links"
+     ],
+     "richtig": 0,
+     "erklaerung": "Von Pin 1 aus geht es gegen den Uhrzeigersinn weiter, also bei DIP eine Reihe hinunter und die andere hinauf."
+    },
+    {
+     "frage": "Woran erkennst du Pin 1?",
+     "antworten": [
+      "Am längsten Bein",
+      "An der Farbe",
+      "An Punkt, Kerbe oder abgeschrägter Kante",
+      "Pin 1 ist immer rechts unten"
+     ],
+     "richtig": 2,
+     "erklaerung": "Hersteller markieren Pin 1 mit einem Punkt oder einer Kerbe an der Stirnseite."
+    },
+    {
+     "frage": "Ein Spezialchip eines Herstellers ist defekt und wird nicht mehr hergestellt. Was ist meist der realistische Weg?",
+     "antworten": [
+      "Einen beliebigen Chip mit gleich vielen Beinen nehmen",
+      "Ein Spendergerät oder eine Ersatzplatine suchen",
+      "Den Chip mit Draht überbrücken",
+      "Den Chip weglassen"
+     ],
+     "richtig": 1,
+     "erklaerung": "Spezialchips lassen sich kaum nachbauen. Spendergeräte oder Ersatzplatinen sind meist der Weg."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Chips sind empfindlich gegen statische Entladung. Vor dem Anfassen entladen (siehe Lektion ESD-Schutz)."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Integrierter Schaltkreis",
+     "url": "https://de.wikipedia.org/wiki/Integrierter_Schaltkreis"
+    },
+    {
+     "titel": "Wikipedia: Dual in-line package",
+     "url": "https://de.wikipedia.org/wiki/Dual_in-line_package"
+    },
+    {
+     "titel": "Wikipedia: Datenblatt",
+     "url": "https://de.wikipedia.org/wiki/Datenblatt"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  },
+  {
+   "id": "quarz",
+   "nr": 22,
+   "modul": "B",
+   "titel": "Quarze – der Taktgeber",
+   "ziel": "Du erkennst Quarze, weißt, wofür sie gebraucht werden, und wie ein fehlender Takt sich zeigt.",
+   "erklaerung": "Ein Quarz ist ein kleines Kristallplättchen, das mechanisch in einer sehr genauen Frequenz schwingt. Zusammen mit einer Schaltung im Chip erzeugt er den Takt – den Herzschlag, nach dem ein Prozessor arbeitet. Die Frequenz steht auf dem Metallgehäuse, etwa 4.000 oder 12.000 für Megahertz. Uhren nutzen oft 32,768 kHz, weil man diese Frequenz durch mehrfaches Halbieren genau auf eine Sekunde teilen kann. Neben dem Quarz sitzen meist zwei kleine Kondensatoren im Pikofarad-Bereich. Daneben gibt es Keramikresonatoren, oft mit drei Beinen; sie sind ungenauer, aber billiger. Fällt der Takt aus, wirkt ein digitales Gerät komplett tot, obwohl die Versorgung stimmt. Quarze gehen selten kaputt, können aber durch einen heftigen Sturz brechen. Mit dem Multimeter lässt sich ein Quarz nicht sinnvoll prüfen; dafür braucht man ein Oszilloskop. Als Ersatz nimmt man einen mit gleicher Frequenz und passender Bauform.",
+   "merksatz": "Kein Takt, kein Leben – der Quarz gibt den Herzschlag vor.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Herzschlag-Monitor",
+    "ablauf": "Ein gezeichneter Prozessor mit Takt-Anzeige wie auf einem Oszilloskop. Läuft der Takt, blinken Anzeige und Tasten des virtuellen Geräts. Der Spieler kann den Quarz entfernen – alles erstarrt, obwohl die Spannungsanzeige weiter stimmt. Lerneffekt: tot trotz Strom kann am Takt liegen."
+   },
+   "quiz": [
+    {
+     "frage": "Was bedeutet 12.000 auf einem Quarzgehäuse meist?",
+     "antworten": [
+      "12 Volt",
+      "12 MHz",
+      "12 Ohm",
+      "Bauteilnummer ohne Bedeutung"
+     ],
+     "richtig": 1,
+     "erklaerung": "Auf Quarzen steht die Frequenz, meist in Megahertz."
+    },
+    {
+     "frage": "Ein digitales Gerät hat korrekte Spannungen, zeigt aber überhaupt keine Reaktion. Was kommt als Ursache in Frage?",
+     "antworten": [
+      "Zu viele Tasten",
+      "Fehlender Takt, zum Beispiel ein defekter Quarz",
+      "Ein zu heller Raum",
+      "Ein zu dickes Netzkabel"
+     ],
+     "richtig": 1,
+     "erklaerung": "Ohne Takt arbeitet kein Prozessor. Der Quarz ist dann ein Kandidat."
+    },
+    {
+     "frage": "Womit prüft man, ob ein Quarz schwingt?",
+     "antworten": [
+      "Mit dem Durchgangsprüfer",
+      "Mit einer Taschenlampe",
+      "Mit einem Oszilloskop",
+      "Mit dem Widerstandsmessbereich"
+     ],
+     "richtig": 2,
+     "erklaerung": "Die Schwingung ist ein schnelles Signal. Das zeigt nur ein Oszilloskop oder ein Frequenzzähler."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Schwingquarz",
+     "url": "https://de.wikipedia.org/wiki/Schwingquarz"
+    },
+    {
+     "titel": "Wikipedia: Taktsignal",
+     "url": "https://de.wikipedia.org/wiki/Taktsignal"
+    },
+    {
+     "titel": "Wikipedia: Oszilloskop",
+     "url": "https://de.wikipedia.org/wiki/Oszilloskop"
+    }
+   ],
+   "dauer_min": 5,
+   "stufe": 2
+  },
+  {
+   "id": "spule",
+   "nr": 23,
+   "modul": "B",
+   "titel": "Spulen",
+   "ziel": "Du erkennst Spulen und verstehst, warum sie Stromänderungen bremsen.",
+   "erklaerung": "Eine Spule ist ein aufgewickelter Draht, oft um einen Kern aus Ferrit oder Eisen. Fließt Strom hindurch, baut sie ein Magnetfeld auf und speichert darin Energie. Ihre Größe heißt Induktivität und wird in Henry angegeben, meist in Mikrohenry (µH) oder Millihenry (mH). Spulen wehren sich gegen schnelle Stromänderungen – wie ein schweres Schwungrad, das sich nicht sofort anhalten lässt. Gleichstrom lassen sie praktisch durch, schnelle Wechsel bremsen sie. Darum sitzen sie in Filtern gegen Störungen, in Schaltreglern und Schaltnetzteilen. Kleine Ferritperlen auf Leitungen schlucken hochfrequente Störungen. Achtung: Manche bedrahteten Spulen sehen aus wie Widerstände und haben sogar Farbringe. Ein Hinweis ist der Widerstandswert: Eine Spule misst meist fast 0 Ω. Wird der Strom durch eine Spule plötzlich unterbrochen, entsteht eine hohe Spannungsspitze. Deshalb schützt man Relais-Spulen mit einer Diode.",
+   "merksatz": "Spulen sind Schwungräder für Strom – abrupt Stoppen erzeugt Spannungsspitzen.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Schwungrad",
+    "ablauf": "Ein Kreis mit Schalter, Spule und Lampe. Beim Einschalten steigt der Strom langsam an (Balken), beim Ausschalten zeigt ein Blitzsymbol die Spannungsspitze. Ein Knopf fügt die Schutzdiode hinzu – der Blitz verschwindet, der Strom klingt sanft ab."
+   },
+   "quiz": [
+    {
+     "frage": "In welcher Einheit wird die Induktivität angegeben?",
+     "antworten": [
+      "Farad",
+      "Hertz",
+      "Ohm",
+      "Henry"
+     ],
+     "richtig": 3,
+     "erklaerung": "Induktivität wird in Henry angegeben, meist in µH oder mH."
+    },
+    {
+     "frage": "Ein Bauteil mit Farbringen misst fast 0 Ω. Was könnte es sein?",
+     "antworten": [
+      "Ein hochohmiger Widerstand",
+      "Ein Kondensator",
+      "Eine Sicherung im ausgelösten Zustand",
+      "Eine Spule"
+     ],
+     "richtig": 3,
+     "erklaerung": "Bedrahtete Spulen sehen Widerständen ähnlich, haben aber meist nur einen sehr kleinen Widerstand."
+    },
+    {
+     "frage": "Was passiert, wenn der Strom durch eine Spule abrupt abgeschaltet wird?",
+     "antworten": [
+      "Es entsteht eine hohe Spannungsspitze",
+      "Gar nichts",
+      "Die Spule kühlt sofort ab",
+      "Sie wird zum Magneten für immer"
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Magnetfeld bricht zusammen und erzeugt eine Spannungsspitze. Schutzdioden fangen sie ab."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Spule (Elektrotechnik)",
+     "url": "https://de.wikipedia.org/wiki/Spule_(Elektrotechnik)"
+    },
+    {
+     "titel": "Wikipedia: Induktivität",
+     "url": "https://de.wikipedia.org/wiki/Induktivität"
+    },
+    {
+     "titel": "Wikipedia: Ferrit",
+     "url": "https://de.wikipedia.org/wiki/Ferrit"
+    }
+   ],
+   "dauer_min": 5,
+   "stufe": 2
+  },
+  {
+   "id": "trafo",
+   "nr": 24,
+   "modul": "B",
+   "titel": "Transformatoren",
+   "ziel": "Du verstehst, wie ein Trafo Spannung umsetzt und warum seine Netzseite tabu ist.",
+   "erklaerung": "Ein Transformator besteht aus zwei Spulen auf einem gemeinsamen Eisenkern. Wechselspannung an der ersten Spule (Primärseite) erzeugt im Kern ein wechselndes Magnetfeld, das in der zweiten Spule (Sekundärseite) wieder eine Spannung erzeugt. Das Verhältnis der Windungszahlen bestimmt das Verhältnis der Spannungen: Hat die Sekundärseite ein Zehntel der Windungen, kommt ungefähr ein Zehntel der Spannung heraus. Trafos funktionieren nur mit Wechselspannung – an Gleichspannung tut sich nichts. Weil die beiden Seiten nur magnetisch verbunden sind, trennt der Trafo das Gerät vom Netz (galvanische Trennung). In älteren Geräten stecken oft schwere Netztrafos im Netzteil; moderne Schaltnetzteile nutzen kleine Trafos bei hoher Frequenz. Typische Trafo-Fehler sind eine unterbrochene Wicklung oder Windungsschluss (der Trafo brummt und wird heiß). Die Primärseite hängt direkt am Netz: Sie ist in diesem Kurs tabu. Im ausgesteckten Zustand kann man die Wicklungswiderstände messen – die Primärwicklung hat meist einen deutlich höheren Wert als die Sekundärwicklung.",
+   "merksatz": "Windungsverhältnis gleich Spannungsverhältnis – nur bei Wechselspannung.",
+   "interaktiv": {
+    "typ": "regler",
+    "titel": "Windungs-Regler",
+    "ablauf": "Ein gezeichneter Trafo mit Reglern für die Windungszahlen beider Seiten. Die Ausgangsspannung wird angezeigt, die Spulen verändern sich sichtbar. Ein Umschalter AC/DC am Eingang: Bei DC bleibt der Ausgang bei null, mit Erklärung. Die Primärseite ist rot umrandet und mit Warnsymbol versehen."
+   },
+   "quiz": [
+    {
+     "frage": "Ein Trafo hat primär 1000, sekundär 100 Windungen. Am Eingang liegen 120 V Wechselspannung. Was kommt ungefähr heraus?",
+     "antworten": [
+      "1200 V",
+      "12 V",
+      "120 V",
+      "1,2 V"
+     ],
+     "richtig": 1,
+     "erklaerung": "Ein Zehntel der Windungen, also etwa ein Zehntel der Spannung: 12 V."
+    },
+    {
+     "frage": "Was passiert, wenn man einen Trafo mit Gleichspannung betreibt?",
+     "antworten": [
+      "Er liefert Gleichspannung",
+      "Er liefert doppelte Spannung",
+      "Er überträgt nichts; die Wicklung kann überhitzen",
+      "Er wird zum Kondensator"
+     ],
+     "richtig": 2,
+     "erklaerung": "Ohne Wechsel kein wechselndes Magnetfeld, also keine Übertragung. Die Wicklung wirkt nur als Draht und kann überlasten."
+    },
+    {
+     "frage": "Welche Seite eines Netztrafos ist für Laien tabu?",
+     "antworten": [
+      "Die Sekundärseite",
+      "Die Primärseite am Netz",
+      "Keine",
+      "Der Eisenkern"
+     ],
+     "richtig": 1,
+     "erklaerung": "An der Primärseite liegt im Betrieb Netzspannung."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Die Primärseite eines Netztrafos führt im Betrieb 230 V. Nicht unter Spannung messen oder berühren. Widerstandsmessungen nur im ausgesteckten Zustand."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Transformator",
+     "url": "https://de.wikipedia.org/wiki/Transformator"
+    },
+    {
+     "titel": "Wikipedia: Trenntransformator",
+     "url": "https://de.wikipedia.org/wiki/Trenntransformator"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  },
+  {
+   "id": "sicherung",
+   "nr": 25,
+   "modul": "B",
+   "titel": "Sicherungen",
+   "ziel": "Du kannst Sicherungen lesen, prüfen und weißt, warum man sie nie überbrückt.",
+   "erklaerung": "Eine Sicherung ist eine absichtliche Schwachstelle: Fließt zu viel Strom, schmilzt ein dünner Draht und unterbricht den Kreis, bevor Kabel oder Bauteile in Brand geraten. In Geräten sitzen oft kleine Glas- oder Keramikröhrchen (Feinsicherungen), häufig im Format 5 × 20 mm. Auf der Kappe steht, was sie kann, zum Beispiel T500mA 250V: T heißt träge (hält kurze Einschaltspitzen aus), F heißt flink, 500 mA ist der Nennstrom, 250 V die zulässige Spannung. Es gibt außerdem Temperatursicherungen, die bei Überhitzung auslösen, und rückstellende Sicherungen, die nach dem Abkühlen wieder leiten. Prüfen: im ausgesteckten Gerät ausbauen und mit der Durchgangsprüfung messen. Ist der Draht nur durchgeschmolzen, war es oft eine kurze Überlast; ist das Glas innen schwarz verrußt, gab es meist einen harten Kurzschluss. Wichtig: Eine Sicherung ist fast immer ein Zeichen, nicht die Ursache. Brennt die neue gleich wieder durch, steckt ein anderer Fehler dahinter. Nie eine stärkere Sicherung einsetzen und nie überbrücken.",
+   "merksatz": "Gleicher Wert, gleiche Art – nie stärker, nie überbrücken.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Sicherungs-Detektiv",
+    "ablauf": "Gezeichnete Sicherungen: intakt, Draht durchgeschmolzen, innen schwarz verrußt. Spieler beurteilt und wählt die wahrscheinliche Ursache. Zweite Runde: Kappen-Aufdrucke lesen (T, F, mA, V) und aus vier Ersatzsicherungen die richtige wählen."
+   },
+   "quiz": [
+    {
+     "frage": "Was bedeutet das T in T1A auf einer Feinsicherung?",
+     "antworten": [
+      "Temperatur",
+      "Transformator",
+      "Test",
+      "Träge"
+     ],
+     "richtig": 3,
+     "erklaerung": "T steht für träge: Sie hält kurze Einschaltströme aus, bevor sie auslöst."
+    },
+    {
+     "frage": "Die neue Sicherung brennt sofort wieder durch. Was tust du?",
+     "antworten": [
+      "Eine stärkere einsetzen",
+      "Aufhören und die eigentliche Ursache suchen lassen",
+      "Überbrücken",
+      "Zwei Sicherungen parallel einsetzen"
+     ],
+     "richtig": 1,
+     "erklaerung": "Dann gibt es einen echten Fehler, oft auf der Netzseite. Das gehört in die Fachwerkstatt."
+    },
+    {
+     "frage": "Eine Glassicherung ist innen schwarz verrußt. Was deutet das an?",
+     "antworten": [
+      "Normale Alterung",
+      "Einen harten Kurzschluss",
+      "Zu wenig Strom",
+      "Feuchtigkeit"
+     ],
+     "richtig": 1,
+     "erklaerung": "Ein schlagartiges Durchbrennen mit Ruß weist auf einen sehr hohen Strom hin, also meist einen Kurzschluss."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Netzsicherungen sitzen auf der Netzseite. Nur im ausgesteckten Gerät tauschen. Löst sie erneut aus, liegt ein Fehler auf der Netzseite nahe – dann Fachwerkstatt."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Schmelzsicherung",
+     "url": "https://de.wikipedia.org/wiki/Schmelzsicherung"
+    },
+    {
+     "titel": "Wikipedia (engl.): Fuse (electrical)",
+     "url": "https://en.wikipedia.org/wiki/Fuse_(electrical)"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "relais",
+   "nr": 26,
+   "modul": "B",
+   "titel": "Relais",
+   "ziel": "Du verstehst den Aufbau eines Relais, liest seine Anschlüsse und kennst typische Fehler.",
+   "erklaerung": "Ein Relais ist ein Schalter, den ein Elektromagnet bewegt. Fließt Strom durch die Spule, zieht sie einen Anker an, und die Kontakte springen um – oft hört man ein Klicken. So kann ein kleiner Steuerstrom einen großen Laststrom schalten, und beide Kreise bleiben getrennt. Die Kontakte heißen meist COM (gemeinsamer Anschluss), NO (Schließer, im Ruhezustand offen) und NC (Öffner, im Ruhezustand geschlossen). Parallel zur Spule sitzt fast immer eine Schutzdiode. Relais findet man zum Beispiel in Verstärkern, wo sie die Lautsprecher erst kurz nach dem Einschalten zuschalten, damit es nicht knallt. Typische Alterungsfehler: oxidierte oder abgebrannte Kontakte, die Knistern oder Aussetzer verursachen, oder eine unterbrochene Spule. Im ausgesteckten Zustand misst man den Spulenwiderstand und prüft mit der Durchgangsprüfung, ob COM und NC im Ruhezustand verbunden sind.",
+   "merksatz": "Spule zieht, Kontakt springt – COM, NO, NC.",
+   "interaktiv": {
+    "typ": "schaltplan-puzzle",
+    "titel": "Klick-Simulator",
+    "ablauf": "Ein durchsichtig gezeichnetes Relais. Antippen der Spule lässt den Anker umklappen (Drehung), eine Lampe am NO-Kontakt geht an, eine am NC-Kontakt aus. Dann Puzzle: Lampe so anschließen, dass sie im Ruhezustand leuchtet. Fehler-Runde: Kontakt oxidiert, Lampe flackert."
+   },
+   "quiz": [
+    {
+     "frage": "Was bedeutet NO an einem Relais?",
+     "antworten": [
+      "Kein Anschluss",
+      "Schließer – im Ruhezustand offen",
+      "Öffner – im Ruhezustand geschlossen",
+      "Nur Ausgang"
+     ],
+     "richtig": 1,
+     "erklaerung": "NO steht für normally open: offen, bis die Spule anzieht."
+    },
+    {
+     "frage": "Ein Verstärker knistert oder ein Kanal fällt manchmal aus. Was ist ein häufiger Verdächtiger?",
+     "antworten": [
+      "Das Netzkabel ist zu lang",
+      "Der Quarz",
+      "Die Farbe des Gehäuses",
+      "Oxidierte Kontakte im Lautsprecher-Relais"
+     ],
+     "richtig": 3,
+     "erklaerung": "Oxidierte Relaiskontakte sind ein häufiger Alterungsfehler in Verstärkern."
+    },
+    {
+     "frage": "Wozu dient die Diode parallel zur Relais-Spule?",
+     "antworten": [
+      "Sie lässt das Relais leuchten",
+      "Sie fängt die Spannungsspitze beim Abschalten ab",
+      "Sie verdoppelt den Strom",
+      "Sie macht das Relais leiser"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die Spule erzeugt beim Abschalten eine Spannungsspitze. Die Schutzdiode schützt den steuernden Transistor."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Relais schalten manchmal Netzspannung. Kontakte nie im eingesteckten Gerät berühren oder prüfen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Relais",
+     "url": "https://de.wikipedia.org/wiki/Relais"
+    },
+    {
+     "titel": "Wikipedia: Schutzdiode",
+     "url": "https://de.wikipedia.org/wiki/Schutzdiode"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  },
+  {
+   "id": "schalter-taster-poti",
+   "nr": 27,
+   "modul": "B",
+   "titel": "Schalter, Taster, Leitgummi und Potis",
+   "ziel": "Du kennst die Bedienteile eines Geräts, ihre typischen Alterungsfehler und einfache Abhilfen.",
+   "erklaerung": "Ein Schalter bleibt in seiner Stellung, ein Taster springt nach dem Loslassen zurück. In vielen Geräten – Fernbedienungen, Tastaturen, Musikinstrumenten, Taschenrechnern – sitzen Gummitasten: Unter jeder Taste klebt eine kleine leitende Pille aus Kohlenstoff, die beim Drücken zwei Kontaktflächen auf der Platine verbindet. Mit den Jahren lagert sich Schmutz ab oder die Pille verliert ihre Leitfähigkeit; dann muss man immer fester drücken. Häufig hilft eine Reinigung von Pille und Kontaktflächen mit Isopropanol. Für abgenutzte Pillen gibt es leitfähige Reparatur-Pads oder Leitlack. Potis (Dreh- und Schieberegler) haben eine Kohlebahn mit Schleifer; Staub und Abrieb verursachen Kratzen oder Aussetzer. Mehrfaches Hin- und Herdrehen hilft manchmal schon, sonst ein für Potis geeigneter Kontaktreiniger – sparsam, weil manche Sprays Kunststoffe angreifen und Schmiermittel auswaschen. Mechanische Taster, die nicht mehr schalten, tauscht man am besten gegen baugleiche aus.",
+   "merksatz": "Schmutz ist der häufigste Feind von Tasten und Potis – reinigen kommt vor tauschen.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Taste zerlegen",
+    "ablauf": "Eine Explosionsgrafik einer Gummitaste: Tastenkappe, Gummimatte mit leitender Pille, Platine mit Kontaktfläche. Der Spieler tippt die Schichten an, sie fahren auseinander (transform). Danach Symptom-Karten (Taste reagiert nur bei starkem Druck, Regler kratzt, Taste prellt) mit Auswahl der passenden Abhilfe."
+   },
+   "quiz": [
+    {
+     "frage": "Was ist der Unterschied zwischen Schalter und Taster?",
+     "antworten": [
+      "Keiner",
+      "Ein Taster ist immer größer",
+      "Ein Schalter funktioniert nur mit Wechselstrom",
+      "Ein Taster springt zurück, ein Schalter bleibt in seiner Stellung"
+     ],
+     "richtig": 3,
+     "erklaerung": "Ein Taster schließt nur, solange man drückt. Ein Schalter rastet ein."
+    },
+    {
+     "frage": "Eine Gummitaste reagiert nur noch bei sehr festem Druck. Was ist der erste sinnvolle Schritt?",
+     "antworten": [
+      "Die Platine tauschen",
+      "Pille und Kontaktfläche mit Isopropanol reinigen",
+      "Öl auf die Kontakte geben",
+      "Die Taste festkleben"
+     ],
+     "richtig": 1,
+     "erklaerung": "Meist ist es Schmutz oder ein Belag. Reinigen hilft oft; danach kommen Reparatur-Pads in Frage."
+    },
+    {
+     "frage": "Warum sollte man Kontaktspray an Potis sparsam einsetzen?",
+     "antworten": [
+      "Weil es teuer ist",
+      "Weil es den Wert verdoppelt",
+      "Weil es Strom erzeugt",
+      "Weil manche Sprays Kunststoffe angreifen und Schmierfett auswaschen"
+     ],
+     "richtig": 3,
+     "erklaerung": "Zu viel oder das falsche Spray kann mehr schaden als nützen. Ein für Potis geeignetes Mittel wählen."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Reinigungsmittel nur im ausgesteckten Gerät und bei guter Lüftung verwenden; Isopropanol ist leicht entzündlich. Vor dem Einschalten vollständig trocknen lassen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Leitgummi",
+     "url": "https://de.wikipedia.org/wiki/Leitgummi"
+    },
+    {
+     "titel": "Wikipedia: Potentiometer",
+     "url": "https://de.wikipedia.org/wiki/Potentiometer"
+    },
+    {
+     "titel": "Wikipedia: 2-Propanol",
+     "url": "https://de.wikipedia.org/wiki/2-Propanol"
+    },
+    {
+     "titel": "Wikipedia (engl.): Membrane keyboard",
+     "url": "https://en.wikipedia.org/wiki/Membrane_keyboard"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "schaltplan-lesen",
+   "nr": 28,
+   "modul": "C",
+   "titel": "Schaltpläne lesen",
+   "ziel": "Du erkennst die wichtigsten Schaltzeichen und kannst einer Verbindung im Plan folgen.",
+   "erklaerung": "Ein Schaltplan ist die Landkarte einer Schaltung. Er zeigt nicht, wo Teile auf der Platine liegen, sondern wie sie verbunden sind. Jedes Bauteil hat ein Symbol und ein Kürzel mit Nummer, das auch auf der Platine aufgedruckt ist, zum Beispiel R12 oder C5. Üblich sind R für Widerstände, C für Kondensatoren, L für Spulen, D für Dioden, T oder Q für Transistoren, IC oder U für Chips, F für Sicherungen, K für Relais; Quarze tragen oft X, Y oder Q, Steckverbinder J, X oder CN – je nach Norm und Hersteller unterscheiden sich die Kürzel. Auch die Symbole gibt es in zwei Stilen: In europäischen Plänen ist ein Widerstand ein Rechteck, in amerikanischen eine Zickzacklinie. Linien sind Leitungen. Ein dicker Punkt bedeutet eine Verbindung, Linien, die sich ohne Punkt kreuzen, sind in den meisten Plänen nicht verbunden. Leitungen mit gleichem Namen (zum Beispiel +5V oder GND) sind miteinander verbunden, auch wenn keine Linie dazwischen gezeichnet ist. Signale laufen in vielen Plänen von links (Eingang) nach rechts (Ausgang).",
+   "merksatz": "Punkt heißt verbunden, gleicher Name heißt verbunden – das Kürzel findest du auf der Platine wieder.",
+   "interaktiv": {
+    "typ": "schaltplan-puzzle",
+    "titel": "Symbol-Memory und Leitungsjagd",
+    "ablauf": "Runde 1: Memory mit Paaren aus Symbol und gezeichnetem Bauteil (Widerstand in beiden Stilen, Elko, Diode, LED, Transistor, Masse, Sicherung, Relais). Runde 2: Ein kleiner Plan; der Spieler tippt einen Pin an und soll alle Punkte antippen, die damit verbunden sind – inklusive einer Verbindung über ein gleichnamiges Netz. Runde 3: Kürzel R7 im Plan finden und dann auf einer gezeichneten Platine."
+   },
+   "quiz": [
+    {
+     "frage": "Zwei Linien kreuzen sich im Plan ohne Punkt. Sind sie verbunden?",
+     "antworten": [
+      "Ja, immer",
+      "Nur bei Masse",
+      "In den meisten Plänen nein",
+      "Nur, wenn sie rot sind"
+     ],
+     "richtig": 2,
+     "erklaerung": "Eine Verbindung wird mit einem Punkt markiert. Kreuzungen ohne Punkt sind in den meisten Plänen keine Verbindung."
+    },
+    {
+     "frage": "Was bedeutet das Kürzel C12?",
+     "antworten": [
+      "Kondensator Nummer 12",
+      "Chip Nummer 12",
+      "12 Volt",
+      "Steckverbinder 12"
+     ],
+     "richtig": 0,
+     "erklaerung": "C steht für Kondensator (englisch capacitor), die Zahl nummeriert die Bauteile durch."
+    },
+    {
+     "frage": "Zwei Leitungen tragen im Plan beide die Beschriftung +5V, aber keine Linie verbindet sie. Was gilt?",
+     "antworten": [
+      "Sie sind getrennt",
+      "Eine davon ist falsch",
+      "Das ist nur ein Hinweis auf die Farbe",
+      "Sie sind miteinander verbunden"
+     ],
+     "richtig": 3,
+     "erklaerung": "Gleiche Netznamen bedeuten eine Verbindung. So bleiben große Pläne übersichtlich."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Schaltplan",
+     "url": "https://de.wikipedia.org/wiki/Schaltplan"
+    },
+    {
+     "titel": "Wikipedia: Schaltzeichen",
+     "url": "https://de.wikipedia.org/wiki/Schaltzeichen"
+    },
+    {
+     "titel": "Wikipedia (engl.): Reference designator",
+     "url": "https://en.wikipedia.org/wiki/Reference_designator"
+    },
+    {
+     "titel": "Wikipedia (engl.): Electronic symbol",
+     "url": "https://en.wikipedia.org/wiki/Electronic_symbol"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 2
+  },
+  {
+   "id": "serviceunterlagen-datenblatt",
+   "nr": 29,
+   "modul": "C",
+   "titel": "Serviceunterlagen und Datenblätter",
+   "ziel": "Du weißt, welche Unterlagen bei einer Reparatur helfen und was du darin findest.",
+   "erklaerung": "Profis reparieren selten ohne Unterlagen. Für viele Geräte gab es eine Serviceanleitung (Service-Manual) für Werkstätten. Darin stehen meist: ein Blockschaltbild, das die großen Funktionsgruppen zeigt (Netzteil, Prozessor, Tonteil, Anzeige, Tasten), die Schaltpläne, Bestückungspläne der Platinen, eine Ersatzteilliste mit Teilenummern, die Zerlegung Schritt für Schritt und manchmal ein eingebauter Testmodus. Für einzelne Bauteile gibt es Datenblätter vom Hersteller. Darin findest du die Anschlussbelegung (Pinout), die Grenzwerte (Absolute Maximum Ratings – was das Teil gerade noch aushält), typische Werte und eine Beispielschaltung. Unterlagen findet man beim Hersteller-Service, in Archiven von Bastler- und Reparaturgemeinschaften oder über den Bauteilaufdruck. Achte darauf, Unterlagen aus seriösen Quellen zu nutzen, und gib urheberrechtlich geschützte Anleitungen nicht einfach weiter. Fehlt ein Plan, hilft das Blockdenken trotzdem: Welche Gruppe ist für das Symptom zuständig?",
+   "merksatz": "Erst das Blockschaltbild, dann der Plan, dann das Datenblatt.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Datenblatt-Schnitzeljagd",
+    "ablauf": "Ein fiktives, vereinfacht gezeichnetes Datenblatt eines Spannungsreglers (eigener Inhalt). Der Spieler soll darin finden: maximale Eingangsspannung, welcher Pin der Ausgang ist, welche Kondensatoren die Beispielschaltung vorsieht. Zweiter Teil: Ein Blockschaltbild eines Geräts; Symptome (kein Ton, Display dunkel, Tasten tot) dem zuständigen Block zuordnen."
+   },
+   "quiz": [
+    {
+     "frage": "Was zeigt ein Blockschaltbild?",
+     "antworten": [
+      "Die großen Funktionsgruppen und wie sie zusammenhängen",
+      "Jeden einzelnen Widerstand",
+      "Nur die Schrauben",
+      "Die Preise der Teile"
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Blockschaltbild ist die Übersichtskarte. Es hilft, das Symptom einer Gruppe zuzuordnen."
+    },
+    {
+     "frage": "Wo findest du die Anschlussbelegung eines Chips?",
+     "antworten": [
+      "Auf der Gehäuseunterseite des Geräts",
+      "Im Farbcode",
+      "Auf der Verpackung des Geräts",
+      "Im Datenblatt"
+     ],
+     "richtig": 3,
+     "erklaerung": "Das Datenblatt des Bauteils enthält das Pinout."
+    },
+    {
+     "frage": "Was bedeutet Absolute Maximum Ratings im Datenblatt?",
+     "antworten": [
+      "Die empfohlenen Betriebswerte",
+      "Grenzwerte, die nie überschritten werden dürfen",
+      "Die Bewertung durch Kunden",
+      "Die Lieferzeit"
+     ],
+     "richtig": 1,
+     "erklaerung": "Werden diese Grenzwerte überschritten, kann das Bauteil dauerhaft Schaden nehmen."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Blockschaltbild",
+     "url": "https://de.wikipedia.org/wiki/Blockschaltbild"
+    },
+    {
+     "titel": "Wikipedia: Datenblatt",
+     "url": "https://de.wikipedia.org/wiki/Datenblatt"
+    },
+    {
+     "titel": "Wikipedia (engl.): Factory service manual",
+     "url": "https://en.wikipedia.org/wiki/Factory_service_manual"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  },
+  {
+   "id": "multimeter-kennenlernen",
+   "nr": 30,
+   "modul": "C",
+   "titel": "Das Multimeter kennenlernen",
+   "ziel": "Du kennst Buchsen, Drehschalter und Anzeige eines Multimeters und wählst die richtige Einstellung.",
+   "erklaerung": "Das Multimeter ist das wichtigste Werkzeug beim Reparieren. Es hat meist drei oder vier Buchsen: COM für die schwarze Messleitung (immer), eine Buchse für Volt, Ohm und Diodentest für die rote Leitung, und eine oder zwei extra Buchsen für Strom (mA und 10 A). Der Drehschalter wählt die Messart: V mit gerader Linie für Gleichspannung, V mit Wellenlinie für Wechselspannung, Ω für Widerstand, ein Lautsprecher-Symbol für die Durchgangsprüfung, ein Diodensymbol für den Diodentest und A für Strom. Geräte mit automatischer Bereichswahl (Auto-Range) suchen den Messbereich selbst; bei anderen wählt man einen Bereich, der über dem erwarteten Wert liegt. OL in der Anzeige bedeutet: außerhalb des Bereichs oder kein Durchgang. Gute Geräte haben abgesicherte Strombuchsen und eine Angabe der Messkategorie (CAT II, CAT III …), die sagt, an welchen Stromkreisen das Gerät sicher eingesetzt werden darf. Messleitungen mit beschädigter Isolierung gehören sofort ausgetauscht.",
+   "merksatz": "Schwarz in COM, Rot nach Messart – und vor jeder Messung den Drehschalter prüfen.",
+   "interaktiv": {
+    "typ": "messgeraet-simulator",
+    "titel": "Multimeter-Cockpit",
+    "ablauf": "Ein gezeichnetes Multimeter mit drehbarem Schalter und steckbaren Leitungen. Aufgaben: Batterie messen, Widerstand messen, Durchgang prüfen, Strom messen. Für jede Aufgabe müssen Drehschalter und Buchsen stimmen; falsche Kombinationen (zum Beispiel rote Leitung in der A-Buchse bei Spannungsmessung) lösen eine erklärende Warnung aus. Anzeige zeigt realistische Werte und OL."
+   },
+   "quiz": [
+    {
+     "frage": "In welche Buchse gehört die schwarze Messleitung?",
+     "antworten": [
+      "10 A",
+      "COM",
+      "mA",
+      "VΩ"
+     ],
+     "richtig": 1,
+     "erklaerung": "Schwarz steckt immer in COM, dem gemeinsamen Bezugsanschluss."
+    },
+    {
+     "frage": "Was bedeutet OL in der Anzeige?",
+     "antworten": [
+      "Außerhalb des Messbereichs oder kein Durchgang",
+      "Alles in Ordnung",
+      "Batterie leer",
+      "Gerät überhitzt"
+     ],
+     "richtig": 0,
+     "erklaerung": "OL steht für Overload (Überlauf): Der Wert ist zu groß für den Bereich – bei Widerstand und Durchgang heißt das meist, dass der Weg offen ist."
+    },
+    {
+     "frage": "Was sagt die Angabe CAT III auf einem Multimeter?",
+     "antworten": [
+      "Die Batteriegröße",
+      "Für welche Art Stromkreise das Gerät sicher ausgelegt ist",
+      "Die Anzahl der Buchsen",
+      "Das Baujahr"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die Messkategorie beschreibt, welchen Überspannungen das Gerät standhält. Für die Übungen in diesem Kurs reicht Kleinspannung, ein ordentliches Gerät ist trotzdem sicherer."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Messleitungen mit Rissen oder blanken Stellen nicht mehr benutzen. Vor jeder Messung Drehschalter und Buchsen kontrollieren."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Multimeter",
+     "url": "https://de.wikipedia.org/wiki/Multimeter"
+    },
+    {
+     "titel": "Wikipedia: Digitalmultimeter",
+     "url": "https://de.wikipedia.org/wiki/Digitalmultimeter"
+    },
+    {
+     "titel": "Wikipedia: Messkategorie",
+     "url": "https://de.wikipedia.org/wiki/Messkategorie"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 1
+  },
+  {
+   "id": "spannung-messen",
+   "nr": 31,
+   "modul": "C",
+   "titel": "Spannung messen",
+   "ziel": "Du misst Gleichspannung richtig und deutest das Ergebnis.",
+   "erklaerung": "Spannung misst man parallel: Die beiden Messspitzen kommen an die zwei Punkte, zwischen denen die Spannung herrscht – der Kreis bleibt dabei ganz. Für Gleichspannung den Drehschalter auf V mit gerader Linie stellen, Schwarz an Minus oder Masse, Rot an den Messpunkt. Zeigt die Anzeige ein Minuszeichen, sind die Spitzen vertauscht – kein Problem, nur ein Hinweis. Ohne Auto-Range einen Bereich über dem erwarteten Wert wählen. Zum Üben eignen sich Batterien: Eine frische Alkali-Mignonzelle zeigt etwa 1,5 bis 1,6 V, ein frischer 9-V-Block etwas über 9 V. Wichtig: Eine alte Batterie kann ohne Last noch gut aussehen und unter Last einbrechen – messen unter Last verrät mehr. In Geräten misst man Spannungen gegen Masse, um zu sehen, ob eine Versorgung ankommt. Das tun wir nur bei Geräten, die von außen mit Kleinspannung versorgt werden, etwa über ein Steckernetzteil oder Batterien – nie im Inneren von Geräten mit eingebautem Netzteil.",
+   "merksatz": "Spannung parallel messen – Schwarz an Masse, Rot an den Punkt.",
+   "interaktiv": {
+    "typ": "messgeraet-simulator",
+    "titel": "Batterie-Labor",
+    "ablauf": "Virtuelle Batterien (frisch, halb leer, leer) und eine Taschenlampen-Schaltung. Der Spieler misst ohne und mit Last (Schalter an der Lampe). Die halb leere Batterie zeigt ohne Last fast normal, unter Last deutlich weniger. Zweite Runde: gezeichnete Platine mit Steckernetzteil, Messpunkte vor und hinter dem Spannungsregler; Spieler findet, wo die Versorgung fehlt."
+   },
+   "quiz": [
+    {
+     "frage": "Wie schließt man das Messgerät zum Spannungsmessen an?",
+     "antworten": [
+      "In Reihe, Kreis auftrennen",
+      "Nur an einen Punkt",
+      "Über die 10-A-Buchse",
+      "Parallel an zwei Punkte"
+     ],
+     "richtig": 3,
+     "erklaerung": "Spannung herrscht zwischen zwei Punkten – das Messgerät wird parallel angelegt."
+    },
+    {
+     "frage": "Die Anzeige zeigt −8,9 V. Was bedeutet das?",
+     "antworten": [
+      "Die Batterie ist kaputt",
+      "Es ist Wechselspannung",
+      "Die Messspitzen sind vertauscht",
+      "Das Messgerät ist defekt"
+     ],
+     "richtig": 2,
+     "erklaerung": "Das Minus zeigt nur die umgekehrte Polung der Messspitzen an. Der Betrag ist 8,9 V."
+    },
+    {
+     "frage": "Eine alte Batterie zeigt ohne Last 1,4 V, mit eingeschalteter Lampe nur noch 0,9 V. Was folgt daraus?",
+     "antworten": [
+      "Die Batterie ist schwach und bricht unter Last ein",
+      "Die Batterie ist in Ordnung",
+      "Die Lampe ist kaputt",
+      "Das Messgerät ist falsch eingestellt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Unter Last zeigt sich der wahre Zustand. Eine schwache Batterie bricht stark ein."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Nur an Batterien und an Geräten mit externer Kleinspannungsversorgung messen. Keine Spannungsmessungen in Geräten mit eingebautem Netzteil oder an der Steckdose."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Spannungsmessgerät",
+     "url": "https://de.wikipedia.org/wiki/Spannungsmessgerät"
+    },
+    {
+     "titel": "Wikipedia: Ausgangswiderstand",
+     "url": "https://de.wikipedia.org/wiki/Ausgangswiderstand"
+    },
+    {
+     "titel": "Wikipedia: Multimeter",
+     "url": "https://de.wikipedia.org/wiki/Multimeter"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "widerstand-durchgang-diodentest",
+   "nr": 32,
+   "modul": "C",
+   "titel": "Widerstand, Durchgang und Diodentest",
+   "ziel": "Du prüfst Bauteile und Verbindungen im stromlosen Gerät und deutest die Ergebnisse.",
+   "erklaerung": "Diese drei Messarten sind das tägliche Brot beim Reparieren – und sie funktionieren nur im stromlosen Zustand. Das Messgerät schickt selbst einen kleinen Messstrom durch das Bauteil; liegt zusätzlich eine Spannung an, stimmt der Wert nicht, und das Messgerät kann Schaden nehmen. Widerstand messen: Drehschalter auf Ω, Spitzen an beide Enden. Eingelötete Bauteile zeigen oft weniger als aufgedruckt, weil andere Teile parallel liegen; für einen genauen Wert ein Bein auslöten. Fasse bei großen Widerständen die Metallspitzen nicht mit beiden Händen an, sonst misst du dich selbst mit. Durchgangsprüfung: Das Gerät piept, wenn der Widerstand sehr klein ist – ideal, um Kabelbrüche, gerissene Leiterbahnen, Schalter und Sicherungen zu prüfen. Wo genau die Piep-Schwelle liegt, ist je nach Gerät verschieden. Diodentest: Das Gerät zeigt die Durchlassspannung, bei Siliziumdioden etwa 500 bis 700 mV, in Sperrrichtung OL. Elkos laden sich beim Messen auf, deshalb kriecht der Wert dort langsam nach oben – das ist normal.",
+   "merksatz": "Ohm, Piepser und Diodentest nur ohne Strom im Gerät.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Durchgangs-Detektiv",
+    "ablauf": "Eine gezeichnete Platine mit einem Flachbandkabel und mehreren Leiterbahnen. Eine Bahn ist unsichtbar unterbrochen. Der Spieler setzt die virtuellen Messspitzen an zwei Punkte; bei Durchgang ertönt ein kurzer Ton und die Bahn leuchtet. Ziel: die Unterbrechung mit möglichst wenigen Messungen eingrenzen (Halbierungsmethode). Danach eine Runde mit einem eingelöteten Widerstand, der wegen Parallelpfaden falsch misst."
+   },
+   "quiz": [
+    {
+     "frage": "Warum misst man Widerstände nur im stromlosen Gerät?",
+     "antworten": [
+      "Weil es schneller geht",
+      "Weil das Gerät sonst piept",
+      "Das ist egal",
+      "Weil eine anliegende Spannung den Wert verfälscht und das Messgerät schaden kann"
+     ],
+     "richtig": 3,
+     "erklaerung": "Das Messgerät arbeitet mit eigenem Messstrom. Fremde Spannung verfälscht die Messung und kann das Gerät beschädigen."
+    },
+    {
+     "frage": "Wofür ist die Durchgangsprüfung besonders gut?",
+     "antworten": [
+      "Um Batteriespannung zu messen",
+      "Um Kapazitäten zu messen",
+      "Um Frequenzen zu messen",
+      "Um Kabelbrüche, Leiterbahnen und Sicherungen zu prüfen"
+     ],
+     "richtig": 3,
+     "erklaerung": "Piept es, ist die Verbindung da. Bleibt es still, ist der Weg unterbrochen."
+    },
+    {
+     "frage": "Beim Messen eines Elkos steigt der Ohm-Wert langsam an. Was bedeutet das?",
+     "antworten": [
+      "Der Elko ist kaputt",
+      "Der Elko lädt sich durch den Messstrom auf – das ist normal",
+      "Das Messgerät ist defekt",
+      "Es liegt Netzspannung an"
+     ],
+     "richtig": 1,
+     "erklaerung": "Ein Kondensator lädt sich über den Messstrom auf, der Widerstandswert kriecht dabei nach oben."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Vor jeder Ohm- oder Durchgangsmessung das Gerät ausstecken bzw. Batterien entnehmen. Netzteil-Elkos nicht anfassen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Widerstandsmessgerät",
+     "url": "https://de.wikipedia.org/wiki/Widerstandsmessgerät"
+    },
+    {
+     "titel": "Wikipedia: Durchgangsprüfer",
+     "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"
+    },
+    {
+     "titel": "Wikipedia: Diode",
+     "url": "https://de.wikipedia.org/wiki/Diode"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 1
+  },
+  {
+   "id": "strom-messen",
+   "nr": 33,
+   "modul": "C",
+   "titel": "Strom messen – und der häufigste Messfehler",
+   "ziel": "Du misst Strom richtig in Reihe und vermeidest den Fehler, der Messgeräte zerstört.",
+   "erklaerung": "Strom misst man in Reihe: Der Kreis wird an einer Stelle aufgetrennt, und das Messgerät wird in die Lücke gesetzt, sodass der ganze Strom hindurchfließt. Dafür kommt die rote Leitung in die Strombuchse (mA oder 10 A), der Drehschalter auf A. Bei unbekanntem Strom mit dem größten Bereich beginnen. Im Strommodus ist das Messgerät innen fast ein Kurzschluss. Genau daraus entsteht der häufigste Fehler: Wer danach vergisst, die rote Leitung zurück in die Volt-Buchse zu stecken, und an eine Batterie hält, schließt sie kurz. Im besten Fall löst die Sicherung im Messgerät aus, im schlechtesten wird es beschädigt. Deshalb: Nach jeder Strommessung sofort umstecken. Zum Üben eignet sich eine Batterie-Schaltung mit LED und Vorwiderstand; erwartet sind einige Milliampere. Profis messen Strom oft gar nicht direkt: Sie messen die Spannung an einem bekannten Widerstand im Kreis und rechnen mit dem Ohmschen Gesetz – das ist schneller und sicherer.",
+   "merksatz": "Strom in Reihe messen – danach sofort zurück in die Volt-Buchse.",
+   "interaktiv": {
+    "typ": "messgeraet-simulator",
+    "titel": "Lücke im Kreis",
+    "ablauf": "Eine LED-Schaltung mit 9-V-Batterie. Der Spieler trennt den Kreis per Tippen an einem Draht auf und setzt das Messgerät in die Lücke. Mit richtiger Buchse und Einstellung zeigt es den Strom. Fehlermodus: Wird das Gerät im Strommodus parallel an die Batterie gehalten, zeigt eine Animation die durchbrennende Sicherung im Messgerät (nur Deckkraft und Skalierung). Bonus: Strom über die Spannung am Vorwiderstand berechnen."
+   },
+   "quiz": [
+    {
+     "frage": "Wie schließt man ein Messgerät zum Strommessen an?",
+     "antworten": [
+      "Parallel zur Batterie",
+      "Nur an Masse",
+      "Gar nicht, das geht nicht",
+      "In Reihe, in eine Lücke im Kreis"
+     ],
+     "richtig": 3,
+     "erklaerung": "Der ganze Strom muss durch das Messgerät fließen, deshalb kommt es in Reihe."
+    },
+    {
+     "frage": "Was passiert, wenn das Messgerät im Strommodus direkt an eine Batterie gehalten wird?",
+     "antworten": [
+      "Es zeigt die Spannung",
+      "Nichts",
+      "Die Batterie lädt sich auf",
+      "Es schließt die Batterie kurz, die Sicherung im Messgerät löst aus oder es wird beschädigt"
+     ],
+     "richtig": 3,
+     "erklaerung": "Im Strommodus hat das Messgerät fast keinen Widerstand – parallel angelegt ist das ein Kurzschluss."
+    },
+    {
+     "frage": "An einem 100-Ω-Widerstand im Kreis misst du 0,5 V. Wie groß ist der Strom?",
+     "antworten": [
+      "5 mA",
+      "0,5 mA",
+      "50 mA",
+      "200 mA"
+     ],
+     "richtig": 0,
+     "erklaerung": "I = U ÷ R = 0,5 ÷ 100 = 0,005 A = 5 mA – ganz ohne den Kreis aufzutrennen."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Strom nur in Batterie- und Kleinspannungsschaltungen messen. Nach der Messung die rote Leitung sofort zurück in die Volt-Buchse stecken."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Strommessgerät",
+     "url": "https://de.wikipedia.org/wiki/Strommessgerät"
+    },
+    {
+     "titel": "Wikipedia: Ohmsches Gesetz",
+     "url": "https://de.wikipedia.org/wiki/Ohmsches_Gesetz"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  },
+  {
+   "id": "esd-schutz",
+   "nr": 34,
+   "modul": "D",
+   "titel": "ESD-Schutz – statische Ladung",
+   "ziel": "Du weißt, warum statische Entladung Bauteile zerstören kann, und schützt deinen Arbeitsplatz davor.",
+   "erklaerung": "Wenn du über einen Teppich läufst oder einen Pullover ausziehst, lädt sich dein Körper elektrisch auf. Berührst du dann etwas, entlädt sich das – manchmal mit spürbarem Funken. Viele Entladungen spürt man erst ab einigen tausend Volt, empfindliche Chips und Transistoren können aber schon bei deutlich weniger Schaden nehmen. Gemein: Der Schaden zeigt sich manchmal nicht sofort, sondern das Bauteil fällt später aus. Profis arbeiten deshalb ESD-geschützt (ESD steht für elektrostatische Entladung). Die wichtigsten Maßnahmen: ein Antistatik-Armband, das über einen eingebauten Widerstand von etwa einem Megaohm mit einer ESD-Matte oder einem passenden Erdungspunkt verbunden ist; Platinen an den Kanten anfassen, nicht an Bauteilen oder Kontakten; Bauteile und Platinen in Antistatik-Beuteln aufbewahren; keine Kunststofftüten, Wollpullover oder Teppich am Arbeitsplatz. Ohne Ausrüstung hilft zumindest, sich vor dem Anfassen an einem blanken, geerdeten Metallteil zu entladen.",
+   "merksatz": "Erst entladen, dann anfassen – Platinen an den Kanten halten.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Funken-Jagd am Arbeitsplatz",
+    "ablauf": "Eine gezeichnete Werkbank-Szene. Der Spieler findet und tippt Risiken an: Teppich, Wollpullover, Plastiktüte mit Platine, Finger auf den Chip-Beinchen, fehlendes Armband. Jedes Antippen tauscht das Risiko gegen die sichere Variante (ESD-Matte, Baumwolle, Antistatik-Beutel, Griff an der Kante, Armband). Fortschrittsbalken bis zum sicheren Arbeitsplatz."
+   },
+   "quiz": [
+    {
+     "frage": "Warum ist in einem Antistatik-Armband ein Widerstand von etwa einem Megaohm eingebaut?",
+     "antworten": [
+      "Damit es schneller entlädt",
+      "Als Schmuck",
+      "Damit es leuchtet",
+      "Damit sich Ladung sanft ableitet und die Verbindung für dich sicherer ist"
+     ],
+     "richtig": 3,
+     "erklaerung": "Der Widerstand lässt die Ladung langsam abfließen und begrenzt den Strom durch den Körper."
+    },
+    {
+     "frage": "Wo fasst du eine Platine am besten an?",
+     "antworten": [
+      "An den Chips",
+      "An den Steckkontakten",
+      "Egal",
+      "An den Kanten"
+     ],
+     "richtig": 3,
+     "erklaerung": "An den Kanten berührst du keine empfindlichen Bauteile oder Leiterbahnen."
+    },
+    {
+     "frage": "Ein Chip zeigt nach einer Entladung keinen sichtbaren Schaden. Ist er sicher heil?",
+     "antworten": [
+      "Ja",
+      "Nur wenn er warm ist",
+      "Nicht unbedingt – Schäden können sich später zeigen",
+      "Ja, Chips sind unempfindlich"
+     ],
+     "richtig": 2,
+     "erklaerung": "ESD-Schäden können verborgen sein und erst später zum Ausfall führen."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Nie direkt ohne Schutzwiderstand an Erde anschließen. ESD-Armbänder sind für ausgesteckte Kleinspannungsarbeit gedacht, nicht für Arbeiten an Netzspannung."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrostatische Entladung",
+     "url": "https://de.wikipedia.org/wiki/Elektrostatische_Entladung"
+    },
+    {
+     "titel": "Wikipedia: Antistatikband",
+     "url": "https://de.wikipedia.org/wiki/Antistatikband"
+    },
+    {
+     "titel": "Wikipedia (engl.): Antistatic bag",
+     "url": "https://en.wikipedia.org/wiki/Antistatic_bag"
+    }
+   ],
+   "dauer_min": 5,
+   "stufe": 1
+  },
+  {
+   "id": "arbeitsplatz-werkzeug",
+   "nr": 35,
+   "modul": "D",
+   "titel": "Arbeitsplatz, Werkzeug und Dokumentation",
+   "ziel": "Du richtest einen sicheren Arbeitsplatz ein und dokumentierst jeden Schritt so, dass der Zusammenbau gelingt.",
+   "erklaerung": "Viele Reparaturen scheitern nicht an der Elektronik, sondern am Zusammenbau. Darum machen Profis vor jedem Schritt ein Foto: vor dem Öffnen, vor jedem gelösten Kabel, vor jedem ausgelöteten Bauteil. Schrauben sortiert man nach Ort in Schälchen oder auf eine Magnetmatte – und notiert, wo lange und kurze Schrauben saßen, denn eine zu lange Schraube kann von innen eine Platine beschädigen. Kabel und Stecker beschriftet man mit Klebeband. Zum Grundwerkzeug gehören: Schraubendreher in passenden Größen (Kreuzschlitz gibt es in verschiedenen Formen, dazu Torx), Kunststoff-Hebelwerkzeuge zum Öffnen von Gehäusen, eine Pinzette, ein Seitenschneider, ein Multimeter, eine temperaturgeregelte Lötstation, Entlötlitze, Isopropanol und Pinsel. Dazu gutes Licht und eine Lupe. Der Platz sollte frei von Flüssigkeiten sein, der Lötkolben braucht eine feste Ablage, und für Lötdämpfe sorgt man für frische Luft oder eine Absaugung.",
+   "merksatz": "Foto vor jedem Schritt – Schrauben nach Ort sortieren.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Werkzeug-Kiste",
+    "ablauf": "Gezeichnete Werkzeuge werden den passenden Aufgaben zugeordnet (Gehäuse aufhebeln, SMD-Teil greifen, Lot entfernen, Durchgang prüfen, Draht kürzen). Danach Zerlege-Spiel: Ein gezeichnetes Gerät wird Schritt für Schritt geöffnet; vor jedem Schritt muss der Spieler das Foto-Symbol antippen, sonst fehlt es später beim Zusammenbau."
+   },
+   "quiz": [
+    {
+     "frage": "Warum notiert man, wo lange und kurze Schrauben saßen?",
+     "antworten": [
+      "Aus Ordnungsliebe",
+      "Weil Schrauben sonst rosten",
+      "Weil eine zu lange Schraube von innen Platinen oder Bauteile beschädigen kann",
+      "Das ist unnötig"
+     ],
+     "richtig": 2,
+     "erklaerung": "Lange Schrauben im falschen Loch können durchstechen und Schaden anrichten."
+    },
+    {
+     "frage": "Wann macht man Fotos bei einer Reparatur?",
+     "antworten": [
+      "Vor jedem Schritt, besonders vor dem Lösen von Kabeln und Bauteilen",
+      "Nur am Ende",
+      "Gar nicht",
+      "Nur wenn etwas kaputt ist"
+     ],
+     "richtig": 0,
+     "erklaerung": "Fotos sind die beste Anleitung für den Zusammenbau."
+    },
+    {
+     "frage": "Womit öffnet man verklipste Kunststoffgehäuse am schonendsten?",
+     "antworten": [
+      "Mit einem Küchenmesser",
+      "Mit einem großen Schraubendreher",
+      "Mit Gewalt",
+      "Mit Kunststoff-Hebelwerkzeugen"
+     ],
+     "richtig": 3,
+     "erklaerung": "Kunststoff-Hebel verkratzen weniger und brechen Clips seltener ab."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Lötkolben immer in die Ablage legen, keine brennbaren Dinge in der Nähe. Für frische Luft sorgen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Repair-Café",
+     "url": "https://de.wikipedia.org/wiki/Repair-Café"
+    },
+    {
+     "titel": "Wikipedia: Lötkolben",
+     "url": "https://de.wikipedia.org/wiki/Lötkolben"
+    }
+   ],
+   "dauer_min": 5,
+   "stufe": 1
+  },
+  {
+   "id": "loeten",
+   "nr": 36,
+   "modul": "D",
+   "titel": "Löten",
+   "ziel": "Du kannst eine saubere Lötstelle setzen und eine gute von einer schlechten unterscheiden.",
+   "erklaerung": "Beim Löten verbindet flüssiges Lot ein Bauteilbein mit der Kupferfläche (Pad) der Platine. Das Lot hat innen eine Seele aus Flussmittel, das die Metalloberflächen reinigt, damit das Lot gut fließt. Ablauf: Die Spitze des Lötkolbens wird verzinnt und sauber gehalten (feuchter Schwamm oder Messingwolle). Dann Pad und Bein gleichzeitig ein bis zwei Sekunden erhitzen, das Lot an die Lötstelle führen – nicht an die Spitze –, bis es rundherum fließt. Erst das Lot wegnehmen, dann den Kolben, und nichts bewegen, bis die Stelle erstarrt ist. Eine gute Lötstelle ist glatt, umfließt das Bein und läuft flach wie ein kleiner Kegel aus. Bleihaltiges Lot glänzt, bleifreies sieht matter aus – das ist normal. Schlecht sind: eine Kugel, die das Pad nicht benetzt, eine krisselige, matte Oberfläche (kalte Lötstelle, oft durch Bewegen beim Erstarren), zu viel Lot oder eine Brücke zur Nachbarstelle. Geräte aus der Zeit vor 2006 enthalten in der EU meist bleihaltiges Lot; danach wurde bleifrei Pflicht. Eine Temperatur um 300 bis 350 °C ist für bleihaltiges Lot üblich, bleifreies braucht etwas mehr.",
+   "merksatz": "Pad und Bein heizen, Lot an die Stelle, erst Lot weg, dann Kolben weg.",
+   "interaktiv": {
+    "typ": "loet-quiz",
+    "titel": "Lötstellen-Richter",
+    "ablauf": "Runde 1: Gezeichnete Lötstellen werden beurteilt: gut, kalt, zu wenig Lot, zu viel Lot, Brücke, Kugel ohne Benetzung. Runde 2: Timing-Spiel – Spieler hält den Kolben-Knopf gedrückt, ein Balken zeigt die Erwärmung; zur richtigen Zeit Lot zuführen und loslassen. Zu kurz ergibt eine kalte, zu lang eine verbrannte Stelle.",
+    "daten": {
+     "lotstellen": [
+      "gut",
+      "kalt",
+      "zu wenig Lot",
+      "zu viel Lot",
+      "Lötbrücke",
+      "Kugel ohne Benetzung"
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "Wohin führt man das Lot beim Löten?",
+     "antworten": [
+      "An die erhitzte Lötstelle aus Pad und Bein",
+      "An die Lötspitze",
+      "Auf das Bauteil",
+      "Neben die Platine"
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Lot soll an der erhitzten Stelle schmelzen, damit es dort fließt und benetzt."
+    },
+    {
+     "frage": "Eine Lötstelle sieht krisselig und matt aus und hat feine Risse. Was ist sie wahrscheinlich?",
+     "antworten": [
+      "Eine perfekte Lötstelle",
+      "Eine bleifreie Lötstelle, alles gut",
+      "Eine kalte Lötstelle",
+      "Eine Lötbrücke"
+     ],
+     "richtig": 2,
+     "erklaerung": "Krisselig mit Rissen deutet auf eine kalte oder beim Erstarren bewegte Lötstelle hin. Nachlöten."
+    },
+    {
+     "frage": "In welcher Reihenfolge nimmt man am Ende Lot und Kolben weg?",
+     "antworten": [
+      "Erst den Kolben, dann das Lot",
+      "Erst das Lot, dann den Kolben",
+      "Beides gleichzeitig",
+      "Egal"
+     ],
+     "richtig": 1,
+     "erklaerung": "Erst das Lot, dann den Kolben – sonst friert der Lotdraht an der Stelle fest."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Die Lötspitze ist über 300 °C heiß. Kolben nur in der Ablage abstellen. Lötdämpfe nicht einatmen, für Absaugung oder frische Luft sorgen. Nach dem Arbeiten mit bleihaltigem Lot Hände waschen, am Arbeitsplatz nicht essen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Löten",
+     "url": "https://de.wikipedia.org/wiki/Löten"
+    },
+    {
+     "titel": "Wikipedia: Lot (Metall)",
+     "url": "https://de.wikipedia.org/wiki/Lot_(Metall)"
+    },
+    {
+     "titel": "Wikipedia: Flussmittel (Löten)",
+     "url": "https://de.wikipedia.org/wiki/Flussmittel_(Löten)"
+    },
+    {
+     "titel": "Wikipedia: RoHS-Richtlinien",
+     "url": "https://de.wikipedia.org/wiki/RoHS-Richtlinien"
+    }
+   ],
+   "dauer_min": 10,
+   "stufe": 2
+  },
+  {
+   "id": "entloeten",
+   "nr": 37,
+   "modul": "D",
+   "titel": "Entlöten",
+   "ziel": "Du kannst Bauteile auslöten, ohne Pads und Leiterbahnen zu beschädigen.",
+   "erklaerung": "Entlöten ist oft schwieriger als Löten, weil altes Lot zäh wird und Pads auf alten Platinen leicht abreißen. Zwei Werkzeuge helfen: Entlötlitze ist ein Kupfergeflecht, das flüssiges Lot aufsaugt. Man legt sie auf die Lötstelle, drückt den heißen Kolben darauf und zieht sie nach dem Aufsaugen zusammen mit dem Kolben weg. Eine Entlötpumpe saugt das flüssige Lot mit einem Kolben ab. Ein Profi-Trick: Erst etwas frisches Lot auf die alte Stelle geben – das mischt sich mit dem alten und schmilzt leichter. Zusätzliches Flussmittel hilft ebenfalls. Nie mit Kraft am Bauteil ziehen; wenn es nicht nachgibt, ist noch Lot im Loch. Bei Platinen mit Durchkontaktierungen reißt man sonst die Hülse im Loch heraus. Bauteile mit vielen Beinen, die ohnehin defekt sind, kann man vorsichtig an den Beinen abschneiden und die Reste einzeln auslöten. SMD-Teile entlötet man mit Heißluft oder zwei Kolben – das ist Fortgeschrittenen-Arbeit. Zum Schluss Flussmittelreste mit Isopropanol entfernen.",
+   "merksatz": "Erst frisches Lot dazu, dann absaugen – nie mit Gewalt ziehen.",
+   "interaktiv": {
+    "typ": "sortieren",
+    "titel": "Entlöt-Reihenfolge",
+    "ablauf": "Karten mit Arbeitsschritten (Foto machen, Gerät ausstecken, frisches Lot zugeben, Litze auflegen, Kolben aufdrücken, Litze und Kolben zusammen abheben, Bauteil prüfen, Flussmittel reinigen) in die richtige Reihenfolge ziehen. Fehler-Szenen: Pad reißt ab, weil zu früh gezogen wurde – mit Erklärung."
+   },
+   "quiz": [
+    {
+     "frage": "Warum gibt man vor dem Entlöten frisches Lot auf eine alte Lötstelle?",
+     "antworten": [
+      "Damit es besser aussieht",
+      "Damit das Bauteil fester sitzt",
+      "Das ist ein Fehler",
+      "Weil sich frisches Lot mit dem alten mischt und die Stelle leichter schmilzt"
+     ],
+     "richtig": 3,
+     "erklaerung": "Frisches Lot mit Flussmittel verbessert den Wärmeübergang und macht altes Lot wieder fließfähig."
+    },
+    {
+     "frage": "Ein Bauteil lässt sich nach dem Absaugen nicht herausziehen. Was tust du?",
+     "antworten": [
+      "Fester ziehen",
+      "Noch einmal entlöten, bis kein Lot mehr im Loch ist",
+      "Mit dem Hammer nachhelfen",
+      "Das Bein abbrechen"
+     ],
+     "richtig": 1,
+     "erklaerung": "Wenn es klemmt, ist noch Lot im Loch. Mit Kraft reißt man Pads oder Durchkontaktierungen heraus."
+    },
+    {
+     "frage": "Was ist Entlötlitze?",
+     "antworten": [
+      "Ein Lötdraht mit Flussmittel",
+      "Ein Kabel für den Lötkolben",
+      "Ein Kupfergeflecht, das flüssiges Lot aufsaugt",
+      "Ein Reinigungsschwamm"
+     ],
+     "richtig": 2,
+     "erklaerung": "Das feine Kupfergeflecht saugt flüssiges Lot durch Kapillarwirkung auf."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Nur an ausgesteckten Geräten entlöten. Auf Netzteil-Platinen nicht arbeiten (geladene Elkos). Heißes Lot kann spritzen – Augen schützen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Entlötlitze",
+     "url": "https://de.wikipedia.org/wiki/Entlötlitze"
+    },
+    {
+     "titel": "Wikipedia: Entlötpumpe",
+     "url": "https://de.wikipedia.org/wiki/Entlötpumpe"
+    },
+    {
+     "titel": "Wikipedia (engl.): Desoldering",
+     "url": "https://en.wikipedia.org/wiki/Desoldering"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 2
+  },
+  {
+   "id": "platinen-leiterbahnen",
+   "nr": 38,
+   "modul": "D",
+   "titel": "Platinen und Leiterbahnen",
+   "ziel": "Du verstehst den Aufbau einer Platine, findest Risse in Leiterbahnen und kennst einfache Reparaturen.",
+   "erklaerung": "Eine Platine (Leiterplatte) ist eine Trägerplatte mit Kupferbahnen, die die Bauteile verbinden. Ältere und günstige Geräte haben oft einseitige Platinen aus bräunlichem Hartpapier; es ist spröder, und die Pads lösen sich bei zu viel Hitze leichter. Hochwertigere Platinen bestehen aus Glasfaser-Epoxid (oft grün, FR-4) und haben Kupfer auf beiden Seiten oder in mehreren Lagen. Ein grüner oder andersfarbiger Lack (Lötstopplack) schützt die Bahnen, der weiße Aufdruck (Bestückungsdruck) zeigt die Bauteilkürzel. Kleine metallisierte Löcher, Durchkontaktierungen, verbinden die Lagen. Bauteile werden entweder durch Löcher gesteckt (bedrahtet) oder auf die Oberfläche gelötet (SMD). Nach Stößen, Stürzen oder Druck auf das Gehäuse können Leiterbahnen feine Haarrisse bekommen – mit der Lupe und der Durchgangsprüfung findet man sie. Reparatur: den Lack an beiden Seiten des Risses vorsichtig abschaben, die Stelle verzinnen und mit einem dünnen Draht überbrücken. Korrosion durch ausgelaufene Batterien oder Elkos reinigt man gründlich und prüft danach jede betroffene Bahn.",
+   "merksatz": "Lupe und Piepser finden den Riss – ein Draht überbrückt ihn.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Leiterbahn-Verfolgung",
+    "ablauf": "Eine gezeichnete, zoombare Platine (zweiseitig umschaltbar). Aufgabe 1: einer Bahn von einem Chip-Pin zum Stecker folgen, auch über eine Durchkontaktierung auf die Rückseite. Aufgabe 2: Nach einem simulierten Stoß einen Haarriss finden (Lupe und Durchgangsprüfung). Aufgabe 3: Reparaturschritte in Reihenfolge bringen."
+   },
+   "quiz": [
+    {
+     "frage": "Wozu dienen Durchkontaktierungen?",
+     "antworten": [
+      "Zur Befestigung der Platine",
+      "Sie verbinden Leiterbahnen auf verschiedenen Lagen",
+      "Zur Kühlung",
+      "Als Schraubenlöcher"
+     ],
+     "richtig": 1,
+     "erklaerung": "Durchkontaktierungen sind metallisierte Löcher, die Lagen elektrisch verbinden."
+    },
+    {
+     "frage": "Nach einem Stoß gegen das Gerät funktionieren einige Tasten nicht. Wonach suchst du auf der Platine?",
+     "antworten": [
+      "Nach zu hellen Farben",
+      "Nach Staub",
+      "Nach Haarrissen in Leiterbahnen und gebrochenen Lötstellen",
+      "Nach dem Typenschild"
+     ],
+     "richtig": 2,
+     "erklaerung": "Mechanische Schläge können Bahnen und Lötstellen reißen lassen."
+    },
+    {
+     "frage": "Wie repariert man eine gerissene Leiterbahn?",
+     "antworten": [
+      "Lack abschaben, verzinnen, mit dünnem Draht überbrücken",
+      "Mit Klebeband",
+      "Mit Kontaktspray",
+      "Mit Bleistift drüber malen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein dünner, angelöteter Draht stellt die Verbindung dauerhaft wieder her."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Ausgelaufene Batteriesäure und Elko-Elektrolyt nicht mit bloßen Händen anfassen; Handschuhe tragen und gründlich reinigen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Leiterplatte",
+     "url": "https://de.wikipedia.org/wiki/Leiterplatte"
+    },
+    {
+     "titel": "Wikipedia: Leiterbahn",
+     "url": "https://de.wikipedia.org/wiki/Leiterbahn"
+    },
+    {
+     "titel": "Wikipedia: Durchkontaktierung",
+     "url": "https://de.wikipedia.org/wiki/Durchkontaktierung"
+    },
+    {
+     "titel": "Wikipedia: Hartpapier",
+     "url": "https://de.wikipedia.org/wiki/Hartpapier"
+    },
+    {
+     "titel": "Wikipedia: Lötstopplack",
+     "url": "https://de.wikipedia.org/wiki/Lötstopplack"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 2
+  },
+  {
+   "id": "flachbandkabel-folienleiter",
+   "nr": 39,
+   "modul": "D",
+   "titel": "Flachbandkabel und Folienleiter",
+   "ziel": "Du löst und steckst Flachband- und Folienkabel richtig und erkennst ihre typischen Fehler.",
+   "erklaerung": "Flachbandkabel verbinden Platinen untereinander. Das klassische graue Flachbandkabel hat eine farbige Ader – meist rot – für Pin 1; die Stecker werden mit Schneidklemmen aufgepresst, die die Isolierung durchdringen. Feiner sind flexible Folienleiter (FFC oder FPC): dünne Kunststoffbänder mit aufgedruckten Kupferbahnen, die in kleine Klemmstecker gesteckt werden. Diese Stecker haben meist eine Verriegelung: eine Klappe, die man hochklappt, oder einen Schieber, den man herauszieht. Erst entriegeln, dann das Kabel gerade herausziehen – nie mit Gewalt. Beim Einsetzen auf die Kontaktseite achten, das Kabel gerade und bis zum Anschlag einschieben, dann verriegeln. Folienleiter vertragen kein scharfes Knicken; ein Bruch der Bahnen zeigt sich als fehlende Zeilen am Display oder tote Tasten, oft nur in bestimmten Stellungen. Manche Displays sind über aufgeklebte Folienkontakte oder Leitgummi-Streifen mit Druckkontakt angeschlossen – dort helfen manchmal Reinigen und gleichmäßiger Anpressdruck. Einen Ersatz-Folienleiter bestimmt man über Polzahl, Rastermaß (Abstand der Bahnen), Länge und ob die Kontakte an beiden Enden auf derselben oder auf entgegengesetzten Seiten liegen.",
+   "merksatz": "Erst entriegeln, dann ziehen – Folien nie knicken.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Klemmstecker-Trainer",
+    "ablauf": "Animierter Klemmstecker in Großansicht (Klappe und Schieber als Varianten). Der Spieler muss in der richtigen Reihenfolge entriegeln, Kabel herausziehen, Kabel richtig herum gerade einsetzen und verriegeln. Falsche Reihenfolge zeigt die Folgen (Klappe bricht, Kabel schief). Danach Ersatzteil-Runde: Polzahl zählen, Rastermaß messen, Kontaktseite bestimmen."
+   },
+   "quiz": [
+    {
+     "frage": "Was markiert die farbige Ader eines grauen Flachbandkabels?",
+     "antworten": [
+      "Masse",
+      "Pin 1",
+      "Plus",
+      "Die Mitte"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die farbige Ader zeigt Pin 1 – wichtig für die Steckrichtung."
+    },
+    {
+     "frage": "Wie löst du einen Folienleiter aus einem verriegelten Klemmstecker?",
+     "antworten": [
+      "Kräftig ziehen",
+      "Erst die Verriegelung öffnen, dann gerade herausziehen",
+      "Mit einer Zange",
+      "Abschneiden"
+     ],
+     "richtig": 1,
+     "erklaerung": "Ohne Entriegeln reißt die Folie oder die Klappe bricht."
+    },
+    {
+     "frage": "Welche Angaben brauchst du für einen passenden Ersatz-Folienleiter?",
+     "antworten": [
+      "Polzahl, Rastermaß, Länge und Lage der Kontakte",
+      "Nur die Farbe",
+      "Nur die Länge",
+      "Den Gerätenamen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Nur wenn alle Werte stimmen, passt der Folienleiter mechanisch und elektrisch."
+    }
+   ],
+   "sicherheit": null,
+   "quellen": [
+    {
+     "titel": "Wikipedia: Flachbandkabel",
+     "url": "https://de.wikipedia.org/wiki/Flachbandkabel"
+    },
+    {
+     "titel": "Wikipedia: Schneidklemme",
+     "url": "https://de.wikipedia.org/wiki/Schneidklemme"
+    },
+    {
+     "titel": "Wikipedia (engl.): Flexible flat cable",
+     "url": "https://en.wikipedia.org/wiki/Flexible_flat_cable"
+    },
+    {
+     "titel": "Wikipedia: Pitch (Elektronik)",
+     "url": "https://de.wikipedia.org/wiki/Pitch_(Elektronik)"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 2
+  },
+  {
+   "id": "steckverbinder-kontakte",
+   "nr": 40,
+   "modul": "D",
+   "titel": "Steckverbinder und Kontakte",
+   "ziel": "Du erkennst gängige Steckverbinder, löst sie schonend und behebst Wackelkontakte.",
+   "erklaerung": "Steckverbinder verbinden Platinen, Kabel und Buchsen. Häufig sind Stiftleisten mit passenden Buchsen im Raster 2,54 mm oder kleiner, dazu Klinken- und Hohlstecker-Buchsen für Audio und Stromversorgung. Viele Stecker haben eine Rastnase, die man drücken muss, bevor man zieht – und man zieht immer am Stecker, nie an den Drähten. Mit den Jahren oxidieren Kontakte. Erstaunlich oft hilft es schon, einen Stecker im ausgesteckten Gerät ein paar Mal ab- und wieder anzustecken: Das reibt die Oxidschicht ab. Stärker verschmutzte Kontakte reinigt man mit Isopropanol und einem Pinsel; Kontaktsprays nur sparsam und passend zum Einsatz verwenden. Buchsen, die oft benutzt werden – Kopfhörer, Netzteil, Pedale –, leiden mechanisch: Ihre Lötstellen reißen oder die Federkontakte ermüden. Dann nachlöten oder gegen eine baugleiche Buchse tauschen. Vor dem Lösen mehrerer Stecker gilt wieder: Foto machen und beschriften.",
+   "merksatz": "Am Stecker ziehen, nie am Kabel – Ab- und Anstecken weckt müde Kontakte.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Stecker-Memory",
+    "ablauf": "Memory-Paare aus gezeichnetem Steckverbinder und Name/Einsatz (Stiftleiste, Klemmstecker für Folien, Hohlstecker, Klinke, Flachbandstecker). Danach Wackelkontakt-Szene: Ton setzt aus, wenn am Kabel gewackelt wird – Spieler wählt die richtige Reihenfolge der Maßnahmen (Foto, ab- und anstecken, Lötstellen der Buchse prüfen, Buchse tauschen)."
+   },
+   "quiz": [
+    {
+     "frage": "Wie löst du einen Stecker mit Rastnase?",
+     "antworten": [
+      "Rastnase drücken und am Steckergehäuse ziehen",
+      "Am Kabel ziehen",
+      "Mit dem Schraubendreher heraushebeln",
+      "Abschneiden"
+     ],
+     "richtig": 0,
+     "erklaerung": "Rastnase lösen, dann am Gehäuse ziehen – so bleiben Drähte und Crimpkontakte heil."
+    },
+    {
+     "frage": "Was hilft oft schon gegen leicht oxidierte Steckkontakte?",
+     "antworten": [
+      "Mehrmals ab- und wieder anstecken im ausgesteckten Gerät",
+      "Öl",
+      "Wasser",
+      "Kräftig schütteln"
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Stecken reibt die dünne Oxidschicht ab und stellt den Kontakt wieder her."
+    },
+    {
+     "frage": "Eine Kopfhörerbuchse knackt beim Bewegen des Steckers. Was ist eine häufige Ursache?",
+     "antworten": [
+      "Gerissene Lötstellen der Buchse",
+      "Der Quarz",
+      "Die Farbe des Steckers",
+      "Ein zu leises Lied"
+     ],
+     "richtig": 0,
+     "erklaerung": "Mechanisch belastete Buchsen reißen gern an den Lötstellen. Nachlöten hilft oft."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Kontaktreiniger und Isopropanol sind brennbar. Nur im ausgesteckten Gerät verwenden und vollständig ablüften lassen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Steckverbinder",
+     "url": "https://de.wikipedia.org/wiki/Steckverbinder"
+    },
+    {
+     "titel": "Wikipedia: Stiftleiste",
+     "url": "https://de.wikipedia.org/wiki/Stiftleiste"
+    },
+    {
+     "titel": "Wikipedia: Elektrischer Kontakt",
+     "url": "https://de.wikipedia.org/wiki/Elektrischer_Kontakt"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 1
+  },
+  {
+   "id": "netzteile-verstehen",
+   "nr": 41,
+   "modul": "D",
+   "titel": "Netzteile verstehen",
+   "ziel": "Du verstehst, wie Netzteile arbeiten, erkennst die Gefahrenzone und wählst ein passendes Steckernetzteil.",
+   "erklaerung": "Ein Netzteil macht aus der Netzspannung die kleinen Gleichspannungen, die die Elektronik braucht. Ältere Geräte nutzen oft ein Linearnetzteil: Ein schwerer Trafo setzt die Spannung herunter, Dioden richten sie gleich, ein großer Elko glättet sie, ein Regler hält sie fest. Moderne Geräte nutzen Schaltnetzteile: Sie richten die Netzspannung direkt gleich – dabei entstehen rund 325 V Gleichspannung –, schalten sie sehr schnell ein und aus und übertragen sie über einen kleinen Trafo. Sie sind leicht und sparsam, enthalten aber auf der Primärseite hohe Spannungen und große Elkos, die nach dem Ausstecken geladen bleiben können. Darum gilt: Netzteile innen sind in diesem Kurs tabu. Viele Geräte bekommen ihren Strom aber von einem externen Steckernetzteil – dann führt das Gerät innen nur Kleinspannung, was für Reparaturen viel angenehmer ist. Beim Ersatz eines Steckernetzteils zählen vier Dinge vom Typenschild: gleiche Spannung, gleiche Art (Gleich- oder Wechselspannung – manche ältere Geräte brauchen Wechselspannung!), gleiche Polarität am Stecker (Symbol mit Plus oder Minus in der Mitte) und mindestens der gleiche Strom. Passen muss natürlich auch der Stecker.",
+   "merksatz": "Netzteil innen tabu – beim Steckernetzteil zählen Volt, Art, Polarität und Strom.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Typenschild-Leser",
+    "ablauf": "Ein gezeichnetes Typenschild eines Geräts (zum Beispiel 12 V Gleichspannung, 1 A, Mitte Plus). Aus vier gezeichneten Steckernetzteilen wählt der Spieler den passenden Ersatz. Fallen: richtige Spannung, aber Wechselspannung; richtige Spannung, aber Mitte Minus; zu wenig Strom. Danach Blockbild eines Linear- und eines Schaltnetzteils, in dem die Gefahrenzonen rot markiert werden müssen."
+   },
+   "quiz": [
+    {
+     "frage": "Ein Gerät braucht 9 V Gleichspannung, 500 mA, Mitte Plus. Welches Steckernetzteil passt?",
+     "antworten": [
+      "9 V Gleichspannung, 1 A, Mitte Plus",
+      "9 V Wechselspannung, 1 A",
+      "12 V Gleichspannung, 500 mA, Mitte Plus",
+      "9 V Gleichspannung, 300 mA, Mitte Minus"
+     ],
+     "richtig": 0,
+     "erklaerung": "Spannung, Art und Polarität müssen stimmen; der Strom darf größer sein – das Gerät nimmt sich nur, was es braucht."
+    },
+    {
+     "frage": "Welche Spannung entsteht ungefähr, wenn ein Schaltnetzteil die Netzspannung direkt gleichrichtet?",
+     "antworten": [
+      "5 V",
+      "12 V",
+      "rund 325 V",
+      "1000 V"
+     ],
+     "richtig": 2,
+     "erklaerung": "Die Spitzen der 230-V-Wechselspannung liegen bei etwa 325 V. Darauf lädt sich der große Elko auf."
+    },
+    {
+     "frage": "Warum sind Geräte mit externem Steckernetzteil für Einsteiger angenehmer zu reparieren?",
+     "antworten": [
+      "Weil sie billiger sind",
+      "Weil sie keine Elkos haben",
+      "Weil sie nie kaputtgehen",
+      "Weil im Gerät nur Kleinspannung anliegt"
+     ],
+     "richtig": 3,
+     "erklaerung": "Die Netzspannung bleibt im Steckernetzteil. Im Gerät gibt es nur Kleinspannung."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Netzteile nicht öffnen und nicht unter Spannung messen. Primär-Elkos können nach dem Ausstecken lebensgefährlich geladen sein. Defekte Netzteile: Fachwerkstatt oder geprüftes Ersatznetzteil."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Netzteil",
+     "url": "https://de.wikipedia.org/wiki/Netzteil"
+    },
+    {
+     "titel": "Wikipedia: Schaltnetzteil",
+     "url": "https://de.wikipedia.org/wiki/Schaltnetzteil"
+    },
+    {
+     "titel": "Wikipedia: Hohlstecker",
+     "url": "https://de.wikipedia.org/wiki/Hohlstecker"
+    },
+    {
+     "titel": "Wikipedia (engl.): AC adapter",
+     "url": "https://en.wikipedia.org/wiki/AC_adapter"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 2
+  },
+  {
+   "id": "fehlersuche-systematisch",
+   "nr": 42,
+   "modul": "E",
+   "titel": "Fehlersuche mit System",
+   "ziel": "Du gehst bei einem Defekt Schritt für Schritt vor, statt wild Teile zu tauschen.",
+   "erklaerung": "Profis raten nicht, sie grenzen ein. Schritt 1: das Symptom genau beschreiben. Was geht nicht? Immer oder nur manchmal? Erst nach dem Warmwerden? Seit einem Sturz? Schritt 2: das Einfache zuerst – Stromversorgung, Kabel, Steckernetzteil, Sicherung, Einstellungen. Schritt 3: Sichtprüfung im ausgesteckten Gerät mit guter Lampe und Lupe: Brandspuren, aufgeblähte oder ausgelaufene Elkos, Korrosion, gerissene Lötstellen, gebrochene Stecker. Auch die Nase hilft: verbrannter Geruch zeigt oft die Stelle. Schritt 4: mit dem Blockschaltbild überlegen, welche Funktionsgruppe für das Symptom zuständig ist. Schritt 5: messen und halbieren – in der Mitte des verdächtigen Wegs prüfen und so die Fehlerstelle immer weiter einkreisen. Schritt 6: vergleichen. Hat ein Gerät zwei gleiche Kanäle oder Tastenreihen, verrät der Unterschied zwischen guter und schlechter Seite viel. Und immer: nur eine Änderung auf einmal, alles notieren. Wer drei Teile gleichzeitig tauscht, weiß hinterher nicht, was geholfen hat – oder was neu kaputt ist.",
+   "merksatz": "Beschreiben, Einfaches zuerst, schauen, eingrenzen, vergleichen – eine Änderung zur Zeit.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Reparatur-Abenteuer",
+    "ablauf": "Ein Fall mit Symptomkarte (zum Beispiel: Gerät startet, aber eine Tastengruppe reagiert nicht). Der Spieler wählt aus Karten seine nächsten Schritte (Netzteil prüfen, Sichtprüfung, Blockschaltbild, Durchgang am Flachbandkabel, Bauteil tauschen). Jede Wahl kostet Zeit-Punkte und liefert einen Befund. Ziel: den Fehler mit wenigen, logischen Schritten finden. Mehrere Fälle mit wechselnden Ursachen.",
+    "daten": {
+     "faelle": [
+      {
+       "symptom": "Eine Tastengruppe reagiert nicht",
+       "ursache": "Bruch im Folienleiter zur Tastenplatine"
+      },
+      {
+       "symptom": "Gerät ist komplett tot",
+       "ursache": "Steckernetzteil liefert keine Spannung"
+      },
+      {
+       "symptom": "Ton auf einem Kanal knistert",
+       "ursache": "Gerissene Lötstelle an der Ausgangsbuchse"
+      },
+      {
+       "symptom": "Display dunkel, Tasten piepen",
+       "ursache": "Hintergrundbeleuchtung ausgefallen"
+      }
+     ]
+    }
+   },
+   "quiz": [
+    {
+     "frage": "Ein Gerät geht gar nicht an. Was prüfst du zuerst?",
+     "antworten": [
+      "Den Prozessor",
+      "Stromversorgung, Kabel und Netzteil",
+      "Die Lautsprecher",
+      "Die Software"
+     ],
+     "richtig": 1,
+     "erklaerung": "Einfaches zuerst: Ohne Versorgung kann nichts funktionieren."
+    },
+    {
+     "frage": "Warum tauscht man nur ein Teil auf einmal?",
+     "antworten": [
+      "Um Lot zu sparen",
+      "Weil es so vorgeschrieben ist",
+      "Damit man weiß, welche Änderung gewirkt hat",
+      "Das ist egal"
+     ],
+     "richtig": 2,
+     "erklaerung": "Nur mit einer Änderung zur Zeit lässt sich Ursache und Wirkung klar zuordnen."
+    },
+    {
+     "frage": "Ein Stereogerät spielt links sauber, rechts verzerrt. Welcher Ansatz ist besonders hilfreich?",
+     "antworten": [
+      "Gute und schlechte Seite vergleichen und Messwerte gegenüberstellen",
+      "Alle Teile tauschen",
+      "Nur den Lautstärkeregler drehen",
+      "Das Gerät schütteln"
+     ],
+     "richtig": 0,
+     "erklaerung": "Zwei gleich aufgebaute Kanäle sind eine eingebaute Vergleichsvorlage."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Sicht- und Geruchsprüfung nur am ausgesteckten Gerät. Bei Brandspuren im Netzteil-Bereich: nicht wieder einschalten, Fachwerkstatt."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Blockschaltbild",
+     "url": "https://de.wikipedia.org/wiki/Blockschaltbild"
+    },
+    {
+     "titel": "Wikipedia: Repair-Café",
+     "url": "https://de.wikipedia.org/wiki/Repair-Café"
+    },
+    {
+     "titel": "Wikipedia: Durchgangsprüfer",
+     "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"
+    }
+   ],
+   "dauer_min": 8,
+   "stufe": 2
+  },
+  {
+   "id": "alterungsfehler",
+   "nr": 43,
+   "modul": "E",
+   "titel": "Typische Alterungsfehler alter Geräte",
+   "ziel": "Du kennst die Fehler, die bei Geräten aus den 80er- und 90er-Jahren besonders häufig auftreten.",
+   "erklaerung": "Alte Geräte haben oft die gleichen Leiden. Elkos trocknen mit den Jahren aus: Ihre Kapazität sinkt, ihr Innenwiderstand steigt – Folgen sind Brummen, Aussetzer oder ein Netzteil, das nicht mehr anläuft. Aufgewölbte Deckel oder Krusten sind ein klares Zeichen. Manche Elkos laufen aus; der Elektrolyt kann Leiterbahnen darunter zerfressen. Lötstellen an Teilen, die heiß werden oder mechanisch belastet sind (Regler, Buchsen, Trafo-Anschlüsse), bekommen Ringrisse. Kontakte und Potis oxidieren und kratzen. Leitgummi-Tasten verlieren ihre Leitfähigkeit. Schaumstoffe und Gummiteile zerfallen zu klebrigen Krümeln – Dämpfungsstreifen unter Tasten, Antriebsriemen und Andruckrollen in Laufwerken. Ein besonderer Fall sind Pufferbatterien, die Einstellungen und Speicher erhalten: Ist eine Lithium-Knopfzelle leer, gehen Einstellungen verloren; aufgelötete Nickel-Cadmium- oder Nickel-Metallhydrid-Akkus können auslaufen und mit ihrer Lauge Platinen stark beschädigen. Solche Akkus gehören früh heraus. Und Displays: Polarisationsfolien vergilben, Hintergrundlichter werden schwächer.",
+   "merksatz": "Elkos, Lötstellen, Kontakte, Gummi und Pufferakkus – hier schaut man bei alten Geräten zuerst.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Zeitreise-Lupe",
+    "ablauf": "Zwei gezeichnete Versionen derselben Platine: neu und 30 Jahre alt. Der Spieler wischt eine Lupe über die alte Platine und tippt Unterschiede an: gewölbter Elko, Krustenrand, Ringriss an Buchse, grüne Korrosion um einen Pufferakku, krümeliger Schaumstoff, matte Kontakte. Jeder Fund zeigt Ursache und Abhilfe."
+   },
+   "quiz": [
+    {
+     "frage": "Was ist ein klares äußeres Zeichen für einen defekten Elko?",
+     "antworten": [
+      "Glänzende Beine",
+      "Ein farbiger Streifen",
+      "Aufgewölbter Deckel oder Krusten",
+      "Ein Aufdruck mit µF"
+     ],
+     "richtig": 2,
+     "erklaerung": "Wölbung und Krusten zeigen, dass Druck entstanden oder Elektrolyt ausgetreten ist."
+    },
+    {
+     "frage": "Warum sollte man alte aufgelötete NiCd- oder NiMH-Pufferakkus früh entfernen?",
+     "antworten": [
+      "Weil sie zu schwer sind",
+      "Weil sie auslaufen und die Platine mit Lauge beschädigen können",
+      "Weil sie zu viel Strom liefern",
+      "Das ist unnötig"
+     ],
+     "richtig": 1,
+     "erklaerung": "Auslaufende Akkus zerfressen Leiterbahnen und Bauteile in der Umgebung."
+    },
+    {
+     "frage": "Wo bekommen Lötstellen besonders oft Ringrisse?",
+     "antworten": [
+      "An kleinen SMD-Widerständen in der Mitte",
+      "An Buchsen, Reglern und anderen heißen oder belasteten Teilen",
+      "Nirgends",
+      "Nur an neuen Geräten"
+     ],
+     "richtig": 1,
+     "erklaerung": "Wärme und mechanische Kräfte lassen das Lot über Jahre ermüden."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Ausgelaufene Akkus und Elkos nur mit Handschuhen anfassen, die Stelle gründlich reinigen. Netzteil-Elkos nicht selbst tauschen – Fachwerkstatt."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrolytkondensator",
+     "url": "https://de.wikipedia.org/wiki/Elektrolytkondensator"
+    },
+    {
+     "titel": "Wikipedia: Pufferbatterie",
+     "url": "https://de.wikipedia.org/wiki/Pufferbatterie"
+    },
+    {
+     "titel": "Wikipedia: Nickel-Cadmium-Akkumulator",
+     "url": "https://de.wikipedia.org/wiki/Nickel-Cadmium-Akkumulator"
+    },
+    {
+     "titel": "Wikipedia (engl.): Capacitor plague",
+     "url": "https://en.wikipedia.org/wiki/Capacitor_plague"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 2
+  },
+  {
+   "id": "displays-verstehen",
+   "nr": 44,
+   "modul": "E",
+   "titel": "Displays verstehen und diagnostizieren",
+   "ziel": "Du erkennst die Display-Art eines Geräts, deutest typische Display-Fehler und weißt, wann nur Ersatz hilft.",
+   "erklaerung": "Ältere Geräte nutzen verschiedene Anzeigen. LED-Segmentanzeigen leuchten selbst. Fluoreszenzanzeigen (VFD) leuchten meist blaugrün und brauchen höhere Spannungen von mehreren Dutzend Volt. Am häufigsten sind Flüssigkristallanzeigen (LCD): ein Glas-Sandwich mit Flüssigkristall und Polarisationsfolien. Es gibt Zeichen-LCDs mit festen Zeichenfeldern und Grafik-LCDs mit frei steuerbaren Punkten; die Auflösung (zum Beispiel 240 × 64 Punkte) und eine Modulbezeichnung stehen oft auf der Rückseite. Ein LCD leuchtet nicht selbst, sondern braucht Hintergrundlicht: LEDs, eine Leuchtfolie (EL-Folie, mit Wechselspannung um die hundert Volt) oder eine Kaltkathodenröhre (CCFL, mehrere hundert bis über tausend Volt). Typische Bilder: Glas gebrochen – nicht reparierbar, nur Ersatz des Moduls. Zeilen oder Spalten fehlen – oft ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen. Display dunkel, aber mit schräg gehaltener Taschenlampe ist ein schwaches Bild zu sehen – dann ist das Hintergrundlicht ausgefallen. Alles blass oder schwarz – Kontrast prüfen. Nach einem Schlag auf das Display auch die Platine dahinter untersuchen: Folien, Stecker und Leiterbahnen leiden oft mit.",
+   "merksatz": "Kein Bild mit Taschenlampe sichtbar? Dann eher Display oder Ansteuerung. Bild sichtbar? Dann das Licht.",
+   "interaktiv": {
+    "typ": "fehler-finden",
+    "titel": "Display-Diagnose",
+    "ablauf": "Gezeichnete Display-Symptome: Glasbruch, fehlende Zeilen, dunkles Display, blasses Display, Flackern. Bei dunklem Display kann der Spieler eine virtuelle Taschenlampe über das Display ziehen und ein schwaches Bild entdecken. Für jedes Symptom wählt er die wahrscheinliche Ursache und den nächsten Schritt (Folienleiter prüfen, Kontrast einstellen, Hintergrundlicht in der Fachwerkstatt, Modul ersetzen). Zum Schluss: Modulbezeichnung und Auflösung auf einer gezeichneten Rückseite finden."
+   },
+   "quiz": [
+    {
+     "frage": "Das Display ist dunkel, aber mit einer schräg gehaltenen Taschenlampe siehst du schwach die Anzeige. Was ist wahrscheinlich defekt?",
+     "antworten": [
+      "Der Prozessor",
+      "Die Tasten",
+      "Die Hintergrundbeleuchtung",
+      "Der Lautsprecher"
+     ],
+     "richtig": 2,
+     "erklaerung": "Das LCD zeigt noch etwas an, nur das Licht dahinter fehlt."
+    },
+    {
+     "frage": "Das LCD-Glas ist gebrochen. Was hilft?",
+     "antworten": [
+      "Nur der Ersatz des Display-Moduls",
+      "Mit Kleber reparieren",
+      "Kontrast höher drehen",
+      "Kontaktspray"
+     ],
+     "richtig": 0,
+     "erklaerung": "Gebrochenes LCD-Glas lässt sich nicht reparieren. Gesucht wird ein passendes Ersatzmodul."
+    },
+    {
+     "frage": "Am Display fehlen einzelne Zeilen, und es ändert sich, wenn man leicht auf den Rand drückt. Was ist eine typische Ursache?",
+     "antworten": [
+      "Der Quarz",
+      "Das Netzkabel",
+      "Ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen",
+      "Zu wenig Speicher"
+     ],
+     "richtig": 2,
+     "erklaerung": "Druckempfindliche Fehler deuten auf Kontaktprobleme an der Verbindung zum Display hin."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "gefahr",
+    "text": "Wechselrichter für Leuchtfolien und Kaltkathodenröhren erzeugen hohe Spannungen – nicht öffnen, nicht im Betrieb berühren, Fachwerkstatt. Gebrochenes Glas: Schnittgefahr, Handschuhe tragen; Flüssigkristall nicht in Mund oder Augen bringen, danach Hände waschen."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Flüssigkristallanzeige",
+     "url": "https://de.wikipedia.org/wiki/Flüssigkristallanzeige"
+    },
+    {
+     "titel": "Wikipedia: Hintergrundbeleuchtung",
+     "url": "https://de.wikipedia.org/wiki/Hintergrundbeleuchtung"
+    },
+    {
+     "titel": "Wikipedia: Kaltkathodenröhre",
+     "url": "https://de.wikipedia.org/wiki/Kaltkathodenröhre"
+    },
+    {
+     "titel": "Wikipedia: Elektrolumineszenz",
+     "url": "https://de.wikipedia.org/wiki/Elektrolumineszenz"
+    },
+    {
+     "titel": "Wikipedia: Fluoreszenzanzeige",
+     "url": "https://de.wikipedia.org/wiki/Fluoreszenzanzeige"
+    },
+    {
+     "titel": "Wikipedia: Segmentanzeige",
+     "url": "https://de.wikipedia.org/wiki/Segmentanzeige"
+    }
+   ],
+   "dauer_min": 9,
+   "stufe": 3
+  },
+  {
+   "id": "ersatzteile-finden",
+   "nr": 45,
+   "modul": "E",
+   "titel": "Ersatzteile finden",
+   "ziel": "Du findest für ein defektes Bauteil das Original oder einen gleichwertigen Ersatz und erkennst ungeeignete Angebote.",
+   "erklaerung": "Zuerst wird das Teil genau bestimmt: Aufdruck abschreiben, Foto machen, Kürzel auf der Platine notieren und, wenn vorhanden, in der Ersatzteilliste der Serviceanleitung nachschlagen. Mit der Typbezeichnung findet man das Datenblatt. Dann gibt es mehrere Wege. Standardbauteile – Widerstände, Kondensatoren, Dioden, gängige Transistoren und Regler – bekommt man fast immer neu im Elektronik-Fachhandel. Ist der genaue Typ nicht mehr lieferbar, sucht man einen Vergleichstyp: Die wichtigen Kennwerte (Spannung, Strom, Leistung, Frequenz) müssen gleich oder besser sein, und Bauform und Anschlussbelegung müssen passen – oder sich anpassen lassen. Für Spezialteile wie Hersteller-Chips, Displays, Tastaturmatten oder Gehäuseteile helfen: der Ersatzteildienst des Herstellers, Restbestände alter Lagerware, gebrauchte Spendergeräte desselben oder eines baugleichen Modells, Reparatur-Treffs und Fachforen. Vorsicht bei seltenen Chips zu auffällig niedrigen Preisen: Gefälschte oder umgelabelte Teile sind ein bekanntes Problem. Für Elkos gilt: gleiche Kapazität, Spannung gleich oder höher, möglichst 105-°C-Typ und, wo nötig, Low-ESR.",
+   "merksatz": "Erst genau bestimmen, dann Original, Vergleichstyp oder Spendergerät – Kennwerte nie unterschreiten.",
+   "interaktiv": {
+    "typ": "zuordnen",
+    "titel": "Ersatzteil-Detektiv",
+    "ablauf": "Eine Teil-Karte mit Kennwerten des Originals (zum Beispiel Transistor, Elko, Spannungsregler, Sicherung). Darunter vier Angebote. Der Spieler wählt das passende; bei falscher Wahl zeigt die App, welcher Kennwert nicht passt (zu wenig Spannung, falsche Bauform, andere Beinfolge, falsche Auslösecharakteristik). Bonusrunde: Spendergerät-Suche – welche Modelle teilen sich laut fiktiver Ersatzteilliste dieselbe Platine?"
+   },
+   "quiz": [
+    {
+     "frage": "Ein Original-Transistor ist nicht mehr lieferbar. Was muss ein Vergleichstyp erfüllen?",
+     "antworten": [
+      "Nur gleiche Farbe",
+      "Nur gleicher Preis",
+      "Er muss vom selben Jahr sein",
+      "Kennwerte gleich oder besser und passende Bauform und Anschlussbelegung"
+     ],
+     "richtig": 3,
+     "erklaerung": "Elektrische Werte und Beinfolge müssen passen. Sonst funktioniert der Ersatz nicht oder geht kaputt."
+    },
+    {
+     "frage": "Wo findet man am ehesten einen nicht mehr hergestellten Spezialchip eines Geräteherstellers?",
+     "antworten": [
+      "In jedem Baumarkt",
+      "Im Supermarkt",
+      "In Spendergeräten desselben oder eines baugleichen Modells",
+      "Man kann ihn aus Widerständen bauen"
+     ],
+     "richtig": 2,
+     "erklaerung": "Spezialteile gibt es meist nur noch gebraucht aus Geräten derselben Baureihe."
+    },
+    {
+     "frage": "Ein seltener Chip wird zu einem auffällig niedrigen Preis angeboten. Worauf solltest du achten?",
+     "antworten": [
+      "Auf das Risiko gefälschter oder umgelabelter Teile",
+      "Auf gar nichts",
+      "Nur auf die Lieferzeit",
+      "Auf die Farbe der Verpackung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Gefälschte Chips sind ein bekanntes Problem. Seriöse Händler und Prüfungen nach dem Einbau helfen."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Sicherheitsrelevante Teile (Netzsicherungen, Netzteil-Bauteile, Netzkabel) nur gegen exakt gleichwertige Originale tauschen lassen – am besten durch eine Fachwerkstatt."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Datenblatt",
+     "url": "https://de.wikipedia.org/wiki/Datenblatt"
+    },
+    {
+     "titel": "Wikipedia (engl.): New old stock",
+     "url": "https://en.wikipedia.org/wiki/New_old_stock"
+    },
+    {
+     "titel": "Wikipedia (engl.): Obsolescence",
+     "url": "https://en.wikipedia.org/wiki/Obsolescence"
+    },
+    {
+     "titel": "Wikipedia: Repair-Café",
+     "url": "https://de.wikipedia.org/wiki/Repair-Café"
+    }
+   ],
+   "dauer_min": 7,
+   "stufe": 2
+  },
+  {
+   "id": "nachbauen-emulieren",
+   "nr": 46,
+   "modul": "E",
+   "titel": "Wenn es kein Ersatzteil mehr gibt: nachbauen und nachbilden",
+   "ziel": "Du kennst realistische Wege, nicht mehr lieferbare Teile zu ersetzen, und kannst den Aufwand ehrlich einschätzen.",
+   "erklaerung": "Gibt es ein Teil nirgends mehr, ist ein Gerät nicht automatisch verloren – aber der Aufwand steigt. Ein bewährter Stufenplan: Erstens ein Vergleichstyp, notfalls in anderer Bauform mit kleiner Adapterplatine; solche Platinen kann man heute auch in kleinen Stückzahlen günstig fertigen lassen. Zweitens ein Spendergerät oder eine gebrauchte Platine. Drittens die Funktion nachbilden: Ein programmierbarer Mikrocontroller oder ein programmierbarer Logikbaustein kann die Aufgabe eines alten Chips übernehmen, wenn bekannt ist, was dieser Chip genau tut. Bei Displays geht das so: Ein Mikrocontroller liest die Signale mit, die das Gerät an das alte Display schickt, und zeichnet damit ein modernes Display. Für einige Geräte gibt es solche Projekte aus Bastlergemeinschaften – für jedes andere Gerät muss man die Signale erst mit einem Logikanalysator aufzeichnen und verstehen und dann programmieren. Das ist ein Fortgeschrittenen-Projekt über Wochen, kein Nachmittag. Mechanische Teile wie Tastenhalter, Knöpfe, Clips oder Zahnräder lassen sich oft per 3D-Druck nachbauen, abgenutzte Tastenkontakte mit Leitlack oder Reparatur-Pads retten. Speicherbausteine mit Gerätesoftware sollte man vor Arbeiten sichern (auslesen) – nur für das eigene Gerät; Firmware nicht weitergeben, sie ist urheberrechtlich geschützt.",
+   "merksatz": "Vergleichstyp, Spender, Adapter, Nachbildung – in dieser Reihenfolge, und den Aufwand ehrlich schätzen.",
+   "interaktiv": {
+    "typ": "entscheidungsbaum",
+    "titel": "Teil nicht lieferbar – was nun?",
+    "ablauf": "Wischkarten-Entscheidungsbaum: Ist es ein Standardteil? Gibt es einen Vergleichstyp? Passt die Bauform? Gibt es Spendergeräte? Ist die Funktion dokumentiert? Am Ende steht ein Weg mit Aufwandsanzeige (Stunden, Werkzeug, Vorwissen) und Hinweis, welche Lektionen dafür nötig sind. Beispiele zum Durchspielen: Displaymodul, Spezialchip, abgebrochener Tastenhalter, abgenutzte Tastenkontakte."
+   },
+   "quiz": [
+    {
+     "frage": "Was ist bei einem nicht lieferbaren Teil meist der erste sinnvolle Schritt?",
+     "antworten": [
+      "Nach einem Vergleichstyp suchen",
+      "Sofort einen Mikrocontroller programmieren",
+      "Das Gerät wegwerfen",
+      "Das Teil weglassen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein Vergleichstyp, notfalls mit Adapter, ist fast immer der einfachste Weg."
+    },
+    {
+     "frage": "Wie realistisch ist es, ein altes Display durch ein modernes mit Mikrocontroller-Übersetzer zu ersetzen?",
+     "antworten": [
+      "Ein Kinderspiel in fünf Minuten",
+      "Grundsätzlich unmöglich",
+      "Nur mit Original-Software des Herstellers",
+      "Möglich, aber ohne fertiges Projekt ein aufwendiges Fortgeschrittenen-Projekt"
+     ],
+     "richtig": 3,
+     "erklaerung": "Man muss die Signale aufzeichnen, verstehen und nachprogrammieren. Das ist machbar, braucht aber Zeit, Messtechnik und Programmierkenntnisse."
+    },
+    {
+     "frage": "Ein Kunststoff-Tastenhalter ist abgebrochen und nirgends erhältlich. Was bietet sich an?",
+     "antworten": [
+      "Nachbau per 3D-Druck oder ein Teil aus einem Spendergerät",
+      "Mit Lot reparieren",
+      "Kontaktspray",
+      "Einen Elko einbauen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Mechanische Kleinteile lassen sich gut nachdrucken oder aus Spendergeräten übernehmen."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "hinweis",
+    "text": "Eigenbauten nie an der Netzseite eines Geräts einsetzen. Nachbauten betreffen nur Kleinspannungs-Teile wie Logik, Anzeige, Tasten und Mechanik."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Mikrocontroller",
+     "url": "https://de.wikipedia.org/wiki/Mikrocontroller"
+    },
+    {
+     "titel": "Wikipedia: Logikanalysator",
+     "url": "https://de.wikipedia.org/wiki/Logikanalysator"
+    },
+    {
+     "titel": "Wikipedia: 3D-Druck",
+     "url": "https://de.wikipedia.org/wiki/3D-Druck"
+    },
+    {
+     "titel": "Wikipedia: Erasable Programmable Read-Only Memory",
+     "url": "https://de.wikipedia.org/wiki/Erasable_Programmable_Read-Only_Memory"
+    },
+    {
+     "titel": "Wikipedia (engl.): Retrocomputing",
+     "url": "https://en.wikipedia.org/wiki/Retrocomputing"
+    }
+   ],
+   "dauer_min": 9,
+   "stufe": 3
+  },
+  {
+   "id": "reparatur-abschliessen",
+   "nr": 47,
+   "modul": "E",
+   "titel": "Zusammenbau, Test und Abschluss",
+   "ziel": "Du baust ein repariertes Gerät sicher zusammen, testest es gründlich und hältst fest, was gemacht wurde.",
+   "erklaerung": "Die Reparatur ist erst fertig, wenn das Gerät wieder sicher zusammengebaut ist. Vor dem Schließen: Liegen keine Schrauben, Drahtreste oder Lotkügelchen mehr im Gerät? Schüttel es vorsichtig und hör hin. Sind alle Stecker richtig herum und bis zum Anschlag gesteckt, Verriegelungen geschlossen? Sind Kabel so verlegt wie auf den Fotos, nirgends eingeklemmt oder an scharfen Kanten? Sind Isolierfolien, Abschirmbleche und Abstandshalter wieder an ihrem Platz? Diese Teile sind nicht überflüssig – sie trennen oft Netz- und Kleinspannungsbereiche voneinander. Profis schalten Kleinspannungsgeräte beim ersten Mal gern an einem Labornetzteil mit Strombegrenzung ein: Gibt es noch einen Kurzschluss, wird der Strom begrenzt, statt dass etwas abraucht. Danach alle Funktionen der Reihe nach testen und das Gerät eine Weile laufen lassen, denn manche Fehler zeigen sich erst warm. Bei Geräten mit eingebautem Netzteil, an denen gearbeitet wurde, gehört eine Sicherheitsprüfung durch eine Elektrofachkraft dazu (in Deutschland in VDE-Normen geregelt). Zum Schluss notieren: Symptom, Ursache, getauschte Teile, Datum – ein Zettel im Gerät hilft bei der nächsten Reparatur.",
+   "merksatz": "Nichts lose, nichts eingeklemmt, Isolierungen zurück – dann testen, laufen lassen, notieren.",
+   "interaktiv": {
+    "typ": "sortieren",
+    "titel": "Abschluss-Checkliste",
+    "ablauf": "Eine Checkliste zum Abhaken mit gezeichneten Prüfbildern: lose Schraube im Gehäuse finden, eingeklemmtes Kabel erkennen, fehlende Isolierfolie zurücksetzen, Stecker verriegeln. Danach Einschalt-Simulation an einem virtuellen Labornetzteil: Strombegrenzung einstellen, einschalten, Stromanzeige deuten (normal oder Kurzschluss). Zum Schluss ein Reparaturzettel zum Ausfüllen."
+   },
+   "quiz": [
+    {
+     "frage": "Warum gehören Isolierfolien und Abschirmbleche beim Zusammenbau zurück an ihren Platz?",
+     "antworten": [
+      "Weil sie oft Netz- und Kleinspannungsbereiche trennen und vor Störungen schützen",
+      "Nur aus optischen Gründen",
+      "Damit das Gerät schwerer ist",
+      "Sie sind überflüssig"
+     ],
+     "richtig": 0,
+     "erklaerung": "Sie sind Teil der Sicherheit und der Funktion des Geräts."
+    },
+    {
+     "frage": "Wozu dient beim ersten Einschalten ein Labornetzteil mit Strombegrenzung?",
+     "antworten": [
+      "Damit das Gerät lauter ist",
+      "Damit bei einem verbliebenen Kurzschluss nur ein begrenzter Strom fließt",
+      "Um Strom zu sparen",
+      "Um das Gerät zu laden"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die Begrenzung schützt das Gerät, falls noch ein Fehler drin ist."
+    },
+    {
+     "frage": "Was gehört nach Arbeiten an einem Gerät mit eingebautem Netzteil dazu?",
+     "antworten": [
+      "Gar nichts",
+      "Eine Sicherheitsprüfung durch eine Elektrofachkraft",
+      "Ein Foto für soziale Netzwerke",
+      "Ein neues Netzkabel, immer"
+     ],
+     "richtig": 1,
+     "erklaerung": "Nach Eingriffen an netzbetriebenen Geräten prüft eine Fachkraft, dass das Gerät sicher ist."
+    }
+   ],
+   "sicherheit": {
+    "stufe": "achtung",
+    "text": "Ein Gerät mit eingebautem Netzteil erst nach vollständigem Zusammenbau einstecken – nie offen betreiben. Nach Eingriffen am Netzteil-Bereich Sicherheitsprüfung durch eine Elektrofachkraft."
+   },
+   "quellen": [
+    {
+     "titel": "Wikipedia: Elektrofachkraft",
+     "url": "https://de.wikipedia.org/wiki/Elektrofachkraft"
+    },
+    {
+     "titel": "Wikipedia: Spannungsquelle",
+     "url": "https://de.wikipedia.org/wiki/Spannungsquelle"
+    },
+    {
+     "titel": "Wikipedia: Repair-Café",
+     "url": "https://de.wikipedia.org/wiki/Repair-Café"
+    }
+   ],
+   "dauer_min": 6,
+   "stufe": 2
+  }
+ ]
+}

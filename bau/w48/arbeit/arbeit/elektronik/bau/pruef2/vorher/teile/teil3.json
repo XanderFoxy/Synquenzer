@@ -1,0 +1,260 @@
+[
+  {
+    "id": "schaltplan-lesen",
+    "modul": "C",
+    "titel": "Schaltpläne lesen",
+    "ziel": "Du erkennst die wichtigsten Schaltzeichen und kannst einer Verbindung im Plan folgen.",
+    "erklaerung": "Ein Schaltplan ist die Landkarte einer Schaltung. Er zeigt nicht, wo Teile auf der Platine liegen, sondern wie sie verbunden sind. Jedes Bauteil hat ein Symbol und ein Kürzel mit Nummer, das auch auf der Platine aufgedruckt ist, zum Beispiel R12 oder C5. Üblich sind R für Widerstände, C für Kondensatoren, L für Spulen, D für Dioden, T oder Q für Transistoren, IC oder U für Chips, F für Sicherungen, K für Relais; Quarze tragen oft X, Y oder Q, Steckverbinder J, X oder CN – je nach Norm und Hersteller unterscheiden sich die Kürzel. Auch die Symbole gibt es in zwei Stilen: In europäischen Plänen ist ein Widerstand ein Rechteck, in amerikanischen eine Zickzacklinie. Linien sind Leitungen. Ein dicker Punkt bedeutet eine Verbindung, Linien, die sich ohne Punkt kreuzen, sind in den meisten Plänen nicht verbunden. Leitungen mit gleichem Namen (zum Beispiel +5V oder GND) sind miteinander verbunden, auch wenn keine Linie dazwischen gezeichnet ist. Signale laufen in vielen Plänen von links (Eingang) nach rechts (Ausgang).",
+    "merksatz": "Punkt heißt verbunden, gleicher Name heißt verbunden – das Kürzel findest du auf der Platine wieder.",
+    "interaktiv": {
+      "typ": "schaltplan-puzzle",
+      "titel": "Symbol-Memory und Leitungsjagd",
+      "ablauf": "Runde 1: Memory mit Paaren aus Symbol und gezeichnetem Bauteil (Widerstand in beiden Stilen, Elko, Diode, LED, Transistor, Masse, Sicherung, Relais). Runde 2: Ein kleiner Plan; der Spieler tippt einen Pin an und soll alle Punkte antippen, die damit verbunden sind – inklusive einer Verbindung über ein gleichnamiges Netz. Runde 3: Kürzel R7 im Plan finden und dann auf einer gezeichneten Platine."
+    },
+    "quiz": [
+      {
+        "frage": "Zwei Linien kreuzen sich im Plan ohne Punkt. Sind sie verbunden?",
+        "antworten": ["Ja, immer", "In den meisten Plänen nein", "Nur bei Masse", "Nur, wenn sie rot sind"],
+        "richtig": 1,
+        "erklaerung": "Eine Verbindung wird mit einem Punkt markiert. Kreuzungen ohne Punkt sind in den meisten Plänen keine Verbindung."
+      },
+      {
+        "frage": "Was bedeutet das Kürzel C12?",
+        "antworten": ["Chip Nummer 12", "Kondensator Nummer 12", "12 Volt", "Steckverbinder 12"],
+        "richtig": 1,
+        "erklaerung": "C steht für Kondensator (englisch capacitor), die Zahl nummeriert die Bauteile durch."
+      },
+      {
+        "frage": "Zwei Leitungen tragen im Plan beide die Beschriftung +5V, aber keine Linie verbindet sie. Was gilt?",
+        "antworten": ["Sie sind getrennt", "Sie sind miteinander verbunden", "Eine davon ist falsch", "Das ist nur ein Hinweis auf die Farbe"],
+        "richtig": 1,
+        "erklaerung": "Gleiche Netznamen bedeuten eine Verbindung. So bleiben große Pläne übersichtlich."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Schaltplan", "url": "https://de.wikipedia.org/wiki/Schaltplan"},
+      {"titel": "Wikipedia: Schaltzeichen", "url": "https://de.wikipedia.org/wiki/Schaltzeichen"},
+      {"titel": "Wikipedia (engl.): Reference designator", "url": "https://en.wikipedia.org/wiki/Reference_designator"},
+      {"titel": "Wikipedia (engl.): Electronic symbol", "url": "https://en.wikipedia.org/wiki/Electronic_symbol"}
+    ],
+    "dauer_min": 8,
+    "stufe": 2
+  },
+  {
+    "id": "serviceunterlagen-datenblatt",
+    "modul": "C",
+    "titel": "Serviceunterlagen und Datenblätter",
+    "ziel": "Du weißt, welche Unterlagen bei einer Reparatur helfen und was du darin findest.",
+    "erklaerung": "Profis reparieren selten ohne Unterlagen. Für viele Geräte gab es eine Serviceanleitung (Service-Manual) für Werkstätten. Darin stehen meist: ein Blockschaltbild, das die großen Funktionsgruppen zeigt (Netzteil, Prozessor, Tonteil, Anzeige, Tasten), die Schaltpläne, Bestückungspläne der Platinen, eine Ersatzteilliste mit Teilenummern, die Zerlegung Schritt für Schritt und manchmal ein eingebauter Testmodus. Für einzelne Bauteile gibt es Datenblätter vom Hersteller. Darin findest du die Anschlussbelegung (Pinout), die Grenzwerte (Absolute Maximum Ratings – was das Teil gerade noch aushält), typische Werte und eine Beispielschaltung. Unterlagen findet man beim Hersteller-Service, in Archiven von Bastler- und Reparaturgemeinschaften oder über den Bauteilaufdruck. Achte darauf, Unterlagen aus seriösen Quellen zu nutzen, und gib urheberrechtlich geschützte Anleitungen nicht einfach weiter. Fehlt ein Plan, hilft das Blockdenken trotzdem: Welche Gruppe ist für das Symptom zuständig?",
+    "merksatz": "Erst das Blockschaltbild, dann der Plan, dann das Datenblatt.",
+    "interaktiv": {
+      "typ": "zuordnen",
+      "titel": "Datenblatt-Schnitzeljagd",
+      "ablauf": "Ein fiktives, vereinfacht gezeichnetes Datenblatt eines Spannungsreglers (eigener Inhalt). Der Spieler soll darin finden: maximale Eingangsspannung, welcher Pin der Ausgang ist, welche Kondensatoren die Beispielschaltung vorsieht. Zweiter Teil: Ein Blockschaltbild eines Geräts; Symptome (kein Ton, Display dunkel, Tasten tot) dem zuständigen Block zuordnen."
+    },
+    "quiz": [
+      {
+        "frage": "Was zeigt ein Blockschaltbild?",
+        "antworten": ["Jeden einzelnen Widerstand", "Die großen Funktionsgruppen und wie sie zusammenhängen", "Nur die Schrauben", "Die Preise der Teile"],
+        "richtig": 1,
+        "erklaerung": "Das Blockschaltbild ist die Übersichtskarte. Es hilft, das Symptom einer Gruppe zuzuordnen."
+      },
+      {
+        "frage": "Wo findest du die Anschlussbelegung eines Chips?",
+        "antworten": ["Im Datenblatt", "Auf der Gehäuseunterseite des Geräts", "Im Farbcode", "Auf der Verpackung des Geräts"],
+        "richtig": 0,
+        "erklaerung": "Das Datenblatt des Bauteils enthält das Pinout."
+      },
+      {
+        "frage": "Was bedeutet Absolute Maximum Ratings im Datenblatt?",
+        "antworten": ["Die empfohlenen Betriebswerte", "Grenzwerte, die nie überschritten werden dürfen", "Die Bewertung durch Kunden", "Die Lieferzeit"],
+        "richtig": 1,
+        "erklaerung": "Werden diese Grenzwerte überschritten, kann das Bauteil dauerhaft Schaden nehmen."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Blockschaltbild", "url": "https://de.wikipedia.org/wiki/Blockschaltbild"},
+      {"titel": "Wikipedia: Datenblatt", "url": "https://de.wikipedia.org/wiki/Datenblatt"},
+      {"titel": "Wikipedia (engl.): Factory service manual", "url": "https://en.wikipedia.org/wiki/Factory_service_manual"}
+    ],
+    "dauer_min": 6,
+    "stufe": 2
+  },
+  {
+    "id": "multimeter-kennenlernen",
+    "modul": "C",
+    "titel": "Das Multimeter kennenlernen",
+    "ziel": "Du kennst Buchsen, Drehschalter und Anzeige eines Multimeters und wählst die richtige Einstellung.",
+    "erklaerung": "Das Multimeter ist das wichtigste Werkzeug beim Reparieren. Es hat meist drei oder vier Buchsen: COM für die schwarze Messleitung (immer), eine Buchse für Volt, Ohm und Diodentest für die rote Leitung, und eine oder zwei extra Buchsen für Strom (mA und 10 A). Der Drehschalter wählt die Messart: V mit gerader Linie für Gleichspannung, V mit Wellenlinie für Wechselspannung, Ω für Widerstand, ein Lautsprecher-Symbol für die Durchgangsprüfung, ein Diodensymbol für den Diodentest und A für Strom. Geräte mit automatischer Bereichswahl (Auto-Range) suchen den Messbereich selbst; bei anderen wählt man einen Bereich, der über dem erwarteten Wert liegt. OL in der Anzeige bedeutet: außerhalb des Bereichs oder kein Durchgang. Gute Geräte haben abgesicherte Strombuchsen und eine Angabe der Messkategorie (CAT II, CAT III …), die sagt, an welchen Stromkreisen das Gerät sicher eingesetzt werden darf. Messleitungen mit beschädigter Isolierung gehören sofort ausgetauscht.",
+    "merksatz": "Schwarz in COM, Rot nach Messart – und vor jeder Messung den Drehschalter prüfen.",
+    "interaktiv": {
+      "typ": "messgeraet-simulator",
+      "titel": "Multimeter-Cockpit",
+      "ablauf": "Ein gezeichnetes Multimeter mit drehbarem Schalter und steckbaren Leitungen. Aufgaben: Batterie messen, Widerstand messen, Durchgang prüfen, Strom messen. Für jede Aufgabe müssen Drehschalter und Buchsen stimmen; falsche Kombinationen (zum Beispiel rote Leitung in der A-Buchse bei Spannungsmessung) lösen eine erklärende Warnung aus. Anzeige zeigt realistische Werte und OL."
+    },
+    "quiz": [
+      {
+        "frage": "In welche Buchse gehört die schwarze Messleitung?",
+        "antworten": ["10 A", "mA", "COM", "VΩ"],
+        "richtig": 2,
+        "erklaerung": "Schwarz steckt immer in COM, dem gemeinsamen Bezugsanschluss."
+      },
+      {
+        "frage": "Was bedeutet OL in der Anzeige?",
+        "antworten": ["Alles in Ordnung", "Außerhalb des Messbereichs oder kein Durchgang", "Batterie leer", "Gerät überhitzt"],
+        "richtig": 1,
+        "erklaerung": "OL steht für Overload (Überlauf): Der Wert ist zu groß für den Bereich – bei Widerstand und Durchgang heißt das meist, dass der Weg offen ist."
+      },
+      {
+        "frage": "Was sagt die Angabe CAT III auf einem Multimeter?",
+        "antworten": ["Die Batteriegröße", "Für welche Art Stromkreise das Gerät sicher ausgelegt ist", "Die Anzahl der Buchsen", "Das Baujahr"],
+        "richtig": 1,
+        "erklaerung": "Die Messkategorie beschreibt, welchen Überspannungen das Gerät standhält. Für die Übungen in diesem Kurs reicht Kleinspannung, ein ordentliches Gerät ist trotzdem sicherer."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Messleitungen mit Rissen oder blanken Stellen nicht mehr benutzen. Vor jeder Messung Drehschalter und Buchsen kontrollieren."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Multimeter", "url": "https://de.wikipedia.org/wiki/Multimeter"},
+      {"titel": "Wikipedia: Digitalmultimeter", "url": "https://de.wikipedia.org/wiki/Digitalmultimeter"},
+      {"titel": "Wikipedia: Messkategorie", "url": "https://de.wikipedia.org/wiki/Messkategorie"}
+    ],
+    "dauer_min": 7,
+    "stufe": 1
+  },
+  {
+    "id": "spannung-messen",
+    "modul": "C",
+    "titel": "Spannung messen",
+    "ziel": "Du misst Gleichspannung richtig und deutest das Ergebnis.",
+    "erklaerung": "Spannung misst man parallel: Die beiden Messspitzen kommen an die zwei Punkte, zwischen denen die Spannung herrscht – der Kreis bleibt dabei ganz. Für Gleichspannung den Drehschalter auf V mit gerader Linie stellen, Schwarz an Minus oder Masse, Rot an den Messpunkt. Zeigt die Anzeige ein Minuszeichen, sind die Spitzen vertauscht – kein Problem, nur ein Hinweis. Ohne Auto-Range einen Bereich über dem erwarteten Wert wählen. Zum Üben eignen sich Batterien: Eine frische Alkali-Mignonzelle zeigt etwa 1,5 bis 1,6 V, ein frischer 9-V-Block etwas über 9 V. Wichtig: Eine alte Batterie kann ohne Last noch gut aussehen und unter Last einbrechen – messen unter Last verrät mehr. In Geräten misst man Spannungen gegen Masse, um zu sehen, ob eine Versorgung ankommt. Das tun wir nur bei Geräten, die von außen mit Kleinspannung versorgt werden, etwa über ein Steckernetzteil oder Batterien – nie im Inneren von Geräten mit eingebautem Netzteil.",
+    "merksatz": "Spannung parallel messen – Schwarz an Masse, Rot an den Punkt.",
+    "interaktiv": {
+      "typ": "messgeraet-simulator",
+      "titel": "Batterie-Labor",
+      "ablauf": "Virtuelle Batterien (frisch, halb leer, leer) und eine Taschenlampen-Schaltung. Der Spieler misst ohne und mit Last (Schalter an der Lampe). Die halb leere Batterie zeigt ohne Last fast normal, unter Last deutlich weniger. Zweite Runde: gezeichnete Platine mit Steckernetzteil, Messpunkte vor und hinter dem Spannungsregler; Spieler findet, wo die Versorgung fehlt."
+    },
+    "quiz": [
+      {
+        "frage": "Wie schließt man das Messgerät zum Spannungsmessen an?",
+        "antworten": ["In Reihe, Kreis auftrennen", "Parallel an zwei Punkte", "Nur an einen Punkt", "Über die 10-A-Buchse"],
+        "richtig": 1,
+        "erklaerung": "Spannung herrscht zwischen zwei Punkten – das Messgerät wird parallel angelegt."
+      },
+      {
+        "frage": "Die Anzeige zeigt −8,9 V. Was bedeutet das?",
+        "antworten": ["Die Batterie ist kaputt", "Die Messspitzen sind vertauscht", "Es ist Wechselspannung", "Das Messgerät ist defekt"],
+        "richtig": 1,
+        "erklaerung": "Das Minus zeigt nur die umgekehrte Polung der Messspitzen an. Der Betrag ist 8,9 V."
+      },
+      {
+        "frage": "Eine alte Batterie zeigt ohne Last 1,4 V, mit eingeschalteter Lampe nur noch 0,9 V. Was folgt daraus?",
+        "antworten": ["Die Batterie ist in Ordnung", "Die Batterie ist schwach und bricht unter Last ein", "Die Lampe ist kaputt", "Das Messgerät ist falsch eingestellt"],
+        "richtig": 1,
+        "erklaerung": "Unter Last zeigt sich der wahre Zustand. Eine schwache Batterie bricht stark ein."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Nur an Batterien und an Geräten mit externer Kleinspannungsversorgung messen. Keine Spannungsmessungen in Geräten mit eingebautem Netzteil oder an der Steckdose."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Spannungsmessgerät", "url": "https://de.wikipedia.org/wiki/Spannungsmessgerät"},
+      {"titel": "Wikipedia: Ausgangswiderstand", "url": "https://de.wikipedia.org/wiki/Ausgangswiderstand"},
+      {"titel": "Wikipedia: Multimeter", "url": "https://de.wikipedia.org/wiki/Multimeter"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "widerstand-durchgang-diodentest",
+    "modul": "C",
+    "titel": "Widerstand, Durchgang und Diodentest",
+    "ziel": "Du prüfst Bauteile und Verbindungen im stromlosen Gerät und deutest die Ergebnisse.",
+    "erklaerung": "Diese drei Messarten sind das tägliche Brot beim Reparieren – und sie funktionieren nur im stromlosen Zustand. Das Messgerät schickt selbst einen kleinen Messstrom durch das Bauteil; liegt zusätzlich eine Spannung an, stimmt der Wert nicht, und das Messgerät kann Schaden nehmen. Widerstand messen: Drehschalter auf Ω, Spitzen an beide Enden. Eingelötete Bauteile zeigen oft weniger als aufgedruckt, weil andere Teile parallel liegen; für einen genauen Wert ein Bein auslöten. Fasse bei großen Widerständen die Metallspitzen nicht mit beiden Händen an, sonst misst du dich selbst mit. Durchgangsprüfung: Das Gerät piept, wenn der Widerstand sehr klein ist – ideal, um Kabelbrüche, gerissene Leiterbahnen, Schalter und Sicherungen zu prüfen. Wo genau die Piep-Schwelle liegt, ist je nach Gerät verschieden. Diodentest: Das Gerät zeigt die Durchlassspannung, bei Siliziumdioden etwa 500 bis 700 mV, in Sperrrichtung OL. Elkos laden sich beim Messen auf, deshalb kriecht der Wert dort langsam nach oben – das ist normal.",
+    "merksatz": "Ohm, Piepser und Diodentest nur ohne Strom im Gerät.",
+    "interaktiv": {
+      "typ": "fehler-finden",
+      "titel": "Durchgangs-Detektiv",
+      "ablauf": "Eine gezeichnete Platine mit einem Flachbandkabel und mehreren Leiterbahnen. Eine Bahn ist unsichtbar unterbrochen. Der Spieler setzt die virtuellen Messspitzen an zwei Punkte; bei Durchgang ertönt ein kurzer Ton und die Bahn leuchtet. Ziel: die Unterbrechung mit möglichst wenigen Messungen eingrenzen (Halbierungsmethode). Danach eine Runde mit einem eingelöteten Widerstand, der wegen Parallelpfaden falsch misst."
+    },
+    "quiz": [
+      {
+        "frage": "Warum misst man Widerstände nur im stromlosen Gerät?",
+        "antworten": ["Weil es schneller geht", "Weil eine anliegende Spannung den Wert verfälscht und das Messgerät schaden kann", "Weil das Gerät sonst piept", "Das ist egal"],
+        "richtig": 1,
+        "erklaerung": "Das Messgerät arbeitet mit eigenem Messstrom. Fremde Spannung verfälscht die Messung und kann das Gerät beschädigen."
+      },
+      {
+        "frage": "Wofür ist die Durchgangsprüfung besonders gut?",
+        "antworten": ["Um Batteriespannung zu messen", "Um Kabelbrüche, Leiterbahnen und Sicherungen zu prüfen", "Um Kapazitäten zu messen", "Um Frequenzen zu messen"],
+        "richtig": 1,
+        "erklaerung": "Piept es, ist die Verbindung da. Bleibt es still, ist der Weg unterbrochen."
+      },
+      {
+        "frage": "Beim Messen eines Elkos steigt der Ohm-Wert langsam an. Was bedeutet das?",
+        "antworten": ["Der Elko ist kaputt", "Der Elko lädt sich durch den Messstrom auf – das ist normal", "Das Messgerät ist defekt", "Es liegt Netzspannung an"],
+        "richtig": 1,
+        "erklaerung": "Ein Kondensator lädt sich über den Messstrom auf, der Widerstandswert kriecht dabei nach oben."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Vor jeder Ohm- oder Durchgangsmessung das Gerät ausstecken bzw. Batterien entnehmen. Netzteil-Elkos nicht anfassen."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Widerstandsmessgerät", "url": "https://de.wikipedia.org/wiki/Widerstandsmessgerät"},
+      {"titel": "Wikipedia: Durchgangsprüfer", "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"},
+      {"titel": "Wikipedia: Diode", "url": "https://de.wikipedia.org/wiki/Diode"}
+    ],
+    "dauer_min": 8,
+    "stufe": 1
+  },
+  {
+    "id": "strom-messen",
+    "modul": "C",
+    "titel": "Strom messen – und der häufigste Messfehler",
+    "ziel": "Du misst Strom richtig in Reihe und vermeidest den Fehler, der Messgeräte zerstört.",
+    "erklaerung": "Strom misst man in Reihe: Der Kreis wird an einer Stelle aufgetrennt, und das Messgerät wird in die Lücke gesetzt, sodass der ganze Strom hindurchfließt. Dafür kommt die rote Leitung in die Strombuchse (mA oder 10 A), der Drehschalter auf A. Bei unbekanntem Strom mit dem größten Bereich beginnen. Im Strommodus ist das Messgerät innen fast ein Kurzschluss. Genau daraus entsteht der häufigste Fehler: Wer danach vergisst, die rote Leitung zurück in die Volt-Buchse zu stecken, und an eine Batterie hält, schließt sie kurz. Im besten Fall löst die Sicherung im Messgerät aus, im schlechtesten wird es beschädigt. Deshalb: Nach jeder Strommessung sofort umstecken. Zum Üben eignet sich eine Batterie-Schaltung mit LED und Vorwiderstand; erwartet sind einige Milliampere. Profis messen Strom oft gar nicht direkt: Sie messen die Spannung an einem bekannten Widerstand im Kreis und rechnen mit dem Ohmschen Gesetz – das ist schneller und sicherer.",
+    "merksatz": "Strom in Reihe messen – danach sofort zurück in die Volt-Buchse.",
+    "interaktiv": {
+      "typ": "messgeraet-simulator",
+      "titel": "Lücke im Kreis",
+      "ablauf": "Eine LED-Schaltung mit 9-V-Batterie. Der Spieler trennt den Kreis per Tippen an einem Draht auf und setzt das Messgerät in die Lücke. Mit richtiger Buchse und Einstellung zeigt es den Strom. Fehlermodus: Wird das Gerät im Strommodus parallel an die Batterie gehalten, zeigt eine Animation die durchbrennende Sicherung im Messgerät (nur Deckkraft und Skalierung). Bonus: Strom über die Spannung am Vorwiderstand berechnen."
+    },
+    "quiz": [
+      {
+        "frage": "Wie schließt man ein Messgerät zum Strommessen an?",
+        "antworten": ["Parallel zur Batterie", "In Reihe, in eine Lücke im Kreis", "Nur an Masse", "Gar nicht, das geht nicht"],
+        "richtig": 1,
+        "erklaerung": "Der ganze Strom muss durch das Messgerät fließen, deshalb kommt es in Reihe."
+      },
+      {
+        "frage": "Was passiert, wenn das Messgerät im Strommodus direkt an eine Batterie gehalten wird?",
+        "antworten": ["Es zeigt die Spannung", "Es schließt die Batterie kurz, die Sicherung im Messgerät löst aus oder es wird beschädigt", "Nichts", "Die Batterie lädt sich auf"],
+        "richtig": 1,
+        "erklaerung": "Im Strommodus hat das Messgerät fast keinen Widerstand – parallel angelegt ist das ein Kurzschluss."
+      },
+      {
+        "frage": "An einem 100-Ω-Widerstand im Kreis misst du 0,5 V. Wie groß ist der Strom?",
+        "antworten": ["0,5 mA", "5 mA", "50 mA", "200 mA"],
+        "richtig": 1,
+        "erklaerung": "I = U ÷ R = 0,5 ÷ 100 = 0,005 A = 5 mA – ganz ohne den Kreis aufzutrennen."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Strom nur in Batterie- und Kleinspannungsschaltungen messen. Nach der Messung die rote Leitung sofort zurück in die Volt-Buchse stecken."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Strommessgerät", "url": "https://de.wikipedia.org/wiki/Strommessgerät"},
+      {"titel": "Wikipedia: Ohmsches Gesetz", "url": "https://de.wikipedia.org/wiki/Ohmsches_Gesetz"}
+    ],
+    "dauer_min": 6,
+    "stufe": 2
+  }
+]

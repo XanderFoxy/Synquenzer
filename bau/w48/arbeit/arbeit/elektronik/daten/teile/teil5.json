@@ -1,281 +1,458 @@
 [
-  {
-    "id": "fehlersuche-systematisch",
-    "modul": "E",
-    "titel": "Fehlersuche mit System",
-    "ziel": "Du gehst bei einem Defekt Schritt für Schritt vor, statt wild Teile zu tauschen.",
-    "erklaerung": "Profis raten nicht, sie grenzen ein. Schritt 1: das Symptom genau beschreiben. Was geht nicht? Immer oder nur manchmal? Erst nach dem Warmwerden? Seit einem Sturz? Schritt 2: das Einfache zuerst – Stromversorgung, Kabel, Steckernetzteil, Sicherung, Einstellungen. Schritt 3: Sichtprüfung im ausgesteckten Gerät mit guter Lampe und Lupe: Brandspuren, aufgeblähte oder ausgelaufene Elkos, Korrosion, gerissene Lötstellen, gebrochene Stecker. Auch die Nase hilft: verbrannter Geruch zeigt oft die Stelle. Schritt 4: mit dem Blockschaltbild überlegen, welche Funktionsgruppe für das Symptom zuständig ist. Schritt 5: messen und halbieren – in der Mitte des verdächtigen Wegs prüfen und so die Fehlerstelle immer weiter einkreisen. Schritt 6: vergleichen. Hat ein Gerät zwei gleiche Kanäle oder Tastenreihen, verrät der Unterschied zwischen guter und schlechter Seite viel. Und immer: nur eine Änderung auf einmal, alles notieren. Wer drei Teile gleichzeitig tauscht, weiß hinterher nicht, was geholfen hat – oder was neu kaputt ist.",
-    "merksatz": "Beschreiben, Einfaches zuerst, schauen, eingrenzen, vergleichen – eine Änderung zur Zeit.",
-    "interaktiv": {
-      "typ": "fehler-finden",
-      "titel": "Reparatur-Abenteuer",
-      "ablauf": "Ein Fall mit Symptomkarte (zum Beispiel: Gerät startet, aber eine Tastengruppe reagiert nicht). Der Spieler wählt aus Karten seine nächsten Schritte (Netzteil prüfen, Sichtprüfung, Blockschaltbild, Durchgang am Flachbandkabel, Bauteil tauschen). Jede Wahl kostet Zeit-Punkte und liefert einen Befund. Ziel: den Fehler mit wenigen, logischen Schritten finden. Mehrere Fälle mit wechselnden Ursachen.",
-      "daten": {
-        "faelle": [
-          {"symptom": "Eine Tastengruppe reagiert nicht", "ursache": "Bruch im Folienleiter zur Tastenplatine"},
-          {"symptom": "Gerät ist komplett tot", "ursache": "Steckernetzteil liefert keine Spannung"},
-          {"symptom": "Ton auf einem Kanal knistert", "ursache": "Gerissene Lötstelle an der Ausgangsbuchse"},
-          {"symptom": "Display dunkel, Tasten piepen", "ursache": "Hintergrundbeleuchtung ausgefallen"}
-        ]
-      }
-    },
-    "quiz": [
-      {
-        "frage": "Ein Gerät geht gar nicht an. Was prüfst du zuerst?",
-        "antworten": ["Den Prozessor", "Stromversorgung, Kabel und Netzteil", "Die Lautsprecher", "Die Software"],
-        "richtig": 1,
-        "erklaerung": "Einfaches zuerst: Ohne Versorgung kann nichts funktionieren."
-      },
-      {
-        "frage": "Warum tauscht man nur ein Teil auf einmal?",
-        "antworten": ["Um Lot zu sparen", "Damit man weiß, welche Änderung gewirkt hat", "Weil es so vorgeschrieben ist", "Das ist egal"],
-        "richtig": 1,
-        "erklaerung": "Nur mit einer Änderung zur Zeit lässt sich Ursache und Wirkung klar zuordnen."
-      },
-      {
-        "frage": "Ein Stereogerät spielt links sauber, rechts verzerrt. Welcher Ansatz ist besonders hilfreich?",
-        "antworten": ["Alle Teile tauschen", "Gute und schlechte Seite vergleichen und Messwerte gegenüberstellen", "Nur den Lautstärkeregler drehen", "Das Gerät schütteln"],
-        "richtig": 1,
-        "erklaerung": "Zwei gleich aufgebaute Kanäle sind eine eingebaute Vergleichsvorlage."
-      }
-    ],
-    "sicherheit": {
-      "stufe": "achtung",
-      "text": "Sicht- und Geruchsprüfung nur am ausgesteckten Gerät. Bei Brandspuren im Netzteil-Bereich: nicht wieder einschalten, Fachwerkstatt."
-    },
-    "quellen": [
-      {"titel": "Wikipedia: Blockschaltbild", "url": "https://de.wikipedia.org/wiki/Blockschaltbild"},
-      {"titel": "Wikipedia: Repair-Café", "url": "https://de.wikipedia.org/wiki/Repair-Café"},
-      {"titel": "Wikipedia: Durchgangsprüfer", "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"}
-    ],
-    "dauer_min": 8,
-    "stufe": 2
+ {
+  "id": "fehlersuche-systematisch",
+  "modul": "E",
+  "titel": "Fehlersuche mit System",
+  "ziel": "Du gehst bei einem Defekt Schritt für Schritt vor, statt wild Teile zu tauschen.",
+  "erklaerung": "Profis raten nicht, sie grenzen ein. Schritt 1: das Symptom genau beschreiben. Was geht nicht? Immer oder nur manchmal? Erst nach dem Warmwerden? Seit einem Sturz? Schritt 2: das Einfache zuerst – Stromversorgung, Kabel, Steckernetzteil, Sicherung, Einstellungen. Schritt 3: Sichtprüfung im ausgesteckten Gerät mit guter Lampe und Lupe: Brandspuren, aufgeblähte oder ausgelaufene Elkos, Korrosion, gerissene Lötstellen, gebrochene Stecker. Auch die Nase hilft: verbrannter Geruch zeigt oft die Stelle. Schritt 4: mit dem Blockschaltbild überlegen, welche Funktionsgruppe für das Symptom zuständig ist. Schritt 5: messen und halbieren – in der Mitte des verdächtigen Wegs prüfen und so die Fehlerstelle immer weiter einkreisen. Schritt 6: vergleichen. Hat ein Gerät zwei gleiche Kanäle oder Tastenreihen, verrät der Unterschied zwischen guter und schlechter Seite viel. Und immer: nur eine Änderung auf einmal, alles notieren. Wer drei Teile gleichzeitig tauscht, weiß hinterher nicht, was geholfen hat – oder was neu kaputt ist.",
+  "merksatz": "Beschreiben, Einfaches zuerst, schauen, eingrenzen, vergleichen – eine Änderung zur Zeit.",
+  "interaktiv": {
+   "typ": "fehler-finden",
+   "titel": "Reparatur-Abenteuer",
+   "ablauf": "Ein Fall mit Symptomkarte (zum Beispiel: Gerät startet, aber eine Tastengruppe reagiert nicht). Der Spieler wählt aus Karten seine nächsten Schritte (Netzteil prüfen, Sichtprüfung, Blockschaltbild, Durchgang am Flachbandkabel, Bauteil tauschen). Jede Wahl kostet Zeit-Punkte und liefert einen Befund. Ziel: den Fehler mit wenigen, logischen Schritten finden. Mehrere Fälle mit wechselnden Ursachen.",
+   "daten": {
+    "faelle": [
+     {
+      "symptom": "Eine Tastengruppe reagiert nicht",
+      "ursache": "Bruch im Folienleiter zur Tastenplatine"
+     },
+     {
+      "symptom": "Gerät ist komplett tot",
+      "ursache": "Steckernetzteil liefert keine Spannung"
+     },
+     {
+      "symptom": "Ton auf einem Kanal knistert",
+      "ursache": "Gerissene Lötstelle an der Ausgangsbuchse"
+     },
+     {
+      "symptom": "Display dunkel, Tasten piepen",
+      "ursache": "Hintergrundbeleuchtung ausgefallen"
+     }
+    ]
+   }
   },
-  {
-    "id": "alterungsfehler",
-    "modul": "E",
-    "titel": "Typische Alterungsfehler alter Geräte",
-    "ziel": "Du kennst die Fehler, die bei Geräten aus den 80er- und 90er-Jahren besonders häufig auftreten.",
-    "erklaerung": "Alte Geräte haben oft die gleichen Leiden. Elkos trocknen mit den Jahren aus: Ihre Kapazität sinkt, ihr Innenwiderstand steigt – Folgen sind Brummen, Aussetzer oder ein Netzteil, das nicht mehr anläuft. Aufgewölbte Deckel oder Krusten sind ein klares Zeichen. Manche Elkos laufen aus; der Elektrolyt kann Leiterbahnen darunter zerfressen. Lötstellen an Teilen, die heiß werden oder mechanisch belastet sind (Regler, Buchsen, Trafo-Anschlüsse), bekommen Ringrisse. Kontakte und Potis oxidieren und kratzen. Leitgummi-Tasten verlieren ihre Leitfähigkeit. Schaumstoffe und Gummiteile zerfallen zu klebrigen Krümeln – Dämpfungsstreifen unter Tasten, Antriebsriemen und Andruckrollen in Laufwerken. Ein besonderer Fall sind Pufferbatterien, die Einstellungen und Speicher erhalten: Ist eine Lithium-Knopfzelle leer, gehen Einstellungen verloren; aufgelötete Nickel-Cadmium- oder Nickel-Metallhydrid-Akkus können auslaufen und mit ihrer Lauge Platinen stark beschädigen. Solche Akkus gehören früh heraus. Und Displays: Polarisationsfolien vergilben, Hintergrundlichter werden schwächer.",
-    "merksatz": "Elkos, Lötstellen, Kontakte, Gummi und Pufferakkus – hier schaut man bei alten Geräten zuerst.",
-    "interaktiv": {
-      "typ": "fehler-finden",
-      "titel": "Zeitreise-Lupe",
-      "ablauf": "Zwei gezeichnete Versionen derselben Platine: neu und 30 Jahre alt. Der Spieler wischt eine Lupe über die alte Platine und tippt Unterschiede an: gewölbter Elko, Krustenrand, Ringriss an Buchse, grüne Korrosion um einen Pufferakku, krümeliger Schaumstoff, matte Kontakte. Jeder Fund zeigt Ursache und Abhilfe."
-    },
-    "quiz": [
-      {
-        "frage": "Was ist ein klares äußeres Zeichen für einen defekten Elko?",
-        "antworten": ["Glänzende Beine", "Aufgewölbter Deckel oder Krusten", "Ein farbiger Streifen", "Ein Aufdruck mit µF"],
-        "richtig": 1,
-        "erklaerung": "Wölbung und Krusten zeigen, dass Druck entstanden oder Elektrolyt ausgetreten ist."
-      },
-      {
-        "frage": "Warum sollte man alte aufgelötete NiCd- oder NiMH-Pufferakkus früh entfernen?",
-        "antworten": ["Weil sie zu schwer sind", "Weil sie auslaufen und die Platine mit Lauge beschädigen können", "Weil sie zu viel Strom liefern", "Das ist unnötig"],
-        "richtig": 1,
-        "erklaerung": "Auslaufende Akkus zerfressen Leiterbahnen und Bauteile in der Umgebung."
-      },
-      {
-        "frage": "Wo bekommen Lötstellen besonders oft Ringrisse?",
-        "antworten": ["An kleinen SMD-Widerständen in der Mitte", "An Buchsen, Reglern und anderen heißen oder belasteten Teilen", "Nirgends", "Nur an neuen Geräten"],
-        "richtig": 1,
-        "erklaerung": "Wärme und mechanische Kräfte lassen das Lot über Jahre ermüden."
-      }
+  "quiz": [
+   {
+    "frage": "Ein Gerät geht gar nicht an. Was prüfst du zuerst?",
+    "antworten": [
+     "Den Prozessor",
+     "Stromversorgung, Kabel und Netzteil",
+     "Die Lautsprecher",
+     "Die Software"
     ],
-    "sicherheit": {
-      "stufe": "achtung",
-      "text": "Ausgelaufene Akkus und Elkos nur mit Handschuhen anfassen, die Stelle gründlich reinigen. Netzteil-Elkos nicht selbst tauschen – Fachwerkstatt."
-    },
-    "quellen": [
-      {"titel": "Wikipedia: Elektrolytkondensator", "url": "https://de.wikipedia.org/wiki/Elektrolytkondensator"},
-      {"titel": "Wikipedia: Pufferbatterie", "url": "https://de.wikipedia.org/wiki/Pufferbatterie"},
-      {"titel": "Wikipedia: Nickel-Cadmium-Akkumulator", "url": "https://de.wikipedia.org/wiki/Nickel-Cadmium-Akkumulator"},
-      {"titel": "Wikipedia (engl.): Capacitor plague", "url": "https://en.wikipedia.org/wiki/Capacitor_plague"}
+    "richtig": 1,
+    "erklaerung": "Einfaches zuerst: Ohne Versorgung kann nichts funktionieren."
+   },
+   {
+    "frage": "Warum tauscht man nur ein Teil auf einmal?",
+    "antworten": [
+     "Um Lot zu sparen",
+     "Damit man weiß, welche Änderung gewirkt hat",
+     "Weil es so vorgeschrieben ist",
+     "Das ist egal"
     ],
-    "dauer_min": 7,
-    "stufe": 2
+    "richtig": 1,
+    "erklaerung": "Nur mit einer Änderung zur Zeit lässt sich Ursache und Wirkung klar zuordnen."
+   },
+   {
+    "frage": "Ein Stereogerät spielt links sauber, rechts verzerrt. Welcher Ansatz ist besonders hilfreich?",
+    "antworten": [
+     "Alle Teile tauschen",
+     "Gute und schlechte Seite vergleichen und Messwerte gegenüberstellen",
+     "Nur den Lautstärkeregler drehen",
+     "Das Gerät schütteln"
+    ],
+    "richtig": 1,
+    "erklaerung": "Zwei gleich aufgebaute Kanäle sind eine eingebaute Vergleichsvorlage."
+   }
+  ],
+  "sicherheit": {
+   "stufe": "achtung",
+   "text": "Sicht- und Geruchsprüfung nur am ausgesteckten Gerät. Bei Brandspuren im Netzteil-Bereich: nicht wieder einschalten, Fachwerkstatt."
   },
-  {
-    "id": "displays-verstehen",
-    "modul": "E",
-    "titel": "Displays verstehen und diagnostizieren",
-    "ziel": "Du erkennst die Display-Art eines Geräts, deutest typische Display-Fehler und weißt, wann nur Ersatz hilft.",
-    "erklaerung": "Ältere Geräte nutzen verschiedene Anzeigen. LED-Segmentanzeigen leuchten selbst. Fluoreszenzanzeigen (VFD) leuchten meist blaugrün und brauchen höhere Spannungen von mehreren Dutzend Volt. Am häufigsten sind Flüssigkristallanzeigen (LCD): ein Glas-Sandwich mit Flüssigkristall und Polarisationsfolien. Es gibt Zeichen-LCDs mit festen Zeichenfeldern und Grafik-LCDs mit frei steuerbaren Punkten; die Auflösung (zum Beispiel 240 × 64 Punkte) und eine Modulbezeichnung stehen oft auf der Rückseite. Ein LCD leuchtet nicht selbst, sondern braucht Hintergrundlicht: LEDs, eine Leuchtfolie (EL-Folie, mit Wechselspannung um die hundert Volt) oder eine Kaltkathodenröhre (CCFL, mehrere hundert bis über tausend Volt). Typische Bilder: Glas gebrochen – nicht reparierbar, nur Ersatz des Moduls. Zeilen oder Spalten fehlen – oft ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen. Display dunkel, aber mit schräg gehaltener Taschenlampe ist ein schwaches Bild zu sehen – dann ist das Hintergrundlicht ausgefallen. Alles blass oder schwarz – Kontrast prüfen. Nach einem Schlag auf das Display auch die Platine dahinter untersuchen: Folien, Stecker und Leiterbahnen leiden oft mit.",
-    "merksatz": "Kein Bild mit Taschenlampe sichtbar? Dann eher Display oder Ansteuerung. Bild sichtbar? Dann das Licht.",
-    "interaktiv": {
-      "typ": "fehler-finden",
-      "titel": "Display-Diagnose",
-      "ablauf": "Gezeichnete Display-Symptome: Glasbruch, fehlende Zeilen, dunkles Display, blasses Display, Flackern. Bei dunklem Display kann der Spieler eine virtuelle Taschenlampe über das Display ziehen und ein schwaches Bild entdecken. Für jedes Symptom wählt er die wahrscheinliche Ursache und den nächsten Schritt (Folienleiter prüfen, Kontrast einstellen, Hintergrundlicht in der Fachwerkstatt, Modul ersetzen). Zum Schluss: Modulbezeichnung und Auflösung auf einer gezeichneten Rückseite finden."
-    },
-    "quiz": [
-      {
-        "frage": "Das Display ist dunkel, aber mit einer schräg gehaltenen Taschenlampe siehst du schwach die Anzeige. Was ist wahrscheinlich defekt?",
-        "antworten": ["Der Prozessor", "Die Hintergrundbeleuchtung", "Die Tasten", "Der Lautsprecher"],
-        "richtig": 1,
-        "erklaerung": "Das LCD zeigt noch etwas an, nur das Licht dahinter fehlt."
-      },
-      {
-        "frage": "Das LCD-Glas ist gebrochen. Was hilft?",
-        "antworten": ["Mit Kleber reparieren", "Nur der Ersatz des Display-Moduls", "Kontrast höher drehen", "Kontaktspray"],
-        "richtig": 1,
-        "erklaerung": "Gebrochenes LCD-Glas lässt sich nicht reparieren. Gesucht wird ein passendes Ersatzmodul."
-      },
-      {
-        "frage": "Am Display fehlen einzelne Zeilen, und es ändert sich, wenn man leicht auf den Rand drückt. Was ist eine typische Ursache?",
-        "antworten": ["Ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen", "Der Quarz", "Das Netzkabel", "Zu wenig Speicher"],
-        "richtig": 0,
-        "erklaerung": "Druckempfindliche Fehler deuten auf Kontaktprobleme an der Verbindung zum Display hin."
-      }
-    ],
-    "sicherheit": {
-      "stufe": "gefahr",
-      "text": "Wechselrichter für Leuchtfolien und Kaltkathodenröhren erzeugen hohe Spannungen – nicht öffnen, nicht im Betrieb berühren, Fachwerkstatt. Gebrochenes Glas: Schnittgefahr, Handschuhe tragen; Flüssigkristall nicht in Mund oder Augen bringen, danach Hände waschen."
-    },
-    "quellen": [
-      {"titel": "Wikipedia: Flüssigkristallanzeige", "url": "https://de.wikipedia.org/wiki/Flüssigkristallanzeige"},
-      {"titel": "Wikipedia: Hintergrundbeleuchtung", "url": "https://de.wikipedia.org/wiki/Hintergrundbeleuchtung"},
-      {"titel": "Wikipedia: Kaltkathodenröhre", "url": "https://de.wikipedia.org/wiki/Kaltkathodenröhre"},
-      {"titel": "Wikipedia: Elektrolumineszenz", "url": "https://de.wikipedia.org/wiki/Elektrolumineszenz"},
-      {"titel": "Wikipedia: Fluoreszenzanzeige", "url": "https://de.wikipedia.org/wiki/Fluoreszenzanzeige"},
-      {"titel": "Wikipedia: Segmentanzeige", "url": "https://de.wikipedia.org/wiki/Segmentanzeige"}
-    ],
-    "dauer_min": 9,
-    "stufe": 3
+  "quellen": [
+   {
+    "titel": "Wikipedia: Blockschaltbild",
+    "url": "https://de.wikipedia.org/wiki/Blockschaltbild"
+   },
+   {
+    "titel": "Wikipedia: Repair-Café",
+    "url": "https://de.wikipedia.org/wiki/Repair-Café"
+   },
+   {
+    "titel": "Wikipedia: Durchgangsprüfer",
+    "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"
+   }
+  ],
+  "dauer_min": 8,
+  "stufe": 2
+ },
+ {
+  "id": "alterungsfehler",
+  "modul": "E",
+  "titel": "Typische Alterungsfehler alter Geräte",
+  "ziel": "Du kennst die Fehler, die bei Geräten aus den 80er- und 90er-Jahren besonders häufig auftreten.",
+  "erklaerung": "Alte Geräte haben oft die gleichen Leiden. Elkos trocknen mit den Jahren aus: Ihre Kapazität sinkt, ihr Innenwiderstand steigt – Folgen sind Brummen, Aussetzer oder ein Netzteil, das nicht mehr anläuft. Aufgewölbte Deckel oder Krusten sind ein klares Zeichen. Manche Elkos laufen aus; der Elektrolyt kann Leiterbahnen darunter zerfressen. Lötstellen an Teilen, die heiß werden oder mechanisch belastet sind (Regler, Buchsen, Trafo-Anschlüsse), bekommen Ringrisse. Kontakte und Potis oxidieren und kratzen. Leitgummi-Tasten verlieren ihre Leitfähigkeit. Schaumstoffe und Gummiteile zerfallen zu klebrigen Krümeln – Dämpfungsstreifen unter Tasten, Antriebsriemen und Andruckrollen in Laufwerken. Ein besonderer Fall sind Pufferbatterien, die Einstellungen und Speicher erhalten: Ist eine Lithium-Knopfzelle leer, gehen Einstellungen verloren; aufgelötete Nickel-Cadmium- oder Nickel-Metallhydrid-Akkus können auslaufen und mit ihrer Lauge Platinen stark beschädigen. Solche Akkus gehören früh heraus. Und Displays: Polarisationsfolien vergilben, Hintergrundlichter werden schwächer.",
+  "merksatz": "Elkos, Lötstellen, Kontakte, Gummi und Pufferakkus – hier schaut man bei alten Geräten zuerst.",
+  "interaktiv": {
+   "typ": "fehler-finden",
+   "titel": "Zeitreise-Lupe",
+   "ablauf": "Zwei gezeichnete Versionen derselben Platine: neu und 30 Jahre alt. Der Spieler wischt eine Lupe über die alte Platine und tippt Unterschiede an: gewölbter Elko, Krustenrand, Ringriss an Buchse, grüne Korrosion um einen Pufferakku, krümeliger Schaumstoff, matte Kontakte. Jeder Fund zeigt Ursache und Abhilfe."
   },
-  {
-    "id": "ersatzteile-finden",
-    "modul": "E",
-    "titel": "Ersatzteile finden",
-    "ziel": "Du findest für ein defektes Bauteil das Original oder einen gleichwertigen Ersatz und erkennst ungeeignete Angebote.",
-    "erklaerung": "Zuerst wird das Teil genau bestimmt: Aufdruck abschreiben, Foto machen, Kürzel auf der Platine notieren und, wenn vorhanden, in der Ersatzteilliste der Serviceanleitung nachschlagen. Mit der Typbezeichnung findet man das Datenblatt. Dann gibt es mehrere Wege. Standardbauteile – Widerstände, Kondensatoren, Dioden, gängige Transistoren und Regler – bekommt man fast immer neu im Elektronik-Fachhandel. Ist der genaue Typ nicht mehr lieferbar, sucht man einen Vergleichstyp: Die wichtigen Kennwerte (Spannung, Strom, Leistung, Frequenz) müssen gleich oder besser sein, und Bauform und Anschlussbelegung müssen passen – oder sich anpassen lassen. Für Spezialteile wie Hersteller-Chips, Displays, Tastaturmatten oder Gehäuseteile helfen: der Ersatzteildienst des Herstellers, Restbestände alter Lagerware, gebrauchte Spendergeräte desselben oder eines baugleichen Modells, Reparatur-Treffs und Fachforen. Vorsicht bei seltenen Chips zu auffällig niedrigen Preisen: Gefälschte oder umgelabelte Teile sind ein bekanntes Problem. Für Elkos gilt: gleiche Kapazität, Spannung gleich oder höher, möglichst 105-°C-Typ und, wo nötig, Low-ESR.",
-    "merksatz": "Erst genau bestimmen, dann Original, Vergleichstyp oder Spendergerät – Kennwerte nie unterschreiten.",
-    "interaktiv": {
-      "typ": "zuordnen",
-      "titel": "Ersatzteil-Detektiv",
-      "ablauf": "Eine Teil-Karte mit Kennwerten des Originals (zum Beispiel Transistor, Elko, Spannungsregler, Sicherung). Darunter vier Angebote. Der Spieler wählt das passende; bei falscher Wahl zeigt die App, welcher Kennwert nicht passt (zu wenig Spannung, falsche Bauform, andere Beinfolge, falsche Auslösecharakteristik). Bonusrunde: Spendergerät-Suche – welche Modelle teilen sich laut fiktiver Ersatzteilliste dieselbe Platine?"
-    },
-    "quiz": [
-      {
-        "frage": "Ein Original-Transistor ist nicht mehr lieferbar. Was muss ein Vergleichstyp erfüllen?",
-        "antworten": ["Nur gleiche Farbe", "Kennwerte gleich oder besser und passende Bauform und Anschlussbelegung", "Nur gleicher Preis", "Er muss vom selben Jahr sein"],
-        "richtig": 1,
-        "erklaerung": "Elektrische Werte und Beinfolge müssen passen. Sonst funktioniert der Ersatz nicht oder geht kaputt."
-      },
-      {
-        "frage": "Wo findet man am ehesten einen nicht mehr hergestellten Spezialchip eines Geräteherstellers?",
-        "antworten": ["In jedem Baumarkt", "In Spendergeräten desselben oder eines baugleichen Modells", "Im Supermarkt", "Man kann ihn aus Widerständen bauen"],
-        "richtig": 1,
-        "erklaerung": "Spezialteile gibt es meist nur noch gebraucht aus Geräten derselben Baureihe."
-      },
-      {
-        "frage": "Ein seltener Chip wird zu einem auffällig niedrigen Preis angeboten. Worauf solltest du achten?",
-        "antworten": ["Auf gar nichts", "Auf das Risiko gefälschter oder umgelabelter Teile", "Nur auf die Lieferzeit", "Auf die Farbe der Verpackung"],
-        "richtig": 1,
-        "erklaerung": "Gefälschte Chips sind ein bekanntes Problem. Seriöse Händler und Prüfungen nach dem Einbau helfen."
-      }
+  "quiz": [
+   {
+    "frage": "Was ist ein klares äußeres Zeichen für einen defekten Elko?",
+    "antworten": [
+     "Glänzende Beine",
+     "Aufgewölbter Deckel oder Krusten",
+     "Ein farbiger Streifen",
+     "Ein Aufdruck mit µF"
     ],
-    "sicherheit": {
-      "stufe": "hinweis",
-      "text": "Sicherheitsrelevante Teile (Netzsicherungen, Netzteil-Bauteile, Netzkabel) nur gegen exakt gleichwertige Originale tauschen lassen – am besten durch eine Fachwerkstatt."
-    },
-    "quellen": [
-      {"titel": "Wikipedia: Datenblatt", "url": "https://de.wikipedia.org/wiki/Datenblatt"},
-      {"titel": "Wikipedia (engl.): New old stock", "url": "https://en.wikipedia.org/wiki/New_old_stock"},
-      {"titel": "Wikipedia (engl.): Obsolescence", "url": "https://en.wikipedia.org/wiki/Obsolescence"},
-      {"titel": "Wikipedia: Repair-Café", "url": "https://de.wikipedia.org/wiki/Repair-Café"}
+    "richtig": 1,
+    "erklaerung": "Wölbung und Krusten zeigen, dass Druck entstanden oder Elektrolyt ausgetreten ist."
+   },
+   {
+    "frage": "Warum sollte man alte aufgelötete NiCd- oder NiMH-Pufferakkus früh entfernen?",
+    "antworten": [
+     "Weil sie zu schwer sind",
+     "Weil sie auslaufen und die Platine mit Lauge beschädigen können",
+     "Weil sie zu viel Strom liefern",
+     "Das ist unnötig"
     ],
-    "dauer_min": 7,
-    "stufe": 2
+    "richtig": 1,
+    "erklaerung": "Auslaufende Akkus zerfressen Leiterbahnen und Bauteile in der Umgebung."
+   },
+   {
+    "frage": "Wo bekommen Lötstellen besonders oft Ringrisse?",
+    "antworten": [
+     "An kleinen SMD-Widerständen in der Mitte",
+     "An Buchsen, Reglern und anderen heißen oder belasteten Teilen",
+     "Nirgends",
+     "Nur an neuen Geräten"
+    ],
+    "richtig": 1,
+    "erklaerung": "Wärme und mechanische Kräfte lassen das Lot über Jahre ermüden."
+   }
+  ],
+  "sicherheit": {
+   "stufe": "achtung",
+   "text": "Ausgelaufene Akkus und Elkos nur mit Handschuhen anfassen, die Stelle gründlich reinigen. Netzteil-Elkos nicht selbst tauschen – Fachwerkstatt."
   },
-  {
-    "id": "nachbauen-emulieren",
-    "modul": "E",
-    "titel": "Wenn es kein Ersatzteil mehr gibt: nachbauen und nachbilden",
-    "ziel": "Du kennst realistische Wege, nicht mehr lieferbare Teile zu ersetzen, und kannst den Aufwand ehrlich einschätzen.",
-    "erklaerung": "Gibt es ein Teil nirgends mehr, ist ein Gerät nicht automatisch verloren – aber der Aufwand steigt. Ein bewährter Stufenplan: Erstens ein Vergleichstyp, notfalls in anderer Bauform mit kleiner Adapterplatine; solche Platinen kann man heute auch in kleinen Stückzahlen günstig fertigen lassen. Zweitens ein Spendergerät oder eine gebrauchte Platine. Drittens die Funktion nachbilden: Ein programmierbarer Mikrocontroller oder ein programmierbarer Logikbaustein kann die Aufgabe eines alten Chips übernehmen, wenn bekannt ist, was dieser Chip genau tut. Bei Displays geht das so: Ein Mikrocontroller liest die Signale mit, die das Gerät an das alte Display schickt, und zeichnet damit ein modernes Display. Für einige Geräte gibt es solche Projekte aus Bastlergemeinschaften – für jedes andere Gerät muss man die Signale erst mit einem Logikanalysator aufzeichnen und verstehen und dann programmieren. Das ist ein Fortgeschrittenen-Projekt über Wochen, kein Nachmittag. Mechanische Teile wie Tastenhalter, Knöpfe, Clips oder Zahnräder lassen sich oft per 3D-Druck nachbauen, abgenutzte Tastenkontakte mit Leitlack oder Reparatur-Pads retten. Speicherbausteine mit Gerätesoftware sollte man vor Arbeiten sichern (auslesen) – nur für das eigene Gerät; Firmware nicht weitergeben, sie ist urheberrechtlich geschützt.",
-    "merksatz": "Vergleichstyp, Spender, Adapter, Nachbildung – in dieser Reihenfolge, und den Aufwand ehrlich schätzen.",
-    "interaktiv": {
-      "typ": "entscheidungsbaum",
-      "titel": "Teil nicht lieferbar – was nun?",
-      "ablauf": "Wischkarten-Entscheidungsbaum: Ist es ein Standardteil? Gibt es einen Vergleichstyp? Passt die Bauform? Gibt es Spendergeräte? Ist die Funktion dokumentiert? Am Ende steht ein Weg mit Aufwandsanzeige (Stunden, Werkzeug, Vorwissen) und Hinweis, welche Lektionen dafür nötig sind. Beispiele zum Durchspielen: Displaymodul, Spezialchip, abgebrochener Tastenhalter, abgenutzte Tastenkontakte."
-    },
-    "quiz": [
-      {
-        "frage": "Was ist bei einem nicht lieferbaren Teil meist der erste sinnvolle Schritt?",
-        "antworten": ["Sofort einen Mikrocontroller programmieren", "Nach einem Vergleichstyp suchen", "Das Gerät wegwerfen", "Das Teil weglassen"],
-        "richtig": 1,
-        "erklaerung": "Ein Vergleichstyp, notfalls mit Adapter, ist fast immer der einfachste Weg."
-      },
-      {
-        "frage": "Wie realistisch ist es, ein altes Display durch ein modernes mit Mikrocontroller-Übersetzer zu ersetzen?",
-        "antworten": ["Ein Kinderspiel in fünf Minuten", "Möglich, aber ohne fertiges Projekt ein aufwendiges Fortgeschrittenen-Projekt", "Grundsätzlich unmöglich", "Nur mit Original-Software des Herstellers"],
-        "richtig": 1,
-        "erklaerung": "Man muss die Signale aufzeichnen, verstehen und nachprogrammieren. Das ist machbar, braucht aber Zeit, Messtechnik und Programmierkenntnisse."
-      },
-      {
-        "frage": "Ein Kunststoff-Tastenhalter ist abgebrochen und nirgends erhältlich. Was bietet sich an?",
-        "antworten": ["Mit Lot reparieren", "Nachbau per 3D-Druck oder ein Teil aus einem Spendergerät", "Kontaktspray", "Einen Elko einbauen"],
-        "richtig": 1,
-        "erklaerung": "Mechanische Kleinteile lassen sich gut nachdrucken oder aus Spendergeräten übernehmen."
-      }
-    ],
-    "sicherheit": {
-      "stufe": "hinweis",
-      "text": "Eigenbauten nie an der Netzseite eines Geräts einsetzen. Nachbauten betreffen nur Kleinspannungs-Teile wie Logik, Anzeige, Tasten und Mechanik."
-    },
-    "quellen": [
-      {"titel": "Wikipedia: Mikrocontroller", "url": "https://de.wikipedia.org/wiki/Mikrocontroller"},
-      {"titel": "Wikipedia: Logikanalysator", "url": "https://de.wikipedia.org/wiki/Logikanalysator"},
-      {"titel": "Wikipedia: 3D-Druck", "url": "https://de.wikipedia.org/wiki/3D-Druck"},
-      {"titel": "Wikipedia: Erasable Programmable Read-Only Memory", "url": "https://de.wikipedia.org/wiki/Erasable_Programmable_Read-Only_Memory"},
-      {"titel": "Wikipedia (engl.): Retrocomputing", "url": "https://en.wikipedia.org/wiki/Retrocomputing"}
-    ],
-    "dauer_min": 9,
-    "stufe": 3
+  "quellen": [
+   {
+    "titel": "Wikipedia: Elektrolytkondensator",
+    "url": "https://de.wikipedia.org/wiki/Elektrolytkondensator"
+   },
+   {
+    "titel": "Wikipedia: Pufferbatterie",
+    "url": "https://de.wikipedia.org/wiki/Pufferbatterie"
+   },
+   {
+    "titel": "Wikipedia: Nickel-Cadmium-Akkumulator",
+    "url": "https://de.wikipedia.org/wiki/Nickel-Cadmium-Akkumulator"
+   },
+   {
+    "titel": "Wikipedia (engl.): Capacitor plague",
+    "url": "https://en.wikipedia.org/wiki/Capacitor_plague"
+   }
+  ],
+  "dauer_min": 7,
+  "stufe": 2
+ },
+ {
+  "id": "displays-verstehen",
+  "modul": "E",
+  "titel": "Displays verstehen und diagnostizieren",
+  "ziel": "Du erkennst die Display-Art eines Geräts, deutest typische Display-Fehler und weißt, wann nur Ersatz hilft.",
+  "erklaerung": "Ältere Geräte nutzen verschiedene Anzeigen. LED-Segmentanzeigen leuchten selbst. Fluoreszenzanzeigen (VFD) leuchten meist blaugrün und brauchen höhere Spannungen von mehreren Dutzend Volt. Am häufigsten sind Flüssigkristallanzeigen (LCD): ein Glas-Sandwich mit Flüssigkristall und Polarisationsfolien. Es gibt Zeichen-LCDs mit festen Zeichenfeldern und Grafik-LCDs mit frei steuerbaren Punkten; die Auflösung (zum Beispiel 240 × 64 Punkte) und eine Modulbezeichnung stehen oft auf der Rückseite. Ein LCD leuchtet nicht selbst, sondern braucht Hintergrundlicht: LEDs, eine Leuchtfolie (EL-Folie, mit Wechselspannung um die hundert Volt) oder eine Kaltkathodenröhre (CCFL, mehrere hundert bis über tausend Volt). Typische Bilder: Glas gebrochen – nicht reparierbar, nur Ersatz des Moduls. Zeilen oder Spalten fehlen – oft ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen. Display dunkel, aber mit schräg gehaltener Taschenlampe ist ein schwaches Bild zu sehen – dann ist das Hintergrundlicht ausgefallen. Alles blass oder schwarz – Kontrast prüfen. Nach einem Schlag auf das Display auch die Platine dahinter untersuchen: Folien, Stecker und Leiterbahnen leiden oft mit.",
+  "merksatz": "Kein Bild mit Taschenlampe sichtbar? Dann eher Display oder Ansteuerung. Bild sichtbar? Dann das Licht.",
+  "interaktiv": {
+   "typ": "fehler-finden",
+   "titel": "Display-Diagnose",
+   "ablauf": "Gezeichnete Display-Symptome: Glasbruch, fehlende Zeilen, dunkles Display, blasses Display, Flackern. Bei dunklem Display kann der Spieler eine virtuelle Taschenlampe über das Display ziehen und ein schwaches Bild entdecken. Für jedes Symptom wählt er die wahrscheinliche Ursache und den nächsten Schritt (Folienleiter prüfen, Kontrast einstellen, Hintergrundlicht in der Fachwerkstatt, Modul ersetzen). Zum Schluss: Modulbezeichnung und Auflösung auf einer gezeichneten Rückseite finden."
   },
-  {
-    "id": "reparatur-abschliessen",
-    "modul": "E",
-    "titel": "Zusammenbau, Test und Abschluss",
-    "ziel": "Du baust ein repariertes Gerät sicher zusammen, testest es gründlich und hältst fest, was gemacht wurde.",
-    "erklaerung": "Die Reparatur ist erst fertig, wenn das Gerät wieder sicher zusammengebaut ist. Vor dem Schließen: Liegen keine Schrauben, Drahtreste oder Lotkügelchen mehr im Gerät? Schüttel es vorsichtig und hör hin. Sind alle Stecker richtig herum und bis zum Anschlag gesteckt, Verriegelungen geschlossen? Sind Kabel so verlegt wie auf den Fotos, nirgends eingeklemmt oder an scharfen Kanten? Sind Isolierfolien, Abschirmbleche und Abstandshalter wieder an ihrem Platz? Diese Teile sind nicht überflüssig – sie trennen oft Netz- und Kleinspannungsbereiche voneinander. Profis schalten Kleinspannungsgeräte beim ersten Mal gern an einem Labornetzteil mit Strombegrenzung ein: Gibt es noch einen Kurzschluss, wird der Strom begrenzt, statt dass etwas abraucht. Danach alle Funktionen der Reihe nach testen und das Gerät eine Weile laufen lassen, denn manche Fehler zeigen sich erst warm. Bei Geräten mit eingebautem Netzteil, an denen gearbeitet wurde, gehört eine Sicherheitsprüfung durch eine Elektrofachkraft dazu (in Deutschland in VDE-Normen geregelt). Zum Schluss notieren: Symptom, Ursache, getauschte Teile, Datum – ein Zettel im Gerät hilft bei der nächsten Reparatur.",
-    "merksatz": "Nichts lose, nichts eingeklemmt, Isolierungen zurück – dann testen, laufen lassen, notieren.",
-    "interaktiv": {
-      "typ": "sortieren",
-      "titel": "Abschluss-Checkliste",
-      "ablauf": "Eine Checkliste zum Abhaken mit gezeichneten Prüfbildern: lose Schraube im Gehäuse finden, eingeklemmtes Kabel erkennen, fehlende Isolierfolie zurücksetzen, Stecker verriegeln. Danach Einschalt-Simulation an einem virtuellen Labornetzteil: Strombegrenzung einstellen, einschalten, Stromanzeige deuten (normal oder Kurzschluss). Zum Schluss ein Reparaturzettel zum Ausfüllen."
-    },
-    "quiz": [
-      {
-        "frage": "Warum gehören Isolierfolien und Abschirmbleche beim Zusammenbau zurück an ihren Platz?",
-        "antworten": ["Nur aus optischen Gründen", "Weil sie oft Netz- und Kleinspannungsbereiche trennen und vor Störungen schützen", "Damit das Gerät schwerer ist", "Sie sind überflüssig"],
-        "richtig": 1,
-        "erklaerung": "Sie sind Teil der Sicherheit und der Funktion des Geräts."
-      },
-      {
-        "frage": "Wozu dient beim ersten Einschalten ein Labornetzteil mit Strombegrenzung?",
-        "antworten": ["Damit das Gerät lauter ist", "Damit bei einem verbliebenen Kurzschluss nur ein begrenzter Strom fließt", "Um Strom zu sparen", "Um das Gerät zu laden"],
-        "richtig": 1,
-        "erklaerung": "Die Begrenzung schützt das Gerät, falls noch ein Fehler drin ist."
-      },
-      {
-        "frage": "Was gehört nach Arbeiten an einem Gerät mit eingebautem Netzteil dazu?",
-        "antworten": ["Gar nichts", "Eine Sicherheitsprüfung durch eine Elektrofachkraft", "Ein Foto für soziale Netzwerke", "Ein neues Netzkabel, immer"],
-        "richtig": 1,
-        "erklaerung": "Nach Eingriffen an netzbetriebenen Geräten prüft eine Fachkraft, dass das Gerät sicher ist."
-      }
+  "quiz": [
+   {
+    "frage": "Das Display ist dunkel, aber mit einer schräg gehaltenen Taschenlampe siehst du schwach die Anzeige. Was ist wahrscheinlich defekt?",
+    "antworten": [
+     "Der Prozessor",
+     "Die Hintergrundbeleuchtung",
+     "Die Tasten",
+     "Der Lautsprecher"
     ],
-    "sicherheit": {
-      "stufe": "achtung",
-      "text": "Ein Gerät mit eingebautem Netzteil erst nach vollständigem Zusammenbau einstecken – nie offen betreiben. Nach Eingriffen am Netzteil-Bereich Sicherheitsprüfung durch eine Elektrofachkraft."
-    },
-    "quellen": [
-      {"titel": "Wikipedia: Elektrofachkraft", "url": "https://de.wikipedia.org/wiki/Elektrofachkraft"},
-      {"titel": "Wikipedia: Spannungsquelle", "url": "https://de.wikipedia.org/wiki/Spannungsquelle"},
-      {"titel": "Wikipedia: Repair-Café", "url": "https://de.wikipedia.org/wiki/Repair-Café"}
+    "richtig": 1,
+    "erklaerung": "Das LCD zeigt noch etwas an, nur das Licht dahinter fehlt."
+   },
+   {
+    "frage": "Das LCD-Glas ist gebrochen. Was hilft?",
+    "antworten": [
+     "Mit Kleber reparieren",
+     "Nur der Ersatz des Display-Moduls",
+     "Kontrast höher drehen",
+     "Kontaktspray"
     ],
-    "dauer_min": 6,
-    "stufe": 2
-  }
+    "richtig": 1,
+    "erklaerung": "Gebrochenes LCD-Glas lässt sich nicht reparieren. Gesucht wird ein passendes Ersatzmodul."
+   },
+   {
+    "frage": "Am Display fehlen einzelne Zeilen, und es ändert sich, wenn man leicht auf den Rand drückt. Was ist eine typische Ursache?",
+    "antworten": [
+     "Ein Kontaktproblem am Folienleiter oder Leitgummi-Streifen",
+     "Der Quarz",
+     "Das Netzkabel",
+     "Zu wenig Speicher"
+    ],
+    "richtig": 0,
+    "erklaerung": "Druckempfindliche Fehler deuten auf Kontaktprobleme an der Verbindung zum Display hin."
+   }
+  ],
+  "sicherheit": {
+   "stufe": "gefahr",
+   "text": "Wechselrichter für Leuchtfolien und Kaltkathodenröhren erzeugen hohe Spannungen – nicht öffnen, nicht im Betrieb berühren, Fachwerkstatt. Gebrochenes Glas: Schnittgefahr, Handschuhe tragen; Flüssigkristall nicht in Mund oder Augen bringen, danach Hände waschen."
+  },
+  "quellen": [
+   {
+    "titel": "Wikipedia: Flüssigkristallanzeige",
+    "url": "https://de.wikipedia.org/wiki/Flüssigkristallanzeige"
+   },
+   {
+    "titel": "Wikipedia: Hintergrundbeleuchtung",
+    "url": "https://de.wikipedia.org/wiki/Hintergrundbeleuchtung"
+   },
+   {
+    "titel": "Wikipedia: Kaltkathodenröhre",
+    "url": "https://de.wikipedia.org/wiki/Kaltkathodenröhre"
+   },
+   {
+    "titel": "Wikipedia: Elektrolumineszenz",
+    "url": "https://de.wikipedia.org/wiki/Elektrolumineszenz"
+   },
+   {
+    "titel": "Wikipedia: Fluoreszenzanzeige",
+    "url": "https://de.wikipedia.org/wiki/Fluoreszenzanzeige"
+   },
+   {
+    "titel": "Wikipedia: Segmentanzeige",
+    "url": "https://de.wikipedia.org/wiki/Segmentanzeige"
+   }
+  ],
+  "dauer_min": 9,
+  "stufe": 3
+ },
+ {
+  "id": "ersatzteile-finden",
+  "modul": "E",
+  "titel": "Ersatzteile finden",
+  "ziel": "Du findest für ein defektes Bauteil das Original oder einen gleichwertigen Ersatz und erkennst ungeeignete Angebote.",
+  "erklaerung": "Zuerst wird das Teil genau bestimmt: Aufdruck abschreiben, Foto machen, Kürzel auf der Platine notieren und, wenn vorhanden, in der Ersatzteilliste der Serviceanleitung nachschlagen. Mit der Typbezeichnung findet man das Datenblatt. Dann gibt es mehrere Wege. Standardbauteile – Widerstände, Kondensatoren, Dioden, gängige Transistoren und Regler – bekommt man fast immer neu im Elektronik-Fachhandel. Ist der genaue Typ nicht mehr lieferbar, sucht man einen Vergleichstyp: Die wichtigen Kennwerte (Spannung, Strom, Leistung, Frequenz) müssen gleich oder besser sein, und Bauform und Anschlussbelegung müssen passen – oder sich anpassen lassen. Für Spezialteile wie Hersteller-Chips, Displays, Tastaturmatten oder Gehäuseteile helfen: der Ersatzteildienst des Herstellers, Restbestände alter Lagerware, gebrauchte Spendergeräte desselben oder eines baugleichen Modells, Reparatur-Treffs und Fachforen. Vorsicht bei seltenen Chips zu auffällig niedrigen Preisen: Gefälschte oder umgelabelte Teile sind ein bekanntes Problem. Für Elkos gilt: gleiche Kapazität, Spannung gleich oder höher, möglichst 105-°C-Typ und, wo nötig, Low-ESR.",
+  "merksatz": "Erst genau bestimmen, dann Original, Vergleichstyp oder Spendergerät – Kennwerte nie unterschreiten.",
+  "interaktiv": {
+   "typ": "zuordnen",
+   "titel": "Ersatzteil-Detektiv",
+   "ablauf": "Eine Teil-Karte mit Kennwerten des Originals (zum Beispiel Transistor, Elko, Spannungsregler, Sicherung). Darunter vier Angebote. Der Spieler wählt das passende; bei falscher Wahl zeigt die App, welcher Kennwert nicht passt (zu wenig Spannung, falsche Bauform, andere Beinfolge, falsche Auslösecharakteristik). Bonusrunde: Spendergerät-Suche – welche Modelle teilen sich laut fiktiver Ersatzteilliste dieselbe Platine?"
+  },
+  "quiz": [
+   {
+    "frage": "Ein Original-Transistor ist nicht mehr lieferbar. Was muss ein Vergleichstyp erfüllen?",
+    "antworten": [
+     "Nur gleiche Farbe",
+     "Kennwerte gleich oder besser und passende Bauform und Anschlussbelegung",
+     "Nur gleicher Preis",
+     "Er muss vom selben Jahr sein"
+    ],
+    "richtig": 1,
+    "erklaerung": "Elektrische Werte und Beinfolge müssen passen. Sonst funktioniert der Ersatz nicht oder geht kaputt."
+   },
+   {
+    "frage": "Wo findet man am ehesten einen nicht mehr hergestellten Spezialchip eines Geräteherstellers?",
+    "antworten": [
+     "In jedem Baumarkt",
+     "In Spendergeräten desselben oder eines baugleichen Modells",
+     "Im Supermarkt",
+     "Man kann ihn aus Widerständen bauen"
+    ],
+    "richtig": 1,
+    "erklaerung": "Spezialteile gibt es meist nur noch gebraucht aus Geräten derselben Baureihe."
+   },
+   {
+    "frage": "Ein seltener Chip wird zu einem auffällig niedrigen Preis angeboten. Worauf solltest du achten?",
+    "antworten": [
+     "Auf gar nichts",
+     "Auf das Risiko gefälschter oder umgelabelter Teile",
+     "Nur auf die Lieferzeit",
+     "Auf die Farbe der Verpackung"
+    ],
+    "richtig": 1,
+    "erklaerung": "Gefälschte Chips sind ein bekanntes Problem. Seriöse Händler und Prüfungen nach dem Einbau helfen."
+   }
+  ],
+  "sicherheit": {
+   "stufe": "hinweis",
+   "text": "Sicherheitsrelevante Teile (Netzsicherungen, Netzteil-Bauteile, Netzkabel) nur gegen exakt gleichwertige Originale tauschen lassen – am besten durch eine Fachwerkstatt."
+  },
+  "quellen": [
+   {
+    "titel": "Wikipedia: Datenblatt",
+    "url": "https://de.wikipedia.org/wiki/Datenblatt"
+   },
+   {
+    "titel": "Wikipedia (engl.): New old stock",
+    "url": "https://en.wikipedia.org/wiki/New_old_stock"
+   },
+   {
+    "titel": "Wikipedia (engl.): Obsolescence",
+    "url": "https://en.wikipedia.org/wiki/Obsolescence"
+   },
+   {
+    "titel": "Wikipedia: Repair-Café",
+    "url": "https://de.wikipedia.org/wiki/Repair-Café"
+   }
+  ],
+  "dauer_min": 7,
+  "stufe": 2
+ },
+ {
+  "id": "nachbauen-emulieren",
+  "modul": "E",
+  "titel": "Wenn es kein Ersatzteil mehr gibt: nachbauen und nachbilden",
+  "ziel": "Du kennst realistische Wege, nicht mehr lieferbare Teile zu ersetzen, und kannst den Aufwand ehrlich einschätzen.",
+  "erklaerung": "Gibt es ein Teil nirgends mehr, ist ein Gerät nicht automatisch verloren – aber der Aufwand steigt. Ein bewährter Stufenplan: Erstens ein Vergleichstyp, notfalls in anderer Bauform mit kleiner Adapterplatine; solche Platinen kann man heute auch in kleinen Stückzahlen günstig fertigen lassen. Zweitens ein Spendergerät oder eine gebrauchte Platine. Drittens die Funktion nachbilden: Ein programmierbarer Mikrocontroller oder ein programmierbarer Logikbaustein kann die Aufgabe eines alten Chips übernehmen, wenn bekannt ist, was dieser Chip genau tut. Bei Displays geht das so: Ein Mikrocontroller liest die Signale mit, die das Gerät an das alte Display schickt, und zeichnet damit ein modernes Display. Für einige Geräte gibt es solche Projekte aus Bastlergemeinschaften – für jedes andere Gerät muss man die Signale erst mit einem Logikanalysator aufzeichnen und verstehen und dann programmieren. Das ist ein Fortgeschrittenen-Projekt über Wochen, kein Nachmittag. Mechanische Teile wie Tastenhalter, Knöpfe, Clips oder Zahnräder lassen sich oft per 3D-Druck nachbauen, abgenutzte Tastenkontakte mit Leitlack oder Reparatur-Pads retten. Speicherbausteine mit Gerätesoftware sollte man vor Arbeiten sichern (auslesen) – nur für das eigene Gerät; Firmware nicht weitergeben, sie ist urheberrechtlich geschützt.",
+  "merksatz": "Vergleichstyp, Spender, Adapter, Nachbildung – in dieser Reihenfolge, und den Aufwand ehrlich schätzen.",
+  "interaktiv": {
+   "typ": "entscheidungsbaum",
+   "titel": "Teil nicht lieferbar – was nun?",
+   "ablauf": "Wischkarten-Entscheidungsbaum: Ist es ein Standardteil? Gibt es einen Vergleichstyp? Passt die Bauform? Gibt es Spendergeräte? Ist die Funktion dokumentiert? Am Ende steht ein Weg mit Aufwandsanzeige (Stunden, Werkzeug, Vorwissen) und Hinweis, welche Lektionen dafür nötig sind. Beispiele zum Durchspielen: Displaymodul, Spezialchip, abgebrochener Tastenhalter, abgenutzte Tastenkontakte."
+  },
+  "quiz": [
+   {
+    "frage": "Was ist bei einem nicht lieferbaren Teil meist der erste sinnvolle Schritt?",
+    "antworten": [
+     "Sofort einen Mikrocontroller programmieren",
+     "Nach einem Vergleichstyp suchen",
+     "Das Gerät wegwerfen",
+     "Das Teil weglassen"
+    ],
+    "richtig": 1,
+    "erklaerung": "Ein Vergleichstyp, notfalls mit Adapter, ist fast immer der einfachste Weg."
+   },
+   {
+    "frage": "Wie realistisch ist es, ein altes Display durch ein modernes mit Mikrocontroller-Übersetzer zu ersetzen?",
+    "antworten": [
+     "Ein Kinderspiel in fünf Minuten",
+     "Möglich, aber ohne fertiges Projekt ein aufwendiges Fortgeschrittenen-Projekt",
+     "Grundsätzlich unmöglich",
+     "Nur mit Original-Software des Herstellers"
+    ],
+    "richtig": 1,
+    "erklaerung": "Man muss die Signale aufzeichnen, verstehen und nachprogrammieren. Das ist machbar, braucht aber Zeit, Messtechnik und Programmierkenntnisse."
+   },
+   {
+    "frage": "Ein Kunststoff-Tastenhalter ist abgebrochen und nirgends erhältlich. Was bietet sich an?",
+    "antworten": [
+     "Mit Lot reparieren",
+     "Nachbau per 3D-Druck oder ein Teil aus einem Spendergerät",
+     "Kontaktspray",
+     "Einen Elko einbauen"
+    ],
+    "richtig": 1,
+    "erklaerung": "Mechanische Kleinteile lassen sich gut nachdrucken oder aus Spendergeräten übernehmen."
+   }
+  ],
+  "sicherheit": {
+   "stufe": "hinweis",
+   "text": "Eigenbauten nie an der Netzseite eines Geräts einsetzen. Nachbauten betreffen nur Kleinspannungs-Teile wie Logik, Anzeige, Tasten und Mechanik."
+  },
+  "quellen": [
+   {
+    "titel": "Wikipedia: Mikrocontroller",
+    "url": "https://de.wikipedia.org/wiki/Mikrocontroller"
+   },
+   {
+    "titel": "Wikipedia: Logikanalysator",
+    "url": "https://de.wikipedia.org/wiki/Logikanalysator"
+   },
+   {
+    "titel": "Wikipedia: 3D-Druck",
+    "url": "https://de.wikipedia.org/wiki/3D-Druck"
+   },
+   {
+    "titel": "Wikipedia: Erasable Programmable Read-Only Memory",
+    "url": "https://de.wikipedia.org/wiki/Erasable_Programmable_Read-Only_Memory"
+   },
+   {
+    "titel": "Wikipedia (engl.): Retrocomputing",
+    "url": "https://en.wikipedia.org/wiki/Retrocomputing"
+   }
+  ],
+  "dauer_min": 9,
+  "stufe": 3
+ },
+ {
+  "id": "reparatur-abschliessen",
+  "modul": "E",
+  "titel": "Zusammenbau, Test und Abschluss",
+  "ziel": "Du baust ein repariertes Gerät sicher zusammen, testest es gründlich und hältst fest, was gemacht wurde.",
+  "erklaerung": "Die Reparatur ist erst fertig, wenn das Gerät wieder sicher zusammengebaut ist. Vor dem Schließen: Liegen keine Schrauben, Drahtreste oder Lotkügelchen mehr im Gerät? Schüttel es vorsichtig und hör hin. Sind alle Stecker richtig herum und bis zum Anschlag gesteckt, Verriegelungen geschlossen? Sind Kabel so verlegt wie auf den Fotos, nirgends eingeklemmt oder an scharfen Kanten? Sind Isolierfolien, Abschirmbleche und Abstandshalter wieder an ihrem Platz? Diese Teile sind nicht überflüssig – sie trennen oft Netz- und Kleinspannungsbereiche voneinander. Profis schalten Kleinspannungsgeräte beim ersten Mal gern an einem Labornetzteil mit Strombegrenzung ein: Gibt es noch einen Kurzschluss, wird der Strom begrenzt, statt dass etwas abraucht. Danach alle Funktionen der Reihe nach testen und das Gerät eine Weile laufen lassen, denn manche Fehler zeigen sich erst warm. Bei Geräten mit eingebautem Netzteil, an denen gearbeitet wurde, gehört eine Sicherheitsprüfung durch eine Elektrofachkraft dazu (in Deutschland in VDE-Normen geregelt). Zum Schluss notieren: Symptom, Ursache, getauschte Teile, Datum – ein Zettel im Gerät hilft bei der nächsten Reparatur.",
+  "merksatz": "Nichts lose, nichts eingeklemmt, Isolierungen zurück – dann testen, laufen lassen, notieren.",
+  "interaktiv": {
+   "typ": "sortieren",
+   "titel": "Abschluss-Checkliste",
+   "ablauf": "Eine Checkliste zum Abhaken mit gezeichneten Prüfbildern: lose Schraube im Gehäuse finden, eingeklemmtes Kabel erkennen, fehlende Isolierfolie zurücksetzen, Stecker verriegeln. Danach Einschalt-Simulation an einem virtuellen Labornetzteil: Strombegrenzung einstellen, einschalten, Stromanzeige deuten (normal oder Kurzschluss). Zum Schluss ein Reparaturzettel zum Ausfüllen."
+  },
+  "quiz": [
+   {
+    "frage": "Warum gehören Isolierfolien und Abschirmbleche beim Zusammenbau zurück an ihren Platz?",
+    "antworten": [
+     "Nur aus optischen Gründen",
+     "Weil sie oft Netz- und Kleinspannungsbereiche trennen und vor Störungen schützen",
+     "Damit das Gerät schwerer ist",
+     "Sie sind überflüssig"
+    ],
+    "richtig": 1,
+    "erklaerung": "Sie sind Teil der Sicherheit und der Funktion des Geräts."
+   },
+   {
+    "frage": "Wozu dient beim ersten Einschalten ein Labornetzteil mit Strombegrenzung?",
+    "antworten": [
+     "Damit das Gerät lauter ist",
+     "Damit bei einem verbliebenen Kurzschluss nur ein begrenzter Strom fließt",
+     "Um Strom zu sparen",
+     "Um das Gerät zu laden"
+    ],
+    "richtig": 1,
+    "erklaerung": "Die Begrenzung schützt das Gerät, falls noch ein Fehler drin ist."
+   },
+   {
+    "frage": "Was gehört nach Arbeiten an einem Gerät mit eingebautem Netzteil dazu?",
+    "antworten": [
+     "Gar nichts",
+     "Eine Sicherheitsprüfung durch eine Elektrofachkraft",
+     "Ein Foto für soziale Netzwerke",
+     "Ein neues Netzkabel, immer"
+    ],
+    "richtig": 1,
+    "erklaerung": "Nach Eingriffen an netzbetriebenen Geräten prüft eine Fachkraft, dass das Gerät sicher ist."
+   }
+  ],
+  "sicherheit": {
+   "stufe": "achtung",
+   "text": "Ein Gerät mit eingebautem Netzteil erst nach vollständigem Zusammenbau einstecken – nie offen betreiben. Nach Eingriffen am Netzteil-Bereich Sicherheitsprüfung durch eine Elektrofachkraft."
+  },
+  "quellen": [
+   {
+    "titel": "Wikipedia: Elektrofachkraft",
+    "url": "https://de.wikipedia.org/wiki/Elektrofachkraft"
+   },
+   {
+    "titel": "Wikipedia: Spannungsquelle",
+    "url": "https://de.wikipedia.org/wiki/Spannungsquelle"
+   },
+   {
+    "titel": "Wikipedia: Repair-Café",
+    "url": "https://de.wikipedia.org/wiki/Repair-Café"
+   }
+  ],
+  "dauer_min": 6,
+  "stufe": 2
+ }
 ]

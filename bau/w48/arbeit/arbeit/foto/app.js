@@ -330,7 +330,7 @@ export async function starte(wurzel, opts = {}) {
     if (GZ.vorSchl !== schl) { GZ.vor = await grenzProbe(G, basis); GZ.vorSchl = schl; }
     return GZ.vor;
   }
-  async function grenzMessen(G, schritte, art) { const vor = await grenzBezug(G, schritte), nach = await grenzProbe(G, schritte); return G.tonPruefung(vor, nach, { nurClip: art === 'clip' }); }
+  async function grenzMessen(G, schritte, art) { const vor = await grenzBezug(G, schritte), nach = await grenzProbe(G, schritte); return G.tonPruefung(vor, nach, G.pruefOptionen(art)); }
   function grenzePlanen(alt) {
     if (!GZ.offen) { GZ.anker = alt; GZ.offen = true; }
     clearTimeout(GZ.timer); GZ.timer = setTimeout(grenzeLauf, 140);
@@ -342,7 +342,7 @@ export async function starte(wurzel, opts = {}) {
     const G = await grenzeModul(); if (!z.doc || !GZ.offen) return;
     const alt = GZ.anker, neu = z.doc.schritte, art = G.pruefungFuer(alt, neu);
     if (!art) { GZ.offen = false; return; }
-    const nr = ++GZ.nr, opts = { nurClip: art === 'clip' };
+    const nr = ++GZ.nr, opts = G.pruefOptionen(art);
     const lauf = (async () => {
       try {
         const pA = await grenzMessen(G, alt, art), pN = await grenzMessen(G, neu, art);

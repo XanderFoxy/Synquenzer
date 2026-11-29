@@ -1,0 +1,358 @@
+[
+  {
+    "id": "esd-schutz",
+    "modul": "D",
+    "titel": "ESD-Schutz – statische Ladung",
+    "ziel": "Du weißt, warum statische Entladung Bauteile zerstören kann, und schützt deinen Arbeitsplatz davor.",
+    "erklaerung": "Wenn du über einen Teppich läufst oder einen Pullover ausziehst, lädt sich dein Körper elektrisch auf. Berührst du dann etwas, entlädt sich das – manchmal mit spürbarem Funken. Viele Entladungen spürt man erst ab einigen tausend Volt, empfindliche Chips und Transistoren können aber schon bei deutlich weniger Schaden nehmen. Gemein: Der Schaden zeigt sich manchmal nicht sofort, sondern das Bauteil fällt später aus. Profis arbeiten deshalb ESD-geschützt (ESD steht für elektrostatische Entladung). Die wichtigsten Maßnahmen: ein Antistatik-Armband, das über einen eingebauten Widerstand von etwa einem Megaohm mit einer ESD-Matte oder einem passenden Erdungspunkt verbunden ist; Platinen an den Kanten anfassen, nicht an Bauteilen oder Kontakten; Bauteile und Platinen in Antistatik-Beuteln aufbewahren; keine Kunststofftüten, Wollpullover oder Teppich am Arbeitsplatz. Ohne Ausrüstung hilft zumindest, sich vor dem Anfassen an einem blanken, geerdeten Metallteil zu entladen.",
+    "merksatz": "Erst entladen, dann anfassen – Platinen an den Kanten halten.",
+    "interaktiv": {
+      "typ": "fehler-finden",
+      "titel": "Funken-Jagd am Arbeitsplatz",
+      "ablauf": "Eine gezeichnete Werkbank-Szene. Der Spieler findet und tippt Risiken an: Teppich, Wollpullover, Plastiktüte mit Platine, Finger auf den Chip-Beinchen, fehlendes Armband. Jedes Antippen tauscht das Risiko gegen die sichere Variante (ESD-Matte, Baumwolle, Antistatik-Beutel, Griff an der Kante, Armband). Fortschrittsbalken bis zum sicheren Arbeitsplatz."
+    },
+    "quiz": [
+      {
+        "frage": "Warum ist in einem Antistatik-Armband ein Widerstand von etwa einem Megaohm eingebaut?",
+        "antworten": ["Damit es schneller entlädt", "Damit sich Ladung sanft ableitet und die Verbindung für dich sicherer ist", "Als Schmuck", "Damit es leuchtet"],
+        "richtig": 1,
+        "erklaerung": "Der Widerstand lässt die Ladung langsam abfließen und begrenzt den Strom durch den Körper."
+      },
+      {
+        "frage": "Wo fasst du eine Platine am besten an?",
+        "antworten": ["An den Chips", "An den Steckkontakten", "An den Kanten", "Egal"],
+        "richtig": 2,
+        "erklaerung": "An den Kanten berührst du keine empfindlichen Bauteile oder Leiterbahnen."
+      },
+      {
+        "frage": "Ein Chip zeigt nach einer Entladung keinen sichtbaren Schaden. Ist er sicher heil?",
+        "antworten": ["Ja", "Nicht unbedingt – Schäden können sich später zeigen", "Nur wenn er warm ist", "Ja, Chips sind unempfindlich"],
+        "richtig": 1,
+        "erklaerung": "ESD-Schäden können verborgen sein und erst später zum Ausfall führen."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "hinweis",
+      "text": "Nie direkt ohne Schutzwiderstand an Erde anschließen. ESD-Armbänder sind für ausgesteckte Kleinspannungsarbeit gedacht, nicht für Arbeiten an Netzspannung."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Elektrostatische Entladung", "url": "https://de.wikipedia.org/wiki/Elektrostatische_Entladung"},
+      {"titel": "Wikipedia: Antistatikband", "url": "https://de.wikipedia.org/wiki/Antistatikband"},
+      {"titel": "Wikipedia (engl.): Antistatic bag", "url": "https://en.wikipedia.org/wiki/Antistatic_bag"}
+    ],
+    "dauer_min": 5,
+    "stufe": 1
+  },
+  {
+    "id": "arbeitsplatz-werkzeug",
+    "modul": "D",
+    "titel": "Arbeitsplatz, Werkzeug und Dokumentation",
+    "ziel": "Du richtest einen sicheren Arbeitsplatz ein und dokumentierst jeden Schritt so, dass der Zusammenbau gelingt.",
+    "erklaerung": "Viele Reparaturen scheitern nicht an der Elektronik, sondern am Zusammenbau. Darum machen Profis vor jedem Schritt ein Foto: vor dem Öffnen, vor jedem gelösten Kabel, vor jedem ausgelöteten Bauteil. Schrauben sortiert man nach Ort in Schälchen oder auf eine Magnetmatte – und notiert, wo lange und kurze Schrauben saßen, denn eine zu lange Schraube kann von innen eine Platine beschädigen. Kabel und Stecker beschriftet man mit Klebeband. Zum Grundwerkzeug gehören: Schraubendreher in passenden Größen (Kreuzschlitz gibt es in verschiedenen Formen, dazu Torx), Kunststoff-Hebelwerkzeuge zum Öffnen von Gehäusen, eine Pinzette, ein Seitenschneider, ein Multimeter, eine temperaturgeregelte Lötstation, Entlötlitze, Isopropanol und Pinsel. Dazu gutes Licht und eine Lupe. Der Platz sollte frei von Flüssigkeiten sein, der Lötkolben braucht eine feste Ablage, und für Lötdämpfe sorgt man für frische Luft oder eine Absaugung.",
+    "merksatz": "Foto vor jedem Schritt – Schrauben nach Ort sortieren.",
+    "interaktiv": {
+      "typ": "zuordnen",
+      "titel": "Werkzeug-Kiste",
+      "ablauf": "Gezeichnete Werkzeuge werden den passenden Aufgaben zugeordnet (Gehäuse aufhebeln, SMD-Teil greifen, Lot entfernen, Durchgang prüfen, Draht kürzen). Danach Zerlege-Spiel: Ein gezeichnetes Gerät wird Schritt für Schritt geöffnet; vor jedem Schritt muss der Spieler das Foto-Symbol antippen, sonst fehlt es später beim Zusammenbau."
+    },
+    "quiz": [
+      {
+        "frage": "Warum notiert man, wo lange und kurze Schrauben saßen?",
+        "antworten": ["Aus Ordnungsliebe", "Weil eine zu lange Schraube von innen Platinen oder Bauteile beschädigen kann", "Weil Schrauben sonst rosten", "Das ist unnötig"],
+        "richtig": 1,
+        "erklaerung": "Lange Schrauben im falschen Loch können durchstechen und Schaden anrichten."
+      },
+      {
+        "frage": "Wann macht man Fotos bei einer Reparatur?",
+        "antworten": ["Nur am Ende", "Vor jedem Schritt, besonders vor dem Lösen von Kabeln und Bauteilen", "Gar nicht", "Nur wenn etwas kaputt ist"],
+        "richtig": 1,
+        "erklaerung": "Fotos sind die beste Anleitung für den Zusammenbau."
+      },
+      {
+        "frage": "Womit öffnet man verklipste Kunststoffgehäuse am schonendsten?",
+        "antworten": ["Mit einem Küchenmesser", "Mit Kunststoff-Hebelwerkzeugen", "Mit einem großen Schraubendreher", "Mit Gewalt"],
+        "richtig": 1,
+        "erklaerung": "Kunststoff-Hebel verkratzen weniger und brechen Clips seltener ab."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "hinweis",
+      "text": "Lötkolben immer in die Ablage legen, keine brennbaren Dinge in der Nähe. Für frische Luft sorgen."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Repair-Café", "url": "https://de.wikipedia.org/wiki/Repair-Café"},
+      {"titel": "Wikipedia: Lötkolben", "url": "https://de.wikipedia.org/wiki/Lötkolben"}
+    ],
+    "dauer_min": 5,
+    "stufe": 1
+  },
+  {
+    "id": "loeten",
+    "modul": "D",
+    "titel": "Löten",
+    "ziel": "Du kannst eine saubere Lötstelle setzen und eine gute von einer schlechten unterscheiden.",
+    "erklaerung": "Beim Löten verbindet flüssiges Lot ein Bauteilbein mit der Kupferfläche (Pad) der Platine. Das Lot hat innen eine Seele aus Flussmittel, das die Metalloberflächen reinigt, damit das Lot gut fließt. Ablauf: Die Spitze des Lötkolbens wird verzinnt und sauber gehalten (feuchter Schwamm oder Messingwolle). Dann Pad und Bein gleichzeitig ein bis zwei Sekunden erhitzen, das Lot an die Lötstelle führen – nicht an die Spitze –, bis es rundherum fließt. Erst das Lot wegnehmen, dann den Kolben, und nichts bewegen, bis die Stelle erstarrt ist. Eine gute Lötstelle ist glatt, umfließt das Bein und läuft flach wie ein kleiner Kegel aus. Bleihaltiges Lot glänzt, bleifreies sieht matter aus – das ist normal. Schlecht sind: eine Kugel, die das Pad nicht benetzt, eine krisselige, matte Oberfläche (kalte Lötstelle, oft durch Bewegen beim Erstarren), zu viel Lot oder eine Brücke zur Nachbarstelle. Geräte aus der Zeit vor 2006 enthalten in der EU meist bleihaltiges Lot; danach wurde bleifrei Pflicht. Eine Temperatur um 300 bis 350 °C ist für bleihaltiges Lot üblich, bleifreies braucht etwas mehr.",
+    "merksatz": "Pad und Bein heizen, Lot an die Stelle, erst Lot weg, dann Kolben weg.",
+    "interaktiv": {
+      "typ": "loet-quiz",
+      "titel": "Lötstellen-Richter",
+      "ablauf": "Runde 1: Gezeichnete Lötstellen werden beurteilt: gut, kalt, zu wenig Lot, zu viel Lot, Brücke, Kugel ohne Benetzung. Runde 2: Timing-Spiel – Spieler hält den Kolben-Knopf gedrückt, ein Balken zeigt die Erwärmung; zur richtigen Zeit Lot zuführen und loslassen. Zu kurz ergibt eine kalte, zu lang eine verbrannte Stelle.",
+      "daten": {
+        "lotstellen": ["gut", "kalt", "zu wenig Lot", "zu viel Lot", "Lötbrücke", "Kugel ohne Benetzung"]
+      }
+    },
+    "quiz": [
+      {
+        "frage": "Wohin führt man das Lot beim Löten?",
+        "antworten": ["An die Lötspitze", "An die erhitzte Lötstelle aus Pad und Bein", "Auf das Bauteil", "Neben die Platine"],
+        "richtig": 1,
+        "erklaerung": "Das Lot soll an der erhitzten Stelle schmelzen, damit es dort fließt und benetzt."
+      },
+      {
+        "frage": "Eine Lötstelle sieht krisselig und matt aus und hat feine Risse. Was ist sie wahrscheinlich?",
+        "antworten": ["Eine perfekte Lötstelle", "Eine kalte Lötstelle", "Eine bleifreie Lötstelle, alles gut", "Eine Lötbrücke"],
+        "richtig": 1,
+        "erklaerung": "Krisselig mit Rissen deutet auf eine kalte oder beim Erstarren bewegte Lötstelle hin. Nachlöten."
+      },
+      {
+        "frage": "In welcher Reihenfolge nimmt man am Ende Lot und Kolben weg?",
+        "antworten": ["Erst den Kolben, dann das Lot", "Erst das Lot, dann den Kolben", "Beides gleichzeitig", "Egal"],
+        "richtig": 1,
+        "erklaerung": "Erst das Lot, dann den Kolben – sonst friert der Lotdraht an der Stelle fest."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Die Lötspitze ist über 300 °C heiß. Kolben nur in der Ablage abstellen. Lötdämpfe nicht einatmen, für Absaugung oder frische Luft sorgen. Nach dem Arbeiten mit bleihaltigem Lot Hände waschen, am Arbeitsplatz nicht essen."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Löten", "url": "https://de.wikipedia.org/wiki/Löten"},
+      {"titel": "Wikipedia: Lot (Metall)", "url": "https://de.wikipedia.org/wiki/Lot_(Metall)"},
+      {"titel": "Wikipedia: Flussmittel (Löten)", "url": "https://de.wikipedia.org/wiki/Flussmittel_(Löten)"},
+      {"titel": "Wikipedia: RoHS-Richtlinien", "url": "https://de.wikipedia.org/wiki/RoHS-Richtlinien"}
+    ],
+    "dauer_min": 10,
+    "stufe": 2
+  },
+  {
+    "id": "entloeten",
+    "modul": "D",
+    "titel": "Entlöten",
+    "ziel": "Du kannst Bauteile auslöten, ohne Pads und Leiterbahnen zu beschädigen.",
+    "erklaerung": "Entlöten ist oft schwieriger als Löten, weil altes Lot zäh wird und Pads auf alten Platinen leicht abreißen. Zwei Werkzeuge helfen: Entlötlitze ist ein Kupfergeflecht, das flüssiges Lot aufsaugt. Man legt sie auf die Lötstelle, drückt den heißen Kolben darauf und zieht sie nach dem Aufsaugen zusammen mit dem Kolben weg. Eine Entlötpumpe saugt das flüssige Lot mit einem Kolben ab. Ein Profi-Trick: Erst etwas frisches Lot auf die alte Stelle geben – das mischt sich mit dem alten und schmilzt leichter. Zusätzliches Flussmittel hilft ebenfalls. Nie mit Kraft am Bauteil ziehen; wenn es nicht nachgibt, ist noch Lot im Loch. Bei Platinen mit Durchkontaktierungen reißt man sonst die Hülse im Loch heraus. Bauteile mit vielen Beinen, die ohnehin defekt sind, kann man vorsichtig an den Beinen abschneiden und die Reste einzeln auslöten. SMD-Teile entlötet man mit Heißluft oder zwei Kolben – das ist Fortgeschrittenen-Arbeit. Zum Schluss Flussmittelreste mit Isopropanol entfernen.",
+    "merksatz": "Erst frisches Lot dazu, dann absaugen – nie mit Gewalt ziehen.",
+    "interaktiv": {
+      "typ": "sortieren",
+      "titel": "Entlöt-Reihenfolge",
+      "ablauf": "Karten mit Arbeitsschritten (Foto machen, Gerät ausstecken, frisches Lot zugeben, Litze auflegen, Kolben aufdrücken, Litze und Kolben zusammen abheben, Bauteil prüfen, Flussmittel reinigen) in die richtige Reihenfolge ziehen. Fehler-Szenen: Pad reißt ab, weil zu früh gezogen wurde – mit Erklärung."
+    },
+    "quiz": [
+      {
+        "frage": "Warum gibt man vor dem Entlöten frisches Lot auf eine alte Lötstelle?",
+        "antworten": ["Damit es besser aussieht", "Weil sich frisches Lot mit dem alten mischt und die Stelle leichter schmilzt", "Damit das Bauteil fester sitzt", "Das ist ein Fehler"],
+        "richtig": 1,
+        "erklaerung": "Frisches Lot mit Flussmittel verbessert den Wärmeübergang und macht altes Lot wieder fließfähig."
+      },
+      {
+        "frage": "Ein Bauteil lässt sich nach dem Absaugen nicht herausziehen. Was tust du?",
+        "antworten": ["Fester ziehen", "Noch einmal entlöten, bis kein Lot mehr im Loch ist", "Mit dem Hammer nachhelfen", "Das Bein abbrechen"],
+        "richtig": 1,
+        "erklaerung": "Wenn es klemmt, ist noch Lot im Loch. Mit Kraft reißt man Pads oder Durchkontaktierungen heraus."
+      },
+      {
+        "frage": "Was ist Entlötlitze?",
+        "antworten": ["Ein Lötdraht mit Flussmittel", "Ein Kupfergeflecht, das flüssiges Lot aufsaugt", "Ein Kabel für den Lötkolben", "Ein Reinigungsschwamm"],
+        "richtig": 1,
+        "erklaerung": "Das feine Kupfergeflecht saugt flüssiges Lot durch Kapillarwirkung auf."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Nur an ausgesteckten Geräten entlöten. Auf Netzteil-Platinen nicht arbeiten (geladene Elkos). Heißes Lot kann spritzen – Augen schützen."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Entlötlitze", "url": "https://de.wikipedia.org/wiki/Entlötlitze"},
+      {"titel": "Wikipedia: Entlötpumpe", "url": "https://de.wikipedia.org/wiki/Entlötpumpe"},
+      {"titel": "Wikipedia (engl.): Desoldering", "url": "https://en.wikipedia.org/wiki/Desoldering"}
+    ],
+    "dauer_min": 8,
+    "stufe": 2
+  },
+  {
+    "id": "platinen-leiterbahnen",
+    "modul": "D",
+    "titel": "Platinen und Leiterbahnen",
+    "ziel": "Du verstehst den Aufbau einer Platine, findest Risse in Leiterbahnen und kennst einfache Reparaturen.",
+    "erklaerung": "Eine Platine (Leiterplatte) ist eine Trägerplatte mit Kupferbahnen, die die Bauteile verbinden. Ältere und günstige Geräte haben oft einseitige Platinen aus bräunlichem Hartpapier; es ist spröder, und die Pads lösen sich bei zu viel Hitze leichter. Hochwertigere Platinen bestehen aus Glasfaser-Epoxid (oft grün, FR-4) und haben Kupfer auf beiden Seiten oder in mehreren Lagen. Ein grüner oder andersfarbiger Lack (Lötstopplack) schützt die Bahnen, der weiße Aufdruck (Bestückungsdruck) zeigt die Bauteilkürzel. Kleine metallisierte Löcher, Durchkontaktierungen, verbinden die Lagen. Bauteile werden entweder durch Löcher gesteckt (bedrahtet) oder auf die Oberfläche gelötet (SMD). Nach Stößen, Stürzen oder Druck auf das Gehäuse können Leiterbahnen feine Haarrisse bekommen – mit der Lupe und der Durchgangsprüfung findet man sie. Reparatur: den Lack an beiden Seiten des Risses vorsichtig abschaben, die Stelle verzinnen und mit einem dünnen Draht überbrücken. Korrosion durch ausgelaufene Batterien oder Elkos reinigt man gründlich und prüft danach jede betroffene Bahn.",
+    "merksatz": "Lupe und Piepser finden den Riss – ein Draht überbrückt ihn.",
+    "interaktiv": {
+      "typ": "fehler-finden",
+      "titel": "Leiterbahn-Verfolgung",
+      "ablauf": "Eine gezeichnete, zoombare Platine (zweiseitig umschaltbar). Aufgabe 1: einer Bahn von einem Chip-Pin zum Stecker folgen, auch über eine Durchkontaktierung auf die Rückseite. Aufgabe 2: Nach einem simulierten Stoß einen Haarriss finden (Lupe und Durchgangsprüfung). Aufgabe 3: Reparaturschritte in Reihenfolge bringen."
+    },
+    "quiz": [
+      {
+        "frage": "Wozu dienen Durchkontaktierungen?",
+        "antworten": ["Zur Befestigung der Platine", "Sie verbinden Leiterbahnen auf verschiedenen Lagen", "Zur Kühlung", "Als Schraubenlöcher"],
+        "richtig": 1,
+        "erklaerung": "Durchkontaktierungen sind metallisierte Löcher, die Lagen elektrisch verbinden."
+      },
+      {
+        "frage": "Nach einem Stoß gegen das Gerät funktionieren einige Tasten nicht. Wonach suchst du auf der Platine?",
+        "antworten": ["Nach zu hellen Farben", "Nach Haarrissen in Leiterbahnen und gebrochenen Lötstellen", "Nach Staub", "Nach dem Typenschild"],
+        "richtig": 1,
+        "erklaerung": "Mechanische Schläge können Bahnen und Lötstellen reißen lassen."
+      },
+      {
+        "frage": "Wie repariert man eine gerissene Leiterbahn?",
+        "antworten": ["Mit Klebeband", "Lack abschaben, verzinnen, mit dünnem Draht überbrücken", "Mit Kontaktspray", "Mit Bleistift drüber malen"],
+        "richtig": 1,
+        "erklaerung": "Ein dünner, angelöteter Draht stellt die Verbindung dauerhaft wieder her."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "hinweis",
+      "text": "Ausgelaufene Batteriesäure und Elko-Elektrolyt nicht mit bloßen Händen anfassen; Handschuhe tragen und gründlich reinigen."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Leiterplatte", "url": "https://de.wikipedia.org/wiki/Leiterplatte"},
+      {"titel": "Wikipedia: Leiterbahn", "url": "https://de.wikipedia.org/wiki/Leiterbahn"},
+      {"titel": "Wikipedia: Durchkontaktierung", "url": "https://de.wikipedia.org/wiki/Durchkontaktierung"},
+      {"titel": "Wikipedia: Hartpapier", "url": "https://de.wikipedia.org/wiki/Hartpapier"},
+      {"titel": "Wikipedia: Lötstopplack", "url": "https://de.wikipedia.org/wiki/Lötstopplack"}
+    ],
+    "dauer_min": 8,
+    "stufe": 2
+  },
+  {
+    "id": "flachbandkabel-folienleiter",
+    "modul": "D",
+    "titel": "Flachbandkabel und Folienleiter",
+    "ziel": "Du löst und steckst Flachband- und Folienkabel richtig und erkennst ihre typischen Fehler.",
+    "erklaerung": "Flachbandkabel verbinden Platinen untereinander. Das klassische graue Flachbandkabel hat eine farbige Ader – meist rot – für Pin 1; die Stecker werden mit Schneidklemmen aufgepresst, die die Isolierung durchdringen. Feiner sind flexible Folienleiter (FFC oder FPC): dünne Kunststoffbänder mit aufgedruckten Kupferbahnen, die in kleine Klemmstecker gesteckt werden. Diese Stecker haben meist eine Verriegelung: eine Klappe, die man hochklappt, oder einen Schieber, den man herauszieht. Erst entriegeln, dann das Kabel gerade herausziehen – nie mit Gewalt. Beim Einsetzen auf die Kontaktseite achten, das Kabel gerade und bis zum Anschlag einschieben, dann verriegeln. Folienleiter vertragen kein scharfes Knicken; ein Bruch der Bahnen zeigt sich als fehlende Zeilen am Display oder tote Tasten, oft nur in bestimmten Stellungen. Manche Displays sind über aufgeklebte Folienkontakte oder Leitgummi-Streifen mit Druckkontakt angeschlossen – dort helfen manchmal Reinigen und gleichmäßiger Anpressdruck. Einen Ersatz-Folienleiter bestimmt man über Polzahl, Rastermaß (Abstand der Bahnen), Länge und ob die Kontakte an beiden Enden auf derselben oder auf entgegengesetzten Seiten liegen.",
+    "merksatz": "Erst entriegeln, dann ziehen – Folien nie knicken.",
+    "interaktiv": {
+      "typ": "zuordnen",
+      "titel": "Klemmstecker-Trainer",
+      "ablauf": "Animierter Klemmstecker in Großansicht (Klappe und Schieber als Varianten). Der Spieler muss in der richtigen Reihenfolge entriegeln, Kabel herausziehen, Kabel richtig herum gerade einsetzen und verriegeln. Falsche Reihenfolge zeigt die Folgen (Klappe bricht, Kabel schief). Danach Ersatzteil-Runde: Polzahl zählen, Rastermaß messen, Kontaktseite bestimmen."
+    },
+    "quiz": [
+      {
+        "frage": "Was markiert die farbige Ader eines grauen Flachbandkabels?",
+        "antworten": ["Masse", "Pin 1", "Plus", "Die Mitte"],
+        "richtig": 1,
+        "erklaerung": "Die farbige Ader zeigt Pin 1 – wichtig für die Steckrichtung."
+      },
+      {
+        "frage": "Wie löst du einen Folienleiter aus einem verriegelten Klemmstecker?",
+        "antworten": ["Kräftig ziehen", "Erst die Verriegelung öffnen, dann gerade herausziehen", "Mit einer Zange", "Abschneiden"],
+        "richtig": 1,
+        "erklaerung": "Ohne Entriegeln reißt die Folie oder die Klappe bricht."
+      },
+      {
+        "frage": "Welche Angaben brauchst du für einen passenden Ersatz-Folienleiter?",
+        "antworten": ["Nur die Farbe", "Polzahl, Rastermaß, Länge und Lage der Kontakte", "Nur die Länge", "Den Gerätenamen"],
+        "richtig": 1,
+        "erklaerung": "Nur wenn alle Werte stimmen, passt der Folienleiter mechanisch und elektrisch."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Flachbandkabel", "url": "https://de.wikipedia.org/wiki/Flachbandkabel"},
+      {"titel": "Wikipedia: Schneidklemme", "url": "https://de.wikipedia.org/wiki/Schneidklemme"},
+      {"titel": "Wikipedia (engl.): Flexible flat cable", "url": "https://en.wikipedia.org/wiki/Flexible_flat_cable"},
+      {"titel": "Wikipedia: Pitch (Elektronik)", "url": "https://de.wikipedia.org/wiki/Pitch_(Elektronik)"}
+    ],
+    "dauer_min": 7,
+    "stufe": 2
+  },
+  {
+    "id": "steckverbinder-kontakte",
+    "modul": "D",
+    "titel": "Steckverbinder und Kontakte",
+    "ziel": "Du erkennst gängige Steckverbinder, löst sie schonend und behebst Wackelkontakte.",
+    "erklaerung": "Steckverbinder verbinden Platinen, Kabel und Buchsen. Häufig sind Stiftleisten mit passenden Buchsen im Raster 2,54 mm oder kleiner, dazu Klinken- und Hohlstecker-Buchsen für Audio und Stromversorgung. Viele Stecker haben eine Rastnase, die man drücken muss, bevor man zieht – und man zieht immer am Stecker, nie an den Drähten. Mit den Jahren oxidieren Kontakte. Erstaunlich oft hilft es schon, einen Stecker im ausgesteckten Gerät ein paar Mal ab- und wieder anzustecken: Das reibt die Oxidschicht ab. Stärker verschmutzte Kontakte reinigt man mit Isopropanol und einem Pinsel; Kontaktsprays nur sparsam und passend zum Einsatz verwenden. Buchsen, die oft benutzt werden – Kopfhörer, Netzteil, Pedale –, leiden mechanisch: Ihre Lötstellen reißen oder die Federkontakte ermüden. Dann nachlöten oder gegen eine baugleiche Buchse tauschen. Vor dem Lösen mehrerer Stecker gilt wieder: Foto machen und beschriften.",
+    "merksatz": "Am Stecker ziehen, nie am Kabel – Ab- und Anstecken weckt müde Kontakte.",
+    "interaktiv": {
+      "typ": "zuordnen",
+      "titel": "Stecker-Memory",
+      "ablauf": "Memory-Paare aus gezeichnetem Steckverbinder und Name/Einsatz (Stiftleiste, Klemmstecker für Folien, Hohlstecker, Klinke, Flachbandstecker). Danach Wackelkontakt-Szene: Ton setzt aus, wenn am Kabel gewackelt wird – Spieler wählt die richtige Reihenfolge der Maßnahmen (Foto, ab- und anstecken, Lötstellen der Buchse prüfen, Buchse tauschen)."
+    },
+    "quiz": [
+      {
+        "frage": "Wie löst du einen Stecker mit Rastnase?",
+        "antworten": ["Am Kabel ziehen", "Rastnase drücken und am Steckergehäuse ziehen", "Mit dem Schraubendreher heraushebeln", "Abschneiden"],
+        "richtig": 1,
+        "erklaerung": "Rastnase lösen, dann am Gehäuse ziehen – so bleiben Drähte und Crimpkontakte heil."
+      },
+      {
+        "frage": "Was hilft oft schon gegen leicht oxidierte Steckkontakte?",
+        "antworten": ["Mehrmals ab- und wieder anstecken im ausgesteckten Gerät", "Öl", "Wasser", "Kräftig schütteln"],
+        "richtig": 0,
+        "erklaerung": "Das Stecken reibt die dünne Oxidschicht ab und stellt den Kontakt wieder her."
+      },
+      {
+        "frage": "Eine Kopfhörerbuchse knackt beim Bewegen des Steckers. Was ist eine häufige Ursache?",
+        "antworten": ["Der Quarz", "Gerissene Lötstellen der Buchse", "Die Farbe des Steckers", "Ein zu leises Lied"],
+        "richtig": 1,
+        "erklaerung": "Mechanisch belastete Buchsen reißen gern an den Lötstellen. Nachlöten hilft oft."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "hinweis",
+      "text": "Kontaktreiniger und Isopropanol sind brennbar. Nur im ausgesteckten Gerät verwenden und vollständig ablüften lassen."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Steckverbinder", "url": "https://de.wikipedia.org/wiki/Steckverbinder"},
+      {"titel": "Wikipedia: Stiftleiste", "url": "https://de.wikipedia.org/wiki/Stiftleiste"},
+      {"titel": "Wikipedia: Elektrischer Kontakt", "url": "https://de.wikipedia.org/wiki/Elektrischer_Kontakt"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "netzteile-verstehen",
+    "modul": "D",
+    "titel": "Netzteile verstehen",
+    "ziel": "Du verstehst, wie Netzteile arbeiten, erkennst die Gefahrenzone und wählst ein passendes Steckernetzteil.",
+    "erklaerung": "Ein Netzteil macht aus der Netzspannung die kleinen Gleichspannungen, die die Elektronik braucht. Ältere Geräte nutzen oft ein Linearnetzteil: Ein schwerer Trafo setzt die Spannung herunter, Dioden richten sie gleich, ein großer Elko glättet sie, ein Regler hält sie fest. Moderne Geräte nutzen Schaltnetzteile: Sie richten die Netzspannung direkt gleich – dabei entstehen rund 325 V Gleichspannung –, schalten sie sehr schnell ein und aus und übertragen sie über einen kleinen Trafo. Sie sind leicht und sparsam, enthalten aber auf der Primärseite hohe Spannungen und große Elkos, die nach dem Ausstecken geladen bleiben können. Darum gilt: Netzteile innen sind in diesem Kurs tabu. Viele Geräte bekommen ihren Strom aber von einem externen Steckernetzteil – dann führt das Gerät innen nur Kleinspannung, was für Reparaturen viel angenehmer ist. Beim Ersatz eines Steckernetzteils zählen vier Dinge vom Typenschild: gleiche Spannung, gleiche Art (Gleich- oder Wechselspannung – manche ältere Geräte brauchen Wechselspannung!), gleiche Polarität am Stecker (Symbol mit Plus oder Minus in der Mitte) und mindestens der gleiche Strom. Passen muss natürlich auch der Stecker.",
+    "merksatz": "Netzteil innen tabu – beim Steckernetzteil zählen Volt, Art, Polarität und Strom.",
+    "interaktiv": {
+      "typ": "zuordnen",
+      "titel": "Typenschild-Leser",
+      "ablauf": "Ein gezeichnetes Typenschild eines Geräts (zum Beispiel 12 V Gleichspannung, 1 A, Mitte Plus). Aus vier gezeichneten Steckernetzteilen wählt der Spieler den passenden Ersatz. Fallen: richtige Spannung, aber Wechselspannung; richtige Spannung, aber Mitte Minus; zu wenig Strom. Danach Blockbild eines Linear- und eines Schaltnetzteils, in dem die Gefahrenzonen rot markiert werden müssen."
+    },
+    "quiz": [
+      {
+        "frage": "Ein Gerät braucht 9 V Gleichspannung, 500 mA, Mitte Plus. Welches Steckernetzteil passt?",
+        "antworten": ["9 V Wechselspannung, 1 A", "9 V Gleichspannung, 1 A, Mitte Plus", "12 V Gleichspannung, 500 mA, Mitte Plus", "9 V Gleichspannung, 300 mA, Mitte Minus"],
+        "richtig": 1,
+        "erklaerung": "Spannung, Art und Polarität müssen stimmen; der Strom darf größer sein – das Gerät nimmt sich nur, was es braucht."
+      },
+      {
+        "frage": "Welche Spannung entsteht ungefähr, wenn ein Schaltnetzteil die Netzspannung direkt gleichrichtet?",
+        "antworten": ["5 V", "12 V", "rund 325 V", "1000 V"],
+        "richtig": 2,
+        "erklaerung": "Die Spitzen der 230-V-Wechselspannung liegen bei etwa 325 V. Darauf lädt sich der große Elko auf."
+      },
+      {
+        "frage": "Warum sind Geräte mit externem Steckernetzteil für Einsteiger angenehmer zu reparieren?",
+        "antworten": ["Weil sie billiger sind", "Weil im Gerät nur Kleinspannung anliegt", "Weil sie keine Elkos haben", "Weil sie nie kaputtgehen"],
+        "richtig": 1,
+        "erklaerung": "Die Netzspannung bleibt im Steckernetzteil. Im Gerät gibt es nur Kleinspannung."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "gefahr",
+      "text": "Netzteile nicht öffnen und nicht unter Spannung messen. Primär-Elkos können nach dem Ausstecken lebensgefährlich geladen sein. Defekte Netzteile: Fachwerkstatt oder geprüftes Ersatznetzteil."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Netzteil", "url": "https://de.wikipedia.org/wiki/Netzteil"},
+      {"titel": "Wikipedia: Schaltnetzteil", "url": "https://de.wikipedia.org/wiki/Schaltnetzteil"},
+      {"titel": "Wikipedia: Hohlstecker", "url": "https://de.wikipedia.org/wiki/Hohlstecker"},
+      {"titel": "Wikipedia (engl.): AC adapter", "url": "https://en.wikipedia.org/wiki/AC_adapter"}
+    ],
+    "dauer_min": 8,
+    "stufe": 2
+  }
+]

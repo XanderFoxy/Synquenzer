@@ -444,6 +444,7 @@
      "ziel": "Alles griffbereit, nichts geht verloren.",
      "tun": [
       "Seriennummer vom Typenschild abschreiben (für die Teileanfrage).",
+      "Eigene Daten vorher auf Diskette sichern: Ohne die Babyzellen geht der Speicher verloren, sobald der Netzstecker gezogen ist.",
       "Bedienungsanleitung des Herstellers herunterladen; Service-Handbuch über ein Musikerforum suchen.",
       "Platz mit weicher Decke, Schälchen für Schrauben, Handy für Fotos, Erdungsband.",
       "Wenn es noch geht: Mit Kopfhörern prüfen, ob das Gerät noch klingt. Das zeigt, ob nur das Display betroffen ist."
@@ -467,13 +468,12 @@
      "tun": [
       "Netzstecker ziehen und alle Kabel abziehen.",
       "Die vier Babyzellen aus dem Bodenfach nehmen und dabei auf ausgelaufene Zellen achten.",
-      "Einige Minuten warten, damit sich Netzteil-Elkos entladen.",
       "Gerät auf die weiche Decke legen. Jede Schraube fotografieren und nach Ort sortieren.",
       "Gehäuse langsam öffnen: Kabel zwischen Ober- und Unterteil sind kurz."
      ],
      "achtung": [
-      "Die Reihenfolge der Schrauben für dieses Modell ist nicht öffentlich belegt; das Service-Handbuch hilft.",
-      "Netzteil-Bereich nicht berühren."
+      "Das Gerät hat ein eingebautes Netzteil. Dessen Elkos können auch ausgesteckt noch gefährlich geladen sein – Warten allein ist keine Garantie. Netzteil-Bereich nicht berühren und nicht selbst entladen.",
+      "Die Reihenfolge der Schrauben für dieses Modell ist nicht öffentlich belegt; das Service-Handbuch hilft."
      ],
      "gefahr": "netz",
      "verweise": [
@@ -493,12 +493,12 @@
      "ziel": "Modul, Kabel und Licht-Versorgung erkennen.",
      "tun": [
       "Das Display sitzt in der Mitte des Bedienfelds, umgeben von zehn Tastern und acht Drehreglern.",
-      "Vom Modul aus den Kabeln folgen: Datenkabel zur Platine und, falls vorhanden, zwei Drähte zum Inverter.",
+      "Vom Modul aus den Kabeln mit den Augen folgen: Datenkabel zur Platine und, falls vorhanden, zwei Drähte zum Inverter.",
       "Alles fotografieren, bevor etwas gelöst wird. Typnummer des Moduls abschreiben."
      ],
      "achtung": [
       "Lage der Platinen für dieses Modell nicht belegt.",
-      "Einen Inverter nie im eingeschalteten Zustand berühren."
+      "Inverter und seine Kabel nicht anfassen – auch nicht im ausgesteckten Gerät."
      ],
      "gefahr": "hochspannung",
      "verweise": [
@@ -544,7 +544,7 @@
       {
        "id": "platine",
        "wenn": "Folienleiter eingerissen, Stecker ausgebrochen, Bauteile auf der Modulrückseite abgerissen, Platine gebrochen oder Licht bleibt dunkel.",
-       "dann": "Kabel, Stecker, Lötstellen und Inverter einzeln prüfen und ersetzen; dabei Elkos an der Display-Platine mitprüfen.",
+       "dann": "Kabel, Stecker und Lötstellen im ausgesteckten Gerät einzeln prüfen und ersetzen; dabei Elkos an der Display-Platine mitprüfen. Bleibt das Licht dunkel: den Inverter in der Fachwerkstatt prüfen lassen.",
        "verweise": [
         "fehler:flachband",
         "fehler:hintergrundlicht",
@@ -607,7 +607,7 @@
      "tun": [
       "Erdungsband anlegen.",
       "Kabel genau wie auf den Fotos anschließen; Stecker-Verriegelung schließen.",
-      "Licht-Kabel anschließen; ein LED-Licht nie an einen alten Inverter.",
+      "Licht-Kabel so anschließen wie vorher. Ein LED-Licht nie an einen alten Inverter – ein Umbau auf LED gehört in die Fachwerkstatt.",
       "Modul ohne Druck einsetzen, Schrauben nur leicht anziehen, Abstandshalter und Schaumstoff wieder einlegen."
      ],
      "verweise": [
@@ -621,22 +621,24 @@
     {
      "nr": 6,
      "titel": "Testen",
-     "ziel": "Alles funktioniert, bevor das Gehäuse ganz zu ist.",
+     "ziel": "Alles funktioniert – geprüft wird am geschlossenen Gerät.",
      "tun": [
-      "Nur einschalten, wenn nichts lose liegt und der Netzteil-Bereich abgedeckt ist.",
-      "Bild prüfen, Kontrastregler drehen, Licht auf gleichmäßige Helligkeit prüfen.",
+      "Vor dem Schließen: nichts lose im Gerät, alle Stecker verriegelt, Abschirmungen, Isolierfolien und Abdeckungen wieder an ihrem Platz.",
+      "Gehäuse vollständig schließen und verschrauben. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
+      "Erst dann einstecken und einschalten: Bild prüfen, Kontrastregler drehen, Licht auf gleichmäßige Helligkeit prüfen.",
       "Alle zehn Display-Taster und acht Drehregler einmal betätigen.",
       "Tastatur spielen, eine Diskette laden und speichern.",
       "Nach etwa einer halben Stunde nochmal prüfen (Wärme).",
-      "Erst dann Gehäuse schließen und die Babyzellen wieder einsetzen."
+      "Die Babyzellen wieder ins Bodenfach einsetzen und die gesicherten Daten zurückladen."
      ],
      "achtung": [
-      "Bleibt das Bild aus: Kabel und Kontrast prüfen, dann Fehlersuche Display."
+      "Bleibt das Bild aus: Gerät ausstecken, dann Kabel und Kontrast prüfen und die Fehlersuche Display durchgehen.",
+      "Wurde am Netzteil-Bereich gearbeitet, gehört eine Sicherheitsprüfung durch eine Elektrofachkraft dazu."
      ],
      "gefahr": "netz",
      "verweise": [
       "baum:display",
-      "sicherheit:eine-hand"
+      "sicherheit:netz-aus"
      ],
      "quellen": [
       "psrt-problems"
@@ -866,9 +868,9 @@
     },
     {
      "nr": 5,
-     "titel": "Bei LED: Inverter abklemmen",
+     "titel": "Einbau in der Fachwerkstatt",
      "tun": [
-      "Laut Händler die alte Licht-Versorgung abklemmen (zwei Bauteile) und einen SMD-Widerstand auf der Hauptplatine ändern; nur für Geübte.",
+      "Den Einbau – neue Leuchtfolie oder LED-Modul – eine Fachwerkstatt machen lassen: Beim LED-Umbau muss laut Händler die alte Licht-Versorgung (Inverter) abgeklemmt und ein Bauteil auf der Hauptplatine geändert werden.",
       "Eine Umbauanleitung für eine verwandte Gerätereihe warnt: Ohne Anpassung kann das LED-Licht oder der Inverter Schaden nehmen."
      ],
      "gefahr": "hochspannung",
@@ -1036,7 +1038,7 @@
      "titel": "Ein Kanal fehlt",
      "tun": [
       "Bei Auto-Reverse in beide Richtungen testen: Fehlt der Kanal in beiden, liegt es eher an der Elektronik als am Kopf.",
-      "Kopfkabel, Lötstellen und Elkos des fehlenden Kanals prüfen, Versorgungsspannung beider Kanäle vergleichen."
+      "Kopfkabel, Lötstellen und Elkos des fehlenden Kanals im ausgesteckten Gerät prüfen. Spannungen im laufenden Gerät misst bei eingebautem Netzteil die Fachwerkstatt."
      ],
      "verweise": [
       "fehler:kalte-loetstelle",
@@ -1046,7 +1048,8 @@
       "ak-onech",
       "sn-onech",
       "sam-audio"
-     ]
+     ],
+     "gefahr": "netz"
     },
     {
      "nr": 6,

@@ -60,12 +60,12 @@ export function tonPruefung(vor, nach, opts = {}) {
   return { ...bewerte(werte, opts), werte };
 }
 
-/** Welche Grenze ist verletzt? → { ok, grund, verletzt: string[] } */
+/** Welche Grenze ist verletzt? → { ok, grund, verletzt: string[] } (opts.nurClip: Clipping + Umkehr, opts.nurDetail: nur Clipping) */
 export function bewerte(w, opts = {}) {
   const G = GRENZE, v = [];
   if (w.clipNeu > G.clipNeuProzent) v.push('clipNeu');
-  if (w.umkehr > G.umkehrPromille) v.push('umkehr');
-  if (!opts.nurClip) {
+  if (!opts.nurDetail && w.umkehr > G.umkehrPromille) v.push('umkehr');
+  if (!opts.nurClip && !opts.nurDetail) {
     if (w.neuHell > G.neuHellProzent) v.push('neuHell');
     if (w.lichterZeichnung != null && w.lichterZeichnung < G.lichterZeichnung) v.push('lichterZeichnung');
     if (w.neuDunkel > G.neuDunkelProzent) v.push('neuDunkel');
@@ -89,7 +89,7 @@ const MASSE = ['clipNeu', 'umkehr', 'neuHell', 'lichterZeichnung', 'neuDunkel', 
  */
 export function erlaubt(alt, neu, opts = {}) {
   if (neu.ok) return true;
-  const ks = opts.nurClip ? ['clipNeu', 'umkehr'] : MASSE;
+  const ks = opts.nurDetail ? ['clipNeu'] : opts.nurClip ? ['clipNeu', 'umkehr'] : MASSE;
   for (const k of ks) { const a = ueber(alt?.werte, k), c = ueber(neu.werte, k); if (c > a + (k === 'umkehr' ? 0.3 : k.endsWith('Zeichnung') ? 0.01 : 0.05)) return false; }
   return true;
 }
@@ -123,13 +123,13 @@ export function zwischenSchritte(alt, neu, t) {
   });
 }
 
-/** Arten, deren Änderung die Grenze prüft ('voll'), nur auf Clipping/Umkehr ('clip') oder gar nicht (null). */
+/** Arten, deren Änderung die Grenze prüft ('voll'), nur auf Clipping/Umkehr ('clip'), nur auf Clipping ('detail') oder gar nicht (null). */
 export function pruefArt(s) {
   if (!s) return null;
   if (s.art === 'lichtform') return 'voll';
   if (s.art === 'kunst') return (s.params?.stil === 'lowkey' || s.params?.stil === 'highkey') ? 'clip' : 'voll';
   if (['regler', 'lokal', 'bereich', 'plastik', 'auto-ton', 'kurve'].includes(s.art)) return 'voll';
-  if (['mehrband', 'schaerfe'].includes(s.art)) return 'clip';
+  if (['mehrband', 'schaerfe'].includes(s.art)) return 'detail';   // Schärfe: nur neues Clipping (feine Texturen dürfen kontrastreicher werden)
   return null;   // Looks, Effekte, Hintergrund, Haarfarbe, Retusche: gewollte Gestaltung – bleiben in der Kette, werden aber nicht begrenzt
 }
 /** Regler-Werte, die Tonwerte bewegen (Farbe, Vignette, Korn, Schärfe usw. sind gewollte Gestaltung und lösen keine Prüfung aus). */
@@ -142,10 +142,12 @@ export function pruefungFuer(alt, neu) {
     if (a && JSON.stringify(a) === JSON.stringify(s)) continue;
     if (a && s.art === 'regler' && a.an === s.an && a.deckkraft === s.deckkraft && JSON.stringify(a.maske) === JSON.stringify(s.maske)
       && TON_REGLER.every((k) => JSON.stringify(a.params?.[k]) === JSON.stringify(s.params?.[k]))) continue;   // nur Farbe/Effekte geändert
-    const p = pruefArt(s); if (p === 'voll') return 'voll'; if (p === 'clip') art = 'clip';
+    const p = pruefArt(s); if (p === 'voll') return 'voll'; if (p === 'clip') art = 'clip'; else if (p === 'detail' && !art) art = 'detail';
   }
   return art;
 }
+/** Optionen für tonPruefung/erlaubt zur Prüf-Art. */
+export const pruefOptionen = (art) => ({ nurClip: art === 'clip', nurDetail: art === 'detail' });
 /** Text für die Meldung. */
 export function grenzText(grund, anteil) {
   const wo = grund === 'dunkel' ? 'Tiefen würden absaufen' : grund === 'umkehr' ? 'Tonwerte würden kippen' : 'Lichter würden ausbrennen';

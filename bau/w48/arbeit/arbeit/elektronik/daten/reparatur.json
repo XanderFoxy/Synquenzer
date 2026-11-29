@@ -37,32 +37,32 @@
  "sicherheit": [
   {
    "id": "netz-aus",
-   "regel": "Vor dem Öffnen Netzstecker ziehen und einige Minuten warten.",
-   "warum": "Die großen Elkos im Netzteil können auch ausgesteckt noch eine gefährliche Ladung halten.",
+   "regel": "Vor dem Öffnen Netzstecker ziehen bzw. Steckernetzteil und Batterien abnehmen.",
+   "warum": "Ausgesteckt ist der Netzteil-Bereich trotzdem nicht harmlos: Seine großen Elkos können noch eine gefährliche Ladung halten, Warten allein ist keine Garantie. Darum bleibt er tabu.",
    "quellen": [
     "sam-safety"
    ]
   },
   {
    "id": "elkos-entladen",
-   "regel": "Netzteil-Elkos über einen Widerstand entladen und mit dem Multimeter nachmessen.",
-   "warum": "Die Sicherheitsrichtlinie nennt einen Widerstand von etwa 100–500 Ω pro Volt Kondensatorspannung mit mindestens 2 W (z. B. 20–100 kΩ bei 200 V); nie mit einem Schraubendreher kurzschließen.",
+   "regel": "Netzteil-Elkos nicht selbst entladen, nicht kurzschließen und nicht selbst tauschen.",
+   "warum": "Sie können auch ausgesteckt lebensgefährlich geladen sein. Fachleute entladen sie mit passenden Widerständen und messen nach – dafür braucht es Ausbildung und Prüfgeräte. Ein Kurzschluss mit Werkzeug kann Funken, Verbrennungen und Schäden verursachen.",
    "quellen": [
     "sam-safety"
    ]
   },
   {
    "id": "trenntrafo",
-   "regel": "An netzführenden Teilen im Betrieb nur mit Trenntransformator arbeiten – oder gar nicht.",
-   "warum": "Ein Stelltransformator ist kein Trenntransformator. Sicherungen und Leitungsschutzschalter sind zu langsam, um Menschen zu schützen.",
+   "regel": "An netzführenden Teilen wird im Betrieb weder gearbeitet noch gemessen – das bleibt Fachleuten vorbehalten.",
+   "warum": "Auch ein Trenntransformator schützt nicht vor jedem Fehler, ein Stelltransformator trennt gar nicht. Sicherungen und Leitungsschutzschalter sind zu langsam, um Menschen zu schützen.",
    "quellen": [
     "sam-safety"
    ]
   },
   {
    "id": "eine-hand",
-   "regel": "Im Betrieb mit einer Hand messen, Prüfspitzen und Klemmen vorher im ausgeschalteten Zustand anbringen.",
-   "warum": "So fließt bei einem Fehler kein Strom quer durch den Oberkörper.",
+   "regel": "Im Betrieb nur an Kleinspannung messen (Batterie oder Steckernetzteil); Messklemmen vorher im ausgeschalteten Zustand anbringen.",
+   "warum": "So bleiben die Hände frei und die Messspitze rutscht nicht ab – ein Abrutscher kann auch bei Kleinspannung Bauteile kurzschließen. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
    "quellen": [
     "sam-safety",
     "sam-tshoot"
@@ -79,8 +79,8 @@
   },
   {
    "id": "hochspannung-licht",
-   "regel": "Wandler für Röhren- und Leuchtfolien-Beleuchtung nur ausgeschaltet anfassen.",
-   "warum": "Sie erzeugen hohe Wechselspannungen; eine Herstellerschaltung nennt im Leerlauf bis etwa 700 Veff.",
+   "regel": "Wandler (Inverter) für Röhren- und Leuchtfolien-Beleuchtung nicht öffnen, nicht anfassen und nicht daran messen.",
+   "warum": "Sie erzeugen im Betrieb hohe Wechselspannungen, je nach Bauart mehrere hundert bis über tausend Volt. Prüfung und Umbau auf LED gehören in die Fachwerkstatt.",
    "quellen": [
     "adi-dn1004",
     "ti-ccfl-led"
@@ -89,7 +89,7 @@
   {
    "id": "esd",
    "regel": "Beim Umgang mit Chips ein geerdetes Armband mit eingebautem 1-MΩ-Widerstand tragen und Bauteile in antistatischen Beuteln lagern.",
-   "warum": "Statische Entladung kann Chips zerstören. Der Widerstand im Armband schützt den Menschen, falls er an Netzspannung gerät.",
+   "warum": "Statische Entladung kann Chips zerstören. Der Widerstand im Armband lässt die Ladung langsam abfließen und begrenzt den Strom durch den Körper. Das Armband ist für ausgesteckte Geräte gedacht, nie für Arbeiten an Netzspannung.",
    "quellen": [
     "desco-esd"
    ]
@@ -126,7 +126,7 @@
    "id": "geht-nicht-an",
    "titel": "Geht gar nicht an",
    "symptom": "Kein Licht, kein Ton, keine Reaktion nach dem Einschalten.",
-   "vorab": "Zuerst ohne Öffnen prüfen. Vor dem Öffnen Netzstecker ziehen und einige Minuten warten. Im Netzteil können Kondensatoren auch ausgesteckt noch gefährlich geladen sein.",
+   "vorab": "Zuerst ohne Öffnen prüfen. Vor dem Öffnen Netzstecker ziehen bzw. Steckernetzteil und Batterien abnehmen. Hat das Gerät ein eingebautes Netzteil (Netzkabel direkt am Gerät), bleibt dessen Bereich tabu: Die Elkos dort können auch ausgesteckt gefährlich geladen sein, Warten allein ist keine Garantie. Im laufenden Gerät gemessen wird hier nur bei Geräten mit Steckernetzteil oder Batterien.",
    "start": "g1",
    "knoten": {
     "g1": {
@@ -161,10 +161,10 @@
     "g2": {
      "art": "pruefung",
      "titel": "Sicherung",
-     "pruefen": "Netzstecker ziehen. Gerätesicherung suchen (Halter an der Rückseite oder innen am Netzteil). Sicherung herausnehmen und durchmessen.",
+     "pruefen": "Netzstecker ziehen. Gerätesicherung suchen. Sitzt sie in einem Halter, der von außen zugänglich ist (zum Beispiel an der Rückseite): herausnehmen und durchmessen. Sitzt sie innen auf der Netzteil-Platine: nicht selbst ausbauen.",
      "messen": {
       "geraet": "Multimeter, Durchgang oder Widerstand",
-      "wo": "Beide Kappen der ausgebauten Sicherung",
+      "wo": "Beide Kappen der ausgebauten Sicherung (nur Halter von außen)",
       "soll": "Nahe 0 Ω (Piepton). Offen = durchgebrannt. Schwarz verrußtes Glas deutet auf einen harten Kurzschluss."
      },
      "frage": "Ist die Sicherung in Ordnung?",
@@ -176,6 +176,10 @@
       {
        "text": "Nein, unterbrochen oder innen schwarz",
        "weiter": "g3"
+      },
+      {
+       "text": "Sicherung sitzt innen auf der Netzteil-Platine",
+       "weiter": "e-g-netzgeraet"
       }
      ],
      "gefahr": "netz",
@@ -187,7 +191,7 @@
     "g3": {
      "art": "pruefung",
      "titel": "Neue Sicherung",
-     "pruefen": "Einmal durch eine Sicherung mit genau gleichen Werten ersetzen: Nennstrom, Auslösecharakteristik (flink/träge), Spannung und Bauform. Nie überbrücken, nie einen höheren Wert einsetzen.",
+     "pruefen": "Nur im ausgesteckten Gerät und nur im Halter von außen: einmal durch eine Sicherung mit genau gleichen Werten ersetzen – Nennstrom, Auslösecharakteristik (flink/träge), Spannung und Bauform. Nie überbrücken, nie einen höheren Wert einsetzen. Dann das geschlossene Gerät einstecken und einschalten.",
      "frage": "Was passiert beim Einschalten?",
      "antworten": [
       {
@@ -212,10 +216,10 @@
     "g4": {
      "art": "pruefung",
      "titel": "Betriebsspannungen",
-     "pruefen": "Gerät öffnen (Sicherheitsregeln beachten). Nur auf der Niederspannungsseite messen: an den Ausgängen des Netzteils bzw. am Stecker zur Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs.",
+     "pruefen": "Dieser Schritt gilt nur für Geräte, die ihren Strom als Kleinspannung von außen bekommen (Steckernetzteil oder Batterien). Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann Strom anschließen und messen: hinter der Versorgungsbuchse, an den Ausgängen der Spannungsregler bzw. am Versorgungsstecker der Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
      "messen": {
       "geraet": "Multimeter, DC",
-      "wo": "Ausgänge des Netzteils / Versorgungsstecker der Hauptplatine",
+      "wo": "Versorgungsbuchse, Ausgänge der Spannungsregler, Versorgungsstecker der Hauptplatine",
       "soll": "Logik meist +5 V (übliche Toleranz etwa ±5 %, also ca. 4,75–5,25 V); Analog- und Audioteil oft ±12 V oder ±15 V. Maßgeblich ist der Schaltplan.",
       "richtwert": true
      },
@@ -232,9 +236,13 @@
       {
        "text": "Alle fehlen",
        "weiter": "g5"
+      },
+      {
+       "text": "Gerät hat ein eingebautes Netzteil",
+       "weiter": "e-g-netzgeraet"
       }
      ],
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-tshoot",
       "sam-smps"
@@ -243,10 +251,10 @@
     "g5": {
      "art": "pruefung",
      "titel": "Last abtrennen",
-     "pruefen": "Gerät aus. Den Stecker vom Netzteil zur Hauptplatine abziehen und die fehlende Spannung erneut messen. Manche Schaltnetzteile brauchen eine Mindestlast; dann eine passende Prüflast (Lastwiderstand) anschließen.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät aus. Den Versorgungsstecker zur Hauptplatine bzw. zur betroffenen Platine abziehen, wieder einschalten und die fehlende Spannung erneut messen.",
      "messen": {
       "geraet": "Multimeter, DC",
-      "wo": "Netzteilausgang ohne Hauptplatine",
+      "wo": "Reglerausgang ohne angeschlossene Platine",
       "soll": "Sollspannung laut Schaltplan"
      },
      "frage": "Ist die Spannung ohne Hauptplatine da?",
@@ -260,7 +268,7 @@
        "weiter": "e-g-netzteil-intern"
       }
      ],
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-smps",
       "sam-tshoot"
@@ -269,10 +277,10 @@
     "g6": {
      "art": "pruefung",
      "titel": "Brummspannung",
-     "pruefen": "Spannungen sind da. Jetzt prüfen, ob sie sauber sind: Multimeter auf Wechselspannung (AC) stellen und an denselben Gleichspannungsausgängen messen, oder mit dem Oszilloskop ansehen.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Spannungen sind da. Jetzt prüfen, ob sie sauber sind: Multimeter auf Wechselspannung (AC) stellen und an denselben Gleichspannungen messen, oder mit dem Oszilloskop ansehen.",
      "messen": {
       "geraet": "Multimeter AC-Bereich oder Oszilloskop (AC-Kopplung)",
-      "wo": "Gleichspannungsausgänge des Netzteils",
+      "wo": "Gleichspannungen hinter den Reglern",
       "soll": "Wenige 10 mV sind unauffällig; deutlich über ca. 100 mV ist verdächtig. Grober Richtwert, Datenblatt/Schaltplan geht vor.",
       "richtwert": true
      },
@@ -287,7 +295,7 @@
        "weiter": "e-g-elkos"
       }
      ],
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-smps",
       "we-sn008"
@@ -315,7 +323,7 @@
     "g8": {
      "art": "pruefung",
      "titel": "Reset und Takt",
-     "pruefen": "Für Fortgeschrittene mit Oszilloskop oder Logiktester: Am Hauptprozessor die Reset-Leitung und den Takt (Quarz) prüfen. Die Pins stehen im Datenblatt des Prozessors bzw. im Schaltplan.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Für Fortgeschrittene mit Oszilloskop oder Logiktester: Am Hauptprozessor die Reset-Leitung und den Takt (Quarz) prüfen. Die Pins stehen im Datenblatt des Prozessors bzw. im Schaltplan.",
      "messen": {
       "geraet": "Oszilloskop oder Logiktester",
       "wo": "Reset-Pin und Quarz-/Taktpin des Hauptprozessors",
@@ -334,7 +342,8 @@
      ],
      "quellen": [
       "sam-tshoot"
-     ]
+     ],
+     "gefahr": "klein"
     },
     "e-g-aussen": {
      "art": "ergebnis",
@@ -380,9 +389,9 @@
      "titel": "Kurzschluss im Netzteil",
      "diagnose": "Typisch sind ein durchgeschlagener Gleichrichter, ein defekter Schalttransistor oder ein Kurzschluss am Netzfilter.",
      "tun": [
-      "Nicht weiter Sicherungen verbrauchen.",
-      "Nur mit Erfahrung, Trenntransformator und entladenen Elkos am Netzteil arbeiten.",
-      "Sonst an eine Fachwerkstatt oder ein Repair-Café geben."
+      "Nicht weiter Sicherungen verbrauchen und das Gerät nicht mehr einstecken.",
+      "Ein eingebautes Netzteil nicht selbst öffnen oder reparieren: Das gehört in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+      "Bei einem Steckernetzteil: nicht öffnen, sondern durch ein passendes, geprüftes Netzteil ersetzen."
      ],
      "profi_empfohlen": true,
      "gefahr": "netz",
@@ -396,28 +405,29 @@
      "titel": "Kurzschluss auf der Hauptplatine",
      "diagnose": "Ein Verbraucher zieht die Spannung herunter. Häufig: durchgeschlagener Tantal- oder Keramikkondensator an der Versorgung oder ein defekter Chip.",
      "tun": [
-      "Widerstand der betroffenen Versorgung gegen Masse messen (Gerät aus).",
-      "Mit einem Labornetzteil mit Strombegrenzung niedrige Spannung einspeisen und das warm werdende Bauteil suchen (Finger, Wärmebildkamera oder Isopropanol, das dort schneller verdunstet).",
+      "Widerstand der betroffenen Versorgung gegen Masse messen (Gerät aus und ausgesteckt).",
+      "Gerät vom Steckernetzteil getrennt lassen. Mit einem Labornetzteil mit Strombegrenzung eine niedrige Spannung in die betroffene Versorgung einspeisen und das warm werdende Bauteil suchen (Finger, Wärmebildkamera oder Isopropanol, das dort schneller verdunstet).",
       "Betroffenes Bauteil auslöten und ersetzen."
      ],
      "verweis": "elkos",
      "profi_empfohlen": false,
      "quellen": [
       "sam-tshoot"
-     ]
+     ],
+     "gefahr": "klein"
     },
     "e-g-netzteil-intern": {
      "art": "ergebnis",
-     "titel": "Internes Netzteil defekt",
-     "diagnose": "Häufig ausgetrocknete Elkos, ein defekter Spannungsregler oder Gleichrichter, kalte Lötstellen an Trafo und Regler.",
+     "titel": "Versorgung im Gerät defekt",
+     "diagnose": "Häufig ausgetrocknete Elkos, ein defekter Spannungsregler oder eine Schutzdiode, oder kalte Lötstellen an Reglern und Buchsen.",
      "tun": [
-      "Sichtprüfung: gewölbte oder ausgelaufene Elkos, braune Stellen, Risse um Lötstellen.",
+      "Sichtprüfung im ausgesteckten Gerät: gewölbte oder ausgelaufene Elkos, braune Stellen, Risse um Lötstellen.",
       "Spannungsregler: Eingang und Ausgang messen. Liegt am Eingang genug an und am Ausgang nichts, ist der Regler verdächtig.",
-      "Arbeiten auf der Netzseite nur mit Sicherheitsausrüstung."
+      "Regler, Diode oder Elko im ausgesteckten Gerät tauschen und danach nachmessen."
      ],
      "verweis": "elkos",
      "profi_empfohlen": false,
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-smps",
       "sam-safety",
@@ -429,12 +439,13 @@
      "titel": "Siebelkos am Ende",
      "diagnose": "Ausgetrocknete Elektrolytkondensatoren glätten nicht mehr. Das verursacht Abstürze, Brummen und Aussetzer.",
      "tun": [
-      "Elkos im Netzteil tauschen (gleiche Kapazität, gleiche oder höhere Spannung, 105-°C-Typen).",
-      "Polung beachten."
+      "Sieb-Elkos hinter der Versorgungsbuchse und an den Reglern tauschen (gleiche Kapazität, gleiche oder höhere Spannung, 105-°C-Typen).",
+      "Polung beachten.",
+      "Elkos in einem eingebauten Netzteil tauscht die Fachwerkstatt."
      ],
      "verweis": "elkos",
      "profi_empfohlen": false,
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "we-sn008",
       "rohm-elko"
@@ -481,6 +492,23 @@
       "llama-eprom",
       "had-rom"
      ]
+    },
+    "e-g-netzgeraet": {
+     "art": "ergebnis",
+     "titel": "Eingebautes Netzteil: ab hier Fachwerkstatt",
+     "diagnose": "Bei Geräten mit eingebautem Netzteil liegt innen Netzspannung an, und die Netzteil-Elkos können auch ausgesteckt noch geladen sein. Messungen im offenen, eingesteckten Gerät und alle Arbeiten am Netzteil gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+     "tun": [
+      "Gerät ausgesteckt lassen und nicht offen betreiben.",
+      "Symptom und bisherige Prüfungen aufschreiben – das spart in der Werkstatt Zeit.",
+      "Eine Fachwerkstatt fragen oder ein Repair-Café, in dem eine Elektrofachkraft mitarbeitet.",
+      "Selbst möglich bleibt, nur am ausgesteckten Gerät und abseits des Netzteils: Sichtprüfung, Stecker und Kontakte reinigen, Kabel durchmessen, Tasten und Display-Kabel prüfen."
+     ],
+     "profi_empfohlen": true,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-safety",
+      "rep-ini"
+     ]
     }
    }
   },
@@ -488,7 +516,7 @@
    "id": "display",
    "titel": "Display dunkel oder kaputt",
    "symptom": "Anzeige bleibt schwarz oder leer, ist zu dunkel, hat Streifen oder ist gebrochen.",
-   "vorab": "Wandler für alte Hintergrundbeleuchtungen erzeugen Hochspannung. Bei Leuchtstoffröhren-Beleuchtung im Betrieb nicht in die Nähe des Wandlers greifen.",
+   "vorab": "Wandler für alte Hintergrundbeleuchtungen (Röhre oder Leuchtfolie) erzeugen Hochspannung: nicht öffnen, nicht anfassen, nicht daran messen. Im laufenden Gerät gemessen wird hier nur bei Geräten mit Steckernetzteil oder Batterien.",
    "start": "d1",
    "knoten": {
     "d1": {
@@ -514,7 +542,7 @@
     "d2": {
      "art": "pruefung",
      "titel": "Hintergrundlicht",
-     "pruefen": "Gerät einschalten und im abgedunkelten Raum auf das Display schauen.",
+     "pruefen": "Gerät bei geschlossenem Gehäuse einschalten und im abgedunkelten Raum auf das Display schauen.",
      "frage": "Leuchtet die Hintergrundbeleuchtung?",
      "antworten": [
       {
@@ -554,7 +582,7 @@
     "d4": {
      "art": "pruefung",
      "titel": "Kontrast",
-     "pruefen": "Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Danach die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan.",
+     "pruefen": "Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Hilft das nicht und bekommt das Gerät seinen Strom von außen (Steckernetzteil oder Batterien): die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
      "messen": {
       "geraet": "Multimeter, DC",
       "wo": "Kontrast-Pin (oft V0 oder VEE genannt) gegen Masse",
@@ -570,17 +598,22 @@
       {
        "text": "Vorhanden und verstellbar",
        "weiter": "d5"
+      },
+      {
+       "text": "Regler hilft nicht, Gerät hat ein eingebautes Netzteil",
+       "weiter": "e-d-netzgeraet"
       }
      ],
      "quellen": [
       "midibox-lcd",
       "qy20-vee"
-     ]
+     ],
+     "gefahr": "klein"
     },
     "d5": {
      "art": "pruefung",
      "titel": "Fehlerbild",
-     "pruefen": "Display genau ansehen und leicht auf den Rahmen drücken (Gerät an, nur mit isoliertem Werkzeug).",
+     "pruefen": "Display bei geschlossenem Gehäuse genau ansehen und mit dem Finger leicht auf den Rand der Blende drücken.",
      "frage": "Welches Bild zeigt sich?",
      "antworten": [
       {
@@ -648,12 +681,11 @@
      "titel": "Hintergrundbeleuchtung defekt",
      "diagnose": "Das Display funktioniert, nur das Licht nicht. Bei alten Geräten: Leuchtstoffröhre mit Hochspannungswandler, Leuchtfolie (EL-Folie) mit Wandler oder LEDs.",
      "tun": [
-      "Versorgungsspannung des Lichts am Stecker messen.",
-      "Bei LEDs: Vorwiderstand und Lötstellen prüfen.",
-      "Bei Röhre oder Leuchtfolie: zuerst den Wandler prüfen lassen; Umbau auf LED ist oft die dauerhafte Lösung."
+      "LED-Licht (zwei dünne Drähte mit wenigen Volt) in Geräten mit Steckernetzteil oder Batterien: Versorgung am LED-Stecker messen, Vorwiderstand und Lötstellen im ausgesteckten Gerät prüfen.",
+      "Röhre oder Leuchtfolie: nicht selbst am Wandler messen, ihn nicht abklemmen und nicht ausbauen – er erzeugt Hochspannung. Prüfung und Umbau auf LED macht die Fachwerkstatt; LED ist oft die dauerhafte Lösung."
      ],
      "verweis": "hintergrundlicht",
-     "profi_empfohlen": false,
+     "profi_empfohlen": true,
      "gefahr": "hochspannung",
      "quellen": [
       "ti-ccfl-led",
@@ -682,7 +714,7 @@
      "titel": "Verbindung zum Glas",
      "diagnose": "Leitgummi-Streifen (Zebra) oder das Flexkabel zwischen Glas und Platine hat schlechten Kontakt.",
      "tun": [
-      "Display ausbauen, Kontaktstreifen und Glasränder mit Isopropanol reinigen.",
+      "Gerät ausstecken, Display ausbauen, Kontaktstreifen und Glasränder mit Isopropanol reinigen.",
       "Rahmen gleichmäßig wieder anziehen.",
       "Angeklebte Flexkabel nur mit viel Erfahrung nachkleben."
      ],
@@ -733,6 +765,23 @@
      "profi_empfohlen": false,
      "quellen": [
       "sam-tshoot"
+     ]
+    },
+    "e-d-netzgeraet": {
+     "art": "ergebnis",
+     "titel": "Eingebautes Netzteil: ab hier Fachwerkstatt",
+     "diagnose": "Bei Geräten mit eingebautem Netzteil liegt innen Netzspannung an, und die Netzteil-Elkos können auch ausgesteckt noch geladen sein. Messungen im offenen, eingesteckten Gerät und alle Arbeiten am Netzteil gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+     "tun": [
+      "Gerät ausgesteckt lassen und nicht offen betreiben.",
+      "Symptom und bisherige Prüfungen aufschreiben – das spart in der Werkstatt Zeit.",
+      "Eine Fachwerkstatt fragen oder ein Repair-Café, in dem eine Elektrofachkraft mitarbeitet.",
+      "Selbst möglich bleibt, nur am ausgesteckten Gerät und abseits des Netzteils: Sichtprüfung, Stecker und Kontakte reinigen, Kabel durchmessen, Tasten und Display-Kabel prüfen."
+     ],
+     "profi_empfohlen": true,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-safety",
+      "rep-ini"
      ]
     }
    }
@@ -819,7 +868,7 @@
     "t4": {
      "art": "pruefung",
      "titel": "Kontakt messen",
-     "pruefen": "Gerät aus. Kontaktpads der Taste auf der Platine suchen und Widerstand messen, während die Gummikappe gedrückt wird.",
+     "pruefen": "Gerät aus und ausgesteckt. Kontaktpads der Taste auf der Platine suchen und Widerstand messen, während die Gummikappe gedrückt wird.",
      "messen": {
       "geraet": "Multimeter, Widerstand",
       "wo": "Über die beiden Kontaktflächen der Taste, Kappe gedrückt",
@@ -1010,14 +1059,15 @@
      "titel": "Fehler auf der Tastaturseite",
      "diagnose": "Klangerzeugung ist in Ordnung, die Tastaturabfrage nicht.",
      "tun": [
-      "Kabel und Stecker zur Tastatur prüfen.",
-      "Versorgung der Tastaturplatine messen."
+      "Kabel und Stecker zur Tastatur im ausgesteckten Gerät prüfen.",
+      "Versorgung der Tastaturplatine messen – nur bei Geräten mit Steckernetzteil oder Batterien; bei eingebautem Netzteil: Fachwerkstatt."
      ],
      "verweis": "flachband",
      "profi_empfohlen": false,
      "quellen": [
       "sam-tshoot"
-     ]
+     ],
+     "gefahr": "klein"
     },
     "e-t-zum-ton": {
      "art": "ergebnis",
@@ -1132,10 +1182,10 @@
     "s5": {
      "art": "pruefung",
      "titel": "Analoge Versorgung",
-     "pruefen": "Gerät öffnen. Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann einschalten und die Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
      "messen": {
       "geraet": "Multimeter DC und AC",
-      "wo": "Versorgungspins der Operationsverstärker bzw. Ausgänge des Netzteils",
+      "wo": "Versorgungspins der Operationsverstärker bzw. Ausgänge der Spannungsregler",
       "soll": "Beide Spannungen symmetrisch im Sollbereich laut Schaltplan; Wechselanteil klein (wenige 10 mV).",
       "richtwert": true
      },
@@ -1152,9 +1202,13 @@
       {
        "text": "Alles in Ordnung",
        "weiter": "e-s-audio-kette"
+      },
+      {
+       "text": "Gerät hat ein eingebautes Netzteil",
+       "weiter": "e-s-netzgeraet"
       }
      ],
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-audio",
       "sam-smps"
@@ -1243,7 +1297,7 @@
      ],
      "verweis": "baum:geht-nicht-an",
      "profi_empfohlen": false,
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-smps"
      ]
@@ -1253,11 +1307,12 @@
      "titel": "Siebelkos",
      "diagnose": "Ausgetrocknete Elkos lassen Netzbrummen durch.",
      "tun": [
-      "Elkos im Netzteil und an der Audio-Versorgung tauschen."
+      "Elkos an der Audio-Versorgung und hinter den Reglern tauschen.",
+      "Elkos in einem eingebauten Netzteil tauscht die Fachwerkstatt."
      ],
      "verweis": "elkos",
      "profi_empfohlen": false,
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "we-sn008",
       "adi-elko"
@@ -1268,13 +1323,31 @@
      "titel": "Audio-Signalweg",
      "diagnose": "Fehler im Signalweg: Wandler-Chip, Filter, Stummschaltung (Mute) oder Koppelelkos.",
      "tun": [
-      "Signal mit Oszilloskop vom Wandler-Ausgang bis zur Buchse verfolgen.",
-      "Koppelelkos im Signalweg tauschen."
+      "Nur bei Geräten mit Steckernetzteil oder Batterien: Signal mit dem Oszilloskop vom Wandler-Ausgang bis zur Buchse verfolgen.",
+      "Koppelelkos im Signalweg im ausgesteckten Gerät tauschen."
      ],
      "verweis": "elkos",
      "profi_empfohlen": true,
      "quellen": [
       "sam-audio"
+     ],
+     "gefahr": "klein"
+    },
+    "e-s-netzgeraet": {
+     "art": "ergebnis",
+     "titel": "Eingebautes Netzteil: ab hier Fachwerkstatt",
+     "diagnose": "Bei Geräten mit eingebautem Netzteil liegt innen Netzspannung an, und die Netzteil-Elkos können auch ausgesteckt noch geladen sein. Messungen im offenen, eingesteckten Gerät und alle Arbeiten am Netzteil gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+     "tun": [
+      "Gerät ausgesteckt lassen und nicht offen betreiben.",
+      "Symptom und bisherige Prüfungen aufschreiben – das spart in der Werkstatt Zeit.",
+      "Eine Fachwerkstatt fragen oder ein Repair-Café, in dem eine Elektrofachkraft mitarbeitet.",
+      "Selbst möglich bleibt, nur am ausgesteckten Gerät und abseits des Netzteils: Sichtprüfung, Stecker und Kontakte reinigen, Kabel durchmessen, Tasten und Display-Kabel prüfen."
+     ],
+     "profi_empfohlen": true,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-safety",
+      "rep-ini"
      ]
     }
    }
@@ -1328,7 +1401,7 @@
     "f3": {
      "art": "pruefung",
      "titel": "Antrieb und Versorgung",
-     "pruefen": "Gerät aus. Laufwerk ausbauen. Antriebsriemen (bei älteren Laufwerken) auf Ausleiern oder Zerfall prüfen. Spannung am Versorgungsstecker des Laufwerks messen.",
+     "pruefen": "Gerät aus und ausgesteckt. Laufwerk ausbauen. Antriebsriemen (bei älteren Laufwerken) auf Ausleiern oder Zerfall prüfen. Nur bei Geräten mit Steckernetzteil oder Batterien: Laufwerk wieder anstecken, einschalten und die Spannung am Versorgungsstecker messen.",
      "messen": {
       "geraet": "Multimeter, DC",
       "wo": "Versorgungsstecker am Laufwerk",
@@ -1348,12 +1421,17 @@
       {
        "text": "Beides in Ordnung",
        "weiter": "f5"
+      },
+      {
+       "text": "Riemen in Ordnung, Gerät hat ein eingebautes Netzteil",
+       "weiter": "e-f-netzgeraet"
       }
      ],
      "quellen": [
       "ym-fdd",
       "ch-fdd"
-     ]
+     ],
+     "gefahr": "klein"
     },
     "f4": {
      "art": "pruefung",
@@ -1492,6 +1570,23 @@
       "ff-github",
       "ff-qd"
      ]
+    },
+    "e-f-netzgeraet": {
+     "art": "ergebnis",
+     "titel": "Eingebautes Netzteil: ab hier Fachwerkstatt",
+     "diagnose": "Bei Geräten mit eingebautem Netzteil liegt innen Netzspannung an, und die Netzteil-Elkos können auch ausgesteckt noch geladen sein. Messungen im offenen, eingesteckten Gerät und alle Arbeiten am Netzteil gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+     "tun": [
+      "Gerät ausgesteckt lassen und nicht offen betreiben.",
+      "Symptom und bisherige Prüfungen aufschreiben – das spart in der Werkstatt Zeit.",
+      "Eine Fachwerkstatt fragen oder ein Repair-Café, in dem eine Elektrofachkraft mitarbeitet.",
+      "Selbst möglich bleibt, nur am ausgesteckten Gerät und abseits des Netzteils: Sichtprüfung, Stecker und Kontakte reinigen, Kabel durchmessen, Tasten und Display-Kabel prüfen."
+     ],
+     "profi_empfohlen": true,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-safety",
+      "rep-ini"
+     ]
     }
    }
   },
@@ -1556,7 +1651,7 @@
     "b3": {
      "art": "pruefung",
      "titel": "Pufferweg",
-     "pruefen": "Gerät aus. Spannung direkt am Versorgungspin des Speicherchips messen (Pin laut Datenblatt/Schaltplan). Zwischen Batterie und Speicher sitzen meist eine Diode und ein Widerstand.",
+     "pruefen": "Gerät aus und vom Netz (Netzstecker bzw. Steckernetzteil ab). Spannung direkt am Versorgungspin des Speicherchips messen (Pin laut Datenblatt/Schaltplan). Zwischen Batterie und Speicher sitzen meist eine Diode und ein Widerstand.",
      "messen": {
       "geraet": "Multimeter, DC",
       "wo": "Versorgungspin des batteriegepufferten Speichers, Gerät ausgeschaltet",
@@ -1674,7 +1769,7 @@
    "id": "wackelkontakt",
    "titel": "Wackelkontakt",
    "symptom": "Fehler kommen und gehen: beim Bewegen, Klopfen, nach Aufwärmen oder bei Kälte.",
-   "vorab": "Klopftests nur mit isoliertem Werkzeug (z. B. Kunststoffstab) und nur im Niederspannungsteil. Netzteil-Bereich bei geöffnetem, eingeschaltetem Gerät nicht berühren.",
+   "vorab": "Von außen darfst du jedes Gerät bewegen und abklopfen. Geöffnet und eingeschaltet getestet werden nur Geräte mit Steckernetzteil oder Batterien, und nur mit einem Kunststoffstab. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
    "start": "w1",
    "knoten": {
     "w1": {
@@ -1703,7 +1798,7 @@
     "w2": {
      "art": "pruefung",
      "titel": "Eingrenzen",
-     "pruefen": "Gerät öffnen. Im Betrieb mit dem Kunststoffstab einzelne Bereiche der Platine antippen (nicht im Netzteilbereich), bis die Stelle gefunden ist.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, wieder anschließen und im Betrieb mit einem Kunststoffstab einzelne Bereiche der Platine antippen, bis die Stelle gefunden ist. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
      "frage": "Wo reagiert das Gerät?",
      "antworten": [
       {
@@ -1713,9 +1808,13 @@
       {
        "text": "An einer Platinenstelle",
        "weiter": "w3"
+      },
+      {
+       "text": "Gerät hat ein eingebautes Netzteil",
+       "weiter": "e-w-netzgeraet"
       }
      ],
-     "gefahr": "netz",
+     "gefahr": "klein",
      "quellen": [
       "sam-tshoot"
      ]
@@ -1743,7 +1842,7 @@
     "w4": {
      "art": "pruefung",
      "titel": "Temperatur-Test",
-     "pruefen": "Fehlerbereich gezielt erwärmen (Föhn, mit Abstand) oder mit Kältespray abkühlen, jeweils nur ein Bauteil, und beobachten.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Fehlerbereich im Betrieb gezielt erwärmen (Föhn, mit Abstand) oder mit Kältespray abkühlen, jeweils nur ein Bauteil, und beobachten.",
      "frage": "Lässt sich der Fehler an einem Bauteil auslösen?",
      "antworten": [
       {
@@ -1753,11 +1852,16 @@
       {
        "text": "Nein",
        "weiter": "e-w-profi"
+      },
+      {
+       "text": "Gerät hat ein eingebautes Netzteil",
+       "weiter": "e-w-netzgeraet"
       }
      ],
      "quellen": [
       "sam-tshoot"
-     ]
+     ],
+     "gefahr": "klein"
     },
     "e-w-buchse": {
      "art": "ergebnis",
@@ -1830,6 +1934,23 @@
       "rep-ini",
       "sam-tshoot"
      ]
+    },
+    "e-w-netzgeraet": {
+     "art": "ergebnis",
+     "titel": "Eingebautes Netzteil: ab hier Fachwerkstatt",
+     "diagnose": "Bei Geräten mit eingebautem Netzteil liegt innen Netzspannung an, und die Netzteil-Elkos können auch ausgesteckt noch geladen sein. Messungen im offenen, eingesteckten Gerät und alle Arbeiten am Netzteil gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+     "tun": [
+      "Gerät ausgesteckt lassen und nicht offen betreiben.",
+      "Symptom und bisherige Prüfungen aufschreiben – das spart in der Werkstatt Zeit.",
+      "Eine Fachwerkstatt fragen oder ein Repair-Café, in dem eine Elektrofachkraft mitarbeitet.",
+      "Selbst möglich bleibt, nur am ausgesteckten Gerät und abseits des Netzteils: Sichtprüfung, Stecker und Kontakte reinigen, Kabel durchmessen, Tasten und Display-Kabel prüfen."
+     ],
+     "profi_empfohlen": true,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-safety",
+      "rep-ini"
+     ]
     }
    }
   }
@@ -1873,7 +1994,7 @@
   {
    "id": "elkos",
    "titel": "Ausgetrocknete Elektrolytkondensatoren (Elkos)",
-   "kurz": "Nach 30 Jahren und mehr ein Hauptverdächtiger, vor allem im Netzteil.",
+   "kurz": "Nach 30 Jahren und mehr ein Hauptverdächtiger, vor allem im Netzteil – dort ist der Tausch Sache der Fachwerkstatt.",
    "warum": "Elkos mit flüssigem Elektrolyt trocknen mit der Zeit aus. Wärme beschleunigt das stark: Als Faustregel verdoppelt sich die erwartete Lebensdauer je etwa 10 °C weniger Temperatur, umgekehrt halbiert sie sich. Elkos neben warmen Bauteilen altern deshalb zuerst.",
    "erkennen": [
     "Gewölbte oder aufgeplatzte Oberseite",
@@ -1887,14 +2008,14 @@
     "richtwert": true
    },
    "loesung": [
-    "Gerät vom Netz, Netzteil-Elkos über Widerstand entladen und nachmessen.",
+    "Gerät vom Netz. Elkos eines eingebauten Netzteils nicht selbst entladen oder tauschen – das macht eine Fachwerkstatt. Selbst tauschen kannst du Elkos auf Kleinspannungs-Platinen (Logik, Audio, Display) und in Geräten mit Steckernetzteil.",
     "Elko auslöten und messen oder direkt ersetzen.",
     "Ersatz: gleiche Kapazität, gleiche oder höhere Spannungsfestigkeit, möglichst 105-°C-Typ, passendes Rastermaß und Höhe. Im Schaltnetzteil wieder Low-ESR-Typen verwenden, wenn dort welche saßen.",
     "Polung beachten (Minus-Streifen am Gehäuse, Markierung auf der Platine).",
     "Einzeln tauschen, nicht alle auf einmal ausbauen, dann gibt es keine Verwechslungen."
    ],
    "vorsicht": [
-    "Netzteil-Elkos können auch nach dem Ausstecken gefährlich geladen sein.",
+    "Netzteil-Elkos können auch nach dem Ausstecken gefährlich geladen sein – nicht anfassen, nicht selbst entladen; Warten allein ist keine Garantie.",
     "Falsch gepolte Elkos können platzen."
    ],
    "schwierigkeit": 2,
@@ -2126,7 +2247,7 @@
   },
   {
    "id": "hintergrundlicht",
-   "titel": "Hintergrundlicht: Leuchtstoffröhre oder Leuchtfolie auf LED umbauen",
+   "titel": "Hintergrundlicht schwach: Röhre, Leuchtfolie oder LED",
    "kurz": "Display nur noch mit Taschenlampe lesbar.",
    "warum": "Alte Displays werden oft von einer kleinen Leuchtstoffröhre oder einer Leuchtfolie beleuchtet. Beide brauchen einen Wandler, der eine hohe Wechselspannung erzeugt, und beide werden mit dem Alter schwach. LEDs arbeiten mit wenigen Volt und halten sehr lange.",
    "erkennen": [
@@ -2135,24 +2256,21 @@
     "Pfeifen vom Wandler"
    ],
    "loesung": [
-    "Lichtart bestimmen: Röhre (dünnes Glasrohr am Rand), Leuchtfolie (dünne Folie hinter dem Display) oder LEDs.",
-    "Gerät aus und vom Netz; Wandler-Versorgung abtrennen.",
-    "Display-Modul ausbauen, Folienstapel (Diffusor, Reflektor) in der Reihenfolge merken.",
-    "Röhre oder Folie durch ein LED-Leuchtpanel bzw. LED-Streifen in passender Größe ersetzen.",
-    "LEDs aus einer vorhandenen Niederspannung versorgen, mit Vorwiderstand oder kleinem Konstantstrom-Treiber; Strom so wählen, dass die LEDs nicht heiß werden.",
-    "Hochspannungswandler stilllegen oder ausbauen."
+    "Lichtart bestimmen, ohne etwas anzufassen: Röhre (dünnes Glasrohr am Rand), Leuchtfolie (dünne Folie hinter dem Display) oder LEDs.",
+    "Röhre oder Leuchtfolie: nicht selbst am Wandler messen, ihn nicht abklemmen und nicht ausbauen – er erzeugt Hochspannung.",
+    "Den Umbau auf LED eine Fachwerkstatt machen lassen: Dort wird der Wandler sicher stillgelegt, Röhre oder Folie gegen ein LED-Leuchtpanel getauscht und das LED-Licht mit Vorwiderstand oder Konstantstrom-Treiber aus einer vorhandenen Kleinspannung versorgt.",
+    "LED-Licht (wenige Volt, kein Wandler): Lötstellen und Vorwiderstand im ausgesteckten Gerät prüfen; die LEDs dürfen nicht heiß werden."
    ],
    "vorsicht": [
-    "SICHERHEIT: Wandler für Röhren und Leuchtfolien erzeugen im Betrieb hohe Wechselspannungen; eine Herstellerschaltung nennt im Leerlauf bis etwa 700 Veff. Nie bei eingeschaltetem Gerät am Wandler arbeiten.",
-    "Wandler sitzen oft nahe am Netzteil: vorher Netzstecker ziehen und Elkos entladen.",
+    "SICHERHEIT: Wandler für Röhren und Leuchtfolien erzeugen im Betrieb hohe Wechselspannungen, je nach Bauart mehrere hundert bis über tausend Volt. Wandler nicht öffnen, nicht anfassen, nicht daran messen.",
+    "Wandler sitzen oft nahe am Netzteil, dessen Elkos auch ausgesteckt geladen sein können.",
     "Leuchtstoffröhren enthalten Quecksilber: nicht zerbrechen, als Elektroschrott entsorgen.",
     "Polarisationsfolien und Glas nicht zerkratzen."
    ],
    "schwierigkeit": 3,
    "material": [
-    "LED-Panel oder LED-Streifen",
+    "Für die Werkstatt: LED-Panel oder LED-Streifen",
     "Vorwiderstand oder LED-Treiber",
-    "Lötstation",
     "Multimeter"
    ],
    "quellen": [
@@ -2712,7 +2830,7 @@
    {
     "id": "aufbau",
     "titel": "Aufbau für Fortgeschrittene",
-    "fuer": "Fehlersuche an Netzteil, Prozessor, Display und Signalen",
+    "fuer": "Fehlersuche an Kleinspannungs-Versorgung, Prozessor, Display und Signalen",
     "teile": [
      {
       "id": "labornetzteil",
@@ -2850,24 +2968,8 @@
    {
     "id": "spezial",
     "titel": "Spezial (nur bei Bedarf)",
-    "fuer": "Netzteil-Arbeiten, viele Entlötarbeiten, eigene Nachbauten",
+    "fuer": "Viele Entlötarbeiten, eigene Nachbauten",
     "teile": [
-     {
-      "id": "trenntrafo",
-      "name": "Trenntransformator",
-      "wofuer": "Netzteile im Betrieb sicherer messen",
-      "worauf_achten": [
-       "Echte galvanische Trennung; ein Stelltrafo allein reicht nicht"
-      ],
-      "preis_eur": {
-       "von": 100,
-       "bis": 300,
-       "schaetzung": true
-      },
-      "quellen": [
-       "sam-safety"
-      ]
-     },
      {
       "id": "entloetstation",
       "name": "Entlötstation mit Vakuumpumpe",

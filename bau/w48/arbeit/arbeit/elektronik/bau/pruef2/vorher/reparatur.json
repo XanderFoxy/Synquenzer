@@ -1,0 +1,3457 @@
+{
+ "meta": {
+  "titel": "Elektronik-Werkstatt: Reparatur-Methodik für alte Geräte",
+  "version": 1,
+  "stand": "2026-11-29",
+  "sprache": "de",
+  "zweck": "Datengrundlage für eine Lern- und Reparatur-App: systematische Fehlersuche, typische Fehler der 80er/90er, Ersatzteile und Nachbau, Werkzeug, Rechtliches.",
+  "hinweise": [
+   "Messwerte mit \"richtwert\": true sind grobe Orientierung. Maßgeblich sind Schaltplan, Service-Handbuch und Datenblatt des jeweiligen Geräts.",
+   "Preise sind Schätzungen (\"schaetzung\": true), keine Angebote.",
+   "Felder \"unsicher\" kennzeichnen Aussagen, die in den verlinkten Quellen nicht belegt sind.",
+   "Rechtliche Abschnitte sind allgemeine Information, keine Rechtsberatung.",
+   "Texte sind eigene Zusammenfassungen; Quellen werden verlinkt, nicht kopiert. Oberflächentexte enthalten keine Marken- oder Produktnamen; Quellentitel und Links können sie enthalten.",
+   "Knoten mit \"gefahr\": \"netz\" oder \"hochspannung\" in der App sichtbar warnen."
+  ],
+  "schema": {
+   "quellen": "Objekt id -> {titel, url, art, sprache}; überall wird per id verwiesen.",
+   "sicherheit": "Liste {id, regel, warum, quellen}.",
+   "baeume": "Liste {id, titel, symptom, vorab, start, knoten}. knoten: id -> Prüfknoten {art:'pruefung', titel, pruefen, messen?{geraet, wo, soll, richtwert?}, frage, antworten[{text, weiter}], gefahr?, tipp?, quellen} oder Ergebnisknoten {art:'ergebnis', titel, diagnose, tun[], verweis?, profi_empfohlen, gefahr?, quellen}. verweis = id aus fehler, ersatzteile.beschaffen/nachbau oder 'baum:<id>'.",
+   "fehler": "Liste {id, titel, kurz, warum, erkennen[], messen?, loesung[], vorsicht[], unsicher?, recht?, schwierigkeit 1-3, material[], quellen}.",
+   "ersatzteile": "{ablauf{titel, schritte[], quellen}, beschaffen[{id, titel, was, vorteile[], tipps[], quellen}], nachbau[{id, titel, wann_sinnvoll[], wann_nicht[], schritte[]|wege[], pruefliste?, hinweis?, quellen}]}.",
+   "werkzeug": "{hinweis_preise, stufen[{id, titel, fuer, teile[{id, name, wofuer, worauf_achten[], preis_eur{von, bis, schaetzung}, quellen}]}], quellen}.",
+   "recht": "Liste {id, titel, kern, legal?[], nicht?[], hinweis?, quellen}."
+  },
+  "zaehler": {
+   "baeume": 7,
+   "knoten": 90,
+   "fehler": 11,
+   "beschaffen": 6,
+   "nachbau": 4,
+   "werkzeuge": 24,
+   "sicherheitsregeln": 10,
+   "recht": 5,
+   "quellen": 80
+  }
+ },
+ "sicherheit": [
+  {
+   "id": "netz-aus",
+   "regel": "Vor dem Öffnen Netzstecker ziehen und einige Minuten warten.",
+   "warum": "Die großen Elkos im Netzteil können auch ausgesteckt noch eine gefährliche Ladung halten.",
+   "quellen": [
+    "sam-safety"
+   ]
+  },
+  {
+   "id": "elkos-entladen",
+   "regel": "Netzteil-Elkos über einen Widerstand entladen und mit dem Multimeter nachmessen.",
+   "warum": "Die Sicherheitsrichtlinie nennt einen Widerstand von etwa 100–500 Ω pro Volt Kondensatorspannung mit mindestens 2 W (z. B. 20–100 kΩ bei 200 V); nie mit einem Schraubendreher kurzschließen.",
+   "quellen": [
+    "sam-safety"
+   ]
+  },
+  {
+   "id": "trenntrafo",
+   "regel": "An netzführenden Teilen im Betrieb nur mit Trenntransformator arbeiten – oder gar nicht.",
+   "warum": "Ein Stelltransformator ist kein Trenntransformator. Sicherungen und Leitungsschutzschalter sind zu langsam, um Menschen zu schützen.",
+   "quellen": [
+    "sam-safety"
+   ]
+  },
+  {
+   "id": "eine-hand",
+   "regel": "Im Betrieb mit einer Hand messen, Prüfspitzen und Klemmen vorher im ausgeschalteten Zustand anbringen.",
+   "warum": "So fließt bei einem Fehler kein Strom quer durch den Oberkörper.",
+   "quellen": [
+    "sam-safety",
+    "sam-tshoot"
+   ]
+  },
+  {
+   "id": "cat",
+   "regel": "Multimeter und Messleitungen mit Angabe der Messkategorie (CAT) und Spannung verwenden.",
+   "warum": "Die Kategorie sagt, welche Spannungsspitzen das Gerät sicher aushält. Es gilt die niedrigste Angabe von Messgerät und Leitungen.",
+   "quellen": [
+    "fluke-cat",
+    "en-cat"
+   ]
+  },
+  {
+   "id": "hochspannung-licht",
+   "regel": "Wandler für Röhren- und Leuchtfolien-Beleuchtung nur ausgeschaltet anfassen.",
+   "warum": "Sie erzeugen hohe Wechselspannungen; eine Herstellerschaltung nennt im Leerlauf bis etwa 700 Veff.",
+   "quellen": [
+    "adi-dn1004",
+    "ti-ccfl-led"
+   ]
+  },
+  {
+   "id": "esd",
+   "regel": "Beim Umgang mit Chips ein geerdetes Armband mit eingebautem 1-MΩ-Widerstand tragen und Bauteile in antistatischen Beuteln lagern.",
+   "warum": "Statische Entladung kann Chips zerstören. Der Widerstand im Armband schützt den Menschen, falls er an Netzspannung gerät.",
+   "quellen": [
+    "desco-esd"
+   ]
+  },
+  {
+   "id": "loeten",
+   "regel": "Beim Löten lüften oder absaugen, Lötkolben in die Ablage, Hände waschen.",
+   "warum": "Alte Geräte sind meist mit bleihaltigem Lot gelötet; Flussmitteldämpfe reizen die Atemwege.",
+   "quellen": [
+    "ada-solder",
+    "ada-toolkit"
+   ]
+  },
+  {
+   "id": "dokumentieren",
+   "regel": "Vor jedem Schritt fotografieren, Schrauben und Kabel beschriften.",
+   "warum": "Der Zusammenbau gelingt dann ohne Rätselraten; viele Folgeschäden entstehen beim Zusammenbau.",
+   "quellen": [
+    "sos-restore"
+   ]
+  },
+  {
+   "id": "grenze",
+   "regel": "Wenn du unsicher bist: aufhören und ein Repair-Café oder eine Fachwerkstatt fragen.",
+   "warum": "Ein Netzteil-Fehler ist kein Lernprojekt für den ersten Tag.",
+   "quellen": [
+    "rep-ini",
+    "vz-rc"
+   ]
+  }
+ ],
+ "baeume": [
+  {
+   "id": "geht-nicht-an",
+   "titel": "Geht gar nicht an",
+   "symptom": "Kein Licht, kein Ton, keine Reaktion nach dem Einschalten.",
+   "vorab": "Zuerst ohne Öffnen prüfen. Vor dem Öffnen Netzstecker ziehen und einige Minuten warten. Im Netzteil können Kondensatoren auch ausgesteckt noch gefährlich geladen sein.",
+   "start": "g1",
+   "knoten": {
+    "g1": {
+     "art": "pruefung",
+     "titel": "Strom von außen",
+     "pruefen": "Andere Steckdose bzw. ein anderes Gerät an derselben Steckdose testen. Bei externem Netzteil die Ausgangsspannung am Stecker messen und mit dem Aufdruck vergleichen (Spannung, Gleich- oder Wechselspannung, Polarität).",
+     "messen": {
+      "geraet": "Multimeter, Bereich Gleichspannung (DC) oder Wechselspannung (AC) laut Aufdruck",
+      "wo": "Hohlstecker des externen Netzteils, innen und außen",
+      "soll": "Leerlauf etwa gleich oder etwas über dem Aufdruck; bei ungeregelten Netzteilen ohne Last oft deutlich darüber",
+      "richtwert": true
+     },
+     "frage": "Kommt Strom am Gerät an?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "g2"
+      },
+      {
+       "text": "Nein, Steckdose oder Netzkabel fehlerhaft",
+       "weiter": "e-g-aussen"
+      },
+      {
+       "text": "Externes Netzteil liefert nichts oder viel zu wenig",
+       "weiter": "e-g-netzteil-extern"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "g2": {
+     "art": "pruefung",
+     "titel": "Sicherung",
+     "pruefen": "Netzstecker ziehen. Gerätesicherung suchen (Halter an der Rückseite oder innen am Netzteil). Sicherung herausnehmen und durchmessen.",
+     "messen": {
+      "geraet": "Multimeter, Durchgang oder Widerstand",
+      "wo": "Beide Kappen der ausgebauten Sicherung",
+      "soll": "Nahe 0 Ω (Piepton). Offen = durchgebrannt. Schwarz verrußtes Glas deutet auf einen harten Kurzschluss."
+     },
+     "frage": "Ist die Sicherung in Ordnung?",
+     "antworten": [
+      {
+       "text": "Ja, Durchgang",
+       "weiter": "g4"
+      },
+      {
+       "text": "Nein, unterbrochen oder innen schwarz",
+       "weiter": "g3"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-tshoot",
+      "sam-safety"
+     ]
+    },
+    "g3": {
+     "art": "pruefung",
+     "titel": "Neue Sicherung",
+     "pruefen": "Einmal durch eine Sicherung mit genau gleichen Werten ersetzen: Nennstrom, Auslösecharakteristik (flink/träge), Spannung und Bauform. Nie überbrücken, nie einen höheren Wert einsetzen.",
+     "frage": "Was passiert beim Einschalten?",
+     "antworten": [
+      {
+       "text": "Gerät läuft dauerhaft",
+       "weiter": "e-g-sicherung"
+      },
+      {
+       "text": "Neue Sicherung brennt sofort wieder durch",
+       "weiter": "e-g-kurzschluss-primaer"
+      },
+      {
+       "text": "Sicherung hält, Gerät bleibt trotzdem tot",
+       "weiter": "g4"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-tshoot",
+      "sam-safety"
+     ]
+    },
+    "g4": {
+     "art": "pruefung",
+     "titel": "Betriebsspannungen",
+     "pruefen": "Gerät öffnen (Sicherheitsregeln beachten). Nur auf der Niederspannungsseite messen: an den Ausgängen des Netzteils bzw. am Stecker zur Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs.",
+     "messen": {
+      "geraet": "Multimeter, DC",
+      "wo": "Ausgänge des Netzteils / Versorgungsstecker der Hauptplatine",
+      "soll": "Logik meist +5 V (übliche Toleranz etwa ±5 %, also ca. 4,75–5,25 V); Analog- und Audioteil oft ±12 V oder ±15 V. Maßgeblich ist der Schaltplan.",
+      "richtwert": true
+     },
+     "frage": "Sind alle Betriebsspannungen da?",
+     "antworten": [
+      {
+       "text": "Ja, alle im Sollbereich",
+       "weiter": "g6"
+      },
+      {
+       "text": "Eine fehlt oder ist deutlich zu niedrig",
+       "weiter": "g5"
+      },
+      {
+       "text": "Alle fehlen",
+       "weiter": "g5"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-tshoot",
+      "sam-smps"
+     ]
+    },
+    "g5": {
+     "art": "pruefung",
+     "titel": "Last abtrennen",
+     "pruefen": "Gerät aus. Den Stecker vom Netzteil zur Hauptplatine abziehen und die fehlende Spannung erneut messen. Manche Schaltnetzteile brauchen eine Mindestlast; dann eine passende Prüflast (Lastwiderstand) anschließen.",
+     "messen": {
+      "geraet": "Multimeter, DC",
+      "wo": "Netzteilausgang ohne Hauptplatine",
+      "soll": "Sollspannung laut Schaltplan"
+     },
+     "frage": "Ist die Spannung ohne Hauptplatine da?",
+     "antworten": [
+      {
+       "text": "Ja, ohne Last ist sie da",
+       "weiter": "e-g-kurzschluss-platine"
+      },
+      {
+       "text": "Nein, auch ohne Last nicht",
+       "weiter": "e-g-netzteil-intern"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-smps",
+      "sam-tshoot"
+     ]
+    },
+    "g6": {
+     "art": "pruefung",
+     "titel": "Brummspannung",
+     "pruefen": "Spannungen sind da. Jetzt prüfen, ob sie sauber sind: Multimeter auf Wechselspannung (AC) stellen und an denselben Gleichspannungsausgängen messen, oder mit dem Oszilloskop ansehen.",
+     "messen": {
+      "geraet": "Multimeter AC-Bereich oder Oszilloskop (AC-Kopplung)",
+      "wo": "Gleichspannungsausgänge des Netzteils",
+      "soll": "Wenige 10 mV sind unauffällig; deutlich über ca. 100 mV ist verdächtig. Grober Richtwert, Datenblatt/Schaltplan geht vor.",
+      "richtwert": true
+     },
+     "frage": "Wie groß ist der Wechselanteil?",
+     "antworten": [
+      {
+       "text": "Klein (wenige 10 mV)",
+       "weiter": "g7"
+      },
+      {
+       "text": "Deutlich über etwa 100 mV oder sichtbares Brummen/Pulsieren",
+       "weiter": "e-g-elkos"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-smps",
+      "we-sn008"
+     ]
+    },
+    "g7": {
+     "art": "pruefung",
+     "titel": "Stecker und Kabel",
+     "pruefen": "Gerät aus. Alle Steckverbindungen zwischen Netzteil, Hauptplatine, Bedienfeld und Display einmal lösen, Kontakte auf Grünspan oder Verfärbung prüfen, mit Isopropanol reinigen und fest wieder stecken. Flachbandkabel auf Knicke prüfen.",
+     "frage": "Läuft das Gerät danach?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-g-stecker"
+      },
+      {
+       "text": "Nein",
+       "weiter": "g8"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "g8": {
+     "art": "pruefung",
+     "titel": "Reset und Takt",
+     "pruefen": "Für Fortgeschrittene mit Oszilloskop oder Logiktester: Am Hauptprozessor die Reset-Leitung und den Takt (Quarz) prüfen. Die Pins stehen im Datenblatt des Prozessors bzw. im Schaltplan.",
+     "messen": {
+      "geraet": "Oszilloskop oder Logiktester",
+      "wo": "Reset-Pin und Quarz-/Taktpin des Hauptprozessors",
+      "soll": "Reset wechselt kurz nach dem Einschalten in den inaktiven Zustand und bleibt dort; am Takt ist eine stabile Schwingung zu sehen."
+     },
+     "frage": "Was zeigt die Messung?",
+     "antworten": [
+      {
+       "text": "Reset bleibt dauerhaft aktiv oder kein Takt",
+       "weiter": "e-g-reset"
+      },
+      {
+       "text": "Reset und Takt in Ordnung",
+       "weiter": "e-g-firmware"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-aussen": {
+     "art": "ergebnis",
+     "titel": "Fehler außerhalb des Geräts",
+     "diagnose": "Steckdose, Mehrfachstecker oder Netzkabel liefern keinen Strom.",
+     "tun": [
+      "Netzkabel tauschen (gleicher Steckertyp).",
+      "Andere Steckdose ohne Verteiler testen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-netzteil-extern": {
+     "art": "ergebnis",
+     "titel": "Externes Netzteil defekt",
+     "diagnose": "Das Steckernetzteil liefert keine oder zu wenig Spannung.",
+     "tun": [
+      "Ersatz mit gleicher Spannung, gleicher Stromart (AC/DC), gleicher Polarität und mindestens gleichem Strom besorgen.",
+      "Polarität am Hohlstecker vor dem ersten Einstecken nachmessen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-sicherung": {
+     "art": "ergebnis",
+     "titel": "Sicherung war die Ursache",
+     "diagnose": "Die Sicherung ist gealtert oder durch eine einmalige Spannungsspitze ausgelöst worden.",
+     "tun": [
+      "Gerät eine Weile beobachten.",
+      "Brennt sie später wieder durch: weiter wie bei einem Kurzschluss im Netzteil."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-kurzschluss-primaer": {
+     "art": "ergebnis",
+     "titel": "Kurzschluss im Netzteil",
+     "diagnose": "Typisch sind ein durchgeschlagener Gleichrichter, ein defekter Schalttransistor oder ein Kurzschluss am Netzfilter.",
+     "tun": [
+      "Nicht weiter Sicherungen verbrauchen.",
+      "Nur mit Erfahrung, Trenntransformator und entladenen Elkos am Netzteil arbeiten.",
+      "Sonst an eine Fachwerkstatt oder ein Repair-Café geben."
+     ],
+     "profi_empfohlen": true,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-safety",
+      "sam-smps"
+     ]
+    },
+    "e-g-kurzschluss-platine": {
+     "art": "ergebnis",
+     "titel": "Kurzschluss auf der Hauptplatine",
+     "diagnose": "Ein Verbraucher zieht die Spannung herunter. Häufig: durchgeschlagener Tantal- oder Keramikkondensator an der Versorgung oder ein defekter Chip.",
+     "tun": [
+      "Widerstand der betroffenen Versorgung gegen Masse messen (Gerät aus).",
+      "Mit einem Labornetzteil mit Strombegrenzung niedrige Spannung einspeisen und das warm werdende Bauteil suchen (Finger, Wärmebildkamera oder Isopropanol, das dort schneller verdunstet).",
+      "Betroffenes Bauteil auslöten und ersetzen."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-netzteil-intern": {
+     "art": "ergebnis",
+     "titel": "Internes Netzteil defekt",
+     "diagnose": "Häufig ausgetrocknete Elkos, ein defekter Spannungsregler oder Gleichrichter, kalte Lötstellen an Trafo und Regler.",
+     "tun": [
+      "Sichtprüfung: gewölbte oder ausgelaufene Elkos, braune Stellen, Risse um Lötstellen.",
+      "Spannungsregler: Eingang und Ausgang messen. Liegt am Eingang genug an und am Ausgang nichts, ist der Regler verdächtig.",
+      "Arbeiten auf der Netzseite nur mit Sicherheitsausrüstung."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": false,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-smps",
+      "sam-safety",
+      "ada-solder"
+     ]
+    },
+    "e-g-elkos": {
+     "art": "ergebnis",
+     "titel": "Siebelkos am Ende",
+     "diagnose": "Ausgetrocknete Elektrolytkondensatoren glätten nicht mehr. Das verursacht Abstürze, Brummen und Aussetzer.",
+     "tun": [
+      "Elkos im Netzteil tauschen (gleiche Kapazität, gleiche oder höhere Spannung, 105-°C-Typen).",
+      "Polung beachten."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": false,
+     "gefahr": "netz",
+     "quellen": [
+      "we-sn008",
+      "rohm-elko"
+     ]
+    },
+    "e-g-stecker": {
+     "art": "ergebnis",
+     "titel": "Steckverbindung war die Ursache",
+     "diagnose": "Oxidierte oder lockere Steckkontakte unterbrechen die Versorgung.",
+     "tun": [
+      "Kontakte sauber halten, beim Zusammenbau fest einrasten lassen.",
+      "Bei wiederkehrendem Fehler die Lötstellen der Stiftleisten nachlöten."
+     ],
+     "verweis": "kalte-loetstelle",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-reset": {
+     "art": "ergebnis",
+     "titel": "Reset- oder Taktschaltung",
+     "diagnose": "Ein Reset-Baustein, sein Elko oder der Quarz hält den Prozessor an.",
+     "tun": [
+      "Elko an der Reset-Schaltung tauschen.",
+      "Quarz und Lastkondensatoren prüfen, Lötstellen nachlöten."
+     ],
+     "profi_empfohlen": true,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-g-firmware": {
+     "art": "ergebnis",
+     "titel": "Firmware oder Prozessor",
+     "diagnose": "Der Programmspeicher (EPROM) hat Kontaktprobleme im Sockel oder Datenverlust, oder der Prozessor ist defekt.",
+     "tun": [
+      "EPROM vorsichtig aus dem Sockel nehmen, Beinchen und Sockel reinigen, wieder einsetzen.",
+      "Inhalt mit einem Programmiergerät auslesen und mit einer bekannten, legal erhaltenen Fassung vergleichen."
+     ],
+     "verweis": "eprom",
+     "profi_empfohlen": true,
+     "quellen": [
+      "llama-eprom",
+      "had-rom"
+     ]
+    }
+   }
+  },
+  {
+   "id": "display",
+   "titel": "Display dunkel oder kaputt",
+   "symptom": "Anzeige bleibt schwarz oder leer, ist zu dunkel, hat Streifen oder ist gebrochen.",
+   "vorab": "Wandler für alte Hintergrundbeleuchtungen erzeugen Hochspannung. Bei Leuchtstoffröhren-Beleuchtung im Betrieb nicht in die Nähe des Wandlers greifen.",
+   "start": "d1",
+   "knoten": {
+    "d1": {
+     "art": "pruefung",
+     "titel": "Sichtprüfung",
+     "pruefen": "Display von vorn bei gutem Licht ansehen.",
+     "frage": "Ist das Glas gebrochen, ist Flüssigkeit ausgetreten oder breiten sich schwarze Flecken aus?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-d-glas"
+      },
+      {
+       "text": "Nein",
+       "weiter": "d2"
+      }
+     ],
+     "quellen": [
+      "dm-lcd",
+      "mc-lcd-ersatz"
+     ]
+    },
+    "d2": {
+     "art": "pruefung",
+     "titel": "Hintergrundlicht",
+     "pruefen": "Gerät einschalten und im abgedunkelten Raum auf das Display schauen.",
+     "frage": "Leuchtet die Hintergrundbeleuchtung?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "d4"
+      },
+      {
+       "text": "Nein oder nur sehr schwach / flackernd",
+       "weiter": "d3"
+      }
+     ],
+     "quellen": [
+      "mc-backlight"
+     ]
+    },
+    "d3": {
+     "art": "pruefung",
+     "titel": "Taschenlampen-Test",
+     "pruefen": "Mit einer Taschenlampe schräg von vorn auf das Display leuchten.",
+     "frage": "Sind Zeichen oder Pixel zu erkennen?",
+     "antworten": [
+      {
+       "text": "Ja, Inhalt ist da, nur unbeleuchtet",
+       "weiter": "e-d-licht"
+      },
+      {
+       "text": "Nein, auch so nichts",
+       "weiter": "d4"
+      }
+     ],
+     "gefahr": "hochspannung",
+     "quellen": [
+      "mc-backlight",
+      "ti-ccfl-led"
+     ]
+    },
+    "d4": {
+     "art": "pruefung",
+     "titel": "Kontrast",
+     "pruefen": "Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Danach die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan.",
+     "messen": {
+      "geraet": "Multimeter, DC",
+      "wo": "Kontrast-Pin (oft V0 oder VEE genannt) gegen Masse",
+      "soll": "Wert laut Datenblatt. Viele Zeichen-Displays nutzen 0 bis etwa −5 V, größere Grafik-Displays oft deutlich negativere Werte (zweistellig negativ).",
+      "richtwert": true
+     },
+     "frage": "Ist die Kontrastspannung vorhanden und lässt sie sich verstellen?",
+     "antworten": [
+      {
+       "text": "Fehlt oder viel zu niedrig",
+       "weiter": "e-d-kontrast"
+      },
+      {
+       "text": "Vorhanden und verstellbar",
+       "weiter": "d5"
+      }
+     ],
+     "quellen": [
+      "midibox-lcd",
+      "qy20-vee"
+     ]
+    },
+    "d5": {
+     "art": "pruefung",
+     "titel": "Fehlerbild",
+     "pruefen": "Display genau ansehen und leicht auf den Rahmen drücken (Gerät an, nur mit isoliertem Werkzeug).",
+     "frage": "Welches Bild zeigt sich?",
+     "antworten": [
+      {
+       "text": "Fehlende Zeilen/Spalten, Streifen, ändert sich bei Druck auf den Rahmen",
+       "weiter": "e-d-verbindung"
+      },
+      {
+       "text": "Nur Blöcke oder gleichmäßig leer, Gerät reagiert aber (z. B. Ton auf Tastendruck)",
+       "weiter": "d6"
+      },
+      {
+       "text": "Gerät reagiert auch sonst nicht",
+       "weiter": "e-d-zum-anfang"
+      }
+     ],
+     "quellen": [
+      "mc-lcd-ersatz",
+      "had-flex"
+     ]
+    },
+    "d6": {
+     "art": "pruefung",
+     "titel": "Ansteuerung",
+     "pruefen": "Gerät aus. Kabel zwischen Hauptplatine und Display abziehen, Kontakte prüfen. Jede Ader von Stecker zu Stecker durchmessen und Nachbaradern auf Kurzschluss prüfen.",
+     "messen": {
+      "geraet": "Multimeter, Durchgang",
+      "wo": "Jede Ader des Display-Kabels von Ende zu Ende; benachbarte Adern gegeneinander",
+      "soll": "Jede Ader nahe 0 Ω; zwischen Nachbaradern kein Durchgang."
+     },
+     "frage": "Ist das Kabel in Ordnung?",
+     "antworten": [
+      {
+       "text": "Eine Ader unterbrochen oder Kurzschluss",
+       "weiter": "e-d-kabel"
+      },
+      {
+       "text": "Kabel in Ordnung",
+       "weiter": "e-d-controller"
+      }
+     ],
+     "quellen": [
+      "had-flex",
+      "had-ribbon"
+     ]
+    },
+    "e-d-glas": {
+     "art": "ergebnis",
+     "titel": "Glas zerstört",
+     "diagnose": "Ein gebrochenes Flüssigkristall-Glas lässt sich nicht reparieren.",
+     "tun": [
+      "Typnummer auf der Rückseite des Moduls notieren.",
+      "Gleiches Modul suchen (Schlachtgerät, Ersatzteilhändler, Kleinanzeigen).",
+      "Gibt es keins: Nachrüstung mit modernem Modul prüfen (nur bei passendem Controller oder mit Adapter)."
+     ],
+     "verweis": "display-nachruestung",
+     "profi_empfohlen": false,
+     "quellen": [
+      "dm-lcd",
+      "mc-lcd-ersatz",
+      "eda-lcd"
+     ]
+    },
+    "e-d-licht": {
+     "art": "ergebnis",
+     "titel": "Hintergrundbeleuchtung defekt",
+     "diagnose": "Das Display funktioniert, nur das Licht nicht. Bei alten Geräten: Leuchtstoffröhre mit Hochspannungswandler, Leuchtfolie (EL-Folie) mit Wandler oder LEDs.",
+     "tun": [
+      "Versorgungsspannung des Lichts am Stecker messen.",
+      "Bei LEDs: Vorwiderstand und Lötstellen prüfen.",
+      "Bei Röhre oder Leuchtfolie: zuerst den Wandler prüfen lassen; Umbau auf LED ist oft die dauerhafte Lösung."
+     ],
+     "verweis": "hintergrundlicht",
+     "profi_empfohlen": false,
+     "gefahr": "hochspannung",
+     "quellen": [
+      "ti-ccfl-led",
+      "mc-backlight",
+      "adi-dn1004"
+     ]
+    },
+    "e-d-kontrast": {
+     "art": "ergebnis",
+     "titel": "Kontrastspannung fehlt",
+     "diagnose": "Die Schaltung, die die (oft negative) Kontrastspannung erzeugt, ist ausgefallen: Ladungspumpe, Elkos, Diode, Regler oder der Kontrastregler selbst.",
+     "tun": [
+      "Elkos und Dioden in der Kontrastschaltung prüfen und tauschen.",
+      "Kontrastregler reinigen oder ersetzen.",
+      "Nach der Reparatur Spannung nachmessen."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": false,
+     "quellen": [
+      "midibox-lcd",
+      "qy20-vee"
+     ]
+    },
+    "e-d-verbindung": {
+     "art": "ergebnis",
+     "titel": "Verbindung zum Glas",
+     "diagnose": "Leitgummi-Streifen (Zebra) oder das Flexkabel zwischen Glas und Platine hat schlechten Kontakt.",
+     "tun": [
+      "Display ausbauen, Kontaktstreifen und Glasränder mit Isopropanol reinigen.",
+      "Rahmen gleichmäßig wieder anziehen.",
+      "Angeklebte Flexkabel nur mit viel Erfahrung nachkleben."
+     ],
+     "verweis": "flachband",
+     "profi_empfohlen": false,
+     "quellen": [
+      "had-flex",
+      "mc-lcd-ersatz"
+     ]
+    },
+    "e-d-kabel": {
+     "art": "ergebnis",
+     "titel": "Display-Kabel defekt",
+     "diagnose": "Eine gebrochene Ader oder ein oxidierter Stecker trennt die Ansteuerung.",
+     "tun": [
+      "Kabel ersetzen (gleiche Polzahl und Rastermaß) oder Bruchstelle überbrücken."
+     ],
+     "verweis": "flachband",
+     "profi_empfohlen": false,
+     "quellen": [
+      "had-ribbon",
+      "softsolder-flex"
+     ]
+    },
+    "e-d-controller": {
+     "art": "ergebnis",
+     "titel": "Display-Modul oder Controller",
+     "diagnose": "Der Controller auf dem Display-Modul oder die Ansteuerung auf der Hauptplatine ist defekt.",
+     "tun": [
+      "Display gegen ein gleiches testen (Gegentest).",
+      "Ohne Ersatzmodul: Nachrüstung prüfen."
+     ],
+     "verweis": "display-nachruestung",
+     "profi_empfohlen": true,
+     "quellen": [
+      "mc-backlight",
+      "focus-lcd"
+     ]
+    },
+    "e-d-zum-anfang": {
+     "art": "ergebnis",
+     "titel": "Kein Display-Fehler allein",
+     "diagnose": "Wenn das ganze Gerät nicht reagiert, liegt der Fehler meist in Versorgung oder Prozessor.",
+     "tun": [
+      "Weiter mit dem Baum „Geht gar nicht an“ ab Schritt Betriebsspannungen."
+     ],
+     "verweis": "baum:geht-nicht-an",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tasten",
+   "titel": "Tasten reagieren nicht oder doppelt",
+   "symptom": "Tasten (Klaviatur oder Bedientasten) lösen nicht aus, nur bei starkem Druck, doppelt, immer mit voller Lautstärke oder falsche Tasten.",
+   "vorab": "Vor dem Öffnen Netzstecker ziehen. Vorher alle eigenen Klänge und Einstellungen sichern.",
+   "start": "t1",
+   "knoten": {
+    "t1": {
+     "art": "pruefung",
+     "titel": "Umfang",
+     "pruefen": "Alle Tasten nacheinander durchspielen und notieren, welche betroffen sind.",
+     "frage": "Wie viele Tasten sind betroffen?",
+     "antworten": [
+      {
+       "text": "Eine oder wenige einzelne",
+       "weiter": "t2"
+      },
+      {
+       "text": "Eine Gruppe (z. B. ein Block oder jede achte Taste)",
+       "weiter": "t5"
+      },
+      {
+       "text": "Alle",
+       "weiter": "t6"
+      }
+     ],
+     "quellen": [
+      "syntaur-vel"
+     ]
+    },
+    "t2": {
+     "art": "pruefung",
+     "titel": "Art der Taste",
+     "pruefen": "Unterscheiden: Klaviaturtaste mit Anschlagdynamik oder Bedientaste (Gummi- oder Folientaste).",
+     "frage": "Welche Taste ist es?",
+     "antworten": [
+      {
+       "text": "Klaviaturtaste",
+       "weiter": "t3"
+      },
+      {
+       "text": "Bedientaste mit Gummikappe",
+       "weiter": "t4"
+      },
+      {
+       "text": "Folientastatur (flache Folie)",
+       "weiter": "e-t-folie"
+      }
+     ],
+     "quellen": [
+      "syntaur-vel",
+      "sandman-rubber"
+     ]
+    },
+    "t3": {
+     "art": "pruefung",
+     "titel": "Kontaktleiste tauschen",
+     "pruefen": "Unter jeder Klaviaturtaste sitzen meist zwei Kontakte, die nacheinander schließen; aus der Zeitdifferenz entsteht die Lautstärke. Kontaktleiste und Platinen-Pads mit Isopropanol reinigen. Hilft das nicht: die betroffene Gummileiste mit einer Nachbarleiste tauschen.",
+     "frage": "Wandert der Fehler mit der Leiste?",
+     "antworten": [
+      {
+       "text": "Ja, Fehler wandert mit",
+       "weiter": "e-t-leiste"
+      },
+      {
+       "text": "Nein, bleibt auf derselben Taste",
+       "weiter": "e-t-pads"
+      },
+      {
+       "text": "Taste spielt seit dem Zusammenbau immer mit voller Lautstärke",
+       "weiter": "e-t-falsch-eingesetzt"
+      }
+     ],
+     "quellen": [
+      "syntaur-vel",
+      "crumar-key",
+      "d50-key"
+     ]
+    },
+    "t4": {
+     "art": "pruefung",
+     "titel": "Kontakt messen",
+     "pruefen": "Gerät aus. Kontaktpads der Taste auf der Platine suchen und Widerstand messen, während die Gummikappe gedrückt wird.",
+     "messen": {
+      "geraet": "Multimeter, Widerstand",
+      "wo": "Über die beiden Kontaktflächen der Taste, Kappe gedrückt",
+      "soll": "Mit einer funktionierenden Taste desselben Geräts vergleichen. Intakte Kohle-Kontakte liegen meist im Bereich von einigen zehn bis einigen hundert Ohm, verschlissene deutlich höher.",
+      "richtwert": true
+     },
+     "frage": "Wie hoch ist der Widerstand beim Drücken?",
+     "antworten": [
+      {
+       "text": "Niedrig, wie bei funktionierenden Tasten",
+       "weiter": "t5"
+      },
+      {
+       "text": "Deutlich höher als bei guten Tasten oder offen",
+       "weiter": "e-t-gummi"
+      }
+     ],
+     "quellen": [
+      "sandman-rubber",
+      "had-graphite"
+     ]
+    },
+    "t5": {
+     "art": "pruefung",
+     "titel": "Matrix prüfen",
+     "pruefen": "Tasten sind in einer Matrix aus Zeilen und Spalten verschaltet. Fällt eine ganze Gruppe aus, fehlt eine Zeile oder Spalte: Flachbandkabel und Stecker der Tastenplatine prüfen, jede Ader durchmessen. Bei Geistertasten oder Doppelauslösungen die Dioden der Matrix im Diodentest prüfen.",
+     "messen": {
+      "geraet": "Multimeter, Durchgang und Diodentest",
+      "wo": "Adern des Tastaturkabels; Matrix-Dioden",
+      "soll": "Ader nahe 0 Ω. Siliziumdiode in Durchlassrichtung typisch etwa 0,5–0,7 V, in Sperrrichtung keine Anzeige (OL).",
+      "richtwert": true
+     },
+     "frage": "Was findest du?",
+     "antworten": [
+      {
+       "text": "Ader unterbrochen oder Stecker oxidiert",
+       "weiter": "e-t-kabel"
+      },
+      {
+       "text": "Diode in Sperrrichtung leitend oder kurzgeschlossen",
+       "weiter": "e-t-diode"
+      },
+      {
+       "text": "Alles in Ordnung",
+       "weiter": "e-t-platine"
+      }
+     ],
+     "quellen": [
+      "had-ribbon",
+      "had-flex"
+     ]
+    },
+    "t6": {
+     "art": "pruefung",
+     "titel": "Gegenprobe von außen",
+     "pruefen": "Klangerzeugung von außen ansteuern: anderes Gerät oder Computer per MIDI anschließen und Noten senden.",
+     "frage": "Spielt das Gerät von außen?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-t-scan"
+      },
+      {
+       "text": "Nein",
+       "weiter": "e-t-zum-ton"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-t-leiste": {
+     "art": "ergebnis",
+     "titel": "Gummi-Kontaktleiste verschlissen",
+     "diagnose": "Die Kohle-Kontakte der Leiste sind verglast, verschmutzt oder abgenutzt.",
+     "tun": [
+      "Leiste in warmem Wasser mit Spülmittel oder mit Isopropanol reinigen, gut trocknen lassen.",
+      "Verglaste Kontakte ersetzen: neue Leiste oder Kontakt-Pads."
+     ],
+     "verweis": "leitgummi",
+     "profi_empfohlen": false,
+     "quellen": [
+      "syntaur-vel",
+      "crumar-key"
+     ]
+    },
+    "e-t-pads": {
+     "art": "ergebnis",
+     "titel": "Platinen-Pads oder Lötstelle",
+     "diagnose": "Die Kohle- oder Goldflächen auf der Platine sind verschmutzt oder abgenutzt, oder eine Lötstelle/Diode unter der Taste ist defekt.",
+     "tun": [
+      "Pads reinigen, nicht scheuern.",
+      "Lötstellen an der Stelle nachlöten.",
+      "Diode der Taste prüfen."
+     ],
+     "verweis": "kalte-loetstelle",
+     "profi_empfohlen": false,
+     "quellen": [
+      "syntaur-vel"
+     ]
+    },
+    "e-t-falsch-eingesetzt": {
+     "art": "ergebnis",
+     "titel": "Leiste falsch eingesetzt",
+     "diagnose": "Eine verkehrt herum oder nicht ganz eingedrückte Leiste lässt beide Kontakte gleichzeitig schließen; das Gerät meldet dann volle Lautstärke.",
+     "tun": [
+      "Leiste ausbauen, Richtung prüfen, alle Noppen vollständig einsetzen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "syntaur-vel"
+     ]
+    },
+    "e-t-gummi": {
+     "art": "ergebnis",
+     "titel": "Leitgummi abgenutzt",
+     "diagnose": "Die leitende Beschichtung unter der Gummikappe ist abgerieben.",
+     "tun": [
+      "Pads und Platine reinigen.",
+      "Leitlack, Reparatursatz oder aufgeklebte Kontakt-Pads verwenden.",
+      "Bleistift-Graphit hilft nur kurz."
+     ],
+     "verweis": "leitgummi",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sandman-rubber",
+      "had-graphite",
+      "kit-keypad"
+     ]
+    },
+    "e-t-folie": {
+     "art": "ergebnis",
+     "titel": "Folientastatur",
+     "diagnose": "Leiterbahnen auf der Folie sind gebrochen, oxidiert oder der Anschluss-Schwanz ist eingerissen.",
+     "tun": [
+      "Anschlussstecker reinigen und neu stecken.",
+      "Unterbrochene Bahnen mit Leitsilber-Stift nachziehen und versiegeln.",
+      "Oft dauerhafter: neue Folie oder Nachbau mit Einzeltastern."
+     ],
+     "verweis": "folientastatur",
+     "profi_empfohlen": false,
+     "quellen": [
+      "mc-folie",
+      "had-flex"
+     ]
+    },
+    "e-t-kabel": {
+     "art": "ergebnis",
+     "titel": "Tastatur-Kabel",
+     "diagnose": "Eine Ader im Kabel zur Tastenplatine ist unterbrochen oder der Stecker ist oxidiert.",
+     "tun": [
+      "Stecker reinigen, Kabel ersetzen oder Ader überbrücken."
+     ],
+     "verweis": "flachband",
+     "profi_empfohlen": false,
+     "quellen": [
+      "had-ribbon",
+      "softsolder-flex"
+     ]
+    },
+    "e-t-diode": {
+     "art": "ergebnis",
+     "titel": "Matrix-Diode defekt",
+     "diagnose": "Eine kurzgeschlossene Diode erzeugt Geistertasten oder Doppelauslösungen.",
+     "tun": [
+      "Diode auslöten und durch gleichen Typ ersetzen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-t-platine": {
+     "art": "ergebnis",
+     "titel": "Leiterbahn oder Scan-Elektronik",
+     "diagnose": "Eine feine Leiterbahn ist gebrochen oder ein Baustein der Tastaturabfrage ist defekt.",
+     "tun": [
+      "Leiterbahn mit Lupe absuchen, mit Draht überbrücken.",
+      "Sonst Fachwerkstatt."
+     ],
+     "profi_empfohlen": true,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-t-scan": {
+     "art": "ergebnis",
+     "titel": "Fehler auf der Tastaturseite",
+     "diagnose": "Klangerzeugung ist in Ordnung, die Tastaturabfrage nicht.",
+     "tun": [
+      "Kabel und Stecker zur Tastatur prüfen.",
+      "Versorgung der Tastaturplatine messen."
+     ],
+     "verweis": "flachband",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-t-zum-ton": {
+     "art": "ergebnis",
+     "titel": "Klangerzeugung betroffen",
+     "diagnose": "Auch von außen kommt kein Ton: Fehler liegt hinter der Tastatur.",
+     "tun": [
+      "Weiter mit dem Baum „Ton verzerrt oder fehlt“."
+     ],
+     "verweis": "baum:ton",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-audio"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ton",
+   "titel": "Ton verzerrt oder fehlt",
+   "symptom": "Kein Ton, leiser Ton, Kratzen, Brummen, Verzerrung oder Aussetzer.",
+   "vorab": "Lautstärke beim Testen niedrig halten. Geräte mit Endstufe nie ohne Lautsprecher oder mit Kurzschluss am Ausgang betreiben.",
+   "start": "s1",
+   "knoten": {
+    "s1": {
+     "art": "pruefung",
+     "titel": "Kopfhörer-Test",
+     "pruefen": "Kopfhörer anschließen und spielen.",
+     "frage": "Ist der Ton im Kopfhörer sauber?",
+     "antworten": [
+      {
+       "text": "Ja, nur die Lautsprecher schweigen oder klingen schlecht",
+       "weiter": "s2"
+      },
+      {
+       "text": "Nein, auch im Kopfhörer schlecht oder stumm",
+       "weiter": "s3"
+      }
+     ],
+     "quellen": [
+      "sam-audio"
+     ]
+    },
+    "s2": {
+     "art": "pruefung",
+     "titel": "Kopfhörerbuchse",
+     "pruefen": "Viele Geräte schalten die Lautsprecher über einen Schaltkontakt in der Kopfhörerbuchse ab. Ist dieser oxidiert, bleiben die Lautsprecher stumm. Stecker mehrmals ein- und ausstecken, Kontakt mit Kontaktspray behandeln. Danach die Lautsprecher messen (Gerät aus, Kabel ab).",
+     "messen": {
+      "geraet": "Multimeter, Widerstand",
+      "wo": "Anschlüsse des abgeklemmten Lautsprechers",
+      "soll": "Gleichstromwiderstand etwas unter der Nennimpedanz, z. B. bei einem 8-Ω-Lautsprecher etwa 6–7 Ω. Offen = Schwingspule unterbrochen.",
+      "richtwert": true
+     },
+     "frage": "Was ergibt sich?",
+     "antworten": [
+      {
+       "text": "Lautsprecher wieder da",
+       "weiter": "e-s-buchse"
+      },
+      {
+       "text": "Lautsprecher misst offen",
+       "weiter": "e-s-lautsprecher"
+      },
+      {
+       "text": "Lautsprecher in Ordnung, trotzdem stumm/verzerrt",
+       "weiter": "e-s-endstufe"
+      }
+     ],
+     "quellen": [
+      "sam-audio",
+      "mr-pots"
+     ]
+    },
+    "s3": {
+     "art": "pruefung",
+     "titel": "Ausgänge vergleichen",
+     "pruefen": "Line-Ausgang (falls vorhanden) an Verstärker oder Aktivboxen anschließen.",
+     "frage": "Ist der Line-Ausgang sauber?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-s-kopfhoererteil"
+      },
+      {
+       "text": "Nein",
+       "weiter": "s4"
+      }
+     ],
+     "quellen": [
+      "sam-audio"
+     ]
+    },
+    "s4": {
+     "art": "pruefung",
+     "titel": "Regler testen",
+     "pruefen": "Lautstärke- und andere Regler langsam bewegen.",
+     "frage": "Kratzt, knackt oder setzt der Ton beim Bewegen aus?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-s-poti"
+      },
+      {
+       "text": "Nein",
+       "weiter": "s5"
+      }
+     ],
+     "quellen": [
+      "mr-pots",
+      "had-pots"
+     ]
+    },
+    "s5": {
+     "art": "pruefung",
+     "titel": "Analoge Versorgung",
+     "pruefen": "Gerät öffnen. Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen.",
+     "messen": {
+      "geraet": "Multimeter DC und AC",
+      "wo": "Versorgungspins der Operationsverstärker bzw. Ausgänge des Netzteils",
+      "soll": "Beide Spannungen symmetrisch im Sollbereich laut Schaltplan; Wechselanteil klein (wenige 10 mV).",
+      "richtwert": true
+     },
+     "frage": "Was zeigt die Messung?",
+     "antworten": [
+      {
+       "text": "Eine Seite fehlt oder ist zu niedrig",
+       "weiter": "e-s-versorgung"
+      },
+      {
+       "text": "Starker Wechselanteil (Brummen)",
+       "weiter": "e-s-elkos"
+      },
+      {
+       "text": "Alles in Ordnung",
+       "weiter": "e-s-audio-kette"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-audio",
+      "sam-smps"
+     ]
+    },
+    "e-s-buchse": {
+     "art": "ergebnis",
+     "titel": "Schaltkontakt der Kopfhörerbuchse",
+     "diagnose": "Oxidation am Schaltkontakt.",
+     "tun": [
+      "Buchse reinigen; hilft es nur kurz, Buchse ersetzen.",
+      "Lötstellen der Buchse nachlöten (mechanisch belastet)."
+     ],
+     "verweis": "potis-schalter",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-audio",
+      "mr-pots"
+     ]
+    },
+    "e-s-lautsprecher": {
+     "art": "ergebnis",
+     "titel": "Lautsprecher defekt",
+     "diagnose": "Schwingspule unterbrochen.",
+     "tun": [
+      "Lautsprecher mit gleicher Impedanz, ähnlicher Leistung und passendem Maß ersetzen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-audio"
+     ]
+    },
+    "e-s-endstufe": {
+     "art": "ergebnis",
+     "titel": "Endstufe",
+     "diagnose": "Endstufen-Chip, Elkos oder Lötstellen an den heißen Bauteilen.",
+     "tun": [
+      "Lötstellen an Endstufe und Kühlkörper prüfen und nachlöten.",
+      "Koppel- und Siebelkos tauschen.",
+      "Endstufen-Chip nur nach Messung tauschen."
+     ],
+     "verweis": "kalte-loetstelle",
+     "profi_empfohlen": true,
+     "quellen": [
+      "sam-audio",
+      "ada-solder"
+     ]
+    },
+    "e-s-kopfhoererteil": {
+     "art": "ergebnis",
+     "titel": "Kopfhörerverstärker oder Buchse",
+     "diagnose": "Nur der Kopfhörerweg ist betroffen.",
+     "tun": [
+      "Buchse reinigen oder tauschen, Lötstellen prüfen.",
+      "Kopfhörerverstärker-Stufe messen."
+     ],
+     "verweis": "potis-schalter",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-audio"
+     ]
+    },
+    "e-s-poti": {
+     "art": "ergebnis",
+     "titel": "Verschmutzter Regler",
+     "diagnose": "Staub und Oxidation auf der Widerstandsbahn.",
+     "tun": [
+      "Kontaktspray, Regler mehrfach durchbewegen, wiederholen.",
+      "Danach schmieren; verschlissene Regler ersetzen."
+     ],
+     "verweis": "potis-schalter",
+     "profi_empfohlen": false,
+     "quellen": [
+      "mr-pots",
+      "had-pots",
+      "sos-pots"
+     ]
+    },
+    "e-s-versorgung": {
+     "art": "ergebnis",
+     "titel": "Analogversorgung fehlt",
+     "diagnose": "Fehlt eine Seite der symmetrischen Versorgung, verzerrt der Ton stark oder fällt aus.",
+     "tun": [
+      "Spannungsregler und Elkos dieser Seite prüfen.",
+      "Weiter im Baum „Geht gar nicht an“ ab Last abtrennen."
+     ],
+     "verweis": "baum:geht-nicht-an",
+     "profi_empfohlen": false,
+     "gefahr": "netz",
+     "quellen": [
+      "sam-smps"
+     ]
+    },
+    "e-s-elkos": {
+     "art": "ergebnis",
+     "titel": "Siebelkos",
+     "diagnose": "Ausgetrocknete Elkos lassen Netzbrummen durch.",
+     "tun": [
+      "Elkos im Netzteil und an der Audio-Versorgung tauschen."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": false,
+     "gefahr": "netz",
+     "quellen": [
+      "we-sn008",
+      "adi-elko"
+     ]
+    },
+    "e-s-audio-kette": {
+     "art": "ergebnis",
+     "titel": "Audio-Signalweg",
+     "diagnose": "Fehler im Signalweg: Wandler-Chip, Filter, Stummschaltung (Mute) oder Koppelelkos.",
+     "tun": [
+      "Signal mit Oszilloskop vom Wandler-Ausgang bis zur Buchse verfolgen.",
+      "Koppelelkos im Signalweg tauschen."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": true,
+     "quellen": [
+      "sam-audio"
+     ]
+    }
+   }
+  },
+  {
+   "id": "laufwerk",
+   "titel": "Laufwerk liest nicht",
+   "symptom": "Disketten werden nicht erkannt, Fehlermeldung beim Laden oder Speichern, Laufwerk dreht nicht.",
+   "vorab": "Wichtige Disketten erst testen, wenn das Laufwerk mit einer unwichtigen Diskette sicher funktioniert.",
+   "start": "f1",
+   "knoten": {
+    "f1": {
+     "art": "pruefung",
+     "titel": "Andere Diskette",
+     "pruefen": "Eine neue oder unwichtige Diskette im Gerät selbst formatieren und testen. Diskettentyp laut Bedienungsanleitung beachten (doppelte oder hohe Dichte).",
+     "frage": "Funktioniert die frisch formatierte Diskette?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-f-diskette"
+      },
+      {
+       "text": "Nein",
+       "weiter": "f2"
+      }
+     ],
+     "quellen": [
+      "ibm-fdd",
+      "ch-fdd"
+     ]
+    },
+    "f2": {
+     "art": "pruefung",
+     "titel": "Mechanik hören",
+     "pruefen": "Diskette einlegen und Ladevorgang starten.",
+     "frage": "Dreht der Motor hörbar und bewegt sich der Kopf (Klacken/Surren)?",
+     "antworten": [
+      {
+       "text": "Motor dreht nicht",
+       "weiter": "f3"
+      },
+      {
+       "text": "Motor dreht, Kopf bewegt sich",
+       "weiter": "f4"
+      }
+     ],
+     "quellen": [
+      "ym-fdd"
+     ]
+    },
+    "f3": {
+     "art": "pruefung",
+     "titel": "Antrieb und Versorgung",
+     "pruefen": "Gerät aus. Laufwerk ausbauen. Antriebsriemen (bei älteren Laufwerken) auf Ausleiern oder Zerfall prüfen. Spannung am Versorgungsstecker des Laufwerks messen.",
+     "messen": {
+      "geraet": "Multimeter, DC",
+      "wo": "Versorgungsstecker am Laufwerk",
+      "soll": "Meist +5 V, ältere Laufwerke zusätzlich +12 V; Belegung laut Schaltplan.",
+      "richtwert": true
+     },
+     "frage": "Was findest du?",
+     "antworten": [
+      {
+       "text": "Riemen ausgeleiert, klebrig oder gerissen",
+       "weiter": "e-f-riemen"
+      },
+      {
+       "text": "Versorgung fehlt",
+       "weiter": "e-f-versorgung"
+      },
+      {
+       "text": "Beides in Ordnung",
+       "weiter": "f5"
+      }
+     ],
+     "quellen": [
+      "ym-fdd",
+      "ch-fdd"
+     ]
+    },
+    "f4": {
+     "art": "pruefung",
+     "titel": "Reinigen",
+     "pruefen": "Leseköpfe vorsichtig mit Isopropanol auf einem fusselfreien Stäbchen reinigen oder eine Reinigungsdiskette verwenden. Führungsschienen von altem Fett befreien und sparsam neu fetten. Kopf nicht verbiegen.",
+     "frage": "Liest das Laufwerk danach?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-f-gereinigt"
+      },
+      {
+       "text": "Nein",
+       "weiter": "f5"
+      }
+     ],
+     "quellen": [
+      "ibm-fdd",
+      "ym-fdd"
+     ]
+    },
+    "f5": {
+     "art": "pruefung",
+     "titel": "Kabel und Tausch",
+     "pruefen": "Datenkabel neu stecken oder ersetzen. Danach ein baugleiches Laufwerk testen (Steckbrücken und Pinbelegung beachten, manche Geräte nutzen Sonderbelegungen).",
+     "frage": "Was hilft?",
+     "antworten": [
+      {
+       "text": "Neues Kabel",
+       "weiter": "e-f-kabel"
+      },
+      {
+       "text": "Baugleiches Laufwerk funktioniert",
+       "weiter": "e-f-tausch"
+      },
+      {
+       "text": "Kein Ersatzlaufwerk zu bekommen",
+       "weiter": "e-f-emulator"
+      }
+     ],
+     "quellen": [
+      "ch-fdd",
+      "ff-github"
+     ]
+    },
+    "e-f-diskette": {
+     "art": "ergebnis",
+     "titel": "Diskette war das Problem",
+     "diagnose": "Alte Disketten verlieren mit der Zeit Daten oder haben den falschen Typ.",
+     "tun": [
+      "Wichtige Daten sofort auf neue Disketten oder als Abbild auf den Computer sichern."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "ibm-fdd"
+     ]
+    },
+    "e-f-riemen": {
+     "art": "ergebnis",
+     "titel": "Riemen ersetzen",
+     "diagnose": "Gummiriemen altern und rutschen. Manche Laufwerke reagieren empfindlich auf die Riemenspannung.",
+     "tun": [
+      "Exakt passenden Ersatzriemen besorgen (Maße/Teilenummer).",
+      "Rollen und Antriebsachse reinigen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "ym-fdd"
+     ]
+    },
+    "e-f-versorgung": {
+     "art": "ergebnis",
+     "titel": "Versorgung des Laufwerks",
+     "diagnose": "Stecker, Kabel oder Netzteil liefern keine Spannung.",
+     "tun": [
+      "Stecker reinigen, Lötstellen am Stecker prüfen.",
+      "Weiter im Baum „Geht gar nicht an“."
+     ],
+     "verweis": "baum:geht-nicht-an",
+     "profi_empfohlen": false,
+     "quellen": [
+      "ch-fdd"
+     ]
+    },
+    "e-f-gereinigt": {
+     "art": "ergebnis",
+     "titel": "Verschmutzung",
+     "diagnose": "Abrieb auf den Köpfen oder verharztes Fett.",
+     "tun": [
+      "Regelmäßig nur mit sauberen Disketten arbeiten."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "ibm-fdd"
+     ]
+    },
+    "e-f-kabel": {
+     "art": "ergebnis",
+     "titel": "Datenkabel",
+     "diagnose": "Ader unterbrochen oder Stecker oxidiert.",
+     "tun": [
+      "Kabel gleicher Bauart einsetzen."
+     ],
+     "verweis": "flachband",
+     "profi_empfohlen": false,
+     "quellen": [
+      "ch-fdd"
+     ]
+    },
+    "e-f-tausch": {
+     "art": "ergebnis",
+     "titel": "Laufwerk ersetzen",
+     "diagnose": "Laufwerk mechanisch oder elektronisch defekt (z. B. Kopf beschädigt).",
+     "tun": [
+      "Baugleiches Laufwerk einbauen.",
+      "Langfristig über einen Floppy-Emulator nachdenken."
+     ],
+     "verweis": "floppy-emulator",
+     "profi_empfohlen": false,
+     "quellen": [
+      "ym-fdd",
+      "ff-github"
+     ]
+    },
+    "e-f-emulator": {
+     "art": "ergebnis",
+     "titel": "Floppy-Emulator",
+     "diagnose": "Ein USB-Floppy-Emulator ersetzt das Laufwerk; Diskettenabbilder liegen dann auf einem USB-Stick.",
+     "tun": [
+      "Prüfen, ob das Gerät von der offenen Emulator-Firmware unterstützt wird.",
+      "Einbau, Konfiguration und Abbild-Format laut Projektseite."
+     ],
+     "verweis": "floppy-emulator",
+     "profi_empfohlen": false,
+     "quellen": [
+      "ff-github",
+      "ff-qd"
+     ]
+    }
+   }
+  },
+  {
+   "id": "einstellungen",
+   "titel": "Einstellungen gehen verloren",
+   "symptom": "Nach dem Ausschalten sind eigene Klänge, Einstellungen oder die Uhrzeit weg; Meldung über schwache Batterie.",
+   "vorab": "Wenn noch etwas im Speicher ist: zuerst sichern (per MIDI-Datenübertragung, Diskette oder Speicherkarte). Beim Batteriewechsel gehen gespeicherte Daten oft verloren.",
+   "start": "b1",
+   "knoten": {
+    "b1": {
+     "art": "pruefung",
+     "titel": "Batterie finden und messen",
+     "pruefen": "Gerät aus und vom Netz. Pufferbatterie auf der Hauptplatine suchen. Bauform notieren: Lithium-Knopfzelle (oft 3 V, z. B. CR2032) oder wiederaufladbarer Akku in Tonnenform (NiCd/NiMH). Spannung messen.",
+     "messen": {
+      "geraet": "Multimeter, DC",
+      "wo": "Plus- und Minuspol der Pufferbatterie",
+      "soll": "3-V-Lithium-Knopfzelle: neu etwa 3,0–3,3 V. Unter etwa 2,5 V bald tauschen. Gerätewarnung und Handbuch gehen vor.",
+      "richtwert": true
+     },
+     "frage": "Was zeigt die Messung?",
+     "antworten": [
+      {
+       "text": "Spannung zu niedrig",
+       "weiter": "b2"
+      },
+      {
+       "text": "Spannung in Ordnung",
+       "weiter": "b3"
+      },
+      {
+       "text": "Batterie ausgelaufen oder Kristalle/Grünspan sichtbar",
+       "weiter": "e-b-ausgelaufen"
+      }
+     ],
+     "quellen": [
+      "sos-batt",
+      "attack-batt",
+      "k2600-batt"
+     ]
+    },
+    "b2": {
+     "art": "pruefung",
+     "titel": "Auslaufspuren",
+     "pruefen": "Umgebung der Batterie genau ansehen, auch unter der Batterie.",
+     "frage": "Gibt es Korrosion, Verfärbung oder Kristalle?",
+     "antworten": [
+      {
+       "text": "Nein, sauber",
+       "weiter": "e-b-tausch"
+      },
+      {
+       "text": "Ja",
+       "weiter": "e-b-ausgelaufen"
+      }
+     ],
+     "quellen": [
+      "wiki-leak",
+      "eev-nicd"
+     ]
+    },
+    "b3": {
+     "art": "pruefung",
+     "titel": "Pufferweg",
+     "pruefen": "Gerät aus. Spannung direkt am Versorgungspin des Speicherchips messen (Pin laut Datenblatt/Schaltplan). Zwischen Batterie und Speicher sitzen meist eine Diode und ein Widerstand.",
+     "messen": {
+      "geraet": "Multimeter, DC",
+      "wo": "Versorgungspin des batteriegepufferten Speichers, Gerät ausgeschaltet",
+      "soll": "Batteriespannung abzüglich eines kleinen Abfalls an der Diode (je nach Diodentyp einige zehn bis einige hundert Millivolt).",
+      "richtwert": true
+     },
+     "frage": "Kommt die Batteriespannung am Speicher an?",
+     "antworten": [
+      {
+       "text": "Nein",
+       "weiter": "e-b-pufferweg"
+      },
+      {
+       "text": "Ja",
+       "weiter": "b4"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "b4": {
+     "art": "pruefung",
+     "titel": "Werksreset",
+     "pruefen": "Laut Bedienungsanleitung einen Werksreset (Initialisierung) ausführen, danach Testeinstellung speichern, Gerät aus- und wieder einschalten.",
+     "frage": "Bleibt die Einstellung jetzt erhalten?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-b-reset"
+      },
+      {
+       "text": "Nein",
+       "weiter": "e-b-speicher"
+      }
+     ],
+     "quellen": [
+      "k2600-batt"
+     ]
+    },
+    "e-b-tausch": {
+     "art": "ergebnis",
+     "titel": "Pufferbatterie tauschen",
+     "diagnose": "Die Batterie ist leer. Viele Geräte warnen nicht vorher.",
+     "tun": [
+      "Daten sichern (soweit noch möglich).",
+      "Gleiche Bauform und Spannung einsetzen; Polung beachten.",
+      "Statt Einlöten eine Halterung einbauen, damit der nächste Wechsel leicht wird.",
+      "Alte Batterie zur Sammelstelle."
+     ],
+     "verweis": "pufferbatterie",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sos-batt",
+      "attack-batt",
+      "uba-batt"
+     ]
+    },
+    "e-b-ausgelaufen": {
+     "art": "ergebnis",
+     "titel": "Ausgelaufene Batterie",
+     "diagnose": "Der Elektrolyt (bei NiCd-Akkus alkalische Kalilauge) frisst Leiterbahnen und Bauteile an, auch weit um die Batterie herum.",
+     "tun": [
+      "Batterie sofort entfernen.",
+      "Rückstände entfernen, betroffene Bahnen prüfen und reparieren.",
+      "Neue Batterie möglichst abgesetzt mit Halter montieren."
+     ],
+     "verweis": "auslaufende-batterie",
+     "profi_empfohlen": false,
+     "quellen": [
+      "eev-nicd",
+      "wiki-leak"
+     ]
+    },
+    "e-b-pufferweg": {
+     "art": "ergebnis",
+     "titel": "Pufferschaltung unterbrochen",
+     "diagnose": "Diode, Widerstand oder eine korrodierte Leiterbahn zwischen Batterie und Speicher.",
+     "tun": [
+      "Bauteile im Pufferweg messen, Bahn mit Draht überbrücken."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-b-reset": {
+     "art": "ergebnis",
+     "titel": "Speicherinhalt war beschädigt",
+     "diagnose": "Durch eine leere Batterie entstand ungültiger Speicherinhalt; der Werksreset hat ihn neu angelegt.",
+     "tun": [
+      "Eigene Daten zurückspielen."
+     ],
+     "profi_empfohlen": false,
+     "quellen": [
+      "k2600-batt"
+     ]
+    },
+    "e-b-speicher": {
+     "art": "ergebnis",
+     "titel": "Speicherchip oder Steuerung",
+     "diagnose": "Der batteriegepufferte Speicher oder seine Schreibschutzschaltung ist defekt.",
+     "tun": [
+      "Speicherchip durch gleichen Typ ersetzen.",
+      "Fachwerkstatt, wenn kein Schaltplan vorliegt."
+     ],
+     "profi_empfohlen": true,
+     "quellen": [
+      "sam-tshoot"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wackelkontakt",
+   "titel": "Wackelkontakt",
+   "symptom": "Fehler kommen und gehen: beim Bewegen, Klopfen, nach Aufwärmen oder bei Kälte.",
+   "vorab": "Klopftests nur mit isoliertem Werkzeug (z. B. Kunststoffstab) und nur im Niederspannungsteil. Netzteil-Bereich bei geöffnetem, eingeschaltetem Gerät nicht berühren.",
+   "start": "w1",
+   "knoten": {
+    "w1": {
+     "art": "pruefung",
+     "titel": "Auslöser finden",
+     "pruefen": "Gerät von außen bewegen, Kabel und Stecker einzeln bewegen, vorsichtig auf das Gehäuse klopfen.",
+     "frage": "Wann tritt der Fehler auf?",
+     "antworten": [
+      {
+       "text": "Beim Bewegen eines bestimmten Kabels oder Steckers",
+       "weiter": "e-w-buchse"
+      },
+      {
+       "text": "Beim Klopfen auf eine Stelle des Gehäuses",
+       "weiter": "w2"
+      },
+      {
+       "text": "Erst nach dem Warmwerden oder nur kalt",
+       "weiter": "w4"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "w2": {
+     "art": "pruefung",
+     "titel": "Eingrenzen",
+     "pruefen": "Gerät öffnen. Im Betrieb mit dem Kunststoffstab einzelne Bereiche der Platine antippen (nicht im Netzteilbereich), bis die Stelle gefunden ist.",
+     "frage": "Wo reagiert das Gerät?",
+     "antworten": [
+      {
+       "text": "An Steckern oder Flachbandkabeln",
+       "weiter": "e-w-flachband"
+      },
+      {
+       "text": "An einer Platinenstelle",
+       "weiter": "w3"
+      }
+     ],
+     "gefahr": "netz",
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "w3": {
+     "art": "pruefung",
+     "titel": "Lötstellen prüfen",
+     "pruefen": "Gerät aus. Lötstellen im Bereich mit Lupe und seitlichem Licht absuchen, besonders an schweren oder warmen Bauteilen: Buchsen, Stiftleisten, Spannungsregler, Kühlkörper, Trafo, große Elkos.",
+     "frage": "Siehst du ringförmige Risse, matte oder körnige Lötstellen?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-w-loetstelle"
+      },
+      {
+       "text": "Nein",
+       "weiter": "w4"
+      }
+     ],
+     "quellen": [
+      "ada-solder",
+      "sam-tshoot"
+     ]
+    },
+    "w4": {
+     "art": "pruefung",
+     "titel": "Temperatur-Test",
+     "pruefen": "Fehlerbereich gezielt erwärmen (Föhn, mit Abstand) oder mit Kältespray abkühlen, jeweils nur ein Bauteil, und beobachten.",
+     "frage": "Lässt sich der Fehler an einem Bauteil auslösen?",
+     "antworten": [
+      {
+       "text": "Ja",
+       "weiter": "e-w-bauteil"
+      },
+      {
+       "text": "Nein",
+       "weiter": "e-w-profi"
+      }
+     ],
+     "quellen": [
+      "sam-tshoot"
+     ]
+    },
+    "e-w-buchse": {
+     "art": "ergebnis",
+     "titel": "Buchse oder Kabel",
+     "diagnose": "Ausgeschlagene Buchse, gebrochene Lötstelle an der Buchse oder Kabelbruch.",
+     "tun": [
+      "Kabel tauschen.",
+      "Lötstellen der Buchse nachlöten, oxidierte Buchse reinigen oder ersetzen."
+     ],
+     "verweis": "kalte-loetstelle",
+     "profi_empfohlen": false,
+     "quellen": [
+      "ada-solder",
+      "sam-audio"
+     ]
+    },
+    "e-w-flachband": {
+     "art": "ergebnis",
+     "titel": "Steckverbinder oder Flachbandkabel",
+     "diagnose": "Oxidierte Kontakte oder eine angebrochene Ader.",
+     "tun": [
+      "Stecker reinigen, Kabel durchmessen, ersetzen oder Bruch überbrücken."
+     ],
+     "verweis": "flachband",
+     "profi_empfohlen": false,
+     "quellen": [
+      "had-ribbon",
+      "had-flex"
+     ]
+    },
+    "e-w-loetstelle": {
+     "art": "ergebnis",
+     "titel": "Kalte oder gerissene Lötstelle",
+     "diagnose": "Wärme und mechanische Last lassen alte Lötstellen reißen.",
+     "tun": [
+      "Alte Lötstelle absaugen, mit Flussmittel und frischem Lot neu löten.",
+      "Bei Gruppen (Stiftleisten) alle Lötstellen der Reihe erneuern."
+     ],
+     "verweis": "kalte-loetstelle",
+     "profi_empfohlen": false,
+     "quellen": [
+      "ada-solder"
+     ]
+    },
+    "e-w-bauteil": {
+     "art": "ergebnis",
+     "titel": "Temperaturempfindliches Bauteil",
+     "diagnose": "Ein Bauteil (oft Elko, Halbleiter oder eine Lötstelle darunter) versagt bei Wärme oder Kälte.",
+     "tun": [
+      "Bauteil ersetzen, Lötstellen in der Umgebung erneuern."
+     ],
+     "verweis": "elkos",
+     "profi_empfohlen": false,
+     "quellen": [
+      "sam-tshoot",
+      "we-sn008"
+     ]
+    },
+    "e-w-profi": {
+     "art": "ergebnis",
+     "titel": "Schwer zu finden",
+     "diagnose": "Seltener Fehler, der sich nicht gezielt auslösen lässt.",
+     "tun": [
+      "Fehlerprotokoll führen (wann, wie lange, was davor).",
+      "Repair-Café oder Fachwerkstatt mit Protokoll aufsuchen."
+     ],
+     "verweis": "repair-cafe",
+     "profi_empfohlen": true,
+     "quellen": [
+      "rep-ini",
+      "sam-tshoot"
+     ]
+    }
+   }
+  }
+ ],
+ "fehler": [
+  {
+   "id": "kalte-loetstelle",
+   "titel": "Kalte und gerissene Lötstellen",
+   "kurz": "Häufigster Grund für Wackelkontakte in alten Geräten.",
+   "warum": "Lötstellen an schweren, warmen oder mechanisch belasteten Bauteilen (Buchsen, Spannungsregler, Trafo, Stiftleisten) reißen durch jahrelange Temperaturwechsel und Erschütterung. Manche Stellen waren nie richtig geschmolzen.",
+   "erkennen": [
+    "Matte, körnige oder klumpige Oberfläche",
+    "Feiner Ringriss rund um ein Bauteilbeinchen",
+    "Fehler kommt beim Klopfen, Bewegen oder Aufwärmen"
+   ],
+   "loesung": [
+    "Altes Lot mit Entlötpumpe oder Entlötlitze entfernen.",
+    "Etwas Flussmittel auftragen.",
+    "Mit temperaturgeregeltem Lötkolben frisch löten, bis das Lot glänzend um Beinchen und Lötauge fließt.",
+    "Bauteil beim Erstarren nicht bewegen.",
+    "Zu viel Lot mit der Spitze abziehen, Flussmittelreste mit Isopropanol reinigen.",
+    "Bei Reihen (Stiftleisten, Buchsen) alle Lötstellen der Reihe erneuern."
+   ],
+   "vorsicht": [
+    "Alte Geräte sind meist mit bleihaltigem Lot gelötet: lüften oder absaugen, nicht beim Löten essen, danach Hände waschen.",
+    "Zu lange Hitze löst Lötaugen und Leiterbahnen von der Platine."
+   ],
+   "schwierigkeit": 2,
+   "material": [
+    "Lötstation",
+    "Lötzinn mit Flussmittelseele",
+    "Flussmittel",
+    "Entlötpumpe oder -litze",
+    "Isopropanol"
+   ],
+   "quellen": [
+    "ada-solder",
+    "sam-tshoot"
+   ]
+  },
+  {
+   "id": "elkos",
+   "titel": "Ausgetrocknete Elektrolytkondensatoren (Elkos)",
+   "kurz": "Nach 30 Jahren und mehr ein Hauptverdächtiger, vor allem im Netzteil.",
+   "warum": "Elkos mit flüssigem Elektrolyt trocknen mit der Zeit aus. Wärme beschleunigt das stark: Als Faustregel verdoppelt sich die erwartete Lebensdauer je etwa 10 °C weniger Temperatur, umgekehrt halbiert sie sich. Elkos neben warmen Bauteilen altern deshalb zuerst.",
+   "erkennen": [
+    "Gewölbte oder aufgeplatzte Oberseite",
+    "Braune Kruste oder Flecken am Fuß (ausgetretener Elektrolyt)",
+    "Brummen, Abstürze, Gerät startet erst nach dem Aufwärmen",
+    "Zu hoher Wechselanteil auf Gleichspannungen"
+   ],
+   "messen": {
+    "geraet": "Bauteiltester / ESR-Messgerät, zusätzlich Multimeter",
+    "soll": "Kapazität nahe Aufdruck; ESR mit einem Neuteil oder einer Tabelle typischer Werte vergleichen. Ein ESR-Messgerät zeigt einen kurzgeschlossenen Elko fälschlich als gut an, daher zusätzlich mit dem Ohmmeter auf Kurzschluss prüfen.",
+    "richtwert": true
+   },
+   "loesung": [
+    "Gerät vom Netz, Netzteil-Elkos über Widerstand entladen und nachmessen.",
+    "Elko auslöten und messen oder direkt ersetzen.",
+    "Ersatz: gleiche Kapazität, gleiche oder höhere Spannungsfestigkeit, möglichst 105-°C-Typ, passendes Rastermaß und Höhe. Im Schaltnetzteil wieder Low-ESR-Typen verwenden, wenn dort welche saßen.",
+    "Polung beachten (Minus-Streifen am Gehäuse, Markierung auf der Platine).",
+    "Einzeln tauschen, nicht alle auf einmal ausbauen, dann gibt es keine Verwechslungen."
+   ],
+   "vorsicht": [
+    "Netzteil-Elkos können auch nach dem Ausstecken gefährlich geladen sein.",
+    "Falsch gepolte Elkos können platzen."
+   ],
+   "schwierigkeit": 2,
+   "material": [
+    "Ersatz-Elkos",
+    "Lötstation",
+    "Entlötpumpe",
+    "Bauteiltester oder ESR-Messgerät (optional)"
+   ],
+   "quellen": [
+    "we-sn008",
+    "rohm-elko",
+    "adi-elko",
+    "wiki-esr",
+    "mc-esr",
+    "sam-safety"
+   ]
+  },
+  {
+   "id": "pufferbatterie",
+   "titel": "Leere Pufferbatterie",
+   "kurz": "Wenn eigene Klänge und Einstellungen nach dem Ausschalten weg sind.",
+   "warum": "Eine Lithium-Knopfzelle (oft 3 V) hält den Speicher im ausgeschalteten Gerät. Quellen nennen typische Laufzeiten von etwa fünf bis sieben Jahren. Nur wenige Geräte warnen vorher.",
+   "erkennen": [
+    "Meldung über schwache Batterie beim Einschalten",
+    "Einstellungen fehlen nach dem Ausschalten",
+    "Gerät startet mit Werkseinstellungen"
+   ],
+   "loesung": [
+    "Vorher alle eigenen Daten sichern (MIDI-Datenübertragung, Diskette, Karte).",
+    "Batterie messen; unter etwa 2,5 V bei 3-V-Zellen tauschen (Richtwert).",
+    "Gleiche Bauform und Spannung einsetzen, Polung beachten.",
+    "Eingelötete Zellen: eine Zelle mit Lötfahnen verwenden oder einen Batteriehalter einlöten, damit der nächste Wechsel einfach wird.",
+    "Falls nötig Werksreset laut Anleitung, dann Daten zurückspielen."
+   ],
+   "vorsicht": [
+    "Nur gleichen oder gleichwertigen Typ verwenden; bei falschem Typ oder Kurzschluss besteht Explosions- und Brandgefahr.",
+    "Knopfzellen ohne Lötfahnen nicht direkt anlöten (Hitze).",
+    "Altbatterien gehören zur Sammelstelle im Handel oder Wertstoffhof."
+   ],
+   "schwierigkeit": 1,
+   "material": [
+    "Ersatzzelle mit Lötfahnen oder Halter",
+    "Lötstation",
+    "Multimeter"
+   ],
+   "quellen": [
+    "sos-batt",
+    "attack-batt",
+    "k2600-batt",
+    "uba-batt"
+   ]
+  },
+  {
+   "id": "auslaufende-batterie",
+   "titel": "Ausgelaufener Puffer-Akku",
+   "kurz": "Notfall: Schäden wachsen weiter, solange der Akku drin ist.",
+   "warum": "Manche Geräte nutzen wiederaufladbare NiCd- oder NiMH-Akkus in Tonnenform. Nach Jahren laufen sie aus. Der Elektrolyt ist alkalische Kalilauge; er bildet mit der Luft Kristalle (Kaliumcarbonat) und kriecht in Leiterbahnen, Durchkontaktierungen, Sockel und Bauteilbeinchen.",
+   "erkennen": [
+    "Weiße oder bläuliche Kristalle am Akku",
+    "Grüner oder schwarzer Belag auf Kupfer und Beinchen",
+    "Angefressene, unterbrochene Leiterbahnen",
+    "Ausfälle von Tasten oder Funktionen in der Nähe"
+   ],
+   "loesung": [
+    "Akku sofort entfernen (auslöten; im Notfall abkneifen).",
+    "Rückstände mechanisch mit Bürste und Isopropanol entfernen, bis blankes Kupfer sichtbar ist.",
+    "Alle Bahnen in der Umgebung durchmessen; Unterbrechungen mit dünnem Draht überbrücken.",
+    "Korrodierte Bauteile, Sockel und Stecker ersetzen.",
+    "Danach die Stellen schützen (z. B. mit Schutzlack).",
+    "Neuen Speicher abgesetzt montieren (Halter, kurzes Kabel), damit ein späteres Auslaufen die Platine nicht trifft."
+   ],
+   "vorsicht": [
+    "Eine Lithium-Primärzelle darf nie geladen werden. Wird ein Akku durch eine Lithiumzelle ersetzt, muss die Ladeschaltung angepasst werden (Schaltplan, Fachwissen).",
+    "Rückstände nicht mit bloßen Händen anfassen, danach Hände waschen."
+   ],
+   "unsicher": "Das Neutralisieren alkalischer Rückstände mit einer mild sauren Lösung und gründliches Nachspülen wird in Restauratoren-Kreisen verbreitet empfohlen, ist aber durch die hier verlinkten Quellen nicht belegt.",
+   "schwierigkeit": 3,
+   "material": [
+    "Isopropanol",
+    "Glasfaser- oder feste Bürste",
+    "dünner Draht",
+    "Schutzlack",
+    "Ersatzzelle mit Halter"
+   ],
+   "quellen": [
+    "eev-nicd",
+    "wiki-leak"
+   ]
+  },
+  {
+   "id": "leitgummi",
+   "titel": "Leitgummi-Tasten und Klaviatur-Kontaktleisten",
+   "kurz": "Tasten lösen schlecht aus, doppelt oder mit falscher Lautstärke.",
+   "warum": "Unter Gummitasten sitzen Kohle-Pillen oder eine Kohlebeschichtung. Sie nutzen sich ab, verglasen und verschmutzen; auch die Gegenflächen auf der Platine verschmutzen. Klaviaturen mit Anschlagdynamik haben meist zwei Kontakte je Taste: Aus der Zeit zwischen beiden errechnet das Gerät die Lautstärke.",
+   "erkennen": [
+    "Taste geht nur bei starkem Druck",
+    "Aussetzer oder Doppelauslösungen",
+    "Einzelne Taste spielt immer mit voller Lautstärke oder zu leise"
+   ],
+   "messen": {
+    "geraet": "Multimeter, Widerstand",
+    "soll": "Mit einer guten Taste desselben Geräts vergleichen; intakte Kohlekontakte meist einige zehn bis einige hundert Ohm, verschlissene deutlich mehr.",
+    "richtwert": true
+   },
+   "loesung": [
+    "Gerät öffnen, Gummimatte bzw. Kontaktleiste abnehmen.",
+    "Gummikontakte und Platinen-Pads mit Isopropanol reinigen; Klaviatur-Leisten lassen sich auch in warmem Wasser mit Spülmittel waschen, danach vollständig trocknen.",
+    "Test: Leiste mit der Nachbarleiste tauschen. Wandert der Fehler mit, ist die Leiste schuld.",
+    "Abgenutzte Kontakte erneuern: aufklebbare leitfähige Kontakt-Pads, Reparatursatz mit leitfähiger Beschichtung oder neue Leiste.",
+    "Beim Zusammenbau Richtung der Leiste beachten und jede Noppe ganz eindrücken."
+   ],
+   "vorsicht": [
+    "Leitlacke und Bleistift-Graphit halten oft nur Wochen bis Monate und können abblättern.",
+    "Klebstoff von Folien-Pads kann auf die Kontaktseite kriechen."
+   ],
+   "schwierigkeit": 1,
+   "material": [
+    "Isopropanol",
+    "Wattestäbchen",
+    "Kontakt-Pads oder Reparatursatz"
+   ],
+   "quellen": [
+    "sandman-rubber",
+    "had-graphite",
+    "kit-keypad",
+    "syntaur-vel",
+    "crumar-key",
+    "d50-key"
+   ]
+  },
+  {
+   "id": "folientastatur",
+   "titel": "Folientastatur",
+   "kurz": "Flache Tastenfelder, bei denen Leiterbahnen auf Folie gedruckt sind.",
+   "warum": "Die gedruckten Silberbahnen brechen an Knickstellen, oxidieren oder lösen sich am Anschluss-Schwanz.",
+   "erkennen": [
+    "Ganze Tastenreihen fallen aus",
+    "Fehler beim Biegen des Anschlusses"
+   ],
+   "loesung": [
+    "Anschluss reinigen und neu einstecken.",
+    "Bahnen mit dem Durchgangsprüfer abfahren, Unterbrechung suchen.",
+    "Kleine Unterbrechungen mit Leitsilber-Stift nachziehen und versiegeln.",
+    "Ist die Folie zerstört: Matrix (welche Taste verbindet welche Leitungen) mit dem Multimeter aufnehmen und mit Kurzhubtastern auf einer Lochrasterplatine nachbauen."
+   ],
+   "vorsicht": [
+    "Folie nicht knicken; Anschluss nur gerade ziehen."
+   ],
+   "schwierigkeit": 2,
+   "material": [
+    "Leitsilber-Stift",
+    "Schutzlack",
+    "Kurzhubtaster und Lochrasterplatine (Nachbau)"
+   ],
+   "quellen": [
+    "mc-folie",
+    "had-flex"
+   ]
+  },
+  {
+   "id": "potis-schalter",
+   "titel": "Oxidierte Regler, Schalter und Buchsen",
+   "kurz": "Kratzen, Knacken und Aussetzer beim Drehen oder Schieben.",
+   "warum": "Staub und Oxidation auf der Widerstandsbahn oder an Schaltkontakten unterbrechen den Schleifer.",
+   "erkennen": [
+    "Kratzen beim Drehen",
+    "Ton setzt an bestimmten Stellungen aus",
+    "Schalter oder Kopfhörerbuchse schaltet nur manchmal"
+   ],
+   "loesung": [
+    "Gerät aus. Einen kurzen Sprühstoß Kontaktreiniger in die Öffnung des Reglers geben.",
+    "Regler viele Male über den ganzen Weg bewegen, Vorgang einmal wiederholen, ablüften lassen.",
+    "Danach ein Gleitmittel für Regler verwenden; ein trocken gereinigter Regler wird schwergängig und verschleißt schneller.",
+    "Bestes Ergebnis laut einem Vergleichstest: Regler zerlegen und reinigen oder in Isopropanol baden.",
+    "Verschlissene Regler ersetzen: gleicher Wert, gleiche Kennlinie (linear oder logarithmisch), Bauform und Achse."
+   ],
+   "vorsicht": [
+    "Nicht jeder Reiniger passt zu jeder Bahn und jedem Kunststoff; Herstellerangaben beachten.",
+    "Sprays sind meist brennbar: ablüften lassen, bevor das Gerät eingeschaltet wird."
+   ],
+   "schwierigkeit": 1,
+   "material": [
+    "Kontaktreiniger",
+    "Gleitmittel für Regler",
+    "Isopropanol"
+   ],
+   "quellen": [
+    "mr-pots",
+    "had-pots",
+    "sos-pots"
+   ]
+  },
+  {
+   "id": "flachband",
+   "titel": "Gebrochene Flachband- und Flexkabel",
+   "kurz": "Ausfälle ganzer Gruppen (Tastenreihen, Display-Zeilen) oder beim Bewegen.",
+   "warum": "Beim Öffnen geknickte Kabel, alternde Isolierung und oxidierte Steckkontakte unterbrechen einzelne Adern.",
+   "erkennen": [
+    "Gruppen-Ausfälle",
+    "Fehler ändert sich beim Bewegen des Kabels"
+   ],
+   "messen": {
+    "geraet": "Multimeter, Durchgang",
+    "soll": "Jede Ader nahe 0 Ω; zwischen Nachbaradern kein Durchgang."
+   },
+   "loesung": [
+    "Gerät aus. Verriegelung des Steckers öffnen, Kabel gerade herausziehen, Kontakte reinigen, gerade und vollständig wieder einsetzen, Verriegelung schließen.",
+    "Jede Ader von Ende zu Ende durchmessen, Nachbaradern auf Kurzschluss prüfen.",
+    "Ersatz: gleiche Polzahl, gleiches Rastermaß, gleiche Länge und bei Flexkabeln gleiche Kontaktseite (oben/unten).",
+    "Bruch reparieren: Bruchstelle mit Durchgangsprüfer eingrenzen, Isolierung vorsichtig abschaben, mit Lot oder Leitsilber überbrücken und mit hitzebeständigem Isolierband sichern. Hält gut bei ruhenden Kabeln, schlecht bei bewegten."
+   ],
+   "vorsicht": [
+    "Kabel nie unter Spannung stecken oder biegen.",
+    "Verriegelungen sind spröde; vorsichtig öffnen."
+   ],
+   "schwierigkeit": 2,
+   "material": [
+    "Ersatzkabel",
+    "Leitsilber",
+    "hitzebeständiges Isolierband",
+    "Multimeter"
+   ],
+   "quellen": [
+    "had-flex",
+    "had-ribbon",
+    "softsolder-flex"
+   ]
+  },
+  {
+   "id": "hintergrundlicht",
+   "titel": "Hintergrundlicht: Leuchtstoffröhre oder Leuchtfolie auf LED umbauen",
+   "kurz": "Display nur noch mit Taschenlampe lesbar.",
+   "warum": "Alte Displays werden oft von einer kleinen Leuchtstoffröhre oder einer Leuchtfolie beleuchtet. Beide brauchen einen Wandler, der eine hohe Wechselspannung erzeugt, und beide werden mit dem Alter schwach. LEDs arbeiten mit wenigen Volt und halten sehr lange.",
+   "erkennen": [
+    "Display dunkel, Inhalt mit Taschenlampe sichtbar",
+    "Licht flackert, ist rötlich oder ungleichmäßig",
+    "Pfeifen vom Wandler"
+   ],
+   "loesung": [
+    "Lichtart bestimmen: Röhre (dünnes Glasrohr am Rand), Leuchtfolie (dünne Folie hinter dem Display) oder LEDs.",
+    "Gerät aus und vom Netz; Wandler-Versorgung abtrennen.",
+    "Display-Modul ausbauen, Folienstapel (Diffusor, Reflektor) in der Reihenfolge merken.",
+    "Röhre oder Folie durch ein LED-Leuchtpanel bzw. LED-Streifen in passender Größe ersetzen.",
+    "LEDs aus einer vorhandenen Niederspannung versorgen, mit Vorwiderstand oder kleinem Konstantstrom-Treiber; Strom so wählen, dass die LEDs nicht heiß werden.",
+    "Hochspannungswandler stilllegen oder ausbauen."
+   ],
+   "vorsicht": [
+    "SICHERHEIT: Wandler für Röhren und Leuchtfolien erzeugen im Betrieb hohe Wechselspannungen; eine Herstellerschaltung nennt im Leerlauf bis etwa 700 Veff. Nie bei eingeschaltetem Gerät am Wandler arbeiten.",
+    "Wandler sitzen oft nahe am Netzteil: vorher Netzstecker ziehen und Elkos entladen.",
+    "Leuchtstoffröhren enthalten Quecksilber: nicht zerbrechen, als Elektroschrott entsorgen.",
+    "Polarisationsfolien und Glas nicht zerkratzen."
+   ],
+   "schwierigkeit": 3,
+   "material": [
+    "LED-Panel oder LED-Streifen",
+    "Vorwiderstand oder LED-Treiber",
+    "Lötstation",
+    "Multimeter"
+   ],
+   "quellen": [
+    "ti-ccfl-led",
+    "adi-dn1004",
+    "mc-backlight",
+    "sam-safety",
+    "uba-elektro"
+   ]
+  },
+  {
+   "id": "floppy-emulator",
+   "titel": "Diskettenlaufwerk durch USB-Floppy-Emulator ersetzen",
+   "kurz": "Dauerhafte Lösung, wenn Laufwerk oder Disketten nicht mehr zuverlässig sind.",
+   "warum": "Laufwerke verschleißen, Riemen und Köpfe altern, Disketten verlieren Daten. Ein Floppy-Emulator verhält sich für das Gerät wie ein Laufwerk, liest die Daten aber als Abbilddateien von einem USB-Stick.",
+   "erkennen": [
+    "Laufwerk liest nicht mehr zuverlässig",
+    "Ersatzlaufwerk nicht zu bekommen"
+   ],
+   "loesung": [
+    "Prüfen, ob das Gerät von der offenen Emulator-Firmware unterstützt wird (Liste und Wiki der Projektseite).",
+    "Emulator-Platine im Format des Laufwerks besorgen; Anschluss, Stromstecker und Pinbelegung vergleichen. Manche Geräte nutzen Sonderbelegungen oder brauchen ein Adapterkabel.",
+    "Steckbrücken bzw. Konfigurationsdatei laut Anleitung einstellen.",
+    "Eigene Disketten vorher am Computer als Abbild sichern; leere Abbilder lassen sich oft im Gerät selbst formatieren.",
+    "Firmware-Updates erfolgen per USB-Stick.",
+    "Ältere Geräte mit 2,8-Zoll-Quick-Disk: eigene Firmware-Variante; Sampler mit SCSI-Anschluss: SCSI-Emulation statt Floppy."
+   ],
+   "vorsicht": [
+    "Originallaufwerk aufbewahren (Rückbau, Wiederverkauf).",
+    "Kopiergeschützte Disketten lassen sich nicht immer als Abbild nutzen."
+   ],
+   "schwierigkeit": 2,
+   "material": [
+    "USB-Floppy-Emulator",
+    "USB-Stick",
+    "ggf. Adapterkabel"
+   ],
+   "quellen": [
+    "ff-github",
+    "ff-qd",
+    "piscsi-sampler"
+   ]
+  },
+  {
+   "id": "eprom",
+   "titel": "EPROM- und Flash-Inhalte sichern",
+   "kurz": "Vorsorge: Betriebssystem des Geräts sichern, bevor es Bitfehler bekommt.",
+   "warum": "Viele Geräte der 80er und 90er tragen ihr Betriebssystem auf EPROMs. Ein Firmware-Archiv nennt eine Mindest-Haltbarkeit von 10 bis 20 Jahren; danach können Bits kippen. Masken-ROMs behalten ihre Daten dauerhaft. Eine Sicherung erlaubt später, einen neuen Chip zu brennen.",
+   "erkennen": [
+    "Gerät startet nicht mehr oder stürzt an derselben Stelle ab",
+    "EPROM mit Glasfenster (meist abgeklebt) im Sockel"
+   ],
+   "loesung": [
+    "Vorher Klangdaten sichern.",
+    "Gerät aus, Erdungsarmband anlegen.",
+    "Typnummer des Chips notieren.",
+    "Chip mit einem Ausheber gleichmäßig aus dem Sockel lösen; Einbaurichtung (Kerbe) merken.",
+    "Mit einem Universal-Programmiergerät und freier Software auslesen; exakt den richtigen Chiptyp wählen.",
+    "Zweimal auslesen und vergleichen (Prüfsumme gleich?), Datei mehrfach sicher ablegen.",
+    "Aufkleber über dem Glasfenster lassen: UV-Licht löscht den Inhalt.",
+    "Aufgelötete Chips nur mit Prüfclip oder durch Auslöten lesen (Fortgeschrittene)."
+   ],
+   "vorsicht": [
+    "Falscher Chiptyp oder falsche Einbaurichtung kann den Chip zerstören.",
+    "Statische Entladung schadet MOS-Chips."
+   ],
+   "recht": "Firmware ist urheberrechtlich geschützt. Eine Sicherungskopie des eigenen Geräts für die künftige Benutzung ist erlaubt (§ 69d Abs. 2 UrhG). Weitergeben oder fremde Firmware herunterladen nur mit Erlaubnis des Rechteinhabers.",
+   "schwierigkeit": 3,
+   "material": [
+    "Universal-Programmiergerät",
+    "Chip-Ausheber",
+    "Erdungsarmband"
+   ],
+   "quellen": [
+    "llama-eprom",
+    "llama-bin",
+    "had-rom",
+    "minipro",
+    "urhg-69d"
+   ]
+  }
+ ],
+ "ersatzteile": {
+  "ablauf": {
+   "titel": "Reihenfolge bei fehlenden Teilen",
+   "schritte": [
+    "Teilenummer bestimmen: Aufdruck auf dem Bauteil, Typschild des Moduls, Teileliste im Service-Handbuch.",
+    "Original suchen: Schlachtgerät, Kleinanzeigen, Ersatzteilhändler, Hersteller.",
+    "Gleichwertigen Ersatz suchen: Datenblätter vergleichen (Werte, Anschlüsse, Spannungen, Maße).",
+    "Erst dann nachbauen: drucken, abformen, Adapter, Platine oder Chip-Nachbildung."
+   ],
+   "quellen": [
+    "mc-lcd-ersatz",
+    "sos-restore",
+    "dm-lcd"
+   ]
+  },
+  "beschaffen": [
+   {
+    "id": "schlachtgeraet",
+    "titel": "Schlachtgerät",
+    "was": "Ein defektes Gerät gleichen Typs oder ein Schwestermodell derselben Baureihe als Teilespender kaufen.",
+    "vorteile": [
+     "Originalteile, die sicher passen (Display, Tastatur, Laufwerk, Knöpfe)",
+     "Ermöglicht Gegentests: Baugruppe tauschen und sehen, ob der Fehler mitwandert"
+    ],
+    "tipps": [
+     "Angebote mit „defekt“ oder „für Bastler“ gezielt suchen.",
+     "Schwestermodelle teilen oft Baugruppen; Teilenummern im Service-Handbuch vergleichen.",
+     "Vor dem Kauf nach Fotos des benötigten Teils fragen."
+    ],
+    "quellen": [
+     "mc-backlight",
+     "sos-restore"
+    ]
+   },
+   {
+    "id": "kleinanzeigen",
+    "titel": "Kleinanzeigen und Online-Auktionen",
+    "was": "Einzelteile und Restbestände von privat oder von kleinen Händlern.",
+    "vorteile": [
+     "Oft günstig",
+     "Auch alte Lagerbestände"
+    ],
+    "tipps": [
+     "Nach der Typnummer des Teils suchen, nicht nur nach dem Gerätenamen.",
+     "Suchauftrag anlegen, seltene Teile tauchen unregelmäßig auf.",
+     "Bei angeblich neuen Originalteilen auf Fotos des Aufdrucks bestehen."
+    ],
+    "quellen": [
+     "mc-lcd-ersatz"
+    ]
+   },
+   {
+    "id": "haendler",
+    "titel": "Ersatzteilhändler und Bauteil-Distributoren",
+    "was": "Spezialisierte Händler für Keyboard- und Synthesizer-Teile (Kontaktleisten, Tasten, Displays) sowie Distributoren für Standardbauteile (Elkos, Chips, Buchsen, Regler).",
+    "vorteile": [
+     "Neu- oder geprüfte Gebrauchtteile",
+     "Datenblätter für Standardbauteile"
+    ],
+    "tipps": [
+     "Spezialhändler sitzen oft im Ausland: Versand, Zoll und Rückgaberegeln vorher prüfen.",
+     "Mit genauer Modell- und Teilenummer anfragen.",
+     "Standardbauteile lassen sich über die Werte im Datenblatt gleichwertig ersetzen."
+    ],
+    "quellen": [
+     "syntaur-co",
+     "ifixit-synth",
+     "mc-lcd-ersatz"
+    ]
+   },
+   {
+    "id": "hersteller",
+    "titel": "Herstellerservice",
+    "was": "Kundendienst oder autorisierte Servicepartner des Herstellers anfragen.",
+    "vorteile": [
+     "Einzige Quelle für manche Spezialteile und offizielle Unterlagen",
+     "Bedienungsanleitungen sind oft in einer Handbuchbibliothek des Herstellers frei abrufbar"
+    ],
+    "tipps": [
+     "Modell, Seriennummer und Teilenummer angeben.",
+     "Für 30 Jahre alte Geräte gibt es oft keine Teile mehr; nach Restbeständen und Service-Unterlagen fragen.",
+     "Das EU-Recht auf Reparatur hilft hier meist nicht: Es gilt nur für bestimmte Produktgruppen."
+    ],
+    "quellen": [
+     "ym-manuals",
+     "eu-r2r"
+    ]
+   },
+   {
+    "id": "repair-cafe",
+    "titel": "Repair-Cafés",
+    "was": "Ehrenamtliche Reparaturtreffen, bei denen man mit Hilfe selbst repariert. Termine und Orte stehen auf Karten im Netz; die Verbraucherzentrale rät, beide großen Verzeichnisse zu prüfen.",
+    "vorteile": [
+     "Erfahrene Helfer und Messgeräte vor Ort",
+     "Gut für den ersten Blick und für Sicherheitsfragen"
+    ],
+    "tipps": [
+     "Vorher im Verzeichnis nachsehen, welche Gerätearten das Repair-Café annimmt.",
+     "Mitbringen: Gerät, Netzteil, Fehlerbeschreibung mit Notizen, Service-Handbuch falls vorhanden.",
+     "Ersatzteile meist selbst besorgen."
+    ],
+    "quellen": [
+     "rep-ini",
+     "rc-int",
+     "vz-rc"
+    ]
+   },
+   {
+    "id": "foren",
+    "titel": "Foren und Nutzergruppen",
+    "was": "Deutschsprachige Elektronik-Foren, internationale Reparatur-Foren sowie Nutzerforen und Mailinglisten zu einzelnen Herstellern und Modellen.",
+    "vorteile": [
+     "Fallberichte zu genau diesem Modell",
+     "Hinweise auf passende Ersatzteile und Umbauten"
+    ],
+    "tipps": [
+     "Erst suchen, dann fragen.",
+     "Beim Fragen angeben: Modell, Fehlerbild, was schon geprüft wurde, Messwerte, scharfe Fotos.",
+     "Foren-Ratschläge sind Erfahrungsberichte, keine geprüften Anleitungen."
+    ],
+    "quellen": [
+     "mc-forum",
+     "eev-repair",
+     "sos-restore"
+    ]
+   }
+  ],
+  "nachbau": [
+   {
+    "id": "druck-knoepfe",
+    "titel": "Tasten, Knöpfe und Kleinteile per 3D-Druck oder Abguss",
+    "wann_sinnvoll": [
+     "Rein mechanische Teile: Drehknöpfe, Kappen, Abdeckungen, Halter, Batteriefach-Deckel",
+     "Original nicht mehr zu bekommen"
+    ],
+    "wann_nicht": [
+     "Leitende Teile (Kontakte, Leitgummi)",
+     "Teile, die genaue Gewichte oder Federkräfte brauchen, ohne passende Vorlage"
+    ],
+    "schritte": [
+     "Original mit Messschieber vermessen; Achsenform notieren (rund, D-förmig, gerändelt; Durchmesser z. B. 6 mm oder 6,35 mm).",
+     "Vorhandene freie Modelle suchen oder selbst konstruieren; Lizenz des Modells beachten.",
+     "Harzdruck für feine, sichtbare Oberflächen, Filamentdruck für robuste Funktionsteile.",
+     "Für dauerhaften Halt einen Metalleinsatz für die Achse einkleben.",
+     "Für sichtbare Teile, die zum Rest passen sollen: Original in Silikon abformen und mit Gießharz nachgießen.",
+     "Ohne eigenen Drucker: Druckdienst oder Repair-Café/Makerspace fragen."
+    ],
+    "quellen": [
+     "print-knob",
+     "had-knobs",
+     "sonic-knobs"
+    ]
+   },
+   {
+    "id": "display-nachruestung",
+    "titel": "Display mit modernem Modul nachrüsten",
+    "wann_sinnvoll": [
+     "Gleiche Typnummer nicht mehr erhältlich",
+     "Modernes Modul mit gleichem Controller, gleicher Auflösung und gleicher Schnittstelle ist zu bekommen; abweichende Pinbelegung lässt sich mit Adapterplatine oder Kabel lösen"
+    ],
+    "wann_nicht": [
+     "Anderer Controller oder andere Auflösung: dann bräuchte es einen Umsetzer (Mikrocontroller oder FPGA, der das alte Signal liest und das neue Display ansteuert). Das ist ein eigenes Entwicklungsprojekt.",
+     "Display ist im Glas fest mit der Platine verbunden und es gibt keine Unterlagen"
+    ],
+    "pruefliste": [
+     "Typnummer und Datenblatt des alten Moduls",
+     "Controller-Typ und Befehlssatz",
+     "Auflösung und Seiten-/Spaltenaufteilung",
+     "Schnittstelle und Pinbelegung",
+     "Versorgungsspannung und Kontrastspannung (eine negative Spannung des alten Moduls kann ein neues Modul zerstören)",
+     "Einbaumaße, Lage der sichtbaren Fläche, Steckverbinder",
+     "Art der Hintergrundbeleuchtung"
+    ],
+    "schritte": [
+     "Altes Modul als Referenz behalten (Anzeige, Stromaufnahme).",
+     "Alle Signale am alten Stecker messen und mit dem Datenblatt des neuen Moduls vergleichen, bevor es angeschlossen wird.",
+     "Adapter bauen, neues Modul zuerst mit Labornetzteil und Strombegrenzung testen.",
+     "Kontrast und Helligkeit einstellen."
+    ],
+    "hinweis": "Pin-kompatibel heißt nicht automatisch passend: Module können andere Startbefehle brauchen, auch wenn sie in denselben Stecker passen.",
+    "quellen": [
+     "eda-lcd",
+     "focus-lcd",
+     "cfz-lcd",
+     "dm-lcd",
+     "mc-lcd-ersatz"
+    ]
+   },
+   {
+    "id": "chips-nachbilden",
+    "titel": "Alte Chips mit Mikrocontroller oder FPGA nachbilden",
+    "wann_sinnvoll": [
+     "Ein Spezialchip (z. B. Klang- oder Custom-Chip) ist nicht mehr zu bekommen und Schlachtgeräte sind selten",
+     "Seine Funktion ist digital und gut dokumentiert",
+     "Es gibt schon ein offenes Projekt für genau diesen Chip"
+    ],
+    "wann_nicht": [
+     "Der Chip ist ein Standardbaustein, der noch neu oder aus Lagerbeständen erhältlich ist",
+     "Der Chip hat starke analoge Anteile (z. B. Filter); die sind digital schwer exakt nachzubilden",
+     "Undokumentierte Custom-Chips: Nachbau setzt aufwendiges Reverse Engineering voraus"
+    ],
+    "wege": [
+     {
+      "name": "Mikrocontroller",
+      "fuer": "Langsame Schnittstellen und einfache Logik; Ein- und Ausgänge brauchen oft Pegelwandler"
+     },
+     {
+      "name": "FPGA",
+      "fuer": "Zeitgenaue Digitallogik; auf einer kleinen Adapterplatine im Format des alten Chips, teils mit zusätzlichen Drähten"
+     }
+    ],
+    "quellen": [
+     "redip-sid",
+     "fm-fpga",
+     "midibox-fpgasid"
+    ]
+   },
+   {
+    "id": "platine-nachfertigen",
+    "titel": "Platinen nachfertigen lassen",
+    "wann_sinnvoll": [
+     "Platine durch Korrosion oder Bruch nicht mehr zu retten",
+     "Ein- oder zweilagige Platinen, z. B. Tasten-, Bedien- oder Anschlussplatinen"
+    ],
+    "wann_nicht": [
+     "Mehrlagige Platinen mit innenliegenden Lagen ohne Unterlagen",
+     "Wenn eine Reparatur mit Draht-Brücken schneller zum Ziel führt"
+    ],
+    "schritte": [
+     "Platine beidseitig hochauflösend fotografieren oder scannen, Bauteile vorher notieren.",
+     "Schaltplan aus dem Service-Handbuch nutzen oder Verbindungen selbst durchmessen.",
+     "In freier Platinen-Software nachzeichnen (Scan als Hintergrund), Bauteil-Footprints zuordnen, Regelprüfung laufen lassen.",
+     "Fertigungsdaten (Gerber) erzeugen und im Gerber-Viewer kontrollieren.",
+     "Bei einem Platinenfertiger bestellen; Kleinmengen sind heute erschwinglich, Anbieter vergleichen."
+    ],
+    "hinweis": "Gerber-Dateien enthalten nur die Bilder der Lagen, keine Verbindungsliste. Wer nur Gerber hat, muss die Verbindungen selbst wieder zuordnen.",
+    "quellen": [
+     "kicad",
+     "kicad-re",
+     "cadence-old"
+    ]
+   }
+  ]
+ },
+ "werkzeug": {
+  "hinweis_preise": "Preisrahmen sind grobe Schätzungen für Neuware in Deutschland (Stand Ende 2026), keine Angebote. Preise schwanken stark; aktuell vergleichen. Markengeräte sind kein Muss: entscheidend sind die genannten Eigenschaften.",
+  "stufen": [
+   {
+    "id": "grund",
+    "titel": "Grundausstattung",
+    "fuer": "Reinigen, Batterie tauschen, Lötstellen erneuern, einfache Messungen",
+    "teile": [
+     {
+      "id": "multimeter",
+      "name": "Digital-Multimeter",
+      "wofuer": "Spannung, Widerstand, Durchgang, Diodentest",
+      "worauf_achten": [
+       "Durchgangsprüfer mit Piepton",
+       "Diodentest",
+       "Angabe der Messkategorie (mindestens CAT II, besser CAT III) auf Gerät und Leitungen",
+       "Interne Sicherung im Strommessbereich"
+      ],
+      "preis_eur": {
+       "von": 25,
+       "bis": 80,
+       "schaetzung": true
+      },
+      "quellen": [
+       "fluke-cat",
+       "ada-toolkit"
+      ]
+     },
+     {
+      "id": "loetstation",
+      "name": "Temperaturgeregelte Lötstation",
+      "wofuer": "Löten und Entlöten",
+      "worauf_achten": [
+       "Einstellbare Temperatur",
+       "Genug Leistung (ein Leitfaden rät zu mindestens 25 W; Stationen mit 40–80 W halten die Temperatur besser)",
+       "Wechselspitzen: feine Meißelspitze",
+       "Stabile Ablage"
+      ],
+      "preis_eur": {
+       "von": 30,
+       "bis": 100,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-solder",
+       "ifixit-solder",
+       "vgl-loet"
+      ]
+     },
+     {
+      "id": "lot",
+      "name": "Lötzinn mit Flussmittelseele, 0,5–0,8 mm",
+      "wofuer": "Lötstellen",
+      "worauf_achten": [
+       "Für Elektronik (kolophoniumhaltige Seele, keine Säure)"
+      ],
+      "preis_eur": {
+       "von": 8,
+       "bis": 25,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-solder"
+      ]
+     },
+     {
+      "id": "flussmittel",
+      "name": "Flussmittel (Paste oder Stift)",
+      "wofuer": "Altes Lot benetzt wieder, saubere Lötstellen",
+      "worauf_achten": [
+       "Für Elektronik, kolophoniumbasiert oder No-Clean"
+      ],
+      "preis_eur": {
+       "von": 5,
+       "bis": 15,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ifixit-solder",
+       "ada-solder"
+      ]
+     },
+     {
+      "id": "entloeten",
+      "name": "Entlötpumpe und Entlötlitze",
+      "wofuer": "Altes Lot entfernen",
+      "worauf_achten": [
+       "Pumpe mit Kunststoffspitze; Litze mit Flussmittel"
+      ],
+      "preis_eur": {
+       "von": 8,
+       "bis": 20,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-toolkit"
+      ]
+     },
+     {
+      "id": "schrauber",
+      "name": "Präzisions-Schraubendreher-Satz",
+      "wofuer": "Gehäuse und Platinen öffnen",
+      "worauf_achten": [
+       "Passende Größen und Kreuzschlitz-Formen, gehärtete Spitzen"
+      ],
+      "preis_eur": {
+       "von": 10,
+       "bis": 30,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-toolkit"
+      ]
+     },
+     {
+      "id": "hebel",
+      "name": "Kunststoff-Hebelwerkzeuge",
+      "wofuer": "Clips und Rahmen lösen, ohne zu kratzen oder kurzzuschließen",
+      "worauf_achten": [
+       "Nicht leitend"
+      ],
+      "preis_eur": {
+       "von": 5,
+       "bis": 10,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-toolkit"
+      ]
+     },
+     {
+      "id": "zangen",
+      "name": "Pinzette, Seitenschneider, Abisolierzange",
+      "wofuer": "Bauteile halten, Drähte kürzen und abisolieren",
+      "worauf_achten": [
+       "Feine, gerade Pinzette; bündig schneidender Seitenschneider"
+      ],
+      "preis_eur": {
+       "von": 15,
+       "bis": 35,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-toolkit"
+      ]
+     },
+     {
+      "id": "reinigung",
+      "name": "Isopropanol (mind. 99 %), Pinsel, fusselfreie Stäbchen",
+      "wofuer": "Kontakte, Platinen und Flussmittelreste reinigen",
+      "worauf_achten": [
+       "Hoher Reinheitsgrad, wenig Wasser"
+      ],
+      "preis_eur": {
+       "von": 8,
+       "bis": 20,
+       "schaetzung": true
+      },
+      "quellen": [
+       "syntaur-vel",
+       "had-pots"
+      ]
+     },
+     {
+      "id": "kontaktspray",
+      "name": "Kontaktreiniger und Gleitmittel für Regler",
+      "wofuer": "Kratzende Regler und Schalter",
+      "worauf_achten": [
+       "Für Elektronik geeignet, kunststoffverträglich"
+      ],
+      "preis_eur": {
+       "von": 10,
+       "bis": 25,
+       "schaetzung": true
+      },
+      "quellen": [
+       "mr-pots",
+       "sos-pots"
+      ]
+     },
+     {
+      "id": "esd-armband",
+      "name": "Erdungsarmband mit 1-MΩ-Widerstand und Unterlage",
+      "wofuer": "Schutz der Chips vor statischer Entladung",
+      "worauf_achten": [
+       "Eingebauter Schutzwiderstand"
+      ],
+      "preis_eur": {
+       "von": 10,
+       "bis": 30,
+       "schaetzung": true
+      },
+      "quellen": [
+       "desco-esd"
+      ]
+     },
+     {
+      "id": "lupe",
+      "name": "Lupe oder Kopflupe und helles Licht",
+      "wofuer": "Haarrisse an Lötstellen finden",
+      "worauf_achten": [
+       "Mindestens 3- bis 5-fache Vergrößerung; seitliches Licht"
+      ],
+      "preis_eur": {
+       "von": 10,
+       "bis": 40,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-solder"
+      ]
+     },
+     {
+      "id": "klemmen",
+      "name": "Messleitungen mit Krokodilklemmen",
+      "wofuer": "Freihändig messen",
+      "worauf_achten": [
+       "Isolierte Klemmen"
+      ],
+      "preis_eur": {
+       "von": 5,
+       "bis": 15,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-toolkit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aufbau",
+    "titel": "Aufbau für Fortgeschrittene",
+    "fuer": "Fehlersuche an Netzteil, Prozessor, Display und Signalen",
+    "teile": [
+     {
+      "id": "labornetzteil",
+      "name": "Regelbares Labornetzteil mit Strombegrenzung",
+      "wofuer": "Baugruppen gefahrlos versorgen, Kurzschlüsse finden",
+      "worauf_achten": [
+       "Einstellbare Strombegrenzung",
+       "etwa 0–30 V, 3–5 A"
+      ],
+      "preis_eur": {
+       "von": 50,
+       "bis": 150,
+       "schaetzung": true
+      },
+      "quellen": [
+       "sam-tshoot"
+      ]
+     },
+     {
+      "id": "bauteiltester",
+      "name": "Bauteiltester oder ESR-Messgerät",
+      "wofuer": "Elkos, Dioden, Transistoren prüfen",
+      "worauf_achten": [
+       "ESR-Messung; zusätzlich Kurzschluss mit Ohmmeter prüfen"
+      ],
+      "preis_eur": {
+       "von": 15,
+       "bis": 60,
+       "schaetzung": true
+      },
+      "quellen": [
+       "wiki-esr",
+       "mc-esr"
+      ]
+     },
+     {
+      "id": "oszilloskop",
+      "name": "Digitales Oszilloskop, 2 Kanäle",
+      "wofuer": "Takt, Reset, Brummen, Audiosignale sehen",
+      "worauf_achten": [
+       "Mindestens zweikanalig, Bandbreite für Digitalsignale der Geräte ausreichend"
+      ],
+      "preis_eur": {
+       "von": 250,
+       "bis": 500,
+       "schaetzung": true
+      },
+      "quellen": [
+       "sam-tshoot"
+      ]
+     },
+     {
+      "id": "logik",
+      "name": "USB-Logikanalysator, 8 Kanäle",
+      "wofuer": "Digitale Signale (Tastenmatrix, Display-Bus) mitschneiden",
+      "worauf_achten": [
+       "Freie Auswerte-Software verfügbar"
+      ],
+      "preis_eur": {
+       "von": 10,
+       "bis": 40,
+       "schaetzung": true
+      },
+      "quellen": [
+       "sam-tshoot"
+      ]
+     },
+     {
+      "id": "heissluft",
+      "name": "Heißluft-Lötstation",
+      "wofuer": "Oberflächenbauteile und Stecker entlöten",
+      "worauf_achten": [
+       "Temperatur und Luftmenge einstellbar"
+      ],
+      "preis_eur": {
+       "von": 50,
+       "bis": 150,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ifixit-solder"
+      ]
+     },
+     {
+      "id": "programmer",
+      "name": "Universal-Programmiergerät",
+      "wofuer": "EPROMs und Flash auslesen und brennen",
+      "worauf_achten": [
+       "Unterstützt die benötigten Chiptypen; freie Software"
+      ],
+      "preis_eur": {
+       "von": 40,
+       "bis": 120,
+       "schaetzung": true
+      },
+      "quellen": [
+       "llama-eprom",
+       "minipro"
+      ]
+     },
+     {
+      "id": "messschieber",
+      "name": "Messschieber",
+      "wofuer": "Knöpfe, Achsen und Teile vermessen",
+      "worauf_achten": [
+       "Auflösung 0,1 mm oder feiner"
+      ],
+      "preis_eur": {
+       "von": 10,
+       "bis": 30,
+       "schaetzung": true
+      },
+      "quellen": [
+       "print-knob"
+      ]
+     },
+     {
+      "id": "absaugung",
+      "name": "Lötrauch-Absaugung mit Filter",
+      "wofuer": "Lötdämpfe vom Gesicht weghalten",
+      "worauf_achten": [
+       "Aktivkohlefilter"
+      ],
+      "preis_eur": {
+       "von": 30,
+       "bis": 100,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ada-toolkit"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "spezial",
+    "titel": "Spezial (nur bei Bedarf)",
+    "fuer": "Netzteil-Arbeiten, viele Entlötarbeiten, eigene Nachbauten",
+    "teile": [
+     {
+      "id": "trenntrafo",
+      "name": "Trenntransformator",
+      "wofuer": "Netzteile im Betrieb sicherer messen",
+      "worauf_achten": [
+       "Echte galvanische Trennung; ein Stelltrafo allein reicht nicht"
+      ],
+      "preis_eur": {
+       "von": 100,
+       "bis": 300,
+       "schaetzung": true
+      },
+      "quellen": [
+       "sam-safety"
+      ]
+     },
+     {
+      "id": "entloetstation",
+      "name": "Entlötstation mit Vakuumpumpe",
+      "wofuer": "Viele Durchsteckbauteile schonend entlöten",
+      "worauf_achten": [
+       "Beheizte Saugspitze"
+      ],
+      "preis_eur": {
+       "von": 100,
+       "bis": 300,
+       "schaetzung": true
+      },
+      "quellen": [
+       "ifixit-solder"
+      ]
+     },
+     {
+      "id": "drucker",
+      "name": "3D-Drucker (oder Druckdienst)",
+      "wofuer": "Knöpfe, Kappen, Halter nachbauen",
+      "worauf_achten": [
+       "Harzdruck für feine Teile, Filament für robuste Teile"
+      ],
+      "preis_eur": {
+       "von": 200,
+       "bis": 600,
+       "schaetzung": true
+      },
+      "quellen": [
+       "print-knob",
+       "had-knobs"
+      ]
+     }
+    ]
+   }
+  ],
+  "quellen": [
+   "ada-toolkit",
+   "ifixit-solder",
+   "sam-tshoot",
+   "vgl-loet"
+  ]
+ },
+ "recht": [
+  {
+   "id": "handbuecher",
+   "titel": "Service-Handbücher nur aus legalen Quellen",
+   "kern": "Die meisten Service-Handbücher und Schaltpläne sind noch urheberrechtlich geschützt. Eine Privatkopie ist nicht erlaubt, wenn die Vorlage offensichtlich rechtswidrig hergestellt oder ins Netz gestellt wurde (§ 53 UrhG).",
+   "legal": [
+    "Hersteller: Handbuchbibliothek, Kundendienst oder autorisierte Servicepartner fragen; Kopien werden dort teils verkauft.",
+    "Gebrauchte Originalhefte kaufen: Ein rechtmäßig verkauftes Original darf weiterverkauft werden (§ 17 Abs. 2 UrhG).",
+    "Archive, die mit Erlaubnis der Rechteinhaber anbieten oder gemeinfreie Unterlagen führen.",
+    "Eigene Messnotizen und Skizzen am eigenen Gerät anfertigen."
+   ],
+   "nicht": [
+    "Downloads von Seiten, die erkennbar ohne Erlaubnis fremde Handbücher verbreiten.",
+    "Gekaufte oder kopierte Originalpläne selbst ins Netz stellen."
+   ],
+   "hinweis": "Allgemeine Information, keine Rechtsberatung.",
+   "quellen": [
+    "urhg-53",
+    "urhg-17",
+    "rtc-manual",
+    "ym-manuals"
+   ]
+  },
+  {
+   "id": "firmware",
+   "titel": "Firmware sichern",
+   "kern": "Wer ein Gerät rechtmäßig nutzt, darf eine Sicherungskopie der Software anfertigen, wenn sie für die künftige Benutzung nötig ist (§ 69d Abs. 2 UrhG). Weitergeben oder fremde Firmware-Dateien herunterladen ist davon nicht gedeckt, außer der Rechteinhaber erlaubt es.",
+   "hinweis": "Allgemeine Information, keine Rechtsberatung.",
+   "quellen": [
+    "urhg-69d"
+   ]
+  },
+  {
+   "id": "recht-auf-reparatur",
+   "titel": "EU-Recht auf Reparatur",
+   "kern": "Die Richtlinie (EU) 2024/1799 gilt seit dem 31. Juli 2026. Sie betrifft nur Produktgruppen, für die das EU-Recht schon Reparierbarkeits-Anforderungen festlegt (Anhang II der Richtlinie). Für alte Musikinstrumente und Unterhaltungselektronik der 80er und 90er bringt sie in der Regel keinen Anspruch auf Ersatzteile.",
+   "hinweis": "Genaue Produktliste und deutsche Umsetzung bei Bedarf in den Quellen prüfen.",
+   "quellen": [
+    "eu-r2r",
+    "ihk-r2r"
+   ]
+  },
+  {
+   "id": "elektrosicherheit",
+   "titel": "Sicherheit nach Eingriffen am Netzteil",
+   "kern": "Reparaturen am eigenen Gerät sind erlaubt; für die Sicherheit ist dann aber, wer repariert, selbst verantwortlich. Nach Eingriffen an netzführenden Teilen sollte eine Elektrofachkraft eine Sicherheitsprüfung machen (Schutzleiter, Isolation; in Deutschland nach VDE 0701).",
+   "hinweis": "Besonders wichtig, wenn das Gerät verkauft oder verliehen wird.",
+   "quellen": [
+    "sam-safety"
+   ]
+  },
+  {
+   "id": "entsorgung",
+   "titel": "Entsorgung",
+   "kern": "Altbatterien und Akkus – auch beschädigte und Knopfzellen – gehören kostenlos in die Sammelboxen im Handel oder zum Wertstoffhof. Elektroaltgeräte und ausgebaute Leuchtstoffröhren nie in den Hausmüll.",
+   "quellen": [
+    "uba-batt",
+    "uba-elektro"
+   ]
+  }
+ ],
+ "quellen": {
+  "sam-tshoot": {
+   "titel": "Troubleshooting and Repair of Consumer Electronics Equipment (Sci.Electronics.Repair FAQ)",
+   "url": "https://repairfaq.org/sam/tshoot.htm",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "sam-safety": {
+   "titel": "Safety Guidelines for High Voltage and/or Line Powered Equipment",
+   "url": "https://repairfaq.org/sam/safety.htm",
+   "art": "Sicherheit",
+   "sprache": "en"
+  },
+  "sam-smps": {
+   "titel": "Notes on the Troubleshooting and Repair of Small Switchmode Power Supplies",
+   "url": "https://repairfaq.org/sam/smpsfaq.htm",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "sam-audio": {
+   "titel": "Notes on the Troubleshooting and Repair of Audio Equipment",
+   "url": "https://repairfaq.org/sam/audiofaq.htm",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "ada-solder": {
+   "titel": "Adafruit Guide to Excellent Soldering: Common Problems",
+   "url": "https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "ada-toolkit": {
+   "titel": "Ladyada's Toolkit (Werkzeugliste)",
+   "url": "https://learn.adafruit.com/ladyadas-toolkit",
+   "art": "Werkzeug",
+   "sprache": "en"
+  },
+  "ifixit-solder": {
+   "titel": "Buyer's Guide: What Soldering Setup Do You Actually Need?",
+   "url": "https://www.ifixit.com/News/117404/buyers-guide-what-soldering-setup-do-you-actually-need",
+   "art": "Werkzeug",
+   "sprache": "en"
+  },
+  "we-sn008": {
+   "titel": "Würth Elektronik SN008: Expected lifetime of aluminum electrolytic capacitors",
+   "url": "https://www.we-online.com/components/media/o173043v410%20SN008a%20EN.pdf",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "rohm-elko": {
+   "titel": "ROHM TechWeb: Lebensdauer von Elektrolytkondensatoren (Arrhenius, 10-Grad-Regel)",
+   "url": "https://techweb.rohm.com/?p=3177",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "adi-elko": {
+   "titel": "Analog Devices: Ensure Long Lifetimes from Electrolytic Capacitors",
+   "url": "https://www.analog.com/en/technical-articles/ensure-long-lifetimes-from-electrolytic-capacitors-a-case-study-in-led-light-bulbs.html",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "wiki-esr": {
+   "titel": "Wikipedia: ESR meter",
+   "url": "https://en.wikipedia.org/wiki/ESR_meter",
+   "art": "Nachschlagewerk",
+   "sprache": "en"
+  },
+  "mc-esr": {
+   "titel": "mikrocontroller.net Forum: Kondensatoren prüfen – ESR?",
+   "url": "https://www.mikrocontroller.net/topic/319559",
+   "art": "Forum",
+   "sprache": "de"
+  },
+  "sos-batt": {
+   "titel": "Sound On Sound: Avoiding Equipment Battery Failure",
+   "url": "https://www.soundonsound.com/sound-advice/avoiding-equipment-battery-failure",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "attack-batt": {
+   "titel": "Attack Magazine: Changing the internal battery in vintage gear",
+   "url": "https://www.attackmagazine.com/technique/hardware-focus/changing-the-internal-battery-in-vintage-gear/",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "k2600-batt": {
+   "titel": "Bedienungsanleitung eines Workstation-Synthesizers: Battery Replacement (CR2032)",
+   "url": "https://www.manualslib.com/manual/288851/Kurzweil-K2600.html?page=76",
+   "art": "Handbuch",
+   "sprache": "en"
+  },
+  "eev-nicd": {
+   "titel": "EEVblog Forum: Corrosion removal – board with leaky NiCd battery",
+   "url": "https://www.eevblog.com/forum/repair/corrosion-removal-motherboard-with-leaky-nicd-battery",
+   "art": "Forum",
+   "sprache": "en"
+  },
+  "wiki-leak": {
+   "titel": "Wikipedia: Battery leakage",
+   "url": "https://en.wikipedia.org/wiki/Battery_leakage",
+   "art": "Nachschlagewerk",
+   "sprache": "en"
+  },
+  "sandman-rubber": {
+   "titel": "Sandman Knowledgebase: Rubber button repair",
+   "url": "https://www.sandman.com/rubberb.html",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "had-graphite": {
+   "titel": "Hackaday: Fix that old remote with graphite",
+   "url": "https://hackaday.com/2024/11/01/fix-that-old-remote-with-graphite",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "kit-keypad": {
+   "titel": "Produktblatt: Reparatursatz für Leitgummi-Tastenkontakte",
+   "url": "https://www.pemro.com/product/details/CHM-1191",
+   "art": "Produktinfo",
+   "sprache": "en"
+  },
+  "mc-folie": {
+   "titel": "mikrocontroller.net Forum: Folientastatur wiederbeleben",
+   "url": "https://www.mikrocontroller.net/topic/526769",
+   "art": "Forum",
+   "sprache": "de"
+  },
+  "syntaur-vel": {
+   "titel": "Syntaur Blog: Anschlagdynamik, zwei Kontakte je Taste, Kontaktleisten",
+   "url": "https://syntaur.com/blog/?m=202209",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "crumar-key": {
+   "titel": "Hersteller-Wissensdatenbank: One key is not working – strange velocity behaviour",
+   "url": "https://lnx.crumar.it/help/knowledgebase.php?article=37",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "d50-key": {
+   "titel": "MATRIXSYNTH: Reinigung der Tastenkontakte eines 80er-Synthesizers",
+   "url": "https://www.matrixsynth.com/2011/10/roland-d-50-key-contact.html",
+   "art": "Fallbeispiel",
+   "sprache": "en"
+  },
+  "mr-pots": {
+   "titel": "MusicRadar: How to fix crackly pots and faders",
+   "url": "https://www.musicradar.com/tuition/tech/how-to-fix-crackly-pots-and-faders-on-synths-and-mixers",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "had-pots": {
+   "titel": "Hackaday: Potentiometer cleaning showdown (Vergleich der Reinigungsmethoden)",
+   "url": "https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "sos-pots": {
+   "titel": "Sound On Sound: What product should I use to clean pots?",
+   "url": "https://www.soundonsound.com/sound-advice/q-what-product-should-use-clean-pots-my-gear",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "had-flex": {
+   "titel": "Hackaday: Repairing flex circuits by accident",
+   "url": "https://hackaday.com/2016/12/22/repairing-flex-circuits-by-accident",
+   "art": "Fallbeispiel",
+   "sprache": "en"
+  },
+  "had-ribbon": {
+   "titel": "Hackaday: Ribbon cable repair",
+   "url": "https://hackaday.com/2024/05/21/ribbon-cable-repair-saves-touch-id",
+   "art": "Fallbeispiel",
+   "sprache": "en"
+  },
+  "softsolder-flex": {
+   "titel": "Softsolder: Flex cable fix an einer Falttastatur",
+   "url": "https://softsolder.com/2021/09/08/1-by-one-folding-bluetooth-keyboard-flex-cable-fix",
+   "art": "Fallbeispiel",
+   "sprache": "en"
+  },
+  "ti-ccfl-led": {
+   "titel": "TI/National Reference Design RD-169: CCFL-Hintergrundlicht durch LED ersetzen",
+   "url": "https://www.ti.com/lit/pdf/snvu115",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "adi-dn1004": {
+   "titel": "Analog Devices Design Note 1004: Backlighting, Leerlaufspannung bis 700 Veff",
+   "url": "https://www.analog.com/en/resources/design-notes/led-alternative-for-backlighting-handheld-displays.html",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "mc-backlight": {
+   "titel": "mikrocontroller.net Forum: LCD-Hintergrundbeleuchtung defekt",
+   "url": "https://www.mikrocontroller.net/topic/351040",
+   "art": "Forum",
+   "sprache": "de"
+  },
+  "midibox-lcd": {
+   "titel": "MIDIbox Wiki: Troubleshooting LCD displays (Kontrastspannung)",
+   "url": "https://midibox.org/dokuwiki/offline/troubleshooting_lcd_displays.html",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "qy20-vee": {
+   "titel": "False Electronics Blog: Kontrastspannung eines Kleinsequenzers zu niedrig – repariert",
+   "url": "https://falseelectronics.blogspot.com/2019/03/yamaha-qy20.html",
+   "art": "Fallbeispiel",
+   "sprache": "en"
+  },
+  "eda-lcd": {
+   "titel": "EDAboard: Neues LCD mit gleichem Controller an altem Gerät – Spannungspegel",
+   "url": "https://www.edaboard.com/threads/matching-problem-in-a-new-lcd-t6963-an-old-lcd-sanyo-lc7981.251160/",
+   "art": "Forum",
+   "sprache": "en"
+  },
+  "focus-lcd": {
+   "titel": "Focus LCDs: Compatible Graphic Display Controllers – are firmware changes needed?",
+   "url": "https://focuslcds.com/journals/compatible-graphic-display-controllers-are-firmware-changes-still-needed/",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "cfz-lcd": {
+   "titel": "Crystalfontz Blog: Are these displays compatible?",
+   "url": "https://www.crystalfontz.com/blog/are-these-displays-compatible/",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "dm-lcd": {
+   "titel": "DisplayModule: Pin-kompatiblen Ersatz für ein abgekündigtes LCD finden",
+   "url": "https://www.displaymodule.com/blogs/knowledge/how-to-find-a-pin-compatible-replacement-for-a-discontinued-lcd-module",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "mc-lcd-ersatz": {
+   "titel": "mikrocontroller.net Forum: Das richtige LCD als Ersatzteil gesucht",
+   "url": "https://www.mikrocontroller.net/topic/250371",
+   "art": "Forum",
+   "sprache": "de"
+  },
+  "ff-github": {
+   "titel": "FlashFloppy: offene Firmware für USB-Floppy-Emulatoren",
+   "url": "https://github.com/keirf/FlashFloppy",
+   "art": "Projektseite",
+   "sprache": "en"
+  },
+  "ff-qd": {
+   "titel": "FlashFloppy Wiki: Quick Disk (2,8-Zoll-Laufwerke in 80er-Synthesizern)",
+   "url": "https://github.com/keirf/FlashFloppy/wiki/Quick-Disk",
+   "art": "Projektseite",
+   "sprache": "en"
+  },
+  "piscsi-sampler": {
+   "titel": "PiSCSI Wiki: SCSI-Emulation für Hardware-Sampler",
+   "url": "https://github.com/PiSCSI/piscsi/wiki/PiSCSI-for-Hardware-Samplers",
+   "art": "Projektseite",
+   "sprache": "en"
+  },
+  "ibm-fdd": {
+   "titel": "IBM Support: Troubleshooting diskette drive (FDD) issues",
+   "url": "https://www.ibm.com/support/pages/troubleshooting-diskette-drive-fdd-issues",
+   "art": "Herstellerdokument",
+   "sprache": "en"
+  },
+  "ch-fdd": {
+   "titel": "Computer Hope: How to troubleshoot floppy disk drive issues",
+   "url": "https://computerhope.com/issues/ch000277.htm",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "ym-fdd": {
+   "titel": "Musiker-Forum: Laufwerksriemen, Rollen und Führungen reinigen",
+   "url": "https://yamahamusicians.com/forum/viewtopic.php?p=14808",
+   "art": "Forum",
+   "sprache": "en"
+  },
+  "llama-eprom": {
+   "titel": "Backing Up Synth and Sampler EPROMs",
+   "url": "https://llamamusic.com/docs/synth_binaries/EPROM_how_to.html",
+   "art": "Anleitung",
+   "sprache": "en"
+  },
+  "llama-bin": {
+   "titel": "Synth & Sampler Firmware Archiv (Hinweise zur Datenhaltbarkeit von EPROMs)",
+   "url": "https://llamamusic.com/docs/synth_binaries/synth_binaries.html",
+   "art": "Archiv",
+   "sprache": "en"
+  },
+  "had-rom": {
+   "titel": "Hackaday: Dumping synth ROMs and avoiding bitrot",
+   "url": "https://hackaday.com/2017/06/21/dumping-synth-roms-and-avoiding-bitrot",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "minipro": {
+   "titel": "minipro: freie Software für Universal-Programmiergeräte (Handbuchseite)",
+   "url": "https://www.mankier.com/1/minipro",
+   "art": "Software",
+   "sprache": "en"
+  },
+  "redip-sid": {
+   "titel": "reDIP SID: offener, pinkompatibler FPGA-Ersatz für einen Soundchip",
+   "url": "https://github.com/daglem/reDIP-SID",
+   "art": "Projektseite",
+   "sprache": "en"
+  },
+  "fm-fpga": {
+   "titel": "Hackster: FM-Soundchip der 80er im FPGA nachgebaut",
+   "url": "https://www.hackster.io/news/jaroslav-sykora-builds-a-modern-equivalent-to-yamaha-s-classic-ym2151-synth-from-an-ice40-fpga-af4ea3706c80",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "midibox-fpgasid": {
+   "titel": "MIDIbox Forum: FPGA-Soundchip-Projekt (Einbau braucht Zusatzdrähte)",
+   "url": "https://forum.midibox.org/t/the-fpgasid-project/19784",
+   "art": "Forum",
+   "sprache": "en"
+  },
+  "kicad": {
+   "titel": "KiCad: freie Software für Schaltpläne und Platinen",
+   "url": "https://www.kicad.org",
+   "art": "Software",
+   "sprache": "en"
+  },
+  "kicad-re": {
+   "titel": "KiCad Forum: Reverse engineering eines Projekts aus Gerber-Dateien",
+   "url": "https://forum.kicad.info/t/reverse-engineering-kicad-project-from-gerber-files/30903/1",
+   "art": "Forum",
+   "sprache": "en"
+  },
+  "cadence-old": {
+   "titel": "Cadence Blog: Can you recreate design files from an old PCB?",
+   "url": "https://resources.pcb.cadence.com/blog/can-you-recreate-design-files-from-an-old-pcb",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "print-knob": {
+   "titel": "Printables: Drehknopf für Potentiometer (Harz- vs. Filamentdruck)",
+   "url": "https://www.printables.com/model/608618-rotary-electronic-control-potentiometer-knob",
+   "art": "Modell",
+   "sprache": "en"
+  },
+  "had-knobs": {
+   "titel": "Hackaday: Old knobs with a cast of thousands (Abformen mit Silikon und Harz)",
+   "url": "https://hackaday.com/2024/06/05/old-knobs-with-a-cast-of-thousands",
+   "art": "Fallbeispiel",
+   "sprache": "en"
+  },
+  "sonic-knobs": {
+   "titel": "Sonic State: Handgefertigte Knöpfe mit Metalleinsatz",
+   "url": "https://sonicstate.com/news/2026/11/18/knob-knobs-artisinal-knobs-for-your-gear/",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "fluke-cat": {
+   "titel": "Guide to digital multimeter safety (CAT-Kategorien)",
+   "url": "https://www.fluke.com/en-us/learn/blog/safety/multimeter-guide",
+   "art": "Sicherheit",
+   "sprache": "en"
+  },
+  "en-cat": {
+   "titel": "Electronics Notes: DMM CAT III / CAT IV safety ratings",
+   "url": "https://www.electronics-notes.com/articles/test-methods/meters/dmm-catIII-catIV-safety-ratings.php",
+   "art": "Sicherheit",
+   "sprache": "en"
+  },
+  "desco-esd": {
+   "titel": "ESD-Hersteller FAQ: Wozu der 1-Megaohm-Widerstand im Erdungsarmband?",
+   "url": "https://emit.descoindustries.com/QuestionsAndAnswers/ShowQuestion.aspx?i=125",
+   "art": "Sicherheit",
+   "sprache": "en"
+  },
+  "vgl-loet": {
+   "titel": "Vergleichsportal: Lötstationen – Preisklassen",
+   "url": "https://www.vergleich.org/loetstation/",
+   "art": "Preisübersicht",
+   "sprache": "de"
+  },
+  "syntaur-co": {
+   "titel": "Ersatzteilhändler für Keyboards und Synthesizer (USA): Firmenseite",
+   "url": "https://syntaur.com/company.html",
+   "art": "Händler",
+   "sprache": "en"
+  },
+  "ifixit-synth": {
+   "titel": "iFixit: Ersatzteile Synthesizer",
+   "url": "https://www.ifixit.com/Parts/Synthesizers",
+   "art": "Händler",
+   "sprache": "en"
+  },
+  "sos-restore": {
+   "titel": "Sound On Sound: Restoring analogue synthesizers",
+   "url": "https://www.soundonsound.com/techniques/restoring-analogue-synthesizers",
+   "art": "Fachartikel",
+   "sprache": "en"
+  },
+  "rep-ini": {
+   "titel": "Netzwerk Reparatur-Initiativen: Karte und Termine (Deutschland)",
+   "url": "https://www.reparatur-initiativen.de",
+   "art": "Verzeichnis",
+   "sprache": "de"
+  },
+  "rc-int": {
+   "titel": "Repair Café International: Repair-Cafés finden",
+   "url": "https://www.repaircafe.org/de/",
+   "art": "Verzeichnis",
+   "sprache": "de"
+  },
+  "vz-rc": {
+   "titel": "Verbraucherzentrale: Repair-Cafés – reparieren statt wegwerfen",
+   "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/repaircafes-reparieren-statt-wegwerfen-8208",
+   "art": "Verbraucherinfo",
+   "sprache": "de"
+  },
+  "eu-r2r": {
+   "titel": "EU-Kommission: Richtlinie (EU) 2024/1799 über die Reparatur von Waren",
+   "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en",
+   "art": "Recht",
+   "sprache": "en"
+  },
+  "ihk-r2r": {
+   "titel": "IHK Frankfurt: Recht auf Reparatur – neue Pflichten",
+   "url": "https://www.frankfurt-main.ihk.de/recht/uebersicht-alle-rechtsthemen/vertragsrecht-und-e-commerce-recht/uebersicht/recht-auf-reparatur-7110642",
+   "art": "Recht",
+   "sprache": "de"
+  },
+  "urhg-53": {
+   "titel": "§ 53 UrhG: Vervielfältigungen zum privaten und sonstigen eigenen Gebrauch",
+   "url": "https://www.gesetze-im-internet.de/urhg/__53.html",
+   "art": "Gesetz",
+   "sprache": "de"
+  },
+  "urhg-17": {
+   "titel": "§ 17 UrhG: Verbreitungsrecht (Abs. 2: Weiterverkauf rechtmäßig verkaufter Originale)",
+   "url": "https://www.gesetze-im-internet.de/urhg/__17.html",
+   "art": "Gesetz",
+   "sprache": "de"
+  },
+  "urhg-69d": {
+   "titel": "§ 69d UrhG: Ausnahmen von zustimmungsbedürftigen Handlungen (Sicherungskopie)",
+   "url": "https://www.gesetze-im-internet.de/urhg/__69d.html",
+   "art": "Gesetz",
+   "sprache": "de"
+  },
+  "rtc-manual": {
+   "titel": "Retro Tech Collection Wiki: Umgang mit Handbüchern und Urheberrecht",
+   "url": "https://wiki.retrotechcollection.com/RTC:MANUAL",
+   "art": "Nachschlagewerk",
+   "sprache": "en"
+  },
+  "ym-manuals": {
+   "titel": "Beispiel für eine Hersteller-Handbuchbibliothek (Bedienungsanleitungen zum Herunterladen)",
+   "url": "https://usa.yamaha.com/support/manuals/index.html",
+   "art": "Hersteller",
+   "sprache": "en"
+  },
+  "uba-batt": {
+   "titel": "Umweltbundesamt: Batterien und Akkus richtig entsorgen",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/batterien-akkus",
+   "art": "Behörde",
+   "sprache": "de"
+  },
+  "uba-elektro": {
+   "titel": "Umweltbundesamt: Alte Elektrogeräte richtig entsorgen",
+   "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen",
+   "art": "Behörde",
+   "sprache": "de"
+  },
+  "mc-forum": {
+   "titel": "mikrocontroller.net: deutschsprachiges Elektronik-Forum",
+   "url": "https://www.mikrocontroller.net/",
+   "art": "Forum",
+   "sprache": "de"
+  },
+  "eev-repair": {
+   "titel": "EEVblog Forum: Bereich Repair",
+   "url": "https://www.eevblog.com/forum/repair/",
+   "art": "Forum",
+   "sprache": "en"
+  }
+ }
+}
