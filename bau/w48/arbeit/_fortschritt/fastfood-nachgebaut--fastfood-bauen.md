@@ -1,6 +1,16 @@
 # Fortschritt: Fastfood-App bauen (Nachgebaut)
-Start: 29.11. (Schritt fastfood-bauen)
+Arbeitsordner: scratchpad/arbeit/fastfood/ (App in app/, Bauskripte in bau/)
 ## Erledigt
-- (noch nichts) Fortschrittsdatei angelegt
+- Daten gesichtet (29.11.): teil1 (23 Produkte, Zutat-Felder name/menge/einheit/hinweis/stueck/verweis, konsens hoch/mittel/umstritten,
+  'sicherheit'=Beleglage geprüft/aus_wissen), dessert (22 Produkte, zutat/menge/einheit/hinweis, konsens stark/mittel/einzelstimme/eigener_tipp,
+  quellen als ids q-..., 'sicherheit'=Liste Lebensmittelsicherheit, Grundlagen gl-* mit Verweisen im Text), rahmen (markenrecht regeln m1-m7,
+  sicherheit.themen mit 'fuer'-Listen, Acrylamid-Konflikt Pommes 180-185 °C).
+- Bildserver (upload.wikimedia.org) gesperrt -> keine Sichtprüfung -> NUR eigene SVG-Zeichnungen, keine Fotos.
+- Kaufpreise: in den Daten NICHT belegt -> App sagt ehrlich "Kaufpreis nicht belegt", kein Vergleich erfunden.
+## Plan / Entscheidungen
+- Kategorien (8): burger(rind+veggie), huhn_fisch, beilagen, saucen, fruehstueck, eis_dessert(eis+gebaeck), shakes, getraenke(kaffee+limo); dazu Grundrezepte/Techniken.
+- Quellentitel: Kettenname/Produktmarken neutralisiert (Kette, Café-Bereich ...), Vorbild nur in kleiner Vorbild-Zeile.
+- Dateien: app/index.html, stil.css, app.js, bilder.js, speicher.js, sw.js (V + DATEIEN + PRUEF aus bau/bau.py), manifest, icons;
+  app/daten/index.json (klein, Suche) + k-<kat>.json (bei Bedarf) + grund.json + info.json.
 ## Nächster Schritt
-- Daten sichten (fastfood_teil1.json, dessert-getraenke.json, rahmen.json), Schema notieren
+- bau/bau.py schreiben (Daten normalisieren)
