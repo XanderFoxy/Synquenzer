@@ -28,3 +28,9 @@ Web-Recherche starten (Wikipedia de/en).
 - roh/de_seiten_2.json (Sunday, Thomas Anders, Luis Rodriguez, Dieter Bohlen/Diskografie), roh/en_seiten_bs2.json (14 BS-Singles)
 - ld-teil-bohlen-solo-de.json: frühe Singles (Monza 1978, Steve Benson 1980/81, René d'Angelo 1980, Ryan Simmons 1984/85) mit Datum
 - Nächster Schritt: Pseudonyme aus de-liste.wiki (Schwester-Datei, nur lesen) belegen, dann werkzeug/ld_bau.py
+
+## Update 4
+- roh/ld_pseudonym_zeilen.txt: 152 Zeilen Pseudonym-Belege aus de-Liste (Steve Benson 56, Joseph Cooley 49, Howard Houston 19, Marcel Mardello 18, Fabricio Bastino 17, Dee Bass 15, Art of Music 14, Jennifer Blake 13); dazu René d'Angelo, Ryan Simmons, David Bernhardt (Saint Michelle 1980)
+- roh/ld_youtube_wiki.txt: offizielle Video-IDs aus en-Wikipedia-Infobox "External music video" (MT 20, BS 13)
+- YouTube/Apple/Discogs direkt nicht erreichbar -> Suchlinks; offiziell_url nur wo Wikipedia-Infobox belegt
+- Nächster Schritt: werkzeug/ld_bau.py schreiben (Leben manuell + Diskografie aus Teil-JSONs)
