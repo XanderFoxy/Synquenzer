@@ -272,7 +272,7 @@
     ]
   },
   "reihen": {
-    "_hinweis": "Reihen für „Habe ich schon / Brauche ich noch“ und für Boxen (Xander 28.11.2026: „Police-Academy-Box mit 7 Filmen günstig; einzelne Teile auch“). Der Radar sucht jeden Teil wie die 80er-Liste; der Lookup eines Teils nennt die Box (collectionId), so kommt die Box in „Boxen im Angebot“. Keine eigene Nachricht – nur, wenn ein Teil für 3,99 € zu haben ist (wie die 80er-Liste).",
+    "_hinweis": "Reihen für „Habe ich schon / Brauche ich noch“ und für Boxen (Xander 28.11.2026: „Police-Academy-Box mit 7 Filmen günstig; einzelne Teile auch“). Der Radar sucht jeden Teil wie die 80er-Liste; der Lookup eines Teils nennt die Box (collectionId), so kommt die Box in „Boxen im Angebot“. Keine eigene Nachricht – nur, wenn ein Teil für 3,99 € zu haben ist (wie die 80er-Liste). Dazu (29.11.2026) die bekannten Film-Reihen mit allen Kinoteilen (z. B. Zurück in die Zukunft, John Wick, Star Wars, Terminator, Griswolds), damit „Sammlung → Reihen“ zeigt, was noch fehlt. Nur zu kaufende Filme (nichts, was es nur bei Netflix/Disney+ gibt); Jurassic Park, Star Trek und Go Trabi Go stehen unter „mostWanted“.",
     "liste": [
       {"name": "Police Academy", "filme": [
         {"titel": "Police Academy – Dümmer als die Polizei erlaubt", "jahr": 1984, "en": "Police Academy", "auch": ["Police Academy"]},
@@ -282,6 +282,317 @@
         {"titel": "Police Academy 5 – Auftrag Miami Beach", "jahr": 1988, "en": "Police Academy 5: Assignment Miami Beach", "auch": ["Police Academy 5"]},
         {"titel": "Police Academy 6 – Widerstand zwecklos", "jahr": 1989, "en": "Police Academy 6: City Under Siege", "auch": ["Police Academy 6"]},
         {"titel": "Police Academy 7 – Mission in Moskau", "jahr": 1994, "en": "Police Academy: Mission to Moscow", "auch": ["Police Academy 7"]}
+      ]},
+      {"name": "Zurück in die Zukunft", "filme": [
+        {"titel": "Zurück in die Zukunft", "jahr": 1985, "en": "Back to the Future"},
+        {"titel": "Zurück in die Zukunft II", "jahr": 1989, "en": "Back to the Future Part II", "auch": ["Zurück in die Zukunft 2"]},
+        {"titel": "Zurück in die Zukunft III", "jahr": 1990, "en": "Back to the Future Part III", "auch": ["Zurück in die Zukunft 3"]}
+      ]},
+      {"name": "John Wick", "filme": [
+        {"titel": "John Wick", "jahr": 2014, "en": "John Wick"},
+        {"titel": "John Wick: Kapitel 2", "jahr": 2017, "en": "John Wick: Chapter 2"},
+        {"titel": "John Wick: Kapitel 3", "jahr": 2019, "en": "John Wick: Chapter 3 – Parabellum", "auch": ["John Wick: Kapitel 3 – Parabellum"]},
+        {"titel": "John Wick: Kapitel 4", "jahr": 2023, "en": "John Wick: Chapter 4"},
+        {"titel": "From the World of John Wick: Ballerina", "jahr": 2025, "en": "Ballerina", "auch": ["Ballerina"]}
+      ]},
+      {"name": "Mad Max", "filme": [
+        {"titel": "Mad Max", "jahr": 1979, "en": "Mad Max"},
+        {"titel": "Mad Max II – Der Vollstrecker", "jahr": 1981, "en": "Mad Max 2", "auch": ["Mad Max 2 – Der Vollstrecker", "Mad Max 2: The Road Warrior"]},
+        {"titel": "Mad Max – Jenseits der Donnerkuppel", "jahr": 1985, "en": "Mad Max Beyond Thunderdome", "auch": ["Mad Max 3"]},
+        {"titel": "Mad Max: Fury Road", "jahr": 2015, "en": "Mad Max: Fury Road"},
+        {"titel": "Furiosa: A Mad Max Saga", "jahr": 2024, "en": "Furiosa: A Mad Max Saga"}
+      ]},
+      {"name": "Phantastische Tierwesen", "filme": [
+        {"titel": "Phantastische Tierwesen und wo sie zu finden sind", "jahr": 2016, "en": "Fantastic Beasts and Where to Find Them"},
+        {"titel": "Phantastische Tierwesen: Grindelwalds Verbrechen", "jahr": 2018, "en": "Fantastic Beasts: The Crimes of Grindelwald"},
+        {"titel": "Phantastische Tierwesen: Dumbledores Geheimnisse", "jahr": 2022, "en": "Fantastic Beasts: The Secrets of Dumbledore"}
+      ]},
+      {"name": "Beverly Hills Cop", "filme": [
+        {"titel": "Beverly Hills Cop – Ich lös' den Fall auf jeden Fall", "jahr": 1984, "en": "Beverly Hills Cop", "auch": ["Beverly Hills Cop"]},
+        {"titel": "Beverly Hills Cop II", "jahr": 1987, "en": "Beverly Hills Cop II", "auch": ["Beverly Hills Cop 2"]},
+        {"titel": "Beverly Hills Cop III", "jahr": 1994, "en": "Beverly Hills Cop III", "auch": ["Beverly Hills Cop 3"]}
+      ]},
+      {"name": "Karate Kid", "filme": [
+        {"titel": "Karate Kid", "jahr": 1984, "en": "The Karate Kid"},
+        {"titel": "Karate Kid II – Entscheidung in Okinawa", "jahr": 1986, "en": "The Karate Kid Part II", "auch": ["Karate Kid II", "Karate Kid 2"]},
+        {"titel": "Karate Kid III – Die letzte Entscheidung", "jahr": 1989, "en": "The Karate Kid Part III", "auch": ["Karate Kid III", "Karate Kid 3"]},
+        {"titel": "Karate Kid IV – Die nächste Generation", "jahr": 1994, "en": "The Next Karate Kid", "auch": ["Karate Kid 4"]},
+        {"titel": "Karate Kid", "jahr": 2010, "en": "The Karate Kid"},
+        {"titel": "Karate Kid: Legends", "jahr": 2025, "en": "Karate Kid: Legends"}
+      ]},
+      {"name": "Top Gun", "filme": [
+        {"titel": "Top Gun – Sie fürchten weder Tod noch Teufel", "jahr": 1986, "en": "Top Gun", "auch": ["Top Gun"]},
+        {"titel": "Top Gun: Maverick", "jahr": 2022, "en": "Top Gun: Maverick"}
+      ]},
+      {"name": "Ice Age", "filme": [
+        {"titel": "Ice Age", "jahr": 2002, "en": "Ice Age"},
+        {"titel": "Ice Age 2 – Jetzt taut's", "jahr": 2006, "en": "Ice Age: The Meltdown", "auch": ["Ice Age 2"]},
+        {"titel": "Ice Age 3 – Die Dinosaurier sind los", "jahr": 2009, "en": "Ice Age: Dawn of the Dinosaurs", "auch": ["Ice Age 3"]},
+        {"titel": "Ice Age 4 – Voll verschoben", "jahr": 2012, "en": "Ice Age: Continental Drift", "auch": ["Ice Age 4"]},
+        {"titel": "Ice Age – Kollision voraus!", "jahr": 2016, "en": "Ice Age: Collision Course", "auch": ["Ice Age 5"]}
+      ]},
+      {"name": "Spider-Man (Tom Holland)", "filme": [
+        {"titel": "Spider-Man: Homecoming", "jahr": 2017, "en": "Spider-Man: Homecoming"},
+        {"titel": "Spider-Man: Far From Home", "jahr": 2019, "en": "Spider-Man: Far From Home"},
+        {"titel": "Spider-Man: No Way Home", "jahr": 2021, "en": "Spider-Man: No Way Home"},
+        {"titel": "Spider-Man: Brand New Day", "jahr": 2026, "en": "Spider-Man: Brand New Day"}
+      ]},
+      {"name": "Venom", "filme": [
+        {"titel": "Venom", "jahr": 2018, "en": "Venom"},
+        {"titel": "Venom: Let There Be Carnage", "jahr": 2021, "en": "Venom: Let There Be Carnage"},
+        {"titel": "Venom: The Last Dance", "jahr": 2024, "en": "Venom: The Last Dance"}
+      ]},
+      {"name": "Sonic the Hedgehog", "filme": [
+        {"titel": "Sonic the Hedgehog", "jahr": 2020, "en": "Sonic the Hedgehog"},
+        {"titel": "Sonic the Hedgehog 2", "jahr": 2022, "en": "Sonic the Hedgehog 2"},
+        {"titel": "Sonic the Hedgehog 3", "jahr": 2024, "en": "Sonic the Hedgehog 3"}
+      ]},
+      {"name": "Pitch Perfect", "filme": [
+        {"titel": "Pitch Perfect", "jahr": 2012, "en": "Pitch Perfect"},
+        {"titel": "Pitch Perfect 2", "jahr": 2015, "en": "Pitch Perfect 2"},
+        {"titel": "Pitch Perfect 3", "jahr": 2017, "en": "Pitch Perfect 3"}
+      ]},
+      {"name": "Bill & Ted", "filme": [
+        {"titel": "Bill & Teds verrückte Reise durch die Zeit", "jahr": 1989, "en": "Bill & Ted's Excellent Adventure"},
+        {"titel": "Bill & Teds verrückte Reise in die Zukunft", "jahr": 1991, "en": "Bill & Ted's Bogus Journey"},
+        {"titel": "Bill & Ted Face the Music", "jahr": 2020, "en": "Bill & Ted Face the Music", "auch": ["Bill & Ted retten das Universum"]}
+      ]},
+      {"name": "Die nackte Kanone", "filme": [
+        {"titel": "Die nackte Kanone", "jahr": 1988, "en": "The Naked Gun: From the Files of Police Squad!"},
+        {"titel": "Die nackte Kanone 2½", "jahr": 1991, "en": "The Naked Gun 2½: The Smell of Fear", "auch": ["Die nackte Kanone 2 1/2"]},
+        {"titel": "Die nackte Kanone 33⅓", "jahr": 1994, "en": "Naked Gun 33⅓: The Final Insult", "auch": ["Die nackte Kanone 33 1/3"]},
+        {"titel": "Die nackte Kanone", "jahr": 2025, "en": "The Naked Gun"}
+      ]},
+      {"name": "MonsterVerse (Godzilla/Kong)", "filme": [
+        {"titel": "Godzilla", "jahr": 2014, "en": "Godzilla"},
+        {"titel": "Kong: Skull Island", "jahr": 2017, "en": "Kong: Skull Island"},
+        {"titel": "Godzilla II: King of the Monsters", "jahr": 2019, "en": "Godzilla: King of the Monsters"},
+        {"titel": "Godzilla vs. Kong", "jahr": 2021, "en": "Godzilla vs. Kong"},
+        {"titel": "Godzilla x Kong: The New Empire", "jahr": 2024, "en": "Godzilla x Kong: The New Empire"}
+      ]},
+      {"name": "Star Wars", "filme": [
+        {"titel": "Star Wars: Die dunkle Bedrohung", "jahr": 1999, "en": "Star Wars: Episode I – The Phantom Menace", "auch": ["Star Wars: Episode I – Die dunkle Bedrohung"]},
+        {"titel": "Star Wars: Angriff der Klonkrieger", "jahr": 2002, "en": "Star Wars: Episode II – Attack of the Clones", "auch": ["Star Wars: Episode II – Angriff der Klonkrieger"]},
+        {"titel": "Star Wars: Die Rache der Sith", "jahr": 2005, "en": "Star Wars: Episode III – Revenge of the Sith", "auch": ["Star Wars: Episode III – Die Rache der Sith"]},
+        {"titel": "Star Wars: Eine neue Hoffnung", "jahr": 1977, "en": "Star Wars: Episode IV – A New Hope", "auch": ["Star Wars: Episode IV – Eine neue Hoffnung", "Krieg der Sterne"]},
+        {"titel": "Star Wars: Das Imperium schlägt zurück", "jahr": 1980, "en": "Star Wars: Episode V – The Empire Strikes Back", "auch": ["Star Wars: Episode V – Das Imperium schlägt zurück"]},
+        {"titel": "Star Wars: Die Rückkehr der Jedi-Ritter", "jahr": 1983, "en": "Star Wars: Episode VI – Return of the Jedi", "auch": ["Star Wars: Episode VI – Die Rückkehr der Jedi-Ritter"]},
+        {"titel": "Star Wars: Das Erwachen der Macht", "jahr": 2015, "en": "Star Wars: The Force Awakens"},
+        {"titel": "Star Wars: Die letzten Jedi", "jahr": 2017, "en": "Star Wars: The Last Jedi"},
+        {"titel": "Star Wars: Der Aufstieg Skywalkers", "jahr": 2019, "en": "Star Wars: The Rise of Skywalker"},
+        {"titel": "Rogue One: A Star Wars Story", "jahr": 2016, "en": "Rogue One: A Star Wars Story"},
+        {"titel": "Solo: A Star Wars Story", "jahr": 2018, "en": "Solo: A Star Wars Story"},
+        {"titel": "Star Wars: The Clone Wars", "jahr": 2008, "en": "Star Wars: The Clone Wars"},
+        {"titel": "The Mandalorian & Grogu", "jahr": 2026, "en": "The Mandalorian and Grogu", "auch": ["The Mandalorian and Grogu"]}
+      ]},
+      {"name": "Men in Black", "filme": [
+        {"titel": "Men in Black", "jahr": 1997, "en": "Men in Black"},
+        {"titel": "Men in Black II", "jahr": 2002, "en": "Men in Black II", "auch": ["Men in Black 2", "MIB II"]},
+        {"titel": "Men in Black 3", "jahr": 2012, "en": "Men in Black 3"},
+        {"titel": "Men in Black: International", "jahr": 2019, "en": "Men in Black: International"}
+      ]},
+      {"name": "Terminator", "filme": [
+        {"titel": "Terminator", "jahr": 1984, "en": "The Terminator", "auch": ["The Terminator"]},
+        {"titel": "Terminator 2 – Tag der Abrechnung", "jahr": 1991, "en": "Terminator 2: Judgment Day", "auch": ["Terminator 2"]},
+        {"titel": "Terminator 3 – Rebellion der Maschinen", "jahr": 2003, "en": "Terminator 3: Rise of the Machines", "auch": ["Terminator 3"]},
+        {"titel": "Terminator: Die Erlösung", "jahr": 2009, "en": "Terminator Salvation"},
+        {"titel": "Terminator: Genisys", "jahr": 2015, "en": "Terminator Genisys"},
+        {"titel": "Terminator: Dark Fate", "jahr": 2019, "en": "Terminator: Dark Fate"}
+      ]},
+      {"name": "Transformers", "filme": [
+        {"titel": "Transformers – Der Kampf um Cybertron", "jahr": 1986, "en": "The Transformers: The Movie"},
+        {"titel": "Transformers", "jahr": 2007, "en": "Transformers"},
+        {"titel": "Transformers – Die Rache", "jahr": 2009, "en": "Transformers: Revenge of the Fallen"},
+        {"titel": "Transformers 3 – Die dunkle Seite des Mondes", "jahr": 2011, "en": "Transformers: Dark of the Moon"},
+        {"titel": "Transformers: Ära des Untergangs", "jahr": 2014, "en": "Transformers: Age of Extinction"},
+        {"titel": "Transformers: The Last Knight", "jahr": 2017, "en": "Transformers: The Last Knight"},
+        {"titel": "Bumblebee", "jahr": 2018, "en": "Bumblebee"},
+        {"titel": "Transformers: Aufstieg der Bestien", "jahr": 2023, "en": "Transformers: Rise of the Beasts"},
+        {"titel": "Transformers One", "jahr": 2024, "en": "Transformers One"}
+      ]},
+      {"name": "Addams Family", "filme": [
+        {"titel": "Die Addams Family", "jahr": 1991, "en": "The Addams Family"},
+        {"titel": "Die Addams Family in verrückter Tradition", "jahr": 1993, "en": "Addams Family Values"},
+        {"titel": "Die Addams Family", "jahr": 2019, "en": "The Addams Family"},
+        {"titel": "Die Addams Family 2", "jahr": 2021, "en": "The Addams Family 2", "auch": ["Die Addams Family 2 – Eine verrückte Reise"]}
+      ]},
+      {"name": "Garfield", "filme": [
+        {"titel": "Garfield – Der Film", "jahr": 2004, "en": "Garfield: The Movie", "auch": ["Garfield"]},
+        {"titel": "Garfield 2", "jahr": 2006, "en": "Garfield: A Tail of Two Kitties"},
+        {"titel": "Garfield – Eine extra Portion Abenteuer", "jahr": 2024, "en": "The Garfield Movie"}
+      ]},
+      {"name": "Ich – Einfach unverbesserlich / Minions", "filme": [
+        {"titel": "Ich – Einfach unverbesserlich", "jahr": 2010, "en": "Despicable Me"},
+        {"titel": "Ich – Einfach unverbesserlich 2", "jahr": 2013, "en": "Despicable Me 2"},
+        {"titel": "Minions", "jahr": 2015, "en": "Minions"},
+        {"titel": "Ich – Einfach unverbesserlich 3", "jahr": 2017, "en": "Despicable Me 3"},
+        {"titel": "Minions – Auf der Suche nach dem Mini-Boss", "jahr": 2022, "en": "Minions: The Rise of Gru", "auch": ["Minions: Auf der Suche nach dem Mini-Boss"]},
+        {"titel": "Ich – Einfach unverbesserlich 4", "jahr": 2024, "en": "Despicable Me 4"},
+        {"titel": "Minions 3", "jahr": 2026, "en": "Minions 3"}
+      ]},
+      {"name": "Zauberhafte Schwestern", "filme": [
+        {"titel": "Zauberhafte Schwestern", "jahr": 1998, "en": "Practical Magic"},
+        {"titel": "Zauberhafte Schwestern 2", "jahr": 2026, "en": "Practical Magic 2"}
+      ]},
+      {"name": "American Pie", "filme": [
+        {"titel": "American Pie – Wie ein heißer Apfelkuchen", "jahr": 1999, "en": "American Pie", "auch": ["American Pie"]},
+        {"titel": "American Pie 2", "jahr": 2001, "en": "American Pie 2"},
+        {"titel": "American Pie – Jetzt wird geheiratet", "jahr": 2003, "en": "American Wedding"},
+        {"titel": "American Pie – Das Klassentreffen", "jahr": 2012, "en": "American Reunion"}
+      ]},
+      {"name": "DC Extended Universe", "filme": [
+        {"titel": "Man of Steel", "jahr": 2013, "en": "Man of Steel"},
+        {"titel": "Batman v Superman: Dawn of Justice", "jahr": 2016, "en": "Batman v Superman: Dawn of Justice"},
+        {"titel": "Suicide Squad", "jahr": 2016, "en": "Suicide Squad"},
+        {"titel": "Wonder Woman", "jahr": 2017, "en": "Wonder Woman"},
+        {"titel": "Justice League", "jahr": 2017, "en": "Justice League"},
+        {"titel": "Aquaman", "jahr": 2018, "en": "Aquaman"},
+        {"titel": "Shazam!", "jahr": 2019, "en": "Shazam!"},
+        {"titel": "Birds of Prey: The Emancipation of Harley Quinn", "jahr": 2020, "en": "Birds of Prey", "auch": ["Birds of Prey"]},
+        {"titel": "Wonder Woman 1984", "jahr": 2020, "en": "Wonder Woman 1984"},
+        {"titel": "The Suicide Squad", "jahr": 2021, "en": "The Suicide Squad"},
+        {"titel": "Zack Snyder's Justice League", "jahr": 2021, "en": "Zack Snyder's Justice League"},
+        {"titel": "Black Adam", "jahr": 2022, "en": "Black Adam"},
+        {"titel": "Shazam! Fury of the Gods", "jahr": 2023, "en": "Shazam! Fury of the Gods", "auch": ["Shazam! 2"]},
+        {"titel": "The Flash", "jahr": 2023, "en": "The Flash"},
+        {"titel": "Blue Beetle", "jahr": 2023, "en": "Blue Beetle"},
+        {"titel": "Aquaman: Lost Kingdom", "jahr": 2023, "en": "Aquaman and the Lost Kingdom", "auch": ["Aquaman und das verlorene Königreich"]}
+      ]},
+      {"name": "DC Universe (ab 2025)", "filme": [
+        {"titel": "Superman", "jahr": 2025, "en": "Superman"},
+        {"titel": "Supergirl", "jahr": 2026, "en": "Supergirl"},
+        {"titel": "Clayface", "jahr": 2026, "en": "Clayface"}
+      ]},
+      {"name": "Joker", "filme": [
+        {"titel": "Joker", "jahr": 2019, "en": "Joker"},
+        {"titel": "Joker: Folie à Deux", "jahr": 2024, "en": "Joker: Folie à Deux"}
+      ]},
+      {"name": "Beetlejuice", "filme": [
+        {"titel": "Beetlejuice", "jahr": 1988, "en": "Beetlejuice"},
+        {"titel": "Beetlejuice Beetlejuice", "jahr": 2024, "en": "Beetlejuice Beetlejuice"}
+      ]},
+      {"name": "Batman (Adam West)", "filme": [
+        {"titel": "Batman hält die Welt in Atem", "jahr": 1966, "en": "Batman: The Movie", "auch": ["Batman"]},
+        {"titel": "Batman: Return of the Caped Crusaders", "jahr": 2016, "en": "Batman: Return of the Caped Crusaders"},
+        {"titel": "Batman vs. Two-Face", "jahr": 2017, "en": "Batman vs. Two-Face"}
+      ]},
+      {"name": "Caddyshack", "filme": [
+        {"titel": "Caddyshack – Wahnsinn ohne Handicap", "jahr": 1980, "en": "Caddyshack", "auch": ["Caddyshack"]},
+        {"titel": "Caddyshack II", "jahr": 1988, "en": "Caddyshack II", "auch": ["Caddyshack 2"]}
+      ]},
+      {"name": "Deadpool", "filme": [
+        {"titel": "Deadpool", "jahr": 2016, "en": "Deadpool"},
+        {"titel": "Deadpool 2", "jahr": 2018, "en": "Deadpool 2"},
+        {"titel": "Deadpool & Wolverine", "jahr": 2024, "en": "Deadpool & Wolverine"}
+      ]},
+      {"name": "Der König der Löwen", "filme": [
+        {"titel": "Der König der Löwen", "jahr": 1994, "en": "The Lion King"},
+        {"titel": "Der König der Löwen", "jahr": 2019, "en": "The Lion King"},
+        {"titel": "Mufasa: Der König der Löwen", "jahr": 2024, "en": "Mufasa: The Lion King"}
+      ]},
+      {"name": "Super Mario", "filme": [
+        {"titel": "Der Super Mario Bros. Film", "jahr": 2023, "en": "The Super Mario Bros. Movie"},
+        {"titel": "Der Super Mario Galaxy Film", "jahr": 2026, "en": "The Super Mario Galaxy Movie"}
+      ]},
+      {"name": "Die Chroniken von Narnia", "filme": [
+        {"titel": "Die Chroniken von Narnia: Der König von Narnia", "jahr": 2005, "en": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe"},
+        {"titel": "Die Chroniken von Narnia: Prinz Kaspian von Narnia", "jahr": 2008, "en": "The Chronicles of Narnia: Prince Caspian"},
+        {"titel": "Die Chroniken von Narnia: Die Reise auf der Morgenröte", "jahr": 2010, "en": "The Chronicles of Narnia: The Voyage of the Dawn Treader"}
+      ]},
+      {"name": "Die Eiskönigin", "filme": [
+        {"titel": "Die Eiskönigin – Völlig unverfroren", "jahr": 2013, "en": "Frozen"},
+        {"titel": "Die Eiskönigin II", "jahr": 2019, "en": "Frozen II", "auch": ["Die Eiskönigin 2"]}
+      ]},
+      {"name": "Die Maske", "filme": [
+        {"titel": "Die Maske", "jahr": 1994, "en": "The Mask"},
+        {"titel": "Die Maske 2 – Die nächste Generation", "jahr": 2005, "en": "Son of the Mask"}
+      ]},
+      {"name": "Die schrillen Vier (Griswolds)", "filme": [
+        {"titel": "Die schrillen Vier auf Achse", "jahr": 1983, "en": "National Lampoon's Vacation"},
+        {"titel": "Hilfe, die Amis kommen", "jahr": 1985, "en": "National Lampoon's European Vacation"},
+        {"titel": "Schöne Bescherung", "jahr": 1989, "en": "National Lampoon's Christmas Vacation", "auch": ["Christmas Vacation"]},
+        {"titel": "Die schrillen Vier in Las Vegas", "jahr": 1997, "en": "Vegas Vacation"},
+        {"titel": "Vacation – Wir sind die Griswolds", "jahr": 2015, "en": "Vacation"}
+      ]},
+      {"name": "Die unendliche Geschichte", "filme": [
+        {"titel": "Die unendliche Geschichte", "jahr": 1984, "en": "The NeverEnding Story"},
+        {"titel": "Die unendliche Geschichte II – Auf der Suche nach Phantásien", "jahr": 1990, "en": "The NeverEnding Story II: The Next Chapter", "auch": ["Die unendliche Geschichte 2"]},
+        {"titel": "Die unendliche Geschichte III – Rettung aus Phantásien", "jahr": 1994, "en": "The NeverEnding Story III", "auch": ["Die unendliche Geschichte 3"]}
+      ]},
+      {"name": "Feivel, der Mauswanderer", "filme": [
+        {"titel": "Feivel, der Mauswanderer", "jahr": 1986, "en": "An American Tail"},
+        {"titel": "Feivel, der Mauswanderer im Wilden Westen", "jahr": 1991, "en": "An American Tail: Fievel Goes West"}
+      ]},
+      {"name": "Fifty Shades of Grey", "filme": [
+        {"titel": "Fifty Shades of Grey", "jahr": 2015, "en": "Fifty Shades of Grey"},
+        {"titel": "Fifty Shades of Grey – Gefährliche Liebe", "jahr": 2017, "en": "Fifty Shades Darker"},
+        {"titel": "Fifty Shades of Grey – Befreite Lust", "jahr": 2018, "en": "Fifty Shades Freed"}
+      ]},
+      {"name": "Independence Day", "filme": [
+        {"titel": "Independence Day", "jahr": 1996, "en": "Independence Day"},
+        {"titel": "Independence Day: Wiederkehr", "jahr": 2016, "en": "Independence Day: Resurgence"}
+      ]},
+      {"name": "El Mariachi (Mexico-Trilogie)", "filme": [
+        {"titel": "El Mariachi", "jahr": 1992, "en": "El Mariachi"},
+        {"titel": "Desperado", "jahr": 1995, "en": "Desperado"},
+        {"titel": "Irgendwann in Mexico", "jahr": 2003, "en": "Once Upon a Time in Mexico"}
+      ]},
+      {"name": "Iron Sky", "filme": [
+        {"titel": "Iron Sky", "jahr": 2012, "en": "Iron Sky"},
+        {"titel": "Iron Sky: The Coming Race", "jahr": 2019, "en": "Iron Sky: The Coming Race"}
+      ]},
+      {"name": "Jack Reacher", "filme": [
+        {"titel": "Jack Reacher", "jahr": 2012, "en": "Jack Reacher"},
+        {"titel": "Jack Reacher: Kein Weg zurück", "jahr": 2016, "en": "Jack Reacher: Never Go Back"}
+      ]},
+      {"name": "Karl May – Winnetou", "filme": [
+        {"titel": "Der Schatz im Silbersee", "jahr": 1962},
+        {"titel": "Winnetou 1. Teil", "jahr": 1963, "auch": ["Winnetou I", "Winnetou 1"]},
+        {"titel": "Old Shatterhand", "jahr": 1964},
+        {"titel": "Winnetou 2. Teil", "jahr": 1964, "auch": ["Winnetou II", "Winnetou 2"]},
+        {"titel": "Unter Geiern", "jahr": 1964},
+        {"titel": "Der Ölprinz", "jahr": 1965},
+        {"titel": "Winnetou 3. Teil", "jahr": 1965, "auch": ["Winnetou III", "Winnetou 3"]},
+        {"titel": "Old Surehand 1. Teil", "jahr": 1965, "auch": ["Old Surehand"]},
+        {"titel": "Winnetou und das Halbblut Apanatschi", "jahr": 1966},
+        {"titel": "Winnetou und sein Freund Old Firehand", "jahr": 1966},
+        {"titel": "Winnetou und Shatterhand im Tal der Toten", "jahr": 1968}
+      ]},
+      {"name": "Kevin – Allein zu Haus", "filme": [
+        {"titel": "Kevin – Allein zu Haus", "jahr": 1990, "en": "Home Alone"},
+        {"titel": "Kevin – Allein in New York", "jahr": 1992, "en": "Home Alone 2: Lost in New York"},
+        {"titel": "Kevin – Allein gegen alle", "jahr": 1997, "en": "Home Alone 3"}
+      ]},
+      {"name": "Meg", "filme": [
+        {"titel": "Meg", "jahr": 2018, "en": "The Meg"},
+        {"titel": "Meg 2: Die Tiefe", "jahr": 2023, "en": "Meg 2: The Trench"}
+      ]},
+      {"name": "RoboCop", "filme": [
+        {"titel": "RoboCop", "jahr": 1987, "en": "RoboCop"},
+        {"titel": "RoboCop 2", "jahr": 1990, "en": "RoboCop 2"},
+        {"titel": "RoboCop 3", "jahr": 1993, "en": "RoboCop 3"},
+        {"titel": "RoboCop", "jahr": 2014, "en": "RoboCop"}
+      ]},
+      {"name": "Saturday Night Fever", "filme": [
+        {"titel": "Nur Samstag Nacht", "jahr": 1977, "en": "Saturday Night Fever", "auch": ["Saturday Night Fever"]},
+        {"titel": "Staying Alive", "jahr": 1983, "en": "Staying Alive"}
+      ]},
+      {"name": "Trainspotting", "filme": [
+        {"titel": "Trainspotting – Neue Helden", "jahr": 1996, "en": "Trainspotting", "auch": ["Trainspotting"]},
+        {"titel": "T2 Trainspotting", "jahr": 2017, "en": "T2 Trainspotting"}
+      ]},
+      {"name": "Cornetto-Trilogie", "filme": [
+        {"titel": "Shaun of the Dead", "jahr": 2004, "en": "Shaun of the Dead"},
+        {"titel": "Hot Fuzz – Zwei abgewichste Profis", "jahr": 2007, "en": "Hot Fuzz", "auch": ["Hot Fuzz"]},
+        {"titel": "The World's End", "jahr": 2013, "en": "The World's End"}
+      ]},
+      {"name": "Cloverfield", "filme": [
+        {"titel": "Cloverfield", "jahr": 2008, "en": "Cloverfield"},
+        {"titel": "10 Cloverfield Lane", "jahr": 2016, "en": "10 Cloverfield Lane"}
+      ]},
+      {"name": "Flintstones (Realfilme)", "filme": [
+        {"titel": "The Flintstones – Die Familie Feuerstein", "jahr": 1994, "en": "The Flintstones", "auch": ["Die Flintstones"]},
+        {"titel": "Die Flintstones in Viva Rock Vegas", "jahr": 2000, "en": "The Flintstones in Viva Rock Vegas"}
       ]}
     ]
   },

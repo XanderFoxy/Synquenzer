@@ -74,7 +74,11 @@ test('Listen: Most Wanted und Reihen werden Posten mit gleichem Schlüssel wie d
   assert.equal(key('most', 'Go Trabi Go'), key('wunsch', 'Go Trabi Go'));
   assert.equal(key('most', 'Jurassic Park'), key('achtziger', 'Jurassic Park'));
   assert.equal(p.find(x => x.gruppe === 'most' && x.serie && /Raumschiff Enterprise/.test(x.item.titel)).key, p.find(x => x.gruppe === 'serien' && /Raumschiff Enterprise/.test(x.item.titel)).key);
-  assert.equal(p.filter(x => x.gruppe === 'reihe').length, 7, 'Police Academy 1–7');
+  assert.equal(p.filter(x => x.gruppe === 'reihe' && x.reihe === 'Police Academy').length, 7, 'Police Academy 1–7');
+  // weitere Reihen (29.11.2026): jeder Teil jeder Reihe ist ein Posten
+  const reiheTeile = echt.reihen.liste.reduce((a, r) => a + r.filme.length, 0);
+  assert.ok(echt.reihen.liste.length > 1 && reiheTeile > 7);
+  assert.equal(p.filter(x => x.gruppe === 'reihe').length, reiheTeile);
   // Go Trabi Go 2 gibt es (1992) – steht ehrlich mit Hinweis in der Liste
   assert.ok(echt.mostWanted.reihen.find(r => r.name === 'Go Trabi Go').filme.some(f => f.jahr === 1992 && /Go Trabi Go 2/.test(f.titel)));
   // ohne die neuen Abschnitte: dieselben Posten wie vorher (Reihenfolge Wunsch, Serien, 80er/Disney)
