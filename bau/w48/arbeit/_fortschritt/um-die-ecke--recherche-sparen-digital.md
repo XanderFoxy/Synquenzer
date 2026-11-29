@@ -10,3 +10,4 @@
 - 5. Recherche: Kündigungsbutton, Apple-/Steam-Rückgabe gespeichert. Nächstes: Laufzeit-Gesetz, Preisalarm, Inkognito-Mythos, Store-Land-AGB, Key-Reseller, YouTube-Familie, Apple Familienfreigabe, Werbe-Streaming gratis
 - 6. Recherche: Store-Land, Inkognito, Key-Reseller gespeichert
 - 7. Recherche: Familienfreigabe, YouTube Familie, faire Verträge gespeichert
+- 8. Recherche: Preisalarm, Gratis-Streaming, Abo-Hopping gespeichert

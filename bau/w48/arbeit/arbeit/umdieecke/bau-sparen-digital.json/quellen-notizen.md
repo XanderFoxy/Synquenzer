@@ -49,3 +49,9 @@
   https://www.mobiflip.de/youtube-dreht-an-der-preisschraube-viele-nutzer-in-deutschland-zahlen-jetzt-deutlich-mehr/ ; https://www.deskmodder.de/blog/2026/06/11/youtube-premium-wird-in-deutschland-teurer-google-erhoeht-die-preise-fuer-alle-abos/ ; https://www.techbook.de/streaming/anbieter/youtube-premium-preise-deutschland-2026
 ## Gesetz für faire Verbraucherverträge (seit 1.3.2022): nach Mindestlaufzeit (max 24 Mon) stillschweigende Verlängerung nur unbefristet, jederzeit mit max. 1 Monat Frist kündbar; TK-Verträge per TKG ähnlich
   https://www.bundesregierung.de/breg-de/themen/buerokratieabbau/faire-verbrauchervertraege-1829172 ; https://www.verbraucherzentrale.de/node/55274 ; https://www.vzbv.de/meldungen/marktcheck-jeder-siebte-anbieter-mit-rechtswidrigen-agb
+## Preisalarm: idealo Preisverlauf meist 90 Tage + Preiswecker (Wunschpreis + E-Mail), Geizhals Preiswecker; Amazon-Verlauf Keepa/camelcamelcamel; Portale gratis (Shops zahlen), VZ: nur scheinbar kostenlos
+  https://finanztip.de/preisvergleich/ ; https://www.zdfheute.de/ratgeber/preisvergleich-app-preise-vergleichen-preisalarm-100.html ; https://www.giga.de/ratgeber/tipps/idealo-preisvergleich-mehr-sparen-mit-allen-funktionen-der-seite/
+## Gratis-Streaming legal: ARD Mediathek, ZDF (Portal), Joyn Free (ZDF-Inhalte ab Q4 2026), Pluto TV (>200 Kanäle, ohne Anmeldung), Netzkino, arte
+  https://www.verivox.de/streaming/kostenlose-alternativen/ ; https://www.teltarif.de/arch/2026/kw30/s104838.html ; https://www.giga.de/extra/tv-serien/tipps/kostenlos-serien-schauen-die-besten-legalen-quellen-im-netz/
+## Abo-Hopping: nur monatlich kündbare Tarife; gleich nach Abschluss kündigen, läuft bis Monatsende; Finanztip „Serial Churn" ~60 %
+  https://www.finanztip.de/daily/abo-hopping-so-optimierst-du-deine-streaming-kosten/ ; https://www.verivox.de/streaming/anbieter-kuendigen/ ; https://www.evz.de/de/online-handel/online-abos/
