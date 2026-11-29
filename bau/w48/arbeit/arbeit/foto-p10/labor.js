@@ -537,7 +537,8 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   if (mitKarte == 1) e += st*wO*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs))*(modus == 2 ? mix(0.6, 1.0, Mo) : 1.0);
   // 4) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
   float a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
-  float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
+  // 0.9.1: Haut stärker geschont (Poren/Korn) – der Pop auf der Haut kommt aus Licht, Form und Volumen, nicht aus Mikro-Textur
+  float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.8*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.9*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.9*Hs));
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
   // 0.9.1: Details (gemessen an der Ausgangshelligkeit) im Verhältnis der Tonänderung einsetzen – wo Low-Key stark abdunkelt, behielt
   // das Korn sonst seine alte Stärke und wirkte im Dunkeln doppelt so grob; aufgehellte Tiefen (High-Key) verstärken das Rauschen nicht
