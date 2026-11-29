@@ -1,0 +1,65 @@
+{
+ "titel": "Der Sinnersche Kreis",
+ "kurz": "Sauber wird es durch vier Hebel: Chemie, Temperatur, Mechanik und Zeit. Dreht man einen herunter, müssen die anderen mehr leisten – und umgekehrt. Wer Muskelkraft sparen will, gibt dem Putzmittel mehr Zeit oder mehr Wärme.",
+ "herkunft": "Beschrieben 1959 von dem Chemiker Herbert Sinner, der für einen Waschmittelhersteller arbeitete. Das Modell wird bis heute in der Reinigungstechnik, in Großküchen und bei Spülmaschinen verwendet.",
+ "faktoren": [
+  {
+   "id": "chemie",
+   "name": "Chemie",
+   "frage": "Passt das Mittel zum Schmutz?",
+   "beschreibung": "Säure löst Kalk und Urinstein, Basen wie Natron oder Soda lösen Fett und Eiweiß, Tenside (Spülmittel) machen Fett wasserlöslich. Das richtige Mittel ersetzt viel Kraft – das falsche wirkt kaum oder schadet dem Material.",
+   "beispiele": ["p01", "p04", "p15"]
+  },
+  {
+   "id": "temperatur",
+   "name": "Temperatur",
+   "frage": "Würde Wärme helfen – oder schaden?",
+   "beschreibung": "Wärme macht Fett weich und chemische Reaktionen schneller; Vorwärmen und heißes Einweichen sparen deshalb Schrubben. Aber nicht immer: Eiweiß gerinnt in der Hitze, und Zitronensäure bildet heiß eine neue Kalkschicht. Kälte ist auch ein Werkzeug – sie macht Kaugummi und Wachs spröde.",
+   "beispiele": ["p12", "p26", "p28"]
+  },
+  {
+   "id": "mechanik",
+   "name": "Mechanik",
+   "frage": "Wie kommt die Kraft an den Schmutz?",
+   "beschreibung": "Reiben, Schaben, Wasserdruck, Schall. Das richtige Werkzeug bringt Kraft genau dorthin, wo sie gebraucht wird: der flache Glasschaber aufs Ceranfeld, die Saugglocke auf den Pfropfen, Ultraschall in die Ritze. Zu viel Mechanik am falschen Ort zerkratzt Oberflächen.",
+   "beispiele": ["p07", "p19", "p21"]
+  },
+  {
+   "id": "zeit",
+   "name": "Zeit",
+   "frage": "Kann das Mittel einfach länger wirken?",
+   "beschreibung": "Der billigste Hebel. Einweichen über Nacht, eine Kompresse um die Armatur, eine Stunde Zitronensäure im Wasserkocher: Man selbst macht in dieser Zeit etwas anderes, und die Arbeit erledigt sich weitgehend allein.",
+   "beispiele": ["p08", "p11", "p13"]
+  }
+ ],
+ "wasser": "Oft wird Wasser als fünfter Faktor in der Mitte des Kreises genannt: Es löst den Schmutz, trägt das Mittel heran und spült alles weg. Ohne Wasser arbeiten die anderen Hebel kaum.",
+ "regeln": [
+  "Erst überlegen, dann schrubben: Welcher Schmutz ist das – Kalk, Fett, Eiweiß, Verbranntes?",
+  "Zeit vor Kraft: Einweichen und wirken lassen ist fast immer leichter als Reiben.",
+  "Wärme ja – außer bei Eiweiß, Zitronensäure und empfindlichen Materialien.",
+  "Das passende Mittel statt mehr Mittel: Säure gegen Kalk, Base und Spülmittel gegen Fett.",
+  "Vorbeugen ist der kleinste Kreis: Ein Abzieher nach dem Duschen spart später alle vier Hebel.",
+  "Nie zwei Reiniger mischen – ein Mittel richtig eingesetzt reicht."
+ ],
+ "alltagsbeispiel": "Das Eco-Programm der Spülmaschine ist der Sinnersche Kreis in Reinform: weniger Temperatur, dafür deutlich längere Laufzeit – das Geschirr wird trotzdem sauber und es braucht weniger Energie.",
+ "quellen": [
+  {
+   "titel": "Wikipedia (englisch): Sinner's circle",
+   "url": "https://en.wikipedia.org/wiki/Sinner%27s_circle"
+  },
+  {
+   "titel": "Reinigungsgeräte-Hersteller: Der Sinnersche Kreis",
+   "url": "https://www.kaercher.com/de/home-garden/know-how/sinnerscher-kreis.html"
+  },
+  {
+   "titel": "RSSL: Making cleaning better – Sinner's circle and beyond",
+   "url": "https://www.rssl.com/insights/life-science-pharmaceuticals/making-cleaning-better-sinners-circle-and-beyond/"
+  },
+  {
+   "titel": "Hausgeräte-Hersteller: Sinner's circle beim Geschirrspülen",
+   "url": "https://m.miele.com/en/com/sinners-circle-5149.htm"
+  }
+ ],
+ "beleg": "geprüft",
+ "beleg_hinweis": "Eine Quelle (Uni-Broschüre) datiert das Prinzip auf „vor mehr als hundert Jahren“; wir folgen der verbreiteten Angabe 1959."
+}

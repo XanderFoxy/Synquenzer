@@ -6,3 +6,4 @@ Plan neue Gerichte (~98): DK Frikadeller,Flæskesteg,Wienerbrød | NO Kjøttkake
 Fakten geprüft: Wikipedia National dish Liste (s. Quellen); FI: Iltalehti-Umfrage 2007 Karjalanpaisti, 2016 Abstimmung Roggenbrot (Karjalanpaisti 2.); EE: keine amtl. Wahl (Wettbewerb 'Uus rahvustoit' 2016-17 ohne klaren Sieger), WP nennt kama; Szegediner: Name nach József Székely, nicht Szeged, Herkunft umstritten (Wien?); Trdelník: Prag-Touristenware seit ca. 2000er/2012, Skalický trdelník g.g.A. Dez. 2007.
 Schritt 2 (laeufig): restliche Fakten pruefen, dann je Land Bausteine in daten/neu/bau-nord-ost.json/<ISO>.json
 Schritt 3: Bausteine DK, NO fertig (bau-nord-ost.json/DK.txt, NO.txt -> .json via bau.py). Naechste: SE FI IS EE LV LT ...
+Bausteine fertig: DK NO SE FI IS EE. Naechste: LV LT PL CZ
