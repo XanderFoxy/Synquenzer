@@ -111,6 +111,8 @@ function spiel(view, fragen) {
       <h2 data-endpunkte>${punkte} Punkte</h2><p>${richtig} von ${fragen.length} richtig${neu ? ' · neuer Bestwert' : ''}</p><p class="leise">+${Math.round(punkte / 50)} Punkte für deinen Fortschritt</p></section>
       <button class="knopf haupt breit" data-nochmal>Neue Runde</button><a class="knopf zweit breit" href="#/heute">Fertig</a>${wunschLink('quiz')}`;
     view.querySelector('[data-nochmal]').addEventListener('click', () => seite(view));
+    const ab = performance.now(), sperre = (e) => { if (e.detail !== 0 && performance.now() - ab < 400) { e.preventDefault(); e.stopPropagation(); } };   // Doppeltipp auf „Ergebnis“ trifft nicht „Neue Runde“
+    view.addEventListener('click', sperre, true); setTimeout(() => view.removeEventListener('click', sperre, true), 450);
   }
   addEventListener('fs-weg', weg, { once: true });
   frage();

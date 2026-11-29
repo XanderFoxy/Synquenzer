@@ -17,3 +17,6 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
 - Nächster: 4-ansicht.js (zeige(ziel, rest, H): Liste frei/original, Detail frei mit Notenblatt+Leiste, Detail original), 5-ende.js (window.WZN)
 - [06:20] FERTIG Baustein 4: 4-ansicht.js + 5-ende.js; _bau/noten/bauen.sh → noten.js (58 KB, Syntax ok). daten-bauen.py säubert interne Notizen („die App dürfte…“).
 - Nächster: noten.css, Einbau in _bau/b-teile/03-lieder.js (Segment noten, notenLaden, VERWEIS, Klavier-Knopf), index.html Segment, Version 4 (app.js, index.html, sw.js wz-4)
+- [06:35] FERTIG Baustein 5: noten.css; _bau/noten/einbau-lieder.py (+einbau-block.js) → 03-lieder.js/06-suche.js (Segment, notenLaden, KLAVIER-Verweise, Klavier-Knopf, Start-Karte), bereiche.js neu gebaut (99 KB);
+  index.html Segment „Klaviernoten“ + ?v=4; app.js VERSION '4'; sw.js wz-4 mit noten.js/css, 2 JSON, 14 Klavier-Dateien; VEROEFFENTLICHEN.txt ergänzt. Sicherung wz-3: _bau/noten/vorher-wz3/
+- Nächster: Playwright-Lauf (_bau/noten/test-noten.js) 428x926, 926x428, 760x1000; Prüfbilder _bau/noten/bilder/

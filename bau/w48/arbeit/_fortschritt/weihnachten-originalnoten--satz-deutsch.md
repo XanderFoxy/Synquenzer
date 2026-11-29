@@ -20,3 +20,8 @@ Nächster Schritt: Rest der Wiki-Scores (Ros, Kinderlein, Alle Jahre, Kling) + W
   * Alle Jahre wieder: Hey 1837 Text, Silcher 1842 Melodie (Zwölf Kinderlieder ... Speckter); Erstdruck-Tonart unbekannt
   * Kling Glöckchen: Enslin 1854, Erstausgabe-Melodie von Wilhelm Speyer = NICHT die heutige; heutige Melodie anonym, belegt 1862 (Oberhoffer)
 Nächster Schritt: Bauwerkzeug _bau/original-deutsch/werkzeug/satz.py (LilyPond-relative + Akkorde + \rest) schreiben
+## Stand 3 (Plan festgelegt)
+- Plan je Lied: original = älteste erreichbare/belegte Fassung (Text+Melodie wie belegt, schlichter Satz: Melodie+Bass oder Originalsatz); standard = heutige Textfassung + Klaviersatz (eigener Satz)
+- Echte Erstfassung im Notentext belegt: Stille Nacht (Mohr-Autograph via Wikipedia), Ros (Praetorius-Satz). Textunterschiede belegt: O Tannenbaum (treu/grün), Leise rieselt (liegt/ruht), O du fröhliche (fröliche, ohne "o"). Nur Melodie wie heute (Erstfassung NICHT eingesehen): Kinderlein, Alle Jahre, Kling (1854 Speyer-Melodie fehlt) -> unsicher markieren
+- Tonarten: SN D, OT G, OdF C, LR G, Ros F, IK D, AJ D, KG F
+Nächster Schritt: werkzeug/satz.py schreiben
