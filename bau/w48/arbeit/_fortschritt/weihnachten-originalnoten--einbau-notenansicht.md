@@ -20,3 +20,6 @@ Start: 2026-11-29 05:54 UTC. Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - Nächster: noten.css ergänzen, sw.js wz-5 (+CDN-Cache), app.js/index.html v5, Test
 - [06:35] FERTIG Baustein 3: noten.css + Block aus _bau/originalnoten/blatt.css; sw.js wz-5 (noten-fassungen.json + 25 Original-Dateien in REST, OSMD-CDN Speicher-zuerst, OSMD-Kopie aus alter Version übernehmen); app.js VERSION '5'; index.html ?v=5; VEROEFFENTLICHEN.txt ergänzt.
 - Nächster: Playwright-Test _bau/originalnoten/test-blatt.js (OSMD per context.route lokal)
+- [06:50] Test _bau/originalnoten/test-blatt.js: OK in 428x926/926x428/760x1000 (15 Karten, SN Original+Heute spielen, Antippen, Zoom, Hand, Jingle-Original ohne Noten, alle 25 Dateien gesetzt 55–270 ms, White Christmas ohne Noten mit Kauf-Knopf+Tonart, keine Tippflächen <44, kein Querscrollen, 0 Konsolenfehler). Ergebnis: _bau/originalnoten/test-ergebnis.txt, Bilder _bau/originalnoten/bilder/
+  Fixes: Rot-Markierung je Hand (gehalten bis neue Note), Antippen = nächste Zeile, Zoomstufen 0.55–1.25 (Start 0.75 hochkant / 0.95 breit).
+- Nächster: Prüfbilder ansehen, Feinschliff, SW-Test kurz

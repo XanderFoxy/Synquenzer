@@ -188,7 +188,7 @@ FALL = {
    "verweise": ["baum:display", "sicherheit:eine-hand"], "quellen": ["psrt-problems"]}
  ],
  "gemeinschaften": [
-  {"name": "PSR-Tutorial-Forum", "sprache": "en", "wofuer": "Arranger-Keyboards dieser Reihe, Erfahrungen mit Laufwerk, Display, Testmodus.", "quellen": ["psrt-forum", "psrt-problems"]},
+  {"name": "Forum für Arranger-Keyboards", "sprache": "en", "wofuer": "Arranger-Keyboards dieser Reihe, Erfahrungen mit Laufwerk, Display, Testmodus.", "quellen": ["psrt-forum", "psrt-problems"]},
   {"name": "Musiker-Forum zu Instrumenten des Herstellers", "sprache": "en", "wofuer": "Service-Handbuch für Mitglieder, Teilenummern, Reparaturberichte.", "quellen": ["ymf-forum", "ymf-sm"]},
   {"name": "Fan-Seite zu Flaggschiff-Arrangern", "sprache": "en", "wofuer": "Geschichte und Unterschiede der Modelle (Vorgänger, Nachfolger).", "quellen": ["fan-psr8000", "fan-psr7000"]},
   {"name": "mikrocontroller.net", "sprache": "de", "wofuer": "Deutschsprachige Hilfe zu LCDs, Ansteuerung, Messen.", "quellen": ["mc-forum", "mc-lcd-ersatz"]},

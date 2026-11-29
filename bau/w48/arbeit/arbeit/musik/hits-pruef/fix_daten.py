@@ -165,6 +165,53 @@ if s.get('original_album'):
     s['album_hinweis'] = 'Erschien als eigenständige Single; auf einem Album nur als Bonustitel der japanischen Ausgabe von „Hackney Diamonds“ (2023).'
     LOG.append('Living in a Ghost Town: Album-Stufe entfernt (nur jap. Bonustitel)')
 
+# 6) Kauf-Stufen: Sammlungen nicht als „Ursprüngliches Album“, kaputte Album-Namen, Remix ohne Urfassung
+s = finde(S67, 'Pretty Belinda', 'Chris Andrews')
+if s.get('original_album'):
+    s['original_album'] = None
+    for k in s['kaufen']:
+        if 'Heart%20to%20Heart' in k['link']:
+            k['art'] = 'compilation'
+            k['hinweis'] = '„Heart to Heart – All the Hits and More“ ist eine Hit-Sammlung des Interpreten – nur als letzter Ausweg.'
+        elif k['art'] == 'original':
+            k['hinweis'] = k['hinweis'].replace('Liegt die Original-Single digital nicht vor, ist das Album der nächste Original-Weg.', 'Ein reguläres Album mit dem Lied ist hier nicht belegt.')
+    LOG.append('Pretty Belinda: Hit-Sammlung von Stufe 2 auf Stufe 3')
+for f, t, a, alb_alt in [(A, 'Jumpin’ Jack Flash', 'The Rolling Stones', 'Through the Past, Darkly (Big Hits Vol. 2)'),
+                         (A, 'Wig-Wam Bam', 'The Sweet', 'The Sweet’s Biggest Hits')]:
+    s = finde(f, t, a)
+    if s.get('original_album') and s['original_album'].get('titel') == alb_alt:
+        s['original_album'] = None
+        for k in s['kaufen']:
+            if k['art'] == 'naechstes_original':
+                k['art'] = 'compilation'
+                k['hinweis'] = '„%s“ ist eine Hit-Sammlung der Band – nur als letzter Ausweg.' % alb_alt
+        LOG.append('%s: Hit-Sammlung nicht mehr als Ursprüngliches Album' % t)
+
+s = finde(Z, 'Faded', 'Alan Walker')
+if (s.get('original_album') or {}).get('titel') == 'NCS: Uplifting':
+    s['original_album'] = {'titel': 'Different World', 'jahr': 2018, 'typ': 'studio'}
+    for k in s['kaufen']:
+        if 'NCS' in k['link']:
+            k['link'] = 'https://music.apple.com/de/search?term=Alan%20Walker%20Different%20World'
+            k['hinweis'] = 'Album „Different World“ (2018), auf dem das Lied später erschien: nächster Original-Weg, falls die Single digital fehlt. („NCS: Uplifting“ ist eine Label-Sammlung mit der Vorstufe „Fade“.)'
+    LOG.append('Faded: Label-Sammlung NCS durch Album Different World (2018) ersetzt')
+
+s = finde(Z, 'I Like', 'Keri Hilson')
+if (s.get('original_album') or {}).get('titel', '').startswith('Zweiohrküken'):
+    s['original_album'] = {'titel': 'In a Perfect World…', 'jahr': 2009}
+    for k in s['kaufen']:
+        if 'Zweiohrk' in k['link']:
+            k['link'] = 'https://music.apple.com/de/search?term=Keri%20Hilson%20In%20a%20Perfect%20World'
+            k['hinweis'] = 'Neuauflage des Albums „In a Perfect World…“ (2009); zuerst lief das Lied im Film „Zweiohrküken“. Nächster Original-Weg, falls die Single digital fehlt.'
+    LOG.append('I Like: verstümmelten Album-Namen berichtigt')
+
+s = finde(Z, 'Cold Heart (Pnau Remix)', 'Elton John')
+if any(k['link'].endswith('term=Elton%20John%20Cold%20Heart') for k in s['kaufen']):
+    s['kaufen'] = [k for k in s['kaufen'] if not k['link'].endswith('term=Elton%20John%20Cold%20Heart')]
+    s['kaufen'][0]['hinweis'] = 'Hit-Fassung: „Cold Heart (Pnau Remix)“ – so erschien das Lied 2021 von Anfang an (eine Collage aus älteren Elton-John-Liedern); im Shop genau diese Fassung wählen.'
+    s['erstveroeffentlichung']['titel'] = 'Cold Heart (Pnau Remix)'
+    LOG.append('Cold Heart: erfundene „Urfassung“ entfernt')
+
 for f, d in DAT.items():
     with open(os.path.join(DATEN, f), 'w', encoding='utf-8') as fh:
         json.dump(d, fh, ensure_ascii=False, indent=1)

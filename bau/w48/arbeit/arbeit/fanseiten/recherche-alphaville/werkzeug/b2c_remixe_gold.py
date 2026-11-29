@@ -26,7 +26,7 @@ r('Romeos (Extended Mix)', 1989, 'Maxi-Single; The Breathtaking Blue (2021, CD 2
 r('Romeos (Tribal Mix / Balcony Mix / Teknopella)', 1989, 'US-Single', None, BBA, S80)
 r('Summer Rain (Extended Version)', 1989, 'Maxi-Single', None, BBA, S80)
 r('Mysteries of Love (Remix)', 1990, 'Maxi-Single', None, BBA, S80)
-r('Big in Japan (Torsten Fenslau Remix)', 1992, 'So80s presents Alphaville (2014)', 'Torsten Fenslau', S80, hinweis='Jahr aus dem Umfeld „Big in Japan 1992 A.D.“ abgeleitet – nicht ausdrücklich belegt.')
+r('Big in Japan (Torsten Fenslau Remix)', None, 'So80s presents Alphaville (2014)', 'Torsten Fenslau', S80, hinweis='Erscheinungsjahr nicht belegt.')
 r('Fools (Seven Seals / Faithful and True / Twelve Inch / Twelve Inch Berlin / Bruce Mix / Revenge Big Club Mix)', 1994, 'Singles; Prostitute (2023, CD 2)', None, PRA)
 r('The Impossible Dream (Projection Mix)', 1994, 'Single; Prostitute (2023, CD 2)', None, PRA)
 r('Faith (Portobello Remix)', 1994, 'Prostitute (2023, CD 2)', None, PRA)
