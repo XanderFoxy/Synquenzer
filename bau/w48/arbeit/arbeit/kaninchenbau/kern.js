@@ -3,9 +3,15 @@ import * as speicher from './speicher.js';
 import { lage } from './auswertung.js';
 import { LERN_THEMA } from './wesen.js';
 
-export const VERSION = '0.2.1';
+export const VERSION = '0.2.2';
 const geladen = speicher.laden();
-export const K = { Z: geladen.z, quelle: geladen.quelle, ver: 0 };
+export const K = { Z: geladen.z, quelle: geladen.quelle, ver: 0, nr: 0, seit: 0 };
+// 0.2.2: Nach einer Antwort schaltet die Frage von selbst weiter (kein „Weiter“-Knopf mehr nötig).
+// WEITER_MS: so lange bleibt die Auswahl sichtbar. Lernen-Fragen (richtig/falsch) etwas länger, damit man die Lösung sieht.
+export const WEITER_MS = 420, WEITER_RICHTIG = 700, WEITER_DANEBEN = 1300;
+// Doppeltipp-Schutz: Ein Tipp in den ersten Millisekunden nach dem Zeichnen einer neuen Seite gehört noch zum vorigen
+// Tipp (zweiter Finger, doppelt getippt) und darf die neue Frage nicht beantworten oder überspringen.
+export const frisch = () => performance.now() - K.seit < 300;
 export const SEITEN = {};
 export const TATEN = {};
 
@@ -36,6 +42,7 @@ export const IC = {
   raus: S('<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
   // ↶ (Pfeil im Bogen gegen den Uhrzeigersinn)
   zurueck: S('<path d="M8.5 5.5L4 10l4.5 4.5"/><path d="M4 10h10a6 6 0 0 1 0 12h-3"/>', ' stroke-width="2.2"'),
+  haken: S('<path d="M5 12.5l4.5 4.5L19 7.5"/>', ' stroke-width="2.6"'),
   stift: S('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
   weiter: S('<path d="M5 12h13"/><path d="M13 6l6 6-6 6"/>', ' stroke-width="2.2"'),
   sichern: S('<path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/>'),

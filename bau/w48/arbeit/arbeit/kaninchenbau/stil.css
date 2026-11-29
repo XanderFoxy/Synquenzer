@@ -170,7 +170,7 @@ p{margin:.45rem 0}ul,ol{padding-left:1.3rem;margin:.45rem 0}li{margin:.3rem 0}
 .paar{flex:0 0 auto;height:min(19rem,46vh);min-height:10rem;display:grid;grid-template-columns:1fr 1fr;gap:.7rem;position:relative;margin-top:.3rem}
 .wahl{position:relative;display:flex;align-items:center;justify-content:center;min-height:0;padding:1rem .8rem;border:0;border-radius:1.4rem;cursor:pointer;
   color:#fff;font-size:1.08rem;font-weight:700;line-height:1.3;text-align:center;box-shadow:var(--schatten-gross);-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word;
-  transition:transform .18s ease,opacity .18s ease,box-shadow .18s ease;touch-action:manipulation;-webkit-user-select:none;user-select:none;overflow:hidden}
+  transition:transform .18s ease,opacity .18s ease;touch-action:manipulation;-webkit-user-select:none;user-select:none;overflow:hidden}
 .wahl.links{background:linear-gradient(160deg,var(--w-l1),var(--w-l2));padding-right:1.6rem}
 .wahl.rechts{background:linear-gradient(160deg,var(--w-r1),var(--w-r2));padding-left:1.6rem}
 .wahl::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.26),transparent 55%);pointer-events:none}
@@ -461,3 +461,49 @@ p{margin:.45rem 0}ul,ol{padding-left:1.3rem;margin:.45rem 0}li{margin:.3rem 0}
   .held-bau h2,.held-bau>p{padding-right:6rem}
   .platte{grid-template-columns:repeat(auto-fill,minmax(1.25rem,1fr))}
 }
+
+/* ===================== 0.2.2: Antwort tippen → kurz zeigen → von selbst weiter ===================== */
+/* Nur transform/opacity. Steht am Ende, damit es die Einblend-Animation (.rein …, fill both) sicher ablöst. */
+.knopf,.chip,a{touch-action:manipulation}
+.spiel .wahl.gewaehlt{animation:gewaehlt .34s cubic-bezier(.3,1.5,.5,1) both}
+.spiel .wahl.weg{animation:weg .3s ease-out both}
+.spiel .wahl.richtig-war{animation:richtig-war .5s ease-out both}
+.spiel .wahl.gewaehlt.daneben{animation:daneben .42s ease-in-out both}
+.wahl.gewaehlt.daneben{box-shadow:0 0 0 4px var(--hg),0 0 0 7px var(--hopp),var(--schatten-gross)}
+@keyframes gewaehlt{0%{transform:scale(.97)}55%{transform:scale(1.06)}100%{transform:scale(1.03)}}
+@keyframes weg{from{opacity:1;transform:none}to{opacity:.32;transform:scale(.95)}}
+@keyframes richtig-war{0%{transform:none}50%{transform:scale(1.06)}100%{transform:scale(1.03)}}
+@keyframes daneben{0%{transform:none;opacity:1}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}100%{transform:none;opacity:.6}}
+.marke-ok{position:absolute;top:.55rem;right:.55rem;z-index:2;width:2.1rem;height:2.1rem;border-radius:50%;background:#fff;color:#15803d;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 8px rgba(0,0,0,.25);animation:marke .32s cubic-bezier(.3,1.6,.5,1) .05s both}
+.wahl.links .marke-ok{right:auto;left:.55rem}
+.marke-ok .sym{width:1.3rem;height:1.3rem}
+@keyframes marke{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@keyframes aus{to{opacity:0}}
+.lern-hinweis{margin:.15rem 0 0}
+.lern-hinweis:empty{display:none}
+.lern-hinweis.jetzt-ok,.lern-hinweis.jetzt-daneben{font-weight:800;font-size:1.08rem;line-height:1.3;animation:rein .22s ease-out both}
+.lern-hinweis.jetzt-ok{color:var(--ok)}
+.lern-hinweis.jetzt-daneben{color:var(--hopp)}
+/* Rückblick auf die vorige Frage (klein unter der nächsten): richtig/daneben + „Gut zu wissen“ */
+.vorher-rueck{border-radius:1rem;padding:.6rem .85rem;background:var(--ok-hg);font-size:.9rem;line-height:1.4;animation:rein .3s ease-out .12s both}
+.vorher-rueck.daneben{background:var(--hopp-hg)}
+.vorher-rueck p{margin:0}
+.vorher-rueck .vr-kopf{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem .35rem;color:var(--ok);margin-bottom:.15rem}
+.vorher-rueck.daneben .vr-kopf{color:var(--hopp)}
+.vorher-rueck .vr-kopf .sym{width:1.05rem;height:1.05rem;flex:none}
+.vorher-rueck .vr-kopf span,.vorher-rueck .vr-kopf span b{color:var(--text)}
+.vorher-rueck.aus{animation:aus .18s ease-in both}
+@media (orientation:landscape) and (max-height:540px){
+  .vorher-rueck{padding:.4rem .7rem;font-size:.84rem}
+  .lern-hinweis{font-size:.86rem}
+}
+/* Ergebnis einer Stufe: die drei Fragen mit Lösung */
+.loesungen{list-style:none;padding:0;margin:.3rem 0 0;display:grid;gap:.75rem}
+.loesungen li{display:flex;gap:.6rem;align-items:flex-start}
+.loesungen .lz{flex:none;width:1.8rem;height:1.8rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--ok-hg);color:var(--ok);margin-top:.05rem}
+.loesungen li.nein .lz{background:var(--hopp-hg);color:var(--hopp)}
+.loesungen .lz .sym{width:1.1rem;height:1.1rem}
+.loesungen .lt{display:flex;flex-direction:column;gap:.12rem;min-width:0;line-height:1.35}
+.loesungen .lt b{font-size:.95rem}
+.loesungen .lt small{color:var(--leise);font-size:.86rem}

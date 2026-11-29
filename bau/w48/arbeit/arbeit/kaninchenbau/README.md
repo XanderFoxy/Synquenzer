@@ -7,6 +7,10 @@ Antwort, Kontrollfrage bei gemischten Antworten). Jede Antwort lässt sich sofor
 zeigt eine Karte mit Verbindungen, einen kurzen Kern und Ideen für die Zukunft – regelbasiert, lokal, ohne KI.
 Dazu der Lernen-Teil aus 0.1 (Gänge, Stufen, Möhren, Baum, Quellen). Keine Diagnose, kein wissenschaftlicher Test.
 
+0.2.2: Jede Frage schaltet nach dem Tipp von selbst weiter – in den Runden, bei den Startfragen und in den Lern-Stufen
+(dort kurz richtig/falsch an den Knöpfen, „Gut zu wissen“ klein unter der nächsten Frage, alle drei Lösungen im Ergebnis).
+Doppeltipp-Schutz: ein zweiter Tipp direkt nach dem Weiterschalten beantwortet oder überspringt die neue Frage nicht.
+
 Alles bleibt auf dem Gerät: `localStorage` (`kaninchenbau.v2`) + Sicherheitskopie in IndexedDB (`kaninchenbau`). Daten aus 0.1
 (`kaninchenbau.v1`) werden beim ersten Start übernommen. Sicherung als Datei (JSON mit lesbarer Auswertung) und Laden.
 

@@ -1,8 +1,8 @@
-// Kaninchenbau 0.2 – Start: Seiten zeigen, Tipps verteilen, hell/dunkel, offline. Alles bleibt auf dem Gerät (speicher.js).
+// Kaninchenbau 0.2.2 – Start: Seiten zeigen, Tipps verteilen, hell/dunkel, offline. Alles bleibt auf dem Gerät (speicher.js).
 // Teile: seiten.js („Dein Wesen“: Runden, Antworten, Karte), lernen.js (Lernen-Teil aus 0.1), auswertung.js (Rechnung), wesen.js (Fragen).
 import { VERSION, K, SEITEN, TATEN, $, IC, meldung, konfetti, sichern, lg } from './kern.js';
 import * as speicher from './speicher.js';
-import { moehrenJetzt, meine, nachZeigen } from './lernen.js';
+import { moehrenJetzt, meine } from './lernen.js';
 import { vorRoute } from './seiten.js';
 import { prozent } from './auswertung.js';
 
@@ -12,6 +12,7 @@ const scrollJe = new Map();
 function zeige() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'start';
   const [name, ...arg] = h.split('/');
+  K.nr++;                                 // Zähler: Taten mit Verzögerung (Weiterschalten) prüfen, ob inzwischen neu gezeichnet wurde
   vorRoute(name);
   const v = (SEITEN[name] || SEITEN.start)(...arg);
   if (v.umleiten) { location.replace('#' + v.umleiten); return; }
@@ -28,12 +29,12 @@ function zeige() {
   if (gleich && v.halten) main.scrollTop = scrollJe.get(h) || 0; else main.scrollTop = 0;
   if (!gleich) main.focus({ preventScroll: true });
   if (v.fokus) $(v.fokus, main)?.focus({ preventScroll: true });
-  K.letzteRoute = h; K.sperre = false;
+  K.letzteRoute = h; K.sperre = false; K.seit = performance.now();
   v.nach?.();
-  nachZeigen(main);
   if (v.konfetti) konfetti();
 }
 K.zeige = zeige;
+K.kopf = (bereich) => kopfZahl(bereich);
 // Oben rechts: im Lernen-Teil die Möhren, sonst wie viel schon ausgewertet ist
 function kopfZahl(bereich) {
   const el = $('#moehren');

@@ -2,7 +2,7 @@
 import { BEREICHE, BEREICH, MERKMALE, MERKMAL, FRAGEN, FRAGE, THEMEN } from './wesen.js';
 import * as A from './auswertung.js';
 import * as speicher from './speicher.js';
-import { VERSION, K, SEITEN, TATEN, sichern, $, esc, IC, balken, streifen, meldung, konfetti, datei, kopieren, zeitText, extraVonLernen, lg } from './kern.js';
+import { VERSION, K, SEITEN, TATEN, sichern, $, esc, IC, balken, streifen, meldung, konfetti, datei, kopieren, zeitText, extraVonLernen, lg, frisch, WEITER_MS } from './kern.js';
 import { moehren, stand, meine, titelVon } from './lernen.js';
 
 const W = () => K.Z.wesen;
@@ -374,24 +374,27 @@ Object.assign(TATEN, {
     if (!(r && !r.fertig && (r.bereich || null) === bereich)) rundeNeu(bereich);
     location.hash = '#runde'; if (zurBereich() === 'runde') K.zeige();
   },
+  // Ein Tipp = Antwort: kurz die Auswahl zeigen, dann von selbst zur nächsten offenen Frage (nach der letzten: Runden-Ende).
+  // frisch(): ein Doppeltipp beantwortet oder überspringt nicht gleich die nächste Frage mit.
   'w-antwort'(b) {
-    const r = W().runde; if (K.sperre || !r) return;
+    const r = W().runde; if (K.sperre || frisch() || !r) return;
     const id = b.dataset.id, w = Number(b.dataset.a); if (r.ids[r.i] !== id) return;
     K.sperre = true;
     setze(id, w);
     for (const x of document.querySelectorAll('.runde .wahl')) { x.disabled = true; x.classList.toggle('gewaehlt', x === b); x.classList.toggle('weg', x !== b); }
     r.i = ersteOffene(r); if (r.i >= r.ids.length && erledigt(r) >= r.n) { r.fertig = true; frischEnde = true; } sichern();
-    setTimeout(() => { if (r.fertig) location.hash = '#ende'; else K.zeige(); }, 230);
+    const nr = K.nr;
+    setTimeout(() => { if (K.nr !== nr) return; if (r.fertig) location.hash = '#ende'; else K.zeige(); }, WEITER_MS);
   },
   'w-skip'() {
-    const r = W().runde; if (K.sperre || !r) return; const id = r.ids[r.i]; if (!id) return;
+    const r = W().runde; if (K.sperre || frisch() || !r) return; const id = r.ids[r.i]; if (!id) return;
     K.sperre = true; setze(id, -1);
     r.i = ersteOffene(r); if (r.i >= r.ids.length && erledigt(r) >= r.n) { r.fertig = true; frischEnde = true; } sichern();
     if (r.fertig) location.hash = '#ende'; else K.zeige();
   },
-  'w-weiter'() { const r = W().runde; if (!r) return; r.i = Math.min(r.ids.length, r.i + 1); if (r.i >= r.ids.length && erledigt(r) >= r.n) { r.fertig = true; sichern(); location.hash = '#ende'; return; } sichern(); K.zeige(); },
+  'w-weiter'() { const r = W().runde; if (K.sperre || frisch() || !r) return; r.i = Math.min(r.ids.length, r.i + 1); if (r.i >= r.ids.length && erledigt(r) >= r.n) { r.fertig = true; sichern(); location.hash = '#ende'; return; } sichern(); K.zeige(); },
   'w-zurueck'() {
-    const r = W().runde; if (!r) return;
+    const r = W().runde; if (K.sperre || frisch() || !r) return;
     if (r.fertig) { r.fertig = false; r.i = Math.max(0, r.ids.length - 1); sichern(); location.hash = '#runde'; return; }
     if (r.i > 0) { r.i--; sichern(); K.zeige(); }
   },

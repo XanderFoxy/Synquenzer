@@ -34,6 +34,16 @@ html_ver = dict(re.findall(r"\{ id: '([\w-]+)'[^\n]*?ver: '([^']*)'", html))
 for i in set(html_ids):
     if html_ids.count(i) > 1:
         fehler.append(f'index.html: id {i} steht mehrfach in APPS')
+# Gruppe je App (Abschnitt und Chip auf der Startseite): gruppe: '…' in derselben Zeile wie id
+gm = re.search(r'const GRUPPEN = \{([^}]*)\}', html)
+gruppen_namen = set(re.findall(r"(\w+): '", gm.group(1))) if gm else set()
+html_gruppe = dict(re.findall(r"\{ id: '([\w-]+)'[^\n]*?gruppe: '([^']*)'", html))
+for i in html_ids:
+    g = html_gruppe.get(i)
+    if not g:
+        hinweise.append(f'{i}: ohne gruppe in APPS – steht unter „Weitere“')
+    elif gruppen_namen and g not in gruppen_namen:
+        hinweise.append(f'{i}: gruppe \'{g}\' gibt es nicht (bekannt: {", ".join(sorted(gruppen_namen))}) – steht unter „Weitere“')
 
 haupt = apps.get('haupt', []) if isinstance(apps, dict) else []
 werkzeuge = apps.get('werkzeuge', []) if isinstance(apps, dict) else []
@@ -49,7 +59,7 @@ for a in haupt:
         if not isinstance(a.get(feld, []), list):
             fehler.append(f'apps.json {i}: {feld} muss eine Liste sein')
 for i in html_ids:
-    if i not in haupt_ids:
+    if i not in haupt_ids and i not in {w.get('id') for w in werkzeuge}:
         hinweise.append(f'{i}: steht in APPS, aber nicht in apps.json (keine Texte)')
 
 bekannt = set(haupt_ids) | {w.get('id') for w in werkzeuge}

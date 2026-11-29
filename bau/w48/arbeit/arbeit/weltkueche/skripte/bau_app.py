@@ -16,7 +16,7 @@ import re
 import sys
 import unicodedata
 
-FASSUNG = 4
+FASSUNG = 5
 STAND = '28.11.2026'
 
 WURZEL = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
