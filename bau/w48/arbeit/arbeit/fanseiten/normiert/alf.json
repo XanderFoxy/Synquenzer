@@ -1,0 +1,2388 @@
+{
+ "format": "fanseite-1",
+ "id": "alf",
+ "titel": "ALF",
+ "untertitel": "Das Fan-Lexikon vom Planeten Melmac",
+ "stand": "Nov 2026",
+ "hinweis": "Recherche für ein Fan-Lexikon im selben Aufbau wie Garfield. Eigene Texte; jede Angabe verweist über 'quellen' auf Kürzel in der Liste 'quellen'. Unbelegtes wurde weggelassen oder ausdrücklich als unsicher markiert.",
+ "bereiche": [
+  {
+   "id": "steckbrief",
+   "titel": "Steckbrief",
+   "kurz": "Wer ist ALF?",
+   "symbol": "ausweis",
+   "bloecke": [
+    {
+     "typ": "fakten",
+     "id": "steckbrief-1",
+     "stil": "ausweis",
+     "zeilen": [
+      {
+       "k": "Titel",
+       "v": "ALF (in Deutschland meist „Alf“)"
+      },
+      {
+       "k": "Bedeutung",
+       "v": "Alien Life Form – „Außerirdische Lebensform“; Willie Tanner gibt dem Gestrandeten den Spitznamen in der ersten Folge."
+      },
+      {
+       "k": "Echter Name",
+       "v": "Gordon Shumway"
+      },
+      {
+       "k": "Heimat",
+       "v": "Planet Melmac (explodiert)"
+      },
+      {
+       "k": "Geburtstag",
+       "v": "28. Oktober 1756"
+      },
+      {
+       "k": "Größe",
+       "v": "rund 95 cm (eigene Angabe der Figur)"
+      },
+      {
+       "k": "Lieblingsessen",
+       "v": "Katzen – auf Melmac angeblich eine Delikatesse; gegessen wird in der Serie aber nie eine"
+      }
+     ],
+     "q": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "typ": "fakten",
+     "id": "steckbrief-2",
+     "titel": "Die Serie",
+     "zeilen": [
+      {
+       "k": "Genre",
+       "v": "Science-Fiction-Sitcom"
+      },
+      {
+       "k": "Land",
+       "v": "USA"
+      },
+      {
+       "k": "USA",
+       "v": "NBC, 22. September 1986 bis 24. März 1990"
+      },
+      {
+       "k": "Deutschland",
+       "v": "ZDF, ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988 mit „Hallo, da bin ich“) bis Frühjahr 1991, insgesamt 100 Folgen"
+      },
+      {
+       "k": "Staffeln",
+       "v": "4"
+      },
+      {
+       "k": "Folgen",
+       "v": "97 Folgen in der Erstausstrahlung (25/24/24/24), darunter drei Einstünder; geteilt ergibt das 100 Folgen. Die deutsche Wikipedia zählt 102."
+      },
+      {
+       "k": "Beste Quote",
+       "v": "Staffel 2: Platz 10 der US-Jahreswertung"
+      },
+      {
+       "k": "Gedreht",
+       "v": "im Studio in Culver City, Kalifornien – fast nur Innenszenen, ohne Studiopublikum, Lacher vom Band"
+      },
+      {
+       "k": "Das Ende",
+       "v": "Cliffhanger: ALF wird beim Fluchtversuch von der Alien Task Force gefasst; die geplante 5. Staffel kam nie. Aufgelöst erst 1996 im Fernsehfilm „Project: ALF“."
+      }
+     ]
+    },
+    {
+     "typ": "fakten",
+     "id": "steckbrief-3",
+     "titel": "Dahinter",
+     "zeilen": [
+      {
+       "k": "Erfinder",
+       "v": "Paul Fusco und Tom Patchett"
+      },
+      {
+       "k": "Produktion",
+       "v": "Alien Productions (Fusco, Patchett, Bernie Brillstein); vertrieben u. a. über Lorimar-Telepictures bzw. Warner Bros. Television"
+      },
+      {
+       "k": "Originalstimme",
+       "v": "Paul Fusco (zugleich Hauptpuppenspieler)"
+      },
+      {
+       "k": "Deutsche Stimme",
+       "v": "Tommi Piper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zeitleiste",
+   "titel": "Zeitleiste",
+   "kurz": "1984 bis heute",
+   "symbol": "uhr",
+   "bloecke": [
+    {
+     "typ": "zeitleiste",
+     "id": "zeitleiste-27",
+     "karten": [
+      {
+       "id": "zeitleiste-1",
+       "titel": null,
+       "text": "Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.",
+       "jahr": "1984",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "zeitleiste-2",
+       "titel": null,
+       "text": "Manager Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Bei NBC-Chef Brandon Tartikoff niest die Puppe dem Manager auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“.",
+       "jahr": "vor 1986",
+       "q": [
+        3,
+        5,
+        6
+       ]
+      },
+      {
+       "id": "zeitleiste-3",
+       "titel": null,
+       "text": "Erstausstrahlung bei NBC mit der Folge „A.L.F.“.",
+       "jahr": "22.09.1986",
+       "q": [
+        1,
+        2
+       ]
+      },
+      {
+       "id": "zeitleiste-4",
+       "titel": null,
+       "text": "People's Choice Award als beliebteste neue Comedy; ALF-Fanartikel für über 250 Millionen US-Dollar werden verkauft, davon 85 Millionen mit Plüschpuppen von Coleco.",
+       "jahr": "1987",
+       "q": [
+        1,
+        3
+       ]
+      },
+      {
+       "id": "zeitleiste-5",
+       "titel": null,
+       "text": "Erstes Computerspiel „ALF: The First Adventure“; im Dezember Einladung zur Weihnachtsfeier ins Weiße Haus – Ronald Reagan nennt ALF seine Lieblingsserie.",
+       "jahr": "1987",
+       "q": [
+        7,
+        3
+       ]
+      },
+      {
+       "id": "zeitleiste-6",
+       "titel": null,
+       "text": "Start der Zeichentrickserie „ALF: The Animated Series“ (dt. „Alf – Erinnerungen an Melmac“), die auf Melmac vor der Explosion spielt.",
+       "jahr": "26.09.1987",
+       "q": [
+        8,
+        0
+       ]
+      },
+      {
+       "id": "zeitleiste-7",
+       "titel": null,
+       "text": "Deutschlandstart im ZDF mit „Hallo, da bin ich“ (laut PC Games; die deutsche Wikipedia nennt „Anfang 1988“).",
+       "jahr": "05.01.1988",
+       "q": [
+        4,
+        0
+       ]
+      },
+      {
+       "id": "zeitleiste-8",
+       "titel": null,
+       "text": "Marvel startet unter dem Label Star Comics ein ALF-Comicheft (bis etwa 1992: 50 Hefte und 3 Jahresbände). Kids' Choice Award als Lieblingsserie. Im September folgt die zweite Zeichentrickserie „ALF Tales“ (dt. „Alf im Märchenland“).",
+       "jahr": "1988",
+       "q": [
+        3,
+        1,
+        9
+       ]
+      },
+      {
+       "id": "zeitleiste-9",
+       "titel": null,
+       "text": "Konsolenspiel für das Sega Master System; Tommi Piper landet mit „Hallo Alf, hier ist Rhonda“ zwölf Wochen in den deutschen Charts; ALF selbst gewinnt den Kids' Choice Award als Lieblings-TV-Darsteller und moderiert die Macy's Thanksgiving Parade.",
+       "jahr": "1989",
+       "q": [
+        10,
+        11,
+        1,
+        3
+       ]
+      },
+      {
+       "id": "zeitleiste-10",
+       "titel": null,
+       "text": "Letzte Folge „Consider Me Gone“ (dt. „Die Entscheidung“). NBC hatte eine 5. Staffel mündlich zugesagt, zog dann aber zurück – der Cliffhanger wird zum ungewollten Serienende.",
+       "jahr": "24.03.1990",
+       "q": [
+        1,
+        0
+       ]
+      },
+      {
+       "id": "zeitleiste-11",
+       "titel": null,
+       "text": "Das ZDF zeigt die letzten der insgesamt 100 deutschen Folgen.",
+       "jahr": "Frühjahr 1991",
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "zeitleiste-12",
+       "titel": null,
+       "text": "Fernsehfilm „Project: ALF“ bei ABC (u. a. mit Martin Sheen) – ohne die Tanners. In Deutschland läuft er ab 9. Mai 1996 als „Alf – Der Film“ im Kino (392.957 Besucher).",
+       "jahr": "17.02.1996",
+       "q": [
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "id": "zeitleiste-13",
+       "titel": null,
+       "text": "ALF spielt in der Fahrt „Gremlins Invasion“ der Warner Bros. Movie World in Bottrop (heute Movie Park Germany) mit – deutsche Stimme: Tommi Piper.",
+       "jahr": "1996–2004",
+       "q": [
+        0,
+        3
+       ]
+      },
+      {
+       "id": "zeitleiste-14",
+       "titel": null,
+       "text": "TV-Premiere des Films in Deutschland bei RTL: 3,19 Millionen Zuschauer.",
+       "jahr": "21.06.1998",
+       "q": [
+        13
+       ]
+      },
+      {
+       "id": "zeitleiste-15",
+       "titel": null,
+       "text": "„ALF's Hit Talk Show“ beim US-Kabelsender TV Land mit Ed McMahon als Sidekick (7 Folgen). In den USA erscheinen DVDs – aber nur in gekürzten Wiederholungsfassungen, was Fans verärgert.",
+       "jahr": "2004",
+       "q": [
+        15,
+        1
+       ]
+      },
+      {
+       "id": "zeitleiste-16",
+       "titel": null,
+       "text": "Warner Home Video bringt in Deutschland alle vier Staffeln auf DVD – ungekürzt nach den US-Originalbändern.",
+       "jahr": "2009–2010",
+       "q": [
+        0,
+        1
+       ]
+      },
+      {
+       "id": "zeitleiste-17",
+       "titel": null,
+       "text": "Sony Pictures Animation sichert sich die Rechte für einen Kinofilm (ALF als Computerfigur in echter Umgebung). Seitdem nichts Neues. Im selben Jahr wird das echte Vorbild des Tanner-Hauses in Brentwood abgerissen.",
+       "jahr": "2012",
+       "q": [
+        1,
+        16,
+        0
+       ]
+      },
+      {
+       "id": "zeitleiste-18",
+       "titel": null,
+       "text": "Warner Bros. kündigt eine Neuauflage an – im November 2018 wieder abgesagt, weil sich kein Sender fand.",
+       "jahr": "08/2018",
+       "q": [
+        1,
+        17
+       ]
+      },
+      {
+       "id": "zeitleiste-19",
+       "titel": null,
+       "text": "Max Wright (Willie Tanner) stirbt mit 75 Jahren an Lymphdrüsenkrebs.",
+       "jahr": "26.06.2019",
+       "q": [
+        18,
+        19
+       ]
+      },
+      {
+       "id": "zeitleiste-20",
+       "titel": null,
+       "text": "Shout! Factory übernimmt die Vertriebsrechte und will neue ALF-Inhalte entwickeln.",
+       "jahr": "02/2022",
+       "q": [
+        1,
+        20
+       ]
+      },
+      {
+       "id": "zeitleiste-21",
+       "titel": null,
+       "text": "Ryan Reynolds' Sender Maximum Effort zeigt neue Kurzclips und Werbespots mit ALF rund um einen ALF-Marathon – kein echtes Comeback der Serie.",
+       "jahr": "07/2023",
+       "q": [
+        1,
+        21,
+        22
+       ]
+      },
+      {
+       "id": "zeitleiste-22",
+       "titel": null,
+       "text": "US-Box „ALF: The Complete Series (Deluxe Edition)“: Serie, beide Zeichentrickserien und der Film, restauriert.",
+       "jahr": "17.10.2023",
+       "q": [
+        1,
+        12
+       ]
+      },
+      {
+       "id": "zeitleiste-23",
+       "titel": null,
+       "text": "Die Serie läuft für etwa zwei Jahre als Dauer-Livestream auf YouTube und Twitch. Außerdem startet der Fan-Podcast „ALFsplaining“.",
+       "jahr": "03/2024",
+       "q": [
+        0,
+        3
+       ]
+      },
+      {
+       "id": "zeitleiste-24",
+       "titel": null,
+       "text": "Benji Gregory (Brian Tanner) stirbt mit 46 Jahren.",
+       "jahr": "13.06.2024",
+       "q": [
+        23,
+        24
+       ]
+      },
+      {
+       "id": "zeitleiste-25",
+       "titel": null,
+       "text": "Anne Schedeen (Kate Tanner) stirbt mit 77 Jahren.",
+       "jahr": "14.06.2026",
+       "q": [
+        25,
+        26,
+        27
+       ]
+      },
+      {
+       "id": "zeitleiste-26",
+       "titel": null,
+       "text": "40 Jahre ALF – US-Medien erinnern an den Serienstart. Ein neues Projekt wurde dazu nicht angekündigt (Stand Recherche).",
+       "jahr": "22.09.2026",
+       "q": [
+        28,
+        29
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "macher",
+   "titel": "Macher & Puppenspiel",
+   "kurz": "Wer steckt in ALF?",
+   "symbol": "hand",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "macher-8",
+     "titel": "Die Macher",
+     "karten": [
+      {
+       "id": "macher-1",
+       "titel": "Paul Fusco",
+       "text": "Geboren am 29. Januar 1953 in New Haven (Connecticut). Vor ALF produzierte er Puppen-Specials für den Sender Showtime. Mit Tom Patchett und Bernie Brillstein gründete er Alien Productions. Fusco hütete das Geheimnis der Figur eisern: Am Set durfte ALF nie als Puppe bezeichnet werden. Seine erste ALF-Stimme lehnte sich an den Muppet-Hund Rowlf an, strapazierte aber die Stimmbänder – daraus wurde die hellere Stimme, die man kennt. Später entwickelte er u. a. die Puppen-Zeichentrick-Mischung „Space Cats“ (NBC, 13 Folgen) und schrieb am Film „Project: ALF“ mit. Bis heute spielt er ALF bei Gastauftritten selbst; seine Frau Linda, schon bei der Serie technische Beraterin, führt dabei oft die linke Hand.",
+       "unter": "Miterfinder, Hauptpuppenspieler und Originalstimme von ALF; außerdem Autor, Produzent und Regisseur",
+       "q": [
+        14,
+        3,
+        0
+       ]
+      },
+      {
+       "id": "macher-2",
+       "titel": "Tom Patchett",
+       "text": "Patchett schrieb vorher für „The Bob Newhart Show“ und „The Carol Burnett Show“ und war Co-Autor der Kinofilme „Die große Muppet-Sause“ und „Die Muppets erobern Manhattan“. Mit Jay Tarses erfand er die Sitcom „Buffalo Bill“ – in der schon Max Wright mitspielte. 1988 gründete er die Firma Patchett Kaufman Entertainment, 1994 die Kunstgalerie Track 16. Den Film „Project: ALF“ schrieb er mit.",
+       "unter": "Miterfinder, Autor, Regisseur, Produzent",
+       "q": [
+        30,
+        18
+       ]
+      },
+      {
+       "id": "macher-3",
+       "titel": "Bernie Brillstein",
+       "text": "Der Hollywood-Manager vertrat Jim Henson und auch Paul Fusco. Er produzierte die Zeichentrickserie mit. Er starb am 7. August 2008.",
+       "unter": "Manager und Mitproduzent",
+       "q": [
+        5,
+        3
+       ]
+      },
+      {
+       "id": "macher-4",
+       "titel": "Puppenspiel-Team",
+       "text": "Fusco steckte eine Hand in den Kopf (Mund) und führte mit der anderen ALFs rechten Arm. Lisa Buckley (später bei der „Sesamstraße“) führte unter der Bühne den linken Arm, Bob Fappiano bewegte Augen, Ohren und Mimik per Funksteuerung. Fusco trug ein Kopfmikrofon. Für Proben gab es eine grobe Ersatzpuppe mit dem Spitznamen „RALF“ (Rehearsal Alien Life Form), damit die echte Puppe geschont wurde. Wer die Puppe gebaut hat, ist in den geprüften Quellen nicht belegt.",
+       "unter": "Wie ALF lebendig wurde",
+       "q": [
+        1,
+        3
+       ]
+      },
+      {
+       "id": "macher-5",
+       "titel": "Mihaly „Michu“ Meszaros",
+       "text": "Geboren am 1. Oktober 1939 nahe Budapest, gestorben am 12. Juni 2016. Mit 84 cm galt er beim Zirkus Ringling Bros. als „kleinster Mann der Welt“; 1980 setzte er sich in die USA ab, 1990 wurde er US-Bürger. Die Stadt Hawthorne benannte ihre kürzeste Straße „Michu Lane“. Wenn ALF in der ersten Staffel läuft oder rennt, steckt Meszaros im Kostüm. Weil es darin unter den Scheinwerfern sehr heiß wurde und der Aufwand teuer war, verzichtete man danach fast ganz darauf. Seit April 2024 ruht er im Valhalla Memorial Park.",
+       "unter": "ALF im Ganzkörperkostüm (Staffel 1, ohne Nennung im Abspann)",
+       "q": [
+        31,
+        1,
+        0
+       ]
+      },
+      {
+       "id": "macher-6",
+       "titel": "Al Jean und Mike Reiss",
+       "text": "Das Autoren-Duo schrieb Drehbücher für ALF, bevor es zu den ersten Autoren der „Simpsons“ gehörte. 2025 erzählten beide im Fan-Podcast „ALFsplaining“ davon.",
+       "unter": "Autoren einzelner Folgen",
+       "q": [
+        32,
+        33
+       ]
+      },
+      {
+       "id": "macher-7",
+       "titel": "Siegfried Rabe",
+       "text": "Rabe übersetzte die Dialoge und tauschte in Deutschland unbekannte Namen gegen hiesige aus – teils sehr frei (siehe Bereich Deutschland). Er schrieb auch das Buch „Alles über Alf“ (1988).",
+       "unter": "Deutsche Dialogbücher",
+       "q": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "macher-9",
+     "titel": "Stimmung am Set – ehrlich erzählt",
+     "text": "Hinter dem Spaß war der Dreh mühsam: Die Kulisse stand gut einen Meter hoch auf einem Podest voller Falltüren, damit Fusco von unten überall auftauchen konnte – offene Löcher waren für die Schauspieler gefährlich. Weil ständig wiederholt werden musste, gab es kein Studiopublikum; die Lacher kamen vom Band. 2000 erzählten die vier Hauptdarsteller dem Magazin People von großer Anspannung. Max Wright soll nach der letzten Aufnahme ohne Abschied gegangen sein. Fusco sah es 2012 anders: Es sei eben aufwendig gewesen, aber so viel Spannung, wie man glaube, habe es nicht gegeben.",
+     "ton": "frage",
+     "q": [
+      1,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "besetzung",
+   "titel": "Darsteller",
+   "kurz": "Die Tanners, die Ochmoneks & Co.",
+   "symbol": "figuren",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "besetzung-14",
+     "intro": "Und was wurde aus ihnen?",
+     "karten": [
+      {
+       "id": "besetzung-1",
+       "titel": "Max Wright",
+       "text": "Wright empfand die Arbeit mit der Puppe als zermürbend und war froh, als die Serie endete. Später sah er es milder: ALF habe vielen Menschen Freude gebracht. Danach spielte er u. a. Terry, den Chef des Central Perk in „Friends“, wirkte in „The Stand“ (1994) mit und war 1998 am Broadway für „Ivanov“ für den Tony nominiert. 1995 erkrankte er an Lymphdrüsenkrebs, der lange zurückgedrängt war; 2019 starb er mit 75 Jahren.",
+       "unter": "Willie Tanner, Familienvater und Sozialarbeiter",
+       "chips": [
+        {
+         "t": "2. August 1943 – 26. Juni 2019"
+        }
+       ],
+       "q": [
+        18,
+        1,
+        19
+       ],
+       "bilder": [
+        "max_wright_buffalo_bill_1983_nbc_press_p"
+       ]
+      },
+      {
+       "id": "besetzung-2",
+       "titel": "Anne Schedeen",
+       "text": "Schedeen beschrieb die Dreharbeiten offen als technischen Albtraum – eine halbstündige Folge habe 20 bis 25 Stunden Drehzeit gebraucht. Ihre echte Schwangerschaft wurde zur Geburt des Serienbabys Eric. Nach ALF spielte sie u. a. in „Heaven's Prisoners“ (1996) und wiederkehrend in „Judging Amy“ (2001). 2015 wurde sie Botschafterin einer bulgarischen Hilfsorganisation für benachteiligte Familien. Sie starb im Juni 2026 mit 77 Jahren; ihre Familie gab den Tod bekannt.",
+       "unter": "Kate Tanner, Mutter",
+       "chips": [
+        {
+         "t": "8. Januar 1949 – 14. Juni 2026"
+        }
+       ],
+       "q": [
+        25,
+        1,
+        26,
+        35
+       ],
+       "bilder": [
+        "anne_schedeen_2019_crop"
+       ]
+      },
+      {
+       "id": "besetzung-3",
+       "titel": "Andrea Elson",
+       "text": "Vorher bekannt aus „Whiz Kids“. Nach ALF hatte sie Gastrollen, etwa in „Eine schrecklich nette Familie“, „Verrückt nach dir“ und „Eine starke Familie“ (Step by Step). 1993 heiratete sie Scott Hopper, den Bühnenmanager von ALF; die beiden haben zwei Kinder. Laut Wikipedia führte sie (Stand 2016) ein Yoga-Studio. Über die Dreharbeiten sagte sie, noch ein Jahr länger hätte niemand durchgehalten.",
+       "unter": "Lynn Tanner, ältere Tochter",
+       "chips": [
+        {
+         "t": "geboren 6. März 1969"
+        }
+       ],
+       "q": [
+        36,
+        1
+       ]
+      },
+      {
+       "id": "besetzung-4",
+       "titel": "Benji Gregory",
+       "text": "Nach ALF sprach er noch eine Rolle im Zeichentrickfilm „Once Upon a Forest“ (1993) – das war seine letzte. 2003 ging er zur US-Marine (Wetterdienst, Flugzeugträger USS Carl Vinson) und wurde 2005 ehrenhaft aus gesundheitlichen Gründen entlassen. Er starb im Juni 2024 mit 46 Jahren in Arizona; die Gerichtsmedizin stufte den Tod als Unfall ein (große Hitze bei vorgeschädigter Leber).",
+       "unter": "Brian Tanner, Sohn",
+       "chips": [
+        {
+         "t": "26. Mai 1978 – 13. Juni 2024"
+        }
+       ],
+       "q": [
+        23,
+        24,
+        37
+       ]
+      },
+      {
+       "id": "besetzung-5",
+       "titel": "Liz Sheridan",
+       "text": "Direkt danach wurde sie als Jerrys Mutter Helen in „Seinfeld“ bekannt – sie war in allen neun Staffeln dabei. Sie schrieb ein Buch über ihre frühe Liebe zu James Dean. Sie starb 2022 mit 93 Jahren.",
+       "unter": "Raquel Ochmonek, neugierige Nachbarin",
+       "chips": [
+        {
+         "t": "10. April 1929 – 15. April 2022"
+        }
+       ],
+       "q": [
+        38
+       ]
+      },
+      {
+       "id": "besetzung-6",
+       "titel": "John LaMotta",
+       "text": "Neffe des Boxers Jake LaMotta. Er spielte in 40 Folgen mit und war danach in kleinen Rollen u. a. in „Emergency Room“ und „Frasier“ zu sehen. Rückblickend nannte er ALF 2010 seine schlechteste Arbeit. Er starb 2014 in Los Angeles.",
+       "unter": "Trevor Ochmonek, Nachbar",
+       "chips": [
+        {
+         "t": "8. Januar 1939 – 2014"
+        }
+       ],
+       "q": [
+        39
+       ]
+      },
+      {
+       "id": "besetzung-7",
+       "titel": "Josh Blake",
+       "text": "Bürgerlich Josh Buxbaum. Später Gastrollen u. a. in „Wunderbare Jahre“, „Hör mal, wer da hämmert“, „Full House“ und „Sabrina“.",
+       "unter": "Jake Ochmonek, Neffe der Nachbarn",
+       "chips": [
+        {
+         "t": "geboren 7. Januar 1975"
+        }
+       ],
+       "q": [
+        40
+       ],
+       "bilder": [
+        "josh_blake"
+       ]
+      },
+      {
+       "id": "besetzung-8",
+       "titel": "Anne Meara",
+       "text": "Komikerin aus dem Duo „Stiller and Meara“ mit ihrem Mann Jerry Stiller; Mutter von Ben Stiller. Sie schrieb später auch Theaterstücke.",
+       "unter": "Dorothy, Kates Mutter (ALFs Lieblingsfeindin)",
+       "chips": [
+        {
+         "t": "20. September 1929 – 23. Mai 2015"
+        }
+       ],
+       "q": [
+        41
+       ],
+       "bilder": [
+        "anne_meara_1975"
+       ]
+      },
+      {
+       "id": "besetzung-9",
+       "titel": "Paul Dooley",
+       "text": "Charakterdarsteller u. a. in „Sixteen Candles“ und den Filmen von Christopher Guest; in „Cars“ lieh er dem Jeep Sarge im Original die Stimme.",
+       "unter": "Whizzer, Dorothys zweiter Mann",
+       "chips": [
+        {
+         "t": "geboren 22. Februar 1928"
+        }
+       ],
+       "q": [
+        42
+       ],
+       "bilder": [
+        "paul_dooley"
+       ]
+      },
+      {
+       "id": "besetzung-10",
+       "titel": "Bill Daily",
+       "text": "Bekannt als Major Healey in „Bezaubernde Jeannie“ und aus der „Bob Newhart Show“.",
+       "unter": "Dr. Larry Dykstra, Psychiater",
+       "chips": [
+        {
+         "t": "30. August 1927 – 4. September 2018"
+        }
+       ],
+       "q": [
+        43,
+        0
+       ],
+       "bilder": [
+        "major_healy_bill_daily_5844956128"
+       ]
+      },
+      {
+       "id": "besetzung-11",
+       "titel": "Jim J. Bullock",
+       "text": "Vorher bekannt aus der Sitcom „Too Close for Comfort“.",
+       "unter": "Neal Tanner, Willies Bruder (Staffel 4)",
+       "chips": [
+        {
+         "t": "geboren 9. Februar 1955"
+        }
+       ],
+       "q": [
+        44,
+        1
+       ]
+      },
+      {
+       "id": "besetzung-12",
+       "titel": "Charles Nickerson",
+       "text": "Keine belegten Angaben gefunden.",
+       "unter": "Baby Eric Tanner",
+       "q": [
+        1
+       ]
+      },
+      {
+       "id": "besetzung-13",
+       "titel": "Andrea Covell",
+       "text": "Keine belegten Angaben gefunden.",
+       "unter": "Jody, ALFs blinde Freundin",
+       "q": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "folgen",
+   "titel": "Folgen & Staffeln",
+   "kurz": "4 Staffeln, besondere Folgen",
+   "symbol": "film",
+   "bloecke": [
+    {
+     "typ": "tabelle",
+     "id": "folgen-1",
+     "titel": "Die vier Staffeln",
+     "kopf": [
+      "Staffel",
+      "Folgen",
+      "Lief in den USA",
+      "US-Rang"
+     ],
+     "zeilen": [
+      [
+       "1",
+       "25",
+       "22.09.1986 – 11.05.1987",
+       "28"
+      ],
+      [
+       "2",
+       "24",
+       "21.09.1987 – 09.05.1988",
+       "10"
+      ],
+      [
+       "3",
+       "24",
+       "03.10.1988 – 08.05.1989",
+       "13"
+      ],
+      [
+       "4",
+       "24",
+       "18.09.1989 – 24.03.1990",
+       "39"
+      ]
+     ],
+     "q": [
+      2,
+      1,
+      0,
+      3,
+      45
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "folgen-2",
+     "text": "Die Folgentitel im Original sind alle Namen von Songs; die deutsche Fassung hat das nicht übernommen.",
+     "ton": "hinweis"
+    },
+    {
+     "typ": "karten",
+     "id": "folgen-12",
+     "titel": "Besondere Folgen",
+     "karten": [
+      {
+       "id": "folgen-3",
+       "titel": "A.L.F.",
+       "text": "Pilotfolge: Absturz in die Garage der Tanners, Willie tauft ihn „ALF“. ALF trinkt hier noch Bier – das strich NBC später, weil Kinder zusahen.",
+       "unter": "Staffel 1 · deutsch: Hallo, da bin ich"
+      },
+      {
+       "id": "folgen-4",
+       "titel": "Try to Remember",
+       "text": "Einstündige Folge: ALF verliert das Gedächtnis. Ursprünglich durch einen Stromschlag mit dem Handmixer in der Badewanne; weil ein Kind das nachmachte, wurde die Szene neu gedreht (Sturz unter der Dusche).",
+       "unter": "Staffel 1"
+      },
+      {
+       "id": "folgen-5",
+       "titel": "Help Me, Rhonda",
+       "text": "ALFs Freund Skip will ihn abholen – ALF entscheidet sich für die Tanners.",
+       "unter": "Staffel 1"
+      },
+      {
+       "id": "folgen-6",
+       "titel": "Wild Thing",
+       "text": "ALFs Verwandlung, die Melmacianer alle 75 Jahre durchmachen: Er jagt Katzen und kann plötzlich Stimmen perfekt nachmachen.",
+       "unter": "Staffel 1"
+      },
+      {
+       "id": "folgen-7",
+       "titel": "Somewhere Over the Rerun",
+       "text": "Crossover mit „Gilligans Insel“ – die Originalstars spielen ihre Rollen von damals.",
+       "unter": "Staffel 2 · deutsch: Reif für die Insel"
+      },
+      {
+       "id": "folgen-8",
+       "titel": "Having My Baby",
+       "text": "Geburt von Eric – eingebaut, weil Anne Schedeen wirklich schwanger war.",
+       "unter": "Staffel 3"
+      },
+      {
+       "id": "folgen-9",
+       "titel": "Tonight, Tonight",
+       "text": "ALF moderiert die Tonight Show.",
+       "unter": "Staffel 3 · deutsch: nie synchronisiert"
+      },
+      {
+       "id": "folgen-10",
+       "titel": "Live and Let Die",
+       "text": "Kater Lucky stirbt – ALF, der ihn immer fressen wollte, trauert.",
+       "unter": "Staffel 4"
+      },
+      {
+       "id": "folgen-11",
+       "titel": "Consider Me Gone",
+       "text": "Finale mit Cliffhanger: Die Alien Task Force fasst ALF.",
+       "unter": "Staffel 4 · deutsch: Die Entscheidung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deutschland",
+   "titel": "Deutschland",
+   "kurz": "Tommi Piper & „Null Problemo“",
+   "symbol": "flagge",
+   "bloecke": [
+    {
+     "typ": "text",
+     "id": "deutschland-1",
+     "text": "In Westdeutschland wurde ALF ein Riesenerfolg – vor allem wegen der deutschen Stimme von Tommi Piper und der sehr freien Übersetzung."
+    },
+    {
+     "typ": "karten",
+     "id": "deutschland-5",
+     "titel": "Im ZDF",
+     "karten": [
+      {
+       "id": "deutschland-2",
+       "titel": null,
+       "text": "ZDF ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988) bis Frühjahr 1991, insgesamt 100 Folgen im Vorabendprogramm. Später liefen die Folgen oft bei Privatsendern.",
+       "q": [
+        0,
+        4
+       ]
+      },
+      {
+       "id": "deutschland-3",
+       "titel": null,
+       "text": "Die Doppelfolge „Tonight, Tonight“, in der ALF die Tonight Show von Johnny Carson übernimmt, wurde nie deutsch synchronisiert – es gibt sie nur mit Untertiteln auf der DVD zur 3. Staffel (2010).",
+       "q": [
+        0,
+        1
+       ]
+      },
+      {
+       "id": "deutschland-4",
+       "titel": null,
+       "text": "Die lange Folge „Gestatten, mein Name ist Schlegel“ schnitt das ZDF 1988 in zwei Teile und kürzte dafür Szenen. Auf DVD wurden diese Stellen mit anderen Sprechern nachsynchronisiert.",
+       "q": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "punkte",
+     "id": "deutschland-6",
+     "titel": "Tommi Piper – die deutsche Stimme",
+     "intro": "Thomas „Tommi“ Piper, geboren am 19. März 1941 in Berlin, Schauspieler, Synchronsprecher und Sänger, Sohn des Fernsehansagers Heinz Piper.",
+     "punkte": [
+      "Schon vor ALF eine bekannte Stimme: u. a. Little Joe in „Bonanza“, Nick Nolte in „Nur 48 Stunden“ und Sulu in „Star Trek IV“ und „V“; außerdem der Zauberer Rumburak in „Die Märchenbraut“.",
+      "Ende der 1970er sang er bei der Krautrock-Band Amon Düül II.",
+      "1989 Album „Tommi Piper singt Alf – Alles Paradiso!“; die Single „Hallo Alf, hier ist Rhonda“ (Rhondas Stimme: Sopranistin Amélie Sandmann) war zwölf Wochen in den Charts. Weitere Singles: „Frohfest“ (1988), „Tujujahe (Es tut so wohl, schön faul zu sein)“ (1989), „Alf wird unser Bundeskanzler“ (1990); 1991 Album „Alf – Jetzt sing' ich!“.",
+      "Später sagte er, ALF habe seiner Synchronkarriere eher geschadet, weil man ihn nur noch mit der Figur verband.",
+      "Er sprach ALF auch bei späteren Gastauftritten, etwa in „Mr. Robot“, „Young Sheldon“ und „Bumblebee“ (2018).",
+      "Weitere bekannte Arbeiten: Manny Calavera im PC-Spiel „Grim Fandango“ (1998); 2019 Platz 10 im Dschungelcamp."
+     ],
+     "q": [
+      11,
+      0,
+      46
+     ],
+     "bilder": [
+      "tommi_piper_im_juni_2016"
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "deutschland-7",
+     "titel": "„Null Problemo!“",
+     "text": "„Null Problemo!“ wurde zum deutschen Kultspruch – im Original sagt ALF schlicht „no problem“. Wer ihn erfand, ist nicht ganz klar: Piper sagt in einem dpa-Interview, der Spruch stamme von ihm; PC Games schreibt ihn dem Dialogbuchautor Siegfried Rabe zu.",
+     "q": [
+      47,
+      4
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "deutschland-8",
+     "titel": "Die freie Übersetzung",
+     "text": "Rabe ersetzte US-Anspielungen durch bekannte deutsche – oft mit ganz anderem Sinn. Beispiele: Feldwebel Schultz („Ein Käfig voller Helden“) wurde zu Professor Brinkmann aus der „Schwarzwaldklinik“, Roseanne Barr zu Miss Piggy und Zarah Leander, Porsche zu Ferrari. Willie heißt bei ALF auf Deutsch gern mal „Wilhelm“ oder „Willibald“.",
+     "q": [
+      0
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "deutschland-9",
+     "titel": "Hörspiele & Bücher",
+     "text": "Bei Karussell erschienen parallel zur Ausstrahlung 43 Hörspielkassetten plus zwei „Weihnachten mit ALF“ – mit dem Fernsehton, aber ohne Lacher und mit Erzählstimme. 90 der 100 deutschen Folgen gibt es so als Hörspiel; laut Wikipedia die umfangreichste Hörspielumsetzung von Fernsehton überhaupt. Für ALF in Deutschland führt die Wikipedia zudem 4× Gold und 6× Platin auf. 2005 folgten vier CDs mit je zwei Folgen. Dazu kamen eigene Hörspiele (Gute-Nacht-Geschichten, Remus-Verlag) und mehrere Bücher von Rainer Büttner, die Folgen nacherzählen.",
+     "q": [
+      0
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "deutschland-10",
+     "titel": "Der Film",
+     "text": "„Alf – Der Film“ war eine deutsch-amerikanische Koproduktion (mit UFA Babelsberg) und lief am 9. Mai 1996 in deutschen Kinos (392.957 Besucher). In der deutschen Fassung werden die Tanners an den Südpol gebracht – im Original nach Island. Fernsehpremiere: 21. Juni 1998 bei RTL, 3,19 Millionen Zuschauer.",
+     "q": [
+      13
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "deutschland-11",
+     "titel": "Im Freizeitpark",
+     "text": "1996–2004 tauchte ALF als bewegte Figur in der Fahrt „Gremlins Invasion“ der Warner Bros. Movie World in Bottrop auf.",
+     "q": [
+      0,
+      3
+     ],
+     "bilder": [
+      "moviepark-tor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tv",
+   "titel": "Filme & Ableger",
+   "kurz": "Zeichentrick, Film, Talkshow",
+   "symbol": "tv",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "tv-8",
+     "karten": [
+      {
+       "id": "tv-1",
+       "titel": "ALF: The Animated Series",
+       "text": "Vorgeschichte als Zeichentrick: Der jugendliche Gordon lebt mit Eltern Bob und Flo, Bruder Curtis, Schwester Augie und Haustier Neep in East Velcro auf Melmac; Freundin Rhonda und die Kumpel Skip und Rick sind wie er in der Orbit Guard. Am Anfang und Ende jeder Folge spricht die echte ALF-Puppe aus der Tanner-Garage. Produziert u. a. von DIC; nur Fusco war aus der Serie dabei.",
+       "unter": "26.09.1987 – 07.01.1989 (NBC, 26 Folgen)",
+       "chips": [
+        {
+         "t": "deutsch: Alf – Erinnerungen an Melmac"
+        }
+       ],
+       "q": [
+        8,
+        0
+       ]
+      },
+      {
+       "id": "tv-2",
+       "titel": "ALF Tales",
+       "text": "Die Zeichentrickfiguren spielen schräg veränderte Märchen nach – oft als Film-Parodie, z. B. „Aschenputtel“ im Stil eines Elvis-Films.",
+       "unter": "10.09.1988 – 09.12.1989 (NBC)",
+       "chips": [
+        {
+         "t": "deutsch: Alf im Märchenland"
+        }
+       ],
+       "q": [
+        9,
+        0
+       ]
+      },
+      {
+       "id": "tv-3",
+       "titel": "ALF Loves a Mystery",
+       "text": "Fernsehspecial, in dem ALF das neue Samstagmorgen-Programm von NBC vorstellt.",
+       "unter": "1987",
+       "q": [
+        3,
+        0
+       ]
+      },
+      {
+       "id": "tv-4",
+       "titel": "Project: ALF",
+       "text": "Regie Dick Lowry, mit Martin Sheen. Der Film setzt direkt nach dem Serienfinale an: ALF sitzt auf einem Luftwaffenstützpunkt fest, zwei Militärwissenschaftler befreien ihn vor einem Oberst, der ihn beseitigen will. Am Ende wird ALF Botschafter auf der Erde. Von der Serie sind nur Fusco und Beverly Archer (in anderer Rolle) dabei – die Tanners fehlen, was viele Fans enttäuschte. 2005 auf DVD, 2023 in den USA auf Blu-ray.",
+       "unter": "17.02.1996 (ABC); in Deutschland 1996 im Kino",
+       "chips": [
+        {
+         "t": "deutsch: Alf – Der Film"
+        }
+       ],
+       "q": [
+        12,
+        13,
+        14
+       ],
+       "bilder": [
+        "martin_sheen"
+       ]
+      },
+      {
+       "id": "tv-5",
+       "titel": "ALF's Hit Talk Show",
+       "text": "ALF als Late-Night-Gastgeber mit Ed McMahon als Ansager; Gäste u. a. Drew Carey. Running Gag: ALFs Vorliebe für Katzen. Gilt als einer der großen Talkshow-Flops.",
+       "unter": "Juli bis Dezember 2004 (TV Land, 7 Folgen)",
+       "q": [
+        15,
+        1
+       ],
+       "bilder": [
+        "ed_mcmahon_1990"
+       ]
+      },
+      {
+       "id": "tv-6",
+       "titel": "Gastauftritte (Auswahl)",
+       "text": "„Hollywood Squares“ (1980er und 2003), „Matlock“ (1987), Zeichentrick-Special „Cartoon All-Stars to the Rescue“ (1990), „Blossom“, NBCs 75-Jahre-Show (2002), „Saturday Night Live“ (2013), „Mr. Robot“ (Staffel 2, 2016), „Young Sheldon“ (Folge „A Race of Superhumans and a Letter to Alf“, 2019), „Duncanville“, „Impractical Jokers“.",
+       "unter": "1987–2024",
+       "q": [
+        3,
+        0
+       ]
+      },
+      {
+       "id": "tv-7",
+       "titel": "Maximum-Effort-Clips",
+       "text": "Neue kurze Sketche und Werbespots mit ALF für den Sender von Ryan Reynolds – Werbung rund um einen Serien-Marathon, keine neue Serie.",
+       "unter": "2023",
+       "q": [
+        21,
+        48,
+        22
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spiele",
+   "titel": "Spiele",
+   "kurz": "Computer- und Konsolenspiele",
+   "symbol": "spiel",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "spiele-4",
+     "karten": [
+      {
+       "id": "spiele-1",
+       "titel": "ALF: The First Adventure",
+       "text": "Actionspiel unter Zeitdruck: Pizza essen, Katzen fangen, Raumschiffteile sammeln – und Willie ausweichen, der sonst alles wegnimmt. Wer in die Bestenliste kommt, wird Mitglied im „Honorary Melmac Skleen Club“.",
+       "unter": "1987 · Apple II, Atari ST, Commodore 64, MS-DOS",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "q": [
+        7
+       ]
+      },
+      {
+       "id": "spiele-2",
+       "titel": "ALF",
+       "text": "Das einzige ALF-Konsolenspiel, entwickelt von Nexa: ALF sucht Teile für sein Raumschiff, um Skip und Rhonda auf dem Mars zu treffen. Es entstand mit sehr knappem Budget und gilt als eines der schwächsten Spiele des Systems.",
+       "unter": "1989 · Sega Master System (nur USA)",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "q": [
+        10,
+        49
+       ]
+      },
+      {
+       "id": "spiele-3",
+       "titel": "Lernspiele",
+       "text": "Vier Lernprogramme: „ALF's U.S. Geography“, „ALF's Thinking Skills“, „ALF's World of Words“, „Add & Subtract With ALF“ – dazu das Druckprogramm „ALF's Party Kit“.",
+       "unter": "1988 · IBM-PC, Apple II",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "q": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "spiele-5",
+     "text": "Für die alten Spiele ist kein Verkauf mehr belegt; sie tauchen nur noch gebraucht oder in Archiven auf.",
+     "ton": "unsicher"
+    }
+   ]
+  },
+  {
+   "id": "sammeln",
+   "titel": "Sammeln & Fanartikel",
+   "kurz": "Plüsch, Karten, Kult",
+   "symbol": "siegel",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "sammeln-9",
+     "titel": "Bekannte Fanartikel",
+     "karten": [
+      {
+       "id": "sammeln-1",
+       "titel": "Coleco-Plüschpuppe",
+       "text": "1987, rund 56 cm groß; allein diese Puppen brachten 85 Millionen US-Dollar Umsatz.",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "sammeln-2",
+       "titel": "Topps-Sammelkarten",
+       "text": "Gelbe Serie 1987, rote Serie 1988 – meist Szenenfotos, dazu Parodien auf Baseballkarten für die Melmac-Sportart „Bouillabaisseball“.",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "sammeln-3",
+       "titel": "Burger King „The Many Faces of ALF“",
+       "text": "1988: ALF-Handpuppen und Pappschallplatten mit ALF-Liedern wie „Melmac Rock“ im Kindermenü.",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "sammeln-4",
+       "titel": "Kalender 1988",
+       "text": "Mit Melmac-Feiertagen wie dem „Tag des Anschreiens eines Strauchs“ (Shout at a Shrub Day).",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "sammeln-5",
+       "titel": "Marvel-Comics",
+       "text": "Unter dem Label Star Comics 1988 bis etwa 1992: 50 Hefte und 3 Jahresbände, fast durchgehend von Michael Gallagher (Text) sowie Dave Manak und Marie Severin (Zeichnungen). Im Comic kann ALF sich durch Schwammessen kurz unsichtbar machen.",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "sammeln-6",
+       "titel": "Musik",
+       "text": "„Stuck on Earth“ (1987) von Ben Liebrand mit Tonschnipseln aus der Serie – Platz 28 in Deutschland, Platz 3 in Neuseeland. In Deutschland außerdem die Platten von Tommi Piper.",
+       "q": [
+        3,
+        0,
+        11
+       ]
+      },
+      {
+       "id": "sammeln-7",
+       "titel": "Bücher (Deutschland)",
+       "text": "Siegfried Rabe: „Alles über Alf“ (Loewe 1988); Rainer Büttner: u. a. „Alf – Hallo, da bin ich“ (1989), „Alf – Ich will alles!“ (1989), „Alf – Allererste Sahne“ (1991); „Alfs Ratgeber – Wie benehm' ich mich daneben?“ (1990).",
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "sammeln-8",
+       "titel": "Deluxe-Box (USA, 2023)",
+       "text": "Shout! Factory bot die Komplettbox auch im Paket mit Poster, Aufkleber, Anstecknadeln und Brotdose an.",
+       "q": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "sammeln-10",
+     "titel": "Original erkennen?",
+     "text": "Zur Frage, woran man originale Lizenzware erkennt, wurden für ALF keine belastbaren Quellen gefunden – deshalb hier keine Tipps.",
+     "ton": "unsicher"
+    },
+    {
+     "typ": "text",
+     "id": "sammeln-11",
+     "text": "Diese Seite enthält keine Partner- oder Werbelinks. Niemand verdient an einem Klick.",
+     "ton": "hinweis"
+    }
+   ]
+  },
+  {
+   "id": "theorien",
+   "titel": "Theorien & Easter Eggs",
+   "kurz": "Melmac, Katzen, Geheimnisse",
+   "symbol": "lupe",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "theorien-16",
+     "filter": "chips",
+     "karten": [
+      {
+       "id": "theorien-1",
+       "titel": "Reddit-Theorie: Melmac und die ThunderCats",
+       "text": "Ein Reddit-Nutzer spann: Überlebende Melmacianer könnten zum Planeten Thundera geflogen sein – und weil sie Katzen essen, hätten sie die ThunderCats als Futter gesehen. Selbst CBR merkt an, dass ALFs Technik dafür kaum reicht. Reine Spielerei (der Reddit-Originalbeitrag konnte nicht direkt geöffnet werden; Quelle ist der Bericht darüber).",
+       "chips": [
+        {
+         "t": "Fan-Theorie"
+        }
+       ],
+       "q": [
+        50,
+        51
+       ]
+      },
+      {
+       "id": "theorien-2",
+       "titel": "Melmac heißt wie Plastikgeschirr",
+       "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er). In der Serie witzelt ALF, sein Planet sei auch daraus gemacht. Eine offizielle Bestätigung der Macher für die Namensherkunft fand sich nicht.",
+       "chips": [
+        {
+         "t": "Easter Egg"
+        }
+       ],
+       "q": [
+        52,
+        53
+       ]
+      },
+      {
+       "id": "theorien-3",
+       "titel": "Team-Namen auf Melmac",
+       "text": "Die Melmac-Währung „Wernicks“ ist nach Herstellungsleiter Sandy Wernick benannt, die blutsaugenden „Jaffees“ nach Produzent James M. Jaffee und der Feiertag „Fappiano“ nach Puppenspieler Bob Fappiano.",
+       "chips": [
+        {
+         "t": "Easter Egg"
+        }
+       ],
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "theorien-4",
+       "titel": "Songtitel als Folgentitel",
+       "text": "Jeder Originaltitel ist ein bekannter Song – passend zum Inhalt der Folge.",
+       "chips": [
+        {
+         "t": "Easter Egg"
+        }
+       ],
+       "q": [
+        0,
+        45
+       ]
+      },
+      {
+       "id": "theorien-5",
+       "titel": "Warum explodierte Melmac?",
+       "text": "Laut englischer Wikipedia und Mental Floss durch einen Atomkrieg; die deutsche Wikipedia nennt als Grund, dass alle Bewohner gleichzeitig ihren Föhn einschalteten. ALF überlebte, weil er gerade mit der Orbit Guard unterwegs war.",
+       "chips": [
+        {
+         "t": "Widerspruch"
+        }
+       ],
+       "q": [
+        1,
+        0,
+        45
+       ]
+      },
+      {
+       "id": "theorien-6",
+       "titel": "Wie alt ist ALF?",
+       "text": "Im Piloten ist ALF 285 Jahre alt, in „Help Me, Rhonda“ nennt er 227 – spätere Folgen bleiben bei der jüngeren Zahl. Laut deutscher Wikipedia ist sein Geburtstag der 28. Oktober 1756.",
+       "chips": [
+        {
+         "t": "Widerspruch"
+        }
+       ],
+       "q": [
+        1,
+        0,
+        53
+       ]
+      },
+      {
+       "id": "theorien-7",
+       "titel": "Rodney oder Neal?",
+       "text": "In Staffel 1 heißt Willies Bruder noch Rodney, ab Staffel 4 Neal. Kate ist mal Einzelkind, mal hat sie eine Schwester. Die Bewohner Melmacs heißen mal Melmacer, mal Melmacianer.",
+       "chips": [
+        {
+         "t": "Widerspruch"
+        }
+       ],
+       "q": [
+        0,
+        1
+       ]
+      },
+      {
+       "id": "theorien-8",
+       "titel": "Kulissenrand im Vorspann",
+       "text": "In den Vorspännen der ersten beiden Staffeln sieht man bei der Nahaufnahme von Benji Gregory links kurz das Ende der Studiokulisse.",
+       "chips": [
+        {
+         "t": "Hingucker"
+        }
+       ],
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "theorien-9",
+       "titel": "Das echte Tanner-Haus",
+       "text": "Außen sieht man nur in Zwischenbildern ein L-förmiges Tudor-Haus von 1926 in Brentwood (708 Moreno Avenue) – 2012 abgerissen. In der Serie lautet die Adresse 167 Hamdale, die Telefonnummer 555-7787.",
+       "chips": [
+        {
+         "t": "Hintergrund"
+        }
+       ],
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "theorien-10",
+       "titel": "Der Katzen-Witz und NBC",
+       "text": "ALF will ständig Kater Lucky verspeisen. Nachdem laut NBC ein Kind nach der Serie eine Katze in die Mikrowelle gesteckt hatte, wurden solche Witze heikel. Fusco sagte später, die besten Gags seien die gewesen, die nicht gesendet werden durften. Bier trinkt ALF nach Staffel 1 nicht mehr.",
+       "chips": [
+        {
+         "t": "Hintergrund"
+        }
+       ],
+       "q": [
+        1,
+        3
+       ]
+      },
+      {
+       "id": "theorien-11",
+       "titel": "Running Gags",
+       "text": "„Alf! In die Küche!“ – sobald die Ochmoneks klingeln. Dazu ALFs Telefonate mit Prominenten bis zum Präsidenten (die Willie ausbaden muss) und Bestellungen auf Willies Kreditkarte.",
+       "chips": [
+        {
+         "t": "Running Gag"
+        }
+       ],
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "theorien-12",
+       "titel": "Die Puppe war „echt“",
+       "text": "Fusco ließ ALF nur auftreten, wenn die Puppenspieler unsichtbar blieben. Tina Fey erzählte, bei NBCs 75-Jahre-Show sei ALF nach dem Auftritt durch ein Loch verschwunden, in eine Kiste gesteckt und sofort aus dem Gebäude gebracht worden.",
+       "chips": [
+        {
+         "t": "Hintergrund"
+        }
+       ],
+       "q": [
+        1
+       ]
+      },
+      {
+       "id": "theorien-13",
+       "titel": "Spätere Simpsons-Stimmen",
+       "text": "Gastrollen spielten u. a. Marcia Wallace (später Edna Krabappel) und Dan Castellaneta (später Homer Simpson), außerdem Fran Drescher.",
+       "chips": [
+        {
+         "t": "Hingucker"
+        }
+       ],
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "theorien-14",
+       "titel": "ALF in anderen Werken",
+       "text": "Im Spiel „XCOM: Enemy Unknown“ (2012) ist von einem abgestürzten Raumschiff bei einer Familie „Tanner“ die Rede. In „Guardians of the Galaxy“ (2014) kleben ALF-Sticker an Star-Lords Kassettenrekorder. Auch „Die Simpsons“, „Family Guy“ und „Robot Chicken“ spielen auf ALF an.",
+       "chips": [
+        {
+         "t": "Easter Egg"
+        }
+       ],
+       "q": [
+        0,
+        3
+       ]
+      },
+      {
+       "id": "theorien-15",
+       "titel": "Das Nies-Verkaufsgespräch",
+       "text": "Beim Pitch bei NBC beugte sich ALF zu Senderchef Brandon Tartikoff, sagte „Entschuldigung“ – und nieste ihm auf den Ärmel. Fusco: „Ich habe die Serie nicht verkauft – ALF hat es.“",
+       "chips": [
+        {
+         "t": "Hintergrund"
+        }
+       ],
+       "q": [
+        6,
+        34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kurioses",
+   "titel": "Kurioses",
+   "kurz": "Geklaute Ortsschilder & mehr",
+   "symbol": "stern",
+   "bloecke": [
+    {
+     "typ": "karten",
+     "id": "kurioses-9",
+     "karten": [
+      {
+       "id": "kurioses-1",
+       "titel": null,
+       "text": "Im Moselort Alf (Rheinland-Pfalz) wurden Ende der 1980er ständig die Ortsschilder gestohlen – die Gemeinde verkaufte schließlich eigens hergestellte Schilder ganz legal.",
+       "q": [
+        0
+       ],
+       "bilder": [
+        "alf_mit_schwimmbad"
+       ]
+      },
+      {
+       "id": "kurioses-2",
+       "titel": null,
+       "text": "Nach den Nachbarn benannten sich die Düsseldorfer Rockband „Ochmoneks“ und 1988 der Baseballverein „BC Ochmoneks Lippstadt“; eine Kieler Punkband heißt „Gordon Shumway“. Die Antilopen Gang hat ein Lied namens „ALF“.",
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "kurioses-3",
+       "titel": null,
+       "text": "Tommi Piper veröffentlichte 1990 als ALF die Single „Alf wird unser Bundeskanzler“.",
+       "q": [
+        11
+       ]
+      },
+      {
+       "id": "kurioses-4",
+       "titel": null,
+       "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ als Hochzeitsgast auf – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
+       "q": [
+        0,
+        3
+       ]
+      },
+      {
+       "id": "kurioses-5",
+       "titel": null,
+       "text": "2020 behauptete ALF bei einem Summer-Game-Fest-Livestream, er habe die virtuelle Sängerin Hatsune Miku erfunden.",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "kurioses-6",
+       "titel": null,
+       "text": "2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsstadt – für eine ALF-Statue ein.",
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "kurioses-7",
+       "titel": null,
+       "text": "Michu Meszaros, ALF im Kostüm, trat einst mit Pudeln auf, die auf den Hinterbeinen größer waren als er.",
+       "q": [
+        31
+       ]
+      },
+      {
+       "id": "kurioses-8",
+       "titel": null,
+       "text": "Eine Ähnlichkeit fiel in Deutschland auf: In der RTL-Sitcom „Nicht von dieser Welt“ spielte Jochen Busse einen Außerirdischen namens Yok bei einer Familie.",
+       "q": [
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sehen",
+   "titel": "Heute sehen & kaufen",
+   "kurz": "Stream, DVD, Hörspiel",
+   "symbol": "play",
+   "bloecke": [
+    {
+     "typ": "text",
+     "id": "sehen-1",
+     "text": "Recherche am 29.11.2026. Ehrlicher Hinweis: Die Streaming-Seiten (z. B. JustWatch) konnten von hier nicht live geöffnet werden; die Angaben stammen aus Suchergebnissen und Artikeln mit unterschiedlichem Datum. Bitte vor dem Kauf oder Abo kurz selbst prüfen.",
+     "ton": "hinweis"
+    },
+    {
+     "typ": "karten",
+     "id": "sehen-9",
+     "titel": "In Deutschland",
+     "karten": [
+      {
+       "id": "sehen-2",
+       "titel": "RTL+",
+       "text": "JustWatch nennt RTL+ als Abo-Anbieter; fernsehserien.de meldete im März 2022, dass alle Staffeln zu RTL+ kommen. Ein (undatierter) GIGA-Artikel sagt dagegen, ALF sei derzeit nirgends im Abo – also unsicher.",
+       "unter": "Abo-Streaming",
+       "plakette": {
+        "t": "unsicher",
+        "ton": "gelb"
+       },
+       "q": [
+        54,
+        55,
+        56
+       ]
+      },
+      {
+       "id": "sehen-3",
+       "titel": "Apple TV (iTunes), Amazon Video",
+       "text": "Als Kauf-Download gelistet (JustWatch, FlixPatrol; laut GIGA bei Amazon als Komplettfassung zum Kauf).",
+       "unter": "Kaufen/Leihen digital",
+       "plakette": {
+        "t": "wahrscheinlich",
+        "ton": "gelb"
+       },
+       "q": [
+        54,
+        57,
+        56
+       ]
+      },
+      {
+       "id": "sehen-4",
+       "titel": "YouTube / Twitch",
+       "text": "Ab März 2024 lief die Serie etwa zwei Jahre als Dauer-Livestream (Folgen nicht einzeln abrufbar). Ob das noch läuft, ist offen.",
+       "unter": "Kostenlos (früher)",
+       "plakette": {
+        "t": "nicht mehr sicher",
+        "ton": "rot"
+       },
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "sehen-5",
+       "titel": "Warner Home Video",
+       "text": "Alle vier Staffeln 2009–2010, ungekürzt nach US-Originalbändern, mit deutschem und englischem Ton (Staffel 1 u. a. auch Französisch/Spanisch). Kleine Lücken: eine Chipmunks-Liedszene fehlt, „Reif für die Insel“ ist um rund 2 Minuten gekürzt, „Tonight, Tonight“ nur untertitelt. Eine Komplettbox wird im Handel und gebraucht angeboten.",
+       "unter": "DVD",
+       "plakette": {
+        "t": "belegt (Erscheinen); Verfügbarkeit im Handel wechselnd",
+        "ton": "gruen"
+       },
+       "q": [
+        0,
+        1
+       ]
+      },
+      {
+       "id": "sehen-6",
+       "titel": "–",
+       "text": "Eine deutsche Blu-ray der Serie wurde nicht gefunden. Den Film „Project: ALF“ gibt es seit 2023 in den USA auf Blu-ray (deutscher Ton nicht geprüft).",
+       "unter": "Blu-ray",
+       "plakette": {
+        "t": "Stand Recherche",
+        "ton": "grau"
+       },
+       "q": [
+        12
+       ]
+      },
+      {
+       "id": "sehen-7",
+       "titel": "–",
+       "text": "„Alf – Der Film“ ist in Deutschland seit 3. November 1999 auf DVD erschienen.",
+       "unter": "Film-DVD",
+       "plakette": {
+        "t": "belegt",
+        "ton": "gruen"
+       },
+       "q": [
+        13
+       ]
+      },
+      {
+       "id": "sehen-8",
+       "titel": "Karussell",
+       "text": "2005 vier CDs mit je zwei Folgen; die Kassetten gibt es meist nur gebraucht.",
+       "unter": "Hörspiele",
+       "plakette": {
+        "t": "belegt (Erscheinen)",
+        "ton": "gruen"
+       },
+       "q": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "karten",
+     "id": "sehen-13",
+     "titel": "Zum Vergleich im Ausland",
+     "karten": [
+      {
+       "id": "sehen-10",
+       "titel": "USA",
+       "text": "Peacock (seit Juni 2023), außerdem Tubi und Freevee; Shout!-Komplettbox (2023) mit Serie, Zeichentrick und Film.",
+       "q": [
+        1
+       ]
+      },
+      {
+       "id": "sehen-11",
+       "titel": "Kanada",
+       "text": "Alle vier Staffeln bei Amazon Prime.",
+       "q": [
+        1
+       ]
+      },
+      {
+       "id": "sehen-12",
+       "titel": "Spanien, Nordeuropa, Portugal, Lateinamerika",
+       "text": "Seit 2021/2022 bei HBO Max (Stand laut Wikipedia).",
+       "q": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zukunft",
+   "titel": "Zukunft",
+   "kurz": "Kommt ALF zurück?",
+   "symbol": "rakete",
+   "bloecke": [
+    {
+     "typ": "text",
+     "id": "zukunft-1",
+     "titel": "Stand heute",
+     "text": "Stand 29. November 2026: Es ist kein neuer ALF-Film und keine neue Serie offiziell angekündigt. Auch zum 40. Jubiläum im September 2026 fand sich keine Ankündigung.",
+     "ton": "frage"
+    },
+    {
+     "typ": "zeitleiste",
+     "id": "zukunft-9",
+     "titel": "Was geplant war – und was daraus wurde",
+     "karten": [
+      {
+       "id": "zukunft-2",
+       "titel": null,
+       "text": "Sony Pictures Animation plant einen Kinofilm (Mischung aus Computeranimation und Realfilm, Produzent Jordan Kerner) – seither nichts mehr.",
+       "jahr": "2012",
+       "plakette": {
+        "t": "eingeschlafen",
+        "ton": "grau"
+       },
+       "q": [
+        1,
+        16,
+        13
+       ]
+      },
+      {
+       "id": "zukunft-3",
+       "titel": null,
+       "text": "Warner Bros. TV entwickelt eine Neuauflage (ALF kehrt zu einer neuen Familie zurück) – im November 2018 abgesagt.",
+       "jahr": "2018",
+       "plakette": {
+        "t": "abgesagt",
+        "ton": "rot"
+       },
+       "q": [
+        1,
+        17
+       ]
+      },
+      {
+       "id": "zukunft-4",
+       "titel": null,
+       "text": "Laut einem Deadline-Artikel (zitiert in der englischen Wikipedia) stand ein Reboot auf der Entwicklungsliste von HBO Max – danach keine Meldungen mehr.",
+       "jahr": "2020",
+       "plakette": {
+        "t": "unbestätigt",
+        "ton": "gelb"
+       },
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "zukunft-5",
+       "titel": null,
+       "text": "Shout! Factory übernimmt die Rechte und kündigt an, „neue ALF-bezogene Inhalte“ zu entwickeln.",
+       "jahr": "2022",
+       "plakette": {
+        "t": "offen",
+        "ton": "gelb"
+       },
+       "q": [
+        1,
+        20
+       ]
+      },
+      {
+       "id": "zukunft-6",
+       "titel": null,
+       "text": "Kurze neue Clips und Werbespots mit ALF bei Maximum Effort; restaurierte Komplettbox in den USA.",
+       "jahr": "2023",
+       "plakette": {
+        "t": "umgesetzt",
+        "ton": "gruen"
+       },
+       "q": [
+        21,
+        1
+       ]
+      },
+      {
+       "id": "zukunft-7",
+       "titel": null,
+       "text": "Fan-Podcast „ALFsplaining“ mit Interviews u. a. der früheren ALF-Autoren Mike Reiss und Al Jean.",
+       "jahr": "2024/2025",
+       "plakette": {
+        "t": "läuft",
+        "ton": "gruen"
+       },
+       "q": [
+        3,
+        58,
+        32,
+        33
+       ]
+      },
+      {
+       "id": "zukunft-8",
+       "titel": null,
+       "text": "In den USA läuft die Serie seit 2. Januar 2026 regelmäßig beim Sender Catchy Comedy (samstags früh).",
+       "jahr": "2026",
+       "plakette": {
+        "t": "läuft",
+        "ton": "gruen"
+       },
+       "q": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quellen",
+   "titel": "Quellen",
+   "kurz": "Alles nachprüfen",
+   "symbol": "kette",
+   "bloecke": [
+    {
+     "typ": "punkte",
+     "id": "quellen-1",
+     "titel": "Grenzen der Recherche",
+     "punkte": [
+      "Aus dieser Sitzung waren nur de/en.wikipedia.org direkt lesbar. Presse, JustWatch, fernsehserien.de, Reddit und Commons-Bildserver waren gesperrt; Angaben daraus stammen aus Suchergebnissen (Titel, Ausschnitt, URL).",
+      "Reddit-Threads konnten nicht direkt gelesen werden; die Fan-Theorie stammt aus einem Bericht von CBR über einen Reddit-Beitrag.",
+      "Streaming-Stand Deutschland nicht live geprüft – in der App als 'bitte selbst prüfen' kennzeichnen."
+     ],
+     "ton": "unsicher"
+    },
+    {
+     "typ": "punkte",
+     "id": "quellen-2",
+     "titel": "Zu den Fotos",
+     "punkte": [
+      "Von ALF selbst, Paul Fusco, Andrea Elson, Benji Gregory, Liz Sheridan, John LaMotta und Michu Meszaros gibt es auf Wikipedia/Commons kein frei lizenziertes Foto (nur „Fair use“ oder gar keins) – darum hier nicht enthalten. ALF in der App am besten als eigene SVG-Silhouette zeichnen, nicht als Foto.",
+      "Das ALF-Schriftlogo auf Commons ist als Marke geschützt – nicht verwenden.",
+      "Bei CC-BY- und CC-BY-SA-Bildern Urheber und Lizenz sichtbar nennen (z. B. in einer Bildunterschrift).",
+      "Die Bilddateien selbst wurden hier nicht geladen (Bildserver von dieser Sitzung aus gesperrt); Vorschau-URLs bitte beim Bau prüfen."
+     ]
+    },
+    {
+     "typ": "quellen",
+     "id": "quellen-3",
+     "titel": "Alle Quellen"
+    }
+   ]
+  }
+ ],
+ "wusstest": [
+  {
+   "text": "1984: Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.",
+   "ziel": "zeitleiste/zeitleiste-1"
+  },
+  {
+   "text": "1987: People's Choice Award als beliebteste neue Comedy; ALF-Fanartikel für über 250 Millionen US-Dollar werden verkauft, davon 85 Millionen mit Plüschpuppen von Coleco.",
+   "ziel": "zeitleiste/zeitleiste-4"
+  },
+  {
+   "text": "05.01.1988: Deutschlandstart im ZDF mit „Hallo, da bin ich“ (laut PC Games; die deutsche Wikipedia nennt „Anfang 1988“).",
+   "ziel": "zeitleiste/zeitleiste-7"
+  },
+  {
+   "text": "24.03.1990: Letzte Folge „Consider Me Gone“ (dt. „Die Entscheidung“).",
+   "ziel": "zeitleiste/zeitleiste-10"
+  },
+  {
+   "text": "1996–2004: ALF spielt in der Fahrt „Gremlins Invasion“ der Warner Bros.",
+   "ziel": "zeitleiste/zeitleiste-13"
+  },
+  {
+   "text": "2009–2010: Warner Home Video bringt in Deutschland alle vier Staffeln auf DVD – ungekürzt nach den US-Originalbändern.",
+   "ziel": "zeitleiste/zeitleiste-16"
+  },
+  {
+   "text": "26.06.2019: Max Wright (Willie Tanner) stirbt mit 75 Jahren an Lymphdrüsenkrebs.",
+   "ziel": "zeitleiste/zeitleiste-19"
+  },
+  {
+   "text": "17.10.2023: US-Box „ALF: The Complete Series (Deluxe Edition)“: Serie, beide Zeichentrickserien und der Film, restauriert.",
+   "ziel": "zeitleiste/zeitleiste-22"
+  },
+  {
+   "text": "14.06.2026: Anne Schedeen (Kate Tanner) stirbt mit 77 Jahren.",
+   "ziel": "zeitleiste/zeitleiste-25"
+  },
+  {
+   "text": "Ein Reddit-Nutzer spann: Überlebende Melmacianer könnten zum Planeten Thundera geflogen sein – und weil sie Katzen essen, hätten sie die ThunderCats als Futter gesehen.",
+   "ziel": "theorien/theorien-1"
+  },
+  {
+   "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er).",
+   "ziel": "theorien/theorien-2"
+  },
+  {
+   "text": "Die Melmac-Währung „Wernicks“ ist nach Herstellungsleiter Sandy Wernick benannt, die blutsaugenden „Jaffees“ nach Produzent James M.",
+   "ziel": "theorien/theorien-3"
+  },
+  {
+   "text": "Jeder Originaltitel ist ein bekannter Song – passend zum Inhalt der Folge.",
+   "ziel": "theorien/theorien-4"
+  },
+  {
+   "text": "Laut englischer Wikipedia und Mental Floss durch einen Atomkrieg; die deutsche Wikipedia nennt als Grund, dass alle Bewohner gleichzeitig ihren Föhn einschalteten.",
+   "ziel": "theorien/theorien-5"
+  },
+  {
+   "text": "Im Piloten ist ALF 285 Jahre alt, in „Help Me, Rhonda“ nennt er 227 – spätere Folgen bleiben bei der jüngeren Zahl.",
+   "ziel": "theorien/theorien-6"
+  },
+  {
+   "text": "In Staffel 1 heißt Willies Bruder noch Rodney, ab Staffel 4 Neal.",
+   "ziel": "theorien/theorien-7"
+  },
+  {
+   "text": "In den Vorspännen der ersten beiden Staffeln sieht man bei der Nahaufnahme von Benji Gregory links kurz das Ende der Studiokulisse.",
+   "ziel": "theorien/theorien-8"
+  },
+  {
+   "text": "Außen sieht man nur in Zwischenbildern ein L-förmiges Tudor-Haus von 1926 in Brentwood (708 Moreno Avenue) – 2012 abgerissen.",
+   "ziel": "theorien/theorien-9"
+  },
+  {
+   "text": "ALF will ständig Kater Lucky verspeisen. Nachdem laut NBC ein Kind nach der Serie eine Katze in die Mikrowelle gesteckt hatte, wurden solche Witze heikel.",
+   "ziel": "theorien/theorien-10"
+  },
+  {
+   "text": "„Alf! In die Küche!“ – sobald die Ochmoneks klingeln.",
+   "ziel": "theorien/theorien-11"
+  },
+  {
+   "text": "Fusco ließ ALF nur auftreten, wenn die Puppenspieler unsichtbar blieben.",
+   "ziel": "theorien/theorien-12"
+  },
+  {
+   "text": "Gastrollen spielten u. a. Marcia Wallace (später Edna Krabappel) und Dan Castellaneta (später Homer Simpson), außerdem Fran Drescher.",
+   "ziel": "theorien/theorien-13"
+  },
+  {
+   "text": "Im Spiel „XCOM: Enemy Unknown“ (2012) ist von einem abgestürzten Raumschiff bei einer Familie „Tanner“ die Rede.",
+   "ziel": "theorien/theorien-14"
+  },
+  {
+   "text": "Beim Pitch bei NBC beugte sich ALF zu Senderchef Brandon Tartikoff, sagte „Entschuldigung“ – und nieste ihm auf den Ärmel.",
+   "ziel": "theorien/theorien-15"
+  },
+  {
+   "text": "Im Moselort Alf (Rheinland-Pfalz) wurden Ende der 1980er ständig die Ortsschilder gestohlen – die Gemeinde verkaufte schließlich eigens hergestellte Schilder ganz legal.",
+   "ziel": "kurioses/kurioses-1"
+  },
+  {
+   "text": "Nach den Nachbarn benannten sich die Düsseldorfer Rockband „Ochmoneks“ und 1988 der Baseballverein „BC Ochmoneks Lippstadt“; eine Kieler Punkband heißt „Gordon Shumway“.",
+   "ziel": "kurioses/kurioses-2"
+  },
+  {
+   "text": "Tommi Piper veröffentlichte 1990 als ALF die Single „Alf wird unser Bundeskanzler“.",
+   "ziel": "kurioses/kurioses-3"
+  },
+  {
+   "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ als Hochzeitsgast auf – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
+   "ziel": "kurioses/kurioses-4"
+  },
+  {
+   "text": "2020 behauptete ALF bei einem Summer-Game-Fest-Livestream, er habe die virtuelle Sängerin Hatsune Miku erfunden.",
+   "ziel": "kurioses/kurioses-5"
+  },
+  {
+   "text": "2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsstadt – für eine ALF-Statue ein.",
+   "ziel": "kurioses/kurioses-6"
+  },
+  {
+   "text": "Michu Meszaros, ALF im Kostüm, trat einst mit Pudeln auf, die auf den Hinterbeinen größer waren als er.",
+   "ziel": "kurioses/kurioses-7"
+  },
+  {
+   "text": "Eine Ähnlichkeit fiel in Deutschland auf: In der RTL-Sitcom „Nicht von dieser Welt“ spielte Jochen Busse einen Außerirdischen namens Yok bei einer Familie.",
+   "ziel": "kurioses/kurioses-8"
+  }
+ ],
+ "bilder": {
+  "tommi_piper_im_juni_2016": {
+   "id": "tommi_piper_im_juni_2016",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Tommi_Piper_im_Juni_2016.jpg/500px-Tommi_Piper_im_Juni_2016.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tommi_Piper_im_Juni_2016.jpg/500px-Tommi_Piper_im_Juni_2016.jpg",
+   "w": 500,
+   "h": 751,
+   "titel": "Tommi Piper, die deutsche Stimme von ALF (2016)",
+   "urheber": "Johannes Maria Brunner",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Tommi_Piper_im_Juni_2016.jpg"
+  },
+  "anne_schedeen_2019_crop": {
+   "id": "anne_schedeen_2019_crop",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Anne_Schedeen_%282019_crop%29.jpg/500px-Anne_Schedeen_%282019_crop%29.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anne_Schedeen_%282019_crop%29.jpg/500px-Anne_Schedeen_%282019_crop%29.jpg",
+   "w": 500,
+   "h": 695,
+   "titel": "Anne Schedeen (Kate Tanner) 2019 auf einer Fan-Messe in New Jersey",
+   "urheber": "Greg2600",
+   "lizenz": "CC BY-SA 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Anne_Schedeen_%282019_crop%29.jpg"
+  },
+  "max_wright_buffalo_bill_1983_nbc_press_p": {
+   "id": "max_wright_buffalo_bill_1983_nbc_press_p",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg/500px-Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg/500px-Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
+   "w": 500,
+   "h": 544,
+   "titel": "Max Wright (Willie Tanner) 1983 in einem NBC-Pressefoto zu „Buffalo Bill“",
+   "urheber": "NBC Television",
+   "lizenz": "Gemeinfrei (Public domain)",
+   "lizenz_url": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg"
+  },
+  "josh_blake": {
+   "id": "josh_blake",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Josh_Blake.jpg/500px-Josh_Blake.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Josh_Blake.jpg/500px-Josh_Blake.jpg",
+   "w": 500,
+   "h": 762,
+   "titel": "Josh Blake (Jake Ochmonek) 1986",
+   "urheber": "unbekannt",
+   "lizenz": "Gemeinfrei (Public domain) laut Commons",
+   "lizenz_url": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Josh_Blake.jpg"
+  },
+  "anne_meara_1975": {
+   "id": "anne_meara_1975",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Anne_Meara_1975.JPG/500px-Anne_Meara_1975.JPG",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Anne_Meara_1975.JPG/500px-Anne_Meara_1975.JPG",
+   "w": 500,
+   "h": 655,
+   "titel": "Anne Meara (Dorothy) 1975",
+   "urheber": "CBS Television",
+   "lizenz": "Gemeinfrei (Public domain)",
+   "lizenz_url": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Anne_Meara_1975.JPG"
+  },
+  "major_healy_bill_daily_5844956128": {
+   "id": "major_healy_bill_daily_5844956128",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Major_Healy_Bill_Daily_%285844956128%29.jpg/500px-Major_Healy_Bill_Daily_%285844956128%29.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Major_Healy_Bill_Daily_%285844956128%29.jpg/500px-Major_Healy_Bill_Daily_%285844956128%29.jpg",
+   "w": 500,
+   "h": 750,
+   "titel": "Bill Daily (Dr. Larry Dykstra) 2011",
+   "urheber": "Eva Rinaldi",
+   "lizenz": "CC BY-SA 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Major_Healy_Bill_Daily_%285844956128%29.jpg"
+  },
+  "paul_dooley": {
+   "id": "paul_dooley",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_Dooley.png/500px-Paul_Dooley.png",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_Dooley.png/500px-Paul_Dooley.png",
+   "w": 500,
+   "h": 758,
+   "titel": "Paul Dooley (Whizzer) 2010",
+   "urheber": "Paul J. Alessi (pjalessi)",
+   "lizenz": "CC BY-SA 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Paul_Dooley.png"
+  },
+  "martin_sheen": {
+   "id": "martin_sheen",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Martin_sheen.jpg/500px-Martin_sheen.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Martin_sheen.jpg/500px-Martin_sheen.jpg",
+   "w": 500,
+   "h": 306,
+   "titel": "Martin Sheen, Hauptdarsteller in „Project: ALF“ (Foto 2007)",
+   "urheber": "Damon D'Amato",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Martin_sheen.jpg"
+  },
+  "ed_mcmahon_1990": {
+   "id": "ed_mcmahon_1990",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ed_mcmahon_1990.jpg",
+   "alt_src": null,
+   "w": 307,
+   "h": 422,
+   "titel": "Ed McMahon, Sidekick in „ALF's Hit Talk Show“ (Foto 1990)",
+   "urheber": "Alan Light",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Ed_mcmahon_1990.jpg"
+  },
+  "moviepark-tor": {
+   "id": "moviepark-tor",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Moviepark-Tor.jpg/500px-Moviepark-Tor.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Moviepark-Tor.jpg/500px-Moviepark-Tor.jpg",
+   "w": 500,
+   "h": 375,
+   "titel": "Eingangstor des Movie Park Germany in Bottrop (2005), wo ALF 1996–2004 in einer Fahrt auftrat",
+   "urheber": "Stefan Scheer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Moviepark-Tor.jpg"
+  },
+  "alf_mit_schwimmbad": {
+   "id": "alf_mit_schwimmbad",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/ALF_mit_schwimmbad.jpg/500px-ALF_mit_schwimmbad.jpg",
+   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/ALF_mit_schwimmbad.jpg/500px-ALF_mit_schwimmbad.jpg",
+   "w": 500,
+   "h": 375,
+   "titel": "Der Moselort Alf mit Schwimmbad (2006) – berühmt für geklaute Ortsschilder",
+   "urheber": "Joerg Hammes (Fockel007, de.wikipedia)",
+   "lizenz": "Gemeinfrei (Public domain)",
+   "lizenz_url": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:ALF_mit_schwimmbad.jpg"
+  }
+ },
+ "quellen": [
+  {
+   "t": "Wikipedia (de): Alf (Fernsehserie)",
+   "u": "https://de.wikipedia.org/wiki/Alf_(Fernsehserie)",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF (TV series)",
+   "u": "https://en.wikipedia.org/wiki/ALF_(TV_series)",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): List of ALF episodes",
+   "u": "https://en.wikipedia.org/wiki/List_of_ALF_episodes",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF (character)",
+   "u": "https://en.wikipedia.org/wiki/ALF_(character)",
+   "art": ""
+  },
+  {
+   "t": "PC Games: Kult-Serie Alf – Wie ein haariges Alien größer als David Hasselhoff wurde",
+   "u": "https://www.pcgames.de/ALF-Serie-267780/Specials/Kult-Serie-Alf-Wie-ein-haariges-Alien-groesser-als-David-Hasselhoff-wurde-1436285/",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Bernie Brillstein",
+   "u": "https://en.wikipedia.org/wiki/Bernie_Brillstein",
+   "art": ""
+  },
+  {
+   "t": "MeTV: The true story of how ALF sneezed and got his own TV show",
+   "u": "https://metv.com/stories/the-true-story-of-how-alf-sneezed-and-got-his-own-tv-show",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF: The First Adventure",
+   "u": "https://en.wikipedia.org/wiki/ALF:_The_First_Adventure",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF: The Animated Series",
+   "u": "https://en.wikipedia.org/wiki/ALF:_The_Animated_Series",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF Tales",
+   "u": "https://en.wikipedia.org/wiki/ALF_Tales",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF (video game)",
+   "u": "https://en.wikipedia.org/wiki/ALF_(video_game)",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (de): Tommi Piper",
+   "u": "https://de.wikipedia.org/wiki/Tommi_Piper",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Project: ALF",
+   "u": "https://en.wikipedia.org/wiki/Project:_ALF",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (de): Alf – Der Film",
+   "u": "https://de.wikipedia.org/wiki/Alf_%E2%80%93_Der_Film",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Paul Fusco",
+   "u": "https://en.wikipedia.org/wiki/Paul_Fusco",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): ALF's Hit Talk Show",
+   "u": "https://en.wikipedia.org/wiki/ALF%27s_Hit_Talk_Show",
+   "art": ""
+  },
+  {
+   "t": "Digital Trends: Sony Pictures Animation – ALF is back in movie form (2012)",
+   "u": "https://digitaltrends.com/movies/sony-pictures-animation-alf-is-back-in-movie-form",
+   "art": ""
+  },
+  {
+   "t": "/Film: That 'ALF' Reboot Is No Longer Happening (2018)",
+   "u": "https://www.slashfilm.com/562300/alf-reboot-dead/",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Max Wright",
+   "u": "https://en.wikipedia.org/wiki/Max_Wright",
+   "art": ""
+  },
+  {
+   "t": "Rolling Stone: Max Wright, 'Alf' Star, Dead at 75 (2019)",
+   "u": "https://www.rollingstone.com/tv/tv-news/max-wright-alf-star-actor-dead-at-75-852869/",
+   "art": ""
+  },
+  {
+   "t": "Shout! Factory: Multi-year agreement grants exclusive U.S. distribution rights to ALF (2022)",
+   "u": "https://www.shoutfactory.com/blog/multi-year-agreement-grants-shout-factory-exclusive-u-s-distribution-rights-to-alf-pop-culture-television-library-created-by-tom-patchett-and-paul-fusco",
+   "art": ""
+  },
+  {
+   "t": "Business Wire: Maximum Effort Channel partners with Paul Fusco and Shout! Studios (24.07.2023)",
+   "u": "https://businesswire.com/news/home/20230724119350/en/Ryan-Reynolds%E2%80%99-Maximum-Effort-Channel-Partners-With-ALF-Creator-Paul-Fusco-Alongside-Shout%21-Studios-to-Integrate-New-Original-ALF-Content-Into-Upcoming-ALF-Marathon",
+   "art": ""
+  },
+  {
+   "t": "kino.de: Nach 33 Jahren: neuer ALF-Content – doch Fans dürften enttäuscht sein (2023)",
+   "u": "https://www.kino.de/serie/alf-1990/news/nach-33-jahren-marvel-star-produziert-neuen-alf-content-doch-fans-duerften-enttaeuscht-sein/",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Benji Gregory",
+   "u": "https://en.wikipedia.org/wiki/Benji_Gregory",
+   "art": ""
+  },
+  {
+   "t": "Rolling Stone: Benji Gregory, Star of 'Alf,' Dead at 46 (2024)",
+   "u": "https://www.rollingstone.com/tv-movies/tv-movie-news/benji-gregory-alf-star-dead-obituary-1235057536/",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Anne Schedeen",
+   "u": "https://en.wikipedia.org/wiki/Anne_Schedeen",
+   "art": ""
+  },
+  {
+   "t": "TVLine: Anne Schedeen, ALF's Kate Tanner, Dead At 77 (Juni 2026)",
+   "u": "https://www.tvline.com/2194085/anne-schedeen-dead-alf-kate-tanner-obituary/",
+   "art": ""
+  },
+  {
+   "t": "The Hollywood Reporter: Anne Schedeen dead at 77 (Juni 2026)",
+   "u": "https://www.hollywoodreporter.com/tv/tv-news/anne-schedeen-dead-alf-actress-dead-at-77-1236621718/",
+   "art": ""
+  },
+  {
+   "t": "TVLine: 40 Years Ago Today: NBC Launched A Sci-Fi Sitcom … (Sept. 2026)",
+   "u": "https://www.tvline.com/2254456/alf-nbc-sci-fi-sitcom-40-year-anniversary/",
+   "art": ""
+  },
+  {
+   "t": "Space.com: 40 years later 'ALF' is still the model for relatable alien shows (2026)",
+   "u": "https://www.space.com/entertainment/space-movies-shows/40-years-later-alf-is-still-the-model-for-relatable-alien-shows",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Tom Patchett",
+   "u": "https://en.wikipedia.org/wiki/Tom_Patchett",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Michu Meszaros",
+   "u": "https://en.wikipedia.org/wiki/Michu_Meszaros",
+   "art": ""
+  },
+  {
+   "t": "ALFsplaining: Extrasplaining – Al Jean Interview (März 2025)",
+   "u": "https://www.audible.com/es_US/podcast/Extrasplaining-Al-Jean-Interview/B0F28GGHM5",
+   "art": ""
+  },
+  {
+   "t": "ALFsplaining: Extrasplaining – Mike Reiss Interview (März 2025)",
+   "u": "https://www.audible.com/es_US/podcast/Extrasplaining-Mike-Reiss-Interview/B0DZWKL9YS",
+   "art": ""
+  },
+  {
+   "t": "Mental Floss: Out of This World – An Oral History of ALF (2016)",
+   "u": "https://www.mentalfloss.com/article/86458/out-world-oral-history-alf",
+   "art": ""
+  },
+  {
+   "t": "Fox News: 'ALF' star Anne Schedeen dead at 77 (15.06.2026)",
+   "u": "https://www.foxnews.com/entertainment/alf-star-anne-schedeen-played-beloved-sitcom-mom-kate-tanner-dead-77.amp",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Andrea Elson",
+   "u": "https://en.wikipedia.org/wiki/Andrea_Elson",
+   "art": ""
+  },
+  {
+   "t": "Fox News: Benji Gregory's cause of death revealed (Sept. 2024)",
+   "u": "https://www.foxnews.com/entertainment/alf-child-star-benji-gregorys-cause-death-revealed",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Liz Sheridan",
+   "u": "https://en.wikipedia.org/wiki/Liz_Sheridan",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): John LaMotta",
+   "u": "https://en.wikipedia.org/wiki/John_LaMotta",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Josh Blake (actor)",
+   "u": "https://en.wikipedia.org/wiki/Josh_Blake_(actor)",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Anne Meara",
+   "u": "https://en.wikipedia.org/wiki/Anne_Meara",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Paul Dooley",
+   "u": "https://en.wikipedia.org/wiki/Paul_Dooley",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Bill Daily",
+   "u": "https://en.wikipedia.org/wiki/Bill_Daily",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Jim J. Bullock",
+   "u": "https://en.wikipedia.org/wiki/Jim_J._Bullock",
+   "art": ""
+  },
+  {
+   "t": "Mental Floss: 25 Fun Facts About ALF",
+   "u": "https://www.mentalfloss.com/article/55889/25-fun-facts-about-alf",
+   "art": ""
+  },
+  {
+   "t": "MeTV: How the German actor who voiced Sulu and Little Joe turned ALF into a pop star",
+   "u": "https://metv.com/stories/how-the-german-actor-who-voiced-sulu-and-little-joe-turned-alf-into-a-pop-star",
+   "art": ""
+  },
+  {
+   "t": "t-online (dpa): Jubiläum – 35 Jahre Alf (2021)",
+   "u": "https://www.t-online.de/unterhaltung/tv/id_90841840/jubilaeum-flauschiger-anarchist-mit-vorliebe-fuer-katzen-35-jahre-alf.html",
+   "art": ""
+  },
+  {
+   "t": "TheWrap: Ryan Reynolds Revives 'ALF' on Maximum Effort Channel (2023)",
+   "u": "https://thewrap.com/ryan-reynolds-alf-maximum-effort-channel-video",
+   "art": ""
+  },
+  {
+   "t": "Sega Retro: ALF",
+   "u": "https://segaretro.org/ALF",
+   "art": ""
+  },
+  {
+   "t": "CBR: This ThunderCats/ALF Fan Theory Is the Most '80s Thing You'll Ever Read (Reddit-Theorie)",
+   "u": "https://www.cbr.com/thundercats-alf-fan-theory/",
+   "art": ""
+  },
+  {
+   "t": "Listverse: 10 far out theories about beloved sitcoms (2020)",
+   "u": "https://listverse.com/2020/08/14/10-far-out-theories-about-beloved-sitcoms/",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (en): Melmac (Geschirr)",
+   "u": "https://en.wikipedia.org/wiki/Melmac",
+   "art": ""
+  },
+  {
+   "t": "Looper: Things Only Adults Notice In ALF",
+   "u": "https://www.looper.com/214915/things-only-adults-notice-in-alf/",
+   "art": ""
+  },
+  {
+   "t": "JustWatch Deutschland: ALF",
+   "u": "https://www.justwatch.com/de/Serie/ALF",
+   "art": ""
+  },
+  {
+   "t": "fernsehserien.de: ALF – News (u. a. RTL+, März 2022)",
+   "u": "https://www.fernsehserien.de/alf/news",
+   "art": ""
+  },
+  {
+   "t": "GIGA: ALF im Stream",
+   "u": "https://www.giga.de/artikel/alf-im-stream--xgwf7fp55x",
+   "art": ""
+  },
+  {
+   "t": "FlixPatrol: ALF – Streaming",
+   "u": "https://flixpatrol.com/title/alf/streaming/",
+   "art": ""
+  },
+  {
+   "t": "ALFsplaining (Podcast) – Folgenliste",
+   "u": "https://audible.ca/podcast/ALFsplaining/episodes/B0CWTDR2SG",
+   "art": ""
+  },
+  {
+   "t": "Wikipedia (de): Alf (Gemeinde)",
+   "u": "https://de.wikipedia.org/wiki/Alf_(Gemeinde)",
+   "art": ""
+  }
+ ]
+}

@@ -16,3 +16,19 @@ Ziel: arbeit/gral/daten/ernaehrung-fitness.json (>= 8 Kategorien)
 - Rudergerät: Concept2 RowErg PM5 1.145-1.195 €; StiWa 1/2025: Christopeit WP 5000 gut 2,2; WaterRower Eiche, Domyos 500B (~450 €) gut
 - Tracker: Oura Ring 5 (40 % kleiner, prüfen), Apple Watch S11 24h Akku, Garmin FR 970; Polar Loop $199/£149,50 ohne Abo, 8 Tage
 - Kurzhanteln: Bowflex 552 Rückruf (Platten lösen sich); PowerBlock Elite/Pro EXP erweiterbar; Nüobell rund
+## Notizen 2
+- WebFetch nur für erlaubte Domains (huel, fitbook, kitchenstories gesperrt) -> nur WebSearch
+- Huel EU: 17 Mahlzeiten ab 2,29 €/Mahlzeit; Huel RTD 16x500ml 48,60 inkl 4 € Pfand; Black RTD 35 g Prot
+- Plenny Shake v4 25 g Prot; Plenny Shake Pro 40 g/400 kcal, 2,49 € einmalig (NL ab 6/2026)
+- Mana Origin Mark 8: 86 g=400 kcal, 21 g Prot, Soja/Erbse/Hafer/Reis/Kürbis/Chlorella, Algenöl
+- Saturo Original 500 ml: 500 kcal, 25 g Prot (Soja), 11 g Zucker, Isomaltulose; ~4,50 €; Pulver 1,85 €
+- yfood Classic 500 kcal 30 g Prot; 3,99 € (Abo 3,39)
+- Bulk Pure Whey: FITBOOK Vanille-Test Jan 2026 Sieger
+- Öko-Test 7/2025 Elektrolyte: 25 Produkte, keins gut; Na max 1150 mg/L, >=20 g KH/L; Elotrans Reload befriedigend, kein Sportgetränk
+- Laufschuh: Novablast 6 (Juli 2026, $155/£140, RunRepeat 39,2/32,1 mm, 253 g US9); Ghost 18 ($150, Rebound 52/58 %); Velocity Nitro 4 224 g, £110, PUMAGRIP
+- Uhr: FR970 UVP 749,99, jetzt ~620 €, LED+EKG, 15 Tage/26 h GPS; Coros Pace 4 $249/£229, 19 Tage
+- Ringe: Oura Ring 5 28.5.2026 ab $399, 6-9 Tage, Abo 5,99; RingConn Gen 2 Air 239 € (157 im Deal), kein Abo, keine Apnoe; Gen 2 mit Apnoe
+- Polar Loop $199/£149,50, 8 Tage, kein Abo
+- PowerBlock Pro EXP Stage 3 32->41 kg; Sport EXP Stage1 469 € (perform-better)
+- StiWa Rudergeräte 1/2025: Christopeit WP 5000 gut 2,2; WaterRower Eiche; Domyos 500B ~450 €
+Plan: 10 Kategorien (KN Pulver, KN Trink, Protein, Kreatin, Elektrolyte, Kurzhanteln, Rudergerät, Laufuhr, Ring/Band, Laufschuhe)
