@@ -1,7 +1,6 @@
 # Fortschritt: gral-buecher Geist & Gesellschaft
 - [x] Start, Fortschrittsdatei angelegt
-- [ ] Format von buecher-deutsch.json / buecher-weltliteratur.json angesehen
-- [ ] Recherche (WebSearch) je Kategorie
-- [ ] JSON schreiben: arbeit/gral/daten/buecher-geist-gesellschaft.json
-- [ ] python3-Prüfung
-Nächster Schritt: Format ansehen
+- [x] Format angesehen (wie buecher-weltliteratur.json/buecher-deutsch.json: bereich, stand, hinweise[], kategorien[{id,name,warum_wichtig,gral{produkt,hersteller,jahr,sprache_original,deutsche_ausgabe,preis_ca_eur,preis_hinweis,warum,einzigartig{},links[],bild?},preis_leistung{...,kostenlos_url?},geheimtipp{...,worauf_die_leute_schwoeren},alternativen[],fuer_wen,lesezeit_ca_h,gemeinfrei,gemeinfrei_hinweis,kostenlos_lesen_url,worauf_achten,vermeiden,quellen[],sicherheit,neu_pruefen}]})
+- Plan 16 Kat.: philosophie-einstieg (Sofies Welt/Nagel/Warburton), philosophie-geschichte (Russell/Störig/Weischedel), philosophie-grundwerke (Platon Staat/Apologie/Montaigne), psychologie (Kahneman/.../Sacks), oekonomie-einstieg (Mankiw/.../Harford), oekonomie-klassiker (Smith/.../Heilbroner), geschichte-welt (Harari/Gombrich/Frankopan), geschichte-deutschland (Winkler/bpb/Haffner), antike-rom (Beard SPQR/Mommsen frei/Weeber), politik-staat (Machiavelli/frei/Tocqueville), soziologie (Weber PE/frei/Goffman; ISA-Liste), religionen (Glasenapp? H.Smith?/.../W.James), rechtschreibung (Duden 1/Regelwerk frei/Duden 9), stil (W.Schneider/.../Engel Stilkunst), rhetorik (Aristoteles/Schopenhauer/...), recht-laien (Wesel/gesetze-im-internet/Jhering), kunstgeschichte (Gombrich/.../Berger), musikgeschichte (?/.../A.Ross)
+- Notizen: arbeit/gral/notizen/bgg-recherche.md
+Nächster Schritt: Recherche per WebSearch

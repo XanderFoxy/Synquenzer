@@ -20,6 +20,10 @@ async function neu(b, opt = {}) {
     Object.defineProperty(document, 'hidden', { get: () => vis === 'hidden', configurable: true });
     window.__sichtbar = (v) => { vis = v ? 'visible' : 'hidden'; document.dispatchEvent(new Event('visibilitychange')); window.dispatchEvent(new Event(v ? 'pageshow' : 'pagehide')); };
     window.__stumm = (an) => { for (const s of window.__stroeme) for (const t of s.getAudioTracks()) { Object.defineProperty(t, 'muted', { get: () => an, configurable: true }); t.dispatchEvent(new Event(an ? 'mute' : 'unmute')); } };
+    // Wake Lock als Attrappe: zählt, wie viele Sperren gerade gehalten werden (bei „hidden“ gibt das System sie frei)
+    window.__wl = 0; const offen = new Set();
+    Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: { request: async () => { if (vis !== 'visible') throw new DOMException('hidden', 'NotAllowedError'); const s = new EventTarget(); s.released = false; s.release = async () => { if (s.released) return; s.released = true; offen.delete(s); window.__wl = offen.size; s.dispatchEvent(new Event('release')); }; offen.add(s); window.__wl = offen.size; return s; } } });
+    document.addEventListener('visibilitychange', () => { if (vis === 'hidden') for (const s of [...offen]) s.release(); });
     window.__lt = []; try { new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__lt.push(Math.round(e.duration)); }).observe({ type: 'longtask', buffered: true }); } catch (e) { /* egal */ }
   }, PROFIL);
   const p = await ctx.newPage();
@@ -34,7 +38,7 @@ const zustand = async (p) => ({
   durch: await p.locator('.tr-durch').first().innerText(), phase: await p.locator('.tr-phase').first().innerText(),
   knopf: await p.locator('.tr-start-text').first().innerText(), vonVorn: await p.locator('.tr-vonvorn').first().isVisible(),
   hinweis: (await p.locator('.tr-hinweis').first().innerText()).slice(0, 90),
-  ctx: await p.evaluate(() => window.__ctxe.map((c) => c.state).join(',')), stroeme: await p.evaluate(() => window.__stroeme.length),
+  ctx: await p.evaluate(() => window.__ctxe.map((c) => c.state).join(',')), stroeme: await p.evaluate(() => window.__stroeme.length), wach: await p.evaluate(() => window.__wl),
 });
 const schneller = async (p, n = 14) => { for (let i = 0; i < n; i++) { const k = p.locator('.tr-tempo button[aria-label="Schneller"]').first(); if (await k.isDisabled()) break; await k.tap(); } };
 const warte = async (p, f, max = 60000) => { const t0 = Date.now(); while (Date.now() - t0 < max) { if (await f()) return true; await p.waitForTimeout(100); } return false; };
@@ -140,6 +144,27 @@ const SZ = {
     const nach = await zustand(p);
     const letzte = await naechsterFertig(p, pause.chips.length);
     return { halten: halten.replace(/\n/g, ' | '), pause, nach, letzte, chipsEnde: (await zustand(p)).chips, fehler };
+  },
+  async wachUhr(b) { // Warm-up-Uhr und Mitsingen: Bildschirm bleibt an, solange sie laufen
+    const { p, fehler } = await neu(b);
+    await p.goto(U + '#warmup/the-wall'); await p.waitForTimeout(1200);
+    const k = p.locator('#ansicht button', { hasText: 'Zeit starten' }).first();
+    await k.tap(); await p.waitForTimeout(1300);
+    const uhrAn = await p.evaluate(() => window.__wl);
+    await p.evaluate(() => window.__sichtbar(false)); await p.waitForTimeout(300); const uhrWeg = await p.evaluate(() => window.__wl);
+    await p.evaluate(() => window.__sichtbar(true)); await p.waitForTimeout(300); const uhrZurueck = await p.evaluate(() => window.__wl);
+    await p.locator('#ansicht button', { hasText: 'Pause' }).first().tap(); await p.waitForTimeout(200);
+    const uhrPause = await p.evaluate(() => window.__wl);
+    await p.goto(U + '#mitsingen/the-wall'); await p.waitForTimeout(500);
+    await warte(p, async () => !(await p.locator('.ms-steuer .rund-knopf, #ansicht .rund-knopf').first().isDisabled()), 30000);
+    const pk = p.locator('#ansicht .rund-knopf').first();
+    await pk.tap({ force: true }); await p.waitForTimeout(1200); const msAn = await p.evaluate(() => window.__wl);
+    await p.evaluate(() => window.__sichtbar(false)); await p.waitForTimeout(300); await p.evaluate(() => window.__sichtbar(true)); await p.waitForTimeout(300);
+    const msNachWeg = await p.evaluate(() => window.__wl);
+    const label = await pk.getAttribute('aria-label');
+    await pk.tap({ force: true }); await p.waitForTimeout(800); const msWieder = await p.evaluate(() => window.__wl);
+    await pk.tap({ force: true }); await p.waitForTimeout(300); const msPause = await p.evaluate(() => window.__wl);
+    return { uhrAn, uhrWeg, uhrZurueck, uhrPause, msAn, msNachWeg, labelNachWeg: label, msWieder, msPause, fehler };
   },
 };
 (async () => {
