@@ -39,3 +39,4 @@
 - White Christmas: meist gespielte Aufnahme = Crosby-Neuaufnahme 19.3.1947 (1942er Master abgenutzt) – Wikipedia
 - Christmas Time Is Here: 2 Fassungen auf LP: Trio instrumental + Kinderchor St. Paul's Episcopal Church San Rafael – Wikipedia
 - The Christmas Song: Nat King Cole 1946 erste Aufnahme; 1961 Stereo (Ralph Carmichael) gilt als massgeblich – Wikipedia
+- Schutzfristenvergleich DE/USA: Abkommen 1892 (US-Werke in DE wie inlaendische, ohne Vergleich?) – Fortgeltung umstritten; BGH Tarzan I ZR 49/13 wandte WUA-Vergleich an. https://www.beck-aktuell.de/aus-der-njw/forum/forum-njw-2024-11-steamboat-willie-schutzfrist-abgelaufen-2024-03-12 ; https://rewis.io/urteile/urteil/nea-26-02-2014-i-zr-4913/ -> in JSON: schutz_bis = Tod+70 (DE-Regel), plus schutz_usa, plus Hinweis "umstritten, keine Rechtsberatung"

@@ -17,3 +17,8 @@ Stand: Start 29.11.
 
 ## Nächster Schritt
 - Recherche Referenzgericht DE (Belege), dann Bausteine je Land schreiben
+
+## Stand 2 (DE fertig)
+- Netz: nur Wikipedia (WebFetch) + WebSearch erreichbar; Tourismus-/Amtsseiten blockiert -> Quellen v. a. Wikipedia
+- FERTIG: daten/neu/bau-dach-west.json/DE.json (Referenz Bratwurst, 7 neue Gerichte: Bratwurst, Jägerschnitzel, Schweinebraten, Rouladen, Käsespätzle, Kartoffelsalat, Brezel, Schwarzwälder) – geprüft
+- Nächster: AT (Tafelspitz, Kaiserschmarrn, Apfelstrudel, Saftgulasch, Tiroler Speckknödel, Marillenknödel)
