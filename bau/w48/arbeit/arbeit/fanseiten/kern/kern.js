@@ -145,7 +145,7 @@
     h += bilderHtml(c.bilder);
     h += '<div class="karte-kopf"><div>' + (c.jahr ? '<span class="zl-jahr">' + esc(c.jahr) + '</span>' : '') +
       (titel ? '<h3>' + esc(titel) + '</h3>' : '') + (c.unter ? '<p class="unter">' + esc(c.unter) + '</p>' : '') + '</div>' + merkKnopf(c.id, merkT) + '</div>';
-    var chips = (c.plakette ? plakette(c.plakette) : '') + (c.chips || []).map(function (x) { return plakette({ t: x.t, ton: x.ton || '' }).replace('ton- ', 'ton-x '); }).join('');
+    var chips = (c.plakette ? plakette(c.plakette) : '') + (c.chips || []).map(function (x) { return x.ton ? plakette(x) : '<span class="chip">' + esc(x.t) + '</span>'; }).join('');
     if (c.status) chips += '<span class="chip">' + esc(c.status) + '</span>';
     if (chips) h += '<div class="chips">' + chips + '</div>';
     if (c.text) h += '<p class="text' + (lang ? ' klemm' : '') + '">' + esc(c.text) + '</p>';
@@ -432,7 +432,7 @@
         raf = requestAnimationFrame(function () {
           raf = 0;
           var karten = sp.children, links = sp.scrollLeft + 30, akt = 0;
-          for (var i = 0; i < karten.length; i++) if (karten[i].offsetLeft - sp.offsetLeft <= links) akt = i;
+          for (var i = 0; i < karten.length; i++) if (karten[i].offsetLeft <= links) akt = i;
           var knoepfe = $$('.zl-dekaden button', sp.closest('.zl')), wahl = null;
           knoepfe.forEach(function (k) { if (+k.dataset.i <= akt) wahl = k; });
           knoepfe.forEach(function (k) { k.classList.toggle('an', k === wahl); });
@@ -455,7 +455,7 @@
     if (el.classList.contains('karte')) el.classList.add('offen');
     var sp = el.closest('.zl-spur');
     var hin = function () {
-      if (sp) { sp.scrollLeft = el.offsetLeft - sp.offsetLeft - 16; sp.closest('.zl').scrollIntoView({ block: 'center' }); }
+      if (sp) { sp.scrollLeft = el.offsetLeft - 16; sp.closest('.zl').scrollIntoView({ block: 'center' }); }
       else el.scrollIntoView({ block: 'center' });
     };
     hin(); setTimeout(hin, 250);
@@ -557,7 +557,7 @@
   }
 
   // ---------- Router ----------
-  var vorwaerts = false, scrollMerk = {}, aktKey = '';
+  var vorwaerts = false, scrollMerk = {}, aktKey = '', stapel = 0;
   function route() {
     var h = location.hash.replace(/^#\/?/, '');
     var teil = h.split('?'), pfad = teil[0].split('/').filter(Boolean).map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
@@ -571,6 +571,8 @@
     if (aktKey) scrollMerk[aktKey] = window.scrollY;
     var r = route(), t = ++token;
     var zurueckNav = !vorwaerts;
+    if (vorwaerts) stapel++; else if (stapel > 0) stapel--;
+    if (r.art === 'start') stapel = 0;
     vorwaerts = false;
     aktKey = r.key;
     if (r.art === 'b') {
@@ -617,7 +619,7 @@
       sf = { v: '', g: '', h: '', s: '' }; var fe = $('[data-act="sfilter"]'); if (fe) fe.value = ''; serienFiltern(true);
     } else if (act === 'dekade') {
       var sp = $('.zl-spur', b.closest('.zl')), ziel = sp.children[+b.dataset.i];
-      if (ziel) sp.scrollTo({ left: ziel.offsetLeft - sp.offsetLeft - 16, behavior: 'smooth' });
+      if (ziel) sp.scrollTo({ left: ziel.offsetLeft - 16, behavior: 'smooth' });
     } else if (act === 'zl') {
       var spur = $('.zl-spur', b.closest('.zl')), w0 = spur.firstElementChild ? spur.firstElementChild.offsetWidth + 12 : 300;
       spur.scrollBy({ left: +b.dataset.r * w0, behavior: 'smooth' });
@@ -642,11 +644,8 @@
     img.closest('.bild').classList.add('kaputt');
   }, true);
   zurueck.addEventListener('click', function () {
-    if (history.length > 1 && document.referrer.indexOf(location.host) >= 0 || window.__tiefe > 0) history.back();
-    else location.hash = '#/start';
+    if (stapel > 0) history.back(); else { vorwaerts = true; location.hash = '#/start'; }
   });
-  window.__tiefe = 0;
-  window.addEventListener('hashchange', function () { window.__tiefe++; });
 
   var toastT = 0;
   function toast(text, knopf, fn) {

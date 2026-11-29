@@ -178,7 +178,7 @@ details.quellen a{display:inline-block;padding:4px 0;overflow-wrap:anywhere}
   font-weight:800;font-size:14px;cursor:pointer}
 .zl-dekaden button.an{background:var(--akzent-stark);color:var(--akzent-stark-text);border-color:transparent}
 .zl-wrap{position:relative;margin:0 calc(-1 * var(--gutter) - var(--sa-l)) 0 calc(-1 * var(--gutter) - var(--sa-r))}
-.zl-spur{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px calc(var(--gutter) + var(--sa-l)) 16px;
+.zl-spur{position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px calc(var(--gutter) + var(--sa-l)) 16px;
   scroll-padding:0 calc(var(--gutter) + var(--sa-l));scrollbar-width:none;overscroll-behavior-x:contain}
 .zl-spur::-webkit-scrollbar{display:none}
 .zl-spur .karte{flex:none;width:min(84vw,340px);scroll-snap-align:start;content-visibility:visible;padding-top:12px}
