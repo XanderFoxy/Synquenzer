@@ -15,3 +15,5 @@ Nächster Schritt: bgg_teil3.py (rechtschreibung, stil-schreiben, rhetorik, rech
 - gesetze-im-internet.de (amtlich, kostenlos) aus Wissen; James Gutenberg #621 belegt
 - [x] bgg_teil3.py (6 Kat.: rechtschreibung, stil-schreiben, rhetorik-argumentieren, recht-fuer-laien, kunstgeschichte, musikgeschichte) fertig + importierbar
 Nächster Schritt: bgg_bau.py (Zusammenbau, Prüfung, schreibt daten/buecher-geist-gesellschaft.json)
+- [x] bgg_bau.py fertig: arbeit/gral/daten/buecher-geist-gesellschaft.json geschrieben (125422 Bytes, 17 Kat., 5 Gral gemeinfrei, 4 Gratis-Links Gral, 4 Bilder), python3-Prüfung OK
+Nächster Schritt: nur noch Kurzbericht (4 Zeilen). FERTIG.
