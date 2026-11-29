@@ -14,3 +14,7 @@ Nächster Schritt: Testskript schreiben
   Schwein-Karte Nr. 11/21, 2,2 Bildschirme tief; Start ohne Link zu Themen; Suche Tiergott/Tiergötter/verteufelt = 0 Treffer;
   quer im Vers nur 1 Vers sichtbar (kein Nachbarvers).
 Nächster Schritt: Bilder ansehen, Zusatztest abN-Rückkehr, dann Plan
+- [x] 2b nav-test2.cjs: BUG Dossier über #/t/schwein/ab0 geöffnet, bis ab3 gelesen (y=5015), Vers, zurück -> y=577 (ab0-Anfang), Leseposition verloren (quer 3089 -> 387).
+  Suche: Göttertier/Verteufelung/Tiergötter/Elohim/Y-Chromosom = 0; "Ha-Adam" 27 Fehltreffer; "Eva" 14 Themen-Treffer (Evangelium?); Suche "Schwein": Dossier "Das Schwein" nicht zuerst, 20 von 26 gezeigt, flach.
+  Bilder angesehen: 04/06 (keine Abschnittsanzeige mitten im Dossier), 07 quer (nur 1 Vers, keine Pille), 09 (Pille überdeckt Notiz-Chip), 11 (Suche).
+Nächster Schritt: bau.py-Stellen für Suchindex nachsehen, dann navigation-plan.md schreiben
