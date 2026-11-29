@@ -7,3 +7,6 @@ Notizen je App -> arbeit/speicher/alltag-notizen/NN-app.md
 - Fortschrittsdatei angelegt
 ## Nächster Schritt
 - mein-vorteil/vorteile greppen
+- [x] Mein Vorteil erfasst -> arbeit/speicher/alltag-notizen/01-mein-vorteil.md (vorteile/ = nur Weiterleitung, liest vorteile-weg)
+## Nächster Schritt
+- Weltküche (push/weltkueche/app.js)

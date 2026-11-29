@@ -190,7 +190,8 @@
       });
     });
     // 3) Spalten je Takt und natürliche Breiten
-    function textBreite(s) { return s ? String(s).length * 6.9 + 2 : 0; }
+    function textBreite(s) { return s ? String(s).length * 6.4 + 2 : 0; }
+    var eng = breite < 520;
     var vorSpalte = null, rechtsFrei = -1e9, vorBinde = false, x = 0, spalten = [];
     st.takte.forEach(function (t) {
       var starts = [];
@@ -202,7 +203,7 @@
         sp.akz = sp.ev.some(function (e) { return e.noten.some(function (n) { return n.mitAkz; }); });
         sp.punkt = sp.ev.some(function (e) { return e.punkte > 0; });
         sp.seite = sp.ev.some(function (e) { return e.noten.some(function (n) { return n.seite; }); });
-        sp.w = 13 + 20 * Math.sqrt(Math.max(0.25, luecke)) + (sp.akz ? 9 : 0) + (sp.punkt ? 4 : 0) + (sp.seite ? 8 : 0);
+        sp.w = (eng ? 9 + 16 * Math.sqrt(Math.max(0.25, luecke)) : 12 + 20 * Math.sqrt(Math.max(0.25, luecke))) + (sp.akz ? 9 : 0) + (sp.punkt ? 4 : 0) + (sp.seite ? 8 : 0);
         var mitText = sp.ev.filter(function (e) { return e.sys === 1 && e.text; })[0];
         sp.text = mitText ? mitText.text : ''; sp.silbe = mitText ? mitText.silbe : '';
         sp.tw = textBreite(sp.text);
@@ -438,6 +439,7 @@
     for (var i = 0; i < t.spalten.length; i++) if (t.spalten[i].start === start) return t.spalten[i].i != null ? t.spalten[i].i : 'p' + i;
     return '';
   }
+  window.SATZ_LESEN = lesen; window.SATZ_SETZEN = setzen;
   window.SATZ_TEST = function (dateien, breite) {
     return Promise.all(dateien.map(function (d) { return fetch('../../../daten/noten/' + d).then(function (r) { return r.text(); }); })).then(function (xs) {
       return xs.map(function (x, i) {
