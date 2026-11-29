@@ -119,7 +119,7 @@ function burger(m, o) {
   const lagen = m.l.map((k) => SCHICHT[k]).filter(Boolean);
   const abstand = o.gross ? 2.5 : 0;
   const hoehe = lagen.reduce((s, [h]) => s + h, 0) + abstand * (lagen.length - 1);
-  const skala = Math.min(1, 150 / hoehe);
+  const skala = Math.min(1.3, 148 / hoehe, 224 / (w + 16));
   let y = 166;
   let s = '';
   m.l.forEach((k, i) => {
@@ -130,8 +130,10 @@ function burger(m, o) {
     s += `<g class="lay" style="--i:${i}">${zeichne(x, y, w, z + i)}</g>`;
     y -= abstand;
   });
-  const ty = r1(166 - 166 * skala);
-  return `<ellipse cx="120" cy="170" rx="${w / 2 + 6}" ry="6" fill="#000" opacity=".1"/><g transform="translate(${r1(120 - 120 * skala)} ${ty}) scale(${r1(skala * 1000) / 1000})">${s}</g>`;
+  // Stapel unten bei y=166; nach dem Skalieren so verschieben, dass er mittig steht (Unterkante bei ~ 92 + halbe Höhe)
+  const unten = Math.min(168, 92 + (hoehe * skala) / 2);
+  const ty = r1(unten - 166 * skala);
+  return `<ellipse cx="120" cy="${r1(unten + 4)}" rx="${r1((w / 2 + 6) * skala)}" ry="6" fill="#000" opacity=".1"/><g transform="translate(${r1(120 - 120 * skala)} ${ty}) scale(${r1(skala * 1000) / 1000})">${s}</g>`;
 }
 
 // ---------- weitere Vorlagen ----------
@@ -327,7 +329,7 @@ function muffin(m, o) {
 function wrap() {
   let s = `<ellipse cx="120" cy="166" rx="96" ry="7" fill="#000" opacity=".1"/>`;
   const haelfte = (dx, dy, rot) => `<g transform="translate(${dx} ${dy}) rotate(${rot} 0 0)"><path d="M-70 -26h90a30 30 0 0 1 0 60h-90a30 30 0 0 1 0-60z" fill="#efd9a7"/><circle cx="-40" cy="-10" r="3" fill="#cf9a52"/><circle cx="-10" cy="16" r="2.5" fill="#cf9a52"/><ellipse cx="22" cy="4" rx="26" ry="28" fill="#f4e3bb"/><ellipse cx="22" cy="4" rx="22" ry="24" fill="#7db548"/><rect x="8" y="-12" width="26" height="9" rx="4" fill="#d99a4a"/><rect x="10" y="4" width="22" height="8" rx="4" fill="#d99a4a"/><circle cx="34" cy="14" r="5" fill="#d9483b"/><path d="M6 18c6-4 10 2 16-2" stroke="#f2c14e" stroke-width="3" fill="none" stroke-linecap="round"/></g>`;
-  s += haelfte(88, 108, -10) + haelfte(150, 118, 8);
+  s += haelfte(92, 104, -8) + `<g transform="translate(240 0) scale(-1 1)">${haelfte(78, 122, -8)}</g>`;
   return s;
 }
 

@@ -27,3 +27,4 @@ Start: 2026-11-29
 - [x] Dunkel-Bilder ok; Zufall-Karte Plakette auf eigener Zeile. Schlussbau 194 Länder, 788 Gerichte, Version weltkueche-7-d2af9ba6. Nächster Schritt: Schlussläufe aller Tests
 - [x] Schlussläufe: pruefung 162 ok, logik 22 ok, offline 94 ok, gegenprobe siehe werkzeug-wk7/lauf-gegenprobe.txt. Version weltkueche-7-d2af9ba6. Nächster Schritt: Bericht
 - [x] B3d Suche schneller (patch_app_4.py: Land-Index statt localeCompare, Restzeilen lazy, Untertitel-Cache). Messung werkzeug-wk7/mess_suche.js: alt6 vs neu gleichauf (Rauschen ~50–57 ms bei 4x Drossel, Rechner Last 3). Version weltkueche-7-85f39d02. Nächster Schritt: Schlussläufe erneut
+- [x] FERTIG: alle Läufe grün (pruefung 162, logik 22, offline 94, gegenprobe 16). Version weltkueche-7-85f39d02. alt6-Auszug gelöscht (Sicherung bleibt in .sicherung/weltkueche-vor-7/). Offen: knoepfe.js nicht gelaufen. Bericht geschrieben.
