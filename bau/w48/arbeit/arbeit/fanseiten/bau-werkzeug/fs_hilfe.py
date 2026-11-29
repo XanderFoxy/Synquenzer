@@ -47,7 +47,7 @@ class Seite:
         return b
 
     def bild(self, id, **kw):
-        self.d['bilder'][id] = dict(id=id, **kw)
+        self.d['bilder'][id] = dict(id=id, **{k: v for k, v in kw.items() if v not in (None, '')})
 
     def wusst(self, text, ziel, titel=None, eigen=False):
         """Wusstest-du-Karte. titel = Überschrift (Thema/Frage); fehlt er, setzt wusstest_aufbereiten() den Titel des Ziel-Eintrags ein.

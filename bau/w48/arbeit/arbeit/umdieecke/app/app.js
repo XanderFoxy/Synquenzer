@@ -97,8 +97,8 @@
   function topKarte(km, t) {
     return '<a class="top" style="' + stil(km) + '" href="' + kniffLink(km.id, t.id) + '">' +
       '<span class="band">' + MOTIV(km.ic) + esc(km.t) + '<em>Kniff des Kapitels</em></span>' +
-      '<span class="inhalt">' + MOTIV(t.ic || km.ic) + '<span><h3>' + esc(t.t) + '</h3><p>' + esc(t.z || '') + '</p></span></span>' +
-      '<span class="fuss">' + sparMarken(t, true) + belegMarke(t) + gefahrMarke(t) + '</span></a>';
+      '<div class="inhalt">' + MOTIV(t.ic || km.ic) + '<div><h3>' + esc(t.t) + '</h3><p>' + esc(t.z || '') + '</p></div></div>' +
+      '<div class="fuss">' + sparMarken(t, true) + belegMarke(t) + gefahrMarke(t) + '</div></a>';
   }
   function zeile(km, k, extra) {
     var s = spar(k), mini = [];
@@ -386,14 +386,9 @@
     var zeig = r.slice(0, S.zeig);
     t.innerHTML = '<div class="zeilen">' + zeig.map(function (o) {
       var x = o[0], km = S.km[x[1]];
-      var k = { id: x[0], t: x[2], ic: x[10], gf: ['keine', 'vorsicht', 'finger_weg'][x[8]], my: x[9] };
-      var extra = '<span>' + esc(km.t) + '</span>';
-      if (x[4] > 0) k.ea = x[4], k.eb = 0;
-      var hh = zeile(km, k, extra);
-      if (x[4] > 0) hh = hh.replace('<span class="e">gratis</span>', '').replace('<span class="mini">', '<span class="mini"><span class="e">−' + eur(x[4]) + '</span>').replace(/<span class="e">−[^<]*<\/span>(?=<span class="e">−)/, '');
-      if (x[6] > 0) hh = hh.replace('<span class="mini">', '<span class="mini"><span>−' + min(x[6]) + '</span>');
-      else if (x[5] != null && x[8] < 2) hh = hh.replace('<span class="mini">', '<span class="mini"><span>' + min(x[5]) + '</span>');
-      return hh;
+      var k = { id: x[0], t: x[2], ic: x[10], gf: ['keine', 'vorsicht', 'finger_weg'][x[8]], my: x[9],
+        ea: x[4] > 0 ? x[4] : null, eb: x[4] > 0 ? 0 : null, ma: x[6] > 0 ? x[6] + (x[5] || 0) : null, mb: x[8] < 2 ? x[5] : null };
+      return zeile(km, k, '<span>' + esc(km.t) + '</span>');
     }).join('') + '</div>' + (r.length > S.zeig ? '<p class="mehr"><button type="button" class="knopf" data-mehr="1">' + (r.length - S.zeig) + ' weitere zeigen</button></p>' : '');
   }
 

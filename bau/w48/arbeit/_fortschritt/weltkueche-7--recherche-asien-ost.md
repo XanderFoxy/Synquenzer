@@ -1,5 +1,5 @@
 # Fortschritt weltkueche-7 recherche asien-ost
-Stand: Schritt 1 (Bestand gelesen, Plan steht). Alle 16 Länder stehen NUR in daten/asien_ost_suedost.json.
+Stand: Schritt 2 – CN.json fertig (7 neu). Weiter mit JP.
 Bausteine: daten/neu/bau-asien-ost.json/<ISO2>.json  (je Land fertiges Objekt im Zielschema)
 Ziel: daten/neu/asien-ost.json
 
@@ -23,3 +23,6 @@ LA +3: Tam mak hoong, Khao piak sen, Or lam ; BN +1: Nasi katok ; TL +1: Ikan sa
 - East Timorese cuisine Wikipedia: Ikan sabuko = Makrele in Tamarinde mit Basilikum, Chili; kein Nationalgericht genannt
 ## Nächster Schritt
 Kurz-Faktencheck (Chilli crab Jahre, Pho Kulturerbe 2024, PH Adobo Gesetzentwurf), dann Bausteine je Land schreiben.
+- Fakten geprüft: Chilli crab (1956 Karren, 1963 Palm Beach – vorhandener Eintrag stimmt), Bibimbap (Gijae japgi/Hondonban stimmt), Pho Hanoi+Nam Dinh 2024 nationales immat. Kulturerbe, PH Adobo-Gesetzentwurf HB 3926 (2014) nicht verabschiedet (inquirer 581281), Har gow Wufeng, Gruenes Curry 1908–1926, Xiaolongbao Nanxiang (Huang Mingxian nicht in en-wiki -> nicht namentlich)
+- Konvention: referenz.quelle = Liste {titel,url}; korrekturen.quelle = URL-String (wie Geschwister dach-west.json)
+- Fertig: CN.json

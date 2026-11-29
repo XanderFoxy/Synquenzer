@@ -109,7 +109,7 @@ main{max-width:1100px;margin:0 auto;padding:0 var(--gr) calc(40px + env(safe-are
 .uts{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
 .uts::-webkit-scrollbar{display:none}
 .uts a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;background:var(--karte);border:1.5px solid var(--linie2);text-decoration:none;font-size:14px;white-space:nowrap}
-.ut{scroll-margin-top:120px}
+.ut{scroll-margin-top:calc(124px + env(safe-area-inset-top))}
 .ut h2{font-size:21px;margin:24px 0 2px}
 .ut .ub{color:var(--tinte2);font-size:14px;margin:0 0 10px}
 .zeilen{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:8px}

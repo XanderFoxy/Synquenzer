@@ -75,7 +75,7 @@ def baue(F, thema, alle_themen):
     start = {'id': thema, 'titel': norm['titel'], 'untertitel': norm['untertitel'], 'stand': norm['stand'], 'hinweis': norm['hinweis'],
              'anzahl': gesamt, 'bereiche': bereiche_meta, 'kacheln': kacheln, 'wusstest': norm['wusstest'], 'geschwister': geschwister,
              'kachelfarben': T['kachelfarben'], 'genrefarben': T.get('genrefarben'), 'genresymbole': T.get('genresymbole'),
-             'symbole': T.get('symbole'), 'vorschlaege': T.get('vorschlaege', []), 'anzahl_wort': T.get('anzahl_wort'), 'ueber': T.get('ueber', []), 'version': ''}
+             'symbole': T.get('symbole'), 'strip': norm.get('strip'), 'vorschlaege': T.get('vorschlaege', []), 'anzahl_wort': T.get('anzahl_wort'), 'ueber': T.get('ueber', []), 'version': ''}
     # CSS
     vars_ = ''.join('--%s:%s;' % (k, v) for k, v in T['farben'].items())
     css = ':root{%scolor-scheme:%s}\n' % (vars_, T['color_scheme']) + open(os.path.join(F, 'kern', 'kern.css')).read() + '\n' + T.get('extra_css', '') + '\n'
@@ -119,7 +119,7 @@ def baue(F, thema, alle_themen):
                 '<div class="toast" id="toast" role="status"></div>\n<template id="hero">%s</template>\n'
                 '<script type="application/json" id="start">%s</script>\n<script src="app.js?v=%s" defer></script>\n</body>\n</html>\n') % (
             html.escape(T['name']), html.escape(T['beschreibung']), T['theme_color'], T['color_scheme'], html.escape(T['kurzname']), sb,
-            '<link rel="preconnect" href="https://upload.wikimedia.org">\n' if hat_bilder else '',
+            '<link rel="preconnect" href="https://upload.wikimedia.org">\n<link rel="preconnect" href="https://thumb.wikimedia.org">\n' if hat_bilder else '',
             ''.join('<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>\n' % html.escape(v) for v in T.get('vorladen', [])), version,
             S('<path d="M15 5l-7 7 7 7"/>'), html.escape(norm['titel']),
             S('<path d="M3 11l9-7 9 7"/><path d="M5 9.8V20h14V9.8"/><path d="M10 20v-5h4v5"/>'),

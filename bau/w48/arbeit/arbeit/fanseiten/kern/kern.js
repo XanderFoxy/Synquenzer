@@ -332,7 +332,7 @@
               }).join('') + '</ul>' + (t.q && t.q.length ? '<div class="pg-q">' + quellenHtml(t.q) + '</div>' : '') + '</article>';
           }).join('') + '</div></section>';
       case 'strip':
-        return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + stripHtml(b, false, b.id) + '</section>';
+        return '<section class="block" id="a-' + b.id + '">' + stripHtml(b, false, b.id) + quellenHtml(b.q) + '</section>';
       case 'streifen':
         ctx.bloecke = ctx.bloecke || {}; ctx.bloecke[b.id] = b;
         return '<section class="block" id="a-' + b.id + '">' + titelHtml(b) + (b.intro ? '<p class="unter" style="margin:-4px 0 10px">' + esc(b.intro) + '</p>' : '') + streifenHtml(b) + quellenHtml(b.q) + '</section>';
