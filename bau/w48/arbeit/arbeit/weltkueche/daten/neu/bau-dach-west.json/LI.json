@@ -1,0 +1,71 @@
+{
+ "land": "Liechtenstein",
+ "iso2": "LI",
+ "referenz": {
+  "name_des_gerichts": "Käsknöpfle",
+  "schon_vorhanden": true,
+  "warum": "Käsknöpfle werden von Liechtenstein Tourismus und in der Wikipedia-Liste der Nationalgerichte als Nationalgericht geführt und sind das im In- und Ausland bekannteste Liechtensteiner Gericht. Ehrlich zum Streit: Eine Broschüre der Liechtensteiner Regierung (2025) nennt den „Tüergga-Rebel“ (Ribel) ausdrücklich die Nationalspeise – der Ribel ist das ältere Alltagsessen, Käsknöpfle sind heute beliebter und bekannter. Die App sollte beide als Nationalgerichte zeigen, Käsknöpfle zuerst.",
+  "quelle": [
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt Liechtenstein", "url": "https://en.wikipedia.org/wiki/National_dish"},
+   {"titel": "Käsknöpfle – Liechtenstein Tourismus", "url": "https://tourismus.li/en/activities/gastronomy-wine/delights-from-liechtenstein/kaesknoepfle"},
+   {"titel": "Länderbroschüre der Regierung des Fürstentums Liechtenstein (2025)", "url": "https://medienportal.regierung.li/files/attachments/20250225-broschuere-digitale-version-final-doppelseiten.pdf"}
+  ]
+ },
+ "korrekturen": [
+  {
+   "gericht": "Käsknöpfle (Käsespätzle) (europa_nord_ost.json)",
+   "feld": "herkunft",
+   "alt": "Käsknöpfle gelten als Nationalgericht Liechtensteins.",
+   "neu": "Käsknöpfle gelten als Nationalgericht Liechtensteins; eine Broschüre der Regierung nennt allerdings den Ribel (Tüergga-Rebel) die Nationalspeise.",
+   "grund": "Widerspruch zwischen den beiden Dateien: europa_west_sued.json nennt beim Ribel die Regierungsbroschüre. Beide Angaben stimmen, sie müssen nur nebeneinander stehen.",
+   "quelle": "https://medienportal.regierung.li/files/attachments/20250225-broschuere-digitale-version-final-doppelseiten.pdf"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Hafalaab (Mais-Mehl-Klöße in Schinkenbrühe)",
+   "original": "Hafalaab / Hafaläb",
+   "kurz": "Handgroße Klöße aus Mais- und Weizenmehl, sanft in einer Brühe von Rauchschinken oder Speck gezogen – das sättigende Bauernessen aus dem Liechtensteiner Rheintal.",
+   "herkunft": "Hafalaab ist eine alte Liechtensteiner Spezialität aus der Zeit, als Mais (im Rheintal „Türggen“) und Geräuchertes die wichtigsten Vorräte der Bauernfamilien waren – ähnlich wie beim Ribel. Die Wikipedia beschreibt es als Suppe mit Schinken oder Speck und Maismehlklößen. Laut dem Rezept von Liechtenstein Tourismus werden die Teigstücke etwa 30 Minuten in Salzwasser oder Gerstensuppe gezogen, ohne zu kochen, und Reste lassen sich danach in Butter anbraten. Ein Entstehungsdatum ist nicht belegt.",
+   "urrezept": "Teig aus Maisgrieß, Weizenmehl, Eiern, Milch oder Wasser und Salz, mit dem Löffel zu Laibchen geformt und in der Brühe von gekochtem Rauchfleisch oder Speck gegart; serviert mit dem Fleisch.",
+   "heute": "Selten geworden und vor allem in Familien und bei Traditionsanlässen gekocht; oft mit Rauchschinken in der Brühe oder in Scheiben in Butter gebraten als Beilage.",
+   "echt_tipps": [
+    "Klöße nur ziehen lassen – sprudelndes Wasser reißt sie auf",
+    "Mit nassem Löffel oder nassen Händen formen",
+    "Grober Maisgrieß (Ribelmais) gibt den typischen Biss",
+    "Übrige Klöße am nächsten Tag in Scheiben in Butter knusprig braten"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "Rauchschinken oder geräucherter Bauchspeck am Stück"},
+    {"menge": 2, "einheit": "l", "zutat": "Wasser"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Lorbeerblatt"},
+    {"menge": 200, "einheit": "g", "zutat": "Maisgrieß (Ribelmais oder Polentagrieß)"},
+    {"menge": 200, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Eier"},
+    {"menge": 250, "einheit": "ml", "zutat": "Milch"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 2, "einheit": "EL", "zutat": "Schnittlauchröllchen"},
+    {"menge": 30, "einheit": "g", "zutat": "Butter (zum Anbraten, nach Belieben)"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Schinken oder Speck mit Zwiebel und Lorbeer im Wasser aufkochen und bei kleiner Hitze 60 Minuten köcheln lassen. Fleisch herausnehmen, Brühe abschmecken.",
+    "Milch erwärmen, Maisgrieß einrühren und 10 Minuten quellen lassen. Mehl, Eier und Salz unterarbeiten, bis ein fester, leicht klebriger Teig entsteht.",
+    "Mit einem nassen Esslöffel oder nassen Händen handtellergroße Laibchen formen.",
+    "Laibchen in die heiße, nicht mehr kochende Brühe legen und etwa 30 Minuten gar ziehen lassen.",
+    "Fleisch in Scheiben schneiden und mit den Klößen und etwas Brühe in tiefen Tellern servieren, mit Schnittlauch bestreuen. Reste später in Scheiben in Butter anbraten."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Hafalaab – Rezept, Liechtenstein Tourismus", "url": "https://en.tourismus.li/rezepte/detail/hafalaab-7b108298-eaff-4e73-b568-ea49725079f9.html"},
+    {"titel": "Liechtenstein cuisine – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Lokale Spezialität, selbst in den Nachbarländern kaum bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}
