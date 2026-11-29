@@ -40,3 +40,4 @@ Web-Recherche starten (Wikipedia de/en).
 - [x] Baustein 3 werkzeug/ld_pseudo.py (12 Pseudonyme, Zählung aus roh/ld_pseudonym_zeilen.txt + de-liste.wiki)
 - [ ] Baustein 2 werkzeug/ld_bau.py (MT/BS Diskografie + Zusammenbau) – als Nächstes
 - ld_bau.py läuft: erste JSON erzeugt (21+9 MT-Singles, 27 BS-Singles, 25 Alben, 261 Albumtitel); nun Qualitätsprüfung
+- Albenfix: BS-Albumartikel (Backstreet Dreams/Forever Blue/Body to Body) nachgeholt, 295 Albumtitel; Autoren-Hinweise eingedeutscht

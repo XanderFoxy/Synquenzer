@@ -244,7 +244,7 @@ def titelliste(txt):
             t = {'nr': n, 'titel': clean(f['title'])}
             if f.get('note'):
                 h = clean(re.sub(r'\{\{[^}]*\}\}', '', f['note'])).strip('() ')
-                h = h.replace('lyrics:', 'Text:').replace('featuring', 'mit').replace(') (', '; ')
+                h = h.replace('lyrics:', 'Text:').replace('featuring', 'mit').replace('feat.', 'mit').replace(') (', '; ')
                 t['hinweis'] = h
             for k, lab in (('writer', 'autor'), ('lyrics', 'text'), ('music', 'musik')):
                 if f.get(k): t[lab] = clean(f[k])
@@ -307,6 +307,9 @@ def album(e, kuenstler, art, alb_map, quelle):
     if txt:
         ib = infobox(txt)
         rec['produzenten'] = namen(ib.get('producer')) or credits_produzenten(txt) or None
+        for c in credits_produzenten(txt):
+            if rec['produzenten'] and c.replace(' (Ko-Produzent)', '').replace('Rodriguez', 'Rodríguez') not in rec['produzenten'] and c not in rec['produzenten']:
+                rec['produzenten'].append(c.replace('Rodriguez', 'Rodríguez'))
         h = autoren_hinweis(txt)
         rec['autoren'] = h or None
         rec['titelliste'] = titelliste(txt)
@@ -407,13 +410,14 @@ DATA = {
   },
   'leben': LEBEN,
   'modern_talking': {
-    'kurz': 'Pop-Duo aus Dieter Bohlen (Komponist, Texter, Produzent, Gesang im Refrain/Hintergrund) und Thomas Anders (Leadgesang); aktiv 1984–1987 und 1998–2003. Ko-Produzent der 80er-Jahre und bis 2000: Luis Rodríguez; ab 2001 u. a. Axel Breitung und Thorsten Brötzmann.',
+    'kurz': 'Pop-Duo aus Dieter Bohlen (Komponist, Texter, Produzent) und Thomas Anders (Leadgesang); aktiv 1984–1987 und 1998–2003. Die typischen hohen Falsett-Refrains sangen zusammen mit Bohlen und Anders die Studiosänger Rolf Köhler, Michael Scholz, Detlef Wiedeke und auf frühen Alben Birger Corleis. Vorbild für die Falsett-Chöre war laut Bohlen „Precious Little Diamond“ (Fox the Fox). Ko-Produzent bis 2000: Luis Rodríguez; ab 2001 u. a. Axel Breitung und Thorsten Brötzmann.',
+    'quelle_falsett': ['https://en.wikipedia.org/wiki/Modern_Talking', 'https://de.wikipedia.org/wiki/Modern_Talking'],
     'quelle': ['https://de.wikipedia.org/wiki/Modern_Talking', W_MT_DISKO, W_LUIS],
     'singles': mt_singles, 'promo_singles': mt_promo, 'studioalben': mt_alben, 'kompilationen': mt_kompi,
     'eps_und_sonderausgaben': mt_ep + mt_ddr, 'videoalben': mt_video, 'offizielle_versionen_und_remixe': versionen
   },
   'blue_system': {
-    'kurz': 'Musikprojekt von Dieter Bohlen 1987–1998 (Leadgesang, Komposition, Text, Produktion Bohlen; Chorgesang u. a. Rolf Köhler); Ko-Produzent bis 1994 laut Album-Infoboxen Luis Rodríguez.',
+    'kurz': 'Musikprojekt von Dieter Bohlen 1987–1998: Leadgesang, Komposition, Text und Produktion von Bohlen; Refrain- und Chorgesang laut en-Wikipedia-Albumcredits u. a. Rolf Köhler, Detlef Wiedeke, Michael Scholz. Ko-Produzent laut den Albumangaben meist Luis Rodríguez.',
     'quelle': ['https://de.wikipedia.org/wiki/Blue_System', 'https://en.wikipedia.org/wiki/Blue_System', W_BS_DISKO],
     'singles': bs_singles, 'studioalben': bs_alben, 'kompilationen': bs_kompi, 'videoalben': bs_video, 'sonderausgaben': bs_box
   },
