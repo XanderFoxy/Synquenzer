@@ -124,22 +124,37 @@ def pruefe(lekt):
         if '"' in "".join([l["erklaerung"], l["merksatz"], l["ziel"]]): fehler.append(f"{l['id']}: ASCII-Anfuehrungszeichen im Text")
     return fehler
 
-def wiki_kanonisch(url):
-    """Gibt (status, kanonischer Titel) per Wikipedia-API zurueck."""
-    m = re.match(r"https://(de|en)\.wikipedia\.org/wiki/(.+)", url)
-    if not m:
-        return None, None
-    lang, titel = m.group(1), urllib.parse.unquote(m.group(2))
-    api = f"https://{lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&titles=" + urllib.parse.quote(titel)
-    req = urllib.request.Request(api, headers={"User-Agent": "lehrplan-pruefung/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        d = json.load(r)
-    seiten = d["query"]["pages"]
-    for pid, p in seiten.items():
-        if pid == "-1" or "missing" in p:
-            return "fehlt", None
-        return "ok", p["title"]
-    return "fehlt", None
+def wiki_pruefen(urls):
+    """Prueft Wikipedia-URLs gebuendelt (max. 40 Titel je Anfrage) per API. Rueckgabe: {url: (status, kanonischer Titel)}."""
+    import time
+    erg, gruppen = {}, {}
+    for u in urls:
+        m = re.match(r"https://(de|en)\.wikipedia\.org/wiki/(.+)", u)
+        if not m:
+            erg[u] = ("nicht-wikipedia", None); continue
+        gruppen.setdefault(m.group(1), []).append((u, urllib.parse.unquote(m.group(2)).replace("_", " ")))
+    for lang, liste in gruppen.items():
+        for i in range(0, len(liste), 40):
+            teil = liste[i:i+40]
+            api = f"https://{lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&titles=" + urllib.parse.quote("|".join(t for _, t in teil))
+            for versuch in range(5):
+                try:
+                    req = urllib.request.Request(api, headers={"User-Agent": "lehrplan-pruefung/1.0"})
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        d = json.load(r)
+                    break
+                except Exception as e:
+                    if versuch == 4: raise
+                    time.sleep(5 * (versuch + 1))
+            q = d["query"]
+            norm = {x["from"]: x["to"] for x in q.get("normalized", [])}
+            redir = {x["from"]: x["to"] for x in q.get("redirects", [])}
+            vorhanden = {p["title"] for pid, p in q["pages"].items() if pid != "-1" and "missing" not in p}
+            for u, t in teil:
+                t1 = norm.get(t, t); t2 = redir.get(t1, t1)
+                erg[u] = ("ok", t2) if t2 in vorhanden else ("fehlt", None)
+            time.sleep(2)
+    return erg
 
 def main():
     lekt = []
@@ -154,19 +169,14 @@ def main():
     fehler = pruefe(out)
     if URLS:
         alle = sorted({q["url"] for l in out for q in l["quellen"]} | {q["url"] for q in META["quellen_allgemein"] if q["geprueft"]})
-        bericht = {}
-        for u in alle:
-            try:
-                st, t = wiki_kanonisch(u)
-            except Exception as e:
-                st, t = "fehler", str(e)
-            bericht[u] = (st, t)
-            if st == "fehlt" or st == "fehler":
-                fehler.append(f"URL {st}: {u} {t or ''}")
-            elif st == "ok":
+        bericht = wiki_pruefen(alle)
+        for u, (st, tt) in bericht.items():
+            if st != "ok":
+                fehler.append(f"URL {st}: {u}")
+            else:
                 soll = urllib.parse.unquote(u.split("/wiki/")[1]).replace("_", " ")
-                if soll != t:
-                    fehler.append(f"URL leitet um: {u} -> {t}")
+                if soll != tt:
+                    fehler.append(f"URL leitet um: {u} -> {tt}")
         with open(os.path.join(os.path.dirname(__file__), "url-bericht.json"), "w", encoding="utf-8") as f:
             json.dump(bericht, f, ensure_ascii=False, indent=1)
     plan = dict(META)

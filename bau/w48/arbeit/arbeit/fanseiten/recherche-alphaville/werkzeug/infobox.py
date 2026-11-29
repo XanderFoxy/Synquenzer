@@ -20,7 +20,7 @@ def tracks(t):
     for blk in re.findall(r'\{\{\s*Track ?list(?:ing)?(.*?)\n\}\}', t, re.S|re.I):
         hd = re.search(r'\|\s*headline\s*=\s*(.*)', blk)
         rows = {}
-        for m in re.finditer(r'\|\s*(title|writer|music|lyrics|note|length|extra)(\d+)\s*=\s*([^\n|]*(?:\[\[[^\]]*\]\][^\n|]*)*)', blk):
+        for m in re.finditer(r'\|\s*(title|writer|music|lyrics|note|length|extra)(\d+)\s*=[ \t]*([^\n]*)', blk):
             rows.setdefault(int(m.group(2)), {})[m.group(1)] = m.group(3).strip()
         aw = re.search(r'\|\s*all_writing\s*=\s*(.*)', blk)
         al = re.search(r'\|\s*all_lyrics\s*=\s*(.*)', blk)
