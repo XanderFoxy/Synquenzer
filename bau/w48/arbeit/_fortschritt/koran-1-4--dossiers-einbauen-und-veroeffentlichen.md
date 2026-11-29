@@ -16,6 +16,7 @@ Start: 2026-11-29
   [x] node --check 3 JS ok; Krypto-grep leer; notiz-Abgleich: keine neuen Inhalte (3 kurze Thesen-Etiketten/Titel standen schon in 1.3.1, erlaubte Thesen)
   [x] Übersicht: scratchpad/koran14/patch_uebersicht.py (index.html ver 1.4, apps.json 1.4 + kurz „20 Themen“ + 2 neue ausprobieren (4 gesamt), verlauf.json Woche 23.–29.11. Version 1.4 + 3 Punkte oben, jetzt 8 Punkte = Hinweis); einbetten.py ok. Sicherung vorher: scratchpad/koran14/uebersicht-vorher/
   [x] test.mjs wörtlich (arbeit/uebersicht/_test, prüft arbeit/uebersicht): „Alles in Ordnung.“ Gegen push-Kopie (scratchpad/koran14/uebersicht-test): 32 FEHLER – identisch vor/nach Änderung (Test veraltet: erwartet 22 Kacheln statt 28, Plaketten „Fassung 13/5“) -> nicht durch Koran verursacht
-  [ ] commit, push, ls-remote, sichern-einmal
-## Nächster Schritt
-Commit in scratchpad/push (nur koran/ + uebersicht/{index.html,apps.json,verlauf.json}), Push, ls-remote
+  [x] Commit c8f0f551 „Koran im Faktencheck 1.4: vier neue Dossiers, Prüfung 1.3.1“ (Elter 928c3662 = Garfield-Commit einer anderen Sitzung), Push im 1. Versuch, git ls-remote origin main = c8f0f551. Übersicht-Diff nur Koran (Gral-Eintrag der anderen Sitzung erhalten).
+  [x] sichern-einmal.sh
+## FERTIG
+Offen: test.mjs in arbeit/uebersicht ist veraltet (22 statt 28 Kacheln) – müsste nachgezogen werden; „Xander“ steht weiter in Dossier-Texten (alt und neu) und im Etikett „These Xander“.
