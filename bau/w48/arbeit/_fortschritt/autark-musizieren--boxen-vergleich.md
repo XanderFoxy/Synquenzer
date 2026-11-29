@@ -16,3 +16,4 @@ Notizen laufend: $S/arbeit/autark/daten/_notizen-boxen.md
 - Baustein 2 geschrieben: arbeit/autark/daten/_boxen_geraete2.py (13 Geräte: Cubes, Akku-PA, Netz/Studio). Nächster: _bau_boxen.py (Einordnung + Ausgabe + Prüfung)
 - _bau_boxen.py geschrieben (Einordnung, Prüfung, Ausgabe). Nächster: ausführen, Fehler beheben, boxen.json prüfen
 - boxen.json gebaut (20 Geräte), Straßenzug-Einordnung vollständig (jedes Gerät genau einmal, geprüft). Nächster: Schlussprüfung + Bericht
+- FERTIG: boxen.json geprüft (json.tool ok, kein Name). Bericht übergeben.

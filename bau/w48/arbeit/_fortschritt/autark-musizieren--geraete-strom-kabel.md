@@ -8,3 +8,5 @@ Start 2026-11-29. Arbeitsordner: scratchpad/arbeit/autark/daten/
 - [ ] JSON prüfen
 Netz: en.wikipedia.org, korg.com, roland.com per curl OK; boss.info, teenage.engineering, arturia, elektron, behringer, zoomcorp per curl gesperrt (000) -> WebFetch/WebSearch testen.
 Nächster Schritt: produkte.json bauen (werkzeug/produkte_bau.py); Bilder laufen im Hintergrund (daten/roh/bilder.json, Cache wiki_cache.json, Log bilder_log.txt)
+- 12:40 Neustart erkannt: Bilder-Lauf war abgebrochen -> neu gestartet (nohup, Cache wird genutzt; Backup roh/wiki_cache.bak.json). Teil1+2 laden zusammen: 79 Geräte (teil2 braucht G aus teil1 via exec). wissen_bau.py existiert (11 Einträge) -> noch ausführen.
+- Nächster Schritt: werkzeug/geraete_bau.py (T1+T2+bilder.json -> daten/geraete.json), wissen.json erzeugen, produkte.json prüfen, alles mit python3 validieren.
