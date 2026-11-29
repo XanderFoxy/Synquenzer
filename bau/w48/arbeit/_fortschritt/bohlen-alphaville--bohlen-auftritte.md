@@ -13,3 +13,4 @@ Ziel: $S/arbeit/fanseiten/recherche-bohlen/bohlen-auftritte.json
 - 4. WebSearch-Rohfunde gesichert: auftritte-roh/websuche-notizen.md. Nächster: BS UdSSR 1989/90, MT 1987/2002/2003 Details, Staubelsbad-Suche, dann JSON bauen (werkzeug-auftritte/bau.py).
 - 5. BS-Ost/UdSSR-Funde in websuche-notizen.md ergänzt. Nächster: Staubelsbad weiter (Forum-Liste 1990/91/93/94), MT 1985-87 TV, dann bau.py
 - 6. 1990/91/93-Fanlisten in websuche-notizen.md. Nächster: Staubelsbad-Lautsuche, dann bau.py
+- 7. Bohlen 2019/2023 in websuche-notizen.md. Nächster: MT TV 1985-87, Bohlen 2024/25 kurz, dann bau.py
