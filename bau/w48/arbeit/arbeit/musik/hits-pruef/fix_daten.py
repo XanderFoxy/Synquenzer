@@ -168,6 +168,5 @@ if s.get('original_album'):
 for f, d in DAT.items():
     with open(os.path.join(DATEN, f), 'w', encoding='utf-8') as fh:
         json.dump(d, fh, ensure_ascii=False, indent=1)
-        fh.write('\n')
 print('\n'.join(LOG))
 print(len(LOG), 'Änderungen')

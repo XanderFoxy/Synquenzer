@@ -24,3 +24,6 @@ Start: 2026-11-29
 - US-Platz der Ur-Fassung an Cover gehängt (60/70+andere): Hundert Mann US1, Delilah P.Alexander US15, Mendocino Holm US27, Chirpy MotR US92 (Lally Stott), Ein Bett im Kornfeld US1/US36, Eruption Rain US38->18, Sunny Boney M US27 unbelegt
 - andere 1960-78: US-Höchstplätze systematisch kaputt (469, 596...) -> Werte aus Jahrzehnt-Datei übernehmen (alle ~45 per Wissen bestätigt)
 - Plan: hits-pruef/fix_daten.py (Sicherung in hits-pruef/sicherung/), dann bau.py-Fixes, app.js Leiter, sw.js -> hit-archiv-2, Test
+## Stand 3
+- ERLEDIGT: hits-pruef/fix_daten.py ausgeführt (idempotent; Originale in hits-pruef/sicherung/). 146 Änderungen in daten/charts-*.json
+- NÄCHSTER: bau.py (Links neu kodieren, http->https, TikTok, Remix-Hinweise), app.js Leiter je Stufe, sw.js hit-archiv-2, neu bauen, Test
