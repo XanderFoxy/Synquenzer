@@ -4,6 +4,6 @@ Start 29.11.2026. Ziel: arbeit/gral/daten/gesundheit.json (mind. 8 Kategorien)
 - Kategorien-Plan (13): schlafmaske, ohrstoepsel-schlaf, tageslichtlampe, buerostuhl, stehschreibtisch, monitorarm, massagepistole,
   blutdruckmessgeraet, sonnencreme, hautpflege-basis, retinoid, blaulicht-abends, wasserfilter
 - Überschneidungen vermieden: Zahnbürste/Matratze/Kissen (alltag-werkzeug), Oura (ernaehrung-fitness)
-- [ ] Teil 1 (_ges_teil1.py: Kat. 1-7)
+- [x] Teil 1 (_ges_teil1.py: Kat. 1-7)
 - [ ] Teil 2 (_ges_teil2.py: Kat. 8-13) + Zusammenbau
 - [ ] JSON prüfen

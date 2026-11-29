@@ -42,6 +42,18 @@ def auslassen(pfad, text):
         return True                       # gleicher Zeitraum steht als Titel des Programm-Rasters
     return pfad in _AUS_PFAD or any(pfad.startswith(p) for p in _AUS_PRAEFIX)
 
+MARKE = re.compile(r'JustWatch|Amazon|Apple|Joyn|Crunchyroll|Kixi|YouTube')
+ERSETZE = [(' auf YouTube ', ' auf einer Videoplattform '), (' – bitte nicht erfinden', ''), ('; nur verlinken, nicht einbetten', '')]
+
+def T(pfad, text):
+    """Text für die Oberfläche: Bau-Hinweise und Anbieter-/Plattformnamen umschreiben (Original bleibt in den Daten)."""
+    neu = text
+    for a, b in ERSETZE:
+        neu = neu.replace(a, b)
+    if neu != text:
+        _AUS_PFAD.add(pfad)
+    return neu
+
 def datum(d):
     if re.match(r'^\d{4}-\d\d-\d\d$', d):
         return '%s.%s.%s' % (d[8:], d[5:7], d[:4])
@@ -145,15 +157,15 @@ def baue(r, info):
 
     # ---------- Zeitleiste ----------
     B = S.bereich('zeitleiste', 'Zeitleiste', 'Tele 5 1988–1992, Kabel 1 bis 1998', 'uhr')
-    B.karten([B.karte(z['titel'], z['text'], jahr=datum(z['datum']) if z.get('datum') else z['jahr'],
-                      plakette=stufe_nicht_hoch(z.get('vertrauen')), q=Q(z['quelle'])) for z in r['zeitleiste']], typ='zeitleiste')
+    B.karten([B.karte(z['titel'], T('/zeitleiste[%d]/text' % i, z['text']), jahr=datum(z['datum']) if z.get('datum') else z['jahr'],
+                      plakette=stufe_nicht_hoch(z.get('vertrauen')), q=Q(z['quelle'])) for i, z in enumerate(r['zeitleiste'])], typ='zeitleiste')
 
     # ---------- Macher & Moderation ----------
     m = r['macher']
     B = S.bereich('macher', 'Macher & Moderation', 'Puppenspieler, Moderatoren, Hörspiele', 'hand')
     sub = m['sender_und_besitzer']
     B.text(sub['text'], titel='Sender und Besitzer', q=Q(sub['quelle']))
-    B.text(sub['offen'], titel='Noch offen', ton='unsicher')
+    B.text(T('/macher/sender_und_besitzer/offen', sub['offen']), titel='Noch offen', ton='unsicher')
     B.karten([B.karte(x['name'], x.get('mehr') or x.get('hinweis'), unter='%s · %s' % (x['rolle'], x['zeit']),
                       plakette=stufe_nicht_hoch(x.get('vertrauen')), q=Q(x['quelle'])) for x in m['puppenspieler']], titel='Puppenspiel')
     B.karten([B.karte(x['name'], x['sender'] + ((' – ' + x['hinweis']) if x.get('hinweis') else ''), unter=x['zeit'],
@@ -206,6 +218,7 @@ def baue(r, info):
     # ---------- Serien (ausführlich) ----------
     B = S.bereich('serien', 'Serien', '%d Serien ausführlich' % len(r['serien']), 'pinsel')
     karten = []
+    nr = {x['id']: i for i, x in enumerate(r['serien'])}
     for x in sorted(r['serien'], key=lambda s: sortier(s['titel_de'])):
         wb, hs_, hg = x['wann_bei_bimbambino'], x['heute_sehen_kaufen'], x['hintergrund']
         name, ton = bino_sender(wb['sender'])
@@ -225,7 +238,11 @@ def baue(r, info):
         if x.get('besonderheit'):
             det.append({'k': 'Besonderheit', 'v': x['besonderheit']})
         det.append({'k': 'Heute auf DVD', 'v': hs_['dvd']})
-        det.append({'k': 'Heute als Stream', 'v': hs_['stream']})
+        if MARKE.search(hs_['stream']):   # Anbieternamen nur in den Quellen, auf der Karte die neutrale Beschreibung
+            _AUS_PFAD.add('/serien[%d]/heute_sehen_kaufen/stream' % nr[x['id']])
+            det.append({'k': 'Heute als Stream', 'v': hs_['neutral'] + ' – die Anbieter mit Namen stehen in den Quellen dieser Karte.'})
+        else:
+            det.append({'k': 'Heute als Stream', 'v': hs_['stream']})
         det.append({'k': 'Stand', 'v': hs_['stand'] + (' · ' + STUFE[hs_['vertrauen']][0] if hs_.get('vertrauen') in STUFE else '')})
         c = B.karte(x['titel_de'], x['worum_es_geht'], unter='%s · %s' % (x['land'], x['jahre']),
                     plakette={'t': name, 'ton': ton}, einordnung={'t': 'Heute: ' + hs_['neutral'], 'ton': heute_ton(hs_['neutral'])},
@@ -295,7 +312,7 @@ def baue(r, info):
     B = S.bereich('kurioses', 'Kurioses', 'Erstaunliches rund um Bino', 'stern')
     karten = []
     for i, x in enumerate(r['kurioses']):
-        text = x['text']
+        text = T('/kurioses[%d]/text' % i, x['text'])
         if 'Markennamen' in text:
             _AUS_PFAD.add('/kurioses[%d]/text' % i)
             text = 'Auf Tele 5 lief im Rahmen von Bim Bam Bino auch eine kleine Zirkus-Sendung, deren Titel einen Markennamen enthielt.'
@@ -307,9 +324,9 @@ def baue(r, info):
     B.text('Die Videos liegen bei einer großen Videoplattform, meist als Uploads von Fans. Sie ließen sich bei der Recherche nicht abspielen – '
            'die Titel stammen aus Suchergebnissen und aus Belegen der Wikipedia. Manche sind vielleicht nicht mehr online. '
            'Diese Seite verlinkt nur; nichts ist eingebettet oder kopiert.', titel='Bevor du tippst', ton='unsicher')
-    B.karten([B.karte(x['titel'], x['hinweis'], unter='Kanal: ' + x['kanal'],
+    B.karten([B.karte(x['titel'], T('/videos[%d]/hinweis' % i, x['hinweis']), unter='Kanal: ' + x['kanal'],
                       links=[{'t': 'Kanal öffnen' if '/@' in x['url'] or '/user/' in x['url'] else 'Video öffnen', 'u': x['url']}])
-              for x in r['videos']])
+              for i, x in enumerate(r['videos'])])
 
     # ---------- Quellen ----------
     B = S.bereich('quellen', 'Quellen', 'Alles nachprüfen', 'kette')
