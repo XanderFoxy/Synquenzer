@@ -1,0 +1,14 @@
+# Notizen Apps-Recherche (nur WebSearch, WebFetch blockiert)
+- Obsidian: frei auch beruflich seit 20.02.2025 (obsidian.md/blog/free-for-work); Sync ~4$/Mon jährl.; Publish 8$/Mon
+- Todoist vs TickTick: TickTick Pomodoro+Habit+Kalender eingebaut; Things 3 Einmalkauf, nur Apple
+- Bitwarden Premium 19,80$/J seit Jan 2026 (vorher 10$), Families 47,88$/J (alternativeto 2026/1, Fast Company)
+- 1Password Indiv. 47,88$/J ab 27.03.2026 (vorher 35,88), Families 71,88$ (MacRumors 24.02.2026); EU: Abo endet, wenn man nicht zustimmt
+- Proton Pass Plus 1,99$/Mon jährl. (23,88$/J) nach Preissenkung; Free 10 Aliase, Plus unbegrenzt
+- test.de: Passwort-Manager-Test, zwei Testsieger 38-53 €/J; Open-Source-Seite nennt KeePassXC, Proton Pass, Bitwarden
+- VPN: rtings: Mullvad best VPN tested; Windscribe Free best free; Proton VPN Free no data cap; Update 24.04.2026. Mullvad seit Jan 2026 nur WireGuard (GotaTun Rust)
+- Windscribe Build-a-Plan 1$/Standort/Mon, min 3$; Pro jährlich 69$
+- 2FA: Ente Auth (E2E Sync, alle Plattformen, Audit), 2FAS, Aegis (Android)
+- AV-Test 2026: Defender 6/6 Schutz, 17,5–18 Punkte; Bitdefender 18 Punkte; AV-Comparatives Sep 2026 Bitdefender 99,98 %
+- uBlock Origin: Chrome-Store Aug 2026 alle MV2 entfernt; uBO voll nur Firefox; uBO Lite in Chrome
+- Foto: Lightroom (Generativ Entfernen, Wirecutter best), LR 1TB 14,99$/Mon ab 20.03.2026; Mobile-Plan 4,99$/Mon; Snapseed 3.0 iOS Juni 2025, 4.0 Android Mai 2026 (PetaPixel 11.05.2026), Kamera Pro-Modus, gratis ohne Werbung; Darkroom iOS
+- Video: LumaFusion 29,99$ einmalig, 6+6 Spuren (12 per Kauf), Creator Pass 9,99$/M; CapCut 2026: Pro umbenannt Standard, neue Pro teurer, 1080p+ Export teils bezahlt, AGB 15.04.2026 breite Lizenz; Edits (Meta) gratis ohne Wasserzeichen, 4K; VN gratis ohne WZ; DaVinci Resolve iPad gratis, Studio ~95$ einmalig; Premiere Rush endet 30.09.2026
