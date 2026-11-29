@@ -1,8 +1,8 @@
 /* Fanseiten-Kern – Offline-Speicher. VERSION und DATEIEN setzt der Bau (bau-werkzeug/baue.py) bei jeder Fassung neu. */
 'use strict';
-var VERSION = '1.0-975f9950';
+var VERSION = '1.0-4e6caf8c';
 var PRAEFIX = 'fanseite-garfield-';
-var DATEIEN = ["./", "index.html", "stil.css?v=1.0-975f9950", "app.js?v=1.0-975f9950", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/buecher.json", "daten/comics.json", "daten/deutschland.json", "daten/figuren.json", "daten/kurioses.json", "daten/macher.json", "daten/quellen.json", "daten/sammeln.json", "daten/spiele.json", "daten/steckbrief.json", "daten/strips.json", "daten/theorien.json", "daten/tv.json", "daten/zeitleiste.json", "daten/zukunft.json"];
+var DATEIEN = ["./", "index.html", "stil.css?v=1.0-4e6caf8c", "app.js?v=1.0-4e6caf8c", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/buecher.json", "daten/comics.json", "daten/deutschland.json", "daten/figuren.json", "daten/kurioses.json", "daten/macher.json", "daten/quellen.json", "daten/sammeln.json", "daten/spiele.json", "daten/steckbrief.json", "daten/strips.json", "daten/theorien.json", "daten/tv.json", "daten/zeitleiste.json", "daten/zukunft.json"];
 var BILDER = PRAEFIX + 'fotos';
 var MAX_BILDER = 80;
 
