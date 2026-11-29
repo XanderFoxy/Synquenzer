@@ -12,4 +12,4 @@ teil2: mg-milchshake mg-frozen-yogurt mg-fior-di-latte mg-tassenkuchen mg-popcor
 teil3: mg-buttermilch mg-backpulver mg-puderzucker mg-paniermehl mg-kondensmilch mg-butter-schuetteln mg-labneh mg-paneer mg-karamell
 teil4: mg-dulce-de-leche mg-kakao-mix mg-sirup-limo mg-restebruehe mg-ohne-ei mg-topfdeckel mg-eischnee-gabel mg-kuehlakku mg-ohne-geraet
 ## Nächster Schritt
-- teil1.json FERTIG (8 Kniffe, JSON ok). Weiter: teil2.json
+- teil1.json + teil2.json FERTIG (je 8 Kniffe, JSON ok). Weiter: teil3.json
