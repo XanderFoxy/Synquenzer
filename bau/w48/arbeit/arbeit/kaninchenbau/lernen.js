@@ -302,7 +302,7 @@ Object.assign(TATEN, {
     const nr = K.nr;
     setTimeout(() => {
       const fertig = L().lauf && !naechste(L().lauf.antw);
-      if (K.nr !== nr) { if (fertig) abschliessen(); return; }     // inzwischen woanders hin getippt: nur noch speichern
+      if (K.nr !== nr) { if (fertig) { abschliessen(); K.zeige(); } return; }   // inzwischen woanders hin getippt: speichern, offene Seite auffrischen
       if (fertig) { abschliessen(); location.hash = '#profil'; } else K.zeige();
     }, WEITER_MS);
   },
@@ -333,7 +333,7 @@ Object.assign(TATEN, {
     K.kopf?.('gaenge');
     const nr = K.nr;
     setTimeout(() => {
-      if (K.nr !== nr) { if (L().quiz === q && q.ok.length >= 3) beenden(); return; }   // weggetippt: Ergebnis trotzdem festhalten
+      if (K.nr !== nr) { if (L().quiz === q && q.ok.length >= 3) { beenden(); K.zeige(); } return; }   // weggetippt: Ergebnis festhalten, offene Seite (z. B. Gang) auffrischen
       K.zeige();                                    // nächste Frage – nach der dritten leitet lernen() zum Ergebnis
     }, ok ? WEITER_RICHTIG : WEITER_DANEBEN);
   },

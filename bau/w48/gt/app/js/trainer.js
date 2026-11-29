@@ -287,7 +287,7 @@ export function spieler(wurzel, plan, opt = {}) {
   const karte = h('section', { class: `karte tr ${singt ? '' : 'tr-atem-art'}` },
     h('div', { class: 'tr-kopf' }, phasePill, durchText, micPunkt),
     jetzt, rolle, chips,
-    h('div', { class: 'tr-steuer' }, h('div', { class: 'tr-start-box' }, startK, startText), tempoBox),
+    h('div', { class: 'tr-steuer' }, h('div', { class: 'tr-start-box' }, startK, startText, vonVornK), tempoBox),
     optionen, hinweis);
   const box = h('div', { class: 'tr-wurzel' }, karte, ergBox);
   wurzel.append(box);
@@ -326,18 +326,53 @@ export function spieler(wurzel, plan, opt = {}) {
 
   // ---- Ablauf
   let laeuft = false, aktiv = null, timer = 0, raf = 0, ergebnisse = [], letzteZahl = 0, letztePhase = '', laufNr = 0;
-  let micOk = false, FORM = null;
+  let micOk = false, FORM = null, stelleK = 0, pause = null;
+  // Pause (Unterbrechung oder Stopp): Stelle und Wertungen bleiben – auch wenn das iPhone die Seite neu lädt (30 Min.).
+  const PAUSE_KEY = `${plan.key || plan.uebung}|${plan.durchgaenge.length}|${plan.durchgaenge[0] ? plan.durchgaenge[0].name : ''}`;
+  const kompakt = (e) => (e ? { gesamt: e.gesamt, gueltig: !!e.gueltig, teile: e.teile, tipp: e.tipp, atem: e.atem, atemUebung: e.atemUebung, bewegung: e.bewegung } : null);
+  function pauseMerken() { speicher.merke('trainerPause', pause ? { key: PAUSE_KEY, k: pause.k, erg: ergebnisse.map(kompakt), zeit: Date.now() } : null); }
+  function pauseWeg() {
+    pause = null; vonVornK.hidden = true;
+    const alt = speicher.hole('trainerPause', null); if (alt && alt.key === PAUSE_KEY) speicher.merke('trainerPause', null);
+  }
   function setzeStart(an) {
     startIc.replaceChildren(ic(an ? 'stop' : 'play'));
-    startK.setAttribute('aria-label', an ? 'Übung anhalten' : 'Übung starten');
+    startK.setAttribute('aria-label', an ? 'Übung anhalten' : pause ? `Übung fortsetzen bei Durchgang ${pause.k + 1}` : 'Übung starten');
     startK.classList.toggle('puls', an);
-    startText.textContent = an ? 'Stopp' : ergebnisse.length ? 'Nochmal' : 'Start';
+    startText.textContent = an ? 'Stopp' : pause ? 'Fortsetzen' : ergebnisse.length ? 'Nochmal' : 'Start';
   }
-  async function start() {
-    sitzung();                         // synchron im Tipp (iOS)
+  function zeigePause(grund) {
+    const n = plan.durchgaenge.length, wo = n > 1 ? `bei Durchgang ${pause.k + 1} von ${n}` : 'mit dieser Übung';
+    setzeStart(false); phase('Pausiert');
+    vonVornK.hidden = false;
+    const D = plan.durchgaenge[pause.k];
+    jetztK.__n = undefined; jetztT.__k = null;
+    if (D) jetztT.replaceChildren(h('b', null, `Weiter: ${D.name}`), h('span', { class: 'leise klein' }, 'Tippe auf Fortsetzen.'));
+    male();
+    const warum = grund === 'hand' ? 'Angehalten.' : grund === 'zurueck' ? 'Du warst mitten in der Übung.'
+      : grund === 'mikro' ? 'Das Mikrofon wurde vom Gerät unterbrochen.' : 'Unterbrochen – zum Beispiel durch eine Mitteilung, einen Anruf oder einen App-Wechsel.';
+    hinweis.textContent = `${warum} Tippe auf Fortsetzen – es geht ${wo} weiter${plan.art !== 'bewegung' && grund !== 'hand' ? ', das Mikrofon verbinde ich dabei neu' : ''}.`;
+  }
+  /** Mitten in der Übung anhalten, ohne den Stand zu verlieren (Mitteilung, App-Wechsel, Anruf, Stopp-Knopf). */
+  function unterbrechen(grund) {
+    if (!laeuft) return;
+    pause = { k: Math.min(stelleK, plan.durchgaenge.length - 1) };
+    if (grund === 'hand' && pause.k === 0 && !ergebnisse.length && !aktiv) pause = null; // noch nichts begonnen: einfach anhalten
+    stopp(grund === 'hand');
+    if (pause) { zeigePause(grund); pauseMerken(); }
+  }
+  const stoerHandler = (grund) => { if (laeuft && aktiv) unterbrechen(grund); }; // nur während ein Durchgang wirklich läuft
+  async function start(weiter = false) {
+    sitzung();                         // synchron im Tipp (iOS) – weckt auch einen „unterbrochenen“ Ton
+    SZ.stoerung = stoerHandler;
     const nr = ++laufNr, weg = () => !laeuft || nr !== laufNr; // ein zweiter Start (oder Stopp) beendet einen noch wartenden Ablauf
-    laeuft = true; ergebnisse = []; chips.replaceChildren(); ergBox.hidden = true; ergBox.replaceChildren();
-    setzeStart(true); phase('Vorbereiten …');
+    const abK = weiter && pause ? pause.k : 0;
+    if (!abK) { ergebnisse = []; chips.replaceChildren(); } else ergebnisse = ergebnisse.slice(0, abK);
+    const warPause = !!pause;
+    pause = null; vonVornK.hidden = true;
+    laeuft = true; stelleK = abK; ergBox.hidden = true; ergBox.replaceChildren();
+    if (warPause) hinweis.textContent = plan.hinweis || '';
+    setzeStart(true); phase(abK ? `Weiter bei Durchgang ${abK + 1}` : 'Vorbereiten …');
     try { // quer/kleine Höhe: Tonbahn und Stopp-Knopf ins Bild holen (nicht unter Kopf oder untere Leiste)
       const r = rolle.getBoundingClientRect(), s = startK.getBoundingClientRect(), kopf = document.querySelector('.kopf'), lst = document.querySelector('.leiste');
       const oben = (kopf ? kopf.getBoundingClientRect().bottom : 0) + 8, unten = (lst && lst.getBoundingClientRect().height ? lst.getBoundingClientRect().top : innerHeight) - 8;
@@ -356,7 +391,10 @@ export function spieler(wurzel, plan, opt = {}) {
     if (SZ.ctx && SZ.ctx.state !== 'running') { try { await Promise.race([SZ.ctx.resume(), new Promise((r) => setTimeout(r, 1500))]); } catch (e) { /* egal */ } }
     if (weg()) return;
     if (SZ.ctx && SZ.ctx.state !== 'running') { // iOS hat den Ton noch gesperrt: ehrlich sagen statt stumm weiterlaufen
-      stopp(); hinweis.textContent = 'Der Ton ist auf diesem Gerät noch gesperrt – tippe bitte noch einmal auf Start. (Stummschalter und Lautstärke prüfen.)'; return;
+      const behalten = abK > 0 || ergebnisse.length > 0;
+      stopp();
+      if (behalten) { pause = { k: abK }; setzeStart(false); phase('Pausiert'); vonVornK.hidden = false; pauseMerken(); }
+      hinweis.textContent = `Der Ton ist auf diesem Gerät noch gesperrt – tippe bitte noch einmal auf ${behalten ? 'Fortsetzen' : 'Start'}. (Stummschalter und Lautstärke prüfen.)`; return;
     }
     if (plan.vokale && micOk) {
       try { const vf = await import('./vokalfilter.js'); SZ.vf = vf; FORM = vf.VOKAL_FORMANTEN; } catch (e) { FORM = null; }
@@ -375,16 +413,18 @@ export function spieler(wurzel, plan, opt = {}) {
       }
     }
     if (weg()) return;
-    for (let k = 0; k < plan.durchgaenge.length; k++) {
+    for (let k = abK; k < plan.durchgaenge.length; k++) {
       if (weg()) return;
+      stelleK = k;
       const e = await durchgang(k);
       if (weg()) return;
-      ergebnisse.push(e);
+      ergebnisse[k] = e; stelleK = k + 1;
       chip(k, e);
       try { opt.onDurchgang && opt.onDurchgang(k + 1, plan.durchgaenge.length, e); } catch (err) { console.warn(err); }
       if (k < plan.durchgaenge.length - 1) { phase(e && e.gesamt != null && e.gueltig ? `${e.gesamt} % – weiter` : 'Weiter …'); await new Promise((r) => { timer = setTimeout(r, 1300); }); }
     }
-    laeuft = false; setzeStart(false); SZ.hoerer = null;
+    if (weg()) return;
+    laeuft = false; pauseWeg(); setzeStart(false); SZ.hoerer = null;
     const g = plan.art === 'bewegung' ? { bewegung: true, gesamt: null, gueltig: false } : micOk ? gesamt(ergebnisse.filter(Boolean)) : null;
     phase(g && g.gueltig ? `Fertig · ${g.gesamt} %` : 'Fertig');
     zeigeErgebnis(g);
@@ -540,7 +580,7 @@ export function spieler(wurzel, plan, opt = {}) {
     const dpr = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth || 320, hh = cv.clientHeight || 190;
     if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hh * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hh * dpr); }
     const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, hh);
-    const A = aktiv, D = A ? A.D : plan.durchgaenge[0];
+    const A = aktiv, D = A ? A.D : plan.durchgaenge[pause ? pause.k : 0] || plan.durchgaenge[0];
     if (!D) return;
     const dunkel = matchMedia('(prefers-color-scheme: dark)').matches;
     const L = D.laenge, links = singt ? 40 : 10, rechts = 10, oben = 16, unten = 12;
@@ -643,12 +683,27 @@ export function spieler(wurzel, plan, opt = {}) {
 
   const beiGroesse = () => male();
   window.addEventListener('resize', beiGroesse);
-  const sichtbar = () => { if (document.hidden && laeuft) stopp(true); };
+  // Seite weg (Mitteilung aufgezogen, App-Wechsel, Sperrbildschirm): pausieren statt abbrechen – der Stand bleibt.
+  const sichtbar = () => { if (document.visibilityState === 'hidden') unterbrechen('weg'); };
+  const seiteWeg = () => unterbrechen('weg');
   document.addEventListener('visibilitychange', sichtbar);
+  window.addEventListener('pagehide', seiteWeg);
+  // Zurück nach einem Neuladen durch das iPhone: dieselbe Übung bietet „Fortsetzen“ an der gemerkten Stelle an
+  const alt = speicher.hole('trainerPause', null);
+  if (alt && alt.key === PAUSE_KEY && Date.now() - (alt.zeit || 0) < 30 * 60e3 && alt.k > 0 && alt.k < plan.durchgaenge.length) {
+    ergebnisse = (alt.erg || []).slice(0, alt.k); pause = { k: alt.k };
+    micOk = ergebnisse.some(Boolean);
+    ergebnisse.forEach((e, k) => chip(k, e));
+    zeigePause('zurueck');
+  }
   requestAnimationFrame(() => male());
   return {
     el: box,
-    stopp() { stopp(); window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', sichtbar); },
+    stopp() {
+      laeuft = false; stopp(); if (SZ.stoerung === stoerHandler) SZ.stoerung = null;
+      window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', sichtbar); window.removeEventListener('pagehide', seiteWeg);
+    },
     get laeuft() { return laeuft; },
+    get pausiert() { return !!pause; },
   };
 }

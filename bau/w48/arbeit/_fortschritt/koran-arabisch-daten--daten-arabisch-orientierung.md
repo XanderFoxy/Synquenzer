@@ -31,3 +31,8 @@ Arbeitsordner: religion/v2/arabisch/ (quellen/, app/, werkzeug/, pruef/)
 - Größen: Suren gz gesamt 365 KB (Sure 2: 21,1 KB gz, Sure 112: 0,4 KB), meta.json 27,3 KB roh / 9,4 KB gz; je Juz gz 9-11 KB (Summe 308 KB)
 - Stichproben Juz/Hizb/Seite stimmen (2:142 J2 H3 S22, 2:255 J3 H5 S42, 18:1 J15 H30 S293, 36:1 S440, 67:1 S562, 78:1 S582)
 ## Nächster Schritt: app/orient.js (Sprung-Parser, Lage je Vers, arab. Ziffern) + node-Test; dann Schrift-Test Playwright
+
+## Baustein 2 fertig (02:50): app/orient.js + werkzeug/test-orient.cjs, 59/59 bestanden
+- deute(): ٢:٢٥٥ / 2:255 / #2:255 / #/s/2/255 / البقرة ٢٥٥ / سورة البقرة آية ٢٥٥ / Baqara 255 / جزء ٣ / حزب ٥ / ربع 240 / صفحة ٤٢ / ص ٤٢ (=Seite; „سورة ص ٢٤“=Sure 38) / Fehler ehrlich
+- Befund: Seite 604 beginnt 112:1, Seite 440 beginnt 35:45 (Ende Fāṭir), Ḥizb 60 = 87:1, letztes Viertel 100:9
+## Nächster Schritt: Schrift-Test (Amiri Quran woff2 laden, Playwright-Bild 428x926 + 926x428 ansehen)
