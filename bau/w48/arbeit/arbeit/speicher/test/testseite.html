@@ -19,7 +19,8 @@
   Speicher.an('konflikt', d => EREIGNISSE.push(['konflikt', d.name]));
   Speicher.an('fehler', d => EREIGNISSE.push(['fehler', d.text]));
   Speicher.an('status', s => { document.getElementById('zustand').textContent = s.zustand + ' · ' + s.text; });
-  window.bereit = Speicher.start({ app: 'kaninchenbau', abzeichen: true, spiegel: mitSpiegel ? ['tk.*'] : [], entprellen: 300 });
+  const geheim = /geheim=1/.test(location.search); // Verschlüsselung im Browser (eigener App-Name im Test)
+  window.bereit = Speicher.start({ app: geheim ? 'test-geheim' : 'kaninchenbau', abzeichen: true, spiegel: mitSpiegel ? ['tk.*'] : [], entprellen: 300, verschluesseln: geheim });
 </script>
 </body>
 </html>

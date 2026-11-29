@@ -229,6 +229,19 @@ const roh = (p, body) => p.evaluate(async ([adr, b]) => { const r = await fetch(
     pruef(wm && wm.text === 'von C', 'speicher.min.js: lädt denselben Stand', wm);
     await pf.evaluate(() => Speicher.speichere('min-test', 1, { sofort: true }));
     pruef(await bis(pf, () => Speicher.status().zustand === 'gesichert' && !Speicher.status().offen), 'speicher.min.js: speichert');
+
+    // ---------- 11) Verschlüsselung im Browser (Option verschluesseln) ----------
+    const G = await neu(); const pg = await G.newPage(); beobachte(pg, 'App-geheim');
+    await pg.goto(URL0 + '/app/?geheim=1&spiegel=0#sync=' + code); await pg.evaluate(() => window.bereit);
+    await pg.evaluate(() => Speicher.speichere('tagebuch', { satz: 'nur fuer mich' }, { sofort: true }));
+    await bis(pg, () => Speicher.status().zustand === 'gesichert' && !Speicher.status().offen);
+    const gs = await roh(pg, { aktion: 'lesen', code, app: 'test-geheim', name: 'tagebuch' });
+    const gw = gs.eintraege && gs.eintraege[0] && gs.eintraege[0].wert;
+    pruef(gw && gw.$sv === 1 && !JSON.stringify(gw).includes('nur fuer mich'), 'verschluesseln: Server sieht nur Zeichensalat', gw && Object.keys(gw));
+    const H = await neu(); const ph = await H.newPage(); beobachte(ph, 'App-geheim-2');
+    await ph.goto(URL0 + '/app/?geheim=1&spiegel=0#sync=' + code); await ph.evaluate(() => window.bereit);
+    const gl = await ph.evaluate(() => Speicher.lade('tagebuch'));
+    pruef(gl && gl.satz === 'nur fuer mich', 'verschluesseln: zweites Gerät liest Klartext', gl);
   } catch (e) {
     pruef(false, 'Ablauf abgebrochen', String(e && e.stack || e).slice(0, 400));
   } finally {

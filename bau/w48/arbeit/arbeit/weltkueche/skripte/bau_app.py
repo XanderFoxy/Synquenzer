@@ -521,7 +521,9 @@ def main():
         if l.get('verweis'):
             ziel = l['verweis']['ziel']
             info['verweis'] = {'id': ziel['_id'], 'iso': l['verweis']['iso'], 'land': laender[l['verweis']['iso']]['land']}
-            next(e for e in index_laender if e['i'] == iso)['v'] = ziel['_id']
+            eintrag_v = next(e for e in index_laender if e['i'] == iso)
+            eintrag_v['v'] = ziel['_id']
+            eintrag_v['rn'] = l['ref']['name']     # wie das Gericht im Land selbst heißt (Länderkarte)
         land_info[iso] = info
     fehlend = [h for h in HIGHLIGHTS if h not in ids]
     if fehlend:

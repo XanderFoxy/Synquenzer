@@ -23,3 +23,4 @@ Start: 2026-11-29
 - [x] Tests grün: pruefung.js 162 ok (3 Größen), pruefung_logik.js 22 ok, pruefung_offline.js 94 ok. Ausgaben werkzeug-wk7/lauf-*.txt. Nächster Schritt: Bilder quer/aufgeklappt ansehen, README, gegenprobe.js optional
 - [x] gegenprobe.js: Erwartung #/favoriten ergänzt; Longtasks alt/neu gleich (0 unter 4x Drossel, einmal 61 ms = Schwankung)
 - [x] Symbole: 31 neue Gerichte fielen auf 'eintopf' zurück + ~50 offensichtlich falsche (Pfannkuchen=süß, Croissant=Blatt …) -> SYMBOL_FEST.update in bau_app.py; Version jetzt weltkueche-7-4b36c381. Nächster Schritt: README, Schlussläufe
+- [x] README Fassung 7; Länderkarte bei Verweis-Ländern zeigt Landesnamen des Gerichts (index 'rn')

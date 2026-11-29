@@ -191,7 +191,7 @@
     const g = l.ref;
     const weitere = l.g.length - (g.land === l ? 1 : 0);
     const mehr = weitere > 0 ? `+ ${weitere} ${weitere === 1 ? 'weiteres Gericht' : 'weitere Gerichte'}` : '';
-    return `<a class="karte" href="#/l/${l.i.toLowerCase()}" data-k="${l.k}">${symbol(g.y)}<span class="karte-land">${esc(l.l)}</span><span class="karte-gericht">${esc(teile(g.n)[0])}</span>${mehr ? `<span class="karte-mehr">${mehr}</span>` : ''}</a>`;
+    return `<a class="karte" href="#/l/${l.i.toLowerCase()}" data-k="${l.k}">${symbol(g.y)}<span class="karte-land">${esc(l.l)}</span><span class="karte-gericht">${esc(teile(l.rn || g.n)[0])}</span>${mehr ? `<span class="karte-mehr">${mehr}</span>` : ''}</a>`;
   }
 
   // Gerichtkarte (Länderseite, weltberühmt-Ansicht): Herz zum Merken, Plakette, Zeit und Schwierigkeit

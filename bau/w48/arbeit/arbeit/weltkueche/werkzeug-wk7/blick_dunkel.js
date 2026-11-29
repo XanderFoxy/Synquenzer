@@ -1,0 +1,20 @@
+const { chromium } = require('playwright');
+const http = require('http'); const fs = require('fs'); const path = require('path');
+const W = path.join(__dirname, '..'); const B = path.join(__dirname, 'bilder');
+const T = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const srv = http.createServer((q, r) => { let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html'; const f = path.join(W, p); if (!fs.existsSync(f)) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'Content-Type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
+(async () => {
+  await new Promise((r) => srv.listen(8792, r));
+  const br = await chromium.launch();
+  const ctx = await br.newContext({ viewport: { width: 428, height: 926 }, deviceScaleFactor: 1, hasTouch: true, colorScheme: 'dark' });
+  const pg = await ctx.newPage(); const k = [];
+  pg.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') k.push(m.text()); });
+  pg.on('pageerror', (e) => k.push('pageerror ' + e.message));
+  const U = 'http://localhost:8792/';
+  await pg.goto(U + '#/l/es'); await pg.waitForSelector('#land .gk'); await pg.waitForTimeout(400);
+  await pg.click('#land .gk:not(.gross) .herz');
+  await pg.click('#l-warum summary'); await pg.waitForTimeout(3000); await pg.screenshot({ path: path.join(B, 'dunkel-land-es.png') });
+  await pg.goto(U + '#/'); await pg.waitForSelector('.karte'); await pg.click('.chip[data-welt]'); await pg.waitForTimeout(300); await pg.screenshot({ path: path.join(B, 'dunkel-welt.png') });
+  await pg.click('.chip[data-welt]'); await pg.click('#zufall-knopf'); await pg.waitForTimeout(700); await pg.screenshot({ path: path.join(B, 'dunkel-zufall.png') });
+  console.log('Konsole:', k.length ? k : 'leer'); await br.close(); srv.close();
+})();

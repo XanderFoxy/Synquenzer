@@ -12,5 +12,7 @@ Arbeitsordner: scratchpad/arbeit/fastfood/ (App in app/, Bauskripte in bau/)
 - Quellentitel: Kettenname/Produktmarken neutralisiert (Kette, Café-Bereich ...), Vorbild nur in kleiner Vorbild-Zeile.
 - Dateien: app/index.html, stil.css, app.js, bilder.js, speicher.js, sw.js (V + DATEIEN + PRUEF aus bau/bau.py), manifest, icons;
   app/daten/index.json (klein, Suche) + k-<kat>.json (bei Bedarf) + grund.json + info.json.
+- FERTIG Baustein 1: bau/motive.py + bau/bau_daten.py -> app/daten/index.json (20 KB), k-*.json (8 Dateien, 9-50 KB), grund.json, info.json.
+  45 Rezepte, 11 Grundrezepte/Techniken, Markenprüfung 0 Fehler (Mc-Muster case-sensitiv), Verweise als [[id]].
 ## Nächster Schritt
-- bau/bau.py schreiben (Daten normalisieren)
+- app/speicher.js, app/bilder.js (SVG-Vorlagen), app/app.js, app/stil.css, app/index.html, dann sw.js + manifest + icons (bau/sw_liste.py, bau/icons.js), dann Test bau/test.js
