@@ -34,6 +34,7 @@
     <span class="marke-text"><b>Koran im Faktencheck</b><small>Text · Kontext · Kritik</small></span>
   </a>
   <h1 class="kopf-titel" id="seitentitel"></h1>
+  <button class="kopf-sprache" id="knopf-sprache" type="button" data-act="sprache" aria-pressed="false" aria-label="Bedienung auf Arabisch – العربية"><span lang="ar">العربية</span></button>
   <a class="kopf-knopf" href="#/suche" id="knopf-suche" aria-label="Suche">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
   </a>
@@ -51,7 +52,8 @@
   <a href="#/filter" data-tab="filter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/></svg><span>Filter</span></a>
   <a href="#/fahnen" data-tab="fahnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5c4-2 7 2 12 0v8c-5 2-8-2-12 0"/></svg><span>Fähnchen</span></a>
 </nav>
-<div class="rueck" id="rueck" hidden><button type="button" id="rueck-knopf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span></span></button></div>
+<div class="rueck" id="rueck" hidden><div class="weg-leiste"><span class="weg-kruemel" id="weg-kruemel" hidden></span><button type="button" id="rueck-knopf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span></span></button><button type="button" class="weg-zu" id="weg-zu" aria-label="Weg ausblenden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div></div>
+<div class="wisch-pfeil" id="wisch-pfeil" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></div>
 <div class="blatt-grund" id="blatt-grund" hidden></div>
 <section class="blatt" id="blatt" role="dialog" aria-modal="true" aria-labelledby="blatt-titel" hidden>
   <div class="blatt-griff" aria-hidden="true"></div>
