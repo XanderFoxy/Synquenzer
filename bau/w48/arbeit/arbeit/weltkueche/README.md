@@ -29,6 +29,9 @@ Der Service Worker speichert die App-Schale beim Installieren und jede geöffnet
    `node skripte/pruefung_logik.js` – Unterbrechungen und Abläufe: Zurück-Weg, Scroll-Stelle, Doppeltipp im Kochmodus,
    Bildschirm wach nach App-Wechsel, Timer im Hintergrund / nach Neuladen, Ton nach Anruf, Haken nach Neuladen.
    `node skripte/knoepfe.js` – tippt jeden Knopf-Typ einmal an (CPU 4× gedrosselt): ohne Wirkung, > 50 ms, Links ins Leere.
+   `node skripte/gegenprobe.js [app-ordner]` – Gegenprobe: Doppeltipp auf „Entfernen“ in der Merkliste, kein seitliches
+   Scrollen in Suche/Merkliste, Zurück nach Seiten-Wegwurf, Kochmodus nach Neuladen schließen, Ruckler (> 50 ms) bei
+   Filter/Suche/Gericht/Zufall unter 4× gedrosselter CPU. Die Ruckler-Werte schwanken, wenn der Rechner ausgelastet ist.
 4. App-Symbol neu zeichnen: `node skripte/icons.js`
 
 ## Fassung 2 (Gegenprüfung)
@@ -43,3 +46,8 @@ er zählt weiter, wenn das iPhone die Seite im Hintergrund wegwirft, und klingel
 Anruf/App-Wechsel wieder eingeschaltet. Kochmodus: Doppeltipp auf Weiter überspringt keinen Schritt mehr; Bildschirm-wach
 wird nach der Rückkehr genau einmal neu angefordert. Abgehakte Zutaten bleiben gespeichert („Alle Haken entfernen“
 löscht beide). Ein schon gewählter Kontinent-Filter zeichnet die Liste nicht neu.
+Gegenprüfung (noch Fassung 6): Suchtreffer und Merkliste waren breiter als der Bildschirm (Pfeil und „Entfernen“ lagen
+außerhalb, die Seite ließ sich seitlich schieben) – jetzt werden lange Untertitel gekürzt. Doppeltipp auf „Entfernen“
+nimmt nur ein Gericht. Der Zurück-Weg wird für die Sitzung gemerkt (`sessionStorage`, Schlüssel `wk.verlauf`), so führt
+„Zurück“ auch nach einem Seiten-Wegwurf zur Merkliste. Suchtreffer erscheinen in Stücken (erst 24, dann der Rest), damit
+das Tippen nicht stockt.

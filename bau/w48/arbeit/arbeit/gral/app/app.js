@@ -298,8 +298,7 @@
     if (!obj(p) || !txt(p.produkt)) return '';
     const r = ROLLE[p.r] ? p.r : 'gral';
     const sym = ROLLE_SYM[r] ? svg(ROLLE_SYM[r]) : svg('stern');
-    let h = `<section class="plakette r-${r}"><div class="baender"><span class="band">${sym}${esc(ROLLE[r])}</span>` +
-      (p.xw ? '<span class="band xw">Xanders Wahl</span>' : '') + '</div>';
+    let h = `<section class="plakette r-${r}"><div class="baender"><span class="band">${sym}${esc(ROLLE[r])}</span>` + '</div>';
     h += `<h3 class="p-name">${esc(p.produkt)}</h3>`;
     if (txt(p.hersteller)) h += `<p class="p-herst">${esc(p.hersteller)}</p>`;
     const preis = euro(p.preis);
@@ -377,7 +376,7 @@
     if (arr(k.links).length) h += knoepfe(k.links);
     const xw = obj(k.xw);
     if (xw && (arr(xw.produkte).length || txt(xw.vergleich))) {
-      h += `<div class="xw-block"><h3>Xanders Wahl${arr(xw.produkte).length ? ': ' + esc(arr(xw.produkte).map(txt).join(' und ')) : ''}</h3>` +
+      h += `<div class="xw-block"><h3>Im direkten Vergleich${arr(xw.produkte).length ? ': ' + esc(arr(xw.produkte).map(txt).join(' und ')) : ''}</h3>` +
         (txt(xw.vergleich) ? `<p><strong>Ehrlicher Vergleich:</strong> ${esc(xw.vergleich)}</p>` : '') + '</div>';
     }
     if (arr(k.umdenken).length) {

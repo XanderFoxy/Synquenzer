@@ -20,11 +20,14 @@ Nicht nötig: `daten/geschichte.json`, `daten/orte.json` (Rohdaten), `skripte/`,
 5. `node skripte/knoepfe.js [leaflet-ordner]` – tippt jeden Knopf-/Link-Typ jeder Ansicht einmal an (hochkant, Touch,
    CPU 4× gedrosselt): meldet Knöpfe ohne Wirkung, lange Aufgaben > 50 ms, Layout-Sprünge, Konsolenfehler und
    interne Links ins Leere. Ergebnis in `_pruefung/knoepfe.json`.
+6. `node skripte/gegenprobe.js [app-ordner]` – Gegenprobe: Doppeltipps (Quiz, Prüfen, Karten), Unterbrechung im Countdown,
+   Neuladen mitten im Quiz/in der Zeitreise, Unterbrechung mitten im Ziehen, Ruckler beim Antworten (CPU 4×).
 
 ## Gespeichert (nur im Browser, Schlüssel `roma-v1`)
 Quiz-Bestwerte, Zeitreise, Karteikarten („gewusst“), Merkliste, „gesehen“, Filter.
-Nur für die Sitzung (`sessionStorage`, Schlüssel `roma-laufend`): die laufende Quiz-Runde. Wirft das iPhone die Seite
-im Hintergrund weg (Mitteilung, App-Wechsel, Anruf), geht es danach bei derselben Frage mit demselben Stand weiter.
+Nur für die Sitzung (`sessionStorage`, Schlüssel `roma-laufend`): die laufende Quiz-Runde bzw. Zeitreise-Runde. Wirft das
+iPhone die Seite im Hintergrund weg (Mitteilung, App-Wechsel, Anruf), geht es danach bei derselben Frage mit demselben
+Stand weiter bzw. mit denselben Karten in derselben Reihenfolge.
 
 ## Fassung 2 (Automatisch weiter, Logik-Prüfung)
 Quiz: nach der Antwort läuft ein Countdown-Balken (richtig 1,2 s, falsch 2,5 s mit Erklärung), dann geht es von selbst
@@ -32,3 +35,5 @@ weiter; Antippen hält an, der Weiter-Knopf bleibt; Doppeltipp zählt nichts dop
 Zeitreise: nach dem Prüfen rutschen die Karten an ihren Platz, dann neue Runde (3 s / 6,5 s, Tippen hält an).
 Karteikarten: Gewusst/Nochmal zeigt sofort die nächste Karte, Doppeltipp zählt einmal. Schon gewählter Filter zeichnet
 die Liste nicht neu.
+Gegenprüfung: Die Zeitreise-Runde übersteht einen Seiten-Wegwurf (gleiche Karten, gleiche Reihenfolge). Wird man mitten im
+Ziehen unterbrochen (Anruf, App-Wechsel), wird die Karte abgelegt statt hängen zu bleiben.

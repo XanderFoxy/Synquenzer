@@ -266,8 +266,6 @@ def produkt_von(v, ab18, rolle):
     e = einzig_von(v.get('einzigartig'))
     if e:
         p['einzig'] = e
-    if v.get('xanders_wahl') is True or XW_NAMEN.search(name):
-        p['xw'] = 1
     links = links_von(v.get('links'))
     for key, titel in (('kostenlos_lesen_url', 'Kostenlos lesen'), ('kostenlos_url', 'Kostenlos lesen'),
                        ('kostenlos_legal_url', 'Kostenlos und legal')):
@@ -438,7 +436,7 @@ def kategorie_von(k, ab18, art, bid):
         if erg:
             kat['ergebnis'] = erg
     kat['plaketten'] = plak
-    xw = k.get('xanders_wahl')
+    xw = k.get('im_vergleich')
     if isinstance(xw, dict):
         x = {'produkte': textliste(xw.get('produkte'), 6), 'vergleich': s(xw.get('ehrlicher_vergleich'), 3000)}
         if x['produkte'] or x['vergleich']:
@@ -560,7 +558,7 @@ def einzig_label(bid):
     return 'Das kann nur er'
 
 
-EXTRA_OHNE = {'bereich', 'stand', 'ab18', 'kategorien', 'erstellt', 'art', 'felder_hinweis', 'antwort_auf_xanders_frage',
+EXTRA_OHNE = {'bereich', 'stand', 'ab18', 'kategorien', 'erstellt', 'art', 'felder_hinweis', 'antwort_auf_xanders_frage', 'sichtfeld_frage', 'im_vergleich',
               'das_eine_ding', 'siehe_auch', 'nicht_in_dieser_datei', 'hinweise', 'hinweis', 'hinweise_allgemein',
               'beschreibung'}
 EXTRA_TITEL = {'methodik': 'So wurde recherchiert', 'warentest_kurz': 'Stiftung Warentest kurz',
@@ -682,7 +680,7 @@ def main():
             'geprueft': geprueft, 'mtime': mtime.isoformat(timespec='seconds'),
         }
         if not ab18:
-            vf = vr_frage_von(d.get('antwort_auf_xanders_frage'))
+            vf = vr_frage_von(d.get('sichtfeld_frage') or d.get('antwort_auf_xanders_frage'))
             if vf:
                 b['vr_frage'] = vf
         # gleiche Bereichsnamen zusammenführen

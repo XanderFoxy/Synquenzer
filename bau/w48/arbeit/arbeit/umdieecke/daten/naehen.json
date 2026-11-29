@@ -1,0 +1,4075 @@
+{
+ "bereich": "Nähen und Flicken per Hand",
+ "stand": "Nov 2026",
+ "hinweis": "Kleidung von Hand reparieren statt wegwerfen: unsichtbare Nähte, Hosen, Knöpfe, Reißverschluss, Stopfen und Notfall-Kniffe ohne Nadel. Alle Anleitungen sind eigene Texte, die Quellen sind verlinkt. beleg „geprüft“ = Kernaussage mit Quelle abgeglichen; „aus_wissen“ = allgemeines Handarbeitswissen ohne eigene Quellenprüfung – beleg_hinweis nennt, welche Teile Richtwerte oder eigene Ergänzungen sind. Stichlängen, Abstände und Zeiten sind Richtwerte; bei Bügelflicken, Saumband und Klebern gilt immer die Packungsangabe. Keine Preisprüfung: kosten bleibt null, kaufen verlinkt nur eine Preisvergleich-Suche ohne Affiliate. Herstellerseiten sind als Quelle ohne Markennamen betitelt; Oberflächentexte sind markenfrei. Bilder: bild = null – die App zeichnet die Stiche selbst als SVG aus stich_zeichnungen (Zeichenregeln in zeichen_regeln). gefahr „finger_weg“ = bewusst ohne Schritte, nur Grund und sichere Alternative.",
+ "felder": {
+  "gefahr": [
+   "keine",
+   "vorsicht",
+   "finger_weg"
+  ],
+  "beleg": [
+   "geprüft",
+   "aus_wissen"
+  ],
+  "was_stimmt": "nur bei mythos=true (hier keine Mythen)",
+  "sichere_alternative": "nur bei gefahr=finger_weg (dann schritte leer)",
+  "beleg_hinweis": "optional",
+  "kosten": "ueblich_eur / kniff_eur hier nicht belegt (null); kosten.hinweis erklärt, woher die Ersparnis kommt",
+  "zeit": "grob geschätzte aktive Arbeitszeit in Minuten; null = nicht sinnvoll anzugeben",
+  "siehe": "IDs verwandter Kniffe in dieser Datei (zum Verlinken in der App)",
+  "denkweise": "kurze Grundregeln für das ganze Kapitel",
+  "finger_weg_ids": "alle Kniffe mit gefahr=finger_weg, zum Sammeln in einer eigenen Ansicht",
+  "stich_zeichnungen": "je Stich: stich, kniffe (wo er vorkommt), ansicht, beschreibung_fuer_svg (Klartext: Linien, Punkte, Einstich-Reihenfolge, Ansicht), svg_vorschlag (Koordinaten im viewBox: flaechen, kanten, linien in Stichreihenfolge, punkte nummeriert; optional zustand_2 bzw. bild_links/bild_rechts), schritte (kurze Bildunterschriften)",
+  "zeichen_regeln": "gemeinsame Legende für alle Stich-Zeichnungen (Linienarten, Punktarten, Rollen der Flächen, Animation nur über opacity)",
+  "nadel_garn_tabelle": "Tabelle Stoffart → Nadel, Nummer-Richtwert, Garn, Faden einfach/doppelt; dazu Garnvergleich (garne)"
+ },
+ "zaehlung": {
+  "kniffe": 21,
+  "geprueft": 20,
+  "aus_wissen": 1,
+  "vorsicht": 2,
+  "finger_weg": 1,
+  "mythen": 0,
+  "mit_bild": 0,
+  "stich_zeichnungen": 8
+ },
+ "denkweise": [
+  {
+   "id": "d1",
+   "titel": "Erst die dünne Stelle, dann das Loch",
+   "text": "Ein Loch ist meist nur die Mitte einer großen, dünn geriebenen Fläche. Wer nur das Loch zunäht, reißt daneben wieder auf – verstärkt wird die ganze dünne Stelle, mit Flicken oder Stopfgewebe."
+  },
+  {
+   "id": "d2",
+   "titel": "Im Heilen anfangen, im Heilen aufhören",
+   "text": "Jede Reparaturnaht beginnt und endet 1–2 cm im noch festen Stoff oder in der heilen Naht. Dort hat sie Halt; am Übergang würde sie sonst als Erstes wieder aufgehen."
+  },
+  {
+   "id": "d3",
+   "titel": "Innen lang, außen winzig",
+   "text": "Was durch den Oberstoff geht, sieht man. Darum laufen unsichtbare Stiche lange Wege in Falten und auf der Innenseite und fassen außen nur ein, zwei Fäden."
+  },
+  {
+   "id": "d4",
+   "titel": "Locker gewinnt",
+   "text": "Zu fest gezogene Stiche kräuseln den Stoff, machen Grübchen und reißen beim Dehnen. Faden so spannen, dass der Stoff glatt liegt – nicht straffer."
+  },
+  {
+   "id": "d5",
+   "titel": "Kleben und Stecken sind Brücken",
+   "text": "Sicherheitsnadel, Klebeband und Kleber retten den Moment. An Stellen, die sich dehnen oder reiben (Knie, Schritt, Knopf), hält auf Dauer nur eine Naht – oder Kleber plus Naht."
+  }
+ ],
+ "siehe_auch": [
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z23",
+   "titel": "Bleistift und Kerze als Trockenschmiermittel",
+   "warum": "Dort steht derselbe Graphit- und Wachs-Kniff aus Sicht von Haushaltsdingen (auch Schubladen); hier geht es nur um den Reißverschluss an Kleidung."
+  },
+  {
+   "datei": "zweckentfremden.json",
+   "id": "z06",
+   "titel": "Zipper ab? Büroklammer oder Schlüsselring",
+   "warum": "Fehlt nur der Griff am Schieber, steht der Ersatz dort."
+  },
+  {
+   "datei": "strom-usb-reparieren.json",
+   "id": "su-repair-cafe",
+   "titel": "Repair-Café: gemeinsam reparieren, fast kostenlos",
+   "warum": "Wer sich an einen Reißverschluss oder einen großen Flicken nicht allein heranwagt: In vielen Repair-Cafés hilft jemand mit Nähmaschine."
+  }
+ ],
+ "unterthemen": [
+  {
+   "id": "unsichtbar",
+   "titel": "Unsichtbare Nähte",
+   "beschreibung": "Leiterstich, Blindstich und Rückstich – die drei Handstiche, mit denen man fast alles repariert.",
+   "kniffe": [
+    "nae01",
+    "nae02",
+    "nae03"
+   ],
+   "beste_wahl": "nae01"
+  },
+  {
+   "id": "hose",
+   "titel": "Hose reparieren",
+   "beschreibung": "Aufgeplatzte Naht, Loch im Schritt oder am Knie, Saum kürzen – mit Nadel, Bügeleisen oder beidem.",
+   "kniffe": [
+    "nae04",
+    "nae05",
+    "nae06",
+    "nae07",
+    "nae08"
+   ],
+   "beste_wahl": "nae04"
+  },
+  {
+   "id": "knopf_rv",
+   "titel": "Knopf und Reißverschluss",
+   "beschreibung": "Ein Knopf, der hält, und ein Reißverschluss, der wieder läuft.",
+   "kniffe": [
+    "nae09",
+    "nae10",
+    "nae11"
+   ],
+   "beste_wahl": "nae09"
+  },
+  {
+   "id": "stopfen",
+   "titel": "Stopfen und Strick",
+   "beschreibung": "Löcher in Socken und Pullis neu weben, Fadenzieher retten.",
+   "kniffe": [
+    "nae12",
+    "nae13"
+   ],
+   "beste_wahl": "nae12"
+  },
+  {
+   "id": "grundlagen",
+   "titel": "Nadel, Garn, Knoten",
+   "beschreibung": "Welche Nadel, welches Garn, wie man schnell einfädelt und sicher vernäht.",
+   "kniffe": [
+    "nae14",
+    "nae15",
+    "nae16",
+    "nae17"
+   ],
+   "beste_wahl": "nae14"
+  },
+  {
+   "id": "notfall",
+   "titel": "Notfall ohne Nadel",
+   "beschreibung": "Sicherheitsnadel, Textilkleber, Klebeband – Brücken bis zur richtigen Naht. Und was man lassen sollte.",
+   "kniffe": [
+    "nae18",
+    "nae19",
+    "nae20",
+    "nae21"
+   ],
+   "beste_wahl": "nae18"
+  }
+ ],
+ "finger_weg_ids": [
+  "nae21"
+ ],
+ "kniffe": [
+  {
+   "id": "nae01",
+   "unterthema": "unsichtbar",
+   "titel": "Leiterstich: die Naht, die verschwindet",
+   "ziel": "Eine offene Naht, eine Wendeöffnung oder einen Riss an der Naht von außen schließen, ohne dass man Stiche sieht.",
+   "ueblicher_weg": "Mit Überwendlichstich zunähen – das hält, aber der Faden liegt sichtbar über der Kante.",
+   "kniff": "Beide Stoffkanten nach innen falten und abwechselnd in die linke und die rechte Falzkante stechen. Der Faden läuft im Inneren der Falten; außen liegen nur kurze Querstücke wie Sprossen einer Leiter. Erst nach ein paar Stichen anziehen – die Kanten schließen sich und die Sprossen verschwinden.",
+   "schritte": [
+    "Faden in Stofffarbe einfädeln (etwa armlang, einfach), Ende verknoten. Die Nahtzugabe an beiden Seiten nach innen falten, sodass zwei Falzkanten aneinanderstoßen; bei Bedarf bügeln oder mit Stecknadeln halten.",
+    "Von innen aus der ersten Falzkante herausstechen – so bleibt der Knoten in der Falte versteckt.",
+    "Genau gegenüber in die andere Falzkante einstechen, die Nadel in der Falte etwa 2–4 mm weiterführen und wieder herausstechen.",
+    "Wieder genau gegenüber in die erste Falzkante stechen, ebenso weit in der Falte weiterführen, heraus. So im Wechsel weiter: Jeder Einstich liegt genau gegenüber dem letzten Ausstich.",
+    "Nach vier, fünf Stichen den Faden vorsichtig anziehen: Die Kanten ziehen sich zusammen, die Querfäden verschwinden. Nur so fest, dass sich der Stoff nicht kräuselt.",
+    "Am Ende zwei kleine Stiche an derselben Stelle setzen, verknoten, die Nadel neben dem Knoten in die Falte stechen und 1–2 cm weiter herausführen. Faden leicht spannen und dicht am Stoff abschneiden – das Ende verschwindet im Inneren."
+   ],
+   "warum": "Der Faden liegt fast vollständig in den gefalteten Kanten. Sichtbar wäre nur sein kurzer Weg von einer Kante zur anderen. Weil jeder Einstich genau gegenüber dem letzten Ausstich liegt, laufen diese Wege quer zur Naht; beim Anziehen werden sie so kurz, dass sich die Kanten berühren und die Querfäden im Spalt verschwinden. Schräge Querfäden dagegen würden sichtbar bleiben.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nadel und Faden reichen – Reparatur statt Neukauf oder Änderungsschneiderei."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "Für etwa 10 cm Naht; mit Übung schneller."
+   },
+   "kaufen": [
+    {
+     "was": "Handnähnadeln, gemischtes Set (verschiedene Stärken)",
+     "wo": "Drogerie, Kaufhaus, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=handnähnadeln+set"
+    },
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Braucht eine Nahtzugabe zum Einschlagen – an ausgefranstem Stoff ohne Rand hält er schlecht. Für stark belastete Stellen wie Schritt oder Gesäß ist ein Rückstich von innen fester. Besonders unsichtbar auf Strick, Plüsch und Kuscheltieren.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Crazypatterns Blog: Leiterstich – unsichtbare Naht zum Schließen einer Öffnung",
+     "url": "https://www.crazypatterns.net/de/blog/2284/instructions-for-a-ladder-stitch-invisible-stitch-for-closing-an-opening"
+    },
+    {
+     "titel": "iFixit: Leiterstich nähen (Sew a Ladder Stitch)",
+     "url": "https://de.ifixit.com/Anleitung/Sew+a+Ladder+Stitch/21028"
+    },
+    {
+     "titel": "Universität Ulm, Textillabor: Stiche – DIY-Kit (PDF)",
+     "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/mawi.bntextillabor/Tutorials/Stiche_DIY_Kit.pdf"
+    },
+    {
+     "titel": "Utopia: Naht reparieren ohne Nähmaschine",
+     "url": "https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Die Stichlänge von 2–4 mm ist ein Richtwert; die Quellen nennen wenige Millimeter.",
+   "siehe": [
+    "nae03",
+    "nae04",
+    "nae17"
+   ],
+   "beste_wahl": true
+  },
+  {
+   "id": "nae02",
+   "unterthema": "unsichtbar",
+   "titel": "Blindstich: Saum, den man außen kaum sieht",
+   "ziel": "Einen Saum von Hand so annähen, dass außen fast nichts zu sehen ist.",
+   "ueblicher_weg": "Den Saum mit einer durchgehenden Naht von außen absteppen – sichtbar – oder zur Änderungsschneiderei bringen.",
+   "kniff": "Beim Blindstich (auch Saumstich) läuft der Faden fast nur im umgeschlagenen Saum. In den Oberstoff sticht man nur alle 5–10 mm und fasst dabei nur ein oder zwei Gewebefäden. Außen bleibt pro Stich ein winziger Punkt.",
+   "schritte": [
+    "Saum auf die gewünschte Länge umschlagen, bügeln und mit Stecknadeln feststecken. Am saubersten zweimal einschlagen, damit die Schnittkante innen liegt.",
+    "Faden in Stofffarbe einfach (nicht doppelt) nehmen, Ende verknoten. Von innen aus der Saumfalte herausstechen – der Knoten bleibt in der Falte.",
+    "Direkt oberhalb der Falte mit der Nadelspitze nur ein bis zwei Fäden des Oberstoffs auffassen.",
+    "Etwa 5–10 mm weiter in die Saumfalte einstechen, die Nadel in der Falte entlangführen und wieder herausstechen.",
+    "Wieder ein bis zwei Fäden Oberstoff fassen, wieder 5–10 mm in der Falte. Den Faden nur so fest ziehen, dass der Stoff glatt bleibt – zu fest zeichnet sich außen als Grübchen ab.",
+    "Am Ende in der Saumzugabe mit zwei, drei kleinen Stichen vernähen, nicht im Oberstoff."
+   ],
+   "warum": "Außen sichtbar ist nur, was durch den Oberstoff geht – und das sind pro Stich nur ein, zwei Gewebefäden, kleiner als die Struktur des Stoffs. Der lange Weg dazwischen versteckt sich in der Saumfalte. Lockere Fadenspannung lässt den Stoff fallen, statt ihn einzudellen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Spart den Gang zur Änderungsschneiderei; Material sind Nadel und Faden."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 25,
+    "hinweis": "Grob für einen Hosensaum (beide Beine zusammen etwa 50 Minuten); hängt stark von Übung und Stoff ab."
+   },
+   "kaufen": [
+    {
+     "was": "Handnähnadeln, gemischtes Set (verschiedene Stärken)",
+     "wo": "Drogerie, Kaufhaus, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=handnähnadeln+set"
+    },
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Auf dünnem, glattem Stoff sieht man die Punkte eher – dann eine feinere Nadel nehmen und noch weniger Fäden fassen. In dicker Jeans lässt sich kaum ein einzelner Faden fassen; dort fällt eine sichtbare Steppnaht ohnehin nicht auf. Hält weniger als eine Maschinennaht – an Säumen, die am Schuh reiben, gelegentlich nachnähen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Hobbyschneiderin-Lexikon: Blindstich",
+     "url": "https://hobbyschneiderin.de/lexicon/entry-pdf-export/38-blindstich"
+    },
+    {
+     "titel": "Wikipedia (englisch): Blind stitch",
+     "url": "https://en.wikipedia.org/wiki/Blind_stitch"
+    },
+    {
+     "titel": "Sewguide (englisch): Blind hem stitch",
+     "url": "https://sewguide.com/blind-hem-stitch/"
+    },
+    {
+     "titel": "Utopia: Hosen kürzen – kleben, abschneiden oder umnähen",
+     "url": "https://utopia.de/ratgeber/hosen-kuerzen-kleben-abschneiden-oder-umnaehen/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Abstände von 5–10 mm sind Richtwerte; die Quellen sprechen von kleinen, gleichmäßigen Stichen. Ein deutsches Nählexikon empfiehlt von Hand auch den Hexenstich für Blindsäume.",
+   "siehe": [
+    "nae07",
+    "nae17"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae03",
+   "unterthema": "unsichtbar",
+   "titel": "Rückstich: von Hand fast so fest wie die Maschine",
+   "ziel": "Eine Naht von Hand so nähen, dass sie auch an belasteten Stellen hält.",
+   "ueblicher_weg": "Vorstich – einfach rein und raus. Das geht schnell, ist aber locker und reißt leicht wieder auf.",
+   "kniff": "Beim Rückstich geht jeder Stich ein Stück zurück in das Loch des vorigen. Auf der Vorderseite entsteht eine lückenlose Linie wie bei der Maschine, auf der Rückseite liegt der Faden doppelt.",
+   "schritte": [
+    "Stoffteile rechts auf rechts legen (die schönen Seiten nach innen), die Nahtlinie mit Stecknadeln halten. 1–2 cm vor der kaputten Stelle in der noch heilen Naht beginnen.",
+    "Von hinten nach vorn ausstechen (Punkt A).",
+    "Einen Stich von 2–3 mm zurück einstechen und auf der Rückseite zwei Stichlängen nach vorn führen; vor A wieder herauskommen (Punkt B).",
+    "Wieder zurück und genau in das Loch von A einstechen, auf der Rückseite zwei Stichlängen nach vorn führen und herausstechen.",
+    "So weiterarbeiten, bis 1–2 cm in die heile Naht dahinter. Dort zwei Stiche übereinander setzen und verknoten."
+   ],
+   "warum": "Jeder Stich teilt sich ein Loch mit dem vorigen, sodass eine geschlossene Kette entsteht. Auf der Rückseite überlappen sich die Fäden, und der Zug verteilt sich auf viele kurze Stücke statt auf wenige lange. Wer im heilen Teil beginnt und endet, verankert die Reparatur dort, wo der Stoff noch fest ist.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Nadel und Faden; ersetzt bei kleinen Nahtschäden die Nähmaschine."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "Für etwa 10 cm Naht."
+   },
+   "kaufen": [
+    {
+     "was": "Handnähnadeln, gemischtes Set (verschiedene Stärken)",
+     "wo": "Drogerie, Kaufhaus, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=handnähnadeln+set"
+    },
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Außen sichtbar wie eine Steppnaht; wer es unsichtbar möchte, nimmt den Leiterstich. Bei Stretch etwas lockerer nähen und Polyestergarn nehmen, sonst reißt der Faden beim Dehnen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "dm Ratgeber: Kleidung reparieren",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/kleidung-reparieren-3514192"
+    },
+    {
+     "titel": "desired: Nähen ohne Nähmaschine – einfache Kniffe",
+     "url": "https://www.desired.de/lifestyle/naehen-ohne-naehmaschine-7-einfache-hacks-die-du-kennen-musst--01KTC2M60VMR4EYJ6ATKM6P1VE"
+    },
+    {
+     "titel": "Utopia: Naht reparieren ohne Nähmaschine",
+     "url": "https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/"
+    },
+    {
+     "titel": "iFixit (englisch): Rückstich an einem losen Saum (Backstitch on a Loose Hem)",
+     "url": "https://nl.ifixit.com/Guide/Backstitch+on+a+Loose+Hem/185388?lang=en"
+    },
+    {
+     "titel": "GU Kreativratgeber: Grundtechniken Nähen (PDF)",
+     "url": "https://www.gu.de/wp-content/uploads/2019/07/kreativratgeber_grundtechniken_naehen_download_low-res.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Stichlänge 2–3 mm ist ein Richtwert.",
+   "siehe": [
+    "nae04",
+    "nae05",
+    "nae17"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae04",
+   "unterthema": "hose",
+   "titel": "Naht aufgeplatzt: der alten Linie nachnähen",
+   "ziel": "Eine aufgegangene Naht – Seitennaht, Innennaht am Bein, Gesäßnaht – wieder schließen.",
+   "ueblicher_weg": "Die Hose zur Änderungsschneiderei bringen oder aussortieren.",
+   "kniff": "Ist nur der Faden gerissen und der Stoff heil, ist das die leichteste Reparatur überhaupt: Hose auf links drehen und genau der alten Nahtlinie mit Rückstich folgen – 1–2 cm im heilen Teil beginnen und 1–2 cm im heilen Teil aufhören.",
+   "schritte": [
+    "Hose auf links drehen. Lose Fadenreste der alten Naht abzupfen, ohne in die heile Naht zu schneiden.",
+    "Die alte Nahtlinie ist an den Stichlöchern und dem Knick gut zu sehen. Genau dort entlang feststecken.",
+    "Garn: Polyester-Allesnäher, bei Jeans gern kräftigeres Garn; Farbe ungefähr wie die alte Naht.",
+    "1–2 cm vor der Lücke in der heilen Naht mit Rückstich beginnen, Stichlänge 2–3 mm.",
+    "Durch die Lücke bis 1–2 cm in die heile Naht dahinter nähen, dort sichern.",
+    "Franst die Stoffkante innen aus, die beiden Kanten zusätzlich mit Überwendlichstichen umfassen."
+   ],
+   "warum": "Die Löcher der alten Naht zeigen den Weg, und der Stoff hat dort schon die richtige Form – die Hose sitzt danach wie vorher. Der Anfang und das Ende im heilen Bereich verbinden die neue Naht mit der alten; sonst reißt sie genau am Übergang wieder auf.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine der günstigsten Reparaturen überhaupt: nur Faden."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Ist der Stoff neben der Naht eingerissen oder dünn gescheuert, findet eine neue Naht dort keinen Halt – dann innen einen Flicken unterlegen. Doppelt gesteppte Nähte (typisch für die Jeans-Innennaht) sehen von Hand nachgenäht nur ähnlich, nicht gleich aus.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "dm Ratgeber: Kleidung reparieren",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/kleidung-reparieren-3514192"
+    },
+    {
+     "titel": "Utopia: Naht reparieren ohne Nähmaschine",
+     "url": "https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/"
+    },
+    {
+     "titel": "iFixit (englisch): Rückstich an einem losen Saum (Backstitch on a Loose Hem)",
+     "url": "https://nl.ifixit.com/Guide/Backstitch+on+a+Loose+Hem/185388?lang=en"
+    },
+    {
+     "titel": "desired: Nähen ohne Nähmaschine – einfache Kniffe",
+     "url": "https://www.desired.de/lifestyle/naehen-ohne-naehmaschine-7-einfache-hacks-die-du-kennen-musst--01KTC2M60VMR4EYJ6ATKM6P1VE"
+    }
+   ],
+   "beleg": "geprüft",
+   "siehe": [
+    "nae03",
+    "nae05",
+    "nae17"
+   ],
+   "beste_wahl": true
+  },
+  {
+   "id": "nae05",
+   "unterthema": "hose",
+   "titel": "Loch im Schritt: Flicken innen, viele kleine Stiche",
+   "ziel": "Ein durchgescheuertes Loch oder einen Riss im Schritt so reparieren, dass es länger hält.",
+   "ueblicher_weg": "Nur das Loch zusammennähen – das reißt daneben bald wieder auf, weil der Stoff ringsum schon dünn ist.",
+   "kniff": "Im Schritt reibt der Stoff bei jedem Schritt. Darum innen einen Flicken unterlegen, der die ganze dünne Stelle abdeckt, und ihn mit Reihen kleiner Stiche mit dem dünnen Stoff verbinden. Eine offene Schrittnaht vorher mit Rückstich schließen.",
+   "schritte": [
+    "Hose auf links drehen und die Stelle gegen das Licht halten: Die dünne Fläche ist oft viel größer als das Loch. Diese ganze Fläche wird verstärkt.",
+    "Ist die Schrittnaht offen, zuerst mit Rückstich schließen – Anfang und Ende im heilen Teil.",
+    "Einen Flicken aus festem, ähnlich dickem Stoff (zum Beispiel aus einer alten Jeans) zuschneiden, der die dünne Stelle ringsum um 1–2 cm überragt. Ecken rund schneiden.",
+    "Den Flicken innen auflegen und feststecken – oder einen Bügelflicken zuerst aufbügeln.",
+    "Den Rand des Flickens rundum mit kleinen Stichen annähen.",
+    "Dann über die dünne Fläche in Reihen kleiner Vorstiche nähen, Reihenabstand wenige Millimeter, mit Garn in Stofffarbe. Von außen sieht man nur feine Linien."
+   ],
+   "warum": "Ein Loch im Schritt entsteht selten durch einen Riss, sondern durch Reibung: Der Stoff ist ringsum schon ausgedünnt. Eine Naht nur am Lochrand findet darin keinen Halt. Der Flicken übernimmt die Last, und die vielen Stiche verteilen sie auf die ganze Fläche. Runde Ecken haben keine Spitzen, an denen sich der Flicken zuerst ablöst.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Flickenstoff aus einer alten Hose kostet nichts."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 40,
+    "hinweis": "Grob; hängt von der Größe der dünnen Stelle ab."
+   },
+   "kaufen": [
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Der Flicken trägt innen etwas auf, bei enger Hose spürbar. Bügelflicken allein lösen sich im Schritt schnell, weil Dehnung und Reibung dort am größten sind – zusätzlich nähen. Wer früh verstärkt, solange der Stoff nur dünn ist, spart sich später das große Loch.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "dm Ratgeber: Kleidung reparieren",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/kleidung-reparieren-3514192"
+    },
+    {
+     "titel": "Utopia: Löcher im Schritt bei Jeans vermeiden",
+     "url": "https://utopia.de/ratgeber/loecher-im-schritt-bei-jeans-vermeiden-so-gehts_924154/"
+    },
+    {
+     "titel": "Superprof Blog: Jeans selber reparieren",
+     "url": "https://www.superprof.de/blog/jeans-selber-reparieren-so-gehts/"
+    },
+    {
+     "titel": "iFixit (englisch): Simple Jean Hole Repair",
+     "url": "https://de.ifixit.com/Anleitung/Simple+Jean+Hole+Repair/102549"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Flicken 1–2 cm größer und Rückstich für die Schrittnaht aus den Quellen; der Reihenabstand der Stiche ist ein eigener Richtwert.",
+   "siehe": [
+    "nae03",
+    "nae06",
+    "nae12"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae06",
+   "unterthema": "hose",
+   "titel": "Loch am Knie: Bügelflicken von innen",
+   "ziel": "Ein Loch am Knie schnell und unauffällig schließen.",
+   "ueblicher_weg": "Einen Flicken von außen aufbügeln – auffällig, und beim Knien lösen sich die Kanten.",
+   "kniff": "Den Flicken von innen unter das Loch bügeln, mit der Klebeseite zum Oberstoff, und am Rand zusätzlich mit ein paar Stichen sichern. Von außen sieht man nur das Loch mit Stoff dahinter; ausgefranste Fäden werden mit festgebügelt.",
+   "schritte": [
+    "Lose Fäden am Lochrand kürzen, aber den Rand nicht wegschneiden.",
+    "Einen Bügelflicken in passender Farbe zuschneiden: an jeder Seite 1–2 cm größer als das Loch, Ecken abrunden.",
+    "Ein Stück Reststoff oder Backpapier ins Hosenbein unter die Stelle schieben, damit Vorder- und Rückseite nicht zusammenkleben.",
+    "Hose auf links drehen und den Flicken mit der Klebeseite auf die Innenseite des Oberstoffs legen.",
+    "Bügeleisen nach Packungsangabe einstellen, kräftig aufdrücken, nicht hin- und herschieben. Dauer nach Packung.",
+    "Abkühlen lassen, bevor man die Hose bewegt – der Kleber wird erst kalt fest.",
+    "Für das Knie zusätzlich: Lochrand und Flickenrand mit kleinen Stichen festnähen."
+   ],
+   "warum": "Von innen liegt der Flicken geschützt, und das Knie reibt nur am Oberstoff. Der Schmelzkleber wird durch die Hitze flüssig, dringt in beide Stofflagen ein und verbindet sie beim Abkühlen. Beim Knien wird der Stoff stark gedehnt; die zusätzlichen Stiche halten die Ränder, an denen sich Kleber zuerst löst.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Bügelflicken kostet wenig im Vergleich zu einer neuen Hose."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 15
+   },
+   "kaufen": [
+    {
+     "was": "Bügelflicken (Jeans oder Baumwolle) in mehreren Farben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=bügelflicken+jeans"
+    }
+   ],
+   "grenzen": "Viele Kleber vertragen keine Kochwäsche und keinen Trockner – Packung lesen. Nicht für Stoffe, die keine Hitze vertragen (viele Kunstfasern, Funktionskleidung). Die Stelle wird etwas steifer.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Superprof Blog: Jeans selber reparieren",
+     "url": "https://www.superprof.de/blog/jeans-selber-reparieren-so-gehts/"
+    },
+    {
+     "titel": "Utopia: Jeans flicken – so klappt es",
+     "url": "https://utopia.de/ratgeber/jeans-flicken-so-klappt-es"
+    },
+    {
+     "titel": "fuersie: Jeans flicken",
+     "url": "https://www.fuersie.de/diy/jeans-flicken-15801.html"
+    },
+    {
+     "titel": "iFixit (englisch): Jeans-Flicken unauffälliger machen",
+     "url": "https://de.ifixit.com/Anleitung/How+to+Make+a+Jeans+Patch+Less+Noticeable/172752?lang=en"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Unterlage gegen Festkleben, Flicken 1–2 cm größer und Umnähen aus den Quellen; Temperatur und Zeit immer nach Packung.",
+   "siehe": [
+    "nae05",
+    "nae19"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae07",
+   "unterthema": "hose",
+   "titel": "Hose kürzen ohne Maschine",
+   "ziel": "Eine zu lange Hose von Hand kürzen.",
+   "ueblicher_weg": "Zur Änderungsschneiderei bringen oder dauernd hochkrempeln.",
+   "kniff": "Die neue Länge mit den passenden Schuhen abstecken, den Überstand abschneiden, den Saum zweimal einschlagen und mit Blindstich annähen.",
+   "schritte": [
+    "Hose mit den Schuhen anziehen, die man dazu tragen will. Saum nach innen umschlagen, bis die Länge passt, und mit Sicherheits- oder Stecknadeln markieren – am leichtesten mit Hilfe.",
+    "Ausziehen und prüfen, ob beide Beine gleich lang sind: die Hose an den Innennähten aufeinanderlegen.",
+    "Die neue Saumkante mit Schneiderkreide oder einem trockenen Stück Seife anzeichnen. Für einen doppelt eingeschlagenen Saum zweimal die Saumbreite zugeben, zum Beispiel 2 × 2 cm = 4 cm unter der Linie, und den Rest abschneiden.",
+    "Erst 2 cm einschlagen und bügeln, dann noch einmal 2 cm einschlagen und bügeln. Jetzt liegt die Schnittkante innen.",
+    "Feststecken und rundum mit Blindstich annähen. An den Seitennähten ein paar Stiche mehr setzen.",
+    "Zum Schluss bügeln."
+   ],
+   "warum": "Doppelt eingeschlagen kann die Schnittkante nicht ausfransen – man muss sie nicht extra versäubern. Mit Schuhen abgesteckt stimmt die Länge, weil der Schuh den Saum anhebt und das Bein anders fällt als barfuß.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Spart die Änderungsschneiderei; Preise dort sind hier nicht geprüft."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 60,
+    "hinweis": "Grob für beide Beine inklusive Abstecken; geübt schneller."
+   },
+   "kaufen": [
+    {
+     "was": "Handnähnadeln, gemischtes Set (verschiedene Stärken)",
+     "wo": "Drogerie, Kaufhaus, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=handnähnadeln+set"
+    },
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Bei dicker Jeans sind zwei eingeschlagene Lagen sehr steif und von Hand mühsam – dann nur einmal einschlagen und die Schnittkante mit Überwendlichstichen versäubern, oder Bügel-Saumband nehmen. Bei stark ausgestellten oder eng zulaufenden Beinen passt der umgeschlagene Teil nicht ganz zur Weite; dann den Saum schmal halten (1–2 cm).",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Hosen kürzen – kleben, abschneiden oder umnähen",
+     "url": "https://utopia.de/ratgeber/hosen-kuerzen-kleben-abschneiden-oder-umnaehen/"
+    },
+    {
+     "titel": "iFixit (englisch): Jeans kürzen (How to Hem Jeans)",
+     "url": "https://de.ifixit.com/Anleitung/How+to+Hem+Jeans/44388?lang=en"
+    },
+    {
+     "titel": "Sewguide (englisch): Blind hem stitch",
+     "url": "https://sewguide.com/blind-hem-stitch/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Saumbreite 2 cm ist ein Beispiel; Abstecken mit Schuhen und doppelter Einschlag sind übliche Schneiderpraxis.",
+   "siehe": [
+    "nae02",
+    "nae08"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae08",
+   "unterthema": "hose",
+   "titel": "Bügel-Saumband: kürzen ganz ohne Nadel",
+   "ziel": "Eine Hose, einen Rock oder einen Vorhang kürzen, ohne zu nähen.",
+   "ueblicher_weg": "Von Hand oder mit der Maschine nähen.",
+   "kniff": "Ein Schmelzklebeband (Bügel-Saumband) in den Saumumschlag legen und mit einem feuchten Tuch aufbügeln. Der Kleber verbindet die beiden Lagen.",
+   "schritte": [
+    "Länge abstecken wie beim Kürzen von Hand, den Saum umschlagen und die Bruchkante bügeln.",
+    "Das Saumband in die Falte legen, knapp unterhalb der Schnittkante, sodass es nirgends heraussteht.",
+    "Ein feuchtes Tuch (Bügeltuch, Geschirrtuch) darüberlegen.",
+    "Bügeleisen auf die Stufe laut Packung stellen und Abschnitt für Abschnitt aufdrücken, nicht schieben – bis das Tuch trocken ist.",
+    "Ganz abkühlen lassen, erst dann bewegen. Haftung prüfen und lose Stellen nachbügeln."
+   ],
+   "warum": "Das Band ist ein Netz aus Schmelzkleber. Hitze macht es flüssig, es fließt in beide Stofflagen und erstarrt beim Abkühlen. Der Dampf aus dem feuchten Tuch bringt die Hitze gleichmäßig durch die Lagen und schützt die Oberfläche vor Glanzstellen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Rolle reicht für mehrere Säume."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20
+   },
+   "kaufen": [
+    {
+     "was": "Bügel-Saumband (Schmelzklebeband)",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=bügelsaumband"
+    }
+   ],
+   "grenzen": "Hält bei häufiger heißer Wäsche nicht immer dauerhaft – Packung beachten; Nachbügeln geht meist. Nicht für hitzeempfindliche Stoffe. Bei dicker Jeans muss die Hitze durch viele Lagen, also länger drücken. Auch gut als Zwischenlösung, bis man Zeit zum Nähen hat.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Herstelleranleitung: Bügel-Saumband aufbügeln (PDF)",
+     "url": "https://media.hornbach.at/hb/ownersmanual/as.46769472.pdf"
+    },
+    {
+     "titel": "Utopia: Hosen kürzen – kleben, abschneiden oder umnähen",
+     "url": "https://utopia.de/ratgeber/hosen-kuerzen-kleben-abschneiden-oder-umnaehen/"
+    },
+    {
+     "titel": "dm Ratgeber: Richtig bügeln",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/richtig-buegeln-2826964"
+    }
+   ],
+   "beleg": "geprüft",
+   "siehe": [
+    "nae07",
+    "nae20"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae09",
+   "unterthema": "knopf_rv",
+   "titel": "Knopf mit Hals: hält und knöpft sich leicht",
+   "ziel": "Einen Knopf annähen, der nicht nach ein paar Wochen durch das Wackeln abreißt.",
+   "ueblicher_weg": "Den Knopf flach und straff an den Stoff nähen.",
+   "kniff": "Ein Streichholz oder einen Zahnstocher auf den Knopf legen und darüber nähen. Dann herausziehen, den Knopf anheben und den Faden unter dem Knopf mehrmals fest herumwickeln. So entsteht ein Hals (Stiel), auf dem die Knopflochkante Platz hat.",
+   "schritte": [
+    "Stelle markieren – wo der alte Knopf saß, sieht man meist noch die Löcher. Faden doppelt nehmen, Enden zusammen verknoten.",
+    "Von hinten einstechen und an der Knopfstelle zwei kleine Stiche übereinander zum Sichern setzen.",
+    "Knopf auflegen, ein Streichholz oder einen Zahnstocher quer über den Knopf zwischen die Löcher legen.",
+    "Vier- bis sechsmal durch die Löcher hin und her nähen, jedes Mal über das Hölzchen. Bei vier Löchern zwei parallele Paare oder ein Kreuz – so wie die anderen Knöpfe am Kleidungsstück.",
+    "Hölzchen herausziehen und den Knopf vom Stoff weg anheben. Die Nadel zwischen Knopf und Stoff herausführen.",
+    "Den Faden fünf- bis sechsmal fest um die Fäden unter dem Knopf wickeln – das ist der Hals.",
+    "Nadel nach hinten durchstechen und auf der Rückseite mit zwei Schlingenknoten sichern."
+   ],
+   "warum": "Der Stoff mit dem Knopfloch ist dick. Sitzt der Knopf flach auf, quetscht er die Lochkante und zieht bei jeder Bewegung an den Fäden; die scheuern am Knopfrand und reißen. Der umwickelte Hals hält Abstand und bündelt die Fäden zu einem festen Strang, der nicht mehr einzeln am Rand reibt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ersatzknöpfe sind oft innen am Kleidungsstück angenäht."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10
+   },
+   "kaufen": [
+    {
+     "was": "Handnähnadeln, gemischtes Set (verschiedene Stärken)",
+     "wo": "Drogerie, Kaufhaus, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=handnähnadeln+set"
+    },
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    }
+   ],
+   "grenzen": "Knöpfe mit Öse auf der Rückseite haben schon einen eigenen Hals – dort braucht man kein Hölzchen. Bei schweren Mänteln kann man auf der Innenseite einen kleinen flachen Knopf mitnähen, der den Zug verteilt. Gepresste Jeansknöpfe (Nietknöpfe) lassen sich nicht annähen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "dm Ratgeber: Kleidung reparieren",
+     "url": "https://www.dm.de/tipps-und-trends/haushaltstipps/kleidung-reparieren-3514192"
+    },
+    {
+     "titel": "Utopia: Knopf annähen – eine Anleitung",
+     "url": "https://utopia.de/ratgeber/knopf-annaehen-eine-anleitung"
+    },
+    {
+     "titel": "Bildungsportal Werken/Textil: Knopf annähen (PDF)",
+     "url": "https://edugroup.at/fileadmin/DAM/Gegenstandsportale/Werken_Textil/Dateien/Knopf_annaehen.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Streichholz-Abstand und Umwickeln aus den Quellen; Anzahl der Durchgänge ist ein Richtwert; der innen mitgenähte Stützknopf ist allgemeines Schneiderwissen.",
+   "siehe": [
+    "nae17"
+   ],
+   "beste_wahl": true
+  },
+  {
+   "id": "nae10",
+   "unterthema": "knopf_rv",
+   "titel": "Reißverschluss klemmt: Bleistift oder Seife",
+   "ziel": "Ein schwergängiger Reißverschluss läuft wieder leicht.",
+   "ueblicher_weg": "Mit Kraft ziehen – dabei verbiegen Zähne oder der Stoff reißt ein.",
+   "kniff": "Erst nachsehen, ob Stoff oder ein Faden im Schieber hängt, und ihn rückwärts befreien. Dann die Zähne trocken schmieren: Metall mit einer weichen Bleistiftmine, Kunststoff mit trockener Seife oder Kerzenwachs.",
+   "schritte": [
+    "Nicht weiterziehen. Hat sich Stoff eingeklemmt: den Schieber ein Stück zurückschieben und den Stoff dabei sanft herausziehen, notfalls mit einer Pinzette.",
+    "Den Reißverschluss so weit öffnen, wie es geht.",
+    "Metallzähne: mit einer weichen Bleistiftmine kräftig über die Zähne vor dem Schieber fahren, auf beiden Seiten.",
+    "Kunststoffzähne – und Metall auf hellem Stoff: mit einem trockenen Stück Seife oder einem Kerzenstummel über die Zähne reiben.",
+    "Den Schieber ein paarmal auf- und zuziehen und Reste abwischen.",
+    "Künftig vor dem Waschen schließen – dann verhaken sich die Zähne seltener."
+   ],
+   "warum": "Graphit in der Bleistiftmine besteht aus Schichten, die leicht aufeinander gleiten: ein Trockenschmiermittel, das nicht klebt wie Öl und keinen Staub bindet. Seife und Wachs machen Kunststoffzähne auf ähnliche Weise glatt.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Bleistift oder Seife sind fast immer im Haus."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 3
+   },
+   "kaufen": [],
+   "grenzen": "Graphit färbt auf hellem Stoff ab – dort Seife oder Wachs nehmen. Fehlen Zähne oder sind sie verbogen, hilft Schmieren nicht; dann den Reißverschluss tauschen lassen. Geht er hinter dem Schieber wieder auf, liegt es meist am Schieber.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Reißverschluss reparieren – mit diesen Tricks gelingt es",
+     "url": "https://utopia.de/ratgeber/reissverschluss-reparieren-mit-diesen-tricks-gelingt-es/"
+    },
+    {
+     "titel": "Gelbe Seiten Ratgeber: Reißverschluss klemmt – 4 Tricks",
+     "url": "https://www.gelbeseiten.de/ratgeber/hg/sos-reißverschluss-klemmt-4-tricks-fuer-schnelle-hilfe"
+    },
+    {
+     "titel": "Bergzeit Magazin: Reißverschluss reparieren – die gängigsten Defekte",
+     "url": "https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/"
+    },
+    {
+     "titel": "ZDFheute: Klett-, Druck- und Reißverschluss reparieren",
+     "url": "https://www.zdfheute.de/ratgeber/reissverschluss-reparieren-klettverschluss-druckverschluss-klemmt-100.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "siehe": [
+    "nae11"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae11",
+   "unterthema": "knopf_rv",
+   "titel": "Reißverschluss geht hinter dem Schieber auf",
+   "ziel": "Die beiden Zahnreihen greifen wieder ineinander, statt hinter dem Schieber auseinanderzuklaffen.",
+   "ueblicher_weg": "Den ganzen Reißverschluss austauschen lassen.",
+   "kniff": "Häufig ist nur der Schieber ausgeleiert. Einen Metallschieber mit einer Zange seitlich ganz leicht zusammendrücken – in kleinen Schritten und nach jedem Schritt testen.",
+   "schritte": [
+    "Prüfen: Sind alle Zähne da und gerade? Fehlen Zähne, hilft dieser Kniff nicht.",
+    "Den Schieber ganz an den Anfang des Reißverschlusses ziehen.",
+    "Eine Flachzange seitlich ansetzen, sodass sie die obere und die untere Platte des Schiebers fasst, und ganz leicht zusammendrücken – erst auf der einen, dann auf der anderen Seite.",
+    "Testen: auf- und zuziehen. Klafft er noch, minimal nachdrücken. Klemmt er jetzt, war es zu viel."
+   ],
+   "warum": "Der Schieber drückt die Zähne zwischen zwei Platten zusammen. Mit der Zeit weitet sich der Spalt zwischen den Platten; dann werden die Zähne nicht mehr fest genug ineinandergedrückt und springen hinter dem Schieber wieder auf. Ein etwas engerer Spalt stellt den Druck wieder her.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Spart oft den Austausch des ganzen Reißverschlusses."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [
+    {
+     "was": "Ersatz-Schieber für Reißverschlüsse (passende Größe)",
+     "wo": "Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=reißverschluss+schieber+ersatz"
+    }
+   ],
+   "grenzen": "Nur bei Metallschiebern – Kunststoff bricht. Zu viel Druck macht den Schieber unbrauchbar, dann klemmt der Reißverschluss oder der Schieber bricht. Ersatzschieber gibt es zum Aufschieben; bei Jacken lohnt sich die Schneiderei.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Wenig Druck und kleine Schritte: Ein zu stark gedrückter Schieber ist kaputt.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Bergzeit Magazin: Reißverschluss reparieren – die gängigsten Defekte",
+     "url": "https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/"
+    },
+    {
+     "titel": "Utopia: Reißverschluss reparieren – mit diesen Tricks gelingt es",
+     "url": "https://utopia.de/ratgeber/reissverschluss-reparieren-mit-diesen-tricks-gelingt-es/"
+    },
+    {
+     "titel": "Bike Magazin: Defekte Reißverschlüsse richten",
+     "url": "https://www.bike-magazin.de/ausruestung/fahrradbekleidung/fahrradjacken/diy-reissverschluss-reparieren-fixen-reparatur-shops-im-uberblick/"
+    },
+    {
+     "titel": "Hausjournal: Reißverschluss reparieren",
+     "url": "https://www.hausjournal.net/reissverschluss-reparieren"
+    },
+    {
+     "titel": "iFixit: Fehlerdiagnose bei Kunststoff-Profilreißverschlüssen",
+     "url": "https://de.ifixit.com/Anleitung/Fehlerdiagnose++bei+Kunststoff-Profilrei%C3%9Fverschl%C3%BCssen/19453"
+    }
+   ],
+   "beleg": "geprüft",
+   "siehe": [
+    "nae10"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae12",
+   "unterthema": "stopfen",
+   "titel": "Stopfen: das Loch neu weben",
+   "ziel": "Ein Loch in Socke, Pulli oder Strickjacke so schließen, dass die Stelle weich bleibt und hält.",
+   "ueblicher_weg": "Das Loch zusammenziehen und zunähen – das drückt als harter Knubbel und reißt am Rand wieder auf.",
+   "kniff": "Das Loch mit Nadel und Garn neu weben: erst Längsfäden darüber spannen, dann quer im Wechsel darüber und darunter durchfädeln. Dabei immer gut einen Zentimeter in den festen Stoff ringsum hineinarbeiten, nicht in den dünnen Rand.",
+   "schritte": [
+    "Etwas Rundes und Festes unter das Loch legen – ein Stopfei, einen Tennisball oder ein Glas –, damit der Stoff glatt liegt, aber nicht gedehnt wird.",
+    "Garn wählen, das ähnlich dick ist und aus ähnlicher Faser wie das Strickstück (Wolle zu Wolle), dazu eine stumpfe Woll- oder Stopfnadel.",
+    "Rund um das Loch mit kleinen Vorstichen eine Umrandung nähen, etwa 1 cm außerhalb der dünnen Stelle.",
+    "Längsfäden: dicht nebeneinander von einer Seite der Umrandung über das Loch zur anderen spannen und jeweils ein paar Maschen im festen Stoff aufnehmen. Locker lassen, nicht straff ziehen.",
+    "Querfäden: im rechten Winkel dazu die Nadel abwechselnd über einen und unter einem Längsfaden durchführen. In der nächsten Reihe genau umgekehrt (unter, über). Die Reihen mit der Nadelspitze sanft zusammenschieben.",
+    "Am Ende das Garn ein Stück durch die Maschen auf der Innenseite weben, statt zu verknoten, und abschneiden."
+   ],
+   "warum": "Ein Loch wächst, weil sein Rand dünn und ausgerieben ist. Die neue Webfläche hält sich im festen Stoff dahinter fest und verteilt die Last. Gewebt bleibt die Stelle flach und beweglich; ein zusammengezogenes Loch dagegen wird zum Wulst, der bei jedem Schritt scheuert. Locker gespannt, weil Strick dehnbar ist – straffe Fäden würden die Stelle zusammenziehen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Rest Wolle oder Stopfgarn reicht für viele Löcher."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 20,
+    "hinweis": "Für ein Loch von etwa 1–2 cm."
+   },
+   "kaufen": [
+    {
+     "was": "Stopfgarn oder Sockenwolle-Reste, stumpfe Stopfnadel",
+     "wo": "Kurzwarenladen, Wollgeschäft",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=stopfgarn"
+    }
+   ],
+   "grenzen": "Sichtbar, wenn die Farbe nicht passt – oder ganz bewusst als bunte Stopfstelle. Bei sehr großen Löchern lieber einen Flicken unterlegen. Auf glattem, feinem Webstoff (Hemd) wirkt Stopfen grob.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "NABU Bremen: Stopfanleitung (PDF)",
+     "url": "https://bremen2014.nabu.de/imperia/md/nabu/images/regional/bremen/projekte/stopfanleitung.pdf"
+    },
+    {
+     "titel": "Utopia: Löcher stopfen – Schritt-für-Schritt-Anleitung",
+     "url": "https://utopia.de/ratgeber/loecher-stopfen-eine-einfache-schritt-fuer-schritt-anleitung/"
+    },
+    {
+     "titel": "fuersie: Löcher stopfen – Anleitung für Kleidung",
+     "url": "https://www.fuersie.de/diy/loecher-stopfen-schritt-fuer-schritt-anleitung-fuer-kleidung-12576.html"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Umrandung etwa 1 cm außerhalb und Weben über/unter aus den Quellen; Stopfei-Ersatz ist ein eigener Vorschlag.",
+   "siehe": [
+    "nae13",
+    "nae14"
+   ],
+   "beste_wahl": true
+  },
+  {
+   "id": "nae13",
+   "unterthema": "stopfen",
+   "titel": "Fadenzieher im Pulli: nicht abschneiden",
+   "ziel": "Eine herausgezogene Schlinge im Strick verschwinden lassen, ohne ein Loch zu machen.",
+   "ueblicher_weg": "Die Schlinge außen abschneiden – dann fehlt der Faden in der Reihe, und es kann ein Loch oder eine Laufmasche entstehen.",
+   "kniff": "Erst den Stoff rund um die Stelle sanft zurechtziehen, damit sich der Überschuss auf die Nachbarmaschen verteilt. Was übrig bleibt, mit einer stumpfen Nadel oder feinen Häkelnadel auf die Innenseite ziehen und dort lassen oder mit einem kleinen Knoten sichern.",
+   "schritte": [
+    "Nicht schneiden und nicht an der Schlinge ziehen.",
+    "Den Stoff in Richtung der betroffenen Reihe sanft hin- und herziehen. Ist die Schlinge kurz, rutscht der Faden oft von selbst zurück.",
+    "Bleibt eine Schlinge: das Kleidungsstück auf links drehen. Mit einer stumpfen Nadel oder einer feinen Häkelnadel direkt neben der Schlinge durchstechen, die Schlinge fassen und nach innen ziehen.",
+    "Innen lassen. Bei einer großen Schlinge mit einem kleinen Knoten sichern, damit sie nicht wieder herausrutscht. Erst danach, wenn überhaupt, innen kürzen."
+   ],
+   "warum": "Ein Fadenzieher ist kein zusätzlicher Faden, sondern ein Stück der Reihe, das den Nachbarmaschen jetzt fehlt – deshalb wirken sie daneben eng. Wer außen schneidet, trennt die Reihe; von dort kann sich das Gestrick auflösen. Nach innen gezogen bleibt der Faden ganz und unsichtbar.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostet nichts."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 5
+   },
+   "kaufen": [],
+   "grenzen": "Glattes Garn rutscht wieder heraus – dann innen sichern. Ist der Faden schon gerissen, die Stelle wie ein Loch stopfen.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "iFixit (englisch): Fadenzieher im Pullover beheben (How to Fix a Sweater Snag)",
+     "url": "https://de.ifixit.com/Anleitung/How+to+Fix+a+Sweater+Snag/170941?lang=en"
+    },
+    {
+     "titel": "Ratgeber eines Modehändlers: Strickkleidung pflegen",
+     "url": "https://www.c-and-a.com/de/de/shop/strickkleidung-pflegen"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Zurechtziehen, nach innen holen und innen sichern aus den Quellen; die Häkelnadel als Werkzeug ist ein eigener Vorschlag.",
+   "siehe": [
+    "nae12"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae14",
+   "unterthema": "grundlagen",
+   "titel": "Welche Handnähnadel?",
+   "ziel": "Mit der passenden Nadel geht es leichter, und der Stoff bekommt keine unnötig großen Löcher.",
+   "ueblicher_weg": "Irgendeine Nadel aus einem Mini-Nähset nehmen.",
+   "kniff": "Drei Nadelarten reichen für fast alles: eine kräftige, scharfe für dicke Stoffe, eine feine, scharfe für Hemd und Bluse, eine stumpfe mit großem Öhr für Strick. Bei Handnähnadeln gilt meist: höhere Nummer = feinere Nadel.",
+   "schritte": [
+    "Jeans, Canvas, Mantel, Arbeitskleidung: dicke, scharfe Nadel (niedrige Nummer) mit etwas größerem Öhr für kräftiges Garn. Ein Fingerhut hilft beim Durchdrücken.",
+    "Hemd, Bluse, T-Shirt, Futter: feine, scharfe Nadel (höhere Nummer).",
+    "Strick, Wolle, Socken stopfen: stumpfe Woll- oder Stopfnadel mit großem Öhr – sie gleitet zwischen den Maschen hindurch, statt sie zu spalten.",
+    "Faustregel: so dünn wie möglich, aber der Faden muss gut durchs Öhr gehen.",
+    "Ein gemischtes Briefchen mit verschiedenen Größen deckt fast alles ab."
+   ],
+   "warum": "Die Nadel bohrt das Loch, durch das der Faden muss. Ist sie zu dünn, reibt der Faden im Öhr, franst aus, und dicker Stoff verbiegt die Nadel. Ist sie zu dick, bleiben in feinem Stoff sichtbare Löcher. Eine stumpfe Spitze schiebt Maschen beiseite, eine scharfe sticht durch dichtes Gewebe.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein gemischtes Nadelset reicht für Jahre."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Handnähnadeln, gemischtes Set (verschiedene Stärken)",
+     "wo": "Drogerie, Kaufhaus, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=handnähnadeln+set"
+    },
+    {
+     "was": "Fingerhut",
+     "wo": "Kurzwarenladen, Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=fingerhut+nähen"
+    }
+   ],
+   "grenzen": "Die Nummern unterscheiden sich je nach Hersteller und Nadelart – die Packung gilt. Nicht verwechseln mit Nähmaschinennadeln: Dort ist es umgekehrt, die größere Zahl ist die dickere Nadel.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "kita.de Ratgeber: Nähnadel",
+     "url": "https://www.kita.de/ratgeber/freizeit/diy-bastelbedarf/naehnadel/"
+    },
+    {
+     "titel": "Hersteller-Produktseite (englisch): Handnähnadeln Sharps Nr. 1–5",
+     "url": "https://www.prym.com/en/sewing-needles-sharps-no.-1-5-assorted-11212960"
+    },
+    {
+     "titel": "Threads Monthly (englisch): Die besten Handnähnadeln",
+     "url": "https://threadsmonthly.com/?p=7018149"
+    },
+    {
+     "titel": "vergleich.org: Nähmaschinennadeln",
+     "url": "https://www.vergleich.org/naehmaschinennadel/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Stärke nach Stoffdicke und stumpfe Nadel für Strick aus den Quellen; die Nummernspannen in der Tabelle sind Richtwerte aus allgemeinem Wissen.",
+   "siehe": [
+    "nae15",
+    "nae16"
+   ],
+   "beste_wahl": true
+  },
+  {
+   "id": "nae15",
+   "unterthema": "grundlagen",
+   "titel": "Welches Garn?",
+   "ziel": "Ein Garn, das hält, nicht einläuft und zur Aufgabe passt.",
+   "ueblicher_weg": "Irgendein Garn in ungefähr passender Farbe.",
+   "kniff": "Für fast alles reicht Polyester-Allesnäher: reißfest, etwas dehnbar, läuft nicht ein. Baumwollgarn passt zu reiner Baumwolle und Leinen. Kräftiges Jeansgarn ist für dicke, stark belastete Nähte. Die Zahl auf der Rolle ist ein Feinheitsmaß: Je kleiner sie ist, desto dicker der Faden.",
+   "schritte": [
+    "Standard: Polyester-Allesnäher für Hosen, Hemden, Stretch und Reparaturen aller Art.",
+    "Baumwollgarn: für Baumwolle und Leinen, die sehr heiß gewaschen oder gefärbt werden – es verhält sich wie der Stoff.",
+    "Jeansgarn: dicker und fester, für sichtbare Jeansnähte und stark belastete Stellen. Braucht eine Nadel mit größerem Öhr.",
+    "Strick und Stopfen: Wolle oder Stopfgarn, ähnlich wie das Strickstück.",
+    "Knopf an Mantel oder Arbeitskleidung: Allesnäher doppelt nehmen oder kräftiges Garn.",
+    "Farbe: Findet man keine genau passende, eher einen Ton dunkler wählen – ein einzelner Faden wirkt im Stoff heller als auf der Rolle."
+   ],
+   "warum": "Polyester ist eine glatte, sehr reißfeste Faser, die etwas nachgibt – die Naht dehnt sich mit, wenn der Stoff sich bewegt, statt zu reißen. Baumwolle gibt weniger nach und kann wie ein Baumwollstoff etwas einlaufen; auf Baumwolle passt das zusammen, auf Stretch reißt sie eher.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Wenige Rollen in Schwarz, Weiß, Grau, Dunkelblau und Beige decken die meisten Reparaturen ab."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [
+    {
+     "was": "Polyester-Allesnäher in Grundfarben",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=allesnäher+nähgarn+set"
+    },
+    {
+     "was": "Jeansgarn (kräftig) in Jeansblau oder Gold",
+     "wo": "Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=jeansgarn"
+    }
+   ],
+   "grenzen": "Garnnummern sind je nach Zählsystem und Hersteller verschieden – vergleichen kann man nur innerhalb einer Marke. Sehr starkes Garn in feinem Stoff kann bei Zug den Stoff einreißen, bevor das Garn nachgibt; dann ist der Stoff kaputt statt nur die Naht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "vergleich.org: Nähgarn",
+     "url": "https://www.vergleich.org/naehgarn/"
+    },
+    {
+     "titel": "Hersteller-Datenblatt: Allesnäher-Nähfaden (PDF)",
+     "url": "https://www.stoffekontor.de/mediafiles/Sonstiges/Guetermann/353990_evp_naehfaden_de.pdf"
+    },
+    {
+     "titel": "Garnhersteller-Wissensseite (englisch): Nummerierung von Nähfäden",
+     "url": "https://www.amann.com/knowledgehub/amann-wiki/sewing-thread-numbering-explained-tex-nm-denier-and-ticket-numbers/fine-grade-specifications-for-sewing-threads-and-embroidery-threads/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Polyester reißfest und dehnbar, Baumwolle für Naturstoffe, Jeansgarn mit kleinerer Zahl = dicker aus den Quellen; die Farbregel und der Hinweis zu überstarkem Garn sind allgemeines Nähwissen.",
+   "siehe": [
+    "nae14"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae16",
+   "unterthema": "grundlagen",
+   "titel": "Einfädeln ohne Fluchen",
+   "ziel": "Den Faden schnell durchs Nadelöhr bekommen.",
+   "ueblicher_weg": "Den Faden anlecken und probieren, bis es klappt.",
+   "kniff": "Den Faden frisch und schräg abschneiden. Dann nicht den Faden zur Nadel führen, sondern die Nadel auf den Faden schieben: Den Faden so zwischen Daumen und Zeigefinger klemmen, dass nur 2–3 mm herausschauen, und das Öhr darüberschieben. Vor hellem Hintergrund sieht man mehr.",
+   "schritte": [
+    "Das Fadenende mit einer scharfen Schere schräg abschneiden – nicht abreißen oder abbeißen.",
+    "Den Faden so zwischen Daumen und Zeigefinger klemmen, dass nur ein winziges Stück herausragt.",
+    "Das Nadelöhr auf das Fadenende schieben: Die Nadel bewegt sich, der Faden bleibt still.",
+    "Vor einem kontrastierenden Hintergrund arbeiten, etwa dunkles Garn vor weißem Papier.",
+    "Klappt es nicht: einen Einfädler nehmen (kleine Drahtschlinge) – Schlinge durchs Öhr, Faden durch die Schlinge, Einfädler zurückziehen.",
+    "Faden etwa armlang abmessen – längere Fäden verknoten und fusseln."
+   ],
+   "warum": "Ein frischer, schräger Schnitt bildet eine schmale Spitze ohne abstehende Fasern. Ein kurz eingeklemmtes Ende kann nicht ausweichen oder wackeln – das Öhr trifft es leichter als ein freier Faden das Öhr.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Einfädler liegen vielen Nähsets bei."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Nadeleinfädler",
+     "wo": "Kurzwarenladen, Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=nadeleinfädler"
+    }
+   ],
+   "grenzen": "Bei sehr dickem Garn hilft nur eine Nadel mit größerem Öhr.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Ratgeber: Garn einfädeln im Nu",
+     "url": "https://www.payback.de/ratgeber/besser-leben/garn-einfaedeln"
+    },
+    {
+     "titel": "iFixit: Wie man einen Nadeleinfädler benutzt",
+     "url": "https://www.ifixit.com/Guide/Wie+man+einen+Nadeleinf%C3%A4dler+benutzt/21024?lang=de"
+    }
+   ],
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Kontrast-Hintergrund und Einfädler aus den Quellen; schräger Schnitt und das Schieben der Nadel auf den Faden sind allgemeines Handarbeitswissen ohne eigene Quellenprüfung.",
+   "siehe": [
+    "nae14"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae17",
+   "unterthema": "grundlagen",
+   "titel": "Knoten und Vernähen: damit nichts aufgeht",
+   "ziel": "Die Naht geht weder am Anfang noch am Ende auf.",
+   "ueblicher_weg": "Ein einfacher Knoten am Fadenende – der rutscht in lockerem Stoff durch, und am Ende reicht oft ein loser Knoten nicht.",
+   "kniff": "Am Anfang einen dicken Wickelknoten machen. Am Ende zwei, drei kleine Stiche an derselben Stelle setzen, mit Schlingen verknoten und den Rest des Fadens ein Stück im Stoff verstecken.",
+   "schritte": [
+    "Faden etwa armlang abschneiden und einfädeln.",
+    "Anfangsknoten: Das Fadenende zwei-, dreimal um die Zeigefingerspitze wickeln, mit dem Daumen abrollen und den Kringel zum Knoten zusammenziehen.",
+    "Am Ende auf der Innenseite einen winzigen Stich setzen und nicht ganz durchziehen – es bleibt eine kleine Schlinge.",
+    "Die Nadel durch die Schlinge führen und festziehen. Ein zweites Mal wiederholen.",
+    "Die Nadel neben dem Knoten einstechen und 1–2 cm weiter im Stoff herausführen. Faden leicht spannen und dicht abschneiden – das Ende zieht sich in den Stoff zurück."
+   ],
+   "warum": "Ein Knoten hält nur, wenn er dicker ist als das Einstichloch; mehrfach gewickelt wird er dicker. Die Stiche an derselben Stelle und die Schlingen verankern den Faden im Gewebe selbst – auch wenn ein Knoten später nachgibt. Das versteckte Ende kann nicht mehr herausrutschen.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Kostet nichts, spart Nacharbeit."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [],
+   "grenzen": "In sehr lockerem Strick rutscht auch ein dicker Knoten durch. Dort ohne Knoten mit ein paar Stichen in den Maschen beginnen und am Ende den Faden durch mehrere Maschen weben.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Utopia: Naht reparieren ohne Nähmaschine",
+     "url": "https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/"
+    },
+    {
+     "titel": "Bildungsportal Werken/Textil: Knopf annähen (PDF)",
+     "url": "https://edugroup.at/fileadmin/DAM/Gegenstandsportale/Werken_Textil/Dateien/Knopf_annaehen.pdf"
+    },
+    {
+     "titel": "GU Kreativratgeber: Grundtechniken Nähen (PDF)",
+     "url": "https://www.gu.de/wp-content/uploads/2019/07/kreativratgeber_grundtechniken_naehen_download_low-res.pdf"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Verknoten und kleine Rückstiche am Ende aus den Quellen; Wickel- und Schlingenknoten sind allgemeines Handarbeitswissen.",
+   "siehe": [
+    "nae01",
+    "nae03"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae18",
+   "unterthema": "notfall",
+   "titel": "Sicherheitsnadel: Soforthilfe von innen",
+   "ziel": "Unterwegs einen heruntergefallenen Saum, eine offene Naht oder einen fehlenden Knopf überbrücken.",
+   "ueblicher_weg": "Mit offener Naht oder hängendem Saum weiterlaufen, bis man zu Hause ist.",
+   "kniff": "Eine kleine Sicherheitsnadel von innen setzen, sodass nur ein winziger Stich durch den Oberstoff geht – am Saum am besten an den Seitennähten, bei einer Naht nur durch die Nahtzugaben.",
+   "schritte": [
+    "Kleine Nadeln wählen – je kleiner, desto unauffälliger. Ein paar davon in Geldbörse oder Jackentasche aufbewahren.",
+    "Saum: hochschlagen, von innen nur ein, zwei Fäden des Oberstoffs fassen, durch den Saumumschlag stechen und schließen. An den Seitennähten sieht man es kaum.",
+    "Offene Naht: von innen nur die beiden Nahtzugaben fassen, nicht den Oberstoff.",
+    "Fehlender Knopf an Hemd oder Bluse: von innen durch beide Knopfleisten stechen, der Verschluss liegt innen.",
+    "Zu Hause durch eine richtige Naht ersetzen."
+   ],
+   "warum": "Innen gesetzt bleibt außen nur ein winziger Durchstich sichtbar, und die Last trägt die Nahtzugabe statt des sichtbaren Stoffs.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Ein Päckchen Sicherheitsnadeln reicht ewig."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 1
+   },
+   "kaufen": [
+    {
+     "was": "Kleine Sicherheitsnadeln",
+     "wo": "Drogerie, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=sicherheitsnadeln+klein"
+    }
+   ],
+   "grenzen": "Feine Stoffe wie Seide oder Satin behalten sichtbare Löcher. Rostende Nadeln können Flecken machen – vor dem Waschen herausnehmen. Hält nur bis zur richtigen Reparatur.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nicht an Kleidung von Babys und Kleinkindern: Eine aufgehende Nadel kann stechen oder verschluckt werden.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Galaxus Ratgeber: Nie wieder nasse Hosensäume – 3 Tricks",
+     "url": "https://www.galaxus.at/de/page/nie-wieder-nasse-hosensaeume-3-einfache-tricks-die-funktionieren-41632"
+    },
+    {
+     "titel": "desired: Nähen ohne Nähmaschine – einfache Kniffe",
+     "url": "https://www.desired.de/lifestyle/naehen-ohne-naehmaschine-7-einfache-hacks-die-du-kennen-musst--01KTC2M60VMR4EYJ6ATKM6P1VE"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Sicherheitsnadel innen am Saum aus den Quellen; Naht- und Knopf-Variante sind eigene Übertragungen.",
+   "siehe": [
+    "nae20",
+    "nae02"
+   ],
+   "beste_wahl": true
+  },
+  {
+   "id": "nae19",
+   "unterthema": "notfall",
+   "titel": "Textilkleber: flicken ohne Nadel",
+   "ziel": "Ein Loch oder einen Saum ohne Nadel und ohne Bügeleisen schließen.",
+   "ueblicher_weg": "Nähen oder einen Bügelflicken aufbügeln.",
+   "kniff": "Flüssigen Textilkleber dünn auftragen, die Lagen glatt aufeinanderlegen, beschweren und die volle Trockenzeit laut Packung abwarten, bevor man wäscht.",
+   "schritte": [
+    "Stoff sauber und trocken. Zuerst an einer versteckten Stelle ausprobieren (Flecken, Steifheit).",
+    "Ein Stück Pappe oder Backpapier zwischen die Lagen schieben, die nicht zusammenkleben dürfen.",
+    "Kleber dünn und gleichmäßig auftragen, nicht ganz bis an den Rand – sonst quillt er heraus.",
+    "Die Teile aufeinanderlegen, glatt streichen und mit einem Buch beschweren.",
+    "Trocknen lassen, wie auf der Packung steht; manche Kleber werden zusätzlich durch Bügeln fixiert.",
+    "Erst nach der angegebenen Aushärtezeit waschen."
+   ],
+   "warum": "Textilkleber bleibt nach dem Trocknen biegsam und dringt in die Fasern ein. Dünn aufgetragen bleibt die Stelle weich; dick aufgetragen wird sie hart und bricht beim Knicken.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Eine Tube reicht für viele kleine Reparaturen."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 10,
+    "hinweis": "Aktive Arbeit; dazu kommt die Trockenzeit laut Packung."
+   },
+   "kaufen": [
+    {
+     "was": "Textilkleber (waschfest laut Packung)",
+     "wo": "Drogerie, Baumarkt, Kurzwarenladen",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=textilkleber+waschfest"
+    }
+   ],
+   "grenzen": "Klebestellen werden steifer und können sich durch Waschen und Dehnung lösen – an Schritt und Knie ohne zusätzliche Naht ungeeignet. Nicht jeder Kleber hält auf jedem Stoff (beschichtet, sehr dehnbar) – Packung beachten.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "heimwerker.de: Textilkleber im Vergleich",
+     "url": "https://www.heimwerker.de/textilkleber-test/"
+    },
+    {
+     "titel": "Hausjournal: Stoff kleben",
+     "url": "https://hausjournal.net/stoff-kleben"
+    },
+    {
+     "titel": "kita.de Ratgeber: Textilkleber",
+     "url": "https://www.kita.de/ratgeber/freizeit/diy-bastelbedarf/textil-kleber/"
+    },
+    {
+     "titel": "Utopia: Naht reparieren ohne Nähmaschine",
+     "url": "https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/"
+    }
+   ],
+   "beleg": "geprüft",
+   "siehe": [
+    "nae06",
+    "nae21"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae20",
+   "unterthema": "notfall",
+   "titel": "Saum unterwegs: Klebeband von innen",
+   "ziel": "Ein heruntergefallener Saum hält bis zum Abend.",
+   "ueblicher_weg": "Der Saum hängt, man tritt darauf und reißt ihn weiter ab.",
+   "kniff": "Doppelseitiges Textil-Klebeband (für Kleidung) innen in den Saumumschlag kleben. Ohne Textilband hält im Notfall auch normales Klebeband, innen quer über die Saumkante geklebt – aber nur für Stunden.",
+   "schritte": [
+    "Den Saum zurück in seine alte Falte legen.",
+    "Mit doppelseitigem Textilband: Streifen innen in den Umschlag kleben und fest andrücken.",
+    "Ohne Textilband: Gewebe- oder Kreppband innen quer über die Saumkante kleben, sodass es Umschlag und Hosenbein verbindet – alle paar Zentimeter ein Streifen.",
+    "Zu Hause das Band abziehen, Klebereste entfernen und den Saum nähen oder mit Saumband aufbügeln."
+   ],
+   "warum": "Klebeband hält durch Haftung und Andruck – auf glattem Stoff gut, auf flauschigem kaum. Quer über die Kante geklebt arbeitet es auf Zug und bleibt außen unsichtbar.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": "Textilband gibt es in kleinen Packungen; Krepp- oder Gewebeband ist oft im Haus."
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": 2
+   },
+   "kaufen": [
+    {
+     "was": "Doppelseitiges Klebeband für Kleidung",
+     "wo": "Drogerie",
+     "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=doppelseitiges+klebeband+kleidung"
+    }
+   ],
+   "grenzen": "Normales Klebeband hinterlässt Klebereste und löst sich durch Bewegung und Nässe; Gewebeband kann auf empfindlichem Stoff Rückstände lassen. Nie mitwaschen. Auch Textilband ist nur für den Moment gedacht.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "Galaxus Ratgeber: Nie wieder nasse Hosensäume – 3 Tricks",
+     "url": "https://www.galaxus.at/de/page/nie-wieder-nasse-hosensaeume-3-einfache-tricks-die-funktionieren-41632"
+    },
+    {
+     "titel": "desired: Nähen ohne Nähmaschine – einfache Kniffe",
+     "url": "https://www.desired.de/lifestyle/naehen-ohne-naehmaschine-7-einfache-hacks-die-du-kennen-musst--01KTC2M60VMR4EYJ6ATKM6P1VE"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Textil-Klebeband für den Saum aus den Quellen; die Variante mit normalem Klebeband ist ein eigener Notbehelf ohne Quellenprüfung.",
+   "siehe": [
+    "nae18",
+    "nae08"
+   ],
+   "beste_wahl": false
+  },
+  {
+   "id": "nae21",
+   "unterthema": "notfall",
+   "titel": "Sekundenkleber auf Stoff: Finger weg",
+   "ziel": "Wissen, warum Sekundenkleber kein Textilkleber ist.",
+   "ueblicher_weg": "Schnell einen Tropfen Sekundenkleber auf den Riss oder den Saum geben.",
+   "kniff": "Finger weg: Sekundenkleber nicht für Kleidung verwenden, schon gar nicht an getragener Kleidung. Sichere Alternative: Textilkleber, Bügelflicken oder eine Sicherheitsnadel bis zur richtigen Naht.",
+   "schritte": [],
+   "warum": "Sekundenkleber (Cyanacrylat) härtet durch Feuchtigkeit aus und gibt dabei Wärme ab. Auf Baumwolle oder Wolle, die viel Oberfläche haben, läuft diese Reaktion stark und schnell ab – der Stoff kann so heiß werden, dass man sich verbrennt, wenn man ihn trägt oder in der Hand hält. Danach ist die Stelle glashart und bricht beim Knicken.",
+   "sichere_alternative": "Textilkleber für Stoff, ein Bügelflicken von innen oder vorübergehend eine Sicherheitsnadel – und später eine Naht.",
+   "kosten": {
+    "ueblich_eur": null,
+    "kniff_eur": null,
+    "hinweis": null
+   },
+   "zeit": {
+    "ueblich_min": null,
+    "kniff_min": null
+   },
+   "kaufen": [],
+   "grenzen": "Gilt besonders für Baumwolle und Wolle. Auch kleine Mengen auf Kleidung am Körper vermeiden.",
+   "gefahr": "finger_weg",
+   "sicherheitshinweis": "Verbrennungsgefahr: Sekundenkleber nie auf Stoff am Körper oder in der Hand geben. Bei einer Verbrennung kühlen und ärztlich abklären lassen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {
+     "titel": "chemie.de Lexikon: Cyanacrylate",
+     "url": "https://www.chemie.de/lexikon/Cyanoacrylat.html"
+    },
+    {
+     "titel": "Hersteller-Merkblatt: Erste Hilfe bei Sekundenkleber (Cyanacrylat, PDF)",
+     "url": "https://www.tesa.com/de-ch/files/download/352807,5,erste-hilfe-sekundenkleber-cyanacrylate.pdf"
+    },
+    {
+     "titel": "Fallbericht (englisch, PMC): Verbrennung durch Cyanacrylat-Kleber",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/"
+    }
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Wärmeentwicklung beim Aushärten und stark exotherme Reaktion auf Baumwolle aus den Quellen; der Fallbericht betrifft Nagelkleber und ist nur überflogen.",
+   "siehe": [
+    "nae19",
+    "nae06",
+    "nae18"
+   ],
+   "beste_wahl": false
+  }
+ ],
+ "nadel_garn_tabelle": {
+  "titel": "Nadel und Garn: was wozu",
+  "hinweis": "Richtwerte für das Nähen von Hand. Bei Handnähnadeln heißt eine höhere Nummer meist feiner; die Nummern unterscheiden sich je nach Hersteller und Nadelart – die Packung gilt. Bei Garn heißt eine kleinere Zahl auf der Rolle dicker. Bei Nähmaschinennadeln ist es umgekehrt (größere Zahl = dicker) – nicht verwechseln.",
+  "spalten": [
+   "stoff",
+   "beispiele",
+   "nadel",
+   "nadel_nummer_richtwert",
+   "garn",
+   "faden",
+   "tipp"
+  ],
+  "zeilen": [
+   {
+    "stoff": "Dick und fest",
+    "beispiele": "Jeans, Canvas, Arbeitshose, Mantel",
+    "nadel": "kräftig, scharf, etwas größeres Öhr",
+    "nadel_nummer_richtwert": "niedrige Nummer (etwa 1–5)",
+    "garn": "Jeansgarn oder Polyester-Allesnäher",
+    "faden": "Allesnäher bei Knöpfen doppelt",
+    "tipp": "Fingerhut zum Durchdrücken; dicke Säume lieber einmal einschlagen und versäubern.",
+    "beleg": "aus_wissen"
+   },
+   {
+    "stoff": "Normaler Webstoff",
+    "beispiele": "Baumwollhose, Chino, Hemd, Bluse, Bettwäsche",
+    "nadel": "mittel bis fein, scharf",
+    "nadel_nummer_richtwert": "mittlere Nummer (etwa 6–9)",
+    "garn": "Polyester-Allesnäher; Baumwollgarn für reine Baumwolle/Leinen",
+    "faden": "einfach",
+    "tipp": "Der Standardfall – ein gemischtes Nadelset reicht.",
+    "beleg": "aus_wissen"
+   },
+   {
+    "stoff": "Fein und glatt",
+    "beispiele": "Seide, Satin, Futter, feine Blusen",
+    "nadel": "sehr fein, scharf",
+    "nadel_nummer_richtwert": "hohe Nummer (etwa 9–12)",
+    "garn": "feiner Allesnäher in genau passender Farbe",
+    "faden": "einfach",
+    "tipp": "Nur wenige Gewebefäden fassen; dicke Nadeln hinterlassen sichtbare Löcher.",
+    "beleg": "aus_wissen"
+   },
+   {
+    "stoff": "Dehnbar",
+    "beispiele": "T-Shirt, Jersey, Leggings, Stretch-Jeans",
+    "nadel": "fein, scharf",
+    "nadel_nummer_richtwert": "mittlere bis hohe Nummer",
+    "garn": "Polyester-Allesnäher (gibt nach)",
+    "faden": "einfach",
+    "tipp": "Etwas lockerer nähen, sonst reißt der Faden beim Dehnen; Baumwollgarn reißt hier eher.",
+    "beleg": "geprüft"
+   },
+   {
+    "stoff": "Strick und Wolle",
+    "beispiele": "Pulli, Strickjacke, Socken, Mütze",
+    "nadel": "stumpfe Woll- oder Stopfnadel, großes Öhr",
+    "nadel_nummer_richtwert": "nach Garnstärke wählen",
+    "garn": "Wolle oder Stopfgarn ähnlich dem Strickstück",
+    "faden": "einfach",
+    "tipp": "Stumpfe Spitze gleitet zwischen den Maschen durch, statt sie zu spalten.",
+    "beleg": "geprüft"
+   },
+   {
+    "stoff": "Knöpfe",
+    "beispiele": "Hemd, Hose, Mantel",
+    "nadel": "passend zum Stoff, Öhr groß genug für doppelten Faden",
+    "nadel_nummer_richtwert": "wie beim Stoff",
+    "garn": "Allesnäher; bei Mantel und Arbeitskleidung kräftiges Garn",
+    "faden": "doppelt",
+    "tipp": "Mit Hals annähen (Streichholz-Kniff).",
+    "beleg": "geprüft"
+   }
+  ],
+  "garne": [
+   {
+    "garn": "Polyester-Allesnäher",
+    "staerken": "sehr reißfest, etwas dehnbar, läuft nicht ein, großes Farbangebot",
+    "schwaechen": "kann auf sehr heiß gewaschener Baumwolle anders altern als der Stoff",
+    "wofuer": "fast alle Reparaturen, Stretch, Hosen, Hemden – der Standard",
+    "beleg": "geprüft"
+   },
+   {
+    "garn": "Baumwollgarn",
+    "staerken": "verhält sich wie Baumwollstoff, verträgt hohe Temperaturen, lässt sich mitfärben",
+    "schwaechen": "weniger dehnbar und weniger reißfest als Polyester",
+    "wofuer": "reine Baumwolle und Leinen, Quilts, Stoffe, die gefärbt werden",
+    "beleg": "geprüft"
+   },
+   {
+    "garn": "Jeansgarn (kräftig)",
+    "staerken": "dick und fest, typischer Jeans-Look bei sichtbaren Nähten",
+    "schwaechen": "zu dick für feine Stoffe; braucht Nadel mit großem Öhr",
+    "wofuer": "Jeansnähte, Säume an dicken Hosen, stark belastete Stellen",
+    "beleg": "geprüft"
+   },
+   {
+    "garn": "Wolle / Stopfgarn",
+    "staerken": "weich, passt sich Strick an",
+    "schwaechen": "nicht für Webstoffe",
+    "wofuer": "Stopfen von Socken und Pullis",
+    "beleg": "aus_wissen"
+   }
+  ],
+  "quellen": [
+   {
+    "titel": "kita.de Ratgeber: Nähnadel",
+    "url": "https://www.kita.de/ratgeber/freizeit/diy-bastelbedarf/naehnadel/"
+   },
+   {
+    "titel": "Hersteller-Produktseite (englisch): Handnähnadeln Sharps Nr. 1–5",
+    "url": "https://www.prym.com/en/sewing-needles-sharps-no.-1-5-assorted-11212960"
+   },
+   {
+    "titel": "vergleich.org: Nähgarn",
+    "url": "https://www.vergleich.org/naehgarn/"
+   },
+   {
+    "titel": "Hersteller-Datenblatt: Allesnäher-Nähfaden (PDF)",
+    "url": "https://www.stoffekontor.de/mediafiles/Sonstiges/Guetermann/353990_evp_naehfaden_de.pdf"
+   },
+   {
+    "titel": "Garnhersteller-Wissensseite (englisch): Nummerierung von Nähfäden",
+    "url": "https://www.amann.com/knowledgehub/amann-wiki/sewing-thread-numbering-explained-tex-nm-denier-and-ticket-numbers/fine-grade-specifications-for-sewing-threads-and-embroidery-threads/"
+   },
+   {
+    "titel": "vergleich.org: Nähmaschinennadeln",
+    "url": "https://www.vergleich.org/naehmaschinennadel/"
+   }
+  ],
+  "beleg_hinweis": "Die Nadelnummern sind grobe Richtwerte aus allgemeinem Wissen (je Hersteller verschieden). Geprüft sind: stumpfe Nadel für Strick, Stärke nach Stoffdicke, Polyester reißfest/dehnbar, Baumwolle für Naturstoffe, Jeansgarn dicker (kleinere Zahl)."
+ },
+ "zeichen_regeln": {
+  "hinweis": "Gemeinsame Zeichenregeln für alle Stich-Zeichnungen. Die App zeichnet aus den Angaben eigene SVG-Grafiken; es gibt keine fremden Bilder.",
+  "rollen": {
+   "stoff_a": "Erste Stofflage bzw. Außenstoff – helle Fläche",
+   "stoff_b": "Zweite Stofflage bzw. Saumumschlag – etwas dunklere Fläche",
+   "strick": "Strickfläche – Fläche mit feinem Maschenmuster (optional)",
+   "duenn": "Dünn gescheuerte Stelle – hellere Fläche",
+   "loch": "Loch – Hintergrundfarbe der App",
+   "knopf": "Knopf im Schnitt – kräftige Fläche",
+   "hoelzchen": "Streichholz/Zahnstocher im Schnitt – warme Holzfarbe"
+  },
+  "linien": {
+   "kante": "Stoffkante oder Falzkante: 1,5 Einheiten, dunkle Stofffarbe",
+   "sichtbar": "Faden, von der gezeigten Seite sichtbar: durchgezogen, 2 Einheiten, Akzentfarbe, runde Enden",
+   "verdeckt": "Faden, im Stoff oder in der Falte versteckt: gestrichelt (4/3), 1,5 Einheiten, Akzentfarbe mit 50 % Deckkraft",
+   "rueckseite": "Faden auf der Rückseite (nur in Ansichten der Rückseite): durchgezogen, 2 Einheiten, zweite Akzentfarbe",
+   "fassen": "Winziges Stück Faden durch den Oberstoff (außen später als Punkt sichtbar): 2 Einheiten, Akzentfarbe",
+   "vorstich_rand": "Umrandung aus kleinen Vorstichen: gestrichelt (3/3), 1,5 Einheiten",
+   "umwicklung": "Fadenwicklung um den Knopfhals: Ellipse, 2 Einheiten, Akzentfarbe",
+   "pfeil": "Zug- oder Nährichtung: 1,5 Einheiten, Pfeilspitze am Ende, Textfarbe"
+  },
+  "punkte": {
+   "aus": "Ausstich (Nadel kommt zur gezeigten Seite heraus): gefüllter Kreis, Radius 3",
+   "ein": "Einstich (Nadel geht von der gezeigten Seite hinein): offener Kreis, Radius 3, Rand 1,5",
+   "knoten": "Knoten: gefüllter Kreis, Radius 4",
+   "punkt_aussen": "Was außen vom Stich zu sehen bleibt: gefüllter Kreis, Radius 1,2"
+  },
+  "nummern": "Jeder Punkt hat eine Nummer in Stichreihenfolge; klein (9–10 px) neben den Punkt setzen, abwechselnd oberhalb und unterhalb, damit nichts überlappt.",
+  "animation": "Optional Schritt für Schritt: Segmente in der Reihenfolge von 'linien' nacheinander per opacity einblenden (keine stroke-dashoffset-Animation – Designregel: nur transform und opacity). Bei 'prefers-reduced-motion' alles sofort zeigen.",
+  "farben": "Farben als Design-Tokens der App (hell/dunkel), nicht fest im SVG; Faden-Akzent muss auf beiden Stoffflächen genug Kontrast haben."
+ },
+ "stich_zeichnungen": [
+  {
+   "id": "sz-leiter",
+   "stich": "Leiterstich (Matratzenstich, Zaubernaht)",
+   "kniffe": [
+    "nae01",
+    "nae04"
+   ],
+   "ansicht": "Draufsicht von außen auf zwei nach innen gefaltete Stoffkanten; Spalt zwischen den Kanten übertrieben breit, Zustand vor dem Anziehen. Zweites, kleines Bild: nach dem Anziehen.",
+   "beschreibung_fuer_svg": "Zwei waagerechte Stoffstreifen übereinander: Stoff A oben (y 10–70) mit Falzkante unten bei y=70, Stoff B unten (y 110–170) mit Falzkante oben bei y=110; dazwischen ein Spalt. Der Faden springt in senkrechten Sprossen von Kante zu Kante (durchgezogen, sichtbar) und läuft abwechselnd in Falte B und Falte A je 40 Einheiten weiter (gestrichelt, verdeckt, knapp innerhalb der Kante bei y=114 bzw. y=66). Einstich immer genau gegenüber dem letzten Ausstich, darum stehen alle Sprossen senkrecht. Am Ende ein Pfeil schräg nach rechts oben: anziehen. Bild 2 (angezogen): beide Streifen berühren sich bei y=55, keine Sprossen mehr sichtbar, nur zwei blasse gestrichelte Linien knapp innen.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 320 180",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 10,
+      "b": 320,
+      "h": 60,
+      "rolle": "stoff_a",
+      "hinweis": "Stoff A"
+     },
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 110,
+      "b": 320,
+      "h": 60,
+      "rolle": "stoff_b",
+      "hinweis": "Stoff B"
+     }
+    ],
+    "kanten": [
+     {
+      "von": [
+       0,
+       70
+      ],
+      "nach": [
+       320,
+       70
+      ],
+      "art": "kante",
+      "hinweis": "Falzkante A"
+     },
+     {
+      "von": [
+       0,
+       110
+      ],
+      "nach": [
+       320,
+       110
+      ],
+      "art": "kante",
+      "hinweis": "Falzkante B"
+     }
+    ],
+    "knoten": [
+     {
+      "nr": 0,
+      "x": 14,
+      "y": 66,
+      "art": "knoten",
+      "hinweis": "in Falte A versteckt"
+     }
+    ],
+    "linien": [
+     {
+      "von": [
+       14,
+       66
+      ],
+      "nach": [
+       30,
+       66
+      ],
+      "art": "verdeckt",
+      "hinweis": "Fadenanfang in Falte A, Knoten bei x=14"
+     },
+     {
+      "von": [
+       30,
+       70
+      ],
+      "nach": [
+       30,
+       110
+      ],
+      "art": "sichtbar",
+      "hinweis": "Sprosse quer zur Naht"
+     },
+     {
+      "von": [
+       30,
+       114
+      ],
+      "nach": [
+       70,
+       114
+      ],
+      "art": "verdeckt",
+      "hinweis": "in Falte B entlang"
+     },
+     {
+      "von": [
+       70,
+       110
+      ],
+      "nach": [
+       70,
+       70
+      ],
+      "art": "sichtbar",
+      "hinweis": "Sprosse quer zur Naht"
+     },
+     {
+      "von": [
+       70,
+       66
+      ],
+      "nach": [
+       110,
+       66
+      ],
+      "art": "verdeckt",
+      "hinweis": "in Falte A entlang"
+     },
+     {
+      "von": [
+       110,
+       70
+      ],
+      "nach": [
+       110,
+       110
+      ],
+      "art": "sichtbar",
+      "hinweis": "Sprosse quer zur Naht"
+     },
+     {
+      "von": [
+       110,
+       114
+      ],
+      "nach": [
+       150,
+       114
+      ],
+      "art": "verdeckt",
+      "hinweis": "in Falte B entlang"
+     },
+     {
+      "von": [
+       150,
+       110
+      ],
+      "nach": [
+       150,
+       70
+      ],
+      "art": "sichtbar",
+      "hinweis": "Sprosse quer zur Naht"
+     },
+     {
+      "von": [
+       150,
+       66
+      ],
+      "nach": [
+       190,
+       66
+      ],
+      "art": "verdeckt",
+      "hinweis": "in Falte A entlang"
+     },
+     {
+      "von": [
+       190,
+       70
+      ],
+      "nach": [
+       190,
+       110
+      ],
+      "art": "sichtbar",
+      "hinweis": "Sprosse quer zur Naht"
+     },
+     {
+      "von": [
+       190,
+       114
+      ],
+      "nach": [
+       230,
+       114
+      ],
+      "art": "verdeckt",
+      "hinweis": "in Falte B entlang"
+     },
+     {
+      "von": [
+       230,
+       110
+      ],
+      "nach": [
+       230,
+       70
+      ],
+      "art": "sichtbar",
+      "hinweis": "Sprosse quer zur Naht"
+     },
+     {
+      "von": [
+       230,
+       66
+      ],
+      "nach": [
+       270,
+       66
+      ],
+      "art": "verdeckt",
+      "hinweis": "in Falte A entlang"
+     },
+     {
+      "von": [
+       270,
+       70
+      ],
+      "nach": [
+       306,
+       40
+      ],
+      "art": "pfeil",
+      "hinweis": "Faden anziehen – Kanten schließen sich"
+     }
+    ],
+    "punkte": [
+     {
+      "nr": 1,
+      "x": 30,
+      "y": 70,
+      "art": "aus",
+      "hinweis": "aus Falte A"
+     },
+     {
+      "nr": 2,
+      "x": 30,
+      "y": 110,
+      "art": "ein",
+      "hinweis": "genau gegenüber in Falte B"
+     },
+     {
+      "nr": 3,
+      "x": 70,
+      "y": 110,
+      "art": "aus",
+      "hinweis": "aus Falte B"
+     },
+     {
+      "nr": 4,
+      "x": 70,
+      "y": 70,
+      "art": "ein",
+      "hinweis": "genau gegenüber in Falte A"
+     },
+     {
+      "nr": 5,
+      "x": 110,
+      "y": 70,
+      "art": "aus",
+      "hinweis": "aus Falte A"
+     },
+     {
+      "nr": 6,
+      "x": 110,
+      "y": 110,
+      "art": "ein",
+      "hinweis": "genau gegenüber in Falte B"
+     },
+     {
+      "nr": 7,
+      "x": 150,
+      "y": 110,
+      "art": "aus",
+      "hinweis": "aus Falte B"
+     },
+     {
+      "nr": 8,
+      "x": 150,
+      "y": 70,
+      "art": "ein",
+      "hinweis": "genau gegenüber in Falte A"
+     },
+     {
+      "nr": 9,
+      "x": 190,
+      "y": 70,
+      "art": "aus",
+      "hinweis": "aus Falte A"
+     },
+     {
+      "nr": 10,
+      "x": 190,
+      "y": 110,
+      "art": "ein",
+      "hinweis": "genau gegenüber in Falte B"
+     },
+     {
+      "nr": 11,
+      "x": 230,
+      "y": 110,
+      "art": "aus",
+      "hinweis": "aus Falte B"
+     },
+     {
+      "nr": 12,
+      "x": 230,
+      "y": 70,
+      "art": "ein",
+      "hinweis": "genau gegenüber in Falte A"
+     },
+     {
+      "nr": 13,
+      "x": 270,
+      "y": 70,
+      "art": "aus",
+      "hinweis": "aus Falte A"
+     }
+    ],
+    "zustand_2": {
+     "titel": "Nach dem Anziehen",
+     "viewbox": "0 0 320 110",
+     "flaechen": [
+      {
+       "form": "rechteck",
+       "x": 0,
+       "y": 10,
+       "b": 320,
+       "h": 45,
+       "rolle": "stoff_a"
+      },
+      {
+       "form": "rechteck",
+       "x": 0,
+       "y": 55,
+       "b": 320,
+       "h": 45,
+       "rolle": "stoff_b"
+      }
+     ],
+     "kanten": [
+      {
+       "von": [
+        0,
+        55
+       ],
+       "nach": [
+        320,
+        55
+       ],
+       "art": "kante",
+       "hinweis": "Kanten stoßen aneinander"
+      }
+     ],
+     "linien": [
+      {
+       "von": [
+        30,
+        51
+       ],
+       "nach": [
+        270,
+        51
+       ],
+       "art": "verdeckt",
+       "hinweis": "blass"
+      },
+      {
+       "von": [
+        30,
+        59
+       ],
+       "nach": [
+        270,
+        59
+       ],
+       "art": "verdeckt",
+       "hinweis": "blass"
+      }
+     ]
+    }
+   },
+   "schritte": [
+    "1: Aus Falte A heraus – der Knoten bleibt in der Falte.",
+    "2: Genau gegenüber in Falte B einstechen.",
+    "3: In Falte B 2–4 mm weiter und heraus.",
+    "4: Genau gegenüber in Falte A einstechen, weiter wie 3.",
+    "Im Wechsel bis zum Ende, dann den Faden anziehen: Die Sprossen verschwinden."
+   ]
+  },
+  {
+   "id": "sz-blind",
+   "stich": "Blindstich (Saumstich, Staffierstich)",
+   "kniffe": [
+    "nae02",
+    "nae07"
+   ],
+   "ansicht": "Innenansicht des Kleidungsstücks: oben die Innenseite des Oberstoffs, unten der nach oben umgeschlagene Saum. Zweites, kleines Bild: dieselbe Stelle von außen.",
+   "beschreibung_fuer_svg": "Große Fläche Oberstoff (Innenseite, y 10–160), darauf unten der Saumumschlag (y 90–160) als dunklere Fläche; seine obere Kante bei y=90 ist die Saumfalte. Der Faden kommt bei x=30 aus der Falte, läuft kurz schräg nach rechts oben zum Oberstoff (y=84), fasst dort ein winziges Stück von 4 Einheiten (das einzige, was außen sichtbar wird), geht schräg hinunter in die Falte und läuft darin 30 Einheiten verdeckt (gestrichelt, y=94) bis zum nächsten Ausstich. Muster wiederholt sich alle 60 Einheiten. Bild 2 (außen): einfarbige Fläche mit Saumkante unten; nur vier winzige Punkte auf einer Linie, sonst nichts.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 320 170",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 10,
+      "b": 320,
+      "h": 150,
+      "rolle": "stoff_a",
+      "hinweis": "Oberstoff, Innenseite"
+     },
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 90,
+      "b": 320,
+      "h": 70,
+      "rolle": "stoff_b",
+      "hinweis": "Saumumschlag"
+     }
+    ],
+    "kanten": [
+     {
+      "von": [
+       0,
+       90
+      ],
+      "nach": [
+       320,
+       90
+      ],
+      "art": "kante",
+      "hinweis": "Saumfalte (obere Kante des Umschlags)"
+     }
+    ],
+    "knoten": [
+     {
+      "nr": 0,
+      "x": 14,
+      "y": 94,
+      "art": "knoten",
+      "hinweis": "in der Falte versteckt"
+     }
+    ],
+    "linien": [
+     {
+      "von": [
+       14,
+       94
+      ],
+      "nach": [
+       30,
+       94
+      ],
+      "art": "verdeckt",
+      "hinweis": "Fadenanfang in der Saumfalte"
+     },
+     {
+      "von": [
+       30,
+       90
+      ],
+      "nach": [
+       52,
+       84
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg hoch zum Oberstoff"
+     },
+     {
+      "von": [
+       52,
+       84
+      ],
+      "nach": [
+       56,
+       84
+      ],
+      "art": "fassen",
+      "hinweis": "winziger Stich – außen ein Punkt"
+     },
+     {
+      "von": [
+       56,
+       84
+      ],
+      "nach": [
+       60,
+       90
+      ],
+      "art": "sichtbar",
+      "hinweis": "hinunter zur Saumfalte"
+     },
+     {
+      "von": [
+       60,
+       94
+      ],
+      "nach": [
+       90,
+       94
+      ],
+      "art": "verdeckt",
+      "hinweis": "5–10 mm in der Falte"
+     },
+     {
+      "von": [
+       90,
+       90
+      ],
+      "nach": [
+       112,
+       84
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg hoch zum Oberstoff"
+     },
+     {
+      "von": [
+       112,
+       84
+      ],
+      "nach": [
+       116,
+       84
+      ],
+      "art": "fassen",
+      "hinweis": "winziger Stich – außen ein Punkt"
+     },
+     {
+      "von": [
+       116,
+       84
+      ],
+      "nach": [
+       120,
+       90
+      ],
+      "art": "sichtbar",
+      "hinweis": "hinunter zur Saumfalte"
+     },
+     {
+      "von": [
+       120,
+       94
+      ],
+      "nach": [
+       150,
+       94
+      ],
+      "art": "verdeckt",
+      "hinweis": "5–10 mm in der Falte"
+     },
+     {
+      "von": [
+       150,
+       90
+      ],
+      "nach": [
+       172,
+       84
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg hoch zum Oberstoff"
+     },
+     {
+      "von": [
+       172,
+       84
+      ],
+      "nach": [
+       176,
+       84
+      ],
+      "art": "fassen",
+      "hinweis": "winziger Stich – außen ein Punkt"
+     },
+     {
+      "von": [
+       176,
+       84
+      ],
+      "nach": [
+       180,
+       90
+      ],
+      "art": "sichtbar",
+      "hinweis": "hinunter zur Saumfalte"
+     },
+     {
+      "von": [
+       180,
+       94
+      ],
+      "nach": [
+       210,
+       94
+      ],
+      "art": "verdeckt",
+      "hinweis": "5–10 mm in der Falte"
+     },
+     {
+      "von": [
+       210,
+       90
+      ],
+      "nach": [
+       232,
+       84
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg hoch zum Oberstoff"
+     },
+     {
+      "von": [
+       232,
+       84
+      ],
+      "nach": [
+       236,
+       84
+      ],
+      "art": "fassen",
+      "hinweis": "winziger Stich – außen ein Punkt"
+     },
+     {
+      "von": [
+       236,
+       84
+      ],
+      "nach": [
+       240,
+       90
+      ],
+      "art": "sichtbar",
+      "hinweis": "hinunter zur Saumfalte"
+     },
+     {
+      "von": [
+       240,
+       94
+      ],
+      "nach": [
+       270,
+       94
+      ],
+      "art": "verdeckt",
+      "hinweis": "5–10 mm in der Falte"
+     },
+     {
+      "von": [
+       270,
+       90
+      ],
+      "nach": [
+       306,
+       60
+      ],
+      "art": "pfeil",
+      "hinweis": "Nährichtung, Faden locker lassen"
+     }
+    ],
+    "punkte": [
+     {
+      "nr": 1,
+      "x": 30,
+      "y": 90,
+      "art": "aus",
+      "hinweis": "aus der Saumfalte"
+     },
+     {
+      "nr": 2,
+      "x": 52,
+      "y": 84,
+      "art": "ein",
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+     },
+     {
+      "nr": 3,
+      "x": 56,
+      "y": 84,
+      "art": "aus"
+     },
+     {
+      "nr": 4,
+      "x": 60,
+      "y": 90,
+      "art": "ein",
+      "hinweis": "in die Saumfalte"
+     },
+     {
+      "nr": 5,
+      "x": 90,
+      "y": 90,
+      "art": "aus",
+      "hinweis": "aus der Saumfalte"
+     },
+     {
+      "nr": 6,
+      "x": 112,
+      "y": 84,
+      "art": "ein",
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+     },
+     {
+      "nr": 7,
+      "x": 116,
+      "y": 84,
+      "art": "aus"
+     },
+     {
+      "nr": 8,
+      "x": 120,
+      "y": 90,
+      "art": "ein",
+      "hinweis": "in die Saumfalte"
+     },
+     {
+      "nr": 9,
+      "x": 150,
+      "y": 90,
+      "art": "aus",
+      "hinweis": "aus der Saumfalte"
+     },
+     {
+      "nr": 10,
+      "x": 172,
+      "y": 84,
+      "art": "ein",
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+     },
+     {
+      "nr": 11,
+      "x": 176,
+      "y": 84,
+      "art": "aus"
+     },
+     {
+      "nr": 12,
+      "x": 180,
+      "y": 90,
+      "art": "ein",
+      "hinweis": "in die Saumfalte"
+     },
+     {
+      "nr": 13,
+      "x": 210,
+      "y": 90,
+      "art": "aus",
+      "hinweis": "aus der Saumfalte"
+     },
+     {
+      "nr": 14,
+      "x": 232,
+      "y": 84,
+      "art": "ein",
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+     },
+     {
+      "nr": 15,
+      "x": 236,
+      "y": 84,
+      "art": "aus"
+     },
+     {
+      "nr": 16,
+      "x": 240,
+      "y": 90,
+      "art": "ein",
+      "hinweis": "in die Saumfalte"
+     },
+     {
+      "nr": 17,
+      "x": 270,
+      "y": 90,
+      "art": "aus",
+      "hinweis": "aus der Saumfalte"
+     }
+    ],
+    "zustand_2": {
+     "titel": "Von außen",
+     "viewbox": "0 0 320 80",
+     "flaechen": [
+      {
+       "form": "rechteck",
+       "x": 0,
+       "y": 10,
+       "b": 320,
+       "h": 60,
+       "rolle": "stoff_a",
+       "hinweis": "Außenseite"
+      }
+     ],
+     "kanten": [
+      {
+       "von": [
+        0,
+        70
+       ],
+       "nach": [
+        320,
+        70
+       ],
+       "art": "kante",
+       "hinweis": "Saumkante unten"
+      }
+     ],
+     "punkte": [
+      {
+       "nr": 0,
+       "x": 54,
+       "y": 30,
+       "art": "punkt_aussen"
+      },
+      {
+       "nr": 0,
+       "x": 114,
+       "y": 30,
+       "art": "punkt_aussen"
+      },
+      {
+       "nr": 0,
+       "x": 174,
+       "y": 30,
+       "art": "punkt_aussen"
+      },
+      {
+       "nr": 0,
+       "x": 234,
+       "y": 30,
+       "art": "punkt_aussen"
+      }
+     ]
+    }
+   },
+   "schritte": [
+    "1: Aus der Saumfalte heraus, Knoten bleibt in der Falte.",
+    "2–3: Direkt darüber nur ein, zwei Fäden des Oberstoffs fassen.",
+    "4: Zurück in die Saumfalte einstechen.",
+    "5: In der Falte 5–10 mm weiter und heraus – dann wieder von vorn.",
+    "Faden locker lassen, damit außen keine Grübchen entstehen."
+   ]
+  },
+  {
+   "id": "sz-rueck",
+   "stich": "Rückstich (Steppstich von Hand)",
+   "kniffe": [
+    "nae03",
+    "nae04",
+    "nae05"
+   ],
+   "ansicht": "Zwei Streifen untereinander: oben die Vorderseite, unten die Rückseite derselben Naht, so gezeigt, als schaue man durch den Stoff hindurch (gleiche Laufrichtung, nicht gespiegelt).",
+   "beschreibung_fuer_svg": "Oben ein Stoffstreifen (y 10–80) mit der Nahtlinie bei y=45: lückenlose Kette gleich langer Stiche von je 30 Einheiten, die sich jeweils ein Loch teilen. Unten ein zweiter Streifen (y 110–180) für die Rückseite: doppelt so lange Stiche (60 Einheiten), die sich überlappen – abwechselnd bei y=140 und y=150 gezeichnet, damit die Überlappung erkennbar ist. Jeder Ausstich liegt eine Stichlänge vor dem letzten Stich, jeder Einstich genau im Loch des vorigen Ausstichs. Pfeil oben links: Nährichtung nach rechts.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 320 190",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 10,
+      "b": 320,
+      "h": 70,
+      "rolle": "stoff_a",
+      "hinweis": "Vorderseite"
+     },
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 110,
+      "b": 320,
+      "h": 70,
+      "rolle": "stoff_b",
+      "hinweis": "Rückseite"
+     }
+    ],
+    "beschriftungen": [
+     {
+      "text": "vorn",
+      "x": 8,
+      "y": 24
+     },
+     {
+      "text": "hinten",
+      "x": 8,
+      "y": 124
+     }
+    ],
+    "linien": [
+     {
+      "von": [
+       50,
+       45
+      ],
+      "nach": [
+       20,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       20,
+       140
+      ],
+      "nach": [
+       80,
+       140
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       80,
+       45
+      ],
+      "nach": [
+       50,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       50,
+       150
+      ],
+      "nach": [
+       110,
+       150
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       110,
+       45
+      ],
+      "nach": [
+       80,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       80,
+       140
+      ],
+      "nach": [
+       140,
+       140
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       140,
+       45
+      ],
+      "nach": [
+       110,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       110,
+       150
+      ],
+      "nach": [
+       170,
+       150
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       170,
+       45
+      ],
+      "nach": [
+       140,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       140,
+       140
+      ],
+      "nach": [
+       200,
+       140
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       200,
+       45
+      ],
+      "nach": [
+       170,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       170,
+       150
+      ],
+      "nach": [
+       230,
+       150
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       230,
+       45
+      ],
+      "nach": [
+       200,
+       45
+      ],
+      "art": "sichtbar",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "von": [
+       200,
+       140
+      ],
+      "nach": [
+       260,
+       140
+      ],
+      "art": "rueckseite",
+      "hinweis": "hinten zwei Stichlängen vor (unten, Rückseite)"
+     },
+     {
+      "von": [
+       40,
+       22
+      ],
+      "nach": [
+       120,
+       22
+      ],
+      "art": "pfeil",
+      "hinweis": "Nährichtung"
+     }
+    ],
+    "punkte": [
+     {
+      "nr": 1,
+      "x": 50,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 2,
+      "x": 20,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "eine Stichlänge zurück"
+     },
+     {
+      "nr": 3,
+      "x": 80,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     },
+     {
+      "nr": 4,
+      "x": 50,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "zurück ins Loch des vorigen Ausstichs"
+     },
+     {
+      "nr": 5,
+      "x": 110,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     },
+     {
+      "nr": 6,
+      "x": 80,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "zurück ins Loch des vorigen Ausstichs"
+     },
+     {
+      "nr": 7,
+      "x": 140,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     },
+     {
+      "nr": 8,
+      "x": 110,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "zurück ins Loch des vorigen Ausstichs"
+     },
+     {
+      "nr": 9,
+      "x": 170,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     },
+     {
+      "nr": 10,
+      "x": 140,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "zurück ins Loch des vorigen Ausstichs"
+     },
+     {
+      "nr": 11,
+      "x": 200,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     },
+     {
+      "nr": 12,
+      "x": 170,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "zurück ins Loch des vorigen Ausstichs"
+     },
+     {
+      "nr": 13,
+      "x": 230,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     },
+     {
+      "nr": 14,
+      "x": 200,
+      "y": 45,
+      "art": "ein",
+      "hinweis": "zurück ins Loch des vorigen Ausstichs"
+     },
+     {
+      "nr": 15,
+      "x": 260,
+      "y": 45,
+      "art": "aus",
+      "hinweis": "vor dem letzten Stich heraus"
+     }
+    ]
+   },
+   "schritte": [
+    "1: Von hinten nach vorn ausstechen.",
+    "2: Eine Stichlänge zurück einstechen.",
+    "3: Hinten zwei Stichlängen nach vorn und heraus.",
+    "4: Zurück genau ins Loch von 1 einstechen.",
+    "Immer weiter so: vorn eine geschlossene Linie, hinten doppelte, überlappende Stiche."
+   ]
+  },
+  {
+   "id": "sz-vor",
+   "stich": "Vorstich (Heftstich)",
+   "kniffe": [
+    "nae05",
+    "nae12"
+   ],
+   "ansicht": "Draufsicht auf einen Stoffstreifen.",
+   "beschreibung_fuer_svg": "Ein Stoffstreifen (y 10–70); auf der Linie y=40 abwechselnd 20 Einheiten sichtbarer Faden und 20 Einheiten Lücke, in der der Faden unter dem Stoff läuft (gestrichelt, knapp darunter bei y=44). Gleich lange Stiche und Lücken.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 320 80",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 10,
+      "b": 320,
+      "h": 60,
+      "rolle": "stoff_a"
+     }
+    ],
+    "linien": [
+     {
+      "von": [
+       20,
+       40
+      ],
+      "nach": [
+       40,
+       40
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       40,
+       44
+      ],
+      "nach": [
+       60,
+       44
+      ],
+      "art": "verdeckt",
+      "hinweis": "unter dem Stoff"
+     },
+     {
+      "von": [
+       60,
+       40
+      ],
+      "nach": [
+       80,
+       40
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       80,
+       44
+      ],
+      "nach": [
+       100,
+       44
+      ],
+      "art": "verdeckt",
+      "hinweis": "unter dem Stoff"
+     },
+     {
+      "von": [
+       100,
+       40
+      ],
+      "nach": [
+       120,
+       40
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       120,
+       44
+      ],
+      "nach": [
+       140,
+       44
+      ],
+      "art": "verdeckt",
+      "hinweis": "unter dem Stoff"
+     },
+     {
+      "von": [
+       140,
+       40
+      ],
+      "nach": [
+       160,
+       40
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       160,
+       44
+      ],
+      "nach": [
+       180,
+       44
+      ],
+      "art": "verdeckt",
+      "hinweis": "unter dem Stoff"
+     },
+     {
+      "von": [
+       180,
+       40
+      ],
+      "nach": [
+       200,
+       40
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       200,
+       44
+      ],
+      "nach": [
+       220,
+       44
+      ],
+      "art": "verdeckt",
+      "hinweis": "unter dem Stoff"
+     },
+     {
+      "von": [
+       220,
+       40
+      ],
+      "nach": [
+       240,
+       40
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       240,
+       44
+      ],
+      "nach": [
+       260,
+       44
+      ],
+      "art": "verdeckt",
+      "hinweis": "unter dem Stoff"
+     },
+     {
+      "von": [
+       260,
+       40
+      ],
+      "nach": [
+       280,
+       40
+      ],
+      "art": "sichtbar"
+     }
+    ],
+    "punkte": [
+     {
+      "nr": 1,
+      "x": 20,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 2,
+      "x": 40,
+      "y": 40,
+      "art": "ein"
+     },
+     {
+      "nr": 3,
+      "x": 60,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 4,
+      "x": 80,
+      "y": 40,
+      "art": "ein"
+     },
+     {
+      "nr": 5,
+      "x": 100,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 6,
+      "x": 120,
+      "y": 40,
+      "art": "ein"
+     },
+     {
+      "nr": 7,
+      "x": 140,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 8,
+      "x": 160,
+      "y": 40,
+      "art": "ein"
+     },
+     {
+      "nr": 9,
+      "x": 180,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 10,
+      "x": 200,
+      "y": 40,
+      "art": "ein"
+     },
+     {
+      "nr": 11,
+      "x": 220,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 12,
+      "x": 240,
+      "y": 40,
+      "art": "ein"
+     },
+     {
+      "nr": 13,
+      "x": 260,
+      "y": 40,
+      "art": "aus"
+     },
+     {
+      "nr": 14,
+      "x": 280,
+      "y": 40,
+      "art": "ein"
+     }
+    ]
+   },
+   "schritte": [
+    "Nadel abwechselnd heraus und hinein, gleich lange Stiche und Abstände.",
+    "Schnell, aber locker – für Hilfsnähte, Umrandungen beim Stopfen und Flächen-Stiche auf Flicken."
+   ]
+  },
+  {
+   "id": "sz-ueberwendlich",
+   "stich": "Überwendlichstich (Kante umfassen)",
+   "kniffe": [
+    "nae04",
+    "nae07"
+   ],
+   "ansicht": "Draufsicht auf zwei aufeinanderliegende Stoffkanten, die Kante liegt unten.",
+   "beschreibung_fuer_svg": "Stofffläche (y 20–100) mit der Schnittkante unten bei y=100. Einstiche alle 20 Einheiten auf einer Linie bei y=80, etwa 3–5 mm von der Kante. Vorn schräge Fadenstücke von jedem Ausstich nach rechts unten zur Kante; hinter der Kante (gestrichelt) führt der Faden zurück nach oben zum nächsten Ausstich. Ergibt eine Reihe gleichmäßig schräger Striche über der Kante.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 320 120",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 20,
+      "b": 320,
+      "h": 80,
+      "rolle": "stoff_a",
+      "hinweis": "zwei Lagen"
+     }
+    ],
+    "kanten": [
+     {
+      "von": [
+       0,
+       100
+      ],
+      "nach": [
+       320,
+       100
+      ],
+      "art": "kante",
+      "hinweis": "Schnittkante"
+     }
+    ],
+    "linien": [
+     {
+      "von": [
+       30,
+       80
+      ],
+      "nach": [
+       40,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       40,
+       100
+      ],
+      "nach": [
+       50,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       50,
+       80
+      ],
+      "nach": [
+       60,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       60,
+       100
+      ],
+      "nach": [
+       70,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       70,
+       80
+      ],
+      "nach": [
+       80,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       80,
+       100
+      ],
+      "nach": [
+       90,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       90,
+       80
+      ],
+      "nach": [
+       100,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       100,
+       100
+      ],
+      "nach": [
+       110,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       110,
+       80
+      ],
+      "nach": [
+       120,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       120,
+       100
+      ],
+      "nach": [
+       130,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       130,
+       80
+      ],
+      "nach": [
+       140,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       140,
+       100
+      ],
+      "nach": [
+       150,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       150,
+       80
+      ],
+      "nach": [
+       160,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       160,
+       100
+      ],
+      "nach": [
+       170,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       170,
+       80
+      ],
+      "nach": [
+       180,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       180,
+       100
+      ],
+      "nach": [
+       190,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       190,
+       80
+      ],
+      "nach": [
+       200,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       200,
+       100
+      ],
+      "nach": [
+       210,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       210,
+       80
+      ],
+      "nach": [
+       220,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       220,
+       100
+      ],
+      "nach": [
+       230,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       230,
+       80
+      ],
+      "nach": [
+       240,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       240,
+       100
+      ],
+      "nach": [
+       250,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       250,
+       80
+      ],
+      "nach": [
+       260,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     },
+     {
+      "von": [
+       260,
+       100
+      ],
+      "nach": [
+       270,
+       80
+      ],
+      "art": "verdeckt",
+      "hinweis": "hinten zurück nach oben"
+     },
+     {
+      "von": [
+       270,
+       80
+      ],
+      "nach": [
+       280,
+       100
+      ],
+      "art": "sichtbar",
+      "hinweis": "schräg über die Kante"
+     }
+    ],
+    "punkte": [
+     {
+      "nr": 1,
+      "x": 30,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 2,
+      "x": 50,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 3,
+      "x": 70,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 4,
+      "x": 90,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 5,
+      "x": 110,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 6,
+      "x": 130,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 7,
+      "x": 150,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 8,
+      "x": 170,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 9,
+      "x": 190,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 10,
+      "x": 210,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 11,
+      "x": 230,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 12,
+      "x": 250,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     },
+     {
+      "nr": 13,
+      "x": 270,
+      "y": 80,
+      "art": "aus",
+      "hinweis": "von hinten nach vorn"
+     }
+    ]
+   },
+   "schritte": [
+    "Immer von derselben Seite einstechen, 3–5 mm von der Kante.",
+    "Der Faden wickelt sich dabei um die Kante – gleichmäßige Abstände halten.",
+    "Nicht zu fest ziehen, sonst rollt sich die Kante ein."
+   ]
+  },
+  {
+   "id": "sz-knopf",
+   "stich": "Knopf mit Hals (Stiel) annähen",
+   "kniffe": [
+    "nae09"
+   ],
+   "ansicht": "Seitenansicht im Schnitt, zwei Bilder nebeneinander: links mit Hölzchen beim Annähen, rechts nach dem Herausziehen mit umwickeltem Hals.",
+   "beschreibung_fuer_svg": "Links: waagerechter Stoffstreifen (y 120–134). Darüber, mit Abstand, der Knopf im Schnitt als flaches Rechteck (y 80–90) mit zwei Löchern bei x=70 und x=100. Quer auf dem Knopf liegt das Hölzchen (kleines Rechteck y 62–70). Der Faden läuft als geschlossene Schleife: unter dem Stoff, senkrecht hoch durch Stoff und linkes Loch, über das Hölzchen, durch das rechte Loch und den Stoff wieder hinunter – zweimal leicht versetzt gezeichnet für mehrere Durchgänge. Rechts: gleiche Lage ohne Hölzchen, der Knopf ist auf y 70–80 angehoben; im Zwischenraum zwischen Knopf und Stoff (y 80–120) umschlingen vier waagerechte, flache Ellipsen die senkrechten Fäden – das ist der Hals. Ein kleiner Pfeil zeigt die Wickelrichtung.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 360 170",
+    "bild_links": {
+     "titel": "Über das Hölzchen nähen",
+     "flaechen": [
+      {
+       "form": "rechteck",
+       "x": 10,
+       "y": 120,
+       "b": 150,
+       "h": 14,
+       "rolle": "stoff_a",
+       "hinweis": "Stoff"
+      },
+      {
+       "form": "rechteck",
+       "x": 45,
+       "y": 80,
+       "b": 80,
+       "h": 10,
+       "rolle": "knopf",
+       "hinweis": "Knopf mit Löchern bei x=70 und x=100"
+      },
+      {
+       "form": "rechteck",
+       "x": 55,
+       "y": 62,
+       "b": 60,
+       "h": 8,
+       "rolle": "hoelzchen",
+       "hinweis": "Streichholz oder Zahnstocher"
+      }
+     ],
+     "linien": [
+      {
+       "von": [
+        70,
+        134
+       ],
+       "nach": [
+        70,
+        70
+       ],
+       "art": "sichtbar",
+       "hinweis": "durch Stoff und Loch nach oben"
+      },
+      {
+       "von": [
+        70,
+        70
+       ],
+       "nach": [
+        100,
+        70
+       ],
+       "art": "sichtbar",
+       "hinweis": "über das Hölzchen"
+      },
+      {
+       "von": [
+        100,
+        70
+       ],
+       "nach": [
+        100,
+        134
+       ],
+       "art": "sichtbar",
+       "hinweis": "durch Loch und Stoff nach unten"
+      },
+      {
+       "von": [
+        100,
+        136
+       ],
+       "nach": [
+        70,
+        136
+       ],
+       "art": "rueckseite",
+       "hinweis": "unter dem Stoff zurück"
+      },
+      {
+       "von": [
+        72,
+        134
+       ],
+       "nach": [
+        72,
+        70
+       ],
+       "art": "sichtbar",
+       "hinweis": "durch Stoff und Loch nach oben"
+      },
+      {
+       "von": [
+        72,
+        68
+       ],
+       "nach": [
+        98,
+        68
+       ],
+       "art": "sichtbar",
+       "hinweis": "über das Hölzchen"
+      },
+      {
+       "von": [
+        98,
+        70
+       ],
+       "nach": [
+        98,
+        134
+       ],
+       "art": "sichtbar",
+       "hinweis": "durch Loch und Stoff nach unten"
+      },
+      {
+       "von": [
+        98,
+        138
+       ],
+       "nach": [
+        72,
+        138
+       ],
+       "art": "rueckseite",
+       "hinweis": "unter dem Stoff zurück"
+      }
+     ],
+     "punkte": [
+      {
+       "nr": 1,
+       "x": 70,
+       "y": 134,
+       "art": "aus",
+       "hinweis": "von hinten herauf"
+      },
+      {
+       "nr": 2,
+       "x": 100,
+       "y": 80,
+       "art": "ein",
+       "hinweis": "durchs zweite Loch hinunter"
+      }
+     ]
+    },
+    "bild_rechts": {
+     "titel": "Hölzchen raus, Hals wickeln",
+     "flaechen": [
+      {
+       "form": "rechteck",
+       "x": 200,
+       "y": 120,
+       "b": 150,
+       "h": 14,
+       "rolle": "stoff_a",
+       "hinweis": "Stoff"
+      },
+      {
+       "form": "rechteck",
+       "x": 235,
+       "y": 70,
+       "b": 80,
+       "h": 10,
+       "rolle": "knopf",
+       "hinweis": "angehoben"
+      }
+     ],
+     "linien": [
+      {
+       "von": [
+        260,
+        134
+       ],
+       "nach": [
+        260,
+        70
+       ],
+       "art": "sichtbar"
+      },
+      {
+       "von": [
+        260,
+        68
+       ],
+       "nach": [
+        290,
+        68
+       ],
+       "art": "sichtbar",
+       "hinweis": "auf dem Knopf"
+      },
+      {
+       "von": [
+        290,
+        70
+       ],
+       "nach": [
+        290,
+        134
+       ],
+       "art": "sichtbar"
+      },
+      {
+       "von": [
+        290,
+        136
+       ],
+       "nach": [
+        260,
+        136
+       ],
+       "art": "rueckseite"
+      },
+      {
+       "von": [
+        262,
+        134
+       ],
+       "nach": [
+        262,
+        70
+       ],
+       "art": "sichtbar"
+      },
+      {
+       "von": [
+        262,
+        66
+       ],
+       "nach": [
+        288,
+        66
+       ],
+       "art": "sichtbar",
+       "hinweis": "auf dem Knopf"
+      },
+      {
+       "von": [
+        288,
+        70
+       ],
+       "nach": [
+        288,
+        134
+       ],
+       "art": "sichtbar"
+      },
+      {
+       "von": [
+        288,
+        138
+       ],
+       "nach": [
+        262,
+        138
+       ],
+       "art": "rueckseite"
+      },
+      {
+       "von": [
+        300,
+        98
+       ],
+       "nach": [
+        312,
+        92
+       ],
+       "art": "pfeil",
+       "hinweis": "Wickelrichtung"
+      }
+     ],
+     "formen": [
+      {
+       "form": "ellipse",
+       "cx": 275,
+       "cy": 86,
+       "rx": 20,
+       "ry": 3,
+       "art": "umwicklung"
+      },
+      {
+       "form": "ellipse",
+       "cx": 275,
+       "cy": 94,
+       "rx": 20,
+       "ry": 3,
+       "art": "umwicklung"
+      },
+      {
+       "form": "ellipse",
+       "cx": 275,
+       "cy": 102,
+       "rx": 20,
+       "ry": 3,
+       "art": "umwicklung"
+      },
+      {
+       "form": "ellipse",
+       "cx": 275,
+       "cy": 110,
+       "rx": 20,
+       "ry": 3,
+       "art": "umwicklung"
+      }
+     ],
+     "punkte": [
+      {
+       "nr": 3,
+       "x": 260,
+       "y": 100,
+       "art": "aus",
+       "hinweis": "zwischen Knopf und Stoff heraus"
+      },
+      {
+       "nr": 4,
+       "x": 275,
+       "y": 134,
+       "art": "ein",
+       "hinweis": "nach hinten, dort verknoten"
+      }
+     ]
+    }
+   },
+   "schritte": [
+    "Hölzchen quer auf den Knopf legen und darüber 4–6-mal durch die Löcher nähen.",
+    "Hölzchen herausziehen, Knopf anheben.",
+    "Nadel zwischen Knopf und Stoff herausführen und den Faden 5–6-mal fest um die Fäden wickeln.",
+    "Nach hinten durchstechen und verknoten."
+   ]
+  },
+  {
+   "id": "sz-stopfen",
+   "stich": "Stopfen (Weben über einem Loch)",
+   "kniffe": [
+    "nae12",
+    "nae05"
+   ],
+   "ansicht": "Draufsicht auf eine Strickfläche mit Loch; zuerst nur die Längsfäden, dann die Querfäden im Wechsel darüber und darunter.",
+   "beschreibung_fuer_svg": "Strickfläche über die ganze Breite. In der Mitte die dünne Stelle als hellere Ellipse (Mitte 160/100, Radien 55/40), darin das Loch als Ellipse in Hintergrundfarbe (Radien 40/28). Um beides eine rechteckige Umrandung aus kleinen Vorstichen (x 95–225, y 45–155). Längsfäden: senkrechte Linien alle 6 Einheiten von x=101 bis x=219, jeweils von y=45 bis y=155. Querfäden: waagerechte Reihen alle 6 Einheiten von y=51 bis y=149; in jeder Reihe liegt der Querfaden abwechselnd über und unter den Längsfäden – darüber als kurzes sichtbares Stück, darunter unterbrochen. Jede Reihe beginnt um einen Längsfaden versetzt, sodass ein Schachbrett-Webmuster entsteht. Für die Schritt-Ansicht erst Umrandung, dann Längsfäden, dann Querfäden Reihe für Reihe einblenden.",
+   "svg_vorschlag": {
+    "viewbox": "0 0 320 200",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 0,
+      "b": 320,
+      "h": 200,
+      "rolle": "strick"
+     }
+    ],
+    "formen": [
+     {
+      "form": "ellipse",
+      "cx": 160,
+      "cy": 100,
+      "rx": 55,
+      "ry": 40,
+      "rolle": "duenn"
+     },
+     {
+      "form": "ellipse",
+      "cx": 160,
+      "cy": 100,
+      "rx": 40,
+      "ry": 28,
+      "rolle": "loch"
+     },
+     {
+      "form": "rechteck",
+      "x": 95,
+      "y": 45,
+      "b": 130,
+      "h": 110,
+      "art": "vorstich_rand",
+      "hinweis": "Umrandung etwa 1 cm außerhalb der dünnen Stelle"
+     }
+    ],
+    "laengsfaeden": {
+     "x_von": 101,
+     "x_bis": 219,
+     "abstand": 6,
+     "y_von": 45,
+     "y_bis": 155,
+     "art": "sichtbar"
+    },
+    "querfaeden": {
+     "y_von": 51,
+     "y_bis": 149,
+     "abstand": 6,
+     "x_von": 95,
+     "x_bis": 225,
+     "art": "sichtbar",
+     "muster": "Reihe j, Längsfaden i: wenn (i + j) gerade, Querfaden darüber (kurzes Stück von x_i−3 bis x_i+3 zeichnen), sonst darunter (Lücke)."
+    },
+    "reihenfolge": [
+     "Umrandung",
+     "Längsfäden von links nach rechts",
+     "Querfäden von oben nach unten"
+    ]
+   },
+   "schritte": [
+    "1: Umrandung aus Vorstichen etwa 1 cm außerhalb der dünnen Stelle.",
+    "2: Längsfäden dicht nebeneinander über das Loch spannen, locker.",
+    "3: Querfäden abwechselnd über und unter den Längsfäden durchweben.",
+    "4: Nächste Reihe umgekehrt – so entsteht ein Gewebe.",
+    "5: Garnenden innen durch die Maschen weben."
+   ]
+  },
+  {
+   "id": "sz-schlinge",
+   "stich": "Vernähen mit Schlingenknoten (Fadenende sichern)",
+   "kniffe": [
+    "nae17",
+    "nae09"
+   ],
+   "ansicht": "Draufsicht auf die Innenseite am Ende einer Naht.",
+   "beschreibung_fuer_svg": "Stofffläche (y 20–120). Von links kommt die fertige Naht als Reihe kurzer Stiche auf y=70 bis x=100. Am Ende ein winziger Stich von x=104 bis x=112 (Einstich offen, Ausstich gefüllt, dazwischen verdeckt). Der Faden ist nicht ganz durchgezogen: Er bildet eine kleine Schlinge, die nach oben bis etwa y=45 reicht (geschwungener Pfad, sichtbar). Die Nadel bzw. das Fadenende führt durch diese Schlinge (Linie von rechts oben in die Schlinge) – Pfeil: festziehen. Rechts daneben: das versteckte Ende als gestrichelte Linie im Stoff von x=114 bis x=170, dort Ausstich und eine kleine Schere-Markierung als zwei kurze gekreuzte Striche (keine Bildgrafik).",
+   "svg_vorschlag": {
+    "viewbox": "0 0 240 140",
+    "flaechen": [
+     {
+      "form": "rechteck",
+      "x": 0,
+      "y": 20,
+      "b": 240,
+      "h": 100,
+      "rolle": "stoff_a",
+      "hinweis": "Innenseite"
+     }
+    ],
+    "linien": [
+     {
+      "von": [
+       20,
+       70
+      ],
+      "nach": [
+       36,
+       70
+      ],
+      "art": "sichtbar",
+      "hinweis": "fertige Naht"
+     },
+     {
+      "von": [
+       46,
+       70
+      ],
+      "nach": [
+       62,
+       70
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       72,
+       70
+      ],
+      "nach": [
+       88,
+       70
+      ],
+      "art": "sichtbar"
+     },
+     {
+      "von": [
+       104,
+       72
+      ],
+      "nach": [
+       112,
+       72
+      ],
+      "art": "verdeckt",
+      "hinweis": "winziger Stich"
+     },
+     {
+      "form": "pfad",
+      "d": "M112 70 C 124 54, 110 42, 104 48 C 98 54, 100 64, 104 70",
+      "art": "sichtbar",
+      "hinweis": "Schlinge"
+     },
+     {
+      "von": [
+       150,
+       30
+      ],
+      "nach": [
+       108,
+       52
+      ],
+      "art": "sichtbar",
+      "hinweis": "Faden durch die Schlinge"
+     },
+     {
+      "von": [
+       150,
+       30
+      ],
+      "nach": [
+       168,
+       22
+      ],
+      "art": "pfeil",
+      "hinweis": "festziehen"
+     },
+     {
+      "von": [
+       114,
+       76
+      ],
+      "nach": [
+       170,
+       76
+      ],
+      "art": "verdeckt",
+      "hinweis": "Ende im Stoff verstecken"
+     },
+     {
+      "von": [
+       166,
+       72
+      ],
+      "nach": [
+       174,
+       80
+      ],
+      "art": "kante",
+      "hinweis": "Schnittmarke"
+     },
+     {
+      "von": [
+       166,
+       80
+      ],
+      "nach": [
+       174,
+       72
+      ],
+      "art": "kante",
+      "hinweis": "Schnittmarke"
+     }
+    ],
+    "punkte": [
+     {
+      "nr": 1,
+      "x": 104,
+      "y": 70,
+      "art": "ein",
+      "hinweis": "winziger Stich, nicht durchziehen"
+     },
+     {
+      "nr": 2,
+      "x": 112,
+      "y": 70,
+      "art": "aus"
+     },
+     {
+      "nr": 3,
+      "x": 170,
+      "y": 76,
+      "art": "aus",
+      "hinweis": "1–2 cm weiter heraus, dicht abschneiden"
+     }
+    ]
+   },
+   "schritte": [
+    "1–2: Winzigen Stich setzen, Faden nicht ganz durchziehen.",
+    "Nadel durch die Schlinge, festziehen – zweimal.",
+    "3: Neben dem Knoten einstechen, 1–2 cm weiter heraus, dicht abschneiden."
+   ]
+  }
+ ]
+}

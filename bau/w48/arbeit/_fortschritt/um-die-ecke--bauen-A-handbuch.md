@@ -19,3 +19,4 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/  Ausgabe: app/
 - Nächster: Prüfbilder ansehen (bau-app/bilder/), Optik nachbessern, dann Bericht
 - 05:50 Motiv-Zuordnung verbessert (Ibuprofen=Pille, Silber, Kolben, Eis), Startbild ohne Laterne, Kopfzeile kürzt sauber. Test erneut ALLES OK.
 - FERTIG bis auf Bericht. Bitte prüfen: Foto-Thumbnails echt (Test nutzt Ersatzbild), Kniff des Kapitels für Handy/Strom/Gerät (berechnet).
+- 05:55 Commons-Vorschaubilder auf Standardbreite 500px (Commons von hier nicht erreichbar, echte Bilder ungeprüft). Test ALLES OK. Bericht abgegeben.

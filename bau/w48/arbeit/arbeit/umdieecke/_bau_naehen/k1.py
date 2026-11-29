@@ -209,7 +209,7 @@ KNIFFE_1 = [
       kniff_min=3,
       grenzen="Graphit färbt auf hellem Stoff ab – dort Seife oder Wachs nehmen. Fehlen Zähne oder sind sie verbogen, hilft Schmieren nicht; dann den Reißverschluss tauschen lassen. Geht er hinter dem Schieber wieder auf, liegt es meist am Schieber.",
       quellen=[Q_UTOPIA_RV, Q_GS_RV, Q_BERGZEIT_RV, Q_ZDF_RV],
-      beste_wahl=True, siehe=["nae11"]),
+      beste_wahl=False, siehe=["nae11"]),
 
     K("nae11", "knopf_rv", "Reißverschluss geht hinter dem Schieber auf",
       "Die beiden Zahnreihen greifen wieder ineinander, statt hinter dem Schieber auseinanderzuklaffen.",

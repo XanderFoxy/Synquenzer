@@ -146,7 +146,10 @@ for l in L:
     typ = (en.get('type') or '').lower() if en else ''
     reihenfolge_unsicher = False
     geprueft = bool(s_datum or (alb and alb.get('jahr')))
-    if alb and alb.get('datum') and alb['datum'][0] <= l['jahr_chart'] and ((typ in ('song', '') and (not s_datum or tuple(x or 0 for x in alb['datum']) <= tuple(x or 0 for x in s_datum))) or (s_datum and tuple(x or 0 for x in alb['datum']) < tuple(x or 0 for x in s_datum) and (alb['datum'][1] and s_datum[1]))):
+    _ad = tuple(x or 0 for x in alb['datum']) if alb and alb.get('datum') else None; _sd = tuple(x or 0 for x in s_datum) if s_datum else None
+    # Album nur dann "vorher", wenn es sicher früher ist: früheres Jahr oder beide Monate bekannt (Monat 0 = unbekannt zählt nicht als früher)
+    _sicher_vor = bool(_ad and _sd and _ad <= _sd and (_ad[0] < _sd[0] or _ad == _sd or (_ad[1] and _sd[1])))
+    if alb and alb.get('datum') and alb['datum'][0] <= l['jahr_chart'] and ((typ == 'song' and (not s_datum or _ad <= _sd)) or (typ == '' and (not s_datum or _sicher_vor)) or (s_datum and tuple(x or 0 for x in alb['datum']) < tuple(x or 0 for x in s_datum) and (alb['datum'][1] and s_datum[1]))):
         ev = dict(art='Album', titel=alb['titel'], jahr=alb['jahr'], label=kurzlabel(alb['label']) or s_label)
         if typ in ('song', '') and (not s_datum or tuple(x or 0 for x in alb['datum']) == tuple(x or 0 for x in s_datum)):
             ev['hinweis'] = 'Zuerst als Albumtitel erschienen; eine Single gab es erst später bzw. nur in einzelnen Ländern.'

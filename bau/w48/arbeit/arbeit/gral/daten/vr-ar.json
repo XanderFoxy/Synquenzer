@@ -33,8 +33,14 @@
         },
         "warum": "Das rundeste Paket für jemanden mit Steam-Bibliothek: kabellos, deutlich leichter auf dem Kopf als eine Quest 3, Eye-Tracking, und PC-Spiele laufen ohne Bastelei. Reine Bildqualität ist nicht besser als bei der Quest 3 – der Vorteil liegt im System, im Gewicht und in der Offenheit.",
         "links": [
-          { "shop": "Steam (Valve, einziger offizieller Weg in Deutschland)", "url": "https://store.steampowered.com/" },
-          { "shop": "Valve-Entwicklerwiki zum Gerät", "url": "https://developer.valvesoftware.com/wiki/Steam_Frame" }
+          {
+            "shop": "Steam (Valve, einziger offizieller Weg in Deutschland)",
+            "url": "https://store.steampowered.com/"
+          },
+          {
+            "shop": "Valve-Entwicklerwiki zum Gerät",
+            "url": "https://developer.valvesoftware.com/wiki/Steam_Frame"
+          }
         ]
       },
       "preis_leistung": {
@@ -52,7 +58,10 @@
         },
         "warum": "Bestes Verhältnis aus Preis, Bildqualität, Spieleauswahl und Mixed Reality. Die Linsen sind bis zum Rand scharf, und per Kabel/WLAN läuft auch PC-VR.",
         "links": [
-          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" }
+          {
+            "shop": "Meta (direkt)",
+            "url": "https://www.meta.com/de/quest/compare/"
+          }
         ]
       },
       "geheimtipp": {
@@ -71,7 +80,10 @@
         "warum": "Micro-OLED-Schärfe in Vision-Pro-Nähe zum halben Preis, mit allen Android-Apps. Für Deutschland aber (noch) nur über Import – deshalb Geheimtipp und nicht Gral.",
         "worauf_die_leute_schwoeren": "Die Bildschärfe für Filme und Arbeit mit Fenstern; das große Sichtfeld nach oben/unten (100° vertikal) im Vergleich zur Vision Pro.",
         "links": [
-          { "shop": "Samsung UK (offizieller Start)", "url": "https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now" }
+          {
+            "shop": "Samsung UK (offizieller Start)",
+            "url": "https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now"
+          }
         ]
       },
       "alternativen": [
@@ -90,13 +102,41 @@
       ],
       "reddit_konsens": "Unter Enthusiasten gilt die Quest 3 weiterhin als vernünftigster Kauf; der Steam Frame wird als „bessere Quest für PC-Spieler“ gesehen – Bild gleichauf, dafür leichter, offener und mit Eye-Tracking. Kritik: hoher Preis und schwierige Verfügbarkeit.",
       "quellen": [
-        { "titel": "Road to VR: Steam Frame Review – Power-user’s Playground", "url": "https://roadtovr.com/valve-steam-frame-review/", "art": "Test" },
-        { "titel": "PC Gamer: Valve Steam Frame review", "url": "https://www.pcgamer.com/hardware/vr-hardware/valve-steam-frame-review/", "art": "Test" },
-        { "titel": "Road to VR: Valve Unveils Steam Frame (Specs)", "url": "https://roadtovr.com/valve-steam-frame-release-date-price-specs/", "art": "Nachricht" },
-        { "titel": "borncity: Steam Frame startet ab 1.049 Euro", "url": "https://borncity.com/news/steam-frame-valves-vr-headset-startet-ab-1-049-euro/", "art": "Nachricht" },
-        { "titel": "heise: Meta erhöht Preise für Meta Quest", "url": "https://heise.de/-11261319", "art": "Nachricht" },
-        { "titel": "heise: Samsung Galaxy XR", "url": "https://heise.de/-10793691", "art": "Nachricht" },
-        { "titel": "Samsung UK: Galaxy XR is available to buy now", "url": "https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now", "art": "Hersteller" }
+        {
+          "titel": "Road to VR: Steam Frame Review – Power-user’s Playground",
+          "url": "https://roadtovr.com/valve-steam-frame-review/",
+          "art": "Test"
+        },
+        {
+          "titel": "PC Gamer: Valve Steam Frame review",
+          "url": "https://www.pcgamer.com/hardware/vr-hardware/valve-steam-frame-review/",
+          "art": "Test"
+        },
+        {
+          "titel": "Road to VR: Valve Unveils Steam Frame (Specs)",
+          "url": "https://roadtovr.com/valve-steam-frame-release-date-price-specs/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "borncity: Steam Frame startet ab 1.049 Euro",
+          "url": "https://borncity.com/news/steam-frame-valves-vr-headset-startet-ab-1-049-euro/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "heise: Meta erhöht Preise für Meta Quest",
+          "url": "https://heise.de/-11261319",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "heise: Samsung Galaxy XR",
+          "url": "https://heise.de/-10793691",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Samsung UK: Galaxy XR is available to buy now",
+          "url": "https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now",
+          "art": "Hersteller"
+        }
       ],
       "sicherheit": "hoch für Messwerte und Preise von Valve/Meta; mittel für die Bewertung „bestes Gesamtpaket“ (Geschmackssache, Steam Frame erst seit Herbst 2026 in Kundenhand).",
       "neu_pruefen": "Feb 2027: Lieferlage Steam Frame in Deutschland; Galaxy-XR-Start in Deutschland; ob Meta die Quest-Preise wieder senkt."
@@ -123,8 +163,14 @@
         },
         "warum": "Das breiteste Sichtfeld, das man heute normal kaufen kann, und dabei trotzdem sehr scharf. Tester nennen es eines der immersivsten Headsets überhaupt.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/crystal-super" },
-          { "shop": "Pimax EU-Shop", "url": "https://eu.pimax.com/" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://www.pimax.com/product/crystal-super"
+          },
+          {
+            "shop": "Pimax EU-Shop",
+            "url": "https://eu.pimax.com/"
+          }
         ]
       },
       "preis_leistung": {
@@ -141,8 +187,14 @@
         },
         "warum": "Echtes Sichtfeld wächst nur wenig, aber ein dünneres Polster bringt die Augen näher an die Linse, und eine offene Seite lässt Licht aus der echten Welt in den Augenwinkel – der Rand fühlt sich weniger wie ein Tunnel an.",
         "links": [
-          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" },
-          { "shop": "Printables: offenes Gesichtspolster (3D-Druck)", "url": "https://www.printables.com/model/618749-quest-3-quest-pro-style-gasket-for-increased-fov-o" }
+          {
+            "shop": "Meta (direkt)",
+            "url": "https://www.meta.com/de/quest/compare/"
+          },
+          {
+            "shop": "Printables: offenes Gesichtspolster (3D-Druck)",
+            "url": "https://www.printables.com/model/618749-quest-3-quest-pro-style-gasket-for-increased-fov-o"
+          }
         ]
       },
       "geheimtipp": {
@@ -178,12 +230,36 @@
       ],
       "reddit_konsens": "In r/PimaxVR gilt die Crystal Super als bestes Breitbild-Headset, aber nur mit Top-Grafikkarte und Geduld bei Software/Support. Viele raten: erst ausprobieren, ob einem 140° den Mehraufwand wert sind.",
       "quellen": [
-        { "titel": "PC Gamer: Pimax Crystal Super review", "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-crystal-super-review", "art": "Test" },
-        { "titel": "MIXED: Crystal Super Ultrawide-Optik mit 140°", "url": "https://mixed-news.com/en/pimax-crystal-super-new-ultrawide-optics-push-vr-field-of-view-to-140-degrees/", "art": "Nachricht" },
-        { "titel": "Pimax: Crystal Super Produktseite", "url": "https://www.pimax.com/product/crystal-super", "art": "Hersteller" },
-        { "titel": "MIXED: Quest 3 mit offener Peripherie", "url": "https://mixed-news.com/en/quest-3-hacks-open-periphery/", "art": "Nachricht" },
-        { "titel": "VRAR Wiki: Wide FOV VR", "url": "https://vrarwiki.com/wiki/Wide_FOV_VR", "art": "Übersicht" },
-        { "titel": "Pimax: 12K Statusseite", "url": "https://pimax.com/pimax-12k/", "art": "Hersteller" }
+        {
+          "titel": "PC Gamer: Pimax Crystal Super review",
+          "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-crystal-super-review",
+          "art": "Test"
+        },
+        {
+          "titel": "MIXED: Crystal Super Ultrawide-Optik mit 140°",
+          "url": "https://mixed-news.com/en/pimax-crystal-super-new-ultrawide-optics-push-vr-field-of-view-to-140-degrees/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Pimax: Crystal Super Produktseite",
+          "url": "https://www.pimax.com/product/crystal-super",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "MIXED: Quest 3 mit offener Peripherie",
+          "url": "https://mixed-news.com/en/quest-3-hacks-open-periphery/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "VRAR Wiki: Wide FOV VR",
+          "url": "https://vrarwiki.com/wiki/Wide_FOV_VR",
+          "art": "Übersicht"
+        },
+        {
+          "titel": "Pimax: 12K Statusseite",
+          "url": "https://pimax.com/pimax-12k/",
+          "art": "Hersteller"
+        }
       ],
       "sicherheit": "mittel – Pimax-Zahlen sind Herstellerangaben und schwanken zwischen Pimax-Seiten; unabhängige FOV-Messungen fehlen teilweise.",
       "neu_pruefen": "2027: ob ein Hersteller die Hypervision-Breitbild-Optik in ein kaufbares Headset bringt; ob Pimax 12K wirklich erscheint."
@@ -208,7 +284,10 @@
         },
         "warum": "Die schärfste Optik, die Privatleute kaufen können – nahe an der „Netzhaut-Schärfe“ von ca. 60 PPD. Dafür etwas schmaleres Sichtfeld als die Ultrawide-Optik; beide lassen sich am selben Gerät tauschen.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/crystal-super" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://www.pimax.com/product/crystal-super"
+          }
         ]
       },
       "preis_leistung": {
@@ -226,7 +305,10 @@
         },
         "warum": "Rund 35 PPD für etwa die Hälfte der Crystal Super und mit kleinerer Grafikkarte (laut Pimax ab RTX 3070/3080). Inside-Out-Tracking, keine Basisstationen nötig.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://pimax.com/products/pimax-crystal-light-headset-only" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://pimax.com/products/pimax-crystal-light-headset-only"
+          }
         ]
       },
       "geheimtipp": {
@@ -247,7 +329,10 @@
         "warum": "8K-Klasse-Micro-OLED mit echtem Schwarz in einem Gerät unter 200 g – fast niemand außerhalb von Japan kennt es.",
         "worauf_die_leute_schwoeren": "Tiefschwarze Nachtszenen und die leichte Brillenform für VRChat und lange Sitzungen.",
         "links": [
-          { "shop": "Shiftall (direkt)", "url": "https://en.shiftall.net/products/meganex8kmk2" }
+          {
+            "shop": "Shiftall (direkt)",
+            "url": "https://en.shiftall.net/products/meganex8kmk2"
+          }
         ]
       },
       "alternativen": [
@@ -265,12 +350,36 @@
       ],
       "reddit_konsens": "Für Flug- und Rennsimulation gilt Pimax als Schärfe-Referenz unter Privatgeräten; Micro-OLED-Fans (Bigscreen, Shiftall) betonen dagegen Kontrast und Gewicht.",
       "quellen": [
-        { "titel": "PCGamesN: Pimax Crystal Super 57 PPD review", "url": "https://www.pcgamesn.com/pimax/crystal-super-57ppd-review", "art": "Test" },
-        { "titel": "FSElite: Review Pimax Crystal Super MicroOLED", "url": "https://fselite.net/content/review-pimax-crystal-super-microoled/", "art": "Test" },
-        { "titel": "Pimax: Crystal-Serie im Vergleich", "url": "https://pimax.com/de/pages/pimax-crystal-series-comparison-crystal-og-light-super", "art": "Hersteller" },
-        { "titel": "Road to VR: Shiftall MeganeX 8K Mark II", "url": "https://www.roadtovr.com/shiftall-meganex-8k-mark-2-release-date-price/", "art": "Nachricht" },
-        { "titel": "UploadVR: MeganeX Mark II und GripVR", "url": "https://uploadvr.com/shiftall-meganex-mark-ii-and-gripvr-controllers", "art": "Nachricht" },
-        { "titel": "Road to VR: Varjo XR-4 Specs", "url": "https://roadtovr.com/varjo-xr-4-announcement-specs-price-release-date/", "art": "Nachricht" }
+        {
+          "titel": "PCGamesN: Pimax Crystal Super 57 PPD review",
+          "url": "https://www.pcgamesn.com/pimax/crystal-super-57ppd-review",
+          "art": "Test"
+        },
+        {
+          "titel": "FSElite: Review Pimax Crystal Super MicroOLED",
+          "url": "https://fselite.net/content/review-pimax-crystal-super-microoled/",
+          "art": "Test"
+        },
+        {
+          "titel": "Pimax: Crystal-Serie im Vergleich",
+          "url": "https://pimax.com/de/pages/pimax-crystal-series-comparison-crystal-og-light-super",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "Road to VR: Shiftall MeganeX 8K Mark II",
+          "url": "https://www.roadtovr.com/shiftall-meganex-8k-mark-2-release-date-price/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "UploadVR: MeganeX Mark II und GripVR",
+          "url": "https://uploadvr.com/shiftall-meganex-mark-ii-and-gripvr-controllers",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Road to VR: Varjo XR-4 Specs",
+          "url": "https://roadtovr.com/varjo-xr-4-announcement-specs-price-release-date/",
+          "art": "Nachricht"
+        }
       ],
       "sicherheit": "mittel – PPD-Werte sind teils Herstellerangaben; die Crystal-Light-Einschätzung stützt sich vor allem auf Pimax selbst.",
       "neu_pruefen": "Mitte 2027: neue Micro-OLED-Panels (Sony/BOE) in PC-Headsets; Preisentwicklung Pimax in der EU."
@@ -296,7 +405,10 @@
         },
         "warum": "Das leichteste Seriengerät mit Micro-OLED und Eye-Tracking (für foveated rendering). Sitzt wie eine Skibrille, Schwarz ist echtes Schwarz.",
         "links": [
-          { "shop": "Bigscreen (direkt)", "url": "https://store.bigscreenvr.com/" }
+          {
+            "shop": "Bigscreen (direkt)",
+            "url": "https://store.bigscreenvr.com/"
+          }
         ]
       },
       "preis_leistung": {
@@ -314,7 +426,10 @@
         },
         "warum": "Ähnliche Bildschirme wie die Beyond 2 und ähnlich leicht, aber deutlich günstiger und als SLAM-Version ohne Basisstationen nutzbar.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://pimax.com/products/pimax-dream-air-se" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://pimax.com/products/pimax-dream-air-se"
+          }
         ]
       },
       "geheimtipp": {
@@ -333,7 +448,10 @@
         "warum": "Fast doppelt so viele Pixel wie Beyond 2, trotzdem leichter als ein Smartphone. Teuer und mit schwächerem Tracking laut PC Gamer, aber ein echter Ausblick, wohin es geht.",
         "worauf_die_leute_schwoeren": "Die Kombination aus 8K-Klasse-Schärfe und Federgewicht – „man vergisst, dass man eine Brille trägt“.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/dream-air" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://www.pimax.com/product/dream-air"
+          }
         ]
       },
       "alternativen": [
@@ -351,12 +469,36 @@
       ],
       "reddit_konsens": "In r/virtualreality gilt die Beyond 2e als Komfort-König für PC-VR, Kritik betrifft Preis und die Basisstationen-Pflicht. Dream Air wird für Bild und Gewicht gelobt, beim Tracking und bei Pimax-Lieferzeiten sind viele vorsichtig.",
       "quellen": [
-        { "titel": "UploadVR: Bigscreen Beyond 2 und 2e angekündigt", "url": "https://www.uploadvr.com/bigscreen-beyond-2-and-beyond-2e-announced/", "art": "Nachricht" },
-        { "titel": "Road to VR: Beyond 2 Preissenkung auf 959 $", "url": "https://www.roadtovr.com/bigscreen-beyond-2-price-drop-halo-mount/", "art": "Nachricht" },
-        { "titel": "mydealz: Bigscreen Beyond 2 ab 1.369 €", "url": "https://www.mydealz.de/magazin/bigscreen-beyond-2-ab-1-369-e-high-end-vr-headset-mit-107-g-gewicht-26927", "art": "Preis" },
-        { "titel": "PC Gamer: Pimax Dream Air review", "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-dream-air-review", "art": "Test" },
-        { "titel": "Tom’s Guide: Pimax Dream Air review", "url": "https://www.tomsguide.com/computing/virtual-reality/pimax-dream-air-review", "art": "Test" },
-        { "titel": "Pimax: Dream Air SE", "url": "https://pimax.com/pages/dream-air-se", "art": "Hersteller" }
+        {
+          "titel": "UploadVR: Bigscreen Beyond 2 und 2e angekündigt",
+          "url": "https://www.uploadvr.com/bigscreen-beyond-2-and-beyond-2e-announced/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Road to VR: Beyond 2 Preissenkung auf 959 $",
+          "url": "https://www.roadtovr.com/bigscreen-beyond-2-price-drop-halo-mount/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "mydealz: Bigscreen Beyond 2 ab 1.369 €",
+          "url": "https://www.mydealz.de/magazin/bigscreen-beyond-2-ab-1-369-e-high-end-vr-headset-mit-107-g-gewicht-26927",
+          "art": "Preis"
+        },
+        {
+          "titel": "PC Gamer: Pimax Dream Air review",
+          "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-dream-air-review",
+          "art": "Test"
+        },
+        {
+          "titel": "Tom’s Guide: Pimax Dream Air review",
+          "url": "https://www.tomsguide.com/computing/virtual-reality/pimax-dream-air-review",
+          "art": "Test"
+        },
+        {
+          "titel": "Pimax: Dream Air SE",
+          "url": "https://pimax.com/pages/dream-air-se",
+          "art": "Hersteller"
+        }
       ],
       "sicherheit": "hoch für Bigscreen-Daten; mittel für Pimax (Gewicht je nach Messart 150–300 g, EU-Preise nicht bestätigt).",
       "neu_pruefen": "Frühjahr 2027: Meta VR Glasses (ca. 100 g) als neue Konkurrenz; Lieferlage Dream Air SLAM."
@@ -380,7 +522,10 @@
         },
         "warum": "Klare Pancake-Linsen, gute Farb-Passthrough-Kamera für Mixed Reality, größte Spieleauswahl, PC-VR per WLAN möglich.",
         "links": [
-          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" }
+          {
+            "shop": "Meta (direkt)",
+            "url": "https://www.meta.com/de/quest/compare/"
+          }
         ]
       },
       "preis_leistung": {
@@ -398,7 +543,10 @@
         },
         "warum": "Gleiche Spiele, gleicher Prozessor wie die Quest 3 – nur unschärfere Fresnel-Linsen und etwas weniger Sichtfeld. Für Einsteiger der günstigste gute Weg in VR.",
         "links": [
-          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/quest-3s/" }
+          {
+            "shop": "Meta (direkt)",
+            "url": "https://www.meta.com/de/quest/quest-3s/"
+          }
         ]
       },
       "geheimtipp": {
@@ -417,7 +565,10 @@
         "warum": "Das Standard-Stoffband ist der größte Schwachpunkt der Quest. Mit einem Halo- oder Elite-Kopfband mit Akku hinten wird sie viel bequemer und hält länger; Virtual Desktop macht PC-VR per WLAN sehr gut.",
         "worauf_die_leute_schwoeren": "Virtual Desktop für kabelloses PC-VR und ein Kopfband mit Gegengewicht – fast jeder Langzeitnutzer rüstet das nach.",
         "links": [
-          { "shop": "Meta (Zubehör, direkt)", "url": "https://www.meta.com/de/quest/shop-all/accessories/" }
+          {
+            "shop": "Meta (Zubehör, direkt)",
+            "url": "https://www.meta.com/de/quest/shop-all/accessories/"
+          }
         ]
       },
       "alternativen": [
@@ -435,11 +586,31 @@
       ],
       "reddit_konsens": "In r/OculusQuest und r/virtualreality ist die Standardempfehlung: Quest 3, wenn das Budget reicht, sonst 3S – und als erstes ein besseres Kopfband kaufen.",
       "quellen": [
-        { "titel": "Meta: An Update on Meta Quest Pricing", "url": "https://www.meta.com/blog/update-meta-quest-pricing/", "art": "Hersteller" },
-        { "titel": "heise: Meta erhöht Preise für Meta Quest", "url": "https://heise.de/-11261319", "art": "Nachricht" },
-        { "titel": "UploadVR: Quest 3 Review", "url": "https://uploadvr.com/quest-3-review/", "art": "Test" },
-        { "titel": "PCGH: Quest 3S zur Black Week", "url": "https://www.pcgameshardware.de/Media-Markt-Firma-24022/News/meta-quest-3s-virtual-reality-brille-black-week-deal-1486736/", "art": "Preis" },
-        { "titel": "Engadget: The best VR headsets for 2026", "url": "https://www.engadget.com/best-vr-headsets-140012529.html", "art": "Übersicht" }
+        {
+          "titel": "Meta: An Update on Meta Quest Pricing",
+          "url": "https://www.meta.com/blog/update-meta-quest-pricing/",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "heise: Meta erhöht Preise für Meta Quest",
+          "url": "https://heise.de/-11261319",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "UploadVR: Quest 3 Review",
+          "url": "https://uploadvr.com/quest-3-review/",
+          "art": "Test"
+        },
+        {
+          "titel": "PCGH: Quest 3S zur Black Week",
+          "url": "https://www.pcgameshardware.de/Media-Markt-Firma-24022/News/meta-quest-3s-virtual-reality-brille-black-week-deal-1486736/",
+          "art": "Preis"
+        },
+        {
+          "titel": "Engadget: The best VR headsets for 2026",
+          "url": "https://www.engadget.com/best-vr-headsets-140012529.html",
+          "art": "Übersicht"
+        }
       ],
       "sicherheit": "hoch – Werte seit Jahren bekannt; deutsche Preise nach der Erhöhung laut heise.",
       "neu_pruefen": "Frühestens 2. Hälfte 2027: Quest 4 laut Berichten; bis dahin Black-Friday-/Prime-Preise beobachten."
@@ -465,7 +636,10 @@
         },
         "warum": "Bestes Bild für Filme und 3D-Kino, beste Augen- und Handsteuerung, perfekt mit iPhone und Mac. Die M5-Version ist schneller, rendert ca. 10 % mehr Pixel und ist mit dem neuen Dual-Knit-Band bequemer.",
         "links": [
-          { "shop": "Apple (direkt)", "url": "https://www.apple.com/de/apple-vision-pro/" }
+          {
+            "shop": "Apple (direkt)",
+            "url": "https://www.apple.com/de/apple-vision-pro/"
+          }
         ]
       },
       "preis_leistung": {
@@ -482,7 +656,10 @@
         },
         "warum": "Wer vor allem seine eigenen 3D-Videos vom iPhone erleben will, kann sie über die Meta-App auf die Quest laden – für ein Sechstel des Vision-Pro-Preises. Bild weniger brillant, aber der 3D-Effekt ist da.",
         "links": [
-          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" }
+          {
+            "shop": "Meta (direkt)",
+            "url": "https://www.meta.com/de/quest/compare/"
+          }
         ]
       },
       "geheimtipp": {
@@ -515,11 +692,31 @@
       ],
       "reddit_konsens": "Bestes Bild und beste Bedienung, aber zu teuer und zu wenig Inhalte für die meisten; viele sehen sie als „bestes Heimkino für eine Person“.",
       "quellen": [
-        { "titel": "ifun.de: Vision Pro mit M5 – zweite Generation günstiger", "url": "https://www.ifun.de/apple-vision-pro-mit-m5-chip-die-zweite-generation-ist-guenstiger-267157/", "art": "Nachricht" },
-        { "titel": "Apple Newsroom: Vision Pro mit M5", "url": "https://www.apple.com/uk/newsroom/2025/10/apple-vision-pro-upgraded-with-the-powerful-m5-chip/", "art": "Hersteller" },
-        { "titel": "TechRadar: Apple Vision Pro M5 review", "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/apple-vision-pro-m5-review-faster-clearer-and-finally-comfortable", "art": "Test" },
-        { "titel": "AppleInsider: M5 vs. M2 Vision Pro", "url": "https://appleinsider.com/articles/25/10/16/m5-apple-vision-pro-vs-m2-apple-vision-pro-improved-spatial-computing", "art": "Vergleich" },
-        { "titel": "Engadget: Vision Pro M5 review", "url": "https://www.engadget.com/ar-vr/apple-vision-pro-m5-review-a-better-beta-is-still-a-beta-130000284.html", "art": "Test" }
+        {
+          "titel": "ifun.de: Vision Pro mit M5 – zweite Generation günstiger",
+          "url": "https://www.ifun.de/apple-vision-pro-mit-m5-chip-die-zweite-generation-ist-guenstiger-267157/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Apple Newsroom: Vision Pro mit M5",
+          "url": "https://www.apple.com/uk/newsroom/2025/10/apple-vision-pro-upgraded-with-the-powerful-m5-chip/",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "TechRadar: Apple Vision Pro M5 review",
+          "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/apple-vision-pro-m5-review-faster-clearer-and-finally-comfortable",
+          "art": "Test"
+        },
+        {
+          "titel": "AppleInsider: M5 vs. M2 Vision Pro",
+          "url": "https://appleinsider.com/articles/25/10/16/m5-apple-vision-pro-vs-m2-apple-vision-pro-improved-spatial-computing",
+          "art": "Vergleich"
+        },
+        {
+          "titel": "Engadget: Vision Pro M5 review",
+          "url": "https://www.engadget.com/ar-vr/apple-vision-pro-m5-review-a-better-beta-is-still-a-beta-130000284.html",
+          "art": "Test"
+        }
       ],
       "sicherheit": "hoch für Preis und Pixelzahl; Sichtfeld nur geschätzt.",
       "neu_pruefen": "2027: Gerüchte um eine leichtere/günstigere Apple-Brille; Preis der M5-Version in Deutschland."
@@ -543,7 +740,10 @@
         },
         "warum": "Für Sim-Fans das Maximum aus Schärfe und Breite, mit Eye-Tracking für foveated rendering. PC Gamer: „wunderschön und zuverlässig – für Sim-Enthusiasten, die Tausende ausgeben wollen“.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/crystal-super" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://www.pimax.com/product/crystal-super"
+          }
         ]
       },
       "preis_leistung": {
@@ -560,7 +760,10 @@
         },
         "warum": "Gilt in der Sim-Racing-Szene als vernünftigster Einstieg in „scharfes“ PC-VR; läuft laut Pimax schon mit einer RTX 3070/3080.",
         "links": [
-          { "shop": "Pimax (direkt)", "url": "https://pimax.com/products/pimax-crystal-light-headset-only" }
+          {
+            "shop": "Pimax (direkt)",
+            "url": "https://pimax.com/products/pimax-crystal-light-headset-only"
+          }
         ]
       },
       "geheimtipp": {
@@ -579,7 +782,10 @@
         "warum": "Echtes OLED-Schwarz für Nachtflüge und Nachtrennen zum kleinen Preis. Am PC fehlen offiziell Eye-Tracking, HDR und Haptik, und die Fresnel-Linsen sind weniger scharf als Pancake – aber für den Preis ein starker Kontrast-Tipp.",
         "worauf_die_leute_schwoeren": "Den tiefen Kontrast bei Nacht; Bastler schalten mit inoffiziellen Community-Werkzeugen Zusatzfunktionen am PC frei (auf eigenes Risiko).",
         "links": [
-          { "shop": "PlayStation (direkt)", "url": "https://www.playstation.com/de-de/ps-vr2/" }
+          {
+            "shop": "PlayStation (direkt)",
+            "url": "https://www.playstation.com/de-de/ps-vr2/"
+          }
         ]
       },
       "alternativen": [
@@ -597,10 +803,26 @@
       ],
       "reddit_konsens": "In Sim-Foren (r/simracing, r/flightsim, r/PimaxVR) gelten Pimax-Crystal-Geräte als erste Wahl für Schärfe; die Quest 3 wird als günstige Alternative mit Kompressionsartefakten gesehen.",
       "quellen": [
-        { "titel": "PC Gamer: Pimax Crystal Super review", "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-crystal-super-review", "art": "Test" },
-        { "titel": "SimRacingSetup: Pimax Crystal Super Review", "url": "https://simracingsetup.com/review/pimax-crystal-super/", "art": "Test" },
-        { "titel": "Pimax: Crystal Light vs Quest 3 (2026) für Sim-Racing", "url": "https://pimax.com/blogs/highlights/pimax-crystal-light-vs-quest-3-2026-which-vr-headset-is-best-for-sim-racing", "art": "Hersteller" },
-        { "titel": "ComputerBase: PS VR2 offiziell am PC mit Adapter", "url": "https://www.computerbase.de/2024-06/playstation-vr2-sonys-vr-brille-funktioniert-mit-adapter-offiziell-am-pc/", "art": "Nachricht" }
+        {
+          "titel": "PC Gamer: Pimax Crystal Super review",
+          "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-crystal-super-review",
+          "art": "Test"
+        },
+        {
+          "titel": "SimRacingSetup: Pimax Crystal Super Review",
+          "url": "https://simracingsetup.com/review/pimax-crystal-super/",
+          "art": "Test"
+        },
+        {
+          "titel": "Pimax: Crystal Light vs Quest 3 (2026) für Sim-Racing",
+          "url": "https://pimax.com/blogs/highlights/pimax-crystal-light-vs-quest-3-2026-which-vr-headset-is-best-for-sim-racing",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "ComputerBase: PS VR2 offiziell am PC mit Adapter",
+          "url": "https://www.computerbase.de/2024-06/playstation-vr2-sonys-vr-brille-funktioniert-mit-adapter-offiziell-am-pc/",
+          "art": "Nachricht"
+        }
       ],
       "sicherheit": "mittel – Crystal-Light-Einschätzung stark von Pimax-Material geprägt; PS-VR2-Preis aus einer Kaufberatung, Datum unsicher.",
       "neu_pruefen": "Mitte 2027: neue Pimax-Modelle, PS-VR2-Preise und ob Valve den Steam Frame breiter liefert."
@@ -625,8 +847,14 @@
         },
         "warum": "Breitestes Bild der Video-Brillen, sehr hell, und sie macht aus normalen Filmen auf Wunsch 3D. Tom’s Guide nennt sie die Brille, die andere AR-Brillen für ihn „ruiniert“ hat.",
         "links": [
-          { "shop": "VITURE (direkt)", "url": "https://www.viture.com/" },
-          { "shop": "Coolblue (Händler)", "url": "https://www.coolblue.de/en/product/970631/viture-beast-xr-glasses.html" }
+          {
+            "shop": "VITURE (direkt)",
+            "url": "https://www.viture.com/"
+          },
+          {
+            "shop": "Coolblue (Händler)",
+            "url": "https://www.coolblue.de/en/product/970631/viture-beast-xr-glasses.html"
+          }
         ]
       },
       "preis_leistung": {
@@ -644,7 +872,10 @@
         },
         "warum": "Günstigster Einstieg mit eingebautem Anheften des Bildes, solide für Filme und Spiele am Handy, Konsole oder Laptop.",
         "links": [
-          { "shop": "XREAL (direkt)", "url": "https://www.xreal.com/" }
+          {
+            "shop": "XREAL (direkt)",
+            "url": "https://www.xreal.com/"
+          }
         ]
       },
       "geheimtipp": {
@@ -664,7 +895,10 @@
         "warum": "Fast gleich breit wie die Beast, aber mit flacherer Optik und sehr stabilem Bild-Anheften ohne Zusatzgerät. Wer viel unterwegs schaut, mag sie oft lieber.",
         "worauf_die_leute_schwoeren": "Das ruhig im Raum stehende Bild („Anchor“-Modus) und Full-SBS-3D-Filme vom Handy oder Laptop.",
         "links": [
-          { "shop": "XREAL (direkt)", "url": "https://www.xreal.com/" }
+          {
+            "shop": "XREAL (direkt)",
+            "url": "https://www.xreal.com/"
+          }
         ]
       },
       "alternativen": [
@@ -682,11 +916,31 @@
       ],
       "reddit_konsens": "In r/Xreal und r/VITURE ist der Streit „One Pro vs. Beast“ offen: Beast für Breite/Helligkeit und 2D-zu-3D, One Pro für Optik und Anheften. Einig sind sich fast alle: für Filme super, für VR-Spiele kein Ersatz.",
       "quellen": [
-        { "titel": "Tom’s Guide: VITURE Beast review", "url": "https://www.tomsguide.com/computing/smart-glasses/viture-beast-review", "art": "Test" },
-        { "titel": "Android Authority: VITURE Beast review", "url": "https://androidauthority.com/viture-beast-review-3686604", "art": "Test" },
-        { "titel": "Road to VR: VITURE’s widest FOV glasses", "url": "https://roadtovr.com/vitures-widest-field-of-view-ar-glasses-are-now-available-at-amazon-best-buy/", "art": "Nachricht" },
-        { "titel": "inkl: XREAL One Pro vs VITURE Beast", "url": "https://www.inkl.com/news/xreal-one-pro-vs-viture-beast-the-battle-for-ar-glasses-supremacy", "art": "Vergleich" },
-        { "titel": "Tom’s Guide: beste AR- und KI-Brillen 2026", "url": "https://www.tomsguide.com/reference/ar-glasses", "art": "Übersicht" }
+        {
+          "titel": "Tom’s Guide: VITURE Beast review",
+          "url": "https://www.tomsguide.com/computing/smart-glasses/viture-beast-review",
+          "art": "Test"
+        },
+        {
+          "titel": "Android Authority: VITURE Beast review",
+          "url": "https://androidauthority.com/viture-beast-review-3686604",
+          "art": "Test"
+        },
+        {
+          "titel": "Road to VR: VITURE’s widest FOV glasses",
+          "url": "https://roadtovr.com/vitures-widest-field-of-view-ar-glasses-are-now-available-at-amazon-best-buy/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "inkl: XREAL One Pro vs VITURE Beast",
+          "url": "https://www.inkl.com/news/xreal-one-pro-vs-viture-beast-the-battle-for-ar-glasses-supremacy",
+          "art": "Vergleich"
+        },
+        {
+          "titel": "Tom’s Guide: beste AR- und KI-Brillen 2026",
+          "url": "https://www.tomsguide.com/reference/ar-glasses",
+          "art": "Übersicht"
+        }
       ],
       "sicherheit": "mittel – viele Übersichten sind von Herstellern oder Affiliate-Seiten; die Tests von Tom’s Guide und Android Authority sind unabhängiger. Daten zur XREAL 1S nur teilweise bestätigt.",
       "neu_pruefen": "Anfang 2027: XREAL AURA (70°) im Handel; neue VITURE-Modelle zur CES 2027."
@@ -710,7 +964,10 @@
         },
         "warum": "Tom’s Hardware lobt 3D-Bild, 2D-Qualität und die 2D-zu-3D-Umwandlung – im Prinzip einzigartig. PC Gamer ist skeptischer bei Spielen.",
         "links": [
-          { "shop": "Acer (direkt)", "url": "https://www.acer.com/" }
+          {
+            "shop": "Acer (direkt)",
+            "url": "https://www.acer.com/"
+          }
         ]
       },
       "preis_leistung": {
@@ -728,7 +985,10 @@
         },
         "warum": "Inzwischen stark im Preis gefallen; Sound & Vision nennt das 3D „richtig gemacht“, das Eye-Tracking hält den Effekt stabil.",
         "links": [
-          { "shop": "Samsung (direkt)", "url": "https://www.samsung.com/de/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg904xuxen" }
+          {
+            "shop": "Samsung (direkt)",
+            "url": "https://www.samsung.com/de/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg904xuxen"
+          }
         ]
       },
       "geheimtipp": {
@@ -747,7 +1007,10 @@
         "warum": "Kein Spiele-Monitor, sondern ein „Hologramm-Bilderrahmen“: Fotos (auch iPhone-Raumfotos oder KI-Tiefenbilder) schweben im Rahmen, und alle im Raum sehen es gleichzeitig.",
         "worauf_die_leute_schwoeren": "Eigene Fotos als 3D-Hologramm auf dem Schreibtisch.",
         "links": [
-          { "shop": "Looking Glass (direkt)", "url": "https://lookingglassfactory.com/" }
+          {
+            "shop": "Looking Glass (direkt)",
+            "url": "https://lookingglassfactory.com/"
+          }
         ]
       },
       "alternativen": [
@@ -765,11 +1028,31 @@
       ],
       "reddit_konsens": "Faszinierend für Demos und einzelne Spiele, aber eher Nische; viele sagen „VR ist immersiver, 3D-Monitor bequemer“.",
       "quellen": [
-        { "titel": "Sound & Vision: Samsung G90XF review", "url": "https://www.soundandvision.com/content/samsung-g90xf-3d-gaming-monitor-review-glasses-free-3d-done-right", "art": "Test" },
-        { "titel": "Tom’s Guide: Samsung Odyssey 3D review", "url": "https://www.tomsguide.com/computing/monitors/samsung-odyssey-3d-review", "art": "Test" },
-        { "titel": "Tom’s Hardware: Acer Predator SpatialLabs View 27 review", "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-predator-spatiallabs-view-27-psv27-2-3d-gaming-monitor-review", "art": "Test" },
-        { "titel": "GameStar: 3D ohne Brille – so funktioniert es", "url": "https://www.gamestar.de/artikel/3d-ohne-brille,3451388.html", "art": "Übersicht" },
-        { "titel": "Tom’s Hardware: Odyssey 3D 6K auf der CES 2026", "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-new-odyssey-3d-6k-monitor-takes-center-stage-at-ces-2026-features-solid-eye-tracking-1-000-hz-dual-mode-panel-also-on-display-alongside-new-g6-and-g8-oled-monitors", "art": "Nachricht" }
+        {
+          "titel": "Sound & Vision: Samsung G90XF review",
+          "url": "https://www.soundandvision.com/content/samsung-g90xf-3d-gaming-monitor-review-glasses-free-3d-done-right",
+          "art": "Test"
+        },
+        {
+          "titel": "Tom’s Guide: Samsung Odyssey 3D review",
+          "url": "https://www.tomsguide.com/computing/monitors/samsung-odyssey-3d-review",
+          "art": "Test"
+        },
+        {
+          "titel": "Tom’s Hardware: Acer Predator SpatialLabs View 27 review",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-predator-spatiallabs-view-27-psv27-2-3d-gaming-monitor-review",
+          "art": "Test"
+        },
+        {
+          "titel": "GameStar: 3D ohne Brille – so funktioniert es",
+          "url": "https://www.gamestar.de/artikel/3d-ohne-brille,3451388.html",
+          "art": "Übersicht"
+        },
+        {
+          "titel": "Tom’s Hardware: Odyssey 3D 6K auf der CES 2026",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-new-odyssey-3d-6k-monitor-takes-center-stage-at-ces-2026-features-solid-eye-tracking-1-000-hz-dual-mode-panel-also-on-display-alongside-new-g6-and-g8-oled-monitors",
+          "art": "Nachricht"
+        }
       ],
       "sicherheit": "niedrig bis mittel – Preise in Deutschland schwanken stark und sind teils undatiert; Looking-Glass-Preis nicht frisch geprüft.",
       "neu_pruefen": "Frühjahr 2027: Marktstart Odyssey 3D 6K und Acer Aspire G 3D 16 in Deutschland."
@@ -793,7 +1076,10 @@
         },
         "warum": "VR in Brillenform mit Quest-Spielen – ein großer Schritt bei Gewicht und Schärfe. Der Preis dafür: nur ca. 70° Sichtfeld, also das Gegenteil von „kein Rand“.",
         "links": [
-          { "shop": "Meta: Connect 2026 Ankündigungen", "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/" }
+          {
+            "shop": "Meta: Connect 2026 Ankündigungen",
+            "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/"
+          }
         ]
       },
       "preis_leistung": {
@@ -812,7 +1098,10 @@
         },
         "warum": "Durchsichtige AR-Brille mit dem breitesten Bild ihrer Klasse und vollem Android XR – eine echte Alternative zum Headset für Filme und Arbeit.",
         "links": [
-          { "shop": "XREAL (direkt)", "url": "https://www.xreal.com/" }
+          {
+            "shop": "XREAL (direkt)",
+            "url": "https://www.xreal.com/"
+          }
         ]
       },
       "geheimtipp": {
@@ -832,7 +1121,10 @@
         "warum": "Das, was dem „kein Rand mehr“-Gefühl am nächsten kommt: Ein Tester konnte das ganze horizontale Blickfeld abdecken. Steckt schon in Headsets anderer Firmen (z. B. die eingestellte Lynx R2 sollte Hypervision-Linsen nutzen).",
         "worauf_die_leute_schwoeren": "Die Hands-on-Berichte: „Zum ersten Mal kein Tunnelblick“.",
         "links": [
-          { "shop": "Hypervision (Technik-Erklärung)", "url": "https://hypervision.ai/tech-research/vrdom-architecture" }
+          {
+            "shop": "Hypervision (Technik-Erklärung)",
+            "url": "https://hypervision.ai/tech-research/vrdom-architecture"
+          }
         ]
       },
       "alternativen": [
@@ -851,20 +1143,48 @@
       ],
       "reddit_konsens": "Die Meta VR Glasses werden für Gewicht und Schärfe gefeiert und fürs 70°-Sichtfeld kritisiert; Enthusiasten warten eher auf einen Boba-3-Nachfolger als Quest 4 mit großem Sichtfeld.",
       "quellen": [
-        { "titel": "Meta: Everything We Announced at Connect 2026", "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/", "art": "Hersteller" },
-        { "titel": "UploadVR: Meta VR Glasses offiziell angekündigt", "url": "https://uploadvr.com/meta-vr-glasses-officially-announced-connect-2026", "art": "Nachricht" },
-        { "titel": "MIXED: Meta VR Glasses sehen 70°, Quest 3 110°", "url": "https://mixed-news.com/en/?p=34474", "art": "Nachricht" },
-        { "titel": "Road to VR: XREAL AURA – Herbst, max. 1.500 $", "url": "https://roadtovr.com/xreal-aura-release-date-price-1500/", "art": "Nachricht" },
-        { "titel": "Skarred Ghost: Hands-on 220° FOV von Hypervision", "url": "https://skarredghost.com/2026/02/05/hands-on-220-fov-vr-hypervision/", "art": "Test" },
-        { "titel": "heise: Vier 4K-Displays, 220 Grad – Hypervision-Prototyp", "url": "https://heise.de/-11113131", "art": "Nachricht" },
-        { "titel": "UploadVR: Lynx in Liquidation, R2 kommt nicht", "url": "https://www.uploadvr.com/lynx-has-entered-liquidation-r2-headset-wont-launch/", "art": "Nachricht" }
+        {
+          "titel": "Meta: Everything We Announced at Connect 2026",
+          "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "UploadVR: Meta VR Glasses offiziell angekündigt",
+          "url": "https://uploadvr.com/meta-vr-glasses-officially-announced-connect-2026",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "MIXED: Meta VR Glasses sehen 70°, Quest 3 110°",
+          "url": "https://mixed-news.com/en/?p=34474",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Road to VR: XREAL AURA – Herbst, max. 1.500 $",
+          "url": "https://roadtovr.com/xreal-aura-release-date-price-1500/",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "Skarred Ghost: Hands-on 220° FOV von Hypervision",
+          "url": "https://skarredghost.com/2026/02/05/hands-on-220-fov-vr-hypervision/",
+          "art": "Test"
+        },
+        {
+          "titel": "heise: Vier 4K-Displays, 220 Grad – Hypervision-Prototyp",
+          "url": "https://heise.de/-11113131",
+          "art": "Nachricht"
+        },
+        {
+          "titel": "UploadVR: Lynx in Liquidation, R2 kommt nicht",
+          "url": "https://www.uploadvr.com/lynx-has-entered-liquidation-r2-headset-wont-launch/",
+          "art": "Nachricht"
+        }
       ],
       "sicherheit": "mittel – alles Ankündigungen; Termine und Preise können sich ändern.",
       "neu_pruefen": "Frühjahr 2027: Meta VR Glasses Start und EU-Preis; XREAL AURA in Deutschland; Hypervision-Partner."
     }
   ],
-  "antwort_auf_xanders_frage": {
-    "frage": "Welche VR-Brille habe ich auf YouTube gesehen, die mit Spiegeln/Optik das Sichtfeld um die Augen so erweitert, dass man keinen Rand mehr sieht – und was ist die beste Brille für jeden Aspekt?",
+  "sichtfeld_frage": {
+    "frage": "Welche VR-Brille erweitert das Sichtfeld mit Spiegeln und Optik so, dass man keinen Rand mehr sieht – und welche Brille ist für jeden Zweck die beste?",
     "vermutetes_geraet": "Vermutlich Metas Forschungsprototyp „Boba 3“ (gezeigt auf der SIGGRAPH 2025): 180° horizontal × 120° vertikal, laut Meta rund 90 % des menschlichen Sichtfelds, 4K × 4K pro Auge. Ebenfalls möglich: die Breitbild-Optik von Hypervision (Ultraslim 220 mit 220° bzw. VR240 mit 240° horizontal). Beide sind NICHT käuflich.",
     "sicherheit_der_vermutung": "vermutlich – ein konkretes YouTube-Video ließ sich nicht eindeutig zuordnen; Boba 3 ist das bekannteste Beispiel genau dieses Effekts.",
     "konzept_erklaert": "Normale VR-Linsen zeigen nur ca. 100–110°, der Rest ist schwarzer Rand („Taucherbrille“). Die neuen Prototypen nutzen sogenannte Pancake-Optiken: Das Licht wird zwischen einer halbdurchlässigen Spiegelschicht und einem spiegelnden Polarisationsfilter mehrmals hin und her geworfen, bevor es ins Auge kommt. So wird der Weg „gefaltet“ – die Optik bleibt flach und kann trotzdem sehr weit nach außen reichen. Boba 3 krümmt diese spiegelnde Schicht stark, damit das Bild bis tief in den Augenwinkel geht. Hypervision setzt pro Auge zwei Displays mit zwei solchen Linsen zusammen – eins für die Mitte, eins für den Rand. Ältere Ideen arbeiteten mit echten Spiegeln oder LED-Ringen am Rand (z. B. Microsoft SparseLightVR, 190°).",
@@ -876,13 +1196,41 @@
       "Sonst: Steam Frame (Gesamtpaket), Vision Pro (Filme/3D), Bigscreen Beyond 2e (leicht), Quest 3 (Preis-Leistung)."
     ],
     "quellen": [
-      { "titel": "Meta: Reality Labs Research – Tiramisu und Boba 3 (SIGGRAPH 2025)", "url": "https://www.meta.com/blog/reality-labs-research-tiramisu-boba-3-siggraph-2025-ultrawide-fov-hyperrealistic-vr/", "art": "Hersteller" },
-      { "titel": "UploadVR: Meta Boba 3 Prototype Hands-On", "url": "https://uploadvr.com/meta-boba-3-prototype-hands-on-ultra-wide-field-of-view-without-compromise/", "art": "Test" },
-      { "titel": "heise: Metas neue VR-Prototypen setzen Maßstäbe bei Auflösung und Sichtfeld", "url": "https://heise.de/-10513639", "art": "Nachricht" },
-      { "titel": "Projektseite Boba 3 (Reality Labs, Optik-Details)", "url": "https://yujenlin5210.github.io/projects/2025-08-10-boba-3", "art": "Forschung" },
-      { "titel": "Skarred Ghost: Hands-on 220° FOV von Hypervision", "url": "https://skarredghost.com/2026/02/05/hands-on-220-fov-vr-hypervision/", "art": "Test" },
-      { "titel": "MIXED: Hypervision zeigt Pancake-Prototyp mit 240°", "url": "https://mixed-news.com/en/hypervision-vr-240-gen-2-displayweek/", "art": "Nachricht" },
-      { "titel": "Microsoft Research: Sparse Peripheral Displays (SparseLightVR)", "url": "https://microsoft.com/en-us/research/uploads/prod/2016/12/Augmenting-the-Field-of-View-of-Head-Mounted-Displays-with-Sparse-Peripheral-Displays.pdf", "art": "Forschung" }
+      {
+        "titel": "Meta: Reality Labs Research – Tiramisu und Boba 3 (SIGGRAPH 2025)",
+        "url": "https://www.meta.com/blog/reality-labs-research-tiramisu-boba-3-siggraph-2025-ultrawide-fov-hyperrealistic-vr/",
+        "art": "Hersteller"
+      },
+      {
+        "titel": "UploadVR: Meta Boba 3 Prototype Hands-On",
+        "url": "https://uploadvr.com/meta-boba-3-prototype-hands-on-ultra-wide-field-of-view-without-compromise/",
+        "art": "Test"
+      },
+      {
+        "titel": "heise: Metas neue VR-Prototypen setzen Maßstäbe bei Auflösung und Sichtfeld",
+        "url": "https://heise.de/-10513639",
+        "art": "Nachricht"
+      },
+      {
+        "titel": "Projektseite Boba 3 (Reality Labs, Optik-Details)",
+        "url": "https://yujenlin5210.github.io/projects/2025-08-10-boba-3",
+        "art": "Forschung"
+      },
+      {
+        "titel": "Skarred Ghost: Hands-on 220° FOV von Hypervision",
+        "url": "https://skarredghost.com/2026/02/05/hands-on-220-fov-vr-hypervision/",
+        "art": "Test"
+      },
+      {
+        "titel": "MIXED: Hypervision zeigt Pancake-Prototyp mit 240°",
+        "url": "https://mixed-news.com/en/hypervision-vr-240-gen-2-displayweek/",
+        "art": "Nachricht"
+      },
+      {
+        "titel": "Microsoft Research: Sparse Peripheral Displays (SparseLightVR)",
+        "url": "https://microsoft.com/en-us/research/uploads/prod/2016/12/Augmenting-the-Field-of-View-of-Head-Mounted-Displays-with-Sparse-Peripheral-Displays.pdf",
+        "art": "Forschung"
+      }
     ]
   }
 }

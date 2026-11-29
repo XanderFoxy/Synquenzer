@@ -103,9 +103,18 @@ function warte(ms) { return new Promise((r) => setTimeout(r, ms)); }
       await page.fill('#such-ein', 'Embryo');
       await page.waitForSelector('#such-erg .eintrag', { timeout: 8000 });
       pruef((await page.$$('#such-erg .eintrag')).length > 0, 'Volltextsuche „Embryo“ findet etwas');
+      // ab 1.4: Themen-Dossiers in der Suche (Titel und Abschnittsanfänge)
+      await page.fill('#such-ein', 'Göbekli Tepe');
+      await page.waitForSelector('#such-erg .such-thema[href^="#/t/vorgeschichte_weltbilder"]', { timeout: 8000 });
+      pruef((await page.$$('#such-erg .such-thema')).length > 0, 'Suche „Göbekli Tepe“ findet das Dossier „Religion vor den Religionen“');
+      await page.click('#such-erg .such-thema[href^="#/t/vorgeschichte_weltbilder"] >> nth=0');
+      await page.waitForSelector('.thema-kopf');
+      pruef(/^#\/t\/vorgeschichte_weltbilder\/ab\d+$/.test(await page.evaluate(() => location.hash)) && (await page.$$('.block')).length > 10, 'Themen-Treffer öffnet den Abschnitt im Dossier');
 
       await page.click('.leiste a[data-tab="themen"]');
       await page.waitForSelector('.thema-karte');
+      const karten = await page.$$eval('.thema-karte.dossier', (as) => as.map((a) => a.getAttribute('href')));
+      pruef(karten.length >= 18 && ['aelteste_schriften', 'religionen_vergleich', 'vorgeschichte_weltbilder', 'wissen_der_antike'].every((k) => karten.includes('#/t/' + k)), `Themen: ${karten.length} Dossiers, die vier neuen dabei`);
       await page.click('.thema-karte >> nth=0');
       await page.waitForSelector('.thema-kopf');
       await breiteOk('Thema'); await foto('5-thema');

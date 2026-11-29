@@ -1,1942 +1,1942 @@
 {
- "bereich": "Umdenker – Technik und Alltag",
- "art": "umdenker",
- "stand": "Nov 2026",
- "erstellt": "2026-11-29",
- "beschreibung": "Produkte, die ein bewährtes Konzept aus einer neuen Richtung bedienbar gemacht haben – und genau damit gegen die Konkurrenz gewannen (oder ehrlich: scheiterten). Musik-Umdenker wie der Kodamo EssenceFM stehen im Musikteil.",
- "felder_hinweis": "preis_ca_eur = heutiger Euro-Preis, null wenn nicht belegt (dann preis_hinweis lesen). ergebnis: erfolg | teilerfolg | misserfolg. erbe_kauf = konkrete Kauf-Empfehlung zum heutigen Erben.",
- "methodik": "WebSearch in Fachpresse, Wikipedia, Herstellerseiten, Behörden und Prüfinstituten (Stiftung Warentest, RTINGS, iFixit). Reddit nicht eigens ausgewertet. Keine Affiliate-Links. Eigene Formulierungen.",
- "hinweise": [
-  "Ergebnis ehrlich bewertet: Erfinder gewinnt nicht immer (Roomba, GoPro, Instant Pot, Bird).",
-  "Euro-Preise nur, wo belegt; sonst null mit preis_hinweis.",
-  "Sicherheit: hoch = mehrere unabhängige Quellen; mittel = einzelne Angaben aus Vorwissen oder nur einer Quelle."
- ],
- "kategorien": [
-  {
-   "id": "3d-ohne-brille",
-   "name": "3D-Bildschirme ohne Brille",
-   "warum_wichtig": "Xanders Ausgangsbeispiel: Räumliches Sehen ohne Zubehör auf dem Sofa statt Shutterbrille im Kino.",
-   "gral": {
-    "produkt": "Nintendo 3DS",
-    "hersteller": "Nintendo",
-    "jahr": 2011,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Nicht mehr neu erhältlich (Produktion seit September 2020 beendet); gebraucht verbreitet.",
-    "erhaeltlich": false,
-    "warum": "Erste Massen-Spielkonsole mit echtem 3D ohne Brille. Eine Parallaxbarriere vor dem Bildschirm schickt jedem Auge ein eigenes Bild.",
-    "einzigartig": {
-     "was_nur_er_kann": "3D für ein Kind im Auto oder im Bett, ohne Brille, ohne Fernseher, mit Schieberegler zum Abschwächen.",
-     "gegenueber": "3D-Fernseher und Kinos der Zeit, die alle Shutter- oder Polfilterbrillen brauchten.",
-     "beleg": "Rund 75–76 Mio. verkaufte Geräte; 2014 kam mit dem New 3DS eine Gesichtsverfolgung dazu, die das 3D beim Wackeln stabil hält."
-    },
-    "links": [
-     {
-      "shop": "Gebrauchtmarkt (eBay-Suche New 3DS XL)",
-      "url": "https://www.ebay.de/sch/i.html?_nkw=new+nintendo+3ds+xl"
-     },
-     {
-      "shop": "Samsung (Odyssey 3D, heutiger Erbe)",
-      "url": "https://www.samsung.com/uk/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg900xuxxu"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Stereo-3D braucht eine Brille: Kino, 3D-TV, Shutterbrillen.",
-    "neuer_ansatz": "Das Trennen der beiden Bilder wandert in den Bildschirm selbst (Parallaxbarriere); später verfolgt eine Kamera das Gesicht und richtet die Barriere nach.",
-    "ausschlaggebendes_argument": "Kein Zubehör: 3D wird zur Nebenbei-Funktion eines Taschengeräts.",
-    "was_daraus_wurde": "Ehrlich: Die Konsole war ein Erfolg, das 3D selbst nicht. Kurz nach dem Start musste Nintendo den Preis von 249,99 auf 169,99 US-$ senken, später kam der 2DS ganz ohne 3D. Die Technik lebt aber in Monitoren mit Augenverfolgung weiter.",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "Samsung Odyssey 3D (G90XF, 27 Zoll, 4K, 165 Hz) macht 3D ohne Brille per Augenverfolgung für einen Betrachter – Fachtests uneinig (RTINGS 7,1/10, PCWorld: bester Brillenlos-3D-Monitor, Tom's Guide enttäuscht). Braucht starke Grafikkarte, wenige passende Spiele.",
-    "erbe_kauf": {
-     "produkt": "Samsung Odyssey 3D G90XF",
-     "preis_ca_eur": null,
-     "empfehlung": "Nur für Neugierige mit starkem PC; Euro-Preis vor Kauf prüfen (US-Start 1.999,99 $, später 1.399,99 $)."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Leia Lume Pad 2",
-     "hersteller": "Leia",
-     "preis_ca_eur": null,
-     "warum": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme.",
-     "wofuer": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme."
-    },
-    {
-     "produkt": "New Nintendo 3DS XL (gebraucht)",
-     "hersteller": "Nintendo",
-     "preis_ca_eur": null,
-     "warum": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“).",
-     "wofuer": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“)."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Nintendo 3DS Has Been Officially Discontinued",
-     "url": "https://www.gamespot.com/articles/nintendo-3ds-has-been-officially-discontinued/1100-6482298/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Nintendo posts earnings, drops 3DS from $249 to $169",
-     "url": "https://www.engadget.com/2011-07-28-nintendo-3ds-price-drops-from-249-to-169-august-12th-current.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "NERD: Super-Stable 3D on the New Nintendo 3DS",
-     "url": "https://www.nerd.nintendo.com/optics/2014/10/01/Super_stable_3D.html",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "RTINGS: Samsung Odyssey 3D G90XF Review",
-     "url": "https://www.rtings.com/monitor/reviews/samsung/odyssey-3d-g90xf-s27fg900x",
-     "art": "Testlabor"
-    },
-    {
-     "titel": "PCWorld: Samsung just made the best glasses-free 3D monitor",
-     "url": "https://www.pcworld.com/article/2693065/samsung-just-made-the-best-glasses-free-3d-monitor-ive-tried-yet.html",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden.",
-   "neu_pruefen": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden."
-  },
-  {
-   "id": "bewegungssteuerung",
-   "name": "Spielkonsolen-Steuerung",
-   "warum_wichtig": "Zeigt, wie man einen Markt nicht über mehr Leistung, sondern über eine andere Bedienung gewinnt.",
-   "gral": {
-    "produkt": "Nintendo Wii mit Wii-Fernbedienung",
-    "hersteller": "Nintendo",
-    "jahr": 2006,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Nicht mehr neu erhältlich; Erbe ist die Switch 2.",
-    "erhaeltlich": false,
-    "warum": "Statt eines Gamepads mit vielen Knöpfen hält man eine Art TV-Fernbedienung und bewegt sie wie Tennisschläger oder Kegel.",
-    "einzigartig": {
-     "was_nur_er_kann": "Großeltern, Eltern und Kinder spielen zusammen, ohne Tastenkombinationen zu lernen.",
-     "gegenueber": "PlayStation 3 und Xbox 360, die um Grafikleistung für geübte Spieler kämpften.",
-     "beleg": "101,63 Mio. verkaufte Wii laut Nintendo-Investorenzahlen; Iwatas „Blaue-Ozean“-Strategie zielte ausdrücklich auf Nicht-Spieler."
-    },
-    "links": [
-     {
-      "shop": "Nintendo Deutschland",
-      "url": "https://www.nintendo.com/de-de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Konsolen werden mit immer mehr Knöpfen und Grafik für Kernspieler gebaut.",
-    "neuer_ansatz": "Die Bewegung des Körpers wird zur Eingabe; das Gerät sieht aus wie eine Fernbedienung, die jeder kennt.",
-    "ausschlaggebendes_argument": "Jeder kann sofort mitspielen – die Konsole erschließt Menschen, die vorher nie gespielt haben.",
-    "was_daraus_wurde": "Riesenerfolg, Nintendos meistverkaufte Heimkonsole, bis die Switch sie 2022 überholte. Der Nachfolger Wii U floppte, weil die Idee nicht klar weitergedacht wurde.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Nintendo Switch 2 (seit 05.06.2025): Joy-Con 2 haften magnetisch und lassen sich zusätzlich wie eine Computermaus über den Tisch schieben; 26,35 Mio. Geräte bis 30.09.2026.",
-    "erbe_kauf": {
-     "produkt": "Nintendo Switch 2",
-     "preis_ca_eur": 499.99,
-     "empfehlung": "Ja, als Familienkonsole; Listenpreis seit September 2026 laut Presse 499,99 € (Start 469,99 €)."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Nintendo Switch Sports / Ring Fit (Switch)",
-     "hersteller": "Nintendo",
-     "preis_ca_eur": null,
-     "warum": "Bewegungsspiele in der Tradition von Wii Sports.",
-     "wofuer": "Bewegungsspiele in der Tradition von Wii Sports."
-    },
-    {
-     "produkt": "Meta Quest 3S",
-     "hersteller": "Meta",
-     "preis_ca_eur": null,
-     "warum": "Bewegungssteuerung im Raum per VR – siehe Bereich VR.",
-     "wofuer": "Bewegungssteuerung im Raum per VR – siehe Bereich VR."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Nintendo IR: Dedicated Video Game Sales Units",
-     "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "INSEAD-Fallstudie: Nintendo Wii – Lessons learned from noncustomers",
-     "url": "https://publishing.insead.edu/case/nintendo-wii-lessons-learned-noncustomers",
-     "art": "Forschung"
-    },
-    {
-     "titel": "Gematsu: Switch 2 worldwide sales top 26.35 million",
-     "url": "https://gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "PC Games: Preiserhöhung Switch 2 Deutschland",
-     "url": "https://www.pcgames.de/Nintendo-Switch-2-Konsolen-280469/News/preiserhoehung-nintendo-switch-2-deutschland-1552483/",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen.",
-   "neu_pruefen": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen."
-  },
-  {
-   "id": "multitouch-smartphone",
-   "name": "Smartphones",
-   "warum_wichtig": "Das Gerät, mit dem Xander die App selbst bedient – der Ursprung der heutigen Fingerbedienung.",
-   "gral": {
-    "produkt": "Apple iPhone (1. Generation)",
-    "hersteller": "Apple",
-    "jahr": 2007,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Original nur noch Sammlerstück; aktuelles Modell siehe Erbe.",
-    "erhaeltlich": false,
-    "warum": "Ein großer Glasbildschirm, bedient mit mehreren Fingern gleichzeitig (Wischen, Zoomen mit zwei Fingern) statt Stift oder Tastatur.",
-    "einzigartig": {
-     "was_nur_er_kann": "Die Oberfläche verwandelt sich je nach App in Tastatur, Karte, Plattenspieler – Software statt fester Tasten.",
-     "gegenueber": "BlackBerry, Nokia E-Serie, Palm Treo mit fester Tastatur oder Stift.",
-     "beleg": "Vorgestellt am 09.01.2007 auf der Macworld; 3 Milliarden ausgelieferte iPhones bis Juli 2025."
-    },
-    "links": [
-     {
-      "shop": "Apple Deutschland",
-      "url": "https://www.apple.com/de/iphone/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Smartphone = Telefon mit Mini-Tastatur oder Stift; die halbe Front sind Knöpfe.",
-    "neuer_ansatz": "Die Knöpfe verschwinden; die ganze Front ist Bildschirm, der Finger ist das Zeigegerät.",
-    "ausschlaggebendes_argument": "Jobs: „Wir schaffen all diese Knöpfe ab“ – jede App bekommt genau die Bedienung, die sie braucht.",
-    "was_daraus_wurde": "Größter Erfolg der Elektronikgeschichte; BlackBerry und Nokia verloren ihre Führung innerhalb weniger Jahre.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Heute bauen alle so. Für Xanders App zählt vor allem: flüssiges Scrollen, gutes Display, lange Updates – das bieten aktuelle iPhones und Spitzen-Android-Geräte.",
-    "erbe_kauf": {
-     "produkt": "Apple iPhone 17",
-     "preis_ca_eur": null,
-     "empfehlung": "Nur bei Bedarf; Euro-Preis vor Kauf prüfen (hier nicht eigens recherchiert)."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Google Pixel / Samsung Galaxy S",
-     "hersteller": "Google / Samsung",
-     "preis_ca_eur": null,
-     "warum": "Android-Gegenstücke mit langen Update-Zusagen.",
-     "wofuer": "Android-Gegenstücke mit langen Update-Zusagen."
-    },
-    {
-     "produkt": "Fairphone 6",
-     "hersteller": "Fairphone",
-     "preis_ca_eur": 519,
-     "warum": "Reparierbare Alternative – siehe eigene Kategorie.",
-     "wofuer": "Reparierbare Alternative – siehe eigene Kategorie."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Macworld Live-Update: Jobs stellt das iPhone vor",
-     "url": "https://www.macworld.com/article/1054764/macworld-expo/liveupdate.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "eWeek: Nine Ways the Apple iPhone Redefined the Smartphone in 2007",
-     "url": "https://www.eweek.com/mobile/nine-ways-the-apple-iphone-redefined-the-smartphone-in-2007/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "9to5Mac: Tim Cook – Apple just sold its three billionth iPhone",
-     "url": "https://9to5mac.com/2025/07/31/tim-cook-apple-just-sold-its-three-billionth-iphone/",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt.",
-   "neu_pruefen": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt."
-  },
-  {
-   "id": "beutelloser-staubsauger",
-   "name": "Staubsauger",
-   "warum_wichtig": "Alltagsgerät, bei dem ein Erfinder gegen die Platzhirsche gewann, weil er ein Ärgernis (verstopfter Beutel) ganz abschaffte.",
-   "gral": {
-    "produkt": "Dyson DC01 (Dual Cyclone)",
-    "hersteller": "Dyson",
-    "jahr": 1993,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Original nicht mehr erhältlich; heutige Dyson-Akkusauger siehe Erbe.",
-    "erhaeltlich": false,
-    "warum": "Ein Wirbelsturm (Zyklon) schleudert den Staub aus der Luft, statt ihn in einem Beutel zu sammeln, dessen Poren sich zusetzen.",
-    "einzigartig": {
-     "was_nur_er_kann": "Die Saugkraft bleibt gleich, auch wenn der Behälter voller wird; man sieht durch den Klarbehälter, was man gesaugt hat.",
-     "gegenueber": "Beutelsauger von Hoover und Electrolux.",
-     "beleg": "5.127 Prototypen bis zum DC01; 1996 lag Dyson in Großbritannien nach Wert bei 29,7 % Marktanteil gegenüber 16,3 % für Hoover."
-    },
-    "links": [
-     {
-      "shop": "Dyson Deutschland",
-      "url": "https://www.dyson.de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Staub wird durch einen Beutel gefiltert; der Beutel ist Verbrauchsmaterial und Einnahmequelle der Hersteller.",
-    "neuer_ansatz": "Fliehkraft statt Filterbeutel – das Problem „nachlassende Saugkraft“ verschwindet.",
-    "ausschlaggebendes_argument": "Kein Beutelkauf mehr und keine nachlassende Leistung; dazu ein Design, das man herzeigen will.",
-    "was_daraus_wurde": "Großer Erfolg. Hoover brachte 1999 den beutellosen Triple Vortex – ein britisches Gericht stellte am 03.10.2000 eine Verletzung von Dysons Patent fest, Hoover zahlte rund 4 Mio. £.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Beutellos ist heute Standard (Dyson, Shark, viele günstige Marken). Dyson bleibt Bezugspunkt bei Akku-Stielsaugern; unabhängige Vergleiche bei Stiftung Warentest prüfen.",
-    "erbe_kauf": {
-     "produkt": "Aktueller Dyson-Akkusauger",
-     "preis_ca_eur": null,
-     "empfehlung": "Nur wenn Budget da ist; vorher Warentest-Ergebnis des konkreten Modells ansehen."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Shark Akku-Stielsauger",
-     "hersteller": "Shark",
-     "preis_ca_eur": null,
-     "warum": "Ähnliches Prinzip, meist günstiger.",
-     "wofuer": "Ähnliches Prinzip, meist günstiger."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Dyson: Only a Dyson works like a Dyson",
-     "url": "https://www.dyson.com/newsroom/news/product/only-a-dyson-works-like-a-dyson",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "Gizmodo: James Dyson talks vacuums and 5,127 prototypes",
-     "url": "https://gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Law Gazette: How Dyson cleaned up – the team that swept Hoover aside",
-     "url": "https://www.lawgazette.co.uk/news/how-dyson-cleaned-up-the-team-that-swept-hoover-aside-in-their-court-battle-/21441.article",
-     "art": "Recht"
-    },
-    {
-     "titel": "CMS: Dyson Appliances Ltd v Hoover Ltd (No. 2)",
-     "url": "https://cms.law/en/gbr/legal-updates/dyson-appliances-limited-v-hoover-limited-no.-2",
-     "art": "Recht"
-    },
-    {
-     "titel": "RPX: Dyson-Klageschrift mit Marktanteilen 1995/1996",
-     "url": "https://insight.rpxcorp.com/litigation_documents/3916449",
-     "art": "Gericht"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Marktanteile stammen aus Dysons eigener Klageschrift.",
-   "neu_pruefen": "Marktanteile stammen aus Dysons eigener Klageschrift."
-  },
-  {
-   "id": "haarstyler-luft",
-   "name": "Haarstyler",
-   "warum_wichtig": "Zweites Dyson-Beispiel: dieselbe Firma dreht ein ganz anderes Alltagsgerät um – Luft statt heißer Platte.",
-   "gral": {
-    "produkt": "Dyson Airwrap",
-    "hersteller": "Dyson",
-    "jahr": 2018,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Mehrere Generationen erhältlich; aktuellen Preis beim Hersteller prüfen.",
-    "erhaeltlich": true,
-    "warum": "Nutzt den Coandă-Effekt: Ein schneller Luftstrom legt sich an eine gewölbte Fläche an und zieht die Haare von selbst um den Aufsatz.",
-    "einzigartig": {
-     "was_nur_er_kann": "Locken und Wellen ohne extrem heiße Metallfläche; die Haare wickeln sich fast von allein.",
-     "gegenueber": "Lockenstäbe und Glätteisen mit über 200 °C heißen Platten.",
-     "beleg": "Start am 10.10.2018; laut Huffington Post eine Warteliste von über 100.000 Menschen nach dem Ausverkauf."
-    },
-    "links": [
-     {
-      "shop": "Dyson Deutschland",
-      "url": "https://www.dyson.de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Haare werden um einen sehr heißen Stab gewickelt und durch Hitze geformt.",
-    "neuer_ansatz": "Luftströmung übernimmt das Wickeln, Hitze wird begrenzt.",
-    "ausschlaggebendes_argument": "Weniger Hitzeschaden bei gleichem Ergebnis – und ein Gerät statt mehrerer.",
-    "was_daraus_wurde": "Erfolg, inzwischen viel kopiert.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Dyson Airwrap (aktuelle Generation) bleibt das Original; Shark FlexStyle ist die bekannteste günstigere Nachahmung.",
-    "erbe_kauf": {
-     "produkt": "Dyson Airwrap",
-     "preis_ca_eur": null,
-     "empfehlung": "Nur wer täglich stylt; sonst günstigere Alternative."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Shark FlexStyle",
-     "hersteller": "Shark",
-     "preis_ca_eur": null,
-     "warum": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch.",
-     "wofuer": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Dyson Newsroom: New Dyson Airwrap styler",
-     "url": "https://www.dyson.com/newsroom/news/product/new-dyson-airwrap-multistyler",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "HuffPost UK: Dyson Airwrap had a waitlist of more than 100,000 people",
-     "url": "https://huffingtonpost.co.uk/entry/dyson-airwrap-price_l_5d35cfb7e4b0419fd3307670",
-     "art": "Presse"
-    },
-    {
-     "titel": "ITV: Dyson launches £400 hair styler called the Airwrap",
-     "url": "https://www.itv.com/news/2018-10-10/dyson-launches-400-hair-styler-called-the-airwrap",
-     "art": "Presse"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden.",
-   "neu_pruefen": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden."
-  },
-  {
-   "id": "saugroboter",
-   "name": "Saugroboter",
-   "warum_wichtig": "Das Gerät, das „Roboter im Haushalt“ alltäglich machte – und eine ehrliche Lektion, dass der Erfinder nicht immer gewinnt.",
-   "gral": {
-    "produkt": "iRobot Roomba",
-    "hersteller": "iRobot",
-    "jahr": 2002,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Marke besteht weiter (seit 2025 im Besitz des Zulieferers Picea).",
-    "erhaeltlich": true,
-    "warum": "Ein flacher, runder Roboter für rund 200 US-$, der ohne Karte und Programmierung einfach losfährt und durch Stoßen und Ausweichen die Fläche abdeckt.",
-    "einzigartig": {
-     "was_nur_er_kann": "Saugen, während niemand zu Hause ist – zum Preis eines normalen Staubsaugers.",
-     "gegenueber": "Teure Forschungsroboter und Robotersauger für Tausende Euro.",
-     "beleg": "Marktstart 18.09.2002 für 199,95 US-$; laut iRobot über 40 Mio. verkaufte Roboter."
-    },
-    "links": [
-     {
-      "shop": "iRobot Deutschland",
-      "url": "https://www.irobot.de/"
-     },
-     {
-      "shop": "Roborock Deutschland (heutiger Erbe)",
-      "url": "https://de.roborock.com/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Roboter sind teuer, kompliziert und für Fabriken gedacht.",
-    "neuer_ansatz": "Radikal billiger, „dummer“ Roboter: einfache Sensoren statt teurer Kartierung, dafür bezahlbar.",
-    "ausschlaggebendes_argument": "Der Preis – der Roboter musste günstig sein, sonst hätte es ihn nicht gegeben (so das Entwicklerteam).",
-    "was_daraus_wurde": "Kategorie geschaffen, aber Firma verloren: Nach der geplatzten Amazon-Übernahme und Billigkonkurrenz meldete iRobot im Dezember 2025 Chapter-11-Insolvenz an; der chinesische Fertiger Picea übernahm 100 %.",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "Chinesische Hersteller wie Roborock und Dreame führen heute mit Laser-Kartierung, Wischstationen und sogar Greifarm (Roborock Saros Z70 – laut Tests noch eher Spielerei).",
-    "erbe_kauf": {
-     "produkt": "Roborock (Saros-Reihe)",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja für große Wohnungen; vorher test.de-Saugroboter-Datenbank prüfen. Den Z70 mit Arm (UK 1.799 £) eher nicht – RTINGS hält den Saros 10R für den besseren Sauger."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Dreame / Ecovacs Saug-Wisch-Roboter",
-     "hersteller": "Dreame / Ecovacs",
-     "preis_ca_eur": null,
-     "warum": "Starke Mitbewerber mit Wischstation.",
-     "wofuer": "Starke Mitbewerber mit Wischstation."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "iRobot Pressemitteilung 18.09.2002: Roomba Intelligent FloorVac",
-     "url": "https://media.irobot.com/2002-09-18-iRobot-Introduces-Roomba-Intelligent-FloorVac-The-First-Automatic-Floor-Cleaner-In-The-U-S",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "IEEE Spectrum: How Roomba Got Its Vacuum",
-     "url": "https://spectrum.ieee.org/irobot-roomba-history",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Axios: iRobot bankruptcy – Roomba maker sold to Chinese company",
-     "url": "https://www.axios.com/local/boston/2025/12/15/irobot-roomba-bankruptcy-chapter-11-picea-chinese-manufacturer-bedford-massachusetts",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "The Register: Roomba maker iRobot gets cleaned out in Chapter 11",
-     "url": "https://www.theregister.com/2025/12/15/irobot_chapter_11/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "RTINGS: Roborock Saros Z70",
-     "url": "https://rtings.com/robot-vacuum/reviews/roborock/saros-z70",
-     "art": "Testlabor"
-    },
-    {
-     "titel": "Stiftung Warentest: Saugroboter im Test",
-     "url": "https://www.test.de/saugroboter",
-     "art": "Prüfinstitut"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung.",
-   "neu_pruefen": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung."
-  },
-  {
-   "id": "e-reader",
-   "name": "E-Book-Reader",
-   "warum_wichtig": "Lesen ohne Augenbelastung und ohne Computer – das Umdenken lag nicht im Bildschirm, sondern in der kostenlosen Funkverbindung.",
-   "gral": {
-    "produkt": "Amazon Kindle (1. Generation)",
-    "hersteller": "Amazon",
-    "jahr": 2007,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Original nicht mehr erhältlich; aktuelle Reihe siehe Erbe.",
-    "erhaeltlich": false,
-    "warum": "E-Ink-Papierbildschirm plus „Whispernet“: Bücher kamen per Mobilfunk direkt aufs Gerät, Amazon zahlte die Verbindung – ohne Vertrag, ohne PC.",
-    "einzigartig": {
-     "was_nur_er_kann": "Buch kaufen und 60 Sekunden später lesen, überall, ohne Kabel und ohne Mobilfunkvertrag.",
-     "gegenueber": "Sony Reader und andere E-Reader, die man am Computer befüllen musste.",
-     "beleg": "Start 19.11.2007 für 399 US-$, nach 5,5 Stunden ausverkauft und dann fünf Monate nicht lieferbar; 90.000 Titel zum Start."
-    },
-    "links": [
-     {
-      "shop": "Amazon (Kindle-Suche)",
-      "url": "https://www.amazon.de/s?k=kindle+paperwhite"
-     },
-     {
-      "shop": "Kobo Deutschland",
-      "url": "https://www.kobo.com/de/de"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "E-Reader = Bildschirm, den man per USB am PC befüllt.",
-    "neuer_ansatz": "Der Laden steckt im Gerät; die Funkkosten trägt der Händler und verdient am Buchverkauf.",
-    "ausschlaggebendes_argument": "Kein Computer und keine Monatsgebühr nötig – das Gerät ist so einfach wie ein Buch.",
-    "was_daraus_wurde": "Großer Erfolg; Amazon prägt den Markt bis heute. Kehrseite: Bindung an Amazons Laden und Format.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Amazon hat die Reihe am 01.10.2026 neu aufgestellt (flache Front, dünneres Gehäuse). Kobo ist die offenere Alternative (EPUB, Bibliotheks-Ausleihe).",
-    "erbe_kauf": {
-     "produkt": "Kindle Paperwhite (2026)",
-     "preis_ca_eur": 209.99,
-     "empfehlung": "Ja für Vielleser; ohne Werbung kostet er Aufpreis. Wer offen bleiben will: Kobo."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Kobo Libra Colour",
-     "hersteller": "Kobo/Rakuten",
-     "preis_ca_eur": null,
-     "warum": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht.",
-     "wofuer": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht."
-    },
-    {
-     "produkt": "Kindle Colorsoft (2026)",
-     "hersteller": "Amazon",
-     "preis_ca_eur": 299.99,
-     "warum": "Farbversion; Euro-Preis aus italienischer Quelle.",
-     "wofuer": "Farbversion; Euro-Preis aus italienischer Quelle."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Amazon Pressemitteilung: Introducing Amazon Kindle",
-     "url": "https://press.aboutamazon.com/news-releases/news-release-details/introducing-amazon-kindle/",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "Gizmodo: Amazon Kindle delivers free EV-DO Whispernet service",
-     "url": "https://gizmodo.com/amazon-kindle-delivers-free-ev-do-whispernet-service-324310",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Wikipedia: Amazon Kindle",
-     "url": "https://en.wikipedia.org/wiki/Amazon_Kindle",
-     "art": "Wikipedia"
-    },
-    {
-     "titel": "Amazon: Neue Kindle-, Scribe- und Paperwhite-Reihe",
-     "url": "https://aboutamazon.com/news/devices/new-kindle-color-scribe-paperwhite-entry",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "Stiftung Warentest: E-Book-Reader im Test",
-     "url": "https://www.test.de/e-book-reader",
-     "art": "Prüfinstitut"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen.",
-   "neu_pruefen": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen."
-  },
-  {
-   "id": "action-kamera",
-   "name": "Action-Kameras",
-   "warum_wichtig": "Filmen aus der Ich-Perspektive – ein Surfer wollte sich selbst filmen und schuf eine ganze Videokultur.",
-   "gral": {
-    "produkt": "GoPro HERO",
-    "hersteller": "GoPro",
-    "jahr": 2004,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Aktuell: HERO13 Black als Sparmodell und neue Mission-1-Reihe.",
-    "erhaeltlich": true,
-    "warum": "Eine kleine, wasserdichte Kamera am Handgelenk (später Helm, Brust, Brett), die das Geschehen aus Sicht des Sportlers zeigt.",
-    "einzigartig": {
-     "was_nur_er_kann": "Man filmt sich selbst mitten in der Bewegung, ohne Kameramann.",
-     "gegenueber": "Camcorder, die jemand anderes halten musste.",
-     "beleg": "Gegründet 2002 von Nick Woodman nach einem Surftrip; erste HERO (35-mm-Film, Handgelenk) im September 2004."
-    },
-    "links": [
-     {
-      "shop": "GoPro Deutschland",
-      "url": "https://gopro.com/de/de/"
-     },
-     {
-      "shop": "DJI Store (Osmo Action)",
-      "url": "https://store.dji.com/de"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Video entsteht von außen durch einen Kameramann.",
-    "neuer_ansatz": "Die Kamera wird am Körper getragen und filmt mit – billig, robust, weitwinklig.",
-    "ausschlaggebendes_argument": "Endlich sieht der Zuschauer, was der Sportler sieht.",
-    "was_daraus_wurde": "Erst Riesenerfolg, heute Niedergang: Umsatz 2025 652 Mio. $ (2024: 801 Mio.), Q3 2026 minus 41 %, 23 % der Stellen gestrichen; am 01.09.2026 Fusion mit Starman Optical für 285 Mio. $ angekündigt (Frist bis 31.03.2027).",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "DJI hat GoPro technisch überholt: Osmo Action 6 mit großem quadratischem 1/1,1-Zoll-Sensor und verstellbarer Blende (Tom's Guide: 5 Sterne).",
-    "erbe_kauf": {
-     "produkt": "DJI Osmo Action 6",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja, derzeit stärkste Action-Kamera in Tests (US 369–379 $); Euro-Preis prüfen."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "GoPro HERO13 Black",
-     "hersteller": "GoPro",
-     "preis_ca_eur": null,
-     "warum": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher.",
-     "wofuer": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher."
-    },
-    {
-     "produkt": "Insta360 Ace Pro 2",
-     "hersteller": "Insta360",
-     "preis_ca_eur": null,
-     "warum": "Starke Low-Light-Leistung.",
-     "wofuer": "Starke Low-Light-Leistung."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Wikipedia: GoPro",
-     "url": "https://en.wikipedia.org/wiki/GoPro",
-     "art": "Wikipedia"
-    },
-    {
-     "titel": "IEEE Spectrum: Consumer Electronics Hall of Fame – GoPro Hero",
-     "url": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-gopro-hero",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "TechCrunch: GoPro to be acquired for $285M, will remain a public company",
-     "url": "https://techcrunch.com/2026/09/01/gopro-to-be-acquired-for-285m-will-remain-a-public-company/",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "Bicycle Retailer: GoPro Q3 revenue declines 41 %",
-     "url": "https://bicycleretailer.com/industry-news/2026/11/16/gopro-year-over-year-q3-revenue-declines-41",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "heise: GoPro streicht rund ein Viertel der Stellen",
-     "url": "https://heise.de/-11250285",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Tom's Guide: DJI Osmo Action 6 review",
-     "url": "https://www.tomsguide.com/cameras-photography/gopro-action-cameras/dji-osmo-action-6-review",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Q3-2026-Zahl nur aus einer Fachquelle.",
-   "neu_pruefen": "Q3-2026-Zahl nur aus einer Fachquelle."
-  },
-  {
-   "id": "360-kamera",
-   "name": "360-Grad-Kameras",
-   "warum_wichtig": "Software löst ein Hardwareproblem: Der Haltestab wird einfach aus dem Bild gerechnet.",
-   "gral": {
-    "produkt": "Insta360 ONE X mit „unsichtbarem“ Selfie-Stick",
-    "hersteller": "Insta360",
-    "jahr": 2018,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Aktuelle Modelle X5 (2025) und X6 (2026).",
-    "erhaeltlich": true,
-    "warum": "Zwei Linsen filmen rundum; der Stab liegt genau in der Naht zwischen beiden Bildern und wird beim Zusammensetzen weggerechnet.",
-    "einzigartig": {
-     "was_nur_er_kann": "Aufnahmen, die wie von einer schwebenden Drohne aussehen – ohne Drohne.",
-     "gegenueber": "Normale Action-Kameras mit sichtbarem Stab; Drohnen für Verfolgeraufnahmen.",
-     "beleg": "Zum X5 (Start 22.04.2025, 549,99 $) gehört im Paket ein 114-cm-Unsichtbar-Stab; TechRadar nennt die X5 die beste 360-Kamera."
-    },
-    "links": [
-     {
-      "shop": "Insta360",
-      "url": "https://www.insta360.com/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Kamera filmt in eine Richtung; man entscheidet beim Filmen, wohin.",
-    "neuer_ansatz": "Erst alles rundum filmen, dann am Handy den Bildausschnitt wählen („reframen“); der Stab verschwindet.",
-    "ausschlaggebendes_argument": "Man kann nichts mehr verpassen – und bekommt Drohnen-Optik ohne Drohne.",
-    "was_daraus_wurde": "Erfolg; Insta360 führt die Kategorie, DJI zog mit Osmo 360 nach.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Insta360 X6 (12.08.2026, zwei Sensoren im 1-Zoll-Format, 8K) ist die neueste; TechRadar: beste Bildqualität, aber teuer und App stürzte im Test ab. Die X5 ist die vernünftigere Wahl.",
-    "erbe_kauf": {
-     "produkt": "Insta360 X5",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja – reift, oft im Angebot (US 464,99 $); X6 nur für Bildqualitäts-Fans (US 669,99–699,99 $)."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "DJI Osmo 360 / Osmo 360 II",
-     "hersteller": "DJI",
-     "preis_ca_eur": null,
-     "warum": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £.",
-     "wofuer": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "TechRadar: Insta360 X5 review",
-     "url": "https://www.techradar.com/cameras/360-cameras/insta360-x5-review",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Insta360 Blog: X6 Launch",
-     "url": "https://www.insta360.com/blog/insta360-x6-launch.html",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "TechRadar: Insta360 X6 review",
-     "url": "https://techradar.com/cameras/360-cameras/insta360-x6-review",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $.",
-   "neu_pruefen": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $."
-  },
-  {
-   "id": "faltdrohne",
-   "name": "Kameradrohnen",
-   "warum_wichtig": "Eine Drohne wird so klein wie ein Brot – erst dadurch nimmt man sie wirklich mit.",
-   "gral": {
-    "produkt": "DJI Mavic Pro",
-    "hersteller": "DJI",
-    "jahr": 2016,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Original abgelöst; aktueller Erbe DJI Mini 5 Pro.",
-    "erhaeltlich": false,
-    "warum": "Arme und Propeller klappen ein; die Drohne passt zusammengefaltet in eine kleine Tasche.",
-    "einzigartig": {
-     "was_nur_er_kann": "Profi-Luftaufnahmen aus dem Rucksack statt aus dem Koffer.",
-     "gegenueber": "DJI Phantom und andere starre Drohnen im sperrigen Koffer; GoPro Karma.",
-     "beleg": "Vorgestellt am 27.09.2016; Fortune: zusammengepackt kleiner als ein Brotlaib; Gizmodo: hat das Spiel bei Faltdrohnen verändert."
-    },
-    "links": [
-     {
-      "shop": "DJI Store Deutschland",
-      "url": "https://store.dji.com/de"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Gute Kameradrohne = groß, starr, Koffer.",
-    "neuer_ansatz": "Faltbare Arme machen die Drohne zum Reisegegenstand.",
-    "ausschlaggebendes_argument": "Man hat sie wirklich dabei, wenn der Moment kommt.",
-    "was_daraus_wurde": "Großer Erfolg, DJI dominiert den Weltmarkt. Aber: Seit 22.12.2025 bekommen neue ausländische Drohnenmodelle in den USA keine FCC-Zulassung mehr; in der EU frei erhältlich.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "DJI Mini 5 Pro: 1-Zoll-Sensor mit 50 MP, faltbar, 249,9 g (knapp über der 250-g-Grenze laut T3).",
-    "erbe_kauf": {
-     "produkt": "DJI Mini 5 Pro",
-     "preis_ca_eur": 799,
-     "empfehlung": "Ja für Einsteiger mit Anspruch; Fly More Combo 999 €/1.129 €. EU-Drohnenregeln und Registrierung beachten."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "DJI Mini 4K / Mini 4 Pro",
-     "hersteller": "DJI",
-     "preis_ca_eur": null,
-     "warum": "Günstigere Einstiegsmodelle.",
-     "wofuer": "Günstigere Einstiegsmodelle."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Fortune: DJI foldable drone review",
-     "url": "https://fortune.com/2016/10/11/dji-foldable-drone-review/",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "Gizmodo: The DJI Mavic Pro is so close to terrific",
-     "url": "https://gizmodo.com/the-dji-mavic-pro-is-so-close-to-terrific-1789011075",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "DroneLife: FCC adds foreign-made drones to Covered List",
-     "url": "https://dronelife.com/2025/12/22/fcc-adds-foreign-made-drones-and-components-to-covered-list-citing-national-security-risks/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Notebookcheck: DJI Mini 5 Pro Launch",
-     "url": "https://www.notebookcheck.com/Launch-DJI-Mini-5-Pro-hebt-mit-1-Zoll-Sensor-Hinderniserkennung-und-vielen-Funktionen-ab-fuer-deutlich-unter-1-000-Euro.1115841.0.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "T3: DJI Mini 5 Pro review",
-     "url": "https://www.t3.com/tech/drones/dji-mini-5-pro-review",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten).",
-   "neu_pruefen": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten)."
-  },
-  {
-   "id": "multikocher",
-   "name": "Multikocher",
-   "warum_wichtig": "Der Schnellkochtopf, vor dem viele Angst hatten, wurde durch Elektronik und Sicherheitsautomatik zum Kultgerät.",
-   "gral": {
-    "produkt": "Instant Pot",
-    "hersteller": "Instant Brands",
-    "jahr": 2010,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Weiter erhältlich; aktuelle Modelle beim Hersteller.",
-    "erhaeltlich": true,
-    "warum": "Elektrischer Schnellkochtopf mit Programmen und Sicherungen – kombiniert Dampfdruck, Anbraten, Dampfgaren und Schongaren.",
-    "einzigartig": {
-     "was_nur_er_kann": "Schnellkochen auf Knopfdruck ohne Zischen und Angst vor dem Deckel.",
-     "gegenueber": "Herd-Schnellkochtöpfe und einfache Slow-Cooker.",
-     "beleg": "Erfunden von Robert Wang (2009), Start 2010; am Prime Day 2016 rund 215.000 Stück verkauft – ganz ohne TV-Werbung, getragen von Facebook-Gruppen."
-    },
-    "links": [
-     {
-      "shop": "Instant Pot",
-      "url": "https://instantpot.com/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Schnellkochtopf = gefährlich wirkendes Herdgerät für Kenner.",
-    "neuer_ansatz": "Digitale Steuerung und Sicherheitsautomatik; Vermarktung über Amazon-Bewertungen und Nutzergemeinschaft.",
-    "ausschlaggebendes_argument": "Sicher, ein Topf für vieles – und Fans verbreiteten ihn selbst.",
-    "was_daraus_wurde": "Hype, dann Absturz: Instant Brands meldete im Juni 2023 Chapter-11-Insolvenz an (sieben Quartale Umsatzrückgang). Die Marke lebt weiter, die Heißluftfritteuse hatte ihr die Show gestohlen.",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "Kombigeräte (Druck + Heißluft) wie Ninja Foodi setzen die Idee fort; das Original ist weiterhin solide.",
-    "erbe_kauf": {
-     "produkt": "Instant Pot Duo",
-     "preis_ca_eur": null,
-     "empfehlung": "Gut für Eintöpfe und Hülsenfrüchte; wer nur ein Gerät will, eher Kombi mit Heißluft."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Ninja Foodi Multikocher",
-     "hersteller": "SharkNinja",
-     "preis_ca_eur": null,
-     "warum": "Druckkochen plus Heißluft-Deckel.",
-     "wofuer": "Druckkochen plus Heißluft-Deckel."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "NPR: Not just a crock – the viral word-of-mouth success of Instant Pot",
-     "url": "https://www.npr.org/sections/thesalt/2017/01/18/509675621/not-just-a-crock-the-viral-word-of-mouth-success-of-instant-pot",
-     "art": "Presse"
-    },
-    {
-     "titel": "CNBC: How Instant Pot became a kitchen appliance with a cult following",
-     "url": "https://www.cnbc.com/2018/11/26/how-instant-pot-became-a-kitchen-appliance-with-a-cult-following.html",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "NPR: Instant Pot maker seeks bankruptcy protection",
-     "url": "https://www.npr.org/2023/06/14/1182073933/instant-pot-maker-seeks-bankruptcy-protection-as-sales-go-cold",
-     "art": "Presse"
-    },
-    {
-     "titel": "Engadget: Instant Pot parent company files for bankruptcy",
-     "url": "https://www.engadget.com/instant-pot-parent-company-files-for-bankruptcy-163652674.html",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Aktuelle Euro-Preise nicht recherchiert.",
-   "neu_pruefen": "Aktuelle Euro-Preise nicht recherchiert."
-  },
-  {
-   "id": "heissluftfritteuse",
-   "name": "Heißluftfritteusen",
-   "warum_wichtig": "Pommes ohne Fettbad: ein Küchengerät, das in wenigen Jahren in fast jede Küche kam.",
-   "gral": {
-    "produkt": "Philips Airfryer",
-    "hersteller": "Philips (Erfinder Fred van der Weij)",
-    "jahr": 2010,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Philips-Hausgeräte gehören seit 2021 einem neuen Eigentümer (Versuni); Airfryer weiter erhältlich.",
-    "erhaeltlich": true,
-    "warum": "Sehr schnelle heiße Luft wirbelt dicht um das Essen (bei Philips über einen seesternförmigen Boden) und macht es knusprig – mit wenig oder ohne Öl.",
-    "einzigartig": {
-     "was_nur_er_kann": "Knusprige Pommes mit einem Löffel Öl statt Liter Frittierfett.",
-     "gegenueber": "Fettfritteusen und Backofen.",
-     "beleg": "Van der Weij entwickelte die Idee ab etwa 2005/2006 und verkaufte das Patent an Philips; Vorstellung auf der IFA Berlin 2010."
-    },
-    "links": [
-     {
-      "shop": "Philips Deutschland",
-      "url": "https://www.philips.de/"
-     },
-     {
-      "shop": "Stiftung Warentest: Heißluftfritteusen",
-      "url": "https://www.test.de/Heissluftfritteusen-im-Test-5115675-0/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Frittieren = Essen in heißem Öl versenken.",
-    "neuer_ansatz": "Hitze kommt über schnell bewegte Luft und Nähe zur Heizung statt über Fett.",
-    "ausschlaggebendes_argument": "Gesünder, kein Fettgeruch, kein Altöl – bei fast gleichem Biss.",
-    "was_daraus_wurde": "Riesiger Erfolg, heute Massenware. Stiftung Warentest 2026: nur 18 von 42 Geräten gut, gute gibt es aber schon unter 100 €.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Laut Bericht über den Warentest 2026 ist die Philips 5000 Series Steam (NA547/07) das beste Modell mit einem Garraum; Cosori wird ebenfalls als Sieger genannt.",
-    "erbe_kauf": {
-     "produkt": "Philips Airfryer 5000 Series Steam NA547/07",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja; vorher Testtabelle auf test.de ansehen, Preis schwankt."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Cosori Turbo-Reihe",
-     "hersteller": "Cosori",
-     "preis_ca_eur": null,
-     "warum": "Bei Warentest und home&smart weit vorn.",
-     "wofuer": "Bei Warentest und home&smart weit vorn."
-    },
-    {
-     "produkt": "Ninja Doppelkorb (Dual Zone)",
-     "hersteller": "SharkNinja",
-     "preis_ca_eur": null,
-     "warum": "Zwei Körbe für zwei Gerichte gleichzeitig.",
-     "wofuer": "Zwei Körbe für zwei Gerichte gleichzeitig."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Wikipedia: Fred van der Weij",
-     "url": "https://en.wikipedia.org/wiki/Fred_van_der_Weij",
-     "art": "Wikipedia"
-    },
-    {
-     "titel": "History Cooperative: Who invented the air fryer?",
-     "url": "https://historycooperative.org/who-invented-the-air-fryer/",
-     "art": "Sachartikel"
-    },
-    {
-     "titel": "Stiftung Warentest: Airfryer werden immer besser",
-     "url": "https://www.test.de/news/Heissluftfritteusen-Test-der-Stiftung-Warentest-Airfryer-werden-immer-besser-6335940-0/",
-     "art": "Prüfinstitut"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle.",
-   "neu_pruefen": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle."
-  },
-  {
-   "id": "kuechenmaschine-gefuehrt",
-   "name": "Küchenmaschinen mit Kochfunktion",
-   "warum_wichtig": "Kochen wird zur Schritt-für-Schritt-Anleitung auf dem Bildschirm – das Gerät führt, man folgt.",
-   "gral": {
-    "produkt": "Vorwerk Thermomix (ab TM5 mit Guided Cooking)",
-    "hersteller": "Vorwerk",
-    "jahr": 2014,
-    "preis_ca_eur": 1549,
-    "preis_hinweis": "TM7 seit April 2025 für 1.549 € (UVP), Rezeptportal Cookidoo im Abo (ca. 60 €/Jahr).",
-    "erhaeltlich": true,
-    "warum": "Wiegt, rührt, erhitzt in einem Topf; seit dem TM5 (2014) führt das Display durch jeden Schritt und stellt Zeit, Temperatur und Stufe selbst ein.",
-    "einzigartig": {
-     "was_nur_er_kann": "Auch wer nie kocht, bekommt ein gelungenes Rezept hin, weil die Maschine den Ablauf vorgibt.",
-     "gegenueber": "Klassische Küchenmaschinen und Mixer ohne Heizung und ohne Rezeptführung.",
-     "beleg": "TM5 2014: Guided Cooking als Neuheit, zuerst über Rezeptchips; TM7 (14.02.2025 vorgestellt) mit 10-Zoll-Multitouch-Display."
-    },
-    "links": [
-     {
-      "shop": "Vorwerk Deutschland",
-      "url": "https://www.vorwerk.com/de/de"
-     },
-     {
-      "shop": "Lidl (Monsieur Cuisine)",
-      "url": "https://www.lidl.de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Rezept lesen, Zutaten abwiegen, am Herd stehen und aufpassen.",
-    "neuer_ansatz": "Die Maschine kennt das Rezept und regelt Hitze, Zeit und Drehzahl selbst; Verkauf über Vorführungen bei Kunden zu Hause.",
-    "ausschlaggebendes_argument": "Gelingsicherheit – Kochen ohne Kochwissen.",
-    "was_daraus_wurde": "Großer Erfolg mit Kult-Status, aber teuer und an ein Abo gebunden.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "TM7 ist die Spitze (netzwelt: Note 1,2); Lidls Monsieur Cuisine Smart macht für ein Drittel des Preises vieles ähnlich (Note 2,2), erreicht aber nur 130 °C.",
-    "erbe_kauf": {
-     "produkt": "Monsieur Cuisine Smart",
-     "preis_ca_eur": 499,
-     "empfehlung": "Zum Ausprobieren die günstige Lidl-Variante (im Angebot oft 379 €); TM7 nur bei täglichem Gebrauch."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Vorwerk Thermomix TM7",
-     "hersteller": "Vorwerk",
-     "preis_ca_eur": 1549,
-     "warum": "Bestes Gesamtpaket, größtes Rezeptangebot.",
-     "wofuer": "Bestes Gesamtpaket, größtes Rezeptangebot."
-    },
-    {
-     "produkt": "Bosch Cookit",
-     "hersteller": "Bosch",
-     "preis_ca_eur": null,
-     "warum": "Bei Stiftung Warentest mit im Vergleich.",
-     "wofuer": "Bei Stiftung Warentest mit im Vergleich."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Vorwerk Presse: Der neue Thermomix TM7",
-     "url": "https://www.vorwerk.com/de/de/c/home/allgemein/presse/pressemitteilungen-thermomix/der-neue-thermomix-tm7",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "mobiflip: Thermomix TM7 ist offiziell – kostet 1.549 Euro",
-     "url": "https://www.mobiflip.de/shortnews/vorwerk-thermomix-tm7/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "netzwelt: Cook-Key für den Thermomix TM5",
-     "url": "https://www.netzwelt.de/thermomix-tm5/171865-cook-key-solltet-thermomix-tm5-upgraden.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "netzwelt: 5 smarte Küchenmaschinen im Vergleich",
-     "url": "https://www.netzwelt.de/vergleich/5-smarte-kuechenmaschinen-test-thermomix-alternativen-vergleich.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Stiftung Warentest: Küchenmaschinen mit Kochfunktion",
-     "url": "https://www.test.de/Kuechenmaschinen-mit-Kochfunktion-Drei-schlagen-Thermomix-4946388-0/",
-     "art": "Prüfinstitut"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt.",
-   "neu_pruefen": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt."
-  },
-  {
-   "id": "kaffeekapsel",
-   "name": "Kaffeemaschinen",
-   "warum_wichtig": "Ein Espresso wie im Café, ohne Barista-Können – und ein Geschäftsmodell, bei dem die Kapsel das Produkt ist.",
-   "gral": {
-    "produkt": "Nespresso",
-    "hersteller": "Nestlé",
-    "jahr": 1986,
-    "preis_ca_eur": null,
-    "preis_hinweis": "System weiter erhältlich (Original und Vertuo).",
-    "erhaeltlich": true,
-    "warum": "Portionierter, luftdicht verschlossener Kaffee in einer Kapsel; die Maschine braucht nur Wasser und Knopfdruck.",
-    "einzigartig": {
-     "was_nur_er_kann": "Immer gleicher Espresso ohne Mahlen, Tampen, Reinigen.",
-     "gegenueber": "Siebträger, Filterkaffee, Pulverkaffee.",
-     "beleg": "Idee von Eric Favre nach einem Besuch in einer römischen Bar 1975, Markt 1986; Nespresso-Umsatz 2025 rund 7 Mrd. €, organisches Plus 6,0 %."
-    },
-    "links": [
-     {
-      "shop": "Nespresso Deutschland",
-      "url": "https://www.nespresso.com/de/de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Gute Espresso braucht Können und teure Maschinen.",
-    "neuer_ansatz": "Das Können steckt in der vorbereiteten Kapsel; verkauft wird über einen Club und eigene Boutiquen.",
-    "ausschlaggebendes_argument": "Barista-Qualität für jeden – auf Knopfdruck.",
-    "was_daraus_wurde": "Großer Erfolg. Nach Patentablauf (etwa 2012) kamen viele kompatible Kapseln; Nestlé schuf mit Vertuo (Strichcode auf der Kapsel, Rotation statt Druck) wieder ein eigenes System. In Europa steht der Marktanteil unter Druck.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Für Genießer ist das Erbe heute eher der Kaffeevollautomat; Nespresso Original mit kompatiblen Kapseln bleibt die günstigste Kapsel-Variante.",
-    "erbe_kauf": {
-     "produkt": "Nespresso Original-Maschine + kompatible Kapseln",
-     "preis_ca_eur": null,
-     "empfehlung": "Nur für Bequemlichkeit; Vertuo bindet an Nestlé-Kapseln. Umwelt: Kapselmüll bedenken."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Kaffeevollautomat",
-     "hersteller": "diverse",
-     "preis_ca_eur": null,
-     "warum": "Frische Bohnen, pro Tasse günstiger.",
-     "wofuer": "Frische Bohnen, pro Tasse günstiger."
-    },
-    {
-     "produkt": "Siebträger-Einsteiger",
-     "hersteller": "diverse",
-     "preis_ca_eur": null,
-     "warum": "Für Leute, die das Handwerk lernen wollen.",
-     "wofuer": "Für Leute, die das Handwerk lernen wollen."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "WIPO Magazine: The story behind the coffee capsule",
-     "url": "https://www.wipo.int/en/web/wipo-magazine/articles/anyone-for-coffee-the-story-behind-the-coffee-capsule-37455",
-     "art": "Behörde"
-    },
-    {
-     "titel": "House of Switzerland: Éric Favre – the Swiss inventor who put coffee into capsules",
-     "url": "https://houseofswitzerland.org/swissstories/economics/eric-favre-swiss-inventor-who-put-coffee-capsules",
-     "art": "Sachartikel"
-    },
-    {
-     "titel": "Ara: An engineer obsessed with espresso",
-     "url": "https://en.ara.cat/misc/an-engineer-obsessed-with-espresso-the-story-behind-coffee-capsules_1_5312529.html",
-     "art": "Presse"
-    },
-    {
-     "titel": "Wikipedia: Nespresso",
-     "url": "https://en.wikipedia.org/wiki/Nespresso",
-     "art": "Wikipedia"
-    },
-    {
-     "titel": "Nestlé Full-year results 2025 (via finanzen.net)",
-     "url": "https://www.finanzen.net/nachricht/aktien/press-release-nestle-full-year-results-2025-and-5-15502182",
-     "art": "Hersteller"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de).",
-   "neu_pruefen": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de)."
-  },
-  {
-   "id": "lernendes-thermostat",
-   "name": "Heizungs-Thermostate",
-   "warum_wichtig": "Ein langweiliges Wandgerät wurde zum Designobjekt, das sich die Gewohnheiten merkt – Startpunkt des Smart Home.",
-   "gral": {
-    "produkt": "Nest Learning Thermostat",
-    "hersteller": "Nest Labs (seit 2014 Google)",
-    "jahr": 2011,
-    "preis_ca_eur": null,
-    "preis_hinweis": "In Europa keine neuen Nest-Thermostate mehr (Google, April 2025); 4. Generation nur USA/Kanada.",
-    "erhaeltlich": false,
-    "warum": "Ein runder Drehring wie früher, aber das Gerät lernt aus den Einstellungen, wann man es wie warm will, und erkennt Abwesenheit.",
-    "einzigartig": {
-     "was_nur_er_kann": "Keine Programmierung nötig – man dreht einfach, das Thermostat erstellt den Plan selbst.",
-     "gegenueber": "Programmierbare Thermostate mit komplizierten Tastenmenüs, die kaum jemand einstellte.",
-     "beleg": "Gegründet von Ex-Apple-Leuten Tony Fadell und Matt Rogers; Google kaufte Nest im Januar 2014 für 3,2 Mrd. US-$."
-    },
-    "links": [
-     {
-      "shop": "tado Deutschland (Erbe in Europa)",
-      "url": "https://www.tado.com/de-de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Thermostat programmieren = Handbuch und Tastenfummelei.",
-    "neuer_ansatz": "Selbstlernend, schön, per App erreichbar.",
-    "ausschlaggebendes_argument": "Es spart Energie, ohne dass man etwas einstellen muss.",
-    "was_daraus_wurde": "Erfolg in Nordamerika und Auslöser des Smart-Home-Booms. In Europa ehrlicherweise beendet: Google bringt wegen der anderen Heizsysteme keine neuen Modelle mehr.",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "In Deutschland ist tado X die naheliegende Wahl (Matter/Thread, Heizkörper-Thermostate); einige Komfortfunktionen nur im Abo. Bei Stiftung Warentest (2023) lag Homematic IP vorn.",
-    "erbe_kauf": {
-     "produkt": "tado X Starter Kit",
-     "preis_ca_eur": 159.99,
-     "empfehlung": "Ja; UVP 159,99 €, im Handel oft 79–150 €. Wer kein Abo will: Homematic IP oder AVM Fritz!DECT."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Homematic IP Evo",
-     "hersteller": "eQ-3",
-     "preis_ca_eur": null,
-     "warum": "Warentest-Sieger 2023 (Note 1,7 laut Bericht).",
-     "wofuer": "Warentest-Sieger 2023 (Note 1,7 laut Bericht)."
-    },
-    {
-     "produkt": "AVM Fritz!DECT 302",
-     "hersteller": "AVM",
-     "preis_ca_eur": null,
-     "warum": "Ideal mit Fritzbox, kein Abo.",
-     "wofuer": "Ideal mit Fritzbox, kein Abo."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "TechCrunch: Google is buying Nest for $3.2B in cash",
-     "url": "https://techcrunch.com/2014/01/13/google-just-bought-connected-device-company-nest-for-3-2b-in-cash/amp",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Engadget: Google won't bring new Nest Thermostats to Europe",
-     "url": "https://www.engadget.com/home/smart-home/google-wont-bring-new-nest-thermostats-to-europe-181136806.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "9to5Google: Nest thermostats Europe",
-     "url": "https://9to5google.com/2025/04/25/nest-thermostats-europe/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "nextpit: tado X im Test",
-     "url": "https://www.nextpit.de/tests/tado-x-test",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Stiftung Warentest: Smarte Heizkörperthermostate",
-     "url": "https://www.test.de/thema/heizkoerperthermostate/",
-     "art": "Prüfinstitut"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden.",
-   "neu_pruefen": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden."
-  },
-  {
-   "id": "smart-ring",
-   "name": "Gesundheits-Tracker",
-   "warum_wichtig": "Gesundheitsmessung, die man vergisst, weil sie als Ring am Finger sitzt – besonders für Schlaf.",
-   "gral": {
-    "produkt": "Oura Ring",
-    "hersteller": "Ōura (Finnland)",
-    "jahr": 2015,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Ring 5 seit Juni 2026, US-Preis ab 399 $ plus Abo 5,99 $/Monat; Euro-Preis beim Hersteller prüfen.",
-    "erhaeltlich": true,
-    "warum": "Sensoren für Puls, Herzfrequenz-Variabilität, Temperatur und Schlaf stecken in einem Ring statt in einer Uhr.",
-    "einzigartig": {
-     "was_nur_er_kann": "Misst nachts unauffällig und bequem, ohne Bildschirm, der ablenkt.",
-     "gegenueber": "Fitnessarmbänder und Smartwatches, die beim Schlafen stören und täglich geladen werden.",
-     "beleg": "Rund 5,5 Mio. verkaufte Ringe, Bewertung rund 11 Mrd. US-$ (Okt. 2025), Umsatz 2025 über 1 Mrd. $; im Oktober 2025 setzte Oura vor der US-Handelskommission ein Importverbot gegen Ultrahuman durch."
-    },
-    "links": [
-     {
-      "shop": "Oura",
-      "url": "https://ouraring.com/de"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Tracker = Uhr oder Armband mit Bildschirm.",
-    "neuer_ansatz": "Weg mit dem Bildschirm, rein in einen Ring; die Auswertung kommt in der App.",
-    "ausschlaggebendes_argument": "Man trägt ihn wirklich rund um die Uhr – auch im Bett.",
-    "was_daraus_wurde": "Großer Erfolg, Marktführer; Kehrseite: dauerhaftes Abo.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Oura Ring 5 (28.05.2026): rund 40 % kleiner als Ring 4, aber 50 $ teurer. Samsung Galaxy Ring kostet ebenfalls ab 399 $, ohne Abo.",
-    "erbe_kauf": {
-     "produkt": "Oura Ring 5",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja für Schlaf-Interessierte; vorher Abo-Kosten einrechnen. Ohne Abo: Samsung Galaxy Ring (vor allem mit Samsung-Handy)."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Samsung Galaxy Ring",
-     "hersteller": "Samsung",
-     "preis_ca_eur": null,
-     "warum": "Kein Abo; am besten mit Samsung-Handys.",
-     "wofuer": "Kein Abo; am besten mit Samsung-Handys."
-    },
-    {
-     "produkt": "RingConn Gen 2",
-     "hersteller": "RingConn",
-     "preis_ca_eur": null,
-     "warum": "Günstiger, inzwischen mit Oura-Lizenz.",
-     "wofuer": "Günstiger, inzwischen mit Oura-Lizenz."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "TechCrunch: Oura raises $900M from Fidelity",
-     "url": "https://techcrunch.com/2025/10/14/smart-ring-maker-oura-raises-900m-from-fidelity",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "Fortune: Oura ring $11 billion valuation",
-     "url": "https://fortune.com/2025/09/23/oura-ring-11-billion-valuation-series-e-finland-875-million-raise-unicorn/",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "Oura Blog: ITC-Verfahren",
-     "url": "https://ouraring.com/blog/de/oura-itc-case",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "TechCrunch: Oura unveils its Ring 5 starting at $399",
-     "url": "https://techcrunch.com/2026/05/28/oura-unveils-its-ring-5-with-a-thinner-lighter-design-starting-at-399/",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden.",
-   "neu_pruefen": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden."
-  },
-  {
-   "id": "uhr-als-notruf",
-   "name": "Smartwatches",
-   "warum_wichtig": "Die Uhr wird vom Benachrichtigungs-Spielzeug zum Lebensretter – sie ruft selbst Hilfe, wenn man es nicht mehr kann.",
-   "gral": {
-    "produkt": "Apple Watch Series 4 mit Sturzerkennung",
-    "hersteller": "Apple",
-    "jahr": 2018,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Funktion in allen aktuellen Apple Watches; Euro-Preise beim Hersteller.",
-    "erhaeltlich": true,
-    "warum": "Bewegungssensoren erkennen einen harten Sturz; reagiert man rund eine Minute nicht, wählt die Uhr den Notruf und sendet den Standort.",
-    "einzigartig": {
-     "was_nur_er_kann": "Hilfe für Menschen, die nach einem Sturz bewusstlos oder bewegungsunfähig sind – ohne Notrufknopf um den Hals.",
-     "gegenueber": "Hausnotruf-Knöpfe und normale Fitnessuhren.",
-     "beleg": "Seit Series 4 (2018), ab 65 Jahren standardmäßig an; zahlreiche dokumentierte Fälle, in denen die Uhr Rettung rief. Seit September 2025 FDA-Freigabe für Bluthochdruck-Hinweise (Series 9 und neuer)."
-    },
-    "links": [
-     {
-      "shop": "Apple Deutschland",
-      "url": "https://www.apple.com/de/watch/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Notruf braucht einen bewussten Knopfdruck oder ein spezielles Seniorengerät.",
-    "neuer_ansatz": "Ein ohnehin getragenes Lifestyle-Gerät erkennt den Notfall selbst.",
-    "ausschlaggebendes_argument": "Schutz, ohne stigmatisierendes „Seniorengerät“ zu tragen.",
-    "was_daraus_wurde": "Erfolg; Sturzerkennung ist inzwischen bei vielen Uhren Standard. Die Fallberichte sind Einzelfälle, keine Studie.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Aktuelle Apple Watch (Series 11/Ultra 3) mit Sturz- und Unfallerkennung und Bluthochdruck-Hinweisen; braucht ein iPhone.",
-    "erbe_kauf": {
-     "produkt": "Apple Watch Series 11",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja für Eltern/Großeltern mit iPhone; für Android: Galaxy Watch oder Pixel Watch mit Sturzerkennung."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Samsung Galaxy Watch",
-     "hersteller": "Samsung",
-     "preis_ca_eur": null,
-     "warum": "Sturzerkennung auch für Android.",
-     "wofuer": "Sturzerkennung auch für Android."
-    },
-    {
-     "produkt": "Google Pixel Watch",
-     "hersteller": "Google",
-     "preis_ca_eur": null,
-     "warum": "Sturzerkennung, Android.",
-     "wofuer": "Sturzerkennung, Android."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "9to5Mac: Apple Watch fall detection Series 4",
-     "url": "https://9to5mac.com/2018/10/25/apple-watch-fall-detection-series-4/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "9to5Mac: Apple Watch fall detection saves life",
-     "url": "https://9to5mac.com/2019/02/03/apple-watch-fall-detection-saves-life/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "9to5Mac: Hypertension alerts receive FDA clearance",
-     "url": "https://9to5mac.com/2025/09/11/apple-watch-hypertension-alerts-feature-receives-fda-clearance/",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Lebensrettungs-Fälle anekdotisch.",
-   "neu_pruefen": "Lebensrettungs-Fälle anekdotisch."
-  },
-  {
-   "id": "schluesselfinder-netz",
-   "name": "Ortungs-Anhänger",
-   "warum_wichtig": "Ein winziger Anhänger ohne GPS und ohne SIM wird über die Handys fremder Menschen gefunden – das Netz ist das Produkt.",
-   "gral": {
-    "produkt": "Apple AirTag mit „Wo ist?“-Netz",
-    "hersteller": "Apple",
-    "jahr": 2021,
-    "preis_ca_eur": 35,
-    "preis_hinweis": "2. Generation seit Januar 2026 (US 29 $, 4er 99 $); Euro-Preis ca. 35 € nicht eigens geprüft.",
-    "erhaeltlich": true,
-    "warum": "Der Anhänger funkt nur per Bluetooth; jedes Apple-Gerät in der Nähe meldet seinen Standort verschlüsselt und anonym an den Besitzer.",
-    "einzigartig": {
-     "was_nur_er_kann": "Findet Koffer, Schlüssel oder Fahrrad weltweit, ohne Abo und mit einem Jahr Batterielaufzeit.",
-     "gegenueber": "Tile und andere Tracker, die nur über die eigene kleine Nutzerbasis gefunden wurden.",
-     "beleg": "Offline-Suche seit 2019; Apple spricht von über einer Milliarde Geräte im Netz (Forscher der TU Darmstadt: hunderte Millionen). AirTag 2: Präzisionssuche bis zu 50 % weiter."
-    },
-    "links": [
-     {
-      "shop": "Apple Deutschland",
-      "url": "https://www.apple.com/de/airtag/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Ortung braucht GPS plus Mobilfunk und Abo, oder ein eigenes kleines Nutzernetz.",
-    "neuer_ansatz": "Hunderte Millionen vorhandene iPhones werden zum anonymen Suchnetz – mit Verschlüsselung, die selbst Apple nicht entschlüsseln kann.",
-    "ausschlaggebendes_argument": "Die Reichweite kommt gratis mit: Fast überall ist ein iPhone in der Nähe.",
-    "was_daraus_wurde": "Großer Erfolg; Google baute mit „Find Hub“ ein Gegenstück für Android. Kehrseite: Missbrauch zum Stalking, daher gibt es inzwischen Warnungen vor fremden Trackern.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "AirTag 2 für iPhone-Nutzer; für Android Tracker im Google-Netz (z. B. Samsung SmartTag2 oder Chipolo).",
-    "erbe_kauf": {
-     "produkt": "Apple AirTag (2. Gen.)",
-     "preis_ca_eur": 35,
-     "empfehlung": "Ja für Koffer/Schlüssel; Android: Tracker im Google-Netz."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Samsung Galaxy SmartTag2",
-     "hersteller": "Samsung",
-     "preis_ca_eur": null,
-     "warum": "Für Samsung-Handys.",
-     "wofuer": "Für Samsung-Handys."
-    },
-    {
-     "produkt": "Chipolo (Google-Netz)",
-     "hersteller": "Chipolo",
-     "preis_ca_eur": null,
-     "warum": "Für alle Android-Handys.",
-     "wofuer": "Für alle Android-Handys."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Apple Platform Security: Find My",
-     "url": "https://support.apple.com/guide/security/sec6cbc80fd0/web",
-     "art": "Hersteller"
-    },
+  "bereich": "Umdenker – Technik und Alltag",
+  "art": "umdenker",
+  "stand": "Nov 2026",
+  "erstellt": "2026-11-29",
+  "beschreibung": "Produkte, die ein bewährtes Konzept aus einer neuen Richtung bedienbar gemacht haben – und genau damit gegen die Konkurrenz gewannen (oder ehrlich: scheiterten). Musik-Umdenker wie der Kodamo EssenceFM stehen im Musikteil.",
+  "felder_hinweis": "preis_ca_eur = heutiger Euro-Preis, null wenn nicht belegt (dann preis_hinweis lesen). ergebnis: erfolg | teilerfolg | misserfolg. erbe_kauf = konkrete Kauf-Empfehlung zum heutigen Erben.",
+  "methodik": "WebSearch in Fachpresse, Wikipedia, Herstellerseiten, Behörden und Prüfinstituten (Stiftung Warentest, RTINGS, iFixit). Reddit nicht eigens ausgewertet. Keine Affiliate-Links. Eigene Formulierungen.",
+  "hinweise": [
+    "Ergebnis ehrlich bewertet: Erfinder gewinnt nicht immer (Roomba, GoPro, Instant Pot, Bird).",
+    "Euro-Preise nur, wo belegt; sonst null mit preis_hinweis.",
+    "Sicherheit: hoch = mehrere unabhängige Quellen; mittel = einzelne Angaben aus Vorwissen oder nur einer Quelle."
+  ],
+  "kategorien": [
+    {
+      "id": "3d-ohne-brille",
+      "name": "3D-Bildschirme ohne Brille",
+      "warum_wichtig": "Das Ausgangsbeispiel: Räumliches Sehen ohne Zubehör auf dem Sofa statt Shutterbrille im Kino.",
+      "gral": {
+        "produkt": "Nintendo 3DS",
+        "hersteller": "Nintendo",
+        "jahr": 2011,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Nicht mehr neu erhältlich (Produktion seit September 2020 beendet); gebraucht verbreitet.",
+        "erhaeltlich": false,
+        "warum": "Erste Massen-Spielkonsole mit echtem 3D ohne Brille. Eine Parallaxbarriere vor dem Bildschirm schickt jedem Auge ein eigenes Bild.",
+        "einzigartig": {
+          "was_nur_er_kann": "3D für ein Kind im Auto oder im Bett, ohne Brille, ohne Fernseher, mit Schieberegler zum Abschwächen.",
+          "gegenueber": "3D-Fernseher und Kinos der Zeit, die alle Shutter- oder Polfilterbrillen brauchten.",
+          "beleg": "Rund 75–76 Mio. verkaufte Geräte; 2014 kam mit dem New 3DS eine Gesichtsverfolgung dazu, die das 3D beim Wackeln stabil hält."
+        },
+        "links": [
+          {
+            "shop": "Gebrauchtmarkt (eBay-Suche New 3DS XL)",
+            "url": "https://www.ebay.de/sch/i.html?_nkw=new+nintendo+3ds+xl"
+          },
+          {
+            "shop": "Samsung (Odyssey 3D, heutiger Erbe)",
+            "url": "https://www.samsung.com/uk/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg900xuxxu"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Stereo-3D braucht eine Brille: Kino, 3D-TV, Shutterbrillen.",
+        "neuer_ansatz": "Das Trennen der beiden Bilder wandert in den Bildschirm selbst (Parallaxbarriere); später verfolgt eine Kamera das Gesicht und richtet die Barriere nach.",
+        "ausschlaggebendes_argument": "Kein Zubehör: 3D wird zur Nebenbei-Funktion eines Taschengeräts.",
+        "was_daraus_wurde": "Ehrlich: Die Konsole war ein Erfolg, das 3D selbst nicht. Kurz nach dem Start musste Nintendo den Preis von 249,99 auf 169,99 US-$ senken, später kam der 2DS ganz ohne 3D. Die Technik lebt aber in Monitoren mit Augenverfolgung weiter.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Samsung Odyssey 3D (G90XF, 27 Zoll, 4K, 165 Hz) macht 3D ohne Brille per Augenverfolgung für einen Betrachter – Fachtests uneinig (RTINGS 7,1/10, PCWorld: bester Brillenlos-3D-Monitor, Tom's Guide enttäuscht). Braucht starke Grafikkarte, wenige passende Spiele.",
+        "erbe_kauf": {
+          "produkt": "Samsung Odyssey 3D G90XF",
+          "preis_ca_eur": null,
+          "empfehlung": "Nur für Neugierige mit starkem PC; Euro-Preis vor Kauf prüfen (US-Start 1.999,99 $, später 1.399,99 $)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Leia Lume Pad 2",
+          "hersteller": "Leia",
+          "preis_ca_eur": null,
+          "warum": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme.",
+          "wofuer": "12,4-Zoll-Android-Tablet mit Lichtfeld-3D; US-Preis von 1.099 auf 499 $ gesenkt; Tests bemängeln Wärme."
+        },
+        {
+          "produkt": "New Nintendo 3DS XL (gebraucht)",
+          "hersteller": "Nintendo",
+          "preis_ca_eur": null,
+          "warum": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“).",
+          "wofuer": "Bestes 3DS-Modell dank Gesichtsverfolgung („super-stable 3D“)."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Nintendo 3DS Has Been Officially Discontinued",
+          "url": "https://www.gamespot.com/articles/nintendo-3ds-has-been-officially-discontinued/1100-6482298/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Nintendo posts earnings, drops 3DS from $249 to $169",
+          "url": "https://www.engadget.com/2011-07-28-nintendo-3ds-price-drops-from-249-to-169-august-12th-current.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "NERD: Super-Stable 3D on the New Nintendo 3DS",
+          "url": "https://www.nerd.nintendo.com/optics/2014/10/01/Super_stable_3D.html",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "RTINGS: Samsung Odyssey 3D G90XF Review",
+          "url": "https://www.rtings.com/monitor/reviews/samsung/odyssey-3d-g90xf-s27fg900x",
+          "art": "Testlabor"
+        },
+        {
+          "titel": "PCWorld: Samsung just made the best glasses-free 3D monitor",
+          "url": "https://www.pcworld.com/article/2693065/samsung-just-made-the-best-glasses-free-3d-monitor-ive-tried-yet.html",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden.",
+      "neu_pruefen": "Verkaufszahl je nach Quelle 75 bzw. knapp 76 Mio.; Monitor-Euro-Preis nicht gefunden."
+    },
     {
-     "titel": "TU Darmstadt (arXiv): Who Can Find My Devices?",
-     "url": "https://arxiv.org/pdf/2103.02282v1.pdf",
-     "art": "Forschung"
-    },
-    {
-     "titel": "MacRumors: Apple unveils new AirTag with longer range",
-     "url": "https://www.macrumors.com/2026/01/26/apple-announces-new-airtag/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Tom's Guide: Apple AirTag 2 review",
-     "url": "https://www.tomsguide.com/phones/apple-airtag-2-review",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt.",
-   "neu_pruefen": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt."
-  },
-  {
-   "id": "modularer-laptop",
-   "name": "Laptops",
-   "warum_wichtig": "Ein Laptop, den man aufschraubt und aufrüstet statt wegwirft – Reparierbarkeit als Hauptmerkmal.",
-   "gral": {
-    "produkt": "Framework Laptop 13",
-    "hersteller": "Framework",
-    "jahr": 2021,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Laptop 12 startete bei 549 $; Euro-Preise je nach Ausstattung im Hersteller-Shop.",
-    "erhaeltlich": true,
-    "warum": "Alles ist tauschbar: Anschlüsse als Steckkarten (USB-C, HDMI, USB-A …), Akku, Display, Tastatur – sogar die Hauptplatine passt in alte Gehäuse.",
-    "einzigartig": {
-     "was_nur_er_kann": "Nach Jahren nur die Platine tauschen und einen neuen Laptop im alten Gehäuse haben.",
-     "gegenueber": "Verklebte, verlötete Ultrabooks von Apple, Dell, HP.",
-     "beleg": "Neue AMD-Ryzen-AI-300-Platine (2025) einzeln ab 449 $, passend für ältere Laptop-13-Gehäuse; Teardown des Laptop 12: noch leichter zu reparieren als der 13er."
-    },
-    "links": [
-     {
-      "shop": "Framework",
-      "url": "https://frame.work/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Laptop = geschlossenes Wegwerfgerät, Speicher verlötet.",
-    "neuer_ansatz": "Modulbau wie beim Desktop-PC, mit offenen Anleitungen und Ersatzteilshop.",
-    "ausschlaggebendes_argument": "Länger nutzen, selbst reparieren, nur das Nötige erneuern.",
-    "was_daraus_wurde": "Nischen-Erfolg mit treuer Fangemeinde; Tests bemängeln teils höhere Preise und Abstriche gegenüber Massenlaptops.",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "Framework bleibt der Maßstab; Laptop 12 (2026 mit Intel Core Series 3) als günstiger 2-in-1.",
-    "erbe_kauf": {
-     "produkt": "Framework Laptop 13 (DIY Edition)",
-     "preis_ca_eur": null,
-     "empfehlung": "Ja für Bastler und Langzeitnutzer; eigenen RAM und SSD einbauen spart Geld."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Lenovo ThinkPad T-Serie",
-     "hersteller": "Lenovo",
-     "preis_ca_eur": null,
-     "warum": "Klassisch gut reparierbar, viele Ersatzteile.",
-     "wofuer": "Klassisch gut reparierbar, viele Ersatzteile."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Framework Blog: Laptop 13 mit AMD Ryzen AI 300",
-     "url": "https://frame.work/blog/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "Notebookcheck: Framework Laptop 12 Teardown",
-     "url": "https://www.notebookcheck.net/Framework-Laptop-12-teardown-Couldn-t-be-easier-to-repair.1039899.0.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Engadget: Framework Laptop 12 (2026 upgrade) review",
-     "url": "https://engadget.com/2271233/framework-laptop-12-2026-upgrade-review",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Tom's Hardware: Framework Laptop 12 review",
-     "url": "https://tomshardware.com/laptops/framework-laptop-12-review-wildcat-lake",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert.",
-   "neu_pruefen": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert."
-  },
-  {
-   "id": "reparierbares-handy",
-   "name": "Nachhaltige Smartphones",
-   "warum_wichtig": "Das Handy, dessen Akku und Display man mit einem Schraubenzieher selbst tauscht – und das acht Jahre Updates bekommt.",
-   "gral": {
-    "produkt": "Fairphone 6",
-    "hersteller": "Fairphone",
-    "jahr": 2025,
-    "preis_ca_eur": 519,
-    "preis_hinweis": "UVP 599 €, im Fairphone-Shop zuletzt 519 €; Fairphone 6+ 649 €.",
-    "erhaeltlich": true,
-    "warum": "Komplett modular: 12 Ersatzmodule, nur eine Schraubensorte (Torx T5), kein Kleber; Android-Updates bis 2033.",
-    "einzigartig": {
-     "was_nur_er_kann": "Akku oder Display in Minuten selbst tauschen, ohne Werkstatt und ohne Hitze.",
-     "gegenueber": "Verklebte Smartphones, bei denen ein Akkutausch eine Werkstatt braucht.",
-     "beleg": "iFixit vergab 10 von 10 Punkten für Reparierbarkeit (Juli 2025)."
-    },
-    "links": [
-     {
-      "shop": "Fairphone Shop",
-      "url": "https://shop.fairphone.com/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Smartphone = versiegeltes Gerät, alle zwei, drei Jahre neu.",
-    "neuer_ansatz": "Fairere Rohstoffe plus Module zum Selbsttausch plus lange Updates.",
-    "ausschlaggebendes_argument": "Ein Handy, das man fast ein Jahrzehnt behalten kann.",
-    "was_daraus_wurde": "Nischen-Erfolg und Vorbild für EU-Regeln; Kompromisse bei Kamera und Leistung (Snapdragon 7s Gen 3).",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "Fairphone 6 ist das Original; das Fairphone 6+ hat mehr Speicher und neueren Prozessor.",
-    "erbe_kauf": {
-     "produkt": "Fairphone 6",
-     "preis_ca_eur": 519,
-     "empfehlung": "Ja für alle, die lange nutzen wollen und keine Spitzenkamera brauchen."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Fairphone 6 mit /e/OS (Murena)",
-     "hersteller": "Murena",
-     "preis_ca_eur": 649,
-     "warum": "Google-freie Variante.",
-     "wofuer": "Google-freie Variante."
-    },
-    {
-     "produkt": "Samsung Galaxy / Google Pixel",
-     "hersteller": "Samsung / Google",
-     "preis_ca_eur": null,
-     "warum": "Ebenfalls 7 Jahre Updates, aber verklebt.",
-     "wofuer": "Ebenfalls 7 Jahre Updates, aber verklebt."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "iFixit: Fairphone 6 Teardown",
-     "url": "https://www.ifixit.com/News/111613/fairphone-6-teardown-proof-phones-dont-have-to-be-disposable",
-     "art": "Testlabor"
-    },
-    {
-     "titel": "heise: Fairphone 6 – iFixit vergibt 10/10",
-     "url": "https://heise.de/-10478361",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Notebookcheck: Fairphone 6 startet für 599 Euro",
-     "url": "https://www.notebookcheck.com/Fairphone-6-startet-mit-8-Jahren-Updates-12-Reparatur-Modulen-und-innovativem-Moments-Modus-fuer-599-Euro.1044176.0.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "TV Movie: Neues Fairphone 6+ – Vorgänger kostet weniger",
-     "url": "https://www.tvmovie.de/technik/neues-fairphone-6-vorgaenger-kostet-130-euro-weniger-160943",
-     "art": "Presse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Shop-Preis kann sich geändert haben.",
-   "neu_pruefen": "Shop-Preis kann sich geändert haben."
-  },
-  {
-   "id": "auto-software-update",
-   "name": "Autos",
-   "warum_wichtig": "Ein Auto, das nach dem Kauf besser wird – Fehler werden über Nacht per Funk behoben statt in der Werkstatt.",
-   "gral": {
-    "produkt": "Tesla Model S mit Over-the-Air-Updates",
-    "hersteller": "Tesla",
-    "jahr": 2012,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Aktuelle Tesla-Preise im Konfigurator.",
-    "erhaeltlich": true,
-    "warum": "Das ganze Auto ist softwaregesteuert; neue Funktionen und Rückruf-Reparaturen kommen per Mobilfunk.",
-    "einzigartig": {
-     "was_nur_er_kann": "Ein Rückruf ohne Werkstattbesuch: Im Januar 2014 drosselte ein Update bei rund 29.000 Model S die Ladeleistung, wenn ein Ladeadapter zu heiß zu werden drohte.",
-     "gegenueber": "Klassische Autohersteller, bei denen jede Änderung einen Werkstatttermin brauchte.",
-     "beleg": "Dezember 2023: Rückruf von rund 2 Mio. Teslas (Autosteer) komplett per Funk-Update erledigt."
-    },
-    "links": [
-     {
-      "shop": "Tesla Deutschland",
-      "url": "https://www.tesla.com/de_de"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Auto ist fertig, wenn es vom Band läuft; Software ändert nur die Werkstatt.",
-    "neuer_ansatz": "Auto als rollendes Smartphone mit laufenden Updates.",
-    "ausschlaggebendes_argument": "Das Auto wird mit der Zeit besser, Rückrufe kosten den Kunden keine Zeit.",
-    "was_daraus_wurde": "Erfolg: Heute machen fast alle Hersteller Updates per Funk. Kehrseite: Funktionen können auch per Update entfernt oder hinter Bezahlschranken gelegt werden.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Tesla bleibt Vorreiter; viele neue E-Autos anderer Hersteller können inzwischen ebenfalls umfassende Funk-Updates.",
-    "erbe_kauf": {
-     "produkt": "—",
-     "preis_ca_eur": null,
-     "empfehlung": "Keine Kauf-Empfehlung (Autokauf hängt an vielen anderen Faktoren)."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "E-Autos mit umfassenden Funk-Updates",
-     "hersteller": "diverse",
-     "preis_ca_eur": null,
-     "warum": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden.",
-     "wofuer": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "TechCrunch: Tesla issues ‘recall’ on 29,222 Model S power adapters",
-     "url": "https://techcrunch.com/2014/01/14/tesla-issues-recall-on-about-29222-model-s-power-adapters-that-could-cause-fires/",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "NHTSA Recall 14V006",
-     "url": "https://static.nhtsa.gov/odi/rcl/2014/RCRIT-14V006-8558.pdf",
-     "art": "Behörde"
-    },
-    {
-     "titel": "Tesla Support: Update zur Autosteer-Rückrufaktion",
-     "url": "https://www.tesla.com/en_ca/support/vehicle-firmware-prevent-autosteer-misuse",
-     "art": "Hersteller"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte.",
-   "neu_pruefen": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte."
-  },
-  {
-   "id": "massagepistole",
-   "name": "Massagegeräte",
-   "warum_wichtig": "Aus einer umgebauten Stichsäge wurde eine neue Gerätekategorie für Sport und Rücken.",
-   "gral": {
-    "produkt": "Theragun",
-    "hersteller": "Therabody",
-    "jahr": 2016,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Pro Plus startete mit 599 $/549 £; günstigere Modelle (Mini, Prime) erhältlich.",
-    "erhaeltlich": true,
-    "warum": "Schnelle, tiefe Schläge (Perkussion) statt Kneten oder Vibrieren lockern die Muskulatur.",
-    "einzigartig": {
-     "was_nur_er_kann": "Tiefenmassage zu Hause in Minuten, ohne Masseur.",
-     "gegenueber": "Vibrationsmassagegeräte und Massagetermine.",
-     "beleg": "Gründer Jason Wersland baute nach einem Motorradunfall 2007/2008 den ersten Prototyp aus einer Stichsäge; erstes Seriengerät G1 2016."
-    },
-    "links": [
-     {
-      "shop": "Therabody",
-      "url": "https://www.therabody.com/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Massage = Hände eines Profis oder sanft vibrierende Geräte.",
-    "neuer_ansatz": "Kräftige Schlagmassage aus einem Werkzeug-Mechanismus, handlich mit Akku.",
-    "ausschlaggebendes_argument": "Wirksame Tiefenmassage, jederzeit, selbst bedienbar.",
-    "was_daraus_wurde": "Erfolg, Kategorie gegründet – heute viele billige Nachbauten, die das Grundprinzip für einen Bruchteil bieten.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Theragun Pro Plus ist das vielseitigste Gerät (T3: das fortschrittlichste), für die meisten aber zu viel; Hyperice Hypervolt 2 kostet etwa die Hälfte.",
-    "erbe_kauf": {
-     "produkt": "Theragun Prime oder Mini",
-     "preis_ca_eur": null,
-     "empfehlung": "Für Normalnutzer reicht ein kleineres Modell oder ein gut bewertetes günstiges Gerät."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Hyperice Hypervolt 2",
-     "hersteller": "Hyperice",
-     "preis_ca_eur": null,
-     "warum": "Ähnliche Perkussion, rund halber Preis des Pro Plus.",
-     "wofuer": "Ähnliche Perkussion, rund halber Preis des Pro Plus."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Entrepreneur: How a terrible motorcycle accident led to a business",
-     "url": "https://entrepreneur.com/science-technology/how-a-terrible-motorcycle-accident-led-to-a-business-built/338368",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "Therabody: Founder's Note",
-     "url": "https://therabody.com/eu/en-ch/about/founders-note.html",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "T3: Theragun Pro Plus review",
-     "url": "https://t3.com/reviews/theragun-pro-plus-review",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "CNN Underscored: Theragun Pro Plus",
-     "url": "https://amp.cnn.com/cnn/cnn-underscored/reviews/theragun-pro-plus",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "mittel",
-   "sicherheit_hinweis": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden.",
-   "neu_pruefen": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden."
-  },
-  {
-   "id": "e-scooter-sharing",
-   "name": "Mobilität in der Stadt",
-   "warum_wichtig": "Ein Roller, den man per App irgendwo nimmt und irgendwo stehen lässt – ehrliches Beispiel für einen Umdenker mit Nebenwirkungen.",
-   "gral": {
-    "produkt": "Bird (stationsloses E-Scooter-Sharing)",
-    "hersteller": "Bird / Lime",
-    "jahr": 2017,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Bird nach Insolvenz privat weitergeführt; Lime seit 01.07.2026 börsennotiert.",
-    "erhaeltlich": true,
-    "warum": "Keine Station, keine Anmeldung im Laden: App öffnen, Roller in der Nähe entsperren, am Ziel abstellen.",
-    "einzigartig": {
-     "was_nur_er_kann": "Die „letzte Meile“ vom Bahnhof zum Ziel in Minuten.",
-     "gegenueber": "Leihräder an festen Stationen, Taxi, Bus.",
-     "beleg": "Bird ging 2021 per SPAC mit 2,3 Mrd. $ Bewertung an die Börse und meldete am 20.12.2023 Insolvenz an; Lime ging am 01.07.2026 an die Nasdaq (25 $ je Aktie, rund 1,7 Mrd. $ Bewertung), schreibt aber weiter Verluste (2025: 59,3 Mio. $)."
-    },
-    "links": [
-     {
-      "shop": "Lime",
-      "url": "https://www.li.me/"
-     },
-     {
-      "shop": "Dott (mit Tier zusammengelegt)",
-      "url": "https://ridedott.com/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Leihfahrzeuge brauchen feste Stationen.",
-    "neuer_ansatz": "Free-Floating per GPS und App; das Stadtgebiet ist die Station.",
-    "ausschlaggebendes_argument": "Spontan, ohne Planung, ohne Rückgabeort.",
-    "was_daraus_wurde": "Gemischt: schneller Hype, viele Pleiten, Ärger über zugestellte Gehwege. In Deutschland 2025 laut Destatis 16.496 E-Scooter-Unfälle mit Personenschaden (+38,1 %) und 38 Tote; über die Hälfte der Verunglückten unter 25.",
-    "ergebnis": "teilerfolg",
-    "erbe_heute": "Lime ist der stärkste Überlebende; vor Nutzung örtliche Regeln (Abstellzonen, Alkoholgrenzen) beachten.",
-    "erbe_kauf": {
-     "produkt": "—",
-     "preis_ca_eur": null,
-     "empfehlung": "Keine Kauf-Empfehlung; als Dienst nutzen, Helm empfohlen."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Bike-Sharing / E-Bike-Sharing",
-     "hersteller": "diverse",
-     "preis_ca_eur": null,
-     "warum": "Sicherer, oft gleiche Apps.",
-     "wofuer": "Sicherer, oft gleiche Apps."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Engadget: Bird files for bankruptcy",
-     "url": "https://www.engadget.com/bird-files-for-bankruptcy-after-going-public-in-2021-092905867.html",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Fortune: Bird attracted $500M venture capital, filed bankruptcy",
-     "url": "https://fortune.com/2023/12/21/bird-attracted-500m-venture-capital-electric-scooters-urban-vehicle-filed-bankruptcy/",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "TechCrunch: Lime raises $167M in IPO",
-     "url": "https://techcrunch.com/2026/07/01/lime-raises-167m-in-ipo-after-years-of-teasing-a-public-debut/",
-     "art": "Wirtschaftspresse"
-    },
-    {
-     "titel": "Destatis: 38,1 % mehr E-Scooter-Unfälle mit Personenschaden 2025",
-     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N049_462.html",
-     "art": "Behörde"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Bird-Startjahr 2017 aus Vorwissen.",
-   "neu_pruefen": "Bird-Startjahr 2017 aus Vorwissen."
-  },
-  {
-   "id": "musik-unterwegs",
-   "name": "Mobile Musik",
-   "warum_wichtig": "Klassiker des Weglassens: Sony entfernte Aufnahme und Lautsprecher – und schuf damit Musik zum Mitnehmen.",
-   "gral": {
-    "produkt": "Sony Walkman TPS-L2",
-    "hersteller": "Sony",
-    "jahr": 1979,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Original Sammlerstück; Erbe sind Smartphone plus kabellose Kopfhörer.",
-    "erhaeltlich": false,
-    "warum": "Ein umgebauter Kassettenrekorder ohne Aufnahmefunktion und ohne Lautsprecher, dafür klein, mit Stereo-Kopfhörer.",
-    "einzigartig": {
-     "was_nur_er_kann": "Eigene Musik beim Gehen, im Zug, beim Joggen – privat, nur für einen selbst.",
-     "gegenueber": "Kofferradios und Ghettoblaster, die alle mithören ließen.",
-     "beleg": "Start 01.07.1979; der eigene Vertrieb erwartete höchstens 5.000 Stück im Monat, im ersten Monat waren es nur 3.000 – danach wurde er zum Welterfolg (laut Wikipedia 385 Mio. Walkman-Geräte aller Formate bis 2009)."
-    },
-    "links": [
-     {
-      "shop": "Sony Deutschland",
-      "url": "https://www.sony.de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Ein Kassettengerät muss aufnehmen und laut abspielen können.",
-    "neuer_ansatz": "Weglassen: nur abspielen, nur über Kopfhörer, dafür tragbar.",
-    "ausschlaggebendes_argument": "Persönliche Musik überall – ein neues Lebensgefühl.",
-    "was_daraus_wurde": "Riesenerfolg, das Wort „Walkman“ wurde zum Gattungsbegriff.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Heute übernehmen Smartphone und kabellose Kopfhörer diese Rolle; Sony baut weiter Walkman-Player für Klangpuristen.",
-    "erbe_kauf": {
-     "produkt": "—",
-     "preis_ca_eur": null,
-     "empfehlung": "Keine eigene Empfehlung; Kopfhörer siehe Bereich Musik-Hardware."
-    }
-   },
-   "alternativen": [],
-   "quellen": [
-    {
-     "titel": "IEEE Spectrum: Consumer Electronics Hall of Fame – Sony Walkman",
-     "url": "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Wikipedia: TPS-L2",
-     "url": "https://en.wikipedia.org/wiki/TPS-L2",
-     "art": "Wikipedia"
-    },
-    {
-     "titel": "TIME: The Walkman",
-     "url": "https://time.com/archive/6914756/the-walkman/",
-     "art": "Presse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate).",
-   "neu_pruefen": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate)."
-  },
-  {
-   "id": "hybrid-konsole",
-   "name": "Hybrid-Konsolen",
-   "warum_wichtig": "Eine Konsole, die man aus dem Fernseh-Dock zieht und unterwegs weiterspielt – zwei Gerätearten in einem.",
-   "gral": {
-    "produkt": "Nintendo Switch",
-    "hersteller": "Nintendo",
-    "jahr": 2017,
-    "preis_ca_eur": null,
-    "preis_hinweis": "Abgelöst durch Switch 2 (Listenpreis seit Sept. 2026 laut Presse 499,99 €).",
-    "erhaeltlich": true,
-    "warum": "Heimkonsole und Handheld zugleich; die Controller (Joy-Con) lassen sich abnehmen und zu zweit nutzen.",
-    "einzigartig": {
-     "was_nur_er_kann": "Dasselbe Spiel auf dem Fernseher anfangen und im Zug weiterspielen, ohne Neustart.",
-     "gegenueber": "PlayStation/Xbox (nur Fernseher) und reine Handhelds.",
-     "beleg": "150,86 Mio. Geräte bis Ende 2024, inzwischen über 157 Mio.; Nintendos erfolgreichste Heimkonsole."
-    },
-    "links": [
-     {
-      "shop": "Nintendo Deutschland",
-      "url": "https://www.nintendo.com/de-de/"
-     }
-    ]
-   },
-   "umdenken": {
-    "altes_konzept": "Man hat eine Konsole fürs Wohnzimmer und eine für unterwegs.",
-    "neuer_ansatz": "Ein Gerät, zwei Rollen; abnehmbare Controller machen jedes Gerät sofort zum Zwei-Spieler-Gerät.",
-    "ausschlaggebendes_argument": "Kein Entweder-oder mehr zwischen großem Bild und Mitnehmen.",
-    "was_daraus_wurde": "Riesenerfolg nach dem Wii-U-Flop; die Idee kopieren heute PC-Handhelds wie Steam Deck.",
-    "ergebnis": "erfolg",
-    "erbe_heute": "Switch 2 setzt das fort, mit magnetischen Joy-Con 2 – eine Idee, die Nintendo schon für die erste Switch erprobt, aber wegen Wackeln verworfen hatte.",
-    "erbe_kauf": {
-     "produkt": "Nintendo Switch 2",
-     "preis_ca_eur": 499.99,
-     "empfehlung": "Ja; ältere Switch-Spiele laufen weitgehend weiter."
-    }
-   },
-   "alternativen": [
-    {
-     "produkt": "Steam Deck",
-     "hersteller": "Valve",
-     "preis_ca_eur": null,
-     "warum": "PC-Spiele als Handheld mit Dock.",
-     "wofuer": "PC-Spiele als Handheld mit Dock."
-    }
-   ],
-   "quellen": [
-    {
-     "titel": "Gematsu: Switch worldwide sales top 150.86 million",
-     "url": "https://gematsu.com/2025/02/switch-worldwide-sales-top-150-86-million-super-mario-party-jamboree-tops-6-17-million",
-     "art": "Fachpresse"
-    },
-    {
-     "titel": "Nintendo: Ask the Developer Vol. 16 – Switch 2, Teil 2",
-     "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-16-nintendo-switch-2-part-2/",
-     "art": "Hersteller"
-    },
-    {
-     "titel": "VGC: Iwata once rejected magnetic Joy-Cons",
-     "url": "https://www.videogameschronicle.com/news/nintendo-legend-iwata-once-rejected-switch-2s-magnetic-joy-cons-but-the-team-refused-to-give-up",
-     "art": "Fachpresse"
-    }
-   ],
-   "sicherheit": "hoch",
-   "sicherheit_hinweis": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt.",
-   "neu_pruefen": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt."
-  }
- ]
+      "id": "bewegungssteuerung",
+      "name": "Spielkonsolen-Steuerung",
+      "warum_wichtig": "Zeigt, wie man einen Markt nicht über mehr Leistung, sondern über eine andere Bedienung gewinnt.",
+      "gral": {
+        "produkt": "Nintendo Wii mit Wii-Fernbedienung",
+        "hersteller": "Nintendo",
+        "jahr": 2006,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Nicht mehr neu erhältlich; Erbe ist die Switch 2.",
+        "erhaeltlich": false,
+        "warum": "Statt eines Gamepads mit vielen Knöpfen hält man eine Art TV-Fernbedienung und bewegt sie wie Tennisschläger oder Kegel.",
+        "einzigartig": {
+          "was_nur_er_kann": "Großeltern, Eltern und Kinder spielen zusammen, ohne Tastenkombinationen zu lernen.",
+          "gegenueber": "PlayStation 3 und Xbox 360, die um Grafikleistung für geübte Spieler kämpften.",
+          "beleg": "101,63 Mio. verkaufte Wii laut Nintendo-Investorenzahlen; Iwatas „Blaue-Ozean“-Strategie zielte ausdrücklich auf Nicht-Spieler."
+        },
+        "links": [
+          {
+            "shop": "Nintendo Deutschland",
+            "url": "https://www.nintendo.com/de-de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Konsolen werden mit immer mehr Knöpfen und Grafik für Kernspieler gebaut.",
+        "neuer_ansatz": "Die Bewegung des Körpers wird zur Eingabe; das Gerät sieht aus wie eine Fernbedienung, die jeder kennt.",
+        "ausschlaggebendes_argument": "Jeder kann sofort mitspielen – die Konsole erschließt Menschen, die vorher nie gespielt haben.",
+        "was_daraus_wurde": "Riesenerfolg, Nintendos meistverkaufte Heimkonsole, bis die Switch sie 2022 überholte. Der Nachfolger Wii U floppte, weil die Idee nicht klar weitergedacht wurde.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Nintendo Switch 2 (seit 05.06.2025): Joy-Con 2 haften magnetisch und lassen sich zusätzlich wie eine Computermaus über den Tisch schieben; 26,35 Mio. Geräte bis 30.09.2026.",
+        "erbe_kauf": {
+          "produkt": "Nintendo Switch 2",
+          "preis_ca_eur": 499.99,
+          "empfehlung": "Ja, als Familienkonsole; Listenpreis seit September 2026 laut Presse 499,99 € (Start 469,99 €)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Nintendo Switch Sports / Ring Fit (Switch)",
+          "hersteller": "Nintendo",
+          "preis_ca_eur": null,
+          "warum": "Bewegungsspiele in der Tradition von Wii Sports.",
+          "wofuer": "Bewegungsspiele in der Tradition von Wii Sports."
+        },
+        {
+          "produkt": "Meta Quest 3S",
+          "hersteller": "Meta",
+          "preis_ca_eur": null,
+          "warum": "Bewegungssteuerung im Raum per VR – siehe Bereich VR.",
+          "wofuer": "Bewegungssteuerung im Raum per VR – siehe Bereich VR."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Nintendo IR: Dedicated Video Game Sales Units",
+          "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "INSEAD-Fallstudie: Nintendo Wii – Lessons learned from noncustomers",
+          "url": "https://publishing.insead.edu/case/nintendo-wii-lessons-learned-noncustomers",
+          "art": "Forschung"
+        },
+        {
+          "titel": "Gematsu: Switch 2 worldwide sales top 26.35 million",
+          "url": "https://gematsu.com/2026/11/switch-2-worldwide-sales-top-26-35-million-switch-tops-157-20-million",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "PC Games: Preiserhöhung Switch 2 Deutschland",
+          "url": "https://www.pcgames.de/Nintendo-Switch-2-Konsolen-280469/News/preiserhoehung-nintendo-switch-2-deutschland-1552483/",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen.",
+      "neu_pruefen": "Switch-2-Straßenpreis schwankt; vor Kauf Händler prüfen."
+    },
+    {
+      "id": "multitouch-smartphone",
+      "name": "Smartphones",
+      "warum_wichtig": "Das Gerät, mit dem die meisten diese App bedienen – der Ursprung der heutigen Fingerbedienung.",
+      "gral": {
+        "produkt": "Apple iPhone (1. Generation)",
+        "hersteller": "Apple",
+        "jahr": 2007,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Original nur noch Sammlerstück; aktuelles Modell siehe Erbe.",
+        "erhaeltlich": false,
+        "warum": "Ein großer Glasbildschirm, bedient mit mehreren Fingern gleichzeitig (Wischen, Zoomen mit zwei Fingern) statt Stift oder Tastatur.",
+        "einzigartig": {
+          "was_nur_er_kann": "Die Oberfläche verwandelt sich je nach App in Tastatur, Karte, Plattenspieler – Software statt fester Tasten.",
+          "gegenueber": "BlackBerry, Nokia E-Serie, Palm Treo mit fester Tastatur oder Stift.",
+          "beleg": "Vorgestellt am 09.01.2007 auf der Macworld; 3 Milliarden ausgelieferte iPhones bis Juli 2025."
+        },
+        "links": [
+          {
+            "shop": "Apple Deutschland",
+            "url": "https://www.apple.com/de/iphone/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Smartphone = Telefon mit Mini-Tastatur oder Stift; die halbe Front sind Knöpfe.",
+        "neuer_ansatz": "Die Knöpfe verschwinden; die ganze Front ist Bildschirm, der Finger ist das Zeigegerät.",
+        "ausschlaggebendes_argument": "Jobs: „Wir schaffen all diese Knöpfe ab“ – jede App bekommt genau die Bedienung, die sie braucht.",
+        "was_daraus_wurde": "Größter Erfolg der Elektronikgeschichte; BlackBerry und Nokia verloren ihre Führung innerhalb weniger Jahre.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Heute bauen alle so. Für Apps wie diese zählt vor allem: flüssiges Scrollen, gutes Display, lange Updates – das bieten aktuelle iPhones und Spitzen-Android-Geräte.",
+        "erbe_kauf": {
+          "produkt": "Apple iPhone 17",
+          "preis_ca_eur": null,
+          "empfehlung": "Nur bei Bedarf; Euro-Preis vor Kauf prüfen (hier nicht eigens recherchiert)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Google Pixel / Samsung Galaxy S",
+          "hersteller": "Google / Samsung",
+          "preis_ca_eur": null,
+          "warum": "Android-Gegenstücke mit langen Update-Zusagen.",
+          "wofuer": "Android-Gegenstücke mit langen Update-Zusagen."
+        },
+        {
+          "produkt": "Fairphone 6",
+          "hersteller": "Fairphone",
+          "preis_ca_eur": 519,
+          "warum": "Reparierbare Alternative – siehe eigene Kategorie.",
+          "wofuer": "Reparierbare Alternative – siehe eigene Kategorie."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Macworld Live-Update: Jobs stellt das iPhone vor",
+          "url": "https://www.macworld.com/article/1054764/macworld-expo/liveupdate.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "eWeek: Nine Ways the Apple iPhone Redefined the Smartphone in 2007",
+          "url": "https://www.eweek.com/mobile/nine-ways-the-apple-iphone-redefined-the-smartphone-in-2007/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "9to5Mac: Tim Cook – Apple just sold its three billionth iPhone",
+          "url": "https://9to5mac.com/2025/07/31/tim-cook-apple-just-sold-its-three-billionth-iphone/",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt.",
+      "neu_pruefen": "Marktanteils-Zahlen von BlackBerry/Nokia nicht eigens belegt."
+    },
+    {
+      "id": "beutelloser-staubsauger",
+      "name": "Staubsauger",
+      "warum_wichtig": "Alltagsgerät, bei dem ein Erfinder gegen die Platzhirsche gewann, weil er ein Ärgernis (verstopfter Beutel) ganz abschaffte.",
+      "gral": {
+        "produkt": "Dyson DC01 (Dual Cyclone)",
+        "hersteller": "Dyson",
+        "jahr": 1993,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Original nicht mehr erhältlich; heutige Dyson-Akkusauger siehe Erbe.",
+        "erhaeltlich": false,
+        "warum": "Ein Wirbelsturm (Zyklon) schleudert den Staub aus der Luft, statt ihn in einem Beutel zu sammeln, dessen Poren sich zusetzen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Die Saugkraft bleibt gleich, auch wenn der Behälter voller wird; man sieht durch den Klarbehälter, was man gesaugt hat.",
+          "gegenueber": "Beutelsauger von Hoover und Electrolux.",
+          "beleg": "5.127 Prototypen bis zum DC01; 1996 lag Dyson in Großbritannien nach Wert bei 29,7 % Marktanteil gegenüber 16,3 % für Hoover."
+        },
+        "links": [
+          {
+            "shop": "Dyson Deutschland",
+            "url": "https://www.dyson.de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Staub wird durch einen Beutel gefiltert; der Beutel ist Verbrauchsmaterial und Einnahmequelle der Hersteller.",
+        "neuer_ansatz": "Fliehkraft statt Filterbeutel – das Problem „nachlassende Saugkraft“ verschwindet.",
+        "ausschlaggebendes_argument": "Kein Beutelkauf mehr und keine nachlassende Leistung; dazu ein Design, das man herzeigen will.",
+        "was_daraus_wurde": "Großer Erfolg. Hoover brachte 1999 den beutellosen Triple Vortex – ein britisches Gericht stellte am 03.10.2000 eine Verletzung von Dysons Patent fest, Hoover zahlte rund 4 Mio. £.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Beutellos ist heute Standard (Dyson, Shark, viele günstige Marken). Dyson bleibt Bezugspunkt bei Akku-Stielsaugern; unabhängige Vergleiche bei Stiftung Warentest prüfen.",
+        "erbe_kauf": {
+          "produkt": "Aktueller Dyson-Akkusauger",
+          "preis_ca_eur": null,
+          "empfehlung": "Nur wenn Budget da ist; vorher Warentest-Ergebnis des konkreten Modells ansehen."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Shark Akku-Stielsauger",
+          "hersteller": "Shark",
+          "preis_ca_eur": null,
+          "warum": "Ähnliches Prinzip, meist günstiger.",
+          "wofuer": "Ähnliches Prinzip, meist günstiger."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Dyson: Only a Dyson works like a Dyson",
+          "url": "https://www.dyson.com/newsroom/news/product/only-a-dyson-works-like-a-dyson",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "Gizmodo: James Dyson talks vacuums and 5,127 prototypes",
+          "url": "https://gizmodo.com/praising-failure-james-dyson-talks-vacuums-5-127-proto-5790556",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Law Gazette: How Dyson cleaned up – the team that swept Hoover aside",
+          "url": "https://www.lawgazette.co.uk/news/how-dyson-cleaned-up-the-team-that-swept-hoover-aside-in-their-court-battle-/21441.article",
+          "art": "Recht"
+        },
+        {
+          "titel": "CMS: Dyson Appliances Ltd v Hoover Ltd (No. 2)",
+          "url": "https://cms.law/en/gbr/legal-updates/dyson-appliances-limited-v-hoover-limited-no.-2",
+          "art": "Recht"
+        },
+        {
+          "titel": "RPX: Dyson-Klageschrift mit Marktanteilen 1995/1996",
+          "url": "https://insight.rpxcorp.com/litigation_documents/3916449",
+          "art": "Gericht"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Marktanteile stammen aus Dysons eigener Klageschrift.",
+      "neu_pruefen": "Marktanteile stammen aus Dysons eigener Klageschrift."
+    },
+    {
+      "id": "haarstyler-luft",
+      "name": "Haarstyler",
+      "warum_wichtig": "Zweites Dyson-Beispiel: dieselbe Firma dreht ein ganz anderes Alltagsgerät um – Luft statt heißer Platte.",
+      "gral": {
+        "produkt": "Dyson Airwrap",
+        "hersteller": "Dyson",
+        "jahr": 2018,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Mehrere Generationen erhältlich; aktuellen Preis beim Hersteller prüfen.",
+        "erhaeltlich": true,
+        "warum": "Nutzt den Coandă-Effekt: Ein schneller Luftstrom legt sich an eine gewölbte Fläche an und zieht die Haare von selbst um den Aufsatz.",
+        "einzigartig": {
+          "was_nur_er_kann": "Locken und Wellen ohne extrem heiße Metallfläche; die Haare wickeln sich fast von allein.",
+          "gegenueber": "Lockenstäbe und Glätteisen mit über 200 °C heißen Platten.",
+          "beleg": "Start am 10.10.2018; laut Huffington Post eine Warteliste von über 100.000 Menschen nach dem Ausverkauf."
+        },
+        "links": [
+          {
+            "shop": "Dyson Deutschland",
+            "url": "https://www.dyson.de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Haare werden um einen sehr heißen Stab gewickelt und durch Hitze geformt.",
+        "neuer_ansatz": "Luftströmung übernimmt das Wickeln, Hitze wird begrenzt.",
+        "ausschlaggebendes_argument": "Weniger Hitzeschaden bei gleichem Ergebnis – und ein Gerät statt mehrerer.",
+        "was_daraus_wurde": "Erfolg, inzwischen viel kopiert.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Dyson Airwrap (aktuelle Generation) bleibt das Original; Shark FlexStyle ist die bekannteste günstigere Nachahmung.",
+        "erbe_kauf": {
+          "produkt": "Dyson Airwrap",
+          "preis_ca_eur": null,
+          "empfehlung": "Nur wer täglich stylt; sonst günstigere Alternative."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Shark FlexStyle",
+          "hersteller": "Shark",
+          "preis_ca_eur": null,
+          "warum": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch.",
+          "wofuer": "Ähnliches Prinzip, deutlich günstiger; Wicklung nach Nutzerberichten weniger automatisch."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Dyson Newsroom: New Dyson Airwrap styler",
+          "url": "https://www.dyson.com/newsroom/news/product/new-dyson-airwrap-multistyler",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "HuffPost UK: Dyson Airwrap had a waitlist of more than 100,000 people",
+          "url": "https://huffingtonpost.co.uk/entry/dyson-airwrap-price_l_5d35cfb7e4b0419fd3307670",
+          "art": "Presse"
+        },
+        {
+          "titel": "ITV: Dyson launches £400 hair styler called the Airwrap",
+          "url": "https://www.itv.com/news/2018-10-10/dyson-launches-400-hair-styler-called-the-airwrap",
+          "art": "Presse"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden.",
+      "neu_pruefen": "Vergleiche Airwrap gegen FlexStyle nur aus schwachen Quellen; keine Warentest-Note gefunden."
+    },
+    {
+      "id": "saugroboter",
+      "name": "Saugroboter",
+      "warum_wichtig": "Das Gerät, das „Roboter im Haushalt“ alltäglich machte – und eine ehrliche Lektion, dass der Erfinder nicht immer gewinnt.",
+      "gral": {
+        "produkt": "iRobot Roomba",
+        "hersteller": "iRobot",
+        "jahr": 2002,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Marke besteht weiter (seit 2025 im Besitz des Zulieferers Picea).",
+        "erhaeltlich": true,
+        "warum": "Ein flacher, runder Roboter für rund 200 US-$, der ohne Karte und Programmierung einfach losfährt und durch Stoßen und Ausweichen die Fläche abdeckt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Saugen, während niemand zu Hause ist – zum Preis eines normalen Staubsaugers.",
+          "gegenueber": "Teure Forschungsroboter und Robotersauger für Tausende Euro.",
+          "beleg": "Marktstart 18.09.2002 für 199,95 US-$; laut iRobot über 40 Mio. verkaufte Roboter."
+        },
+        "links": [
+          {
+            "shop": "iRobot Deutschland",
+            "url": "https://www.irobot.de/"
+          },
+          {
+            "shop": "Roborock Deutschland (heutiger Erbe)",
+            "url": "https://de.roborock.com/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Roboter sind teuer, kompliziert und für Fabriken gedacht.",
+        "neuer_ansatz": "Radikal billiger, „dummer“ Roboter: einfache Sensoren statt teurer Kartierung, dafür bezahlbar.",
+        "ausschlaggebendes_argument": "Der Preis – der Roboter musste günstig sein, sonst hätte es ihn nicht gegeben (so das Entwicklerteam).",
+        "was_daraus_wurde": "Kategorie geschaffen, aber Firma verloren: Nach der geplatzten Amazon-Übernahme und Billigkonkurrenz meldete iRobot im Dezember 2025 Chapter-11-Insolvenz an; der chinesische Fertiger Picea übernahm 100 %.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Chinesische Hersteller wie Roborock und Dreame führen heute mit Laser-Kartierung, Wischstationen und sogar Greifarm (Roborock Saros Z70 – laut Tests noch eher Spielerei).",
+        "erbe_kauf": {
+          "produkt": "Roborock (Saros-Reihe)",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja für große Wohnungen; vorher test.de-Saugroboter-Datenbank prüfen. Den Z70 mit Arm (UK 1.799 £) eher nicht – RTINGS hält den Saros 10R für den besseren Sauger."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Dreame / Ecovacs Saug-Wisch-Roboter",
+          "hersteller": "Dreame / Ecovacs",
+          "preis_ca_eur": null,
+          "warum": "Starke Mitbewerber mit Wischstation.",
+          "wofuer": "Starke Mitbewerber mit Wischstation."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "iRobot Pressemitteilung 18.09.2002: Roomba Intelligent FloorVac",
+          "url": "https://media.irobot.com/2002-09-18-iRobot-Introduces-Roomba-Intelligent-FloorVac-The-First-Automatic-Floor-Cleaner-In-The-U-S",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "IEEE Spectrum: How Roomba Got Its Vacuum",
+          "url": "https://spectrum.ieee.org/irobot-roomba-history",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Axios: iRobot bankruptcy – Roomba maker sold to Chinese company",
+          "url": "https://www.axios.com/local/boston/2025/12/15/irobot-roomba-bankruptcy-chapter-11-picea-chinese-manufacturer-bedford-massachusetts",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "The Register: Roomba maker iRobot gets cleaned out in Chapter 11",
+          "url": "https://www.theregister.com/2025/12/15/irobot_chapter_11/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "RTINGS: Roborock Saros Z70",
+          "url": "https://rtings.com/robot-vacuum/reviews/roborock/saros-z70",
+          "art": "Testlabor"
+        },
+        {
+          "titel": "Stiftung Warentest: Saugroboter im Test",
+          "url": "https://www.test.de/saugroboter",
+          "art": "Prüfinstitut"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung.",
+      "neu_pruefen": "Warentest-Noten hinter Bezahlschranke; keine aktuelle Testsieger-Nennung."
+    },
+    {
+      "id": "e-reader",
+      "name": "E-Book-Reader",
+      "warum_wichtig": "Lesen ohne Augenbelastung und ohne Computer – das Umdenken lag nicht im Bildschirm, sondern in der kostenlosen Funkverbindung.",
+      "gral": {
+        "produkt": "Amazon Kindle (1. Generation)",
+        "hersteller": "Amazon",
+        "jahr": 2007,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Original nicht mehr erhältlich; aktuelle Reihe siehe Erbe.",
+        "erhaeltlich": false,
+        "warum": "E-Ink-Papierbildschirm plus „Whispernet“: Bücher kamen per Mobilfunk direkt aufs Gerät, Amazon zahlte die Verbindung – ohne Vertrag, ohne PC.",
+        "einzigartig": {
+          "was_nur_er_kann": "Buch kaufen und 60 Sekunden später lesen, überall, ohne Kabel und ohne Mobilfunkvertrag.",
+          "gegenueber": "Sony Reader und andere E-Reader, die man am Computer befüllen musste.",
+          "beleg": "Start 19.11.2007 für 399 US-$, nach 5,5 Stunden ausverkauft und dann fünf Monate nicht lieferbar; 90.000 Titel zum Start."
+        },
+        "links": [
+          {
+            "shop": "Amazon (Kindle-Suche)",
+            "url": "https://www.amazon.de/s?k=kindle+paperwhite"
+          },
+          {
+            "shop": "Kobo Deutschland",
+            "url": "https://www.kobo.com/de/de"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "E-Reader = Bildschirm, den man per USB am PC befüllt.",
+        "neuer_ansatz": "Der Laden steckt im Gerät; die Funkkosten trägt der Händler und verdient am Buchverkauf.",
+        "ausschlaggebendes_argument": "Kein Computer und keine Monatsgebühr nötig – das Gerät ist so einfach wie ein Buch.",
+        "was_daraus_wurde": "Großer Erfolg; Amazon prägt den Markt bis heute. Kehrseite: Bindung an Amazons Laden und Format.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Amazon hat die Reihe am 01.10.2026 neu aufgestellt (flache Front, dünneres Gehäuse). Kobo ist die offenere Alternative (EPUB, Bibliotheks-Ausleihe).",
+        "erbe_kauf": {
+          "produkt": "Kindle Paperwhite (2026)",
+          "preis_ca_eur": 209.99,
+          "empfehlung": "Ja für Vielleser; ohne Werbung kostet er Aufpreis. Wer offen bleiben will: Kobo."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Kobo Libra Colour",
+          "hersteller": "Kobo/Rakuten",
+          "preis_ca_eur": null,
+          "warum": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht.",
+          "wofuer": "Farb-E-Ink, Blättertasten, EPUB, wasserdicht."
+        },
+        {
+          "produkt": "Kindle Colorsoft (2026)",
+          "hersteller": "Amazon",
+          "preis_ca_eur": 299.99,
+          "warum": "Farbversion; Euro-Preis aus italienischer Quelle.",
+          "wofuer": "Farbversion; Euro-Preis aus italienischer Quelle."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Amazon Pressemitteilung: Introducing Amazon Kindle",
+          "url": "https://press.aboutamazon.com/news-releases/news-release-details/introducing-amazon-kindle/",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "Gizmodo: Amazon Kindle delivers free EV-DO Whispernet service",
+          "url": "https://gizmodo.com/amazon-kindle-delivers-free-ev-do-whispernet-service-324310",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Wikipedia: Amazon Kindle",
+          "url": "https://en.wikipedia.org/wiki/Amazon_Kindle",
+          "art": "Wikipedia"
+        },
+        {
+          "titel": "Amazon: Neue Kindle-, Scribe- und Paperwhite-Reihe",
+          "url": "https://aboutamazon.com/news/devices/new-kindle-color-scribe-paperwhite-entry",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "Stiftung Warentest: E-Book-Reader im Test",
+          "url": "https://www.test.de/e-book-reader",
+          "art": "Prüfinstitut"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen.",
+      "neu_pruefen": "Euro-Preise der Reihe 2026 teils aus Italien/Testit; deutsche Amazon-Seite prüfen."
+    },
+    {
+      "id": "action-kamera",
+      "name": "Action-Kameras",
+      "warum_wichtig": "Filmen aus der Ich-Perspektive – ein Surfer wollte sich selbst filmen und schuf eine ganze Videokultur.",
+      "gral": {
+        "produkt": "GoPro HERO",
+        "hersteller": "GoPro",
+        "jahr": 2004,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Aktuell: HERO13 Black als Sparmodell und neue Mission-1-Reihe.",
+        "erhaeltlich": true,
+        "warum": "Eine kleine, wasserdichte Kamera am Handgelenk (später Helm, Brust, Brett), die das Geschehen aus Sicht des Sportlers zeigt.",
+        "einzigartig": {
+          "was_nur_er_kann": "Man filmt sich selbst mitten in der Bewegung, ohne Kameramann.",
+          "gegenueber": "Camcorder, die jemand anderes halten musste.",
+          "beleg": "Gegründet 2002 von Nick Woodman nach einem Surftrip; erste HERO (35-mm-Film, Handgelenk) im September 2004."
+        },
+        "links": [
+          {
+            "shop": "GoPro Deutschland",
+            "url": "https://gopro.com/de/de/"
+          },
+          {
+            "shop": "DJI Store (Osmo Action)",
+            "url": "https://store.dji.com/de"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Video entsteht von außen durch einen Kameramann.",
+        "neuer_ansatz": "Die Kamera wird am Körper getragen und filmt mit – billig, robust, weitwinklig.",
+        "ausschlaggebendes_argument": "Endlich sieht der Zuschauer, was der Sportler sieht.",
+        "was_daraus_wurde": "Erst Riesenerfolg, heute Niedergang: Umsatz 2025 652 Mio. $ (2024: 801 Mio.), Q3 2026 minus 41 %, 23 % der Stellen gestrichen; am 01.09.2026 Fusion mit Starman Optical für 285 Mio. $ angekündigt (Frist bis 31.03.2027).",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "DJI hat GoPro technisch überholt: Osmo Action 6 mit großem quadratischem 1/1,1-Zoll-Sensor und verstellbarer Blende (Tom's Guide: 5 Sterne).",
+        "erbe_kauf": {
+          "produkt": "DJI Osmo Action 6",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja, derzeit stärkste Action-Kamera in Tests (US 369–379 $); Euro-Preis prüfen."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "GoPro HERO13 Black",
+          "hersteller": "GoPro",
+          "preis_ca_eur": null,
+          "warum": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher.",
+          "wofuer": "Bewährt, großes Zubehör-Ökosystem; Zukunft der Firma unsicher."
+        },
+        {
+          "produkt": "Insta360 Ace Pro 2",
+          "hersteller": "Insta360",
+          "preis_ca_eur": null,
+          "warum": "Starke Low-Light-Leistung.",
+          "wofuer": "Starke Low-Light-Leistung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: GoPro",
+          "url": "https://en.wikipedia.org/wiki/GoPro",
+          "art": "Wikipedia"
+        },
+        {
+          "titel": "IEEE Spectrum: Consumer Electronics Hall of Fame – GoPro Hero",
+          "url": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-gopro-hero",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "TechCrunch: GoPro to be acquired for $285M, will remain a public company",
+          "url": "https://techcrunch.com/2026/09/01/gopro-to-be-acquired-for-285m-will-remain-a-public-company/",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "Bicycle Retailer: GoPro Q3 revenue declines 41 %",
+          "url": "https://bicycleretailer.com/industry-news/2026/11/16/gopro-year-over-year-q3-revenue-declines-41",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "heise: GoPro streicht rund ein Viertel der Stellen",
+          "url": "https://heise.de/-11250285",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Tom's Guide: DJI Osmo Action 6 review",
+          "url": "https://www.tomsguide.com/cameras-photography/gopro-action-cameras/dji-osmo-action-6-review",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Q3-2026-Zahl nur aus einer Fachquelle.",
+      "neu_pruefen": "Q3-2026-Zahl nur aus einer Fachquelle."
+    },
+    {
+      "id": "360-kamera",
+      "name": "360-Grad-Kameras",
+      "warum_wichtig": "Software löst ein Hardwareproblem: Der Haltestab wird einfach aus dem Bild gerechnet.",
+      "gral": {
+        "produkt": "Insta360 ONE X mit „unsichtbarem“ Selfie-Stick",
+        "hersteller": "Insta360",
+        "jahr": 2018,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Aktuelle Modelle X5 (2025) und X6 (2026).",
+        "erhaeltlich": true,
+        "warum": "Zwei Linsen filmen rundum; der Stab liegt genau in der Naht zwischen beiden Bildern und wird beim Zusammensetzen weggerechnet.",
+        "einzigartig": {
+          "was_nur_er_kann": "Aufnahmen, die wie von einer schwebenden Drohne aussehen – ohne Drohne.",
+          "gegenueber": "Normale Action-Kameras mit sichtbarem Stab; Drohnen für Verfolgeraufnahmen.",
+          "beleg": "Zum X5 (Start 22.04.2025, 549,99 $) gehört im Paket ein 114-cm-Unsichtbar-Stab; TechRadar nennt die X5 die beste 360-Kamera."
+        },
+        "links": [
+          {
+            "shop": "Insta360",
+            "url": "https://www.insta360.com/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Kamera filmt in eine Richtung; man entscheidet beim Filmen, wohin.",
+        "neuer_ansatz": "Erst alles rundum filmen, dann am Handy den Bildausschnitt wählen („reframen“); der Stab verschwindet.",
+        "ausschlaggebendes_argument": "Man kann nichts mehr verpassen – und bekommt Drohnen-Optik ohne Drohne.",
+        "was_daraus_wurde": "Erfolg; Insta360 führt die Kategorie, DJI zog mit Osmo 360 nach.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Insta360 X6 (12.08.2026, zwei Sensoren im 1-Zoll-Format, 8K) ist die neueste; TechRadar: beste Bildqualität, aber teuer und App stürzte im Test ab. Die X5 ist die vernünftigere Wahl.",
+        "erbe_kauf": {
+          "produkt": "Insta360 X5",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja – reift, oft im Angebot (US 464,99 $); X6 nur für Bildqualitäts-Fans (US 669,99–699,99 $)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "DJI Osmo 360 / Osmo 360 II",
+          "hersteller": "DJI",
+          "preis_ca_eur": null,
+          "warum": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £.",
+          "wofuer": "Direkter Konkurrent, UK-Start Osmo 360 ab 409,99 £."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "TechRadar: Insta360 X5 review",
+          "url": "https://www.techradar.com/cameras/360-cameras/insta360-x5-review",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Insta360 Blog: X6 Launch",
+          "url": "https://www.insta360.com/blog/insta360-x6-launch.html",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "TechRadar: Insta360 X6 review",
+          "url": "https://techradar.com/cameras/360-cameras/insta360-x6-review",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $.",
+      "neu_pruefen": "Jahr 2018 für den ONE X mit Unsichtbar-Stab aus Vorwissen, nicht eigens belegt; X6-Preis je nach Quelle 669,99 oder 699,99 $."
+    },
+    {
+      "id": "faltdrohne",
+      "name": "Kameradrohnen",
+      "warum_wichtig": "Eine Drohne wird so klein wie ein Brot – erst dadurch nimmt man sie wirklich mit.",
+      "gral": {
+        "produkt": "DJI Mavic Pro",
+        "hersteller": "DJI",
+        "jahr": 2016,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Original abgelöst; aktueller Erbe DJI Mini 5 Pro.",
+        "erhaeltlich": false,
+        "warum": "Arme und Propeller klappen ein; die Drohne passt zusammengefaltet in eine kleine Tasche.",
+        "einzigartig": {
+          "was_nur_er_kann": "Profi-Luftaufnahmen aus dem Rucksack statt aus dem Koffer.",
+          "gegenueber": "DJI Phantom und andere starre Drohnen im sperrigen Koffer; GoPro Karma.",
+          "beleg": "Vorgestellt am 27.09.2016; Fortune: zusammengepackt kleiner als ein Brotlaib; Gizmodo: hat das Spiel bei Faltdrohnen verändert."
+        },
+        "links": [
+          {
+            "shop": "DJI Store Deutschland",
+            "url": "https://store.dji.com/de"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Gute Kameradrohne = groß, starr, Koffer.",
+        "neuer_ansatz": "Faltbare Arme machen die Drohne zum Reisegegenstand.",
+        "ausschlaggebendes_argument": "Man hat sie wirklich dabei, wenn der Moment kommt.",
+        "was_daraus_wurde": "Großer Erfolg, DJI dominiert den Weltmarkt. Aber: Seit 22.12.2025 bekommen neue ausländische Drohnenmodelle in den USA keine FCC-Zulassung mehr; in der EU frei erhältlich.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "DJI Mini 5 Pro: 1-Zoll-Sensor mit 50 MP, faltbar, 249,9 g (knapp über der 250-g-Grenze laut T3).",
+        "erbe_kauf": {
+          "produkt": "DJI Mini 5 Pro",
+          "preis_ca_eur": 799,
+          "empfehlung": "Ja für Einsteiger mit Anspruch; Fly More Combo 999 €/1.129 €. EU-Drohnenregeln und Registrierung beachten."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "DJI Mini 4K / Mini 4 Pro",
+          "hersteller": "DJI",
+          "preis_ca_eur": null,
+          "warum": "Günstigere Einstiegsmodelle.",
+          "wofuer": "Günstigere Einstiegsmodelle."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Fortune: DJI foldable drone review",
+          "url": "https://fortune.com/2016/10/11/dji-foldable-drone-review/",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "Gizmodo: The DJI Mavic Pro is so close to terrific",
+          "url": "https://gizmodo.com/the-dji-mavic-pro-is-so-close-to-terrific-1789011075",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "DroneLife: FCC adds foreign-made drones to Covered List",
+          "url": "https://dronelife.com/2025/12/22/fcc-adds-foreign-made-drones-and-components-to-covered-list-citing-national-security-risks/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Notebookcheck: DJI Mini 5 Pro Launch",
+          "url": "https://www.notebookcheck.com/Launch-DJI-Mini-5-Pro-hebt-mit-1-Zoll-Sensor-Hinderniserkennung-und-vielen-Funktionen-ab-fuer-deutlich-unter-1-000-Euro.1115841.0.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "T3: DJI Mini 5 Pro review",
+          "url": "https://www.t3.com/tech/drones/dji-mini-5-pro-review",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten).",
+      "neu_pruefen": "Marktdominanz von DJI nur allgemein belegt (US-Anteil > 50 % laut Berichten)."
+    },
+    {
+      "id": "multikocher",
+      "name": "Multikocher",
+      "warum_wichtig": "Der Schnellkochtopf, vor dem viele Angst hatten, wurde durch Elektronik und Sicherheitsautomatik zum Kultgerät.",
+      "gral": {
+        "produkt": "Instant Pot",
+        "hersteller": "Instant Brands",
+        "jahr": 2010,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Weiter erhältlich; aktuelle Modelle beim Hersteller.",
+        "erhaeltlich": true,
+        "warum": "Elektrischer Schnellkochtopf mit Programmen und Sicherungen – kombiniert Dampfdruck, Anbraten, Dampfgaren und Schongaren.",
+        "einzigartig": {
+          "was_nur_er_kann": "Schnellkochen auf Knopfdruck ohne Zischen und Angst vor dem Deckel.",
+          "gegenueber": "Herd-Schnellkochtöpfe und einfache Slow-Cooker.",
+          "beleg": "Erfunden von Robert Wang (2009), Start 2010; am Prime Day 2016 rund 215.000 Stück verkauft – ganz ohne TV-Werbung, getragen von Facebook-Gruppen."
+        },
+        "links": [
+          {
+            "shop": "Instant Pot",
+            "url": "https://instantpot.com/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Schnellkochtopf = gefährlich wirkendes Herdgerät für Kenner.",
+        "neuer_ansatz": "Digitale Steuerung und Sicherheitsautomatik; Vermarktung über Amazon-Bewertungen und Nutzergemeinschaft.",
+        "ausschlaggebendes_argument": "Sicher, ein Topf für vieles – und Fans verbreiteten ihn selbst.",
+        "was_daraus_wurde": "Hype, dann Absturz: Instant Brands meldete im Juni 2023 Chapter-11-Insolvenz an (sieben Quartale Umsatzrückgang). Die Marke lebt weiter, die Heißluftfritteuse hatte ihr die Show gestohlen.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Kombigeräte (Druck + Heißluft) wie Ninja Foodi setzen die Idee fort; das Original ist weiterhin solide.",
+        "erbe_kauf": {
+          "produkt": "Instant Pot Duo",
+          "preis_ca_eur": null,
+          "empfehlung": "Gut für Eintöpfe und Hülsenfrüchte; wer nur ein Gerät will, eher Kombi mit Heißluft."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Ninja Foodi Multikocher",
+          "hersteller": "SharkNinja",
+          "preis_ca_eur": null,
+          "warum": "Druckkochen plus Heißluft-Deckel.",
+          "wofuer": "Druckkochen plus Heißluft-Deckel."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "NPR: Not just a crock – the viral word-of-mouth success of Instant Pot",
+          "url": "https://www.npr.org/sections/thesalt/2017/01/18/509675621/not-just-a-crock-the-viral-word-of-mouth-success-of-instant-pot",
+          "art": "Presse"
+        },
+        {
+          "titel": "CNBC: How Instant Pot became a kitchen appliance with a cult following",
+          "url": "https://www.cnbc.com/2018/11/26/how-instant-pot-became-a-kitchen-appliance-with-a-cult-following.html",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "NPR: Instant Pot maker seeks bankruptcy protection",
+          "url": "https://www.npr.org/2023/06/14/1182073933/instant-pot-maker-seeks-bankruptcy-protection-as-sales-go-cold",
+          "art": "Presse"
+        },
+        {
+          "titel": "Engadget: Instant Pot parent company files for bankruptcy",
+          "url": "https://www.engadget.com/instant-pot-parent-company-files-for-bankruptcy-163652674.html",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Aktuelle Euro-Preise nicht recherchiert.",
+      "neu_pruefen": "Aktuelle Euro-Preise nicht recherchiert."
+    },
+    {
+      "id": "heissluftfritteuse",
+      "name": "Heißluftfritteusen",
+      "warum_wichtig": "Pommes ohne Fettbad: ein Küchengerät, das in wenigen Jahren in fast jede Küche kam.",
+      "gral": {
+        "produkt": "Philips Airfryer",
+        "hersteller": "Philips (Erfinder Fred van der Weij)",
+        "jahr": 2010,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Philips-Hausgeräte gehören seit 2021 einem neuen Eigentümer (Versuni); Airfryer weiter erhältlich.",
+        "erhaeltlich": true,
+        "warum": "Sehr schnelle heiße Luft wirbelt dicht um das Essen (bei Philips über einen seesternförmigen Boden) und macht es knusprig – mit wenig oder ohne Öl.",
+        "einzigartig": {
+          "was_nur_er_kann": "Knusprige Pommes mit einem Löffel Öl statt Liter Frittierfett.",
+          "gegenueber": "Fettfritteusen und Backofen.",
+          "beleg": "Van der Weij entwickelte die Idee ab etwa 2005/2006 und verkaufte das Patent an Philips; Vorstellung auf der IFA Berlin 2010."
+        },
+        "links": [
+          {
+            "shop": "Philips Deutschland",
+            "url": "https://www.philips.de/"
+          },
+          {
+            "shop": "Stiftung Warentest: Heißluftfritteusen",
+            "url": "https://www.test.de/Heissluftfritteusen-im-Test-5115675-0/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Frittieren = Essen in heißem Öl versenken.",
+        "neuer_ansatz": "Hitze kommt über schnell bewegte Luft und Nähe zur Heizung statt über Fett.",
+        "ausschlaggebendes_argument": "Gesünder, kein Fettgeruch, kein Altöl – bei fast gleichem Biss.",
+        "was_daraus_wurde": "Riesiger Erfolg, heute Massenware. Stiftung Warentest 2026: nur 18 von 42 Geräten gut, gute gibt es aber schon unter 100 €.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Laut Bericht über den Warentest 2026 ist die Philips 5000 Series Steam (NA547/07) das beste Modell mit einem Garraum; Cosori wird ebenfalls als Sieger genannt.",
+        "erbe_kauf": {
+          "produkt": "Philips Airfryer 5000 Series Steam NA547/07",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja; vorher Testtabelle auf test.de ansehen, Preis schwankt."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Cosori Turbo-Reihe",
+          "hersteller": "Cosori",
+          "preis_ca_eur": null,
+          "warum": "Bei Warentest und home&smart weit vorn.",
+          "wofuer": "Bei Warentest und home&smart weit vorn."
+        },
+        {
+          "produkt": "Ninja Doppelkorb (Dual Zone)",
+          "hersteller": "SharkNinja",
+          "preis_ca_eur": null,
+          "warum": "Zwei Körbe für zwei Gerichte gleichzeitig.",
+          "wofuer": "Zwei Körbe für zwei Gerichte gleichzeitig."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wikipedia: Fred van der Weij",
+          "url": "https://en.wikipedia.org/wiki/Fred_van_der_Weij",
+          "art": "Wikipedia"
+        },
+        {
+          "titel": "History Cooperative: Who invented the air fryer?",
+          "url": "https://historycooperative.org/who-invented-the-air-fryer/",
+          "art": "Sachartikel"
+        },
+        {
+          "titel": "Stiftung Warentest: Airfryer werden immer besser",
+          "url": "https://www.test.de/news/Heissluftfritteusen-Test-der-Stiftung-Warentest-Airfryer-werden-immer-besser-6335940-0/",
+          "art": "Prüfinstitut"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle.",
+      "neu_pruefen": "Erfindungsjahr je nach Quelle 2005 oder 2006; Testsieger-Nennung teils aus Sekundärquelle."
+    },
+    {
+      "id": "kuechenmaschine-gefuehrt",
+      "name": "Küchenmaschinen mit Kochfunktion",
+      "warum_wichtig": "Kochen wird zur Schritt-für-Schritt-Anleitung auf dem Bildschirm – das Gerät führt, man folgt.",
+      "gral": {
+        "produkt": "Vorwerk Thermomix (ab TM5 mit Guided Cooking)",
+        "hersteller": "Vorwerk",
+        "jahr": 2014,
+        "preis_ca_eur": 1549,
+        "preis_hinweis": "TM7 seit April 2025 für 1.549 € (UVP), Rezeptportal Cookidoo im Abo (ca. 60 €/Jahr).",
+        "erhaeltlich": true,
+        "warum": "Wiegt, rührt, erhitzt in einem Topf; seit dem TM5 (2014) führt das Display durch jeden Schritt und stellt Zeit, Temperatur und Stufe selbst ein.",
+        "einzigartig": {
+          "was_nur_er_kann": "Auch wer nie kocht, bekommt ein gelungenes Rezept hin, weil die Maschine den Ablauf vorgibt.",
+          "gegenueber": "Klassische Küchenmaschinen und Mixer ohne Heizung und ohne Rezeptführung.",
+          "beleg": "TM5 2014: Guided Cooking als Neuheit, zuerst über Rezeptchips; TM7 (14.02.2025 vorgestellt) mit 10-Zoll-Multitouch-Display."
+        },
+        "links": [
+          {
+            "shop": "Vorwerk Deutschland",
+            "url": "https://www.vorwerk.com/de/de"
+          },
+          {
+            "shop": "Lidl (Monsieur Cuisine)",
+            "url": "https://www.lidl.de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Rezept lesen, Zutaten abwiegen, am Herd stehen und aufpassen.",
+        "neuer_ansatz": "Die Maschine kennt das Rezept und regelt Hitze, Zeit und Drehzahl selbst; Verkauf über Vorführungen bei Kunden zu Hause.",
+        "ausschlaggebendes_argument": "Gelingsicherheit – Kochen ohne Kochwissen.",
+        "was_daraus_wurde": "Großer Erfolg mit Kult-Status, aber teuer und an ein Abo gebunden.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "TM7 ist die Spitze (netzwelt: Note 1,2); Lidls Monsieur Cuisine Smart macht für ein Drittel des Preises vieles ähnlich (Note 2,2), erreicht aber nur 130 °C.",
+        "erbe_kauf": {
+          "produkt": "Monsieur Cuisine Smart",
+          "preis_ca_eur": 499,
+          "empfehlung": "Zum Ausprobieren die günstige Lidl-Variante (im Angebot oft 379 €); TM7 nur bei täglichem Gebrauch."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Vorwerk Thermomix TM7",
+          "hersteller": "Vorwerk",
+          "preis_ca_eur": 1549,
+          "warum": "Bestes Gesamtpaket, größtes Rezeptangebot.",
+          "wofuer": "Bestes Gesamtpaket, größtes Rezeptangebot."
+        },
+        {
+          "produkt": "Bosch Cookit",
+          "hersteller": "Bosch",
+          "preis_ca_eur": null,
+          "warum": "Bei Stiftung Warentest mit im Vergleich.",
+          "wofuer": "Bei Stiftung Warentest mit im Vergleich."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Vorwerk Presse: Der neue Thermomix TM7",
+          "url": "https://www.vorwerk.com/de/de/c/home/allgemein/presse/pressemitteilungen-thermomix/der-neue-thermomix-tm7",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "mobiflip: Thermomix TM7 ist offiziell – kostet 1.549 Euro",
+          "url": "https://www.mobiflip.de/shortnews/vorwerk-thermomix-tm7/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "netzwelt: Cook-Key für den Thermomix TM5",
+          "url": "https://www.netzwelt.de/thermomix-tm5/171865-cook-key-solltet-thermomix-tm5-upgraden.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "netzwelt: 5 smarte Küchenmaschinen im Vergleich",
+          "url": "https://www.netzwelt.de/vergleich/5-smarte-kuechenmaschinen-test-thermomix-alternativen-vergleich.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Stiftung Warentest: Küchenmaschinen mit Kochfunktion",
+          "url": "https://www.test.de/Kuechenmaschinen-mit-Kochfunktion-Drei-schlagen-Thermomix-4946388-0/",
+          "art": "Prüfinstitut"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt.",
+      "neu_pruefen": "Warentest-Noten nicht frei sichtbar; Noten 1,2/2,2 von netzwelt."
+    },
+    {
+      "id": "kaffeekapsel",
+      "name": "Kaffeemaschinen",
+      "warum_wichtig": "Ein Espresso wie im Café, ohne Barista-Können – und ein Geschäftsmodell, bei dem die Kapsel das Produkt ist.",
+      "gral": {
+        "produkt": "Nespresso",
+        "hersteller": "Nestlé",
+        "jahr": 1986,
+        "preis_ca_eur": null,
+        "preis_hinweis": "System weiter erhältlich (Original und Vertuo).",
+        "erhaeltlich": true,
+        "warum": "Portionierter, luftdicht verschlossener Kaffee in einer Kapsel; die Maschine braucht nur Wasser und Knopfdruck.",
+        "einzigartig": {
+          "was_nur_er_kann": "Immer gleicher Espresso ohne Mahlen, Tampen, Reinigen.",
+          "gegenueber": "Siebträger, Filterkaffee, Pulverkaffee.",
+          "beleg": "Idee von Eric Favre nach einem Besuch in einer römischen Bar 1975, Markt 1986; Nespresso-Umsatz 2025 rund 7 Mrd. €, organisches Plus 6,0 %."
+        },
+        "links": [
+          {
+            "shop": "Nespresso Deutschland",
+            "url": "https://www.nespresso.com/de/de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Gute Espresso braucht Können und teure Maschinen.",
+        "neuer_ansatz": "Das Können steckt in der vorbereiteten Kapsel; verkauft wird über einen Club und eigene Boutiquen.",
+        "ausschlaggebendes_argument": "Barista-Qualität für jeden – auf Knopfdruck.",
+        "was_daraus_wurde": "Großer Erfolg. Nach Patentablauf (etwa 2012) kamen viele kompatible Kapseln; Nestlé schuf mit Vertuo (Strichcode auf der Kapsel, Rotation statt Druck) wieder ein eigenes System. In Europa steht der Marktanteil unter Druck.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Für Genießer ist das Erbe heute eher der Kaffeevollautomat; Nespresso Original mit kompatiblen Kapseln bleibt die günstigste Kapsel-Variante.",
+        "erbe_kauf": {
+          "produkt": "Nespresso Original-Maschine + kompatible Kapseln",
+          "preis_ca_eur": null,
+          "empfehlung": "Nur für Bequemlichkeit; Vertuo bindet an Nestlé-Kapseln. Umwelt: Kapselmüll bedenken."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Kaffeevollautomat",
+          "hersteller": "diverse",
+          "preis_ca_eur": null,
+          "warum": "Frische Bohnen, pro Tasse günstiger.",
+          "wofuer": "Frische Bohnen, pro Tasse günstiger."
+        },
+        {
+          "produkt": "Siebträger-Einsteiger",
+          "hersteller": "diverse",
+          "preis_ca_eur": null,
+          "warum": "Für Leute, die das Handwerk lernen wollen.",
+          "wofuer": "Für Leute, die das Handwerk lernen wollen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "WIPO Magazine: The story behind the coffee capsule",
+          "url": "https://www.wipo.int/en/web/wipo-magazine/articles/anyone-for-coffee-the-story-behind-the-coffee-capsule-37455",
+          "art": "Behörde"
+        },
+        {
+          "titel": "House of Switzerland: Éric Favre – the Swiss inventor who put coffee into capsules",
+          "url": "https://houseofswitzerland.org/swissstories/economics/eric-favre-swiss-inventor-who-put-coffee-capsules",
+          "art": "Sachartikel"
+        },
+        {
+          "titel": "Ara: An engineer obsessed with espresso",
+          "url": "https://en.ara.cat/misc/an-engineer-obsessed-with-espresso-the-story-behind-coffee-capsules_1_5312529.html",
+          "art": "Presse"
+        },
+        {
+          "titel": "Wikipedia: Nespresso",
+          "url": "https://en.wikipedia.org/wiki/Nespresso",
+          "art": "Wikipedia"
+        },
+        {
+          "titel": "Nestlé Full-year results 2025 (via finanzen.net)",
+          "url": "https://www.finanzen.net/nachricht/aktien/press-release-nestle-full-year-results-2025-and-5-15502182",
+          "art": "Hersteller"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de).",
+      "neu_pruefen": "Patentablauf 2012 nur aus einer Quelle; Umsatz in Euro aus Sekundärquelle (drweb.de)."
+    },
+    {
+      "id": "lernendes-thermostat",
+      "name": "Heizungs-Thermostate",
+      "warum_wichtig": "Ein langweiliges Wandgerät wurde zum Designobjekt, das sich die Gewohnheiten merkt – Startpunkt des Smart Home.",
+      "gral": {
+        "produkt": "Nest Learning Thermostat",
+        "hersteller": "Nest Labs (seit 2014 Google)",
+        "jahr": 2011,
+        "preis_ca_eur": null,
+        "preis_hinweis": "In Europa keine neuen Nest-Thermostate mehr (Google, April 2025); 4. Generation nur USA/Kanada.",
+        "erhaeltlich": false,
+        "warum": "Ein runder Drehring wie früher, aber das Gerät lernt aus den Einstellungen, wann man es wie warm will, und erkennt Abwesenheit.",
+        "einzigartig": {
+          "was_nur_er_kann": "Keine Programmierung nötig – man dreht einfach, das Thermostat erstellt den Plan selbst.",
+          "gegenueber": "Programmierbare Thermostate mit komplizierten Tastenmenüs, die kaum jemand einstellte.",
+          "beleg": "Gegründet von Ex-Apple-Leuten Tony Fadell und Matt Rogers; Google kaufte Nest im Januar 2014 für 3,2 Mrd. US-$."
+        },
+        "links": [
+          {
+            "shop": "tado Deutschland (Erbe in Europa)",
+            "url": "https://www.tado.com/de-de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Thermostat programmieren = Handbuch und Tastenfummelei.",
+        "neuer_ansatz": "Selbstlernend, schön, per App erreichbar.",
+        "ausschlaggebendes_argument": "Es spart Energie, ohne dass man etwas einstellen muss.",
+        "was_daraus_wurde": "Erfolg in Nordamerika und Auslöser des Smart-Home-Booms. In Europa ehrlicherweise beendet: Google bringt wegen der anderen Heizsysteme keine neuen Modelle mehr.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "In Deutschland ist tado X die naheliegende Wahl (Matter/Thread, Heizkörper-Thermostate); einige Komfortfunktionen nur im Abo. Bei Stiftung Warentest (2023) lag Homematic IP vorn.",
+        "erbe_kauf": {
+          "produkt": "tado X Starter Kit",
+          "preis_ca_eur": 159.99,
+          "empfehlung": "Ja; UVP 159,99 €, im Handel oft 79–150 €. Wer kein Abo will: Homematic IP oder AVM Fritz!DECT."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Homematic IP Evo",
+          "hersteller": "eQ-3",
+          "preis_ca_eur": null,
+          "warum": "Warentest-Sieger 2023 (Note 1,7 laut Bericht).",
+          "wofuer": "Warentest-Sieger 2023 (Note 1,7 laut Bericht)."
+        },
+        {
+          "produkt": "AVM Fritz!DECT 302",
+          "hersteller": "AVM",
+          "preis_ca_eur": null,
+          "warum": "Ideal mit Fritzbox, kein Abo.",
+          "wofuer": "Ideal mit Fritzbox, kein Abo."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "TechCrunch: Google is buying Nest for $3.2B in cash",
+          "url": "https://techcrunch.com/2014/01/13/google-just-bought-connected-device-company-nest-for-3-2b-in-cash/amp",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Engadget: Google won't bring new Nest Thermostats to Europe",
+          "url": "https://www.engadget.com/home/smart-home/google-wont-bring-new-nest-thermostats-to-europe-181136806.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "9to5Google: Nest thermostats Europe",
+          "url": "https://9to5google.com/2025/04/25/nest-thermostats-europe/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "nextpit: tado X im Test",
+          "url": "https://www.nextpit.de/tests/tado-x-test",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Stiftung Warentest: Smarte Heizkörperthermostate",
+          "url": "https://www.test.de/thema/heizkoerperthermostate/",
+          "art": "Prüfinstitut"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden.",
+      "neu_pruefen": "tado-Preise stark schwankend; Warentest-Note für tado X nicht gefunden."
+    },
+    {
+      "id": "smart-ring",
+      "name": "Gesundheits-Tracker",
+      "warum_wichtig": "Gesundheitsmessung, die man vergisst, weil sie als Ring am Finger sitzt – besonders für Schlaf.",
+      "gral": {
+        "produkt": "Oura Ring",
+        "hersteller": "Ōura (Finnland)",
+        "jahr": 2015,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Ring 5 seit Juni 2026, US-Preis ab 399 $ plus Abo 5,99 $/Monat; Euro-Preis beim Hersteller prüfen.",
+        "erhaeltlich": true,
+        "warum": "Sensoren für Puls, Herzfrequenz-Variabilität, Temperatur und Schlaf stecken in einem Ring statt in einer Uhr.",
+        "einzigartig": {
+          "was_nur_er_kann": "Misst nachts unauffällig und bequem, ohne Bildschirm, der ablenkt.",
+          "gegenueber": "Fitnessarmbänder und Smartwatches, die beim Schlafen stören und täglich geladen werden.",
+          "beleg": "Rund 5,5 Mio. verkaufte Ringe, Bewertung rund 11 Mrd. US-$ (Okt. 2025), Umsatz 2025 über 1 Mrd. $; im Oktober 2025 setzte Oura vor der US-Handelskommission ein Importverbot gegen Ultrahuman durch."
+        },
+        "links": [
+          {
+            "shop": "Oura",
+            "url": "https://ouraring.com/de"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Tracker = Uhr oder Armband mit Bildschirm.",
+        "neuer_ansatz": "Weg mit dem Bildschirm, rein in einen Ring; die Auswertung kommt in der App.",
+        "ausschlaggebendes_argument": "Man trägt ihn wirklich rund um die Uhr – auch im Bett.",
+        "was_daraus_wurde": "Großer Erfolg, Marktführer; Kehrseite: dauerhaftes Abo.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Oura Ring 5 (28.05.2026): rund 40 % kleiner als Ring 4, aber 50 $ teurer. Samsung Galaxy Ring kostet ebenfalls ab 399 $, ohne Abo.",
+        "erbe_kauf": {
+          "produkt": "Oura Ring 5",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja für Schlaf-Interessierte; vorher Abo-Kosten einrechnen. Ohne Abo: Samsung Galaxy Ring (vor allem mit Samsung-Handy)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Samsung Galaxy Ring",
+          "hersteller": "Samsung",
+          "preis_ca_eur": null,
+          "warum": "Kein Abo; am besten mit Samsung-Handys.",
+          "wofuer": "Kein Abo; am besten mit Samsung-Handys."
+        },
+        {
+          "produkt": "RingConn Gen 2",
+          "hersteller": "RingConn",
+          "preis_ca_eur": null,
+          "warum": "Günstiger, inzwischen mit Oura-Lizenz.",
+          "wofuer": "Günstiger, inzwischen mit Oura-Lizenz."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "TechCrunch: Oura raises $900M from Fidelity",
+          "url": "https://techcrunch.com/2025/10/14/smart-ring-maker-oura-raises-900m-from-fidelity",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "Fortune: Oura ring $11 billion valuation",
+          "url": "https://fortune.com/2025/09/23/oura-ring-11-billion-valuation-series-e-finland-875-million-raise-unicorn/",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "Oura Blog: ITC-Verfahren",
+          "url": "https://ouraring.com/blog/de/oura-itc-case",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "TechCrunch: Oura unveils its Ring 5 starting at $399",
+          "url": "https://techcrunch.com/2026/05/28/oura-unveils-its-ring-5-with-a-thinner-lighter-design-starting-at-399/",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden.",
+      "neu_pruefen": "Gründungs-/Erstproduktjahr 2015 aus Vorwissen; Euro-Preise nicht gefunden."
+    },
+    {
+      "id": "uhr-als-notruf",
+      "name": "Smartwatches",
+      "warum_wichtig": "Die Uhr wird vom Benachrichtigungs-Spielzeug zum Lebensretter – sie ruft selbst Hilfe, wenn man es nicht mehr kann.",
+      "gral": {
+        "produkt": "Apple Watch Series 4 mit Sturzerkennung",
+        "hersteller": "Apple",
+        "jahr": 2018,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Funktion in allen aktuellen Apple Watches; Euro-Preise beim Hersteller.",
+        "erhaeltlich": true,
+        "warum": "Bewegungssensoren erkennen einen harten Sturz; reagiert man rund eine Minute nicht, wählt die Uhr den Notruf und sendet den Standort.",
+        "einzigartig": {
+          "was_nur_er_kann": "Hilfe für Menschen, die nach einem Sturz bewusstlos oder bewegungsunfähig sind – ohne Notrufknopf um den Hals.",
+          "gegenueber": "Hausnotruf-Knöpfe und normale Fitnessuhren.",
+          "beleg": "Seit Series 4 (2018), ab 65 Jahren standardmäßig an; zahlreiche dokumentierte Fälle, in denen die Uhr Rettung rief. Seit September 2025 FDA-Freigabe für Bluthochdruck-Hinweise (Series 9 und neuer)."
+        },
+        "links": [
+          {
+            "shop": "Apple Deutschland",
+            "url": "https://www.apple.com/de/watch/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Notruf braucht einen bewussten Knopfdruck oder ein spezielles Seniorengerät.",
+        "neuer_ansatz": "Ein ohnehin getragenes Lifestyle-Gerät erkennt den Notfall selbst.",
+        "ausschlaggebendes_argument": "Schutz, ohne stigmatisierendes „Seniorengerät“ zu tragen.",
+        "was_daraus_wurde": "Erfolg; Sturzerkennung ist inzwischen bei vielen Uhren Standard. Die Fallberichte sind Einzelfälle, keine Studie.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Aktuelle Apple Watch (Series 11/Ultra 3) mit Sturz- und Unfallerkennung und Bluthochdruck-Hinweisen; braucht ein iPhone.",
+        "erbe_kauf": {
+          "produkt": "Apple Watch Series 11",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja für Eltern/Großeltern mit iPhone; für Android: Galaxy Watch oder Pixel Watch mit Sturzerkennung."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Samsung Galaxy Watch",
+          "hersteller": "Samsung",
+          "preis_ca_eur": null,
+          "warum": "Sturzerkennung auch für Android.",
+          "wofuer": "Sturzerkennung auch für Android."
+        },
+        {
+          "produkt": "Google Pixel Watch",
+          "hersteller": "Google",
+          "preis_ca_eur": null,
+          "warum": "Sturzerkennung, Android.",
+          "wofuer": "Sturzerkennung, Android."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "9to5Mac: Apple Watch fall detection Series 4",
+          "url": "https://9to5mac.com/2018/10/25/apple-watch-fall-detection-series-4/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "9to5Mac: Apple Watch fall detection saves life",
+          "url": "https://9to5mac.com/2019/02/03/apple-watch-fall-detection-saves-life/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "9to5Mac: Hypertension alerts receive FDA clearance",
+          "url": "https://9to5mac.com/2025/09/11/apple-watch-hypertension-alerts-feature-receives-fda-clearance/",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Lebensrettungs-Fälle anekdotisch.",
+      "neu_pruefen": "Lebensrettungs-Fälle anekdotisch."
+    },
+    {
+      "id": "schluesselfinder-netz",
+      "name": "Ortungs-Anhänger",
+      "warum_wichtig": "Ein winziger Anhänger ohne GPS und ohne SIM wird über die Handys fremder Menschen gefunden – das Netz ist das Produkt.",
+      "gral": {
+        "produkt": "Apple AirTag mit „Wo ist?“-Netz",
+        "hersteller": "Apple",
+        "jahr": 2021,
+        "preis_ca_eur": 35,
+        "preis_hinweis": "2. Generation seit Januar 2026 (US 29 $, 4er 99 $); Euro-Preis ca. 35 € nicht eigens geprüft.",
+        "erhaeltlich": true,
+        "warum": "Der Anhänger funkt nur per Bluetooth; jedes Apple-Gerät in der Nähe meldet seinen Standort verschlüsselt und anonym an den Besitzer.",
+        "einzigartig": {
+          "was_nur_er_kann": "Findet Koffer, Schlüssel oder Fahrrad weltweit, ohne Abo und mit einem Jahr Batterielaufzeit.",
+          "gegenueber": "Tile und andere Tracker, die nur über die eigene kleine Nutzerbasis gefunden wurden.",
+          "beleg": "Offline-Suche seit 2019; Apple spricht von über einer Milliarde Geräte im Netz (Forscher der TU Darmstadt: hunderte Millionen). AirTag 2: Präzisionssuche bis zu 50 % weiter."
+        },
+        "links": [
+          {
+            "shop": "Apple Deutschland",
+            "url": "https://www.apple.com/de/airtag/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ortung braucht GPS plus Mobilfunk und Abo, oder ein eigenes kleines Nutzernetz.",
+        "neuer_ansatz": "Hunderte Millionen vorhandene iPhones werden zum anonymen Suchnetz – mit Verschlüsselung, die selbst Apple nicht entschlüsseln kann.",
+        "ausschlaggebendes_argument": "Die Reichweite kommt gratis mit: Fast überall ist ein iPhone in der Nähe.",
+        "was_daraus_wurde": "Großer Erfolg; Google baute mit „Find Hub“ ein Gegenstück für Android. Kehrseite: Missbrauch zum Stalking, daher gibt es inzwischen Warnungen vor fremden Trackern.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "AirTag 2 für iPhone-Nutzer; für Android Tracker im Google-Netz (z. B. Samsung SmartTag2 oder Chipolo).",
+        "erbe_kauf": {
+          "produkt": "Apple AirTag (2. Gen.)",
+          "preis_ca_eur": 35,
+          "empfehlung": "Ja für Koffer/Schlüssel; Android: Tracker im Google-Netz."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Samsung Galaxy SmartTag2",
+          "hersteller": "Samsung",
+          "preis_ca_eur": null,
+          "warum": "Für Samsung-Handys.",
+          "wofuer": "Für Samsung-Handys."
+        },
+        {
+          "produkt": "Chipolo (Google-Netz)",
+          "hersteller": "Chipolo",
+          "preis_ca_eur": null,
+          "warum": "Für alle Android-Handys.",
+          "wofuer": "Für alle Android-Handys."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Apple Platform Security: Find My",
+          "url": "https://support.apple.com/guide/security/sec6cbc80fd0/web",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "TU Darmstadt (arXiv): Who Can Find My Devices?",
+          "url": "https://arxiv.org/pdf/2103.02282v1.pdf",
+          "art": "Forschung"
+        },
+        {
+          "titel": "MacRumors: Apple unveils new AirTag with longer range",
+          "url": "https://www.macrumors.com/2026/01/26/apple-announces-new-airtag/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Tom's Guide: Apple AirTag 2 review",
+          "url": "https://www.tomsguide.com/phones/apple-airtag-2-review",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt.",
+      "neu_pruefen": "Euro-Preis AirTag 2 und Stalking-Warnungen nicht eigens belegt."
+    },
+    {
+      "id": "modularer-laptop",
+      "name": "Laptops",
+      "warum_wichtig": "Ein Laptop, den man aufschraubt und aufrüstet statt wegwirft – Reparierbarkeit als Hauptmerkmal.",
+      "gral": {
+        "produkt": "Framework Laptop 13",
+        "hersteller": "Framework",
+        "jahr": 2021,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Laptop 12 startete bei 549 $; Euro-Preise je nach Ausstattung im Hersteller-Shop.",
+        "erhaeltlich": true,
+        "warum": "Alles ist tauschbar: Anschlüsse als Steckkarten (USB-C, HDMI, USB-A …), Akku, Display, Tastatur – sogar die Hauptplatine passt in alte Gehäuse.",
+        "einzigartig": {
+          "was_nur_er_kann": "Nach Jahren nur die Platine tauschen und einen neuen Laptop im alten Gehäuse haben.",
+          "gegenueber": "Verklebte, verlötete Ultrabooks von Apple, Dell, HP.",
+          "beleg": "Neue AMD-Ryzen-AI-300-Platine (2025) einzeln ab 449 $, passend für ältere Laptop-13-Gehäuse; Teardown des Laptop 12: noch leichter zu reparieren als der 13er."
+        },
+        "links": [
+          {
+            "shop": "Framework",
+            "url": "https://frame.work/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Laptop = geschlossenes Wegwerfgerät, Speicher verlötet.",
+        "neuer_ansatz": "Modulbau wie beim Desktop-PC, mit offenen Anleitungen und Ersatzteilshop.",
+        "ausschlaggebendes_argument": "Länger nutzen, selbst reparieren, nur das Nötige erneuern.",
+        "was_daraus_wurde": "Nischen-Erfolg mit treuer Fangemeinde; Tests bemängeln teils höhere Preise und Abstriche gegenüber Massenlaptops.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Framework bleibt der Maßstab; Laptop 12 (2026 mit Intel Core Series 3) als günstiger 2-in-1.",
+        "erbe_kauf": {
+          "produkt": "Framework Laptop 13 (DIY Edition)",
+          "preis_ca_eur": null,
+          "empfehlung": "Ja für Bastler und Langzeitnutzer; eigenen RAM und SSD einbauen spart Geld."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Lenovo ThinkPad T-Serie",
+          "hersteller": "Lenovo",
+          "preis_ca_eur": null,
+          "warum": "Klassisch gut reparierbar, viele Ersatzteile.",
+          "wofuer": "Klassisch gut reparierbar, viele Ersatzteile."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Framework Blog: Laptop 13 mit AMD Ryzen AI 300",
+          "url": "https://frame.work/blog/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "Notebookcheck: Framework Laptop 12 Teardown",
+          "url": "https://www.notebookcheck.net/Framework-Laptop-12-teardown-Couldn-t-be-easier-to-repair.1039899.0.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Engadget: Framework Laptop 12 (2026 upgrade) review",
+          "url": "https://engadget.com/2271233/framework-laptop-12-2026-upgrade-review",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Tom's Hardware: Framework Laptop 12 review",
+          "url": "https://tomshardware.com/laptops/framework-laptop-12-review-wildcat-lake",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert.",
+      "neu_pruefen": "Startjahr 2021 aus Vorwissen; Euro-Preise nicht recherchiert."
+    },
+    {
+      "id": "reparierbares-handy",
+      "name": "Nachhaltige Smartphones",
+      "warum_wichtig": "Das Handy, dessen Akku und Display man mit einem Schraubenzieher selbst tauscht – und das acht Jahre Updates bekommt.",
+      "gral": {
+        "produkt": "Fairphone 6",
+        "hersteller": "Fairphone",
+        "jahr": 2025,
+        "preis_ca_eur": 519,
+        "preis_hinweis": "UVP 599 €, im Fairphone-Shop zuletzt 519 €; Fairphone 6+ 649 €.",
+        "erhaeltlich": true,
+        "warum": "Komplett modular: 12 Ersatzmodule, nur eine Schraubensorte (Torx T5), kein Kleber; Android-Updates bis 2033.",
+        "einzigartig": {
+          "was_nur_er_kann": "Akku oder Display in Minuten selbst tauschen, ohne Werkstatt und ohne Hitze.",
+          "gegenueber": "Verklebte Smartphones, bei denen ein Akkutausch eine Werkstatt braucht.",
+          "beleg": "iFixit vergab 10 von 10 Punkten für Reparierbarkeit (Juli 2025)."
+        },
+        "links": [
+          {
+            "shop": "Fairphone Shop",
+            "url": "https://shop.fairphone.com/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Smartphone = versiegeltes Gerät, alle zwei, drei Jahre neu.",
+        "neuer_ansatz": "Fairere Rohstoffe plus Module zum Selbsttausch plus lange Updates.",
+        "ausschlaggebendes_argument": "Ein Handy, das man fast ein Jahrzehnt behalten kann.",
+        "was_daraus_wurde": "Nischen-Erfolg und Vorbild für EU-Regeln; Kompromisse bei Kamera und Leistung (Snapdragon 7s Gen 3).",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Fairphone 6 ist das Original; das Fairphone 6+ hat mehr Speicher und neueren Prozessor.",
+        "erbe_kauf": {
+          "produkt": "Fairphone 6",
+          "preis_ca_eur": 519,
+          "empfehlung": "Ja für alle, die lange nutzen wollen und keine Spitzenkamera brauchen."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Fairphone 6 mit /e/OS (Murena)",
+          "hersteller": "Murena",
+          "preis_ca_eur": 649,
+          "warum": "Google-freie Variante.",
+          "wofuer": "Google-freie Variante."
+        },
+        {
+          "produkt": "Samsung Galaxy / Google Pixel",
+          "hersteller": "Samsung / Google",
+          "preis_ca_eur": null,
+          "warum": "Ebenfalls 7 Jahre Updates, aber verklebt.",
+          "wofuer": "Ebenfalls 7 Jahre Updates, aber verklebt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "iFixit: Fairphone 6 Teardown",
+          "url": "https://www.ifixit.com/News/111613/fairphone-6-teardown-proof-phones-dont-have-to-be-disposable",
+          "art": "Testlabor"
+        },
+        {
+          "titel": "heise: Fairphone 6 – iFixit vergibt 10/10",
+          "url": "https://heise.de/-10478361",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Notebookcheck: Fairphone 6 startet für 599 Euro",
+          "url": "https://www.notebookcheck.com/Fairphone-6-startet-mit-8-Jahren-Updates-12-Reparatur-Modulen-und-innovativem-Moments-Modus-fuer-599-Euro.1044176.0.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "TV Movie: Neues Fairphone 6+ – Vorgänger kostet weniger",
+          "url": "https://www.tvmovie.de/technik/neues-fairphone-6-vorgaenger-kostet-130-euro-weniger-160943",
+          "art": "Presse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Shop-Preis kann sich geändert haben.",
+      "neu_pruefen": "Shop-Preis kann sich geändert haben."
+    },
+    {
+      "id": "auto-software-update",
+      "name": "Autos",
+      "warum_wichtig": "Ein Auto, das nach dem Kauf besser wird – Fehler werden über Nacht per Funk behoben statt in der Werkstatt.",
+      "gral": {
+        "produkt": "Tesla Model S mit Over-the-Air-Updates",
+        "hersteller": "Tesla",
+        "jahr": 2012,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Aktuelle Tesla-Preise im Konfigurator.",
+        "erhaeltlich": true,
+        "warum": "Das ganze Auto ist softwaregesteuert; neue Funktionen und Rückruf-Reparaturen kommen per Mobilfunk.",
+        "einzigartig": {
+          "was_nur_er_kann": "Ein Rückruf ohne Werkstattbesuch: Im Januar 2014 drosselte ein Update bei rund 29.000 Model S die Ladeleistung, wenn ein Ladeadapter zu heiß zu werden drohte.",
+          "gegenueber": "Klassische Autohersteller, bei denen jede Änderung einen Werkstatttermin brauchte.",
+          "beleg": "Dezember 2023: Rückruf von rund 2 Mio. Teslas (Autosteer) komplett per Funk-Update erledigt."
+        },
+        "links": [
+          {
+            "shop": "Tesla Deutschland",
+            "url": "https://www.tesla.com/de_de"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Auto ist fertig, wenn es vom Band läuft; Software ändert nur die Werkstatt.",
+        "neuer_ansatz": "Auto als rollendes Smartphone mit laufenden Updates.",
+        "ausschlaggebendes_argument": "Das Auto wird mit der Zeit besser, Rückrufe kosten den Kunden keine Zeit.",
+        "was_daraus_wurde": "Erfolg: Heute machen fast alle Hersteller Updates per Funk. Kehrseite: Funktionen können auch per Update entfernt oder hinter Bezahlschranken gelegt werden.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Tesla bleibt Vorreiter; viele neue E-Autos anderer Hersteller können inzwischen ebenfalls umfassende Funk-Updates.",
+        "erbe_kauf": {
+          "produkt": "—",
+          "preis_ca_eur": null,
+          "empfehlung": "Keine Kauf-Empfehlung (Autokauf hängt an vielen anderen Faktoren)."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "E-Autos mit umfassenden Funk-Updates",
+          "hersteller": "diverse",
+          "preis_ca_eur": null,
+          "warum": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden.",
+          "wofuer": "Vor Kauf fragen, welche Steuergeräte per Funk aktualisiert werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "TechCrunch: Tesla issues ‘recall’ on 29,222 Model S power adapters",
+          "url": "https://techcrunch.com/2014/01/14/tesla-issues-recall-on-about-29222-model-s-power-adapters-that-could-cause-fires/",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "NHTSA Recall 14V006",
+          "url": "https://static.nhtsa.gov/odi/rcl/2014/RCRIT-14V006-8558.pdf",
+          "art": "Behörde"
+        },
+        {
+          "titel": "Tesla Support: Update zur Autosteer-Rückrufaktion",
+          "url": "https://www.tesla.com/en_ca/support/vehicle-firmware-prevent-autosteer-misuse",
+          "art": "Hersteller"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte.",
+      "neu_pruefen": "„Erstes Auto mit OTA“ nicht belegt – nur dass Tesla die Rückruf-Reparatur per Funk früh nutzte."
+    },
+    {
+      "id": "massagepistole",
+      "name": "Massagegeräte",
+      "warum_wichtig": "Aus einer umgebauten Stichsäge wurde eine neue Gerätekategorie für Sport und Rücken.",
+      "gral": {
+        "produkt": "Theragun",
+        "hersteller": "Therabody",
+        "jahr": 2016,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Pro Plus startete mit 599 $/549 £; günstigere Modelle (Mini, Prime) erhältlich.",
+        "erhaeltlich": true,
+        "warum": "Schnelle, tiefe Schläge (Perkussion) statt Kneten oder Vibrieren lockern die Muskulatur.",
+        "einzigartig": {
+          "was_nur_er_kann": "Tiefenmassage zu Hause in Minuten, ohne Masseur.",
+          "gegenueber": "Vibrationsmassagegeräte und Massagetermine.",
+          "beleg": "Gründer Jason Wersland baute nach einem Motorradunfall 2007/2008 den ersten Prototyp aus einer Stichsäge; erstes Seriengerät G1 2016."
+        },
+        "links": [
+          {
+            "shop": "Therabody",
+            "url": "https://www.therabody.com/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Massage = Hände eines Profis oder sanft vibrierende Geräte.",
+        "neuer_ansatz": "Kräftige Schlagmassage aus einem Werkzeug-Mechanismus, handlich mit Akku.",
+        "ausschlaggebendes_argument": "Wirksame Tiefenmassage, jederzeit, selbst bedienbar.",
+        "was_daraus_wurde": "Erfolg, Kategorie gegründet – heute viele billige Nachbauten, die das Grundprinzip für einen Bruchteil bieten.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Theragun Pro Plus ist das vielseitigste Gerät (T3: das fortschrittlichste), für die meisten aber zu viel; Hyperice Hypervolt 2 kostet etwa die Hälfte.",
+        "erbe_kauf": {
+          "produkt": "Theragun Prime oder Mini",
+          "preis_ca_eur": null,
+          "empfehlung": "Für Normalnutzer reicht ein kleineres Modell oder ein gut bewertetes günstiges Gerät."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Hyperice Hypervolt 2",
+          "hersteller": "Hyperice",
+          "preis_ca_eur": null,
+          "warum": "Ähnliche Perkussion, rund halber Preis des Pro Plus.",
+          "wofuer": "Ähnliche Perkussion, rund halber Preis des Pro Plus."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Entrepreneur: How a terrible motorcycle accident led to a business",
+          "url": "https://entrepreneur.com/science-technology/how-a-terrible-motorcycle-accident-led-to-a-business-built/338368",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "Therabody: Founder's Note",
+          "url": "https://therabody.com/eu/en-ch/about/founders-note.html",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "T3: Theragun Pro Plus review",
+          "url": "https://t3.com/reviews/theragun-pro-plus-review",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "CNN Underscored: Theragun Pro Plus",
+          "url": "https://amp.cnn.com/cnn/cnn-underscored/reviews/theragun-pro-plus",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "mittel",
+      "sicherheit_hinweis": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden.",
+      "neu_pruefen": "Unfall-/Prototypjahr je nach Quelle 2007 oder 2008; kein unabhängiger Vergleich gegen Billiggeräte gefunden."
+    },
+    {
+      "id": "e-scooter-sharing",
+      "name": "Mobilität in der Stadt",
+      "warum_wichtig": "Ein Roller, den man per App irgendwo nimmt und irgendwo stehen lässt – ehrliches Beispiel für einen Umdenker mit Nebenwirkungen.",
+      "gral": {
+        "produkt": "Bird (stationsloses E-Scooter-Sharing)",
+        "hersteller": "Bird / Lime",
+        "jahr": 2017,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Bird nach Insolvenz privat weitergeführt; Lime seit 01.07.2026 börsennotiert.",
+        "erhaeltlich": true,
+        "warum": "Keine Station, keine Anmeldung im Laden: App öffnen, Roller in der Nähe entsperren, am Ziel abstellen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Die „letzte Meile“ vom Bahnhof zum Ziel in Minuten.",
+          "gegenueber": "Leihräder an festen Stationen, Taxi, Bus.",
+          "beleg": "Bird ging 2021 per SPAC mit 2,3 Mrd. $ Bewertung an die Börse und meldete am 20.12.2023 Insolvenz an; Lime ging am 01.07.2026 an die Nasdaq (25 $ je Aktie, rund 1,7 Mrd. $ Bewertung), schreibt aber weiter Verluste (2025: 59,3 Mio. $)."
+        },
+        "links": [
+          {
+            "shop": "Lime",
+            "url": "https://www.li.me/"
+          },
+          {
+            "shop": "Dott (mit Tier zusammengelegt)",
+            "url": "https://ridedott.com/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Leihfahrzeuge brauchen feste Stationen.",
+        "neuer_ansatz": "Free-Floating per GPS und App; das Stadtgebiet ist die Station.",
+        "ausschlaggebendes_argument": "Spontan, ohne Planung, ohne Rückgabeort.",
+        "was_daraus_wurde": "Gemischt: schneller Hype, viele Pleiten, Ärger über zugestellte Gehwege. In Deutschland 2025 laut Destatis 16.496 E-Scooter-Unfälle mit Personenschaden (+38,1 %) und 38 Tote; über die Hälfte der Verunglückten unter 25.",
+        "ergebnis": "teilerfolg",
+        "erbe_heute": "Lime ist der stärkste Überlebende; vor Nutzung örtliche Regeln (Abstellzonen, Alkoholgrenzen) beachten.",
+        "erbe_kauf": {
+          "produkt": "—",
+          "preis_ca_eur": null,
+          "empfehlung": "Keine Kauf-Empfehlung; als Dienst nutzen, Helm empfohlen."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Bike-Sharing / E-Bike-Sharing",
+          "hersteller": "diverse",
+          "preis_ca_eur": null,
+          "warum": "Sicherer, oft gleiche Apps.",
+          "wofuer": "Sicherer, oft gleiche Apps."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Engadget: Bird files for bankruptcy",
+          "url": "https://www.engadget.com/bird-files-for-bankruptcy-after-going-public-in-2021-092905867.html",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Fortune: Bird attracted $500M venture capital, filed bankruptcy",
+          "url": "https://fortune.com/2023/12/21/bird-attracted-500m-venture-capital-electric-scooters-urban-vehicle-filed-bankruptcy/",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "TechCrunch: Lime raises $167M in IPO",
+          "url": "https://techcrunch.com/2026/07/01/lime-raises-167m-in-ipo-after-years-of-teasing-a-public-debut/",
+          "art": "Wirtschaftspresse"
+        },
+        {
+          "titel": "Destatis: 38,1 % mehr E-Scooter-Unfälle mit Personenschaden 2025",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N049_462.html",
+          "art": "Behörde"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Bird-Startjahr 2017 aus Vorwissen.",
+      "neu_pruefen": "Bird-Startjahr 2017 aus Vorwissen."
+    },
+    {
+      "id": "musik-unterwegs",
+      "name": "Mobile Musik",
+      "warum_wichtig": "Klassiker des Weglassens: Sony entfernte Aufnahme und Lautsprecher – und schuf damit Musik zum Mitnehmen.",
+      "gral": {
+        "produkt": "Sony Walkman TPS-L2",
+        "hersteller": "Sony",
+        "jahr": 1979,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Original Sammlerstück; Erbe sind Smartphone plus kabellose Kopfhörer.",
+        "erhaeltlich": false,
+        "warum": "Ein umgebauter Kassettenrekorder ohne Aufnahmefunktion und ohne Lautsprecher, dafür klein, mit Stereo-Kopfhörer.",
+        "einzigartig": {
+          "was_nur_er_kann": "Eigene Musik beim Gehen, im Zug, beim Joggen – privat, nur für einen selbst.",
+          "gegenueber": "Kofferradios und Ghettoblaster, die alle mithören ließen.",
+          "beleg": "Start 01.07.1979; der eigene Vertrieb erwartete höchstens 5.000 Stück im Monat, im ersten Monat waren es nur 3.000 – danach wurde er zum Welterfolg (laut Wikipedia 385 Mio. Walkman-Geräte aller Formate bis 2009)."
+        },
+        "links": [
+          {
+            "shop": "Sony Deutschland",
+            "url": "https://www.sony.de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Ein Kassettengerät muss aufnehmen und laut abspielen können.",
+        "neuer_ansatz": "Weglassen: nur abspielen, nur über Kopfhörer, dafür tragbar.",
+        "ausschlaggebendes_argument": "Persönliche Musik überall – ein neues Lebensgefühl.",
+        "was_daraus_wurde": "Riesenerfolg, das Wort „Walkman“ wurde zum Gattungsbegriff.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Heute übernehmen Smartphone und kabellose Kopfhörer diese Rolle; Sony baut weiter Walkman-Player für Klangpuristen.",
+        "erbe_kauf": {
+          "produkt": "—",
+          "preis_ca_eur": null,
+          "empfehlung": "Keine eigene Empfehlung; Kopfhörer siehe Bereich Musik-Hardware."
+        }
+      },
+      "alternativen": [],
+      "quellen": [
+        {
+          "titel": "IEEE Spectrum: Consumer Electronics Hall of Fame – Sony Walkman",
+          "url": "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Wikipedia: TPS-L2",
+          "url": "https://en.wikipedia.org/wiki/TPS-L2",
+          "art": "Wikipedia"
+        },
+        {
+          "titel": "TIME: The Walkman",
+          "url": "https://time.com/archive/6914756/the-walkman/",
+          "art": "Presse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate).",
+      "neu_pruefen": "Gesamtzahl je nach Zählweise 200 Mio. (nur Kassette, TIME) oder 385 Mio. (alle Formate)."
+    },
+    {
+      "id": "hybrid-konsole",
+      "name": "Hybrid-Konsolen",
+      "warum_wichtig": "Eine Konsole, die man aus dem Fernseh-Dock zieht und unterwegs weiterspielt – zwei Gerätearten in einem.",
+      "gral": {
+        "produkt": "Nintendo Switch",
+        "hersteller": "Nintendo",
+        "jahr": 2017,
+        "preis_ca_eur": null,
+        "preis_hinweis": "Abgelöst durch Switch 2 (Listenpreis seit Sept. 2026 laut Presse 499,99 €).",
+        "erhaeltlich": true,
+        "warum": "Heimkonsole und Handheld zugleich; die Controller (Joy-Con) lassen sich abnehmen und zu zweit nutzen.",
+        "einzigartig": {
+          "was_nur_er_kann": "Dasselbe Spiel auf dem Fernseher anfangen und im Zug weiterspielen, ohne Neustart.",
+          "gegenueber": "PlayStation/Xbox (nur Fernseher) und reine Handhelds.",
+          "beleg": "150,86 Mio. Geräte bis Ende 2024, inzwischen über 157 Mio.; Nintendos erfolgreichste Heimkonsole."
+        },
+        "links": [
+          {
+            "shop": "Nintendo Deutschland",
+            "url": "https://www.nintendo.com/de-de/"
+          }
+        ]
+      },
+      "umdenken": {
+        "altes_konzept": "Man hat eine Konsole fürs Wohnzimmer und eine für unterwegs.",
+        "neuer_ansatz": "Ein Gerät, zwei Rollen; abnehmbare Controller machen jedes Gerät sofort zum Zwei-Spieler-Gerät.",
+        "ausschlaggebendes_argument": "Kein Entweder-oder mehr zwischen großem Bild und Mitnehmen.",
+        "was_daraus_wurde": "Riesenerfolg nach dem Wii-U-Flop; die Idee kopieren heute PC-Handhelds wie Steam Deck.",
+        "ergebnis": "erfolg",
+        "erbe_heute": "Switch 2 setzt das fort, mit magnetischen Joy-Con 2 – eine Idee, die Nintendo schon für die erste Switch erprobt, aber wegen Wackeln verworfen hatte.",
+        "erbe_kauf": {
+          "produkt": "Nintendo Switch 2",
+          "preis_ca_eur": 499.99,
+          "empfehlung": "Ja; ältere Switch-Spiele laufen weitgehend weiter."
+        }
+      },
+      "alternativen": [
+        {
+          "produkt": "Steam Deck",
+          "hersteller": "Valve",
+          "preis_ca_eur": null,
+          "warum": "PC-Spiele als Handheld mit Dock.",
+          "wofuer": "PC-Spiele als Handheld mit Dock."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Gematsu: Switch worldwide sales top 150.86 million",
+          "url": "https://gematsu.com/2025/02/switch-worldwide-sales-top-150-86-million-super-mario-party-jamboree-tops-6-17-million",
+          "art": "Fachpresse"
+        },
+        {
+          "titel": "Nintendo: Ask the Developer Vol. 16 – Switch 2, Teil 2",
+          "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-16-nintendo-switch-2-part-2/",
+          "art": "Hersteller"
+        },
+        {
+          "titel": "VGC: Iwata once rejected magnetic Joy-Cons",
+          "url": "https://www.videogameschronicle.com/news/nintendo-legend-iwata-once-rejected-switch-2s-magnetic-joy-cons-but-the-team-refused-to-give-up",
+          "art": "Fachpresse"
+        }
+      ],
+      "sicherheit": "hoch",
+      "sicherheit_hinweis": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt.",
+      "neu_pruefen": "Steam-Deck-Bezug als Einordnung, nicht eigens belegt."
+    }
+  ]
 }
