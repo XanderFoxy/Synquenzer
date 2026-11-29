@@ -54,15 +54,51 @@
     }
    ],
    "zutaten": [
-    {"menge": 1, "einheit": "kg", "zutat": "sehr reife Tomaten"},
-    {"menge": 1, "einheit": "Stk", "zutat": "grüne Paprika (italienische Sorte, ca. 100 g)"},
-    {"menge": 0.5, "einheit": "Stk", "zutat": "Salatgurke"},
-    {"menge": 1, "einheit": "Zehe", "zutat": "Knoblauch"},
-    {"menge": 50, "einheit": "g", "zutat": "altbackenes Weißbrot ohne Rinde"},
-    {"menge": 80, "einheit": "ml", "zutat": "Olivenöl extra vergine"},
-    {"menge": 2, "einheit": "EL", "zutat": "Sherryessig"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 150, "einheit": "ml", "zutat": "kaltes Wasser"}
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "sehr reife Tomaten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "grüne Paprika (italienische Sorte, ca. 100 g)"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk",
+     "zutat": "Salatgurke"
+    },
+    {
+     "menge": 1,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "altbackenes Weißbrot ohne Rinde"
+    },
+    {
+     "menge": 80,
+     "einheit": "ml",
+     "zutat": "Olivenöl extra vergine"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Sherryessig"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "kaltes Wasser"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -76,8 +112,14 @@
    "zeit_min": 20,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Gazpacho – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Gazpacho"},
-    {"titel": "Gazpacho – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Gazpacho"}
+    {
+     "titel": "Gazpacho – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Gazpacho"
+    },
+    {
+     "titel": "Gazpacho – Wikipedia (deutsch)",
+     "url": "https://de.wikipedia.org/wiki/Gazpacho"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Als kalte spanische Suppe weltweit auf Speisekarten und in Kochbüchern unter diesem Namen bekannt."
@@ -102,12 +144,36 @@
     }
    ],
    "zutaten": [
-    {"menge": 2, "einheit": "kg", "zutat": "Oktopus, tiefgekühlt und aufgetaut"},
-    {"menge": 800, "einheit": "g", "zutat": "festkochende Kartoffeln (nach Wunsch)"},
-    {"menge": 2, "einheit": "TL", "zutat": "grobes Meersalz"},
-    {"menge": 2, "einheit": "TL", "zutat": "süßes Paprikapulver (pimentón dulce)"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "scharfes Paprikapulver (pimentón picante)"},
-    {"menge": 60, "einheit": "ml", "zutat": "Olivenöl extra vergine"}
+    {
+     "menge": 2,
+     "einheit": "kg",
+     "zutat": "Oktopus, tiefgekühlt und aufgetaut"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "festkochende Kartoffeln (nach Wunsch)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "grobes Meersalz"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "süßes Paprikapulver (pimentón dulce)"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "scharfes Paprikapulver (pimentón picante)"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "zutat": "Olivenöl extra vergine"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -122,8 +188,10 @@
    "zeit_min": 70,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Polbo á feira – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pulpo_a_la_gallega"},
-    {"titel": "Pulpo a la gallega – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Pulpo_a_la_gallega"}
+    {
+     "titel": "Polbo á feira – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Pulpo_a_la_gallega"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Spanien sehr bekannt, im Ausland aber vor allem in spanischen Tapas-Bars – nicht weltweit verbreitet."
@@ -148,20 +216,76 @@
     }
    ],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "getrocknete Kichererbsen, über Nacht eingeweicht"},
-    {"menge": 500, "einheit": "g", "zutat": "Rinderbein oder Rinderbrust"},
-    {"menge": 0.5, "einheit": "Stk", "zutat": "Suppenhuhn (oder 2 Hähnchenkeulen)"},
-    {"menge": 150, "einheit": "g", "zutat": "durchwachsener Speck am Stück"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Schinkenknochen (nach Wunsch)"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Chorizo zum Kochen"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Blutwurst (morcilla)"},
-    {"menge": 4, "einheit": "Stk", "zutat": "mittelgroße Kartoffeln"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Möhren"},
-    {"menge": 0.5, "einheit": "Stk", "zutat": "Weißkohl oder Wirsing"},
-    {"menge": 1, "einheit": "Zehe", "zutat": "Knoblauch"},
-    {"menge": 100, "einheit": "g", "zutat": "feine Suppennudeln"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 3, "einheit": "l", "zutat": "Wasser"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "getrocknete Kichererbsen, über Nacht eingeweicht"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Rinderbein oder Rinderbrust"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk",
+     "zutat": "Suppenhuhn (oder 2 Hähnchenkeulen)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "durchwachsener Speck am Stück"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Schinkenknochen (nach Wunsch)"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Chorizo zum Kochen"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Blutwurst (morcilla)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "mittelgroße Kartoffeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Möhren"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "Stk",
+     "zutat": "Weißkohl oder Wirsing"
+    },
+    {
+     "menge": 1,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "feine Suppennudeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 3,
+     "einheit": "l",
+     "zutat": "Wasser"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -176,8 +300,14 @@
    "zeit_min": 210,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Cocido madrileño – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cocido_madrile%C3%B1o"},
-    {"titel": "Cocido madrileño – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Cocido_madrile%C3%B1o"}
+    {
+     "titel": "Cocido madrileño – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Cocido_madrile%C3%B1o"
+    },
+    {
+     "titel": "Cocido madrileño – Wikipedia (deutsch)",
+     "url": "https://de.wikipedia.org/wiki/Cocido_madrile%C3%B1o"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Typisch für Madrid und in Spanien sehr bekannt, im Ausland aber kaum verbreitet."
@@ -197,16 +327,56 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 70, "einheit": "g", "zutat": "Butter (oder halb Butter, halb Olivenöl)"},
-    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, sehr fein gehackt (nach Wunsch)"},
-    {"menge": 90, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 750, "einheit": "ml", "zutat": "Vollmilch, warm"},
-    {"menge": 120, "einheit": "g", "zutat": "Serrano- oder Ibérico-Schinken, sehr fein gehackt"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz (vorsichtig, der Schinken ist salzig)"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Eier (Panade)"},
-    {"menge": 150, "einheit": "g", "zutat": "feine Semmelbrösel (Panade)"},
-    {"menge": 1, "einheit": "l", "zutat": "Olivenöl oder Pflanzenöl zum Frittieren"}
+    {
+     "menge": 70,
+     "einheit": "g",
+     "zutat": "Butter (oder halb Butter, halb Olivenöl)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "kleine Zwiebel, sehr fein gehackt (nach Wunsch)"
+    },
+    {
+     "menge": 90,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 750,
+     "einheit": "ml",
+     "zutat": "Vollmilch, warm"
+    },
+    {
+     "menge": 120,
+     "einheit": "g",
+     "zutat": "Serrano- oder Ibérico-Schinken, sehr fein gehackt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz (vorsichtig, der Schinken ist salzig)"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Eier (Panade)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "feine Semmelbrösel (Panade)"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Olivenöl oder Pflanzenöl zum Frittieren"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -221,8 +391,14 @@
    "zeit_min": 75,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Croquette – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Croquette"},
-    {"titel": "Croqueta – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Croqueta"}
+    {
+     "titel": "Croquette – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Croquette"
+    },
+    {
+     "titel": "Krokette – Wikipedia (deutsch)",
+     "url": "https://de.wikipedia.org/wiki/Krokette"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Kroketten an sich sind weltweit verbreitet, die spanische Béchamel-Schinkenkrokette kennt man im Ausland aber vor allem aus Tapas-Bars."
@@ -247,15 +423,51 @@
     }
    ],
    "zutaten": [
-    {"menge": 250, "einheit": "g", "zutat": "Weizenmehl (Type 405)"},
-    {"menge": 300, "einheit": "ml", "zutat": "Wasser"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "l", "zutat": "Sonnenblumenöl oder Olivenöl zum Frittieren"},
-    {"menge": 3, "einheit": "EL", "zutat": "Zucker zum Bestreuen"},
-    {"menge": 500, "einheit": "ml", "zutat": "Vollmilch (Schokolade)"},
-    {"menge": 150, "einheit": "g", "zutat": "Zartbitterschokolade (Schokolade)"},
-    {"menge": 2, "einheit": "TL", "zutat": "Speisestärke (Schokolade)"},
-    {"menge": 2, "einheit": "EL", "zutat": "Zucker (Schokolade)"}
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Weizenmehl (Type 405)"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Sonnenblumenöl oder Olivenöl zum Frittieren"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Zucker zum Bestreuen"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Vollmilch (Schokolade)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Zartbitterschokolade (Schokolade)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Speisestärke (Schokolade)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Zucker (Schokolade)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -270,16 +482,35 @@
    "zeit_min": 40,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Churro – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Churro"},
-    {"titel": "Chocolatería San Ginés – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Chocolater%C3%ADa_San_Gin%C3%A9s"}
+    {
+     "titel": "Churro – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Churro"
+    },
+    {
+     "titel": "Chocolatería San Ginés – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Chocolater%C3%ADa_San_Gin%C3%A9s"
+    },
+    {
+     "titel": "Churros con chocolate de San Ginés – esMadrid (Tourismus Madrid)",
+     "url": "https://www.esmadrid.com/churros-con-chocolate-receta-san-gines-madrid"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "In ganz Lateinamerika, den USA, auf den Philippinen und an Jahrmärkten und Freizeitparks vieler Länder verbreitet und unter diesem Namen bekannt."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Paella aus Valencia", "grund": "Das weltweit bekannteste spanische Gericht, auf Speisekarten aller Kontinente."},
-  {"gericht": "Spanische Kartoffeltortilla", "grund": "Als „Spanish omelette“ bzw. Tortilla weltweit bekannt und in Tapas-Lokalen vieler Länder verbreitet."},
-  {"gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña", "grund": "Als Basque cheesecake seit Ende der 2010er-Jahre ein weltweiter Trend in Cafés und Bäckereien von Asien bis Amerika; war bereits so gekennzeichnet."}
+  {
+   "gericht": "Paella aus Valencia",
+   "grund": "Das weltweit bekannteste spanische Gericht, auf Speisekarten aller Kontinente."
+  },
+  {
+   "gericht": "Spanische Kartoffeltortilla",
+   "grund": "Als „Spanish omelette“ bzw. Tortilla weltweit bekannt und in Tapas-Lokalen vieler Länder verbreitet."
+  },
+  {
+   "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+   "grund": "Als Basque cheesecake seit Ende der 2010er-Jahre ein weltweiter Trend in Cafés und Bäckereien von Asien bis Amerika; war bereits so gekennzeichnet."
+  }
  ]
 }

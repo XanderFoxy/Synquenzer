@@ -5,3 +5,5 @@ Stand: Start 29.11. UTC
 Nächster Schritt: Diff lesen (summ-mikro.js zuerst), dann Fehlerfälle nachspielen
 - Gegentest atem-pruef/gegen-summ.js (A–D) geschrieben. Befunde: (A) Unterbrechung beim Raum-Messen → Weiter: startT war 0 → wird Pausendauer → Restzeit = dauer − performance.now() → auf echtem Handy sofort „Fertig“ + falsche Zeit im Protokoll; zudem keine Raum-Messung. (B) Kontext lässt sich nach Pause nicht wecken (WebKit resume hängt) → App zählt Stille, meldet „Kein Summen erkannt“ (= Xanders Fehlerbild). C, D ok.
 Nächster Schritt: summ-mikro.js fixen (weiter: startT nur wenn gesetzt, ungeeicht → kalib; nicht laufender Kontext → neuer Kontext im Tipp; Wächter: Kontext >1,5 s nicht laufend → Pause)
+- summ-mikro.js GEFIXT: weiter() verschiebt startT nur wenn gesetzt; ungeeicht → Raum messen; Kontext nicht laufend → neuer Kontext im Tipp; Wächter in bild() (Kontext 1,5 s nicht laufend → Pause 'ton'); Tipp bei „Antippen“ im Raum-Messen → neuer Kontext. gegen-summ.js A–F alle grün (mit Uhr +1 h).
+Nächster Schritt: Bauer-Tests summ-test/unterbrechung erneut; dann Hypnose/Klang/Meditation/Übung gegenprüfen (Doppeltipp, Pause, CPU 4×)
