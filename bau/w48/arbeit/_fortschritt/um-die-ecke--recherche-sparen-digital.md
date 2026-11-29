@@ -4,3 +4,4 @@
 - 1. Recherche: TikTok, YouTube, Apple-Provision -> arbeit/umdieecke/bau-sparen-digital.json/quellen-notizen.md
 - WebFetch zu Fremdseiten blockiert (nur WebSearch nutzen).
 - Plan Unterthemen: app_web, guthaben, teilen, laufzeit, bibliothek, ermaessigung, preis, mythen, sicherheit (ca. 27 Kniffe, ids d01..)
+- 2. Recherche: Guthaben, Spotify, NSO, Netflix, Rundfunk gespeichert

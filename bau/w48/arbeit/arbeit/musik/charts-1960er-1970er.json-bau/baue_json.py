@@ -99,8 +99,9 @@ for l in L:
     geprueft = bool(s_datum or (alb and alb.get('jahr')))
     if alb and alb.get('datum') and alb['datum'][0] <= l['jahr_chart'] and ((typ in ('song', '') and (not s_datum or tuple(x or 0 for x in alb['datum']) <= tuple(x or 0 for x in s_datum))) or (s_datum and tuple(x or 0 for x in alb['datum']) < tuple(x or 0 for x in s_datum) and (alb['datum'][1] and s_datum[1]))):
         ev = dict(art='Album', titel=alb['titel'], jahr=alb['jahr'], label=kurzlabel(alb['label']) or s_label)
-        if typ == 'song' and not s_datum: ev['hinweis'] = 'Zuerst als Albumtitel erschienen; die Single kam später bzw. nur in einzelnen Ländern.'
-        elif s_datum: ev['hinweis'] = f'Album vor der Single ({s_datum[0]}) erschienen.'
+        if typ in ('song', '') and (not s_datum or tuple(x or 0 for x in alb['datum']) == tuple(x or 0 for x in s_datum)):
+            ev['hinweis'] = 'Zuerst als Albumtitel erschienen; eine Single gab es erst später bzw. nur in einzelnen Ländern.'
+        elif s_datum: ev['hinweis'] = f'Das Album erschien vor der Single ({s_datum[0]}' + (f'-{s_datum[1]:02d}' if s_datum[1] else '') + ').'
     elif s_datum:
         ev = dict(art='EP' if (en and 'ep' in (en.get('format') or '').lower().split()) else 'Single', titel=titel, jahr=s_datum[0], label=s_label)
         if s_datum and s_datum[1]: ev['datum'] = f'{s_datum[0]}-{s_datum[1]:02d}' + (f'-{s_datum[2]:02d}' if s_datum[2] else '')
@@ -119,7 +120,6 @@ for l in L:
         ev['hinweis'] = 'Erscheinungsjahr aus der Coverversions-Liste des Wikipedia-Artikels.' if cj else 'Erscheinungsjahr aus dem Chartjahr abgeleitet; Label nicht belegt.'
         if konflikt and not cj:
             ev['hinweis'] = f'Wikipedia nennt {konflikt} – das ist vermutlich eine spätere (z. B. US-)Ausgabe; weil das Lied {l["jahr_chart"]} schon in der deutschen Hitparade war, erschien es spätestens {l["jahr_chart"]}.'
-            ev['label'] = s_label
         geprueft = bool(cj)
     if h.get('erstveroeffentlichung'): ev = h['erstveroeffentlichung']; geprueft = h.get('geprueft', geprueft)
     original_album = dict(titel=alb['titel'], jahr=alb['jahr']) if alb and alb.get('titel') else None

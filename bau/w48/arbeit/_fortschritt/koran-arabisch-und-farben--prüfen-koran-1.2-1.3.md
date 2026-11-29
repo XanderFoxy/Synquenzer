@@ -24,3 +24,7 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
   (Aufzählung -> Beziehung zum Vers der Notiz, unklar -> Bezug), Mehrteil-Notiz ohne Satz = Bezug, Auszug zeigt Zielstelle.
   Ergebnis: 6575 Verknüpfungen (a124 w308 g90 b6053); Diff netz_diff_131.txt durchgesehen, alle neuen Arten richtig. p3 = 0 echte Befunde.
 ## Nächster Schritt: orient.js-Fix als werkzeug/orient.js (Juzʾ-Namen, Ordnungszahlen, تبارك/ن), bau.py nimmt App-Fassung
+## (2b) orient.js-Fix FERTIG
+- arbeit/koran/werkzeug/orient.js = App-Fassung (Juzʾ-Traditionsnamen 1–30, Ordnungszahlen الأول…الثلاثون/التلاتين, Alias تبارك=67, ن=68,
+  Eingabe länger als Name). bau.py kopiert diese bevorzugt (Patch im arabisch_kopieren). Tests: p2_orient 149/149, Original test-orient 65/65.
+## Nächster Schritt: Browser-Prüfung p4_browser.cjs (Render 50 Verse, RTL 3 Größen, Sprungfeld UI, Ortszeile, Netz-Sprünge+Rückweg, Leistung, Offline)

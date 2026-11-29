@@ -38,3 +38,4 @@
 - Licht: Godox SL60IIBi 169$, amaran 200x S 249$, amaran 150c (Pro Moviemaker 9/10, 359$), Elgato Key Light (2800 lm), Key Light Neo
 - Handy: ShiftCam SnapGrip, TELESIN-Griff (Thirsty Bear 09/2026), Manfrotto TwistGrip, Moment Cage
 ## Plan: 16 Kategorien, Builder-Skript arbeit/gral/skripte/foto_video_bauen.py -> daten/foto-video.json
+- [x] Teil 1 (Kat. 1–8) geschrieben: arbeit/gral/skripte/fv_teil1.py

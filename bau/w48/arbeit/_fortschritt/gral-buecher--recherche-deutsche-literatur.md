@@ -3,4 +3,4 @@
 - Netz: curl gesperrt (403), WebFetch kennt commons.wikimedia.org und projekt-gutenberg.org NICHT -> nur WebSearch. Bilder nur, wenn per Suche belegbar; sonst weglassen.
 - Plan 18 Kategorien: klassik(Faust I), romantik(Sandmann), maerchen(Grimm KHM), realismus(Effi Briest), moderne-gesellschaft(Buddenbrooks), moderne-kafka(Proceß), weimar-grossstadt(Berlin Alexanderplatz), sinnsuche(Hesse Siddhartha/Steppenwolf), krieg-exil(Im Westen nichts Neues), nachkrieg(Blechtrommel), drama-20jh(Brecht/Dürrenmatt), gegenwart(Vermessung der Welt), welterfolge(Das Parfum), krimi(Richter und sein Henker), humor(Max und Moritz), kinderbuch(Emil), jugendbuch-fantasy(Unendliche Geschichte), lyrik(Anthologie)
 - Recherche-Notizen: arbeit/gral/notizen/buecher-deutsch-recherche.md
-Nächster Schritt: weitere Belege (Lyrik, Drama, Nachkrieg, Krimi, Geheimtipps), dann JSON in Bausteinen schreiben
+Nächster Schritt: letzte Belege (Parfum-Bestsellerliste, Vorleser NYT, Rilke/Horváth/Kleist-URLs, Brunnen-Preis, Bilder), dann JSON in Bausteinen (arbeit/gral/notizen/buecher_deutsch_bau.py)
