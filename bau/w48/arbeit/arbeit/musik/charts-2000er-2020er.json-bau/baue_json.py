@@ -128,14 +128,16 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     if erst and erst['art'] in ('Single','EP'):
         kaufen.append({'shop':'iTunes/Apple Music','art':'original','link':am(f'{ia} {tt}'),'hinweis':M.get('hinweis_single') or f"Original-Single ({erst.get('jahr') or '?'}{(', '+erst['label']) if erst.get('label') else ''}). Suchlink – im Shop die Single des Hit-Interpreten aus dem Erscheinungsjahr wählen, keine Sampler."})
     if oa and oa.get('titel'):
-        art='compilation' if kompil else ('original' if erst and erst['art']=='Album' else 'naechstes_original')
+        art='compilation' if kompil else ('original' if erst and erst['art'] in ('Album','EP') else 'naechstes_original')
         jt=f" ({oa['jahr']})" if oa.get('jahr') else ''
         if kompil: hint=f"„{oa['titel']}“{jt} ist eine Zusammenstellung – nur nehmen, wenn Single und Studioalbum fehlen."
         elif sound: hint=f"Soundtrack „{oa['titel']}“{jt} – originale Quelle zum Film."
-        elif erst and erst['art']=='Album': hint=f"Ursprüngliches Album „{oa['titel']}“{jt} – hier erschien das Lied zuerst."
+        elif erst and erst['art'] in ('Album','EP'): hint=f"Ursprüngliche{'s Album' if erst['art']=='Album' else ' EP'} „{oa['titel']}“{jt} – hier erschien das Lied zuerst."
         else: hint=f"Ursprüngliches Album „{oa['titel']}“{jt}: nächster Original-Weg, falls die Single digital fehlt."
         kaufen.append({'shop':'iTunes/Apple Music','art':art,'link':am(f"{ia} {oa['titel']}"),'hinweis':M.get('hinweis_album') or hint})
-    if erst and erst['art']=='Album' and single_d and not M.get('erstveroeffentlichung'):
+    if erst and erst['art'] in ('Album','EP') and M.get('single_spaeter'):
+        sp=M['single_spaeter']; kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':f"Single-Fassung ({sp['jahr']}) – erschien erst nach der {'EP' if erst['art']=='EP' else 'dem Album'}."})
+    elif erst and erst['art']=='Album' and single_d and not M.get('erstveroeffentlichung'):
         kaufen.append({'shop':'iTunes/Apple Music','art':'naechstes_original','link':am(f'{ia} {tt}'),'hinweis':f"Single-Fassung ({single_d[0]}{(', '+label) if label else ''}) – erschien nach dem Album."})
     extra=[dict({'shop':'iTunes/Apple Music'},**z) for z in M.get('kaufen_extra',[])]
     if not kaufen or all(k['art']=='compilation' for k in kaufen):
@@ -165,6 +167,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     item={'id':f"h{y}-{int(nr):03d}",'titel':M.get('titel',b['titel']),'interpret':M.get('interpret',b['interpret']),'jahr':y,
           'kategorie':'nr1' if b.get('nr1_ab') else 'jahres_top10',
           'chart':chart,'erstveroeffentlichung':erst,'original_album':oa,'kaufen':kaufen,'video':video,'hintergrund':hg,'quellen':q,'sicherheit':sicher}
+    if M.get('beleg'): item['beleg']=M['beleg']
     for k in ('vorlage','hinweis'):
         if M.get(k): item[k]=M[k]
     out.append(item)
