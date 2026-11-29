@@ -34,3 +34,7 @@ Start: 29.11. (kein früherer Stand)
 ## Stand 8
 - Testrunde v2 mit ?forceFunctionRegion=eu-central-1: 49 OK, 0 Fehler (backend/test-ergebnis-region.txt). Median 321 ms (von hier), ohne Region 1294 ms (test-ergebnis.txt, v1).
 - Nächster Schritt: Testdaten-Reste (Lauf 0 abgebrochen) per SQL prüfen/löschen, get_advisors security, BACKEND.md.
+## Stand 9
+- Testdaten gelöscht (0 Codes, 0 Stände, 0 Dateien, 0 Objekte, 0 Drossel).
+- Advisors security: für meine Tabellen nur INFO rls_enabled_no_policy -> Migration speicher_cloud_v1_kein_direktzugriff (restriktive Deny-Policies). Rest = Altbestand (SECURITY DEFINER in public, Leaked-Password-Schutz aus) -> nur melden, nicht ändern.
+- Nächster Schritt: Advisors erneut prüfen, BACKEND.md schreiben, sichern.
