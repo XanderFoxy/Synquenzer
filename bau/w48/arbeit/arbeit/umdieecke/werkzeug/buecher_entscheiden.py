@@ -28,7 +28,7 @@ wc = {
  "rang": 1,
  "reihe": "Worst-Case-Reihe von Joshua Piven und David Borgenicht, auf Deutsch als „Survival-Buch“-Reihe",
  "verlag": "Deutsch: Ullstein Taschenbuch, München (Grundband Nr. 36256), Folgebände bei Ullstein und List; später Gräfe und Unzer (2018) und arsEdition (2020). Original: Chronicle Books, San Francisco",
- "jahre": "Deutsch: Grundband 2000 (181 S.), „Das Travel Survival Buch“ 2001 (197 S.), „Das Christmas-Survival-Buch“ 2008. Original: ab 1999, Themenbände bis etwa 2005, Sammelband 2007",
+ "jahre": "Deutsch: Grundband 2000 (181 S.), „Das Travel Survival Buch“ 2001 (197 S.), „Das Christmas-Survival-Buch“ 2008. Original: ab 1999 mit vielen Themenbänden, Sammelband 2007",
  "baende_isbn": [
   "Das Survival-Buch: Überleben in Extremsituationen (Ullstein TB 2000): 978-3-548-36256-4",
   "Das Survival-Buch, spätere Ausgabe (Ullstein, Jahr nicht belegt): 978-3-548-37401-7",
