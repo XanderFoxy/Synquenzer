@@ -13,3 +13,6 @@ Rom app.js Quiz/Zeitreise/Karten lesen, Fehlerfälle nachspielen.
 - Offen WK: Merkliste-X Doppeltipp-Sperre, Zurück nach Seiten-Wegwurf (verlauf in sessionStorage), Suche-Longtasks 4x 57-70 ms nachmessen.
 - BEHOBEN WK app.js: Merkliste-Entfernen Doppeltipp-Sperre 400 ms (vorher 2 Gerichte weg); Verlauf in sessionStorage wk.verlauf (Zurück nach Seiten-Wegwurf = Merkliste); Kochmodus nach Neuladen schließen -> history.back wenn Gericht davor (kein toter Zurück-Tipp); Suchtreffer in Stücken zu 24 (Longtasks 4x vorher 50-80 ms, jetzt meist keine, max 54 unter Last).
 - WK gebaut weltkueche-6-3cf23bd7 (Daten unverändert). Nächster Schritt: pruefung.js, pruefung_offline.js, pruefung_logik.js; README ergänzen.
+- WK Suiten nach allen Änderungen: pruefung 114 ok (Alles grün), offline 88 ok, logik 21 ok. Gegenprobe skripte/gegenprobe.js in beiden Apps (neu), Gegenprobe gegen alte Fassung zeigt die Fehler (Rom 2, WK 4).
+- Rom: alle 279 Routen x 3 Größen ohne seitliches Scrollen, keine Seitenfehler.
+- READMEs ergänzt. SCHLUSS: Rom rom-2-2599fb06, Weltküche weltkueche-6-3cf23bd7. AUFGABE FERTIG, Rückgabe geschrieben.

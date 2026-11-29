@@ -100,20 +100,27 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
         ms=re.search(r'([^/]*)\(Single\)',vv); ma=re.search(r'([^/]*)\(Album\)',vv)
         ds=pdate(ms.group(1)) if ms else (pdate(vv) if not ma else None)
         if not single_d: single_d=ds
-        elif ds and ds[0]==single_d[0] and dkey(ds)<dkey(single_d): pass
+        elif ds and ds[0]==single_d[0] and single_d[1] is None and ds[1]: single_d=ds
         if not album and deb.get('album'): album=deb['album']
         if not label and deb.get('label'): label=first_label(deb['label'])
         alb_link_de=deb.get('album_link')
         de_album_d=pdate(ma.group(1)) if ma else None
     ai=album_info(alb_link) if alb_link else None
     if not ai and alb_link_de: ai=album_info_de(alb_link_de)
-    album_d=(ai['datum'] if ai else None) or de_album_d
+    album_roh=album
+    album_d=de_album_d or (ai['datum'] if ai else None)
+    name_ok=True
+    if ai and album and not de_album_d:
+        name_ok = W.norm(re.sub(r'\s*/.*$','',album)) == W.norm(ai['titel']) or W.norm(album).startswith(W.norm(ai['titel'])+' ') is False and W.norm(ai['titel']) == W.norm(album)
+        name_ok = W.norm(re.sub(r'\s*/.*$','',album)) == W.norm(ai['titel'])
+        if not name_ok: log.append(f"{nr} Albumname weicht ab: {album} / {ai['titel']}")
     if album and album.strip() in ('–','-','—'): album=None
-    if album: album=re.sub(r'\s*/.*$','',album).strip() if not ai else ai['titel']
+    if album: album=re.sub(r'\s*/.*$','',album).strip() if (not ai or not name_ok) else ai['titel']
+    if not name_ok: album_d=None; ai=None
     typ=(ai or {}).get('typ','') or ''
     kompil=any(x in typ for x in KOMP)
     sound='soundtrack' in typ
-    if album and album_d and single_d and dkey(album_d)<dkey(single_d) and not kompil:
+    if album and album_d and single_d and dkey(album_d)<dkey(single_d) and not kompil and (single_d[1] or album_d[0]<single_d[0]):
         erst={'art':'Album','titel':album,'jahr':album_d[0],'label':(ai or {}).get('label') or label,'datum':iso(album_d)}
     elif single_d:
         erst={'art':'Single','titel':re.sub(r'\s*\((?:[^)]*(?:Remix|Mix|Edit)[^)]*)\)','',b['titel']).strip(),'jahr':single_d[0],'label':label,'datum':iso(single_d)}
