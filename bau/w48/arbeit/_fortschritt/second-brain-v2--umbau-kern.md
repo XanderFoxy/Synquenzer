@@ -13,3 +13,7 @@ README.md, AGENTS.md, CLAUDE.md, index.md, ueber-mich.md, log.md, 00-inbox/neuig
 ## Entscheidungen
 - Regel 9 Einstufungsfragen: Gesundheit/Psyche/Geld jetzt erlaubt (behutsam); Krypto-Beträge, Nummern, Adresse, Namen bleiben tabu
 - Vorlagen: Frontmatter type: vorlage, eigentliche Vorlage im Codeblock
+## Stand 2 (nach Werkzeug)
+- FERTIG: 20-bereiche/entwicklung/kompetenz-landkarte.md, einstufungsfragen.md, einstufungsfragen-themen.md, offene-fragen.md (Skript umbau_entwicklung.py)
+- FERTIG: 00-inbox/neuigkeiten.md (Skript umbau_inbox.py, 23 alte Zeilen + 2 neue, Spalte Status), CLAUDE.md
+- Nächster Schritt: AGENTS.md, README.md, ueber-mich.md, index.md, log.md, vorlagen/*
