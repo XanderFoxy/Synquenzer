@@ -1,0 +1,87 @@
+{
+"land": "Ägypten", "iso2": "EG",
+"referenz": {
+ "name_des_gerichts": "Koshari",
+ "schon_vorhanden": true,
+ "warum": "Koshari ist das bekannteste Alltagsgericht Ägyptens und wurde 2025 als „Koshary, Gericht des Alltags“ von der UNESCO in die Liste des immateriellen Kulturerbes aufgenommen. Ehrlich zum Streit: Ebenso oft werden Ful Medames (das Frühstück des Landes), Molokhia und Ta’ameya als Nationalgerichte genannt; Ful ist älter und wird täglich von mehr Menschen gegessen. Alle vier sind nun in der Sammlung.",
+ "quelle": ["Koshary – Wikipedia (englisch), UNESCO 2025|https://en.wikipedia.org/wiki/Koshary", "National dish – Wikipedia (englisch), Eintrag Egypt|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [
+ {"gericht": "Koshari", "feld": "kurz", "alt": "(kein Hinweis auf Schreibweisen)", "neu": "Satz ergänzen: „Auch Koshary oder Kushari geschrieben.“", "grund": "Namens-Beinote: In Ägypten und international sind alle drei Schreibweisen üblich; die UNESCO schreibt „Koshary“.", "quelle": "https://en.wikipedia.org/wiki/Koshary"},
+ {"gericht": "Ful Medames (geschmorte Ackerbohnen)", "feld": "kurz", "alt": "(kein Hinweis auf den Kurznamen)", "neu": "Satz ergänzen: „Meist einfach „Ful“ (auch „Foul“) genannt.“", "grund": "Namens-Beinote: Im Alltag und auf Speisekarten heißt das Gericht fast immer nur Ful/Foul.", "quelle": "https://en.wikipedia.org/wiki/Ful_medames"}
+],
+"neue_gerichte": [
+ {
+  "name": "Molokhia (Suppe aus Jute-Blättern)",
+  "original": "Mulūkhiyya (ملوخية)",
+  "kurz": "Fein gehackte, dunkelgrüne Blätter der Langkapseljute in Hühnerbrühe, zum Schluss mit zischend heißem Knoblauch-Koriander-Öl übergossen – mit Reis oder Brot gegessen. Sämig wie Okra und für Ägypter der Inbegriff von Zuhause.",
+  "herkunft": "Molokhia wird aus den Blättern der Langkapseljute (Corchorus olitorius) gekocht und gilt als ägyptischer Ursprung; schon ein ägyptisches Kochbuch des 14. Jahrhunderts beschreibt einen Fleischeintopf mit diesen Blättern. Von Ägypten aus verbreitete sich das Gericht in die Levante, nach Nordafrika und in den Sudan; in Syrien und im Libanon werden die Blätter oft ganz geschmort, in Ägypten dagegen fein gewiegt und zu einer sämigen Suppe gekocht. Typisch ägyptisch ist die „Ta’liya“: Knoblauch und gemahlener Koriander werden in Butterschmalz geröstet und zum Schluss in die Suppe gegeben.",
+  "urrezept": "Frische Jute-Blätter werden mit dem Wiegemesser (Makhrata) fein gehackt und kurz in kräftiger Hühner-, Kaninchen- oder Fleischbrühe aufgekocht. Zum Schluss kommt die Ta’liya aus Knoblauch und Koriander in Samna (Butterschmalz) dazu; gegessen wird sie mit Reis, Fladenbrot und dem gekochten Fleisch.",
+  "heute": "Molokhia gibt es gefroren und getrocknet in arabischen und asiatischen Läden weltweit, sodass sie überall gekocht werden kann. In Alexandria und am Mittelmeer auch mit Garnelen oder Kaninchen.",
+  "echt_tipps": ["Die Molokhia nur kurz aufkochen und nicht lange kochen lassen, sonst setzt sie sich ab", "Ta’liya erst ganz zum Schluss: Knoblauch und Koriander in Butterschmalz goldgelb rösten und zischend einrühren", "Ägyptisch ist die fein gehackte, sämige Form – gefrorene Ware ist schon gehackt", "Mit weißem Reis oder Fladenbrot und dem Hähnchen aus der Brühe servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|Stück|Hähnchen (etwa 1,2 kg) oder 1 kg Hähnchenkeulen", "2|l|Wasser", "1|Stück|Zwiebel, halbiert", "4|Stück|Kardamomkapseln", "2|Stück|Lorbeerblätter", "2|TL|Salz", "800|g|Molokhia, fein gehackt (tiefgekühlt, aufgetaut)", "2|EL|Butterschmalz (Samna) oder Ghee", "6|Zehen|Knoblauch, gehackt", "1|EL|Koriander, gemahlen", "1|Prise|Cayennepfeffer"],
+  "portionen": 6,
+  "schritte": [
+   "Hähnchen mit Wasser, Zwiebel, Kardamom, Lorbeer und Salz aufkochen, abschäumen und 60 Minuten leise köcheln. Hähnchen herausnehmen; 1,2 l Brühe durch ein Sieb abmessen.",
+   "Hähnchen auf Wunsch im Ofen bei 220 °C 15 Minuten goldbraun backen.",
+   "Brühe aufkochen, Molokhia einrühren und unter Rühren knapp aufkochen lassen, dann sofort die Hitze herunterschalten.",
+   "Butterschmalz in einer kleinen Pfanne erhitzen, Knoblauch goldgelb rösten, Koriander und Cayenne 20 Sekunden mitrösten.",
+   "Die heiße Ta’liya zischend in die Molokhia rühren, abschmecken und sofort mit Reis, Brot und dem Hähnchen servieren."
+  ],
+  "zeit_min": 90, "schwierigkeit": "leicht",
+  "quellen": ["Mulukhiyah – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mulukhiyah", "Egyptian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Egyptian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In der arabischen Welt sehr bekannt, außerhalb davon kaum."
+ },
+ {
+  "name": "Ta’ameya (ägyptische Falafel aus Ackerbohnen)",
+  "original": "Ṭaʿmiyya (طعمية)",
+  "kurz": "Grüne, krosse Bällchen aus eingeweichten Ackerbohnen und vielen Kräutern, in Sesam gewälzt und frittiert – so heißt die Falafel in Ägypten, wo sie aus Bohnen statt aus Kichererbsen gemacht wird.",
+  "herkunft": "In Ägypten heißt Falafel Ta’ameya und wird aus getrockneten, geschälten Ackerbohnen gemacht, nicht aus Kichererbsen wie in der Levante. Viele vermuten Ägypten als Ursprungsland der Falafel überhaupt; wann und wo sie zuerst gemacht wurde, ist aber nicht belegt. Die Erzählung, koptische Christen hätten sie als Fastenspeise erfunden, ist verbreitet, aber unbewiesen – sicher ist, dass Ta’ameya ohne tierische Zutaten auskommt. Mit Ful und Fladenbrot ist sie das typische ägyptische Frühstück vom Straßenstand.",
+  "urrezept": "Eingeweichte, rohe geschälte Ackerbohnen werden mit Lauch oder Zwiebel, Knoblauch, Petersilie, Koriander und Dill fein gemahlen, mit Kreuzkümmel, Koriandersamen und Salz gewürzt, kurz vor dem Frittieren mit Natron gelockert, zu flachen Bällchen geformt und in heißem Öl ausgebacken.",
+  "heute": "Ta’ameya gibt es an jedem Ful-Karren, gefüllt im Fladenbrot mit Tahina, Salat und eingelegtem Gemüse. Manche mischen Kichererbsen unter.",
+  "echt_tipps": ["Nur eingeweichte, niemals gekochte Bohnen – sonst fallen die Bällchen auseinander", "Viele Kräuter für die grüne Farbe", "Natron erst kurz vor dem Formen untermischen", "Mit Sesam bestreuen und bei etwa 175 °C frittieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|getrocknete, geschälte Ackerbohnen (Saubohnen)", "1|Stück|Zwiebel, grob gehackt", "4|Zehen|Knoblauch", "1|Bund|glatte Petersilie", "1|Bund|Koriandergrün", "0.5|Bund|Dill", "1|Stück|Lauchstange (nur das Grüne), grob gehackt", "2|TL|Kreuzkümmel, gemahlen", "1|TL|Koriandersamen, gemahlen", "1.5|TL|Salz", "1|TL|Natron", "2|EL|Sesam", "1|l|Öl zum Frittieren"],
+  "portionen": 4,
+  "schritte": [
+   "Bohnen in reichlich kaltem Wasser 12–24 Stunden einweichen, abgießen und gut trocken tupfen.",
+   "Bohnen mit Zwiebel, Knoblauch, Kräutern und Lauch im Fleischwolf oder Mixer portionsweise fein mahlen, bis eine grüne, feuchte Paste entsteht.",
+   "Kreuzkümmel, Koriander und Salz untermischen und die Masse 30 Minuten kalt stellen.",
+   "Öl auf 175 °C erhitzen. Natron unter die Masse mischen, flache Bällchen von 4 cm formen und mit Sesam bestreuen.",
+   "Portionsweise 3–4 Minuten frittieren, bis sie außen dunkelbraun und innen grün sind.",
+   "Abtropfen lassen und im Fladenbrot mit Tahina, Tomaten und eingelegtem Gemüse servieren."
+  ],
+  "zeit_min": 60, "schwierigkeit": "mittel",
+  "quellen": ["Falafel – Wikipedia (englisch), Abschnitt Ägypten|https://en.wikipedia.org/wiki/Falafel", "Egyptian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Egyptian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Falafel ist weltberühmt (bei Israel eingetragen), die ägyptische Bohnen-Fassung unter dem Namen Ta’ameya kennt man außerhalb Ägyptens aber kaum."
+ },
+ {
+  "name": "Fatta (Brot, Reis und Fleisch mit Knoblauch-Essig-Soße)",
+  "original": "Fatta (فتة)",
+  "kurz": "Geröstetes Fladenbrot, darauf Reis und zartes Lamm oder Rind, übergossen mit Brühe und einer Tomaten-Knoblauch-Essig-Soße – das Festessen zum Opferfest.",
+  "herkunft": "Fatta gehört in Ägypten zum Opferfest (Eid al-Adha), wenn das Fleisch des Opfertieres mit Familie und Nachbarn geteilt wird, und zu anderen großen Anlässen wie Geburten. Der Name kommt vom arabischen „fatt“, zerbröseln, nach dem zerbrochenen Brot, das die Grundlage bildet. Verwandte Brotgerichte mit Joghurt und Kichererbsen heißen in der Levante Fatteh; die ägyptische Fassung zeichnet sich durch Reis und eine Soße mit viel Knoblauch und Essig aus.",
+  "urrezept": "Fladenbrot wird getrocknet oder in Butterschmalz geröstet, in eine große Schale gelegt und mit Fleischbrühe getränkt. Darauf kommen weißer Reis, gekochtes und angebratenes Fleisch und eine Soße aus in Butterschmalz gebratenem Knoblauch, Essig und Tomaten.",
+  "heute": "Viele Familien kochen Fatta mit Rindfleisch; Restaurants servieren sie das ganze Jahr. Die Tomatensoße ist nicht überall üblich, manche nehmen nur Knoblauch und Essig.",
+  "echt_tipps": ["Das Brot knusprig rösten, damit es in der Brühe nicht zu weich wird", "Knoblauch in Butterschmalz goldgelb braten und mit Essig ablöschen – das ist der Kern des Geschmacks", "Das Fleisch nach dem Kochen kurz anbraten", "Schichtweise in einer tiefen Schüssel anrichten und sofort servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Lamm- oder Rindfleisch mit Knochen", "2|l|Wasser", "1|Stück|Zwiebel", "4|Stück|Kardamomkapseln", "2|Stück|Lorbeerblätter", "2|TL|Salz", "300|g|Rundkornreis oder ägyptischer Reis", "3|Stück|Fladenbrote, in Stücke gebrochen", "4|EL|Butterschmalz (Samna) oder Ghee", "8|Zehen|Knoblauch, gehackt", "80|ml|weißer Essig", "400|g|passierte Tomaten"],
+  "portionen": 6,
+  "schritte": [
+   "Fleisch mit Wasser, Zwiebel, Kardamom, Lorbeer und Salz aufkochen, abschäumen und 90 Minuten weich kochen. Brühe abseihen.",
+   "Reis waschen, in 1 EL Butterschmalz anschwitzen, mit 450 ml Brühe aufgießen und zugedeckt 18 Minuten garen.",
+   "Brotstücke im Ofen bei 200 °C 10 Minuten knusprig rösten.",
+   "Für die Soße die Hälfte des Knoblauchs in 2 EL Butterschmalz goldgelb braten, mit Essig ablöschen, Tomaten und 200 ml Brühe zugeben und 10 Minuten einkochen.",
+   "Fleisch in Stücke schneiden und im restlichen Butterschmalz mit dem restlichen Knoblauch kurz anbraten.",
+   "Brot in eine tiefe Schüssel legen, mit 300 ml heißer Brühe tränken, Reis darauf verteilen, etwas Soße darübergeben und mit dem Fleisch belegen. Restliche Soße dazu reichen."
+  ],
+  "zeit_min": 130, "schwierigkeit": "mittel",
+  "quellen": ["Fatteh – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fatteh", "Egyptian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Egyptian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der arabischen Welt kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

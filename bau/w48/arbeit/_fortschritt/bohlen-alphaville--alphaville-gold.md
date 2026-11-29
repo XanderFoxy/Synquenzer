@@ -24,3 +24,7 @@ Nächster Schritt: Rohtexte lesen, fehlende Artikel holen (Singles, Alben, Gold-
 ## Stand 3
 - Rohdaten gelesen (Band, Gold, Mitglieder, Alben, Singles, Mitwirkungen); Fakten-Notizen in roh/notizen-netz.md
 - Nächster Schritt: kurze Websuche (Gold-Soloalben Details, Bohlen-Verbindung, Absagen 2025/26), dann werkzeug/bau.py
+## Stand 4
+- [x] werkzeug/hilfe.py (Linkbauer apple/youtube/musixmatch/setlist, Quellen)
+- [x] Baustein 1 werkzeug/b1_entstehung.py -> teil-entstehung.json (39 Zeitleiste, 17 Mitglieder, Marian Gold)
+- Nächster Schritt: werkzeug/b2_diskografie.py (Singles von Hand, Alben + Titellisten aus roh/infobox.json, Gold solo)

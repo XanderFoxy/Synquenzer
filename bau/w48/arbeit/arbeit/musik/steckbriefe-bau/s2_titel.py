@@ -77,7 +77,9 @@ for x in I:
         if not gef:
             for k in suche(lang, name + ' ' + x['lieder'][0]['titel'])[:4] + suche(lang, name)[:3]:
                 if n(k) == n(x['lieder'][0]['titel']): continue
+                if re.match(r'(?i)(list|liste|discography|diskografie|timeline|chronologie)\b', k) or '/Diskografie' in k: continue
                 g = prueft(lang, k, x)
+                if g and re.search(r'(?i)\{\{\s*infobox (song|single|album|film|television)', (seite(lang, k) or {}).get('wikitext', '')[:3000]): g = None
                 if g:
                     kopf = n((seite(lang, k) or {}).get('wikitext', '')[:2500])
                     if passt(name, g) or n(name) in kopf:
