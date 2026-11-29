@@ -8,3 +8,8 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 
 ## Nächster Schritt
 - Interpretenliste aus charts-1960er-1970er.json + charts-andere.json ziehen (interpreten.json)
+- s1_interpreten.py -> interpreten.json: 337 kanonische Interpreten (Kollaborationen aufgeteilt, Schreibvarianten zusammen, KANON-Tabelle im Skript), je mit Archiv-Liedern aus allen charts-*.json, Wiki-Links aus ../charts-1960er-1970er.json-bau/lieder_verkn.json
+- Netz: Wikipedia-API (api.php, rest.php/links) = 429 gedrosselt; ABER /w/index.php?title=X&action=raw (Wikitext) und rest.php/v1/search/page gehen (200). Discogs/Wikidata nicht erreichbar.
+- Cache wiederverwendbar: ../charts-1960er-1970er.json-bau/art/disko.json (98 de-Interpretenartikel + Diskografie-Unterseiten, {{Charteintrag}} mit POS_DE), art/en*.json + de*.json (Liedartikel mit Infobox artist/Interpret)
+## Nächster Schritt
+- s2_titel.py (de/en-Artikeltitel je Interpret), s3_hole.py (action=raw, Cache roh/de, roh/en, Weiterleitungen folgen)
