@@ -2,7 +2,7 @@
  "format": "fanseite-1",
  "id": "bimbambino",
  "titel": "Bim Bam Bino",
- "untertitel": "Das Kinderprogramm von Tele 5 und Kabel 1 · 1988–1998",
+ "untertitel": "Das Kinderprogramm von Tele 5 und Kabel 1 · 1988⁠–⁠1998",
  "stand": "Nov 2026",
  "hinweis": "Eine Fanseite mit eigenen Texten, kein offizielles Angebot. Angaben mit Quellen; Fan-Erinnerungen und Widersprüche sind markiert.",
  "bereiche": [
@@ -1036,17 +1036,18 @@
      "typ": "karten",
      "id": "serien-28",
      "intro": "Bekannte Serien aus dem Bino-Programm, alphabetisch. Filter nach Sender; „Details“ zeigt Macher, Stimmen und wo es die Serie heute gibt.",
-     "filter": "plakette",
+     "filter": "chips",
      "karten": [
       {
        "id": "teddyruxpin",
        "titel": "Die Abenteuer des Teddy Ruxpin",
        "text": "Der Bär Teddy Ruxpin wohnt mit Freunden in einem Häuschen auf dem Land und fliegt mit dem Luftschiff seines Freundes, eines Professors, auf Abenteuerreisen – immer wieder verfolgt von Gegenspielern.",
        "unter": "USA · 1987–1988",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -1113,10 +1114,11 @@
        "titel": "Anne mit den roten Haaren",
        "text": "Das fantasievolle Waisenmädchen Anne kommt mit elf Jahren zu einem älteren Geschwisterpaar, das eigentlich einen Jungen für den Hof wollte – und gewinnt mit ihrer Art alle für sich.",
        "unter": "Japan · 1979",
-       "plakette": {
-        "t": "Kabel 1",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Kabel 1"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -1184,10 +1186,11 @@
        "titel": "Archibald der Weltraumtrotter (im Osten: Adolars phantastische Abenteuer) und 'Die Abenteuer der Familie Metzger'",
        "text": "Der zwölfjährige Erfinder Adolar holt abends aus seinem Geigenkasten ein aufblasbares Raumschiff und fliegt mit seinem sprechenden Hund zu fremden Planeten – mit feinem Witz und versteckter Gesellschaftskritik.",
        "unter": "Ungarn · 1973 (Adolar); die Mézga-Reihe umfasst drei Serien",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD (Ost-Fassung)",
         "ton": "gruen"
@@ -1255,10 +1258,11 @@
        "titel": "Die Bluffers",
        "text": "Auf dem einst blühenden Planeten Blufoonia hat ein Tyrann die Natur ruiniert; kindgerecht geht es darum, warum Umweltschutz wichtig ist. Auffällig ist die viele, abwechslungsreiche Musik.",
        "unter": "Niederlande · 1986",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -1325,10 +1329,11 @@
        "titel": "Die Bobobobs",
        "text": "Winzige Wesen aus dem All, die Bobobobs, ziehen mit ihrem Raumschiff durch das Universum. Ihr Schiff, die 'Bobular Quest', ist ein Segelschiff aus Holz unter einer großen, schützenden Kuppel. Kapitän Bob Wouter mit dem Holzbein will mit seiner Mannschaft zur Erde, um die Menschen der Urzeit vor den Dinosauriern zu schützen. Unterwegs treffen sie auf freundliche und gefährliche Außerirdische und helfen sich mit Kräften wie Unsichtbar-Werden und Teleportieren. An Bord sind u. a. der uralte Sternkundige Cornelius, der schwebende Pelzkopf Blip, der Koch Fritz und Tante Agatha.",
        "unter": "Spanien (Figuren und Bücher von Henk und Nerida Zwart) · 1988–1989",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: als Stream im Kinder-Abo und als Kauf-Download mit deutschem Ton",
         "ton": "gruen"
@@ -1400,10 +1405,11 @@
        "titel": "Bravestarr",
        "text": "Western im Weltall: Auf dem Planeten New Texas im 23. Jahrhundert schützt ein Marshal Siedler vieler Arten vor Banditen – oft geht es um das wertvolle Erz Kerium.",
        "unter": "USA · 1987–1989",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -1470,10 +1476,11 @@
        "titel": "Captain Future",
        "text": "Curtis Newton, auf dem Mond aufgewachsen, wird zum Weltraumhelden Captain Future. Mit dem Roboter Grag, dem Androiden Otto und Professor Simon Wright – einem lebenden Gehirn in einem fliegenden Behälter – kämpft er im Sonnensystem gegen Schurken.",
        "unter": "Japan · 1978–1979",
-       "plakette": {
-        "t": "Kabel 1",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Kabel 1"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -1542,10 +1549,12 @@
        "titel": "David, der Kabauter",
        "text": "David ist ein 400 Jahre alter Kabauter, ein kleiner Waldzwerg, und zugleich Arzt seines Volkes. Mit seiner Frau Lisa und dem Fuchs Swift hilft er verletzten Tieren und schützt den Wald; Gegenspieler sind die tölpelhaften Trolle. In der zweiten Staffel reist 'David der Richter' mit seinem Gehilfen Danny durch viele Länder. Wichtig: Ein Kabauter lebt im Wald – der Klabautermann gehört zur See (das erklärt David sogar in einer Folge).",
        "unter": "Spanien · 1985–1986 (Spanien), dazu der Ableger",
-       "plakette": {
-        "t": "nicht bei Bino",
-        "ton": "rot"
-       },
+       "chips": [
+        {
+         "t": "nicht bei Bino",
+         "ton": "rot"
+        }
+       ],
        "einordnung": {
         "t": "Heute: kostenloser Stream eines deutschen Senderverbunds; alte DVDs unvollständig",
         "ton": "gelb"
@@ -1610,10 +1619,11 @@
        "titel": "Defenders – Die Retter der Erde",
        "text": "Die Comic-Helden Flash Gordon, Mandrake der Zauberer, das Phantom und der starke Lothar tun sich zusammen, um im Jahr 2015 die Erde gegen den bösen Herrscher Ming zu verteidigen.",
        "unter": "USA · 1986–1987",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: komplett auf DVD",
         "ton": "gruen"
@@ -1680,10 +1690,11 @@
        "titel": "Familie Robinson",
        "text": "Ein Schweizer Arzt will mit seiner Familie nach Australien auswandern. Ein Sturm beschädigt das Schiff, und die Familie strandet allein auf einer einsamen Insel, wo sie sich alles selbst aufbauen muss.",
        "unter": "Japan · 1981",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -1749,10 +1760,11 @@
        "titel": "Fantastic Max (in der Bino-Liste auch als 'Space Baby')",
        "text": "Das rothaarige Baby Max fliegt mit dem kleinen grünen Zauber-Außerirdischen Fidibus und dem Bauklotz-Kindermädchen A. B. Sitter durchs Weltall.",
        "unter": "USA / Großbritannien · 1988",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -1819,10 +1831,11 @@
        "titel": "Galaxy Rangers",
        "text": "Im Jahr 2086 bekommen die Menschen von Außerirdischen den Überlicht-Antrieb – als Dank für Hilfe gegen das Reich der 'Kronenkönigin'. Eine kleine Truppe von Weltraum-Rangern schützt nun die neuen Siedlungen draußen im All.",
        "unter": "USA · 1986–1989",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -1889,10 +1902,11 @@
        "titel": "Ghostbusters (die Filmation-Serie)",
        "text": "Nicht die Film-Geisterjäger: Jake Kong und Eddie Spencer, Söhne der Geisterjäger einer älteren Fernsehserie, jagen mit dem Gorilla Tracy Gespenster. Ihr Hauptquartier ist ein unscheinbares altes Haus mitten in der Großstadt.",
        "unter": "USA · 1986–1988",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -1960,10 +1974,11 @@
        "titel": "Grimms Märchen",
        "text": "Zeichentrick-Fassungen der Märchen der Brüder Grimm – jede Geschichte meist in einer oder wenigen Folgen erzählt.",
        "unter": "Japan · 1987–1989",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -2030,10 +2045,11 @@
        "titel": "He-Man – Tal der Macht (bei Tele 5 unter dem Originaltitel)",
        "text": "Ein junger Prinz wird an seinem 16. Geburtstag zum Schloss Grayskull gerufen und bekommt ein magisches Schwert. Damit verwandelt er sich in den starken He-Man und beschützt den Planeten Eternia vor dem Bösen.",
        "unter": "USA · 1983–1984",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -2100,10 +2116,11 @@
        "titel": "Inhumanoids",
        "text": "Ein Forscherteam, das Earth Corps, kämpft gegen drei riesige Urzeit-Monster aus dem Erdinneren, die die Welt unterwerfen wollen. Eher gruselig für ein Kinderprogramm.",
        "unter": "USA · 1986",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: keine deutsche DVD",
         "ton": "rot"
@@ -2166,10 +2183,11 @@
        "titel": "Kickers",
        "text": "Der kleine, fußballverrückte Gregor zieht in eine neue Stadt und will in die Schulmannschaft 'Kickers' – die gerade 0:21 verloren hat. Mit viel Einsatz wird aus dem Verliererteam eine echte Mannschaft.",
        "unter": "Japan · 1986–1988",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -2236,10 +2254,11 @@
        "titel": "Die Königin der tausend Jahre",
        "text": "Der 14-jährige Hajime aus Tokio verliert seine Eltern und lebt bei seinem Onkel, dem Leiter einer Sternwarte. Dort trifft er die geheimnisvolle Yayoi wieder – und ein fremder Planet rast auf die Erde zu.",
        "unter": "Japan · 1981–1982",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: keine deutsche DVD",
         "ton": "rot"
@@ -2307,10 +2326,11 @@
        "titel": "Lucy in Australien",
        "text": "Eine Farmerfamilie wandert von England nach Südaustralien aus, wo ihr Land versprochen wurde – doch der Neuanfang ist viel härter als gedacht. Im Mittelpunkt steht die siebenjährige Lucy May.",
        "unter": "Japan · 1982",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -2381,10 +2401,11 @@
        "titel": "Mikrobi",
        "text": "Der sprechende Roboter Mikrobi mit drei Beinen und vier Augen kann fliegen und tauchen – hat aber ständig Angst, im Wasser zu rosten.",
        "unter": "Ungarn · nicht ausgewertet",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD",
         "ton": "gruen"
@@ -2447,10 +2468,11 @@
        "titel": "Miyuki",
        "text": "Eine Liebeskomödie unter Jugendlichen in Tokio: Masato wohnt mit seiner Stiefschwester Miyuki zusammen – und seine Freundin heißt ebenfalls Miyuki.",
        "unter": "Japan · 1983–1984",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: nicht geprüft",
         "ton": "grau"
@@ -2513,10 +2535,11 @@
        "titel": "Odysseus 31",
        "text": "Homers Odyssee im 31. Jahrhundert: Odysseus hat einen Roboter-Zyklopen besiegt und damit die Götter erzürnt. Mit seinem Raumschiff, seinem Sohn Telemach, dem außerirdischen Mädchen Temis und einem kleinen Roboter irrt er durchs All und sucht den Weg nach Hause.",
        "unter": "Frankreich / Japan · 1981",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: keine deutsche DVD",
         "ton": "rot"
@@ -2583,10 +2606,11 @@
        "titel": "Die Raccoons",
        "text": "Der Waschbär Bert und das Ehepaar Ralph und Melissa leben im Immergrünen Wald und machen dort eine kleine Zeitung. Damit stellen sie sich dem rosa Erdferkel Cyril Sneer entgegen, der für Geld den Wald ausbeuten will. Heimlich hilft ihnen Cyrils Sohn Cedric, Berts bester Freund. Mit der Zeit wird Cyril gutmütiger, und ein Krokodil-Geschäftsmann wird zum neuen Gegenspieler.",
        "unter": "Kanada · 4 Specials 1980–1984, Serie 1985–1991 (Kanada), in den USA bis 1992",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: auf DVD erhältlich; Stream in Deutschland nicht belegt",
         "ton": "gruen"
@@ -2655,10 +2679,11 @@
        "titel": "Saber Rider und die Starsheriffs",
        "text": "Ein Weltraum-Western: Saber Rider, der Ex-Rennfahrer Fireball, der Ex-Kopfgeldjäger Colt und April schützen die Siedler einer fernen Grenzregion. Ihr Raumschiff Ramrod verwandelt sich in einen riesigen Cowboy-Roboter. Gegner sind die Outrider aus der 'Phantomzone' und der Überläufer Jesse Blue.",
        "unter": "USA / Japan · 1987",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: im Anime-Streaming-Abo und als Kauf-Download; DVD/Blu-ray",
         "ton": "gruen"
@@ -2728,10 +2753,11 @@
        "titel": "Die Schlümpfe",
        "text": "Die kleinen blauen Wichte leben in ihrem Pilzdorf im Wald, jeder mit eigener Eigenart, und müssen sich immer wieder vor dem Zauberer Gargamel und seinem Kater Azrael in Acht nehmen.",
        "unter": "USA / Belgien · 1981–1989",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: komplett auf DVD",
         "ton": "gruen"
@@ -2799,10 +2825,11 @@
        "titel": "Um die Welt mit Willy Fog",
        "text": "Frei nach Jules Vernes 'Reise um die Erde in 80 Tagen' – aber alle Figuren sind Tiere: Der Gentleman Willy Fog wettet in seinem Londoner Klub, in 80 Tagen um die Welt zu reisen. Ein Saboteur will ihn scheitern lassen, und Inspektor Dix mit seinem Gehilfen Bully ist ihm dicht auf den Fersen.",
        "unter": "Spanien / Japan · 1981 produziert, 1983 erstmals in Spanien gesendet",
-       "plakette": {
-        "t": "Tele 5",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Tele 5"
+        }
+       ],
        "einordnung": {
         "t": "Heute: teilweise auf DVD; Stream unsicher",
         "ton": "gelb"
@@ -2870,10 +2897,11 @@
        "titel": "Volldampf voraus!",
        "text": "Eine Schiffsmannschaft entdeckt in einer Flaschenpost die Spur eines Schiffbrüchigen und macht sich auf die Suche.",
        "unter": "Kanada / Frankreich · 1995",
-       "plakette": {
-        "t": "Kabel 1",
-        "ton": "akzent"
-       },
+       "chips": [
+        {
+         "t": "Kabel 1"
+        }
+       ],
        "einordnung": {
         "t": "Heute: derzeit nicht erhältlich",
         "ton": "rot"
@@ -4934,10 +4962,6 @@
   {
    "text": "Mehrere spätere Fernsehgesichter begannen bei Bino: Für Sonja Zietlow war es eine ihrer ersten Sendungen; Alexa Hennig von Lange moderierte ab 1995, bevor sie als Autorin bekannt wurde.",
    "ziel": "kurioses/kurioses-11"
-  },
-  {
-   "text": "Auf Tele 5 lief im Rahmen von Bim Bam Bino auch eine kleine Zirkus-Sendung, deren Titel einen Markennamen enthielt.",
-   "ziel": "kurioses/kurioses-12"
   }
  ],
  "bilder": {
@@ -5040,8 +5064,8 @@
    "art": "Nachschlagewerke (direkt gelesen)"
   },
   {
-   "t": "tsubassa-kurenai.de (Fanseite): Bim Bam Bino",
-   "u": "http://tsubassa-kurenai.de/Serien/bbb.htm",
+   "t": "tsubassa-kurenai.de (Fanseite): Bim Bam Bino (über das Internet-Archiv)",
+   "u": "https://web.archive.org/web/http://tsubassa-kurenai.de/Serien/bbb.htm",
    "art": "Fanseiten und Foren (Erinnerungen)"
   },
   {

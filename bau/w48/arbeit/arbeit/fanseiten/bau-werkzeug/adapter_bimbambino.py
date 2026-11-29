@@ -99,13 +99,17 @@ def bino_sender(s):
 
 def baue(r, info):
     _AUS_PFAD.clear()
-    S = Seite('bimbambino', 'Bim Bam Bino', 'Das Kinderprogramm von Tele 5 und Kabel 1 · 1988–1998', 'Nov 2026',
+    S = Seite('bimbambino', 'Bim Bam Bino', 'Das Kinderprogramm von Tele 5 und Kabel 1 · 1988\u2060–\u20601998', 'Nov 2026',
               'Eine Fanseite mit eigenen Texten, kein offizielles Angebot. Angaben mit Quellen; Fan-Erinnerungen und Widersprüche sind markiert.')
     qurl = {}
     for q in r['quellen']:
         t = q['titel'] + (' – ' + q['notiz'] if q.get('notiz') else '')
-        S.quelle_meta(q['url'], titel=t, art=QUELLEN_ART.get(q['vertrauen'], 'Weitere Quellen'))
-        qurl[q['id']] = q['url']
+        u = q['url']
+        if u.startswith('http://'):     # Seite ohne gesicherte Verbindung: über das Internet-Archiv (https) verlinken
+            u = 'https://web.archive.org/web/' + u
+            t += ' (über das Internet-Archiv)'
+        S.quelle_meta(u, titel=t, art=QUELLEN_ART.get(q['vertrauen'], 'Weitere Quellen'))
+        qurl[q['id']] = u
 
     def Q(*listen):
         out = []
@@ -245,12 +249,12 @@ def baue(r, info):
             det.append({'k': 'Heute als Stream', 'v': hs_['stream']})
         det.append({'k': 'Stand', 'v': hs_['stand'] + (' · ' + STUFE[hs_['vertrauen']][0] if hs_.get('vertrauen') in STUFE else '')})
         c = B.karte(x['titel_de'], x['worum_es_geht'], unter='%s · %s' % (x['land'], x['jahre']),
-                    plakette={'t': name, 'ton': ton}, einordnung={'t': 'Heute: ' + hs_['neutral'], 'ton': heute_ton(hs_['neutral'])},
+                    chips=[{'t': name, 'ton': 'rot'} if ton == 'rot' else {'t': name}], einordnung={'t': 'Heute: ' + hs_['neutral'], 'ton': heute_ton(hs_['neutral'])},
                     details=det, knopf='Details', f=name, q=Q(x['quellen']))
         c['id'] = x['id']
         karten.append(c)
     B.karten(karten, intro='Bekannte Serien aus dem Bino-Programm, alphabetisch. Filter nach Sender; „Details“ zeigt Macher, Stimmen und wo es die Serie heute gibt.',
-             filter='plakette')
+             filter='chips')
 
     # ---------- Alle Serien (Liste) ----------
     g = r['serien_gesamtliste']
@@ -345,7 +349,8 @@ def baue(r, info):
     for b in S.d['bereiche']:
         if b['id'] == 'kurioses':
             for k in b['bloecke'][0]['karten']:
-                S.wusst(satz(k['text']), 'kurioses/' + k['id'])
+                if 'Markennamen' not in k['text']:
+                    S.wusst(satz(k['text']), 'kurioses/' + k['id'])
         if b['id'] == 'zeitleiste':
             for k in b['bloecke'][0]['karten'][1::3]:
                 S.wusst(k['jahr'] + ': ' + satz(k['text']), 'zeitleiste/' + k['id'])

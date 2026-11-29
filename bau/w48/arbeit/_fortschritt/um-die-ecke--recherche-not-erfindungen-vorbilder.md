@@ -10,3 +10,4 @@
 - WebSearch-Budget der Runde AUFGEBRAUCHT -> nur Wikipedia (curl) + vorhandene Daten. Preise: null + Hinweis, ausser vorhandene (kueche.json k01 Instant-Latte geprüft). Kochkiste-Praxis existiert schon: nur-ein-geraet.json n09 (siehe_auch).
 - Mehr Fakten: MacGyver -> Verb seit 2015 bei Oxford Dictionaries (en wiki 1985 series); Adenauer Soja-Wurst 1918 (en wiki); Bah Abba bis 14 °C kühler; Kontinentalsperre: Zichorie, Rübenzucker, Waid; Napoleon-Dekret 25.3.1811 32000 ha; Mitticool nur aus_wissen
 - Nächster Schritt: Commons-Bilder kurz prüfen, dann teilA_1.json (notfall+eingesperrt), teilA_2.json (mangelkueche), teilA_3.json (frugal), teilB.json (vorbilder)
+- ERLEDIGT teilA_1.json (ne01-ne05: Apollo13, Apollo17, MacGyver, Colditz, Alcatraz). Commons gesperrt -> bild:null. Nächster: teilA_2.json (mangelkueche)
