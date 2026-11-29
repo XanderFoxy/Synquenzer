@@ -68,7 +68,7 @@ TEIL3 = [
       (None, 0, None),
       (None, 1),
       [],
-      "Klappt nicht mit jedem Handy: Bei manchen Modellen filtern beide Kameras das Infrarot, dann sieht man nichts, obwohl die Fernbedienung funktioniert. Viele neue Fernbedienungen funken per Bluetooth statt mit Licht – die blinken grundsätzlich nicht. Test: Hält man die Hand vor die Fernbedienung und der Fernseher reagiert trotzdem, ist es eine Funk-Fernbedienung.",
+      "Klappt nicht mit jedem Handy: Bei manchen Modellen filtern beide Kameras das Infrarot, dann sieht man nichts, obwohl die Fernbedienung funktioniert. Viele neue Fernbedienungen funken per Funkverbindung statt mit Licht – die blinken grundsätzlich nicht. Test: Hält man die Hand vor die Fernbedienung und der Fernseher reagiert trotzdem, ist es eine Funk-Fernbedienung.",
       q=("philips_ir", "samsung_ir", "spektrum_ir"),
       beleg="geprüft"),
 
@@ -197,7 +197,7 @@ TEIL3 = [
       (None, None, None),
       (None, None),
       [],
-      "Kleine, rein oberflächliche Kratzer im äußeren Mantel ohne freiliegende Adern sind etwas anderes – im Zweifel trotzdem prüfen lassen. Ladekabel mit Kleinspannung (USB) sind weniger gefährlich, gehören bei Schäden aber ebenfalls ersetzt.",
+      "Kleine, rein oberflächliche Kratzer im äußeren Mantel ohne freiliegende Adern sind etwas anderes – im Zweifel trotzdem prüfen lassen. Handy-Ladekabel mit Kleinspannung sind weniger gefährlich, gehören bei Schäden aber ebenfalls ersetzt.",
       gefahr="finger_weg",
       sicherheitshinweis="Beschädigte Netzkabel sofort ausstecken und nicht mehr benutzen. Arbeiten an Netzspannung nur durch eine Elektrofachkraft.",
       q=("sanier_kabelbruch", "sanier_isolieren", "dsh_strom"),
