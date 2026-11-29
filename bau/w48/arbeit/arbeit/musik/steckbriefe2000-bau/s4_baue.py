@@ -44,17 +44,31 @@ def gleicher_titel(a, b):
     a, b = norm(titel_sauber(a)), norm(titel_sauber(b))
     return bool(a) and (a == b or (len(a) > 4 and len(b) > 4 and (a.startswith(b) or b.startswith(a))))
 
+import de_charts
 def kandidaten(x, f):
     """Alle DE-Chartplatzierungen des Interpreten: Wikipedia (de-Artikel/Diskografie, Liedartikel de/en) und Archivdaten."""
     K = []
+    arch = {}
+    for l in x['lieder']: arch.setdefault(norm(titel_sauber(l['titel'])), l['jahr'])
+    def archjahr(t):
+        for k, j in arch.items():
+            if gleicher_titel(t, k) or norm(titel_sauber(t)) == k: return j
+        return None
     if x['name'] not in NUR_DATEN:
         for i, c in enumerate(f.get('de_charts', [])):
             if not c.get('pos_de') or not c.get('titel'): continue
             q = 'de_disko' if 'Diskografie' in (c.get('url') or '') else 'de'
-            j = c.get('jahr_de') or c.get('jahr')
+            anm = c.get('anmerkung') or ''
+            j = c.get('jahr_de') or c.get('jahr'); chartjahr = bool(c.get('jahr_de') or c.get('einstieg')); sortdatum = c.get('einstieg') or c.get('erstveroeff')
+            m = re.search(r'Charteinstieg (?:in )?(?:DE|Deutschland)[^:/;\d]*?(\d{4})', anm)
+            m2 = re.search(r'Charteinstieg:\s*([^/;]+)', anm)
             if c.get('einstieg'): j = int(c['einstieg'][:4])
+            elif m: j = int(m.group(1)); chartjahr = True; sortdatum = None
+            elif m2 and de_charts.ev_datum(m2.group(1).strip()):
+                sortdatum = de_charts.ev_datum(m2.group(1).strip()); j = int(sortdatum[:4]); chartjahr = True
+            if not j: j = archjahr(c['titel'])
             K.append({'titel': titel_sauber(c['titel']), 'jahr': j, 'jahr_ersch': c.get('jahr'), 'platz': c['pos_de'], 'einstieg': c.get('einstieg'),
-                      'erstveroeff': c.get('erstveroeff'), 'quelle': q, 'url': c.get('url'), 'pos': i, 'chartjahr': bool(c.get('jahr_de') or c.get('einstieg'))})
+                      'erstveroeff': sortdatum, 'quelle': q, 'url': c.get('url'), 'pos': i, 'chartjahr': chartjahr})
     ids = {l['id']: l for l in x['lieder']}
     for i, c in enumerate(f.get('de_lied', [])):
         if 'platz' not in c or not c.get('platz'): continue
@@ -73,24 +87,26 @@ def kandidaten(x, f):
         if ch.get('land') == 'DE' or pl:
             K.append({'titel': l['titel'], 'jahr': l['jahr'], 'platz': pl, 'einstieg': None, 'quelle': 'daten', 'nr1_ab': l.get('nr1_ab') or ch.get('erstmals_platz_1'),
                       'chartjahr': True, 'id': l['id'], 'url': None, 'quellen': l.get('quellen', [])})
-    return [k for k in K if k.get('jahr') and k.get('titel') and norm(k['titel'])]
+    return [k for k in K if k.get('jahr') and k.get('titel') and norm(k['titel'])], arch
 
 LAB = {'de': 'Wikipedia (de), Chartangaben im Artikel', 'de_disko': 'Wikipedia (de), Diskografie', 'de_lied': 'Wikipedia (de), Liedartikel (Chartplatzierungen)',
        'en_lied': 'Wikipedia (en), Liedartikel (Chart Germany)', 'daten': 'Hit-Archiv-Chartdaten'}
 PRIO = {'de': 0, 'de_disko': 0, 'de_lied': 1, 'en_lied': 2, 'daten': 3}
 
 def erster_hit(x, f):
-    K = kandidaten(x, f)
+    K, arch = kandidaten(x, f)
     if x['name'] in ERSTER_FIX:
         fx = ERSTER_FIX[x['name']]; KK = [k for k in K if gleicher_titel(k['titel'], fx)]
         if KK: K = KK
     if not K: return None, []
-    K.sort(key=lambda k: (k['jahr'], k.get('einstieg') or k.get('erstveroeff') or '9999', PRIO[k['quelle']], k.get('pos', 0)))
+    imarch = lambda k: 0 if any(gleicher_titel(k['titel'], a) for a in arch) else 1
+    K.sort(key=lambda k: (k['jahr'], k.get('einstieg') or k.get('erstveroeff') or '9999', imarch(k), PRIO[k['quelle']], k.get('pos', 0)))
     best = K[0]
     gleich = [k for k in K if gleicher_titel(k['titel'], best['titel'])]
     ein = next((k['einstieg'] for k in gleich if k.get('einstieg')), None)
     de_k = [k for k in gleich if k['quelle'] in ('de', 'de_disko', 'de_lied') and k.get('platz')]
-    pl = de_k[0]['platz'] if de_k else next((k['platz'] for k in gleich if k.get('platz')), None)
+    PP = {'de': 0, 'de_disko': 0, 'de_lied': 1, 'daten': 2, 'en_lied': 3}
+    pl = de_k[0]['platz'] if de_k else next((k['platz'] for k in sorted(gleich, key=lambda k: PP[k['quelle']]) if k.get('platz')), None)
     dat = [k for k in gleich if k['quelle'] == 'daten']
     titel = dat[0]['titel'] if dat else best['titel']
     if ein: jahr = int(ein[:4]); jart = 'Charteinstieg'

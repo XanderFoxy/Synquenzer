@@ -902,7 +902,7 @@ export function lichtformWerte(p) {
   const fuell = klemme(Math.log2(linear(0.62) / linear(eh)), 0, 1) * k * k * (3 - 2 * k) * stil.fuell;
   // Spreizung (oberhalb / unterhalb der Bildmitte pv) nur so weit, wie Platz bis 0,96 bzw. 0,035 ist (Quantile der Analyse)
   const b = p.analyse || {}, pv = klemme(zahl(b.p50, 0.42), 0.2, 0.6), hoch = zahl(b.p995, 0.85), tief = zahl(b.p001, 0.08);
-  const kH = klemme((0.96 - pv) / Math.max(hoch - pv, 0.05), 1, stil.spreiz), kT = klemme((pv - 0.035) / Math.max(pv - tief, 0.05), 1, stil.spreiz);
+  const kH = klemme((0.96 - pv) / Math.max(hoch - pv, 0.05), 1, stil.spreiz), kT = klemme((pv - 0.035) / Math.max(pv - tief, 0.05), 1, 1 + 0.5 * (stil.spreiz - 1));   // Tiefen weniger (dunkles Haar behält Zeichnung)
   const t = p.test || {};   // nur Messskripte: Teile einzeln abschalten
   return { stil, st, ev: t.ohneLicht ? [0, 0, 0] : stil.ev.slice(), gD: stil.gD.map((g, i) => (t.ohneBand || (t.nurBand != null && t.nurBand !== i) ? 0 : g * kal)), satt: stil.satt, kurve: t.ohneLicht ? 0 : stil.kurve, fuell: t.ohneLicht ? 0 : fuell, spr: t.ohneLicht ? [pv, 1, 1] : [pv, kH, kT] };
 }
