@@ -277,9 +277,12 @@
    }
   ],
   "beleg": "geprüft",
-  "beleg_hinweis": "Testergebnis nach Suchauszügen (nur 3 von 13 Geräten wirkten); den Volltext konnten wir nicht abrufen.",
+  "beleg_hinweis": "Testergebnis nach Suchauszügen (nur 3 Geräte wirkten, 10 waren mangelhaft); den Volltext konnten wir nicht abrufen. sinner bezieht sich auf die empfohlene Alternative (kalt entkalken).",
   "beste_wahl": false,
-  "sinner": []
+  "sinner": [
+   "chemie",
+   "zeit"
+  ]
  },
  {
   "id": "p26",

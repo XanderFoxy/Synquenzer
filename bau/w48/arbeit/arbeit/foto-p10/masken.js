@@ -165,19 +165,28 @@ function gesichtsMerkmale(c) {
  */
 function teilHaut(c, p) {
   const { b, h, n } = c, { L, qa, qb } = lab(c), tol = kl((p.toleranz ?? 50) / 100);
-  const mitModell = !!c.klassen;
+  const mitModell = !!c.klassen, gs = c.gesichter || [], kurz = Math.min(b, h);
   let inst = null, sk = null, nr = 0;
   if (mitModell) { nr = waehlePerson(c, p.punkt); inst = personWeich(c, nr); sk = klassenWahrsch(c, HAUT); if (!nr) inst = null; }
+  const kante0 = 0.035 + 0.06 * tol;               // Farb-Sprung zum Nachbarn (a/L, b/L), der das Wachsen stoppt
   // 1) Saat
-  const saat = new Uint8Array(n); let ns = 0;
+  const saat = new Uint8Array(n); let ns = 0, nsTipp = 0;
   if (sk) for (let i = 0; i < n; i++) if (sk[i] > 0.7 && (!inst || inst[i] > 0.5) && L[i] > 0.06) { saat[i] = 1; ns++; }
-  if (ns < 40) {   // ohne Modell (oder Modell fand keine Haut): Gesichter bzw. Tipp
-    const pkt = []; if (p.punkt) pkt.push([p.punkt.x, p.punkt.y, 0.012, 0.012]);
-    const gs = c.gesichter || [];   // ohne Modell: Gesichter + Tipp (ein Tipp auf den Arm nimmt ihn dazu, das Gesicht bleibt)
-    for (const g of gs) { const x = g.box; for (const [ux, uy] of [[0.3, 0.6], [0.7, 0.6], [0.5, 0.56]]) pkt.push([x.x + x.b * ux, x.y + x.h * uy, x.b * 0.07, x.h * 0.04]); }   // Wangen + Nase (Stirn nicht: Pony)
-    for (const [px, py, rx, ry] of pkt) { const cx = px * b, cy = py * h, RX = Math.max(2, rx * b), RY = Math.max(2, ry * h);
-      for (let y = Math.max(0, Math.floor(cy - RY)); y <= Math.min(h - 1, Math.ceil(cy + RY)); y++) for (let x = Math.max(0, Math.floor(cx - RX)); x <= Math.min(b - 1, Math.ceil(cx + RX)); x++) {
-        if (((x - cx) / RX) ** 2 + ((y - cy) / RY) ** 2 <= 1 && !saat[y * b + x]) { saat[y * b + x] = 1; ns++; } } }
+  // 0.9.1: Tipp-Saat nur aus zusammenhängenden, gleichfarbigen Pixeln um den Punkt (ein Tipp nahe am Rand eines schmalen Arms nahm sonst
+  // Hintergrund mit in das Hautmodell – dann lief die Maske über das ganze Bild).
+  const tippSaat = (pt) => {
+    const x0 = Math.round(kl(pt.x) * (b - 1)), y0 = Math.round(kl(pt.y) * (h - 1)), R = Math.max(3, Math.round(0.012 * Math.max(b, h)));
+    let a0 = 0, b0 = 0, l0 = 0, k = 0; for (let y = Math.max(0, y0 - 1); y <= Math.min(h - 1, y0 + 1); y++) for (let x = Math.max(0, x0 - 1); x <= Math.min(b - 1, x0 + 1); x++) { const i = y * b + x; a0 += qa[i]; b0 += qb[i]; l0 += L[i]; k++; }
+    a0 /= k; b0 /= k; l0 /= k; const ok = (i) => Math.abs(qa[i] - a0) + Math.abs(qb[i] - b0) < 0.6 * kante0 && Math.min(L[i], l0) > 0.6 * Math.max(L[i], l0);
+    const i0 = y0 * b + x0, st = [i0], ges = new Set([i0]); let neu = 0;
+    while (st.length) { const i = st.pop(), x = i % b, y = (i / b) | 0; if (!ok(i)) continue; if (!saat[i]) { saat[i] = 1; neu++; }
+      for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) { if (j < 0 || ges.has(j)) continue; const xj = j % b, yj = (j / b) | 0; if ((xj - x0) ** 2 + (yj - y0) ** 2 > R * R) continue; ges.add(j); st.push(j); } }
+    return neu; };
+  if (ns < 40) {   // ohne Modell (oder Modell fand keine Haut): Gesichter (Wangen + Nase; Stirn nicht: Pony) und der Tipp
+    for (const g of gs) { const x = g.box; for (const [ux, uy] of [[0.3, 0.6], [0.7, 0.6], [0.5, 0.56]]) { const cx = (x.x + x.b * ux) * b, cy = (x.y + x.h * uy) * h, RX = Math.max(2, x.b * 0.07 * b), RY = Math.max(2, x.h * 0.04 * h);
+      for (let y = Math.max(0, Math.floor(cy - RY)); y <= Math.min(h - 1, Math.ceil(cy + RY)); y++) for (let xx = Math.max(0, Math.floor(cx - RX)); xx <= Math.min(b - 1, Math.ceil(cx + RX)); xx++) {
+        if (((xx - cx) / RX) ** 2 + ((y - cy) / RY) ** 2 <= 1 && !saat[y * b + xx]) { saat[y * b + xx] = 1; ns++; } } } }
+    if (p.punkt) { nsTipp = tippSaat(p.punkt); ns += nsTipp; }
   }
   if (ns < 12) return { maske: leer(b, h), info: { leer: true, text: mitModell ? 'Keine Haut erkannt.' : 'Ohne Modell: bitte auf die Haut tippen.' } };
   // 2) Hautmodell (getrimmt): Mittel + Kovarianz in (a/L, b/L)
@@ -189,52 +198,89 @@ function teilHaut(c, p) {
   let M = modell(() => true); if (!M) return { maske: leer(b, h), info: { leer: true } };
   const md = (i, m = M) => { const d0 = qa[i] - m.m0, d1 = qb[i] - m.m1; return Math.sqrt(Math.max(0, d0 * (m.i00 * d0 + m.i01 * d1) + d1 * (m.i01 * d0 + m.i11 * d1))); };
   M = modell((i) => md(i) < 2.5) || M;   // Ausreißer der Saat (Augen, Lippen, Fehlklassen) weg
-  const T = 2.2 + 4.2 * tol;
+  let medL = 0.5; { const ls = []; for (let i = 0; i < n; i++) if (saat[i] && md(i) < 2.5) ls.push(L[i]); if (ls.length) { ls.sort((x, y) => x - y); medL = ls[ls.length >> 1]; } }
+  let T = 2.2 + 4.2 * tol, kante = kante0;
   // dunkle Stellen: Farbverhältnis rauscht → Grenze dort großzügiger
   const grenze = (i) => T * (1 + 0.8 * (1 - glatt(0.08, 0.25, L[i])));
-  const kante = 0.035 + 0.06 * tol;                 // Farb-Sprung zum Nachbarn (a/L, b/L), der das Wachsen stoppt
   const darf = new Float32Array(n);                 // Begrenzung auf die Person (etwas großzügig, Modellkante ist grob)
-  if (inst) { const w = kasten(inst, b, h, Math.max(2, Math.round(0.012 * Math.min(b, h)))); for (let i = 0; i < n; i++) darf[i] = w[i]; }
-  else if (mitModell) { const P = klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * Math.min(b, h)))); for (let i = 0; i < n; i++) darf[i] = w[i]; }
+  let weit = null;                                  // 0.9.1: Randzone um die Person – Finger/Hände, die das Modell abgeschnitten hat (nur streng hautfarben)
+  if (mitModell) { const P = inst || klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * kurz))); for (let i = 0; i < n; i++) darf[i] = w[i]; weit = kasten(P, b, h, Math.max(3, Math.round(0.035 * kurz))); }
   else darf.fill(1);
   // Haare (Modell) und Augen/Brauen/Lippen (Gesichtspunkte) gehören nicht dazu – dunkles Braun hat fast dieselben Farbverhältnisse wie Haut
   const haar = mitModell ? klassenWahrsch(c, [KLASSE.HAAR]) : null, merk = gesichtsMerkmale(c);
   if (haar) for (let i = 0; i < n; i++) darf[i] *= 1 - glatt(0.35, 0.6, haar[i]);
   if (merk) for (let i = 0; i < n; i++) darf[i] *= 1 - merk[i];
-  // 3) Wachsen
-  const drin = new Uint8Array(n), stapel = new Int32Array(n); let sp = 0;
-  const start = (i) => { if (!drin[i] && darf[i] > 0.12) { drin[i] = 1; stapel[sp++] = i; } };
-  for (let i = 0; i < n; i++) if (saat[i] && md(i) < grenze(i) * 1.2) start(i);
-  const wachse = () => {
+  // 0.9.1 ohne Modell: Kopfzone (Haare um das Gesicht, Pony) – dort nur, was hell wie das Gesicht ist (Ohren), nicht dunkleres Haar
+  let kopf = null;
+  if (!mitModell && gs.length) {
+    kopf = new Uint8Array(n);
+    for (const g of gs) { const bx = g.box, fm = maskeAusGesicht(g, b, h), cx = (bx.x + bx.b / 2) * b, cy = (bx.y + bx.h * 0.35) * h, rx = bx.b * 0.95 * b, ry = bx.h * 0.8 * h, kinn = (bx.y + bx.h * 0.88) * h, stirn = (bx.y + bx.h * 0.3) * h;
+      for (let y = Math.max(0, Math.floor(cy - ry)); y <= Math.min(h - 1, Math.floor(Math.min(kinn, cy + ry))); y++) for (let x = Math.max(0, Math.floor(cx - rx)); x <= Math.min(b - 1, Math.ceil(cx + rx)); x++) {
+        if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 > 1) continue; const i = y * b + x; if (fm.daten[i] < 128) kopf[i] = 1; else if (y < stirn) kopf[i] = 2; } }
+  }
+  const sperre = (j) => kopf && kopf[j] && (L[j] < (kopf[j] === 1 ? 0.8 : 0.68) * medL || (kopf[j] === 1 && md(j) > grenze(j) * 0.55));
+  // 3) Wachsen (drin: 1 = Haut, 2 = Haut in der Randzone außerhalb der Modell-Person)
+  let drin = new Uint8Array(n); const stapel = new Int32Array(n); let sp = 0;
+  const start = (i) => { if (!drin[i] && darf[i] > 0.12 && !sperre(i)) { drin[i] = 1; stapel[sp++] = i; } };
+  const wachse = (grenzeRegion = null) => {
     while (sp) {
       const i = stapel[--sp], x = i % b, y = (i / b) | 0;
       for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) {
-        if (j < 0 || drin[j] || darf[j] <= 0.12 || L[j] < 0.025) continue;
-        if (Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]) > kante) continue;
+        if (j < 0 || drin[j] || L[j] < 0.025) continue;
+        if (grenzeRegion && !grenzeRegion(j)) continue;
+        const sprung = Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]);
+        let art = 1;
+        if (darf[j] <= 0.12) { if (!weit || weit[j] < 0.03 || drin[i] === 0 || sprung > kante * 0.6 || md(j) > T * 0.6 || L[j] < 0.05) continue; art = 2; }
+        if (sprung > kante) continue;
         if (Math.min(L[i], L[j]) < 0.42 * Math.max(L[i], L[j])) continue;   // harter Helligkeits-Sprung in einem Pixel (Haaransatz), weicher Schatten geht durch
-        if (md(j) > grenze(j)) continue;
-        drin[j] = 1; stapel[sp++] = j;
+        if (md(j) > grenze(j) || sperre(j)) continue;
+        drin[j] = art; stapel[sp++] = j;
       }
     }
   };
-  wachse();
-  // 4) Zweite Saat (nur mit Personen-Begrenzung, sonst nähme sie Holz/Sand mit)
+  const saeen = () => { for (let i = 0; i < n; i++) if (saat[i] && md(i) < grenze(i) * 1.2) start(i); };
+  saeen(); wachse();
+  // 0.9.1 Flut-Wächter ohne Modell: Läuft die Fläche über weite Teile des Bildes oder am Rand entlang (Sand, Holz, warme Wand),
+  // war es kein Hautstück → strenger wiederholen, notfalls ohne den Tipp.
+  let hinweis = '';
+  if (!mitModell) {
+    const flut = () => { let a = 0, r = 0; for (let i = 0; i < n; i++) if (drin[i]) a++; for (let x = 0; x < b; x++) { if (drin[x]) r++; if (drin[(h - 1) * b + x]) r++; } for (let y = 0; y < h; y++) { if (drin[y * b]) r++; if (drin[y * b + b - 1]) r++; } return a > 0.3 * n || r > 0.2 * 2 * (b + h); };
+    for (let v = 0; v < 2 && flut(); v++) { T *= 0.6; kante *= 0.6; drin = new Uint8Array(n); sp = 0; saeen(); wachse(); }
+    if (flut() && nsTipp) { drin = new Uint8Array(n); sp = 0; for (let i = 0; i < n; i++) saat[i] = 0; T = 2.2 + 4.2 * tol; kante = kante0;
+      const gsSaat = gs.length; if (gsSaat) { for (const g of gs) { const x = g.box; for (const [ux, uy] of [[0.3, 0.6], [0.7, 0.6], [0.5, 0.56]]) { const i = Math.round((x.y + x.h * uy) * (h - 1)) * b + Math.round((x.x + x.b * ux) * (b - 1)); saat[i] = 1; } } saeen(); wachse(); }
+      hinweis = 'Am Tipp ließ sich die Haut nicht sicher vom Hintergrund trennen – bitte mit Pinsel ergänzen oder das Modell laden.'; }
+  }
+  // 4) Zweite Saat: deutlich hauttypische Flächen, die das Modell übersehen hat (z. B. Hand im Schatten) – mit Modell in der Person,
+  //    0.9.1 ohne Modell im Körperbereich unter dem Gesicht (Arme, Hände, Beine), aber nur abgegrenzte Stücke (keine Wand, kein Sand).
   if (mitModell) {
     const sicher = T * 0.55; let neu = 0;
     for (let i = 0; i < n; i++) if (!drin[i] && darf[i] > 0.5 && L[i] > 0.08 && md(i) < sicher) { start(i); neu++; }
     if (neu) wachse();
+  } else if (gs.length && !hinweis) {
+    const g0 = gs.slice().sort((x, y) => y.box.b * y.box.h - x.box.b * x.box.h)[0].box, fh = g0.h * h, fcx = (g0.x + g0.b / 2) * b, oben = (g0.y + g0.h * 0.75) * h, unten = g0.y * h + 9 * fh, fl = Math.PI / 4 * g0.b * b * fh;
+    const imKoerper = (j) => { const x = j % b, y = (j / b) | 0; return y > oben && y < unten && Math.abs(x - fcx) < 4.5 * fh; };
+    const vorher = drin; drin = Uint8Array.from(vorher); sp = 0; const sicher = T * 0.5;
+    for (let i = 0; i < n; i++) if (!drin[i] && L[i] > 0.08 && md(i) < sicher && imKoerper(i)) start(i);
+    wachse(imKoerper);
+    // Stücke zählen: zu groß (mehr als 5 Gesichter) oder lang am Bildrand → weg
+    const lab2 = new Int32Array(n), st = new Int32Array(n); let nr2 = 0;
+    for (let i0 = 0; i0 < n; i0++) { if (!drin[i0] || vorher[i0] || lab2[i0]) continue; nr2++; let s = 0, a = 0, rand = 0; st[s++] = i0; lab2[i0] = nr2; const liste = [];
+      while (s) { const i = st[--s]; liste.push(i); a++; const x = i % b, y = (i / b) | 0; if (x === 0 || y === 0 || x === b - 1 || y === h - 1) rand++;
+        for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) if (j >= 0 && drin[j] && !vorher[j] && !lab2[j]) { lab2[j] = nr2; st[s++] = j; } }
+      if (a > 5 * fl || a < 0.02 * fl || rand > 0.6 * fh) for (const i of liste) drin[i] = 0; }
   }
   // 5) Löcher schließen (Glanzlichter, Poren), einzelne Krümel weg
   let m = { b, h, daten: new Uint8Array(n) }; for (let i = 0; i < n; i++) m.daten[i] = drin[i] ? 255 : 0;
-  const r = Math.max(1, Math.round(0.004 * Math.min(b, h)));
+  const r = Math.max(1, Math.round(0.004 * kurz));
   m = morph(morph(m, r, 'dilat'), r, 'ero');
   m = morph(morph(m, 1, 'ero'), 1, 'dilat');
   m = verfeinereKante(m, c.fuehrung, { radius: 0.004, band: 0.006 });
+  if (weit) { const zwei = new Float32Array(n); let hat = false; for (let i = 0; i < n; i++) if (drin[i] === 2) { zwei[i] = 1; hat = true; } if (hat) { const z = kasten(zwei, b, h, 2); for (let i = 0; i < n; i++) if (z[i] > 0) darf[i] = Math.max(darf[i], Math.min(1, z[i] * 3)); } }
   for (let i = 0; i < n; i++) if (darf[i] < 0.12) m.daten[i] = 0; else if (darf[i] < 0.5) m.daten[i] = Math.min(m.daten[i], Math.round(darf[i] * 510));
   let anteil = 0; for (let i = 0; i < n; i++) anteil += m.daten[i]; anteil /= 255 * n;
   const I = mitModell ? personen(c) : null;
   return { maske: m, info: { anteil, personen: I?.anzahl || 0, nr, ohneModell: !mitModell,
-    text: !mitModell ? 'Haut nach Farbe gewählt (ohne Modell) – bitte prüfen.' : I?.anzahl > 1 ? `${I.anzahl} Personen – auf eine tippen, um ihre Haut zu wählen.` : '' } };
+    text: hinweis || (!mitModell ? 'Haut nach Farbe gewählt (ohne Modell) – bitte prüfen.' : I?.anzahl > 1 ? `${I.anzahl} Personen – auf eine tippen, um ihre Haut zu wählen.` : '') } };
 }
 
 /** Gesicht (Umriss aus den Gesichtspunkten, sonst Ellipse aus dem Kasten). */
