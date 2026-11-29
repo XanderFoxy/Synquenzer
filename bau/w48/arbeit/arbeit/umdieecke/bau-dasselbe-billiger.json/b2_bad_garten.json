@@ -22,7 +22,7 @@
    "kosten": {
     "ueblich_eur": 1.06,
     "kniff_eur": 0.18,
-    "hinweis": "Pro 100 g: Marken-Muskelbadesalz 750 g 7,95 € (1,06 €/100 g, dm.at); Eigenmarken-Badesalz 1,5 kg 2,65 € (0,18 €/100 g, dm). Epsom-Salz aus der Apotheke: 1 kg etwa 11 €. Ganz ohne Salz: 0 €."
+    "hinweis": "Pro 100 g: Marken-Muskelbadesalz 750 g 7,95 € (1,06 €/100 g, Drogerie); Eigenmarken-Badesalz 1,5 kg 2,65 € (0,18 €/100 g, Drogerie). Epsom-Salz aus der Apotheke: 1 kg etwa 11 €. Ganz ohne Salz: 0 €."
    },
    "zeit": {
     "ueblich_min": 20,
@@ -63,7 +63,8 @@
     }
    ],
    "beleg": "geprüft",
-   "beste_wahl": false
+   "beste_wahl": false,
+   "beleg_hinweis": "Dass die Wärme des Bades die Muskeln lockert, ist allgemeines Wissen ohne eigene Quellenprüfung."
   },
   {
    "id": "db09",
@@ -82,7 +83,7 @@
    "kosten": {
     "ueblich_eur": 5.2,
     "kniff_eur": 1.53,
-    "hinweis": "Pro Kilo: Koniferendünger 2,5 kg 12–14 € (etwa 5 €/kg); Garten-Bittersalz 7,5 kg 11,49 € (1,53 €/kg, Hornbach)."
+    "hinweis": "Pro Kilo: Koniferendünger 2,5 kg 12–14 € (etwa 5 €/kg); Garten-Bittersalz 7,5 kg 11,49 € (1,53 €/kg, Baumarkt)."
    },
    "zeit": {
     "ueblich_min": 10,
@@ -142,7 +143,7 @@
    "kosten": {
     "ueblich_eur": 3.99,
     "kniff_eur": 1.9,
-    "hinweis": "Pro Liter: Fertig-Flüssigkeit 1 l 3,99 € (Rossmann). Selbst gemischt: Spülmittel 60 ml ≈ 0,20 €, Glycerin 30 ml ≈ 1,40 € (100 ml 4,69 €, Apotheke), destilliertes Wasser ≈ 0,40 €. Ohne Glycerin unter 1 €."
+    "hinweis": "Pro Liter: Fertig-Flüssigkeit 1 l 3,99 € (Drogerie). Selbst gemischt: Spülmittel 60 ml ≈ 0,20 €, Glycerin 30 ml ≈ 1,40 € (100 ml 4,69 €, Apotheke), destilliertes Wasser ≈ 0,40 €. Ohne Glycerin unter 1 €."
    },
    "zeit": {
     "ueblich_min": 1,
@@ -211,7 +212,7 @@
    "kosten": {
     "ueblich_eur": 1.35,
     "kniff_eur": 0.19,
-    "hinweis": "Pro Liter: Duft-Bügelwasser 0,89–1,35 €; destilliertes Wasser 5 l 1,89 € (0,38 €/l, Bauhaus), 1:1 mit Leitungswasser gemischt ≈ 0,19 €/l."
+    "hinweis": "Pro Liter: Duft-Bügelwasser 0,89–1,35 €; destilliertes Wasser 5 l 1,89 € (0,38 €/l, Baumarkt), 1:1 mit Leitungswasser gemischt ≈ 0,19 €/l."
    },
    "zeit": {
     "ueblich_min": 1,

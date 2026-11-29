@@ -12,3 +12,4 @@
 - b5_eigenmarken.json fertig (db20–db22). Nächster: b6_technik (db23–db28), b7_irrtuemer (db29–db35).
 - b6_technik.json fertig (db23–db28). Nächster: b7_irrtuemer, dann Builder.
 - b7_irrtuemer.json fertig (db29–db35). Nächster: Builder bau-dasselbe-billiger.py
+- FERTIG: daten/dasselbe-billiger.json gebaut mit arbeit/umdieecke/bau-dasselbe-billiger.py (35 Kniffe, 7 Unterthemen, 35/35 geprüft, 110 KB). Händlernamen aus kosten.hinweis entfernt (nur Laden-Art). bild überall null. Nur noch Bericht an Aufrufer.
