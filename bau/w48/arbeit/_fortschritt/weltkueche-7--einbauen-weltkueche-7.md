@@ -24,3 +24,5 @@ Start: 2026-11-29
 - [x] gegenprobe.js: Erwartung #/favoriten ergänzt; Longtasks alt/neu gleich (0 unter 4x Drossel, einmal 61 ms = Schwankung)
 - [x] Symbole: 31 neue Gerichte fielen auf 'eintopf' zurück + ~50 offensichtlich falsche (Pfannkuchen=süß, Croissant=Blatt …) -> SYMBOL_FEST.update in bau_app.py; Version jetzt weltkueche-7-4b36c381. Nächster Schritt: README, Schlussläufe
 - [x] README Fassung 7; Länderkarte bei Verweis-Ländern zeigt Landesnamen des Gerichts (index 'rn')
+- [x] Dunkel-Bilder ok; Zufall-Karte Plakette auf eigener Zeile. Schlussbau 194 Länder, 788 Gerichte, Version weltkueche-7-d2af9ba6. Nächster Schritt: Schlussläufe aller Tests
+- [x] Schlussläufe: pruefung 162 ok, logik 22 ok, offline 94 ok, gegenprobe siehe werkzeug-wk7/lauf-gegenprobe.txt. Version weltkueche-7-d2af9ba6. Nächster Schritt: Bericht

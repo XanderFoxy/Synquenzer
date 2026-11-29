@@ -10,7 +10,7 @@
  * @typedef {{b:number,h:number,klassen:Uint8Array,vertrauen:Uint8Array}} KlassenKarte
  * @typedef {{x:number,y:number,b:number,h:number}} Rechteck                         normiert 0..1 (Quelle)
  * @typedef {{id:string,box:Rechteck,landmarken:Float32Array,punkte5:Float32Array,sicherheit:number,augenAbstandPx:number}} Gesicht
- * @typedef {{id:string,art:'entfernen'|'auffrischen',px:{x:number,y:number,b:number,h:number},rasterId:string,maskeId:string,verfahren:string,erstellt:number}} Flicken
+ * @typedef {{id:string,art:'entfernen'|'auffrischen'|'serie',px:{x:number,y:number,b:number,h:number},rasterId:string,maskeId:string,verfahren:string,erstellt:number}} Flicken
  * @typedef {{zuschnitt:Rechteck,drehung:number,viertel:0|1|2|3,spiegelnH:boolean,spiegelnV:boolean}} Geometrie
  * @typedef {{quelle:string,modus:'plus'|'minus'|'schnitt',params:object,rasterId?:string}} MaskenTeil
  * @typedef {{id:string,teile:MaskenTeil[],weich:number,verfeinern:boolean,umkehren:boolean,rasterId?:string,v?:2}} MaskenRef   v 2 = Masken-Liste (masken.js)
@@ -23,7 +23,7 @@
  * @typedef {{setze(params:object):void,zerstoere():void}} UIHandle
  */
 
-export const VERSION = '1.0.0-a';
+export const VERSION = '1.0.0';
 export const ARBEITS_KANTE = 2048;   // lange Seite Arbeitsbild (Vorschau, Masken)
 export const ANALYSE_KANTE = 1024;   // lange Seite Analysebild
 export const KACHEL = 1024;          // Export-Kachel ohne Rand
@@ -42,6 +42,8 @@ export const STUFE = Object.freeze({
   KUNST: 88,
   // 1.0 Licht formen (labor.js): Licht und Kontur auf einen Tipp, direkt nach dem Kunstwerk, vor den lokalen Masken
   LICHTFORM: 89,
+  // 1.0 Bestes Gesicht aus der Serie (serie.js): Flicken VOR der Retusche – das getauschte Gesicht ist Grundlage für alles Weitere
+  SERIE: 5,
 });
 
 /** Schritt-Arten. */
@@ -52,13 +54,14 @@ export const ART = Object.freeze({
   MEHRBAND: 'mehrband', PLASTIK: 'plastik', BEREICH: 'bereich', HAARFARBE: 'haarfarbe', FOKUS: 'fokus',
   KUNST: 'kunst',   // 0.8
   LICHTFORM: 'lichtform',   // 1.0
+  SERIE: 'serie',   // 1.0 Bestes Gesicht aus der Serie
 });
 
 export const STUFE_VON_ART = Object.freeze({
   'auto-ton': STUFE.BELICHTUNG, regler: STUFE.TON, kurve: STUFE.KURVE, hsl: STUFE.HSL, look: STUFE.LOOK,
   lokal: STUFE.LOKAL, schaerfe: STUFE.DETAILS, rauschen: STUFE.DETAILS, effekte: STUFE.EFFEKTE,
   entfernen: STUFE.RETUSCHE, auffrischen: STUFE.RETUSCHE,
-  mehrband: STUFE.DETAILS, plastik: STUFE.PLASTIK, bereich: STUFE.BEREICH, haarfarbe: STUFE.HAARFARBE, fokus: STUFE.FOKUS, kunst: STUFE.KUNST, lichtform: STUFE.LICHTFORM,
+  mehrband: STUFE.DETAILS, plastik: STUFE.PLASTIK, bereich: STUFE.BEREICH, haarfarbe: STUFE.HAARFARBE, fokus: STUFE.FOKUS, kunst: STUFE.KUNST, lichtform: STUFE.LICHTFORM, serie: STUFE.SERIE,
 });
 
 /** Klassen der Mehrklassen-Segmentierung. */

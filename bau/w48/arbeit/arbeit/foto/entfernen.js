@@ -138,7 +138,7 @@ export function federMaske(maske, rand) {
   return f;
 }
 /** Differenz-Feld vom Rand ins Loch ausbreiten (Push-Pull, glatt) → Farbe/Helligkeit passen nahtlos. */
-function ausbreiten(wert, bekannt, b, h) {
+export function ausbreiten(wert, bekannt, b, h) {
   const stufen = [{ w: wert, k: bekannt, b, h }];
   while (Math.max(stufen[stufen.length - 1].b, stufen[stufen.length - 1].h) > 2) {
     const s = stufen[stufen.length - 1], B = Math.ceil(s.b / 2), H = Math.ceil(s.h / 2), w = new Float32Array(B * H), k = new Float32Array(B * H);
@@ -235,10 +235,10 @@ function glTextur(gl, id, bild) {
   for (const [p, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, p, v);
   gl.bindTexture(gl.TEXTURE_2D, null); m.set(id, t); return t;
 }
-/** Stufe für Flicken-Schritte. arten erweiterbar (hoch.js kann 'auffrischen' mitnutzen, gleicher Flicken-Aufbau). */
-export function flickenStufe(arten = [ART.ENTFERNEN], name = 'retusche') {
+/** Stufe für Flicken-Schritte. arten erweiterbar (hoch.js 'auffrischen', 1.0 serie.js 'serie' in eigener Stufe vor der Retusche). */
+export function flickenStufe(arten = [ART.ENTFERNEN], name = 'retusche', stufe = STUFE.RETUSCHE) {
   return {
-    name, stufe: STUFE.RETUSCHE, arten, mischtSelbst: false,
+    name, stufe, arten, mischtSelbst: false,
     aktiv: (s) => !!s.params?.flicken?.rasterId,
     rand: () => 0,
     rendere(ctx, ein, s) {

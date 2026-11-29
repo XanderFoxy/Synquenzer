@@ -15,3 +15,13 @@ Arbeitsordner Prüfung: scratchpad/arbeit/musik/hits-pruef2/
 - FUND F1: „A Song of Joy“ (Miguel Ríos) mischt 5 Halbmonats- + 4 Wochenlisten; Karte 1971 sagt „insgesamt 9 Wochen auf Platz 1“ (falsche Einheit). Einziger Fall mit gemischtem Rhythmus. -> Fix in bau_extra.py (ex.gm) + e2-kalender.js
 - Hinweis: de-Wiki 1990-Seite nennt Sadeness bis 17.01.1991, 1991-Seite bis 27.01. -> App folgt 27.01 (11 Wochen, en stimmt) ok
 ## Nächster Schritt: (2) 30 Steckbriefe
+## Stand 2 – (2) 30 Steckbriefe geprüft (pruef_k.py, waehle_k.py Seed 4711, steckbrief-stichproben.json, steckbrief-wiki.json, Rohseiten roh-k/)
+- Parser: Charttabelle/Charteintrag (nur Singles) + Infobox Chartplatzierungen ({{Charts|DE|..|TT.MM.JJJJ}})
+- FEHLER (zu berichtigen in daten/kuenstler-*.json):
+  K1 Billy Preston: erster_hit_de „I Want to Hold Your Hand“ 1964 FALSCH -> „Get Back“ (The Beatles mit Billy Preston) 1969, DE 1
+  K2 Kylie Minogue: „The Loco-Motion“ 1987 FALSCH (1987 = AU-Fassung; DE-Fassung 1988, Jahrescharts 1988) -> „I Should Be So Lucky“ 1988, DE 1 (Platz 1 ab 11.04.1988)
+  K3 Richard Sanderson: „Reality“ Jahr 1987 -> Einstieg DE 15.03.1982 (zunächst Platz 20), Platz 1 erst 1987 nach Wiederveröffentlichung -> jahr 1982, datum_einstieg 1982-03-15
+  K4 AK Ausserkontrolle: früher als „Jim Beam & Voddi“ (Einstieg 19.05.2017) kam „Gift“ (Kontra K feat. BTNG & AK Ausserkontrolle, VÖ 21.04.2017, DE 59) -> als Gast-Hit vermerken
+  K5 Donna Summer: „Lady of the Night“ 1974 = NL-VÖ; DE-VÖ 10.03.1975 -> DE-Jahr 1975
+- OK (26): Guess Who, Trini Lopez, Streisand, Paul Simon, Greenbaum, Marshall Hain, B.J. Thomas, Skeeter Davis(null), Jesus Loves You, Tic Tac Toe, Werner Wichtig, Truck Stop, John Farnham, Dusty Springfield, Die Doofen, Baddiel/Skinner(null), Nightcrawlers, Milow, Kollegah (auch „seit 2025 Felix Blume“ belegt), Demi Lovato, Fonsi, Riton, Beyoncé, Ellie Goulding, Gracie Abrams (en: DE 73 schon Okt. 2024), AK „DramaKing“ belegt
+- NÄCHSTER: Volltest „erster Hit gehört zu anderem Interpreten“ (Billy-Preston-Muster) über alle 1133, dann Stile

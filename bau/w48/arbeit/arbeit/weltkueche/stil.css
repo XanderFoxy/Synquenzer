@@ -612,5 +612,6 @@ em.vorsicht { font-style: normal; border-bottom: 2px dotted var(--safran); }
 .hl-herz { top: auto; bottom: 6px; right: 6px; }
 .zufall-karte { position: relative; }
 .zufall-karte .herz { top: 8px; right: 8px; }
-.zufall-karte .plakette { margin-top: 6px; }
+.zufall-karte small { display: block; }
+.zufall-karte .plakette { margin-top: 8px; }
 @media (prefers-reduced-motion: reduce) { .herz svg, .warum summary::after { transition: none; } }

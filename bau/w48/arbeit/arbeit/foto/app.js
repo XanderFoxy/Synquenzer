@@ -565,7 +565,7 @@ export async function starte(wurzel, opts = {}) {
     let h = null, unterdruecke = false;
     const zu = () => { hilfeEl.classList.remove('an'); };
     wurzel.addEventListener('pointerdown', (e) => {
-      zu(); const b = e.target.closest('button[data-hilfe], button[title]');
+      zu(); unterdruecke = false; const b = e.target.closest('button[data-hilfe], button[title]');
       if (!b || b.closest('#verlauf') || b.matches('[data-b="vorher"]') || e.target.closest('.rg-z')) return;
       const text = b.dataset.hilfe || b.getAttribute('title'); if (!text) return;
       clearTimeout(h?.timer); h = { b, x: e.clientX, y: e.clientY, timer: setTimeout(() => {
