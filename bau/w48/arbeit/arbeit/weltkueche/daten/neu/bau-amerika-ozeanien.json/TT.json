@@ -1,0 +1,45 @@
+{
+"land": "Trinidad und Tobago", "iso2": "TT",
+"referenz": {
+ "name_des_gerichts": "Doubles (Fladenbrot mit Kichererbsen-Curry)",
+ "schon_vorhanden": true,
+ "warum": "Trinidad und Tobago hat kein amtliches Nationalgericht; die englische Wikipedia nennt Doubles, Pelau, Bake and Shark und Roti. Doubles sind davon das bekannteste und alltäglichste Gericht, das man im ganzen Land an Straßenständen bekommt, und stehen für die indisch-karibische Mischung der Küche. Ehrlich zum Streit: Viele nennen Pelau (vorhanden) oder Callaloo mit Krabben als Nationalgericht.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Doubles (food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Doubles_(food)"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Bake and Shark (frittiertes Brot mit Fisch)",
+ "original": "Bake and shark",
+ "kurz": "Ein knusprig frittiertes, aufgeschnittenes Brot mit gewürztem, ausgebackenem Fisch, belegt mit Salat, Ananas und vielen Soßen – das Strandessen von Maracas Bay. Hinweis: Viele Haiarten sind bedroht; zu Hause besser einen anderen festen Fisch nehmen.",
+ "herkunft": "Bake and Shark ist laut englischer Wikipedia ein beliebtes Strandgericht, vor allem an der Maracas Beach an der Nordküste Trinidads und an der Store Bay auf Tobago, besonders am Wochenende. Die „bake“ ist ein in Öl ausgebackener Teig, wie er in der englischsprachigen Karibik verbreitet ist; der Fisch wird in grüner Würzpaste mariniert und paniert. Typisch ist die Theke, an der sich jeder selbst Beläge und Soßen nimmt: Tamarinde, Knoblauchsoße, Chadon beni (Langer Koriander) und Chili. Weil Haie vielerorts überfischt sind, raten Umweltgruppen zu Alternativen.",
+ "urrezept": "Ein Hefe- oder Backpulverteig wird zu Fladen ausgerollt und in Öl ausgebacken („fried bake“); Haifischfilet wird mit Limette, Knoblauch und grünen Kräutern mariniert, gemehlt und frittiert, dann ins aufgeschnittene Brot gelegt.",
+ "heute": "An Strandbuden mit Belagtheke: Kopfsalat, Tomate, Gurke, Krautsalat, Ananas und Soßen; viele Stände bieten inzwischen auch andere Fische an.",
+ "echt_tipps": ["Fisch über Nacht in „green seasoning“ (Chadon beni, Knoblauch, Thymian, Frühlingszwiebel, Limette) marinieren", "Statt Hai festen, nachhaltig gefangenen Fisch (z. B. Seelachs, Kabeljau oder Mahi-Mahi) nehmen", "Teig dünn ausrollen, er bläht beim Ausbacken auf", "Knoblauch- und Tamarindensoße selbst anrühren"],
+ "bv": ["Maracas Bay, Trinidad|Strand an der Nordküste mit Reihen von Bake-and-Shark-Buden."],
+ "z": ["300|g|Weizenmehl", "2|TL|Backpulver", "1|TL|Zucker", "0.5|TL|Salz", "30|g|Butter", "180|ml|Wasser", "600|g|festes Fischfilet (traditionell Hai, besser nachhaltiger Fisch), in 4 Stücken", "2|Stk|Limetten", "1|Bund|Langer Koriander (Chadon beni) oder Koriander", "4|Zehen|Knoblauch", "2|Zweige|Thymian", "100|g|Mehl zum Wenden", "1|l|Öl zum Ausbacken", "1|Stk|Kopfsalat", "2|Stk|Tomaten", "4|Scheiben|Ananas", "4|EL|Mayonnaise mit Knoblauch", "2|EL|Tamarindenpaste mit etwas Zucker verrührt", "1|TL|scharfe Chilisoße"],
+ "portionen": 4,
+ "schritte": ["Koriander, Knoblauch, Thymian und Saft einer Limette mit etwas Salz fein pürieren; Fisch damit einreiben und mindestens 2 Stunden marinieren.", "Mehl, Backpulver, Zucker und Salz mischen, Butter einreiben, Wasser zugeben und zu einem weichen Teig kneten. 20 Minuten ruhen lassen.", "Teig in 4 Stücke teilen und zu Fladen von 12 cm ausrollen. In 180 °C heißem Öl je Seite 1–2 Minuten ausbacken, bis sie aufgehen. Abtropfen lassen.", "Fisch im Mehl wenden und im heißen Öl 4–5 Minuten goldbraun ausbacken.", "Brote seitlich aufschneiden, mit Fisch, Salat, Tomate und Ananas belegen.", "Mit Knoblauchmayonnaise, Tamarindensoße und Chilisoße servieren."],
+ "zeit_min": 60, "schwierigkeit": "mittel",
+ "q": ["Trinidad and Tobago cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine", "Bake and shark – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bake_and_shark"],
+ "wb": false, "wbg": "Außerhalb Trinidads und Tobagos kaum bekannt."
+},
+{
+ "name": "Dhalpuri-Roti mit Curry-Hähnchen",
+ "original": "Dhalpuri roti with curry chicken",
+ "kurz": "Ein weiches, dünnes Fladenbrot mit einer Füllung aus gemahlenen gelben Spalterbsen, um Curry-Hähnchen mit Kartoffeln gewickelt – das Mittagessen, das die indisch-karibische Küche Trinidads ausmacht.",
+ "herkunft": "Roti kam mit den indischen Vertragsarbeitern nach Trinidad, die ab 1845 auf die Zuckerrohrplantagen geholt wurden; heute stellt ihre Nachkommenschaft einen großen Teil der Bevölkerung. Die englische Wikipedia nennt Roti – vor allem Dhalpuri und Paratha („buss-up-shut“) – als Hauptgericht und als „wrap roti“ als beliebtes Straßenessen. Das Dhalpuri ist mit fein gemahlenen, gewürzten gelben Spalterbsen gefüllt; als Wickel um Curry gegessen, ist es eine karibische Weiterentwicklung.",
+ "urrezept": "Gelbe Spalterbsen werden gekocht, mit Kreuzkümmel (geera) und Knoblauch fein gemahlen und in einen Teig aus Mehl, Backpulver und Wasser eingeschlossen; das Brot wird dünn ausgerollt und auf einer heißen Eisenplatte (tawa) mit Öl gebacken.",
+ "heute": "In Roti-Shops im ganzen Land: Curry-Huhn, -Ziege, -Garnelen oder Kürbis, mit Mango-Chutney und Chilisoße; mittags oft als Wrap zum Mitnehmen.",
+ "echt_tipps": ["Spalterbsen nur weich, nicht matschig kochen und gut trocknen lassen, sonst reißt das Roti", "Füllung sehr fein mahlen", "Roti dünn ausrollen und auf heißer Pfanne mit etwas Öl backen", "Curry mit Grünzeug-Würzpaste (green seasoning) und karibischem Currypulver"],
+ "bv": [],
+ "z": ["150|g|gelbe Spalterbsen", "1|TL|gemahlener Kreuzkümmel", "2|Zehen|Knoblauch", "1|TL|Salz für die Füllung", "400|g|Weizenmehl", "2|TL|Backpulver", "1|TL|Salz", "250|ml|Wasser", "6|EL|Öl", "800|g|Hähnchenschenkel ohne Knochen, gewürfelt", "3|EL|karibisches Currypulver", "1|Stk|Zwiebel", "3|Zehen|Knoblauch für das Curry", "2|Stk|Kartoffeln, gewürfelt", "400|ml|Wasser für das Curry", "1|Stk|Scotch-Bonnet-Chili"],
+ "portionen": 4,
+ "schritte": ["Spalterbsen in Salzwasser 15–20 Minuten bissfest kochen, sehr gut abtropfen und trocknen lassen, mit Kreuzkümmel, Knoblauch und Salz im Mixer fein mahlen.", "Mehl, Backpulver und Salz mit Wasser zu einem weichen Teig kneten, in 6 Kugeln teilen und 30 Minuten ruhen lassen.", "Für das Curry Zwiebel und Knoblauch in 2 EL Öl anschwitzen, Currypulver mit etwas Wasser zur Paste rühren und 2 Minuten mitrösten, Hähnchen zugeben und anbraten. Kartoffeln, Wasser und ganze Chili zugeben, 30 Minuten köcheln.", "Jede Teigkugel flach drücken, 2 EL Füllung in die Mitte geben, Teig darüber verschließen und vorsichtig zu dünnen Fladen (25 cm) ausrollen.", "In einer großen Pfanne ohne Fett backen, wenden, mit Öl bestreichen und auf beiden Seiten gefleckt backen.", "Curry in die Mitte eines Roti geben, einschlagen und warm essen."],
+ "zeit_min": 100, "schwierigkeit": "anspruchsvoll",
+ "q": ["Trinidad and Tobago cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine", "Roti – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Roti"],
+ "wb": false, "wbg": "Karibisches Roti ist außerhalb der Karibik und ihrer Gemeinden in Kanada, den USA und Großbritannien kaum verbreitet."
+}
+]
+}

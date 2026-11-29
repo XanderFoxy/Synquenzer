@@ -7,4 +7,4 @@ Start 2026-11-29. Arbeitsordner: scratchpad/arbeit/autark/daten/
 - [ ] wissen.json
 - [ ] JSON prüfen
 Netz: en.wikipedia.org, korg.com, roland.com per curl OK; boss.info, teenage.engineering, arturia, elektron, behringer, zoomcorp per curl gesperrt (000) -> WebFetch/WebSearch testen.
-Nächster Schritt: Specs korg.com/roland.com per curl ziehen
+Nächster Schritt: WebSearch für gesperrte Hersteller (Boss, TE, Arturia, Elektron, Behringer, Zoom, Novation, Focusrite, Yamaha AG06/SEQTRAK). Belege: daten/roh/belege_hersteller.md
