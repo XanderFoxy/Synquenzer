@@ -240,7 +240,7 @@ K.append({
  "geheimtipp": {
   "produkt": "Aroma – Die Kunst des Würzens",
   "hersteller": "Thomas A. Vierich und Thomas A. Vilgis (Herausgeber: Stiftung Warentest)",
-  "jahr": "2012 (inzwischen 4. Auflage)",
+  "jahr": "vor 2013 (Goldene Feder 2013; inzwischen 4. Auflage)",
   "deutsche_ausgabe": "Original Deutsch, Stiftung Warentest.",
   "preis_ca_eur": 40,
   "preis_hinweis": "Schätzung, nicht geprüft",
@@ -331,7 +331,7 @@ K.append({
  "geheimtipp": {
   "produkt": "The Bread Baker's Apprentice",
   "hersteller": "Peter Reinhart",
-  "jahr": 2001,
+  "jahr": "2001 (aus Wissen; ausgezeichnet 2002)",
   "deutsche_ausgabe": "keine deutsche Ausgabe belegt (nicht geprüft)",
   "preis_ca_eur": 30,
   "preis_hinweis": "Schätzung, nicht geprüft",
