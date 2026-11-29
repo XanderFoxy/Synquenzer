@@ -37,7 +37,7 @@ def ist_compilation(typ, titel):
     s = (typ + ' ' + titel).lower()
     return any(x in s for x in ['compilation', 'greatest hits', 'best of', 'kompilation', 'hits of', 'golden hits', 'the very best', 'collection'])
 def kurzlabel(s):
-    s = re.sub(r'\s*/\s*', ', ', s or '').strip(' ,*')
+    s = re.sub(r'\s*[/|]\s*', ', ', s or '').strip(' ,*')
     return s[:120] or None
 out = []
 stats = {'geprueft': 0, 'aus_wissen': 0}

@@ -174,6 +174,34 @@ async function lauf(browser, name, vp) {
   await page.waitForSelector('.ergebnis');
   ok(await page.locator('.ergebnis .punktzahl').count() === 1, 'Quiz bis zum Ergebnis: ' + (await page.locator('.ergebnis .punktzahl').textContent()));
 
+  if (name === 'hochkant') {
+    // Unterbrechung (Mitteilung/App-Wechsel): Countdown hält an; wirft das iPhone die Seite weg, geht es bei derselben Frage weiter
+    await geh('#/quiz/1');
+    await page.waitForSelector('.antwort');
+    for (let q = 0; q < 3; q++) {
+      await page.waitForTimeout(480);
+      await page.locator('.antwort').first().tap();
+      await page.waitForSelector('.erklaerung');
+      if (q < 2) { await page.locator('[data-q="weiter"]').tap(); await page.waitForTimeout(100); }
+    }
+    const punkteVor = await page.locator('.quiz-punkte').textContent();
+    await page.evaluate(() => {
+      Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' });
+      Object.defineProperty(document, 'hidden', { configurable: true, get: () => true });
+      document.dispatchEvent(new Event('visibilitychange'));
+      window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true }));
+    });
+    await page.waitForTimeout(2800);
+    ok((await page.locator('.auto-leiste.angehalten').count()) === 1 && (await page.locator('.quiz-kopf span').first().textContent()).includes('Frage 3'), 'Quiz: im Hintergrund hält der Countdown an');
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForSelector('.antwort');
+    ok((await page.locator('.quiz-kopf span').first().textContent()).includes('Frage 4 von 10') && (await page.locator('.quiz-punkte').textContent()) === punkteVor, `Quiz: nach Neuladen weiter bei Frage 4 (${punkteVor})`);
+    await geh('#/lernen');
+    await geh('#/quiz/1');
+    await page.waitForSelector('.antwort');
+    ok((await page.locator('.quiz-kopf span').first().textContent()).includes('Frage 1 von 10'), 'Quiz: in der App verlassen = neue Runde');
+  }
+
   // Zeitreise: ziehen
   await geh('#/zeitreise');
   await page.waitForSelector('.zr-karte');

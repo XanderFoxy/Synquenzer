@@ -93,15 +93,21 @@ def charts_de_art(w, land='DEU-S'):
     return None
 def charts_en_art(w):
     out = {}
-    for land, muster in [('DE', r'(?:West ?Germany|Germany)'), ('US', r'Billboard ?(?:hot ?100|100)'), ('UK', r'UK(?:singles)?')]:
-        m = re.search(r'\{\{\s*single chart\s*\|\s*' + muster + r'\s*\|\s*(\d+)', w or '', re.I)
+    w = w or ''
+    cut = re.search(r'(?im)^=+\s*(?:year-end|end-of-year|decade-end|all-time)|(?i:\|\+\s*year-end)|(?i:!.*year-end)', w)
+    wk = w[:cut.start()] if cut else w
+    for land, muster in [('DE', r'(?:West ?Germany|Germany|GfK)'), ('US', r'Billboard ?(?:hot ?100|100)'), ('UK', r'UK(?:singles)?')]:
+        m = re.search(r'\{\{\s*single chart\s*\|\s*' + muster + r'\s*\|\s*(\d+)', wk, re.I)
         if m: out[land] = int(m.group(1)); continue
-        if land == 'DE':
-            m = re.search(r'West Germany[^\n]*\n?\s*\|\|?\s*(?:style="[^"]*"\s*\|\s*)?(\d{1,3})\b', w or '')
-            if m: out[land] = int(m.group(1))
-        if land == 'US':
-            m = re.search(r"US ''Billboard'' Hot 100[^\n]*\n?\s*\|\|?\s*(?:style=\"[^\"]*\"\s*\|\s*)?(\d{1,3})\b", w or '')
-            if m: out[land] = int(m.group(1))
+        for row in re.split(r'\n\|-[^\n]*', wk):
+            r0 = re.sub(r'<ref[^>]*/>', '', row); r0 = re.sub(r'<ref.*?</ref>', '', r0, flags=re.S)
+            r0 = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', r0); r0 = re.sub(r"''+", '', r0)
+            zellen = [z.strip() for z in re.split(r'\|\||\n[|!]', r0) if z.strip()]
+            if len(zellen) < 2: continue
+            kopf = ' '.join(zellen[:-1]); letzte = re.sub(r'^[^|]*\|', '', zellen[-1]).strip() if '=' in zellen[-1].split('|')[0] else zellen[-1]
+            if not re.fullmatch(r'\d{1,3}', letzte): continue
+            if land == 'US' and re.search(r'\bUS\b', kopf) and 'Hot 100' in kopf and not re.search(r'(?i)year|cash box|record world|adult|easy|r&b|soul|country|dance', kopf): out['US'] = int(letzte); break
+            if land == 'DE' and re.search(r'(?i)west germany|^germany|\bgermany\b', kopf) and not re.search(r'(?i)year', kopf): out['DE'] = int(letzte); break
     return out
 def de_label_text(w):
     # Label aus dem Fließtext: "(Polydor #52 475)" o. ä. – nur wenn eindeutig
