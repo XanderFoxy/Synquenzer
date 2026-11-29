@@ -16,11 +16,11 @@
 .bl-wahl.ohne { border-style: dashed; }
 .bl-wahl[aria-selected="true"] { background: linear-gradient(145deg, var(--gold-hell), var(--gold) 55%, var(--gold-tief)); color: #351a05; border-color: rgba(247, 226, 166, .7); box-shadow: 0 8px 20px rgba(0, 0, 0, .3); }
 .bl-wahl[aria-selected="true"] small { color: #5a3a12; }
-.bl-info { margin-top: 10px; }
-.bl-info-kopf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
-.bl-info-kopf strong { font-size: 15.5px; line-height: 1.35; }
-.bl-info p { margin: 6px 0 0; font-size: 14.5px; }
-.bl-info .fakten { margin-top: 8px; }
+.bl-info { margin-top: 10px; padding: 10px 14px 2px; border-radius: 16px; background: rgba(255, 255, 255, .04); border: 1px solid var(--linie); }
+.bl-info-kopf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; padding-bottom: 8px; }
+.bl-info-kopf strong { font-size: 14.5px; line-height: 1.35; }
+.bl-mehr summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--gold-hell); font-weight: 700; font-size: 14px; }
+.bl-mehr .fakten { margin: 0 0 12px; }
 .bl-zoom { flex: none; display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid var(--linie); }
 .bl-zoom button { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: var(--gold-hell); cursor: pointer; }
 .bl-zoom button:active { transform: scale(.92); }

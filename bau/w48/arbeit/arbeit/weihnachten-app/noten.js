@@ -1043,14 +1043,14 @@
   }
 
   function infoHtml(e, w) {
-    var f = e[w] || {}, fakten = [];
-    if (f.tonart) fakten.push(['Tonart', f.tonart]);
-    if (f.takt) fakten.push(['Takt', f.takt]);
-    if (f.begleitung) fakten.push(['Klaviersatz', f.begleitung]);
+    var f = e[w] || {}, mehr = [];
+    if (f.fassung && f.fassung !== f.etikett) mehr.push(['Fassung', f.fassung]);
+    if (f.begleitung) mehr.push(['Klaviersatz', f.begleitung]);
+    if (f.tonart) mehr.push(['Tonart', f.tonart + (f.takt ? ' · ' + f.takt + '-Takt' : '')]);
     var titel = w === 'original' ? (f.etikett || knopfName(e)) : (f.etikett || 'Heute übliche Fassung');
-    return '<section class="karte bl-info"><div class="bl-info-kopf"><strong>' + esc(titel) + '</strong>' + (f.stufe ? stufePille(f.stufe) : '') + '</div>' +
-      (f.fassung && f.fassung !== f.etikett ? '<p>' + esc(f.fassung) + '</p>' : '') +
-      (fakten.length ? '<dl class="fakten">' + liste(fakten, function (k) { return '<div><dt>' + esc(k[0]) + '</dt><dd>' + esc(k[1]) + '</dd></div>'; }) + '</dl>' : '') + '</section>';
+    return '<div class="bl-info"><div class="bl-info-kopf"><strong>' + esc(titel) + '</strong>' + (f.stufe ? stufePille(f.stufe) : '') + '</div>' +
+      (mehr.length ? '<details class="bl-mehr"><summary>Fassung und Klaviersatz</summary><dl class="fakten">' +
+        liste(mehr, function (k) { return '<div><dt>' + esc(k[0]) + '</dt><dd>' + esc(k[1]) + '</dd></div>'; }) + '</dl></details>' : '') + '</div>';
   }
   function linkText(s) {
     // URLs im Quellentext anklickbar machen, Rest als Text

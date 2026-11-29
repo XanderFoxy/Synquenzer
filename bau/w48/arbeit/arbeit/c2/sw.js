@@ -6,7 +6,7 @@
 // 0.4.0: wuensche.js (Wünsche-Kanal zu Claude) und neu.json („Neu in dieser Version“) gehören zur Schale – neu.json kommt so mit jeder Version frisch.
 // 0.5.0: keine Eintipp-Übungen mehr (Ergänzen → Auswählen/Sortieren/Zuordnen) – neuer Daten-Cache fs-daten-v3, damit keine alten Übungsdateien aus dem Zwischenspeicher kommen.
 // 0.6.0: Übungen unter C1 durch C1/C2-Übungen ersetzt, zwei neue Lese-Sets – Daten-Cache fs-daten-v4, damit die neuen Übungsdateien sofort ankommen.
-// 0.7.0: nach einer Antwort von selbst weiter (Zeitbalken, Tippen hält an); Quiz-Zeit und Aufnahme pausieren bei Unterbrechung sauber.
+// 0.7.0: nach einer Antwort von selbst weiter (Zeitbalken, Tippen hält an, Schutz gegen Doppeltipp); Quiz-Zeit und Aufnahme pausieren bei Unterbrechung sauber; Redemittel beim Sprechen in die Notizen.
 // Anfragen an die Datenbank (anderer Ursprung) gehen nie durch den Worker. Ab 0.4.0 lädt die App nach einem Wechsel des Workers
 // beim nächsten Seitenwechsel neu (app.js), damit nie alte und neue Module gemischt laufen.
 // Neue Fassung: VERSION hochzählen (und in app.js), dann lädt der nächste Start die Schale neu.

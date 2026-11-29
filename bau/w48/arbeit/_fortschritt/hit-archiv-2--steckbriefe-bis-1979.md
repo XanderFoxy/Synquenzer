@@ -15,3 +15,5 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - s2_titel.py (de/en-Artikeltitel je Interpret), s3_hole.py (action=raw, Cache roh/de, roh/en, Weiterleitungen folgen)
 - hole.py (action=raw-Cache roh/<lang>/, suche() über rest.php search), s2_titel.py läuft -> titel.json (Name -> de/en-Artikel; Prüfung: Artikel nennt einen Hit-Titel; Listen/BKL abgelehnt); s2.log
 - s3_fakten.py geschrieben (Infobox/Personendaten/Charteintrag DE/Singles-Listen/frühere Namen -> fakten.json), noch nicht gelaufen
+- s2_titel.py überarbeitet (Archiv-Links streng mit Hit-Titel, Namensvarianten locker, Suche nur bei Namensgleichheit), läuft neu -> titel.json
+- s4_baue.py geschrieben (Herkunft/aktiv_seit/art/stil/vorher/erster_hit_de aus de-Charttabelle + Nr.1-Liste 1954–79 + Archiv; Durchbruch-Satz; Video; Quellen) -> steckbriefe_roh.json; hand.json für Handkorrekturen

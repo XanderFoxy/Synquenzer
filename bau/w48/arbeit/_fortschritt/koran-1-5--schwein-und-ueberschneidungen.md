@@ -12,4 +12,6 @@ Arbeitsordner: religion/v2/dossiers-1-5/ (Bausteine in _bau_ueb/, Web-Auszüge i
 - [x] Teil B: ueb_teil1.py (29 Einträge: Flut, Siebenschläfer, Dhul-Qarnain, Gog/Magog, Tonvögel, Schwester Aarons, Haman, Talut, Kain/Abel, Abraham, Saba, 2:93, Brücke, Harut/Marut, Aschura, Freitag, Götter Noahs, Lat/Uzza/Manat, Allah-Hochgott, Hubal, Halbmond, Zeitgeist, Sternschnuppen, Mondspaltung, Elefant, Aton, Qumran, Birmingham, Urschrift)
 - [x] ueb_teil2.py (22 Einträge Adam/Eva + Elohim/Allah)
 - [x] ueb_teil3.py (26 Einträge Kaaba, Entstehung, Religionsvergleich, Schwein 19-23, ...), ueberschneidungen_bau.py (Quelle automatisch aus Zielabschnitt; AUSLASSEN-Liste) -> dossiers-1-5/ueberschneidungen.json: 60 Einträge (36 belegt, 20 umstritten, 3 widerlegt, 1 offen); Belegprüfung Eigennamen gemacht, Korrekturen eingearbeitet
-Nächster Schritt: stichwortindex_bau.py (>=150 Stichwörter, Regex-Synonyme, Titeltreffer zuerst, max 8 je Wort) -> stichwortindex.json; dann JSON-Prüfung + Bericht
+- [x] stichwortindex_bau.py -> dossiers-1-5/stichwortindex.json: 264 Stichwörter, je max. 12 Treffer (Titel zuerst), Pflichtwörter drin
+- [x] JSON-Prüfung aller drei Dateien mit python3: OK
+FERTIG – nächster Schritt: keiner (Bericht an Hauptsitzung). Hinweis: schwein-ergaenzung an schwein.json anhängen (Index 20-23), sonst zeigen 6 Ziele ins Leere.
