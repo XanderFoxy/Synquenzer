@@ -1,0 +1,36 @@
+{
+"land": "Oman", "iso2": "OM",
+"referenz": {
+ "name_des_gerichts": "Shuwa (Lamm aus der Erdgrube)",
+ "schon_vorhanden": true,
+ "warum": "Shuwa wird als Nationalgericht Omans genannt und ist das große Gemeinschaftsessen zum Opferfest, oft für ein ganzes Dorf. Kein ernsthafter Streit; im Alltag sind Machboos, Fisch und Harees häufiger. Die Küstenküche wird hier mit Mashuai ergänzt.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Oman: shuwa|https://en.wikipedia.org/wiki/National_dish", "Omani cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Omani_cuisine"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Mashuai (gegrillte Königsmakrele mit Zitronenreis)",
+  "original": "Mashūai (مشوي)",
+  "kurz": "Eine ganze Königsmakrele, mit Gewürzen und Zitrone eingerieben und am Spieß oder auf dem Grill gegart, dazu Zitronenreis – das Fischgericht der omanischen Küste.",
+  "herkunft": "Oman hat eine lange Küste am Arabischen Meer und am Golf von Oman, und Fisch gehört dort zum Alltag. Mashuai ist eine ganze, am Spieß gebratene Königsmakrele (Kingfish), die mit Zitronenreis serviert wird. Gewürzt wird mit Knoblauch, Kurkuma, Kreuzkümmel und getrockneter Limette – Aromen, die vom alten Seehandel Omans mit Indien und Ostafrika erzählen.",
+  "urrezept": "Eine ganze Königsmakrele wird eingeschnitten, mit einer Paste aus Knoblauch, Gewürzen, Salz und Zitrone eingerieben und am Spieß über Holzkohle gegart. Dazu gibt es Reis, der mit Zitrone, Gewürzen und Zwiebeln gekocht wird.",
+  "heute": "Häufig werden Steaks von der Königsmakrele gegrillt oder in der Pfanne gebraten, statt den ganzen Fisch am Spieß zu garen.",
+  "echt_tipps": ["Den Fisch tief einschneiden, damit die Würzpaste eindringt", "Mindestens 30 Minuten marinieren", "Über heißer Glut grillen und nur einmal wenden", "Zitronenreis mit etwas Kurkuma, getrockneter Limette und Zitronenschale kochen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.2|kg|ganze Königsmakrele (oder 4 Steaks von Makrele oder Thun)", "4|Zehen|Knoblauch, gepresst", "1|TL|Kurkuma", "1|TL|Kreuzkümmel, gemahlen", "1|TL|Chilipulver", "1|TL|Loomi-Pulver (getrocknete Limette)", "2|Stück|Zitronen (Saft und Schale)", "3|EL|Öl", "2|TL|Salz", "400|g|Basmatireis", "1|Stück|Zwiebel, fein gehackt", "650|ml|Wasser", "2|EL|Butter oder Ghee"],
+  "portionen": 4,
+  "schritte": [
+   "Fisch säubern und auf beiden Seiten mehrmals schräg einschneiden.",
+   "Knoblauch, Kurkuma, Kreuzkümmel, Chili, Loomi, Saft einer Zitrone, Öl und 1 TL Salz zu einer Paste rühren, den Fisch innen und außen einreiben und 30 Minuten ziehen lassen.",
+   "Für den Reis Zwiebel in Butter glasig dünsten, Reis zugeben, mit Wasser, restlichem Salz, einer Prise Kurkuma, Zitronenschale und dem Saft der zweiten Zitrone aufkochen und zugedeckt 18 Minuten garen.",
+   "Fisch auf dem heißen Holzkohlegrill oder unter dem Ofengrill bei 250 °C auf jeder Seite 8–10 Minuten garen, bis er sich leicht von der Gräte löst.",
+   "Fisch auf dem Zitronenreis servieren."
+  ],
+  "zeit_min": 70, "schwierigkeit": "mittel",
+  "quellen": ["Omani cuisine – Wikipedia (englisch), Abschnitt Dishes: Mashuai|https://en.wikipedia.org/wiki/Omani_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Omans kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

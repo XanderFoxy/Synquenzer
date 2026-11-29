@@ -1,0 +1,208 @@
+[
+  {
+    "id": "licht-ueber-den-tag",
+    "kapitel": "licht",
+    "titel": "Licht über den Tag lesen",
+    "ziel": "Erkennen, welches Licht gerade herrscht, und das passende Motiv dafür wählen.",
+    "erklaerung": "Fotografieren heißt mit Licht zeichnen – und das Licht ändert sich ständig. Mittags steht die Sonne hoch: Das Licht ist hart, Schatten sind kurz und tief, Augen liegen im Dunkeln. Morgens und abends kommt es flach von der Seite und ist warm. Bei bedecktem Himmel wird die ganze Wolkendecke zu einer riesigen weichen Lampe. Wer das Licht liest, wählt zur Tageszeit das passende Motiv, statt gegen das Licht zu kämpfen.",
+    "so_gehts": [
+      "Vor dem Fotografieren auf die Schatten schauen: Sind sie scharf und dunkel (hartes Licht) oder weich und hell (weiches Licht)?",
+      "Mittags: Menschen in den Schatten stellen (Hauswand, Baum), Architektur und starke Formen fotografieren.",
+      "Bei Wolken: ideal für Porträts, Blumen, Essen und Produkte.",
+      "Morgens und abends: Landschaften, Straßen, Gesichter im warmen Seitenlicht.",
+      "Achte auf die Lichtfarbe: Morgens und abends warm, im Schatten und bei Bewölkung kühler."
+    ],
+    "profi_trick": "Im offenen Schatten – etwa am Rand eines Hauses, wo der helle Himmel noch auf das Gesicht scheint – findest du auch mittags weiches, schmeichelhaftes Licht.",
+    "typischer_fehler": "Porträts in der prallen Mittagssonne: zusammengekniffene Augen, dunkle Augenhöhlen und harte Schatten unter der Nase.",
+    "uebung": "Fotografiere denselben Gegenstand im Freien zu drei Tageszeiten (morgens, mittags, abends) von derselben Stelle. Lege die Bilder nebeneinander und beschreibe Lichtfarbe und Schatten.",
+    "interaktiv": {
+      "typ": "licht-quiz",
+      "beschreibung": "Gezeichnete Szenen (Gesicht, Haus, Baum) mit unterschiedlichen Schatten. Der Nutzer tippt an, zu welcher Tageszeit und bei welchem Wetter sie entstanden sind. Danach ein Schieberegler für die Sonnenstunde, der Schattenlänge und Farbe der Szene ändert (Overlays per Opacity)."
+    },
+    "geraete_hinweise": {
+      "ios": "Die Standard-Kamera hat keinen manuellen Weißabgleich. Auf neueren Modellen lassen sich über die Fotostile Wärme und Tonalität voreinstellen; sonst die Lichtfarbe später beim Bearbeiten anpassen.",
+      "android": "Im Pro- oder Manuell-Modus lässt sich der Weißabgleich (WB, in Kelvin) einstellen. Im Automatik-Modus gleicht die Kamera die Lichtfarbe oft zu stark aus – warme Abendstimmung wirkt dann neutral."
+    },
+    "quellen": [
+      { "titel": "Farbtemperatur (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Farbtemperatur" },
+      { "titel": "Hard and soft light (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light" }
+    ]
+  },
+  {
+    "id": "goldene-blaue-stunde",
+    "kapitel": "licht",
+    "titel": "Goldene und blaue Stunde",
+    "ziel": "Die schönsten Lichtzeiten des Tages kennen und planen.",
+    "erklaerung": "Die goldene Stunde ist die Zeit kurz nach Sonnenaufgang und kurz vor Sonnenuntergang. Die Sonne steht tief, das Licht ist warm, weich und kommt von der Seite – Haut leuchtet, Landschaften bekommen lange Schatten. Die blaue Stunde folgt nach Sonnenuntergang (und kommt vor Sonnenaufgang): Die Sonne ist unter dem Horizont, der Himmel tiefblau, und Stadtlichter sind ungefähr so hell wie der Himmel. Wie lange beide Phasen dauern, hängt von Jahreszeit und Ort ab; oft sind es nur Minuten bis knapp eine Stunde.",
+    "so_gehts": [
+      "Sonnenauf- und -untergangszeit nachschauen (Wetter-App).",
+      "Für die goldene Stunde etwa eine Stunde vor Sonnenuntergang vor Ort sein.",
+      "Für die blaue Stunde nach Sonnenuntergang nicht gehen, sondern 15 bis 40 Minuten bleiben.",
+      "In der blauen Stunde Handy aufstützen oder Stativ nutzen, Nachtmodus zulassen.",
+      "Belichtung so wählen, dass der Himmel Farbe behält und nicht weiß wird."
+    ],
+    "profi_trick": "Die besten Farben kommen oft erst, wenn die meisten Leute schon einpacken: 10 bis 20 Minuten nach Sonnenuntergang leuchten Wolken manchmal am stärksten.",
+    "typischer_fehler": "Direkt in die tiefe Sonne fotografieren und den Himmel durch zu helle Belichtung weiß ausbrennen lassen. Das goldene Licht ist dann nur noch ein heller Fleck.",
+    "uebung": "Fotografiere an einem Abend dasselbe Motiv (Straße, Haus, Baum) alle zehn Minuten von einer Stunde vor bis 40 Minuten nach Sonnenuntergang. Lege die Bilder als Reihe an.",
+    "interaktiv": {
+      "typ": "zeit-regler",
+      "beschreibung": "Gezeichnete Stadt-Silhouette mit Himmel, Fenstern und Laternen. Ein Zeitregler läuft von Nachmittag bis Nacht; Himmel, Lichtfarbe und Schatten wechseln (vorbereitete Farbebenen per Opacity). Markierte Bereiche zeigen goldene und blaue Stunde; der Nutzer tippt an, wann er auslösen würde."
+    },
+    "geraete_hinweise": {
+      "ios": "Die Wetter-App zeigt Sonnenauf- und -untergang. In der Dämmerung schaltet sich der Nachtmodus automatisch zu; die Belichtungszeit lässt sich über das Mond-Symbol anpassen.",
+      "android": "Sonnenzeiten zeigt meist die Wetter-App. In der Dämmerung den Nacht-Modus wählen oder im Pro-Modus den Weißabgleich festlegen, damit die Kamera das Blau oder Gold nicht neutralisiert."
+    },
+    "quellen": [
+      { "titel": "Goldene Stunde (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Goldene_Stunde" },
+      { "titel": "Blaue Stunde (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Blaue_Stunde" },
+      { "titel": "Golden hour (photography) (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)" }
+    ]
+  },
+  {
+    "id": "lichtrichtung",
+    "kapitel": "licht",
+    "titel": "Lichtrichtung",
+    "ziel": "Mit der Richtung des Lichts Form, Struktur und Stimmung steuern.",
+    "erklaerung": "Woher das Licht kommt, verändert alles. Frontlicht (Licht hinter dir) zeigt Farben gut, macht Gesichter aber flach. Seitenlicht modelliert: Es zeigt Formen, Falten, Holz- und Steinstruktur und gibt Volumen. Gegenlicht (Licht hinter dem Motiv) zeichnet Konturen, lässt Haare leuchten und erzeugt Silhouetten. Licht von oben wirft tiefe Schatten in die Augen, Licht von unten wirkt unheimlich.",
+    "so_gehts": [
+      "Um das Motiv herumgehen und auf die Schatten achten.",
+      "Für Volumen und Struktur: Licht von der Seite (etwa 45 bis 90 Grad).",
+      "Für leuchtende Ränder und Stimmung: Licht von hinten, Motiv vor dunklem Hintergrund.",
+      "Für saubere Farben, etwa bei Produkten: Frontlicht, aber weich.",
+      "Kann man das Motiv nicht bewegen: den eigenen Standpunkt wechseln."
+    ],
+    "profi_trick": "Bei Menschen das Gesicht leicht zum Licht drehen, bis im Auge ein kleiner heller Lichtpunkt erscheint. Dieses Glanzlicht lässt den Blick lebendig wirken.",
+    "typischer_fehler": "Immer mit der Sonne im Rücken fotografieren, weil man es so gelernt hat. Das Bild ist dann zwar hell, aber flach und ohne Tiefe.",
+    "uebung": "Stelle eine Orange oder einen Apfel auf einen Tisch und beleuchte sie mit einer Taschenlampe von vorne, von der Seite, von hinten, von oben und von unten. Fünf Fotos, fünf Wirkungen.",
+    "interaktiv": {
+      "typ": "licht-quiz",
+      "beschreibung": "Eine gezeichnete Kugel und ein Gesicht; der Nutzer zieht eine Lichtquelle per Finger um das Motiv herum. Schatten und Glanzlichter wandern mit (vorberechnete Ansichten oder einfache Verlaufs-Overlays). Danach Quiz: Aus welcher Richtung kommt das Licht in diesen fünf Bildern?"
+    },
+    "geraete_hinweise": {
+      "ios": "Bei starkem Seiten- oder Gegenlicht die Belichtung über das Sonnen-Symbol nach unten ziehen, damit die hellen Seiten nicht ausbrennen.",
+      "android": "Belichtung nach dem Antippen über den Helligkeitsregler anpassen. Manche Geräte heben Schatten automatisch stark an; im Pro-Modus bleibt der Kontrast natürlicher."
+    },
+    "quellen": [
+      { "titel": "Gegenlicht (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gegenlicht" },
+      { "titel": "Rembrandt lighting (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting" }
+    ]
+  },
+  {
+    "id": "weiches-hartes-licht",
+    "kapitel": "licht",
+    "titel": "Weiches und hartes Licht",
+    "ziel": "Verstehen, wovon die Härte des Lichts abhängt, und sie selbst verändern.",
+    "erklaerung": "Hartes Licht kommt von einer kleinen Lichtquelle (Sonne am klaren Himmel, nackte Glühbirne, Handylicht) und macht scharfe, dunkle Schatten. Weiches Licht kommt von einer großen Fläche (Wolkendecke, Fenster, weiße Wand) und macht sanfte Übergänge. Entscheidend ist die Größe der Lichtquelle im Verhältnis zum Motiv: Je größer und näher, desto weicher. Weiches Licht schmeichelt Haut und Produkten, hartes Licht wirkt grafisch und dramatisch.",
+    "so_gehts": [
+      "Härte prüfen: Halte die Hand über einen Tisch und schaue auf den Rand ihres Schattens.",
+      "Licht weicher machen: Lichtquelle näher bringen, durch einen Vorhang, Backpapier oder ein weißes Laken streuen lassen, oder über eine weiße Wand reflektieren.",
+      "Licht härter machen: Lichtquelle weiter weg, klarer Himmel, kleine Lampe ohne Schirm.",
+      "Für Haut und Essen weiches Licht wählen, für Formen, Architektur und Mode auch mal hartes."
+    ],
+    "profi_trick": "Ein Fenster mit dünnem weißen Vorhang ist eine der besten Softboxen der Welt – und kostet nichts. Je näher das Motiv am Vorhang, desto weicher das Licht.",
+    "typischer_fehler": "Glauben, eine Lampe weiter weg zu stellen mache das Licht weicher. Es wird nur dunkler und härter, weil die Lichtquelle relativ kleiner wird.",
+    "uebung": "Fotografiere ein Gesicht oder einen Gegenstand mit einer Schreibtischlampe: einmal direkt, einmal durch Backpapier gestreut, einmal gegen eine weiße Wand gerichtet. Vergleiche die Schattenkanten.",
+    "interaktiv": {
+      "typ": "regler-sim",
+      "beschreibung": "Gezeichnete Kugel auf einem Tisch, eine Lichtquelle mit Reglern für Größe und Abstand. Die Schattenkante wird je nach Einstellung schärfer oder weicher (vorbereitete Ebenen oder unscharfe Schatten-Grafik, Wechsel per Opacity). Danach Quiz: Welches Licht passt zu Porträt, Produkt, Architektur?"
+    },
+    "geraete_hinweise": {
+      "ios": "Die Taschenlampe im Kontrollzentrum lässt sich in der Helligkeit verstellen und mit Backpapier davor als kleines weiches Licht verwenden.",
+      "android": "Die Taschenlampe aus den Schnelleinstellungen kann – durch Papier oder ein Tuch gestreut – als Hilfslicht dienen. Bei manchen Geräten ist die Helligkeit regelbar."
+    },
+    "quellen": [
+      { "titel": "Hard and soft light (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light" },
+      { "titel": "Diffusor (Fotografie) (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Diffusor_(Fotografie)" }
+    ]
+  },
+  {
+    "id": "gegenlicht",
+    "kapitel": "licht",
+    "titel": "Gegenlicht meistern",
+    "ziel": "Gegen die Sonne oder ein helles Fenster fotografieren, ohne dass das Bild misslingt – als Silhouette oder mit leuchtenden Konturen.",
+    "erklaerung": "Gegenlicht ist schwer, aber oft das schönste Licht: Haare und Ränder leuchten, Gräser und Blätter glühen. Das Problem ist der große Helligkeitsunterschied. Die Kamera muss sich entscheiden: Belichtet sie auf den hellen Hintergrund, wird das Motiv dunkel (Silhouette). Belichtet sie auf das Motiv, brennt der Hintergrund aus. Die HDR-Funktion moderner Handys gleicht das teilweise aus, aber du entscheidest, welche Wirkung du willst.",
+    "so_gehts": [
+      "Entscheiden: Silhouette oder sichtbares Gesicht?",
+      "Silhouette: auf den hellen Himmel tippen, Belichtung nach unten ziehen, Motiv mit klarer Umrisslinie vor den Himmel stellen.",
+      "Gesicht sichtbar: auf das Gesicht tippen und Licht von vorne ergänzen (Reflektor, weiße Wand, helle Kleidung).",
+      "Die Sonne teilweise hinter dem Motiv verstecken, damit sie nur am Rand hervorblitzt.",
+      "Störende Lichtflecken (Reflexe) durch Abschatten der Linse mit der Hand vermeiden."
+    ],
+    "profi_trick": "Lichtreflexe wandern, wenn du dich bewegst. Ein kleiner Schritt zur Seite verschiebt den Fleck von einem Gesicht weg – oder genau dahin, wo er schön aussieht.",
+    "typischer_fehler": "Die Kamera allein entscheiden lassen: Dann wird das Gesicht grau und der Himmel trotzdem fast weiß – weder Silhouette noch Porträt.",
+    "uebung": "Stelle eine Person oder einen Gegenstand vor die tiefe Sonne oder vor ein helles Fenster. Mache eine echte Silhouette und eine Version mit aufgehelltem Motiv (weißes Papier oder Wand davor).",
+    "interaktiv": {
+      "typ": "vorher-nachher",
+      "beschreibung": "Gezeichnete Gegenlichtszene mit drei Varianten: Automatik (grau), Silhouette, aufgehellt. Der Nutzer wählt mit Tipps die Messstelle und schaltet einen virtuellen Reflektor ein; ein Trennschieber vergleicht die Ergebnisse."
+    },
+    "geraete_hinweise": {
+      "ios": "Auf den Himmel tippen und gedrückt halten sperrt die Belichtung für Silhouetten. Bei manchen Modellen lässt sich die automatische HDR-Verarbeitung in den Kamera-Einstellungen beeinflussen.",
+      "android": "Für Silhouetten auf den hellen Bereich tippen und den Helligkeitsregler senken. Die HDR-Option findet sich je nach Gerät in der Kameraleiste oder den Einstellungen."
+    },
+    "quellen": [
+      { "titel": "Gegenlicht (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gegenlicht" },
+      { "titel": "Backlighting (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Backlighting_(lighting_design)" },
+      { "titel": "Lens flare (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Lens_flare" }
+    ]
+  },
+  {
+    "id": "fensterlicht-portraet",
+    "kapitel": "licht",
+    "titel": "Fensterlicht für Porträts",
+    "ziel": "Mit einem normalen Fenster Porträts machen, die nach Studio aussehen.",
+    "erklaerung": "Ein Fenster ohne direkte Sonne ist eine große, weiche Lichtquelle. Steht eine Person seitlich davor, entsteht eine helle und eine dunklere Gesichtshälfte – das gibt Form und Tiefe. Je näher am Fenster, desto weicher und heller das Licht; je weiter weg, desto dunkler der Hintergrund. Das klassische Malerlicht mit einem kleinen Lichtdreieck auf der Schattenwange lässt sich so ganz ohne Technik nachbauen.",
+    "so_gehts": [
+      "Ein Fenster ohne direkte Sonne wählen (oder dünnen Vorhang zuziehen).",
+      "Die Person etwa einen halben bis einen Meter vom Fenster entfernt hinsetzen, im Winkel von etwa 45 Grad zum Licht.",
+      "Raumlicht ausschalten, damit keine gelben Mischlichtfarben entstehen.",
+      "Selbst so stehen, dass das Fenster seitlich ist, nicht hinter dir.",
+      "Auf das vordere Auge fokussieren, Belichtung auf die helle Gesichtsseite einstellen.",
+      "Bei zu dunkler Schattenseite einen Reflektor (weißes Papier) auf die andere Seite halten."
+    ],
+    "profi_trick": "Dreh das Gesicht langsam zwischen Fenster und Kamera hin und her und beobachte, wann auf der Schattenseite unter dem Auge ein kleines Lichtdreieck erscheint. Das ist ein klassisches, sehr schmeichelhaftes Porträtlicht.",
+    "typischer_fehler": "Die Person mit dem Rücken zum Fenster setzen. Dann ist das Gesicht dunkel und das Fenster weiß – genau umgekehrt wie gewünscht.",
+    "uebung": "Fotografiere dieselbe Person am Fenster in drei Winkeln: frontal zum Fenster, 45 Grad und 90 Grad (Licht genau von der Seite). Notiere, welches Licht welche Stimmung erzeugt.",
+    "interaktiv": {
+      "typ": "draufsicht-planer",
+      "beschreibung": "Gezeichneter Grundriss mit Fenster, Person und Kamera. Der Nutzer verschiebt Person und Kamera; daneben zeigt eine gezeichnete Gesichts-Skizze, wie das Licht fällt (Ebenen für frontal, 45 Grad, 90 Grad, Gegenlicht). Ziel: das Lichtdreieck auf der Schattenwange finden."
+    },
+    "geraete_hinweise": {
+      "ios": "Für ein natürliches Ergebnis die Hauptkamera oder die 2×-Stufe statt Weitwinkel nutzen. Der Porträtmodus kann den Hintergrund zusätzlich weich machen.",
+      "android": "Porträt- oder Fokus-Modus verwenden, wenn der Hintergrund unruhig ist. Ein eventuell vorhandener Beauty-Filter sollte aus sein, damit Haut natürlich bleibt."
+    },
+    "quellen": [
+      { "titel": "Rembrandt lighting (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting" },
+      { "titel": "Porträtfotografie (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Portr%C3%A4tfotografie" }
+    ]
+  },
+  {
+    "id": "reflektor-alltag",
+    "kapitel": "licht",
+    "titel": "Reflektor aus Alltagsdingen",
+    "ziel": "Schatten aufhellen und Licht formen – mit Dingen, die jeder zu Hause hat.",
+    "erklaerung": "Ein Reflektor wirft Licht zurück in die Schatten. Profis nutzen dafür faltbare Scheiben, aber das Prinzip funktioniert mit jeder hellen Fläche. Weiß hellt weich und neutral auf, Silber heller und härter, Gold warm. Schwarz macht das Gegenteil: Es schluckt Licht und vertieft Schatten – das nennt man abschatten.",
+    "so_gehts": [
+      "Weiße Fläche wählen: Papierbogen, weiße Pappe, Schaumstoff-Dämmplatte, weißes T-Shirt, aufgeschlagenes Buch.",
+      "Für stärkeres Licht: Alufolie, zerknüllt und wieder glatt gestrichen, auf Pappe kleben.",
+      "Für warmes Licht: die goldene Seite einer Rettungsdecke.",
+      "Den Reflektor gegenüber der Lichtquelle halten, leicht unter Gesichtshöhe, und neigen, bis die Schatten heller werden.",
+      "Für mehr Drama eine schwarze Fläche (dunkles Tuch, Pappe) auf die Schattenseite stellen."
+    ],
+    "profi_trick": "Bei Essen und Produkten kleine Reflektoren aus Spiegelfliesen oder Alufolie direkt neben den Teller stellen – so leuchtet ein Glas von innen oder eine dunkle Stelle bekommt einen Glanzpunkt.",
+    "typischer_fehler": "Den Reflektor von unten zu stark aufs Gesicht richten. Dann wirkt das Licht unnatürlich, wie eine Taschenlampe unter dem Kinn.",
+    "uebung": "Fotografiere einen Gegenstand am Fenster dreimal: ohne Reflektor, mit weißem Papier und mit Alufolie auf der Schattenseite. Und ein viertes Mal mit schwarzem Tuch.",
+    "interaktiv": {
+      "typ": "material-wahl",
+      "beschreibung": "Gezeichnete Szene mit Fenster und Gesicht. Der Nutzer wählt aus gezeichneten Alltagsdingen (Papier, Alufolie, Rettungsdecke, schwarzes Tuch) und zieht sie neben das Motiv; die Schattenseite wird heller, wärmer oder dunkler (Overlay per Opacity)."
+    },
+    "geraete_hinweise": {
+      "ios": "Ein zweites Handy oder Tablet mit weißem Bildschirm in voller Helligkeit kann als kleiner Reflektor oder Lichtquelle dienen.",
+      "android": "Ein zweites Gerät mit weißem Bildschirm und voller Helligkeit funktioniert als kleines Aufhelllicht, etwa für Produkte oder Nahaufnahmen."
+    },
+    "quellen": [
+      { "titel": "Aufheller (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Aufhelllicht" },
+      { "titel": "Reflector (photography) (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Reflector_(photography)" },
+      { "titel": "Fill light (Wikipedia, englisch)", "url": "https://en.wikipedia.org/wiki/Fill_light" }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 # ALF-Welt als eigene Zeichnungen (29.11.2026): Bühne, App-Icon und drei Motive.
 # Die Figur ALF ist urheberrechtlich geschützt und wird NICHT gezeichnet – nur seine Welt:
 # zerberstender Planet Melmac, ein Raumschiff, das in eine Garage kracht, Vorstadthaus, Katze im Fenster, 80er-Fernseher.
-# Aufruf: python3 -I themen/zeichne_alf.py   (schreibt alf-buehne.svg, alf-icon.svg, alf-motiv-*.svg)
+# Aufruf: python3 -I themen/zeichne_alf.py   (schreibt alf-buehne.svg = kompakter Kopf, alf-icon.svg, alf-motiv-*.svg inkl. alf-motiv-fernseher.svg)
 import os, random, math
 D = os.path.dirname(os.path.abspath(__file__))
 
@@ -132,17 +132,86 @@ def haus(pre):
         '<rect x="4" y="282" width="70" height="4"/><rect x="4" y="292" width="70" height="4"/></g>'
         '<g fill="#8C6A4A">' + ''.join('<path d="M%d 300 V278 L%d 273 L%d 278 V300Z"/>' % (360 + i * 14, 364 + i * 14, 368 + i * 14) for i in range(4)) + '</g>')
 
+def szene(pre):
+    """Die Melmac-Szene (420 x 320): Planet zerbricht, Raumschiff fliegt dem Funksignal nach und kracht in die Garage."""
+    W = 420
+    funk = ('<g fill="none" stroke="#7FD1C1" stroke-width="2.2" stroke-linecap="round">' +
+            ''.join('<path class="fu fu%d" d="M%.1f %.1f A%d %d 0 0 1 %.1f %.1f"/>' % (i, 262 - r * .94, 146 - r * .34, r, r, 262 - r * .34, 146 - r * .94)
+                    for i, r in ((1, 9), (2, 16), (3, 23))) + '</g>')
+    return (sterne(70, W, 230, 7) +
+            # Flugbahn vom Planeten zur Garage (gestrichelter Kondensstreifen)
+            '<path d="M300 132 Q262 150 236 176 T164 214" fill="none" stroke="#FFE7C2" stroke-width="2.2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".55"/>'
+            + planet_melmac(318, 118, 34, pre) +
+            schrift('MELMAC', 318 - breite('MELMAC', 9) / 2, 172, 9, '#F3B27A', 1.7, cls='melmac-schrift') +
+            raumschiff(200, 192, .9, 32, pre) + haus(pre) + funk)
+
+# ---------- Kopfbild (seit 29.11. wieder das kompakte Motiv von vorher: Sterne, Melmac mit Ring, Ufo, Hügel) ----------
+def _alt_sterne(n, w, h, seed, maxr=1.6, farbe='#fff'):
+    r = random.Random(seed)
+    return ''.join('<circle cx="%.1f" cy="%.1f" r="%.2f" fill="%s" opacity="%.2f"/>' % (r.uniform(0, w), r.uniform(0, h), r.uniform(.4, maxr), farbe, r.uniform(.35, .95)) for _ in range(n))
+
+def _alt_planet(cx, cy, r):
+    return ('<g><ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="none" stroke="#7FD1C1" stroke-width="%.1f" opacity=".55" transform="rotate(-18 %.1f %.1f)"/>'
+            '<clipPath id="pl%d"><circle cx="%.1f" cy="%.1f" r="%.1f"/></clipPath><circle cx="%.1f" cy="%.1f" r="%.1f" fill="#C9853F"/>'
+            '<g clip-path="url(#pl%d)" fill="#9A6235"><rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" transform="rotate(-18 %.1f %.1f)"/>'
+            '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" transform="rotate(-18 %.1f %.1f)" fill="#B5523B"/>'
+            '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#E0A766"/><circle cx="%.1f" cy="%.1f" r="%.1f" fill="#000" opacity=".22"/></g>'
+            '<path d="M%.1f %.1f A%.1f %.1f 0 0 0 %.1f %.1f" fill="none" stroke="#7FD1C1" stroke-width="%.1f" transform="rotate(-18 %.1f %.1f)"/></g>') % (
+        cx, cy, r * 1.75, r * .42, r * .1, cx, cy,
+        int(r), cx, cy, r, cx, cy, r,
+        int(r), cx - r, cy - r * .2, r * 2, r * .28, cx, cy,
+        cx - r, cy + r * .35, r * 2, r * .16, cx, cy,
+        cx - r * .35, cy - r * .45, r * .18, cx + r * .9, cy + r * .5, r * 1.0,
+        cx - r * 1.75, cy, r * 1.75, r * .42, cx + r * 1.75, cy, r * .1, cx, cy)
+
+def _alt_ufo(x, y, s):
+    return ('<g transform="translate(%.1f %.1f) scale(%.2f) rotate(-12)"><ellipse cx="0" cy="-6" rx="14" ry="11" fill="#7FD1C1" opacity=".8"/>'
+            '<ellipse cx="0" cy="0" rx="34" ry="9" fill="#D9B98C"/><ellipse cx="0" cy="2" rx="34" ry="5" fill="#9A6235"/>'
+            '<circle cx="-18" cy="1" r="2.2" fill="#FFC857"/><circle cx="0" cy="3" r="2.2" fill="#FFC857"/><circle cx="18" cy="1" r="2.2" fill="#FFC857"/>'
+            '<path d="M38 2 l40 10 M36 8 l30 14" stroke="#FFC857" stroke-width="2" stroke-linecap="round" opacity=".5"/></g>') % (x, y, s)
+
 def buehne():
-    W, H = 420, 320
-    svg = ('<svg class="hero alf-szene" viewBox="0 0 %d %d" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">' % (W, H) +
-           sterne(70, W, 230, 7) +
-           # Flugbahn vom Planeten zur Garage (gestrichelter Kondensstreifen)
-           '<path d="M300 132 Q262 150 236 176 T164 214" fill="none" stroke="#FFE7C2" stroke-width="2.2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".55"/>'
-           + planet_melmac(318, 118, 34, 'h') +
-           schrift('MELMAC', 318 - breite('MELMAC', 9) / 2, 172, 9, '#F3B27A', 1.7, cls='melmac-schrift') +
-           raumschiff(200, 192, .9, 32, 'h') + haus('h') + '</svg>')
-    rahmen = '<div class="tv-rahmen" aria-hidden="true"></div><div class="tv-knoepfe" aria-hidden="true"><i></i><i></i><b></b></div>'
-    return svg + rahmen
+    # Kompakter Kopf wie vor dem 29.11. (Xander: Kopfbild war zu groß geworden). Die Fernseher-Szene ist jetzt eine Motiv-Karte.
+    return ('<svg class="hero" viewBox="0 0 800 220" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">' + _alt_sterne(140, 800, 220, 7) +
+            _alt_planet(720, 70, 44) + _alt_ufo(605, 58, .9) +
+            '<path d="M0 200 Q200 176 420 196 T630 192 T800 178 V220 H0Z" fill="#5A3B22"/><path d="M0 210 Q240 192 460 206 T800 196 V220 H0Z" fill="#3A2A1C"/>'
+            '<g fill="#FFC857" opacity=".9"><circle cx="652" cy="120" r="2.4"/><circle cx="668" cy="132" r="1.6"/><circle cx="642" cy="138" r="1.3"/></g></svg>')
+
+def fernseher():
+    """Motiv-Karte: 80er-Röhrenfernseher (Holzgehäuse, Knöpfe, Lautsprecher), im Bild die Melmac-Szene. Alles in einer SVG."""
+    W, H = 480, 340
+    sx, sy, sw, sh = 26, 24, 352, 268          # Bildschirm
+    k = sw / 420.0                              # Szene 420 x 320 -> 352 x 268
+    knoepfe = ''.join('<circle cx="428" cy="%d" r="17" fill="#2A1A0E"/><circle cx="428" cy="%d" r="13" fill="url(#fknopf)"/>'
+                      '<path d="M428 %d V%d" stroke="#2A1A0E" stroke-width="3" stroke-linecap="round" transform="rotate(%d 428 %d)"/>' % (y, y, y - 11, y - 4, w, y)
+                      for y, w in ((66, -35), (116, 50)))
+    gitter = ''.join('<path d="M410 %d H446" stroke="#2A1A0E" stroke-width="3.4" stroke-linecap="round"/>' % y for y in range(156, 268, 8))
+    return ('<svg class="alf-szene alf-tv" viewBox="0 0 %d %d" role="img" aria-label="Gezeichneter 80er-Röhrenfernseher. Im Bild zerbricht der Planet Melmac, '
+            'ein Raumschiff folgt einem Funksignal zur Erde und kracht in die Garage eines Vorstadthauses, im Fenster sitzt eine Katze.">' % (W, H) +
+            '<defs><linearGradient id="fholz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A86E3C"/><stop offset=".55" stop-color="#8C5A30"/>'
+            '<stop offset="1" stop-color="#6B4423"/></linearGradient>'
+            '<radialGradient id="fschirm" cx=".74" cy=".34" r=".9"><stop offset="0" stop-color="#43337F"/><stop offset=".5" stop-color="#241A49"/>'
+            '<stop offset="1" stop-color="#17122B"/></radialGradient>'
+            '<radialGradient id="fvign" cx=".5" cy=".5" r=".72"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>'
+            '<radialGradient id="fknopf" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#F3B27A"/><stop offset=".85" stop-color="#B5523B"/><stop offset="1" stop-color="#5A2A18"/></radialGradient>'
+            '<pattern id="fzeilen" width="6" height="3" patternUnits="userSpaceOnUse"><rect width="6" height="1" fill="#FFFFFF" opacity=".05"/></pattern>'
+            '<clipPath id="fclip"><rect x="%d" y="%d" width="%d" height="%d" rx="30"/></clipPath></defs>' % (sx, sy, sw, sh) +
+            # Füße, Gehäuse, Maserung
+            '<rect x="62" y="314" width="46" height="20" rx="6" fill="#3A2A1C"/><rect x="372" y="314" width="46" height="20" rx="6" fill="#3A2A1C"/>'
+            '<rect x="4" y="4" width="472" height="318" rx="32" fill="#4A301B"/><rect x="8" y="8" width="464" height="310" rx="29" fill="url(#fholz)"/>'
+            '<path d="M22 12 Q240 4 458 14" stroke="#C9853F" stroke-width="2" opacity=".45" fill="none"/>'
+            '<path d="M14 120 Q30 200 14 290 M466 40 Q456 160 466 300" stroke="#6B4423" stroke-width="1.6" opacity=".45" fill="none"/>'
+            # Bildschirm mit Szene, Zeilen, Vignette, Spiegelung
+            '<rect x="%d" y="%d" width="%d" height="%d" rx="36" fill="#2A1A0E"/>' % (sx - 7, sy - 7, sw + 14, sh + 14) +
+            '<g clip-path="url(#fclip)"><rect x="%d" y="%d" width="%d" height="%d" fill="url(#fschirm)"/>' % (sx, sy, sw, sh) +
+            '<g transform="translate(%d %d) scale(%.4f)">' % (sx, sy, k) + szene('f') + '</g>'
+            '<rect x="%d" y="%d" width="%d" height="%d" fill="url(#fzeilen)"/><rect x="%d" y="%d" width="%d" height="%d" fill="url(#fvign)"/>' % (sx, sy, sw, sh, sx, sy, sw, sh) +
+            '<path d="M%d %d Q%d %d %d %d Q%d %d %d %dZ" fill="#FFFFFF" opacity=".06"/></g>' % (sx + 10, sy + 14, sx + 110, sy + 2, sx + 200, sy + 8, sx + 90, sy + 30, sx + 12, sy + 110) +
+            '<rect x="%d" y="%d" width="%d" height="%d" rx="30" fill="none" stroke="#120B06" stroke-width="3"/>' % (sx, sy, sw, sh) +
+            # Bedienfeld: zwei Drehknöpfe, Lautsprecher, Betriebslampe
+            '<rect x="396" y="26" width="64" height="266" rx="16" fill="#5A3B22"/><rect x="396" y="26" width="64" height="266" rx="16" fill="none" stroke="#3A2A1C" stroke-width="2"/>'
+            + knoepfe + gitter +
+            '<circle class="lampe" cx="428" cy="278" r="4" fill="#9BE597"/><circle cx="428" cy="278" r="8" fill="#9BE597" opacity=".18"/></svg>')
 
 def icon():
     # 80er-Fernseher mit Antenne, im Bild der zerberstende Planet
@@ -233,7 +302,7 @@ def truemmer():
             + schrift('HAARTROCKNER', 234, 136, 9, '#FFD27A', 1.7, 2.2) + '</svg>')
 
 if __name__ == '__main__':
-    for name, inhalt in [('alf-buehne.svg', buehne()), ('alf-icon.svg', icon()), ('alf-motiv-wohnzimmer.svg', wohnzimmer()),
+    for name, inhalt in [('alf-buehne.svg', buehne()), ('alf-motiv-fernseher.svg', fernseher()), ('alf-icon.svg', icon()), ('alf-motiv-wohnzimmer.svg', wohnzimmer()),
                          ('alf-motiv-mikrofon.svg', mikrofon()), ('alf-motiv-truemmer.svg', truemmer())]:
         open(os.path.join(D, name), 'w').write(inhalt)
         print(name, len(inhalt))

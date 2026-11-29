@@ -1,0 +1,31 @@
+{
+"land": "Dominica", "iso2": "DM",
+"referenz": {
+ "name_des_gerichts": "Callaloo-Suppe (Blattgemüse-Kokos-Suppe)",
+ "schon_vorhanden": true,
+ "warum": "Laut englischer Wikipedia (Dominica cuisine) ist Callaloo seit 2013 das neue Nationalgericht Dominicas; zuvor galt der heute geschützte Bergfrosch „Mountain Chicken“ als Nationalgericht.",
+ "q": ["Dominica cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dominica_cuisine"]
+},
+"korrekturen": [
+ {"gericht": "Callaloo-Suppe (Blattgemüse-Kokos-Suppe)", "feld": "herkunft", "alt": "Heute wird in Dominica meist die Callaloo-Suppe als Nationalgericht genannt.", "neu": "Seit 2013 gilt die Callaloo-Suppe als neues Nationalgericht Dominicas.", "grund": "Die Quelle nennt ein konkretes Jahr; „meist genannt“ ist unnötig vage.", "quelle": "https://en.wikipedia.org/wiki/Dominica_cuisine"}
+],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Bakes mit Salzfisch (frittierte Teigfladen mit Stockfisch)",
+ "original": "Bake and saltfish",
+ "kurz": "Kleine, goldbraun ausgebackene Teigfladen, aufgeschnitten und mit würzig geschmortem Salzfisch, Zwiebeln und Paprika gefüllt – das Frühstück, mit dem Dominica in den Tag startet.",
+ "herkunft": "Die englische Wikipedia nennt „Bake and Saltfish“ als Frühstücksgericht Dominicas, neben Green Fig and Saltfish. Salzfisch – getrockneter, gesalzener Kabeljau aus dem Nordatlantik – kam in der Kolonialzeit als billige, haltbare Eiweißquelle für die Plantagen auf die Inseln; die frittierten „bakes“ aus Mehl, Wasser und etwas Zucker oder Salz werden auch an Straßenständen verkauft. In Dominicas Küche mischen sich Einflüsse der indigenen Kalinago, Afrikas, Frankreichs und Englands.",
+ "urrezept": "Ein einfacher Teig aus Mehl, Backpulver, Salz, etwas Zucker und Wasser wird zu kleinen Fladen geformt und in Öl ausgebacken; dazu gewässerter, zerpflückter Salzfisch, mit Zwiebel, Paprika, Knoblauch, Tomate und Chili geschmort.",
+ "heute": "Zum Frühstück mit Kakaotee (cocoa tea), an Straßenständen und in kleinen Lokalen; die Bakes isst man auch pur oder mit Käse.",
+ "echt_tipps": ["Salzfisch über Nacht wässern und das Wasser zwei- bis dreimal wechseln", "Teig nur kurz kneten und 15 Minuten ruhen lassen, dann werden die Bakes locker", "Öl nicht zu heiß, sonst bleiben sie innen roh", "Etwas Thymian und Schnittlauch in den Salzfisch"],
+ "bv": [],
+ "z": ["400|g|Salzfisch (Stockfisch)", "300|g|Weizenmehl", "2|TL|Backpulver", "1|TL|Zucker", "0.5|TL|Salz", "30|g|Butter", "180|ml|Wasser", "500|ml|Öl zum Ausbacken", "1|Stk|Zwiebel", "1|Stk|grüne Paprika", "2|Zehen|Knoblauch", "2|Stk|Tomaten", "0.5|Stk|Scotch-Bonnet-Chili", "2|Zweige|Thymian", "2|EL|Öl für den Fisch"],
+ "portionen": 4,
+ "schritte": ["Salzfisch über Nacht wässern. Am nächsten Tag in frischem Wasser 10 Minuten kochen, abgießen, Haut und Gräten entfernen und fein zerpflücken.", "Mehl, Backpulver, Zucker und Salz mischen, Butter einreiben, Wasser zugeben und zu einem weichen Teig kneten. 15 Minuten ruhen lassen.", "Zwiebel, Paprika und Knoblauch in 2 EL Öl anschwitzen, Tomaten, Thymian und fein gehackten Chili zugeben, Salzfisch untermischen und 10 Minuten schmoren.", "Teig in 8 Stücke teilen, zu flachen Fladen von 1 cm drücken.", "In 170 °C heißem Öl pro Seite 3 Minuten goldbraun ausbacken und abtropfen lassen.", "Bakes seitlich aufschneiden, mit Salzfisch füllen und warm servieren."],
+ "zeit_min": 50, "schwierigkeit": "leicht",
+ "q": ["Dominica cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dominica_cuisine", "Dried and salted cod – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dried_and_salted_cod"],
+ "wb": false, "wbg": "Außerhalb der Karibik kaum bekannt."
+}
+]
+}

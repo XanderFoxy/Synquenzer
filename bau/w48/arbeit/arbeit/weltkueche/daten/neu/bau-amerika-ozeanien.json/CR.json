@@ -1,0 +1,47 @@
+{
+"land": "Costa Rica", "iso2": "CR",
+"referenz": {
+ "name_des_gerichts": "Gallo pinto (gebratener Reis mit schwarzen Bohnen)",
+ "schon_vorhanden": true,
+ "warum": "Gallo pinto gilt in Costa Rica als das Nationalgericht schlechthin und wird täglich zum Frühstück gegessen; die englische Wikipedia nennt außerdem Casado, Chifrijo und Olla de carne. Ehrlich zum Streit: Nicaragua beansprucht Gallo pinto ebenso (dort mit roten Bohnen, jetzt bei Nicaragua ergänzt).",
+ "q": ["Gallo pinto – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Gallo_pinto", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [
+ {"gericht": "Gallo pinto (gebratener Reis mit schwarzen Bohnen)", "feld": "herkunft", "alt": "In dieser Sammlung steht es bei Costa Rica, wo es als das Nationalgericht schlechthin gilt; in Nicaragua wird es meist mit roten Bohnen gekocht.", "neu": "In Costa Rica gilt es als das Nationalgericht schlechthin; die nicaraguanische Fassung mit roten Bohnen steht in der Sammlung bei Nicaragua.", "grund": "Nicaragua bekommt seine eigene Fassung als Referenzgericht (dort laut Wikipedia „The national dish of Nicaragua is gallo pinto“). Der Satz würde sonst falsch.", "quelle": "https://en.wikipedia.org/wiki/Nicaraguan_cuisine"}
+],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Olla de carne (Rindfleischtopf mit Wurzelgemüse)",
+ "original": "Olla de carne",
+ "kurz": "Ein klarer, kräftiger Eintopf aus Rinderbrust mit Maniok, Kochbanane, Maiskolben, Chayote und Kürbis – Costa Ricas Sonntagssuppe für die ganze Familie.",
+ "herkunft": "Die Olla de carne („Fleischtopf“) geht auf spanische Eintöpfe wie den Cocido zurück und verbindet sie mit Knollen und Früchten Mittelamerikas: Maniok, Yams, Mais, Chayote und Kochbanane. Die englische Wikipedia nennt sie unter den Nationalgerichten Costa Ricas. Wann sie ihre heutige Form bekam, ist nicht belegt.",
+ "urrezept": "Rindfleisch mit Knochen wird lange in Wasser mit Zwiebel, Knoblauch und Kräutern gekocht; dann kommen grob geschnittene Knollen, grüne Kochbanane, Maiskolben, Chayote und Kürbis hinzu.",
+ "heute": "Am Wochenende und an kühlen Regentagen, mit weißem Reis auf dem Tisch, den jeder in seine Schale gibt; Koriander und ein Spritzer Limette zum Schluss.",
+ "echt_tipps": ["Rinderbrust oder Beinscheibe mit Knochen für eine kräftige Brühe", "Gemüse in großen Stücken und nach Garzeit gestaffelt zugeben", "Culantro (Langer Koriander) oder Koriander kurz vor Schluss", "Mit Reis servieren – er gehört in die Suppe"],
+ "bv": [],
+ "z": ["1|kg|Rinderbrust oder Beinscheibe mit Knochen", "3|l|Wasser", "1|Stk|Zwiebel", "4|Zehen|Knoblauch", "1|Stk|rote Paprika", "2|TL|Salz", "400|g|Maniok (Yuca), geschält", "300|g|Yams oder Taro", "2|Stk|grüne Kochbananen", "2|Stk|Maiskolben, in Stücken", "2|Stk|Chayoten", "300|g|Kürbis", "2|Stk|Kartoffeln", "1|Bund|Koriander oder Culantro"],
+ "portionen": 8,
+ "schritte": ["Fleisch mit Wasser, Zwiebel, Knoblauch, Paprika und Salz aufkochen, abschäumen und 1,5 Stunden sanft köcheln.", "Maniok, Yams und Kochbananen schälen und in große Stücke schneiden; zusammen mit den Maiskolben zum Fleisch geben und 20 Minuten kochen.", "Chayote, Kürbis und Kartoffeln in große Stücke schneiden, zugeben und weitere 20 Minuten garen, bis alles weich ist.", "Fleisch herausnehmen, in Stücke schneiden und zurückgeben; Brühe abschmecken.", "Gehackten Koriander unterrühren und mit weißem Reis servieren."],
+ "zeit_min": 150, "schwierigkeit": "leicht",
+ "q": ["Costa Rican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Costa_Rican_cuisine", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"],
+ "wb": false, "wbg": "Außerhalb Costa Ricas kaum bekannt."
+},
+{
+ "name": "Chifrijo (Bohnen, Reis und knusprige Schweinswürfel in der Schale)",
+ "original": "Chifrijo",
+ "kurz": "Eine Schale mit Reis, Bohnen, knusprig gebratenen Schweinefleischwürfeln und frischem Tomaten-Zwiebel-Pico, dazu Tortillachips – der Barteller, den ganz Costa Rica zum Bier bestellt.",
+ "herkunft": "Der Name verbindet chicharrón (gebratenes Schweinefleisch) und frijoles (Bohnen). Nach der englischen Wikipedia ist Chifrijo seit den 1990er-Jahren populär geworden. Er entstand als „boca“, als Häppchen in Bars um San José; eine Bar in Tibás beansprucht die Erfindung für sich, unabhängig belegt ist das nicht.",
+ "urrezept": "In einer Schale werden weißer Reis, gekochte rote oder schwarze Bohnen, knusprige Schweinefleischwürfel und Pico de gallo geschichtet; dazu Tortillachips, oft auch Avocado und Limette.",
+ "heute": "Als Bar-Häppchen, Mittagessen und auf Festen; es gibt ihn mit Avocado, Chilisoße oder Hähnchen statt Schwein.",
+ "echt_tipps": ["Schweinebauch oder -schulter erst in Salzwasser weich kochen, dann im eigenen Fett knusprig braten", "Bohnen mit ihrem Sud servieren, damit der Reis saftig wird", "Pico de gallo frisch: Tomate, Zwiebel, Koriander, Limette, Salz", "Mit Tortillachips zum Löffeln"],
+ "bv": [],
+ "z": ["600|g|Schweinebauch oder -schulter, in 2-cm-Würfeln", "1|TL|Salz", "200|g|Langkornreis", "500|g|gekochte rote oder schwarze Bohnen mit Sud", "3|Stk|Tomaten", "1|Stk|Zwiebel", "1|Bund|Koriander", "2|Stk|Limetten", "1|Stk|Avocado", "150|g|Tortillachips", "1|TL|Chilisoße (nach Belieben)"],
+ "portionen": 4,
+ "schritte": ["Schweinefleisch mit Salz und Wasser knapp bedecken und offen köcheln, bis das Wasser verdampft ist (etwa 40 Minuten); dann im ausgetretenen Fett unter Wenden knusprig braten.", "Reis in Salzwasser garen.", "Bohnen mit ihrem Sud erwärmen und leicht salzen.", "Für den Pico Tomaten und Zwiebel fein würfeln, mit gehacktem Koriander, Saft einer Limette und Salz mischen.", "In Schalen erst Reis, dann Bohnen mit Sud, dann Schweinefleisch und obenauf Pico und Avocadoscheiben schichten.", "Mit Tortillachips, Limettenspalten und Chilisoße servieren."],
+ "zeit_min": 60, "schwierigkeit": "leicht",
+ "q": ["Costa Rican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Costa_Rican_cuisine", "Chifrijo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chifrijo"],
+ "wb": false, "wbg": "Außerhalb Costa Ricas kaum bekannt."
+}
+]
+}

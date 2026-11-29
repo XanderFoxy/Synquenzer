@@ -1,0 +1,57 @@
+{
+  "titel": "Fastfood-Klassiker zu Hause nachbauen – Teil 1: Burger, Saucen, Beilagen, Frühstück",
+  "stand": "2026-11-29",
+  "markt": "Deutschland",
+  "bezug": "Dauer-Sortiment der größten Burger-Fast-Food-Kette in Deutschland (Stand November 2026). Originalnamen stehen nur im Feld 'vorbild' als Bezug; sie gehören in keine App-Oberfläche.",
+  "rechtliches": "Keine Verbindung zur Kette. Rezepte sind eigene Annäherungen in eigenen Worten, aus dem Abgleich mehrerer Nachbau-Rezepte und allgemeinem Küchenwissen. Offizielle Angaben sind nur als kurze Fakten zusammengefasst und verlinkt. Originalrezepturen sind nicht öffentlich.",
+  "felder": {
+    "sicherheit": "'geprüft' = die offiziellen Hinweise wurden bei dieser Recherche in einer Quelle gefunden (meist Produkt- oder Presseseite der Kette, deren Text über eine Websuche gelesen wurde). 'aus_wissen' = wichtige Teile stammen aus allgemeinem Wissen oder aus Quellen anderer Länder und wurden nicht für Deutschland bestätigt. Rezeptmengen sind immer eigene Annäherungen.",
+    "kosten_ca_eur": "Gesamtkosten für das ganze Rezept, Supermarkt-/Discounterpreise Deutschland Ende 2026, grob geschätzt. Frittieröl ist anteilig gerechnet, weil es mehrfach genutzt werden kann.",
+    "mengen": "Alles in g oder ml. 'stueck' ist nur eine Hilfe zum Einkaufen."
+  },
+  "recherche_grenzen": [
+    "Die Seiten der Kette (mcdonalds.com/de, mcdonalds.at) ließen sich aus der Rechercheumgebung nicht direkt öffnen. Ihre Inhalte wurden über Websuche-Auszüge gelesen; die verlinkten URLs stammen aus diesen Suchergebnissen.",
+    "Reddit (z. B. r/TopSecretRecipes, r/Cooking) war gesperrt und nicht lesbar. Die Geheimtipps stammen deshalb aus Koch-Blogs und Artikeln, die Fan- und Forendiskussionen aufgreifen, plus allgemeinem Küchenwissen. 'Konsens' bedeutet: mehrere unabhängige Quellen sagen dasselbe.",
+    "Vollständige deutsche Zutatenlisten (Allergen-PDF) wurden nicht gefunden. Wo nur Österreich, Schweiz, Niederlande oder USA Angaben machten, steht das ausdrücklich dabei. Die Kette selbst schreibt, dass die Zusammensetzung je nach Land abweicht.",
+    "Sortiment wechselt. Nicht aufgenommen: befristete Aktionsprodukte und der Rippchen-Burger, der in Deutschland bis 27.10.2026 auslief (giga.de)."
+  ],
+  "grundtechniken": [
+    {
+      "id": "zwiebeln_rehydriert",
+      "name": "Eingeweichte Trockenzwiebeln",
+      "warum": "Die kleinen Rindfleisch-Burger bekommen keine frischen, sondern getrocknete und wieder eingeweichte Zwiebelwürfel. Sie schmecken milder und leicht süßlich und geben dem Burger seinen typischen Duft.",
+      "so_gehts": "Getrocknete Zwiebelwürfel (nicht Röstzwiebeln) im Verhältnis 1 : 4 mit Wasser mischen, 20–30 Minuten quellen lassen (oder über Nacht im Kühlschrank), dann gut abtropfen. Kurz vorher mit 1 Prise Salz mischen.",
+      "quellen": ["https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/", "https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru"]
+    },
+    {
+      "id": "brot_gedaempft",
+      "name": "Weiches, gedämpftes Brötchen",
+      "warum": "Viele Nachbauten scheitern am Brötchen. Im Original ist es innen angeröstet und außen weich und warm, weil der eingewickelte Burger kurz im eigenen Dampf ruht.",
+      "so_gehts": "Schnittflächen in einer trockenen Pfanne 30–45 Sekunden goldbraun rösten. Den fertigen Burger sofort in Backpapier oder Butterbrotpapier wickeln und 1–2 Minuten ruhen lassen. Alternativ die Außenseiten 10–20 Sekunden über einen Topf mit kochendem Wasser halten (Siebeinsatz).",
+      "quellen": ["https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru"]
+    },
+    {
+      "id": "patty_duenn",
+      "name": "Dünne Rindfleisch-Patties",
+      "warum": "Die kleinen Patties wiegen roh etwa 45 g (10 Stück aus einem Pfund) und sind sehr dünn. Gewürzt wird erst auf der heißen Platte, nur mit Salz und Pfeffer.",
+      "so_gehts": "Rinderhack mit etwa 20 % Fett zu 45-g-Kugeln formen, zwischen zwei Lagen Backpapier mit einem flachen Topfboden auf 10–11 cm dünn drücken (größer als das Brötchen, weil es schrumpft), 15 Minuten ins Gefrierfach legen. In einer sehr heißen, trockenen Gusseisenpfanne 60–90 Sekunden braten, salzen und pfeffern, wenden, 30–45 Sekunden fertig braten.",
+      "quellen": ["https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/", "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html"]
+    },
+    {
+      "id": "sicher_frittieren",
+      "name": "Sicher frittieren",
+      "warum": "Pommes, Nuggets, Fisch und Hash Browns brauchen heißes Fett.",
+      "so_gehts": "Topf höchstens zu einem Drittel mit hitzebeständigem Pflanzenöl (Raps- oder Sonnenblumenöl) füllen, Temperatur mit einem Thermometer prüfen, Gargut abtupfen (Wasser spritzt), kleine Mengen frittieren, nie unbeaufsichtigt lassen. Ein Fettbrand wird mit einem Deckel erstickt, nie mit Wasser gelöscht. Geflügel im Kern mindestens 72 °C.",
+      "quellen": []
+    }
+  ],
+  "kategorien": [
+    {"id": "rind", "name": "Rindfleisch-Burger"},
+    {"id": "huhn", "name": "Hähnchen"},
+    {"id": "fisch", "name": "Fisch"},
+    {"id": "veggie", "name": "Vegetarisch"},
+    {"id": "beilage", "name": "Beilagen"},
+    {"id": "sauce", "name": "Saucen und Dips"},
+    {"id": "fruehstueck", "name": "Frühstück"}
+  ]
+}

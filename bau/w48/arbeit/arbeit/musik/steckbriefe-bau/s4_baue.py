@@ -97,6 +97,7 @@ def liste(s):
 
 def land_de(s):
     if not s: return s
+    if ' / ' in s: return ' / '.join(land_de(t) for t in s.split(' / '))
     teile = [t.strip() for t in re.split(r',\s*', s)]
     teile = [LAND.get(t, t) for t in teile]
     # "Detroit, Michigan, USA" bleibt; doppelte Länderangaben weg
@@ -176,7 +177,7 @@ def art_bestimmen(name, f):
     if re.search(r'\b(band|group|duo|trio|quartet|ensemble|orchestra|choir)\b', kurz): return 'Band', None
     if re.search(r'\b(singer|musician|songwriter|actor|actress|pianist|guitarist|trumpeter|composer|bandleader|conductor)\b', kurz): return 'Solo', None
     lead = (f.get('de_lead') or '')[:300]
-    if re.search(r'\b(Band|Gruppe|Duo|Trio|Formation|Gesangsgruppe|Orchester)\b', lead): return 'Band', None
+    if re.search(r'(Band|[Gg]ruppe|[Dd]uo|Trio|Formation|Orchester|Quartett|Quintett|Ensemble|Chor)\b', lead): return 'Band', None
     if re.search(r'(Sänger|Sängerin|Musiker|Musikerin|Komponist|Schauspieler)', lead): return 'Solo', None
     return None, None
 
@@ -214,6 +215,11 @@ for x in I:
         js = [s_['jahr'] for s_ in f.get('de_singles', []) if s_.get('jahr')] + [c['jahr'] for c in f.get('de_charts', []) if c.get('jahr')]
         js = [j for j in js if 1900 < j < 2030]
         if js: aktiv_seit, aq = min(js), 'Näherung: früheste in der de-Diskografie genannte Veröffentlichung'
+    else:
+        js = [s_['jahr'] for s_ in f.get('de_singles', []) if s_.get('jahr')] + [c['jahr'] for c in f.get('de_charts', []) if c.get('jahr')]
+        js = [j for j in js if 1900 < j < 2030]
+        if js and min(js) < aktiv_seit:
+            aq = f'früheste belegte Veröffentlichung laut de-Diskografie (Infobox: {aktiv_seit})'; aktiv_seit = min(js)
     # Charteinträge DE (de-Wiki)
     ch = [c for c in f.get('de_charts', []) if c.get('pos_de')]
     for c in ch: c['cj'] = c.get('jahr_de') or c.get('jahr')
@@ -256,6 +262,10 @@ for x in I:
     if erster:
         erster.setdefault('datum_einstieg', None)
         erster['datum_einstieg'] = h.get('datum_einstieg', erster['datum_einstieg'])
+    if erster and aktiv_seit and aktiv_seit > erster['jahr']:
+        aq = f"Näherung: erstes deutsches Chartjahr (Quelle nannte {aktiv_seit})"; aktiv_seit = erster['jahr']
+    if not aktiv_seit and x['lieder']:
+        pass
     # Durchbruch-Lied: erster Top-10-Hit DE
     top10 = None
     pool = [(c['cj'], c['titel'], c['pos_de'], None) for c in ch_sorted if c['pos_de'] <= 10] + [(t[0], t[1], t[2], t[4]) for t in ad if (t[2] and t[2] <= 10) or (not t[2] and t[4] and t[4] <= 10)]
