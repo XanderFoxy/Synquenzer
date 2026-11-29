@@ -51,7 +51,7 @@
     if (x.f & 1) p.push('<span class="pille jahr">neu auf Platz 1</span>');
     else if (x.f & 2) p.push('<span class="pille jahr">zurück auf Platz 1</span>');
     if (x.L > 1) p.push('<span class="pille">' + einh[0] + ' ' + x.n + ' von ' + x.L + ' in Folge</span>');
-    if (x.G > x.L) p.push('<span class="pille">insgesamt ' + x.G + ' ' + einh[1] + ' auf Platz 1</span>');
+    if (x.G > x.L) p.push('<span class="pille">insgesamt ' + x.G + ' ' + (x.ex.gm ? 'Ausgaben auf Platz 1 (' + esc(x.ex.gm) + ')' : einh[1] + ' auf Platz 1') + '</span>');
     else if (x.L === 1) p.push('<span class="pille">1 ' + einh[0] + ' auf Platz 1</span>');
     if (x.ex.e && !(x.f & 1)) p.push('<span class="pille">erstmals vorn: ' + kurz(x.ex.e) + '</span>');
     if (x.f & 8) p.push('<span class="plak-si w">' + icon('wissen') + 'Quellen uneinig</span>');

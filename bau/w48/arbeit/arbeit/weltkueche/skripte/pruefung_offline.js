@@ -57,9 +57,16 @@ async function lauf(browser, vp) {
   ok((await page.$$eval('#start-inhalt .zeile b', (b) => b.map((x) => x.textContent))).some((t) => /Paella/.test(t)), 'danach Paella gefunden');
   await page.click('#suche-x');
   ok((await page.$$('.karte')).length >= 190, 'Suche leeren zeigt wieder alle Karten');
-  // Weltberühmt-Extra als solches erkennbar
-  const esKarte = await page.$eval('.karte[href="#/g/es-paella-valenciana"]', (a) => a.textContent);
-  ok(/Weltberühmt/.test(esKarte), 'Spanien-Karte zeigt das Extra als „Weltberühmt“');
+  // Fassung 7: Länderkarte führt zur Länderseite; weltberühmt als Filter mit Plakette
+  const esKarte = await page.$eval('.karte[href="#/l/es"]', (a) => a.textContent);
+  ok(/Paella/.test(esKarte) && /weitere Gerichte/.test(esKarte), 'Spanien-Karte: Paella + „weitere Gerichte“, führt zur Länderseite');
+  await page.click('.chip[data-welt]');
+  const kk = await page.$$eval('#start-inhalt .gk', (k) => k.filter((x) => /Baskischer Käsekuchen/.test(x.textContent)).map((x) => !!x.querySelector('.plakette')));
+  ok(kk.length === 1 && kk[0], 'Filter weltberühmt: Baskischer Käsekuchen mit Plakette');
+  await suche(page, 'paella');
+  ok((await page.$$eval('#start-inhalt .zeile small', (b) => b.map((x) => x.textContent))).every((t) => /weltberühmt/.test(t)), 'Suche bei Filter weltberühmt: nur weltberühmte Treffer');
+  await page.fill('#suche', '');
+  await page.click('.chip[data-welt]');
 
   // Kochmodus per Direktlink, Tasten, Wischen, Timer
   await page.goto(U + '#/g/de-sauerbraten/kochen');
@@ -132,7 +139,7 @@ async function offline(browser) {
   await page.goto(U + '#/'); await page.waitForSelector('.karte', { timeout: 8000 }).catch(() => {});
   ok((await page.$$('.karte')).length >= 190, 'offline: Startseite mit allen Ländern');
   await page.goto(U + '#/g/jp-ramen'); await page.waitForTimeout(3500);
-  ok(!!(await page.$('#nochmal-laden')), 'offline: nie geöffneter Kontinent zeigt ehrliche Meldung + „Noch mal versuchen“');
+  ok(!!(await page.$('#nochmal-laden')), 'offline: nie geöffnetes Land zeigt ehrliche Meldung + „Noch mal versuchen“');
   const t = await page.textContent('#g-spalten');
   ok(/offline/i.test(t), 'Meldung sagt „offline“: ' + t.slice(0, 90));
   await ctx.setOffline(false);

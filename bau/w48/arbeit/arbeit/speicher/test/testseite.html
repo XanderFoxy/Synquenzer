@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Speicher-Test</title>
+<script src="/SKRIPT"></script>
+<style>body { margin: 16px; font: 16px/1.4 system-ui, sans-serif; background: #f6f4fb; color: #1d1a29; } #log { white-space: pre-wrap; font: 13px ui-monospace, monospace; }</style>
+</head>
+<body>
+<h1>Test-App</h1>
+<p id="zustand">…</p>
+<pre id="log"></pre>
+<script>
+  // Test-App wie eine echte: spiegel = localStorage-Schlüssel, die automatisch mitlaufen (abschaltbar mit ?spiegel=0)
+  window.EREIGNISSE = [];
+  const mitSpiegel = !/spiegel=0/.test(location.search);
+  Speicher.an('aenderung', d => EREIGNISSE.push(['aenderung', d.name, d.wert]));
+  Speicher.an('konflikt', d => EREIGNISSE.push(['konflikt', d.name]));
+  Speicher.an('fehler', d => EREIGNISSE.push(['fehler', d.text]));
+  Speicher.an('status', s => { document.getElementById('zustand').textContent = s.zustand + ' · ' + s.text; });
+  window.bereit = Speicher.start({ app: 'kaninchenbau', abzeichen: true, spiegel: mitSpiegel ? ['tk.*'] : [], entprellen: 300 });
+</script>
+</body>
+</html>

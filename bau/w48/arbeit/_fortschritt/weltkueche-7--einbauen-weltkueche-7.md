@@ -18,3 +18,5 @@ Start: 2026-11-29
 - [x] B3a/B3b angewendet (werkzeug-wk7/patch_app_1.py, patch_app_2.py; app.js Fassung 6 gesichert: werkzeug-wk7/app.vor7.js)
 - [x] B3c angewendet (patch_app_3.py): Länderseite, Gericht-Abzeichen, Zufall, Ereignisse, Fuß
 - [x] B4 index.html (patch_html.py) + B5 stil.css (Block 'Fassung 7' angehängt; Sicherung werkzeug-wk7/stil.vor7.css, index.vor7.html). Nächster Schritt: erster Playwright-Blick, dann Tests anpassen
+- [x] Erster Blick (werkzeug-wk7/blick.js, Bilder werkzeug-wk7/bilder/): Start, Land DE/MR, Gericht, weltberühmt, Suche dumplings, Favoriten – keine Konsolenfehler. Nächster Schritt: Tests anpassen (pruefung.js, pruefung_offline.js, pruefung_logik.js)
+- [x] B6 Tests angepasst (werkzeug-wk7/patch_tests.py; alte Tests werkzeug-wk7/pruefung*.vor7.js). Nächster Schritt: Testläufe, Ausgaben in werkzeug-wk7/lauf-*.txt

@@ -409,13 +409,21 @@ def wochen_bauen(Zu, kmap):
             i = j + 1
         gesamt = {}
         erst = {}
+        rhy = {}  # Ausgaben je Rhythmus (m/h/w) – für Lieder über eine Umstellung hinweg (z. B. 1970/71)
         for x in lst:
             k = bau.schluessel(x['t'], x['a'])
             gesamt[k] = gesamt.get(k, 0) + 1
             erst.setdefault(k, x['ab'])
+            rhy.setdefault(k, {}).setdefault(x['r'], 0)
+            rhy[k][x['r']] += 1
             x['_k'] = k
+        RN = {'m': ('Monats', 'liste', 'listen'), 'h': ('Halbmonats', 'liste', 'listen'), 'w': ('Wochen', 'liste', 'listen')}
         for i, x in enumerate(lst):
             x['G'] = gesamt[x['_k']]
+            rr = rhy[x['_k']]
+            if len(rr) > 1:
+                teile = [(str(rr[r]) + ' ' + RN[r][0] + (RN[r][1] if rr[r] == 1 else RN[r][2])) for r in ('m', 'h', 'w') if r in rr]
+                x['gm'] = ' und '.join([', '.join(teile[:-1]), teile[-1]]) if len(teile) > 1 else teile[0]
             x['E'] = erst[x['_k']]
             if x['neu'] is None:
                 x['neu'] = (x['E'] == x['ab'])
@@ -558,6 +566,8 @@ def schreiben(alle, reihen):
                     (f.get('interpret') if isinstance(f, dict) else str(f)) for f in x['ff'])
             if x['E'] != x['ab']:
                 extra['e'] = x['E']
+            if x.get('gm'):
+                extra['gm'] = x['gm']
             if x.get('q') and QS.get(land, {}).get(x['ab'][:4]) != x['q']:
                 extra['q'] = x['q']
             if extra:

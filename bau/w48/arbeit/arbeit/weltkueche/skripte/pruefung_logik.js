@@ -58,7 +58,7 @@ const verstecken = (page, weg) => page.evaluate((w) => {
   const tippe = async (sel) => { const b = await page.locator(sel).first().boundingBox(); await page.touchscreen.tap(b.x + b.width / 2, b.y + b.height / 2); };
 
   try {
-    // 1) Zurück-Weg: Merkliste → Gericht → Zurück landet wieder auf der Merkliste
+    // 1) Zurück-Weg: Favoriten (alte Merkliste wird übernommen) → Gericht → Zurück landet wieder bei den Favoriten (Fassung 7)
     await page.goto(B);
     await page.evaluate(() => { localStorage.clear(); localStorage.setItem('wk.merkliste', JSON.stringify(['eg-kushari', 'jp-ramen'])); });
     await page.goto(B + '#/merkliste');
@@ -73,7 +73,7 @@ const verstecken = (page, weg) => page.evaluate((w) => {
     await page.waitForTimeout(300);
     ok(await page.evaluate(() => location.hash) === '#/' || await page.evaluate(() => location.hash) === '', 'Zurück von der Merkliste führt zum Start');
 
-    // 2) Start → tief gescrollt → Gericht → Zurück: dieselbe Karte an derselben Stelle
+    // 2) Start → tief gescrollt → Länderseite → Zurück: dieselbe Karte an derselben Stelle (Fassung 7: Karte führt zur Länderseite)
     await page.goto(B + '#/');
     await page.waitForSelector('.karte');
     await page.evaluate(() => { const k = [...document.querySelectorAll('.karte')].find((x) => /Peru/.test(x.textContent)); k.scrollIntoView({ block: 'center', behavior: 'instant' }); });
@@ -83,7 +83,17 @@ const verstecken = (page, weg) => page.evaluate((w) => {
     const vor = await page.evaluate(() => [...document.querySelectorAll('.karte')].find((x) => /Peru/.test(x.textContent)).getBoundingClientRect().top);
     const pb = await page.evaluate(() => { const r = [...document.querySelectorAll('.karte')].find((x) => /Peru/.test(x.textContent)).getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; });
     await page.touchscreen.tap(pb.x, pb.y);
+    await page.waitForSelector('#land .gk');
+    // 2b) Länderseite → Gericht → Zurück: Länderseite an derselben Stelle
+    await page.evaluate(() => { const k = [...document.querySelectorAll('#land .gk')].pop(); k.scrollIntoView({ block: 'center', behavior: 'instant' }); });
+    await page.waitForTimeout(300);
+    const lv = await page.evaluate(() => [...document.querySelectorAll('#land .gk')].pop().getBoundingClientRect());
+    await page.touchscreen.tap(lv.x + 40, lv.y + lv.height / 2);
     await page.waitForSelector('#g-spalten .block');
+    await tippe('#zurueck');
+    await page.waitForTimeout(500);
+    const ln = await page.evaluate(() => [...document.querySelectorAll('#land .gk')].pop().getBoundingClientRect().top);
+    ok(!(await page.isHidden('#land')) && Math.abs(ln - lv.top) < 12, `Zurück zur Länderseite: Karte an derselben Stelle (${Math.round(lv.top)} → ${Math.round(ln)})`);
     await tippe('#zurueck');
     await page.waitForTimeout(500);
     const nach = await page.evaluate(() => [...document.querySelectorAll('.karte')].find((x) => /Peru/.test(x.textContent)).getBoundingClientRect().top);
