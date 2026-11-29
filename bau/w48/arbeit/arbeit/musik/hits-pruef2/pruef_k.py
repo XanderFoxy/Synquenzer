@@ -24,6 +24,22 @@ def eintraege(t):
         if art and 'Single' not in art.group(1) and 'Lied' not in art.group(1): continue
         out += _eintraege(st)
     return out
+def infobox(t):
+    # {{Infobox Chartplatzierungen ... | Singles = ... |Titel  |{{Charts|DE|Platz|Jahr=..|TT.MM.JJJJ|Wochen}}
+    out = []
+    m = re.search(r'\|\s*Singles\s*=(.*?)(?:\|\s*Quellen Singles|\n\}\})', t, flags=re.S)
+    if not m: return out
+    titel = None
+    for z in m.group(1).split('\n'):
+        z = z.strip()
+        if not z.startswith('|'): continue
+        if '{{Charts|' in z:
+            c = re.search(r'\{\{Charts\|DE\|([^|}]*)\|(?:Jahr=(\d{4})\|)?(\d{2})\.(\d{2})\.(\d{4})', z)
+            if c and titel:
+                out.append(('%s-%s-%s' % (c.group(5), c.group(4), c.group(3)), titel, c.group(1).strip(), 'Einstieg', 'Platz-1/Höchstjahr ' + (c.group(2) or '')))
+        else:
+            titel = entl(z[1:])
+    return out
 def _eintraege(t):
     out = []
     for blk in re.findall(r'\{\{Charteintrag(.*?)\n\}\}', t, flags=re.S):
@@ -49,6 +65,7 @@ if __name__ == '__main__':
         if 'Diskografie' in t:
             _, t2 = hole(tt + '/Diskografie')
             if len(t2) > 200: e += eintraege(t2)
+        e += infobox(t)
         mitde = sorted(set(x for x in e if x[2]), key=lambda x: (x[0], x[3]))
         erg[a['name']] = mitde
         print('##', a['name'], '| Daten:', a['erster_hit'], a['jahr'], a['platz'], '| erste DE laut Wiki:', mitde[:3])

@@ -57,7 +57,7 @@ const roh = (p, body) => p.evaluate(async ([adr, b]) => { const r = await fetch(
     for (const sel of ['[data-sp="neu"]', '#sp-feld', '[data-sp-verbinden]', '#blatt [data-zu]']) {
       const b = await pa.locator(sel).boundingBox(); pruef(b && b.height >= 44 && b.width >= 44, `Tippfläche ${sel} ≥ 44 px`, b && [Math.round(b.width), Math.round(b.height)]);
     }
-    await pa.screenshot({ path: path.join(FOTOS, '02-blatt-ohne-code.png') });
+    await warte(400); await pa.screenshot({ path: path.join(FOTOS, '02-blatt-ohne-code.png') });
 
     // ---------- 2) Code erzeugen ----------
     await pa.locator('[data-sp="neu"]').tap();
@@ -217,6 +217,10 @@ const roh = (p, body) => p.evaluate(async ([adr, b]) => { const r = await fetch(
     await pe.locator('details.sp-mehr summary').tap();
     await pe.locator('[data-sp="vergiss"]').tap();
     pruef(await bis(pe, () => !!document.querySelector('[data-sp="neu"]') && localStorage.getItem('speicher-code') === null), 'Abmelden: Code auf diesem Gerät vergessen');
+    await pe.locator('#blatt [data-zu]').tap(); await bis(pe, () => !document.querySelector('#blatt').open);
+    await pe.setViewportSize({ width: 926, height: 428 }); await warte(300);
+    pruef(await pe.locator('#sp-zeile').isVisible() && await pe.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'quer ohne Code: Zeile sichtbar, kein seitliches Scrollen');
+    await pe.screenshot({ path: path.join(FOTOS, '10-quer-ohne-code.png') });
 
     // ---------- 10) kleine Fassung (speicher.min.js): gleicher Weg in kurz ----------
     const F = await neu(); const pf = await F.newPage(); beobachte(pf, 'App-min');

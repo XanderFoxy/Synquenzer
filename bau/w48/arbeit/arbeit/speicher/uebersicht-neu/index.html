@@ -971,7 +971,7 @@ function spPruefe() {
   return spLaeuft;
 }
 const spGesichert = () => (spStand && spStand.je ? SYNC.filter(a => spStand.je[a.sync]) : []);
-const spGroesse = n => (n < 1024 ? `${n} B` : n < 1048576 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1048576).toLocaleString('de-DE', { maximumFractionDigits: 1 })} MB`);
+const spGroesse = n => (n < 1000 ? `${n} B` : n < 1e6 ? `${Math.round(n / 1000)} KB` : `${(n / 1e6).toLocaleString('de-DE', { maximumFractionDigits: n < 1e8 ? 1 : 0 })} MB`); // wie der Server: 1 MB = 1.000.000 Byte
 function spWann(ms) {
   const d = new Date(ms), h = new Date(), tag = x => Date.UTC(x.getFullYear(), x.getMonth(), x.getDate());
   const t = Math.round((tag(h) - tag(d)) / TAG), uhr = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });

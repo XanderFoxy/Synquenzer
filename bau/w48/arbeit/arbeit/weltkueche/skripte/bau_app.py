@@ -350,6 +350,43 @@ SYMBOL_FEST = {
     'Palmbutter-Eintopf': 'eintopf',
 }
 
+# Fassung 7: neue Gerichte, bei denen die Regeln danebenlagen (nach Durchsicht der Liste)
+SYMBOL_FEST.update({
+    'Gebackene Bananen mit Kokos': 'suess', 'Lütticher Waffeln': 'gebaeck', 'Brigadeiro (Schokoladentrüffel aus Kondensmilch)': 'suess',
+    'Completo italiano (Hot Dog mit Avocado, Tomate und Mayonnaise)': 'brot', 'Laugenbrezel': 'brot', 'Sprottenbrot': 'brot',
+    'Finnische Zimtschnecken': 'gebaeck', 'Crème brûlée': 'suess', 'Skyr mit Sahne und Blaubeeren': 'suess', 'Tiramisu': 'suess',
+    'Butter Tarts (Törtchen mit Butter-Sirup-Füllung)': 'gebaeck', 'Nanaimo Bars (Schichtschnitten ohne Backen)': 'suess',
+    'Baursak (frittierte Teigstücke)': 'gebaeck', 'Swahili-Krapfen mit Kokos und Kardamom': 'gebaeck', 'Schwarzbrot-Schichtdessert': 'suess',
+    'Geröstete Brotfrucht mit Kokoscreme (mā)': 'grill', 'Hokey Pokey (Vanilleeis mit Honigwaben-Karamell)': 'suess',
+    'Holländischer Matjeshering': 'fisch', 'Stroopwafels': 'gebaeck', 'Apfelstrudel': 'gebaeck', 'Rumänische Quarkkrapfen': 'gebaeck',
+    'Schwedische Zimtschnecken': 'gebaeck', 'Birchermüesli': 'brei', 'Skalitzer Baumstriezel': 'gebaeck', 'Buchweizensterz': 'brei',
+    'Spanische Schinkenkroketten': 'gebaeck', 'Churros mit heißer Schokolade': 'gebaeck', 'Geflochtene Sirup-Krapfen': 'gebaeck',
+    'Böhmische Obstknödel aus Hefeteig': 'teigtasche', 'Puleleti (Kokos-Konfekt mit Kokossirup)': 'suess',
+    'Scones mit Clotted Cream und Marmelade': 'gebaeck', 'Albanischer Byrek': 'gebaeck', 'Fry Jacks (ausgebackene Frühstücksteigtaschen)': 'gebaeck',
+    'Acarajé (Bohnenkrapfen aus Bahia)': 'gebaeck', 'Dänisches Plundergebäck': 'gebaeck', 'Blanquette de veau': 'eintopf', 'Croissant': 'gebaeck',
+    'Banku mit gegrilltem Tilapia': 'fisch', 'Spinat-Feta-Pita': 'gebaeck',
+    'Rellenitos de plátano (Kochbananenbällchen mit Bohnen-Schokoladen-Füllung)': 'suess',
+    'Zereshk Polo ba Morgh (Berberitzenreis mit Safranhuhn)': 'reis', 'Kashk-e Bademjan (Auberginen-Creme mit Kashk)': 'salat',
+    'Japanischer Curryreis': 'reis', 'Guacamole (Avocadocreme)': 'salat', 'Khuushuur (frittierte Fleischtaschen)': 'teigtasche',
+    'Sel Roti (Reismehl-Kringel zum Fest)': 'gebaeck', 'Frittierte Bohnenbällchen': 'gebaeck', 'Marillenknödel': 'suess',
+    'Arroz con pollo panameño (Hühnerreis)': 'reis', 'Aigir (Huhn mit Kochbananen und Grün in Kokosmilch)': 'eintopf',
+    'Kare-Kare (Ochsenschwanz in Erdnusssauce)': 'eintopf', 'Polnische Kohlrouladen': 'blatt', 'Ukrainische Kohlrouladen': 'blatt',
+    'Maisbrei mit kleinen Trockenfischen': 'brei', 'Hai-Chutney': 'fisch', 'Somalischer Gewürzreis mit Fleisch': 'reis',
+    'Hoppers mit Ei (knusprige Reismehl-Schälchen)': 'fladen', 'Asida mit Mulah Ahmar (Teigkloß mit roter Hackfleischsoße)': 'brei',
+    'Muhammara (Paprika-Walnuss-Creme aus Aleppo)': 'salat', 'Kebab Karaz (Lammbällchen in Sauerkirschsoße)': 'fleisch',
+    'Sambusa aus dem Lehmofen (Fleisch- oder Kürbistaschen)': 'teigtasche', 'Somsa (Fleischtaschen aus dem Tandir)': 'teigtasche',
+    'Döner Kebap': 'grill', 'Sommerrollen (frische Reispapierrollen)': 'salat', 'Vietnamesische Frühlingsrollen (frittiert)': 'teigtasche',
+    'Tteokbokki (Reiskuchen in scharfer Sauce)': 'reis', 'Bánh xèo (knuspriger Reismehl-Pfannkuchen)': 'fladen',
+    'Russische Pfannkuchen': 'fladen', 'Mungbohnen-Pfannkuchen': 'fladen', 'Irische Kartoffelpfannkuchen': 'fladen',
+    'Okonomiyaki (japanischer Kohl-Pfannkuchen)': 'fladen', 'Saksak-Pfannkuchen (Sagofladen mit Kokos)': 'fladen',
+    'Lumpiang Shanghai (philippinische Mini-Frühlingsrollen)': 'teigtasche', 'Graved Lachs mit Senf-Dill-Soße': 'fisch',
+    'Saleeg (Milchreis mit Hähnchen aus dem Hedschas)': 'reis', 'Böhmische Knödel (Hefe-Semmelknödel)': 'brot',
+    'Ishlekli (gefüllter Fleischkuchen)': 'gebaeck', 'Cachapa (süßer Maispfannkuchen mit Handkäse)': 'fladen',
+    'Causa limeña (geschichtete Kartoffeltorte)': 'auflauf', 'Quiche lorraine': 'gebaeck', 'Crêpes': 'fladen',
+    'Gedämpfter Bohnenkuchen in Palmöl': 'brei', 'Hackfleischauflauf mit Kartoffelpüree': 'auflauf',
+    'Macaroni Pie (Makkaroni-Käse-Auflauf nach Bajan-Art)': 'auflauf', 'Hallaca (Weihnachts-Maispastete im Bananenblatt)': 'teigtasche',
+})
+
 # Gleicher Name, aber bewusst zweimal: verschiedene Gerichte (Harisa-Brei / Harissa-Paste, Mantı / Mänti)
 # oder die eigene Landesfassung (Gallo pinto mit schwarzen Bohnen in Costa Rica, mit roten in Nicaragua).
 # „Unbedingt probieren“ auf der Startseite (Kurztext steht dafür schon im Index)
