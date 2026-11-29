@@ -26,3 +26,4 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 - WICHTIG: curl auf de.wikipedia.org API geht! Skript achtziger-teile/wiki_holen.py holt Texte nach achtziger-teile/wiki/*.txt (alle Serien schon geholt), auszug.py zeigt Sender/DVD-Sätze.
 - k1.json fertig (7: ALF, Schrecklich nette Familie, Boss, Full House, Cosby, Golden Girls, Wunderbare Jahre). Summe 24.
 - Weiter: k2 (Familienbande, Unser lautes Heim, Cheers, Grieche, Roseanne, Parker Lewis) + sf (TNG, V, Galactica 1980, Unglaubliche Geschichten, Quantum Leap, Twin Peaks) – Streaming-Suchen stehen noch aus.
+- k2.json (6) + sf.json (6) fertig. Summe 36. Weiter: Zeichentrick z1/z2 (19) – Wiki-Texte liegen in wiki/, nur Streaming-Suchen fehlen. Danach DE-Serien de.json (14), dann bau.py (Zusammenführen + Prüfen).

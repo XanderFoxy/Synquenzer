@@ -148,6 +148,9 @@ await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:6}));X=await I();const vcls=await
 ok(vcls&&X.orig.keys.join()==='vfs,vcut,vres,vefs,','Vocoder FILTER: FORMANT · CUTOFF · RESONANZ · FOLGER, grüne Beschriftung');
 await p.screenshot({path:FOTO+'orig-'+w+'x'+h+'-vocoder-filter.png'});
 await p.evaluate(()=>MKUI.orig.set({wahl:2,pos:11}));X=await I();ok(X.orig.keys.every(k=>k===null),'Vocoder: WAHL 2 auf SEQ ist dunkel');
+await p.evaluate(()=>MKUI.orig.set({wahl:2,pos:1}));X=await I();await need('k2');const ch0=[await pv('voc.chl.2'),await pv('voc.chl.3')];await drag('k2',60);const ch1=[await pv('voc.chl.2'),await pv('voc.chl.3')];
+ok(X.orig.keys.slice(0,4).join()==='kl0,kl1,kl2,kl3'&&ch1[0]-ch0[0]===ch1[1]-ch0[1]&&ch1[0]!==ch0[0],'Vocoder K-PEGEL A Regler 2 = Kanal 2 (Bänder 3+4): '+ch0+' → '+ch1+' (gleiches Δ)');await undo();
+m=await E();const mzt=await p.evaluate(()=>{const e=document.querySelector('.mko .ox[data-k="m2"] .mz, .mko .ox[data-k="mA"] .mz');return e?e.textContent:'';});ok(/16 BÄNDER/.test(mzt),'Matrix-Zeile trägt „'+mzt+'“');
 await undo();await sleep(400);ok(await pv('mode')!==3,'↶ wieder Synth');
 }
 // Umschalten zwischen den Ansichten
