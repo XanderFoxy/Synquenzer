@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Heiliger Gral – Daten zusammenführen und App-Ausgabe bauen.
+"""Nur das Beste – Daten zusammenführen und App-Ausgabe bauen.
 
 Liest daten/*.json (nur oberste Ebene), prüft jeden Eintrag defensiv, überspringt
 fehlerhafte Dateien/Kategorien statt abzubrechen und schreibt:
@@ -8,6 +8,8 @@ fehlerhafte Dateien/Kategorien statt abzubrechen und schreibt:
   app/daten/b/<id>.json       je Bereich die vollen Karten (erst bei Bedarf geladen)
   app/daten/ab18-index.json   nur die versteckten Ab-18-Bereiche (eigener Index)
   app/daten/a/<id>.json       Ab-18-Bereiche (ohne Bilder)
+  app/daten/buecher-frei.json gemeinfreie Bücher zum Kostenlos-Lesen (erst bei Bedarf geladen)
+Die Essenz je Bereich (daten/_essenz.json) kommt kurz in index.json und voll in b/<id>.json.
 und setzt die Version in app/sw.js und app/index.html.
 Aufruf: python3 bau_app.py   (beliebig oft wiederholbar)
 """
@@ -37,6 +39,28 @@ def warn(t):
 
 # ---------- kleine Helfer ----------
 
+# Der frühere Name „Gral“ als Rollenwort wird in sichtbaren Texten zu „Beste Wahl“
+# (Redewendungen in Zitaten wie „der heilige Gral der Komödie“ bleiben).
+NEUTRAL = [
+    (r'Gral-Daten', 'Bereichsdaten'), (r'das Gral-Buch', 'das Buch auf Platz 1'),
+    (r'echte Gral-Kandidaten', 'echte Kandidaten für die Beste Wahl'), (r'zwei Grale', 'zwei erste Plätze'),
+    (r'keiner der Grale', 'keines der Bücher auf Platz 1'), (r'Der ‚Gral‘', 'Die ‚Beste Wahl‘'),
+    (r'‚[Gg]ral‘', '‚Beste Wahl‘'), (r'„Gral“ =', '„Beste Wahl“ ='), (r'\bGral im Bereich', 'Beste Wahl im Bereich'),
+    (r'\(Gral ', '(Beste Wahl '), (r'\(Gral,', '(Beste Wahl,'), (r'Hauptplatz \(Gral,', 'Hauptplatz (Beste Wahl,'),
+    (r'und nicht Gral\b', 'und nicht Beste Wahl'), (r'wie der Gral der', 'wie die Beste Wahl der'),
+    (r'Heiliger Gral:', 'Beste Wahl:'),
+]
+NEUTRAL = [(re.compile(a), b) for a, b in NEUTRAL]
+
+
+def neutral(t):
+    if 'ral' not in t:
+        return t
+    for m, e in NEUTRAL:
+        t = m.sub(e, t)
+    return t
+
+
 def s(v, maxlen=4000):
     """Text oder '' – Zahlen werden zu Text, alles andere verworfen."""
     if isinstance(v, bool):
@@ -44,7 +68,7 @@ def s(v, maxlen=4000):
     if isinstance(v, (int, float)):
         return str(v)
     if isinstance(v, str):
-        t = re.sub(r'\s+', ' ', v).strip().replace('aus_wissen', 'aus Wissen')
+        t = neutral(re.sub(r'\s+', ' ', v).strip().replace('aus_wissen', 'aus Wissen'))
         return t[:maxlen]
     return ''
 
@@ -127,7 +151,7 @@ def links_von(v):
 
     def rang(l):
         t = l['t'].lower()
-        if t.startswith('hersteller') or 'hersteller' in l['v'].lower():
+        if t.startswith('hersteller') or 'hersteller' in l['v'].lower() or l['v'].lower().startswith('offizielle'):
             return 0
         if t == 'amazon':
             return 1
@@ -136,7 +160,8 @@ def links_von(v):
     return aus[:8]
 
 
-FREIE_BILDHOSTS = ('upload.wikimedia.org', 'commons.wikimedia.org')
+# thumb.wikimedia.org: Vorschaubild-Host, den die Wikipedia-API (imageinfo, iiurlwidth) selbst nennt
+FREIE_BILDHOSTS = ('upload.wikimedia.org', 'commons.wikimedia.org', 'thumb.wikimedia.org')
 
 
 def bild_von(b):
@@ -168,11 +193,15 @@ LABEL = {
     'merkmal': 'Merkmal', 'tpe': 'TPE', 'silikon': 'Silikon', 'kcal': 'kcal', 'protein_g': 'Eiweiß (g)',
     'preis_pro_mahlzeit_eur': 'Preis je Mahlzeit (€)', 'geschmack_community': 'Geschmack laut Leuten', 'quelle': 'Quelle',
     'produkt': 'Produkt', 'db': 'dB', 'methodik': 'So wurde recherchiert',
+    'login_noetig': 'Konto nötig', 'kostenlos_umfang': 'Kostenlos-Umfang', 'datenschutz_hinweis': 'Datenschutz',
+    'zuletzt_geprueft': 'Zuletzt geprüft', 'wasserzeichen': 'Wasserzeichen', 'werbung': 'Werbung', 'plattform': 'Plattform',
+    'niveau': 'Niveau', 'sprache': 'Sprache', 'sicherheit': 'Wie gut belegt',
 }
 EINHEIT = {'fov_h_grad': ' °', 'fov_v_grad': ' °', 'gewicht_g': ' g', 'lesezeit_ca_h': ' Std. (ca.)'}
 WORT = {'aufloesung': 'Auflösung', 'laenge': 'Länge', 'fuer': 'für', 'groesse': 'Größe', 'hoehe': 'Höhe', 'staerke': 'Stärke',
         'erhaeltlich': 'erhältlich', 'kapazitaet': 'Kapazität', 'lautstaerke': 'Lautstärke', 'pruefen': 'prüfen',
-        'ueber': 'über', 'koerper': 'Körper', 'schluessel': 'Schlüssel', 'eur': '€', 'g': '(g)', 'h': '(Std.)'}
+        'ueber': 'über', 'koerper': 'Körper', 'schluessel': 'Schlüssel', 'eur': '€', 'g': '(g)', 'h': '(Std.)',
+        'noetig': 'nötig', 'geprueft': 'geprüft'}
 
 
 def label(k):
@@ -218,7 +247,7 @@ def paare_von(d, ohne=()):
 
 PRODUKT_BEKANNT = {'produkt', 'warum', 'preis_ca_eur', 'preis_eur', 'preis_hinweis', 'links', 'einzigartig', 'hersteller',
                    'worauf_die_leute_schwoeren', 'xanders_wahl', 'bild', 'kostenlos_url', 'kostenlos_lesen_url',
-                   'kostenlos_legal_url', 'messwerte', 'empfehlung'}
+                   'kostenlos_legal_url', 'messwerte', 'empfehlung', 'link'}
 
 
 def einzig_von(v):
@@ -267,6 +296,9 @@ def produkt_von(v, ab18, rolle):
     if e:
         p['einzig'] = e
     links = links_von(v.get('links'))
+    u = url_ok(v.get('link'))
+    if u and all(l['u'] != u for l in links):
+        links.insert(0, {'t': 'Offizielle Seite', 'v': 'Offizielle Seite', 'u': u})
     for key, titel in (('kostenlos_lesen_url', 'Kostenlos lesen'), ('kostenlos_url', 'Kostenlos lesen'),
                        ('kostenlos_legal_url', 'Kostenlos und legal')):
         u = url_ok(v.get(key))
@@ -327,9 +359,20 @@ def alternativen_von(v):
         j = s(a.get('jahr'), 20)
         if j:
             x['jahr'] = j
+        f = s(a.get('fsk'), 20)
+        if f:
+            x['fsk'] = f
         links = links_von(a.get('links'))
+        u = url_ok(a.get('link'))
+        if u and all(l['u'] != u for l in links):
+            links.insert(0, {'t': 'Offizielle Seite', 'v': 'Offizielle Seite', 'u': u})
         if links:
             x['links'] = links[:3]
+        si = a.get('siehe')
+        if isinstance(si, dict) and s(si.get('kategorie')):
+            x['siehe'] = {'b': slug(os.path.splitext(s(si.get('datei'), 120))[0]) if s(si.get('datei')) else '',
+                          'k': slug(si.get('kategorie')), 'n': s(si.get('kategorie_name'), 200) or s(si.get('kategorie'), 200),
+                          'bn': s(si.get('bereich'), 120)}
         aus.append(x)
     return aus[:30]
 
@@ -492,8 +535,11 @@ def kategorie_von(k, ab18, art, bid):
     rk = s(k.get('reddit_konsens'), 1500)
     if rk:
         kat['reddit'] = rk
+    sp = s(k.get('streitpunkt'), 1500)
+    if sp:
+        kat['streit'] = sp
     fakten = []
-    for key in ('fuer_wen', 'lesezeit_ca_h', 'lesezeit_hinweis', 'gemeinfrei', 'gemeinfrei_hinweis'):
+    for key in ('sprache', 'niveau', 'fuer_wen', 'lesezeit_ca_h', 'lesezeit_hinweis', 'gemeinfrei', 'gemeinfrei_hinweis'):
         if k.get(key) is not None:
             t = wert_text(key, k.get(key))
             if t:

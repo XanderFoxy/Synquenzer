@@ -571,13 +571,13 @@ void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   aus = vec4(b2, b3, br, mo); }`,
   lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
 uniform int mitMk; uniform int mitHaut; uniform int mitLf; uniform int zeige;
-uniform float st; uniform float s1; uniform float eps1; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv;
+uniform float st; uniform float s1; uniform float eps1; uniform float praez; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv;
 uniform vec4 reg; uniform float seiten;
 void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 g = reg.xy + uv*reg.zw, d = (g - 0.5)*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; float vr = smoothstep(0.45, 1.15, length(d)/1.41421);
-  float Mo, Ak, Hs;
-  if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; }
-  else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
+  float Mo, Ak, Hs, Lb;
+  if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; Lb = m4.a; }
+  else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Lb = 1.0 - smoothstep(0.0, 1.2, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
   if (mitHaut == 1) Hs = max(Hs, M(haut));
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0);
   { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
@@ -587,7 +587,10 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = vBremse(ab.x, eps1);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
   float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
-  float evx = st*(ev.x*mL*auf - ev.y*(1.0 - mL)*hiS - ev.z*vr*vr*(1.0 - 0.6*mL)*hiS + fuell*mL*(1.0 - smoothstep(0.30, 0.62, b3)));
+  //    Ohne genaue Personenmaske (praez 0) liegt die Motiv-Karte als weicher Fleck auch auf dem Hintergrund: dann wird nur Haut
+  //    (und Augen/Lippen) aufgehellt und die Umgebung über den breiten Licht-Spot nachbelichtet – so entsteht kein Schein ums Motiv.
+  float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*Hs + 0.8*Ak, 0.0, 1.0), mD = mL*mix(wHaut, 1.0, praez), mF = mL*mix(0.3 + 0.7*wHaut, 1.0, praez);
+  float evx = st*(ev.x*mD*auf - ev.y*(1.0 - mB)*hiS - ev.z*vr*vr*(1.0 - 0.6*mB)*hiS + fuell*mF*(1.0 - smoothstep(0.30, 0.62, b3)));
   float eL = kod1(lin1(l)*exp2(evx)), rr = clamp(eL/max(l, 0.02), 0.35, 1.6);
   // 2) Formen und Struktur aus den kantenerhaltenden Basen: Lichtseite heller, Schattenseite tiefer (Haut: weich, aber geformt)
   float wM = mix(0.6, 1.0, clamp(Mo, 0.0, 1.0));
@@ -911,7 +914,7 @@ function rendereLichtform(ctx, ein, s, maske) {
   const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
   const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
   const o = ctx.pass(prog(ctx, 'lichtform'), {
-    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], ev: w.ev, gD: w.gD,
+    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], praez: p.mess?.person ? 1 : 0, ev: w.ev, gD: w.gD,
     tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
   }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });
