@@ -57,3 +57,17 @@
 - Lilli Lehmann.jpg: Public domain, unattributed
 - Kimon Nicolaides 1930s (Ben Ross zugeschr.): Public domain
 - Cover Schulkochbuch 1911 (E. Henneking): "Copyrighted free use"
+## Fitness / Ernährung
+- Mark Rippetoe: Starting Strength: Basic Barbell Training, 1. Aufl. 2005 mit Lon Kilgore, 3 Auflagen; Practical Programming (en.wikipedia). dt. Ausgabe nicht belegt
+- Jürgen Weineck (1941–2020): Optimales Training. Leistungsphysiologische Trainingslehre ..., 16. Aufl. Spitta 2010, ISBN 978-3-938509-96-8; Sportbiologie 10. Aufl. 2010 (de.wikipedia)
+- Mark Lauren: "You Are Your Own Gym" = dt. "Fit ohne Geräte", 12 Sprachen, >1 Mio weltweit, Großteil in Deutschland (de.wikipedia)
+- Michael Pollan, In Defense of Food (2008): 6 Wochen Nr. 1 NYT Sachbuch; "Eat food. Not too much. Mostly plants." (en.wikipedia)
+- Bas Kast, Der Ernährungskompass. Das Fazit aller wissenschaftlichen Studien zum Thema Ernährung, C. Bertelsmann 2018, ISBN 978-3-570-10319-7; 3 Jahre Recherche nach Angina pectoris (de.wikipedia)
+- Chris van Tulleken, Ultra-Processed People (2023), Fortnum & Mason Debut Food Book Award 2024 (en.wikipedia)
+- Vilgis/Vierich: "Aroma – Die Kunst des Würzens" (Stiftung Warentest, 4. Aufl., >400 Kräuter/Gewürze), Goldene Feder der Gastronomischen Akademie Deutschlands 2013 (de.wikipedia Aroma_(Buch)); Vilgis: "Die Molekül-Küche. Physik und Chemie des feinen Geschmacks", Hirzel 2005, ISBN 3-7776-1370-3; Lebenswerk-Ehrung Dt. Kochbuchpreis 2022; MPI Polymerforschung Mainz (de.wikipedia)
+## Geld
+- Graham, The Intelligent Investor 1949; Buffett: "by far the best book on investing ever written"; 4. Ausg. mit Jason Zweig 2003 (en.wikipedia)
+- Malkiel, A Random Walk Down Wall Street 1973, 13. Aufl. 2023 (en.wikipedia)
+- Gerd Kommer, Souverän investieren mit Indexfonds und ETFs (2002, Campus): >150.000 verkauft, 7 Neuauflagen (zuletzt 2025), Deutscher Finanzbuchpreis 2016 (de.wikipedia)
+- Housel, The Psychology of Money 2020, Harriman House (en.wikipedia)
+- Finanztip: gemeinnützige Finanztip Stiftung, Artikel kostenlos, Leitung Hermann-Josef Tenhagen seit 2014; Newsletter >1 Mio; 2026 Petition Altersvorsorgedepot (de.wikipedia)

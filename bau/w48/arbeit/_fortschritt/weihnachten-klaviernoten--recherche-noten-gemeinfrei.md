@@ -26,3 +26,8 @@ Nächster Schritt: werkzeug/klavier_bau.py + lieder_klavier.py (Liederdaten) sch
 - werkzeug/klavier_bau.py + lieder_klavier.py + bauen.py fertig; 13 Klavierfassungen gebaut nach arbeit/weihnachten-app/daten/noten/<id>-klavier.musicxml (vorhandene Melodie-Dateien unberuehrt)
 - Bau-Bericht: _bau/klavier/bau-bericht.json (keine Kollisionen RH/LH; Fremdtoene = Durchgaenge, geprueft)
 Nächster Schritt: Node-Parsertest (einlesen.js), dann Recherche-JSON
+## Stand 5
+- Parsertest OK fuer alle 13 Klavierdateien (werkzeug/parser_test.mjs -> _bau/klavier/parser-test-ergebnis.txt, Fehler 0)
+- Jingle-Bells-Oktavfehler behoben (g,4.), Grundton jetzt am tiefsten Akkordton (weniger Sprung)
+- Melodien+Silben geprueft: _bau/klavier/zeige.txt
+Nächster Schritt: Recherche-JSON daten-roh/noten-gemeinfrei.json (>=20 Lieder, Links aus Wikipedia-Vorlagen + WebSearch-Bestaetigung)

@@ -108,7 +108,8 @@ def waehle_lage(toene, vorher, mel_min, unten=43, oben=62):
 
 
 def grundton_unter(r, lage, unten=36):
-    m = lage[0][0] - 1
+    # Grundton am tiefsten Akkordton oder darunter (wenig Sprung fuer die linke Hand)
+    m = lage[0][0]
     while m % 12 != pc(r):
         m -= 1
     if m < unten:
