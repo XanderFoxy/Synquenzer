@@ -33,3 +33,5 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
 - Runde 2 Korrekturen (aus Fotos): Gleichstand -> Reihenfolge LEIT (w zuerst); Netz: Bereich+Einzelvers zusammengeführt, „Erwähnt in“ ohne Doppel,
   Karten mit gleichen Belegen zusammengefasst, Titel ohne doppelte „“, Krümel-Trenner, Leit-Band kürzer, Surenkachel-Zeile mit Ellipse (760 px Überlauf), bdi für arab. Ziffern.
   bau.py OK, SW koran-1.3-94404fff. Nächster Schritt: alle drei Tests erneut + Fotos ansehen.
+- Runde 3: Gegenstimme nur zeigen, wenn die Notiz an einem Ende der Verknüpfung steht; Präfix „Gegenstimme:“ entfernt. SW koran-1.3-15f1ac69.
+  Alle drei Tests (test.cjs, test-arabisch.cjs, test-netz.cjs): Alles ok (428×926, 926×428, 760×1000).

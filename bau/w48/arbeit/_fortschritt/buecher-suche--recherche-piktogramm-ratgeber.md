@@ -34,3 +34,9 @@
 - Das Buch der 1000 Tricks und Raetsel, ISBN 9783785527498, 349 S. (Loewe-Praefix 3-7855), Autor lt. ebay Nikolaus Lenz
 - Das Beste: "Man muss sich nur zu helfen wissen" 1998 ISBN 3870707445 (ebay 357291004073)
 - Naechster Schritt: JSON schreiben.
+
+## FERTIG (Stand 5)
+- JSON geschrieben und mit python3 geprueft (11 Kandidaten): scratchpad/arbeit/umdieecke/daten/buecher-piktogramm.json
+- Bau-Skript: scratchpad/buecher_tools/bau_json.py (python3 -I bau_json.py <ziel.json>)
+- Top 3: Micky-Maus-Sammelserie "Das schlaue Buch" 70, Schlaue Tips und Tricks mit TTT 65, Unipart-Nachahmer 60.
+- Naechster Schritt: keiner, Antwort an Hauptsitzung.

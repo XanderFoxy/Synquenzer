@@ -23,3 +23,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - en_art.json: 112 en-Artikel (über de-langlinks). en-Infobox liefert label, released, album (+Link), {{YouTube|ID}} = offizielles Video
 - wtparse.py: Hilfsfunktionen (find_templates, split_params, plain, first_link, year, norm)
 - de_titel_je_lied.json, en_titel_je_lied.json erzeugt; en-Kandidaten kand_en.json -> en_kand.json (läuft)
+- notizen/notizen_a.json (93 Nr.-1-Lieder) + notizen/notizen_b.json (108 Top-20-Lieder): hintergrund-Texte, Schlüssel = Titel wie in lieder_basis.json
