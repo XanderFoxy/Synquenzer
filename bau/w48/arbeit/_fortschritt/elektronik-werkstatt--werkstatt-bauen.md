@@ -9,5 +9,7 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 6. Test: bau/test.cjs (Playwright 428x926, 926x428, 760x1000)
 ## Erledigt
 - Daten gesichtet (47 Lektionen, 7 Bäume, 4 Fälle)
+- Baustein 1 FERTIG: bau/cfg_a.py, cfg_b.py, cfg_c.py, cfg_de.py, bau/daten_bauen.py -> app/daten/{index,modul-a..e,reparatur,faelle}.json (OK 47 Lektionen; Quellentitel neutralisiert; suchbegriffe entfernt)
+  Engines in cfg: labor(presets kreis strom draht ohm leistung reihe parallel teiler acdc rc elko led transistor linreg quarz spule trafo relais taste labornetzteil), farbcode, multimeter, platine(einstufen/finden), messen, karten, sortieren, paare, rechnen, loeten, chip, baum, fall, netz
 ## Nächster Schritt
-- Baustein 1
+- Baustein 2: app/speicher.js, app/grafik.js

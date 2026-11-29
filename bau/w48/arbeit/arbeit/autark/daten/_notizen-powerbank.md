@@ -22,3 +22,9 @@
 - USB-C (je, lt. AU-Datenblatt A110G): 5V3A/9V3A/10V2.25A/15V3A/20V5A/28V5A (140 W) – KEIN 12 V an USB-C. USB-A 5V3A/9V2A/10V2.25A/12V1.5A. 220 W gesamt. ~72 Wh.
   https://www.anker.com/au/products/a110b-anker-prime-20k-220w-power-bank ; https://service.anker.com/product-description/a08J1000000YsCCIA0
 ## INIU: 20000 65W = BI-B62 / P62-E1; B63 = 25000 100W. PDO-Tabelle nicht belegt.
+## CUKTECH 20 (P23) – Ausgang belegt
+- C1: 5V3A 9V3A 12V3A 15V3A 20V5A 28V5A (140 W). C2 max 60 W, USB-A 30 W, gesamt 210 W. 90 Wh, ~633 g. PPS 2 Sätze.
+  https://www.pbtech.co.nz/product/BAPCUK02000/CUKTECH-No20-25000mAh-Fast-Charging-Power-Bank-Max ; https://www.chargerlab.com/teardown-of-cuktech-no-20-pd3-1-power-bank-p23/ ; techradar review
+## INIU P63-P1 (Leopard/Cougar 25000 100W): C1 bis 100 W inkl. 12V3A/15V3A/20V5A; C2 45 W; A 18 W; C1+C2 65+45. 
+  https://www.bhphotovideo.com/c/product/1875335-REG/iniu_p63_p1_leopard_power_100w_power.html
+## Baseus Blade HD 100W 20000: 74 Wh, 4 Ports, PDO nicht belegt.
