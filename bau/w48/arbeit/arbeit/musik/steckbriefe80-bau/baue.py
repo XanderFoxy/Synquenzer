@@ -117,6 +117,8 @@ for a in acts:
     for k in K:
         k['jahr_orig']=k['jahr']
         if k['quelle']!='daten' and not k.get('einstieg') and norm(k['titel']) in dj: k['jahr']=max(k['jahr'],dj[norm(k['titel'])]) if dj[norm(k['titel'])]-k['jahr']>1 else k['jahr']
+    KF=[k for k in K if not k.get('fn')]
+    if KF and len(KF)<len(K): K=KF   # Diskografie-Plätze mit Fußnote (oft spätere Wiederveröffentlichung) nicht als ersten Hit werten
     if name in ERSTER_FIX:
         f=norm(ERSTER_FIX[name]); KK=[k for k in K if norm(k['titel']).startswith(f)]
         if KK: K=KK

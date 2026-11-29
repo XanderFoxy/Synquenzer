@@ -80,3 +80,29 @@ def beleg(stufe):
         return None
     t, ton = BELEG[stufe]
     return {'t': t, 'ton': ton}
+
+# Marken-/Produktnamen in Fließtexten umschreiben (Werktitel, Hallen, Quellen und Adressen bleiben unverändert).
+MARKEN = [(r'\bTikTok Billboard Top 50\b', 'Kurzvideo-Charts'), (r'\büber TikTok\b', 'über eine Kurzvideo-Plattform'), (r'\bTikTok\b', 'Kurzvideo-Plattform'),
+          (r'\bApple Music\b', 'Musikdienst'), (r'\bYouTube\b', 'Videoplattform'), (r'\bMusixmatch\b', 'Songtext-Anbieter'),
+          (r'\bDiscogs\b', 'Diskografie-Datenbank'), (r'\bMusicBrainz\b', 'Musikdatenbank'), (r'\bsetlist\.fm\b', 'Setlisten-Archiv'),
+          (r'\bconcertarchives(\.org)?\b', 'Konzertarchiv'), (r'\beventim\b', 'Ticketportal'), (r'\(TIDAL\)', '(Musikdienst)'), (r'\bTIDAL\b', 'Musikdienst'),
+          (r'im Online-Spiel „Dark Age of Camelot“', 'in einem Online-Spiel')]
+import re as _re
+_MARKEN_RX = [(_re.compile(a), b) for a, b in MARKEN]
+MARKE = _re.compile('|'.join(a for a, _ in MARKEN))
+_NICHT = {'t', 'i', 'u', 'id', 'q', 'svg', 'land', 'grenzen', 'orte', 'such', 's', 'v', 'z', 'f', 'lk', 'symbol', 'ziel', 'ausschnitte', 'vb'}
+
+def ohne_marken(text):
+    for rx, neu in _MARKEN_RX:
+        text = rx.sub(neu, text)
+    return text
+
+def marken_raus(x, schluessel=None):
+    """Geht durch die fertigen Bereiche und schreibt Markennamen in Fließtexten um (nicht in Titeln, Adressen, Quellen)."""
+    if isinstance(x, str):
+        return x if x.startswith(('http', '#')) else ohne_marken(x)
+    if isinstance(x, list):
+        return [marken_raus(v, schluessel) for v in x]
+    if isinstance(x, dict):
+        return {k: (v if k in _NICHT else marken_raus(v, k)) for k, v in x.items()}
+    return x
