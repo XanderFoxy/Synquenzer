@@ -26,3 +26,8 @@ Arbeitsordner Prüfung: scratchpad/koran15/pruef/
   3) Filter/Suche -> Notiz: Pille unter dem Blatt verdeckt -> stil.css body.mit-weg .rueck z-index 42 + Abstand im Blatt
   Sicherung vorher: koran15/pruef/app.vor-pruef.js, stil.vor-pruef.css. bedienung3.log: alles ok
 - Nächster Schritt: Prüfbild Filter->Notiz mit Pille ansehen, bau.py neu, alle 5 Tests, Bericht
+- [x] Querformat: Pille über dem Blatt rechts im Blatt zentriert (stil.css :has(#blatt.auf)); Prüfbilder koran15/pruef/bilder/*p1*
+- [x] Endbau koran15/pruef/bau7.log: SW koran-1.5-c48714c0; test 111 / nav 134 / arabisch 150 / netz 90 / wege 151 ok (Logs koran15/pruef/e-*.log); neu: werkzeug/test-wege.cjs
+- [x] Ladezeit final: Startdaten 280 KB roh / 80 KB gz (+ index.html 4,7/1,8 KB), Start sichtbar 143–183 ms lokal
+- Offener Punkt (nicht geändert): Etikett „These Xander“ 348× in daten + 9× app.js sichtbar – Grundregel „kein Xander in der Oberfläche“ vs. bewusst beibehaltenes Etikett -> Entscheidung Xander
+- Nächster Schritt: Bericht
