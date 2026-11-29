@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fotoschule – Profi-Fotos mit dem Handy</title>
+<meta name="description" content="Profi-Fotos mit jedem Smartphone: Bildaufbau, Licht, Kamera-Funktionen und Bearbeitung – mit Übungen zum Ausprobieren. Nicht die Technik macht das Bild, sondern das Können.">
+<meta name="theme-color" content="#151413">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fotoschule">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="daten/pfad.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="kopf">
+  <a class="marke" href="#/" aria-label="Fotoschule – zum Lernpfad">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="lg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".55" stop-color="#f2b25a"/><stop offset="1" stop-color="#9a5d1c"/></radialGradient></defs><rect x="2" y="2" width="60" height="60" rx="15" fill="#25221f"/><circle cx="32" cy="32" r="21" fill="url(#lg)"/><g fill="#1b1917" opacity=".92"><path d="M32 32 21.5 13.8A21 21 0 0 1 41 13Z"/><path d="M32 32 41 13a21 21 0 0 1 11.8 15.2Z" opacity=".8"/><path d="M32 32 52.8 28.2a21 21 0 0 1-5.6 18.6Z" opacity=".9"/><path d="M32 32 47.2 46.8A21 21 0 0 1 28 52.6Z" opacity=".8"/><path d="M32 32 28 52.6A21 21 0 0 1 12.2 39Z" opacity=".9"/><path d="M32 32 12.2 39a21 21 0 0 1 9.3-25.2Z" opacity=".8"/></g><circle cx="32" cy="32" r="7.5" fill="#ffe7b8"/></svg>
+    <span><b>Fotoschule</b><small>Profi-Fotos mit dem Handy</small></span>
+  </a>
+  <button class="knopf-rund" id="einst-knopf" type="button" aria-label="Einstellungen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.3"/><circle cx="10" cy="17" r="2.3"/></svg></button>
+</header>
+<main id="inhalt"><div class="lade" role="status"><p>Licht an im Studio …</p></div></main>
+<nav class="nav" id="nav" aria-label="Bereiche">
+  <a href="#/" data-r="pfad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 15h18M8 5v14M16 5v14"/></svg><span>Lernpfad</span></a>
+  <a href="#/aufgaben" data-r="aufgaben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8l1.5 3H20v12H4V7h2.5z"/><circle cx="12" cy="13" r="3.6"/><path d="m15.5 2.5 1 1.5"/></svg><span>Aufgaben</span></a>
+  <a href="#/spick" data-r="spick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4M9 7h6M9 10.5h6M9 14h3"/></svg><span>Spickzettel</span></a>
+  <a href="#/ausruestung" data-r="ausruestung"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="6" rx="1.5"/><path d="M12 8.5v4M12 12.5 6 21.5M12 12.5l6 9M12 12.5v9"/></svg><span>Ausrüstung</span></a>
+  <a href="#/kamera" data-r="kamera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18" opacity=".55"/><path d="M6 13.2h12" stroke-width="2.4"/></svg><span>Sucher</span></a>
+</nav>
+<noscript><p style="padding:16px">Die Fotoschule braucht JavaScript.</p></noscript>
+<script src="speicher.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

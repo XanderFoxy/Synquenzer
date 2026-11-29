@@ -25,11 +25,13 @@
   - Lang drücken schaltet das gewählte Timbre solo, seine LED blinkt. Ein Tipp beendet Solo.
   - Nichts davon wird gespeichert.
 - **„beide“ verschiebt jetzt beide Timbres um denselben Betrag** (Platte und ORIGINAL; Spezifikation MK3-13). Beispiel: CUTOFF T1 100, T2 60, ein Zug um −23 ergibt 77 und 37. In 4.98 bekamen beide denselben Wert, T2 sprang also auf den Wert von T1. Listen-Werte wie WELLE oder TYP bekommen weiter für beide denselben Eintrag. Ein Zug ist ein Rückgängig für beide.
+- **ORIGINAL: SYNTH/VOC. ist wieder ein Rückgängig-Schritt.** Wer im Reiter ORIGINAL den Regler SYNTH/VOC. auf Vocoder dreht, macht das jetzt mit einem einzigen ↶ ganz rückgängig, Klang und Mikrofon-Eingang zusammen, wie auf der Platte. In 4.98 waren es zwei Schritte, und nach dem ersten ↶ blieb das Mikrofon an, obwohl der Klang schon wieder Synth war.
 - Klang und Speicherformat bleiben gleich. Ohne eigene Wellen klingt alles bitgleich zu 4.98.0.
 
 ### Für Prüfer (Lückenbericht MS 2000, Punkte 2–4; MK10 Abschnitt 1 mit Teil D, MK5 Umfang 4/9 mit MK5-06/17, MK3 Umfang 3 und H-11 mit MK3-04/13)
 
 **Bau:** `python3 scratchpad/mk499/apply.py <eingang 4.98.0, md5 2260b8b9f43f4649852bf557344c91be> <ausgang>`, Teile `ew.js` (eigene Wellen, TIMBRE, Step-Arp), `ew.css`, `rec.js` (Seite). Zweimal gebaut ist die Datei bitgleich: md5 c5989accc1fdad9182c76dcfc0ca270c, 7 523 047 B (+57,5 KB).
+- **Danach die Gesamtprüfung:** `python3 scratchpad/adv499/fix/fix.py <eingang md5 c5989acc…> <ausgang>` (3 Ersetzungen im ORIGINAL-Regler von `sq-mk-src`, zweimal bitgleich). Ergebnis md5 88802c6bb9d049d4a81ef4b8798e42be, 7 523 197 B (+150 B). Der Worklet-Block bleibt byte-gleich.
 - Neuer Block `sq-mkrec-src` mit 44,5 KB. Er wird erst beim Öffnen der Seite geladen und braucht dafür 1,5 ms.
 - Der MS-2000-Block wächst um 11,2 KB. Er lädt in 14,3 ms (vorher 15,1 ms, Median 5, im Rauschen).
 - Der immer geladene Teil wächst um 1,8 KB (Menü-Knopf, Hilfe-Zeilen, Lader, Test-API, `VERSION`).
@@ -69,6 +71,7 @@
 | `ui.cjs` | 428×926, 926×428, 760×1000 | Platte: TIMBRE T2 → beide (LEDs, „T1+2“, kein Undo-Eintrag) → CUTOFF-Zug T1 100→77 / T2 60→37 (1 Undo, ↶ stellt beide zurück) → T1. Lang drücken = Solo (LED blinkt, Worklet `mkSolo` 1, dann 0). EINZELN bleibt auf T1. Taste 15 → Seite 25 mit Hinweis, 25J LÄNGE; Taste 2: steps 255 → 253 (1 Undo), LED „on pz“ (1 s Blinken); LÄNGE 6 → Tasten 7/8 dunkel, Taste 7 wirkt nicht; Akkord gehalten: laufender Schritt 1–6 hell. ORIGINAL ebenso und „beide“ mit gleichem Δ. 72 Punkte OK |
 | `spiel.cjs` | SPIEL-Ansicht 428×926, 926×428 | TIMBRE 44×44, T1 → T2 → beide → T1, lang = Solo, Tipp = aus. OK |
 | `bit.cjs` | 40 Zufallsklänge (jeder 5. mit Speicherwelle), mkRender 4.98.0 gegen 4.99.0 | max \|Δ\| = 0 |
+| Gesamtprüfung 4.97–4.99 (`scratchpad/adv499/t/`, gegen 4.96.2) | Klang, Projekte, ORIGINAL, Arp/TIMBRE, Wellen-Seite, Leistung, Pflicht | 130 Zufallsklänge mit allen MK11–13-Feldern bitgleich (Einzel-Nachrechnung; der Testweg `mkRender` hat ein altes Zeitrennen, das auch 4.96.2 zeigt). Werksklänge A01–H16: 103 gleich, nur die 25 Ensemble-Klänge anders. Demo- und INIT-Projekt gleich, `mk2` nur mit neuen Werten, 4.96.2 sperrt es. ORIGINAL: jeder Regler jeder Sektion und Ebene (auch Ebene 3 und Vocoder) per Touch: richtiger Pfad, 1 Undo, ↶ stellt her; echte Treffer (Mitte + 4 Ecken) ≥ 44 px, keine Überlappung, Tastatur/Räder quer frei, Listen 44 px. **Gefunden und behoben:** SYNTH/VOC.-Zug → Vocoder gab 2 Undo-Schritte, nach dem ersten blieb das Mikrofon an. Wellen-Seite mit Skript-Mikrofon und Datei-Weg: kein fetch/XHR/Beacon/WebSocket mit Daten, Paket ohne Rohaufnahme, Platzhalter bitgleich. Start 4.96.2 751 ms / 4.99 695 ms (Median 6). Gesang-Fähnchen 24/24, 24/24, 24/24, 13/13, 13/13, 9/9. Keine Konsolenfehler |
 | Regression | 4.98-Test `orig.cjs` in 5 Formaten | 222 von 224 OK. Die 2 Abweichungen sind die gewollte Änderung von „beide“ (gleiches Δ statt gleicher Wert). MK12-Platte `ui12.cjs` in 3 Formaten OK. Rauchtest 3 Formate OK (geladen in 560–662 ms), keine Konsolenfehler |
 
 **Bildschirmfotos** (`scratchpad/mk499/fotos/`):
