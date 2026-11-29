@@ -655,7 +655,7 @@ export async function mikrofon({ onTon, onFehler, ctx, fmin = 65, fmax = 1100, m
   }
   try { await weckt; } catch (e) { /* egal */ }
   if (ac.state !== 'running') { try { await ac.resume(); } catch (e) { /* egal */ } }
-  const quelle = ac.createMediaStreamSource(stream);
+  let quelle = ac.createMediaStreamSource(stream);
   const an = ac.createAnalyser(); an.fftSize = 2048; an.smoothingTimeConstant = 0;
   const still = ac.createGain(); still.gain.value = 0; // Safari rechnet Analyser nur, wenn sie am Ausgang hängen
   quelle.connect(an); an.connect(still); still.connect(ac.destination);
@@ -671,7 +671,8 @@ export async function mikrofon({ onTon, onFehler, ctx, fmin = 65, fmax = 1100, m
       if (ac.state !== 'running' && ac.state !== 'closed') { try { ac.resume(); } catch (e) { /* egal */ } }
       an.getFloatTimeDomainData(roh);
       let spitze = 0; for (let i = 0; i < roh.length; i += 4) { const v = Math.abs(roh[i]); if (v > spitze) spitze = v; }
-      if (spitze > 1e-6) stummSeit = performance.now();
+      if (spitze > 1e-6 || ac.state !== 'running') stummSeit = performance.now();
+      else if (performance.now() - stummSeit > 1500 && !lebt()) neuVerbinden();   // nach einer Unterbrechung: still neu verbinden
       else if (!gewarnt && performance.now() - stummSeit > 2500 && onFehler) { gewarnt = true; onFehler(new Error('Vom Mikrofon kommt kein Signal. Einmal auf den Bildschirm tippen oder das Mikrofon neu starten.')); }
       if (D === 2) for (let i = 0, j = 0; j < klein.length; i += 2, j++) klein[j] = 0.25 * (roh[i > 0 ? i - 1 : 0]) + 0.5 * roh[i] + 0.25 * roh[i + 1];
       else klein.set(roh.subarray(0, klein.length));
@@ -698,8 +699,33 @@ export async function mikrofon({ onTon, onFehler, ctx, fmin = 65, fmax = 1100, m
   const bild = (jetzt) => { if (aus) return; if (jetzt - letzte >= abstand - 2) { letzte = jetzt; schritt(); } raf = G.requestAnimationFrame(bild); };
   if (G.requestAnimationFrame) raf = G.requestAnimationFrame(bild);
   const uhr = setInterval(() => { if (performance.now() - letzte > 250) { letzte = performance.now(); schritt(); } }, 250);
+  // Unterbrechung (Mitteilung, Anruf, App-Wechsel): iOS beendet oder stummt die Mikrofon-Spur. Beim Zurückkommen
+  // wird sie neu geholt und an dieselbe Auswertung gehängt – das Mikrofon muss nicht noch einmal angetippt werden.
+  const lebt = () => stream.getAudioTracks().every((t) => t.readyState === 'live' && !t.muted);
+  let verbindet = false;
+  async function neuVerbinden() {
+    if (aus || verbindet || lebt() || (G.document && G.document.visibilityState === 'hidden')) return;
+    verbindet = true;
+    try {
+      const s2 = await md.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
+      if (aus) { for (const tr of s2.getTracks()) tr.stop(); return; }
+      try { quelle.disconnect(); } catch (e) { /* egal */ }
+      for (const tr of stream.getTracks()) tr.stop();
+      stream = s2; stop.stream = s2; beobachte(s2);
+      quelle = ac.createMediaStreamSource(s2); quelle.connect(an);
+      stummSeit = performance.now(); gewarnt = false;
+    } catch (e) {
+      if (onFehler && !gewarnt) { gewarnt = true; onFehler(new Error('Das Mikrofon ließ sich nach der Unterbrechung nicht neu starten – tippe es bitte noch einmal an.')); }
+    } finally { verbindet = false; }
+  }
+  const beobachte = (s) => { for (const tr of s.getAudioTracks()) tr.addEventListener('ended', () => { if (s === stream) neuVerbinden(); }); };
+  beobachte(stream);
+  const sicht = () => { if (G.document.visibilityState !== 'visible') return; try { ac.resume(); } catch (e) { /* egal */ } setTimeout(neuVerbinden, 300); };
+  const weck = () => { if (ac.state !== 'running' && ac.state !== 'closed') { try { ac.resume(); } catch (e) { /* egal */ } } }; // iOS: Ton erst nach einem Tipp wieder frei
+  if (G.document) { G.document.addEventListener('visibilitychange', sicht); G.document.addEventListener('pointerdown', weck, true); }
   const stop = () => {
     if (aus) return; aus = true;
+    if (G.document) { G.document.removeEventListener('visibilitychange', sicht); G.document.removeEventListener('pointerdown', weck, true); }
     clearInterval(uhr); if (raf && G.cancelAnimationFrame) G.cancelAnimationFrame(raf);
     try { quelle.disconnect(); an.disconnect(); still.disconnect(); } catch (e) { /* egal */ }
     for (const tr of stream.getTracks()) tr.stop();

@@ -40,7 +40,7 @@ export function vokalSpiegel(el, { stimme = 'm', ziel = () => null, onRahmen = n
   const box = document.createElement('div'); box.className = 'vs'; box.append(flaeche, worte, fazit);
   el.append(box);
 
-  let ctx = null, strom = null, quelle = null, ana = null, puffer = null, raf = 0, letzte = 0, laeuft = false, einzelTon = null;
+  let ctx = null, strom = null, quelle = null, ana = null, still = null, puffer = null, raf = 0, letzte = 0, laeuft = false, einzelTon = null, xd = null;
   const spur = [];            // letzte 0,5 s für die Spur im Dreieck
   let silbe = null, daten = [], zeilenNotizen = [];
 
@@ -165,7 +165,8 @@ export function vokalSpiegel(el, { stimme = 'm', ziel = () => null, onRahmen = n
       const pegel = 10 * Math.log10(e / fr.length + 1e-12);
       let hz = 0, midiGenau = null, F = null;
       if (pegel > -55) {
-        const D = Math.max(1, Math.floor(sr / 8000)), xd = new Float32Array(Math.floor(puffer.length / D));
+        const D = Math.max(1, Math.floor(sr / 8000));
+        if (!xd || xd.length !== Math.floor(puffer.length / D)) xd = new Float32Array(Math.floor(puffer.length / D)); // einmal anlegen statt 30× je Sekunde
         for (let i = 0; i < xd.length; i++) { let s = 0; for (let j = 0; j < D; j++) s += puffer[i * D + j]; xd[i] = s / D; }
         const r = einzelTon ? einzelTon(xd, sr / D, { fmin: 65, fmax: 1100 }) : null;
         if (r && r.hz > 0 && (r.sicher == null || r.sicher > 0.5)) { hz = r.hz; midiGenau = 69 + 12 * Math.log2(hz / 440); }
@@ -189,20 +190,36 @@ export function vokalSpiegel(el, { stimme = 'm', ziel = () => null, onRahmen = n
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('Kein Mikrofon verfügbar');
     try { einzelTon = (await import('./ton.js')).einzelTon; } catch (e) { einzelTon = null; }
     ctx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
-    if (ctx.state === 'suspended') await ctx.resume();
+    if (ctx.state !== 'running') { try { await Promise.race([ctx.resume(), new Promise((r) => setTimeout(r, 1500))]); } catch (e) { /* egal */ } }
     strom = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
     quelle = ctx.createMediaStreamSource(strom);
     ana = ctx.createAnalyser(); ana.fftSize = 2048; ana.smoothingTimeConstant = 0;
+    still = ctx.createGain(); still.gain.value = 0; // Safari rechnet Analyser nur, wenn sie am Ausgang hängen
     puffer = new Float32Array(ana.fftSize);
-    quelle.connect(ana);
+    quelle.connect(ana); ana.connect(still); still.connect(ctx.destination);
+    document.addEventListener('visibilitychange', zurueck);
     laeuft = true; fazit.textContent = 'Sing mit – der Punkt zeigt deinen Vokal.';
     cancelAnimationFrame(raf); raf = requestAnimationFrame(schritt);
   }
+  // Nach einer Unterbrechung (Mitteilung, Anruf, App-Wechsel) ist die Mikrofon-Spur oft beendet oder stumm: neu holen.
+  async function zurueck() {
+    if (!laeuft || document.visibilityState !== 'visible' || !strom) return;
+    try { if (ctx.state !== 'running') ctx.resume(); } catch (e) { /* egal */ }
+    if (strom.getAudioTracks().every((t) => t.readyState === 'live' && !t.muted)) return;
+    try {
+      const s2 = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      if (!laeuft) { s2.getTracks().forEach((t) => t.stop()); return; }
+      try { quelle.disconnect(); } catch (e) { /* nichts */ }
+      strom.getTracks().forEach((t) => t.stop());
+      strom = s2; quelle = ctx.createMediaStreamSource(s2); quelle.connect(ana);
+    } catch (e) { fazit.textContent = 'Das Mikrofon wurde unterbrochen – tippe es noch einmal an.'; }
+  }
   function stopp() {
     laeuft = false; cancelAnimationFrame(raf); raf = 0;
-    try { quelle && quelle.disconnect(); } catch (e) { /* nichts */ }
+    document.removeEventListener('visibilitychange', zurueck);
+    try { quelle && quelle.disconnect(); ana && ana.disconnect(); still && still.disconnect(); } catch (e) { /* nichts */ }
     if (strom) strom.getTracks().forEach((t) => t.stop());
-    strom = null; quelle = null; ana = null; spur.length = 0; zeichne();
+    strom = null; quelle = null; ana = null; still = null; spur.length = 0; zeichne();
   }
   requestAnimationFrame(zeichne);
   return { start, stopp, zeileFertig, zeichne, get laeuft() { return laeuft; }, el: box };

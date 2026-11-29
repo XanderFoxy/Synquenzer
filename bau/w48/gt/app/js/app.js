@@ -251,7 +251,7 @@ const instrumente = new WeakMap();
 function audio() {
   const C = window.AudioContext || window.webkitAudioContext;
   if (!ctxA || ctxA.state === 'closed') ctxA = new C();
-  if (ctxA.state === 'suspended') ctxA.resume().catch(() => {});
+  if (ctxA.state !== 'running') { try { ctxA.resume().catch(() => {}); } catch (e) { /* egal */ } } // auch „interrupted“ (iPhone)
   return ctxA;
 }
 function ersatzKlang(ctx) {
@@ -1066,6 +1066,9 @@ async function seiteZeile(id, zid, bauZiel = false) {
     micKnopf.classList.remove('an'); micKnopf.setAttribute('aria-pressed', 'false');
   }
   aufraeumen.push(() => { spielt = false; clearTimeout(wiederTimer); cancelAnimationFrame(raf); if (micStop) micStop(); micStop = null; });
+  // Mitteilung/App-Wechsel: Vorspielen sauber anhalten (sonst läuft die Schleife ohne Ton weiter); das Mikrofon verbindet sich selbst neu
+  const weg = () => { if (document.visibilityState === 'hidden' && spielt) stopp(); };
+  document.addEventListener('visibilitychange', weg); aufraeumen.push(() => document.removeEventListener('visibilitychange', weg));
   const beiGroesse = () => zeichne();
   window.addEventListener('resize', beiGroesse); aufraeumen.push(() => window.removeEventListener('resize', beiGroesse));
 
@@ -1201,10 +1204,12 @@ async function seiteWarmup(id) {
     const zb = h('div', { class: 'zeit-balken' }, balken);
     const startKnopf = h('button', { class: 'knopf breit', onclick: () => {
       if (laeuft) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('play'), 'Weiter laufen lassen'); return; }
+      if (rest === 0) { rest = ges; uhr.textContent = mmss(rest); balken.style.transform = 'scaleX(0)'; } // „Zeit um“ angetippt: noch einmal
       laeuft = true; startKnopf.replaceChildren(ic('pause'), 'Pause');
       uhrTimer = setInterval(() => {
+        if (document.visibilityState === 'hidden') return; // weg von der App: die Uhr wartet
         rest = Math.max(0, rest - 1); uhr.textContent = mmss(rest); balken.style.transform = `scaleX(${1 - rest / ges})`;
-        if (rest === 0) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('haken'), 'Zeit um'); meldung(i < schritte.length - 1 ? 'Gut – weiter zum nächsten Schritt' : 'Warm-up geschafft'); }
+        if (rest === 0) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('haken'), 'Zeit um – noch einmal'); meldung(i < schritte.length - 1 ? 'Gut – weiter zum nächsten Schritt' : 'Warm-up geschafft'); }
       }, 1000);
     } }, ic('uhr'), 'Zeit starten');
     const starts = s.ton && Array.isArray(s.ton.starts) && s.ton.starts.length > 1 ? s.ton.starts : null;
@@ -1434,6 +1439,7 @@ function seiteStimme() {
       ring.classList.add('aktiv');
       let r = s.sek; info.textContent = `Noch ${r} s …`;
       timer = setInterval(() => {
+        if (document.visibilityState === 'hidden') return; // unterbrochen: die Sekunden laufen erst weiter, wenn du zurück bist
         r--; info.textContent = r > 0 ? `Noch ${r} s …` : 'Danke!';
         if (r <= 0) { stoppeAlles(); ring.classList.remove('aktiv'); setTimeout(weiter, 500); }
       }, 1000);

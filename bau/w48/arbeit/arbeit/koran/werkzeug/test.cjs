@@ -151,6 +151,7 @@ function warte(ms) { return new Promise((r) => setTimeout(r, ms)); }
       await page.evaluate(() => document.querySelector('a.thesen-karte').scrollIntoView({ block: 'center' }));
       await warte(150);
       await foto('7a-themen-unten');
+      pruef(await page.$eval('a.thesen-karte p', (p) => p.scrollHeight <= p.clientHeight + 1), 'Text der Thesen-Karte nicht abgeschnitten');
       await page.click('a.thesen-karte');
       await page.waitForSelector('.these-karte');
       pruef((await page.$$('.these-karte')).length > 50, 'Fragen und Thesen: Thesen mit Ampel');

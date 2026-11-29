@@ -45,3 +45,5 @@ Arbeitsordner: religion/v2/arabisch/ (quellen/, app/, werkzeug/, pruef/)
 
 ## Baustein 4 fertig (03:10): PLAN-ARABISCH.md geschrieben; orient.js kann „جزء عم/تبارك/قد سمع/الم“, Test 65/65
 ## Nächster Schritt: Abschluss-Check (node --check, Bau FEHLER 0), sichern, Kurzbericht per SubagentHandback
+
+## FERTIG (03:12): Bericht per SubagentHandback übergeben. App unter arbeit/koran NICHT angefasst.

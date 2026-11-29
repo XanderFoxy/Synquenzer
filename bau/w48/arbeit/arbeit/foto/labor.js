@@ -508,12 +508,12 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
   // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
   //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel). Punktweise, monoton.
-  if (modus == 1) x -= st*lk.x*sp(-x);
-  if (modus == 2) x += st*lk.x*(1.0 - 0.7*Ak)*sp(-x)*(1.0 - 0.25*Lb);
+  if (modus == 1) x -= st*lk.x*sp(-x)*(1.0 - 0.6*Ak)*(1.0 - 0.25*Hs);
+  if (modus == 2) x += st*lk.x*sp(-x)*(1.0 - 0.75*Ak);
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
   float e0 = kod1(anker.x*exp2(x));
-  float auf = smoothstep(0.22, 0.55, e0)*(1.0 - smoothstep(0.72, 0.95, e0));
-  float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.6*Ak) : 0.0);
+  float auf = smoothstep(0.22, 0.5, e0)*(1.0 - smoothstep(0.62, 0.88, e0));
+  float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.5*Ak) : 0.0);
   float e = kod1(anker.x*exp2(x + evx));
   // 2) Volumen: Kontrast um die Motiv-Mitte (punktweise, nur im Motiv) – Lichtseite heller, Schattenseite tiefer
   float wMi = 0.3 + 0.7*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0));
@@ -735,7 +735,7 @@ export const KUNST_STILE = Object.freeze({
   plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0 },
   dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0 },
   lowkey: { titel: 'Low-Key', ev: [0.30, 0.35, 0.40], form: 1.6, mitte: 1.0, vol: 0.35, fein: 0.9, farbe: 0.5, kurve: 0.12, ziel: 1.18, modus: 1, zielUmgebung: 0.16 },
-  highkey: { titel: 'High-Key', ev: [0.15, 0.0, 0.0], form: 0.9, mitte: 0.7, vol: 0.15, fein: 0.9, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.84, kurveHoch: 0.55 },
+  highkey: { titel: 'High-Key', ev: [0.0, 0.0, 0.0], form: 0.9, mitte: 0.7, vol: 0.15, fein: 0.9, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.84, zielMotiv: 0.8 },
 });
 const KUNST_FEIN = [0.45, 0.55, 0.35];   // feine Bänder fein/haare/textur bei Stil-Wert 1 (wie Mehrband-Regler 45/55/35)
 const KU = (s) => ({ ...STANDARD.kunst, ...(s.params || {}) });
@@ -750,9 +750,9 @@ export function kunstWerte(p) {
   if (stil.modus === 1) {   // Low-Key: Kurvenstärke so, dass die Umgebung im Mittel auf zielUmgebung sinkt
     const xT = Math.log2(linear(stil.zielUmgebung) / Ya); lk = [klemme((xbg - xT) / Math.max(weichMax(-xbg), 0.2), 0.3, 1.6) * f('umgebung'), 0, 0];
   }
-  if (stil.modus === 2) {   // High-Key: Tiefen anheben, dann Belichtung so, dass die Umgebung auf zielUmgebung kommt
-    const g = stil.kurveHoch * f('umgebung'), x2 = xbg + g * weichMax(-xbg);
-    lk = [g, klemme(Math.log2(linear(stil.zielUmgebung) / (Ya * 2 ** x2)), 0, 1.8) * f('licht'), 0];
+  if (stil.modus === 2) {   // High-Key: Motiv-Lichter auf ≈ Zone VII (nie weiß), dann Tiefen so weit anheben, dass die Umgebung auf zielUmgebung kommt
+    const evM = klemme(Math.log2(linear(stil.zielMotiv) / Ya), 0, 1.4) * f('licht'), xT = Math.log2(linear(stil.zielUmgebung) / Ya) - evM;
+    lk = [klemme((xT - xbg) / Math.max(weichMax(-xbg), 0.2), 0.15, 0.9) * f('umgebung'), evM, 0];
   }
   return { stil, st, modus: stil.modus, lk, anker: [Ya, eMo], ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
     kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kVol: stil.vol * kal * f('form'), kurve: stil.kurve };
@@ -816,14 +816,14 @@ export function motivKarte(bild, opts = {}) {
     salC[i] = Math.pow(klemme(sal[i] / p95), 0.9) * (0.35 + 0.65 * C);
   }
   // Gesichter (+ Körper darunter) und Akzente (Augen, Brauen, Lippen)
-  const gs = opts.gesichter || [], F = new Float32Array(n), AK = new Float32Array(n);
+  const gs = opts.gesichter || [], F = new Float32Array(n), FG = new Float32Array(n), AK = new Float32Array(n);
   const blob = (cx, cy, r, w) => { const R = r * b; if (R < 0.5) return; for (let y = Math.max(0, Math.floor(cy * h - 2 * R)); y <= Math.min(h - 1, Math.ceil(cy * h + 2 * R)); y++) for (let x = Math.max(0, Math.floor(cx * b - 2 * R)); x <= Math.min(b - 1, Math.ceil(cx * b + 2 * R)); x++) {
     const dd = Math.hypot(x + 0.5 - cx * b, y + 0.5 - cy * h) / R, i = y * b + x, v = w * (1 - glatt(0.6, 1.6, dd)); if (v > AK[i]) AK[i] = v; } };
   for (const g of gs) {
     const bx = g.box; if (!bx) continue; const cx = bx.x + bx.b / 2, cy = bx.y + bx.h / 2;
     for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
       const u = (x + 0.5) / b, v = (y + 0.5) / h, i = y * b + x;
-      const dd = Math.hypot((u - cx) / (0.62 * bx.b), (v - cy) / (0.72 * bx.h)); let w = 1 - glatt(0.85, 1.45, dd);
+      const dd = Math.hypot((u - cx) / (0.62 * bx.b), (v - cy) / (0.72 * bx.h)); let w = 1 - glatt(0.85, 1.45, dd); if (w > FG[i]) FG[i] = w;
       if (v > cy) { const t = klemme((v - bx.y - bx.h) / (1.5 * bx.h)), hb = bx.b * (0.85 + 1.5 * t), unten = 1 - glatt(cy + 4.5 * bx.h, cy + 6.5 * bx.h, v);
         w = Math.max(w, 0.78 * (1 - glatt(0.75, 1.25, Math.abs(u - cx) / hb)) * unten * glatt(cy, cy + 0.6 * bx.h, v)); }
       if (w > F[i]) F[i] = w;
@@ -850,9 +850,10 @@ export function motivKarte(bild, opts = {}) {
     const m = klemme(Mw[i] * 1.15), x = i % b, y = (i / b) | 0;
     const hs = hautM ? lies(hautM, x, y) : HT[i] * (P ? Math.max(0.15, lies(P, x, y)) : gs.length ? Math.max(0.15, F[i]) : 0.6);
     d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = Math.round(klemme(Lb[i] / lbMax) * 255);
-    sM += m; sEM += m * E[i]; sU += 1 - m; sEU += (1 - m) * E[i]; if (m > 0.5) hell.push(E[i]);
+    // Anker: mit Gesicht die Gesichtstöne (sonst zieht Kleidung den Mittelwert), sonst das Motiv
+    const wa = gs.length ? (FG[i] > 0.6 ? 1 : 0) : m; sM += wa; sEM += wa * E[i]; sU += 1 - m; sEU += (1 - m) * E[i]; if (wa > 0.5) hell.push(E[i]);
   }
-  if (hell.length < 50) for (let i = 0; i < n; i++) hell.push(E[i]);
+  if (hell.length < 30) { hell.length = 0; for (let i = 0; i < n; i++) hell.push(E[i]); }
   hell.sort((a, c) => a - c);
   const mess = { eMo: +(sEM / Math.max(sM, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
   return { b, h, daten: d, mess };

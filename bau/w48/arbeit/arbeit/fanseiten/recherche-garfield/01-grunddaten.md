@@ -1,0 +1,30 @@
+# Grunddaten (Quelle: en.wikipedia.org/wiki/Garfield, de.wikipedia.org/wiki/Garfield_(Comic), abgerufen 29.11.2026)
+- Jim Davis, geb. Marion, Indiana; aufgewachsen Farm Fairmount, Indiana
+- 1973 Assistent bei T.K. Ryan "Tumbleweeds"; Gnorm Gnat im Pendleton Times 1973-75
+- Erster "Jon"-Strip Pendleton Times 08.01.1976; umbenannt "Garfield" 01.09.1977 (en-wiki)
+- Name nach Großvater James A. Garfield Davis; Jon nach John Arbuckle (Kaffee-Unternehmer); Odie hieß zuerst Spot (Konflikt Boner's Ark)
+- 2019 YouTuber Quinton Kyle Hoover fand Jon-Mikrofilme
+- United Feature Syndicate akzeptiert März 1978; national 19.06.1978 in 41 Zeitungen
+- UFS 1978-1994; Universal Press Syndicate / Universal Uclick / Andrews McMeel Syndication seit 1994; 1994 Paws kauft Rechte an 1978-1993 Strips von UFS
+- 850 Zeitungen Anfang 1981; >1000 1982; 2002: 2570 Zeitungen, 263 Mio Leser (Guinness meistsyndizierter Strip); ~2600 2004; ~2580 2013
+- Produktion: Davis schreibt, oft Skizzen; seit späten 1990ern machen Brett Koth und Gary Barker den Großteil; andere tuschen/kolorieren
+- Stil: ab 1984 cartoonhafter, Garfield läuft auf Hinterbeinen, schlanker; Charles M. Schulz beriet Davis (Lizenzierung)
+- Paws Inc. 1981 gegründet; >15 Mio $ Merchandise Anfang 1981; 750 Mio-1 Mrd $/Jahr; 2004 in 111 Ländern
+- Viacom kauft Paws: angekündigt 06.08.2019
+- Garfield at Large März 1980 Ballantine; "Garfield format"
+- Halloween 1989 Story (Woche vor Halloween), Davis wollte erschrecken
+- Lost-Storyline 1986 25.08.-28.09.
+- Garfield Minus Garfield: Dan Walsh 2008, bis 300.000 Hits/Tag, Ballantine Buch 28.10.2008
+- TV: Fantastic Funnies 15.05.1980 (Scott Beach); 12 Primetime-Specials 1982-1991 Lorenzo Music; Garfield and Friends 7 Staffeln 1988-1994; Garfield Show 2008-2015 (Frankreich Dez 2008, US CN 02.11.2009); Garfield Originals France 3 2019-2020; NEU: Serie bei Paramount+ bestellt März 2026, Stimme Lamorne Morris, Start 11.12.2026 (zu prüfen)
+- Filme: Garfield: The Movie 11.06.2004, A Tail of Two Kitties 16.06.2006 (Bill Murray); 3 DTV 2007-2009 (Gets Real 2007, Fun Fest 2008, Pet Force 2009); The Garfield Movie 24.05.2024 Chris Pratt, 255,4 Mio $ weltweit, Budget 60 Mio, Samuel L. Jackson als Vic
+- Spiele: Atari 2600 abgesagt (ROM später mit Davis' Segen); Big Fat Hairy Deal 1987; A Week of Garfield 1989 (nur Japan, Famicom); Caught in the Act 1995 Sega; Create with Garfield 1986; Winter's Tail 1989; Garfield Labyrinth 1993; Garfield 2004; Tail of Two Kitties 2006; Garfield's Nightmare 2007 (DS); Lasagna World Tour 2007; Garfield Gets Real 2009; Garfield Kart 2013; Escape from Monday 2026 (prüfen)
+- Lasagna Cat 2008-2017 (Fatal Farm)
+- U.S. Acres 1986-1989
+- Smithsonian 20.03.2013 Rose Eveleth "It's Not Just You: Garfield Is Not Meant to Be Funny"
+## Deutschland (de-wiki Garfield_(Comic))
+- Wolfgang Krüger Verlag 1984-1999 Sammelbände; Egmont Ehapa Neuausgabe seit 2007
+- Namen: Liz früher "Bea"; Reba "Erna"; Stretch "Schnippi"; Honest Harry = "Erwin Ehrlich"
+- Stimmen: Hape Kerkeling (Ariola-Hörspiele 1980er + Film 2024), Thomas Gottschalk (Film 2004), Oliver Kalkofe (Garfield 2, 2006)
+- "Cool Cat" 1995 Eurodance, 15 Wochen dt. Charts, Platz 28, Rachel Wallace
+- Garfield-Telefone Strände Bretagne, März 2019 Container in Meereshöhle gefunden
+- Strip farbig seit 07.06.1999 (laut de-wiki) -> prüfen
