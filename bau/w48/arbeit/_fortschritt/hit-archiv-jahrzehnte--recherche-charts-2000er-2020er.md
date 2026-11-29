@@ -28,3 +28,4 @@ Bereich: je Jahr 2000–2026 Nr.-1-Singles DE + Jahres-Top-10 DE
 - 05:35 en_art.json (841), de_kand.json (650), de_erg/en_erg.json, titel_manuell.json; resolve.py (angepasst, musiker/P!nk) -> roh.json, ohne_box.txt; baue_json.py geschrieben (-> stufe1.json); notizen/hintergrund.json (510)
 - läuft: Diskografie-Seiten de (disko_kand.txt -> disko_de.json) für Lieder ohne Infobox
 - nächster Schritt: Album-Artikel holen (alben_en.json/alben_de.json), Diskografie auswerten -> manuell.json, baue_json, endfassung
+- 05:55 alben_en.json (264), alben_de.json (43), disko_de.json + disko_parse.py/disko_manuell.py -> manuell_disko.json (70), manuell_hand.json (Sonderfälle), manuell.json (Merge). baue_json.py -> stufe1.json (510). Nächster Schritt: Plausibilitätsprüfung (Jahr-Abweichungen, Wochen, Cover), dann endfassung.py
