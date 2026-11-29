@@ -20,3 +20,20 @@ erotik-ab18.json lesen
 - Mystim Elektroden Mann: Heavenly Henry (bipolare Schlaufe, verstellbar) https://www.galaxus.at/de/s17/product/mystim-heavenly-henry-bdsm-zubehoer-10266860 ; Pearly Pete (Silikon) https://galaxus.at/en/s17/product/mystim-pearly-pete-bdsm-accessories-6931727 ; Rodeo Robin Schlaufen ca. 37 €; Ersatz-Klebeelektroden 2-mm-Stecker https://www.galaxus.at/de/s17/product/mystim-ersatz-elektroden-bdsm-zubehoer-9069685
 - ElectraStim Jack Socket (E-Stroker, TPE-Sleeve, 2-mm, Leitgel) ca. 205 USD, gemischte Reviews. Galaxus XL: https://www.galaxus.fr/en/s17/product/electrastim-jack-socket-electro-stroker-xl-cockrings-34557137
 - Sicherheit Quellen: Medtronic TENS + Herzgeräte https://www.medtronic.com/en-gb/heart-device-answers/search-results/search-result.is-it-safe-for-heart-device-patients-to-use-a-transcutaneous-electrical-nerve-stimulator-tens-for-pain-relief.html ; Beurer Schäden https://www.beurer.com/uk/magazine/pain-relief/tens-for-pain-relief/can-a-tens-device-cause-harm/
+## Notizen (Zwischenstand 3)  (electrastim.com, sadistenstoolbox.dk auch NICHT erreichbar; github geht)
+- DG-LAB Coyote 3.0: App (DG-LAB, iOS/Android) via BLE; V3-Protokoll offen (nicht-kommerziell) -> PC-Tools github.com/dglab-deviant/coyote-3-studio ; Preis eBay ca. 190 USD (~165 €) aus China; Manual https://manuals.plus/dg-lab/coyote-030-coyote-e-stim-powerbox-3-0-manual
+- Mystim Pure Vibes Specs (aio.lv): 2 Kanäle, 0–80 mA, 2–150 Hz, 30–260 µs, 9V-Block. https://aio.lv/en/product--mystim-05297610000--3638174
+- ElectraStim AXIS (Luxus) https://aio.lv/en/product--electrastim-d-227099--4241143.md ; Linx ca. 512 €
+- Doxy Die Cast 3R: 3000–9000 rpm, gleiche Kraft wie Netz-Doxy, laut. Review PDF https://enhancetheuk.org/wp-content/uploads/2024/07/Review-Doxy-Die-Cast-3R.pdf ; Wand-Vergleich Magic Wand Plus ~90% von Doxy. Reviewed Magic Wand: https://reviewed.com/health/content/magic-wand-review
+- Hot Octopuss Pulse Solo Lux (UVP 129 GBP), Essential 89 GBP; Oszillation statt Vibration, auch schlaff. https://joanprice.com/2019/11/raising-your-pulse-rate-pulse-solo-lux-reviewed-by-shamus-macduff/
+- Lelo F1S V3 (+XL): 219 GBP / 249 €, Sensonic, Motor 93 Hz, <75 dB, 4 Modi ohne App. https://www.menshealth.co.uk/uk/sex/a60647910/lelo-f1s-v3/ ; Galaxus https://www.galaxus.de/en/s17/product/lelo-f1s-v3-masturbators-43908939
+## Notizen (Zwischenstand 4) (enhancetheuk.org, reviewed.com NICHT erreichbar)
+- Magic Wand Waterproof HV-360 (Vibratex, Japan): Markteinführung 2025, 7000 rpm (Rechargeable HV-270: 6300 rpm), 4 Stufen+4 Muster, 210–249 USD. https://storerotica.com/magic-wand-goes-waterproof ; HV-270 eBay ca. 90–113 €; Magic Wand Plus (Kabel, US 110V!) ca. 87 €
+- Vice: kein Wand kam an Magic Wand Stärke heran https://www.vice.com/en/via/best-wand-vibrators/
+- Doxy Die Cast 3R Galaxus https://www.galaxus.at/en/s17/product/doxy-die-cast-3r-vibrators-14801509 (Preis nicht erfasst); Doxy Die Cast (alt) 159 € it
+- Le Wand Galaxus https://www.galaxus.de/en/s17/product/le-wand-massager-vibrators-10618965
+- Lovense Gush 2: Oszillation+Vibration, Bänder, App; ca. 121 € (aio.lv) / 130 USD. https://www.galaxus.de/en/s17/product/lovense-gush-2-masturbators-53945926
+- Fun Factory MANTA (vibrierender Stroker) als Wand f. Männer (mindbodygreen)
+- Ferticare 2.0 (Medizin-PVS): 70–110 Hz, 0,5–4,0 mm Amplitude, ca. 708 GBP / 803 USD. https://pisceshealth.com/ferticare-20 ; Studie https://link.springer.com/10.1038/s41393-020-0515-6 ; Viberect FDA K110566
+- Quiet: kaum dB-Messungen; Lelo F1S V3 <75 dB (Herst.)
+## Nächster Schritt: Arcwave Pow, Leitgel, ElectraStim Preise, Sicherheits-Quellen (Herstellerhinweise), dann JSON schreiben

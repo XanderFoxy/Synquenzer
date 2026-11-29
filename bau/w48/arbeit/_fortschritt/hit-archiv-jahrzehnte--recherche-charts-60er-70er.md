@@ -20,3 +20,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - verknuepfe.py -> lieder_verkn.json (de_t/en_t je Lied), Nachladelisten listen/en2_titel.txt, de2_titel.txt, such/ohne.json (104 ohne Artikel)
 - auswerten.py -> fakten.json (Infobox en/de, DE-/US-Peak, offizielles Video aus "External music video", Alben-Listen listen/alb_en.txt/alb_de.txt)
 - ACHTUNG: alter Hintergrundprozess schrieb parallel art/en.json – laufen lassen, danach batch_hole erneut (überspringt Vorhandenes)
+- alben.py (Album-Infoboxen -> alb_fakten.json, braucht art/alb_en.json/alb_de.json), auswerten_hilfe.py, baue_json.py (Endausgabe; optional hand.json = Handkorrekturen je nr, disko.json = Diskografie-Funde) geschrieben; Probelauf ok

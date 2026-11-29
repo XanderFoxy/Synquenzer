@@ -27,3 +27,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - en_titel.txt (358 Titel/Ratetitel) -> en_art.json (läuft, langsam wegen 429)
 - Plan: tabelle.json (baue_tabelle.py) -> kompakt ausgeben -> je ~40 Lieder Datensätze von Hand in texte_A.py, texte_B.py ... (erst, album, hintergrund, sicherheit)
 - texte_A.txt fertig (1-56)
+- texte_B.txt fertig (57-112)
+- en_art.json fertig (358), tabelle.json gebaut (257 Lieder inkl. 39 Ergänzungen; 26 ohne de/en-Artikel)

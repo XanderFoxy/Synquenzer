@@ -29,3 +29,18 @@
 ## Saugen
 - Svakom Sam Neo 2 Pro: Saugen (kontrahierend)+Vibration+Wärme, App, 3h laden/1h Nutzung. shop-apotheke 84,18 €. Testix Saug-Masturbator 8,3/10 bestes App-Gerät. https://testix.co.uk/test/best-suction-masturbator ; https://www.shop-apotheke.com/arzneimittel/upmLGLEML/svakom-sam-neo-2-pro-masturbator.htm
 - Fleshlight Boost Bang: Testix "Preis-Leistung".
+- Arcwave Ion 2: Journal du Geek: fast identisch zum Ion, 3 cm Innendurchm., festes Silikon, LAUT ("un peu trop"). https://www.journaldugeek.com/test/test-de-larcwave-ion-2-la-revolution-des-masturbateurs-se-precise/ ; Ion 1 Red Dot Award. Ion ~190 € (erotik-ab18).
+- Lovense Max 2: Testix 2026 bester vibrierender Masturbator (88,40 £), Vakuum/Kontraktion + 7 Vibr.-Stufen, Innenleben wechselbar. Geizhals ab ~109,77 € (bis 136,95). https://geizhals.de/lovense-max-2-a2790643.html ; Mozilla PNI https://www.mozillafoundation.org/en/privacynotincluded/lovense-max-2/ ; https://testix.co.uk/test/best-vibrating-masturbator
+- Testix: Autoblow AI Ultra beste "realistic" 199,45 £; Autoblow VacuGlide beste Saug 529,45 £, 60 dB (Angabe). https://testix.co.uk/test/best-realistic-masturbator ; .../best-suction-masturbator. Testix = Elektronik-Seite, Rankings stützen sich auf Händlerbewertungen.
+- Hot Octopuss Plex with Flex (Instinct). The Handy: Trustpilot vorhanden (de.trustpilot.com/review/thehandy.com) -> noch erhältlich?
+## Hüllen
+- Tenga Egg: Einweg, >25 Strukturen, ca. 6 $/Stück im Multipack. T3 Egg Lovers review. Tenga Spinner: wiederverwendbar, Spiralinnenteil dreht sich; Greatist "best male masturbator"; ~23–26 $; Reinigung ~10 min + 3–4 h trocknen. https://news.vice.com/en/article/4a3nvn/tenga-spinner-review ; https://greatist.com/discover/best-male-sex-toys
+- Tenga Puffy: unbelegt.
+- The Handy 2 / 2 Pro (Ohdoki, Norwegen): Launch 6.1.2026 (CES), 299 $ / 499 $, Pro ~429 € (JdG), Pro Akku 5 h statt 1 h, Turbo, Powerbank. Universal: hält eigenen Sleeve. Kickstarter Mai 2025 >500k $. Quellen: https://www.engadget.com/general/the-handy-2-pro-is-an-overclockable-sex-toy-044456140.html ; https://www.erotictradeonly.com/the-handy-2-and-the-handy-2-pro-launch-and-raise-us500000-in-first-48-hours/ ; Shop-Apotheke führt The Handy (netzgebunden) https://www.shop-apotheke.com/arzneimittel/upmMLFUAH/the-handy-netzgebundener-handjob-masturbator.htm
+- Autoblow AI Ultra: Netzbetrieb, Silikonsleeve, 9 Modi + KI, Griff 47–53 mm, 1,7 kg, ~62 dB (Vergleichsreview), aio.lv 205,99 €, Testix 199,45 £. https://aio.lv/en/product--autoblow-54034800000--10836068.md
+## Lautstärke (Herstellerangaben)
+- Lovense Solace Pro: max 63 dB (mehrere Händler/Herstellerangabe), Hub bis 65 mm, bis 300 Hübe/min. Manual: manuals.plus/asin/B0DM5XP4P8
+- Lelo Hugo 2: <60 dB (Lelo-Spezifikation), 130/108 Hz, 16 Modi, wasserdicht. shop-apotheke 148,99 €, aio.lv 151,49 €. https://www.shop-apotheke.com/arzneimittel/upmZP2YYA/vibrator-hugo-2-lelo.htm
+- Lelo F1S V3: <75 dB. Kiiroo Keon: 60–80 dB (Kiiroo). Autoblow AI Ultra ~62 dB. Autoblow VacuGlide 60 dB. Le Wand <60 dB. My Magic Wand <70 dB.
+- Tenga Flip Zero EV: kein dB; Rattern möglich (Kundenrev.). Arcwave Ion: kein dB, Ion 2 laut JdG "zu laut".
+- Leiseste insgesamt: unbetriebene (Tenga, Arcwave Voy, Aneros) = 0 dB Motor.
