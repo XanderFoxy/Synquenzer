@@ -5,7 +5,9 @@ Start: 2026-11-29
   Götter Arabiens (vorlaeufer, kaaba) -> verweisen; Schwein Ägypten/Levante/Hygiene (schwein) -> nur großer Bogen + Neues (Domestikation, Sulawesi, Nomaden, Sozomenos 6,38 Schwein?)
   Freud/Marx/James/Jung (psychologie) -> verweisen; Guthrie/Barrett/Kelemen kurz in psychologie; Sosis in halal_haram
 - Plan: 24 Abschnitte in _bau_vorgeschichte/plan.md
-- [ ] Web-Prüfung offener Fakten
+- [x] Web-Prüfung (religion/v2/_bau_vorgeschichte/belege.md)
+- Hinweis: Ägypt. Herzwägung (Spruch 125) schon in aelteste_schriften -> nur verweisen; 39:3 in vorlaeufer/kaaba -> verweisen
+- Plan geändert: Jenseits-Abschnitt mit Dschahiliya-Weltbild zusammenlegen
 - [ ] Bausteine teil1..teil4 als JSON in religion/v2/_bau_vorgeschichte/
 - [ ] Zusammenbau -> dossiers-neu/vorgeschichte_weltbilder.json
-Nächster Schritt: Web-Prüfung
+Nächster Schritt: teil1.json (Abschnitte 1–6) schreiben

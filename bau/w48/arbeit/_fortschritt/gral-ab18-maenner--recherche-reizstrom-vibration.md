@@ -52,3 +52,7 @@ erotik-ab18.json lesen
 - Doxy Die Cast 3R: UVP 147,99 £, ~1 h auf höchster Stufe, Laden ca. 4 h (USB)
 ## Plan JSON: 6 Kategorien: estim-steuergeraete, estim-elektroden-mann (inkl. Jack Socket), estim-leitgel, wand-extrem-stark, oszillation-penis, reizstrom-sicherheit (typ pflicht)
 ## Nächster Schritt: JSON schreiben -> python3 prüfen
+## ERLEDIGT: JSON geschrieben + mit python3 geprüft
+- Datei: scratchpad/arbeit/gral/daten/ab18-reizstrom-vibration.json (6 Kategorien)
+- erotik-ab18.json NICHT verändert
+## Nächster Schritt: nur noch Bericht (Handback)
