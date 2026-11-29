@@ -84,7 +84,7 @@ body.pausiert .flocke, body.pausiert .fl-teil { animation-play-state: paused; }
 .schrift-zier { font-family: var(--schwung); font-weight: 400; }
 .unterzeile { margin: 0; color: var(--text-leise); font-size: 15px; }
 .hinweis-klein { color: var(--text-leise); font-size: 13.5px; text-align: center; margin: 14px 8px 0; }
-.inhalt { display: grid; gap: 12px; }
+.inhalt { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 
 /* ---------- Kranz ---------- */
 .kranz-buehne { display: grid; gap: 4px; align-items: center; }
@@ -201,7 +201,7 @@ body.pausiert .flocke, body.pausiert .fl-teil { animation-play-state: paused; }
 @keyframes einblenden { from { opacity: 0; } }
 @keyframes hochgleiten { from { transform: translateY(40px); opacity: 0; } }
 .blatt-zu { position: sticky; top: 0; float: right; margin: -8px -6px 0 8px; z-index: 2; }
-.rund-knopf { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--karte-rand); background: rgba(6, 13, 34, .8); color: var(--gold-hell); cursor: pointer; }
+.rund-knopf { width: 44px; height: 44px; flex: none; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--karte-rand); background: rgba(6, 13, 34, .8); color: var(--gold-hell); cursor: pointer; }
 .rund-knopf svg { width: 20px; height: 20px; }
 .blatt-kopf { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
 .blatt-kopf .kk-symbol { width: 52px; height: 52px; border-radius: 16px; }
@@ -217,8 +217,8 @@ body.pausiert .flocke, body.pausiert .fl-teil { animation-play-state: paused; }
 .knopf.leise { background: rgba(255,255,255,.06); color: var(--gold-hell); border-color: var(--karte-rand); box-shadow: none; }
 .loesung { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(230,190,108,.1); border: 1px dashed var(--karte-rand); }
 .loesung ol { margin: 0; padding-left: 22px; }
-.quellen { margin-top: 16px; font-size: 13.5px; color: var(--text-leise); display: grid; gap: 4px; }
-.quellen a { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: var(--gold-hell); text-decoration: none; word-break: break-word; }
+.quellen { margin-top: 16px; font-size: 13.5px; color: var(--text-leise); display: grid; gap: 0; }
+.quellen a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--gold-hell); text-decoration: none; word-break: break-word; }
 .quellen a svg { width: 14px; height: 14px; flex: none; }
 
 /* ---------- Listen und Karten (Gerüste) ---------- */
@@ -227,7 +227,7 @@ body.pausiert .flocke, body.pausiert .fl-teil { animation-play-state: paused; }
 .chip { flex: none; min-height: 40px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--karte-rand); background: rgba(255,255,255,.04); color: var(--text); cursor: pointer; font-weight: 600; font-size: 14.5px; }
 .chip[aria-pressed="true"] { background: linear-gradient(145deg, var(--gold-hell), var(--gold-tief)); color: #351a05; border-color: transparent; }
 .segmente { display: inline-flex; gap: 4px; padding: 4px; margin-top: 8px; border-radius: 999px; background: rgba(6, 13, 34, .7); border: 1px solid var(--karte-rand); max-width: 100%; overflow-x: auto; }
-.segmente a { flex: none; min-height: 40px; display: grid; place-items: center; padding: 6px 14px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; font-size: 14.5px; }
+.segmente a { flex: none; min-height: 44px; display: grid; place-items: center; padding: 6px 14px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; font-size: 14.5px; }
 .segmente a.aktiv { background: linear-gradient(145deg, var(--gold-hell), var(--gold-tief)); color: #351a05; }
 .raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
 .karte { display: block; position: relative; padding: 16px; border-radius: 18px; text-decoration: none; color: var(--text); background: var(--karte); border: 1px solid var(--karte-rand);
@@ -272,6 +272,7 @@ a.karte:active { transform: scale(.985); }
 .zeitleiste .jahr { font-family: var(--zier); color: var(--gold); font-weight: 600; font-size: 14px; }
 .bilder { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 8px; }
 .bilder figure { margin: 0; }
+.bilder figure > a { display: block; min-height: 44px; }
 .bilder img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; background: rgba(255,255,255,.05); }
 .bilder figcaption { font-size: 12px; color: var(--text-leise); margin-top: 4px; }
 .melodie { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -297,7 +298,9 @@ a.karte:active { transform: scale(.985); }
   background: rgba(200, 57, 58, .92); color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
 
 /* ---------- Kopf mit Suchknopf (Schritt B; Rest der Bereiche in bereiche.css) ---------- */
-.kopf.mit-suche { position: relative; padding-left: 52px; padding-right: 52px; }
+.kopf.mit-suche { position: relative; }
+.kopf.mit-suche > .schrift-titel, .kopf.mit-suche > p { padding-left: 52px; padding-right: 52px; }
+.kopf.mit-suche .segmente a { padding-left: 13px; padding-right: 13px; }
 .such-knopf { position: absolute; right: 0; top: 8px; text-decoration: none; }
 .such-knopf svg { width: 21px; height: 21px; }
 .seg-zahl { font-size: 12px; opacity: .75; margin-left: 2px; }

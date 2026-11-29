@@ -410,6 +410,11 @@
   }
   function liedJahr(a) { for (var i = 0; i < (a.zeitleiste || []).length; i++) { var j = jahrAus(a.zeitleiste[i].jahr); if (j) return j; } return null; }
   function istFrei(a) { return /gemeinfrei/.test(a.rechte || '') && !/^Geschützt/.test(a.rechte || ''); }
+  function notenSchutz(h) {
+    h = String(h || '').trim();
+    if (!h || /^Geschützt\.?$/.test(h)) return 'Noten und Text sind noch urheberrechtlich geschützt – deshalb gibt es hier keine Notendatei.';
+    return h.replace(/^Geschützt/, 'Noch urheberrechtlich geschützt');
+  }
   function notenName(datei) { return String(datei).split('/').pop(); }
 
   function zeigeLieder(rest) {
@@ -443,7 +448,7 @@
       (a.noten && a.noten.length ? '<span>' + ico('i-spielen') + 'Melodie · Noten</span>' : '') + '</span></span></a>';
   }
 
-  // ---------- Kaufknöpfe in fester Reihenfolge ----------
+  // ---------- Kaufknöpfe: Original zuerst, dann Compilation ----------
   function kaufKnoepfe(g) {
     if (!g || !g.kaufen || !g.kaufen.length) return '';
     return '<section class="karte kauf-karte"><div class="abschnitt-titel" style="margin-top:0">Original-Aufnahme</div>' +
@@ -474,7 +479,7 @@
       return '<div class="melodie"><button class="knopf" type="button" data-noten="' + esc(n.datei) + '">' + ico('i-spielen') + '<span>Anhören</span></button>' +
         '<a class="knopf leise" href="daten/' + esc(n.datei) + '" download="' + esc(notenName(n.datei)) + '">' + ico('b-laden') + '<span>Noten laden</span></a>' +
         '<span class="melodie-text">' + esc(n.inhalt) + '</span></div><p class="vers liedtext" data-text-fuer="' + esc(n.datei) + '" hidden></p>' + (j < a.noten.length - 1 ? '<hr class="trenner">' : '');
-    }) + '<p class="hinweis-links">Spieluhr-Klang aus den Noten – kein Ton? Am iPhone den Lautlos-Schalter prüfen. Die Notendatei (MusicXML) öffnet jedes Notenprogramm, auch die Klavier-Lernhilfe über „Notenblatt laden“.</p></section>' : '';
+    }) + '<p class="hinweis-links">Spieluhr-Klang aus den Noten – kein Ton? Am Handy den Lautlos-Schalter prüfen. Die Notendatei (MusicXML) öffnet jedes Notenprogramm, auch die Klavier-Lernhilfe über „Notenblatt laden“.</p></section>' : '';
     ziel.innerHTML = '<article class="detail lied-detail">' +
       '<div class="detail-kopf">' + zurueck('#lieder', 'Alle Lied-Geschichten') + '<div><span class="marke">Lied-Geschichte' + (liedJahr(a) ? ' · ' + liedJahr(a) : '') + '</span><h2>' + esc(a.titel) + '</h2></div></div>' +
       '<div class="held" style="--k:' + FARBEN[(idx || 0) % FARBEN.length] + '"><span class="held-symbol">' + ico(LIED_ICO[a.id] || 'i-lied') + '</span><p class="held-text">' + esc(a.kurz) + '</p></div>' +
@@ -514,7 +519,7 @@
       (g.entstehung ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Entstehung</div><p style="margin:0">' + esc(g.entstehung) + '</p></section>' : '') +
       (g.hintergrund ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Hintergrund</div><p style="margin:0">' + esc(g.hintergrund) + '</p></section>' : '') +
       (g.fassungen && g.fassungen.length ? spaetere(g) : '') +
-      (g.noten ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Noten</div><p style="margin:0">' + (g.noten.frei ? '<span class="pille belegt">gemeinfrei</span> ' : '<span class="pille umstritten">geschützt</span> ') + esc(g.noten.hinweis || '') + '</p>' +
+      (g.noten ? '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Noten</div><p style="margin:0">' + (g.noten.frei ? '<span class="pille belegt">gemeinfrei</span> ' + esc(g.noten.hinweis || '') : esc(notenSchutz(g.noten.hinweis))) + '</p>' +
         (g.noten.links ? '<div class="mini-reihe">' + liste(g.noten.links, function (l) { return '<a class="mini-link" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + ico('i-link') + '<span>' + esc(l.titel) + '</span></a>'; }) + '</div>' : '') +
         (a && a.noten && a.noten.length ? '<div class="knopf-reihe"><a class="knopf leise" href="#lieder/' + esc(a.id) + '">' + ico('i-spielen') + '<span>Melodie anhören und Noten laden</span></a></div>' : '') + '</section>' : '') +
       (a && a.id !== g.id ? '<div class="knopf-reihe"><a class="knopf" href="#lieder/' + esc(a.id) + '">' + ico('i-buch') + '<span>Die ganze Geschichte lesen</span></a></div>' : '') +
@@ -908,10 +913,16 @@
     knopf.innerHTML = ico('i-halt') + '<span>Stopp</span>';
     if (!stimme && (speechSynthesis.getVoices() || []).length) hinweis('Keine ' + (g.sprache === 'de' ? 'deutsche' : 'passende') + ' Stimme auf diesem Gerät gefunden – es liest die Standardstimme.', 4200);
     var titel = new SpeechSynthesisUtterance(titelTeile(g.titel)[0] + '. Von ' + g.autor.replace(/\s*\(.*$/, '') + '.');
-    var alle = [titel].concat(teile.map(function (s) { return new SpeechSynthesisUtterance(s.textContent); }));
+    // Lange Strophen in Häppchen zu 4 Zeilen (manche Sprachausgaben brechen lange Texte sonst ab)
+    var alle = [titel], zuStrophe = [-1];
+    teile.forEach(function (s, n) {
+      var z = (s.innerText || s.textContent).split(/\n+/).filter(function (x) { return x.trim(); });
+      if (!z.length) z = [s.textContent];
+      for (var i = 0; i < z.length; i += 4) { alle.push(new SpeechSynthesisUtterance(z.slice(i, i + 4).join('\n'))); zuStrophe.push(n); }
+    });
     alle.forEach(function (u, j) {
       u.lang = lang; if (stimme) u.voice = stimme; u.rate = 0.9; u.pitch = 1;
-      u.onstart = function () { if (vorleser !== v) return; teile.forEach(function (s, n) { s.classList.toggle('liest', n === j - 1); }); var s = teile[j - 1]; if (s && s.getBoundingClientRect().top > window.innerHeight * 0.7) s.scrollIntoView({ block: 'center', behavior: ruhig() ? 'auto' : 'smooth' }); };
+      u.onstart = function () { if (vorleser !== v) return; var n0 = zuStrophe[j]; teile.forEach(function (s, n) { s.classList.toggle('liest', n === n0); }); var s = teile[n0]; if (s && s.getBoundingClientRect().top > window.innerHeight * 0.7) s.scrollIntoView({ block: 'center', behavior: ruhig() ? 'auto' : 'smooth' }); };
       u.onerror = function (e) { if (vorleser === v && e.error !== 'interrupted' && e.error !== 'canceled') { vorleserStopp(); hinweis('Vorlesen ging nicht – vielleicht ist die Sprachausgabe am Gerät aus.'); } };
       if (j === alle.length - 1) u.onend = function () { if (vorleser === v) vorleserStopp(); };
       speechSynthesis.speak(u);

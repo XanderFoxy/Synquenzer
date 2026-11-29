@@ -1,16 +1,16 @@
 /* Service Worker – Weihnachtszeit. Bei jeder neuen Fassung VERSION hochzählen (und ?v= in index.html sowie VERSION in app.js). */
 'use strict';
-var VERSION = 'wz-2';
+var VERSION = 'wz-3';
 // Muss da sein, sonst startet die App offline nicht
 var KERN = [
-  './', 'index.html', 'style.css?v=2', 'app.js?v=2', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
+  './', 'index.html', 'style.css?v=3', 'app.js?v=3', 'manifest.webmanifest', 'icon.svg', 'icon-180.png',
   'fonts/cinzel-latin.woff2', 'fonts/greatvibes-latin.woff2', 'fonts/nunitosans-latin.woff2',
   'daten/kalender.json'
 ];
 // Alles Übrige: wird nach dem ersten Start im Hintergrund geholt, damit später alles offline geht.
 // Fehlt eine Datei, bricht das die Installation nicht ab.
 var REST = [
-  'bereiche.js?v=2', 'bereiche.css?v=2', 'icon-192.png', 'icon-512.png',
+  'bereiche.js?v=3', 'bereiche.css?v=3', 'icon-192.png', 'icon-512.png',
   'fonts/nunitosans-latin-ext.woff2', 'fonts/nunitosans-italic-latin.woff2',
   'daten/welt.json', 'daten/lieder-artikel.json', 'daten/lieder.json', 'daten/rezepte.json', 'daten/gedichte.json',
   'daten/noten/stille-nacht.musicxml', 'daten/noten/stille-nacht-original.musicxml', 'daten/noten/jingle-bells.musicxml',
