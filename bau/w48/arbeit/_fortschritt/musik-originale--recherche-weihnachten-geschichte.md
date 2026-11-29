@@ -14,3 +14,6 @@ Bausteine (Zwischenstände je Artikel): /…/scratchpad/arbeit/musik/weihnachten
 - Noten geplant: stille-nacht (D-Dur 6/8), jingle-bells (Refrain G-Dur), o-tannenbaum (G 3/4), leise-rieselt (G 6/8), o-du-froehliche (F 4/4) → Generator-Skript arbeit/musik/weihnachten-bausteine/noten_bau.py
 ## Nächster Schritt
 - Recherche White Christmas (1942/1947, Noten-Status), dann Rudolph, Charlie Brown, Last Christmas, Mariah Carey
+- Bausteine 06-white-christmas, 07-rudolph, 08-christmas-time-is-here, 09-last-christmas, 10-all-i-want fertig (alle 10 Artikel recherchiert)
+## Nächster Schritt
+- noten_bau.py schreiben → 5 MusicXML; dann zusammenbau.py → daten/weihnachten-geschichte.json; Parser-Test mit klavier/app/js/einlesen.js (node)

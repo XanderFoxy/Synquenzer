@@ -28,3 +28,15 @@
 - Galaxy Rangers DE 17.04.1990 Tele 5, DVD 2006; Bravestarr DE 14.05.1989 Tele 5 BBB bis 1992; Defenders DE 19.09.1990; Familie Robinson DE 28.03.1991 BBB 1991–92; Inhumanoids DE 17.03.1989; Miyuki 1990–91; Odysseus 31 BBB, keine DE-DVD; Bluffers 27.08.1989
 - Bobobobs: en-WP: Galeone mit Schutzkuppel "Bobular Quest", 26 Folgen 1988–89, BRB Internacional+TV3, Idee Henk & Nerida Zwart, Musik Guido & Maurizio De Angelis; BRB-YouTube-Kanal Folgen EN/ES. fernsehserien.de-Kommentare: Tele 5 ab 1990 bis Ende 1992 [Fan]. en-WP Tele 5 nennt Bobobobs ausdrücklich als BBB-Serie.
 - David der Kabauter: de-WP Erstausstr. RTLplus Li-La-Launebär 1989; wunschliste: Li-La-Launebär 1988, Vampy 1993 -> NICHT bei BBB belegt
+- Kabel-Ära: Forum (digitalfernsehen.de): bis März 1993 Best-of-Folgen von Tele 5, ab 1.4.1993 neue Folgen, Stimmen Bino/Lucy ab April 1993 anders [Fan]
+- Sonja Zietlow löst Gundis Zámbó ab (4.8.1993 laut Fan-Quellen); neue Kulisse Aug 1993 "eine Art Keller" (Fans) / "Café" (wunschliste) -> widersprüchlich
+- Fernsehlexikon (Reufsteck/Niggemeier): Rahmenprogramm, freche Puppenmaus Bino, nicht so freche Puppenkatze Lucy
+- Vampy: RTL II ab Sept 1993 bis 2001; gleiches Team (Fernsehlexikon via fernsehserien), Böhmke spielte Vampy
+- YouTube: 4j4zkkFO7fk "Bim Bam Bino Intro / Vorspann / Trailer / Opener (TELE 5, 1990)"; TM6bvRbK0JQ "Bim Bam Bino Intro Tele 5"; XlORXfzElwU "25 Jahre Bim Bam Bino"; -RJmMKUAfL8 "Bim Bam Bino - Unser Geheimnis - Tele 5"; 6W_CW_u7s3A "Bim Bam Bino // Tele 5 & Kabel 1"; Kanal @BimBamBinoTELE5Maus (UCalEh4_ay91nUvHMsdB7HOw); EQ2I5fp24Yw "Bino is back 2009"
+- wunschliste tvnews "Rückkehr von Bim Bam Bino? (Update)" – Nutzer "bimbambinotele5" suchte Ex-Mitarbeiter
+- Volldampf voraus! = Les Tribulations Cabotin / Sea Dogs (CA/FR 1995, 13 F.), DE-Premiere 03.02.1996 Kabel 1, Schiffsbesatzung (fernsehserien) – Schiff ohne belegte Glaskuppel
+- Chack der Biber: erste japanische Serie bei Tele 5, BBB, Nov 1988–Jan 1989 (tsubassa-kurenai.de Fanseite)
+- Schlümpfe: Fan-Kommentar "ab 16.1.1988 mit BBB" vs. anderer "1.10.1989–31.12.1992" -> unsicher
+- Bobobobs Apple TV DE-Seite listet Deutsch-Ton (Stand Suche 11/2026)
+- David der Kabauter bei Joyn verfügbar (Suche 11/2026)
+- Logo-Schrift: KEIN Beleg gefunden

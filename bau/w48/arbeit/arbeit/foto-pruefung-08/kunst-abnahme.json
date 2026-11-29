@@ -1,0 +1,378 @@
+{
+ "bilder": {},
+ "portraet": {
+  "motivKarte": {
+   "eMo": 0.4611,
+   "eBg": 0.4415,
+   "eHell": 0.6142,
+   "anteil": 0.135,
+   "person": false,
+   "gesichter": 1,
+   "b": 256,
+   "h": 192
+  },
+  "vorher": {
+   "lokalGanz": 3.51,
+   "lokalMotiv": 4.87,
+   "fein": 7.92,
+   "histLuecken": 0
+  },
+  "kunst_natuerlich": {
+   "einmessenMs": 475,
+   "kal": 0.65,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.107,
+    "ziel": 1.12,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.53,
+    "ms": 474
+   },
+   "exportMs": 1557,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.43,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.303,
+   "lokalMotivFaktor": 1.391,
+   "feinFaktor": 1.285,
+   "mittelDeltaY": 6.46
+  },
+  "kunst_plastisch": {
+   "einmessenMs": 451,
+   "kal": 0.825,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.201,
+    "ziel": 1.2,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.49,
+    "ms": 451
+   },
+   "exportMs": 1411,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.4,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.429,
+   "lokalMotivFaktor": 1.554,
+   "feinFaktor": 1.4,
+   "mittelDeltaY": 10.45
+  },
+  "kunst_dramatisch": {
+   "einmessenMs": 436,
+   "kal": 1,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.302,
+    "ziel": 1.3,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.52,
+    "ms": 436
+   },
+   "exportMs": 1439,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.44,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.537,
+   "lokalMotivFaktor": 1.697,
+   "feinFaktor": 1.491,
+   "mittelDeltaY": 17.68
+  },
+  "kunst_lowkey": {
+   "einmessenMs": 474,
+   "kal": 2.05,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.103,
+    "ziel": 1.18,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.58,
+    "ms": 474
+   },
+   "exportMs": 1450,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.43,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.113,
+   "lokalMotivFaktor": 1.078,
+   "feinFaktor": 1.032,
+   "mittelDeltaY": 55.98
+  },
+  "kunst_highkey": {
+   "einmessenMs": 442,
+   "kal": 1.35,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.109,
+    "ziel": 1.1,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.4,
+    "ms": 442
+   },
+   "exportMs": 1354,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.25,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 0.875,
+   "lokalMotivFaktor": 0.957,
+   "feinFaktor": 0.849,
+   "mittelDeltaY": 70.34
+  },
+  "schaerfe_ein_tipp": {
+   "werte": {
+    "fein": 32,
+    "haare": 42,
+    "textur": 26,
+    "kanten": 28,
+    "plastizitaet": 30
+   },
+   "exportMs": 1678,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.21,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.182,
+   "lokalMotivFaktor": 1.209,
+   "feinFaktor": 1.156,
+   "mittelDeltaY": 0.63
+  },
+  "bereich_hell_EV+1": {
+   "exportMs": 523,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.06,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.028,
+   "lokalMotivFaktor": 1.043,
+   "feinFaktor": 0.996,
+   "mittelDeltaY": 0.8
+  },
+  "regler_belichtung_+1.5": {
+   "exportMs": 231,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.26,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.267,
+   "lokalMotivFaktor": 1.283,
+   "feinFaktor": 1.381,
+   "mittelDeltaY": 59.24
+  },
+  "regler_belichtung_-2.5": {
+   "exportMs": 201,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.63,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 0.49,
+   "lokalMotivFaktor": 0.476,
+   "feinFaktor": 0.506,
+   "mittelDeltaY": 63.38
+  },
+  "regler_weiss+100_schwarz+100_kontrast+80": {
+   "exportMs": 251,
+   "clipVorherProzent": 0,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.43,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.068,
+   "lokalMotivFaktor": 1.054,
+   "feinFaktor": 1.071,
+   "mittelDeltaY": 9.88
+  },
+  "vorschauMsMedian": 61,
+  "vorschauOhneSchritteMsMedian": 12
+ },
+ "landschaft": {
+  "motivKarte": {
+   "eMo": 0.4968,
+   "eBg": 0.4217,
+   "eHell": 0.695,
+   "anteil": 0.728,
+   "person": false,
+   "gesichter": 0,
+   "b": 256,
+   "h": 192
+  },
+  "vorher": {
+   "lokalGanz": 4.68,
+   "lokalMotiv": 5.13,
+   "fein": 7.61,
+   "histLuecken": 0
+  },
+  "kunst_natuerlich": {
+   "einmessenMs": 473,
+   "kal": 0.65,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.107,
+    "ziel": 1.12,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.36,
+    "ms": 473
+   },
+   "exportMs": 1514,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.005,
+   "farbtonGrad": 0.27,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.324,
+   "lokalMotivFaktor": 1.316,
+   "feinFaktor": 1.278,
+   "mittelDeltaY": 9.99
+  },
+  "kunst_plastisch": {
+   "einmessenMs": 443,
+   "kal": 1,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.21,
+    "ziel": 1.2,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.38,
+    "ms": 442
+   },
+   "exportMs": 1386,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.004,
+   "farbtonGrad": 0.29,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.412,
+   "lokalMotivFaktor": 1.393,
+   "feinFaktor": 1.323,
+   "mittelDeltaY": 18.58
+  },
+  "kunst_dramatisch": {
+   "einmessenMs": 479,
+   "kal": 1.7,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.274,
+    "ziel": 1.3,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.4,
+    "ms": 479
+   },
+   "exportMs": 1386,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.004,
+   "farbtonGrad": 0.33,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.412,
+   "lokalMotivFaktor": 1.395,
+   "feinFaktor": 1.284,
+   "mittelDeltaY": 30.87
+  },
+  "kunst_lowkey": {
+   "einmessenMs": 460,
+   "kal": 2.05,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.168,
+    "ziel": 1.18,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.56,
+    "ms": 460
+   },
+   "exportMs": 1440,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.004,
+   "farbtonGrad": 0.42,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.081,
+   "lokalMotivFaktor": 1.134,
+   "feinFaktor": 1.072,
+   "mittelDeltaY": 42.89
+  },
+  "kunst_highkey": {
+   "einmessenMs": 465,
+   "kal": 1.35,
+   "kalLicht": 1,
+   "pruefung": {
+    "kontrastFaktor": 1.09,
+    "ziel": 1.1,
+    "clipNeuProzent": 0,
+    "farbtonGrad": 0.32,
+    "ms": 465
+   },
+   "exportMs": 1541,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.005,
+   "farbtonGrad": 0.23,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 0.884,
+   "lokalMotivFaktor": 0.864,
+   "feinFaktor": 0.853,
+   "mittelDeltaY": 57.81
+  },
+  "schaerfe_ein_tipp": {
+   "werte": {
+    "fein": 32,
+    "haare": 58,
+    "textur": 27,
+    "kanten": 28,
+    "plastizitaet": 30
+   },
+   "exportMs": 1743,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.005,
+   "farbtonGrad": 0.08,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.215,
+   "lokalMotivFaktor": 1.206,
+   "feinFaktor": 1.171,
+   "mittelDeltaY": 0.9
+  },
+  "bereich_hell_EV+1": {
+   "exportMs": 531,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.006,
+   "farbtonGrad": 0.1,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 0.982,
+   "lokalMotivFaktor": 0.981,
+   "feinFaktor": 1.057,
+   "mittelDeltaY": 5.09
+  },
+  "regler_belichtung_+1.5": {
+   "exportMs": 297,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.005,
+   "farbtonGrad": 0.3,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 1.132,
+   "lokalMotivFaktor": 1.103,
+   "feinFaktor": 1.092,
+   "mittelDeltaY": 46.34
+  },
+  "regler_belichtung_-2.5": {
+   "exportMs": 231,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0,
+   "farbtonGrad": 0.57,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 0.471,
+   "lokalMotivFaktor": 0.471,
+   "feinFaktor": 0.501,
+   "mittelDeltaY": 68.53
+  },
+  "regler_weiss+100_schwarz+100_kontrast+80": {
+   "exportMs": 275,
+   "clipVorherProzent": 0.006,
+   "clipNachherProzent": 0.005,
+   "farbtonGrad": 0.24,
+   "histLuecken": 0,
+   "lokalGanzFaktor": 0.967,
+   "lokalMotivFaktor": 0.969,
+   "feinFaktor": 0.913,
+   "mittelDeltaY": 16.33
+  },
+  "vorschauMsMedian": 69,
+  "vorschauOhneSchritteMsMedian": 12
+ },
+ "fehler": []
+}

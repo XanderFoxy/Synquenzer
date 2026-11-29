@@ -30,8 +30,7 @@
   };
   // uth = Mushaf-Schrift (Rasm ʿUthmānī), arUI = Bedienung auf Arabisch (RTL), mk = Juzʾ-/Ḥizb-/Seitenmarken im Text.
   // Standard wie bisher: einfache Schrift, deutsche Bedienung.
-  const gespeichert = Sp.get('einst', {}) || {};
-  const einst = Object.assign({ ar: true, en: false, no: true, gr: 1, uth: false, arUI: false, mk: true }, gespeichert);
+  const einst = Object.assign({ ar: true, en: false, no: true, gr: 1, uth: false, arUI: false, mk: true }, Sp.get('einst', {}) || {});
   let FAHNEN = Sp.get('fahnen', {});
   if (!FAHNEN || typeof FAHNEN !== 'object') FAHNEN = {};
   document.documentElement.style.setProperty('--gr', einst.gr);
@@ -473,25 +472,43 @@
     const S = SUREN[nr];
     if (!S) { kopfSetzen('Nicht gefunden', 'lesen', true); seite('<div class="hinweis">Diese Sure gibt es nicht.</div>'); ansicht = { typ: 'x' }; return; }
     if (vers > S.v) vers = S.v;
+    const titel = T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`);
     if (ansicht.typ === 'sure' && ansicht.nr === nr && SD && SD.nr === nr && $('#verse')) {
-      kopfSetzen(`${nr} · ${S.de}`, 'lesen', true);
+      kopfSetzen(titel, 'lesen', true, ortZeigen() && !!ORT);
       if (vers && !ohneScroll && vers !== ansicht.vers) springe(vers, !nid);
       if (!ohneScroll) ansicht.vers = vers;
+      kopfOrt(obersterVers() || vers || 1);
       if (nid) notizOeffnen(nid); else if (blattArt === 'notiz') blattZu();
       return;
     }
-    kopfSetzen(`${nr} · ${S.de}`, 'lesen', true);
+    kopfSetzen(titel, 'lesen', true);
     ansicht = { typ: 'sure', nr, vers };
     ladeAnzeige();
-    const d = await lade('s/' + pad3(nr) + '.json');
+    const [d, u] = await Promise.all([lade('s/' + pad3(nr) + '.json'), arabVorbereiten(nr)]);
     if (t !== token) return;
     SD = d;
+    SD.u = u;
     SD.nachId = {};
     d.notizen.forEach((n, i) => { SD.nachId[n.id] = i; });
+    if (einst.uth && !u) toast(T('Mushaf-Text gerade nicht erreichbar – einfache Schrift', 'تعذّر تحميل الرسم العثماني – يظهر الخط الإملائي'));
+    kopfSetzen(T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`), 'lesen', true, ortZeigen() && !!ORT);
     sureAufbauen(vers);
     if (vers) springe(vers, !nid);
     else window.scrollTo(0, 0);
+    kopfOrt(vers || 1);
     if (nid) notizOeffnen(nid);
+  }
+  // Was die Sure im Mushaf-/Arabisch-Modus zusätzlich braucht – alles erst jetzt geladen, danach im Cache
+  async function arabVorbereiten(nr) {
+    const sp = einst.uth && !AMIRI ? schriftLaden() : null;
+    const [u] = await Promise.all([
+      einst.uth ? lade('u/' + pad3(nr) + '.json').catch(() => null) : null,
+      ortZeigen() ? ortBereit().catch(() => null) : null,
+      sp ? Promise.race([sp, warte(1500)]) : null,
+    ]);
+    // Schrift kam erst nach 1,5 s (langsames Netz): dann einmal mit Mushaf-Versende-Zeichen neu zeichnen
+    if (sp && !AMIRI) sp.then((ok) => { if (ok && einst.uth && ansicht.typ === 'sure' && SD && SD.nr === nr) neuZeichnenAmOrt(); });
+    return u;
   }
   function sureAufbauen(bisVers) {
     const d = SD; const S = SUREN[d.nr];
@@ -501,37 +518,50 @@
       .filter(([k]) => intro[k])
       .map(([k, l], i) => `<details ${i === 0 ? 'open' : ''}><summary>${l}</summary><div class="txt">${absaetze(intro[k])}</div></details>`).join('');
     const vor = SUREN[d.nr - 1]; const nach = SUREN[d.nr + 1];
+    const ar = einst.arUI;
+    const l1 = ORT && ortZeigen() ? ORT.lage(d.nr, 1) : null;
+    const ortChip = S.ou ? `<span class="chip ort-strittig" title="${T('Forschung: eher Mekka · Medina-Mushaf: Medina', 'مكية عند كثير من الباحثين، ومدنية في مصحف المدينة')}">${T(ortDe(S), ortAr(S))}</span>`
+      : `<span class="chip ort-${d.o}">${T(esc(d.ort), ortAr(S))}</span>`;
     seite(`
-      <div class="unterkopf">
-        <form class="vers-sprung" id="vers-sprung"><label for="vers-ein">Vers</label>
-          <input id="vers-ein" inputmode="numeric" enterkeyhint="go" autocomplete="off" placeholder="1–${d.n}" aria-label="Zu Vers springen"></form>
-        <button type="button" class="knopf" data-act="alle">Notizen ${d.notizen.length}</button>
-        <span class="rechts"><button type="button" class="ikon-knopf text" data-act="en" aria-pressed="${einst.en}" aria-label="Englische Übersetzung (Pickthall) zeigen">EN</button>
-          <button type="button" class="ikon-knopf" data-act="einst" aria-label="Ansicht einstellen">
+      <div class="unterkopf"${RTL()}>
+        <form class="vers-sprung" id="vers-sprung"><label for="vers-ein">${T('Vers', 'آية')}</label>
+          <input id="vers-ein" inputmode="${ortZeigen() ? 'text' : 'numeric'}" enterkeyhint="go" autocomplete="off" placeholder="${T(`1–${d.n}`, `١–${arabZahl(d.n)}`)}" aria-label="${T('Zu Vers springen', 'انتقل إلى آية')}"></form>
+        <button type="button" class="knopf" data-act="alle">${T('Notizen', 'تعليقات')} ${zl(d.notizen.length)}</button>
+        <span class="rechts"><button type="button" class="ikon-knopf text" data-act="en" aria-pressed="${einst.en}" aria-label="${T('Englische Übersetzung (Pickthall) zeigen', 'إظهار الترجمة الإنجليزية (بكثال)')}">EN</button>
+          <button type="button" class="ikon-knopf" data-act="einst" aria-label="${T('Ansicht einstellen', 'إعدادات العرض')}">
           <svg viewBox="0 0 24 24" aria-hidden="true"><text x="2" y="17" style="font-size:13px">A</text><text x="11" y="17" style="font-size:9px">a</text><path d="M17 8h5M17 13h5M17 18h5"/></svg></button></span>
       </div>
-      <header class="sure-kopf">
+      <header class="sure-kopf"${RTL()}>
         <div class="ar-name" lang="ar">${esc(d.ar)}</div>
-        <h2>${esc(d.de)}</h2>
-        <div class="sub">Sure ${d.nr} · ${esc(d.name)}${d.en ? ' · ' + esc(d.en) : ''}</div>
-        <div class="chips"><span class="chip ort-${d.o}">${esc(d.ort)}</span><span class="chip">${d.n} Verse</span><span class="chip">${d.notizen.length} Notizen</span></div>
+        ${ar ? `<div class="sub">السورة ${arabZahl(d.nr)} · <span lang="de">${esc(d.de)} · ${esc(d.name)}</span></div>`
+          : `<h2>${esc(d.de)}</h2><div class="sub">Sure ${d.nr} · ${esc(d.name)}${d.en ? ' · ' + esc(d.en) : ''}</div>`}
+        <div class="chips">${ortChip}<span class="chip">${T(`${d.n} Verse`, `آياتها ${arabZahl(d.n)}`)}</span>${l1 ? `<span class="chip">${T(`Juzʾ ${l1.juz} · Seite ${l1.seite}`, `الجزء ${arabZahl(l1.juz)} · صفحة ${arabZahl(l1.seite)}`)}</span>` : ''}<span class="chip">${T(`${d.notizen.length} Notizen`, `تعليقات: ${arabZahl(d.notizen.length)}`)}</span></div>
       </header>
-      <section class="einleitung" aria-label="Einleitung zur Sure">
+      <section class="einleitung" aria-label="Einleitung zur Sure" lang="de" dir="ltr">
+        ${ar ? '<p class="nur-de" dir="rtl" lang="ar">المقدمة والتعليقات باللغة الألمانية فقط.</p>' : ''}
         ${felder}
         ${katZ.length ? `<div class="kat-uebersicht"><span class="bar" aria-hidden="true">${katZ.map((k) => `<i class="k-${k.k}" style="flex:${S.k[k.k]}"></i>`).join('')}</span>
           <div class="chips">${katZ.map((k) => `<button type="button" class="chip" data-act="alle" data-k="${k.k}">${dot(k.k)}${esc(k.n)} ${S.k[k.k]}</button>`).join('')}</div></div>` : ''}
       </section>
       ${basmalaHTML()}
       <div class="verse ${einst.no ? '' : 'ohne-notizen'}" id="verse"></div>
-      <div class="mehr-laden" id="mehr-laden">Verse werden geladen …</div>
-      <nav class="sure-nav" aria-label="Nachbar-Suren">
-        ${vor ? `<a href="#/s/${vor.nr}"><small>‹ Sure ${vor.nr}</small><b>${esc(vor.de)}</b></a>` : '<span style="flex:1"></span>'}
-        ${nach ? `<a class="rechts" href="#/s/${nach.nr}"><small>Sure ${nach.nr} ›</small><b>${esc(nach.de)}</b></a>` : '<span style="flex:1"></span>'}
+      <div class="mehr-laden" id="mehr-laden"${RTL()}>${T('Verse werden geladen …', 'جارٍ تحميل الآيات …')}</div>
+      <nav class="sure-nav" aria-label="${T('Nachbar-Suren', 'السورة السابقة والتالية')}"${RTL()}>
+        ${vor ? `<a href="#/s/${vor.nr}">${T(`<small>‹ Sure ${vor.nr}</small><b>${esc(vor.de)}</b>`, `<small>السورة السابقة · ${arabZahl(vor.nr)}</small><b>${esc(arName(vor.nr))}</b>`)}</a>` : '<span style="flex:1"></span>'}
+        ${nach ? `<a class="rechts" href="#/s/${nach.nr}">${T(`<small>Sure ${nach.nr} ›</small><b>${esc(nach.de)}</b>`, `<small>السورة التالية · ${arabZahl(nach.nr)}</small><b>${esc(arName(nach.nr))}</b>`)}</a>` : '<span style="flex:1"></span>'}
       </nav>`);
-    $('#vers-sprung').addEventListener('submit', (e) => {
+    $('#vers-sprung').addEventListener('submit', async (e) => {
       e.preventDefault();
-      const v = parseInt(String($('#vers-ein').value).replace(/^\d+\s*:\s*/, ''), 10);
-      if (v >= 1 && v <= d.n) { $('#vers-ein').blur(); ansicht.vers = 0; geh(`#/s/${d.nr}/${v}`); } else toast(`Vers 1 bis ${d.n}`);
+      const roh = west($('#vers-ein').value).trim();
+      if (/^\d{1,3}$/.test(roh)) {
+        const v = +roh;
+        if (v >= 1 && v <= d.n) { $('#vers-ein').blur(); ansicht.vers = 0; geh(`#/s/${d.nr}/${v}`); } else toast(T(`Vers 1 bis ${d.n}`, `الآيات من ١ إلى ${arabZahl(d.n)}`));
+        return;
+      }
+      // sonst wie das Sprungfeld: „2:255“, „صفحة ٤٣“, „جزء عم“ …
+      try { await ortBereit(); } catch (f) { toast(T(`Vers 1 bis ${d.n}`, `الآيات من ١ إلى ${arabZahl(d.n)}`)); return; }
+      const z = deuteZiel(roh);
+      if (z.hash) { $('#vers-ein').blur(); ansicht.vers = 0; geh(z.hash); } else if (z.fehler) toast(z.fehler);
     });
     // in Blöcken: bis zum Ziel sofort, den Rest stückweise anhängen (verschiebt nichts oberhalb)
     const box = $('#verse');
@@ -551,11 +581,35 @@
   function basmalaHTML() {
     const b = SD && SD.bas;
     if (!b) return '';
+    const uth = einst.uth && SD.u && SD.u.bas;
     return `<div class="basmala" id="basmala">
-      ${einst.ar ? `<p class="ar" lang="ar" dir="rtl">${esc(b[0])}</p>` : ''}
-      <p class="de">${esc(b[1])}</p>
-      <small>Basmala · steht über der Sure, wird hier nicht als Vers gezählt</small>
+      ${einst.ar ? `<p class="ar${uth ? ' uth' : ''}" lang="ar" dir="rtl">${esc(uth ? SD.u.bas : b[0])}</p>` : ''}
+      <p class="de" lang="de">${esc(b[1])}</p>
+      <small${RTL()}>${T('Basmala · steht über der Sure, wird hier nicht als Vers gezählt', 'البسملة · في أول السورة، ولا تُعدّ آيةً منها في العدّ الكوفي')}</small>
     </div>`;
+  }
+  // Arabischer Vers: einfache Schrift wie bisher oder Mushaf (Uthmani, Tanzil 1.1 unverändert) mit Versende-Zeichen ۝ + Ziffer
+  function arabHTML(a, einfach) {
+    if (einst.uth && SD.u && SD.u.v[a - 1]) {
+      const t = SD.u.v[a - 1];
+      const sajda = AMIRI && ORT && ORT.lage(SD.nr, a).sajda ? ' <span class="sajda-z" title="سجدة">۩</span>' : '';
+      const ende = AMIRI ? `<span class="aend-uth">۝${arabZahl(a)}</span>${sajda}` : `<span class="aend">${arabZahl(a)}</span>`;
+      const i = t.lastIndexOf(' ');
+      // letztes Wort + Versende-Zeichen nie getrennt: die Nummer steht nie allein in einer Zeile
+      return `<p class="ar uth" lang="ar" dir="rtl">${i > 0 ? esc(t.slice(0, i)) + ' ' : ''}<span class="nw">${esc(t.slice(i + 1))} ${ende}</span></p>`;
+    }
+    return `<p class="ar" lang="ar" dir="rtl">${esc(einfach)}<span class="aend">${arabZahl(a)}</span></p>`;
+  }
+  // Randmarken wie im Mushaf: Seitenwechsel (Medina), Juzʾ-, Ḥizb- und Viertelanfang, Sajda
+  function randHTML(a) {
+    if (!ORT || !ortZeigen() || einst.mk === false) return '';
+    const m = ORT.marken(SD.nr, a);
+    const teile = [];
+    if (m.juz) teile.push(`<span class="rm rm-juz">${T(`Juzʾ ${m.juz}`, `الجزء ${arabZahl(m.juz)}`)}</span>`);
+    if (m.hizb) teile.push(`<span class="rm rm-hizb">${m.rub ? STERN : ''}${hizbText(m.hizb, m.rub)}</span>`);
+    if (m.sajda) teile.push(`<span class="rm rm-sajda">${T('Sajda (Niederwerfung)', 'موضع سجدة')}</span>`);
+    if (!teile.length && !m.seite) return '';
+    return `<div class="rand"${einst.arUI ? ' dir="rtl" lang="ar"' : ''}>${m.seite ? `<div class="seitenlinie"><span>${T(`Seite ${m.seite}`, `صفحة ${arabZahl(m.seite)}`)}</span></div>` : ''}${teile.length ? `<div class="rmarken">${teile.join('')}</div>` : ''}</div>`;
   }
   function verseHTML(von, bis) {
     const out = [];
@@ -578,11 +632,13 @@
       return `<button type="button" class="nc" data-act="notiz" data-n="${i}" style="${farbeVon(i)}">
         <span class="dots">${(n.kat || []).slice(0, 5).map(dot).join('')}</span><span class="nct">${esc(n.titel)}</span>${statusHTML(n.status)}<span class="pfeil"></span></button>`;
     }).join('');
+    const refZ = einst.arUI ? `${arabZahl(d.nr)}:${arabZahl(a)}` : ref;
     return `<article class="${cls}" id="v${a}" data-a="${a}" style="${st}">
-      <div class="vk"><button type="button" class="vn" data-act="vers" aria-label="Vers ${ref} kopieren">${ref}</button>
+      ${randHTML(a)}
+      <div class="vk"${RTL()}><button type="button" class="vn" data-act="vers" aria-label="${T(`Vers ${ref} kopieren`, `نسخ الآية ${refZ} مع الرابط`)}">${refZ}</button>
         ${kats.length ? `<span class="dots" aria-hidden="true">${kats.slice(0, 8).map(dot).join('')}</span>` : ''}
-        <button type="button" class="fa" data-act="fahne" aria-pressed="${fl}" aria-label="Fähnchen an ${ref}">${FAHNE_SVG}</button></div>
-      ${einst.ar ? `<p class="ar" lang="ar" dir="rtl">${esc(ar)}<span class="aend">${arabZahl(a)}</span></p>` : ''}
+        <button type="button" class="fa" data-act="fahne" aria-pressed="${fl}" aria-label="${T(`Fähnchen an ${ref}`, `علامة عند ${refZ}`)}">${FAHNE_SVG}</button></div>
+      ${einst.ar ? arabHTML(a, ar) : ''}
       <p class="de">${esc(de)}</p>
       ${einst.en && en ? `<p class="en" lang="en">${esc(en)}</p>` : ''}
       ${chips ? `<div class="nl">${chips}</div>` : ''}
@@ -607,7 +663,14 @@
     window.scrollTo(0, Math.max(0, y));
     if (blitz) { el.classList.remove('ziel'); void el.offsetWidth; el.classList.add('ziel'); }
     Sp.set('zuletzt', { s: SD.nr, a });
+    kopfOrtA = 0; kopfOrt(a);
   }
+  // Ortszeile beim Scrollen nachführen (gedrosselt, nur im Mushaf-/Arabisch-Modus)
+  let ortT = 0;
+  window.addEventListener('scroll', () => {
+    if (ortT || ansicht.typ !== 'sure' || !SD || !ORT || !ortZeigen()) return;
+    ortT = setTimeout(() => { ortT = 0; if (ansicht.typ === 'sure') kopfOrt(obersterVers()); }, 140);
+  }, { passive: true });
   // Leseposition merken (für „Weiterlesen“)
   let merkT = 0;
   window.addEventListener('scroll', () => {
@@ -634,6 +697,32 @@
     if (bas) bas.outerHTML = basmalaHTML();
     box.innerHTML = verseHTML(1, Math.max(anzahl, a + 10, 30) > SD.n ? SD.n : Math.max(anzahl, a + 10, 30));
     if (a) springe(a, false);
+  }
+  // Einstellung geändert: erst nachladen, was der neue Modus braucht (Mushaf-Text, Schrift, Orientierung), dann neu zeichnen
+  async function ansichtWechsel() {
+    if (ansicht.typ !== 'sure' || !SD) return;
+    const nr = SD.nr;
+    const u = await arabVorbereiten(nr);
+    if (ansicht.typ !== 'sure' || !SD || SD.nr !== nr) return;
+    if (u) SD.u = u; else if (einst.uth) toast(T('Mushaf-Text gerade nicht erreichbar – einfache Schrift', 'تعذّر تحميل الرسم العثماني – يظهر الخط الإملائي'));
+    neuZeichnenAmOrt();
+  }
+  // Bedienungssprache gewechselt: Kopf/Leiste sofort, die offene Seite an derselben Stelle neu aufbauen
+  async function spracheWechsel() {
+    uiSprache();
+    if (ansicht.typ === 'sure' && SD) {
+      const a = obersterVers() || ansicht.vers || 0;
+      await arabVorbereiten(SD.nr).then((u) => { if (u) SD.u = u; });
+      if (ansicht.typ !== 'sure' || !SD) return;
+      kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+      sureAufbauen(a);
+      if (a) springe(a, false); else { window.scrollTo(0, 0); kopfOrt(1); }
+      if (blattArt === 'einst') einstBlatt();
+      return;
+    }
+    const y = window.scrollY;
+    await route();
+    window.scrollTo(0, y);
   }
 
   // ------------------------------------------------------------ Blatt (Notiz-Karte, Listen, Einstellungen)
@@ -761,26 +850,76 @@
       <ul class="liste-notizen">${liste.map(([n, j]) => notizZeile(n, j)).join('') || '<li class="leer">Keine Notizen.</li>'}</ul>`, 'liste');
   }
   function einstBlatt() {
-    const sch = (k, titel, unter) => `<label class="zeile"><span>${titel}<small>${unter}</small></span><span class="schalter"><input type="checkbox" data-einst="${k}" ${einst[k] ? 'checked' : ''}><i></i></span></label>`;
+    const sch = (k, titel, unter, verborgen) => `<label class="zeile" data-zeile="${k}"${verborgen ? ' hidden' : ''}><span>${titel}<small>${unter}</small></span><span class="schalter"><input type="checkbox" data-einst="${k}" ${einst[k] ? 'checked' : ''}><i></i></span></label>`;
     blattAuf(`
-      <div class="bk"><b style="font-size:17px">Ansicht</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="Schließen">${IK.zu}</button></div>
-      <div class="einstellungen">
-        ${sch('ar', 'Arabischer Text', 'Tanzil, unverändert, von rechts nach links')}
-        ${sch('en', 'Englisch (Pickthall 1930)', 'gemeinfreie Übersetzung zum Vergleich')}
-        ${sch('no', 'Notizen an den Versen', 'farbige Punkte und Karten')}
-        <div class="zeile"><span>Schriftgröße</span><span class="groesse">
-          ${[[0.9, 'A−'], [1, 'A'], [1.15, 'A+'], [1.3, 'A++']].map(([g, l]) => `<button type="button" data-gr="${g}" class="${einst.gr === g ? 'an' : ''}" aria-label="Schriftgröße ${l}">${l}</button>`).join('')}
+      <div class="bk"${RTL()}><b style="font-size:17px">${T('Ansicht', 'إعدادات العرض')}</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
+      <div class="einstellungen"${RTL()}>
+        ${sch('ar', T('Arabischer Text', 'النص العربي'), T('Tanzil, unverändert, von rechts nach links', 'من مشروع تنزيل، دون أي تغيير'))}
+        ${sch('uth', T('Mushaf-Schrift (Rasm ʿUthmānī)', 'الرسم العثماني (خط المصحف)'), T('wie im gedruckten Koran, Versende-Zeichen ۝ mit arabischen Ziffern – noch ohne Pausenzeichen', 'كما في المصحف المطبوع، بعلامة نهاية الآية ۝ – بدون علامات الوقف حاليًا'))}
+        ${sch('mk', T('Juzʾ, Ḥizb und Seiten im Text', 'الأجزاء والأحزاب والصفحات في النص'), T('Seiten nach dem Medina-Mushaf (604)', 'أرقام الصفحات حسب مصحف المدينة (٦٠٤)'), !ortZeigen())}
+        ${sch('en', T('Englisch (Pickthall 1930)', 'الإنجليزية (بكثال ١٩٣٠)'), T('gemeinfreie Übersetzung zum Vergleich', 'ترجمة إنجليزية للمقارنة'))}
+        ${sch('no', T('Notizen an den Versen', 'التعليقات عند الآيات'), T('farbige Punkte und Karten', 'نقاط ملونة وبطاقات – بالألمانية'))}
+        ${sch('arUI', T('Bedienung auf Arabisch (العربية)', 'الواجهة بالعربية'), T('Navigation von rechts nach links; Übersetzung und Notizen bleiben deutsch', 'التنقل من اليمين إلى اليسار؛ الترجمة والتعليقات تبقى بالألمانية'))}
+        <div class="zeile"><span>${T('Schriftgröße', 'حجم الخط')}</span><span class="groesse" dir="ltr">
+          ${[[0.9, 'A−'], [1, 'A'], [1.15, 'A+'], [1.3, 'A++']].map(([g, l]) => `<button type="button" data-gr="${g}" class="${einst.gr === g ? 'an' : ''}" aria-label="${T('Schriftgröße', 'حجم الخط')} ${l}">${l}</button>`).join('')}
         </span></div>
       </div>
-      <p class="such-info">${speicherOk ? 'Einstellungen bleiben auf diesem Gerät gespeichert.' : 'Dieser Browser-Modus erlaubt kein Speichern – die Einstellungen gelten nur bis zum Schließen.'}</p>`, 'einst');
+      <p class="such-info"${RTL()}>${speicherOk ? T('Einstellungen bleiben auf diesem Gerät gespeichert.', 'تُحفظ الإعدادات على هذا الجهاز.') : T('Dieser Browser-Modus erlaubt kein Speichern – die Einstellungen gelten nur bis zum Schließen.', 'هذا الوضع في المتصفح لا يسمح بالحفظ – تبقى الإعدادات حتى الإغلاق فقط.')}</p>`, 'einst');
   }
   blattInhalt.addEventListener('change', (e) => {
     const k = e.target.dataset && e.target.dataset.einst;
     if (!k) return;
     einst[k] = e.target.checked;
+    if (k === 'uth') einst.uthGesetzt = true;
     Sp.set('einst', einst);
-    neuZeichnenAmOrt();
+    if (k === 'arUI') { spracheWechsel(); return; }
+    const mk = $('[data-zeile="mk"]', blattInhalt);
+    if (mk) mk.hidden = !ortZeigen();
+    if (k === 'uth' || k === 'mk') {
+      ansichtWechsel().then(() => {
+        if (ansicht.typ !== 'sure' || !SD) return;
+        kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+        kopfOrt(obersterVers());
+      });
+    } else neuZeichnenAmOrt();
   });
+
+  // ------------------------------------------------------------ Springen zu (Sure:Āya, Name, Juzʾ, Ḥizb, Rubʿ, Seite)
+  async function sprungBlatt() {
+    const beispiele = einst.arUI ? ['٢:٢٥٥', 'البقرة ٢٥٥', 'يس', 'جزء عم', 'جزء تبارك', 'حزب ٦٠', 'صفحة ٤٢']
+      : ['2:255', 'Baqara 255', 'Die Kuh 255', 'Juzʾ 30', 'Ḥizb 5', 'Seite 42', 'البقرة ٢٥٥'];
+    blattAuf(`
+      <div class="bk"${RTL()}><b style="font-size:17px" id="blatt-titel">${T('Springen zu', 'انتقل إلى')}</b><button type="button" class="ikon-knopf zu" data-act="zu" aria-label="${T('Schließen', 'إغلاق')}">${IK.zu}</button></div>
+      <form class="sprung-form" id="sprung-form"${RTL()}>
+        <input id="sprung-ein" type="text" dir="auto" enterkeyhint="go" autocomplete="off" autocapitalize="off" spellcheck="false"
+          placeholder="${T('2:255 · Baqara 255 · Juzʾ 30 · Seite 42', '٢:٢٥٥ · البقرة ٢٥٥ · جزء عم · صفحة ٤٢')}" aria-label="${T('Ziel eingeben', 'اكتب الموضع')}">
+        <button type="submit" class="knopf haupt">${T('Los', 'انتقل')}</button></form>
+      <p class="sprung-vorschau" id="sprung-vorschau"${RTL()}></p>
+      <div class="chips" style="margin-bottom:6px"${RTL()}>${beispiele.map((b) => `<button type="button" class="chip" data-act="sprung-tipp" data-q="${esc(b)}">${esc(b)}</button>`).join('')}</div>
+      <div class="sprung-hinweise" id="sprung-hinweise"${RTL()}></div>`, 'sprung');
+    const ein = $('#sprung-ein');
+    try { ein.focus({ preventScroll: true }); } catch (e) { /* egal */ }
+    const vorschau = () => {
+      const el = $('#sprung-vorschau');
+      if (!el || !ORT) return null;
+      const q = ein.value.trim();
+      if (!q) { el.textContent = ''; el.className = 'sprung-vorschau'; return null; }
+      const z = deuteZiel(q);
+      el.className = 'sprung-vorschau' + (z.fehler ? ' fehler' : '');
+      el.innerHTML = z.fehler ? esc(z.fehler) : `${esc(z.titel)}<small>${esc(z.unter)}</small>`;
+      return z;
+    };
+    ein.addEventListener('input', vorschau);
+    $('#sprung-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const z = vorschau();
+      if (z && z.hash) { ein.blur(); blattZu(); ansicht.vers = 0; geh(z.hash); }
+    });
+    try { await ortBereit(); } catch (e) { $('#sprung-vorschau').textContent = T('Offline: die Übersicht wurde noch nicht geladen.', 'لا يوجد اتصال: لم يُحمَّل الفهرس بعد.'); return; }
+    const h = $('#sprung-hinweise');
+    if (h) h.innerHTML = `<p>${esc(T(META.zaehlung.de + ' Das ist auch der ägyptische Standard.', META.zaehlung.ar + ' وهو المعتمد في مصر.'))}</p><p>${esc(T(META.seiten.de, META.seiten.ar))}</p>`;
+    vorschau();
+  }
 
   // ------------------------------------------------------------ Fähnchen
   function fahneUmschalten(ref) {
@@ -793,34 +932,35 @@
     }
     const ok = Sp.set('fahnen', FAHNEN);
     $$(`#v${a} .fa`).forEach((b) => { if (SD && SD.nr === s) b.setAttribute('aria-pressed', String(!!FAHNEN[ref])); });
-    toast(FAHNEN[ref] ? (ok ? `Fähnchen an ${ref} gesetzt` : `Fähnchen an ${ref} – kann hier nicht dauerhaft gespeichert werden`) : `Fähnchen an ${ref} entfernt`);
+    const rz = T(ref, `${arabZahl(s)}:${arabZahl(a)}`);
+    toast(FAHNEN[ref] ? (ok ? T(`Fähnchen an ${ref} gesetzt`, `وُضعت علامة عند ${rz}`) : T(`Fähnchen an ${ref} – kann hier nicht dauerhaft gespeichert werden`, `علامة عند ${rz} – لا يمكن حفظها هنا بشكل دائم`)) : T(`Fähnchen an ${ref} entfernt`, `أُزيلت العلامة عند ${rz}`));
   }
   function zeigeFahnen() {
     ansicht = { typ: 'fahnen' };
-    kopfSetzen('Meine Fähnchen', 'fahnen', true);
+    kopfSetzen(T('Meine Fähnchen', 'علاماتي'), 'fahnen', true);
     const sort = Sp.get('fahnen-sort', 'koran');
     const refs = Object.keys(FAHNEN);
     refs.sort(sort === 'zeit' ? (x, y) => FAHNEN[y].t - FAHNEN[x].t : (x, y) => { const [a, b] = refTeile(x); const [c, d] = refTeile(y); return a - c || b - d; });
     const liste = refs.map((r) => {
       const [s, a] = refTeile(r); const S = SUREN[s];
-      return `<li style="display:flex;gap:6px;align-items:stretch"><a class="eintrag" href="#/s/${s}/${a}"><span class="ref">${esc(r)}</span>
-        <span class="mitte"><b>${esc(S ? S.de : '')}</b><small>${esc(FAHNEN[r].de || '')}</small></span></a>
-        <button type="button" class="ikon-knopf" style="height:auto;min-height:48px" data-act="fahne-weg" data-ref="${esc(r)}" aria-label="Fähnchen ${esc(r)} entfernen">${IK.zu}</button></li>`;
+      return `<li style="display:flex;gap:6px;align-items:stretch"><a class="eintrag" href="#/s/${s}/${a}"><span class="ref">${einst.arUI ? `${arabZahl(s)}:${arabZahl(a)}` : esc(r)}</span>
+        <span class="mitte"><b>${esc(S ? T(S.de, 'سورة ' + arName(s)) : '')}</b><small lang="de" dir="ltr">${esc(FAHNEN[r].de || '')}</small></span></a>
+        <button type="button" class="ikon-knopf" style="height:auto;min-height:48px" data-act="fahne-weg" data-ref="${esc(r)}" aria-label="${T(`Fähnchen ${esc(r)} entfernen`, `إزالة العلامة ${esc(r)}`)}">${IK.zu}</button></li>`;
     }).join('');
-    seite(`
-      <div class="seiten-kopf"><h2>Meine Fähnchen</h2><p>Verse, die du markiert hast – zum Wiederfinden und für Diskussionen.</p></div>
+    seite(`<div${RTL()}>
+      <div class="seiten-kopf"><h2>${T('Meine Fähnchen', 'علاماتي')}</h2><p>${T('Verse, die du markiert hast – zum Wiederfinden und für Diskussionen.', 'الآيات التي علّمتها – للرجوع إليها لاحقًا.')}</p></div>
       ${refs.length ? `<div class="chips" style="margin:12px 0">
-          <button type="button" class="chip ${sort === 'koran' ? 'an' : ''}" data-act="fsort" data-s="koran">Koran-Reihenfolge</button>
-          <button type="button" class="chip ${sort === 'zeit' ? 'an' : ''}" data-act="fsort" data-s="zeit">Zuletzt gesetzt</button>
-          <button type="button" class="chip" data-act="fkopie">Liste kopieren</button></div>
+          <button type="button" class="chip ${sort === 'koran' ? 'an' : ''}" data-act="fsort" data-s="koran">${T('Koran-Reihenfolge', 'ترتيب المصحف')}</button>
+          <button type="button" class="chip ${sort === 'zeit' ? 'an' : ''}" data-act="fsort" data-s="zeit">${T('Zuletzt gesetzt', 'الأحدث أولًا')}</button>
+          <button type="button" class="chip" data-act="fkopie">${T('Liste kopieren', 'نسخ القائمة')}</button></div>
         <ul class="eintraege">${liste}</ul>` : `<div class="leer">${FAHNE_SVG.replace('<svg', '<svg width="54" height="54"')}
-          <p><b>Noch keine Fähnchen.</b><br>Tippe beim Lesen auf das Fähnchen rechts neben der Versnummer.</p><a class="knopf haupt" href="#/s/1">Lesen beginnen</a></div>`}
-      <p class="such-info">${speicherOk ? 'Fähnchen liegen nur in diesem Browser auf diesem Gerät – ohne Konto, ohne Synchronisierung. Wer die Website-Daten löscht oder im privaten Modus surft, verliert sie.' : 'Achtung: Dieser Browser-Modus erlaubt kein dauerhaftes Speichern. Fähnchen verschwinden beim Schließen.'}</p>`);
+          <p>${T('<b>Noch keine Fähnchen.</b><br>Tippe beim Lesen auf das Fähnchen rechts neben der Versnummer.', '<b>لا توجد علامات بعد.</b><br>أثناء القراءة اضغط على العلامة بجانب رقم الآية.')}</p><a class="knopf haupt" href="#/s/1">${T('Lesen beginnen', 'ابدأ القراءة')}</a></div>`}
+      <p class="such-info">${speicherOk ? T('Fähnchen liegen nur in diesem Browser auf diesem Gerät – ohne Konto, ohne Synchronisierung. Wer die Website-Daten löscht oder im privaten Modus surft, verliert sie.', 'تُحفظ العلامات في هذا المتصفح على هذا الجهاز فقط – بلا حساب ولا مزامنة. تضيع عند حذف بيانات الموقع أو في التصفح الخاص.') : T('Achtung: Dieser Browser-Modus erlaubt kein dauerhaftes Speichern. Fähnchen verschwinden beim Schließen.', 'تنبيه: هذا الوضع في المتصفح لا يسمح بالحفظ الدائم. تختفي العلامات عند الإغلاق.')}</p></div>`);
   }
 
   // ------------------------------------------------------------ Themen
   async function zeigeThemen(t) {
-    kopfSetzen('Themen', 'themen', true);
+    kopfSetzen(T('Themen', 'المواضيع'), 'themen', true);
     ansicht = { typ: 'themen' };
     ladeAnzeige();
     const liste = await lade('themen.json');
@@ -890,7 +1030,7 @@
   // ------------------------------------------------------------ Filter / Kategorien
   let filterStatus = '';
   async function zeigeFilter(t, k) {
-    kopfSetzen(k && KAT[k] ? KAT[k].n : 'Filter', 'filter', true);
+    kopfSetzen(k && KAT[k] ? KAT[k].n : T('Filter', 'التصفية'), 'filter', true);
     ansicht = { typ: 'filter', k };
     if (!k || !KAT[k]) {
       seite(`<div class="seiten-kopf"><h2>Quer durch den Koran</h2><p>Alle Stellen einer Kategorie auf einen Blick – etwa alle Widersprüche, alle Gewaltstellen mit Kontext oder alle Wissenschaftsaussagen.</p></div>
@@ -932,7 +1072,7 @@
   // ------------------------------------------------------------ Thesen
   let thesenFilter = '';
   async function zeigeThesen(t) {
-    kopfSetzen('Fragen und Thesen', 'themen', true);
+    kopfSetzen(T('Fragen und Thesen', 'الأسئلة والفرضيات'), 'themen', true);
     ansicht = { typ: 'thesen' };
     ladeAnzeige();
     const d = await lade('thesen.json');
@@ -988,27 +1128,33 @@
     return SUCHE;
   }
   async function zeigeSuche(t, q) {
-    kopfSetzen('Suche', 'suche', true);
+    kopfSetzen(T('Suche', 'انتقال وبحث'), 'suche', true);
     ansicht = { typ: 'suche' };
     if (q) suchText = q;
     seite(`
-      <form class="suchleiste" id="suchform" role="search"><div class="feld-such">
+      <form class="suchleiste" id="suchform" role="search"${RTL()}><div class="feld-such">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-        <input id="such-ein" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Wort, Sure oder 4:34" value="${esc(suchText)}" aria-label="Suchbegriff">
+        <input id="such-ein" type="search" dir="auto" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${T('Wort, Sure oder 4:34', '٢:٢٥٥ · البقرة ٢٥٥ · جزء عم · صفحة ٤٢')}" value="${esc(suchText)}" aria-label="${T('Suchbegriff', 'الموضع أو كلمة البحث')}">
       </div></form>
       <div id="such-erg"></div>`);
     const ein = $('#such-ein');
     let st = 0;
     ein.addEventListener('input', () => { clearTimeout(st); suchMehr = 100; st = setTimeout(() => sucheAusfuehren(ein.value), 180); });
-    $('#suchform').addEventListener('submit', (e) => {
+    $('#suchform').addEventListener('submit', async (e) => {
       e.preventDefault();
-      const r = direktRef(ein.value);
-      if (r) { ein.blur(); geh(r.hash); } else sucheAusfuehren(ein.value);
+      const q = ein.value;
+      const r = direktRef(q);
+      if (r) { ein.blur(); geh(r.hash); return; }
+      if (ORT_RX.test(q)) {     // „٢:٢٥٥“, „البقرة ٢٥٥“, „جزء عم“, „صفحة ٤٢“, „Juz 30“ …
+        try { await ortBereit(); const z = deuteZiel(q); if (z.hash) { ein.blur(); geh(z.hash); return; } } catch (f) { /* dann normale Suche */ }
+      }
+      sucheAusfuehren(q);
     });
     if (!suchText) setTimeout(() => ein.focus(), 60);
     const merk = istZurueck ? scrollMerk.get(location.hash) : 0;
     sucheAusfuehren(suchText).then(() => { if (merk && t === token) window.scrollTo(0, merk); });
-    ladeSuche().catch(() => {});      // Index schon holen, während getippt wird
+    if (einst.arUI) ortBereit().catch(() => {});   // arabische Leser springen meist: nur die kleine Orientierung vorab
+    else ladeSuche().catch(() => {});      // Index schon holen, während getippt wird
   }
   function direktRef(q) {
     let m = /^\s*(?:sure\s*|q\s*)?(\d{1,3})\s*[:.,/ ]\s*(\d{1,3})\s*$/i.exec(q);
@@ -1021,23 +1167,44 @@
     suchText = q;
     const box = $('#such-erg'); if (!box) return;
     const n = norm(q).trim();
-    if (!n) {
-      box.innerHTML = `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
+    if (!n && !(einst.arUI && q.trim())) {
+      box.innerHTML = einst.arUI ? `<div class="such-tipps" dir="rtl" lang="ar"><p class="such-info">جرّب مثلًا:</p><div class="chips">
+        ${['٢:٢٥٥', 'البقرة ٢٥٥', 'سورة يس', 'الكهف ١٠', 'جزء عم', 'جزء تبارك', 'حزب ٣٠', 'صفحة ٤٢'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+        <p class="such-info">للانتقال: رقم السورة والآية، أو اسم السورة، أو الجزء أو الحزب أو الربع أو الصفحة (مصحف المدينة). الأرقام العربية والغربية كلاهما مقبول.</p>
+        <p class="such-info">البحث بالكلمات يعمل حاليًا في الترجمة الألمانية والتعليقات فقط، وليس في النص العربي.</p></div>`
+        : `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
         ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
-        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin.</p></div>`;
+        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
       return;
     }
-    const dr = direktRef(q);
-    let html = '';
-    if (dr) {
-      const S = SUREN[dr.s];
-      html += `<h2 class="abschnitt-titel">Direkt</h2><ul class="eintraege"><li><a class="eintrag" href="${dr.hash}"><span class="ref">${dr.a ? dr.s + ':' + dr.a : dr.s}</span><span class="mitte"><b>${esc(dr.label)}</b><small>${esc(S.de)} · ${esc(S.name)}</small></span></a></li></ul>`;
+    let dr = direktRef(q);
+    if (dr) dr.titel = T(dr.label, dr.a ? `${arName(dr.s)} ${arabZahl(dr.a)}` : `سورة ${arName(dr.s)}`);
+    if (!dr && ORT_RX.test(q)) {     // Ort im Mushaf: arabische Eingaben, Juzʾ, Ḥizb, Seite, „Baqara 255“
+      try {
+        await ortBereit();
+        if (suchText !== q) return;
+        const z = deuteZiel(q);
+        if (z.hash) dr = { hash: z.hash, s: z.s, a: z.a, titel: z.titel, unter: z.unter };
+        else if (z.fehler && einst.arUI) dr = { fehler: z.fehler };
+      } catch (e) { /* offline: normale Suche */ }
     }
+    let html = '';
+    if (dr && dr.fehler) html += `<div class="hinweis klein" dir="rtl" lang="ar">${esc(dr.fehler)}</div>`;
+    else if (dr) {
+      const S = SUREN[dr.s];
+      html += `<h2 class="abschnitt-titel"${RTL()}>${T('Direkt', 'انتقال مباشر')}</h2><ul class="eintraege"${RTL()}><li><a class="eintrag" href="${dr.hash}"><span class="ref">${dr.a ? zl(dr.s) + ':' + zl(dr.a) : zl(dr.s)}</span><span class="mitte"><b>${esc(dr.titel)}</b><small>${esc(dr.unter || T(`${S.de} · ${S.name}`, `سورة ${arName(dr.s)} · ${S.de}`))}</small></span></a></li></ul>`;
+    }
+    if (!n) { box.innerHTML = html; return; }
     const terme = n.split(' ').filter(Boolean);
     const rx = markRegex(terme);
     const sTreffer = IDX.suren.filter((s) => { const h = norm(s.de + ' ' + s.name + ' sure ' + s.nr); return terme.every((w) => h.includes(w)); }).slice(0, 12);
     if (sTreffer.length && !dr) html += `<h2 class="abschnitt-titel">Suren</h2><ul class="eintraege">${sTreffer.map((s) => `<li><a class="eintrag" href="#/s/${s.nr}"><span class="ref">${s.nr}</span><span class="mitte"><b>${markiere(s.de, rx)}</b><small>${markiere(s.name, rx)} · ${s.v} Verse</small></span></a></li>`).join('')}</ul>`;
-    box.innerHTML = html + (SUCHE ? '' : '<p class="such-info">Suchindex wird geladen …</p>');
+    // Arabische Schrift: die Volltextsuche kennt nur den deutschen Text – den großen Index dafür gar nicht erst laden
+    if (/[؀-ۿ]/.test(q) && !/[a-zäöüß]/i.test(q)) {
+      box.innerHTML = html + (dr ? '' : `<div class="leer" dir="rtl" lang="ar"><p><b>لم يُعثر على موضع.</b><br>مثال: ٢:٢٥٥ أو البقرة ٢٥٥ أو جزء عم أو صفحة ٤٢. البحث بالكلمات يعمل حاليًا في النص الألماني فقط.</p></div>`);
+      return;
+    }
+    box.innerHTML = html + (SUCHE ? '' : `<p class="such-info">${T('Suchindex wird geladen …', 'جارٍ تحميل فهرس البحث …')}</p>`);
     if (terme.join('').length < 2) return;
     let S;
     try { S = await ladeSuche(); } catch (e) { box.insertAdjacentHTML('beforeend', '<div class="hinweis fehler">Der Suchindex ließ sich nicht laden (offline?).</div>'); return; }
@@ -1059,12 +1226,24 @@
   // ------------------------------------------------------------ Über
   function zeigeUeber() {
     ansicht = { typ: 'ueber' };
-    kopfSetzen('Über diese App', '', true);
+    kopfSetzen(T('Über diese App', 'عن التطبيق'), '', true);
+    const arBox = einst.arUI ? `<section class="ar-box" dir="rtl" lang="ar">
+        <h3>للقارئ العربي</h3>
+        <ul>
+          <li><b>النص:</b> رواية حفص عن عاصم، من مشروع تنزيل دون أي تغيير. يمكن اختيار الرسم العثماني (خط المصحف) أو الرسم الإملائي من إعدادات العرض. الرسم العثماني هنا ما زال بدون علامات الوقف.</li>
+          <li><b>ترقيم الآيات:</b> العدّ الكوفي كما في مصحف القاهرة ١٩٢٤ ومصحف المدينة (٦٢٣٦ آية)، وهو المعتمد في مصر.</li>
+          <li><b>الأجزاء والأحزاب والأرباع:</b> حسب بيانات تنزيل كما في مصحف المدينة. نظنّها مطابقة للمصاحف المصرية عادةً، لكننا لم نتحقق من ذلك موضعًا موضعًا.</li>
+          <li><b>الصفحات:</b> حسب مصحف المدينة (٦٠٤ صفحات). الطبعات المصرية مثل مصحف الشمرلي مرقّمة بشكل مختلف، ولا يوجد جدول مفتوح لها، لذلك لا نعرض أرقامها.</li>
+          <li><b>مكية أم مدنية:</b> يتبع التطبيق آراء الباحثين. حيث يختلف معها مصحف المدينة (سورة الرحمن: مدنية في المصحف، ومكية عند كثير من الباحثين) نكتب «مختلف فيها».</li>
+          <li><b>اللغة:</b> الترجمة والتعليقات والمواضيع باللغة الألمانية فقط. التعليقات نقدية: تعرض التناقضات والسياق التاريخي والآراء المخالفة. النقد موجّه إلى النصوص والأفكار، لا إلى المسلمين كأشخاص.</li>
+          <li><b>المصادر:</b> نص تنزيل (رخصة المشاع الإبداعي CC BY 3.0، دون تغيير) وخط «أميري قرآن» (رخصة الخطوط المفتوحة OFL).</li>
+        </ul></section>` : '';
     seite(`<div class="text-seite">
+      ${arBox}
       <div class="seiten-kopf"><h2>Über diese App</h2><p>${esc(IDX.einleitung)}</p></div>
       <h3>Methode</h3>
       <ul>
-        <li><b>Arabischer Text:</b> unverändert aus dem Tanzil-Projekt (kufische Zählung, 6236 Verse).</li>
+        <li><b>Arabischer Text:</b> unverändert aus dem Tanzil-Projekt (kufische Zählung, 6236 Verse) – wahlweise in einfacher Schrift oder in Mushaf-Schrift (Rasm ʿUthmānī).</li>
         <li><b>Deutsche Übersetzung:</b> eine eigene, wortnahe Übertragung aus dem Arabischen, KI-gestützt erarbeitet und gegen gängige Übersetzungen gegengeprüft. Sie ist <b>keine autorisierte</b> oder religiös anerkannte Übersetzung. Eckige Klammern [ ] sind Ergänzungen, runde Klammern nennen arabische Schlüsselwörter oder Deutungsvarianten.</li>
         <li><b>Englisch:</b> Marmaduke Pickthall, „The Meaning of the Glorious Koran“ (1930), gemeinfrei – zum Vergleich.</li>
         <li><b>Notizen und Themen:</b> kritisch und ehrlich. Sie benennen Widersprüche, die Wirkung der Sprache, Wissenschaftsaussagen, Geschichte und Kontext, Parallelen in Bibel, Talmud und vorislamischen Quellen und das, was Hadith und Sira erzählen. Wo Gelehrte oder Gläubige eine Stelle anders lesen, steht die Gegenposition dabei.</li>
@@ -1080,11 +1259,24 @@
         <li>Texte, Übersetzung und Notizen wurden mit KI-Unterstützung erarbeitet und geprüft. Fehler sind trotzdem möglich – darum sind die Quellen verlinkt. Im Zweifel gilt das arabische Original.</li>
         <li>Offline verfügbar ist, was du schon einmal geöffnet hast. Noch nicht geöffnete Suren brauchen eine Verbindung. Nach einer neuen Fassung lädt die App nur die geänderten Teile neu.</li>
         <li>Fähnchen, Leseposition und Einstellungen liegen nur in diesem Browser auf diesem Gerät. Es gibt kein Konto und keine Synchronisierung; im privaten Modus oder nach dem Löschen der Website-Daten sind sie weg.</li>
-        <li>Die arabische Schrift kommt von deinem Gerät und sieht je nach System etwas anders aus.</li>
+        <li>In der einfachen Ansicht kommt die arabische Schrift von deinem Gerät und sieht je nach System etwas anders aus. Die Mushaf-Schrift bringt die App selbst mit (einmalig 46 KB, erst wenn du sie einschaltest).</li>
         <li>Keine Werbung, keine Zählpixel, keine Anmeldung.</li>
+      </ul>
+      <h3 id="arabisch">Arabischer Text und Orientierung</h3>
+      <ul>
+        <li><b>Zwei Schalter</b> (Ansicht einstellen): „Mushaf-Schrift“ zeigt den Text wie im gedruckten Koran mit Versende-Zeichen ۝ und arabischen Ziffern; „العربية“ (oben im Kopf) stellt die Bedienung auf Arabisch von rechts nach links um. Übersetzung, Notizen und Themen bleiben deutsch.</li>
+        <li><b>Zählung:</b> kufisch, Lesart Ḥafṣ ʿan ʿĀṣim, 6236 Verse – wie die Kairoer Ausgabe von 1924 und der Medina-Mushaf. Das ist der ägyptische Standard. Ältere europäische Ausgaben nach Flügel (1834) zählen anders.</li>
+        <li><b>Juzʾ (1–30), Ḥizb (1–60) und Viertel (Rubʿ):</b> Grenzen nach den Tanzil-Daten wie im Medina-Mushaf. In ägyptischen Drucken sind sie in der Regel gleich – einzeln geprüft ist das nicht.</li>
+        <li><b>Seiten:</b> nur nach dem Medina-Mushaf (604 Seiten). Ägyptische Drucke wie der verbreitete Šamarlī-Druck sind anders umbrochen; dafür gibt es keine freie Zuordnung, darum zeigt die App keine ägyptischen Seitenzahlen.</li>
+        <li><b>Springen:</b> Suche und Sprungfeld verstehen „2:255“, „٢:٢٥٥“, „البقرة ٢٥٥“, „جزء عم“, „Juzʾ 30“, „صفحة ٤٢“ und „Seite 42“. Kurzer Link zum Teilen: <a href="#2:255">…/koran/#2:255</a>.</li>
+        <li><b>Mekka oder Medina:</b> Die App folgt der Forschung. Wo der Medina-Mushaf anders einordnet (Sure 55: dort medinensisch, in der Forschung meist mekkanisch), steht „umstritten“.</li>
+        <li><b>Noch offen:</b> Die Mushaf-Schrift hat noch keine Pausenzeichen (ۚ ۖ ۗ …); nur die Tanzil-Fassung ohne sie ließ sich unverändert übernehmen.</li>
       </ul>
       <h3>Quellen und Lizenzen</h3>
       <p class="lizenz">Arabischer Text: Tanzil Quran Text, Copyright (C) 2007-2021 Tanzil Project, CC BY 3.0, <a href="https://tanzil.net" target="_blank" rel="noopener noreferrer">https://tanzil.net</a> – unverändert.</p>
+      <p class="lizenz">Arabischer Text in Mushaf-Schrift: Tanzil Quran Text (Uthmani, Version 1.1), Copyright (C) 2007-2026 Tanzil Project, Lizenz Creative Commons Attribution 3.0 – unverändert. Quelle und Updates: <a href="https://tanzil.net" target="_blank" rel="noopener noreferrer">https://tanzil.net</a> · <a href="lizenz-tanzil.txt" target="_blank" rel="noopener">vollständiger Lizenzhinweis</a></p>
+      <p class="lizenz">Juzʾ, Ḥizb, Seiten, Sajda und arabische Surennamen: Tanzil Quran Metadata 1.0, (C) 2008-2009 Tanzil.info, Creative Commons Attribution.</p>
+      <p class="lizenz">Mushaf-Schrift: Amiri Quran 1.003, Copyright 2010-2022 The Amiri Quran Project Authors, SIL Open Font License 1.1 – <a href="schrift/OFL.txt" target="_blank" rel="noopener">Lizenztext</a>.</p>
       <p class="lizenz">Englische Übersetzung: M. M. Pickthall, The Meaning of the Glorious Koran (1930) – gemeinfrei.</p>
       <p class="lizenz">Deutsche Übersetzung, Notizen und Themen: eigene Texte dieser App. Zitate aus Fachliteratur sind kurz gehalten; Quellen werden verlinkt statt kopiert.</p>
       <p class="such-info">Fassung ${esc(IDX.fassung)} · Datenstand ${esc(IDX.stand)} · ${IDX.zahlen.notizen} Notizen in ${IDX.zahlen.suren} Suren</p>
@@ -1128,9 +1320,23 @@
       geh(ziel);
     } else if (act === 'vers') {
       const a = +el.closest('.v').dataset.a;
-      const ok = await kopiere(`Koran ${SD.nr}:${a} (eigene Übersetzung): ${SD.v[a - 1][1]}\n${APP_URL}#/s/${SD.nr}/${a}`);
-      toast(ok ? `Vers ${SD.nr}:${a} kopiert` : 'Kopieren nicht möglich');
-    } else if (act === 'fahne') fahneUmschalten(`${SD.nr}:${el.closest('.v').dataset.a}`);
+      const link = `${APP_URL}#${SD.nr}:${a}`;     // kurzer Teilen-Link, öffnet #/s/2/255
+      const arT = einst.uth && SD.u ? SD.u.v[a - 1] : SD.v[a - 1][0];
+      const ok = await kopiere(einst.arUI ? `${arT}\n(${arName(SD.nr)} ${arabZahl(a)} – ${SD.nr}:${a})\n${link}`
+        : `Koran ${SD.nr}:${a} (eigene Übersetzung): ${SD.v[a - 1][1]}\n${link}`);
+      toast(ok ? T(`Vers ${SD.nr}:${a} kopiert – mit Link`, `نُسخت الآية ${arabZahl(SD.nr)}:${arabZahl(a)} مع الرابط`) : T('Kopieren nicht möglich', 'تعذّر النسخ'));
+    } else if (act === 'sprache') {
+      einst.arUI = !einst.arUI;
+      // Wer zum ersten Mal auf Arabisch umstellt, bekommt gleich die Mushaf-Schrift (später frei umschaltbar)
+      if (einst.arUI && !einst.uthGesetzt) einst.uth = true;
+      einst.uthGesetzt = true;
+      Sp.set('einst', einst);
+      await spracheWechsel();
+      toast(T('Bedienung auf Deutsch', 'الواجهة الآن بالعربية – الترجمة والتعليقات بالألمانية'));
+    } else if (act === 'sprungblatt') sprungBlatt();
+    else if (act === 'sprung-tipp') { const ein = $('#sprung-ein'); if (ein) { ein.value = el.dataset.q; ein.dispatchEvent(new Event('input')); $('#sprung-form').requestSubmit ? $('#sprung-form').requestSubmit() : $('#sprung-form').dispatchEvent(new Event('submit', { cancelable: true })); } }
+    else if (act === 'reiter') reiterZeigen(el.dataset.r);
+    else if (act === 'fahne') fahneUmschalten(`${SD.nr}:${el.closest('.v').dataset.a}`);
     else if (act === 'fahne-blatt') { fahneUmschalten(el.dataset.ref); el.lastChild.textContent = FAHNEN[el.dataset.ref] ? 'Fähnchen entfernen' : 'Fähnchen setzen'; }
     else if (act === 'fahne-weg') { delete FAHNEN[el.dataset.ref]; Sp.set('fahnen', FAHNEN); zeigeFahnen(); toast('Fähnchen entfernt'); }
     else if (act === 'fsort') { Sp.set('fahnen-sort', el.dataset.s); zeigeFahnen(); }
@@ -1154,7 +1360,15 @@
     else if (act === 'fstatus') { filterStatus = el.dataset.s; const y = window.scrollY; await zeigeFilter(token, ansicht.k); window.scrollTo(0, Math.min(y, 120)); }
     else if (act === 'tfilter') { thesenFilter = el.dataset.s; const y = window.scrollY; await zeigeThesen(token); window.scrollTo(0, y); }
     else if (act === 'sprung') sprungZu(el.dataset.id);
-    else if (act === 'tipp') { const ein = $('#such-ein'); ein.value = el.dataset.q; suchMehr = 100; const r = direktRef(el.dataset.q); if (r) geh(r.hash); else sucheAusfuehren(el.dataset.q); }
+    else if (act === 'tipp') {
+      const ein = $('#such-ein'); const q = el.dataset.q; ein.value = q; suchMehr = 100;
+      const r = direktRef(q);
+      if (r) geh(r.hash);
+      else if (ORT_RX.test(q) && /[؀-ۿ]/.test(q)) {
+        try { await ortBereit(); const z = deuteZiel(q); if (z.hash) { geh(z.hash); return; } } catch (f) { /* normale Suche */ }
+        sucheAusfuehren(q);
+      } else sucheAusfuehren(q);
+    }
     else if (act === 'mehr') { suchMehr += 100; const y = window.scrollY; await sucheAusfuehren(suchText); window.scrollTo(0, y); }
     else if (act === 'neu') { cache.clear(); route(); }
   });
@@ -1168,6 +1382,7 @@
   });
 
   // ------------------------------------------------------------ Start
+  if (einst.arUI) uiSprache();
   window.addEventListener('hashchange', route);
   route();
 

@@ -30,8 +30,7 @@
   };
   // uth = Mushaf-Schrift (Rasm ʿUthmānī), arUI = Bedienung auf Arabisch (RTL), mk = Juzʾ-/Ḥizb-/Seitenmarken im Text.
   // Standard wie bisher: einfache Schrift, deutsche Bedienung.
-  const gespeichert = Sp.get('einst', {}) || {};
-  const einst = Object.assign({ ar: true, en: false, no: true, gr: 1, uth: false, arUI: false, mk: true }, gespeichert);
+  const einst = Object.assign({ ar: true, en: false, no: true, gr: 1, uth: false, arUI: false, mk: true }, Sp.get('einst', {}) || {});
   let FAHNEN = Sp.get('fahnen', {});
   if (!FAHNEN || typeof FAHNEN !== 'object') FAHNEN = {};
   document.documentElement.style.setProperty('--gr', einst.gr);
@@ -871,6 +870,7 @@
     const k = e.target.dataset && e.target.dataset.einst;
     if (!k) return;
     einst[k] = e.target.checked;
+    if (k === 'uth') einst.uthGesetzt = true;
     Sp.set('einst', einst);
     if (k === 'arUI') { spracheWechsel(); return; }
     const mk = $('[data-zeile="mk"]', blattInhalt);
@@ -960,7 +960,7 @@
 
   // ------------------------------------------------------------ Themen
   async function zeigeThemen(t) {
-    kopfSetzen('Themen', 'themen', true);
+    kopfSetzen(T('Themen', 'المواضيع'), 'themen', true);
     ansicht = { typ: 'themen' };
     ladeAnzeige();
     const liste = await lade('themen.json');
@@ -1030,7 +1030,7 @@
   // ------------------------------------------------------------ Filter / Kategorien
   let filterStatus = '';
   async function zeigeFilter(t, k) {
-    kopfSetzen(k && KAT[k] ? KAT[k].n : 'Filter', 'filter', true);
+    kopfSetzen(k && KAT[k] ? KAT[k].n : T('Filter', 'التصفية'), 'filter', true);
     ansicht = { typ: 'filter', k };
     if (!k || !KAT[k]) {
       seite(`<div class="seiten-kopf"><h2>Quer durch den Koran</h2><p>Alle Stellen einer Kategorie auf einen Blick – etwa alle Widersprüche, alle Gewaltstellen mit Kontext oder alle Wissenschaftsaussagen.</p></div>
@@ -1072,7 +1072,7 @@
   // ------------------------------------------------------------ Thesen
   let thesenFilter = '';
   async function zeigeThesen(t) {
-    kopfSetzen('Fragen und Thesen', 'themen', true);
+    kopfSetzen(T('Fragen und Thesen', 'الأسئلة والفرضيات'), 'themen', true);
     ansicht = { typ: 'thesen' };
     ladeAnzeige();
     const d = await lade('thesen.json');
@@ -1128,27 +1128,33 @@
     return SUCHE;
   }
   async function zeigeSuche(t, q) {
-    kopfSetzen('Suche', 'suche', true);
+    kopfSetzen(T('Suche', 'انتقال وبحث'), 'suche', true);
     ansicht = { typ: 'suche' };
     if (q) suchText = q;
     seite(`
-      <form class="suchleiste" id="suchform" role="search"><div class="feld-such">
+      <form class="suchleiste" id="suchform" role="search"${RTL()}><div class="feld-such">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-        <input id="such-ein" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Wort, Sure oder 4:34" value="${esc(suchText)}" aria-label="Suchbegriff">
+        <input id="such-ein" type="search" dir="auto" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${T('Wort, Sure oder 4:34', '٢:٢٥٥ · البقرة ٢٥٥ · جزء عم · صفحة ٤٢')}" value="${esc(suchText)}" aria-label="${T('Suchbegriff', 'الموضع أو كلمة البحث')}">
       </div></form>
       <div id="such-erg"></div>`);
     const ein = $('#such-ein');
     let st = 0;
     ein.addEventListener('input', () => { clearTimeout(st); suchMehr = 100; st = setTimeout(() => sucheAusfuehren(ein.value), 180); });
-    $('#suchform').addEventListener('submit', (e) => {
+    $('#suchform').addEventListener('submit', async (e) => {
       e.preventDefault();
-      const r = direktRef(ein.value);
-      if (r) { ein.blur(); geh(r.hash); } else sucheAusfuehren(ein.value);
+      const q = ein.value;
+      const r = direktRef(q);
+      if (r) { ein.blur(); geh(r.hash); return; }
+      if (ORT_RX.test(q)) {     // „٢:٢٥٥“, „البقرة ٢٥٥“, „جزء عم“, „صفحة ٤٢“, „Juz 30“ …
+        try { await ortBereit(); const z = deuteZiel(q); if (z.hash) { ein.blur(); geh(z.hash); return; } } catch (f) { /* dann normale Suche */ }
+      }
+      sucheAusfuehren(q);
     });
     if (!suchText) setTimeout(() => ein.focus(), 60);
     const merk = istZurueck ? scrollMerk.get(location.hash) : 0;
     sucheAusfuehren(suchText).then(() => { if (merk && t === token) window.scrollTo(0, merk); });
-    ladeSuche().catch(() => {});      // Index schon holen, während getippt wird
+    if (einst.arUI) ortBereit().catch(() => {});   // arabische Leser springen meist: nur die kleine Orientierung vorab
+    else ladeSuche().catch(() => {});      // Index schon holen, während getippt wird
   }
   function direktRef(q) {
     let m = /^\s*(?:sure\s*|q\s*)?(\d{1,3})\s*[:.,/ ]\s*(\d{1,3})\s*$/i.exec(q);
@@ -1161,23 +1167,44 @@
     suchText = q;
     const box = $('#such-erg'); if (!box) return;
     const n = norm(q).trim();
-    if (!n) {
-      box.innerHTML = `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
+    if (!n && !(einst.arUI && q.trim())) {
+      box.innerHTML = einst.arUI ? `<div class="such-tipps" dir="rtl" lang="ar"><p class="such-info">جرّب مثلًا:</p><div class="chips">
+        ${['٢:٢٥٥', 'البقرة ٢٥٥', 'سورة يس', 'الكهف ١٠', 'جزء عم', 'جزء تبارك', 'حزب ٣٠', 'صفحة ٤٢'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+        <p class="such-info">للانتقال: رقم السورة والآية، أو اسم السورة، أو الجزء أو الحزب أو الربع أو الصفحة (مصحف المدينة). الأرقام العربية والغربية كلاهما مقبول.</p>
+        <p class="such-info">البحث بالكلمات يعمل حاليًا في الترجمة الألمانية والتعليقات فقط، وليس في النص العربي.</p></div>`
+        : `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
         ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
-        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin.</p></div>`;
+        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
       return;
     }
-    const dr = direktRef(q);
-    let html = '';
-    if (dr) {
-      const S = SUREN[dr.s];
-      html += `<h2 class="abschnitt-titel">Direkt</h2><ul class="eintraege"><li><a class="eintrag" href="${dr.hash}"><span class="ref">${dr.a ? dr.s + ':' + dr.a : dr.s}</span><span class="mitte"><b>${esc(dr.label)}</b><small>${esc(S.de)} · ${esc(S.name)}</small></span></a></li></ul>`;
+    let dr = direktRef(q);
+    if (dr) dr.titel = T(dr.label, dr.a ? `${arName(dr.s)} ${arabZahl(dr.a)}` : `سورة ${arName(dr.s)}`);
+    if (!dr && ORT_RX.test(q)) {     // Ort im Mushaf: arabische Eingaben, Juzʾ, Ḥizb, Seite, „Baqara 255“
+      try {
+        await ortBereit();
+        if (suchText !== q) return;
+        const z = deuteZiel(q);
+        if (z.hash) dr = { hash: z.hash, s: z.s, a: z.a, titel: z.titel, unter: z.unter };
+        else if (z.fehler && einst.arUI) dr = { fehler: z.fehler };
+      } catch (e) { /* offline: normale Suche */ }
     }
+    let html = '';
+    if (dr && dr.fehler) html += `<div class="hinweis klein" dir="rtl" lang="ar">${esc(dr.fehler)}</div>`;
+    else if (dr) {
+      const S = SUREN[dr.s];
+      html += `<h2 class="abschnitt-titel"${RTL()}>${T('Direkt', 'انتقال مباشر')}</h2><ul class="eintraege"${RTL()}><li><a class="eintrag" href="${dr.hash}"><span class="ref">${dr.a ? zl(dr.s) + ':' + zl(dr.a) : zl(dr.s)}</span><span class="mitte"><b>${esc(dr.titel)}</b><small>${esc(dr.unter || T(`${S.de} · ${S.name}`, `سورة ${arName(dr.s)} · ${S.de}`))}</small></span></a></li></ul>`;
+    }
+    if (!n) { box.innerHTML = html; return; }
     const terme = n.split(' ').filter(Boolean);
     const rx = markRegex(terme);
     const sTreffer = IDX.suren.filter((s) => { const h = norm(s.de + ' ' + s.name + ' sure ' + s.nr); return terme.every((w) => h.includes(w)); }).slice(0, 12);
     if (sTreffer.length && !dr) html += `<h2 class="abschnitt-titel">Suren</h2><ul class="eintraege">${sTreffer.map((s) => `<li><a class="eintrag" href="#/s/${s.nr}"><span class="ref">${s.nr}</span><span class="mitte"><b>${markiere(s.de, rx)}</b><small>${markiere(s.name, rx)} · ${s.v} Verse</small></span></a></li>`).join('')}</ul>`;
-    box.innerHTML = html + (SUCHE ? '' : '<p class="such-info">Suchindex wird geladen …</p>');
+    // Arabische Schrift: die Volltextsuche kennt nur den deutschen Text – den großen Index dafür gar nicht erst laden
+    if (/[؀-ۿ]/.test(q) && !/[a-zäöüß]/i.test(q)) {
+      box.innerHTML = html + (dr ? '' : `<div class="leer" dir="rtl" lang="ar"><p><b>لم يُعثر على موضع.</b><br>مثال: ٢:٢٥٥ أو البقرة ٢٥٥ أو جزء عم أو صفحة ٤٢. البحث بالكلمات يعمل حاليًا في النص الألماني فقط.</p></div>`);
+      return;
+    }
+    box.innerHTML = html + (SUCHE ? '' : `<p class="such-info">${T('Suchindex wird geladen …', 'جارٍ تحميل فهرس البحث …')}</p>`);
     if (terme.join('').length < 2) return;
     let S;
     try { S = await ladeSuche(); } catch (e) { box.insertAdjacentHTML('beforeend', '<div class="hinweis fehler">Der Suchindex ließ sich nicht laden (offline?).</div>'); return; }
@@ -1199,12 +1226,24 @@
   // ------------------------------------------------------------ Über
   function zeigeUeber() {
     ansicht = { typ: 'ueber' };
-    kopfSetzen('Über diese App', '', true);
+    kopfSetzen(T('Über diese App', 'عن التطبيق'), '', true);
+    const arBox = einst.arUI ? `<section class="ar-box" dir="rtl" lang="ar">
+        <h3>للقارئ العربي</h3>
+        <ul>
+          <li><b>النص:</b> رواية حفص عن عاصم، من مشروع تنزيل دون أي تغيير. يمكن اختيار الرسم العثماني (خط المصحف) أو الرسم الإملائي من إعدادات العرض. الرسم العثماني هنا ما زال بدون علامات الوقف.</li>
+          <li><b>ترقيم الآيات:</b> العدّ الكوفي كما في مصحف القاهرة ١٩٢٤ ومصحف المدينة (٦٢٣٦ آية)، وهو المعتمد في مصر.</li>
+          <li><b>الأجزاء والأحزاب والأرباع:</b> حسب بيانات تنزيل كما في مصحف المدينة. نظنّها مطابقة للمصاحف المصرية عادةً، لكننا لم نتحقق من ذلك موضعًا موضعًا.</li>
+          <li><b>الصفحات:</b> حسب مصحف المدينة (٦٠٤ صفحات). الطبعات المصرية مثل مصحف الشمرلي مرقّمة بشكل مختلف، ولا يوجد جدول مفتوح لها، لذلك لا نعرض أرقامها.</li>
+          <li><b>مكية أم مدنية:</b> يتبع التطبيق آراء الباحثين. حيث يختلف معها مصحف المدينة (سورة الرحمن: مدنية في المصحف، ومكية عند كثير من الباحثين) نكتب «مختلف فيها».</li>
+          <li><b>اللغة:</b> الترجمة والتعليقات والمواضيع باللغة الألمانية فقط. التعليقات نقدية: تعرض التناقضات والسياق التاريخي والآراء المخالفة. النقد موجّه إلى النصوص والأفكار، لا إلى المسلمين كأشخاص.</li>
+          <li><b>المصادر:</b> نص تنزيل (رخصة المشاع الإبداعي CC BY 3.0، دون تغيير) وخط «أميري قرآن» (رخصة الخطوط المفتوحة OFL).</li>
+        </ul></section>` : '';
     seite(`<div class="text-seite">
+      ${arBox}
       <div class="seiten-kopf"><h2>Über diese App</h2><p>${esc(IDX.einleitung)}</p></div>
       <h3>Methode</h3>
       <ul>
-        <li><b>Arabischer Text:</b> unverändert aus dem Tanzil-Projekt (kufische Zählung, 6236 Verse).</li>
+        <li><b>Arabischer Text:</b> unverändert aus dem Tanzil-Projekt (kufische Zählung, 6236 Verse) – wahlweise in einfacher Schrift oder in Mushaf-Schrift (Rasm ʿUthmānī).</li>
         <li><b>Deutsche Übersetzung:</b> eine eigene, wortnahe Übertragung aus dem Arabischen, KI-gestützt erarbeitet und gegen gängige Übersetzungen gegengeprüft. Sie ist <b>keine autorisierte</b> oder religiös anerkannte Übersetzung. Eckige Klammern [ ] sind Ergänzungen, runde Klammern nennen arabische Schlüsselwörter oder Deutungsvarianten.</li>
         <li><b>Englisch:</b> Marmaduke Pickthall, „The Meaning of the Glorious Koran“ (1930), gemeinfrei – zum Vergleich.</li>
         <li><b>Notizen und Themen:</b> kritisch und ehrlich. Sie benennen Widersprüche, die Wirkung der Sprache, Wissenschaftsaussagen, Geschichte und Kontext, Parallelen in Bibel, Talmud und vorislamischen Quellen und das, was Hadith und Sira erzählen. Wo Gelehrte oder Gläubige eine Stelle anders lesen, steht die Gegenposition dabei.</li>
@@ -1220,11 +1259,24 @@
         <li>Texte, Übersetzung und Notizen wurden mit KI-Unterstützung erarbeitet und geprüft. Fehler sind trotzdem möglich – darum sind die Quellen verlinkt. Im Zweifel gilt das arabische Original.</li>
         <li>Offline verfügbar ist, was du schon einmal geöffnet hast. Noch nicht geöffnete Suren brauchen eine Verbindung. Nach einer neuen Fassung lädt die App nur die geänderten Teile neu.</li>
         <li>Fähnchen, Leseposition und Einstellungen liegen nur in diesem Browser auf diesem Gerät. Es gibt kein Konto und keine Synchronisierung; im privaten Modus oder nach dem Löschen der Website-Daten sind sie weg.</li>
-        <li>Die arabische Schrift kommt von deinem Gerät und sieht je nach System etwas anders aus.</li>
+        <li>In der einfachen Ansicht kommt die arabische Schrift von deinem Gerät und sieht je nach System etwas anders aus. Die Mushaf-Schrift bringt die App selbst mit (einmalig 46 KB, erst wenn du sie einschaltest).</li>
         <li>Keine Werbung, keine Zählpixel, keine Anmeldung.</li>
+      </ul>
+      <h3 id="arabisch">Arabischer Text und Orientierung</h3>
+      <ul>
+        <li><b>Zwei Schalter</b> (Ansicht einstellen): „Mushaf-Schrift“ zeigt den Text wie im gedruckten Koran mit Versende-Zeichen ۝ und arabischen Ziffern; „العربية“ (oben im Kopf) stellt die Bedienung auf Arabisch von rechts nach links um. Übersetzung, Notizen und Themen bleiben deutsch.</li>
+        <li><b>Zählung:</b> kufisch, Lesart Ḥafṣ ʿan ʿĀṣim, 6236 Verse – wie die Kairoer Ausgabe von 1924 und der Medina-Mushaf. Das ist der ägyptische Standard. Ältere europäische Ausgaben nach Flügel (1834) zählen anders.</li>
+        <li><b>Juzʾ (1–30), Ḥizb (1–60) und Viertel (Rubʿ):</b> Grenzen nach den Tanzil-Daten wie im Medina-Mushaf. In ägyptischen Drucken sind sie in der Regel gleich – einzeln geprüft ist das nicht.</li>
+        <li><b>Seiten:</b> nur nach dem Medina-Mushaf (604 Seiten). Ägyptische Drucke wie der verbreitete Šamarlī-Druck sind anders umbrochen; dafür gibt es keine freie Zuordnung, darum zeigt die App keine ägyptischen Seitenzahlen.</li>
+        <li><b>Springen:</b> Suche und Sprungfeld verstehen „2:255“, „٢:٢٥٥“, „البقرة ٢٥٥“, „جزء عم“, „Juzʾ 30“, „صفحة ٤٢“ und „Seite 42“. Kurzer Link zum Teilen: <a href="#2:255">…/koran/#2:255</a>.</li>
+        <li><b>Mekka oder Medina:</b> Die App folgt der Forschung. Wo der Medina-Mushaf anders einordnet (Sure 55: dort medinensisch, in der Forschung meist mekkanisch), steht „umstritten“.</li>
+        <li><b>Noch offen:</b> Die Mushaf-Schrift hat noch keine Pausenzeichen (ۚ ۖ ۗ …); nur die Tanzil-Fassung ohne sie ließ sich unverändert übernehmen.</li>
       </ul>
       <h3>Quellen und Lizenzen</h3>
       <p class="lizenz">Arabischer Text: Tanzil Quran Text, Copyright (C) 2007-2021 Tanzil Project, CC BY 3.0, <a href="https://tanzil.net" target="_blank" rel="noopener noreferrer">https://tanzil.net</a> – unverändert.</p>
+      <p class="lizenz">Arabischer Text in Mushaf-Schrift: Tanzil Quran Text (Uthmani, Version 1.1), Copyright (C) 2007-2026 Tanzil Project, Lizenz Creative Commons Attribution 3.0 – unverändert. Quelle und Updates: <a href="https://tanzil.net" target="_blank" rel="noopener noreferrer">https://tanzil.net</a> · <a href="lizenz-tanzil.txt" target="_blank" rel="noopener">vollständiger Lizenzhinweis</a></p>
+      <p class="lizenz">Juzʾ, Ḥizb, Seiten, Sajda und arabische Surennamen: Tanzil Quran Metadata 1.0, (C) 2008-2009 Tanzil.info, Creative Commons Attribution.</p>
+      <p class="lizenz">Mushaf-Schrift: Amiri Quran 1.003, Copyright 2010-2022 The Amiri Quran Project Authors, SIL Open Font License 1.1 – <a href="schrift/OFL.txt" target="_blank" rel="noopener">Lizenztext</a>.</p>
       <p class="lizenz">Englische Übersetzung: M. M. Pickthall, The Meaning of the Glorious Koran (1930) – gemeinfrei.</p>
       <p class="lizenz">Deutsche Übersetzung, Notizen und Themen: eigene Texte dieser App. Zitate aus Fachliteratur sind kurz gehalten; Quellen werden verlinkt statt kopiert.</p>
       <p class="such-info">Fassung ${esc(IDX.fassung)} · Datenstand ${esc(IDX.stand)} · ${IDX.zahlen.notizen} Notizen in ${IDX.zahlen.suren} Suren</p>
@@ -1268,9 +1320,23 @@
       geh(ziel);
     } else if (act === 'vers') {
       const a = +el.closest('.v').dataset.a;
-      const ok = await kopiere(`Koran ${SD.nr}:${a} (eigene Übersetzung): ${SD.v[a - 1][1]}\n${APP_URL}#/s/${SD.nr}/${a}`);
-      toast(ok ? `Vers ${SD.nr}:${a} kopiert` : 'Kopieren nicht möglich');
-    } else if (act === 'fahne') fahneUmschalten(`${SD.nr}:${el.closest('.v').dataset.a}`);
+      const link = `${APP_URL}#${SD.nr}:${a}`;     // kurzer Teilen-Link, öffnet #/s/2/255
+      const arT = einst.uth && SD.u ? SD.u.v[a - 1] : SD.v[a - 1][0];
+      const ok = await kopiere(einst.arUI ? `${arT}\n(${arName(SD.nr)} ${arabZahl(a)} – ${SD.nr}:${a})\n${link}`
+        : `Koran ${SD.nr}:${a} (eigene Übersetzung): ${SD.v[a - 1][1]}\n${link}`);
+      toast(ok ? T(`Vers ${SD.nr}:${a} kopiert – mit Link`, `نُسخت الآية ${arabZahl(SD.nr)}:${arabZahl(a)} مع الرابط`) : T('Kopieren nicht möglich', 'تعذّر النسخ'));
+    } else if (act === 'sprache') {
+      einst.arUI = !einst.arUI;
+      // Wer zum ersten Mal auf Arabisch umstellt, bekommt gleich die Mushaf-Schrift (später frei umschaltbar)
+      if (einst.arUI && !einst.uthGesetzt) einst.uth = true;
+      einst.uthGesetzt = true;
+      Sp.set('einst', einst);
+      await spracheWechsel();
+      toast(T('Bedienung auf Deutsch', 'الواجهة الآن بالعربية – الترجمة والتعليقات بالألمانية'));
+    } else if (act === 'sprungblatt') sprungBlatt();
+    else if (act === 'sprung-tipp') { const ein = $('#sprung-ein'); if (ein) { ein.value = el.dataset.q; ein.dispatchEvent(new Event('input')); $('#sprung-form').requestSubmit ? $('#sprung-form').requestSubmit() : $('#sprung-form').dispatchEvent(new Event('submit', { cancelable: true })); } }
+    else if (act === 'reiter') reiterZeigen(el.dataset.r);
+    else if (act === 'fahne') fahneUmschalten(`${SD.nr}:${el.closest('.v').dataset.a}`);
     else if (act === 'fahne-blatt') { fahneUmschalten(el.dataset.ref); el.lastChild.textContent = FAHNEN[el.dataset.ref] ? 'Fähnchen entfernen' : 'Fähnchen setzen'; }
     else if (act === 'fahne-weg') { delete FAHNEN[el.dataset.ref]; Sp.set('fahnen', FAHNEN); zeigeFahnen(); toast('Fähnchen entfernt'); }
     else if (act === 'fsort') { Sp.set('fahnen-sort', el.dataset.s); zeigeFahnen(); }
@@ -1294,7 +1360,15 @@
     else if (act === 'fstatus') { filterStatus = el.dataset.s; const y = window.scrollY; await zeigeFilter(token, ansicht.k); window.scrollTo(0, Math.min(y, 120)); }
     else if (act === 'tfilter') { thesenFilter = el.dataset.s; const y = window.scrollY; await zeigeThesen(token); window.scrollTo(0, y); }
     else if (act === 'sprung') sprungZu(el.dataset.id);
-    else if (act === 'tipp') { const ein = $('#such-ein'); ein.value = el.dataset.q; suchMehr = 100; const r = direktRef(el.dataset.q); if (r) geh(r.hash); else sucheAusfuehren(el.dataset.q); }
+    else if (act === 'tipp') {
+      const ein = $('#such-ein'); const q = el.dataset.q; ein.value = q; suchMehr = 100;
+      const r = direktRef(q);
+      if (r) geh(r.hash);
+      else if (ORT_RX.test(q) && /[؀-ۿ]/.test(q)) {
+        try { await ortBereit(); const z = deuteZiel(q); if (z.hash) { geh(z.hash); return; } } catch (f) { /* normale Suche */ }
+        sucheAusfuehren(q);
+      } else sucheAusfuehren(q);
+    }
     else if (act === 'mehr') { suchMehr += 100; const y = window.scrollY; await sucheAusfuehren(suchText); window.scrollTo(0, y); }
     else if (act === 'neu') { cache.clear(); route(); }
   });
@@ -1308,6 +1382,7 @@
   });
 
   // ------------------------------------------------------------ Start
+  if (einst.arUI) uiSprache();
   window.addEventListener('hashchange', route);
   route();
 

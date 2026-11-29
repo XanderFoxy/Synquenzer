@@ -18,3 +18,4 @@ Stand: Start (2026-11-29)
 - en-WP Tele 5: BBB ~9 bis 18/19 Uhr am Ende; Crew machte danach "Vampy" (RTL II)
 - Nächster: weitere Serien, Raccoons en, Sendezeiten, Logo/Farben, Videos
 - 03:10 Notizen erweitert (WebSearch-Belege). Nächster: Vampy, Kabel1-Ära, Videos, Logo/Farben
+- 03:20 Notizen: Kabel-Ära, Vampy, Videos, Volldampf voraus. Nächster: Commons-Bilder, Kabel1-Serien, JSON schreiben

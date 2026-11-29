@@ -1,0 +1,122 @@
+
+/* ---------- Arabische Leser (1.2): Mushaf-Schrift, Bedienung von rechts nach links, Juzʾ/Ḥizb/Seite ---------- */
+/* Die Schrift wird nur geladen, wenn Mushaf-Text wirklich auf dem Bildschirm steht (unicode-range + Schriftname). */
+@font-face {
+  font-family: "Amiri Quran"; src: url(schrift/amiri-quran-arabic.woff2) format("woff2"); font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC, U+200C-200F, U+25CC;
+}
+:root { --mushaf: "Amiri Quran", var(--arab); }
+.ar.uth { font-family: var(--mushaf); font-size: calc(28px * var(--gr)); line-height: 2.2; word-spacing: 0; margin: 4px 0 8px; }
+.ar.uth .nw { white-space: nowrap; }
+.aend-uth { color: var(--gold); font-family: "Amiri Quran", var(--arab); }
+.sajda-z { color: var(--gold); font-family: "Amiri Quran", var(--arab); }
+.basmala .ar.uth { font-size: calc(28px * var(--gr)); line-height: 2; }
+
+/* Sprach-Pille im Kopf (Tippfläche 44 px, sichtbar kleiner) */
+.kopf-sprache { flex: none; height: 44px; min-width: 44px; padding: 0 4px; border: 0; background: none; display: grid; place-items: center; }
+.kopf-sprache span {
+  display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 999px; white-space: nowrap;
+  border: 1.5px solid color-mix(in srgb, var(--akz) 45%, var(--line2)); color: var(--akz); background: var(--bg2);
+  font: 700 14px/1 var(--sans); letter-spacing: .1px; transition: transform .12s;
+}
+.kopf-sprache span[lang="ar"] { font-size: 15.5px; font-family: var(--arab); padding-top: 2px; }
+.kopf-sprache:active span { transform: scale(.95); }
+.kopf-sprache[aria-pressed="true"] span { background: var(--akz-weich); }
+@media (max-width: 360px) { .kopf-sprache span { padding: 0 8px; } .marke-text small { display: none; } }
+
+/* Kopftitel mit Ortszeile (Sure im Mushaf-/Arabisch-Modus) */
+.kopf-ort-knopf {
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; width: 100%; min-height: 44px;
+  border: 0; background: none; padding: 0 4px; margin: 0; color: inherit; font: inherit; text-align: start; border-radius: 10px; min-width: 0;
+}
+.kopf-ort-knopf:active { background: var(--bg3); }
+.kopf-ort-knopf .kt { font: 700 17px/1.2 var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.kopf-ort-knopf small { font: 650 11.5px/1.35 var(--sans); color: var(--akz); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.kopf-ort-knopf small:empty { display: none; }
+html[data-ui="ar"] .kopf-ort-knopf .kt, html[data-ui="ar"] .kopf-titel { font-family: var(--arab); font-size: 19px; }
+html[data-ui="ar"] .kopf-ort-knopf small { font-size: 12.5px; }
+
+/* Bedienung von rechts nach links */
+.kopf[dir="rtl"] #zurueck svg, .rueck[dir="rtl"] svg { transform: scaleX(-1); }
+.kopf[dir="rtl"] .marke-text small { font-size: 12.5px; letter-spacing: 0; }
+html[data-ui="ar"] .leiste a { font-size: 13px; letter-spacing: 0; }
+html[data-ui="ar"] .held h2 { font-family: var(--arab); font-size: 27px; line-height: 1.45; }
+html[data-ui="ar"] .held p { font-size: 15.5px; line-height: 1.7; }
+html[data-ui="ar"] .zahlen span { font-size: 13px; }
+html[data-ui="ar"] .seiten-kopf h2 { font-family: var(--arab); }
+.held[dir="rtl"]::after { right: auto; left: -40px; }
+.sure-zeile[dir="rtl"] .sure-name b { font: 700 19px/1.4 var(--arab); }
+.sure-zeile[dir="rtl"] .sure-name small { font-size: 13px; }
+.sure-de { font-size: 12.5px; color: var(--ink3); white-space: nowrap; max-width: 34vw; overflow: hidden; text-overflow: ellipsis; }
+.sure-zeile[dir="rtl"] .nr { font-size: 17px; }
+.sure-kopf[dir="rtl"] .sub { font-size: 15px; }
+.vk[dir="rtl"] .vn { font-size: 14.5px; }
+.ort-strittig { background: var(--warn-w); color: var(--warn); border-color: transparent; }
+.nur-de { margin: 10px 0 4px; padding: 10px 14px; border-radius: 12px; background: var(--akz-weich); color: var(--akz2); font-size: 14.5px; font-weight: 600; }
+.einleitung .nur-de { margin: 10px 12px 2px; }
+.hinweis.klein { font-size: 13.5px; line-height: 1.6; padding: 10px 14px; margin-top: 12px; }
+
+/* Randmarken im Text: Seitenwechsel (Medina), Juzʾ, Ḥizb/Viertel, Sajda */
+.rand { margin: -4px 0 6px; }
+.seitenlinie { display: flex; align-items: center; gap: 10px; color: var(--ink3); font: 650 12px/1 var(--sans); margin: -2px 0 8px; }
+.seitenlinie::before, .seitenlinie::after { content: ""; flex: 1; height: 1px; background: var(--line2); }
+.rmarken { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.rm { display: inline-flex; align-items: center; gap: 6px; font: 700 12.5px/1 var(--sans); color: var(--gold); background: var(--gold-weich); border-radius: 999px; padding: 6px 11px; }
+.rm svg, .viertel-liste .q svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; flex: none; }
+.rm svg circle, .viertel-liste .q svg circle { fill: currentColor; stroke: none; }
+.rm-juz { color: var(--akz); background: var(--akz-weich); }
+.rm-sajda { color: var(--deu); background: var(--deu-w); }
+.rand[dir="rtl"] .rm, .rand[dir="rtl"] .seitenlinie { font-size: 13px; }
+
+/* Reiter auf der Startseite */
+.reiter { display: flex; gap: 4px; padding: 4px; margin: 16px 0 2px; background: var(--bg3); border-radius: 14px; }
+.reiter button { flex: 1; min-width: 0; min-height: 44px; border: 0; background: none; border-radius: 11px; font-weight: 700; font-size: 14.5px; color: var(--ink2); padding: 0 4px; transition: transform .12s; }
+.reiter button.an { background: var(--bg2); color: var(--akz); box-shadow: var(--schatten); }
+.reiter button:active { transform: scale(.97); }
+.reiter[dir="rtl"] button { font-size: 15.5px; }
+.ort-liste { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+@media (min-width: 700px) { .ort-liste { grid-template-columns: 1fr 1fr; } }
+.ort-karte {
+  display: grid; grid-template-columns: 46px 1fr; gap: 0 12px; align-items: center; padding: 8px 12px 9px; min-height: 64px;
+  background: var(--bg2); border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; color: var(--ink); transition: transform .12s;
+}
+.ort-karte:active { transform: scale(.985); }
+.ort-karte .nr, details.hizb .nr { background: var(--gold-weich); color: var(--gold); }
+.anfang { font: 22px/1.75 var(--mushaf); color: var(--ink); display: block; text-align: right; direction: rtl; }
+.ort-karte small, details.hizb summary small, .viertel-liste small { color: var(--ink3); font-size: 12.5px; display: block; }
+.ort-liste[dir="rtl"] small, .hizb-liste[dir="rtl"] small { font-size: 13px; }
+.hizb-liste { display: grid; gap: 8px; margin-top: 8px; }
+@media (min-width: 700px) { .hizb-liste { grid-template-columns: 1fr 1fr; align-items: start; } }
+details.hizb { background: var(--bg2); border: 1px solid var(--line); border-radius: var(--r); }
+details.hizb summary { list-style: none; display: grid; grid-template-columns: 46px 1fr 12px; gap: 0 12px; align-items: center; padding: 10px 12px; min-height: 64px; cursor: pointer; }
+details.hizb summary::-webkit-details-marker { display: none; }
+details.hizb summary::after { content: ""; width: 9px; height: 9px; border-right: 2px solid var(--ink3); border-bottom: 2px solid var(--ink3); transform: rotate(45deg); transition: transform .2s; }
+details.hizb[open] summary::after { transform: rotate(-135deg); }
+details.hizb summary b { font-weight: 700; font-size: 16px; }
+.hizb-liste[dir="rtl"] summary b { font: 700 18px/1.4 var(--arab); }
+.viertel-liste { list-style: none; margin: 0; padding: 0 10px 10px; display: flex; flex-direction: column; gap: 6px; }
+.viertel-liste a { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 6px 10px; border-radius: 12px; background: var(--bg); text-decoration: none; color: var(--ink); }
+.viertel-liste .q { flex: none; display: inline-flex; align-items: center; gap: 5px; min-width: 64px; font: 700 12.5px/1.2 var(--sans); color: var(--gold); }
+.viertel-liste .mitte { flex: 1; min-width: 0; }
+.viertel-liste .anfang { font-size: 19px; line-height: 1.6; }
+.seite-sprung, .sprung-form { display: flex; align-items: center; gap: 8px; margin: 14px 0 6px; }
+.seite-sprung label { font-weight: 700; color: var(--ink2); }
+.seite-sprung input, .sprung-form input {
+  flex: 1; min-width: 0; height: 50px; border: 1.5px solid var(--akz); border-radius: 14px; background: var(--bg2); padding: 0 14px;
+  font-size: 18px; outline: none; box-shadow: var(--schatten);
+}
+.sprung-form { margin-top: 4px; }
+.sprung-form input { background: var(--bg); }
+.seite-sprung .knopf, .sprung-form .knopf { min-height: 50px; }
+.sprung-vorschau { min-height: 24px; margin: 6px 2px 12px; font-weight: 700; color: var(--akz); font-size: 15.5px; }
+.sprung-vorschau small { display: block; font-weight: 600; color: var(--ink3); font-size: 13px; margin-top: 2px; }
+.sprung-vorschau.fehler { color: var(--bad); }
+.sprung-hinweise p { font-size: 13.5px; line-height: 1.6; color: var(--ink3); margin: 10px 2px 0; }
+.seiten-chips { margin-top: 6px; }
+.seiten-chips .chip { min-height: 44px; gap: 6px; }
+.seiten-chips .chip small { color: var(--ink3); font-weight: 600; font-size: 11.5px; }
+
+/* Über: Kasten für arabische Leser */
+.ar-box { background: var(--bg2); border: 1px solid var(--line); border-inline-start: 4px solid var(--akz); border-radius: var(--r); padding: 4px 16px 6px; margin-top: 12px; }
+.ar-box h3 { font-family: var(--arab) !important; }
+.ar-box li { font-size: 15.5px; line-height: 1.8; }

@@ -83,7 +83,7 @@ svg { display: block; }
 .marke-text small { font-size: 11.5px; color: var(--ink3); letter-spacing: .3px; }
 .kopf-titel {
   flex: 1; min-width: 0; margin: 0; font: 700 17px/1.2 var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  padding-left: 2px;
+  padding-inline-start: 2px;
 }
 .kopf.unterseite .marke { display: none; }
 .kopf:not(.unterseite) .kopf-titel { display: none; }
@@ -200,7 +200,7 @@ button.chip { min-height: 44px; }
 .suchfeld-falsch svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 .ort-filter { display: flex; gap: 8px; margin: 18px 0 10px; align-items: center; flex-wrap: wrap; }
 .ort-filter .chip i { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
-.legende { font-size: 12.5px; color: var(--ink3); margin-left: auto; }
+.legende { font-size: 12.5px; color: var(--ink3); margin-inline-start: auto; }
 .suren { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 @media (min-width: 700px) { .suren { grid-template-columns: 1fr 1fr; } }
 .sure-zeile a {
@@ -237,11 +237,11 @@ button.chip { min-height: 44px; }
 }
 /* Querformat mit wenig Höhe: Verssprung-Leiste scrollt mit weg – mehr Platz für den Text */
 @media (orientation: landscape) and (max-height: 540px) { .unterkopf { position: static; margin-top: 4px; border-bottom: 0; } }
-.vers-sprung { display: flex; align-items: center; background: var(--bg2); border: 1px solid var(--line2); border-radius: 12px; height: 44px; padding-left: 10px; flex: 0 1 140px; min-width: 0; }
+.vers-sprung { display: flex; align-items: center; background: var(--bg2); border: 1px solid var(--line2); border-radius: 12px; height: 44px; padding-inline-start: 10px; flex: 0 1 140px; min-width: 0; }
 .vers-sprung label { font-size: 12px; color: var(--ink3); font-weight: 600; white-space: nowrap; }
 .vers-sprung input { border: 0; background: none; width: 100%; min-width: 0; height: 42px; padding: 0 8px; font-size: 16px; outline: none; }
 .unterkopf .knopf { min-height: 44px; padding: 0 12px; font-size: 14px; }
-.unterkopf .rechts { margin-left: auto; display: flex; gap: 6px; }
+.unterkopf .rechts { margin-inline-start: auto; display: flex; gap: 6px; }
 .ikon-knopf { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; border: 1px solid var(--line2); background: var(--bg2); color: var(--ink2); flex: none; }
 .ikon-knopf svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .ikon-knopf svg text { fill: currentColor; stroke: none; font: 700 11px var(--sans); }
@@ -282,7 +282,7 @@ button.chip { min-height: 44px; }
 .v::after { content: ""; position: absolute; inset: 0; background: var(--gold); opacity: 0; pointer-events: none; border-radius: 8px; }
 .v.ziel::after { animation: blitz 1.8s ease-out; }
 @keyframes blitz { 0% { opacity: .22; } 100% { opacity: 0; } }
-.vk { display: flex; align-items: center; gap: 4px; margin: -8px 0 2px -8px; }
+.vk { display: flex; align-items: center; gap: 4px; margin: -8px 0 2px; margin-inline-start: -8px; }
 .vn {
   min-width: 44px; height: 36px; padding: 0 10px; border: 0; background: none; border-radius: 10px; color: var(--ink3);
   font: 700 13px/1 var(--sans); display: inline-flex; align-items: center; justify-content: flex-start; letter-spacing: .2px;
@@ -290,7 +290,7 @@ button.chip { min-height: 44px; }
 .vn:active { background: var(--bg3); }
 .vk .dots { display: inline-flex; gap: 3px; }
 .vk .dots .d { width: 7px; height: 7px; }
-.fa { margin-left: auto; width: 44px; height: 40px; border: 0; background: none; color: var(--ink3); border-radius: 10px; display: grid; place-items: center; opacity: .55; }
+.fa { margin-inline-start: auto; width: 44px; height: 40px; border: 0; background: none; color: var(--ink3); border-radius: 10px; display: grid; place-items: center; opacity: .55; }
 .fa svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .fa[aria-pressed="true"] { color: var(--bad); opacity: 1; }
 .fa[aria-pressed="true"] svg path:last-child { fill: currentColor; }
@@ -317,7 +317,7 @@ button.chip { min-height: 44px; }
 .sure-nav { display: flex; gap: 10px; margin: 22px 0 6px; }
 .sure-nav a { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; background: var(--bg2); border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; color: var(--ink); min-height: 56px; }
 .sure-nav a small { color: var(--ink3); font-size: 12px; }
-.sure-nav a.rechts { text-align: right; }
+.sure-nav a.rechts { text-align: end; }
 .mehr-laden { text-align: center; padding: 18px; color: var(--ink3); font-size: 14px; }
 
 /* ---------- Blatt (Notiz-Karte) ---------- */
@@ -340,7 +340,7 @@ button.chip { min-height: 44px; }
 }
 .bk { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 10px 0 8px; background: var(--bg2); }
 .bk .ref-knopf { min-height: 40px; }
-.bk .zu { margin-left: auto; }
+.bk .zu { margin-inline-start: auto; }
 .blatt h3 { font: 700 22px/1.25 var(--serif); margin: 4px 0 10px; }
 .blatt .katz { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .blatt .katz span { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; color: var(--ink2); background: var(--bg); border-radius: 999px; padding: 4px 10px 4px 8px; }
@@ -398,7 +398,7 @@ button.chip { min-height: 44px; }
 .eintraege { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
 .eintrag {
   display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; min-height: 48px; background: var(--bg2); border: 1px solid var(--line);
-  border-radius: 12px; text-decoration: none; color: var(--ink); width: 100%; text-align: left; transition: transform .12s;
+  border-radius: 12px; text-decoration: none; color: var(--ink); width: 100%; text-align: start; transition: transform .12s;
 }
 .eintrag:active { transform: scale(.985); }
 .eintrag .ref { flex: none; font: 700 13px/1 var(--sans); color: var(--akz); background: var(--akz-weich); border-radius: 8px; padding: 6px 8px; min-width: 54px; text-align: center; margin-top: 1px; }
@@ -502,7 +502,7 @@ table.tab td:first-child { font-weight: 650; color: var(--ink); }
 
 /* ---------- Suche ---------- */
 .suchleiste { position: sticky; top: calc(var(--kopf-h) + var(--sicher-o)); z-index: 10; background: var(--bg); padding: 10px 0 8px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
-.suchleiste .feld-such { display: flex; align-items: center; gap: 8px; background: var(--bg2); border: 1.5px solid var(--akz); border-radius: 14px; padding: 0 6px 0 14px; height: 50px; box-shadow: var(--schatten); }
+.suchleiste .feld-such { display: flex; align-items: center; gap: 8px; background: var(--bg2); border: 1.5px solid var(--akz); border-radius: 14px; padding-block: 0; padding-inline: 14px 6px; height: 50px; box-shadow: var(--schatten); }
 .suchleiste input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font-size: 17px; height: 46px; }
 .suchleiste svg { width: 20px; height: 20px; fill: none; stroke: var(--ink3); stroke-width: 2; stroke-linecap: round; flex: none; }
 .such-tipps { margin-top: 12px; }

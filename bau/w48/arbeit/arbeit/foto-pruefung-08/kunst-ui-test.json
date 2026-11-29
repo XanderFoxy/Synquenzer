@@ -1,0 +1,388 @@
+{
+ "ok": true,
+ "punkte": [
+  {
+   "name": "428x926: Kachel „Kunstwerk“ zuerst im Auto-Modus",
+   "ok": true
+  },
+  {
+   "name": "428x926: ein Tipp legt Kunstwerk an (eingemessen)",
+   "ok": true,
+   "info": {
+    "msSichtbar": 726,
+    "msEingemessen": 2536,
+    "schritte": [
+     {
+      "art": "kunst",
+      "stil": "plastisch",
+      "staerke": 100,
+      "kal": 0.825,
+      "fein": {}
+     }
+    ]
+   }
+  },
+  {
+   "name": "428x926: Stil-Chips + Stärke-Regler sichtbar",
+   "ok": true
+  },
+  {
+   "name": "428x926: Stil „Plastisch“ markiert",
+   "ok": true
+  },
+  {
+   "name": "428x926: Status zeigt Kunstwerk",
+   "ok": true,
+   "info": "Du bearbeitestKunstwerk: Plastisch 100 %"
+  },
+  {
+   "name": "428x926: Stil wechseln ersetzt (nur ein Kunstwerk-Schritt)",
+   "ok": true
+  },
+  {
+   "name": "428x926: „1:1 prüfen“ zoomt hinein",
+   "ok": true,
+   "info": {
+    "zoom": 3.7383177570093458
+   }
+  },
+  {
+   "name": "428x926: zweiter Tipp zurück aufs ganze Bild",
+   "ok": true
+  },
+  {
+   "name": "428x926: Rückgängig nimmt den Stilwechsel zurück",
+   "ok": true,
+   "info": [
+    {
+     "art": "kunst",
+     "stil": "plastisch",
+     "staerke": 100,
+     "kal": 0.825,
+     "fein": {}
+    }
+   ]
+  },
+  {
+   "name": "428x926: Tippflächen ≥ 44 px (Auto)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "428x926: kein waagerechtes Überlaufen",
+   "ok": true
+  },
+  {
+   "name": "428x926: Licht – erster Chip „Kunstwerk“",
+   "ok": true
+  },
+  {
+   "name": "428x926: Licht → Kunstwerk zeigt Regler des vorhandenen Schritts",
+   "ok": true
+  },
+  {
+   "name": "428x926: „Automatisch“ legt Licht und Schatten sofort an",
+   "ok": true,
+   "info": [
+    "kunst",
+    "plastik"
+   ]
+  },
+  {
+   "name": "428x926: Tippflächen ≥ 44 px (Licht)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "428x926: Auto-Schärfe kräftig (Haare ≥ 40, Fein ≥ 30)",
+   "ok": true,
+   "info": {
+    "art": "mehrband",
+    "fein": 51,
+    "haare": 75
+   }
+  },
+  {
+   "name": "428x926: Schärfe – „1:1 prüfen“ vorhanden",
+   "ok": true
+  },
+  {
+   "name": "428x926: Schärfe – 1:1 an",
+   "ok": true
+  },
+  {
+   "name": "428x926: Tippflächen ≥ 44 px (Schärfe)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "428x926: Auto zeigt Kunstwerk-Feld, wenn vorhanden",
+   "ok": true
+  },
+  {
+   "name": "428x926: keine Konsolenfehler",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: Kachel „Kunstwerk“ zuerst im Auto-Modus",
+   "ok": true
+  },
+  {
+   "name": "926x428: ein Tipp legt Kunstwerk an (eingemessen)",
+   "ok": true,
+   "info": {
+    "msSichtbar": 542,
+    "msEingemessen": 2262,
+    "schritte": [
+     {
+      "art": "kunst",
+      "stil": "plastisch",
+      "staerke": 100,
+      "kal": 0.825,
+      "fein": {}
+     }
+    ]
+   }
+  },
+  {
+   "name": "926x428: Stil-Chips + Stärke-Regler sichtbar",
+   "ok": true
+  },
+  {
+   "name": "926x428: Stil „Plastisch“ markiert",
+   "ok": true
+  },
+  {
+   "name": "926x428: Status zeigt Kunstwerk",
+   "ok": true,
+   "info": "Du bearbeitestKunstwerk: Plastisch 100 %"
+  },
+  {
+   "name": "926x428: Stil wechseln ersetzt (nur ein Kunstwerk-Schritt)",
+   "ok": true
+  },
+  {
+   "name": "926x428: „1:1 prüfen“ zoomt hinein",
+   "ok": true,
+   "info": {
+    "zoom": 3.1578947368421053
+   }
+  },
+  {
+   "name": "926x428: zweiter Tipp zurück aufs ganze Bild",
+   "ok": true
+  },
+  {
+   "name": "926x428: Rückgängig nimmt den Stilwechsel zurück",
+   "ok": true,
+   "info": [
+    {
+     "art": "kunst",
+     "stil": "plastisch",
+     "staerke": 100,
+     "kal": 0.825,
+     "fein": {}
+    }
+   ]
+  },
+  {
+   "name": "926x428: Tippflächen ≥ 44 px (Auto)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: kein waagerechtes Überlaufen",
+   "ok": true
+  },
+  {
+   "name": "926x428: Licht – erster Chip „Kunstwerk“",
+   "ok": true
+  },
+  {
+   "name": "926x428: Licht → Kunstwerk zeigt Regler des vorhandenen Schritts",
+   "ok": true
+  },
+  {
+   "name": "926x428: „Automatisch“ legt Licht und Schatten sofort an",
+   "ok": true,
+   "info": [
+    "kunst",
+    "plastik"
+   ]
+  },
+  {
+   "name": "926x428: Tippflächen ≥ 44 px (Licht)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: Auto-Schärfe kräftig (Haare ≥ 40, Fein ≥ 30)",
+   "ok": true,
+   "info": {
+    "art": "mehrband",
+    "fein": 51,
+    "haare": 75
+   }
+  },
+  {
+   "name": "926x428: Schärfe – „1:1 prüfen“ vorhanden",
+   "ok": true
+  },
+  {
+   "name": "926x428: Schärfe – 1:1 an",
+   "ok": true
+  },
+  {
+   "name": "926x428: Tippflächen ≥ 44 px (Schärfe)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: Auto zeigt Kunstwerk-Feld, wenn vorhanden",
+   "ok": true
+  },
+  {
+   "name": "926x428: keine Konsolenfehler",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: Kachel „Kunstwerk“ zuerst im Auto-Modus",
+   "ok": true
+  },
+  {
+   "name": "760x1000: ein Tipp legt Kunstwerk an (eingemessen)",
+   "ok": true,
+   "info": {
+    "msSichtbar": 575,
+    "msEingemessen": 2387,
+    "schritte": [
+     {
+      "art": "kunst",
+      "stil": "plastisch",
+      "staerke": 100,
+      "kal": 0.825,
+      "fein": {}
+     }
+    ]
+   }
+  },
+  {
+   "name": "760x1000: Stil-Chips + Stärke-Regler sichtbar",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Stil „Plastisch“ markiert",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Status zeigt Kunstwerk",
+   "ok": true,
+   "info": "Du bearbeitestKunstwerk: Plastisch 100 %"
+  },
+  {
+   "name": "760x1000: Stil wechseln ersetzt (nur ein Kunstwerk-Schritt)",
+   "ok": true
+  },
+  {
+   "name": "760x1000: „1:1 prüfen“ zoomt hinein",
+   "ok": true,
+   "info": {
+    "zoom": 2.1052631578947367
+   }
+  },
+  {
+   "name": "760x1000: zweiter Tipp zurück aufs ganze Bild",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Rückgängig nimmt den Stilwechsel zurück",
+   "ok": true,
+   "info": [
+    {
+     "art": "kunst",
+     "stil": "plastisch",
+     "staerke": 100,
+     "kal": 0.825,
+     "fein": {}
+    }
+   ]
+  },
+  {
+   "name": "760x1000: Tippflächen ≥ 44 px (Auto)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: kein waagerechtes Überlaufen",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Licht – erster Chip „Kunstwerk“",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Licht → Kunstwerk zeigt Regler des vorhandenen Schritts",
+   "ok": true
+  },
+  {
+   "name": "760x1000: „Automatisch“ legt Licht und Schatten sofort an",
+   "ok": true,
+   "info": [
+    "kunst",
+    "plastik"
+   ]
+  },
+  {
+   "name": "760x1000: Tippflächen ≥ 44 px (Licht)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: Auto-Schärfe kräftig (Haare ≥ 40, Fein ≥ 30)",
+   "ok": true,
+   "info": {
+    "art": "mehrband",
+    "fein": 51,
+    "haare": 75
+   }
+  },
+  {
+   "name": "760x1000: Schärfe – „1:1 prüfen“ vorhanden",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Schärfe – 1:1 an",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Tippflächen ≥ 44 px (Schärfe)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: Auto zeigt Kunstwerk-Feld, wenn vorhanden",
+   "ok": true
+  },
+  {
+   "name": "760x1000: keine Konsolenfehler",
+   "ok": true,
+   "info": []
+  }
+ ],
+ "msTipp": {
+  "hoch": {
+   "sichtbar": 726,
+   "eingemessen": 2536
+  },
+  "quer": {
+   "sichtbar": 542,
+   "eingemessen": 2262
+  },
+  "falt": {
+   "sichtbar": 575,
+   "eingemessen": 2387
+  }
+ }
+}
