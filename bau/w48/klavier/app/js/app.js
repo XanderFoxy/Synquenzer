@@ -5,7 +5,7 @@ import { intervall, langText, vomGrundton } from './intervalle.js';
 import { zeichne, faerbe, markiere, positionBei } from './notensatz.js';
 import { analysiere, farbKarte, rollenKarte, segmentBei, notenName, ortImSystem, rollenFarbe, istDunkel, ROLLEN_NAME, ROLLEN_KURZ } from './akkorde.js';
 import { tastatur } from './tastatur.js';
-import { spieler, klinge, audioKontext } from './wiedergabe.js';
+import { spieler, klinge, audioKontext, beiTonZustand } from './wiedergabe.js';
 import { uebungen } from './uebungen.js';
 
 // Noten aus Foto (#scan) ist eingebaut. Die KI-Erkennung gibt es nur in der Claude-Fassung dieser App:
@@ -420,6 +420,7 @@ async function seiteStueck(id) {
     farben: true, namen: false, schleife: true, hand: null, tempo: 0.7, metronom: false,
     von: erster, bis: letzter, wahl: 0, // wahl: 0 = nächster Tipp setzt Anfang, 1 = nächster Tipp setzt Ende
     gewaehlt: -1, getippt: null, aktSeg: -1, zeile: -1, layout: null, klingt: new Set(), schmutzig: false, kopfRaum: 0,
+    pause: null, // { ab (Viertel), takt } – nach einer Unterbrechung
   };
   // Intervalle: Bezugston (getippte Note/Taste) + Töne, die gerade klingen oder gewählt sind
   const IV = { bezug: null, kontext: [], tasten: [] }; // bezug {midi, sw, id?}; kontext [{id, midi, sw}] aus dem Notenblatt; tasten [{midi, sw}]
@@ -672,6 +673,7 @@ async function seiteStueck(id) {
   let tippHinweis = null;
   function bereichSetzen(von, bis) {
     Z.von = von; Z.bis = bis;
+    if (Z.pause) pauseLoesen();
     for (const r of svg.querySelectorAll('.ns-takt')) { const nr = +r.dataset.takt; r.classList.toggle('ns-schleife', nr >= von && nr <= bis); }
     const ganz = von === erster && bis === letzter;
     $('#bereichText').innerHTML = ganz ? `Ganzes Stück <small>· Takt antippen zum Wählen</small>` : `Takt ${von === bis ? von : von + '–' + bis} <small>${Z.wahl ? '· Ende antippen' : ''}</small>`;
@@ -688,7 +690,10 @@ async function seiteStueck(id) {
     tippHinweis = document.createElement('div'); tippHinweis.className = 'bereich-tipp'; tippHinweis.textContent = text;
     flaeche.appendChild(tippHinweis);
   }
-  $('#bereich').onclick = () => { Z.wahl = 0; zeigeTippHinweis(null); bereichSetzen(erster, letzter); };
+  $('#bereich').onclick = () => {
+    if (Z.wahl === 0 && Z.von === erster && Z.bis === letzter) { toast('Takt im Notenblatt antippen – dann den letzten Takt'); return; }
+    Z.wahl = 0; zeigeTippHinweis(null); bereichSetzen(erster, letzter);
+  };
 
   // Wiedergabe
   const klingend = klingendeNoten(st);
@@ -728,13 +733,52 @@ async function seiteStueck(id) {
     },
     onEnde() { gestoppt(); },
   });
-  function starten() {
+  function starten(ab = null) {
     audioKontext();
+    pauseLoesen();
     Z.klingt.clear(); tast.alleAus(); Z.zeile = -1; Z.aktSeg = -1; Z.gewaehlt = -1; markiereAkkord();
-    sp.spiele(Z.von, Z.bis, { schleife: Z.schleife, tempoFaktor: Z.tempo, nurHand: Z.hand, metronom: Z.metronom });
+    sp.spiele(Z.von, Z.bis, { schleife: Z.schleife, tempoFaktor: Z.tempo, nurHand: Z.hand, metronom: Z.metronom, ab });
     ivZeichnen();
     const k = $('#spiel'); k.innerHTML = ICON.pause; k.setAttribute('aria-label', 'Anhalten');
   }
+  /** Beim Spielen umschalten (Hand, Schleife): an derselben Stelle weiter, nicht von vorn */
+  const neuAnStelle = () => { if (sp.laeuft) starten(sp.position()); };
+
+  // ───── Unterbrechung (Mitteilung, App-Wechsel, Sperrbildschirm, Anruf) ─────
+  // Anhalten und die Stelle merken; „Abspielen“ spielt dort weiter. Hält auch ein Neuladen der Seite aus (30 Min.).
+  const PAUSE_KEY = 'klavier.pause';
+  const taktBei = (v) => { let nr = erster; for (const t of takte) { if (t.start <= v + 1e-6) nr = t.nr; else break; } return nr; };
+  function pauseLoesen() {
+    Z.pause = null;
+    try { sessionStorage.removeItem(PAUSE_KEY); } catch { /* egal */ }
+    const k = $('#spiel'); if (k && !sp.laeuft) k.setAttribute('aria-label', 'Abspielen');
+  }
+  function pauseZeigen() {
+    if (!Z.pause) return;
+    const k = $('#spiel'); if (k) { k.innerHTML = ICON.spielen; k.setAttribute('aria-label', 'Weiter ab Takt ' + Z.pause.takt); }
+    const p = positionBei(Z.pause.ab, svg);
+    if (p && zeiger) { zeiger.setAttribute('visibility', 'visible'); zeiger.setAttribute('x', p.x - 1.2); zeiger.setAttribute('y', p.y1); zeiger.setAttribute('height', p.y2 - p.y1); }
+  }
+  function unterbrechen() {
+    if (!sp.laeuft) return false;
+    const ab = sp.position() ?? takte.find((t) => t.nr === Z.von)?.start ?? 0;
+    sp.stopp(); gestoppt();
+    Z.pause = { ab, takt: taktBei(ab) };
+    try { sessionStorage.setItem(PAUSE_KEY, JSON.stringify({ id, ab, von: Z.von, bis: Z.bis, hand: Z.hand, tempo: Z.tempo, schleife: Z.schleife, metronom: Z.metronom, zeit: Date.now() })); } catch { /* egal */ }
+    pauseZeigen();
+    return true;
+  }
+  const pauseText = () => `Angehalten bei Takt ${Z.pause.takt} – Abspielen spielt dort weiter`;
+  const beiSicht = () => {
+    if (document.visibilityState === 'hidden') unterbrechen();
+    else if (Z.pause) toast(pauseText());
+  };
+  const beiWeg = () => { unterbrechen(); };
+  document.addEventListener('visibilitychange', beiSicht);
+  addEventListener('pagehide', beiWeg);
+  const tonWeg = beiTonZustand((zst) => {
+    if ((zst === 'interrupted' || zst === 'suspended') && sp.laeuft && unterbrechen() && document.visibilityState !== 'hidden') toast(pauseText());
+  });
   function gestoppt() {
     Z.klingt.clear(); markiere(svg, Z.klingt); tast.alleAus();
     if (zeiger) zeiger.setAttribute('visibility', 'hidden');
@@ -742,22 +786,25 @@ async function seiteStueck(id) {
     const k = $('#spiel'); if (!k) return;
     k.innerHTML = ICON.spielen; k.setAttribute('aria-label', 'Abspielen');
   }
-  $('#spiel').onclick = () => { if (sp.laeuft) { sp.stopp(); gestoppt(); } else starten(); };
+  $('#spiel').onclick = () => {
+    if (sp.laeuft) { sp.stopp(); gestoppt(); pauseLoesen(); return; }
+    starten(Z.pause ? Z.pause.ab : null);
+  };
 
   const tempo = $('#tempo');
   tempo.oninput = () => { Z.tempo = +tempo.value / 100; $('#tempoW').textContent = tempo.value + ' %'; if (sp.laeuft) sp.setzeTempo(Z.tempo); };
-  $('#schleife').onclick = (ev) => { Z.schleife = !Z.schleife; ev.currentTarget.setAttribute('aria-pressed', Z.schleife); toast(Z.schleife ? 'Schleife an' : 'Schleife aus'); if (sp.laeuft) starten(); };
+  $('#schleife').onclick = (ev) => { Z.schleife = !Z.schleife; ev.currentTarget.setAttribute('aria-pressed', Z.schleife); toast(Z.schleife ? 'Schleife an' : 'Schleife aus'); neuAnStelle(); };
   for (const b of app.querySelectorAll('.hand button')) b.onclick = () => {
     Z.hand = b.dataset.hand || null;
     for (const x of app.querySelectorAll('.hand button')) x.setAttribute('aria-pressed', x === b);
-    if (sp.laeuft) starten();
+    neuAnStelle();
   };
   $('#farben').onclick = (ev) => {
     Z.farben = !Z.farben; ev.currentTarget.setAttribute('aria-pressed', Z.farben);
     faerbe(svg, Z.farben ? farbenKarte : new Map());
     if (Z.gewaehlt >= 0) karteZeigen(Z.gewaehlt, Z.getippt); else if (Z.aktSeg >= 0) karteZeigen(Z.aktSeg); else karteAktualisieren();
   };
-  $('#takt').onclick = (ev) => { audioKontext(); Z.metronom = !Z.metronom; ev.currentTarget.setAttribute('aria-pressed', Z.metronom); toast(Z.metronom ? 'Klick an' : 'Klick aus'); if (sp.laeuft) sp.setzeMetronom(Z.metronom); };
+  $('#takt').onclick = (ev) => { audioKontext(); Z.metronom = !Z.metronom; ev.currentTarget.setAttribute('aria-pressed', Z.metronom); toast(Z.metronom ? (sp.laeuft ? 'Klick an' : 'Klick an – zu hören beim Abspielen') : 'Klick aus'); if (sp.laeuft) sp.setzeMetronom(Z.metronom); };
   $('#namen').onclick = (ev) => { Z.namen = !Z.namen; ev.currentTarget.setAttribute('aria-pressed', Z.namen); tast.setNamen(Z.namen ? 'alle' : 'c'); };
   $('#speichern').onclick = () => speichernBlatt(e);
   for (const b of app.querySelectorAll('[data-haende]')) b.onclick = () => { if (b.getAttribute('aria-pressed') !== 'true') haendeSetzen(id, b.dataset.haende); };
@@ -776,11 +823,31 @@ async function seiteStueck(id) {
   letzteB = Math.floor(breite());
   malen();
   bereichSetzen(erster, letzter);
+  // Unterbrochen und die Seite wurde neu geladen (iPhone räumt verdeckte Seiten manchmal auf): Stelle wiederherstellen
+  try {
+    const alt = JSON.parse(sessionStorage.getItem(PAUSE_KEY) || 'null');
+    if (alt && alt.id === id && Date.now() - alt.zeit < 30 * 60 * 1000) {
+      if (takte.some((t) => t.nr === alt.von) && takte.some((t) => t.nr === alt.bis)) bereichSetzen(alt.von, alt.bis);
+      Z.hand = alt.hand || null; Z.schleife = alt.schleife !== false; Z.metronom = !!alt.metronom;
+      Z.tempo = Math.min(1, Math.max(0.4, +alt.tempo || 0.7));
+      tempo.value = Math.round(Z.tempo * 100); $('#tempoW').textContent = tempo.value + ' %';
+      $('#schleife').setAttribute('aria-pressed', Z.schleife); $('#takt').setAttribute('aria-pressed', Z.metronom);
+      for (const x of app.querySelectorAll('.hand button')) x.setAttribute('aria-pressed', (x.dataset.hand || null) === Z.hand);
+      Z.pause = { ab: +alt.ab || 0, takt: taktBei(+alt.ab || 0) };
+      sessionStorage.setItem(PAUSE_KEY, JSON.stringify(alt));
+      pauseZeigen();
+      toast(pauseText());
+    } else if (alt) sessionStorage.removeItem(PAUSE_KEY);
+  } catch { /* egal */ }
   ro.observe(flaeche);
   // Tastatur: zum ersten Bass-Akkord
   requestAnimationFrame(() => { const s0 = segmente[0]; if (s0) tast.scrolleZu(s0.bassMidi, false); else tast.scrolleZu(48, false); });
 
-  aufraeumen = () => { sp.stopp(); ro.disconnect(); mq.removeEventListener?.('change', themaNeu); };
+  aufraeumen = () => {
+    sp.stopp(); ro.disconnect(); mq.removeEventListener?.('change', themaNeu);
+    document.removeEventListener('visibilitychange', beiSicht); removeEventListener('pagehide', beiWeg); tonWeg();
+    try { sessionStorage.removeItem(PAUSE_KEY); } catch { /* egal */ }
+  };
   window.__klavier = { Z, IV, segmente, sp, tast, starten, stueck: st, rollenFarbe };
 }
 

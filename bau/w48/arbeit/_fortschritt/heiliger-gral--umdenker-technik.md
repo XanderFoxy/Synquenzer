@@ -67,3 +67,7 @@ NAECHSTER SCHRITT: restl. Kurzchecks (Find My 2019, E-Scooter DE 2019, Galaxy Ri
 - E-Scooter DE 2025: 16.496 Unfaelle Personenschaden +38,1%, 38 Tote (destatis PD26_N049_462)
 - Kindle Whispernet gratis Sprint EVDO, kein PC noetig (gizmodo 324310, mobileread Kindle_1)
 - 3DS: 249,99 -> 169,99$ ab 12.08.2011, Iwata-Entschuldigung, Ambassador 20 Gratisspiele (engadget 2011-07-28)
+- TM5 2014 Guided Cooking mit Rezeptchip (netzwelt thermomix-tm5 cook-key 171865), Support bis 2029
+- Switch 2 DE: 469,99 € Start 05.06.2025, Erhoehung auf 499,99 € Sep 2026 (pcgames preiserhoehung 1552483, mobiflip 459679)
+- New 3DS Okt 2014 super-stable 3D Gesichtsverfolgung (nerd.nintendo.com/optics/2014/10/01/Super_stable_3D.html)
+- [x] Recherche fertig -> JSON schreiben (Skript $S/arbeit/gral/_bau_umdenker_technik.py)
