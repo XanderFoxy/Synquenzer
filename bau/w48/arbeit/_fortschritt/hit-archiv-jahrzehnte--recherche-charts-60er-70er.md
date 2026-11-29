@@ -46,3 +46,7 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - baue_json: Zweig "ergaenzung" (chart_hand / de_charts / en_charts), auswahl "Ergänzung Disco|Schlager", Kopf-Hinweise ergänzt
 - FEHLER BEHOBEN: (1) Album-vor-Single nur noch bei sicher früherem Datum (Monat 0 zählt nicht) -> 2 Lieder korrigiert; (2) Single-Datum aus "X (Album) / Y (Single)" nahm Albumdatum -> 9 Lieder jetzt korrekt Album zuerst (Come Together, Whole Lotta Love, Cecilia, Y.M.C.A., Wooden Heart, Monday Monday, Sunshine of Your Love, I Feel Love ...)
 - Stand: 492 Lieder, 480 geprüft, 0 Fehler. Nächster Schritt: Schluss-Stichprobe, Bericht
+## FERTIG (05:27)
+- Ausgabe: arbeit/musik/daten/charts-1960er-1970er.json – 492 Lieder (195 DE-Nr.1, 99 DE-Jahres-Top-10, 182 US-Jahres-Top-10, 16 Ergänzung Disco/Schlager), 480 geprüft (97,6 %), 12 aus_wissen, JSON gültig, pruefe.py 0 Fehler
+- Offen/unsicher: Kauf-Links nur Suchlinks; 24 DE-Einträge ohne Höchstplatz; 32 mit unklarer Reihenfolge Single/Album (markiert); 103 ohne Label; 60er-Wochen Näherungen
+- Bericht an Hauptsitzung übergeben

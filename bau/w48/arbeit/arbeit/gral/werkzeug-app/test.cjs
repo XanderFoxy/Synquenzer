@@ -90,7 +90,8 @@ function ok(bed, t) { pruef.push((bed ? 'OK   ' : 'FEHL ') + t); if (!bed) fehle
     ok(await ziel.locator('.band', { hasText: 'Geheimtipp' }).count() === 1, `${tag} Plakette „Geheimtipp“`);
     ok(await ziel.locator('.schwoeren').count() >= 1, `${tag} „Darauf schwören die Leute“`);
     ok(await ziel.locator('.einzig').count() >= 1, `${tag} Plakette „Das kann nur …“`);
-    ok(await page.locator('.band.xw').count() >= 1, `${tag} Plakette „Xanders Wahl“ (OP-XY/OP-Z)`);
+    ok(await page.locator('.band.xw').count() === 0 && !(await page.content()).includes('Xanders Wahl'), `${tag} kein persönliches Etikett`);
+    ok(await page.locator('.xw-block h3', { hasText: 'Im direkten Vergleich' }).count() >= 1, `${tag} neutraler Vergleich (OP-XY/OP-Z)`);
     ok(await ziel.locator('a.knopf', { hasText: 'Amazon' }).count() >= 1, `${tag} Amazon-Knopf`);
     const hrefs = await page.$$eval('a.knopf', (as) => as.map((a) => a.href));
     ok(hrefs.every((h) => !/[?&](tag|ref|aff)=/i.test(h)), `${tag} keine Affiliate-Parameter in ${hrefs.length} Knöpfen`);

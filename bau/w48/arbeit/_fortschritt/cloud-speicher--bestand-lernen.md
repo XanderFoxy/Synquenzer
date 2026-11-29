@@ -12,3 +12,5 @@ Ziel: plan-lernen.md in scratchpad/arbeit/speicher/
 - Rom + Fanseiten erfasst (roma-v1; fs-<id>-merk). C2 veröffentlicht = push HEAD:c2 0.6.0, arbeit/c2 0.7.0: Speicher-Dateien identisch (Kopie lernen-notizen/c2-head/)
 - Alle pages.dev-Adressen leiten heute auf xanderfoxy.github.io/Synquenzer/<app>/ um (curl geprüft) -> alle Altdaten liegen auf EINEM Ursprung (+ getrennte Home-Bildschirm-Speicher)
 - Nächster: plan-lernen.md schreiben
+- FERTIG: arbeit/speicher/plan-lernen.md geschrieben (7 Abschnitte + Abschnitt 0 Ursprung + Reihenfolge), Zeilenangaben geprüft
+- Nächster: sichern-einmal.sh, Antwort an Hauptsitzung

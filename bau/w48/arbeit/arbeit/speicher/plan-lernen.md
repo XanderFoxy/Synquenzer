@@ -41,7 +41,7 @@ pages.dev-Adresse (neuer Ursprung = leerer Browser-Speicher). Deshalb muss vorhe
 | | `kaninchenbau.filter`, `kaninchenbau.antwFilter` | Filter der Oberfläche | < 20 B | auf Tipp (lernen.js:344, seiten.js:414) |
 | IndexedDB `kaninchenbau` v1 | Store `zustand`, Schlüssel `v2` | derselbe JSON-Text als Sicherheitskopie | wie oben | 400 ms entprellt, sofort bei pagehide/hidden (app.js:75-76) |
 | Cache API | `kaninchenbau-schale-*` | nur App | – | – |
-| Datei | Export/Import JSON (seiten.js:435/444, kern.js:91 `datei()`) | Zustand + Auswertung | wie oben | nur auf Tipp |
+| Datei | Export/Import JSON (seiten.js:435/444, kern.js:92 `datei()`) | Zustand + Auswertung | wie oben | nur auf Tipp |
 
 **Unverzichtbar**: `wesen.antw`, `wesen.ideen`, `wesen.runden`, `wesen.defrag`, `wesen.weg`, `lernen.profil`, `lernen.stufen`.
 Nicht nötig: laufende `runde`, `quiz`, `letztes`, die Filter, `thema` (nur angenehm).
@@ -83,7 +83,7 @@ Neue Fassung: `V` in sw.js = `VERSION` in kern.js, dann sw-liste (Werkzeug liegt
 
 **Besonderheit**: Gespeichert wird **nur mit Einwilligung** (kern.js:34 `schreibeDurch`, :63 `setzeEinwilligung`). Ohne sie
 liegt alles nur im Arbeitsspeicher, und für diese Nutzer gibt es nichts zu übernehmen. Für die Cloud braucht es eine **neue,
-eigene Einwilligung** („in der Datenbank sichern“). Der Text in kern.js `frageEinwilligung` sagt „nur hier auf dem Gerät,
+eigene Einwilligung** („in der Datenbank sichern“). Der Text in kern.js:296-298 `frageEinwilligung` sagt „nur hier auf dem Gerät,
 nichts geht ins Netz“, die Kopfzeile in kern.js:2 „Nichts wird gesendet“. Die CSP hat `connect-src 'self'`. Alle drei Stellen
 müssen sich ändern. Das sind die sensibelsten Daten der Gruppe: Persönlichkeit, Ehrlichkeit, Freitexte, und es gibt eine
 Krisen-Wort-Prüfung. Profis würden das im Browser verschlüsseln (Schlüssel nur beim Nutzer), dann liegt in der Datenbank nur
