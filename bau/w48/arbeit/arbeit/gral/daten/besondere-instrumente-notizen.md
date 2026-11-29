@@ -16,3 +16,14 @@ WebFetch: soundonsound.com, thomann.de nicht erreichbar -> nur WebSearch-Zusamme
 - Lumen Handpan (SOS-Review: realistisch, 360°-Klang, Tonart-gebunden, Ladezeit Klänge; Support-Kritik)
 - Roland Mood Pan MN-10 (seit Juni 2025, ~5 h Akku; TechRadar: Fokus statt Tiefe)
 - Neotone One / Mutant digital handpan (seit Jan 2025)
+- Bastl Kalimba: 12 Zungen (touch + anschlagdynamisch, Mikrotuning, LED je Zunge), Sensoren 2 Mikros + Touch + Beschleunigungssensor; Physical Modeling + FM; 6 Makroregler; Effekte (Hall, Delay, Filter, Tape, Bitcrusher), Skalen, Arpeggiator; Lautsprecher, Akku USB-C; MIDI TRS-A + USB-C. Kickstarter 389/420/489 €, >1 Mio € finanziert (bonedo); Auslieferung ab Dez 2026, Handel H1 2027 ab mind. 550 €. Quellen: musicradar, gearnews.com/bastl-kalimba-synthesizer/, synthtopia 2026/05/07, bastl-instruments.com/instruments/kalimba
+- Roland Mood Pan MN-10: 9 Pads (1 Control-Pad) drucksensitiv, Skalen (keine falschen Töne), 12 Klänge, 13 Effekte, Bluetooth 4.2 Audio+MIDI, USB-C, 6xAA bis 5 h, 2,4 kg; Thomann ca. 519 $ (~500 €); Nutzer Thomann Ø 3/5 (leise Anschläge kommen nicht an). gearnews ?p=223421
+- Neotone One: Sensoren 20–5000 g, Positionsgenauigkeit 0,5 cm, 5 ms Latenz, MIDI, Dimple-Form; ca. 2.690–2.899 €; Mutant (6 Bereiche, 18 Tonfelder) ca. 3.799 €; Kritik Mutant: Ding asymmetrisch, Ladezeiten, Slap/Knock nicht unterscheidbar, schwacher Kopfhörer.
+## Handpan akustisch
+- Sela Harmony (Edelstahl, 9 Töne, Hersteller: P/L-Bestseller); D Kurd = Einsteiger-Skala; Yishama = High-End; Ayasa handgemacht
+## Theremin
+- Moog Etherwave (neu 2022) 899 $ Liste, oft 750 $; Claravox Centennial 1.499 $ limitiert, bei Adorama/B&H nicht mehr verfügbar; Traditional (analog heterodyn) + Modern (digital, Wavetable), Skalen/Quantisierung, MIDI DIN/USB, CV, Presets, BBD-Delay
+- Theremini: Pitch Correction 0–100 %, 21 Skalen, Tuner; Kritik Menü; Vibrato weg bei 100 %
+- Open.Theremin V4: Open Source Arduino, gemischt
+## Looper
+- RC-600 (Guitar World/guitar.com best do-it-all), RC-5 (Top viele Listen), RC-505 MKII (Editor's choice), Sheeran Looper+ (Busking/Singer-Songwriter)

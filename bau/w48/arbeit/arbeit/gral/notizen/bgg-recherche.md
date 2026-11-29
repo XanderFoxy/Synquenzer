@@ -2,3 +2,22 @@
 - Netz: commons.wikimedia.org per WebFetch NICHT erreichbar -> Bilder nur, wenn Suche Lizenz belegt
 - Soziologie: ISA-Umfrage 1997 (455 von 2785 Mitgl.), Books of the XX Century: 1 Weber Economy and Society (20,9 %), 2 Mills Sociological Imagination, 3 Merton, Berger/Luckmann top 10, Goffman Presentation of Self Platz 10, Protestant Ethic weiter unten. Quelle https://www.isa-sociology.org/en/about-isa/history-of-isa/books-of-the-xx-century
 - Kunst: Gombrich Story of Art, Phaidon 1950, >8 Mio verkauft, >30 Sprachen, 16. Aufl. 2022 (Wikipedia https://en.wikipedia.org/wiki/The_Story_of_Art); "World's best selling art book" = Verlagsangabe
+- Kunst dt.: "Die Geschichte der Kunst" Phaidon (dt.), TB 2000 688 S.; 2024 Leinen-Ausgabe; Preis dt. nicht belegt (~40-50 € aus Wissen)
+- Sofies Welt: Hanser 1993, Übers. Gabriele Haefs, Dt. Jugendliteraturpreis 1994, >40 Mio (dewiki) bzw >50 Mio/64 Sprachen (Oslo Literary Agency) -> https://osloliteraryagency.no/?p=13017 , https://dewiki.de/Lexikon/Sofies_Welt
+- Nagel "Was bedeutet das alles?" Reclam UB 19000, 6 €, Übers. Michael Gebauer, Original OUP 1987 -> https://www.reclam.de/data/media/978-3-15-011297-7.pdf
+- Weischedel Hintertreppe: dtv 1975 (©1966/1973), 34 Philosophen, dtv-Jubiläumsausgabe 2011 ISBN 9783423195119
+- Russell Philosophie des Abendlandes: dt. 1950 (Europa Verlag Zürich), Piper TB, Europa Verlag HC 2023; Grundlage Vorlesungen Barnes Foundation 1941-42; Nobelpreis Literatur 1950 (Verlage verbinden es mit dem Buch)
+- Störig Kleine Weltgeschichte der Philosophie: Kohlhammer 18. Aufl. 2016, 877 S., ~36-49 €, >0,5 Mio Exemplare (Verlag); Fischer TB älter (1997 erw. Neuausg.) gebraucht billig
+- Warburton: keine dt. Ausgabe gefunden -> weglassen
+- Montaigne Essais: Stilett 1998 Eichborn, erste moderne Gesamtübersetzung, Die Andere Bibliothek; 
+- Platon Politeia (Schleiermacher) bei Gutenberg: https://projekt-gutenberg.org/authors/platon/books/platon-aus-saemtliche-werke-band-2-politeia
+- Kahneman: Siedler 2012 (Thorsten Schmidt, 624 S.), Penguin TB 2016 ISBN 978-3-328-10034-8 -> https://www.penguin.de/buecher/daniel-kahneman-schnelles-denken-langsames-denken/taschenbuch/9783328100348 ; Perlentaucher https://perlentaucher.de/buch/daniel-kahneman/schnelles-denken-langsames-denken.html
+- Sacks Hut: rororo 8780, Übers. Dirk van Gunsteren/Hainer Kober, Neuausgabe rororo 2023 352 S.
+- Gerrig/Zimbardo Psychologie Pearson 21. Aufl. 2018, 864 S., ~65 €
+- Smith Wohlstand der Nationen: dtv Recktenwald (nach 5. Aufl. 1789), Vollausg. dtv-Klassik 2208 (1988)/dtv 6094 (855 S.), gekürzte dtv-Neuausgabe 2018 (Hg. Georg von Wallwitz, 400 S., ISBN 978-3-423-28144-7); engl. frei: https://www.gutenberg.org/ebooks/3300 ; auch standardebooks.org/ebooks/adam-smith/the-wealth-of-nations
+- Mankiw/Taylor Grundzüge der VWL: Schäffer-Poeschel, 9. Aufl. 2024, 1259 S. (Katalog Uni Regensburg https://katalog.uni-regensburg.de/vufind/Record/DE-604.BV049848503); "meistverwendet" NICHT belegt
+- Heilbroner dt. Ausgabe NICHT belegt -> nicht nehmen
+- Harford Ökonomics: Riemann, Übers. Elisabeth Liebl, ISBN 978-3-570-50073-6
+- Ulrike Herrmann Kein Kapitalismus ist auch keine Lösung: Westend 2016, Piper TB 2018 (288 S.), Smith/Marx/Keynes
+- Harari Kurze Geschichte der Menschheit: DVA 2013, weltweit 25 Mio (profil.at https://profil.at/gesellschaft/eine-kurze-geschichte-von-yuval-noah-harari/402947553), 350 Wochen Spiegel-Bestseller (Verlagsangabe), Pantheon TB ISBN 9783570552698; Fachkritik: Spektrum https://www.spektrum.de/rezension/buchkritik-zu-sapiens/1810565
+- Gombrich Kurze Weltgeschichte für junge Leser: 1935 Wien (Reihe Wissen für Kinder), DuMont, ca. 25 Sprachen (Austria-Forum), engl. Yale 2005 A Little History of the World
