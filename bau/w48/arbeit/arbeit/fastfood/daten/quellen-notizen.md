@@ -31,3 +31,9 @@
 - McFlurry® Original Smarties® Karamell-Sauce (4252); McFlurry® Twix-Karamell (201279); McFlurry® Snickers-Karamell (201278); Aktion: Caramel Coconut Crunch, Choc Pretzel, Golden Caramel Crunch (zuckerwelt-im-test.de 10.06.2026), Magnum Utopia (ab 25.3.), Billionaire (ab 29.4.) – Jahr unklar; KitKat White Erdbeersauce (Drittseite mcdomenu.de)
 - Vegane Schoko-Softeisbasis dauerhaft seit 2022, Topping Katjes Chocjes
 - DE Produktseite: Softeis aus "100 % Milch aus Bayern"
+- OFFIZIELL DE Dessertseite (mcdonalds.com/de/de-de/kampagnen/dessert.html, Suchauszug): "Eis-Toppings: OREO Keks-Crunch und bunte SMARTIES Schokolinsen. Eis-Saucen: Cremige Schoko-Sauce und flüssige Karamell-Sauce." Mix&Match nicht überall.
+- Daim-McFlurry nur Drittseiten (unbestätigt)
+## Getränke
+- DE Pressemitteilung 2026 (mcdonalds.com/content/dam/sites/de/nfl/newsroom/pdf/2026/Pressemitteilung_McDonalds_Deutschland_McCafe_Drinks.pdf; food-service.de/…66787; hogapage.de): seit 29.04.2026 acht neue Drinks in 4 Kategorien Energizer (Red-Bull-Basis: Waldmeister, Blueberry mit getr. Heidelbeeren), Refresher (Strawberry Melon, Tropic Pineapple mit Bobas), Fizzer (Sprite-Basis, z. B. Pink Dragonfruit & Sprite; Zero-Varianten), Coffee Specials; DE erster Markt weltweit. Herbst-Meldung 08.10.2026 (Newsroom "mcdonalds-deutschland-startet-mit-neuen-mccafe-drinks-in-den-herbst"): Ginger Lemon Refresher, Red Bull Dragonberry Energizer, Berry Blue & Sprite Zero Fizzer; Frühjahrsdrinks bleiben.
+- McCafé DE Kaffee: Lieferant Segafredo (mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/lieferanten/portraet-segafredo.html), Rainforest-Alliance-Siegel; UK: 100 % Arabica RA-Farmen; CH: Café crème 100 % Arabica, Espresso 70/30 Arabica/Robusta (nicht DE).
+- McCafé DE Karte (Drittseiten): Cappuccino, Latte Macchiato, Flat White, Iced Latte, Matcha Latte, Iced Matcha, Cappuccino Caramel Frappé; McFrappé Vanille (Produktseite mcfrapp-vanille-regular-7521)

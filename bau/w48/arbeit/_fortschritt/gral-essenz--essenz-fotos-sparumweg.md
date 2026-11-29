@@ -19,3 +19,5 @@ Start: 2026-11-29
 - Nächster Schritt: essenz-teil2.py (gesundheit, gratis-werkzeuge, kueche, mode-individuell, musik-hardware, musik-software, spartipps, sprachen-gratis, technik, umdenker-musik, umdenker-technik, vr-ar)
 - [x] Baustein essenz-teil2.py fertig (12 Bereiche), lauffähig
 - Nächster Schritt: essenz-zusammen.py -> arbeit/gral/daten/_essenz.json, JSON prüfen, bau_app.py-Verträglichkeit prüfen (kein "kategorien")
+- [x] FERTIG: arbeit/gral/daten/_essenz.json (25 Bereiche, 13 mit freiem Foto, 69 KB), mit python3 geprüft; erzeugt von _fortschritt/essenz-zusammen.py (wiederholbar). bau_app.py NICHT ausgeführt (Recherche-Auftrag); Datei hat kein "kategorien" -> bau_app überspringt sie mit Warnung.
+- Offen: Bücher/Film ohne Foto haben hersteller_foto_link null (kein Hersteller); Preise teils aus Gral-Daten (nicht live); Sukajan ohne belegten Spar-Umweg.

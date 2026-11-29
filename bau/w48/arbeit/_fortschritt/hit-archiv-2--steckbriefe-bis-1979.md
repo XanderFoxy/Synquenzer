@@ -23,3 +23,5 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - s5_final.py (Kopf/Hinweise/Zahlen, interne _felder -> belege/nicht_belegt) und s6_pruefe.py (Auffälligkeiten) geschrieben
 ## Nächster Schritt
 - warten bis s2 fertig, dann: python3 s3_fakten.py (holt fehlende Artikel + /Diskografie), s4_baue.py, s6_pruefe.py -> hand.json für Lücken/Fehler, s5_final.py
+- s3: lied_kontext (ESC-Sieg/ESC/Film aus Einleitung des de-Liedartikels); s4: Kontext in Klammern hinter dem Liedtitel im Durchbruch-Satz
+- s3_fakten.py läuft parallel zu s2 (Cache füllen); danach beide noch einmal komplett
