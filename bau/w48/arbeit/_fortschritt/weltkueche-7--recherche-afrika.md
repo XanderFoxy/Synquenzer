@@ -12,7 +12,7 @@ Andere Quelldateien enthalten KEINES der 48 Länder (geprüft).
 - Werkzeuge: _recherche-afrika/pruefe_titel.py (Existenz von Wiki-Artikeln, 50 je Anfrage; Wikipedia drosselt mit 429 -> holen.py NICHT mehr in Masse nutzen), _recherche-afrika/intro.py (Einleitungen, 20 je Anfrage -> intro/)
 - Geprüft MISSING (nicht als Quelle nehmen): pt:Mufete?, Misir_wat, Tibs(->Ethiopian cuisine), Gomen, Miyan_kuka, Urojo, Eru, Garba, Gateau_piment, Vindaye, Liboke, Shisa_nyama, Poulet_yassa, Mishkaki, Zanzibar_pizza, Gboma_dessi, Pondu, Zigini, Placali, Mbongo_tchobi, Pepesup, Skoudehkaris, Dholl_puri, Ibihaza, Boko_boko, Mukeke, Malakwang, Vitumbua; Redirects: Banku->Banku_(dish), Kelewele/Alloco->Fried_plantain, Thiakry->Chakery, Pilau->Pilaf, Bredie->Tomato_bredie, Maafe->Peanut_stew, Nsima/Nshima/Sadza->Ugali, Doro_wat->Wat_(food), Canjeero->Lahoh, Attiéké->Acheke, Braai->Regional_variations_of_barbecue, Tuwo->Tuwon_shinkafa
 - [x] Zusammenbauen + python3 prüfen: daten/neu/afrika.json (48 Länder, 79 neue Gerichte, 2 Korrekturen, 2 weltberühmt neu, 313 KB); pruefe_ergebnis.py ohne Probleme; 104 Wiki-URLs geprüft (alle vorhanden, 7 Weiterleitungen auf Hauptartikel umgestellt)
-- [ ] Letzte Prüfung der 9 umgestellten Titel (url_pruefung2.txt), dann Bericht
+- [x] Letzte Prüfung der 9 umgestellten Titel: alle OK. FERTIG, Bericht abgegeben.
 
 ## Plan (Größe: groß 6-10 gesamt, mittel 3-5, klein >=2)
 groß: ET (+Injera, Tibs, Misir wat, Gomen, Firfir, Genfo), NG (+Suya, Pepper soup, Moi moi, Akara, Efo riro, Puff-puff, Tuwo shinkafa/miyan kuka), ZA (+Braai Boerewors/Pap/Chakalaka, Biltong, Tomatenbredie, Malva pudding, Koeksisters, Umngqusho)

@@ -20,6 +20,7 @@ _AUS_PRAEFIX = [
     '/leben_diskografie/leben/familie/eltern',     # Namen von Privatpersonen bleiben draußen
     '/leben_diskografie/leben/familie/ehen',       # Privatleben (kein Boulevard)
     '/leben_diskografie/leben/familie/hinweis',
+    '/produktionen/alphaville_marian_gold/',      # bewusst kein Querverweis zur Alphaville-Seite (eigenständige Seiten, Wunsch 29.11.)
 ]
 def auslassen(pfad, text):
     if pfad in _AUS or any(pfad.startswith(p) for p in _AUS_PRAEFIX):
@@ -342,7 +343,6 @@ def baue(r, info):
     B.block('links', titel='Selbst nachschlagen', links=[{'t': 'Werkdatenbank der Verwertungsgesellschaft (Autoren je Lied)', 'u': 'https://portal.gema.de/app/repertoiresuche/werksuche'},
                                                           {'t': 'Wikipedia-Liste aller Autorenbeteiligungen und Produktionen', 'u': pr['meta']['quellen'][0]['url']}])
     B.block('punkte', titel='Pseudonyme in den Credits', punkte=pr['meta']['pseudonyme_als_autor_produzent'], intro='Diese Namen stehen in der Liste für Bohlen selbst:')
-    _AUS.add('/produktionen/alphaville_marian_gold')   # bewusst kein Querverweis zur Alphaville-Seite (eigenständige Seiten, Wunsch 29.11.)
 
     # =================== Auftritte ===================
     B = S.bereich('auftritte', 'Auftritte', 'TV, Konzerte, Tourneen & nächste Termine', 'mikro')

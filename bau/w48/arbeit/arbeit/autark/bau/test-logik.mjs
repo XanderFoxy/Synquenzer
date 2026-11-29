@@ -35,5 +35,34 @@ console.log('\nUGREEN 2 Geräte:', u.status, u.zuordnung.map((z) => z.port.name 
 ok(u.status === 'passt' && u.zuordnung.find((z) => z.port.name === 'USB-C1').geraete[0].b.id === 'rodecaster-pro-2', 'RØDECaster an C1');
 const a737 = L.bewerte(PB.modelle.find((m) => m.id === 'anker-737-24k'), zwei, 2, 0, 0.8);
 ok(a737.status === 'teilweise' && a737.nie[0].id === 'tc-helicon-perform-vk', 'Anker 737: 12 V fehlt');
+// --- Sicherheit (Prüf-Runde): Polarität nie „passt“, solange nicht selbst gemessen und Kabel vom Hersteller belegt ---
+const POLART = ['pd_trigger', 'step_up_usb_a', 'netzteil'];
+let polPasst = 0;
+for (const g of G) {
+  const p0 = L.polaritaet(g, null);
+  for (const p of P.produkte) {
+    const r = L.pruefe(p, g, p0);
+    if (p0.hohl && POLART.includes(p.art) && r.stufe === 'passt') { polPasst++; console.log('UNSICHER passt:', g.id, p.asin, r.text); }
+  }
+  const k = L.kabel(g, p0, P.typen);
+  if (p0.hohl && (k.weg.weg === 'pd' || k.weg.weg === 'stepup') && !/messen/.test(k.titel)) { polPasst++; console.log('Kabeltitel ohne „messen“:', g.id, k.titel); }
+  if (p0.sicherheit === 'unsicher' && p0.hohl && k.weg.weg !== 'usb5' && !k.messen && k.weg.weg !== 'ac') { polPasst++; console.log('unsicher, aber nicht messen:', g.id, k.titel); }
+  if (L.weg(g).weg === 'pd' && L.weg(g).direkt && g.polaritaet !== 'usb') { polPasst++; console.log('Hohlbuchse als USB-C-PD:', g.id); }
+}
+ok(polPasst === 0, 'keine unbelegte Polarität als passend (' + polPasst + ')');
+// Selbst gemessen: microARRANGER Mitte + -> myVolts PDT12P1 passt, PDT12N1 passt nicht, DSD (unbelegt) nur bedingt
+const ma = byId['korg-microarranger']; const pm = L.polaritaet(ma, 'p');
+const pr = (asin) => L.pruefe(P.produkte.find((p) => p.asin === asin), ma, pm).stufe;
+ok(pr('B0F7M4BCVW') === 'passt' && pr('B0GRPKZG9T') === 'nein' && pr('B0C58PXB4H') === 'bedingt', 'Messung microARRANGER: ' + [pr('B0F7M4BCVW'), pr('B0GRPKZG9T'), pr('B0C58PXB4H')]);
+ok(!/messen/.test(L.kabel(ma, pm, P.typen).titel) && /gemessen/.test(L.kabel(ma, pm, P.typen).titel), 'gemessen im Kabeltitel');
+// USB-Bus-Gerät mit Hohlbuchse (KeyStep 37) läuft über USB 5 V, nicht über 12-V-PD
+ok(L.weg(byId['arturia-keystep-37']).weg === 'usb5', 'KeyStep 37 über USB 5 V');
+// Anker 25K: 12 V vorsichtig mit 1,5 A -> EssenceFM (2 A) nicht an USB-C
+const a25 = L.bewerte(PB.modelle.find((m) => m.id === 'anker-165w-25k'), [L.bedarfGeraet(byId['kodamo-essencefm'], L.polaritaet(byId['kodamo-essencefm']))], 1, 0, 0.8);
+ok(a25.status === 'nein', 'Anker 25K: EssenceFM 2 A > 1,5 A');
+// Kfz-Buchse sagt „messen“
+const c300 = PB.alternative_powerstation.modelle.find((m) => m.id === 'anker-solix-c300-dc');
+const kfz = L.portKann(c300.ports_app.find((p) => p.typ === 'KFZ'), L.bedarfGeraet(byId['tc-helicon-perform-vk'], L.polaritaet(byId['tc-helicon-perform-vk'])));
+ok(kfz && /messen/.test(kfz.hinweis || ''), 'Kfz-Kabel messen');
 console.log(fehler ? `\n${fehler} FEHLER` : '\nalles OK');
 process.exit(fehler ? 1 : 0);

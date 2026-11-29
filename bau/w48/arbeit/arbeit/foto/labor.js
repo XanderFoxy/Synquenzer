@@ -588,7 +588,7 @@ void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   float br = vBremse(K(k2, s.x).r, eps.x)*vBremse(K(k3, s.y).r, eps.y);
   vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
   aus = vec4(b2, b3, br, mo); }`,
-  lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
+  lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm; uniform sampler2D mmW;
 uniform int mitMk; uniform int mitHaut; uniform int mitLf; uniform int zeige;
 uniform float st; uniform float s1; uniform float eps1; uniform float praez; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv; uniform vec3 spr;
 uniform vec4 reg; uniform float seiten;
@@ -639,6 +639,9 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // an harten Kanten (große örtliche Spanne) bleibt die Summe der Bänder im örtlichen Min/Max → kein heller/dunkler Saum
   //    (dort auch leiser: an steilen Kanten kippen sonst Nachbarpixel – Tonwert-Umkehr)
   float hk = smoothstep(0.08, 0.24, span), bb = (bS + bD)*(1.0 - 0.75*hk), bk = clamp(l + bb, mn.x - 0.004, mn.y + 0.004) - l;
+  //    kein Saum neben großen Flächen: die Bänder bleiben im Min/Max eines Fensters in Struktur-Größe (Hintergrund neben dem dunklen
+  //    Hemd wird nicht heller als der Hintergrund selbst); in Gesicht und Texturen ist das Fenster weit genug für den Kontrast
+  { vec2 w = K(mmW, 2.0).rg, sp = vec2(w.y - w.x); float dw = 0.006 + 0.08*sp.x; bb = clamp(l + bb, w.x - dw, w.y + dw) - l; }
   float e = eL + rr*mix(bb, bk, hk);
   // 4) sanfte S-Kurve (Tiefe, kein HDR-Look)
   float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kurve*st*sk*(1.0 - 0.5*Hs);
@@ -958,6 +961,9 @@ function rendereLichtform(ctx, ein, s, maske) {
   if (w.st <= 0 && !zeige) return ein;
   const px = ctx.pxProQuelle || 1, ks = ctx.kurzeSeite, Lt = luma(ctx, ein);
   const k1 = gfKoeff(ctx, Lt, Math.max(1.5, RLF[0] * ks), LF_EPS[0]), mm = minmax(ctx, Lt, klemme(Math.round(Math.max(1, RLF[0] * ks * 0.5)), 1, 4));
+  // Min/Max-Hülle in Struktur-Größe (halbe Auflösung, Radius ≈ 1,2 % der kurzen Seite)
+  const Lh = ctx.pass(prog(ctx, 'halb'), {}, { ein: Lt }, 'r16f', ctx.temp('r16f', Math.ceil(Lt.b / 2), Math.ceil(Lt.h / 2)));
+  const mmW = minmax(ctx, Lh, klemme(Math.round(RLF[1] * ks * 0.5), 1, 8)); ctx.frei(Lh);
   const mkT = p.karte ? ctx.raster(p.karte) : null, mk = ist1x1(mkT) ? null : mkT, ht = hautTex(ctx);
   const lf = ctx.karte('labor-lf:' + (mk ? p.karte : '-'), lfKarte(mk ? p.karte : null));
   const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
@@ -968,12 +974,12 @@ function rendereLichtform(ctx, ein, s, maske) {
     gD: [w.gD[0] * klemme((RLF[0] * ks / 2.5) ** 2, 0, 1), w.gD[1] * klemme((RLF[1] * ks / 5) ** 2, 0, 1), w.gD[2]],
     tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve, spr: w.spr,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
-  }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });
-  for (const t of [Lt, k1.tex, mm]) ctx.frei(t);
+  }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm, mmW });
+  for (const t of [Lt, k1.tex, mm, mmW]) ctx.frei(t);
   if (zeige) ctx.anzeigeFertig = true;
   return maskiere(ctx, ein, o, maske);
 }
-function randLichtform(s, ks) { return Math.ceil(3 * Math.max(1.5, RLF[0] * ks)) + 12; }
+function randLichtform(s, ks) { return Math.ceil(3 * Math.max(1.5, RLF[0] * ks) + 2 * RLF[1] * ks) + 16; }
 
 /**
  * Motiv-Karte (CPU, klein): wo liegt das Bildwichtige? Gesichter (+ Körper darunter), Personenmaske (falls vorhanden),
