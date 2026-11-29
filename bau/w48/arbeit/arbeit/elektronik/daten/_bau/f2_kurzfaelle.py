@@ -55,11 +55,11 @@ FAELLE = [
   },
   "symptom": "Kein Ton, nur ein Kanal, dumpfer Klang oder das Band läuft nicht oder leiert.",
   "ursachen": [
-   F("Cinch-Kabel lose oder falscher Eingang am Verstärker.", "belegt", ["sn-onech"]),
+   F("Cinch-Kabel lose oder falscher Eingang am Verstärker.", "unbelegt-typisch", []),
    F("Tonköpfe verschmutzt oder magnetisiert.", "belegt", ["fixit-cass"]),
    F("Antriebsriemen ausgeleiert oder zu klebriger Masse zerfallen.", "belegt", ["mc-riemen"]),
    F("Andruckrolle verhärtet.", "belegt", ["ew-tapedeck"]),
-   F("Ein Kanal: kalte Lötstelle, defekter Elko oder fehlende Versorgung einer Kanalhälfte.", "belegt", ["ak-onech", "sn-onech"]),
+   F("Ein Kanal: kalte Lötstelle, defekter Elko oder fehlende Versorgung einer Kanalhälfte.", "teilweise", ["ak-onech", "sn-onech"], hinweis="Zuordnung der Einzelaussagen zu den Threads aus Suchauszug."),
    F("Schmutzige Umschalter (Wiedergabe/Aufnahme, Bandsorte).", "unbelegt-typisch", [], verweis="fehler:potis-schalter")
   ],
   "plan": [
@@ -68,7 +68,7 @@ FAELLE = [
    {"nr": 3, "titel": "Reinigen", "tun": ["Tonköpfe, Tonwelle und Andruckrolle mit Wattestäbchen und Isopropanol reinigen.", "Spiritus kann manche Andruckrollen angreifen; verhärtete Rollen ersetzen."], "quellen": ["ew-tapedeck", "fixit-cass"]},
    {"nr": 4, "titel": "Entmagnetisieren", "tun": ["Köpfe mit einer Entmagnetisierdrossel behandeln (Gerät aus, Kassetten weit weg)."], "quellen": ["fixit-cass"]},
    {"nr": 5, "titel": "Ein Kanal fehlt", "tun": ["Bei Auto-Reverse in beide Richtungen testen: Fehlt der Kanal in beiden, liegt es eher an der Elektronik als am Kopf.", "Kopfkabel, Lötstellen und Elkos des fehlenden Kanals prüfen, Versorgungsspannung beider Kanäle vergleichen."], "verweise": ["fehler:kalte-loetstelle", "fehler:elkos"], "quellen": ["ak-onech", "sn-onech", "sam-audio"]},
-   {"nr": 6, "titel": "Einstellen und testen", "tun": ["Nach Arbeiten am Kopf kann der Azimut verstellt sein; mit bekannter Kassette Klang beider Kanäle vergleichen."], "quellen": ["sn-onech"]}
+   {"nr": 6, "titel": "Einstellen und testen", "tun": ["Nach Arbeiten am Kopf kann der Azimut verstellt sein; mit bekannter Kassette Klang beider Kanäle vergleichen."]}
   ],
   "ersatz": [
    F("Riemensätze und Andruckrollen gibt es für viele Modelle im Handel; Maß des alten Riemens oder Modellnummer angeben.", "teilweise", ["ew-tapedeck"])
