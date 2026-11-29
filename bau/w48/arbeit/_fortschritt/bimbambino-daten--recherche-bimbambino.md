@@ -20,3 +20,4 @@ Stand: Start (2026-11-29)
 - 03:10 Notizen erweitert (WebSearch-Belege). Nächster: Vampy, Kabel1-Ära, Videos, Logo/Farben
 - 03:20 Notizen: Kabel-Ära, Vampy, Videos, Volldampf voraus. Nächster: Commons-Bilder, Kabel1-Serien, JSON schreiben
 - 03:30 Sendezeiten-Belege (yuma-city) notiert. Nächster: Liste von Tele-5-Sendungen (de-WP), dann JSON bauen
+- 03:40 Bilder+Liste+David notiert. Nächster: Verfügbarkeit (Suche), dann JSON schreiben: .../arbeit/fanseiten/daten/bimbambino.json

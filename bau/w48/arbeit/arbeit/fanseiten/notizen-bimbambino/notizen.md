@@ -49,3 +49,8 @@
 - cinesg.de/upfronts/tele5chronicle.htm: 11.01.1988 Tele 5 Start (löst musicbox ab); Jan 1988 erste BBB
 - wunschliste wannliefwas kabel-eins 1993: Captain Future 21.01.1993–30.09.1993
 - fernsehserien Kommentar: Kabelkanal 16.01.1993–23.12.1994, ab 24.12.1994 Kabel 1 (Umbenennung)
+## de-WP "Liste von Tele-5-Sendungen" (Jahre bei Tele 5) -> tele5_liste_kinder.txt
+- Raccoons dort 1990 (Artikel sagt 1987–1992) ; Schlümpfe 1989–1992; Saber Rider 1988–1992(?); Chuck der schlaue Biber 1988–1991; Adolar 1988–1990; Alvin 1988/1991; Bravestarr 1989–91; Gil und Joe 1989; kleine Strolche 1988/1990; Mein kleines Pony 1988; Odysseus 31 1990,1992; She-Ra 1989/1992; Familie Robinson 1991–92
+- Bilder frei: Gundis Zambo Diva 2008 (CC BY 3.0, Klaus Mueller); Wolfgang Binder 6142 (CC BY-SA 3.0, Harald Bischoff); Alexa Hennig von Lange Buchmesse 2026 (CC BY-SA 3.0, Elena Ternovaja); Tele 5 Logo 1992 (PD Schöpfungshöhe, aber Marke) -> roh/bilder_personen.json
+- David der Kabauter: 52 Folgen (2 Serien a 26), Musik Javier Losada, Synchro H.W. Film München, Regie/Buch Hendrik Wiethase, Sprecher Fred Maire (David), Anita Höfer (Lisa); DE 1989 RTLplus
+- Bobobobs moviepilot nennt 16.05.1988 Erstausstrahlung (widerspricht Wikidata Okt 1988) -> unsicher; JustWatch: nur kostenpflichtig
