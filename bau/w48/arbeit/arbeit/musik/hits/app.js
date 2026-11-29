@@ -202,7 +202,8 @@
     var id = d.id;
     var ks = (d.k || []).filter(function (k) { return sicher(k.u); });
     var k1 = ks.filter(function (k) { return k.s === 1; })[0] || ks[0];
-    var weitere = ks.filter(function (k) { return k !== k1; });
+    // Auf der Karte je Stufe nur ein Knopf (erste Stufe 2, erste Stufe 3); alle Wege stehen im Hintergrund
+    var weitere = [2, 3].map(function (st) { return ks.filter(function (k) { return k !== k1 && k.s === st; })[0]; }).filter(Boolean);
     var hc = hauptChart(d);
     var jahr = jahrIn(d, jz);
     var andereJahre = (d.jj || []).filter(function (j) { return j !== jahr; });
@@ -226,7 +227,7 @@
     }
     if (weitere.length) {
       h += '<div class="leiter" aria-label="Wenn das Original fehlt">';
-      weitere.slice(0, 2).forEach(function (k) {
+      weitere.forEach(function (k) {
         h += '<a class="s' + k.s + '" href="' + esc(k.u) + '" target="_blank" rel="noopener noreferrer"><span class="nr">' + k.s + '</span><span>' + STUFE[k.s].name + '<small>' + esc(stufeLabel(k, d)) + '</small></span></a>';
       });
       h += '</div>';

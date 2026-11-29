@@ -27,3 +27,8 @@ Start: 2026-11-29
 ## Stand 3
 - ERLEDIGT: hits-pruef/fix_daten.py ausgeführt (idempotent; Originale in hits-pruef/sicherung/). 146 Änderungen in daten/charts-*.json
 - NÄCHSTER: bau.py (Links neu kodieren, http->https, TikTok, Remix-Hinweise), app.js Leiter je Stufe, sw.js hit-archiv-2, neu bauen, Test
+## Stand 4
+- ERLEDIGT: fix_daten.py Abschnitt 6 (Pretty Belinda/JJF/Wig-Wam Sammlung->Stufe3, Faded NCS->Different World, I Like Albumname, Cold Heart ohne erfundene Urfassung)
+- ERLEDIGT bau.py: such_url() kodiert alle Suchlinks (0 kaputte), quelle_url http->https, TikTok->Kurzvideo-Plattform, Remix-Hinweise, mischen(): Sammlung aus Nebenquelle nie Stufe 2 (Original bau.py in hits-pruef/sicherung/)
+- ERLEDIGT app.js: Karte je Stufe ein Knopf (2 und 3); sw.js VERSION hit-archiv-2; node --check ok
+- NÄCHSTER: Playwright-Test (hits-bau/test.js ansehen/anpassen), 44px, offline, Startdatengröße, Bericht

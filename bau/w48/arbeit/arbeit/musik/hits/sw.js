@@ -3,7 +3,7 @@
  * damit das Update auf dem iPhone ankommt. Jahrzehnt-Dateien werden erst beim ersten Öffnen geladen
  * und dann für offline behalten (Cache je Version).
  */
-var VERSION = 'hit-archiv-1';
+var VERSION = 'hit-archiv-2';
 var SCHALE = 'schale-' + VERSION;
 var DATEN = 'daten-' + VERSION;
 var LISTE = [
