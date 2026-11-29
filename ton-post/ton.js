@@ -34,7 +34,14 @@ const sag = (t) => { const l = $('live'); l.textContent = ''; setTimeout(() => {
 let wecker = null; // vorzeitiges Ende einer Pause (online / sichtbar)
 function pause(ms) { return new Promise((r) => { const t = setTimeout(fertig, ms); function fertig() { clearTimeout(t); if (wecker === fertig) wecker = null; r(); } wecker = fertig; }); }
 addEventListener('online', () => wecker && wecker());
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { if (wecker) wecker(); if (laeuft) wach(true); } });
+// Zurück in der App (nach App-Wechsel, Sperre, Anruf): Pause sofort beenden; hängt der laufende Teil seit dem Weggehen
+// (iOS friert die Verbindung im Hintergrund ein, ohne Fehler zu melden), diesen Teil gleich neu starten statt bis zu 60 s zu warten.
+let laufenderTeil = null;
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible') return;
+  if (wecker) wecker(); if (laeuft) wach(true);
+  if (laufenderTeil && fluss.zuletzt && Date.now() - fluss.zuletzt > 4000) laufenderTeil();
+});
 async function online() {
   while (navigator.onLine === false) { netzMeldung(true); await pause(15000); }
 }
@@ -250,7 +257,9 @@ const zahl = (x) => (typeof x === 'number' && isFinite(x)) ? x : (typeof x === '
 function put(url, body, fort) {
   return new Promise((fertig) => {
     const x = new XMLHttpRequest(); let letzte = Date.now(), aus = false;
-    const ende = (r) => { if (aus) return; aus = true; clearInterval(wache); fluss.zuletzt = 0; fertig(r); };
+    const ende = (r) => { if (aus) return; aus = true; clearInterval(wache); fluss.zuletzt = 0; if (laufenderTeil === neu) laufenderTeil = null; fertig(r); };
+    const neu = () => { if (aus) return; ende({ neu: true, status: 0 }); try { x.abort(); } catch { /* egal */ } };
+    laufenderTeil = neu;
     const wache = setInterval(() => { if (Date.now() - letzte > 60000) { try { x.abort(); } catch { /* egal */ } ende({ netz: true, status: 0 }); } }, 5000);
     x.open('PUT', url); fluss.zuletzt = Date.now();
     x.setRequestHeader('content-type', 'application/octet-stream');
@@ -271,6 +280,7 @@ async function putSicher(url, body, fort) {
     await online();
     const r = await put(url, body, fort);
     if (r.ok) { netzMeldung(false); langsam(false); return; }
+    if (r.neu) { langsam(false); fort(0); continue; }   // nach Rückkehr in die App: denselben Teil sofort noch mal
     if (r.status === 409 || /already exists|duplicate/i.test(r.text || '')) { netzMeldung(false); return; } // Teil liegt schon da
     if ((r.status === 400 || r.status === 401 || r.status === 403) && /exp|jwt|token|signature|unauthori/i.test(r.text || '')) throw new Abgelaufen();
     if (r.netz) { langsam(false); netzMeldung(true); }
