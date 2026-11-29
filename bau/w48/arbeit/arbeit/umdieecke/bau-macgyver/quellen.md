@@ -13,3 +13,10 @@
 - BfR: rohen Teig nicht essen (STEC/EHEC im Mehl), Kinder/Immungeschwächte ganz verzichten; Händewaschen https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue
 ## Ei-Ersatz
 - Leinsamen 1 EL gemahlen + 3 EL Wasser, ~10 min quellen https://www.lecker.de/ei-ersatz-beim-backen-12-vegane-alternativen-69804.html ; dm https://www.dm.de/tipps-und-trends/food/vegan/veganer-eiersatz-1688486 ; Öko-Test Übersicht https://www.oekotest.de/essen-trinken/kuchen-und-kekse-backen-ohne-ei-so-lasst-sich-ei-ersetzen_600705_1.html ; Verbraucherzentrale Backzutaten ersetzen https://www.verbraucherzentrale.de/node/12366 ; Aquafaba Angaben schwanken (3 EL ~ 1 Eiweiß für Schnee)
+## Topfdeckel / Wasserkocher
+- Deckel spart: VZ NRW bis zu 65 % (Leseprobe) https://shop.verbraucherzentrale.de/media/2b/62/91/1742390659/Leseprobe%20Einfach%20nachhaltig%201A.pdf ; Öko-Test Ø ~40 %; dena: ohne Deckel ~3x Energie (Verivox) https://www.verivox.de/strom/nachrichten/energie-sparen-in-der-kueche-nicht-ohne-deckel-kochen-24229/
+- Wasserkocher: UBA rät für Teewasser https://www.umweltbundesamt.de/en/herd-kochfelder ; Öko-Test: für Nudelwasser kein Vorteil (0,41 kWh gleich) https://www.oekotest.de/freizeit-technik/kann-man-mit-dem-wasserkocher-energie-sparen_13190_1.html
+## Eier dämpfen
+- 2 Finger hoch kochendes Wasser + Deckel, ähnlich schnell (Vattenfall-Test) https://www.vattenfall.de/infowelt-energie/energie-sparen/eier-energiesparend-kochen-diese-methode-ist-die-beste ; Zeiten Topf 5/7/10 min (M) https://www.lecker.de/eier-kochen-so-einfach-gehts-50565.html
+## Geflügel
+- BfR: überall (auch Kern) mind. 2 min 70 °C; kein rosa Fleisch/Saft https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-infektionen-mit-campylobacter.pdf ; https://www.bfr.bund.de/presseinformation/mehr-salmonellen-infektionen-in-europa-hygieneregeln-helfen-gefluegel-sicher-zuzubereiten/
