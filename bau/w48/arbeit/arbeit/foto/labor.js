@@ -957,7 +957,9 @@ function rendereLichtform(ctx, ein, s, maske) {
   const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
   const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
   const o = ctx.pass(prog(ctx, 'lichtform'), {
-    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], praez: p.mess?.person ? 1 : 0, ev: w.ev, gD: w.gD,
+    mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, mitLf: lf ? 1 : 0, zeige: zeige ? 1 : 0, st: w.st, s1: k1.s, eps1: LF_EPS[0], praez: p.mess?.person ? 1 : 0, ev: w.ev,
+    // feinste Stufe erst, wenn sie mindestens 2,5 Pixel breit ist (Probebilder/Miniaturen: sonst Pixel-Schärfung mit Tonwert-Umkehr)
+    gD: [w.gD[0] * klemme((RLF[0] * ks / 2.5) ** 2, 0, 1), w.gD[1], w.gD[2]],
     tau: [Math.max(0.003, 2.2 * 1.9 * sig * 0.5), 0.002], satt: w.satt, fuell: w.fuell, kurve: w.kurve, spr: w.spr,
     pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), reg, seiten: gesB / gesH,
   }, { ein, Lt, k1: k1.tex, lf: lf || Lt, mk: mk || Lt, haut: ht || Lt, mm });
@@ -1292,6 +1294,9 @@ export async function lichtformVorbereiten(app, opts = {}) {
   const G = await import('./grenze.js'), umk = (b) => G.tonPruefung(vorher, b, { nurClip: true }).werte.umkehr;
   let pr = tonPruefung(vorher, best.bild), u = umk(best.bild);
   for (let r = 0; r < 3 && (pr.clipNeu > 0.0005 || pr.farbton > 1.5 || u > 2.5); r++) { best.kal *= 0.75; best.bild = await probe(best.kal); pr = tonPruefung(vorher, best.bild); u = umk(best.bild); best.q = oertlicherKontrast(best.bild, gew, 16) / Math.max(lc0, 1e-3); }
+  // dieselbe Prüfung wie die App danach (Probebild der Grenze): hält sie nicht, Bänder etwas leiser – so bleibt der erste Tipp voll
+  const klein = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, G.PROBE_KANTE, { roh: true }), v0 = await klein(andere);
+  for (let r = 0; r < 3; r++) { const g = G.tonPruefung(v0, await klein([...andere, lichtformSchritt({ ...basis, staerke: 100, kal: best.kal })])); if (g.ok) break; best.kal *= 0.75; }
   return { ...basis, kal: Math.round(best.kal * 1000) / 1000,
     pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), umkehrPromille: u, ms: Math.round(performance.now() - t0) } };
 }

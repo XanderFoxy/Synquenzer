@@ -790,6 +790,11 @@ details.warum summary{font-family:var(--serif);font-weight:900;text-transform:up
   .titelblatt h1{font-size:44px}
   .ut{scroll-margin-top:128px}
 }
+/* Kleine Handys (unter 400 px): Beschriftungen der Leiste etwas enger, damit sie im Knopf bleiben */
+@media (max-width:400px){
+  .messer{padding-left:max(4px,env(safe-area-inset-left));padding-right:max(4px,env(safe-area-inset-right))}
+  .messer a{font-size:10px;letter-spacing:-.1px}
+}
 @media (prefers-reduced-motion:reduce){
   .messer a,.messer a svg{transition:none}
 }

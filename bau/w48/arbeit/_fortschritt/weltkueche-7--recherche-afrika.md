@@ -19,6 +19,7 @@ mittel: GH(+Banku/Tilapia, Kelewele, Red red), SN(+Thiakry, Soupou kandja, Fatay
 klein: je +1..2, Referenz fehlt bei: BJ?, BF (Riz gras), TD (Boule), KE ok, LR (Dumboy), ML ok, NE (Dambou), RW (Isombe), ZM (Nshima mit Ifisashi vorhanden?), SS (Kisra), MR (Thieboudienne mauretanisch), GN (Poulet yassa->SN, Streit)
 
 ## Fertige Länder (Bausteine)
-AO GQ ET BJ BW BF BI CV CD CG GA DJ CI ER SZ GM GH GN GW CM KE KM LS LR MG MW ML MR MU MZ NA NE NG RW ZM  (CG=Muamba nsusu als eigene Fassung; BW Magwinya gestrichen wg. Doppelung mit Puff-puff)
+AO GQ ET BJ BW BF BI CV CD CG GA DJ CI ER SZ GM GH GN GW CM KE KM LS LR MG MW ML MR MU MZ NA NE NG RW ZM ST SN SC SL SO  (CG=Muamba nsusu als eigene Fassung; BW Magwinya gestrichen wg. Doppelung mit Puff-puff)
 - Nächste: KE KM LS LR MG MW ML MR MU MZ NA NE NG RW ZM ST SN SC SL ZW SO ZA SS TZ TG TD UG CF (NG ohne Moin moin wg. Koki)
 - MR nutzt referenz.verweis {iso2:SN, gericht} (bauen.py gepatcht, akzeptiert verweis). zeit_min ohne Gär-/Ruhezeiten > 2 h.
+- Rest: ZW(+Madora, Korrektur Quelle Zimbabwean_cuisine->Zimbabwe), ZA(6), SS(verweis SD Kisra + Gurassa), TZ(Pilau, Mtori), TG(verweis GH Fufu + Koklo meme), TD(Boule+Mulah), UG(Rolex), CF(Kanda ti nyma). Danach bauen.py + URL-Prüfung
