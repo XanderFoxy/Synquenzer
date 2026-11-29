@@ -157,8 +157,8 @@
       teile.push({ y: p.y + 30, s: schleife(p.x, p.y + 4, s, (w > 180 ? -8 : 6)) });
     });
     // Kerzen
-    var hoehe0 = 150, licht = '';
-    var heilig = tn(L.jahr, 12, 24), ende = tn(L.jahr + 1, 1, 6);
+    var hoehe0 = 150, licht = '', flammen = [];
+    var ende = tn(L.jahr + 1, 1, 6);
     KERZEN_WINKEL.forEach(function (w, idx) {
       var t = w * Math.PI / 180;
       var x = cx + rx * Math.cos(t), yb = cy + ry * Math.sin(t) - 12;
@@ -176,15 +176,11 @@
         (an ? '<ellipse cy="' + (-h + 0.5) + '" rx="15" ry="3.6" fill="#ffc6a8" opacity=".75"/>' : '') +
         (gebrannt > 1 ? '<path d="M-15 ' + (-h + 2) + 'q2 9 .5 17q-2.2 4.5 -4.2 0q-.6 -9 .2 -17z" fill="#d8484a"/><path d="M12 ' + (-h + 3) + 'q1.6 6 .4 11q-1.8 3 -3.4 0q-.3 -6 .4 -11z" fill="#d8484a"/>' : '') +
         '<path d="M0 ' + (-h - 1) + 'q-1 -5 .6 -10" fill="none" stroke="#2b1a10" stroke-width="2.4" stroke-linecap="round"/>' +
-        '<g class="flammen-gruppe" transform="translate(0 ' + (-h - 9) + ')">' +
-        '<circle class="schein" cy="-16" r="66" fill="url(#schein)" style="animation-delay:' + verz + '"/>' +
-        '<path class="heiss" d="M0 -62C9 -40 14 -24 12 -12C10 -3 5 3 0 3C-5 3 -10 -3 -12 -12C-14 -24 -9 -40 0 -62Z" fill="url(#flammeG)"/>' +
-        '<path class="flamme" d="M0 -46C6 -30 10 -18 9 -9C8 -2 4 2 0 2C-4 2 -8 -2 -9 -9C-10 -18 -6 -30 0 -46Z" fill="url(#flammeG)" style="animation-delay:' + verz + '"/>' +
-        '<path class="flamme-innen" d="M0 -21C3 -13 5 -7 4 -2.5C3 .8 1.5 2 0 2C-1.5 2 -3 .8 -4 -2.5C-5 -7 -3 -13 0 -21Z" fill="url(#kernG)" style="animation-delay:' + verz + '"/>' +
-        '<circle class="funke" cx="-3" cy="-40" r="2.2" fill="#ffe7a0" style="--fx:-14px"/><circle class="funke" cx="2" cy="-44" r="1.8" fill="#fff3c4" style="--fx:10px"/>' +
-        '<circle class="funke" cx="0" cy="-36" r="1.6" fill="#ffd27a" style="--fx:-4px"/><circle class="funke" cx="4" cy="-38" r="2" fill="#ffe7a0" style="--fx:18px"/>' +
-        '</g></g>';
+        '</g>';
       teile.push({ y: yb - 6, s: g });
+      // Flammen liegen als eigene kleine Ebenen über dem (ruhenden) Kranz-Bild: so flackern sie auf der Grafikkarte,
+      // ohne dass der ganze Kranz bei jedem Bild neu gezeichnet werden muss.
+      flammen.push({ i: idx, x: x, y: yb + s * (-h - 9), s: s, an: an, verz: verz });
       if (an) licht += '<ellipse cx="' + x.toFixed(1) + '" cy="' + (yb + 4).toFixed(1) + '" rx="' + (86 * s).toFixed(0) + '" ry="' + (30 * s).toFixed(0) + '" fill="url(#bodenlicht)"/>';
     });
     teile.sort(function (a, b) { return a.y - b.y; });

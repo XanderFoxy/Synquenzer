@@ -51,7 +51,7 @@ def en_box(w):
     erste = boxen[0]
     if f is None:
         return {'passt': False, 'vorlage': {k: klar(erste.get(k, '')) for k in ['name', 'artist', 'released', 'album', 'label']}}
-    r = {k: klar(f.get(k, '')) for k in ['name', 'type', 'artist', 'album', 'from album', 'ep', 'released', 'label', 'b-side', 'format', 'a-side']}
+    r = {k: klar(f.get(k, '')) for k in ['name', 'type', 'artist', 'album', 'from album', 'ep', 'released', 'label', 'b-side', 'format', 'a-side', 'writer', 'genre']}
     raw_alb = f.get('album') or f.get('from album') or ''
     r['album_link'] = link_ziel(raw_alb)
     r['misc_raw'] = f.get('misc', '')

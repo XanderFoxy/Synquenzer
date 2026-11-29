@@ -3,7 +3,7 @@
 // (daten/app/k-<kontinent>.json) kommen erst, wenn man ein Gericht öffnet.
 'use strict';
 (() => {
-  const FASSUNG = '5';
+  const FASSUNG = '6';
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
