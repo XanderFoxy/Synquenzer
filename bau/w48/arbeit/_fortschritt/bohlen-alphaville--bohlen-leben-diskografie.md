@@ -17,3 +17,9 @@ Web-Recherche starten (Wikipedia de/en).
 - Parser werkzeug/ld_parse.py -> ld-teil-mt-de.json (12 Studioalben, 8 Kompilationen, 21 Singles), ld-teil-bs-de.json (13 Alben, 27 Singles) mit Datum, Label, chart_de
 - de_Dieter_Bohlen.wiki gelesen (Leben: geb. 7.2.1954 Berne, Intersong, Monza 1978, Steve Benson 1980, Sunday 1981, Pseudonyme)
 - Nächster Schritt: Discogs-API (Katalognummern, Maxis, Credits), en-wiki MT (Autoren/Produzenten)
+
+## Update 2
+- Discogs, MusicBrainz, offiziellecharts, hitparade.ch: vom Proxy gesperrt (403/ENOTFOUND). Nur Wikipedia per curl action=raw (API ratenbegrenzt -> werkzeug/ld_fetch.py holt einzeln mit Pause).
+- roh/en_seiten_mt_bs.json (54 en-Artikel MT/BS Singles+Alben), ld-teil-en-infobox.json (Autoren, Produzenten, Label, B-Seite)
+- roh/en_tracklistings.txt: Maxi-Formate mit Katalognummern (Hansa 6xx xxx, 74321 ...), Album-Tracklisten mit Autoren (Anders-Titel auf Alone/Dragon/America/Victory)
+- Nächster Schritt: restliche BS-Single-Artikel holen, dann JSON-Bau-Skript werkzeug/ld_bau.py

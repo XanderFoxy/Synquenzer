@@ -24,3 +24,4 @@ Arbeitsordner: .../scratchpad/arbeit/umdieecke/app/  (Bausteine: .../umdieecke/b
 - Nächster: bau-app/test-b.cjs schreiben + laufen lassen, Prüfbilder ansehen
 - 06:10 test-b.cjs: 3 Größen x 7 Schritte ALLES OK (Finder Draht biegen->Büroklammer, Rechner 819/983/227/324/180 €, Teilen+Kopieren, #k01/#kniff-z15, 19 Erzählkarten, 14 Bücher). Nächster: A-Test erneut, Prüfbilder ansehen
 - 06:20 Feinschliff: Geschichten-Kapitel-Wörter (wahre Geschichten, stärkste Geschichte), keine Zeitmarke an Geschichten, Toast weg beim Seitenwechsel, 'MacGyver-Denken'->'Bastler-Denken' (werkzeuge.py). Neu gebaut, Test läuft.
+- 06:25 FERTIG. test-b.cjs ALLES OK (3 Größen), test.cjs (A) ALLES OK. Prüfbilder bau-app/bilder/b-*.png angesehen (Start, Finder, Rechner, Karte, Not, Bücher, quer). Bericht abgegeben.
