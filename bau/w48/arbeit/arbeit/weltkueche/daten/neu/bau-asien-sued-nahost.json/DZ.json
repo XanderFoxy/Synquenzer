@@ -1,0 +1,85 @@
+{
+"land": "Algerien", "iso2": "DZ",
+"referenz": {
+ "name_des_gerichts": "Couscous mit Lamm und Gemüse",
+ "schon_vorhanden": true,
+ "warum": "Couscous gilt in Algerien als Nationalgericht und wurde 2020 auf gemeinsamen Antrag von Algerien, Marokko, Mauretanien und Tunesien von der UNESCO als immaterielles Kulturerbe anerkannt. Ehrlich zum Streit: Der ganze Maghreb beansprucht Couscous; als zweites algerisches Nationalgericht wird die Nudelspeise Rechta genannt, die hier ergänzt wird.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Algeria: couscous, rechta|https://en.wikipedia.org/wiki/National_dish", "UNESCO: Couscous|https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Rechta (handgeschnittene Nudeln mit Huhn und weißer Soße)",
+  "original": "Rechta (رشتة); berberisch Tarechta",
+  "kurz": "Hauchdünne, von Hand geschnittene Grießnudeln, gedämpft und mit einer hellen, zimtduftenden Hühnerbrühe mit Kichererbsen und weißen Rüben übergossen – das Festessen von Algier.",
+  "herkunft": "Rechta ist das Symbolgericht der Küche von Algier und auch in Blida und Constantine eine Spezialität. Der Name geht auf das persische „rishta“, Faden, zurück, das in vielen Sprachen für Nudeln steht. In Algier und Blida wird Rechta mit Huhn, Kichererbsen und weißen Rüben in einer hellen Soße mit weißem Pfeffer und Zimt serviert; in Constantine ist die Soße oft rot mit Tomate. Rechta gilt als Festtagsessen für Hochzeiten und religiöse Feiertage, etwa das Fest des Fastenbrechens.",
+  "urrezept": "Aus Hartweizengrieß und Wasser wird ein Teig dünn ausgerollt, in feine Streifen geschnitten und wie Couscous über Brühe im Couscoussier gedämpft. Dazu kocht man Huhn mit Zwiebeln, Kichererbsen, weißen Rüben, Zimt, weißem Pfeffer und Butter zu einer hellen Soße.",
+  "heute": "Fertige Rechta-Nudeln gibt es zu kaufen; manche kochen sie wie Pasta statt sie zu dämpfen. In der Diaspora ist Rechta ein beliebtes Gericht für Feiertage.",
+  "echt_tipps": ["Die Nudeln dämpfen statt kochen – sie werden dann zart und kleben nicht", "Die Soße hell halten: weißer Pfeffer statt schwarzem, keine Tomate (Art von Algier)", "Eine Zimtstange in die Brühe", "Weiße Rüben und Kichererbsen gehören dazu"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Hähnchenteile mit Knochen", "2|EL|Butter", "2|EL|Olivenöl", "1|Stück|Zwiebel, gerieben", "1|Stück|Zimtstange", "1|TL|weißer Pfeffer", "2|TL|Salz", "2|l|Wasser", "1|Dose|Kichererbsen (400 g), abgetropft", "3|Stück|weiße Rüben (Navetten), geviertelt", "500|g|Rechta-Nudeln oder sehr dünne Bandnudeln aus Hartweizen", "1|EL|Butter für die Nudeln", "1|TL|Zimt, gemahlen, zum Bestreuen"],
+  "portionen": 6,
+  "schritte": [
+   "Butter und Öl im Topf erhitzen, Hähnchen, Zwiebel, Zimtstange, weißen Pfeffer und Salz zugeben und 5 Minuten anschwitzen, ohne zu bräunen.",
+   "Wasser zugießen, aufkochen und 30 Minuten köcheln. Rüben und Kichererbsen zugeben und 20 Minuten weiterköcheln.",
+   "Die Nudeln leicht ölen und im Dampfeinsatz über der Brühe 10 Minuten dämpfen, mit etwas Brühe beträufeln, auflockern und weitere 10 Minuten dämpfen. (Alternativ wie Pasta knapp gar kochen.)",
+   "Nudeln mit Butter vermengen und auf eine große Platte geben.",
+   "Hähnchen, Rüben und Kichererbsen auf die Nudeln setzen, mit reichlich heißer Brühe übergießen und mit Zimt bestreuen."
+  ],
+  "zeit_min": 75, "schwierigkeit": "mittel",
+  "quellen": ["Rechta – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Rechta", "Algerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Algerian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Algeriens und Frankreichs kaum bekannt."
+ },
+ {
+  "name": "Chorba Frik (Suppe mit grünem Röstweizen)",
+  "original": "Chorba frik (شوربة فريك)",
+  "kurz": "Eine kräftige, tomatige Lamm-Suppe mit geröstetem grünem Weizen, Kichererbsen, Koriander und Minze – Algeriens beliebte Suppe für den Ramadan und den Winter.",
+  "herkunft": "Chorba Frik wird in Algerien und Tunesien gekocht. Frik (international auch Freekeh) ist Weizen, der noch grün geerntet, geröstet, gerieben und getrocknet wird; er gibt der Suppe ihren rauchig-nussigen Geschmack. In Algerien ist Chorba Frik besonders im Ramadan und in den Wintermonaten beliebt; gegessen wird sie mit Brot.",
+  "urrezept": "Lammfleisch wird mit Zwiebeln, Knoblauch und Tomaten angebraten, mit Wasser aufgegossen und mit Kichererbsen, Karotten und Gewürzen gekocht. Frik wird eingerührt und köchelt, bis die Suppe sämig ist; zum Schluss kommen Koriandergrün und getrocknete Minze dazu.",
+  "heute": "Manche nehmen Rind oder Huhn; Frik gibt es in arabischen Läden und Bioläden als Freekeh.",
+  "echt_tipps": ["Frik vorher waschen, er bringt sonst Spelzenreste mit", "Mit Tomatenmark und Tomaten kräftig rot kochen", "Frischer Koriander und getrocknete Minze gehören unbedingt dazu", "Mit Zitronenspalten servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Lammfleisch (Schulter), klein gewürfelt", "3|EL|Olivenöl", "1|Stück|Zwiebel, fein gehackt", "2|Zehen|Knoblauch, gehackt", "2|EL|Tomatenmark", "2|Stück|Tomaten, gerieben", "1|Stück|Karotte, gewürfelt", "1|Stück|Selleriestange, gewürfelt", "1|Dose|Kichererbsen (400 g), abgetropft", "1|TL|Paprikapulver", "0.5|TL|Kurkuma", "1|TL|Ras el-Hanout oder Kreuzkümmel", "1.8|l|Wasser", "120|g|Frik (Freekeh), gewaschen", "1|Bund|Koriandergrün, gehackt", "1|TL|getrocknete Minze", "2|TL|Salz", "1|Stück|Zitrone"],
+  "portionen": 6,
+  "schritte": [
+   "Öl im Topf erhitzen, Fleisch, Zwiebel und Knoblauch 5 Minuten anbraten.",
+   "Tomatenmark, Tomaten, Paprika, Kurkuma, Ras el-Hanout und Salz zugeben und 3 Minuten braten.",
+   "Wasser, Karotte, Sellerie und die Hälfte des Korianders zugeben und 40 Minuten köcheln.",
+   "Frik und Kichererbsen einrühren und weitere 25–30 Minuten köcheln, bis die Suppe sämig ist; bei Bedarf Wasser nachgießen.",
+   "Restlichen Koriander und die Minze einrühren und mit Zitronenspalten servieren."
+  ],
+  "zeit_min": 90, "schwierigkeit": "leicht",
+  "quellen": ["Chorba frik – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chorba_frik", "Freekeh – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Freekeh"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Nordafrika und der Diaspora verbreitet, sonst kaum bekannt."
+ },
+ {
+  "name": "Mhadjeb (gefüllte Grießfladen)",
+  "original": "Mhadjeb / Mahdjouba (محاجب)",
+  "kurz": "Dünne, gefaltete Grießfladen, gefüllt mit geschmorten Tomaten, Zwiebeln und Paprika und in der Pfanne knusprig gebacken – Algeriens beliebtestes Straßenessen.",
+  "herkunft": "Mhadjeb oder Mahdjouba bedeutet im algerischen Arabisch „verhüllt“ – die Füllung versteckt sich im gefalteten Teig. Das Gericht stammt aus dem Süden Algeriens, aus Biskra und Touggourt, und ist heute im ganzen Land eines der wichtigsten Straßenessen. Es ist die gefüllte Verwandte des Msemen, eines blättrigen Pfannenbrots aus dem Maghreb. Je nach Region gibt es Füllungen mit Fleisch, Huhn oder Käse.",
+  "urrezept": "Ein sehr weicher Teig aus feinem Hartweizengrieß, Wasser und Salz wird auf geölter Fläche hauchdünn auseinandergezogen, mit einer Füllung aus Zwiebeln, Tomaten, Paprika und Gewürzen belegt, zu einem Quadrat gefaltet und auf einer heißen Platte gebacken.",
+  "heute": "An Straßenständen werden Mhadjeb in großen Stapeln vorgebacken und auf Wunsch mit Harissa oder Ei serviert.",
+  "echt_tipps": ["Der Teig muss sehr weich und elastisch sein, lange kneten", "Hände und Arbeitsfläche großzügig einölen, dann lässt er sich hauchdünn ziehen", "Die Füllung gut einkochen, damit sie nicht wässrig ist", "In einer heißen, kaum gefetteten Pfanne backen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|feiner Hartweizengrieß", "100|g|Weizenmehl", "1|TL|Salz (Teig)", "320|ml|lauwarmes Wasser", "100|ml|Öl zum Ausziehen", "3|Stück|Zwiebeln, in Streifen", "4|Stück|Tomaten, gewürfelt", "2|Stück|grüne Paprika, gewürfelt", "2|Zehen|Knoblauch, gehackt", "1|TL|Paprikapulver", "0.5|TL|Kreuzkümmel", "1|TL|Harissa (nach Wunsch)", "1|TL|Salz (Füllung)", "3|EL|Olivenöl"],
+  "portionen": 4,
+  "schritte": [
+   "Für die Füllung Zwiebeln in Olivenöl 10 Minuten weich dünsten, Paprika, Knoblauch, Tomaten und Gewürze zugeben und 20 Minuten offen dick einkochen. Abkühlen lassen.",
+   "Grieß, Mehl und Salz mischen und mit dem Wasser 15 Minuten zu einem sehr weichen, elastischen Teig kneten. In 8 Kugeln teilen, mit Öl bestreichen und 20 Minuten ruhen lassen.",
+   "Eine Kugel auf geölter Fläche mit geölten Händen hauchdünn zu einem großen Rechteck ausziehen.",
+   "2 EL Füllung in die Mitte streichen, die Seiten darüberklappen, sodass ein Quadrat von etwa 15 cm entsteht.",
+   "In einer heißen, leicht geölten Pfanne auf jeder Seite 2–3 Minuten goldbraun backen.",
+   "Warm servieren, nach Wunsch mit Harissa."
+  ],
+  "zeit_min": 90, "schwierigkeit": "mittel",
+  "quellen": ["Mahdjouba – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mahdjouba", "Algerian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Algerian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Algeriens und der algerischen Diaspora kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Couscous mit Lamm und Gemüse", "grund": "Couscous ist auf allen Kontinenten bekannt und als Grieß in Supermärkten weltweit erhältlich; als Gericht steht es in Frankreich und vielen anderen Ländern auf den Speisekarten."}
+]
+}

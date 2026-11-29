@@ -1,0 +1,77 @@
+{
+"land": "Argentinien", "iso2": "AR",
+"referenz": {
+ "name_des_gerichts": "Asado (argentinisches Grillfest)",
+ "schon_vorhanden": true,
+ "warum": "Das Asado gilt in Argentinien allgemein als Nationalgericht und ist im Ausland das Bild der argentinischen Küche schlechthin; die englische Wikipedia nennt Asado, Empanada, Matambre und Locro. Ehrlich zum Streit: Locro (vorhanden) ist das Gericht der Nationalfeiertage, Empanadas (jetzt ergänzt) sind im Alltag mindestens so verbreitet; Uruguay beansprucht das Asado ebenso.",
+ "q": ["National dish – Wikipedia (englisch), Abschnitt Argentina|https://en.wikipedia.org/wiki/National_dish", "Asado – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Asado"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Empanadas argentinas (gebackene Teigtaschen mit Rindfleisch)",
+ "original": "Empanadas de carne (criollas)",
+ "kurz": "Handliche Teigtaschen mit saftigem Rindfleisch, Zwiebel, Ei und Olive, mit dem typischen geflochtenen Rand (repulgue) im Ofen gebacken – jede Provinz Argentiniens schwört auf ihre eigene Art.",
+ "herkunft": "Teigtaschen kamen mit den Spaniern nach Südamerika; ihr Vorbild sind Empanadas aus Galicien und anderen Regionen Spaniens. In Argentinien hat jede Region ihre eigene Form entwickelt: Die Empanadas aus Salta sind klein, saftig und scharf, mit Kartoffeln und Chili, die aus Tucumán werden mit von Hand geschnittenem Fleisch im Lehmofen gebacken, und in Famaillá in der Provinz Tucumán findet jährlich ein nationales Empanada-Fest statt. Am Rand erkennt man die Füllung: Jede Bäckerei hat ihre eigenen Faltmuster.",
+ "urrezept": "Ein Teig aus Mehl, Rinderfett und Salzwasser wird zu runden Scheiben ausgerollt, mit gehacktem Rindfleisch, Zwiebel, Paprika, Kreuzkümmel, Ei und Oliven gefüllt, mit einem gedrehten Rand verschlossen und im Lehmofen gebacken oder frittiert.",
+ "heute": "Als Vorspeise vor dem Asado, als schnelles Abendessen vom Lieferdienst und bei jedem Fest; neben Rindfleisch gibt es Huhn, Schinken-Käse, Mais (humita) und Spinat.",
+ "echt_tipps": ["Fleisch von Hand würfeln statt zu wolfen – dann bleibt es saftig (Art von Tucumán)", "Füllung am Vortag kochen und kalt einfüllen, das Fett bindet und hält sie zusammen", "Ei und Olive erst beim Füllen dazugeben", "Rand fest zusammendrücken und eindrehen, sonst läuft der Saft aus"],
+ "bv": ["Salta|Kleine, saftige, scharfe Empanadas mit Kartoffeln.", "Famaillá (Tucumán)|Ort des nationalen Empanada-Festes."],
+ "z": ["500|g|Weizenmehl", "120|g|Rindertalg oder Schmalz, geschmolzen", "250|ml|warmes Wasser", "1.5|TL|Salz", "600|g|Rinderhüfte oder -nacken, sehr fein gewürfelt", "2|Stk|Zwiebeln, fein gewürfelt", "1|Stk|rote Paprika, fein gewürfelt", "4|Stk|Frühlingszwiebeln, in Ringen", "2|TL|edelsüßes Paprikapulver", "1|TL|gemahlener Kreuzkümmel", "1|TL|Chiliflocken", "2|EL|Öl", "3|Stk|Eier, hart gekocht und gehackt", "60|g|grüne Oliven, gehackt", "1|Stk|Ei zum Bestreichen"],
+ "portionen": 6,
+ "schritte": ["Mehl mit Salz mischen, geschmolzenes Fett und warmes Wasser einarbeiten und zu einem glatten Teig kneten. Abgedeckt 30 Minuten ruhen lassen.", "Zwiebeln und Paprika im Öl weich dünsten, Fleisch zugeben und nur kurz anbraten, bis es grau ist. Mit Paprikapulver, Kreuzkümmel, Chili und Salz würzen, Frühlingszwiebeln unterrühren. Vollständig abkühlen lassen (am besten über Nacht).", "Teig 3 mm dünn ausrollen und Kreise von 12 cm ausstechen.", "Je 1 EL Füllung, etwas Ei und Olive in die Mitte geben, Teig zum Halbmond falten, Ränder zusammendrücken und eindrehen.", "Ofen auf 220 °C vorheizen. Empanadas mit verquirltem Ei bestreichen und 15–18 Minuten goldbraun backen.", "Kurz abkühlen lassen und aus der Hand essen."],
+ "zeit_min": 120, "schwierigkeit": "mittel",
+ "q": ["Empanada – Wikipedia (englisch), Abschnitt Argentina|https://en.wikipedia.org/wiki/Empanada", "Empanada – Wikipedia|https://de.wikipedia.org/wiki/Empanada"],
+ "wb": false, "wbg": "Empanadas sind auf mehreren Kontinenten bekannt, die argentinische Form wird außerhalb Südamerikas aber vor allem in argentinischen Lokalen angeboten."
+},
+{
+ "name": "Milanesa a la napolitana (panierte Fleischscheibe mit Schinken, Tomate und Käse)",
+ "original": "Milanesa a la napolitana",
+ "kurz": "Ein dünnes, paniertes Rindsschnitzel, belegt mit Tomatensoße, Kochschinken und geschmolzenem Käse, dazu Pommes – ein Klassiker aus Buenos Aires, der trotz des Namens nichts mit Neapel zu tun hat.",
+ "herkunft": "Die Milanesa kam mit italienischen Einwanderern nach Argentinien; ihr Vorbild ist das Mailänder Kotelett (cotoletta alla milanese). In Argentinien und Uruguay wird sie meist aus Rindfleisch gemacht und gehört zu den häufigsten Alltagsgerichten. Die Variante „a la napolitana“ entstand nach verbreiteter Erzählung in den 1940er-Jahren in Buenos Aires, als ein Koch eine angebrannte Milanesa mit Schinken, Tomatensoße und Käse überdeckte; benannt sei sie nach dem Restaurant, nicht nach der Stadt Neapel. Das ist eine Legende ohne sicheren Beleg.",
+ "urrezept": "Dünn geklopfte Rindfleischscheiben werden in gewürztem Ei und Semmelbröseln gewendet und in Öl ausgebacken, dann mit Tomatensoße, Schinken und Mozzarella belegt und im Ofen überbacken.",
+ "heute": "In jedem Bodegón und zu Hause, mit Pommes oder Kartoffelpüree; als Sandwich (sándwich de milanesa) und in einer Riesenform zum Teilen.",
+ "echt_tipps": ["Fleisch aus der Oberschale sehr dünn klopfen", "Ei mit Knoblauch, Petersilie und Salz würzen und die Scheiben darin eine Stunde ziehen lassen", "Doppelt panieren für eine dicke Kruste", "Nur kurz überbacken, damit die Panade knusprig bleibt"],
+ "bv": [],
+ "z": ["4|Scheiben|Rinderoberschale (je 150 g)", "3|Stk|Eier", "2|Zehen|Knoblauch, fein gehackt", "2|EL|gehackte Petersilie", "1|TL|Salz", "200|g|Semmelbrösel", "200|ml|Öl zum Ausbacken", "200|ml|passierte Tomaten", "1|TL|getrockneter Oregano", "4|Scheiben|Kochschinken", "200|g|Mozzarella, in Scheiben", "800|g|Kartoffeln für Pommes"],
+ "portionen": 4,
+ "schritte": ["Fleisch zwischen Frischhaltefolie dünn klopfen.", "Eier mit Knoblauch, Petersilie und Salz verquirlen, Fleisch hineinlegen und 1 Stunde im Kühlschrank ziehen lassen.", "Scheiben in Semmelbröseln wenden, noch einmal kurz ins Ei und wieder in die Brösel drücken.", "In heißem Öl pro Seite 2–3 Minuten goldbraun ausbacken und abtropfen lassen.", "Ofen auf 220 °C (Grill) vorheizen. Passierte Tomaten mit Oregano und Salz würzen und dünn auf die Milanesas streichen, mit Schinken und Mozzarella belegen.", "5–6 Minuten überbacken, bis der Käse schmilzt, und mit Pommes servieren."],
+ "zeit_min": 90, "schwierigkeit": "leicht",
+ "q": ["Milanesa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Milanesa", "Milanesa – Wikipedia|https://de.wikipedia.org/wiki/Milanesa"],
+ "wb": false, "wbg": "In Lateinamerika weit verbreitet, sonst kaum außerhalb argentinischer oder uruguayischer Lokale bekannt."
+},
+{
+ "name": "Choripán (Chorizo im Brot mit Chimichurri)",
+ "original": "Choripán",
+ "kurz": "Eine gegrillte, längs aufgeschnittene Bratwurst aus Schweine- und Rindfleisch im knusprigen Brötchen mit grüner Chimichurri-Soße – der erste Happen jedes Asado und das Essen vor dem Fußballstadion.",
+ "herkunft": "Der Name verbindet chorizo (Wurst) und pan (Brot). Würste gehören in Argentinien und Uruguay zum Asado; sie sind schnell gar und werden der Runde als Erstes gereicht, oft im Brot. Daraus wurde ein eigenes Straßengericht, verkauft an Grillständen an Straßen, Uferpromenaden und vor Stadien. Dazu gehört die Chimichurri-Soße aus Petersilie, Knoblauch, Oregano, Essig und Öl, deren Herkunft und Name umstritten sind.",
+ "urrezept": "Argentinische Chorizo aus grobem Schweine- und Rindfleisch wird über Glut gegrillt, längs halbiert (mariposa) und in ein Stück Baguette oder Brötchen gelegt, mit Chimichurri.",
+ "heute": "Beim Asado, an Ständen in Buenos Aires und im ganzen Land, bei Demonstrationen, Konzerten und Spielen; dazu manchmal Salsa criolla aus Tomate, Paprika und Zwiebel.",
+ "echt_tipps": ["Grobe, ungeräucherte Grillwurst nehmen – spanische Paprika-Chorizo schmeckt anders", "Langsam bei mittlerer Hitze grillen und nicht einstechen", "Chimichurri einige Stunden vorher anrühren, damit die Kräuter durchziehen", "Brot kurz auf dem Grill rösten"],
+ "bv": [],
+ "z": ["6|Stk|grobe Grillwürste aus Schwein und Rind (argentinische Chorizo oder grobe Bratwurst)", "6|Stk|Baguettebrötchen", "1|Bund|glatte Petersilie, fein gehackt", "4|Zehen|Knoblauch, fein gehackt", "2|TL|getrockneter Oregano", "1|TL|Chiliflocken", "4|EL|Rotweinessig", "120|ml|Olivenöl", "1|TL|Salz", "2|Stk|Tomaten für die Salsa criolla (nach Belieben)", "1|Stk|Zwiebel für die Salsa criolla (nach Belieben)"],
+ "portionen": 6,
+ "schritte": ["Für die Chimichurri Petersilie, Knoblauch, Oregano, Chili, Essig, Öl und Salz verrühren und mindestens 2 Stunden ziehen lassen.", "Würste auf den Grill legen und bei mittlerer Glut 20–25 Minuten rundum braun grillen.", "Würste längs aufschneiden, aufklappen und mit der Schnittfläche kurz nachgrillen.", "Brötchen aufschneiden und kurz rösten.", "Wurst ins Brot legen, großzügig mit Chimichurri und nach Wunsch mit Tomaten-Zwiebel-Salsa belegen."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Choripán – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chorip%C3%A1n", "Chimichurri – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chimichurri"],
+ "wb": false, "wbg": "Außerhalb des Río-de-la-Plata-Raums kaum verbreitet."
+},
+{
+ "name": "Alfajores de maicena (Speisestärke-Kekse mit Dulce de leche)",
+ "original": "Alfajores de maicena",
+ "kurz": "Zwei mürbe, zartschmelzende Kekse aus Speisestärke mit dickem Dulce de leche dazwischen und Kokosraspeln am Rand – in Argentinien zu jedem Mate und an jedem Kiosk.",
+ "herkunft": "Das Wort alfajor kommt über das Andalusische aus dem Arabischen und bezeichnete in Spanien ein Mandel-Honig-Gebäck. Mit den Spaniern kam es nach Südamerika, wo daraus Doppelkekse mit Dulce de leche wurden, der in Milch und Zucker eingekochten Karamellcreme des Río-de-la-Plata-Raums. Argentinien und Uruguay sind heute die Hochburgen: Neben den hausgemachten Alfajores aus Speisestärke gibt es industriell hergestellte, mit Schokolade überzogene Sorten.",
+ "urrezept": "Ein Mürbeteig aus Speisestärke, wenig Mehl, Butter, Zucker und Eigelb wird zu kleinen Talern gebacken, je zwei werden mit Dulce de leche zusammengesetzt und am Rand in Kokosraspeln gerollt.",
+ "heute": "Hausgemacht in Bäckereien und Familien, industriell an jedem Kiosk; Mar del Plata und Córdoba sind für eigene Sorten bekannt.",
+ "echt_tipps": ["Mehr Speisestärke als Mehl – das macht die Kekse so zart", "Nur leicht backen: Sie sollen hell bleiben", "Dicken Dulce de leche zum Backen (repostero) verwenden, der läuft nicht", "Einen Tag durchziehen lassen, dann werden sie weicher"],
+ "bv": [],
+ "z": ["300|g|Speisestärke", "200|g|Weizenmehl", "1|TL|Backpulver", "200|g|weiche Butter", "150|g|Zucker", "3|Stk|Eigelb", "1|TL|Vanilleextrakt", "1|TL|abgeriebene Zitronenschale", "1|EL|Cognac oder Milch", "400|g|Dulce de leche (dick, zum Backen)", "60|g|Kokosraspeln"],
+ "portionen": 20,
+ "schritte": ["Speisestärke, Mehl und Backpulver mischen.", "Butter mit Zucker cremig rühren, Eigelbe, Vanille, Zitronenschale und Cognac unterrühren.", "Mehlmischung zügig einarbeiten, bis ein weicher Teig entsteht. In Folie 30 Minuten kühlen.", "Ofen auf 170 °C vorheizen. Teig 5 mm dick ausrollen, Kreise von 5 cm ausstechen und auf ein Blech legen.", "10–12 Minuten backen, bis die Unterseite gerade fest ist; die Kekse sollen hell bleiben. Abkühlen lassen.", "Je einen Keks dick mit Dulce de leche bestreichen, einen zweiten aufsetzen und den Rand in Kokosraspeln rollen."],
+ "zeit_min": 75, "schwierigkeit": "leicht",
+ "q": ["Alfajor – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Alfajor", "Dulce de leche – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dulce_de_leche"],
+ "wb": false, "wbg": "In Südamerika und Spanien verbreitet, sonst wenig bekannt."
+}
+]
+}

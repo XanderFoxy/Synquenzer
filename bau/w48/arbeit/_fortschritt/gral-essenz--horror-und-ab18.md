@@ -10,3 +10,5 @@ Nächster Schritt: TEIL A filme-horror.json bauen (Baustein-Skript in scratchpad
 - Titelliste (11 Kategorien inkl. Zombies) gespeichert: scratchpad/arbeit/gral/_horror/titel.py
 - Wikipedia-API geht mit User-Agent (curl -A "Mozilla/5.0 (compatible; GralDatenCheck/1.0)"); rottentomatoes/letterboxd vom Proxy gesperrt.
 Nächster Schritt: _horror/wiki_holen.py -> wiki.json (de-Titel, FSK, Länge, Regie, Jahr aus de-Infobox)
+- ERLEDIGT: _horror/wiki.json (de-Titel, FSK, Länge, Regie, Jahr aus de-Wikipedia-Infobox) – nicht erneut holen (Rate-Limit!)
+Nächster Schritt: _horror/bau_horror.py schreiben (Kategorien als Python-Daten) -> daten/filme-horror.json

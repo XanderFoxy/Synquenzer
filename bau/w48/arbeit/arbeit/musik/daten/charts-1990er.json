@@ -2387,7 +2387,8 @@
     "https://www.offiziellecharts.de/titel-details-2886"
    ],
    "sicherheit": "geprüft",
-   "auswahl": "DE Nr. 1 + Jahres-Top-20"
+   "auswahl": "DE Nr. 1 + Jahres-Top-20",
+   "vorlage": "Traditionelles amerikanisches Volkslied („Cotton-Eyed Joe“, überliefert seit dem 19. Jahrhundert)"
   },
   {
    "id": "h1995-040",
@@ -13075,7 +13076,13 @@
     "platz": 1,
     "wochen": null,
     "liste": "UK Singles Chart",
-    "hinweis": "Ergänzung: Nummer 1 in UK/USA; deutsche Platzierung hier nicht erfasst."
+    "hinweis": "Ergänzung: Nummer 1 in Großbritannien; in Deutschland Platz 2.",
+    "auch": [
+     {
+      "land": "DE",
+      "platz": 2
+     }
+    ]
    },
    "erstveroeffentlichung": {
     "art": "Single",

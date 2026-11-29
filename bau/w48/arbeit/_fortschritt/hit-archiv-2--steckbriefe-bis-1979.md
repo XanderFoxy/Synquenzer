@@ -13,3 +13,5 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - Cache wiederverwendbar: ../charts-1960er-1970er.json-bau/art/disko.json (98 de-Interpretenartikel + Diskografie-Unterseiten, {{Charteintrag}} mit POS_DE), art/en*.json + de*.json (Liedartikel mit Infobox artist/Interpret)
 ## Nächster Schritt
 - s2_titel.py (de/en-Artikeltitel je Interpret), s3_hole.py (action=raw, Cache roh/de, roh/en, Weiterleitungen folgen)
+- hole.py (action=raw-Cache roh/<lang>/, suche() über rest.php search), s2_titel.py läuft -> titel.json (Name -> de/en-Artikel; Prüfung: Artikel nennt einen Hit-Titel; Listen/BKL abgelehnt); s2.log
+- s3_fakten.py geschrieben (Infobox/Personendaten/Charteintrag DE/Singles-Listen/frühere Namen -> fakten.json), noch nicht gelaufen

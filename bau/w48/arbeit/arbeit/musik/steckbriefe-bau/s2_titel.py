@@ -34,12 +34,16 @@ def infobox_links(wt, feld):
 def ist_bkl(wt):
     return bool(re.search(r'\{\{\s*(Begriffsklärung|disambiguation|dab|hndis|geodis|surname|given name)', wt or '', re.I)) or 'may refer to' in (wt or '')[:3000]
 
-def prueft(lang, t, x):
+MUSIK = re.compile(r'(?i)sänger|band|musik|gruppe|duo|interpret|komponist|orchester|singer|musician|group|rapper|songwriter|record|album|single')
+def prueft(lang, t, x, locker=False):
     r = seite(lang, t)
     if not r or not r.get('wikitext') or ist_bkl(r['wikitext']): return None
     w = r['wikitext']; wn = n(w[:200000])
+    if re.search(r'(?i)\{\{\s*infobox (song|single|album|film|television)', w[:3000]): return None
     treffer = any(len(n(l['titel'])) > 3 and n(l['titel'])[:18] in wn for l in x['lieder'])
-    return r['titel'] if treffer else None
+    if treffer: return r['titel']
+    if locker and MUSIK.search(w[:6000]): return r['titel']
+    return None
 
 def kandidaten(x, lang):
     name = x['name']; out = []
@@ -71,19 +75,22 @@ for x in I:
         if h != 'AUTO':
             r[lang] = h; continue
         gef = None
-        for k in kandidaten(x, lang)[:7]:
+        kand = kandidaten(x, lang)
+        for k in kand[:7]:
             gef = prueft(lang, k, x)
             if gef: break
         if not gef:
+            for k in kand[:7]:
+                if passt(name, k):
+                    gef = prueft(lang, k, x, locker=True)
+                    if gef: break
+        if not gef:
             for k in suche(lang, name + ' ' + x['lieder'][0]['titel'])[:4] + suche(lang, name)[:3]:
                 if n(k) == n(x['lieder'][0]['titel']): continue
-                if re.match(r'(?i)(list|liste|discography|diskografie|timeline|chronologie)\b', k) or '/Diskografie' in k: continue
+                if re.match(r'(?i)(list|liste|discography|diskografie|timeline|chronologie)\b', k) or '/' in k: continue
+                if not passt(name, k): continue
                 g = prueft(lang, k, x)
-                if g and re.search(r'(?i)\{\{\s*infobox (song|single|album|film|television)', (seite(lang, k) or {}).get('wikitext', '')[:3000]): g = None
-                if g:
-                    kopf = n((seite(lang, k) or {}).get('wikitext', '')[:2500])
-                    if passt(name, g) or n(name) in kopf:
-                        gef = g; break
+                if g: gef = g; break
         r[lang] = gef
     res[name] = r
     print(name, '|', r.get('de'), '|', r.get('en'), flush=True)
