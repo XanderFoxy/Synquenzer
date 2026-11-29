@@ -1,0 +1,33 @@
+{
+ "id": "achtziger",
+ "kurzname": "80er-Serien",
+ "name": "Serien der 80er – wo streamen, wo kaufen",
+ "beschreibung": "68 Kult-Serien der 80er: worum es geht, warum sie Kult sind und wo man sie heute in Deutschland streamen oder kaufen kann.",
+ "theme_color": "#0E0322",
+ "hintergrund": "#0E0322",
+ "color_scheme": "dark",
+ "farben": {
+  "grund": "#0E0322", "flaeche": "#1B0B3A", "flaeche2": "#281052", "text": "#FBF2FF", "text2": "#C3AEE0", "rand": "rgba(255,80,200,.2)", "link": "#5CF0FF",
+  "akzent": "#FF2E88", "akzent-text": "#1A0013", "akzent-stark": "#FF4FA0", "akzent-stark-text": "#1A0013", "akzent2": "#19E3FF", "akzent2-text": "#00141A",
+  "kopf-grund": "rgba(14,3,34,.86)", "schatten": "0 0 0 1px rgba(255,46,136,.05), 0 14px 30px -18px rgba(255,46,136,.45)",
+  "hero-grund": "#0E0322", "hero-text": "#FFFFFF", "hero-schatten": "0 0 14px #FF2E88, 0 0 2px #FFFFFF", "hero-chip": "rgba(14,3,34,.55)",
+  "wk-grund": "linear-gradient(135deg,#2A0E5A,#141D5E)", "wk-text": "#FBF2FF", "wk-titel": "#19E3FF", "stern": "#FFD319",
+  "gruen": "#4DF5A8", "gruen-bg": "rgba(46,242,160,.14)", "gelb": "#FFD84D", "gelb-bg": "rgba(255,211,25,.14)", "gelb-rand": "rgba(255,211,25,.6)", "rot": "#FF8AB5", "rot-bg": "rgba(255,46,136,.17)", "grau-bg": "rgba(255,255,255,.08)",
+  "abo": "#6BEBFF", "abo-bg": "rgba(25,227,255,.14)", "frage-grund": "linear-gradient(135deg,#C2186B,#5B1FC4)", "frage-text": "#FFFFFF",
+  "ausweis-grund": "linear-gradient(120deg,#FF2E88,#FF8A3D)", "ausweis-text": "#1A0013", "mark": "rgba(25,227,255,.35)",
+  "schrift": "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  "schrift-titel": "Futura,'Avenir Next Condensed','Avenir Next','Trebuchet MS',system-ui,sans-serif"
+ },
+ "kachelfarben": [["#FF2E88","#1A0013"],["#19E3FF","#00141A"],["#7B2CFF","#FFFFFF"],["#FFD319","#1A1200"],["#FF8A3D","#1A0A00"],["#2EF2A0","#00190E"],["#C2186B","#FFFFFF"],["#1D4ED8","#FFFFFF"]],
+ "genrefarben": {"Action": ["#FF2E88","#1A0013"], "Drama": ["#7B2CFF","#FFFFFF"], "Familie": ["#2EF2A0","#00190E"], "Komödie": ["#FFD319","#1A1200"],
+   "Krimi": ["#1D4ED8","#FFFFFF"], "Science-Fiction": ["#19E3FF","#00141A"], "Zeichentrick": ["#FF8A3D","#1A0A00"]},
+ "genresymbole": {"Action": "blitz", "Drama": "maske", "Familie": "haus", "Komödie": "lachen", "Krimi": "lupe", "Science-Fiction": "rakete", "Zeichentrick": "pinsel"},
+ "extra_css": ".buehne h1{font-style:italic;text-transform:uppercase;letter-spacing:1px}.kachel b,.b-kopf h2,.abschnitt-titel{text-transform:uppercase;letter-spacing:.5px}.kachel{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 22px -8px var(--k-bg)}",
+ "vorschlaege": ["Knight Rider", "Gratis", "Pumuckl", "Netflix", "DVD", "Zeichentrick", "ZDF", "Musikrechte", "Garfield", "ALF"],
+ "ueber": [
+  "Eine Übersicht mit eigenen Texten: worum es in den Serien geht, warum sie Kult sind und wo man sie heute in Deutschland sehen oder kaufen kann.",
+  "Streaming-Angebote ändern sich ständig. Jede Karte hat deshalb den Knopf „Verfügbarkeit prüfen“, der zu einer unabhängigen Suchseite führt. Angaben, die nicht sicher belegt sind, haben einen gestrichelten Rand.",
+  "Bilder aus den Serien sind geschützt und deshalb nicht abgebildet. Die Symbole sind selbst gezeichnet.",
+  "Offline: Nach dem ersten Besuch ist alles auch ohne Netz da. Gemerkte Serien bleiben nur auf diesem Gerät."
+ ]
+}

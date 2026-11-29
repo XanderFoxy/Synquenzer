@@ -1,0 +1,30 @@
+{
+ "id": "alf",
+ "kurzname": "ALF",
+ "name": "ALF – Fan-Lexikon",
+ "beschreibung": "Alles über ALF: Macher, Puppenspiel, Darsteller, Tommi Piper, Folgen, Ableger, Easter Eggs und wo man die Serie heute sieht.",
+ "theme_color": "#17122B",
+ "hintergrund": "#17122B",
+ "color_scheme": "dark",
+ "farben": {
+  "grund": "#17122B", "flaeche": "#231B3E", "flaeche2": "#2E2550", "text": "#F7EFE4", "text2": "#C4B6A6", "rand": "rgba(255,230,200,.13)", "link": "#F3B27A",
+  "akzent": "#E08A45", "akzent-text": "#1B1209", "akzent-stark": "#F09A55", "akzent-stark-text": "#1B1209", "akzent2": "#7FD1C1", "akzent2-text": "#10201C",
+  "kopf-grund": "rgba(23,18,43,.86)", "schatten": "0 12px 26px -16px rgba(0,0,0,.7)",
+  "hero-grund": "radial-gradient(circle at 78% 30%,#3B2E73 0,#17122B 72%)", "hero-text": "#F7EFE4", "hero-schatten": "0 3px 18px rgba(0,0,0,.55)", "hero-chip": "rgba(255,255,255,.14)",
+  "wk-grund": "linear-gradient(135deg,#3A2A1C,#5A3B22)", "wk-text": "#F7EFE4", "wk-titel": "#F3B27A", "stern": "#FFC857",
+  "gruen": "#9BE597", "gruen-bg": "rgba(110,200,100,.16)", "gelb": "#FFD27A", "gelb-bg": "rgba(255,200,90,.15)", "gelb-rand": "rgba(255,200,90,.6)", "rot": "#FF9A8C", "rot-bg": "rgba(255,110,90,.16)", "grau-bg": "rgba(255,255,255,.08)",
+  "abo": "#9CCEFF", "abo-bg": "rgba(120,180,255,.16)", "frage-grund": "linear-gradient(135deg,#6E4322,#9A5D2C)", "frage-text": "#FFF6EC",
+  "ausweis-grund": "linear-gradient(120deg,#8C5A30,#C9853F)", "ausweis-text": "#FFF6EC", "mark": "rgba(255,200,90,.45)",
+  "schrift": "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  "schrift-titel": "'Avenir Next','Avenir',Futura,system-ui,sans-serif"
+ },
+ "kachelfarben": [["#9A6235","#FFF6EC"],["#C9853F","#1B1209"],["#5E7A4A","#FFFFFF"],["#B5523B","#FFFFFF"],["#4A3F8C","#FFFFFF"],["#2F6F8F","#FFFFFF"],["#D9B98C","#1B1209"]],
+ "extra_css": "body{background-image:radial-gradient(1.2px 1.2px at 12% 18%,rgba(255,255,255,.55),transparent 60%),radial-gradient(1px 1px at 72% 8%,rgba(255,255,255,.45),transparent 60%),radial-gradient(1.4px 1.4px at 40% 62%,rgba(255,255,255,.35),transparent 60%),radial-gradient(1px 1px at 88% 44%,rgba(255,255,255,.4),transparent 60%),radial-gradient(1px 1px at 24% 86%,rgba(255,255,255,.35),transparent 60%);background-size:340px 340px}.buehne h1{letter-spacing:2px}",
+ "vorschlaege": ["Melmac", "Tommi Piper", "Null Problemo", "Katzen", "Puppe", "Ochmonek", "ZDF", "Film", "Sega", "RTL+"],
+ "ueber": [
+  "Ein Fan-Lexikon mit eigenen Texten. Jede Angabe hat Quellen zum Nachprüfen; was nicht sicher ist, steht als „Noch unsicher“ da.",
+  "Fotos: nur frei lizenzierte Bilder von Darstellern und Orten aus Wikimedia Commons, jeweils mit Urheber und Lizenz. Von ALF selbst gibt es kein freies Bild, und das Logo ist geschützt – deshalb ist er hier nicht abgebildet. Die Symbole (Planet, Raumschiff) sind selbst gezeichnet.",
+  "Offline: Texte sind nach dem ersten Besuch auch ohne Netz da. Fotos kommen von Wikimedia Commons und sind offline nur da, wenn sie schon einmal geladen wurden.",
+  "Gemerkte Einträge bleiben nur auf diesem Gerät."
+ ]
+}
