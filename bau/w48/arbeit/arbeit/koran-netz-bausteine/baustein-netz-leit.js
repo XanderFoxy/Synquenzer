@@ -36,7 +36,7 @@
     t: [['Gleiches Thema', 'الموضوع نفسه'], ['Gleiches Thema …', 'الموضوع نفسه …']],
     b: [['Erwähnt in', 'مذكورة في'], ['Erwähnt in Notizen bei …', 'مذكورة في تعليقات عند …']],
   };
-  const nT = (t, lang) => T(NETZ_TXT[t][lang][0], NETZ_TXT[t][lang][1]);
+  const netzT = (t, lang) => T(NETZ_TXT[t][lang][0], NETZ_TXT[t][lang][1]);
 
   // Legende: Balken, Rahmen, Netz – erklärt in eigenen Worten
   function legendeBlatt(fokus) {
@@ -117,12 +117,12 @@
     const teil = (t, max) => {
       const zs = t === 't' ? x.thema : [...x.art[t].keys()];
       if (!zs.length) return '';
-      return `<span class="nz-gruppe"><span class="nz-art nz-${t}">${NETZ_IK[t]}<span>${nT(t, 0)}</span></span>${zs.slice(0, max).map((z) => chip(z, t)).join('')}${zs.length > max ? `<button type="button" class="nz-z nz-plus" data-act="netz" data-a="${a}" data-f="nz-${t}" aria-label="${T(`${zs.length - max} weitere`, `${arabZahl(zs.length - max)} أخرى`)}"><span>+${zl(zs.length - max)}</span></button>` : ''}</span>`;
+      return `<span class="nz-gruppe"><span class="nz-art nz-${t}">${NETZ_IK[t]}<span>${netzT(t, 0)}</span></span>${zs.slice(0, max).map((z) => chip(z, t)).join('')}${zs.length > max ? `<button type="button" class="nz-z nz-plus" data-act="netz" data-a="${a}" data-f="nz-${t}" aria-label="${T(`${zs.length - max} weitere`, `${arabZahl(zs.length - max)} أخرى`)}"><span>+${zl(zs.length - max)}</span></button>` : ''}</span>`;
     };
     const stark = x.art.w.size + x.art.a.size;
     const gesamt = stark + x.art.g.size + x.art.b.size + x.thema.length;
     const html = teil('w', 3) + teil('a', 2) + (stark ? '' : teil('t', 2))
-      + (x.art.g.size ? `<button type="button" class="nz-z nz-g nz-gg" data-act="netz" data-a="${a}" data-f="nz-g"><span>${NETZ_IK.g}${nT('g', 0)} ${zl(x.art.g.size)}</span></button>` : '')
+      + (x.art.g.size ? `<button type="button" class="nz-z nz-g nz-gg" data-act="netz" data-a="${a}" data-f="nz-g"><span>${NETZ_IK.g}${netzT('g', 0)} ${zl(x.art.g.size)}</span></button>` : '')
       + `<button type="button" class="nz-mehr" data-act="netz" data-a="${a}" aria-label="${T(`Netz zu Vers ${SD.nr}:${a}: ${gesamt} Verknüpfungen`, `شبكة الآية: ${arabZahl(gesamt)}`)}"><span>${NETZ_IK.t}${T('Netz', 'الشبكة')} ${zl(gesamt)}</span></button>`;
     return `<div class="netz-zeile"${RTL()}>${html}</div>`;
   }
@@ -167,16 +167,16 @@
         return `<li class="nz-karte nz-${t}"><div class="nz-kopf">${sprung(z, t)}<small>${sname(z)}</small></div>
           ${b.map(({ q, satz }) => `<div class="nz-beleg">${satz ? `<p class="nz-satz">${inline(satz)}</p>` : ''}${quelle(q)}${q.gg && t !== 'g' ? `<p class="nz-gegen"><b>${NETZ_IK.g}Gegenstimme in der Notiz:</b> ${inline(q.gg)}</p>` : ''}</div>`).join('')}</li>`;
       }).join('');
-      return `<h2 class="abschnitt-titel nz-titel nz-${t}" id="nz-${t}"${RTL()}>${NETZ_IK[t]}${nT(t, 1)} <small>${zl(m.size)}</small></h2><ul class="nz-liste" lang="de" dir="ltr">${li}</ul>`;
+      return `<h2 class="abschnitt-titel nz-titel nz-${t}" id="nz-${t}"${RTL()}>${NETZ_IK[t]}${netzT(t, 1)} <small>${zl(m.size)}</small></h2><ul class="nz-liste" lang="de" dir="ltr">${li}</ul>`;
     };
-    const gruppen = x && x.gs.length ? `<h2 class="abschnitt-titel nz-titel nz-t" id="nz-t"${RTL()}>${NETZ_IK.t}${nT('t', 1)} <small>${zl(x.gs.length)}</small></h2>
+    const gruppen = x && x.gs.length ? `<h2 class="abschnitt-titel nz-titel nz-t" id="nz-t"${RTL()}>${NETZ_IK.t}${netzT('t', 1)} <small>${zl(x.gs.length)}</small></h2>
       <ul class="nz-liste" lang="de" dir="ltr">${x.gs.map((g) => {
         const andere = g.v.filter((z) => { const [s, v] = refTeile(z); const bis = +(String(z).split('-')[1] || v); return !(s === nr && v <= a && a <= bis); });
         const kopf = g.th ? `<b>${esc(g.label)}</b><small><span class="these-marke">These Xander</span> geprüft an ${andere.length + 1} Stellen · <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/themen/thesen" data-von="${a}" data-blatt="1">alle Thesen</button></small>`
           : `<b>${esc(g.t)}</b><small>Dossier: ${esc(String(g.tt || '').split(/[–:]/)[0].trim())} · <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/t/${esc(g.d)}/ab${g.i}" data-von="${a}" data-blatt="1">Abschnitt lesen</button></small>`;
         return `<li class="nz-karte nz-t"><div class="nz-gkopf">${kopf}</div><div class="nz-chips">${andere.map((z) => sprung(z, 't')).join('')}</div></li>`;
       }).join('')}</ul>` : '';
-    const erwaehnt = x && x.art.b.size ? `<h2 class="abschnitt-titel nz-titel nz-b" id="nz-b"${RTL()}>${NETZ_IK.b}${nT('b', 1)} <small>${zl(x.art.b.size)}</small></h2>
+    const erwaehnt = x && x.art.b.size ? `<h2 class="abschnitt-titel nz-titel nz-b" id="nz-b"${RTL()}>${NETZ_IK.b}${netzT('b', 1)} <small>${zl(x.art.b.size)}</small></h2>
       <ul class="nz-liste nz-kurz" lang="de" dir="ltr">${[...x.art.b.entries()].map(([z, bl]) => `<li>${sprung(z, 'b')}<span>${bl.map(({ q }) => esc(q.t || '')).filter((v, i, arr) => v && arr.indexOf(v) === i).map((v) => `„${v}“`).join(' · ')}</span></li>`).join('')}</ul>` : '';
     const leer = !x ? `<div class="leer"><p>${T('Zu diesem Vers gibt es keine Verknüpfungen.', 'لا توجد روابط لهذه الآية.')}</p></div>` : '';
     blattAuf(`

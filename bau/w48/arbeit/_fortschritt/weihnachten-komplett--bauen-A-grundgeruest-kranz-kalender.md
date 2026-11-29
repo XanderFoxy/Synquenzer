@@ -9,5 +9,8 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - Tür N öffnet am N.12. (Berlin). Am 29.11. sind alle zu -> Startseite zeigt stattdessen "Zum 1. Advent" (Ursprung Adventskranz).
 - Kalender-Layout: Fläche 36 (1x 2x2 = Tür 24, 9 Dominos, 14 Einzel) -> 4 Sp. (hochkant), 6 Sp. (760), 12 Sp. (quer); Layout per _bau/kalender-layout.js vorberechnet
 - Schnee: CSS-transform-Flocken, aus bei reduced-motion, pausiert bei hidden
+- [x] _bau/kalender-layout.js -> _bau/kalender-layout.json (4/6/12 Spalten, lückenlos)
+- [x] index.html (Ansichten, Tab-Leiste, SVG-Symbole)
+- [x] style.css (Look, Kranz-Animationen, Türchen-3D, quer/breit, reduced-motion)
 ## Nächster Schritt
-- kalender-layout.js, dann index.html / style.css / app.js / sw.js
+- app.js (Datum Berlin, Kranz-SVG, Kalender, Router, Gerüste), dann sw.js, manifest, icons, Test

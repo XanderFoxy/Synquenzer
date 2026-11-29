@@ -1,0 +1,922 @@
+[
+ {
+  "seite": "#start",
+  "text": "Notenblatt ladenTippen – oder Datei hierher ziehen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 396,
+  "h": 96,
+  "art": "Dateiwahl"
+ },
+ {
+  "seite": "#start",
+  "text": "Noten aus FotoNotenseite fotografieren – die App s",
+  "tag": "A",
+  "href": "#scan",
+  "target": null,
+  "w": 396,
+  "h": 99,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "Umkehrungen im BassschlüsselÜbungsstück · a-Moll: ",
+  "tag": "A",
+  "href": "#stueck/umkehrungen",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "Für EliseL. v. Beethoven · Auftakt und Takt 1–8Bei",
+  "tag": "A",
+  "href": "#stueck/elise",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "Präludium C-DurJ. S. Bach · BWV 846 · Takt 1–8, ge",
+  "tag": "A",
+  "href": "#stueck/bach",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "Bassschlüssel lesenNote sehen – Taste finden",
+  "tag": "A",
+  "href": "#uebungen/lesen",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "Umkehrungen erkennenGrundstellung, 1. oder 2. Umke",
+  "tag": "A",
+  "href": "#uebungen/akkord",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "IntervalleAbstände sehen und hören",
+  "tag": "A",
+  "href": "#uebungen/intervall",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#start",
+  "text": "Intervalle findenHören und auf der Tastatur finden",
+  "tag": "A",
+  "href": "#uebungen/finden",
+  "target": null,
+  "w": 396,
+  "h": 76,
+  "art": "NICHT TIPPBAR (locator.tap: Error: strict mode violation: locator('[data-rg)"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Akkordfarben",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 101,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Tastennamen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 100,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Metronom-Klick",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Hinweis „Klick an – zu hören beim Abspielen“"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Abspielen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 64,
+  "h": 64,
+  "art": "Ton"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Bereich zurücksetzen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 161,
+  "h": 44,
+  "art": "Hinweis „Takt im Notenblatt antippen – dann den letzten Tak“"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Schleife",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 52,
+  "h": 44,
+  "art": "Hinweis „Schleife aus“"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Speichern als …",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Tempo in Prozent",
+  "tag": "INPUT",
+  "href": null,
+  "target": null,
+  "w": 60,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Beide",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 52,
+  "h": 38,
+  "art": "NICHTS"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Links",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 50,
+  "h": 38,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/bach",
+  "text": "Rechts",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 60,
+  "h": 38,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Akkordfarben",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 101,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Tastennamen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 100,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Metronom-Klick",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Hinweis „Klick an – zu hören beim Abspielen“"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Abspielen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 64,
+  "h": 64,
+  "art": "Ton"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Bereich zurücksetzen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 161,
+  "h": 44,
+  "art": "Hinweis „Takt im Notenblatt antippen – dann den letzten Tak“"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Schleife",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 52,
+  "h": 44,
+  "art": "Hinweis „Schleife aus“"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Speichern als …",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Tempo in Prozent",
+  "tag": "INPUT",
+  "href": null,
+  "target": null,
+  "w": 60,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Beide",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 52,
+  "h": 38,
+  "art": "NICHTS"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Links",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 50,
+  "h": 38,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#stueck/umkehrungen",
+  "text": "Rechts",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 60,
+  "h": 38,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Noten lesen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Umkehrungen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Intervalle",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Notennamen an den Linien",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Hilfe und Merksätze",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Linien",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 69,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Zwischenräume",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 137,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Ganzes System",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 133,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Mit Hilfslinien",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 120,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Anhören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 128,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/lesen",
+  "text": "Weiter",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 112,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Noten lesen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Umkehrungen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Intervalle",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Notennamen an den Linien",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Hilfe und Merksätze",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Ohne Vorzeichen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 144,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Alle Dur & Moll",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 127,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Grundstellung",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 54,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "1. Umkehrung",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 54,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "2. Umkehrung",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 54,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Anhören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 128,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/akkord",
+  "text": "Weiter",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 112,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Noten lesen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Umkehrungen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Intervalle",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Notennamen an den Linien",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Hilfe und Merksätze",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Sehen & hören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 126,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Nur hören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 95,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Finden: leicht",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 119,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Finden: alle",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 106,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Sekunde",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Terz",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Quarte",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Quinte",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Sexte",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Septime",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Oktave",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 107,
+  "h": 48,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Anhören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 128,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/intervall",
+  "text": "Weiter",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 112,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Noten lesen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Umkehrungen",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Intervalle",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 116,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Notennamen an den Linien",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Hilfe und Merksätze",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Anzeige"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Sehen & hören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 126,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Nur hören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 95,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Finden: leicht",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 119,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Finden: alle",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 106,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Anhören",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 128,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#uebungen/finden",
+  "text": "Weiter",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 112,
+  "h": 44,
+  "art": "Ton"
+ },
+ {
+  "seite": "#scan",
+  "text": "Zurück",
+  "tag": "A",
+  "href": "#start",
+  "target": null,
+  "w": 44,
+  "h": 44,
+  "art": "Adresse #start"
+ },
+ {
+  "seite": "#scan",
+  "text": "Foto aufnehmen oder Bild wählenEine oder mehrere N",
+  "tag": "BUTTON",
+  "href": null,
+  "target": null,
+  "w": 396,
+  "h": 135,
+  "art": "Dateiwahl"
+ },
+ {
+  "seite": "#scan",
+  "text": "Zur KI-Fassung",
+  "tag": "A",
+  "href": "https://claude.ai/artifact/YMHsqGateP27i7bp55j29U",
+  "target": "_blank",
+  "w": 368,
+  "h": 50,
+  "art": "neuer Tab https://claude.ai/artifact/YMHsqGateP27i7bp55j29U"
+ }
+]

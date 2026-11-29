@@ -16,3 +16,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Entscheidung: getrennte Sprachfassungen (Mendocino Holm/Sir Douglas, Delilah Alexander/Jones) bleiben getrennte Einträge mit Querverweis
 ## Nächster Schritt
 - batch_hole.py de listen/de_art_titel.txt art/de.json ; en listen/en_art_titel.txt art/en.json ; dann fehlende per Suche
+- art/de.json (185) + art/en.json (198) geholt (Inhalt + langlinks)

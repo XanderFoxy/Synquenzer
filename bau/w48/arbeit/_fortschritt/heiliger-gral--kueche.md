@@ -7,10 +7,13 @@ Notizen: arbeit/gral/daten/kueche-notizen/*.md
 - heissluftfritteuse: recherchiert
 - standmixer: recherchiert
 - protein-shaker: recherchiert
-- kaffeevollautomat: offen
-- siebtraeger: offen
-- wasserkocher: offen
-- messer: offen
+- kaffeevollautomat: recherchiert
+- siebtraeger: recherchiert
+- wasserkocher: recherchiert
+- messer: recherchiert
 - pfannen: offen
 - wasserfilter: offen
 - [03:21] Airfryer, Multikocher, Mixer, Shaker recherchiert (Notizen 01). WebFetch blockiert -> nur WebSearch.
+- [03:22] Kaffee (Vollautomat, Siebträger) recherchiert (Notizen 02).
+- [03:23] Wasserkocher recherchiert (Notizen 03).
+- [03:23] Messer recherchiert.

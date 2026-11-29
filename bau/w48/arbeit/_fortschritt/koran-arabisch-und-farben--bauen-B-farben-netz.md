@@ -24,3 +24,4 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
   Leit-Symbole LEIT_IK (w Blitz, s Kolben, p Kopf, h Sanduhr, g Schwert, e Hammer, l Sprechblase), leitMarke(), Legende-Blatt (data-act=legende),
   Surenkachel Rand+Pille, .nc zweizeilig (Art-Zeile), Suchtreffer/Filter mit Rahmen, Netz je Sure lazy (netz/NNN.json) -> .netz-zeile + netzBlatt(a),
   Weg: history.state.i Positionen, weg=[{i,label}] in sessionStorage, Leiste mit Krümeln + ×, Wischen (Rand im Browser frei lassen).
+- baustein-netz-leit.js geschrieben (Leit, Legende, Netz-Zeile/Blatt, Weg, Wischen); nächster: stil-netz.css + patch_app13.py + index.html
