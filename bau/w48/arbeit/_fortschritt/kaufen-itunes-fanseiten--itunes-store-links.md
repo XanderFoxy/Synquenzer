@@ -7,3 +7,6 @@
   developer.apple.com iTuneSearchAPI) nennt Parameter callback fuer Cross-Site (JSONP); API setzt laut Tutorials kein CORS -> JSONP nutzen.
   Entscheidung: kaufen.js nutzt JSONP (funktioniert mit/ohne CORS), Zeitlimit 6 s, Fallback Suchlink.
 - Naechster Schritt: Recherche Bluesystem Doebeln Staupitzbad, dann kaufen.js schreiben.
+- [3] Doebeln/Staupitzbad: 5 WebSearches (Blue System Doebeln, Staupitzbad Konzert, Doebelner Anzeiger etc.) -> KEIN Beleg.
+  Nur belegt: Staupitzbad war Konzert- und Ballhaus (Ansichtskarten 1899/1943, museum-digital Sachsen). concertarchives listet kein Doebeln.
+  Bisher kein Doebeln-Eintrag in Daten. -> NICHT eintragen. Hosts setlist.fm/concertarchives nicht direkt geprueft (WebFetch-Hosts gesperrt).
