@@ -19,3 +19,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Bausteine teil_*.py schreiben (Liste von dicts), danach bau.py -> weihnachten.json
 - Volltexte fertig: voll_en (57), voll_de (24). Hilfsskript kw.py (Kontext-Grep). Charts/Fakten aus Volltexten geprüft für ca. 45 Lieder.
 - Nachladen: titel_en2.txt (Alben Ella/Dean Martin/Sinatra/Elvis/Crosby/Cole, Carols, Do You Hear, Driving Home)
+- BAUSTEIN FERTIG: weihnachten-bau/common.py (Link-Helfer), teil_a.py (25 Klassiker 1934–1958, geprüft gegen Wikipedia)
+- Nächster: teil_b.py (1960er–heute), teil_c.py (deutsch + Carols), bau.py
