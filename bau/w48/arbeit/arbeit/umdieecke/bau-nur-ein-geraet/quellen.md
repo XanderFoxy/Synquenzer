@@ -49,3 +49,44 @@
 - Food52: Best way to cook pasta (tests): https://food52.com/blog/25118
 - Science News Explores: How much water is needed to cook pasta: https://www.snexplores.org/article/how-much-water-cook-pasta
 ## Thermoskanne: kaum Belege fürs Garen; Hersteller-PDFs nur Warmhalten
+## Kochkiste / Restwärme
+- Utopia Lifehack aus Omas Zeiten (Kochkiste): https://utopia.de/ratgeber/lifehack-beim-kochen-energie-sparen_632299/
+- BUND Naturschutz Altötting Kochkiste PDF (geeignet: viel Flüssigkeit, Kartoffeln, Reis, Getreide, Hülsenfrüchte): https://altoetting.bund-naturschutz.de/fileadmin/kreisgruppen/altoetting/pdf/Themen/Energie/Kochkiste.pdf
+- Öko-Test Sparsam kochen: https://www.oekotest.de/freizeit-technik/sparsam-kochen-wie-man-welche-speisen-effizient-zubereitet_14455_1.html
+- Utopia Wonderbag: https://utopia.de/ratgeber/wonderbag-so-kannst-du-energie-beim-kochen-sparen
+## Reiskocher
+- Tchibo Reiskocher-Anleitung (keine Milch: Überkochen, Stromschlag; Dampfventil nicht abdecken; Dämpfen 200 ml): https://www.tchibo.de/newmedia/document/4eb5278a1c257c8e/anleitung.pdf
+- Gastroback 42519 (Programme Haferbrei/Milchreis): https://www.gastroback.de/media/pdf/3b/e8/06/42519_-_IM_ger-eng_-_20250930_-_OnlyView.pdf
+- Stiftung Warentest Reiskocher (Verbrennungen): https://www.test.de/presse/pressemitteilungen/Reiskocher-Sechs-ueberzeugen-bei-drei-drohen-Verbrennungen-6298975-0/
+- TÜV SÜD 01/2026 Der Reis ist heiß: https://www.tuvsud.com/de-de/presse-und-medien/2026/januar/der-reis-ist-heiss
+## Bügeleisen
+- Tasting Table: Iron grilled cheese hack: https://www.tastingtable.com/2023935/grilled-cheese-hack-iron/
+- Foodie: Hotel room grilled cheese iron: https://www.foodie.com/2174005/hotel-room-grilled-cheese-iron-hack/
+- Popular Science: simple meals in hotel room: https://www.popsci.com/how-to-cook-in-a-hotel-room/
+## Kontaktgrill
+- De'Longhi Kontaktgrill Anleitung DE (Fettschale, Sandwich mit Käse Fuß eingeklappt): https://dls.delonghigroup.com/files/docs/5/DE-1791013IDL.pdf
+- Severin KG2389 Anleitung: https://severin.com/wp-content/uploads/2026/03/severin-kg2389-bedienungsanleitung-manual.pdf
+## Toaster-Tasche: keine unabhängige Prüfung gefunden -> nur vorsichtig/aus_wissen
+## Eier
+- Vattenfall: Eier energiesparend kochen: https://www.vattenfall.de/infowelt-energie/energie-sparen/eier-energiesparend-kochen-diese-methode-ist-die-beste
+- Öko-Test Eier kochen Zeiten: https://www.oekotest.de/essen-trinken/Eier-kochen-So-lange-muessen-harte-und-weiche-Eier-kochen_600957_1.html
+- Utopia OGI-Methode (Restwärme): https://utopia.de/ratgeber/eier-kochen-mit-der-ogi-methode-energiesparend-zum-perfekten-fruehstuecksei/
+## Nudelwasser schäumt (Stärke)
+- Spektrum Schlichting: Thermodynamik überkochenden Nudelwassers: https://www.spektrum.de/kolumne/schlichting-die-thermodynamik-ueberkochenden-nudelwassers/2307496
+- Heidelberg24 Nudeln im Wasserkocher (Nudeln kleben an Heizspirale, Geschmack): https://www.heidelberg24.de/ratgeber/essen-nudeln-rezept-kochplatte-topfersatz-spaghetti-nudelwasser-wasserkocher-zr-92119727.html
+- Öko-Test Nudelwasser kocht über: https://www.oekotest.de/essen-trinken/Nudelwasser-kocht-ueber-Hilft-der-Kochloeffel-auf-dem-Topf-Trick_13364_1.html
+- Utopia Nudeln aufwärmen (heißes Wasser übergießen 1 min): https://utopia.de/ratgeber/nudeln-aufwaermen-4-moeglichkeiten-und-tipps
+- Utopia Nudeln in nur einer Minute (Einweichen): https://utopia.de/ratgeber/nudeln-kochen-in-nur-einer-minute-trick-spart-energie-und-zeit
+## Mikrowelle Kartoffel
+- Utopia Kartoffeln in der Mikrowelle (700 W 10–12 min, anstechen): https://utopia.de/ratgeber/kartoffeln-in-der-mikrowelle-garen-schnell-und-einfach/
+- Lecker Kartoffeln in der Mikrowelle: https://www.lecker.de/kartoffeln-der-mikrowelle-garen-so-gehts-79118.html
+## Pfannenpizza
+- Stuttgarter Zeitung Pizza in der Pfanne (niedrig-mittel, Deckel, 5–10 min; Teller als Deckel): https://www.stuttgarter-zeitung.de/wissen/pizza-in-der-pfanne-zubereiten-mhsd-78928277
+- t-online Pizza aufwärmen Pfanne: https://www.t-online.de/leben/essen-und-trinken/id_81525128/mit-diesem-trick-schmeckt-aufgewaermte-pizza-richtig-lecker.html
+## Nudeln einweichen
+- Utopia Nudeln in einer Minute (über Nacht einweichen, 1 min kochen): https://utopia.de/ratgeber/nudeln-kochen-in-nur-einer-minute-trick-spart-energie-und-zeit
+- Utopia Nudeln passiv kochen: https://utopia.de/ratgeber/nudeln-passiv-kochen-so-einfach-kannst-du-energie-sparen/
+- Utopia Glasnudeln: https://utopia.de/ratgeber/glasnudeln-kochen-so-gehts/
+- Utopia Reisnudeln: https://utopia.de/ratgeber/reisnudeln-kochen-so-gehts/
+## Thermo-Speisegefäß: Hersteller-Rezept (Blockhütte): erst im Topf kochen, dann einfüllen -> Garen im Gefäß nur für Quellgetreide sinnvoll; aus_wissen markieren
+- Blockhütte Rezepte PDF: https://cdn.shopify.com/s/files/1/0434/6422/9017/files/Rezepte_1x1_-_Blockhutte_Thermobehaelter_1.pdf

@@ -160,7 +160,7 @@ function qual(n){
 const st=Q.steps[n+2],tb=Q.tabs.get(n);if(!st)return null;
 const q={st:st.st,why:st.why.slice(),r:st.res&&st.res.r};if(!tb||!st.res)return q;
 const T=st.res.tones,sil=Q.steps[NS],t4=T[3]||T[0],o4=tb.oct[3]||tb.oct.find(Boolean);
-q.ac=Math.min(...T.map(t=>t.c));q.res=Math.max(...T.map(t=>t.res));q.pk=Math.max(...T.map(t=>t.pk));
+q.ac=Math.min(...T.filter(t=>t.m<=60).map(t=>t.c));q.res=Math.max(...T.map(t=>t.res));q.pk=Math.max(...T.map(t=>t.pk));
 q.snr=sil&&sil.res&&t4?t4.rms-sil.res.rms:null;q.r0=MKTAB.r(n);
 q.okt=tb.oct.slice(0,7).map(Boolean);
 try{const f=MKTAB.OCTF[3],H=MKTAB.harm(n,f),g=MKTAB.norm(n,f),K=Math.min(o4.A.length-1,Math.floor(64*q.r));let eo=0,ep=0;

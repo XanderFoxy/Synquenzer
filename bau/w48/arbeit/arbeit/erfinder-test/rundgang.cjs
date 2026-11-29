@@ -84,7 +84,7 @@ const ok = [], fail = []; const pruef = (b, t, x = '') => (b ? ok : fail).push(t
 
   // (4) Long Tasks beim Tippen (4× gedrosselt)
   const cdp = await ctx.newCDPSession(p);
-  await p.goto(BASIS + '#/'); await p.waitForSelector('.karte'); await p.waitForTimeout(500);
+  await p.goto('about:blank'); await p.goto(BASIS + '#/'); await p.waitForSelector('.karte'); await p.waitForTimeout(500);
   await p.evaluate(() => { window.__lt = []; new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__lt.push(Math.round(e.duration)); }).observe({ type: 'longtask' }); });
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
   const mess = {};

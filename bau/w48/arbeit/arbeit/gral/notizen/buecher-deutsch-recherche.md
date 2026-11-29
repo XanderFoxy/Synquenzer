@@ -57,3 +57,7 @@ klassik: Kleist Michael Kohlhaas | romantik: Chamisso Schlemihl | maerchen: Hauf
 - Der ewige Brunnen Neuausgabe 2023: 28,00 € gebunden, ISBN 9783406676420, 1167 S.; E-Book 21,99 €
 ## Bilder (Commons, per Suche geprüft)
 - Goethe: File:Goethe_(Stieler_1828).jpg – PD (Joseph Karl Stieler †1858), https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg ; Bild-URL über Special:FilePath
+- Kafka: File:Franz_Kafka,_1923.jpg – PD (anonym, >70 J. veröffentlicht; US PD) https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg
+- Fontane: File:Theodor_Fontane_Breitbach.jpg – PD-Art-100 (Carl Breitbach †1904, Gemälde 1883) https://commons.wikimedia.org/wiki/File:Theodor_Fontane_Breitbach.jpg
+- Thomas Mann: File:Thomas_Mann_Nobelpreis_1929.jpg – PD (anonym) https://commons.wikimedia.org/wiki/File:Thomas_Mann_Nobelpreis_1929.jpg
+- Grimm: Doppelporträt Jerichau-Baumann 1855; Foto-Datei-Lizenz ungeprüft -> weglassen

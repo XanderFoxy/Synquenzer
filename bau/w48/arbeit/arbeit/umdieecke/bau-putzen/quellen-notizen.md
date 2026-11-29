@@ -63,3 +63,12 @@
   https://utopia.de/ratgeber/silber-reinigen-besteck-und-schmuck-mit-hausmitteln-putzen
   https://cms.sachsen.schule/fileadmin/_special/gruppen/807/Silber-Reinigung.pdf
   https://www.zdfheute.de/ratgeber/silber-silberschmuck-reinigen-hausmittel-glanz-100.html
+## Ultraschallreiniger
+- Nicht: Perlen, Koralle, Bernstein, Perlmutt, Elfenbein, Jet (porös, GIA); geölte/gefüllte/beschichtete Steine (oft Smaragd, Lapis, Malachit, Opal; GIA); Opal-Dubletten (Kleber); lockere Steine; geklebter Modeschmuck; Holz/Leder; nicht wasserdichte Uhren; Brillen mit empfindlicher Beschichtung -> Optiker fragen
+  https://4cs.gia.edu/en-us/blog/gems-ultrasonic-cleaners/
+  https://www.gia.edu/gia-news-research-tips-caring-jewelry
+  https://www.gemsociety.org/article/mechanical-gemstone-cleaning/
+  https://en.wikipedia.org/wiki/Jewellery_cleaning
+  https://www.t-online.de/ratgeber/id_87397384/die-besten-ultraschallreiniger-zum-reinigen-von-brillen-schmuck-und-uhren.html
+  https://goldschmiede-plaar.de/2024/06/20/schmuck-reinigen-die-besten-tipps-und-hausmittel
+- Ultraschall-Waschgerät: kein StiWa-Test gefunden (nur Ultraschallstifte Flecken) -> prüfen, sonst weglassen

@@ -31,3 +31,21 @@
   https://www.filmfriend.de/about-us ; https://www.ifun.de/filmfriend-video-streamingportal-der-bibliotheken-111737/ ; https://www.berlin.de/stadtbibliothek-treptow-koepenick/angebote/digitale-medien/
 ## Presse: PressReader (90-Tage-Archiv), Genios (~400 Zeitungen/Zeitschriften), Munzinger – Heilbronn „mit gültigem Ausweis kostenlos"; Münster PressReader überall nutzbar
   https://stadtbibliothek.heilbronn.de/fileadmin/daten/stadtbibliothek/PDF/Digitale_Medien_2026.pdf ; https://www.stadt-muenster.de/buecherei/angebote/online/ebooks-und-emedien/so-nutzen-sie-pressreader
+## Kündigungsbutton § 312k BGB seit 1.7.2022 (Gesetz für faire Verbraucherverträge): online abschließbare Dauerschuldverhältnisse, „Verträge hier kündigen", auch Altverträge
+  https://www.ihk.de/hannover/hauptnavigation/recht/wirtschafts-und-wettbewerbsrecht2/wirtschaftsrecht/dauerschuldverhaeltnisse-pflicht-fuer-kuendigungsbutton-ab-juli-5584142 ; https://www.haendlerbund.de/de/ratgeber/recht/kuendigungsbutton-nach-312k-bgb ; https://www.e-recht24.de/artikel/vertragsrecht/13090-kuendigungsbutton.html
+## Apple Rückgabe: reportaproblem.apple.com, innerhalb 14 Tagen meist ohne Begründung (heise); Ablehnungen kommen vor
+  https://www.heise.de/tipps-tricks/App-Store-App-zurueckgeben-so-geht-s-7486175.html ; https://www.netzwelt.de/galerie/19107-app-store-so-gibst-musik-filme-tv-sendungen-apps-buecher-ueck.html
+## Steam Rückerstattung: 14 Tage / 2 Std Spielzeit; DLC ähnlich; Einzelfall darüber
+  https://www.heise.de/tipps-tricks/Steam-Spiel-zurueckgeben-so-geht-s-4338921.html ; https://www.vodafone.de/featured/article/steam-rueckerstattung-so-gibst-du-spiele-oder-dlcs-zurueck-40363 ; https://store.steampowered.com/steam_refunds/
+## Store-Land: Apple verlangt Zahlungsmethode + Rechnungsadresse des neuen Landes; Guthaben aufbrauchen, Abos kündigen; VPN ändert Store-Land nicht (an Account gebunden)
+  https://support.apple.com/de-DE/118283 ; https://support.apple.com/de-de/HT206142 ; https://www.heise.de/tipps-tricks/App-Store-Land-aendern-so-geht-s-7255862.html
+## Inkognito-Mythos: keine Belege für Preisaufschlag nach Suchverlauf; Schwankungen normal; BMJV-Studie: Einfluss der techn. Ausstattung gering (vzhh)
+  https://vzhh.de/print/pdf/node/4037 ; https://www.theflightclub.it/de/2026/08/wenn-du-fluge-im-inkognito-modus-suchst-sparst-du-keinen-einzigen-euro/ ; https://www.leinetal24.de/leben/reise/reise-guenstig-verlauf-buchung-mythos-wahrheit-flug-preis-browser-urlaub-zr-92046352.html
+## Key-Reseller: Keys teils mit gestohlenen Kreditkarten gekauft, nach Rückbuchung gesperrt; Grauzone
+  https://www.pcwelt.de/article/2225257/spiele-keys-online-kaufen-legal.html ; https://web.de/magazine/digital/riskante-geschaeft-software-keys-32313628 ; https://www.pcwelt.de/article/1178759/entwickler-warnt-vor-key-resellern.html ; https://europakonsument.at/en/page/suspicious-key-services
+## Apple Familienfreigabe: bis 6 Personen, eigene Accounts, Kauffreigabe aktivieren; nur wenn Anbieter teilbar macht; kostenlos
+  https://support.apple.com/de-de/HT201060 ; https://www.vodafone.de/featured/article/apple-familienfreigabe-so-funktioniert-das-feature-79078
+## YouTube Premium Familie ab Juni/Juli 2026: 27,99 €/Monat (vorher 23,99), Inhaber + 5 Mitglieder ab 13 im selben Haushalt; kein Familien-Jahresabo
+  https://www.mobiflip.de/youtube-dreht-an-der-preisschraube-viele-nutzer-in-deutschland-zahlen-jetzt-deutlich-mehr/ ; https://www.deskmodder.de/blog/2026/06/11/youtube-premium-wird-in-deutschland-teurer-google-erhoeht-die-preise-fuer-alle-abos/ ; https://www.techbook.de/streaming/anbieter/youtube-premium-preise-deutschland-2026
+## Gesetz für faire Verbraucherverträge (seit 1.3.2022): nach Mindestlaufzeit (max 24 Mon) stillschweigende Verlängerung nur unbefristet, jederzeit mit max. 1 Monat Frist kündbar; TK-Verträge per TKG ähnlich
+  https://www.bundesregierung.de/breg-de/themen/buerokratieabbau/faire-verbrauchervertraege-1829172 ; https://www.verbraucherzentrale.de/node/55274 ; https://www.vzbv.de/meldungen/marktcheck-jeder-siebte-anbieter-mit-rechtswidrigen-agb

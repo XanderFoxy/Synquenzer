@@ -7,3 +7,6 @@
 - 2. Recherche: Guthaben, Spotify, NSO, Netflix, Rundfunk gespeichert
 - 3. Recherche: D-Ticket-Sozial, Telekom-Sozialtarif, Onleihe gespeichert
 - 4. Recherche: Bibliotheken (Gebühren, filmfriend, Presse) gespeichert
+- 5. Recherche: Kündigungsbutton, Apple-/Steam-Rückgabe gespeichert. Nächstes: Laufzeit-Gesetz, Preisalarm, Inkognito-Mythos, Store-Land-AGB, Key-Reseller, YouTube-Familie, Apple Familienfreigabe, Werbe-Streaming gratis
+- 6. Recherche: Store-Land, Inkognito, Key-Reseller gespeichert
+- 7. Recherche: Familienfreigabe, YouTube Familie, faire Verträge gespeichert

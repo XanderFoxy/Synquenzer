@@ -1,5 +1,6 @@
 # Fortschritt: second-brain-v2 / KI-lesbar (Recherche)
-Stand: 2026-11-29
-- erledigt: Suche CLAUDE.md-Doku (code.claude.com/docs/en/memory.md gelesen: <200 Zeilen, @imports 4 Hops, AGENTS.md nur ohne CLAUDE.md, Überschriften+Bullets, Widersprüche), Anthropic context engineering (gelesen), Karpathy LLM-Wiki (gist gelesen: raw/wiki/schema, index.md, log.md), llms.txt (nur Suche, llmstxt.org gesperrt), AGENTS.md (Suche), Obsidian+Claude Second-Brain-Tutorials (Suche; kennethreitz.org gesperrt)
-- offen: Claude Projects/ChatGPT Projects/NotebookLM Limits, PARA/Johnny.Decimal, Frontmatter/Chunking, TikTok "Mr. Tech"
-- Dateien: sb2-recherche-ki.md (noch nicht)
+Stand: 2026-11-29 – RECHERCHE FERTIG
+- erledigt: alle Recherchepunkte (CLAUDE.md/AGENTS.md, llms.txt, Karpathy LLM-Wiki, context engineering, PARA, Johnny.Decimal, Frontmatter/Chunking, Profil-Datei, Claude/ChatGPT Projects, NotebookLM, TikTok-Creator nicht gefunden)
+- Datei: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/_fortschritt/sb2-recherche-ki.md (Regeln, Plattform-Grenzen, Ordnerbaum, Frontmatter, Quellen)
+- gesperrte Hosts: kennethreitz.org, llmstxt.org, www.mindstudio.ai, youmind.com, docs.aws.amazon.com
+- nächster Schritt (für Bau-Schritt): Second Brain nach Abschnitt 3 der Recherche umbauen
