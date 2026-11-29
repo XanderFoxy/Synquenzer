@@ -113,12 +113,12 @@ for r in tab:
         if adatum and len(adatum) == 10: album['datum'] = adatum
         # Album vor der Single erschienen -> Erstveroeffentlichung = Album
         if art == 'S' and 'art' not in h and adatum and datum and len(adatum) == 10 and len(datum) == 10 and adatum < datum:
-            art = 'A'; erst.update(art='Album', titel=alb_txt, jahr=aj2, datum=adatum)
-            erst['hinweis'] = (erst.get('hinweis', '') + f' Das Album erschien vor der Single (Single: {datum}).').strip()
+            art = 'A'; erst_titel = alb_txt; einzel = (jahr_e, datum); jahr_e = aj2; erst.update(art='Album', titel=alb_txt, jahr=aj2, datum=adatum)
+            erst['hinweis'] = (erst.get('hinweis', '') + f' Das Album erschien vor der Single (Single: {einzel[1]}).').strip()
             album_zuerst.append((n, r['titel'], adatum, datum))
         elif art == 'S' and 'art' not in h and aj2 and jahr_e and aj2 < jahr_e and not (adatum and len(adatum) == 10):
-            art = 'A'; erst.update(art='Album', titel=alb_txt, jahr=aj2); erst.pop('datum', None)
-            erst['hinweis'] = (erst.get('hinweis', '') + f' Das Album erschien vor der Single (Single: {jahr_e}).').strip()
+            art = 'A'; erst_titel = alb_txt; einzel = (jahr_e, datum); jahr_e = aj2; erst.update(art='Album', titel=alb_txt, jahr=aj2); erst.pop('datum', None)
+            erst['hinweis'] = (erst.get('hinweis', '') + f' Das Album erschien vor der Single (Single: {einzel[0]}).').strip()
             album_zuerst.append((n, r['titel'], aj2, jahr_e))
         if not album['jahr']: album['hinweis'] = 'Erscheinungsjahr des Albums nicht geprüft.'
         if h.get('album_hinweis'): album['hinweis'] = (album.get('hinweis', '') + ' ' + h['album_hinweis'][0].upper() + h['album_hinweis'][1:] + '.').strip()
@@ -143,7 +143,7 @@ for r in tab:
         kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ip} {erst_titel}"),
                            hinweis=f"Erstveröffentlichung: {erst['art']} „{erst_titel}“" + (f" ({jahr_e})" if jahr_e else '') + ' – das Lied erschien zuerst nicht als eigene Single. Die Ausgabe aus dem Erscheinungsjahr wählen.'))
         kaufen.append(dict(shop='iTunes/Apple Music', art='naechstes_original', link=such(f'{ip} {tt}'),
-                           hinweis='Später auch als Einzeltitel/Single erhältlich – dieselbe Aufnahme wählen.'))
+                           hinweis='Die spätere Single bzw. der Einzeltitel – dieselbe Aufnahme wählen, keinen Remix.'))
     kaufen.append(dict(shop='iTunes/Apple Music', art='compilation', link=such(f'{tt} {ip}'),
                        hinweis='Nur als letzter Ausweg: Sampler oder Compilation (z. B. Chart-Sampler). Dann auf die Original-Aufnahme achten (keine Neuaufnahme, kein Remix).'))
     if h.get('kauf'): kaufen[0]['hinweis'] += ' ' + h['kauf']

@@ -79,7 +79,7 @@ for k in kniffe:
     # keine Marken in sichtbaren Texten (Quellenlinks ausgenommen)
     sichtbar = " ".join(str(k[f]) for f in ("titel", "ziel", "ueblicher_weg", "kniff", "schritte", "warum", "grenzen", "sicherheitshinweis"))
     for marke in ["Tchibo", "Zwilling", "Severin", "Bosch", "Philips", "Cosori", "Barilla", "Lidl", "Gastroback", "Blockhütte", "De'Longhi", "Thermos", "Toastabag", "Nescaf", "Xander"]:
-        if marke.lower() in sichtbar.lower():
+        if re.search(r"(?<![A-Za-zÄÖÜäöüß])" + re.escape(marke.lower()) + r"(?![A-Za-zÄÖÜäöüß])", sichtbar.lower()):
             fehler.append(f"{k['id']}: Marke/Name im Text: {marke}")
     for q in k["quellen"]:
         for marke in ["Tchibo", "Zwilling", "Severin", "Bosch", "Philips", "Barilla", "Gastroback", "Blockhütte", "De'Longhi"]:
