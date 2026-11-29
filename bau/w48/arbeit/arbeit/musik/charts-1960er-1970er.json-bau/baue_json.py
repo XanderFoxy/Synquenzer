@@ -130,6 +130,7 @@ for l in L:
     if h.get('original_album', 'x') != 'x': original_album = h['original_album']
     # ---- Kaufen
     si, st = such_interpret(interpret), such_titel(titel)
+    if si.lower() == st.lower(): si = ''
     hinw_shop = 'Suchlink – ob die Originalausgabe digital angeboten wird, wurde nicht geprüft (Shop-Schnittstelle in der Recherche gesperrt).'
     kaufen = []
     if ev['art'] == 'Album':
@@ -164,7 +165,7 @@ for l in L:
         n = l['de_nr1']; d0 = n['erst']; mon = MONAT[int(d0[5:7]) - 1]
         satz.append(f'Ab {mon} {d0[:4]} Nummer 1 in Deutschland, insgesamt etwa {n["wochen"]} Wochen an der Spitze.' if d0 < '1971' else f'Ab {mon} {d0[:4]} Nummer 1 in Deutschland, insgesamt {n["wochen"]} Woche{"n" if n["wochen"] != 1 else ""} an der Spitze.')
         if l['weitere_fassungen']:
-            satz.append('Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch ' + ', '.join(l['weitere_fassungen']) + '.')
+            satz.append('Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch ' + ', '.join(x.strip() for w in l['weitere_fassungen'] for x in w.split(' // ')) + '.')
     elif l['de_jahr']:
         j = l['de_jahr'][0]; satz.append(f'Platz {j["platz"]} der deutschen Jahreshitparade {j["jahr"]}' + (f', Höchstplatz {chart["platz"]}.' if chart.get('platz') else '.'))
     else:
@@ -196,7 +197,7 @@ for l in L:
     stats['geprueft' if sicher == 'geprüft' else 'aus_wissen'] += 1
     e = dict(id=f'h{l["jahr_chart"]}-{l["nr"]:03d}', titel=titel, interpret=interpret, jahr=l['jahr_chart'], chart=chart)
     if weitere: e['weitere_charts'] = weitere
-    if l['weitere_fassungen']: e['weitere_fassungen_in_der_hitparade'] = l['weitere_fassungen']
+    if l['weitere_fassungen']: e['weitere_fassungen_in_der_hitparade'] = [x.strip() for w in l['weitere_fassungen'] for x in w.split(' // ')]
     if vorl: e['vorlage'] = vorl
     e.update(erstveroeffentlichung=ev, original_album=original_album, kaufen=kaufen, video=video, hintergrund=hintergrund, quellen=quellen, sicherheit=sicher)
     e['auswahl'] = 'DE Nr. 1' if l['de_nr1'] else ('DE Jahres-Top-10' if l['de_jahr'] else 'US Jahres-Top-10')
