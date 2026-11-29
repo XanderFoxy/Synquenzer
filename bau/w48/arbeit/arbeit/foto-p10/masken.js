@@ -165,7 +165,7 @@ function gesichtsMerkmale(c) {
  */
 function teilHaut(c, p) {
   const { b, h, n } = c, { L, qa, qb } = lab(c), tol = kl((p.toleranz ?? 50) / 100);
-  const mitModell = !!c.klassen, gs = c.gesichter || [], kurz = Math.min(b, h), U = mitModell ? unruhe(c) : null;
+  const mitModell = !!c.klassen, gs = c.gesichter || [], kurz = Math.min(b, h);
   let inst = null, sk = null, nr = 0;
   if (mitModell) { nr = waehlePerson(c, p.punkt); inst = personWeich(c, nr); sk = klassenWahrsch(c, HAUT); if (!nr) inst = null; }
   const kante0 = 0.035 + 0.06 * tol;               // Farb-Sprung zum Nachbarn (a/L, b/L), der das Wachsen stoppt
@@ -203,8 +203,7 @@ function teilHaut(c, p) {
   // dunkle Stellen: Farbverhältnis rauscht → Grenze dort großzügiger
   const grenze = (i) => T * (1 + 0.8 * (1 - glatt(0.08, 0.25, L[i])));
   const darf = new Float32Array(n);                 // Begrenzung auf die Person (etwas großzügig, Modellkante ist grob)
-  let weit = null;                                  // 0.9.1: Randzone um die Person – Finger/Hände, die das Modell abgeschnitten hat (nur streng hautfarben)
-  if (mitModell) { const P = inst || klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * kurz))); for (let i = 0; i < n; i++) darf[i] = w[i]; weit = kasten(P, b, h, Math.max(3, Math.round(0.025 * kurz))); }
+  if (mitModell) { const P = inst || klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * kurz))); for (let i = 0; i < n; i++) darf[i] = w[i]; }
   else darf.fill(1);
   // Haare (Modell) und Augen/Brauen/Lippen (Gesichtspunkte) gehören nicht dazu – dunkles Braun hat fast dieselben Farbverhältnisse wie Haut
   const haar = mitModell ? klassenWahrsch(c, [KLASSE.HAAR]) : null, merk = gesichtsMerkmale(c);
@@ -219,22 +218,19 @@ function teilHaut(c, p) {
         if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 > 1) continue; const i = y * b + x; if (fm.daten[i] < 128) kopf[i] = 1; else if (y < stirn) kopf[i] = 2; } }
   }
   const sperre = (j) => kopf && kopf[j] && (L[j] < (kopf[j] === 1 ? 0.8 : 0.68) * medL || (kopf[j] === 1 && md(j) > grenze(j) * 0.55));
-  // 3) Wachsen (drin: 1 = Haut, 2 = Haut in der Randzone außerhalb der Modell-Person)
+  // 3) Wachsen
   let drin = new Uint8Array(n); const stapel = new Int32Array(n); let sp = 0;
   const start = (i) => { if (!drin[i] && darf[i] > 0.12 && !sperre(i)) { drin[i] = 1; stapel[sp++] = i; } };
   const wachse = (grenzeRegion = null) => {
     while (sp) {
       const i = stapel[--sp], x = i % b, y = (i / b) | 0;
       for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) {
-        if (j < 0 || drin[j] || L[j] < 0.025) continue;
+        if (j < 0 || drin[j] || darf[j] <= 0.12 || L[j] < 0.025) continue;
         if (grenzeRegion && !grenzeRegion(j)) continue;
-        const sprung = Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]);
-        let art = 1;
-        if (darf[j] <= 0.12) { if (!weit || weit[j] < 0.03 || sprung > kante * 0.5 || md(j) > T * 0.4 || L[j] < 0.55 * medL || U[j] > 0.02) continue; art = 2; }
-        if (sprung > kante) continue;
+        if (Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]) > kante) continue;
         if (Math.min(L[i], L[j]) < 0.42 * Math.max(L[i], L[j])) continue;   // harter Helligkeits-Sprung in einem Pixel (Haaransatz), weicher Schatten geht durch
         if (md(j) > grenze(j) || sperre(j)) continue;
-        drin[j] = art; stapel[sp++] = j;
+        drin[j] = 1; stapel[sp++] = j;
       }
     }
   };
@@ -275,7 +271,6 @@ function teilHaut(c, p) {
   m = morph(morph(m, r, 'dilat'), r, 'ero');
   m = morph(morph(m, 1, 'ero'), 1, 'dilat');
   m = verfeinereKante(m, c.fuehrung, { radius: 0.004, band: 0.006 });
-  if (weit) { const zwei = new Float32Array(n); let hat = false; for (let i = 0; i < n; i++) if (drin[i] === 2) { zwei[i] = 1; hat = true; } if (hat) { const z = kasten(zwei, b, h, 2); for (let i = 0; i < n; i++) if (z[i] > 0) darf[i] = Math.max(darf[i], Math.min(1, z[i] * 3)); } }
   for (let i = 0; i < n; i++) if (darf[i] < 0.12) m.daten[i] = 0; else if (darf[i] < 0.5) m.daten[i] = Math.min(m.daten[i], Math.round(darf[i] * 510));
   let anteil = 0; for (let i = 0; i < n; i++) anteil += m.daten[i]; anteil /= 255 * n;
   const I = mitModell ? personen(c) : null;

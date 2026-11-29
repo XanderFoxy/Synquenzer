@@ -230,9 +230,9 @@ for l in L:
     elif l.get('quelle_liste') == 'ergaenzung':
         wort = 'Disco-Klassiker' if l['ergaenzung'] == 'Disco' else 'Schlager-Klassiker'
         if chart.get('platz'):
-            satz.append(f'{wort}, der in keiner der Listen oben steht: ' + ('in Deutschland' if chart['land'] == 'DE' else 'in den USA') + f' bis Platz {chart["platz"]}' + (f' ({chart["wochen"]} Wochen in der Hitparade)' if chart.get('wochen') and chart['land'] == 'DE' else '') + '.')
+            satz.append(f'{wort}: ' + ('in Deutschland' if chart['land'] == 'DE' else 'in den USA') + f' bis Platz {chart["platz"]}' + (f' ({chart["wochen"]} Wochen in der Hitparade)' if chart.get('wochen') and chart['land'] == 'DE' else '') + '.')
         else:
-            satz.append(f'{wort}, der in keiner der Listen oben steht; ein offizieller Chartplatz ist im Wikipedia-Artikel nicht genannt.')
+            satz.append(f'{wort}; ein offizieller Chartplatz ist im Wikipedia-Artikel nicht genannt.')
         upl = next((w['platz'] for w in weitere if w['land'] == 'US' and w.get('platz')), None)
         if upl: satz.append(f'In den USA erreichte es Platz {upl} der Hot 100.')
     else:

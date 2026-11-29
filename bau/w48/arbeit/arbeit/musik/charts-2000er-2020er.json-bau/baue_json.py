@@ -111,9 +111,11 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     album_d=de_album_d or (ai['datum'] if ai else None)
     name_ok=True
     if ai and album and not de_album_d:
-        name_ok = W.norm(re.sub(r'\s*/.*$','',album)) == W.norm(ai['titel']) or W.norm(album).startswith(W.norm(ai['titel'])+' ') is False and W.norm(ai['titel']) == W.norm(album)
-        name_ok = W.norm(re.sub(r'\s*/.*$','',album)) == W.norm(ai['titel'])
-        if not name_ok: log.append(f"{nr} Albumname weicht ab: {album} / {ai['titel']}")
+        na=W.norm(album.replace('&nbsp;',' ')); nt=W.norm(ai['titel'].replace('&nbsp;',' '))
+        rem=na[len(nt):].strip() if na.startswith(nt) else None
+        if rem and re.match(r'^(\d+\b|ii\b|iii\b|deluxe|the encore|encore|edition|\d{4} edition|super deluxe|platinum|reloaded|repackage|special|over you)',rem): name_ok=False
+        if rem is None and nt.startswith(na)==False and not re.search(r'[a-z]',na): name_ok=True
+        if not name_ok: log.append(f"{nr} Neuauflage statt Originalalbum: {album} / {ai['titel']}")
     if album and album.strip() in ('–','-','—'): album=None
     if album: album=re.sub(r'\s*/.*$','',album).strip() if (not ai or not name_ok) else ai['titel']
     if not name_ok: album_d=None; ai=None
