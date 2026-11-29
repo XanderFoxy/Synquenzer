@@ -42,3 +42,7 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - GoPro + Starman Optical 01.09.2026, 285 Mio$ (1,14$/Aktie), Frist 31.03.2027 (techcrunch 2026/09/01, SEC 10-Q); GoPro Mission 1 Pro neue Reihe; Hero 13 Black weiter
 - DJI Osmo Action 6: 1/1,1" quadrat. Sensor, variable Blende, ~369-379$, nicht offiziell US (tomsguide 5 Sterne)
 - Airwrap: 10.10.2018 (dyson.com newsroom new-dyson-airwrap-multistyler), 100.000 Warteliste (huffpost), ~400 £/ 499-549$
+- Switch: 150,86 Mio bis 31.12.2024 (gematsu 2025/02), DS 154,02; Switch 157,20 Mio + Switch 2 26,35 Mio (gematsu 2026/11)
+- Walkman: 01.07.1979 TPS-L2, ohne Aufnahme/Lautsprecher, Vertrieb 5000/Monat erwartet, Juli nur 3000 (IEEE spectrum hall of fame), 385 Mio alle Formate bis 2009 (wikipedia), 200 Mio Kassette (time)
+- Kindle Okt 2026: Neuaufstellung 01.10.2026, flache Front, Alu; IT-Preise Kindle 154,99/194,99, Paperwhite 209,99, Colorsoft 299,99; US 149,99-319,99$ (aboutamazon new-kindle-color-scribe-paperwhite-entry)
+- Roborock Saros Z70 Arm: 1799 £ / 1999-2599 $, rtings 7,8, Saros 10R besser; test.de Saugroboter Datenbank (Paywall)

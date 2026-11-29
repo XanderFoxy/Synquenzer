@@ -12,3 +12,11 @@
 - Vision Pro M5: ab 3699 EUR (DE)
 - Galaxy XR: 1799 $, UK seit Juli 2026, DE unklar
 - Quest 3S Black Week 229 EUR (MediaMarkt), Meta Preiserhoehung April 2026 (vr.org)
+- Reddit per WebSearch gesperrt -> Konsens als "nicht direkt geprueft" kennzeichnen
+- Meta Quest Preiserhoehung 19.04.2026 (Q3 599$, Q3S 349$), Meta VR Glasses (Connect 09/2026): 1299$, Fruehjahr 2027, 100 g, 70x66, 37 PPD, 2412x2288
+- Steam Frame DE: 1049 EUR/1279 EUR; Lynx Liquidation 04.03.2026 (R2 tot); Hypervision Ultraslim 220 (220x94, 48 PPD, 4 micro-OLED, Feb 2026)
+- VITURE Beast 58 Grad, 519 EUR UVP DE; XREAL One Pro 57; XREAL 1S 52 (450$); XREAL AURA 70 Grad, <=1500$, Herbst 2026
+- Odyssey 3D G90XF DE ~689-900 EUR; Acer Aspire G 3D 16 (Q4 2026); Legion 9i 3D >=5500 EUR
+- Dream Air SE 2560x2560 105 Grad <150 g 899$; Crystal Light 2880x2880 35 PPD ~899$; MeganeX 8K MkII 3552x3840 179 g 1900$
+- Varjo XR-4 FE 51 PPD 120x105 (Enterprise); Pimax 12K weiter "in progress"
+- [x] Recherche fast fertig -> naechster Schritt JSON
