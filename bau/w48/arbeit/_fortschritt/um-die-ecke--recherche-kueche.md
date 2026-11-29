@@ -10,6 +10,7 @@ Ziel: arbeit/umdieecke/daten/kueche.json (~38 Kniffe), Bausteine in arbeit/umdie
 ## Teil 1 fertig: bau-kueche.json/teil1.json (k01–k10, kaffee/getraenke/eis), JSON ok
 ## Teil 2 fertig: bau-kueche.json/teil2.json (k11–k21, bruehe/saucen/brot_pizza/suesses), JSON ok
 ## Teil 3 fertig: bau-kueche.json/teil3.json (k22–k29, geraete/cent/reste), JSON ok
+## Teil 4 fertig: bau-kueche.json/teil4.json (k30–k39, frisch/mythen/sicherheit), JSON ok
 ## Nächster Schritt
 - Rest-Quellen erledigt (BfR Tee, Mikrowelle, Staling, Fettbrand, Aquafaba, Linse, Eiskugel) -> quellen-notizen.md
-- teil4.json (frisch k30–k34, mythen k35–k36, sicherheit k37–k39) schreiben, dann zusammenbauen.py -> daten/kueche.json, Links prüfen
+- zusammenbauen.py schreiben + laufen lassen -> daten/kueche.json, dann Links prüfen, Bericht
