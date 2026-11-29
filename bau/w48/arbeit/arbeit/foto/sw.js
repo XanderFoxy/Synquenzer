@@ -1,7 +1,7 @@
 // Bildwerk – Service Worker. App-Schale offline. Modelle NICHT hier (modelle.js / Cache 'bildwerk-modelle-v1').
 // Strategie: Netz zuerst (mit 2,5 s Zeitlimit), sonst Schale aus dem Cache – so kommt eine neue Fassung sofort an
 // und die App startet trotzdem offline. Versionswechsel: SCHALE hochzählen.
-const SCHALE = 'bildwerk-schale-v10';   // v10: 0.7.0 – neue Oberfläche (Modus-Leiste, Statuszeile, Bildleiste, Einführung, modi.js) (v9: 0.6.0 – Labor (Schärfe in Stufen, Licht und Schatten, Bereiche, Haarfarbe, Hintergrund) (v8: 0.5.0 – Speicher beim Export/Gesichter-Finden, Öffnen ohne Warten auf IndexedDB (v7: 0.4.0 Personen, Intensiv, Protokoll-Sperre)
+const SCHALE = 'bildwerk-schale-v11';   // v11: 0.8.0 – Kunstwerk auf einen Tipp, Tonwert-Wächter, Schärfe auf einen Tipp, 1:1 prüfen (v10: 0.7.0 – neue Oberfläche (Modus-Leiste, Statuszeile, Bildleiste, Einführung, modi.js) (v9: 0.6.0 – Labor (Schärfe in Stufen, Licht und Schatten, Bereiche, Haarfarbe, Hintergrund) (v8: 0.5.0 – Speicher beim Export/Gesichter-Finden, Öffnen ohne Warten auf IndexedDB (v7: 0.4.0 Personen, Intensiv, Protokoll-Sperre)
 // KI-Laufzeit (WASM vom CDN, Version in der Adresse = unveränderlich): Cache zuerst – so läuft sie auch offline (modelle.sichereLaufzeit legt sie ab).
 const LAUFZEIT = 'bildwerk-laufzeit-v1';
 const istLaufzeit = (u) => /\/(@mediapipe\/tasks-vision|onnxruntime-web)@\d/.test(u.pathname);

@@ -39,3 +39,7 @@ Nächster Schritt: UI (modi.js kunstBlock + Licht-Chip, Auto-Kachel app.js, Sch�
       Auto-Schärfe = schaerfeEinTipp + „1:1 prüfen“; app.js Kachel „Kunstwerk“ zuerst im Auto-Modus + Feld, app.zeigeEinsZuEins/einsZuEinsAn;
       index.html CSS .kachel.kunst
 Nächster Schritt: Playwright-Oberflächentest (428x926, 926x428, 760x1000), dann sw.js v11, README, Bericht
+- [x] Sofort sichtbar: kunstVorlaeufig (Karte + kal 0,9) → danach eingemessen (app.aendere ohneVerlauf = ein Rückgängig-Schritt)
+- [x] UI-Test bw-test/kunst/kunst-ui-test.js: ALLES OK in 428x926/926x428/760x1000 (sichtbar 0,5–0,7 s, eingemessen ≈2,4 s Software-GL)
+- [x] sw.js SCHALE v11; node --check alle JS ok
+Nächster Schritt: alte Oberflächen-Probe (bw-test/oberflaeche-test.js) auf Rückschritte, README, Bericht

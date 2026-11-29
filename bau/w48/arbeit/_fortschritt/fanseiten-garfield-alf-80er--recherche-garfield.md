@@ -17,3 +17,6 @@ Notizen-Bausteine: arbeit/fanseiten/recherche-garfield/*.md (je Thema)
 - 07-buecher-merch.md gespeichert
 - 08-tv-film.md gespeichert
 - 09-produktion.md gespeichert
+- Recherche weitgehend fertig (Notizen 01-09). GoComics-Archiv seit 01.04.2025 nur 14 Tage gratis (Premium für alte Strips) -> in JSON vermerken.
+## Nächster Schritt
+- JSON bauen: Teil-Dateien arbeit/fanseiten/recherche-garfield/teil-*.json, dann bau-garfield-json.py zusammenführen -> daten/garfield.json, mit python3 prüfen

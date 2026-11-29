@@ -11,3 +11,8 @@
 - File:Fairmount,_Indiana.jpg | https://upload.wikimedia.org/wikipedia/commons/3/3d/Fairmount%2C_Indiana.jpg | Chris Flook | CC BY-SA 4.0 | 2016
 - File:Frank_Welker_Headshot_2016.jpg | https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Welker_Headshot_2016.jpg | StartHereMarketing | CC BY-SA 4.0 | 2016 (Frank Welker: Garfield-Stimme ab 2008)
 - AUSGESCHLOSSEN: File:FirefighterGarfield.jpg (en-wiki, nicht frei: Derivat geschützter Statue, nur Fair Use). Statuen/Ballons = Derivate -> keine Commons-Bilder gefunden.
+- File:Albany,_Indiana.jpg | https://upload.wikimedia.org/wikipedia/commons/f/f0/Albany%2C_Indiana.jpg | Chris Flook | CC BY-SA 4.0 | 2016 (Davis' Wohnort/Studio)
+- File:Charles_Schulz_NYWTS.jpg | https://upload.wikimedia.org/wikipedia/commons/b/ba/Charles_Schulz_NYWTS.jpg | Roger Higgins (World Telegram) | Public domain | 1956
+- File:Mark_Evanier_by_Gage_Skidmore_2.jpg | https://upload.wikimedia.org/wikipedia/commons/3/33/Mark_Evanier_by_Gage_Skidmore_2.jpg | Gage Skidmore | CC BY-SA 3.0 | 2023
+- File:Downtown_Muncie.jpg | https://upload.wikimedia.org/wikipedia/commons/e/e9/Downtown_Muncie.jpg | Emmmmh | CC BY-SA 4.0 | 2020
+- File:New_gates_to_Kennywood_(2005).jpg | https://upload.wikimedia.org/wikipedia/commons/e/e2/New_gates_to_Kennywood_%282005%29.jpg | Ski2007 | Public domain | 2005
