@@ -6,5 +6,6 @@ Bauordner: arbeit/musik/_bau_stile/
 - 2. Plan: ~100 Stile in 4 Bausteinen teil1.py..teil4.py (je Liste STILE via basis.S()), bau.py fügt zusammen,
   berechnet weiterentwicklung = Umkehr von wurzeln, gleicht typische_hits mit Charts ab (chart_id, chart_jahr), prüft Kanten, schreibt stile.json.
   Keine Produktnamen in technik (generisch: Drumcomputer, Bass-Synthesizer ...). quellen = Wikipedia-Artikel (de:/en:).
+- 3. erledigt: basis.py, teil1.py (26 Stile: ragtime..folk_rock)
 ## Nächster Schritt
-- basis.py + teil1.py schreiben (ragtime..blues_rock)
+- teil2.py schreiben (rocksteady..post_punk)

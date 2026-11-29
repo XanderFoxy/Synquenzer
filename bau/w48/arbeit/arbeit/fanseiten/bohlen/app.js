@@ -787,6 +787,7 @@
     var sp = el.closest('.zl-spur');
     var hin = function () {
       if (sp) { sp.scrollLeft = el.offsetLeft - 16; sp.closest('.zl').scrollIntoView({ block: 'center' }); }
+      else if (el.parentNode && el.parentNode.classList && el.parentNode.classList.contains('kat-liste')) el.scrollIntoView({ block: 'start' }); // Katalog: Titel oben sichtbar (aufgeklappt oft höher als der Schirm)
       else el.scrollIntoView({ block: 'center' });
     };
     hin(); setTimeout(hin, 250);

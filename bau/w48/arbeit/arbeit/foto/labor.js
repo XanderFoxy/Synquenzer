@@ -563,7 +563,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   lfKarte: KOPF + `uniform sampler2D k2; uniform sampler2D k3; uniform sampler2D kj; uniform vec3 s; uniform int mitJ;
 void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   // Halo-Bremse: ā nahe 1 = harte Kante im Fenster (Gesichtszüge bleiben darunter) → Bänder dort leiser, kein Saum, kein Schein
-  float br = (1.0 - 0.8*smoothstep(0.88, 0.99, K(k2, s.x).r))*(1.0 - 0.8*smoothstep(0.88, 0.99, K(k3, s.y).r));
+  float br = (1.0 - 0.8*smoothstep(0.6, 0.92, K(k2, s.x).r))*(1.0 - 0.8*smoothstep(0.6, 0.92, K(k3, s.y).r));
   vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
   aus = vec4(b2, b3, br, mo); }`,
   lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
@@ -581,7 +581,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);          // Haare, Stoff, Wimpern: kräftige feine Struktur = keine Haut
   vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
-  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.88, 0.99, ab.x);
+  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.6, 0.92, ab.x);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
   float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
   float evx = st*(ev.x*mL*auf - ev.y*(1.0 - mL)*hiS - ev.z*vr*vr*(1.0 - 0.6*mL)*hiS + fuell*mL*(1.0 - smoothstep(0.30, 0.62, b3)));
@@ -870,7 +870,10 @@ export const LF_STILE = Object.freeze({
   dramatisch: { titel: 'Dramatisch', ev: [0.50, 1.10, 0.65], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, ziel: 1.9 },
 });
 const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
-const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;   // Basen (Anteil kurze Seite): Details | Struktur | Form/Licht; Motiv-Maske geführt
+const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;
+// eps der geführten Filter (kodierte Helligkeit²): groß genug, dass Gesichtszüge im Band bleiben (örtlicher Kontrast), klein genug,
+// dass harte Kanten (Arm vor Himmel, Haar vor Wand) erhalten bleiben – dort greift zusätzlich die Halo-Bremse
+const LF_EPS = [0.006, 0.008, 0.006];   // Basen (Anteil kurze Seite): Details | Struktur | Form/Licht; Motiv-Maske geführt
 /** Shader-Werte eines Licht-formen-Schritts (rein, testbar). */
 export function lichtformWerte(p) {
   const stil = LF_STILE[p.stil] || LF_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5), kal = klemme(zahl(p.kal, 1), 0, 3), m = p.mess || {};
@@ -890,7 +893,7 @@ function gfGefuehrt(g, Lt, P, rPx, eps) {
 }
 /** Karte „Licht formen“ (einmal je Bild und Motiv-Karte, Arbeitsbild): Basen 1,2 % / 4 %, Halo-Bremse, kantengeführte Motiv-Maske. */
 const lfKarte = (mkId) => (g, quelle) => {
-  const Lt = luma(g, quelle), ks = g.kurzeSeite, k2 = gfKoeff(g, Lt, RLF[1] * ks, 0.0012), k3 = gfKoeff(g, Lt, RLF[2] * ks, 0.0006);
+  const Lt = luma(g, quelle), ks = g.kurzeSeite, k2 = gfKoeff(g, Lt, RLF[1] * ks, LF_EPS[1]), k3 = gfKoeff(g, Lt, RLF[2] * ks, LF_EPS[2]);
   const P = mkId ? g.raster(mkId) : null, kj = P && !ist1x1(P) ? gfGefuehrt(g, Lt, P, RLF_J * ks, 0.004) : null;
   const o = g.pass(prog(g, 'lfKarte'), { s: [k2.s, k3.s, kj ? kj.s : 1], mitJ: kj ? 1 : 0 }, { ein: Lt, k2: k2.tex, k3: k3.tex, kj: kj ? kj.tex : Lt }, 'rgba16f', g.temp('rgba16f', Lt.b, Lt.h));
   g.frei(Lt); g.frei(k2.tex); g.frei(k3.tex); if (kj) g.frei(kj.tex); return o;
@@ -899,7 +902,7 @@ function rendereLichtform(ctx, ein, s, maske) {
   const p = LF(s), w = lichtformWerte(p), zeige = !!anzeigeFuer(ctx, s, 'karte');
   if (w.st <= 0 && !zeige) return ein;
   const px = ctx.pxProQuelle || 1, ks = ctx.kurzeSeite, Lt = luma(ctx, ein);
-  const k1 = gfKoeff(ctx, Lt, Math.max(1.5, RLF[0] * ks), 0.0015), mm = minmax(ctx, Lt, klemme(Math.round(Math.max(1, RLF[0] * ks * 0.5)), 1, 4));
+  const k1 = gfKoeff(ctx, Lt, Math.max(1.5, RLF[0] * ks), LF_EPS[0]), mm = minmax(ctx, Lt, klemme(Math.round(Math.max(1, RLF[0] * ks * 0.5)), 1, 4));
   const mkT = p.karte ? ctx.raster(p.karte) : null, mk = ist1x1(mkT) ? null : mkT, ht = hautTex(ctx);
   const lf = ctx.karte('labor-lf:' + (mk ? p.karte : '-'), lfKarte(mk ? p.karte : null));
   const sig = rauschJetzt(ctx.analyse, px), reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];

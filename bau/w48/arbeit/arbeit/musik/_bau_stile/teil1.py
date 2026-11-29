@@ -101,7 +101,7 @@ S('doo_wop', 'Doo-Wop', 1952, 'Großstädte der USA (New York, Philadelphia, Chi
   'Gesangsgruppen ersetzen die Band durch Stimmen: Eine Bass-Stimme und Silben wie „doo-wop“ oder „sha-la-la“ begleiten einen hohen Leadsänger – oft an der Straßenecke geprobt.',
   ['mehrstimmiger Gruppengesang mit wenig Begleitung', 'Hall und Echo im Studio', 'Musikbox'],
   [('The Orioles', 'Crying in the Chapel', 1953), ('The Penguins', 'Earth Angel', 1954), ('The Platters', 'Only You (And You Alone)', 1955), ('The Five Satins', 'In the Still of the Nite', 1956)],
-  [('Blue Moon', 'The Marcels', 1961), ('My True Story', 'The Jive Five', 1961), ("He's So Fine", 'The Chiffons', 1963), ('Only You', 'The Flying Pickets', 1983)],
+  [('Blue Moon', 'The Marcels', 1961), ('My True Story', 'The Jive Five', 1961), ("He's So Fine", 'The Chiffons', 1963)],
   ['de:Doo Wop', 'en:Doo-wop']),
 
 S('rockabilly', 'Rockabilly', 1954, 'Memphis (Tennessee), USA', ['country', 'rhythm_and_blues'],

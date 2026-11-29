@@ -96,7 +96,8 @@ for m, ls in module.items():
     groessen[f'modul-{m.lower()}.json'] = schreibe(f'modul-{m.lower()}.json', {'modul': m, 'lektionen': ls})
 
 NEUTRAL = [(r'PSR-Tutorial-Forum', 'Arranger-Forum'), (r'Korg-Forum', 'Hersteller-Forum'), (r'der Portatone-Reihe', 'der Modellreihe'),
-           (r'FlashFloppy Wiki', 'Wiki einer freien Emulator-Firmware'), (r'FlashFloppy', 'Freie Firmware')]
+           (r'FlashFloppy Wiki', 'Wiki einer freien Emulator-Firmware'), (r'FlashFloppy', 'Freie Firmware'),
+           (r'Werkstatt Synth Parts \(Wuppertal\)', 'Fachwerkstatt für Instrumententeile (Wuppertal)'), (r'Synth Parts,? ?', 'Fachwerkstatt für Instrumententeile, ')]
 def neutral(q):
     for k, v in q.items():
         for a, b in NEUTRAL:
@@ -109,6 +110,8 @@ fb = lade('fallbeispiele.json')
 neutral(fb['quellen'])
 for f in fb['faelle']:
     (f.get('geraet') or {}).pop('suchbegriffe', None)
+    for e in (f.get('dienste_de') or {}).get('eintraege', []):
+        for a, b in NEUTRAL: e['name'] = re.sub(a, b, e['name']).rstrip(', ')
 fb['meta'] = {k: fb['meta'][k] for k in ('titel', 'status', 'hinweise')}
 for k, v in texte(fb['faelle']):
     if MARKEN.search(v): fehler.append('Marke in faelle ' + k + ': ' + MARKEN.search(v).group(0))

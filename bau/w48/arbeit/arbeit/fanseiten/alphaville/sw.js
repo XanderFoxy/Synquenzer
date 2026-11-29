@@ -1,8 +1,8 @@
 /* Fanseiten-Kern – Offline-Speicher. VERSION und DATEIEN setzt der Bau (bau-werkzeug/baue.py) bei jeder Fassung neu. */
 'use strict';
-var VERSION = '1.0-d1fd898c';
+var VERSION = '1.0-6c9c4f85';
 var PRAEFIX = 'fanseite-alphaville-';
-var DATEIEN = ["./", "index.html", "stil.css?v=1.0-d1fd898c", "app.js?v=1.0-d1fd898c", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/diskografie.json", "daten/gold.json", "daten/konzerte.json", "daten/mitwirkungen.json", "daten/quellen.json", "daten/steckbrief.json", "daten/zeitleiste.json"];
+var DATEIEN = ["./", "index.html", "stil.css?v=1.0-6c9c4f85", "app.js?v=1.0-6c9c4f85", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "daten/diskografie.json", "daten/gold.json", "daten/konzerte.json", "daten/mitwirkungen.json", "daten/quellen.json", "daten/steckbrief.json", "daten/zeitleiste.json"];
 var BILDER = PRAEFIX + 'fotos';
 var MAX_BILDER = 80;
 
