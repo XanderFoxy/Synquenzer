@@ -63,7 +63,7 @@ def dauer16(zahl, punkte):
     return d
 
 
-TOKEN = re.compile(r'''\\repeat\s+(?:unfold|volta)\s+\d+|\\[A-Za-z]+|"(?:[^"\\]|\\.)*"|\\\(|\\\)|<<|>>|<|>(?:\d+\.*)?|'''
+TOKEN = re.compile(r'''\\bezug\s+[a-h][a-z]*[',]*|\\repeat\s+(?:unfold|volta)\s+\d+|\\[A-Za-z]+|"(?:[^"\\]|\\.)*"|\\\(|\\\)|<<|>>|<|>(?:\d+\.*)?|'''
                    r'''[a-h][a-z]*[',]*!?\d*\.*|q\d*\.*|[rsR]\d*\.*(?:\*\d+)?|~|\(|\)|\[|\]|\||\{|\}|-\.|-[>^_!+]|\^|_|\d+|\S''')
 NOTE = re.compile(r"([a-h][a-z]*)([',]*)!?(\d+)?(\.*)$")
 
@@ -105,7 +105,7 @@ def stimme(text, modus='relative', bezug="c'", sprache='nederlands'):
     text = re.sub(r'%.*', '', text)
     for muster in (r'\\key\s+[a-z]+\s+\\(?:major|minor)', r'\\time\s+\d+/\d+', r'\\clef\s+"?\w+"?', r'\\partial\s+\d+\.*',
                    r'\\tempo\s+\d+\s*=\s*\d+', r'\\set\s+[\w.]+\s*=\s*\S+', r'\\override\s+\S+\s*=?\s*\S+',
-                   r'\\bar\s+"[^"]*"', r'\\tweak\s+\S+\s+\S+', r'\\volta\s+\d+', r'\\language\s+"\w+"', r"\\relative\s+[a-h][a-z]*[',]*", r'\\new\s+\w+'):
+                   r'\\bar\s+"[^"]*"', r'\\tweak\s+\S+\s+\S+', r'\\volta\s+\d+', r'\\language\s+"\w+"', r"\\relative\s+[a-h][a-z]*[',]*", r'\\new\s+\w+', r'\\repeat\s+segno\s+\d+'):
         text = re.sub(muster, ' ', text)
     toks = _ausschreiben(TOKEN.findall(text))
     namen = gueltig(sprache)
@@ -142,6 +142,11 @@ def stimme(text, modus='relative', bezug="c'", sprache='nederlands'):
     while i < len(toks):
         tok = toks[i]
         i += 1
+        mb = re.fullmatch(r"\\bezug\s+([a-h][a-z]*)([',]*)", tok)
+        if mb:  # relative Bezugstonhoehe neu setzen (fuer ausgeschriebene Wiederholungen)
+            sb, ab = name_lesen(mb.group(1), sprache)
+            letzte = (sb, ab, 3 + okt_lesen(mb.group(2)))
+            continue
         if tok.startswith('\\') and tok not in ('\\(', '\\)'):
             continue
         if tok.startswith('"') or tok in ('[', ']', '|', '{', '}', '<<', '>>', '-.', '^', '_') or re.fullmatch(r'-[>^_!+]', tok):

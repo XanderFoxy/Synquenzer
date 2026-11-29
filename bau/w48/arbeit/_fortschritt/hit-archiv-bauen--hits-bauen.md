@@ -21,3 +21,8 @@ Stand: Start 29.11.2026
 - 80er/90er Kachel doppelt breit + Plakette "mit Jahres-Top 20" (sachlich)
 ## Naechster Schritt
 - index.html, stil.css, merk.js, app.js, sw.js, manifest, icons schreiben
+## Schritt 2 erledigt: index.html, merk.js, stil.css geschrieben (hits/)
+- Suche liegt auf der Startseite (Feld bleibt fokussiert; Kacheln weichen den Treffern), Hash #/?q=...
+- Sheet fuer Liedkarte aus Suche/Deep-Link (#/lied/<id>)
+## Naechster Schritt
+- app.js (Router, Karten, Filter, Suche, Merkliste, Info, SW-Registrierung), dann sw.js, manifest, icons

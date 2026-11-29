@@ -167,7 +167,7 @@ LIEDER.append(lied(
     'Verteilung von „dich“ auf zwei Töne in der letzten Zeile ist angenommen (dem Urtext fehlt das „o“). Tempoangabe redaktionell.',
     0, (2, 2), 0, ('Feierlich', 'half', False, 60, 120), [
         S(1, 1, ODF_MEL_O, rel="c''",
-          text="O du frö -- li -- che _ o du se -- li -- ge, _ gna -- den -- brin -- gen -- de Weih -- nachts -- zeit! "
+          text="O du frö -- li -- che, _ o du se -- li -- ge, _ gna -- den -- brin -- gen -- de Weih -- nachts -- zeit! "
                "Welt _ ging ver -- lo -- _ ren, Christ _ ist ge -- bo -- _ ren: Freu -- _ e, _ freu -- e dich, _ Chri -- sten -- heit!"),
         S(2, 5, "c2 f, | c2 e | c2 f, | e2 g, | c2 e | f2 g | h,2 d | g,1 | g,2 h, | d2 g, | c1 | e2 c | e2 f | a,2 g, | c2 g, | c1"),
     ], zeilen=(4, 8, 12), alla_breve=True))
@@ -206,7 +206,7 @@ LIEDER.append(lied(
         S(1, 1, LR_MEL, rel="c''",
           text="Lei -- se rie -- selt der Schnee, Still und starr liegt der See, weih -- nacht -- lich glän -- zet der Wald: "
                "Freu -- e Dich, Christ -- kind kommt bald."),
-        S(2, 5, "<g, d>2. | <g, h, d>2. | <c e>4. <d fis>4. | <g, d>2. | <d fis c'>2. | <g, h, d>2. | <a, e>4. <d fis c'>4. | <g, d g>2."),
+        S(2, 5, "<g, d>2. | <g, h, d>2. | <c e>4. <a, e>4. | <g, d>2. | <d fis c'>2. | <g, h, d>2. | <a, e>4. <d fis c'>4. | <g, d g>2."),
     ], zeilen=(4,)))
 
 LIEDER.append(lied(
@@ -220,7 +220,7 @@ LIEDER.append(lied(
         S(1, 1, LR_MEL, rel="c''",
           text="Lei -- se rie -- selt der Schnee, still und starr ruht der See, weih -- nacht -- lich glän -- zet der Wald: "
                "Freu -- e dich, Christ -- kind kommt bald!"),
-        S(2, 5, "g,4. <h, d g>4. | g,4. <h, d g>4. | <c e g>4. <d fis a>4. | g,4. <h, d g>4. | d4. <fis a c'>4. | g,4. <h, d g>4. | "
+        S(2, 5, "g,4. <h, d g>4. | g,4. <h, d g>4. | <c e g>4. <a, c e>4. | g,4. <h, d g>4. | d4. <fis a c'>4. | g,4. <h, d g>4. | "
                 "<a, c e>4. <d fis c'>4. | <g, d g>2."),
     ], zeilen=(4,)))
 
@@ -290,7 +290,7 @@ LIEDER.append(lied(
     IK_ANDERS,
     'Die Schlusswendung von 1794 (GL 248) lag hier nicht vor; das Wikipedia-Notenbeispiel sagt nicht, ob es die Fassung 1794 oder 1832 zeigt. '
     'Diese Datei ist daher NICHT nachweislich die Erstfassung – Melodie wie im Notenbeispiel. Tempoangabe redaktionell.',
-    2, (2, 4), 2, ('Freudig', 'quarter', False, 80, 80), [
+    2, (2, 4), 4, ('Freudig', 'quarter', False, 80, 80), [
         S(1, 1, IK_MEL, rel="a'", text=IK_TEXT),
         S(2, 5, "r8 | d4 a, | d4 fis | a,4 cis | d4 r4 | d4 a, | d4 fis | a,4 cis | d4 r4 | a,4 cis | a,4 e | d4 fis | g,4 h, | "
                 "fis,4 a, | d4 fis | a,4 cis | d4."),
@@ -303,7 +303,7 @@ LIEDER.append(lied(
     IK_QUELLE,
     'Rechte Hand Melodie, linke Hand Bass + Akkord (eigener Satz).',
     IK_ANDERS, 'Ob die Schlusswendung der EG- (1832) oder der GL-Fassung (1794) entspricht, nennt die Quelle nicht. Tempoangabe redaktionell.',
-    2, (2, 4), 2, ('Freudig', 'quarter', False, 84, 84), [
+    2, (2, 4), 4, ('Freudig', 'quarter', False, 84, 84), [
         S(1, 1, IK_MEL, rel="a'", text=IK_TEXT),
         S(2, 5, "r8 | d4 <fis a> | d4 <fis a> | a,4 <g cis'> | d4 <fis a> | d4 <fis a> | d4 <fis a> | a,4 <g cis'> | d4 <fis a> | "
                 "a,4 <g cis'> | a,4 <g cis'> | d4 <fis a> | g,4 <g h> | d4 <fis a> | fis,4 <a d'> | a,4 <e g> | <d, d>4."),

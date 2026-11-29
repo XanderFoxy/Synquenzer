@@ -188,7 +188,7 @@ def baue(lied):
     z.append(f'    <creator type="arranger">{escape(lied["bearbeitung"])}</creator>')
     z.append(f'    <rights>{escape(lied["lizenz"])}</rights>')
     z.append('    <encoding><software>Weihnachts-App Notensatz (satz.py)</software><encoding-date>2026-11-29</encoding-date>'
-             '<supports element="accidental" type="yes"/><supports element="stem" type="yes"/></encoding>')
+             '<supports element="stem" type="yes"/></encoding>')
     z.append('    <source>' + escape(lied['quelle']) + '</source>')
     z.append('    <miscellaneous>')
     for k in ('fassung', 'jahr', 'unsicher'):
