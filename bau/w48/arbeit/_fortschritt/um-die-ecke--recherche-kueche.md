@@ -14,4 +14,5 @@ Ziel: arbeit/umdieecke/daten/kueche.json (~38 Kniffe), Bausteine in arbeit/umdie
 ## Nächster Schritt
 - Rest-Quellen erledigt (BfR Tee, Mikrowelle, Staling, Fettbrand, Aquafaba, Linse, Eiskugel) -> quellen-notizen.md
 - ERLEDIGT: daten/kueche.json gebaut (39 Kniffe, 34 geprüft), Skript bau-kueche.json/zusammenbauen.py prüft Pflichtfelder
-- offen: 6 de-Wikipedia-Links (Schmelzenthalpie, Frozen_Yogurt, Gefrierpunktserniedrigung, Backpulver, Brühe, Turgor) wegen 429 noch nicht bestätigt; dann Bericht
+- Wikipedia-Links alle bestätigt (29.11.)
+- FERTIG. Bericht an Hauptsitzung geschickt.
