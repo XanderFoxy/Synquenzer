@@ -115,7 +115,6 @@ def ersetze_links(text, alt_dir, neu, fehlt):
                 return m.group(0)
             return link(neu, z)
         return m.group(0)
-    text = re.sub(r"`([^`\n]+)`", code, text)
     def md(m):
         label, ziel = m.group(1), m.group(2)
         if ziel.startswith("http") or not ziel.endswith(".md"):
@@ -125,7 +124,8 @@ def ersetze_links(text, alt_dir, neu, fehlt):
             fehlt.append(ziel)
             return m.group(0)
         return link(neu, z, None if label.endswith(".md") else label)
-    return re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", md, text)
+    text = re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", md, text)  # erst Markdown-Links (SB1), dann Backticks
+    return re.sub(r"`([^`\n]+)`", code, text)
 
 def zeitstempel(text):
     out, datum = [], None
