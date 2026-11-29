@@ -6,10 +6,22 @@
   "schon_vorhanden": false,
   "warum": "Frankreich hat kein offizielles Nationalgericht. In der Umfrage „Les Français et la gastronomie“ von Ipsos bva (2026, 1000 Befragte) nannten 46 % den Bœuf bourguignon als das Gericht, das Frankreich in der Welt am besten vertritt – vor Cassoulet (27 %) und Blanquette de veau (23 %); schon 2025 lag er bei Ipsos mit 39 % vorn. Ehrlich zum Streit: Der vorhandene Pot-au-feu wird ebenfalls oft Nationalgericht genannt (etwa von National Geographic; der Koch Raymond Blanc nennt ihn das gefeiertste Gericht Frankreichs) – er ist das Symbol der Familienküche, der Bourguignon das Aushängeschild nach außen.",
   "quelle": [
-   {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"},
-   {"titel": "Ipsos: Bœuf bourguignon, cassoulet et blanquette de veau – les 3 plats ambassadeurs de la France (2025)", "url": "https://www.ipsos.com/fr-fr/boeuf-bourguignon-cassoulet-et-blanquette-de-veau-les-3-plats-ambassadeurs-de-la-france"},
-   {"titel": "Pot-au-feu – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pot-au-feu"},
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt France", "url": "https://en.wikipedia.org/wiki/National_dish"}
+   {
+    "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+    "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+   },
+   {
+    "titel": "Ipsos: Bœuf bourguignon, cassoulet et blanquette de veau – les 3 plats ambassadeurs de la France (2025)",
+    "url": "https://www.ipsos.com/fr-fr/boeuf-bourguignon-cassoulet-et-blanquette-de-veau-les-3-plats-ambassadeurs-de-la-france"
+   },
+   {
+    "titel": "Pot-au-feu – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Pot-au-feu"
+   },
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt France",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   }
   ]
  },
  "korrekturen": [
@@ -24,9 +36,9 @@
  ],
  "neue_gerichte": [
   {
-   "name": "Burgunder Rindfleischtopf",
+   "name": "Bœuf bourguignon",
    "original": "Bœuf bourguignon (bœuf à la bourguignonne)",
-   "kurz": "Rindfleisch, stundenlang in Rotwein geschmort, mit Speck, Perlzwiebeln und Champignons – für die Franzosen das Gericht, das ihr Land in der Welt am besten vertritt.",
+   "kurz": "Rindfleisch, stundenlang in Rotwein geschmort, mit Speck, Perlzwiebeln und Champignons – für die Franzosen das Gericht, das ihr Land in der Welt am besten vertritt. Auf Deutsch auch „Rindfleisch nach Burgunder Art“.",
    "herkunft": "Unter diesem Namen ist das Gericht erst 1867 belegt, in Pierre Larousses großem Universallexikon; verwandte Rezepte „à la bourguignonne“ für Lamm und Kaninchen tauchen in den 1840er- bis 1860er-Jahren auf. Nach heutigem Wissensstand ist es wahrscheinlich kein altes Regionalrezept aus Burgund, sondern wurde erst im 20. Jahrhundert als burgundische Spezialität angesehen – der Name kommt vor allem vom Rotwein. Weltbekannt machte es das Kochbuch „Mastering the Art of French Cooking“ (1961) von Julia Child, Simone Beck und Louisette Bertholle. In Ipsos-Umfragen 2025 und 2026 nannten die Franzosen den Bourguignon als besten Botschafter ihrer Küche.",
    "urrezept": "Würfel von Rindfleisch mit Speck angebraten, mit Mehl bestäubt, in Rotwein und Brühe mit Kräuterbündel, Knoblauch und Zwiebeln geschmort und mit glasierten Perlzwiebeln und Champignons vollendet.",
    "heute": "Meist mit Burgunder oder einem anderen kräftigen Rotwein, über Nacht durchgezogen; dazu Salzkartoffeln, Kartoffelpüree oder Nudeln.",
@@ -37,25 +49,92 @@
     "Am Vortag kochen – aufgewärmt schmeckt er runder"
    ],
    "beruehmte_versionen": [
-    {"wer": "Julia Child, Simone Beck und Louisette Bertholle", "was": "Ihr Kochbuch von 1961 machte das Gericht in den USA und weltweit bekannt."}
+    {
+     "wer": "Julia Child, Simone Beck und Louisette Bertholle",
+     "was": "Ihr Kochbuch von 1961 machte das Gericht in den USA und weltweit bekannt."
+    }
    ],
    "zutaten": [
-    {"menge": 1.5, "einheit": "kg", "zutat": "Rinderschmorfleisch (Schulter oder Wade) in 5-cm-Würfeln"},
-    {"menge": 200, "einheit": "g", "zutat": "geräucherter Bauchspeck am Stück"},
-    {"menge": 2, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Karotten"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Knoblauchzehen"},
-    {"menge": 2, "einheit": "EL", "zutat": "Weizenmehl"},
-    {"menge": 1, "einheit": "EL", "zutat": "Tomatenmark"},
-    {"menge": 750, "einheit": "ml", "zutat": "kräftiger Rotwein (z. B. Burgunder)"},
-    {"menge": 400, "einheit": "ml", "zutat": "Rinderbrühe"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"},
-    {"menge": 300, "einheit": "g", "zutat": "Perlzwiebeln oder Schalotten"},
-    {"menge": 300, "einheit": "g", "zutat": "Champignons"},
-    {"menge": 30, "einheit": "g", "zutat": "Butter"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"}
+    {
+     "menge": 1.5,
+     "einheit": "kg",
+     "zutat": "Rinderschmorfleisch (Schulter oder Wade) in 5-cm-Würfeln"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "geräucherter Bauchspeck am Stück"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Karotten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Knoblauchzehen"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Tomatenmark"
+    },
+    {
+     "menge": 750,
+     "einheit": "ml",
+     "zutat": "kräftiger Rotwein (z. B. Burgunder)"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Rinderbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Perlzwiebeln oder Schalotten"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Champignons"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -69,16 +148,22 @@
    "zeit_min": 210,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Beef bourguignon – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Beef_bourguignon"},
-    {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"}
+    {
+     "titel": "Beef bourguignon – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Beef_bourguignon"
+    },
+    {
+     "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+     "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Weltweit eines der bekanntesten französischen Gerichte, auf mehreren Kontinenten auf Speisekarten und in Kochbüchern verbreitet."
   },
   {
-   "name": "Hähnchen in Rotwein",
+   "name": "Coq au vin",
    "original": "Coq au vin",
-   "kurz": "Hähnchen langsam in Rotwein geschmort, mit Speck, Pilzen und kleinen Zwiebeln – Bistroküche, die nach Burgund schmeckt.",
+   "kurz": "Hähnchen langsam in Rotwein geschmort, mit Speck, Pilzen und kleinen Zwiebeln – Bistroküche, die nach Burgund schmeckt. Wörtlich „Hahn in Wein“; im Deutschen ist der französische Name üblich.",
    "herkunft": "Legenden führen das Gericht bis ins alte Gallien und zu Julius Caesar zurück, schriftlich belegt ist es aber erst im frühen 20. Jahrhundert, etwa in einem französischen Kochbuch von 1906; ein ähnliches Gericht mit Weißwein steht schon in einem Kochbuch von 1864. Ursprünglich nahm man einen alten Hahn, dessen zähes Fleisch das lange Schmoren brauchte. Meist wird roter Burgunder verwendet; je nach Region gibt es Varianten wie Coq au vin jaune aus dem Jura, Coq au Riesling aus dem Elsass oder Coq au Champagne.",
    "urrezept": "Ein alter Hahn in Stücken, mit Speck angebraten, mit Weinbrand flambiert und in Rotwein mit Zwiebeln, Knoblauch und Kräutern geschmort, die Soße mit dem Blut oder mit Mehl gebunden.",
    "heute": "Mit Hähnchenschenkeln statt Hahn, oft über Nacht in Wein mariniert; dazu Salzkartoffeln, Nudeln oder Baguette.",
@@ -89,26 +174,96 @@
     "Die Soße zum Schluss kräftig einkochen, bis sie glänzt"
    ],
    "beruehmte_versionen": [
-    {"wer": "Elsass", "was": "Coq au Riesling mit Weißwein und Sahne."},
-    {"wer": "Jura", "was": "Coq au vin jaune mit dem gelben Jurawein und Morcheln."}
+    {
+     "wer": "Elsass",
+     "was": "Coq au Riesling mit Weißwein und Sahne."
+    },
+    {
+     "wer": "Jura",
+     "was": "Coq au vin jaune mit dem gelben Jurawein und Morcheln."
+    }
    ],
    "zutaten": [
-    {"menge": 1.6, "einheit": "kg", "zutat": "Hähnchenschenkel und -keulen"},
-    {"menge": 750, "einheit": "ml", "zutat": "kräftiger Rotwein"},
-    {"menge": 150, "einheit": "g", "zutat": "geräucherter Bauchspeck"},
-    {"menge": 1, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Karotte"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Knoblauchzehen"},
-    {"menge": 2, "einheit": "EL", "zutat": "Weizenmehl"},
-    {"menge": 3, "einheit": "EL", "zutat": "Weinbrand (Cognac)"},
-    {"menge": 250, "einheit": "ml", "zutat": "Hühnerbrühe"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"},
-    {"menge": 250, "einheit": "g", "zutat": "Champignons"},
-    {"menge": 200, "einheit": "g", "zutat": "Perlzwiebeln"},
-    {"menge": 30, "einheit": "g", "zutat": "Butter"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"}
+    {
+     "menge": 1.6,
+     "einheit": "kg",
+     "zutat": "Hähnchenschenkel und -keulen"
+    },
+    {
+     "menge": 750,
+     "einheit": "ml",
+     "zutat": "kräftiger Rotwein"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "geräucherter Bauchspeck"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Karotte"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Knoblauchzehen"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Weinbrand (Cognac)"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "Hühnerbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Champignons"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Perlzwiebeln"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -122,16 +277,22 @@
    "zeit_min": 150,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Coq au vin – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Coq_au_vin"},
-    {"titel": "Coq au vin – Wikipedia", "url": "https://de.wikipedia.org/wiki/Coq_au_vin"}
+    {
+     "titel": "Coq au vin – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Coq_au_vin"
+    },
+    {
+     "titel": "Coq au vin – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Coq_au_vin"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Unter dem französischen Namen weltweit bekannt und auf mehreren Kontinenten auf Speisekarten zu finden."
   },
   {
-   "name": "Kalbsragout in weißer Soße",
+   "name": "Blanquette de veau",
    "original": "Blanquette de veau",
-   "kurz": "Zartes Kalbfleisch, nicht angebraten, sondern sanft gegart, in einer hellen Sahnesoße mit Eigelb und Zitrone, dazu Reis – Frankreichs Familien-Sonntagsessen.",
+   "kurz": "Zartes Kalbfleisch, nicht angebraten, sondern sanft gegart, in einer hellen Sahnesoße mit Eigelb und Zitrone, dazu Reis – Frankreichs Familien-Sonntagsessen. Auf Deutsch etwa „weißes Kalbsragout“.",
    "herkunft": "Der Name kommt von „blanc“ (weiß): Das Fleisch wird nicht angebraten, sondern mit Kräutern in Brühe gegart, und die Soße wird mit Sahne, Eigelb und Zitronensaft gebunden. Ältere englische und französische Kochbücher kennen die Technik schon im 18. Jahrhundert. In einer französischen Fernsehumfrage zu Lieblings-Fleischgerichten kam die Blanquette unter die ersten fünf; in der Ipsos-Umfrage 2026 nannten 23 % sie als eines der Gerichte, die Frankreich in der Welt am besten vertreten.",
    "urrezept": "Kalbfleisch aus Schulter oder Brust in Wasser oder Fond mit Zwiebel, Möhre und Kräutern gegart, die Brühe mit heller Mehlschwitze gebunden und mit Eigelb, Sahne und Zitrone legiert; dazu Champignons und Perlzwiebeln.",
    "heute": "Klassisch mit Reis, auch mit Salzkartoffeln oder Nudeln; in Bistros oft als Tagesgericht.",
@@ -143,22 +304,86 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 1.2, "einheit": "kg", "zutat": "Kalbsschulter oder Kalbsbrust in großen Würfeln"},
-    {"menge": 1.5, "einheit": "l", "zutat": "Wasser oder heller Kalbsfond"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel, mit 2 Nelken gespickt"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Karotten"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Lauchstange"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"},
-    {"menge": 250, "einheit": "g", "zutat": "kleine Champignons"},
-    {"menge": 150, "einheit": "g", "zutat": "Perlzwiebeln"},
-    {"menge": 40, "einheit": "g", "zutat": "Butter"},
-    {"menge": 40, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 200, "einheit": "ml", "zutat": "Crème fraîche oder Sahne"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Eigelb"},
-    {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "weißer Pfeffer"},
-    {"menge": 300, "einheit": "g", "zutat": "Langkornreis zum Servieren"}
+    {
+     "menge": 1.2,
+     "einheit": "kg",
+     "zutat": "Kalbsschulter oder Kalbsbrust in großen Würfeln"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "l",
+     "zutat": "Wasser oder heller Kalbsfond"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel, mit 2 Nelken gespickt"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Karotten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Lauchstange"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Kräuterbündel (Thymian, Lorbeer, Petersilie)"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "kleine Champignons"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Perlzwiebeln"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Crème fraîche oder Sahne"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Eigelb"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zitronensaft"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "weißer Pfeffer"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Langkornreis zum Servieren"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -172,8 +397,14 @@
    "zeit_min": 120,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Blanquette de veau – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Blanquette_de_veau"},
-    {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"}
+    {
+     "titel": "Blanquette de veau – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Blanquette_de_veau"
+    },
+    {
+     "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+     "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Frankreich ein Liebling, im Ausland aber weit weniger bekannt als Bourguignon oder Coq au vin."
@@ -192,22 +423,76 @@
     "Ein Tontopf hält die Wärme gleichmäßig"
    ],
    "beruehmte_versionen": [
-    {"wer": "Castelnaudary", "was": "Gilt als „Hauptstadt des Cassoulets“; Version mit Schwein und Confit."},
-    {"wer": "Toulouse", "was": "Version mit der groben Toulouser Wurst."}
+    {
+     "wer": "Castelnaudary",
+     "was": "Gilt als „Hauptstadt des Cassoulets“; Version mit Schwein und Confit."
+    },
+    {
+     "wer": "Toulouse",
+     "was": "Version mit der groben Toulouser Wurst."
+    }
    ],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "getrocknete weiße Bohnen"},
-    {"menge": 150, "einheit": "g", "zutat": "Schweineschwarte oder Bauchspeck"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 4, "einheit": "Stk", "zutat": "Knoblauchzehen"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Kräuterbündel (Thymian, Lorbeer)"},
-    {"menge": 4, "einheit": "Stk", "zutat": "eingelegte Entenkeulen (Confit)"},
-    {"menge": 400, "einheit": "g", "zutat": "Toulouser Wurst oder grobe Bratwurst"},
-    {"menge": 400, "einheit": "g", "zutat": "Schweineschulter in Würfeln"},
-    {"menge": 2, "einheit": "EL", "zutat": "Tomatenmark"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"},
-    {"menge": 3, "einheit": "EL", "zutat": "Semmelbrösel (nach Belieben)"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "getrocknete weiße Bohnen"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Schweineschwarte oder Bauchspeck"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "Knoblauchzehen"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Kräuterbündel (Thymian, Lorbeer)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "eingelegte Entenkeulen (Confit)"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Toulouser Wurst oder grobe Bratwurst"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Schweineschulter in Würfeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Tomatenmark"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Semmelbrösel (nach Belieben)"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -221,16 +506,22 @@
    "zeit_min": 300,
    "schwierigkeit": "schwer",
    "quellen": [
-    {"titel": "Cassoulet – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cassoulet"},
-    {"titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)", "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"}
+    {
+     "titel": "Cassoulet – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Cassoulet"
+    },
+    {
+     "titel": "Ipsos bva: Les Français et la gastronomie 2026 (PDF)",
+     "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Enqu%C3%AAte%20Ipsos%20bva%20les%20Fran%C3%A7ais%20et%20la%20gastronomie%202026.pdf"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Feinschmeckern weltweit ein Begriff, aber außerhalb Frankreichs wenig verbreitet."
   },
   {
-   "name": "Lothringer Speckkuchen",
+   "name": "Quiche lorraine",
    "original": "Quiche lorraine",
-   "kurz": "Mürbeteig, gefüllt mit einem Guss aus Eiern und Sahne und knusprigem Speck – im Original ohne Käse. Aus Lothringen, heute in Bäckereien der ganzen Welt.",
+   "kurz": "Mürbeteig, gefüllt mit einem Guss aus Eiern und Sahne und knusprigem Speck – im Original ohne Käse. Aus Lothringen, heute in Bäckereien der ganzen Welt. Auf Deutsch auch „Lothringer Speckkuchen“.",
    "herkunft": "Die Quiche stammt aus Lothringen. Schon 1586 wurde bei einem Essen für Herzog Karl III. von Lothringen ein quicheähnliches Gericht serviert; sie geht wohl auf die „féouse“ zurück, die im 16. Jahrhundert in Nancy verbreitet war. Das Wort ist 1605 im Lothringischen und 1805 im Französischen belegt; ob es vom deutschen „Kuchen“ kommt, ist nicht sicher. Die traditionelle Lothringer Fassung enthält Speck, Eier und Sahne – Käse kam erst später dazu.",
    "urrezept": "Mürbe- oder Brotteig in einer flachen Form, belegt mit Speckwürfeln, übergossen mit einem Guss aus Eiern und Sahne und im Ofen gestockt.",
    "heute": "Oft mit geriebenem Käse und vielen Varianten (Lauch, Spinat, Lachs). Gegessen warm oder lauwarm mit grünem Salat.",
@@ -242,17 +533,61 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 200, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 100, "einheit": "g", "zutat": "kalte Butter"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Ei für den Teig"},
-    {"menge": 2, "einheit": "EL", "zutat": "kaltes Wasser"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz für den Teig"},
-    {"menge": 200, "einheit": "g", "zutat": "geräucherter Speck in Würfeln (lardons)"},
-    {"menge": 4, "einheit": "Stk", "zutat": "Eier für den Guss"},
-    {"menge": 300, "einheit": "ml", "zutat": "Sahne oder Crème fraîche"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
-    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Salz für den Guss"}
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "kalte Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Ei für den Teig"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "kaltes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz für den Teig"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "geräucherter Speck in Würfeln (lardons)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "Eier für den Guss"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Sahne oder Crème fraîche"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz für den Guss"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -265,8 +600,14 @@
    "zeit_min": 90,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Quiche – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Quiche"},
-    {"titel": "Quiche lorraine – Wikipedia", "url": "https://de.wikipedia.org/wiki/Quiche_lorraine"}
+    {
+     "titel": "Quiche – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Quiche"
+    },
+    {
+     "titel": "Quiche lorraine – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Quiche_lorraine"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Quiche ist weltweit bekannt und auf mehreren Kontinenten in Bäckereien, Cafés und im Tiefkühlregal zu finden."
@@ -285,18 +626,56 @@
     "Den Teig mit einer Kreisbewegung der Pfanne ganz dünn verteilen"
    ],
    "beruehmte_versionen": [
-    {"wer": "Bretagne", "was": "Galette complète aus Buchweizen mit Schinken, Käse und Ei, dazu Cidre."},
-    {"wer": "Crêpe Suzette", "was": "Mit Orangenbutter und Orangenlikör, am Tisch flambiert."}
+    {
+     "wer": "Bretagne",
+     "was": "Galette complète aus Buchweizen mit Schinken, Käse und Ei, dazu Cidre."
+    },
+    {
+     "wer": "Crêpe Suzette",
+     "was": "Mit Orangenbutter und Orangenlikör, am Tisch flambiert."
+    }
    ],
    "zutaten": [
-    {"menge": 250, "einheit": "g", "zutat": "Weizenmehl (Type 405)"},
-    {"menge": 500, "einheit": "ml", "zutat": "Milch"},
-    {"menge": 3, "einheit": "Stk", "zutat": "Eier"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
-    {"menge": 1, "einheit": "EL", "zutat": "Zucker"},
-    {"menge": 40, "einheit": "g", "zutat": "geschmolzene Butter"},
-    {"menge": 20, "einheit": "g", "zutat": "Butter zum Ausbacken"},
-    {"menge": 4, "einheit": "EL", "zutat": "Zucker, Zitronensaft oder Konfitüre zum Füllen"}
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Weizenmehl (Type 405)"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stk",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "geschmolzene Butter"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter zum Ausbacken"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Zucker, Zitronensaft oder Konfitüre zum Füllen"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -309,8 +688,14 @@
    "zeit_min": 75,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Crêpe – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cr%C3%AApe"},
-    {"titel": "Crêpe – Wikipedia", "url": "https://de.wikipedia.org/wiki/Cr%C3%AApe"}
+    {
+     "titel": "Crêpe – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Cr%C3%AApe"
+    },
+    {
+     "titel": "Crêpe – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cr%C3%AApe"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Unter dem französischen Namen weltweit bekannt; Crêperien und Crêpe-Stände gibt es auf allen Kontinenten."
@@ -330,14 +715,46 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "Weizenmehl Type 550"},
-    {"menge": 250, "einheit": "ml", "zutat": "kalte Milch"},
-    {"menge": 20, "einheit": "g", "zutat": "frische Hefe"},
-    {"menge": 60, "einheit": "g", "zutat": "Zucker"},
-    {"menge": 10, "einheit": "g", "zutat": "Salz"},
-    {"menge": 40, "einheit": "g", "zutat": "weiche Butter für den Teig"},
-    {"menge": 250, "einheit": "g", "zutat": "kalte Butter (82 % Fett) zum Tourieren"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Ei zum Bestreichen"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl Type 550"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "kalte Milch"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "frische Hefe"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 10,
+     "einheit": "g",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "weiche Butter für den Teig"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "kalte Butter (82 % Fett) zum Tourieren"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Ei zum Bestreichen"
+    }
    ],
    "portionen": 14,
    "schritte": [
@@ -352,16 +769,22 @@
    "zeit_min": 360,
    "schwierigkeit": "schwer",
    "quellen": [
-    {"titel": "Croissant – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Croissant"},
-    {"titel": "Croissant – Wikipedia", "url": "https://de.wikipedia.org/wiki/Croissant"}
+    {
+     "titel": "Croissant – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Croissant"
+    },
+    {
+     "titel": "Croissant – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Croissant"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Weltweit eines der bekanntesten Gebäcke, in Bäckereien und Supermärkten auf allen Kontinenten."
   },
   {
-   "name": "Gebrannte Creme",
+   "name": "Crème brûlée",
    "original": "Crème brûlée",
-   "kurz": "Eine seidige Vanillecreme unter einer hauchdünnen, knackenden Karamellschicht, die man mit dem Löffel aufschlägt – international meist mit französischem Namen bestellt.",
+   "kurz": "Eine seidige Vanillecreme unter einer hauchdünnen, knackenden Karamellschicht, die man mit dem Löffel aufschlägt – international meist mit französischem Namen bestellt. Wörtlich „gebrannte Creme“; auch im Deutschen meist mit dem französischen Namen.",
    "herkunft": "Das älteste bekannte Rezept einer „crème brûlée“ steht im Kochbuch von François Massialot aus dem Jahr 1691; der genaue Ursprung ist aber unklar und wird zwischen Frankreich, England und Katalonien diskutiert. Die englische Übersetzung von 1702 nannte sie „burnt cream“, das Trinity College in Cambridge führte sie 1879 als „Trinity Cream“, und die katalanische Crema catalana ist fast gleich. Weltweit populär wurde sie in den 1980er-Jahren, wahrscheinlich durch das New Yorker Restaurant Le Cirque.",
    "urrezept": "Creme aus Eigelb, Sahne und Zucker, sanft gegart, mit Zucker bestreut und mit einem glühenden Eisen (Salamander) karamellisiert.",
    "heute": "Im Wasserbad im Ofen gestockt, gekühlt und kurz vor dem Servieren mit dem Küchenbrenner abgeflämmt; auch mit Lavendel, Tonkabohne oder Espresso.",
@@ -372,15 +795,42 @@
     "Zucker dünn und gleichmäßig streuen und erst kurz vor dem Servieren abflämmen"
    ],
    "beruehmte_versionen": [
-    {"wer": "Katalonien", "was": "Crema catalana, mit Milch, Zitrone und Zimt, fast gleich aufgebaut."}
+    {
+     "wer": "Katalonien",
+     "was": "Crema catalana, mit Milch, Zitrone und Zimt, fast gleich aufgebaut."
+    }
    ],
    "zutaten": [
-    {"menge": 500, "einheit": "ml", "zutat": "Sahne"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Vanilleschote"},
-    {"menge": 6, "einheit": "Stk", "zutat": "Eigelb"},
-    {"menge": 80, "einheit": "g", "zutat": "Zucker für die Creme"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz"},
-    {"menge": 6, "einheit": "TL", "zutat": "brauner oder weißer Zucker zum Karamellisieren"}
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Vanilleschote"
+    },
+    {
+     "menge": 6,
+     "einheit": "Stk",
+     "zutat": "Eigelb"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Zucker für die Creme"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 6,
+     "einheit": "TL",
+     "zutat": "brauner oder weißer Zucker zum Karamellisieren"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -394,14 +844,23 @@
    "zeit_min": 300,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Crème brûlée – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"},
-    {"titel": "Crème brûlée – Wikipedia", "url": "https://de.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"}
+    {
+     "titel": "Crème brûlée – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+    },
+    {
+     "titel": "Crème brûlée – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Weltweit eines der bekanntesten Desserts, auf Speisekarten auf allen Kontinenten unter dem französischen Namen."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Ratatouille", "grund": "Unter dem französischen Namen weltweit bekannt, durch einen erfolgreichen Animationsfilm (2007) zusätzlich verbreitet."}
+  {
+   "gericht": "Ratatouille",
+   "grund": "Unter dem französischen Namen weltweit bekannt, durch einen erfolgreichen Animationsfilm (2007) zusätzlich verbreitet."
+  }
  ]
 }

@@ -6,8 +6,14 @@
   "schon_vorhanden": true,
   "warum": "Wikipedia führt als niederländische Nationalgerichte den Stamppot und den eingelegten Hering mit Zwiebeln und Gurken. Stamppot ist das Gericht, das in fast jeder Familie gekocht wird und als typischste Hausmannskost gilt; Grünkohl mit Rauchwurst ist seine bekannteste Form. Ehrlich: Für Besucher ist der rohe Hering („Hollandse Nieuwe“) mindestens ebenso ein Symbol – er wird hier als zweites Gericht ergänzt.",
   "quelle": [
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt Netherlands", "url": "https://en.wikipedia.org/wiki/National_dish"},
-   {"titel": "Stamppot – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Stamppot"}
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt Netherlands",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   },
+   {
+    "titel": "Stamppot – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Stamppot"
+   }
   ]
  },
  "korrekturen": [],
@@ -26,13 +32,32 @@
     "Eiskalt essen und am Tag des Kaufs"
    ],
    "beruehmte_versionen": [
-    {"wer": "Broodje haring", "was": "Hering mit Zwiebeln und Gurke im weichen weißen Brötchen – der Imbiss an jedem niederländischen Fischstand."}
+    {
+     "wer": "Broodje haring",
+     "was": "Hering mit Zwiebeln und Gurke im weichen weißen Brötchen – der Imbiss an jedem niederländischen Fischstand."
+    }
    ],
    "zutaten": [
-    {"menge": 4, "einheit": "Stk", "zutat": "Matjesfilets (Hollandse Nieuwe), küchenfertig"},
-    {"menge": 1, "einheit": "Stk", "zutat": "weiße Zwiebel"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Gewürzgurken"},
-    {"menge": 4, "einheit": "Stk", "zutat": "weiche Weizenbrötchen (für broodje haring, nach Belieben)"}
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "Matjesfilets (Hollandse Nieuwe), küchenfertig"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "weiße Zwiebel"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Gewürzgurken"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "weiche Weizenbrötchen (für broodje haring, nach Belieben)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -44,8 +69,14 @@
    "zeit_min": 10,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Soused herring – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Soused_herring"},
-    {"titel": "National dish – Wikipedia (englisch), Abschnitt Netherlands", "url": "https://en.wikipedia.org/wiki/National_dish"}
+    {
+     "titel": "Soused herring – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Soused_herring"
+    },
+    {
+     "titel": "National dish – Wikipedia (englisch), Abschnitt Netherlands",
+     "url": "https://en.wikipedia.org/wiki/National_dish"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Nordeuropa bekannt (Matjes), aber nicht weltweit verbreitet."
@@ -65,20 +96,76 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 300, "einheit": "g", "zutat": "Rindfleisch zum Kochen (z. B. Beinscheibe oder Schulter)"},
-    {"menge": 700, "einheit": "ml", "zutat": "Wasser"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Lorbeerblatt"},
-    {"menge": 60, "einheit": "g", "zutat": "Butter"},
-    {"menge": 70, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 400, "einheit": "ml", "zutat": "Rinderbrühe (vom Kochen)"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "EL", "zutat": "gehackte Petersilie"},
-    {"menge": 2, "einheit": "Stk", "zutat": "Eier"},
-    {"menge": 150, "einheit": "g", "zutat": "feines Paniermehl"},
-    {"menge": 1, "einheit": "l", "zutat": "Pflanzenöl zum Frittieren"},
-    {"menge": 4, "einheit": "EL", "zutat": "mittelscharfer Senf"}
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Rindfleisch zum Kochen (z. B. Beinscheibe oder Schulter)"
+    },
+    {
+     "menge": 700,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Lorbeerblatt"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 70,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Rinderbrühe (vom Kochen)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "gehackte Petersilie"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stk",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "feines Paniermehl"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Pflanzenöl zum Frittieren"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "mittelscharfer Senf"
+    }
    ],
    "portionen": 30,
    "schritte": [
@@ -91,15 +178,18 @@
    "zeit_min": 300,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Bitterballen – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Bitterballen"}
+    {
+     "titel": "Bitterballen – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Bitterballen"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In den Niederlanden und Flandern allgegenwärtig, international wenig verbreitet."
   },
   {
-   "name": "Sirupwaffeln",
+   "name": "Stroopwafels",
    "original": "Stroopwafels (Goudse stroopwafels)",
-   "kurz": "Zwei hauchdünne, knusprige Waffeln mit zähem Karamellsirup dazwischen – am besten kurz auf eine heiße Tasse Kaffee gelegt, bis der Sirup weich wird. Aus Gouda.",
+   "kurz": "Zwei hauchdünne, knusprige Waffeln mit zähem Karamellsirup dazwischen – am besten kurz auf eine heiße Tasse Kaffee gelegt, bis der Sirup weich wird. Aus Gouda. Auf Deutsch auch „Sirupwaffeln“ oder „Karamellwaffeln“.",
    "herkunft": "Stroopwafels wurden zuerst in Gouda gebacken. Der Überlieferung nach süßten Bäcker im späten 18. oder frühen 19. Jahrhundert Teigreste und Krümel mit Sirup; eine Geschichte nennt den Bäcker Gerard Kamphuisen, was die Erfindung zwischen 1810 (Eröffnung seiner Bäckerei) und 1840 (ältestes bekanntes Rezept) legen würde. Ab etwa 1870 tauchten sie in anderen Städten auf, im 20. Jahrhundert begann die Fabrikherstellung; um 1960 gab es in Gouda 17 Stroopwafel-Fabriken.",
    "urrezept": "Fester Hefeteig aus Mehl, Butter, braunem Zucker, Milch und Ei im heißen Waffeleisen dünn gebacken, noch heiß rund ausgestochen, waagerecht halbiert und mit warmem Sirup aus Sirup, braunem Zucker, Butter und Zimt zusammengeklebt.",
    "heute": "Abgepackt in jedem Supermarkt, frisch gebacken auf Märkten; beliebt als Begleiter zu Kaffee und Tee, auch in Mini- und Riesenformat.",
@@ -110,20 +200,67 @@
     "Auf eine heiße Tasse legen, bis der Sirup weich wird"
    ],
    "beruehmte_versionen": [
-    {"wer": "Gouda", "was": "Die Stadt, in der die Stroopwafel entstand; frisch gebacken auf dem Wochenmarkt."}
+    {
+     "wer": "Gouda",
+     "was": "Die Stadt, in der die Stroopwafel entstand; frisch gebacken auf dem Wochenmarkt."
+    }
    ],
    "zutaten": [
-    {"menge": 250, "einheit": "g", "zutat": "Weizenmehl"},
-    {"menge": 125, "einheit": "g", "zutat": "weiche Butter"},
-    {"menge": 75, "einheit": "g", "zutat": "brauner Zucker für den Teig"},
-    {"menge": 60, "einheit": "ml", "zutat": "lauwarme Milch"},
-    {"menge": 7, "einheit": "g", "zutat": "Trockenhefe"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Ei"},
-    {"menge": 1, "einheit": "TL", "zutat": "Zimt"},
-    {"menge": 200, "einheit": "g", "zutat": "Zuckerrübensirup oder heller Karamellsirup"},
-    {"menge": 100, "einheit": "g", "zutat": "brauner Zucker für die Füllung"},
-    {"menge": 50, "einheit": "g", "zutat": "Butter für die Füllung"},
-    {"menge": 1, "einheit": "TL", "zutat": "Zimt für die Füllung"}
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 125,
+     "einheit": "g",
+     "zutat": "weiche Butter"
+    },
+    {
+     "menge": 75,
+     "einheit": "g",
+     "zutat": "brauner Zucker für den Teig"
+    },
+    {
+     "menge": 60,
+     "einheit": "ml",
+     "zutat": "lauwarme Milch"
+    },
+    {
+     "menge": 7,
+     "einheit": "g",
+     "zutat": "Trockenhefe"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zimt"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Zuckerrübensirup oder heller Karamellsirup"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "brauner Zucker für die Füllung"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Butter für die Füllung"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zimt für die Füllung"
+    }
    ],
    "portionen": 12,
    "schritte": [
@@ -136,8 +273,14 @@
    "zeit_min": 90,
    "schwierigkeit": "schwer",
    "quellen": [
-    {"titel": "Stroopwafel – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Stroopwafel"},
-    {"titel": "Stroopwafel – Wikipedia (niederländisch)", "url": "https://nl.wikipedia.org/wiki/Stroopwafel"}
+    {
+     "titel": "Stroopwafel – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Stroopwafel"
+    },
+    {
+     "titel": "Stroopwafel – Wikipedia (niederländisch)",
+     "url": "https://nl.wikipedia.org/wiki/Stroopwafel"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Abgepackte Stroopwafels sind unter diesem Namen auf mehreren Kontinenten im Supermarkt und in Cafés erhältlich."

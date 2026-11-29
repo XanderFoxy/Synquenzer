@@ -6,3 +6,5 @@ Start 29.11. – Fortschrittsdatei neu angelegt (gab es noch nicht).
 - [ ] node --check + Playwright 3 Größen
 - [x] Daten-Schema gesichtet (24 Dateien, 4 davon ab18:true: erotik-ab18 + ab18-maenner-geraete/puppen/reizstrom)
 - [x] bau_app.py geschrieben (arbeit/gral/bau_app.py) – normalisiert, überspringt Fehler, schreibt app/daten/{index,suche,ab18-index}.json, b/*.json, a/*.json, setzt Version
+- [x] app/index.html + app/stil.css geschrieben (Kelch als SVG-Symbol #s-kelch im HTML)
+- [ ] app/app.js (in Arbeit), dann sw.js, manifest, Icons (per Playwright aus SVG), bau_app.py laufen lassen, Test

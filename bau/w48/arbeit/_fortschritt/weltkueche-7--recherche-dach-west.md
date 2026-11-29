@@ -41,3 +41,7 @@ Stand: Start 29.11.
 - Pot-au-feu: National Geographic „national dish", Raymond Blanc „most celebrated dish" (en.wiki) -> Streit nennen
 - Fakten: Bourguignon 1867 Larousse, erst im 20. Jh. als burgundisch, Julia Child 1961; Coq au vin erst frühes 20. Jh. dokumentiert (1906 Richardin), Legende Caesar; Blanquette: Fleisch blanchiert, Eigelb-Sahne-Zitrone; Cassoulet: Legende 1355 Belagerung Castelnaudary (keine Belagerung), Trinität Castelnaudary/Carcassonne/Toulouse, Confrérie 1970; Quiche: 1586 Karl III. Lothringen, Wort 1605 lothr./1805 frz., evtl. von „Kuchen", trad. ohne Käse; Crêpes: Chandeleur 2.2., Galette Buchweizen; Croissant: Kipferl 13. Jh., August Zang Boulangerie Viennoise 1838/39 Paris, erstes Rezept 1905, Türkenlegende ohne Belege; Crème brûlée: Massialot 1691, burnt cream 1702, Trinity 1879, 1980er Le Cirque
 - fr.wikipedia NICHT erreichbar
+## Stand 7 (FR fertig)
+- FERTIG: FR.json (Referenz Bœuf bourguignon NEU; 8 neu; Namen = im Deutschen übliche frz. Namen, dt. Übersetzung als Beinote in kurz)
+- NL: Stroopwafels umbenannt (Beinote Sirupwaffeln)
+- Nächster: MC (Stocafi, Fougasse monégasque), AD (Escudella + 1), dann zusammenführen -> daten/neu/dach-west.json
