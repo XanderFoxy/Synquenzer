@@ -160,7 +160,7 @@ ZUSATZ = {
   ('Heartbreak Hotel', 'C. C. Catch'): (['Autor', 'Produzent'], 'Original', 'Album Welcome to the Heartbreak Hotel'),
   ('C.C. Catch Megamix ’98', 'C. C. Catch feat. Krayzee'): (['Autor (der Originale)'], 'Remix/Megamix', 'Neuabmischung alter Bohlen-Titel'),
   ('I Can Lose My Heart Tonight ’99', 'C. C. Catch feat. Krayzee'): (['Autor'], 'Neufassung/Remix', None),
-  ('Sunshine After the Rain', 'Alexander Klaws'): (['Produzent'], 'Fremdes Lied, von Bohlen produziert', 'Coverversion (Original: Elkie Brooks); Bohlens Rolle laut Chartübersicht, nicht einzeln geprüft'),
+  ('Sunshine After the Rain', 'Alexander Klaws'): (['Autor oder Produzent (nicht unterschieden)'], 'unbekannt', 'Bohlens genaue Rolle laut Chartübersicht nicht angegeben'),
   ('Here I Am', 'Alexander Klaws'): (['Autor oder Produzent (nicht unterschieden)'], 'Original', None),
   ('Noch in 100.000 Jahren', 'DJ Ötzi'): (['Autor'], 'Coverversion (Bohlen nur als Autor)', 'deutsche Fassung von „In 100 Years …“ (Modern Talking) – aus Wissen, nicht geprüft'),
   ('Cherry Lady', 'Capital Bra'): (['Autor (Vorlage)'], 'Neuinterpretation auf Basis von „Cheri, Cheri Lady“', None),

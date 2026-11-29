@@ -29,3 +29,7 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 - werkzeug/mitautoren.py -> teil-mitautoren.json (144 Titel, 101 mit Mitautoren; nur Autorenspalten, nie Produzent)
 - Alben-Belege: Engelbert "Ich denk an Dich – Ein Abend voller Zärtlichkeit" 1989; Fantasy "Freudensprünge" 2016; C. C. Catch 4 Alben bis 1988/89 (en-WP "twelve singles and four albums"); Al Martino 1993 (en+de)
 - Nächster Schritt: Liedartikel (verlinkte Titel) auf Autorenfelder prüfen, dann merge.py
+## Stand 7
+- roh/lied-artikel.json (Liedartikel mit Infobox Autor/Text/Musik/Produzent/Album)
+- werkzeug/merge.py -> teil-lieder.json: 995 Lieder für andere (121 mit DE-Chart, 141 mit geprüften Autorenangaben, 68 mit Mitautoren); eigene Acts (MT, BS, Bohlen, Steve Benson, Sunday, Monza, Major T. usw.) ausgeschlossen und gezählt
+- Nächster Schritt: werkzeug/alben.py (handverlesene Alben mit Belegen) + bau_json.py (Endformat bohlen-produktionen.json + Alphaville-Prüfung)

@@ -1,0 +1,59 @@
+{
+"land": "Bhutan", "iso2": "BT",
+"referenz": {
+ "name_des_gerichts": "Ema Datshi (Chili-Käse-Eintopf)",
+ "schon_vorhanden": true,
+ "warum": "Ema Datshi wird einhellig als Nationalgericht Bhutans bezeichnet, weil es fast täglich gegessen wird und für das Land steht wie kein anderes Gericht. Kein ernsthafter Streit.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Bhutan|https://en.wikipedia.org/wiki/National_dish", "Bhutanese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bhutanese_cuisine"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Phaksha Paa (Schweinefleisch mit getrockneten Chilis und Rettich)",
+  "original": "Phaksha paa (Dzongkha)",
+  "kurz": "Schweinefleisch mit Speckrand, mit getrockneten roten Chilis, Ingwer und Rettich geschmort – feurig, deftig und typisch für die Küche im Hochland Bhutans.",
+  "herkunft": "Phaksha Paa ist eines der bekanntesten Fleischgerichte Bhutans. Traditionell nimmt man getrocknetes, fettes Schweinefleisch, das in der kalten Jahreszeit über dem Herd luftgetrocknet wird, und schmort es mit getrockneten Chilis und Gemüse wie Rettich, weißen Rüben oder Blattgemüse. Wie Ema Datshi zeigt das Gericht, dass Chilis in Bhutan als Gemüse und nicht als Gewürz gelten. Dazu isst man roten Reis aus dem Paro-Tal oder anderen Landesteilen.",
+  "urrezept": "In Streifen geschnittenes, getrocknetes Schweinefleisch mit Speck wird im eigenen Fett angebraten, dann mit getrockneten roten Chilis, Ingwer, Knoblauch und Rettich in wenig Wasser geschmort, bis alles weich ist.",
+  "heute": "Viele nehmen frischen Schweinebauch statt getrocknetem Fleisch. Statt Rettich kommen auch Spinat, Kohl oder Glasnudeln hinein.",
+  "echt_tipps": ["Bauch oder Fleisch mit Fettrand – das Fett trägt das Gericht", "Getrocknete rote Chilis großzügig und ganz oder halbiert verwenden", "Den Rettich in dicken Scheiben mitschmoren, er nimmt die Würze auf", "Mit rotem Reis servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["600|g|Schweinebauch mit Schwarte oder Speckrand, in Streifen", "8|Stück|getrocknete rote Chilis, halbiert", "400|g|weißer Rettich, in dicken Scheiben", "1|Stück|Zwiebel, in Spalten", "1|Stück|Ingwer (3 cm), in Streifen", "3|Zehen|Knoblauch, in Scheiben", "1|TL|Chiliflocken", "1|TL|Salz", "300|ml|Wasser"],
+  "portionen": 4,
+  "schritte": [
+   "Schweinebauch ohne Öl in einem Topf bei mittlerer Hitze 10 Minuten braten, bis Fett austritt und das Fleisch leicht gebräunt ist.",
+   "Zwiebel, Ingwer und Knoblauch zugeben und 3 Minuten mitbraten.",
+   "Rettich, getrocknete Chilis, Chiliflocken, Salz und Wasser zugeben, aufkochen und zugedeckt 30–40 Minuten schmoren, bis Fleisch und Rettich weich sind.",
+   "Deckel abnehmen und die Soße noch 5 Minuten etwas einkochen lassen.",
+   "Mit rotem Reis servieren."
+  ],
+  "zeit_min": 60, "schwierigkeit": "leicht",
+  "quellen": ["Bhutanese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bhutanese_cuisine", "Bhutanische Küche – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Bhutanische_K%C3%BCche"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Bhutans kaum bekannt."
+ },
+ {
+  "name": "Jasha Maru (scharfer Hühnereintopf)",
+  "original": "Jasha maru (Dzongkha)",
+  "kurz": "Klein geschnittenes Huhn mit Tomaten, Ingwer, Knoblauch und grüner Chili, in Butter zu einem saftigen Eintopf geschmort – Bhutans Alltagsgericht mit Huhn.",
+  "herkunft": "Jasha Maru ist ein einfacher Hühnereintopf, der in Bhutan zu den bekanntesten Gerichten neben Ema Datshi und Phaksha Paa zählt. „Jasha“ bezeichnet Huhn; das Fleisch wird klein gehackt und mit viel Knoblauch, Ingwer, Tomate und Chili in Butter gegart, sodass eine würzige Brühe entsteht. Gegessen wird es mit rotem Reis.",
+  "urrezept": "Huhn mit Knochen wird in kleine Stücke gehackt und mit Zwiebeln, Tomaten, Knoblauch, Ingwer und grünen Chilis in Butter und wenig Wasser geschmort, bis eine kräftige, leicht dicke Soße entsteht; zum Schluss kommt Koriandergrün dazu.",
+  "heute": "Häufig mit Hähnchenbrust oder -schenkeln ohne Knochen; in Restaurants für Touristen meist milder gewürzt.",
+  "echt_tipps": ["Knoblauch und Ingwer großzügig verwenden – sie prägen den Geschmack", "Grüne Chilis längs aufschneiden und mitschmoren", "Butter statt Öl für die typische Rundheit", "Etwas Brühe lassen, damit man sie über den Reis gießen kann"],
+  "beruehmte_versionen": [],
+  "zutaten": ["700|g|Hähnchenschenkel, entbeint und klein gewürfelt", "2|EL|Butter", "1|Stück|Zwiebel, fein gehackt", "2|Stück|Tomaten, gewürfelt", "5|Zehen|Knoblauch, fein gehackt", "1|Stück|Ingwer (4 cm), fein gehackt", "4|Stück|grüne Chilis, längs halbiert", "250|ml|Wasser", "1|TL|Salz", "1|Bund|Koriandergrün, gehackt"],
+  "portionen": 4,
+  "schritte": [
+   "Butter im Topf schmelzen, Zwiebel darin 3 Minuten glasig dünsten.",
+   "Knoblauch, Ingwer und Chilis zugeben und 1 Minute mitbraten.",
+   "Hähnchen zugeben und 5 Minuten rundum anbraten.",
+   "Tomaten, Salz und Wasser zugeben und zugedeckt 20 Minuten köcheln, bis das Fleisch gar und die Soße leicht sämig ist.",
+   "Koriander unterrühren und mit rotem Reis servieren."
+  ],
+  "zeit_min": 40, "schwierigkeit": "leicht",
+  "quellen": ["Bhutanese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bhutanese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Bhutans kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
