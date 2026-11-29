@@ -20,7 +20,7 @@ KAT2.append({
         "In DE häufig wechselnd (Prime Video, Netflix, Sky/WOW) – JustWatch prüfen.",
         [amz("The Office US Komplettbox", "DVD"), jw("The Office US"), wiki("The Office US Fernsehserie")]),
     "preis_leistung": werk(
-        "Stromberg", "Ralf Husmann (Brainpool / ProSieben)", "2004–2012 (plus Kinofilme 2014 und 2025)", "5 Staffeln, 46 Folgen", 25,
+        "Stromberg", "Ralf Husmann (Brainpool / ProSieben)", "2004–2012, Kinofilm 2014", "5 Staffeln", 25,
         "Komplettbox ca. 20–30 €; zeitweise im Abo (z. B. Joyn) – " + P,
         "Die deutsche Antwort auf The Office: Bernd Stromberg (Christoph Maria Herbst) leitet die Abteilung Schadensregulierung einer Versicherung und ist dabei unerträglich und urkomisch. Kurze Folgen, typisch deutscher Büroalltag mit Kantine, Betriebsfeier und Kaffeeküche. Für viele Deutsche witziger als das Original, weil man diese Kollegen kennt.",
         "Überträgt das Mockumentary-Büro so genau in deutsche Verhältnisse, dass Stromberg-Sätze im Büroalltag zu geflügelten Worten wurden (aus Wissen).",
