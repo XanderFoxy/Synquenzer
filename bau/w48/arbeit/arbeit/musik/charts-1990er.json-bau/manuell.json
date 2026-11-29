@@ -135,6 +135,27 @@
     "link": "https://music.apple.com/de/search?term=Los%20del%20Rio%20Macarena%20Bayside%20Boys%20Remix",
     "hinweis": "Die Hit-Fassung ist der Bayside Boys Remix (1995) mit englischem Text – das Album von 1993 hat die spanische Urfassung."
    }
+  ],
+  "erstveroeffentlichung": {
+   "art": "Album",
+   "titel": "A mí me gusta",
+   "jahr": 1993,
+   "datum": "1993-12-13",
+   "label": "Serdisco"
+  },
+  "original_album": {
+   "titel": "A mí me gusta",
+   "jahr": 1993,
+   "typ": "studio"
+  },
+  "geprueft": true,
+  "hinweis_album": "Spanische Urfassung auf dem Album „A mí me gusta“ (1993). Der Welthit war der spätere Bayside Boys Remix.",
+  "video": {
+   "offiziell_url": null,
+   "hinweis": "Kein geprüfter Video-Link – Suchlink; nach dem Video zum Bayside Boys Remix suchen."
+  },
+  "quellen": [
+   "https://en.wikipedia.org/wiki/A_m%C3%AD_me_gusta"
   ]
  },
  "59": {
@@ -449,7 +470,19 @@
   ]
  },
  "149": {
-  "vorlage": "The Troggs (1967)"
+  "original_album": {
+   "titel": "Four Weddings and a Funeral (Soundtrack)",
+   "jahr": 1994,
+   "typ": "soundtrack"
+  },
+  "vorlage": "The Troggs (1967)",
+  "kaufen_extra": [
+   {
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Wet%20Wet%20Wet%20Picture%20This",
+    "hinweis": "Reguläres Album der Band mit dem Lied: „Picture This“ (1995)."
+   }
+  ]
  },
  "154": {
   "erstveroeffentlichung": {
@@ -592,5 +625,23 @@
  },
  "1": {
   "hinweis": "Lief schon ab Dezember 1989 auf Platz 1 – steht deshalb auch in der Liste der 1980er."
+ },
+ "4": {
+  "erstveroeffentlichung": {
+   "art": "Single",
+   "titel": "Verdammt, ich lieb’ Dich",
+   "jahr": 1990,
+   "datum": "1990-04-02",
+   "label": "Polydor"
+  },
+  "original_album": {
+   "titel": "Reim",
+   "jahr": 1990,
+   "typ": "studio"
+  },
+  "geprueft": true,
+  "quellen": [
+   "https://de.wikipedia.org/wiki/Reim_(Album)"
+  ]
  }
 }

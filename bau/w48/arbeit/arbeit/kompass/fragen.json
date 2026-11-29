@@ -1,0 +1,2438 @@
+{
+ "stand": "2026-11-29",
+ "bereiche": [
+  {
+   "id": "mastering",
+   "name": "Mastering",
+   "farbe_hue": 12,
+   "fragen": [
+    {
+     "id": "mastering-1",
+     "art": "wissen",
+     "text": "Was ist der Unterschied zwischen Mix und Master?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Das ist dasselbe"
+      },
+      {
+       "k": "b",
+       "text": "Mix: die Spuren passen zueinander. Master: der fertige Song klingt überall gut und ist so laut wie andere Songs"
+      },
+      {
+       "k": "c",
+       "text": "Master heißt nur: lauter machen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Im Mix stimmst du die einzelnen Spuren aufeinander ab. Beim Mastering wird der fertige Mix für alle Abspielgeräte vorbereitet und auf eine übliche Lautheit gebracht.",
+     "stufen": {
+      "a": "0–1",
+      "b": "2",
+      "c": "1",
+      "w": "0–1"
+     },
+     "quelle_nr": "1.1"
+    },
+    {
+     "id": "mastering-2",
+     "art": "wissen",
+     "text": "LUFS ist das Maß für die gefühlte Lautheit eines Songs. Welcher Song ist lauter: einer mit −8 LUFS oder einer mit −12 LUFS?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "beide gleich laut"
+      },
+      {
+       "k": "b",
+       "text": "der mit −8 LUFS"
+      },
+      {
+       "k": "c",
+       "text": "der mit −12 LUFS"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "LUFS-Werte sind bei Musik fast immer negativ: Je näher an null, desto lauter. −8 LUFS ist also rund 4 dB lauter als −12 LUFS.",
+     "stufen": {
+      "a": "1",
+      "b": "2",
+      "c": "1",
+      "w": "1"
+     },
+     "quelle_nr": "1.2"
+    },
+    {
+     "id": "mastering-3",
+     "art": "wissen",
+     "text": "Was macht ein Limiter am Ende der Kette?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Er fängt Spitzen ab, so kann der Song lauter werden"
+      },
+      {
+       "k": "b",
+       "text": "Er macht den Klang wärmer"
+      },
+      {
+       "k": "c",
+       "text": "Er macht den Klang breiter"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Ein Limiter lässt nichts über eine eingestellte Obergrenze. Weil die Spitzen abgefangen werden, kann man den ganzen Song lauter machen, ohne dass er übersteuert.",
+     "stufen": {
+      "a": "2–3"
+     },
+     "quelle_nr": "1.3"
+    },
+    {
+     "id": "mastering-4",
+     "art": "wissen",
+     "text": "Warum vergleicht man den eigenen Song und die Referenz gleich laut?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Weil das Ohr Lauteres fast immer „besser“ findet"
+      },
+      {
+       "k": "b",
+       "text": "Damit der Limiter nicht anspringt"
+      },
+      {
+       "k": "c",
+       "text": "Wegen der Rechte am Song"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Das Ohr hält die lautere Fassung fast immer für die bessere. Nur bei gleicher Lautheit hörst du die echten Unterschiede im Klang.",
+     "stufen": {
+      "a": "3"
+     },
+     "quelle_nr": "1.4"
+    },
+    {
+     "id": "mastering-5",
+     "art": "wissen",
+     "text": "Dein Master pumpt im Refrain. Was prüfst du zuerst?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Das Panorama"
+      },
+      {
+       "k": "b",
+       "text": "Den Hall"
+      },
+      {
+       "k": "c",
+       "text": "Wie stark Kompressor und Limiter auf der Summe drücken (Anzeige „GR“)"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Pumpen entsteht meist, wenn Kompressor oder Limiter auf der Summe zu stark arbeiten. Die Anzeige „GR“ (Gain Reduction) zeigt, um wie viele dB gerade abgesenkt wird.",
+     "stufen": {
+      "c": "3–4"
+     },
+     "quelle_nr": "1.5"
+    },
+    {
+     "id": "mastering-6",
+     "art": "wissen",
+     "text": "Warum lässt man beim True Peak meist −1 dBTP Luft statt 0?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Beim Umwandeln für Streaming können Spitzen über 0 entstehen und verzerren"
+      },
+      {
+       "k": "b",
+       "text": "Streaming-Dienste lehnen Songs mit 0 dBTP ab"
+      },
+      {
+       "k": "c",
+       "text": "Damit der Song leiser klingt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Beim Umrechnen in Streaming-Formate und zurück können zwischen den Abtastwerten Spitzen über 0 entstehen. Mit −1 dBTP Abstand bleibt der Song auch danach sauber.",
+     "stufen": {
+      "a": "4"
+     },
+     "quelle_nr": "1.6"
+    }
+   ]
+  },
+  {
+   "id": "stems",
+   "name": "Stem-Mastering und Referenz",
+   "farbe_hue": 31,
+   "fragen": [
+    {
+     "id": "stems-1",
+     "art": "wissen",
+     "text": "Was sind Stems?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Einzelne Effekte"
+      },
+      {
+       "k": "b",
+       "text": "Die fertige Master-Datei"
+      },
+      {
+       "k": "c",
+       "text": "Gruppen-Spuren, z. B. Gesang, Drums, Bass, Musik"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Stems sind Gruppen von Spuren, die zusammen ausgespielt werden, etwa alle Drums auf einer Spur. Zusammen ergeben sie wieder den ganzen Mix.",
+     "stufen": {
+      "c": "1–2"
+     },
+     "quelle_nr": "2.1"
+    },
+    {
+     "id": "stems-2",
+     "art": "wissen",
+     "text": "Wann lohnt sich Stem-Mastering?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Nie"
+      },
+      {
+       "k": "b",
+       "text": "Immer"
+      },
+      {
+       "k": "c",
+       "text": "Wenn ein Teil, z. B. der Gesang, im Master stört oder pumpt und man ihn getrennt regeln will"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Mit Stems kann man beim Mastering einen einzelnen Teil getrennt anpassen. Das lohnt sich, wenn genau dieser Teil das Ergebnis stört; sonst reicht der Stereo-Mix.",
+     "stufen": {
+      "c": "3"
+     },
+     "quelle_nr": "2.2"
+    },
+    {
+     "id": "stems-3",
+     "art": "selbst",
+     "text": "Hast du schon selbst Stems aus deinem Musikprogramm exportiert?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja, allein"
+      },
+      {
+       "k": "b",
+       "text": "Ja, mit Anleitung"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      },
+      {
+       "k": "d",
+       "text": "Ich weiß nicht, wie das geht"
+      }
+     ],
+     "stufen": {
+      "a": "3–4",
+      "b": "3",
+      "c": "0–2",
+      "d": "0–2"
+     },
+     "quelle_nr": "2.3"
+    },
+    {
+     "id": "stems-4",
+     "art": "wissen",
+     "text": "Was ist das Risiko beim Stem-Mastering?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Es gibt keins"
+      },
+      {
+       "k": "b",
+       "text": "Der Song wird zu leise"
+      },
+      {
+       "k": "c",
+       "text": "Man mischt eigentlich neu, und der Mix verliert seinen Zusammenhalt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Wer jede Gruppe einzeln bearbeitet, mischt im Grunde noch einmal. Dabei kann verloren gehen, was im Mix gut zusammenklang.",
+     "stufen": {
+      "c": "4"
+     },
+     "quelle_nr": "2.4"
+    },
+    {
+     "id": "stems-5",
+     "art": "wissen",
+     "text": "Dein Song klingt in den Höhen matter als die Referenz. Was tust du?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Erst gleich laut stellen, dann sanft mit dem EQ oben anheben und wieder vergleichen"
+      },
+      {
+       "k": "b",
+       "text": "Mehr Hall"
+      },
+      {
+       "k": "c",
+       "text": "Den Limiter stärker stellen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Erst bei gleicher Lautheit hörst du, ob die Höhen wirklich fehlen. Dann hilft eine sanfte Anhebung mit dem EQ, die du gleich wieder mit der Referenz vergleichst.",
+     "stufen": {
+      "a": "3–4"
+     },
+     "quelle_nr": "2.5"
+    },
+    {
+     "id": "stems-l1",
+     "art": "offen",
+     "text": "Welche drei Songs klingen am meisten so, wie du klingen willst?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "2.L"
+    },
+    {
+     "id": "stems-l2",
+     "art": "offen",
+     "text": "Soll einer deiner eigenen Songs als Klang-Referenz für alle anderen gelten? Wenn ja, welcher?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "2.L"
+    }
+   ]
+  },
+  {
+   "id": "bass",
+   "name": "Bass und Frequenzen",
+   "farbe_hue": 50,
+   "fragen": [
+    {
+     "id": "bass-1",
+     "art": "wissen",
+     "text": "Warum hört man auf dem Handy-Lautsprecher den Sub-Bass kaum?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Der Lautsprecher ist zu klein für sehr tiefe Töne"
+      },
+      {
+       "k": "b",
+       "text": "Handys schalten den Bass ab, um Strom zu sparen"
+      },
+      {
+       "k": "c",
+       "text": "Der Bass ist zu leise gemischt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Ein so kleiner Lautsprecher kann kaum genug Luft bewegen, um sehr tiefe Töne abzustrahlen. Den Sub-Bass hört man deshalb erst mit Kopfhörern oder größeren Boxen.",
+     "stufen": {
+      "a": "2"
+     },
+     "quelle_nr": "3.1"
+    },
+    {
+     "id": "bass-2",
+     "art": "wissen",
+     "text": "Wo liegt der Sub-Bass ungefähr?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Über 10 kHz"
+      },
+      {
+       "k": "b",
+       "text": "Unter etwa 60 Hz"
+      },
+      {
+       "k": "c",
+       "text": "Um 1 kHz"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Als Sub-Bass gilt der tiefste hörbare Bereich, etwa 20 bis 60 Hz. Man spürt ihn oft mehr, als man ihn hört.",
+     "stufen": {
+      "b": "2–3"
+     },
+     "quelle_nr": "3.2"
+    },
+    {
+     "id": "bass-3",
+     "art": "wissen",
+     "text": "Kick und Bass kämpfen um denselben Platz. Was hilft?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Beide lauter machen"
+      },
+      {
+       "k": "b",
+       "text": "Einer bekommt das ganz Tiefe, der andere macht dort per EQ Platz, oder Sidechain"
+      },
+      {
+       "k": "c",
+       "text": "Mehr Hall auf den Bass"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Füllen beide denselben tiefen Bereich, verschwimmen sie. Teilt man den Bereich per EQ auf oder duckt den Bass per Sidechain kurz bei jedem Kick, bleiben beide klar.",
+     "stufen": {
+      "b": "3–4"
+     },
+     "quelle_nr": "3.3"
+    },
+    {
+     "id": "bass-4",
+     "art": "wissen",
+     "text": "Warum mischt man den Bass meist in Mono?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Es klingt breiter"
+      },
+      {
+       "k": "b",
+       "text": "Ganz tiefe Töne kann man kaum orten, und Mono bleibt auf Club-Anlage und Handy stabil"
+      },
+      {
+       "k": "c",
+       "text": "Es spart Speicher"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Sehr tiefe Töne kann das Ohr kaum einer Richtung zuordnen, Stereo bringt dort also wenig. In Mono klingt der Bass auf jeder Anlage gleich kräftig und löscht sich nicht teilweise aus.",
+     "stufen": {
+      "b": "4"
+     },
+     "quelle_nr": "3.4"
+    },
+    {
+     "id": "bass-l1",
+     "art": "offen",
+     "text": "Womit hörst du beim Mischen ab: Kopfhörer (welche?), Handy-Lautsprecher, Box?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "3.L"
+    }
+   ]
+  },
+  {
+   "id": "mixing",
+   "name": "Mixing und Effekte",
+   "farbe_hue": 69,
+   "fragen": [
+    {
+     "id": "mixing-1",
+     "art": "wissen",
+     "text": "Deine Stimme klingt dumpf. Wo drehst du zuerst?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Bei etwa 200–400 Hz etwas wegnehmen"
+      },
+      {
+       "k": "b",
+       "text": "Bei 10 kHz viel anheben"
+      },
+      {
+       "k": "c",
+       "text": "Mehr Hall"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Dumpf klingt eine Stimme meist durch zu viel Anteil in den unteren Mitten um 200–400 Hz. Dort etwas absenken macht sie klarer; viel Höhen anheben macht sie eher scharf.",
+     "stufen": {
+      "a": "3",
+      "b": "2"
+     },
+     "quelle_nr": "4.1"
+    },
+    {
+     "id": "mixing-2",
+     "art": "wissen",
+     "text": "Was passiert, wenn der Release beim Kompressor viel zu lang ist?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Nichts"
+      },
+      {
+       "k": "b",
+       "text": "Es zischt"
+      },
+      {
+       "k": "c",
+       "text": "Er lässt zwischen den Silben nicht los, die Stimme klingt platt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Der Release bestimmt, wie schnell der Kompressor nach dem Absenken wieder loslässt. Ist er zu lang, bleibt die Stimme dauernd gedrückt und verliert ihre Lebendigkeit.",
+     "stufen": {
+      "c": "3–4"
+     },
+     "quelle_nr": "4.2"
+    },
+    {
+     "id": "mixing-3",
+     "art": "wissen",
+     "text": "Was ist ein Hall-Bus?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Eine eigene Spur mit einem Hall, an die mehrere Spuren etwas schicken"
+      },
+      {
+       "k": "b",
+       "text": "Ein Hall direkt in jeder Spur"
+      },
+      {
+       "k": "c",
+       "text": "Ein Preset"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Auf einem Hall-Bus liegt ein einziger Hall auf einer eigenen Spur, und mehrere Spuren schicken unterschiedlich viel dorthin. Das klingt wie ein gemeinsamer Raum und spart Rechenleistung.",
+     "stufen": {
+      "a": "3"
+     },
+     "quelle_nr": "4.3"
+    },
+    {
+     "id": "mixing-4",
+     "art": "wissen",
+     "text": "Wofür ist die Vorverzögerung (Pre-Delay) beim Hall?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Der Hall wird lauter"
+      },
+      {
+       "k": "b",
+       "text": "Die Konsonanten bleiben klar, der Hall setzt kurz dahinter ein"
+      },
+      {
+       "k": "c",
+       "text": "Der Hall wird länger"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Mit Pre-Delay beginnt der Hall erst einige Millisekunden nach dem Originalton. So bleiben Anfang und Konsonanten trocken und deutlich.",
+     "stufen": {
+      "b": "4"
+     },
+     "quelle_nr": "4.4"
+    },
+    {
+     "id": "mixing-5",
+     "art": "wissen",
+     "text": "Warum nimmt man auf dem Gesang oft zwei sanfte Kompressoren statt einem starken?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Das Musikprogramm verlangt das"
+      },
+      {
+       "k": "b",
+       "text": "Jeder macht wenig, das klingt natürlicher und pumpt weniger"
+      },
+      {
+       "k": "c",
+       "text": "Es wird lauter"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Jeder Kompressor senkt nur ein paar dB ab, statt dass einer allein sehr viel macht. Weil keiner hart arbeiten muss, klingt es natürlicher und pumpt weniger.",
+     "stufen": {
+      "b": "4–5"
+     },
+     "quelle_nr": "4.5"
+    },
+    {
+     "id": "mixing-l1",
+     "art": "offen",
+     "text": "Welche Effekte nutzt du live an deinem Effektgerät für die Stimme (Hall, Doppeln, Harmonien, Tonhöhe)?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "4.L"
+    }
+   ]
+  },
+  {
+   "id": "komposition",
+   "name": "Komposition, Arrangement, Stil",
+   "farbe_hue": 88,
+   "fragen": [
+    {
+     "id": "komposition-1",
+     "art": "wissen",
+     "text": "Ein Bass spielt immer auf dem „und“ zwischen den Schlägen. Wie nennt man das?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Offbeat-Bass"
+      },
+      {
+       "k": "b",
+       "text": "Pad"
+      },
+      {
+       "k": "c",
+       "text": "Viertel-Bass"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Töne auf dem „und“ zwischen den Zählzeiten liegen auf dem Offbeat. Ein Offbeat-Bass wechselt sich so mit der Kick ab, die auf den Schlägen liegt.",
+     "stufen": {
+      "a": "2–3"
+     },
+     "quelle_nr": "5.1"
+    },
+    {
+     "id": "komposition-2",
+     "art": "wissen",
+     "text": "Was ist ein Arpeggio?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ein Akkord, alle Töne zugleich"
+      },
+      {
+       "k": "b",
+       "text": "Die Töne eines Akkords nacheinander gespielt"
+      },
+      {
+       "k": "c",
+       "text": "Ein Effekt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Bei einem Arpeggio erklingen die Töne eines Akkords einzeln nacheinander statt gleichzeitig. Ein Arpeggiator spielt das automatisch.",
+     "stufen": {
+      "b": "2–3"
+     },
+     "quelle_nr": "5.2"
+    },
+    {
+     "id": "komposition-3",
+     "art": "wissen",
+     "text": "Was macht man im Zwischenteil (Bridge) meist mit dem Arrangement?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Genau wie im Refrain"
+      },
+      {
+       "k": "b",
+       "text": "Alles noch voller machen"
+      },
+      {
+       "k": "c",
+       "text": "Ausdünnen, damit der letzte Refrain wieder groß wirkt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Die Bridge sorgt für Abwechslung. Wird sie ruhiger und leerer, wirkt der letzte Refrain danach umso größer.",
+     "stufen": {
+      "c": "3–4"
+     },
+     "quelle_nr": "5.3"
+    },
+    {
+     "id": "komposition-4",
+     "art": "wissen",
+     "text": "Ein Song steht in es-dorisch. Welcher Ton unterscheidet es-dorisch vom natürlichen es-Moll?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die große Sexte (hier C statt Ces)"
+      },
+      {
+       "k": "b",
+       "text": "Die kleine Terz"
+      },
+      {
+       "k": "c",
+       "text": "Die Septime"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Dorisch ist Moll mit großer Sexte. In es-Moll heißt die sechste Stufe Ces, in es-dorisch C; alle anderen Töne sind gleich.",
+     "stufen": {
+      "a": "4–5"
+     },
+     "quelle_nr": "5.4"
+    },
+    {
+     "id": "komposition-l1",
+     "art": "offen",
+     "text": "Spielst du deine Linien von Hand ein, setzt du sie Schritt für Schritt oder nutzt du den Arpeggiator?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "5.L"
+    },
+    {
+     "id": "komposition-l2",
+     "art": "offen",
+     "text": "Kennst und magst du die Berliner Schule (elektronische Musik der 70er mit langen, wandernden Sequenzer-Linien)?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "5.L"
+    },
+    {
+     "id": "komposition-l3",
+     "art": "offen",
+     "text": "Bleibt Slap House Teil deines Stils?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "5.L"
+    }
+   ]
+  },
+  {
+   "id": "sounddesign",
+   "name": "Sounddesign",
+   "farbe_hue": 107,
+   "fragen": [
+    {
+     "id": "sounddesign-1",
+     "art": "wissen",
+     "text": "Was macht die Resonanz am Filter?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Sie hebt die Töne an der Filtergrenze hervor, der Klang „singt“ oder pfeift"
+      },
+      {
+       "k": "b",
+       "text": "Sie macht lauter"
+      },
+      {
+       "k": "c",
+       "text": "Sie macht Hall"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Die Resonanz verstärkt die Frequenzen genau an der Grenzfrequenz des Filters. Bei hohen Werten entsteht dort ein deutlicher Ton, der singt oder pfeift.",
+     "stufen": {
+      "a": "3"
+     },
+     "quelle_nr": "6.1"
+    },
+    {
+     "id": "sounddesign-2",
+     "art": "wissen",
+     "text": "Worin unterscheidet sich FM-Synthese von subtraktiver Synthese?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "FM ist ein digitaler Hall"
+      },
+      {
+       "k": "b",
+       "text": "FM: ein Oszillator verändert die Frequenz eines anderen, so entstehen Obertöne. Subtraktiv: eine obertonreiche Welle wird gefiltert"
+      },
+      {
+       "k": "c",
+       "text": "Kein Unterschied"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Bei FM moduliert ein Oszillator die Frequenz eines anderen, dadurch entstehen neue Obertöne. Subtraktiv startet man mit einer obertonreichen Welle und filtert Teile weg.",
+     "stufen": {
+      "b": "4"
+     },
+     "quelle_nr": "6.2"
+    },
+    {
+     "id": "sounddesign-3",
+     "art": "wissen",
+     "text": "Ein Pad nimmt der Stimme den Platz. Was änderst du am Klang?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Mehr Resonanz"
+      },
+      {
+       "k": "b",
+       "text": "Lauter machen"
+      },
+      {
+       "k": "c",
+       "text": "Hochpass und etwas weniger im Bereich 1–4 kHz"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Ein Hochpass nimmt dem Pad unnötige Tiefen. Wird es zwischen 1 und 4 kHz etwas leiser, wo die Stimme verständlich klingt, hat der Gesang wieder Platz.",
+     "stufen": {
+      "c": "4"
+     },
+     "quelle_nr": "6.3"
+    },
+    {
+     "id": "sounddesign-4",
+     "art": "selbst",
+     "text": "Kannst du den Bass eines Vorbild-Songs an deinem Synthesizer nachbauen?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja, allein"
+      },
+      {
+       "k": "b",
+       "text": "Mit Hilfe"
+      },
+      {
+       "k": "c",
+       "text": "Noch nicht"
+      }
+     ],
+     "stufen": {
+      "a": "4–5",
+      "b": "3–4"
+     },
+     "quelle_nr": "6.4"
+    }
+   ]
+  },
+  {
+   "id": "gesang",
+   "name": "Gesang",
+   "farbe_hue": 126,
+   "fragen": [
+    {
+     "id": "gesang-1",
+     "art": "selbst",
+     "text": "Wie fühlt sich der Ton Des4 (das Des direkt über dem mittleren C) beim Singen für dich an?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Leicht"
+      },
+      {
+       "k": "b",
+       "text": "Okay"
+      },
+      {
+       "k": "c",
+       "text": "Schwer"
+      },
+      {
+       "k": "d",
+       "text": "Geht nicht"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "7.1"
+    },
+    {
+     "id": "gesang-2",
+     "art": "wissen",
+     "text": "Was ist Atemstütze?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die Luft anhalten"
+      },
+      {
+       "k": "b",
+       "text": "Die Ausatmung gleichmäßig mit Bauch und Flanken führen, damit der Ton ruhig bleibt"
+      },
+      {
+       "k": "c",
+       "text": "Laut einatmen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Bei der Stütze bremsen Bauch- und Flankenmuskeln die Ausatmung, sodass die Luft gleichmäßig fließt. So bleibt der Ton ruhig und trägt länger.",
+     "stufen": {
+      "b": "3"
+     },
+     "quelle_nr": "7.2"
+    },
+    {
+     "id": "gesang-3",
+     "art": "selbst",
+     "text": "Merkst du, wann du von der Brust- in die Kopfstimme wechselst?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja, genau"
+      },
+      {
+       "k": "b",
+       "text": "Manchmal"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      },
+      {
+       "k": "d",
+       "text": "Ich weiß nicht, was das ist"
+      }
+     ],
+     "stufen": {
+      "a": "3–4",
+      "b": "2–3",
+      "c": "1–2",
+      "d": "1–2"
+     },
+     "quelle_nr": "7.3"
+    },
+    {
+     "id": "gesang-4",
+     "art": "selbst",
+     "text": "Wärmst du dich vor dem Singen ein?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Immer"
+      },
+      {
+       "k": "b",
+       "text": "Manchmal"
+      },
+      {
+       "k": "c",
+       "text": "Nie"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "7.4"
+    },
+    {
+     "id": "gesang-5",
+     "art": "selbst",
+     "text": "Kannst du zu einer neuen Melodie spontan eine zweite Stimme singen?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja"
+      },
+      {
+       "k": "b",
+       "text": "Mit Übung"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      }
+     ],
+     "stufen": {
+      "a": "4",
+      "b": "3"
+     },
+     "quelle_nr": "7.5"
+    }
+   ]
+  },
+  {
+   "id": "klavier",
+   "name": "Klavier und Noten",
+   "farbe_hue": 145,
+   "fragen": [
+    {
+     "id": "klavier-1",
+     "art": "wissen",
+     "text": "Welcher Ton liegt im Bassschlüssel auf der zweiten Linie von unten?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "C"
+      },
+      {
+       "k": "b",
+       "text": "A"
+      },
+      {
+       "k": "c",
+       "text": "H"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Die Linien im Bassschlüssel heißen von unten nach oben G, H, D, F, A. Auf der zweiten Linie liegt also das H.",
+     "stufen": {
+      "c": "2"
+     },
+     "quelle_nr": "8.1"
+    },
+    {
+     "id": "klavier-2",
+     "art": "wissen",
+     "text": "Welche Töne hat der C-Dur-Dreiklang in der 1. Umkehrung, von unten nach oben?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "G-C-E"
+      },
+      {
+       "k": "b",
+       "text": "E-G-C"
+      },
+      {
+       "k": "c",
+       "text": "C-E-G"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "In der 1. Umkehrung wandert der Grundton C nach oben, die Terz E liegt unten: E-G-C. C-E-G ist die Grundstellung, G-C-E die 2. Umkehrung.",
+     "stufen": {
+      "a": "2–3",
+      "b": "3",
+      "c": "2"
+     },
+     "quelle_nr": "8.2"
+    },
+    {
+     "id": "klavier-3",
+     "art": "wissen",
+     "text": "Welches Intervall ist C bis Fis?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Terz"
+      },
+      {
+       "k": "b",
+       "text": "Tritonus (übermäßige Quarte)"
+      },
+      {
+       "k": "c",
+       "text": "Quinte"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Von C bis Fis sind es sechs Halbtöne, also drei Ganztöne. Das ist eine übermäßige Quarte, darum heißt sie auch Tritonus.",
+     "stufen": {
+      "b": "3–4"
+     },
+     "quelle_nr": "8.3"
+    },
+    {
+     "id": "klavier-4",
+     "art": "selbst",
+     "text": "Spielst du Lieder eher nach Gehör oder nach Noten?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Nach Gehör"
+      },
+      {
+       "k": "b",
+       "text": "Nach Noten"
+      },
+      {
+       "k": "c",
+       "text": "Beides"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "8.4"
+    },
+    {
+     "id": "klavier-5",
+     "art": "selbst",
+     "text": "Kannst du im Violinschlüssel eine einfache Melodie vom Blatt spielen?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja"
+      },
+      {
+       "k": "b",
+       "text": "Langsam"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      }
+     ],
+     "stufen": {
+      "a": "4",
+      "b": "3",
+      "c": "1–2"
+     },
+     "quelle_nr": "8.5"
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "name": "Fotografie und Bildbearbeitung",
+   "farbe_hue": 164,
+   "fragen": [
+    {
+     "id": "foto-1",
+     "art": "wissen",
+     "text": "Was zeigt das Histogramm?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die Schärfe"
+      },
+      {
+       "k": "b",
+       "text": "Wie viele Bildpunkte wie hell sind, links Schwarz, rechts Weiß"
+      },
+      {
+       "k": "c",
+       "text": "Die Farben"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Das Histogramm zählt, wie viele Bildpunkte auf jede Helligkeitsstufe fallen. Links liegen die dunklen, rechts die hellen Töne.",
+     "stufen": {
+      "b": "3"
+     },
+     "quelle_nr": "9.1"
+    },
+    {
+     "id": "foto-2",
+     "art": "wissen",
+     "text": "Was bedeutet es, wenn das Histogramm rechts an den Rand stößt?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Lichter brennen aus, dort ist keine Zeichnung mehr"
+      },
+      {
+       "k": "b",
+       "text": "Das Bild ist zu dunkel"
+      },
+      {
+       "k": "c",
+       "text": "Das Bild ist unscharf"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Stößt das Histogramm rechts an, sind viele Bildpunkte reines Weiß. In diesen Stellen sind keine Details mehr gespeichert, auch die Bearbeitung holt sie nicht zurück.",
+     "stufen": {
+      "a": "3–4"
+     },
+     "quelle_nr": "9.2"
+    },
+    {
+     "id": "foto-3",
+     "art": "wissen",
+     "text": "Was macht Frequenztrennung?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Grobe Formen und Farben getrennt von der feinen Struktur bearbeiten"
+      },
+      {
+       "k": "b",
+       "text": "Farben trennen"
+      },
+      {
+       "k": "c",
+       "text": "Rauschen entfernen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Frequenztrennung teilt ein Bild in zwei Ebenen: eine mit groben Helligkeits- und Farbverläufen, eine mit der feinen Struktur. So kann man zum Beispiel Flecken glätten, ohne die Hautstruktur zu verlieren.",
+     "stufen": {
+      "a": "4"
+     },
+     "quelle_nr": "9.3"
+    },
+    {
+     "id": "foto-4",
+     "art": "offen",
+     "text": "Mit welchen Apps bearbeitest du heute Fotos? Fotografierst du selbst, und was am liebsten?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "9.4"
+    }
+   ]
+  },
+  {
+   "id": "rhetorik",
+   "name": "Rhetorik",
+   "farbe_hue": 183,
+   "fragen": [
+    {
+     "id": "rhetorik-1",
+     "art": "wissen",
+     "text": "Was ist ein Strohmann-Argument?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Eine Quelle"
+      },
+      {
+       "k": "b",
+       "text": "Ein besonders starkes Argument"
+      },
+      {
+       "k": "c",
+       "text": "Man widerlegt eine verzerrte, schwächere Fassung der anderen Meinung"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Beim Strohmann greift man nicht die echte Meinung an, sondern eine verzerrte, leichter angreifbare Fassung davon. Das wirkt wie ein Sieg, trifft aber den Punkt der anderen Seite nicht.",
+     "stufen": {
+      "c": "2–3"
+     },
+     "quelle_nr": "10.1"
+    },
+    {
+     "id": "rhetorik-2",
+     "art": "wissen",
+     "text": "Ethos, Pathos, Logos: Was ist Logos?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Überzeugen durch Gründe und Belege"
+      },
+      {
+       "k": "b",
+       "text": "Überzeugen durch die Glaubwürdigkeit der Person"
+      },
+      {
+       "k": "c",
+       "text": "Überzeugen durch Gefühl"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Logos überzeugt mit Gründen und Belegen. Pathos wirkt über Gefühle, Ethos über die Glaubwürdigkeit der Person, die spricht.",
+     "stufen": {
+      "a": "2–3"
+     },
+     "quelle_nr": "10.2"
+    },
+    {
+     "id": "rhetorik-3",
+     "art": "selbst",
+     "text": "Kannst du deine wichtigste These zu einem Thema in einem Satz mit weniger als 15 Wörtern sagen?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja, sofort"
+      },
+      {
+       "k": "b",
+       "text": "Mit Nachdenken"
+      },
+      {
+       "k": "c",
+       "text": "Eher nicht"
+      }
+     ],
+     "stufen": {
+      "a": "4",
+      "b": "3"
+     },
+     "quelle_nr": "10.3"
+    },
+    {
+     "id": "rhetorik-4",
+     "art": "wissen",
+     "text": "Was ist ein „Steelman“?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die stärkste Form der Gegenmeinung zuerst wiedergeben, bevor man widerspricht"
+      },
+      {
+       "k": "b",
+       "text": "Ein Angriff auf die Person"
+      },
+      {
+       "k": "c",
+       "text": "Ein Zitat"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Beim Steelman gibst du die Gegenmeinung in ihrer stärksten, fairsten Form wieder. Erst danach widersprichst du; das wirkt ehrlich und überzeugt mehr.",
+     "stufen": {
+      "a": "4"
+     },
+     "quelle_nr": "10.4"
+    },
+    {
+     "id": "rhetorik-5",
+     "art": "selbst",
+     "text": "Sprichst du live eher kurz, oder holst du weit aus?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Kurz"
+      },
+      {
+       "k": "b",
+       "text": "Je nachdem"
+      },
+      {
+       "k": "c",
+       "text": "Weit"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "10.5"
+    }
+   ]
+  },
+  {
+   "id": "schlagfertigkeit",
+   "name": "Schlagfertigkeit",
+   "farbe_hue": 201,
+   "fragen": [
+    {
+     "id": "schlagfertigkeit-1",
+     "art": "selbst",
+     "text": "Wenn dich jemand im Gespräch angreift: Wann fällt dir die Antwort ein?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Sofort"
+      },
+      {
+       "k": "b",
+       "text": "Manchmal sofort"
+      },
+      {
+       "k": "c",
+       "text": "Meist erst später"
+      }
+     ],
+     "stufen": {
+      "a": "3–4",
+      "b": "2–3",
+      "c": "1–2"
+     },
+     "quelle_nr": "11.1"
+    },
+    {
+     "id": "schlagfertigkeit-2",
+     "art": "selbst",
+     "text": "Kennst du Techniken wie Gegenfrage, Umdeuten oder Übertreiben ins Absurde?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja, und ich nutze sie"
+      },
+      {
+       "k": "b",
+       "text": "Kenne ich, nutze ich selten"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      }
+     ],
+     "stufen": {
+      "a": "3–4",
+      "b": "2",
+      "c": "1"
+     },
+     "quelle_nr": "11.2"
+    },
+    {
+     "id": "schlagfertigkeit-3",
+     "art": "offen",
+     "text": "Mini-Übung: Jemand sagt „Du baust doch nur Spielzeug-Apps.“ Was antwortest du in 5 Sekunden?",
+     "optionen": [],
+     "stufen": {
+      "kurz, mit Humor oder Umdeuten": "3–4",
+      "lange Erklärung": "2",
+      "keine Antwort": "1"
+     },
+     "quelle_nr": "11.3"
+    },
+    {
+     "id": "schlagfertigkeit-4",
+     "art": "selbst",
+     "text": "Möchtest du eine tägliche 5-Minuten-Übung für Schlagfertigkeit?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja"
+      },
+      {
+       "k": "b",
+       "text": "Später"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "11.4"
+    }
+   ]
+  },
+  {
+   "id": "rom",
+   "name": "Rom und Geschichte",
+   "farbe_hue": 220,
+   "fragen": [
+    {
+     "id": "rom-1",
+     "art": "selbst",
+     "text": "Warst du schon in Rom?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja"
+      },
+      {
+       "k": "b",
+       "text": "Nein"
+      },
+      {
+       "k": "c",
+       "text": "Noch nicht, möchte aber hin"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "12.1"
+    },
+    {
+     "id": "rom-2",
+     "art": "wissen",
+     "text": "Wann wurde Caesar ermordet?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "476 n. Chr."
+      },
+      {
+       "k": "b",
+       "text": "753 v. Chr."
+      },
+      {
+       "k": "c",
+       "text": "44 v. Chr."
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Caesar wurde an den Iden des März 44 v. Chr. im Senat erstochen. 753 v. Chr. ist das sagenhafte Gründungsjahr Roms, 476 n. Chr. das Ende Westroms.",
+     "stufen": {
+      "c": "1–2"
+     },
+     "quelle_nr": "12.2"
+    },
+    {
+     "id": "rom-3",
+     "art": "wissen",
+     "text": "Wer war der erste römische Kaiser?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Augustus"
+      },
+      {
+       "k": "b",
+       "text": "Nero"
+      },
+      {
+       "k": "c",
+       "text": "Caesar"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Augustus (vorher Octavian) wurde 27 v. Chr. der erste Kaiser. Caesar war Diktator, aber nie Kaiser; das Wort „Kaiser“ kommt allerdings von seinem Namen.",
+     "stufen": {
+      "a": "2",
+      "c": "1"
+     },
+     "quelle_nr": "12.3"
+    },
+    {
+     "id": "rom-4",
+     "art": "wissen",
+     "text": "Was unterscheidet die Republik von der Kaiserzeit?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die Republik hatte einen König"
+      },
+      {
+       "k": "b",
+       "text": "Republik: gewählte Ämter, Senat, zwei Konsuln. Kaiserzeit: ein Herrscher an der Spitze"
+      },
+      {
+       "k": "c",
+       "text": "Nichts"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "In der Republik regierten jährlich gewählte Beamte mit dem Senat, an der Spitze zwei Konsuln. In der Kaiserzeit lag die eigentliche Macht bei einem Mann, auch wenn der Senat weiter bestand.",
+     "stufen": {
+      "b": "3"
+     },
+     "quelle_nr": "12.4"
+    },
+    {
+     "id": "rom-5",
+     "art": "wissen",
+     "text": "Warum ging Westrom unter?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Viele Ursachen zusammen, die Forschung streitet bis heute"
+      },
+      {
+       "k": "b",
+       "text": "Nur wegen Dekadenz"
+      },
+      {
+       "k": "c",
+       "text": "Nur wegen der Germanen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Historiker nennen viele Ursachen zugleich, etwa Bürgerkriege, Geldnot, Druck an den Grenzen und eine geschwächte Verwaltung. Welche am meisten zählte, ist bis heute umstritten.",
+     "stufen": {
+      "a": "4"
+     },
+     "quelle_nr": "12.5"
+    },
+    {
+     "id": "rom-l1",
+     "art": "offen",
+     "text": "Woher kommt der Name deiner Band?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "12.L"
+    }
+   ]
+  },
+  {
+   "id": "religion",
+   "name": "Religion und Philosophie",
+   "farbe_hue": 239,
+   "fragen": [
+    {
+     "id": "religion-1",
+     "art": "wissen",
+     "text": "Was bedeutet die Angabe „32:13“ beim Koran?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Sure 32, Vers 13"
+      },
+      {
+       "k": "b",
+       "text": "Seite 32, Zeile 13"
+      },
+      {
+       "k": "c",
+       "text": "Kapitel 13"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Die Zahl vor dem Doppelpunkt nennt die Sure, die Zahl danach den Vers. „32:13“ ist also Sure 32, Vers 13, unabhängig von der Seitenzahl einer Ausgabe.",
+     "stufen": {
+      "a": "2"
+     },
+     "quelle_nr": "13.1"
+    },
+    {
+     "id": "religion-2",
+     "art": "selbst",
+     "text": "Kannst du Arabisch so lesen, dass du einen Vers im Original verstehst?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Gar nicht"
+      },
+      {
+       "k": "b",
+       "text": "Mit Hilfe"
+      },
+      {
+       "k": "c",
+       "text": "Gut"
+      }
+     ],
+     "stufen": {
+      "a": "0–1",
+      "b": "2–3",
+      "c": "4"
+     },
+     "quelle_nr": "13.2"
+    },
+    {
+     "id": "religion-3",
+     "art": "wissen",
+     "text": "Was ist ein Zirkelschluss?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ein Argument mit Bild"
+      },
+      {
+       "k": "b",
+       "text": "Etwas wird mit sich selbst bewiesen"
+      },
+      {
+       "k": "c",
+       "text": "Ein Gegenbeispiel"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Beim Zirkelschluss steckt das, was bewiesen werden soll, schon in der Begründung. Beispiel: „Die Zeitung lügt nie, denn sie schreibt selbst, dass sie nie lügt.“",
+     "stufen": {
+      "b": "3"
+     },
+     "quelle_nr": "13.3"
+    },
+    {
+     "id": "religion-4",
+     "art": "wissen",
+     "text": "Was meinte Nietzsche mit „Gott ist tot“?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Er meinte es wörtlich"
+      },
+      {
+       "k": "b",
+       "text": "Einen Aufruf zur Gewalt"
+      },
+      {
+       "k": "c",
+       "text": "Der Glaube verliert in der modernen Welt seine tragende Kraft, und es fragt sich, was dann Werte begründet"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Nietzsche beschrieb damit, dass der Glaube an Gott in der modernen Welt seine prägende Kraft verliert. Seine Frage war, was danach Werte und Sinn begründen kann.",
+     "stufen": {
+      "c": "3"
+     },
+     "quelle_nr": "13.4"
+    },
+    {
+     "id": "religion-5",
+     "art": "wissen",
+     "text": "Wie sahen Freud und Jung die Religion?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Beide gleich negativ"
+      },
+      {
+       "k": "b",
+       "text": "Freud: nahe an Zwangshandlungen, eine Illusion. Jung: seelisch hilfreiche Symbole"
+      },
+      {
+       "k": "c",
+       "text": "Beide gleich positiv"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Freud verglich religiöse Rituale mit Zwangshandlungen und nannte Religion eine Illusion. Jung sah in religiösen Bildern Symbole, die der Seele Halt und Richtung geben können.",
+     "stufen": {
+      "b": "4"
+     },
+     "quelle_nr": "13.5"
+    },
+    {
+     "id": "religion-l1",
+     "art": "offen",
+     "text": "Mit wem diskutierst du meistens über solche Themen: mit Freunden, im Livestream oder mit Fremden im Netz?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "13.L"
+    }
+   ]
+  },
+  {
+   "id": "psychologie",
+   "name": "Psychologie",
+   "farbe_hue": 258,
+   "fragen": [
+    {
+     "id": "psychologie-1",
+     "art": "wissen",
+     "text": "Was zeigte das Asch-Experiment?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Dass Menschen nie lügen"
+      },
+      {
+       "k": "b",
+       "text": "Viele passen ihr Urteil der Gruppe an, auch wenn es offensichtlich falsch ist"
+      },
+      {
+       "k": "c",
+       "text": "Gehorsam gegenüber Autorität"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Bei Asch sollten Menschen Linienlängen vergleichen, und viele schlossen sich einer offensichtlich falschen Gruppenmeinung an. Gehorsam gegenüber Autorität war dagegen das Thema von Milgram.",
+     "stufen": {
+      "b": "2",
+      "c": "1–2"
+     },
+     "quelle_nr": "14.1"
+    },
+    {
+     "id": "psychologie-2",
+     "art": "wissen",
+     "text": "Was ist der Bestätigungsfehler?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Eine Krankheit"
+      },
+      {
+       "k": "b",
+       "text": "Ein Gedächtnisfehler"
+      },
+      {
+       "k": "c",
+       "text": "Man sucht und glaubt eher, was die eigene Meinung stützt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Beim Bestätigungsfehler achtet man vor allem auf das, was zur eigenen Meinung passt, und übersieht Gegenbelege. Das passiert fast allen Menschen.",
+     "stufen": {
+      "c": "2"
+     },
+     "quelle_nr": "14.2"
+    },
+    {
+     "id": "psychologie-3",
+     "art": "wissen",
+     "text": "Kann ein kurzer Test mit ein paar Fragen zuverlässig erkennen, ob jemand ein Psychopath ist?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Nein"
+      },
+      {
+       "k": "b",
+       "text": "Ja"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Fachleute schätzen Psychopathie nur mit ausführlichen Gesprächen, Akten und langen Checklisten ein. Kurze Fragebögen aus dem Netz sind dafür nicht zuverlässig.",
+     "stufen": {
+      "a": "3"
+     },
+     "quelle_nr": "14.3"
+    },
+    {
+     "id": "psychologie-4",
+     "art": "wissen",
+     "text": "Was ist kognitive Dissonanz?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Eine Störung"
+      },
+      {
+       "k": "b",
+       "text": "Die unangenehme Spannung, wenn Tun und Glauben nicht zusammenpassen; oft biegt man dann die Erklärung zurecht"
+      },
+      {
+       "k": "c",
+       "text": "Lampenfieber"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Kognitive Dissonanz ist das unangenehme Gefühl, wenn eigenes Handeln und eigene Überzeugung nicht zusammenpassen. Um es loszuwerden, ändert man oft lieber die Begründung als das Verhalten.",
+     "stufen": {
+      "b": "3–4"
+     },
+     "quelle_nr": "14.4"
+    }
+   ]
+  },
+  {
+   "id": "krypto",
+   "name": "Krypto",
+   "farbe_hue": 277,
+   "fragen": [
+    {
+     "id": "krypto-1",
+     "art": "wissen",
+     "text": "Was unterscheidet Bitcoin und Ethereum?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Bitcoin ist vor allem digitales Geld; Ethereum ist eine Plattform für Programme mit der Währung Ether"
+      },
+      {
+       "k": "b",
+       "text": "Ethereum ist eine Börse"
+      },
+      {
+       "k": "c",
+       "text": "Kein Unterschied"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Bitcoin wurde als digitales Geld zum Bezahlen und Aufbewahren gebaut. Auf Ethereum laufen außerdem Programme (Smart Contracts); Ether ist die Währung dieser Plattform.",
+     "stufen": {
+      "a": "2–3"
+     },
+     "quelle_nr": "15.1"
+    },
+    {
+     "id": "krypto-2",
+     "art": "wissen",
+     "text": "Wer darf deine Wiederherstellungs-Wörter (Seed) sehen?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Eine KI, die hilft"
+      },
+      {
+       "k": "b",
+       "text": "Niemand, sie liegen nur offline"
+      },
+      {
+       "k": "c",
+       "text": "Der Support der Börse"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Wer die Wiederherstellungs-Wörter kennt, kann über das ganze Guthaben verfügen. Kein Support und keine KI braucht sie je; wer danach fragt, will fast immer betrügen.",
+     "stufen": {
+      "b": "3"
+     },
+     "quelle_nr": "15.2"
+    }
+   ]
+  },
+  {
+   "id": "trading",
+   "name": "Chartanalyse und Trading",
+   "farbe_hue": 296,
+   "fragen": [
+    {
+     "id": "trading-1",
+     "art": "wissen",
+     "text": "Was zeigt eine Kerze im Tages-Chart?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Nur den Schlusskurs"
+      },
+      {
+       "k": "b",
+       "text": "Eröffnung, Hoch, Tief und Schluss des Tages"
+      },
+      {
+       "k": "c",
+       "text": "Nur das Volumen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Der Körper der Kerze reicht vom Eröffnungs- bis zum Schlusskurs, die Dochte zeigen Hoch und Tief des Tages. Die Farbe verrät, ob der Kurs gestiegen oder gefallen ist.",
+     "stufen": {
+      "b": "2"
+     },
+     "quelle_nr": "16.1"
+    },
+    {
+     "id": "trading-2",
+     "art": "wissen",
+     "text": "Was ist eine Unterstützung?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ein Kursziel"
+      },
+      {
+       "k": "b",
+       "text": "Eine Gebühr"
+      },
+      {
+       "k": "c",
+       "text": "Ein Preisbereich, an dem der Kurs früher öfter nach oben abgeprallt ist"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "An einer Unterstützung haben früher viele gekauft, deshalb drehte der Kurs dort mehrmals nach oben. Bricht sie, wird sie später oft zum Widerstand.",
+     "stufen": {
+      "c": "2–3"
+     },
+     "quelle_nr": "16.2"
+    },
+    {
+     "id": "trading-3",
+     "art": "wissen",
+     "text": "Was ist ein Stop-Loss?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ein Kursziel nach oben"
+      },
+      {
+       "k": "b",
+       "text": "Eine Gebühr"
+      },
+      {
+       "k": "c",
+       "text": "Ein Auftrag, der automatisch verkauft, wenn der Kurs eine Grenze erreicht"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Ein Stop-Loss begrenzt den Verlust: Erreicht der Kurs die gesetzte Grenze, wird automatisch verkauft. Bei schnellen Kurssprüngen kann der Verkauf auch etwas tiefer ausgeführt werden.",
+     "stufen": {
+      "c": "3"
+     },
+     "quelle_nr": "16.3"
+    },
+    {
+     "id": "trading-4",
+     "art": "wissen",
+     "text": "Ein RSI über 70 heißt …",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Der Kurs fällt sicher bald"
+      },
+      {
+       "k": "b",
+       "text": "Der Kurs ist stark gestiegen, „heiß gelaufen“, fällt aber nicht sicher"
+      },
+      {
+       "k": "c",
+       "text": "Es wird zu wenig gehandelt"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Über 70 gilt der RSI als „überkauft“: Der Kurs ist zuletzt schnell gestiegen. Das ist ein Warnzeichen, keine Vorhersage; in starken Aufwärtstrends bleibt der RSI oft lange über 70.",
+     "stufen": {
+      "a": "2",
+      "b": "3"
+     },
+     "quelle_nr": "16.4"
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "name": "Apps bauen mit KI",
+   "farbe_hue": 315,
+   "fragen": [
+    {
+     "id": "apps-1",
+     "art": "wissen",
+     "text": "Was ist ein Zweig (Branch)?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Eine Parallel-Fassung, in der man arbeitet, ohne die Hauptfassung zu stören"
+      },
+      {
+       "k": "b",
+       "text": "Eine Sicherung auf dem Handy"
+      },
+      {
+       "k": "c",
+       "text": "Ein Kurzlink"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "a",
+     "erklaerung": "Ein Branch ist eine Parallel-Fassung des Codes. Man probiert dort Änderungen aus und übernimmt sie erst in die Hauptfassung, wenn sie funktionieren.",
+     "stufen": {
+      "a": "2–3"
+     },
+     "quelle_nr": "17.1"
+    },
+    {
+     "id": "apps-2",
+     "art": "wissen",
+     "text": "Was heißt „bleibt nur auf deinem Gerät“?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die Daten sind fest in die App eingebaut und gehen nie verloren"
+      },
+      {
+       "k": "b",
+       "text": "Die Daten liegen nur im Browser auf diesem Gerät; löscht man die Website-Daten oder wechselt das Gerät, sind sie weg, wenn man sie nicht sichert"
+      },
+      {
+       "k": "c",
+       "text": "Die Daten liegen sicher in der Cloud"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "b",
+     "erklaerung": "Solche Daten speichert nur der Browser auf diesem einen Gerät. Löschst du die Website-Daten oder nimmst ein anderes Gerät, sind sie weg, außer du hast sie vorher gesichert.",
+     "stufen": {
+      "b": "3"
+     },
+     "quelle_nr": "17.2"
+    },
+    {
+     "id": "apps-3",
+     "art": "wissen",
+     "text": "Was ist der Unterschied zwischen einer Webseite und einer Online-Datenbank?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Die Datenbank ist ein Kurzlink"
+      },
+      {
+       "k": "b",
+       "text": "Kein Unterschied"
+      },
+      {
+       "k": "c",
+       "text": "Die Seite ist das, was man sieht; die Datenbank ist ein Speicher im Netz, den mehrere teilen"
+      },
+      {
+       "k": "w",
+       "text": "weiß ich nicht"
+      }
+     ],
+     "richtig": "c",
+     "erklaerung": "Die Seite ist die Oberfläche, die dein Browser anzeigt. Eine Online-Datenbank speichert Daten auf einem Server, sodass mehrere Geräte und Menschen dieselben Daten sehen.",
+     "stufen": {
+      "c": "3"
+     },
+     "quelle_nr": "17.3"
+    },
+    {
+     "id": "apps-4",
+     "art": "selbst",
+     "text": "Möchtest du lernen, ein bisschen Code zu lesen, oder lieber nur Ergebnisse sehen?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Code lesen lernen"
+      },
+      {
+       "k": "b",
+       "text": "Nur Ergebnisse sehen"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "17.4"
+    }
+   ]
+  },
+  {
+   "id": "kochen",
+   "name": "Kochen",
+   "farbe_hue": 334,
+   "fragen": [
+    {
+     "id": "kochen-1",
+     "art": "selbst",
+     "text": "Kochst du regelmäßig selbst?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Fast täglich"
+      },
+      {
+       "k": "b",
+       "text": "Ein paar Mal pro Woche"
+      },
+      {
+       "k": "c",
+       "text": "Selten"
+      }
+     ],
+     "stufen": {
+      "a": "3–4",
+      "b": "3",
+      "c": "1–2"
+     },
+     "quelle_nr": "18.1"
+    },
+    {
+     "id": "kochen-2",
+     "art": "offen",
+     "text": "Was kannst du ohne Rezept kochen?",
+     "optionen": [],
+     "stufen": {
+      "mehrere Gerichte": "4",
+      "ein oder zwei": "3",
+      "keins": "2"
+     },
+     "quelle_nr": "18.2"
+    },
+    {
+     "id": "kochen-3",
+     "art": "selbst",
+     "text": "Wie prüfst du, ob ein Rezept „echt“ ist?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Zwei unabhängige Quellen, eine davon aus dem Land selbst"
+      },
+      {
+       "k": "b",
+       "text": "Eine Webseite reicht"
+      },
+      {
+       "k": "c",
+       "text": "Nach Gefühl"
+      }
+     ],
+     "stufen": {
+      "a": "4"
+     },
+     "quelle_nr": "18.3"
+    },
+    {
+     "id": "kochen-4",
+     "art": "offen",
+     "text": "Was macht dein Koshari besonders?",
+     "optionen": [],
+     "stufen": {},
+     "quelle_nr": "18.4"
+    }
+   ]
+  },
+  {
+   "id": "sprachen",
+   "name": "Sprachen",
+   "farbe_hue": 353,
+   "fragen": [
+    {
+     "id": "sprachen-1",
+     "art": "selbst",
+     "text": "Wie gut ist dein Englisch?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Im Alltag gut"
+      },
+      {
+       "k": "b",
+       "text": "Fließend, auch bei Sachtexten"
+      },
+      {
+       "k": "c",
+       "text": "Eher Grundlagen"
+      }
+     ],
+     "stufen": {
+      "a": "3",
+      "b": "4–5",
+      "c": "2"
+     },
+     "quelle_nr": "19.1"
+    },
+    {
+     "id": "sprachen-2",
+     "art": "selbst",
+     "text": "Wie gut ist dein Arabisch im Alltag?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Muttersprache oder fließend"
+      },
+      {
+       "k": "b",
+       "text": "Gut"
+      },
+      {
+       "k": "c",
+       "text": "Grundlagen"
+      },
+      {
+       "k": "d",
+       "text": "Möchte ich nicht sagen"
+      }
+     ],
+     "stufen": {
+      "a": "5",
+      "b": "3–4",
+      "c": "1–2"
+     },
+     "quelle_nr": "19.2"
+    },
+    {
+     "id": "sprachen-3",
+     "art": "selbst",
+     "text": "Sprichst du Italienisch?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ja"
+      },
+      {
+       "k": "b",
+       "text": "Ein bisschen"
+      },
+      {
+       "k": "c",
+       "text": "Nein"
+      }
+     ],
+     "stufen": {
+      "a": "3–4",
+      "b": "1–2",
+      "c": "0"
+     },
+     "quelle_nr": "19.3"
+    },
+    {
+     "id": "sprachen-4",
+     "art": "selbst",
+     "text": "Übst du selbst noch Deutsch auf C2-Niveau, oder sind die C2-Übungen vor allem für andere gedacht?",
+     "optionen": [
+      {
+       "k": "a",
+       "text": "Ich übe selbst"
+      },
+      {
+       "k": "b",
+       "text": "Vor allem für andere"
+      },
+      {
+       "k": "c",
+       "text": "Beides"
+      }
+     ],
+     "stufen": {},
+     "quelle_nr": "19.4"
+    }
+   ]
+  }
+ ]
+}

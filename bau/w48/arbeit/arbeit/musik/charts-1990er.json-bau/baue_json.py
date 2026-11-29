@@ -162,6 +162,19 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     if M.get('vorlage'): item['vorlage']=M['vorlage']
     if M.get('hinweis'): item['hinweis']=M['hinweis']
     out.append(item)
+# Albumjahre aus anderen Einträgen ergänzen (gleicher Interpret + Albumtitel)
+jahre={}
+for o in out:
+    a=o['original_album']
+    if a and a.get('jahr'): jahre[(W.norm(o['interpret'])[:6],W.norm(a['titel']))]=a['jahr']
+for o in out:
+    a=o['original_album']
+    if a and not a.get('jahr'):
+        j=jahre.get((W.norm(o['interpret'])[:6],W.norm(a['titel'])))
+        if j:
+            a['jahr']=j; log.append(f"{o['nr']} Albumjahr ergänzt {j}")
+            for k in o['kaufen']:
+                k['hinweis']=k['hinweis'].replace(f"„{a['titel']}“ –",f"„{a['titel']}“ ({j}) –",1)
 json.dump(out,open('stufe1.json','w'),ensure_ascii=False,indent=1)
 print(len(out),'geprüft',sum(1 for o in out if o['sicherheit']=='geprüft'))
 print('\n'.join(log))

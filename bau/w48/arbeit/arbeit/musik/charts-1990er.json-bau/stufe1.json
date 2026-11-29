@@ -191,12 +191,13 @@
    "art": "Single",
    "titel": "Verdammt, ich lieb’ Dich",
    "jahr": 1990,
-   "datum": "1990",
+   "datum": "1990-04-02",
    "label": "Polydor"
   },
   "original_album": {
    "titel": "Reim",
-   "jahr": null
+   "jahr": 1990,
+   "typ": "studio"
   },
   "kaufen": [
    {
@@ -209,7 +210,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Matthias%20Reim%20Reim",
-    "hinweis": "Lied steht auf dem Album „Reim“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "hinweis": "Lied steht auf dem Album „Reim“ (1990) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -221,7 +222,8 @@
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1990)",
    "https://de.wikipedia.org/wiki/Verdammt,_ich_lieb%E2%80%99_Dich",
-   "https://en.wikipedia.org/wiki/Verdammt,_ich_lieb%27_dich"
+   "https://en.wikipedia.org/wiki/Verdammt,_ich_lieb%27_dich",
+   "https://de.wikipedia.org/wiki/Reim_(Album)"
   ],
   "sicherheit": "geprüft"
  },
@@ -3371,28 +3373,23 @@
    ]
   },
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "Macarena",
-   "jahr": 1995,
-   "datum": "1995",
-   "label": "Lime Inc."
+   "art": "Album",
+   "titel": "A mí me gusta",
+   "jahr": 1993,
+   "datum": "1993-12-13",
+   "label": "Serdisco"
   },
   "original_album": {
-   "titel": "Viva EvitaMacarena: The Hit Album",
-   "jahr": null
+   "titel": "A mí me gusta",
+   "jahr": 1993,
+   "typ": "studio"
   },
   "kaufen": [
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Los%20del%20R%C3%ADo%20Macarena",
-    "hinweis": "Erstveröffentlichung: Single 1995 bei Lime Inc.. Im Shop die Single bzw. Maxi-Single des Interpreten wählen (nicht einen Sampler)."
-   },
-   {
-    "shop": "iTunes/Apple Music",
-    "art": "original",
-    "link": "https://music.apple.com/de/search?term=Los%20del%20R%C3%ADo%20Viva%20EvitaMacarena%3A%20The%20Hit%20Album",
-    "hinweis": "Lied steht auf dem Album „Viva EvitaMacarena: The Hit Album“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "link": "https://music.apple.com/de/search?term=Los%20del%20R%C3%ADo%20A%20m%C3%AD%20me%20gusta",
+    "hinweis": "Spanische Urfassung auf dem Album „A mí me gusta“ (1993). Der Welthit war der spätere Bayside Boys Remix."
    },
    {
     "shop": "iTunes/Apple Music",
@@ -3404,13 +3401,14 @@
   "video": {
    "offiziell_url": null,
    "suchlink": "https://www.youtube.com/results?search_query=Los%20del%20R%C3%ADo%20Macarena%20official%20video",
-   "hinweis": "Kein geprüfter Video-Link – Suchlink; am besten den Kanal des Interpreten bzw. seines Labels wählen."
+   "hinweis": "Kein geprüfter Video-Link – Suchlink; nach dem Video zum Bayside Boys Remix suchen."
   },
   "hintergrund": "Das spanische Duo Los del Río veröffentlichte das Lied 1993; erst der Remix der Bayside Boys mit englischem Text wurde ein weltweiter Tanzhit.",
   "quellen": [
    "https://de.wikipedia.org/wiki/Liste_der_Nummer-eins-Hits_in_Deutschland_(1996)",
    "https://de.wikipedia.org/wiki/Macarena_(Lied)",
-   "https://en.wikipedia.org/wiki/Macarena"
+   "https://en.wikipedia.org/wiki/Macarena",
+   "https://en.wikipedia.org/wiki/A_m%C3%AD_me_gusta"
   ],
   "sicherheit": "geprüft"
  },
@@ -8234,7 +8232,7 @@
   },
   "original_album": {
    "titel": "Dance with Me",
-   "jahr": null
+   "jahr": 1993
   },
   "kaufen": [
    {
@@ -8247,7 +8245,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=DJ%20BoBo%20Dance%20with%20Me",
-    "hinweis": "Lied steht auf dem Album „Dance with Me“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "hinweis": "Lied steht auf dem Album „Dance with Me“ (1993) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
@@ -8562,8 +8560,9 @@
    "label": "The Precious Organisation"
   },
   "original_album": {
-   "titel": "Four Weddings and a Funeral Picture This",
-   "jahr": null
+   "titel": "Four Weddings and a Funeral (Soundtrack)",
+   "jahr": 1994,
+   "typ": "soundtrack"
   },
   "kaufen": [
    {
@@ -8575,8 +8574,14 @@
    {
     "shop": "iTunes/Apple Music",
     "art": "original",
-    "link": "https://music.apple.com/de/search?term=Wet%20Wet%20Wet%20Four%20Weddings%20and%20a%20Funeral%20Picture%20This",
-    "hinweis": "Lied steht auf dem Album „Four Weddings and a Funeral Picture This“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "link": "https://music.apple.com/de/search?term=Wet%20Wet%20Wet%20Four%20Weddings%20and%20a%20Funeral%20%28Soundtrack%29",
+    "hinweis": "Lied steht auf dem Album „Four Weddings and a Funeral (Soundtrack)“ (1994) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+   },
+   {
+    "shop": "iTunes/Apple Music",
+    "art": "original",
+    "link": "https://music.apple.com/de/search?term=Wet%20Wet%20Wet%20Picture%20This",
+    "hinweis": "Reguläres Album der Band mit dem Lied: „Picture This“ (1995)."
    }
   ],
   "video": {
@@ -9565,7 +9570,7 @@
   },
   "original_album": {
    "titel": "Tic Tac Toe",
-   "jahr": null
+   "jahr": 1996
   },
   "kaufen": [
    {
@@ -9578,7 +9583,7 @@
     "shop": "iTunes/Apple Music",
     "art": "original",
     "link": "https://music.apple.com/de/search?term=Tic%20Tac%20Toe%20Tic%20Tac%20Toe",
-    "hinweis": "Lied steht auf dem Album „Tic Tac Toe“ – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
+    "hinweis": "Lied steht auf dem Album „Tic Tac Toe“ (1996) – das Originalalbum des Interpreten; Albumfassung kann länger sein als die Single."
    }
   ],
   "video": {
