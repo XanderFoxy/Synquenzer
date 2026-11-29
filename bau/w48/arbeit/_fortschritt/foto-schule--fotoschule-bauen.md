@@ -10,5 +10,6 @@ Start: 29.11. (kein früherer Stand gefunden)
 ## Erledigt
 - Fortschrittsdatei angelegt
 - werkzeug/baue-app-daten.py geschrieben + gelaufen -> app/daten/* (187 KB gesamt)
+- app/speicher.js, app/stil.css, app/index.html, app/bilder.js (Piktogramme/Abzeichen), app/app.js (Router + alle Ansichten außer Übungen) geschrieben, node --check ok
 ## Nächster Schritt
-- speicher.js, stil.css, index.html, app.js
+- uebungen.js (Bausteine + 46 Konfigs), labor.js (Canvas), kamera.js, sw.js, manifest, icons, Test
