@@ -87,7 +87,10 @@
     const an = ANKER.get(seite); if (!an) return;
     const a = [...main.querySelectorAll('a[href^="#/"]')].filter((x) => x.getAttribute('href') === an.href)[an.n];
     if (!a) return;
-    const d = a.getBoundingClientRect().top - an.top;
+    // Einblende-Bewegung (translateY) rausrechnen, sonst landet die Liste um diese Pixel versetzt
+    let ver = 0;
+    try { const t = getComputedStyle(main).transform; if (t && t !== 'none') ver = new DOMMatrixReadOnly(t).m42; } catch (_) { /* alte Browser: ohne */ }
+    const d = a.getBoundingClientRect().top - ver - an.top;
     if (Math.abs(d) > 1) window.scrollBy(0, d);
   }
   const verlauf = [];

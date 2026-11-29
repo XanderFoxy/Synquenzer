@@ -1,0 +1,2 @@
+
+(function(){try{var o="https://xanderfoxy.github.io",p="/Synquenzer/",l=location,q=l.pathname;if(l.origin===o&&q.indexOf(p)!==0&&(q.toLowerCase().indexOf(p.toLowerCase())===0||q.toLowerCase()===p.slice(0,-1).toLowerCase())){window.__synqRedirect=1;l.replace(o+p+q.slice(p.length)+l.search+l.hash);}}catch(e){}})();
