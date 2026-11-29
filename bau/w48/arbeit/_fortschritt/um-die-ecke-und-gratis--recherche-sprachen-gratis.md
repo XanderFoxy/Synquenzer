@@ -6,8 +6,8 @@ Bausteine: .../arbeit/gral/daten/_sprachen-bausteine/ (notizen.md = Rechercheaus
 
 ## Stand
 - [x] Recherche Deutsch (Notizen in _sprachen-bausteine/notizen.md)
-- [~] Bausteine Deutsch: fertig k01–k08 (einstieg, alltag, beruf, pruefung, hoeren, sprechen, grammatik, wortschatz); offen k09 kinder, k10 apps-vergleich
+- [x] Bausteine Deutsch k01–k10 fertig (inkl. apps-vergleich mit Tabelle „vergleich“)
 - [ ] Weitere Sprachen: englisch, italienisch, arabisch, spanisch (je 3)
 - [~] bau.py geschrieben (_sprachen-bausteine/bau.py), läuft fehlerfrei für k01–k03
 ## Nächster Schritt
-Recherche fast fertig (offen: VOA-Status). Nächster Schritt: Bausteine k01..k14 schreiben + bau.py
+Nächster Schritt: k11 englisch, k12 italienisch, k13 arabisch, k14 spanisch; dann bau.py: Alternativen bekommen automatisch links (bau_app.py liest bei Alternativen nur produkt/wofuer/hersteller/preis/links)
