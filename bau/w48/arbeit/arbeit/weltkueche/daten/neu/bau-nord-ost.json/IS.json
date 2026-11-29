@@ -1,0 +1,167 @@
+{
+ "land": "Island",
+ "iso2": "IS",
+ "referenz": {
+  "name_des_gerichts": "Isländische Lammsuppe",
+  "schon_vorhanden": true,
+  "warum": "Island hat kein amtliches Nationalgericht. Lamm ist das prägende Fleisch der Insel, und die Lammsuppe gilt vielen Isländern als ihr eigentliches Nationalgericht. Ehrlich: Im Ausland bekannter sind der fermentierte Hai (hákarl) – eher Mutprobe als Alltagsessen – und Skyr.",
+  "quelle": "https://en.wikipedia.org/wiki/Icelandic_cuisine ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Isländischer Fischbrei",
+   "original": "Plokkfiskur",
+   "kurz": "Gekochter Kabeljau oder Schellfisch mit Kartoffeln und Zwiebeln in heller Soße grob zerdrückt – auf dunklem Roggenbrot mit Butter das isländische Wohlfühlessen.",
+   "herkunft": "Plokkfiskur (von ‚plokka‘, zupfen) entstand als Resteessen: Gekochter Fisch und Kartoffeln vom Vortag wurden zerpflückt und mit Milchsoße zusammen erwärmt. In einem Land, in dem Fisch das Hauptnahrungsmittel war, wurde daraus ein Klassiker der Hausmannskost, den man in Familien, Schulkantinen und einfachen Restaurants isst.",
+   "urrezept": "Gekochter weißer Fisch (meist Schellfisch oder Kabeljau) und gekochte Kartoffeln werden grob zerdrückt und in eine Béchamel aus Butter, Mehl, Milch und Zwiebel gerührt, mit Pfeffer gewürzt.",
+   "heute": "Serviert mit rúgbrauð, einem süßlichen, dunklen Roggenbrot, und viel Butter. Manche überbacken ihn mit Käse oder geben Schnittlauch darüber.",
+   "echt_tipps": [
+    "Grob zerdrücken, nicht pürieren – man soll Fischstücke sehen",
+    "Kräftig mit weißem oder schwarzem Pfeffer würzen",
+    "Fisch und Kartoffeln vom Vortag funktionieren bestens",
+    "Unbedingt mit dunklem Roggenbrot und Butter"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Kabeljau- oder Schellfischfilet"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "festkochende Kartoffeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Schnittlauch"
+    },
+    {
+     "menge": 8,
+     "einheit": "Scheiben",
+     "zutat": "dunkles Roggenbrot"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Kartoffeln in Salzwasser gar kochen, pellen und abkühlen lassen.",
+    "Den Fisch in leicht gesalzenem Wasser 6–8 Minuten gar ziehen lassen, herausnehmen und von Gräten befreien.",
+    "Zwiebel fein würfeln und in Butter weich dünsten.",
+    "Das Mehl einrühren, kurz anschwitzen und nach und nach die Milch einrühren, bis eine dicke Soße entsteht.",
+    "Kartoffeln und Fisch grob zerdrücken, in die Soße geben und unter Rühren erhitzen.",
+    "Mit Salz und Pfeffer kräftig abschmecken, mit Schnittlauch bestreuen und mit gebuttertem Roggenbrot servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Plokkfiskur",
+     "url": "https://en.wikipedia.org/wiki/Plokkfiskur"
+    },
+    {
+     "titel": "Wikipedia (en): Icelandic cuisine",
+     "url": "https://en.wikipedia.org/wiki/Icelandic_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein isländisches Hausgericht, im Ausland wenig bekannt."
+  },
+  {
+   "name": "Skyr mit Sahne und Blaubeeren",
+   "original": "Skyr með rjóma og bláberjum",
+   "kurz": "Isländischer Skyr – dick, mild-säuerlich und eiweißreich – glatt gerührt, mit Sahne, etwas Zucker und wilden Blaubeeren.",
+   "herkunft": "Skyr ist ein gesäuertes Milchprodukt aus entrahmter Milch, das technisch zu den Frischkäsen zählt. Er gehört seit der Besiedlung Islands im 9. und 10. Jahrhundert zur Ernährung und wird in den alten Sagas erwähnt; ähnliche Produkte gab es früher auch in Norwegen. Traditionell aß man ihn mit Milch oder Sahne, oft gemischt mit Haferbrei (hræringur), und im Spätsommer mit frisch gesammelten Blaubeeren.",
+   "urrezept": "Magermilch wird erhitzt, abgekühlt, mit etwas Skyr vom letzten Mal und Lab angesetzt, gesäuert und dann durch ein Tuch abgetropft, bis eine dicke Masse übrig bleibt.",
+   "heute": "Skyr gibt es heute in Supermärkten in ganz Europa und Nordamerika. In Island isst man ihn zum Frühstück, als Nachtisch und in Kuchen (skyrterta).",
+   "echt_tipps": [
+    "Naturskyr ohne Zusatz verwenden und erst selbst süßen",
+    "Mit einem Schuss Milch glatt rühren, dann wird er cremig",
+    "Mit flüssiger Sahne übergießen, nicht mit Schlagsahne",
+    "Ehrlich: Skyr selbst anzusetzen braucht eine Starterkultur aus echtem Skyr – fertig gekauft ist einfacher"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Naturskyr"
+    },
+    {
+     "menge": 50,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Blaubeeren (frisch oder aufgetaut)"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Den Skyr mit der Milch und dem Zucker glatt rühren.",
+    "Auf vier Schalen verteilen.",
+    "Die Blaubeeren darüber geben.",
+    "Mit flüssiger Sahne übergießen und sofort servieren."
+   ],
+   "zeit_min": 5,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Skyr",
+     "url": "https://en.wikipedia.org/wiki/Skyr"
+    },
+    {
+     "titel": "Wikipedia (en): Icelandic cuisine",
+     "url": "https://en.wikipedia.org/wiki/Icelandic_cuisine"
+    }
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Skyr wird inzwischen in Supermärkten in Europa und Nordamerika unter diesem Namen verkauft und ist weithin bekannt."
+  }
+ ]
+}

@@ -7,3 +7,4 @@ Ziel: plan-lernen.md in scratchpad/arbeit/speicher/
 - Apps unter push/ ansehen
 - Kaninchenbau + C2 erfasst -> arbeit/speicher/lernen-notizen/01-kaninchenbau-c2.md
 - Nächster: ticke, erfinder, koran, rom, fanseiten
+- Ticke erfasst -> lernen-notizen/02-ticke.md

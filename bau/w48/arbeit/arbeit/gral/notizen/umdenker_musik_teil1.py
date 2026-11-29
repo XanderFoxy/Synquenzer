@@ -314,8 +314,8 @@ K1.append({
     "produkt": "Celemony Melodyne mit DNA (Direct Note Access)",
     "hersteller": "Celemony (München)",
     "jahr": 2009,
-    "preis_ca_eur": 241,
-    "preis_hinweis": "Melodyne 5 assistant ca. 241 €; essential ca. 99 $, editor (mit DNA) ca. 499 $, studio ca. 849 $",
+    "preis_ca_eur": 499,
+    "preis_hinweis": "DNA gibt es ab Melodyne 5 editor, ca. 499 €; studio ca. 849 €; ohne DNA: assistant ca. 241 €, essential ca. 99 €",
     "warum": "Zeigt eine Audioaufnahme als einzelne Noten-‚Blobs‘ an, die man wie MIDI verschiebt, verlängert oder in der Lautstärke ändert – auch wenn mehrere Töne gleichzeitig klingen.",
     "einzigartig": {
       "was_nur_er_kann": "Einzelne Töne innerhalb eines Akkords einer fertigen Aufnahme verändern (z. B. Dur zu Moll).",

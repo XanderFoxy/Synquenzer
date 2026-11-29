@@ -39,3 +39,5 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - us_peak_hand.json: 19 US-Höchstplätze aus Artikel-Fließtext von Hand -> alle 182 US-Einträge haben jetzt platz
 - Album-Korrekturen in hand.json (Sicherung hand.vorher.json): Fifth of Beethoven (Album statt SNF), Satisfaction (Out of Our Heads US), Ballroom Blitz (Desolation Boulevard US 1975), In the Summertime, Crying in the Chapel, Mull of Kintyre (kein Album; London Town nur Bonus, Wings Greatest = Compilation). Belege: art/alb_nach.json
 - baue_json: neue hand-Felder kaufen_extra, hintergrund_zusatz; original_album.hinweis fließt in Kauf-Hinweis
+- Autor-Satz: "|" -> ", ", B-Seiten-Autoren weg; pruefe.py prüft jetzt auch | { } < >. Stand: 476 Lieder, 0 Fehler
+- NEU (läuft): Ergänzung Disco-/Schlager-Klassiker, die in keiner Liste stehen (~18 Kandidaten). Datei erg_kandidaten.json -> art/erg_de.json, art/erg_en.json; neue Einträge werden HINTEN an lieder_verkn.json angehängt (nr ab 476, hand.json-Schlüssel bleiben gültig), quelle_liste="ergaenzung"; baue_json bekommt eigenen Zweig. Nur aufnehmen, was Wikipedia mit DE-Chartplatz belegt.

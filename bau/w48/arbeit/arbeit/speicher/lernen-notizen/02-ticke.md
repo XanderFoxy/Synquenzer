@@ -1,0 +1,11 @@
+# Notizen Wie ich ticke (push/ticke, 0.3.0)
+- localStorage Präfix ticke.v1. ; Schlüssel: kern {format, einwilligung{an,zeit}, einst{alter,schrift,einstieg}}, ergebnisse {schluessel: Eintrag[<=30]}, m.<modul>
+- Module: m.bigfive (antworten, vorher, lauf, zeiten, gruppe), m.interessen (riasec, rhythmus, ehrlichkeit, vorher, weitere Teile), m.muster (antworten, vorher), m.passt (probe, vorher), m.spiel (lauf), m.textspiegel (texte{id: <=8000 Zeichen}, vorher[5 je Text], sig), m.training (tage, plaene, wechsel, erinnerung, schwerpunkt, zeit), m.weg (start, aus)
+- NUR mit Einwilligung gespeichert (kern.js ladeGespeichert/schreibeDurch); ohne Einwilligung nur MEM (Arbeitsspeicher)
+- CSP index.html: connect-src 'self' -> Cloud-Sync braucht CSP-Änderung (Supabase-Host) + Einwilligungstext ("nichts geht ins Netz") ändern
+- Schreiben: schreibeDurch(k) bei JEDER Änderung, ganzer Schlüssel; Textspiegel 400 ms entprellt pro Tastendruck
+- Datei: export()/import() (Einstellungen), Profil-Karte PNG (passt/modul.js:193, nur Bild, nicht gespeichert)
+- allesLoeschen: localStorage ticke.*, IndexedDB ticke* (keine benutzt), Caches ticke-* (keine Nutzerdaten)
+- SW: V in sw.js = VERSION kern.js, DATEIEN/PRUEF von test/sw-liste.mjs (liegt im Werkstattordner ticke-w, nicht in push)
+- Einhängepunkte: starte() kern.js (ladeGespeichert), schreibeDurch() (eine Stelle für alle Schreibvorgänge!), setzeEinwilligung, import, allesLoeschen
+- Sensibel: Persönlichkeit, Freitexte, Krisen-Wort-Prüfung
