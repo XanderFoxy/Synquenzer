@@ -138,7 +138,7 @@
     play.addEventListener('click', function () {
       if (!A.sp) return;
       if (A.sp.laeuft()) { A.sp.stopp(); A.start = taktAnfang(A, A.sp.position()); knopfStand(A); zeitZeigen(A, A.start, true); }
-      else if (A.sp.spielen(A.start)) knopfStand(A);
+      else if (A.sp.spielen(A.start)) { knopfStand(A); if (A.satz && A.zeile >= 0) sichtbarMachen(A, A.satz.zeilen[A.zeile]); }
     });
     $$('[data-tempo]', ziel).forEach(function (b) {
       b.addEventListener('click', function () {
@@ -221,7 +221,7 @@
   }
   function sichtbarMachen(A, z) {
     var r = A.svg.getBoundingClientRect(), leiste = $('#nt-leiste');
-    var oben = leiste ? leiste.getBoundingClientRect().bottom + 6 : 70;
+    var lr = leiste ? leiste.getBoundingClientRect() : null, oben = lr ? Math.min(lr.bottom, lr.height + 16) + 6 : 70; // Leiste klebt beim Scrollen oben
     var tabs = document.querySelector('.tabs'), unten = tabs ? tabs.getBoundingClientRect().top - 8 : window.innerHeight;
     var f = r.height / (A.satz.hoehe || r.height), a = r.top + z.y * f, b = r.top + (z.y + z.h) * f;
     if (a < oben || b > unten) {

@@ -83,7 +83,9 @@
 .nb-cursor { fill: rgba(230, 190, 108, .34); }
 
 /* Erstdrucke und Arrangements */
-.nt-drucke, .nt-arr { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.detail .nt-drucke, .detail .nt-arr { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.detail .nt-drucke li, .detail .nt-arr li { margin: 0; font-size: inherit; }
+.nt-detail .karte .hinweis-links, .nt-detail .hinweis-links { font-size: 13px; color: var(--text-leise); }
 .nt-druck, .nt-arr-zeile { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 10px 12px; border-radius: 14px; text-decoration: none; color: var(--text); background: rgba(255, 255, 255, .04); border: 1px solid var(--linie); transition: transform .15s; }
 .nt-druck:active, .nt-arr-zeile:active { transform: scale(.985); }
 .nt-druck-text, .nt-arr-text { flex: 1; min-width: 0; display: grid; gap: 2px; }

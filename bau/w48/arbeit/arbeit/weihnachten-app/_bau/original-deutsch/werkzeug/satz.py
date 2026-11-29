@@ -249,9 +249,13 @@ def takte_bilden(ev, taktlaenge, auftakt):
         grenzen.append((g, g + taktlaenge))
         g += taktlaenge
     takte = [[] for _ in grenzen]
+    starts = {a for a, b in grenzen}
+    warn = []
     vorher_tie = False
     for idx, e in enumerate(ev):
         start, ende = pos, pos + e['d']
+        if e.get('strich') and start not in starts:
+            warn.append(f'Taktstrich passt nicht: Ereignis {idx} beginnt bei {start / TPQ:.2f} Vierteln')
         stuecke = []
         s = start
         while s < ende:
@@ -271,7 +275,7 @@ def takte_bilden(ev, taktlaenge, auftakt):
             takte[ti].append(st)
         vorher_tie = e['tie']
         pos = ende
-    return takte, grenzen
+    return takte, grenzen, warn
 
 
 # ───────────────────────── MusicXML ─────────────────────────
@@ -310,7 +314,9 @@ def baue(lied):
     stimmen = []
     for sd in lied['stimmen']:
         ev = ly(sd['noten'], sd.get('rel'), sd.get('sprache', sprache))
-        tk, grenzen = takte_bilden(ev, L, auft)
+        tk, grenzen, warn = takte_bilden(ev, L, auft)
+        if warn:
+            raise ValueError(f"{lied['id']} System {sd['system']} Stimme {sd['stimme']}: " + '; '.join(warn[:3]))
         stimmen.append({'def': sd, 'ev': ev, 'takte': tk, 'grenzen': grenzen})
     anz = max(len(s['takte']) for s in stimmen)
     for s in stimmen:
@@ -456,7 +462,7 @@ def baue(lied):
             for pos_, si, k, p, st in ereig:
                 stp, alt, okt = p
                 aktuell = zst.get((stp, okt), key_alt[stp])
-                if st['tie_aus'] and st['erstes'] and st['pos'] == 0:
+                if st['tie_aus'] and st['pos'] == 0:
                     acc_druck[(si, k, p)] = None  # übergebundener Ton: kein Vorzeichen
                     continue
                 if alt != aktuell:
@@ -504,7 +510,7 @@ def baue(lied):
                     for j, k in enumerate(f):
                         b1 = 'begin' if j == 0 else 'end' if j == len(f) - 1 else 'continue'
                         bl = [b1]
-                        if tk[k]['d'] <= TPQ // 2 - (1 if tk[k]['d'] == 3 else 0) or tk[k]['d'] in (1, 2, 3):
+                        if tk[k]['d'] < TPQ // 2:
                             # zweiter Balken für 16tel
                             pv = j > 0 and tk[f[j - 1]]['d'] in (1, 2, 3)
                             nx = j < len(f) - 1 and tk[f[j + 1]]['d'] in (1, 2, 3)

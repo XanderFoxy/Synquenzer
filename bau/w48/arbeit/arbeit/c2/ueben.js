@@ -253,7 +253,6 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
       <span class="modus-chip">${modus === 'pruefung' ? 'Prüfung' : 'Üben'}</span></header>
     <h2 class="s-titel">${esc(titel)}</h2><div class="s-karte karte"></div><div class="s-fuss"></div></section>`;
   const karte = view.querySelector('.s-karte'), fuss = view.querySelector('.s-fuss');
-  const neuGezeigt = tippSchutz(view.querySelector('.sitzung'));
   const fort = () => { view.querySelector('.balken i').style.width = `${(i / eintraege.length) * 100}%`; view.querySelector('.s-zahl').textContent = `${Math.min(i + 1, eintraege.length)} / ${eintraege.length}`; };
   const buchen = (k, erg) => { const e = eintraege[k]; vermerke(e.uid, e.pool, erg.richtig); buche({ bereich: e.bereich || bereich, thema: e.thema, richtig: erg.richtig }); };
   function zeige() {
@@ -333,12 +332,11 @@ export function autoWeiter(knopf, bereich, ms, los) {
   return { halt };
 }
 // 0.7.1: Schutz gegen Geistertipps. Nach dem Umschalten (Weiter, Uhr, Ergebnis) trifft ein Tipp, der noch vorher begann
-// (Finger lag schon auf Weiter) oder gleich danach kommt (Doppeltipp, < 400 ms), nicht die neue Aufgabe. Tastatur (detail 0) bleibt frei.
-export function tippSchutz(bereich, ms = 400) {
-  let seit = 0, druck = 0;
-  bereich.addEventListener('pointerdown', () => { druck = performance.now(); }, true);
-  bereich.addEventListener('click', (e) => { if (!seit || e.detail === 0) return; if (druck < seit || performance.now() - seit < ms) { e.preventDefault(); e.stopPropagation(); } }, true);
-  return () => { seit = performance.now(); };
-}
+// (Finger lag schon auf Weiter) oder gleich danach kommt (Doppeltipp, < 400 ms), nichts Neues – weder die neue Aufgabe noch die
+// Leiste unten. Ein Wächter für die ganze Seite (einmal angemeldet). Tastatur und Programm-Klicks (detail 0) bleiben frei.
+let geschuetztSeit = 0, druckZeit = 0;
+addEventListener('pointerdown', () => { druckZeit = performance.now(); }, true);
+addEventListener('click', (e) => { if (!geschuetztSeit || e.detail === 0) return; const t = performance.now(); if (druckZeit < geschuetztSeit || t - geschuetztSeit < 400) { e.preventDefault(); e.stopPropagation(); } }, true);
+export function neuGezeigt() { geschuetztSeit = performance.now(); }
 // Kandidaten aus einer Grammatik-Datei
 export const kandidatenAus = (d, bereich = 'grammatik') => (d.uebungen || []).map((u) => ({ u, uid: `${bereich}/${d.id}/${u.id}`, pool: `${bereich}/${d.id}`, bereich, thema: `${bereich}/${d.id}`, typ: mischTyp(u) }));

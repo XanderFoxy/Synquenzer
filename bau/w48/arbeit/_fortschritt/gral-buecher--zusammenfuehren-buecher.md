@@ -17,3 +17,5 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - Haffner bleibt sachbuch gral. geist/geschichte-deutschland GT := Hagen Schulze "Kleine deutsche Geschichte".
 - Sacks bleibt natur-technik gral. geist/psychologie GT := Gigerenzer "Bauchentscheidungen" (oder Cialdini, falls nicht belegbar).
 - WebSearch-Budget ist AUFGEBRAUCHT (Test 1. Aufruf). Nur direkte Abrufe (Wikipedia-Artikel per curl/WebFetch) möglich.
+## Schritt 3 (laufend): Stichproben per Wikipedia-API (Skript notizen/zusammen/wikiholen.py, Rohtexte in notizen/zusammen/wiki/)
+- gemeinfrei-Liste: notizen/zusammen/gemeinfrei.txt

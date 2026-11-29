@@ -688,7 +688,7 @@
     play.addEventListener('click', function () {
       if (!A.sp) return;
       if (A.sp.laeuft()) { A.sp.stopp(); A.start = taktAnfang(A, A.sp.position()); knopfStand(A); zeitZeigen(A, A.start, true); }
-      else if (A.sp.spielen(A.start)) knopfStand(A);
+      else if (A.sp.spielen(A.start)) { knopfStand(A); if (A.satz && A.zeile >= 0) sichtbarMachen(A, A.satz.zeilen[A.zeile]); }
     });
     $$('[data-tempo]', ziel).forEach(function (b) {
       b.addEventListener('click', function () {
@@ -771,9 +771,9 @@
   }
   function sichtbarMachen(A, z) {
     var r = A.svg.getBoundingClientRect(), leiste = $('#nt-leiste');
-    var oben = leiste ? leiste.getBoundingClientRect().bottom + 6 : 70;
+    var lr = leiste ? leiste.getBoundingClientRect() : null, oben = lr ? Math.min(lr.bottom, lr.height + 16) + 6 : 70; // Leiste klebt beim Scrollen oben
     var tabs = document.querySelector('.tabs'), unten = tabs ? tabs.getBoundingClientRect().top - 8 : window.innerHeight;
-    var a = r.top + z.y, b = r.top + z.y + z.h;
+    var f = r.height / (A.satz.hoehe || r.height), a = r.top + z.y * f, b = r.top + (z.y + z.h) * f;
     if (a < oben || b > unten) {
       var ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
       window.scrollBy({ top: a - oben, behavior: ruhig ? 'auto' : 'smooth' });
@@ -781,7 +781,8 @@
   }
   function antippen(A, e) {
     if (!A.satz || !A.sp) return;
-    var r = A.svg.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, zi = -1;
+    var r = A.svg.getBoundingClientRect(), f = (A.svg.viewBox && A.svg.viewBox.baseVal && A.svg.viewBox.baseVal.width || r.width) / r.width;
+    var x = (e.clientX - r.left) * f, y = (e.clientY - r.top) * f, zi = -1;
     A.satz.zeilen.forEach(function (z, i) { if (y >= z.y - 6 && y <= z.y + z.h + 6) zi = i; });
     if (zi < 0) return;
     var tk = A.satz.takte.filter(function (t) { return t.zeile === zi; });
