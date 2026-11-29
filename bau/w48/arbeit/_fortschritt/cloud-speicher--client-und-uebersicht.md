@@ -28,3 +28,6 @@
 - NÄCHSTER Schritt: Fotos ansehen, dann EINBAU.md + PFLEGE.md-Absatz.
 - Test erweitert: quer ohne Code, Verschlüsselung (verschluesseln:true) -> 63 OK / 0 FEHL. Einheiten in der Übersicht dezimal (800 MB wie Server).
 - NÄCHSTER Schritt: EINBAU.md schreiben (arbeit/speicher/EINBAU.md), PFLEGE.md-Absatz in uebersicht-neu.
+- ERLEDIGT Baustein 4: arbeit/speicher/EINBAU.md (Schritte A1–A8, Tabelle je App, Reihenfolge a/b/c, Grenzen). uebersicht-neu/PFLEGE.md um Abschnitt „Speicher-Code“ ergänzt.
+- Letzte Runde: test.cjs 63 OK / 0 FEHL (Testcode gelöscht), alter Übersicht-Test arbeit/uebersicht/_test/test.mjs gegen uebersicht-neu: 186 ok / 0 FEHLER, Dunkelmodus-Blick (test/dunkel.cjs) ohne Skriptfehler.
+- FERTIG. Nichts veröffentlicht, kein git. Bericht an Hauptsitzung geschickt.
