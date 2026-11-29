@@ -167,3 +167,21 @@
   https://www.neff-home.com/de/neff-entdecken/produkt-design-highlights/funktionen-von-a-z/easy-clean-hydrolyse-backofen-reinigen
   https://www.oekotest.de/essen-trinken/Backofen-reinigen-Hausmittel-sind-oft-wirkungsvoller-als-Chemie_600944_1.html
   https://www.kaercher.com/ch/home-garden/know-how/backofen-reinigen.html
+## Magnet Nadeln
+- Helmholtz-Lehrmaterial: verstreute Näh-/Stecknadeln mit Hufeisenmagnet leicht einsammeln; manche Dekonadeln aus Alu nicht magnetisch; Taschenlampe flach über Teppich; Strumpf über Staubsaugerdüse; Beutel-Trick = eigene Ergänzung
+  https://helmholtz-berlin.de/media/media/projekte/schuelerlabor/lehrmaterial-magnetismus/info-und-experiment-magnetisierung.pdf
+  https://sewingtrip.com/?p=13362
+  https://www.supermagnete.es/eng/Magnet-applications/Pin-collector
+## Dusche Abzieher
+- Öko-Test: direkt nach Duschen abziehen + trockenwischen, Tür offen, lüften; immowelt: Tropfen verdunsten -> Kalk; Kunststoff hält Kalk hartnäckiger; Säure greift Gummidichtungen an
+  https://www.oekotest.de/bauen-wohnen/Duschkabine-reinigen-So-bekaempfen-Sie-Ablagerungen-mit-Hausmitteln_11913_1.html
+  https://www.immowelt.de/ratgeber/news/kalkfrei-ohne-chemie-diese-tipps-sorgen-endlich-fuer-eine-strahlend-saubere-duschwand
+## Edelstahl
+- Regenbogen = Anlauffarben (Oxidation durch Hitze) + Kalk/Mineralien; Essig oder Zitronensäure (1–2 EL in Wasser im Topf) -> ausspülen, trocknen; vorbeugen: leeren Topf nie auf heiße Platte
+  https://utopia.de/ratgeber/regenbogenfarbe-im-topf-ist-das-bedenklich_907756/
+  https://utopia.de/ratgeber/flecken-und-punkte-am-topfboden-so-wirst-du-sie-los
+  https://www.t-online.de/heim-garten/wohnen/id_73418548/edelstahl-reinigen-mit-zitronensaeure-zu-glaenzendem-ergebnis.html
+## Preise (Stand Nov 2026, Händlerseiten lt. Suche)
+- dm: Zitronensäure Pulver 350 g 3,65 € (~1,04 €/100 g; 1 EL ~15 g Schätzung -> 2 EL ~0,30 €); Rossmann Essigessenz 25 % 400 g ~1,49 €
+  https://www.rossmann.de/de/haushalt-heitmann-pure-reine-citronensaeure/p/4062196347037
+  https://www.rossmann.de/de/lebensmittel-surig-essigessenz/p/4003387005008

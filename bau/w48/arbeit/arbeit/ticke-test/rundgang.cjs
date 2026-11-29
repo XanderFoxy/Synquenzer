@@ -8,7 +8,7 @@ const FORM = process.argv[3] || 'hoch';
 const MAX = +(process.argv[4] || 60);
 const VP = { hoch: { width: 428, height: 926 }, quer: { width: 926, height: 428 }, falt: { width: 760, height: 1000 } }[FORM];
 const SEL = 'button:not([disabled]), [role="button"], summary, input[type=checkbox], input[type=radio], select';
-const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[hidden]'); };
+const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[hidden]') && (!e.checkVisibility || e.checkVisibility()); };
 
 (async () => {
   const b = await chromium.launch();
@@ -21,6 +21,7 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
 
   // (1) Links
   const offen = ['start'], gesehen = new Set(['start']), tot = [], seiten = [];
+  if (process.env.SEITEN) { offen.length = 0; seiten.push(...process.env.SEITEN.split(',')); }
   while (offen.length && seiten.length < MAX) {
     const r = offen.shift();
     await lade(p, r);
@@ -36,7 +37,7 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
   // (2) Knöpfe – 6 Seiten parallel
   const knoepfe = [];
   const warteschlange = [...seiten];
-  const arbeiter = async (p) => { while (warteschlange.length) { const r = warteschlange.shift(); await seiteKnoepfe(p, r); fs.writeFileSync(__dirname + `/rundgang-${FORM}.json`, JSON.stringify({ seiten, tot, knoepfe }, null, 1)); } };
+  const arbeiter = async (p) => { while (warteschlange.length) { const r = warteschlange.shift(); await seiteKnoepfe(p, r); fs.writeFileSync(__dirname + `/rundgang-${FORM}${process.env.SEITEN ? '-2' : ''}.json`, JSON.stringify({ seiten, tot, knoepfe }, null, 1)); } };
   const seiteKnoepfe = async (p, r) => {
     await lade(p, r);
     const n = await p.evaluate(({ SEL, s }) => { const f = new Function('return ' + s)(); return [...document.querySelectorAll(SEL)].filter(f).length; }, { SEL, s: sichtbar.toString() });
@@ -72,7 +73,7 @@ const sichtbar = (e) => { const r = e.getBoundingClientRect(); return r.width > 
   await Promise.all([p, ...(await Promise.all([1, 2, 3, 4, 5].map(() => neueSeite())))].map(arbeiter));
   const nichts = knoepfe.filter((k) => /NICHTS|NICHT TIPPBAR/.test(k.art));
   const klein = knoepfe.filter((k) => (k.w < 44 || k.h < 44) && k.tag !== 'SUMMARY');
-  fs.writeFileSync(__dirname + `/rundgang-${FORM}.json`, JSON.stringify({ seiten, tot, knoepfe }, null, 1));
+  fs.writeFileSync(__dirname + `/rundgang-${FORM}${process.env.SEITEN ? '-2' : ''}.json`, JSON.stringify({ seiten, tot, knoepfe }, null, 1));
   console.log(JSON.stringify({ form: FORM, seiten: seiten.length, tot, knoepfe: knoepfe.length, nichts, klein: klein.map((k) => `${k.seite}: ${k.text} ${k.w}×${k.h}`), fehler: fehler.slice(0, 20) }, null, 1));
   await b.close();
 })();

@@ -169,3 +169,38 @@
    ok: Rückweg-Leiste nennt 2:62
    ok: Sprung 2: 2:111 → 2:62 landet oben (6px), Leiste „Zurück zu 2:111“
    ok: Rückweg-Leiste nennt 2:111
+   ok: Sprung 3: 2:62 → 2:111-113 landet oben (6px), Leiste „Zurück zu 2:62“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Zurück → 2:62 (6px), Leiste danach „Zurück zu 2:111“
+   ok: Zurück → 2:111 (6px), Leiste danach „Zurück zu 2:62“
+   ok: Zurück → 2:62 (6px), Leiste danach „“
+   ok: am Anfang des Wegs: Rückweg-Leiste verschwindet
+   ok: Browser-Zurück → 2:111
+   ok: keine Krümel bei 2 Stationen (erwartet ab 2 früheren)
+   ok: Netz-Ziele: 12/12 Chips führen an die richtige Stelle
+
+== E Netz 926×428 arabisch
+   ok: Sprung 1: 2:62 → 2:111-113 landet oben (6px), Leiste „رجوع إلى ٢:٦٢“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Sprung 2: 2:111 → 2:62 landet oben (6px), Leiste „رجوع إلى ٢:١١١“
+   ok: Rückweg-Leiste nennt 2:111
+   ok: Sprung 3: 2:62 → 2:111-113 landet oben (6px), Leiste „رجوع إلى ٢:٦٢“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Zurück → 2:62 (6px), Leiste danach „رجوع إلى ٢:١١١“
+   ok: Zurück → 2:111 (6px), Leiste danach „رجوع إلى ٢:٦٢“
+   ok: Zurück → 2:62 (6px), Leiste danach „“
+   ok: am Anfang des Wegs: Rückweg-Leiste verschwindet
+   ok: Browser-Zurück → 2:111
+   ok: keine Krümel bei 2 Stationen (erwartet ab 2 früheren)
+
+== F Leistung
+   Start lädt: daten/index.json 48.3K, stil.css 63.0K, app.js 130.4K
+   ok: Startseite mit Surenliste bei ≈Fast-3G nach 1873 ms (ohne gzip vom Testserver, 242 KB)
+   ok: Start lädt keine Suren, kein Netz, keinen Suchindex, nichts Arabisches
+   ok: Sure 2 bis 2:255 sichtbar nach 1132 ms (lokal)
+   ok: offline: Startseite kommt aus dem Service Worker
+   ok: offline: schon geöffnete Sure 2 lesbar
+   ok: offline: ungeöffnete Sure 77 sagt ehrlich Bescheid („Keine Verbindung. Dieser Teil wurde noch nicht geöffnet und ist darum nicht offline gespei“)
+   ok: keine Konsolenfehler: Failed to load resource: the server responded with a status of 503 ()
+
+15 Befund(e)

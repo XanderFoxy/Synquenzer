@@ -18,3 +18,9 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
   * A7: Zitat "Punkt für Punkt und in derselben Reihenfolge" stammt von Gary Rendsburg (2007, in Azize/Weeks: Gilgameš and the World of Assyria, Leuven), nicht Andrew George -> umschreiben + Quelle ergänzen
   * A10: 3:93 sinnentstellt -> "alle Speisen erlaubt außer was Israel (Jakob) sich selbst verbot, bevor die Tora kam"
   * geprüft OK (Wikipedia raw): Kesh C14 2550–2520, Nisaba, 800 Jahre; Zame 70 Hymnen, 7 Abschriften; Nin-me-šara 154 Zeilen, ~100 Abschriften, Black zweifelt; K1 1323 / 1184 Vorlage; 1/4 der zitierten Stellen; Rigveda Nepal 1040, UNESCO 2007
+- aelteste_schriften A11–A19 + Thesen gelesen. Weitere Korrekturen:
+  * A13: "rund 80 Fragmente" -> "27 Rollen (viele Fragmente)" (Wikipedia Gandharan texts); 184–46 v. Chr. Kiel 2007 OK
+  * religionen_vergleich A16: at-Tabari nicht nur "Umdeutung": nach Adang echte Tora verloren, von Esra wiederhergestellt -> harmonisieren mit aelteste A16
+  * Doppelungen neu<->neu: aelteste A1~rv A1; aelteste A16 (Tahrif) ~ rv A15–A17; aelteste A18 ~ rv A12/A18; rv A2/A3 ~ aelteste A2/A4–A7 + vorgeschichte -> kürzen mit Verweisen
+  * OK geprüft: P52 "nearer to 200" (Rylands), Pali Nepal 8./9. Jh., Burma 5./6. Jh., Tabari/Ezra (Adang), Ibn Hazm Esra, al-Qasim ar-Rassi
+- wissen_der_antike A1–A7 gelesen: alles stimmig (MUL.APIN 686, Tagebücher 652, Pesachim 94b, Chagiga 12b, Almagest, Decharneux 2023, Tabatabaʾi/Mirsadri 2016)

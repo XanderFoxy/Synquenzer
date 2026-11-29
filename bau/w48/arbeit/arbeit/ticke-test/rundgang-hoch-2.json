@@ -1,0 +1,615 @@
+{
+ "seiten": [
+  "fragen",
+  "fragen/bigfive",
+  "fragen/interessen",
+  "los",
+  "profil",
+  "passt",
+  "training/plaene",
+  "training/wachsen",
+  "training/uebung/f-pause",
+  "training/uebung/z-woop",
+  "spiel/runde",
+  "spiel/so",
+  "spiel/ergebnis",
+  "text",
+  "bausteine",
+  "antworten"
+ ],
+ "tot": [],
+ "knoepfe": [
+  {
+   "seite": "passt",
+   "text": "mit Leuten losziehen",
+   "w": 192,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "fragen/bigfive",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #fragen"
+  },
+  {
+   "seite": "los",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "fragen/interessen",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #fragen"
+  },
+  {
+   "seite": "fragen",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/plaene",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #training"
+  },
+  {
+   "seite": "passt",
+   "text": "allein zur Ruhe kommen",
+   "w": 216,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "fragen/interessen",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "fragen/bigfive",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "los",
+   "text": "Los geht’s: Persönlichkeit (Big Five)",
+   "w": 394,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Adresse #fragen/bigfive/start"
+  },
+  {
+   "seite": "training/plaene",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/wachsen",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #training"
+  },
+  {
+   "seite": "passt",
+   "text": "vorher genau planen",
+   "w": 192,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "los",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/plaene",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/wachsen",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/uebung/z-woop",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #training"
+  },
+  {
+   "seite": "training/uebung/f-pause",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #training"
+  },
+  {
+   "seite": "passt",
+   "text": "vor Ort entscheiden",
+   "w": 185,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/uebung/f-pause",
+   "text": "Timer starten (3 Min.)",
+   "w": 355,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/wachsen",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/uebung/z-woop",
+   "text": "Als Plan speichern",
+   "w": 394,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "spiel/runde",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #spiel"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #spiel"
+  },
+  {
+   "seite": "passt",
+   "text": "etwas, das ich noch nie gegessen habe",
+   "w": 335,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/uebung/f-pause",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/wachsen",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "spiel/runde",
+   "text": "Nicht gemerkt: Neuladen oder Schließen startet wie",
+   "w": 145,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/uebung/z-woop",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "passt",
+   "text": "mein bewährtes Lieblingsgericht",
+   "w": 282,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/uebung/f-pause",
+   "text": "Idee – Herkunft und Quelle zeigen",
+   "w": 49,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "spiel/runde",
+   "text": "Ich weiß, wie ich Dinge geregelt bekomme.",
+   "w": 191,
+   "h": 558,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "spiel/ergebnis",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #spiel"
+  },
+  {
+   "seite": "training/uebung/z-woop",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "passt",
+   "text": "ich lasse es meist gut sein",
+   "w": 234,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/uebung/f-pause",
+   "text": "Gemacht",
+   "w": 355,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/uebung/z-woop",
+   "text": "Gemacht",
+   "w": 355,
+   "h": 61,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "spiel/runde",
+   "text": "Ich weiß, wie ich Dinge geregelt bekomme.",
+   "w": 191,
+   "h": 558,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "passt",
+   "text": "ich sage sofort etwas",
+   "w": 198,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "text",
+   "text": "Was der Spiegel kann – und was nicht",
+   "w": 355,
+   "h": 47,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "training/uebung/f-pause",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "training/uebung/z-woop",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "passt",
+   "text": "ich denke mir wenig dabei",
+   "w": 234,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "text",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "bausteine",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "antworten",
+   "text": "Zurück",
+   "w": 47,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Adresse #start"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "passt",
+   "text": "es beschäftigt mich, bis ich mehr weiß",
+   "w": 327,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "antworten",
+   "text": "Nur offene",
+   "w": 115,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "spiel/so",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "passt",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "bausteine",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "antworten",
+   "text": "Persönlichkeit (Big Five)0 beantwortet · 30 noch o",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "passt",
+   "text": "Auf diesem Gerät merken",
+   "w": 259,
+   "h": 47,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "bausteine",
+   "text": "Idee – Herkunft und Quelle zeigen",
+   "w": 49,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "antworten",
+   "text": "Interessen, Rhythmus, Ehrlichkeit0 beantwortet · 4",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "belegt – Herkunft und Quelle zeigen",
+   "w": 62,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "antworten",
+   "text": "Muster und Verästelungen0 beantwortet · 24 noch of",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "abgeleitet – Herkunft und Quelle zeigen",
+   "w": 86,
+   "h": 30,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  },
+  {
+   "seite": "antworten",
+   "text": "Text-Spiegel0 beantwortet · 7 noch offen",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "stimmt gar nicht",
+   "w": 355,
+   "h": 58,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Profil und Was passt zu mir0 beantwortet · 6 noch ",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "stimmt eher nicht",
+   "w": 355,
+   "h": 58,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Training0 beantwortet · 2 noch offen",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "teils, teils",
+   "w": 355,
+   "h": 58,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "antworten",
+   "text": "Entweder – oder0 beantwortet · 55 noch offen",
+   "w": 392,
+   "h": 61,
+   "tag": "SUMMARY",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "stimmt eher",
+   "w": 355,
+   "h": 58,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "stimmt genau",
+   "w": 355,
+   "h": 58,
+   "tag": "BUTTON",
+   "art": "Anzeige"
+  },
+  {
+   "seite": "bausteine",
+   "text": "Blatt öffnen",
+   "w": 134,
+   "h": 51,
+   "tag": "BUTTON",
+   "art": "Dialog"
+  }
+ ]
+}
