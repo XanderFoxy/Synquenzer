@@ -30,3 +30,4 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 - z1.json fertig (10: He-Man, She-Ra, Saber Rider, Captain Future, Es war einmal, Gummibären, DuckTales, Schlümpfe, ThunderCats, Chip&Chap). Summe 46.
 - Weiter: z2 (BraveStarr, Transformers, Real Ghostbusters, Turtles, Inspector Gadget, Fraggles, Kwak, Nils, Garfield) – Suchen; dann de.json.
 - z2.json fertig (9). Summe 55. Weiter: de.json (14 deutsche Serien; Wiki-Texte liegen schon in wiki/), danach bau.py.
+- de.json fertig (13; Das Boot gestrichen). Summe 68. Weiter: bau.py schreiben (Teile -> achtziger.json, Prüfungen: Pflichtfelder, doppelte ids, URLs, Markennamen-Hinweis), dann Bericht.
