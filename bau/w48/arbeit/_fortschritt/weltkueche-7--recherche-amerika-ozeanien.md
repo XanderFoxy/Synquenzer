@@ -10,7 +10,8 @@ zutaten als "menge|einheit|zutat", quellen als "titel|url", beruehmte_versionen 
 ## Länder fertig (Bausteine)
 - US (7 neu), MX (6), BR (5), PE (5), AR (4), CA (4) – Fakten per en-Wiki geprüft
 - AG BS BB BZ CR DM DO SV GD GT HT fertig (Karibik Teil 1)
-- Offen Karibik: HN JM CU NI(Ref Gallo pinto nica, neu) PA KN(Goat water) LC(Bouyon) VC(Tri-tri cakes, Quelle Reiseseiten) TT(Bake and shark, Roti)
+- Karibik/Mittelamerika/Nordamerika KOMPLETT (23 Länder)
+- Offen Südamerika: CO CL VE EC BO PY UY GY SR; dann Ozeanien
 - Pazifik-Plan: FJ Lovo+Curry, KI te ika, MH Brotfrucht, FM Fisch in Kokosmilch, NR Bananen-Kokos-Kuchen + KORREKTUR Kokosfisch=roh (en-wiki Nauruan cuisine/'Ota 'ika), PW Tama, PG Aigir+Saksak, SB Tapioka-Pudding, WS Sapasui+Koko alaisa, TO ʻOta ʻika (Ref, en-wiki 'national dish of Tonga') + Korrektur FJ/TO-Texte, TV Puleleti, VU Simboro, AU Lamm+Anzac+Damper, NZ Bacon-Egg-Pie+Hokey Pokey+Colonial Goose
 - ifad.org nicht erreichbar (Netz)
 - Hinweis: es./pt.wikipedia per Proxy gesperrt (403), en/de gehen; holen.py mit Pausen (429)

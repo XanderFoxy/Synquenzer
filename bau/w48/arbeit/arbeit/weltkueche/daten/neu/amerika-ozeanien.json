@@ -1924,6 +1924,501 @@
    "weltberuehmt_vorhandene": []
   },
   {
+   "land": "Honduras",
+   "iso2": "HN",
+   "referenz": {
+    "name_des_gerichts": "Baleada (gefaltete Weizentortilla mit Bohnen)",
+    "schon_vorhanden": true,
+    "warum": "Die englische Wikipedia nennt die Baleada als Nationalgericht von Honduras; sie ist das verbreitetste Alltagsgericht des Landes. Ehrlich zum Streit: Die Darstellung der honduranischen Küche nennt auch die Carneada (Grillfest, im Restaurant als „plato típico“) als eines der Nationalgerichte (jetzt ergänzt); im Ausland bekannt ist vor allem die Sopa de caracol (vorhanden).",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Honduran cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Honduran_cuisine"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Plato típico (Carne asada mit Bohnen, Kochbanane und Chismol)",
+     "original": "Plato típico hondureño (carneada)",
+     "kurz": "Gegrilltes, mariniertes Rindfleisch mit Bohnenmus, gebratener Kochbanane, Frischkäse, Sahne, Avocado und frischem Tomaten-Zwiebel-Chismol – der große Teller, den Honduras zum Grillfest und im Restaurant isst.",
+     "herkunft": "Die englische Wikipedia beschreibt die Carneada als eines der Nationalgerichte von Honduras: Sie ist zugleich ein Gericht und ein geselliges Fest mit Musik und Getränken rund um gegrilltes Fleisch, ähnlich der mexikanischen Carne asada. In Restaurants wird derselbe Teller als „plato típico“ serviert, mit gebratenen Bohnen, gebratenen grünen Bananen (tajadas), Käse, Sahne und Chismol, dem honduranischen Tomatensalat. Rinderzucht prägt Honduras seit der Kolonialzeit, vor allem in Olancho.",
+     "urrezept": "Dünne Rindfleischscheiben werden mit Zitrus, Knoblauch und Gewürzen mariniert und über Holzkohle gegrillt; dazu Bohnen, Kochbanane, Tortillas und Chismol aus Tomate, Zwiebel, Paprika, Koriander und Essig oder Limette.",
+     "heute": "Am Wochenende im Garten, in Restaurants als Platte; oft mit Chorizo, Anafre (Bohnen-Käse-Dip im Tontopf) und Maistortillas.",
+     "echt_tipps": [
+      "Fleisch dünn schneiden und mindestens 2 Stunden in Bitterorange oder Limette mit Knoblauch und Senf marinieren",
+      "Sehr heiß und kurz grillen",
+      "Chismol erst kurz vor dem Essen anmachen",
+      "Grüne Kochbanane in dünnen Scheiben (tajadas) frittieren"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Rinderhüfte oder -flanke, in dünnen Scheiben"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Orangen (Saft)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Limetten (Saft)"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Senf"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Worcestersauce"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kreuzkümmel"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "gekochte rote Bohnen"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "grüne Kochbananen"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Koriander"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Frischkäse oder Feta"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "saure Sahne"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Avocado"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Maistortillas"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Orangen- und Limettensaft, zerdrückten Knoblauch, Senf, Worcestersauce, Kreuzkümmel und 1 TL Salz verrühren und das Fleisch darin mindestens 2 Stunden marinieren.",
+      "Bohnen mit etwas Kochwasser pürieren und im Öl zu einem dicken Mus braten.",
+      "Kochbananen schälen, in dünne Scheiben schneiden und in Öl knusprig frittieren; salzen.",
+      "Für das Chismol Tomaten, Zwiebel und Paprika fein würfeln, mit Koriander, Limettensaft und Salz mischen.",
+      "Fleisch auf dem sehr heißen Grill oder in der Grillpfanne pro Seite 2 Minuten grillen.",
+      "Fleisch mit Bohnen, Kochbanane, Käse, Sahne, Avocado, Chismol und warmen Tortillas auf großen Tellern anrichten."
+     ],
+     "zeit_min": 160,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Honduran cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Honduran_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Mittelamerikas kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Jamaika",
+   "iso2": "JM",
+   "referenz": {
+    "name_des_gerichts": "Ackee mit Salzfisch",
+    "schon_vorhanden": true,
+    "warum": "Ackee and Saltfish wird in der englischen Wikipedia und allgemein als Nationalgericht Jamaikas bezeichnet; die Akee ist zudem die Nationalfrucht. Ehrlich zum Streit: Im Ausland ist Jerk Chicken (vorhanden) bekannter.",
+    "quelle": [
+     {
+      "titel": "Ackee and saltfish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Ackee_and_saltfish"
+     },
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Curry Goat (Ziegencurry)",
+     "original": "Curry goat",
+     "kurz": "Ziegenfleisch mit Knochen, lange in einer jamaikanischen Currymischung mit Piment, Thymian und Scotch-Bonnet-Chili geschmort – mit Reis und Erbsen das Festessen bei Hochzeiten, Geburtstagen und Partys.",
+     "herkunft": "Curry kam mit indischen Vertragsarbeitern nach Jamaika, die ab 1845 nach dem Ende der Sklaverei auf die Plantagen geholt wurden. Aus ihrer Küche und den Gewürzen der Insel – Piment (allspice), Thymian, Scotch-Bonnet-Chili – entstand die jamaikanische Currymischung mit viel Kurkuma. Curry Goat ist heute ein Gericht für große Anlässe und wird in großen Töpfen gekocht; Ziegenfleisch ist in Jamaika verbreitet, in der Diaspora wird oft Lamm genommen.",
+     "urrezept": "Ziegenfleisch in Stücken mit Knochen wird mit Currypulver, Zwiebel, Knoblauch, Thymian, Piment und Chili mariniert, scharf angebraten und mit Wasser zugedeckt weich geschmort; Kartoffeln binden die Soße.",
+     "heute": "Mit Rice and Peas (Reis mit Kidneybohnen und Kokosmilch), weißem Reis oder Roti; in vielen Imbissen auch in Großbritannien und Kanada.",
+     "echt_tipps": [
+      "Jamaikanisches Currypulver mit viel Kurkuma und Piment nehmen",
+      "Das Curry erst im heißen Öl kurz rösten („burn the curry“), dann das Fleisch zugeben",
+      "Fleisch über Nacht marinieren",
+      "Scotch Bonnet ganz mitschmoren und vor dem Servieren herausnehmen, wenn es mild bleiben soll"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "Ziegen- oder Lammfleisch mit Knochen, in Stücken"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "jamaikanisches Currypulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, gehackt"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Stück Ingwer (3 cm), gerieben"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "gemahlener Piment"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Frühlingszwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 800,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Kartoffeln, gewürfelt"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Fleisch mit 2 EL Curry, Zwiebel, Knoblauch, Ingwer, Thymian, Piment, Frühlingszwiebeln und Salz mischen und über Nacht marinieren.",
+      "Öl in einem schweren Topf erhitzen, restliches Currypulver darin 30 Sekunden rösten.",
+      "Fleisch (ohne Kräuter) zugeben und kräftig anbraten.",
+      "Kräuter, ganze Chili und Wasser zugeben, zugedeckt bei kleiner Hitze 1,5–2 Stunden schmoren, bis das Fleisch zart ist.",
+      "Kartoffeln zugeben und 20 Minuten offen weiterköcheln, bis die Soße dick ist.",
+      "Abschmecken und mit Reis servieren."
+     ],
+     "zeit_min": 180,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Curry goat – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Curry_goat"
+      },
+      {
+       "titel": "Jamaican cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Jamaican_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Großbritannien und Kanada verbreitet, sonst vor allem in karibischen Lokalen."
+    },
+    {
+     "name": "Jamaican Patty (würzige Teigtasche mit Rindfleisch)",
+     "original": "Jamaican patty",
+     "kurz": "Eine halbmondförmige, goldgelbe Teigtasche mit Curry-Kurkuma-Teig und scharf gewürzter Hackfleischfüllung – Jamaikas schnelles Mittagessen, oft im Kokosbrot (coco bread).",
+     "herkunft": "Die Patty verbindet die britische Pastete (pasty) mit Gewürzen der jamaikanischen Küche: Kurkuma oder Curry färbt den Teig gelb, Scotch-Bonnet-Chili, Thymian und Piment würzen die Füllung. Sie entstand in der Kolonialzeit; wann genau, ist nicht belegt. Heute wird sie in Jamaika an jeder Ecke verkauft und ist mit der Auswanderung in Großbritannien und vor allem in Kanada und New York verbreitet.",
+     "urrezept": "Ein mürber Teig mit Kurkuma oder Currypulver wird ausgerollt, mit gewürztem Rinderhack gefüllt, zu Halbmonden gefaltet, mit der Gabel verschlossen und gebacken.",
+     "heute": "Neben Rind gibt es Huhn, Gemüse, Callaloo und Käse; als „patty and coco bread“ zwischen einem weichen Kokosbrötchen.",
+     "echt_tipps": [
+      "Teig mit kaltem Fett und etwas Kurkuma, nur kurz kneten",
+      "Füllung mit Semmelbröseln binden, damit sie saftig bleibt, aber nicht ausläuft",
+      "Scotch Bonnet nach Geschmack – traditionell sind Patties scharf",
+      "Ränder mit einer Gabel fest andrücken"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kurkuma"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Currypulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 200,
+       "einheit": "g",
+       "zutat": "kalte Butter oder Pflanzenfett"
+      },
+      {
+       "menge": 120,
+       "einheit": "ml",
+       "zutat": "Eiswasser"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Rinderhackfleisch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "gemahlener Piment"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Paprikapulver"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "Semmelbrösel"
+      },
+      {
+       "menge": 200,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Ei zum Bestreichen"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Mehl, Kurkuma, Curry und Salz mischen, Fett einreiben und mit Eiswasser zu einem Teig kneten. 30 Minuten kühlen.",
+      "Zwiebel, Knoblauch und Chili anschwitzen, Hack krümelig braten, Gewürze und Thymianblätter zugeben.",
+      "Wasser zugeben, 10 Minuten köcheln, Semmelbrösel einrühren, abschmecken und abkühlen lassen.",
+      "Ofen auf 200 °C vorheizen. Teig 3 mm dünn ausrollen und Kreise von 15 cm ausschneiden.",
+      "Je 2–3 EL Füllung auf eine Hälfte geben, zuklappen, Ränder mit der Gabel andrücken und mit Ei bestreichen.",
+      "25 Minuten goldgelb backen."
+     ],
+     "zeit_min": 90,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Jamaican patty – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Jamaican_patty"
+      },
+      {
+       "titel": "Jamaican cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Jamaican_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "In Kanada, Großbritannien und den USA verbreitet, auf anderen Kontinenten kaum."
+    },
+    {
+     "name": "Rice and Peas (Reis mit Kidneybohnen und Kokosmilch)",
+     "original": "Rice and peas",
+     "kurz": "Reis, mit roten Kidneybohnen, Kokosmilch, Thymian, Frühlingszwiebel und Piment gegart – in Jamaika heißen die Bohnen „peas“, und ohne diese Beilage ist kein Sonntagsessen komplett.",
+     "herkunft": "Reis mit Bohnen ist in der ganzen Karibik verbreitet und geht auf westafrikanische Reis-Bohnen-Gerichte zurück. In Jamaika werden dafür meist rote Kidneybohnen genommen, die man dort „peas“ nennt, und der Reis wird in Kokosmilch gekocht. Typisch ist, eine ganze Scotch-Bonnet-Chili mitzukochen, ohne dass sie aufplatzt, damit der Reis duftet, aber mild bleibt.",
+     "urrezept": "Getrocknete Kidneybohnen werden weich gekocht; im Bohnenwasser mit Kokosmilch, Thymian, Frühlingszwiebel, Knoblauch und Piment wird dann der Reis gegart.",
+     "heute": "Zu Curry Goat, Jerk Chicken, Schmorhähnchen (brown stew chicken) und Oxtail; traditionell vor allem sonntags.",
+     "echt_tipps": [
+      "Bohnen aus der Dose mit ihrem Sud gehen schnell, getrocknete schmecken besser",
+      "Chili ganz lassen und nicht anstechen",
+      "Ein paar ganze Pimentkörner mitgaren",
+      "Nach dem Garen 10 Minuten zugedeckt ruhen lassen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Langkornreis, gewaschen"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "gekochte rote Kidneybohnen mit etwas Sud"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Kokosmilch"
+      },
+      {
+       "menge": 300,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, zerdrückt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Frühlingszwiebeln, angedrückt"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "Pimentkörner"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili, ganz"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Kokosmilch, Wasser, Bohnen mit Sud, Knoblauch, Frühlingszwiebeln, Thymian, Piment und Salz aufkochen und 5 Minuten köcheln.",
+      "Reis einrühren und die ganze Chili obenauf legen.",
+      "Zugedeckt bei kleinster Hitze 20–25 Minuten garen, ohne umzurühren, bis die Flüssigkeit aufgenommen ist.",
+      "Chili, Thymian und Frühlingszwiebeln entfernen, 10 Minuten ruhen lassen und auflockern."
+     ],
+     "zeit_min": 40,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Rice and peas – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Rice_and_peas"
+      },
+      {
+       "titel": "Jamaican cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Jamaican_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb karibischer Gemeinden und Lokale wenig verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": [
+    {
+     "gericht": "Jerk Chicken (scharf gewürztes Grillhähnchen)",
+     "grund": "Unter dem Namen in Nordamerika, Großbritannien und darüber hinaus verbreitet, auch in allgemeinen Restaurants, Grillketten und als Supermarkt-Marinade erhältlich."
+    }
+   ]
+  },
+  {
    "land": "Kanada",
    "iso2": "CA",
    "referenz": {
@@ -2351,6 +2846,233 @@
      ],
      "weltberuehmt": false,
      "weltberuehmt_grund": "Außerhalb Nordamerikas kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Kuba",
+   "iso2": "CU",
+   "referenz": {
+    "name_des_gerichts": "Ropa vieja (gezupftes Rindfleisch in Tomatensoße)",
+    "schon_vorhanden": true,
+    "warum": "Die englische Wikipedia nennt Ropa vieja als Nationalgericht Kubas. Ehrlich zum Streit: Als Festessen, besonders zu Heiligabend (Nochebuena), gilt das Spanferkel mit Mojo (jetzt ergänzt); im Alltag sind Reis und Bohnen (Moros y cristianos, vorhanden) allgegenwärtig.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Cuban cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Cuban_cuisine"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Lechón asado con mojo (Schweinebraten mit Knoblauch-Zitrus-Marinade)",
+     "original": "Lechón asado con mojo criollo",
+     "kurz": "Schweineschulter oder Spanferkel, über Nacht in Bitterorange, Knoblauch, Kreuzkümmel und Oregano mariniert und langsam gebraten, bis die Kruste kracht – Kubas Festessen zu Heiligabend.",
+     "herkunft": "Schweine brachten die Spanier im 16. Jahrhundert nach Kuba, und das am Spieß oder in der Erdgrube gegarte Ferkel wurde zum Festessen. Typisch kubanisch ist der Mojo criollo, eine Marinade aus dem Saft der Bitterorange (naranja agria), viel Knoblauch, Kreuzkümmel und Oregano, die auch über Yuca gegossen wird. Zu Nochebuena, dem Heiligen Abend, wird das Lechón im Freundes- und Familienkreis zubereitet, auf dem Land am Spieß, in der Stadt im Ofen; in Miami ist der Brauch unter Exilkubanern ebenso lebendig.",
+     "urrezept": "Ein ganzes Ferkel wird mit Mojo mariniert und über Holzkohle am Spieß oder in einer Grube unter Bananenblättern viele Stunden gegart.",
+     "heute": "Zu Hause meist Schweineschulter im Ofen, dazu Moros y cristianos oder Congrí, Yuca con mojo und gebratene Kochbananen.",
+     "echt_tipps": [
+      "Bitterorange ersetzen: 2 Teile Orangensaft, 1 Teil Limettensaft",
+      "Den Knoblauch mit Salz im Mörser zu Paste zerstoßen",
+      "Mindestens 12 Stunden marinieren, auch in Einschnitte im Fleisch",
+      "Zum Schluss bei großer Hitze die Schwarte knusprig werden lassen"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Miami, Florida",
+       "was": "Die exilkubanische Gemeinde pflegt das Nochebuena-Lechón bis heute in großen Familienfesten."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 2.5,
+       "einheit": "kg",
+       "zutat": "Schweineschulter mit Schwarte und Knochen"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Knolle Knoblauch (etwa 12 Zehen)"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "grobes Salz"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Orangensaft"
+      },
+      {
+       "menge": 120,
+       "einheit": "ml",
+       "zutat": "Limettensaft"
+      },
+      {
+       "menge": 60,
+       "einheit": "ml",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln in Ringen"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Knoblauch mit Salz zu einer Paste zerstoßen, Kreuzkümmel, Oregano, Pfeffer, Orangen- und Limettensaft und Öl unterrühren (Mojo). Ein Drittel für später beiseitestellen.",
+      "Fleisch tief einschneiden, Schwarte rautenförmig einritzen. Mit dem Mojo einreiben, Zwiebeln dazugeben und zugedeckt mindestens 12 Stunden kühl marinieren.",
+      "Ofen auf 160 °C vorheizen. Fleisch mit Marinade in einen Bräter legen und mit Alufolie abdecken.",
+      "3,5–4 Stunden braten, bis sich das Fleisch leicht vom Knochen lösen lässt.",
+      "Folie abnehmen, Ofen auf 230 °C stellen und 20–30 Minuten weiterbraten, bis die Schwarte knusprig ist.",
+      "Fleisch zupfen oder schneiden, mit dem beiseitegestellten Mojo und den Zwiebeln aus dem Bräter servieren."
+     ],
+     "zeit_min": 300,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Cuban cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cuban_cuisine"
+      },
+      {
+       "titel": "Mojo (sauce) – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Mojo_(sauce)"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Kubas und der kubanischen Gemeinden in den USA kaum als eigenes Gericht bekannt."
+    },
+    {
+     "name": "Picadillo a la habanera (Hackfleisch mit Oliven und Rosinen)",
+     "original": "Picadillo a la habanera",
+     "kurz": "Rinderhack mit Tomate, Paprika, Oliven, Kapern und Rosinen, süß-salzig und würzig – mit Reis, schwarzen Bohnen und gebratener Kochbanane ein kubanisches Alltagsessen.",
+     "herkunft": "Picadillo (von picar, hacken) ist ein in Spanien und vielen Ländern Lateinamerikas verbreitetes Hackfleischgericht. Die kubanische Fassung aus Havanna ist kennzeichnend durch grüne Oliven, Kapern und Rosinen; sie zeigt die spanische Herkunft der kreolischen Küche Kubas. Als preiswertes Gericht gehört Picadillo zu den Klassikern der Familienküche.",
+     "urrezept": "Rinderhack wird mit einem Sofrito aus Zwiebel, Paprika und Knoblauch gebraten, mit Tomaten, Weißwein, Kreuzkümmel und Oregano geschmort und mit Oliven, Kapern und Rosinen vollendet.",
+     "heute": "Mit weißem Reis, schwarzen Bohnen und süßen Kochbananen; manchmal mit Spiegelei („a caballo“) oder mit Kartoffelwürfeln.",
+     "echt_tipps": [
+      "Sofrito langsam anschwitzen, bis die Paprika weich ist",
+      "Ein Schuss trockener Weißwein und eine Prise Kreuzkümmel gehören dazu",
+      "Oliven und Kapern erst zum Schluss zugeben",
+      "Nicht zu trocken einkochen – es soll etwas Soße bleiben"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "Rinderhackfleisch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Olivenöl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, gewürfelt"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika, gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "gehackte Tomaten"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "trockener Weißwein"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "getrockneter Oregano"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Lorbeerblätter"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "grüne Oliven mit Paprikafüllung, in Scheiben"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Kapern"
+      },
+      {
+       "menge": 50,
+       "einheit": "g",
+       "zutat": "Rosinen"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Zwiebel, Paprika und Knoblauch im Öl 8 Minuten weich dünsten.",
+      "Hackfleisch zugeben und krümelig braten.",
+      "Mit Wein ablöschen, Tomaten, Kreuzkümmel, Oregano, Lorbeer und Salz zugeben und 15 Minuten köcheln.",
+      "Oliven, Kapern und Rosinen unterrühren und weitere 10 Minuten köcheln.",
+      "Lorbeer entfernen und mit Reis, schwarzen Bohnen und gebratenen Kochbananen servieren."
+     ],
+     "zeit_min": 45,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Picadillo – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Picadillo"
+      },
+      {
+       "titel": "Cuban cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cuban_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Lateinamerikas kaum bekannt."
     }
    ],
    "weltberuehmt_vorhandene": []
@@ -3045,6 +3767,1154 @@
      "grund": "Tacos sind weltweit verbreitet, auch in Imbissketten und als Supermarkt-Sets; al pastor ist die bekannteste Taco-Füllung und steht auf Taco-Karten auf mehreren Kontinenten."
     }
    ]
+  },
+  {
+   "land": "Nicaragua",
+   "iso2": "NI",
+   "referenz": {
+    "name_des_gerichts": "Gallo pinto nicaragüense (Reis mit roten Bohnen)",
+    "schon_vorhanden": false,
+    "warum": "Die englische Wikipedia schreibt ausdrücklich: „The national dish of Nicaragua is gallo pinto“; auch die Liste der Nationalgerichte nennt Gallo pinto zuerst, vor Nacatamal und Vigorón. Bisher stand Gallo pinto nur bei Costa Rica. Ehrlich zum Streit: Beide Länder beanspruchen das Gericht; die nicaraguanische Fassung wird mit roten statt schwarzen Bohnen gekocht.",
+    "quelle": [
+     {
+      "titel": "Nicaraguan cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Nicaraguan_cuisine"
+     },
+     {
+      "titel": "Gallo pinto – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Gallo_pinto"
+     },
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Gallo pinto nicaragüense (Reis mit roten Bohnen)",
+     "original": "Gallo pinto (nicaragüense)",
+     "kurz": "Am Vortag gekochter Reis, mit roten Bohnen, Zwiebel und Knoblauch in der Pfanne gebraten, bis er rötlich glänzt – Nicaraguas Frühstück und Begleiter fast jeder Mahlzeit, mit Ei, Käse und Kochbanane.",
+     "herkunft": "Gallo pinto („gefleckter Hahn“) ist in Nicaragua laut der englischen Wikipedia das Nationalgericht. Reis und Bohnen kamen in der Kolonialzeit zusammen, Bohnen waren schon in vorspanischer Zeit Grundnahrung. Anders als in Costa Rica, wo schwarze Bohnen und oft Worcestersoße dazugehören, kocht man in Nicaragua mit kleinen roten Bohnen und brät Reis und Bohnen in Öl oder Schmalz mit Zwiebel und Knoblauch. Nicaragua und Costa Rica streiten seit Langem darum, wer das Gericht erfunden hat, und haben sich Wettbewerbe um den größten Gallo-pinto-Topf geliefert; ein Ursprung ist nicht belegt.",
+     "urrezept": "Kleine rote Bohnen werden weich gekocht; Reis vom Vortag wird mit Zwiebel und Knoblauch in Fett angebraten, mit den Bohnen und etwas Bohnensud vermischt und gebraten, bis er die Farbe annimmt.",
+     "heute": "Zum Frühstück mit Rührei oder Spiegelei, frischem Käse (queso frito), Sauerrahm, Tortilla und gebratener Kochbanane; mittags und abends als Beilage.",
+     "echt_tipps": [
+      "Reis vom Vortag nehmen – frischer Reis wird matschig",
+      "Kleine rote Bohnen (frijoles rojos) mit etwas Sud verwenden, das gibt die Farbe",
+      "Zwiebel kräftig anbräunen",
+      "Erst braten, wenn alles gemischt ist, damit der Reis leicht knusprig wird"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "gekochter Langkornreis vom Vortag"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "gekochte kleine rote Bohnen"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "Bohnenkochsud"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Öl oder Schmalz"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel, fein gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 4,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Grillkäse oder fester Frischkäse"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "reife Kochbananen"
+      },
+      {
+       "menge": 100,
+       "einheit": "ml",
+       "zutat": "saure Sahne"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Zwiebel im Fett goldbraun braten, Knoblauch kurz mitbraten.",
+      "Bohnen mit dem Sud zugeben und 3 Minuten braten, bis der Sud fast verdampft ist.",
+      "Reis zugeben, gut mischen und unter Wenden 8–10 Minuten braten, bis er die rötliche Farbe angenommen hat; salzen.",
+      "Kochbananen schälen, schräg in Scheiben schneiden und in Öl goldbraun braten. Käse in Scheiben kurz anbraten.",
+      "Eier als Spiegel- oder Rührei braten.",
+      "Gallo pinto mit Ei, Käse, Kochbanane und Sauerrahm servieren."
+     ],
+     "zeit_min": 30,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Gallo pinto – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Gallo_pinto"
+      },
+      {
+       "titel": "Nicaraguan cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Nicaraguan_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Mittelamerikas kaum bekannt."
+    },
+    {
+     "name": "Indio viejo (Rindfleisch-Mais-Eintopf)",
+     "original": "Indio viejo",
+     "kurz": "Zartes, gezupftes Rindfleisch in einem dicken, mit Maistortillas gebundenen Eintopf aus Tomate, Zwiebel, Paprika, Bitterorange und Minze – ein Gericht mit vorspanischen Wurzeln aus Nicaragua.",
+     "herkunft": "Der Name bedeutet „alter Indio“. Die englische Wikipedia zählt Indio viejo zu den weit verbreiteten Maisgerichten Nicaraguas. Die Grundlage – ein mit Mais angedickter Eintopf – geht auf die Küche der indigenen Völker zurück; Rindfleisch, Zwiebeln und Bitterorange kamen in der Kolonialzeit dazu. Eine verbreitete Legende erzählt, ein Indigener habe spanischen Eroberern ein Gericht aus seinem eigenen Vorrat angeboten und es als zähes Fleisch eines „alten Indios“ bezeichnet; belegt ist das nicht.",
+     "urrezept": "Gekochtes, zerzupftes Rindfleisch wird mit Zwiebel, Paprika, Knoblauch und Tomate angebraten, mit der Brühe und eingeweichten, pürierten Maistortillas oder Maismasse zu einem dicken Brei gekocht und mit Bitterorange und Minze (hierbabuena) abgeschmeckt.",
+     "heute": "Zum Mittagessen und an Festen, vor allem in Granada und Masaya, mit Reis, gebratener Kochbanane und Bitterorangensaft.",
+     "echt_tipps": [
+      "Rinderbrust weich kochen und fein zupfen",
+      "Maistortillas vom Vortag in der Brühe einweichen und pürieren – das bindet",
+      "Bitterorange ersetzen durch Orangensaft mit Limette",
+      "Frische Minze erst am Schluss"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Rinderbrust oder Flanke"
+      },
+      {
+       "menge": 2,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 8,
+       "einheit": "Stk",
+       "zutat": "Maistortillas (oder 150 g Masa harina)"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Achiote-Paste oder Paprikapulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Orange (Saft)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Limette (Saft)"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "frische Minze"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Fleisch mit Wasser und Salz 1,5 Stunden weich kochen, herausnehmen, fein zupfen. Brühe aufheben.",
+      "Tortillas in Stücke brechen, in 500 ml warmer Brühe 15 Minuten einweichen und glatt pürieren.",
+      "Zwiebel, Paprika und Knoblauch im Öl anschwitzen, gewürfelte Tomaten und Achiote zugeben und 5 Minuten schmoren.",
+      "Fleisch und Tortillapüree zugeben und unter Rühren 15–20 Minuten köcheln; mit Brühe auf eine dicke, breiige Konsistenz bringen.",
+      "Orangen- und Limettensaft und gehackte Minze unterrühren, abschmecken.",
+      "Mit Reis und gebratener Kochbanane servieren."
+     ],
+     "zeit_min": 130,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Nicaraguan cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Nicaraguan_cuisine"
+      },
+      {
+       "titel": "Indio viejo – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Indio_viejo"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Nicaraguas kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Panama",
+   "iso2": "PA",
+   "referenz": {
+    "name_des_gerichts": "Sancocho (panamaische Hühnersuppe)",
+    "schon_vorhanden": true,
+    "warum": "Die englische Wikipedia nennt Sancocho als Nationalgericht Panamas; gemeint ist der Sancocho de gallina mit Ñame und Culantro.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Panamanian cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Panamanian_cuisine"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Arroz con pollo panameño (Hühnerreis)",
+     "original": "Arroz con pollo",
+     "kurz": "Saftiger, gelb-oranger Reis mit Huhn, Paprika, Erbsen, Oliven und Kapern aus einem Topf – in Panama gehört er zu Weihnachten, Geburtstagen und jedem Familienfest.",
+     "herkunft": "Reis mit Huhn ist in ganz Lateinamerika verbreitet und geht auf spanische Reisgerichte zurück. Die englische Wikipedia nennt Arroz con pollo als Teil des traditionellen panamaischen Weihnachtsessens, zusammen mit Hühnertamales, Schweinebraten und Truthahn. Die Farbe kommt in Panama meist von Achiote (Annatto) oder Tomatenmark, der Geschmack von Culantro und einem Sofrito aus Zwiebel, Paprika und Knoblauch.",
+     "urrezept": "Huhn wird gekocht und gezupft, in der Brühe wird Reis mit Sofrito, Achiote und Gemüse gegart; zum Schluss kommen Huhn, Oliven, Kapern und Erbsen dazu.",
+     "heute": "Bei Festen in großen Töpfen, dazu Kartoffelsalat mit Roter Bete (ensalada de papas), Tamales und Brot.",
+     "echt_tipps": [
+      "Reis in der Hühnerbrühe garen, nicht in Wasser",
+      "Achiote-Öl selbst machen: Achiote-Samen kurz in heißem Öl ziehen lassen",
+      "Culantro (Langer Koriander) gibt das typisch panamaische Aroma",
+      "Grüne Oliven und Kapern nicht weglassen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "Hähnchenteile"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Achiote-Samen oder 1 TL Achiote-Paste"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "rote Paprika"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Langkornreis"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Erbsen"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Möhren, gewürfelt"
+      },
+      {
+       "menge": 60,
+       "einheit": "g",
+       "zutat": "grüne Oliven"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Kapern"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Culantro oder Koriander"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Hähnchen mit Wasser und Salz 30 Minuten kochen, herausnehmen, zupfen. 1 l Brühe abmessen.",
+      "Achiote-Samen 2 Minuten im heißen Öl ziehen lassen und herausnehmen (oder Paste ins Öl rühren).",
+      "Zwiebel, Paprika und Knoblauch im roten Öl weich dünsten, Tomatenmark kurz mitrösten.",
+      "Reis einrühren, 2 Minuten anschwitzen, Brühe, Möhren und gehackten Culantro zugeben und aufkochen.",
+      "Zugedeckt bei kleiner Hitze 15 Minuten garen, dann Huhn, Erbsen, Oliven und Kapern unterheben und weitere 10 Minuten ziehen lassen.",
+      "Auflockern und warm servieren."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Panamanian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Panamanian_cuisine"
+      },
+      {
+       "titel": "Arroz con pollo – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Arroz_con_pollo"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Reis mit Huhn gibt es überall; die panamaische Form ist außerhalb Lateinamerikas nicht als eigenes Gericht bekannt."
+    },
+    {
+     "name": "Carimañolas (Maniok-Kroketten mit Fleischfüllung)",
+     "original": "Carimañolas",
+     "kurz": "Torpedoförmige Kroketten aus gekochtem, gestampftem Maniok, gefüllt mit würzigem Rinderhack und goldbraun frittiert – ein beliebtes Frühstück in Panama, zum Kaffee.",
+     "herkunft": "Carimañolas werden in Panama und an der Karibikküste Kolumbiens gegessen. Maniok wird in der Region seit vorspanischer Zeit angebaut; die Fleischfüllung und das Frittieren zeigen spanische und afrikanische Einflüsse. In Panama gehören Carimañolas zum typischen Frühstück, zusammen mit Hojaldras (frittiertem Brot) und Tortillas. Ein Entstehungsdatum ist nicht belegt.",
+     "urrezept": "Maniok wird weich gekocht und gestampft, um eine Füllung aus gewürztem Hackfleisch geformt und in Öl ausgebacken.",
+     "heute": "Am Frühstückstisch und an Ständen, auch mit Käse- oder Hühnerfüllung; dazu Kaffee oder ein Glas Saft.",
+     "echt_tipps": [
+      "Maniok gut weich kochen und die faserige Mitte entfernen",
+      "Noch warm stampfen, dann wird der Teig glatt",
+      "Hände mit Öl einfetten beim Formen",
+      "Bei 175 °C frittieren, damit die Kroketten nicht aufplatzen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 1,
+       "einheit": "kg",
+       "zutat": "Maniok (Yuca), frisch oder tiefgekühlt"
+      },
+      {
+       "menge": 1.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Rinderhackfleisch"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "grüne Paprika"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Kreuzkümmel"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Bund",
+       "zutat": "Culantro oder Koriander"
+      },
+      {
+       "menge": 1,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 500,
+       "einheit": "ml",
+       "zutat": "Öl zum Frittieren"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Maniok schälen, in Stücke schneiden und in Salzwasser 25 Minuten sehr weich kochen. Mittelfaser entfernen und noch warm mit Butter und 1 TL Salz glatt stampfen. Abkühlen lassen.",
+      "Zwiebel, Paprika und Knoblauch fein hacken und in 1 EL Öl anschwitzen, Hack krümelig braten, Tomatenmark, Kreuzkümmel, Culantro und Salz zugeben. Abkühlen lassen.",
+      "Mit geölten Händen eine Portion Maniokteig flach drücken, 1 EL Füllung darauf geben und zu einer länglichen, an den Enden spitzen Krokette schließen.",
+      "In 175 °C heißem Öl portionsweise 4–5 Minuten goldbraun frittieren.",
+      "Abtropfen lassen und warm servieren."
+     ],
+     "zeit_min": 75,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Carimañola – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Cariman%C3%B1ola"
+      },
+      {
+       "titel": "Panamanian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Panamanian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Panamas und Kolumbiens kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "St. Kitts und Nevis",
+   "iso2": "KN",
+   "referenz": {
+    "name_des_gerichts": "Salzfisch mit Kochbananen, Kokosklößen und Brotfrucht",
+    "schon_vorhanden": true,
+    "warum": "Dieser Teller wird in der englischen Wikipedia als Nationalgericht von St. Kitts und Nevis genannt. Eine amtliche Festlegung konnten wir nicht finden.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Goat Water (würziger Ziegeneintopf)",
+     "original": "Goat water",
+     "kurz": "Ein kräftiger, dunkler Eintopf aus Ziegenfleisch mit Thymian, Nelke, Chili und Klößen – auf St. Kitts und Nevis wie auf der Nachbarinsel Montserrat ein Essen für Feste und große Runden.",
+     "herkunft": "Goat Water gilt als Nationaleintopf Montserrats, wird laut englischer Wikipedia aber auch in anderen Ländern der Karibik gekocht, etwa auf St. Kitts und Nevis. Oft wird vermutet, das Gericht gehe auf den irischen Lammeintopf zurück, weil auf Montserrat im 17. Jahrhundert viele Iren siedelten; belegt ist diese Herkunft nicht. Ein frühes dokumentiertes Rezept steht im Montserrat-Kochbuch von 1969. Ziegen kommen auf den trockenen Inseln gut zurecht und sind ein wichtiges Fleisch.",
+     "urrezept": "Ziegenfleisch mit Knochen wird mit Zwiebeln, Knoblauch, Thymian, Nelke, Chili und Tomatenmark lange gekocht; die Brühe wird mit Mehl gebunden, oft kommen Klöße (dumplings) und Brotfrucht oder Papaya dazu.",
+     "heute": "Bei Dorffesten, nach dem Gottesdienst, zu Feiertagen und bei Partys aus großen Töpfen, mit frischem Brot.",
+     "echt_tipps": [
+      "Fleisch mit Knochen und etwas Fett nehmen – die Brühe soll kräftig sein",
+      "Nelke und Thymian deutlich schmecken lassen",
+      "Mit etwas in Wasser angerührtem Mehl andicken",
+      "Brotfrucht oder grüne Papaya mitgaren, wenn erhältlich"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Montserrat",
+       "was": "Nachbarinsel, auf der Goat Water als Nationalgericht gilt."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 1.2,
+       "einheit": "kg",
+       "zutat": "Ziegenfleisch mit Knochen, in Stücken (ersatzweise Lamm)"
+      },
+      {
+       "menge": 2,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Zwiebeln"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 6,
+       "einheit": "Stk",
+       "zutat": "Gewürznelken"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Tomatenmark"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Ketchup oder brauner Zucker"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "schwarzer Pfeffer"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "Mehl"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Mehl für die Klöße"
+      },
+      {
+       "menge": 1,
+       "einheit": "Prise",
+       "zutat": "Salz für die Klöße"
+      },
+      {
+       "menge": 80,
+       "einheit": "ml",
+       "zutat": "Wasser für die Klöße"
+      }
+     ],
+     "portionen": 6,
+     "schritte": [
+      "Fleisch mit Wasser, gehackten Zwiebeln, Knoblauch, Thymian, Nelken, ganzer Chili, Salz und Pfeffer aufkochen und abschäumen.",
+      "Zugedeckt bei kleiner Hitze 2 Stunden köcheln, bis das Fleisch zart ist.",
+      "Tomatenmark und Ketchup einrühren.",
+      "Für die Klöße Mehl, Salz und Wasser zu einem festen Teig kneten, kleine längliche Klöße formen und in den Eintopf geben; 15 Minuten mitkochen.",
+      "3 EL Mehl mit etwas kaltem Wasser glatt rühren, einrühren und 5 Minuten köcheln, bis die Brühe leicht sämig ist.",
+      "Chili herausnehmen, abschmecken und mit Brot servieren."
+     ],
+     "zeit_min": 160,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Goat water – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Goat_water"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb der östlichen Karibik kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "St. Lucia",
+   "iso2": "LC",
+   "referenz": {
+    "name_des_gerichts": "Green Fig and Saltfish (grüne Bananen mit Salzfisch)",
+    "schon_vorhanden": true,
+    "warum": "Die englische Wikipedia (Saint Lucian cuisine) nennt „green figs and saltfish“ als Nationalgericht St. Lucias; Brotfrucht mit Salzfisch gilt als beliebte Alternative.",
+    "quelle": [
+     {
+      "titel": "Saint Lucian cuisine – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Bouyon (dicker Eintopf mit roten Bohnen und Wurzelgemüse)",
+     "original": "Bouyon",
+     "kurz": "Ein dicker Eintopf aus roten Bohnen, Fleisch, Wurzelgemüse, Gemüse und kleinen Mehlklößen aus einem einzigen Topf – auf St. Lucia das Essen für den Samstag und für große Runden.",
+     "herkunft": "Der Name kommt vom französischen bouillon (Brühe) und zeigt das französisch-kreolische Erbe St. Lucias, das zwischen Frankreich und Großbritannien mehrfach den Besitzer wechselte. Die englische Wikipedia beschreibt Bouyon als dicken Eintopf aus roten Bohnen, Fleisch, Wurzelgemüse und Gemüse. In die Brühe kommt meist gepökeltes Schweinefleisch oder Hühnerfleisch, oft auch Klöße. Ähnliche Eintöpfe kennt man auf Dominica und den französischen Antillen.",
+     "urrezept": "Rote Bohnen werden mit gepökeltem Fleisch weich gekocht; dazu kommen Wurzelgemüse wie Dasheen, Yams und Süßkartoffel, grüne Bananen, Gemüse, Kräuter und Mehlklöße, bis der Eintopf dick ist.",
+     "heute": "Am Wochenende zu Hause und in Garküchen, an kühleren Tagen und als Mittel gegen den Kater; je nach Haushalt mit Huhn, Schwein, Rind oder Fisch.",
+     "echt_tipps": [
+      "Gepökeltes Schweinefleisch vorher wässern, damit es nicht zu salzig wird",
+      "Getrocknete Bohnen über Nacht einweichen",
+      "Wurzelgemüse in großen Stücken, sie dürfen am Rand zerfallen und binden",
+      "Mit Thymian, Frühlingszwiebel und einer ganzen Chili würzen"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 250,
+       "einheit": "g",
+       "zutat": "getrocknete rote Bohnen, eingeweicht"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "gepökeltes Schweinefleisch oder geräucherter Schweinebauch, gewürfelt"
+      },
+      {
+       "menge": 500,
+       "einheit": "g",
+       "zutat": "Hähnchenteile"
+      },
+      {
+       "menge": 2.5,
+       "einheit": "l",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 3,
+       "einheit": "Stk",
+       "zutat": "Frühlingszwiebeln"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Taro (Dasheen)"
+      },
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Yams oder Süßkartoffel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "grüne Kochbananen"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Möhren"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Kürbis"
+      },
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "Mehl für die Klöße"
+      },
+      {
+       "menge": 80,
+       "einheit": "ml",
+       "zutat": "Wasser für die Klöße"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      }
+     ],
+     "portionen": 8,
+     "schritte": [
+      "Eingeweichte Bohnen und gewässertes Pökelfleisch mit dem Wasser aufkochen und 1 Stunde köcheln.",
+      "Hähnchen, gehackte Zwiebel, Knoblauch, Thymian, Frühlingszwiebeln und ganze Chili zugeben und 20 Minuten kochen.",
+      "Taro, Yams, Kochbananen, Möhren und Kürbis schälen, in große Stücke schneiden und zugeben; 25 Minuten kochen.",
+      "Mehl, Salz und Wasser zu einem festen Teig kneten, kleine Klöße formen und 15 Minuten mitkochen.",
+      "Chili entfernen, abschmecken. Der Eintopf soll dick sein; bei Bedarf etwas Wasser zugeben."
+     ],
+     "zeit_min": 150,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Saint Lucian cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb der östlichen Karibik kaum bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "St. Vincent und die Grenadinen",
+   "iso2": "VC",
+   "referenz": {
+    "name_des_gerichts": "Geröstete Brotfrucht mit gebratenem Jackfisch",
+    "schon_vorhanden": true,
+    "warum": "Geröstete Brotfrucht mit Jackfisch wird in der englischen Wikipedia als Nationalgericht genannt; St. Vincent ist die Insel, auf die Kapitän Bligh 1793 die ersten Brotfruchtpflanzen der Karibik brachte.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Breadfruit – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Breadfruit"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Tri-Tri-Cakes (Küchlein aus winzigen Flussfischen)",
+     "original": "Tri-tri cakes",
+     "kurz": "Kleine, knusprige Pfannküchlein aus winzigen, frisch gefangenen Jungfischen, die nur zu bestimmten Zeiten in die Flussmündungen ziehen – eine saisonale Spezialität von St. Vincent.",
+     "herkunft": "Tri-tri sind winzige Jungfische, die zu bestimmten Zeiten in großen Schwärmen in die Flussmündungen von St. Vincent ziehen und dort mit feinen Netzen gefangen werden. Mit Mehl, Ei, Kräutern und Chili zu kleinen Küchlein gebraten, gelten sie Reise- und Küchenführern als eine der typischsten Spezialitäten der Insel. Eine wissenschaftliche oder enzyklopädische Darstellung des Gerichts haben wir nicht gefunden; die Angaben stammen aus Reise- und Rezeptseiten und sind daher nur eingeschränkt belastbar.",
+     "urrezept": "Die frischen Fischchen werden gewaschen, mit Mehl, Ei, Zwiebel, Knoblauch, Kräutern und Chili zu einem Teig gemischt und löffelweise in Öl ausgebacken.",
+     "heute": "Nur in der Saison und vor allem auf St. Vincent selbst; außerhalb kann man ähnlich mit kleinen Stinten oder Whitebait arbeiten.",
+     "echt_tipps": [
+      "Fischchen nur ganz frisch verwenden, gut abspülen und abtropfen lassen",
+      "Ersatz: kleine Stinte oder tiefgekühlter Whitebait aus nachhaltigem Fang",
+      "Teig eher fest halten, damit die Küchlein zusammenhalten",
+      "Mit Limette und Chilisoße servieren"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "winzige Fischchen (Tri-tri, ersatzweise Whitebait oder kleine Stinte)"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Eier"
+      },
+      {
+       "menge": 80,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "kleine Zwiebel, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch, fein gehackt"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Frühlingszwiebeln, fein geschnitten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili, fein gehackt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 150,
+       "einheit": "ml",
+       "zutat": "Öl zum Braten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Limette"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Fischchen in einem Sieb gründlich abspülen und gut abtropfen lassen.",
+      "Eier verquirlen, Mehl und Backpulver einrühren, Zwiebel, Knoblauch, Frühlingszwiebeln, Thymianblätter, Chili und Salz untermischen.",
+      "Fischchen vorsichtig unterheben.",
+      "Öl in einer Pfanne erhitzen und je 1 EL Masse hineingeben, flach drücken und pro Seite 2–3 Minuten goldbraun braten.",
+      "Auf Küchenpapier abtropfen lassen und mit Limettenspalten servieren."
+     ],
+     "zeit_min": 30,
+     "schwierigkeit": "leicht",
+     "quellen": [
+      {
+       "titel": "Food of St Vincent & The Grenadines – Travel Food Atlas",
+       "url": "https://travelfoodatlas.com/st-vincent-the-grenadines-food"
+      },
+      {
+       "titel": "Top 10 Most Popular Foods in Saint Vincent and the Grenadines – Chef’s Pencil",
+       "url": "https://www.chefspencil.com/most-popular-foods-in-saint-vincent-and-the-grenadines/"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Nur auf St. Vincent bekannt."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
+  },
+  {
+   "land": "Trinidad und Tobago",
+   "iso2": "TT",
+   "referenz": {
+    "name_des_gerichts": "Doubles (Fladenbrot mit Kichererbsen-Curry)",
+    "schon_vorhanden": true,
+    "warum": "Trinidad und Tobago hat kein amtliches Nationalgericht; die englische Wikipedia nennt Doubles, Pelau, Bake and Shark und Roti. Doubles sind davon das bekannteste und alltäglichste Gericht, das man im ganzen Land an Straßenständen bekommt, und stehen für die indisch-karibische Mischung der Küche. Ehrlich zum Streit: Viele nennen Pelau (vorhanden) oder Callaloo mit Krabben als Nationalgericht.",
+    "quelle": [
+     {
+      "titel": "National dish – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/National_dish"
+     },
+     {
+      "titel": "Doubles (food) – Wikipedia (englisch)",
+      "url": "https://en.wikipedia.org/wiki/Doubles_(food)"
+     }
+    ]
+   },
+   "korrekturen": [],
+   "neue_gerichte": [
+    {
+     "name": "Bake and Shark (frittiertes Brot mit Fisch)",
+     "original": "Bake and shark",
+     "kurz": "Ein knusprig frittiertes, aufgeschnittenes Brot mit gewürztem, ausgebackenem Fisch, belegt mit Salat, Ananas und vielen Soßen – das Strandessen von Maracas Bay. Hinweis: Viele Haiarten sind bedroht; zu Hause besser einen anderen festen Fisch nehmen.",
+     "herkunft": "Bake and Shark ist laut englischer Wikipedia ein beliebtes Strandgericht, vor allem an der Maracas Beach an der Nordküste Trinidads und an der Store Bay auf Tobago, besonders am Wochenende. Die „bake“ ist ein in Öl ausgebackener Teig, wie er in der englischsprachigen Karibik verbreitet ist; der Fisch wird in grüner Würzpaste mariniert und paniert. Typisch ist die Theke, an der sich jeder selbst Beläge und Soßen nimmt: Tamarinde, Knoblauchsoße, Chadon beni (Langer Koriander) und Chili. Weil Haie vielerorts überfischt sind, raten Umweltgruppen zu Alternativen.",
+     "urrezept": "Ein Hefe- oder Backpulverteig wird zu Fladen ausgerollt und in Öl ausgebacken („fried bake“); Haifischfilet wird mit Limette, Knoblauch und grünen Kräutern mariniert, gemehlt und frittiert, dann ins aufgeschnittene Brot gelegt.",
+     "heute": "An Strandbuden mit Belagtheke: Kopfsalat, Tomate, Gurke, Krautsalat, Ananas und Soßen; viele Stände bieten inzwischen auch andere Fische an.",
+     "echt_tipps": [
+      "Fisch über Nacht in „green seasoning“ (Chadon beni, Knoblauch, Thymian, Frühlingszwiebel, Limette) marinieren",
+      "Statt Hai festen, nachhaltig gefangenen Fisch (z. B. Seelachs, Kabeljau oder Mahi-Mahi) nehmen",
+      "Teig dünn ausrollen, er bläht beim Ausbacken auf",
+      "Knoblauch- und Tamarindensoße selbst anrühren"
+     ],
+     "beruehmte_versionen": [
+      {
+       "wer": "Maracas Bay, Trinidad",
+       "was": "Strand an der Nordküste mit Reihen von Bake-and-Shark-Buden."
+      }
+     ],
+     "zutaten": [
+      {
+       "menge": 300,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Zucker"
+      },
+      {
+       "menge": 0.5,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 30,
+       "einheit": "g",
+       "zutat": "Butter"
+      },
+      {
+       "menge": 180,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 600,
+       "einheit": "g",
+       "zutat": "festes Fischfilet (traditionell Hai, besser nachhaltiger Fisch), in 4 Stücken"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Limetten"
+      },
+      {
+       "menge": 1,
+       "einheit": "Bund",
+       "zutat": "Langer Koriander (Chadon beni) oder Koriander"
+      },
+      {
+       "menge": 4,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zweige",
+       "zutat": "Thymian"
+      },
+      {
+       "menge": 100,
+       "einheit": "g",
+       "zutat": "Mehl zum Wenden"
+      },
+      {
+       "menge": 1,
+       "einheit": "l",
+       "zutat": "Öl zum Ausbacken"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Kopfsalat"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Tomaten"
+      },
+      {
+       "menge": 4,
+       "einheit": "Scheiben",
+       "zutat": "Ananas"
+      },
+      {
+       "menge": 4,
+       "einheit": "EL",
+       "zutat": "Mayonnaise mit Knoblauch"
+      },
+      {
+       "menge": 2,
+       "einheit": "EL",
+       "zutat": "Tamarindenpaste mit etwas Zucker verrührt"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "scharfe Chilisoße"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Koriander, Knoblauch, Thymian und Saft einer Limette mit etwas Salz fein pürieren; Fisch damit einreiben und mindestens 2 Stunden marinieren.",
+      "Mehl, Backpulver, Zucker und Salz mischen, Butter einreiben, Wasser zugeben und zu einem weichen Teig kneten. 20 Minuten ruhen lassen.",
+      "Teig in 4 Stücke teilen und zu Fladen von 12 cm ausrollen. In 180 °C heißem Öl je Seite 1–2 Minuten ausbacken, bis sie aufgehen. Abtropfen lassen.",
+      "Fisch im Mehl wenden und im heißen Öl 4–5 Minuten goldbraun ausbacken.",
+      "Brote seitlich aufschneiden, mit Fisch, Salat, Tomate und Ananas belegen.",
+      "Mit Knoblauchmayonnaise, Tamarindensoße und Chilisoße servieren."
+     ],
+     "zeit_min": 60,
+     "schwierigkeit": "mittel",
+     "quellen": [
+      {
+       "titel": "Trinidad and Tobago cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine"
+      },
+      {
+       "titel": "Bake and shark – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Bake_and_shark"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Außerhalb Trinidads und Tobagos kaum bekannt."
+    },
+    {
+     "name": "Dhalpuri-Roti mit Curry-Hähnchen",
+     "original": "Dhalpuri roti with curry chicken",
+     "kurz": "Ein weiches, dünnes Fladenbrot mit einer Füllung aus gemahlenen gelben Spalterbsen, um Curry-Hähnchen mit Kartoffeln gewickelt – das Mittagessen, das die indisch-karibische Küche Trinidads ausmacht.",
+     "herkunft": "Roti kam mit den indischen Vertragsarbeitern nach Trinidad, die ab 1845 auf die Zuckerrohrplantagen geholt wurden; heute stellt ihre Nachkommenschaft einen großen Teil der Bevölkerung. Die englische Wikipedia nennt Roti – vor allem Dhalpuri und Paratha („buss-up-shut“) – als Hauptgericht und als „wrap roti“ als beliebtes Straßenessen. Das Dhalpuri ist mit fein gemahlenen, gewürzten gelben Spalterbsen gefüllt; als Wickel um Curry gegessen, ist es eine karibische Weiterentwicklung.",
+     "urrezept": "Gelbe Spalterbsen werden gekocht, mit Kreuzkümmel (geera) und Knoblauch fein gemahlen und in einen Teig aus Mehl, Backpulver und Wasser eingeschlossen; das Brot wird dünn ausgerollt und auf einer heißen Eisenplatte (tawa) mit Öl gebacken.",
+     "heute": "In Roti-Shops im ganzen Land: Curry-Huhn, -Ziege, -Garnelen oder Kürbis, mit Mango-Chutney und Chilisoße; mittags oft als Wrap zum Mitnehmen.",
+     "echt_tipps": [
+      "Spalterbsen nur weich, nicht matschig kochen und gut trocknen lassen, sonst reißt das Roti",
+      "Füllung sehr fein mahlen",
+      "Roti dünn ausrollen und auf heißer Pfanne mit etwas Öl backen",
+      "Curry mit Grünzeug-Würzpaste (green seasoning) und karibischem Currypulver"
+     ],
+     "beruehmte_versionen": [],
+     "zutaten": [
+      {
+       "menge": 150,
+       "einheit": "g",
+       "zutat": "gelbe Spalterbsen"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "gemahlener Kreuzkümmel"
+      },
+      {
+       "menge": 2,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz für die Füllung"
+      },
+      {
+       "menge": 400,
+       "einheit": "g",
+       "zutat": "Weizenmehl"
+      },
+      {
+       "menge": 2,
+       "einheit": "TL",
+       "zutat": "Backpulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "TL",
+       "zutat": "Salz"
+      },
+      {
+       "menge": 250,
+       "einheit": "ml",
+       "zutat": "Wasser"
+      },
+      {
+       "menge": 6,
+       "einheit": "EL",
+       "zutat": "Öl"
+      },
+      {
+       "menge": 800,
+       "einheit": "g",
+       "zutat": "Hähnchenschenkel ohne Knochen, gewürfelt"
+      },
+      {
+       "menge": 3,
+       "einheit": "EL",
+       "zutat": "karibisches Currypulver"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Zwiebel"
+      },
+      {
+       "menge": 3,
+       "einheit": "Zehen",
+       "zutat": "Knoblauch für das Curry"
+      },
+      {
+       "menge": 2,
+       "einheit": "Stk",
+       "zutat": "Kartoffeln, gewürfelt"
+      },
+      {
+       "menge": 400,
+       "einheit": "ml",
+       "zutat": "Wasser für das Curry"
+      },
+      {
+       "menge": 1,
+       "einheit": "Stk",
+       "zutat": "Scotch-Bonnet-Chili"
+      }
+     ],
+     "portionen": 4,
+     "schritte": [
+      "Spalterbsen in Salzwasser 15–20 Minuten bissfest kochen, sehr gut abtropfen und trocknen lassen, mit Kreuzkümmel, Knoblauch und Salz im Mixer fein mahlen.",
+      "Mehl, Backpulver und Salz mit Wasser zu einem weichen Teig kneten, in 6 Kugeln teilen und 30 Minuten ruhen lassen.",
+      "Für das Curry Zwiebel und Knoblauch in 2 EL Öl anschwitzen, Currypulver mit etwas Wasser zur Paste rühren und 2 Minuten mitrösten, Hähnchen zugeben und anbraten. Kartoffeln, Wasser und ganze Chili zugeben, 30 Minuten köcheln.",
+      "Jede Teigkugel flach drücken, 2 EL Füllung in die Mitte geben, Teig darüber verschließen und vorsichtig zu dünnen Fladen (25 cm) ausrollen.",
+      "In einer großen Pfanne ohne Fett backen, wenden, mit Öl bestreichen und auf beiden Seiten gefleckt backen.",
+      "Curry in die Mitte eines Roti geben, einschlagen und warm essen."
+     ],
+     "zeit_min": 100,
+     "schwierigkeit": "anspruchsvoll",
+     "quellen": [
+      {
+       "titel": "Trinidad and Tobago cuisine – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine"
+      },
+      {
+       "titel": "Roti – Wikipedia (englisch)",
+       "url": "https://en.wikipedia.org/wiki/Roti"
+      }
+     ],
+     "weltberuehmt": false,
+     "weltberuehmt_grund": "Karibisches Roti ist außerhalb der Karibik und ihrer Gemeinden in Kanada, den USA und Großbritannien kaum verbreitet."
+    }
+   ],
+   "weltberuehmt_vorhandene": []
   },
   {
    "land": "Vereinigte Staaten",

@@ -14,3 +14,4 @@ Ziel: arbeit/weltkueche/daten/fotos/europa.json
 - Nächster Schritt: Kandidaten je Gericht zusammenfassen (uebersicht.py) und von Hand bewerten -> wahl.json
 - [x] 06:35 Bewertung läuft: _fotos_eu/wahl.tsv (id, Dateiname-Teil | SUCHE, passt|Suchbegriffe, Rückfall). Gerichte 0–101 bewertet. uebersicht.py VON BIS N zeigt Kandidaten.
 - Nächster Schritt: 102–238 bewerten, dann suche.py für SUCHE-Zeilen (de-API list=search srnamespace=6 findet Commons-Dateien), dann bauen.py -> daten/fotos/europa.json
+- [x] 06:55 Alle 239 Gerichte erstbewertet in wahl.tsv (genau/SUCHE). Nächster Schritt: suche.py (de-API Dateisuche) für SUCHE-Zeilen -> suche.json, dann Kandidaten zeigen und entscheiden.
