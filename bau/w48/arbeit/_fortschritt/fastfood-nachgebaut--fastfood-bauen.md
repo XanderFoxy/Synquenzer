@@ -16,5 +16,6 @@ Arbeitsordner: scratchpad/arbeit/fastfood/ (App in app/, Bauskripte in bau/)
   45 Rezepte, 11 Grundrezepte/Techniken, Markenprüfung 0 Fehler (Mc-Muster case-sensitiv), Verweise als [[id]].
 - FERTIG Baustein 2: app/speicher.js (lesen/schreiben/entfernen/speicherGeht, Präfix 'nachgebaut.'), app/bilder.js (15 SVG-Vorlagen,
   Burger-Schichten mit .lay/--i für Fall-Animation; Pommes im neutralen Körbchen, nicht rot). Prüfbild: arbeit/fastfood/_pruef/motive.png (bau/vorschau.mjs, bau/foto.cjs).
+- FERTIG Baustein 3: app/index.html (Icon-Sprite, Kopf/Suche/Chips, Ansichten, Reiter unten, Rezept-Blatt, Timer-Dock, Toast), app/stil.css (Diner-Look, dunkel, quer kompakt, 2 Spalten ab 700 px).
 ## Nächster Schritt
 - app/speicher.js, app/bilder.js (SVG-Vorlagen), app/app.js, app/stil.css, app/index.html, dann sw.js + manifest + icons (bau/sw_liste.py, bau/icons.js), dann Test bau/test.js
