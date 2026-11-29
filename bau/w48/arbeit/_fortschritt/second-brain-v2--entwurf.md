@@ -1,6 +1,8 @@
 # Fortschritt: second-brain-v2 / entwurf
-Stand: 2026-11-29 (Start)
-- [ ] Recherche-Dateien lesen
-- [ ] Bestand zweites-gehirn lesen (README, FUER-KI, INHALT, Ordner)
-- [ ] _PLAN-STRUKTUR.md schreiben (Baum, Zuordnung ALT->NEU, Frontmatter, Begründung)
-Nächster Schritt: Recherche lesen
+Stand: 2026-11-29
+- [x] Recherche-Dateien gelesen (methoden, ki, tiktok)
+- [x] Bestand gelesen: README, FUER-KI, INHALT, PRUEFUNG, Überschriften aller 79 Dateien
+- [ ] _PLAN-STRUKTUR.md schreiben
+Entscheidungen bisher: Wurzel README/AGENTS/CLAUDE(@AGENTS)/index/ueber-mich/log; 00-inbox, 10-projekte, 20-bereiche
+(ich, entwicklung, musik, apps, alltag, gesundheit-und-psyche, geld-und-amt, beziehungen), 30-wissen, 40-quellen, 80-buendel, 90-archiv, 99-system.
+Nächster Schritt: Plan schreiben, Zuordnung per Skript prüfen (79 alte Dateien je genau einmal)

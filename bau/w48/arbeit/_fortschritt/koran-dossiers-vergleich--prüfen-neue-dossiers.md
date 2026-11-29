@@ -30,3 +30,5 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
   * A5: ʿAin Ghazal "rund 8500 Jahre" -> "rund 9000 Jahre (etwa 7200–6250 v. Chr.)" (Wikipedia)
   * A6: Karahan Tepe "rund 40 km" -> "rund 46 km östlich" (Wikipedia)
   * OK: Muna 67.800 (Nature Jan 2026, mehrere Medien), Mtoto 78.000, Peoples/Duda/Marlowe 2016, Sima 430.000, Eridu 18 Schichten
+- vorgeschichte A8–A14 gelesen: stimmig
+- vorgeschichte A15–A23 gelesen. Korrektur A17: Jabal Usays nicht christlich; al-ʾilāh nur für Zabad belegt -> umformulieren

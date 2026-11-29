@@ -19,5 +19,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] _bau/lieder-bauen.js -> daten/lieder.json (107 KB, 80 Lieder, Marken-Prüfung grün; IDs von 8 Artikeln = Listen-IDs)
 - [x] _bau/b-teile/01-kopf.js (Helfer, 40 SVG-Symbole b-*, 34 gezeichnete Fahnen)
 - [x] _bau/b-teile/02-welt.js (Länder-Kacheln+Filter+Suche, Land-Detail mit Gruß groß+Vorlesen, Zeitleiste UR{}, Was-dazugehört-Kacheln)
+- [x] 03-lieder.js (Geschichten-Karten, Alle Lieder mit Filtern, Kaufknöpfe, Download, Spieluhr), 04-rezepte.js (Regler, Schritt-Modus+WakeLock), 05-gedichte.js (Leseblatt, Vorleser strophenweise), 06-suche.js (Index über alles, window.WZB)
+- [x] _bau/bereiche-bauen.sh -> bereiche.js (node --check ok)
 ## Nächster Schritt
-- 03-lieder.js, dann 04-06; bereiche.js in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
+- app.js umbauen (_bau/patch3.py: alte Bereichs-Funktionen raus, Lader + window.WZ rein), index.html (Suche, Segmente Lieder, v=2), bereiche.css, sw.js wz-2 in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)

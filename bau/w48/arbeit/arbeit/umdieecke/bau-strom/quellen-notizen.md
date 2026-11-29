@@ -25,3 +25,51 @@
 
 ## USB-PD
 - E-Marker ab >3 A (>60 W), 5 A für 100 W bei 20 V. https://www.gamestar.de/artikel/was-ist-eigentlich-power-delivery,3434479.html
+
+## Recht auf Reparatur (mehr)
+- Verträge ab 31.7.2026; Gesetz in Kraft 23.7.2026; Reparatur statt Ersatz -> Gewährleistung +12 Monate (einmalig, 2->3 J.); eigener Anspruch ggü. Hersteller (auch nach Gewährleistung, gegen angemessenes Entgelt) nur für Anhang-II-Waren (Waschmaschine, Waschtrockner, Geschirrspüler ... ). AT: 1.10.2026.
+  https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/recht-auf-reparatur-mehr-rechte-seit-31-juli-2026-124253
+  https://www.evz.de/aktuelles/pressemitteilungen/recht-reparatur/
+  https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_de
+
+## USB-PD (mehr)
+- PPS seit PD 3.0: 3,3–21 V, 20-mV-Schritte, 50-mA-Strombegrenzung. EPR (PD 3.1): 28/36/48 V, bis 240 W (48 V × 5 A), 240-W-Kabel nötig; AVS 15–48 V in 100-mV-Schritten.
+  https://www.tomshardware.com/peripherals/usb/the-usb-power-delivery-pd-specification-everything-you-need-to-know-about-usb-pd
+  https://www.renesas.com/en/support/engineer-school/usb-power-delivery-02
+- 12 V ist optional (Pflicht-Festspannungen nur 5/9/15/20); fehlt 12 V, fällt Trigger auf 9 V oder 5 V zurück (Forum/hackaday).
+  https://hackaday.com/2023/01/09/all-about-usb-c-power-delivery
+  https://community.frame.work/t/60w-charger-12v-output/81007
+- Router per PD-Trigger 12 V: Beispiel 12 V/2,5 A = 30 W; Kabel oft max 12 V/3 A; 5,5×2,1 vs 5,5×2,5; Polarität am Etikett prüfen.
+  https://camper.help/fritzbox-auf-usb-c/
+  https://www.gl-inet.com/de/products/power-adapter-cable
+  https://www.berrybase.de/adafruit-usb-type-c-zu-pd-adapter-dc-hohlstecker-5.5mm-2.1mm-3a-9v-dc
+- Laptop per Powerbank: Laptop muss per USB-C laden; Watt (45/65/100/140) auf Originalnetzteil; >100 W braucht 240-W-EPR-Kabel; USB-A kein PD.
+  https://www.pcwelt.de/?p=2815125
+
+## Flugzeug
+- Lufthansa Group seit 15.1.2026: Powerbanks nur Handgepäck, max 2, 100–160 Wh mit Genehmigung, an Bord weder nutzen noch laden. Wh = mAh × 3,7 / 1000.
+  https://business.lufthansagroup.com/de/de/program/experts/news/power-banks-on-board--updated-regulations-from-january-2026.html
+
+## Balkon mehr
+- Kein Strom bei Netzausfall (NA-Schutz, VDE-AR-N 4105), nur Speicher mit Notstromfunktion an eigener Gerätesteckdose. https://www.homeandsmart.de/balkonkraftwerk-bei-stromausfall
+- Mieter: § 554 BGB privilegierte Maßnahme seit 17.10.2024 (Anspruch auf Erlaubnis, außer unzumutbar; Art der Ausführung kann Vermieter mitbestimmen). WEG ebenso (§ 20 WEG).
+  https://www.berliner-mieterverein.de/musterschreiben/balkonsolarkraftwerk/
+  https://www.haufe.de/id/beitrag/balkonkraftwerke-miete-HI15782642.html
+- DIN VDE V 0126-95 veröffentlicht 14.11.2025, gilt 1.12.2025: Schuko-Stecker zulässig bei normgerechter Anlage. https://www.immowelt.de/ratgeber/news/balkonkraftwerk-2026-was-bei-vermieter-schuko-stecker-und-800-watt-gilt
+
+## BBK
+- Batterie- oder Kurbelradio; geladene Powerbank; Vorrat 10 Tage (min. 3); DAB+ ersetzt UKW 2031–2037 -> DAB+-fähiges Radio.
+  https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
+  https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Ratgeber-Checkliste/ratgeber-checkliste_node.html
+  https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/In-der-Krise-informiert-sein/in-der-krise-informiert-sein_node.html
+
+## Dynamo
+- Nabendynamo ~3 W; USB-Lader ab ~11–20 km/h; Pufferakku sinnvoll; USB-Werk ~500 mA ab 18 km/h (test.de) – reicht für Navi mit Display knapp; NC-17 >6 W ab 25 km/h.
+  https://www.test.de/Fahrradladegeraet-Aufladen-beim-Abstrampeln-wie-gut-funktioniert-das-5020340-0/
+  https://gpsradler.de/ratgeber/gesucht-die-beste-stromversorgung-fuer-smartphones-am-fahrrad/
+  https://gpsradler.de/praxistest/cycle2charge-test/
+
+## Solar mobil
+- 20-W-Panel im Test nur ~5,4 W Spitze, 2,1 W bei Dunst (smartzone); Wolken/Fensterscheibe stark negativ; Ladeabbrüche bei Powerbank (macwelt).
+  https://www.smartzone.de/kroak-sp-01-20w-solarpanel-test/
+  https://www.macwelt.de/article/988397/solarladegeraete-strom-aus-der-sonne-aufs-iphone.html

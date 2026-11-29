@@ -1,7 +1,7 @@
 /* Weihnachtszeit – App-Logik (ohne Framework, ohne Build) */
 (function () {
   'use strict';
-  var VERSION = '1';
+  var VERSION = '2';
 
   // ---------- Kleine Helfer ----------
   var $ = function (s, w) { return (w || document).querySelector(s); };
@@ -489,278 +489,51 @@
   $$('[data-zu]').forEach(function (el) { el.addEventListener('click', schliesseBlatt); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') schliesseBlatt(); });
 
-  // ---------- Gerüste: Welt, Lieder, Rezepte, Gedichte ----------
+  // ---------- Bereiche (Welt, Lieder, Rezepte, Gedichte, Suche) ----------
+  // Ihr Code (bereiche.js) und Stil (bereiche.css) laden erst, wenn einer davon zum ersten Mal geöffnet wird.
   var filter = speicherLesen('wz-filter', {});
+  if (!filter || typeof filter !== 'object') filter = {};
   function filterSetzen(k, v) { filter[k] = v; speicherSchreiben('wz-filter', filter); }
-  function zurueck(href, text) { return '<a class="rund-knopf" href="' + href + '" data-zurueck aria-label="' + esc(text || 'Zurück') + '">' + ico('i-zurueck') + '</a>'; }
-  function liste(items, f) { return items.map(f).join(''); }
-  function abschnitt(titel, innen) { return '<div class="karte"><div class="abschnitt-titel" style="margin-top:0">' + esc(titel) + '</div>' + innen + '</div>'; }
-  function mitLaden(ziel, namen, f) {
-    ziel.innerHTML = '<div class="laden">Einen Moment …</div>';
-    Promise.all(namen.map(function (n) { return n.charAt(0) === '?' ? lade(n.slice(1), true) : lade(n); }))
-      .then(function (d) { f.apply(null, d); })
-      .catch(function () { ladeFehler(ziel, function () { mitLaden(ziel, namen, f); }); });
-  }
-  var SICHER = { belegt: 'belegt', umstritten: 'umstritten', legende: 'Legende' };
-
-  function zeigeWelt(rest) {
-    var ziel = $('#welt-inhalt');
-    var seg = rest[0] === 'ursprung' ? 'ursprung' : rest[0] === 'dazu' ? 'dazu' : 'laender';
-    $$('#v-welt .segmente a').forEach(function (a) { a.classList.toggle('aktiv', a.dataset.seg === seg); a.setAttribute('aria-selected', a.dataset.seg === seg); });
-    mitLaden(ziel, ['welt'], function (w) {
-      if (seg === 'laender' && rest[0] === 'land' && rest[1]) return landDetail(ziel, w, rest[1]);
-      if (seg === 'laender') return laenderListe(ziel, w);
-      if (seg === 'ursprung' && rest[1]) return ursprungDetail(ziel, w, rest[1]);
-      if (seg === 'ursprung') {
-        ziel.innerHTML = '<p class="hinweis-klein" style="margin-top:0">Woher die Bräuche kommen – ehrlich markiert: belegt, umstritten oder Legende.</p><div class="raster">' + liste(w.ursprung, function (u) {
-          return '<a class="karte" href="#welt/ursprung/' + u.id + '"><h3>' + esc(u.thema) + '</h3><p>' + esc(u.jahr) + ' · ' + esc(u.ort) + '</p><div class="zeile-klein"><span class="pille ' + u.sicherheit + '">' + (SICHER[u.sicherheit] || u.sicherheit) + '</span></div></a>';
-        }) + '</div>';
-        return;
-      }
-      if (rest[1]) return dazuDetail(ziel, w, rest[1]);
-      ziel.innerHTML = '<div class="raster">' + liste(w.dazu, function (d) {
-        return '<a class="karte" href="#welt/dazu/' + d.id + '"><h3>' + esc(d.thema) + '</h3><p>' + esc(d.text.length > 120 ? d.text.slice(0, 117).replace(/\s+\S*$/, '') + ' …' : d.text) + '</p></a>';
-      }) + '</div>';
-    });
-  }
-  function laenderListe(ziel, w) {
-    var regionen = [];
-    w.laender.forEach(function (l) { if (regionen.indexOf(l.region) < 0) regionen.push(l.region); });
-    var akt = filter.region && regionen.indexOf(filter.region) >= 0 ? filter.region : 'alle';
-    function zeichne() {
-      var l = w.laender.filter(function (x) { return akt === 'alle' || x.region === akt; });
-      $('.raster', ziel).innerHTML = liste(l, function (x) {
-        return '<a class="karte" href="#welt/land/' + x.iso2 + '"><span class="kuerzel">' + esc(x.iso2) + '</span><h3>' + esc(x.land) + '</h3><p class="gruss">' + esc(x.gruss) + '</p><div class="zeile-klein"><span>' + esc(x.datum) + '</span></div></a>';
-      });
-      $$('.chip', ziel).forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.r === akt); });
-    }
-    ziel.innerHTML = '<div class="chips">' + ['alle'].concat(regionen).map(function (r) { return '<button class="chip" type="button" data-r="' + esc(r) + '">' + (r === 'alle' ? 'Alle ' + w.laender.length : esc(r)) + '</button>'; }).join('') + '</div><div class="raster"></div>';
-    $$('.chip', ziel).forEach(function (c) { c.addEventListener('click', function () { akt = c.dataset.r; filterSetzen('region', akt); zeichne(); }); });
-    zeichne();
-  }
-  function landDetail(ziel, w, iso) {
-    var x = w.laender.filter(function (l) { return l.iso2 === iso; })[0];
-    if (!x) { ziel.innerHTML = '<div class="leer">Dieses Land gibt es hier nicht.</div>'; return; }
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#welt', 'Zurück zu den Ländern') + '<div><span class="marke">' + esc(x.region) + ' · ' + esc(x.datum) + '</span><h2>' + esc(x.land) + '</h2></div></div>' +
-      '<div class="karte"><p class="gruss" style="font-size:20px;margin:0">' + esc(x.gruss) + '</p>' + (x.gruss_umschrift ? '<p style="margin:4px 0 0;color:var(--text-leise)">gesprochen etwa: ' + esc(x.gruss_umschrift) + '</p>' : '') + '</div>' +
-      abschnitt('So wird gefeiert', '<p style="margin:0">' + esc(x.wie_man_feiert) + '</p>') +
-      (x.besonderheiten && x.besonderheiten.length ? abschnitt('Besonderheiten', '<ul>' + liste(x.besonderheiten, function (b) { return '<li>' + esc(b) + '</li>'; }) + '</ul>') : '') +
-      (x.typisches_essen && x.typisches_essen.length ? abschnitt('Typisches Essen', '<ul>' + liste(x.typisches_essen, function (b) { return '<li>' + esc(b) + '</li>'; }) + '</ul>') : '') +
-      (x.mythos ? '<div class="box-mythos"><strong>Mythos</strong>' + esc(x.mythos) + '</div>' : '') +
-      quellenHtml(x.quelle) + '</article>';
-  }
-  function ursprungDetail(ziel, w, id) {
-    var u = w.ursprung.filter(function (x) { return x.id === id; })[0];
-    if (!u) { ziel.innerHTML = '<div class="leer">Nicht gefunden.</div>'; return; }
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#welt/ursprung', 'Zurück zum Ursprung') + '<div><span class="marke">' + esc(u.jahr) + ' · ' + esc(u.ort) + '</span><h2>' + esc(u.thema) + '</h2></div></div>' +
-      '<div class="karte"><div class="zeile-klein" style="margin:0 0 8px"><span class="pille ' + u.sicherheit + '">' + (SICHER[u.sicherheit] || esc(u.sicherheit)) + '</span></div><p style="margin:0">' + esc(u.text) + '</p></div>' +
-      (u.hinweis ? '<div class="box-hinweis"><strong>Gut zu wissen</strong>' + esc(u.hinweis) + '</div>' : '') +
-      (u.mythos ? '<div class="box-mythos"><strong>Mythos</strong>' + esc(u.mythos) + '</div>' : '') +
-      quellenHtml(u.quelle) + '</article>';
-  }
-  function dazuDetail(ziel, w, id) {
-    var d = w.dazu.filter(function (x) { return x.id === id; })[0];
-    if (!d) { ziel.innerHTML = '<div class="leer">Nicht gefunden.</div>'; return; }
-    var verweis = d.verweis && d.verweis.indexOf('ursprung:') === 0 ? d.verweis.slice(9) : null;
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#welt/dazu', 'Zurück') + '<div><span class="marke">Was dazugehört</span><h2>' + esc(d.thema) + '</h2></div></div>' +
-      '<div class="karte"><p style="margin:0">' + esc(d.text) + '</p></div>' +
-      (d.hinweis ? '<div class="box-hinweis"><strong>Gut zu wissen</strong>' + esc(d.hinweis) + '</div>' : '') +
-      (d.mythos ? '<div class="box-mythos"><strong>Mythos</strong>' + esc(d.mythos) + '</div>' : '') +
-      (verweis ? '<div class="knopf-reihe"><a class="knopf" href="#welt/ursprung/' + esc(verweis) + '">' + ico('i-stern') + 'Mehr zum Ursprung</a></div>' : '') +
-      quellenHtml(d.quelle) + '</article>';
-  }
-
-  // Lieder: daten/lieder.json ist optional (große Liederliste folgt). Fehlt sie, zeigen wir die 10 Lied-Geschichten.
+  // Liederliste (daten/lieder.json): { lieder: [...] } oder Liste
   function liederListe(roh) {
     if (!roh) return [];
-    var l = Array.isArray(roh) ? roh : (roh.lieder || roh.titel_liste || []);
-    return (Array.isArray(l) ? l : []).filter(function (x) { return x && (x.titel || x.title); }).map(function (x, i) {
-      return { id: x.id || ('lied-' + i), titel: x.titel || x.title, jahr: x.jahr || null, interpret: x.interpret || x.original_interpret || null, roh: x };
+    var l = Array.isArray(roh) ? roh : (roh.lieder || []);
+    return (Array.isArray(l) ? l : []).filter(function (x) { return x && x.titel; }).map(function (x, i) {
+      return { id: x.id || ('lied-' + i), titel: x.titel, jahr: x.jahr || null, interpret: x.interpret || null };
     });
   }
-  function zeigeLieder(rest) {
-    var ziel = $('#lieder-inhalt');
-    stoppeMelodie();
-    mitLaden(ziel, ['lieder-artikel', '?lieder'], function (artikel, gross) {
-      var alle = liederListe(gross);
-      if (rest[0] === 'suche') return liederSuche(ziel, artikel, alle, rest.slice(1).join('/'));
-      if (rest[0]) {
-        var a = artikel.filter(function (x) { return x.id === rest[0]; })[0];
-        if (a) return liedDetail(ziel, a);
-        var g = alle.filter(function (x) { return x.id === rest[0]; })[0];
-        if (g) return liedKurz(ziel, g);
-        ziel.innerHTML = '<div class="leer">Dieses Lied gibt es hier noch nicht.</div>'; return;
-      }
-      $('#lieder-sub').textContent = alle.length ? alle.length + ' Lieder und 10 Lied-Geschichten' : 'Wie die bekanntesten Weihnachtslieder entstanden';
-      var html = '';
-      if (!alle.length) html += '<p class="hinweis-klein" style="margin-top:0">Die große Liederliste wird gerade zusammengestellt. Hier schon die Geschichten von zehn berühmten Liedern.</p>';
-      html += '<div class="abschnitt-titel">Lied-Geschichten</div><div class="raster">' + liste(artikel, liedKarte) + '</div>';
-      if (alle.length) html += '<div class="abschnitt-titel">Alle Lieder</div><div class="raster">' + liste(alle, function (x) {
-        var hatArtikel = artikel.some(function (a) { return a.id === x.id; });
-        return '<a class="karte" href="#lieder/' + encodeURIComponent(x.id) + '"><h3>' + esc(x.titel) + '</h3><p>' + esc([x.interpret, x.jahr].filter(Boolean).join(' · ')) + '</p>' + (hatArtikel ? '<div class="zeile-klein"><span class="pille belegt">Geschichte</span></div>' : '') + '</a>';
-      }) + '</div>';
-      ziel.innerHTML = html;
-    });
-  }
-  function liedKarte(a) {
-    var frei = /gemeinfrei/.test(a.rechte || '') && !/^Geschützt/.test(a.rechte || '');
-    return '<a class="karte" href="#lieder/' + a.id + '"><h3>' + esc(a.titel) + '</h3><p>' + esc(a.kurz) + '</p><div class="zeile-klein">' +
-      '<span class="pille ' + (frei ? 'belegt' : 'umstritten') + '">' + (frei ? 'gemeinfrei' : 'geschützt') + '</span>' + (a.noten && a.noten.length ? '<span>' + ico('i-lied') + 'Melodie zum Anhören</span>' : '') + '</div></a>';
-  }
-  function liederSuche(ziel, artikel, alle, q) {
-    var norm = function (s) { return String(s || '').toLowerCase().replace(/[^a-zäöüß0-9]+/g, ' ').trim(); };
-    var z = norm(q);
-    var tA = artikel.filter(function (a) { return norm(a.titel).indexOf(z) >= 0 || z.indexOf(norm(a.titel)) >= 0; });
-    var tG = alle.filter(function (a) { return norm(a.titel).indexOf(z) >= 0; });
-    ziel.innerHTML = '<div class="detail"><div class="detail-kopf">' + zurueck('#lieder', 'Alle Lieder') + '<div><span class="marke">Lied gesucht</span><h2>' + esc(q) + '</h2></div></div>' +
-      (tA.length || tG.length ? '<div class="raster">' + liste(tA, liedKarte) + liste(tG, function (x) { return '<a class="karte" href="#lieder/' + encodeURIComponent(x.id) + '"><h3>' + esc(x.titel) + '</h3></a>'; }) + '</div>'
-        : '<div class="karte"><p style="margin:0">Zu „' + esc(q) + '“ gibt es hier noch keinen Eintrag. Das Lied kommt mit der großen Liederliste dazu.</p></div>') + '</div>';
-  }
-  function liedKurz(ziel, g) {
-    var r = g.roh, extra = '';
-    ['hinweis', 'kurz', 'info', 'text'].forEach(function (k) { if (typeof r[k] === 'string') extra += '<p style="margin:0 0 8px">' + esc(r[k]) + '</p>'; });
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#lieder', 'Alle Lieder') + '<div><span class="marke">' + esc([g.interpret, g.jahr].filter(Boolean).join(' · ') || 'Lied') + '</span><h2>' + esc(g.titel) + '</h2></div></div>' +
-      (extra ? '<div class="karte">' + extra + '</div>' : '') + quellenHtml(r.quellen || r.quelle) + '</article>';
-  }
-  function liedDetail(ziel, a) {
-    var b = a.bekannte_aufnahme;
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#lieder', 'Alle Lieder') + '<div><span class="marke">Lied-Geschichte</span><h2>' + esc(a.titel) + '</h2></div></div>' +
-      '<div class="karte"><p style="margin:0;font-size:17px">' + esc(a.kurz) + '</p></div>' +
-      (a.noten && a.noten.length ? '<div class="karte"><div class="abschnitt-titel" style="margin-top:0">Melodie</div>' + liste(a.noten, function (n, i) {
-        return '<div class="melodie" style="margin-top:' + (i ? 12 : 4) + 'px"><button class="knopf" type="button" data-noten="' + esc(n.datei) + '">' + ico('i-spielen') + '<span>Anhören</span></button><span style="flex:1;min-width:180px;color:var(--text-leise);font-size:14px">' + esc(n.inhalt) + '</span></div>' +
-          '<p class="vers liedtext" data-text-fuer="' + esc(n.datei) + '" style="font-size:16px" hidden></p>';
-      }) + '<p class="hinweis-klein" style="text-align:left;margin:10px 0 0">Einfacher Spieluhr-Klang aus den Noten. Kein Ton? Am iPhone den Lautlos-Schalter prüfen.</p></div>' : '') +
-      liste(a.text || [], function (t) { return abschnitt(t.abschnitt, '<p style="margin:0">' + esc(t.absatz) + '</p>'); }) +
-      (a.zeitleiste && a.zeitleiste.length ? abschnitt('Zeitleiste', '<ol class="zeitleiste">' + liste(a.zeitleiste, function (z) { return '<li><span class="jahr">' + esc(z.jahr) + '</span><span>' + esc(z.ereignis) + '</span></li>'; }) + '</ol>') : '') +
-      (b ? abschnitt('Berühmte Aufnahme', '<p style="margin:0">' + esc(b.interpret) + ' (' + esc(b.jahr) + ')' + (b.chart && b.chart.platz ? ' – Platz ' + esc(b.chart.platz) + ' in ' + esc(b.chart.land) : '') + '</p>' + (b.hinweis ? '<p style="margin:6px 0 0;color:var(--text-leise)">' + esc(b.hinweis) + '</p>' : '')) : '') +
-      (a.bilder && a.bilder.length ? abschnitt('Bilder', '<div class="bilder">' + liste(a.bilder, function (bi) {
-        return '<figure><a href="' + esc(bi.seite) + '" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="' + esc(bi.datei_url) + '" alt="' + esc(bi.titel) + '"></a><figcaption>' + esc(bi.titel) + ' · ' + esc(bi.urheber) + ' · ' + esc(bi.lizenz) + '</figcaption></figure>';
-      }) + '</div>') : '') +
-      (a.rechte ? '<div class="box-hinweis"><strong>Rechte</strong>' + esc(a.rechte) + '</div>' : '') +
-      (a.offen && a.offen.length ? '<div class="box-mythos"><strong>Noch nicht ganz geklärt</strong><ul style="margin:4px 0 0">' + liste(a.offen, function (o) { return '<li>' + esc(o) + '</li>'; }) + '</ul></div>' : '') +
-      quellenHtml(a.quellen) + '</article>';
-    $$('[data-noten]', ziel).forEach(function (k) { k.addEventListener('click', function () { spieleMelodie(k); }); });
-    $$('.bilder img', ziel).forEach(function (im) {
-      im.addEventListener('error', function () { var a = im.parentNode, d = document.createElement('div'); d.className = 'bild-fehlt'; d.textContent = 'Bild nur mit Internet'; a.parentNode.replaceChild(d, a); });
-    });
-  }
-
-  // Spieluhr: liest die MusicXML-Melodie und spielt sie mit Web Audio (erst beim Antippen geladen)
-  var audio = null, melodie = null;
-  function stoppeMelodie() {
-    if (!melodie) return;
-    try { melodie.quellen.forEach(function (o) { o.stop(); }); } catch (e) { /* schon zu Ende */ }
-    clearTimeout(melodie.timer);
-    if (melodie.knopf) { melodie.knopf.innerHTML = ico('i-spielen') + '<span>Anhören</span>'; }
-    melodie = null;
-  }
-  function spieleMelodie(knopf) {
-    var lief = melodie && melodie.knopf === knopf;
-    stoppeMelodie();
-    if (lief) return;
-    var Ctx = window.AudioContext || window.webkitAudioContext;
-    if (!Ctx) { hinweis('Dieser Browser kann keine Töne erzeugen.'); return; }
-    if (!audio) audio = new Ctx();
-    if (audio.state === 'suspended') audio.resume();
-    var datei = knopf.dataset.noten;
-    knopf.innerHTML = ico('i-halt') + '<span>Stopp</span>';
-    var dieses = melodie = { knopf: knopf, quellen: [], timer: 0 };
-    fetch('daten/' + datei).then(function (r) { if (!r.ok) throw new Error(); return r.text(); }).then(function (xml) {
-      if (melodie !== dieses) return;
-      var doc = new DOMParser().parseFromString(xml, 'application/xml');
-      var tempo = 0, div = 1, t = audio.currentTime + 0.15, start = t, silben = [];
-      var STUFE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
-      var noten = doc.querySelectorAll('measure > note, measure > direction sound, measure > sound, measure > attributes divisions');
-      Array.prototype.forEach.call(noten, function (el) {
-        if (el.tagName === 'divisions') { div = +el.textContent || 1; return; }
-        if (el.tagName === 'sound') { if (el.getAttribute('tempo')) tempo = +el.getAttribute('tempo'); return; }
-        if (el.querySelector('chord') || el.querySelector('grace')) return;
-        var dauer = (+((el.querySelector('duration') || {}).textContent || 0)) / div * 60 / (tempo || 96);
-        var p = el.querySelector('pitch');
-        var bindeEnde = !!el.querySelector('tie[type="stop"]');
-        if (p && !bindeEnde) {
-          var midi = 12 * (+p.querySelector('octave').textContent + 1) + STUFE[p.querySelector('step').textContent] + (+((p.querySelector('alter') || {}).textContent || 0));
-          var f = 440 * Math.pow(2, (midi - 69) / 12);
-          var halt = dauer;
-          var nach = el.nextElementSibling;
-          if (el.querySelector('tie[type="start"]') && nach && nach.querySelector && nach.querySelector('duration')) halt += (+nach.querySelector('duration').textContent) / div * 60 / (tempo || 96);
-          [[1, 'triangle', 0.22], [2, 'sine', 0.05]].forEach(function (s) {
-            var o = audio.createOscillator(), g = audio.createGain();
-            o.type = s[1]; o.frequency.value = f * s[0];
-            g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(s[2], t + 0.012);
-            g.gain.exponentialRampToValueAtTime(0.0001, t + Math.max(0.25, halt * 1.1));
-            o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + Math.max(0.3, halt * 1.1) + 0.05);
-            dieses.quellen.push(o);
-          });
-        }
-        var ly = el.querySelector('lyric[number="1"] text') || el.querySelector('lyric text');
-        if (ly) { var sy = (el.querySelector('lyric syllabic') || {}).textContent || 'single'; silben.push({ t: ly.textContent, s: sy }); }
-        t += dauer;
+  var bereicheVersprechen = null;
+  function bereicheLaden() {
+    if (window.WZB) return Promise.resolve(window.WZB);
+    if (!bereicheVersprechen) {
+      bereicheVersprechen = new Promise(function (ok, nein) {
+        var offen = 2, css = document.createElement('link'), js = document.createElement('script');
+        function eins() { if (--offen === 0) { if (window.WZB) ok(window.WZB); else { bereicheVersprechen = null; nein(new Error('bereiche')); } } }
+        css.rel = 'stylesheet'; css.href = 'bereiche.css?v=' + VERSION; css.onload = eins; css.onerror = eins; // ohne Stil geht es trotzdem weiter
+        js.src = 'bereiche.js?v=' + VERSION; js.async = true; js.onload = eins;
+        js.onerror = function () { bereicheVersprechen = null; js.remove(); nein(new Error('bereiche.js')); };
+        document.head.appendChild(css); document.head.appendChild(js);
       });
-      var tx = $('[data-text-fuer="' + datei.replace(/"/g, '') + '"]');
-      if (tx && silben.length) {
-        tx.textContent = silben.map(function (s) { return s.t + (s.s === 'begin' || s.s === 'middle' ? '-' : ' '); }).join('').replace(/- /g, '-').replace(/-(?=\S)/g, '').replace(/\s+/g, ' ').trim();
-        tx.hidden = false;
-      }
-      dieses.timer = setTimeout(function () { if (melodie === dieses) stoppeMelodie(); }, (t - start + 0.6) * 1000);
-    }).catch(function () { if (melodie === dieses) { stoppeMelodie(); hinweis('Die Noten konnten nicht geladen werden.'); } });
+    }
+    return bereicheVersprechen;
   }
-
-  var KATEGORIEN = { plaetzchen: 'Plätzchen', gebaeck: 'Gebäck', kuchen: 'Kuchen', dessert: 'Desserts', getraenk: 'Getränke', hauptgericht: 'Festessen' };
-  function zeigeRezepte(rest) {
-    var ziel = $('#rezepte-inhalt');
-    mitLaden(ziel, ['rezepte'], function (rz) {
-      if (rest[0]) return rezeptDetail(ziel, rz, rest[0]);
-      var kats = []; rz.forEach(function (r) { if (kats.indexOf(r.kategorie) < 0) kats.push(r.kategorie); });
-      var akt = filter.kat && kats.indexOf(filter.kat) >= 0 ? filter.kat : 'alle';
-      ziel.innerHTML = '<div class="chips">' + ['alle'].concat(kats).map(function (k) { return '<button class="chip" type="button" data-k="' + k + '">' + (k === 'alle' ? 'Alle ' + rz.length : (KATEGORIEN[k] || k)) + '</button>'; }).join('') + '</div><div class="raster"></div>';
-      function zeichne() {
-        $('.raster', ziel).innerHTML = liste(rz.filter(function (r) { return akt === 'alle' || r.kategorie === akt; }), function (r) {
-          return '<a class="karte" href="#rezepte/' + r.id + '"><h3>' + esc(r.name) + '</h3><p>' + esc(r.kurz) + '</p><div class="zeile-klein"><span>' + ico('i-uhr') + esc(zeitText(r.zeit_min)) + '</span><span>' + esc(r.schwierigkeit) + '</span>' +
-            (r.nur_erwachsene ? '<span class="pille alkohol">mit Alkohol</span>' : '') + '</div></a>';
-        });
-        $$('.chip', ziel).forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.k === akt); });
-      }
-      $$('.chip', ziel).forEach(function (c) { c.addEventListener('click', function () { akt = c.dataset.k; filterSetzen('kat', akt); zeichne(); }); });
-      zeichne();
-    });
+  function bereich(name) {
+    return function zeige(rest) {
+      if (window.WZB) return window.WZB[name](rest);
+      var ziel = $('#' + name + '-inhalt'), hash = location.hash;
+      ziel.innerHTML = '<div class="laden">Einen Moment …</div>';
+      bereicheLaden().then(function (B) { if (location.hash === hash) B[name](rest); })
+        .catch(function () { ladeFehler(ziel, function () { zeige(rest); }); });
+    };
   }
-  function zeitText(min) { if (!min) return ''; if (min < 60) return min + ' Min.'; var h = Math.floor(min / 60), m = min % 60; return h + ' Std.' + (m ? ' ' + m + ' Min.' : ''); }
-  function rezeptDetail(ziel, rz, id) {
-    var r = rz.filter(function (x) { return x.id === id; })[0];
-    if (!r) { ziel.innerHTML = '<div class="leer">Rezept nicht gefunden.</div>'; return; }
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#rezepte', 'Alle Rezepte') + '<div><span class="marke">' + esc(KATEGORIEN[r.kategorie] || r.kategorie) + ' · ' + esc(r.land) + '</span><h2>' + esc(r.name) + '</h2></div></div>' +
-      '<div class="karte"><p style="margin:0;font-size:17px">' + esc(r.kurz) + '</p><div class="zeile-klein"><span>' + ico('i-uhr') + esc(zeitText(r.zeit_min)) + '</span><span>' + esc(r.portionen) + '</span><span>' + esc(r.schwierigkeit) + '</span>' + (r.nur_erwachsene ? '<span class="pille alkohol">mit Alkohol – nur für Erwachsene</span>' : '') + '</div></div>' +
-      abschnitt('Zutaten', '<ul class="zutaten">' + liste(r.zutaten || [], function (z) { return '<li><span class="menge">' + esc([z.menge, z.einheit].filter(Boolean).join(' ')) + '</span><span>' + esc(z.zutat) + '</span></li>'; }) + '</ul>') +
-      abschnitt('Zubereitung', '<ol class="schritte">' + liste(r.schritte || [], function (s) { return '<li>' + esc(s) + '</li>'; }) + '</ol>') +
-      (r.hinweis ? '<div class="box-hinweis"><strong>Hinweis</strong>' + esc(r.hinweis) + '</div>' : '') +
-      (r.herkunft ? abschnitt('Herkunft', '<p style="margin:0">' + esc(r.herkunft) + '</p>') : '') +
-      quellenHtml(r.quellen) + '</article>';
-  }
-
-  function zeigeGedichte(rest) {
-    var ziel = $('#gedichte-inhalt');
-    mitLaden(ziel, ['gedichte'], function (gd) {
-      if (rest[0]) return gedichtDetail(ziel, gd, rest[0]);
-      var de = gd.filter(function (g) { return g.sprache === 'de'; }), en = gd.filter(function (g) { return g.sprache !== 'de'; });
-      var karte = function (g) { return '<a class="karte" href="#gedichte/' + g.id + '"><h3>' + esc(g.titel) + '</h3><p>' + esc(g.autor) + (g.jahr ? ' · ' + esc(g.jahr) : '') + '</p></a>'; };
-      ziel.innerHTML = '<div class="abschnitt-titel">Deutsch</div><div class="raster">' + liste(de, karte) + '</div>' + (en.length ? '<div class="abschnitt-titel">Englisch</div><div class="raster">' + liste(en, karte) + '</div>' : '') +
-        '<p class="hinweis-klein">Alle Gedichte sind gemeinfrei – ihre Verfasser starben vor mehr als 70 Jahren.</p>';
-    });
-  }
-  function gedichtDetail(ziel, gd, id) {
-    var g = gd.filter(function (x) { return x.id === id; })[0];
-    if (!g) { ziel.innerHTML = '<div class="leer">Gedicht nicht gefunden.</div>'; return; }
-    var abgleich = g.abgleich === 'teil' ? 'Der Wortlaut wurde ganz oder teilweise mit einem Abdruck verglichen.' : 'Der Wortlaut folgt der gängigen gemeinfreien Fassung und wurde noch nicht Zeile für Zeile mit dem Original verglichen.';
-    ziel.innerHTML = '<article class="detail"><div class="detail-kopf">' + zurueck('#gedichte', 'Alle Gedichte') + '<div><span class="marke">' + esc(g.autor) + (g.lebensdaten ? ' (' + esc(g.lebensdaten) + ')' : '') + (g.jahr ? ' · ' + esc(g.jahr) : '') + '</span><h2>' + esc(g.titel) + '</h2></div></div>' +
-      (g.kurz ? '<p style="margin:4px 2px 2px;color:var(--text-leise);font-style:italic">' + esc(g.kurz) + '</p>' : '') +
-      '<div class="karte"><p class="vers"' + (g.sprache !== 'de' ? ' lang="' + esc(g.sprache) + '"' : '') + '>' + esc(g.text) + '</p></div>' +
-      '<div class="box-hinweis"><strong>Zum Text</strong>' + esc(abgleich) + (g.erstdruck ? ' Erstdruck: ' + esc(g.erstdruck) + '.' : '') + '</div>' +
-      quellenHtml([g.beleg, g.wikisource ? { url: g.wikisource, titel: 'Zum Gegenlesen' } : null]) + '</article>';
-  }
+  window.WZ = {
+    $: $, $$: $$, esc: esc, ico: ico, host: host, quellenHtml: quellenHtml, hinweis: hinweis, lade: lade, ladeFehler: ladeFehler,
+    filter: filter, filterSetzen: filterSetzen, speicherLesen: speicherLesen, speicherSchreiben: speicherSchreiben,
+    oeffneBlatt: oeffneBlatt, schliesseBlatt: schliesseBlatt, heute: heute, ausTn: ausTn, datumLang: datumLang, version: VERSION
+  };
 
   // ---------- Router ----------
-  var ANSICHTEN = { kranz: function () { zeigeStart(); }, kalender: zeigeKalender, welt: zeigeWelt, lieder: zeigeLieder, rezepte: zeigeRezepte, gedichte: zeigeGedichte };
+  var ANSICHTEN = { kranz: function () { zeigeStart(); }, kalender: zeigeKalender, welt: bereich('welt'), lieder: bereich('lieder'), rezepte: bereich('rezepte'), gedichte: bereich('gedichte'), suche: bereich('suche') };
   var scrollPos = {}, letzterHash = null, vorletzterHash = null;
   function route() {
     var h = location.hash.replace(/^#\/?/, '');
@@ -770,7 +543,7 @@
     if (letzterHash != null) scrollPos[letzterHash] = window.scrollY;
     vorletzterHash = letzterHash; letzterHash = location.hash || '#kranz';
     schliesseBlatt();
-    if (name !== 'lieder') stoppeMelodie();
+    if (window.WZB) window.WZB.stoppe();
     $$('.ansicht').forEach(function (s) { s.hidden = s.dataset.ansicht !== name; });
     $$('.tabs a').forEach(function (a) { var an = a.dataset.tab === name; a.classList.toggle('aktiv', an); if (an) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     ANSICHTEN[name](rest);

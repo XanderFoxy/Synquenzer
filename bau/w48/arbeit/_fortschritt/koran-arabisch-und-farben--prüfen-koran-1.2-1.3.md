@@ -28,3 +28,8 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
 - arbeit/koran/werkzeug/orient.js = App-Fassung (Juzʾ-Traditionsnamen 1–30, Ordnungszahlen الأول…الثلاثون/التلاتين, Alias تبارك=67, ن=68,
   Eingabe länger als Name). bau.py kopiert diese bevorzugt (Patch im arabisch_kopieren). Tests: p2_orient 149/149, Original test-orient 65/65.
 ## Nächster Schritt: Browser-Prüfung p4_browser.cjs (Render 50 Verse, RTL 3 Größen, Sprungfeld UI, Ortszeile, Netz-Sprünge+Rückweg, Leistung, Offline)
+## (4) Browser-Prüfung p4_browser.cjs – Lauf 1 (p4_lauf1.txt): Render 50/50 = Tanzil, Ortszeilen, Seite 604, Sprungfeld, Netz-Sprünge
+  + Rückweg (Leiste, Browser-Zurück, Krümel) 12/12 Ziele richtig, Leistung/Offline ok. Befund nur Tippflächen (a.chip 36, kat-chip 30).
+- Fixes stil.css: a.chip/kat-chip unsichtbarer Tipp-Rand (::after), .chips.zeile a.chip 44 px; Legende-Etiketten im Arabisch-Modus wieder
+  deutsche Schrift; Querformat arabisch: Schiene rechts (gespiegelt). app.js: Legende-Satz zu den strengeren Netz-Regeln.
+## Nächster Schritt: bau.py, p4 Lauf 2 + Fotos ansehen, dann Über-Text Sprungfeld-Beispiele, FASSUNG 1.3.1, alle Tests, Bericht

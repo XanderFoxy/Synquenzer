@@ -122,7 +122,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Ein unzuverlässiger Ich-Erzähler, der sich selbst analysiert und dabei nichts begreift – Psychoanalyse als Komödie.",
     "gegenueber": "Ulysses ist ein Kraftakt; Zeno ist genauso modern, aber leicht und witzig zu lesen.",
-    "beleg": "Perlentaucher zur Manesse-Ausgabe 2011 (FAZ: Hochgenuss); Penguin-Leseprobe zur Verbindung Joyce–Svevo."
+    "beleg": "Auf der Bokklubben-Liste 2002; Perlentaucher zur Manesse-Ausgabe 2011 (FAZ: Hochgenuss); Penguin-Leseprobe zur Verbindung Joyce–Svevo."
    },
    "worauf_die_leute_schwoeren": "Sinngemäß: Das lustigste Buch über Raucher, Ehemänner und Ausreden, das je geschrieben wurde. (sinngemäß aus Wissen)",
    "links": links("Zenos Gewissen", "Italo Svevo")
@@ -142,7 +142,7 @@ KATEGORIEN = [
   "worauf_achten": ["Einen Begleiter oder kommentierte Ausgabe nutzen – Joyce steckt voller Anspielungen.", "Nicht abschrecken lassen: Kapitel einzeln genießen, schwierige Stellen überspringen ist erlaubt."],
   "vermeiden": ["Ulysses als allerersten Klassiker überhaupt – erst Kürzeres der Moderne lesen"],
   "quellen": [
-   Q_MODLIB,
+   Q_MODLIB, Q_BOKKLUBBEN,
    q("Suhrkamp Logbuch: Harald Beck über die Revision der Ulysses-Übersetzung", "https://logbuch-suhrkamp.de/harald-beck/uebersetzen-ist-ein-asymptotisches-handwerk", "verlag"),
    q("Perlentaucher: Svevo, Zenos Gewissen (Manesse 2011)", "https://www.perlentaucher.de/buch/italo-svevo/zenos-gewissen-roman-2011.html", "rezension"),
    q("Project Gutenberg: Ulysses (englisches Original)", "https://www.gutenberg.org/ebooks/4300", "gemeinfrei_text")
@@ -166,7 +166,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Wunder und Alltag stehen gleichberechtigt nebeneinander – niemand im Dorf wundert sich, wenn es jahrelang regnet oder eine Frau in den Himmel auffährt.",
     "gegenueber": "Europäische Fantastik trennt Traum und Wirklichkeit; hier sind sie eins, erzählt mit der Stimme einer Großmutter.",
-    "beleg": "Bokklubben-Liste 2002; Perlentaucher zur Ploetz-Neuübersetzung; Verkaufsschätzungen laut Presseberichten zur Serienverfilmung."
+    "beleg": "Perlentaucher zur Ploetz-Neuübersetzung; Verkaufsschätzungen laut Presseberichten zur Serienverfilmung; Nobelpreis 1982 (aus Wissen)."
    },
    "links": links("Hundert Jahre Einsamkeit", "García Márquez")
   },
@@ -194,7 +194,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Ein ganzer Roman aus Stimmen von Verstorbenen, in Bruchstücken erzählt – an einem Abend gelesen, monatelang im Kopf.",
     "gegenueber": "Hundert Jahre Einsamkeit ist ausladend; Pedro Páramo ist die verdichtete, düstere Urform des magischen Realismus.",
-    "beleg": "Falter und Perlentaucher (García Márquez kannte es auswendig; Ploetz-Neuübersetzung 2008)."
+    "beleg": "Auf der Bokklubben-Liste 2002; Falter und Perlentaucher (García Márquez kannte es auswendig; Ploetz-Neuübersetzung 2008)."
    },
    "worauf_die_leute_schwoeren": "Sinngemäß: Beim zweiten Lesen versteht man erst, wie genau alles gebaut ist – also gleich zweimal lesen. (sinngemäß aus Wissen)",
    "links": links("Pedro Páramo", "Juan Rulfo")
@@ -239,7 +239,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Ein vollständiges Bild des Alltagslebens einer Großfamilie des 18. Jahrhunderts – vom Essen über Medizin bis zur Dichtkunst – mit großer psychologischer Feinheit.",
     "gegenueber": "Die anderen klassischen Romane Chinas (Reise nach dem Westen, Die Räuber vom Liangshan-Moor, Die Drei Reiche) sind Abenteuer- und Heldenerzählungen; dieser ist ein Familien- und Gesellschaftsroman.",
-    "beleg": "Bokklubben-Liste 2002; OAG Hamburg (Nachruf auf Rainer Schwarz: erste vollständige deutsche Übersetzung); Europäischer Universitätsverlag."
+    "beleg": "OAG Hamburg (Nachruf auf Rainer Schwarz: erste vollständige deutsche Übersetzung); Europäischer Universitätsverlag; Rang als Höhepunkt des klassischen Romans ist Konsens der Sinologie (aus Wissen)."
    },
    "links": links("Der Traum der roten Kammer", "Cao Xueqin")
   },
@@ -288,7 +288,6 @@ KATEGORIEN = [
   "worauf_achten": ["Gekürzt (Kuhn) oder vollständig (Schwarz/Woesler)? Vor dem Kauf prüfen.", "Personenverzeichnis nutzen – es gibt Hunderte Figuren."],
   "vermeiden": ["Billige Ausgaben ohne Angabe, ob gekürzt"],
   "quellen": [
-   Q_BOKKLUBBEN,
    q("OAG Hamburg (NOAG 2007): Rainer Schwarz zur vollständigen Übersetzung", "https://www.oag.uni-hamburg.de/noag/noag-181-182-2007/noag2007-11.pdf", "studie"),
    q("Europäischer Universitätsverlag: Der Traum der Roten Kammer", "https://universitaetsverlag.com/9783865150103.html", "verlag"),
    q("NOAG 1994: Rezension der Lu-Xun-Werkausgabe (Unionsverlag)", "https://www.oag.uni-hamburg.de/noag/noag-155-156-1994/noag-1994-rez-01.pdf", "rezension"),
@@ -314,7 +313,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Psychologisch feines Erzählen über Gefühle, Vergänglichkeit und Schönheit – im 11. Jahrhundert, in einer Länge von über 50 Kapiteln.",
     "gegenueber": "Europäische Literatur dieser Zeit besteht vor allem aus Heldenepen und Heiligenlegenden; Genji ist ein Roman über Innenleben.",
-    "beleg": "Bokklubben-Liste 2002; Perlentaucher zur Manesse-Neuausgabe; Nachruf auf Oscar Benl (Uni Hamburg: erster Abendländer mit vollständiger Übersetzung)."
+    "beleg": "Perlentaucher zur Manesse-Neuausgabe; Nachruf auf Oscar Benl (Uni Hamburg: erster Abendländer mit vollständiger Übersetzung)."
    },
    "links": links("Die Geschichte vom Prinzen Genji", "Murasaki Shikibu")
   },
@@ -362,7 +361,6 @@ KATEGORIEN = [
   "worauf_achten": ["Viele Figuren tragen Titel statt Namen – Ausgaben mit Personenliste und Anmerkungen wählen."],
   "vermeiden": [],
   "quellen": [
-   Q_BOKKLUBBEN,
    q("Perlentaucher: Murasaki Shikibu, Die Geschichte vom Prinzen Genji (Manesse 2014)", "https://www.perlentaucher.de/buch/murasaki-shikibu/die-geschichte-vom-prinzen-genji.html", "rezension"),
    q("Universität Hamburg: Nachruf auf Oscar Benl", "https://www.aai.uni-hamburg.de/japan/ueber-die-abteilung/medien-geschichte/benl-nachruf.pdf", "studie"),
    q("Penguin/Manesse: Sei Shonagon, Kopfkissenbuch", "https://www.penguin.de/buecher/sei-shonagon-kopfkissenbuch/buch/9783717523147", "verlag"),
@@ -388,7 +386,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Verbindet Kriegsepos, Familiendrama, Philosophie und Religionslehre zu einem einzigen Werk – sinngemäß heißt es darin, was hier nicht steht, gibt es nirgends.",
     "gegenueber": "Das Ramayana ist kürzer und geradliniger (ein Held, eine Rettung); Homers Epen enthalten keine ausgearbeitete Philosophie.",
-    "beleg": "Bokklubben-Liste 2002 (Mahabharata); Verlagsangaben zur Simson-Ausgabe (relbib-Katalog)."
+    "beleg": "Verlagsangaben zur Simson-Ausgabe (relbib-Katalog); Umfang und Stellung der Bhagavad Gita sind Lexikonwissen (aus Wissen)."
    },
    "links": links("Mahabharata", "Georg von Simson")
   },
@@ -438,7 +436,6 @@ KATEGORIEN = [
   "worauf_achten": ["Fast alle deutschen Ausgaben sind Auswahlen oder Nacherzählungen – vor dem Kauf prüfen, was enthalten ist."],
   "vermeiden": ["Esoterik-Ausgaben ohne Angabe von Übersetzer und Vorlage"],
   "quellen": [
-   Q_BOKKLUBBEN,
    q("relbib: Mahābhārata – Die große Erzählung von den Bhāratas (Simson)", "https://relbib.de/Record/1607014947", "katalog"),
    q("sacred-texts.com: The Mahabharata (Ganguli)", "https://sacred-texts.com/hin/maha/", "gemeinfrei_text"),
    q("Wikipedia: Kisari Mohan Ganguli", "https://en.wikipedia.org/wiki/Kisari_Mohan_Ganguli", "lexikon"),

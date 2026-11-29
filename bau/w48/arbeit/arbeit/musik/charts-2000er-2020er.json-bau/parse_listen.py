@@ -2,7 +2,7 @@ import json,re,datetime
 # parse_listen.py -> nr1_alle.json (Nr.-1-Singles 2000-2026 zusammengefasst), jahr_top10.json
 def nocom(s): return re.sub(r'<!--.*?-->','',s,flags=re.S)
 def clean(s):
-    s=nocom(s); s=re.sub(r'<ref[^>]*/>','',s); s=re.sub(r'<ref[^>]*>.*?</ref>','',s,flags=re.S)
+    s=nocom(s); s=re.sub(r'</?nowiki>','',s); s=re.sub(r'<ref[^>]*/>','',s); s=re.sub(r'<ref[^>]*>.*?</ref>','',s,flags=re.S)
     s=re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]',r'\1',s); s=re.sub(r"''+","",s); s=re.sub(r'\{\{[^{}]*\}\}','',s); return s.strip()
 def link(s):
     m=re.search(r'\[\[([^|\]]*)',nocom(s)); return m.group(1) if m else None

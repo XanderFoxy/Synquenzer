@@ -7,6 +7,7 @@ WebFetch ist im Netz gesperrt (verbraucherzentrale.nrw, zdfheute) -> nur WebSear
 ## Stand
 - [x] Format gelesen
 - [x] Quellen-Recherche fertig: arbeit/umdieecke/bau-nur-ein-geraet/quellen.md
-- [ ] JSON-Bausteine: bau-nur-ein-geraet/teil1.py (n01–n13), teil2.py (n14–n27), bau.py (zusammensetzen + prüfen)
+- [x] teil1.py fertig (n01–n12: wasserkocher n01-n07, warmhalten n08-n09, mikrowelle n10-n12)
+- [ ] JSON-Bausteine: , teil2.py (n14–n27), bau.py (zusammensetzen + prüfen)
 - [ ] JSON prüfen
-Plan 27 Kniffe: wasserkocher n01-n07, warmhalten n08-n09, mikrowelle n10-n12, pfanne_topf n13-n16, toaster n17-n20, kontaktgrill n21-n22, heissluft n23-n24, reiskocher n25, buegeleisen n26, spuelmaschine n27
+Plan 27 Kniffe: teil2 = pfanne_topf n13-n16, toaster n17-n20, kontaktgrill n21-n22, heissluft n23-n24, reiskocher n25, buegeleisen n26, spuelmaschine n27

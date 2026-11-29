@@ -777,6 +777,8 @@
     };
     $('#timer-pille').addEventListener('click', pille);
     $('#timer-pille').addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pille(); } });
+    // Sprunglink „Zum Inhalt“ (Tastatur): nur den Fokus setzen – als Adresse #ansicht hätte er das Gericht geschlossen
+    $('.sprung').addEventListener('click', (e) => { e.preventDefault(); $('#ansicht').focus(); });
     // Zurück: dorthin, wo man herkam
     $('#zurueck').addEventListener('click', (e) => {
       e.preventDefault();

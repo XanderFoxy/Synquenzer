@@ -17,7 +17,7 @@
 <link rel="preload" href="fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/nunitosans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/greatvibes-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <div class="himmel" aria-hidden="true"><div class="sterne"></div><div class="sterne s2"></div><div class="horizont"></div></div>
@@ -70,7 +70,8 @@
 
   <!-- Welt -->
   <section class="ansicht" id="v-welt" data-ansicht="welt" aria-label="Weihnachten in aller Welt" hidden>
-    <header class="kopf">
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
       <h1 class="schrift-titel">Weihnachten in aller Welt</h1>
       <div class="segmente" role="tablist">
         <a href="#welt" data-seg="laender" role="tab">Länder</a>
@@ -83,16 +84,22 @@
 
   <!-- Lieder -->
   <section class="ansicht" id="v-lieder" data-ansicht="lieder" aria-label="Lieder" hidden>
-    <header class="kopf">
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
       <h1 class="schrift-titel">Lieder</h1>
       <p class="unterzeile" id="lieder-sub">Wie die bekanntesten Weihnachtslieder entstanden</p>
+      <div class="segmente" role="tablist">
+        <a href="#lieder" data-seg="geschichten" role="tab">Geschichten</a>
+        <a href="#lieder/alle" data-seg="alle" role="tab">Alle Lieder <span class="seg-zahl" id="lieder-zahl"></span></a>
+      </div>
     </header>
     <div class="inhalt" id="lieder-inhalt"></div>
   </section>
 
   <!-- Rezepte -->
   <section class="ansicht" id="v-rezepte" data-ansicht="rezepte" aria-label="Rezepte" hidden>
-    <header class="kopf">
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
       <h1 class="schrift-titel">Rezepte</h1>
       <p class="unterzeile">Plätzchen, Gebäck und Festessen</p>
     </header>
@@ -101,11 +108,20 @@
 
   <!-- Gedichte -->
   <section class="ansicht" id="v-gedichte" data-ansicht="gedichte" aria-label="Gedichte" hidden>
-    <header class="kopf">
+    <header class="kopf mit-suche">
+      <a class="rund-knopf such-knopf" href="#suche" aria-label="Alles durchsuchen"><svg aria-hidden="true"><use href="#i-suche"/></svg></a>
       <h1 class="schrift-titel">Gedichte</h1>
       <p class="unterzeile">Alte Weihnachtsgedichte zum Vorlesen</p>
     </header>
     <div class="inhalt" id="gedichte-inhalt"></div>
+  </section>
+  <!-- Suche über alles -->
+  <section class="ansicht" id="v-suche" data-ansicht="suche" aria-label="Suchen" hidden>
+    <header class="kopf">
+      <h1 class="schrift-titel">Suchen</h1>
+      <p class="unterzeile">Lieder, Länder, Rezepte, Gedichte und Bräuche</p>
+    </header>
+    <div class="inhalt" id="suche-inhalt"></div>
   </section>
 </main>
 
@@ -149,8 +165,9 @@
   <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g></symbol>
   <symbol id="i-uhr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g></symbol>
   <symbol id="i-spielen" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-suche" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="14" cy="14" r="8.5"/><path d="M20.5 20.5L27 27"/></g></symbol>
   <symbol id="i-halt" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5" fill="currentColor"/></symbol>
 </svg>
-<script src="app.js?v=1" defer></script>
+<script src="app.js?v=2" defer></script>
 </body>
 </html>

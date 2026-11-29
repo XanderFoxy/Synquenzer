@@ -1415,6 +1415,9 @@
       location.replace(a.getAttribute('href'));
     }
   });
+  // Sprunglink „Zum Inhalt“ (Tastatur): nur den Fokus setzen – als Adresse #ansicht hätte er zur Startseite geführt
+  const sprung = $('.sprung');
+  if (sprung) sprung.addEventListener('click', (e) => { e.preventDefault(); ansicht.focus(); });
   window.addEventListener('hashchange', () => zeige(false));
   zeige(false);
 

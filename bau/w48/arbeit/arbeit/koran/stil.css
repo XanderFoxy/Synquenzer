@@ -577,6 +577,14 @@ html[data-ui="ar"] .kopf-ort-knopf small { font-size: 12.5px; }
 .kopf[dir="rtl"] #zurueck svg, .rueck[dir="rtl"] svg { transform: scaleX(-1); }
 .kopf[dir="rtl"] .marke-text small { font-size: 12.5px; letter-spacing: 0; }
 html[data-ui="ar"] .leiste a { font-size: 13px; letter-spacing: 0; }
+/* 1.3.1: Querformat arabisch – die Schiene steht rechts (Anfangsseite bei RTL), wie die Leiste in arabischen Apps */
+@media (orientation: landscape) and (max-height: 540px) {
+  html[data-ui="ar"] body { padding-left: var(--sicher-l); padding-right: calc(var(--sicher-r) + 76px); }
+  html[data-ui="ar"] .leiste { left: auto; right: 0; width: calc(76px + var(--sicher-r)); padding: calc(var(--sicher-o) + 48px) var(--sicher-r) var(--sicher-u) 0;
+    border-right: 0; border-left: 1px solid var(--line); }
+  html[data-ui="ar"] .leiste a.an::before { left: auto; right: 0; border-radius: 3px 0 0 3px; }
+  html[data-ui="ar"] .kopf { padding-left: calc(var(--sicher-l) + 6px); padding-right: calc(var(--sicher-r) + 82px); }
+}
 html[data-ui="ar"] .held h2 { font-family: var(--arab); font-size: 27px; line-height: 1.45; }
 html[data-ui="ar"] .held p { font-size: 15.5px; line-height: 1.7; }
 html[data-ui="ar"] .zahlen span { font-size: 13px; }
@@ -743,6 +751,7 @@ html[data-ui="ar"] .legende-knopf { font: 650 13.5px/1.4 var(--arab); }
 .nz-art { display: inline-flex; align-items: center; gap: 4px; font: 800 10.5px/1 var(--sans); letter-spacing: .5px; text-transform: uppercase; color: var(--nz, var(--ink3)); padding: 0 4px; }
 .nz-art svg, .nz-z svg, .nz-mehr svg, .nz-c svg, .nz-titel svg, .nz-gegen svg, .nz-knopf svg { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
 html[data-ui="ar"] .nz-art { font: 700 12px/1.2 var(--arab); letter-spacing: 0; text-transform: none; }
+html[data-ui="ar"] [lang="de"] .nz-art { font: 800 10.5px/1 var(--sans); letter-spacing: .5px; text-transform: uppercase; }  /* 1.3.1: deutsche Etiketten in der Legende */
 .nz-w { --nz: var(--nz-w); } .nz-a { --nz: var(--nz-a); } .nz-g { --nz: var(--nz-g); } .nz-t { --nz: var(--nz-t); } .nz-b { --nz: var(--nz-b); }
 /* Tippfläche 44 px, sichtbar eine kleine Pille */
 .nz-z, .nz-mehr { min-height: 44px; min-width: 44px; padding: 0 1px; border: 0; background: none; display: inline-grid; place-items: center; color: var(--ink); }

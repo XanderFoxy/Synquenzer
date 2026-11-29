@@ -54,3 +54,4 @@
 - Jansson: Hans-Christian-Andersen-Preis 1966 (Autorin), Carigiet Illustrator. https://en.wikipedia.org/wiki/Tove_Jansson
 - Le Monde 100 Bücher des Jahrhunderts (1999, Fnac+Le Monde, 17.000 Teilnehmer): Kleiner Prinz Platz 4 (aus Wissen, nicht belegt). https://en.wikipedia.org/wiki/Le_Monde%27s_100_Books_of_the_Century
 - BBC Big Read 2003: ~750.000 Teilnehmer; Herr der Ringe Platz 1 (174.000 Stimmen), vor Stolz und Vorurteil. https://www.aljazeera.com/news/2003/12/14/lord-of-the-rings-novel-tops-uk-poll ; https://en.wikipedia.org/wiki/The_Big_Read
+- Bokklubben BESTÄTIGT (Suche): Don Quijote, Hamlet/Lear/Othello, Things Fall Apart, Njál's Saga, Pedro Páramo, Tristram Shandy, Zeno, Season of Migration; Dostojewski 4, Tolstoi/Kafka/Shakespeare je 3; 4 Werke mit unbekanntem Autor. NICHT bestätigt: Gilgamesch, Shakuntala, Rote Kammer, Baudelaire, Lu Xun, Mahabharata, Genji, 1001 Nacht, 1984, Homer, Dante, HJE -> keine Bokklubben-Behauptung dort.

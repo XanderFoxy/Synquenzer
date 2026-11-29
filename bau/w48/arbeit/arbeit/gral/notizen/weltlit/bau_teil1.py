@@ -18,7 +18,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Kunstvoll verschachtelte Erzählung: Ein großer Teil der Irrfahrt wird als Rückblick von Odysseus selbst erzählt – eine Technik, die fast 2.700 Jahre alt ist und bis heute in Romanen und Filmen benutzt wird.",
     "gegenueber": "Die Ilias erzählt nur wenige Wochen eines Krieges; das Gilgamesch-Epos ist älter, aber nur in Bruchstücken erhalten; Vergils Aeneis ahmt Homer bewusst nach.",
-    "beleg": "Bokklubben-Liste 2002 (Ilias und Odyssee beide unter den 100 zentralen Werken); Übersetzungsvergleich bei Perlentaucher."
+    "beleg": "Auf praktisch allen Kanonlisten der Weltliteratur vertreten (aus Wissen, nicht einzeln geprüft); Übersetzungsvergleich bei Perlentaucher."
    },
    "links": links("Odyssee", "Homer")
   },
@@ -66,7 +66,6 @@ KATEGORIEN = [
   "worauf_achten": ["Prosa oder Vers? Prosa (Schadewaldt) liest sich leichter, Vers (Voß) klingt wie das Original.", "Ausgabe mit Namensregister oder Karte erleichtert den Überblick."],
   "vermeiden": ["Stark gekürzte Nacherzählungen, wenn man das Werk selbst kennenlernen will"],
   "quellen": [
-   Q_BOKKLUBBEN,
    q("Perlentaucher: Homer, Odyssee – Rezensionen zu den Übersetzungen", "https://www.perlentaucher.de/buch/homer/odyssee.html", "rezension"),
    q("Projekt Gutenberg-DE: Odyssee (Voß)", "https://projekt-gutenberg.org/authors/homer/books/odyssee", "gemeinfrei_text"),
    q("Universitätsbibliothek Heidelberg: Das Gilgamesch-Epos, übers. von Stefan M. Maul", "https://heibib.ub.uni-heidelberg.de/search/Record/882764853", "katalog"),
@@ -91,7 +90,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Ein komplettes, streng gebautes Weltgebäude: jeder Sünde ihr Höllenkreis, jeder Gesang in Dreizeilern (Terzinen) – Architektur und Erzählung in einem.",
     "gegenueber": "Andere mittelalterliche Jenseitsvisionen sind kürzer und weniger durchkomponiert; die Artus- und Heldenepen erzählen Abenteuer, aber kein ganzes Weltbild.",
-    "beleg": "Bokklubben-Liste 2002; Übersetzungskritik bei Perlentaucher und im Freitag."
+    "beleg": "Übersetzungskritik bei Perlentaucher und im Freitag; Rang als Hauptwerk des europäischen Mittelalters ist literaturgeschichtlicher Konsens (aus Wissen)."
    },
    "links": links("Commedia Göttliche Komödie", "Dante")
   },
@@ -120,7 +119,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Knallharter, fast filmischer Realismus aus dem 13. Jahrhundert: Figuren werden nur durch Taten und kurze Sätze gezeigt, nie erklärt.",
     "gegenueber": "Ritterromane und Heldenepen der Zeit sind stark idealisiert; die Saga wirkt dagegen wie ein Gerichtsprotokoll mit Spannungsbogen.",
-    "beleg": "Wikipedia (engl.): längste und am höchsten entwickelte Isländersaga; Perlentaucher zur Fischer-Ausgabe 2011."
+    "beleg": "Auf der Bokklubben-Liste 2002 der 100 zentralen Werke; Wikipedia (engl.): längste und am höchsten entwickelte Isländersaga; Perlentaucher zur Fischer-Ausgabe 2011."
    },
    "worauf_die_leute_schwoeren": "Sinngemäß: Spannender als viele moderne Thriller über Blutfehden; anfangs die vielen Namen notieren. (sinngemäß aus Wissen)",
    "links": links("Isländersagas", "Böldl")
@@ -341,7 +340,7 @@ KATEGORIEN = [
    "einzigartig": {
     "was_nur_er_kann": "Spielt mit dem Buch als Gegenstand – Grafiken, leere Seiten, vertauschte Kapitel – 150 Jahre vor der literarischen Moderne.",
     "gegenueber": "Robinson Crusoe oder Tom Jones erzählen geradlinig; Sterne zerlegt das Erzählen, wie es später Joyce tat.",
-    "beleg": "Der Freitag (Interview mit Michael Walter, Nominierung Preis der Leipziger Buchmesse 2018); Stadtbibliothek Ulm, Buch des Monats Februar 2022."
+    "beleg": "Auf der Bokklubben-Liste 2002; Der Freitag (Interview mit Michael Walter); Nominierung der Werkausgabe für den Preis der Leipziger Buchmesse 2018."
    },
    "worauf_die_leute_schwoeren": "Sinngemäß: Das lustigste Buch des 18. Jahrhunderts – nicht versuchen, der Handlung zu folgen, sondern sich treiben lassen. (sinngemäß aus Wissen)",
    "links": links("Tristram Shandy", "Laurence Sterne", "Michael Walter")

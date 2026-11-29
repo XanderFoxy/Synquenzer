@@ -1381,7 +1381,7 @@
         <section id="lg-netz"><h4>Das Netz</h4>
           <p>Unter vielen Versen steht eine Netz-Zeile. Sie verknüpft Stellen, die in Notizen, Dossiers und Thesen-Prüfungen schon genannt sind – automatisch, nichts wird dazuerfunden:</p>
           <ul class="lg-netz">${netz}</ul>
-          <p>Zu jeder Verknüpfung stehen der Satz, aus dem sie stammt, und die Notiz mit ihrem Status. Die Einordnung richtet sich nach Stichwörtern im Satz und kann danebenliegen – im Zweifel gilt die Notiz; dort stehen auch die Gegenpositionen.</p>
+          <p>Zu jeder Verknüpfung stehen der Satz, aus dem sie stammt, und die Notiz mit ihrem Status. Die Einordnung richtet sich nach Stichwörtern im Satz und kann danebenliegen – im Zweifel gilt die Notiz; dort stehen auch die Gegenpositionen. Wörter in Zitaten zählen nicht, ein Vergleich mit der Bibel ist kein Widerspruch zwischen zwei Koranstellen, und zählt ein Satz nur Stellen auf, gilt die Beziehung zum Vers der Notiz. Ist unklar, wer mit wem, steht nur „Erwähnt in“.</p>
           <p>Ein Tipp auf eine Versangabe springt hin. Die Leiste unten führt zurück („← Zurück zu 2:256“), auch mit Wischen zur Seite. Frühere Stationen des Wegs stehen klein davor.</p>
         </section>
       </div>`, 'legende');

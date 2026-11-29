@@ -4,4 +4,4 @@ Bausteine: arbeit/umdieecke/bau-strom/ (quellen-notizen.md, teilN.py -> teilN.js
 ## Erledigt
 - Format gelesen (kueche.json)
 ## Nächster Schritt
-- WebSearch: USB-PD Spannungen/PPS/E-Marker; Reparaturbonus Länder 2026; Balkonkraftwerk 800 W/MaStR; Recht auf Reparatur EU
+- Recherche läuft: Reparaturbonus, RaR, Balkon, PD, Flug erledigt (Notizen in bau-strom/quellen-notizen.md). Offen: Solar, Kurbel/BBK, Dynamo, Auto, Powerstation, Repair-Café, iFixit, Ökodesign Handy, Batterie-VO, Balkon Mietrecht/Notstrom, Li-Akku Entsorgung, USB-C 5,1k, Mythen

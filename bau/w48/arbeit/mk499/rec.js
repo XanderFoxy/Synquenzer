@@ -22,8 +22,9 @@ const hop=Math.max(1,Math.round(sr*.004)),E=envOf(x,hop);if(E.length<20)return{T
 const s=Float32Array.from(E).sort(),fl=s[Math.floor(s.length*.08)],pk=s[Math.min(s.length-1,Math.floor(s.length*.995))];
 if(pk-fl<18||pk<-75)return{T:[],fl,pk};
 const on=fl+Math.max(12,.35*(pk-fl)),off=on-4,gap=Math.round(.12*sr/hop),T=[];let st=-1,low=0;
+let skip=E[0]>on||E[1]>on;
 for(let i=0;i<E.length;i++){if(st<0){if(E[i]>on){st=i;low=0;}continue;}
-if(E[i]<off){if(++low>=gap){const e=i-low+1;if((e-st)*hop>=.25*sr)T.push([st*hop,Math.min(x.length,(e+1)*hop)]);st=-1;low=0;}}else low=0;}
+if(E[i]<off){if(++low>=gap){const e=i-low+1;if(skip)skip=false;else if((e-st)*hop>=.25*sr)T.push([st*hop,Math.min(x.length,(e+1)*hop)]);st=-1;low=0;}}else low=0;}
 if(st>=0&&(E.length-st)*hop>=.25*sr)T.push([st*hop,x.length,1]);
 return{T,fl,pk};
 }
