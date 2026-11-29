@@ -24,3 +24,4 @@ Nächster Schritt: Überblick je App (Größe, Versionen, Audio/Mikro-Stellen)
 - Nächster Schritt: MV Spartricks-Filter + Version 16, dann Abschluss-Bericht.
 - 05:15 MV Version 16: sw.js CACHE mein-vorteil-16 (+Kommentar), README Cache-Stufe, test/filme-neu.test.mjs erwartet -16. Testlauf läuft (tests-logik/mv-tests2.txt). c2 Fotos 428/926/760 ok (Balken im Knopf, kein Überlauf). Krypto-grep = 0.
 - Nächster Schritt: MV-Testergebnis prüfen, dann Bericht (SubagentHandback).
+- 05:20 FERTIG: MV node --test 187/187 grün (nach Version 16). Mischpult-Start: Knöpfe ok. Server beendet. Bericht übergeben.

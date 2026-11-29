@@ -7,7 +7,7 @@ namen = [b['datei'] for b in d['bilder'] if 'Markenzeichen' not in b.get('hinwei
 q = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'prop': 'imageinfo', 'iiprop': 'size|url|extmetadata',
                             'iiextmetadatafilter': 'LicenseShortName|Artist', 'iiurlwidth': '500',
                             'titles': '|'.join('File:' + n for n in namen)})
-req = urllib.request.Request('https://commons.wikimedia.org/w/api.php?' + q, headers={'User-Agent': 'fanseiten-bau/1.0'})
+req = urllib.request.Request('https://de.wikipedia.org/w/api.php?' + q, headers={'User-Agent': 'fanseiten-bau/1.0'})
 r = json.load(urllib.request.urlopen(req, timeout=30))
 norm = {x['to']: x['from'] for x in r['query'].get('normalized', [])}
 p_info = F + '/bau-werkzeug/bilder-info.json'
