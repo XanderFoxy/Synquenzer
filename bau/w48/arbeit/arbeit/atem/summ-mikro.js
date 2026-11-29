@@ -40,7 +40,7 @@ const CSS = `
 .su-pegel{height:8px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden;margin:16px auto 0;width:min(70vw,300px)}.su-pegel i{display:block;height:100%;background:var(--su-farbe);transform-origin:left;transform:scaleX(0)}.su-pegel{transition:opacity .3s}.su-pegel.ruht{opacity:.35}
 .su-balken{display:flex;align-items:flex-end;gap:5px;height:76px;justify-content:center;margin:6px 0}.su-balken div{display:flex;flex-direction:column;align-items:center;gap:2px;font:var(--f-mini);font-size:11px;color:var(--t2)}.su-balken b{display:block;width:16px;border-radius:5px 5px 2px 2px;background:#c79bff}
 .su-stand{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font:var(--f-klein);color:var(--t2)}.su-stand b{color:#eef2f6;font-weight:600}
-.su-meldung{min-height:22px;text-align:center;font:var(--f-klein);color:#ffcf5c;margin:2px 0}
+.su-meldung{min-height:2.9em;max-width:34ch;margin:2px auto;text-align:center;font:var(--f-klein);color:#ffcf5c}
 @media (orientation:landscape){.su-live .kl-sp-mitte{flex-direction:column}.su-ring{width:min(38vw,52vh,260px)}}
 `;
 let stilDa = false;
@@ -197,7 +197,7 @@ function starte(c, min) {
         else if (rest <= 0) return schluss('fertig');
         else if (w > 10000) {   // ~10 s kein Summen: neu einatmen lassen statt still zu warten
           fehlZuege++; zustand = 'ein'; phaseAb = t; v.classList.remove('summt');
-          melde(fehlZuege >= 2 ? 'Das Mikrofon erkennt dein Summen nicht. Du kannst auch ohne Mikrofon üben (Beenden, dann „Ohne Mikrofon üben“).' : 'Kein Summen erkannt – neuer Atemzug.');
+          melde(fehlZuege >= 2 ? 'Summen nicht erkannt – üben geht auch ohne Mikrofon (Beenden).' : 'Kein Summen erkannt – neuer Atemzug.');
         } else if (w > 5000) melde(laut > 0.3 ? 'Ich höre etwas, aber kein tiefes Summen – Mund zu, „mmm“.' : 'Noch kein Summen erkannt – etwas lauter oder näher ans Gerät.');
       } else if (zustand === 'summt') {
         const sek = r.an ? r.laeuft_ms / 1000 : 0; setz('Summen', r.an ? String(Math.floor(sek)) : lZahl);

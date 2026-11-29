@@ -1,4 +1,28 @@
 # Fortschritt: Bildwerk Bau-Schritt B (Masken wie Lightroom) -> 0.9.0
+Arbeitsordner: scratchpad/arbeit/foto/  · Tests: scratchpad/bw-test/masken/
 - [x] Start 29.11.; Sicherung 0.8.0 nach scratchpad/.sicherung/foto-vor-B/ (22 Dateien)
-- [ ] Code lesen (auswahl.js, modi.js bereiche, app.js Masken, personen.js, modelle.js, labor.js bereich)
-Nächster Schritt: Code lesen, Entwurf hier festhalten
+- [x] Code gelesen (auswahl.js, modi.js bereiche/maskenModus, app.js Reiter 'auswahl', regler.js 'lokal', labor.js Helfer, wk-ki klassen, wk-rechnen)
+## Entwurf (fest)
+- Reiter id bleibt 'auswahl', Titel „Masken“; app.js lädt neues maskenui.js (UI) statt auswahlUI. auswahlUI bleibt für Haare/Hintergrund „Selbst wählen“.
+- Neues masken.js (rein, Worker+Haupt): Kontext (lab, a/L b/L, Kanten) je Bild-Schlüssel, Teile:
+  person/motiv, haut (Person-Instanz aus Klassen + Hautmodell a/L,b/L Mahalanobis + Region-Growing mit Chroma-Kanten-Stopp + 2. Saat), gesicht,
+  haare, himmel (Heuristik: hell, blau/neutral, glatt, mit oberem Rand verbunden; ehrlich), hintergrund, farbe {ref,toleranz,weich},
+  luminanz {ref,toleranz,weich}, verlauf linear/radial {a,b,weich}, pinsel {striche}, objekt (antippen, Raster).
+  baueMaskeNeu(ref v:2): Teile @Führung 1024 (Cache), kombinieren +/−/∩, verfeinern (Guided Filter), weich, umkehren, hoch auf Arbeit.
+  auswahl.js baueMaske: ref.v===2 → masken.baueMaskeNeu (gleiches Ergebnis bei Neustart/Undo über bauFehlendeMasken).
+- Teure Teile (person, haut, haare, hintergrund, himmel, objekt) → Raster in IDB (rasterId); billige Teile aus Parametern.
+- Masken-Schritt = ART.LOKAL mit maske{v:2,...}, rasterId = deterministisch maske.id+Hash (nicht in IDB). params.menge (0–200 %),
+  regler.temp (relativ ±100 → K=6504·2^(t/100)), Schärfe <0 → rauschL. regler.js 'lokal' rechnet das um. Wächter aus A greift (rendereRegion).
+- Worker wk-rechnen: 'masken-kontext' {schl,fuehrung,gesichter}, 'masken-klassen' {schl,klassen}, 'masken-bauen' {schl,ref,b,h,teilRaster}.
+- UI: Werkzeugleiste = Maskenliste (Auge + Name) + „Neue Maske“; Regler-Fläche: Kacheln Automatisch (Motiv, Haut, Gesicht, Haare, Himmel,
+  Hintergrund) / Von Hand (Pinsel, Verlauf, Kreis, Farbe, Helligkeit, Antippen); bei aktiver Maske Segment [Anpassen | Auswahl]:
+  Anpassen = Vorlagen + Menge + 11 Regler; Auswahl = Teile-Liste (+/−/∩ antippbar, löschen), Hinzufügen/Abziehen/Schnitt, Feinregler des Teils
+  (Toleranz, Weiche Kante, Pinselgröße…), Kante verfeinern, Weichheit, Umkehren, Löschen. Auto-Masken mit passender Start-Vorlage (sofort sichtbar)
+  + rote Maske blitzt 1,4 s. Bildleiste „Maske“ = rote Überlagerung ein/aus.
+## Schritte
+- [ ] masken.js (rein) + Node-Test mit synthetischem Bild (bw-test/masken/rein-test.mjs)
+- [ ] regler.js lokal (menge/temp/schärfe−), auswahl.js Delegation, wk-rechnen Aufträge
+- [ ] maskenui.js + app.js + CSS
+- [ ] Version 0.9.0, sw.js v12, README
+- [ ] Playwright 428x926 / 926x428 / 760x1000 (Modell-Attrappe für klassen)
+Nächster Schritt: masken.js schreiben

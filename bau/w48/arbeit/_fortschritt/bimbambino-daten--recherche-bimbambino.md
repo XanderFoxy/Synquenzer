@@ -23,3 +23,4 @@ Stand: Start (2026-11-29)
 - 03:40 Bilder+Liste+David notiert. Nächster: Verfügbarkeit (Suche), dann JSON schreiben: .../arbeit/fanseiten/daten/bimbambino.json
 - 03:50 Beginne JSON-Bau in Bausteinen: .../notizen-bimbambino/bau/teil1.json (meta,steckbrief,zeitleiste,macher,sendeplatz), teil2.json (serien), teil3.json (rest), zusammen.py
 - 04:00 teil1.json fertig + geprüft (.../notizen-bimbambino/bau/teil1.json). Nächster: teil2.json (serien)
+- 04:15 teil2a.json (8 Serien) fertig+geprüft. Nächster: teil2b.json (weitere Serien), teil3.json
