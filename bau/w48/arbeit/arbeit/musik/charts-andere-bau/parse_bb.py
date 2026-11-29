@@ -16,9 +16,10 @@ for y in range(2000,2026):
         rest=r2[m.end():]
         teile=re.split(r'\|\||\n\|',rest)
         teile=[t for t in teile if t.strip()]
-        if len(teile)<2: continue
+        if not teile: continue
+        if len(teile)<2: teile.append(L[-1]['interpret'] if L else '')
         tl=re.search(r'\[\[([^|\]]+)',teile[0]); 
-        L.append(dict(platz=nr,titel=klar(teile[0]).strip('"'),en_link=tl.group(1) if tl else None,interpret=klar(teile[1])))
+        L.append(dict(platz=nr,titel=klar(teile[0]).strip('"'),en_link=tl.group(1) if tl else None,interpret=klar(re.sub(r'^\s*rowspan="?\d+"?\s*\|','',teile[1]))))
         if nr>=15: break
     out[y]=L
     if len(L)<15: print('wenig',y,len(L))

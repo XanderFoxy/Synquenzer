@@ -12,3 +12,8 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 
 ## Nächster Schritt
 - Struktur charts-1960er-1970er.json ansehen; Netz pruefen; DE-Nr.1-Listen 2000-2026 holen
+- listen/de_listen.json (27 DE-Nr.1-Listen 2000-2026), parse_nr1.py -> nr1_alle.json (428 Nr.1-Lieder 2000-2026, +1 aus 1999 raus)
+- listen/bb_listen.json (Billboard Year-End 2000-2025 + Hot-100-Nr.1 2026), parse_bb.py -> bb_top15.json, parse_bb26.py -> bb_2026.json
+- Regel: >10 Nr.1 im Jahr -> 10 mit den meisten Wochen auf 1 (Gleichstand: Laenge en-Artikel). International: 5 je Jahr aus US-Jahresliste, Dubletten zu DE-Nr.1 uebersprungen; 2026 = US-Nr.1 nach Wochen (Jahresliste noch nicht da)
+## Nächster Schritt
+- auswahl.py -> lieder_basis.json; dann Artikel holen (de + en), Infobox auswerten

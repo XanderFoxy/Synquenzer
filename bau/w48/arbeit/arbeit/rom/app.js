@@ -1104,7 +1104,7 @@
         ctx.aufraeumen.push(() => { window.removeEventListener('resize', groesse); karteWeg(karte); karte = null; });
         $('#artchips').addEventListener('click', (e) => {
           const c = e.target.closest('[data-art]');
-          if (!c) return;
+          if (!c || c.dataset.art === f.art) return;   // schon gewählt: Karte nicht neu zeichnen
           f.art = c.dataset.art; speichern();
           $$('[data-art]').forEach((x) => x.classList.toggle('an', x === c));
           if (karte && window.L) zeichne(window.L); else if (!$('#krahmen')) ersatz();
