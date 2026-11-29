@@ -68,7 +68,7 @@ TEIL3 = [
       (None, 0, None),
       (None, 1),
       [],
-      "Klappt nicht mit jedem Handy: Bei manchen Modellen filtern beide Kameras das Infrarot, dann sieht man nichts, obwohl die Fernbedienung funktioniert. Viele neue Fernbedienungen funken per Funkverbindung statt mit Licht – die blinken grundsätzlich nicht. Test: Hält man die Hand vor die Fernbedienung und der Fernseher reagiert trotzdem, ist es eine Funk-Fernbedienung.",
+      "Klappt nicht mit jedem Handy: Bei manchen Modellen filtern beide Kameras das Infrarot, dann sieht man nichts, obwohl die Fernbedienung funktioniert. Viele neue Fernbedienungen senden per Funk statt mit Licht – die blinken grundsätzlich nicht. Test: Hält man die Hand vor die Fernbedienung und der Fernseher reagiert trotzdem, ist es eine Funk-Fernbedienung.",
       q=("philips_ir", "samsung_ir", "spektrum_ir"),
       beleg="geprüft"),
 

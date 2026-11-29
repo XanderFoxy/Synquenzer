@@ -41,7 +41,7 @@ ids = [k["id"] for k in kniffe]
 if len(ids) != len(set(ids)):
     fehler.append("doppelte IDs")
 ut_ids = [u[0] for u in UNTER]
-marken = re.compile(r"\b(iPhone|iPad|Android|Apple|Samsung|Xiaomi|Philips|Amazon|IKEA|Tesa|WD-40|Oral-B|Sonicare|phyphox|Thingiverse|Printables|Lego|Duracell|Varta|Energizer)\b", re.I)
+marken = re.compile(r"\b(iPhone|iPad|Android|Apple|Samsung|Xiaomi|Philips|Amazon|IKEA|Tesa|WD-40|Oral-B|Sonicare|phyphox|Thingiverse|Printables|Lego|Duracell|Varta|Energizer|Bluetooth|Torx|USB|Panzerglas|WhatsApp|Google)\b", re.I)
 for k in kniffe:
     for f in PFLICHT:
         if f not in k:
