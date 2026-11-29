@@ -1,0 +1,29 @@
+{
+ "name": "Bim Bam Bino – Fanseite",
+ "short_name": "Bim Bam Bino",
+ "description": "Das Kinderprogramm von Tele 5 und Kabel 1 (1988–1998): Zeitleiste, Puppenspieler und Moderation, Sendeplan, alle Serien, Erinnerungshilfe und wo man Serien heute findet.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FFF6E3",
+ "theme_color": "#FFC83D",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
