@@ -332,7 +332,7 @@ export function autoWeiter(knopf, bereich, ms, los) {
   t = setTimeout(() => { if (aus || !knopf.isConnected) return; halt(); los(); }, ms);
   return { halt };
 }
-// 0.7.1: Schutz gegen Geistertipps. Nach dem Umschalten (Weiter, Uhr, Ergebnis) trifft ein Tipp, der noch vorher begann
+// 0.7.0: Schutz gegen Geistertipps. Nach dem Umschalten (Weiter, Uhr, Ergebnis) trifft ein Tipp, der noch vorher begann
 // (Finger lag schon auf Weiter) oder gleich danach kommt (Doppeltipp, < 400 ms), nichts Neues – weder die neue Aufgabe noch die
 // Leiste unten. Ein Wächter für die ganze Seite (einmal angemeldet). Tastatur und Programm-Klicks (detail 0) bleiben frei.
 let geschuetztSeit = 0, druckZeit = 0;
@@ -340,7 +340,7 @@ addEventListener('pointerdown', () => { druckZeit = performance.now(); }, true);
 addEventListener('click', (e) => { if (!geschuetztSeit || e.detail === 0) return; const t = performance.now(); if (druckZeit < geschuetztSeit || t - geschuetztSeit < 400) { e.preventDefault(); e.stopPropagation(); } }, true);
 addEventListener('fs-weg', () => { geschuetztSeit = 0; });   // neue Seite: Wächter aus
 export function neuGezeigt() { geschuetztSeit = performance.now(); }
-// 0.7.1: Rückmeldung (richtig/falsch + Erklärung) ins Bild holen, bevor es von selbst weitergeht. Quer liegt sie sonst unter
+// 0.7.0: Rückmeldung (richtig/falsch + Erklärung) ins Bild holen, bevor es von selbst weitergeht. Quer liegt sie sonst unter
 // dem Rand, und die Uhr schaltete weiter, ohne dass man sie gesehen hat. Hochkant/aufgeklappt ist sie schon sichtbar: dann nichts.
 export function zeigeRueck(rueck, knopf) {
   if (!rueck) return;
