@@ -1,0 +1,389 @@
+{
+  "produkte": [
+    {
+      "id": "shake-vanille",
+      "kategorie": "shake",
+      "generischer_name": "Dicker Vanille-Milchshake",
+      "vorbild": "Milchshake Vanillegeschmack (0,25 l / 0,4 l)",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Eiskalt, so dick, dass der Strohhalm kurz stehen bleibt, aber noch trinkbar; feinporig-cremig statt schaumig; mild-süßer Vanillegeschmack. Er wird nicht aus Kugeleis gemixt, sondern aus einem eigenen, fettarmen Shake-Mix, der im Automaten halb gefroren und mit Sirup verwirbelt wird.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "'Milch Shake Mix 2,5 % Fett' + 'Sirup Vanille'; im Auszug: Vollmilch, Zucker, Süßmolkenpulver, Glukosesirup, Sahne, Emulgator, Stabilisatoren, Vanillearoma",
+          "land": "DE",
+          "stand": "2019",
+          "quelle": "q-de-pdf-2019",
+          "gewissheit": "offiziell, Suchauszug (Zuordnung Mix/Sirup nicht ganz eindeutig)"
+        },
+        {
+          "fakt": "Milch Shake Mix (2,5 %): Milch, Molkenpulver, Zucker, Glucosesirup, Stabilisator; Sirup Vanille: Wasser, Zucker, Glucosesirup, Frucht- und Gemüsekonzentrate, Säuerungsmittel …",
+          "land": "AT",
+          "stand": "12/2025",
+          "quelle": "q-at-pdf-2025-12",
+          "gewissheit": "offiziell (AT), Suchauszug, abgeschnitten"
+        },
+        {
+          "fakt": "Stabilisatoren Guarkernmehl (E412), Carrageen (E407), Johannisbrotkernmehl (E410)",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-meinespeisekarten-shake",
+          "gewissheit": "Drittseite"
+        },
+        {
+          "fakt": "Shake und Softeis kommen aus derselben Kombi-Maschine mit zwei Behältern und zwei Gefrierzylindern",
+          "land": "allgemein",
+          "stand": "2026",
+          "quelle": "q-wiki-machine",
+          "gewissheit": "Lexikon"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "Rezept",
+            "zutat": "Shake-Mix (gl-shake-mix), davon die Hälfte als Eiswürfel gefroren",
+            "hinweis": "ca. 540 g"
+          },
+          {
+            "menge": 1.5,
+            "einheit": "TL",
+            "zutat": "Vanilleextrakt",
+            "hinweis": "oder 20 ml Vanillesirup (100 g Zucker + 100 ml Wasser + 1 Vanilleschote 3 Minuten kochen)"
+          }
+        ],
+        "schritte": [
+          "Zwei Gläser und den Mixbecher 15 Minuten ins Gefrierfach stellen.",
+          "Die gefrorenen Mix-Würfel 5 Minuten antauen lassen.",
+          "Würfel, den flüssigen kalten Mix und die Vanille in den Mixer geben.",
+          "Fünfmal kurz pulsen, dann 20–30 Sekunden auf hoher Stufe mixen, bis der Shake dick, glatt und ohne Eisstückchen ist.",
+          "Ist er zu dick, 1–2 EL kalte Milch zugeben; ist er zu dünn, 2–3 Würfel mehr. Sofort mit breitem Strohhalm servieren."
+        ],
+        "zeit_min": 280,
+        "zeit_aktiv_min": 10,
+        "kosten_ca_eur": 1.25,
+        "kosten_hinweis": "2 Shakes à ca. 0,3 l (≈ 0,65 € pro Shake)",
+        "geraete": [
+          "Standmixer (kräftig)",
+          "Eiswürfelformen",
+          "breite Strohhalme"
+        ],
+        "variante_ohne_eismaschine": "Das Hauptrezept braucht keine Eismaschine (Gefrierfach + Mixer). Schnellweg ohne Vorbereitung: 300 g festes Vanille-Milcheis, 100 ml kalte Vollmilch, 1 EL Milchpulver, 1 Messerspitze Guarkernmehl und 1 TL Vanilleextrakt 20–30 Sekunden mixen. Mit Eismaschine: den ganzen Mix 10–12 Minuten anfrieren, bis er dick, aber noch gießbar ist, dann mit der Vanille 5 Sekunden mixen."
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Viel Gefrorenes, wenig Flüssiges: bei gekauftem Eis etwa 2 Teile Eis auf 1 Teil Milch.",
+          "konsens": "stark",
+          "gegenstimme": "Zu wenig Milch lässt schwache Mixer heiß laufen; dann lieber eine Küchenmaschine nehmen, die macht es sogar dicker.",
+          "quellen": [
+            "q-copykat-shamrock",
+            "q-izzy-shake"
+          ]
+        },
+        {
+          "tipp": "Festes, eher fettarmes Milcheis statt luftigem Billig-Eis – luftiges Eis wird dünn und schaumig.",
+          "konsens": "stark",
+          "gegenstimme": "Manche schwören auf Sahneeis; schmeckt reichhaltiger, aber 'sahniger' als das fettarme Original.",
+          "quellen": [
+            "q-copykat-shamrock",
+            "q-izzy-shake"
+          ]
+        },
+        {
+          "tipp": "Eine Messerspitze Guarkernmehl ersetzt die Stabilisatoren der Original-Liste: Der Shake bleibt länger dick und trennt sich nicht.",
+          "konsens": "mittel",
+          "gegenstimme": "Zu viel davon macht ihn schleimig – wirklich nur eine Messerspitze.",
+          "quellen": [
+            "q-meinespeisekarten-shake"
+          ]
+        },
+        {
+          "tipp": "Milchpulver gibt den 'vollen' Milchgeschmack, den im Original Molken- bzw. Süßmolkenpulver liefert.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": [
+            "q-de-pdf-2019",
+            "q-at-pdf-2025-12"
+          ]
+        },
+        {
+          "tipp": "Nachbau-Klassiker (Top Secret Recipes): einfach Vanilleeis und fettarme Milch kräftig mixen – Prinzip ja, aber für die typische Dicke reicht das meist nicht.",
+          "konsens": "mittel",
+          "gegenstimme": "Viele finden diese einfache Variante völlig ausreichend.",
+          "quellen": [
+            "q-tsr-shakes"
+          ]
+        },
+        {
+          "tipp": "Forenwissen über Presseberichte: Mitarbeiter berichten, dass Shake und Softeis aus fertigem Mix im Automaten kommen – nicht aus Eis plus Milch. Deshalb hier der Weg über einen eigenen, angefrorenen Mix.",
+          "konsens": "mittel",
+          "gegenstimme": "In den USA wird der Shake aus Softeis + Sirup + Sahnehaube gebaut – je nach Land verschieden.",
+          "quellen": [
+            "q-dailydot-mix",
+            "q-de-pdf-2019"
+          ]
+        }
+      ],
+      "quellen": [
+        "q-de-pdf-2019",
+        "q-at-pdf-2025-12",
+        "q-meinespeisekarten-shake",
+        "q-wiki-machine",
+        "q-dailydot-mix",
+        "q-tsr-shakes",
+        "q-copykat-shamrock",
+        "q-izzy-shake"
+      ],
+      "sicherheit": [
+        "Allergene: Milch.",
+        "Nie mit Löffel oder Hand in den laufenden Mixer greifen; Mixer bei Stillstand mit dem Stößel nachschieben.",
+        "Guarkernmehl sparsam dosieren (größere Mengen können Blähungen machen)."
+      ]
+    },
+    {
+      "id": "shake-erdbeer",
+      "kategorie": "shake",
+      "generischer_name": "Dicker Erdbeer-Milchshake",
+      "vorbild": "Milchshake Erdbeergeschmack",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Hellrosa, sehr süß und bonbonartig nach Erdbeere, ohne Kerne und Fruchtstücke – der Geschmack kommt aus einem klaren Erdbeersirup, nicht aus frischen Früchten. Gleiche dicke Textur wie der Vanille-Shake.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "'Sirup Erdbeere': Zucker, Wasser, Glukosesirup, Erdbeersaftkonzentrat …",
+          "land": "DE",
+          "stand": "2019",
+          "quelle": "q-de-pdf-2019",
+          "gewissheit": "offiziell, Suchauszug (Rest abgeschnitten)"
+        },
+        {
+          "fakt": "Basis: derselbe 'Milch Shake Mix 2,5 % Fett' wie Vanille",
+          "land": "DE",
+          "stand": "2019",
+          "quelle": "q-de-pdf-2019",
+          "gewissheit": "offiziell, Suchauszug"
+        },
+        {
+          "fakt": "Farbe mit Rote-Bete-Pulver, Erdbeersaftkonzentrat in Wasser – nur in einem Lokalzeitungs-Artikel behauptet, nicht belegt",
+          "land": "DE",
+          "stand": "unbekannt",
+          "quelle": "q-karlsruhe-insider",
+          "gewissheit": "unsicher"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "Rezept",
+            "zutat": "Shake-Mix (gl-shake-mix), davon die Hälfte als Eiswürfel gefroren",
+            "hinweis": "ca. 540 g"
+          },
+          {
+            "menge": 200,
+            "einheit": "g",
+            "zutat": "Erdbeeren (TK)",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 80,
+            "einheit": "g",
+            "zutat": "Zucker",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 30,
+            "einheit": "g",
+            "zutat": "Glukosesirup",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 1,
+            "einheit": "EL",
+            "zutat": "Zitronensaft",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 3,
+            "einheit": "Tropfen",
+            "zutat": "Rote-Bete-Saft",
+            "hinweis": "optional, nur für die Farbe"
+          }
+        ],
+        "schritte": [
+          "Sirup: Erdbeeren, Zucker, Glukosesirup und Zitronensaft 5 Minuten köcheln, fein pürieren und durch ein Sieb streichen (Kerne raus). Abkühlen lassen – ergibt ca. 200 ml.",
+          "Gläser und Mixbecher 15 Minuten ins Gefrierfach stellen; Mix-Würfel 5 Minuten antauen lassen.",
+          "Würfel, flüssigen Mix und 80 ml Erdbeersirup (nach Geschmack bis 100 ml) in den Mixer geben, nach Wunsch die Rote-Bete-Tropfen.",
+          "Fünfmal pulsen, dann 20–30 Sekunden auf hoher Stufe glatt mixen.",
+          "Sofort servieren. Rest-Sirup hält im Kühlschrank etwa 1 Woche."
+        ],
+        "zeit_min": 290,
+        "zeit_aktiv_min": 20,
+        "kosten_ca_eur": 1.7,
+        "kosten_hinweis": "2 Shakes, Sirup anteilig (≈ 0,85 € pro Shake)",
+        "geraete": [
+          "Standmixer",
+          "Topf",
+          "feines Sieb",
+          "Eiswürfelformen"
+        ],
+        "variante_ohne_eismaschine": "Hauptrezept braucht keine Eismaschine. Schnellweg: 300 g festes Vanille-Milcheis, 60 ml Milch, 60 ml Erdbeersirup, 1 Messerspitze Guarkernmehl – 20–30 Sekunden mixen."
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Sirup statt frischer Erdbeeren: Frische Früchte machen den Shake fruchtig-säuerlich und kernig – lecker, aber nicht wie das Vorbild.",
+          "konsens": "mittel",
+          "gegenstimme": "Viele mögen die Variante mit echten Früchten lieber und nehmen den Unterschied in Kauf.",
+          "quellen": [
+            "q-de-pdf-2019"
+          ]
+        },
+        {
+          "tipp": "Sirup komplett kalt verwenden – warmer Sirup taut den Mix an und der Shake wird dünn.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        },
+        {
+          "tipp": "Die Farbe ist im Original kräftiger rosa als mit Erdbeeren allein; ein paar Tropfen Rote-Bete-Saft schaffen das ohne Beigeschmack.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "Ohne Farbe schmeckt es genauso – reine Optik.",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-de-pdf-2019",
+        "q-meinespeisekarten-shake",
+        "q-tsr-shakes",
+        "q-copykat-shamrock",
+        "q-karlsruhe-insider"
+      ],
+      "sicherheit": [
+        "Allergene: Milch.",
+        "Heißer Fruchtsirup spritzt beim Pürieren – vorher etwas abkühlen lassen, Mixer-Deckel mit Tuch festhalten."
+      ]
+    },
+    {
+      "id": "shake-schoko",
+      "kategorie": "shake",
+      "generischer_name": "Dicker Schoko-Milchshake",
+      "vorbild": "Milchshake Schokogeschmack",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Milchschokoladig und süß, eher nach Kakao als nach dunkler Schokolade, hellbraun; gleiche dicke, eiskalte Textur wie die anderen Shakes.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Basis: 'Milch Shake Mix 2,5 % Fett' + Schoko-Sirup; die Zutaten des Schoko-Sirups sind im Auszug unvollständig – nicht belegt",
+          "land": "DE",
+          "stand": "2019",
+          "quelle": "q-de-pdf-2019",
+          "gewissheit": "offiziell, Suchauszug; Sirup offen"
+        },
+        {
+          "fakt": "Alle drei Sorten auf demselben Mix",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-meinespeisekarten-shake",
+          "gewissheit": "Drittseite"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "Rezept",
+            "zutat": "Shake-Mix (gl-shake-mix), davon die Hälfte als Eiswürfel gefroren",
+            "hinweis": "ca. 540 g"
+          },
+          {
+            "menge": 25,
+            "einheit": "g",
+            "zutat": "Kakaopulver, entölt",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 70,
+            "einheit": "g",
+            "zutat": "Zucker",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 15,
+            "einheit": "g",
+            "zutat": "Glukosesirup",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 80,
+            "einheit": "ml",
+            "zutat": "Wasser",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 1,
+            "einheit": "Prise",
+            "zutat": "Salz",
+            "hinweis": ""
+          },
+          {
+            "menge": 0.5,
+            "einheit": "TL",
+            "zutat": "Vanilleextrakt",
+            "hinweis": "rundet ab"
+          }
+        ],
+        "schritte": [
+          "Sirup: Kakao, Zucker und Salz trocken mischen, mit Wasser und Glukosesirup glatt rühren, aufkochen und 1 Minute köcheln. Vanille einrühren, abkühlen lassen – ergibt ca. 150 ml.",
+          "Gläser und Mixbecher 15 Minuten ins Gefrierfach stellen; Mix-Würfel 5 Minuten antauen lassen.",
+          "Würfel, flüssigen Mix und 80 ml Schoko-Sirup in den Mixer geben.",
+          "Fünfmal pulsen, dann 20–30 Sekunden auf hoher Stufe glatt mixen.",
+          "Sofort servieren."
+        ],
+        "zeit_min": 285,
+        "zeit_aktiv_min": 15,
+        "kosten_ca_eur": 1.4,
+        "kosten_hinweis": "2 Shakes, Sirup fast ganz verbraucht (≈ 0,70 € pro Shake)",
+        "geraete": [
+          "Standmixer",
+          "kleiner Topf",
+          "Eiswürfelformen"
+        ],
+        "variante_ohne_eismaschine": "Hauptrezept braucht keine Eismaschine. Schnellweg: 300 g festes Vanille-Milcheis, 80 ml Milch, 2 gehäufte EL Kakaogetränkepulver, 1 Messerspitze Guarkernmehl – 20–30 Sekunden mixen."
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Kakao-Sirup oder Kakaogetränkepulver statt geschmolzener Schokolade – das trifft den milden 'Kakao'-Geschmack; so macht es auch der bekannte Nachbau von Top Secret Recipes.",
+          "konsens": "mittel",
+          "gegenstimme": "Mit echter Schokolade wird es reichhaltiger, aber fettiger und weniger wie das Original.",
+          "quellen": [
+            "q-tsr-shakes"
+          ]
+        },
+        {
+          "tipp": "Kakao im Sirup kurz aufkochen – sonst schmeckt er mehlig und bildet Klümpchen.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        },
+        {
+          "tipp": "Eine Prise Salz verstärkt den Schokogeschmack deutlich.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-de-pdf-2019",
+        "q-meinespeisekarten-shake",
+        "q-tsr-shakes",
+        "q-copykat-shamrock",
+        "q-izzy-shake"
+      ],
+      "sicherheit": [
+        "Allergene: Milch.",
+        "Kakao enthält etwas Koffein und Theobromin – für Kleinkinder nur in kleinen Mengen."
+      ]
+    }
+  ]
+}

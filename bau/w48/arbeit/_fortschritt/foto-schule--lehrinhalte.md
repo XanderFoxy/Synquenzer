@@ -8,4 +8,5 @@ Erledigt: teil2.json (L6-15 Bildaufbau) OK
 Erledigt: teil3.json (L16-22 Licht) OK
 Erledigt: teil4.json (L23-27 Kamera-Funktionen) OK
 Erledigt: teil5.json (L28-36 Genres) OK
-Naechster Schritt: teile/teil6.json (L37-43 Bearbeitung inkl. Dodge and Burn, Schaerfe, Grenzen der Tonwerte)
+Erledigt: teil6.json (L37-43 Bearbeitung) OK
+Naechster Schritt: teile/teil7.json (L44-46 Ausruestung + Abschluss), dann zusammenfuehren (bau.py)

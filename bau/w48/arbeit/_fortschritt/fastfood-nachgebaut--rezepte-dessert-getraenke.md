@@ -21,3 +21,5 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - Nächster: 10-eis.json
 - [x] bausteine/10-eis.json (Eisbecher+16 Sorten, Tüte, Sundae Karamell, Sundae Schoko) geprüft
 - Nächster: 20-shakes.json
+- [x] bausteine/20-shakes.json (Vanille, Erdbeer, Schoko) geprüft
+- Nächster: 30-gebaeck.json (Apfeltasche, Muffins Schoko/Heidelbeer/Apfel-Salzkaramell)

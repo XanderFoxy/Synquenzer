@@ -1272,6 +1272,100 @@
       ${teil3 ? `<h2 class="abschnitt-titel">Aus der ersten Recherche – ohne eigenes Kurzurteil</h2>${teil3}` : ''}`);
   }
 
+  // ------------------------------------------------------------ Themen A–Z (Stichwort-Index) und Überschneidungen (1.5)
+  // Beide Dateien werden erst geladen, wenn man die Seite öffnet. Geöffnete Stichwörter und Filter bleiben erhalten,
+  // damit „Zurück“ genau an dieselbe Stelle führt.
+  const WEG_VON = {
+    thema: () => { const x = dosAktEintrag(); return (THEMA && KURZ_T[THEMA.key] || 'Thema') + (x ? ' · ' + x.kurz : ''); },
+    suche: () => `Suche „${String(suchText).trim().slice(0, 22)}“`,
+    thesen: () => 'Thesen',
+    filter: () => (ansicht.k && KAT[ansicht.k] ? 'Filter: ' + KAT[ansicht.k].n : 'Filter'),
+    index: () => 'Themen A–Z',
+    quer: () => 'Überschneidungen',
+  };
+  let indexFilter = '';
+  const indexOffen = new Set();
+  const anfangsBuchstabe = (w) => { const n = norm(String(w).replace(/^[„"'‚]+/, '').replace(/^(al|as|an|ar|at|ad)-/i, '')).trim(); return (n[0] || '#').toUpperCase(); };
+  async function zeigeIndex(t) {
+    kopfSetzen('Themen A–Z', 'themen', true);
+    ansicht = { typ: 'index' };
+    if (!cache.has('stichworte.json')) ladeAnzeige();
+    const d = await lade('stichworte.json');
+    if (t !== token) return;
+    Object.entries(d.tt || {}).forEach(([k, v]) => { KURZ_T[k] = v; });
+    const gruppen = new Map();
+    d.w.forEach(([w, zs], j) => { const b = anfangsBuchstabe(w); if (!gruppen.has(b)) gruppen.set(b, []); gruppen.get(b).push([w, zs, j]); });
+    const dosZahl = (zs) => new Set(zs.map((z) => z[0])).size;
+    const gr = [...gruppen.entries()].map(([b, ws]) => `<section class="abc-gruppe" data-b="${esc(b)}"><h2 class="abschnitt-titel abc-titel" id="abc-${esc(b)}">${esc(b)}</h2>
+      <ul class="stichwort-liste">${ws.map(([w, zs, j]) => `<li data-n="${esc(norm(w))}"><details class="stichwort" data-j="${j}"${indexOffen.has(j) ? ' open' : ''}><summary><b>${esc(w)}</b><small>${zs.length} ${zs.length === 1 ? 'Stelle' : 'Stellen'}${dosZahl(zs) > 1 ? ` in ${dosZahl(zs)} Dossiers` : ''}</small></summary><ul class="eintraege"></ul></details></li>`).join('')}</ul></section>`).join('');
+    seite(`
+      <div class="seiten-kopf"><h2>Themen von A bis Z</h2><p>${d.w.length} Stichwörter aus allen Dossiers. Antippen zeigt die Abschnitte, ein zweiter Tipp springt hin – „Zurück“ bringt dich wieder hierher.</p></div>
+      <form class="index-such" id="index-form" role="search"><div class="feld-such">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <input id="index-ein" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Stichwort filtern, z. B. Schwein, Elohim, Hubal" value="${esc(indexFilter)}" aria-label="Stichwort filtern"></div></form>
+      <nav class="abc-leiste chips zeile" aria-label="Anfangsbuchstaben">${[...gruppen.keys()].map((b) => `<button type="button" class="chip" data-act="abc" data-b="${esc(b)}">${esc(b)}</button>`).join('')}</nav>
+      <div id="index-liste">${gr}</div>
+      <p class="leer" id="index-leer" hidden>Kein Stichwort passt. Die <a href="#/suche">Volltextsuche</a> findet auch Wörter im Text.</p>`);
+    const fuellen = (det) => {
+      const ul = det.querySelector('ul');
+      if (ul.childElementCount) return;
+      const [w, zs] = d.w[+det.dataset.j];
+      const wn = norm(w);
+      // das Dossier, das das Stichwort im Namen trägt, zuerst (Schwein -> „Das Schwein“)
+      const passt = (k) => (norm(d.tt[k] || '').includes(wn) ? 1 : 0);
+      const sortiert = zs.slice().sort((x, y) => passt(y[0]) - passt(x[0]));
+      ul.innerHTML = sortiert.map(([k, i]) => `<li><a class="eintrag" href="#/t/${esc(k)}/ab${i}"><span class="ref">${i + 1}</span><span class="mitte"><b>${esc((d.ab[k] || [])[i] || '')}</b><small>${esc(d.tt[k] || k)} · Abschnitt ${i + 1}</small></span></a></li>`).join('');
+    };
+    document.querySelectorAll('#index-liste details[open]').forEach(fuellen);
+    $('#index-liste').addEventListener('toggle', (e) => {
+      const det = e.target;
+      if (!det.matches || !det.matches('details.stichwort')) return;
+      const j = +det.dataset.j;
+      if (det.open) { indexOffen.add(j); fuellen(det); } else indexOffen.delete(j);
+    }, true);
+    const filtern = () => {
+      const q = norm($('#index-ein').value).trim();
+      indexFilter = $('#index-ein').value;
+      let sichtbar = 0;
+      document.querySelectorAll('#index-liste .abc-gruppe').forEach((g) => {
+        let n = 0;
+        g.querySelectorAll('li[data-n]').forEach((li) => { const an = !q || (' ' + li.dataset.n).includes(' ' + q); li.hidden = !an; if (an) n++; });
+        g.hidden = !n; sichtbar += n;
+      });
+      $('#index-leer').hidden = sichtbar > 0;
+      // genau ein Treffer: gleich aufklappen
+      const offen = [...document.querySelectorAll('#index-liste li[data-n]')].filter((li) => !li.hidden);
+      if (q && offen.length === 1) { const det = offen[0].querySelector('details'); if (!det.open) det.open = true; }
+    };
+    $('#index-ein').addEventListener('input', filtern);
+    $('#index-form').addEventListener('submit', (e) => { e.preventDefault(); $('#index-ein').blur(); });
+    if (indexFilter) filtern();
+  }
+
+  let querFilter = '';
+  const URTEIL = { belegt: ['belegt', 'gut gesichert'], umstritten: ['umstritten', 'in der Forschung strittig'], widerlegt: ['widerlegt', 'hält der Prüfung nicht stand'], offen: ['offen', 'nicht zu entscheiden'] };
+  async function zeigeQuer(t) {
+    kopfSetzen('Überschneidungen', 'themen', true);
+    ansicht = { typ: 'quer' };
+    if (!cache.has('ueberschneidungen.json')) ladeAnzeige();
+    const d = await lade('ueberschneidungen.json');
+    if (t !== token) return;
+    const z = {}; d.e.forEach((x) => { z[x.urteil] = (z[x.urteil] || 0) + 1; });
+    const liste = d.e.filter((x) => !querFilter || x.urteil === querFilter);
+    const karte = (x) => `<li class="quer-karte u-${esc(x.urteil)}"><a class="quer-link" href="#/t/${esc(x.d)}/ab${x.i}">
+        <span class="quer-kopf"><b>${esc(x.titel)}</b><span class="u-marke u-${esc(x.urteil)}" title="${esc((URTEIL[x.urteil] || [])[1] || '')}">${esc((URTEIL[x.urteil] || [x.urteil])[0])}</span></span>
+        <span class="quer-satz">${esc(x.satz)}</span>
+        <span class="quer-ziel">${WEG_IK.buch}<span>${esc(x.dt)} · Abschnitt ${x.i + 1}: ${esc(x.at)}</span></span></a>
+        ${x.q ? `<p class="quer-quelle">Quelle: ${x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.q)}</a>` : esc(x.q)}</p>` : ''}</li>`;
+    seite(`
+      <div class="seiten-kopf"><h2>Überschneidungen und Entdeckungen</h2><p>Wo Koran, Bibel und ältere Überlieferung sich überschneiden – und was die Forschung dazu sagt. Das Urteil gilt der Aussage auf der Karte; ein Tipp führt in den Abschnitt mit allen Belegen.</p></div>
+      <div class="chips zeile quer-filter" role="group" aria-label="Nach Urteil filtern">
+        <button type="button" class="chip ${querFilter ? '' : 'an'}" data-act="qfilter" data-u="" aria-pressed="${!querFilter}">Alle ${d.e.length}</button>
+        ${Object.keys(URTEIL).filter((u) => z[u]).map((u) => `<button type="button" class="chip ${querFilter === u ? 'an' : ''}" data-act="qfilter" data-u="${u}" aria-pressed="${querFilter === u}"><i class="u-punkt u-${u}"></i>${URTEIL[u][0]} ${z[u]}</button>`).join('')}
+      </div>
+      <ul class="quer-liste">${liste.map(karte).join('') || '<li class="leer">Keine Einträge mit diesem Urteil.</li>'}</ul>`);
+  }
+
   // ------------------------------------------------------------ Suche
   let SUCHE = null;
   let suchText = '';
