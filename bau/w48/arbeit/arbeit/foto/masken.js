@@ -1,4 +1,4 @@
-// Bildwerk 0.9 – Masken wie im Profi-Programm: Teile (Motiv, Haut, Gesicht, Haare, Himmel, Hintergrund, Farbe, Helligkeit,
+// Bildwerk 0.9 – Masken wie im Profi-Programm: Teile (Motiv, Haut, Gesicht, Haare, Kleidung (1.0), Himmel, Hintergrund, Farbe, Helligkeit,
 // Verlauf, Kreis, Pinsel, Antippen) rechnen, kombinieren (Plus / Minus / Schnitt), Kante verfeinern, weich, umkehren.
 // REIN (kein DOM): läuft im Rechen-Worker (wk-rechnen) und – als Rückfall – im Haupt-Faden. Masken: Uint8 0..255.
 // Gerechnet wird auf dem Führungsbild (lange Seite 1024, linear); das Ergebnis wird auf die Arbeitsauflösung gebracht.
@@ -11,9 +11,9 @@ const glatt = (a, b, x) => { const t = kl((x - a) / (b - a || 1e-9)); return t *
 const zuU8 = (f, b, h) => { const d = new Uint8Array(b * h); for (let i = 0; i < d.length; i++) { const v = f[i] * 255; d[i] = v <= 0 ? 0 : v >= 255 ? 255 : v + 0.5; } return { b, h, daten: d }; };
 
 /** Teile, deren Raster teuer (Modell) oder nicht aus Parametern rekonstruierbar ist → werden als Raster gesichert. */
-export const RASTER_TEILE = Object.freeze(['person', 'haut', 'haar', 'hintergrund', 'himmel', 'objekt']);
+export const RASTER_TEILE = Object.freeze(['person', 'haut', 'haar', 'kleidung', 'hintergrund', 'himmel', 'objekt']);
 /** Teile, die das Klassen-Modell („Haut, Haare, Kleidung“) brauchen. haut/himmel gehen auch ohne (eingeschränkt). */
-export const KLASSEN_TEILE = Object.freeze(['person', 'hintergrund']);
+export const KLASSEN_TEILE = Object.freeze(['person', 'hintergrund', 'kleidung']);
 
 // ================================================================ Kontext je Bild (Führungsbild + abgeleitete Kanäle)
 const KONTEXTE = new Map();   // schl → ctx (höchstens 2 Bilder)
@@ -29,7 +29,7 @@ export function kontext(schl, fuehrung, gesichter) {
 }
 export const holeKontext = (schl) => KONTEXTE.get(schl) || null;
 /** Klassen-Karten (weich) eintragen: liste = [{ roh:{b,h,kanaele[6] Uint8}, rect:[x,y,b,h] normiert }] (1. Eintrag ganzes Bild, 2. optional Ausschnitt). */
-export function setzeKlassen(c, liste) { c.klassen = Array.isArray(liste) && liste.length ? liste : null; c._k = {}; for (const k of [...c.cache.keys()]) if (/"(person|haut|hintergrund|himmel|haar)"/.test(k)) c.cache.delete(k); }
+export function setzeKlassen(c, liste) { c.klassen = Array.isArray(liste) && liste.length ? liste : null; c._k = {}; for (const k of [...c.cache.keys()]) if (/"(person|haut|hintergrund|himmel|haar|kleidung)"/.test(k)) c.cache.delete(k); }
 
 /** OKLab (L, a, b) und Farbverhältnisse a/L, b/L (unabhängig von Licht und Schatten: dunklere Stelle derselben Fläche = gleiche Verhältnisse). */
 function lab(c) {
@@ -291,6 +291,44 @@ function teilGesicht(c, p) {
 }
 
 /** Haare aus dem Klassen-Modell (das feine Haar-Modell rechnet der Haupt-Faden und gibt ein Raster). */
+/** 1.0: Kleidung der angetippten Person (bzw. aller Personen) aus der Klassen-Karte, Kante am Bild ausgerichtet. */
+function teilKleidung(c, p) {
+  const Km = klassenWahrsch(c, [KLASSE.KLEIDUNG]); if (!Km) throw klassenFehlen();
+  let w = Km; const nr = p.punkt ? waehlePerson(c, p.punkt) : 0, inst = nr ? personWeich(c, nr) : null;
+  if (inst) { w = new Float32Array(Km); for (let i = 0; i < w.length; i++) w[i] *= glatt(0.05, 0.4, inst[i] + 0.2); }
+  let anz = 0; for (let i = 0; i < w.length; i++) if (w[i] > 0.5) anz++;
+  if (anz < c.n * 0.002) return { maske: leer(c.b, c.h), info: { leer: true, text: 'Keine Kleidung erkannt – mit „Pinsel“ oder „Farbe“ wählen.' } };
+  return { maske: kanteZweifach(zuU8(w, c.b, c.h), c.fuehrung), info: {} };
+}
+
+/**
+ * 1.0 „Was ist hier?“ – Rangliste der Bildteile am angetippten Punkt (normiert). Mit Klassen-Karte (Modell) nach deren
+ * Wahrscheinlichkeiten im 5×5-Fenster, sonst nach Farbe und Lage (hauttypischer Farbton, Himmel = hell/blau, glatt, oben).
+ * → { liste: [{ id: 'haut'|'person'|'haar'|'kleidung'|'himmel'|'hintergrund', p }], modell: bool }
+ */
+export function wasIstHier(c, punkt) {
+  const { b, h } = c, sx = Math.round(kl(punkt.x) * (b - 1)), sy = Math.round(kl(punkt.y) * (h - 1));
+  const mittel = (f) => { let s = 0, k = 0; for (let y = Math.max(0, sy - 2); y <= Math.min(h - 1, sy + 2); y++) for (let x = Math.max(0, sx - 2); x <= Math.min(b - 1, sx + 2); x++) { s += f[y * b + x]; k++; } return k ? s / k : 0; };
+  const { L, A, B } = lab(c), U = unruhe(c), l = mittel(L), a = mittel(A), bb = mittel(B), u = mittel(U), C = Math.hypot(a, bb);
+  let H = (Math.atan2(bb, a) * 180) / Math.PI; if (H < 0) H += 360;
+  const hautFarbe = glatt(0.02, 0.04, C) * (1 - glatt(0.16, 0.22, C)) * (1 - glatt(0, 18, Math.max(0, 22 - H, H - 78))) * glatt(0.3, 0.45, l);
+  const blau = glatt(0.015, 0.035, C) * (1 - glatt(0, 25, Math.max(0, 195 - H, H - 285))) * glatt(0.38, 0.5, l), hellNeutral = (1 - glatt(0.03, 0.06, C)) * glatt(0.66, 0.78, l);
+  const himmel = Math.max(blau, hellNeutral * 0.8) * (1 - glatt(0.012, 0.04, u)) * (1 - glatt(0.45, 0.8, punkt.y));
+  const imGes = (c.gesichter || []).some((g) => punkt.x >= g.box.x && punkt.x <= g.box.x + g.box.b && punkt.y >= g.box.y && punkt.y <= g.box.y + g.box.h);
+  const P = {};
+  const kw = (kl0) => { const f = klassenWahrsch(c, kl0); return f ? mittel(f) : null; };
+  const pHg = kw([KLASSE.HINTERGRUND]);
+  if (pHg != null) {
+    P.haut = kw(HAUT); P.haar = kw([KLASSE.HAAR]); P.kleidung = kw([KLASSE.KLEIDUNG]); P.person = Math.max(0.05, kw([KLASSE.SONSTIGES]) || 0) + (1 - pHg) * 0.35;
+    P.himmel = pHg * (0.25 + 0.75 * himmel); P.hintergrund = pHg * (1 - 0.6 * himmel);
+  } else {
+    P.haut = Math.max(hautFarbe * (imGes ? 1 : 0.8), imGes ? 0.6 : 0); P.himmel = himmel; P.hintergrund = 0.3 * (1 - hautFarbe) * (1 - himmel) + 0.05;
+    P.person = imGes ? 0.4 : 0.15; P.haar = imGes ? 0.2 : 0.08; P.kleidung = 0.1;
+  }
+  const liste = Object.entries(P).map(([id, p]) => ({ id, p: Math.round(kl(p || 0) * 1000) / 1000 })).sort((x, y) => y.p - x.p);
+  return { liste, modell: pHg != null };
+}
+
 function teilHaar(c, p) {
   const Hm = klassenWahrsch(c, [KLASSE.HAAR]); if (!Hm) throw klassenFehlen();
   let w = Hm; if (p.punkt) { const nr = waehlePerson(c, p.punkt), inst = nr ? personWeich(c, nr) : null; if (inst) { w = new Float32Array(Hm); for (let i = 0; i < w.length; i++) w[i] *= glatt(0.05, 0.4, inst[i] + 0.2); } }
@@ -375,7 +413,7 @@ function teilObjekt(c, p) {   // ohne Modell: Bereich nach Farbe/Helligkeit ab d
 }
 function klassenFehlen() { const e = new Error('Klassen-Modell fehlt'); e.code = 'klassen'; return e; }
 
-const TEIL = { person: teilPerson, hintergrund: teilHintergrund, haut: teilHaut, gesicht: teilGesicht, haar: teilHaar, himmel: teilHimmel,
+const TEIL = { person: teilPerson, hintergrund: teilHintergrund, haut: teilHaut, gesicht: teilGesicht, haar: teilHaar, kleidung: teilKleidung, himmel: teilHimmel,
   farbe: teilFarbe, luminanz: teilLuminanz, verlauf: teilVerlauf, pinsel: teilPinsel, objekt: teilObjekt };
 export const TEIL_ARTEN = Object.freeze(Object.keys(TEIL));
 const teilSchl = (t) => JSON.stringify([t.quelle, t.params || {}, t.rasterId || null]);

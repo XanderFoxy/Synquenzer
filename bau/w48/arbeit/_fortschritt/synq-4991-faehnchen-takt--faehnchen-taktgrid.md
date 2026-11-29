@@ -15,3 +15,4 @@
 - [x] rauch4991 (428x926, 926x428, 760x1000) alles OK; changes-4991.md Entwurf (TESTTABELLE noch füllen)
 - [x] Fix vtqEndB (Tempowechsel: Stück kürzer als Clip -> Taktstrich nach Stück+Nachlauf), adv1 K2 angepasst; neu.html md5 4e50fa03...; ALLE Tests neu laufen lassen (log2-*)
 - [x] Rerun alle grün: test494 3x25/25, test4991 3x18/18, adv1 13/13, adv2 9/9
+- [x] FERTIG: finish.py -> arbeit/synq/index.html (md5 4e50fa0362b379f04fef3499f06ce692), version.json 4.99.1, CHANGES-V3.md-Eintrag 4.99.1 oben (mit Prüfer-Teil + Bitte prüfen); Rauchtest 3 Größen OK. Nichts veröffentlicht, kein git.

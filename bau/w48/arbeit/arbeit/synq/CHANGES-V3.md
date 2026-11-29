@@ -1,3 +1,56 @@
+## 4.99.1 — Gesang-Fähnchen am Taktgrid: Ende, Anfang und Vorlauf rasten an den Taktstrichen, automatisch richtig gesetzt · 29.11.2026
+
+- **Ende-Fähnchen auf den Taktstrich, auch hinter dem Ende der Wellenform:** Das Fähnchen „Ende“ rastet jetzt an den Taktstrichen ein, nicht mehr am Ende der Wellenform. Du kannst es auf den Taktstrich nach dem letzten Wort setzen, auch wenn der Ton vorher aufhört. Die Pause bis zum Taktstrich wird mitgespielt, die Runde bleibt taktgenau. Ziehst du über den Bildrand hinaus, bleibt es am Taktstrich hinter der Wellenform stehen.
+- **Ziehen rastet am Takt:** Alle drei Fähnchen (Ende, Anfang, Vorlauf) springen beim Ziehen von Taktstrich zu Taktstrich, auch mitten in der Wellenform. Beim Ziehen steht am Fähnchen, wo es gerade ist, zum Beispiel „Ende · Taktstrich 4“ oder „Vorlauf 1 Takt“. **Feiner:** Fähnchen kurz lang halten (bis es tickt), dann ziehen: Es rastet auf den Zählzeiten. Zoomst du nah heran, rastet es von selbst auf den Zählzeiten, ganz nah auf dem Raster des Editors (z. B. 1/16). Loop-Ende und „↻ nächste Runde“ ziehen weiter extra stark.
+- **Fähnchen sind von selbst richtig gesetzt:** Ohne eigenes Fähnchen steht das Ende am Taktstrich nach dem letzten Ton (nach dem Nachlauf, nie vor dem Loop-Ende). Der Vorlauf beginnt am Taktstrich vor dem Auftakt, also ganze Takte vor der 1. Ist vor der 1 weniger als ein Takt aufgenommen, beginnt er auf der Zählzeit davor. Pausen zwischen und nach den Worten bleiben drin.
+- **Wiedergabe bleibt im Bereich, auch ohne gesetzte Fähnchen:** Das große ▶ (Matrix, Loop, Song, Mixdown) spielt jede Runde nur bis zum Ende-Fähnchen. Vorher lief ein Gesang-Clip mit Vorlauf ohne eigenes Ende-Fähnchen noch bis zu 1 Takt und 0,5 s hinter dem Nachlauf weiter, mit leisem Raumklang. Erst ein gesetztes Fähnchen hat das beendet.
+- **▶ im Gesang-Editor taktgenau:** Jede Runde ist genau so lang wie der Bereich vom Vorlauf- bis zum Ende-Fähnchen, also ganze Takte. Liegt das Ende hinter dem Ende der Aufnahme, ist dort Stille. Vorher wurde die Runde am Ende der Aufnahme abgeschnitten, und die nächste begann zu früh.
+- **Menü des Ende-Fähnchens:** „ganze Länge“ heißt jetzt **„automatisch“** und setzt das Ende wieder auf den Taktstrich nach dem letzten Ton.
+- **Alte Projekte:** Projekte ohne Fähnchen bekommen beim Öffnen automatisch Fähnchen nach dieser Regel. Gespeichert wird dabei nichts, und die Aufnahme bleibt, wie sie ist. Selbst gesetzte Fähnchen und ein selbst gezogener Vorlauf bleiben, wo sie waren. Clips ohne Vorlauf, Synth- und Drum-Spuren und die Clip-WAV klingen wie vorher.
+
+### Für Prüfer (Gesang-Fähnchen VTRIM/VL3/VRN, Rückmeldung 29.11.)
+
+**Ursachen:**
+1. `vtrSnap` hatte das Ende der Wellenform (`G.wE`, Ende des letzten Stücks) als stärksten Magnet, und die Obergrenze lag genau dort. Hinter `wE` ging nichts mehr, also auch kein Taktstrich hinter dem Wort.
+2. Das Ende ohne eigenes Fähnchen war im Editor `wE` (vor der Analyse sogar das Ende des ganzen Takes). In `vrnSpec` (Haupt-Transport, „gefaltet“) war es `a.out + g3PostCap() + 0,5 s`. Bild und Ton hatten also verschiedene Enden, mit Leerlauf dahinter, bis man ein Fähnchen setzte.
+3. Der Vorlauf ohne eigenes Ziehen stand am erkannten Einsatz (`g3PreOf`, z. B. 0,5 s) und das Ziehen im 1/16-Raster. Die Runde im Editor (`vtrRange`, S … E) war damit nie taktgenau.
+4. `vx1rRound` kürzte die Runde am Ende des Puffers. Lag E hinter der Aufnahme, wurde die Runde kürzer und das Timing verschob sich.
+
+**Änderung** (Bau: `scratchpad/s4991/apply.py` mit `b_vtq.js`, Eingang 4.99.0 md5 94bd084f…, zweimal gebaut, gleiche Ausgabe):
+- neu `VTQ`: `vtqEndB` (automatisches Ende = `max(Loop-Ende, ceilTakt(Loop-Ende + Nachlauf))`, ohne Nachlauf = Loop-Ende), `vtqPreQ` (Vorlauf auf ganze Takte, sonst Zählzeit, nur ohne `v3e`), `vtqStep` (Takt; gehalten ≥ 450 ms oder Schlag ≥ 100 px: Zählzeit; Schlag ≥ 240 px: `ROLLP.grid`), Takt-Texte.
+- `vtrGeo`: `eA` (automatisch) und `hiE = max(eA, ceilTakt(wE))`, Standard `eB = eA`. `vtrSnap`: Raster `vtqStep`, Magnete nur Loop-Ende und `rl`, Grenze `hiE`. `vtrCommit`/`vtrToLoop`: „gleich eA“ wird als automatisch gespeichert (kein `vt.e`).
+- `vrnSpec`: Ende ohne Fähnchen `a.in + vtqEndB·spb` statt `a.out + postCap + 0,5`. `vl3Pos`, `vrnPre`, `vl2PreOf`: Vorlauf über `vtqPreQ` (Ton = Bild). Vorlauf-Ziehen: Raster `vtqStep`.
+- `vx1rRound`: Runde immer `(E − S)·spb` lang, die Quelle nur über den vorhandenen Teil, davor/dahinter Stille. Läuft alles in der Aufnahme, ist der Aufruf bitgleich zu vorher. `vx1rRoundKill`: stille Runde ohne Quelle.
+- `vtrW`, die Speicherform (`a.vt`, `c.vl3s`, `a.v3e`) und Clip-WAV/Export (`vl2x`) sind unverändert. Automatisch heißt: nichts wird geschrieben.
+
+**Messungen** (Chromium, Mitschrift aller AudioBufferSource-Starts, Skripte `scratchpad/s4991/t/`):
+
+Testaufbau: 120 BPM, 1 Takt = 4 Schläge = 2 s, Clip 2 Takte (Aufnahme 2–6 s), Auftakt bei 1,5 s, Nachlauf 1 s, Ende der Wellenform bei Schlag 10,6.
+
+| Fall | Ergebnis |
+|---|---|
+| Projekt ohne Fähnchen speichern und öffnen (`test4991` N0) | Vorlauf-Fähnchen bei −4 (1 Takt), Ende-Fähnchen bei 12 (Taktstrich hinter Wellenform-Ende 10,6), es wird nichts gespeichert (kein `vt`, kein `vl3s`) |
+| Ende ziehen (N1) | Mitten in der Wellenform (9,3) → Taktstrich 8. Bei 10,4, kurz vor dem Wellenform-Ende → Taktstrich 12, nicht 10,6. Über den Rand → bleibt bei 12. Text beim Ziehen „Ende · Taktstrich 4“ |
+| Lange halten (N2) | Ende → Zählzeit 9 („Takt 3 · 2“). Ohne Halten wieder Taktstrich 8. Vorlauf ohne Halten bleibt bei 1 Takt, gehalten → 2 Schläge |
+| ▶ im Gesang-Editor (N3) | Runden genau 8,0 s = 16 Schläge auseinander. Quelle je Runde 0,0–7,3 s, danach Stille bis zur nächsten Runde. Vorher: Runde −1 … 10,6 = 11,6 Schläge, nicht taktgenau |
+| Leerlauf: 2 s leiser Raum hinter dem Loop-Ende, kein Nachlauf erkannt (N4) | Jede Runde endet bei 8 nach ihrer 1, also am Loop-Ende. 4.99.0 lief sie bis 12,6 (Ende des Takes) |
+| Klang ohne Fähnchen-Bezug (N5: Clip ohne Vorlauf, „aus“ mit und ohne Nachlauf) | Alle Quellen (Zeit, Stelle, Stopp) bitgleich zu 4.99.0 |
+| Haupt-Transport `test494` (angepasst) | Je 25/25 bei 428×926 Touch, 926×428 Touch und 926×428 Maus. Runden ab −4, 4, 12 (Aufnahme 0,0 s), Abstand 8. Magnet „↻ nächste Runde“ = Taktstrich 2 (4,0 s), lückenlos. „▸ einmal“ und selbst gezogener Vorlauf wie bisher |
+| `test4991` | Je 18/18 bei 428×926 Touch, 926×428 Touch und 926×428 Maus |
+| `adv1` (angepasst) | 13/13: Tempo 120 → 90 (Vorlauf auf die Zählzeit, weil 1 Takt länger ist als die 2 s Aufnahme vor der 1; Runde 2 ab 7, Ende 15,95 wie bisher), Clip-Wechsel während und vor dem Vorlauf, Clip-Länge 2 → 4 Takte, Song ab Takt 2, Song-Loop |
+| `adv2` (angepasst) | 9/9: Song-Loop mit und ohne Spur über das Loop-Ende, ohne Loop (Ende 18,6), Start mitten im Bereich, Start hinter dem Loop |
+| Rauchtest 428×926, 926×428, 760×1000 (`rauch4991`) | Griffe 48 × 48 im Bild, ▶ oben und ▶ im Editor per Touch, keine Konsolenfehler |
+
+**Pflicht:** „MS 2000“ genau 1×, „  live: true,“ genau 1×, keine neuen Marken- oder Gerätewörter (neue Texte: „Taktstrich“, „Takt“, „Vorlauf … Takt/Schläge“, „automatisch“), 39 Skript-Blöcke `node --check` ohne Fehler, `sw.js` unverändert (lädt die Seite zuerst aus dem Netz, kein Versionszähler).
+
+**Offen:** Gesang→Noten und Song-Gesang (`song.vox`) haben weiter keine Fähnchen (VTRIM2, pausiert). Clip-WAV „Mit Vorlauf“ nutzt weiter den erkannten Einsatz, nicht den Takt-Vorlauf. Liegt vor der 1 weniger als ein Takt Aufnahme, kann der Vorlauf nicht auf dem Taktstrich liegen und beginnt auf der Zählzeit.
+
+### Bitte prüfen
+
+1. Gesang-Clip mit Auftakt öffnen (✎ → Gesang-Editor), ohne etwas zu ziehen: Steht das Vorlauf-Fähnchen auf dem Taktstrich vor dem Auftakt und das Ende-Fähnchen auf dem Taktstrich nach dem letzten Wort? Großes ▶: Hört jede Runde dort auf, ohne Leerlauf?
+2. Das Ende-Fähnchen nach rechts über das Ende der Wellenform ziehen: Es springt auf den nächsten Taktstrich (Text „Ende · Taktstrich …“). ▶ im Editor: Bleibt die Pause drin, und läuft der Loop im Takt mit dem Metronom?
+3. Fähnchen kurz halten, bis es tickt, dann ziehen: Rastet es jetzt auf den Zählzeiten?
+
 ## 4.99.0 — MS 2000: eigene Speicherwellen aufnehmen, Arp-Schritte mit LEDs, TIMBRE „beide“ und Solo auch auf der Platte · 29.11.2026
 
 - **Neu: Wellen aufnehmen** (Menü → Klang → Wellen aufnehmen). Die Seite führt dich durch 67 Schritte: Pegel-Test, Bezug (Säge), Speicherwelle 1 bis 64 und zum Schluss 10 s Stille. Bei jedem Schritt steht groß da, was du am Gerät einstellst, zum Beispiel „OSC1 WAVE: 6. Stellung (Speicherwellen)“ und „OSC1 CONTROL 2 auf 12“.

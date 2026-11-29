@@ -48,5 +48,6 @@ bediene(self, {
     const M = await maskenM(), A = await auswahlM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt();
     return A.verfeinereKante(A.skaliereMaske(maske, c.b, c.h), c.fuehrung, opts || {});
   },
+  async 'masken-was'({ schl, punkt }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); return M.wasIstHier(c, punkt); },
   async 'masken-referenz'({ schl, punkt }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); return M.referenz(c, punkt); },
 });

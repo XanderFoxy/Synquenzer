@@ -72,6 +72,7 @@ patch('pruefung.js', [
   ok(await page.isVisible('.l-verweis') && /^#\\/g\\/sn-/.test(await page.getAttribute('#land .gk.gross .gk-link', 'href')), 'Mauretanien: Verweis auf das Rezept bei Senegal');
   // Filter weltberühmt
   await page.goto(`http://localhost:${PORT}/#/`);
+  await page.fill('#suche', '');
   await page.waitForSelector('.karte');
   await page.click('.chip[data-welt]');
   const wk = await page.$$eval('#start-inhalt .gk', (k) => k.map((x) => !!x.querySelector('.plakette')));

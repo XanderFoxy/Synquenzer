@@ -94,3 +94,12 @@
 
 == Offline (Service Worker)
   ok   Service Worker steuert die Seite
+  ok   offline: einmal geöffnetes Gericht (Peru) lädt nach Neuladen
+  ok   offline: Startseite mit allen Ländern
+  ok   offline: nie geöffnetes Land zeigt ehrliche Meldung + „Noch mal versuchen“
+  ok   Meldung sagt „offline“: Das Rezept konnte gerade nicht geladen werden.Du bist offline, und dieses Gericht wurde no
+  ok   wieder online: „Noch mal versuchen“ lädt das Rezept
+  ok   keine Seitenfehler 
+
+alles ok
+EXIT 0
