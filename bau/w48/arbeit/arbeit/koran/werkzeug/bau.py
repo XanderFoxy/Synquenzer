@@ -30,8 +30,8 @@ import unicodedata
 from collections import Counter, OrderedDict, defaultdict
 from pathlib import Path
 
-FASSUNG = '1.0'          # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
-STAND = '2026-11-28'
+FASSUNG = '1.1'          # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
+STAND = '2026-11-29'
 
 HIER = Path(__file__).resolve().parent
 APP = HIER.parent
@@ -482,6 +482,8 @@ def main():
 
     # --- Thesen aus Notizen
     thesen_vers = thesen_aus_notizen(notizen)
+    # --- Fokus auf den Koran: geprüfte Thesen aus dem Fließtext in einen eigenen Kasten am Ende der Notiz
+    thesen_kasten(notizen)
 
     # --- Ausgabe vorbereiten
     if AUS.exists():
@@ -509,7 +511,7 @@ def main():
                 for v in range(a + 1, b + 1):
                     bereich.setdefault(v, j)
             ns.append({k: e[k] for k in ('id', 'ref', 'kat', 'titel', 'text', 'psy', 'wiss', 'vgl', 'status',
-                                          'quellen', 'qv', 'frage') if e[k] or k in ('id', 'ref', 'titel', 'status')})
+                                          'quellen', 'qv', 'frage', 'th') if e.get(k) or k in ('id', 'ref', 'titel', 'status')})
         ino = intros.get(nr)
         if not ino:
             warn(f'Keine Sureneinleitung für Sure {nr}')
@@ -586,7 +588,8 @@ def main():
     index = {
         'fassung': FASSUNG, 'stand': STAND,
         'zahlen': {'verse': sum(vz.values()), 'suren': len(suren), 'notizen': len(notizen),
-                   'themen': len(themen_liste), 'thesen': len(thesen['dossier'])},
+                   'themen': len(themen_liste), 'thesen': len(thesen['dossier']),
+                   'thesen_vers': sum(len(g['eintraege']) for g in thesen_vers), 'thesen_alt': len(thesen['alt'])},
         'status_z': dict(Counter(e['status'] for e in notizen)),
         'kat': [{'k': k, 'n': v[0], 't': v[1], 'z': len(kat_liste[k])} for k, v in KATEGORIEN.items()],
         'einleitung': EINLEITUNG,
@@ -622,6 +625,173 @@ def main():
     print('\nOK – alle Prüfungen bestanden.')
     if PRIVAT_HART and '--streng' in sys.argv:
         sys.exit(3)
+
+
+# ---------------------------------------------------------------- Thesen-Kasten in den Notizen
+# Die App soll den Koran in den Mittelpunkt stellen, nicht die Thesen des Initiators. Darum wandern Passagen wie
+# „These Xander („…“): teilweise gestützt – … Gegenposition: …“ aus Text/Psychologie/Wissenschaft/Vergleich in das
+# Feld „th“ (Kasten „Geprüfte These“ am Ende der Notiz). Es wird nichts gelöscht und nichts umformuliert: Die Sätze
+# werden nur verschoben (beim Abtrennen eines Satzteils schließt ein Punkt den verbleibenden Satz).
+# Grenzen: Beginnt die These einen Satz, gehört der Rest des Absatzes dazu (Begründung, Gegenposition), außer ein
+# Satz beginnt erkennbar ein neues Thema (STOPP). Steht sie mitten im Satz oder in Klammern, wandert nur dieser Teil.
+NAME_RE = re.compile(r'(?<![A-Za-zÄÖÜäöüß])Xanders?\b')
+ABK = {'z', 'b', 'u', 'a', 'v', 'd', 'h', 'bzw', 'vgl', 'ca', 'chr', 'jh', 'jhs', 'nr', 's', 'hg', 'kap', 'ff', 'f',
+       'etc', 'usw', 'vs', 'evtl', 'ggf', 'sog', 'bspw', 'bd', 'dr', 'prof', 'st', 'ps', 'mt', 'mk', 'lk', 'joh', 'n',
+       'hl', 'abs', 'anm', 'ebd', 'jahrhundert', 'jahrhunderts'}
+STOPP = re.compile(r'(Schön|Positiv|Bemerkenswert|Auffällig|Wichtig:|Historisch|Die Kopfzeile|Auch die „|Die Gegner|'
+                   r'Die spätere Überlieferung|Der Abschnitt|Das Berührungsgebot|Die Verbindung|Fragenketten|'
+                   r'Sprachlich|Stilistisch|Unabhängig davon|Davon abgesehen|In \d{1,3}:\d|\(?\d{1,3}:\d{1,3})')
+WEITER = re.compile(r'(Gegenposition|Gegenstimme|Bewertung|Einschränkung|Muslimische Gegenposition)\s*:')
+WEITER2 = re.compile(r'(Andere|Manche|Viele|Muslime|Muslimische|Für Gläubige|Gläubige)\\b')
+KASTEN_Z = Counter()
+
+
+def satz_grenzen(p):
+    """Anfangsindizes aller Sätze außer dem ersten (Punkt/Fragezeichen + Leerraum + Großbuchstabe, „, ( oder Ziffer)."""
+    out = []
+    for m in re.finditer(r'[.!?…]["“”»‘’)]*\s+(?=[A-ZÄÖÜ„‚(\d])', p):
+        wort = re.search(r'([\wÄÖÜäöüß]+)\.?["“”»‘’)]*$', p[:m.start() + 1])
+        w = wort[1].lower() if wort else ''
+        if p[m.start()] == '.' and (w in ABK or len(w) == 1 or (w.isdigit() and re.match(r'\s+(Jh|Jahrh)', p[m.end() - 1:]))):
+            continue
+        out.append(m.end())
+    return out
+
+
+def satz_schluss(t):
+    t = t.strip()
+    if t and not re.search(r'[.!?…]["“”»‘’)]*$', t):
+        t += '.'
+    return t[:1].upper() + t[1:]
+
+
+def absatz_teilen(p):
+    """Gibt (Absatz ohne Thesen, [Passagen]) zurück."""
+    passagen = []
+    pos = 0
+    while True:
+        mt = THESE_RE.search(p, pos)
+        mn = NAME_RE.search(p, pos)
+        if mt and mn and mn.start() < mt.start() and not (mt.start() <= mn.start() < mt.end()):
+            m, art = mn, 'name'
+        elif mt:
+            m, art = mt, 'these'
+        elif mn:
+            m, art = mn, 'name'
+        else:
+            break
+        a = m.start()
+        grenzen = satz_grenzen(p)
+        s0 = max([0] + [g for g in grenzen if g <= a])
+        # in Klammern?  „… kein Beweis (These Xander zum Selbstbeweis: gestützt).“
+        tief, kl = 0, None
+        for i in range(a - 1, s0 - 1, -1):
+            if p[i] == ')':
+                tief += 1
+            elif p[i] == '(':
+                if tief == 0:
+                    kl = i
+                    break
+                tief -= 1
+        if kl is not None:
+            tief, z = 0, None
+            for i in range(kl + 1, len(p)):
+                if p[i] == '(':
+                    tief += 1
+                elif p[i] == ')':
+                    if tief == 0:
+                        z = i
+                        break
+                    tief -= 1
+            if z is not None:
+                passagen.append(satz_schluss(p[kl + 1:z]))
+                vor = p[:kl].rstrip()
+                p = vor + p[z + 1:]
+                pos = len(vor)
+                continue
+        # mitten im Satz nach „ – “ oder „; “?  Dann bleibt der erste Satzteil im Text (mit Punkt geschlossen).
+        seg = p[s0:a]
+        cut = max(seg.rfind(' – '), seg.rfind('; '))
+        if cut >= 0 and not re.match(r'(was|wie|genau|womit|wobei|worauf)\b', seg[cut + 2:].lstrip()):
+            kopf = p[:s0 + cut].rstrip()
+            if not re.search(r'[.!?…]["“”»‘’)]*$', kopf):
+                kopf += '.'
+            start = s0 + cut + (3 if seg[cut:cut + 3] == ' – ' else 2)
+            mitte = True
+        else:
+            kopf, start = p[:s0].rstrip(), s0
+            mitte = cut >= 0 or a > s0          # „Für These Xander (…) ist das ein gutes Beispiel …“
+        # Ende
+        folgende = [g for g in satz_grenzen(p) if g > m.end()]
+        if art == 'these' and not mitte:
+            ende = len(p)
+            for g in folgende:
+                if STOPP.match(p, g):
+                    ende = g
+                    break
+        else:
+            ende = folgende[0] if folgende else len(p)
+            gegen = False
+            for g in folgende[1:] + [len(p)]:      # direkt folgende „Gegenposition: …“ (und „Andere …“) gehört dazu
+                if ende < len(p) and (WEITER.match(p, ende) or (gegen and WEITER2.match(p, ende))):
+                    gegen = True
+                    ende = g
+                else:
+                    break
+        passagen.append(satz_schluss(p[start:ende]))
+        rest = p[ende:].lstrip()
+        p = (kopf + ' ' + rest).strip() if kopf else rest
+        pos = len(kopf) + (1 if kopf else 0)
+    return p, passagen
+
+
+def kasten_ampel(t):
+    m = THESE_RE.search(t)
+    if not m:
+        return ''
+    label = m.group(1)[1:-1].strip() if m.group(1) else ''
+    rest = t[m.end():]
+    if not label:
+        mm = re.match(r'„([^“]{3,140})“\s*[:–-]?\s*', rest) or re.match(r'([^.:]{3,140})[.:]\s*', rest)
+        if mm:
+            rest = rest[mm.end():]
+    a = ampel(satz_bis_ende(rest, 0))
+    return '' if a == 'ohne' else a
+
+
+def thesen_kasten(notizen):
+    for e in notizen:
+        th = []
+        for fld in ('text', 'psy', 'wiss', 'vgl'):
+            if not e[fld] or not (THESE_RE.search(e[fld]) or NAME_RE.search(e[fld])):
+                continue
+            vorher = re.sub(r'\s+', '', e[fld])
+            absaetze, neu = [], []
+            for p in e[fld].split('\n\n'):
+                rest, ps = absatz_teilen(p)
+                neu += ps
+                if rest.strip():
+                    absaetze.append(rest.strip())
+            e[fld] = '\n\n'.join(absaetze)
+            th += neu
+            KASTEN_Z[fld] += len(neu)
+            # nichts verloren? (nur Leerraum und eingefügte Satzpunkte dürfen sich ändern)
+            nachher = re.sub(r'\s+', '', e[fld] + ''.join(neu))
+            weg = Counter(vorher.lower()) - Counter(nachher.lower())
+            dazu = Counter(nachher.lower()) - Counter(vorher.lower())
+            if set(weg) - set('–;()') or set(dazu) - set('.'):
+                fehler(f'Thesen-Kasten {e["id"]} ({fld}): Zeichen gingen verloren oder kamen dazu: '
+                       f'weg {dict(weg)}, dazu {dict(dazu)}')
+        if th:
+            e['th'] = [dict({'t': x}, **({'a': kasten_ampel(x)} if kasten_ampel(x) else {})) for x in th]
+            KASTEN_Z['notizen'] += 1
+    leer = sum(1 for e in notizen if e.get('th') and not e['text'])
+    print(f'Thesen-Kasten: {sum(len(e.get("th", [])) for e in notizen)} Passagen aus dem Fließtext von '
+          f'{KASTEN_Z["notizen"]} Notizen verschoben (Text {KASTEN_Z["text"]}, Psychologie {KASTEN_Z["psy"]}, '
+          f'Wissenschaft {KASTEN_Z["wiss"]}, Vergleich {KASTEN_Z["vgl"]}); {leer} Notizen ohne eigenen Text danach')
+    rest = [e['id'] for e in notizen for f in ('text', 'psy', 'wiss', 'vgl') if NAME_RE.search(e[f])]
+    if rest:
+        warn(f'Xander noch im Fließtext: {rest[:20]}')
 
 
 def kurztext(t, n):
@@ -956,10 +1126,12 @@ def privat_pruefen(Q):
                     PRIVAT_HART.append(f'{p.relative_to(APP)}: privater Begriff „{tok}“ … {txt[max(0, i - 50):i + 50]!r}')
         for m in re.finditer(r'zwangsstörung von xander|xanders? (depression|zwang|erkrankung|diagnose)', low):
             PRIVAT_HART.append(f'{p.relative_to(APP)}: Gesundheitsangabe? {txt[max(0, m.start() - 60):m.end() + 60]!r}')
-        # weich: „Xander“ und ein Gesundheitswort im selben Satz
-        for satz in re.split(r'(?<=[.!?])\s+', txt):
-            if 'Xander' in satz and GESUNDHEIT.search(satz):
-                hinweise.append(f'{p.relative_to(APP)}: {satz[:160]!r}')
+        # weich: „Xander“ und ein Gesundheitswort im selben Satz (bei JSON je Textfeld, nicht über Feldgrenzen hinweg)
+        teile = [w for _, w in strings(lies(p))] if p.suffix == '.json' else [txt]
+        for wert in teile:
+            for satz in re.split(r'(?<=[.!?])\s+', wert):
+                if 'Xander' in satz and GESUNDHEIT.search(satz):
+                    hinweise.append(f'{p.relative_to(APP)}: {satz[:160]!r}')
         if shingles and p.suffix == '.json':
             # Thesen (Feld „these“/„label“ oder Satz mit „Xander“/„These“) dürfen Xanders Wortlaut tragen – sonst nichts.
             treffer = []

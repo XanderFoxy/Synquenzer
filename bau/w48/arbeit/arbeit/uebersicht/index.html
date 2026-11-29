@@ -87,7 +87,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font-size: 30px; line-height: 1.1; letter
 .brauche > svg { width: 24px; height: 24px; color: var(--bra-akz); }
 .brauche .b-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .brauche strong { font-size: 16px; line-height: 1.25; }
-.brauche small { font-size: 13px; line-height: 1.3; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brauche small { font-size: 13px; line-height: 1.3; opacity: .85; }
 .brauche .zahl { flex: none; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 13px; display: grid; place-items: center;
   font-size: 14px; font-weight: 800; background: var(--bra-akz); color: #fff; }
 :root[data-theme="dark"] .brauche .zahl { color: #241900; }
@@ -143,7 +143,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font-size: 30px; line-height: 1.1; letter
 .k-ext svg { width: 11px; height: 11px; stroke: currentColor; stroke-width: 3; }
 .k-plak { display: flex; gap: 3px; min-width: 0; height: 19px; }
 .plak { min-width: 0; padding: 0 6px; border-radius: 10px; font-size: 11.5px; line-height: 19px; font-weight: 750; font-variant-numeric: tabular-nums;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: rgb(255 255 255 / 22%); }
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: rgb(0 0 0 / 20%); } /* dunkle Pille: weiße Schrift Kontrast ≥ 6 */
 .plak.neu { flex: none; background: #fff; color: hsl(var(--h) 75% 28%); }
 .k-info { position: absolute; top: 0; right: 0; z-index: 1; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0 22px 0 18px;
   background: transparent; display: grid; place-items: center; color: #fff; }
@@ -724,9 +724,13 @@ dlg.addEventListener('scroll', () => bKopf.classList.toggle('schatten', dlg.scro
 
 /* ---------- Bedienung ---------- */
 let langOffen = false, druck = null;
+// Nach langem Drücken: Klick und Kontextmenü, die noch zu diesem Finger gehören, verschlucken – sonst trifft das Loslassen
+// das eben geöffnete Blatt (Öffnen-Knopf oder abgedunkelter Rand). Neues Aufsetzen oder eine Taste setzt das zurück.
+addEventListener('pointerdown', () => { langOffen = false; }, true);
+addEventListener('keydown', () => { langOffen = false; }, true);
+addEventListener('click', e => { if (langOffen) { langOffen = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true);
+addEventListener('contextmenu', e => { if (langOffen) e.preventDefault(); }, true);
 document.addEventListener('click', e => {
-  // Nach langem Drücken: das Loslassen öffnet die App nicht
-  if (langOffen && e.target.closest('.k-link')) { e.preventDefault(); langOffen = false; return; }
   if (e.target.closest('[data-zu]')) { schliessen(); return; }
   const info = e.target.closest('[data-info]'); if (info) { geh('app=' + info.dataset.info); return; }
   const chip = e.target.closest('.chip');
@@ -738,7 +742,6 @@ document.addEventListener('click', e => {
 });
 // Lange drücken auf eine Kachel = Info-Blatt (wie auf dem Home-Bildschirm)
 $('#inhalt').addEventListener('pointerdown', e => {
-  langOffen = false;
   const k = e.target.closest('.k-link'); if (!k || e.button > 0) return;
   const id = k.parentElement.dataset.id, x = e.clientX, y = e.clientY;
   clearTimeout(druck && druck.t);
