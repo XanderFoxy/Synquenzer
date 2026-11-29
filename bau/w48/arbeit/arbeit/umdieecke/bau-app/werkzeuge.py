@@ -203,6 +203,9 @@ def main():
                    'l': links, 'q': [[quelle_titel(q['titel']), q['url']] for q in b.get('quellen') or [] if q.get('url')]})
     vbn = [[x.get('gesucht'), x.get('ergebnis')] for x in v.get('vorbilder_nicht_gefunden') or [] if x.get('gesucht')]
     knot = kaps['not']
+    for u in knot['ut']:
+        if u.get('b'):
+            u['b'] = u['b'].replace('das MacGyver-Denken', 'das Bastler-Denken')
     knot['vb'] = vb
     knot['vbn'] = vbn
     schreib(os.path.join(ZIEL, 'k-not.json'), knot)

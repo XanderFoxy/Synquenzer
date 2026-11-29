@@ -13,3 +13,7 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 - werkzeug/parse_liste.py -> teil-liste.json (1313 Zeilen, 1072 Werke, inkl. MT/BS/Bohlen selbst – später rausfiltern)
 - werkzeug/parse_charts.py -> teil-charts.json (172 Charteinträge, 159 mit DE)
 - Nächster Schritt: Discogs-API testen (Credits Alphaville/Marian Gold), dann werkzeug/merge.py
+## Stand 3
+- Discogs (api.discogs.com) und musicbrainz.org vom Netz gesperrt -> nur Wikipedia + Websuche. Im Bericht erwähnen.
+- Alphaville/Marian Gold: 0 Treffer "Bohlen" in de/en Alphaville, Marian Gold, Alphaville-Diskografie (roh/*); 0 Treffer Alphaville in Bohlen-Liste (1313 Zeilen) -> "nicht belegt"
+- Nächster Schritt: Alben über Wikipedia-Backlinks auf Dieter_Bohlen (Kategorie Album) finden -> teil-alben.json

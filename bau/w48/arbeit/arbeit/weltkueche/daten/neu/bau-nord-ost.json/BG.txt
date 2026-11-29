@@ -3,8 +3,8 @@
  "warum":"Der Schopska-Salat ist das Nationalsymbol der bulgarischen Küche und gewann 2014 die Facebook-Aktion ‚A Taste of Europe‘ des Europäischen Parlaments mit großem Abstand vor allen anderen EU-Ländern. Ehrlich: Er wurde erst im 20. Jahrhundert für den Tourismus erfunden; als ältere, alltägliche Nationalgerichte gelten Baniza und die kalte Joghurtsuppe Tarator.",
  "quelle":"https://en.wikipedia.org/wiki/Shopska_salad ; https://bnr.bg/en/post/100409633/shopska-salad-no-1-in-eu"},
 "korrekturen":[
- {"gericht":"Schopska-Salat","feld":"original","alt":"Shopska salata","neu":"Shopska salata (шопска салата)","grund":"Originalname auch in bulgarischer Schrift angeben.","quelle":"https://bg.wikipedia.org/wiki/Шопска_салата"},
- {"gericht":"Baniza (Käse-Teigblätter-Gebäck)","feld":"original","alt":"Banitsa","neu":"Banitsa (баница)","grund":"Originalname auch in bulgarischer Schrift angeben.","quelle":"https://bg.wikipedia.org/wiki/Баница"}],
+ {"gericht":"Schopska-Salat","feld":"original","alt":"Shopska salata","neu":"Shopska salata (шопска салата)","grund":"Originalname auch in bulgarischer Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Shopska_salad"},
+ {"gericht":"Baniza (Käse-Teigblätter-Gebäck)","feld":"original","alt":"Banitsa","neu":"Banitsa (баница)","grund":"Originalname auch in bulgarischer Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Banitsa"}],
 "weltberuehmt_vorhandene":[],
 "neue_gerichte":[
 {"name":"Kalte Joghurt-Gurken-Suppe","original":"Tarator (таратор)",
@@ -18,7 +18,7 @@
  "portionen":4,
  "schritte":["Die Gurke fein würfeln oder grob raspeln, leicht salzen.","Knoblauch mit dem restlichen Salz zerreiben, Dill fein hacken, Walnüsse grob hacken.","Joghurt mit dem kalten Wasser glatt rühren.","Gurke, Knoblauch, Dill und den größten Teil der Walnüsse einrühren.","Mindestens 30 Minuten kalt stellen.","In Schalen füllen, mit restlichen Nüssen bestreuen und mit Sonnenblumenöl beträufeln."],
  "zeit_min":40,"schwierigkeit":"leicht",
- "quellen":["Wikipedia (en): Tarator|https://en.wikipedia.org/wiki/Tarator","Wikipedia (en): Bulgarian cuisine|https://en.wikipedia.org/wiki/Bulgarian_cuisine"],
+ "quellen":["Wikipedia (en): Tzatziki (Abschnitt Tarator)|https://en.wikipedia.org/wiki/Tzatziki","Wikipedia (en): Bulgarian cuisine|https://en.wikipedia.org/wiki/Bulgarian_cuisine"],
  "weltberuehmt":False,"weltberuehmt_grund":"Außerhalb des Balkans kaum unter diesem Namen bekannt."},
 {"name":"Fleischtopf im Tongefäß","original":"Kavarma (каварма)",
  "kurz":"Schweine- oder Hühnerfleisch mit Zwiebeln, Paprika, Pilzen und Wein im kleinen Tontopf geschmort, oft mit einem Ei obenauf – bulgarisches Gasthausessen.",
@@ -31,7 +31,7 @@
  "portionen":4,
  "schritte":["Das Fleisch im Schmalz kräftig anbraten.","Zwiebeln, Lauch und Paprika in Streifen zugeben und 10 Minuten mitschmoren.","Pilze in Scheiben und gewürfelte Tomaten zugeben, mit Wein ablöschen und mit Paprikapulver, Bohnenkraut und Salz würzen.","Zugedeckt 30 Minuten leise schmoren.","Auf vier Tontöpfe verteilen und zugedeckt bei 200 °C 20 Minuten im Ofen garen.","Je ein Ei aufschlagen und ohne Deckel noch 5–7 Minuten im Ofen stocken lassen."],
  "zeit_min":90,"schwierigkeit":"leicht",
- "quellen":["Wikipedia (en): Kavarma|https://en.wikipedia.org/wiki/Kavarma","Wikipedia (en): Bulgarian cuisine|https://en.wikipedia.org/wiki/Bulgarian_cuisine"],
+ "quellen":["Wikipedia (de): Bulgarische Küche|https://de.wikipedia.org/wiki/Bulgarische_Küche","Wikipedia (en): Bulgarian cuisine|https://en.wikipedia.org/wiki/Bulgarian_cuisine"],
  "weltberuehmt":False,"weltberuehmt_grund":"Außerhalb Bulgariens kaum bekannt."},
 {"name":"Bulgarische Hackfleischröllchen","original":"Kebaptsche (кебапче)",
  "kurz":"Längliche Röllchen aus gewürztem Hackfleisch mit Kreuzkümmel, über Holzkohle gegrillt – mit Pommes und Schafskäse oder einem Schopska-Salat.",

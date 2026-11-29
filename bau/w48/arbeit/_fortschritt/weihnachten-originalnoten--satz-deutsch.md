@@ -25,3 +25,9 @@ Nächster Schritt: Bauwerkzeug _bau/original-deutsch/werkzeug/satz.py (LilyPond-
 - Echte Erstfassung im Notentext belegt: Stille Nacht (Mohr-Autograph via Wikipedia), Ros (Praetorius-Satz). Textunterschiede belegt: O Tannenbaum (treu/grün), Leise rieselt (liegt/ruht), O du fröhliche (fröliche, ohne "o"). Nur Melodie wie heute (Erstfassung NICHT eingesehen): Kinderlein, Alle Jahre, Kling (1854 Speyer-Melodie fehlt) -> unsicher markieren
 - Tonarten: SN D, OT G, OdF C, LR G, Ros F, IK D, AJ D, KG F
 Nächster Schritt: werkzeug/satz.py schreiben
+## Stand 4 (16 Dateien gebaut + geprüft)
+- Werkzeug: _bau/original-deutsch/werkzeug/satz.py (Parser+MusicXML+Prüfung), lieder_deutsch.py (Daten), bauen.py, parser_test.mjs
+- 16 Dateien: daten/noten/original/<id>-original.musicxml + <id>-standard.musicxml (ids: stille-nacht, o-tannenbaum, o-du-froehliche, leise-rieselt-der-schnee, es-ist-ein-ros-entsprungen, ihr-kinderlein-kommet, alle-jahre-wieder, kling-gloeckchen)
+- Eigene Prüfung 0 Fehler; einlesen.js 0 Fehler (_bau/original-deutsch/parser-test-ergebnis.txt); Bau-Bericht _bau/original-deutsch/bau-bericht.json
+- Ros original: Einklang Alt/Tenor (T. 3/4 und 8/9) = original, im Kopf vermerken
+Nächster Schritt: music21-Prüflauf (venv-m21), Sichtprüfung, dann deutsch.json

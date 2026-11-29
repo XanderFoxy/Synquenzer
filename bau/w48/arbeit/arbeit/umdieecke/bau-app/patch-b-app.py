@@ -215,6 +215,12 @@ ers("""    h += '<section class="teil"><h2>Belege</h2><div class="beleg">' +""",
 
 ers("""data-zurueck="1">' + pfeilL() + esc(km.t) + '</a>'""", """data-zurueck="1">' + pfeilL() + '<span class="bt">' + esc(km.t) + '</span></a>'""")
 
+# 5b) Geschichten-Kapitel: passende Wörter, keine Zeit-Marke an Geschichten; Meldung beim Seitenwechsel ausblenden
+ers("""      '<div class="fuss">' + sparMarken(t, true) + belegMarke(t)""", """      '<div class="fuss">' + (km.id === 'not' ? '' : sparMarken(t, true)) + belegMarke(t)""")
+ers("""      var fw = d.kn.filter(function (k) { return k.gf === 'finger_weg'; });""", """      var fw = d.kn.filter(function (k) { return k.gf === 'finger_weg'; }), gesch = d.kn.some(function (k) { return k.ex; });""")
+ers("""<p style="font-size:14px">' + d.kn.length + ' Kniffe'""", """<p style="font-size:14px">' + d.kn.length + (gesch ? ' wahre Geschichten' : ' Kniffe') + (d.vb && d.vb.length ? ' · ' + d.vb.length + ' Bücher' : '')""")
+ers("""<h2>Kniff des Kapitels</h2></div>' + topKarte(km, d.map[d.top] || km.top);""", """<h2>' + (gesch ? 'Die stärkste Geschichte' : 'Kniff des Kapitels') + '</h2></div>' + topKarte(km, d.map[d.top] || km.top);""")
+
 # 6) Suchzeile als eigene Funktion (für Suche und Finder)
 ers("""    var zeig = r.slice(0, S.zeig);
     t.innerHTML = '<div class="zeilen">' + zeig.map(function (o) {
@@ -377,12 +383,14 @@ ers("""  function route() {
     ixLaden().then(function (ix) {
       if ((location.hash || '').replace(/^#/, '') !== roh) return;
       if (ix[id]) history.replaceState(null, '', '#/n/' + encodeURIComponent(ix[id]) + '/' + encodeURIComponent(id));
-      else { history.replaceState(null, '', '#/'); toast('Diesen Kniff gibt es hier nicht (mehr).'); }
+      else history.replaceState(null, '', '#/');
       route();
+      if (!ix[id]) toast('Diesen Kniff gibt es hier nicht (mehr).');
     }).catch(function () { seiteNetzfehler(); });
   }
   function route() {
     var roh = (location.hash || '').replace(/^#/, '');
+    if (toastEl) toastEl.classList.remove('an');
     if (roh && roh.charAt(0) !== '/') return direktLink(roh); // geteilter Link: …/#k01 oder …/#kniff-k01
     var h = aktuell(),""")
 ers("""    else if (p[0] === 'merk') { reiterAn(null); seiteMerk(); }""", """    else if (p[0] === 'merk') { reiterAn(null); seiteMerk(); }

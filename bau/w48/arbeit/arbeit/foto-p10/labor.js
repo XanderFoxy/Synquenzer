@@ -521,7 +521,8 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float a1 = F(G1), a2 = F(G2), wfl = 1.0 - smoothstep(1.5*tau.y, 4.0*tau.y, abs(a1 - a2));
   float xb = log2(max(lin1(clamp(mix(a1, a2, wfl), 0.0, 1.0)), 1e-7)/anker.x);
   if (modus == 1) x -= st*lk.x*sp(-xb)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
-  if (modus == 2) x += st*lk.x*sp(-xb)*(1.0 - 0.8*akz);
+  // 0.9.1: High-Key hebt höchstens ≈ 2,5 Blenden – sehr dunkle Flächen (Low-Key-Foto, Nacht) zeigten sonst Streifen (8-Bit-Stufen) und Korn
+  if (modus == 2){ float hl = st*lk.x*sp(-xb)*(1.0 - 0.8*akz); x += 2.5*tanh(hl/2.5); }
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
   float e0 = kod1(anker.x*exp2(x));
   float auf = smoothstep(0.22, 0.5, e0)*(1.0 - smoothstep(0.62, 0.88, e0));

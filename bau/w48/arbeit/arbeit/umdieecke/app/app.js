@@ -166,7 +166,7 @@
     return '<a class="top" style="' + stil(km) + '" href="' + kniffLink(km.id, t.id) + '">' +
       '<span class="band">' + MOTIV(km.ic) + esc(km.t) + '<em>Kniff des Kapitels</em></span>' +
       '<div class="inhalt">' + MOTIV(t.ic || km.ic) + '<div><h3>' + esc(t.t) + '</h3><p>' + esc(t.z || '') + '</p></div></div>' +
-      '<div class="fuss">' + sparMarken(t, true) + belegMarke(t) + gefahrMarke(t) + '</div></a>';
+      '<div class="fuss">' + (km.id === 'not' ? '' : sparMarken(t, true)) + belegMarke(t) + gefahrMarke(t) + '</div></a>';
   }
   function zeile(km, k, extra) {
     var s = spar(k), mini = [];
@@ -264,9 +264,9 @@
     main.innerHTML = lade('Kapitel wird aufgeschlagen …');
     return kapitel(id).then(function (d) {
       if (aktuell() !== 'k/' + id) return;
-      var fw = d.kn.filter(function (k) { return k.gf === 'finger_weg'; });
+      var fw = d.kn.filter(function (k) { return k.gf === 'finger_weg'; }), gesch = d.kn.some(function (k) { return k.ex; });
       var h = '<div class="seite" style="' + stil(km) + '">';
-      h += '<header class="kapkopf"><div><h1>' + esc(km.t) + '</h1><p>' + esc(km.kurz) + '</p><p style="font-size:14px">' + d.kn.length + ' Kniffe' + (fw.length ? ' · ' + fw.length + '× Finger weg' : '') + '</p></div>' + MOTIV(km.ic) + '</header>';
+      h += '<header class="kapkopf"><div><h1>' + esc(km.t) + '</h1><p>' + esc(km.kurz) + '</p><p style="font-size:14px">' + d.kn.length + (gesch ? ' wahre Geschichten' : ' Kniffe') + (d.vb && d.vb.length ? ' · ' + d.vb.length + ' Bücher' : '') + (fw.length ? ' · ' + fw.length + '× Finger weg' : '') + '</p></div>' + MOTIV(km.ic) + '</header>';
       var uts = d.ut.filter(function (u) { return u.ids.some(function (i) { return d.map[i] && d.map[i].gf !== 'finger_weg'; }); });
       h += '<nav class="uts" aria-label="Unterthemen">';
       uts.forEach(function (u) { h += '<a href="#/k/' + id + '" data-ut="' + esc(u.id) + '">' + esc(u.t) + '</a>'; });
@@ -275,7 +275,7 @@
       if (d.ff) h += '<a href="#/k/' + id + '" data-ut="finder">Ich brauche …</a>';
       if (d.vb && d.vb.length) h += '<a href="#/k/' + id + '" data-ut="buecher">Die Bücher</a>';
       h += '</nav>';
-      h += '<div class="abschnitt" style="margin-top:12px"><h2>Kniff des Kapitels</h2></div>' + topKarte(km, d.map[d.top] || km.top);
+      h += '<div class="abschnitt" style="margin-top:12px"><h2>' + (gesch ? 'Die stärkste Geschichte' : 'Kniff des Kapitels') + '</h2></div>' + topKarte(km, d.map[d.top] || km.top);
       if (id === 'weihnachten') h += querLink('https://weihnachts-app.pages.dev/', 'geschenk', 'Noch mehr Weihnachten', 'Die Weihnachts-App – eine eigene Seite rund ums Fest.');
       if (d.dw && d.dw.length) {
         h += '<section class="kasten"><h2>So denkt man um die Ecke</h2><ol class="denk">';
@@ -707,12 +707,14 @@
     ixLaden().then(function (ix) {
       if ((location.hash || '').replace(/^#/, '') !== roh) return;
       if (ix[id]) history.replaceState(null, '', '#/n/' + encodeURIComponent(ix[id]) + '/' + encodeURIComponent(id));
-      else { history.replaceState(null, '', '#/'); toast('Diesen Kniff gibt es hier nicht (mehr).'); }
+      else history.replaceState(null, '', '#/');
       route();
+      if (!ix[id]) toast('Diesen Kniff gibt es hier nicht (mehr).');
     }).catch(function () { seiteNetzfehler(); });
   }
   function route() {
     var roh = (location.hash || '').replace(/^#/, '');
+    if (toastEl) toastEl.classList.remove('an');
     if (roh && roh.charAt(0) !== '/') return direktLink(roh); // geteilter Link: …/#k01 oder …/#kniff-k01
     var h = aktuell(), p = h.split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
     S.scroll[S.alt] = window.scrollY;

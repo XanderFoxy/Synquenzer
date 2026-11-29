@@ -107,7 +107,7 @@ def stimme(text, modus='relative', bezug="c'", sprache='nederlands'):
                    r'\\tempo\s+\d+\s*=\s*\d+', r'\\set\s+[\w.]+\s*=\s*\S+', r'\\override\s+\S+\s*=?\s*\S+',
                    r'\\bar\s+"[^"]*"', r'\\tweak\s+\S+\s+\S+', r'\\volta\s+\d+', r'\\language\s+"\w+"', r"\\relative\s+[a-h][a-z]*[',]*", r'\\new\s+\w+', r'\\repeat\s+segno\s+\d+'):
         text = re.sub(muster, ' ', text)
-    toks = _ausschreiben(TOKEN.findall(text))
+    toks = TOKEN.findall(text)
     namen = gueltig(sprache)
 
     def okt_lesen(zeichen):
@@ -120,6 +120,8 @@ def stimme(text, modus='relative', bezug="c'", sprache='nederlands'):
     out, slur = [], False
     letzter_akkord = None
     i = 0
+    stapel = []  # je '{': None oder (Startindex in out, Anzahl)
+    wdh_wartet = None
 
     def relativ(st, alter, zeichen, ref):
         lst, _, lokt = ref
@@ -142,6 +144,22 @@ def stimme(text, modus='relative', bezug="c'", sprache='nederlands'):
     while i < len(toks):
         tok = toks[i]
         i += 1
+        mw = re.fullmatch(r'\\repeat\s+(?:unfold|volta)\s+(\d+)', tok)
+        if mw:
+            wdh_wartet = int(mw.group(1))
+            continue
+        if tok == '{':
+            stapel.append((len(out), wdh_wartet) if wdh_wartet else None)
+            wdh_wartet = None
+            continue
+        if tok == '}':
+            eintrag = stapel.pop() if stapel else None
+            if eintrag:
+                start, anzahl = eintrag
+                koerper = out[start:]
+                for _ in range(anzahl - 1):
+                    out.extend(dict(e, p=list(e['p'])) for e in koerper)
+            continue
         mb = re.fullmatch(r"\\bezug\s+([a-h][a-z]*)([',]*)", tok)
         if mb:  # relative Bezugstonhoehe neu setzen (fuer ausgeschriebene Wiederholungen)
             sb, ab = name_lesen(mb.group(1), sprache)

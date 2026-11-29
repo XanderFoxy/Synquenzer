@@ -56,3 +56,31 @@
 - https://www.musicradar.com/tuition/tech/how-to-fix-crackly-pots-and-faders-on-synths-and-mixers  sprühen, bewegen, wiederholen, danach schmieren
 - https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown  IPA-Bad/Zerlegen am besten
 - https://www.soundonsound.com/sound-advice/q-what-product-should-use-clean-pots-my-gear
+## Flachband
+- https://hackaday.com/2016/12/22/repairing-flex-circuits-by-accident  Bruchstelle mit Durchgangsprüfer/Nadel finden
+- https://hackaday.com/2024/05/21/ribbon-cable-repair-saves-touch-id
+- https://softsolder.com/2021/09/08/1-by-one-folding-bluetooth-keyboard-flex-cable-fix
+## Laufwerk
+- https://www.ibm.com/support/pages/troubleshooting-diskette-drive-fdd-issues  Diskette in anderem Laufwerk testen, dann reinigen
+- https://computerhope.com/issues/ch000277.htm  Kabel neu stecken/tauschen
+- https://yamahamusicians.com/forum/viewtopic.php?p=14808  Riemen, Rollen, Führungen reinigen; Riemenspannung kritisch
+## 3D-Druck
+- https://www.printables.com/model/608618-rotary-electronic-control-potentiometer-knob  Harzdruck feiner als FDM
+- https://hackaday.com/2024/06/05/old-knobs-with-a-cast-of-thousands  Abformen Silikon + Harz
+- https://sonicstate.com/news/2026/11/18/knob-knobs-artisinal-knobs-for-your-gear/  Metalleinsatz für Achse
+## Sicherheit/Messgeräte
+- https://www.fluke.com/en-us/learn/blog/safety/multimeter-guide  CAT-Kategorien
+- https://www.electronics-notes.com/articles/test-methods/meters/dmm-catIII-catIV-safety-ratings.php
+- https://emit.descoindustries.com/QuestionsAndAnswers/ShowQuestion.aspx?i=125  1 MOhm im Erdungsarmband = Personenschutz
+- https://en.wikipedia.org/wiki/ESR_meter  ESR-Meter erkennt Kurzschluss nicht -> Ohmmeter
+- https://www.mikrocontroller.net/topic/319559  Kondensatoren prüfen ESR
+## Werkzeug
+- https://learn.adafruit.com/ladyadas-toolkit  Werkzeugliste
+- https://www.ifixit.com/News/117404/buyers-guide-what-soldering-setup-do-you-actually-need
+## Teile/Foren
+- https://syntaur.com/company.html  Ersatzteile Keyboards/Synths (USA)
+- https://www.ifixit.com/Parts/Synthesizers
+- https://www.soundonsound.com/techniques/restoring-analogue-synthesizers
+- https://www.mikrocontroller.net/topic/250371  LCD-Ersatz über Typbezeichnung/Datenblatt
+- https://www.mikrocontroller.net/topic/526769  Folientastatur wiederbeleben
+- https://www.mikrocontroller.net/topic/351040  Hintergrundbeleuchtung: Spannung am Stecker messen, Gegentest

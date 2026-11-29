@@ -33,7 +33,7 @@ const ausSkript = (name, re) => {
 const APPS = ausSkript('APPS', /\bconst APPS = (\[[\s\S]*?\n\]);/);
 const GRUPPEN = ausSkript('GRUPPEN', /\bconst GRUPPEN = (\{[^;]*?\});/);
 const WEGE_ZEIGEN = /\bconst WEGE_ZEIGEN = true\b/.test(HTML);
-const DATEN = JSON.parse(ausSkript('daten', /<script id="daten" type="application\/json">([\s\S]*?)<\/script>/) && HTML.match(/<script id="daten" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+const DATEN = JSON.parse((HTML.match(/<script id="daten" type="application\/json">([\s\S]*?)<\/script>/) || [, '{}'])[1]);
 const HAUPT = (DATEN.apps && DATEN.apps.haupt) || [], WZ = (DATEN.apps && DATEN.apps.werkzeuge) || [], VERLAUF = (DATEN.verlauf && DATEN.verlauf.apps) || {};
 // Zusammenführen nach denselben Regeln wie die Seite: APPS, dann Texte ohne APPS-Zeile, dann Werkzeuge ohne beides
 const inApps = id => APPS.some(a => a.id === id);
@@ -240,7 +240,7 @@ console.log('\nBedienung 428 hochkant (Touch)');
     await page.locator(`.br-liste a[href="#app=${erster}"]`).first().tap();
     await page.waitForTimeout(350);
     ok(await page.evaluate(() => location.hash) === `#app=${erster}`, `Eintrag öffnet das App-Blatt (#app=${erster})`);
-    const braSichtbar = await page.evaluate(() => { const e = document.querySelector('dialog .bra'); if (!e) return false; const b = e.getBoundingClientRect(); return b.top >= 0 && b.top < innerHeight; });
+    const braSichtbar = await page.evaluate(() => { const e = document.querySelector('dialog .bra'); if (!e) return false; const b = e.getBoundingClientRect(); return b.top >= 0 && b.bottom <= innerHeight; });
     ok(braSichtbar, 'Blatt springt zu „Brauche ich von dir“');
     await page.goBack(); await page.waitForTimeout(350);
     ok(await page.evaluate(() => location.hash) === '#brauche' && await page.locator('dialog[open]').count() === 1, 'Zurück: wieder im Brauche-Blatt');

@@ -30,3 +30,6 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - KORR Erdsee erste Trilogie Nölle: 587 S. (DNB)
 - OK: Gombrich 1935/DuMont 2011, Frankl 1946, Huston Smith 1958/91, Salih 1966/Lenos 1998, Márquez/Ploetz 2017, Rulfo/Frenk 1958/Ploetz 2008, Tolkien/Carroux 1969/70, Kuhn 1962/Suhrkamp 1967, Hawking/Kober 1988, Apelt 1845–1932, Ewiger Brunnen 1955/2023, Lilli Lehmann †1929/Aldrich, Lorenz 1949, Mariama Bâ 1979, Sobel Berlin Verlag 1996
 - Für Ersatz: Juul 'Dit kompetente barn' 1996, dt. Rowohlt 1997, Neuübersetzung 2009 (rororo); Schulze 'Kleine deutsche Geschichte' Beck 1996, ISBN 3-406-40999-7, Bestseller 125.000; Gigerenzer 'Bauchentscheidungen' C. Bertelsmann 2007 ISBN 978-3-570-00937-6, Wissenschaftsbuch d. J. 2007 + Wirtschaftsbuchpreis 2007; Pantheon 2021
+## Plan geändert (Kommer): Option P = Kommer bleibt gral in PRAXIS/geld-finanzen; sachbuch/geld-anlegen gral := Tenhagen Finanztip-Buch (Berlin 2017, ISBN 978-3-430-20231-2, aus eigenem Geheimtipp hochgestuft); sachbuch geheimtipp := Kommer 'Souverän investieren für Einsteiger' (3. Aufl. Campus 2024, ISBN 978-3-593-51868-8). Keine Kette über Dateien.
+- Originale gesichert: notizen/zusammen/original/
+- Patch-Skripte: notizen/zusammen/p1_dubletten.py, p2_korrekturen.py, p3_streitpunkte.py, p4_verweise.py, lauf.py (alle idempotent, arbeiten auf daten/buecher-*.json)

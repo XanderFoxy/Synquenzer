@@ -4,7 +4,7 @@
  "quelle":"https://en.wikipedia.org/wiki/Tavče_gravče ; https://en.wikipedia.org/wiki/National_dish"},
 "korrekturen":[
  {"gericht":"Tavče gravče (gebackene Bohnen in der Tonpfanne)","feld":"dublette","alt":"‚Tavče gravče (gebackene Bohnen in der Tonpfanne)‘ (europa_nord_ost.json) und ‚Gebackene Bohnen im Tontopf‘ (europa_west_sued.json)","neu":"Nur einen Eintrag behalten (Texte zusammenführen)","grund":"Doppelter Eintrag desselben Gerichts im selben Land.","quelle":"Datenabgleich europa_nord_ost.json / europa_west_sued.json"},
- {"gericht":"Tavče gravče (gebackene Bohnen in der Tonpfanne)","feld":"original","alt":"Tavče gravče","neu":"Tavče gravče (тавче гравче)","grund":"Originalname auch in mazedonischer (kyrillischer) Schrift angeben.","quelle":"https://mk.wikipedia.org/wiki/Тавче_гравче"},
+ {"gericht":"Tavče gravče (gebackene Bohnen in der Tonpfanne)","feld":"original","alt":"Tavče gravče","neu":"Tavče gravče (тавче гравче)","grund":"Originalname auch in mazedonischer (kyrillischer) Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Tavče_gravče"},
  {"gericht":"Ajvar","feld":"original","alt":"Ajvar","neu":"Ajvar (ајвар)","grund":"Originalname auch in mazedonischer (kyrillischer) Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Ajvar"}],
 "weltberuehmt_vorhandene":[],
 "neue_gerichte":[
@@ -32,6 +32,6 @@
  "portionen":4,
  "schritte":["Das Fleisch im Öl portionsweise kräftig anbraten und herausnehmen.","Zwiebeln in Streifen, Pilze in Scheiben und Paprika in Streifen schneiden und im Bratfett 8 Minuten schmoren.","Fleisch zurückgeben, Paprikapulver einrühren und mit Wein ablöschen; salzen und pfeffern.","Zugedeckt 40 Minuten leise schmoren.","Alles in einen oder mehrere Tontöpfe füllen, nach Wunsch mit Käse bestreuen.","Im Ofen bei 200 °C 15–20 Minuten überbacken und heiß servieren."],
  "zeit_min":90,"schwierigkeit":"leicht",
- "quellen":["Wikipedia (en): Macedonian cuisine|https://en.wikipedia.org/wiki/Macedonian_cuisine","Wikipedia (mk): Селско месо|https://mk.wikipedia.org/wiki/Селско_месо"],
+ "quellen":["Wikipedia (en): Macedonian cuisine|https://en.wikipedia.org/wiki/Macedonian_cuisine","Wikipedia (en): Selsko meso|https://en.wikipedia.org/wiki/Selsko_meso"],
  "weltberuehmt":False,"weltberuehmt_grund":"Außerhalb des Balkans kaum bekannt."}
 ]}

@@ -3,8 +3,8 @@
  "warum":"Chatschapuri ist im In- und Ausland das bekannteste georgische Gericht; 2019 erklärte Georgien die Tradition seiner Zubereitung zum nationalen immateriellen Kulturdenkmal. Gleichrangig genannt werden die Teigtaschen Chinkali. Die georgische Küche ist vielfältig – die Walnuss- und Kräutergerichte hier zeigen ihre andere, oft vegetarische Seite.",
  "quelle":"https://en.wikipedia.org/wiki/Khachapuri ; https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Georgian_cuisine"},
 "korrekturen":[
- {"gericht":"Chatschapuri (Käsebrot)","feld":"original","alt":"Khachapuri","neu":"Khachapuri (ხაჭაპური)","grund":"Originalname auch in georgischer Schrift angeben.","quelle":"https://ka.wikipedia.org/wiki/ხაჭაპური"},
- {"gericht":"Chinkali (georgische Teigtaschen)","feld":"original","alt":"Khinkali","neu":"Khinkali (ხინკალი)","grund":"Originalname auch in georgischer Schrift angeben.","quelle":"https://ka.wikipedia.org/wiki/ხინკალი"}],
+ {"gericht":"Chatschapuri (Käsebrot)","feld":"original","alt":"Khachapuri","neu":"Khachapuri (ხაჭაპური)","grund":"Originalname auch in georgischer Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Khachapuri"},
+ {"gericht":"Chinkali (georgische Teigtaschen)","feld":"original","alt":"Khinkali","neu":"Khinkali (ხინკალი)","grund":"Originalname auch in georgischer Schrift angeben.","quelle":"https://en.wikipedia.org/wiki/Khinkali"}],
 "weltberuehmt_vorhandene":[],
 "neue_gerichte":[
 {"name":"Georgischer Bohneneintopf","original":"Lobio (ლობიო)",
@@ -44,7 +44,7 @@
  "portionen":4,
  "schritte":["Auberginen längs in 5 mm dicke Scheiben schneiden, leicht salzen und 15 Minuten ziehen lassen; trocken tupfen.","Die Scheiben im Öl portionsweise von beiden Seiten goldbraun braten und auf Küchenpapier abtropfen lassen.","Walnüsse, Knoblauch, Koriandergrün, Gewürze, Essig, Salz und Wasser zu einer streichfähigen Paste mahlen.","Jede Auberginenscheibe dünn mit Paste bestreichen und von der schmalen Seite her aufrollen.","Mit Granatapfelkernen bestreuen und eine Stunde kühl stellen."],
  "zeit_min":50,"schwierigkeit":"leicht",
- "quellen":["Wikipedia (en): Georgian cuisine|https://en.wikipedia.org/wiki/Georgian_cuisine","Wikipedia (ka): ბადრიჯანი ნიგვზით|https://ka.wikipedia.org/wiki/ბადრიჯანი_ნიგვზით"],
+ "quellen":["Wikipedia (en): Georgian cuisine|https://en.wikipedia.org/wiki/Georgian_cuisine","Wikipedia (en): Eggplant salads and appetizers|https://en.wikipedia.org/wiki/Eggplant_salads_and_appetizers"],
  "weltberuehmt":False,"weltberuehmt_grund":"Außerhalb Georgiens kaum bekannt."},
 {"name":"Georgisches Tomaten-Huhn","original":"Tschachochbili (ჩახოხბილი)",
  "kurz":"Hähnchenteile mit sehr vielen Zwiebeln und Tomaten geschmort, gewürzt mit Knoblauch, Koriander, Basilikum und Chmeli-Suneli.",
