@@ -378,7 +378,8 @@ export async function starte(wurzel, opts = {}) {
     if (phase === 'ende') stZ.timer = setTimeout(() => { stZ.temp = null; statusMalen(); }, 1100);
   }
   function statusSymbol() { const m = MODI.find((x) => x.id === z.reiter); stEl.sym.innerHTML = z.doc && m ? ICON[m.id] : ''; }
-  function pinselHinweisZeigen() { pinselHinweis.hidden = !(tippModusWert && z.doc); }
+  const PINSEL_TEXT = '<b>Pinsel aktiv</b> · ein Finger malt · zwei Finger zoomen'; let tippText = null;
+  function pinselHinweisZeigen() { pinselHinweis.hidden = !(tippModusWert && z.doc); const t = tippText || PINSEL_TEXT, sp = pinselHinweis.querySelector('span'); if (sp && sp.innerHTML !== t) sp.innerHTML = t; }
   function kopfAktualisieren() {
     const r = $('[data-k="rueck"]'), v = $('[data-k="vor"]');
     r.disabled = !vergangen.length; v.disabled = !zukunft.length;
@@ -914,6 +915,8 @@ export async function starte(wurzel, opts = {}) {
     setzeStatus, statusWert, setzeMaskenSchalter, einfuehrung: () => einfuehrung(true),
     /** 0.8: 1:1-Ansicht auf einen Quell-Punkt (normiert) bzw. null = ganzes Bild; einsZuEinsAn() = gerade 1:1. */
     zeigeEinsZuEins, einsZuEinsAn,
+    /** 0.9: Text des Hinweises, solange ein Finger zeichnet (null = „Pinsel aktiv …“), z. B. für Verlauf/Kreis ziehen. */
+    tippHinweis(html) { tippText = html || null; pinselHinweisZeigen(); },
   };
   /** Pinsel aktiv (ein Finger malt, kein Verschieben mit einem Finger, kein „Halten = Vorher“). Module setzen app.tippModus wie bisher. */
   Object.defineProperty(app, 'tippModus', { enumerable: true, get: () => tippModusWert, set: (v) => { tippModusWert = !!v; pinselHinweisZeigen(); } });

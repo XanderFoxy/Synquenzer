@@ -618,7 +618,7 @@ K.append({
   "hersteller": "Chrome Hearts (Hollywood, Los Angeles, seit 1988)",
   "preis_ca_eur": 650,
   "preis_hinweis": "Ringe ca. 450 € bis weit über 4.500 €; gebraucht z. B. Crosstail Ball Ring ca. 650 €.",
-  "warum": "Die Kultmarke für Gothic-Rock-Silber, gegründet von Richard Stark – Rolling Stones, Drake und Bella Hadid arbeiteten mit ihr. Wird größtenteils in Hollywood selbst gefertigt; nur in eigenen Läden.",
+  "warum": "Die Kultmarke für Gothic-Rock-Silber, gegründet von Richard Stark – Rolling Stones, Drake und Bella Hadid arbeiteten mit ihr. Wird größtenteils in Hollywood selbst gefertigt.",
   "links": [
    L("Chrome Hearts (Wikipedia)", "https://en.wikipedia.org/wiki/Chrome_Hearts"),
    L("1stDibs – Chrome Hearts Ringe (gebraucht)", "https://www.1stdibs.com/creators/chrome-hearts/jewelry/rings/band-rings")
@@ -655,7 +655,7 @@ K.append({
   "Ringgröße beim Juwelier messen lassen – schwere, breite Ringe brauchen oft eine halbe Größe mehr."
  ],
  "vermeiden": [
-  "Chrome-Hearts-Fälschungen: nur in eigenen Läden neu – ‚neu‘ online zum Schnäppchenpreis ist fast immer falsch.",
+  "Chrome-Hearts-‚Neuware‘ online zum Schnäppchenpreis – Fälschungen sind sehr verbreitet; gebraucht nur mit Echtheitsprüfung.",
   "Versilberter Modeschmuck ohne 925-Stempel – läuft an und färbt ab."
  ],
  "quellen": [

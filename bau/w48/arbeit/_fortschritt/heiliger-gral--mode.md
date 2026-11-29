@@ -11,6 +11,7 @@ Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Schmuck/Accessoires
 - [x] Sonnenbrillen
 - [x] Hemden/Shirts
-- [ ] JSON schreiben + prüfen
+- [x] JSON schreiben + prüfen (12 Kategorien, python3-Prüfung ok)
 Notizen: Datenordner war leer (kein Vorbild-Format), Format laut Aufgabe.
 Nächster Schritt: JSON schreiben mit /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/gral/bau_mode.py
+FERTIG 03:22 – daten/mode-individuell.json geschrieben

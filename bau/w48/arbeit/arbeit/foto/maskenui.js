@@ -82,7 +82,7 @@ const VORLAGEN = [
   { id: 'heller', titel: 'Aufhellen', werte: { belichtung: 0.45, tiefen: 18 } },
   { id: 'dunkler', titel: 'Abdunkeln', werte: { belichtung: -0.45, lichter: -15 } },
   { id: 'haut', titel: 'Haut sanft', werte: { klarheit: -22, tiefen: 12, belichtung: 0.12, schaerfe: -15, temp: 4 } },
-  { id: 'himmel', titel: 'Himmel tiefer', werte: { belichtung: -0.3, lichter: -30, saettigung: 18, klarheit: 8, temp: -6 } },
+  { id: 'himmel', titel: 'Himmel tiefer', werte: { belichtung: -0.35, lichter: -35, kontrast: 8, saettigung: 30, klarheit: 8, temp: -10 } },
   { id: 'glanz', titel: 'Glanz', werte: { lichter: 12, klarheit: 22, schaerfe: 28, saettigung: 6 } },
   { id: 'waermer', titel: 'Wärmer', werte: { temp: 22, toenung: 4 } },
   { id: 'null', titel: 'Zurücksetzen', werte: {} },
@@ -385,6 +385,7 @@ export function maskenUI(ctx) {
   /** Verlauf/Kreis auf dem Bild ziehen (ein Finger; zwei Finger zoomen). */
   function verlaufZiehen(art) {
     const fl = app.bildflaeche, d = fl.ownerDocument, ueber = d.createElement('canvas'); ueber.className = 'mo-ueber'; fl.appendChild(ueber);
+    app.tippHinweis?.(`<b>${art === 'radial' ? 'Kreis' : 'Verlauf'}</b> · ein Finger zieht · zwei Finger zoomen`);
     app.tippModus = true; let zug = null; const finger = new Set();
     const lok = (e) => { const r = fl.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
     const male = () => {
@@ -408,7 +409,7 @@ export function maskenUI(ctx) {
       if (s && t?.quelle === 'verlauf') { const i = MERK.teil; aendereMaske(s.id, (r) => { r.teile[i].params = { ...r.teile[i].params, a, b }; }, { name: `${titelVon(s)}: Verlauf neu` }); }
     };
     fl.addEventListener('pointerdown', runter); fl.addEventListener('pointermove', bewegt); fl.addEventListener('pointerup', hoch); fl.addEventListener('pointercancel', hoch);
-    return () => { app.tippModus = false; fl.removeEventListener('pointerdown', runter); fl.removeEventListener('pointermove', bewegt); fl.removeEventListener('pointerup', hoch); fl.removeEventListener('pointercancel', hoch); ueber.remove(); };
+    return () => { app.tippModus = false; app.tippHinweis?.(null); fl.removeEventListener('pointerdown', runter); fl.removeEventListener('pointermove', bewegt); fl.removeEventListener('pointerup', hoch); fl.removeEventListener('pointercancel', hoch); ueber.remove(); };
   }
 
   // ---------------------------------------------------------------- Oberfläche
