@@ -102,7 +102,10 @@ for a in acts:
     extra=[en_disko[x] for x in EN_DISKO_MAP.get(name,[]) if en_disko.get(x,{}).get('wikitext')]
     if name not in NUR_DATEN:
         for w,q in [(dew,'de'),((ddisk or {}).get('wikitext',''),'de_disko')]:
-            for i,x in enumerate(de_charts.alle(w)): x['quelle']=q; x['pos']=i; x['titel']=titel_sauber(x['titel']); K.append(x)
+            for i,x in enumerate(de_charts.alle(w)):
+                x['quelle']=q; x['pos']=i; x['titel']=titel_sauber(x['titel'])
+                if x.get('chartjahr'): x['erschienen']=x['jahr']; x['jahr']=x['chartjahr']; x['erstveroeff']=None
+                K.append(x)
         for w,q in [(enw,'en'),((edisk or {}).get('wikitext',''),'en_disko')]+[(x['wikitext'],'en_disko') for x in extra]:
             for i,(j,ti,p) in enumerate(ger.singles(w)): K.append({'titel':titel_sauber(ti),'jahr':j,'platz':p,'einstieg':None,'quelle':q,'pos':i})
     for h in hs:
@@ -131,10 +134,16 @@ for a in acts:
         titel=(dat[0]['titel'] if dat else (de_k[0]['titel'] if de_k else best['titel']))
         tab=[k for k in gleich if k['quelle']!='daten']
         if ein: jahr=int(ein[:4]); jart='Charteinstieg'
+        elif tab and any(k.get('chartjahr') for k in tab): jahr=min(k['jahr'] for k in tab if k.get('chartjahr')); jart='Chartjahr (Wiederveröffentlichung) laut Diskografie'
         elif tab: jahr=min(k['jahr_orig'] for k in tab); jart='Erscheinungsjahr laut Diskografie'
         else: jahr=min(k['jahr'] for k in gleich); jart='Chartjahr im Hit-Archiv'
+        dat_j=[k['jahr'] for k in dat]
+        if dat_j and jart=='Erscheinungsjahr laut Diskografie' and min(dat_j)-jahr>1:
+            ersch=jahr; jahr=min(dat_j); jart='Chartjahr im Hit-Archiv'
+        else: ersch=next((k.get('erschienen') for k in tab if k.get('erschienen')),None)
         qs=sorted(set(k['quelle'] for k in gleich))
         eh={'titel':titel,'jahr':jahr,'jahr_art':jart,'datum_einstieg':ein,'hoechster_platz':pl}
+        if ersch and ersch!=jahr: eh['erstmals_erschienen']=ersch
         n1=next((k.get('nr1_ab') for k in dat if k.get('nr1_ab')),None)
         if n1: eh['erstmals_platz_1']=n1
         eh['beleg']={'de':'Wikipedia (de), Chartangaben','de_disko':'Wikipedia (de), Diskografie','en':'Wikipedia (en), Chartspalte GER','en_disko':'Wikipedia (en), Diskografie, Spalte GER','daten':'Hit-Archiv-Chartdaten'}[best['quelle'] if best['quelle']!='daten' or not de_k else de_k[0]['quelle']]

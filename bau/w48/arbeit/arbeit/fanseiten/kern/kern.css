@@ -441,9 +441,9 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 .kat-ort span{display:inline-flex;align-items:center;gap:6px}
 .kat-ort .sym{width:18px;height:18px}
 .kat-liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-.kat-liste li{background:var(--flaeche);border:1px solid var(--rand);border-radius:var(--r-s);box-shadow:var(--schatten);overflow:hidden;animation:kz-ein .28s ease-out both}
-.kat-liste li.kz-unsicher{border-style:dashed;border-color:var(--gelb-rand)}
-.kat-liste li.offen{border-color:var(--akzent)}
+.kat-liste>li{background:var(--flaeche);border:1px solid var(--rand);border-radius:var(--r-s);box-shadow:var(--schatten);overflow:hidden;animation:kz-ein .28s ease-out both}
+.kat-liste>li.kz-unsicher{border-style:dashed;border-color:var(--gelb-rand)}
+.kat-liste>li.offen{border-color:var(--akzent)}
 @keyframes kz-ein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .kz{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 12px;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .kz:active{transform:scale(.99)}
@@ -484,4 +484,4 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 .kk-zoom{margin:0 0 8px}
 @media (min-width:700px){.kat-liste{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
 @media (min-width:1100px){.kat-liste{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (prefers-reduced-motion:reduce){.kat-liste li,.kz-mehr,.kk-p{animation:none}}
+@media (prefers-reduced-motion:reduce){.kat-liste>li,.kz-mehr,.kk-p{animation:none}}

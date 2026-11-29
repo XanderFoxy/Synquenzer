@@ -85,7 +85,10 @@ def charttabelle_singles(w):
                 if not pos: continue
                 an=f.get('Anmerkung'+suf,'')
                 ev=re.search(r'Erstveröffentlichung:\s*([^\n<]*)',an)
-                res.append({'titel':sauber(t),'platz':int(pos.group(1)),'einstieg':None,'wochen':int(f['WO_DE'+suf]) if f.get('WO_DE'+suf,'').isdigit() else None,
+                cj=None
+                m2=re.search(r'(?:Wiederveröffentlichung|Charteinst\w*|Chartplatzierung\w*|chartete|platzierte sich|Neuauflage|Re-Release)[^<\n]*?(\d{4})',an)
+                if m2 and jahr and int(m2.group(1))>jahr: cj=int(m2.group(1))
+                res.append({'titel':sauber(t),'platz':int(pos.group(1)),'einstieg':None,'chartjahr':cj,'wochen':int(f['WO_DE'+suf]) if f.get('WO_DE'+suf,'').isdigit() else None,
                             'jahr':jahr,'erstveroeff':sauber(ev.group(1)) if ev else None,'q':'charttabelle'})
     return res
 MON={'januar':1,'februar':2,'märz':3,'april':4,'mai':5,'juni':6,'juli':7,'august':8,'september':9,'oktober':10,'november':11,'dezember':12}

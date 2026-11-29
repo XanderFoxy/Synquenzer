@@ -15,3 +15,7 @@ Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Mot
 ## 06:42
 - Teil 1+3 Quellen gesammelt (Suchauszuege): VZ Hygiene 70 °C/2 min (verbraucherzentrale.de .../hygiene-in-der-kueche-...-8338), LGL Bayern 10 min, VZ NRW Hack <=2 °C sonst am Kauftag; BfR Eier <=7 °C, Rohei verzichten bei nicht erhitzten Speisen; LGL Tiramisu max 24 h <7 °C; Speiseeis: angetaut nicht wieder einfrieren (VZ Bayern via heidelberg24); Fettbrand StMI Bayern PDF; Acrylamid AGES 175 °C, BfR <180 °C. Markenrecht: § 14 nur geschaeftl. Verkehr (ra-plutte), § 23 MarkenG, Gillette C-228/03, New Kids 1992; Rezepte-Urheberrecht: US Copyright Office Circ. 33.
 - Naechst: Bildsuche auswerten, rahmen.json schreiben.
+## 06:50
+- enwiki-Dateisuche: nur 2 Anfragen ok (Burger), dann dauerhaft 429 -> Skript gestoppt. Ergebnisse in daten/_rahmen_roh/wp_suche.json.
+- Kandidaten per WebSearch (site commons): Homemade cheeseburger.jpg (Thogru CC BY 3.0), Homemade burgers.jpg (Yziyyan), Strawberry milkshake.jpg, Milkshake with metal mixing cup.jpg, Food photography.. milkshake.jpg, Egg breakfast sandwich.jpg (NCI PD), Fried egg on toasted muffin, Cromer.JPG, Hash Browns.jpg (Sumit Surai CC BY-SA 4.0), Homemade Fries (5331929811).jpg, Appleturnover.jpg (selbstgemacht, Musical Linguist), Chicken Nuggets.jpg
+- Naechst: 1 gebuendelte imageinfo-Pruefung (enwiki, bis 50 Titel), dann rahmen.json.
