@@ -32,3 +32,6 @@ Nächster Schritt: Ticke analysieren (arbeit/ticke)
 Nächster Schritt: Erfinder – Rollen-Chips 44 px, Personenliste content-visibility, Version (bau_app.py FASSUNG)
 - (Uhr 04:25 echt) ERFINDER GEBAUT: stil.css (Rollen-Chips ::after 44 px; Personenliste content-visibility:auto), app.js (Anker-Rückkehr: erster sichtbarer Link kommt an dieselbe Stelle; Einblende-translateY wird rausgerechnet – vorher 8-9 px versetzt), skripte/bau_app.py FASSUNG 2. personen.cjs: gleiche Stelle hoch/quer/falt ok, Personen öffnen 4× 68-110 ms.
 Nächster Schritt: bau_app.py erneut laufen lassen (sw-Hash), rundgang.cjs + Vergleich push (8786), dann Bericht.
+- (04:40 echt) ERFINDER FERTIG Fassung 2 (sw erfinder-2-5c025b1b): Chip-Tippfläche jetzt echt 44 px (Rahmen 1,5 px mitgerechnet; chip-treffer.cjs oben+unten ok). rundgang.cjs hoch/quer/falt: 868 Seiten, 0 Links ins Leere, Unterbrechung ok, keine Konsolenfehler; „Alle/Nach Jahr/Alle Personen → NICHTS“ = schon aktiv. sw-test.cjs: 17 Dateien im Speicher, Offline-Start + Akte offline ok. Personen öffnen 4×: vorher 208-332 ms → 87-116 ms; Zurück an gleiche Stelle ok.
+  Geänderte Dateien: app.js, stil.css, sw.js, daten/app/register.json (fassung 2), skripte/bau_app.py (FASSUNG 2, nur Arbeitsordner).
+ALLE DREI APPS FERTIG. Nächster Schritt: Bericht.

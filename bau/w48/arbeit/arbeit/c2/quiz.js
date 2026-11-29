@@ -72,7 +72,8 @@ function spiel(view, fragen) {
     if (beantwortet || pause || vorbei) return;
     const balken = view.querySelector('.zeitbalken i'); if (!balken) return;
     clearTimeout(timer); pause = { rest: Math.max(0, dauer - (performance.now() - start)) };
-    const jetzt = getComputedStyle(balken).transform; balken.style.transition = 'none'; balken.style.transform = jetzt === 'none' ? 'scaleX(1)' : jetzt;
+    const m = /matrix\(([-\d.e]+)/.exec(getComputedStyle(balken).transform); balken.style.transition = 'none';
+    balken.style.transform = `scaleX(${m ? Math.max(0, Math.min(1, +m[1])) : pause.rest / dauer})`;   // scaleX statt matrix: nur so läuft der Balken danach weich weiter
   }
   function fortsetzen() {
     if (!pause || beantwortet || vorbei || document.visibilityState === 'hidden') return;
