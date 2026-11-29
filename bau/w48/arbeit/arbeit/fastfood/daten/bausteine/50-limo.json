@@ -1,9 +1,27 @@
 {
   "gemeinsam_limo": {
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energy-Mischungen (Energydrink-Basis), Frucht-Erfrischer, Limo-Mischungen (Zitronen-Limetten-Limonaden-Basis) und Kaffee-Spezialitäten; Deutschland war der erste Markt weltweit", "land": "DE", "stand": "04/2026", "quelle": "q-de-pm-drinks-2026", "gewissheit": "offiziell (Presse), Suchauszug"},
-      {"fakt": "Herbst 2026 neu: Ingwer-Zitrone-Erfrischer, Drachenbeere-Energy und eine zuckerfreie Blaubeer-Limo-Mischung; Frühjahrs-Drinks bleiben", "land": "DE", "stand": "10/2026", "quelle": "q-de-pm-herbst-2026", "gewissheit": "offiziell (Presse), Suchauszug"},
-      {"fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon die Drachenfrucht-Limo-Mischung", "land": "DE", "stand": "2026", "quelle": "q-de-neuheiten", "gewissheit": "offiziell, Suchauszug"}
+      {
+        "fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energy-Mischungen (Energydrink-Basis), Frucht-Erfrischer, Limo-Mischungen (Zitronen-Limetten-Limonaden-Basis) und Kaffee-Spezialitäten; Deutschland war der erste Markt weltweit",
+        "land": "DE",
+        "stand": "04/2026",
+        "quelle": "q-de-pm-drinks-2026",
+        "gewissheit": "offiziell (Presse), Suchauszug"
+      },
+      {
+        "fakt": "Herbst 2026 neu: Ingwer-Zitrone-Erfrischer, Drachenbeere-Energy und eine zuckerfreie Blaubeer-Limo-Mischung; Frühjahrs-Drinks bleiben",
+        "land": "DE",
+        "stand": "10/2026",
+        "quelle": "q-de-pm-herbst-2026",
+        "gewissheit": "offiziell (Presse), Suchauszug"
+      },
+      {
+        "fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon die Drachenfrucht-Limo-Mischung",
+        "land": "DE",
+        "stand": "2026",
+        "quelle": "q-de-neuheiten",
+        "gewissheit": "offiziell, Suchauszug"
+      }
     ],
     "grundregel": "Alles eiskalt (Limonade, Glas, Sirup), Fruchtteil zuerst ins Glas, Limonade zuletzt langsam am Glasrand eingießen und nur einmal umrühren – so bleibt die Kohlensäure drin."
   },
@@ -16,20 +34,73 @@
       "vorbild_status": "DE seit 04/2026, in der Rangliste der beliebtesten Getränke",
       "was_es_ausmacht": "Knallpink, spritzig, fruchtig-süß mit leicht säuerlicher Zitrusnote; schwimmende getrocknete Drachenfruchtstücke färben das Getränk.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Geschmack: Guave, Yuzu und pinke Drachenfrucht mit Zitronen-Limetten-Limonade", "land": "DE", "stand": "2026", "quelle": "q-de-dragonfruit", "gewissheit": "offiziell, Suchauszug"},
-        {"fakt": "Getrocknete Drachenfruchtstücke geben die Farbe", "land": "DE", "stand": "2026", "quelle": "q-de-dragonfruit", "gewissheit": "offiziell, Suchauszug"},
-        {"fakt": "Eigene Zero-Variante", "land": "DE", "stand": "2026", "quelle": "q-de-dragonfruit", "gewissheit": "offiziell (Produktseite vorhanden)"}
+        {
+          "fakt": "Geschmack: Guave, Yuzu und pinke Drachenfrucht mit Zitronen-Limetten-Limonade",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-de-dragonfruit",
+          "gewissheit": "offiziell, Suchauszug"
+        },
+        {
+          "fakt": "Getrocknete Drachenfruchtstücke geben die Farbe",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-de-dragonfruit",
+          "gewissheit": "offiziell, Suchauszug"
+        },
+        {
+          "fakt": "Eigene Zero-Variante",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-de-dragonfruit",
+          "gewissheit": "offiziell (Produktseite vorhanden)"
+        }
       ],
       "rezept": {
         "portionen": 1,
         "zutaten": [
-          {"menge": 60, "einheit": "g", "zutat": "pinke Drachenfrucht (TK-Würfel oder Püree)", "hinweis": "nur die pinke Sorte färbt; weiße Drachenfrucht bleibt blass"},
-          {"menge": 40, "einheit": "ml", "zutat": "Guavennektar", "hinweis": ""},
-          {"menge": 1, "einheit": "TL", "zutat": "Yuzu-Saft", "hinweis": "Asia-Laden; ersatzweise 1 TL Zitronen- + ½ TL Limettensaft"},
-          {"menge": 10, "einheit": "ml", "zutat": "Zuckersirup", "hinweis": "optional; für Zero weglassen"},
-          {"menge": 250, "einheit": "ml", "zutat": "klare Zitronen-Limetten-Limonade, eiskalt", "hinweis": "für Zero: zuckerfreie Sorte"},
-          {"menge": 6, "einheit": "Stück", "zutat": "Eiswürfel", "hinweis": ""},
-          {"menge": 1, "einheit": "EL", "zutat": "gefriergetrocknete Drachenfrucht-Stücke", "hinweis": "optional, für die Optik wie im Original"}
+          {
+            "menge": 60,
+            "einheit": "g",
+            "zutat": "pinke Drachenfrucht (TK-Würfel oder Püree)",
+            "hinweis": "nur die pinke Sorte färbt; weiße Drachenfrucht bleibt blass"
+          },
+          {
+            "menge": 40,
+            "einheit": "ml",
+            "zutat": "Guavennektar",
+            "hinweis": ""
+          },
+          {
+            "menge": 1,
+            "einheit": "TL",
+            "zutat": "Yuzu-Saft",
+            "hinweis": "Asia-Laden; ersatzweise 1 TL Zitronen- + ½ TL Limettensaft"
+          },
+          {
+            "menge": 10,
+            "einheit": "ml",
+            "zutat": "Zuckersirup",
+            "hinweis": "optional; für Zero weglassen"
+          },
+          {
+            "menge": 250,
+            "einheit": "ml",
+            "zutat": "klare Zitronen-Limetten-Limonade, eiskalt",
+            "hinweis": "für Zero: zuckerfreie Sorte"
+          },
+          {
+            "menge": 6,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel",
+            "hinweis": ""
+          },
+          {
+            "menge": 1,
+            "einheit": "EL",
+            "zutat": "gefriergetrocknete Drachenfrucht-Stücke",
+            "hinweis": "optional, für die Optik wie im Original"
+          }
         ],
         "schritte": [
           "Drachenfrucht, Guavennektar, Yuzu-Saft und Sirup im Glas mit einer Gabel zerdrücken oder kurz pürieren.",
@@ -41,15 +112,39 @@
         "zeit_aktiv_min": 5,
         "kosten_ca_eur": 1.3,
         "kosten_hinweis": "0,4 l; mit gefriergetrockneter Frucht ca. 0,40 € mehr",
-        "geraete": ["großes Glas (0,5 l)", "Gabel oder Stabmixer", "breiter Strohhalm"],
+        "geraete": [
+          "großes Glas (0,5 l)",
+          "Gabel oder Stabmixer",
+          "breiter Strohhalm"
+        ],
         "variante_ohne_eismaschine": null
       },
       "geheimtipps": [
-        {"tipp": "Fruchtteil unten, Limo oben, nur einmal rühren – kräftiges Rühren treibt die Kohlensäure aus.", "konsens": "eigener_tipp", "gegenstimme": "", "quellen": []},
-        {"tipp": "Pinke Drachenfrucht ist eher mild – Farbe und Duft kommen im Original aus der Kombination mit Guave und Yuzu, nicht aus der Drachenfrucht allein.", "konsens": "einzelstimme", "gegenstimme": "", "quellen": ["q-de-dragonfruit"]}
+        {
+          "tipp": "Fruchtteil unten, Limo oben, nur einmal rühren – kräftiges Rühren treibt die Kohlensäure aus.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        },
+        {
+          "tipp": "Pinke Drachenfrucht ist eher mild – Farbe und Duft kommen im Original aus der Kombination mit Guave und Yuzu, nicht aus der Drachenfrucht allein.",
+          "konsens": "einzelstimme",
+          "gegenstimme": "",
+          "quellen": [
+            "q-de-dragonfruit"
+          ]
+        }
       ],
-      "quellen": ["q-de-dragonfruit", "q-de-pm-drinks-2026", "q-de-neuheiten", "q-hogapage-2026", "q-food-service-2026"],
-      "sicherheit": ["Zuckerhaltig (Zero-Variante nicht); pinke Drachenfrucht kann Urin rötlich färben – harmlos."]
+      "quellen": [
+        "q-de-dragonfruit",
+        "q-de-pm-drinks-2026",
+        "q-de-neuheiten",
+        "q-hogapage-2026",
+        "q-food-service-2026"
+      ],
+      "sicherheit": [
+        "Zuckerhaltig (Zero-Variante nicht); pinke Drachenfrucht kann Urin rötlich färben – harmlos."
+      ]
     },
     {
       "id": "limo-sauerkirsch",
@@ -59,16 +154,47 @@
       "vorbild_status": "DE seit 04/2026",
       "was_es_ausmacht": "Dunkelrote, spritzige Zitronenlimonade mit herb-fruchtigem Sauerkirschgeschmack.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Limo-Mischung auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack", "land": "DE", "stand": "04/2026", "quelle": "q-hogapage-2026", "gewissheit": "Fachpresse nach Pressemitteilung"}
+        {
+          "fakt": "Limo-Mischung auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack",
+          "land": "DE",
+          "stand": "04/2026",
+          "quelle": "q-hogapage-2026",
+          "gewissheit": "Fachpresse nach Pressemitteilung"
+        }
       ],
       "rezept": {
         "portionen": 1,
         "zutaten": [
-          {"menge": 50, "einheit": "ml", "zutat": "Sauerkirschnektar", "hinweis": "oder 20 ml Sauerkirschsirup"},
-          {"menge": 1, "einheit": "Spritzer", "zutat": "Limettensaft", "hinweis": ""},
-          {"menge": 250, "einheit": "ml", "zutat": "klare Zitronen-Limetten-Limonade, eiskalt", "hinweis": "Zero möglich"},
-          {"menge": 6, "einheit": "Stück", "zutat": "Eiswürfel", "hinweis": ""},
-          {"menge": 3, "einheit": "Stück", "zutat": "Sauerkirschen (Glas, abgetropft)", "hinweis": "optional"}
+          {
+            "menge": 50,
+            "einheit": "ml",
+            "zutat": "Sauerkirschnektar",
+            "hinweis": "oder 20 ml Sauerkirschsirup"
+          },
+          {
+            "menge": 1,
+            "einheit": "Spritzer",
+            "zutat": "Limettensaft",
+            "hinweis": ""
+          },
+          {
+            "menge": 250,
+            "einheit": "ml",
+            "zutat": "klare Zitronen-Limetten-Limonade, eiskalt",
+            "hinweis": "Zero möglich"
+          },
+          {
+            "menge": 6,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel",
+            "hinweis": ""
+          },
+          {
+            "menge": 3,
+            "einheit": "Stück",
+            "zutat": "Sauerkirschen (Glas, abgetropft)",
+            "hinweis": "optional"
+          }
         ],
         "schritte": [
           "Nektar oder Sirup und Limettensaft ins Glas geben, Eiswürfel dazu.",
@@ -78,14 +204,27 @@
         "zeit_aktiv_min": 3,
         "kosten_ca_eur": 0.8,
         "kosten_hinweis": "0,4 l",
-        "geraete": ["großes Glas", "Strohhalm"],
+        "geraete": [
+          "großes Glas",
+          "Strohhalm"
+        ],
         "variante_ohne_eismaschine": null
       },
       "geheimtipps": [
-        {"tipp": "Sauerkirsche statt Süßkirsche – die Säure macht den 'Kiss'-Geschmack aus.", "konsens": "eigener_tipp", "gegenstimme": "", "quellen": []}
+        {
+          "tipp": "Sauerkirsche statt Süßkirsche – die Säure macht den 'Kiss'-Geschmack aus.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
       ],
-      "quellen": ["q-hogapage-2026", "q-de-pm-drinks-2026"],
-      "sicherheit": ["Zuckerhaltig (mit Zero-Limo und Nektar trotzdem Fruchtzucker)."]
+      "quellen": [
+        "q-hogapage-2026",
+        "q-de-pm-drinks-2026"
+      ],
+      "sicherheit": [
+        "Zuckerhaltig (mit Zero-Limo und Nektar trotzdem Fruchtzucker)."
+      ]
     },
     {
       "id": "energy-waldmeister",
@@ -95,16 +234,48 @@
       "vorbild_status": "DE seit 04/2026 (Dragonberry seit 10/2026)",
       "was_es_ausmacht": "Energydrink mit grünem Waldmeister-Sirup über viel Eis – süß, kräuterig, prickelnd. Die Heidelbeer-Version kommt mit getrockneten Heidelbeeren.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Energy-Mischungen auf Energydrink-Basis, z. B. Waldmeister und Heidelbeere (mit getrockneten Heidelbeeren und Eiswürfeln)", "land": "DE", "stand": "04/2026", "quelle": "q-food-service-2026", "gewissheit": "Fachpresse nach Pressemitteilung"},
-        {"fakt": "Herbst 2026: Drachenbeere-Energy; teils auch mit zuckerfreiem Energydrink", "land": "DE", "stand": "10/2026", "quelle": "q-de-pm-herbst-2026", "gewissheit": "offiziell (Presse), Suchauszug"}
+        {
+          "fakt": "Energy-Mischungen auf Energydrink-Basis, z. B. Waldmeister und Heidelbeere (mit getrockneten Heidelbeeren und Eiswürfeln)",
+          "land": "DE",
+          "stand": "04/2026",
+          "quelle": "q-food-service-2026",
+          "gewissheit": "Fachpresse nach Pressemitteilung"
+        },
+        {
+          "fakt": "Herbst 2026: Drachenbeere-Energy; teils auch mit zuckerfreiem Energydrink",
+          "land": "DE",
+          "stand": "10/2026",
+          "quelle": "q-de-pm-herbst-2026",
+          "gewissheit": "offiziell (Presse), Suchauszug"
+        }
       ],
       "rezept": {
         "portionen": 1,
         "zutaten": [
-          {"menge": 250, "einheit": "ml", "zutat": "Energydrink, eiskalt", "hinweis": "zuckerfrei möglich"},
-          {"menge": 15, "einheit": "ml", "zutat": "Waldmeistersirup", "hinweis": ""},
-          {"menge": 8, "einheit": "Stück", "zutat": "Eiswürfel", "hinweis": ""},
-          {"menge": 1, "einheit": "Scheibe", "zutat": "Limette", "hinweis": "optional"}
+          {
+            "menge": 250,
+            "einheit": "ml",
+            "zutat": "Energydrink, eiskalt",
+            "hinweis": "zuckerfrei möglich"
+          },
+          {
+            "menge": 15,
+            "einheit": "ml",
+            "zutat": "Waldmeistersirup",
+            "hinweis": ""
+          },
+          {
+            "menge": 8,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel",
+            "hinweis": ""
+          },
+          {
+            "menge": 1,
+            "einheit": "Scheibe",
+            "zutat": "Limette",
+            "hinweis": "optional"
+          }
         ],
         "schritte": [
           "Sirup ins Glas, Eiswürfel darauf.",
@@ -115,13 +286,28 @@
         "zeit_aktiv_min": 3,
         "kosten_ca_eur": 1.6,
         "kosten_hinweis": "0,4 l mit Eis",
-        "geraete": ["großes Glas", "Strohhalm"],
+        "geraete": [
+          "großes Glas",
+          "Strohhalm"
+        ],
         "variante_ohne_eismaschine": null
       },
       "geheimtipps": [
-        {"tipp": "Viel Eis und wenig Sirup – der Energydrink ist schon sehr süß.", "konsens": "eigener_tipp", "gegenstimme": "", "quellen": []}
+        {
+          "tipp": "Viel Eis und wenig Sirup – der Energydrink ist schon sehr süß.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
       ],
-      "quellen": ["q-food-service-2026", "q-de-pm-drinks-2026", "q-de-pm-herbst-2026", "q-efsa-koffein", "q-vz-cumarin", "q-bfr-cumarin"],
+      "quellen": [
+        "q-food-service-2026",
+        "q-de-pm-drinks-2026",
+        "q-de-pm-herbst-2026",
+        "q-efsa-koffein",
+        "q-vz-cumarin",
+        "q-bfr-cumarin"
+      ],
       "sicherheit": [
         "Koffein: Laut EFSA-Übersicht hat eine 250-ml-Dose Energydrink etwa 80 mg. Nicht für Kinder; in Schwangerschaft und Stillzeit höchstens 200 mg Koffein am Tag (EFSA). Nicht mit Alkohol mischen.",
         "Waldmeister enthält Cumarin: Wer Sirup aus frischem Kraut selbst ansetzt, nimmt höchstens 3 g Kraut pro Liter (Verbraucherzentrale)."
@@ -135,18 +321,60 @@
       "vorbild_status": "DE seit 04/2026 (Ginger Lemon seit 10/2026)",
       "was_es_ausmacht": "Ein leichter, stiller oder nur leicht prickelnder Frucht-Drink über Eis; die Ananas-Version kommt mit Boba-Perlen.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Frucht-Erfrischer: Erdbeer-Melone und Tropische Ananas (mit Boba-Perlen)", "land": "DE", "stand": "04/2026", "quelle": "q-food-service-2026", "gewissheit": "Fachpresse nach Pressemitteilung"},
-        {"fakt": "Ob die Basis Tee, Wasser oder Kaffee-Extrakt ist und ob Koffein enthalten ist, wurde nicht gefunden – offen", "land": "DE", "stand": "2026", "quelle": "q-de-pm-drinks-2026", "gewissheit": "offen"}
+        {
+          "fakt": "Frucht-Erfrischer: Erdbeer-Melone und Tropische Ananas (mit Boba-Perlen)",
+          "land": "DE",
+          "stand": "04/2026",
+          "quelle": "q-food-service-2026",
+          "gewissheit": "Fachpresse nach Pressemitteilung"
+        },
+        {
+          "fakt": "Ob die Basis Tee, Wasser oder Kaffee-Extrakt ist und ob Koffein enthalten ist, wurde nicht gefunden – offen",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-de-pm-drinks-2026",
+          "gewissheit": "offen"
+        }
       ],
       "rezept": {
         "portionen": 1,
         "zutaten": [
-          {"menge": 120, "einheit": "ml", "zutat": "Wassermelonensaft (Fruchtfleisch püriert und abgesiebt)", "hinweis": "ca. 200 g Melone"},
-          {"menge": 30, "einheit": "ml", "zutat": "Erdbeersirup (aus 'shake-erdbeer')", "hinweis": ""},
-          {"menge": 150, "einheit": "ml", "zutat": "kaltes Wasser, Mineralwasser oder kalter grüner Tee", "hinweis": "Tee bringt etwas Koffein"},
-          {"menge": 1, "einheit": "Spritzer", "zutat": "Limettensaft", "hinweis": ""},
-          {"menge": 6, "einheit": "Stück", "zutat": "Eiswürfel", "hinweis": ""},
-          {"menge": 3, "einheit": "Stück", "zutat": "Erdbeerscheiben", "hinweis": "zum Garnieren"}
+          {
+            "menge": 120,
+            "einheit": "ml",
+            "zutat": "Wassermelonensaft (Fruchtfleisch püriert und abgesiebt)",
+            "hinweis": "ca. 200 g Melone"
+          },
+          {
+            "menge": 30,
+            "einheit": "ml",
+            "zutat": "Erdbeersirup (aus 'shake-erdbeer')",
+            "hinweis": ""
+          },
+          {
+            "menge": 150,
+            "einheit": "ml",
+            "zutat": "kaltes Wasser, Mineralwasser oder kalter grüner Tee",
+            "hinweis": "Tee bringt etwas Koffein"
+          },
+          {
+            "menge": 1,
+            "einheit": "Spritzer",
+            "zutat": "Limettensaft",
+            "hinweis": ""
+          },
+          {
+            "menge": 6,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel",
+            "hinweis": ""
+          },
+          {
+            "menge": 3,
+            "einheit": "Stück",
+            "zutat": "Erdbeerscheiben",
+            "hinweis": "zum Garnieren"
+          }
         ],
         "schritte": [
           "Melonensaft, Erdbeersirup und Limettensaft verrühren.",
@@ -157,14 +385,31 @@
         "zeit_aktiv_min": 10,
         "kosten_ca_eur": 1.1,
         "kosten_hinweis": "0,4 l; Boba-Variante ähnlich",
-        "geraete": ["Stabmixer", "Sieb", "Glas", "breiter Boba-Strohhalm für die Perlen"],
+        "geraete": [
+          "Stabmixer",
+          "Sieb",
+          "Glas",
+          "breiter Boba-Strohhalm für die Perlen"
+        ],
         "variante_ohne_eismaschine": null
       },
       "geheimtipps": [
-        {"tipp": "Melone frisch pürieren und gleich trinken – Melonensaft wird nach einigen Stunden fad.", "konsens": "eigener_tipp", "gegenstimme": "", "quellen": []}
+        {
+          "tipp": "Melone frisch pürieren und gleich trinken – Melonensaft wird nach einigen Stunden fad.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
       ],
-      "quellen": ["q-food-service-2026", "q-de-pm-drinks-2026", "q-de-pm-herbst-2026"],
-      "sicherheit": ["Boba-Perlen: Verschluckungsgefahr – nicht für Kleinkinder, langsam trinken.", "Grüner Tee enthält Koffein."]
+      "quellen": [
+        "q-food-service-2026",
+        "q-de-pm-drinks-2026",
+        "q-de-pm-herbst-2026"
+      ],
+      "sicherheit": [
+        "Boba-Perlen: Verschluckungsgefahr – nicht für Kleinkinder, langsam trinken.",
+        "Grüner Tee enthält Koffein."
+      ]
     },
     {
       "id": "cola-zapfhahn",
@@ -174,16 +419,50 @@
       "vorbild_status": "meistbestelltes Getränk in DE (inkl. zuckerfrei)",
       "was_es_ausmacht": "Viele empfinden die Cola dort als kälter, spritziger und kräftiger als aus der Flasche. Die Kette nennt dafür Gründe; ein unabhängiger Geschmackstest wurde nicht gefunden.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Das Wasser wird gefiltert, bevor es in die Zapfanlage kommt", "land": "USA", "stand": "2021-03-04", "quelle": "q-us-cola-faq", "gewissheit": "offiziell (USA)"},
-        {"fakt": "Der Strohhalm ist etwas breiter als üblich", "land": "USA", "stand": "2021-03-04", "quelle": "q-us-cola-faq", "gewissheit": "offiziell (USA)"},
-        {"fakt": "Man folge den Vorgaben des Cola-Herstellers für die Zubereitung", "land": "USA", "stand": "2021-03-04", "quelle": "q-us-cola-faq", "gewissheit": "offiziell (USA)"},
-        {"fakt": "Sirup und Wasser werden vorgekühlt; beim Mischverhältnis wird schmelzendes Eis eingerechnet; der Sirup wird anders angeliefert als in den üblichen Plastikbeuteln", "land": "USA", "stand": "unbekannt", "quelle": "q-foodrepublic-cola", "gewissheit": "Presse; die oft genannten Edelstahltanks wurden in der Suche nicht bestätigt"}
+        {
+          "fakt": "Das Wasser wird gefiltert, bevor es in die Zapfanlage kommt",
+          "land": "USA",
+          "stand": "2021-03-04",
+          "quelle": "q-us-cola-faq",
+          "gewissheit": "offiziell (USA)"
+        },
+        {
+          "fakt": "Der Strohhalm ist etwas breiter als üblich",
+          "land": "USA",
+          "stand": "2021-03-04",
+          "quelle": "q-us-cola-faq",
+          "gewissheit": "offiziell (USA)"
+        },
+        {
+          "fakt": "Man folge den Vorgaben des Cola-Herstellers für die Zubereitung",
+          "land": "USA",
+          "stand": "2021-03-04",
+          "quelle": "q-us-cola-faq",
+          "gewissheit": "offiziell (USA)"
+        },
+        {
+          "fakt": "Sirup und Wasser werden vorgekühlt; beim Mischverhältnis wird schmelzendes Eis eingerechnet; der Sirup wird anders angeliefert als in den üblichen Plastikbeuteln",
+          "land": "USA",
+          "stand": "unbekannt",
+          "quelle": "q-foodrepublic-cola",
+          "gewissheit": "Presse; die oft genannten Edelstahltanks wurden in der Suche nicht bestätigt"
+        }
       ],
       "rezept": {
         "portionen": 1,
         "zutaten": [
-          {"menge": 330, "einheit": "ml", "zutat": "Cola aus Glasflasche oder Dose", "hinweis": "Glas und Dose halten die Kohlensäure besser als große PET-Flaschen"},
-          {"menge": 5, "einheit": "Stück", "zutat": "Eiswürfel aus gefiltertem Wasser", "hinweis": ""}
+          {
+            "menge": 330,
+            "einheit": "ml",
+            "zutat": "Cola aus Glasflasche oder Dose",
+            "hinweis": "Glas und Dose halten die Kohlensäure besser als große PET-Flaschen"
+          },
+          {
+            "menge": 5,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel aus gefiltertem Wasser",
+            "hinweis": ""
+          }
         ],
         "schritte": [
           "Cola mindestens 6 Stunden im Kühlschrank ganz hinten (kälteste Stelle) lagern.",
@@ -195,17 +474,50 @@
         "zeit_aktiv_min": 2,
         "kosten_ca_eur": 0.9,
         "kosten_hinweis": "",
-        "geraete": ["Glas", "breiter Strohhalm", "optional Wasserfilter"],
+        "geraete": [
+          "Glas",
+          "breiter Strohhalm",
+          "optional Wasserfilter"
+        ],
         "variante_wassersprudler": "Mit Wassersprudler und Cola-Sirup: Sirup und Wasser vorher kühlen, erst das Wasser kräftig sprudeln, dann den Sirup einrühren. Wer viel Eis nimmt, gibt etwas mehr Sirup dazu – so macht es nach Presseberichten auch die Kette.",
-        "variante_ohne_eismaschine": null
+        "variante_ohne_eismaschine": null,
+        "zeit_hinweis": "plus mindestens 6 Stunden Vorkühlen"
       },
       "geheimtipps": [
-        {"tipp": "Alles vorkühlen: kalte Flüssigkeit hält mehr Kohlensäure.", "konsens": "stark", "gegenstimme": "", "quellen": ["q-foodrepublic-cola"]},
-        {"tipp": "Breiter Strohhalm – laut Kette 'trifft mehr Geschmack die Zunge'.", "konsens": "mittel", "gegenstimme": "Skeptiker halten das für Marketing; belegt ist es nicht.", "quellen": ["q-us-cola-faq"]},
-        {"tipp": "Gefiltertes Wasser für die Eiswürfel – kalkiges Leitungswasser kann den Geschmack verändern.", "konsens": "mittel", "gegenstimme": "In Gegenden mit weichem Wasser merkt man kaum einen Unterschied.", "quellen": ["q-us-cola-faq"]}
+        {
+          "tipp": "Alles vorkühlen: kalte Flüssigkeit hält mehr Kohlensäure.",
+          "konsens": "stark",
+          "gegenstimme": "",
+          "quellen": [
+            "q-foodrepublic-cola"
+          ]
+        },
+        {
+          "tipp": "Breiter Strohhalm – laut Kette 'trifft mehr Geschmack die Zunge'.",
+          "konsens": "mittel",
+          "gegenstimme": "Skeptiker halten das für Marketing; belegt ist es nicht.",
+          "quellen": [
+            "q-us-cola-faq"
+          ]
+        },
+        {
+          "tipp": "Gefiltertes Wasser für die Eiswürfel – kalkiges Leitungswasser kann den Geschmack verändern.",
+          "konsens": "mittel",
+          "gegenstimme": "In Gegenden mit weichem Wasser merkt man kaum einen Unterschied.",
+          "quellen": [
+            "q-us-cola-faq"
+          ]
+        }
       ],
-      "quellen": ["q-us-cola-faq", "q-foodrepublic-cola", "q-de-neuheiten"],
-      "sicherheit": ["Cola enthält Koffein und viel Zucker (zuckerfreie Variante: Süßstoffe).", "Flaschen und Dosen nicht im Gefrierfach vergessen – sie können platzen."]
+      "quellen": [
+        "q-us-cola-faq",
+        "q-foodrepublic-cola",
+        "q-de-neuheiten"
+      ],
+      "sicherheit": [
+        "Cola enthält Koffein und viel Zucker (zuckerfreie Variante: Süßstoffe).",
+        "Flaschen und Dosen nicht im Gefrierfach vergessen – sie können platzen."
+      ]
     }
   ]
 }

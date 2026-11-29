@@ -32,3 +32,5 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - [x] daten/zusammenfuehren.py geschrieben (Merge + Prüfung: Pflichtfelder, Quellen-IDs, Mengen als Zahl, Marken in Oberflächentexten inkl. offizielle Fakten)
 - [x] daten/dessert-getraenke.json erzeugt: 22 Produkte, 16 Eisbecher-Sorten, 5 Grundlagen, 77 Quellen, 0 Fehler, 0 Markentreffer, keine ungenutzten Quellen
 - Nächster: Plausibilitäts-Stichprobe (Mengen/Zeiten), dann Bericht
+- [x] Plausibilität: zeit_hinweis ergänzt (Grundmix-/Gefrier-/Kühlzeiten), neu zusammengeführt, JSON gültig
+## FERTIG – nur noch Bericht an Hauptsitzung

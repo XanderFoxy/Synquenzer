@@ -2,7 +2,7 @@
  "bereich": "Lebensechte Liebespuppen und Torsos für Erwachsene (nur für Erwachsene)",
  "ab18": true,
  "stand": "Nov 2026",
- "hinweis": "Sachlicher Ratgeber für Erwachsene im Stil eines Testmagazins. Keine Bilder, keine expliziten Inhalte, keine Affiliate-Links. Ausschließlich Puppen mit eindeutig erwachsenem Erscheinungsbild. Preise sind Richtwerte aus Händlerangaben 2025/2026. Wo „grob“ steht, ist der Euro-Preis umgerechnet oder geschätzt, „null“ heißt: kein belastbarer Preis gefunden. Erst den Pflichtteil „Recht und harte Grenze“ lesen.",
+ "hinweis": "Sachlicher Ratgeber für Erwachsene im Stil eines Testmagazins. Keine Bilder, keine expliziten Inhalte, keine Affiliate-Links. Ausschließlich Puppen mit eindeutig erwachsenem Erscheinungsbild. Preise sind Richtwerte aus Händlerangaben 2025/2026. Wo „grob“ steht, ist der Euro-Preis umgerechnet oder geschätzt, „null“ heißt: kein belastbarer Preis gefunden. Erst den Pflichtteil „Recht und harte Grenze“ lesen. „Laut Presse“ heißt: Der Test- oder Erfahrungswert stammt aus einem Pressebericht, einer Review- oder Vergleichsseite (z. B. Testix UK, T3, MEL Magazine, Journal du Geek) und wurde hier nicht selbst gemessen. Die Quelle steht dahinter in Klammern und mit Link in den Quellen der Kategorie. Werte der Stiftung Warentest stammen aus deren Pressemitteilung und Presseberichten zum Test, weil test.de in der Recherche nicht geöffnet werden konnte.",
  "methodik": "Recherche über Websuche: Gesetzestext und Bundesverfassungsgericht, Verbraucherzentrale NRW, Stiftung Warentest, Händlerlisten (Galaxus, PriceRunner), Händler-Wissensdatenbanken (Sex Doll Canada, Sex Doll Genie), Fachpresse und Technikpresse (The Robot Report, Interesting Engineering), Wikipedia, Fake-Shop-Analysen (Malwaretips, Trend Micro) und Käuferbewertungen (Trustpilot). Einen unabhängigen Labor- oder Praxistest von Liebespuppen (etwa durch Stiftung Warentest) gibt es nicht. Die Rangfolge beruht deshalb auf Händler- und Herstellerangaben, Verfügbarkeit bei seriösen Händlern und Käufer-Echo und ist kein Messergebnis. Viele Shop-Seiten ließen sich in dieser Recherche nicht direkt öffnen, Angaben stammen dann aus Suchergebnissen. In Foren oft genannte Marken wie Sino-doll oder Game Lady ließen sich nicht belastbar prüfen und wurden deshalb nicht aufgenommen. Die kompletten Sortimente der genannten Hersteller konnten nicht geprüft werden, deshalb gilt die Empfehlung, über Händler mit Sitz in der EU zu kaufen.",
  "pflicht_kurz": [
   "Puppen mit kindlichem Erscheinungsbild sind in Deutschland verboten (§ 184l StGB): Kauf, Besitz und Bestellung aus dem Ausland sind strafbar. Nur eindeutig erwachsen wirkende Modelle, im Zweifel nicht kaufen.",
@@ -45,27 +45,33 @@
    "quellen": [
     {
      "titel": "Gesetze im Internet: § 184l StGB (amtlicher Text)",
-     "url": "https://www.gesetze-im-internet.de/stgb/__184l.html"
+     "url": "https://www.gesetze-im-internet.de/stgb/__184l.html",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "Bundesverfassungsgericht: Beschluss vom 21. Mai 2026, 2 BvR 1096/22",
-     "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/05/rs20260521_2bvr109622.html"
+     "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/05/rs20260521_2bvr109622.html",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "Bundesverfassungsgericht: Pressemitteilung 38/2026",
-     "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-038.html"
+     "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-038.html",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "LTO: Verbot bleibt verfassungsgemäß",
-     "url": "https://www.lto.de/recht/nachrichten/n/bverfg-2bvr109622-sexpuppen-kinder-umgang-masturbieren-verbot-verfassungsgemaess"
+     "url": "https://www.lto.de/recht/nachrichten/n/bverfg-2bvr109622-sexpuppen-kinder-umgang-masturbieren-verbot-verfassungsgemaess",
+     "art": "presse"
     },
     {
      "titel": "beck-aktuell: Verbot von Kinder-Sexpuppen ist verfassungskonform",
-     "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bverfg-2BvR109622-2BvR109722-184l-stgb-verbot-kinder-sexpuppen-verfassungskonform-2026-07-02"
+     "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bverfg-2BvR109622-2BvR109722-184l-stgb-verbot-kinder-sexpuppen-verfassungskonform-2026-07-02",
+     "art": "presse"
     },
     {
      "titel": "Futurism: Model wirft Hersteller Puppe nach ihrem Aussehen vor",
-     "url": "https://futurism.com/company-selling-doll-likeness"
+     "url": "https://futurism.com/company-selling-doll-likeness",
+     "art": "hersteller"
     }
    ],
    "unsicher": [
@@ -169,31 +175,38 @@
    "quellen": [
     {
      "titel": "Sex Doll Canada (Händler-Wissensdatenbank): TPE vs Silicone",
-     "url": "https://sdcanada.helpscoutdocs.com/article/26-tpe-vs-silicone"
+     "url": "https://sdcanada.helpscoutdocs.com/article/26-tpe-vs-silicone",
+     "art": "haendler"
     },
     {
      "titel": "Wikipedia: Sex doll (Material, Gewicht, Preisfaktoren)",
-     "url": "https://en.wikipedia.org/wiki/Sex_doll"
+     "url": "https://en.wikipedia.org/wiki/Sex_doll",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "Wikipedia: RealDoll (Platin-Silikon seit 2009)",
-     "url": "https://en.wikipedia.org/wiki/RealDoll"
+     "url": "https://en.wikipedia.org/wiki/RealDoll",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "Verbraucherzentrale NRW: Sex-Puppe stinkt – wo kann ich eine Untersuchung veranlassen?",
-     "url": "https://www.verbraucherzentrale.nrw/schadstoffe/verschiedenes/sexpuppe-stinkt-wo-kann-ich-eine-untersuchung-veranlassen-43521"
+     "url": "https://www.verbraucherzentrale.nrw/schadstoffe/verschiedenes/sexpuppe-stinkt-wo-kann-ich-eine-untersuchung-veranlassen-43521",
+     "art": "presse"
     },
     {
      "titel": "Stiftung Warentest: Schadstoffe in Sexspielzeug",
-     "url": "https://www.test.de/presse/pressemitteilungen/Schadstoffe-in-Sexspielzeug-5-von-18-stark-belastet-5432256-0/"
+     "url": "https://www.test.de/presse/pressemitteilungen/Schadstoffe-in-Sexspielzeug-5-von-18-stark-belastet-5432256-0/",
+     "art": "test"
     },
     {
      "titel": "Wikipedia: Gleitmittel (Silikon-Gleitmittel nicht für Silikon/TPE)",
-     "url": "https://de.wikipedia.org/wiki/Gleitmittel"
+     "url": "https://de.wikipedia.org/wiki/Gleitmittel",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "kita.de-Ratgeber: Preisspanne Puppen mit Metallskelett",
-     "url": "https://www.kita.de/ratgeber/spielzeug/puppen-rollenspiele/gummipuppen-kaufen/"
+     "url": "https://www.kita.de/ratgeber/spielzeug/puppen-rollenspiele/gummipuppen-kaufen/",
+     "art": "presse"
     }
    ],
    "unsicher": [
@@ -238,7 +251,7 @@
     {
      "produkt": "Irontech Vollsilikon (z. B. 166–167 cm, bei Galaxus gelistet)",
      "preis_eur": null,
-     "fuer_wen": "Käufer loben die Detailtreue. Irontech bietet TPE und Silikon an. Achtung: 2021 gab es öffentliche Vorwürfe, ein Modell sei einer realen Person ohne Zustimmung nachempfunden. Solche Modelle meiden."
+     "fuer_wen": "Käufer loben die Detailtreue. Irontech bietet TPE und Silikon an. Achtung: 2021 gab es laut Presse (Inverse) öffentliche Vorwürfe, ein Modell sei einer realen Person ohne Zustimmung nachempfunden. Solche Modelle meiden."
     }
    ],
    "worauf_achten": [
@@ -274,39 +287,48 @@
    "quellen": [
     {
      "titel": "Galaxus: Zelex Full Silicone Doll Sif 170 cm (Preis CHF)",
-     "url": "https://galaxus.ch/de/s17/product/zelex-full-silicone-doll-sif-170-cm-sexpuppe-56367887"
+     "url": "https://galaxus.ch/de/s17/product/zelex-full-silicone-doll-sif-170-cm-sexpuppe-56367887",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus: Zelex Full Silicone Doll Jennifer 170 cm (Materialangaben)",
-     "url": "https://www.galaxus.ch/en/s17/product/zelex-full-silicone-doll-jennifer-170-cm-sex-dolls-22857465"
+     "url": "https://www.galaxus.ch/en/s17/product/zelex-full-silicone-doll-jennifer-170-cm-sex-dolls-22857465",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus: Kategorie Sex dolls (Markenübersicht)",
-     "url": "https://www.galaxus.ch/en/s17/producttype/sex-dolls-3504"
+     "url": "https://www.galaxus.ch/en/s17/producttype/sex-dolls-3504",
+     "art": "haendler"
     },
     {
      "titel": "Sex Doll Canada: Starpery – verfügbare Optionen",
-     "url": "https://sdcanada.helpscoutdocs.com/article/186-starpery-sexdoll-available-upgrades"
+     "url": "https://sdcanada.helpscoutdocs.com/article/186-starpery-sexdoll-available-upgrades",
+     "art": "haendler"
     },
     {
      "titel": "Macmyths: Starpery – was existiert, was versprochen wurde",
-     "url": "https://macmyths.com/starpery-technology-ai-dolls-what-exists-what-was-promised-and-what-buyers-should-know/"
+     "url": "https://macmyths.com/starpery-technology-ai-dolls-what-exists-what-was-promised-and-what-buyers-should-know/",
+     "art": "presse"
     },
     {
      "titel": "Trustpilot: Käuferbewertungen Silicone Lovers (u. a. Starpery, Irontech)",
-     "url": "https://ie.trustpilot.com/review/siliconelovers.com?page=7"
+     "url": "https://ie.trustpilot.com/review/siliconelovers.com?page=7",
+     "art": "community"
     },
     {
      "titel": "Wikipedia: RealDoll",
-     "url": "https://en.wikipedia.org/wiki/RealDoll"
+     "url": "https://en.wikipedia.org/wiki/RealDoll",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "Webull/Pressemitteilung: RealDoll startet männliche Linie Logan",
-     "url": "https://www.webull.com/news/15939108096099328"
+     "url": "https://www.webull.com/news/15939108096099328",
+     "art": "presse"
     },
     {
      "titel": "Inverse: Vorwurf wegen Puppe nach realer Person",
-     "url": "https://www.inverse.com/input/culture/yael-cohen-aris-irontech-sex-doll"
+     "url": "https://www.inverse.com/input/culture/yael-cohen-aris-irontech-sex-doll",
+     "art": "presse"
     }
    ],
    "unsicher": [
@@ -327,7 +349,7 @@
     "hersteller": "WM Doll (China)",
     "preis_eur": null,
     "preis_hinweis": "Händlerangaben: 157-cm-Modell ca. 920–1.020 US-$ bei 29 kg, 164 cm wiegt 33 kg. In Deutschland grob ca. 900–1.800 € je nach Größe und Ausstattung.",
-    "warum": "Der bekannteste TPE-Hersteller mit der größten Auswahl an Körpern und Köpfen. Das Vergleichsportal Innerbody nennt WM Doll seine Lieblingsmarke „für die meisten Menschen“, wegen der Balance aus Realismus und Preis. Auch bei Galaxus gelistet.",
+    "warum": "Der bekannteste TPE-Hersteller mit der größten Auswahl an Körpern und Köpfen. Laut Presse (Vergleichsportal Innerbody) ist WM Doll die Lieblingsmarke „für die meisten Menschen“, wegen der Balance aus Realismus und Preis. Auch bei Galaxus gelistet.",
     "einzigartig": "Nach Angaben eines Händlers gibt es ein Echtheits-Code-System im Handbuch, mit dem sich Originale von Kopien unterscheiden lassen. Vor dem Kauf auf der Herstellerseite prüfen."
    },
    "preis_leistung": {
@@ -385,31 +407,38 @@
    "quellen": [
     {
      "titel": "Innerbody: Best sex dolls (WM Doll als Lieblingsmarke)",
-     "url": "https://www.innerbody.com/best-sex-dolls"
+     "url": "https://www.innerbody.com/best-sex-dolls",
+     "art": "presse"
     },
     {
      "titel": "Galaxus: WM Doll Any 156 cm",
-     "url": "https://www.galaxus.ch/de/s17/product/wm-doll-any-156-cm-sexpuppe-18224530"
+     "url": "https://www.galaxus.ch/de/s17/product/wm-doll-any-156-cm-sexpuppe-18224530",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus: Irontech Doll Christel 168 cm (TPE mit Silikonkopf)",
-     "url": "https://www.galaxus.ch/en/s17/product/irontech-doll-christel-168-cm-sex-dolls-18224567"
+     "url": "https://www.galaxus.ch/en/s17/product/irontech-doll-christel-168-cm-sex-dolls-18224567",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus: Zelex Doll Lara mit Silikonkopf und TPE-Körper 170 cm",
-     "url": "https://www.galaxus.ch/en/s17/product/zelex-doll-lara-mit-silikon-kopf-und-tpe-koerper-170-cm-sex-dolls-56367894"
+     "url": "https://www.galaxus.ch/en/s17/product/zelex-doll-lara-mit-silikon-kopf-und-tpe-koerper-170-cm-sex-dolls-56367894",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus: Zelex Doll Eva mit Silikonkopf und TPE-Körper 168 cm",
-     "url": "https://www.galaxus.ch/en/s17/product/zelex-doll-eva-with-silicone-head-and-tpe-body-168-cm-sex-dolls-40742439"
+     "url": "https://www.galaxus.ch/en/s17/product/zelex-doll-eva-with-silicone-head-and-tpe-body-168-cm-sex-dolls-40742439",
+     "art": "haendler"
     },
     {
      "titel": "Trustpilot: Irontech Doll (Käuferbewertungen)",
-     "url": "https://uk.trustpilot.com/review/www.irontechdoll.com?page=3"
+     "url": "https://uk.trustpilot.com/review/www.irontechdoll.com?page=3",
+     "art": "community"
     },
     {
      "titel": "Ratingfacts: VSDolls – WM-Fotos mit entfernten Logos",
-     "url": "https://ratingfacts.com/blogs/vsdolls-reviews-real-customer-experiences-trust-scores-and-scam-risks"
+     "url": "https://ratingfacts.com/blogs/vsdolls-reviews-real-customer-experiences-trust-scores-and-scam-risks",
+     "art": "presse"
     }
    ],
    "unsicher": [
@@ -427,7 +456,7 @@
     "produkt": "Tantaly (Torso-Spezialist, z. B. „Rebecca“ mit Beinen, 27 kg)",
     "hersteller": "Tantaly",
     "preis_eur": 735,
-    "preis_hinweis": "grob: 5.490 DKK bei einem dänischen Händler (PriceRunner), umgerechnet. Das Tantaly-Sortiment reicht laut Testberichten von ca. 150 bis über 800 US-$.",
+    "preis_hinweis": "grob: 5.490 DKK bei einem dänischen Händler (PriceRunner), umgerechnet. Das Tantaly-Sortiment reicht laut Presse-Testberichten (HonestBrandReviews, gesponsert) von ca. 150 bis über 800 US-$.",
     "warum": "Tantaly hat sich auf Torsos spezialisiert und bietet von handlich bis lebensgroß alles, in TPE und Silikon. Passendes Zubehör kommt vom selben Hersteller: ein USB-Heizstab mit automatischer Temperaturregelung und ein Reparaturset (Heizeisen, TPE-Kleber, Bleichcreme, Ersatzmaterial).",
     "einzigartig": "Ein Torso mit Beinen kommt dem Ganzkörper-Erlebnis nahe, wiegt aber nur etwa 27 kg und passt in einen Schrank."
    },
@@ -435,14 +464,14 @@
     "produkt": "Tantaly „Britney 2.0“ (TPE-Torso)",
     "hersteller": "Tantaly",
     "preis_eur": null,
-    "preis_hinweis": "399,99 US-$ inklusive Pflege-Set laut einem mit dem Hersteller kooperierenden Testbericht. Euro-Preis nicht belegt.",
+    "preis_hinweis": "399,99 US-$ inklusive Pflege-Set laut Presse-Testbericht (HonestBrandReviews, mit dem Hersteller kooperierend). Euro-Preis nicht belegt.",
     "warum": "Ein mittelgroßer Torso zum Preis eines guten Premium-Masturbators plus Zubehör, deutlich realistischer in Form und Gewicht. Wichtig: Der Testbericht ist gesponsert, deshalb Preis und Lieferbarkeit selbst prüfen."
    },
    "geheimtipp": {
     "produkt": "Torso plus USB-Heizstab",
     "hersteller": "z. B. Tantaly-Heizstab mit Temperaturregelung",
     "preis_eur": null,
-    "preis_hinweis": "Heizstab ca. 22 US-$ (21,99 US-$ laut Testbericht)",
+    "preis_hinweis": "Heizstab ca. 22 US-$ (21,99 US-$ laut gesponsertem Presse-Testbericht, HonestBrandReviews)",
     "warum": "Der Heizstab wärmt den Torso vor dem Gebrauch von innen an. Das bringt viel von dem Gefühl, das eingebaute Heizungen teurer Puppen bieten, für einen Bruchteil des Preises.",
     "quelle_konsens": "Käufer wünschen sich in Bewertungen eine Vorwärmung, der Heizstab ist die übliche Lösung (Trustpilot, Herstellerzubehör). Unabhängige Tests fehlen."
    },
@@ -492,27 +521,33 @@
    "quellen": [
     {
      "titel": "PriceRunner Dänemark: Tantaly Rebecca 27 kg (5.490 DKK)",
-     "url": "https://www.pricerunner.dk/sp/torso-doll.html"
+     "url": "https://www.pricerunner.dk/sp/torso-doll.html",
+     "art": "haendler"
     },
     {
      "titel": "HonestBrandReviews (gesponsert): Tantaly Britney 2.0",
-     "url": "https://www.honestbrandreviews.com/reviews/tantaly-big-boobs-sex-doll-britney-review/"
+     "url": "https://www.honestbrandreviews.com/reviews/tantaly-big-boobs-sex-doll-britney-review/",
+     "art": "presse"
     },
     {
      "titel": "HonestBrandReviews (gesponsert): Tantaly Überblick",
-     "url": "https://www.honestbrandreviews.com/reviews/tantaly-review/"
+     "url": "https://www.honestbrandreviews.com/reviews/tantaly-review/",
+     "art": "presse"
     },
     {
      "titel": "Trustpilot: Tantaly (Käuferbewertungen)",
-     "url": "https://ch.trustpilot.com/review/tantaly.com"
+     "url": "https://ch.trustpilot.com/review/tantaly.com",
+     "art": "community"
     },
     {
      "titel": "Galaxus: Shots Life Size Doll Torso",
-     "url": "https://www.galaxus.de/en/s17/product/shots-life-size-doll-torso-sex-dolls-21269096"
+     "url": "https://www.galaxus.de/en/s17/product/shots-life-size-doll-torso-sex-dolls-21269096",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus: Realistixxx Deluxe",
-     "url": "https://www.galaxus.de/en/s17/product/realistixxx-deluxe-sex-dolls-49938006"
+     "url": "https://www.galaxus.de/en/s17/product/realistixxx-deluxe-sex-dolls-49938006",
+     "art": "haendler"
     }
    ],
    "unsicher": [
@@ -571,7 +606,7 @@
      "produkt": "Starpery „AI Doll“",
      "preis_eur": null,
      "preis_hinweis": "Ein 2024 genannter Preis von ca. 1.500 US-$ ist nicht als aktueller Preis belegt.",
-     "fuer_wen": "Laut Herstellerseite fünf Berührungssensoren mit drahtlosem Lautsprecher. Eine Analyse fand keinen Beleg für echte Sprach-KI, Gedächtnis oder eigene Bewegung. Sprachfunktion laut Hersteller noch im Test."
+     "fuer_wen": "Laut Herstellerseite fünf Berührungssensoren mit drahtlosem Lautsprecher. Laut einer Analyse (Macmyths) gibt es keinen Beleg für echte Sprach-KI, Gedächtnis oder eigene Bewegung. Sprachfunktion laut Hersteller noch im Test."
     },
     {
      "produkt": "RealDoll X / Harmony (Robotik-Kopf mit App, USA)",
@@ -614,39 +649,48 @@
    "quellen": [
     {
      "titel": "Sex Doll Canada: Starpery – verfügbare Optionen (Heizung, Sound, Augen, Haare)",
-     "url": "https://sdcanada.helpscoutdocs.com/article/186-starpery-sexdoll-available-upgrades"
+     "url": "https://sdcanada.helpscoutdocs.com/article/186-starpery-sexdoll-available-upgrades",
+     "art": "haendler"
     },
     {
      "titel": "Sex Doll Canada: Was ist das EVO-Skelett?",
-     "url": "https://sdcanada.helpscoutdocs.com/article/38-what-is-the-evo-skeleton"
+     "url": "https://sdcanada.helpscoutdocs.com/article/38-what-is-the-evo-skeleton",
+     "art": "haendler"
     },
     {
      "titel": "Sex Doll Canada: Skelett, Schultern, EVO",
-     "url": "https://sdcanada.helpscoutdocs.com/article/71-soft-joints-and-flexibility"
+     "url": "https://sdcanada.helpscoutdocs.com/article/71-soft-joints-and-flexibility",
+     "art": "haendler"
     },
     {
      "titel": "Macmyths: Starpery – KI-Puppen, was existiert und was versprochen wurde",
-     "url": "https://macmyths.com/starpery-technology-ai-dolls-what-exists-what-was-promised-and-what-buyers-should-know/"
+     "url": "https://macmyths.com/starpery-technology-ai-dolls-what-exists-what-was-promised-and-what-buyers-should-know/",
+     "art": "presse"
     },
     {
      "titel": "The Robot Report: Realbotix wechselt zu Embodied AI",
-     "url": "https://www.therobotreport.com/realbotix-makes-transition-from-novelty-to-embodied-ai/"
+     "url": "https://www.therobotreport.com/realbotix-makes-transition-from-novelty-to-embodied-ai/",
+     "art": "presse"
     },
     {
      "titel": "Humanoid Guide: Realbotix Echo ab 11.950 US-$",
-     "url": "https://humanoid.guide/?p=20941"
+     "url": "https://humanoid.guide/?p=20941",
+     "art": "presse"
     },
     {
      "titel": "Stuff: RealDoll X (Preis Robotik-Kopf)",
-     "url": "https://www.stuff.tv/?p=981420"
+     "url": "https://www.stuff.tv/?p=981420",
+     "art": "presse"
     },
     {
      "titel": "Wikipedia: RealDoll (Wärmen mit Heizdecke oder Bad)",
-     "url": "https://en.wikipedia.org/wiki/RealDoll"
+     "url": "https://en.wikipedia.org/wiki/RealDoll",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "HonestBrandReviews (gesponsert): Tantaly-Heizstab 21,99 US-$",
-     "url": "https://www.honestbrandreviews.com/reviews/tantaly-big-boobs-sex-doll-britney-review/"
+     "url": "https://www.honestbrandreviews.com/reviews/tantaly-big-boobs-sex-doll-britney-review/",
+     "art": "presse"
     }
    ],
    "unsicher": [
@@ -729,23 +773,28 @@
    "quellen": [
     {
      "titel": "Sex Doll Genie: Welche Kleidung kann die Puppe beschädigen?",
-     "url": "https://sexdollgenie.zendesk.com/hc/en-us/articles/360002590840-Are-there-items-of-clothing-that-can-damage-my-doll-"
+     "url": "https://sexdollgenie.zendesk.com/hc/en-us/articles/360002590840-Are-there-items-of-clothing-that-can-damage-my-doll-",
+     "art": "haendler"
     },
     {
      "titel": "Sex Doll Canada: Care & Maintenance",
-     "url": "https://sdcanada.helpscoutdocs.com/category/27-care-maintenance"
+     "url": "https://sdcanada.helpscoutdocs.com/category/27-care-maintenance",
+     "art": "haendler"
     },
     {
      "titel": "Our Culture Mag: Große Silikonpuppe richtig lagern (2026)",
-     "url": "https://ourculturemag.com/2026/02/04/how-to-store-a-large-silicone-doll-beginner-tips-and-common-mistakes/"
+     "url": "https://ourculturemag.com/2026/02/04/how-to-store-a-large-silicone-doll-beginner-tips-and-common-mistakes/",
+     "art": "presse"
     },
     {
      "titel": "Sex Doll Canada: TPE vs Silicone (Make-up, Nähte)",
-     "url": "https://sdcanada.helpscoutdocs.com/article/26-tpe-vs-silicone"
+     "url": "https://sdcanada.helpscoutdocs.com/article/26-tpe-vs-silicone",
+     "art": "haendler"
     },
     {
      "titel": "Wikipedia: Gleitmittel",
-     "url": "https://de.wikipedia.org/wiki/Gleitmittel"
+     "url": "https://de.wikipedia.org/wiki/Gleitmittel",
+     "art": "nachschlagewerk"
     }
    ],
    "unsicher": [
@@ -817,39 +866,48 @@
    "quellen": [
     {
      "titel": "Verbraucherzentrale: Zoll und E-Commerce – Einfuhrabgaben bei Käufen aus Nicht-EU-Ländern",
-     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/zoll-und-ecommerce-einfuhrabgaben-fuer-kaeufe-aus-nichteulaendern-62109"
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/zoll-und-ecommerce-einfuhrabgaben-fuer-kaeufe-aus-nichteulaendern-62109",
+     "art": "presse"
     },
     {
      "titel": "Stiftung Warentest: Vermeintliche Schnäppchen teuer durch Zoll und Steuern",
-     "url": "https://www.test.de/presse/pressemitteilungen/Onlineshopping-Vermeintliche-Schnaeppchen-teuer-durch-Zoll-und-Steuern-5525906-0/"
+     "url": "https://www.test.de/presse/pressemitteilungen/Onlineshopping-Vermeintliche-Schnaeppchen-teuer-durch-Zoll-und-Steuern-5525906-0/",
+     "art": "test"
     },
     {
      "titel": "Gesetze im Internet: § 312g BGB (Ausnahmen vom Widerrufsrecht)",
-     "url": "https://www.gesetze-im-internet.de/bgb/__312g.html"
+     "url": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+     "art": "nachschlagewerk"
     },
     {
      "titel": "Sex Doll Canada: How to avoid online scams",
-     "url": "https://sdcanada.helpscoutdocs.com/article/29-how-to-avoid-online-scams"
+     "url": "https://sdcanada.helpscoutdocs.com/article/29-how-to-avoid-online-scams",
+     "art": "haendler"
     },
     {
      "titel": "Malwaretips: De-mrlsexdoll.com – Fake-Shop-Analyse",
-     "url": "https://malwaretips.com/blogs/?p=417401"
+     "url": "https://malwaretips.com/blogs/?p=417401",
+     "art": "presse"
     },
     {
      "titel": "Trend Micro: Scam Alert rsgdolls.com",
-     "url": "https://news.trendmicro.com/2021/12/14/scam-alert-dont-shop-on-rsgdolls-com"
+     "url": "https://news.trendmicro.com/2021/12/14/scam-alert-dont-shop-on-rsgdolls-com",
+     "art": "presse"
     },
     {
      "titel": "Ratingfacts: VSDolls – Fotos von Premium-Marken mit entfernten Logos",
-     "url": "https://ratingfacts.com/blogs/vsdolls-reviews-real-customer-experiences-trust-scores-and-scam-risks"
+     "url": "https://ratingfacts.com/blogs/vsdolls-reviews-real-customer-experiences-trust-scores-and-scam-risks",
+     "art": "presse"
     },
     {
      "titel": "Galaxus: Kategorie Sex dolls",
-     "url": "https://www.galaxus.ch/en/s17/producttype/sex-dolls-3504"
+     "url": "https://www.galaxus.ch/en/s17/producttype/sex-dolls-3504",
+     "art": "haendler"
     },
     {
      "titel": "Galaxus Österreich: Kategorie Sexpuppe",
-     "url": "https://www.galaxus.at/de/s17/producttype/sexpuppe-3504"
+     "url": "https://www.galaxus.at/de/s17/producttype/sexpuppe-3504",
+     "art": "haendler"
     }
    ],
    "unsicher": [

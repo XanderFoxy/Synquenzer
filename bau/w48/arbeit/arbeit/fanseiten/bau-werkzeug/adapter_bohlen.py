@@ -33,8 +33,13 @@ def auslassen(pfad, text):
         return True          # Rollen -> Filter „Autor/Produzent“ und Detailzeile (zusammengesetzt)
     return False
 
+def U(urls):
+    """nur echte Adressen (für Karten/Texte; die wandeln selbst in Quellen-Nummern um)"""
+    return [u for u in (urls or []) if isinstance(u, str) and u.startswith('http')]
+
 def Q(S, urls):
-    return S.q([u for u in (urls or []) if isinstance(u, str) and u.startswith('http')])
+    """Quellen-Nummern (für Blöcke und Katalog-Einträge)"""
+    return S.q(U(urls))
 
 def namen(x):
     if not x:
@@ -58,6 +63,7 @@ def baue(r, info):
     ld, solo, pr, au = r['leben_diskografie'], r['solo'], r['produktionen'], r['auftritte']
     S = Seite('bohlen', 'Dieter Bohlen', 'Modern Talking, Blue System & über 1.000 Lieder für andere', 'Nov 2026',
               'Eine Fanseite mit eigenen Texten, kein offizielles Angebot. Nur offizielle Veröffentlichungen; jede Angabe mit Quelle.')
+    S.quelle_meta('https://www.naturalearthdata.com/', titel='Natural Earth – gemeinfreie Kartendaten', art='Karte')
     for q in pr['meta']['quellen']:
         if q['url'].startswith('http'):
             S.quelle_meta(q['url'], titel='Wikipedia: ' + q['titel'] + ' (Fassung vom %s)' % datum(q['stand'][:10]), art='Wikipedia')
@@ -83,16 +89,16 @@ def baue(r, info):
     _AUS.update({'/leben_diskografie/leben/ausbildung[0]/zeit'})
     B.text('Ein jüngerer Bruder (%s); %s. Mehr Privates steht hier bewusst nicht – diese Seite ist über die Musik.' % (
         fa['geschwister'].replace('ein jüngerer Bruder (', '').rstrip(')'), fa['kinder'].split(';')[0]),
-        titel='Familie, ganz knapp', q=Q(S, fa['quelle']))
+        titel='Familie, ganz knapp', q=U(fa['quelle']))
     _AUS.update({'/leben_diskografie/leben/familie/geschwister', '/leben_diskografie/leben/familie/kinder'})
     karten = [B.karte('Modern Talking', mt['kurz'], unter='Duo mit Thomas Anders · 1984–1987 und 1998–2003',
-                      q=Q(S, mt['quelle'] + mt['quelle_falsett']), links=[{'t': 'Alle Lieder von Modern Talking', 'u': '#/b/diskografie'}]),
-              B.karte('Blue System', bs['kurz'], unter='Bohlens eigenes Projekt · 1987–1998', q=Q(S, bs['quelle']),
+                      q=U(mt['quelle'] + mt['quelle_falsett']), links=[{'t': 'Alle Lieder von Modern Talking', 'u': '#/b/diskografie'}]),
+              B.karte('Blue System', bs['kurz'], unter='Bohlens eigenes Projekt · 1987–1998', q=U(bs['quelle']),
                       links=[{'t': 'Alle Lieder von Blue System', 'u': '#/b/diskografie'}])]
     B.karten(karten, titel='Die zwei großen Projekte')
-    B.karten([B.karte(v['name'], v['rolle'], unter=v['zeit'], q=Q(S, v['quelle'])) for v in L['verlagsarbeit']], titel='Verlage & Firmen')
+    B.karten([B.karte(v['name'], v['rolle'], unter=v['zeit'], q=U(v['quelle'])) for v in L['verlagsarbeit']], titel='Verlage & Firmen')
     tv = L['tv_juror_kurz']
-    B.text(tv['text'], titel='Im Fernsehen: Juror', q=Q(S, tv['quelle']))
+    B.text(tv['text'], titel='Im Fernsehen: Juror', q=U(tv['quelle']))
     B.block('punkte', titel='Bücher', punkte=['%s: „%s“' % (b['jahr'], b['titel']) for b in L['buecher_kurz']], stil='haken',
             q=S.q(['https://de.wikipedia.org/wiki/Dieter_Bohlen']))
     B.text('Diese Seite zeigt nur offizielle Veröffentlichungen laut den Wikipedia-Diskografien: keine Fan-Remixe, keine KI-Versionen, keine Bootlegs. '
@@ -101,7 +107,7 @@ def baue(r, info):
     alph = pr['alphaville_marian_gold']
     B.text('%s Geprüft wurden u. a. die Wikipedia-Liste seiner Autorenbeteiligungen und Produktionen (%s), die Artikel und Diskografien zu Alphaville und Marian Gold '
            'sowie eine Websuche – ohne Treffer. %s' % (alph['aussage'], alph['geprueft'][0]['quelle'].split('(')[-1].rstrip(')'), alph['zum_vergleich']),
-           titel='Und Alphaville?', ton='frage', q=Q(S, [x.get('url') for x in alph['geprueft']]))
+           titel='Und Alphaville?', ton='frage', q=U([x.get('url') for x in alph['geprueft']]))
     _AUS.update({'/produktionen/alphaville_marian_gold/aussage', '/produktionen/alphaville_marian_gold/zum_vergleich'})
     B.block('links', titel='Zur Alphaville-Fanseite', links=[{'t': 'Alphaville & Marian Gold – Fan-Archiv', 'u': ALPHAVILLE_SEITE}])
 
@@ -109,7 +115,7 @@ def baue(r, info):
     B = S.bereich('zeitleiste', 'Zeitleiste', 'Von Berne bis heute', 'uhr')
     zl = []
     for z in L['zeitleiste']:
-        zl.append(B.karte(None, z['ereignis'], jahr=datum(z['datum']), q=Q(S, z['quelle'])))
+        zl.append(B.karte(None, z['ereignis'], jahr=datum(z['datum']), q=U(z['quelle'])))
     B.karten(zl, typ='zeitleiste')
     zl_id = {z['text'][:40]: z['id'] for z in zl}
 
@@ -243,7 +249,7 @@ def baue(r, info):
             gruppen=[{'k': 'p', 't': 'Projekt', 'w': [[k, v] for k, v in PROJEKT.items()]}, {'k': 'a', 't': 'Art', 'w': ART},
                      {'k': 'j', 't': 'Jahrzehnt', 'w': JAHRZEHNTE[:-1] + [['2020', '2020er']]}, {'k': 'h', 't': 'Charts', 'w': CHARTS}],
             sortierung=SORTIERUNG, such=SUCH, posten=P)
-    B.text(ov['back_for_good_1998_new_versions']['text'], titel='1998: die alten Hits neu eingespielt', q=Q(S, ov['back_for_good_1998_new_versions']['quelle']))
+    B.text(ov['back_for_good_1998_new_versions']['text'], titel='1998: die alten Hits neu eingespielt', q=U(ov['back_for_good_1998_new_versions']['quelle']))
     B.text(ov['hinweis'] if not ov['hinweis'].startswith('Weitere Mixe und Versionen je Single stehen bei der jeweiligen Single unter') else
            'Weitere Mixe und Versionen stehen bei der jeweiligen Single unter „Formate & Versionen“.', ton='hinweis')
     _AUS.add('/leben_diskografie/modern_talking/offizielle_versionen_und_remixe/hinweis')
@@ -254,7 +260,7 @@ def baue(r, info):
     for x in L['fruehe_bands_und_veroeffentlichungen']:
         karten.append(B.karte(x['name'], x.get('hinweis'), unter=x['art'], chips=[{'t': x['jahr']}] + ([{'t': x['erfolg']}] if x.get('erfolg') else []),
                               details=[{'k': 'Veröffentlichungen', 'v': ' · '.join(x['veroeffentlichungen'])}], knopf='Veröffentlichungen',
-                              q=Q(S, x['quelle'])))
+                              q=U(x['quelle'])))
     B.karten(karten, titel='Die frühen Jahre', intro='Bevor Modern Talking 1984 startete: Gruppen, Künstlernamen, erste Produktionen.')
     karten = []
     for x in ld['pseudonyme']:
@@ -269,10 +275,10 @@ def baue(r, info):
             chips.append({'t': '%d Einträge in der Liste' % x['eintraege_in_de_liste']})
         if x.get('als_interpret_in_de_liste'):
             det.append({'k': 'Als Interpret in der Liste', 'v': '%d Titel' % x['als_interpret_in_de_liste']})
-        karten.append(B.karte(x['name'], x['kurz'], chips=chips, details=det or None, q=Q(S, x['quelle'])))
+        karten.append(B.karte(x['name'], x['kurz'], chips=chips, details=det or None, q=U(x['quelle'])))
     B.karten(karten, titel='Künstlernamen', intro='Unter diesen Namen tauchte Bohlen als Sänger, Autor oder Produzent in den Credits auf.')
     pn = ld['projektnamen']
-    B.text(pn['text'], titel='Projekt- und Gruppennamen', q=Q(S, pn['quelle']))
+    B.text(pn['text'], titel='Projekt- und Gruppennamen', q=U(pn['quelle']))
 
     # =================== Produktionen für andere ===================
     B = S.bereich('produktionen', 'Für andere', '%s Lieder & %d Alben von %d Interpreten' % (
@@ -281,7 +287,7 @@ def baue(r, info):
     B.text('Als Autor (Musik und/oder Text) und Produzent arbeitete Bohlen für Schlager-, Pop- und Castingstars. Die Liste folgt der Wikipedia-Liste seiner '
            'Autorenbeteiligungen und Produktionen plus den Chart-Singles seiner Diskografie: %d Titel kamen in die deutschen Charts, %d davon auf Platz 1. '
            'Bohlens eigene Gruppen stehen nicht hier, sondern in der Diskografie.' % (st['mit_chart_de'], st['nummer_eins_de']), titel='Über 1.000 Lieder für andere',
-           q=Q(S, [q['url'] for q in pr['meta']['quellen']]))
+           q=U([q['url'] for q in pr['meta']['quellen']]))
     _AUS.update({'/produktionen/meta/titel', '/produktionen/meta/umfang', '/produktionen/meta/stand'})
     B.block('balken', titel='Für wen er am meisten schrieb', zeilen=[{'k': n, 'v': '%d Titel' % z, 'zahl': z} for n, z in st['top_interpreten'][:12]],
             q=S.q([pr['meta']['quellen'][0]['url']]))
@@ -345,7 +351,7 @@ def baue(r, info):
         o = orte_aus(x.get('stadt'))
         karten.append(B.karte('%s · %s' % (datum(x['datum']), x['stadt']), x['anlass'] + ('. ' + x['hinweis'] if x.get('hinweis') else ''),
                               unter=x.get('ort'), plakette=beleg(x['beleg']), chips=[{'t': 'Stand ' + datum(x['stand'])}],
-                              links=[{'t': 'Termin & Tickets prüfen', 'u': x['quelle'][0]}], q=Q(S, x['quelle'])))
+                              links=[{'t': 'Termin & Tickets prüfen', 'u': x['quelle'][0]}], q=U(x['quelle'])))
         _AUS.update({'/auftritte/aktuelle_und_kuenftige_termine[%d]/%s' % (i, k) for k in ('kuenstler', 'land')})
     B.karten(karten, titel='Nächste Termine', intro='Stand 29.11.2026 – Termine können sich ändern. Vor dem Kauf immer beim Veranstalter prüfen.')
     P, alle_orte = [], []
@@ -403,8 +409,7 @@ def baue(r, info):
         {'t': 'Diskografie-Datenbank: Dieter Bohlen', 'u': wn['discogs_dieter_bohlen']}, {'t': 'Schweizer Hitparade: Dieter Bohlen', 'u': wn['hitparade_ch_bohlen']},
         {'t': 'Offizielle Deutsche Charts – Suche', 'u': wn['offizielle_charts_de']}])
     B.text('Die Karte der Auftritte ist selbst gezeichnet aus den gemeinfreien Natural-Earth-Daten; die Lage der Orte stammt aus den Wikipedia-Artikeln der Städte.',
-           titel='Zur Karte', ton='hinweis', q=S.q(['https://www.naturalearthdata.com/']))
-    S.quelle_meta('https://www.naturalearthdata.com/', titel='Natural Earth – gemeinfreie Kartendaten', art='Karte')
+           titel='Zur Karte', ton='hinweis', q=['https://www.naturalearthdata.com/'])
     B.block('quellen', titel='Alle Quellen')
     for u in ld['meta']['quellen_haupt']:
         S.q(u)

@@ -105,3 +105,14 @@ Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (
 - https://soundguys.com/anker-soundcore-motion-x600-review-109590 , https://www.pcworld.com/article/1969976/soundcore-motion-x600-bluetooth-speaker-review.html
 ## Soundcore Motion Boom Plus: 80 W, 20 h (13.400 mAh), 3,5 mm Aux, IP67, Ladeausgang, ~2,4 kg
 - https://www.anker.com/ca/products/motion-boom-plus , https://www.rtings.com/speaker/reviews/anker/soundcore-motion-boom-plus
+## Bose S1 Pro+ Eingänge: Kanal 1+2 Combo XLR/6,3 (Mic/Instrument), Kanal 3: 6,3 TRS Line + 3,5 Aux + BT; XLR Line Out; Reverb + ToneMatch (App); bis 11 h mittel / 5 h Vollgas; Laden über Netzkabel 5 h; USB-C nur Updates + Funksender laden; Phantom unbelegt
+- https://www.bhphotovideo.com/c/product/1800822-REG/bose_s1_pro_wireless_pa.html , https://www.bose.com/p/portable-pa/s1-pro-plus-wireless-pa-system/S1PROP-SPEAKERWIRELESS.html
+## BOSS CUBE Street II offiziell (Bananas/Full Compass/ProAudioStar, gleiche Werte): ECO 5 W: ~11 h Alkali / ~14 h NiMH 2500 mAh; MAX 10 W: ~8 h / ~10 h; 2 Kanäle; Effekte Reverb, Chorus, Delay, Harmony(?), Looper 45 s
+- https://bananas.com/products/boss-cube-street-ii-red , https://www.proaudiostar.com/boss-cube-street-ii.html , https://in.boss.info/products/cube_street_2/
+## Straßenmusik
+- München: Genehmigung nötig (Fußgängerzone/Innenstadt), sichtbar anbringen, Verstärker nicht genehmigungsfähig, 10 € – https://stadt.muenchen.de/service/info/1063644/
+- Berlin Friedrichshain-Kreuzberg: verstärkte Straßenmusik nicht genehmigungsfähig; abgestellte Verstärker = Sondernutzung – https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/umwelt-und-naturschutzamt/verwaltung/artikel.1532755.php
+- Nürnberg: Verstärker/verstärkte Instrumente verboten – https://www.nuernberg.de/imperia/md/liegenschaftsamt/dokumente/la_4/merkblattstrassenmusikdeutsch.pdf
+- Augsburg: Lautsprecher/Verstärker verboten, Spielzeiten – https://Augsburg.de/fileadmin/user_upload/buergerservice_rathaus/buergerservice/bittedanke/181112_Strassenmusiker_screen.pdf
+- Konstanz: nach spätestens 1 h mind. 150 m weiter – https://konstanz.de/site/Konstanz/get/params_E466756442_Dattachment/137161/Flyer%20Stra%C3%9Fenmusik%20Deutsch.pdf
+- Ratgeber bonedo: https://www.bonedo.de/artikel/strassenmusik-was-muss-man-beachten/
