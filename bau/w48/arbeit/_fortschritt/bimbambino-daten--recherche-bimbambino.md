@@ -27,3 +27,4 @@ Stand: Start (2026-11-29)
 - 04:30 teil2b.json (19 Serien) fertig+geprüft. Nächster: teil3.json (weitere_serien, programmplan, erinnerung, stil, kurioses, bilder, videos, quellen)
 - 04:45 teil3.json fertig+geprüft; listen.json (61 Tele5 / 139 Kabel1 aus WP). Nächster: quellen.json + zusammen.py -> daten/bimbambino.json
 - 04:55 FERTIG: daten/bimbambino.json geschrieben (108 KB, 27 Serien ausführlich, 61+139 Gesamtliste, 68 Quellen, alle IDs aufgelöst). Nächster: Bericht
+- 05:00 ABGESCHLOSSEN. Bericht an Hauptsitzung übergeben.

@@ -91,7 +91,7 @@ steckbrief = {
 
 zeitleiste = [
   {"datum": "1984", "ereignis": "Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.", "quellen": ["w_char"]},
-  {"datum": "1985/86", "ereignis": "Agent Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Bei NBC-Chef Brandon Tartikoff niest die Puppe dem Manager auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“.", "quellen": ["w_char", "w_brill", "metv_sneeze"]},
+  {"datum": "vor 1986", "ereignis": "Manager Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Bei NBC-Chef Brandon Tartikoff niest die Puppe dem Manager auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“.", "quellen": ["w_char", "w_brill", "metv_sneeze"]},
   {"datum": "22.09.1986", "ereignis": "Erstausstrahlung bei NBC mit der Folge „A.L.F.“.", "quellen": ["w_en", "w_ep"]},
   {"datum": "1987", "ereignis": "People's Choice Award als beliebteste neue Comedy; ALF-Fanartikel für über 250 Millionen US-Dollar werden verkauft, davon 85 Millionen mit Plüschpuppen von Coleco.", "quellen": ["w_en", "w_char"]},
   {"datum": "1987", "ereignis": "Erstes Computerspiel „ALF: The First Adventure“; im Dezember Einladung zur Weihnachtsfeier ins Weiße Haus – Ronald Reagan nennt ALF seine Lieblingsserie.", "quellen": ["w_game1", "w_char"]},

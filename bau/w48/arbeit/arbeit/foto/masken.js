@@ -4,7 +4,7 @@
 // Gerechnet wird auf dem Führungsbild (lange Seite 1024, linear); das Ergebnis wird auf die Arbeitsauflösung gebracht.
 import { KLASSE } from './typen.js';
 import { kasten, skaliereF, skaliereMaske, verfeinereKante, weichzeichnen, morph, kombiniere, umkehren, leer, pinsel, verlauf,
-  maskeAusGesicht, magischerBereich, oklab, imGesicht } from './auswahl.js';
+  maskeAusGesicht, magischerBereich, oklab, imGesicht, fuellePolygon } from './auswahl.js';
 
 const kl = (v, a = 0, b = 1) => (v < a ? a : v > b ? b : v);
 const glatt = (a, b, x) => { const t = kl((x - a) / (b - a || 1e-9)); return t * t * (3 - 2 * t); };
@@ -140,6 +140,21 @@ function teilHintergrund(c) {
   return { maske: verfeinereKante(zuU8(w, c.b, c.h), c.fuehrung, { haar: true }), info: { personen: I.anzahl } };
 }
 
+// Gesichtspunkte (Face-Mesh-Nummern): Augen, Brauen, Lippen – gehören nicht zur Haut
+const AUGE_R = [33, 7, 163, 144, 145, 153, 154, 155, 133, 173, 157, 158, 159, 160, 161, 246], AUGE_L = [263, 249, 390, 373, 374, 380, 381, 382, 362, 398, 384, 385, 386, 387, 388, 466];
+const BRAUE_R = [70, 63, 105, 66, 107, 55, 65, 52, 53, 46], BRAUE_L = [300, 293, 334, 296, 336, 285, 295, 282, 283, 276];
+const LIPPEN = [61, 146, 91, 181, 84, 17, 314, 405, 321, 375, 291, 409, 270, 269, 267, 0, 37, 39, 40, 185];
+/** Augen, Brauen, Lippen aller Gesichter mit Gesichtspunkten als Float32-Maske (etwas erweitert). */
+function gesichtsMerkmale(c) {
+  const gs = (c.gesichter || []).filter((g) => g.landmarken && g.landmarken.length >= 478 * 3); if (!gs.length) return null;
+  const f = new Float32Array(c.n);
+  for (const g of gs) for (const [idx, w] of [[AUGE_R, 1.35], [AUGE_L, 1.35], [BRAUE_R, 1.2], [BRAUE_L, 1.2], [LIPPEN, 1.08]]) {
+    const pk = idx.map((k) => [g.landmarken[k * 3] * c.b, g.landmarken[k * 3 + 1] * c.h]); let mx = 0, my = 0; for (const [x, y] of pk) { mx += x; my += y; } mx /= pk.length; my /= pk.length;
+    fuellePolygon(c.b, c.h, pk.map(([x, y]) => [mx + (x - mx) * w, my + (y - my) * w]), f);
+  }
+  return f;
+}
+
 /**
  * Haut der ganzen Person (Gesicht, Hals, Arme, Hände) – auch mit Schatten und Farbabstufungen.
  * 1) Saat: sichere Haut des Modells in der gewählten Person (ohne Modell: Wangen/Stirn der Gesichter oder der angetippte Punkt).
@@ -176,12 +191,16 @@ function teilHaut(c, p) {
   M = modell((i) => md(i) < 2.5) || M;   // Ausreißer der Saat (Augen, Lippen, Fehlklassen) weg
   const T = 2.2 + 4.2 * tol;
   // dunkle Stellen: Farbverhältnis rauscht → Grenze dort großzügiger
-  const grenze = (i) => T * (1 + 1.2 * (1 - glatt(0.1, 0.3, L[i])));
+  const grenze = (i) => T * (1 + 0.8 * (1 - glatt(0.08, 0.25, L[i])));
   const kante = 0.035 + 0.06 * tol;                 // Farb-Sprung zum Nachbarn (a/L, b/L), der das Wachsen stoppt
   const darf = new Float32Array(n);                 // Begrenzung auf die Person (etwas großzügig, Modellkante ist grob)
   if (inst) { const w = kasten(inst, b, h, Math.max(2, Math.round(0.012 * Math.min(b, h)))); for (let i = 0; i < n; i++) darf[i] = w[i]; }
   else if (mitModell) { const P = klassenWahrsch(c, PERSON), w = kasten(P, b, h, Math.max(2, Math.round(0.012 * Math.min(b, h)))); for (let i = 0; i < n; i++) darf[i] = w[i]; }
   else darf.fill(1);
+  // Haare (Modell) und Augen/Brauen/Lippen (Gesichtspunkte) gehören nicht dazu – dunkles Braun hat fast dieselben Farbverhältnisse wie Haut
+  const haar = mitModell ? klassenWahrsch(c, [KLASSE.HAAR]) : null, merk = gesichtsMerkmale(c);
+  if (haar) for (let i = 0; i < n; i++) darf[i] *= 1 - glatt(0.35, 0.6, haar[i]);
+  if (merk) for (let i = 0; i < n; i++) darf[i] *= 1 - merk[i];
   // 3) Wachsen
   const drin = new Uint8Array(n), stapel = new Int32Array(n); let sp = 0;
   const start = (i) => { if (!drin[i] && darf[i] > 0.12) { drin[i] = 1; stapel[sp++] = i; } };
@@ -210,7 +229,7 @@ function teilHaut(c, p) {
   m = morph(morph(m, r, 'dilat'), r, 'ero');
   m = morph(morph(m, 1, 'ero'), 1, 'dilat');
   m = verfeinereKante(m, c.fuehrung, { radius: 0.004, band: 0.006 });
-  if (inst || mitModell) { for (let i = 0; i < n; i++) if (darf[i] < 0.12) m.daten[i] = 0; }
+  for (let i = 0; i < n; i++) if (darf[i] < 0.12) m.daten[i] = 0; else if (darf[i] < 0.5) m.daten[i] = Math.min(m.daten[i], Math.round(darf[i] * 510));
   let anteil = 0; for (let i = 0; i < n; i++) anteil += m.daten[i]; anteil /= 255 * n;
   const I = mitModell ? personen(c) : null;
   return { maske: m, info: { anteil, personen: I?.anzahl || 0, nr, ohneModell: !mitModell,

@@ -28,7 +28,7 @@ deutschland = {
     "quellen": ["w_de"],
   },
   "hoerspiele_buecher": {
-    "text": "Bei Karussell erschienen parallel zur Ausstrahlung 43 Hörspielkassetten plus zwei „Weihnachten mit ALF“ – mit dem Fernsehton, aber ohne Lacher und mit Erzählstimme. 90 der 100 deutschen Folgen gibt es so als Hörspiel; laut Wikipedia die umfangreichste Hörspielumsetzung von Fernsehton überhaupt (ausgezeichnet mit 4× Gold und 6× Platin). 2005 folgten vier CDs mit je zwei Folgen. Dazu kamen eigene Hörspiele (Gute-Nacht-Geschichten, Remus-Verlag) und mehrere Bücher von Rainer Büttner, die Folgen nacherzählen.",
+    "text": "Bei Karussell erschienen parallel zur Ausstrahlung 43 Hörspielkassetten plus zwei „Weihnachten mit ALF“ – mit dem Fernsehton, aber ohne Lacher und mit Erzählstimme. 90 der 100 deutschen Folgen gibt es so als Hörspiel; laut Wikipedia die umfangreichste Hörspielumsetzung von Fernsehton überhaupt. Für ALF in Deutschland führt die Wikipedia zudem 4× Gold und 6× Platin auf. 2005 folgten vier CDs mit je zwei Folgen. Dazu kamen eigene Hörspiele (Gute-Nacht-Geschichten, Remus-Verlag) und mehrere Bücher von Rainer Büttner, die Folgen nacherzählen.",
     "quellen": ["w_de"],
   },
   "film_in_deutschland": {
@@ -104,12 +104,12 @@ spiele_merch = {
 }
 
 fan_theorien_easter_eggs = [
-  {"titel": "Reddit-Theorie: Melmac und die ThunderCats", "art": "Fan-Theorie", "text": "Ein Reddit-Nutzer spann: Überlebende Melmacianer könnten zum Planeten Thundera geflogen sein – und weil sie Katzen essen, hätten sie die ThunderCats als Futter gesehen. Selbst CBR merkt an, dass ALFs Technik dafür kaum reicht. Reine Spielerei.", "quellen": ["cbr_thunder", "listverse"]},
+  {"titel": "Reddit-Theorie: Melmac und die ThunderCats", "art": "Fan-Theorie", "text": "Ein Reddit-Nutzer spann: Überlebende Melmacianer könnten zum Planeten Thundera geflogen sein – und weil sie Katzen essen, hätten sie die ThunderCats als Futter gesehen. Selbst CBR merkt an, dass ALFs Technik dafür kaum reicht. Reine Spielerei (der Reddit-Originalbeitrag konnte nicht direkt geöffnet werden; Quelle ist der Bericht darüber).", "quellen": ["cbr_thunder", "listverse"]},
   {"titel": "Melmac heißt wie Plastikgeschirr", "art": "Easter Egg", "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er). In der Serie witzelt ALF, sein Planet sei auch daraus gemacht. Eine offizielle Bestätigung der Macher für die Namensherkunft fand sich nicht.", "quellen": ["w_melmac", "looper"]},
   {"titel": "Team-Namen auf Melmac", "art": "Easter Egg", "text": "Die Melmac-Währung „Wernicks“ ist nach Herstellungsleiter Sandy Wernick benannt, die blutsaugenden „Jaffees“ nach Produzent James M. Jaffee und der Feiertag „Fappiano“ nach Puppenspieler Bob Fappiano.", "quellen": ["w_de"]},
   {"titel": "Songtitel als Folgentitel", "art": "Easter Egg", "text": "Jeder Originaltitel ist ein bekannter Song – passend zum Inhalt der Folge.", "quellen": ["w_de", "mf_facts"]},
   {"titel": "Warum explodierte Melmac?", "art": "Widerspruch", "text": "Laut englischer Wikipedia und Mental Floss durch einen Atomkrieg; die deutsche Wikipedia nennt als Grund, dass alle Bewohner gleichzeitig ihren Föhn einschalteten. ALF überlebte, weil er gerade mit der Orbit Guard unterwegs war.", "quellen": ["w_en", "w_de", "mf_facts"]},
-  {"titel": "Wie alt ist ALF?", "art": "Widerspruch", "text": "Im Piloten nennt Fusco/ALF 285 Jahre, in „Help Me, Rhonda“ 227 – spätere Folgen bleiben bei der jüngeren Zahl. Laut deutscher Wikipedia ist sein Geburtstag der 28. Oktober 1756.", "quellen": ["w_en", "w_de", "looper"]},
+  {"titel": "Wie alt ist ALF?", "art": "Widerspruch", "text": "Im Piloten ist ALF 285 Jahre alt, in „Help Me, Rhonda“ nennt er 227 – spätere Folgen bleiben bei der jüngeren Zahl. Laut deutscher Wikipedia ist sein Geburtstag der 28. Oktober 1756.", "quellen": ["w_en", "w_de", "looper"]},
   {"titel": "Rodney oder Neal?", "art": "Widerspruch", "text": "In Staffel 1 heißt Willies Bruder noch Rodney, ab Staffel 4 Neal. Kate ist mal Einzelkind, mal hat sie eine Schwester. Die Bewohner Melmacs heißen mal Melmacer, mal Melmacianer.", "quellen": ["w_de", "w_en"]},
   {"titel": "Kulissenrand im Vorspann", "art": "Hingucker", "text": "In den Vorspännen der ersten beiden Staffeln sieht man bei der Nahaufnahme von Benji Gregory links kurz das Ende der Studiokulisse.", "quellen": ["w_de"]},
   {"titel": "Das echte Tanner-Haus", "art": "Hintergrund", "text": "Außen sieht man nur in Zwischenbildern ein L-förmiges Tudor-Haus von 1926 in Brentwood (708 Moreno Avenue) – 2012 abgerissen. In der Serie lautet die Adresse 167 Hamdale, die Telefonnummer 555-7787.", "quellen": ["w_de"]},
@@ -127,7 +127,7 @@ kurioses = [
   {"text": "Tommi Piper veröffentlichte 1990 als ALF die Single „Alf wird unser Bundeskanzler“.", "quellen": ["w_piper"]},
   {"text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ als Hochzeitsgast auf – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.", "quellen": ["w_de", "w_char"]},
   {"text": "2020 behauptete ALF bei einem Summer-Game-Fest-Livestream, er habe die virtuelle Sängerin Hatsune Miku erfunden.", "quellen": ["w_char"]},
-  {"text": "In ALFs Heimatstadt-Verbindung: 2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsort – für eine ALF-Statue ein.", "quellen": ["w_char"]},
+  {"text": "2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsstadt – für eine ALF-Statue ein.", "quellen": ["w_char"]},
   {"text": "Michu Meszaros, ALF im Kostüm, trat einst mit Pudeln auf, die auf den Hinterbeinen größer waren als er.", "quellen": ["w_michu"]},
   {"text": "Eine Ähnlichkeit fiel in Deutschland auf: In der RTL-Sitcom „Nicht von dieser Welt“ spielte Jochen Busse einen Außerirdischen namens Yok bei einer Familie.", "quellen": ["w_de"]},
 ]

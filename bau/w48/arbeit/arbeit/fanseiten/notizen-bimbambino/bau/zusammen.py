@@ -5,7 +5,7 @@ ZIEL = "/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc
 lade = lambda n: json.load(open(os.path.join(B, n), encoding="utf-8"))
 t1, t3, q, li = lade("teil1.json"), lade("teil3.json"), lade("quellen.json"), lade("listen.json")
 serien = lade("teil2a.json") + lade("teil2b.json")
-detail = {s["titel_de"].split(" (")[0].lower() for s in serien}
+detail = {s["titel_de"].split(" (")[0].lower() for s in serien} | {"he-man", "die abenteuer der familie metzger", "space baby"}
 def kurz(liste, sender):
     out = []
     for x in liste:
