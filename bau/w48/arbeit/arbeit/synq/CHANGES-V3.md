@@ -5,6 +5,7 @@
 - **Fähnchen sind von selbst richtig gesetzt:** Ohne eigenes Fähnchen steht das Ende am Taktstrich nach dem letzten Ton (nach dem Nachlauf, nie vor dem Loop-Ende). Der Vorlauf beginnt am Taktstrich vor dem Auftakt, also ganze Takte vor der 1. Ist vor der 1 weniger als ein Takt aufgenommen, beginnt er auf der Zählzeit davor. Pausen zwischen und nach den Worten bleiben drin.
 - **Wiedergabe bleibt im Bereich, auch ohne gesetzte Fähnchen:** Das große ▶ (Matrix, Loop, Song, Mixdown) spielt jede Runde nur bis zum Ende-Fähnchen. Vorher lief ein Gesang-Clip mit Vorlauf ohne eigenes Ende-Fähnchen noch bis zu 1 Takt und 0,5 s hinter dem Nachlauf weiter, mit leisem Raumklang. Erst ein gesetztes Fähnchen hat das beendet.
 - **▶ im Gesang-Editor taktgenau:** Jede Runde ist genau so lang wie der Bereich vom Vorlauf- bis zum Ende-Fähnchen, also ganze Takte. Liegt das Ende hinter dem Ende der Aufnahme, ist dort Stille. Vorher wurde die Runde am Ende der Aufnahme abgeschnitten, und die nächste begann zu früh.
+- **1-Takt-Loop mit Auftakt:** Wäre der Vorlauf auf ganzen Takten so lang wie der ganze Clip, beginnt er auf der Zählzeit davor. So spielt das große ▶ den Auftakt in jeder Runde mit, wie in 4.99.0.
 - **Menü des Ende-Fähnchens:** „ganze Länge“ heißt jetzt **„automatisch“** und setzt das Ende wieder auf den Taktstrich nach dem letzten Ton.
 - **Alte Projekte:** Projekte ohne Fähnchen bekommen beim Öffnen automatisch Fähnchen nach dieser Regel. Gespeichert wird dabei nichts, und die Aufnahme bleibt, wie sie ist. Selbst gesetzte Fähnchen und ein selbst gezogener Vorlauf bleiben, wo sie waren. Clips ohne Vorlauf, Synth- und Drum-Spuren und die Clip-WAV klingen wie vorher.
 
@@ -20,6 +21,7 @@
 - neu `VTQ`: `vtqEndB` (automatisches Ende = `max(Loop-Ende, ceilTakt(Loop-Ende + Nachlauf))`, ohne Nachlauf = Loop-Ende), `vtqPreQ` (Vorlauf auf ganze Takte, sonst Zählzeit, nur ohne `v3e`), `vtqStep` (Takt; gehalten ≥ 450 ms oder Schlag ≥ 100 px: Zählzeit; Schlag ≥ 240 px: `ROLLP.grid`), Takt-Texte.
 - `vtrGeo`: `eA` (automatisch) und `hiE = max(eA, ceilTakt(wE))`, Standard `eB = eA`. `vtrSnap`: Raster `vtqStep`, Magnete nur Loop-Ende und `rl`, Grenze `hiE`. `vtrCommit`/`vtrToLoop`: „gleich eA“ wird als automatisch gespeichert (kein `vt.e`).
 - `vrnSpec`: Ende ohne Fähnchen `a.in + vtqEndB·spb` statt `a.out + postCap + 0,5`. `vl3Pos`, `vrnPre`, `vl2PreOf`: Vorlauf über `vtqPreQ` (Ton = Bild). Vorlauf-Ziehen: Raster `vtqStep`.
+- `vtqPreQ`: der Takt-Vorlauf bleibt kürzer als der Clip (höchstens Clip-Länge − 1/4 Schlag, Bedingung von `vrnSpec`), sonst Zählzeit (Prüfung: 1-Takt-Clip hatte sonst keinen gefalteten Vorlauf mehr).
 - `vx1rRound`: Runde immer `(E − S)·spb` lang, die Quelle nur über den vorhandenen Teil, davor/dahinter Stille. Läuft alles in der Aufnahme, ist der Aufruf bitgleich zu vorher. `vx1rRoundKill`: stille Runde ohne Quelle.
 - `vtrW`, die Speicherform (`a.vt`, `c.vl3s`, `a.v3e`) und Clip-WAV/Export (`vl2x`) sind unverändert. Automatisch heißt: nichts wird geschrieben.
 
@@ -37,6 +39,8 @@ Testaufbau: 120 BPM, 1 Takt = 4 Schläge = 2 s, Clip 2 Takte (Aufnahme 2–6 s),
 | Klang ohne Fähnchen-Bezug (N5: Clip ohne Vorlauf, „aus“ mit und ohne Nachlauf) | Alle Quellen (Zeit, Stelle, Stopp) bitgleich zu 4.99.0 |
 | Haupt-Transport `test494` (angepasst) | Je 25/25 bei 428×926 Touch, 926×428 Touch und 926×428 Maus. Runden ab −4, 4, 12 (Aufnahme 0,0 s), Abstand 8. Magnet „↻ nächste Runde“ = Taktstrich 2 (4,0 s), lückenlos. „▸ einmal“ und selbst gezogener Vorlauf wie bisher |
 | `test4991` | Je 18/18 bei 428×926 Touch, 926×428 Touch und 926×428 Maus |
+| `adv3` (neu, Prüfung) | Je 15/15 bei 428×926 Touch, 926×428 Touch, 926×428 Maus und 760×1000 Touch: Undo genau 1 Schritt pro Zug (Ende, Anfang, Vorlauf), hin und zurück auf dieselbe Stelle 0 Schritte, lange halten ohne Ziehen öffnet das Menü (0 Schritte), „automatisch“ 1 Schritt, Anfang rastet am Taktstrich 4, 3/4-Takt rastet an Taktstrichen alle 3 Schläge |
+| 1-Takt-Clip mit Auftakt (`probeL`) | Vor der Korrektur: gefalteter Vorlauf fiel weg (Vorlauf 1 Takt = ganzer Clip). Jetzt Vorlauf 1 Schlag, Runde wie 4.99.0 |
 | `adv1` (angepasst) | 13/13: Tempo 120 → 90 (Vorlauf auf die Zählzeit, weil 1 Takt länger ist als die 2 s Aufnahme vor der 1; Runde 2 ab 7, Ende 15,95 wie bisher), Clip-Wechsel während und vor dem Vorlauf, Clip-Länge 2 → 4 Takte, Song ab Takt 2, Song-Loop |
 | `adv2` (angepasst) | 9/9: Song-Loop mit und ohne Spur über das Loop-Ende, ohne Loop (Ende 18,6), Start mitten im Bereich, Start hinter dem Loop |
 | Rauchtest 428×926, 926×428, 760×1000 (`rauch4991`) | Griffe 48 × 48 im Bild, ▶ oben und ▶ im Editor per Touch, keine Konsolenfehler |

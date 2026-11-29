@@ -161,9 +161,9 @@ export function richteSerieAus(T, I, maske = null) {
   }
   let p = best.p, rho = 0, ok = true;
   for (let l = L; l >= 0; l--) {
-    if (l < L) p = [p[0], p[1], p[2] * 2 + 0.5 * (p[0] + p[1] - 1), p[3], p[4], p[5] * 2 + 0.5 * (p[3] + p[4] - 1)];
+    if (l < L) p = [p[0], p[1], p[2] * 2 - 0.5 * (p[0] + p[1] - 1), p[3], p[4], p[5] * 2 - 0.5 * (p[3] + p[4] - 1)];   // grob → fein: x_f = 2 x_c + 0,5
     const Tl = glaette(pyrT[l], l === 0 ? 1 : 0), Il = glaette(pyrI[l], l === 0 ? 1 : 0);
-    const r = eccStufe(Tl, Il, pyrM[l]?.d || null, p, l === 0 ? 12 : 20); if (r.ok) p = r.p; rho = r.rho; ok = r.ok || l > 0 ? ok && (r.ok || l > 0) : false;
+    const r = eccStufe(Tl, Il, pyrM[l]?.d || null, p, l === 0 ? 12 : 20); if (r.ok) p = r.p; rho = r.rho; if (l === 0) ok = r.ok;
   }
   return { p, rho, ok };
 }
@@ -355,7 +355,7 @@ export function tausch(d) {
   const f = formRadien(d.form, N), rMittel = f.r0.reduce((s, v) => s + v, 0) / N;
   // B4 Feinsuche: Ring um den Kern
   const LZ = lum8(Z); let S = d.spender;
-  const fs = d.suche === 0 ? { dx: 0, dy: 0, r: 0, r0: 0 } : feinsuche(LZ, lum8(S), b, h, f, d.suche ?? Math.max(2, 0.06 * rMittel));
+  const fs = d.suche === 0 ? { dx: 0, dy: 0, r: 0, r0: 0 } : feinsuche(LZ, lum8(S), b, h, f, d.suche ?? Math.max(4, 0.1 * rMittel));
   S = verschiebeRGBA(S, fs.dx, fs.dy);
   const LS = lum8(S);
   // grober Licht-Unterschied (für die Naht-Kosten): Mittel im Ring

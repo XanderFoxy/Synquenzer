@@ -13,9 +13,12 @@ def hole(titel):
     return titel, t
 def entl(s):
     s = re.sub(r'<ref[^>]*/>|<ref.*?</ref>', '', s, flags=re.S)
+    s = re.sub(r'\[\[(?:Datei|File|Bild):[^\]]*\]\]', '', s)
     s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s); s = re.sub(r'<[^>]+>', ' ', s)
     return re.sub(r"'''?", '', s).strip()
+FNZ = {}
 def eintraege(t):
+    FNZ.clear(); FNZ.update({m.group(1): entl(m.group(2)) for m in re.finditer(r'\{\{FNZ\|(\w+)\|([^\n]*)\}\}', t)})
     out = []
     # Charttabellen nach Art trennen (nur Singles)
     stuecke = re.split(r'\{\{Charttabelle', t)
@@ -27,7 +30,8 @@ def eintraege(t):
 def infobox(t):
     # {{Infobox Chartplatzierungen ... | Singles = ... |Titel  |{{Charts|DE|Platz|Jahr=..|TT.MM.JJJJ|Wochen}}
     out = []
-    m = re.search(r'\|\s*Singles\s*=(.*?)(?:\|\s*Quellen Singles|\n\}\})', t, flags=re.S)
+    t = re.sub(r'<ref[^>]*/>|<ref.*?</ref>', '', t, flags=re.S)
+    m = re.search(r'\|\s*Singles\s*=(.*?)(?:\n\|\s*(?:Alben|Quellen[^=]*|EPs|Videoalben|Boxsets|Kompilationen|Livealben|Soundtracks)\s*=|\n\}\})', t, flags=re.S)
     if not m: return out
     titel = None
     for z in m.group(1).split('\n'):
@@ -44,14 +48,17 @@ def _eintraege(t):
     out = []
     for blk in re.findall(r'\{\{Charteintrag(.*?)\n\}\}', t, flags=re.S):
         f = {}
-        for m in re.finditer(r'\|\s*([A-Za-z_]+\d*)\s*=\s*([^|\n]*(?:\[\[[^\]]*\]\][^|\n]*)*)', blk):
+        for m in re.finditer(r'\|\s*([A-Za-z_]+\d*)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^}]*\}\}|[^|\n])*)', blk):
             f[m.group(1)] = m.group(2).strip()
         for n in [''] + [str(i) for i in range(2, 9)]:
             if 'Titel' + n not in f: continue
             jahr = f.get('Jahr' + n) or f.get('Jahr', '')
             jde = f.get('Jahr_DE' + n) or jahr
             pos = f.get('POS_DE' + n)
-            out.append((jde, entl(f['Titel' + n]), pos, jahr, entl(f.get('Anmerkung' + n, ''))[:90]))
+            fn = re.search(r'\{\{FN\|(\w+)\}\}', pos or '')
+            anm = entl(f.get('Anmerkung' + n, ''))
+            if fn and FNZ.get(fn.group(1)): anm = anm + ' FN: ' + FNZ[fn.group(1)]
+            out.append((jde, entl(f['Titel' + n]), pos, jahr, anm[:400]))
     return out
 if __name__ == '__main__':
     st = json.load(open(os.path.join(P, 'steckbrief-stichproben.json')))

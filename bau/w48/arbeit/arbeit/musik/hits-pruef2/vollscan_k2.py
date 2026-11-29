@@ -57,14 +57,20 @@ for f, k in (('kuenstler-bis-1979.json', 'kuenstler'), ('kuenstler-1980-1999.jso
             if not pos or not re.match(r'\d', pos.strip()): continue
             r = rolle_fein(a['name'], titel, anm, r)
             if r == 'autor': continue
-            neu = bool(re.search(r'Neuauflage|Wiederveröffentlich|erneut|Re-Release|Remix \d{4}', anm or ''))
+            anm = anm or ''
+            neu = bool(re.search(r'Neuauflage|Wiederveröffentlich|Re-Release', anm)) and not re.search(r'(Neuauflage|Wiederveröffentlich\w*)[^.;]{0,20}\b(in|im) (UK|US|Großbritannien)', anm)
+            fnj = re.search(r'FN:.*?\b(erst|zuerst|erstmals)\b.*?\b(19\d\d|20\d\d)\b', anm)
+            if fnj and jahr != 'Einstieg': jde = fnj.group(2)
             if jahr == 'Einstieg': dd = jde; j = int(jde[:4])
             else:
                 try: j = int(jde[:4])
                 except ValueError: continue
                 dd, _ = V.datum(anm, j)
                 if not dd or int(dd[:4]) != j: dd = '%d-00-00' % j
-            w.append({'d': dd, 'j': j, 't': entl(re.sub(r'\s+(A|P|A, P)\s*$', '', titel)).replace('[[', '').split('#')[0].split('|')[-1].strip(), 'p': pos.strip().split()[0].split('{')[0], 'r': r, 'neu': neu, 'anm': (anm or '')[:100]})
+            pz = int(re.match(r'\d+', pos.strip()).group(0))
+            if (j < 1980 and pz > 50) or (j < 1989 and pz > 75): continue  # so lange Listen gab es damals nicht -> späterer Einstieg
+            if 'Begleitgesang' in anm: continue
+            w.append({'d': dd, 'j': j, 't': entl(re.sub(r'\s+(A|P|A, P)\s*$', '', titel)).replace('[[', '').split('#')[0].split('|')[-1].strip(), 'p': pos.strip().split()[0].split('{')[0], 'r': r, 'neu': neu, 'anm': anm[:300]})
         if not w: continue
         w.sort(key=lambda x: x['d'])
         eh = a.get('erster_hit_de') or {}
