@@ -54,3 +54,9 @@
 - Bilder frei: Gundis Zambo Diva 2008 (CC BY 3.0, Klaus Mueller); Wolfgang Binder 6142 (CC BY-SA 3.0, Harald Bischoff); Alexa Hennig von Lange Buchmesse 2026 (CC BY-SA 3.0, Elena Ternovaja); Tele 5 Logo 1992 (PD Schöpfungshöhe, aber Marke) -> roh/bilder_personen.json
 - David der Kabauter: 52 Folgen (2 Serien a 26), Musik Javier Losada, Synchro H.W. Film München, Regie/Buch Hendrik Wiethase, Sprecher Fred Maire (David), Anita Höfer (Lisa); DE 1989 RTLplus
 - Bobobobs moviepilot nennt 16.05.1988 Erstausstrahlung (widerspricht Wikidata Okt 1988) -> unsicher; JustWatch: nur kostenpflichtig
+## Moderation (de-WP Personenartikel)
+- Jürgen Blaschke: 1988–1989 BBB auf Tele 5 zusammen mit Wolfgang Binder
+- Gundis Zámbó: 1989 Festanstellung Tele 5; Filmografie "1990–1993: Bim Bam Bino" (IMDb 1988–1993, Fan 16.01.1988–31.12.1992) -> Jahre widersprüchlich
+- Sonja Zietlow: erste Sendungen u.a. BBB im Kabelkanal
+- Alexa Hennig von Lange: ab 1995 Moderation BBB bei Kabel 1 in München
+- Kabel Eins: Kabelkanal Start Feb 1992; Dez 1994 -> Kabel 1

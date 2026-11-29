@@ -35,3 +35,9 @@ Arbeitsordner: arbeit/koran/ (Stand 1.1). Daten/Plan: religion/v2/arabisch/ (PLA
 - app.js: Sure (arabVorbereiten, arabHTML Mushaf ۝, randHTML), Einstellungen (uth/mk/arUI), sprungBlatt, Suche (deute, kein 1,4-MB-Index bei arab. Eingabe),
   Fähnchen arabisch, Über (ar-box + Abschnitt „Arabischer Text und Orientierung“ + Lizenzen Uthmani/Metadaten/Amiri OFL), Klick: sprache/sprungblatt/sprung-tipp/reiter/vers-Kurzlink
 ## Nächster Schritt: bau.py laufen lassen, node werkzeug/test.cjs, dann werkzeug/test-arabisch.cjs schreiben + Fotos ansehen
+
+## Erster Testlauf (werkzeug/test-arabisch.cjs neu, Fotos arbeit/koran-ar-bausteine/fotos/)
+- test.cjs (Standard deutsch): Alles ok. test-arabisch.cjs: alles ok außer Testtext عَمَّ (Unicode-Reihenfolge) + Tippflächen .vn 36/.fa 40 px
+- Korrigiert: .vn/.fa 44 px (Ränder ausgeglichen, Bild gleich), SVG im Ikon-Knopf ltr (war in RTL abgeschnitten),
+  Ortszeile kürzer („آية ٢٥٥ · جزء ٣ · حزب ٥ · ص ٤٢“ / „V. 10 · Juzʾ 15 · Ḥizb 30 · S. 294“), Pille im Arabisch-Modus „DE“
+## Nächster Schritt: bau.py + beide Tests erneut, Fotos ansehen, dann Bericht

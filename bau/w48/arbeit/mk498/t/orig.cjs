@@ -101,8 +101,8 @@ await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:5}));await need('shift');await ta
 await need('k2');const d0=await pv('t.0.drv.amt');await drag('k2',-60);ok(await pv('t.0.drv.amt')>d0,'DRIVE '+d0+' → '+await pv('t.0.drv.amt'));await undo();
 await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:7}));await need('shift');await tap('shift');X=await I();ok(X.orig.keys[0]==='e3a'&&/HK 3/.test((X.orig.mx[0]||X.orig.mx[2])[0]),'F-HK Ebene 2 = HK 3 ("'+(X.orig.mx[0]||X.orig.mx[2])[0]+'")');
 await need('k1');const h30=await pv('t.0.e3.a');await drag('k1',-60);ok(await pv('t.0.e3.a')>h30,'HK 3 ATTACK '+h30+' → '+await pv('t.0.e3.a'));await undo();
-await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:1}));await need('shift');await tap('shift');X=await I();ok(X.orig.keys[3]==='vmx','STIMME Ebene 2 Regler 4 = STIMMEN-ZAHL');
-await need('k4');await drag('k4',-80);ok(await pv('vmax')===8,'STIMMEN-ZAHL → '+await pv('vmax'));await undo();ok(await pv('vmax')===4,'↶ STIMMEN-ZAHL 4');
+await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:1}));await need('shift');await tap('shift');X=await I();ok(X.orig.keys[3]==='oVmx','STIMME Ebene 2 Regler 4 = STIMMEN-ZAHL');
+await need('k4');await drag('k4',-30);ok(await pv('vmax')===8,'STIMMEN-ZAHL → '+await pv('vmax'));await undo();ok(await pv('vmax')===4,'↶ STIMMEN-ZAHL 4');
 await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:3}));await need('k1');u0=await nU();await tap('k1');await sleep(300);
 await popPick('.pop .plist button[data-v="8"]');ok(await pv('t.0.o1.w')===8&&await nU()===u0+1,'OSZ 1 Tipp auf WELLE: Liste → Formant (t.0.o1.w = 8, 1 Undo)');await undo();
 // SHIFT + OKT ▲ = letzter Wert +1

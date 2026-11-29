@@ -2,10 +2,11 @@
 // 4.98.0: Ansicht ORIGINAL (Reiter neben GERAET/SPIEL): Bedienfeld nach der Referenz-Skizze B.3 – EDIT-WAHL 1/2 als Drehschalter mit Matrix,
 // 5 Regler mit SPIEL-Belegung, SHIFT mit Ebene 2/3, BANK (8 Genres), SEITE A/B, Nummerntasten 1-8 mit LEDs, 3-stellige Anzeige, Holzwangen.
 // Alle Werte gehen ueber dieselben Wege wie die Platte (KN, get, setv, mkSetP, soundEdit/commitSound); die Platte bleibt unveraendert und Standard.
+L_.vmx2=[['4 Stimmen','8 Stimmen'],['4','8']];
 const OG={sel:0,pos:[0,6,5],shift:0,half:'B',bank:1,side:0,sync:false,solo:0,lastD:null,disp:null,dispT:0,pkey:'',ui:null,sec:'',hint:{},tl:false,lastTap:null};
 const OGB=['TRANCE','TECHNO/HOUSE','ELECTRONICA','D&B/BREAKS','HIPHOP/VINTAGE','RETRO','EFFEKTE/HITS','VOCODER'];
 const OS1=[
-{n:'STIMME',e:[['oSv','oLay','asg','trig','udet'],['prio','tv','split','vmx',null]],v:[['oSv',null,'asg','trig','udet'],['prio',null,null,'vmx',null]]},
+{n:'STIMME',e:[['oSv','oLay','asg','trig','udet'],['prio','tv','split','oVmx',null]],v:[['oSv',null,'asg','trig','udet'],['prio',null,null,'oVmx',null]]},
 {n:'TONH.',e:[['trans','tune','porta','bend','vib'],['mw',null,null,null,null]]},
 {n:'OSZ 1',e:[['o1w','c1','c2*',null,null]]},
 {n:'OSZ 2',vn:'EING. 1',e:[['o2w','o2m','semi','o2t',null]],v:[['vgs','vth','vhpl','vhpg',null],['q2',null,null,null,null]]},
@@ -43,6 +44,7 @@ oAtk:{l:'ATTACK',multi:['t.0.e1.a','t.0.e2.a'],f:v=>fTime('a',v)},
 oRel:{l:'RELEASE',multi:['t.0.e1.r','t.0.e2.r'],f:v=>fTime('r',v)},
 oLen:K('LÄNGE','arp.last',{stp:1,f:v=>{const n=clamp(Math.round(v),1,8);return[String(n),n+(n===1?' Schritt':' Schritte')+' · Schritt-Tasten 1–8 (EDIT-WAHL 2 auf ARP A/B)'];}}),
 oSq:{l:'SEQUENZ',L:'sqsel',og:()=>P.sq,os:v=>{P.sq=clamp(Math.round(v),0,2);},view:1},
+oVmx:{l:'STIMMEN-ZAHL',L:'vmx2',og:()=>(mk().vmax===8?1:0),os:v=>setv(KN.vmx,Math.round(v)?8:4),snd:1,f:v=>KN.vmx.f(Math.round(v)?8:4)},
 };
 for(let c=0;c<8;c++){OK_['kl'+c]={l:'KANAL '+(c+1),multi:['voc.chl.'+2*c,'voc.chl.'+(2*c+1)],f:v=>[z3(v),'Bänder '+(2*c+1)+'+'+(2*c+2)+' · '+(v<=0?'aus':dbT(20*Math.log10(W().vocChl(v))))]};
 OK_['kp'+c]={l:'KANAL '+(c+1),multi:['voc.chp.'+2*c,'voc.chp.'+(2*c+1)],f:v=>[z3(v),'Bänder '+(2*c+1)+'+'+(2*c+2)+' · '+(Math.round(v)===0?'Mitte':(v<0?'L':'R')+Math.abs(Math.round(v)))]};}
@@ -313,7 +315,7 @@ const end=(ev,cancel)=>{if(!g||ev.pointerId!==g.id)return;const G=g;g=null;node.
 if(cancel||G.drag)return;if(id==='bank')oBankPop(node);else oWahlPop(node,+id.slice(1));};
 node.addEventListener('pointerup',ev=>end(ev,false));node.addEventListener('pointercancel',ev=>end(ev,true));
 }
-function oBankSet(b){OG.bank=clamp(b,1,8);oDispTxt('AB'[OG.side]+'.'+OG.bank+'-',1200);lcdShow('BANK '+OG.bank,OGB[OG.bank-1]+' · Seite '+'AB'[OG.side]+' · Nummerntaste 1–8 lädt');renderSoon();}
+function oBankSet(b){if(oStepMode())OG.sel=0;OG.bank=clamp(b,1,8);oDispTxt('AB'[OG.side]+'.'+OG.bank+'-',1200);lcdShow('BANK '+OG.bank,OGB[OG.bank-1]+' · Seite '+'AB'[OG.side]+' · Nummerntaste 1–8 lädt');renderSoon();}
 function oWahlSet(w,p){
 OG.pos[w]=clamp(p,1,11);OG.sel=w;OG.shift=0;
 const sc=oSec(w,p);oDispTxt(String(p).padStart(2,' ')+'.',900);
@@ -365,7 +367,7 @@ if(oSnd(d))soundEdit(i,MK_LABEL+' '+d.l,f);else f();haptic('tick');oLcd(d);oDisp
 const tr=S.tracks[i],o=clamp((tr.kbOct||4)+dir,1,7);if(o!==(tr.kbOct||4)){tr.kbOct=o;markDirty();UI.kbRelayout=true;UI.dirty.kb=true;}
 haptic('tick');lcdShow('OKTAVE',(o-4>0?'+':'')+(o-4)+' · Tastatur ab C'+(o-1));oDispTxt((o-4>0?'':'')+(o-4),900);break;}
 case'side':{if(sh){OG.shift=0;const w=OG.sel===1?2:1;OG.sel=w;lcdShow('EDIT-WAHL '+w,oSecName(oSec(w,OG.pos[w]),1)+' · '+oKeys().map(k=>{const d=oD(k);return d?lcdNm(d):'–';}).join(' · '));haptic('tick');break;}
-OG.side^=1;haptic('tick');oDispTxt('AB'[OG.side]+'.'+OG.bank+'-',1200);lcdShow('SEITE '+'AB'[OG.side],OGB[OG.bank-1]+' · Nummerntaste 1–8 lädt '+'AB'[OG.side]+'.'+OG.bank+'1 … '+'AB'[OG.side]+'.'+OG.bank+'8');break;}
+if(oStepMode())OG.sel=0;OG.side^=1;haptic('tick');oDispTxt('AB'[OG.side]+'.'+OG.bank+'-',1200);lcdShow('SEITE '+'AB'[OG.side],OGB[OG.bank-1]+' · Nummerntaste 1–8 lädt '+'AB'[OG.side]+'.'+OG.bank+'1 … '+'AB'[OG.side]+'.'+OG.bank+'8');break;}
 case'write':{OG.shift=0;const a=OG.ui&&OG.ui.n.write;if(window.MKF&&MKF.savePop)MKF.savePop(a,i);else openSavePop(a,i);break;}
 case'arp':{if(sh){OG.shift=0;lcdShow('SHIFT + ARP','am Original eine Vorführung – gibt es hier nicht');break;}cycle(KN.arpOn);if(mk().arp.on)oHint('arp','ARPEGGIATOR','Akkord halten – die Töne kommen nacheinander im Song-Tempo · EDIT-WAHL 2 auf ARP A/B');break;}
 case'tim':oTimbre(sh);break;

@@ -489,7 +489,10 @@ const VERLAUF = (DATEN.verlauf && DATEN.verlauf.apps) || {};
 const WZ = (DATEN.apps && DATEN.apps.werkzeuge) || [];
 const LISTE = APPS.map(a => {
   const t = TEXTE.find(x => x.id === a.id) || {}, w = WZ.find(x => x.id === a.id) || {};
-  return { ...w, ...t, ...a, ver: a.ver || t.version || '' };
+  const r = { ...w, ...t, ...a, ver: a.ver || t.version || '' };
+  // Kurzlink (Cloudflare) statt GitHub-Pfad – zum Öffnen und Weitergeben (Xander 29.11.)
+  if (a.adr) r.link = 'https://' + a.adr.replace(/^https?:\/\//, '');
+  return r;
 }).concat(TEXTE.filter(t => !APPS.some(a => a.id === t.id)).map(t => ({ ikon: 'idee', farbe: 250, ...t, ver: t.version || '' })))
   .concat(WZ.filter(w => !APPS.some(a => a.id === w.id) && !TEXTE.some(t => t.id === w.id))
     .map(w => ({ ikon: 'sprech', gruppe: 'werkzeuge', farbe: WERKZEUG_FARBE[w.id] ?? 25, ...w })));

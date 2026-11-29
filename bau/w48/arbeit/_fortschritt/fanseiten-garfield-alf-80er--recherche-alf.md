@@ -1,7 +1,8 @@
 # Fortschritt: Recherche ALF (alf.json)
 Start: 2026-11-29
-- [x] Wikipedia-Rohtexte geholt (de/en) -> notizen-alf/*.txt (de_alf, en_alf, en_fusco, en_patchett, en_wright, en_schedeen, en_elson, en_gregory, en_project, en_animated, en_tales, en_talk, de_piper, de_film, en_sheridan, en_lamotta, en_blake_actor, en_michu, en_meara, en_daily, en_bullock, en_dooley)
-- Abrufskript: notizen-alf/hol.sh (Wikipedia-API mit Wiederholung; Rate-Limit beachten, sleep 2)
-- [ ] Websuche: Schedeen-Tod Juni 2026 bestätigen (Presse), Shout!/Maximum Effort Zukunft, Streaming DE (JustWatch), Reddit-Theorien, Commons-Bilder
-- [ ] alf.json schreiben + prüfen
-Nächster Schritt: Websuchen
+- [x] Wikipedia-Rohtexte (de/en) -> arbeit/fanseiten/notizen-alf/*.txt (u. a. de_alf, en_alf, en_char, en_game, en_game1, Personen)
+- [x] Websuchen -> notizen-alf/websuche-notizen.md (Schedeen-Tod 14.06.2026 bestätigt, Zukunft: nichts Neues 2025/26, Streaming DE unsicher: RTL+/Kauf)
+- [x] Bilder-Metadaten -> notizen-alf/bilder_roh.json (frei: Tommi Piper CC BY-SA 3.0, Anne Schedeen 2019 CC BY-SA 2.0, Bill Daily 2011 CC BY-SA 2.0, Paul Dooley CC BY-SA 2.0, Anne Meara 1975 PD, Josh Blake 1986 PD, Martin Sheen, Ed McMahon)
+- Netz: NUR de/en.wikipedia.org per curl; commons/wikidata/andere Sprachen/justwatch/reddit/tvline blockiert. Wikipedia-API rate-limit -> sleep 3-60
+- [ ] alf.json schreiben + prüfen (python json.load)
+Nächster Schritt: alf.json schreiben (daten/alf.json)

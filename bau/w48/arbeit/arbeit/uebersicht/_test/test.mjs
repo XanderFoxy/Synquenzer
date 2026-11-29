@@ -49,6 +49,8 @@ async function neueSeite(vp, schema = 'light', mobil = true) {
   const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 2, isMobile: mobil, hasTouch: mobil, colorScheme: schema, locale: 'de-DE' });
   await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: `http://127.0.0.1:${PORT}` });
   const page = await ctx.newPage();
+  // Kurzlinks (*.pages.dev) sind aus der Sandbox nicht erreichbar: Antwort vortäuschen, Adresse prüfen
+  await ctx.route(/https:\/\/[a-z0-9-]+\.pages\.dev\/.*/, r => r.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>kurz</title>ok' }));
   const konsole = [];
   page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') konsole.push(m.type() + ': ' + m.text()); });
   page.on('pageerror', e => konsole.push('pageerror: ' + e.message));
@@ -192,14 +194,14 @@ console.log('\nBedienung 428 hochkant (Touch)');
   ok(await page.locator('dialog details#finden[open]').count() === 1, 'Weg-Treffer öffnet Synquenzer-Blatt mit den Wegen');
   await page.goBack(); await page.waitForTimeout(400);
   await page.locator('#suche').fill('rom');
-  await Promise.all([page.waitForURL('**/rom/'), page.locator('#suche').press('Enter')]);
-  ok(page.url().endsWith('/rom/'), 'Enter öffnet den ersten Namens-Treffer (Rom)');
+  await Promise.all([page.waitForURL(/rom-app\.pages\.dev/), page.locator('#suche').press('Enter')]);
+  ok(page.url().includes('rom-app.pages.dev'), 'Enter öffnet den ersten Namens-Treffer (Rom)');
   await page.goBack(); await page.waitForTimeout(300);
   // Kachel antippen öffnet die App
   await page.locator('#suche').fill('');
   await page.locator('#suche').dispatchEvent('input');
-  await Promise.all([page.waitForURL('**/kaninchenbau/'), page.locator('.kachel[data-id="kb"] .k-link').tap()]);
-  ok(page.url().endsWith('/kaninchenbau/'), 'Kachel öffnet die App');
+  await Promise.all([page.waitForURL(/kaninchenbau\.pages\.dev/), page.locator('.kachel[data-id="kb"] .k-link').tap()]);
+  ok(page.url().includes('kaninchenbau.pages.dev'), 'Kachel öffnet die App');
   // Hell/Dunkel
   await page.goto(BASIS); await page.waitForTimeout(300);
   await page.locator('#thema').tap();
@@ -267,8 +269,8 @@ for (const vp of [{ width: 428, height: 926 }, { width: 926, height: 428 }]) {
   ok(page.url().includes('/alle/') && await page.locator('dialog[open]').count() === 0 && await page.evaluate(() => scrollY) > 0, `${vp.width}: Wischen auf einer Kachel scrollt und öffnet nichts`);
   // danach öffnet ein kurzer Tipp die App ganz normal
   await page.locator('.kachel[data-id="atem"]').scrollIntoViewIfNeeded();
-  await Promise.all([page.waitForURL('**/atem/', { timeout: 3000 }).catch(() => {}), page.locator('.kachel[data-id="atem"] .k-name').tap()]);
-  ok(page.url().endsWith('/atem/'), `${vp.width}: kurzer Tipp danach öffnet die App`);
+  await Promise.all([page.waitForURL(/atem-app\.pages\.dev/, { timeout: 3000 }).catch(() => {}), page.locator('.kachel[data-id="atem"] .k-name').tap()]);
+  ok(page.url().includes('atem-app.pages.dev'), `${vp.width}: kurzer Tipp danach öffnet die App`);
   await page.goBack(); await page.waitForTimeout(300);
   // Blättern-Knöpfe in jedem App-Blatt: Namen ungekürzt
   const ids = await page.evaluate(() => [...document.querySelectorAll('.kachel')].map(k => k.dataset.id));

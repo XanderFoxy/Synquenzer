@@ -253,8 +253,9 @@
     const l = ORT.lage(SD.nr, a);
     if (!l) return;
     kopfOrtA = a;
-    el.textContent = T(`Vers ${a} · Juzʾ ${l.juz} · ${hizbText(l.hizb, l.rub)} · Seite ${l.seite}`,
-      `الآية ${arabZahl(a)} · الجزء ${arabZahl(l.juz)} · ${hizbText(l.hizb, l.rub)} · صفحة ${arabZahl(l.seite)}`);
+    // kurz, damit auch die Seite auf 428 px noch hineinpasst (ص = صفحة, wie in Quellenangaben üblich)
+    el.textContent = T(`V. ${a} · Juzʾ ${l.juz} · ${l.rub ? RUB_DE[l.rub] + ' ' : ''}Ḥizb ${l.hizb} · S. ${l.seite}`,
+      `آية ${arabZahl(a)} · جزء ${arabZahl(l.juz)} · ${l.rub ? RUB_AR[l.rub] + ' ' : ''}حزب ${arabZahl(l.hizb)} · ص ${arabZahl(l.seite)}`);
   }
   function obersterVers() {
     for (const dy of [20, 44, 70]) {
@@ -274,7 +275,7 @@
     const L = ar ? ['القراءة', 'المواضيع', 'التصفية', 'علاماتي'] : ['Lesen', 'Themen', 'Filter', 'Fähnchen'];
     $$('.leiste a span').forEach((s, i) => { s.textContent = L[i]; s.lang = ar ? 'ar' : 'de'; });
     const k = $('#knopf-sprache');
-    k.querySelector('span').textContent = ar ? 'Deutsch' : 'العربية';
+    k.querySelector('span').textContent = ar ? 'DE' : 'العربية';
     k.querySelector('span').lang = ar ? 'de' : 'ar';
     k.setAttribute('aria-label', ar ? 'Bedienung auf Deutsch' : 'Bedienung auf Arabisch – العربية');
     k.setAttribute('aria-pressed', String(ar));
