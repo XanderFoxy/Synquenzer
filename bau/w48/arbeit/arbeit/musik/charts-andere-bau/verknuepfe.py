@@ -22,7 +22,7 @@ for x in b:
     dl=x.get('de_link') or (x.get('de_nr1_auch') or {}).get('de_link')
     de_t=dl.split('#')[0] if dl else None; anker=dl.split('#')[1] if dl and '#' in dl else None
     en_t=x.get('en_link')
-    h=hand.get(t,{})
+    h=hand.get(t+'|'+x['interpret'],{})
     if 'de' in h: de_t=h['de']; anker=None
     if 'en' in h: en_t=h['en']
     da=DE.get(de_t) if de_t else None

@@ -14,3 +14,7 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
   * A12 geprüft (Wikipedia Mani/Manichaeism): Ort = L. J. R. Ort (1967) hält "letzter Prophet" bei al-Biruni für koranisch geprägt; Stroumsa/Colpe: "Siegel" bei Mani = Beglaubigung. -> Satz präzisieren.
   * A14 "Simon" als Ersatzperson: Wikipedia Substitution hypothesis stützt (Judas oder Simon von Kyrene) -> bleibt.
   * Doppelung NEU untereinander: religionen_vergleich A2/A3/A4 überschneiden sich mit aelteste_schriften + vorgeschichte -> kürzen und verweisen.
+- aelteste_schriften A1–A10 gelesen. Korrekturen (noch nicht eingebaut):
+  * A7: Zitat "Punkt für Punkt und in derselben Reihenfolge" stammt von Gary Rendsburg (2007, in Azize/Weeks: Gilgameš and the World of Assyria, Leuven), nicht Andrew George -> umschreiben + Quelle ergänzen
+  * A10: 3:93 sinnentstellt -> "alle Speisen erlaubt außer was Israel (Jakob) sich selbst verbot, bevor die Tora kam"
+  * geprüft OK (Wikipedia raw): Kesh C14 2550–2520, Nisaba, 800 Jahre; Zame 70 Hymnen, 7 Abschriften; Nin-me-šara 154 Zeilen, ~100 Abschriften, Black zweifelt; K1 1323 / 1184 Vorlage; 1/4 der zitierten Stellen; Rigveda Nepal 1040, UNESCO 2007

@@ -90,3 +90,9 @@
 - Utopia Reisnudeln: https://utopia.de/ratgeber/reisnudeln-kochen-so-gehts/
 ## Thermo-Speisegefäß: Hersteller-Rezept (Blockhütte): erst im Topf kochen, dann einfüllen -> Garen im Gefäß nur für Quellgetreide sinnvoll; aus_wissen markieren
 - Blockhütte Rezepte PDF: https://cdn.shopify.com/s/files/1/0434/6422/9017/files/Rezepte_1x1_-_Blockhutte_Thermobehaelter_1.pdf
+## Bulgur
+- Utopia Bulgur kochen (Schnellbulgur 1:1 5–10 min; normal 1:2 15 min abgedeckt): https://utopia.de/ratgeber/bulgur-kochen-so-kannst-du-den-weizengries-zubereiten/
+- REWE Lexikon Bulgur: https://www.rewe.de/lexikon/bulgur/
+## Entkalken Zusatz
+- Öko-Test Wasserkocher entkalken und sofort Energie sparen (Zitronensäure nicht kochen): https://www.oekotest.de/bauen-wohnen/Wasserkocher-entkalken--und-sofort-Energie-sparen-So-gehts_13389_1.html
+- Lidl Wasserkocher entkalken (kalt entkalken): https://www.lidl.de/c/wasserkocher-schnell-und-gruendlich-entkalken/s10005424

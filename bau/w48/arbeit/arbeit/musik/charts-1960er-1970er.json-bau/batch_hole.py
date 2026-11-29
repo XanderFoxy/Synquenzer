@@ -5,7 +5,7 @@ titles=[t.strip() for t in open(liste,encoding='utf-8') if t.strip()]
 res=json.load(open(ziel)) if os.path.exists(ziel) else {}
 def get(params):
     url=f"https://{lang}.wikipedia.org/w/api.php?"+urllib.parse.urlencode(params)
-    for v in range(8):
+    for v in range(14):
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"musik-recherche/1.0 (research script)"}),timeout=90))
         except Exception as e:
