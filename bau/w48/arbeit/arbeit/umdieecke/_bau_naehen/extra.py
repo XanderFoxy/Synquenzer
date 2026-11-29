@@ -180,9 +180,8 @@ def rueck():
         y = 140 if reihe == 0 else 150
         linien.append(L(ein, y, neu, y, "rueckseite", "hinten zwei Stichlängen vor (unten, Rückseite)"))
         reihe = 1 - reihe
-        if k < 6:
-            punkte.append(P(nr, neu, 45, "aus", "vor dem letzten Stich heraus"))
-            nr += 1
+        punkte.append(P(nr, neu, 45, "aus", "vor dem letzten Stich heraus"))
+        nr += 1
         aus = neu
     linien.append(L(40, 22, 120, 22, "pfeil", "Nährichtung"))
     return {
@@ -220,7 +219,7 @@ def vor():
         linien.append(L(x, 40, x + 20, 40, "sichtbar"))
         punkte.append(P(nr, x + 20, 40, "ein"))
         nr += 1
-        if x + 40 <= 300:
+        if x + 60 <= 300:
             linien.append(L(x + 20, 44, x + 40, 44, "verdeckt", "unter dem Stoff"))
         x += 40
     return {
