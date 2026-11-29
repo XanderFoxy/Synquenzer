@@ -10,3 +10,5 @@ Ziel: arbeit/weltkueche/daten/fotos/europa.json
 
 ## Nächster Schritt
 - liste.py -> gerichte.json bauen; holen.py mit Cache
+- [x] 06:18 Schritt A/B/C fertig: _fotos_eu/{gerichte.json, artikel.json, artikel_bilder.json, bildinfo.json (1659 Dateien mit Lizenz/Beschreibung/Kategorien)}; Skripte liste.py api.py schritt_a/b/c.py kandidaten.py; API-Antworten in cache/
+- Nächster Schritt: Kandidaten je Gericht zusammenfassen (uebersicht.py) und von Hand bewerten -> wahl.json

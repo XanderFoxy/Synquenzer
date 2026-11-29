@@ -21,3 +21,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - Nächster Schritt: Texte je Act (art, vorher, durchbruch, sicherheit) in Bausteinen texte_01.json ... (je ~50 Acts), dann baue.py
 - texte/t01..t03.txt geschrieben (Acts 0-137)
 - t04,t05 geschrieben (bis Act 229)
+- t06 geschrieben (bis Act 275)

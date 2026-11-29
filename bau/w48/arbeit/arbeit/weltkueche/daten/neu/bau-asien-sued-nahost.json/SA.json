@@ -1,0 +1,59 @@
+{
+"land": "Saudi-Arabien", "iso2": "SA",
+"referenz": {
+ "name_des_gerichts": "Kabsa (Gewürzreis mit Huhn)",
+ "schon_vorhanden": true,
+ "warum": "Kabsa ist im In- und Ausland das bekannteste saudische Gericht und das Fest- und Familienessen des ganzen Landes; das Kulturministerium startete 2021 eine Initiative, um Kabsa als nationales Erbe zu fördern. Ehrlich zum Streit: Offiziell wählte die Kulinarik-Kommission des Kulturministeriums Anfang 2023 Jareesh zum Nationalgericht und Maqshush zur Nationalsüßspeise. Jareesh ist bereits vorhanden, Maqshush wird ergänzt; als Referenz bleibt Kabsa, weil es das Land im Alltag und im Ausland am deutlichsten verkörpert.",
+ "quelle": ["Kabsa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kabsa", "Saudi Arabian cuisine – Wikipedia (englisch): Jareesh Nationalgericht, Maqshush Nationalsüßspeise 2023|https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Saleeg (Milchreis mit Hähnchen aus dem Hedschas)",
+  "original": "Salīq (سليق)",
+  "kurz": "Weißer Reis, in Hühnerbrühe und Milch cremig gekocht, mit gebratenem Huhn obenauf und Butterschmalz – das Wohlfühlessen aus Taif und dem Hedschas, oft mit Risotto verglichen.",
+  "herkunft": "Saleeg stammt aus dem Hedschas im Westen Saudi-Arabiens und gilt dort als regionales Nationalgericht; besonders beliebt ist es in der Stadt Taif. Der Name kommt vom arabischen „salīq“, gekocht. Der Reis wird in Brühe und Milch gegart, bis er weich und cremig ist, und auf einer großen Platte (Tabasi) mit gebratenem Fleisch obenauf serviert, meist mit Daqqus, einer scharfen Tomatensoße. Gegessen wird es auch bei traditionellen Feiern wie Shabana, dem Fest vor dem Ramadan.",
+  "urrezept": "Huhn oder anderes Fleisch wird mit Kardamom, Lorbeer, Zimt und Zwiebel zu Brühe gekocht. Kurzkörniger Reis gart darin und wird nach und nach mit Milch zu einem cremigen Brei gerührt; das Fleisch wird gebraten und auf den Reis gelegt, darüber kommt Ghee.",
+  "heute": "Heute in ganz Saudi-Arabien und darüber hinaus beliebt; oft mit Hähnchen aus dem Ofen statt gekochtem Fleisch.",
+  "echt_tipps": ["Rundkorn- oder ägyptischen Reis für die cremige Konsistenz", "Milch nach und nach einrühren, wie bei einem Risotto", "Hähnchen nach dem Kochen im Ofen oder in der Pfanne goldbraun braten", "Mit Ghee beträufeln und mit scharfer Tomatensoße servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.2|kg|Hähnchen, in Viertel geteilt", "1.5|l|Wasser", "1|Stück|Zwiebel, halbiert", "5|Stück|Kardamomkapseln", "2|Stück|Lorbeerblätter", "1|Stück|Zimtstange", "2|TL|Salz", "400|g|Rundkornreis", "500|ml|Milch", "3|EL|Ghee", "1|TL|schwarzer Pfeffer"],
+  "portionen": 4,
+  "schritte": [
+   "Hähnchen mit Wasser, Zwiebel, Kardamom, Lorbeer, Zimt und Salz aufkochen, abschäumen und 40 Minuten köcheln. Hähnchen herausnehmen und Brühe abseihen.",
+   "Reis waschen und in 1 l Brühe aufkochen, dann bei kleiner Hitze 15 Minuten garen.",
+   "Milch nach und nach einrühren und weitere 15 Minuten unter häufigem Rühren köcheln, bis der Reis weich und cremig ist; bei Bedarf Brühe nachgießen.",
+   "Hähnchen mit Pfeffer würzen und unter dem Ofengrill oder in 1 EL Ghee goldbraun braten.",
+   "Reis auf eine große Platte geben, Hähnchen daraufsetzen und mit restlichem Ghee beträufeln. Mit scharfer Tomatensoße servieren."
+  ],
+  "zeit_min": 90, "schwierigkeit": "leicht",
+  "quellen": ["Saleeg – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Saleeg", "Saudi Arabian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der Arabischen Halbinsel kaum bekannt."
+ },
+ {
+  "name": "Maqshush (Pfannenfladen mit Honig und Ghee)",
+  "original": "Maqshūsh (مقشوش)",
+  "kurz": "Weiche, dicke Pfannenfladen aus braunem und weißem Mehl, Eiern, Hefe und Milch, mit Honig oder Ghee übergossen – das Winteressen aus Hail und seit 2023 offizielle Nationalsüßspeise Saudi-Arabiens.",
+  "herkunft": "Maqshush ist ein bekanntes Wintergericht der Region Hail und anderer nördlicher Gebiete Saudi-Arabiens. Der Teig aus braunem und weißem Mehl, Eiern, Hefe und Milch wird in der Pfanne gebacken und mit Honig oder Ghee gegessen. Anfang 2023 wählte die Kulinarik-Kommission des saudischen Kulturministeriums Maqshush zur Nationalsüßspeise des Landes, zusammen mit Jareesh als Nationalgericht.",
+  "urrezept": "Ein weicher Hefeteig aus Vollkorn- und Weißmehl, Eiern und Milch geht kurz und wird portionsweise in einer heißen, gefetteten Pfanne zu dicken Fladen gebacken; serviert wird er mit Honig, Ghee oder beidem.",
+  "heute": "Manche zerreißen die Fladen und mischen sie mit Ghee und Honig, andere servieren sie ganz wie Pfannkuchen.",
+  "echt_tipps": ["Teig dickflüssig halten, er soll in der Pfanne kaum verlaufen", "Bei mittlerer Hitze backen, damit die Fladen innen durchgaren", "Warm mit flüssigem Honig und geschmolzenem Ghee servieren", "Dazu passt arabischer Kaffee mit Kardamom"],
+  "beruehmte_versionen": [],
+  "zutaten": ["200|g|Weizenvollkornmehl", "100|g|Weizenmehl", "2|Stück|Eier", "350|ml|lauwarme Milch", "1|TL|Trockenhefe", "1|EL|Zucker", "0.5|TL|Salz", "2|EL|Ghee (zum Backen)", "100|g|Honig", "50|g|Ghee, geschmolzen (zum Servieren)"],
+  "portionen": 4,
+  "schritte": [
+   "Hefe und Zucker in der Milch auflösen und 10 Minuten stehen lassen.",
+   "Beide Mehlsorten, Salz und Eier zugeben und zu einem dickflüssigen Teig verrühren. Abgedeckt 30–45 Minuten gehen lassen.",
+   "Eine Pfanne mit etwas Ghee bei mittlerer Hitze erhitzen und je eine Kelle Teig zu einem dicken Fladen von etwa 15 cm verstreichen.",
+   "2–3 Minuten backen, bis die Oberfläche Blasen wirft und die Unterseite goldbraun ist, wenden und 2 Minuten fertig backen.",
+   "Warm mit Honig und geschmolzenem Ghee übergießen und servieren."
+  ],
+  "zeit_min": 70, "schwierigkeit": "leicht",
+  "quellen": ["Saudi Arabian cuisine – Wikipedia (englisch), Maqshush|https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Saudi-Arabiens kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

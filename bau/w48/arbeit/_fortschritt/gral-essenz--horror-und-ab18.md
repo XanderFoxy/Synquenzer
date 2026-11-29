@@ -15,3 +15,5 @@ Nächster Schritt: _horror/bau_horror.py schreiben (Kategorien als Python-Daten)
 - Fakten geprüft (Wikipedia-Auszüge _horror/ext1.txt, ext2.txt): Sinners 16 Nominierungen/4 Oscars (98.), Weapons: Oscar Amy Madigan, Substance Cannes-Drehbuch, Rammbock 2010 Marvin Kren, Hagazussa 2017 Feigelfeld.
 - Entscheidungen: Braindead NICHT empfehlen (laut Wiki § 131 beschlagnahmt) -> in "vermeiden". Night of the Living Dead: US-gemeinfrei, DE unklar (Abkommen 1892) -> als günstige Blu-ray. Nosferatu 1922 gemeinfrei (EU) -> PL kostenlos.
 - Bau in 2 Bausteinen: _horror/bau_teil1.py (Helfer + Kat. 1-6), _horror/bau_teil2.py (Kat. 7-11 + Datei schreiben)
+- ERLEDIGT: _horror/bau_teil1.py (Helfer + 6 Kategorien: klassiker, uebernatuerlich, psycho, neuere-meisterwerke, slasher, zombies) – läuft
+Nächster Schritt: _horror/bau_teil2.py (found-footage, komoedie, folk, body, serien + Datei schreiben + filme-doku-Hinweis ändern)
