@@ -38,7 +38,7 @@ import unicodedata
 from collections import Counter, OrderedDict, defaultdict
 from pathlib import Path
 
-FASSUNG = '1.3.1'        # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
+FASSUNG = '1.4'        # neue Fassung der App: hier hochzählen (steht dann in sw.js und index.json)
 STAND = '2026-11-29'
 # 1.3.1: Lizenzhinweis auch in jeder Suren-Datei mit dem einfachen arabischen Text (Tanzil quran-simple) – die
 # Tanzil-Bedingungen verlangen ihn in allen Dateien, die einen wesentlichen Teil des Textes enthalten (u/*.json hat ihn schon).

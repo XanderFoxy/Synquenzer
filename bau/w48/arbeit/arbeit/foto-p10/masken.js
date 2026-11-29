@@ -310,7 +310,10 @@ function teilHimmel(c, p) {
     const blau = glatt(0.015, 0.035, C) * (1 - glatt(0, 25, Math.max(0, 195 - H, H - 285))) * glatt(0.38, 0.5, L[i]);
     const neutral = (1 - glatt(0.03, 0.06, C)) * glatt(0.66, 0.78, L[i]) * 0.85;
     const warm = glatt(0.62, 0.75, L[i]) * (1 - glatt(0, 30, Math.max(0, 15 - H, H - 95))) * (1 - glatt(0.12, 0.18, C)) * 0.5;   // Abendhimmel (schwach)
-    s[i] = Math.max(blau, neutral, warm) * (1 - glatt(0.012 + 0.02 * tol, 0.035 + 0.03 * tol, U[i]));
+    // 0.9.1: neutral-helle Flächen (Schnee, weiße Wand) brauchen eine viel ruhigere Umgebung als blauer Himmel – an der Kante Schnee/Himmel
+    // ist das Fenster unruhig, so entsteht eine Sperre (vorher kroch das Wachsen an flachen Hügelkanten in den Schnee)
+    const ruhig = 1 - glatt(0.012 + 0.02 * tol, 0.035 + 0.03 * tol, U[i]), sehrRuhig = 1 - glatt(0.006 + 0.01 * tol, 0.016 + 0.016 * tol, U[i]);
+    s[i] = Math.max(blau * ruhig, neutral * sehrRuhig, warm * ruhig);
   }
   const P = c.klassen ? klassenWahrsch(c, PERSON) : null;
   if (P) for (let i = 0; i < n; i++) s[i] *= 1 - glatt(0.3, 0.6, P[i]);
