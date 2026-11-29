@@ -16,8 +16,11 @@ import re
 import sys
 import unicodedata
 
-FASSUNG = 6
-STAND = '28.11.2026'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ergaenzen  # noqa: E402  (Fassung 7: Referenzgerichte, neue Gerichte, Korrekturen aus daten/neu/)
+
+FASSUNG = 7
+STAND = '29.11.2026'
 
 WURZEL = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 ROH = os.path.join(WURZEL, 'daten')
@@ -347,13 +350,18 @@ SYMBOL_FEST = {
     'Palmbutter-Eintopf': 'eintopf',
 }
 
+# Gleicher Name, aber bewusst zweimal: verschiedene Gerichte (Harisa-Brei / Harissa-Paste, Mantı / Mänti)
+# oder die eigene Landesfassung (Gallo pinto mit schwarzen Bohnen in Costa Rica, mit roten in Nicaragua).
+DOPPELT_ERLAUBT = {'harisa', 'manti', 'gallo pinto'}
+
 SYMBOLE = ['suppe', 'eintopf', 'reis', 'nudeln', 'teigtasche', 'fladen', 'brot', 'grill', 'fisch', 'fleisch', 'wurst',
            'suess', 'gebaeck', 'auflauf', 'brei', 'salat', 'kaese', 'ei', 'blatt']
 
 
 def symbol(g):
-    if g['name'] in SYMBOL_FEST:
-        return SYMBOL_FEST[g['name']]
+    for nm in (g['name'], g.get('_alt_name')):   # nach einer Namens-Korrektur gilt die Zuordnung des alten Namens weiter
+        if nm in SYMBOL_FEST:
+            return SYMBOL_FEST[nm]
     for text in (falten(g['name'] + ' ' + g['original']), falten(g['kurz'])):
         for s, rx in REGELN:
             if re.search(rx, text):
@@ -409,18 +417,18 @@ def main():
             # Liechtenstein: Ribel ist laut Regierungsbroschüre das Nationalgericht – an den Anfang
             alt['gerichte'].sort(key=lambda g: (1 if g.get('extra') else 0, 0 if schluessel(g) == 'ribel' else 1))
 
-    fehler = []
+    # Fassung 7: Ergänzungen aus daten/neu/ (Referenzgericht zuerst, neue Gerichte, Korrekturen, weltberühmt)
+    bericht, fehler = ergaenzen.ergaenzen(laender, falten)
     # Ein Gericht nur bei einem Land
     gesehen = {}
     for iso, l in laender.items():
         for g in l['gerichte']:
             for k in {falten(g['name']), falten(re.split(r'[(/]', g['original'])[0]).strip()}:
-                if k in gesehen and gesehen[k] != iso and len(k) > 3:
+                if k in gesehen and gesehen[k] != iso and len(k) > 3 and k not in DOPPELT_ERLAUBT:
                     fehler.append(f'Gericht doppelt: {g["name"]} ({iso} und {gesehen[k]})')
                 gesehen[k] = iso
-        national = [g for g in l['gerichte'] if not g.get('extra')]
-        if not 1 <= len(national) <= 2:
-            fehler.append(f'{iso}: {len(national)} Nationalgerichte')
+        if sum(1 for g in l['gerichte'] if g.get('referenz')) > 1:
+            fehler.append(f'{iso}: mehr als ein Referenzgericht')
         if l['kontinent'] not in K_ID:
             fehler.append(f'{iso}: unbekannter Kontinent {l["kontinent"]}')
 
@@ -445,16 +453,20 @@ def main():
             sym = symbol(g)
             zaehl_sym[sym] = zaehl_sym.get(sym, 0) + 1
             kurz = {'id': gid, 'n': g['name'], 'o': g['original'], 'u': g['kurz'], 'y': sym,
-                    't': g['zeit_min'], 's': {'leicht': 1, 'mittel': 2, 'anspruchsvoll': 3}.get(g['schwierigkeit'], 2)}
-            if g.get('extra'):
-                kurz['x'] = g['extra']
+                    't': g['zeit_min'], 's': {'leicht': 1, 'mittel': 2, 'anspruchsvoll': 3, 'schwer': 3}.get(g['schwierigkeit'], 2)}
+            if g.get('referenz'):
+                kurz['r'] = 1
+            if g.get('weltberuehmt'):
+                kurz['w'] = 1
+            g['_id'] = gid
             gl.append(kurz)
             voll = {k: g[k] for k in PFLICHT}
             voll['id'] = gid
             voll['iso'] = iso
             voll['land'] = l['land']
-            if g.get('extra'):
-                voll['extra'] = g['extra']
+            for k in ('referenz', 'weltberuehmt', 'weltberuehmt_grund'):
+                if g.get(k):
+                    voll[k] = g[k]
             pro_kontinent[kid][gid] = voll
         eintrag['g'] = gl
         index_laender.append(eintrag)

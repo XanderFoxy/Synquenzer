@@ -9,3 +9,5 @@
 - [x] s4991/apply.py + b_vtq.js gebaut -> s4991/neu.html (md5 6be6b939..., zweimal gleich), chk.py: 39 Blöcke node --check ok, MS 2000 1x, live-Zeile 1x
 - [ ] Tests s4991/t/ (Server Port 8812, srv/neu + srv/basis)
 - Server: s4991/srv (neu/basis), python http.server 8812; Tests in s4991/t (lib.cjs Port 8812); test494.cjs angepasst (Vorlauf 1 Takt -4, Ende 12, B-Magnet Schlag 4, C e=3s)
+- [x] test494 angepasst: neu 428 touch 25/25 OK
+- [ ] test4991.cjs (N0 auto-Fähnchen nach Speichern/Öffnen, N1 Ende Takt hinter Wellenende, N2 Halten=Zählzeit + Vorlauf, N3 Editor-▶ 16 Schläge, N4 kein Leerlauf, N5 Klang bitgleich via klang-<wer>-*.json) – basis 428 touch gelaufen

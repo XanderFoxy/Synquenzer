@@ -1039,7 +1039,7 @@ export async function starte(wurzel, opts = {}) {
       laufzeiten: [], langeAufgaben, renderZeiten: () => renderZeiten.slice(), leereRenderZeiten: () => { renderZeiten.length = 0; },
       lesePixel: (x, y, b, h) => pipeline.lesePixel(x, y, b, h, renderZustand()),
       analyse: () => z.doc?.analyse || null, setzeQuellen: (o) => { setzeQuellen(o); return ki.rufe('quellen', o); },
-      intern: z, renderZustand, randVorschlag: () => z.randVorschlag, autoAnwenden, zuschnittUebernehmen,
+      intern: z, renderZustand, randVorschlag: () => z.randVorschlag, autoAnwenden, zuschnittUebernehmen, grenze: () => ({ offen: GZ.offen, laeuft: !!GZ.laeuft, bereich: GZ.bereich, nr: GZ.nr, letzt: GZ.letzt?.werte || null }),
     };
     window.bildwerk = app;
   }
