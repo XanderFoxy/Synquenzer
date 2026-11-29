@@ -13,5 +13,6 @@ Plan/Entscheidungen:
 - [x] speicher.js, symbole.js, index.html, app.css, app.js (Setup, Teilen, Polaritäts-Check, SW-Anmeldung) geschrieben, node --check ok
 - [x] Schnelltest Setup ok (bau/test-kurz.cjs, Server: python3 -m http.server 8791 im app-Ordner), keine Konsolenfehler
 - [x] einkauf.js, rechner.js geschrieben (node --check ok)
-Nächster Schritt: boxen.js, signal.js, wissen.js, dann sw.js/manifest/icons, dann Volltest
+- [x] boxen.js, signal.js, wissen.js, sw.js (am-1.0.0, bau/sw-liste.mjs), manifest, icon.svg + PNGs (bau/icons.cjs) – alles node --check ok
+Nächster Schritt: Volltest bau/test-voll.cjs (3 Viewports, Beispiel-Setup 8 Geräte, #setup-Link, Einkauf 7 ASINs, Rechner, Boxen-Filter, offline, 44 px), Prüfbilder ansehen, Fehler beheben
 Entscheidung: Amazon-Suchlinks NICHT anzeigen (Regel: nur /dp/ASIN) – stattdessen Suchbegriff zum Kopieren.

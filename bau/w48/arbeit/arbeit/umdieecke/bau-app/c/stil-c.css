@@ -7,7 +7,7 @@
   --signal:#ffc400; --orange:#ff7a00; --gefahr:#d7261e; --gut:#1e7f4f;
   --gelb:#ffc400; --gelbbg:#fff2c2; --rot:#d7261e; --rotbg:#fbe4e1; --gruen:#1e7f4f; --gruenbg:#dcefe3;
   --serif:"HelveticaNeue-CondensedBlack","HelveticaNeue-CondensedBold","AvenirNextCondensed-Heavy","Arial Narrow","Roboto Condensed",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
-  --rad:6px; --hart:3px 3px 0 var(--tinte); --leiste:62px;
+  --rad:6px; --hart:3px 3px 0 var(--tinte); --leiste:62px; --c:#1a1a1a; --ct:#ffc400;
 }
 body{background:var(--papier);background-image:none;padding-bottom:calc(var(--leiste) + env(safe-area-inset-bottom))}
 h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}
@@ -125,6 +125,8 @@ h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}
 /* Kästen, Denk-Schritte */
 .kasten{background:var(--karte)}
 .denk li{grid-template-columns:36px 1fr;gap:10px}
+.werkzeug .kasten.ut > h2{display:none}
+.werkzeug .kasten.ut{margin-top:4px}
 .denk li i{width:36px;height:36px;background:var(--tinte);color:var(--signal);font-family:var(--serif);font-weight:900;font-size:20px}
 
 /* Eingabefelder */

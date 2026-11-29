@@ -17,7 +17,7 @@ export async function zeige(el) {
     <div class="karte"><h3>Was die App nicht kann</h3>
       <ul class="punkte klein">
         <li>Keine Live-Preise und keine Verfügbarkeit – Preise sind Richtwerte mit Datum.</li>
-        <li>Kurzlinks (amzn.to, a.co) kann sie ohne Server nicht auflösen.</li>
+        <li>Kurzlinks von Shops kann sie ohne Server nicht auflösen – dann die lange Adresse einfügen.</li>
         <li>Unbekannte Artikelnummern bewertet sie nicht – sie rät nicht.</li>
         <li>Polarität „nicht belegt“ bleibt offen, bis du misst. Die App ersetzt kein Messgerät.</li>
         <li>Fotos nur mit freier Lizenz; sonst ein gezeichnetes Symbol und der Link zum Hersteller.</li>
