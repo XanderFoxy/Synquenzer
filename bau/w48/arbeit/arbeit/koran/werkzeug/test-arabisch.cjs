@@ -73,7 +73,8 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
       await page.click('[data-act="reiter"][data-r="juz"]');
       await page.waitForSelector('.ort-karte');
       pruef((await page.$$('.ort-karte')).length === 30, 'Reiter الأجزاء: 30 Karten');
-      pruef((await page.textContent('.ort-karte[href="#/s/78/1"]')).includes('يَتَسَآءَلُونَ'), 'Juzʾ 30 (عمّ) beginnt bei 78:1 mit seinen ersten Wörtern');
+      // Vokalzeichen-Reihenfolge (Fatḥa/Šadda) kann sich unterscheiden: kanonisch vergleichen
+      pruef((await page.textContent('.ort-karte[href="#/s/78/1"]')).normalize('NFC').includes('عَمَّ'.normalize('NFC')), 'Juzʾ 30 (عمّ) beginnt bei 78:1 mit „عَمَّ“');
       await breiteOk('Juz'); await foto('a3-juz');
       await page.click('[data-act="reiter"][data-r="hizb"]');
       await page.waitForSelector('details.hizb');

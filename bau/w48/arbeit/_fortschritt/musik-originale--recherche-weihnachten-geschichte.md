@@ -17,3 +17,6 @@ Bausteine (Zwischenstände je Artikel): /…/scratchpad/arbeit/musik/weihnachten
 - Bausteine 06-white-christmas, 07-rudolph, 08-christmas-time-is-here, 09-last-christmas, 10-all-i-want fertig (alle 10 Artikel recherchiert)
 ## Nächster Schritt
 - noten_bau.py schreiben → 5 MusicXML; dann zusammenbau.py → daten/weihnachten-geschichte.json; Parser-Test mit klavier/app/js/einlesen.js (node)
+- noten_bau.py fertig; 6 MusicXML in arbeit/musik/noten/ (stille-nacht, stille-nacht-original [2 Stimmen, ohne Text], o-tannenbaum, leise-rieselt-der-schnee, o-du-froehliche, jingle-bells) – XML wohlgeformt. Vorlagen: LilyPond-Notenbeispiele aus Wikipedia (raw), Jingle Bells aus Wissen
+## Nächster Schritt
+- Parser-Test mit klavier/app/js/einlesen.js; dann zusammenbau → daten/weihnachten-geschichte.json

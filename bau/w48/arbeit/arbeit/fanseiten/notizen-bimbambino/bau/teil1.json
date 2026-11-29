@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "thema": "Bim Bam Bino",
+    "stand": "2026-11-29",
+    "sprache": "de",
+    "quellenlage": "Direkt gelesen wurden die Wikipedia-Artikel (de/en) über die Wikipedia-Schnittstelle. fernsehserien.de, wunschliste.de, YouTube, tvtropes und Fanseiten waren aus dieser Arbeitsumgebung nicht direkt abrufbar; ihre Angaben stammen aus Suchmaschinen-Auszügen dieser Seiten und sind entsprechend markiert (vertrauen: 'mittel' oder 'fan'). Vor dem Veröffentlichen sollten die mit 'unsicher' markierten Punkte auf den verlinkten Seiten selbst nachgesehen werden.",
+    "vertrauen_stufen": {
+      "hoch": "Wikipedia-Artikel mit konkreter Angabe, direkt gelesen",
+      "mittel": "Datenbank-Seite (fernsehserien.de, wunschliste.de, JustWatch), nur über Suchauszug gesehen",
+      "fan": "Fan-Kommentar, Forum oder Fanseite – Erinnerung von Zuschauern, nicht amtlich",
+      "unsicher": "Quellen widersprechen sich oder Angabe nur einmal gefunden"
+    },
+    "hinweis_marken": "Sender-, Anbieter- und Produktnamen stehen hier als Daten (für Belege). Ob sie in der Oberfläche erscheinen, entscheidet der Bau (Grundregel: keine Marken-/Produktnamen in der App-Oberfläche) – für Anbieter gibt es deshalb jeweils auch eine neutrale Beschreibung."
+  },
+
+  "steckbrief": {
+    "titel": "Bim Bam Bino",
+    "alternativtitel": { "wert": "Guten Morgen, Bino", "hinweis": "so bei wunschliste.de neben dem Haupttitel geführt; wofür genau der Titel stand, ist nicht belegt", "quelle": ["ws_bbb"], "vertrauen": "unsicher" },
+    "art": "Tägliches Kinderprogramm: eine Puppen-Moderation mit der Maus Bino als Rahmen, dazwischen Zeichentrick- und Anime-Serien, anfangs auch Basteln, Kochtipps und Themensendungen",
+    "land": "Deutschland",
+    "laufzeit": { "von": "1988-01-16", "bis": "1998-03-29", "quelle": ["wp_bbb", "fs_bbb"] },
+    "sender": [
+      { "name": "Tele 5 (das erste Tele 5, 1988–1992)", "von": "1988-01-16", "bis": "1992-12-31", "quelle": ["wp_bbb", "fs_bbb"] },
+      { "name": "Der Kabelkanal", "von": "1993-01-16", "bis": "1994-12-23", "hinweis": "Der Kabelkanal wurde am 24.12.1994 in Kabel 1 umbenannt.", "quelle": ["wp_bbb", "wp_kabeleins"] },
+      { "name": "Kabel 1", "von": "1994-12-24", "bis": "1998-03-29", "quelle": ["wp_bbb", "wp_kabeleins", "fs_bbb"] }
+    ],
+    "hauptfigur": { "name": "Bino", "was": "Maus, Klappmaulpuppe (Mund bewegt sich mit der Hand des Puppenspielers)", "quelle": ["wp_bbb"] },
+    "weitere_figur": { "name": "Lucy", "was": "Katze, Puppe; kam später dazu. Den Namen wählten Zuschauer in einer Umfrage – angelehnt an die damals laufende Serie 'Lucy in Australien'.", "quelle": ["wp_bbb"] },
+    "laenge": { "anfang": "etwa 60 Minuten", "spaeter": "mehrere Stunden täglich (bis 1992 ca. 4–5 Stunden, vor- und nachmittags)", "quelle": ["wp_bbb", "fs_bbb"] },
+    "nachleben": "2006 liefen Bino-Sendungen (Sa/So je 45 Minuten, ohne Zeichentrick) bei einem deutschsprachigen Bezahlsender in den USA, der in Deutschland nicht zu empfangen war.",
+    "nachleben_quelle": ["wp_bbb"],
+    "datenbanken": [
+      { "name": "fernsehserien.de", "url": "https://www.fernsehserien.de/bim-bam-bino" },
+      { "name": "wunschliste.de", "url": "https://www.wunschliste.de/serie/bim-bam-bino" },
+      { "name": "IMDb", "url": "https://www.imdb.com/title/tt0459678/" }
+    ]
+  },
+
+  "zeitleiste": [
+    { "jahr": "1988", "datum": "1988-01-11", "titel": "Tele 5 geht auf Sendung", "text": "Der Münchner Privatsender Tele 5 startet und löst den Musiksender musicbox ab. Gesellschafter: Tele München Gruppe (45 %), Silvio Berlusconi (45 %), musicbox-Gründer Wolfgang Fischer (10 %).", "quelle": ["wp_tele5", "cinesg"] },
+    { "jahr": "1988", "datum": "1988-01-16", "titel": "Erste Sendung", "text": "Bim Bam Bino startet an einem Samstag – zunächst rund eine Stunde lang, mit Bino, Kochtipps und Basteln.", "quelle": ["wp_bbb", "fs_bbb"] },
+    { "jahr": "1988", "datum": "1988-01-25", "titel": "He-Man kommt", "text": "'He-Man – Tal der Macht' läuft ab jetzt (unter dem englischen Originaltitel, neu synchronisiert) im Rahmen der täglichen Sendung – bis zum 29.11.1992.", "quelle": ["wp_heman"] },
+    { "jahr": "1988–1989", "titel": "Die ersten Moderatoren", "text": "Jürgen Blaschke moderiert 1988–1989 zusammen mit Wolfgang Binder.", "quelle": ["wp_blaschke", "wp_binder"] },
+    { "jahr": "1988", "datum": "1988-11", "titel": "Erster Anime", "text": "'Chuck, der schlaue Biber' gilt als erste japanische Zeichentrickserie im Tele-5-Programm (Fanseite: Nov. 1988 – Jan. 1989 bei Bim Bam Bino).", "quelle": ["tsubassa", "wp_tele5_liste"], "vertrauen": "fan" },
+    { "jahr": "1989", "titel": "Gundis Zámbó kommt zu Tele 5", "text": "Gundis Zámbó wird 1989 fest als Moderatorin angestellt und präsentiert Bim Bam Bino – wird zum bekanntesten menschlichen Gesicht der Sendung. Die Jahresangaben schwanken je nach Quelle (1988, 1989 oder 1990 als Beginn).", "quelle": ["wp_zambo", "imdb_bbb", "fs_bbb"], "vertrauen": "unsicher" },
+    { "jahr": "1989", "datum": "1989-07-20", "titel": "Saber Rider startet", "text": "Nach einem ausgefallenen Termin am 09.07. läuft 'Saber Rider und die Starsheriffs' zum ersten Mal im deutschen Fernsehen.", "quelle": ["yuma_ea", "wp_saber"] },
+    { "jahr": "1989", "datum": "1989-10-16", "titel": "Neuer Sendeplatz", "text": "Programmreform: Bim Bam Bino rückt auf 16:30 Uhr, wird bald auf zwei Stunden bis 18:30 Uhr verlängert und morgens um 7:00 Uhr wiederholt; der eigene 20-Uhr-Zeichentrickblock entfällt.", "quelle": ["yuma_rek"], "vertrauen": "fan" },
+    { "jahr": "1990–1992", "titel": "Die große Zeit", "text": "Die Sendung wächst zum größten Teil des Tele-5-Programms; am Ende läuft sie ungefähr von 9 Uhr bis 18 oder 19 Uhr. Laut englischer Wikipedia war sie der erste große Kinder-Programmblock im deutschen Fernsehen, der die ganze Woche lief.", "quelle": ["enwp_tele5", "fs_bbb"] },
+    { "jahr": "1992", "datum": "1992-09", "titel": "Besuch von Benjamin Blümchen", "text": "Hörspielfolge 72 'Benjamin Blümchen und Bino' erscheint: Der Elefant ist Gast in der Sendung und freundet sich mit der Maus an.", "quelle": ["wp_bbb"] },
+    { "jahr": "1992", "datum": "1992-12-31", "titel": "Tele 5 hört auf", "text": "Leo Kirch hatte den Sender 1992 gekauft; am 01.01.1993 wird aus Tele 5 der Sportsender DSF. Das alte Bim Bam Bino endet mit Tele 5.", "quelle": ["wp_tele5", "enwp_tele5"] },
+    { "jahr": "1993", "datum": "1993-01-16", "titel": "Neustart im Kabelkanal", "text": "Der Kabelkanal übernimmt Bim Bam Bino fast unverändert. Fans berichten, dass bis März 1993 vor allem ältere Tele-5-Folgen liefen und ab April 1993 neue Folgen mit veränderten Stimmen.", "quelle": ["wp_bbb", "fs_special_tele5", "df_forum"] },
+    { "jahr": "1993", "titel": "Neuer Puppenspieler", "text": "Albert Frische übernimmt die Rolle des Bino von Siegfried Böhmke. Böhmke geht zum neuen RTL-II-Kinderblock 'Vampy' (ab Sept. 1993), wo laut Fernsehlexikon im Wesentlichen das frühere Bino-Team arbeitet.", "quelle": ["wp_bbb", "fs_bbb_cast", "fs_vampy", "fs_special_tele5"] },
+    { "jahr": "1993", "datum": "1993-08", "titel": "Neues Studio, neue Moderatorin", "text": "Erst im August 1993 wird das Studio stark umgebaut. Sonja Zietlow übernimmt die Moderation (Fan-Quellen nennen den 04.08.1993). Wie die neue Kulisse aussah, beschreiben Quellen unterschiedlich ('eine Art Keller' bzw. 'Café').", "quelle": ["wp_bbb", "wp_zietlow", "df_forum", "ws_bbb"], "vertrauen": "unsicher" },
+    { "jahr": "1994", "datum": "1994-12-24", "titel": "Aus Kabelkanal wird Kabel 1", "text": "Der Sender bekommt seinen neuen Namen; Bim Bam Bino läuft weiter.", "quelle": ["wp_kabeleins"] },
+    { "jahr": "1995", "titel": "Alexa Hennig von Lange moderiert", "text": "Die spätere Schriftstellerin moderiert ab 1995 Bim Bam Bino bei Kabel 1 in München.", "quelle": ["wp_hennig"] },
+    { "jahr": "1996", "datum": "1996-02-03", "titel": "Volldampf voraus!", "text": "Die Seefahrer-Zeichentrickserie 'Volldampf voraus!' (Kanada/Frankreich 1995) hat Deutschlandpremiere bei Kabel 1 – eine der späten Bino-Serien.", "quelle": ["fs_volldampf", "wp_bbb"], "vertrauen": "mittel" },
+    { "jahr": "1998", "datum": "1998-03-29", "titel": "Letzte Sendung", "text": "Nach gut zehn Jahren endet Bim Bam Bino bei Kabel 1.", "quelle": ["wp_bbb", "fs_bbb"] },
+    { "jahr": "2006", "titel": "Bino in Amerika", "text": "Bino-Sendungen laufen am Wochenende je 45 Minuten (ohne Zeichentrick) bei einem deutschsprachigen Bezahlsender in den USA.", "quelle": ["wp_bbb"] },
+    { "jahr": "2009", "datum": "2009-08-12", "titel": "'Bino is back'?", "text": "Ein Video mit Bino taucht auf YouTube auf und weckt Hoffnung auf ein Comeback. Es kam tatsächlich von offizieller Seite – war aber nur eine Einladung zu einem Treffen früherer Mitarbeiter.", "quelle": ["wp_bbb", "ws_comeback"] }
+  ],
+
+  "macher": {
+    "sender_und_besitzer": {
+      "text": "Bim Bam Bino war eine Eigenproduktion rund um den Sender Tele 5 (München). Am alten Tele 5 waren die Tele München Gruppe von Herbert Kloiber (45 %), Silvio Berlusconi (45 %) und Wolfgang Fischer (10 %, später gehalten durch die CLT) beteiligt. Programmchef von musicbox und Tele 5 war Jochen Kröhne.",
+      "quelle": ["wp_tele5", "enwp_tele5"],
+      "offen": "Eine eigene Produktionsfirma der Sendung (Name, Studio-Ort) wurde in keiner zugänglichen Quelle gefunden – bitte nicht erfinden. Für die Kabel-1-Zeit ist München als Ort belegt (Alexa Hennig von Lange: 'bei Kabel 1 in München')."
+    },
+    "puppenspieler": [
+      { "name": "Siegfried „Siggi“ Böhmke", "rolle": "Bino (Spiel und Stimme)", "zeit": "1988–1993", "mehr": "Münchner Puppenspieler (geb. 1947), spielte schon mit zwölf im Münchner Marionettentheater, lernte bei Jim Henson in London und spielte in der deutschen Fassung der Fraggles die Figuren Gobo und Onkel Matt. Seit 2000 Intendant des Münchner Marionettentheaters. Nach Bino spielte er 'Vampy' bei RTL II.", "quelle": ["wp_bbb", "wp_boehmke", "fs_bbb_cast", "fs_vampy"] },
+      { "name": "Albert Frische", "rolle": "Bino", "zeit": "1993–1998", "quelle": ["wp_bbb", "fs_bbb_cast"] },
+      { "name": "Eva Richter", "rolle": "Lucy", "zeit": "1988–1993", "hinweis": "Zeitraum laut fernsehserien.de; die Hörspiele nennen 'E. Richter' als Lucy", "quelle": ["fs_bbb_cast"], "vertrauen": "mittel" }
+    ],
+    "moderation": [
+      { "name": "Jürgen Blaschke", "zeit": "1988–1989", "sender": "Tele 5", "quelle": ["wp_blaschke"] },
+      { "name": "Wolfgang Binder", "zeit": "späte 1980er", "sender": "Tele 5", "quelle": ["wp_binder", "wp_blaschke"] },
+      { "name": "Gundis Zámbó", "zeit": "bis 1992/93 (Beginn je nach Quelle 1988, 1989 oder 1990)", "sender": "Tele 5, Anfang 1993 noch im Kabelkanal", "quelle": ["wp_zambo", "imdb_bbb", "fs_bbb"], "vertrauen": "unsicher" },
+      { "name": "Sonja Zietlow", "zeit": "ab Sommer 1993", "sender": "Kabelkanal", "hinweis": "eine ihrer ersten Fernseharbeiten", "quelle": ["wp_zietlow", "diwop", "df_forum"] },
+      { "name": "Alexa Hennig von Lange", "zeit": "ab 1995", "sender": "Kabel 1 (München)", "quelle": ["wp_hennig"] }
+    ],
+    "mitwirkende_frueh": [
+      { "name": "Gerda Aurich", "rolle": "Kochtipps für Kinder", "quelle": ["wp_bbb"] },
+      { "name": "Tante Menne", "rolle": "Basteln", "quelle": ["wp_bbb"] }
+    ],
+    "hoerspiele": {
+      "text": "Zwölf eigene Bino-Hörspielkassetten, Autor Klaus-P. Weigand; erschienen auf einem Kiosk-Label des Berliner Verlags, der auch Benjamin Blümchen herausbrachte.",
+      "titel": ["Die geniale Käseformel", "Bino Pirato", "Die verspielte Mitternacht", "Die Wüstenprinzessin", "Die Inselforscher", "Die Geister sind weg", "Abenteuer im Perlensee", "Verzauberte Bilder", "Detektivbüro Bino und Partner", "Detektivbüro Bino und Partner Teil 2", "Die Reise zum Sandmann", "Der Gouda auf dem Meeresboden"],
+      "quelle": ["wp_bbb", "audiodramas", "hoerspielbaer"]
+    },
+    "danach": {
+      "text": "Laut englischer Wikipedia und Fernsehlexikon machte das alte Bino-Team bei RTL II mit 'Vampy' (1993–2001) weiter – wieder eine Puppe als Ansager zwischen Zeichentrickserien. Viele Tele-5-Serien liefen danach im Kabel-1-Bino oder bei Vampy.",
+      "quelle": ["enwp_tele5", "fs_vampy", "fs_special_tele5"]
+    }
+  },
+
+  "sendeplatz": {
+    "sender": "Tele 5 (1988–1992), danach Kabelkanal/Kabel 1 (1993–1998)",
+    "zeiten_je_jahr": [
+      { "jahr": "1988", "zeit": "Start am Sa 16.01.1988; rund eine Stunde. Genaue Uhrzeit nicht belegt.", "quelle": ["wp_bbb", "fs_bbb"] },
+      { "jahr": "1989 (bis 15.10.)", "zeit": "Montag bis Sonntag ca. 14:00–14:55 Uhr; dazu ein eigener 'Cartoons'-Block um 20:00 Uhr.", "quelle": ["yuma_ea", "yuma_rek"], "vertrauen": "fan", "hinweis": "Rekonstruktion einer Saber-Rider-Fanseite aus Programmzeitschriften und alten Videoaufnahmen" },
+      { "jahr": "1989 (ab 16.10.)", "zeit": "ab 16:30 Uhr, bald verlängert bis 18:30 Uhr; Wiederholung täglich 7:00 Uhr; 20-Uhr-Block entfällt.", "quelle": ["yuma_rek"], "vertrauen": "fan" },
+      { "jahr": "1990–1992", "zeit": "wächst auf ca. 4–5 Stunden täglich, vor- und nachmittags; zuletzt etwa 9 Uhr bis 18/19 Uhr (mit Unterbrechungen). Laut Fan-Forum wechselnde Anfangszeiten.", "quelle": ["fs_bbb", "enwp_tele5", "fs_bbb_community"], "vertrauen": "mittel" },
+      { "jahr": "1993–1998", "zeit": "Kabelkanal/Kabel 1, Sendezeiten im Einzelnen nicht belegt. Beispiel aus der Spätzeit: 'Volldampf voraus!' lief 1996 Sa/So vormittags und 1998 samstags 12:30 Uhr.", "quelle": ["fs_volldampf"], "vertrauen": "mittel" }
+    ],
+    "laenge": "anfangs etwa 60 Minuten, am Ende mehrere Stunden pro Tag",
+    "laenge_quelle": ["wp_bbb", "fs_bbb"],
+    "ablauf_einer_sendung": {
+      "text": "Bino (und später Lucy) moderierten mit einem menschlichen Partner aus dem Studio und kündigten die Serien an; zwischen den Folgen gab es kurze Studio-Szenen. Anfangs gab es Kochtipps (Gerda Aurich), Basteln (Tante Menne), Themensendungen (z. B. über Dian Fosseys Berggorillas zum Film 'Gorillas im Nebel'), Bastelshows und Sommerfeste; Kinder kamen als Studiogäste und gestalteten viel mit. Später wurde daraus vor allem ein langer Zeichentrickblock.",
+      "quelle": ["wp_bbb", "enwp_tele5", "fs_special_tele5"],
+      "fan_detail": { "text": "Ein Fan im Forum erinnert sich: morgens und nachmittags liefen jeweils zwei ganze Folgen und eine halbe als Lückenfüller (bis etwa 1995).", "quelle": ["fs_bbb_community"], "vertrauen": "fan" }
+    }
+  }
+}
