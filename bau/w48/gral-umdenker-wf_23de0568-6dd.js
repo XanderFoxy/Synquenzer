@@ -1,0 +1,16 @@
+export const meta = {
+  name: 'gral-umdenker',
+  description: 'Heiliger Gral: Bereich „Umdenker“ – Produkte, die ein altes Konzept neu gedacht und dadurch gewonnen haben',
+  phases: [{ title: 'Recherche' }],
+}
+const S = '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad'
+const A = S + '/arbeit/gral'
+const ZS = (k) => `ZWISCHENSPEICHERN (Pflicht): Fortschrittsdatei ${S}/_fortschritt/heiliger-gral--${k}.md – zuerst lesen, dort weitermachen, nach jedem Teilschritt aktualisieren; danach bash ${S}/sichern-einmal.sh (Fehler ignorieren).`
+const AUF = (teil, datei) => `${ZS(datei)}
+RECHERCHE „Umdenker – Innovationen, die ein bestehendes Konzept aus einer ganz neuen Richtung bedienbar gemacht haben“ für die App „Heiliger Gral“. Xander: „Ganz neue Gedankenansätze wie 3D ohne Brille (Nintendo 3DS) oder der Kodamo EssenceFM – der erste wirklich bedienbare FM-Synthesizer. Nicht nur Musikinstrumente: alles, wo ein Konzept, das schon immer funktioniert hat, durch eine Änderung so verbessert wurde, dass es aus einer anderen Richtung bedient werden kann, worauf vorher niemand kam – und genau das wurde das ausschlaggebende Argument gegenüber den Kontrahenten.“
+TEIL: ${teil}
+Mind. 20 Beispiele, jeweils belegt. Schreibe ${A}/daten/${datei}.json im Format der anderen Bereichsdateien (eine in ${A}/daten/ ansehen, falls vorhanden) mit zusätzlichen Feldern: {bereich, art:"umdenker", stand:"Nov 2026", kategorien:[{id, name (Feld/Produktart, z. B. „3D-Bildschirme“), warum_wichtig, gral:{produkt (der Umdenker), hersteller, jahr, preis_ca_eur (heute, falls erhältlich), warum, einzigartig:{was_nur_er_kann, gegenueber, beleg}, links:[{shop,url}]}, umdenken:{altes_konzept, neuer_ansatz, ausschlaggebendes_argument, was_daraus_wurde (Erfolg/Misserfolg ehrlich), erbe_heute (wer das heute am besten umsetzt – mit Kauf-Empfehlung falls sinnvoll)}, alternativen:[…], quellen:[{titel,url,art}], sicherheit}]}. WebSearch (Fachpresse, Wikipedia, Hersteller, Reddit). Eigene Worte, keine Affiliate-Links. JSON mit python3 prüfen. Antwort: 3 Zeilen.`
+return await parallel([
+  () => agent(AUF('Musik und Klang (z. B. Kodamo EssenceFM, Elektron Parameter-Locks, Ableton Session-Ansicht, Teenage Engineering OP-1/OP-Z, ROLI Seaboard/MPE, Auto-Tune, Roland TR-808 als Zufallserfolg, Akai MPC-Pads, Moog-Minimoog als tragbarer Synth, Walkman, Bose-Geräuschunterdrückung, Sonos Multiroom, Dirac/Raumkorrektur, Stem-Trennung per KI)', 'umdenker-musik'), { label: 'recherche:umdenker-musik', phase: 'Recherche' }),
+  () => agent(AUF('Technik und Alltag (z. B. Nintendo 3DS autostereoskopisch, Nintendo Wii-Fernbedienung, iPhone Multitouch, Dyson Zyklon/Airwrap, Roomba, Kindle/E-Ink, GoPro, Instant Pot, Nespresso-Kapsel, Nest-Thermostat, Oura-Ring, Framework-Laptop modular, Fairphone, Tesla Over-the-Air, Apple Watch Sturzerkennung, Insta360 unsichtbarer Selfie-Stick, DJI faltbare Drohne, Theragun, Heißluftfritteuse, Thermomix, Air-Tags/Find-My-Netz, E-Scooter-Sharing)', 'umdenker-technik'), { label: 'recherche:umdenker-technik', phase: 'Recherche' }),
+])

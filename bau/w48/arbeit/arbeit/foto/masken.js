@@ -211,6 +211,7 @@ function teilHaut(c, p) {
       for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) {
         if (j < 0 || drin[j] || darf[j] <= 0.12 || L[j] < 0.025) continue;
         if (Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]) > kante) continue;
+        if (Math.min(L[i], L[j]) < 0.42 * Math.max(L[i], L[j])) continue;   // harter Helligkeits-Sprung in einem Pixel (Haaransatz), weicher Schatten geht durch
         if (md(j) > grenze(j)) continue;
         drin[j] = 1; stapel[sp++] = j;
       }
