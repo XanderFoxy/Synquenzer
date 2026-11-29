@@ -22,3 +22,4 @@ Start: 2026-11-29
 ## Nächster Schritt
 - Stichprobe prüfen; dann von Hand: geld-und-amt/{geld-ueberblick,amt-und-schriftverkehr,_moc}, beziehungen/{menschen-als-rollen,_moc}, gesundheit-und-psyche/_moc, alltag/_moc, ich/_moc, 30-wissen/_moc; dann Lint + Datenschutz-grep
 - ERLEDIGT von Hand: geld-und-amt/amt-und-schriftverkehr.md, geld-und-amt/geld-ueberblick.md (quellen noch per Lint füllen)
+- ERLEDIGT von Hand: beziehungen/{menschen-als-rollen,_moc}, gesundheit-und-psyche/_moc, geld-und-amt/_moc (Titel 'Geld, Amt und Recht'), alltag/_moc. Nächster: ich/_moc, 30-wissen/_moc, dann Lint (quellen füllen, Links, Größen, Datenschutz)

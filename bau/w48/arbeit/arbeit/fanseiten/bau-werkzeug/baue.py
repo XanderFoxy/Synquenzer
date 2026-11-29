@@ -1,5 +1,6 @@
 # Fanseiten-Baukasten: baut aus daten/<thema>.json + themen/<thema>.json + kern/ einen fertigen Ordner <thema>/.
 # Aufruf: python3 -I bau-werkzeug/baue.py <fanseiten-ordner> [thema ...]   (ohne Thema: alle in themen/)
+KURZ = {'garfield': 'https://garfield-lexikon.pages.dev/', 'alf': 'https://alf-lexikon.pages.dev/', 'achtziger': 'https://80er-serien.pages.dev/', 'bimbambino': 'https://bim-bam-bino.pages.dev/'}
 import json, os, sys, shutil, hashlib, subprocess, re, html
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HIER)
@@ -68,7 +69,7 @@ def baue(F, thema, alle_themen):
     geschwister = []
     for t in alle_themen:
         tt = json.load(open(os.path.join(F, 'themen', t + '.json')))
-        geschwister.append({'id': t, 'titel': tt['kurzname'], 'url': '../%s/' % t, 'icon': '../%s/icon-192.png' % t})
+        geschwister.append({'id': t, 'titel': tt['kurzname'], 'url': KURZ.get(t, '../%s/' % t), 'icon': KURZ.get(t, '../%s/' % t) + 'icon-192.png'})
     start = {'id': thema, 'titel': norm['titel'], 'untertitel': norm['untertitel'], 'stand': norm['stand'], 'hinweis': norm['hinweis'],
              'anzahl': gesamt, 'bereiche': bereiche_meta, 'kacheln': kacheln, 'wusstest': norm['wusstest'], 'geschwister': geschwister,
              'kachelfarben': T['kachelfarben'], 'genrefarben': T.get('genrefarben'), 'genresymbole': T.get('genresymbole'),

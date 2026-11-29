@@ -1,7 +1,7 @@
 # Rohdaten daten/achtziger.json -> Normformat fanseite-1 (mit Block "serien")
 from fs_hilfe import Seite, satz
 
-FANSEITE = {'garfield-freunde': '../garfield/', 'alf': '../alf/'}
+FANSEITE = {'garfield-freunde': 'https://garfield-lexikon.pages.dev/', 'alf': 'https://alf-lexikon.pages.dev/'}
 GENRE_SYMBOL = {'Action': 'blitz', 'Drama': 'maske', 'Familie': 'haus', 'Komödie': 'lachen', 'Krimi': 'lupe',
                 'Science-Fiction': 'rakete', 'Zeichentrick': 'pinsel'}
 
