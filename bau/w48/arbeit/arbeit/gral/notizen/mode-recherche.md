@@ -100,3 +100,24 @@
 - Koi Footwear (UK, viel vegan): Bewertungen 4,6-4,8, Größe eher größer bestellen, 6 Monate Garantie
   https://www.koifootwear.com/products/deathwatch-trident-platform-boots
   https://www.koifootwear.com/pages/faq
+## Gothic/Dark
+- Ann Demeulemeester (Antwerpen): neu ~1.335 $ Weste bis 5.315 $ Perfecto (Antonioli), gebraucht ab ~600 $ (Vestiaire)
+  https://antonioli.eu/en-hk/collections/designer-ann-demeulemeester
+- Devil Fashion (China, Polyester/Polyamid): Samt-Frack ~137 $, Weste ~80 $, Kunstlederjacke ~250 $; Trustpilot DarkinCloset gemischt (Händler)
+  https://www.ebay.com/itm/173847882920
+  https://uk.trustpilot.com/review/darkincloset.com?page=4
+  https://americangothictimes.com/best-gothic-clothing-brands/
+- Killstar (okkult, ordentliche Verarbeitung), Tripp NYC (funktionale Hardware)
+  https://gothicmood.com/mens-goth-style-guide-how-to-dress-dark-bold-gothic/
+- Shibori Threads, Kreepsville 666, Sourpuss; Olivier Theyskens Boloria 2026
+  https://fashionunited.com/news/fashion/gothic-aesthetic-a-dominant-trend/2025091968310
+  https://fuga-studios.com/en/blogs/journal/mall-goth-clothing-brands
+## Techwear
+- Acronym (Errolson Hugh, Michaela Sachenbacher, München/Berlin, 1994/1999): J1A-GT gebraucht 1.100-2.300 $
+  https://hypebeast.com/2020/8/acronym-errolson-hugh-company-history-behind-the-hype-video
+  https://www.grailed.com/drycleanonly/master-class-acronym
+- Guerrilla Group (Taiwan, 5 Gründer inkl. Andrew Chen, Militär->Alltag, Sci-Fi)
+  https://hbx.com/brands/guerrilla-group
+- Enfin Leve = Taobao, "tech look" (r/techwearclothing 2019); Black Tailor evtl. Dropshipping (Community-Tabelle)
+  https://red.ks32.dev/r/techwearclothing/comments/dax58g/weekly_simple_question_thread_bst
+  https://highsnobiety.com/p/techwear-diy

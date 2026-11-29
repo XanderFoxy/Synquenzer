@@ -35,6 +35,9 @@ NETZ_BIBEL = re.compile(
     r'Weisheit|Bar|Baruch|Henoch|Jubiläen|Sanhedrin|Avot|Abot|Berachot|Brachot|Schabbat|Shabbat|Joma|Yoma|Pesachim|'
     r'Megilla|Sota|Gittin|Ketubbot|Kidduschin|Baba|Bava|Mischna|Tosefta|Midrasch|Rabba|Pirke|Pirqe)\.?\s*$')
 NETZ_KETTE = re.compile(r'^\s*(?:[,;]|und|sowie|f\.|ff\.|bzw\.)?\s*$')
+NETZ_DEIXIS = re.compile(r'^\s*(?:Das|Dies|Diese[rs]?|Der Vers|Die Verse|Die Stelle|Hier|Er|Sie|Damit|Dazu|Darin|'
+                         r'Spannung|Widerspruch|Gegenstimme|Abrogation|Aufhebung|Zahlenspannung|Innerkoranisch)\b'
+                         r'|\b(?:die(?:se)? Stelle|der Vers|dieser Vers|die Verse hier|hier)\b')
 NETZ_RANG = {'a': 0, 'w': 1, 'g': 2, 'b': 3}
 NETZ_Z = Counter()
 
@@ -85,16 +88,31 @@ def leit_sure(kz, basis):
     return best or max(z, key=lambda g: z[g])
 
 
+NETZ_ORD = re.compile(r'\s+(?:Jh|Jahrh|Mose|Kor|Buch|Sure|Vers|Teil|Kapitel|Makk|Sam|Kön|Chr|Thess|Tim|Petr|Joh|Jahrhundert)')
+
+
 def netz_saetze(t):
-    """Text in Sätze teilen (Abkürzungen wie „vgl.“, „z. B.“ beenden keinen Satz)."""
+    """Text in Sätze teilen. Anders als satz_grenzen() endet ein Satz auch nach einer Versangabe („… wie 9:5. In …“);
+    Abkürzungen („vgl.“, „z. B.“) und Ordnungszahlen („18. Jh.“, „1. Mose“) beenden keinen Satz."""
     out = []
     for p in re.split(r'\n{2,}', t or ''):
         a = 0
-        for g in satz_grenzen(p) + [len(p)]:
-            x = p[a:g].strip()
+        for m in re.finditer(r'[.!?…]["“”»‘’)]*\s+(?=[A-ZÄÖÜ„‚(\d])', p):
+            wort = re.search(r'([\wÄÖÜäöüß]+)\.?["“”»‘’)]*$', p[:m.start() + 1])
+            w = wort[1] if wort else ''
+            if p[m.start()] == '.':
+                if w.lower() in ABK or (len(w) == 1 and w.isalpha()):
+                    continue
+                if w.isdigit() and (NETZ_ORD.match(p, m.end() - 1) or not re.search(r':\d+$', p[:m.start()]) and len(w) <= 2
+                                    and re.match(r'\s+[A-ZÄÖÜ][a-zäöüß]+\s+\d', p[m.end() - 1:])):
+                    continue
+            x = p[a:m.end()].strip()
             if x:
                 out.append(x)
-            a = g
+            a = m.end()
+        x = p[a:].strip()
+        if x:
+            out.append(x)
     return out
 
 
@@ -170,12 +188,28 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
         gesehen = set()
         for fld in ('text', 'psy', 'wiss', 'vgl', 'frage'):
             for satz in netz_saetze(e.get(fld, '')):
-                for z4 in netz_refs(satz, vz):
+                refs = netz_refs(satz, vz)
+                if not refs:
+                    continue
+                im_anker = lambda z: any(z[0] == su and a0 <= z[1] <= b0 for (su, a0, b0) in e['teile'])
+                fremd = []
+                for z4 in refs:
+                    if not im_anker(z4) and z4[:2] not in [f[:2] for f in fremd]:
+                        fremd.append(z4)
+                # Wer steht mit wem in Spannung? Nennt der Satz den Vers der Notiz selbst, zeigt er auf ihn
+                # („Das …“, „Spannung: …“) oder nennt er nur eine Stelle, gilt die Beziehung zum Vers der Notiz.
+                # Nennt er genau zwei andere Stellen, gilt sie zwischen diesen beiden. Bei mehr bleibt es beim „Bezug“.
+                zum_anker = (len(fremd) < len(refs) and any(im_anker(z) for z in refs)) or len(fremd) == 1 or NETZ_DEIXIS.match(satz)
+                for z4 in fremd:
                     z, art = z4[:3], netz_art(satz, z4[3])
-                    if any(z[0] == su and a0 <= z[1] <= b0 for (su, a0, b0) in e['teile']):
-                        continue
                     gesehen.add(ref_text(z))
                     x = netz_auszug(satz) if art != 'b' else ''
+                    if art != 'b' and not zum_anker:
+                        if len(fremd) == 2:
+                            y = fremd[1] if z4 is fremd[0] else fremd[0]
+                            kante((z[0], z[1], z[1]), y[:3], qi, art, x)
+                        art = 'b'
+                        x = ''
                     for teil in e['teile']:
                         if art != 'b':        # „Bezug“ vorwärts steht schon als Querverweis in der Notiz
                             kante((teil[0], teil[1], teil[1]), z, qi, art, x)
@@ -241,15 +275,17 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
     for nr in range(1, 115):
         v_out, q_lok, q_map, g_lok, g_map, vg = {}, [], {}, [], {}, {}
 
-        def lok_q(qi):
+        def lok_q(qi, art):
             if qi not in q_map:
                 q_map[qi] = len(q_lok)
-                q_lok.append(quellen[qi])
+                q_lok.append({k: v for k, v in quellen[qi].items() if k != 'gg'})
+            if art != 'b' and quellen[qi].get('gg'):
+                q_lok[q_map[qi]]['gg'] = quellen[qi]['gg']
             return q_map[qi]
         for a in range(1, vz[nr] + 1):
             ks = kanten.get((nr, a))
             if ks:
-                liste_k = sorted(([art, zr, lok_q(qi), satz] for (zr, qi), (art, satz) in ks.items()),
+                liste_k = sorted(([art, zr, lok_q(qi, art), satz] for (zr, qi), (art, satz) in ks.items()),
                                  key=lambda x: (NETZ_RANG[x[0]], tuple(int(p) for p in re.split('[:-]', x[1])[:2]), x[2]))
                 v_out[str(a)] = [x if x[3] else x[:3] for x in liste_k]
             for gi, g in enumerate(gruppen):

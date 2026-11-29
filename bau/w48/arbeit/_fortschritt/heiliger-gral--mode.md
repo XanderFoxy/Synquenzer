@@ -7,7 +7,7 @@ Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Uhren < 300 €
 - [x] Avantgarde-Uhren
 - [x] Sneaker/Stiefel extravagant
-- [ ] Gothic/Dark-Fashion-Labels
+- [x] Gothic/Dark-Fashion-Labels + Techwear
 - [ ] Schmuck/Accessoires
 - [ ] Sonnenbrillen
 - [ ] Hemden/Shirts

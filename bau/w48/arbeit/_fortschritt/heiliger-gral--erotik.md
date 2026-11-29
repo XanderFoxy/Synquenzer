@@ -21,3 +21,6 @@ Erledigt:
 - Reinigung: dm/Apotheken Umschau: Wasser+milde Seife, gruendlich trocknen, keine Waerme, TPE poroes, kein Silikon-Gleitgel auf Sleeves, Kondom pro Person bei geteiltem Toy.
 - Reddit/Presse: Satisfyer Pro 2 (Budget-Konsens), Magic Wand, Womanizer, Lelo Sona; Tenga Flip Zero (Groesse beachten), Arcwave Voy, Tenga Egg Einstieg.
 Status: Recherche weitgehend fertig -> JSON schreiben.
+- Durex Slide & Ride: dm 17,95 (vorher 24,95), Rossmann 29,99. Arcwave Voy ca. 75-99 (Geizhals), Silikon, TAS 8 Stufen, ohne Akku. Womanizer Premium 2 ab ca. 124 (billiger.de). Satisfyer Pro 2 ab ca. 30.
+- Fun Factory: Marke 2024 verkauft (Wikipedia) -> Herkunft pruefen.
+- [x] Recherche fertig. Naechster Schritt: Generator-Skript arbeit/gral/_gen_erotik.py -> erotik-ab18.json

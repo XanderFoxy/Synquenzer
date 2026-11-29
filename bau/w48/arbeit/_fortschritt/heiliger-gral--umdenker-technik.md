@@ -54,3 +54,12 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - Nespresso 2025: +6,0% organisch, Vertuo Treiber, Europa Marktanteil unter Druck (Nestle FY2025); ~7 Mrd € Umsatz (drweb)
 - Insta360 X6: 12.08.2026, 669,99/699,99$, 2x 1"-aequiv. Sensoren, 8K (techradar insta360-x6-review, insta360.com/blog/insta360-x6-launch.html); DJI Osmo 360 II 13.08.2026
 - DJI Mini 5 Pro: 799 € (Fly More 999/1129), 1"-50MP, 249,9 g (notebookcheck 1115841, t3)
+- tado X Starter Kit UVP 159,99 €, oft 79-150 €; Matter/Thread, Abo fuer Auto-Assist (nextpit tado-x-test, tink matter test)
+- Theragun Pro Plus: Okt 2023, 599$/549£ (t3 review, cnn underscored); Hypervolt 2 halb so teuer
+- Thermomix TM7 1549 vs Monsieur Cuisine Smart 499 € (oft 379), netzwelt TM7 1,2 / MC Smart 2,2; test.de 9 Geraete inkl. TM7 (test.de Kuechenmaschinen-mit-Kochfunktion 4946388)
+- Dyson vs Hoover: 1996 Dyson 29,7% vs Hoover 16,3% Wert; Triple Vortex 1999; Patents Court 03.10.2000 Verletzung; 4 Mio £ Schadenersatz (designweek 2002 digest-759, lawgazette 21441, cms.law)
+- iPhone: 3 Mrd ausgeliefert 31.07.2025 (9to5mac 2025/07/31)
+- Roomba: 18.09.2002, 199,95$ (media.irobot.com 2002-09-18), IEEE "How Roomba got its vacuum" (Preis halbieren unmoeglich), >40 Mio Roboter (irobot.co.uk history)
+- Instant Pot: Prime Day 2016 215.000 Stueck, keine TV-Werbung, Facebook-Gruppe (npr 2017/01/18, cnbc 2018/11/26)
+- GoPro: 2002 gegr., 35mm HERO Sep 2004 Handgelenk, Umsatz 2004 150.000$ (wikipedia GoPro, IEEE hall of fame gopro hero)
+NAECHSTER SCHRITT: restl. Kurzchecks (Find My 2019, E-Scooter DE 2019, Galaxy Ring?), dann JSON schreiben
