@@ -108,7 +108,7 @@ S('glam_rock', 'Glam Rock', 1971, 'London, Großbritannien', ['hard_rock', 'rock
 S('dub', 'Dub', 1968, 'Kingston, Jamaika', ['reggae'],
   'Der Toningenieur wird zum Künstler: Er zerlegt fertige Reggae-Aufnahmen, lässt den Gesang weg, schiebt Bass und Schlagzeug nach vorn und taucht einzelne Spuren in Echo und Hall.',
   ['Mischpult als Instrument (Spuren live ein- und ausblenden)', 'Bandecho und Federhall', 'Mehrspur-Tonband', 'Instrumental-Rückseiten von Singles („Versions“)'],
-  [('Lee „Scratch“ Perry & The Upsetters', 'Blackboard Jungle Dub', 1973), ('King Tubby', 'King Tubby Meets the Upsetter at the Grass Roots of Dub', 1974)],
+  [('Lee „Scratch“ Perry & The Upsetters', 'Blackboard Jungle Dub', 1973)],
   [("King Tubbys Meets Rockers Uptown", 'Augustus Pablo', 1976)],
   ['de:Dub (Musik)', 'en:Dub music']),
 
@@ -189,7 +189,7 @@ S('hip_hop', 'Hip-Hop', 1973, 'New York (Bronx), USA', ['funk', 'soul', 'disco',
    ('Ms. Jackson', 'OutKast', 2000), ('Lose Yourself', 'Eminem', 2002), ('Where Is the Love?', 'The Black Eyed Peas', 2003),
    ('Thrift Shop', 'Macklemore & Ryan Lewis feat. Wanz', 2012), ('Humble', 'Kendrick Lamar', 2017), ('Not Like Us', 'Kendrick Lamar', 2024)],
   ['de:Hip-Hop', 'en:Hip-hop music'],
-  hinweis='Der DJ DJ Kool Herc brachte die Sound-System-Tradition aus Jamaika in die Bronx.'),
+  hinweis='DJ Kool Herc brachte die Sound-System-Tradition aus Jamaika in die Bronx.'),
 
 S('hi_nrg', 'Hi-NRG', 1980, 'USA (San Francisco, New York) und Großbritannien', ['disco', 'eurodisco'],
   'Disco wird schneller, härter und elektronischer: pochende Achtel-Bässe aus dem Sequenzer, Drumcomputer und dramatischer Gesang. Erst Sound der Schwulenclubs, dann über britische Hitfabriken in allen Hitparaden.',

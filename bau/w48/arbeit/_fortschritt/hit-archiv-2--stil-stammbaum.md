@@ -7,5 +7,6 @@ Bauordner: arbeit/musik/_bau_stile/
   berechnet weiterentwicklung = Umkehr von wurzeln, gleicht typische_hits mit Charts ab (chart_id, chart_jahr), prüft Kanten, schreibt stile.json.
   Keine Produktnamen in technik (generisch: Drumcomputer, Bass-Synthesizer ...). quellen = Wikipedia-Artikel (de:/en:).
 - 3. erledigt: basis.py, teil1.py (26 Stile: ragtime..folk_rock)
+- 4. erledigt: teil2.py (25 Stile: rocksteady..post_punk)
 ## Nächster Schritt
-- teil2.py schreiben (rocksteady..post_punk)
+- teil3.py schreiben (two_tone..trip_hop, 25 Stile)
