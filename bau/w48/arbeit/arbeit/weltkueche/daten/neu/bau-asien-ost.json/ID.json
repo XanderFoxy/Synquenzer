@@ -1,13 +1,23 @@
 {
- "land": "Indonesien", "iso2": "ID",
+ "land": "Indonesien",
+ "iso2": "ID",
  "referenz": {
   "name_des_gerichts": "Nasi goreng",
   "schon_vorhanden": true,
-  "warum": "Indonesien hat 2018 durch sein Tourismusministerium fünf Nationalgerichte benannt: Soto, Rendang, Sate, Nasi goreng und Gado-Gado. Von diesen ist Nasi goreng das Gericht, das auf allen Inseln im Alltag gegessen wird und im Ausland – besonders in den Niederlanden und in Deutschland – am bekanntesten ist. Ehrlich zum Streit: Rendang wurde 2011 in einer großen internationalen Leserumfrage zum köstlichsten Gericht der Welt gewählt, und 2014 hatte die Regierung den Reiskegel Tumpeng zur „nationalen kulinarischen Ikone“ erklärt; Tumpeng ist aber eine festliche Anrichteweise für Zeremonien, kein Alltagsgericht.",
+  "warum": "Indonesien hat zwei amtliche Festlegungen: 2014 erklärte das Ministerium für Tourismus und Kreativwirtschaft den Reiskegel Tumpeng zum Nationalgericht, weil er die vielen Regionalküchen verbinde; 2018 benannte das Tourismusministerium zusätzlich fünf Nationalgerichte: Soto, Rendang, Sate, Nasi goreng und Gado-Gado. Als Referenzgericht wird hier Nasi goreng geführt, weil es als einziges dieser Gerichte auf allen Inseln im Alltag gegessen wird und im Ausland – besonders in den Niederlanden und in Deutschland – am bekanntesten ist. Ehrlich zum Streit: Tumpeng ist das formell zuerst benannte Nationalgericht, aber eine festliche Anrichteweise für Zeremonien und kein Alltagsessen (es ist unten als eigenes Gericht aufgenommen); Rendang wurde 2011 in einer großen internationalen Leserumfrage zum köstlichsten Gericht der Welt gewählt.",
   "quelle": [
-   {"titel": "National dish – Wikipedia (englisch), Abschnitt Indonesia", "url": "https://en.wikipedia.org/wiki/National_dish"},
-   {"titel": "Nasi goreng – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Nasi_goreng"},
-   {"titel": "Tumpeng – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Tumpeng"}
+   {
+    "titel": "National dish – Wikipedia (englisch), Abschnitt Indonesia",
+    "url": "https://en.wikipedia.org/wiki/National_dish"
+   },
+   {
+    "titel": "Nasi goreng – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Nasi_goreng"
+   },
+   {
+    "titel": "Tumpeng – Wikipedia (englisch)",
+    "url": "https://en.wikipedia.org/wiki/Tumpeng"
+   }
   ]
  },
  "korrekturen": [],
@@ -26,24 +36,87 @@
     "Mit rohen Schalotten, Chili und Lontong servieren"
    ],
    "beruehmte_versionen": [
-    {"wer": "Madura (Insel vor Ostjava)", "was": "Heimat der am weitesten verbreiteten Sate-Art; Händler aus Madura verkaufen sie in ganz Indonesien."}
+    {
+     "wer": "Madura (Insel vor Ostjava)",
+     "was": "Heimat der am weitesten verbreiteten Sate-Art; Händler aus Madura verkaufen sie in ganz Indonesien."
+    }
    ],
    "zutaten": [
-    {"menge": 700, "einheit": "g", "zutat": "Hähnchenschenkel ohne Knochen, in 2 cm großen Stücken"},
-    {"menge": 4, "einheit": "EL", "zutat": "Kecap manis (süße Sojasauce, für die Marinade)"},
-    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch, gepresst"},
-    {"menge": 1, "einheit": "TL", "zutat": "gemahlener Koriander"},
-    {"menge": 1, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 200, "einheit": "g", "zutat": "rohe, geschälte Erdnüsse"},
-    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch (für die Sauce)"},
-    {"menge": 2, "einheit": "Stück", "zutat": "rote Chilischoten"},
-    {"menge": 4, "einheit": "Stück", "zutat": "Schalotten (2 für die Sauce, 2 zum Servieren)"},
-    {"menge": 2, "einheit": "EL", "zutat": "Palmzucker"},
-    {"menge": 2, "einheit": "EL", "zutat": "Kecap manis (für die Sauce)"},
-    {"menge": 1, "einheit": "EL", "zutat": "Limettensaft"},
-    {"menge": 300, "einheit": "ml", "zutat": "Wasser"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 24, "einheit": "Stück", "zutat": "Bambusspieße, gewässert"}
+    {
+     "menge": 700,
+     "einheit": "g",
+     "zutat": "Hähnchenschenkel ohne Knochen, in 2 cm großen Stücken"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Kecap manis (süße Sojasauce, für die Marinade)"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch, gepresst"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Koriander"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "rohe, geschälte Erdnüsse"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch (für die Sauce)"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "rote Chilischoten"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Schalotten (2 für die Sauce, 2 zum Servieren)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Palmzucker"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Kecap manis (für die Sauce)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Limettensaft"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 24,
+     "einheit": "Stück",
+     "zutat": "Bambusspieße, gewässert"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -57,8 +130,14 @@
    "zeit_min": 90,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Wikipedia (en): Satay", "url": "https://en.wikipedia.org/wiki/Satay"},
-    {"titel": "Wikipedia (de): Satay", "url": "https://de.wikipedia.org/wiki/Satay"}
+    {
+     "titel": "Wikipedia (en): Satay",
+     "url": "https://en.wikipedia.org/wiki/Satay"
+    },
+    {
+     "titel": "Wikipedia (de): Satay",
+     "url": "https://de.wikipedia.org/wiki/Satay"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Als „Satay“ mit Erdnusssauce in Restaurants, Imbissen und Supermärkten auf allen Kontinenten bekannt."
@@ -77,28 +156,107 @@
     "Am Tisch mit Limettensaft und Sojasauce nachwürzen"
    ],
    "beruehmte_versionen": [
-    {"wer": "Lamongan (Ostjava)", "was": "Stadt, deren klare gelbe Hühner-Soto mit Koya-Pulver in ganz Indonesien verbreitet ist."}
+    {
+     "wer": "Lamongan (Ostjava)",
+     "was": "Stadt, deren klare gelbe Hühner-Soto mit Koya-Pulver in ganz Indonesien verbreitet ist."
+    }
    ],
    "zutaten": [
-    {"menge": 1.2, "einheit": "kg", "zutat": "Hähnchenschenkel mit Knochen"},
-    {"menge": 2.5, "einheit": "l", "zutat": "Wasser"},
-    {"menge": 6, "einheit": "Stück", "zutat": "Schalotten"},
-    {"menge": 4, "einheit": "Zehen", "zutat": "Knoblauch"},
-    {"menge": 1, "einheit": "Stück", "zutat": "frische Kurkuma (ca. 4 cm) oder 1 TL gemahlene"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Ingwer (ca. 3 cm)"},
-    {"menge": 4, "einheit": "Stück", "zutat": "Kemirinüsse oder Macadamianüsse"},
-    {"menge": 1, "einheit": "TL", "zutat": "gemahlener Koriander"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Zitronengrasstangen, angedrückt"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Galgant (ca. 3 cm), in Scheiben"},
-    {"menge": 4, "einheit": "Blatt", "zutat": "Kaffirlimettenblätter"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 2, "einheit": "EL", "zutat": "Öl"},
-    {"menge": 100, "einheit": "g", "zutat": "Glasnudeln, eingeweicht"},
-    {"menge": 150, "einheit": "g", "zutat": "Sojasprossen"},
-    {"menge": 4, "einheit": "Stück", "zutat": "Eier, hart gekocht"},
-    {"menge": 4, "einheit": "EL", "zutat": "Röstschalotten"},
-    {"menge": 2, "einheit": "Stück", "zutat": "Limetten"},
-    {"menge": 1, "einheit": "Bund", "zutat": "Selleriegrün oder Lauchzwiebeln"}
+    {
+     "menge": 1.2,
+     "einheit": "kg",
+     "zutat": "Hähnchenschenkel mit Knochen"
+    },
+    {
+     "menge": 2.5,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 6,
+     "einheit": "Stück",
+     "zutat": "Schalotten"
+    },
+    {
+     "menge": 4,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "frische Kurkuma (ca. 4 cm) oder 1 TL gemahlene"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ingwer (ca. 3 cm)"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Kemirinüsse oder Macadamianüsse"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Koriander"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zitronengrasstangen, angedrückt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Galgant (ca. 3 cm), in Scheiben"
+    },
+    {
+     "menge": 4,
+     "einheit": "Blatt",
+     "zutat": "Kaffirlimettenblätter"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Öl"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Glasnudeln, eingeweicht"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Sojasprossen"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Eier, hart gekocht"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Röstschalotten"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Limetten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Selleriegrün oder Lauchzwiebeln"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -112,8 +270,14 @@
    "zeit_min": 80,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Wikipedia (en): Soto (food)", "url": "https://en.wikipedia.org/wiki/Soto_(food)"},
-    {"titel": "Wikipedia (en): Indonesian cuisine", "url": "https://en.wikipedia.org/wiki/Indonesian_cuisine"}
+    {
+     "titel": "Wikipedia (en): Soto (food)",
+     "url": "https://en.wikipedia.org/wiki/Soto_(food)"
+    },
+    {
+     "titel": "Wikipedia (en): Indonesian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Indonesian_cuisine"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Indonesien und den Nachbarländern allgegenwärtig, außerhalb Südostasiens kaum bekannt."
@@ -133,26 +297,106 @@
    ],
    "beruehmte_versionen": [],
    "zutaten": [
-    {"menge": 200, "einheit": "g", "zutat": "Langbohnen oder grüne Bohnen"},
-    {"menge": 200, "einheit": "g", "zutat": "Weißkohl, in Streifen"},
-    {"menge": 150, "einheit": "g", "zutat": "Sojasprossen"},
-    {"menge": 200, "einheit": "g", "zutat": "Blattspinat"},
-    {"menge": 4, "einheit": "Stück", "zutat": "festkochende Kartoffeln, gekocht"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Salatgurke"},
-    {"menge": 200, "einheit": "g", "zutat": "fester Tofu"},
-    {"menge": 200, "einheit": "g", "zutat": "Tempeh"},
-    {"menge": 4, "einheit": "Stück", "zutat": "Eier, hart gekocht"},
-    {"menge": 200, "einheit": "g", "zutat": "rohe Erdnüsse"},
-    {"menge": 2, "einheit": "Zehen", "zutat": "Knoblauch"},
-    {"menge": 2, "einheit": "Stück", "zutat": "rote Chilischoten"},
-    {"menge": 2, "einheit": "EL", "zutat": "Palmzucker"},
-    {"menge": 1, "einheit": "EL", "zutat": "Tamarindenpaste"},
-    {"menge": 2, "einheit": "EL", "zutat": "Kecap manis"},
-    {"menge": 250, "einheit": "ml", "zutat": "warmes Wasser"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 100, "einheit": "ml", "zutat": "Öl zum Braten"},
-    {"menge": 50, "einheit": "g", "zutat": "Krabbenchips (Kerupuk), frittiert"},
-    {"menge": 3, "einheit": "EL", "zutat": "Röstschalotten"}
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Langbohnen oder grüne Bohnen"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Weißkohl, in Streifen"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Sojasprossen"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Blattspinat"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "festkochende Kartoffeln, gekocht"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Salatgurke"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "fester Tofu"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Tempeh"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Eier, hart gekocht"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "rohe Erdnüsse"
+    },
+    {
+     "menge": 2,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "rote Chilischoten"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Palmzucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Tamarindenpaste"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Kecap manis"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "warmes Wasser"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Öl zum Braten"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Krabbenchips (Kerupuk), frittiert"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Röstschalotten"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -166,8 +410,14 @@
    "zeit_min": 50,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Wikipedia (en): Gado-gado", "url": "https://en.wikipedia.org/wiki/Gado-gado"},
-    {"titel": "Wikipedia (de): Gado-Gado", "url": "https://de.wikipedia.org/wiki/Gado-Gado"}
+    {
+     "titel": "Wikipedia (en): Gado-gado",
+     "url": "https://en.wikipedia.org/wiki/Gado-gado"
+    },
+    {
+     "titel": "Wikipedia (de): Gado-Gado",
+     "url": "https://de.wikipedia.org/wiki/Gado-Gado"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In den Niederlanden verbreitet, sonst außerhalb Südostasiens nur bei Kennern bekannt."
@@ -176,7 +426,7 @@
    "name": "Bakso (Fleischbällchen-Suppe)",
    "original": "Bakso",
    "kurz": "Federnd-feste Rindfleischbällchen in klarer, würziger Brühe mit Nudeln, Tofu und Röstschalotten, nachgewürzt mit Sambal, süßer Sojasauce und Essig – Indonesiens liebster Snack vom Straßenkarren.",
-   "herkunft": "Bakso geht auf die Küche chinesischer Einwanderer zurück; der Name stammt aus dem südchinesischen Hokkien, in dem „bak“ Fleisch bedeutet. Ursprünglich aus Schweinefleisch, wird Bakso im überwiegend muslimischen Indonesien heute meist aus Rindfleisch gemacht. Verkauft wird es von fliegenden Händlern, die ihre Karren durch die Straßen schieben, und in eigenen Lokalen; bekannte Stile kommen aus Malang und Solo. In einer Rede in Jakarta 2010 zählte der damalige US-Präsident Barack Obama, der als Kind in Indonesien gelebt hatte, Bakso zu seinen indonesischen Lieblingsspeisen.",
+   "herkunft": "Bakso geht auf die Küche chinesischer Einwanderer zurück; der Name stammt aus dem südchinesischen Hokkien und bedeutet dort etwa „lockeres Hackfleisch“. Ursprünglich aus Schweinefleisch, wird Bakso im überwiegend muslimischen Indonesien heute meist aus Rindfleisch gemacht. Verkauft wird es von fliegenden Händlern, die ihre Karren durch die Straßen schieben, und in eigenen Lokalen; bekannte Stile kommen aus Malang und Solo. In einer Rede in Jakarta 2010 zählte der damalige US-Präsident Barack Obama, der als Kind in Indonesien gelebt hatte, Bakso zu seinen indonesischen Lieblingsspeisen.",
    "urrezept": "Rindfleisch wird sehr fein zu einer Masse zerkleinert, mit Stärke, Knoblauch, Salz und Eiweiß kräftig geknetet, damit die Bällchen fest und federnd werden, und in siedendem Wasser gegart. Serviert werden sie in einer klaren Rinderbrühe mit gelben Nudeln oder Glasnudeln, Tofu, Pak Choi, Selleriegrün und Röstschalotten. Am Tisch würzt jeder mit Sambal, Kecap manis, Essig und Tomatensauce nach.",
    "heute": "Es gibt riesige Bakso mit Ei- oder Fleischfüllung, Bakso mit Knorpel (Bakso urat) und frittierte Varianten. Tiefgekühlte Bakso sind in jedem Supermarkt zu haben.",
    "echt_tipps": [
@@ -186,24 +436,87 @@
     "Brühe aus Rinderknochen mit Röstknoblauch"
    ],
    "beruehmte_versionen": [
-    {"wer": "Malang (Ostjava)", "was": "Bekannt für Bakso mit vielen Beilagen wie gefülltem Tofu und frittierten Teigtaschen."}
+    {
+     "wer": "Malang (Ostjava)",
+     "was": "Bekannt für Bakso mit vielen Beilagen wie gefülltem Tofu und frittierten Teigtaschen."
+    }
    ],
    "zutaten": [
-    {"menge": 500, "einheit": "g", "zutat": "mageres Rindfleisch, gekühlt"},
-    {"menge": 60, "einheit": "g", "zutat": "Tapiokastärke"},
-    {"menge": 1, "einheit": "Stück", "zutat": "Eiweiß"},
-    {"menge": 4, "einheit": "Zehen", "zutat": "Knoblauch (2 für die Bällchen, 2 für die Brühe)"},
-    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 0.5, "einheit": "TL", "zutat": "weißer Pfeffer"},
-    {"menge": 100, "einheit": "g", "zutat": "Eiswürfel oder Eiswasser"},
-    {"menge": 1, "einheit": "kg", "zutat": "Rinderknochen (für die Brühe)"},
-    {"menge": 2.5, "einheit": "l", "zutat": "Wasser"},
-    {"menge": 200, "einheit": "g", "zutat": "gelbe Nudeln oder Glasnudeln"},
-    {"menge": 200, "einheit": "g", "zutat": "Pak Choi"},
-    {"menge": 150, "einheit": "g", "zutat": "Tofu, gebraten"},
-    {"menge": 4, "einheit": "EL", "zutat": "Röstschalotten"},
-    {"menge": 1, "einheit": "Bund", "zutat": "Selleriegrün"},
-    {"menge": 4, "einheit": "EL", "zutat": "Sambal und Kecap manis zum Nachwürzen"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "mageres Rindfleisch, gekühlt"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Tapiokastärke"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Eiweiß"
+    },
+    {
+     "menge": 4,
+     "einheit": "Zehen",
+     "zutat": "Knoblauch (2 für die Bällchen, 2 für die Brühe)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "weißer Pfeffer"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Eiswürfel oder Eiswasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "Rinderknochen (für die Brühe)"
+    },
+    {
+     "menge": 2.5,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "gelbe Nudeln oder Glasnudeln"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Pak Choi"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Tofu, gebraten"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Röstschalotten"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Selleriegrün"
+    },
+    {
+     "menge": 4,
+     "einheit": "EL",
+     "zutat": "Sambal und Kecap manis zum Nachwürzen"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -217,14 +530,23 @@
    "zeit_min": 160,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Wikipedia (en): Bakso", "url": "https://en.wikipedia.org/wiki/Bakso"},
-    {"titel": "Wikipedia (en): Indonesian cuisine", "url": "https://en.wikipedia.org/wiki/Indonesian_cuisine"}
+    {
+     "titel": "Wikipedia (en): Bakso",
+     "url": "https://en.wikipedia.org/wiki/Bakso"
+    },
+    {
+     "titel": "Wikipedia (en): Indonesian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Indonesian_cuisine"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "In Indonesien allgegenwärtig, außerhalb Südostasiens kaum bekannt."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Nasi Goreng (indonesischer Bratreis)", "grund": "Besonders in den Niederlanden und Deutschland seit Jahrzehnten in Restaurants und als Fertiggericht verbreitet und weltweit unter seinem Namen bekannt."}
+  {
+   "gericht": "Nasi Goreng (indonesischer Bratreis)",
+   "grund": "Besonders in den Niederlanden und Deutschland seit Jahrzehnten in Restaurants und als Fertiggericht verbreitet und weltweit unter seinem Namen bekannt."
+  }
  ]
 }

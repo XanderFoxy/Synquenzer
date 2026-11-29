@@ -90,7 +90,8 @@ def finder(kapitel_ids):
                 tags += [w for w in worte.split() if w not in tags]
         kid = x.get('kniff') if x.get('kniff') in ids else None
         gef = 'v' if x.get('gefahr') in ('vorsicht', 'finger_weg') else ''
-        aus.append([a, b, c, 'zweck', kid, gef, norm(a), norm(b), norm(c + ' ' + ' '.join(tags))])
+        # Suchtext rechnet app.js selbst aus (norm); hier nur die Zusatzwörter
+        aus.append([a, b, c, 'zweck', kid, gef, ' '.join(tags)])
     return aus
 
 
@@ -157,9 +158,11 @@ def main():
         for kap, kand in stapel:
             if runde < len(kand):
                 o = kand[runde]
-                tag.append([kap, o['id'], o['t'], kurz(o['z']), o.get('ic') or '', o.get('ea'), o.get('eb'), o.get('ma'), o.get('mb'), o['gf'], o['be']])
+                tag.append([kap, o['id'], o['t'], o.get('ic') or '', o.get('ea'), o.get('eb'), o.get('ma'), o.get('mb'), o['gf'], o['be']])
     start['tag'] = tag
-    start['ix'] = {kid: ' '.join(o['id'] for o in d['kn']) for kid, d in kaps.items()}
+    start.pop('ix', None)
+    # Link-Verzeichnis (#kniff-id) nur laden, wenn so ein Link geöffnet wird
+    schreib(os.path.join(ZIEL, 'ix.json'), {kid: ' '.join(o['id'] for o in d['kn']) for kid, d in kaps.items()})
     start['rid'] = [x[1] for x in re_liste]
     schreib(os.path.join(ZIEL, 'start.json'), start)
 
@@ -205,10 +208,10 @@ def main():
 
     # Prüfung
     assert all('Xander' not in json.dumps(b, ensure_ascii=False) for b in vb), 'Privater Name in Vorbildern'
-    assert any('bueroklammer' in x[7] and 'draht' in x[8] and 'biegen' in x[8] for x in ff), 'Finder: Draht biegen -> Büroklammer fehlt'
+    assert any('bueroklammer' in norm(x[1]) and 'draht' in x[6] and 'biegen' in x[6] for x in ff), 'Finder: Draht biegen -> Büroklammer fehlt'
     for x in tag:
         assert x[1] in alle
-    groesse = {n: os.path.getsize(os.path.join(ZIEL, n)) for n in ('start.json', 'werkzeug.json', 'k-not.json')}
+    groesse = {n: os.path.getsize(os.path.join(ZIEL, n)) for n in ('start.json', 'werkzeug.json', 'k-not.json', 'ix.json')}
     print(json.dumps({'ff': len(ff), 'rechner': len(re_liste), 'tag': len(tag), 'vorbilder': len(vb), 'vbn': len(vbn), 'bytes': groesse}, ensure_ascii=False))
     for m in meldung:
         print('HINWEIS', m)

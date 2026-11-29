@@ -18,3 +18,5 @@ Notizen je App -> arbeit/speicher/alltag-notizen/NN-app.md
 - Nächster: Ton-Post (arbeit/ton-post vs git show HEAD:ton-post/)
 - [x] Ton-Post -> alltag-notizen/05-ton-post.md (ton-post-code Geheimnis, ton-post-stand-1 Upload-Fortsetzung; Audio schon in Supabase)
 - Nächster: Bildwerk (push/foto)
+- [x] Bildwerk -> alltag-notizen/06-bildwerk.md (IDB bildwerk: dokumente/raster/referenzen; bildwerk-personen; Blobs groß)
+- Nächster: Weihnachten (push/weihnachten app.js, bereiche.js)
