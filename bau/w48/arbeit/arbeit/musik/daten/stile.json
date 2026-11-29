@@ -24,66 +24,18 @@
  },
  "zahlen": {
   "stile": 102,
-  "kanten": 288,
+  "kanten": 289,
   "lieder": 871,
   "davon_in_chart_dateien": 506,
-  "aeltester_stil": 1895,
+  "aeltester_stil": 1890,
   "juengster_stil": 2022
  },
  "stile": [
   {
-   "id": "ragtime",
-   "name": "Ragtime",
-   "entstanden": {
-    "jahr_von": 1895,
-    "ort": "Missouri (Sedalia, St. Louis), USA"
-   },
-   "wurzeln": [],
-   "was_neu_war": "Klaviermusik mit „zerrissenem“, gegen den Takt gesetztem Rhythmus der rechten Hand über einem gleichmäßigen Marsch-Bass. Es war die erste afroamerikanische Musik, die sich als gedruckte Noten massenhaft verkaufte.",
-   "technik": [
-    "Klavier",
-    "gedruckte Noten für das Spielen zu Hause",
-    "Selbstspielklavier mit Notenrollen"
-   ],
-   "wegbereiter": [
-    {
-     "interpret": "Scott Joplin",
-     "lied": "Maple Leaf Rag",
-     "jahr": 1899
-    },
-    {
-     "interpret": "Scott Joplin",
-     "lied": "The Entertainer",
-     "jahr": 1902
-    }
-   ],
-   "typische_hits": [
-    {
-     "lied": "The Entertainer",
-     "interpret": "Marvin Hamlisch",
-     "jahr": 1974
-    }
-   ],
-   "weiterentwicklung": [
-    "jazz"
-   ],
-   "quellen": [
-    {
-     "titel": "Wikipedia (de): Ragtime",
-     "url": "https://de.wikipedia.org/wiki/Ragtime"
-    },
-    {
-     "titel": "Wikipedia (en): Ragtime",
-     "url": "https://en.wikipedia.org/wiki/Ragtime"
-    }
-   ],
-   "hinweis": "„The Entertainer“ wurde 1974 durch den Film „Der Clou“ noch einmal ein Hit."
-  },
-  {
    "id": "blues",
    "name": "Blues",
    "entstanden": {
-    "jahr_von": 1900,
+    "jahr_von": 1890,
     "ort": "Mississippi-Delta und Süden der USA"
    },
    "wurzeln": [],
@@ -149,10 +101,58 @@
    "hinweis": "Wurzeln in Arbeitsliedern, Feldrufen und Spirituals der afroamerikanischen Bevölkerung; diese haben hier keinen eigenen Eintrag."
   },
   {
+   "id": "ragtime",
+   "name": "Ragtime",
+   "entstanden": {
+    "jahr_von": 1895,
+    "ort": "Missouri (Sedalia, St. Louis), USA"
+   },
+   "wurzeln": [],
+   "was_neu_war": "Klaviermusik mit „zerrissenem“, gegen den Takt gesetztem Rhythmus der rechten Hand über einem gleichmäßigen Marsch-Bass. Es war die erste afroamerikanische Musik, die sich als gedruckte Noten massenhaft verkaufte.",
+   "technik": [
+    "Klavier",
+    "gedruckte Noten für das Spielen zu Hause",
+    "Selbstspielklavier mit Notenrollen"
+   ],
+   "wegbereiter": [
+    {
+     "interpret": "Scott Joplin",
+     "lied": "Maple Leaf Rag",
+     "jahr": 1899
+    },
+    {
+     "interpret": "Scott Joplin",
+     "lied": "The Entertainer",
+     "jahr": 1902
+    }
+   ],
+   "typische_hits": [
+    {
+     "lied": "The Entertainer",
+     "interpret": "Marvin Hamlisch",
+     "jahr": 1974
+    }
+   ],
+   "weiterentwicklung": [
+    "jazz"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Ragtime",
+     "url": "https://de.wikipedia.org/wiki/Ragtime"
+    },
+    {
+     "titel": "Wikipedia (en): Ragtime",
+     "url": "https://en.wikipedia.org/wiki/Ragtime"
+    }
+   ],
+   "hinweis": "„The Entertainer“ wurde 1974 durch den Film „Der Clou“ noch einmal ein Hit."
+  },
+  {
    "id": "jazz",
    "name": "Jazz",
    "entstanden": {
-    "jahr_von": 1910,
+    "jahr_von": 1900,
     "ort": "New Orleans, USA"
    },
    "wurzeln": [
@@ -2784,6 +2784,7 @@
    ],
    "weiterentwicklung": [
     "hip_hop",
+    "ambient",
     "post_punk",
     "dancehall",
     "trip_hop",
@@ -4322,7 +4323,8 @@
    },
    "wurzeln": [
     "krautrock",
-    "progressive_rock"
+    "progressive_rock",
+    "dub"
    ],
    "was_neu_war": "Musik, die man nicht aufmerksam anhören muss: ruhige, sich langsam verändernde Klangflächen ohne Schlagzeug und Refrain, gedacht als Teil der Umgebung. Später wird daraus auch erfolgreicher, sphärischer Pop.",
    "technik": [
@@ -9017,7 +9019,7 @@
    "id": "electroclash",
    "name": "Electroclash",
    "entstanden": {
-    "jahr_von": 2000,
+    "jahr_von": 1998,
     "ort": "New York, Berlin und München"
    },
    "wurzeln": [

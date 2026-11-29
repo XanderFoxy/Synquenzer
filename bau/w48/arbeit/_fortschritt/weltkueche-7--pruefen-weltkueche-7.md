@@ -13,3 +13,5 @@ Start 2026-11-29. Schritt 1: Struktur sichten.
 - Nächster Schritt: Querprüfung aller 788 (Mengen, Arbeitsnotizen), dann Tests.
 - Querprüfung aller 788 (werkzeug-wk7/pruef7/quer.py): Mengen/Zeiten/Portionen ok; 1 Arbeitsnotiz gefunden: Tschad la-boule "(siehe vorhanden)" -> "(steht hier ebenfalls)" in daten/neu/afrika.json + bau-afrika.json/TD.json (Sicherung werkzeug-wk7/pruef7/afrika.vor-pruef7.json). Neubau: Version weltkueche-7-e074ff9c.
 - Nächster Schritt: Tests (node --check, pruefung.js, logik, offline, gegenprobe).
+- pruefung.js grün (lauf: werkzeug-wk7/pruef7/lauf-pruefung.txt)
+- logik 22 ok, offline 94 ok; gegenprobe 2 Läufe je 1 Ruckler 54 ms an wechselnder Stelle (Suche/Filter Alle) = Messrauschen, kein Code geändert

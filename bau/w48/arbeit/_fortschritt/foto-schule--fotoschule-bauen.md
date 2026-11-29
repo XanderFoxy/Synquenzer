@@ -27,3 +27,5 @@ Start: 29.11. (kein früherer Stand gefunden)
 - Nächster Schritt: 60-genres.js (L28–L36), 70-bearbeitung.js (L37, L43 + labor-Aufrufe), 80-rest.js (L44–L46), 99-ende.js, baue-uebungen.sh, labor.js, kamera.js, CSS-Ergänzungen (.runden .zeitband .kontakt figure .szene.greif), sw.js, manifest, Icons
 - 60-genres.js, 70-bearbeitung.js, 80-rest.js, 99-ende.js, werkzeug/baue-uebungen.sh fertig -> app/uebungen.js (178 KB, node --check ok). Alle 46 Lektionen haben eine Übung.
 - Nächster Schritt: app/labor.js (Canvas: belichtung, raw, licht, farbe, lokal, dodge, schaerfe), dann kamera.js, CSS, sw/manifest/icons, Test.
+- app/labor.js geschrieben (7 Arten: belichtung raw licht farbe lokal dodge schaerfe), node --check ok. Nächster Schritt: kamera.js, CSS, sw/manifest/icons, Test.
+- kamera.js, CSS-Ergänzungen, sw.js (fs-1), manifest.webmanifest, icon.svg + icon-180/192/512.png (werkzeug/icons.js) fertig. Nächster Schritt: werkzeug/test-app.js (Playwright) schreiben und laufen lassen.

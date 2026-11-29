@@ -93,7 +93,6 @@
   function rawSzene() {
     var a = new Float32Array(N * 3), reg = new Uint8Array(N), r = rnd(5);
     for (var y = 0; y < H; y++) {
-      var huegel = 230 + Math.sin(y * 0) * 0;
       for (var x = 0; x < W; x++) {
         var p = y * W + x, q = p * 3, hz = 226 + Math.sin(x / 40) * 10 + Math.sin(x / 13) * 4;
         if (y < hz) {
@@ -179,11 +178,11 @@
       var himmelAus = hell[1] / n[1], gesicht = gsum / Math.max(1, n[2]), gesichtAus = hell[2] / Math.max(1, n[2]), schattenSchwarz = dunkel[3] / Math.max(1, n[3]);
       malHisto(h.histo, hist, dunkel[0] + dunkel[1] + dunkel[2] + dunkel[3] > N * 0.005, hell[0] + hell[1] + hell[2] + hell[3] > N * 0.005);
       ausgaben(h, w, { ev: function (v) { return vz(v, 1) + ' EV'; } });
-      h.leiste.innerHTML = '<span class="warnband ' + (himmelAus > 0.02 ? 'hell' : 'ok') + '">Himmel ' + (himmelAus > 0.02 ? Math.round(himmelAus * 100) + ' % weiß' : 'ok') + '</span><span class="warnband ' + (gesichtAus > 0.02 ? 'hell' : gesicht < 0.28 ? 'dunkel' : 'ok') + '">Gesicht ' + (gesichtAus > 0.02 ? 'zu hell' : gesicht < 0.28 ? 'zu dunkel' : 'ok') + '</span><span class="warnband ' + (schattenSchwarz > 0.08 ? 'dunkel' : 'ok') + '">Schatten ' + (schattenSchwarz > 0.08 ? 'schwarz' : 'ok') + '</span>';
-      var ok = himmelAus <= 0.02 && gesichtAus <= 0.02 && gesicht >= 0.28 && schattenSchwarz <= 0.08;
+      h.leiste.innerHTML = '<span class="warnband ' + (himmelAus > 0.02 ? 'hell' : 'ok') + '">Himmel ' + (himmelAus > 0.02 ? Math.round(himmelAus * 100) + ' % weiß' : 'ok') + '</span><span class="warnband ' + (gesichtAus > 0.02 ? 'hell' : gesicht < 0.4 ? 'dunkel' : 'ok') + '">Gesicht ' + (gesichtAus > 0.02 ? 'zu hell' : gesicht < 0.4 ? 'zu dunkel' : 'ok') + '</span><span class="warnband ' + (schattenSchwarz > 0.08 ? 'dunkel' : 'ok') + '">Schatten ' + (schattenSchwarz > 0.08 ? 'schwarz' : 'ok') + '</span>';
+      var ok = himmelAus <= 0.02 && gesichtAus <= 0.02 && gesicht >= 0.4 && schattenSchwarz <= 0.08;
       if (ok && w._bewegt) { rueck(h.rueck, 'gut', '<b>Ausgewogen.</b> Das Histogramm berührt keinen Rand: Himmel mit Wolken, Gesicht natürlich, Schatten mit Zeichnung.'); erfolg(h, api, 'In der Kamera-App: Fokus sperren, dann mit der Sonne heller oder dunkler – vor dem Auslösen.'); }
       else if (himmelAus > 0.02) rueck(h.rueck, 'warn', 'Am rechten Rand des Histogramms stapeln sich die Werte: Der Himmel ist weiß ausgebrannt. Was weiß ist, kann keine Bearbeitung zurückholen.');
-      else if (schattenSchwarz > 0.08 || gesicht < 0.28) rueck(h.rueck, 'warn', 'Jetzt zu dunkel: Die Schatten saufen ab (blau). Ein kleines Stück zurück.');
+      else if (schattenSchwarz > 0.08 || gesicht < 0.4) rueck(h.rueck, 'warn', 'Jetzt zu dunkel: Die Schatten saufen ab (blau). Ein kleines Stück zurück.');
       else rueck(h.rueck, '', 'Fast – bewege den Regler.');
     });
     verdrahte(h, w, neu); neu();
@@ -331,7 +330,7 @@
         } else rueck(h.rueck, '', hr > hb + 0.03 ? 'Noch zu warm. Temperatur nach links (kühler).' : hb > hr + 0.03 ? 'Jetzt zu kühl. Temperatur etwas nach rechts.' : hg > (hr + hb) / 2 + 0.02 ? 'Leichter Grünstich: Tönung etwas nach rechts (Magenta).' : 'Leichter Magentastich: Tönung etwas nach links (Grün).');
         return;
       }
-      var hgBasis = w._hgBasis || (w._hgBasis = hgSat / nHg), buntHg = hgSat / nHg > hgBasis * 1.3, hautZu = zuBunt / nHaut > 0.04;
+      var hgBasis = w._hgBasis || (w._hgBasis = hgSat / nHg), buntHg = hgSat / nHg > hgBasis * 1.25, hautZu = zuBunt / nHaut > 0.04;
       if (!neutral) { rueck(h.rueck, 'warn', 'Der Weißabgleich ist verrutscht – zuerst das Hemd wieder neutral.'); return; }
       if (hautZu) { rueck(h.rueck, 'warn', 'Die Haut wird orange (rote Streifen). Sättigung dreht alle Farben gleich stark auf. Probier lieber Dynamik.'); return; }
       if (buntHg) { rueck(h.rueck, 'gut', '<b>Kräftiger Hintergrund, natürliche Haut.</b> Dynamik hebt vor allem blasse Farben und schont Hauttöne.'); erfolg(h, api, 'Erst Weißabgleich, dann Dynamik statt Sättigung.'); return; }
@@ -429,7 +428,7 @@
       chips('ga', 'Graustufen-Hilfe', ['aus', 'an'], 0) + '<div class="zeile">' + vorherKnopf() + '<button type="button" class="knopf" data-weg>Alles zurücksetzen</button></div>';
     h.cv.parentNode.classList.add('greif');
     function malen(x, y) {
-      var R = w.gr, s = w.st / 100 * 0.12 * (w.pi === 0 ? 1 : -1);
+      var R = w.gr, s = w.st / 100 * 0.18 * (w.pi === 0 ? 1 : -1);
       for (var yy = Math.max(0, y - R | 0); yy < Math.min(H, y + R); yy++) for (var xx = Math.max(0, x - R | 0); xx < Math.min(W, x + R); xx++) {
         var dd = Math.hypot(xx - x, yy - y) / R; if (dd > 1) continue; var p = yy * W + xx;
         karte[p] = klemm(karte[p] + s * (1 - glatt(0.3, 1, dd)), -1, 1);

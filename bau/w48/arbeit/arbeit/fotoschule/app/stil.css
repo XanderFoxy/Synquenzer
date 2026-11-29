@@ -160,7 +160,8 @@ details.auf[open] > summary::after { transform: rotate(-135deg); }
 .uebung-kopf .marke-b { font: 700 11px var(--mono); letter-spacing: 1.2px; color: #2a1a05; background: var(--warm); border-radius: 6px; padding: 3px 7px; }
 .uebung-kopf h2 { font-size: 17px; }
 .uebung .auftrag { color: var(--text2); margin: 0 0 10px; font-size: 15px; }
-.szene { position: relative; border-radius: 10px; overflow: hidden; background: #0e0d0c; touch-action: none; user-select: none; -webkit-user-select: none; }
+.szene { position: relative; border-radius: 10px; overflow: hidden; background: #0e0d0c; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.szene.greif, .szene.greif svg, .szene.greif canvas { touch-action: none; }
 .szene svg, .szene canvas { width: 100%; height: auto; display: block; }
 .szene.hoch { max-width: 420px; margin: 0 auto; }
 .ebene { position: absolute; inset: 0; }
@@ -307,6 +308,28 @@ input[type=range]:focus-visible { outline: 2px solid var(--warm); outline-offset
 .variante.an { border-color: var(--warm); }
 .variante.ok { border-color: var(--gruen); }
 .variante.no { border-color: var(--rot); opacity: .7; }
+
+/* Übungen: Runden, Zeitband, Kontaktabzüge, Export, Labor */
+.runden { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; }
+.runden span { font: 600 12px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--flaeche2); color: var(--text3); border: 1px solid var(--linie); }
+.runden span.an { color: #2a1a05; background: var(--warm); border-color: var(--warm); }
+.runden span.ok { color: var(--gruen); border-color: rgba(146, 204, 156, .5); }
+.zeitband { position: relative; height: 10px; border-radius: 5px; background: var(--flaeche3); overflow: hidden; }
+.zeitband i { position: absolute; top: 0; bottom: 0; border-radius: 5px; }
+.zeitband i.g { background: var(--warm); } .zeitband i.b { background: #4f6fc4; }
+.kontakt { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 6px; }
+.kontakt figure { margin: 0; } .kontakt figure > div { border-radius: 4px; overflow: hidden; }
+.kontakt figcaption { font: 600 11px var(--mono); color: var(--text3); text-align: center; margin-top: 2px; }
+.kontakt svg { width: 100%; height: auto; display: block; }
+.export-karte { margin: 0; } .export-karte h3 { margin-bottom: 8px; }
+.export-karte dl { display: grid; grid-template-columns: minmax(80px, auto) 1fr; gap: 6px 12px; margin: 0; }
+.export-karte dt { color: var(--text3); font-size: 13px; } .export-karte dd { margin: 0; font-size: 14px; }
+.dateigroesse { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--text2); }
+.dateigroesse span { background: var(--flaeche2); border: 1px solid var(--linie); border-radius: 10px; padding: 6px 10px; }
+.lupe-zeile { display: flex; align-items: center; gap: 12px; }
+.lupe { width: 160px; height: 100px; border-radius: 10px; border: 2px solid var(--warm); image-rendering: pixelated; flex: none; }
+.labor-leiste:empty { display: none; }
+.variante svg { width: 100%; height: auto; display: block; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

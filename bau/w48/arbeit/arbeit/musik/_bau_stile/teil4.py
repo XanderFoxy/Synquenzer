@@ -95,7 +95,7 @@ S('partyschlager', 'Party- und Discofox-Schlager', 1983, 'Deutschland und Öster
   ['de:Discofox', 'de:Ballermann-Hit', 'de:Schlager'],
   hinweis='Ein Stil mit fließenden Grenzen: Discofox-Schlager, Ballermann-Hits, Après-Ski- und Karnevalslieder. Ab den 1990ern kamen Eurodance- und Techno-Elemente dazu.'),
 
-S('electroclash', 'Electroclash', 2000, 'New York, Berlin und München', ['synthpop', 'new_wave', 'electro', 'techno'],
+S('electroclash', 'Electroclash', 1998, 'New York, Berlin und München', ['synthpop', 'new_wave', 'electro', 'techno'],
   'Ironisch-trashige Rückkehr der frühen 1980er: kalte Synthesizer, schnarrende Drumcomputer, monotone Sprechgesänge und viel Mode- und Kunstpose.',
   ['alte, billig gebraucht gekaufte Synthesizer und Drumcomputer', 'Musikproduktion am Laptop', 'Sprechgesang statt Gesang'],
   [('Miss Kittin & The Hacker', 'Frank Sinatra', 1998), ('Felix da Housecat', 'Silver Screen Shower Scene', 2001), ('Ladytron', 'Playgirl', 2001)],

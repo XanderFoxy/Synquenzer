@@ -157,7 +157,7 @@ S('eurodisco', 'Eurodisco', 1975, 'München und andere Studios in Europa', ['dis
   ['de:Eurodisco', 'en:Euro disco'],
   hinweis='In den 1980ern lebte der Eurodisco-Sound im Europop von Modern Talking, Bad Boys Blue oder Sandra weiter.'),
 
-S('ambient', 'Ambient und New-Age-Pop', 1975, 'Großbritannien', ['krautrock', 'progressive_rock'],
+S('ambient', 'Ambient und New-Age-Pop', 1975, 'Großbritannien', ['krautrock', 'progressive_rock', 'dub'],
   'Musik, die man nicht aufmerksam anhören muss: ruhige, sich langsam verändernde Klangflächen ohne Schlagzeug und Refrain, gedacht als Teil der Umgebung. Später wird daraus auch erfolgreicher, sphärischer Pop.',
   ['Synthesizer-Klangflächen', 'Tonband-Schleifen unterschiedlicher Länge', 'Echo- und Hallgeräte', 'viele übereinander aufgenommene Stimmen'],
   [('Brian Eno', 'Discreet Music', 1975), ('Brian Eno', 'Music for Airports', 1978)],
