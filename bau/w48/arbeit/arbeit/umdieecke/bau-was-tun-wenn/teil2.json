@@ -1,0 +1,439 @@
+[
+ {
+  "id": "wt-reissverschluss",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Reißverschluss klemmt oder geht von allein auf",
+  "wenn": "der Reißverschluss hakt oder hinter dem Schieber wieder aufgeht",
+  "ziel": "Den Reißverschluss retten, ohne ihn tauschen zu lassen.",
+  "ueblicher_weg": "Mit Gewalt ziehen – oder die Jacke gleich zum Schneider bringen.",
+  "kniff": "Klemmt er: eingeklemmten Stoff vorsichtig rückwärts herauslösen und die Zähne mit Bleistift (Metall) oder Kerze bzw. trockener Seife (Kunststoff) einreiben. Geht er hinter dem Schieber wieder auf: Der Schieber ist ausgeleiert – mit einer Zange auf beiden Seiten ganz leicht zusammendrücken.",
+  "schritte": [
+   "Nicht mit Gewalt ziehen. Steckt Stoff oder Futter im Schieber: Schieber ein Stück zurück und den Stoff mit Fingernagel oder Zahnstocher herauslösen.",
+   "Schwergängig: mit weicher Bleistiftmine über die Metallzähne fahren, bei Kunststoffzähnen Kerzenwachs oder trockene Seife, dann einige Male auf und zu.",
+   "Geht er hinter dem Schieber auf: Schieber ganz nach unten fahren und mit einer Zange an der hinteren, offenen Seite auf beiden Seiten nur einen Hauch zusammendrücken; testen, wenn nötig in kleinen Schritten wiederholen.",
+   "Griff abgebrochen: Büroklammer oder Schlüsselring durch die Öse (Kapitel Zweckentfremden)."
+  ],
+  "warum": "Der Schieber ist ein Keil: Innen laufen zwei Kanäle zusammen und pressen die Zähne ineinander. Weitet er sich mit der Zeit, greifen die Zähne nicht mehr fest und rutschen hinter ihm wieder auseinander. Leichtes Zusammendrücken verengt die Kanäle wieder. Graphit und Wachs verringern die Reibung, sodass der Schieber gleitet statt hakt.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 5
+  },
+  "kaufen": [],
+  "grenzen": "Zu kräftig gedrückt, klemmt der Schieber ganz oder bricht – lieber in kleinen Schritten. Fehlen Zähne oder ist das Band gerissen, hilft nur ein neuer Reißverschluss.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Blick: Bleistift-Trick für klemmende Reißverschlüsse",
+    "url": "https://www.blick.ch/life/mode/bleistift-trick-so-reparierst-du-klemmende-reissverschluesse-id22000464.html"
+   },
+   {
+    "titel": "Bergzeit Magazin: Reißverschluss reparieren – die gängigsten Defekte",
+    "url": "https://www.bergzeit.de/magazin/reissverschluss-reparieren-so-behebst-du-die-gangigsten-defekte/"
+   },
+   {
+    "titel": "Gelbe Seiten Ratgeber: Reißverschluss klemmt – 4 Tricks",
+    "url": "https://www.gelbeseiten.de/ratgeber/hg/sos-reißverschluss-klemmt-4-tricks-fuer-schnelle-hilfe"
+   },
+   {
+    "titel": "Hausjournal: Reißverschluss mit Kerzenwachs gängig machen",
+    "url": "https://www.hausjournal.net/reissverschluss-kerzenwachs"
+   },
+   {
+    "titel": "Wikipedia (en): Graphite (Schichten gleiten aneinander ab)",
+    "url": "https://en.wikipedia.org/wiki/Graphite"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Bleistift, Wachs und Seife geprüft (zweckentfremden.json z23). Das Zusammendrücken des Schiebers mit der Zange ist gängiges Reparaturwissen ohne eigene Quellenprüfung in dieser Runde.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-fleck",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Fleck auf der Kleidung unterwegs",
+  "wenn": "beim Essen unterwegs etwas auf Hemd oder Hose landet",
+  "ziel": "Den Fleck so behandeln, dass er später ganz herausgeht.",
+  "ueblicher_weg": "Mit der Serviette kräftig reiben und warten bis zu Hause.",
+  "kniff": "Schnell sein und tupfen statt reiben: mit kaltem Wasser von der Rückseite durch den Stoff spülen oder mit einer nassen Serviette tupfen. Fett: einen Tropfen Hand- oder Spülmittel einarbeiten. Blut und Eiweiß nie heiß.",
+  "schritte": [
+   "Festes (Soße, Krümel) mit Löffel oder Serviettenkante abheben.",
+   "Mit kaltem Wasser verdünnen, am besten von der Rückseite durch den Stoff – so wird der Fleck aus den Fasern herausgespült statt hinein.",
+   "Von außen nach innen tupfen, nicht reiben – Reiben verteilt den Fleck und raut die Fasern auf.",
+   "Fett (Pizza, Salatsoße): einen Tropfen Seife aus dem Spender oder Spülmittel einreiben, kurz wirken lassen, ausspülen.",
+   "Blut, Ei, Milch: nur kalt.",
+   "Zu Hause mit Gallseife vorbehandeln und waschen, bevor der Fleck eintrocknet."
+  ],
+  "warum": "Frische Flecken sitzen noch locker zwischen den Fasern, eingetrocknete sind fest gebunden. Wasser verdünnt wasserlösliche Flecken; Seife und Spülmittel umhüllen Fetttröpfchen, damit das Wasser sie mitnehmen kann. Eiweiß gerinnt bei Wärme wie ein Spiegelei und backt dann im Gewebe fest.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 3
+  },
+  "kaufen": [],
+  "grenzen": "Ob Mineralwasser mit Kohlensäure besser hilft als Leitungswasser, ist nicht belegt – entscheidend ist schnelles Verdünnen. Salz auf Rotwein saugt etwas Flüssigkeit auf, ersetzt aber das Ausspülen nicht. Seide, Wolle und Stoffe mit „nur chemisch reinigen“ nur tupfen und zur Reinigung bringen.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Wikipedia: Gallseife (Gallensäuresalze, kaum Enzyme)",
+    "url": "https://de.wikipedia.org/wiki/Gallseife"
+   },
+   {
+    "titel": "Verbraucherzentrale Hamburg: Wie geht der Fleck raus?",
+    "url": "https://www.vzhh.de/themen/umwelt-nachhaltigkeit/wasch-reinigungsmittel/wie-geht-der-fleck-raus"
+   }
+  ],
+  "beleg": "aus_wissen",
+  "beleg_hinweis": "Gallseife und Fett-Wirkung geprüft (dasselbe-billiger.json db05); die Unterwegs-Schritte sind allgemeines Haushaltswissen ohne eigene Prüfung in dieser Runde.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-brillenschraube",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Brillenschraube locker oder verloren",
+  "wenn": "ein Brillenbügel wackelt oder abfällt",
+  "ziel": "Die Brille sofort wieder tragen können.",
+  "ueblicher_weg": "Mit Klebeband umwickeln oder die Brille bis zum Optiker in der Tasche lassen.",
+  "kniff": "Locker: mit der Spitze eines kleinen Taschenmessers oder einer Nagelfeile vorsichtig festdrehen. Verloren: als Notlösung einen Zahnstocher oder eine aufgebogene Büroklammer durch die Scharnierlöcher stecken und den Überstand abbrechen bzw. umbiegen.",
+  "schritte": [
+   "Über einer hellen Fläche arbeiten (weißes Tuch), damit die winzige Schraube nicht verschwindet.",
+   "Festdrehen mit Taschenmesser-Spitze, Nagelfeile oder einem kleinen Brillenschraubendreher; nur leicht anziehen.",
+   "Schraube weg: Bügel und Fassung übereinanderlegen, Zahnstocher oder Büroklammer durch die Löcher, Überstand abbrechen oder umbiegen.",
+   "Damit die Schraube hält: ein Tropfen farbloser Nagellack auf das Gewinde wirkt wie eine Schraubensicherung.",
+   "Danach zum Optiker: Viele ziehen Schrauben ohne Kosten nach oder setzen eine neue ein."
+  ],
+  "warum": "Brillenschrauben lockern sich durch das ständige Auf- und Zuklappen. Nagellack füllt beim Trocknen die winzigen Spalten im Gewinde und hält die Schraube wie ein schwacher Kleber – lösbar, wenn man fester dreht. Ein Zahnstocher füllt das Loch fast so genau wie die Schraube und überträgt die Kraft beim Tragen.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 5
+  },
+  "kaufen": [
+   {
+    "was": "Brillen-Reparaturset mit Mini-Schraubendreher und Ersatzschrauben",
+    "wo": "Drogerie, Optiker oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=brillen+reparaturset"
+   }
+  ],
+  "grenzen": "Zu fest angezogen bricht die Schraube oder das Gewinde reißt aus. Die Notlösung hält nur wenige Tage. Kostenloses Nachziehen beim Optiker ist üblich, aber kein Anspruch.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [],
+  "beleg": "aus_wissen",
+  "beleg_hinweis": "Praxiswissen; in dieser Runde ohne eigene Quellenprüfung.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-brille-beschlagen",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Brille beschlägt",
+  "wenn": "die Brille beim Reinkommen aus der Kälte oder mit Maske beschlägt",
+  "ziel": "Klar sehen, ohne ständig zu putzen.",
+  "ueblicher_weg": "Brille alle paar Minuten am Pullover abwischen.",
+  "kniff": "Die Gläser mit einem Tropfen Spülmittel einreiben, kurz abspülen und nur trocken tupfen statt polieren – der hauchdünne Rest verhindert neuen Beschlag eine Weile. Mit Maske oder Schal: die Brille über den oberen Rand setzen.",
+  "schritte": [
+   "Einen Tropfen Spülmittel auf die nassen Gläser geben und mit den Fingern verteilen.",
+   "Kurz mit lauwarmem Wasser abspülen.",
+   "Mit einem sauberen Tuch nur abtupfen – kräftiges Polieren nimmt den Film wieder weg.",
+   "Maske: oberen Rand eng an die Nase drücken und die Brille darübersetzen, damit die Atemluft nicht nach oben steigt.",
+   "Aus der Kälte in den warmen Raum: Brille kurz abnehmen, bis sie sich angewärmt hat, oder vorher in der Innentasche wärmen."
+  ],
+  "warum": "Beschlag entsteht, wenn warme, feuchte Luft auf ein kälteres Glas trifft: Unter dem Taupunkt kondensiert der Wasserdampf zu winzigen Tröpfchen, die das Licht streuen. Tenside aus dem Spülmittel senken die Oberflächenspannung des Wassers – es bildet einen glatten, durchsichtigen Film statt vieler Tröpfchen. Antibeschlag-Mittel nutzen dasselbe Prinzip.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 2
+  },
+  "kaufen": [],
+  "grenzen": "Hält nur einige Stunden. Spülmittel kann auf manchen Gläsern Schlieren hinterlassen; bei beschichteten Gläsern die Pflegehinweise des Optikers beachten. Taucher nutzen bei Masken auch Speichel – derselbe Effekt.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Wikipedia (en): Anti-fog – Tenside gegen Beschlag",
+    "url": "https://en.wikipedia.org/wiki/Anti-fog"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Tensid-Prinzip und Schlieren-Hinweis per Wikipedia (Anti-fog) geprüft; Masken- und Aufwärm-Tipps allgemein.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-blase",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Schuh drückt, Blase droht",
+  "wenn": "ein Schuh reibt und es an der Ferse oder am Zeh brennt",
+  "ziel": "Eine Blase verhindern – oder eine vorhandene schützen.",
+  "ueblicher_weg": "Weiterlaufen, bis die Blase da ist, und sie dann aufstechen und die Haut abziehen.",
+  "kniff": "Früh handeln: Sobald eine Stelle brennt oder rot wird, Pflaster oder Tape glatt darüberkleben. Ist die Blase schon da: geschlossen lassen und ein Blasenpflaster (Hydrokolloid) darauf.",
+  "schritte": [
+   "Bei den ersten Anzeichen stehen bleiben, Socke glatt ziehen, Steinchen oder Falten entfernen.",
+   "Die rote Stelle mit Pflaster oder Tape faltenfrei abkleben – dann reibt der Schuh am Pflaster statt an der Haut.",
+   "Feuchte Socken wechseln: Nasse Haut reibt stärker.",
+   "Blase nicht aufstechen und die Haut nicht abziehen; ein Blasenpflaster schützt und polstert.",
+   "Sehr große, pralle Blase: am Rand mit einer desinfizierten Nadel anstechen, Flüssigkeit herausdrücken, die Haut als Schutz darauf lassen, keimfrei abdecken.",
+   "Zu Hause: neue Schuhe vorher auf kurzen Wegen einlaufen."
+  ],
+  "warum": "Eine Reibungsblase entsteht, wenn Scherkräfte die Hautschichten gegeneinander verschieben, bis sie sich trennen; in den Spalt läuft Gewebeflüssigkeit. Feuchte Haut ist weicher und reibt stärker. Die geschlossene Blasendecke ist der beste Schutz vor Keimen. Ein Hydrokolloid-Pflaster wirkt wie eine zweite Haut und hält die Stelle feucht, was das Heilen fördert.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 2
+  },
+  "kaufen": [
+   {
+    "was": "Blasenpflaster (Hydrokolloid)",
+    "wo": "Drogerie, Apotheke oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=blasenpflaster+hydrokolloid"
+   }
+  ],
+  "grenzen": "Rötung, Wärme, Eiter oder rote Streifen deuten auf eine Entzündung – dann zum Arzt. Puder hilft nur kurz und kann die Reibung später sogar erhöhen.",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Mit Diabetes oder Durchblutungsstörungen Blasen am Fuß immer ärztlich ansehen lassen.",
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Wikipedia (en): Blister – Reibungsblasen, Vorbeugung",
+    "url": "https://en.wikipedia.org/wiki/Blister"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Entstehung, Blasendecke, Vorbeugung, Puder und Diabetes-Hinweis per Wikipedia (Blister) geprüft; die Nadel-Notlösung bei großen Blasen und das Hydrokolloid-Pflaster sind gängige Ratgeber-Empfehlungen ohne eigene Prüfung in dieser Runde.",
+  "beste_wahl": true
+ },
+ {
+  "id": "wt-kaelte",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Unterwegs friert man",
+  "wenn": "man draußen auskühlt und keine warme Kleidung mehr übrig ist",
+  "ziel": "Warm werden und Unterkühlung rechtzeitig erkennen.",
+  "ueblicher_weg": "Die nasse Kleidung anlassen, die Hände reiben und auf einen Schnaps hoffen.",
+  "kniff": "Trocken bleiben schlägt dick einpacken: die nasse innere Schicht ausziehen, mehrere dünne Lagen statt einer dicken, Kopf, Hals und Hände bedecken. Als Notlösung isolieren Zeitungspapier unter der Jacke oder eine Rettungsdecke um den Rumpf.",
+  "schritte": [
+   "Nasse Kleidung (Schweiß, Regen) wechseln oder wenigstens die nasse innere Lage ausziehen.",
+   "Zwiebelprinzip: mehrere dünne Schichten, zwischen denen Luft stehen bleibt.",
+   "Mütze, Schal und Handschuhe – unbedeckt kühlen Kopf und Hals schnell aus.",
+   "Notlösung: Zeitungspapier zwischen Pullover und Jacke, die Rettungsdecke aus dem Verbandkasten um den Rumpf, Windschutz suchen.",
+   "Bewegung wärmt, solange man nicht erschöpft ist; ein warmes, süßes Getränk ohne Alkohol.",
+   "Warnzeichen: starkes Zittern, dann Verwirrtheit, Zittern hört auf – 112, Person nur wenig bewegen, den Rumpf wärmen."
+  ],
+  "warum": "Wärme verliert der Körper vor allem durch Wind, Nässe und Kontakt mit kalten Flächen. Wasser leitet Wärme viel besser als Luft – nasse Kleidung kühlt deshalb schnell aus. Stillstehende Luft zwischen dünnen Lagen isoliert besser als eine dicke Schicht; Papier und Rettungsdecke halten Wind ab und schließen Luft ein.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 5
+  },
+  "kaufen": [],
+  "grenzen": "Bei Unterkühlung (unter 35 °C) nicht reiben und nicht viel bewegen – kaltes Blut aus Armen und Beinen kann den Körperkern sonst weiter abkühlen. Warme Getränke nur, wenn die Person wach ist. Dass man die meiste Wärme über den Kopf verliert, ist übertrieben; er ist unbedeckt aber eine große Lücke. Alkohol: siehe Mythos.",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Verwirrtheit oder plötzliches Aufhören des Zitterns bei Kälte ist ein Notfall: 112.",
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Wikipedia: Hypothermie (Erste Hilfe bei Unterkühlung)",
+    "url": "https://de.wikipedia.org/wiki/Hypothermie"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Erste Hilfe bei Unterkühlung (wenig bewegen, nicht reiben, Rumpf wärmen, Getränke nur bei Bewusstsein, kein Alkohol) per Wikipedia geprüft; Kleidungs- und Kopf-Hinweise sind allgemeines Outdoor-Wissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-schnaps-mythos",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "„Ein Schnaps wärmt von innen“",
+  "wenn": "jemand bei Kälte einen Schnaps zum Aufwärmen anbietet",
+  "ziel": "Bei Kälte wirklich warm werden.",
+  "ueblicher_weg": "Bei Kälte einen Schnaps oder Glühwein „zum Aufwärmen“ trinken.",
+  "kniff": "Stimmt nicht: Alkohol erzeugt nur ein Wärmegefühl, der Körper verliert dabei schneller Wärme. Bei Kälte besser ein warmes, gesüßtes Getränk ohne Alkohol.",
+  "schritte": [
+   "Bei Kälte warmen Tee, Brühe oder Kakao trinken.",
+   "Wer friert und getrunken hat: besonders auf Warnzeichen achten und nicht allein draußen bleiben."
+  ],
+  "warum": "Alkohol weitet die Blutgefäße in der Haut. Warmes Blut strömt an die Oberfläche – das fühlt sich warm an, gibt die Wärme aber an die kalte Luft ab. Gleichzeitig dämpft Alkohol das Kältezittern und das Urteilsvermögen: Man merkt nicht, wie stark man auskühlt.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [],
+  "grenzen": "Beim Glühwein kommt die Wärme vom heißen Getränk, nicht vom Alkohol.",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Alkohol und Kälte zusammen erhöhen die Gefahr einer Unterkühlung, besonders nachts im Freien.",
+  "mythos": true,
+  "was_stimmt": "Alkohol erhöht den Wärmeverlust und gehört zu den häufigen Mitursachen von Unterkühlung.",
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Wikipedia: Hypothermie (Erste Hilfe bei Unterkühlung)",
+    "url": "https://de.wikipedia.org/wiki/Hypothermie"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Wärmeverlust durch Alkohol per Wikipedia (Hypothermie) geprüft; Gefäßweitung und gedämpftes Zittern sind allgemeines Physiologie-Wissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-hitze",
+  "unterthema": "kleidung_unterwegs",
+  "titel": "Hitze unterwegs",
+  "wenn": "man in praller Sonne unterwegs ist und es kaum noch aushält",
+  "ziel": "Kühl bleiben und einen Hitzschlag rechtzeitig erkennen.",
+  "ueblicher_weg": "Weitergehen, erst trinken, wenn der Durst kommt, und Kopfschmerz ignorieren.",
+  "kniff": "Kühlen über Verdunstung: ein nasses Tuch oder eine nasse Mütze auf Nacken und Kopf, Unterarme unter kaltes Wasser, im Schatten Luft daran vorbeiziehen lassen. Regelmäßig trinken, bevor der Durst kommt. Verwirrtheit bei Hitze ist ein Notfall.",
+  "schritte": [
+   "Schatten suchen, Tempo herausnehmen, die Mittagsstunden meiden.",
+   "Tuch oder Mütze nass machen und auf Nacken und Kopf legen; Handgelenke und Unterarme unter kaltes Wasser halten.",
+   "Regelmäßig kleine Mengen Wasser trinken; bei viel Schwitzen auch etwas Salziges essen.",
+   "Helle, lockere Kleidung und eine Kopfbedeckung.",
+   "Kinder und Tiere nie im geparkten Auto lassen, auch nicht kurz.",
+   "Warnzeichen Hitzschlag: Verwirrtheit, Benommenheit, Krampfanfall, Bewusstlosigkeit – 112, in den Schatten bringen und sofort kühlen (nasse Tücher, Kühlakkus an Hals, Achseln und Leisten)."
+  ],
+  "warum": "Wasser braucht zum Verdunsten viel Wärme und nimmt sie der Haut ab – so kühlt auch Schweiß. Ein nasses Tuch verdunstet mehr Wasser, als die Haut allein schwitzen kann. An Hals und Unterarmen fließt viel Blut dicht unter der Haut, dort wirkt Kühlung besonders. Beim Hitzschlag steigt die Körperkerntemperatur über 40 °C, das Gehirn wird gestört, und schnelles Kühlen entscheidet.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 5
+  },
+  "kaufen": [],
+  "grenzen": "Bei sehr feuchter Luft verdunstet wenig – nasse Tücher wirken dann schwächer. Beim Hitzschlag wird nur bis etwa 38–39 °C gekühlt; ist eine Wiederbelebung nötig, geht sie vor. Ältere Menschen spüren Durst schwächer.",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Verwirrtheit, Bewusstlosigkeit oder Krampf bei Hitze: 112 und sofort kühlen.",
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Wikipedia: Hitzschlag bei Menschen",
+    "url": "https://de.wikipedia.org/wiki/Hitzschlag_bei_Menschen"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Hitzschlag-Zeichen, Kühlstellen, Kühlziel und Vorrang der Wiederbelebung per Wikipedia geprüft; Verdunstungs- und Trink-Tipps sind allgemeines Wissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-kette-ab",
+  "unterthema": "fahrrad",
+  "titel": "Fahrradkette abgesprungen",
+  "wenn": "die Kette beim Schalten oder über eine Kante abspringt",
+  "ziel": "Die Kette in einer Minute wieder auflegen, ohne schwarze Hände.",
+  "ueblicher_weg": "Mit den Fingern an der Kette zerren und die Kurbel vorwärts treten.",
+  "kniff": "Bei Kettenschaltung: die Kette oben auf ein paar Zähne des vorderen Kettenblatts legen und die Kurbel langsam rückwärts drehen – die Kette läuft von selbst wieder auf. Für saubere Finger ein Blatt, ein Taschentuch oder einen Einweghandschuh nehmen.",
+  "schritte": [
+   "Absteigen, das Rad anlehnen oder auf Sattel und Lenker stellen.",
+   "Sprang die Kette vorn ab: sie mit Stöckchen, Taschentuch oder Handschuh oben auf die Zähne des kleinsten Kettenblatts legen.",
+   "Kurbel langsam rückwärts drehen; die Kette zieht sich von allein aufs Blatt.",
+   "Sprang sie hinten ab: das Schaltwerk mit der Hand nach vorn drücken, damit die Kette locker wird, und sie aufs Ritzel legen.",
+   "In einen mittleren Gang schalten und eine kurze Probefahrt machen.",
+   "Rad mit Nabenschaltung: springt die Kette oft ab, ist sie zu locker – das Hinterrad nachspannen (lassen)."
+  ],
+  "warum": "Das Schaltwerk hält die Kette mit einer Feder auf Spannung. Liegen ein paar Glieder auf den Zähnen, greift beim Drehen jeder Zahn das nächste Glied und zieht die Kette Stück für Stück aufs Blatt. Rückwärts drehen geht dank Freilauf, ohne dass sich das Hinterrad mitdreht.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 2
+  },
+  "kaufen": [],
+  "grenzen": "Springt die Kette immer wieder ab, ist die Schaltung verstellt, die Kette gelängt oder ein Zahn verbogen – das gehört in die Werkstatt. Klemmt die Kette zwischen Rahmen und Kettenblatt, nicht mit Gewalt drehen.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [],
+  "beleg": "aus_wissen",
+  "beleg_hinweis": "Werkstattwissen; in dieser Runde ohne eigene Quellenprüfung.",
+  "beste_wahl": false
+ },
+ {
+  "id": "wt-platten",
+  "unterthema": "fahrrad",
+  "titel": "Platten unterwegs",
+  "wenn": "der Reifen plötzlich weich ist",
+  "ziel": "Den Schlauch unterwegs flicken und den nächsten Platten vermeiden.",
+  "ueblicher_weg": "Aufpumpen und weiterfahren, bis er wieder platt ist – oder auf der Felge nach Hause rollen.",
+  "kniff": "Erst das Ventil prüfen, dann das Loch suchen: den Schlauch etwas aufpumpen und das Zischen mit Ohr oder Lippe suchen oder ihn durch eine Pfütze ziehen und auf Bläschen achten. Vor dem Einbau innen im Mantel nach dem Splitter tasten – sonst ist der nächste Platten sicher.",
+  "schritte": [
+   "Ventil prüfen: Beim Blitzventil die Überwurfmutter festdrehen und das Ventilgummi bzw. den Einsatz ansehen – manchmal liegt es nur daran.",
+   "Reifen mit Reifenhebern (zur Not mit einem stabilen Löffelstiel) von der Felge heben; keine Schraubendreher, die schneiden den Schlauch.",
+   "Hinterrad mit Nabenschaltung: Oft reicht es, den Schlauch nur an der kaputten Stelle herauszuziehen, ohne das Rad auszubauen.",
+   "Loch finden: Schlauch etwas aufpumpen, Zischen hören, an der Lippe spüren oder durch Wasser ziehen.",
+   "Stelle anrauen, Lösung dünn auftragen, warten, bis sie matt ist (einige Minuten), Flicken fest andrücken.",
+   "Vor dem Einbau mit der Hand vorsichtig innen am Mantel entlangtasten und Splitter, Dorn oder Glas entfernen.",
+   "Ohne Flickzeug: Rad schieben, nicht auf der platten Felge fahren."
+  ],
+  "warum": "Die Lösung im Flickzeug löst die Gummioberflächen von Schlauch und Flicken leicht an; ist das Lösungsmittel verdunstet, verbinden sie sich beim Andrücken fest. Zu früh angedrückt, bleibt Lösungsmittel eingeschlossen und der Flicken hält nicht. Wer den Fremdkörper im Mantel nicht findet, sticht den frisch geflickten Schlauch sofort wieder an.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 15
+  },
+  "kaufen": [
+   {
+    "was": "Flickzeug und zwei Reifenheber",
+    "wo": "Fahrradladen oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=fahrrad+flickzeug+reifenheber"
+   }
+  ],
+  "grenzen": "Merkpunkt: Ventil und Reifenaufdruck auf eine Linie setzen, dann findet man im Mantel die Stelle zum Loch leichter. Risse am Ventilfuß lassen sich nicht flicken – dann ein neuer Schlauch. Pannenspray ist nur eine Notlösung.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [],
+  "beleg": "aus_wissen",
+  "beleg_hinweis": "Werkstattwissen; in dieser Runde ohne eigene Quellenprüfung.",
+  "beste_wahl": true
+ }
+]

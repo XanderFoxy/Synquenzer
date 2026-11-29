@@ -91,6 +91,15 @@ def url_ok(u):
     return isinstance(u, str) and re.match(r'^https?://[^\s"<>]+$', u.strip()) is not None
 
 
+def neutral_link(u, was):
+    # Shop-Suchen (ein einzelner Händler) durch eine Preisvergleich-Suche ersetzen
+    if re.match(r'^https?://(www\.)?amazon\.', u):
+        from urllib.parse import urlparse, parse_qs, quote_plus
+        q = (parse_qs(urlparse(u).query).get('k') or [was])[0]
+        return 'https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=' + quote_plus(q)
+    return u
+
+
 def zahl(v):
     if isinstance(v, bool) or v is None:
         return None
@@ -178,7 +187,7 @@ def verschlanke(k, kap, ut_von, fallback_motiv, gesehen, fehler):
         if isinstance(x, dict) and sauber(x.get('was')):
             e = [x['was'].strip(), sauber(x.get('wo')) or '']
             if url_ok(x.get('link')):
-                e.append(x['link'].strip())
+                e.append(neutral_link(x['link'].strip(), e[0]))
             ka.append(e)
     if ka:
         o['ka'] = ka
