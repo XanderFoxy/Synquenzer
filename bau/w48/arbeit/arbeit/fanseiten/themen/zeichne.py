@@ -30,17 +30,21 @@ def dampf(x, y, s):
     return ''.join('<path d="M%.1f %.1f q%.1f %.1f 0 %.1f t0 %.1f" fill="none" stroke="#fff" stroke-width="%.1f" stroke-linecap="round" opacity=".55"/>' % (
         x + dx * s, y, 10 * s, -10 * s, -20 * s, -20 * s, 5 * s) for dx in (0, 26, 52))
 
-def streifen(farbe, op):
-    return ('<g fill="%s" opacity="%s" transform="translate(24 30)"><rect x="-20" y="-30" width="34" height="110" rx="17" transform="rotate(-28)"/>'
-            '<rect x="40" y="-40" width="26" height="90" rx="13" transform="rotate(-28)"/>'
-            '<rect x="92" y="-46" width="20" height="64" rx="10" transform="rotate(-28)"/></g>') % (farbe, op)
+def streifen(farbe, op, xs=((40, 90), (92, 120), (146, 84)), y0=0, kipp=6):
+    """Tigerstreifen als spitz zulaufende Keile vom oberen Rand."""
+    out = []
+    for x, L in xs:
+        out.append('<path d="M%.1f %.1f Q%.1f %.1f %.1f %.1f Q%.1f %.1f %.1f %.1f Z"/>' % (
+            x - 15, y0, x + kipp - 4, y0 + L * .55, x + kipp, y0 + L, x + kipp + 16, y0 + L * .45, x + 15, y0))
+    return '<g fill="%s" opacity="%s">%s</g>' % (farbe, op, ''.join(out))
 
 def garfield():
-    hero = ('<svg class="hero" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + streifen('#3A2314', '.16') +
-            '<circle cx="330" cy="40" r="70" fill="#FFD27A" opacity=".35"/>' + dampf(285, 70, 1) + lasagne(220, 82, 0.86) + '</svg>')
+    hero = ('<svg class="hero" viewBox="0 0 800 220" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">' +
+            streifen('#3A2314', '.14', xs=((30, 70), (78, 96), (128, 64), (420, 60), (466, 84), (512, 56))) +
+            '<circle cx="735" cy="40" r="74" fill="#FFD27A" opacity=".35"/>' + dampf(690, 70, 1) + lasagne(622, 82, 0.86) + '</svg>')
     icon = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB547"/>'
-            '<stop offset="1" stop-color="#E9761A"/></linearGradient></defs><rect width="512" height="512" fill="url(#g)"/>'
-            '<g transform="translate(60 40) scale(1.3)">' + streifen('#3A2314', '.28') + '</g>' + lasagne(116, 150, 1.45) + '</svg>')
+            '<stop offset="1" stop-color="#E9761A"/></linearGradient></defs><rect width="512" height="512" fill="url(#g)"/>' +
+            streifen('#3A2314', '.85', xs=((150, 92), (226, 120), (302, 120), (378, 92)), kipp=0) + lasagne(116, 170, 1.45) + '</svg>')
     return hero, icon
 
 def sterne(n, w, h, seed, maxr=1.6, farbe='#fff'):
@@ -68,10 +72,10 @@ def ufo(x, y, s):
             '<path d="M38 2 l40 10 M36 8 l30 14" stroke="#FFC857" stroke-width="2" stroke-linecap="round" opacity=".5"/></g>') % (x, y, s)
 
 def alf():
-    hero = ('<svg class="hero" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + sterne(70, 400, 220, 7) +
-            planet(320, 70, 44) + ufo(205, 58, .9) +
-            '<path d="M0 205 Q120 170 230 192 T400 178 V220 H0Z" fill="#5A3B22"/><path d="M0 212 Q140 188 260 204 T400 196 V220 H0Z" fill="#3A2A1C"/>'
-            '<g fill="#FFC857" opacity=".9"><circle cx="252" cy="120" r="2.4"/><circle cx="268" cy="132" r="1.6"/><circle cx="242" cy="138" r="1.3"/></g></svg>')
+    hero = ('<svg class="hero" viewBox="0 0 800 220" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">' + sterne(140, 800, 220, 7) +
+            planet(720, 70, 44) + ufo(605, 58, .9) +
+            '<path d="M0 200 Q200 176 420 196 T630 192 T800 178 V220 H0Z" fill="#5A3B22"/><path d="M0 210 Q240 192 460 206 T800 196 V220 H0Z" fill="#3A2A1C"/>'
+            '<g fill="#FFC857" opacity=".9"><circle cx="652" cy="120" r="2.4"/><circle cx="668" cy="132" r="1.6"/><circle cx="642" cy="138" r="1.3"/></g></svg>')
     icon = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><radialGradient id="g" cx=".7" cy=".3" r=".9"><stop offset="0" stop-color="#3B2E73"/>'
             '<stop offset="1" stop-color="#17122B"/></radialGradient></defs><rect width="512" height="512" fill="url(#g)"/>' + sterne(60, 512, 512, 3, 2.6) +
             planet(256, 250, 110) + '</svg>')
@@ -93,11 +97,11 @@ def gitter(w, y0, h, farbe, n=9):
     return ''.join(out)
 
 def achtziger():
-    hero = ('<svg class="hero" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">'
+    hero = ('<svg class="hero" viewBox="0 0 800 220" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">'
             '<stop offset="0" stop-color="#0E0322"/><stop offset=".62" stop-color="#3A0C5E"/><stop offset="1" stop-color="#0E0322"/></linearGradient></defs>'
-            '<rect width="400" height="220" fill="url(#hg)"/>' + sterne(40, 400, 120, 11) + sonne(290, 112, 62, 'sg', '#2A0A4C') +
-            '<path d="M0 140 L60 102 L110 128 L170 92 L230 134 L300 110 L360 132 L400 118 V140Z" fill="#2A0A4C"/>'
-            '<rect y="140" width="400" height="80" fill="#0E0322"/>' + gitter(400, 140, 80, '#19E3FF') + '</svg>')
+            '<rect width="800" height="220" fill="url(#hg)"/>' + sterne(80, 800, 120, 11) + sonne(690, 112, 62, 'sg', '#2A0A4C') +
+            '<path d="M0 140 L70 112 L130 128 L200 100 L270 126 L330 108 L400 130 L460 102 L510 128 L570 96 L630 134 L700 110 L760 132 L800 118 V140Z" fill="#2A0A4C"/>'
+            '<rect y="140" width="800" height="80" fill="#0E0322"/>' + gitter(800, 140, 80, '#19E3FF', 9) + '</svg>')
     icon = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#0E0322"/>' + sterne(30, 512, 260, 5, 2.2) +
             sonne(256, 232, 128, 'si', '#0E0322') + '<rect y="300" width="512" height="212" fill="#0E0322"/>' + gitter(512, 300, 212, '#19E3FF', 8) + '</svg>')
     return hero, icon
