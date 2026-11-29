@@ -31,3 +31,4 @@ Eigener Bauordner: scratchpad/arbeit/musik/charts90-mo-bau/
 - 04:17 Feinschliff (Label der Single, Albumname aus Link-Text, DE-Chart erster Eintrag bei passender Infobox); pruefe.py ok
 - 04:20 Parallel-Datei daten/charts-1990er.json (215 Lieder, 03:48) gesichert als kopie/fremd_charts-1990er.json; Abgleich läuft
 - 04:30 Abgleich mit Parallel-Datei: 60 Abweichungen geprüft; Regeln verbessert (Chart-Eintrag nach Jahr, de-(Single)/(Album)-Daten, en-Charttabelle Germany)
+- 04:36 ZIEL geschrieben: daten/charts-1990er.json (253 Lieder = 93 Nr.1 + 108 Top20 + 45 UK/US + 7 Eurodance aus Parallel-Recherche), pruefe.py ok. Parallel-Fassung (215) liegt als kopie/fremd_charts-1990er.json. Nächster Schritt: Bericht

@@ -38,3 +38,14 @@
 ## Toaster
 - De'Longhi FAQ Toaster reinigen (Stecker, abkühlen): https://www.delonghi.com/de-de/faqs/Wie-kann-ich-meinen-Toaster-reinigen/a/1645
 - Lidl Tipps Toaster reinigen (Krümel, Brand): https://www.lidl.de/c/tschuess-kruemel-tipps-zum-reinigen-des-toasters/s10005345
+## Popcorn Mikrowelle
+- Lidl: Popcorn aus der Mikrowelle (800 W ca. 4 min, 600 W ca. 7; fertig wenn >2–3 s zwischen Knallen; verbrennt): https://www.lidl.de/c/lecker-wie-im-kino-popcorn-aus-der-mikrowelle/s10005706
+- Monsterdealz Popcorn selber machen 2026 (Glasschüssel + Teller als loser Deckel): https://www.monsterdealz.de/magazin/popcorn-selber-machen
+- Uni Wien Chemiedidaktik Experiment des Monats Jan 2023 (900 W 3–4 min, 3 s Grenze): https://chemiedidaktik.univie.ac.at/fileadmin/user_upload/i_chemiedidaktik/Experiment-des-Monats/EXPERIMENT_DES_MONATS__Jan23.pdf
+- REWE Popcorn selber machen (Mikrowelle ohne Fett): https://www.rewe.de/ernaehrung/popcorn/
+- Virot & Ponomarenko 2015 J R Soc Interface 12:20141247 (180 °C, Druckbehälter): https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489
+## Nudeln wenig Wasser
+- America's Test Kitchen: Start pasta in cold water (1 lb in 1 quart): https://www.americastestkitchen.com/cooksillustrated/articles/7181-start-pasta-in-cold-water
+- Food52: Best way to cook pasta (tests): https://food52.com/blog/25118
+- Science News Explores: How much water is needed to cook pasta: https://www.snexplores.org/article/how-much-water-cook-pasta
+## Thermoskanne: kaum Belege fürs Garen; Hersteller-PDFs nur Warmhalten
