@@ -291,10 +291,9 @@
   // Färbt die Noten unter dem Cursor rot – je System (0 = rechte, 1 = linke Hand). Gehaltene Noten bleiben rot,
   // bis in derselben Hand eine neue Note oder Pause beginnt. Nur die Hand, die gerade erklingt.
   function markieren(A, an) {
-    if (!A.farbig || A.farbig.length !== undefined) A.farbig = A.farbig && A.farbig.length !== undefined ? { alle: A.farbig } : {};
+    if (!A.farbig) A.farbig = {};
     function weg(k) { (A.farbig[k] || []).forEach(function (g) { g.classList.remove('bl-an'); }); delete A.farbig[k]; }
     if (!an || !A.osmd) { Object.keys(A.farbig).forEach(weg); return; }
-    weg('alle');
     var hand = A.sp ? A.sp.hand : 'beide', neu = {}, noten = [];
     try { noten = A.osmd.cursor.GNotesUnderCursor() || []; } catch (x) { noten = []; }
     noten.forEach(function (gn) {

@@ -87,7 +87,7 @@ const GROESSEN = [[428, 926], [926, 428], [760, 1000]];
     log('Zoom +: Höhe ' + Math.round(breiteVor) + ' → ' + Math.round(breiteNach) + ' px, Tempo ' + await p.$eval('#bl-tempo-wert', e => e.textContent));
     await p.click('[data-zoom="-1"]');
     await p.click('#nt-play'); await p.waitForTimeout(1200);
-    log('Nur linke Hand: rot markiert ' + await p.$$eval('#bl-osmd .bl-an', l => l.length));
+    log('Nur linke Hand: rot markiert ' + await p.$$eval('#bl-osmd .bl-an', l => l.length) + ', Takt ' + await p.$eval('#nt-takt', e => e.textContent));
     await p.click('#nt-play');
     await p.click('[data-hand="beide"]');
     await p.$eval('#bl-tempo', e => { e.value = 100; e.dispatchEvent(new Event('change')); });

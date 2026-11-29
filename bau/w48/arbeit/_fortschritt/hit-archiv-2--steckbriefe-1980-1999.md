@@ -12,3 +12,10 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - artist_titel.py -> titel_kand.json (Artist-Links aus Song-Infoboxen), en_auto.json (233) + en_manuell.json (154) -> en_titel.json/txt
 - batch_hole.py en en_titel.txt en_art.json läuft (Log hole_en.log)
 - Nächster Schritt: Infobox musical artist parsen (origin, years_active, genre, background), langlinks de -> de-Artikel holen; Diskografie-GER-Spalten für ersten DE-Hit
+- en_art.json fertig (387 Artikel), en_parse.py -> en_info.json (origin, years, genre, background, ll de, GER-Singles via ger.py, disko_titel)
+- ger.py = Wikitabellen-Parser für GER/DE-Spalte (Single-Tabellen), getestet (Haddaway, Culture Beat ok)
+- daten_hits.py -> daten_hits.json (Hits je Act aus unseren Chartdateien)
+- en-Titel-Korrekturen in en_titel.json (Erasure (duo), Koreana (band), Münchener Freiheit (band), Roland Kaiser (singer), Adiemus->Karl Jenkins ...)
+- Kette im Hintergrund: en_titel2 -> en_art.json, de_titel.txt -> de_art.json, disko_titel.txt -> en_disko_roh.json (Logs hole_*.log, Ende = ALLES_FERTIG in hole_disko.log)
+- datum_einstieg: Chartein-Datum (Erstnotierung) ist auf Wikipedia nicht belegt (offiziellecharts nicht erreichbar) -> null; bei Nr.1 stattdessen nr1_ab
+- Nächster Schritt: Texte je Act (art, vorher, durchbruch, sicherheit) in Bausteinen texte_01.json ... (je ~50 Acts), dann baue.py
