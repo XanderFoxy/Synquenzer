@@ -5,6 +5,11 @@ def norm(s):
     s=re.sub(r'\(.*?\)','',s); s=s.replace('&','and'); s=re.sub(r'[^a-z0-9]+',' ',s).strip()
     return s
 nr1=json.load(open('nr1_alle.json')); jahr=json.load(open('jahr_top10.json'))
+FIXI={'Musik: Asaf Avidan':'Asaf Avidan & the Mojos'}
+for y,es in jahr.items():
+    for e in es:
+        for a,b in FIXI.items():
+            if e['interpret'].startswith(a): e['interpret']=b
 def key(t,a): return norm(t)[:18]+'|'+re.sub(r'^the ','',norm(a))[:6]
 lieder={}
 for r in nr1:

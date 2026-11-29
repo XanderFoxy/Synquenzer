@@ -61,3 +61,8 @@ klassik: Kleist Michael Kohlhaas | romantik: Chamisso Schlemihl | maerchen: Hauf
 - Fontane: File:Theodor_Fontane_Breitbach.jpg – PD-Art-100 (Carl Breitbach †1904, Gemälde 1883) https://commons.wikimedia.org/wiki/File:Theodor_Fontane_Breitbach.jpg
 - Thomas Mann: File:Thomas_Mann_Nobelpreis_1929.jpg – PD (anonym) https://commons.wikimedia.org/wiki/File:Thomas_Mann_Nobelpreis_1929.jpg
 - Grimm: Doppelporträt Jerichau-Baumann 1855; Foto-Datei-Lizenz ungeprüft -> weglassen
+- Hoffmann: File:E.T.A._Hoffmann_Selbstportrait.jpg – PD (Quelle Werkausgabe 1920, vor 1822)
+- Hesse: File:Hermann_Hesse_1927_Photo_Gret_Widmann.jpg – PD (Gret Widmann †1931)
+- Busch: Bildlizenz unsicher (BSGS-Foto / fehlende Quelle) -> weglassen
+## Gemeinfrei-Daten (DE, 70 J. p.m.a., frei ab 1.1. des Folgejahres)
+Mann 1955->2026 frei | Walser 1956->2027 | Brecht 1956->2027 | Döblin 1957->2028 | Baum 1960->2031 | Hesse 1962->2033 | Remarque 1970->2041 | Kästner 1974->2045 | Kaléko 1975->2046

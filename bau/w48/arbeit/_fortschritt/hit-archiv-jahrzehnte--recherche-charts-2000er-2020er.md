@@ -10,3 +10,7 @@ Bereich: je Jahr 2000–2026 Nr.-1-Singles DE + Jahres-Top-10 DE
 
 ## Nächster Schritt
 - listen/de_nr1_2000..2026.json holen (Liste der Nummer-eins-Hits in Deutschland (JJJJ))
+- listen/de_nr1_2000..2026.json geholt (2026 per action=raw, API gab 429). 2026: keine Jahreshitparade (noch nicht erschienen)
+- parse_listen.py -> nr1_alle.json (430 Nr.-1-Singles inkl. 1 aus 1999), jahr_top10.json (2000-2025 je 10)
+- baue_basis.py -> lieder_basis.json: 511 Lieder (430 Nr.1 + 81 nur Top10). Fix: 2012 Pl.5 Reckoning Song (Interpret-Fehler in Wikipedia-Liste)
+- de_titel_1.txt -> de_art.json (batch_hole.py läuft, Log de_art.log)

@@ -26,3 +26,7 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
 - wissen_der_antike A1–A7 gelesen: alles stimmig (MUL.APIN 686, Tagebücher 652, Pesachim 94b, Chagiga 12b, Almagest, Decharneux 2023, Tabatabaʾi/Mirsadri 2016)
 - wissen_der_antike A8–A21 gelesen: stimmig. Galen 'verboten' durch Wikipedia gedeckt. Prüfen: Doppelung A15 (40 Tage/Nidda) mit wissenschaft Embryo(2)
 - wissen_der_antike komplett gelesen: keine Sachfehler gefunden (al-Biruni 2 % OK lt. Wikipedia; Berengario OK). Nur Doppelungscheck A15 offen.
+- vorgeschichte A1–A7 gelesen. Korrekturen (noch nicht eingebaut):
+  * A5: ʿAin Ghazal "rund 8500 Jahre" -> "rund 9000 Jahre (etwa 7200–6250 v. Chr.)" (Wikipedia)
+  * A6: Karahan Tepe "rund 40 km" -> "rund 46 km östlich" (Wikipedia)
+  * OK: Muna 67.800 (Nature Jan 2026, mehrere Medien), Mtoto 78.000, Peoples/Duda/Marlowe 2016, Sima 430.000, Eridu 18 Schichten
