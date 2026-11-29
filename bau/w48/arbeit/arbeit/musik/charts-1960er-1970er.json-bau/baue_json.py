@@ -275,7 +275,9 @@ doc = dict(bereich='Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (
                      'Kauf-Links sind Suchlinks: Die Shop-Schnittstelle war in der Recherche gesperrt, darum ist nicht geprüft, ob die Originalausgabe digital erhältlich ist. Reihenfolge: Original-Single bzw. Original-Album, dann nächstes Original, Sammlungen nur als letzter Ausweg (art = compilation).',
                      'sicherheit „geprüft“: Erscheinungsjahr/-art aus Wikipedia (Infobox des Lied- bzw. Albumartikels oder Diskografie). „aus_wissen“: kein passender Artikel – Jahr aus dem Chartjahr abgeleitet, Label meist offen.',
                      'Chartwochen der 60er sind aus Monats-/Halbmonatslisten umgerechnet und daher Näherungswerte.',
-                     'Keine Songtexte; Hintergrundtexte sind eigene Zusammenfassungen belegter Fakten.'],
+                     'Keine Songtexte; Hintergrundtexte sind eigene Zusammenfassungen belegter Fakten.',
+                     'Feld chart.wochen: siehe chart.wochen_bedeutung („Wochen auf Platz 1“ bei deutschen Nummer-eins-Hits, sonst Wochen in der Hitparade). Bei US-Nummer-eins-Hits steht die Zahl der Wochen an der Spitze zusätzlich in chart.wochen_platz_1 (aus den Wikipedia-Listen der Hot-100-Nummer-eins-Hits).',
+                     'auswahl „Ergänzung Disco/Schlager“: bekannte Klassiker, die weder Nummer 1 noch in einer Jahres-Top-10 waren; Chartplatz laut Wikipedia-Artikel.'],
            zahlen=dict(lieder=len(out), **stats), lieder=out)
 import html as _html
 def putz(x):
