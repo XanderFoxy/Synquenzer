@@ -1,0 +1,333 @@
+{
+ "kurz": "Hack und Hähnchen im Kern 70 °C für 2 Minuten; kein rohes Ei in Saucen, Cremes und Eis; angetautes Eis nicht wieder einfrieren; Fettbrand nie mit Wasser löschen; Kartoffeln goldgelb bei höchstens 175 °C.",
+ "anzeige_vorschlag": "Pro Rezept nur die passenden 2–4 Regeln als kleine Hinweis-Kärtchen mit Symbol (Thermometer, Ei, Flamme, Schneeflocke) direkt beim betroffenen Schritt; die Quelle als Link im Info-Blatt. Keine Textwand.",
+ "themen": [
+  {
+   "id": "hack",
+   "titel": "Hackfleisch (Burger-Patties)",
+   "fuer": [
+    "cheeseburger",
+    "hamburger",
+    "doppel_cheeseburger",
+    "doppeldecker_spezialsauce",
+    "viertelpfuender_kaese",
+    "big_tasty_bacon",
+    "muffin_wurst_ei"
+   ],
+   "regeln": [
+    {
+     "regel": "Patties immer ganz durchgaren: im Kern mindestens 70 °C für mindestens 2 Minuten. Bei Unsicherheit mit dem Thermometer messen. Kein 'medium' bei Hackfleisch.",
+     "quellen": [
+      "s-bfr-faq-haushalt",
+      "s-bfr-gefluegel"
+     ]
+    },
+    {
+     "regel": "Sichtprobe: innen nicht mehr rot oder roh, austretender Saft klar.",
+     "quellen": [
+      "s-vz-hygiene"
+     ]
+    },
+    {
+     "regel": "Hack gut gekühlt (höchstens +2 °C) lagern; offenes Hack von der Theke am Kauftag verbrauchen; verpacktes Hack nach Verbrauchsdatum.",
+     "quellen": [
+      "s-bfr-faq-haushalt",
+      "s-vz-hygiene"
+     ]
+    },
+    {
+     "regel": "Rohes Hack (z. B. Teig abschmecken) nicht für Kleinkinder, Schwangere, Ältere und Menschen mit geschwächter Abwehr.",
+     "quellen": [
+      "s-bfr-hackepeter"
+     ]
+    },
+    {
+     "regel": "Nach dem Formen der Patties Hände, Brett und Messer reinigen, bevor Salat, Gurken und Brötchen drankommen.",
+     "quellen": [
+      "s-bfr-gefluegel",
+      "s-bfr-tipps"
+     ]
+    }
+   ],
+   "hinweis_quellenlage": "Das LGL Bayern nennt 70 °C für 10 Minuten, das BfR 70 °C für 2 Minuten. Die App nutzt die BfR-Angabe; wer länger gart, ist auf der sicheren Seite."
+  },
+  {
+   "id": "gefluegel",
+   "titel": "Hähnchen (Nuggets, Hähnchen-Burger, Wrap)",
+   "fuer": [
+    "nuggets",
+    "chickenburger",
+    "mcchicken_classic",
+    "wrap_huhn"
+   ],
+   "regeln": [
+    {
+     "regel": "Geflügelfleisch ist nie keimfrei. Im Kern mindestens 70 °C für mindestens 2 Minuten.",
+     "quellen": [
+      "s-bfr-gefluegel"
+     ]
+    },
+    {
+     "regel": "Eigenes Brett und Messer für rohes Fleisch, ein anderes für Gemüse und Salat; Hände, Geräte und Flächen nach Kontakt mit rohem Fleisch reinigen.",
+     "quellen": [
+      "s-bfr-gefluegel",
+      "s-bfr-tipps"
+     ]
+    },
+    {
+     "regel": "Rohes Fleisch im Kühlschrank ganz unten lagern, damit kein Fleischsaft auf andere Lebensmittel tropft.",
+     "quellen": [
+      "s-bfr-tipps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rohei",
+   "titel": "Rohes Ei (Saucen, Desserts, Eis)",
+   "fuer": [
+    "spezialsauce",
+    "cocktail_dip",
+    "fisch_burger",
+    "eisbecher-stueckchen",
+    "softeis-tuete",
+    "sundae-karamell",
+    "sundae-schoko",
+    "shake-vanille",
+    "shake-erdbeer",
+    "shake-schoko",
+    "muffin_bacon_ei",
+    "muffin_wurst_ei"
+   ],
+   "regeln": [
+    {
+     "regel": "Für Speisen, die nicht mehr erhitzt werden (Mayonnaise, Saucen, Cremes, Eis), keine rohen Eier verwenden. Saucen auf Basis gekaufter Mayonnaise anrühren; Eis-Grundmasse ohne Ei oder mit erhitzter Ei-Milch-Masse.",
+     "quellen": [
+      "s-bfr-salmonellen",
+      "s-bfr-eier"
+     ],
+     "anmerkung": "Dass gekaufte Mayonnaise meist mit pasteurisiertem Ei hergestellt wird, ist allgemein üblich, hier aber nicht einzeln belegt – im Text vorsichtig formulieren ('in der Regel')."
+    },
+    {
+     "regel": "Eier und Speisen mit Ei bei höchstens 7 °C kühlen und Ei-Speisen bald essen.",
+     "quellen": [
+      "s-bfr-salmonellen",
+      "s-bfr-eier"
+     ]
+    },
+    {
+     "regel": "Einfrieren tötet Salmonellen nicht sicher ab – Rohei-Eis wird durch den Gefrierschrank nicht sicher.",
+     "quellen": [
+      "s-bfr-salmonellen"
+     ],
+     "anmerkung": "Aussage im Suchauszug gefunden, Fundstelle im PDF nicht wörtlich geprüft."
+    },
+    {
+     "regel": "Spiegel- und Rührei für die Frühstücks-Muffins durchgaren (Eigelb fest), besonders für Kleinkinder, Schwangere, Ältere.",
+     "quellen": [
+      "s-bfr-eier"
+     ],
+     "anmerkung": "Grundsatz 'gefährdete Gruppen meiden nicht durchgegarte Ei-Speisen' laut BfR; 'Eigelb fest' ist die praktische Umsetzung."
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "titel": "Speiseeis, Shakes, Softeis",
+   "fuer": [
+    "eisbecher-stueckchen",
+    "softeis-tuete",
+    "sundae-karamell",
+    "sundae-schoko",
+    "shake-vanille",
+    "shake-erdbeer",
+    "shake-schoko",
+    "kaffee-iced-latte",
+    "kaffee-frappe-vanille"
+   ],
+   "regeln": [
+    {
+     "regel": "Angetautes Eis nicht wieder einfrieren, sondern aufbrauchen oder wegwerfen.",
+     "quellen": [
+      "s-eis-vzbayern"
+     ]
+    },
+    {
+     "regel": "Eismaschine, Schüssel und Löffel vor und nach dem Gebrauch gründlich reinigen; zum Portionieren saubere Geräte.",
+     "quellen": [],
+     "anmerkung": "Aus Bedienungsanleitungen von Eismaschinen (Hersteller), nicht von einer Behörde – als allgemeine Regel ohne Quelle angeben."
+    },
+    {
+     "regel": "Selbstgemachtes Eis aus frischen Zutaten bei −18 °C nur kurz lagern (Hersteller-Anleitungen nennen etwa 1 Woche).",
+     "quellen": [],
+     "anmerkung": "nur Herstellerangabe – als 'Richtwert' kennzeichnen"
+    },
+    {
+     "regel": "Grundmasse mit Milchprodukten vor dem Gefrieren gut kühl halten und zügig verarbeiten.",
+     "quellen": [
+      "s-bfr-tipps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frittieren",
+   "titel": "Frittieren (Pommes, Nuggets, Apfeltasche, Rösti-Taler)",
+   "fuer": [
+    "pommes",
+    "nuggets",
+    "chickenburger",
+    "mcchicken_classic",
+    "fisch_burger",
+    "veggie_burger",
+    "hash_brown",
+    "apfeltasche",
+    "wrap_huhn"
+   ],
+   "regeln": [
+    {
+     "regel": "Brennendes Fett nie mit Wasser löschen – es kommt zur Fettexplosion. Herd aus, mit einem passenden, trockenen Deckel ersticken, Topf zu lassen, bis das Fett kalt ist. Geht das Feuer nicht aus: raus, Tür zu, 112 rufen.",
+     "quellen": [
+      "s-stmi-fett",
+      "s-ff-fettbrand"
+     ]
+    },
+    {
+     "regel": "Öl nie unbeaufsichtigt erhitzen, Temperatur mit Thermometer halten; überhitztes Öl kann sich selbst entzünden.",
+     "quellen": [
+      "s-ff-fettbrand"
+     ],
+     "anmerkung": "Selbstentzündung laut Feuerwehr-Merkblatt bei etwa 200–300 °C, je nach Öl; genaue Zahl in der App weglassen."
+    },
+    {
+     "regel": "Hoher Topf, nur teilweise mit Öl füllen, Frittiergut gut abtrocknen (Wasser lässt Öl spritzen), kleine Mengen nacheinander.",
+     "quellen": [],
+     "anmerkung": "allgemeine Küchenpraxis, nicht einzeln belegt"
+    },
+    {
+     "regel": "Kartoffelprodukte (Pommes, Rösti-Taler) 'vergolden statt verkohlen': goldgelb, nicht dunkelbraun. Frittieren bei 160–175 °C, 175 °C nicht überschreiten (BfR: unter 180 °C entsteht deutlich weniger Acrylamid).",
+     "quellen": [
+      "s-bfr-glycidamid",
+      "s-ages-acryl",
+      "s-vz-acryl"
+     ]
+    },
+    {
+     "regel": "Füllungen (Apfeltasche) werden viel heißer als der Teig wirkt – vor dem Reinbeißen einige Minuten abkühlen lassen, besonders bei Kindern.",
+     "quellen": [],
+     "anmerkung": "eigene Regel"
+    }
+   ],
+   "konflikt_mit_rezepten": "In fastfood_teil1.json stehen für Kartoffelprodukte höhere Temperaturen: Pommes 'Zweites Frittieren 180–185 °C', TK-Pommes '180 °C', Ofen-Pommes '220 °C'. Für Pommes/Rösti-Taler auf höchstens 175 °C senken (dafür ggf. etwas länger) bzw. den Hinweis 'goldgelb, nicht braun' dazuschreiben. Fleisch/Fisch in Panade bei 170–180 °C sind von der Acrylamid-Regel weniger betroffen."
+  },
+  {
+   "id": "allgemein",
+   "titel": "Für alle Rezepte",
+   "fuer": [
+    "alle"
+   ],
+   "regeln": [
+    {
+     "regel": "Vor dem Kochen und nach rohem Fleisch, Ei oder Geflügel Hände mit Seife waschen.",
+     "quellen": [
+      "s-bfr-tipps"
+     ]
+    },
+    {
+     "regel": "Reste schnell abkühlen und in den Kühlschrank; gegarte Hack-Gerichte nur kurz (etwa 1–2 Tage) aufheben und vor dem Essen durcherhitzen.",
+     "quellen": [
+      "s-bfr-faq-haushalt"
+     ],
+     "anmerkung": "'bis zu zwei Tage' kam im Suchauszug vor, Fundstelle nicht eindeutig – als Richtwert formulieren"
+    }
+   ]
+  }
+ ],
+ "quellen": [
+  {
+   "id": "s-bfr-tipps",
+   "titel": "BfR – Verbrauchertipps: Schutz vor Lebensmittelinfektionen im Privathaushalt (PDF)",
+   "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-bfr-faq-haushalt",
+   "titel": "BfR – Fragen und Antworten zum Schutz vor Lebensmittelinfektionen im Privathaushalt",
+   "url": "https://www.bfr.bund.de/de/fragen_und_antworten_zum_schutz_vor_lebensmittelinfektionen_im_privathaushalt-193687.html",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-bfr-gefluegel",
+   "titel": "BfR – Geflügelfleisch ist nie steril: Küchenhygiene schützt auch vor antibiotikaresistenten Keimen (PDF)",
+   "url": "https://bfr.bund.de/cm/343/gefluegelfleisch-ist-nie-steril-kuechenhygiene-schuetzt-auch-vor-antibiotikaresistenten-keimen.pdf",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-bfr-hackepeter",
+   "titel": "BfR – Presseinformation: Hackepeter und rohes Mett sind nichts für kleine Kinder",
+   "url": "https://www.bfr.bund.de/presseinformation/hackepeter-und-rohes-mett-sind-nichts-fuer-kleine-kinder/",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-bfr-salmonellen",
+   "titel": "BfR – Fragen und Antworten zum Schutz vor Infektionen mit Salmonellen (PDF)",
+   "url": "https://www.bfr.bund.de/cm/343/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen.pdf",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-bfr-eier",
+   "titel": "BfR – Presseinformation: Küchenhygiene bei Eiern nicht nur zu Ostern relevant",
+   "url": "https://www.bfr.bund.de/presseinformation/kuechenhygiene-bei-eiern-nicht-nur-zu-ostern-relevant/",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-bfr-glycidamid",
+   "titel": "BfR – Ausgewählte Fragen und Antworten zu Glycidamid in Lebensmitteln (PDF; 'vergolden statt verkohlen', unter 180 °C)",
+   "url": "https://www.bfr.bund.de/cm/343/ausgewaehlte_fragen_und_antworten_zu_glycidamid_in_lebensmitteln.pdf",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-ages-acryl",
+   "titel": "AGES (Österreich) – Acrylamid: Maßnahmen (160–175 °C, 175 °C nicht überschreiten)",
+   "url": "https://www.ages.at/themen/rueckstaende-kontaminanten/acrylamid/massnahmen/",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-vz-acryl",
+   "titel": "Verbraucherzentrale – Acrylamid: Problematischer Stoff in Lebensmitteln",
+   "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/acrylamid-problematischer-stoff-in-lebensmitteln-13879",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-vz-hygiene",
+   "titel": "Verbraucherzentrale NRW – Hygiene in der Küche: Lebensmittel sicher zubereiten",
+   "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/lebensmittelproduktion/hygiene-in-der-kueche-lebensmittel-sicher-zubereiten-8338",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-lgl-tipps",
+   "titel": "LGL Bayern – Verbrauchertipps Eier, Milch, Fleisch (nennt 70 °C für 10 Minuten)",
+   "url": "https://www.lgl.bayern.de/lebensmittel/hygiene/hygienischer_umgang/verbrauchertipps/et_eier_milch_fleisch.htm",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-stmi-fett",
+   "titel": "Bayerisches Innenministerium – Richtiger Umgang mit Fett und Öl (Merkblatt, PDF)",
+   "url": "https://www.innenministerium.bayern.de/assets/stmi/sus/feuerwehr/id2_11_03_03_richtiger_umgang_mit_fett_und_oel_20130301.pdf",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-ff-fettbrand",
+   "titel": "Freiwillige Feuerwehr Aufhausen – Merkblatt Fettbrand (PDF)",
+   "url": "https://aufhausen.feuerwehren.bayern/media/filer_public/01/af/01af2ef5-6958-4faa-926f-c2d8a23ff27e/fettbrand.pdf",
+   "status": "Suchauszug"
+  },
+  {
+   "id": "s-eis-vzbayern",
+   "titel": "heidelberg24 – Eis selbermachen: Rezepte, Tipps, Hygiene (gibt Rat der Verbraucherzentrale Bayern wieder)",
+   "url": "https://www.heidelberg24.de/verbraucher/eis-selbermachen-rezepte-tipps-hygiene-94353147.html",
+   "status": "Suchauszug, Zweitquelle"
+  }
+ ],
+ "hinweis": "Behördenseiten (bfr.bund.de u. a.) waren aus dieser Sitzung nicht direkt abrufbar; alle Aussagen stammen aus Suchauszügen der verlinkten Seiten. Vor Veröffentlichung Stichproben öffnen."
+}
