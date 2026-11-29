@@ -26,3 +26,9 @@
 - Grok Imagine: seit März 2026 nur für Abonnenten (latestly, piunikaweb 2026/03/19)
 - Meta AI Vibes: seit Nov 2025 in Europa in Meta-AI-App (about.fb.com/de/news/2025/11/vibes-kommt-nach-europa/), Gratis-Umfang nicht belegt
 - Wan 2.2: Open Source, HF Space (TI2V-5B) ZeroGPU; Upsampler: ohne Registrierung (LTX, Wan 2.2) – Herstellerangabe
+## lippensync
+- Magic Hour Lip Sync (magichour.ai/products/lip-sync): ohne Anmeldung 3/Tag, max 10 s, 576px, Wasserzeichen (eigene Hilfe-Seite help.magichour.ai/en/articles/16063259)
+- Hedra: Free 300 Credits/Monat laut hedra.com/plans (Dritte: 100/400), Character-3 6 Credits/s => ~50 s/Monat, nicht kommerziell, Wasserzeichen (Dritte)
+- Dreamface: ca. 5 Erstellungen/Tag, Wasserzeichen, 30 s (dreamina-Seite, unsicher)
+- Dreamina Lip Sync: 3/Tag, 10 s, Wasserzeichen (eigene Seite); Sync.so: 3/Monat 15 s Wasserzeichen; HeyGen 3 Videos/Monat Wasserzeichen (veed)
+- LatentSync (ByteDance, Apache 2.0, v1.6 06/2025) HF Space fffiloni/LatentSync, lokal 8-20 GB VRAM; MuseTalk lokal

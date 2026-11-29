@@ -1584,7 +1584,7 @@
    "knoten": "Knoten: gefüllter Kreis, Radius 4",
    "punkt_aussen": "Was außen vom Stich zu sehen bleibt: gefüllter Kreis, Radius 1,2"
   },
-  "nummern": "Jeder Punkt hat eine Nummer in Stichreihenfolge; klein (9–10 px) neben den Punkt setzen, abwechselnd oberhalb und unterhalb, damit nichts überlappt.",
+  "nummern": "Punkte stehen in Stichreihenfolge; nr > 0 wird als Nummer angezeigt, nr 0 bleibt ohne Nummer (Wiederholungen, damit sich Zahlen nicht stapeln). Nummern klein (9–10 px) neben den Punkt setzen, abwechselnd oberhalb und unterhalb, damit nichts überlappt.",
   "animation": "Optional Schritt für Schritt: Segmente in der Reihenfolge von 'linien' nacheinander per opacity einblenden (keine stroke-dashoffset-Animation – Designregel: nur transform und opacity). Bei 'prefers-reduced-motion' alles sofort zeigen.",
   "farben": "Farben als Design-Tokens der App (hell/dunkel), nicht fest im SVG; Faden-Akzent muss auf beiden Stoffflächen genug Kontrast haben."
  },
@@ -1997,7 +1997,7 @@
     "nae07"
    ],
    "ansicht": "Innenansicht des Kleidungsstücks: oben die Innenseite des Oberstoffs, unten der nach oben umgeschlagene Saum. Zweites, kleines Bild: dieselbe Stelle von außen.",
-   "beschreibung_fuer_svg": "Große Fläche Oberstoff (Innenseite, y 10–160), darauf unten der Saumumschlag (y 90–160) als dunklere Fläche; seine obere Kante bei y=90 ist die Saumfalte. Der Faden kommt bei x=30 aus der Falte, läuft kurz schräg nach rechts oben zum Oberstoff (y=84), fasst dort ein winziges Stück von 4 Einheiten (das einzige, was außen sichtbar wird), geht schräg hinunter in die Falte und läuft darin 30 Einheiten verdeckt (gestrichelt, y=94) bis zum nächsten Ausstich. Muster wiederholt sich alle 60 Einheiten. Bild 2 (außen): einfarbige Fläche mit Saumkante unten; nur vier winzige Punkte auf einer Linie, sonst nichts.",
+   "beschreibung_fuer_svg": "Große Fläche Oberstoff (Innenseite, y 10–160), darauf unten der Saumumschlag (y 90–160) als dunklere Fläche; seine obere Kante bei y=90 ist die Saumfalte. Der Faden kommt bei x=30 aus der Falte, läuft schräg nach rechts oben zum Oberstoff (y=72), fasst dort ein winziges Stück von 6 Einheiten (das einzige, was außen sichtbar wird), geht schräg hinunter in die Falte und läuft darin gut 25 Einheiten verdeckt (gestrichelt, y=94) bis zum nächsten Ausstich. Muster wiederholt sich alle 60 Einheiten. Bild 2 (außen): einfarbige Fläche mit Saumkante unten; nur vier winzige Punkte auf einer Linie, sonst nichts.",
    "svg_vorschlag": {
     "viewbox": "0 0 320 170",
     "flaechen": [
@@ -2062,31 +2062,31 @@
        90
       ],
       "nach": [
-       52,
-       84
+       54,
+       72
       ],
       "art": "sichtbar",
       "hinweis": "schräg hoch zum Oberstoff"
      },
      {
       "von": [
-       52,
-       84
+       54,
+       72
       ],
       "nach": [
-       56,
-       84
+       60,
+       72
       ],
       "art": "fassen",
       "hinweis": "winziger Stich – außen ein Punkt"
      },
      {
       "von": [
-       56,
-       84
+       60,
+       72
       ],
       "nach": [
-       60,
+       64,
        90
       ],
       "art": "sichtbar",
@@ -2094,7 +2094,7 @@
      },
      {
       "von": [
-       60,
+       64,
        94
       ],
       "nach": [
@@ -2110,31 +2110,31 @@
        90
       ],
       "nach": [
-       112,
-       84
+       114,
+       72
       ],
       "art": "sichtbar",
       "hinweis": "schräg hoch zum Oberstoff"
      },
      {
       "von": [
-       112,
-       84
+       114,
+       72
       ],
       "nach": [
-       116,
-       84
+       120,
+       72
       ],
       "art": "fassen",
       "hinweis": "winziger Stich – außen ein Punkt"
      },
      {
       "von": [
-       116,
-       84
+       120,
+       72
       ],
       "nach": [
-       120,
+       124,
        90
       ],
       "art": "sichtbar",
@@ -2142,7 +2142,7 @@
      },
      {
       "von": [
-       120,
+       124,
        94
       ],
       "nach": [
@@ -2158,31 +2158,31 @@
        90
       ],
       "nach": [
-       172,
-       84
+       174,
+       72
       ],
       "art": "sichtbar",
       "hinweis": "schräg hoch zum Oberstoff"
      },
      {
       "von": [
-       172,
-       84
+       174,
+       72
       ],
       "nach": [
-       176,
-       84
+       180,
+       72
       ],
       "art": "fassen",
       "hinweis": "winziger Stich – außen ein Punkt"
      },
      {
       "von": [
-       176,
-       84
+       180,
+       72
       ],
       "nach": [
-       180,
+       184,
        90
       ],
       "art": "sichtbar",
@@ -2190,7 +2190,7 @@
      },
      {
       "von": [
-       180,
+       184,
        94
       ],
       "nach": [
@@ -2206,31 +2206,31 @@
        90
       ],
       "nach": [
-       232,
-       84
+       234,
+       72
       ],
       "art": "sichtbar",
       "hinweis": "schräg hoch zum Oberstoff"
      },
      {
       "von": [
-       232,
-       84
+       234,
+       72
       ],
       "nach": [
-       236,
-       84
+       240,
+       72
       ],
       "art": "fassen",
       "hinweis": "winziger Stich – außen ein Punkt"
      },
      {
       "von": [
-       236,
-       84
+       240,
+       72
       ],
       "nach": [
-       240,
+       244,
        90
       ],
       "art": "sichtbar",
@@ -2238,7 +2238,7 @@
      },
      {
       "von": [
-       240,
+       244,
        94
       ],
       "nach": [
@@ -2271,107 +2271,83 @@
      },
      {
       "nr": 2,
-      "x": 52,
-      "y": 84,
+      "x": 54,
+      "y": 72,
       "art": "ein",
-      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen und gleich wieder heraus"
      },
      {
       "nr": 3,
-      "x": 56,
-      "y": 84,
-      "art": "aus"
-     },
-     {
-      "nr": 4,
-      "x": 60,
+      "x": 64,
       "y": 90,
       "art": "ein",
       "hinweis": "in die Saumfalte"
      },
      {
-      "nr": 5,
+      "nr": 4,
       "x": 90,
       "y": 90,
       "art": "aus",
       "hinweis": "aus der Saumfalte"
      },
      {
-      "nr": 6,
-      "x": 112,
-      "y": 84,
+      "nr": 5,
+      "x": 114,
+      "y": 72,
       "art": "ein",
-      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen und gleich wieder heraus"
      },
      {
-      "nr": 7,
-      "x": 116,
-      "y": 84,
-      "art": "aus"
-     },
-     {
-      "nr": 8,
-      "x": 120,
+      "nr": 6,
+      "x": 124,
       "y": 90,
       "art": "ein",
       "hinweis": "in die Saumfalte"
      },
      {
-      "nr": 9,
+      "nr": 7,
       "x": 150,
       "y": 90,
       "art": "aus",
       "hinweis": "aus der Saumfalte"
      },
      {
-      "nr": 10,
-      "x": 172,
-      "y": 84,
+      "nr": 8,
+      "x": 174,
+      "y": 72,
       "art": "ein",
-      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen und gleich wieder heraus"
      },
      {
-      "nr": 11,
-      "x": 176,
-      "y": 84,
-      "art": "aus"
-     },
-     {
-      "nr": 12,
-      "x": 180,
+      "nr": 9,
+      "x": 184,
       "y": 90,
       "art": "ein",
       "hinweis": "in die Saumfalte"
      },
      {
-      "nr": 13,
+      "nr": 10,
       "x": 210,
       "y": 90,
       "art": "aus",
       "hinweis": "aus der Saumfalte"
      },
      {
-      "nr": 14,
-      "x": 232,
-      "y": 84,
+      "nr": 11,
+      "x": 234,
+      "y": 72,
       "art": "ein",
-      "hinweis": "nur 1–2 Fäden Oberstoff fassen"
+      "hinweis": "nur 1–2 Fäden Oberstoff fassen und gleich wieder heraus"
      },
      {
-      "nr": 15,
-      "x": 236,
-      "y": 84,
-      "art": "aus"
-     },
-     {
-      "nr": 16,
-      "x": 240,
+      "nr": 12,
+      "x": 244,
       "y": 90,
       "art": "ein",
       "hinweis": "in die Saumfalte"
      },
      {
-      "nr": 17,
+      "nr": 13,
       "x": 270,
       "y": 90,
       "art": "aus",
@@ -2409,25 +2385,25 @@
      "punkte": [
       {
        "nr": 0,
-       "x": 54,
+       "x": 57,
        "y": 30,
        "art": "punkt_aussen"
       },
       {
        "nr": 0,
-       "x": 114,
+       "x": 117,
        "y": 30,
        "art": "punkt_aussen"
       },
       {
        "nr": 0,
-       "x": 174,
+       "x": 177,
        "y": 30,
        "art": "punkt_aussen"
       },
       {
        "nr": 0,
-       "x": 234,
+       "x": 237,
        "y": 30,
        "art": "punkt_aussen"
       }
@@ -2436,9 +2412,9 @@
    },
    "schritte": [
     "1: Aus der Saumfalte heraus, Knoten bleibt in der Falte.",
-    "2–3: Direkt darüber nur ein, zwei Fäden des Oberstoffs fassen.",
-    "4: Zurück in die Saumfalte einstechen.",
-    "5: In der Falte 5–10 mm weiter und heraus – dann wieder von vorn.",
+    "2: Darüber nur ein, zwei Fäden des Oberstoffs fassen.",
+    "3: Zurück in die Saumfalte einstechen.",
+    "4: In der Falte 5–10 mm weiter und heraus – dann wieder von vorn.",
     "Faden locker lassen, damit außen keine Grübchen entstehen."
    ]
   },
@@ -2501,11 +2477,11 @@
      },
      {
       "von": [
-       20,
+       22,
        140
       ],
       "nach": [
-       80,
+       78,
        140
       ],
       "art": "rueckseite",
@@ -2525,11 +2501,11 @@
      },
      {
       "von": [
-       50,
+       52,
        150
       ],
       "nach": [
-       110,
+       108,
        150
       ],
       "art": "rueckseite",
@@ -2549,11 +2525,11 @@
      },
      {
       "von": [
-       80,
+       82,
        140
       ],
       "nach": [
-       140,
+       138,
        140
       ],
       "art": "rueckseite",
@@ -2573,11 +2549,11 @@
      },
      {
       "von": [
-       110,
+       112,
        150
       ],
       "nach": [
-       170,
+       168,
        150
       ],
       "art": "rueckseite",
@@ -2597,11 +2573,11 @@
      },
      {
       "von": [
-       140,
+       142,
        140
       ],
       "nach": [
-       200,
+       198,
        140
       ],
       "art": "rueckseite",
@@ -2621,11 +2597,11 @@
      },
      {
       "von": [
-       170,
+       172,
        150
       ],
       "nach": [
-       230,
+       228,
        150
       ],
       "art": "rueckseite",
@@ -2645,11 +2621,11 @@
      },
      {
       "von": [
-       200,
+       202,
        140
       ],
       "nach": [
-       260,
+       258,
        140
       ],
       "art": "rueckseite",
@@ -2705,70 +2681,70 @@
       "hinweis": "vor dem letzten Stich heraus"
      },
      {
-      "nr": 6,
+      "nr": 0,
       "x": 80,
       "y": 45,
       "art": "ein",
       "hinweis": "zurück ins Loch des vorigen Ausstichs"
      },
      {
-      "nr": 7,
+      "nr": 0,
       "x": 140,
       "y": 45,
       "art": "aus",
       "hinweis": "vor dem letzten Stich heraus"
      },
      {
-      "nr": 8,
+      "nr": 0,
       "x": 110,
       "y": 45,
       "art": "ein",
       "hinweis": "zurück ins Loch des vorigen Ausstichs"
      },
      {
-      "nr": 9,
+      "nr": 0,
       "x": 170,
       "y": 45,
       "art": "aus",
       "hinweis": "vor dem letzten Stich heraus"
      },
      {
-      "nr": 10,
+      "nr": 0,
       "x": 140,
       "y": 45,
       "art": "ein",
       "hinweis": "zurück ins Loch des vorigen Ausstichs"
      },
      {
-      "nr": 11,
+      "nr": 0,
       "x": 200,
       "y": 45,
       "art": "aus",
       "hinweis": "vor dem letzten Stich heraus"
      },
      {
-      "nr": 12,
+      "nr": 0,
       "x": 170,
       "y": 45,
       "art": "ein",
       "hinweis": "zurück ins Loch des vorigen Ausstichs"
      },
      {
-      "nr": 13,
+      "nr": 0,
       "x": 230,
       "y": 45,
       "art": "aus",
       "hinweis": "vor dem letzten Stich heraus"
      },
      {
-      "nr": 14,
+      "nr": 0,
       "x": 200,
       "y": 45,
       "art": "ein",
       "hinweis": "zurück ins Loch des vorigen Ausstichs"
      },
      {
-      "nr": 15,
+      "nr": 0,
       "x": 260,
       "y": 45,
       "art": "aus",
@@ -3493,7 +3469,7 @@
     "nae09"
    ],
    "ansicht": "Seitenansicht im Schnitt, zwei Bilder nebeneinander: links mit Hölzchen beim Annähen, rechts nach dem Herausziehen mit umwickeltem Hals.",
-   "beschreibung_fuer_svg": "Links: waagerechter Stoffstreifen (y 120–134). Darüber, mit Abstand, der Knopf im Schnitt als flaches Rechteck (y 80–90) mit zwei Löchern bei x=70 und x=100. Quer auf dem Knopf liegt das Hölzchen (kleines Rechteck y 62–70). Der Faden läuft als geschlossene Schleife: unter dem Stoff, senkrecht hoch durch Stoff und linkes Loch, über das Hölzchen, durch das rechte Loch und den Stoff wieder hinunter – zweimal leicht versetzt gezeichnet für mehrere Durchgänge. Rechts: gleiche Lage ohne Hölzchen, der Knopf ist auf y 70–80 angehoben; im Zwischenraum zwischen Knopf und Stoff (y 80–120) umschlingen vier waagerechte, flache Ellipsen die senkrechten Fäden – das ist der Hals. Ein kleiner Pfeil zeigt die Wickelrichtung.",
+   "beschreibung_fuer_svg": "Links: waagerechter Stoffstreifen (y 120–134). Direkt darauf der Knopf im Schnitt als flaches Rechteck (y 110–120) mit zwei Löchern bei x=70 und x=100. Quer auf dem Knopf liegt das Hölzchen (Rechteck y 98–110). Der Faden läuft als geschlossene Schleife: unter dem Stoff, senkrecht hoch durch Stoff und linkes Loch, über das Hölzchen, durch das rechte Loch und den Stoff wieder hinunter – zweimal leicht versetzt gezeichnet für mehrere Durchgänge. Rechts: gleiche Lage ohne Hölzchen, der Knopf ist um die Hölzchen-Dicke angehoben (y 86–96); im Zwischenraum zwischen Knopf und Stoff (y 96–120) umschlingen drei waagerechte, flache Ellipsen die senkrechten Fäden – das ist der Hals. Ein kleiner Pfeil zeigt die Wickelrichtung.",
    "svg_vorschlag": {
     "viewbox": "0 0 360 170",
     "bild_links": {
@@ -3511,20 +3487,20 @@
       {
        "form": "rechteck",
        "x": 45,
-       "y": 80,
+       "y": 110,
        "b": 80,
        "h": 10,
        "rolle": "knopf",
-       "hinweis": "Knopf mit Löchern bei x=70 und x=100"
+       "hinweis": "Knopf liegt auf dem Stoff, Löcher bei x=70 und x=100"
       },
       {
        "form": "rechteck",
        "x": 55,
-       "y": 62,
+       "y": 98,
        "b": 60,
-       "h": 8,
+       "h": 12,
        "rolle": "hoelzchen",
-       "hinweis": "Streichholz oder Zahnstocher"
+       "hinweis": "Streichholz oder Zahnstocher, quer auf dem Knopf"
       }
      ],
      "linien": [
@@ -3535,7 +3511,7 @@
        ],
        "nach": [
         70,
-        70
+        96
        ],
        "art": "sichtbar",
        "hinweis": "durch Stoff und Loch nach oben"
@@ -3543,11 +3519,11 @@
       {
        "von": [
         70,
-        70
+        96
        ],
        "nach": [
         100,
-        70
+        96
        ],
        "art": "sichtbar",
        "hinweis": "über das Hölzchen"
@@ -3555,7 +3531,7 @@
       {
        "von": [
         100,
-        70
+        96
        ],
        "nach": [
         100,
@@ -3583,7 +3559,7 @@
        ],
        "nach": [
         72,
-        70
+        94
        ],
        "art": "sichtbar",
        "hinweis": "durch Stoff und Loch nach oben"
@@ -3591,11 +3567,11 @@
       {
        "von": [
         72,
-        68
+        94
        ],
        "nach": [
         98,
-        68
+        94
        ],
        "art": "sichtbar",
        "hinweis": "über das Hölzchen"
@@ -3603,7 +3579,7 @@
       {
        "von": [
         98,
-        70
+        94
        ],
        "nach": [
         98,
@@ -3636,9 +3612,9 @@
       {
        "nr": 2,
        "x": 100,
-       "y": 80,
+       "y": 120,
        "art": "ein",
-       "hinweis": "durchs zweite Loch hinunter"
+       "hinweis": "durchs zweite Loch und den Stoff hinunter"
       }
      ]
     },
@@ -3657,11 +3633,11 @@
       {
        "form": "rechteck",
        "x": 235,
-       "y": 70,
+       "y": 86,
        "b": 80,
        "h": 10,
        "rolle": "knopf",
-       "hinweis": "angehoben"
+       "hinweis": "angehoben – so weit, wie das Hölzchen dick war"
       }
      ],
      "linien": [
@@ -3672,18 +3648,18 @@
        ],
        "nach": [
         260,
-        70
+        84
        ],
        "art": "sichtbar"
       },
       {
        "von": [
         260,
-        68
+        84
        ],
        "nach": [
         290,
-        68
+        84
        ],
        "art": "sichtbar",
        "hinweis": "auf dem Knopf"
@@ -3691,7 +3667,7 @@
       {
        "von": [
         290,
-        70
+        84
        ],
        "nach": [
         290,
@@ -3717,18 +3693,18 @@
        ],
        "nach": [
         262,
-        70
+        82
        ],
        "art": "sichtbar"
       },
       {
        "von": [
         262,
-        66
+        82
        ],
        "nach": [
         288,
-        66
+        82
        ],
        "art": "sichtbar",
        "hinweis": "auf dem Knopf"
@@ -3736,7 +3712,7 @@
       {
        "von": [
         288,
-        70
+        82
        ],
        "nach": [
         288,
@@ -3758,11 +3734,11 @@
       {
        "von": [
         300,
-        98
+        107
        ],
        "nach": [
-        312,
-        92
+        314,
+        100
        ],
        "art": "pfeil",
        "hinweis": "Wickelrichtung"
@@ -3772,7 +3748,7 @@
       {
        "form": "ellipse",
        "cx": 275,
-       "cy": 86,
+       "cy": 101,
        "rx": 20,
        "ry": 3,
        "art": "umwicklung"
@@ -3780,7 +3756,7 @@
       {
        "form": "ellipse",
        "cx": 275,
-       "cy": 94,
+       "cy": 107,
        "rx": 20,
        "ry": 3,
        "art": "umwicklung"
@@ -3788,15 +3764,7 @@
       {
        "form": "ellipse",
        "cx": 275,
-       "cy": 102,
-       "rx": 20,
-       "ry": 3,
-       "art": "umwicklung"
-      },
-      {
-       "form": "ellipse",
-       "cx": 275,
-       "cy": 110,
+       "cy": 113,
        "rx": 20,
        "ry": 3,
        "art": "umwicklung"
@@ -3805,17 +3773,17 @@
      "punkte": [
       {
        "nr": 3,
-       "x": 260,
-       "y": 100,
+       "x": 252,
+       "y": 104,
        "art": "aus",
        "hinweis": "zwischen Knopf und Stoff heraus"
       },
       {
        "nr": 4,
        "x": 275,
-       "y": 134,
+       "y": 120,
        "art": "ein",
-       "hinweis": "nach hinten, dort verknoten"
+       "hinweis": "durch den Stoff nach hinten, dort verknoten"
       }
      ]
     }
@@ -3835,7 +3803,7 @@
     "nae05"
    ],
    "ansicht": "Draufsicht auf eine Strickfläche mit Loch; zuerst nur die Längsfäden, dann die Querfäden im Wechsel darüber und darunter.",
-   "beschreibung_fuer_svg": "Strickfläche über die ganze Breite. In der Mitte die dünne Stelle als hellere Ellipse (Mitte 160/100, Radien 55/40), darin das Loch als Ellipse in Hintergrundfarbe (Radien 40/28). Um beides eine rechteckige Umrandung aus kleinen Vorstichen (x 95–225, y 45–155). Längsfäden: senkrechte Linien alle 6 Einheiten von x=101 bis x=219, jeweils von y=45 bis y=155. Querfäden: waagerechte Reihen alle 6 Einheiten von y=51 bis y=149; in jeder Reihe liegt der Querfaden abwechselnd über und unter den Längsfäden – darüber als kurzes sichtbares Stück, darunter unterbrochen. Jede Reihe beginnt um einen Längsfaden versetzt, sodass ein Schachbrett-Webmuster entsteht. Für die Schritt-Ansicht erst Umrandung, dann Längsfäden, dann Querfäden Reihe für Reihe einblenden.",
+   "beschreibung_fuer_svg": "Strickfläche über die ganze Breite. In der Mitte die dünne Stelle als hellere Ellipse (Mitte 160/100, Radien 55/40), darin das Loch als Ellipse in Hintergrundfarbe (Radien 40/28). Um beides eine rechteckige Umrandung aus kleinen Vorstichen (x 95–225, y 45–155). Längsfäden: senkrechte Linien alle 8 Einheiten von x=103 bis x=215, jeweils von y=45 bis y=155. Querfäden: waagerechte Reihen alle 8 Einheiten von y=53 bis y=149; in jeder Reihe liegt der Querfaden abwechselnd über und unter den Längsfäden – darüber als kurzes sichtbares Stück, darunter unterbrochen. Jede Reihe beginnt um einen Längsfaden versetzt, sodass ein Schachbrett-Webmuster entsteht. Für die Schritt-Ansicht erst Umrandung, dann Längsfäden, dann Querfäden Reihe für Reihe einblenden.",
    "svg_vorschlag": {
     "viewbox": "0 0 320 200",
     "flaechen": [
@@ -3876,21 +3844,21 @@
      }
     ],
     "laengsfaeden": {
-     "x_von": 101,
-     "x_bis": 219,
-     "abstand": 6,
+     "x_von": 103,
+     "x_bis": 215,
+     "abstand": 8,
      "y_von": 45,
      "y_bis": 155,
      "art": "sichtbar"
     },
     "querfaeden": {
-     "y_von": 51,
+     "y_von": 53,
      "y_bis": 149,
-     "abstand": 6,
+     "abstand": 8,
      "x_von": 95,
      "x_bis": 225,
      "art": "sichtbar",
-     "muster": "Reihe j, Längsfaden i: wenn (i + j) gerade, Querfaden darüber (kurzes Stück von x_i−3 bis x_i+3 zeichnen), sonst darunter (Lücke)."
+     "muster": "Reihe j, Längsfaden i: wenn (i + j) gerade, Querfaden darüber (kurzes Stück von x_i−4 bis x_i+4 zeichnen), sonst darunter (Lücke)."
     },
     "reihenfolge": [
      "Umrandung",

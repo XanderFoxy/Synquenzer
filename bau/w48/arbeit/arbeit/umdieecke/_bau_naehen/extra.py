@@ -28,7 +28,7 @@ ZEICHEN_REGELN = {
         "knoten": "Knoten: gefüllter Kreis, Radius 4",
         "punkt_aussen": "Was außen vom Stich zu sehen bleibt: gefüllter Kreis, Radius 1,2"
     },
-    "nummern": "Jeder Punkt hat eine Nummer in Stichreihenfolge; klein (9–10 px) neben den Punkt setzen, abwechselnd oberhalb und unterhalb, damit nichts überlappt.",
+    "nummern": "Punkte stehen in Stichreihenfolge; nr > 0 wird als Nummer angezeigt, nr 0 bleibt ohne Nummer (Wiederholungen, damit sich Zahlen nicht stapeln). Nummern klein (9–10 px) neben den Punkt setzen, abwechselnd oberhalb und unterhalb, damit nichts überlappt.",
     "animation": "Optional Schritt für Schritt: Segmente in der Reihenfolge von 'linien' nacheinander per opacity einblenden (keine stroke-dashoffset-Animation – Designregel: nur transform und opacity). Bei 'prefers-reduced-motion' alles sofort zeigen.",
     "farben": "Farben als Design-Tokens der App (hell/dunkel), nicht fest im SVG; Faden-Akzent muss auf beiden Stoffflächen genug Kontrast haben."
 }
@@ -116,16 +116,14 @@ def blind():
     punkte.append(P(nr, x, 90, "aus", "aus der Saumfalte"))
     nr += 1
     for k in range(4):
-        linien.append(L(x, 90, x + 22, 84, "sichtbar", "schräg hoch zum Oberstoff"))
-        punkte.append(P(nr, x + 22, 84, "ein", "nur 1–2 Fäden Oberstoff fassen"))
+        linien.append(L(x, 90, x + 24, 72, "sichtbar", "schräg hoch zum Oberstoff"))
+        punkte.append(P(nr, x + 24, 72, "ein", "nur 1–2 Fäden Oberstoff fassen und gleich wieder heraus"))
         nr += 1
-        linien.append(L(x + 22, 84, x + 26, 84, "fassen", "winziger Stich – außen ein Punkt"))
-        punkte.append(P(nr, x + 26, 84, "aus"))
+        linien.append(L(x + 24, 72, x + 30, 72, "fassen", "winziger Stich – außen ein Punkt"))
+        linien.append(L(x + 30, 72, x + 34, 90, "sichtbar", "hinunter zur Saumfalte"))
+        punkte.append(P(nr, x + 34, 90, "ein", "in die Saumfalte"))
         nr += 1
-        linien.append(L(x + 26, 84, x + 30, 90, "sichtbar", "hinunter zur Saumfalte"))
-        punkte.append(P(nr, x + 30, 90, "ein", "in die Saumfalte"))
-        nr += 1
-        linien.append(L(x + 30, 94, x + 60, 94, "verdeckt", "5–10 mm in der Falte"))
+        linien.append(L(x + 34, 94, x + 60, 94, "verdeckt", "5–10 mm in der Falte"))
         punkte.append(P(nr, x + 60, 90, "aus", "aus der Saumfalte"))
         nr += 1
         x += 60
@@ -135,7 +133,7 @@ def blind():
         "stich": "Blindstich (Saumstich, Staffierstich)",
         "kniffe": ["nae02", "nae07"],
         "ansicht": "Innenansicht des Kleidungsstücks: oben die Innenseite des Oberstoffs, unten der nach oben umgeschlagene Saum. Zweites, kleines Bild: dieselbe Stelle von außen.",
-        "beschreibung_fuer_svg": "Große Fläche Oberstoff (Innenseite, y 10–160), darauf unten der Saumumschlag (y 90–160) als dunklere Fläche; seine obere Kante bei y=90 ist die Saumfalte. Der Faden kommt bei x=30 aus der Falte, läuft kurz schräg nach rechts oben zum Oberstoff (y=84), fasst dort ein winziges Stück von 4 Einheiten (das einzige, was außen sichtbar wird), geht schräg hinunter in die Falte und läuft darin 30 Einheiten verdeckt (gestrichelt, y=94) bis zum nächsten Ausstich. Muster wiederholt sich alle 60 Einheiten. Bild 2 (außen): einfarbige Fläche mit Saumkante unten; nur vier winzige Punkte auf einer Linie, sonst nichts.",
+        "beschreibung_fuer_svg": "Große Fläche Oberstoff (Innenseite, y 10–160), darauf unten der Saumumschlag (y 90–160) als dunklere Fläche; seine obere Kante bei y=90 ist die Saumfalte. Der Faden kommt bei x=30 aus der Falte, läuft schräg nach rechts oben zum Oberstoff (y=72), fasst dort ein winziges Stück von 6 Einheiten (das einzige, was außen sichtbar wird), geht schräg hinunter in die Falte und läuft darin gut 25 Einheiten verdeckt (gestrichelt, y=94) bis zum nächsten Ausstich. Muster wiederholt sich alle 60 Einheiten. Bild 2 (außen): einfarbige Fläche mit Saumkante unten; nur vier winzige Punkte auf einer Linie, sonst nichts.",
         "svg_vorschlag": {
             "viewbox": "0 0 320 170",
             "flaechen": [R(0, 10, 320, 150, "stoff_a", "Oberstoff, Innenseite"), R(0, 90, 320, 70, "stoff_b", "Saumumschlag")],
@@ -148,14 +146,14 @@ def blind():
                 "viewbox": "0 0 320 80",
                 "flaechen": [R(0, 10, 320, 60, "stoff_a", "Außenseite")],
                 "kanten": [L(0, 70, 320, 70, "kante", "Saumkante unten")],
-                "punkte": [P(0, 54, 30, "punkt_aussen"), P(0, 114, 30, "punkt_aussen"), P(0, 174, 30, "punkt_aussen"), P(0, 234, 30, "punkt_aussen")]
+                "punkte": [P(0, 57, 30, "punkt_aussen"), P(0, 117, 30, "punkt_aussen"), P(0, 177, 30, "punkt_aussen"), P(0, 237, 30, "punkt_aussen")]
             }
         },
         "schritte": [
             "1: Aus der Saumfalte heraus, Knoten bleibt in der Falte.",
-            "2–3: Direkt darüber nur ein, zwei Fäden des Oberstoffs fassen.",
-            "4: Zurück in die Saumfalte einstechen.",
-            "5: In der Falte 5–10 mm weiter und heraus – dann wieder von vorn.",
+            "2: Darüber nur ein, zwei Fäden des Oberstoffs fassen.",
+            "3: Zurück in die Saumfalte einstechen.",
+            "4: In der Falte 5–10 mm weiter und heraus – dann wieder von vorn.",
             "Faden locker lassen, damit außen keine Grübchen entstehen."
         ]
     }
@@ -172,16 +170,18 @@ def rueck():
     punkte.append(P(nr, aus, 45, "aus", "von hinten nach vorn"))
     nr += 1
     for k in range(7):
+        if nr > 4:
+            nr = 0
         ein = aus - s
         linien.append(L(aus, 45, ein, 45, "sichtbar", "eine Stichlänge zurück"))
         punkte.append(P(nr, ein, 45, "ein", "zurück ins Loch des vorigen Ausstichs" if k else "eine Stichlänge zurück"))
-        nr += 1
+        nr = nr + 1 if nr else 0
         neu = aus + s
         y = 140 if reihe == 0 else 150
-        linien.append(L(ein, y, neu, y, "rueckseite", "hinten zwei Stichlängen vor (unten, Rückseite)"))
+        linien.append(L(ein + 2, y, neu - 2, y, "rueckseite", "hinten zwei Stichlängen vor (unten, Rückseite)"))
         reihe = 1 - reihe
         punkte.append(P(nr, neu, 45, "aus", "vor dem letzten Stich heraus"))
-        nr += 1
+        nr = nr + 1 if nr else 0
         aus = neu
     linien.append(L(40, 22, 120, 22, "pfeil", "Nährichtung"))
     return {
@@ -278,37 +278,37 @@ def ueberwendlich():
 def knopf():
     a = []
     for d in (0, 2):
-        a += [L(70 + d, 134, 70 + d, 70, "sichtbar", "durch Stoff und Loch nach oben"),
-              L(70 + d, 70 - d, 100 - d, 70 - d, "sichtbar", "über das Hölzchen"),
-              L(100 - d, 70, 100 - d, 134, "sichtbar", "durch Loch und Stoff nach unten"),
+        a += [L(70 + d, 134, 70 + d, 96 - d, "sichtbar", "durch Stoff und Loch nach oben"),
+              L(70 + d, 96 - d, 100 - d, 96 - d, "sichtbar", "über das Hölzchen"),
+              L(100 - d, 96 - d, 100 - d, 134, "sichtbar", "durch Loch und Stoff nach unten"),
               L(100 - d, 136 + d, 70 + d, 136 + d, "rueckseite", "unter dem Stoff zurück")]
     b = []
     for d in (0, 2):
-        b += [L(260 + d, 134, 260 + d, 70, "sichtbar"),
-              L(260 + d, 68 - d, 290 - d, 68 - d, "sichtbar", "auf dem Knopf"),
-              L(290 - d, 70, 290 - d, 134, "sichtbar"),
+        b += [L(260 + d, 134, 260 + d, 84 - d, "sichtbar"),
+              L(260 + d, 84 - d, 290 - d, 84 - d, "sichtbar", "auf dem Knopf"),
+              L(290 - d, 84 - d, 290 - d, 134, "sichtbar"),
               L(290 - d, 136 + d, 260 + d, 136 + d, "rueckseite")]
-    wicklungen = [{"form": "ellipse", "cx": 275, "cy": cy, "rx": 20, "ry": 3, "art": "umwicklung"} for cy in (86, 94, 102, 110)]
+    wicklungen = [{"form": "ellipse", "cx": 275, "cy": cy, "rx": 20, "ry": 3, "art": "umwicklung"} for cy in (101, 107, 113)]
     return {
         "id": "sz-knopf",
         "stich": "Knopf mit Hals (Stiel) annähen",
         "kniffe": ["nae09"],
         "ansicht": "Seitenansicht im Schnitt, zwei Bilder nebeneinander: links mit Hölzchen beim Annähen, rechts nach dem Herausziehen mit umwickeltem Hals.",
-        "beschreibung_fuer_svg": "Links: waagerechter Stoffstreifen (y 120–134). Darüber, mit Abstand, der Knopf im Schnitt als flaches Rechteck (y 80–90) mit zwei Löchern bei x=70 und x=100. Quer auf dem Knopf liegt das Hölzchen (kleines Rechteck y 62–70). Der Faden läuft als geschlossene Schleife: unter dem Stoff, senkrecht hoch durch Stoff und linkes Loch, über das Hölzchen, durch das rechte Loch und den Stoff wieder hinunter – zweimal leicht versetzt gezeichnet für mehrere Durchgänge. Rechts: gleiche Lage ohne Hölzchen, der Knopf ist auf y 70–80 angehoben; im Zwischenraum zwischen Knopf und Stoff (y 80–120) umschlingen vier waagerechte, flache Ellipsen die senkrechten Fäden – das ist der Hals. Ein kleiner Pfeil zeigt die Wickelrichtung.",
+        "beschreibung_fuer_svg": "Links: waagerechter Stoffstreifen (y 120–134). Direkt darauf der Knopf im Schnitt als flaches Rechteck (y 110–120) mit zwei Löchern bei x=70 und x=100. Quer auf dem Knopf liegt das Hölzchen (Rechteck y 98–110). Der Faden läuft als geschlossene Schleife: unter dem Stoff, senkrecht hoch durch Stoff und linkes Loch, über das Hölzchen, durch das rechte Loch und den Stoff wieder hinunter – zweimal leicht versetzt gezeichnet für mehrere Durchgänge. Rechts: gleiche Lage ohne Hölzchen, der Knopf ist um die Hölzchen-Dicke angehoben (y 86–96); im Zwischenraum zwischen Knopf und Stoff (y 96–120) umschlingen drei waagerechte, flache Ellipsen die senkrechten Fäden – das ist der Hals. Ein kleiner Pfeil zeigt die Wickelrichtung.",
         "svg_vorschlag": {
             "viewbox": "0 0 360 170",
             "bild_links": {
                 "titel": "Über das Hölzchen nähen",
-                "flaechen": [R(10, 120, 150, 14, "stoff_a", "Stoff"), R(45, 80, 80, 10, "knopf", "Knopf mit Löchern bei x=70 und x=100"), R(55, 62, 60, 8, "hoelzchen", "Streichholz oder Zahnstocher")],
+                "flaechen": [R(10, 120, 150, 14, "stoff_a", "Stoff"), R(45, 110, 80, 10, "knopf", "Knopf liegt auf dem Stoff, Löcher bei x=70 und x=100"), R(55, 98, 60, 12, "hoelzchen", "Streichholz oder Zahnstocher, quer auf dem Knopf")],
                 "linien": a,
-                "punkte": [P(1, 70, 134, "aus", "von hinten herauf"), P(2, 100, 80, "ein", "durchs zweite Loch hinunter")]
+                "punkte": [P(1, 70, 134, "aus", "von hinten herauf"), P(2, 100, 120, "ein", "durchs zweite Loch und den Stoff hinunter")]
             },
             "bild_rechts": {
                 "titel": "Hölzchen raus, Hals wickeln",
-                "flaechen": [R(200, 120, 150, 14, "stoff_a", "Stoff"), R(235, 70, 80, 10, "knopf", "angehoben")],
-                "linien": b + [L(300, 98, 312, 92, "pfeil", "Wickelrichtung")],
+                "flaechen": [R(200, 120, 150, 14, "stoff_a", "Stoff"), R(235, 86, 80, 10, "knopf", "angehoben – so weit, wie das Hölzchen dick war")],
+                "linien": b + [L(300, 107, 314, 100, "pfeil", "Wickelrichtung")],
                 "formen": wicklungen,
-                "punkte": [P(3, 260, 100, "aus", "zwischen Knopf und Stoff heraus"), P(4, 275, 134, "ein", "nach hinten, dort verknoten")]
+                "punkte": [P(3, 252, 104, "aus", "zwischen Knopf und Stoff heraus"), P(4, 275, 120, "ein", "durch den Stoff nach hinten, dort verknoten")]
             }
         },
         "schritte": [
@@ -327,7 +327,7 @@ def stopfen():
         "stich": "Stopfen (Weben über einem Loch)",
         "kniffe": ["nae12", "nae05"],
         "ansicht": "Draufsicht auf eine Strickfläche mit Loch; zuerst nur die Längsfäden, dann die Querfäden im Wechsel darüber und darunter.",
-        "beschreibung_fuer_svg": "Strickfläche über die ganze Breite. In der Mitte die dünne Stelle als hellere Ellipse (Mitte 160/100, Radien 55/40), darin das Loch als Ellipse in Hintergrundfarbe (Radien 40/28). Um beides eine rechteckige Umrandung aus kleinen Vorstichen (x 95–225, y 45–155). Längsfäden: senkrechte Linien alle 6 Einheiten von x=101 bis x=219, jeweils von y=45 bis y=155. Querfäden: waagerechte Reihen alle 6 Einheiten von y=51 bis y=149; in jeder Reihe liegt der Querfaden abwechselnd über und unter den Längsfäden – darüber als kurzes sichtbares Stück, darunter unterbrochen. Jede Reihe beginnt um einen Längsfaden versetzt, sodass ein Schachbrett-Webmuster entsteht. Für die Schritt-Ansicht erst Umrandung, dann Längsfäden, dann Querfäden Reihe für Reihe einblenden.",
+        "beschreibung_fuer_svg": "Strickfläche über die ganze Breite. In der Mitte die dünne Stelle als hellere Ellipse (Mitte 160/100, Radien 55/40), darin das Loch als Ellipse in Hintergrundfarbe (Radien 40/28). Um beides eine rechteckige Umrandung aus kleinen Vorstichen (x 95–225, y 45–155). Längsfäden: senkrechte Linien alle 8 Einheiten von x=103 bis x=215, jeweils von y=45 bis y=155. Querfäden: waagerechte Reihen alle 8 Einheiten von y=53 bis y=149; in jeder Reihe liegt der Querfaden abwechselnd über und unter den Längsfäden – darüber als kurzes sichtbares Stück, darunter unterbrochen. Jede Reihe beginnt um einen Längsfaden versetzt, sodass ein Schachbrett-Webmuster entsteht. Für die Schritt-Ansicht erst Umrandung, dann Längsfäden, dann Querfäden Reihe für Reihe einblenden.",
         "svg_vorschlag": {
             "viewbox": "0 0 320 200",
             "flaechen": [R(0, 0, 320, 200, "strick")],
@@ -336,9 +336,9 @@ def stopfen():
                 {"form": "ellipse", "cx": 160, "cy": 100, "rx": 40, "ry": 28, "rolle": "loch"},
                 {"form": "rechteck", "x": 95, "y": 45, "b": 130, "h": 110, "art": "vorstich_rand", "hinweis": "Umrandung etwa 1 cm außerhalb der dünnen Stelle"}
             ],
-            "laengsfaeden": {"x_von": 101, "x_bis": 219, "abstand": 6, "y_von": 45, "y_bis": 155, "art": "sichtbar"},
-            "querfaeden": {"y_von": 51, "y_bis": 149, "abstand": 6, "x_von": 95, "x_bis": 225, "art": "sichtbar",
-                           "muster": "Reihe j, Längsfaden i: wenn (i + j) gerade, Querfaden darüber (kurzes Stück von x_i−3 bis x_i+3 zeichnen), sonst darunter (Lücke)."},
+            "laengsfaeden": {"x_von": 103, "x_bis": 215, "abstand": 8, "y_von": 45, "y_bis": 155, "art": "sichtbar"},
+            "querfaeden": {"y_von": 53, "y_bis": 149, "abstand": 8, "x_von": 95, "x_bis": 225, "art": "sichtbar",
+                           "muster": "Reihe j, Längsfaden i: wenn (i + j) gerade, Querfaden darüber (kurzes Stück von x_i−4 bis x_i+4 zeichnen), sonst darunter (Lücke)."},
             "reihenfolge": ["Umrandung", "Längsfäden von links nach rechts", "Querfäden von oben nach unten"]
         },
         "schritte": [
