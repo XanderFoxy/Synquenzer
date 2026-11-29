@@ -1,5 +1,5 @@
 # Fortschritt weltkueche-7 recherche asien-ost
-Stand: Schritt 8 – alle 16 Bausteine fertig. Weiter: Zusammenbau asien-ost.json, Schema-Prüfung, URL-Check.
+Stand: Schritt 9 – asien-ost.json zusammengebaut (62 neu, 3 Korr., 13 weltberuehmt neu), Schema ok. Weiter: URL-Check.
 Bausteine: daten/neu/bau-asien-ost.json/<ISO2>.json  (je Land fertiges Objekt im Zielschema)
 Ziel: daten/neu/asien-ost.json
 

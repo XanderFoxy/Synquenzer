@@ -1542,13 +1542,13 @@
     "werbung": "nein",
     "datenschutz_hinweis": "läuft lokal. Rechtlich: Trainingsdaten und Nutzungsrechte offener Modelle sind nicht abschließend geklärt – für Veröffentlichungen Lizenz des Modells lesen.",
     "plattform": "Windows/Linux mit Grafikkarte (ab ca. 8 GB), Mac mit Apple-Chip (aus_wissen)",
-    "link": "https://github.com/ace-step/ACE-Step-1.5",
+    "link": "https://github.com/ace-step",
     "zuletzt_geprueft": "2026-11-29",
     "sicherheit": "teilweise",
     "links": [
      {
       "shop": "Projektseite",
-      "url": "https://github.com/ace-step/ACE-Step-1.5"
+      "url": "https://github.com/ace-step"
      }
     ]
    },
@@ -1947,6 +1947,327 @@
    ],
    "sicherheit": "teilweise",
    "neu_pruefen": "2027-03 (Adobe-Gratisgrenzen nach Plan-Umstellung)"
+  },
+  {
+   "id": "uebersetzen",
+   "name": "Übersetzen (Text, Dokumente, Gespräche, Kamera)",
+   "warum_wichtig": "E-Mail an die Vermieterin in Spanien, Speisekarte in Japan, Behördenbrief verstehen: Maschinelle Übersetzung ist heute so gut, dass man sie täglich nutzt. Gratis und ohne Konto geht fast alles – Unterschiede gibt es bei Qualität, Länge und Datenschutz.",
+   "gral": {
+    "produkt": "DeepL Übersetzer",
+    "hersteller": "DeepL SE (Köln)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis im Browser und als App, Stand Nov 2026; DeepL Pro ab ca. 9 €/Monat (aus_wissen)",
+    "warum": "Text hineinkopieren, Sprache wird erkannt, Übersetzung steht da – in Tests besonders natürlich bei europäischen Sprachen und mit Auswahl alternativer Formulierungen per Klick. Kein Konto nötig. Ohne Konto gilt eine Grenze von 1.500 Zeichen pro Übersetzung (etwa eine halbe Seite) – längere Texte in Abschnitten übersetzen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Sehr natürliche Übersetzungen mit Wort-für-Wort-Alternativen, Duzen/Siezen-Schalter und Glossar – von einer europäischen Firma.",
+     "gegenueber": "Google Übersetzer kann mehr Sprachen und längere Texte, klingt bei Deutsch↔Englisch/Französisch aber oft hölzerner (aus_wissen).",
+     "beleg": "Wikipedia „DeepL Translator“ (gratis mit 1.500 Zeichen je Übersetzung); Angaben zu Gratis-Dokumenten widersprüchlich (neuraplus 2026)."
+    },
+    "login_noetig": "optional",
+    "kostenlos_umfang": "ohne Konto 1.500 Zeichen pro Übersetzung, beliebig oft; Dokument-Übersetzung gratis nur sehr begrenzt (Angaben widersprüchlich)",
+    "wasserzeichen": "nein",
+    "werbung": "nein (Pro-Hinweise)",
+    "datenschutz_hinweis": "Bei der Gratis-Fassung dürfen Texte gespeichert und zur Verbesserung genutzt werden; erst Pro verspricht Löschung. Keine Verträge, Gesundheits- oder Personaldaten in die Gratis-Fassung.",
+    "plattform": "Browser, App (iPhone/Android, Windows, Mac)",
+    "link": "https://www.deepl.com/translator",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://www.deepl.com/translator"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Google Übersetzer",
+    "hersteller": "Google",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis, Stand Nov 2026",
+    "warum": "Das Schweizer Taschenmesser: über 200 Sprachen, Kamera-Übersetzung (Schilder, Speisekarten live im Bild), Gesprächsmodus mit zwei Sprachen, Sprachen zum Offline-Herunterladen für Reisen und Dokument-Übersetzung im Browser. Kein Konto nötig, keine Werbung.",
+    "einzigartig": {
+     "was_nur_er_kann": "Kamera-Live-Übersetzung, Gesprächsmodus und Offline-Pakete für weit über 100 Sprachen in einer Gratis-App.",
+     "gegenueber": "DeepL deckt deutlich weniger Sprachen ab und begrenzt ohne Konto auf 1.500 Zeichen.",
+     "beleg": "aus_wissen (Funktionsumfang seit Jahren stabil, Zahlen nicht live geprüft)"
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt; Webseite bis ca. 5.000 Zeichen pro Eingabe (aus_wissen)",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Eingaben gehen an Google; mit angemeldetem Konto kann der Verlauf gespeichert werden. Offline-Pakete übersetzen auf dem Gerät.",
+    "plattform": "Browser, App (iPhone/Android)",
+    "link": "https://translate.google.com",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "aus_wissen",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://translate.google.com"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Übersetzung im Firefox-Browser",
+    "hersteller": "Mozilla",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis, im Browser eingebaut, Stand Nov 2026",
+    "warum": "Firefox übersetzt ganze Webseiten – und rechnet dabei auf dem eigenen Gerät, nicht in der Cloud. Die Sprachmodelle werden einmal geladen, danach verlässt kein Text den Rechner. Ideal für Seiten mit persönlichen Daten (Online-Banking im Ausland, Behördenportale).",
+    "einzigartig": {
+     "was_nur_er_kann": "Webseiten-Übersetzung ohne Cloud – der Seiteninhalt bleibt auf dem Gerät.",
+     "gegenueber": "Chrome, Edge und Safari schicken Seiteninhalte zur Übersetzung an ihre Server (Safari teils lokal, aus_wissen).",
+     "beleg": "aus_wissen (Mozilla-Projekt „Firefox Translations“, seit Version 118 eingebaut; nicht live geprüft)"
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "rechnet lokal; weniger Sprachen als Google.",
+    "plattform": "Windows, Mac, Linux (Firefox); am Handy eingeschränkt",
+    "link": "https://www.mozilla.org/de/firefox/",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "aus_wissen",
+    "links": [
+     {
+      "shop": "Firefox",
+      "url": "https://www.mozilla.org/de/firefox/"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Apple Übersetzen",
+     "wofuer": "iPhone: Gesprächsmodus, Kamera, Sprachen offline laden",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "mit geladenen Sprachen auf dem Gerät.",
+     "plattform": "iPhone, iPad, Mac",
+     "link": "https://apps.apple.com/de/app/%C3%BCbersetzen/id1514844618",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "KI-Chat (z. B. Duck.ai, ChatGPT)",
+     "wofuer": "Ton anpassen („höflich“, „einfach erklärt“), Fachtexte mit Rückfragen",
+     "preis_ca_eur": 0,
+     "login_noetig": "optional",
+     "kostenlos_umfang": "siehe Kategorie „Texte schreiben & Chat“",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "keine vertraulichen Texte eingeben.",
+     "plattform": "Browser, App",
+     "link": "https://duck.ai",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "teilweise"
+    }
+   ],
+   "worauf_achten": [
+    "Wichtige Texte (Verträge, Arztbriefe, Bewerbung) nie ungeprüft verschicken – Zahlen, Verneinungen und Namen kontrollieren.",
+    "Zurück-Übersetzen als Probe: Text in die Gegenrichtung übersetzen und schauen, ob der Sinn stimmt.",
+    "Für Reisen: Sprachpakete vorher im WLAN laden, dann geht es ohne Netz."
+   ],
+   "vermeiden": [
+    "Vertrauliche Dokumente in Gratis-Übersetzer hochladen (Firmendaten, Personalakten, Gesundheit).",
+    "Amtliche Übersetzungen ersetzen: Behörden verlangen oft beglaubigte Übersetzungen durch vereidigte Übersetzer."
+   ],
+   "quellen": [
+    {
+     "titel": "DeepL Translator (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/DeepL_Translator",
+     "art": "lexikon"
+    },
+    {
+     "titel": "DeepL Pro vs Free 2026 (neuraplus)",
+     "url": "https://neuraplus-ai.github.io/blog/deepl-pro-vs-free-version-differences-2026.html",
+     "art": "test"
+    },
+    {
+     "titel": "Google Übersetzer",
+     "url": "https://translate.google.com",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-03 (DeepL-Grenzen ohne/mit Konto; Gratis-Dokumente)"
+  },
+  {
+   "id": "texte-chat",
+   "name": "Texte schreiben & KI-Chat",
+   "warum_wichtig": "Bewerbung formulieren, Brief ans Amt, Rezeptidee, Hausaufgabe erklären lassen, Mail kürzen: Ein KI-Chat ist das vielseitigste Gratis-Werkzeug überhaupt. Inzwischen geht das sogar ohne Konto – mit spürbaren Unterschieden beim Datenschutz.",
+   "gral": {
+    "produkt": "Duck.ai",
+    "hersteller": "DuckDuckGo (USA)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis ohne Konto, Stand Nov 2026; stärkere Modelle im Abo (Plus ca. 9,99 $/Monat)",
+    "warum": "Seite öffnen und lostippen – kein Konto, keine E-Mail. Man wählt zwischen mehreren bekannten Modellen (2026 u. a. kleine Modelle von Anthropic, OpenAI, Mistral und offene Modelle). DuckDuckGo entfernt die IP-Adresse und andere Kennungen, bevor die Frage beim Anbieter ankommt, und die Chats werden nicht zum Training genutzt. Der Verlauf liegt nur im eigenen Browser. Seit Februar 2026 auch mit Sprach-Chat.",
+    "einzigartig": {
+     "was_nur_er_kann": "Mehrere große KI-Modelle zur Auswahl, ohne Konto und anonymisiert über einen Vermittler.",
+     "gegenueber": "ChatGPT ohne Anmeldung gibt nur ein eingeschränktes Modell und speichert beim Anbieter; Gemini braucht ein Google-Konto.",
+     "beleg": "DuckDuckGo-Hilfe zu Duck.ai (gratis, anonymisiert, kein Training); TechRadar-Review (Modelle, Sprachchat Feb 2026); Modellliste je Quelle verschieden."
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "tägliche Gratis-Grenze (Zahl nicht veröffentlicht), kein Gedächtnis über Chats hinweg",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Die Modelle laufen weiter auf Servern der KI-Firmen (USA); der Schutz ist vertraglich, nicht technisch. Trotzdem keine Gesundheits-, Konto- oder Personaldaten eingeben.",
+    "plattform": "Browser, DuckDuckGo-App (iPhone/Android)",
+    "link": "https://duck.ai",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://duck.ai"
+     },
+     {
+      "shop": "Hilfe",
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/duckai"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "ChatGPT (Free)",
+    "hersteller": "OpenAI (USA)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Konto, Stand Nov 2026; Plus/Pro im Abo",
+    "warum": "Seit August 2026 sind normale Text-Chats im Gratis-Tarif unbegrenzt (mit dem Modell GPT-5.6 Luna). Dazu – mit eigenen, kleineren Grenzen – Datei-Uploads, Bilder erzeugen, Sprach-Chat und Websuche. Ohne Anmeldung geht ChatGPT auch, dann aber eingeschränkter.",
+    "einzigartig": {
+     "was_nur_er_kann": "Unbegrenzte Text-Chats mit einem aktuellen Modell, plus Bilder, Sprache, Dateien und Suche in einer Gratis-App.",
+     "gegenueber": "Gemini begrenzt das stärkste Modell gratis auf wenige Anfragen am Tag; Duck.ai bietet nur kleinere Modelle und kein Gedächtnis.",
+     "beleg": "OpenAI-Hilfe (Free: unbegrenzte Text-Chats; Logged-out ohne GPT-5.6 Sol); TechCrunch 06.08.2026; Engadget „What's free in 2026“."
+    },
+    "login_noetig": "optional",
+    "kostenlos_umfang": "mit Konto unbegrenzte Text-Chats; Uploads, Bilder, Sprache, Datenanalyse mit eigenen Grenzen; ohne Konto eingeschränkt",
+    "wasserzeichen": "nein",
+    "werbung": "Werbung im Gratis-Tarif angekündigt/teilweise eingeführt (aus_wissen) – neu prüfen",
+    "datenschutz_hinweis": "Chats können zum Training genutzt werden – in den Einstellungen unter „Datenkontrollen“ abschaltbar. Keine vertraulichen Daten eingeben.",
+    "plattform": "Browser, App (iPhone/Android, Windows, Mac)",
+    "link": "https://chatgpt.com",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://chatgpt.com"
+     },
+     {
+      "shop": "Ohne Login nutzen (Hilfe)",
+      "url": "https://help.openai.com/en/articles/9275245-using-chatgpt-without-logging-in"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "LM Studio (KI-Modelle auf dem eigenen Rechner)",
+    "hersteller": "Element Labs (LM Studio)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis, Stand Nov 2026",
+    "warum": "Was Profis für vertrauliche Texte machen: ein offenes Sprachmodell (z. B. Gemma, Qwen, Mistral, gpt-oss) herunterladen und komplett offline chatten – wie ChatGPT, nur dass kein Wort den Rechner verlässt. Bedienung per Klick: Modell aussuchen, laden, lostippen. Ein Rechner mit 16 GB Arbeitsspeicher oder ein Mac mit Apple-Chip reicht für gute kleine Modelle.",
+    "einzigartig": {
+     "was_nur_er_kann": "KI-Chat ohne Internet, ohne Konto, ohne Grenze – auch für Geschäftsgeheimnisse und Privates geeignet.",
+     "gegenueber": "Duck.ai, ChatGPT, Gemini laufen alle auf fremden Servern.",
+     "beleg": "aus_wissen (Projektseite nicht live geprüft)"
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt (eigene Rechenleistung)",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "alles lokal. Modelle sind mehrere Gigabyte groß.",
+    "plattform": "Windows, Mac, Linux",
+    "link": "https://lmstudio.ai",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "aus_wissen",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://lmstudio.ai"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Google Gemini (Free)",
+     "wofuer": "stark bei Google-Diensten, Bildern und langen Dokumenten",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "stärkstes Modell nur wenige Anfragen pro Tag (Angaben 5–30, ändert sich oft), danach schnelleres Modell",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "Google-Konto; „Gemini-Aktivitäten“ prüfen.",
+     "plattform": "Browser, App",
+     "link": "https://gemini.google.com",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "teilweise"
+    },
+    {
+     "produkt": "Le Chat (Mistral)",
+     "wofuer": "europäischer Anbieter (Frankreich), sehr schnell",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "Gratis-Tarif mit Grenzen (aus_wissen)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "Server in der EU (aus_wissen).",
+     "plattform": "Browser, App",
+     "link": "https://chat.mistral.ai",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "Lumo (Proton)",
+     "wofuer": "verschlüsselter KI-Chat eines Schweizer Datenschutz-Anbieters",
+     "preis_ca_eur": 0,
+     "login_noetig": "optional",
+     "kostenlos_umfang": "gratis mit Wochengrenze, mit Konto mehr (aus_wissen)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "keine Protokolle laut Anbieter, Server in Europa (aus_wissen).",
+     "plattform": "Browser, App",
+     "link": "https://lumo.proton.me",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    }
+   ],
+   "worauf_achten": [
+    "KI erfindet manchmal Fakten, Zahlen und Quellen – Wichtiges immer nachprüfen.",
+    "Je genauer die Bitte, desto besser: Zweck, Zielgruppe, Länge, Ton nennen („kurz, freundlich, Sie-Form“).",
+    "Für Vertrauliches nur lokale KI (LM Studio) oder gar keine.",
+    "Schule/Uni: Regeln zur KI-Nutzung beachten; KI-Texte nicht als eigene ausgeben, wo das verboten ist."
+   ],
+   "vermeiden": [
+    "Gesundheits-, Bank-, Ausweis- oder Passwortdaten in einen Chat tippen.",
+    "Apps mit Namen wie „Chat AI Assistant“ aus dem App Store, die nur fremde Modelle teuer weiterverkaufen (Wochen-Abos)."
+   ],
+   "quellen": [
+    {
+     "titel": "Duck.ai – DuckDuckGo-Hilfe",
+     "url": "https://duckduckgo.com/duckduckgo-help-pages/duckai",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Duck.ai by DuckDuckGo review (TechRadar)",
+     "url": "https://techradar.com/pro/duck-ai-review",
+     "art": "test"
+    },
+    {
+     "titel": "OpenAI brings unlimited ChatGPT text chats to free users (TechCrunch, 06.08.2026)",
+     "url": "https://techcrunch.com/2026/08/06/openai-brings-unlimited-chatgpt-text-chats-to-free-users/",
+     "art": "presse"
+    },
+    {
+     "titel": "Using ChatGPT without logging in (OpenAI-Hilfe)",
+     "url": "https://help.openai.com/en/articles/9275245-using-chatgpt-without-logging-in",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Gemini Apps limits & upgrades (Google-Hilfe)",
+     "url": "https://support.google.com/gemini/answer/16275805",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-01 (Modelle bei Duck.ai und ChatGPT wechseln alle paar Monate)"
   }
  ]
 }

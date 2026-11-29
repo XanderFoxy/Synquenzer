@@ -93,7 +93,7 @@
     return '<section class="karte"><div class="abschnitt-titel" style="margin-top:0">Original-Erstdrucke und freie Ausgaben</div><ul class="nt-drucke">' + liste(x.drucke, function (q) {
       var geprueft = /Commons-API/i.test(q.beleg || '');
       return '<li><a class="nt-druck" href="' + esc(q.url) + '" target="_blank" rel="noopener"><span class="nt-druck-text"><strong>' + esc(q.titel) + '</strong><small>' + esc(W.host(q.url)) + '</small>' +
-        '<span class="nt-lizenz' + (geprueft ? ' geprueft' : '') + '">' + (geprueft ? OFFEN : '') + 'Lizenz: ' + esc(q.lizenz || 'steht auf der Seite') + '</span></span>' + ico('i-link', 'nt-link') + '</a></li>';
+        '<span class="nt-lizenz' + (geprueft ? ' geprueft' : '') + '">' + (geprueft ? OFFEN : '') + esc(/^Lizenz/i.test(q.lizenz || '') ? q.lizenz : 'Lizenz: ' + (q.lizenz || 'steht auf der Seite')) + '</span></span>' + ico('i-link', 'nt-link') + '</a></li>';
     }) + '</ul><p class="hinweis-links">Grün = Lizenz direkt bei Wikimedia Commons nachgesehen. In den Notenbibliotheken steht die Lizenz bei jeder einzelnen Datei – bitte dort prüfen.</p></section>';
   }
   function spielerHtml(x) {
@@ -121,7 +121,7 @@
       ziel.innerHTML = '<article class="detail nt-detail">' +
         '<div class="detail-kopf">' + H.zurueck('#lieder/noten', 'Alle freien Klaviernoten') + '<div><span class="marke">Frei zum Spielen' + (x.jahr ? ' · ' + esc(x.jahr) : '') + '</span><h2>' + esc(x.titel) + '</h2></div></div>' +
         '<div class="nt-info"><span class="pille belegt">gemeinfrei</span>' + stufePille(x.stufe) + '</div>' +
-        '<p class="nt-von">' + esc(x.von || '') + (x.bezug ? '<small>' + esc(x.bezug) + '</small>' : '') + '</p>' +
+        '<p class="nt-von">' + esc(x.von || '') + (x.bezug ? '<small>Schwierigkeit bezogen auf: ' + esc(x.bezug) + '</small>' : '') + '</p>' +
         (x.datei ? spielerHtml(x) : '<div class="box-hinweis"><strong>Noch kein Klaviersatz</strong>Für dieses Lied gibt es in der App noch keine eigene Klavierfassung. Die freien Originaldrucke unten kann man ansehen und meist herunterladen.</div>') +
         (x.hinweis ? '<div class="box-mythos"><strong>Bitte beachten</strong>' + esc(x.hinweis) + '</div>' : '') +
         druckeHtml(x) +

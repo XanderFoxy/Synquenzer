@@ -63,10 +63,10 @@ K = {
   "werbung": "nein",
   "datenschutz_hinweis": "läuft lokal. Rechtlich: Trainingsdaten und Nutzungsrechte offener Modelle sind nicht abschließend geklärt – für Veröffentlichungen Lizenz des Modells lesen.",
   "plattform": "Windows/Linux mit Grafikkarte (ab ca. 8 GB), Mac mit Apple-Chip (aus_wissen)",
-  "link": "https://github.com/ace-step/ACE-Step-1.5",
+  "link": "https://github.com/ace-step",
   "zuletzt_geprueft": "2026-11-29",
   "sicherheit": "teilweise",
-  "links": [{"shop": "Projektseite", "url": "https://github.com/ace-step/ACE-Step-1.5"}]
+  "links": [{"shop": "Projektseite", "url": "https://github.com/ace-step"}]
  },
  "alternativen": [
   {"produkt": "ProducerAI (Google Labs)", "wofuer": "Song-Werkstatt mit Lyria 3: Lieder schrittweise verändern, eigene Instrumente und Effekte", "preis_ca_eur": 0,
