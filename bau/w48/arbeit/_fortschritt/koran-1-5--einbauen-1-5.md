@@ -10,5 +10,11 @@ Start: 2026-11-29
   Register-Quellen: religion/v2/register/{stichwortindex,ueberschneidungen}.json (Kopie aus dossiers-1-5)
   Neue Ausgaben: daten/suche-themen.json (1.18 MB / 439 KB gz, Volltext Themen + Thesen + 264 Stichwörter), stichworte.json (19 KB gz), ueberschneidungen.json (15 KB gz); suche-de.json ohne Themen (1.45 MB)
   themen/<key>.json haben neu 'dn' (Dossier-Kurzname -> key) für Links im Text. Bau ok (koran15/bau2.log), SW koran-1.5-…
+- [~] app.js (Zwischenstände koran15/app.zwischen1.js, app.zwischen2.js; Bausteine koran15/thema_neu.js, index_quer.js):
+  [x] Kopf: Pfadleiste/Ortszeile (Sure „Vers x von y“, Dossier „Abschnitt x von y · Titel“), Kopf-Zurück mit Ziel-Label, scrollRestoration manual
+  [x] Dossier: gleiches Dossier ohne Neuaufbau, Hash zieht beim Lesen mit (replaceState), Fortschritt --fp, Inhalt-Blatt (Pfad, markiert, gelesen), Dossier-Namen als Links
+  [x] Vers-Ankunft mit Kontext (Vorvers sichtbar, hochkant), Start: Karten Themen A–Z + Überschneidungen, Weiterlesen im Dossier, „Stellen nach Kategorie“
+  [x] Weg-Pille für Sprünge aus thema/suche/thesen/filter/index/quer (WEG_VON); Seiten #/themen/index, #/themen/quer
+  [ ] Suche mit suche-themen.json (gruppiert, Wortregel kurz=ganzes Wort), CSS, bau.py index.zahlen stichworte/ueberschneidungen, Tests
 ## Nächster Schritt
-- app.js: Navigation (Pfadleiste, Inhalt-Blatt, Zurück-zu, Vers-Ankunft), Start-Karten, #/themen/index, #/themen/quer, Suche (suche-themen.json)
+- Suche umbauen, dann CSS, dann Tests (koran15/test-15.cjs)

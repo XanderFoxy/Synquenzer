@@ -38,3 +38,7 @@ Start: 29.11. (kein früherer Stand)
 - Testdaten gelöscht (0 Codes, 0 Stände, 0 Dateien, 0 Objekte, 0 Drossel).
 - Advisors security: für meine Tabellen nur INFO rls_enabled_no_policy -> Migration speicher_cloud_v1_kein_direktzugriff (restriktive Deny-Policies). Rest = Altbestand (SECURITY DEFINER in public, Leaked-Password-Schutz aus) -> nur melden, nicht ändern.
 - Nächster Schritt: Advisors erneut prüfen, BACKEND.md schreiben, sichern.
+## Stand 10 (FERTIG)
+- BACKEND.md geschrieben: arbeit/speicher/BACKEND.md. Mini-Check nach Policy-Migration ok (backend/mini_check.py), DB danach leer.
+- Performance-Advisor: nichts zu den neuen Tabellen.
+- Offen (nur melden): Pepper im Vault statt Edge-Secret (Grund: Dashboard-Eingabe nötig), Platz 1 GB geteilt (537 MB Ton-Post), Backups Free-Plan, Altbefunde Advisors.

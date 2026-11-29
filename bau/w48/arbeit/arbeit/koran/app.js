@@ -156,8 +156,12 @@
   }
   const VAR = { a: 'aäàáâāăą', o: 'oöòóôō', u: 'uüùúûū', e: 'eéèêē', i: 'iíìîī', s: 'sšṣś', h: 'hḥḫ', d: 'dḍḏ', t: 'tṭṯ', z: 'zẓž', g: 'gġǧ', c: 'cç', n: 'nñ' };
   function markRegex(terme) {
-    const teile = terme.filter((w) => w.length > 1).map((w) => w.split('').map((c) => VAR[c] ? `[${VAR[c]}]` : c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[ʿʾ\'’]?'));
-    return teile.length ? new RegExp('(' + teile.join('|') + ')', 'giu') : null;
+    const muster = (w) => w.split('').map((c) => VAR[c] ? `[${VAR[c]}]` : c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[ʿʾ\'’]?');
+    const teile = terme.filter((w) => w.length > 1).map((w) => [w, muster(w)]);
+    if (!teile.length) return null;
+    // kurze Wörter nur als ganzes Wort (wie bei der Suche) – ältere Browser ohne Lookbehind: einfach markieren
+    try { return new RegExp('(' + teile.map(([w, m]) => (w.length <= 3 ? `(?<![\\p{L}\\p{N}])${m}[sn]?(?![\\p{L}\\p{N}])` : m)).join('|') + ')', 'giu'); } catch (e) { /* weiter */ }
+    return new RegExp('(' + teile.map(([, m]) => m).join('|') + ')', 'giu');
   }
   const markiere = (t, rx) => rx ? esc(t).replace(rx, '<mark>$1</mark>') : esc(t);
   function auszug(t, rx, len) {
@@ -1374,11 +1378,59 @@
     if (SUCHE) return SUCHE;
     const d = await lade('suche-de.json');
     const vn = [];
-    d.v.forEach((arr, i) => arr.forEach((t, j) => vn.push([i + 1, j + 1, norm(t), t])));
-    const nn = d.n.map((x) => [x, norm(x[2] + ' ' + x[3])]);
-    const tn = (d.t || []).map((x) => [x, norm(x[2] + ' ' + x[3])]);
-    SUCHE = { vn, nn, tn, tt: d.tt || {}, l: d.l || {} };
+    d.v.forEach((arr, i) => arr.forEach((t, j) => vn.push([i + 1, j + 1, ' ' + norm(t) + ' ', t])));
+    const nn = d.n.map((x) => [x, ' ' + norm(x[2] + ' ' + x[3]) + ' ']);
+    SUCHE = { vn, nn, l: d.l || {} };
     return SUCHE;
+  }
+  // Themen im Volltext (ab 1.5 eigene Datei, parallel zu suche-de.json geladen): Abschnitte, Tabellen, Korrekturen,
+  // Diskussion, geprüfte Thesen – dazu die Stichwörter des Index A–Z, die ihre Abschnitte nach oben holen.
+  let THSUCHE = null;
+  async function ladeSucheThemen() {
+    if (THSUCHE) return THSUCHE;
+    const d = await lade('suche-themen.json');
+    const tn = d.t.map((x) => ({ k: x[0], a: x[1], titel: x[2], text: x[3], hT: ' ' + norm(x[2]) + ' ', hX: ' ' + norm(x[3]) + ' ' }));
+    const th = {};
+    (d.th || []).forEach((x) => { (th[x.k] = th[x.k] || []).push(x.these + (x.b ? ' – ' + x.b : '')); });
+    Object.entries(th).forEach(([k, l]) => { const text = l.join(' · '); tn.push({ k, a: 'sek-thesen', titel: 'Geprüfte Thesen', text, hT: ' geprufte thesen ', hX: ' ' + norm(text) + ' ' }); });
+    Object.entries(d.tt || {}).forEach(([k, v]) => { KURZ_T[k] = v; });
+    THSUCHE = { tn, sw: (d.sw || []).map(([w, zs]) => ({ w, n: ' ' + norm(w) + ' ', zs })), tt: d.tt || {} };
+    return THSUCHE;
+  }
+  // Kurze Suchwörter (bis 3 Buchstaben) zählen nur als ganzes Wort – „Eva“ findet nicht „Evangelium“, „Ha-Adam“ nicht
+  // jedes „ha“; längere auch im Wort („Schwein“ in „Schweinefleisch“). h ist mit Leerzeichen umrahmt.
+  const passtWort = (h, w) => (w.length <= 3 ? h.includes(' ' + w + ' ') || h.includes(' ' + w + 's ') || h.includes(' ' + w + 'n ') : h.includes(w));
+  function zaehle(h, w) { let n = 0; let i = h.indexOf(w); while (i >= 0 && n < 10) { n++; i = h.indexOf(w, i + w.length); } return n; }
+  const REF_LABEL = (a) => (/^ab\d+$/.test(a) ? 'Abschn. ' + (+a.slice(2) + 1) : /^tab/.test(a) ? 'Tabelle' : { 'sek-korrekturen': 'Korrektur', 'sek-thesen': 'Thesen', 'sek-diskussion': 'Diskussion' }[a] || 'Thema');
+  function themenTreffer(TH, terme, rx) {
+    const phrase = terme.length > 1 ? ' ' + terme.join(' ') + ' ' : '';
+    const swSet = new Set();
+    TH.sw.forEach((s) => { if (terme.every((w) => passtWort(s.n, w))) s.zs.forEach(([k, i]) => swSet.add(k + '|ab' + i)); });
+    const nachDos = new Map();
+    for (const e of TH.tn) {
+      const sw = swSet.has(e.k + '|' + e.a);
+      const inTitel = terme.every((w) => passtWort(e.hT, w));
+      if (!sw && !inTitel && !terme.every((w) => passtWort(e.hT, w) || passtWort(e.hX, w))) continue;
+      let sc = (inTitel ? 60 : 0) + (sw ? 40 : 0) + (phrase && (e.hX.includes(phrase) || e.hT.includes(phrase)) ? 15 : 0) + zaehle(e.hX, terme[0]);
+      if (e.a === '' && inTitel) sc += 1000;
+      if (!nachDos.has(e.k)) nachDos.set(e.k, { k: e.k, max: 0, l: [], ganz: null });
+      const g = nachDos.get(e.k);
+      if (e.a === '') g.ganz = e; else g.l.push([sc, e]);
+      g.max = Math.max(g.max, sc);
+    }
+    const gs = [...nachDos.values()].sort((x, y) => y.max - x.max || y.l.length - x.l.length);
+    if (!gs.length) return { html: '', n: 0 };
+    const stellen = gs.reduce((x, g) => x + g.l.length, 0);
+    const zeile = ([, e]) => `<li><a class="eintrag such-thema" href="#/t/${esc(e.k)}/${e.a}"><span class="ref">${REF_LABEL(e.a)}</span><span class="mitte"><b>${markiere(e.titel, rx)}</b><small>${markiere(auszug(e.text, rx, 150), rx)}</small></span></a></li>`;
+    const html = `<h2 class="abschnitt-titel">Themen (${gs.length} ${gs.length === 1 ? 'Dossier' : 'Dossiers'} · ${stellen} ${stellen === 1 ? 'Stelle' : 'Stellen'})</h2><ul class="such-dossiers">${gs.slice(0, 12).map((g) => {
+      g.l.sort((x, y) => y[0] - x[0]);
+      const tt = TH.tt[g.k] || g.k;
+      const rest = g.l.slice(3, 40);
+      return `<li class="such-dossier"><a class="eintrag such-thema such-dkopf" href="#/t/${esc(g.k)}"><span class="ref">Dossier</span><span class="mitte"><b>${markiere(tt, rx)}</b><small>${g.l.length ? `${g.l.length} ${g.l.length === 1 ? 'Stelle' : 'Stellen'} im Dossier` : 'im Überblick des Dossiers'}</small></span></a>
+        ${g.l.length ? `<ul class="eintraege such-ab">${g.l.slice(0, 3).map(zeile).join('')}</ul>` : ''}
+        ${rest.length ? `<details class="such-mehr"><summary>${rest.length}${g.l.length > 40 ? '+' : ''} weitere in „${esc(tt)}“</summary><ul class="eintraege such-ab">${rest.map(zeile).join('')}</ul></details>` : ''}</li>`;
+    }).join('')}</ul>${gs.length > 12 ? `<p class="such-info">… und ${gs.length - 12} weitere Dossiers – Suche genauer eingrenzen.</p>` : ''}`;
+    return { html, n: gs.length };
   }
   async function zeigeSuche(t, q) {
     kopfSetzen(T('Suche', 'انتقال وبحث'), 'suche', true);
@@ -1407,7 +1459,7 @@
     const merk = istZurueck ? scrollMerk.get(location.hash) : 0;
     sucheAusfuehren(suchText).then(() => { if (merk && t === token) window.scrollTo(0, merk); });
     if (einst.arUI) ortBereit().catch(() => {});   // arabische Leser springen meist: nur die kleine Orientierung vorab
-    else ladeSuche().catch(() => {});      // Index schon holen, während getippt wird
+    else { ladeSucheThemen().catch(() => {}); ladeSuche().catch(() => {}); }      // Indizes schon holen, während getippt wird
   }
   function direktRef(q) {
     let m = /^\s*(?:sure\s*|q\s*)?(\d{1,3})\s*[:.,/ ]\s*(\d{1,3})\s*$/i.exec(q);
@@ -1426,8 +1478,8 @@
         <p class="such-info">للانتقال: رقم السورة والآية، أو اسم السورة، أو الجزء أو الحزب أو الربع أو الصفحة (مصحف المدينة). الأرقام العربية والغربية كلاهما مقبول.</p>
         <p class="such-info">البحث بالكلمات يعمل حاليًا في الترجمة الألمانية والتعليقات فقط، وليس في النص العربي.</p></div>`
         : `<div class="such-tipps"><p class="such-info">Probier zum Beispiel:</p><div class="chips">
-        ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
-        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen und Themen-Abschnitte und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
+        ${['4:34', '2:256', '9:5', 'Sure 18', 'Embryo', 'kein Zwang', 'Schwein', 'Ha-Adam', 'Elohim', 'Hubal', 'Mose', 'Paradies'].map((x) => `<button type="button" class="chip" data-act="tipp" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+        <p class="such-info">Die Suche durchsucht die deutsche Übersetzung, die Titel und Anfänge aller Notizen, den ganzen Text aller Themen-Dossiers mit ihren Stichwörtern (<a href="#/themen/index">Themen A–Z</a>) und die Surennamen. Eine Versangabe wie „4:34“ springt direkt hin – auch „Juzʾ 30“, „Seite 42“ (Medina-Mushaf) oder arabisch „البقرة ٢٥٥“.</p></div>`;
       return;
     }
     let dr = direktRef(q);
@@ -1459,16 +1511,20 @@
     }
     box.innerHTML = html + (SUCHE ? '' : `<p class="such-info">${T('Suchindex wird geladen …', 'جارٍ تحميل فهرس البحث …')}</p>`);
     if (terme.join('').length < 2) return;
-    let S;
-    try { S = await ladeSuche(); } catch (e) { box.insertAdjacentHTML('beforeend', '<div class="hinweis fehler">Der Suchindex ließ sich nicht laden (offline?).</div>'); return; }
+    const pS = ladeSuche();
+    pS.catch(() => {});
+    let TH = null;
+    try { TH = await ladeSucheThemen(); } catch (e) { TH = null; }
     if (suchText !== q || !$('#such-erg')) return;
-    const nT = S.nn.filter(([, h]) => terme.every((w) => h.includes(w)));
-    const tT = S.tn.filter(([, h]) => terme.every((w) => h.includes(w)));
+    const tT = TH ? themenTreffer(TH, terme, rx) : { html: '', n: 0 };
+    if (!SUCHE) box.innerHTML = html + tT.html + `<p class="such-info">${T('Verse und Notizen werden geladen …', 'جارٍ تحميل الآيات …')}</p>`;
+    let S;
+    try { S = await pS; } catch (e) { box.innerHTML = html + tT.html + '<div class="hinweis fehler">Der Suchindex für Verse und Notizen ließ sich nicht laden (offline?).</div>'; return; }
+    if (suchText !== q || !$('#such-erg')) return;
+    const nT = S.nn.filter(([, h]) => terme.every((w) => passtWort(h, w)));
     const vT = [];
-    for (const v of S.vn) if (terme.every((w) => v[2].includes(w))) vT.push(v);
-    if (tT.length) {
-      html += `<h2 class="abschnitt-titel">Themen (${tT.length})</h2><ul class="eintraege">${tT.slice(0, 20).map(([x]) => `<li><a class="eintrag such-thema" href="#/t/${esc(x[0])}${x[1] >= 0 ? '/ab' + x[1] : ''}"><span class="ref">Thema</span><span class="mitte"><b>${markiere(x[2], rx)}</b><small>${x[1] >= 0 ? esc(S.tt[x[0]] || '') + ' · ' : ''}${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`).join('')}</ul>${tT.length > 20 ? `<p class="such-info">… und ${tT.length - 20} weitere – Suche genauer eingrenzen.</p>` : ''}`;
-    }
+    for (const v of S.vn) if (terme.every((w) => passtWort(v[2], w))) vT.push(v);
+    html += tT.html;
     if (nT.length || vT.length) html += `<p class="such-legende">${legendeKnopf('Rahmen und Zeichen = vorherrschende Art · Legende', 'lg-rahmen')}</p>`;
     if (nT.length) {
       html += `<h2 class="abschnitt-titel">Notizen (${nT.length})</h2><ul class="eintraege">${nT.slice(0, 40).map(([x]) => { const [s, a] = refTeile(x[1]); return `<li><a class="eintrag${x[4] ? ' l-' + x[4] : ''}" href="#/s/${s}/${a}/${esc(x[0])}"><span class="ref">${esc(refHuebsch(x[1]))}</span><span class="mitte">${x[4] ? `<span class="leit-zeile">${leitMarke(x[4], 'notiz')}</span>` : ''}<b>${markiere(x[2], rx)}</b><small>${markiere(auszug(x[3], rx, 150), rx)}</small></span></a></li>`; }).join('')}</ul>${nT.length > 40 ? `<p class="such-info">… und ${nT.length - 40} weitere – Suche genauer eingrenzen.</p>` : ''}`;
@@ -1477,7 +1533,7 @@
       html += `<h2 class="abschnitt-titel">Verse (${vT.length})</h2><ul class="eintraege">${vT.slice(0, suchMehr).map((v) => { const l = S.l[`${v[0]}:${v[1]}`] || ''; return `<li><a class="eintrag${l ? ' l-' + l : ''}" href="#/s/${v[0]}/${v[1]}"><span class="ref">${v[0]}:${v[1]}</span><span class="mitte">${l ? `<span class="leit-zeile">${leitMarke(l, 'vers')}</span>` : ''}<small style="color:var(--ink);font-size:14.5px">${markiere(auszug(v[3], rx, 220), rx)}</small></span></a></li>`; }).join('')}</ul>
         ${vT.length > suchMehr ? `<p style="text-align:center"><button type="button" class="knopf" data-act="mehr">Weitere ${Math.min(100, vT.length - suchMehr)} Verse zeigen</button></p>` : ''}`;
     }
-    if (!dr && !sTreffer.length && !tT.length && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
+    if (!dr && !sTreffer.length && !tT.n && !nT.length && !vT.length) html += '<div class="leer"><p><b>Nichts gefunden.</b><br>Andere Schreibweise versuchen – die Übersetzung schreibt z. B. „Allah“, „Mose“, „Abraham“.</p></div>';
     box.innerHTML = html;
   }
 

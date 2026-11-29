@@ -13,3 +13,5 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
   Engines in cfg: labor(presets kreis strom draht ohm leistung reihe parallel teiler acdc rc elko led transistor linreg quarz spule trafo relais taste labornetzteil), farbcode, multimeter, platine(einstufen/finden), messen, karten, sortieren, paare, rechnen, loeten, chip, baum, fall, netz
 ## Nächster Schritt
 - Baustein 2: app/speicher.js, app/grafik.js
+- Baustein 2 FERTIG: app/speicher.js (laden/speichern/loeschen async, localStorage try/catch), app/grafik.js (icon, symbol, bauteil, werkzeug, stecker, motiv, bild, abzeichen, lampeG, batterieG, ledG, punkteG, widerstandG, GLOW_DEF), app/app.css
+- Nächster: Baustein 3 app/index.html + app.js

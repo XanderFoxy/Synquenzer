@@ -12,3 +12,4 @@ Werkzeug api.py (1 Anfrage/s, 429-Retry, Cache), Artikel-Titel je Gericht zuordn
 - [~] Schritt 1 läuft: werkzeug/schritt1_raw.py -> fotos-an/schritt1.json (Bilder+Unterschriften je Artikel), Log schritt1.log
 - [x] Schritt 1 fertig: fotos-an/schritt1.json (100 Gerichte). Nächster: schritt2_info.py -> fotos-an/info.json
 - [x] Schritt 2 fertig: fotos-an/info.json (758 Dateien Metadaten). Nächster: Sichtung je Gericht mit werkzeug/zeige.py von bis, Urteile in fotos-an/urteile.json
+- [~] Schritt 3 läuft: Dateisuche (en-API ns6 + srinterwiki findet Commons-Dateien!) werkzeug/schritt3_suche.py -> fotos-an/suche.json

@@ -49,11 +49,13 @@ def einleitung(w):
     return klar(absatz)[:1500]
 
 def personendaten(w):
+    w = re.sub(r'(?s)<!--.*?-->', '', w)
     v = finde_vorlage(w, ['Personendaten'])
     f = felder(v) if v else {}
     return {k: klar(f.get(k, '')) for k in ['name', 'alternativnamen', 'kurzbeschreibung', 'geburtsdatum', 'geburtsort', 'sterbedatum', 'sterbeort']} if f else {}
 
 def de_band(w):
+    w = re.sub(r'(?s)<!--.*?-->', '', w)
     v = finde_vorlage(w, ['Infobox Band', 'Infobox Musiker', 'Infobox Künstler'])
     f = felder(v) if v else {}
     return {k: klar(f.get(k, '')) for k in f} if f else {}
@@ -62,7 +64,8 @@ def en_artist(w):
     from auswerten_hilfe import alle_vorlagen as av
     out = {}
     namen = ['Infobox person', 'Infobox musical artist', 'Infobox Musical artist', 'Infobox band', 'Infobox musician', 'Infobox Musical Artist', 'Infobox comedian', 'Infobox actor']
-    vs = av(w[:60000], [re.escape(x) for x in namen])
+    w = re.sub(r'(?s)<!--.*?-->', '', w[:80000])
+    vs = av(w, [re.escape(x) for x in namen])
     for v in vs:
         f = felder(v)
         for k, val in f.items():

@@ -22,3 +22,6 @@ Nächster Schritt: Wikipedia-Links prüfen (_horror/wiki_urls.txt), dann filme-d
 - ERLEDIGT TEIL A: 56 Wikipedia-Links geprüft (alle OK); filme-doku.json: Ausschluss-Satz ersetzt + FSK-Hinweis ergänzt (Sicherung _horror/filme-doku.vorher.json).
   Probebau in _horror/testbau (Kopie!): filme-horror wird mit filme-doku zusammengeführt -> 27 Kategorien. Echte App NICHT gebaut.
 Nächster Schritt TEIL B: ab18-*.json lesen; (1) laut-Presse-Markierung, (2) Bilder (es gibt KEINE bild-Felder) -> Hersteller-Foto-Knopf, (3) Freihand-Kategorie erweitern, (4) Prüfung 184l/Porno
+- TEIL B Analyse: ab18-Dateien haben KEINE bild-Felder und keine Produkt-Links (nur kaufen/quellen je Kategorie). Keine Porno-Domains in Links. Kandidaten für "laut Presse": _horror/ab18_kandidaten.txt
+  Plan: (1) Inline "laut Presse (Quelle)" + quellen.art setzen; (2) je Gerät Link {"shop":"Foto beim Hersteller (offizielle Produktseite)"} – URLs per WebSearch belegen; Puppen: bewusst KEIN Hersteller-Link (Seiten ungeprüft, 184l-Risiko) + Hinweis; (3) Freihand-Kategorie umbauen; (4) Video-Sync-Formulierungen neutral.
+  Baustein: _horror/ab18_hersteller_links.json (gefundene URLs), _horror/ab18_patch.py

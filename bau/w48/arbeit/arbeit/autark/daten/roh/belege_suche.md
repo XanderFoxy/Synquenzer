@@ -1,0 +1,14 @@
+# Belege aus Websuche (29.11.2026) – Auszüge, Seiten selbst meist gesperrt
+- Boss PSA-230S: 9 V DC, 500 mA, Mitte − (Händler-FAQ, roland.com PSA: 500 mA). DS-1 Verbrauch: nur Community-Tabelle (~4–20 mA) -> unsicher
+- Korg KA-350: korg.com/de: 9V/1700mA (sicher). Mitte +: zZounds „9v DC 1700ma Center Positive“, Händler übereinstimmend (wahrsch.)
+- Arturia PSU-Datenblatt support.arturia.com/hc/en-us/articles/4405740980242 (wörtl. Auszug): MicroFreak „USB B | 12V DC 1A | 2.1mm | 5.5mm | Center Positive“, USB powered YES; MiniFreak 12V DC 1A 2.1/5.5 Center Positive, USB NO; KeyStep 37 (mk1) 12V DC 1500mA 2.1/5.5 Center Positive + USB-Bus; KeyStep 37 mk2 USB-C 5V DC 500mA, keine Hohlbuchse
+- Elektron Digitakt II: PSU-3c 12 V / 2 A, Stecker 5,5/2,5 mm (Thomann); Polarität nicht gefunden -> unsicher
+- Behringer: PSU-SB 9 V DC, Mitte − (Händler). TD-3: Polarität offiziell nicht gefunden; myVolts Ripcord 9 V für TD-3 gelistet. Pro-800: nichts gefunden
+- OP-XY: USB-C, Akku ca. 16 h, Bus Power (Händler); OP-1 field: USB-C, Akku ca. 24 h (Händler)
+- Behringer Pro-800: Websuche zweimal ohne Treffer zur Stromversorgung -> alle Werte unsicher/null
+- Yamaha AG06 (1. Version): Handbuch (Auszug): an Tablet externe USB-Stromquelle an Micro-B „5V DC“, 4,8–5,2 V, >=0,5 A; USB-Bus an Mac/PC; 2,5 W max (nur Händler). AG06MK2: 900 mA, 4,5 W (Yamaha-FAQ/Datenblatt)
+- Yamaha PSR-8000: AC INLET hinten, Netzkabel (Handbuch-Auszug) -> intern, nicht per USB
+- Yamaha SEQTRAK: Li-Ion 2100 mAh 7,6 Wh, 6 W, 3–4 h, Laden USB-C 4,8–5,2 V >=1,5 A (yamaha.com specs/manual)
+- Zoom AD-17: 5 V DC USB 1 A. H5: USB-Bus möglich (als Interface), AA bis 15 h. H1n: 2xAAA ca. 10 h, USB-Bus (Händler). H4n Pro: 2xAA, AD-14 5V 1A. L-8: 4xAA oder USB-Bus/Powerbank, 5 W, AD-17. P4: 2xAA ca. 4 h, USB-C 5 V Strom, AD-17
+- Novation Bass Station II: USB-Bus oder 9 V DC, max 9V/300mA (novationmusic.com laut Auszug), kein Akku. Polarität nicht gefunden
+- TC-Helicon PowerPlug 12: 12 V 1000 mA, Mitte − (Händler). Für VoiceLive Play, Mic Mechanic. Mic Mechanic 2: Batterie (9V) + Netzteil optional

@@ -33,3 +33,6 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - titel.json FERTIG: 337 Interpreten, 329 mit de-, 322 mit en-Artikel; titel_hand.json (Sœur Sourire, Vader Abraham=Pierre Kartner, Shirley & Company, Thelma Houston, Love Unlimited Orchestra ohne de)
 ## Nächster Schritt
 - python3 s3_fakten.py (ohne --cache: holt fehlende Artikel + Diskografien), dann s4, s6 -> hand.json
+- s3 voll gelaufen (329 de / 322 en, 222 mit DE-Charttabelle); Kommentare vor Infobox-Parsing entfernt (patch14) -> Lücken: erster_hit_de 39 (meist reine US-Hits), stil 17, herkunft 14, aktiv_seit 19
+## Nächster Schritt
+- Lücken herkunft/aktiv_seit/stil aus de/en-Einleitung von Hand (hand.json, Beleg = Einleitungssatz), frühere Namen prüfen, The Highwaymen (falscher en-Artikel: Supergroup 1985)
