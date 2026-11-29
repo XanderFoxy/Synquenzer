@@ -24,3 +24,4 @@ Datenstruktur analysieren
 - nächster: Prüfbilder ansehen, Optik-Feinschliff, PNG-Icons verkleinern
 - [x] Feinschliff 04:0x: breite Bühnen-SVGs (viewBox 800, xMaxYMid slice) für quer, Tigerstreifen neu, Icons per ImageMagick verkleinert (4–29 KB), Jahrzehnt-Knöpfe "70er", 80er "68 Serien", Spiel-Status als Plakette + Filtergruppe f
 - nächster: hole_bilder.py (für Hauptsitzung), LIESMICH.md (Baukasten-Anleitung), Abschlussprüfung
+- [x] FERTIG 04:1x: hole_bilder.py, LIESMICH.md, Suche-Ausschnitt an Wortgrenze. Endprüfung ALLES OK. Nur noch Bericht.
