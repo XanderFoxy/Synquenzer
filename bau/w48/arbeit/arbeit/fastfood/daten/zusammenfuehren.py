@@ -25,7 +25,7 @@ out = {
 fehler = []
 pflicht = ['id', 'kategorie', 'generischer_name', 'vorbild', 'was_es_ausmacht', 'offizielle_zutaten_hinweise', 'rezept', 'geheimtipps', 'quellen', 'sicherheit']
 rpflicht = ['portionen', 'zutaten', 'schritte', 'zeit_min', 'kosten_ca_eur', 'geraete', 'variante_ohne_eismaschine']
-marken = r"McDonald|Mc[A-Z]|Oreo|OREO|Smarties|Daim|Twix|Snickers|Magnum|KitKat|Kit ?Kat|Lotus|Biscoff|M&M|Red ?Bull|Sprite|Coca|Fanta|Lipton|hitschies|Katjes|Chocjes|Segafredo|Nesquik|Ninja|Creami|Thermomix|Big Mac"
+marken = r"McDonald|Mc[A-Z]|Oreo|OREO|Smarties|Daim|Twix|Snickers|Magnum|KitKat|Kit ?Kat|Lotus|Biscoff|M&M|Red ?Bull|Sprite|Coca|Fanta|Lipton|hitschies|Katjes|Chocjes|Segafredo|Nesquik|Ninja|Creami|Thermomix|Big Mac|Top Secret|Rainforest|Dragonfruit|Cherry Kiss|Refresher|Energizer|Fizzer|Premium Waffel"
 ids = set()
 def refs(x):
     if isinstance(x, dict):
@@ -47,7 +47,7 @@ for p in produkte:
     for t in p['geheimtipps']:
         if not t.get('quellen'): t['konsens'] = 'eigener_tipp'
     # Oberflächen-Texte (alles außer vorbild/quellen/offizielle Fakten) auf Marken prüfen
-    ui = [p['generischer_name'], p['was_es_ausmacht']] + p['rezept']['schritte'] + [z['zutat'] + ' ' + z.get('hinweis', '') for z in p['rezept']['zutaten']] + [t['tipp'] + ' ' + t.get('gegenstimme', '') for t in p['geheimtipps']] + p['sicherheit']
+    ui = [p['generischer_name'], p['was_es_ausmacht']] + p['rezept']['schritte'] + [z['zutat'] + ' ' + z.get('hinweis', '') for z in p['rezept']['zutaten']] + [t['tipp'] + ' ' + t.get('gegenstimme', '') for t in p['geheimtipps']] + p['sicherheit'] + [h['fakt'] for h in p['offizielle_zutaten_hinweise']]
     for s in p.get('sorten', []): ui += [s['generischer_name'], s['einruehren']]
     for txt in ui:
         if re.search(marken, txt): fehler.append(f"{p['id']}: Marke in Oberflächentext: {txt[:80]}")
@@ -55,6 +55,8 @@ for p in produkte:
         if not isinstance(z.get('menge'), (int, float)): fehler.append(f"{p['id']}: Menge keine Zahl: {z}")
 for r in set(refs(out['produkte'])) | set(refs(out['grundlagen'])) | set(refs(out['gemeinsam'])):
     if r not in qids: fehler.append(f'unbekannte Quelle {r}')
+for h in out['gemeinsam']['kaffee']['offizielle_zutaten_hinweise'] + out['gemeinsam']['limo']['offizielle_zutaten_hinweise']:
+    if re.search(marken, h['fakt']): fehler.append('gemeinsam: Marke: ' + h['fakt'][:80])
 for g1 in out['grundlagen']:
     for txt in json.dumps({k: v for k, v in g1.items() if k != 'offizielle_bezuege'}, ensure_ascii=False).split('"'):
         if re.search(marken, txt): fehler.append(f"{g1['id']}: Marke: {txt[:80]}")

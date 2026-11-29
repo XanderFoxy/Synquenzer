@@ -94,3 +94,14 @@ Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (
 - Partybox mit Mic/Instrument-Combo-Buchsen, Akku ~40 h, 23,9 kg, IP54; Start 1.299 $/899 £, Angebot UK 449 £ (Currys, Sale)
 - Frequenzgang 20 Hz–20 kHz (meist) / 30 Hz; Leistung 442–500 W uneinheitlich
 - Quellen: https://www.rollingstone.co.uk/music/marshall-bromley-750-review-57140/ , https://www.tomsguide.com/audio/bluetooth-speakers/marshall-bromley-750-review , https://www.techradar.com/audio/wireless-bluetooth-speakers/marshall-bromley-750-review , https://www.whathifi.com/speakers/wireless-speakers/with-a-40-hour-battery-and-dynamic-lighting-marshalls-jumbo-sized-speaker-is-here-to-get-the-party-started
+## Hyperboom Eingänge: 2x BT, 1x 3,5 mm Aux, 1x optisch (unter Klappe, IPX4 offen), USB-Ladeausgang (alt USB-A, Version 2024 USB-C)
+- https://soundguys.com/ue-hyperboom-review-a-bigger-boom-29240 , https://www.slashgear.com/ultimate-ears-hyperboom-cranks-the-bass-in-a-clever-bluetooth-speaker-25610864
+## Marshall Middleton II
+- 3,5 mm Aux, USB-C laden + Ladeausgang, 30+ h (Marshall) / 20 h (Notebookcheck), 3 h laden, 1,8 kg, IP67, BT 5.3, 329 $/269 £; Kritik: nicht so laut wie erhofft
+- https://www.marshall.com/product/middleton-ii , https://www.tomsguide.com/audio/bluetooth-speakers/marshall-middleton-ii-review , https://www.notebookcheck.net/Bass-heavy-sound-Marshall-Middleton-II-Bluetooth-speaker-reviewed.1058799.0.html
+## Soundcore Boom 2: 80 W (50 W Sub + 2x15 W), 24 h, IPX7, BT 5.3, ~1,66 kg; AUX widersprüchlich (B2B-Seite ja, TrustedReviews nein); Laden 5,5 h an 15 W
+- https://www.soundcore.com/eu/products/boom2-bluetooth-speaker-for-bass , https://www.trustedreviews.com/reviews/soundcore-boom-2 , https://service.soundcore.com/eu/article-description/soundcore-Boom-2-FAQ
+## Soundcore Motion X600: 50 W, 3,5 mm Aux (Klappe), USB-C, ~12 h (25 % Lautstärke), 1,9–2,35 kg
+- https://soundguys.com/anker-soundcore-motion-x600-review-109590 , https://www.pcworld.com/article/1969976/soundcore-motion-x600-bluetooth-speaker-review.html
+## Soundcore Motion Boom Plus: 80 W, 20 h (13.400 mAh), 3,5 mm Aux, IP67, Ladeausgang, ~2,4 kg
+- https://www.anker.com/ca/products/motion-boom-plus , https://www.rtings.com/speaker/reviews/anker/soundcore-motion-boom-plus

@@ -1,7 +1,7 @@
 # Fortschritt: autark-musizieren / geraete-strom-kabel (Recherche)
 Start 2026-11-29. Arbeitsordner: scratchpad/arbeit/autark/daten/
 - [x] Grundlagen gelesen (kabel/ergebnis.md, produkte.md, geraete_a/b/c.md) – 7 Kerngeräte + 6 Produkte belegt
-- [ ] geraete.json (>=60): Rohdaten je Charge in daten/roh/charge_*.json
+- [~] geraete.json: werkzeug/geraete_teil1.py fertig (42 Geräte: Kabel-Prüfung, Korg, Roland, Yamaha). Teil 2 (Arturia, Elektron, Behringer, TE, Novation, Akai, Boss, TC, Line 6, NUX, Zoom, EHX, Interfaces, Casio, IK) offen
 - [ ] Bilder über en.wikipedia API -> daten/roh/bilder.json
 - [ ] produkte.json
 - [ ] wissen.json

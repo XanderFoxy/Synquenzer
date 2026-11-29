@@ -5,7 +5,7 @@
   "stand": "2026-11-29",
   "region": "Deutschland (Vergleichswerte aus Österreich, Schweiz, USA sind als solche markiert)",
   "teil": 2,
-  "hinweis_oberflaeche": "In der App nur 'generischer_name' zeigen. 'vorbild' ist ein Bezug für Suche und Quellenangabe, kein Titel. Keine Logos, keine Produktfotos der Kette.",
+  "hinweis_oberflaeche": "In der App nur 'generischer_name' als Titel zeigen. 'vorbild' und 'vorbild_status' sind Bezug für Suche und Quellenangabe, kein Titel. Keine Logos, keine Produktfotos der Kette.",
   "hinweis_urheberrecht": "Alle Rezepte und Schritte sind eigene Texte. Fremde Rezepte wurden nicht übernommen, sondern nur ihr Prinzip (z. B. 'mehr Eis, weniger Milch') zusammengefasst und verlinkt.",
   "hinweis_quellenlage": "Die offiziellen Seiten der Kette (mcdonalds.com, mcdonalds.at) waren aus der Arbeitsumgebung nicht direkt abrufbar. Offizielle Angaben stammen deshalb aus Suchauszügen dieser Seiten und PDFs (in 'gewissheit' vermerkt). reddit.com ist für das Suchwerkzeug gesperrt: Forenwissen stammt aus Presseberichten über Foren- und Mitarbeiter-Beiträge, aus Nachbau-Rezeptseiten und aus der Seite Top Secret Recipes. Wo das gilt, steht es beim Tipp.",
   "hinweis_ehrlichkeit": "Ein Softeis-Automat friert, schlägt Luft ein und gibt sofort aus. Das schafft keine Haushaltsmaschine genau so. Die Rezepte kommen sehr nah heran, eine 1:1-Kopie ist zu Hause nicht möglich – das soll die App offen sagen.",
@@ -281,14 +281,14 @@
   "kaffee": {
    "offizielle_zutaten_hinweise": [
     {
-     "fakt": "Kaffeelieferant für Deutschland: Segafredo; Rainforest-Alliance-Siegel für die Bohnen",
+     "fakt": "Kaffeelieferant für Deutschland: ein italienischer Kaffeeröster (Name in der Quelle); die Bohnen tragen ein Siegel für nachhaltigen Anbau",
      "land": "DE",
      "stand": "unbekannt",
      "quelle": "q-de-segafredo",
      "gewissheit": "offiziell, Suchauszug"
     },
     {
-     "fakt": "UK: frisch gemahlener Kaffee aus 100 % Arabica von Rainforest-Alliance-zertifizierten Farmen (für DE nicht ausdrücklich belegt)",
+     "fakt": "UK: frisch gemahlener Kaffee aus 100 % Arabica von Farmen mit Nachhaltigkeits-Zertifikat (für DE nicht ausdrücklich belegt)",
      "land": "UK",
      "stand": "unbekannt",
      "quelle": "q-uk-coffee",
@@ -308,21 +308,21 @@
   "limo": {
    "offizielle_zutaten_hinweise": [
     {
-     "fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energizer (Energydrink-Basis), Refresher, Fizzer (Zitronen-Limetten-Limonaden-Basis) und Coffee Specials; Deutschland war der erste Markt weltweit",
+     "fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energy-Mischungen (Energydrink-Basis), Frucht-Erfrischer, Limo-Mischungen (Zitronen-Limetten-Limonaden-Basis) und Kaffee-Spezialitäten; Deutschland war der erste Markt weltweit",
      "land": "DE",
      "stand": "04/2026",
      "quelle": "q-de-pm-drinks-2026",
      "gewissheit": "offiziell (Presse), Suchauszug"
     },
     {
-     "fakt": "Herbst 2026 neu: Ginger Lemon Refresher, Red Bull Dragonberry Energizer, Berry Blue & Sprite Zero Fizzer; Frühjahrs-Drinks bleiben",
+     "fakt": "Herbst 2026 neu: Ingwer-Zitrone-Erfrischer, Drachenbeere-Energy und eine zuckerfreie Blaubeer-Limo-Mischung; Frühjahrs-Drinks bleiben",
      "land": "DE",
      "stand": "10/2026",
      "quelle": "q-de-pm-herbst-2026",
      "gewissheit": "offiziell (Presse), Suchauszug"
     },
     {
-     "fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon der Drachenfrucht-Fizzer",
+     "fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon die Drachenfrucht-Limo-Mischung",
      "land": "DE",
      "stand": "2026",
      "quelle": "q-de-neuheiten",
@@ -378,7 +378,7 @@
      "gewissheit": "offiziell, Suchauszug"
     },
     {
-     "fakt": "Mix & Match: '4 köstliche Toppings und 3 leckere Saucen'; an anderer Stelle '4 Toppings und 4 Saucen' (auch für die Premium Waffel)",
+     "fakt": "Grundbecher zum Selbst-Kombinieren: '4 köstliche Toppings und 3 leckere Saucen'; an anderer Stelle '4 Toppings und 4 Saucen' (auch für eine Waffel-Variante)",
      "land": "DE",
      "stand": "2026",
      "quelle": "q-de-mixmatch",
@@ -690,7 +690,7 @@
      "gewissheit": "Lexikon"
     },
     {
-     "fakt": "'Bei McFlurry und der Premium Waffel stehen 4 Toppings und 4 Saucen zur Auswahl'",
+     "fakt": "Laut offizieller Seite gibt es für den Becher mit Stückchen und für eine 'Premium'-Waffel je 4 Toppings und 4 Saucen zur Auswahl",
      "land": "DE",
      "stand": "2026",
      "quelle": "q-de-himbeersauce",
@@ -1136,7 +1136,7 @@
      ]
     },
     {
-     "tipp": "Nachbau-Klassiker (Top Secret Recipes): einfach Vanilleeis und fettarme Milch kräftig mixen – Prinzip ja, aber für die typische Dicke reicht das meist nicht.",
+     "tipp": "Klassiker einer bekannten Nachbau-Rezeptseite: einfach Vanilleeis und fettarme Milch kräftig mixen – Prinzip ja, aber für die typische Dicke reicht das meist nicht.",
      "konsens": "mittel",
      "gegenstimme": "Viele finden diese einfache Variante völlig ausreichend.",
      "quellen": [
@@ -1381,7 +1381,7 @@
    },
    "geheimtipps": [
     {
-     "tipp": "Kakao-Sirup oder Kakaogetränkepulver statt geschmolzener Schokolade – das trifft den milden 'Kakao'-Geschmack; so macht es auch der bekannte Nachbau von Top Secret Recipes.",
+     "tipp": "Kakao-Sirup oder Kakaogetränkepulver statt geschmolzener Schokolade – das trifft den milden 'Kakao'-Geschmack; so macht es auch ein bekannter Nachbau aus den USA.",
      "konsens": "mittel",
      "gegenstimme": "Mit echter Schokolade wird es reichhaltiger, aber fettiger und weniger wie das Original.",
      "quellen": [
@@ -2741,7 +2741,7 @@
    "was_es_ausmacht": "Dunkelrote, spritzige Zitronenlimonade mit herb-fruchtigem Sauerkirschgeschmack.",
    "offizielle_zutaten_hinweise": [
     {
-     "fakt": "Fizzer auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack",
+     "fakt": "Limo-Mischung auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack",
      "land": "DE",
      "stand": "04/2026",
      "quelle": "q-hogapage-2026",
@@ -2821,14 +2821,14 @@
    "was_es_ausmacht": "Energydrink mit grünem Waldmeister-Sirup über viel Eis – süß, kräuterig, prickelnd. Die Heidelbeer-Version kommt mit getrockneten Heidelbeeren.",
    "offizielle_zutaten_hinweise": [
     {
-     "fakt": "Energizer auf Energydrink-Basis, z. B. Waldmeister und Blueberry (mit getrockneten Heidelbeeren und Eiswürfeln)",
+     "fakt": "Energy-Mischungen auf Energydrink-Basis, z. B. Waldmeister und Heidelbeere (mit getrockneten Heidelbeeren und Eiswürfeln)",
      "land": "DE",
      "stand": "04/2026",
      "quelle": "q-food-service-2026",
      "gewissheit": "Fachpresse nach Pressemitteilung"
     },
     {
-     "fakt": "Herbst 2026: Dragonberry Energizer; teils auch mit zuckerfreiem Energydrink",
+     "fakt": "Herbst 2026: Drachenbeere-Energy; teils auch mit zuckerfreiem Energydrink",
      "land": "DE",
      "stand": "10/2026",
      "quelle": "q-de-pm-herbst-2026",
@@ -2908,7 +2908,7 @@
    "was_es_ausmacht": "Ein leichter, stiller oder nur leicht prickelnder Frucht-Drink über Eis; die Ananas-Version kommt mit Boba-Perlen.",
    "offizielle_zutaten_hinweise": [
     {
-     "fakt": "Refresher: Strawberry Melon und Tropic Pineapple (mit Bobas)",
+     "fakt": "Frucht-Erfrischer: Erdbeer-Melone und Tropische Ananas (mit Boba-Perlen)",
      "land": "DE",
      "stand": "04/2026",
      "quelle": "q-food-service-2026",

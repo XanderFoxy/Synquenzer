@@ -1,9 +1,9 @@
 {
   "gemeinsam_limo": {
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energizer (Energydrink-Basis), Refresher, Fizzer (Zitronen-Limetten-Limonaden-Basis) und Coffee Specials; Deutschland war der erste Markt weltweit", "land": "DE", "stand": "04/2026", "quelle": "q-de-pm-drinks-2026", "gewissheit": "offiziell (Presse), Suchauszug"},
-      {"fakt": "Herbst 2026 neu: Ginger Lemon Refresher, Red Bull Dragonberry Energizer, Berry Blue & Sprite Zero Fizzer; Frühjahrs-Drinks bleiben", "land": "DE", "stand": "10/2026", "quelle": "q-de-pm-herbst-2026", "gewissheit": "offiziell (Presse), Suchauszug"},
-      {"fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon der Drachenfrucht-Fizzer", "land": "DE", "stand": "2026", "quelle": "q-de-neuheiten", "gewissheit": "offiziell, Suchauszug"}
+      {"fakt": "Seit 29.04.2026 acht neue Drinks in vier Gruppen: Energy-Mischungen (Energydrink-Basis), Frucht-Erfrischer, Limo-Mischungen (Zitronen-Limetten-Limonaden-Basis) und Kaffee-Spezialitäten; Deutschland war der erste Markt weltweit", "land": "DE", "stand": "04/2026", "quelle": "q-de-pm-drinks-2026", "gewissheit": "offiziell (Presse), Suchauszug"},
+      {"fakt": "Herbst 2026 neu: Ingwer-Zitrone-Erfrischer, Drachenbeere-Energy und eine zuckerfreie Blaubeer-Limo-Mischung; Frühjahrs-Drinks bleiben", "land": "DE", "stand": "10/2026", "quelle": "q-de-pm-herbst-2026", "gewissheit": "offiziell (Presse), Suchauszug"},
+      {"fakt": "Meistbestellte Getränke: Cola (inkl. zuckerfrei), Orangenlimonade, Eistee, Zitronen-Limetten-Limonade, dann schon die Drachenfrucht-Limo-Mischung", "land": "DE", "stand": "2026", "quelle": "q-de-neuheiten", "gewissheit": "offiziell, Suchauszug"}
     ],
     "grundregel": "Alles eiskalt (Limonade, Glas, Sirup), Fruchtteil zuerst ins Glas, Limonade zuletzt langsam am Glasrand eingießen und nur einmal umrühren – so bleibt die Kohlensäure drin."
   },
@@ -59,7 +59,7 @@
       "vorbild_status": "DE seit 04/2026",
       "was_es_ausmacht": "Dunkelrote, spritzige Zitronenlimonade mit herb-fruchtigem Sauerkirschgeschmack.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Fizzer auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack", "land": "DE", "stand": "04/2026", "quelle": "q-hogapage-2026", "gewissheit": "Fachpresse nach Pressemitteilung"}
+        {"fakt": "Limo-Mischung auf Zitronen-Limetten-Limonaden-Basis mit Sauerkirschgeschmack", "land": "DE", "stand": "04/2026", "quelle": "q-hogapage-2026", "gewissheit": "Fachpresse nach Pressemitteilung"}
       ],
       "rezept": {
         "portionen": 1,
@@ -95,8 +95,8 @@
       "vorbild_status": "DE seit 04/2026 (Dragonberry seit 10/2026)",
       "was_es_ausmacht": "Energydrink mit grünem Waldmeister-Sirup über viel Eis – süß, kräuterig, prickelnd. Die Heidelbeer-Version kommt mit getrockneten Heidelbeeren.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Energizer auf Energydrink-Basis, z. B. Waldmeister und Blueberry (mit getrockneten Heidelbeeren und Eiswürfeln)", "land": "DE", "stand": "04/2026", "quelle": "q-food-service-2026", "gewissheit": "Fachpresse nach Pressemitteilung"},
-        {"fakt": "Herbst 2026: Dragonberry Energizer; teils auch mit zuckerfreiem Energydrink", "land": "DE", "stand": "10/2026", "quelle": "q-de-pm-herbst-2026", "gewissheit": "offiziell (Presse), Suchauszug"}
+        {"fakt": "Energy-Mischungen auf Energydrink-Basis, z. B. Waldmeister und Heidelbeere (mit getrockneten Heidelbeeren und Eiswürfeln)", "land": "DE", "stand": "04/2026", "quelle": "q-food-service-2026", "gewissheit": "Fachpresse nach Pressemitteilung"},
+        {"fakt": "Herbst 2026: Drachenbeere-Energy; teils auch mit zuckerfreiem Energydrink", "land": "DE", "stand": "10/2026", "quelle": "q-de-pm-herbst-2026", "gewissheit": "offiziell (Presse), Suchauszug"}
       ],
       "rezept": {
         "portionen": 1,
@@ -135,7 +135,7 @@
       "vorbild_status": "DE seit 04/2026 (Ginger Lemon seit 10/2026)",
       "was_es_ausmacht": "Ein leichter, stiller oder nur leicht prickelnder Frucht-Drink über Eis; die Ananas-Version kommt mit Boba-Perlen.",
       "offizielle_zutaten_hinweise": [
-        {"fakt": "Refresher: Strawberry Melon und Tropic Pineapple (mit Bobas)", "land": "DE", "stand": "04/2026", "quelle": "q-food-service-2026", "gewissheit": "Fachpresse nach Pressemitteilung"},
+        {"fakt": "Frucht-Erfrischer: Erdbeer-Melone und Tropische Ananas (mit Boba-Perlen)", "land": "DE", "stand": "04/2026", "quelle": "q-food-service-2026", "gewissheit": "Fachpresse nach Pressemitteilung"},
         {"fakt": "Ob die Basis Tee, Wasser oder Kaffee-Extrakt ist und ob Koffein enthalten ist, wurde nicht gefunden – offen", "land": "DE", "stand": "2026", "quelle": "q-de-pm-drinks-2026", "gewissheit": "offen"}
       ],
       "rezept": {

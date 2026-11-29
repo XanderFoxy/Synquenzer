@@ -8,4 +8,5 @@ Notizen laufend: $S/arbeit/autark/daten/_notizen-boxen.md
 - Web-Recherche je Gerät (Datenblatt: Akku, Laden, Eingänge, Frequenzgang, SPL, Watt, Gewicht, Preis)
 - Belege gesammelt (in _notizen-boxen.md): Mini Rig 4 + Sub 4, iLoud MM, iLoud MM Pro, CUBE Street EX, CUBE Street II, Thump GO, Bose S1 Pro+, EON ONE Compact, STAGEPAS 1K mkII (teilw.)
 - Netz: nur WebSearch + roland.com (rtings, ikmultimedia, boss.info, thomann.de, farnell gesperrt)
-- Nächster: Yamaha Gewicht/Preis, Mobile Cube/Micro Cube (roland.com), Soundboks Go, Hyperboom, Marshall (Bromley 750/Middleton), Soundcore (Boom 2/Motion mit Aux), Preise DE, Straßenmusik-Regeln
+- Erledigt auch: Yamaha, Mobile/Micro Cube, Soundboks Go, Hyperboom, Marshall Bromley 750 + Middleton II, Soundcore Boom 2/X600/Motion Boom Plus
+- Nächster: Preise DE, Gebrauchtpreise, CUBE Street II Laufzeit offiziell, Bose S1 Pro+ Eingänge, Straßenmusik-Regeln, dann JSON bauen (_bau_boxen.py)
