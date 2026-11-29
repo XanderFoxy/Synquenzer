@@ -23,3 +23,5 @@ README.md, AGENTS.md, CLAUDE.md, index.md, ueber-mich.md, log.md, 00-inbox/neuig
 - Nächster Schritt: README.md, index.md (Summaries der Geschwister-Dateien nutzen), log.md, vorlagen/*
 - FERTIG: README.md, index.md
 - Nächster Schritt: log.md, vorlagen/* (6), dann Lint (Links, Größen, Datenschutz-grep)
+- FERTIG: log.md (5 Einträge), 99-system/vorlagen/{notiz,moc,app,projekt,thema,quelle}.md
+- Nächster Schritt: Lint meiner Dateien (Links gegen Plan-Pfade, Größen, Frontmatter, Datenschutz-grep), dann Bericht

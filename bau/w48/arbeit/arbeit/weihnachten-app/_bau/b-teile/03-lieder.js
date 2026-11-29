@@ -87,7 +87,7 @@
       return '<div class="melodie"><button class="knopf" type="button" data-noten="' + esc(n.datei) + '">' + ico('i-spielen') + '<span>Anhören</span></button>' +
         '<a class="knopf leise" href="daten/' + esc(n.datei) + '" download="' + esc(notenName(n.datei)) + '">' + ico('b-laden') + '<span>Noten laden</span></a>' +
         '<span class="melodie-text">' + esc(n.inhalt) + '</span></div><p class="vers liedtext" data-text-fuer="' + esc(n.datei) + '" hidden></p>' + (j < a.noten.length - 1 ? '<hr class="trenner">' : '');
-    }) + '<p class="hinweis-links">Spieluhr-Klang aus den Noten – kein Ton? Am iPhone den Lautlos-Schalter prüfen. Die Notendatei (MusicXML) öffnet jedes Notenprogramm, auch die Klavier-Lernhilfe über „Notenblatt laden“.</p></section>' : '';
+    }) + '<p class="hinweis-links">Spieluhr-Klang aus den Noten – kein Ton? Am Handy den Lautlos-Schalter prüfen. Die Notendatei (MusicXML) öffnet jedes Notenprogramm, auch die Klavier-Lernhilfe über „Notenblatt laden“.</p></section>' : '';
     ziel.innerHTML = '<article class="detail lied-detail">' +
       '<div class="detail-kopf">' + zurueck('#lieder', 'Alle Lied-Geschichten') + '<div><span class="marke">Lied-Geschichte' + (liedJahr(a) ? ' · ' + liedJahr(a) : '') + '</span><h2>' + esc(a.titel) + '</h2></div></div>' +
       '<div class="held" style="--k:' + FARBEN[(idx || 0) % FARBEN.length] + '"><span class="held-symbol">' + ico(LIED_ICO[a.id] || 'i-lied') + '</span><p class="held-text">' + esc(a.kurz) + '</p></div>' +

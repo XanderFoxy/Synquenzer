@@ -1,6 +1,6 @@
 // Mischpult 0.2 – Oberfläche. Eigene Umsetzung, kein Build. Kern lazy (Schnittstelle: Kopf von kern-mock.js). Kein Ton verlässt das Gerät;
 // nur „Messwerte an Claude senden“ (senden.js, erst beim Tippen geladen) schickt Messwerte – nach ausdrücklichem Tipp.
-export const V = '0.2.0';
+export const V = '0.2.1';
 const KERN = './kern.js';   // Fassade zum Rechen-Worker (Schnittstelle wie im Kopf von test/kern-mock.js)
 export const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const app = $('#app'), live = $('#live'), START = app.innerHTML;

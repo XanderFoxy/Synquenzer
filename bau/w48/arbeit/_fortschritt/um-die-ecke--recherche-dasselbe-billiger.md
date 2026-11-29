@@ -9,3 +9,5 @@
 - b2_bad_garten.json fertig (db08–db11).
 - b3_basteln.json fertig (db12–db16).
 - b4_apotheke.json fertig (db17–db19).
+- b5_eigenmarken.json fertig (db20–db22). Nächster: b6_technik (db23–db28), b7_irrtuemer (db29–db35).
+- b6_technik.json fertig (db23–db28). Nächster: b7_irrtuemer, dann Builder.

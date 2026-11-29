@@ -1,0 +1,191 @@
+{
+ "unterthema": {"id": "technik", "titel": "Technik: Tinte, Akku, Ersatzteil", "beschreibung": "Nachfüllen, reparieren, weiterverwenden – statt neu kaufen."},
+ "kniffe": [
+  {
+   "id": "db23", "unterthema": "technik",
+   "titel": "Kompatible Druckerpatronen",
+   "ziel": "Mit dem Tintenstrahldrucker zu Hause drucken, ohne dass die Tinte mehr kostet als der Drucker.",
+   "ueblicher_weg": "Immer die Originalpatronen des Druckerherstellers nachkaufen.",
+   "kniff": "Patronen von Fremdherstellern nehmen, die in Tests gut abgeschnitten haben. Verbrauchertester fanden bei mehr als der Hälfte rund 60 % Ersparnis pro Seite, teils bis 90 % – bei fast gleicher Druckqualität.",
+   "schritte": [
+    "Genaue Patronennummer aus dem Drucker oder der Anleitung ablesen.",
+    "Testergebnisse für den eigenen Druckerhersteller nachlesen – die Qualität schwankt je Marke.",
+    "Preis pro Seite vergleichen, nicht den Packungspreis (Reichweite steht auf der Packung).",
+    "Vor Software-Updates des Druckers in Foren oder beim Patronenanbieter prüfen, ob die Patronen danach noch erkannt werden."
+   ],
+   "warum": "Druckerhersteller verkaufen Geräte oft günstig und verdienen an der Tinte. Tinte ist aber ein austauschbarer Stoff aus Farbmitteln, Wasser und Zusätzen. Fremdhersteller bauen Patrone und Chip nach und füllen eigene Tinte ein. Wo das gut gemacht ist, entsteht dasselbe Druckbild. Und: Die Garantie bleibt – will der Hersteller sie wegen Fremdtinte verweigern, muss er den Schaden durch die Tinte nachweisen.",
+   "kosten": {"ueblich_eur": 0.118, "kniff_eur": 0.043, "hinweis": "Pro Textseite, Beispiel aus Stiftung Warentest 4/2022: Original 11,8 Cent, geprüfte Alternative 4,3 Cent (andere noch billiger). Farbfoto-Beispiel: Original etwa 1,60 €, Alternative 0,10 €."},
+   "zeit": {"ueblich_min": 2, "kniff_min": 5},
+   "kaufen": [
+    {"was": "Kompatible Patronen (Patronennummer eintragen)", "wo": "online oder Elektronikmarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=kompatible+Druckerpatronen"}
+   ],
+   "grenzen": "Nicht jede Alternative ist besser: Bei einer Druckermarke waren Fremdpatronen im Test merklich schlechter, einzelne Nachbauten pro Seite sogar teurer als das Original. Fotos mit manchen Fremdtinten bleichen schneller aus. Updates der Druckersoftware können Fremdpatronen sperren.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Stiftung Warentest: Druckerpatronen – großes Sparpotenzial, Probleme bei Kompatibilität", "url": "https://www.test.de/Druckerpatronen-Grosses-Sparpotenzial-Probleme-bei-Kompatibilitaet-4852283-0/"},
+    {"titel": "Stiftung Warentest: Druckerpatronen im Test", "url": "https://www.test.de/Druckerpatronen-im-Test-4852283-0/"},
+    {"titel": "Stiftung Warentest: Dauertest – mit Fremdtinten über 90 % sparen", "url": "https://www.test.de/presse/pressemitteilungen/Drucker-Dauertest-Mit-Fremdtinten-problemlos-ueber-90-Prozent-sparen-1497636-0/"},
+    {"titel": "Stiftung Warentest: Wenn billige Fremdtinte den Drucker beschädigt (Garantie)", "url": "https://www.test.de/Druckerpatronen-Wenn-billige-Fremdtinte-den-Drucker-beschaedigt-5017483-0/"},
+    {"titel": "t-online: Druckerpatronen-Test – teuer ist oft nicht besser", "url": "https://www.t-online.de/ratgeber/id_86597998/druckerpatronen-test-bei-stiftung-warentest-teuer-ist-oft-nicht-besser.html"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db24", "unterthema": "technik",
+   "titel": "Reparatur statt Neugerät",
+   "ziel": "Eine kaputte Waschmaschine, einen Staubsauger oder ein Handy wieder zum Laufen bringen.",
+   "ueblicher_weg": "Bei einem Defekt gleich ein neues Gerät kaufen.",
+   "kniff": "Erst reparieren lassen: Seit dem 31. Juli 2026 verlängert sich die Gewährleistung um 12 Monate, wenn man im Garantiefall Reparatur statt Austausch wählt. Für bestimmte Geräte müssen Hersteller auch danach eine Reparatur anbieten – gegen angemessene Bezahlung.",
+   "schritte": [
+    "Gerät noch in der Gewährleistung? Beim Händler Reparatur verlangen – das bringt 12 Monate extra.",
+    "Nach Ablauf: beim Hersteller nach Reparatur und Ersatzteilpreis fragen (Pflicht u. a. für Waschmaschinen, Geschirrspüler, Kühlgeräte, Staubsauger, Handys und Tablets).",
+    "Kostenvoranschlag mit dem Neupreis vergleichen.",
+    "Nach einem Reparaturbonus des Bundeslandes schauen; kleine Defekte im Repair-Café prüfen lassen."
+   ],
+   "warum": "Meist geht nur ein Teil kaputt: eine Pumpe, ein Akku, ein Display, ein Kohlebürsten-Satz. Das Ersatzteil liefert genau dieselbe Funktion wie im neuen Gerät. Das neue EU-Recht auf Reparatur (Richtlinie 2024/1799) soll genau das wieder lohnend machen: Ersatzteile zu fairen Preisen und Reparaturpflichten für die Hersteller.",
+   "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Stark abhängig von Gerät und Defekt. Einige Bundesländer zahlen einen Reparaturbonus (z. B. Sachsen bis zu 50 %, höchstens 200 € je Reparatur); Angebote ändern sich."},
+   "zeit": {"ueblich_min": null, "kniff_min": null},
+   "kaufen": [],
+   "grenzen": "Die Herstellerpflicht gilt nur für die Gerätearten auf der EU-Liste und nicht kostenlos. Bei sehr alten, ineffizienten Geräten (z. B. Kühlschränke) kann ein Neugerät über die Stromkosten günstiger sein. Selbst an Netzstrom-Geräten schrauben ist gefährlich – das gehört in Fachhände.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Geräte, die am Netzstrom hängen, nicht selbst öffnen oder reparieren – Lebensgefahr durch Stromschlag. Reparaturen an Netzgeräten nur durch Fachbetriebe.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Verbraucherzentrale Niedersachsen: Neues Recht auf Reparatur erklärt", "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/neues-recht-auf-reparatur-anspruch-auf-reparatur-und-laengere-gewaehrleistung-erklaert-123854"},
+    {"titel": "Europäisches Verbraucherzentrum: Recht auf Reparatur", "url": "https://www.evz.de/?p=8679"},
+    {"titel": "DIHK: Recht auf Reparatur – reparieren statt wegwerfen", "url": "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/recht-regeln-und-sicherheit/gesetzliche-neuregelungen/recht-auf-reparatur-reparieren-statt-wegwerfen-141686"},
+    {"titel": "Handwerksblatt: Reparaturbonus in Sachsen ist zurück", "url": "https://www.handwerksblatt.de/themen-specials/reparieren-statt-wegwerfen/reparaturbonus-in-sachsen-ist-zurueck"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db25", "unterthema": "technik",
+   "titel": "Akkus statt Einwegbatterien",
+   "ziel": "Fernbedienungen, Spielzeug, Taschenlampen und Controller mit Strom versorgen.",
+   "ueblicher_weg": "Immer wieder neue Alkali-Batterien kaufen.",
+   "kniff": "Einmal NiMH-Akkus mit geringer Selbstentladung („ready to use“) und ein Ladegerät kaufen. Ein Satz guter Akkus ersetzt laut Test mehr als 150 Einwegbatterien.",
+   "schritte": [
+    "Akkus mit dem Hinweis „geringe Selbstentladung“ oder „vorgeladen“ wählen.",
+    "Ein Ladegerät für NiMH-Akkus kaufen, möglichst mit Einzelschacht-Überwachung.",
+    "Leere Akkus aufladen statt wegwerfen.",
+    "Für Rauchmelder und sehr selten genutzte Geräte weiter langlebige Batterien nehmen."
+   ],
+   "warum": "Eine Alkali-Batterie liefert 1,5 Volt, ein NiMH-Akku 1,2 Volt. Das klingt nach weniger, reicht aber für die meisten Geräte, weil die Spannung einer Batterie beim Entladen ohnehin schnell unter 1,2 Volt sinkt, während der Akku seine Spannung lange hält. Akkus mit geringer Selbstentladung verlieren im Jahr nur etwa 15 % ihrer Ladung und halten Hunderte Ladezyklen.",
+   "kosten": {"ueblich_eur": null, "kniff_eur": 4.99, "hinweis": "Vier AA-Akkus 2100 mAh der Drogerie-Eigenmarke 3,99–4,99 €, dazu ein Ladegerät. Laut einem Händler-Testbericht rechnet sich das nach 5–6 Ladungen. Den Batteriepreis haben wir nicht eigens belegt."},
+   "zeit": {"ueblich_min": null, "kniff_min": null},
+   "kaufen": [
+    {"was": "NiMH-Akkus AA, geringe Selbstentladung", "wo": "Drogerie, Elektronikmarkt oder online", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=NiMH+Akku+AA+2100"},
+    {"was": "Ladegerät für NiMH-Akkus", "wo": "Elektronikmarkt oder online", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Ladeger%C3%A4t+NiMH+AA"}
+   ],
+   "grenzen": "Manche Geräte zeigen mit 1,2 Volt früher „leer“ an oder laufen schwächer. In Rauchmeldern, Uhren und Fernbedienungen, die jahrelang mit einer Batterie auskommen, lohnen Akkus kaum. Nach vielen Schnellladungen verlieren auch gute Akkus Kapazität.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Nur Akkus laden, nie Einwegbatterien – sie können auslaufen oder platzen. Ladegerät passend zum Akku-Typ verwenden. Alte Akkus und Batterien gehören in die Sammelbox im Handel, nicht in den Hausmüll.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Stiftung Warentest: Top-Akkus ersetzen mehr als 150 Batterien", "url": "https://www.test.de/Akkus-und-Ladegeraete-Top-Akkus-im-Test-ersetzen-mehr-als-150-Batterien-4721461-0/"},
+    {"titel": "Wikipedia: Nickel-Metallhydrid-Akkumulator (1,2 V, Selbstentladung)", "url": "https://de.wikipedia.org/wiki/Nickel-Metallhydrid-Akkumulator"},
+    {"titel": "Rossmann: NiMH-Akkus AA 2100 mAh (Preis)", "url": "https://www.rossmann.de/de/haushalt-rubin-nimh-akkus-2100-mah-aa/p/4068134111890"},
+    {"titel": "Galaxus: Akkus im Saldo-Test – die günstigen schlagen die teuren", "url": "https://www.galaxus.at/de/page/akkus-im-saldo-test-die-guenstigen-schlagen-die-teuren-41922"}
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Dass die Spannung von Alkali-Batterien beim Entladen schnell sinkt, ist allgemeines Fachwissen.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db26", "unterthema": "technik",
+   "titel": "Neues Gerät ohne Netzteil kaufen",
+   "ziel": "Ein neues Handy, Tablet, Kopfhörer oder einen Laptop laden.",
+   "ueblicher_weg": "Bei jedem Gerät ein neues Netzteil mitkaufen – die Schublade quillt über.",
+   "kniff": "Das vorhandene USB-C-Netzteil weiterverwenden und das Gerät, wo angeboten, ohne Netzteil kaufen. Seit 2024 (Handys, Kleingeräte) und April 2026 (Laptops) haben neue Geräte in der EU USB-C und müssen auch ohne Netzteil erhältlich sein.",
+   "schritte": [
+    "Auf dem neuen Gerät oder der Packung das Ladesymbol lesen: Es zeigt, wie viel Watt es mindestens und höchstens braucht und ob es USB PD (Schnellladen) kann.",
+    "Auf dem vorhandenen Netzteil die Watt-Angabe prüfen.",
+    "Reicht das Netzteil, das Gerät ohne Netzteil kaufen.",
+    "Für Laptops über 60 Watt ein Kabel nehmen, das für diese Leistung ausgewiesen ist."
+   ],
+   "warum": "USB-C mit dem Standard „USB Power Delivery“ ist eine gemeinsame Sprache: Netzteil und Gerät handeln aus, mit welcher Spannung und Stromstärke geladen wird. Ein gutes 65-Watt-Netzteil lädt deshalb das Handy genauso sicher wie den Laptop. Das Netzteil im Karton wäre technisch dasselbe Teil noch einmal.",
+   "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Ersparnis = Preis des nicht gekauften Netzteils; je nach Leistung unterschiedlich, hier nicht beziffert."},
+   "zeit": {"ueblich_min": null, "kniff_min": 3},
+   "kaufen": [],
+   "grenzen": "Ein schwaches Netzteil lädt einen Laptop nur langsam oder gar nicht. Nicht jedes Kabel kann hohe Leistung übertragen. Billige No-Name-Netzteile ohne Prüfzeichen meiden.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "t-online: Laptop kaufen – ab jetzt gilt USB-C-Pflicht", "url": "https://www.t-online.de/digital/aktuelles/id_101213502/laptop-kaufen-ab-jetzt-gilt-usb-c-pflicht-das-sollten-kaeufer-wissen.html"},
+    {"titel": "Ebner Stolz: USB-C-Pflicht in der EU – Änderungen 2026", "url": "https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/wirtschaftsrecht-commercial/usb-c-pflicht-eu-aenderungen-2026-106316.html"},
+    {"titel": "GameStar: Was ist eigentlich Power Delivery? (Kabel über 60 W)", "url": "https://www.gamestar.de/artikel/was-ist-eigentlich-power-delivery,3434479.html"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db27", "unterthema": "technik",
+   "titel": "Generalüberholt statt neu",
+   "ziel": "Ein gutes Smartphone oder Tablet für weniger Geld.",
+   "ueblicher_weg": "Das Gerät neu zum vollen Preis kaufen.",
+   "kniff": "Ein generalüberholtes („refurbished“) Gerät bei einem gut getesteten Händler kaufen. Im Test waren solche Handys im Schnitt rund ein Drittel billiger als neu, beim besten Shop etwa halb so teuer.",
+   "schritte": [
+    "Händler wählen, die in Tests gut abgeschnitten haben.",
+    "Zustandsklasse, Akku-Zustand und Gewährleistungsdauer im Angebot lesen.",
+    "Gerät nach Erhalt sofort prüfen: Akku, Kamera, Display, Tasten, Lautsprecher, Mobilfunk.",
+    "Bei Mängeln innerhalb der Frist zurückgeben oder reklamieren."
+   ],
+   "warum": "Ein generalüberholtes Gerät ist ein gebrauchtes, das geprüft, gereinigt, bei Bedarf repariert und zurückgesetzt wurde. Technisch ist es dasselbe Modell mit derselben Rechenleistung und Kamera. Den Preisunterschied macht der Wertverlust nach dem ersten Verkauf.",
+   "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Im Test (Stiftung Warentest 3/2023) im Schnitt etwa 1/3 günstiger als neu, beim besten Shop etwa 50 %."},
+   "zeit": {"ueblich_min": 10, "kniff_min": 30},
+   "kaufen": [
+    {"was": "Generalüberholtes Smartphone", "wo": "online", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=refurbished+Smartphone"}
+   ],
+   "grenzen": "Im Test hatten 9 von 45 Handys inakzeptable Mängel, nur 6 von 9 Shops waren gut. Die Gewährleistung darf bei Gebrauchtware auf ein Jahr verkürzt sein. Ältere Modelle bekommen früher keine Sicherheits-Updates mehr – vor dem Kauf prüfen, wie lange noch.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Stiftung Warentest: Onlineshops für refurbished Smartphones im Test", "url": "https://www.test.de/Onlineshops-fuer-refurbished-Smartphones-im-Test-5086377-0/"},
+    {"titel": "Stiftung Warentest: Sechs von neun Shops sind gut (Pressemitteilung)", "url": "https://www.test.de/presse/pressemitteilungen/Generalueberholte-Handys-Sechs-von-neun-getesteten-Onlineshops-sind-gut-5973195-0/"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  },
+  {
+   "id": "db28", "unterthema": "technik",
+   "titel": "Neuer Akku statt neues Handy",
+   "ziel": "Ein Handy, dessen Akku nicht mehr durch den Tag hält, weiter nutzen.",
+   "ueblicher_weg": "Ein neues Handy kaufen, weil „der Akku hin ist“.",
+   "kniff": "Nur den Akku tauschen lassen – beim Hersteller-Service oder in einer Fachwerkstatt. Das Handy ist danach so ausdauernd wie neu, kostet aber nur einen Bruchteil.",
+   "schritte": [
+    "In den Einstellungen den Akku-Zustand ansehen (viele Handys zeigen die verbleibende Kapazität).",
+    "Beim Hersteller-Service oder einer Werkstatt den Preis für den Akkutausch erfragen.",
+    "Mit dem Preis eines neuen Geräts vergleichen und prüfen, wie lange das Handy noch Updates bekommt.",
+    "Daten vorher sichern."
+   ],
+   "warum": "Lithium-Ionen-Akkus altern mit jeder Ladung und mit der Zeit, besonders bei Wärme und dauernd vollem Akku – die Kapazität sinkt. Prozessor, Display und Kamera altern dagegen kaum. Ein frischer Akku stellt genau das wieder her, was nachgelassen hat. Ab 18. Februar 2027 schreibt die EU-Batterieverordnung vor, dass Akkus in Handys und Tablets grundsätzlich vom Nutzer selbst tauschbar sein müssen – mit Ausnahmen für besonders langlebige, wasserdichte Geräte.",
+   "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Preis für den Akkutausch je nach Modell und Anbieter sehr verschieden; hier nicht beziffert. Neugerät oft ein Vielfaches."},
+   "zeit": {"ueblich_min": null, "kniff_min": null},
+   "kaufen": [],
+   "grenzen": "Lohnt nicht, wenn das Handy bald keine Sicherheits-Updates mehr bekommt oder andere Teile defekt sind. Viele aktuelle Premium-Handys fallen unter die Ausnahmen der Verordnung und bleiben verklebt. Billige Nachbau-Akkus können schwächer oder unsicher sein.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Verklebte Akkus nicht selbst heraushebeln: Ein beschädigter Lithium-Akku kann brennen. Aufgeblähte Akkus nicht weiter laden, nicht durchstechen und zur Sammelstelle bringen. Selbst tauschen nur, wenn das Gerät dafür gebaut ist.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Stiftung Warentest: EU-Batterieverordnung – austauschbare Akkus bald Pflicht", "url": "https://www.test.de/EU-Batterieverordnung-Austauschbare-Akkus-sind-bald-Pflicht-6321797-0/"},
+    {"titel": "futurezone: EU-Batterieverordnung – Fragen und Antworten", "url": "https://futurezone.at/netzpolitik/eu-batterie-verordnung-austauschbar-akku-pflicht-smartphone-tablet-fragen-antworten/402531319"},
+    {"titel": "vol.at: Nicht alle Geräte brauchen Wechselakkus", "url": "https://www.vol.at/neue-entscheidung-der-eu-nicht-alle-geraete-brauchen-wechselakkus/10324976"},
+    {"titel": "Wikipedia: Lithium-Ionen-Akkumulator (Alterung)", "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  }
+ ]
+}

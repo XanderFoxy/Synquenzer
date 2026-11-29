@@ -168,6 +168,9 @@ function abhoerer(s, erg, a0) {
     if (!url[k] || !ctx) return null;
     if (E[k]) { if (E[k].src !== url[k]) { E[k].el.src = url[k]; E[k].src = url[k]; } return E[k]; }
     const el = new Audio(); el.preload = 'auto'; el.src = url[k];
+    // Unterbrechung durch das System (Anruf, Siri, Mitteilung mit Ton, Kopfhörer ab): Element steht wirklich still → als Pause übernehmen,
+    // Stelle merken; Abspielen geht dann an derselben Stelle weiter (vorher zeigte der Knopf weiter „Pause“, und erst zwei Tipps halfen)
+    el.addEventListener('pause', () => { if (spielt && el.paused && !el.ended && k === ref()) unterbrochen(); });
     const q = ctx.createMediaElementSource(el), g = ctx.createGain(), an = ctx.createAnalyser(); an.fftSize = 4096; g.gain.value = 0;
     q.connect(an); q.connect(g); g.connect(ctx.destination);
     return (E[k] = { el, g, an, src: url[k] });
@@ -191,7 +194,11 @@ function abhoerer(s, erg, a0) {
     const sp = db(p); hold = Math.max(hold, sp);
     cb?.({ pos: pos(), lautheit: -0.691 + 10 * Math.log10(ring.reduce((x, y) => x + y, 0) / ring.length + 1e-12), spitze: sp, spitzeMax: hold });
   }
-  function bau() { ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'playback' }); for (const k of ['vorher', 'nachher', 'dein', 'solo']) kanal(k); pegel(); }
+  function unterbrochen() { if (!spielt) return; off = pos(); halt(); cb?.({ pos: off, unterbrochen: true }); }
+  function bau() {
+    ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'playback' }); for (const k of ['vorher', 'nachher', 'dein', 'solo']) kanal(k); pegel();
+    const c = ctx; c.onstatechange = () => { if (ctx === c && spielt && c.state !== 'running' && c.state !== 'closed') unterbrochen(); };   // iOS: 'interrupted' / 'suspended'
+  }
   async function neuStart() { const war = spielt; if (war) { off = pos(); halt(); } for (const k of ['vorher', 'nachher', 'dein', 'solo']) kanal(k); pegel(); if (war) { await starte(); spielt = true; uhr = setInterval(messe, 100); } }
   function rechne() {   // neue Auswahl: im Hintergrund genau rechnen; bis dahin läuft die letzte Fassung weiter
     clearTimeout(warte); const k = JSON.stringify(a);

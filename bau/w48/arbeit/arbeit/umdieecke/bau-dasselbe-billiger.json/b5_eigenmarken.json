@@ -1,0 +1,99 @@
+{
+ "unterthema": {"id": "eigenmarken", "titel": "Eigenmarke statt Marke", "beschreibung": "Wer dahintersteckt, wie man es erkennt – und wo Tests gleiche Qualität zeigen."},
+ "kniffe": [
+  {
+   "id": "db20", "unterthema": "eigenmarken",
+   "titel": "Der Hersteller-Code im Oval",
+   "ziel": "Herausfinden, ob ein billiges Milch-, Käse- oder Wurstprodukt aus demselben Betrieb kommt wie die Marke.",
+   "ueblicher_weg": "Zur Marke greifen, weil man nicht weiß, wer die Eigenmarke herstellt.",
+   "kniff": "Auf tierischen Lebensmitteln das kleine Oval mit Buchstaben und Zahlen suchen (z. B. „DE BY 123 EG“). Es nennt den Betrieb, der das Produkt zuletzt verarbeitet oder verpackt hat – bei Marke und Eigenmarke vergleichbar.",
+   "schritte": [
+    "Auf Joghurt, Käse, Wurst oder Butter das ovale Kennzeichen suchen.",
+    "Länderkürzel, Bundesland-Kürzel und Betriebsnummer notieren.",
+    "Mit dem Oval auf der Markenpackung vergleichen.",
+    "Bei Bedarf die Nummer in der amtlichen Liste zugelassener Betriebe nachschlagen."
+   ],
+   "warum": "Für Lebensmittel tierischer Herkunft schreibt das EU-Recht dieses Identitätskennzeichen vor. Es steht für den zugelassenen Betrieb, nicht für die Marke. Steht auf zwei Packungen dieselbe Nummer, kommen sie aus demselben Werk. Viele Markenhersteller produzieren auch für Handelsmarken. Tests von Verbraucher-Magazinen finden bei Eigenmarken in der Regel eine Qualität auf Markenniveau.",
+   "kosten": {"ueblich_eur": null, "kniff_eur": null, "hinweis": "Die Ersparnis hängt vom Produkt ab; Eigenmarken sind meist deutlich günstiger als die Marke. Kein verlässlicher Durchschnittswert belegt."},
+   "zeit": {"ueblich_min": null, "kniff_min": 2},
+   "kaufen": [],
+   "grenzen": "Gleicher Betrieb heißt nicht gleiches Rezept: Werke stellen oft mehrere Varianten mit anderer Zusammensetzung her – Zutatenliste und Nährwerte vergleichen. Das Oval gibt es nur bei tierischen Lebensmitteln; bei Nudeln, Süßigkeiten oder Drogeriewaren hilft höchstens die Angabe „Hergestellt für …“ mit Adresse.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "LGL Bayern: Identitätskennzeichen bei tierischen Lebensmitteln", "url": "https://www.lgl.bayern.de/lebensmittel/kennzeichnung/echtheit_herkunft/et_identitaetskennzeichen_tierische_lm.htm"},
+    {"titel": "Verbraucherzentrale: Zahlen, Zeichen, Codes und Siegel", "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/zahlen-zeichen-codes-und-siegel-8382"},
+    {"titel": "Stiftung Warentest: Genusstauglichkeitszeichen – was bedeutet es?", "url": "https://www.test.de/Genusstauglichkeitszeichen-Was-bedeutet-eigentlich-dieses-Zeichen-19555-0/"},
+    {"titel": "Stuttgarter Zeitung: Wer hinter der Eigenmarke steckt", "url": "https://www.stuttgarter-zeitung.de/wirtschaft/aldi-lidl-oder-edeka-wie-kunden-erkennen-wer-hinter-der-eigenmarke-steckt-78857451.html"},
+    {"titel": "Öko-Test: Markenartikel vs. Eigenmarken – die Qualität stimmt in der Regel", "url": "https://www.oekotest.de/essen-trinken/Markenartikel-vs-Eigenmarken-vom-Discounter-Die-Qualitaet-stimmt-in-der-Regel_98128_1.html"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": true
+  },
+  {
+   "id": "db21", "unterthema": "eigenmarken",
+   "titel": "Günstige Sonnencreme schützt genauso",
+   "ziel": "Zuverlässigen Sonnenschutz für Familie und Urlaub kaufen.",
+   "ueblicher_weg": "Teure Markensonnencreme kaufen, weil der höhere Preis mehr Schutz verspricht.",
+   "kniff": "Eine günstige Sonnencreme mit gutem aktuellem Testergebnis nehmen. Unter den Testsiegern der Verbrauchertester sind regelmäßig preiswerte Eigenmarken.",
+   "schritte": [
+    "Aktuelles Testergebnis nachsehen (Verbraucher-Testmagazine, jährlich im Frühsommer).",
+    "Lichtschutzfaktor passend zu Hauttyp und Reiseziel wählen.",
+    "Genug Creme kaufen – sparsames Auftragen senkt den Schutz stark.",
+    "Großzügig eincremen und nach dem Baden und Abtrocknen nachcremen."
+   ],
+   "warum": "Den Schutz liefern UV-Filter. In der EU dürfen dafür nur Stoffe aus einer festen Liste verwendet werden – günstige und teure Cremes greifen auf denselben Vorrat zurück. Ob der angegebene Lichtschutzfaktor erreicht wird, prüfen Tester im Labor. Dabei fallen mal teure, mal billige Produkte durch; ein Zusammenhang mit dem Preis zeigt sich nicht.",
+   "kosten": {"ueblich_eur": 21.52, "kniff_eur": 1.46, "hinweis": "Pro 100 ml: Spanne im Sonnenschutz-Test der Stiftung Warentest 1,46–21,52 €. Gute Produkte gibt es am unteren Ende der Spanne."},
+   "zeit": {"ueblich_min": 2, "kniff_min": 5},
+   "kaufen": [
+    {"was": "Sonnencreme LSF 30 oder 50 (Eigenmarke)", "wo": "Drogerie oder Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Sonnencreme+LSF+50"}
+   ],
+   "grenzen": "Billig ist nicht automatisch gut – auch günstige Cremes fallen manchmal durch. Ein Test prüft einzelne Proben; Rezepturen können sich ändern. Teurere Produkte punkten manchmal mit Hautgefühl oder Duft, nicht mit Schutz. „Wasserfest“ heißt nur: Nach zweimal Baden ist noch etwa die Hälfte des Schutzes da.",
+   "gefahr": "vorsicht",
+   "sicherheitshinweis": "Sonnencreme ist nur ein Teil des Schutzes: Mittagssonne meiden, Kleidung, Hut und Schatten nutzen. Für Babys und Kleinkinder gelten eigene Regeln – ärztlich fragen.",
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Stiftung Warentest: Sonnenschutzmittel im Test", "url": "https://www.test.de/thema/sonnenschutzmittel/"},
+    {"titel": "Blick: Günstigste Sonnencreme schlägt im Test teure Marken (Juni 2025)", "url": "https://www.blick.ch/wirtschaft/preis-und-qualitaet-die-guenstigste-sonnencreme-schlaegt-im-test-teure-marken-id22142551.html"}
+   ],
+   "beleg": "geprüft",
+   "beleg_hinweis": "Dass alle in der EU verkauften Cremes UV-Filter aus derselben zugelassenen Liste nutzen, ist allgemeines Fachwissen (EU-Kosmetikrecht), hier nicht eigens mit Quelle belegt.",
+   "beste_wahl": false
+  },
+  {
+   "id": "db22", "unterthema": "eigenmarken",
+   "titel": "Waschpulver der Eigenmarke",
+   "ziel": "Weiße und helle Wäsche sauber bekommen.",
+   "ueblicher_weg": "Das bekannte Markenwaschmittel kaufen: etwa 34 Cent pro Waschgang.",
+   "kniff": "Ein Vollwaschmittel-Pulver der Drogerie- oder Discounter-Eigenmarke nehmen. Im Test 2025 wuschen solche Pulver für 16 Cent pro Waschgang sogar etwas besser als ein Markenprodukt für 34 Cent.",
+   "schritte": [
+    "Für Weißes und Helles ein Vollwaschmittel als Pulver wählen, für Buntes ein Colorwaschmittel.",
+    "Wasserhärte beim Wasserversorger erfragen.",
+    "Nach Härte und Verschmutzung dosieren – nicht nach Gefühl.",
+    "Messbecher behalten und immer gleich dosieren."
+   ],
+   "warum": "Ein Vollwaschmittel besteht aus denselben Bausteinen: Tenside lösen Schmutz, Enzyme zerlegen Eiweiß, Stärke und Fett, Bleiche entfernt Obst- oder Teeflecken, Enthärter binden Kalk. Pulver kann Sauerstoffbleiche enthalten, flüssige Mittel nicht – deshalb schneiden Pulver bei Flecken oft besser ab. Diese Bausteine gibt es bei Eigenmarken genauso.",
+   "kosten": {"ueblich_eur": 0.34, "kniff_eur": 0.16, "hinweis": "Pro Waschgang (Stiftung Warentest 4/2025): Eigenmarken-Pulver 16 Cent, Note 1,6; Marken-Universalmittel 34 Cent, Note 1,9."},
+   "zeit": {"ueblich_min": 1, "kniff_min": 1},
+   "kaufen": [
+    {"was": "Vollwaschmittel-Pulver (Eigenmarke)", "wo": "Drogerie oder Supermarkt", "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=Vollwaschmittel+Pulver"}
+   ],
+   "grenzen": "Vollwaschmittel mit Bleiche können Buntes ausbleichen – für farbige Wäsche Colorwaschmittel, für Wolle und Seide Feinwaschmittel nehmen. Testergebnisse gelten für die geprüfte Rezeptur; Eigenmarken wechseln manchmal den Hersteller.",
+   "gefahr": "keine",
+   "sicherheitshinweis": null,
+   "mythos": false,
+   "bild": null,
+   "quellen": [
+    {"titel": "Stiftung Warentest: Vollwaschmittel im Test", "url": "https://www.test.de/thema/waschmittel/"},
+    {"titel": "Stiftung Warentest: Waschmittel – Pulver ist besser", "url": "https://www.test.de/Waschmittel-Pulver-ist-besser-4324833-0"},
+    {"titel": "Heidelberg24: Eigenmarken-Waschmittel schlägt Markenprodukte (Test 4/2025)", "url": "https://www.heidelberg24.de/verbraucher/einkauf-test/denkmit-waschmittel-test-schlaegt-teure-markenprodukte-94516317.html"},
+    {"titel": "Öko-Test: Was kostet eigentlich einmal Wäschewaschen?", "url": "https://www.oekotest.de/geld-versicherungen/1x-Waeschewaschen-Was-kostet-das-eigentlich_13395_1.html"}
+   ],
+   "beleg": "geprüft",
+   "beste_wahl": false
+  }
+ ]
+}
