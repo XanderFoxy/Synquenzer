@@ -26,3 +26,8 @@ Messskript schreiben + laufen lassen
   Ref-Skizze D&B: Trennung → +20,7, lok32 ×1,58, Detail ×1,7, Haut −30 %.
   Schärfe 1 Tipp (Vorschau): fein ×1,06–1,10, dY 0,5 → unsichtbar; USM in Vorschau-Pixeln: fein ×1,47–1,57.
 - [ ] 12-MP-Lauf läuft im Hintergrund → plan10/mess-10.json, lauf.log
+- [x] Recherche (kurz): Curves-D&B mit Füllmethode Luminanz, Makro/Mikro-D&B, Frequenztrennung (fstoppers/slrlounge/creativelive/adobe);
+  großradiger USM 30–100 px / 5–20 % (Wikipedia Unsharp masking); Lightroom-Masken Personen: Gesichtshaut, Körperhaut, Brauen,
+  Augenweiß, Lippen, Zähne, Haare, Kleidung + Motiv/Himmel/Hintergrund/Objekte (helpx.adobe.com mask-with-ai).
+  „Freaky Details“-Ablauf per Suche NICHT belegt → nur als Mathematik beschreiben (kantenerhaltende Basis/Detail-Zerlegung:
+  Durand&Dorsey 2002, Farbman 2008, Paris 2011 Local Laplacian, Aubry 2014, He 2010 Guided Filter, Chen 2016 Bilateral Guided Upsampling).

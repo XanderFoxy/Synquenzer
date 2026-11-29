@@ -1,0 +1,60 @@
+{
+"land": "Sudan", "iso2": "SD",
+"referenz": {
+ "name_des_gerichts": "Kisra mit Okra-Eintopf",
+ "schon_vorhanden": true,
+ "warum": "Für den Sudan gibt es kein offiziell festgelegtes Nationalgericht. Kisra, das hauchdünne gesäuerte Sorghumbrot mit Mulah (Eintopf), steht als Referenz, weil es das tägliche Grundessen des Landes ist. Ehrlich zum Streit: Ebenso oft gilt Ful Medames als sudanesisches Nationalessen – es wird im Sudan täglich gegessen und steht in dieser Sammlung bei Ägypten. Ergänzt werden Asida mit Mulah Ahmar und der Auberginensalat Salata Aswad.",
+ "quelle": ["Sudanese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Sudanese_cuisine", "Kisra – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kisra"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Asida mit Mulah Ahmar (Teigkloß mit roter Hackfleischsoße)",
+  "original": "ʿAṣīda bi-mulāḥ aḥmar (عصيدة بملاح أحمر)",
+  "kurz": "Ein fester, glatter Kloß aus gekochtem Mehlteig in der Mitte einer Schüssel, ringsum eine würzige rote Soße aus Hackfleisch, Tomaten und Zwiebeln – gegessen mit der rechten Hand.",
+  "herkunft": "Asida, ein fester Teig aus in kochendes Wasser eingerührtem Mehl, ist in der ganzen arabischen Welt verbreitet, besonders aber im Sudan, im Jemen und in Nordafrika. Im Sudan wird Asida aus Weizen- oder Sorghummehl mit einem Mulah, einem Eintopf, gegessen; besonders beliebt ist Mulah Ahmar, eine rote Hackfleischsoße. Andere Mulahs werden mit Weika, getrockneter, gemahlener Okra, gebunden. Asida wird oft zu religiösen Festen wie dem Prophetengeburtstag (Mawlid) und zu Eid gegessen.",
+  "urrezept": "Mehl wird nach und nach in kochendes Wasser gerührt, bis ein zäher, glatter Teig entsteht, der in eine Schale gedrückt und auf eine Platte gestürzt wird. Für Mulah Ahmar werden Zwiebeln in Öl lange geschmort, Hackfleisch, Tomatenmark, Knoblauch und Gewürze kommen dazu, und alles kocht zu einer dicken roten Soße ein.",
+  "heute": "In Städten wird Asida oft aus Weizenmehl gemacht; das säuerliche Sorghum-Asida ist auf dem Land verbreiteter.",
+  "echt_tipps": ["Das Mehl portionsweise einstreuen und kräftig mit einem Holzlöffel schlagen, damit keine Klümpchen entstehen", "Asida in einer geölten Schale formen und auf die Platte stürzen", "Für das Mulah die Zwiebeln sehr lange und weich schmoren", "Die Soße ringsum gießen, nicht darüber"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|l|Wasser", "400|g|Weizenmehl (oder halb Sorghummehl)", "1|TL|Salz (Asida)", "1|EL|Öl (für die Form)", "4|EL|Öl (Soße)", "3|Stück|Zwiebeln, fein gehackt", "400|g|Rinderhack", "3|Zehen|Knoblauch, gehackt", "3|EL|Tomatenmark", "2|Stück|Tomaten, gewürfelt", "1|TL|Koriander, gemahlen", "1|TL|Kreuzkümmel, gemahlen", "1|TL|Chilipulver", "400|ml|Wasser (Soße)", "1.5|TL|Salz (Soße)"],
+  "portionen": 4,
+  "schritte": [
+   "Für das Mulah die Zwiebeln im Öl bei kleiner Hitze 20 Minuten weich und goldbraun schmoren.",
+   "Hackfleisch zugeben und krümelig braten, Knoblauch, Tomatenmark, Tomaten und Gewürze zugeben und 5 Minuten rösten.",
+   "Wasser und Salz zugeben und 25 Minuten zu einer dicken roten Soße einkochen.",
+   "Für die Asida Wasser mit Salz aufkochen. Mehl portionsweise einstreuen und mit einem kräftigen Holzlöffel schlagen, bis ein zäher, glatter Teig entsteht; bei kleiner Hitze 5 Minuten weiterrühren.",
+   "Teig in eine geölte Schale drücken und auf eine tiefe Platte stürzen.",
+   "Mulah rund um die Asida gießen und sofort servieren."
+  ],
+  "zeit_min": 70, "schwierigkeit": "mittel",
+  "quellen": ["Asida – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Asida", "Sudanese cuisine – Wikipedia (englisch), Abschnitt Soups and stews|https://en.wikipedia.org/wiki/Sudanese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der arabischen Welt und Nordostafrikas kaum bekannt."
+ },
+ {
+  "name": "Salata Aswad (Auberginensalat mit Erdnussbutter)",
+  "original": "Salaṭa aswad (سلطة أسود), auch Salata aswad bi zabadi",
+  "kurz": "Gebratene oder gegrillte Auberginen, zerdrückt mit Erdnussbutter, Chili, Knoblauch und Zitrone – erinnert an Baba Ghanoush, aber mit Erdnuss statt Sesam.",
+  "herkunft": "Salata Aswad, „schwarzer Salat“, ist einer der bekanntesten Salate des Sudan. Er erinnert an das levantinische Baba Ghanoush, nimmt aber statt Tahina Erdnussbutter oder zerstoßene Erdnüsse – Erdnüsse werden im Sudan in großem Umfang angebaut und kommen in vielen Gerichten vor, etwa auch im Salat Dakwa. Manchmal wird Joghurt untergerührt.",
+  "urrezept": "Auberginen werden gebraten oder über dem Feuer geröstet, zerdrückt und mit Erdnussbutter, Knoblauch, Chili, Zitronensaft, Salz und Gewürzen vermengt.",
+  "heute": "Oft mit Joghurt verfeinert und als Beilage zu Fleisch, Brot oder Ful serviert.",
+  "echt_tipps": ["Ungesüßte Erdnussbutter verwenden", "Auberginen gut bräunen, das gibt die dunkle Farbe und den Namen", "Mit Zitronensaft kräftig säuern", "Etwas Joghurt macht ihn milder"],
+  "beruehmte_versionen": [],
+  "zutaten": ["2|Stück|Auberginen (etwa 700 g)", "4|EL|Öl", "3|EL|ungesüßte Erdnussbutter", "2|Zehen|Knoblauch, gepresst", "1|Stück|grüne Chili, fein gehackt", "3|EL|Zitronensaft", "0.5|TL|Kreuzkümmel, gemahlen", "3|EL|Joghurt (nach Wunsch)", "1|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Auberginen in Scheiben schneiden und im Öl portionsweise auf beiden Seiten dunkelbraun und weich braten (oder im Ganzen über der Flamme rösten und schälen).",
+   "Auberginen mit einer Gabel grob zerdrücken.",
+   "Erdnussbutter mit Zitronensaft und 2 EL Wasser glatt rühren.",
+   "Erdnussmischung, Knoblauch, Chili, Kreuzkümmel, Salz und nach Wunsch Joghurt unter die Auberginen mischen.",
+   "Abschmecken und mit Brot servieren."
+  ],
+  "zeit_min": 35, "schwierigkeit": "leicht",
+  "quellen": ["Sudanese cuisine – Wikipedia (englisch), Salata aswad|https://en.wikipedia.org/wiki/Sudanese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb des Sudan kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

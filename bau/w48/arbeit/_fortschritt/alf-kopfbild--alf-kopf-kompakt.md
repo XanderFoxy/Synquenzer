@@ -7,3 +7,6 @@
 - ERLEDIGT: zeichne_alf.py: szene(pre), buehne() = altes Motiv (byte-gleich mit 69fd2bb7), fernseher() -> themen/alf-motiv-fernseher.svg (480x340, Holzgehäuse, Knöpfe, Szene im Schirm, Funkwellen an der Antenne). Icon + andere Motive unverändert (md5 geprüft). Sicherung der Vorher-Dateien: scratchpad/arbeit/alf-kopf/vorher/.
 - Vorher-Messung: alt(69fd2bb7) hoch 200px (22%), quer 175px, falt 200px; Stand vor Korrektur hoch 368px (40%), quer 236px, falt 400px.
 - Nächster Schritt: Sichtprüfung TV-Motiv, dann alf.json extra_css (TV-Rahmen-CSS raus, quer flacher), adapter_alf.py Motiv in Bereich folgen.
+- ERLEDIGT: themen/alf.json extra_css neu (Skript scratchpad/arbeit/alf-kopf/setze_css.py; TV-Rahmen-CSS raus, Kopf wie früher, quer flacher mit Titel links/Untertitel rechts, .motiv svg.alf-tv max 560px). adapter_alf.py: Motiv „fernseher“ oben im Bereich folgen.
+- Gebaut: python3 -I bau-werkzeug/baue.py . alf -> Fassung 1.0-61c5da10, node --check ok.
+- Nächster Schritt: Messung nachher (miss.js, Server Port 8944 auf fanseiten), Prüfbilder ansehen.

@@ -65,3 +65,5 @@
 - Herbst 2026 (Newsroom PDF "von cold bis cozy"): Winter Spiced Latte, Matcha Blueberry, Cozy Pink, Popcorn Latte; teils Iced, teils Red Bull Zero
 - Mezzo Mix / Schorle: nicht bestätigt (Adelholzener Apfelschorle 0,5 l hat eigene DE-Produktseite 7344)
 - Softeis-Fakten (Taylor Company, taylor-company.com/what-is-soft-serve-overrun-and-why-does-it-matter/ + hard-ice-cream-vs-soft-serve): Ausgabe ca. 18–25 °F (≈ −8 bis −4 °C), Aufschlag (Overrun) meist 35–45 %, Softeis selten > 6 % Fett
+- Pink Dragonfruit & Sprite DE (product/pink-dragonfruit-sprite.html, …-sprite-zero.html): Guave, Yuzu, pinke Drachenfrucht; getrocknete Drachenfruchtstücke geben Farbe
+- heute.at 120211007 "Nach 34 Jahren" -> USA frittierte Apple Pie zeitweise zurück ab 23. Juni (1992+34 = 2026)

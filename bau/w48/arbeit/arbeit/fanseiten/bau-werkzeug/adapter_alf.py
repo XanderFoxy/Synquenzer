@@ -127,6 +127,8 @@ def baue(a, info):
 
     f = a['folgen_staffeln']
     B = S.bereich('folgen', 'Folgen & Staffeln', '4 Staffeln, besondere Folgen', 'fernseher')
+    # 29.11.: Die Fernseher-Szene war kurz das Kopfbild (zu groß) – jetzt hier als Motiv-Karte, oben wieder das kompakte Bild von vorher.
+    B.block('motiv', svg=motiv('fernseher'), text='Eigene Zeichnung, kein Serienbild: So fängt alles an – Melmac zerbricht, ALF folgt einem Amateurfunk-Signal zur Erde und kracht mit seinem Raumschiff in die Garage der Tanners.')
     B.block('tabelle', titel='Die vier Staffeln', kopf=['Staffel', 'Folgen', 'Lief in den USA', 'US-Rang'],
             zeilen=[[str(u['staffel']), str(u['folgen']), u['us_zeitraum'], str(u['us_rang'])] for u in f['ueberblick']],
             q=S.q(Q(f['quellen'])))
