@@ -26,3 +26,6 @@ Stand: Start 29.11.
 ## Stand 3 (AT fertig)
 - FERTIG: AT.json (Referenz Wiener Schnitzel vorhanden; 6 neu: Tafelspitz, Kaiserschmarrn, Apfelstrudel, Saftgulasch, Speckknödel, Marillenknödel; 2 Korrekturen Sachertorte nord_ost)
 - Nächster: CH (Raclette, Zürcher Geschnetzeltes, Birchermüesli), dann LI, LU
+## Stand 4 (CH fertig)
+- FERTIG: CH.json (Referenz Fondue vorhanden, Umfrage 2015 Statista; 3 neu: Raclette, Zürcher Geschnetzeltes, Birchermüesli)
+- Nächster: LI (Widerspruch Ribel/Käsknöpfle), LU, BE, NL, FR, MC, AD
