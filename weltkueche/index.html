@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Weltküche – ein Gericht aus jedem Land</title>
-<meta name="description" content="Von jedem Land das typische Nationalgericht: woher es kommt, wer es berühmt machte, das Ur-Rezept, was heute daraus wurde – mit Portionsrechner und Kochmodus.">
+<meta name="description" content="Von jedem Land das Gericht des Landes und mehr: woher es kommt, wer es berühmt machte, das Ur-Rezept, was heute daraus wurde – mit Portionsrechner und Kochmodus.">
 <meta name="theme-color" content="#fbf4e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1d1611" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -61,18 +61,21 @@
   <symbol id="i-buch" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15.5H5.5A1.5 1.5 0 0 1 4 18z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15.5h5.5A1.5 1.5 0 0 0 20 18z"/></symbol>
   <symbol id="i-stern" viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L12 16.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></symbol>
   <symbol id="i-heute" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8 13.5h3v3H8z" class="voll"/></symbol>
+  <symbol id="i-herz" viewBox="0 0 24 24"><path d="M12 20.2c-.5 0-7.6-4.5-8.8-9.3-.8-3.2 1.2-6.2 4.3-6.2 2 0 3.5 1.1 4.5 2.7 1-1.6 2.5-2.7 4.5-2.7 3.1 0 5.1 3 4.3 6.2-1.2 4.8-8.3 9.3-8.8 9.3z"/></symbol>
+  <symbol id="i-plakette" viewBox="0 0 24 24"><circle cx="12" cy="9.6" r="6.4"/><path d="M8.7 14.9l-1.9 6.3 5.2-2.5 5.2 2.5-1.9-6.3"/><path d="M12 6.3l1.05 2.15 2.35.33-1.7 1.66.4 2.35L12 11.68l-2.1 1.1.4-2.34-1.7-1.66 2.35-.33z" class="voll"/></symbol>
+  <symbol id="i-raster" viewBox="0 0 24 24"><rect x="4" y="4" width="6.6" height="6.6" rx="1.6"/><rect x="13.4" y="4" width="6.6" height="6.6" rx="1.6"/><rect x="4" y="13.4" width="6.6" height="6.6" rx="1.6"/><rect x="13.4" y="13.4" width="6.6" height="6.6" rx="1.6"/></symbol>
   <symbol id="i-welt" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5M12 3.5C9.4 5.9 8.2 8.7 8.2 12s1.2 6.1 3.8 8.5"/></symbol>
 </svg>
 
 <a class="sprung" href="#ansicht">Zum Inhalt</a>
-<header class="kopf" id="kopf">
+<header class="kopf auf-start" id="kopf">
   <a class="kopf-knopf" id="zurueck" href="#/" aria-label="Zurück" hidden><svg><use href="#i-zurueck"/></svg></a>
   <a class="kopf-marke" id="marke" href="#/" aria-label="Weltküche, Startseite">
     <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" class="logo-grund"/><path d="M15.6 13.2c-1.4-1.7 1.4-2.8 0-4.9M20 12.4c-1.4-1.7 1.4-2.8 0-4.9M24.4 13.2c-1.4-1.7 1.4-2.8 0-4.9" class="logo-dampf"/><path d="M11 17.4v6.6a7.2 7.2 0 0 0 7.2 7.2h3.6a7.2 7.2 0 0 0 7.2-7.2v-6.6z" class="logo-topf"/><path d="M9.2 17.4h21.6M11 20.2H8.4M29 20.2h2.6" class="logo-rand"/><path d="M20 18.4v12.2M16 18.6c-.9 4-.8 8.6 1.3 12M24 18.6c.9 4 .8 8.6-1.3 12M11.6 23.4h16.8" class="logo-welt"/></svg>
     <span class="kopf-titel"><b>Weltküche</b><small>ein Gericht aus jedem Land</small></span>
   </a>
   <span class="kopf-seitentitel" id="seitentitel"></span>
-  <a class="kopf-knopf merk-knopf" id="merkliste-knopf" href="#/merkliste" aria-label="Merkliste"><svg><use href="#i-merken"/></svg><span class="zaehler" id="merk-zahl" hidden>0</span></a>
+  <a class="kopf-knopf merk-knopf" id="merkliste-knopf" href="#/favoriten" aria-label="Meine Favoriten"><svg aria-hidden="true"><use href="#i-herz"/></svg><span class="merk-wort" aria-hidden="true">Favoriten</span><span class="zaehler" id="merk-zahl" hidden>0</span></a>
 </header>
 <div class="offline-hinweis" id="offline" hidden>Offline – schon geöffnete Gerichte gehen weiter</div>
 
@@ -80,7 +83,7 @@
   <section id="start" class="ansicht-start">
     <div class="held">
       <h1 class="held-titel">Was man einmal im Leben probiert haben muss</h1>
-      <p class="held-text">Von jedem Land das typische Nationalgericht: woher es kommt, wer es berühmt machte, das Ur-Rezept und was heute daraus wurde.</p>
+      <p class="held-text">Von jedem Land das Gericht des Landes und was man dort sonst gern isst: woher es kommt, wer es berühmt machte, das Ur-Rezept und was heute daraus wurde.</p>
       <p class="held-zahlen" id="zahlen">&nbsp;</p>
     </div>
     <div class="werkzeug" id="werkzeug">
@@ -100,12 +103,13 @@
     <footer class="fuss" id="fuss"></footer>
   </section>
   <section id="seite" class="ansicht-gericht" hidden></section>
+  <section id="land" class="ansicht-land" hidden></section>
   <section id="merk" class="ansicht-merk" hidden></section>
   <noscript><p class="hinweis-box">Diese App braucht JavaScript.</p></noscript>
 </main>
 
 <div class="aktionsleiste" id="aktionsleiste" hidden>
-  <button type="button" class="aktion-merken" id="aktion-merken" aria-pressed="false"><svg aria-hidden="true"><use href="#i-merken"/></svg><span>Merken</span></button>
+  <button type="button" class="aktion-merken" id="aktion-merken" aria-pressed="false"><svg aria-hidden="true"><use href="#i-herz"/></svg><span>Zu Favoriten</span></button>
   <button type="button" class="aktion-kochen" id="aktion-kochen"><svg aria-hidden="true"><use href="#i-topf"/></svg><span>Kochmodus starten</span></button>
 </div>
 
