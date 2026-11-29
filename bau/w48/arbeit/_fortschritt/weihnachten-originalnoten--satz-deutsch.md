@@ -31,3 +31,6 @@ Nächster Schritt: werkzeug/satz.py schreiben
 - Eigene Prüfung 0 Fehler; einlesen.js 0 Fehler (_bau/original-deutsch/parser-test-ergebnis.txt); Bau-Bericht _bau/original-deutsch/bau-bericht.json
 - Ros original: Einklang Alt/Tenor (T. 3/4 und 8/9) = original, im Kopf vermerken
 Nächster Schritt: music21-Prüflauf (venv-m21), Sichtprüfung, dann deutsch.json
+## Stand 5
+- music21-Prüflauf 0 Probleme (_bau/original-deutsch/m21-pruefung.json); Sichtprüfung mit Notensatz der Klavier-App (sicht/*.png, nur für mich): Stille Nacht orig, Ros orig, Kling std, Tannenbaum std ok
+Nächster Schritt: werkzeug/json_bauen.py -> daten/noten/original/deutsch.json

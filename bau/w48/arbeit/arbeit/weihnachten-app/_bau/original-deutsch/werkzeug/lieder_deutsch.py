@@ -243,7 +243,7 @@ LIEDER.append(lied(
     'Satz: Michael Praetorius (1609); Melodie: Speyer 1599', 'Speyerer Gebetbuch (1599) / Praetorius (1609)', '1609',
     'Vierstimmiger Originalsatz von Praetorius in moderner Notation (Violin-/Bassschlüssel, Taktstriche, F-Dur)',
     ROS_QUELLE,
-    'Rechte Hand Sopran + Alt, linke Hand Tenor + Bass – alle vier Stimmen notengetreu nach dem Notenbeispiel; Wiederholung ausgeschrieben.',
+    'Rechte Hand Sopran + Alt, linke Hand Tenor + Bass – alle vier Stimmen notengetreu nach dem Notenbeispiel; Wiederholung ausgeschrieben. Takt 3–4 und 8–9: Alt und Tenor singen kurz denselben Ton (c1 bzw. a) – am Klavier die Taste nur einmal anschlagen.',
     ROS_ANDERS,
     'Alt Takt 4/9: deutsches Notenbeispiel „d c4 c“, englisches „d c2“ – hier die deutsche Lesart. Originalnotation (Schlüssel, Notenwerte, '
     'Taktstriche) von 1609 nicht selbst eingesehen; modern übertragen wie im Notenbeispiel (4/4 mit Überbindungen). Tempoangabe redaktionell.',

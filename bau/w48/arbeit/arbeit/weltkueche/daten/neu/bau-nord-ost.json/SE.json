@@ -7,7 +7,16 @@
   "warum": "Ein amtliches Nationalgericht gibt es nicht. Köttbullar mit Rahmsoße, Kartoffeln und Preiselbeeren sind aber im In- und Ausland das bekannteste schwedische Gericht und stehen in jeder Liste schwedischer Nationalgerichte an erster Stelle. Ehrlich: Für Schweden selbst gehören auch das Smörgåsbord, eingelegter Hering und Feste wie das Krebsessen (kräftskiva) zum Kern ihrer Esskultur.",
   "quelle": "https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Swedish_cuisine"
  },
- "korrekturen": [],
+ "korrekturen": [
+  {
+   "gericht": "Schwedische Fleischbällchen",
+   "feld": "kurz",
+   "alt": "Kleine, zarte Fleischbällchen mit Rahmsauce, Kartoffelpüree und Preiselbeeren – süß, salzig und säuerlich in einem Bissen.",
+   "neu": "Kleine, zarte Fleischbällchen mit Rahmsauce, Kartoffelpüree und Preiselbeeren – süß, salzig und säuerlich in einem Bissen. International als ‚Swedish meatballs‘ bekannt.",
+   "grund": "Beinote zum international gängigen Namen ergänzen (einheitlich mit den neuen Einträgen).",
+   "quelle": "https://en.wikipedia.org/wiki/Swedish_cuisine"
+  }
+ ],
  "weltberuehmt_vorhandene": [
   {
    "gericht": "Schwedische Fleischbällchen",

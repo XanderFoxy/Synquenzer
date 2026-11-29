@@ -22,3 +22,6 @@ Bausteine fertig bis GE
 Bausteine fertig bis AZ; fehlt nur noch TR, dann URL-Pruefung und --final
 Bausteine fertig: alle 29 Laender (TR zuletzt). Naechste: URL-Pruefung, dann bau.py --final
 URL-Pruefung erledigt (en/de geprueft via API; nicht-en/de-Wikis durch en ersetzt, da nicht erreichbar). Naechste: Inhalts-Stichprobe, --final
+FERTIG: daten/neu/nord-ost.json geschrieben (bau.py --final), JSON mit python3 geprueft (308 KB). 29 Laender, 96 neue Gerichte, 22 Korrekturen (12 original+Schrift, 9 Dubletten, 1 kurz-Beinote). Referenz neu: AZ Plov, TR Doener Kebap. weltberuehmt neu 7, vorhanden 6.
+Bausteine: daten/neu/bau-nord-ost.json/<ISO>.txt (Quelle) -> <ISO>.json; bau.py, urlfix.py, urlpruef.py.
+Offen: ru/uk/be/bg/ka/hy/mk/sv/no/fi/pl/cs/hr/bs/is-Wikipedia + ich.unesco.org im Netz nicht erreichbar -> durch en/de-Seiten ersetzt bzw. UNESCO-URLs per Websuche bestaetigt.
