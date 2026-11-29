@@ -24,3 +24,5 @@ Notizen je App -> arbeit/speicher/alltag-notizen/NN-app.md
 - Nächster: Übersicht (push/uebersicht/index.html)
 - [x] Übersicht: nur uebersicht.thema (Z.15/813/823); Versions-Abruf relativ ../ (bricht auf eigenem Ursprung, harmlos)
 - Nächster: plan-alltag.md schreiben (Abschnitt 0 wie plan-lernen, 8 Abschnitte, Tabelle)
+- [x] FERTIG: arbeit/speicher/plan-alltag.md geschrieben (Abschnitt 0 + 8 Apps + Reihenfolge + Tabelle), Zeilen stichprobenartig geprüft
+- Nächster: sichern-einmal.sh, Antwort an Hauptsitzung

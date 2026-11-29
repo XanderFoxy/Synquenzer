@@ -70,7 +70,7 @@ spartricks.js:38-39, ausfluege.js:23-24. Alles liegt synchron im localStorage. E
 
 **Einhängepunkte**
 - Start: Der Zustand wird beim Laden gelesen, an vielen Stellen verteilt: `<head>`-Importe 588-645, `meine` 1171, `weg` 1753,
-  `nf` 2107, `bew` 2591, `kryptoLaden()` 2777, `zonen` 2791, Module bei `start()`. Deshalb Startmuster (a) aus Abschnitt 0:
+  `nf` 2108, `bew` 2591, `kryptoLaden()` 2777, `zonen` 2791, Module bei `start()`. Deshalb Startmuster (a) aus Abschnitt 0:
   bei leerem Speicher Cloud → localStorage → Hauptskript. Der beste Ort ist ein kleines Skript vor dem `<head>`-Import-Block
   (vor Zeile 588).
 - Bei Änderung: Sechs `merk`-Helfer müssten je einen Aufruf `MVSicherung.geaendert(k)` bekommen. Einfacher und robuster ist ein
