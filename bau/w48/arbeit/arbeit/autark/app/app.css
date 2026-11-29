@@ -84,12 +84,13 @@ p { margin: .4em 0; }
 /* Quer auf dem Telefon: Leiste links */
 @media (orientation: landscape) and (max-height: 560px) {
   :root { --kopf: 48px; }
-  #nav { inset: 0 auto 0 0; width: calc(84px + var(--sa-l)); grid-template-columns: 1fr; grid-auto-rows: 1fr;
-    padding: calc(var(--kopf) + 6px) 6px 6px calc(6px + var(--sa-l)); border-top: 0; border-right: 1px solid var(--rand); }
+  #nav { inset: calc(var(--kopf) + var(--sa-t)) auto 0 0; width: calc(84px + var(--sa-l)); grid-template-columns: 1fr; grid-auto-rows: 1fr;
+    padding: 6px 6px calc(6px + var(--sa-b)) calc(6px + var(--sa-l)); border-top: 0; border-right: 1px solid var(--rand); }
   #nav button { min-height: 44px; }
   #nav button b { font-size: .66rem; }
   #haupt { padding-left: calc(84px + var(--sa-l) + 16px); padding-bottom: calc(18px + var(--sa-b)); max-width: none; }
   #kopf { padding-left: calc(12px + var(--sa-l)); }
+  #toast { bottom: calc(14px + var(--sa-b)); left: calc(50% + 42px); }
   .kopf-text p { display: inline; margin-left: 8px; }
   .kopf-text h1 { display: inline; }
 }
@@ -287,12 +288,12 @@ dialog[open] { animation: auf .2s ease-out both; }
 .balken i { display: block; height: 100%; width: 100%; transform-origin: left; background: linear-gradient(90deg, var(--led-d), var(--led)); transition: transform .3s; }
 .balken.knapp i { background: linear-gradient(90deg, #6b4f12, var(--warn)); }
 .balken.zuwenig i { background: linear-gradient(90deg, #7a2630, var(--rot)); }
-.gross { font: 700 2rem/1.1 var(--mono); color: var(--led); text-shadow: 0 0 14px #39ff8840; }
+.gross { font: 700 2rem/1.1 var(--mono); color: var(--led); text-shadow: 0 0 14px #39ff8840; white-space: nowrap; min-width: 3.6em; }
 
 /* Boxen */
 .boxfakten { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .boxfakten .marke { font-weight: 500; }
-.filterleiste { position: sticky; top: calc(var(--kopf) + var(--sa-t)); z-index: 5; background: linear-gradient(var(--case) 80%, transparent); padding: 6px 0 10px; margin: 0 -2px; }
+.filterleiste { padding: 6px 0 10px; }
 .liste-ohne { list-style: none; padding: 0; margin: 4px 0; }
 .liste-ohne li { padding: 3px 0; }
 ul.punkte { margin: 4px 0; padding-left: 20px; }
@@ -300,9 +301,9 @@ ul.punkte li { margin: 3px 0; }
 
 /* Signalweg */
 .signal-svg { width: 100%; height: auto; display: block; background: #0e1013; border: 1px solid var(--rand); border-radius: 12px; }
-.signal-svg text { font: 11px -apple-system, system-ui, sans-serif; fill: var(--text); }
-.signal-svg .kl { font-size: 10px; fill: var(--leise); }
-.signal-svg .kt { font: 600 10px -apple-system, system-ui, sans-serif; }
+.signal-svg text { font: 11.5px -apple-system, system-ui, sans-serif; fill: var(--text); }
+.signal-svg .kl { font-size: 10.5px; fill: var(--leise); }
+.signal-svg .kt { font: 600 11px -apple-system, system-ui, sans-serif; }
 .signal-svg .puls { animation: blink 2.4s ease-in-out infinite; }
 .legende { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: .82rem; color: var(--leise); margin: 8px 0 0; }
 .legende i { display: inline-block; width: 22px; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }

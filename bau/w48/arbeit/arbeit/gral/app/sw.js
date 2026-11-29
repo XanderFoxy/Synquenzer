@@ -1,6 +1,6 @@
 /* Nur das Beste – Service Worker: App-Schale vorab, Bereichsdaten beim ersten Öffnen (danach offline). */
 'use strict';
-const VERSION = '20261129-809830ff';
+const VERSION = '20261129-8016cc82';
 const CACHE = 'gral-' + VERSION;
 const PFLICHT = ['./', 'index.html', 'stil.css?v=' + VERSION, 'app.js?v=' + VERSION, 'daten/index.json'];
 const EXTRA = ['manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];

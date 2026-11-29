@@ -19,7 +19,7 @@ function zeilen(name, max = 17) {
 }
 
 function knoten(x, y, w, art, name, sub, opt = {}) {
-  const z = zeilen(name, Math.floor((w - 14) / 5.9));
+  const z = zeilen(name, Math.floor((w - 14) / 6.4));
   const f = ARTFARBE[art] || 'var(--alu)';
   const dash = opt.geist ? ' stroke-dasharray="4 4"' : '';
   let t = `<g class="knoten"><rect x="${x}" y="${y}" width="${w}" height="${NH}" rx="8" fill="#16181c" stroke="${opt.geist ? '#4a515a' : '#3a4048'}"${dash}/>

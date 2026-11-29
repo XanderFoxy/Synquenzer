@@ -1,0 +1,82 @@
+{
+  "stand": "2026-11-29",
+  "suchweg": "Foren- und Erinnerungsfragen (Reddit, gutefrage, Büchertreff, Lovelybooks, Büchereule) und englische Gegenstücke per WebSearch. Gelesen und nicht wiederholt: foren.json, kataloge.json, nachtrag-2.json (Hauptfund dort: „So geht das!“/Moewig = Show Me How).",
+  "ergebnis_kurz": "Kein Forumsthread gefunden, der das Buch beschreibt. Neu und belegt: „Ich kann alles! Das Handbuch für Jungs“ und „… für Mädchen“ (Fischer Taschenbuch 2007, aus der englischen Buster-Books-Reihe „The Boys' Book / The Girls' Book – How to Be the Best at Everything“). Darin steht „Wie man ohne Streichhölzer Feuer macht“. Es passt aber nur teilweise: gezeichnete Bilder, viel Text, nur zwei deutsche Bände. „So geht das!“ bleibt der stärkste Kandidat. Ein Kachel-Cover ist bei keinem Fund belegt.",
+  "kandidaten": [
+    {
+      "reihe": "Ich kann alles! Das Handbuch für Jungs / Das Handbuch für Mädchen (deutsche Ausgabe von Buster Books „The Boys' Book“ und „The Girls' Book – How to Be the Best at Everything“)",
+      "verlag": "Fischer Taschenbuch Verlag, Frankfurt am Main (2007); Nachdruck als „Handbuch für Jungs“ / „Handbuch für Mädchen“ bei Anaconda (2017); Original Buster Books, London",
+      "jahre": "Original 2006 (Boys) und 2007 (Girls); deutsch 2007 bei Fischer; Anaconda 2017",
+      "beispieltitel": "Ich kann alles! Das Handbuch für Jungs (Dominique Enright, Guy Macdonald, Bilder Niki Catlow, übersetzt von Peter Schwertner)",
+      "isbn": "Anaconda-Ausgabe Mädchen: 978-3-7306-0510-3 (laut Suchtreffer); Fischer-ISBNs 2007 nicht belegt",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "Im Inhaltsverzeichnis steht „Wie man ohne Streichhölzer Feuer macht“ (Leseprobe, maschinell gelesen). Weitere Kapitel: Lagerfeuer anlegen, Jonglieren, Floß bauen, aus Treibsand entkommen, eine Kuh melken. Dosentelefon, Hose nähen und Toilette sind nicht belegt.",
+      "passt": "Gesammeltes Wissen als Anleitungen für Jugendliche; Feuer ohne Streichhölzer belegt; gleicher Obertitel „Ich kann alles!“ auf zwei Bänden (Jungs und Mädchen); Taschenbuch; im Englischen eine ganze Reihe mit weiteren Bänden",
+      "passt_nicht": "Bilder sind gezeichnet (Niki Catlow), keine Fotos; eher viel Text; auf Deutsch nur zwei Bände belegt; erst 2007; nicht quadratisch belegt",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Ich+kann+alles+Handbuch+f%C3%BCr+Jungs",
+      "belege": [
+        "https://www.lehmanns.ch/media/87224390",
+        "https://www.lehmanns.ch/media/87253055",
+        "https://kirkusreviews.com/book-reviews/dominique-enright/the-boys-book/print",
+        "https://teachingbooks.com/annotations.cgi?id=34275"
+      ]
+    },
+    {
+      "reihe": "So geht das! (Moewig) = Show Me How – unverändert stärkster Kandidat, Grunddaten siehe foren.json und kataloge.json",
+      "verlag": "Moewig (Edel); Original Collins Design / Weldon Owen",
+      "jahre": "2008–2013 (deutsch)",
+      "beispieltitel": "So geht das! Das ultimative Anleitungsbuch – 500 Dinge und wie man sie macht",
+      "isbn": "978-3-86803-216-1",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "Neu gefunden: Abschnitte des Originals laut Bibliothekskatalog „Make – Eat – Drink – Style – Love – Nest – Grow – Thrive – Go – Survive – Wow“. Dosentelefon, Feuer, Hose nähen und Toilette weiterhin nicht einzeln belegt (scribd-Vorschau gesperrt).",
+      "passt": "Gleicher Obertitel auf allen Bänden, quadratische Broschur, Bilder statt Text, ein Abschnitt „Survive“",
+      "passt_nicht": "Piktogramm-Zeichnungen statt Fotos; ab 2008",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=So+geht+das+ultimative+Anleitungsbuch",
+      "belege": [
+        "https://www.ahml.info/catalog/record/1897258",
+        "https://www.bookshare.org/browse/book/4959238",
+        "https://www.lesejury.de/autor/buecher/so-geht-das/9783868032161"
+      ]
+    },
+    {
+      "reihe": "Moewig-Ratgeber mit „1000“ im Titel: „Das Buch der 1000 Haushaltstips“ und „Von Apfelessig bis Zahnpasta: 1000 Haushaltstips für Leute mit wenig Zeit“",
+      "verlag": "Moewig, Rastatt",
+      "jahre": "1993 (2. Aufl.) und etwa 1998",
+      "beispieltitel": "Das Buch der 1000 Haushaltstips – 1000 nützliche Tips von A bis Z",
+      "isbn": "978-3-8118-1054-9 (laut Suchtreffer)",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "Haushalt, Wäsche, Pflanzen, Schönheit (DDB-Schlagwort Haushalt, 223 S.)",
+      "passt": "„1000“ im Titel, gesammelte Tipps, richtige Zeit, gleicher Verlag wie „So geht das!“",
+      "passt_nicht": "Nur Haushalt, keine Reihe mit Themenbänden belegt, Bildanteil unbekannt, nichts zu Feuer, Dosentelefon oder Toilette",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das+Buch+der+1000+Haushaltstips",
+      "belege": [
+        "https://www.deutsche-digitale-bibliothek.de/item/MNVJRLP2JOXWDK4DPZJOGDUSOZJ2C7KO?lang=en"
+      ]
+    },
+    {
+      "reihe": "1001 tolle Tips (Bastei-Lübbe-Taschenbuch, Reihe Ratgeber)",
+      "verlag": "Bastei Lübbe, Bergisch Gladbach",
+      "jahre": "1996",
+      "beispieltitel": "1001 tolle Tips für Haushalt, Küche, Garten, Auto und Gesundheit",
+      "isbn": "nicht belegt (Bd. 66260)",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "Haushalt, Küche, Garten, Auto, Gesundheit",
+      "passt": "„1001“ im Titel, gesammelte Tipps, 90er, Taschenbuch",
+      "passt_nicht": "Kein Basteln oder Überleben; Bildanteil unbekannt; Einzelband",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=1001+tolle+Tips",
+      "belege": [
+        "https://www.deutsche-digitale-bibliothek.de/item/KJSP7HPS7DLGFUNC55P4N2NYXSA35AVX"
+      ]
+    }
+  ],
+  "ohne_treffer_gesucht": [
+    "Reddit r/tipofmytongue, r/whatsthisbook, r/de: von der Websuche gesperrt („reddit.com not accessible“)",
+    "gutefrage, Büchertreff, Lovelybooks, Büchereule, wer-weiss-was mit Dosentelefon, Feuer ohne Feuerzeug, Toilette, Hose nähen, Reihe, Kacheln: kein passender Thread",
+    "„Dosentelefon“ + „Feuer“ + „Toilette“ zusammen in einem Buch: nichts",
+    "Englisch: tin can telephone + fire without matches + latrine + sew, How to Do Everything: nur Maker Comics (ab 2020), Handbook of Forgotten Skills (nur Englisch), Tom Brown Field Guides",
+    "Usborne und Dorling Kindersley Survival-Bücher der 90er auf Deutsch: nicht gefunden; DK „Survival für Einsteiger“ (Colin Towell) erst 2020",
+    "Parragon und Naumann & Göbel Survival- und Tipp-Bücher: nichts Passendes",
+    "„1000 Dinge“ als Buchreihe mit Themenbänden: wieder nicht gefunden"
+  ],
+  "grenzen": "WebFetch erreichte scribd.com und lehmanns.ch nicht (Host nicht freigegeben), Reddit sperrt die Websuche. Alle Angaben stammen aus Suchtreffer-Auszügen, kein Cover selbst gesehen."
+}
