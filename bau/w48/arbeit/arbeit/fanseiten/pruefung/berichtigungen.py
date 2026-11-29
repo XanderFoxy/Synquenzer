@@ -60,7 +60,11 @@ def patch_json(p):
             if BAYWATCH_Q not in s['quellen']:
                 s['quellen'].append(BAYWATCH_Q); n += 1
     if n:
-        json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1 if p.endswith('a2.json') else None)
+        if p.endswith('a2.json'):  # Teil-Datei: ein Eintrag je Zeile wie im Original
+            t = '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in d) + '\n]\n'
+        else:
+            t = json.dumps(d, ensure_ascii=False, indent=1) + '\n'
+        open(p, 'w', encoding='utf-8').write(t)
     return n
 
 for rel in DATEIEN:

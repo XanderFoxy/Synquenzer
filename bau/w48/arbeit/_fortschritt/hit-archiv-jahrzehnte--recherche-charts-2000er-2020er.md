@@ -14,3 +14,7 @@ Bereich: je Jahr 2000–2026 Nr.-1-Singles DE + Jahres-Top-10 DE
 - parse_listen.py -> nr1_alle.json (430 Nr.-1-Singles inkl. 1 aus 1999), jahr_top10.json (2000-2025 je 10)
 - baue_basis.py -> lieder_basis.json: 511 Lieder (430 Nr.1 + 81 nur Top10). Fix: 2012 Pl.5 Reckoning Song (Interpret-Fehler in Wikipedia-Liste)
 - de_titel_1.txt -> de_art.json (batch_hole.py läuft, Log de_art.log)
+- nowiki-Fix: lieder_basis.json jetzt 510 Lieder (429 Nr.1 + 81 Top10). EINGEFROREN als lieder_basis_v1.json (Nummern fest! Ergänzungen nur hinten anhängen)
+- notizen/hg_a.txt (1-129, Format nr<TAB>text), notizen/hg_b.txt (130-262, Format nr<TAB>titelanfang<TAB>text) fertig
+- de_art.json: ~260/355 geholt (429-Drosselung, läuft weiter)
+- Nächster Schritt: notizen/hg_c.txt (263-400), hg_d.txt (401-510); dann en-Artikel via langlinks
