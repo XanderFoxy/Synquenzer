@@ -254,7 +254,7 @@ K3.append({
       "gegenueber": "Frühere Vocaloid-Stimmen (2004, z. B. MEIKO) als reine Klangbibliotheken – technisch ähnlich, kommerziell schwach.",
       "beleg": "Wikipedia: Miku erschien am 31.08.2007 und war bald die meistverkaufte Software bei Amazon Japan; Yamaha-Forscherseite (Hideki Kenmochi): erste Vocaloid-Produkte verkauften sich schlecht, Miku war ein ‚beispielloser Hit‘."
     },
-    "links": [L("Crypton (Hatsune Miku)", "https://ec.crypton.co.jp/"), L("Dreamtonics (Synthesizer V)", "https://dreamtonics.com/"), L("VOCALOID (Yamaha)", "https://www.vocaloid.com/en/")]
+    "links": [L("Crypton Future Media (Hatsune Miku)", "https://www.crypton.co.jp/"), L("Dreamtonics (Synthesizer V)", "https://dreamtonics.com/"), L("VOCALOID (Yamaha)", "https://www.vocaloid.com/en/")]
   },
   "umdenken": {
     "altes_konzept": "Gesangssoftware = Werkzeug, das einen Sänger ersetzen soll.",

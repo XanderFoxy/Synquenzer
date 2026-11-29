@@ -11,3 +11,11 @@
 - Ältere StiWa: WMF Comfort Ceradur Edelstahl 99 € Testsieger (alt, 19 Pfannen 17 gut).
 - Reddit-Aggregat (gummysearch): de Buyer Mineral B + Fissler Original-Profi als Top; Demeyere/All-Clad für Edelstahl; Lodge Gusseisen günstig. Mineral B 32 cm schwer wie Gusseisen.
 - Demeyere Proline 7 28 cm: 7-Schicht bis Rand 4,8 mm, Silvinox, TriplInduc; 185-259 € (Coolblue 212,90, UVP 259).
+# Wasserfilter
+- StiWa 2022: 8 Tischfilter (Brita, BWT, Philips...) -> "Überflüssig bis schädlich", Keime in allen Kannen, Schimmel in einer, Enthärtung nach wenigen Litern kaum. test.de/Wasserfilter-im-Test-Ueberfluessig-bis-schaedlich-4840828-0/ ; Pressemitt. "Kein einziger ist empfehlenswert" 5895997. Öko-Test, VZ Hamburg ähnlich. 2015: Blei/Kupfer besser reduziert.
+- Umkehrosmose: ~3 l Leitungswasser je 1 l, Mineralien fehlen (VZ HH via utopia), Filterwechsel ~6 Mon, Membran 12-24 Mon.
+- Waterdrop G3P800: tanklos 800 GPD, NSF/ANSI 42, 53, 58, 372 (reviewed.com), waterfilterguru 9,21/10 bester tankloser RO im Labor; proprietäre Filter; 0,11-0,13 $/Gallone.
+- Carbonit Aktivkohle-Block (GFP Premium 0,3 µm) – ISWA Uni Stuttgart PFAS-Report 2026 (mit Carbonit-Kooperation, nicht unabhängig); VARIO-HP kompatibel; Herstellerangabe PFOA/PFOS EPA 4 ppt.
+- TrinkwV: ab 12.01.2026 Summe PFAS-20 0,1 µg/l, ab 12.01.2028 PFAS-4 0,02 µg/l (UBA, zdfheute).
+# Airfryer extra
+- Ninja FlexDrawer AF500EU 10,4 L, Trennwand -> 2 Zonen oder 1 MegaZone; kein Fenster, laut, schwer.

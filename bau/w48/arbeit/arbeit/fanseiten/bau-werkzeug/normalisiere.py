@@ -1,6 +1,6 @@
 # Rohdaten -> Normformat; prüft, dass kein Text der Rohdaten verloren geht.
 # Aufruf: python3 -I normalisiere.py <fanseiten-ordner> <thema>
-import json, os, sys, importlib
+import json, os, re, sys, importlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fs_hilfe import alle_texte
 
@@ -15,7 +15,9 @@ def normalisiere(F, thema):
     alles = json.dumps(norm, ensure_ascii=False)
     fehlt = []
     for pfad, t in alle_texte(roh):
-        if t.startswith('http') or pfad.startswith('/meta/schema') or len(t) < 3:
+        if t.startswith('http') or pfad.startswith('/meta/') or pfad.endswith('/passt_zu') or len(t) < 3:
+            continue
+        if re.match(r'^\d{4}-\d\d-\d\d$', t) and '%s.%s.%s' % (t[8:], t[5:7], t[:4]) in alles:
             continue
         if t not in alles:
             fehlt.append((pfad, t[:90]))

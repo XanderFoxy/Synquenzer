@@ -34,7 +34,7 @@ K1.append({
       "gegenueber": "Yamaha DX7 (1983): Dutzende Parameter über Folientasten und einen einzigen Datenschieber – berühmt für den Klang, berüchtigt für die Bedienung.",
       "beleg": "Perfect Circuit nennt die Touch-Oberfläche ‚intuitiv, macht FM-Programmierung schnell und einfach‘; Bonedo-Test 4,5/5 lobt die extrem reaktionsschnelle Touch-Bedienung; Thomann-Kunden 4,6/5."
     },
-    "links": [L("Thomann", "https://www.thomann.de/de/kodamo_essence_fm_mkii.htm"), tho("Kodamo EssenceFM"), amz("Kodamo EssenceFM")]
+    "links": [L("Perfect Circuit (Händler)", "https://www.perfectcircuit.com/kodamo-essence-fm.html"), tho("Kodamo EssenceFM"), amz("Kodamo EssenceFM")]
   },
   "umdenken": {
     "altes_konzept": "FM-Klänge entstehen aus Zahlen (Frequenzverhältnisse, Modulationstiefen, achtstufige Hüllkurven), die man blind über Menüs eingibt. Ergebnis: Die meisten DX7-Besitzer nutzten nur Werks-Presets.",
@@ -187,9 +187,10 @@ K1.append({
   "id": "groovebox-ohne-bildschirm",
   "name": "Grooveboxen ohne eigenen Bildschirm",
   "warum_wichtig": "Kleine Komplettgeräte für Beats und Songs – je kleiner, desto eher hat man sie dabei.",
-  "xanders_wahl": True,
+  "xanders_wahl": {"produkte": ["Teenage Engineering OP-Z", "Teenage Engineering OP-XY"], "ehrlicher_vergleich": "Der OP-Z ist der mutigere Umdenker (kein Bildschirm, Handy als Anzeige, Licht- und Videospuren); der OP-XY ist die alltagstauglichere Weiterentwicklung mit eingebautem Display und Tastatur. Wer nur Beats mit Klangänderung pro Schritt baut, ist mit einem Elektron Digitakt II oft schneller."},
   "gral": {
     "produkt": "Teenage Engineering OP-Z",
+    "xanders_wahl": True,
     "hersteller": "Teenage Engineering (Schweden)",
     "jahr": 2018,
     "preis_ca_eur": None,

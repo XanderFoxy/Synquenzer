@@ -25,3 +25,7 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
   Surenkachel Rand+Pille, .nc zweizeilig (Art-Zeile), Suchtreffer/Filter mit Rahmen, Netz je Sure lazy (netz/NNN.json) -> .netz-zeile + netzBlatt(a),
   Weg: history.state.i Positionen, weg=[{i,label}] in sessionStorage, Leiste mit Krümeln + ×, Wischen (Rand im Browser frei lassen).
 - baustein-netz-leit.js geschrieben (Leit, Legende, Netz-Zeile/Blatt, Weg, Wischen); nächster: stil-netz.css + patch_app13.py + index.html
+
+## Schritt 3: App-Patch angewendet (noch ungetestet)
+- arbeit/koran-netz-bausteine/patch_app13.py (Ausgang app-1.2.js/index-1.2.html/stil-1.2.css + baustein-netz-leit.js + stil-netz.css) -> koran/app.js, index.html, stil.css
+- node --check app.js OK. Nächster Schritt: bau.py (Prüfsummen), dann werkzeug/test.cjs + test-arabisch.cjs laufen lassen, neuen Test test-netz.cjs schreiben, Fotos ansehen.

@@ -17,3 +17,6 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 ## Nächster Schritt
 - batch_hole.py de listen/de_art_titel.txt art/de.json ; en listen/en_art_titel.txt art/en.json ; dann fehlende per Suche
 - art/de.json (185) + art/en.json (198) geholt (Inhalt + langlinks)
+- verknuepfe.py -> lieder_verkn.json (de_t/en_t je Lied), Nachladelisten listen/en2_titel.txt, de2_titel.txt, such/ohne.json (104 ohne Artikel)
+- auswerten.py -> fakten.json (Infobox en/de, DE-/US-Peak, offizielles Video aus "External music video", Alben-Listen listen/alb_en.txt/alb_de.txt)
+- ACHTUNG: alter Hintergrundprozess schrieb parallel art/en.json – laufen lassen, danach batch_hole erneut (überspringt Vorhandenes)

@@ -110,7 +110,8 @@ def baue(roh, info):
              titel='Die Hefte')
     w = d['warum_eingestellt']
     B.text(w['text'], titel='Warum gibt es das Heft nicht mehr?', ton='frage', plakette={'t': w['status'], 'ton': 'grau'})
-    B.karten([B.karte(x['reihe'], x['text'], unter=x['verlag'] + ' · ' + x['zeitraum'], q=qs(x)) for x in d['buecher']],
+    B.karten([B.karte(x['reihe'], x['text'], unter=x['verlag'] + ' · ' + x['zeitraum'], q=qs(x),
+                      einordnung={'t': x['status'], 'ton': 'gelb'} if x.get('status') else None) for x in d['buecher']],
              titel='Die Bücher')
     B.text(d['heute'], titel='Und heute?')
     B.karten([B.karte(x['titel'], x['text'], q=qs(x)) for x in d['hoerspiele_tv']], titel='Hörspiele, Fernsehen & mehr')
