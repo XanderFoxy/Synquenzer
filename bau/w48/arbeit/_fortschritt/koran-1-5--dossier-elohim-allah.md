@@ -1,7 +1,8 @@
 # Fortschritt: Dossier elohim_allah (Koran-Faktencheck 1-5)
-- [x] Ordner dossiers-1-5 angelegt
-- [ ] Vorhandene Dossiers gelesen (schwein, vorlaeufer, kaaba, religionen_vergleich)
-- [ ] Recherche
-- [ ] elohim_allah.json geschrieben
-- [ ] JSON geprueft
-Naechster Schritt: Format der vorhandenen Dossiers lesen.
+- [x] Ordner religion/v2/dossiers-1-5 angelegt
+- [x] Vorhandene Dossiers gelesen. Format: {key,titel,kurz,abschnitte[{titel,text,verse[],status belegt|deutung|umstritten,quellen[{titel,url?}],frage}],thesen_xander[{these,bewertung,status gestützt|teilweise|nicht gestützt|offen}],tabellen[{titel,spalten[],zeilen[[]]}],korrekturen[{behauptung,richtig}]}
+- Schon abgedeckt (nur verweisen, nicht doppeln): Hubal/Mondgott (astrologie 12, kaaba 3, vorlaeufer Korrektur), Allah als Hochgott Mekka (vorlaeufer 2, kaaba 3/18), Kuntillet/Psalm82/Dtn32 kurz (religionen_vergleich 4), Zabad/Inschriften Arabien (vorgeschichte_weltbilder 16), Henotheismus (vorgeschichte_weltbilder 7), alte Goetter als Daemonen (kaaba 18, schwein 19).
+- Neuer Schwerpunkt: Grammatik (ha-, -im, hem), Elohim Verben, Eloah/El, Gen 1,26/3,22, Ugarit, El+JHWH Verschmelzung, Allah Etymologie, ilah/aliha, Allahumma, nahnu, Sure 112, Behauptungen.
+- [ ] Recherche (WebFetch Wikipedia/WiBiLex) -> Notizen in religion/v2/dossiers-1-5/_notizen.md
+- [ ] elohim_allah.json schreiben
+- [ ] JSON pruefen
