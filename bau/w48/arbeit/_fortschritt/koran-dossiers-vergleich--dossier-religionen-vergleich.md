@@ -1,10 +1,9 @@
 # Fortschritt: Dossier religionen_vergleich.json
 Ziel: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/religion/v2/dossiers-neu/religionen_vergleich.json
-Arbeitsordner Bausteine: .../scratchpad/religion/v2/arbeit_vergleich/
+Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/religion/v2/arbeit_vergleich/
 ## Stand
-- [ ] 1 Vorhandene Dossiers gelesen (Format + Inhalte, Doppelungen vermeiden)
-- [ ] 2 Gliederung festgelegt
-- [ ] 3 Abschnitte als Bausteine geschrieben
-- [ ] 4 Zusammengesetzt + JSON geprueft
+- [x] 1 Vorhandene Dossiers gelesen. Format: key,titel,kurz,abschnitte[titel,text,verse,status(belegt|umstritten|deutung),quellen[titel,url?],frage],thesen_xander[these,bewertung,status(gestützt|teilweise|nicht gestützt|offen)],tabellen[titel,spalten,zeilen],korrekturen[behauptung,richtig]
+- Schon abgedeckt (NUR verweisen): vorlaeufer (Parallelen-Tabelle 17 Zeilen, Hanifen, Juden/Christen Arabien, Himyar Rahmanan, syr. Christentum, Basilides 4:157 kurz, Zoroastrismus-Tabelle, Rituale, Ostern/Weihnachten, Götter->Dämonen, 5:45 Ex 21, Aposteldekret/Zellentin), halal_haram (Tora-vs-Islam-Speisetabelle), schwein, kaaba, struktur (Samiri, Noah-Sohn, Haman), ueberlieferung (61:6 Ahmad kurz, 33:40), entstehung (Koran-Handschriften, Lesarten), wissenschaft (Embryo, Himmel)
+- NEU geplant: Zeitleiste älteste Schriften, Handschriften-Alter, Monotheismus-Geschichte, Gottesbild-Tabelle, 112 vs Nicaea, 5:116, 9:30 Uzair, Prophetenbild/isma/David-Nathan, Siegel/Paraklet (Mani, Montanus, Ibn Ishaq), Jesus 3 Sichten, 4:157 tief, tahrif (Verse dafür/dagegen, Ibn Hazm, Nickel, Reynolds 2010), Bibel-Textgeschichte ehrlich, Muster der Überbietung (Justin, Samaritaner, Mani, Bahai, Mormonen), Judenchristen/Pseudo-Klementinen, Speisegebote 3-Wege+Noachiden+Fasten, Dekalog vs 17:22-39/6:151, Goldene Regel, neue Parallelen-Tabelle, Widersprüche-Tabelle, Vor den Religionen (Göbekli Tepe etc.)
 ## Naechster Schritt
-Format der vorhandenen Dossiers lesen.
+Unsichere Fakten per Websuche pruefen, dann Bausteine A (Abschnitte 1-7) schreiben.

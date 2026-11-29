@@ -10,3 +10,7 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
   Karteikarten: Raus-Animation 200 ms, Sperre gegen Doppeltipp, Umdrehen-Sperre 350 ms.
 - Baustein quiz.js fertig (rom-auto-bausteine/quiz.js), nächster: zeitreise.js
 - Bausteine eingebaut
+
+## Fortsetzung (Agent 2, Logik-Prüfung Rom + Weltküche)
+- Sicherungen: .sicherung/rom-vor-logik/rom.tar, .sicherung/weltkueche-vor-logik/weltkueche.tar (Stand vor Logik-Prüfung; Rom enthält schon Auto-Weiter-Bausteine)
+- Nächster Schritt: Rom FASSUNG hochzählen, bau_app.py, pruefung.js; Playwright-Test Auto-Weiter (Quiz/Zeitreise/Karten)
