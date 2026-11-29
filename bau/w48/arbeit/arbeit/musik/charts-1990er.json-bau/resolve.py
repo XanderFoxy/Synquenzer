@@ -84,7 +84,12 @@ def en_info(nr, l):
     else:
         r['box_andere']=others
     ger=[]
-    for m in re.finditer(r'\{\{\s*[Ss]ingle ?chart\s*\|\s*(?:Germany|Germany2)\s*\|\s*(\d+)',wt): ger.append(int(m.group(1)))
+    starts=sorted(s0 for s0,b0 in W.find_templates(wt,'Infobox song|Infobox single'))
+    if best is not None:
+        a0=best[0]; nxt=[x for x in starts if x>a0]; e0=nxt[0] if nxt else len(wt)
+        # Charttabellen stehen meist nach der Infobox des Abschnitts; bei nur einer Infobox gilt der ganze Artikel
+        for m in re.finditer(r'\{\{\s*[Ss]ingle ?chart\s*\|\s*(?:Germany|Germany2)\s*\|\s*(\d+)',wt):
+            if len(starts)<=1 or a0<=m.start()<e0: ger.append(int(m.group(1)))
     r['de_peak_en']=ger
     return r
 roh={}

@@ -23,3 +23,5 @@ Nächster Schritt: uebungen-test.cjs (Doppel-Weiter, Akkord hängt, Auto-Weiter,
 Nächster Schritt: Ticke analysieren (arbeit/ticke)
 - 04:10 TICKE Analyse: Fragebogen (ui.js) mit Doppeltipp-Sperre + Auto-Weiter 220 ms (Selbstauskunft, kein richtig/falsch – passt); Schnelle Wahl (spiel) zählt Reaktionszeit nicht, wenn verdeckt; Training-Timer per Endzeit (läuft bewusst im Hintergrund weiter: Fokus/Mini-Pause). Ohne Einwilligung nur Arbeitsspeicher (bewusst, steht in der App). Kein Ton/Mikro.
   Test arbeit/ticke-test/unterbrechung.cjs 10/10 ok (Server 8783 = arbeit/ticke). Rundgang läuft (ticke-test/rundgang.cjs).
+- 04:25 ERFINDER Analyse: reine Akten-App (keine Aufgaben/Ton/Timer). Daten-Logik geprüft: 139/139 Akten vollständig, alle Personen-Verweise gültig, Zeitleisten sortiert. Rollen-Auffälligkeit: kernreaktor „Vorläufer“ Paul Kuroda 1956 (sagte natürliche Reaktoren voraus) steht nach Fermi 1942 → nur melden (Inhalt), nicht geändert.
+  Server 8784 = arbeit/erfinder. Test arbeit/erfinder-test/rundgang.cjs (Links-Breitensuche, Knöpfe, Unterbrechung, Long Tasks).

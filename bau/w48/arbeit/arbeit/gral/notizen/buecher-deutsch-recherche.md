@@ -15,3 +15,10 @@
 - Hesse: Werke >80 (Suhrkamp) bzw. >70 Sprachen (deutschland.de), ~150 Mio Exemplare https://www.deutschland.de/de/topic/kultur/kuenste-architektur/den-kultautor-neu-entdecken ; Falter: Bestseller Camenzind, Unterm Rad, Demian, Siddhartha, Steppenwolf, Narziß
 - Max und Moritz: Okt 1865 (deutschland.de: 4.4. vermutlich Irrtum), fast 300 Übersetzungen in Sprachen und Dialekte https://www.deutschland.de/de/topic/kultur/kuenste-architektur/150-jahre-max-und-moritz ; Vorbild der Katzenjammer Kids (LoC https://www.loc.gov/item/2021666776/)
 - Glauser Wachtmeister Studer 1936; Glauser-Preis seit 1987; Projekt Gutenberg NEUE URL-STRUKTUR: https://projekt-gutenberg.org/authors/friedrich-glauser/books/wachtmeister-studer/
+## Gutenberg-DE URLs (per Suche belegt)
+- Faust I: https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/faust-eine-tragoedie/ (Reclam 1971 Vorlage, Erstdruck 1808)
+- Effi Briest: https://projekt-gutenberg.org/authors/theodor-fontane/books/effi-briest-2/ (Platz 17 Top-100 meistgelesen)
+- Der Prozeß: https://projekt-gutenberg.org/authors/franz-kafka/books/der-prozess/ (Platz 18 Top-100)
+- Der Sandmann: https://projekt-gutenberg.org/authors/eta-hoffmann/books/eta-hoffmann-der-sandmann/
+- Wachtmeister Studer: https://projekt-gutenberg.org/authors/friedrich-glauser/books/wachtmeister-studer/
+- Meistgelesen-Liste: https://projekt-gutenberg.org/bibliothek/meistgelesen/

@@ -24,3 +24,4 @@ WebSearch: BfR roher Teig, Alkohol-Rest beim Erhitzen, Adventskranz-Brände, §3
 - b1_plaetzchen.json fertig (7 Kniffe, gültig). Nächst: b2_lebkuchenhaus, b3_getraenke
 - b2_lebkuchenhaus (1) + b3_getraenke (4) fertig, gültig. Nächst: b4_konfekt, b5_deko
 - b4_konfekt (4) + b5_deko (4) fertig, gültig. Nächst: b6_verpacken, b7_geschenke, b8_kranz_kerzen, dann bau.py
+- b6_verpacken (2) + b7_geschenke (3) fertig, gültig. Nächst: b8_kranz_kerzen, dann bau.py
