@@ -57,3 +57,9 @@
 - Anker Prime 26K 300W: 199,99 € (Anker DE); Tests: konstant ~140 W, nicht 300 W dauerhaft (techtest, smartzone). Lüfter: keine Angabe. https://www.anker.com/de/products/a110a-anker-prime-powerbank-26250mah-300w ; https://techtest.org/die-anker-prime-26k-300w-powerbank-im-test-der-neue-gold-standard/ ; https://www.pcwelt.de/article/3190213/anker-prime-powerbank-26250mah-300w-tiefstpreis-amazon.html
 - UGREEN 20000 130W: 59,99 € (UGREEN DE Angebot, UVP 79,99). techtest: ~16.400 mAh real im Mittel, Minimum 74 %. smartzone: Hitze -> Ladeabbruch bis abgekühlt. https://de.ugreen.com/products/ugreen-nexode-powerbank-130w-20000mah ; https://techtest.org/ugreen-nexode-130w-20000mah-powerbank-im-test-leistung-kapazitaet-und-ladezeit-im-ueberblick ; https://www.smartzone.de/ugreen-nexode-20000mah-powerbank-im-test-leistungsstark-mit-temperaturproblemen/
 - CUKTECH 20: 100–130 € (smartzone, undatiert). CUKTECH 15 Ultra ~60 € (smartzone Angebot), CUKTECH 15 SE PB200 <50 € (techtest).
+## Anker Power Bank 25K 165W (A1695, 2 eingebaute Kabel + USB-C + USB-A)
+- USB-C: 5V3A/9V3A/12V3A/15V3A/20V5A (100 W je C, Tabelle etwas falsch beschriftet), USB-A 33 W (12V1,5A), 2×C zusammen 165 W, C+A 133 W.
+  https://service.anker.com/au/article-description/Specification-of-Anker-Power-Bank-25K-165W-Built-In-and-Retractable-Cables ; https://www.anker.com/products/a1695-anker-power-bank-25000mah-165w
+## INIU P63-E1 25000 100W: UK £66,99 (Angebot), US $66,99–75,99; C2-PDO unbelegt.
+## Preise Powerstations: SOLIX C300 DC: UVP 219,99 €, Start 169,99 €, später meist 270–300 € (PCWelt?) -> schwankt stark. RIVER 3: UVP 249 €, Amazon zeitw. 199 €.
+  https://www.notebookcheck.com/Anker-Solix-C300-Kompakte-Powerstation-startet-mit-Rabatt-in-den-Verkauf-Solix-C300-DC-ist-ebenfalls-im-Angebot.894169.0.html ; https://www.notebookcheck.com/EcoFlow-River-3-Kompakte-Powerstation-leistet-bis-zu-600-W-bei-nur-3-55-kg-Gewicht.918219.0.html

@@ -19,3 +19,6 @@ Nächster Schritt: _horror/bau_horror.py schreiben (Kategorien als Python-Daten)
 Nächster Schritt: _horror/bau_teil2.py (found-footage, komoedie, folk, body, serien + Datei schreiben + filme-doku-Hinweis ändern)
 - ERLEDIGT: daten/filme-horror.json geschrieben (11 Kategorien, 85 Alternativen) via python3 _horror/bau_teil2.py
 Nächster Schritt: Wikipedia-Links prüfen (_horror/wiki_urls.txt), dann filme-doku.json Hinweis ändern
+- ERLEDIGT TEIL A: 56 Wikipedia-Links geprüft (alle OK); filme-doku.json: Ausschluss-Satz ersetzt + FSK-Hinweis ergänzt (Sicherung _horror/filme-doku.vorher.json).
+  Probebau in _horror/testbau (Kopie!): filme-horror wird mit filme-doku zusammengeführt -> 27 Kategorien. Echte App NICHT gebaut.
+Nächster Schritt TEIL B: ab18-*.json lesen; (1) laut-Presse-Markierung, (2) Bilder (es gibt KEINE bild-Felder) -> Hersteller-Foto-Knopf, (3) Freihand-Kategorie erweitern, (4) Prüfung 184l/Porno

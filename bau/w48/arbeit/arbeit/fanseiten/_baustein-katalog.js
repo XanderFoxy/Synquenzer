@@ -35,7 +35,7 @@
   }
   function katPasst(st, e, ohne) {
     for (var k in st.w) if (k !== ohne && st.w[k] && e.f.indexOf(k + ':' + st.w[k]) < 0) return false;
-    if (ohne !== 'ort' && st.ort && e.o !== st.ort) return false;
+    if (ohne !== 'ort' && st.ort && (e.o || []).indexOf(st.ort) < 0) return false; // e.o = Liste der Orte
     if (st.q.length) { var s = katSuchtext(e); for (var i = 0; i < st.q.length; i++) if (s.indexOf(st.q[i]) < 0) return false; }
     return true;
   }
@@ -121,7 +121,7 @@
     aus.forEach(function (a) { if (a[0] === st.zoom) vb = a[2]; });
     var v = vb.split(' ').map(Number), breite = box.clientWidth || 360, s = v[2] / breite; // Kartenpunkte je Bildschirmpunkt
     var zahl = {}, aussen = [];
-    st.b.posten.forEach(function (e) { if (e.o && katPasst(st, e, 'ort')) zahl[e.o] = (zahl[e.o] || 0) + 1; });
+    st.b.posten.forEach(function (e) { if (e.o && katPasst(st, e, 'ort')) e.o.forEach(function (o) { zahl[o] = (zahl[o] || 0) + 1; }); });
     var orte = Object.keys(zahl).sort(function (a, b) { return zahl[b] - zahl[a]; });
     var pkt = '', schrift = '';
     orte.slice().reverse().forEach(function (o) {

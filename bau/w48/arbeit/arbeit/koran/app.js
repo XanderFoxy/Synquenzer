@@ -1771,10 +1771,17 @@
       }
       return;
     }
-    if (vref && main.contains(vref) && ansicht.typ === 'thema') {
-      e.preventDefault();
-      wegSprung(vref.getAttribute('href'), $('#seitentitel').textContent || 'Thema');
-      return;
+    // Sprünge aus Dossier, Suche, Thesen, Filter, Index und Überschneidungen: „Zurück zu …“ führt genau an diese Stelle
+    const sprungLink = e.target.closest('a[href^="#/s/"], a[href^="#/t/"]');
+    if (sprungLink && main.contains(sprungLink) && WEG_VON[ansicht.typ] && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
+      const ziel = sprungLink.getAttribute('href');
+      const imSelben = ansicht.typ === 'thema' && THEMA && ziel.startsWith(`#/t/${THEMA.key}/`);
+      if (!imSelben && ziel !== location.hash) {
+        e.preventDefault();
+        if (ansicht.typ === 'thema') dossierOrt();
+        wegSprung(ziel, WEG_VON[ansicht.typ]());
+        return;
+      }
     }
     const el = e.target.closest('[data-act]');
     if (!el) {
@@ -1846,7 +1853,15 @@
     else if (act === 'ort') { ortFilter = el.dataset.o; $$('[data-act="ort"]').forEach((b) => b.classList.toggle('an', b === el)); ortAnwenden(); }
     else if (act === 'fstatus') { filterStatus = el.dataset.s; const y = window.scrollY; await zeigeFilter(token, ansicht.k); window.scrollTo(0, Math.min(y, 120)); }
     else if (act === 'tfilter') { thesenFilter = el.dataset.s; const y = window.scrollY; await zeigeThesen(token); window.scrollTo(0, y); }
-    else if (act === 'sprung') sprungZu(el.dataset.id);
+    else if (act === 'sprung') { if (ansicht.typ === 'thema' && THEMA) geh(`#/t/${THEMA.key}/${el.dataset.id}`); else sprungZu(el.dataset.id); }
+    else if (act === 'inhalt') inhaltBlatt();
+    else if (act === 'inhalt-sprung') {
+      e.preventDefault();
+      blattZu();
+      if (THEMA) geh(`#/t/${THEMA.key}${el.dataset.id ? '/' + el.dataset.id : ''}`);
+    }
+    else if (act === 'qfilter') { querFilter = el.dataset.u; const y = window.scrollY; await zeigeQuer(token); window.scrollTo(0, Math.min(y, 160)); }
+    else if (act === 'abc') { const z = document.getElementById('abc-' + el.dataset.b); if (z) window.scrollTo(0, z.getBoundingClientRect().top + window.scrollY - kopf.offsetHeight - ($('.abc-leiste') ? $('.abc-leiste').offsetHeight : 0) - 8); }
     else if (act === 'tipp') {
       const ein = $('#such-ein'); const q = el.dataset.q; ein.value = q; suchMehr = 100;
       const r = direktRef(q);

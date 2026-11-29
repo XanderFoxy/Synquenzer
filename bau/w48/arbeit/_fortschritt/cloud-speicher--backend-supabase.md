@@ -31,3 +31,6 @@ Start: 29.11. (kein früherer Stand)
 - Testrunde 1 (v1): 48 OK, 1 Fehler: Anfrage > 8 MB hängt (früher 413 ohne Body zu lesen). Fix in index.ts (Body immer lesen, ab 64 MB abbrechen), VERSION 1.1. Nächster Schritt: v2 deployen, Test erneut (auch --region), Testdaten aus Lauf 0 (abgebrochen) per SQL löschen.
 - Latenz von hier (USA?) Median ~0,7 s je Anfrage -> mit ?forceFunctionRegion=eu-central-1 vergleichen.
 - v2 deployed (Body-Fix, VERSION 1.1). Test läuft.
+## Stand 8
+- Testrunde v2 mit ?forceFunctionRegion=eu-central-1: 49 OK, 0 Fehler (backend/test-ergebnis-region.txt). Median 321 ms (von hier), ohne Region 1294 ms (test-ergebnis.txt, v1).
+- Nächster Schritt: Testdaten-Reste (Lauf 0 abgebrochen) per SQL prüfen/löschen, get_advisors security, BACKEND.md.
