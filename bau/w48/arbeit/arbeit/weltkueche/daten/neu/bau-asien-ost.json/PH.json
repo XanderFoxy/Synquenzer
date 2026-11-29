@@ -1,0 +1,200 @@
+{
+ "land": "Philippinen", "iso2": "PH",
+ "referenz": {
+  "name_des_gerichts": "Adobo",
+  "schon_vorhanden": true,
+  "warum": "Die Philippinen haben kein gesetzlich festgelegtes Nationalgericht. Adobo wird allgemein als inoffizielles Nationalgericht bezeichnet; ein Gesetzentwurf von 2014 (House Bill 3926), der Adobo zum offiziellen Nationalgericht machen wollte, wurde nicht verabschiedet. Ehrlich zum Streit: Adobo ist eher eine Garmethode als ein einzelnes Rezept, und auch Sinigang, Lechon (Spanferkel), Sisig, Pancit und Halo-Halo werden als Nationalgerichte genannt.",
+  "quelle": [
+   {"titel": "National dish – Wikipedia (englisch), Abschnitt Philippines", "url": "https://en.wikipedia.org/wiki/National_dish"},
+   {"titel": "Inquirer: Bill seeks to make adobo, jeepney, carabao as PH national symbols (2014)", "url": "https://newsinfo.inquirer.net/581281/bill-seeks-to-make-adobo-jeepney-carabao-as-ph-national-symbols"}
+  ]
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Sinigang (saure Tamarindensuppe mit Schweinefleisch)",
+   "original": "Sinigang na baboy",
+   "kurz": "Eine kräftig saure, wärmende Brühe aus Tamarinde mit Schweinefleisch, Rettich, Bohnen, Aubergine und Wasserspinat – die Suppe, die für viele Filipinos nach Zuhause schmeckt.",
+   "herkunft": "Sinigang gilt als einheimisches Gericht aus der Zeit vor der spanischen Kolonialherrschaft: Fleisch oder Fisch wird mit sauren Früchten gekocht, die auf den Inseln wachsen. Am häufigsten säuert man mit unreifer Tamarinde, regional aber auch mit Guave, Kamias (Gurkenbaum), Calamansi oder grüner Mango. Es gibt Sinigang mit Schweinefleisch, Rind, Garnelen oder Milchfisch, und jede Familie hat ihre Lieblingsform. Die Suppe wird neben Adobo oft als heimliches Nationalgericht genannt.",
+   "urrezept": "Schweinerippchen oder -bauch werden mit Zwiebeln und Tomaten weich gekocht. Die Säure kommt von frischer Tamarinde, deren Fruchtfleisch in der Brühe zerdrückt und abgeseiht wird. Dazu kommen nach und nach Taro, Rettich, Langbohnen, Aubergine, Okra, grüne Chilis und zum Schluss Wasserspinat (Kangkong). Gewürzt wird mit Fischsauce (Patis). Gegessen wird mit Reis.",
+   "heute": "Heute verwenden viele Haushalte fertiges Tamarindenpulver. Es gibt Sinigang mit Wassermelone, mit Miso (Sinigang sa miso) oder Lachskopf. In der philippinischen Diaspora gehört Sinigang zu den Gerichten, die am meisten vermisst werden.",
+   "echt_tipps": [
+    "Frische oder in Wasser gelöste Tamarinde statt nur Pulver",
+    "Rippchen mit Knochen für eine kräftige Brühe",
+    "Gemüse nach Garzeit staffeln, Kangkong ganz zum Schluss",
+    "Säure kräftig abschmecken – Sinigang darf richtig sauer sein"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 800, "einheit": "g", "zutat": "Schweinerippchen oder -bauch, in Stücken"},
+    {"menge": 2, "einheit": "l", "zutat": "Wasser"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Zwiebel, geviertelt"},
+    {"menge": 2, "einheit": "Stück", "zutat": "Tomaten, geviertelt"},
+    {"menge": 200, "einheit": "g", "zutat": "unreife Tamarinde (oder 3 EL Tamarindenpaste)"},
+    {"menge": 2, "einheit": "Stück", "zutat": "Taro, geschält und geviertelt (nach Wunsch)"},
+    {"menge": 200, "einheit": "g", "zutat": "weißer Rettich (Daikon), in Scheiben"},
+    {"menge": 150, "einheit": "g", "zutat": "Langbohnen, in Stücken"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Aubergine, in Scheiben"},
+    {"menge": 6, "einheit": "Stück", "zutat": "Okraschoten"},
+    {"menge": 2, "einheit": "Stück", "zutat": "lange grüne Chilischoten"},
+    {"menge": 200, "einheit": "g", "zutat": "Wasserspinat (Kangkong) oder Blattspinat"},
+    {"menge": 3, "einheit": "EL", "zutat": "Fischsauce (Patis)"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Fleisch mit Wasser aufkochen, abschäumen, Zwiebel und Tomaten zugeben und 60 Minuten leise köcheln, bis es weich ist.",
+    "Frische Tamarinde in 300 ml Brühe aus dem Topf 10 Minuten weich kochen, zerdrücken und durch ein Sieb zurück in den Topf streichen (oder Tamarindenpaste einrühren).",
+    "Taro zugeben und 10 Minuten kochen, dann Rettich 5 Minuten mitkochen.",
+    "Langbohnen, Aubergine, Okra und Chilis zugeben und 5 Minuten garen.",
+    "Mit Fischsauce abschmecken, Wasserspinat zugeben und 1 Minute ziehen lassen. Heiß mit Reis servieren."
+   ],
+   "zeit_min": 100,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Sinigang", "url": "https://en.wikipedia.org/wiki/Sinigang"},
+    {"titel": "Wikipedia (en): Philippine cuisine", "url": "https://en.wikipedia.org/wiki/Philippine_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb der Philippinen vor allem in der philippinischen Gemeinschaft bekannt."
+  },
+  {
+   "name": "Kare-Kare (Ochsenschwanz in Erdnusssauce)",
+   "original": "Kare-kare",
+   "kurz": "Zarter Ochsenschwanz und Gemüse in einer dicken, milden Erdnusssauce, gefärbt mit Annatto und gebunden mit geröstetem Reis – gegessen mit salziger Garnelenpaste, die erst den Geschmack vollendet.",
+   "herkunft": "Kare-Kare ist ein Fest- und Sonntagsgericht, das besonders mit der Provinz Pampanga verbunden wird, die als Hochburg der philippinischen Küche gilt. Woher es stammt, ist umstritten: Eine Theorie verbindet den Namen mit „Curry“ und indischen Soldaten, die während der britischen Besetzung Manilas 1762 bis 1764 blieben; andere sehen einheimische Wurzeln. Belegt ist keine der Erklärungen. Die Sauce selbst ist nur mild gewürzt; Salz und Würze kommen am Tisch durch die Garnelenpaste Bagoong.",
+   "urrezept": "Ochsenschwanz, oft auch Kutteln oder Rinderhaxe, wird stundenlang weich gekocht. Die Brühe wird mit gerösteten, gemahlenen Erdnüssen und geröstetem, gemahlenem Reis gebunden und mit Annatto-Samen orangerot gefärbt. Dazu kommen Aubergine, Langbohnen und Pak Choi oder Bananenblüte. Serviert wird mit Reis und Bagoong alamang (fermentierter Garnelenpaste).",
+   "heute": "Viele kochen Kare-Kare heute im Schnellkochtopf und nehmen Erdnussbutter statt frisch gemahlener Erdnüsse. Es gibt Varianten mit Meeresfrüchten oder knusprig frittiertem Schweinebauch (Lechon kawali). Zu Fiestas und Familienfeiern fehlt es selten.",
+   "echt_tipps": [
+    "Ochsenschwanz sehr lange und langsam kochen, bis das Fleisch vom Knochen fällt",
+    "Gerösteter, gemahlener Reis bindet die Sauce und gibt ein nussiges Aroma",
+    "Annatto-Samen in Öl ziehen lassen für die Farbe",
+    "Bagoong (Garnelenpaste) ist Pflicht – die Sauce allein ist bewusst mild"
+   ],
+   "beruehmte_versionen": [
+    {"wer": "Pampanga", "was": "Provinz nördlich von Manila, die als Zentrum der philippinischen Kochkunst gilt und mit Kare-Kare verbunden wird."}
+   ],
+   "zutaten": [
+    {"menge": 1.5, "einheit": "kg", "zutat": "Ochsenschwanz, in Stücken"},
+    {"menge": 2.5, "einheit": "l", "zutat": "Wasser"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Zwiebel"},
+    {"menge": 4, "einheit": "Zehen", "zutat": "Knoblauch"},
+    {"menge": 2, "einheit": "EL", "zutat": "Annatto-Samen"},
+    {"menge": 3, "einheit": "EL", "zutat": "Öl"},
+    {"menge": 150, "einheit": "g", "zutat": "geröstete Erdnüsse, fein gemahlen (oder 6 EL ungesüßte Erdnussbutter)"},
+    {"menge": 4, "einheit": "EL", "zutat": "Klebreis oder Reis, trocken geröstet und gemahlen"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Aubergine, in Scheiben"},
+    {"menge": 200, "einheit": "g", "zutat": "Langbohnen, in Stücken"},
+    {"menge": 300, "einheit": "g", "zutat": "Pak Choi"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 6, "einheit": "EL", "zutat": "Bagoong alamang (Garnelenpaste) zum Servieren"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ochsenschwanz in Wasser aufkochen, abschäumen und mit der halbierten Zwiebel 2,5–3 Stunden leise köcheln, bis das Fleisch sehr weich ist. 1 l Brühe abmessen.",
+    "Annatto-Samen 5 Minuten im warmen Öl ziehen lassen, die Samen entfernen.",
+    "Im Annatto-Öl gehackten Knoblauch anbraten, Brühe angießen, Erdnüsse und gemahlenen Reis einrühren und 10 Minuten unter Rühren köcheln, bis die Sauce dick wird.",
+    "Ochsenschwanz in die Sauce geben und 10 Minuten ziehen lassen. Mit wenig Salz abschmecken.",
+    "Aubergine, Bohnen und Pak Choi getrennt kurz blanchieren und auf das Fleisch legen.",
+    "Mit Reis und Bagoong servieren; jeder gibt sich davon nach Geschmack auf den Teller."
+   ],
+   "zeit_min": 210,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Wikipedia (en): Kare-kare", "url": "https://en.wikipedia.org/wiki/Kare-kare"},
+    {"titel": "Wikipedia (en): Philippine cuisine", "url": "https://en.wikipedia.org/wiki/Philippine_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb der Philippinen vor allem in der philippinischen Gemeinschaft bekannt."
+  },
+  {
+   "name": "Lumpiang Shanghai (philippinische Mini-Frühlingsrollen)",
+   "original": "Lumpiang Shanghai",
+   "kurz": "Fingerdünne, knusprig frittierte Röllchen mit würziger Schweinehackfüllung, getaucht in süße Chilisauce – auf keiner philippinischen Feier darf eine Platte davon fehlen.",
+   "herkunft": "Lumpia kamen mit chinesischen Händlern und Einwanderern aus Fujian auf die Philippinen; das Wort stammt aus dem Hokkien. Die kleine, frittierte Form mit Hackfleisch heißt „Shanghai“, obwohl sie mit der Stadt nichts zu tun hat; der Name sollte wohl auf die chinesische Herkunft verweisen. Heute sind die Röllchen ein fester Bestandteil jeder Handaan, der philippinischen Feier, und werden in großen Mengen gemeinsam gerollt und eingefroren.",
+   "urrezept": "Schweinehack wird mit fein gehackter Zwiebel, Karotte, Knoblauch, Ei, Sojasauce, Salz und Pfeffer gemischt, dünn in Lumpia-Teigblätter aus Weizenmehl gerollt und goldbraun frittiert. Dazu gibt es süße Chilisauce oder eine Tunke aus Essig mit Knoblauch.",
+   "heute": "Es gibt Varianten mit Huhn, Garnelen, Thunfisch oder Gemüse. Tiefgekühlte Lumpiang Shanghai werden in philippinischen Läden weltweit verkauft. Daneben gibt es frische Lumpia (Lumpiang sariwa) mit Gemüsefüllung und Erdnusssauce.",
+   "echt_tipps": [
+    "Sehr dünne Lumpia-Teigblätter (Spring-Roll-Blätter) verwenden",
+    "Fingerdick und fest rollen, damit kein Öl eindringt",
+    "Enden mit etwas Ei oder Wasser verkleben",
+    "Bei 170 °C frittieren, bis sie gleichmäßig goldbraun sind"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 500, "einheit": "g", "zutat": "Schweinehack"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Zwiebel, sehr fein gehackt"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Karotte, fein geraspelt"},
+    {"menge": 3, "einheit": "Zehen", "zutat": "Knoblauch, fein gehackt"},
+    {"menge": 1, "einheit": "Stück", "zutat": "Ei"},
+    {"menge": 1, "einheit": "EL", "zutat": "Sojasauce"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 0.5, "einheit": "TL", "zutat": "schwarzer Pfeffer"},
+    {"menge": 25, "einheit": "Blatt", "zutat": "Lumpia- oder Frühlingsrollenteig (ca. 20 cm)"},
+    {"menge": 1, "einheit": "l", "zutat": "Öl zum Frittieren"},
+    {"menge": 6, "einheit": "EL", "zutat": "süße Chilisauce"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Hack, Zwiebel, Karotte, Knoblauch, Ei, Sojasauce, Salz und Pfeffer gründlich vermischen.",
+    "Teigblätter diagonal halbieren. Einen Esslöffel Füllung als dünnen Strang an die lange Kante legen.",
+    "Einmal über die Füllung rollen, Seiten einschlagen und fest zu einer fingerdicken Rolle aufrollen; das Ende mit Wasser verkleben.",
+    "Öl auf 170 °C erhitzen und die Rollen portionsweise 4–5 Minuten frittieren, bis sie goldbraun sind und die Füllung gar ist.",
+    "Auf Küchenpapier abtropfen lassen, schräg halbieren und mit süßer Chilisauce servieren."
+   ],
+   "zeit_min": 60,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Lumpia", "url": "https://en.wikipedia.org/wiki/Lumpia"},
+    {"titel": "Wikipedia (en): Philippine cuisine", "url": "https://en.wikipedia.org/wiki/Philippine_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Frühlingsrollen allgemein sind weltbekannt, die philippinische Form vor allem in der philippinischen Gemeinschaft und in Teilen der USA."
+  },
+  {
+   "name": "Halo-Halo (gemischtes Eis-Dessert)",
+   "original": "Halo-halo",
+   "kurz": "Ein hohes Glas voller süßer Bohnen, Früchte, Kokosgelee und Wackelpudding unter geschabtem Eis und Kondensmilch, gekrönt von violettem Yams-Eis und Karamellpudding – alles umrühren und genießen.",
+   "herkunft": "Halo-halo heißt auf Tagalog „Durcheinander“ oder „gemischt“. Vorläufer brachten japanische Einwanderer vor dem Zweiten Weltkrieg nach Manila: Sie verkauften geschabtes Eis mit süßen Mungbohnen, das man Mongo-ya nannte. Daraus entstand mit einheimischen Zutaten wie Yams, Kochbananen, Jackfrucht und Kokos das heutige Halo-Halo. Es ist die bekannteste Süßspeise der Philippinen und wird in der heißen Jahreszeit überall verkauft.",
+   "urrezept": "In ein hohes Glas kommen Schichten aus süß eingekochten roten Bohnen, Kichererbsen oder weißen Bohnen, Kochbananen, Jackfrucht, Nata de coco (Kokosgelee), Gelee und gesüßten Palmfrüchten. Darauf kommt fein geschabtes Eis, übergossen mit Kondensmilch. Obenauf liegen Ube Halaya (süßes Yams-Mus), ein Stück Leche Flan, Ube-Eiscreme und manchmal gerösteter Reis (Pinipig).",
+   "heute": "Es gibt einfache Fassungen mit wenigen Zutaten und luxuriöse in Restaurants. Einige Orte sind für eigene Stile bekannt, etwa mit geschabtem Eis aus Milch statt aus Wasser. Bekannte Ketten verkaufen Halo-Halo auch im Ausland.",
+   "echt_tipps": [
+    "Eis sehr fein schaben, nicht crushen",
+    "Ube Halaya und Leche Flan obendrauf machen es festlich",
+    "Kondensmilch oder gezuckerte Kondensmilch großzügig darüber",
+    "Erst am Tisch alles kräftig durchmischen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 8, "einheit": "EL", "zutat": "süß eingekochte rote Bohnen (Glas oder Dose)"},
+    {"menge": 8, "einheit": "EL", "zutat": "süße Kichererbsen oder weiße Bohnen"},
+    {"menge": 8, "einheit": "EL", "zutat": "Nata de coco (Kokosgelee)"},
+    {"menge": 8, "einheit": "EL", "zutat": "Jackfrucht in Sirup, in Streifen"},
+    {"menge": 1, "einheit": "Stück", "zutat": "reife Kochbanane, in Zucker gegart und gewürfelt"},
+    {"menge": 100, "einheit": "g", "zutat": "Gelee (Agar oder Götterspeise), gewürfelt"},
+    {"menge": 4, "einheit": "EL", "zutat": "Ube Halaya (Yams-Mus, Glas)"},
+    {"menge": 4, "einheit": "Stück", "zutat": "Würfel Leche Flan (Karamellpudding)"},
+    {"menge": 4, "einheit": "Stück", "zutat": "Kugeln Ube- oder Vanilleeis"},
+    {"menge": 600, "einheit": "g", "zutat": "Eis, fein geschabt"},
+    {"menge": 200, "einheit": "ml", "zutat": "Kondensmilch (ungesüßt)"},
+    {"menge": 4, "einheit": "EL", "zutat": "gezuckerte Kondensmilch"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Vier hohe Gläser bereitstellen. In jedes Glas je 2 EL Bohnen, 2 EL Kichererbsen, 2 EL Nata de coco, 2 EL Jackfrucht, Bananenwürfel und Gelee schichten.",
+    "Geschabtes Eis bis zum Rand und etwas darüber auftürmen.",
+    "Je 50 ml Kondensmilch und 1 EL gezuckerte Kondensmilch darübergießen.",
+    "Mit je 1 EL Ube Halaya, einem Würfel Leche Flan und einer Kugel Eis krönen.",
+    "Sofort mit langem Löffel servieren und am Tisch durchmischen."
+   ],
+   "zeit_min": 20,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Wikipedia (en): Halo-halo", "url": "https://en.wikipedia.org/wiki/Halo-halo"},
+    {"titel": "Wikipedia (en): Philippine cuisine", "url": "https://en.wikipedia.org/wiki/Philippine_cuisine"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Die bekannteste philippinische Süßspeise, außerhalb der Philippinen aber vor allem in der philippinischen Gemeinschaft bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
+}

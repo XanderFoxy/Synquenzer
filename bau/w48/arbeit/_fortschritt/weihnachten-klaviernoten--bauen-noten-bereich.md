@@ -15,3 +15,5 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
 - Nächster: 3-spieler.js (Web Audio, Lookahead), 4-ansicht.js (Liste/Detail), noten.css, Einbau in 03-lieder.js + index.html Segment
 - [06:05] FERTIG Baustein 3: _bau/noten/teile/3-spieler.js (audioBereit, ton, spielNoten, neuerSpieler(st,{zeit,ende}) mit spielen/stopp/tempo/hand/position).
 - Nächster: 4-ansicht.js (zeige(ziel, rest, H): Liste frei/original, Detail frei mit Notenblatt+Leiste, Detail original), 5-ende.js (window.WZN)
+- [06:20] FERTIG Baustein 4: 4-ansicht.js + 5-ende.js; _bau/noten/bauen.sh → noten.js (58 KB, Syntax ok). daten-bauen.py säubert interne Notizen („die App dürfte…“).
+- Nächster: noten.css, Einbau in _bau/b-teile/03-lieder.js (Segment noten, notenLaden, VERWEIS, Klavier-Knopf), index.html Segment, Version 4 (app.js, index.html, sw.js wz-4)
