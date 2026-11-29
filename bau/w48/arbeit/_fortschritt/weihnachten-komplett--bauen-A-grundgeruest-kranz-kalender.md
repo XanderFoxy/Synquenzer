@@ -20,5 +20,10 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] Test Lauf 2: OK 89 / FEHLER 0 inkl. Offline (SW) -> _bau/test-ergebnis.txt
 - [x] Patch 2 (_bau/patch2.py + Edits in app.js): Flammen/Schein/Funken als eigene HTML/SVG-Ebenen über ruhendem Kranz-SVG (kein Neuzeichnen des Kranzes pro Bild); Stern ohne Animation; quer: Kranz kleiner
 - [x] Test Lauf 3: OK 89 / FEHLER 0
-## Nächster Schritt
-- Bericht (8 Zeilen) an Hauptsitzung
+- [x] Emoji-/Marken-Scan sauber; Größe ohne _bau 776 KB (Start lädt ~250 KB inkl. Schriften)
+## Status: SCHRITT A FERTIG – Bericht abgegeben
+## Offen für Schritt B
+- Türchen-Texte sind auf 2026 zugeschnitten (z. B. Tür 6 = 2. Advent); für 2027 Daten anpassen
+- daten/lieder.json ist leerer Platzhalter -> echte Liste einsetzen
+- Lieder 'Lasst uns froh und munter sein', 'Sankta Lucia' (Tür 5/13) haben noch keinen Eintrag
+- Gedichte: Wortlaut teils nicht gegen Wikisource geprüft (in App ehrlich vermerkt)
