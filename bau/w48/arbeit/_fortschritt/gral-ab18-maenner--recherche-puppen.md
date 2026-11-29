@@ -10,3 +10,16 @@ Notizen bisher:
 - Fake-Shops: malwaretips Berichte (de-mrlsexdoll.com u.a.), Warnzeichen: zu billig, keine Firmendaten
 - Innerbody: WM Doll "favorite brand for most people"
 Nächster Schritt: Hersteller (RealDoll, WM, Irontech, Starpery, Zelex, Tantaly-Torso), Heizung/Robotik, DE-Shops, Zoll
+Notizen Runde 2 (Websuche):
+- Galaxus (CH) führt Zelex, Irontech, WM Doll; Zelex Full Silicone Sif 170 cm = CHF 2690 (galaxus.ch/de/s17/product/zelex-full-silicone-doll-sif-170-cm-sexpuppe-56367887); Zelex Hybrid (Silikonkopf+TPE) Eva 168, Lara 170 usw.
+  Galaxus Kategorie: galaxus.at/de/s17/producttype/sexpuppe-3504 (ID 3504 gleich in allen Ländern)
+- Zelex SLE = eigene Silikonmischung, günstiger; Reseller: 164 cm SLE ca. 1620 USD; EU-Händler 170 cm 1889 € netto / 2116 € inkl. MwSt
+- WM Doll TPE: 157 cm ~920-1020 USD, 29 kg; 164 cm 33 kg; Irontech 165 TPE ~740-820 USD, 36 kg (Reseller-Angaben)
+- Innerbody: WM Doll "favorite brand for most people"
+- Starpery: Köpfe immer Silikon, Körper Silikon/TPE; Optionen bewegliche Augen, implantierte Haare, Heizung; Owner-Lob Realismus
+- Heizung als Option: Aufpreis ca. 85–150 USD (Vergleichstabelle, Datum unklar); Tantaly USB-Heizstab 21,99 USD; Wikipedia: Besitzer wärmen mit Heizdecke/Bad
+- Tantaly: Torsos 149,99 bis >800 USD; Britney 2.0 399,99 USD (TPE); Rebecca 27 kg Torso mit Beinen 5490 DKK (pricerunner.dk)
+- Realbotix: Echo 11.950 USD (Tisch) / 59.950 USD (Ganzkörper), 2. HJ 2027, nur USA, App-Abo ab 19,99 USD/Monat; Abyss Creations (RealDoll) gehört zu Realbotix seit 2024
+- Wikipedia Sex doll: Silikon/TPE ~ halbes Menschengewicht; Abyss seit 2009 Platin-Silikon; RealDoll PVC-Skelett mit Stahlgelenken
+- Zoll: Verbraucherzentrale – Drittland: EUSt 19 %, seit 1.7.2021 keine Freigrenze; über 150 € auch Zoll; Servicepauschale Post 6 €
+- Fake-Shops: malwaretips (de-mrlsexdoll.com, sale-doll.com), Trend Micro (rsgdolls.com)
