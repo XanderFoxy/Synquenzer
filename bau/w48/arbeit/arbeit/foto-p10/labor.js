@@ -517,7 +517,9 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   //    aufgeraut, an Kanten entsteht kein Saum (eine breitere Basis gäbe dunkle Ränder an Gesicht/Schultern).
   // Akzente nur dort, wo sie deutlich dunkler als die hellen Motiv-Töne sind (Pupille, Braue, Lippe) – nicht die Haut drumherum
   float akz = Ak*smoothstep(0.08, 0.22, kod1(anker.x) - l);
-  float a1 = F(G1), xb = log2(max(lin1(clamp(a1, 0.0, 1.0)), 1e-7)/anker.x);
+  //    In ruhigen Flächen (Unterschied G1/G2 nur Rauschen) liest sie das breitere Band G2: sonst verstärkt die steile Low-Key-Kurve das Korn.
+  float a1 = F(G1), a2 = F(G2), wfl = 1.0 - smoothstep(1.5*tau.y, 4.0*tau.y, abs(a1 - a2));
+  float xb = log2(max(lin1(clamp(mix(a1, a2, wfl), 0.0, 1.0)), 1e-7)/anker.x);
   if (modus == 1) x -= st*lk.x*sp(-xb)*(1.0 - 0.9*akz)*(1.0 - 0.45*Hs);
   if (modus == 2) x += st*lk.x*sp(-xb)*(1.0 - 0.8*akz);
   // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
@@ -533,7 +535,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 3) Formen modellieren (kantenerhaltende Bänder der Licht-Karte): Lichter der Formen heben, Schatten vertiefen
   if (mitKarte == 1) e += st*wO*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs))*(modus == 2 ? mix(0.6, 1.0, Mo) : 1.0);
   // 4) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
-  float a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
+  float a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
   float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
   // 0.9.1: Details (gemessen an der Ausgangshelligkeit) im Verhältnis der Tonänderung einsetzen – wo Low-Key stark abdunkelt, behielt

@@ -20,3 +20,7 @@ Notizen je App -> arbeit/speicher/alltag-notizen/NN-app.md
 - Nächster: Bildwerk (push/foto)
 - [x] Bildwerk -> alltag-notizen/06-bildwerk.md (IDB bildwerk: dokumente/raster/referenzen; bildwerk-personen; Blobs groß)
 - Nächster: Weihnachten (push/weihnachten app.js, bereiche.js)
+- [x] Weihnachten -> alltag-notizen/07-weihnachten.md (wz-tueren-<Jahr>, wz-filter, wz-lesegroesse)
+- Nächster: Übersicht (push/uebersicht/index.html)
+- [x] Übersicht: nur uebersicht.thema (Z.15/813/823); Versions-Abruf relativ ../ (bricht auf eigenem Ursprung, harmlos)
+- Nächster: plan-alltag.md schreiben (Abschnitt 0 wie plan-lernen, 8 Abschnitte, Tabelle)

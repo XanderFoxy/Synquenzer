@@ -55,3 +55,15 @@
 ## grammis (IDS Mannheim): Grammatik-Informationssystem, LernGrammis frei verfügbar (grammis.ids-mannheim.de) – für Fortgeschrittene/Lehrkräfte
 ## Deutsche Grammatik 2.0 (Mattmüller): Erklärungen online, Übungsbuch E-Book ~5,99 €, nur Teil der Übungen gratis
 ## Language Reactor: Chrome-Erweiterung, gratis Doppel-Untertitel Netflix/YouTube; Pro ~5 $/Monat (Maschinenübersetzung, Wörter speichern); nur Desktop, kein iPhone
+## Maus International: Lach- und Sachgeschichten auf Arabisch, Kurdisch, Dari, Ukrainisch, Englisch, Französisch u.a. (wdrmaus.de/extras/maus_international) – Stand 2023, App-Kosten nicht belegt
+## Englisch
+- BBC Learning English: gratis, alle Niveaus (Angaben A1/A2–B2/C1 widersprüchlich), Kurse, Grammatik, Aussprache, 6 Minute English (aus_wissen) – bbc.co.uk/learningenglish
+- British Council LearnEnglish: freie Übungen ohne Konto (Feedback richtig/falsch, kein Fortschritt), Gratis-Konto für Learning hub; Bezahl-Abo extra (learnenglish.britishcouncil.org/getting-started)
+- VOA Learning English: nicht per Suche belegt -> aus_wissen
+## Spanisch
+- Dreaming Spanish: Gratis ca. 1.000 Videos (Angaben schwanken: "hunderte"), Premium 7,99 $/Monat Web (9,99 $ App Store US), 7.300+ Zusatzvideos (copycatcafe Nov 2026, fluentu)
+- Coffee Break Spanish/Italian: jede Stufe beginnt mit Gratis-Podcast (noun.town 2026)
+## Italienisch
+- Duolingo meist als beste Gratis-App für Einstieg; Coffee Break Italian gratis Podcast; FSI-Kurs (gemeinfrei, US-Regierung) – aus_wissen; Online Italian Club (CEFR, gratis)
+## Arabisch
+- Al Jazeera Learning Arabic (learning.aljazeera.net): gratis MSA, Kurzvideos, Einstufungstest, Stufen Einstieg bis Proficiency, Medien- + Allgemeinsprache, "News in Levels", Oberflächen EN/FR/TR/ES (McGill blog, Reading Matrix 2021)
