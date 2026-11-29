@@ -72,3 +72,25 @@
   https://www.t-online.de/ratgeber/id_87397384/die-besten-ultraschallreiniger-zum-reinigen-von-brillen-schmuck-und-uhren.html
   https://goldschmiede-plaar.de/2024/06/20/schmuck-reinigen-die-besten-tipps-und-hausmittel
 - Ultraschall-Waschgerät: kein StiWa-Test gefunden (nur Ultraschallstifte Flecken) -> prüfen, sonst weglassen
+- Kavitation: Vakuumbläschen implodieren an Oberfläche -> Stoßwellen/Scherströmung; 25–40 kHz kräftig, 80–130 kHz sanft; Spülmittel senkt Oberflächenspannung
+  https://wissenschaft.de/artikel/grossputz-mit-ultraschall
+  https://www.elma-ultrasonic.com/en/ultraschallreinigung
+  https://getinge.com/us/campaigns/ultrasonic-solutions/what-is-cavitation
+- Ultraschall-Waschgerät: keine unabh. Verbrauchertests; Springer Energy Efficiency 2023 nur Getränkeflecken; kein Spülen/Schleudern
+  https://link.springer.com/article/10.1007/s12053-023-10115-7
+## Wasser aus Lautsprecher
+- Uhr: Wassersperre ausschalten -> stößt Wasser per Schalldruck aus (offiziell bei der Uhr); Handy: 165-Hz-Ton nur Anekdoten/App-Werbung, keine unabh. Tests -> "plausibel, unbelegt"
+  https://www.iphone-ticker.de/apple-watch-die-wassersperre-funktion-in-zeitlupe-159033/
+  https://www.vodafone.de/featured/article/apple-watch-wassersperre-beim-schwimmen-nutzen-54483
+  https://ubergizmo.com/2016/12/sonic-app-eject-water-iphone-7  (Autor: nicht verifizierbar)
+## Reis
+- Hersteller: nicht in Reis (Reispartikel können schaden); Stecker nach unten, trocken, gut belüftet, bis 24 h; kein Föhn/keine Druckluft/nichts reinstecken
+  https://support.apple.com/en-ch/102643
+  https://www.macrumors.com/how-to/do-not-put-wet-iphone-in-rice/
+  https://www.euronews.com/next/2024/02/21/heres-what-to-do-if-your-iphone-gets-wet-hint-dont-put-it-in-rice
+## Magnet-Kalkschutz
+- StiWa 2000 "Ein Schlag ins Wasser": nur 3 wirken, 10 mangelhaft; Praxistest W 512: nur 2 elektrochemische wirkten; Empa: Experten uneins; Beobachter CH
+  https://www.test.de/Physikalische-Wasserbehandler-Ein-Schlag-ins-Wasser-16891-0/
+  https://www.beobachter.ch/konsum/wasserbehandler-kalkverhutung-nicht-kalkulierbar-0
+  https://ost.ch/fileadmin/dateiliste/3_forschung_dienstleistung/3.2_interdisziplinaere_themen/3.2.6_kmn_kompetenzzentrum_mathematik_und_naturwissenschaften/angewandte_chemie/pdf_angewandtechemie/240619_factsheet_kalkschutz_kmn.pdf
+  https://www.baulinks.de/webplugin/2003/1037.php4

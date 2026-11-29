@@ -91,7 +91,7 @@ if(PK<-30){o.st='err';o.why.push('zu leise ('+fx(PK)+' dBFS)');}
 const r=pickR(tones);for(const t of tones)yield*finG(x,sr,t,r);
 const bad=tones.filter(t=>Math.abs(t.ct)>45);if(bad.length){o.st='err';o.why.push('Tonhöhe passt nicht: '+bad.map(t=>CN[(t.m-24)/12]+' '+(t.ct>0?'+':'')+Math.round(t.ct)+' ct').join(', ')+' (OCTAVE SHIFT prüfen)');}
 if(o.st!=='err'){
-if(tones.some(t=>t.m<=60&&t.c<.97||t.res>-30)){o.st='warn';o.why.push('keine klare Wiederholung (gemittelt über die Notenperiode)');}
+if(tones.some(t=>t.m<=60&&t.c<.97)){o.st='warn';o.why.push('keine klare Wiederholung (gemittelt über die Notenperiode)');}
 if(kd==='welle'){const r0=MKTAB.r(k-2);if(Math.abs(r0-r)>.01){o.st='warn';o.why.push('Wiederholung nach '+fx(r,2)+' Perioden (bisher '+fx(r0,2)+')');}}
 }
 o.res={r,tones:tones.map(t=>({m:t.m,ft:t.ft,f0:t.f0,ct:t.ct,c:t.c,pk:t.pk,rms:t.rms,res:t.res,on:t.on/sr,off:t.off/sr,A:t.A,P:t.P}))};

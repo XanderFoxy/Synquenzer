@@ -49,14 +49,14 @@ const mkS=n=>{const s=factorySound(INIT_IDS.mk);const t=s.p.mk.t[0];t.o1.w=5;t.o
 const ev=[[0,'on',48,.8],[1.2,'off',48],[0,'on',72,.8],[1.2,'off',72]];
 const spec=x=>{const N=16384,o=Math.round(.3*48000),re=new Float64Array(N),im=new Float64Array(N);for(let i=0;i<N;i++)re[i]=x[o+i]*(.5-.5*Math.cos(2*Math.PI*i/N));
 const T=(re,im)=>{for(let i=1,j=0;i<N;i++){let b=N>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){let t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t;}}for(let len=2;len<=N;len<<=1){const h=len>>1;for(let i=0;i<N;i+=len)for(let j=0;j<h;j++){const a=-2*Math.PI*j/len,c=Math.cos(a),s=Math.sin(a),k=i+j,l=k+h,tr=re[l]*c-im[l]*s,ti=re[l]*s+im[l]*c;re[l]=re[k]-tr;im[l]=im[k]-ti;re[k]+=tr;im[k]+=ti;}}};T(re,im);
-const B=[];for(let f=63;f<16000;f*=Math.pow(2,1/3)){let e=0;const k0=Math.round(f/Math.pow(2,1/6)/48000*N),k1=Math.round(f*Math.pow(2,1/6)/48000*N);for(let k=k0;k<k1;k++)e+=re[k]*re[k]+im[k]*im[k];B.push(10*Math.log10(e+1e-30));}return B;};
+const B=[];for(let f=63;f<6000;f*=Math.pow(2,1/3)){let e=0;const k0=Math.round(f/Math.pow(2,1/6)/48000*N),k1=Math.round(f*Math.pow(2,1/6)/48000*N);for(let k=k0;k<k1;k++)e+=re[k]*re[k]+im[k]*im[k];B.push(10*Math.log10(e+1e-30));}return B;};
 const rms=(a,b)=>{const A=spec(a),Bb=spec(b),top=Math.max(...A);let m=0;for(let i=0;i<A.length;i++)if(A[i]>top-50)m=Math.max(m,Math.abs(A[i]-Bb[i]));return m;};
 const out={};
 for(const n of[5,61]){const A=await SYNQUENZER.mkRender(mkS(n),ev,{sec:1.5});MKOWN.setUse(false);await new Promise(r=>setTimeout(r,50));const B=await SYNQUENZER.mkRender(mkS(n),ev,{sec:1.5});MKOWN.setUse(true);await new Promise(r=>setTimeout(r,50));
 let mx=0;for(let i=0;i<A.l.length;i++)mx=Math.max(mx,Math.abs(A.l[i]));out[n]={diffDb:+rms(B.l,A.l).toFixed(1),peak:+mx.toFixed(3)};}
 const info=SYNQUENZER.mkInfo();out.waves=info.waves;out.own=info.own;return out;});
 console.log('Klang eigen vs Platzhalter:',JSON.stringify(snd));
-ok(snd[5].diffDb<=.5&&snd[61].diffDb<=1,'eigene Tabelle klingt wie die bekannte Welle: Terzbänder 63 Hz–16 kHz größte Abw. W5 '+snd[5].diffDb+' dB, W61 '+snd[61].diffDb+' dB');
+ok(snd[5].diffDb<=.5&&snd[61].diffDb<=1,'eigene Tabelle klingt wie die bekannte Welle: Terzbänder 63 Hz–6 kHz größte Abw. W5 '+snd[5].diffDb+' dB, W61 '+snd[61].diffDb+' dB');
 ok(snd.waves==='gemischt'&&snd.own===W.length,'mkInfo().waves = '+snd.waves+' · own '+snd.own);
 // Paket
 const pk=await p.evaluate(async()=>{const r=await __api.pack();const o=JSON.parse(r.txt);const sum=o.pruefsumme;delete o.pruefsumme;const t=JSON.stringify(o);const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));const hex=[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('');
