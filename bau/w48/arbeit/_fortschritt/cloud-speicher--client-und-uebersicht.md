@@ -26,3 +26,5 @@
   Dabei behoben: uebernehmeLokal(localStorage) stürzte ab (dateien fehlte) – speicher.js; Kachel-Link ohne „/“ vor #; Status in der Übersicht wird bei Öffnen/Rückkehr frisch geprüft.
   Messwerte: speichern→gesichert ≈ 620 ms (inkl. 300 ms Entprellen), 1 MB hoch ≈ 1,8 s, runter ≈ 1,2 s (von hier, nicht aus DE).
 - NÄCHSTER Schritt: Fotos ansehen, dann EINBAU.md + PFLEGE.md-Absatz.
+- Test erweitert: quer ohne Code, Verschlüsselung (verschluesseln:true) -> 63 OK / 0 FEHL. Einheiten in der Übersicht dezimal (800 MB wie Server).
+- NÄCHSTER Schritt: EINBAU.md schreiben (arbeit/speicher/EINBAU.md), PFLEGE.md-Absatz in uebersicht-neu.

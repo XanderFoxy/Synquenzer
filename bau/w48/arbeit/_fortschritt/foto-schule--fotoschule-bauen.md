@@ -23,3 +23,5 @@ Start: 29.11. (kein früherer Stand gefunden)
 - 05-kern2.js (kette, zeichenUebung, halteUebung, labor-Lader), 10-szenen.js (Z.*-Zeichenhelfer, hell(), mischF()), 20-grundlagen.js (L1–L5) geschrieben.
 - reglerUebung kann cfg.aktualisiere (Szene einmal zeichnen, danach nur Opacity umschalten).
 - Nächster Schritt: 30-bildaufbau.js (L6–L15), 40-licht.js, 50-kamera.js, 60-genres.js, 70-bearbeitung.js, 80-rest.js, 99-ende.js, labor.js
+- 30-bildaufbau.js (L6–L15), 40-licht.js (L16–L22), 50-kamera.js (L23–L27) geschrieben (noch ungetestet).
+- Nächster Schritt: 60-genres.js (L28–L36), 70-bearbeitung.js (L37, L43 + labor-Aufrufe), 80-rest.js (L44–L46), 99-ende.js, baue-uebungen.sh, labor.js, kamera.js, CSS-Ergänzungen (.runden .zeitband .kontakt figure .szene.greif), sw.js, manifest, Icons

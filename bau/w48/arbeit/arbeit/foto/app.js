@@ -3,7 +3,7 @@
 import { VERSION, ANALYSE_KANTE, DB_NAME, DB_VERSION, ART, FEHLER, BildwerkFehler, neuesDokument, neuerSchritt, neueId, gesichtsKopie } from './typen.js';
 import { kanal } from './rpc.js';
 import { erstellePipeline } from './gl.js';
-import { setzeQuellen } from './modelle.js';
+import { setzeQuellen, MODELLE, LAUFZEIT } from './modelle.js';
 import { geometrieMatrix, bildschirmZuQuelle, vorschlagAusRaendern, rahmen, invers3, wende } from './zuschnitt.js';
 
 /** Größte Ausgabe, die Safari auf dem iPhone noch als Leinwand kodieren kann (≈ 4096²). */
@@ -20,6 +20,23 @@ export const MODI = Object.freeze([
   { id: 'auswahl', titel: 'Masken', lang: 'Masken' }, { id: 'retusche', titel: 'Retusche', lang: 'Retusche' }, { id: 'zuschnitt', titel: 'Zuschnitt', lang: 'Zuschnitt' },
 ]);
 export const REITER = MODI;   // alter Name (Schnittstelle)
+/** 1.0: ein Satz je Modus – erscheint beim ersten Öffnen und wenn man den Modus-Knopf gedrückt hält. */
+export const MODUS_ERKLAERUNG = Object.freeze({
+  auto: 'Verbessern auf einen Tipp: Licht formen, Kunstwerk, Alles automatisch. Ins Bild tippen wählt einen Bildteil aus.',
+  looks: 'Fertige Bildstimmungen. Antippen probiert sie aus, ein zweiter Tipp öffnet die Feinregler.',
+  licht: 'Licht und Schatten formen – automatisch oder mit dem Pinsel abwedeln und nachbelichten.',
+  schaerfe: 'Schärfe in Stufen, von feinen Haaren bis zu groben Konturen. Eine Lupe zeigt 1:1 vorher und nachher.',
+  bereiche: 'Ins Bild tippen legt einen Bereich nach Farbe an – dann heller, dunkler oder leuchtender.',
+  haare: 'Haare finden und umfärben.',
+  hintergrund: 'Motiv finden und den Hintergrund weicher, dunkler oder blasser machen.',
+  regler: 'Alle Regler: Licht, Präsenz, Farbe, Kurve, Farbtöne, Details, Effekte.',
+  auswahl: 'Bildteile auswählen – Haut, Person, Haare, Kleidung, Himmel, Hintergrund – und nur dort ändern.',
+  retusche: 'Störendes entfernen, Gesicht auffrischen, bestes Gesicht aus einer Serie, hochskalieren.',
+  zuschnitt: 'Zuschneiden, drehen und gerade richten.',
+});
+/** 1.0: lesbare Namen im Verlauf (Regler-IDs → Titel). */
+const REGLER_NAME = { belichtung: 'Belichtung', kontrast: 'Kontrast', lichter: 'Lichter', tiefen: 'Tiefen', weiss: 'Weiß', schwarz: 'Schwarz', klarheit: 'Klarheit', struktur: 'Struktur',
+  dunst: 'Dunst', dynamik: 'Dynamik', saettigung: 'Sättigung', temperatur: 'Temperatur', toenung: 'Tönung', schaerfe: 'Schärfe', rauschL: 'Rauschen', rauschF: 'Farbrauschen', vignette: 'Vignette', korn: 'Korn' };
 /** Kurzer Hinweis je Modus, wenn die Werkzeugleiste sonst leer bliebe. */
 const MODUS_HINWEIS = { zuschnitt: 'Ecken und Kanten ziehen · Fertig übernimmt', auswahl: '' };
 const S = (d) => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -44,9 +61,15 @@ export const ICON = {
   vorher: S('<path d="M12 4a8 8 0 1 0 0 16z" fill="currentColor" stroke="none" opacity=".85"/><circle cx="12" cy="12" r="8"/>'),
   pinsel: S('<path d="M14.5 4.5l5 5-7.5 7.5-5-5z"/><path d="M7 12c-2.5 0-3.5 2-3.5 4.5S2 20 2 20s5 .5 6.5-1.5S9 15 9 14"/>'),
   karte: S('<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 15l5-5 4 4 3-3 4 4"/>'),
+  // 1.0 Ablauf: Haken, Verlauf, Bestes Gesicht
+  haken: S('<path d="M5 12.5l4.5 4.5L19 7.5"/>'), verlauf: S('<path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3.5 4.5V9H8"/><path d="M12 7.5V12l3 2"/>'),
+  tippen: S('<circle cx="12" cy="9" r="3"/><path d="M12 2v2M5 9H3M21 9h-2M7 4l1.4 1.4M17 4l-1.4 1.4"/><path d="M10 13.5V21l2.2-1.6L14 22l1.6-.8-1.8-2.8 2.7-.4z"/>'),
+  ueber: S('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><path d="M12 7.6v.2" stroke-width="2.4"/>'),
   // 1.0 Licht formen: Büste, Lichtseite gefüllt
   lform: S('<circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20.5c.6-3.9 3.5-6.4 7.2-6.4s6.6 2.5 7.2 6.4"/><path d="M12 4.9a3.6 3.6 0 0 1 0 7.2z" fill="currentColor" stroke="none"/><path d="M12 14.1c3.7 0 6.6 2.5 7.2 6.4H12z" fill="currentColor" stroke="none" opacity=".55"/>'),
 };
+
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 // ---------- IndexedDB ----------
 function oeffneDB() {
@@ -149,7 +172,7 @@ export async function starte(wurzel, opts = {}) {
     z.doc = { ...neu, geaendert: Date.now() };
     nachAenderung();
   }
-  function nachAenderung() { emit('zustand', app.zustand()); kopfAktualisieren(); plane(); sichereBald(); if (z.doc?.schritte.some((s) => s.maske)) bauFehlendeMasken(); laborBereit(); }
+  function nachAenderung() { emit('zustand', app.zustand()); kopfAktualisieren(); verlaufZeigen(); plane(); sichereBald(); if (z.doc?.schritte.some((s) => s.maske)) bauFehlendeMasken(); laborBereit(); }
   // 0.6 Labor: Modul erst laden, wenn ein Dokument Labor-Schritte hat (oder die Oberfläche app.labor() ruft); danach
   // fehlende Raster (Bereichs-Grenzen, Hautschutz) im Hintergrund nachbauen.
   const LABOR_ARTEN = new Set([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST, ART.LICHTFORM]);
@@ -169,13 +192,30 @@ export async function starte(wurzel, opts = {}) {
   const zugEnde = () => { letzterSchluessel = null; };
   addEventListener('pointerup', () => setTimeout(zugEnde, 0), true); addEventListener('pointercancel', () => setTimeout(zugEnde, 0), true);
   // 0.7: Rückgängig/Wiederholen sagen, was sie tun („Rückgängig: Bereich 2 – Gelb“)
-  function rueckgaengig() {
+  function rueckgaengig(still) {
     if (!vergangen.length || !z.doc) return; grenzeVerwerfen(); const s = vergangen.pop(); zukunft.push({ ...schnapp(z.doc), name: s.name });
-    z.doc = { ...z.doc, schritte: s.schritte, geometrie: s.geometrie }; letzterSchluessel = null; nachAenderung(); reiterNeu(); meldung(`Rückgängig: ${s.name}`);
+    z.doc = { ...z.doc, schritte: s.schritte, geometrie: s.geometrie }; letzterSchluessel = null; if (still) return; nachAenderung(); reiterNeu(); meldung(`Rückgängig: ${schoenerName(s.name)}`);
   }
-  function wiederholen() {
+  function wiederholen(still) {
     if (!zukunft.length || !z.doc) return; grenzeVerwerfen(); const s = zukunft.pop(); vergangen.push({ ...schnapp(z.doc), name: s.name });
-    z.doc = { ...z.doc, schritte: s.schritte, geometrie: s.geometrie }; letzterSchluessel = null; nachAenderung(); reiterNeu(); meldung(`Wiederholt: ${s.name}`);
+    z.doc = { ...z.doc, schritte: s.schritte, geometrie: s.geometrie }; letzterSchluessel = null; if (still) return; nachAenderung(); reiterNeu(); meldung(`Wiederholt: ${schoenerName(s.name)}`);
+  }
+  /** 1.0 Verlauf: zu Stand k springen (0 = Original, n = jetzt, > n = schon Zurückgenommenes wiederholen). Ein Sprung = eine Meldung. */
+  function springeZu(k) {
+    const n = vergangen.length; if (!z.doc || k === n) return;
+    const ziel = k < n ? vergangen[k] : null;
+    if (k < n) for (let i = n; i > k; i--) rueckgaengig(true); else for (let i = n; i < k && zukunft.length; i++) wiederholen(true);
+    nachAenderung(); reiterNeu();
+    meldung(k === 0 ? 'Zurück zum Original – „Wiederholen“ holt alles wieder' : k < n ? `Zurück zu Schritt ${k}: ${schoenerName(vergangen[k - 1]?.name)}` : `Wieder da: Schritt ${k}`);
+    void ziel;
+  }
+  /** Lesbarer Name eines Verlauf-Eintrags (Regler-IDs, Ziehen-Schlüssel). */
+  function schoenerName(n) {
+    const t = String(n || 'Änderung');
+    if (REGLER_NAME[t]) return REGLER_NAME[t];
+    if (t.startsWith('kurve')) return 'Kurve'; if (t.startsWith('hsl')) return 'Farbtöne';
+    if (t.startsWith('deckkraft')) return 'Deckkraft'; if (t.startsWith('look-fein')) return 'Look fein'; if (t === 'look-staerke') return 'Look-Stärke';
+    return t;
   }
 
   // ---------- Rendern ----------
@@ -183,6 +223,7 @@ export async function starte(wurzel, opts = {}) {
   function cssGroesse() { return { cssB: canvas.clientWidth || 1, cssH: canvas.clientHeight || 1, dpr: canvas.width / Math.max(1, canvas.clientWidth) }; }
   function renderDoc() {
     if (!z.doc) return null;
+    if (z.verlaufVorschau) return { ...z.doc, schritte: z.verlaufVorschau.schritte, geometrie: z.verlaufVorschau.geometrie };
     if (z.reiter === 'zuschnitt' && z.zuschnittLive) return { ...z.doc, geometrie: { ...z.zuschnittLive, zuschnitt: { x: 0, y: 0, b: 1, h: 1 } } };
     return z.doc;
   }
@@ -381,13 +422,18 @@ export async function starte(wurzel, opts = {}) {
   $('#kopf').innerHTML = `<button data-k="menue" aria-label="Menü">${ICON.menue}</button>
     <div class="status" role="status" aria-live="polite"><span class="st-symbol" aria-hidden="true"></span><span class="st-text"><small class="st-vor"></small><strong class="st-haupt"></strong></span></div>
     <button data-k="rueck" aria-label="Rückgängig">${ICON.rueck}</button><button data-k="vor" aria-label="Wiederholen">${ICON.vor}</button><button data-k="sichern" aria-label="Sichern und teilen" class="haupt">${ICON.sichern}</button>`;
-  $('#reiter').innerHTML = MODI.map((r) => `<button role="tab" data-r="${r.id}" aria-selected="${r.id === z.reiter}" aria-label="${r.lang}">${ICON[r.id]}<span>${r.titel}</span></button>`).join('');
+  $('#reiter').innerHTML = MODI.map((r) => `<button role="tab" data-r="${r.id}" aria-selected="${r.id === z.reiter}" aria-label="${r.lang}" data-hilfe="${esc(MODUS_ERKLAERUNG[r.id] || '')}">${ICON[r.id]}<span>${r.titel}</span></button>`).join('');
+  for (const [k, t] of [['menue', 'Menü: Foto öffnen, zuletzt bearbeitet, Einführung, Über Bildwerk und Lizenzen.'], ['rueck', 'Rückgängig: den letzten Schritt zurücknehmen.'], ['vor', 'Wiederholen: einen zurückgenommenen Schritt wiederholen.'], ['sichern', 'Sichern: in voller Auflösung in Fotos sichern oder teilen.']]) $(`[data-k="${k}"]`)?.setAttribute('data-hilfe', t);
   const leiste = document.createElement('div'); leiste.id = 'bildleiste'; leiste.hidden = true;
   leiste.innerHTML = `<div class="bl-gruppe"><button data-b="vorher" aria-label="Vorher zeigen, solange gedrückt">${ICON.vorher}<span>Vorher</span></button><button data-b="maske" aria-pressed="false" hidden>${ICON.maske}<span>Maske</span></button></div>
     <div class="bl-gruppe"><button data-b="zoom" hidden aria-label="Ganzes Bild zeigen"><span>100 %</span></button><button data-b="vergleich" aria-pressed="false" aria-label="Vergleich mit Linie">${ICON.vergleich}</button><button data-b="ebenen" aria-label="Ebenen">${ICON.ebenen}</button></div>`;
   const pinselHinweis = document.createElement('div'); pinselHinweis.id = 'pinselhinweis'; pinselHinweis.hidden = true;
   pinselHinweis.innerHTML = `${ICON.pinsel}<span><b>Pinsel aktiv</b> · ein Finger malt · zwei Finger zoomen</span>`;
-  wurzel.append(leiste, pinselHinweis);
+  // 1.0 Verlauf-Leiste (oben im Bild): Original + jeder Schritt. Tipp = dorthin zurück (oder wieder vor), Halten = Vorher dieses Schritts.
+  const verlaufEl = document.createElement('nav'); verlaufEl.id = 'verlauf'; verlaufEl.hidden = true; verlaufEl.setAttribute('aria-label', 'Verlauf der Schritte');
+  // 1.0 Erklärung: einen Knopf gedrückt halten → kurzer Satz, was er macht (data-hilfe oder title)
+  const hilfeEl = document.createElement('div'); hilfeEl.className = 'hilfe-blase'; hilfeEl.setAttribute('role', 'tooltip');
+  wurzel.append(leiste, pinselHinweis, verlaufEl, hilfeEl);
   const dateiEins = document.createElement('input'); dateiEins.type = 'file'; dateiEins.accept = 'image/*,.heic,.heif'; dateiEins.hidden = true;
   const dateiViele = document.createElement('input'); dateiViele.type = 'file'; dateiViele.accept = 'image/*,.heic,.heif'; dateiViele.multiple = true; dateiViele.hidden = true;
   wurzel.append(dateiEins, dateiViele);
@@ -417,8 +463,8 @@ export async function starte(wurzel, opts = {}) {
   });
   // Bildleiste: Vorher (gedrückt halten), Maske/Karte, Zoom zurück, Vergleichslinie, Ebenen
   const vorherKnopf = leiste.querySelector('[data-b="vorher"]'), maskeKnopf = leiste.querySelector('[data-b="maske"]'), zoomKnopf = leiste.querySelector('[data-b="zoom"]');
-  const vorherAn = (e) => { if (!z.doc || z.vorherKnopf) return; e.preventDefault(); try { vorherKnopf.setPointerCapture(e.pointerId); } catch {} z.vorherKnopf = true; z.vergleichVorKnopf = z.vergleich; z.vergleich = 'vorher'; vorherKnopf.setAttribute('aria-pressed', 'true'); hinweisVorher(true); plane(); };
-  const vorherAus = () => { if (!z.vorherKnopf) return; z.vorherKnopf = false; z.vergleich = z.vergleichVorKnopf || 'nachher'; vorherKnopf.setAttribute('aria-pressed', 'false'); hinweisVorher(false); plane(); };
+  const vorherAn = (e) => { if (!z.doc || z.vorherKnopf) return; e.preventDefault(); try { vorherKnopf.setPointerCapture(e.pointerId); } catch {} z.vorherKnopf = true; z.vorherT = performance.now(); z.vergleichVorKnopf = z.vergleich; z.vergleich = 'vorher'; vorherKnopf.setAttribute('aria-pressed', 'true'); hinweisVorher(true); plane(); };
+  const vorherAus = (e) => { if (!z.vorherKnopf) return; z.vorherKnopf = false; if (e?.type === 'pointerup' && performance.now() - (z.vorherT || 0) < 260) meldung('Gedrückt halten zeigt das Vorher – loslassen zeigt wieder das Nachher.'); z.vergleich = z.vergleichVorKnopf || 'nachher'; vorherKnopf.setAttribute('aria-pressed', 'false'); hinweisVorher(false); plane(); };
   vorherKnopf.addEventListener('pointerdown', vorherAn); for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) vorherKnopf.addEventListener(t, vorherAus);
   vorherKnopf.addEventListener('contextmenu', (e) => e.preventDefault());
   leiste.addEventListener('click', (e) => {
@@ -472,7 +518,76 @@ export async function starte(wurzel, opts = {}) {
     r.setAttribute('aria-label', vergangen.length ? `Rückgängig: ${vergangen[vergangen.length - 1].name}` : 'Rückgängig');
     $('[data-k="sichern"]').disabled = !z.doc; leiste.hidden = !z.doc; wurzel.classList.toggle('leer', !z.doc); pinselHinweisZeigen();
   }
-  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  // ---------- 1.0 Verlauf-Leiste ----------
+  /** Stand k (0 = Original … n = jetzt … n + zukunft) als { schritte, geometrie }. */
+  function verlaufStand(k) {
+    const n = vergangen.length; if (k < n) return vergangen[k]; if (k === n) return schnapp(z.doc);
+    return zukunft[zukunft.length - (k - n)] || null;
+  }
+  /** Wert eines Regler-Schritts nach Aktion k (für „Belichtung +0,45“). */
+  function verlaufWert(roh, k) {
+    if (!REGLER_NAME[roh]) return '';
+    const st = verlaufStand(k), g = st?.schritte?.find((x) => x.art === ART.REGLER && !x.maske), w = g?.params?.[roh];
+    if (typeof w !== 'number') return '';
+    const t = roh === 'belichtung' ? w.toFixed(2).replace('.', ',') : String(Math.round(w));
+    return ` ${w > 0 ? '+' : ''}${t}`;
+  }
+  let verlaufSchl = '';
+  function verlaufZeigen() {
+    const n = vergangen.length, m = zukunft.length;
+    const an = !!z.doc && (n + m) > 0; verlaufEl.hidden = !an; wurzel.classList.toggle('mit-verlauf', an); if (!an) { verlaufSchl = ''; verlaufEl.innerHTML = ''; return; }
+    const eintraege = [{ k: 0, t: 'Original' }];
+    for (let i = 0; i < n; i++) eintraege.push({ k: i + 1, t: schoenerName(vergangen[i].name) + verlaufWert(vergangen[i].name, i + 1) });
+    for (let j = m - 1; j >= 0; j--) eintraege.push({ k: n + (m - j), t: schoenerName(zukunft[j].name), spaeter: true });
+    const schl = JSON.stringify([n, eintraege.map((e) => e.t)]); if (schl === verlaufSchl) return; verlaufSchl = schl;
+    verlaufEl.innerHTML = `<span class="vl-titel" aria-hidden="true">${ICON.verlauf}</span>` + eintraege.map((e) => `<button type="button" data-vk="${e.k}" class="${e.spaeter ? 'spaeter' : ''}" aria-current="${e.k === n}" aria-label="${e.k ? `Schritt ${e.k}: ${esc(e.t)}${e.spaeter ? ' (zurückgenommen)' : ''}` : 'Original'} – tippen: hierhin, halten: vorher">${e.k ? `<i>${e.k}</i>` : ''}<span>${esc(e.t)}</span></button>`).join('');
+    const cur = verlaufEl.querySelector('[aria-current="true"]'); if (cur) requestAnimationFrame(() => { const l = verlaufEl.getBoundingClientRect(), r = cur.getBoundingClientRect(); if (r.right > l.right - 8) verlaufEl.scrollLeft += r.right - l.right + 40; else if (r.left < l.left) verlaufEl.scrollLeft -= l.left - r.left + 40; });
+  }
+  { // Tipp = springen, Halten = Vorher dieses Schritts (Stand davor)
+    let vl = null;
+    const ende = () => { clearTimeout(vl?.timer); if (vl?.zeigt) { z.verlaufVorschau = null; hinweisVorher(false); vorherEl.textContent = 'Vorher'; plane(); } };
+    verlaufEl.addEventListener('pointerdown', (e) => {
+      const b = e.target.closest('[data-vk]'); if (!b || !z.doc) return; e.stopPropagation(); const k = Number(b.dataset.vk);
+      vl = { k, x: e.clientX, y: e.clientY, zeigt: false, timer: setTimeout(() => {
+        const st = verlaufStand(Math.max(0, k - 1)); if (!st) return; vl.zeigt = true; z.verlaufVorschau = { schritte: st.schritte, geometrie: st.geometrie };
+        vorherEl.textContent = k ? `Vor Schritt ${k}` : 'Original'; hinweisVorher(true); plane();
+      }, 340) };
+    });
+    verlaufEl.addEventListener('pointermove', (e) => { if (vl && !vl.zeigt && Math.hypot(e.clientX - vl.x, e.clientY - vl.y) > 10) { clearTimeout(vl.timer); vl.bewegt = true; } });
+    verlaufEl.addEventListener('pointerup', (e) => { const v = vl; vl = null; if (!v) return; ende.call(null, v); clearTimeout(v.timer); if (v.zeigt) { z.verlaufVorschau = null; hinweisVorher(false); vorherEl.textContent = 'Vorher'; plane(); return; } if (!v.bewegt && e.target.closest('[data-vk]')) springeZu(v.k); });
+    for (const t of ['pointercancel', 'pointerleave']) verlaufEl.addEventListener(t, () => { const v = vl; if (!v) return; if (t === 'pointerleave' && !v.zeigt) return; vl = null; clearTimeout(v.timer); if (v.zeigt) { z.verlaufVorschau = null; hinweisVorher(false); vorherEl.textContent = 'Vorher'; plane(); } });
+    verlaufEl.addEventListener('contextmenu', (e) => e.preventDefault());
+  }
+
+  // ---------- 1.0 Erklärung per Gedrückthalten (data-hilfe / title) ----------
+  {
+    let h = null, unterdruecke = false;
+    const zu = () => { hilfeEl.classList.remove('an'); };
+    wurzel.addEventListener('pointerdown', (e) => {
+      zu(); const b = e.target.closest('button[data-hilfe], button[title]');
+      if (!b || b.closest('#verlauf') || b.matches('[data-b="vorher"]') || e.target.closest('.rg-z')) return;
+      const text = b.dataset.hilfe || b.getAttribute('title'); if (!text) return;
+      clearTimeout(h?.timer); h = { b, x: e.clientX, y: e.clientY, timer: setTimeout(() => {
+        const r = b.getBoundingClientRect(), W = innerWidth; hilfeEl.textContent = text;
+        const w = Math.min(300, W - 24); hilfeEl.style.width = w + 'px'; hilfeEl.style.left = Math.round(Math.min(W - w - 12, Math.max(12, r.left + r.width / 2 - w / 2))) + 'px';
+        const oben = r.top > 140; hilfeEl.style.top = ''; hilfeEl.style.bottom = '';
+        if (oben) hilfeEl.style.bottom = Math.round(innerHeight - r.top + 8) + 'px'; else hilfeEl.style.top = Math.round(r.bottom + 8) + 'px';
+        hilfeEl.classList.add('an'); unterdruecke = true; try { navigator.vibrate?.(8); } catch {}
+      }, 520) };
+    }, true);
+    wurzel.addEventListener('pointermove', (e) => { if (h && Math.hypot(e.clientX - h.x, e.clientY - h.y) > 10) { clearTimeout(h.timer); h = null; } }, true);
+    for (const t of ['pointerup', 'pointercancel']) wurzel.addEventListener(t, () => { if (h) clearTimeout(h.timer); h = null; if (hilfeEl.classList.contains('an')) setTimeout(zu, 2600); }, true);
+    // Der Klick nach dem Halten löst die Aktion nicht aus (man wollte nur lesen)
+    wurzel.addEventListener('click', (e) => { if (unterdruecke) { unterdruecke = false; e.stopPropagation(); e.preventDefault(); } }, true);
+    wurzel.addEventListener('contextmenu', (e) => { if (e.target.closest('button[data-hilfe], button[title]')) e.preventDefault(); });
+  }
+  /** Beim ersten Öffnen eines Modus einmal kurz sagen, wofür er ist. */
+  function modusErklaeren(id) {
+    let l = []; try { l = JSON.parse(localStorage.getItem('bildwerk-modi-gesehen') || '[]'); } catch { l = []; }
+    if (l.includes(id) || !MODUS_ERKLAERUNG[id] || opts.test) return; l.push(id); try { localStorage.setItem('bildwerk-modi-gesehen', JSON.stringify(l)); } catch {}
+    meldung(MODUS_ERKLAERUNG[id]);
+  }
 
   // ---------- Meldungen + Blätter ----------
   const toast = document.createElement('div'); toast.className = 'toast'; toast.setAttribute('role', 'status'); flaeche.appendChild(toast);
@@ -599,9 +714,10 @@ export async function starte(wurzel, opts = {}) {
   // INTEGRATION: Retusche-Stufen (Flicken) registrieren, sobald ein Dokument sie braucht – nicht erst, wenn der Reiter offen war.
   async function retuscheStufen(doc) {
     const arten = new Set((doc?.schritte || []).map((s) => s.art));
-    const E = (arten.has(ART.ENTFERNEN) || arten.has(ART.AUFFRISCHEN)) ? await lade('entfernen') : null;
+    const E = (arten.has(ART.ENTFERNEN) || arten.has(ART.AUFFRISCHEN) || arten.has(ART.SERIE)) ? await lade('entfernen') : null;
     if (E) { pipeline.registriereStufen(E.STUFEN); E.setzeFlickenLader((id) => raster.hole(id), plane); }
     if (arten.has(ART.AUFFRISCHEN)) { const H = await lade('hoch'); pipeline.registriereStufen(H.STUFEN); }
+    if (arten.has(ART.SERIE)) { const Se = await lade('serie'); pipeline.registriereStufen(Se.STUFEN); }
     if (E) plane();
   }
 
@@ -615,7 +731,7 @@ export async function starte(wurzel, opts = {}) {
     aendere((d) => {
       let s = globalerRegler(d); if (!s) { s = neuerSchritt(ART.REGLER); d.schritte.push(s); }
       setzePfad(s.params, id, wert); return d;
-    }, { zusammenfassen: 'regler:' + id, name: id });
+    }, { zusammenfassen: 'regler:' + id, name: REGLER_NAME[id] ? id : schoenerName(id) });
     if (anschlag) { emit('grenze', { ok: false, regler: id, anschlag: true }); if (!GZ.anschlagGemeldet) { GZ.anschlagGemeldet = true; grenzeMelden(wert >= (b.hi - 1e-6) ? 'Grenze erreicht – heller brennen die Lichter aus.' : 'Grenze erreicht – dunkler saufen die Tiefen ab.'); } }
     if (phase === 'ende') { z.qualitaet = 'voll'; zugEnde(); plane(); GZ.bereich = null; GZ.anschlagGemeldet = false; }
   }
@@ -645,7 +761,7 @@ export async function starte(wurzel, opts = {}) {
     for (const x of leisteR.children) x.setAttribute('aria-selected', String(x.dataset.r === id));
     const b = leisteR.querySelector(`[data-r="${id}"]`);   // aktiven Modus in der Leiste sichtbar halten (nur die Leiste scrollt)
     if (b) { const l = leisteR.getBoundingClientRect(), r = b.getBoundingClientRect(); if (r.left < l.left) leisteR.scrollLeft -= l.left - r.left + 24; else if (r.right > l.right) leisteR.scrollLeft += r.right - l.right + 24; if (r.top < l.top) leisteR.scrollTop -= l.top - r.top + 12; else if (r.bottom > l.bottom) leisteR.scrollTop += r.bottom - l.bottom + 12; }
-    reiterNeu(); plane();
+    reiterNeu(); plane(); modusErklaeren(id);
   }
   function aufraeumen() {
     for (const f of reiterAufraeumen) try { f(); } catch {} reiterAufraeumen = [];
@@ -693,7 +809,23 @@ export async function starte(wurzel, opts = {}) {
           if (e.target.closest('[data-auto]')) autoAnwenden().catch(fehler); const v = e.target.closest('[data-vs]'); if (v) vorschlagAnwenden(vs[Number(v.dataset.vs)], v).catch(fehler);
         };
         reiterAufraeumen.push(() => { wz.onclick = null; feldF?.zerstoere?.(); feldF = null; feldArt = null; });
-        rg.innerHTML = analyseText();
+        rg.innerHTML = fuehrungHTML();
+        rg.onclick = (e) => {
+          const k = e.target.closest('[data-fs]'); if (!k) return;
+          const was = k.dataset.fs;
+          if (was === 'auto') autoAnwenden().then(() => reiterNeu()).catch(fehler);
+          else if (was === 'lform') { const da = hat(ART.LICHTFORM); feld('lform', !da).catch(fehler); }
+          else if (was === 'wahl') { wechsleReiter('auswahl'); meldung('Tippe ins Bild auf das, was du ändern willst – zum Beispiel Haut oder Himmel.'); }
+          else if (was === 'sichern') sichernBlatt();
+        };
+        reiterAufraeumen.push(() => { rg.onclick = null; });
+        // 1.0: ins Bild tippen = Bildteil wählen (Modus Masken mit dem Wähler „Was ist hier?“); Doppeltipp zoomt weiter
+        let tT = 0, tL = 0;
+        reiterAufraeumen.push(app.on('tipp', (p) => {
+          const jetzt = performance.now(), doppelt = jetzt - tL < 340; tL = jetzt; clearTimeout(tT); if (doppelt) return;
+          tT = setTimeout(() => { if (z.reiter !== 'auto' || !z.doc || p.x < 0 || p.x > 1 || p.y < 0 || p.y > 1) return; z.wahlStart = p; wechsleReiter('auswahl'); }, 330);
+        }));
+        reiterAufraeumen.push(() => clearTimeout(tT));
         if (hat(ART.LICHTFORM)) feld('lform', false).catch(fehler); else if (hat(ART.KUNST)) feld('kunst', false).catch(fehler);
       } else if (id === 'regler') {
         const R = await lade('regler'); if (nr !== reiterNeu.nr) return;
@@ -763,17 +895,20 @@ export async function starte(wurzel, opts = {}) {
         const Mk = await lade('maskenui'); if (nr !== reiterNeu.nr) return;
         try {
           const wertAus = () => { clearTimeout(stZ.timer); stZ.temp = null; statusMalen(); };
-          const h = Mk.maskenUI({ app, wz, rg, meldung, fehler, ui: { status: setzeStatus, wert: statusWert, wertAus, maske: setzeMaskenSchalter, maskeAn: () => maskeS.an, maskeAus } });
+          const start = z.wahlStart || null; z.wahlStart = null;
+          const h = Mk.maskenUI({ app, wz, rg, meldung, fehler, start, ui: { status: setzeStatus, wert: statusWert, wertAus, maske: setzeMaskenSchalter, maskeAn: () => maskeS.an, maskeAus } });
           reiterAufraeumen.push(() => h?.zerstoere?.());
         } catch (e) { platzhalter(rg, e); }
       } else if (id === 'retusche') {
-        wz.innerHTML = kachel('Entfernen', 'data-ret="entfernen"', 'chip') + kachel('Gesicht auffrischen', 'data-ret="auffrischen"', 'chip') + kachel('Hochskalieren', 'data-ret="hoch"', 'chip');
+        wz.innerHTML = kachel('Entfernen', 'data-ret="entfernen" data-hilfe="Störendes übermalen – die App füllt die Stelle passend auf."', 'chip') + kachel('Gesicht auffrischen', 'data-ret="auffrischen" data-hilfe="Feine Details aus eigenen Fotos derselben Person – Licht und Form bleiben."', 'chip')
+          + kachel('Bestes Gesicht', 'data-ret="serie" data-hilfe="Augen zu? Das Gesicht derselben Person aus einem anderen Foto derselben Serie nehmen."', 'chip') + kachel('Hochskalieren', 'data-ret="hoch" data-hilfe="Mehr Pixel für große Abzüge – treu oder mit ergänzten Feinheiten."', 'chip');
         z.retusche ||= 'entfernen'; for (const b of wz.querySelectorAll('[data-ret]')) b.setAttribute('aria-pressed', String(b.dataset.ret === z.retusche));
-        setzeStatus('Retusche', { entfernen: 'Entfernen – übermalen', auffrischen: 'Gesicht auffrischen', hoch: 'Hochskalieren' }[z.retusche]);
+        setzeStatus('Retusche', { entfernen: 'Entfernen – übermalen', auffrischen: 'Gesicht auffrischen', serie: 'Bestes Gesicht aus der Serie', hoch: 'Hochskalieren' }[z.retusche]);
         wz.onclick = (e) => { const b = e.target.closest('[data-ret]'); if (b) { z.retusche = b.dataset.ret; reiterNeu(); } };
         try {
           let h;
           if (z.retusche === 'entfernen') h = (await lade('entfernen')).entfernenUI(rg, { app });
+          else if (z.retusche === 'serie') h = (await lade('serieui')).serieUI(rg, { app, wz, meldung, fehler, ui: { status: setzeStatus, wert: statusWert } });
           else h = (await lade('hoch')).retuscheUI(rg, { app, modus: z.retusche });
           if (nr !== reiterNeu.nr) { h?.zerstoere?.(); return; }
           reiterAufraeumen.push(() => h?.zerstoere?.());
@@ -817,6 +952,31 @@ export async function starte(wurzel, opts = {}) {
     if (v.geometrie) z.ansicht = { zoom: 1, mitteX: 0.5, mitteY: 0.5 };
     if (schritte.length) knopf?.setAttribute('aria-pressed', 'true');
     meldung(v.titel);
+  }
+  /** 1.0: geführte Schritte im Modus Auto – vier große Karten mit einem Satz, was der Knopf macht; Erledigtes bekommt einen Haken. */
+  function fuehrungHTML() {
+    const d = z.doc, hat = (f) => d.schritte.some(f);
+    const K = [
+      { fs: 'auto', titel: 'Licht und Farbe richten', text: 'Ein Tipp richtet Helligkeit, Weißabgleich und Kontrast. Jederzeit zurücknehmbar.', fertig: hat((s) => s.auto) },
+      { fs: 'lform', titel: 'Licht formen', text: 'Hellt Gesicht und Motiv auf, dunkelt die Umgebung weich ab – wie Licht im Studio.', fertig: hat((s) => s.art === ART.LICHTFORM || s.art === ART.KUNST) },
+      { fs: 'wahl', titel: 'Bildteil wählen', text: 'Tippe ins Bild: Haut, Haare, Kleidung, Himmel … werden sofort markiert. Dann heller, dunkler oder sanfter.', fertig: hat((s) => s.art === ART.LOKAL && s.maske && s.maske.id !== '_vorwaermen') },
+      { fs: 'sichern', titel: 'Sichern', text: 'In voller Auflösung in Fotos sichern oder teilen.', fertig: false },
+    ];
+    const satz = klartext();
+    return `<div class="fs">${satz ? `<p class="fs-satz">${esc(satz)}</p>` : ''}<ol class="fs-liste">${K.map((k, i) => `<li><button type="button" class="fs-karte${k.fertig ? ' fertig' : ''}" data-fs="${k.fs}"><span class="fs-nr" aria-hidden="true">${k.fertig ? ICON.haken : i + 1}</span><span class="fs-text"><b>${esc(k.titel)}</b><small>${esc(k.text)}</small></span></button></li>`).join('')}</ol>
+      <p class="fs-tipp">Vorher sehen: Bild oder „Vorher“ gedrückt halten. Einen Knopf gedrückt halten erklärt ihn. Oben im Bild steht jeder Schritt – antippen springt dorthin zurück.</p></div>`;
+  }
+  /** Klartext statt Technik (keine EV/ΔE/ms in der Grundansicht). */
+  function klartext() {
+    const a = z.doc.analyse;
+    if (z.analyseLaeuft && !a) return 'Das Foto wird angesehen …';
+    if (!a) return '';
+    const t = [];
+    const ev = a.belichtung?.ev; if (ev != null) t.push(ev > 0.25 ? 'Das Foto ist etwas dunkel.' : ev < -0.25 ? 'Das Foto ist etwas hell.' : 'Die Helligkeit passt.');
+    if (a.farbstichDeltaE != null && a.farbstichDeltaE > 6) t.push('Es hat einen leichten Farbstich.');
+    if (z.randVorschlag) t.push('Am Rand sind Balken – „Ränder abschneiden“ liegt bereit.');
+    if (t.length && (ev > 0.25 || ev < -0.25 || a.farbstichDeltaE > 6)) t.push('„Licht und Farbe richten“ gleicht das aus.');
+    return t.join(' ');
   }
   function analyseText() {
     const a = z.doc.analyse; const zeilen = [];
@@ -863,7 +1023,7 @@ export async function starte(wurzel, opts = {}) {
 
   // ---------- Ebenen ----------
   const ART_TITEL = { 'auto-ton': 'Auto-Ton', regler: 'Regler', kurve: 'Kurve', hsl: 'Farbtöne', look: 'Look', lokal: 'Lokal', schaerfe: 'Schärfe', rauschen: 'Rauschen', effekte: 'Effekte', entfernen: 'Entfernen', auffrischen: 'Auffrischen',
-    mehrband: 'Schärfe in Stufen', plastik: 'Licht und Schatten', bereich: 'Bereich', haarfarbe: 'Haarfarbe', fokus: 'Hintergrund', kunst: 'Kunstwerk', lichtform: 'Licht formen' };
+    mehrband: 'Schärfe in Stufen', plastik: 'Licht und Schatten', bereich: 'Bereich', haarfarbe: 'Haarfarbe', fokus: 'Hintergrund', kunst: 'Kunstwerk', lichtform: 'Licht formen', serie: 'Bestes Gesicht' };
   function ebenenBlatt() {
     if (!z.doc) return;
     blatt('Ebenen', (c) => {
@@ -976,9 +1136,21 @@ export async function starte(wurzel, opts = {}) {
   // ---------- Menü + Batch ----------
   function menueBlatt() {
     blatt('Bildwerk', (c) => {
-      c.innerHTML = `<button class="breit haupt" data-m="oeffnen">Foto öffnen</button><button class="breit" data-m="batch">Mehrere Fotos (Batch)</button><div class="zuletzt"></div><button class="breit" data-m="einf">Kurze Einführung zeigen</button><p class="leise">Alles läuft auf diesem Gerät, keine Bilder verlassen es. Version ${VERSION}.</p>`;
+      c.innerHTML = `<button class="breit haupt" data-m="oeffnen">Foto öffnen</button><button class="breit" data-m="batch">Mehrere Fotos (Batch)</button><div class="zuletzt"></div><button class="breit" data-m="einf">Kurze Einführung zeigen</button><button class="breit" data-m="ueber">${ICON.ueber}<span>Über Bildwerk und Lizenzen</span></button><p class="leise">Alles läuft auf diesem Gerät, keine Bilder verlassen es. Version ${VERSION}.</p>`;
       zuletzt().then((l) => { const el = c.querySelector('.zuletzt'); if (el && l.length) el.innerHTML = '<p class="leise">Zuletzt bearbeitet</p>' + l.slice(0, 6).map((d) => `<button class="breit" data-weiter="${d.id}">${esc(d.name)}</button>`).join(''); });
-      c.addEventListener('click', (e) => { const m = e.target.closest('[data-m]'); if (!m) return; offenesBlatt?.schliesse(); if (m.dataset.m === 'oeffnen') dateiEins.click(); else if (m.dataset.m === 'einf') einfuehrung(true); else dateiViele.click(); });
+      c.addEventListener('click', (e) => { const m = e.target.closest('[data-m]'); if (!m) return; offenesBlatt?.schliesse(); if (m.dataset.m === 'oeffnen') dateiEins.click(); else if (m.dataset.m === 'einf') einfuehrung(true); else if (m.dataset.m === 'ueber') ueberBlatt(); else dateiViele.click(); });
+      return { setze() {}, zerstoere() {} };
+    });
+  }
+  /** 1.0: Über Bildwerk – Modelle (nur bei Bedarf geladen) mit Lizenz und Größe, Laufzeiten, Grundsätze. */
+  function ueberBlatt() {
+    blatt('Über Bildwerk', (c) => {
+      const mb = (b) => `${(b / 1048576).toLocaleString('de-DE', { maximumFractionDigits: 1 })} MB`;
+      c.innerHTML = `<div class="ueber"><p>Bildwerk ${esc(VERSION)} rechnet alles auf diesem Gerät. Es gibt keinen Server, Bilder werden nicht hochgeladen.</p>
+        <h3>Modelle</h3><p class="leise">Werden erst geladen, wenn eine Funktion sie braucht – die App fragt vorher und zeigt die Größe. Danach liegen sie im Speicher des Geräts und gehen auch offline.</p>
+        <ul>${Object.values(MODELLE).map((m) => `<li><b>${esc(m.titel)}</b> · ${esc(m.lizenz)} · ${mb(m.bytes)}</li>`).join('')}</ul>
+        <h3>Laufzeiten</h3><ul><li>${esc(LAUFZEIT.mediapipe)} · Apache-2.0</li><li>${esc(LAUFZEIT.ort)} · MIT</li></ul>
+        <h3>Bestes Gesicht</h3><p class="leise">Nimmt ein Gesicht nur aus einem anderen Foto derselben Serie: dieselbe Person, dieselbe Szene, kurz nacheinander. Ein Gesicht aus einem fremden Foto einzusetzen geht bewusst nicht. Für das Finden der Gesichtspunkte dient das Modell „Gesichtspunkte“ (Apache-2.0), für die Prüfung „dieselbe Person“ – falls geladen – „Gesichts-Merkmale“ (Apache-2.0).</p></div>`;
       return { setze() {}, zerstoere() {} };
     });
   }
@@ -1026,6 +1198,9 @@ export async function starte(wurzel, opts = {}) {
     tippHinweis(html) { tippText = html || null; pinselHinweisZeigen(); },
     /** 1.0: runde 1:1-Lupe (links vorher, rechts nachher) auf einen Quell-Punkt; verschwindet nach o.dauer ms oder beim Tippen. */
     zeigeLupe, lupeZu,
+    /** 1.0: Verlauf – zu Stand k springen (0 = Original). verlauf() = Namen der Schritte. */
+    springeZu, verlauf: () => ({ n: vergangen.length, namen: vergangen.map((v) => schoenerName(v.name)), spaeter: zukunft.map((v) => schoenerName(v.name)).reverse() }),
+    dekodiere,
     /** 1.0: harte Tonwert-Grenze – letzte Prüfung { werte } oder null; grenzeFertig() wartet, bis keine Prüfung mehr aussteht. */
     grenzeLetzt: () => GZ.letzt,
     async grenzeFertig(maxMs = 20000) { const t0 = performance.now(); while (performance.now() - t0 < maxMs) { if (!GZ.offen && !GZ.laeuft) return true; await new Promise((ok) => setTimeout(ok, 40)); } return false; },
